@@ -274,25 +274,25 @@ Ik zeg erbij: de logische laag bevat het besturingssysteem, de vertalers (E1.5),
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 1.
-Ik doe regel 1 en denk hardop: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
-Wij doen regel 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord.
-Jij doet regel 4 op het wisbordje. Daarna klik ik: het antwoord (Apparaten).
-Daarna laat ik de leerlingen alleen opdracht 1e en 1f doen. Ik ga verder als ongeveer 80% regel 4 goed heeft.
-Valt het tegen, dan doe ik regel 4 met de klas nog eens hardop en bedenken we één extra situatie.
+Ik doe situatie 1 en denk hardop: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
+Wij doen situatie 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord.
+Jij doet situatie 4 op het wisbordje. Daarna klik ik: het antwoord (Apparaten).
+Daarna doen de leerlingen alleen situatie 5 en 6. Ik ga verder als ongeveer 80% situatie 4 goed heeft.
+Valt het tegen, dan doe ik situatie 4 met de klas nog eens hardop en bedenken we één extra situatie.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 1e, 1f, 2 en 3
-- Vwo: 2, 3 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 1 afmaken, 2 en 3
+- Vwo: opdracht 2, 3 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Begin aan opdracht 4. Ik kijk mee.
+Klaar? Opdracht 5 of 7. Thuis: opdracht 4, vwo ook 6.
 
 </div>
 
@@ -300,8 +300,8 @@ Klaar? Begin aan opdracht 4. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en 6 doe je thuis) en klaar (begin aan opdracht 4).
-Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 1e en 1f. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 4 (en voor vwo 6) is huiswerk: daar is een computer voor nodig.
+Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan situatie 5 en 6 van opdracht 1. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 4 (Taakbeheer) en opdracht 6 (Python) hebben een computer nodig en zijn huiswerk.
 -->

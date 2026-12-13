@@ -3,19 +3,19 @@
     "component": "Beurten",
     "slug": "beurten-van-de-processor",
     "titel": "Beurten van de processor",
-    "intro": "Een computer heeft een **processor** die de opdrachten van programma's uitvoert, maar hij kan er maar één tegelijk doen. Toch lijken muziek, chat en een spel tegelijk te draaien. Dat komt doordat het **besturingssysteem** de processor in korte beurten verdeelt. Elke rij hieronder is een programma, een gekleurd blok betekent: dit programma had de processor. Klik op **Volgende**: elke klik is één beurt.",
+    "intro": "Een processor kan maar één ding tegelijk doen. Toch lijken muziek, chat en een spel tegelijk te draaien, omdat het **besturingssysteem** de processor in korte beurten verdeelt. Elke rij is een programma; klik op **Volgende** voor de volgende beurt.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst de volgorde van de eerste drie beurten. Klik daarna drie keer op **Volgende**.",
+        "vraag": "Wat is de volgorde van de eerste drie beurten? Voorspel het eerst en klik dan drie keer op **Volgende**.",
         "antwoord": "Muziek, Chat, Spel. Het besturingssysteem geeft om de beurt iedereen die nog werk heeft één beurt."
       },
       {
-        "vraag": "Na welke beurt is Chat klaar? Wie krijgt daarna nog beurten?",
+        "vraag": "Na welke beurt is Chat klaar?",
         "antwoord": "Na beurt 5 (Chat had 2 beurten nodig). Daarna wisselen alleen Muziek en Spel nog af."
       },
       {
-        "vraag": "Kijk naar de laatste twee beurten. Wie is dan aan de beurt, en waarom wisselt het niet meer?",
-        "antwoord": "Spel krijgt beurt 8 en 9. Muziek en Chat zijn dan al klaar, dus er is niemand meer om af te wisselen."
+        "vraag": "Wie heeft de laatste twee beurten?",
+        "antwoord": "Spel, beurt 8 en 9. Muziek en Chat zijn dan al klaar, dus er valt niets meer af te wisselen."
       },
       {
         "vraag": "Voor ons lijkt het of Muziek, Chat en Spel tegelijk draaien. Is dat zo?",
@@ -42,22 +42,22 @@
     "component": "Vakken",
     "slug": "eigen-geheugen-per-programma",
     "titel": "Eigen geheugen per programma",
-    "intro": "Alle programma's die draaien, gebruiken hetzelfde **werkgeheugen**. Als ze elkaars gegevens zouden kunnen veranderen, ging er veel mis. Daarom verdeelt het **besturingssysteem** het geheugen: elk programma krijgt eigen vakjes en mag alleen daarin schrijven. Je ziet het werkgeheugen als een rij van twaalf genummerde vakjes. Klik op **Volgende** en kijk wie welke vakjes krijgt en wat er gebeurt als een programma in een vakje van een ander wil schrijven.",
+    "intro": "Alle programma's gebruiken hetzelfde **werkgeheugen**, hier een rij van twaalf vakjes. Het **besturingssysteem** geeft elk programma eigen vakjes. Klik op **Volgende** en kijk wat er gebeurt als een programma in de vakjes van een ander schrijft.",
     "opdrachten": [
       {
-        "vraag": "Hoeveel vakjes krijgt elk programma, en welke vakjes zijn van Chat?",
+        "vraag": "Welke vakjes zijn van Chat?",
         "antwoord": "Elk programma krijgt 3 vakjes. Chat heeft vakje 4, 5 en 6."
       },
       {
-        "vraag": "Voorspel: wat gebeurt er als Spel schrijft in vakje 5? Klik door tot stap 3.",
+        "vraag": "Wat gebeurt er als Spel in vakje 5 schrijft? Voorspel het eerst en klik dan door tot stap 3.",
         "antwoord": "Het besturingssysteem weigert. Vakje 5 is van Chat, en een programma mag alleen in zijn eigen vakjes schrijven."
       },
       {
-        "vraag": "Op stap 4 wordt Spel gestopt. Wat gebeurt er met de vakjes van Spel, en merkt Chat er iets van?",
-        "antwoord": "De vakjes 7, 8 en 9 zijn weer vrij. Chat merkt er niets van: zijn eigen vakjes blijven gewoon van hem."
+        "vraag": "Bij stap 4 wordt Spel gestopt. Merkt Chat daar iets van?",
+        "antwoord": "Nee. De vakjes 7, 8 en 9 van Spel zijn weer vrij, en de vakjes van Chat blijven gewoon van Chat."
       },
       {
-        "vraag": "Waarom is het slim dat het besturingssysteem dit bewaakt, en niet de programma's zelf?",
+        "vraag": "Waarom bewaakt het besturingssysteem dit, en niet de programma's zelf?",
         "antwoord": "Dan kan één programma dat fout gaat of kwaad wil de gegevens van de andere programma's niet kapotmaken."
       }
     ],
@@ -77,10 +77,10 @@
     "component": "Keten",
     "slug": "app-en-besturingssysteem",
     "titel": "App en besturingssysteem",
-    "intro": "Een app mag niet zelf bij de onderdelen van de computer, zoals de opslag. Hij vraagt het aan het **besturingssysteem**, dat controleert of het mag en de opslag aanstuurt. Hier sla je een foto op. Je ziet drie lagen onder elkaar: de foto-app, het besturingssysteem en de opslag. De laag die iets zegt, kleurt geel en onderaan staat wat er gebeurt. Klik op **Volgende**.",
+    "intro": "Je slaat een foto op. Je ziet drie lagen: de foto-app, het **besturingssysteem** en de opslag. De laag die iets zegt, kleurt geel; klik op **Volgende**.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: mag de foto-app zelf bij de opslag? Klik daarna op **Volgende**.",
+        "vraag": "Mag de foto-app zelf bij de opslag? Voorspel het eerst en klik dan op **Volgende**.",
         "antwoord": "Nee. De app vraagt het besturingssysteem: 'Opslaan: foto.jpg'."
       },
       {
@@ -88,12 +88,12 @@
         "antwoord": "Of dit programma mag schrijven, of er plek is en in welke map het bestand komt."
       },
       {
-        "vraag": "In welke volgorde zeggen de lagen iets, van begin tot einde?",
+        "vraag": "In welke volgorde zeggen de lagen iets?",
         "antwoord": "App, besturingssysteem, opslag, besturingssysteem, app. De vraag gaat omlaag, het antwoord komt omhoog."
       },
       {
-        "vraag": "Waar staat in de keten de opdracht 'Schrijf op blok 120'? Wie geeft die opdracht?",
-        "antwoord": "Bij de opslag (stap 3), en hij komt van het besturingssysteem. De app zelf weet niet in welk blok het bestand komt."
+        "vraag": "Wie geeft de opdracht 'Schrijf op blok 120'?",
+        "antwoord": "Het besturingssysteem, bij stap 3. De app weet zelf niet in welk blok het bestand komt."
       }
     ],
     "kern": "Een app praat nooit zelf met de hardware. Het besturingssysteem zit ertussen: het controleert de vraag, stuurt de opslag aan en meldt de app het resultaat.",
@@ -113,7 +113,7 @@
     "slug": "dbms-tussen-app-en-gegevens",
     "stappen": 5,
     "titel": "Het DBMS tussen app en gegevens",
-    "intro": "Veel apps bewaren hun gegevens in een **database**, zoals de producten en bestellingen van een webshop. De app haalt die gegevens niet zelf uit de bestanden: daar zit een programma tussen, het **DBMS** (database management system). Het DBMS neemt de vragen van de app aan, zoekt de gegevens op in de bestanden en geeft het antwoord terug. Klik op **Volgende** en volg de vraag van de app omlaag naar de bestanden en het antwoord weer omhoog.",
+    "intro": "Een webshop bewaart zijn producten in een **database**. De app zoekt niet zelf in de bestanden: dat doet het **DBMS** (database management system). Klik op **Volgende** en volg de vraag omlaag en het antwoord omhoog.",
     "begrippen": [
       {
         "term": "Database",
@@ -130,16 +130,16 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Klik naar stap 1. In welke taal stelt de app zijn vraag, en wat vraagt hij precies?",
-        "antwoord": "In SQL. Hij vraagt de naam en de prijs van het product met id 7."
+        "vraag": "Klik naar stap 1. Wat vraagt de app?",
+        "antwoord": "De naam en de prijs van het product met id 7. De vraag is in SQL geschreven."
       },
       {
         "vraag": "Praat de app op enig moment zelf met de gegevensbestanden?",
         "antwoord": "Nee. Alleen het DBMS leest en schrijft in de bestanden. De app krijgt alleen het antwoord."
       },
       {
-        "vraag": "Klik door naar het einde. Wat is het voordeel als twee apps hetzelfde DBMS gebruiken?",
-        "antwoord": "Beide apps werken met dezelfde gegevens, tegelijk, en het DBMS zorgt dat ze elkaar niet in de weg zitten. Een app hoeft ook niet te weten hoe de bestanden zijn opgebouwd."
+        "vraag": "Klik door tot het einde. Wat is het voordeel als twee apps hetzelfde DBMS gebruiken?",
+        "antwoord": "Beide apps werken tegelijk met dezelfde gegevens, en het DBMS zorgt dat ze elkaar niet in de weg zitten. Een app hoeft ook niet te weten hoe de bestanden zijn opgebouwd."
       }
     ],
     "kern": "Het DBMS zit in de logische laag, tussen de apps en de gegevensbestanden. Apps stellen hun vraag aan het DBMS en krijgen een antwoord, zonder zelf in de bestanden te zoeken."
