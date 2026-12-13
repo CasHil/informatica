@@ -2,15 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo maak je code leesbaar.**
+> **De vijf vragen voor leesbare code.**
 >
-> - Een **variabele** krijgt een naam die zegt wat erin zit: `aantal`, `leeftijden`.
-> - Een **functie** krijgt een naam die zegt wat hij doet, met een werkwoord: `bereken_totaal`.
-> - Een getal met een betekenis wordt een **constante**: een naam in hoofdletters, bovenaan. `GROEPSKORTING = 15`.
-> - **Commentaar** zegt wat je niet aan de code ziet: wat een functie doet, of waarom iets zo moet.
-> - De **opbouw** is altijd: constanten, functies, hoofdprogramma, met een witregel ertussen.
->
-> Voer na elke verandering het programma uit. De uitvoer moet gelijk blijven.
+> 1. Kan ik bij elke naam zeggen wat het is, zonder de rest te lezen? Een variabele zegt wat erin zit; een functie begint met een werkwoord.
+> 2. Staat elk getal met een betekenis bovenaan als constante, in hoofdletters?
+> 3. Staat boven elke functie één zin commentaar die zegt wat hij doet? Ander commentaar zegt alleen wat je niet aan de code ziet.
+> 4. Is de opbouw constanten, functies, hoofdprogramma, met witregels ertussen?
+> 5. Geeft het programma nog dezelfde uitvoer? Voer na elke verandering uit.
+
+Zo ziet een leesbaar programma eruit:
 
 ```python
 GROEP_VANAF = 10
@@ -178,10 +178,10 @@ print(c(p, len(q)))
 
 **c.** Schrijf boven elke functie één zin commentaar die zegt wat de functie doet.
 
-**d.** Schrijf het hele programma opnieuw, op papier of op de computer. Controleer het met het kader bovenaan dit werkblad.
+**d.** Schrijf het hele programma opnieuw, op papier of op de computer. Loop daarna de vijf vragen na.
 
 ## Opdracht 6: je eigen cijferrapport (extra)
 
 **a.** Open je cijferrapport van D1.19. Er staan drie getallen met een betekenis in. Welke?
 
-**b.** Knap het programma op met het kader bovenaan dit werkblad. Voer na elke verandering uit.
+**b.** Knap het programma op met de vijf vragen. Voer na elke verandering uit.

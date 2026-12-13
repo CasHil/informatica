@@ -67,7 +67,7 @@ De vier stappen gaan over hetzelfde programma, dat steeds leesbaarder wordt. Na 
 | 3 | 11 | Commentaar zegt wat je niet aan de code ziet | Docstrings (vwo, opdracht 4) |
 | 4 | 13 | Vaste opbouw: constanten, functies, hoofdprogramma | `import` (D1.21) |
 
-Zeg "opknappen zonder dat de uitvoer verandert", niet "refactoren". Zeg er twee dingen uitdrukkelijk bij:
+De vijf vragen bovenaan het werkblad vatten de vier stappen samen; latere lessen verwijzen ernaar. Zeg "opknappen zonder dat de uitvoer verandert", niet "refactoren". Zeg er twee dingen uitdrukkelijk bij:
 
 - "De computer begrijpt een naam niet. Een vakje dat `totaal` heet, telt niets vanzelf op. De naam is een belofte aan de lezer."
 - "In D1.12 zeiden we: een functie kijkt liever niet naar vakjes van het hoofdprogramma. Een constante mag wel, want die verandert nergens. De hoofdletters zijn de afspraak; Python houdt je niet tegen."
@@ -183,7 +183,7 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 
 - **Havo:** namen, constanten, commentaar en opbouw toepassen op een kort programma, en commentaar beoordelen (opdracht 2 en 3).
 - **Vwo:** doet opdracht 3 sneller en gaat verder met opdracht 4: een docstring met `help()` (opstap naar D1.21), namen voor `True`/`False`, een naam die niet klopt, en een constante die Python niet beschermt.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 6: het eigen cijferrapport nalopen met de vijf vragen.
 - **Meer steun nodig:** laat bij opdracht 3 eerst in de beschrijving de zelfstandige naamwoorden onderstrepen (dagen, helm, korting). Dat zijn de namen.
 
 ## Misconcepties
