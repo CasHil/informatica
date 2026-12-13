@@ -157,16 +157,16 @@ Minder dan 80% goed: slide 3 terug, klik 2.
 
 # Laat je geraamte draaien
 
-- Stap 1 tot 3; buurtweetal tekent af
-- Tweetal; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Werkblad stap 1 tot en met 3
+- Eerste twee minuten: geen hulp
+- Vast? Eerst een ander tweetal, dan ik
 - Klaar? Schrijf alvast de tests
 
 <Timer :minuten="13" />
 
 <!--
 PRACTICUM, deel 1 (0:17 tot 0:30). Werkblad stap 1 tot en met 3.
-Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (een buurtweetal tekent mijlpaal 2 af) en klaar (alvast tests schrijven). De functiekaarten van D1.22 liggen naast het toetsenbord. De meelezer leest ze voor.
+Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (een buurtweetal tekent mijlpaal 2 af) en klaar (alvast tests schrijven). De functiekaarten van D1.22 liggen naast het toetsenbord. De meelezer leest ze voor.
 Mijlpaal 2 tekent een buurtweetal af dat zelf een draaiend geraamte heeft. De drie punten staan op het werkblad.
 Ik teken nu de ontwerpen af die vorige les nog niet goedgekeurd waren (mijlpaal 1), en begin bij de tweetallen van wie de exit-tickets van D1.22 niet overeenkwamen.
 Om 0:24: wie nog geen draaiend hoofdprogramma heeft, help ik eerst. Meestal een NameError: er ontbreekt een voorlopige versie.
@@ -193,16 +193,16 @@ Minder dan 80% goed: D1.19 ophalen. geef_oordeel kon je testen met getallen waar
 
 # Maak de kern af, één functie tegelijk
 
-- Stap 4 en 5: ik teken af
-- Wissel per functie; twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Schrijf de eerste uitbreiding-eis
+- Werkblad stap 4 en 5
+- Na elke functie wissel je
+- Vast? Eerst een ander tweetal, dan ik
+- Klaar? Hand omhoog: ik teken af
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 4 en 5: eerst de tests opschrijven, één functie afmaken, los testen, dan het hele programma. Na elke functie wisselen typer en meelezer.
-Ik zeg de zes punten opnieuw: wat, hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 3 af) en klaar (de eis en test van de eerste uitbreiding schrijven).
+Ik zeg de zes punten opnieuw: wat, hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 3 af) en klaar (hand omhoog; wie wacht, schrijft de eis en de test van de eerste uitbreiding).
 Mijlpaal 3: ik kijk naar de tests op het werkblad, laat er twee uitvoeren, en stel elk van de twee een regelvraag over een functie die de ander typte. De vragen staan in de antwoorden.
 Veel gezien: testen door het menu door te klikken. "Welke uitkomst had je vooraf opgeschreven?"
 Een fout na veel nieuwe regels: "Wanneer werkte het voor het laatst? Wat kwam er sindsdien bij?"
