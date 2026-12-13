@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "lopende-band",
     "titel": "Een lopende band",
-    "intro": "Als een klus uit stappen bestaat die elk een eigen apparaat gebruiken, kun je ze laten overlappen: terwijl de ene lading in de droger zit, kan de volgende al in de wasmachine. Dat is een lopende band. Hier moeten vier ladingen wasgoed gewassen, gedroogd en opgevouwen worden. Elke stap duurt een uur, en elk apparaat doet één lading tegelijk. In het schema is elke rij een lading en elke kolom een uur. Klik op **Volgende** om een uur verder te gaan. Onder het schema staat wat er gebeurt.",
+    "intro": "Vier ladingen was moeten gewassen, gedroogd en opgevouwen worden; elke stap duurt een uur en elk apparaat doet één lading tegelijk. Terwijl de ene lading in de droger zit, kan de volgende al in de wasmachine: dat is een lopende band. Elke rij is een lading en elke kolom een uur; klik op **Volgende** om een uur verder te gaan.",
     "opdrachten": [
       {
         "vraag": "Hoe lang duurt het als je elke lading helemaal afwerkt voordat je met de volgende begint?",
@@ -40,7 +40,7 @@
     "dia": 7,
     "slug": "pijplijn-van-instructies",
     "titel": "De pijplijn van instructies",
-    "intro": "Een processor voert een instructie uit in drie stappen: ophalen uit het geheugen, decoderen (uitzoeken wat de instructie betekent) en uitvoeren. Elke stap kost één klokslag. De processor kan stappen van verschillende instructies overlappen, net als een lopende band. Dat heet een pijplijn. In het schema is elke rij een instructie en elke kolom een klokslag. Klik op **Volgende** om een klokslag verder te gaan. Onder het schema staat wat er gebeurt.",
+    "intro": "Een processor voert een instructie uit in drie stappen van één klokslag: ophalen, decoderen (uitzoeken wat de instructie betekent) en uitvoeren. Laat hij de stappen van instructies na elkaar overlappen, zoals een lopende band, dan heet dat een pijplijn. Elke rij is een instructie en elke kolom een klokslag; klik op **Volgende** om een klokslag verder te gaan.",
     "stappen": 6,
     "opdrachten": [
       {
@@ -81,7 +81,7 @@
     "dia": 9,
     "slug": "sprong-in-de-pijplijn",
     "titel": "Een sprong in de pijplijn",
-    "intro": "Een pijplijn haalt al de volgende instructie op voordat de vorige klaar is. Bij een sprong gaat dat mis: de machine weet pas laat dat hij ergens anders verdergaat. Het schema laat een programma zien met een `SPRING 4` in cel 1. In elke rij staat een cel van het geheugen. Klik op **Volgende** om een klokslag verder te gaan. Onder het schema staat wat er gebeurt. Een gele rand betekent dat een instructie weg moet.",
+    "intro": "Een pijplijn haalt de volgende instructie al op voordat de vorige klaar is, en bij een sprong gaat dat mis. Het schema laat een programma zien met `SPRING 4` in cel 1; elke rij is een cel van het geheugen. Klik op **Volgende** om een klokslag verder te gaan; een gele rand betekent dat een instructie weg moet.",
     "opdrachten": [
       {
         "vraag": "Voorspel: welke cellen worden door de sprong overgeslagen? Klik tot klokslag 4.",
@@ -96,7 +96,7 @@
         "antwoord": "Dan wordt er niets weggegooid en kost de sprong niets extra. Alleen een sprong die echt wordt genomen verstoort de pijplijn."
       }
     ],
-    "kern": "Een sprong die genomen wordt kost twee klokslagen: de instructies die al in de pijplijn zaten zijn fout en worden weggegooid.",
+    "kern": "Een genomen sprong kost twee klokslagen. De instructies die al in de pijplijn zaten, zijn fout en worden weggegooid.",
     "begrippen": [
       {
         "term": "Sprong",
@@ -117,7 +117,7 @@
     "dia": 11,
     "slug": "meerdere-kernen",
     "titel": "Meerdere kernen",
-    "intro": "Een kern is een complete processor. Een chip kan er meerdere hebben, die tegelijk taken uitvoeren. Hier zijn vijf rekentaken, A tot en met E. Sommige taken hebben de uitkomst van een andere nodig, bijvoorbeeld C = A + B. Zo'n taak moet wachten. Klik op **Volgende**: eerst doet één kern alle taken achter elkaar, daarna twee kernen, en tot slot zie je welke taken niet tegelijk kunnen. Een vak is een tijdvak waarin een taak wordt gedaan.",
+    "intro": "Een kern is een complete processor, en een chip kan er meer hebben die tegelijk werken. Hier zijn vijf rekentaken, A tot en met E, en sommige wachten op de uitkomst van een andere, zoals C = A + B. Klik op **Volgende**: eerst doet één kern alles, dan twee kernen, en tot slot zie je welke taken niet tegelijk kunnen.",
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel tijdvakken kosten de vijf taken op twee kernen? Klik daarna door.",
