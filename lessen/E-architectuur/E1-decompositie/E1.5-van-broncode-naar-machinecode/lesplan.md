@@ -176,7 +176,9 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 | Interpreter | interpreter | Vertaalt tijdens het draaien, elke keer opnieuw | Thonny voert Python uit | Een bestand dat al machinecode is |
 | Compiler | compiler | Vertaalt alle regels één keer vóór het draaien | Een spel voor twee miljoen telefoons | De Shell van Python |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De processor snapt Python (de machine begrijpt de taal waarin je schrijft) | Slide 2, A | Laat eerst de kaartjes van de processor zien | Slide 7: dezelfde regel met kaartjes erbij | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 7 (du Boulay, 1986) |
 
 ## Materiaal
 

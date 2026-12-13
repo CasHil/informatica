@@ -191,7 +191,10 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 | Waar de verandering komt | plek | De functie en de regel voor de nieuwe regels | `totaal`, na de lus en vóór de `return` | Waar je het resultaat ziet |
 | Wat het programma erbij moet kunnen | wens | Iets nieuws dat pas een eis is als je het kunt testen | Kinderen onder de 4 zijn gratis | "Maak het mooier" |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `print` en `return` zijn hetzelfde (wat op het scherm staat, komt uit de functie) | Moment 1, A of D | Vul eerst de functiekaarten in (slide 7) | Slide 7, klik 3: zoek samen een `return` in `bon` | [Bart e.a. (2020)](https://ceur-ws.org/Vol-2734/paper8.pdf), §5.5 (Return/Print) |
+| Als de nieuwe test klopt, is het af | Moment 3, C | Eerst de bestaande tests (slide 11) | Slide 4, plek B: de peuter met pas krijgt geld toe | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 2 (test cases for a bug) |
 
 ## Materiaal
 

@@ -256,7 +256,7 @@ Alleen vwo doet deze les; de routes hieronder zijn het verschil binnen de klas.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als alle tests slagen, is hij veilig | Antwoordt "ja" bij slide 5 | Eerst vragen "wat zou je proberen?" | Slide 6: 4822 pogingen; tests bewijzen alleen wat je bedacht | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), samenvatting en blz. 1–2 |
+| Als alle tests slagen, is hij veilig | Antwoordt "ja" bij slide 5 | Eerst vragen "wat zou je proberen?" | Slide 6: 4822 pogingen; tests bewijzen alleen wat je bedacht | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), samenvatting en blz. 1–2 (arXiv-versie) |
 
 ## Materiaal
 

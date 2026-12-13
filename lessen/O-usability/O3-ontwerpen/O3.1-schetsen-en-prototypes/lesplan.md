@@ -180,7 +180,9 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 | Toestand | toestand | Een uitkomst van een scherm: normaal, bezig, gelukt of mislukt | "Deze oplader is net gereserveerd" | Een knop of een kleur |
 | Papieren prototype | papieren prototype | Een prototype op papier waarbij jij de computer speelt | Kaartjes die je neerlegt als de tester tikt | Een klikbaar prototype in HTML |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een prototype dat verder is afgewerkt, vindt meer problemen | Kiest bij elke vraag "echt gebouwd" | Moment 2 vóór je de kosten noemt | Slide 11: de laagste trede die je vraag beantwoordt | [Virzi e.a. (1996)](https://chi1996.acm.org/proceedings/papers/Virzi/RAVtext.html), samenvatting (doi 10.1145/238386.238516) |
 
 ## Materiaal
 

@@ -187,7 +187,9 @@ Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 
 | Wat de situatie nodig heeft | eis | Een zin uit de situatie over wat de database moet kunnen | "Het café telt per vrijwilliger" | "Tabellen zijn handig" |
 | Wat een paradigma voor deze eis lastiger maakt | prijs | Het nadeel van de keuze, voor deze situatie | Een baan wijzigen betekent alle documenten aanpassen | "Het is minder mooi" |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De keuze komt eerst (je ontwerpt eerst de vorm, de vragen komen later) | De afweging begint met "ik kies" | Uitleg B op slide 4: eis, voordeel, prijs, dan de keuze | Slide 10: eerst de eis, de keuze als laatste | [Peltola e.a. (2026)](https://doi.org/10.1145/3803400.3809335), tabel 1 ("Designing access-pattern-first and predicting future needs" is lastig voor studenten, die terugvallen op relationele gewoonten) |
 
 ## Materiaal
 

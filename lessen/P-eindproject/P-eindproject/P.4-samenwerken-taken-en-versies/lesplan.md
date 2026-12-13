@@ -208,7 +208,7 @@ Slide 18: "In P.5 bouwen we de dunste lijn door het product en delen we de versi
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een commitboodschap als 'update' of 'fix' is genoeg | `fix`, `update` | Slide 8, klik 1 | De boodschap zegt wat er nu werkt | [Ma en Lopes (2023)](https://doi.org/10.1109/SEENG59157.2023.00005), tabel 2 en 3 |
-| "Iedereen" is een eigenaar | Kaart met "iedereen" | Slide 14, klik 3 | Als iedereen het doet, doet niemand het | [Pabico e.a. (2015)](https://arxiv.org/abs/1507.08345), samenvatting en par. 2.3 |
+| "Iedereen" is een eigenaar | Kaart met "iedereen" | Slide 14, klik 3 | Als iedereen het doet, doet niemand het | [Pabico e.a. (2008)](https://arxiv.org/abs/1507.08345), samenvatting en par. 2.3 |
 
 ## Materiaal
 

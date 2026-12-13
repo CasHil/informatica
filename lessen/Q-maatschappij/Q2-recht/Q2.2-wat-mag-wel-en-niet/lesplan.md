@@ -165,11 +165,7 @@ Na de les: vraag 1 goed … %. Vraag 2 alle vier … %, drie … %, minder … %
 | Computervredebreuk | computervredebreuk | Met opzet en zonder toestemming binnendringen in andermans computer of account | Sam raadt Daans wachtwoord en leest zijn chats | Noor ziet per toeval een gat en meldt het |
 | Aansprakelijkheid | aansprakelijkheid | Schade aan de ander moeten vergoeden, ook zonder opzet | Daan betaalt de bakker voor de verloren bestellingen | Een straf van de staat |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Het is alleen strafbaar als je iets kapotmaakt | Moment 1, A | Versie 2 vóór de naam (slide 4) | Versie 2: geen schade, wel strafbaar | [Wetboek van Strafrecht art. 138ab, OM](https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk), tekst van art. 138ab lid 1 |
-| Goede bedoelingen maken het goed | "Hij wilde het alleen vertellen" | Laat versie 3 eerst zelf beoordelen | Slide 11: de toestemming blijft ontbreken | [Wetboek van Strafrecht art. 138ab, OM](https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk), tekst van art. 138ab lid 1 |
-| Een gevonden gat mag je uitproberen | Moment 3, C | Zeg op slide 12 dat je niet zelf zoekt | Klik 1: niet meer doen dan nodig | [Wetboek van Strafrecht art. 138ab, OM](https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk), tekst van art. 138ab lid 1 |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

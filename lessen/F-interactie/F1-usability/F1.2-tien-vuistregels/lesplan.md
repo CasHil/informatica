@@ -161,9 +161,7 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Vuistregels zijn wetten | Zegt "dit mag niet van de regels" | Leg het woord uit op slide 6 | Moment 5: twee goede regels kunnen botsen | [Nielsen (1994, nagekeken 2024)](https://www.nngroup.com/articles/ten-usability-heuristics/): de tien regels zijn "broad rules of thumb and not specific usability guidelines" |
-| Regel 5 en regel 9 zijn hetzelfde | Verwisselt ze in ronde 2 | Vraag welke van de twee het formulier had moeten doen | 5 werkt vóór de fout, 9 erna | [Nielsen (1994, nagekeken 2024)](https://www.nngroup.com/articles/ten-usability-heuristics/), regel 5 (Error Prevention) en regel 9 (Help Users Recognize, Diagnose, and Recover from Errors) |
-| Regel 7 gaat over beginners | "Vier tikken is te veel" voor iedereen | Zeg in ronde 3 dat een beginner er geen last van heeft | Regel 7 is een snelle weg voor ervaren gebruikers | [Nielsen (1994, nagekeken 2024)](https://www.nngroup.com/articles/ten-usability-heuristics/), regel 7: snelkoppelingen "hidden from novice users" versnellen het werk van de ervaren gebruiker |
+| Regel 5 en regel 9 zijn hetzelfde | Verwisselt ze in ronde 2 | Vraag welke van de twee het formulier had moeten doen | 5 werkt vóór de fout, 9 erna | [De Lima Salgado en De Mattos Fortes (2016)](https://doi.org/10.1007/978-3-319-40409-7_37), tabel 1 en figuur 1 (experts verwachten dat beginners regel 9 met regel 5 verwarren; 12 van de 15 beginners zeiden de tien regels moeilijk te kunnen onderscheiden); [Nielsen (1994, nagekeken 2024)](https://www.nngroup.com/articles/ten-usability-heuristics/), regel 5 (Error Prevention) en regel 9 (Help Users Recognize, Diagnose, and Recover from Errors) |
 
 ## Materiaal
 

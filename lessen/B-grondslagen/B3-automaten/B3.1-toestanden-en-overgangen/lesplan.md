@@ -162,7 +162,9 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin d
 | Invoer | invoer | Wat er van buiten binnenkomt | munt, duw, kort, lang | `open` |
 | Overgang | overgang | Toestand plus invoer geeft de volgende toestand: één vakje in de tabel | `dicht` en munt geeft `open` | Een toestand zelf |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een toestand is een gebeurtenis | Noemt "munt" een toestand | Zeg steeds: de rij is de toestand, de kolom de invoer | Wijs rij en kolom in de tabel aan | [Pasupathi e.a. (2022)](https://doi.org/10.4204/EPTCS.363.8), §5.2 |
 
 ## Materiaal
 

@@ -184,7 +184,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een sleutelpaar is twee gedeelde sleutels | Moment 2, antwoord B | Bij slide 4 klik 5 zeggen: een paar hoort bij één persoon | Slide 4, klik 5: een paar hoort bij één persoon, het slot is openbaar | [Garcia en Modesti (2024)](https://arxiv.org/abs/2411.17926), §2.3, blz. 8; [Whitten en Tygar (1999)](https://www.andrew.cmu.edu/course/18-330/2022s/reading/Why_Johnny_Cant_Encrypt.pdf), testresultaten, onderdeel 'Figuring out the correct key to encrypt with' |
+| Een sleutelpaar is twee gedeelde sleutels | Moment 2, antwoord B | Bij slide 4 klik 5 zeggen: een paar hoort bij één persoon | Slide 4, klik 5: een paar hoort bij één persoon, het slot is openbaar | [Garcia en Modesti (2024)](https://doi.org/10.3390/electronics13234660), §2.3, blz. 8 (arXiv-versie); [Whitten en Tygar (1999)](https://www.andrew.cmu.edu/course/18-330/2022s/reading/Why_Johnny_Cant_Encrypt.pdf), testresultaten, onderdeel 'Figuring out the correct key to encrypt with' |
+| Een sleutelpaar maakt alles veilig | "Dan is het klaar" | Bij elke keuze de grens hardop zeggen (slide 14) | Hoe weet je dat het slot van die persoon is? (N2.3) | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.1; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.1 |
 
 ## Materiaal
 

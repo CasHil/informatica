@@ -168,7 +168,9 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid 
 | Variabele beloning | Een beloning waarvan je vooraf niet weet of en wanneer hij komt | Soms een verrassend waterfeitje | Elke dag een ster |
 | Investering | Wat je erin stopt en wat blijft als jij stopt | Je reeks, routes en records | Een confetti-animatie (een beloning) |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een gewoonte vormt zich bij iedereen even snel | "Dan kun je iedereen verslaven" | Slide 9: zeg "ik verwacht" | Het werkt niet bij iedereen even sterk | [Lally e.a. (2009)](https://doi.org/10.1002/ejsp.674), samenvatting |
 
 ## Materiaal
 

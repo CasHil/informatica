@@ -177,6 +177,8 @@ Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. W
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Steeds de kortste kant geeft de kortste route | Kiest op slide 3 steeds de kleinste kant | Eerst zelf laten zoeken | Slide 4: 14 tegen 11; opdracht 2c: 27 tegen 12 | [Ginat (2003)](https://www.tau.ac.il/~csedu/greedy_trap.pdf), §1 |
+| Een afstand die je hebt opgeschreven, verbeter je niet meer | Verbetert D niet bij klik 5 | Zeg bij klik 1 dat een afstand nog kan verbeteren | Pas als hij vastligt, is hij definitief | [Tilanterä e.a. (2024)](https://doi.org/10.1145/3632620.3671096), §4.5 |
+| Je kijkt alleen naar de buren van de knoop die net vastligt, niet naar alle afstanden in de tabel | Zet de buur met de kleinste kant vast | Zeg op slide 6 het verschil met slide 4 | De kleinste afstand in de tabel, niet het kleinste gewicht | [Tilanterä e.a. (2024)](https://doi.org/10.1145/3632620.3671096), §4.2 |
 
 ## Materiaal
 

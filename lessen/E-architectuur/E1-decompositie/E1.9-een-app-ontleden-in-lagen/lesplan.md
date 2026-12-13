@@ -172,7 +172,9 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … 
 | Laag | laag | Fysiek, logisch of toepassing | het besturingssysteem in de logische laag | de vier netwerklagen van E1.6 |
 | Interactie | praten met de buren | Een laag vraagt alleen de laag eronder of erboven | de app vraagt het besturingssysteem | de app bedient de wifi-chip zelf |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De server is één centrale computer | Zet "de server" in één cel | Laat de server apart zien (slide 7, klik 2) | Ook de server heeft drie lagen | [Brom e.a. (2023)](https://doi.org/10.1007/s10639-023-11775-9), §4.5 A (123 van de 308 leerlingen van 12 tot 16 jaar: webpagina's staan op één centrale computer) |
 
 ## Materiaal
 

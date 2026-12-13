@@ -192,6 +192,7 @@ Noteer na de les per vraag het percentage goed. Wie vraag 1 fout heeft, maakt op
 | --- | --- | --- | --- | --- |
 | Er is één beste structuur | Zegt "de boom, want die is het snelst" | Laat bij de duels eerst de winnaar voorspellen | Duel 2: de boom kan het niet, de rij wint | [Zingaro e.a. (2018)](https://doi.org/10.1145/3230977.3231005), §4.5.1 |
 | Een boom is altijd beter | Kiest de boom bij het toernooi (moment 4) | Vraag bij elk geval eerst de vorm, dan de bewerking | Slide 13: bij een kleine n beslist de elegantie | [Zingaro e.a. (2018)](https://doi.org/10.1145/3230977.3231005), §4.5.1 |
+| Alle structuren werken, dus de keuze maakt niet uit | Kiest zonder reden | Laat bij moment 4 één woord waarom zeggen | Elegant is een eis: past bij de vorm, korte code, weinig fouten | [Zingaro e.a. (2018)](https://doi.org/10.1145/3230977.3231005), §4.5.3 en §4.6.1 |
 
 ## Materiaal
 

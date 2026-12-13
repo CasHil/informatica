@@ -167,7 +167,9 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 ook hoe vaak er e
 | Effect | Wat een ontwerpkeuze met je doet: een gevoel of reactie | Je voelt je even beloond | "Leuk" of "irritant" (een oordeel) |
 | Verwacht effect | Het effect dat de ontwerper bij een groep verwacht, nog niet getoetst | "Ik verwacht dat beginners zich beloond voelen" | "Iedereen wordt hier blij van" |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een mooi ontwerp is een goed ontwerp | De leerling noemt alleen kleur en plaatjes | Slide 5: eerst de bruikbaarheid vergelijken | Slide 11: wat past bij het doel? | [Tractinsky e.a. (2000)](https://www.ise.bgu.ac.il/faculty/noam/research/aesthetics.html), samenvatting (doi 10.1016/S0953-5438(00)00031-X) |
 
 ## Materiaal
 

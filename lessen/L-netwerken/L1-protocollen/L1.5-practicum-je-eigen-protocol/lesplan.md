@@ -175,7 +175,9 @@ Noteer na de les per vraag het percentage goed. Antwoorden als "het kanaal is sl
 | Venster | Hoeveel pakketjes de zender per ronde mag sturen | Venster 4: hoogstens vier per ronde | Het aantal plekken in de rij van de router |
 | Time-out | Hoeveel rondes de zender wacht voor hij opnieuw stuurt | Time-out 3 op "ver weg" | De duur van de hele test |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Als het een paar keer goed gaat, klopt het protocol | Stopt na één test | De test draait twintig keer (slide 5 en 9) | De test draait twintig keer; een protocol dat te vroeg klaar zegt, haalt 14 van 20 | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §IV-B, bewering 4 (Kolikant: 50% van de leerlingen: "het werkt als ik het een paar keer heb gedraaid") |
 
 ## Materiaal
 

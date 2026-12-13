@@ -189,7 +189,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "eve
 | Wissel | wissel | Twee kaarten van plek ruilen | 7 > 2? Ja: wissel | Een kaart die al goed ligt |
 | Beste en ergste geval | beste geval, ergste geval | De rij waarop het algoritme het minste of het meeste werk heeft | Gesorteerd en omgekeerd bij insertion sort | Het gemiddelde |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een algoritme doet bij n getallen altijd evenveel werk (beste en ergste geval zijn gelijk) | Moment 3, C; "even snel" op het exit-ticket | Laat slide 8 en 9 eerst voorspellen | Slide 8 en 9 naast elkaar: 7 tegen 28 | [Farghally (2016)](http://hdl.handle.net/10919/73539), §4.3, M17 en tabel 4.9 |
 
 ## Materiaal
 

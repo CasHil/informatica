@@ -187,8 +187,8 @@ Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "l
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Je beoordeelt een model aan de fout op de trainingsdata | Moment 4, B | Vraag bij elke tabel eerst naar de testfout | Slide 4, klik 2 en 5: Daan scoort 0 en verliest | [Valdenegro-Toro en Sabatelli (2022, preprint)](https://arxiv.org/abs/2209.03032), §3, tabel 1 |
-| Een model dat beter scoort, begrijpt het beter | Zegt "Noor snapt het" | Zeg zelf "het model scoort", niet "het begrijpt" | Noor is een lijn met twee knoppen | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
+| Je beoordeelt een model aan de fout op de trainingsdata | Moment 4, B | Vraag bij elke tabel eerst naar de testfout | Slide 4, klik 2 en 5: Daan scoort 0 en verliest | [Valdenegro-Toro en Sabatelli (2023)](https://proceedings.mlr.press/v207/valdenegro-toro23a.html), §3, tabel 1 |
+| Een model dat beter scoort, begrijpt het beter | Zegt "Noor snapt het" | Zeg zelf "het model scoort", niet "het begrijpt" | Noor is een lijn met twee knoppen | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 |
 
 ## Materiaal
 

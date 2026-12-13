@@ -170,6 +170,7 @@ Na de les: vraag 1 goed … %, alleen "een afspraak" … %. Vraag 2 goed … %, 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een protocol is een programma of een apparaat (HTTP of FTP is het programma zelf) | "HTTP is een programma" | Zeg bij protocol altijd "afspraak" | Een protocol is een afspraak; het programma volgt de afspraak | [San Martín e.a. (2025)](https://arxiv.org/abs/2508.16770), tabel 4, rij Application Layer |
+| De computer raadt wat je bedoelt, ook zonder afspraak (een slimme computer begrijpt een bericht) | Antwoord A op slide 2, of "dat raadt hij wel" | Laat ronde 1 spelen voordat je iets zegt | Ronde 1: de slimme buur kon het briefje niet lezen | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 2 (Pea, 1986) en nr. 7 (du Boulay, 1986) |
 
 ## Materiaal
 

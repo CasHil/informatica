@@ -178,6 +178,7 @@ Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn
 | Onveilig gedrag komt doordat mensen dom of onvoorzichtig zijn | "Dat zou mij niet gebeuren" | Op slide 5 vragen wie er dom is | De kans hoort bij de situatie (haast, vermoeidheid), niet bij domheid | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 42 |
 | Strengere regels lossen een omweg op | B bij moment 4, opdracht 2d | Bij elke omweg eerst vragen waarom iemand het doet | Maak de veilige weg makkelijker | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 43 en 45 |
 | Wie fouten bestraft, krijgt minder fouten | C bij moment 4 | Over de oorzaak praten, niet over schuld | Mensen melden dan geen fouten meer (F4.1) | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 45 |
+| Een goede medewerker trapt er niet in | 5% of 25% bij slide 3 | Eerst laten gokken, dan pas de som | Slide 4: acht keer dezelfde 5%, en het grote bedrijf gaat elke keer mis | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.9; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.4 |
 
 ## Materiaal
 

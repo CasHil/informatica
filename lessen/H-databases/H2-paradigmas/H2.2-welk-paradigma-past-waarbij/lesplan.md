@@ -177,7 +177,10 @@ Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed
 | Hetzelfde gegeven op meer dan één plek | kopie | Een gegeven dat je overal moet bijhouden | Eva Lind in twee documenten | Eva Lind één keer in de tabel `auteurs` |
 | Twee plekken die iets anders zeggen over hetzelfde | tegenspraak | Het gevolg van een vergeten kopie | Eén keer Eva Lind en één keer Eva Dekker | Twee personen met dezelfde naam |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Kopieën zijn niet erg (bij een document hoef je geen kopieën te vermijden) | D bij controle 1 | Slide 3 en 4: de klas telt op hoeveel plekken Eva Lind verandert | Slide 8: een vergeten kopie geeft een tegenspraak die niemand ziet | [Peltola e.a. (2026)](https://doi.org/10.1145/3803400.3809335), tabel 1 en 2 (studenten noemen "no need to avoid redundancy" als reden dat het ontwerp van een documentdatabase en een kolommendatabase makkelijk is) |
+| Tabellen passen altijd, want dat ben je gewend | "Tabellen zijn beter" of "documenten zijn modern" | De drie vragen op slide 14 en 15, bij elke situatie opnieuw | Slide 4 en 5: de tabel wint bij wijzigen, het document bij lezen | [Peltola e.a. (2026)](https://doi.org/10.1145/3803400.3809335), tabel 1 (de meest genoemde moeilijkheid bij het ontwerpen van een documentdatabase: "I am accustomed to relational database design", 25 van 68 studenten) |
 
 ## Materiaal
 

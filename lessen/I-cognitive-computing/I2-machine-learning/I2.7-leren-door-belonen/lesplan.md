@@ -178,7 +178,9 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,44 … %, 0,50 of 1,00 … % (stapje v
 
 ## Misconcepties
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een systeem dat leert, heeft de kennis al in zich (het weet al wat goed is) | "Ik pak gewoon de beste" bij 1c | Zeg bij het spel niets over welke automaat goed is | Slide 5: je kreeg alleen munten | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.3 (leerlingen zien AI als een machine met vooraf geïnstalleerde kennis: "AI is not learnt knowledge") |
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |

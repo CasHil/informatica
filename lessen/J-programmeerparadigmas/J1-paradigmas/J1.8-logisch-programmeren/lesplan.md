@@ -184,7 +184,9 @@ Na de les: vraag 2 goed … %, `ouder(X, Y), ouder(Z, daan)` … %, anders … %
 
 ## Misconcepties
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een doel (een patroon in de vraag) en een feit of regel zijn hetzelfde | Moment 1b, ja | Speel op slide 6 de computer: bij elk gat "past" of "past niet" | Slide 6, klik 1: een feit is waar, een vraag zoekt | [Mulholland (1995)](https://www.ppig.org/files/1995-PPIG-7th-Mulholland.pdf), tabel 3 (CGM: beginners halen een regel en het bijbehorende doel door elkaar) |
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |

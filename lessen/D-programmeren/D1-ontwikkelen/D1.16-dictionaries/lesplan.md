@@ -195,7 +195,7 @@ Na de les: vraag 1 goed … %, twee keer Sam … %. Vraag 2: `KeyError` met `in`
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een dictionary werkt als een lijst, met indexen | `cijfers[0]`; moment 2, D | Zet op slide 7 `namen[2]` naast `cijfers["Daan"]` | Op het laatje staat een sleutel, geen nummer; opdracht 2e | [Stansbury (2015)](https://doi.org/10.1145/2676723.2691937), samenvatting |
+| Een dictionary werkt als een lijst, met indexen | `cijfers[0]`; moment 2, D | Zet op slide 7 `namen[2]` naast `cijfers["Daan"]` | Op het laatje staat een sleutel, geen nummer; opdracht 2e | [Stansbury (2015)](https://doi.org/10.1145/2676723.2691937), samenvatting; [Bart e.a. (2020)](https://ceur-ws.org/Vol-2734/paper8.pdf), §5.4 |
 | Een ontbrekende sleutel heeft vanzelf een beginwaarde (0) | Moment 4, B | Laat slide 11 eerst voorspellen | Slide 11, klik 2: een `KeyError` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 10 |
 
 ## Materiaal

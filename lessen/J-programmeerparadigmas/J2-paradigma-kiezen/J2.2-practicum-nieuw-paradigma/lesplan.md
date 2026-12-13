@@ -172,7 +172,7 @@ Na de les: vraag 3 met reden … %, "beter" zonder reden … %. Is minder dan 80
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Klopt de uitvoer bij gewone invoer, dan klopt alles | "Het geeft hetzelfde" na één proef | Slide 3 (Yara op de grens) | Het vangnet moet de grensgevallen bevatten | [Bijlsma e.a. (2021, preprint)](https://arxiv.org/abs/2102.09368), §V.B.1a (Happy path testing) |
+| Klopt de uitvoer bij gewone invoer, dan klopt alles | "Het geeft hetzelfde" na één proef | Slide 3 (Yara op de grens) | Het vangnet moet de grensgevallen bevatten | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §V.B.1a (Happy path testing), zoals genummerd in de [arXiv-versie](https://arxiv.org/abs/2102.09368) |
 | Een klasse is een dictionary in een andere vorm | Zet functies zonder methoden in een klasse | Vraag bij het voordoen welke gegevens bij welk gedrag horen | Dezelfde vraag, bij de eigen code | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 143 (Holland e.a., 1997) |
 
 ## Materiaal

@@ -176,6 +176,7 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een mens erbij maakt het menselijk | Moment 1, A of C | Vraag bij slide 7: "Kan die mens afwijken?" | Lijn 2: de stempel van 3 seconden | [Green (2022)](https://doi.org/10.1016/j.clsr.2022.105681), §4.2.1 en het gedeelte over automation bias |
+| Een systeem mag nooit beslissen | "Dat mag helemaal niet" | Noem artikel 22 als recht met voorwaarden | Sommige besluiten mogen, met waarborgen | [Kaushik e.a. (2021)](https://www.usenix.org/conference/soups2021/presentation/kaushik), §4.1.1 |
 
 ## Materiaal
 

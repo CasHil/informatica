@@ -175,7 +175,6 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, "heel snel" of "heel groot" �
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Elke n erbij telt een vast aantal op | Moment 4, B | Laat eerst voorspellen op slide 6 | De verdubbelrij op het bord | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
-| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Bij slide 14 | Laat de tijdmuur zien voor de snellere computer ter sprake komt | 1000 keer sneller is maar 10 erbij (opdracht 3c) | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
 
 ## Materiaal
 

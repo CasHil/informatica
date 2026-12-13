@@ -160,7 +160,7 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een naam wijst één exemplaar aan, dus de naam is een goede sleutel | Onderstreept de naam | Opdracht 1 (drie keer Sam): zeg niets over sleutels en laat de klas zelf een combinatie of een nummer proberen | "Kunnen twee dingen dezelfde naam hebben?" (de drie Sams) | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 en 72 (Holland e.a., 1997; Sajaniemi e.a., 2008) |
+| Een naam of nummer dat in het voorbeeld uniek lijkt, is een goede sleutel | Onderstreept de naam | Opdracht 1 (drie keer Sam): zeg niets over sleutels en laat de klas zelf een combinatie of een nummer proberen | "Kunnen twee dingen dezelfde naam hebben?" (de drie Sams) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 7 (§3.1) |
 | Het getal staat bij het kader waar je vandaan komt | B bij controle 2, A bij controle 4 | Slide 9: het getal staat bij het kader waar je naartoe kijkt, niet waar je vandaan komt | "Bij één lid, hoeveel teams?" Het antwoord staat bij Team | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 5 (§3.1) |
 | "Betaald" hoort bij één kant | Zet "betaald" bij Lid | Slide 17: lid en toernooi is veel-op-veel, en daar hoort "betaald" bij; dat lossen jullie op in H1.3 | Het hoort bij lid en toernooi samen (H1.3) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
 

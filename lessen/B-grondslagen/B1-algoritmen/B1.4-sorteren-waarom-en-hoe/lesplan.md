@@ -198,7 +198,9 @@ Doel 3 zag je bij moment 4. Na de les: vraag 1 goed … %, `1 6 4 7 3` … %, `1
 | Wissel | wissel | Twee kaarten van plek ruilen, met een hulpvakje | Regel 4 tot en met 6 van `sorteer` | Een kaart overschrijven |
 | Gesorteerd deel | gesorteerd deel | De plekken links van de grenslijn, die niet meer veranderen | Plek 0 na ronde 1 | De hele rij na ronde 1 |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een toekenning werkt twee kanten op: `a = b` ruilt a en b | Een kaart dubbel of weg | Haal de wisselpuzzel van D1.2 op | Zonder hulpvakje ben je er een kwijt | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 12 (Sleeman e.a., 1986) |
 
 ## Materiaal
 

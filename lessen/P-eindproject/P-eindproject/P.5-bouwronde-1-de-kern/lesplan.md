@@ -200,7 +200,8 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Delen is hetzelfde als vastleggen | De ander mist het bestand na ophalen | Slide 13 | Vastleggen is voor jezelf, delen voor de groep | [Bucher e.a. (2026)](https://arxiv.org/abs/2602.19714), inleiding |
+| Delen is hetzelfde als vastleggen | De ander mist het bestand na ophalen | Slide 13 | Vastleggen is voor jezelf, delen voor de groep | [Bucher e.a. (2026)](https://doi.org/10.1145/3772318.3791254), inleiding |
+| Zelf controleren is genoeg (de bouwer is optimistisch over zijn eigen code) | De bouwer controleert zelf | Slide 7, klik 3 | Wie het bouwde, ziet wat hij verwacht | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. VIII-A, punt 3 |
 
 ## Materiaal
 

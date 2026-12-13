@@ -190,6 +190,7 @@ Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een schets toont alleen het geval dat goed gaat | Geen antwoord op de derde vraag | Slide 9: de derde vraag heeft een eigen klik | "Wat als ik 7 typ?" | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. II, slot |
+| `print` is wat een functie teruggeeft (scherm en geheugen door elkaar) | "Eruit: print" | Slide 7: eruit zegt het soort | D1.11: print laat zien, return geeft terug | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 43 en nr. 158 |
 
 ## Materiaal
 

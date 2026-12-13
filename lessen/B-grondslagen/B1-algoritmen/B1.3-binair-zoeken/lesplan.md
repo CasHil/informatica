@@ -188,7 +188,9 @@ Na de les: vraag 1 goed … %. Vraag 2: 7 … %, 6 … %, 50 … %, 100 … %, a
 | Midden | midden | De index halverwege het stuk dat nog over is | `laag` = 0 en `hoog` = 9 geeft index 4 | Het gemiddelde van de getallen |
 | Ergste geval | ergste geval | Het grootste aantal vergelijkingen dat je ooit nodig hebt | 7 bij 100 getallen | Het getal meteen in ronde 1 vinden |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een lus kost altijd even veel als de lijst lang is: twee keer zo lang is twee keer zoveel werk | Moment 5, C | Laat slide 13 eerst voorspellen | Van 1000 naar 1 miljoen is 10 erbij | [Farghally (2016)](http://hdl.handle.net/10919/73539), §4.3, M15 en tabel 4.9 |
 
 ## Materiaal
 

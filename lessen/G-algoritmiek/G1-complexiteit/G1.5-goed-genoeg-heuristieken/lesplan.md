@@ -197,7 +197,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | "Gewoon een snellere computer" | Slide 2: tien erbij is 1000 keer zoveel | Slide 2 en 9 nog eens | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
+| De gulzige regel geeft de beste oplossing | "Dit is dus de beste ronde" | Noem op slide 6 dat de beste 21,8 is | Slide 10; opdracht 3d: 30,5 vanaf H | [Ginat (2003)](https://doi.org/10.1145/611892.611920), samenvatting (studenten grijpen herhaaldelijk naar intuïtieve maar onjuiste gulzige oplossingen) |
 
 ## Materiaal
 

@@ -172,7 +172,7 @@ Na de les: vraag 1: 0 … %, −1 … %, anders … %. Vraag 2 goed … %. Vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een neuron denkt of begrijpt iets | Zegt "het neuron weet dat …" | Zeg zelf "het telt op en vergelijkt" | Slide 7: optellen en vergelijken met 0 | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
+| Een neuron denkt of begrijpt iets | Zegt "het neuron weet dat …" | Zeg zelf "het telt op en vergelijkt" | Slide 7: optellen en vergelijken met 0 | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 |
 
 ## Materiaal
 

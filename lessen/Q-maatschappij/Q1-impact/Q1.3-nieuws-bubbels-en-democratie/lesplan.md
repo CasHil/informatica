@@ -158,6 +158,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verli
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Filterbubbels zijn bewezen | A bij de ophaalvraag | Slide 2 | F2.2: een claim waar onderzoekers het over oneens zijn | [Zuiderveen Borgesius e.a. (2016)](https://doi.org/10.14763/2016.1.401), samenvatting en conclusie |
+| Nepnieuws is altijd opzet | "Wie dat deelt, wil misleiden" | Noem het verschil bij slide 12 | Misinformatie is per ongeluk, desinformatie met opzet (opdracht 5c) | [Wardle en Derakhshan (2017)](https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c), blz. 5 |
 
 ## Materiaal
 

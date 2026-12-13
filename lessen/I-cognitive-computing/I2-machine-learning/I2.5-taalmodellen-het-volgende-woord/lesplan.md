@@ -174,8 +174,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een taalmodel zoekt het antwoord op | Moment 4, A | Zeg op slide 6 dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | [Shoufan en Esmaeil (2026, preprint)](https://arxiv.org/abs/2602.17671), §4.3 (Search-Engine Model); [Sadidi en Prestel (2024, preprint)](https://arxiv.org/abs/2410.01354), onderdeel D |
-| Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Zeg op slide 9 dat het model alleen het laatste woord ziet | Slide 9, klik 4: na "op de" is de tabel weer dezelfde | [Sadidi en Prestel (2024, preprint)](https://arxiv.org/abs/2410.01354), onderdeel D; [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
+| Een taalmodel zoekt het antwoord op | Moment 4, A | Zeg op slide 6 dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | [Shoufan en Esmaeil (2026, preprint)](https://arxiv.org/abs/2602.17671), §4.3 (Search-Engine Model); [Sadidi en Prestel (2025)](https://doi.org/10.1007/s44217-025-01071-8), onderdeel D "Students' interpretation of ChatGPT's functionality" (in de arXiv-versie) |
+| Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Zeg op slide 9 dat het model alleen het laatste woord ziet | Slide 9, klik 4: na "op de" is de tabel weer dezelfde | [Sadidi en Prestel (2025)](https://doi.org/10.1007/s44217-025-01071-8), onderdeel D "Students' interpretation of ChatGPT's functionality" (in de arXiv-versie); [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 |
 
 ## Materiaal
 

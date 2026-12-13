@@ -180,7 +180,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1: begin de
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Bij een handtekening werken de sleutels zoals bij versleutelen | Moment 2, antwoord B | Op slide 8 klik 0 hangslot en handtekening naast elkaar | Bij het slot sluit iedereen af, bij de handtekening opent iedereen | [Garcia en Modesti (2024)](https://arxiv.org/abs/2411.17926), §2.3, blz. 8–9 |
+| Bij een handtekening werken de sleutels zoals bij versleutelen | Moment 2, antwoord B | Op slide 8 klik 0 hangslot en handtekening naast elkaar | Bij het slot sluit iedereen af, bij de handtekening opent iedereen | [Garcia en Modesti (2024)](https://doi.org/10.3390/electronics13234660), §2.3, blz. 8–9 (arXiv-versie) |
 | Een certificaat zegt dat de site eerlijk is | "Het slotje, dus kan ik betalen" | Bij slide 10 zeggen dat het slotje de naam bewijst | Opdracht 4e: ook een oplichter krijgt een certificaat voor zijn eigen naam | [Von Zezschwitz e.a. (2022)](https://research.google/pubs/it-builds-trust-with-the-customers-exploring-user-perceptions-of-the-padlock-icon-in-browser-ui/), samenvatting en §IV-A |
 
 ## Materiaal

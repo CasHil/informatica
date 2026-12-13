@@ -199,7 +199,10 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 | Eis | eis | Een zin die begint met "Het programma" en die je kunt testen | "Het programma zegt hoeveel spullen één persoon heeft" | "Het moet leuk zijn" |
 | Uitbreiding | uitbreiding | Iets wat erbij kan nadat de kern werkt | Bewaren in een bestand | Een spul toevoegen |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Wie eerst moet plannen, is slecht in programmeren | "Mogen we al beginnen?" | Slide 6: mijlpaal 1 is het ontwerp | Slide 7: de docent ontwerpt zelf hardop; "Dit blad is mijn bouwtekening" | [Gorson en O'Rourke (2020)](https://doi.org/10.1145/3372782.3406273), samenvatting ("spending time planning"); [Milliken e.a. (2021)](https://doi.org/10.1145/3408877.3432552), samenvatting |
+| `print` en `return` zijn hetzelfde | Schrijft bij "eruit" overal `print`; exit-ticket vraag 2 | Slide 7, klik 4: uit `toon_lijst` komt niets | Vraag: "Wat kan het hoofdprogramma met die uitkomst doen?" (D1.11); D1.23 begint met een functiekaart | [Bart e.a. (2020)](https://ceur-ws.org/Vol-2734/paper8.pdf), §5.5 (Return/Print) |
 
 ## Materiaal
 

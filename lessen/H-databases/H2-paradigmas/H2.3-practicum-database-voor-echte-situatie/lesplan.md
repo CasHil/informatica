@@ -214,7 +214,9 @@ Na de les: vraag 1 goed … %, verwijzing in `klanten` … %. Vraag 2 goed … %
 | De tabellen die een vraag nodig heeft | pad | De tabellen in volgorde, met een verwijzing tussen elke twee | reparaties, vrijwilligers, tafels | Alle tabellen van het model |
 | Een tabel die twee andere koppelt | tussentabel | Een tabel met twee verwijzingen en de gegevens van de combinatie | `reparaties` tussen bezoekers en vrijwilligers | Een tabel met één verwijzing |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Elk feit mag in elke tabel (je weet niet in welke tabel een gegeven hoort, vooral bij een gegeven van een koppeling) | De tafel ook in `reparaties` | Vraag bij het aftekenen: "Waarom staat de tafel niet bij de reparatie?" (mijlpaal 1) | "Staat dit feit al ergens anders?" (H1.4) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (16–33% van 200 studenten zet gegevens van een verband in de verkeerde tabel of kiest een verkeerd schema) |
 
 ## Materiaal
 

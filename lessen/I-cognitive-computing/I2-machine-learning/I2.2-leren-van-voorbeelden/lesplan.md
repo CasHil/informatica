@@ -182,7 +182,7 @@ Na de les: vraag 1: 2 … %, 0 … %, anders … %. Vraag 2 goed … %. Vraag 3:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer begrijpt het verband | Noemt de computer slim | Zeg "hij probeert", niet "hij snapt" | Slide 12: 1281 keer een fout uitrekenen | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
+| De computer begrijpt het verband | Noemt de computer slim | Zeg "hij probeert", niet "hij snapt" | Slide 12: 1281 keer een fout uitrekenen | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 |
 | De beste lijn gaat door alle punten, of door zoveel mogelijk punten | Tekent een zigzag bij opdracht 1 | Laat eerst tekenen en vergelijken | Geen rechte lijn raakt alle acht stippen | [Casey (2015)](https://jse.amstat.org/v23n1/casey.pdf), §4.2, tabel 1, p. 10 |
 
 ## Materiaal

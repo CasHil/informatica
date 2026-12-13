@@ -173,8 +173,7 @@ Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Hoe vaak het gebeurt, bepaalt de ernst | Wat iedereen ziet, krijgt een 4 | Slide 10: drie vragen, niet één | Slide 12: lettertype (1) tegenover account wissen (4) | [Nielsen (1994)](https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/): de ernst is een combinatie van frequentie, impact en hardnekkigheid |
-| Eén beoordelaar is genoeg | Vindt vijf problemen en is klaar | Slide 5: niemand vond alle acht | Een groep vindt meer | [Moran en Gordon (2023)](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/): ieder individu mist een deel van de problemen, daarom drie tot vijf beoordelaars |
+| Eén beoordelaar is genoeg | Vindt vijf problemen en is klaar | Slide 5: niemand vond alle acht | Een groep vindt meer | [Hertzum, Molich en Jacobsen (2014)](https://doi.org/10.1080/0144929X.2013.783114), samenvatting (negen beoordelaars van dezelfde gebruikerssessies meldden gemiddeld 33% van alle gemelde problemen); [Moran en Gordon (2023)](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/): daarom drie tot vijf beoordelaars |
 
 ## Materiaal
 

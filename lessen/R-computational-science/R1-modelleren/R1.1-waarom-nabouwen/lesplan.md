@@ -194,8 +194,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een model is een maquette | Moment 1, nee; "Een kleine versie" (exit-ticket, vraag 1) | Eerst rekenen, dan pas het woord (slides 4 tot 7) | Slide 7: een model kan een som of tekening zijn | [Gobert e.a. (2010)](https://doi.org/10.1080/09500691003720671), schaal 'Models as Exact Replicas' |
-| Wat de computer uitrekent, is waar | Moment 6, A; −15 of 2017 zonder vraag geloven | Vraag bij jaar 8: "Wat betekent −15?" | De computer rekent de aannames door, niet de werkelijkheid | [Horváth en Verhoeff (2003)](https://doi.org/10.15388/infedu.2003.03), inleiding, citaat van Knuth |
-| `round` verandert het getal in het geheugen | Denkt dat er 140 staat, niet 140.0 | Slide 10, klik 13 | Alleen de uitvoer wordt afgerond | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 |
+| Wat de computer uitrekent, is waar (de computer laat geen onzin toe) | Moment 6, A; −15 of 2017 zonder vraag geloven | Vraag bij jaar 8: "Wat betekent −15?" | De computer rekent de aannames door, niet de werkelijkheid | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 4 |
+| `round` verandert het getal in het geheugen | Denkt dat er 140 staat, niet 140.0 | Slide 10, klik 13 | Alleen de uitvoer wordt afgerond | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 en nr. 158 |
 
 ## Materiaal
 

@@ -170,9 +170,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 | De eigen naam van een ding | adres (URI) | Een afgesproken naam die één ding aanwijst | `ex:utrecht` | De tekst "Utrecht" |
 | Tekst of getal zonder adres | waarde | Een eindpunt van een pijl dat geen ding is | `"Sam"` | `ex:rijnoord` |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Gelijke naam is gelijk ding | Tekent één Sam | Slide 5: de tekening met één Sam en vraag "Is de Sam van de school de trainer?" | Slide 5: de twee Sams, net als twee rijen met een eigen `leerling_id` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 (Holland e.a., 1997) |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

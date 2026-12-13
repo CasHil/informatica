@@ -202,8 +202,8 @@ Na de les: vraag 1 niet zeker … %, vraag 2 drie goede soorten … %, vraag 3 g
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Veel geslaagde tests betekent dat het klopt | Moment 1, A of D; "ja" op het exit-ticket | Slide 4: zes tests slagen, toch een fout | Slide 5: alles testen kan niet | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), samenvatting en §I |
-| Je test alleen het gewone geval; een randgeval is een rare of grote lijst | Noemt een lijst van 1000 getallen | Slide 9: zes vaste soorten | Een randlijst is een soort, geen grootte | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), inleiding |
+| Veel geslaagde tests betekent dat het klopt | Moment 1, A of D; "ja" op het exit-ticket | Slide 4: zes tests slagen, toch een fout | Slide 5: alles testen kan niet | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), samenvatting en §I |
+| Je test alleen het gewone geval; een randgeval is een rare of grote lijst | Noemt een lijst van 1000 getallen | Slide 9: zes vaste soorten | Een randlijst is een soort, geen grootte | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), inleiding |
 
 ## Materiaal
 

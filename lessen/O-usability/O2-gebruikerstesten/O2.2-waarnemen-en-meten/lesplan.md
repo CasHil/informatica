@@ -166,6 +166,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een SUS-score is een percentage | "72,5%" bij opdracht 3 | Slide 10: "score van 0 tot 100" | Het is een score, geen percentage | [Lewis (2018)](https://doi.org/10.1080/10447318.2018.1455307), §1.3, Scoring the SUS |
+| Een percentage bij vijf testers is netter | "80% slaagt" | Slide 8: "x van 5 testers" | Eén tester is al 20% | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 
 ## Materiaal
 

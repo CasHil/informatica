@@ -224,7 +224,7 @@ Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te te
 | Alles wat bij het spel hoort, moet in de lus | A bij moment 5; `randint` in het blok | Laat op slide 6 voorspellen waar de pijl heen gaat | Slide 6: wat één keer, wat steeds opnieuw? | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 8, 'Code inside a loop that does not belong there' |
 | Een vakje heeft al een beginwaarde voordat je het vult | NameError bij `while gok != geheim:` | Planvraag 2c vóór het typen | De vraag wordt al vóór de eerste gok gesteld | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 10; [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 4, 'Uninitialized variables' |
 | De voorwaarde zegt wanneer de lus stopt | `while gok == geheim:`; D op slide 2 | Lees de regel op slide 2 hardop | "Zolang … ga ik door" | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(a)(ii) |
-| Als het één keer werkt, werkt het | Ja bij moment 3; test alleen de goede gok | De testtabel vóór het aftekenen | Voor elke tak één test | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), §V.B (Test approaches) |
+| Als het één keer werkt, werkt het | Ja bij moment 3; test alleen de goede gok | De testtabel vóór het aftekenen | Voor elke tak één test | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 3 (lack of systematic testing) |
 
 ## Materiaal
 

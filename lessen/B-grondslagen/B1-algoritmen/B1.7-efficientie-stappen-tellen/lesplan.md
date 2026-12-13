@@ -179,7 +179,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 K … %, L … %. Wie
 | Lineaire groei | lineair | Twee keer zo groot n, twee keer zoveel stappen | Lineair zoeken: 500, 1000, 2000 | Binair zoeken: één stap erbij |
 | Kwadratische groei | kwadratisch | Twee keer zo groot n, vier keer zoveel stappen | Selection sort: 4950, ongeveer 19 800 | Merge sort: iets meer dan × 2 |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Twee keer zoveel getallen is altijd twee keer zoveel werk | Moment 1, B | Raadsel op slide 3 | Slide 7: twee keer zo breed en zo hoog | [Farghally (2016)](http://hdl.handle.net/10919/73539), §4.3, M12 en M15, tabel 4.9 |
 
 ## Materiaal
 

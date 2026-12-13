@@ -176,6 +176,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De beste kwaliteit wint altijd | Moment 2, A | Laat eerst voorspellen (slide 4) | Slide 5: even goede nummers, steeds een andere winnaar | [Salganik e.a. (2006)](https://doi.org/10.1126/science.1121066), samenvatting |
+| De hitlijst toont wat mensen mooi vinden | "Dat nummer is gewoon beter" | Zeg op slide 6 dat het een model is | Zonder zicht wint geen nummer groot: de teller is ook een oorzaak | [Salganik e.a. (2006)](https://doi.org/10.1126/science.1121066), samenvatting |
 
 ## Materiaal
 

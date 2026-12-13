@@ -178,7 +178,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Schrijven
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Informatica gaat over computers of alleen over programmeren | De woorden op slide 2 | Begin met een puzzel, niet met een apparaat (slide 4) | Slide 17: dezelfde vraag opnieuw; we gebruikten 50 minuten geen computer | [Hewner (2013)](https://doi.org/10.1145/2493394.2493414), §2.1 en §4.6.1 |
-| Een computer lost de puzzel op doordat hij slim is | Moment 6, ja; exit-ticket vraag 3 | Vraag op slide 14 eerst: "Moet de computer de puzzel snappen?" | Slide 14: vier domme stappen, heel vaak herhaald | [Sorva (2012)](https://drlabratory.github.io/training-course/uploads/2012/08/sorva-thesis-1.pdf), §3.4, over Pea (1986) |
+| Een computer lost de puzzel op doordat hij slim is | Moment 6, ja; exit-ticket vraag 3 | Vraag op slide 14 eerst: "Moet de computer de puzzel snappen?" | Slide 14: vier domme stappen, heel vaak herhaald | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), §3.4, over Pea (1986) |
 
 ## Materiaal
 

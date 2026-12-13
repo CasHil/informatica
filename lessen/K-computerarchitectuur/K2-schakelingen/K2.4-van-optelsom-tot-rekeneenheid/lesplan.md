@@ -183,7 +183,10 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: allebei goed … %, 
 | Opdrachtcode | opdrachtcode | Twee bits die kiezen welke uitkomst naar buiten gaat | 01 kiest AFTREK | De uitkomst zelf |
 | Nul-vlag | nul-vlag | Eén bit dat 1 is als de uitkomst 0000 is | AFTREK met A = B geeft 1 | De uitkomst 0000 zelf |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De vijfde bit hoort bij de uitkomst (de overdracht van de laatste kolom moet je ergens opslaan) | Moment 4, B | Zeg op slide 11 dat hij wegvalt | Vier bits: de vijfde valt weg (C4.3) | [Herman e.a. (2011)](https://doi.org/10.1080/08993408.2011.611712), §4.3 en §5.2 |
+| Negatieve getallen moet je apart behandelen: aftrekken heeft een eigen schakeling nodig | Gok "twee" bij slide 3 | Laat eerst gokken | Slide 4: 5 min 3 is 5 plus -3 | [Herman e.a. (2011)](https://doi.org/10.1080/08993408.2011.611712), §4.2.2 (proefpersoon 5) |
 
 ## Materiaal
 

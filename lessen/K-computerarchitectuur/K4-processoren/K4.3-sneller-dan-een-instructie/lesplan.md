@@ -178,9 +178,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie bij v
 | Klokslag | klokslag | De tijd van één stap van een instructie | Ophalen is één klokslag | Een hele instructie |
 | Kern | kern | Een volledige processor; een chip kan er meer hebben | Een chip met twee kernen | Een stukje van een programma |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Meer kernen is altijd sneller | Moment 3, A of D | Laat vóór klik 2 van slide 11 voorspellen wat tegelijk kan | Slide 11, klik 3: de keten A, C, E; opdracht 4e | [Rague (2010)](https://collections.lib.utah.edu/dl_files/86/f1/86f1865c926167424512a02a643a525ea18af3dd.pdf), hoofdstuk over de Perceptions of Parallelism Survey, kenmerk 2 ("An emphasis on processing time") |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -219,6 +219,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (zonder de factor … %), vraa
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Mijn schatting klopt (studenten onderschatten hoe lang een taak duurt) | Moment 2, D; exit-ticket vraag 2 zonder 1,5 | Slide 3 en 4 eerst zonder de factor | Slide 10; in P.9 vergelijken ze | [Yu e.a. (2026)](https://arxiv.org/abs/2611.05143), par. 2.1 |
+| Klaar is klaar als het werkt (met een paar voorbeelden) | Moment 3, A; afvinken zonder tests | Slide 12: waarom deze volgorde | D1.24: iets nieuws kan iets ouds breken | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. VIII-A, punt 3 |
 
 ## Materiaal
 

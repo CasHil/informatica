@@ -170,7 +170,8 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 2 op een regel zon
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een lus moet je minstens één keer nemen: de weg omheen vergeet je | Vergeet de weg omheen bij `*` | Wijs op slide 13 de weg boven digit aan | De weg omheen is de ster | [Schmellenkamp e.a. (2024)](https://arxiv.org/abs/2409.15043), §4.3 (P2) |
+| Een lus moet je minstens één keer nemen: de weg omheen vergeet je | Vergeet de weg omheen bij `*` | Wijs op slide 13 de weg boven digit aan | De weg omheen is de ster | [Schmellenkamp e.a. (2024)](https://doi.org/10.1145/3699538.3699540), §4.3 (P2) |
+| Een teken van de notatie (`+`) hoort bij het woord | Leest `"0"+` als "nul plus" | Lees op slide 12 `*` en `+` hardop als "nul of meer" en "een of meer" | Buiten aanhalingstekens betekent `+` één of meer keer | [Schmellenkamp e.a. (2024)](https://doi.org/10.1145/3699538.3699540), §4.1 (S1) |
 
 ## Materiaal
 

@@ -216,7 +216,9 @@ Alleen vwo heeft deze les; havo slaat hem over. De routes zijn het verschil binn
 | Ontbinden | ontbinden | Een getal schrijven als product van priemgetallen | 2491 is 47 maal 53 | 47 maal 53 uitrekenen |
 | Phi | phi | (p - 1) maal (q - 1), nodig om d te vinden | p = 5, q = 11 geeft phi = 40 | n = p maal q |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| RSA is onkraakbaar | Zegt het bij de afsluiting | De kanttekening bij slide 5 hardop zeggen | Delen tot het lukt kan sneller, maar niet snel genoeg voor 617 cijfers | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.1; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.1 |
 
 ## Materiaal
 

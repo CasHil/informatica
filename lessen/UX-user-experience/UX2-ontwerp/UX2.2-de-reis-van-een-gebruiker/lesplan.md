@@ -180,7 +180,9 @@ Noteer na de les per vraag het percentage goed, en bij vraag 3 hoe vaak er allee
 | Dalpunt | De stap met het laagste gevoel | Stap 4 bij gevoel 4, 3, 5, 2, 4 | De laatste of de moeilijkste stap |
 | Meetteken | Wat je in een test kunt zien of tellen | Het aantal tikken tot de bevestiging | "Ze vindt het fijner" |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Eén gevoelslijn geldt voor iedereen | "Iedereen voelt dit zo" | Slide 3: eerst alleen tekenen | De lijnen verschillen, maar zakken op dezelfde plek | [Chapman en Milham (2006)](https://quantuxbook.com/papers/Chapman-Milham-Personas-HFES2006-0139-0330.pdf), blz. 2 |
 
 ## Materiaal
 

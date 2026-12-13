@@ -178,7 +178,7 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een naam wijst één ding aan, dus een naam is een goede sleutel | "Wat als er twee Sams zijn?" | Slide 14: zeg vooraf dat elke naam hier maar één keer voorkomt en dat je in het echt een nummer kiest | Goed gezien: in het echt een nummer, zoals de bieb op slide 5 (klik 3) | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 en 72 (Holland e.a., 1997; Sajaniemi e.a., 2008) |
+| Een naam of nummer dat in het voorbeeld uniek lijkt, is een goede sleutel | "Wat als er twee Sams zijn?" | Slide 14: zeg vooraf dat elke naam hier maar één keer voorkomt en dat je in het echt een nummer kiest | Goed gezien: in het echt een nummer, zoals de bieb op slide 5 (klik 3) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 7 (§3.1) |
 
 ## Materiaal
 

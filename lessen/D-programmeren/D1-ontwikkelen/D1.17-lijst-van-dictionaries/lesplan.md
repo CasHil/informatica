@@ -203,7 +203,7 @@ Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, `dieren["naam"]` … %.
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De volgorde van de haken maakt niet uit (twee indexen achter elkaar) | Moment 6, B | Lees elke expressie van links naar rechts | Slide 7, klik 1 en 2 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 152 |
-| De lijst zelf heeft sleutels | `leerlingen["naam"]`; opdracht 3d | Lijst in het meervoud, kaart in het enkelvoud | "Welke van de twee is één kaart?" | [Stansbury (2015)](https://doi.org/10.1145/2676723.2691937), samenvatting |
+| Een lijst en een dictionary werken hetzelfde: de lijst zelf heeft sleutels | `leerlingen["naam"]`; opdracht 3d | Lijst in het meervoud, kaart in het enkelvoud | "Welke van de twee is één kaart?" | [Stansbury (2015)](https://doi.org/10.1145/2676723.2691937), samenvatting; [Bart e.a. (2020)](https://ceur-ws.org/Vol-2734/paper8.pdf), §5.4 |
 | `leerlingen[1]` is al een waarde | Moment 2; een naam of cijfer bij `leerlingen[2]` in opdracht 2a | Vraag eerst "welke kaart?", dan "welke sleutel?" | Slide 7, klik 1: de hele kaart licht op | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 151 |
 | De lusvariabele is een kopie van de kaart | Voorspelt bij 6a dat de lijst niet verandert | Havo verandert alleen via index en sleutel | Opdracht 6 (vwo); zeg tegen havo: "De lus krijgt de kaart zelf. Probeer het uit." | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 66 |
 

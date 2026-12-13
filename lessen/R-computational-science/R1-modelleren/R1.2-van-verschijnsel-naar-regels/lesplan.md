@@ -182,7 +182,8 @@ Na de les: vraag 1: 0,1 … %, 10 … % (omgekeerd gedeeld), anders … %. Vraag
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De daling per stap is steeds even groot (lineair denken) | Voorspelt 50 bij slide 3 | Eerst voorspellen, dan de kolommen | Slide 4, klik 1: de dalingen worden kleiner | [De Bock e.a. (2013)](https://doi.org/10.1007/s10763-013-9475-z), inleiding |
-| `round` verandert het geheugen | Denkt dat `temp` 52 is | Slide 12, klik 8: het geheugen toont 51.89 | Alleen de uitvoer wordt afgerond | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 |
+| Een regel uit metingen is precies (alleen punten die op de lijn vallen tellen) | "Het is precies 0,1" | Slide 4, klik 3: de metingen zijn afgerond | De factor is een schatting; 0,09 en 0,11 horen erbij | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), hoofdstuk 1, bevindingen over het 'point paradigm' |
+| `round` verandert het geheugen | Denkt dat `temp` 52 is | Slide 12, klik 8: het geheugen toont 51.89 | Alleen de uitvoer wordt afgerond | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 en nr. 158 |
 
 ## Materiaal
 

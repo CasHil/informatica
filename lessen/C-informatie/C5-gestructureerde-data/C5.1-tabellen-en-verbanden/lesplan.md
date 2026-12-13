@@ -160,7 +160,7 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een naam wijst één rij aan, dus een primaire sleutel is een naam | Kiest voornaam of titel | Laat bij slide 11 voorspellen: wat als er een tweede Sam komt? | Slide 11, klik 3 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 en 72 (Holland e.a., 1997; Sajaniemi e.a., 2008) |
+| Een naam of nummer dat in het voorbeeld uniek lijkt, is een goede primaire sleutel | Kiest voornaam of titel | Laat bij slide 11 voorspellen: wat als er een tweede Sam komt? | Slide 11, klik 3 | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 7 (§3.1) |
 
 ## Materiaal
 

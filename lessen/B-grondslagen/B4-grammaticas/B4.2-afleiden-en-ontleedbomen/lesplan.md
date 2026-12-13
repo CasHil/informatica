@@ -176,7 +176,9 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op overgeslagen 
 | Ontleedboom | ontleedboom | Een boom met een knoop per symbool; de bladeren geven het woord | De boom van 2+3*4 op slide 5 | Een rij tussenstanden |
 | Ontleden | ontleden | Van een woord een boom maken, of ontdekken dat dat niet kan | `2 + * 3`: geen boom | Een woord afleiden |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een afleidingsstap past de regel verkeerd toe: op de verkeerde plek of maar voor een deel | Moment 1, B of D | Jij doet de eerste drie stappen voor op het bord (slide 15) | Slide 8, klik 4 en 5: "Wat staat het meest links?" | [Schmellenkamp e.a. (2024)](https://doi.org/10.1145/3699538.3699540), §4.1 (S2) en §4.2 (C2) |
 
 ## Materiaal
 

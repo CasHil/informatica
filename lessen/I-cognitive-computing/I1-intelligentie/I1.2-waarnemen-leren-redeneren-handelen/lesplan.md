@@ -154,7 +154,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Misconcepties
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een systeem dat iets afleidt, denkt en begrijpt zoals een mens | Zegt "de ketel snapt dat het koud is" | Slide 12 en 13: de klas zegt bij elke functie het proces, niet "het weet" | Slide 13, klik 3: het besluit is een som (42 min 30 is 12) | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 (leerlingen uit het 5e en 6e leerjaar kennen AI menselijke gedachten, kennis en gevoelens toe) |
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |

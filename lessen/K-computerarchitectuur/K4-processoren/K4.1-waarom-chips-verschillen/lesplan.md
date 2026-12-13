@@ -171,9 +171,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 | Kloksnelheid | kloksnelheid (kort: klok) | Het aantal slagen per seconde van een kern | 2 GHz is twee miljard slagen | Het aantal kernen |
 | Instructieset | instructieset | De lijst instructies die een chip kent | `LAAD`, `TEL` en `MAAL` | Het programma zelf |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Meer kernen is altijd sneller | Moment 2, A | Laat ronde 2 en 3 eerst voorspellen | Ronde 3: de andere kernen wachten | [Rague (2010)](https://collections.lib.utah.edu/dl_files/86/f1/86f1865c926167424512a02a643a525ea18af3dd.pdf), hoofdstuk over de Perceptions of Parallelism Survey, kenmerk 2 ("An emphasis on processing time") |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

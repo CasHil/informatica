@@ -164,6 +164,7 @@ Vooruitblik (laatste minuut): "Aan het begin van de volgende les laat je zien da
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Het programma is goed als het draait en de uitkomst er redelijk uitziet (geen handrekening nodig) | Geen handrekening op papier | Slide 3: eerst zeggen wat kan kloppen | 294 draait ook zonder fout | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. IV-B, stelling 5, met cijfers van Kolikant (2005) |
+| Wat de uitkomst moet zijn, haal je uit het programma zelf, niet uit een controlefeit | Moment 1, ja; "Het programma geeft 55" in het exit-ticket | Slide 3: het feit kwam niet uit het programma | Een controlefeit weet je zonder het programma | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. VII-A en VIII-A, punt 1 |
 
 ## Materiaal
 

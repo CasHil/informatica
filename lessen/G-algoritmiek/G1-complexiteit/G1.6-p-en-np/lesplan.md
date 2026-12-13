@@ -174,11 +174,7 @@ Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, N
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| NP betekent "niet polynomiaal" of "heel moeilijk" | Moment 4; exit-ticket vraag 2 | Zeg het op slide 11 nadrukkelijk | NP is "snel te controleren", P ligt erbinnen | [Cook (z.j.)](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf), p. 2: "NP stands for nondeterministic polynomial time", gedefinieerd met een in polynomiale tijd te controleren relatie |
-| P en NP zijn twee losse hokjes | Moment 5, A | Slide 11: P ligt binnen NP | De cirkels nog eens | [Cook (z.j.)](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf), p. 2: "It is trivial to show that P ⊆ NP" |
-| Controleren en vinden zijn hetzelfde werk | Moment 3, A | Slide 4: Daans groep natellen | Daan hoeft niet alle groepen te proberen | [Cook (z.j.)](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf), p. 2: NP is de klasse met een in polynomiale tijd te controleren oplossing; de vraag "Does P = NP?" is of vinden even snel kan |
-| Niemand kent een snelle methode, dus die bestaat niet | "Het is bewezen dat het niet kan" | Slide 11, klik 3 | Slide 15: de vraag staat open | [Cook (z.j.)](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf), p. 2: "Problem Statement. Does P = NP?" (open vraag, Clay Mathematics Institute) |
-| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Moment 6, A | Slide 6: 60 getallen kosten 36 jaar | Tien getallen erbij is 1000 keer zoveel | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
+| 60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) | Slide 6: kiest "18 minuten" of "13 dagen" | Slide 6: de klas voorspelt eerst | Slide 6: 2⁶⁰ groepen, ongeveer 36 jaar; tien getallen erbij is 1000 keer zoveel | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
 
 ## Materiaal
 

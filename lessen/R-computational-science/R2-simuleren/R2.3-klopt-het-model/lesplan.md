@@ -183,7 +183,9 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 | Gemiddelde afwijking | gemiddelde afwijking | Het gemiddelde van de afwijkingen zonder teken | 1,9 graden bij factor 0,025 | De som met plus en min |
 | Afstellen | afstellen | De instelling kiezen met de kleinste gemiddelde afwijking | Factor 0,027 | Een nieuwe meting doen |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Of een model past, beoordeel je op het oog (het model dat er het mooist uitziet past het best) | Kiest op het oog op slide 3 | Eerst laten kiezen, dan het getal tonen | Slide 4: 5,1 is minder dan 6,1 | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), hoofdstuk 1, bevindingen over 'spread reasoning' |
 
 ## Materiaal
 

@@ -164,7 +164,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer snapt wat spam is | Zegt "het snapt het" | Zeg zelf "het telt", nooit "het weet" | Slide 9: het telt woorden | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
+| De computer snapt wat spam is | Zegt "het snapt het" | Zeg zelf "het telt", nooit "het weet" | Slide 9: het telt woorden | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 |
 
 ## Materiaal
 

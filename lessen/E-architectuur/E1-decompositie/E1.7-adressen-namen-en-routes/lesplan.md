@@ -185,7 +185,9 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "nee, alleen de volg
 | DNS | DNS | Het telefoonboek dat een naam omzet in een adres | school.example.nl wordt 192.0.2.40 | Het pakketje bezorgen |
 | Router | router | Leest het begin van het adres en zoekt in zijn tabel de volgende stap | R2 in het rollenspel | Sam of de server |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een bericht gaat rechtstreeks, of via één centraal punt, naar de ontvanger (niet via meerdere routers) | Vindt een andere weg vreemd | Laat voorspellen wat R1 doet (slide 15) | Slide 15 en opdracht 1d | [Brom e.a. (2023)](https://doi.org/10.1007/s10639-023-11775-9), §4.4 C (Resending / routing) |
 
 ## Materiaal
 

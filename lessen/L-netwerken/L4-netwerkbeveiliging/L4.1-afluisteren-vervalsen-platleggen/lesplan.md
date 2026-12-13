@@ -171,7 +171,9 @@ Noteer na de les per vraag het percentage goed. Is minder dan 80% vraag 1 goed, 
 | Tussenman | Een aanvaller tussen twee partijen die beide kanten speelt | Nep-wifi met de naam van het café | Een server die traag is door drukte |
 | Platleggen (DoS, DDoS) | Een server zoveel nepverzoeken sturen dat echte klanten wegvallen | 30 nepverzoeken naar een server die er 10 aankan | Een server die uitvalt door een stroomstoring |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Niemand kan een bericht onderweg lezen (het is privé, of er zit een wachtwoord op) | "Dan kan niemand het lezen" | Slide 6 zet L1.2 ernaast: de router leest alleen de koppen | Slide 6: dat is een afspraak, geen slot | [Kang e.a. (2015)](https://www.usenix.org/system/files/conference/soups2015/soups15-paper-kang.pdf), §4.2.2 |
 
 ## Materiaal
 

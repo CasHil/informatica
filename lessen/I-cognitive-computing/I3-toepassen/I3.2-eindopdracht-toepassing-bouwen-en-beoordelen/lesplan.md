@@ -187,7 +187,7 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een hoge score op de eigen voorbeelden is een goed model | Slide 2, A; een verslag met alleen "98%" | Slide 2: welke score meld je? | Slide 4: de test op andermans data en de verklaarde fouten | [Valdenegro-Toro en Sabatelli (2022, preprint)](https://arxiv.org/abs/2209.03032), §3, tabel 1 |
+| Een hoge score op de eigen voorbeelden is een goed model | Slide 2, A; een verslag met alleen "98%" | Slide 2: welke score meld je? | Slide 4: de test op andermans data en de verklaarde fouten | [Valdenegro-Toro en Sabatelli (2023)](https://proceedings.mlr.press/v207/valdenegro-toro23a.html), §3, tabel 1 |
 
 ## Materiaal
 

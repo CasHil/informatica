@@ -208,10 +208,11 @@ Na de les: vraag 1 b … %, a … %. Vraag 2 11 … %, 12 … %. Vraag 3 goed �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De laatste index is gelijk aan de lengte | B bij moment 2; `boodschappen[3]` bij opdracht 4 | Laat bij slide 9 voorspellen wat `cijfers[5]` doet | Slide 9, klik 3 tot en met 5 | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 9, 'Referencing data out of bounds' en tabel 8, 'Off by 1' |
-| De index en het element zijn hetzelfde | D bij moment 2; "het cijfer 3" voor `cijfers[3]` | Stel bij elke regel de twee vragen | Steeds die twee vragen | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 153 |
+| Het eerste element heeft index 1 | Voorspelt 7 op slide 4; A bij moment 1 | Laat slide 4 eerst voorspellen | Slide 7, klik 2: het eerste element is nul stappen ver | [Mazumder (2024)](https://ninercommons.charlotte.edu/record/2718), tabel 8.1 (MI4) |
+| De laatste index is gelijk aan de lengte | B bij moment 2; `boodschappen[3]` bij opdracht 4 | Laat bij slide 9 voorspellen wat `cijfers[5]` doet | Slide 9, klik 3 tot en met 5 | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 9, 'Referencing data out of bounds' en tabel 8, 'Off by 1'; [Mazumder (2024)](https://ninercommons.charlotte.edu/record/2718), tabel 8.1 (MI5) |
+| De index en het element zijn hetzelfde | D bij moment 2; "het cijfer 3" voor `cijfers[3]` | Stel bij elke regel de twee vragen | Steeds die twee vragen | [Mazumder (2024)](https://ninercommons.charlotte.edu/record/2718), tabel 8.1 (MI7) |
 | Een toekenning aan `lijst[i]` voegt een vakje toe | C bij moment 3; `scores[0] = 12` op een lege lijst | Slide 11: het vakje bestaat al | Een vakje erbij kan alleen met `append` | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 9, 'Indexing into empty' |
-| `q = p` maakt een tweede lijst | Verrast bij opdracht 6a | Laat 6a eerst voorspellen | Opdracht 6c: twee naamkaartjes aan één rij vakjes | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 66 en 67; [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §5.2.1 |
+| `q = p` maakt een tweede lijst | Verrast bij opdracht 6a | Laat 6a eerst voorspellen | Opdracht 6c: twee naamkaartjes aan één rij vakjes | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 66 en 67; [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §5.2.1; [Mazumder (2024)](https://ninercommons.charlotte.edu/record/2718), tabel 8.1 (MA3) |
 
 ## Materiaal
 

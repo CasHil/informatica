@@ -172,9 +172,10 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, begin N1.4
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als de code werkt, is hij goed genoeg (en dus veilig) | "Bij mij werkt het" | Eerst laten voorspellen wat `bestel(-3)` geeft (slide 4) | Slide 4: de code werkte ook, met -3 | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), blz. 1–2 |
-| Een gebruiker typt alleen wat hij moet typen | "Niemand typt dat" (moment 2) | Bij elke invoer de ongeldige gevallen uit D2.3 noemen | Voordoen: ook de lege naam breekt het programma | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), blz. 2 |
+| Als de code werkt, is hij goed genoeg (en dus veilig) | "Bij mij werkt het" | Eerst laten voorspellen wat `bestel(-3)` geeft (slide 4) | Slide 4: de code werkte ook, met -3 | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), blz. 1–2 (arXiv-versie) |
+| Een gebruiker typt alleen wat hij moet typen | "Niemand typt dat" (moment 2) | Bij elke invoer de ongeldige gevallen uit D2.3 noemen | Voordoen: ook de lege naam breekt het programma | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), blz. 2 (arXiv-versie) |
 | Een controle in de app is genoeg | Opdracht 5a | Vragen waar de app staat | De app staat bij de gebruiker: controleer ook op de server | [Sherman e.a. (2017)](https://arxiv.org/abs/1706.05092), §3, blz. 4 |
+| Aanvallers moeten slim zijn | "Dat is moeilijk" | De puntkomma-naam op slide 11 laten voorspellen | -3 intypen is niet moeilijk, een puntkomma in een naam ook niet | [Wash (2010)](http://www.rickwash.com/papers/rwash-homesec-soups10-final.pdf), §2.2.1 |
 
 ## Materiaal
 

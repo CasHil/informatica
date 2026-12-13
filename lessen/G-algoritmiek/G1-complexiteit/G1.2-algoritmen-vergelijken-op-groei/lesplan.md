@@ -167,7 +167,6 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kie
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | 2ⁿ groeit ongeveer zoals n² | Moment 3, D | Zet altijd twee waarden van n naast elkaar | n = 20: 400 tegen ruim een miljoen | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt sterk onderschat) |
-| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Bij slide 12 | Laat eerst voorspellen | 2ⁿ krijgt maar 10 erbij | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
 
 ## Materiaal
 

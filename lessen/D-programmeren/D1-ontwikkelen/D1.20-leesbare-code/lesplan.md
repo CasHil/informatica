@@ -198,7 +198,6 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 | --- | --- | --- | --- | --- |
 | De computer begrijpt de naam | "Het leesbare programma werkt beter" | Laat op slide 5 de uitvoer voorspellen | Verander `totaal` in `banaan`: het werkt nog | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 1 en 7; [McCauley e.a. (2008)](https://doi.org/10.1080/08993400802114581), uittreksel, voetnoot 1 (‘superbug’, p. 71) |
 | Commentaar herhaalt wat de regel doet (bij elke regel een zin) | Moment 3, A; commentaar bij elke regel | Toets elke optie: "weet ik nu iets nieuws?" | Opdracht 2 | [Niazi e.a. (2023)](https://doi.org/10.3390/a16010053), tabel 1 en samenvatting (categorie Literal) |
-| De volgorde in het bestand maakt niet uit | Hoofdprogramma boven de functies | Slide 13: Python leest van boven naar beneden | Moment 4 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 37 |
 
 ## Materiaal
 

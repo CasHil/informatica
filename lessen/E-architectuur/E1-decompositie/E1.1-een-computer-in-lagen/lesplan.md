@@ -177,7 +177,9 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 | Logische laag | logische laag | De software die de onderdelen aanstuurt | Android, het stuurprogramma van de printer | WhatsApp |
 | Toepassingslaag | toepassingslaag | De programma's waar de gebruiker zelf mee werkt | WhatsApp, een eigen Python-programma | De accu |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een app (software) en het apparaat waarop hij draait zijn niet uit elkaar te houden | Moment 1, A | Vraag steeds: kun je het aanraken? | Camera en camera-app naast elkaar op het bord | [Rücker (2020)](https://edoc.hu-berlin.de/items/f01e55b9-952b-46d6-9547-93f86db4ef88), blz. 144 (General discussion) |
 
 ## Materiaal
 

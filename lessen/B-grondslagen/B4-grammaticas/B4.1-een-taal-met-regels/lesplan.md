@@ -183,8 +183,8 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op afleidingen d
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Je vervangt meer dan één symbool per stap | Vervangt CIJFER en SOM tegelijk | Slide 11: één regel, één klik | Eén regel, één plek, één stap | [Schmellenkamp e.a. (2024)](https://arxiv.org/abs/2409.15043), §4.1 (S2) |
-| Terminals en nonterminals zijn hetzelfde soort (en ook woord en alfabet) | Moment 1, B of D | Slide 8 en 9: eerst nonterminal, dan terminal | "Blijft het staan, of moet er nog iets voor in de plaats?" | [Schmellenkamp e.a. (2024)](https://arxiv.org/abs/2409.15043), §4.2 (C4) |
+| Je vervangt meer dan één symbool per stap | Vervangt CIJFER en SOM tegelijk | Slide 11: één regel, één klik | Eén regel, één plek, één stap | [Schmellenkamp e.a. (2024)](https://doi.org/10.1145/3699538.3699540), §4.1 (S2) |
+| Terminals en nonterminals zijn hetzelfde soort (en ook woord en alfabet) | Moment 1, B of D | Slide 8 en 9: eerst nonterminal, dan terminal | "Blijft het staan, of moet er nog iets voor in de plaats?" | [Schmellenkamp e.a. (2024)](https://doi.org/10.1145/3699538.3699540), §4.2 (C4) |
 
 ## Materiaal
 

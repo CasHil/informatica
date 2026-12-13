@@ -175,6 +175,7 @@ Na de les: vraag 1 goed … %, vraag 2: 59 049 … %, 30 … %, 100 … %, vraag
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Veel gegevens betekent een moeilijk probleem (hoe groter het probleem, hoe moeilijker) | Moment 6 | Slide 16 heeft ook een zoekvraag | "Moet je alle kandidaten proberen?" | [Gal-Ezer en Trakhtenbrot (2016)](https://doi.org/10.1080/08993408.2016.1171470), samenvatting (de regel 'hoe groter het probleem, hoe moeilijker') |
+| Het duurste voorwerp hoort in de beste rugzak (de gulzige keuze is de beste) | Pakt de tent (slide 3) | Zeg op slide 3 niets over een aanpak | Slide 4: de tent zit er niet in | [Ginat (2003)](https://doi.org/10.1145/611892.611920), samenvatting (studenten grijpen herhaaldelijk naar intuïtieve maar onjuiste gulzige oplossingen) |
 | Alles proberen is n · n of 2 · n | Moment 3, A of B | Laat slide 5 eerst voorspellen | Elk voorwerp verdubbelt | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt sterk onderschat) |
 
 ## Materiaal

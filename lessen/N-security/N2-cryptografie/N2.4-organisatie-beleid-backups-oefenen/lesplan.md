@@ -174,6 +174,7 @@ Tel na de les per vraag hoeveel procent goed is. Is dat bij een vraag minder dan
 | --- | --- | --- | --- | --- |
 | Een cloudmap is een back-up | Moment 2, antwoord A of B | Eerst laten voorspellen wat er met opzet 3 gebeurt (slide 4) | Slide 4, opzet 3: wissen en ransomware gaan mee | [Wunder e.a. (2025)](https://doi.org/10.1145/3706598.3714202), §5.6, blz. 24 |
 | Een back-up werkt, want hij is gemaakt | "We hebben een back-up" | Bij slide 14 vragen waarom stap D terugzetten is | Pas een herstelproef laat zien of het werkt | [Wunder e.a. (2025)](https://doi.org/10.1145/3706598.3714202), §6.5, blz. 28 |
+| Je kunt mensen vertrouwen, aparte rechten zijn niet nodig | "Dan vertrouw je ze niet" | Op slide 11 over het account praten, niet over de persoon | Het verkleint het gevolg als een account wordt gehackt | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.10; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.10 |
 
 ## Materiaal
 

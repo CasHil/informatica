@@ -162,7 +162,7 @@ Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschi
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Moment 4, C | Laat slide 5 eerst voorspellen | 1000 keer sneller geeft 3 steden erbij (opdracht 4a) | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
+| Elke stad erbij kost maar een beetje meer tijd (de groei wordt onderschat) | Slide 5: de voorspelling per klik blijft ver onder de uitkomst | Laat slide 5 eerst voorspellen | 1000 keer sneller geeft maar 3 steden erbij (opdracht 4a) | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
 
 ## Materiaal
 

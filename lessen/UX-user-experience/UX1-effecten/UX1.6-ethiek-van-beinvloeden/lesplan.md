@@ -179,7 +179,9 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 | Manipuleren | Beïnvloeden dat werkt omdat je het niet merkt, of dat tegen je doel ingaat | Opzeggen alleen in de winkel | Een herinnering die je zelf instelde |
 | Herontwerp | Hetzelfde doel van de maker, op een manier waarbij de toetsen slagen | Fitrun met een melding op dag 6 | De pop-up weghalen |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Zichtbaar is eerlijk | Controle 2, A | Slide 9: eerst toets 1, dan toets 2 | De autoplay is zichtbaar en dient toch de maker | [Bongard-Blanchy e.a. (2021)](https://doi.org/10.1145/3461778.3462086), samenvatting |
 
 ## Materiaal
 

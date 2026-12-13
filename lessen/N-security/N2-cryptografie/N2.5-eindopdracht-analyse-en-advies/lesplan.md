@@ -210,6 +210,8 @@ Tel na de les per vraag hoeveel procent goed is en noteer bij vraag 4 wie achter
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Mensen zijn van nature onvoorzichtig: zij zijn de zwakke schakel | "Dat blijft altijd" | Slide 9 klik 3: minste rechten werkt op mensen | Minste rechten en een geoefend draaiboek verkleinen de schade (N2.4) | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 42 |
+| Versleuteling lost alles op | "Versleuteling" bij elk risico | Bij elke maatregel vragen: tegen welk risico? | Controle 2: koppel de maatregel aan het risico | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.1; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.1 |
+| Een maatregel dekt alle risico’s | Eén maatregel voor alles | Bij elke rij de grens laten schrijven | "Welke aanval komt er nog doorheen?" | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.8; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.3 |
 
 ## Materiaal
 

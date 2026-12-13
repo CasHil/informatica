@@ -170,7 +170,10 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 | Router | router | Een tussenstation dat een pakketje aan een buur geeft | Station C in het spel | De zender of de ontvanger |
 | Netwerklaag | laag | Een van de vier lagen, elk met één klus | Transport knipt en telt | De fysieke laag van E1.1 |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een bericht reist als één geheel | Ronde 1 | Eerst het spel, dan de naam | Slide 10: vier pakketjes, vier wegen | [Brom e.a. (2023)](https://doi.org/10.1007/s10639-023-11775-9), §4.5 B (Diethelm e.a., 2012): de helft van de leerlingen dacht dat data in één deel wordt verstuurd |
+| Internet en wifi (de verbinding) zijn hetzelfde | Moment 4, C | Laat per laag één klus opschrijven | Internet kiest de weg, verbinding brengt één stap verder | [Brom e.a. (2023)](https://doi.org/10.1007/s10639-023-11775-9), §4.4 B: alle leeftijdsgroepen halen wifi en internet door elkaar |
 
 ## Materiaal
 

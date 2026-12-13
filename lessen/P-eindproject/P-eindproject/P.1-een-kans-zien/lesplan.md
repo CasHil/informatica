@@ -196,7 +196,9 @@ Slide 21: "Eerst het interview, daarna maken we er eisen van."
 | Context | context | De wereld van de gebruiker: wie meedoet, welke woorden en gegevens | De contextkaart van Noor | De oplossing die je zelf bedenkt |
 | Probleemstelling | probleemstelling | Eén zin met wie, situatie, wat misgaat en gevolg, zonder oplossing | "Noor weet bij regen te laat wie er komt, waardoor …" | "Een app voor de trainer" |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Wij zijn zelf de gebruiker (we redeneren vanuit onze eigen behoeften) | De gebruiker zit in de groep (stap 2) | De afspraken op het werkblad | De gebruiker test het product in P.10 | [Surma-aho e.a. (2022)](https://doi.org/10.1017/dsj.2022.19), par. 4.3 |
 
 ## Materiaal
 

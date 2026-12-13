@@ -180,7 +180,9 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op een vergeten 
 | Nesten | nesten | Een regel met de nonterminal in het midden, zodat stukken in elkaar zitten | `S → (S)S` | `A → bA` |
 | Eindtoestand | eindtoestand | Een toestand waar het woord mag stoppen; in de grammatica een regel met ε | A bij `A → ε` | S bij `S → aA` |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| `ε` is een teken dat in het woord blijft staan | Schrijft ε achter aaabbb (slide 8, klik 4) | Slide 3: ε is het lege woord, in één zin | Slide 8, klik 4: S verdwijnt en er blijft aaabbb staan, zonder ε | [Schmellenkamp e.a. (2024)](https://doi.org/10.1145/3699538.3699540), §4.2 (C1) |
 
 ## Materiaal
 

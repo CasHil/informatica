@@ -165,6 +165,7 @@ Na de les: vraag 1 goed … % (75%, het deel van de taak … %), vraag 2 goed �
 | --- | --- | --- | --- | --- |
 | Een machine neemt een hele baan over | D bij slide 5; "de baan is weg" | Eerst voorspellen (slide 5), dan de week zien (slide 6) | Slide 6: 2 uur blijven; een baan is een bundel taken | [Arntz e.a. (2016)](https://doi.org/10.1787/5jlz9h56dvq7-en), samenvatting |
 | Een percentage "banen in gevaar" is een feit | "Maar 47% staat toch in het onderzoek?" | Slide 13: is één onderzoek fout? | Slide 14: dezelfde gegevens, vier antwoorden | [Arntz e.a. (2016)](https://doi.org/10.1787/5jlz9h56dvq7-en), samenvatting |
+| Kan automatiseren betekent: wordt geautomatiseerd | "Het kan, dus het gebeurt" | De kan-of-vindenvraag op slide 2 | Kosten, wetten, vertrouwen en klanten bepalen of het gebeurt | [Frey en Osborne (2013)](https://www.oxfordmartin.ox.ac.uk/downloads/academic/The_Future_of_Employment.pdf), §V.A, blz. 42–43 |
 
 ## Materiaal
 

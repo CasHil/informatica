@@ -173,7 +173,6 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 | --- | --- | --- | --- | --- |
 | Een feed toont alles; er wordt niets gekozen | Verbaasd bij slide 4 | Voorspellen op slide 3 | De balken: elk doel kiest | [Eslami e.a. (2015)](https://doi.org/10.1145/2702123.2702556), samenvatting en inleiding (62,5% van de 40 deelnemers wist niet dat de feed gefilterd wordt) |
 | Een filterbubbel is een feit (of een fabel) | Stellige zin, aan welke kant ook | Slide 13: een claim toets je | Slide 14: "Wat zou je moeten meten?" | [Flaxman, Goel en Rao (2016)](https://doi.org/10.1093/poq/nfw006) en [Dubois en Blank (2018)](https://doi.org/10.1080/1369118X.2018.1428656), samenvattingen (de uitkomst hangt af van wat je meet, en de effecten zijn bescheiden) |
-| Gratis betekent zonder prijs | "De app kost niets" | Slide 10 | Slide 11: de prijs is je aandacht | [Hoofnagle en Whittington (2014)](https://www.uclalawreview.org/free-accounting-for-the-costs-of-the-internets-most-popular-price-2/), samenvatting ("the common misconception that the costs of free online transactions are negligible") |
 
 ## Materiaal
 

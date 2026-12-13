@@ -189,6 +189,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %, eigenscha
 | --- | --- | --- | --- | --- |
 | De methode moet geheim blijven (de sleutel is de lijst met stappen) | "Dan weet iedereen hoe het werkt" | Slide 6: iedereen kent de methode | De buur las het briefje omdat hij de sleutel wist | [Wu en Zappala (2018)](https://www.usenix.org/system/files/conference/soups2018/soups2018-wu.pdf), §3.2.2, §4.1 en §6.1 |
 | HTTPS beschermt je tegen een slechte site | Opmerking bij de afsluiting | Zeg bij slide 15 dat HTTPS over de verbinding gaat | De verbinding is vertrouwelijk, de site niet vanzelf goed | [von Zezschwitz e.a. (2022)](https://research.google/pubs/it-builds-trust-with-the-customers-exploring-user-perceptions-of-the-padlock-icon-in-browser-ui/), samenvatting en §IV.A |
+| Versleuteld betekent dat niemand ziet dat je communiceert | Moment 5, B | Vraag "wat ziet hij nog wel?" | Het pakketje gaat nog naar die server; alleen de inhoud is onleesbaar | [Jindeel (2019)](https://conservancy.umn.edu/server/api/core/bitstreams/177e825c-e097-4149-ac85-217ef897d9cf/content), §5.4.1 (lijst van 17 door experts genoemde misconcepties over beveiliging; versleuteling verbergt niet wie met wie praat) |
 
 ## Materiaal
 

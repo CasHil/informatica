@@ -181,7 +181,10 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 2: begin de
 | Sleutelwoord | sleutelwoord | Een woord dat per letter zegt hoeveel die schuift, en dat zich herhaalt | BED: schuif 1, 4, 3, 1, 4, 3 | Caesar, met één schuif voor alles |
 | Patroon | patroon | Wat in de versleutelde tekst nog verraadt hoe vaak een letter voorkomt | W komt 25 keer voor in het briefje | De sleutel zelf |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een methode is veilig zolang niemand weet hoe je het gedaan hebt | Exit-ticket 3: "Maar niemand weet hoe ik het gedaan heb" | Vooraf zeggen dat een kraker de methode kent (E2.2) | De methode is niet geheim; kijk naar het patroon | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.12; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.8 |
+| Een zelfbedachte methode kan geen kwaad | Opdracht 4c, exit-ticket 3 | Slide 14: geteste versleuteling als reden | Een eigen methode is door niemand getest; gebruik een standaard als AES | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.12; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.8 |
 
 ## Materiaal
 

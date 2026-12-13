@@ -175,6 +175,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 | --- | --- | --- | --- | --- |
 | Een aanvaller is een technisch genie | "Dat kan alleen een hacker" | Gewone personen aan plekken koppelen (slide 6) | Slide 6: een buurtbewoner die gratis wil stallen is ook een aanvaller | [Wash (2010)](http://www.rickwash.com/papers/rwash-homesec-soups10-final.pdf), §2.2.1 |
 | Ik ben te onbelangrijk om aangevallen te worden | "Wie wil nou mijn gegevens?" | Het doel van de aanvaller laten bepalen waar hij kijkt (slide 6) | Een aanvaller zoekt het makkelijkste systeem, niet het belangrijkste | [Wash (2010)](http://www.rickwash.com/papers/rwash-homesec-soups10-final.pdf), §2.2.3 |
+| Beveiligen is alleen software en techniek | Noemt alleen apparaten en code bij moment 5 | De mensen laten meetellen op de kaart (slide 5) | Slide 5: plek 1 en 9 zijn mensen | [Jindeel (2019)](https://hdl.handle.net/11299/206168), §5.4.2; [Geraci (2021)](https://hdl.handle.net/11299/219389), §4.1.6 |
 
 ## Materiaal
 

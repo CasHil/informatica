@@ -185,8 +185,8 @@ Sorteer de formulieren na de les op vraag 2. Heeft minder dan 80% die goed, begi
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een goede score op de trainingsdata is een goed model | Controle 2, A; "Het is 100%, dus klaar" | Slide 2: wat meet je als je test op dezelfde voorbeelden? | Stap 6: test op andermans tekeningen | [Valdenegro-Toro en Sabatelli (2022, preprint)](https://arxiv.org/abs/2209.03032), §3, tabel 1 |
-| Het model begrijpt wat een T is | "Het weet dat een T een balk heeft" | Zeg "het model telt zwarte vakjes", nooit "het ziet een T" | Slide 5: alleen vakjes met gewichten, geen vorm | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
+| Een goede score op de trainingsdata is een goed model | Controle 2, A; "Het is 100%, dus klaar" | Slide 2: wat meet je als je test op dezelfde voorbeelden? | Stap 6: test op andermans tekeningen | [Valdenegro-Toro en Sabatelli (2023)](https://proceedings.mlr.press/v207/valdenegro-toro23a.html), §3, tabel 1 |
+| Het model begrijpt wat een T is | "Het weet dat een T een balk heeft" | Zeg "het model telt zwarte vakjes", nooit "het ziet een T" | Slide 5: alleen vakjes met gewichten, geen vorm | [Mertala en Fagerlund (2024)](https://doi.org/10.1016/j.ijcci.2023.100630), §4.2 |
 
 ## Materiaal
 

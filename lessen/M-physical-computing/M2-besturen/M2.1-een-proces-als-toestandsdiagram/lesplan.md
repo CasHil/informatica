@@ -172,7 +172,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 | Gebeurtenis | gebeurtenis | Wat het systeem naar een andere toestand brengt | Een knop, of "na 2 s" | De lamp die aangaat |
 | Actie | actie | Wat het systeem doet zolang het in een toestand zit | `display.show("G")` in groen | De pijl naar de volgende toestand |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een toestand en een gebeurtenis (pijl) door elkaar halen | Moment 1, A of D | Zeg steeds: actie in de cirkel, gebeurtenis op de pijl | Slide 7, klik 3: wijs elk onderdeel aan | [Pasupathi e.a. (2022)](https://doi.org/10.4204/EPTCS.363.8), §5.2 (verwarring of een nooduitgang een toestand of een overgang is) |
 
 ## Materiaal
 

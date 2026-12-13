@@ -158,7 +158,7 @@ Deze les is alleen voor vwo. Een havoleerling die de les wil volgen, doet de bas
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wie iets fout doet, is dom of let niet op | "Daan moet beter kijken" | Slide 9: het foute model wordt steeds bevestigd | Het plaatje in zijn hoofd is logisch | [Kempton (1986)](https://doi.org/10.1207/s15516709cog1001_3), samenvatting |
+| Een gebruiker met een model dat niet klopt met de techniek, redeneert dom | "Daan moet beter kijken" | Slide 9: het foute model wordt steeds bevestigd | Het plaatje in zijn hoofd is logisch | [Kempton (1986)](https://doi.org/10.1207/s15516709cog1001_3), samenvatting |
 
 ## Materiaal
 

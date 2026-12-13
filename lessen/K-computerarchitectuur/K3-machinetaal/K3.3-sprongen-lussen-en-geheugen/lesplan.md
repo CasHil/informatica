@@ -180,7 +180,9 @@ Na de les: vraag 1: cel 9 … %, cel 4 of 10 … %. Vraag 2: goed … %, "SPRING
 | Lus | lus | Een stuk programma dat zich herhaalt: test, aftellen, werk, terug | De somlus van slide 15 | Negen instructies die één keer lopen |
 | Vrije cel | vrije cel | Een cel die niet bij het programma of de gegevens hoort | Cel 10 | Cel 7 van het productprogramma |
 
-Voor deze les is geen onderzoek naar misconcepties gevonden.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De teller na een sprong bijhouden gaat mis (een sprong gaat toch naar de volgende cel) | Moment 2, A (cel 4) | Laat op slide 9 bij elke sprong de teller voorspellen | Slide 9, klik 2 en 18 naast elkaar; daarna met A is 5 | [Kyriakou e.a. (2023)](https://doi.org/10.15388/infedu.2023.16), §2.1 (de teller bijhouden bij het naspelen van een programma, vooral bij JUMP) |
 
 ## Materiaal
 
