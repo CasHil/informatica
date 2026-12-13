@@ -5,20 +5,35 @@
     "slug": "gelijke-namen-in-twee-bronnen",
     "titel": "Gelijke namen in twee bronnen",
     "begrippen": [
-      { "term": "Bron", "uitleg": "Een plek waar gegevens vandaan komen, zoals de administratie van een school of van een sportclub." },
-      { "term": "Graaf", "uitleg": "Een tekening met punten (hier mensen, plaatsen en clubs) en pijlen die zeggen hoe ze met elkaar verbonden zijn." }
+      {
+        "term": "Bron",
+        "uitleg": "Een plek waar gegevens vandaan komen, zoals de administratie van een school of van een sportclub."
+      },
+      {
+        "term": "Graaf",
+        "uitleg": "Een tekening met punten (hier mensen, plaatsen en clubs) en pijlen die zeggen hoe ze met elkaar verbonden zijn."
+      }
     ],
-    "intro": "Gegevens uit twee verschillende bronnen wil je aan elkaar knopen, bijvoorbeeld om meer te weten te komen. Maar wat als je alleen een naam hebt om ze aan elkaar te koppelen? Hier zie je de gegevens van een school (doorgetrokken pijlen) en van een sportclub (gestippelde pijlen) in één tekening. Elke naam is één punt. Klik op **Volgende** om de twee pijlen bij Sam te laten oplichten.",
+    "intro": "Wat als je gegevens uit twee bronnen alleen via een naam aan elkaar kunt koppelen? Hier staan de gegevens van een school (doorgetrokken pijlen) en een sportclub (gestippelde pijlen) in één tekening, met één punt per naam. Klik op **Volgende** om de twee pijlen bij Sam te laten oplichten.",
     "onderschriften": [
       "De gegevens van de school (doorgetrokken pijlen) en van de sportclub (gestippeld) in één tekening. Elke naam is één punt: er is één Sam, één Utrecht en één Rijnoord.",
       "De twee pijlen bij Sam lichten op: Sam woont in Utrecht (school) en Sam is trainer van Rijnoord (club). Zijn dit dezelfde Sam? Dan woont de trainer van Rijnoord in Utrecht. Maar dezelfde naam is geen bewijs dat het dezelfde persoon is."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: mag je uit deze tekening afleiden dat de trainer van Rijnoord in Utrecht woont? Klik daarna.", "antwoord": "Nee. Dat dezelfde naam voorkomt, is geen bewijs dat het dezelfde persoon is. Het kunnen twee verschillende Sams zijn." },
-      { "vraag": "Welke twee pijlen lichten op bij Sam, en uit welke bronnen komen ze?", "antwoord": "Sam woont in Utrecht (de school) en Sam is trainer van Rijnoord (de club). Twee bronnen, twee pijlen, maar één punt door de gelijke naam." },
-      { "vraag": "In een tabel met leerlingen kun je twee Sams uit elkaar houden met een nummer. Hoe helpt dat?", "antwoord": "Het nummer is voor elke rij anders. Twee mensen met dezelfde naam hebben een ander nummer, en daarmee kun je ze onderscheiden." }
+      {
+        "vraag": "Voorspel eerst: mag je uit deze tekening afleiden dat de trainer van Rijnoord in Utrecht woont? Klik daarna.",
+        "antwoord": "Nee. Dat dezelfde naam voorkomt, is geen bewijs dat het dezelfde persoon is. Het kunnen twee verschillende Sams zijn."
+      },
+      {
+        "vraag": "Welke twee pijlen lichten op bij Sam, en uit welke bronnen komen ze?",
+        "antwoord": "Sam woont in Utrecht (de school) en Sam is trainer van Rijnoord (de club). Twee bronnen, twee pijlen, maar één punt door de gelijke naam."
+      },
+      {
+        "vraag": "In een tabel houd je twee Sams uit elkaar met een nummer. Hoe helpt dat?",
+        "antwoord": "Het nummer is voor elke rij anders. Twee mensen met dezelfde naam hebben een ander nummer, en daarmee kun je ze onderscheiden."
+      }
     ],
-    "kern": "Dezelfde naam is niet hetzelfde ding. Om gegevens uit twee bronnen aan elkaar te knopen, heb je iets nodig dat elk ding uniek maakt."
+    "kern": "Dezelfde naam is niet hetzelfde ding. Om twee bronnen te koppelen, heb je iets nodig dat elk ding uniek maakt."
   },
   {
     "component": "TriplesTekening",
@@ -26,11 +41,20 @@
     "slug": "triples",
     "titel": "Triples",
     "begrippen": [
-      { "term": "Onderwerp", "uitleg": "Het ding waar het feit over gaat. In Sam woont in Utrecht is Sam het onderwerp." },
-      { "term": "Predicaat", "uitleg": "Het verband tussen twee dingen, zoals woont in of is trainer van." },
-      { "term": "Object", "uitleg": "Het ding aan het eind van het feit. In Sam woont in Utrecht is Utrecht het object." }
+      {
+        "term": "Onderwerp",
+        "uitleg": "Het ding waar het feit over gaat. In Sam woont in Utrecht is Sam het onderwerp."
+      },
+      {
+        "term": "Predicaat",
+        "uitleg": "Het verband tussen twee dingen, zoals woont in of is trainer van."
+      },
+      {
+        "term": "Object",
+        "uitleg": "Het ding aan het eind van het feit. In Sam woont in Utrecht is Utrecht het object."
+      }
     ],
-    "intro": "Je kunt elk feit opschrijven als drie delen: een onderwerp, een predicaat (het verband) en een object. Zo'n feit heet een triple. In de tekening wordt elk feit een pijl van het onderwerp naar het object, met het predicaat op de pijl. Klik op **Volgende** voor het volgende feit. Bovenaan zie je het nieuwste feit in zijn drie delen.",
+    "intro": "Elk feit bestaat uit drie delen: een onderwerp, een predicaat (het verband) en een object; zo'n feit heet een triple. In de tekening is elk feit een pijl van onderwerp naar object, met het predicaat op de pijl. Klik op **Volgende** voor het volgende feit.",
     "onderschriften": [
       "Nog geen feiten. Bij elke klik komt er één feit bij, en elk feit heeft drie delen: onderwerp, predicaat en object.",
       "Eerste feit: Sam woont in Utrecht. Sam is het onderwerp, woont in het predicaat en Utrecht het object. Dat zijn twee punten met één pijl ertussen, met het predicaat erop.",
@@ -39,12 +63,24 @@
       "Vierde feit: Rijnoord ligt in Utrecht. Rijnoord was net object en is nu onderwerp: een punt kan beide zijn. Bij Utrecht komen nu twee pijlen aan, uit twee bronnen."
     ],
     "opdrachten": [
-      { "vraag": "Klik naar het eerste feit, Sam woont in Utrecht. Wat is het onderwerp, het predicaat en het object?", "antwoord": "Onderwerp: Sam. Predicaat: woont in. Object: Utrecht." },
-      { "vraag": "Klik door naar het derde feit, Sam is trainer van Rijnoord. Hoeveel pijlen vertrekken er nu uit Sam?", "antwoord": "Twee: woont in Utrecht en is trainer van Rijnoord. Een punt kan meerdere pijlen hebben." },
-      { "vraag": "Klik naar het vierde feit, Rijnoord ligt in Utrecht. Wat valt je op aan Rijnoord?", "antwoord": "Rijnoord is object van het derde feit en onderwerp van het vierde. Een punt kan allebei zijn. Zo hangen de feiten aan elkaar." },
-      { "vraag": "Hoeveel pijlen komen er bij Utrecht aan, en uit welke bronnen?", "antwoord": "Twee: van Sam en van Rijnoord. De ene pijl komt van de school (doorgetrokken), de andere van de club (gestippeld)." }
+      {
+        "vraag": "Wat zijn bij het eerste feit, Sam woont in Utrecht, het onderwerp, het predicaat en het object?",
+        "antwoord": "Onderwerp: Sam. Predicaat: woont in. Object: Utrecht."
+      },
+      {
+        "vraag": "Hoeveel pijlen vertrekken er bij het derde feit uit Sam?",
+        "antwoord": "Twee: woont in Utrecht en is trainer van Rijnoord. Een punt kan meerdere pijlen hebben."
+      },
+      {
+        "vraag": "Wat valt je bij het vierde feit op aan Rijnoord?",
+        "antwoord": "Rijnoord is object van het derde feit en onderwerp van het vierde. Een punt kan allebei zijn. Zo hangen de feiten aan elkaar."
+      },
+      {
+        "vraag": "Hoeveel pijlen komen er bij Utrecht aan, en uit welke bronnen?",
+        "antwoord": "Twee: van Sam en van Rijnoord. De ene pijl komt van de school (doorgetrokken), de andere van de club (gestippeld)."
+      }
     ],
-    "kern": "Een feit bestaat uit een onderwerp, een predicaat en een object. Je tekent het als een pijl, en feiten hangen aan elkaar waar een punt in meerdere feiten voorkomt."
+    "kern": "Een feit bestaat uit een onderwerp, een predicaat en een object. Feiten hangen aan elkaar waar een punt in meer feiten voorkomt."
   },
   {
     "component": "TriplesTekening",
@@ -52,22 +88,43 @@
     "slug": "uris-als-adres",
     "titel": "URI's als adres voor dingen",
     "begrippen": [
-      { "term": "URI", "uitleg": "Een uniek adres voor een ding, zoals leerling12 of utrecht. Twee dingen met hetzelfde adres zijn hetzelfde ding." },
-      { "term": "Waarde", "uitleg": "Een tekst of een getal, geschreven tussen aanhalingstekens, zoals \"Sam\". Een waarde is geen ding met een adres." },
-      { "term": "ex:", "uitleg": "Een afkorting voor het begin van een adres, om het kort te kunnen schrijven. ex:utrecht is het adres utrecht." }
+      {
+        "term": "URI",
+        "uitleg": "Een uniek adres voor een ding, zoals leerling12 of utrecht. Twee dingen met hetzelfde adres zijn hetzelfde ding."
+      },
+      {
+        "term": "Waarde",
+        "uitleg": "Een tekst of een getal, geschreven tussen aanhalingstekens, zoals \"Sam\". Een waarde is geen ding met een adres."
+      },
+      {
+        "term": "ex:",
+        "uitleg": "Een afkorting voor het begin van een adres, om het kort te kunnen schrijven. ex:utrecht is het adres utrecht."
+      }
     ],
-    "intro": "Namen kunnen dubbel voorkomen, dus ze zijn niet genoeg om dingen aan elkaar te knopen. Daarom geef je elk ding een eigen adres, een URI. Je ziet dezelfde feiten van een school (doorgetrokken) en een sportclub (gestippeld), eerst met namen. Klik op **Volgende**: elk ding krijgt een adres. Bij de volgende klik licht het adres op dat beide bronnen gebruiken.",
+    "intro": "Namen kunnen dubbel voorkomen, daarom geef je elk ding een eigen adres, een URI. Je ziet de feiten van een school (doorgetrokken) en een sportclub (gestippeld), eerst met namen. Klik op **Volgende**: eerst krijgt elk ding een adres, daarna licht het adres op dat beide bronnen gebruiken.",
     "onderschriften": [
       "Dezelfde feiten als eerder, met namen. Er is één punt Sam, maar het kunnen twee personen zijn: een leerling van de school en een trainer van de club.",
       "Elk ding heeft nu een eigen adres: de leerling is leerling12, de trainer is trainer3, de stad is utrecht en de club is rijnoord. De teksten tussen aanhalingstekens, zoals \"Sam\", zijn waarden en geen adressen. Er zijn nu twee punten voor Sam.",
-      "De gele pijlen komen allebei bij utrecht aan: leerling12 woont in utrecht en rijnoord ligt in utrecht. School en club gebruiken hetzelfde adres, dus het is dezelfde stad. Zo hangen de bronnen vanzelf aan elkaar."
+      "De gemarkeerde pijlen komen allebei bij utrecht aan: leerling12 woont in utrecht en rijnoord ligt in utrecht. School en club gebruiken hetzelfde adres, dus het is dezelfde stad. Zo hangen de bronnen vanzelf aan elkaar."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat gebeurt er met de twee Sams als elk ding een eigen adres krijgt? Klik daarna.", "antwoord": "Ze vallen uit elkaar: de leerling heet leerling12 en de trainer heet trainer3. Twee adressen, dus twee punten." },
-      { "vraag": "Wat zijn de teksten tussen aanhalingstekens, zoals \"Sam\", in de tekening?", "antwoord": "Waarden: een tekst of een getal. Dat zijn geen adressen, want een waarde is geen ding dat je kunt aanwijzen." },
-      { "vraag": "Klik naar de laatste stap. Welk adres delen de school en de club?", "antwoord": "utrecht. De school zegt: leerling12 woont in utrecht. De club zegt: rijnoord ligt in utrecht. Het is hetzelfde adres, dus dezelfde stad." },
-      { "vraag": "Waarom is het delen van een adres handig?", "antwoord": "Zo hangen gegevens uit twee bronnen vanzelf aan elkaar, zonder dat je namen hoeft te raden." }
+      {
+        "vraag": "Voorspel eerst: wat gebeurt er met de twee Sams als elk ding een eigen adres krijgt? Klik daarna.",
+        "antwoord": "Ze vallen uit elkaar: de leerling heet leerling12 en de trainer heet trainer3. Twee adressen, dus twee punten."
+      },
+      {
+        "vraag": "Wat zijn de teksten tussen aanhalingstekens, zoals \"Sam\", in de tekening?",
+        "antwoord": "Waarden: een tekst of een getal. Dat zijn geen adressen, want een waarde is geen ding dat je kunt aanwijzen."
+      },
+      {
+        "vraag": "Welk adres delen de school en de club?",
+        "antwoord": "utrecht. De school zegt: leerling12 woont in utrecht. De club zegt: rijnoord ligt in utrecht. Het is hetzelfde adres, dus dezelfde stad."
+      },
+      {
+        "vraag": "Waarom is het delen van een adres handig?",
+        "antwoord": "Zo hangen gegevens uit twee bronnen vanzelf aan elkaar, zonder dat je namen hoeft te raden."
+      }
     ],
-    "kern": "Met een eigen adres per ding is duidelijk welke dingen hetzelfde zijn. Gebruiken twee bronnen hetzelfde adres, dan knopen hun gegevens vanzelf aan elkaar."
+    "kern": "Met een eigen adres per ding is duidelijk welke dingen hetzelfde zijn. Gebruiken twee bronnen hetzelfde adres, dan hangen hun gegevens vanzelf aan elkaar."
   }
 ]

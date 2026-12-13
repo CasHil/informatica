@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............  Inleveren uiterlijk: ..............
 
-Je maakt alleen een database voor een situatie naar keuze, met een verantwoording waarin je tabellen afweegt tegen een ander paradigma. Alle situaties en namen zijn verzonnen. Je werkt met `bouw.py` van H2.3 (`rijen` laad je zelf).
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je maakt in je eentje een database voor een situatie naar keuze. Daarbij schrijf je een verantwoording waarin je tabellen afweegt tegen een ander paradigma. Je werkt met `bouw.py` van H2.3, en je zet de tabellen en de rijen samen in `tabellen.sql`.
 
 ## De regels over eigen werk
 
@@ -14,20 +12,26 @@ Je maakt alleen een database voor een situatie naar keuze, met een verantwoordin
 
 ## De planning
 
-Zet bij elke mijlpaal de dag waarop je hem af hebt. Alleen mijlpaal 1 teken ik in de les af; bij de andere plak je het bewijs in je werkblad.
+Schrijf bij elke mijlpaal op welke dag je hem af wilt hebben. Alleen mijlpaal 1 tekent de docent in de les af; bij de andere plak je het bewijs in je werkblad.
 
-| Mijlpaal | Wat | Bewijs | Af op | Afgetekend |
+| Mijlpaal | Wat | Bewijs | Af op | Afgetekend door |
 | --- | --- | --- | --- | --- |
 | 1 | Het model | tekening, paden van de vragen | | docent |
 | 2 | De database draait | uitvoer van `nieuw`, `@tabellen.sql`, `tabellen` | | jezelf |
 | 3 | Vragen en foute rijen | uitvoer van drie vragen, twee foute rijen met melding | | jezelf |
 | 4 | De verantwoording | stap 6 ingevuld | | jezelf |
 
-## Opdracht 1: welke uitleg overtuigt?
+## Opdracht 1: vergelijk twee uitleggen
 
-**a.** Welke uitleg overtuigt jou, A of B? Waarom? ......................................................................
+**A.** "Ik kies een relationele database, want dat is het makkelijkst. Een documentdatabase is slechter."
 
-**b.** Zoek in uitleg B de vier delen en schrijf bij elk deel de eerste woorden van de zin.
+**B.** "Het café legt van elke reparatie dezelfde zes gegevens vast en telt per vrijwilliger. Dat past op vaste kolommen. Wil het later foto's per reparatie, dan past dat slecht. Daarom tabellen, en foto's naast de tabellen."
+
+**a.** Welke uitleg overtuigt jou, A of B? Leg uit waarom.
+
+.........................................................................................................
+
+**b.** Een afweging heeft vier delen: eis, voordeel, prijs en keuze. Schrijf bij elk deel de eerste woorden van de zin in uitleg B.
 
 | deel | begint met |
 | --- | --- |
@@ -36,9 +40,9 @@ Zet bij elke mijlpaal de dag waarop je hem af hebt. Alleen mijlpaal 1 teken ik i
 | prijs | |
 | keuze | |
 
-## Opdracht 2: een afweging maken
+## Opdracht 2: schrijf een afweging
 
-Het repaircafé wil de reparaties ook als documenten bewaren: elke reparatie een document met de gegevens van de bezoeker en de vrijwilliger erin. Schrijf één zin per deel.
+Het repaircafé overweegt de reparaties als documenten te bewaren: elke reparatie een document met de gegevens van de bezoeker en de vrijwilliger erin. Schrijf voor documenten één zin per deel.
 
 - **Eis** (wat het café wil weten of doen): .................................................................
 - **Voordeel** van documenten voor die eis: .................................................................
@@ -47,13 +51,15 @@ Het repaircafé wil de reparaties ook als documenten bewaren: elke reparatie een
 
 ## Stap 1: kies een situatie (3 minuten)
 
-Kies een situatie uit de bijlage, of bedenk er zelf een. Een eigen situatie moet door de docent worden goedgekeurd: minstens drie entiteiten, een veel-op-veel verband met een tussentabel, en drie vragen die de database moet beantwoorden. Mijn situatie: ...............................................
+Kies een situatie uit de bijlage, of bedenk er zelf een. Een eigen situatie keurt de docent eerst goed. Ze heeft minstens drie entiteiten, een veel-op-veel verband met een tussentabel, en drie vragen die de database moet beantwoorden.
+
+Mijn situatie: ...............................................
 
 ## Stap 2: het model (mijlpaal 1, 9 minuten)
 
 **a.** Teken het ER-diagram op een los blad: kaders met attributen en sleutel, lijnen met een werkwoord en een 1 of N bij elk kader.
 
-**b.** De vragentest: schrijf bij elke vraag het pad op en zet een kruisje als het doorloopt.
+**b.** Doe de vragentest. Schrijf bij elke vraag het pad op, en zet een kruisje als het pad doorloopt.
 
 | vraag | pad | loopt het door? |
 | --- | --- | --- |
@@ -61,13 +67,15 @@ Kies een situatie uit de bijlage, of bedenk er zelf een. Een eigen situatie moet
 | 2 | | |
 | 3 | | |
 
-**c.** Welke tabel is je tussentabel, en tussen welke twee? ...............................................
+**c.** Welke tabel is je tussentabel, en tussen welke twee tabellen ligt hij?
+
+.........................................................................................................
 
 Afgetekend door de docent: ............
 
-## Stap 3: van model naar tabellen
+## Stap 3: zet het model om in tabellen
 
-(schrijven) Schrijf per tabel de kolommen met type en regel. Zet erachter welke tabel moet bestaan voordat je rijen kunt laden.
+**a.** Schrijf per tabel de kolommen op, met type en regel.
 
 | tabel | kolom | type | regel (`PRIMARY KEY`, `NOT NULL`, `REFERENCES ...`) |
 | --- | --- | --- | --- |
@@ -76,11 +84,13 @@ Afgetekend door de docent: ............
 | | | | |
 | | | | |
 
-In welke volgorde vul je de rijen? ......................................................................
+**b.** In welke volgorde vul je de rijen?
 
-## Stap 4: de database bouwen (mijlpaal 2)
+.........................................................................................................
 
-(schrijven) Wat er in `tabellen.sql` en de rijen moet staan:
+## Stap 4: bouw de database (mijlpaal 2)
+
+**a.** Schrijf `tabellen.sql`, met de tabellen en de rijen. Dit moet erin staan:
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -89,24 +99,26 @@ In welke volgorde vul je de rijen? .............................................
 | Extra regel | niet verplicht | een `CHECK` op een kolom met vaste waarden (bij een kaart: zie de bijlage) |
 | Het bestand | draait vanaf nul: `nieuw` en dan `@tabellen.sql` geeft nergens een fout | idem |
 
-Plak hier of in een apart bestand de uitvoer van `nieuw`, `@tabellen.sql` en `tabellen` (of schrijf het aantal tabellen en rijen op): ..................................
+**b.** Typ in `bouw.py` `nieuw`, `@tabellen.sql` en `tabellen`. Plak de uitvoer hier of in een apart bestand, of schrijf het aantal tabellen en rijen op.
 
-## Stap 5: vragen en foute rijen (mijlpaal 3)
+.........................................................................................................
 
-**a.** (schrijven) Schrijf de drie vragen als `SELECT`. Vraag 1 en 2 hebben een `JOIN` en `COUNT` met `GROUP BY`; vraag 3 heeft twee `JOIN`s. Schrijf bij elke vraag het pad en het aantal `JOIN`s. Plak de uitvoer.
+## Stap 5: test met vragen en foute rijen (mijlpaal 3)
 
-**b.** (uitleggen) Probeer minstens twee foute rijen. Schrijf op: de rij, de melding, en welke regel hem tegenhield.
+**a.** Schrijf de drie vragen als `SELECT`. Vraag 1 en 2 hebben een `JOIN` en `COUNT` met `GROUP BY`; vraag 3 heeft twee `JOIN`s. Zet bij elke vraag het pad en het aantal `JOIN`s, en plak de uitvoer.
+
+**b.** Probeer minstens twee foute rijen. Schrijf de rij, de melding en de regel die hem tegenhield op.
 
 | foute rij | melding | regel |
 | --- | --- | --- |
 | | | |
 | | | |
 
-## Stap 6: de verantwoording (mijlpaal 4)
+## Stap 6: schrijf de verantwoording (mijlpaal 4)
 
-Schrijf in volle zinnen. Gebruik "omdat" en "daarom".
+Schrijf in hele zinnen. Gebruik "omdat" en "daarom".
 
-**1. Het model.** Noem twee keuzes die je moest maken (bijvoorbeeld: aan welke kant de verwijzing komt, wat de sleutel is, of iets een kolom of een tabel wordt). Zet bij elke keuze wat de opties waren, wat je koos en waarom.
+**1. Het model.** Noem twee keuzes die je moest maken, bijvoorbeeld aan welke kant de verwijzing komt, wat de sleutel is, of iets een kolom of een tabel wordt. Schrijf bij elke keuze de opties op, wat je koos en waarom.
 
 .........................................................................................................
 
@@ -120,7 +132,9 @@ Schrijf in volle zinnen. Gebruik "omdat" en "daarom".
 
 .........................................................................................................
 
-**4. De afweging.** Wat is de hoofdvraag van je situatie? Gebruik de drie vragen van H2.2 (lijken alle dingen op elkaar, wat gebeurt het vaakst, hoe erg is een tegenspraak). Schrijf dan de vier delen voor het paradigma documenten of graaf (havo: één van de twee, vwo: allebei). Schrijf één rij van je eigen database als document, of een paar knopen met lijnen (zoals in H2.1).
+**4. De afweging.** Beantwoord eerst de drie vragen van H2.2 voor je situatie: hebben alle dingen dezelfde vakjes, wat gebeurt het vaakst, en hoe erg is een tegenspraak? Vul daarna de vier delen in voor documenten of voor een graaf. Havo kiest er één, vwo doet allebei.
+
+.........................................................................................................
 
 | | documenten | graaf |
 | --- | --- | --- |
@@ -129,13 +143,15 @@ Schrijf in volle zinnen. Gebruik "omdat" en "daarom".
 | Prijs | | |
 | Keuze en wanneer ik anders zou kiezen | | |
 
-Eén rij van mijn database als document: ..................................................................
-
-**5. Terugblik.** Wat was het lastigst? Wat doe je een volgende keer anders? Noem een moment uit het werk waar je dat hebt geleerd.
+Schrijf één rij van je database als document, of als een paar knopen met lijnen (zoals in H2.1).
 
 .........................................................................................................
 
-## Stap 7: wat je inlevert
+**5. Terugblik.** Wat was het lastigst, en wat doe je een volgende keer anders? Noem het moment in je werk waarop je dat merkte.
+
+.........................................................................................................
+
+## Stap 7: controleer wat je inlevert
 
 | | Klopt |
 | --- | --- |
@@ -194,7 +210,7 @@ Dierenopvang Het Zonnehuis bewaart de dieren (naam en soort: kat, hond of konijn
 
 De drie vragen:
 
-1. Hoeveel adopties was er per adoptant?
+1. Hoeveel adopties waren er per adoptant?
 2. Hoe vaak is elk dier geadopteerd?
 3. Welk dier ging naar welke adoptant, en wanneer?
 

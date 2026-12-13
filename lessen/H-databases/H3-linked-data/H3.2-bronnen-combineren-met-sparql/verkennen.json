@@ -5,19 +5,37 @@
     "slug": "patroon-met-variabele",
     "titel": "Een patroon met een variabele",
     "begrippen": [
-      { "term": "Feit (triple)", "uitleg": "Een feit met drie delen: onderwerp, predicaat (het verband) en object, bijvoorbeeld ex:rijnoord ex:ligtIn ex:utrecht. Het betekent: club rijnoord ligt in utrecht." },
-      { "term": "Variabele", "uitleg": "Een woord met een vraagteken ervoor, zoals ?club. Het staat voor het ding dat je zoekt." },
-      { "term": "Patroon", "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele. Alle feiten die erbij passen, horen bij het antwoord." }
+      {
+        "term": "Feit (triple)",
+        "uitleg": "Een feit met drie delen: onderwerp, predicaat (het verband) en object, bijvoorbeeld ex:rijnoord ex:ligtIn ex:utrecht. Het betekent: club rijnoord ligt in utrecht."
+      },
+      {
+        "term": "Variabele",
+        "uitleg": "Een woord met een vraagteken ervoor, zoals ?club. Het staat voor het ding dat je zoekt."
+      },
+      {
+        "term": "Patroon",
+        "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele. Alle feiten die erbij passen, horen bij het antwoord."
+      }
     ],
-    "intro": "Met de taal SPARQL stel je een vraag aan een verzameling feiten. Je beschrijft in patronen wat je zoekt, en de computer zoekt alle feiten die erbij passen. Hier staan feiten uit drie bronnen: een school, een sportclub en een gemeente. Het patroon zoekt de clubs die in Utrecht liggen. Klik op **Volgende**: links verschijnt de tabel met rijen, rechts zie je de feiten die erbij passen.",
+    "intro": "Met de taal SPARQL stel je een vraag aan feiten uit een school, een sportclub en een gemeente. Je beschrijft in een patroon wat je zoekt; hier zijn dat de clubs die in Utrecht liggen. Klik op **Volgende**: links verschijnt de tabel, rechts zie je de feiten die passen.",
     "onderschriften": [
       "Het patroon ?club ex:ligtIn ex:utrecht. ?club is een variabele: dat is wat je zoekt. De rest staat vast: het verband ligtIn en de plaats utrecht. De feiten komen uit drie bronnen: school, club en gemeente.",
       "Rechts staan de feiten die passen: rijnoord ligt in utrecht en domtoren ligt in utrecht. Links staat voor elk passend feit een rij: ?club is rijnoord of domtoren. Er zijn dus 2 rijen."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel clubs liggen in Utrecht? Klik daarna.", "antwoord": "Twee: rijnoord en domtoren." },
-      { "vraag": "Wat betekent ?club in het patroon, en wat staat vast?", "antwoord": "?club is de variabele: de club die je zoekt. Vast staan het verband ex:ligtIn en de plaats ex:utrecht." },
-      { "vraag": "Wat gebeurt er met de tabel als je in het patroon ex:utrecht vervangt door ex:houten?", "antwoord": "Dan blijft alleen de club over die in Houten ligt: zwaluwen. Er is dan 1 rij." }
+      {
+        "vraag": "Hoeveel clubs liggen in Utrecht? Voorspel eerst en klik dan.",
+        "antwoord": "Twee: rijnoord en domtoren."
+      },
+      {
+        "vraag": "Wat staat er vast in het patroon?",
+        "antwoord": "?club is de variabele: de club die je zoekt. Vast staan het verband ex:ligtIn en de plaats ex:utrecht."
+      },
+      {
+        "vraag": "Wat komt er in de tabel als je ex:utrecht vervangt door ex:houten?",
+        "antwoord": "Dan blijft alleen de club over die in Houten ligt: zwaluwen. Er is dan 1 rij."
+      }
     ],
     "kern": "Een patroon is een feit waarin je iets vervangt door een variabele. Elk feit dat past, geeft een rij in het antwoord."
   },
@@ -27,10 +45,16 @@
     "slug": "twee-patronen-koppelen",
     "titel": "Twee patronen koppelen",
     "begrippen": [
-      { "term": "Variabele", "uitleg": "Een woord met een vraagteken ervoor, zoals ?club. Het staat voor het ding dat je zoekt." },
-      { "term": "Patroon", "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele." }
+      {
+        "term": "Variabele",
+        "uitleg": "Een woord met een vraagteken ervoor, zoals ?club. Het staat voor het ding dat je zoekt."
+      },
+      {
+        "term": "Patroon",
+        "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele."
+      }
     ],
-    "intro": "Een vraag bestaat vaak uit meerdere patronen. Ze horen bij elkaar doordat dezelfde variabele in beide patronen staat: overal waar die variabele voorkomt, moet hetzelfde ding staan. Hier staan twee patronen: welke club ligt in Utrecht, en welke leerling speelt bij die club? Klik op **Volgende** en kijk wat er met de rijen gebeurt.",
+    "intro": "Patronen horen bij elkaar als dezelfde variabele in allebei staat: op die plekken moet hetzelfde ding staan. Hier vraagt het eerste patroon welke club in Utrecht ligt, en het tweede welke leerling bij die club speelt. Klik op **Volgende** en kijk wat er met de rijen gebeurt.",
     "onderschriften": [
       "Twee patronen: ?club ligt in utrecht, en ?leerling speelt bij ?club. De variabele ?club staat in allebei. Wat gebeurt er als je ze samen toepast?",
       "Het eerste patroon geeft twee rijen: de clubs rijnoord en domtoren liggen in utrecht.",
@@ -38,10 +62,22 @@
       "De variabele ?club heeft een rand: in beide patronen en in de tabel. Zo zitten de patronen aan elkaar vast."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel rijen heeft de tabel na het eerste patroon, en hoeveel na het tweede? Klik daarna door.", "antwoord": "Na het eerste patroon 2 rijen (rijnoord en domtoren). Na het tweede ook 2 rijen, maar nu staan er leerlingen bij: leerling7 en leerling9, allebei bij rijnoord." },
-      { "vraag": "Waarom is de club domtoren na het tweede patroon verdwenen?", "antwoord": "Bij domtoren speelt geen leerling. Het tweede patroon vindt dus geen feit dat bij domtoren past, en die rij valt af." },
-      { "vraag": "Welke variabele koppelt de twee patronen, en hoe zie je dat?", "antwoord": "?club. Die staat in allebei de patronen, en krijgt in de laatste stap een rand." },
-      { "vraag": "Wat zou er gebeuren als je in het tweede patroon ?club vervangt door ?club2?", "antwoord": "Dan zijn de patronen niet meer gekoppeld. Elke club in Utrecht komt dan met elke leerling die ergens speelt, ook als dat een andere club is. Er komen veel meer rijen." }
+      {
+        "vraag": "Hoeveel rijen houdt de tabel over na het tweede patroon? Voorspel eerst en klik dan door.",
+        "antwoord": "Na het eerste patroon 2 rijen (rijnoord en domtoren). Na het tweede ook 2 rijen, maar nu staan er leerlingen bij: leerling7 en leerling9, allebei bij rijnoord."
+      },
+      {
+        "vraag": "Waarom is de club domtoren na het tweede patroon verdwenen?",
+        "antwoord": "Bij domtoren speelt geen leerling. Het tweede patroon vindt dus geen feit dat bij domtoren past, en die rij valt af."
+      },
+      {
+        "vraag": "Welke variabele koppelt de twee patronen?",
+        "antwoord": "?club. Die staat in allebei de patronen, en krijgt in de laatste stap een rand."
+      },
+      {
+        "vraag": "Wat zou er gebeuren als je in het tweede patroon ?club vervangt door ?club2?",
+        "antwoord": "Dan zijn de patronen niet meer gekoppeld. Elke club in Utrecht komt dan met elke leerling die ergens speelt, ook als dat een andere club is. Er komen veel meer rijen."
+      }
     ],
     "kern": "Een variabele die in twee patronen staat, koppelt ze: alleen de combinaties waarin overal hetzelfde ding staat, blijven over."
   },
@@ -51,11 +87,20 @@
     "slug": "een-vraag-over-drie-bronnen",
     "titel": "Een vraag over drie bronnen",
     "begrippen": [
-      { "term": "Bron", "uitleg": "Een plek waar feiten vandaan komen: hier de administratie van een school, van een sportclub en van een gemeente." },
-      { "term": "Variabele", "uitleg": "Een woord met een vraagteken ervoor, zoals ?club. Het staat voor het ding dat je zoekt." },
-      { "term": "Patroon", "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele." }
+      {
+        "term": "Bron",
+        "uitleg": "Een plek waar feiten vandaan komen: hier de administratie van een school, van een sportclub en van een gemeente."
+      },
+      {
+        "term": "Variabele",
+        "uitleg": "Een woord met een vraagteken ervoor, zoals ?club. Het staat voor het ding dat je zoekt."
+      },
+      {
+        "term": "Patroon",
+        "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele."
+      }
     ],
-    "intro": "De kracht van SPARQL is dat je één vraag stelt aan feiten uit meerdere bronnen, zonder te zeggen welke bron wat weet. De bronnen gebruiken dezelfde adressen voor dezelfde dingen, dus de patronen koppelen vanzelf. Hier staat een vraag met vier patronen over een school, een sportclub en een gemeente. Klik op **Volgende** en kijk bij elk patroon wat er gebeurt met de rijen.",
+    "intro": "Met SPARQL stel je één vraag aan feiten uit meer bronnen, zonder te zeggen welke bron wat weet. Omdat de bronnen dezelfde adressen gebruiken, koppelen de patronen vanzelf. Klik op **Volgende** en kijk bij elk van de vier patronen wat er met de rijen gebeurt.",
     "onderschriften": [
       "Vier patronen. In woorden: welke leerling speelt bij een club, die club ligt in een plaats, die plaats ligt in provincie Utrecht, en welke naam heeft de leerling? Nergens staat uit welke bron een feit komt.",
       "Patroon 1: wie speelt bij welke club? Dat zijn 4 rijen: leerling7 en leerling9 bij rijnoord, leerling31 bij zwaluwen en leerling5 bij ijsselstreek. De feiten komen uit de bron van de club.",
@@ -64,11 +109,23 @@
       "Patroon 4: de naam van de leerling, uit de bron van de school. Elke rij krijgt een naam: Daan, Yara en Noor. Drie bronnen zijn met één vraag gecombineerd."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel rijen blijven er na patroon 3 over, en welke leerling valt af? Klik daarna door.", "antwoord": "3 rijen. De leerling die bij een club in Zwolle speelt (leerling5) valt af, want Zwolle ligt niet in provincie Utrecht." },
-      { "vraag": "Welke variabelen koppelen de patronen?", "antwoord": "?leerling koppelt patroon 1 en 4, ?club koppelt patroon 1 en 2 en ?plaats koppelt patroon 2 en 3." },
-      { "vraag": "Uit welke drie bronnen komen de feiten waarmee de vraag wordt beantwoord?", "antwoord": "De club (wie speelt waar, en waar ligt de club), de gemeente (welke provincie) en de school (de naam van de leerling)." },
-      { "vraag": "Wat zijn de namen in de laatste tabel?", "antwoord": "Daan, Yara en Noor." }
+      {
+        "vraag": "Welke leerling valt af bij patroon 3? Voorspel eerst en klik dan door.",
+        "antwoord": "leerling5. Die speelt bij een club in Zwolle, en Zwolle ligt niet in provincie Utrecht. Er blijven 3 rijen over."
+      },
+      {
+        "vraag": "Welke variabelen koppelen de patronen?",
+        "antwoord": "?leerling koppelt patroon 1 en 4, ?club koppelt patroon 1 en 2 en ?plaats koppelt patroon 2 en 3."
+      },
+      {
+        "vraag": "Uit welke drie bronnen komen de feiten waarmee de vraag wordt beantwoord?",
+        "antwoord": "De club (wie speelt waar, en waar ligt de club), de gemeente (welke provincie) en de school (de naam van de leerling)."
+      },
+      {
+        "vraag": "Wat zijn de namen in de laatste tabel?",
+        "antwoord": "Daan, Yara en Noor."
+      }
     ],
-    "kern": "Eén vraag kan feiten uit meerdere bronnen combineren. De variabelen koppelen de patronen, ook als de feiten in verschillende bronnen staan."
+    "kern": "Eén vraag kan feiten uit meer bronnen combineren. De variabelen koppelen de patronen, ook als de feiten in verschillende bronnen staan."
   }
 ]

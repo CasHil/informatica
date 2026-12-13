@@ -1,4 +1,4 @@
--- Repaircafe De Schroef: alle rijen. Alle namen en gegevens zijn verzonnen.
+-- Repaircafé De Schroef: alle rijen.
 -- Werkt alleen als je tabellen de namen van het namenblad hebben.
 INSERT INTO tafels (tafel, ruimte) VALUES ('Fietsen', 'Hal');
 INSERT INTO tafels (tafel, ruimte) VALUES ('Elektronica', 'Zaal 1');

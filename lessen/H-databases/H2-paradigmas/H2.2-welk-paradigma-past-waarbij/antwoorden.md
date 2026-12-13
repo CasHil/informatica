@@ -4,9 +4,9 @@ Bij de keuzeopdrachten telt de reden. Er is niet één goed antwoord: een leerli
 
 ## Opdracht 1
 
-(T1) | vraag | antwoord |
+| vraag | antwoord |
 | --- | --- |
-| 1. Lijken alle profielen op elkaar? | Nee, een profiel heeft soms een lijst talen of een website, en soms niet |
+| 1. Hebben alle profielen dezelfde vakjes? | Nee, een profiel heeft soms een lijst talen of een website, en soms niet |
 | 2. Wat gebeurt het vaakst? | Eén profiel helemaal lezen |
 | 3. Hoe erg is een tegenspraak? | Mild: een verkeerde bio is vervelend, niet ernstig |
 | **Vorm** | **Document** |
@@ -15,9 +15,9 @@ Bij de keuzeopdrachten telt de reden. Er is niet één goed antwoord: een leerli
 
 | onderdeel | vorm | reden 1 | reden 2 |
 | --- | --- | --- | --- |
-| Foto's met tags (T2) | document | elke foto heeft eigen vakjes (plaats, link, lijst tags) | je leest één foto met al zijn tags in één keer |
-| Wie wie volgt, en via via (T2) | graaf | de verbindingen zijn het gegeven | het aantal stappen ligt niet vooraf vast |
-| Abonnementen en betalingen (T2) | tabel | veel gelijke rijen die je telt en optelt | een betaling mag niet tegenspreken, regels als in H1.6 |
+| Foto's met tags | document | elke foto heeft eigen vakjes (plaats, link, lijst tags) | je leest één foto met al zijn tags in één keer |
+| Wie wie volgt, en via via | graaf | de verbindingen zijn het gegeven | het aantal stappen ligt niet vooraf vast |
+| Abonnementen en betalingen | tabel | veel gelijke rijen die je telt en optelt | een betaling mag niet tegenspreken, regels als in H1.6 |
 
 Veelgemaakte fouten:
 
@@ -27,27 +27,29 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-**a.** (T1) **30 plekken**, in elk document een.
+**a.** **30 plekken**, in elk document een.
 
-**b.** (T1) **1 plek**: de rij van 4H in `klassen`. De leerlingen wijzen naar hun klas, dus ze nemen de nieuwe mentor vanzelf mee.
+**b.** **1 plek**: de rij van 4H in `klassen`. De leerlingen wijzen naar hun klas, dus ze nemen de nieuwe mentor vanzelf mee.
 
-**c.** (T1) Er staan nu 28 leerlingen met mentor Bakker en 2 met mentor Jansen, allebei in 4H. De klas heeft twee mentoren, en niemand merkt het: een document is alleen tekst. Dit is de redundantie uit H1.4.
+**c.** Er staan nu 28 leerlingen met mentor Bakker en 2 met mentor Jansen, allebei in 4H. De klas heeft twee mentoren, en niemand merkt het: een document is alleen tekst. Dit is de redundantie uit H1.4.
 
-**d.** (I) Maak een apart document per klas: `{"klas": "4H", "mentor": "Bakker"}`, en zet in elke leerling alleen `{"naam": "Sam", "klas": "4H"}`. Bij een nieuwe mentor pas je **1 plek** aan. De prijs: om een leerling met zijn mentor te tonen heb je **2 opzoekingen** nodig, eerst de leerling, dan het klasdocument. Je hebt de koppeling teruggekregen. Een leerling die dit ziet, ziet dat een document met verwijzingen op een tabel gaat lijken. Dat is een goed inzicht en geen fout.
+**d.** Maak een apart document per klas, `{"klas": "4H", "mentor": "Bakker"}`, en zet in elke leerling alleen `{"naam": "Sam", "klas": "4H"}`. Bij een nieuwe mentor pas je dan **1 plek** aan.
+
+**e.** **2 opzoekingen**: eerst de leerling, dan het klasdocument. Je hebt de koppeling terug. Wie ziet dat een document met verwijzingen op een tabel gaat lijken, heeft een goed inzicht.
 
 ## Opdracht 4 (havo)
 
-**a.** (T2) **Tabel.** Veel gelijke rijen (lokaal, uur, les) die je telt en optelt, en een dubbele boeking mag niet voorkomen: dat bewaak je met regels, zoals in H1.6.
+**a.** **Tabel.** Veel gelijke rijen (lokaal, uur, les) die je telt en optelt, en een dubbele boeking mag niet voorkomen: dat bewaak je met regels, zoals in H1.6.
 
-**b.** (T2) **Graaf.** De reis is een weg langs lijnen (stations en verbindingen), en je weet niet vooraf hoeveel stappen het zijn.
+**b.** **Graaf.** De reis is een weg langs lijnen (stations en verbindingen), en je weet niet vooraf hoeveel stappen het zijn.
 
-**c.** (T2) **Document.** Elk recept heeft eigen vakjes en je leest steeds één recept helemaal.
+**c.** **Document.** Elk recept heeft eigen vakjes en je leest steeds één recept helemaal.
 
-**d.** (T2) **Tabel.** Alle cijfers hebben dezelfde vakjes, je telt en vergelijkt veel rijen, en de regel "tussen 1 en 10" bewaakt de database (`CHECK`, H1.6).
+**d.** **Tabel.** Alle cijfers hebben dezelfde vakjes, je telt en vergelijkt veel rijen, en de regel "tussen 1 en 10" bewaakt de database (`CHECK`, H1.6).
 
 ## Opdracht 5 (vwo)
 
-**a.** (T2)
+**a.**
 
 | onderdeel | vorm | reden |
 | --- | --- | --- |
@@ -55,23 +57,22 @@ Veelgemaakte fouten:
 | Kaartverkoop | tabel | stoelen en betalingen hebben vaste vakjes; een stoel mag niet twee keer verkocht zijn, en een betaling mag niet tegenspreken |
 | Tips van vrienden | graaf | de verbindingen zijn het gegeven, en "vriend van een vriend" heeft een onbekend aantal stappen |
 
-**b.** (I) Een goed advies noemt: (1) één vorm voor alles is eenvoudiger te beheren, (2) maar dan werkt een deel slecht: bijvoorbeeld de vriendentips in tabellen (een koppeling per stap) of de kaartverkoop in documenten (een kopie van de stoel kan tegenspreken), (3) twee of drie vormen kosten extra werk: gegevens moeten tussen de vormen kloppen (de film in het document en in de kaartverkoop), en het team moet alle vormen kennen. Streng nakijken op: een nadeel van elke keuze, niet alleen een voordeel.
+**b.** Een goed advies noemt: (1) één vorm voor alles is eenvoudiger te beheren, (2) maar dan werkt een deel slecht: bijvoorbeeld de vriendentips in tabellen (een koppeling per stap) of de kaartverkoop in documenten (een kopie van de stoel kan tegenspreken), (3) twee of drie vormen kosten extra werk: gegevens moeten tussen de vormen kloppen (de film in het document en in de kaartverkoop), en het team moet alle vormen kennen. Streng nakijken op: een nadeel van elke keuze, niet alleen een voordeel.
 
 ## Opdracht 6
 
-Alle code is uitgevoerd met Python 3.11 of nieuwer.
+Uitgevoerd met Python 3.11.
 
-**a.** (T1)
+**a.**
 
 ```
-Wijzigen
   Eva Lind wordt Eva Dekker, plekken in de documenten: 3
   Eva Lind wordt Eva Dekker, plekken in de tabel:      1
 ```
 
-**b.** (T2) Eva Lind is ook auteur van *Nachtvlucht* (samen met Joris Kok). Dat zijn drie boeken: *Het stille meer*, *Sterrenkijken* en *Nachtvlucht*. In de tabel `auteurs` staat Eva Lind nog steeds één keer.
+**b.** *Het stille meer*, *Sterrenkijken* en *Nachtvlucht* (met Joris Kok). *Nachtvlucht* staat niet in de les. In de tabel `auteurs` staat Eva Lind nog steeds één keer.
 
-**c.** (T1) Met `OUD = "Joris Kok"` en `NIEUW = "Joris Smit"`: 
+**c.**
 
 ```
   Joris Kok wordt Joris Smit, plekken in de documenten: 2
@@ -80,9 +81,9 @@ Wijzigen
 
 Joris Kok staat in *Nachtvlucht* en *De Stille Stad*.
 
-**d.** (T2) De tabellen geven elke combinatie van auteur en review: 2 auteurs keer 2 reviews is 4 rijen. Dat is een bekend gevolg van koppelen (JOIN uit C5.4): wat op één plek hoort, komt in meer rijen terug, en het programma moet ze weer samenvoegen. In het document ligt het al samen: één opzoeking.
+**d.** De tabellen geven elke combinatie van auteur en review: 2 auteurs keer 2 reviews is 4 rijen. Zo werkt koppelen met JOIN (C5.4): wat bij elkaar hoort, komt over meer rijen verspreid terug, en het programma moet het weer samenvoegen. In het document ligt het al bij elkaar: één opzoeking.
 
-**e.** (T2)
+**e.**
 
 ```python
 auteurs = {1: "Eva Lind", 2: "Tim Aarts", 3: "Lisa Mol", 4: "Joris Kok"}
@@ -96,11 +97,13 @@ boeken = [
 auteurs[1] = "Eva Dekker"
 ```
 
-Eva trouwt: **1 plek** (`auteurs[1]`). De pagina van *Code en koffie* kost nu **3 opzoekingen**: het boek, en daarna de namen van auteur 2 en 3 in `auteurs` (twee opzoekingen). Je hebt de kopie weg, maar de koppeling terug: dit lijkt op de tabellen.
+**1 plek**: `auteurs[1]`.
+
+**f.** **3 opzoekingen**: het boek, en daarna de namen van auteur 2 en 3 in `auteurs`. De kopie is weg, maar de koppeling is terug: dit lijkt op de tabellen.
 
 ## Exit-ticket
 
-1. (R) Doel 1. Sterk (één): alles over één ding ligt bij elkaar; elk ding mag eigen vakjes hebben. Zwak (één): een kopie moet je overal bijhouden (Eva Lind); tellen over alle documenten vraagt een lus. Een leerling die een sterk punt van de tabel opschrijft, heeft de vraag niet gelezen: vraag opnieuw. Veelgemaakte fouten: twee sterke punten opschrijven zonder zwak punt, of "het is flexibel" zonder uitleg.
-2. (T2) Doel 3. Een app met één ding tegelijk lezen en eigen vakjes, met een reden: een productpagina, een bericht, een recept, een profiel. Veelgemaakte fout: een document kiezen "omdat het modern is" of "omdat het kan", zonder de drie vragen.
-3. (T1) Doel 2. Documenten: **12 plekken**. Tabel: **1 plek**. Veelgemaakte fouten: 12 en 12 (de leerling denkt dat de naam in de tabel ook bij elk boek staat), of 2 en 1 (het getal uit de les zonder te schalen naar 12 boeken).
-4. Eigen antwoord, geen label. Gebruik deze antwoorden voor de start van H2.4.
+1. Doel 1. Sterk (één): alles over één ding ligt bij elkaar; elk ding mag eigen vakjes hebben. Zwak (één): een kopie moet je overal bijhouden (Eva Lind); tellen over alle documenten vraagt een lus. Een leerling die een sterk punt van de tabel opschrijft, heeft de vraag niet gelezen: vraag opnieuw. Veelgemaakte fouten: twee sterke punten opschrijven zonder zwak punt, of "het is flexibel" zonder uitleg.
+2. Doel 3. Een app met één ding tegelijk lezen en eigen vakjes, met een reden: een productpagina, een bericht, een recept, een profiel. Veelgemaakte fout: een document kiezen "omdat het modern is" of "omdat het kan", zonder de drie vragen.
+3. Doel 2. Documenten: **12 plekken**. Tabel: **1 plek**. Veelgemaakte fouten: 12 en 12 (de leerling denkt dat de naam in de tabel ook bij elk boek staat), of 2 en 1 (het getal uit de les zonder te schalen naar 12 boeken).
+4. Eigen antwoord. Gebruik de antwoorden voor de start van H2.4.

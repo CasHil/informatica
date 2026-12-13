@@ -15,7 +15,7 @@ Practicum: model, regels en vragen
 Les H2.3, practicum. Vorige les: H2.2 (welk paradigma past bij welke toepassing). Volgende les: H2.4 (de eindopdracht, individueel).
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny), één per tweetal, en per tweetal de map met bouw.py, rijen.sql en tabellen_sjabloon.sql (havo). Verder het werkblad H2.3 (één per leerling), wisbordjes, kladpapier of A3 voor het model, briefjes voor het exit-ticket en een pen om af te tekenen.
 Ik test `python3 bouw.py` op één computer. De tweetallen staan vooraf op een lijst bij de deur: typer en meelezer, die per mijlpaal wisselen.
-Dit is een practicumles: de instructie duurt 18 minuten en de rest van de tijd werken de tweetallen. Alle namen en gegevens zijn verzonnen.
+Dit is een practicumles: de instructie duurt 18 minuten en de rest van de tijd werken de tweetallen.
 -->
 
 ---
@@ -52,10 +52,10 @@ ONTDEKKEN (0:03 tot 0:08). CONTROLE 1: drie voorspellingen, ja of nee. Werkblad 
 Casus: de schoolkantine. Daan heeft een model gemaakt: leerlingen, bestellingen, broodjes. De kantine wil drie vragen beantwoorden. Ik vraag: "Kan dit model ze aan?"
 Bij elke vraag schrijft iedereen J of N op het wisbordje en steekt dat omhoog. Pas daarna klik ik.
 Klik 1: vraag 1 staat er. De klas voorspelt. Klik 2: het pad loopt van leerlingen naar bestellingen via de lijn: ja.
-Klik 3: vraag 2. De klas voorspelt. Klik 4: het pad stopt: bestellingen heeft geen kolom die naar broodjes wijst. De gele ? staat op de plek van de lijn.
+Klik 3: vraag 2. De klas voorspelt. Klik 4: het pad stopt: bestellingen heeft geen kolom die naar broodjes wijst. Het vraagteken staat op de plek van de lijn.
 Klik 5: vraag 3. De klas voorspelt. Klik 6: het pad komt tot bestellingen en stopt. Eén ontbrekende verwijzing breekt twee vragen.
 Ik vraag de klas: "Wat ontbreekt en in welke tabel?" Twee leerlingen antwoorden, daarna klik ik voor klik 7: broodje_id in bestellingen.
-De klas let op de plek waar het pad stopt (de gele ?). Een leerling legt uit waarom één ontbrekende verwijzing twee vragen breekt.
+De klas let op de plek waar het pad stopt (het vraagteken). Een leerling legt uit waarom één ontbrekende verwijzing twee vragen breekt.
 Ik zeg nog niets over een naam voor wat we deden. Ik vraag alleen: "Wie had dit gezien voordat er iets gebouwd was?"
 -->
 
@@ -213,7 +213,7 @@ Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 
 - Teken het model, loop de vragen na
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan partner, dan ik
+- Vast? Eerst je partner, dan ik
 
 <Timer :minuten="8" />
 
@@ -221,7 +221,7 @@ Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 PRACTICUM, deel 1 (0:18 tot 0:26). Werkblad opdracht 3. Geen computers. Het tweetal leest het verhaal, tekent het ER-diagram (H1.2) en doet de vragentest met een potlood: bij elke vraag schrijven ze het pad op en kijken ze of het doorloopt.
 Ik loop langs elk tweetal en teken mijlpaal 1 af als: (1) er vier entiteiten met een sleutel zijn, (2) alle lijnen een 1 en een N hebben, (3) het model de tussentabel goed heeft: bezoekers en vrijwilligers horen via reparaties bij elkaar, (4) de drie paden doorlopen. Het lesplan zegt wat ik daarbij zie en wat ik vraag.
 Bij het aftekenen geef ik het namenblad (laatste bladzijde van het werkblad, af te knippen): de namen voor tabellen en kolommen, zodat rijen.sql past. Wie ik niet heb gezien, krijgt het om 0:26 toch. Die tweetallen loop ik tijdens mijlpaal 2 langs.
-Ik zeg de zes punten: wat (het model en de vragentest, daarna mijlpaal 2 en 3), hoe (in het tweetal dat ik heb samengesteld, typer en meelezer; de eerste twee minuten zonder hulp), hoe lang (de timer: acht, elf en zeven minuten), hulp (hulpkaart, partner, ik), het werk (ik teken de mijlpalen af, er is geen cijfer, en huiswerk doe je thuis) en klaar (een vierde vraag voor het café bedenken en zijn pad volgen).
+Ik zeg de zes punten: wat (het model en de vragentest, daarna mijlpaal 2 en 3), hoe (in het tweetal dat ik heb samengesteld, typer en meelezer; de eerste twee minuten zonder hulp), hoe lang (de timer: acht, elf en zeven minuten), hulp (partner, ik), het werk (ik teken de mijlpalen af, er is geen cijfer, en huiswerk doe je thuis) en klaar (een vierde vraag voor het café bedenken en zijn pad volgen).
 Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan het model van het bord. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik start de timer op 8 minuten. Wie klaar en afgetekend is, begint met opdracht 4a op papier (de volgorde van de rijen) en wacht tot 0:28 met de computer.
 -->
@@ -289,12 +289,12 @@ Ik teken af bij elk tweetal: de drie meldingen staan op het scherm en een leerli
 3. Schrijf de JOIN-regels voor het pad.
 
 <!--
-AFSLUITING (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan op de laatste bladzijde van het werkblad.
+AFSLUITING (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan ook op het werkblad, vóór het namenblad.
 1 (doel 1): model klanten, bestellingen en producten waarin bestellingen geen verwijzing naar producten heeft; de vraag "Welke klanten kochten een fietsbel?" Goed: de verwijzing product_id in bestellingen ontbreekt.
 2 (doel 2): vul klanten, bestellingen en producten. Goed: klanten en producten eerst, in elke volgorde, bestellingen als laatste.
 3 (doel 3): voor het pad reparaties, vrijwilligers en tafels: schrijf de twee JOIN-regels. Goed: JOIN vrijwilligers ON reparaties.vrijwilliger_id = vrijwilligers.vrijwilliger_id en JOIN tafels ON vrijwilligers.tafel = tafels.tafel.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 3 goed, dan loop ik in H2.4 eerst langs die leerlingen.
-Tot slot zeg ik wat huiswerk is (zie lesplan) en dat de volgende les de eindopdracht is: dezelfde stappen, nu individueel, voor een situatie naar keuze.
+Tot slot zeg ik wat huiswerk is: havo 5c en 5d, vwo 5c, 5d en 6, en dat de volgende les de eindopdracht is: dezelfde stappen, nu individueel, voor een situatie naar keuze.
 -->
 
 ---
@@ -307,5 +307,5 @@ Dezelfde stappen, nu alleen, met een eigen situatie
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). In H2.4 kiest iedereen een eigen situatie en maakt model, database en vragen, plus een verantwoording met een afweging tegenover een ander databaseparadigma. De beoordeling met niveaus staat op het werkblad van H2.4.
-Vandaag niets in te leveren, behalve het exit-ticket. Mijlpalen die niet af zijn, doet de klas als huiswerk (zie werkblad).
+Vandaag niets in te leveren, behalve het exit-ticket. Mijlpalen die niet af zijn, maakt het tweetal thuis af.
 -->

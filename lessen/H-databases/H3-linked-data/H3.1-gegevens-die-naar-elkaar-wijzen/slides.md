@@ -152,7 +152,7 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:20 tot 0:21). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
-Wie A of B kiest, noemt onderwerp of object. Dan ga ik terug naar slide 8, klik 1, de drie kleuren.
+Wie A of B kiest, noemt onderwerp of object. Dan ga ik terug naar slide 8, klik 1, en stellen we samen de drie vragen.
 Wie D kiest, ziet de triple nog als één stuk. Ik laat die leerling de drie delen aanwijzen in de tekening.
 Heeft minder dan 80% het goed, dan laat ik slide 8, klik 1 en 2, nog eens zien en zegt de klas de zinnen.
 -->
@@ -169,7 +169,7 @@ clicks: 2
 UITLEG stap 2 (0:21 tot 0:25). Eén nieuw idee: een ding krijgt een URI, een uniek adres.
 Vóór de klik vraag ik: "Hier staan de namen weer. Wat gaat er mis?" (Sam is twee mensen.) De klas voorspelt en let op de twee Sams. Na klik 1 legt een leerling uit waarom twee adressen twee knopen geven.
 Klik 1: "Nu krijgt elk ding een eigen adres. De school noemt zijn leerling leerling12. De club noemt zijn trainer trainer3. Twee adressen, dus twee knopen: de twee Sams vallen uit elkaar. 'Sam' zelf is alleen een tekst. Teksten en getallen heten waarden, ze staan tussen aanhalingstekens en hebben geen eigen adres."
-Ik zeg: ex: is de afkorting voor het begin van elk adres. Het hele adres is http://example.org/leerling12. Dit adres is verzonnen. Echte URI's lijken er sterk op: een webadres dat een ding aanwijst, ook als er geen pagina achter staat. URI en URL zijn in de praktijk bijna uitwisselbaar; ik zeg 'adres'.
+Ik zeg: ex: is de afkorting voor het begin van elk adres. Het hele adres is http://example.org/leerling12. Dit is een voorbeeldadres. Echte URI's lijken er sterk op: een webadres dat een ding aanwijst, ook als er geen pagina achter staat. URI en URL zijn in de praktijk bijna uitwisselbaar; ik zeg 'adres'.
 Klik 2: "Utrecht heeft maar één adres, ex:utrecht. Allebei de bronnen gebruiken dat. Daardoor klikken de twee tekeningen op die plek aan elkaar vast. Niemand hoeft ze te plakken."
 Hoe je het opschrijft, komt in de volgende stap.
 -->
@@ -201,7 +201,7 @@ clicks: 1
 CONTROLE 3 (0:26 tot 0:27). De klas gebruikt de wisbordjes. Doel 2.
 Goed: B. Het adres maakt de koppeling, niet de naam.
 Wie A kiest, zit nog bij de eerste tekening van de les. Dan ga ik terug naar slide 5 (de twee Sams).
-Wie D kiest: bij linked data spreek je juist af, zodat de computer niet hoeft te gokken. Ik zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5, vwo).
+Wie D kiest: bij linked data spreek je juist af, zodat de computer niet hoeft te gokken. Ik zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5b, verdieping).
 Heeft minder dan 80% het goed, dan laat ik slide 10, klik 2, nog eens zien: de twee pijlen naar ex:utrecht.
 -->
 
@@ -288,7 +288,7 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af voordat het zelf
 - Basis: opdracht 2, 3, 4
 - Verdieping: opdracht 3, 4, 5
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -300,7 +300,7 @@ Klaar? Opdracht 6a. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 6a op papier).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 6a op papier).
 Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk (computer nodig).
 -->
 

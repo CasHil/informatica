@@ -74,7 +74,7 @@ Zet ze daarna alle drie in één tabel. Wat valt je op?
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). De klas werkt in tweetallen, op papier, vijf minuten. Ik zeg nog niets over documenten of lege vakjes.
-Opdracht 1: elk boek op een eigen kaartje, met alles wat je weet. Daarna alle drie in één tabel met vaste kolommen.
+Eerst: elk boek op een eigen kaartje, met alles wat je weet. Daarna: alle drie in één tabel met vaste kolommen. (Dit staat niet op het werkblad.)
 Ik loop rond en kijk wat ze doen: vaak krijgt elk kaartje alleen de vakjes die het nodig heeft, en krijgt de tabel kolommen als "auteur 2" en "MB".
 Vragen die helpen: "Waar zet je Lisa Mol?" "Wat zet je bij Sterrenkijken onder pagina's?" "Heeft je kaartje ook zo'n leeg vakje?"
 Ik zeg niet welke tweetallen goed zitten en welke fout, want ze zien het straks zelf.
@@ -349,10 +349,10 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en doen we opdracht 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2a tot g, 3a tot c
-- Vwo: 3a tot c, 4a, 4b
+- Havo: 2a tot en met 2g, 3a tot en met 3c
+- Vwo: 3a tot en met 3c, 4a en 4b
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -364,10 +364,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (opdracht 6).
 Wie bij controle 3, 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles gaat op papier, dus een computer is niet nodig.
-Opdracht 5 (computer, leesclub.py en boeken.json) is huiswerk, ongeveer 15 minuten.
-Het lesplan zegt per opdracht hoeveel minuten ik reken.
+Huiswerk: havo opdracht 2h, 3d en 5a tot en met 5d; vwo opdracht 3d, 4c, 4d en 5. Opdracht 5 gaat op de computer, met leesclub.py en boeken.json.
 -->
 
 ---

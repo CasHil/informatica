@@ -2,32 +2,30 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen en gegevens zijn verzonnen. Opdracht 1 tot en met 5 doe je op papier. Opdracht 6 en 7 hebben een computer nodig.
+Opdracht 6 doe je op de computer, de rest op papier.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Drie vragen om een vorm te kiezen.**
+>
+> 1. Hebben alle dingen dezelfde vakjes? Ja: tabel. Nee: document.
+> 2. Wat gebeurt het vaakst? Eén ding helemaal lezen: document. Veel dingen tellen of vergelijken: tabel. Lijnen volgen: graaf.
+> 3. Hoe erg is een tegenspraak? Heel erg: tabel, met regels die de database bewaakt.
 
-Drie vragen om te kiezen:
+## Opdracht 1: kies samen een vorm voor de profielen
 
-1. Lijken alle dingen op elkaar (dezelfde vakjes)? Ja: tabel. Nee: document.
-2. Wat gebeurt het vaakst? Eén ding helemaal lezen: document. Veel dingen tellen of vergelijken: tabel. Lijnen volgen: graaf.
-3. Hoe erg is een tegenspraak? Heel erg: tabel, met regels die de database bewaakt.
-
-## Opdracht 1: de fotoapp, samen
-
-Een fotoapp heeft vier onderdelen: profielen, foto's met tags, wie wie volgt, en abonnementen met betalingen. Het eerste doen we samen.
+Een fotoapp heeft vier onderdelen: profielen, foto's met tags, wie wie volgt, en abonnementen met betalingen. De profielen doe je samen met je docent.
 
 **Profielen.** Elk profiel heeft een naam, een bio en soms een lijst met talen, een website of een verjaardag. Je leest steeds één profiel.
 
 | vraag | antwoord |
 | --- | --- |
-| 1. Lijken alle profielen op elkaar? | |
+| 1. Hebben alle profielen dezelfde vakjes? | |
 | 2. Wat gebeurt het vaakst? | |
 | 3. Hoe erg is een tegenspraak? | |
 | **Vorm** | |
 
-## Opdracht 2: de fotoapp, alleen
+## Opdracht 2: kies zelf voor de rest van de fotoapp
 
-Doe hetzelfde voor de andere drie onderdelen. Schrijf bij elk onderdeel de vorm en twee redenen.
+Kies voor de andere drie onderdelen een vorm. Schrijf er twee redenen bij.
 
 | onderdeel | vorm | reden 1 | reden 2 |
 | --- | --- | --- | --- |
@@ -35,7 +33,7 @@ Doe hetzelfde voor de andere drie onderdelen. Schrijf bij elk onderdeel de vorm 
 | Wie wie volgt, en wie je misschien kent via via | | | |
 | Abonnementen en betalingen | | | |
 
-## Opdracht 3: wijzigen tellen (havo en vwo, ongeveer 4 minuten)
+## Opdracht 3: op hoeveel plekken pas je het aan?
 
 Een school bewaart elke leerling als document. In elk document staat ook de naam van de mentor:
 
@@ -47,46 +45,88 @@ In klas 4H zitten 30 leerlingen. Mevrouw Bakker wordt de nieuwe mentor van 4H.
 
 **a.** Op hoeveel plekken pas je de mentor aan als je alle leerlingen als documenten bewaart?
 
+.........................................................................................................
+
 **b.** De school bewaart de mentor in plaats daarvan één keer in een tabel `klassen`, en de leerlingen wijzen naar hun klas. Op hoeveel plekken pas je de mentor nu aan?
+
+.........................................................................................................
 
 **c.** Een medewerker past 28 van de 30 documenten aan en vergeet er twee. Wat zie je daarna in de gegevens?
 
-**d.** (vwo, huiswerk, uitleggen) Je kunt de kopie in de documenten ook vermijden. Hoe? Schrijf op hoe de documenten er dan uitzien, en wat het kost als je een leerling met zijn mentor wilt tonen.
+.........................................................................................................
 
-## Opdracht 4: kiezen (havo, ongeveer 5 minuten)
+**d.** (vwo) Je kunt de kopie van de mentor in de documenten ook vermijden. Schrijf op hoe de documenten er dan uitzien.
 
-Kies **tabel**, **document** of **graaf** en schrijf één reden.
+.........................................................................................................
+
+**e.** (vwo) Hoeveel opzoekingen kost het dan om een leerling met zijn mentor te tonen?
+
+.........................................................................................................
+
+## Opdracht 4: kies een vorm (havo)
+
+Kies bij elke situatie **tabel**, **document** of **graaf**. Schrijf er één reden bij.
 
 **a.** Een school wil per lokaal en per uur zien welke les er is, en tellen hoeveel uur elke docent geeft. Een lokaal mag nooit dubbel geboekt zijn.
 
+.........................................................................................................
+
 **b.** Een reisplanner zoekt de reis van Zwolle naar Maastricht met zo weinig mogelijk overstappen.
+
+.........................................................................................................
 
 **c.** Een kookapp bewaart recepten. Een bakrecept heeft een oventemperatuur en een rijstijd, een salade niet. Elke pagina toont één recept.
 
+.........................................................................................................
+
 **d.** Een digitaal rapport bewaart alle cijfers van de school. Een cijfer moet tussen 1 en 10 liggen.
 
-## Opdracht 5: afwegen (vwo, ongeveer 6 minuten)
+.........................................................................................................
+
+## Opdracht 5: geef een advies (vwo)
 
 Een bioscoop-app heeft drie onderdelen: **films** (een speelfilm heeft acteurs en een leeftijdsgrens, een documentaire een onderwerp en een regisseur), **kaartverkoop** (stoelen en betalingen) en **tips van vrienden** ("deze film zag je vriend, en de vriend van je vriend").
 
-**a.** Kies voor elk onderdeel een vorm en schrijf een reden met de drie vragen.
+**a.** Kies voor elk onderdeel een vorm. Schrijf een reden op met de drie vragen.
 
-**b.** Je team wil toch één vorm voor alles, omdat dat eenvoudiger is. Schrijf een advies van hoogstens vijf zinnen: welke vorm zou je kiezen, wat kost dat bij de andere onderdelen, en wat is het nadeel van twee vormen naast elkaar?
+| onderdeel | vorm | reden |
+| --- | --- | --- |
+| films | | |
+| kaartverkoop | | |
+| tips van vrienden | | |
 
-## Opdracht 6: de boeken in Python (huiswerk, ongeveer 15 minuten)
+**b.** Je team wil één vorm voor alles, omdat dat eenvoudiger is. Schrijf een advies van hoogstens vijf zinnen. Noem welke vorm je dan kiest, wat dat kost bij de andere onderdelen, en wat het nadeel is van meer vormen naast elkaar.
 
-Zet `afweging.py` in een map en start het. Het programma bewaart vijf boeken als documenten en als tabellen en laat zien wat een wijziging en een pagina kosten. Je typt zelf geen SQL.
+.........................................................................................................
 
-**a.** (traceren) Wat staat er na het starten op het scherm? Schrijf de eerste twee regels onder "Wijzigen" op.
+## Opdracht 6: vergelijk de vormen in Python
 
-**b.** (uitleggen) In de documenten zijn het nu 3 plekken en niet 2. Waarom? Zoek in het programma welk boek er bij is gekomen.
+Start `afweging.py`. Het programma bewaart vijf boeken als documenten en als tabellen, en laat zien wat een wijziging en een pagina kosten.
 
-**c.** (traceren) Bovenin staan `OUD` en `NIEUW`. Zet `OUD` op `"Joris Kok"` en `NIEUW` op `"Joris Smit"`. Wat geven de twee regels nu?
+**a.** Schrijf de twee regels onder "Wijzigen" op.
 
-**d.** (uitleggen) Onder "Lezen" komen vier rijen uit de tabellen, voor één boek met twee auteurs en twee reviews. Waarom vier en niet twee of drie?
+.........................................................................................................
 
-**e.** (vwo, schrijven) Pas de documenten aan zodat er geen kopie van de naam is: geef elke auteur een nummer in een dictionary `auteurs = {1: "Eva Lind", ...}` en zet in elk boek een lijst met nummers. Hoeveel plekken pas je nu aan als Eva trouwt? Hoeveel opzoekingen kost nu de pagina van *Code en koffie*?
+**b.** In de les waren het 2 plekken in de documenten, nu 3. In welke boeken staat Eva Lind in het programma?
 
-## Opdracht 7: voor wie klaar is
+.........................................................................................................
 
-Bedenk een app die jij gebruikt. Verdeel hem in drie onderdelen, kies per onderdeel een vorm met de drie vragen en schrijf een reden. Laat een klasgenoot beslissen of hij het eens is.
+**c.** Zet bovenin `OUD` op `"Joris Kok"` en `NIEUW` op `"Joris Smit"`. Start opnieuw. Wat geven de twee regels onder "Wijzigen" nu?
+
+.........................................................................................................
+
+**d.** Onder "Lezen" komen vier rijen uit de tabellen, voor één boek met twee auteurs en twee reviews. Leg uit waarom het er vier zijn.
+
+.........................................................................................................
+
+**e.** (vwo) Pas de documenten aan zodat er geen kopie van een naam meer is. Geef elke auteur een nummer in een dictionary `auteurs = {1: "Eva Lind", ...}` en zet in elk boek een lijst met nummers. Op hoeveel plekken pas je de naam nu aan als Eva trouwt?
+
+.........................................................................................................
+
+**f.** (vwo) Hoeveel opzoekingen kost de pagina van *Code en koffie* nu?
+
+.........................................................................................................
+
+## Opdracht 7: kies vormen voor je eigen app (extra)
+
+Neem een app die jij gebruikt en verdeel hem in drie onderdelen. Kies per onderdeel een vorm met de drie vragen en schrijf een reden op. Vraag een klasgenoot of die het met je eens is.

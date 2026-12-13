@@ -15,7 +15,6 @@ Een database bouwen met SQL
 Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (regels bewaken: sleutels en beperkingen).
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql en uitleningen_rijen.sql in één map. Werkblad H1.5, wisbordjes, exit-tickets.
 Ik test bouw.py van tevoren op één computer: `python3 bouw.py` moet "Typ SQL" tonen. Staat er al een bieb.db in de map, dan kunnen leerlingen `nieuw` typen.
-Alle namen, titels en gegevens zijn verzonnen.
 -->
 
 ---
@@ -76,7 +75,7 @@ import { ontdek } from './sql'
 <!--
 ONTDEKKEN (0:07 tot 0:10). De klas voorspelt eerst: "Straks klik ik op de eerste regel. Wat staat er dan rechts? Een tabel met rijen? Een lege tabel? Niets?" Voor elke mogelijkheid steken de leerlingen een hand op.
 De klas let op wat er rechts verandert bij elke regel (is er een tabel, staan er rijen in?). Een leerling legt uit waarom de tabel na klik 1 er wel is, maar leeg.
-Klik 1: CREATE TABLE. De tabel bestaat, de kolommen en hun types staan er (grijs onder de naam), maar er staat geen rij in. Ik vraag: "Wat weet de computer nu?" De vorm van de tabel.
+Klik 1: CREATE TABLE. De tabel bestaat, de kolommen en hun types staan er (klein onder de naam), maar er staat geen rij in. Ik vraag: "Wat weet de computer nu?" De vorm van de tabel.
 Klik 2: de eerste rij erbij. Klik 3: de tweede.
 Ik vraag: "Hoe verhoudt dit zich tot jullie stappen?" Waarschijnlijk: eerst de tabel, dan de rijen. Dat klopt.
 De tweede ontdekking zeg ik hardop: "De computer wil van elke kolom weten welke soort waarde erin komt. TEXT voor tekst, INTEGER voor hele getallen."
@@ -178,7 +177,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: INSERT INTO met een lijst kolomm
 Klik 0, regel 1: "In welke tabel, en welke kolommen vul ik?" Klik 1, regel 2: "De waarden, in dezelfde volgorde: lid_id is 1, naam is 'Sam', klas is '4H'." Klik 2: alles.
 Ik zeg: "Tel het aantal kolommen op regel 1 en het aantal waarden op regel 2. Die moeten gelijk zijn."
 Tekst met enkele aanhalingstekens: in C5.2 zagen jullie dat al bij WHERE klas = '4H'. Het getal 1 staat zonder.
-Bewust niet erbij: meer rijen in één INSERT, UPDATE en DELETE (vwo-opdracht 5 laat UPDATE zien).
+Bewust niet erbij: meer rijen in één INSERT, UPDATE en DELETE (vwo-opdracht 6 laat UPDATE zien).
 -->
 
 ---
@@ -303,7 +302,7 @@ Daarna zeg ik: "Vandaag controleren we dit met de query. In H1.6 zorgen we dat d
 4. Typ `@leden_rest.sql` en dan `tabellen`
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, wij doen) en 3 (leden, jij doet). Computers aan.
+BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): bouw.py openen en starten. Wie al een bieb.db heeft, typt `nieuw`. Ik loop rond bij wie niet start.
 Regel 2 (wij doen, 2 minuten): ik typ op het scherm en zeg hardop mee, de klas typt: CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT); dan INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen'); en ('4V', 'De Wit'). Daarna `tabellen`: de klas ziet "klassen(klas TEXT (sleutel), mentor TEXT) 2 rijen".
 Regel 3 (jij doet, 3 minuten): zelf CREATE TABLE leden en de rijen van Sam en Noor (lid_id 1 en 2). Gegevens staan op het werkblad. Krijgt iemand fouten, dan leest die de melding (slide 11).
@@ -315,14 +314,14 @@ Is minder dan 80% van de leerlingen na 3 minuten bij regel 4? Dan laat ik regel 
 
 # Nu jij: bouw de rest van de bieb
 
-- Havo: 4 en 5
-- Vwo: 4, 5 en 6
+- Havo: 4 en 5a tot en met 5d
+- Vwo: 4, 5a tot en met 5d en 6a
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Lees de melding, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lees de foutmelding. Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Opdracht 7. Ik kijk mee.
 
 </div>
 
@@ -330,11 +329,11 @@ Lees de foutmelding. Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen 5 leden hebben. Lukt dat niet, dan gaan we eerst samen verder.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5e en 7 doe je thuis) en klaar (opdracht 7).
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de melding lezen, dan de buur, dan ik) en klaar (opdracht 7).
 Wie bij controle 1 tot 4 een fout antwoord had, werkt eerst met mij aan opdracht 4.
-Tijd: havo opdracht 4 (boeken: CREATE, twee rijen, het bestand) in 4 minuten, opdracht 5 (uitleningen en de controle met JOIN) in 5 minuten. Vwo opdracht 4 in 3, 5 in 3, 6 (UPDATE) in 3.
+Tijd: havo opdracht 4 (boeken: CREATE, twee rijen, het bestand) in 4 minuten, opdracht 5 (uitleningen en de controle met JOIN) in 5 minuten. Vwo opdracht 4 in 3, 5 in 3, 6a (UPDATE) in 3.
 Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden en vraag "Hoe controleer je dat de tabel klopt?" of "Wat is je volgende stap?".
-Wat niet af is, en opdracht 7, is huiswerk.
+Huiswerk: havo opdracht 5e tot en met 5g en 7a, vwo opdracht 5e tot en met 5g, 6b, 6c en 7.
 -->
 
 ---

@@ -1,4 +1,4 @@
-// Gegevens van de schoolbieb voor H1.4. Alles is verzonnen.
+// Gegevens van de schoolbieb voor H1.4.
 export const lijst = {
   naam: 'uitleenlijst',
   kolommen: ['nr', 'lid', 'klas', 'mentor', 'boek', 'schrijver', 'datum'],

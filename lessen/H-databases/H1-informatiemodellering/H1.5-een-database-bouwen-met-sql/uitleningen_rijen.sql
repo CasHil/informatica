@@ -1,4 +1,4 @@
--- Alle 10 uitleningen. Maak eerst de tabel uitleningen (opdracht 4).
+-- Alle 10 uitleningen. Maak eerst de tabel uitleningen (werkblad opdracht 5a).
 INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (1, 1, 1, '2026-09-07');
 INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (2, 1, 2, '2026-09-21');
 INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (3, 2, 1, '2026-09-08');
