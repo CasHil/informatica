@@ -10,7 +10,7 @@
 
 ## Opdracht 1
 
-(T1) Maatregel en laag per bedreiging:
+**a.** (T1)
 
 | Bedreiging | Maatregel | Laag |
 | --- | --- | --- |
@@ -18,13 +18,13 @@
 | Een virus versleutelt alle bestanden | updates en een back-up | updates: logische laag (de fout in het besturingssysteem, zoals in E2.1); back-up: fysieke laag (kopie op een andere plek) |
 | Water in de serverruimte | back-up op een andere plek | fysieke laag |
 
-Vergelijking met het huiswerk: leerlingen schreven in E2.1 eigen woorden op. Een idee past als het hetzelfde doet als de maatregel (bijvoorbeeld "een kopie op een andere plek" is een back-up). Een idee kan beter zijn als het alleen helpt bij één kant (bijvoorbeeld "niet op de server zetten" helpt niet als het toch gebeurt).
+**b.** (T2) Eigen antwoord. Een idee past als het hetzelfde doet als de maatregel: "een kopie op een andere plek" is een back-up.
 
 ## Opdracht 2
 
 **a.** (T1)
 
-| Wat er getypt wordt | Hash daarvan | Gelijk? | Binnen? |
+| getypt | hash daarvan | gelijk? | binnen? |
 | --- | --- | --- | --- |
 | Welkom | `c459cd7dee3c` | nee | nee |
 | welkom | `c7052310ddf1` | ja | ja |
@@ -81,20 +81,13 @@ Veelgemaakte fouten: 26 en 94 verwisselen; lengte en aantal soorten optellen in 
 
 **c.** (T2) `vingerafdruk("q8Lw" + "pizza")[:12]` geeft `4f7a0d73d948`, anders dan `9ed1515819de`. Het wachtwoord is hetzelfde, het zout maakt de hash anders.
 
-**d.** (T2) Eigen antwoord. Controleer: de hash is van zout plus wachtwoord, en de klasgenoot ziet het wachtwoord niet.
+**d.** (T2) Eigen antwoord. Controleer dat de hash van zout plus wachtwoord gemaakt wordt.
 
 **e.** (I) Op een gewone computer meestal 10^5 tot enkele 10^6 hashes per seconde (de uitkomst hangt af van de computer en van Python). Bij 10^6 per seconde is 26^8 gedeeld door 10^6 ongeveer 2,1 · 10^5 seconden, ruim twee dagen; bij 10^5 per seconde ruim 24 dagen. Het verschil met 21 seconden: de aanname van 10^10 per seconde komt van speciale hardware, niet van een gewone computer met Python.
 
-## Opdracht 6
-
-**a.** (T2) Bijvoorbeeld:
+**f.** (I) Bijvoorbeeld:
 
 ```python
-import hashlib
-
-def vingerafdruk(tekst):
-    return hashlib.sha256(tekst.encode()).hexdigest()
-
 woorden = ["zomer", "welkom", "voetbal", "pizza", "wachtwoord"]
 lek = ["c7052310ddf1", "9871e0edd0ca"]
 for woord in woorden:
@@ -102,11 +95,9 @@ for woord in woorden:
         print("gevonden:", woord)
 ```
 
-**b.** (T2) Gevonden: `c7052310ddf1` is welkom. Niet gevonden: `9871e0edd0ca` is `tulp7x`, dat staat niet in het lijstje (het bevat een cijfer en is geen woord).
+Uitvoer: `gevonden: welkom` (`c7052310ddf1`). `9871e0edd0ca` is `tulp7x`; dat staat niet in de lijst, want het is geen woord. Een wachtwoord dat een gewoon woord is, vindt een aanvaller snel door een lijst af te lopen. Lengte en willekeur helpen, een bekend woord niet.
 
-**c.** (I) Een wachtwoord dat een gewoon woord is, vindt iemand snel door een lijst af te lopen, zonder alle mogelijkheden te proberen. Daarom helpt lengte en willekeur, niet het hebben van een bekend woord. De volgende stap (hoe je zulke wachtwoorden verstandig kiest en onthoudt) is een gewoonte, geen techniek.
-
-## Opdracht 7
+## Opdracht 6
 
 **a.** (T1) Virusscanner geeft alarm: detectie. Back-up terugzetten: correctie. Computer van het netwerk halen: repressie. Geen onbekende usb-sticks meer gebruiken: preventie. Veelgemaakte fout: de back-up als preventie noemen; hij werkt pas nadat het misging.
 
@@ -117,7 +108,7 @@ for woord in woorden:
 1. (R, doel 1) Een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat. De site maakt een hash van wat je typt en vergelijkt die met de hash in de database. Veelgemaakte fout: "de site versleutelt het wachtwoord" (versleutelen kan terug, een hash niet).
 2. (T1, doel 2) 26 keer zoveel (bij kleine letters). Accepteer ook: "elke letter erbij vermenigvuldigt het aantal met het aantal soorten tekens".
 3. (T2, doel 3) Een back-up op een andere plek, fysieke laag. Veelgemaakte fout: "updates" of "firewall": die helpen bij fouten en pakketjes, niet bij verbrande hardware.
-4. Open, geen label; gebruik de antwoorden voor het begin van de volgende les over beveiliging.
+4. Eigen antwoord, zonder label.
 
 ## Controle van de moment-antwoorden in het deck
 

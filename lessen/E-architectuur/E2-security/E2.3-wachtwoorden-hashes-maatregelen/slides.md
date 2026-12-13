@@ -45,7 +45,7 @@ build: lines
 De database staat online. Kijk wat erin staat.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Alles hier is verzonnen: de webshop, de gebruikers, de wachtwoorden.
+ONTDEKKEN (0:03 tot 0:04).
 Ik zeg: "Iemand heeft de database van een webshop gekopieerd en online gezet. Dit is een stukje ervan." Daarna ga ik naar de volgende slide.
 -->
 
@@ -159,7 +159,7 @@ uit = hashlib.sha256(t).hexdigest()
 print(uit[:12])`
 const stappen = [
   { regel: 1, zeg: 'Haal de bibliotheek hashlib erbij, net als random.' },
-  { regel: 2, vars: { t: "b'pizza'" }, zeg: 'Dit is het wachtwoord dat Sam typt, als bytes. Het is verzonnen.' },
+  { regel: 2, vars: { t: "b'pizza'" }, zeg: 'Dit is het wachtwoord dat Sam typt, als bytes.' },
   { regel: 3, vars: { uit: '"9ed1515819de..."' }, zeg: 'De machine maakt de hash: 64 tekens. Hier staan er 12.' },
   { regel: 4, uit: '9ed1515819de', zeg: 'Toon alleen de eerste 12 tekens.' },
 ]
@@ -386,19 +386,19 @@ Heeft minder dan 80% het goed, dan doe ik nog een geval op het bord, bijvoorbeel
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo en vwo: 3 en 4
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, je buur, dan ik
-- Klaar? Begin aan het huiswerk
+- Havo en vwo: opdracht 3 en 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 2 (havo) of 5
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 goed ging.
-Ik zeg de zes punten: wat (de route; een rekenmachine mag), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5 met de computer) en klaar (begin aan het huiswerk 3e).
-Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2 (2 minuten), 3a tot en met 3c (4 minuten), 4 (3 minuten). Vwo: opdracht 3a tot en met 3d (5 minuten), 4 (4 minuten). Rekenmachine mag.
+Ik zeg wat er op de slide staat: de eerste twee minuten werkt iedereen alleen, een rekenmachine mag. Ik wijs de timer aan.
+Havo: opdracht 3a tot en met 3c (4 minuten) en 4 (3 minuten). Vwo: opdracht 3a tot en met 3d (4 minuten) en 4a en 4b (3 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?". Geen computer nodig in de les.
-Huiswerk: opdracht 5 (computer, ongeveer 15 minuten, beide routes). Vwo ook 5e (ongeveer 5 minuten).
+Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3e. Havo ook opdracht 2, vwo ook 4c en 5e.
 -->
 
 ---
