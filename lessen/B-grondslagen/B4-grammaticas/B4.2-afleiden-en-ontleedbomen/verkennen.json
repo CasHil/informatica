@@ -5,10 +5,22 @@
     "slug": "afleiding-en-ontleedboom",
     "titel": "Afleiding en ontleedboom",
     "begrippen": [
-      { "term": "Regels van deze taal", "uitleg": "Een **SOM** is een TERM, of een TERM, een plus en nog een SOM. Een **TERM** is een CIJFER, of een CIJFER, een keerteken en nog een TERM. Een **CIJFER** is een cijfer van 0 tot en met 9." },
-      { "term": "Nonterminal en terminal", "uitleg": "Een nonterminal (SOM, TERM, CIJFER) moet nog door een regel worden vervangen. Een terminal (`2`, `+`, `*`) blijft staan." },
-      { "term": "Afleiding", "uitleg": "De stappen om van het startsymbool naar een woord te komen. Je schrijft na elke stap op wat er nu staat, met het teken ⇒ ertussen." },
-      { "term": "Ontleedboom", "uitleg": "Een plaatje van een afleiding. Elke knoop krijgt de symbolen als kinderen die de regel ervoor in de plaats zet. Onderaan, van links naar rechts, lees je het woord." }
+      {
+        "term": "Regels van deze taal",
+        "uitleg": "Een **SOM** is een TERM, of een TERM, een plus en nog een SOM. Een **TERM** is een CIJFER, of een CIJFER, een keerteken en nog een TERM. Een **CIJFER** is een cijfer van 0 tot en met 9."
+      },
+      {
+        "term": "Nonterminal en terminal",
+        "uitleg": "Een nonterminal (SOM, TERM, CIJFER) moet nog door een regel worden vervangen. Een terminal (`2`, `+`, `*`) blijft staan."
+      },
+      {
+        "term": "Afleiding",
+        "uitleg": "De stappen om van het startsymbool naar een woord te komen. Je schrijft na elke stap op wat er nu staat, met het teken ⇒ ertussen."
+      },
+      {
+        "term": "Ontleedboom",
+        "uitleg": "Een plaatje van een afleiding. Elke knoop krijgt de symbolen als kinderen die de regel ervoor in de plaats zet. Onderaan, van links naar rechts, lees je het woord."
+      }
     ],
     "onderschriften": [
       "We leiden het woord `2 + 3 * 4` af. Je begint met alleen het startsymbool **SOM**: links één rij, rechts één knoop. Bij elke klik wordt er één regel toegepast op het eerste hoofdletterwoord van links. De gele knoop is de plek die net is vervangen.",
@@ -21,14 +33,29 @@
       "De regel `TERM → CIJFER`: de laatste TERM krijgt als kind CIJFER, want na `3 *` komt nog maar één cijfer.",
       "De regel `CIJFER → 4`: het laatste CIJFER wordt een 4. Er is geen nonterminal meer. Lees de bladeren van links naar rechts: `2 + 3 * 4`. De 3 en de 4 hangen onder dezelfde TERM, dus die term reken je uit voordat je de 2 erbij optelt."
     ],
-    "intro": "Een grammatica maakt een woord in stappen, en die stappen heten een afleiding. Dezelfde afleiding kun je ook als boom tekenen, een ontleedboom, en daarin zie je welke delen van het woord bij elkaar horen. Links zie je wat er na elke stap nog staat, rechts groeit de boom van boven naar beneden. Klik op **Volgende** en let steeds op de gele knoop: dat is het symbool dat net is vervangen, met zijn nieuwe kinderen eronder.",
+    "intro": "Links staat de afleiding van `2 + 3 * 4`: wat er na elke stap staat. Rechts groeit dezelfde afleiding als **ontleedboom**. Klik op **Volgende**. De gele knoop is het symbool dat net is vervangen.",
     "opdrachten": [
-      { "vraag": "Welk woord staat er na de laatste stap onderaan de afleiding?", "antwoord": "`2 + 3 * 4`. In de boom lees je dit woord van links naar rechts aan de bladeren." },
-      { "vraag": "Kijk bij stap 1. Welke drie kinderen krijgt SOM, en wat betekent dat voor het woord?", "antwoord": "TERM, `+` en SOM. Het woord heeft dus de vorm: een term, een plusteken en nog een som." },
-      { "vraag": "Welke twee getallen hangen in de boom onder dezelfde TERM, en wat zegt dat over de uitkomst?", "antwoord": "De 3 en de 4, met het keerteken ertussen. Je rekent dus eerst 3 * 4 = 12 uit en telt daarna 2 erbij op: 14. Niet (2 + 3) * 4 = 20." },
-      { "vraag": "Hoeveel bladeren heeft de boom, en welke zijn dat?", "antwoord": "Vijf: `2`, `+`, `3`, `*` en `4`. Dat zijn alle terminals, en samen vormen ze het woord." },
-      { "vraag": "Wat is het verschil tussen de afleiding links en de boom rechts?", "antwoord": "De afleiding schrijft elke stap op, in de volgorde waarin je de regels toepast. De boom laat zien welk deel bij welk deel hoort." }
+      {
+        "vraag": "Welk woord staat er na de laatste stap onderaan de afleiding?",
+        "antwoord": "`2 + 3 * 4`. In de boom lees je dit woord van links naar rechts aan de bladeren."
+      },
+      {
+        "vraag": "Kijk bij stap 1. Welke drie symbolen hangen onder SOM?",
+        "antwoord": "TERM, `+` en SOM. Het woord is dus een term, een plusteken en nog een som."
+      },
+      {
+        "vraag": "Welke twee getallen hangen onder dezelfde TERM? Wat is dus de uitkomst?",
+        "antwoord": "De 3 en de 4, met het sterretje ertussen. Je rekent eerst 3 * 4 = 12 uit en telt daar 2 bij op: 14."
+      },
+      {
+        "vraag": "Welke symbolen zijn de bladeren van de boom?",
+        "antwoord": "`2`, `+`, `3`, `*` en `4`: alle terminals. Samen vormen ze het woord."
+      },
+      {
+        "vraag": "Wat is het verschil tussen de afleiding links en de boom rechts?",
+        "antwoord": "De afleiding schrijft elke stap op, in de volgorde waarin je de regels toepast. De boom laat zien welk deel bij welk deel hoort."
+      }
     ],
-    "kern": "Een ontleedboom laat zien hoe een woord uit de regels is opgebouwd. Wat dieper in de boom hangt, hoort het nauwst bij elkaar en wordt eerst uitgerekend."
+    "kern": "Een ontleedboom laat zien hoe een woord uit de regels is opgebouwd. Wat dieper in de boom hangt, hoort het nauwst bij elkaar en reken je eerst uit."
   }
 ]

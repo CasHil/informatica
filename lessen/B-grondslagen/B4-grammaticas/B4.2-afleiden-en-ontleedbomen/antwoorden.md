@@ -1,12 +1,12 @@
 # Antwoorden B4.2: Afleiden en ontleedbomen
 
-De afleidingen, bomen en de aantallen bomen zijn nagelopen met een programma dat de regels toepast en alle bomen van een woord zoekt. Python is gecontroleerd met 3.13.
+De afleidingen, bomen en de aantallen bomen zijn nagelopen met een programma dat de regels toepast en alle bomen van een woord zoekt. Python is gecontroleerd met Python 3.15.
 
 ## Opdracht 1
 
-**a.** (T1) Woord 3\*2+4, acht stappen.
+**a.** (T1)
 
-| stap | regel die ik gebruik | wat er nu staat |
+| stap | regel die je gebruikt | wat er nu staat |
 | --- | --- | --- |
 | 0 | (begin) | SOM |
 | 1 | SOM → TERM + SOM | TERM + SOM |
@@ -36,49 +36,23 @@ SOM
          └─ 4
 ```
 
-**c.** (T1) 3 \* 2 wordt eerst uitgerekend (dat stuk hangt onder een eigen TERM): 6. Daarna + 4: 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
+**c.** (T1) 3 \* 2: dat stuk hangt onder een eigen TERM.
+
+**d.** (T1) 3 \* 2 = 6, en 6 + 4 = 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
 
 ## Opdracht 2
 
-**a.** (T1) Woord 5\*6, vijf stappen.
-
-| stap | regel | wat er nu staat |
-| --- | --- | --- |
-| 0 | (begin) | SOM |
-| 1 | SOM → TERM | TERM |
-| 2 | TERM → CIJFER * TERM | CIJFER * TERM |
-| 3 | CIJFER → 5 | 5 * TERM |
-| 4 | TERM → CIJFER | 5 * CIJFER |
-| 5 | CIJFER → 6 | 5 * 6 |
-
-**b.** (T1)
-
-```text
-SOM
-└─ TERM
-   ├─ CIJFER
-   │  └─ 5
-   ├─ *
-   └─ TERM
-      └─ CIJFER
-         └─ 6
-```
-
-Er hangt geen tweede SOM in, want SOM → TERM gebruikt geen plusteken: er is dan maar één TERM.
-
-## Opdracht 3
-
 **a.** (T1) 6+2\*3.
 
-**b.** (T1) Het stuk 2 \* 3 (de onderste TERM met drie kinderen). Dat wordt eerst uitgerekend.
+**b.** (T1) 2 \* 3 (de onderste TERM met drie symbolen eronder). Dat reken je eerst uit.
 
 **c.** (T1) 2 \* 3 = 6, dan 6 + 6 = 12. Wie links naar rechts rekent, krijgt (6 + 2) \* 3 = 24: fout.
 
-## Opdracht 4
+## Opdracht 3
 
 (T2)
 
-| woord | boom? | waarom niet / opmerking |
+| woord | boom: ja of nee? | waar loopt het vast? |
 | --- | --- | --- |
 | 4\*5\*6 | ja | TERM → CIJFER * TERM, twee keer |
 | \*4+5 | nee | Elke SOM en elke TERM begint met een CIJFER, dus niet met een sterretje |
@@ -86,11 +60,11 @@ Er hangt geen tweede SOM in, want SOM → TERM gebruikt geen plusteken: er is da
 | 4\*\*5 | nee | Na een sterretje moet een TERM komen, en die begint met een cijfer |
 | 45 | nee | Er is geen regel die twee cijfers achter elkaar maakt; tussen cijfers moet een teken staan |
 
-## Opdracht 5 (havo)
+## Opdracht 4 (havo)
 
-(T2) Open. Controleer: (1) elke stap van de afleiding gebruikt één regel, op het meest linkse hoofdletterwoord, (2) de bladeren van de boom geven van links naar rechts het woord, (3) de uitkomst klopt: het stuk met \* rekent eerst. Een voorbeeld: 2+3\*4 geeft 14 (de boom staat in de les). Veelgemaakte fouten: een stap overslaan, twee symbolen in één stap vervangen, vergeten dat na \* een TERM komt.
+**a tot en met d.** (T2) Eigen antwoord. Controleer: (1) elke stap gebruikt één regel, op het meest linkse hoofdletterwoord, (2) de bladeren geven van links naar rechts het woord, (3) de uitkomst klopt: het stuk met \* reken je eerst uit. Voorbeeld: 2+3\*4 geeft 14. Veelgemaakte fouten: een stap overslaan, twee symbolen in één stap vervangen, vergeten dat na \* een TERM komt.
 
-## Opdracht 6 (vwo)
+## Opdracht 5 (vwo)
 
 **a.** (I) De twee bomen van 8-3-2 met `SOM → SOM - SOM | CIJFER`:
 
@@ -111,13 +85,13 @@ SOM                          SOM
       └─ 2                            └─ 2
 ```
 
-**b.** (T2) Boom 1: (8 - 3) - 2 = 3. Boom 2: 8 - (3 - 2) = 7.
+**b.** (T2) Boom 1: (8 - 3) - 2 = 3. Boom 2: 8 - (3 - 2) = 7. De volgorde van de bomen mag andersom.
 
 **c.** (I) Een woord met twee bomen heeft twee betekenissen, en de computer weet niet welke jij bedoelt. Bij 8-3-2 is de uitkomst 3 of 7, afhankelijk van de boom. Een grammatica voor een programmeertaal moet dat voorkomen.
 
-## Opdracht 7 (extra, vwo)
+## Opdracht 6 (extra)
 
-**a.** (T2) Met de platte grammatica heeft 3\*4+5 één boom:
+**a.** (T2) Met deze grammatica heeft 3\*4+5 één boom:
 
 ```text
 SOM
@@ -133,15 +107,19 @@ SOM
          └─ 5
 ```
 
-**b.** (I) In deze boom wordt 4 + 5 eerst uitgerekend (het diepste stuk met een operator), daarna 3 \* 9 = 27. Met de Rekentaal wordt 3 \* 4 eerst uitgerekend: 12 + 5 = 17. Dat zijn verschillende uitkomsten.
+**b.** (I) 4 + 5 hangt het diepst. Dan is de uitkomst 3 \* 9 = 27.
 
-**c.** (I) De woorden zijn gelijk, de structuur niet. De boom bepaalt de betekenis. De platte grammatica kent geen voorrang van maal boven plus; de Rekentaal doet dat met de extra regel voor TERM. (Gecontroleerd: beide grammatica's maken dezelfde woorden tot en met zeven terminals.)
+**c.** (T1) 3 \* 4 = 12, en 12 + 5 = 17.
 
-## Opdracht 8
+**d.** (I) De woorden zijn gelijk, de structuur niet, en de boom bepaalt de betekenis. Deze grammatica kent geen voorrang van maal boven plus; de Rekentaal regelt dat met de regel voor TERM. (Gecontroleerd: beide grammatica's maken dezelfde woorden tot en met zeven terminals.)
 
-**a.** (T2) Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is het product 3 \* 2; dat klopt met de boom uit opdracht 1.
+## Opdracht 7 (extra)
 
-**b.** (I) `4**5` geeft 1024: het is een machtsverheffing. `*4+5` geeft een SyntaxError (`invalid syntax`). `4**5` staat niet in de Rekentaal (de regels hebben geen `**`), maar wel in Python. De taal van Python is dus groter dan de Rekentaal; ze heeft meer regels.
+**a.** (T2) Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is 3 \* 2; dat klopt met de boom uit opdracht 1.
+
+**b.** (T1) `4**5` geeft 1024: dat is 4 tot de macht 5. `*4+5` geeft een SyntaxError. De tekst van de melding verschilt per Python-versie.
+
+**c.** (I) De taal van Python is groter dan de Rekentaal: ze heeft meer regels, zoals een regel voor `**`.
 
 ## Exit-ticket
 
