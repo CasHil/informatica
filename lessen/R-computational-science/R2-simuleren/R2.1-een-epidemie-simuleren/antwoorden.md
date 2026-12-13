@@ -1,23 +1,33 @@
 # Antwoorden R2.1: Een epidemie simuleren
 
+Alle getallen komen uit `epidemie.py`, gedraaid met Python 3.15.
+
 ## Opdracht 1
 
-**a.** (T1) Persoon 1 ontmoet 3 (gezond): worp 0,35 is kleiner dan 0,4, dus 3 wordt besmet. Persoon 1 gooit voor herstel: 0,80 is niet kleiner dan 0,25, dus 1 blijft besmet. Persoon 4 ontmoet 5 (hersteld): er gebeurt niets en er is geen worp nodig. Persoon 4 gooit voor herstel: 0,10 is kleiner dan 0,25, dus 4 herstelt.
+**a.** (T1)
 
 | nummer | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
 | **gisteren** | V | B | V | V | B | H |
 | **nieuw** | V | B | V | B | H | H |
 
-**b.** (T2) 0,35: besmetting van 3 door 1. 0,80: herstel van 1. 0,10: herstel van 4. **0,60 blijft over.** Bij de ontmoeting met 5 is geen worp nodig: 5 is hersteld, en in de code staat `toestand[ander] == "V" and random.random() < KANS`; de tweede helft wordt alleen bekeken als de eerste waar is. Een leerling die 0,10 gebruikt voor de ontmoeting met 5, laat een hersteld persoon weer besmet worden (0,10 is kleiner dan 0,4): fout, kijk naar de pijlen in het schema. Dat levert dan ook een andere rij "nieuw" op.
+Persoon 1 ontmoet 3 (gezond): 0,35 is kleiner dan 0,4, dus 3 wordt besmet. Persoon 1 gooit voor herstel: 0,80 is niet kleiner dan 0,25, dus 1 blijft besmet. Persoon 4 ontmoet 5 (hersteld): er gebeurt niets en er is geen worp nodig. Persoon 4 gooit voor herstel: 0,10 is kleiner dan 0,25, dus 4 herstelt.
 
-**c.** (I) Nee. De code leest uit `toestand` (gisteren), niet uit `nieuw`: de regel `if toestand[i] == "B":` kijkt naar de toestand van gisteren, waarin 3 nog gezond was. 3 besmet vandaag niemand.
+**b.** (T2)
 
-Veelgemaakte fouten: bij a 5 laten besmetten; 1 laten herstellen omdat 0,80 "groot" is; bij c "ja, want hij is besmet".
+| worp | 0.35 | 0.80 | 0.10 | 0.60 |
+| --- | --- | --- | --- | --- |
+| **gebruikt voor** | 3 besmet door 1 | herstel van 1 | herstel van 4 | niet gebruikt |
+
+**c.** (T2) 0,60 blijft over. Bij de ontmoeting van 4 met 5 is geen worp nodig, want 5 is hersteld. In `toestand[ander] == "V" and random.random() < KANS` bekijkt Python het deel na `and` alleen als het deel ervoor waar is.
+
+**d.** (I) Nee. De regel `if toestand[i] == "B":` kijkt naar `toestand`, de toestand van gisteren. Daarin was 3 nog gezond. De nieuwe besmetting staat alleen in `nieuw`.
+
+Veelgemaakte fouten: bij a persoon 5 laten besmetten (0,10 gebruikt voor de ontmoeting met 5, dan ook een andere rij "nieuw"); 1 laten herstellen omdat 0,80 "groot" is; bij d "ja, want hij is besmet".
 
 ## Opdracht 2
 
-**a.** (T1) Vrij. Goede voorspellingen liggen tussen 1 en 4.
+**a.** (T1) Eigen voorspelling. Tussen 1 en 4 is een goede voorspelling.
 
 **b.** (T1)
 
@@ -34,13 +44,15 @@ Veelgemaakte fouten: bij a 5 laten besmetten; 1 laten herstellen omdat 0,80 "gro
 | 9 | 32 | 92 | nee |
 | 10 | 33 | 96 | nee |
 
-Aantal runs dat niet op gang kwam: **2** (seed 3 en 7). Een leerling met andere getallen heeft waarschijnlijk iets veranderd in het bestand, of de Python-versie is oud: de reeks van `random.random()` is gelijk gebleven, `random.randrange` hoeft dat niet te zijn (zie lesplan, Materiaal). Laat een leerling met andere getallen het bestand opnieuw openen.
+**2** runs kwamen niet op gang (seed 3 en 7). Heeft een leerling andere getallen, laat hem dan het bestand opnieuw openen: waarschijnlijk is er iets veranderd. Zie ook het lesplan, Materiaal.
 
-**c.** (T1) De runs die wel op gang komen, lijken op elkaar: piek rond 25 tot 35 mensen, bijna iedereen ziek geweest (90 tot 98 van de 100). De runs die niet op gang komen: piek 1, bijna niemand ziek geweest (1 of 2 mensen).
+**c.** (T1) De runs die op gang kwamen, lijken op elkaar: een piek van 24 tot 36 mensen, en 90 tot 98 van de 100 mensen ziek geweest. De runs die niet op gang kwamen: piek 1, en maar 1 of 2 mensen ziek geweest.
 
 ## Opdracht 3 (havo)
 
-**a.** (T1) Uitvoer met `CONTACTEN = 2`:
+**a.** (T1) Eigen voorspelling. Goed: minder vaak op gang, en een lagere piek.
+
+**b.** (T1)
 
 | seed | piek | ziek geweest | niet op gang? |
 | --- | --- | --- | --- |
@@ -55,38 +67,46 @@ Aantal runs dat niet op gang kwam: **2** (seed 3 en 7). Een leerling met andere 
 | 9 | 13 | 82 | nee |
 | 10 | 16 | 39 | nee |
 
-**b.** (T1) **6** van de 10 komen niet op gang (bij 4 contacten waren het er 2). Goede voorspelling: "vaker mislukt".
+**c.** (T1) **6** van de 10 (bij 4 contacten waren het er 2).
 
-**c.** (T1) Lager. De piek is ongeveer 13 tot 16 in plaats van 25 tot 35, en minder mensen zijn ziek geweest (39 tot 82 in plaats van 90 tot 98).
+**d.** (T1) Allebei lager. De piek is 13 tot 16 in plaats van 24 tot 36. Er zijn 39 tot 82 mensen ziek geweest in plaats van 90 tot 98.
 
-**d.** (I) Het is toeval: met weinig contacten besmet iemand soms toch twee of drie anderen vlak na elkaar, voordat hij herstelt. Dat is een kleine kans, maar bij veel runs of veel mensen komt het voor. Een goed antwoord noemt toeval of "geluk" en de eerste dagen.
+**e.** (I) Toeval: met weinig contacten besmet iemand soms toch twee of drie anderen voordat hij herstelt. Die kans is klein, maar bij veel runs komt het voor. Een goed antwoord noemt toeval en de eerste dagen.
 
 ## Opdracht 4 (vwo)
 
 **a.** (T1) R₀ = CONTACTEN × 0,15 × 5.
 
-| CONTACTEN | R₀ |
+| CONTACTEN | 1 | 2 | 4 | 8 |
+| --- | --- | --- | --- | --- |
+| **R₀** | 0,75 | 1,5 | 3 | 6 |
+
+**b.** (T1)
+
+| CONTACTEN | runs niet op gang (van de 10) |
 | --- | --- |
-| 1 | 0,75 |
-| 2 | 1,5 |
-| 4 | 3 |
-| 8 | 6 |
+| 1 | 9 (alleen seed 7 komt op gang: piek 10, 45 ziek geweest) |
+| 8 | 1 (seed 2: 2 mensen ziek geweest) |
 
-**b.** (T1) 1 contact: uitvoer per seed (piek, ziek geweest) is 1: 1 en 2; 2: 2 en 2; 3: 1 en 1; 4: 1 en 1; 5: 2 en 2; 6: 1 en 2; 7: 10 en 45; 8: 1 en 1; 9: 1 en 1; 10: 2 en 2, dus **9** van de 10 komen niet op gang (alleen seed 7). 8 contacten: **1** van de 10 komt niet op gang (seed 2, met 2 mensen ziek geweest). Dit past bij R₀: onder 1 sterft het meestal uit, ver boven 1 komt het meestal op gang.
+De volledige uitvoer (seed, piek, ziek geweest) bij 1 contact: 1 1 2, 2 2 2, 3 1 1, 4 1 1, 5 2 2, 6 1 2, 7 10 45, 8 1 1, 9 1 1, 10 2 2. Bij 8 contacten: 1 54 100, 2 2 2, 3 56 100, 4 60 100, 5 63 100, 6 53 100, 7 57 100, 8 65 100, 9 61 100, 10 46 100.
 
-**c.** (I) R₀ is een gemiddelde. Onder 1 gemiddeld is een uitbraak nog steeds mogelijk als een besmette per toeval meer mensen besmet dan gemiddeld, en die weer. Boven 1 kan het ook misgaan: als de eerste besmette per toeval nog niemand of maar één iemand besmet voordat hij herstelt, en die ene weer niemand. Het gaat om kans: R₀ vertelt wat gemiddeld gebeurt, niet wat in één run gebeurt.
+**c.** (T1) Ja. Onder 1 sterft de epidemie meestal uit, ver boven 1 komt hij meestal op gang.
 
-**d.** (T2) Veel runs draaien en daarvan het gemiddelde nemen (en kijken hoeveel runs niet op gang komen). Dat is het idee uit R1.4.
+**d.** (I) R₀ is een gemiddelde. Onder 1 kan een besmette persoon toch toevallig meer mensen besmetten dan gemiddeld, en die weer. Boven 1 kan de eerste besmette toevallig herstellen voordat hij iemand besmet. R₀ zegt wat er gemiddeld gebeurt, niet wat er in één run gebeurt.
 
-R₀ (basisreproductiegetal) is het gemiddelde aantal nieuwe besmettingen door één besmette persoon in een bevolking waarin iedereen vatbaar is. De formule hierboven is een benadering voor dit model. Bron: H. Heesterbeek, "Het modelleren van besmettelijke ziekten in gestructureerde populaties", Infectieziekten-Bulletin 4(2), RIVM, 1993.
+**e.** (T2) Veel runs draaien en het gemiddelde nemen, en tellen hoeveel runs niet op gang komen. Dat is het idee uit R1.4.
 
-## Opdracht 5
+R₀ (het basisreproductiegetal) is het gemiddelde aantal nieuwe besmettingen door één besmette persoon in een bevolking waarin iedereen vatbaar is. De formule is een benadering voor dit model. Bron: H. Heesterbeek, "Het modelleren van besmettelijke ziekten in gestructureerde populaties", Infectieziekten-Bulletin 4(2), RIVM, 1993.
 
-(T2) Uitvoer bij `HERSTEL = 0.1`: `57 100; 64 100; 1 2; 42 100; 57 100; 51 100; 1 1; 68 100; 45 99; 49 99` (piek en ziek geweest per seed 1 tot en met 10). De piek wordt veel hoger (42 tot 68 in plaats van 24 tot 36) en bijna iedereen is ziek geweest (99 of 100): mensen blijven langer besmet en besmetten dus meer mensen. De seeds 3 en 7 komen nog steeds niet op gang: toeval, vroeg in de run. Met 10 runs kun je niet zien of de kans daarop kleiner is geworden; daarvoor heb je veel meer runs nodig.
+## Opdracht 5 (extra)
+
+**a.** (T1) Eigen voorspelling. Goed: de piek wordt hoger.
+
+**b.** (T2) Uitvoer (seed, piek, ziek geweest): 1 57 100, 2 64 100, 3 1 2, 4 42 100, 5 57 100, 6 51 100, 7 1 1, 8 68 100, 9 45 99, 10 49 99. De piek wordt veel hoger (42 tot 68 in plaats van 24 tot 36) en bijna iedereen is ziek geweest (99 of 100). Mensen blijven langer besmet en besmetten dus meer anderen. Seed 3 en 7 komen nog steeds niet op gang: toeval in de eerste dagen.
 
 ## Exit-ticket
 
-1. (R) Vatbaar (gezond), besmet, hersteld (doel 1). Veelgemaakte antwoorden: gezond, ziek, dood (de dood zit niet in het model) en de Engelse letters S, I en R zonder de woorden.
-2. (T1) Niets: 0,31 is niet kleiner dan 0,15, dus de gezonde blijft gezond (doel 2). Wie "besmet" zegt, gebruikt de worp omgekeerd. Wie "hij herstelt" zegt, haalt de kans op besmetting en de kans op herstel door elkaar.
-3. (I) Toeval: soms komt de epidemie niet op gang en soms wel. Je ziet het patroon pas als je vaak draait (doel 3). Veelgemaakte antwoorden: "één run is te kort" (zegt niet waarom) en "je moet de seed veranderen" (de seed maakt een run herhaalbaar, maar niet representatief).
-4. Vrij antwoord, geen label.
+1. (R) Vatbaar (gezond), besmet, hersteld (doel 1). Veelgemaakte antwoorden: gezond, ziek, dood (de dood zit niet in het model), of de Engelse letters S, I en R zonder de woorden.
+2. (T1) Niets: 0,31 is niet kleiner dan 0,15, dus de gezonde persoon blijft gezond (doel 2). Wie "besmet" zegt, gebruikt de worp omgekeerd. Wie "hij herstelt" zegt, haalt de kans op besmetting en de kans op herstel door elkaar.
+3. (I) Toeval: soms komt de epidemie op gang en soms niet. Pas als je vaak draait, zie je het patroon (doel 3). Veelgemaakte antwoorden: "één run is te kort" (zegt niet waarom) en "je moet de seed veranderen" (een seed maakt een run herhaalbaar, maar niet representatief).
+4. Eigen antwoord, zonder label.
