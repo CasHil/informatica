@@ -355,22 +355,22 @@ Heeft minder dan 80% het goed, dan doen we klik 4 van slide 9 samen nog eens: we
 
 # Nu jij: herschrijf, één stap tegelijk
 
-- Opdracht 2; vwo daarna opdracht 4a
+- Opdracht 2; vwo daarna 4a en 4b
 - Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Ik kijk mee. Klaar? Opdracht 6
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord.
-Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; ik zeg erbij wat huiswerk is) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (buur, dan ik), het werk (ik kijk mee; ik zeg erbij wat huiswerk is) en klaar (opdracht 6).
 Schermen omhoog: zwembad2.py staat open. Eerst een kopie, dan alle tests.
 Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2, alleen is_kind.
 Ik loop eerst langs wie bij controle 4 is_senior(persoon) schreef.
 Vaste vragen: "Was het groen voor je begon?" "Wat was je laatste stap?" "Welke test is rood, en wat deed je vlak daarvoor?" "Moest je een test veranderen? Dan was het geen herschrijven."
 Havo doet de hele tijd opdracht 2; wie stap 6 tot en met 8 (is_senior) niet af heeft, maakt die thuis.
-Huiswerk: havo opdracht 3a tot en met 3c en opdracht 5. Vwo opdracht 3, 4b, 4c en 5. Klaar? Opdracht 6, in je eigen practicumprogramma.
+Huiswerk: havo opdracht 3a tot en met 3c en opdracht 5. Vwo opdracht 3, 4c, 4d en 5. Klaar? Opdracht 6, in je eigen practicumprogramma.
 -->
 
 ---

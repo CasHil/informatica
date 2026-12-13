@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "dezelfde-vraag-op-meerdere-plekken",
     "titel": "Dezelfde vraag op meerdere plekken",
-    "intro": "Staat dezelfde vraag op meerdere plekken in een programma, dan moet je bij een verandering alle plekken vinden. Groene tests zijn daarbij geen garantie, want een test waarschuwt alleen voor wat hij test. Hier staat een programma voor een zwembad met drie functies die bepalen wie een kind is (jonger dan 12): `prijs`, `tk` (telt kinderen) en `bon`. Het getal 12 staat vier keer in de code, maar regel 32 gaat over de grootte van een groep. De wens: een kind is nu iemand tot en met 12 jaar. Noor en Daan proberen het. Klik op **Volgende**.",
+    "intro": "In dit zwembadprogramma bepalen `prijs`, `tk` (telt kinderen) en `bon` alle drie wie een kind is: jonger dan 12. Het getal 12 staat vier keer in de code, maar regel 32 gaat over de grootte van een groep. De wens: kinderen tot 13 jaar betalen 4 euro. Klik op **Volgende** en kijk hoe Noor en Daan het aanpakken.",
     "begrippen": [
       {
         "term": "Test slaagt of is rood",
@@ -33,7 +33,7 @@
         "antwoord": "Drie: 5, 26 en 35. Regel 32 gaat over de grootte van een groep, niet over de vraag of iemand een kind is."
       }
     ],
-    "kern": "Staat dezelfde vraag op meer plekken in je programma, dan vergeet je er bij een wens één, en niet elke test waarschuwt je. Groene tests bewijzen alleen wat ze testen.",
+    "kern": "Staat dezelfde vraag op meer plekken, dan vergeet je er bij een wens snel één. Groene tests bewijzen alleen wat ze testen.",
     "props": {
       "standen": [
         {
@@ -107,7 +107,7 @@
     "dia": 9,
     "slug": "herschrijven-in-kleine-stappen",
     "titel": "Herschrijven in kleine stappen",
-    "intro": "Herschrijven is de code netter maken zonder dat het programma iets anders gaat doen. Dat doe je in kleine stappen en na elke stap voer je alle tests uit. Hier staat in een zwembadprogramma drie keer dezelfde vraag: is deze persoon jonger dan 12? Je zet die vraag in één functie, `is_kind`. Links staat de code (geel is wat er veranderd is), rechts de tests. Klik op **Volgende** en kijk wat er na elke stap gebeurt.",
+    "intro": "In dit zwembadprogramma staat drie keer dezelfde vraag: is deze persoon jonger dan 12? Je zet die vraag in één functie, `is_kind`, in kleine stappen. Klik op **Volgende** en kijk na elke stap naar de tests.",
     "begrippen": [
       {
         "term": "Test slaagt of is rood",
@@ -285,7 +285,7 @@
     "dia": 11,
     "slug": "een-stap-terugdraaien",
     "titel": "Een stap terugdraaien",
-    "intro": "Maak je een stap in je code en wordt een test rood, dan weet je dat de fout in die ene stap zit, want daarvoor was alles groen. Het beste is dan om die stap terug te draaien in plaats van de rode code te repareren. Hier vervangt een programmeur de vraag 'is deze persoon een kind?' door een functie `is_kind`. Klik op **Volgende** en kijk wat er gebeurt.",
+    "intro": "Een programmeur vervangt de vraag 'is deze persoon een kind?' door de functie `is_kind`, maar typt één stap te snel. Klik op **Volgende** en kijk wat er gebeurt.",
     "begrippen": [
       {
         "term": "Test slaagt of is rood",
@@ -318,7 +318,7 @@
         "antwoord": "Met `is_kind(p[\"leeftijd\"])`: de leeftijd uit de persoon. Alle tests zijn groen."
       }
     ],
-    "kern": "Is na een stap een test rood, draai die stap dan terug. Daarvoor was alles groen, dus de fout zit in die ene stap. Kleine stappen zijn niet traag: grote stappen zijn traag.",
+    "kern": "Is na een stap een test rood, draai die stap dan terug. Daarvoor was alles groen, dus de fout zit in die ene stap.",
     "props": {
       "standen": [
         {
