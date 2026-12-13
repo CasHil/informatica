@@ -2,13 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle berichten in dit werkblad zijn verzonnen. De adressen eindigen op example.nl en de namen bestaan niet. Je leert berichten herkennen en melden. Je schrijft nergens zelf een bericht dat iemand moet misleiden.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## Opdracht 1: zes berichten, echt of nep?
 
-Werk met je buurman of buurvrouw. Zet bij elk bericht **E** (echt) of **N** (nep). Schrijf bij elke N één woord: waarom?
+Werk met je buurman of buurvrouw. Lees de zes berichten en vul daarna de tabel in.
 
 **Bericht 1.** Mail aan Yara.
 
@@ -50,6 +46,10 @@ Werk met je buurman of buurvrouw. Zet bij elk bericht **E** (echt) of **N** (nep
 > Gefeliciteerd Yara! Je hebt een nieuwe spelcomputer gewonnen. Claim hem binnen 24 uur, anders gaat hij naar iemand anders.
 > Je adres doorgeven? Log in met je schoolaccount: https://claim-prijs.example.nl
 
+**a.** Zet bij elk bericht **E** (echt) of **N** (nep).
+
+**b.** Schrijf bij elke N in één woord waarom.
+
 | bericht | E of N | waarom? (één woord) |
 | --- | --- | --- |
 | 1 | | |
@@ -59,14 +59,21 @@ Werk met je buurman of buurvrouw. Zet bij elk bericht **E** (echt) of **N** (nep
 | 5 | | |
 | 6 | | |
 
-Wat hadden de neppe berichten gemeen? Schrijf het op: ........................................
+**c.** Wat hadden de neppe berichten gemeen?
 
-## Opdracht 2: samen, bericht 7
+...........................................................................................
 
-> Chat aan Yara, van het account van Daan (staat in haar contacten).
+> **Stop, controleer, meld.** **Stop:** klik niet en geef niets. **Controleer:** ga het na via een andere weg, niet via het bericht. **Meld:** vertel het meteen, ook als je al geklikt hebt.
+
+## Opdracht 2: bericht 7
+
+**Bericht 7.** Chat aan Yara, van het account van Daan (staat in haar contacten).
+
 > Hé Yara!! Heb je dit al gezien?
 > Jij staat in dit filmpje. Iedereen heeft het erover.
 > Kijk snel, hij wordt zo verwijderd: https://filmpje-delen.example.nl/yara
+
+Vul de tabel in.
 
 | Vraag | Jouw antwoord |
 | --- | --- |
@@ -78,13 +85,13 @@ Wat hadden de neppe berichten gemeen? Schrijf het op: ..........................
 
 ## Opdracht 3: nog twee berichten
 
-**a.** (havo en vwo) Een telefoontje aan een medewerker van een school. Dit zegt de beller.
+**a.** Een telefoontje aan een medewerker van een school. Dit zegt de beller.
 
 > Goedemorgen, hier de ICT-afdeling. Er is vannacht ingebroken op uw account. Bevestig binnen 10 minuten uw wachtwoord via https://account-check.example.nl, anders wordt uw account geblokkeerd.
 
 1. Welke hefbomen zie je?
 2. Wat is je eerste stap?
-3. Wat is je tweede stap, en wat doe je daarna?
+3. Wat doe je daarna?
 
 **b.** (havo) Een mail aan Noor.
 
@@ -95,11 +102,11 @@ Wat hadden de neppe berichten gemeen? Schrijf het op: ..........................
 
 1. Is dit waarschijnlijk echt of nep? Waaraan zie je dat?
 2. Welke hefbomen zie je?
-3. Hoe kun je het toch controleren zonder de afzender te vertrouwen?
+3. Hoe controleer je het zonder de afzender te vertrouwen?
 
 ## Opdracht 4: een melding schrijven
 
-Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf een melding aan ICT-beheer in drie of vier zinnen. Noem: wat je kreeg, hoe laat en via welk kanaal, en wat je er wel of niet mee deed. Schrijf niemand de schuld in de schoenen: een melding gaat over wat er gebeurde.
+Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf in drie of vier zinnen een melding aan ICT-beheer. Noem wat je kreeg, hoe laat, via welk kanaal en wat je ermee deed. Een melding gaat over wat er gebeurde, niet over wie de schuld heeft.
 
 ......................................................................
 
@@ -107,14 +114,39 @@ Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf een meldi
 
 ......................................................................
 
-## Opdracht 5: redeneren (vwo)
+## Opdracht 5: waarom trappen mensen erin? (vwo)
 
-**a.** Vroeger werd gezegd: "let op taalfouten". Leg uit waarom dat nu minder helpt. Noem ook een reden waarom een echt bericht taalfouten kan hebben.
+**a.** Vroeger zei iedereen: "Let op taalfouten." Leg uit waarom dat nu minder helpt.
 
-**b.** Een nepbericht is geloofwaardiger als het jouw naam, je school of je vrienden noemt. Noem twee gegevens op een openbaar profiel (bijvoorbeeld op een sociaal medium) die daarvoor gebruikt kunnen worden. Schrijf bij elk gegeven wat je kunt veranderen om het minder zichtbaar te maken.
+...........................................................................................
 
-**c.** (huiswerk) Een school zet bij elke mail met een link een waarschuwing "Pas op, externe link". Noem één voordeel en één nadeel. Wat gebeurt er na een jaar met de waarschuwing?
+**b.** Noem een reden waarom een echt bericht ook taalfouten kan hebben.
 
-## Opdracht 6: thuis
+...........................................................................................
 
-Vraag thuis aan een volwassene: welk nepbericht kreeg je weleens, en hoe wist je dat het nep was? Schrijf het antwoord op en zeg welke hefbomen erin zaten. Bedenk daarna samen één gezinsafspraak voor als iemand ("je kind", "je opa") plotseling om geld of een code vraagt. Een voorbeeld: een woord dat alleen jullie kennen.
+**c.** Een nepbericht is geloofwaardiger als het jouw naam, je school of je vrienden noemt. Vul de tabel in met twee gegevens op een openbaar profiel die een oplichter daarvoor kan gebruiken.
+
+| gegeven op je profiel | wat kun je veranderen? |
+| --- | --- |
+| | |
+| | |
+
+Een school zet bij elke mail met een link de waarschuwing "Pas op, externe link".
+
+**d.** Noem één voordeel en één nadeel.
+
+...........................................................................................
+
+**e.** Wat gebeurt er na een jaar met die waarschuwing?
+
+...........................................................................................
+
+## Opdracht 6: vraag het thuis
+
+Vraag thuis aan een volwassene: welk nepbericht kreeg je weleens, en hoe wist je dat het nep was?
+
+**a.** Schrijf het antwoord op.
+
+**b.** Welke hefbomen zaten erin?
+
+**c.** Bedenk samen één afspraak voor als iemand ("je kind", "je opa") plotseling om geld of een code vraagt. Bijvoorbeeld: een woord dat alleen jullie kennen.

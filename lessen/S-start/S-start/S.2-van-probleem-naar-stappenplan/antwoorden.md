@@ -24,6 +24,8 @@ Ook goed, met 8 opdrachten: eerst `draai rechts`, drie keer `vooruit`, `draai li
 
 **c.** (T1) Eigen antwoord. Let erop dat de leerling die de robot speelt niets zelf invult.
 
+**d.** (T1) 7 opdrachten voor het kortste stappenplan; 8 is ook goed (eerst draaien, dan lopen).
+
 Veelgemaakte fouten:
 
 - "3 vooruit" of "vooruit x3" schrijven. Die opdracht kent de robot niet. In opdracht 4 komt er een manier bij om dit korter te schrijven.
@@ -56,7 +58,9 @@ vooruit
 vooruit
 ```
 
-**c.** (T2) Ja, de robot van Daan komt ook op E3. Hij loopt eerst naar rechts en dan omhoog, en kijkt aan het eind omhoog in plaats van naar rechts. Zijn stappenplan heeft 7 opdrachten, dat van Noor 6: Daan moet twee keer draaien. Er is dus meer dan één goed stappenplan, maar niet elk goed stappenplan is even kort.
+**c.** (T2) Ja, de robot van Daan komt ook op E3.
+
+**d.** (T2) Daan loopt eerst naar rechts en dan omhoog, en kijkt aan het eind omhoog in plaats van naar rechts. Zijn stappenplan heeft 7 opdrachten, dat van Noor 6: Daan moet twee keer draaien. Er is dus meer dan één goed stappenplan, maar niet elk goed stappenplan is even kort.
 
 ## Opdracht 4
 
@@ -75,7 +79,8 @@ vooruit
 **b.** (T1)
 
 1. 4 × 4 = 16 opdrachten.
-2. Een vierkant met zijden van 3 vakjes (van E1 naar E4, B4, B1 en terug naar E1). De robot eindigt op E1 en kijkt omhoog, precies zoals hij begon.
+2. Een vierkant met zijden van 3 vakjes (van E1 naar E4, B4, B1 en terug naar E1).
+3. Op E1, de robot kijkt omhoog, precies zoals hij begon.
 
 **c.** (T2) Bijvoorbeeld:
 
@@ -109,9 +114,11 @@ De robot loopt A1, A4, B4, B1, A1 en kijkt aan het eind weer omhoog. `herhaal 4 
 
 **b.** (I) De kijkrichting: de robot draait vier keer een kwartslag naar rechts. Dat is samen een hele draai, dus hij kijkt weer zoals aan het begin. De plek: hij loopt n vakjes in elk van de vier richtingen. De n vakjes omhoog en de n vakjes omlaag heffen elkaar op, en de n vakjes naar rechts en naar links ook.
 
-**c.** (I) Ja. Drie keer `draai rechts` komt op hetzelfde neer als één keer `draai links`. De stappenplannen worden langer, maar alles blijft mogelijk. Eén van de twee draaiopdrachten is dus genoeg. `vooruit` kan de robot niet missen: zonder die opdracht komt hij nooit van zijn vakje af. Ook minstens één draaiopdracht is nodig, anders kan hij alleen rechtdoor.
+**c.** (I) Ja. Drie keer `draai rechts` komt op hetzelfde neer als één keer `draai links`. De stappenplannen worden langer, maar alles blijft mogelijk. Eén van de twee draaiopdrachten is dus genoeg.
 
-**d.** (I) m + k + 1 opdrachten: m keer `vooruit`, één keer `draai rechts` en k keer `vooruit`. Korter kan niet. Elke `vooruit` verplaatst de robot één vakje, en de vlag ligt m + k vakjes weg, dus er zijn minstens m + k keer `vooruit` nodig. En omdat de robot zowel omhoog als naar rechts moet, moet hij minstens één keer draaien. Controle met opdracht 1: k = 3 en m = 3 geeft 7.
+**d.** (I) `vooruit`: zonder die opdracht komt de robot nooit van zijn vakje af. Ook minstens één draaiopdracht is nodig, anders kan hij alleen rechtdoor.
+
+**e.** (I) m + k + 1 opdrachten: m keer `vooruit`, één keer `draai rechts` en k keer `vooruit`. Korter kan niet. Elke `vooruit` verplaatst de robot één vakje, en de vlag ligt m + k vakjes weg, dus er zijn minstens m + k keer `vooruit` nodig. En omdat de robot zowel omhoog als naar rechts moet, moet hij minstens één keer draaien. Controle met opdracht 1: k = 3 en m = 3 geeft 7.
 
 ## Opdracht 6
 
@@ -127,7 +134,7 @@ herhaal 4 keer:
 
 De robot eindigt op E5 en kijkt omhoog.
 
-**b.** (T2) Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren.
+**b.** en **c.** (T2) Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren.
 
 ## Controlemomenten in de les
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een verzonnen bericht (mail, chat of telefoongesprek) met aanwijsbare stukjes.
+ * Een bericht (mail, chat of telefoongesprek) met aanwijsbare stukjes.
  * De docent klikt, of een leerling tikt op een stukje, en dan verschijnt de uitleg.
  *
  *   modus="oordeel": klik 1 toont "echt" of "nep" en alle aanwijzingen tegelijk
@@ -11,7 +11,7 @@
  *
  * Het beeld hangt alleen af van het kliknummer, plus wat iemand zelf aantikt.
  * Terugstappen en direct naar de slide springen werkt dus. De berichten staan in
- * berichten.ts en zijn verzonnen (adressen op example.nl).
+ * berichten.ts (adressen op example.nl).
  */
 import { computed, ref } from 'vue'
 import { useSlideContext } from '@slidev/client'

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De slimme deur van het Lindehof (verzonnen) in vijf treden. Klik 0 toont trede 1,
+ * De slimme deur van het Lindehof in vijf treden. Klik 0 toont trede 1,
  * elke klik voegt een trede toe: wat de school wint en wat de leerling inlevert.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de slide.
  */

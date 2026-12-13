@@ -1,6 +1,6 @@
 /**
- * Zeven verzonnen berichten voor les F4.1. Alle adressen eindigen op example.nl,
- * alle namen en bedrijven zijn verzonnen. Eén bron voor de berichtkaart en de matrix.
+ * Zeven berichten voor les F4.1. Alle adressen eindigen op example.nl,
+ * geen echte namen of bedrijven. Eén bron voor de berichtkaart en de matrix.
  */
 export type Hefboom = 'haast' | 'autoriteit' | 'angst' | 'beloning' | 'vertrouwdheid'
 export const hefbomen: Hefboom[] = ['haast', 'autoriteit', 'angst', 'beloning', 'vertrouwdheid']

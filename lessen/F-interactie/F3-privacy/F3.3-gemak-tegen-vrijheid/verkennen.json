@@ -3,30 +3,30 @@
     "component": "Trap",
     "slug": "gemak-tegen-vrijheid",
     "titel": "Gemak tegen vrijheid",
-    "intro": "Techniek maakt dingen makkelijker of veiliger, maar kost vaak ook een stukje vrijheid of privacy. Soms botsen die twee goede dingen en moet je kiezen. Dat heet een **dilemma**. Een verzonnen school, het Lindehof, voert een slimme deur in, in vijf treden. Klik op **Volgende**: bij elke klik komt er een trede bij met wat de school wint en wat jij als leerling inlevert. Bedenk bij elke trede of jij nog meedoet.",
+    "intro": "Het Lindehof voert een slimme deur in, in vijf treden. Klik op **Volgende**: bij elke klik komt er een trede bij, met wat de school wint en wat jij inlevert. Bedenk bij elke trede of jij nog meedoet.",
     "opdrachten": [
       {
-        "vraag": "Begin bij trede 1. Wat wint de school, en wat lever jij in?",
-        "antwoord": "De school wint bewijs bij een incident. Jij levert in dat je wordt gefilmd. De beelden zijn na 24 uur gewist."
+        "vraag": "Begin bij trede 1. Wat lever jij in?",
+        "antwoord": "Je wordt gefilmd. De school wint er bewijs mee bij een incident, en de beelden zijn na 24 uur gewist."
       },
       {
-        "vraag": "Klik door naar trede 2. Wat is gemakkelijker geworden, en wat staat er nu bij jou in een bestand?",
-        "antwoord": "Je hebt geen pasje meer nodig, want de deur gaat vanzelf open. Maar je gezicht staat nu in een bestand."
+        "vraag": "Klik door naar trede 2. Wat staat er nu van jou in een bestand?",
+        "antwoord": "Je gezicht. In ruil daarvoor heb je geen pasje meer nodig: de deur gaat vanzelf open."
       },
       {
-        "vraag": "Bij welke trede stop jij, en waarom? Klik door tot trede 5 en kijk naar wat je inlevert.",
-        "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let erop dat elke trede iets inlevert dat de vorige nog niet vroeg: eerst filmen, dan herkennen, dan je minuten tellen, dan volgen en dan je gevoel beoordelen."
+        "vraag": "Klik door tot trede 5. Bij welke trede stop jij?",
+        "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let wel op: elke trede vraagt iets wat de vorige nog niet vroeg."
       },
       {
-        "vraag": "Trede 5 leest je gezicht: gestrest of verveeld? Wat wint de school, en wat levert de leerling in?",
-        "antwoord": "De school wint hulp voor wie het zwaar heeft. De leerling levert in dat anderen oordelen over zijn gevoel."
+        "vraag": "Trede 5 leest je gezicht: gestrest of verveeld? Wat lever je daar in?",
+        "antwoord": "Anderen oordelen over je gevoel. De school wint er hulp mee voor wie het zwaar heeft."
       },
       {
-        "vraag": "Kleine stappen lijken onschuldig. Wat valt je op aan de reeks als geheel?",
+        "vraag": "Wat valt je op aan de vijf treden samen?",
         "antwoord": "Elke trede lijkt klein, maar samen worden ze veel. Wie bij trede 1 meedoet, staat een stap dichter bij trede 5."
       }
     ],
-    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke trede lijkt klein, maar wie ze achter elkaar neemt, levert veel in.",
+    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke trede lijkt klein, maar samen lever je veel in.",
     "begrippen": [
       {
         "term": "Dilemma",

@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle personen en bedrijven op dit blad zijn verzonnen.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## Opdracht 1: wat wil jij eisen?
 
-Schrijf bij elke situatie in één zin wat je zou willen kunnen eisen, **voordat** de klas de naam ziet. Vul de laatste kolom in na de klik.
+**a.** Schrijf bij elke situatie in één zin wat je van het bedrijf wilt eisen.
+
+**b.** Je docent laat daarna de naam van het recht zien. Schrijf die in de laatste kolom.
 
 | situatie | wat wil jij eisen? | naam van het recht |
 | --- | --- | --- |
@@ -20,7 +18,11 @@ Schrijf bij elke situatie in één zin wat je zou willen kunnen eisen, **voordat
 
 ## Opdracht 2: persoonsgegeven of niet?
 
-Een **persoonsgegeven** zegt iets over een herkenbare persoon. Zet een P (persoonsgegeven) of een N (niet). Zet een sterretje bij een gegeven dat extra gevoelig is.
+Een **persoonsgegeven** zegt iets over een herkenbare persoon.
+
+**a.** Zet bij elk gegeven een P (persoonsgegeven) of een N (niet).
+
+**b.** Zet een sterretje bij elk gegeven dat extra gevoelig is.
 
 | gegeven | P of N | * |
 | --- | --- | --- |
@@ -33,11 +35,13 @@ Een **persoonsgegeven** zegt iets over een herkenbare persoon. Zet een P (persoo
 | Een ziektemelding van Sam bij school | | |
 | De vingerafdruk waarmee Noor haar kluisje opent | | |
 
-## Opdracht 3: de reden (grondslag)
+## Opdracht 3: welke grondslag?
 
-Een bedrijf heeft een goede reden nodig. Zet erbij welke: **toestemming**, **een overeenkomst uitvoeren** of **een wet**.
+> **Grondslag.** Een organisatie mag je gegevens alleen gebruiken met een grondslag: een reden uit de wet. Drie grondslagen zijn **een overeenkomst uitvoeren**, **een wet** en **toestemming**. Toestemming moet vrij zijn, duidelijk (je zet zelf het vinkje en je weet waarvoor) en terug te nemen. Ben je jonger dan 16, dan geeft een ouder toestemming. Vanaf 12 jaar mag je die toestemming wel zelf intrekken.
 
-| situatie | reden |
+Schrijf bij elke situatie de grondslag.
+
+| situatie | grondslag |
 | --- | --- |
 | Een webshop stuurt je het pakket naar je adres | |
 | Een bedrijf bewaart facturen zeven jaar voor de belasting | |
@@ -45,25 +49,31 @@ Een bedrijf heeft een goede reden nodig. Zet erbij welke: **toestemming**, **een
 
 ## Opdracht 4: een inzageverzoek voor Noor
 
-**De situatie.** Noor (19, verzonnen) kocht bij Webwinkel Zonnebloem BV een kniebrace. Daarna kreeg ze reclame voor fysiotherapie. Ze wil weten wat Zonnebloem van haar heeft opgeslagen. Haar account is noor@example.org.
+Noor (19) kocht bij Webwinkel Zonnebloem BV een kniebrace. Daarna kreeg ze reclame voor fysiotherapie. Ze wil weten wat Zonnebloem van haar heeft opgeslagen. Haar account is noor@example.org.
 
-**a.** Schrijf het onderwerp en wie jij als Noor bent (twee regels):
+> **Wat je vraagt bij inzage.** Een kopie van je gegevens, en vier vragen: waarvoor gebruikt u ze, met wie deelt u ze, hoe lang bewaart u ze en waar komen ze vandaan?
 
-...........................................................................................
-
-...........................................................................................
-
-**b.** Schrijf wat Noor vraagt. Noem de kopie en minstens drie van de vier vragen (gebruik de vragen van de slide):
+**a.** Schrijf de eerste twee regels van de brief: het onderwerp, en wie Noor is.
 
 ...........................................................................................
 
 ...........................................................................................
 
-**c.** Hoe bewijst Noor wie ze is, en welke termijn noemt ze?
+**b.** Schrijf wat Noor vraagt. Noem de kopie en minstens drie van de vier vragen.
 
 ...........................................................................................
 
-**d.** Het bedrijf heeft na ruim een maand nog niet geantwoord en ook niets gemeld. Wat kan Noor nu doen?
+...........................................................................................
+
+**c.** Hoe laat Noor zien dat ze echt Noor is?
+
+...........................................................................................
+
+**d.** Binnen welke termijn moet Zonnebloem antwoorden?
+
+...........................................................................................
+
+**e.** Zonnebloem heeft na ruim een maand nog niet geantwoord en ook niets laten weten. Wat kan Noor nu doen?
 
 ...........................................................................................
 
@@ -71,22 +81,28 @@ Een bedrijf heeft een goede reden nodig. Zet erbij welke: **toestemming**, **een
 
 Noor vraagt Zonnebloem ook om haar gegevens te wissen (recht op vergetelheid). Zonnebloem antwoordt: "Wij wissen uw nieuwsbrief en uw klantprofiel, maar de factuur van uw kniebrace moeten wij zeven jaar bewaren."
 
-**a.** Is dit antwoord redelijk? Leg uit met de woorden "recht" en "grondslag".
+**a.** Is dit antwoord redelijk? Leg het uit met de woorden "recht" en "grondslag".
 
 ...........................................................................................
 
 ...........................................................................................
 
-**b.** Welke onderdelen kan Noor wel eisen te wissen, en welk onderdeel niet?
+**b.** Welke gegevens moet Zonnebloem wissen, en welke niet?
 
 ...........................................................................................
 
-**c.** (huiswerk) Noem een situatie waarin je het recht op vergetelheid niet kunt gebruiken, ook al wil je dat.
+**c.** Noem een andere situatie waarin je het recht op vergetelheid niet kunt gebruiken.
 
 ...........................................................................................
 
-## Opdracht 6: kijk bij een echte dienst (huiswerk, ongeveer 10 minuten, niet inleveren)
+## Opdracht 6: kijk bij een echte app
 
-Kies een app of site die je gebruikt. Zoek de privacyverklaring. Zoek drie dingen: **wie** is verantwoordelijk, **welke redenen** (grondslagen) noemt de dienst, en **hoe** vraag je inzage? Schrijf het in je schrift. Schrijf er ook bij of je het verhaal duidelijk vond.
+Kies een app of site die je gebruikt en zoek de privacyverklaring. Schrijf de antwoorden in je schrift.
 
-Samenvatting toestemming (voor wie de slide miste): toestemming moet vrij zijn, duidelijk (je zet zelf het vinkje, en je weet waarvoor), en terug te nemen. In Nederland geeft onder de 16 een ouder toestemming als toestemming de reden is (vanaf 12 jaar mag je toestemming wel zelf intrekken).
+**a.** Wie is verantwoordelijk voor je gegevens?
+
+**b.** Welke grondslagen noemt de verklaring?
+
+**c.** Hoe vraag je inzage?
+
+**d.** Vond je de verklaring duidelijk? Schrijf op waarom wel of niet.

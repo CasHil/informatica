@@ -4,26 +4,43 @@
     "dia": 6,
     "slug": "opdrachten-voor-een-robot",
     "titel": "Opdrachten voor een robot",
-    "intro": "Een computer voert alleen opdrachten uit die hij kent, en doet ze precies in de volgorde van de lijst. Hier is dat een robot op een raster van vakjes, met drie opdrachten: **vooruit** (één vakje in de richting waarin hij kijkt), **draai links** en **draai rechts** (een kwartslag op zijn plek). Klik op een knop: de robot voert de opdracht meteen uit en de opdracht komt in de lijst. Met **Stap terug** haal je de laatste opdracht weg.",
+    "intro": "De robot kent drie opdrachten: **vooruit** (één vakje in de richting waarin hij kijkt), **draai links** en **draai rechts** (een kwartslag op zijn plek). Klik op een knop: de robot voert de opdracht meteen uit. Met **Stap terug** haal je de laatste opdracht weg.",
     "begrippen": [
-      { "term": "Raster", "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven. A1 is dus linksonder." },
-      { "term": "Stappenplan", "uitleg": "Een lijst opdrachten die je een voor een uitvoert, in volgorde. Elke regel is één opdracht." }
+      {
+        "term": "Raster",
+        "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven. A1 is dus linksonder."
+      },
+      {
+        "term": "Stappenplan",
+        "uitleg": "Een lijst opdrachten die je een voor een uitvoert, in volgorde. Elke regel is één opdracht."
+      }
     ],
     "instellingen": {
       "start": {
         "label": "Beginvakje",
         "uitleg": "Kies het vakje waar de robot begint.",
-        "opties": ["A1", "C3", "E1", "A5", "E5"]
+        "opties": [
+          "A1",
+          "C3",
+          "E1",
+          "A5",
+          "E5"
+        ]
       },
       "kijkt": {
         "label": "Kijkrichting",
         "uitleg": "Kies waar de robot naar kijkt.",
-        "opties": ["omhoog", "rechts", "omlaag", "links"]
+        "opties": [
+          "omhoog",
+          "rechts",
+          "omlaag",
+          "links"
+        ]
       }
     },
     "opdrachten": [
       {
-        "vraag": "Begin op C3 en kijk omhoog. Klik op **vooruit**. Hoeveel vakjes gaat de robot vooruit, en waar staat hij daarna?",
+        "vraag": "Begin op C3 en kijk omhoog. Klik op **vooruit**. Waar staat de robot daarna?",
         "antwoord": "Eén vakje, in de richting waarin hij kijkt. Hij kijkt omhoog, dus hij staat op C4."
       },
       {
@@ -46,9 +63,12 @@
     "dia": 7,
     "slug": "een-probleem-splitsen",
     "titel": "Een probleem splitsen",
-    "intro": "Een groot probleem los je op door het in kleine stukken te splitsen. De robot staat op C1, kijkt omhoog en moet naar de vlag op E3. Hij kent alleen **vooruit**, **draai links** en **draai rechts**. Klik op **Volgende**: bij elke klik komt er een regel in het stappenplan bij en voert de robot die meteen uit.",
+    "intro": "De robot staat op C1, kijkt omhoog en moet naar de vlag op E3. Klik op **Volgende**: bij elke klik komt er een regel in het stappenplan bij, en de robot voert die meteen uit.",
     "begrippen": [
-      { "term": "Raster", "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven. C1 is dus de derde kolom, onderste rij." }
+      {
+        "term": "Raster",
+        "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven. C1 is dus de derde kolom, onderste rij."
+      }
     ],
     "onderschriften": [
       "De robot staat op C1 en kijkt omhoog. De vlag staat op E3: twee rijen hoger en twee kolommen naar rechts. Het stappenplan is nog leeg.",
@@ -64,11 +84,11 @@
         "antwoord": "Eerst omhoog, dan draaien, dan naar rechts."
       },
       {
-        "vraag": "Klik naar stap 3. Waarom is `draai rechts` nodig, en waarom kan de robot niet zomaar 'naar rechts'?",
+        "vraag": "Klik naar stap 3. Waarom is `draai rechts` nodig?",
         "antwoord": "De robot kent alleen vooruit en draaien. Draaien en lopen zijn twee opdrachten. Na `draai rechts` kijkt hij naar rechts."
       },
       {
-        "vraag": "Klik naar het einde. Hoeveel opdrachten heeft het stappenplan, en waar staat de robot?",
+        "vraag": "Klik naar het einde. Hoeveel opdrachten heeft het stappenplan?",
         "antwoord": "5 opdrachten. De robot staat op E3, op de vlag."
       }
     ],
@@ -79,9 +99,12 @@
     "dia": 9,
     "slug": "een-fout-in-een-stappenplan",
     "titel": "Een fout in een stappenplan",
-    "intro": "Een computer voert een stappenplan precies uit zoals het er staat, ook als je iets anders bedoelde. Hij merkt niet dat er iets misgaat. Hier heeft iemand een stappenplan geschreven voor de robot op C1 (kijkt omhoog) met de vlag op E3. Klik op **Volgende**: de robot voert elke regel uit. Let op waar hij heen kijkt. Lukt het?",
+    "intro": "Dit stappenplan moet de robot van C1 (kijkt omhoog) naar de vlag op E3 brengen. Klik op **Volgende**: de robot voert elke regel uit. Let op waar hij heen kijkt.",
     "begrippen": [
-      { "term": "Raster", "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven." }
+      {
+        "term": "Raster",
+        "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven."
+      }
     ],
     "onderschriften": [
       "De robot staat op C1 en kijkt omhoog. De vlag staat op E3. Links staat het stappenplan van vijf regels. We voeren het regel voor regel uit.",
@@ -93,7 +116,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: komt de robot op de vlag? Klik daarna door tot het einde.",
+        "vraag": "Komt de robot op de vlag? Voorspel het eerst, en klik dan door tot het einde.",
         "antwoord": "Nee. Hij eindigt op A3, vier vakjes links van de vlag. Er komt geen foutmelding: de robot doet precies wat er staat."
       },
       {
@@ -105,64 +128,93 @@
         "antwoord": "Voer het stappenplan zelf uit, regel voor regel, en kijk waar de robot afwijkt van wat je bedoelde."
       }
     ],
-    "kern": "Een computer doet precies wat er staat, ook als dat niet is wat je bedoelde. Een fout spoor je op door het plan regel voor regel uit te voeren."
+    "kern": "Een computer doet precies wat er staat, ook als je iets anders bedoelde. Een fout spoor je op door het stappenplan regel voor regel uit te voeren."
   },
   {
     "component": "RobotDemo",
     "dia": 11,
     "slug": "een-stappenplan-schrijven",
     "titel": "Een stappenplan schrijven",
-    "intro": "Een stappenplan bedenk je zelf: eerst splitsen, dan opdrachten kiezen die de robot kent. De robot staat op A1, de vlag staat op D4. Bouw het stappenplan met de knoppen **vooruit**, **draai links** en **draai rechts**. De robot voert elke opdracht meteen uit. Zie je een fout, klik dan op **Stap terug**.",
+    "intro": "De robot staat op A1, de vlag op D4. Bouw een stappenplan met de knoppen **vooruit**, **draai links** en **draai rechts**. Zie je een fout, klik dan op **Stap terug**.",
     "begrippen": [
-      { "term": "Raster", "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven. A1 is dus linksonder." },
-      { "term": "Vooruit, draai links, draai rechts", "uitleg": "De drie opdrachten van de robot. Vooruit is één vakje in de richting waarin hij kijkt. Een draai is een kwartslag op zijn plek, naar links of naar rechts, gezien vanuit de robot zelf." }
+      {
+        "term": "Raster",
+        "uitleg": "Het bord met vakjes. De kolommen heten A tot en met E, van links naar rechts, en de rijen 1 tot en met 5, van onder naar boven. A1 is dus linksonder."
+      },
+      {
+        "term": "Vooruit, draai links, draai rechts",
+        "uitleg": "De drie opdrachten van de robot. Vooruit is één vakje in de richting waarin hij kijkt. Een draai is een kwartslag op zijn plek, naar links of naar rechts, gezien vanuit de robot zelf."
+      }
     ],
     "instellingen": {
       "start": {
         "label": "Beginvakje",
         "uitleg": "Kies het vakje waar de robot begint.",
-        "opties": ["A1", "E1", "A5", "E5", "C3"]
+        "opties": [
+          "A1",
+          "E1",
+          "A5",
+          "E5",
+          "C3"
+        ]
       },
       "doel": {
         "label": "Vakje van de vlag",
         "uitleg": "Kies het vakje met de vlag.",
-        "opties": ["D4", "E5", "A5", "E1", "C3"]
+        "opties": [
+          "D4",
+          "E5",
+          "A5",
+          "E1",
+          "C3"
+        ]
       },
       "kijkt": {
         "label": "Kijkrichting",
         "uitleg": "Kies waar de robot naar kijkt.",
-        "opties": ["omhoog", "rechts", "omlaag", "links"]
+        "opties": [
+          "omhoog",
+          "rechts",
+          "omlaag",
+          "links"
+        ]
       }
     },
     "opdrachten": [
       {
         "vraag": "Breng de robot van A1 naar D4. Hoeveel opdrachten heb je nodig?",
-        "antwoord": "7: drie keer vooruit (naar A4), draai rechts, drie keer vooruit (naar D4). Eerst draaien en dan lopen kan ook, dat zijn er ook 7."
+        "antwoord": "7: drie keer vooruit (naar A4), draai rechts, drie keer vooruit (naar D4)."
       },
       {
         "vraag": "Maak een stappenplan dat een andere route volgt, maar ook op D4 eindigt. Hoeveel opdrachten heeft dat?",
         "antwoord": "Bijvoorbeeld eerst rechts: draai rechts, drie keer vooruit (naar D1), draai links, drie keer vooruit: 8 opdrachten. Beide stappenplannen zijn goed."
       },
       {
-        "vraag": "Zet het beginvakje op **E5** en kies als vlag **A5**. Welke soorten opdrachten heb je nodig?",
-        "antwoord": "Vooruit en een draai: de robot kijkt omhoog en moet naar links, dus eerst draai links. Dan loop je vier vakjes vooruit."
+        "vraag": "Zet het beginvakje op **E5** en de vlag op **A5**. Welke opdracht komt eerst?",
+        "antwoord": "Draai links: de robot kijkt omhoog en moet naar links. Daarna loopt hij vier keer vooruit."
       },
       {
         "vraag": "Wat gebeurt er als je de robot tegen de rand laat lopen?",
         "antwoord": "Hij botst en stopt. Je moet dan een stap terug."
       }
     ],
-    "kern": "Er zijn meestal meer stappenplannen die goed zijn. Het gaat erom dat je plan de robot precies naar de vlag brengt, met opdrachten die de robot kent."
+    "kern": "Er zijn meestal meer goede stappenplannen. Het gaat erom dat de robot precies op de vlag komt, met opdrachten die hij kent."
   },
   {
     "component": "RobotSpoor",
     "dia": 13,
     "slug": "herhaling-in-een-stappenplan",
     "titel": "Herhaling in een stappenplan",
-    "intro": "Komt in een stappenplan steeds hetzelfde stuk terug, dan schrijf je dat stuk één keer op en zet je erbij hoe vaak het moet gebeuren: een herhaling. Bovenaan staat 'herhaal 4 keer'. De regels die ingesprongen eronder staan, worden herhaald. De robot begint op B2 en kijkt omhoog. Klik op **Volgende**: bij elke klik voert hij een hele ronde uit.",
+    "intro": "Bovenaan staat 'herhaal 4 keer'. De regels die eronder inspringen, worden herhaald. Klik op **Volgende**: bij elke klik voert de robot een hele ronde uit.",
     "begrippen": [
-      { "term": "Ingesprongen", "uitleg": "Een regel die een stukje naar rechts staat. Zo zie je welke regels bij de herhaling horen. In Python werkt dat net zo." },
-      { "term": "Ronde", "uitleg": "Eén keer alle herhaalde regels uitvoeren. Bij 'herhaal 4 keer' zijn dat vier rondes." }
+      {
+        "term": "Ingesprongen",
+        "uitleg": "Een regel die een stukje naar rechts staat. Zo zie je welke regels bij de herhaling horen. In Python werkt dat net zo."
+      },
+      {
+        "term": "Ronde",
+        "uitleg": "Eén keer alle herhaalde regels uitvoeren. Bij 'herhaal 4 keer' zijn dat vier rondes."
+      }
     ],
     "onderschriften": [
       "De robot staat op B2 en kijkt omhoog. Drie regels, vier keer herhaald: samen 12 opdrachten, maar je schrijft maar 4 regels op. Er is nog niets uitgevoerd.",
@@ -183,7 +235,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Klik 4 keer. Hoeveel opdrachten voert de robot uit, en hoeveel regels schrijf jij op?",
+        "vraag": "Klik 4 keer. Hoeveel opdrachten voert de robot uit?",
         "antwoord": "12 opdrachten (4 keer 3). Jij schrijft er maar 4 regels voor: 'herhaal 4 keer' en de drie regels eronder."
       },
       {
