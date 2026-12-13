@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Beste, gemiddeld en slechtste geval: insertion sort op drie rijen van acht getallen naast elkaar:
+ * Beste, gemiddeld en ergste geval: insertion sort op drie rijen van acht getallen naast elkaar:
  * al gesorteerd, door elkaar en omgekeerd. Elke staafgrafiek toont de rij, en de balk eronder het
  * aantal vergelijkingen. Eén klik onthult de volgende rij; de laatste klik toont het gemiddelde
  * over alle mogelijke rijen. Het beeld hangt alleen af van het kliknummer.
@@ -39,7 +39,7 @@ function permutaties(rest: number[], gekozen: number[], uit: (r: number[]) => vo
 const gevallen = [
   { naam: 'Al gesorteerd', geval: 'Beste geval', rij: Array.from({ length: N }, (_, i) => i + 1) },
   { naam: 'Door elkaar', geval: 'Een gewone rij', rij: [5, 2, 7, 1, 8, 3, 6, 4] },
-  { naam: 'Omgekeerd', geval: 'Slechtste geval', rij: Array.from({ length: N }, (_, i) => N - i) },
+  { naam: 'Omgekeerd', geval: 'Ergste geval', rij: Array.from({ length: N }, (_, i) => N - i) },
 ].map(g => ({ ...g, v: vergelijkingen(g.rij) }))
 const gemiddeld = computed(() => {
   let totaal = 0
@@ -55,9 +55,9 @@ const tekst = computed(() => {
   switch (stap.value) {
     case 0: return `Dezelfde sorteermethode, drie verschillende rijen van ${N} getallen. Hoeveel werk kost elke rij? Het werk tel je in vergelijkingen.`
     case 1: return `Al gesorteerd: elke kaart kijkt één keer naar zijn buur links, die kleiner is, en blijft liggen. Dat zijn ${best.v} vergelijkingen: het beste geval.`
-    case 2: return `Door elkaar: kaarten schuiven een eind naar links. ${door.v} vergelijkingen, ergens tussen het beste en het slechtste geval.`
-    case 3: return `Omgekeerd: elke kaart zakt helemaal naar voren. ${slecht.v} vergelijkingen: het slechtste geval, ${Math.round(slecht.v / best.v)} keer zoveel als het beste.`
-    default: return `Gemiddeld over alle ${gemiddeld.value.aantal.toLocaleString('nl-NL')} mogelijke rijen: ${komma(gemiddeld.value.gem)} vergelijkingen, ongeveer de helft van het slechtste geval. Dezelfde methode heeft dus een beste, een gemiddeld en een slechtste geval: het aantal stappen hangt af van de rij.`
+    case 2: return `Door elkaar: kaarten schuiven een eind naar links. ${door.v} vergelijkingen, ergens tussen het beste en het ergste geval.`
+    case 3: return `Omgekeerd: elke kaart zakt helemaal naar voren. ${slecht.v} vergelijkingen: het ergste geval, ${Math.round(slecht.v / best.v)} keer zoveel als het beste.`
+    default: return `Gemiddeld over alle ${gemiddeld.value.aantal.toLocaleString('nl-NL')} mogelijke rijen: ${komma(gemiddeld.value.gem)} vergelijkingen, ongeveer de helft van het ergste geval. Dezelfde methode heeft dus een beste, een gemiddeld en een ergste geval: het aantal stappen hangt af van de rij.`
   }
 })
 </script>

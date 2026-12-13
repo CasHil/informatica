@@ -2,24 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Dit heb je nodig
-
-- **Gegevens** zijn losse feiten, zoals `10:15  thee  1,20`.
-- **Informatie** is wat een vraag van iemand beantwoordt, zoals "Noor kocht om 10:15 thee."
-- Je **verwerkt** gegevens altijd met een **doel**. Er zijn vier doelen:
-
-| doel | de vraag erachter |
-| --- | --- |
-| bewaren | blijft het bestaan, ook morgen? |
-| terugvinden | wordt de juiste rij gepakt? |
-| samenvatten | wordt er geteld, opgeteld of vergeleken? |
-| besturen | laat het gegeven iets gebeuren, zonder dat een mens kijkt? |
-
-Bij elke zin stel je drie vragen: Wat zijn de gegevens? Wat gebeurt er met de gegevens? Wat wil iemand ermee?
-
-## Opdracht 1: acht rijen, vier mensen
+## Opdracht 1: wat doen vier mensen met dezelfde rijen?
 
 Dit zijn acht verkopen in de kantine.
 
@@ -36,16 +19,18 @@ Dit zijn acht verkopen in de kantine.
 
 Schrijf bij elke persoon één werkwoord: wat doet die persoon met de rijen?
 
-| wie | vraag | werkwoord |
+| wie | wat die persoon zegt | werkwoord |
 | --- | --- | --- |
 | Noor | Ik kocht iets om 10:15. Wat was dat? | |
 | De beheerder | Wat verkoop ik het meest? | |
 | De boekhouder | Dit moet ik na een jaar nog kunnen nakijken. | |
 | De kassa | Ik heb 3 kaasbroodjes. Wat doe ik als ze op zijn? | |
 
-## Opdracht 2: samen, wat is het doel?
+> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt één rij op. **Samenvatten**: je telt, telt op of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
 
-Schrijf bij elke zin het doel: bewaren, terugvinden, samenvatten of besturen.
+## Opdracht 2: welk doel hoort bij de zin?
+
+Schrijf bij elke zin het doel.
 
 | zin | doel |
 | --- | --- |
@@ -54,9 +39,9 @@ Schrijf bij elke zin het doel: bewaren, terugvinden, samenvatten of besturen.
 | c. De app toont je uren per week. | |
 | d. Het zonnescherm sluit bij harde wind. | |
 
-## Opdracht 3: gegevens of informatie? (havo en vwo)
+> **Gegevens en informatie.** Gegevens zijn losse feiten, zoals `10:15  thee  1,20`. Informatie beantwoordt een vraag van iemand, zoals "Noor kocht om 10:15 thee."
 
-**a.** Zet een kruisje: zijn dit gegevens of informatie? Schrijf bij informatie ook de vraag die erbij hoort.
+## Opdracht 3: gegevens of informatie?
 
 | regel | gegevens | informatie | de vraag erbij |
 | --- | --- | --- | --- |
@@ -66,9 +51,17 @@ Schrijf bij elke zin het doel: bewaren, terugvinden, samenvatten of besturen.
 | 4. Het gemiddelde van de toets is 5,8. Dat is een onvoldoende. | | | |
 | 5. `10:15  thee  1,20` | | | |
 
-**b.** Maak van regel 3 informatie. Schrijf eerst de vraag, dan een zin die de vraag beantwoordt. Rekenen mag.
+**a.** Zet bij elke regel een kruisje: gegevens of informatie?
 
-## Opdracht 4: fietsenstalling (havo, vwo thuis)
+**b.** Schrijf bij elke regel met informatie de vraag die hij beantwoordt.
+
+**c.** Maak van regel 3 informatie. Bedenk een vraag en schrijf de zin die de vraag beantwoordt. Rekenen mag.
+
+Vraag: ...................................................................................
+
+Antwoord: ...................................................................................
+
+## Opdracht 4: de fietsenstalling
 
 De stalling heeft 5 plekken. Dit zijn de fietsen van vandaag.
 
@@ -86,21 +79,35 @@ Schrijf bij elke vraag het doel en het antwoord.
 | --- | --- | --- |
 | a. Welke fietsen staan er om 13:00? | | |
 | b. Hoeveel fietsen kwamen er vandaag in totaal? | | |
-| c. Wanneer moet het hek voor het eerst op "vol" gaan? | | |
+| c. Hoe laat moet het hek voor het eerst op "vol" gaan? | | |
 | d. Hoe zorg je dat je volgende week nog kunt nakijken wie er stond? | | |
 
-## Opdracht 5: de kring van de thermostaat (vwo)
+## Opdracht 5: de thermostaat (vwo)
 
-Een thermostaat doet dit, steeds opnieuw: hij meet de temperatuur, vergelijkt die met de ingestelde temperatuur, zet de verwarming aan of uit, en meet daarna weer.
+Een thermostaat doet steeds opnieuw vier dingen: hij meet de temperatuur, hij vergelijkt die met de ingestelde temperatuur, hij zet de verwarming aan of uit, en hij meet weer.
 
 **a.** Teken de vier stappen als een kring met pijlen.
 
-**b.** Bij welke stap hoort welk doel van de vier? Welk doel komt in de kring niet voor, tenzij de thermostaat de metingen opslaat?
+**b.** Schrijf bij elke stap welk doel erbij hoort. Hoort er geen doel bij, schrijf dan "geen".
 
-**c.** Na het aanzetten van de verwarming meet de thermostaat een andere temperatuur. Wat is dat voor het systeem: gegevens, informatie of allebei? Leg uit.
+**c.** Welk doel komt erbij als de thermostaat de metingen ook opslaat?
 
-**d.** (huiswerk) Het energiebedrijf krijgt elke dag dezelfde metingen. Noem één vraag van de bewoner en één vraag van het energiebedrijf waarvoor de metingen informatie zijn, en zeg bij elk welk doel erbij hoort.
+**d.** Nadat de verwarming aan is gegaan, meet de thermostaat een nieuwe temperatuur. Is die meting gegevens of informatie voor de thermostaat? Leg uit.
 
-## Opdracht 6: je eigen telefoon (extra)
+**e.** Het energiebedrijf krijgt elke dag dezelfde metingen. Bedenk een vraag van de bewoner en een vraag van het energiebedrijf die de metingen beantwoorden. Schrijf bij elke vraag het doel.
 
-Kies een app die je veel gebruikt. Zoek er vier dingen in, bij elk doel één: iets wat wordt bewaard, iets wat je terugvindt, iets wat wordt samengevat en iets wat vanzelf gebeurt. Schrijf bij elk het gegeven dat erbij hoort.
+| wie | vraag | doel |
+| --- | --- | --- |
+| de bewoner | | |
+| het energiebedrijf | | |
+
+## Opdracht 6: de vier doelen in je eigen app (extra)
+
+Kies een app die je veel gebruikt. Zoek bij elk doel één ding dat de app doet, en schrijf het gegeven op dat erbij hoort.
+
+| doel | wat de app doet | het gegeven |
+| --- | --- | --- |
+| bewaren | | |
+| terugvinden | | |
+| samenvatten | | |
+| besturen | | |

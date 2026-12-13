@@ -74,8 +74,8 @@ const tekst = computed(() => {
   }
   if (vb.value.formules.length === 2) {
     return gelijk.value
-      ? 'Op elke rij zijn de twee uitkomsten gelijk. De formules zien er verschillend uit, maar doen hetzelfde: ze zijn gelijkwaardig. Dit is de wet van De Morgan.'
-      : 'Er is een rij waar de uitkomsten verschillen, dus deze formules zijn niet gelijkwaardig.'
+      ? 'Op elke rij zijn de twee uitkomsten gelijk. De formules zien er verschillend uit, maar doen hetzelfde: ze zijn gelijk. Dit is de wet van De Morgan.'
+      : 'Er is een rij waar de uitkomsten verschillen, dus deze formules zijn niet gelijk.'
   }
   if (allesEen.value) return 'Op elke rij is de uitkomst 1, wat A ook is. Zo\'n formule heet een tautologie: hij is altijd waar.'
   if (allesNul.value) return 'Op elke rij is de uitkomst 0, wat A ook is. Zo\'n formule heet een contradictie: hij is nooit waar.'

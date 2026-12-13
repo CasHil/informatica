@@ -281,12 +281,12 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfs
 
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 2, 4 en 5
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 2 doe je met z'n tweeën. Klaar? Dan opdracht 6.
+Opdracht 2 doe je met z'n tweeën. Klaar? Opdracht 6.
 
 </div>
 
@@ -294,7 +294,7 @@ Opdracht 2 doe je met z'n tweeën. Klaar? Dan opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de rest alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, het opstarten van de computer telt mee), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de rest alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, het opstarten van de computer telt mee), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 -->

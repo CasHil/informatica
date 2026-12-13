@@ -2,76 +2,87 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo leert het spamfilter.**
+> - Een **voorbeeld** is een bericht met het goede antwoord erbij: spam (+1) of geen spam (−1).
+> - Elk woord in een voorbeeld krijgt dat punt. De **score** van een woord is de som van zijn punten in alle voorbeelden.
+> - Een bericht **beoordelen**: tel de scores van alle woorden op. Is de som groter dan 0, dan is het spam. Een woord dat in geen enkel voorbeeld staat, telt als 0.
 
-Zo werkt het leren van een spamfilter:
-
-- Een **voorbeeld** is een bericht met het goede antwoord erbij: spam (+1) of geen spam (-1).
-- Elk woord in een voorbeeld krijgt dat punt erbij. De **score** van een woord is de som over alle voorbeelden.
-- Een **bericht beoordelen**: tel de scores van alle woorden op. Een som groter dan 0 is spam. Een woord dat niet in de voorbeelden stond, telt 0.
-
-## Opdracht 1: samen
-
-Dit zijn de voorbeelden:
+## Opdracht 1: scores uit vier voorbeelden
 
 | Nr | Bericht | Antwoord |
 | --- | --- | --- |
 | 1 | win gratis prijs | spam (+1) |
 | 2 | klik hier gratis | spam (+1) |
-| 3 | kom je morgen | geen spam (-1) |
-| 4 | is de koffie gratis | geen spam (-1) |
+| 3 | kom je morgen | geen spam (−1) |
+| 4 | is de koffie gratis | geen spam (−1) |
 
-**a.** Vul de scores in. De docent doet "win" en "gratis" voor, jullie doen "kom" en "morgen", jij doet "koffie".
+**a.** Vul de scores in.
 
 | woord | win | gratis | kom | morgen | koffie |
 | --- | --- | --- | --- | --- | --- |
 | score | | | | | |
 
-**b.** Beoordeel samen "klik hier voor prijs". Score per woord: klik ..., hier ..., voor ..., prijs ... Som: ......
+**b.** Beoordeel het bericht "klik hier voor prijs".
 
-**c.** Alleen: wat is de score van "gratis koffie"? Score: ...... Is het spam? ......
+| woord | klik | hier | voor | prijs | som |
+| --- | --- | --- | --- | --- | --- |
+| score | | | | | |
 
-## Opdracht 2: zelf scores uitrekenen
+Spam of geen spam? ..............
 
-Nieuwe voorbeelden:
+**c.** Wat is de som van "gratis koffie"? Is het spam?
+
+## Opdracht 2: scores uit vijf voorbeelden
 
 | Nr | Bericht | Antwoord |
 | --- | --- | --- |
 | 1 | gratis pizza nu | spam (+1) |
 | 2 | nu klik hier | spam (+1) |
 | 3 | win pizza gratis | spam (+1) |
-| 4 | kom je pizza halen | geen spam (-1) |
-| 5 | is er nu les | geen spam (-1) |
+| 4 | kom je pizza halen | geen spam (−1) |
+| 5 | is er nu les | geen spam (−1) |
 
-**a.** Maak een tabel met de score van elk woord dat in de voorbeelden staat (12 woorden).
+**a.** Vul de score in van elk woord.
 
-**b.** Beoordeel deze drie berichten. Zet de score per woord en de som erbij.
+| woord | gratis | pizza | nu | klik | hier | win | kom | je | halen | is | er | les |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| score | | | | | | | | | | | | |
+
+**b.** Beoordeel deze drie berichten. Schrijf de score van elk woord, de som en spam of geen spam op.
 
 1. klik hier voor pizza
 2. is er pizza
 3. gratis les nu
 
-**c.** Bericht 3 komt als spam uit. Een leerling zegt: "Dat is vast een gewone uitnodiging voor een gratis les." Wat gebeurt er met de score van "gratis" als er een gewoon voorbeeld "gratis les voor jou" bij komt? Wat zegt dit over de kwaliteit van het programma?
+**c.** Er komt een zesde voorbeeld bij: "gratis les voor jou", geen spam (−1). Reken de som van bericht 3 opnieuw uit.
 
-## Opdracht 3: waar of niet waar? (havo)
+**d.** Wat zegt je antwoord bij **c** over een programma dat leert?
 
-Zeg of de stelling klopt en leg uit met één zin.
+## Opdracht 3: klopt de stelling? (havo)
+
+Schrijf bij elke stelling of hij klopt, en leg in één zin uit waarom.
 
 1. Een programma dat leert, heeft voorbeelden met het goede antwoord nodig.
 2. Als spammers een nieuw woord gaan gebruiken, moet bij leren iemand een nieuwe regel schrijven.
 3. Een programma dat uit voorbeelden leert, maakt nooit fouten.
 
-## Opdracht 4: dieper nadenken (vwo)
+## Opdracht 4: waar leren tekortschiet (vwo)
 
-**a.** (uitleggen) Iemand zet het bericht "nu nu nu nu" als spam bij de voorbeelden. Wat gebeurt er met de score van "nu"? Waarom is dat een probleem? Hoe zou je het in de code oplossen?
+**a.** Iemand zet het bericht "nu nu nu nu" als spam bij de voorbeelden. Wat gebeurt er met de score van "nu"? Waarom is dat een probleem?
 
-**b.** Een spammer schrijft "gr4tis" in plaats van "gratis". Wat doet een regel `if "gratis" in bericht`? Wat doet het lerende programma? Wat moet er gebeuren voordat het programma "gr4tis" herkent?
+**b.** Hoe zou je dat in de code oplossen?
 
-**c.** (huiswerk) Op de zes nieuwe berichten uit de les gaf het programma de sommen 6, -5, -1, 8, 2 en 3. Als je de grens verhoogt naar "groter dan 2", zijn alle zes goed. Waarom is dat toch geen bewijs dat die grens beter is?
+**c.** Een spammer schrijft "gr4tis" in plaats van "gratis". Wat doet de regel `if "gratis" in bericht` met zo'n bericht? En het lerende programma?
 
-## Opdracht 5: extra, met computer (huiswerk, ongeveer 20 minuten)
+**d.** Wat moet er gebeuren voordat het lerende programma "gr4tis" herkent?
 
-Typ dit over en draai het. Hulp: `tekst.split()` knipt een tekst in een lijst woorden.
+**e.** Op zes nieuwe berichten gaf het programma de sommen 6, −5, −1, 8, 2 en 3. Met de grens "groter dan 2" in plaats van "groter dan 0" zijn alle zes goed. Waarom bewijst dat niet dat die grens beter is?
+
+## Opdracht 5: het spamfilter in Python (extra)
+
+Typ dit programma over en voer het uit.
+
+> **Nieuwe Python.** `tekst.split()` knipt een tekst in een lijst woorden.
 
 ```python
 voorbeelden = [
@@ -106,16 +117,10 @@ print(scores["nu"])
 print(beoordeel("klik hier voor gratis muziek", scores))
 ```
 
-**a.** (traceren) Voorspel de twee getallen en controleer.
+**a.** Welke twee getallen print het programma? Schrijf eerst je voorspelling op en controleer die daarna.
 
-**b.** (traceren) Voeg de twee voorbeelden "ik kom nu naar huis" en "bel me nu even" toe (punt -1). Wat is de score van "nu" nu, en wat geeft `beoordeel("ik ben nu thuis", scores)`?
+**b.** Zet twee voorbeelden bij de lijst: "ik kom nu naar huis" en "bel me nu even", allebei met punt −1. Wat is de score van "nu" nu? En wat geeft `beoordeel("ik ben nu thuis", scores)`?
 
-**c.** (uitleggen) Bedenk drie eigen berichten. Voorspel de som en controleer. Zit er een bij waar het programma zich vergist? Welke voorbeelden zou je toevoegen?
+**c.** Bedenk drie eigen berichten. Voorspel bij elk de som en controleer die.
 
-## Afsluiting: exit-ticket
-
-Op een los briefje:
-
-1. Wat is het verschil tussen een regel en leren?
-2. Wat is de score van een woord dat in drie spamberichten en in één gewoon bericht staat?
-3. Waarom geeft een ander lijstje voorbeelden ander gedrag?
+**d.** Vergist het programma zich bij een van je berichten? Welke voorbeelden zou je dan toevoegen?

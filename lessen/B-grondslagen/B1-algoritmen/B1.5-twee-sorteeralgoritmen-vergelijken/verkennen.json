@@ -3,7 +3,7 @@
     "component": "InvoegSpoor",
     "slug": "sorteren-door-invoegen",
     "titel": "Sorteren door invoegen",
-    "intro": "Insertion sort (sorteren door invoegen) werkt zoals je kaarten in je hand sorteert: je pakt de volgende kaart en schuift hem naar links tot hij goed ligt. Elke staaf is een kaart: hoe groter het getal, hoe hoger de staaf. Links is het donkere deel gesorteerd. In elke ronde pakt het algoritme de volgende kaart (geel) en wisselt hem met zijn buur links zolang die groter is. Onder de rij staat wat er gebeurt en tellen de vergelijkingen en de wissels mee. Ga met **Volgende** door de stappen.",
+    "intro": "Elke staaf is een kaart: hoe groter het getal, hoe hoger de staaf. Elke ronde pakt insertion sort de volgende kaart en wisselt hem met zijn buur links, zolang die groter is. Ga met **Volgende** door de stappen en houd de tellers in de gaten.",
     "begrippen": [
       {
         "term": "Vergelijking",
@@ -25,15 +25,15 @@
     "opdrachten": [
       {
         "vraag": "Loop het voorbeeld door. Hoeveel wissels kost de kaart **1**, en waarom stopt hij pas helemaal vooraan?",
-        "antwoord": "Drie wissels: hij gaat voorbij de 8, de 5 en de 3. Alle drie zijn groter dan 1, dus er is geen buur links die kleiner is, tot hij vooraan staat."
+        "antwoord": "Drie wissels: langs de 8, de 5 en de 3. Alle drie zijn groter dan 1, dus hij zakt door tot hij vooraan staat."
       },
       {
-        "vraag": "Hoeveel vergelijkingen en wissels zijn het eind van het voorbeeld?",
+        "vraag": "Hoeveel vergelijkingen en wissels kost het hele voorbeeld?",
         "antwoord": "7 vergelijkingen en 5 wissels."
       },
       {
         "vraag": "Maak de rij al gesorteerd: 1, 2, 3, 4, 5. Voorspel eerst de tellers. Klik het daarna na.",
-        "antwoord": "4 vergelijkingen en 0 wissels. Elke kaart vergelijkt zich één keer met zijn buur links, die kleiner is, en blijft dus liggen."
+        "antwoord": "4 vergelijkingen en 0 wissels. Elke kaart wordt één keer met zijn buur links vergeleken, en die is kleiner."
       },
       {
         "vraag": "Maak de rij precies omgekeerd: 5, 4, 3, 2, 1. Wat zijn nu de tellers?",
@@ -47,7 +47,7 @@
     "dia": 8,
     "slug": "een-rij-die-al-gesorteerd-is",
     "titel": "Een rij die al gesorteerd is",
-    "intro": "Hoeveel werk een sorteeralgoritme doet, hangt af van de rij die je het geeft. Hier krijgen twee algoritmen dezelfde rij van 1 tot en met 8, die al op volgorde staat. Eén klik is één ronde voor allebei. Naast elke rij tellen de vergelijkingen en de wissels mee. Klik op **Volgende** en kijk wie het meeste werk doet.",
+    "intro": "Twee algoritmen sorteren dezelfde rij, 1 tot en met 8, die al op volgorde staat. Eén klik is één ronde voor allebei. Klik op **Volgende** en kijk wie het meeste werk doet.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -87,10 +87,10 @@
       },
       {
         "vraag": "Waarom blijft selection sort 28 vergelijkingen doen, terwijl er niets te sorteren valt?",
-        "antwoord": "Selection sort zoekt elke ronde de kleinste in het hele deel dat nog niet klaar is. Dat moet het doen, want het weet niet dat de rij al goed staat."
+        "antwoord": "Selection sort zoekt elke ronde de kleinste in het deel dat nog niet klaar is. Het weet niet dat de rij al goed staat."
       },
       {
-        "vraag": "Verander één ding: zet de rij op 2, 1, 3, 4, 5, 6, 7, 8. Wat verandert er?",
+        "vraag": "Zet de rij op 2, 1, 3, 4, 5, 6, 7, 8. Wat verandert er?",
         "antwoord": "Er komt bij allebei één wissel bij. Insertion sort blijft op 7 vergelijkingen, selection sort op 28. Een bijna gesorteerde rij is voor insertion sort bijna gratis."
       }
     ],
@@ -101,7 +101,7 @@
     "dia": 9,
     "slug": "een-rij-die-omgekeerd-staat",
     "titel": "Een rij die omgekeerd staat",
-    "intro": "Nu krijgen selection sort en insertion sort een rij die precies verkeerd om staat: van 8 naar 1. Eén klik is één ronde voor allebei. Naast elke rij tellen de vergelijkingen en de wissels mee. Is de uitkomst anders dan bij een rij die al gesorteerd is? Klik op **Volgende** en kijk.",
+    "intro": "Nu krijgen beide algoritmen een rij die precies omgekeerd staat: van 8 naar 1. Eén klik is één ronde voor allebei. Klik op **Volgende** en vergelijk met de gesorteerde rij.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -141,11 +141,11 @@
       },
       {
         "vraag": "Waarom heeft selection sort maar 4 wissels?",
-        "antwoord": "Elke wissel zet meteen een kaart op zijn definitieve plek: 8 met 1, 7 met 2, 6 met 3 en 5 met 4. Daarna is de rij gesorteerd."
+        "antwoord": "Elke wissel zet meteen twee kaarten op hun plek: 8 met 1, 7 met 2, 6 met 3 en 5 met 4. Daarna is de rij gesorteerd."
       },
       {
-        "vraag": "Bij een rij die al gesorteerd is, doet insertion sort 7 vergelijkingen. Hier doet hij er 28. Waar komt dat verschil vandaan?",
-        "antwoord": "Bij een gesorteerde rij blijft elke kaart na één vergelijking liggen. Bij een omgekeerde rij moet elke kaart helemaal naar voren zakken, en elke stap daarbij is een vergelijking en een wissel."
+        "vraag": "Bij een gesorteerde rij doet insertion sort 7 vergelijkingen, hier 28. Waar komt dat verschil vandaan?",
+        "antwoord": "Bij een gesorteerde rij blijft elke kaart na één vergelijking liggen. Bij een omgekeerde rij zakt elke kaart helemaal naar voren, en elke stap is een vergelijking en een wissel."
       }
     ],
     "kern": "Bij een omgekeerde rij doen de twee algoritmen evenveel vergelijkingen, maar insertion sort wisselt veel vaker. Het ergste geval van insertion sort is een omgekeerde rij."
@@ -153,37 +153,37 @@
   {
     "component": "GevalVergelijken",
     "slug": "beste-en-slechtste-geval",
-    "titel": "Beste en slechtste geval",
+    "titel": "Beste en ergste geval",
     "stappen": 4,
-    "intro": "Hoeveel werk een algoritme doet, hangt niet alleen af van het algoritme maar ook van wat je erin stopt. Je telt dat werk in stappen, hier in vergelijkingen tussen twee getallen. Je ziet insertion sort op drie rijen van acht getallen: één die al gesorteerd is, één die door elkaar staat en één die precies omgekeerd staat. Onder elke rij loopt een balk die het aantal vergelijkingen toont. Ga met **Volgende** langs de drie rijen.",
+    "intro": "Insertion sort sorteert drie rijen van acht getallen: gesorteerd, door elkaar en omgekeerd. Onder elke rij laat een balk zien hoeveel vergelijkingen het kost. Ga met **Volgende** langs de drie rijen.",
     "begrippen": [
       {
         "term": "Insertion sort",
-        "uitleg": "Sorteren zoals je kaarten in je hand sorteert: neem de volgende kaart en schuif hem naar links tot de kaart links ervan kleiner is."
+        "uitleg": "Neem de volgende kaart en schuif hem naar links tot de kaart links ervan kleiner is."
       },
       {
         "term": "Vergelijking",
-        "uitleg": "Kijken welke van twee getallen groter is. Dat is de stap die we hier tellen."
+        "uitleg": "Kijken welke van twee getallen groter is. Dat tellen we hier."
       }
     ],
     "opdrachten": [
       {
         "vraag": "Waarom kost de al gesorteerde rij maar 7 vergelijkingen bij 8 getallen?",
-        "antwoord": "Elke kaart behalve de eerste vergelijkt zich één keer met de kaart links van hem. Die is kleiner, dus de kaart blijft liggen. Dat zijn 7 kaarten met één vergelijking."
+        "antwoord": "Elke kaart behalve de eerste wordt één keer met zijn buur links vergeleken. Die is kleiner, dus de kaart blijft liggen: 7 vergelijkingen."
       },
       {
         "vraag": "Voorspel: hoeveel vergelijkingen kost een omgekeerde rij van 4 getallen (4, 3, 2, 1)?",
-        "antwoord": "6. De tweede kaart doet 1 vergelijking, de derde 2 en de vierde 3. Samen 1 + 2 + 3 = 6. Bij 8 getallen is dat 1 + 2 + ... + 7 = 28, zoals je ziet."
+        "antwoord": "6: de tweede kaart doet 1 vergelijking, de derde 2 en de vierde 3. Bij 8 getallen is dat 1 + 2 + … + 7 = 28."
       },
       {
-        "vraag": "Een bedrijf wil weten hoe lang een rij van 8 getallen hoogstens duurt. Welk geval telt dan?",
-        "antwoord": "Het slechtste geval: 28 vergelijkingen. Dat is een grens waaronder het altijd blijft. Het beste geval (7) vertelt niet wat je kunt verwachten, en het gemiddelde (ongeveer 19,3) kan voor een bepaalde rij tegenvallen."
+        "vraag": "Je wilt weten hoeveel vergelijkingen een rij van 8 getallen hoogstens kost. Welk geval telt dan?",
+        "antwoord": "Het ergste geval: 28 vergelijkingen. Meer wordt het nooit."
       },
       {
-        "vraag": "Hoeveel vergelijkingen zijn het gemiddeld, en past de rij 'door elkaar' (18) daarbij?",
-        "antwoord": "Gemiddeld over alle 40.320 mogelijke rijen ongeveer 19,3. De rij door elkaar zit daar dichtbij met 18. Bij de meeste rijen zit je dus ergens tussen 7 en 28, dichter bij het midden."
+        "vraag": "Hoeveel vergelijkingen zijn het gemiddeld? Past de rij door elkaar (18) daarbij?",
+        "antwoord": "Gemiddeld over alle 40 320 mogelijke rijen ongeveer 19,3. De rij door elkaar zit daar met 18 dichtbij."
       }
     ],
-    "kern": "Hoeveel stappen een algoritme nodig heeft, hangt af van de invoer. Daarom kijk je naar het beste, het gemiddelde en vooral het slechtste geval."
+    "kern": "Hoeveel werk een algoritme doet, hangt af van de invoer. Daarom kijk je naar het beste, het gemiddelde en vooral het ergste geval."
   }
 ]

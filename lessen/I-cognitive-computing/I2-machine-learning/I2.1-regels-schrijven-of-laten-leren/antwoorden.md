@@ -10,9 +10,9 @@
 
 "gratis" staat in twee spamvoorbeelden (+1, +1) en in één gewoon voorbeeld (-1): 1 + 1 - 1 = 1.
 
-**b.** (T1) klik 1, hier 1, voor 0 (staat niet in de voorbeelden), prijs 1. Som: **3**. Spam.
+**b.** (T1) klik 1, hier 1, voor 0 (staat in geen enkel voorbeeld), prijs 1. Som: **3**, dus spam.
 
-**c.** (T1) gratis 1, koffie -1. Som: **0**. Niet spam, want de grens is "groter dan 0". Een som van 0 betekent dat het programma het niet kan beslissen; met een andere grens gedraagt het zich anders.
+**c.** (T1) gratis 1, koffie -1. Som: **0**. Geen spam, want de som moet groter zijn dan 0.
 
 ## Opdracht 2
 
@@ -29,7 +29,9 @@ Controle: gratis staat in voorbeeld 1 en 3 (+2). Pizza in 1, 3 (+2) en 4 (-1): 1
 2. is -1, er -1, pizza 1: som **-1**, geen spam.
 3. gratis 2, les -1, nu 1: som **2**, spam.
 
-**c.** (I) Met "gratis les voor jou" als gewoon voorbeeld zakt "gratis" van 2 naar 1, en "les" van -1 naar -2. Dan wordt de som van bericht 3: 1 - 2 + 1 = 0, dus geen spam. De kwaliteit hangt af van de voorbeelden: vijf voorbeelden zijn te weinig om "gratis les" goed te beoordelen. Het programma is niet "dom" of "slim": het is zo goed als de voorbeelden.
+**c.** (T2) "gratis" zakt van 2 naar 1 en "les" van -1 naar -2. De som van bericht 3 wordt 1 - 2 + 1 = **0**, dus geen spam meer.
+
+**d.** (I) Het programma is zo goed als zijn voorbeelden. Met vijf voorbeelden kan het "gratis les" niet goed beoordelen; één voorbeeld erbij verandert het besluit.
 
 ## Opdracht 3 (havo)
 
@@ -39,11 +41,15 @@ Controle: gratis staat in voorbeeld 1 en 3 (+2). Pizza in 1, 3 (+2) en 4 (-1): 1
 
 ## Opdracht 4 (vwo)
 
-**a.** (I) De score van "nu" gaat met 4 omhoog (een woord telt elke keer dat het voorkomt). Eén bericht bepaalt dan bijna alleen de score van dat woord. Oplossing: tel een woord maar één keer per bericht, bijvoorbeeld met `for woord in set(voorbeeld["tekst"].split()):` (`set` laat elk woord één keer zien). In de les is dat niet nodig omdat geen enkel voorbeeld een woord dubbel heeft.
+**a.** (T2) De score van "nu" gaat met 4 omhoog, want een woord telt elke keer dat het voorkomt. Eén bericht bepaalt dan bijna alleen de score van dat woord.
 
-**b.** (I) De regel `if "gratis" in bericht` mist "gr4tis": die staat er niet in, dus de spammer komt langs. Het lerende programma kent "gr4tis" ook niet (score 0), maar kan het leren: zodra er voorbeelden met "gr4tis" zijn waar het goede antwoord bij staat, krijgt het een score. Voorbeelden en labels zijn dus nodig, en iemand moet ze maken.
+**b.** (I) Tel een woord maar één keer per bericht, bijvoorbeeld met `for woord in set(voorbeeld["tekst"].split()):`. Een `set` bevat elk woord maar één keer.
 
-**c.** (I) We kozen de grens nadat we de zes antwoorden hadden gezien. Dan past de grens bij precies deze zes berichten, en bij andere berichten kan hij slechter zijn. Een eerlijke vergelijking gebruikt nieuwe berichten die niet bij de keuze betrokken waren (zulke nieuwe berichten heten testdata; dat komt in I2.4 terug).
+**c.** (I) De regel ziet "gratis" niet in "gr4tis", dus het bericht komt erdoor. Het lerende programma kent "gr4tis" ook niet: score 0.
+
+**d.** (I) Er moeten voorbeelden met "gr4tis" bij komen, met het goede antwoord erbij. Iemand moet die voorbeelden dus maken.
+
+**e.** (I) De grens is gekozen nadat je de antwoorden van deze zes berichten zag. Hij past dus bij precies deze zes, en kan bij andere berichten slechter zijn. Eerlijk vergelijken doe je met nieuwe berichten (testdata, zie I2.4).
 
 ## Opdracht 5 (extra)
 
@@ -51,7 +57,9 @@ Controle: gratis staat in voorbeeld 1 en 3 (+2). Pizza in 1, 3 (+2) en 4 (-1): 1
 
 **b.** (T2) "nu" wordt 1. `beoordeel("ik ben nu thuis", scores)` geeft **-1**: ik -1, ben -1, nu 1, thuis 0. Geen spam, en dat klopt nu.
 
-**c.** (T2) Vrij antwoord. Controleer dat de som klopt met de scores uit `print(scores)`. Typisch: een gewoon bericht met een woord dat vooral in spam stond geeft een foutieve uitkomst. Voeg dan gewone berichten met dat woord toe.
+**c.** (T2) Eigen antwoord. Controleer of de som klopt met de scores uit `print(scores)`.
+
+**d.** (I) Vaak vergist het programma zich bij een gewoon bericht met een woord dat vooral in spam stond. Voeg dan gewone berichten met dat woord toe.
 
 ## Exit-ticket
 
@@ -64,5 +72,5 @@ Controle: gratis staat in voorbeeld 1 en 3 (+2). Pizza in 1, 3 (+2) en 4 (-1): 1
 - "Het programma begrijpt wat spam is": het telt woorden, het begrijpt niets.
 - Een woord dat niet in de voorbeelden staat als -1 of 1 tellen: het telt 0.
 - Het aantal berichten tellen in plaats van de punten optellen: gewone berichten halen de score omlaag.
-- Denken dat leren fouten uitsluit: de uitkomst is zo goed als de voorbeelden (opdracht 2c).
+- Denken dat leren fouten uitsluit: de uitkomst is zo goed als de voorbeelden (opdracht 2c en 2d).
 - Een som van 0 als spam tellen: de grens is "groter dan 0".

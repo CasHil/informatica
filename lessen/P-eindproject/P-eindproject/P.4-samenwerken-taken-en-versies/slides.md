@@ -222,7 +222,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 3, en doet é
 <!--
 OEFENEN, deel A, stap 5 en 6 (0:21 tot 0:26, alleen). Werkblad deel A.
 Afteken-punt 1: een groepsgenoot kijkt naar de geschiedenis: vier regels, waarvan één die de vorige terugdraait, en `punten.py` geeft weer 10.
-Vwo-leerlingen die klaar zijn, doen A7 (een oude versie bekijken). Havo-leerlingen die klaar zijn, doen vraag c en d van het werkblad.
+Vwo-leerlingen die klaar zijn, doen de extra opdracht (een oude versie bekijken). Havo-leerlingen die klaar zijn, doen vraag c en d van het werkblad.
 Een zwakke boodschap (`update`) bespreek ik bij het aftekenen. Opnieuw beginnen hoeft niet: de leerling schrijft de volgende boodschap goed.
 Om 0:24 help ik eerst wie stap 5 nog niet heeft. Wat niet af is, is huiswerk (ongeveer acht minuten).
 -->
@@ -266,7 +266,7 @@ Hierna volgt het groepswerk, in drie onderdelen achter elkaar.
 
 - Deel B tot D, in de groep
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je groep, dan ik
 - Klaar? Bord voor ronde 3 en 4 maken
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -282,8 +282,8 @@ OEFENEN, de groep (0:29 tot 0:46). Werkblad deel B, C en D, in deze volgorde.
 Deel B (0:29 tot 0:34, vijf minuten): rolkaart en vier werkafspraken. Ik kap de discussie niet af, maar bewaak de tijd.
 Deel C (0:34 tot 0:41, zeven minuten): het bord voor ronde 1 en 2 uit de eigen eisenlijst (P.2) en de functiekaarten (P.3). Afteken-punt 2 om 0:41: ik kijk naar het bord en vraag één leerling: "Waar zie ik dat Lotte klaar is?"
 Deel D (0:41 tot 0:46, vijf minuten): de groep begint met de planning van P.5 tot en met P.11. Het bord voor ronde 3 en 4 is huiswerk.
-Ik zeg de zes punten: wat (deel B, C en D), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken af en lees het bord aan het begin van P.5; wat niet af is, is huiswerk) en klaar (het bord voor ronde 3 en 4 beginnen).
-Ik loop eerst langs groepen die bij controle 4 twijfelden en vraag "Hoe weet iemand anders dat deze taak klaar is?". Loopt een leerling vast op het gereedschap, dan eerst de hulpkaart, dan de buur, dan ik.
+Ik zeg de zes punten: wat (deel B, C en D), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik teken af en lees het bord aan het begin van P.5; wat niet af is, is huiswerk) en klaar (het bord voor ronde 3 en 4 beginnen).
+Ik loop eerst langs groepen die bij controle 4 twijfelden en vraag "Hoe weet iemand anders dat deze taak klaar is?". Loopt een leerling vast op het gereedschap, dan helpt eerst een groepsgenoot, daarna ik.
 -->
 
 ---

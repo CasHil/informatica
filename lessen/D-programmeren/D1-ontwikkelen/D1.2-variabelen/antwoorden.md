@@ -1,6 +1,6 @@
 # Antwoorden D1.2: Variabelen
 
-Alle programma's zijn uitgevoerd met Python 3.13. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat oudere versies anders doen, staat in het lesplan onder Materiaal. In een foutmelding staat bij `File` het volledige pad van het bestand van de leerling; hier staat alleen de bestandsnaam.
+Alle programma's zijn uitgevoerd met Python 3.15. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat oudere versies anders doen, staat in het lesplan onder Materiaal. In een foutmelding staat bij `File` het volledige pad van het bestand van de leerling; hier staat alleen de bestandsnaam.
 
 ## Opdracht 1
 
@@ -68,7 +68,7 @@ Regel 3 en regel 5 zijn precies dezelfde opdracht. De uitvoer verschilt omdat er
 11 0
 ```
 
-Veelgemaakte fouten: `11 11` op de eerste regel (`oud` verandert mee met `prijs`), of `0 0` op de tweede regel (zelfde denkfout).
+Veelgemaakte fouten: `11 11` op de eerste regel (`oud` verandert mee met `prijs`), of `0 0` op de tweede regel (dezelfde denkfout).
 
 **c.** (T2)
 
@@ -78,7 +78,7 @@ Utrecht
 Ik woon in Utrecht
 ```
 
-Regel 2 heeft aanhalingstekens: Python zet de tekst `stad` letterlijk op het scherm. Regel 3 heeft er geen: `stad` is daar de naam van een vakje, en Python laat zien wat erin zit.
+**d.** (I) Regel 2 heeft aanhalingstekens: Python zet de tekst `stad` letterlijk op het scherm. Regel 3 heeft er geen: `stad` is daar de naam van een vakje, en Python laat zien wat erin zit.
 
 ## Opdracht 4
 
@@ -107,11 +107,9 @@ Uitvoer: `Noor is 16 jaar en zit in klas 4B`
 
 Let op: de namen moeten ook in de `print` zijn aangepast. De woorden tussen aanhalingstekens blijven zoals ze waren.
 
-**c.** (T2)
+**c.** (T2) Regel 2. Er is geen vakje met de naam `leeftjd` (zonder i); het vakje heet `leeftijd`. Voor Python is één letter verschil een heel andere naam, dus hij kent de naam niet en stopt.
 
-1. Regel 2.
-2. Er is geen vakje met de naam `leeftjd` (zonder i). Het vakje heet `leeftijd`. Python kent de naam niet en stopt. Voor Python is één letter verschil een heel andere naam.
-3. De naam in regel 2 goed schrijven: `print("Ik ben", leeftijd, "jaar")`. Uitvoer: `Ik ben 15 jaar`.
+**d.** (T1) `print("Ik ben", leeftijd, "jaar")`. Uitvoer: `Ik ben 15 jaar`.
 
 De leeswijze is die van D1.1: eerst het regelnummer, dan de laatste regel. `NameError: name ... is not defined` betekent: deze naam ken ik niet.
 
@@ -121,35 +119,33 @@ De leeswijze is die van D1.1: eerst het regelnummer, dan de laatste regel. `Name
 
 De melding van Python: `SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?` (Python 3.9 en ouder: alleen `cannot assign to literal`). De hint over `==` past hier niet: dat teken komt pas in D1.5. Omdat het een `SyntaxError` is, voert Python ook regel 1 niet uit.
 
-**b.** (I)
+**b.** (T2)
 
-1. Vakjes bijhouden:
+| na regel | a | b |
+| --- | --- | --- |
+| `a = 3` | 3 | - |
+| `b = 8` | 3 | 8 |
+| `a = b` | 8 | 8 |
+| `b = a` | 8 | 8 |
 
-   | na regel | a | b |
-   | --- | --- | --- |
-   | `a = 3` | 3 | - |
-   | `b = 8` | 3 | 8 |
-   | `a = b` | 8 | 8 |
-   | `b = a` | 8 | 8 |
+Op het scherm komt `8 8`. Bij `a = b` is de 3 overschreven. Hij staat daarna nergens meer, dus `b` kan hem niet meer krijgen.
 
-   Op het scherm komt `8 8`. Bij `a = b` is de 3 overschreven. Hij staat daarna nergens meer, dus `b` kan hem niet meer krijgen.
+**c.** (I) Drie regels, met één extra variabele:
 
-2. Drie regels, met één extra variabele:
+```python
+a = 3
+b = 8
+hulp = a
+a = b
+b = hulp
+print(a, b)   # 8 3
+```
 
-   ```python
-   a = 3
-   b = 8
-   hulp = a
-   a = b
-   b = hulp
-   print(a, b)   # 8 3
-   ```
+Ook goed: `hulp = b`, `b = a`, `a = hulp`.
 
-   Ook goed: `hulp = b`, `b = a`, `a = hulp`.
+**d.** (I) In een vakje past één waarde. Zodra je iets in `a` of `b` stopt, is de oude waarde daar weg, dus die moet je eerst ergens anders bewaren.
 
-3. In een vakje past één waarde. Zodra je iets in `a` of `b` stopt, is de oude waarde daar weg, dus die moet eerst ergens anders bewaard worden.
-
-**c.** (T2) Vier regels en één extra variabele:
+**e.** (T2) Vier regels en één extra variabele:
 
 ```python
 hulp = a

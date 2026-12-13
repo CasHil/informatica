@@ -4,11 +4,11 @@
     "dia": 4,
     "slug": "een-drempel-kiezen",
     "titel": "Een drempel kiezen",
-    "intro": "Een sensor geeft een getal, en het programma moet daarmee een besluit nemen. Daarvoor leg je een grens, ook wel drempel genoemd: onder dat getal doet het programma het een, erboven het ander. Hier geeft een lichtsensor elk uur een getal: 0 is donker, 255 is fel. Je ziet één hele dag als staafjes. Met de schuif leg je de grens. Staafjes onder de grens worden geel: dan zou een nachtlamp aanstaan. Onder de grafiek staat hoeveel uur dat is.",
+    "intro": "Een lichtsensor geeft elk uur van de dag een getal: 0 is donker, 255 is fel. Met de schuif kies je de drempel. Staafjes onder de drempel worden geel: dan brandt de nachtlamp.",
     "begrippen": [
       {
         "term": "Drempel",
-        "uitleg": "Een grens waarmee een programma een meetwaarde vergelijkt. Is de waarde lager dan de drempel, dan gebeurt er iets, bijvoorbeeld dat een lamp aangaat."
+        "uitleg": "Een grens waarmee een programma een meetwaarde vergelijkt. Is de waarde lager dan de drempel, dan gaat bijvoorbeeld een lamp aan."
       },
       {
         "term": "Lichtsensor",
@@ -17,30 +17,30 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Zet de grens op **20**. Op welke uren is de lamp aan? Is dat wat je van een nachtlamp verwacht?",
+        "vraag": "Zet de drempel op **20**. Op welke uren brandt de lamp?",
         "antwoord": "10 van de 24 uur: van 0 tot en met 5 uur en van 20 tot en met 23 uur. Dat is nacht en late avond, dus dit past goed bij een nachtlamp."
       },
       {
-        "vraag": "Zet de grens op **100**. Kijk naar 13 uur. Wat zie je, en waarom?",
-        "antwoord": "De lamp is aan in 15 uur en ook om 13 uur, midden op de dag. Op dat uur trok een wolk voorbij: de sensor gaf maar 95. Dat getal klopt, maar het zit onder de grens."
+        "vraag": "Zet de drempel op **100**. Waarom brandt de lamp om 13 uur?",
+        "antwoord": "Om 13 uur trok een wolk voorbij: de sensor gaf 95. Dat getal klopt, maar het ligt onder de drempel. De lamp brandt nu in totaal 15 uur."
       },
       {
-        "vraag": "Zet de grens op **150**. Wat is er veranderd in de ochtend en de avond?",
+        "vraag": "Zet de drempel op **150**. Wat verandert er in de ochtend en de avond?",
         "antwoord": "De lamp is aan in 17 uur: hij brandt al om 8 uur en nog om 17 uur. Met een hogere grens gaat de lamp eerder aan en later uit."
       },
       {
-        "vraag": "Welke grens is de goede?",
+        "vraag": "Welke drempel is de goede?",
         "antwoord": "Er is niet één goede grens. Het hangt af van wat je wilt: een nachtlamp heeft een lage grens, een leeslamp een hogere."
       }
     ],
-    "kern": "Een sensor geeft een getal. Een drempel (grens) bepaalt wat het programma daarmee doet, en welke drempel goed is hangt af van je doel."
+    "kern": "Een sensor geeft een getal. De drempel bepaalt wat het programma ermee doet, en welke drempel goed is, hangt af van wat je wilt."
   },
   {
     "component": "MicrobitSim",
     "dia": 11,
     "slug": "sensorwaarde-naar-procent",
     "titel": "Sensorwaarde naar procent",
-    "intro": "Een sensor geeft een getal in zijn eigen bereik, en dat zegt je zelf niet veel. Een draaiknop op pin 0 van een micro:bit geeft bijvoorbeeld een getal van 0 tot en met 1023. Het programma rekent dat om naar procent met de formule **procent = round(pin0 × 100 / 1023)**. Schuif aan de draaiknop en kijk naar de regel onder het display.",
+    "intro": "Een draaiknop op pin 0 geeft een getal van 0 tot en met 1023. Het programma rekent dat om naar procent: **procent = round(pin0 × 100 / 1023)**. Schuif aan de draaiknop en kijk naar de regel onder het display.",
     "begrippen": [
       {
         "term": "Pin",
@@ -53,7 +53,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: de draaiknop staat op 512. Hoeveel procent? Zet de schuif daarna op 512.",
+        "vraag": "De draaiknop staat op 512. Hoeveel procent is dat? Voorspel het en zet de schuif dan op 512.",
         "antwoord": "50. 512 × 100 = 51.200, gedeeld door 1023 is bijna 50,05. Afgerond 50."
       },
       {
@@ -69,14 +69,14 @@
         "antwoord": "Omdat de sensor tot 1023 gaat. Deel je door 1000, dan komt de draaiknop helemaal open uit op 102 procent."
       }
     ],
-    "kern": "Een sensor geeft een getal in zijn eigen bereik. Met één rekensom maak je er iets van dat jij begrijpt: hier het bereik 0 tot 1023 omgerekend naar 0 tot 100 procent."
+    "kern": "Een sensor geeft een getal in zijn eigen bereik. Met één rekensom maak je er iets van dat jij begrijpt, zoals procent."
   },
   {
     "component": "AnaloogNaarDigitaal",
     "slug": "van-signaal-naar-getal",
     "titel": "Van signaal naar getal",
     "stappen": 5,
-    "intro": "Een sensor geeft een spanning die vloeiend verandert, bijvoorbeeld tussen 0 en 5 volt. Een computer kan alleen hele getallen opslaan, dus hij moet die spanning omzetten in een getal. Dat doet hij door op vaste momenten te meten en elke meting af te ronden op een van 1024 niveaus (0 tot en met 1023). Klik op **Volgende** om het signaal, de metingen, de afronding en het resultaat te zien. Met de knoppen bovenaan kies je ook een grove omzetter met maar 8 niveaus, waar je de afronding goed ziet.",
+    "intro": "Een sensor geeft een spanning die vloeiend verandert. De computer meet die op vaste momenten en rondt elke meting af op een van 1024 niveaus (0 tot en met 1023). Klik op **Volgende** en kies bovenaan ook eens de omzetter met 3 bits.",
     "begrippen": [
       {
         "term": "Spanning",
@@ -93,22 +93,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: hoe groot is het verschil in volt tussen twee niveaus naast elkaar bij 1024 niveaus over 5 volt? Ga dan naar de stap met de uitvergroting.",
+        "vraag": "Hoe groot is bij 1024 niveaus over 5 volt het verschil tussen twee niveaus? Voorspel het en ga dan naar de stap met de uitvergroting.",
         "antwoord": "5 volt gedeeld over 1023 stapjes: 4,9 mV. Een spanning die daartussen valt, wordt naar het dichtstbijzijnde niveau afgerond."
       },
       {
-        "vraag": "Kies de omzetter met 3 bits en ga naar de stap met de afronding. Hoeveel niveaus zijn er, en hoe groot is een stapje nu?",
+        "vraag": "Kies de omzetter met 3 bits en ga naar de stap met de afronding. Hoeveel niveaus zijn er, en hoe groot is één stapje?",
         "antwoord": "8 niveaus (0 tot en met 7), stapjes van 714 mV. De rode punten staan duidelijk op een trap, ver van de echte lijn."
       },
       {
-        "vraag": "Vergelijk 3 bits en 10 bits. Wat gebeurt er met het getal voor een spanning als je bits toevoegt, en wat kost dat?",
+        "vraag": "Wat gebeurt er met de afronding als je bits toevoegt?",
         "antwoord": "De stapjes worden kleiner, dus de afronding wordt nauwkeuriger. Een grotere omzetter kost meer, en ook met veel bits blijft er een rest die verloren gaat."
       },
       {
-        "vraag": "Wat ziet het programma niet van het signaal in de tijd tussen twee metingen?",
+        "vraag": "Wat ziet het programma van het signaal tussen twee metingen?",
         "antwoord": "Alles: wat de spanning daar doet, blijft onzichtbaar. Meet je te zelden, dan kan een snelle piek er dwars doorheen glippen."
       }
     ],
-    "kern": "Een computer kan een vloeiende spanning alleen in hele getallen bewaren: hij meet op vaste momenten en rondt elke meting af op het dichtstbijzijnde niveau. Daarbij gaat altijd een klein stukje verloren."
+    "kern": "Een computer bewaart een vloeiende spanning als heel getal: hij meet op vaste momenten en rondt elke meting af. Daarbij gaat altijd een klein stukje verloren."
   }
 ]

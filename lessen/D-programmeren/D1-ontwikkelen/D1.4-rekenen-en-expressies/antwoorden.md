@@ -1,6 +1,6 @@
 # Antwoorden D1.4: Rekenen en expressies
 
-Alle code is uitgevoerd met Python 3 en alle uitkomsten zijn daarmee nagerekend.
+Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagerekend.
 
 ## Opdracht 1
 
@@ -81,7 +81,9 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 120 | `120 minuten is 2 uur en 0 minuten` |
 | 135 | `135 minuten is 2 uur en 15 minuten` |
 
-**c.** (I) Er komt `200 minuten is 3.3333333333333335 uur en 20 minuten` op het scherm. `/` deelt precies en geeft een kommagetal. Je wilt weten hoeveel hele uren erin passen, en dat is `//`.
+**c.** (T1) `200 minuten is 3.3333333333333335 uur en 20 minuten`
+
+**d.** (I) `/` deelt precies en geeft een kommagetal. Je wilt weten hoeveel hele uren erin passen, en dat is `//`.
 
 Veelgemaakte fouten: `int()` vergeten (TypeError op de regel met `//`), en `rest = minuten % uren` schrijven in plaats van `minuten % 60`.
 
@@ -95,11 +97,11 @@ Veelgemaakte fouten: `int()` vergeten (TypeError op de regel met `//`), en `rest
 | 11 | `2 + 3 * (4 - 1)` |
 | 15 | `(2 + 3) * (4 - 1)` |
 
-**b.** (T2)
+**b.** (T1) `50.0`
 
-1. `50.0`
-2. Alleen de 20 is door 2 gedeeld: delen gaat voor plus. Sam krijgt zo alleen korting op het shirt.
-3. `print((40 + 20) / 2)`. Er komt `30.0` op het scherm. Let op de dubbele haakjes: het binnenste paar hoort bij de som, het buitenste bij `print`.
+**c.** (T2) Alleen de 20 is door 2 gedeeld: delen gaat voor plus. Sam krijgt zo alleen korting op het shirt.
+
+**d.** (T2) `print((40 + 20) / 2)`. Er komt `30.0` op het scherm. Let op de dubbele haakjes: het binnenste paar hoort bij de som, het buitenste bij `print`.
 
 Ook goed: `print(40 / 2 + 20 / 2)`.
 
@@ -131,10 +133,27 @@ Uitvoer: `1 uur, 2 minuten en 5 seconden` bij 3725, en `23 uur, 59 minuten en 59
 
 Ook goed: eerst de minuten uitrekenen (`seconden // 60`) en die daarna verdelen in uren en minuten.
 
-**c.** (I)
+**c.** (T2) Bij een even getal is `getal % 2` gelijk aan 0, bij een oneven getal 1. Zo kan een programma zien of een getal even is. Dat komt terug in D1.5.
 
-1. Bij een even getal is `getal % 2` gelijk aan 0, bij een oneven getal 1. Zo kan een programma zien of een getal even is. Dat komt terug in D1.5.
-2. `137 % 10` is 7 en `137 // 10` is 13. `% 10` geeft het laatste cijfer van een getal, `// 10` haalt het laatste cijfer eraf.
+**d.** (I) `137 % 10` is 7 en `137 // 10` is 13. `% 10` geeft het laatste cijfer van een getal, `// 10` haalt het laatste cijfer eraf.
+
+**e.** (T2) Eén mogelijke oplossing:
+
+```python
+centen = int(input("Bedrag in centen? "))
+twee_euro = centen // 200
+centen = centen % 200
+een_euro = centen // 100
+centen = centen % 100
+vijftig = centen // 50
+centen = centen % 50
+print("Munten van 2 euro:", twee_euro)
+print("Munten van 1 euro:", een_euro)
+print("Munten van 50 cent:", vijftig)
+print("Nog over in centen:", centen)
+```
+
+Bij 380: één munt van 2 euro (180 over), één van 1 euro (80 over), één van 50 cent (30 over).
 
 ## Opdracht 6
 
@@ -147,21 +166,20 @@ los = punten % 8
 print(pizzas, "hele pizza's en", los, "losse punten")
 ```
 
-**b.** (T2)
+**b.** (T2) Het programma zegt `Gemiddelde: 15.666666666666666`.
 
-1. Het programma zegt `Gemiddelde: 15.666666666666666`.
+```text
+6 + 7 + 8 / 3              eerst 8 / 3
+6 + 7 + 2.6666666666666665
+13 + 2.6666666666666665
+15.666666666666666
+```
 
-   ```text
-   6 + 7 + 8 / 3              eerst 8 / 3
-   6 + 7 + 2.6666666666666665
-   13 + 2.6666666666666665
-   15.666666666666666
-   ```
+Een leerling die met de hand 2,67 en 15,67 schrijft, heeft het goed.
 
-   Een leerling die met de hand 2,67 en 15,67 schrijft, heeft het goed.
+**c.** (T1) 7, want 6 + 7 + 8 = 21 en 21 gedeeld door 3 is 7.
 
-2. 7, want 6 + 7 + 8 = 21 en 21 gedeeld door 3 is 7.
-3. Regel 4 wordt `gemiddelde = (a + b + c) / 3`. Het programma zegt dan `Gemiddelde: 7.0`.
+**d.** (T2) Regel 4 wordt `gemiddelde = (a + b + c) / 3`. Het programma zegt dan `Gemiddelde: 7.0`.
 
 ## Opdracht 7
 
@@ -183,27 +201,9 @@ prijs *= 2
 saldo -= 10
 ```
 
-**c.** (I) 20. `x *= 2 + 3` betekent `x = x * (2 + 3)`. De expressie rechts wordt eerst één waarde, namelijk 5. Daarna pas wordt `x` ermee vermenigvuldigd: 4 keer 5 is 20. Wie 11 kiest, leest het als `x = x * 2 + 3`.
+**c.** (T2) 20.
 
-## Opdracht 8
-
-(T2) Eén mogelijke oplossing:
-
-```python
-centen = int(input("Bedrag in centen? "))
-twee_euro = centen // 200
-centen = centen % 200
-een_euro = centen // 100
-centen = centen % 100
-vijftig = centen // 50
-centen = centen % 50
-print("Munten van 2 euro:", twee_euro)
-print("Munten van 1 euro:", een_euro)
-print("Munten van 50 cent:", vijftig)
-print("Nog over in centen:", centen)
-```
-
-Bij 380: één munt van 2 euro (180 over), één van 1 euro (80 over), één van 50 cent (30 over).
+**d.** (I) `x *= 2 + 3` betekent `x = x * (2 + 3)`. De expressie rechts wordt eerst één waarde, namelijk 5. Daarna pas wordt `x` ermee vermenigvuldigd: 4 keer 5 is 20. Wie 11 kiest, leest het als `x = x * 2 + 3`.
 
 ## Exit-ticket
 

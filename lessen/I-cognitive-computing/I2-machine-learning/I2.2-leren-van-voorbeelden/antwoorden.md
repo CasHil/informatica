@@ -18,7 +18,7 @@ Alle getallen zijn nagerekend met Python (zie ook de code in opdracht 6).
 | 2 | 3 | 5 | −2 | 4 |
 | 3 | 4 | 5 | −1 | 1 |
 
-Totale fout: **5** (T1).
+(T1) Totale fout: **5**.
 
 Veelgemaakte fouten:
 
@@ -49,7 +49,7 @@ Fout van lijn A: **2**.
 
 Fout van lijn B: **2,5**.
 
-**c.** (T2) Lijn A past beter, want zijn fout (2) is kleiner dan die van lijn B (2,5). Een kleinere fout betekent dat de lijn gemiddeld dichter bij de punten ligt. Let op: lijn B raakt twee van de vier punten precies, lijn A ook. Het verschil zit in de misser: B mist één punt met 1,5, en het kwadraat (2,25) maakt die ene grote misser duur.
+**c.** (T2) Lijn A, want zijn fout (2) is kleiner dan die van lijn B (2,5). Beide lijnen raken twee punten precies, maar B mist één punt met 1,5, en het kwadraat (2,25) maakt die ene grote misser duur.
 
 ## Opdracht 4
 
@@ -59,7 +59,7 @@ Fout van lijn B: **2,5**.
 | --- | --- | --- | --- | --- |
 | voorspeld cijfer | 4,1 | 6,9 | 9,7 | 12,5 |
 
-**b.** (I) Een 12,5 bestaat niet: het hoogste cijfer is een 10. Het model heeft alleen geleerd van leerlingen die 1 tot 8 uur oefenden. Buiten dat gebied is er niets om de lijn te corrigeren, dus de lijn blijft gewoon stijgen. Ook 10 uur (9,7) is al een gok.
+**b.** (I) Een 12,5 bestaat niet: het hoogste cijfer is een 10. Het model leerde alleen van leerlingen die 1 tot 8 uur oefenden; daarbuiten blijft de lijn gewoon stijgen. Ook 10 uur (9,7) is al een gok.
 
 **c.** (T2) 0,7 · uren + 2,7 = 7, dus 0,7 · uren = 4,3, dus uren = 4,3 / 0,7 ≈ **6,1** uur.
 
@@ -67,22 +67,28 @@ Fout van lijn B: **2,5**.
 
 Punten: (1, 2), (2, 2), (3, 8).
 
-**a.** (T2) Verschillen (lijn min echt):
+**a.** (T2)
 
-- lijn P (3x − 1) geeft 2, 5, 8. Verschillen: 0, 3, 0.
-- lijn Q (3x − 2) geeft 1, 4, 7. Verschillen: −1, 2, −1.
+| uren | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| verschil lijn P | 0 | 3 | 0 |
+| verschil lijn Q | −1 | 2 | −1 |
 
-**b.** (T2) Som van de afstanden: P = 0 + 3 + 0 = **3**; Q = 1 + 2 + 1 = **4**.
+Lijn P voorspelt 2, 5 en 8; lijn Q voorspelt 1, 4 en 7.
 
-**c.** (T2) Fout met kwadraten: P = 0 + 9 + 0 = **9**; Q = 1 + 4 + 1 = **6**.
+**b.** (T2) P: 0 + 3 + 0 = **3**. Q: 1 + 2 + 1 = **4**.
 
-**d.** (I) Bij de afstanden wint P (3 tegen 4), bij de kwadraten wint Q (6 tegen 9). P mist één punt met 3, Q mist drie punten met kleine bedragen. Een kwadraat laat één grote misser veel zwaarder meetellen dan een paar kleine, dus de kwadratenmaat kiest de lijn zonder grote missers. Het kwadraat is een keuze, en dit is de keuze die bij machine learning het meest gebruikt wordt.
+**c.** (T2) P: 0 + 9 + 0 = **9**. Q: 1 + 4 + 1 = **6**.
 
-**e.** (I) P: 0 + 3 + 0 = 3. Q: −1 + 2 − 1 = **0**. Q komt uit op 0, alsof de lijn perfect is, terwijl de fout met kwadraten 6 is. De plussen en minnen heffen elkaar op, dus de som zegt niets over hoe ver de punten van de lijn af zitten.
+**d.** (T2) Bij de afstanden wint P (3 tegen 4). Bij de kwadraten wint Q (6 tegen 9).
+
+**e.** (I) P mist één punt met 3, Q mist drie punten een beetje. Een kwadraat laat één grote misser veel zwaarder meetellen dan een paar kleine, dus de kwadraten kiezen de lijn zonder grote missers. Het kwadraat is een keuze, en bij machine learning de meest gebruikte.
+
+**f.** (I) P: 0 + 3 + 0 = 3. Q: −1 + 2 − 1 = **0**. Q komt uit op 0, alsof de lijn perfect is, terwijl de fout met kwadraten 6 is. Plussen en minnen heffen elkaar op, dus de som zegt niets over hoe ver de punten van de lijn liggen.
 
 ## Opdracht 6
 
-**a.** (T1) Op het scherm:
+**a.** (T1) Het programma print:
 
 ```
 beste a: 0.7
@@ -90,13 +96,17 @@ beste b: 2.7
 fout: 2.16
 ```
 
-Dat is dezelfde uitkomst als de animatie in de les (a = 0,7, b = 2,7, fout 2,16). Python schrijft een punt.
+Dat is dezelfde lijn als in de les. Python schrijft een punt in plaats van een komma.
 
-**b.** (T2) Beste *a* = **1.2**, beste *b* = **2.5**, fout **1.8** (controle met de hand: de verschillen zijn −0,3, −0,1, 1,1 en −0,7, kwadraten 0,09 + 0,01 + 1,21 + 0,49 = 1,8). Beter dan beide lijnen uit opdracht 3 (2 en 2,5).
+**b.** (T2) Beste *a* = **1.2**, beste *b* = **2.5**, fout **1.8**. Met de hand: de verschillen zijn −0,3, −0,1, 1,1 en −0,7; de kwadraten 0,09 + 0,01 + 1,21 + 0,49 = 1,8. Dat is beter dan lijn A en B uit opdracht 3 (2 en 2,5).
 
-**c.** (I) De buitenste lus draait 21 keer (`range(0, 21)`), de binnenste 61 keer voor elke ronde van de buitenste: 21 · 61 = **1281**. Een teller die in de binnenste lus met 1 omhoog gaat (`teller = teller + 1`, met `teller = 0` vóór de lussen) geeft 1281.
+**c.** (I) De buitenste lus draait 21 keer (`range(0, 21)`), en voor elke ronde draait de binnenste lus 61 keer: 21 · 61 = **1281**.
 
-**d.** (I) Met stapjes van 0,01: *a* = 0.7, *b* = 2.72, fout 2.1552 (afgerond 2,16). De computer probeert 201 · 601 = **120 801** lijnen. De fout daalt van 2,1600 naar 2,1552: fijner zoeken levert hier bijna niets op en kost ongeveer honderd keer zoveel werk. `statistics.linear_regression` geeft in één keer *a* ≈ 0,7024 en *b* ≈ 2,7143, met fout ≈ 2,1548: dat is de echte beste lijn, die het zoeken benadert.
+**d.** (T2) Zet `teller = 0` vóór de lussen en `teller = teller + 1` in de binnenste lus. `print(teller)` geeft 1281.
+
+**e.** (I) *a* = 0.7, *b* = 2.72, fout 2.1552 (afgerond 2,16). De computer probeert nu 201 · 601 = **120 801** lijnen. De fout daalt maar van 2,1600 naar 2,1552, voor ongeveer honderd keer zoveel werk.
+
+**f.** (I) `linear_regression` geeft in één keer *a* ≈ 0,7024 en *b* ≈ 2,7143, met fout ≈ 2,1548. Dat is de echte beste lijn; het zoeken komt er dicht bij.
 
 ## Exit-ticket
 

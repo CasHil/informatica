@@ -4,13 +4,11 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Groepsleden: ............................................................................
 
-**Bewaar dit werkblad.** Je gebruikt het in de eerste drie lessen van het eindproject en levert het met het kansblad in.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+**Bewaar dit werkblad.** Je gebruikt het in de eerste drie lessen van het eindproject en levert het in als kansblad.
 
 ## Het eindproject in het kort
 
-In twaalf lessen maak je met je groep (drie of vier leerlingen) een echt product voor een echte gebruiker. Het product is een Python-programma dat op een laptop draait. Je gebruikt wat je in programmeren hebt geleerd: functies, lijsten en dictionaries, bestanden, tests.
+In twaalf lessen maak je met je groep van drie of vier een echt product voor een echte gebruiker. Het product is een Python-programma dat op een laptop draait, met functies, lijsten en dictionaries, bestanden en tests.
 
 | Les | Wat je doet | Mijlpaal: dit laat je zien |
 | --- | --- | --- |
@@ -18,14 +16,14 @@ In twaalf lessen maak je met je groep (drie of vier leerlingen) een echt product
 | P.2 | Eisen opstellen | 2: de eisenlijst |
 | P.3 | Ontwerpen | 3: het ontwerp |
 | P.4 | Taken verdelen, plannen, versiebeheer | 4: plan en afspraken |
-| P.5 en P.6 | Bouwen en testen | 5 en 6: de kern werkt; alle moet-eisen werken en zijn getest |
+| P.5 en P.6 | Bouwen en testen | 5: de kern werkt; 6: alle moet-eisen werken en zijn getest |
 | P.7 | Tussentijdse demo en feedback | 7: de feedbacklijst |
-| P.8 en P.9 | Feedback verwerken, afmaken en opruimen | 8: plan en een taak klaar; 9: bevroren lijst, het product is af en opgeruimd |
+| P.8 en P.9 | Feedback verwerken, afmaken en opruimen | 8: plan en een taak klaar; 9: het product is af en opgeruimd |
 | P.10 | Testen met echte gebruikers | 10: het testrapport |
 | P.11 | Presenteren en opleveren | 11: opgeleverd en gepresenteerd |
 | P.12 | Terugkijken | 12: de terugblik |
 
-De volledige beoordeling krijg je van je docent. Dit is de korte versie.
+Zo telt je cijfer:
 
 | Onderdeel | Telt voor | Samen of alleen |
 | --- | --- | --- |
@@ -40,30 +38,30 @@ De volledige beoordeling krijg je van je docent. Dit is de korte versie.
 | Je eigen bijdrage uitleggen | 10% | alleen |
 | Terugblik | 10% | alleen |
 
-Samen 70%, alleen 30%. Wie zijn eigen onderdeel niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
+Samen 70%, alleen 30%. Kun je je eigen onderdeel niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer.
 
 ## Afspraken over je gebruiker
 
-1. De gebruiker is een echt iemand **buiten je groep**. Niet jezelf, niet een groepslid.
-2. Je kunt hem de komende weken **minstens drie keer spreken**: nu (interview), in de demo en bij de gebruikerstest.
+1. De gebruiker is een echt iemand **buiten je groep**.
+2. Je kunt hem de komende weken **minstens drie keer spreken**: nu (interview), bij de demo en bij de gebruikerstest.
 3. Je vraagt **toestemming** voor het gesprek en voor aantekeningen. Je schrijft geen namen van anderen op.
-4. Alle gegevens in je product zijn **verzonnen**. Je gebruikt geen echte namen, telefoonnummers of foto's van mensen.
-5. Je mag hulp vragen om iets te **begrijpen**. Het werk is van jullie. Wat je overneemt van een bron of een AI-hulp, schrijf je in je logboek (de regels van je docent gelden).
+4. Je product gebruikt alleen **proefgegevens**: geen echte namen, telefoonnummers of foto's van mensen.
+5. Je mag hulp vragen om iets te **begrijpen**, maar het werk is van jullie. Wat je overneemt van een bron of een AI-hulp, schrijf je in je logboek.
 
-## Blad 1: je gebruiker kiezen (10 minuten voor blad 1 en 2 samen)
+## Blad 1: kies je gebruiker
 
-**Stap 1 (1 minuut).** Schrijf in je eentje twee mensen op die je kunt bereiken. Vul hieronder in.
+**Stap 1.** Schrijf in je eentje twee mensen op die je kunt bereiken.
 
-| Groepslid | Gebruiker 1 (wie, waar mee bezig) | Gebruiker 2 |
+| Groepslid | Gebruiker 1 (wie, waarmee bezig) | Gebruiker 2 |
 | --- | --- | --- |
 | | | |
 | | | |
 | | | |
 | | | |
 
-Hulp nodig? Denk aan: iemand van je bijbaantje, een trainer of leider van je club, een docent, iemand thuis met een taak (een ouder die de boodschappen of de administratie doet), een klasgenoot uit een andere klas met een eigen taak (leerlingenraad, schoolkrant).
+> **Op zoek naar een gebruiker?** Denk aan iemand van je bijbaantje, een trainer van je club, een docent, iemand thuis met een vaste taak (de boodschappen, de administratie) of een leerling met een eigen taak (leerlingenraad, schoolkrant).
 
-**Stap 2 (3 minuten).** Kies met de drie toetsen. Zet een kruisje bij ja of nee.
+**Stap 2.** Kies één gebruiker met de drie toetsen. Zet ja of nee in elk vak.
 
 | Toets | Vraag | Gebruiker 1 | Gebruiker 2 | Gebruiker 3 |
 | --- | --- | --- | --- | --- |
@@ -73,29 +71,29 @@ Hulp nodig? Denk aan: iemand van je bijbaantje, een trainer of leider van je clu
 
 Wij kiezen: ............................................................................
 
-Waarom hij: ............................................................................
+Waarom hem: ............................................................................
 
 Gebruiker goedgekeurd (paraaf docent): ............
 
-## Blad 2: de context en de probleemstelling (concept)
+## Blad 2: de context, de probleemstelling en het interviewplan
 
-**De contextkaart** (3 minuten, samen met de probleemstelling). Vul in wat je nu al weet. Wat je nog niet weet, vraag je in het interview.
+**Stap 3a.** Vul de contextkaart in met wat je nu al weet. Wat je nog niet weet, vraag je in het interview.
 
 | Vraag | Antwoord |
 | --- | --- |
-| Wie doet mee, en wie niet? (de gebruiker, anderen die ermee te maken hebben) | |
-| Welke woorden gebruiken ze? Schrijf er drie met uitleg. | |
-| Welke gegevens horen erbij? (zoals de kaarten van C2.1) | |
-| Wat gebruikt hij nu? (papier, een app, een tabel, het geheugen) | |
+| Wie doen er mee? (de gebruiker en anderen die ermee te maken hebben) | |
+| Welke woorden gebruiken ze? Schrijf er drie op, met uitleg. | |
+| Welke gegevens horen erbij? | |
+| Wat gebruikt hij nu? (papier, een app, een tabel, zijn geheugen) | |
 | *Vwo:* welk vak of onderzoeksgebied speelt een rol, en welke vraag zou een onderzoeker erover stellen? | |
 
-**De probleemstelling (concept).** Zin met vier delen:
+**Stap 3b.** Schrijf een eerste versie van de probleemstelling.
 
 **Wie** ............................................ heeft in **welke situatie** ............................................ last van **wat** ............................................, waardoor **gevolg** ............................................
 
-Controle: staat er geen oplossing in (geen "app", geen "programma", geen "systeem")? Ja / nee.
+Staat er een oplossing in, zoals "app", "programma" of "systeem"? Ja / nee. Bij ja: schrap hem.
 
-**Het interviewplan** (3 minuten)
+**Stap 4.** Maak het interviewplan.
 
 | | |
 | --- | --- |
@@ -112,9 +110,9 @@ Vijf vragen, alle vijf naar een verhaal:
 4. ...............................................
 5. ...............................................
 
-## Blad 3: het interviewblad (huiswerk)
+## Blad 3: het interviewblad
 
-Deze twee leerlingen voerden het interview: ............................................ en ............................................
+Het interview deden: ............................................ en ............................................
 
 Datum: ............  Hoe lang: ............ minuten  Toestemming gevraagd: ja / nee
 
@@ -126,19 +124,19 @@ Wat gebeurde er daarna? ........................................................
 
 Feiten uit dit verhaal (getallen, tijden, namen van dingen): ............................................................................
 
-**Verhaal 2.** (zelfde opzet)
+**Verhaal 2.** De laatste keer dat het misging, was ............................................
 
-............................................................................
+Wat deed hij toen? ............................................................................
 
-............................................................................
+Wat gebeurde er daarna? ............................................................................
 
-Feiten: ............................................................................
+Feiten uit dit verhaal: ............................................................................
 
 **Woorden uit zijn wereld** (minstens drie, met uitleg): ............................................................................
 
 **Wat gebruikt hij nu, en wat is daar niet goed aan?** ............................................................................
 
-**Het probleem in één zin** (aangepaste probleemstelling na het interview): ............................................................................
+**De probleemstelling na het interview:** ............................................................................
 
 **Wat verraste ons?** ............................................................................
 
@@ -152,4 +150,8 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 ## Huiswerk
 
-Het interview afnemen en blad 3 invullen (twee leerlingen per groep, ongeveer 25 minuten). De andere groepsleden zoeken uit wat de gebruiker nu gebruikt en vullen de contextkaart aan (ongeveer 20 minuten). Vwo: ongeveer 10 minuten erbij, voor een tweede betrokkene of de wetenschappelijke vraag. Neem blad 1 tot en met 3 mee naar de volgende les.
+- **Twee groepsleden** nemen het interview af en vullen blad 3 in (ongeveer 25 minuten).
+- **De andere groepsleden** zoeken uit wat de gebruiker nu gebruikt en vullen de contextkaart aan (ongeveer 20 minuten).
+- **Vwo:** ongeveer 10 minuten extra voor een tweede betrokkene of de vraag van de onderzoeker.
+
+Neem blad 1 tot en met 3 mee naar de volgende les.

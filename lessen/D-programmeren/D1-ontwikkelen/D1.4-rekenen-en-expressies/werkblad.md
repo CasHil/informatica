@@ -2,11 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
-
-Dit heb je nodig:
+Deze tabel heb je bij alle opdrachten nodig.
 
 | teken | betekenis | voorbeeld | uitkomst |
 | --- | --- | --- | --- |
@@ -18,18 +14,11 @@ Dit heb je nodig:
 | `%` | wat blijft over (de rest) | `7 % 2` | `1` |
 | `**` | tot de macht | `7 ** 2` | `49` |
 
-De volgorde waarin Python rekent:
+> **Zo rekent Python.** Eerst haakjes `( )`, dan machten `**`, dan keer en delen `*` `/` `//` `%`, dan plus en min `+` `-`. Zijn twee tekens even sterk, dan van links naar rechts.
 
-1. haakjes `( )`
-2. machten `**`
-3. keer en delen `*` `/` `//` `%`
-4. plus en min `+` `-`
+## Opdracht 1: reken uit zoals Python
 
-Even sterk? Dan van links naar rechts.
-
-## Opdracht 1: samen, reken uit zoals Python
-
-Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is en schrijf de som daaronder opnieuw op, met de uitkomst op de plek van dat stuk. Zo doet het voorbeeld het:
+Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is. Schrijf de som daaronder opnieuw op, met de uitkomst op de plek van dat stuk. Zo gaat het:
 
 ```text
 2 + 3 * 4        eerst 3 * 4
@@ -37,25 +26,25 @@ Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is en schrijf de
 14
 ```
 
-**a.** (traceren) Deze doen we samen.
+**a.** Deze doen we samen.
 
 ```text
 20 - 4 * 3
 ```
 
-**b.** (traceren) In tweetallen.
+**b.** Deze doe je met je buur.
 
 ```text
 (20 - 4) * 3
 ```
 
-**c.** (traceren) In tweetallen.
+**c.** Deze doe je met je buur.
 
 ```text
 17 // 5 + 17 % 5
 ```
 
-**d.** (traceren) Alleen.
+**d.** Deze doe je alleen.
 
 ```text
 1 + 2 ** 3 / 4
@@ -63,7 +52,7 @@ Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is en schrijf de
 
 ## Opdracht 2: voorspel de uitkomst (havo)
 
-(traceren) Schrijf de uitkomst op zoals Python hem laat zien, en het type: `int` of `float`.
+Schrijf de uitkomst op zoals Python hem laat zien, en het type: `int` of `float`.
 
 | expressie | uitkomst | type |
 | --- | --- | --- |
@@ -77,7 +66,7 @@ Reken stap voor stap uit. Onderstreep het stuk dat aan de beurt is en schrijf de
 | `10 - 6 - 2` | | |
 | `45 // 60` | | |
 
-## Opdracht 3: de filmmarathon (havo en vwo)
+## Opdracht 3: reken minuten om naar uren
 
 Dit programma moet minuten omrekenen naar uren en minuten. Twee regels zijn nog niet af.
 
@@ -88,13 +77,13 @@ rest = ..........
 print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 ```
 
-**a.** (schrijven) Vul de twee regels aan. Typ het programma over en test het met 200. Er moet komen te staan:
+**a.** Vul de twee regels aan. Typ het programma over en test het met 200. Er moet dit op het scherm komen:
 
 ```text
 200 minuten is 3 uur en 20 minuten
 ```
 
-**b.** (traceren) Voorspel eerst wat het programma zegt bij 59, bij 120 en bij 135 minuten. Test daarna of het klopt.
+**b.** Wat zegt het programma bij 59, bij 120 en bij 135 minuten? Voorspel het eerst en test het daarna.
 
 | invoer | jouw voorspelling: uur en minuten | klopt het? |
 | --- | --- | --- |
@@ -102,11 +91,13 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 120 | | |
 | 135 | | |
 
-**c.** (uitleggen) Verander `//` in `/` en test met 200. Wat komt er nu op het scherm? Leg uit waarom je hier `//` nodig hebt.
+**c.** Verander `//` in `/` en test met 200. Wat komt er nu op het scherm?
 
-## Opdracht 4: haakjes zetten (havo en vwo)
+**d.** Leg uit waarom je hier `//` nodig hebt.
 
-**a.** (schrijven) Zonder haakjes is `2 + 3 * 4 - 1` gelijk aan 13. Zet haakjes zodat de uitkomst klopt. De getallen en tekens blijven op hun plek.
+## Opdracht 4: zet haakjes
+
+**a.** Zonder haakjes is `2 + 3 * 4 - 1` gelijk aan 13. Zet haakjes zodat de uitkomst klopt. De getallen en tekens blijven op hun plek.
 
 | uitkomst | met haakjes |
 | --- | --- |
@@ -114,21 +105,23 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 11 | |
 | 15 | |
 
-**b.** (schrijven) Een broek kost 40 euro en een shirt 20 euro. Vandaag krijg je de helft korting op alles. Sam typt:
+Een broek kost 40 euro en een shirt 20 euro. Vandaag krijg je de helft korting op alles. Sam typt:
 
 ```python
 print(40 + 20 / 2)
 ```
 
-1. Wat komt er op het scherm?
-2. Waarom is dat niet wat Sam moet betalen?
-3. Schrijf de regel zoals hij moet zijn. Wat komt er dan op het scherm?
+**b.** Wat komt er op het scherm?
 
-## Opdracht 5: twee keer verdelen (vwo)
+**c.** Waarom is dat niet wat Sam moet betalen?
 
-Een hardloper doet 3725 seconden over een wedstrijd. Dat wil je laten zien als uren, minuten en seconden. Een uur is 3600 seconden.
+**d.** Schrijf de regel zoals hij moet zijn. Wat komt er dan op het scherm?
 
-**a.** (traceren) Reken met de hand uit:
+## Opdracht 5: verdeel twee keer (vwo)
+
+Een hardloper doet 3725 seconden over een wedstrijd. Dat wil je laten zien in uren, minuten en seconden. Een uur is 3600 seconden.
+
+**a.** Reken met de hand uit.
 
 | expressie | uitkomst | wat het betekent |
 | --- | --- | --- |
@@ -137,23 +130,32 @@ Een hardloper doet 3725 seconden over een wedstrijd. Dat wil je laten zien als u
 | de rest van hierboven `// 60` | | |
 | de rest van hierboven `% 60` | | |
 
-**b.** (schrijven) Schrijf een programma dat een aantal seconden vraagt en de uren, minuten en seconden laat zien. Test met 3725 en met 86399.
+**b.** Schrijf een programma dat een aantal seconden vraagt en de uren, minuten en seconden laat zien. Test het met 3725 en met 86399.
 
-**c.** (uitleggen) De rest is voor meer dingen handig.
+**c.** Wat is `getal % 2` als `getal` even is? En als het oneven is?
 
-1. Wat is `getal % 2` als `getal` even is? En als het oneven is?
-2. Wat is `137 % 10`? En `137 // 10`? Wat doen deze twee sommen met een getal?
+**d.** Wat zijn `137 % 10` en `137 // 10`? Wat doen deze twee sommen met een getal?
 
-## Opdracht 6: verdelen en een fout opsporen (huiswerk)
+**e.** (extra) Een automaat geeft wisselgeld in zo min mogelijk munten. Schrijf een programma dat een bedrag in centen vraagt. Het zegt hoeveel munten van 2 euro, 1 euro en 50 cent je krijgt, en hoeveel centen er dan nog over zijn. Reken na elke soort munt verder met wat er over is.
 
-**a.** (schrijven) Een pizza heeft 8 punten. Schrijf een programma dat vraagt hoeveel punten er zijn en zegt hoeveel hele pizza's dat zijn en hoeveel losse punten.
+```text
+Bedrag in centen? 380
+Munten van 2 euro: 1
+Munten van 1 euro: 1
+Munten van 50 cent: 1
+Nog over in centen: 30
+```
+
+## Opdracht 6: verdeel pizza's en spoor een fout op
+
+**a.** Een pizza heeft 8 punten. Schrijf een programma dat vraagt hoeveel punten er zijn. Het zegt hoeveel hele pizza's dat zijn en hoeveel losse punten.
 
 ```text
 Hoeveel punten? 23
 2 hele pizza's en 7 losse punten
 ```
 
-**b.** (uitleggen) Dit programma moet het gemiddelde van drie cijfers uitrekenen.
+Dit programma moet het gemiddelde van drie cijfers uitrekenen.
 
 ```python
 a = int(input("Eerste cijfer? "))
@@ -163,22 +165,22 @@ gemiddelde = a + b + c / 3
 print("Gemiddelde:", gemiddelde)
 ```
 
-1. Reken met de hand uit wat het programma zegt bij de cijfers 6, 7 en 8. Schrijf elke stap op, zoals in opdracht 1.
-2. Wat is het echte gemiddelde van 6, 7 en 8?
-3. Verbeter het programma en test het.
+**b.** Wat zegt het programma bij de cijfers 6, 7 en 8? Reken het met de hand uit en schrijf elke stap op, zoals in opdracht 1.
 
-## Opdracht 7: extra, korter schrijven met +=
+**c.** Wat is het echte gemiddelde van 6, 7 en 8?
 
-Iets bij een variabele optellen komt zo vaak voor dat er een korte schrijfwijze voor is:
+**d.** Verbeter het programma en test het.
+
+## Opdracht 7: schrijf korter met += (extra)
+
+Iets bij een variabele optellen komt zo vaak voor, dat er een korte schrijfwijze voor is. Dat kan met elk rekenteken: `-=`, `*=`, `/=`, `//=`, `%=` en `**=`.
 
 ```python
 score = score + 5
 score += 5          # doet precies hetzelfde
 ```
 
-Dat kan met elk rekenteken: `-=`, `*=`, `/=`, `//=`, `%=` en `**=`.
-
-**a.** (traceren) Wat komt er op het scherm? Schrijf na elke regel op wat er in het vakje `score` zit.
+**a.** Vul na elke regel in wat er in het vakje `score` zit. Wat komt er op het scherm?
 
 ```python
 score = 10
@@ -189,7 +191,15 @@ score //= 3
 print(score)
 ```
 
-**b.** (schrijven) Schrijf korter:
+| na regel | score |
+| --- | --- |
+| `score = 10` | |
+| `score += 5` | |
+| `score *= 2` | |
+| `score -= 4` | |
+| `score //= 3` | |
+
+**b.** Schrijf deze regels korter.
 
 ```python
 teller = teller + 1
@@ -197,18 +207,6 @@ prijs = prijs * 2
 saldo = saldo - 10
 ```
 
-**c.** (traceren en uitleggen) In het vakje `x` zit 4. Wat zit erin na `x *= 2 + 3`? Kies eerst: 11 of 20. Test het daarna en leg de uitkomst uit met de zin "een expressie wordt eerst één waarde".
+**c.** In het vakje `x` zit 4. Wat zit erin na `x *= 2 + 3`: 11 of 20? Kies eerst, en test het daarna.
 
-## Opdracht 8: extra, wisselgeld
-
-(schrijven) Een automaat geeft wisselgeld terug in zo min mogelijk munten. Schrijf een programma dat een bedrag in centen vraagt en zegt hoeveel munten van 2 euro, van 1 euro en van 50 cent je krijgt, en hoeveel centen er dan nog over zijn.
-
-```text
-Bedrag in centen? 380
-Munten van 2 euro: 1
-Munten van 1 euro: 1
-Munten van 50 cent: 1
-Nog over in centen: 30
-```
-
-Tip: na elke soort munt reken je verder met wat er over is.
+**d.** Leg de uitkomst van c uit met de zin "een expressie wordt eerst één waarde".

@@ -1,12 +1,6 @@
 # Antwoorden D1.16: Dictionaries: opzoeken op naam
 
-Alle code is uitgevoerd met Python 3.13. Foutmeldingen zijn die van Python 3.11 en nieuwer.
-
-## Ontdekken (slide 3 en 4)
-
-- Het cijfer van Daan is 5.5. Opzoeken kost twee stappen: eerst de index van Daan zoeken in `namen` (index 2), dan met die index kijken in `cijfers`.
-- Nadat Noor uit `namen` is gehaald, heeft Daan index 1. Op index 1 van `cijfers` staat 8.0. Het programma geeft dus het cijfer van Noor, zonder foutmelding.
-- Op het wisbordje: elke schrijfwijze waarin de naam en het cijfer bij elkaar staan is goed, bijvoorbeeld `Daan: 5.5` of `Daan → 5.5`.
+Alle code is uitgevoerd met Python 3.11 of nieuwer.
 
 ## Opdracht 1
 
@@ -20,7 +14,7 @@ Veelgemaakte fouten:
 
 - "KeyError": de leerling leest `voorraad["peer"] = 10` als opzoeken. Het is een toekenning, en die mag ook bij een sleutel die nog niet bestaat.
 - `10 12`: de leerling begint weer bij de dictionary van regel 1 en vergeet de verandering uit 1b.
-- Alleen `10`, of niets: de leerling denkt dat de laatste regel bij het `else`-blok hoort. Hij springt niet in.
+- Alleen `10`, of niets: de leerling denkt dat de laatste regel bij het `else`-blok hoort. Die regel springt niet in.
 
 ## Opdracht 2
 
@@ -74,48 +68,46 @@ prijzen["tosti"] = 4.0
 
 Met `soep`: `Dat kost 3.0 euro`. Met `tosti`: `Dat kost 4.0 euro`.
 
-**c.** (T2)
+**c.** (T2) Eén mogelijke oplossing, al met de verbetering van e erin:
 
-1. Eén mogelijke oplossing, al met de verbetering van vraag 3 erin:
+```python
+prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}
+prijzen["soep"] = 3.0
+prijzen["tosti"] = 4.0
+keuze = input("Wat wil je bestellen? ")
+keuze = keuze.lower()
+if keuze in prijzen:
+    aantal = int(input("Hoeveel? "))
+    totaal = aantal * prijzen[keuze]
+    print("Dat kost", totaal, "euro")
+else:
+    print("Dat hebben we niet")
+```
 
-   ```python
-   prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}
-   prijzen["soep"] = 3.0
-   prijzen["tosti"] = 4.0
-   keuze = input("Wat wil je bestellen? ")
-   keuze = keuze.lower()
-   if keuze in prijzen:
-       aantal = int(input("Hoeveel? "))
-       totaal = aantal * prijzen[keuze]
-       print("Dat kost", totaal, "euro")
-   else:
-       print("Dat hebben we niet")
-   ```
+Met `tosti` en `3`: `Dat kost 12.0 euro`.
 
-   Met `tosti` en `3`: `Dat kost 12.0 euro`.
+**d.** (T2) Zonder de regel met `.lower()` print het programma `Dat hebben we niet`. De sleutel is `cola`, en `Cola` is een andere tekst. Er komt geen foutmelding, omdat de `if` met `in` dat opvangt.
 
-2. Zonder de regel met `.lower()` print het programma `Dat hebben we niet`. De sleutel is `cola`, en `Cola` is een andere tekst. Er komt geen foutmelding, omdat de `if` met `in` dat opvangt.
-3. De regel `keuze = keuze.lower()` maakt van de invoer kleine letters voordat je zoekt. `.lower()` verandert de tekst in het vakje niet (een tekst kun je niet veranderen), maar geeft een nieuwe tekst terug; daarom staat er `keuze =` voor. Dat is stap 5 van D1.15. Veelgemaakte fout, ook daar: `keuze.lower()` op een eigen regel, zonder de uitkomst te bewaren.
+**e.** (T2) De regel `keuze = keuze.lower()` staat direct na de `input`. `.lower()` geeft een nieuwe tekst terug en verandert `keuze` niet; daarom staat er `keuze =` voor (D1.15). Veelgemaakte fout: `keuze.lower()` op een eigen regel, zonder de uitkomst te bewaren.
 
 ## Opdracht 4
 
-**a.** (T1) Lijst: de volgorde is belangrijk en je zoekt op dag 1, dag 2, enzovoort.
+**a.** (T1)
 
-**b.** (T1) Dictionary: je zoekt op naam.
+| situatie | keuze | waarom |
+| --- | --- | --- |
+| 1 | lijst | de volgorde telt, je zoekt op dag 1, dag 2 |
+| 2 | dictionary | je zoekt op naam |
+| 3 | lijst | het gaat om de volgorde |
+| 4 | dictionary | bij elke naam hoort een aantal |
+| 5 | lijst | de volgorde is de zin |
+| 6 | dictionary | je zoekt op de naam van het product |
 
-**c.** (T1) Lijst: het gaat om de volgorde.
+**b.** (I) Voorbeeld van een goed antwoord: gaat het om de volgorde, of zoek je op een nummer, dan kies je een lijst. Hoort bij elke naam een waarde en zoek je op die naam, dan kies je een dictionary.
 
-**d.** (T1) Dictionary: bij elke naam hoort een aantal, en je zoekt op naam.
+Let op: de leerling noemt hoe je opzoekt (met een index of met een naam), en niet alleen wat erin zit.
 
-**e.** (T1) Lijst: de volgorde is de zin.
-
-**f.** (T1) Dictionary: je zoekt op de naam van het product.
-
-**g.** (I) Voorbeeld van een goed antwoord: gaat het om de volgorde, of zoek je op een nummer, dan kies je een lijst. Hoort bij elke naam een waarde en zoek je op die naam, dan kies je een dictionary.
-
-Punten om op te letten: de leerling noemt hoe je opzoekt (met een index of met een naam), en niet alleen wat erin zit.
-
-**h.** (T2) Bijvoorbeeld:
+**c.** (T2) Bijvoorbeeld:
 
 ```python
 doelpunten = {"Sam": 3, "Noor": 5, "Daan": 0}
@@ -185,7 +177,7 @@ Uitvoer: `Noor`.
 
 Veelgemaakte fout: alleen `hoogste` bijhouden. Dan weet je aan het eind wel dat het hoogste cijfer 8.0 is, maar niet meer van wie.
 
-Over de startwaarde: D1.14 leert "begin met het eerste element", omdat 0 misgaat bij negatieve getallen. Een dictionary heeft geen eerste element dat je met een index pakt. Hier is 0 veilig, omdat een cijfer nooit lager is dan 0. Het werkblad zegt dat erbij; vraag een leerling die het overslaat wat er bij temperaturen onder nul zou gebeuren.
+Over de startwaarde: D1.14 leert "begin met het eerste element", omdat 0 misgaat bij negatieve getallen. Een dictionary heeft geen index 0. Hier is 0 veilig, omdat een cijfer nooit lager is dan 0. Vraag een sterke leerling wat er bij temperaturen onder nul zou gebeuren.
 
 **d.** (I) `cijfers["Daan"]` geeft het cijfer in één stap. Een dictionary zoekt zelf de sleutel op. Een lus heb je alleen nodig als je alle paren langs wilt.
 
@@ -213,7 +205,7 @@ while woord != "stop":
 print("Ik ken nu", len(woorden), "woorden.")
 ```
 
-Voor je `del` gebruikt, controleer je met `in` of de sleutel bestaat. `del` met een sleutel die er niet is, geeft ook een `KeyError`.
+Voordat je `del` gebruikt, controleer je met `in` of de sleutel bestaat. `del` met een sleutel die er niet is, geeft ook een `KeyError`.
 
 De regel met `input` staat er twee keer: één keer voor de start en één keer als stap in het blok, zoals bij de `while`-lussen uit D1.7.
 

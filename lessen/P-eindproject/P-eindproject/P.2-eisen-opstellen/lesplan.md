@@ -12,9 +12,9 @@
 | **Volgende les** | P.3 Ontwerpen voor je bouwt |
 | **Voorkennis** | het kansblad uit P.1: een gebruiker, een interviewblad met verhalen met feiten, een contextkaart, een probleemstelling; een eis begint met "Het programma" en je kunt hem testen (D1.9); een test heeft een invoer en een verwachte uitkomst, een gewoon geval en een randgeval (D1.9, D2); kern en uitbreidingen (D1.22) |
 
-**Aanname over de buren.** Ik neem aan dat de groepen het interview uit P.1 hebben gedaan en het interviewblad meebrengen. Wie dat niet gedaan heeft, werkt vandaag met het reserveblad over Noor (werkblad, onderaan) en doet het interview alsnog als huiswerk. Ik neem aan dat het Python-product van het eindproject een tekstprogramma is dat op een laptop draait (zie de basiseisen in de [antwoorden van P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)), en dat P.3 de eisenlijst als vertrekpunt gebruikt voor het ontwerp. Ik beloof voor P.3 niets anders dan dat de eisenlijst op tafel ligt. Mijlpaal 2 (de eisenlijst) lees ik buiten de les.
+**Aanname over de buren.** De groepen hebben het interview uit P.1 gedaan en brengen het interviewblad mee. Een groep zonder interview werkt vandaag met het reserveblad over Noor en doet het interview thuis. P.3 begint bij de eisenlijst.
 
-**Het eindproject in het kort.** Zie het lesplan van P.1. Het beoordelingsmodel staat in de [antwoorden van P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject). Deze les is mijlpaal 2 en hoort bij onderdeel 2 (eisen, 10 procent, samen).
+**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst: onderdeel 2 van het [beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject) (10 procent, samen). Lees de lijst buiten de les.
 
 ## Leerdoelen
 
@@ -24,193 +24,173 @@ Aan het eind van deze les kan de leerling:
 2. bij een moet-eis een acceptatiecriterium **schrijven** (toepassen): een invoer, een verwachte uitkomst en een test op de grens. Je laat het zien door twee bedragen of aantallen op de grens te kiezen en bij je eigen moet-eisen de Als-dan-regels te schrijven;
 3. **controleren** (evalueren) of de moet-eisen samen de probleemstelling oplossen en de lijst klein houden (vier tot zes moet-eisen). Je laat het zien door te zeggen welke eis welk deel van de probleemstelling oplost, of wat er ontbreekt.
 
-Waarom dit ertoe doet: de groep heeft vier bouwronden. Wie alles wil bouwen, is aan het eind van een ronde niet klaar met iets wat werkt. Wie weet wat moet, bouwt dat eerst en kan daarna kiezen. En een eis die je niet kunt testen, is een eis waar twee mensen het over oneens kunnen zijn: bij de gebruikerstest van P.10 komt dat boven.
+De doelen komen op slide 6, na de schrapproef. Dan hebben de leerlingen zelf gemerkt dat "moet" niet betekent wat leuk is of wat de gebruiker wil, maar wat het probleem oplost.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen hebben dan zelf gemerkt dat "moet" niet is wat leuk of wat de gebruiker wil, maar wat het probleem oplost. De vier namen komen op slide 5 en 7. De slide toont per doel het werkwoord en het criterium.
-
-**Dit is een projectles en wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. Er zijn twee nieuwe ideeën: de vier soorten eisen met hun vraag, en het acceptatiecriterium. De groepen werken 15 minuten zelfstandig aan hun eigen eisenlijst en hebben daarna huiswerk. De controle van begrip zit in vier wisbordvragen en in het aftekenen.
+Dit is een projectles: er komt geen Python bij. Nieuw zijn de vier soorten eisen en het acceptatiecriterium.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraagt een zin uit het interview, wisbordjes, een mondelinge vraag over testen | Schrijft één zin met een feit, steekt het bordje op |
-| 0:03 | Ontdekken | 3, 4, 5 | Schrapt wensen van Noor, één voor één | Voorspelt met vuist of hand, ziet de vier uitkomsten |
-| 0:11 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:12 | Uitleg stap 1 en controle 1 | 7, 8 | De vier soorten en hun vraag, wisbordvraag | Schrijft een letter |
-| 0:16 | Uitleg stap 2, voordoen en controle 2 en 3 | 9, 10, 11 | Maakt een eis testbaar met getallen, twee wisbordvragen | Zegt mee, schrijft een letter |
-| 0:24 | Begeleide inoefening en controle 4 | 12 | Laat een criterium schrijven, loopt langs en tekent mijlpaal 1 af (deel b) | Schrijft Als-dan in de groep, schrijft twee bedragen op |
-| 0:30 | Zelfstandig werken (groep) | 13 | Loopt langs, kijkt naar lengte en getallen | Maakt de eisenlijst, blad 4 |
-| 0:45 | Afsluiting | 14, 15 | Exit-ticket, huiswerk, vooruitblik | Vult briefje in, alleen |
+| 0:00 | Voorkennis activeren | 2 | Vraagt een zin uit het interview | Schrijft één zin met een feit op |
+| 0:03 | Ontdekken | 3 tot 5 | Schrapt wensen van Noor, één voor één | Voorspelt met vuist of hand |
+| 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:12 | Uitleg en controle 1 | 7 en 8 | De vier soorten, wisbordvraag | Schrijft een letter op |
+| 0:16 | Voordoen, controle 2 en 3 | 9 tot 11 | Maakt een eis testbaar, twee wisbordvragen | Denkt mee, schrijft een letter op |
+| 0:24 | Begeleide inoefening, controle 4 | 12 | Yara's korting; tekent mijlpaal 1 af | Schrijft in de groep twee bedragen op |
+| 0:30 | Zelfstandig werken | 13 | Loopt langs, let op lengte en getallen | Blad 4, de eisenlijst |
+| 0:45 | Afsluiting | 14 en 15 | Exit-ticket, huiswerk | Vult het briefje alleen in |
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, waarin de klas bij elke klik meedenkt.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, en de klas denkt bij elke klik mee.
 
-Optelling: 3 + 8 + 1 + 4 + 8 + 6 + 15 + 5 = 50 minuten.
-
-Loopt de les uit: slide 3 en de uitleg bij klik 5, 6 en 9 van slide 4 gaan sneller (alleen vuist of hand en de reden in één zin); dat scheelt twee minuten. Scheelt dat te weinig, dan gaat controle 3 (slide 11) af: de grens heb ik dan op slide 9 genoemd en krijgt de klas als opdracht op slide 12. Het zelfstandig werken krimpt dan naar 13 minuten: stap 4 (wissel en lees) wordt huiswerk. Controle 1, 2 en 4, het aftekenen van mijlpaal 1 en het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Bespreek klik 5, 6 en 9 van slide 4 in één zin. Is dat niet genoeg, sla dan controle 3 (slide 11) over en maak stap 4 van het werkblad huiswerk. Sla controle 1, 2 en 4, het aftekenen en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit P.1 (en F1.1): schrijf één zin uit jullie interview, wat deed de gebruiker de laatste keer dat het misging? Iedereen schrijft op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** "Schrijf één zin uit jullie interview: wat gebeurde er de laatste keer dat het misging?" Bordjes tegelijk omhoog.
 
-- Goed: een zin met een feit, een getal of een tijd ("om zes uur hadden 9 van de 14 ouders gereageerd").
-- "Het is druk" of "het is vaak lastig": een mening. Vraag: "Wanneer was dat de laatste keer? Hoeveel?"
-- Een oplossing ("ze wil een app"): terug naar slide 9 van P.1: wat ging er mis?
-- Groepen zonder interview schrijven de zin van Noor en werken met het reserveblad.
-- Vervolgvraag, mondeling: "Wat voor een eis kun je uit die zin halen?" (een eis met "Het programma ...").
-- Ophaalvraag uit een eerdere unit, mondeling, uit D1.9: "Wat is het verschil tussen een gewoon geval en een randgeval bij een test?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden. Goed: een gewoon geval is een invoer die je verwacht, een randgeval zit op of net naast de grens. Wie dit niet weet, heeft slide 9 en 11 extra nodig: ik zeg het daar nog eens.
+- Goed: een zin met een feit ("om zes uur hadden 9 van de 14 ouders gereageerd").
+- "Het is druk": een mening. Vraag: "Wanneer was dat de laatste keer? Hoeveel?"
+- "Ze wil een app": een oplossing. Vraag: "Wat ging er mis?"
+- Groepen zonder interview schrijven de zin van Noor op en werken straks met het reserveblad.
 
-Brugzin: "Uit zo'n verhaal komen wensen. Vandaag leren we welke wensen echt nodig zijn."
+Vraag daarna mondeling, met een naamstokje: "Wat is het verschil tussen een gewoon geval en een randgeval bij een test?" Goed: een randgeval zit op of net naast de grens. Laat een tweede leerling het in eigen woorden herhalen.
+
+Brug: "Uit zo'n verhaal komen wensen. Vandaag leren we welke wensen echt nodig zijn."
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Als je een wens schrapt, zie je of het probleem nog is opgelost: dat bepaalt of hij moet (zelf ontdekt) | Nog geen namen voor de rest |
-| 1 | 7 | Vier namen voor vier antwoorden op één vraag: moet, zou moeten, kan, nu niet | Geen puntentelling, geen schatting van de bouwtijd |
-| 2 | 9 | Een acceptatiecriterium is een Als-dan met echte getallen, getest op de grens | Geen testcode (D2 en de bouwlessen), geen automatische tests |
+| 0 | 3 tot 5 | Schrap je een wens, dan zie je of hij moet | Namen voor de andere soorten |
+| 1 | 7 | Vier namen voor vier antwoorden op één vraag | Bouwtijd schatten (P.4) |
+| 2 | 9 | Een acceptatiecriterium is een Als-dan met echte getallen, getest op de grens | Testcode (bouwlessen) |
 
-Bewust niet in deze les:
+De volgorde van bouwen komt in P.3 en P.4. Een eis zegt wat de gebruiker merkt, niet hoe de code eruitziet; "het programma gebruikt een lijst" krijgt de groep terug.
 
-- **De volgorde van bouwen.** Welke moet-eis eerst komt, bepaalt de groep in het ontwerp (P.3) en het plan (P.4).
-- **Hoeveel tijd een eis kost.** Dat schat de groep in P.4.
-- **Techniek.** Een eis zegt wat de gebruiker merkt, niet hoe de code eruit ziet (D1.9). Wie "het programma gebruikt een lijst" schrijft, krijgt het terug.
+**Slides 3 tot 5, 8 minuten.**
 
-**Ontdekken (slide 3 tot en met 5, 8 minuten).**
+1. Slide 3: herhaal Noors probleem: ze weet te laat wie er komt. "Ik schrap één wens tegelijk. Vuist: haar probleem is dan niet meer opgelost. Platte hand: nog wel."
+2. Slide 4: laat voor elke klik voorspellen en tel de vuisten hardop. Bij klik 2 (bewaren) steken veel leerlingen een platte hand op. Klik en leg uit: de reacties komen de hele middag binnen, dus zonder bewaren is alles weg. Vraag: "In D1.22 was bewaren een uitbreiding. Waarom hier niet?"
+3. Klik 10: de vier namen. Een leerling legt het verschil uit, een tweede zegt het na in eigen woorden.
+4. Slide 5: "Zonder een moet-eis is het probleem niet opgelost." Noem de term MoSCoW één keer.
 
-1. Slide 3, 1 minuut. Ik herhaal Noors probleemstelling uit P.1: ze weet te laat wie er komt. "Noor heeft negen wensen. We kunnen niet alles bouwen. Ik schrap straks één wens tegelijk. Steek een vuist op als haar probleem dan niet meer is opgelost, een platte hand als het nog wel is opgelost."
-2. Slide 4, 6 minuten. Voor elke klik voorspelt de klas met vuist of hand. Ik tel hardop de vuisten. Daarna klik ik: de wens gaat door, de uitkomst verschijnt en de reden staat eronder. Het verrassende moment is klik 2, bewaren in een bestand: veel leerlingen steken een platte hand op. De reacties komen de hele middag binnen; sluit je het programma, dan is alles weg. Het is een moet. Vraag: "In D1.22 was bewaren een uitbreiding. Waarom hier niet?" De context bepaalt het, en dat is het idee van A6.
-3. Klik 10: de vier namen. Een leerling zegt in eigen woorden wat het verschil is.
-4. Slide 5, 1 minuut. De zin: zonder een moet-eis is het probleem niet opgelost.
+Helpende vragen: "Wat gebeurt er met Noors probleem?" en "Merkt Noor het?"
 
-**Verbinding:** op slide 4 zeg ik dat bewaren in D1.22 een uitbreiding was en hier een moet (van een eerdere les naar deze les), en op slide 9 koppel ik Noors eis aan de Als-dan-vorm van de tests uit D1.9 (van eis naar test).
+**Slide 7, 2 minuten.** "Moet is niet: belangrijk. Moet is niet: wat de gebruiker wil. Moet is: zonder dit blijft het probleem staan." Houd de moet-lijst op vier tot zes eisen; meer past niet in vier bouwronden. "Nu niet" is niet weggooien: de reden staat erbij.
 
-De klas let bij de schrapproef op één ding: is het probleem van Noor nog opgelost? Na klik 10 verklaart een willekeurige leerling het verschil tussen de vier soorten, en een tweede leerling zegt dat in eigen woorden na.
-
-Vragen die helpen: "Wat gebeurt er met Noors probleem?" en "Merkt Noor het?"
+**Verbinding:** bewaren was in D1.22 een uitbreiding en hier een moet (slide 4), en het criterium is de Als-dan-vorm van de tests uit D1.9 (slide 9).
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 4 minuten. Een eis testbaar maken.** Ik begin bij de eis zoals Noor hem zou zeggen: het programma meldt of er genoeg spelers zijn. Eén klik per denkstap.
+**Slide 9, 4 minuten.** De eis: het programma meldt of er genoeg spelers zijn. Eén klik per denkstap.
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 0 | "Sam en Daan testen deze eis. Sam typt 10 spelers, Daan typt 3. Zijn ze het eens dat het klopt? Wat is genoeg? Dat weten ze niet. Dit is een eis zonder getal." |
-| 1 | "Noor zei: minimaal 8, dat zegt de club. Ik schrijf: als 8 spelers komen, dan staat er: Genoeg, de training gaat door. Nu weten Sam en Daan allebei wat er moet staan." |
-| 2 | "Maar wat doet 7? Als ik niet test, weet ik niet of 7 ook genoeg zegt. Ik schrijf: als 7 spelers komen, dan staat er: Te weinig, nog 1 speler nodig." |
-| 3 | "Fouten zitten op de grens: net op 8 en net eronder. Een programmeur schrijft per ongeluk groter dan 8 in plaats van 8 of meer. Daarom test ik altijd op de grens en net eronder." |
+| 0 | "Sam en Daan testen deze eis. Sam typt 10 spelers, Daan typt 3. Wat is genoeg? Dat weten ze niet: deze eis heeft geen getal." |
+| 1 | "Noor zei: minimaal 8, dat zegt de club. Als 8 spelers komen, dan staat er: Genoeg, de training gaat door." |
+| 2 | "Maar zegt 7 dan niet ook genoeg? Ik schrijf: als 7 spelers komen, staat er: Te weinig, nog 1 speler nodig." |
+| 3 | "Fouten zitten op de grens: groter dan 8 in plaats van 8 of meer. Daarom test ik op de grens en net eronder." |
 
 Slotzin: "Een eis is klaar als twee mensen met dezelfde invoer dezelfde uitkomst zien. Dan kan de gebruiker hem accepteren: daarom heet het een acceptatiecriterium."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 1 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft. Iedereen antwoordt tegelijk op een wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort voordat de groepen zelfstandig werken. Doel 3 controleer ik in vraag 3 van het exit-ticket en bij het rondlopen.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje. Doel 3 controleer je in het exit-ticket en bij het rondlopen.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Boeken raken kwijt. Wens: opschrijven wie wat leent. Welke soort? | A (moet) | 1 | Nog een wens op het bord: "Een stickertje per boek." Moet of kan? (kan) |
-| 2 | 10 | Welk criterium is goed? | C (bij de cijfers 6, 8 en 7 staat er 7,0) | 2 | Zin B samen herschrijven tot er een invoer en een uitkomst in staat |
-| 3 | 11 | 310 fietsen of meer is vol. Welke twee aantallen test je? | B (309 en 310) | 2 | Nog een voorbeeld: "Vanaf 20 euro korting." Welke twee bedragen? |
-| 4 | 12 | Yara geeft 10% korting vanaf 20 euro. Welke twee bedragen test je? | A (19,99 en 20,00) | 2 | Een voorbeeld op het bord: vanaf 5 flesjes een mandje gratis, test 4 en 5 |
+| 1 | 8 | Boeken raken kwijt. Wens: opschrijven wie wat leent | A (moet) | 1 | "Een stickertje per boek": moet of kan? (kan) |
+| 2 | 10 | Welk criterium is goed? | C (bij 6, 8 en 7 staat er 7,0) | 2 | Herschrijf B samen met een invoer en een uitkomst |
+| 3 | 11 | 310 fietsen of meer is vol. Welke twee test je? | B (309 en 310) | 2 | "Vanaf 20 euro korting": welke twee bedragen? |
+| 4 | 12 | Yara: 10% korting vanaf 20 euro. Welke twee bedragen? | A (19,99 en 20,00) | 2 | Vanaf 5 flesjes een mandje gratis: test 4 en 5 |
 
-De goede letters zijn A, C, B en A. De ophaalvraag is een schrijfopdracht; de letters verschillen opeenvolgend.
+Wat een fout antwoord betekent:
 
-**Ik doe, wij doen, jij doet.** Het criterium bij Noors eis doe ik voor (slide 9). Op slide 10 en 11 passen we het samen toe op andere eisen. Op slide 12 schrijft elke groep zelf het criterium bij Yara's korting: de groep krijgt vier minuten, daarna schrijft iedereen de twee bedragen op het wisbordje. Goed: 19,99 (geen korting, je betaalt 19,99) en 20,00 (korting, je betaalt 18,00).
+- Moment 1, B of C: de leerling ziet opschrijven als extra. Vraag: "Is het probleem opgelost zonder dit?" D: de leerling ziet het probleem niet; terug naar de probleemstelling.
+- Moment 2, A, B of D: een eigenschap, geen test. Vraag: "Welke invoer, welke uitkomst?"
+- Moment 3, A: ver van de grens. C of D: dichtbij, maar niet op en net onder de grens.
+- Moment 4, B of C: ver van de grens. D: niet net onder de grens getest.
 
-Wat de foute antwoorden betekenen:
+**Slide 12, 6 minuten.**
 
-- Moment 1, antwoord B (zou moeten) of C (kan): de leerling vindt het opschrijven net zo belangrijk als een extra. Vraag: "Kan de gebruiker het probleem oplossen zonder dit?" Antwoord D (nu niet): zie je geen probleem met boeken? Terug naar de probleemstelling.
-- Moment 2, antwoord A (klopt altijd), B (snel) of D (duidelijk): de leerling schrijft een eigenschap en geen test. Vraag: "Hoe kun je dat meten? Welke invoer, welke uitkomst?"
-- Moment 3, antwoord A (0 en 600): twee verre getallen vangen de fout niet. Antwoord C (300 en 320) of D (310 en 330): wel dichtbij, maar niet net onder de grens.
-- Moment 4, antwoord B of C: ver van de grens. Antwoord D (20,00 en 20,01): de leerling vergeet te testen net onder de grens, en mist dat de korting al bij 19,99 kan beginnen.
-
-**Het aftekenen van mijlpaal 1 (deel b).** Deel a was de goedkeuring van de gebruiker in P.1. Tijdens slide 12 loop ik langs de groepen en teken ik het kansblad af: ik lees de probleemstelling en kijk of het interviewblad twee verhalen met feiten heeft. Bij een probleemstelling met een oplossing erin of een gebruiker in de groep zeg ik wat er moet veranderen en kom ik terug in het zelfstandig werken. Een halve minuut per groep; bij tien groepen is dat vijf minuten, die ik uit de vier minuten van slide 12 en het begin van het zelfstandig werken haal.
+1. De groepen schrijven in vier minuten het criterium bij Yara's korting (bovenaan het werkblad).
+2. Elke groep schrijft de twee bedragen op het wisbordje, voordat je de opties laat zien. Klik 1 toont de opties, klik 2 het antwoord: bij 19,99 betaalt de klant 19,99, bij 20,00 betaalt hij 18,00.
+3. Teken intussen mijlpaal 1 (deel b) af: lees de probleemstelling en kijk of het interviewblad twee verhalen met feiten heeft. Staat er een oplossing in de probleemstelling of zit de gebruiker in de groep, zeg dan wat er moet veranderen en kom later terug.
 
 ## Zelfstandig werken
 
-**Slide 13, 15 minuten, in de groep.** Alleen starten als moment 2 tot en met 4 goed gingen. Anders eerst Yara's korting klassikaal doen en het zelfstandig werken inkorten.
+**Slide 13, 15 minuten, in de groep.** Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst Yara's korting klassikaal.
 
-De instructie telt mee in de vijftien minuten en staat ook op de slide:
+| Stap | Inhoud | Tijd | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | Wensen uit het interview op briefjes | 3 minuten | in de les | in de les |
+| 2 | Sorteren in vier stapels, vier tot zes moet-eisen | 3 minuten | in de les | in de les |
+| 3 | Bij elke moet-eis een criterium met grenstest | 7 minuten | in de les | in de les; ongeldige invoer thuis |
+| 4 | Elkaars criteria lezen | 2 minuten | in de les | in de les |
 
-- Wat: blad 4, stap 1 tot en met 4, voor havo en vwo hetzelfde (de ongeldige invoer is voor vwo huiswerk).
-- Hoe: in de groep. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: vijftien minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik lees de eisenlijst na de les (mijlpaal 2). Wat niet af is, is huiswerk.
-- Klaar: ook bij de zou-moeten-eisen een criterium schrijven.
+De eerste twee minuten werkt iedereen zonder hulp. Wat niet af is, is huiswerk. Wie klaar is, schrijft ook bij de zou-moeten-eisen een criterium. Groepen zonder interview doen het reserveblad.
 
-| Stap op het werkblad | Soort | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Elk verhaal uit het interviewblad wordt wensen op briefjes: "Het programma ..." | 3 minuten | in de les | in de les |
-| 2 | verdieping | Per briefje: wat als dit ontbreekt? Sorteer in vier stapels. Controleer: vier tot zes moet-eisen | 3 minuten | in de les | in de les |
-| 3 | synthese | Bij elke moet-eis het criterium: invoer, verwachte uitkomst, grenstest of randgeval (elk groepslid een deel) | 7 minuten | in de les | in de les; de ongeldige invoer erbij is huiswerk |
-| 4 | verdieping | Wissel en lees: kan ik dit testen zonder te vragen wat je bedoelt? | 2 minuten | in de les | in de les |
-
-Wie bij moment 2, 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan stap 1, de makkelijkste opdracht, en gaat daarna met de groep verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij stap 2 vraag ik "Hoe weet je dat het probleem nog is opgelost zonder dit briefje?", bij stap 3 "Hoe controleer je dat twee mensen hetzelfde zien?".
-
-Haalbaarheid: 15 minuten voor 15 minuten werk. Dat is krap; wat niet af is, is huiswerk. Geen computers, dus geen opstarttijd: het werkblad is op papier.
+Wie bij moment 2, 3 of 4 fout zat, begint met jou aan stap 1. Vraag bij stap 2: "Is het probleem nog opgelost zonder dit briefje?" en bij stap 3: "Zien twee mensen hier hetzelfde?"
 
 Tijdbewaking:
 
-- 0:36: alle briefjes zijn gesorteerd. Zo niet: ik help bij de groep met vier lege stapels met één vraag: "Wat is het probleem van jullie gebruiker? Welk briefje lost dat op?"
-- 0:42: de criteria zijn geschreven. Groep klaar met stap 3? Dan stap 4: wissel de bladen en lees.
-- 0:44: "Pen neer. Schrijf op blad 4 wat nog af moet en wie dat thuis doet."
+- 0:36: alle briefjes zijn gesorteerd. Zo niet, vraag: "Wat is het probleem van jullie gebruiker? Welk briefje lost dat op?"
+- 0:42: de criteria zijn geschreven; wie klaar is, begint aan stap 4.
+- 0:44: "Pen neer. Schrijf op wat nog af moet en wie dat thuis doet."
 
-Wat ik veel zie, en wat ik dan vraag:
+Wat je vaak ziet, en wat je dan vraagt:
 
-- Een moet-lijst met negen eisen: "Welke vijf kun je schrappen en is het probleem dan nog opgelost?"
-- Een eis als code ("het programma gebruikt een lijst"): "Wat merkt de gebruiker daarvan?"
-- Een criterium zonder getal ("het toont het goed"): "Welke invoer typ jij, welke uitkomst moet ik zien?"
-- Een groep waar één leerling schrijft: ik geef de pen door; elk groepslid schrijft de criteria bij een eigen deel.
-- Een groep die de eisenlijst als wensenlijst van de gebruiker schrijft ("dat wil Noor"): "Zonder dit blijft het probleem staan, ja of nee?"
+| Wat je ziet | Wat je vraagt |
+| --- | --- |
+| Negen moet-eisen | "Welke kun je schrappen terwijl het probleem opgelost blijft?" |
+| "Het programma gebruikt een lijst" | "Wat merkt de gebruiker daarvan?" |
+| Een criterium zonder getal | "Welke invoer typ je, welke uitkomst zie ik?" |
+| Eén leerling schrijft | Elk groepslid schrijft de criteria bij een eigen deel |
+| "Dat wil Noor" als reden | "Blijft het probleem staan zonder dit, ja of nee?" |
 
-**Huiswerk (ongeveer 20 minuten, vwo 30):** de eisenlijst afmaken met criteria bij alle moet-eisen en een reden bij "nu niet". Als de gebruiker bereikbaar is: laat de moet-lijst zien (een bericht of vijf minuten praten) en schrijf op wat hij zegt (5 minuten, hoort bij niveau 3 van onderdeel 2). Vwo: bij elke moet-eis ook een test met een ongeldige invoer, en één randgeval extra (+10 minuten). Groepen zonder interview: het interview alsnog afnemen en blad 3 invullen (zie het lesplan van P.1), daarna de eisenlijst.
+**Huiswerk** (ongeveer 20 minuten, vwo 30): de eisenlijst afmaken; de moet-lijst aan de gebruiker laten zien en opschrijven wat hij zegt (dat telt voor niveau 3); vwo ook een ongeldige invoer bij elke moet-eis. Groepen zonder interview nemen dat eerst af.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 14, 4 minuten, en slide 15, 1 minuut.** Drie vragen op een briefje, alleen, naam en groep erop, inleveren bij de deur:
+**Slides 14 en 15, 5 minuten.** Drie vragen op een briefje, alleen, met naam en groep:
 
-1. Schrijf één moet-eis van jullie project en zeg waarom hij moet is. (doel 1; goed als de reden verwijst naar de probleemstelling: "zonder dit is het probleem niet opgelost")
-2. Schrijf het criterium bij die eis, met een test op de grens. (doel 2; goed als er een invoer, een uitkomst en een bedrag of aantal staat net op en onder de grens)
-3. Lost je moet-lijst de probleemstelling op? Waarom wel of niet? (doel 3; goed als de leerling de probleemstelling noemt en zegt welke eis welk deel oplost, of zegt wat er ontbreekt)
+1. Noem één moet-eis van jullie project en leg uit waarom hij moet. (doel 1)
+2. Schrijf het criterium bij die eis, met een test op de grens. (doel 2)
+3. Lost je moet-lijst de probleemstelling op? Waarom wel of niet? (doel 3)
 
-Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is bij vraag 2 minder dan 80% goed, dan begin ik P.3 met één criterium op het bord (invoer, uitkomst, test op de grens) voordat de groepen hun eisenlijst gebruiken. Na de les leg ik de briefjes per groep naast elkaar. Noemen twee leerlingen in een groep een andere moet-eis, of vinden ze niet dat de lijst het probleem oplost, dan loop ik daar eerst langs in P.3. Wie bij vraag 2 geen getal schrijft, krijgt bij het lezen van de eisenlijst een vraag.
+Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin P.3 dan met één criterium op het bord. Leg de briefjes per groep naast elkaar: noemen groepsleden een andere moet-eis, loop daar in P.3 eerst langs.
 
-Slide 15 is de vooruitblik: volgende les ontwerpen we wat jullie hebben besloten te maken.
+Slide 15: "Volgende les ontwerpen we wat jullie hebben besloten te maken."
 
 ## Differentiatie havo/vwo
 
-- **Havo:** vier tot zes moet-eisen met een criterium (invoer, uitkomst) en bij elke moet-eis een test op de grens of een randgeval (een eis zonder getal, zoals "toont de lijst", krijgt het randgeval "de lijst is leeg"). Nu-niet-eisen met een reden.
-- **Vwo:** hetzelfde, plus bij elke moet-eis een test met een ongeldige invoer (thuis, +10 minuten) en de eisenlijst voorleggen aan de gebruiker (voor iedereen niveau 3 van onderdeel 2, voor vwo het doel). De wetenschappelijke context van P.1 (A6) geeft een eis die een onderzoeker zou stellen: "de meting is herhaalbaar" wordt "dezelfde invoer geeft dezelfde uitkomst".
-- **Sneller klaar (beide):** de zou-moeten-eisen ook van een criterium voorzien, en alvast een ordening maken van de volgorde waarin ze zouden bouwen.
-- **Meer steun nodig:** werken met het voorbeeld van Noor (antwoorden) naast het eigen blad en eerst alleen de eisen die "Het programma toont ..." zijn.
+- **Havo:** vier tot zes moet-eisen, elk met een criterium en een grenstest of randgeval. Bij "nu niet" een reden.
+- **Vwo:** daarnaast bij elke moet-eis een test met een ongeldige invoer, en de lijst voorleggen aan de gebruiker. De vwo-vraag van de contextkaart (A6) kan een eis opleveren: "de meting is herhaalbaar" wordt "dezelfde invoer geeft dezelfde uitkomst".
+- **Sneller klaar:** criteria bij de zou-moeten-eisen, en een volgorde om te bouwen.
+- **Meer steun nodig:** leg Noors eisenlijst uit de antwoorden naast het eigen blad en begin met de eisen die beginnen met "Het programma toont …".
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Moet-eis | moet-eis | Een eis zonder welke het probleem van de gebruiker blijft staan | "Het programma bewaart de lijst" bij Noor | Kleuren en een logo |
-| Acceptatiecriterium | criterium | Een Als-dan met een invoer en een verwachte uitkomst waar twee testers het over eens zijn | Bij de cijfers 6, 8 en 7 staat er 7,0 | "Het toont het gemiddelde snel" |
-| Test op de grens | test op de grens | Een test op de waarde waar de uitkomst verandert en net eronder | 19,99 en 20,00 | 0 en 100 |
+| Moet-eis | moet-eis | Zonder deze eis blijft het probleem van de gebruiker staan | "Het programma bewaart de lijst" bij Noor | Kleuren en een logo |
+| Acceptatiecriterium | criterium | Een Als-dan met invoer en verwachte uitkomst waar twee testers het over eens zijn | Bij de cijfers 6, 8 en 7 staat er 7,0 | "Het toont het gemiddelde snel" |
+| Test op de grens | test op de grens | Een test op de waarde waar de uitkomst verandert, en net eronder | 19,99 en 20,00 | 0 en 100 |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Moet is wat belangrijk of leuk is | Een moet-lijst met het logo erin | Slide 4: de klas voorspelt bij elke wens of het probleem nog is opgelost | Schrapproef: gaat het probleem weg? | Hypothese |
-| Moet is wat de gebruiker zegt | "Dat wil Noor." (stap 2 van het zelfstandig werken) | De vraag op slide 6: wat als dit ontbreekt? | Zonder dit blijft het probleem staan, ja of nee? | Hypothese |
-| Bewaren is altijd later | Antwoord "hand plat" bij klik 2 van slide 4 | Eerst laten voorspellen, dan pas klikken | De context bepaalt: bij Noor komen de reacties de hele middag binnen | Hypothese |
-| Een eis met "snel" of "goed" is genoeg | Antwoord A, B of D bij moment 2 | Slide 9: eerst Sam en Daan die het oneens zijn | Wie typt, wat ziet hij? Twee testers moeten het eens zijn | Hypothese |
-| Een grenstest is dubbel werk | Alleen één getal ver van de grens (moment 3 en 4) | Slide 9, klik 3: fouten zitten op de grens | Moment 3 en 4: de fout zit net op de grens | Myers, *The Art of Software Testing* (1979), grenswaardenanalyse |
-| De moet-lijst moet lang zijn om serieus te lijken | Negen moet-eisen | De vier tot zes op slide 7 en het werkblad | Vier tot zes: meer past niet in vier bouwronden. Nu niet is niet weggegooid | Hypothese |
-| Een eis beschrijft de code | "Het programma gebruikt een dictionary" | De zin "een eis zegt wat de gebruiker merkt" bij de uitleg | Wat merkt de gebruiker daarvan? (D1.9) | Hypothese |
+| Moet is wat belangrijk of leuk is | Het logo op de moet-lijst | Slide 4: bij elke wens voorspellen | De schrapproef: gaat het probleem weg? | Hypothese |
+| Moet is wat de gebruiker zegt | "Dat wil Noor" | De vraag op slide 7 | "Blijft het probleem staan, ja of nee?" | Hypothese |
+| Bewaren is altijd later | Platte hand bij klik 2 van slide 4 | Eerst voorspellen, dan klikken | De context bepaalt het | Hypothese |
+| "Snel" of "goed" is een eis | Moment 2, A, B of D | Slide 9: Sam en Daan zijn het oneens | "Wie typt wat, en wat ziet hij?" | Hypothese |
+| Een grenstest is dubbel werk | Eén getal ver van de grens | Slide 9, klik 3 | Moment 3 en 4 | Myers, *The Art of Software Testing* (1979), grenswaardenanalyse |
+| Een lange moet-lijst is serieuzer | Negen moet-eisen | Vier tot zes op slide 7 | Meer past niet in vier bouwronden | Hypothese |
+| Een eis beschrijft de code | "Het programma gebruikt een dictionary" | "Een eis zegt wat de gebruiker merkt" | "Wat merkt de gebruiker?" (D1.9) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- P.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md): de schrapproef van Noor, uitwerkingen van de controles en het exit-ticket, Noors eisenlijst met criteria als voorbeeld, en hoe ik mijlpaal 2 beoordeel.
-- Het kansblad van P.1 (blad 1 tot en met 3) en het interviewblad van elke groep.
-- Wisbordjes en stiften (dienen de controle van elk doel), losse briefjes (acht per leerling; ze dienen doel 1: sorteren per wens), briefjes voor het exit-ticket, een pen om af te tekenen.
-- Geen computers voor de leerlingen vandaag.
-- Slide 4 gebruikt het eigen onderdeel `Schrapproef` (in `components/`, dient doel 1); slide 9 gebruikt de ingebouwde klikken. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
-- Deze les toont geen foutmeldingen.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met Noors eisenlijst als voorbeeld.
+- Het kansblad van P.1 van elke groep.
+- Wisbordjes en stiften, acht losse briefjes per leerling, briefjes voor het exit-ticket, een pen om af te tekenen.
+- Geen computers.

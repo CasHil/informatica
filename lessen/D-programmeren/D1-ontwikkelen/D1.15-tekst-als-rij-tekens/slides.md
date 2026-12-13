@@ -346,18 +346,18 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 - Havo: 2, 3a. Vwo: 3, daarna 4a
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 7. Ik kijk mee
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), proberen een teken te veranderen met naam[3] = "_", en bij 3c zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren.
-Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 5 en 6, en 4a als die niet af is.
+Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4c, 5 en 6, en 4a en 4b als die niet af zijn.
 -->
 
 ---

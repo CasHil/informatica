@@ -4,60 +4,60 @@
     "dia": 4,
     "slug": "een-probleem-opdelen",
     "titel": "Een probleem opdelen in deeltaken",
-    "intro": "Een groot probleem bouw je niet in één keer. Je deelt het op in kleinere klussen, en een klus die nog te groot is, deel je opnieuw op. Hier wordt een quiz opgedeeld. Elke klik op **Volgende** laat de boom verder groeien. Vraag je bij elke klus af: kan ik dit in een paar regels bouwen?",
+    "intro": "Hier wordt een quiz opgedeeld in deeltaken. Elke klik op **Volgende** laat de boom verder groeien. Vraag je bij elke deeltaak af: kan ik dit in een paar regels bouwen?",
     "begrippen": [
       {
         "term": "Deeltaak",
-        "uitleg": "Een klein stuk van een groot probleem. Een goede deeltaak begint met een werkwoord, zoals 'toon de uitslag'."
+        "uitleg": "Een klein stuk van een groot probleem. Een deeltaak doet één ding en begint met een werkwoord, zoals 'toon de uitslag'."
       },
       {
         "term": "Functie",
-        "uitleg": "Een stukje code met een naam dat één klus doet. Je geeft het gegevens mee (wat erin gaat) en je krijgt een uitkomst terug (wat eruit komt), zoals `geef_oordeel(2, 3)`."
+        "uitleg": "Code met een naam die één klus doet. Er gaat iets in en er komt iets uit, zoals bij `geef_oordeel(2, 3)`."
       }
     ],
     "stappen": 5,
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 2. Een van de drie deeltaken licht op. Welke, en waarom is die nog te groot?",
-        "antwoord": "'stel alle vragen'. Daar zit een kleinere klus in die steeds terugkomt: één vraag stellen. Zo'n klus bouw je niet in een paar regels in één keer."
+        "vraag": "Ga naar stap 2. Welke deeltaak is nog te groot?",
+        "antwoord": "'stel alle vragen'. Daarin zit een kleinere klus die steeds terugkomt: één vraag stellen."
       },
       {
-        "vraag": "Ga naar stap 3. Welke kleine deeltaak komt er onder te hangen? Kun je die wel in een paar regels bouwen?",
-        "antwoord": "'stel één vraag'. Alle vragen stellen is steeds opnieuw één vraag stellen, en die kleine klus is wel te doen."
+        "vraag": "Ga naar stap 3. Welke deeltaak komt eronder te hangen?",
+        "antwoord": "'stel één vraag'. Alle vragen stellen is steeds opnieuw één vraag stellen, en dat is wel te doen."
       },
       {
-        "vraag": "Ga naar stap 4. Eén deeltaak krijgt geen functie. Welke, en waarom?",
-        "antwoord": "'toon de uitslag'. Dat is maar twee keer `print`, zo klein dat het in het hoofdprogramma blijft."
+        "vraag": "Ga naar stap 4. Welke deeltaak wordt geen functie?",
+        "antwoord": "'toon de uitslag'. Dat is maar twee keer `print`, dus het blijft in het hoofdprogramma."
       },
       {
-        "vraag": "Ga naar stap 5. Lees de kaart van `geef_oordeel`. Wat gaat erin en wat komt eruit? En bij `stel_vraag`?",
-        "antwoord": "`geef_oordeel`: erin de score en het aantal vragen, eruit een tekst. `stel_vraag`: erin één vraag, eruit True of False."
+        "vraag": "Ga naar stap 5. Wat gaat er in `geef_oordeel`, en wat komt eruit?",
+        "antwoord": "Erin gaan de score en het aantal vragen, eruit komt een tekst."
       }
     ],
-    "kern": "Een groot probleem hak je op in deeltaken, en een deeltaak die nog te groot is, hak je verder op. Bij elke deeltaak die je los kunt testen, schrijf je op wat erin gaat en wat eruit komt: de functiekaart."
+    "kern": "Een groot probleem deel je op in deeltaken, en een deeltaak die te groot is, deel je verder op. Bij elke functie schrijf je op wat erin gaat en wat eruit komt: de functiekaart."
   },
   {
     "component": "Bouwplaats",
     "dia": 9,
     "slug": "van-boven-naar-beneden-bouwen",
     "titel": "Van boven naar beneden bouwen",
-    "intro": "Bij een programma met meerdere functies begin je niet met de kleine onderdelen, maar met het hoofdprogramma: de regels die de functies aanroepen. Links zie je het hoofdprogramma van een quiz, rechts de drie functies die erbij horen. Klik op **Volgende** en kijk in welke volgorde alles klaarkomt, en wat er telkens op het scherm verschijnt.",
+    "intro": "Links staat het hoofdprogramma van een quiz, rechts de drie functies. Klik op **Volgende** en kijk in welke volgorde alles af komt, en wat er op het scherm staat.",
     "begrippen": [
       {
         "term": "Hoofdprogramma",
-        "uitleg": "De regels van het programma die buiten de functies staan en die de functies aanroepen."
+        "uitleg": "De regels buiten de functies, die de functies aanroepen."
       },
       {
         "term": "Functie",
-        "uitleg": "Een stukje code met een naam dat één klus doet. Je geeft het gegevens mee (wat erin gaat) en je krijgt een uitkomst terug (wat eruit komt), zoals `geef_oordeel(2, 3)`."
+        "uitleg": "Code met een naam die één klus doet. Er gaat iets in en er komt iets uit, zoals bij `geef_oordeel(2, 3)`."
       },
       {
-        "term": "Voorlopige functie",
-        "uitleg": "Een functie die nog niet echt werkt, maar wel iets teruggeeft van de goede soort (bijvoorbeeld altijd `0`). Zo kan het programma al draaien."
+        "term": "Voorlopige versie",
+        "uitleg": "Een functie die nog niet echt werkt, maar wel iets van de goede soort teruggeeft, bijvoorbeeld altijd `0`."
       },
       {
         "term": "NameError",
-        "uitleg": "De foutmelding als je een naam gebruikt die Python niet kent, bijvoorbeeld een functie die je nog niet hebt gemaakt."
+        "uitleg": "De foutmelding als je een naam gebruikt die Python niet kent, zoals een functie die nog niet bestaat."
       }
     ],
     "onderschriften": [
@@ -72,26 +72,26 @@
     "stappen": 6,
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst wat er gebeurt als je het hoofdprogramma uitvoert terwijl de functies nog niet bestaan. Ga dan naar stap 1.",
+        "vraag": "Wat gebeurt er als je het hoofdprogramma uitvoert terwijl de functies nog niet bestaan? Schrijf eerst je voorspelling op en ga dan naar stap 1.",
         "antwoord": "Een `NameError` op regel 2: Python kent `speel_quiz` niet."
       },
       {
-        "vraag": "Ga naar stap 2. De drie functies zijn voorlopig. Wat zie je op het scherm, en wat doet elke voorlopige functie?",
-        "antwoord": "Het programma draait: `Score: 0 van 3` en `nog niet af`. Elke voorlopige functie geeft iets terug van de goede soort: `0`, `True` en een tekst."
+        "vraag": "Ga naar stap 2. Wat staat er op het scherm?",
+        "antwoord": "`Score: 0 van 3` en `nog niet af`. Elke voorlopige versie geeft iets van de goede soort terug, dus het programma draait."
       },
       {
-        "vraag": "Ga naar stap 3. Hoe test je `geef_oordeel` los van de rest? Welke drie testen staan er?",
-        "antwoord": "Je roept hem zelf aan met getallen waarvan je de uitkomst al weet: (3, 3) geeft Alles goed!, (2, 3) geeft Voldoende en (0, 3) geeft Nog even oefenen."
+        "vraag": "Ga naar stap 3. Hoe test je `geef_oordeel` los van de rest?",
+        "antwoord": "Je roept hem zelf aan met getallen waarvan je de uitkomst al weet, zoals (3, 3), (2, 3) en (0, 3)."
       },
       {
-        "vraag": "Ga naar stap 4. Het hele programma geeft nu `Score: 0 van 3` en `Nog even oefenen`. Waarom is de score nog 0, en toch het oordeel echt?",
-        "antwoord": "`speel_quiz` is nog voorlopig en geeft altijd 0. `geef_oordeel` is wel af, dus 0 van 3 geeft Nog even oefenen."
+        "vraag": "Ga naar stap 4. Waarom is de score nog 0, terwijl het oordeel al echt is?",
+        "antwoord": "`speel_quiz` is nog voorlopig en geeft altijd 0. `geef_oordeel` is af, dus 0 van 3 geeft 'Nog even oefenen'."
       },
       {
-        "vraag": "Ga naar stap 6. Stel dat nu het oordeel niet klopt. In welke functie zoek je?",
-        "antwoord": "In de functie die je het laatst hebt veranderd. De rest was al getest, dus het zoekgebied is klein."
+        "vraag": "Ga naar stap 6. Stel dat het oordeel nu niet klopt. Waar zoek je de fout?",
+        "antwoord": "In de functie die je het laatst hebt veranderd. De rest was al getest."
       }
     ],
-    "kern": "Schrijf eerst het hoofdprogramma, geef elke functie een voorlopige versie en maak dan één functie tegelijk af en test die los. Zo werkt je programma altijd, en weet je waar je moet zoeken als er iets misgaat."
+    "kern": "Schrijf eerst het hoofdprogramma, geef elke functie een voorlopige versie en maak dan één functie tegelijk af. Zo draait je programma altijd."
   }
 ]

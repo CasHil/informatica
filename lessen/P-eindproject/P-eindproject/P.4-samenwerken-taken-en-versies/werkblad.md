@@ -2,15 +2,13 @@
 
 Naam: ............................................  Groep: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Deel A doe je alleen, op je eigen computer. Deel B, C en D doe je met je groep.
 
-Dit werkblad heeft vijf delen. Deel A doe je alleen op je eigen computer, in twee stukken: stap 1 tot en met 4 en daarna stap 5 en 6. Deel B, C en D doe je met je groep. Wat van D niet af is en deel E (vwo) is huiswerk, samen met een logboekregel.
+## Deel A: oefen met versiebeheer (alleen)
 
-## Deel A: versiebeheer oefenen (alleen, 8 minuten voor stap 1 tot en met 4, 5 minuten voor stap 5 en 6)
+Je oefent met een klein programma dat niets met jullie product te maken heeft. Zo kun je niets stukmaken.
 
-Je oefent op een klein programma dat niets met jullie product te maken heeft. Zo kun je niets stukmaken.
-
-Welk gereedschap gebruik je? Je docent zegt het. De handelingen zijn overal hetzelfde:
+Je docent zegt welk programma je gebruikt. Vul samen de kolom met knoppen in.
 
 | Handeling | Met knoppen | In de terminal |
 | --- | --- | --- |
@@ -19,9 +17,7 @@ Welk gereedschap gebruik je? Je docent zegt het. De handelingen zijn overal hetz
 | Geschiedenis bekijken | ........................ | `git log --oneline` |
 | Een commit terugdraaien | ........................ | `git revert --no-edit <id>` (de id staat in `git log --oneline`) |
 
-De linkerkolom vult je docent met je in, voor het gereedschap van de klas.
-
-**Stap 1.** Maak een map `oefen` en zet daarin het bestand `punten.py` (kopieer `punten_1.py` van je docent, of typ het over). Start versiebeheer in die map.
+**Stap 1.** Maak een map `oefen` met daarin het bestand `punten.py` (kopieer `punten_1.py` van je docent, of typ het over). Start versiebeheer in die map.
 
 ```python
 def totaal(punten):
@@ -33,9 +29,11 @@ def totaal(punten):
 print(totaal([3, 5, 2]))
 ```
 
-**Stap 2.** Voer uit. Wat verwacht je? ........ Klopt het? Leg vast met de boodschap: `Totaal van een lijst punten werkt`.
+**Stap 2.** Wat verwacht je dat het programma print? ........
 
-**Stap 3.** (`punten_2.py` van je docent is dit bestand.) Vervang de inhoud van `punten.py` door dit en voer uit:
+Voer het uit en controleer. Leg daarna vast met de boodschap `Totaal van een lijst punten werkt`.
+
+**Stap 3.** Vervang de inhoud van `punten.py` door deze code (of kopieer `punten_2.py`) en voer het uit:
 
 ```python
 def totaal(punten):
@@ -53,21 +51,23 @@ print(totaal([3, 5, 2]))
 print(gemiddelde([3, 5, 2]))
 ```
 
-Leg vast. Bedenk zelf een boodschap die zegt wat er nu werkt. Schrijf hem hier op:
+Leg vast met een boodschap die zegt wat er nu werkt. Schrijf je boodschap hier op:
 
 .......................................................................................
 
-**Stap 4.** Verander regel 4 (`som = som + p`) in `som = som + p + 1` (een bonuspunt per cijfer). Voer uit. Wat zie je? ........ Wat had het moeten zijn? ........ Leg vast met de boodschap `Bonuspunt per cijfer`, ook al klopt het niet. Dat doen we met opzet.
+**Stap 4.** Verander regel 4 (`som = som + p`) in `som = som + p + 1`: een bonuspunt per cijfer. Leg vast met de boodschap `Bonuspunt per cijfer`. Voer het daarna uit.
+
+Wat print het programma nu? ........ Wat had het moeten zijn? ........
 
 *Hier stopt het eerste stuk. Wacht op de uitleg van je docent.*
 
-**Stap 5.** Open de geschiedenis. Klik de laatste commit aan en kijk wat er veranderde (in de terminal: `git show HEAD`, sluit af met `q`).
+**Stap 5.** Open de geschiedenis en klik de laatste commit aan (in de terminal: `git show HEAD`, sluit af met `q`).
 
-a. Welke regel veranderde? ....................................................................
+**a.** Welke regel veranderde? ....................................................................
 
-b. Draai deze commit terug. Voer uit. Wat zie je nu? ........................................
+**b.** Draai deze commit terug en voer het programma uit. Wat print het nu? ........................................
 
-**Stap 6.** Vul de geschiedenis in zoals je hem nu ziet (nieuwste bovenaan).
+**Stap 6.** Neem de geschiedenis over zoals je hem nu ziet, de nieuwste bovenaan.
 
 | boodschap | werkt het programma bij deze versie? |
 | --- | --- |
@@ -76,27 +76,27 @@ b. Draai deze commit terug. Voer uit. Wat zie je nu? ...........................
 | | |
 | | |
 
-**Vragen.**
+**c.** Hoeveel versies staan er in de geschiedenis? ........
 
-c. Hoeveel versies staan er in de geschiedenis? ........
+**d.** Staat de commit `Bonuspunt per cijfer` er nog in? ........
 
-d. Staat de commit `Bonuspunt per cijfer` er nog in? Ja of nee. ........
-
-e. (Huiswerk als de tijd op is.) Waarom is terugdraaien met een nieuwe commit veiliger dan een oude map terugzetten? Schrijf één zin.
+**e.** Leg in één zin uit waarom terugdraaien met een nieuwe commit veiliger is dan een oude map terugzetten.
 
 ...............................................................................................
 
-**Afteken-punt 1.** Een groepsgenoot kijkt naar je scherm: vier regels in de geschiedenis: drie commits met een goede boodschap en één terugdraaiing, en `punten.py` geeft 10 en 3.3333333333333335.
+**Afteken-punt 1.** Een groepsgenoot controleert op je scherm: de geschiedenis heeft vier regels (drie commits met een goede boodschap en één terugdraaiing), en `punten.py` print 10 en 3.3333333333333335.
 
 Afgetekend door: ............................................
 
-### A7 (vwo, 3 minuten, als je eerder klaar bent, anders huiswerk): een oude versie bekijken
+### Extra: bekijk een oude versie (vwo)
 
-Je wilt zien hoe `punten.py` er in je eerste commit uitzag, zonder iets terug te draaien. Zoek in je gereedschap hoe je een oude versie van één bestand bekijkt (in de terminal: `git show <id>:punten.py`, met de id van je eerste commit). Hoeveel regels had het bestand toen? ........
+Bekijk hoe `punten.py` er in je eerste commit uitzag, zonder iets terug te draaien. In de terminal: `git show <id>:punten.py`, met de id van je eerste commit.
 
-## Deel B: rollen en afspraken (groep, 5 minuten)
+Hoeveel regels had het bestand toen? ........
 
-Een rol is iets wat je bewaakt. Iedereen bouwt, ook de planner.
+## Deel B: verdeel de rollen en maak afspraken (groep)
+
+Met een rol let je ergens op. Iedereen bouwt mee, ook de planner. Schrijf bij elke rol een naam.
 
 | Rol | Wat die persoon bewaakt | Naam |
 | --- | --- | --- |
@@ -105,9 +105,9 @@ Een rol is iets wat je bewaakt. Iedereen bouwt, ook de planner.
 | Contact met de gebruiker | Vragen aan de gebruiker gaan via deze persoon, en de antwoorden komen op een lijst | |
 | Bewaker van de versies | De commits hebben goede boodschappen en de geschiedenis is netjes | |
 
-Met drie personen neemt één persoon twee rollen. Het is geen baas-rol: de planner bouwt ook.
+Met z'n drieën neemt één persoon twee rollen.
 
-Maak vier werkafspraken af. Schrijf ze zo dat een ander kan zien of jullie ze hebben gehouden.
+Maak de vier afspraken af. Schrijf ze zo dat een ander kan zien of jullie ze hebben gehouden.
 
 1. Een taak is klaar als ..................................................................................
 
@@ -115,11 +115,11 @@ Maak vier werkafspraken af. Schrijf ze zo dat een ander kan zien of jullie ze he
 
 3. Als we het oneens zijn, dan ......................................................................................
 
-4. Elkaars werk bekijken: voordat iemand iets deelt, kijkt ........................ ernaar. Een opmerking zegt waar (de regel), wat je merkte, en een voorstel, en gaat over de code, niet over de maker (zoals in D2.6).
+4. Voordat iemand iets deelt, kijkt ........................ ernaar. Een opmerking noemt de regel, wat je zag en een voorstel. Ze gaat over de code, niet over de maker.
 
-## Deel C: het takenbord (groep, 7 minuten)
+## Deel C: maak het takenbord (groep)
 
-Neem de eisenlijst uit P.2 en de functiekaarten uit P.3. Zet elke moet-eis van ronde 1 en 2 op het bord. Knip een eis in taken als hij te groot is voor één persoon in één les.
+Leg de eisenlijst uit P.2 en de functiekaarten uit P.3 op tafel. Zet elke moet-eis van ronde 1 en 2 op het bord. Is een eis te groot voor één persoon in één les? Knip hem dan in taken.
 
 | Taak | Eis | Eigenaar (één naam) | Klaar als | Ronde | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ Neem de eisenlijst uit P.2 en de functiekaarten uit P.3. Zet elke moet-eis van r
 | | | | | 2 | te doen |
 | | | | | 2 | te doen |
 
-Controleer je eigen bord met drie vragen:
+Controleer je bord met vier vragen:
 
 - Heeft elke taak precies één eigenaar, geen "iedereen"?
 - Kan iemand anders zien of de taak klaar is, zonder dat de eigenaar erbij is?
@@ -141,9 +141,9 @@ Controleer je eigen bord met drie vragen:
 
 Afgetekend door docent: ............................................
 
-## Deel D: planning (groep, 5 minuten in de les, de rest huiswerk, samen ongeveer 12 minuten)
+## Deel D: maak de planning (groep)
 
-Vul voor jullie product in wat er in elke les gebeurt. P.7 en P.10 zijn vast; de rest hangt van jullie eisen af.
+Vul in welke eisen jullie in elke les bouwen. P.7, P.10 en P.11 liggen vast.
 
 | Les | Ronde | Wat er klaar moet zijn | Eisen |
 | --- | --- | --- | --- |
@@ -155,20 +155,33 @@ Vul voor jullie product in wat er in elke les gebeurt. P.7 en P.10 zijn vast; de
 | P.10 | | Testen met echte gebruikers | |
 | P.11 | | Presenteren en opleveren | |
 
-Vul daarna (huiswerk) het bord aan met de taken van ronde 3 en 4. Zet bij elke taak één eigenaar en een klaar-als. Controleer: heeft elk groepslid in totaal minstens twee eigen functies?
+Zet daarna de taken van ronde 3 en 4 op het bord, elk met één eigenaar en een klaar-als. Heeft elk groepslid in totaal minstens twee eigen functies?
 
-## Deel E (vwo, huiswerk): afhankelijkheden (5 minuten)
+## Deel E: welke taak moet eerst klaar zijn? (vwo)
 
-Teken op je bord een pijl van taak A naar taak B als B niet kan beginnen voor A klaar is.
+Teken op je bord een pijl van taak A naar taak B als B pas kan beginnen als A klaar is.
 
-a. Welke taak heeft de meeste pijlen naar zich toe? ........................................
+**a.** Welke taak heeft de meeste pijlen naar zich toe? ........................................
 
-b. Wat gebeurt er met de planning als die taak een les uitloopt? ........................................
+**b.** Wat gebeurt er met de planning als die taak een les uitloopt? ........................................
 
-c. Wat kun je doen om dat risico kleiner te maken? (Denk aan voorlopige versies uit D1.19.)
+**c.** Hoe maak je dat risico kleiner? Denk aan een voorlopige versie van een functie.
 
 ...............................................................................................
 
-## Logboek (huiswerk, 2 minuten)
+## Logboek (ieder voor zich)
 
-Schrijf in je logboek (zoals in P.1) drie zinnen over deze les: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt.
+Wat heb ik vandaag gedaan? ............................................................................
+
+Wat deden de anderen in mijn groep? ............................................................................
+
+Hulp of bronnen die ik heb gebruikt: ............................................................................
+
+## Huiswerk
+
+- Maak deel A af als dat in de les niet lukte.
+- Maak met je groep de planning en het bord voor ronde 3 en 4 af (ongeveer 10 minuten).
+- Vwo: de extra opdracht bij deel A en deel E (ongeveer 10 minuten).
+- Vul je logboek in.
+
+Leg het bord en de planning aan het begin van P.5 op tafel.

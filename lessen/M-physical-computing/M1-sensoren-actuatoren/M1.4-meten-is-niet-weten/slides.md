@@ -294,7 +294,7 @@ clicks: 1
 
 De metingen schommelen nauwelijks, maar ijswater is 0 graden en daar hoort 140 bij.
 
-<Keuze :opties="['Meer metingen middelen', 'Ijken', 'Een snellere micro:bit', 'Niets, het is gewoon ruis']" :goed="1" />
+<Keuze :opties="['Meer metingen middelen', 'IJken', 'Een snellere micro:bit', 'Niets, het is gewoon ruis']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:32 tot 0:33), doelen 2 en 3 samen. Twee soorten fout, twee middelen.
@@ -325,17 +325,17 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:38). Werkblad opdracht 1.
 Ik doe 188 op het bord, hardop: "188 min 140 is 48. 48 keer 40 is 1920, gedeeld door 128 is 15."
 Wij doen 220: leerlingen zeggen de stappen voor, ik schrijf. Ik klik pas als ze het antwoord op het wisbordje hebben.
 Jij doet 252: iedereen werkt alleen, schrijft het antwoord op het wisbordje en houdt het op mijn teken tegelijk omhoog. Klik 3 toont 35. Wie een ander antwoord heeft, laat zien welke stap misging.
-Heeft minder dan 80% 252 goed, dan doe ik eerst opdracht 1d samen met de klas, voordat ze zelf gaan werken.
+Heeft minder dan 80% 252 goed, dan doe ik eerst nog een voorbeeld samen op het bord: ruw 156 (5 graden).
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 2a tot en met c, dan 3
+- Iedereen: opdracht 2 en 3
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Maak 2d, 2e, dan 4
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 4
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -347,10 +347,10 @@ Werk alleen. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (opdracht 2a tot en met c en 3), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en 5 of 6 en 7 en wat niet af is doe je thuis) en klaar (opdracht 2d, 2e, daarna 4).
-Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 1d.
+Ik zeg: opdracht 2 en 3, alleen; de eerste twee minuten zonder hulp; vast, eerst je buur, dan ik; thuis havo opdracht 4 en 5, vwo 4, 6 en 7; klaar, dan begin je aan opdracht 4.
+Wie bij controle 4 of 5 onder de 80% zat, begint met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Hoe weet je welk middel past?".
-Opdracht 2a tot en met c (5 minuten) en 3 (3 minuten) kunnen op papier. 2d en 2e zijn voor wie klaar is. Opdracht 4 en 5 (Python met meten.py en ijken.py) zijn huiswerk, of in de les voor wie al klaar is en een computer heeft.
+Opdracht 2 (5 minuten) en 3 (3 minuten) kunnen op papier. Opdracht 4 en 5 (Python met meten.py en ijken.py) zijn huiswerk, of in de les voor wie al klaar is en een computer heeft.
 Ik laat leerlingen de computer pas opstarten als ze klaar zijn met opdracht 2 en 3, want opstarten kost minuten van de 8.
 -->
 

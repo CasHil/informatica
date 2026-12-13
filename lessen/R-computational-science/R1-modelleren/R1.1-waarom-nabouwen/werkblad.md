@@ -2,9 +2,62 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo reken je één jaar uit.** Nieuw aantal = oud aantal + groei × oud aantal − vangst. Voorbeeld met 150 vissen, groei 0,2 en vangst 40: 150 + 0,2 × 150 − 40 = 140.
 
-Het vijvermodel uit de les:
+## Opdracht 1: reken een andere vijver uit
+
+Vijver B begint met 200 vissen. De groei is 0,1 en de vangst is 10.
+
+Vul de tabel in tot en met jaar 3. Klaar? Ga door tot en met jaar 5.
+
+| jaar | groei (0,1 × het aantal) | aantal vissen |
+| --- | --- | --- |
+| 0 | | 200 |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+
+## Opdracht 2: de rij bij de kassa
+
+Elke minuut komen er 3 klanten bij de rij, en de kassa helpt er 2. Nu staan er 4 mensen in de rij.
+
+**a.** Vul de tabel in.
+
+| minuut | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **mensen in de rij** | 4 | | | |
+
+**b.** Noem twee aannames van dit model.
+
+**c.** (vwo) Welke instelling verander je, zodat de rij niet langer wordt? Welke waarde geef je die instelling?
+
+**d.** (vwo) Hoeveel mensen staan er volgens het model na 60 minuten in de rij? Waarom klopt dat niet in het echt?
+
+## Opdracht 3: wat als de vijver kleiner begint?
+
+De vijver begint nu met 100 vissen. De groei is 0,2 en de vangst is 30.
+
+**a.** Vul de tabel in.
+
+| jaar | groei (0,2 × het aantal) | aantal vissen |
+| --- | --- | --- |
+| 0 | | 100 |
+| 1 | | |
+| 2 | | |
+
+**b.** Gaat het aantal vissen omhoog, omlaag of blijft het gelijk?
+
+## Opdracht 4: wanneer blijft het gelijk? (vwo)
+
+Met 150 vissen, groei 0,2 en vangst 30 blijft het aantal precies 150.
+
+**a.** Bij welke vangst blijven 100 vissen precies 100?
+
+**b.** Leg uit hoe je dat ziet zonder jaren uit te rekenen.
+
+## Opdracht 5: draai het vijverprogramma
 
 ```python
 vissen = 150
@@ -17,62 +70,29 @@ while vissen > 0 and jaar < 20:
     print(jaar, round(vissen))
 ```
 
-Elk jaar komt er groei bij en gaat de vangst eraf. Het nieuwe aantal wordt altijd uit het aantal van het jaar ervoor gemaakt.
+**a.** Typ het programma over en draai het. In welk jaar is de vijver leeg?
 
-## Opdracht 1: een andere vijver (samen)
+**b.** Verander alleen `vangst` in `30`. Voorspel eerst wat het programma print. Draai het daarna.
 
-Vijver B: `vissen = 200`, `groei = 0.1`, `vangst = 10`. Vul de tabel in. Jaar 1 doen we samen.
+**c.** Zet `vangst` terug op `40` en verander `groei` in `0.3`. Voorspel eerst: is de vijver na 8 jaar leeg? Draai het daarna.
 
-| jaar | groei (0,1 maal het aantal) | nieuw aantal vissen |
-| --- | --- | --- |
-| 0 | | 200 |
-| 1 | | |
-| 2 | | |
-| 3 | | |
+**d.** Zet `groei` terug op `0.2`, `vissen` op `100` en `vangst` op `30`. Klopt de uitvoer met je tabel bij opdracht 3?
 
-Extra (wie klaar is): jaar 4 en jaar 5.
+## Opdracht 6: geef de vijver een grens (vwo)
 
-## Opdracht 2: de kassa
-
-Een supermarkt wil weten hoe lang de rij bij de kassa wordt. Het model: elke minuut komen er 3 klanten bij de rij en de kassa verwerkt er 2. Er staan nu 4 mensen in de rij.
-
-**a.** Hoeveel mensen staan er na 1, 2 en 3 minuten in de rij?
-
-**b.** Noem twee aannames van dit model.
-
-**c.** (vwo) Welke getallen zijn de instellingen van dit model? Welke instelling verander je zodat de rij niet langer wordt? En waarom is de uitkomst na 60 minuten onrealistisch?
-
-## Opdracht 3: wat als? (vijver uit de les)
-
-**a.** Vangst 30 en het begin is 100 vissen in plaats van 150. Reken twee jaar uit. Gaat het aantal omhoog, omlaag of blijft het gelijk?
-
-**b.** (vwo) Bij 150 vissen en vangst 30 blijft het aantal gelijk. Hoeveel vangst houdt 100 vissen gelijk? Leg uit hoe je dat zonder rekenen kunt zien.
-
-## Opdracht 4: draai het zelf (huiswerk, computer, ongeveer 15 minuten)
-
-**a.** (schrijven) Typ het programma bovenaan over en draai het. Klopt de uitvoer met de les?
-
-**b.** (traceren) Verander alleen `vangst` in 30. Wat print het programma? Voorspel eerst.
-
-**c.** (traceren) Zet vangst weer op 40 en verander alleen `groei` in 0.3. Is de vijver nog leeg na 8 jaar? Voorspel eerst en kijk dan naar het laatste getal.
-
-**d.** (traceren) Zet `vissen` op 100 en `vangst` op 30. Klopt dat met je antwoord bij opdracht 3a?
-
-## Opdracht 5: een grens (vwo, huiswerk, ongeveer 15 minuten)
-
-Met vangst 20 groeit de vijver in het model oneindig. Dat is een aanname die niet klopt. Zet na regel 6 deze twee regels (ze horen in de lus, net zo ver ingesprongen als regel 6):
+Met vangst 20 groeit het aantal vissen in het model steeds harder: na 20 jaar zijn het er 2017. Zet deze twee regels in het programma van opdracht 5, direct onder `vissen = vissen + groei * vissen - vangst` en even ver ingesprongen:
 
 ```python
     if vissen > 300:
         vissen = 300
 ```
 
-**a.** (uitleggen) Welke aanname maak je hiermee?
+**a.** Welke aanname voeg je hiermee aan het model toe?
 
-**b.** (traceren) Draai het programma met vangst 20. Wat gebeurt er nu met het aantal vissen? Hoe zie je dat het model bijgewerkt is?
+**b.** Draai het programma met vangst 20. Wat gebeurt er nu met het aantal vissen?
 
-**c.** Is 300 een goede grens voor een echte vijver? Wat zou je moeten weten om dat te kiezen?
+**c.** Wat moet je over een echte vijver weten om een goede grens te kiezen?
 
-## Opdracht 6: extra
+## Opdracht 7: bedenk zelf een model (extra)
 
-Bedenk een situatie uit je eigen leven of een ander schoolvak waar je iets niet echt kunt proberen, maar wel kunt nabouwen. Schrijf op: wat is je vraag, wat moet er in je model, en wat laat je weg?
+Bedenk een situatie die je niet echt kunt uitproberen, maar wel kunt nabouwen. Kies uit je eigen leven of uit een ander vak. Schrijf op wat je vraag is, wat er in je model zit en wat je weglaat.

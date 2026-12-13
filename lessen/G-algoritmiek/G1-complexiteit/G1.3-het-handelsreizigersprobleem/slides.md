@@ -139,7 +139,7 @@ UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: de faculteit n!. Het is het prod
 Bij n steden: (n − 1)! / 2 rondreizen. De min één komt doordat A vastligt, de deling door 2 doordat een rondreis achterstevoren dezelfde is.
 Het verschil: 2ⁿ verdubbelt per stap, n! vermenigvuldigt met n. De factor wordt dus steeds groter. Op de ladder van G1.2 staat n! boven 2ⁿ: de steilste sport die we kennen. Bij n = 20 is 2ⁿ ongeveer een miljoen en 20! ongeveer 2,4 · 10¹⁸.
 Ik zeg waarop de klas let: hoeveel groter n! is dan 2ⁿ. Een leerling verklaart waarom n! harder groeit.
-Wat er niet bij komt: wat de faculteit voor grotere n betekent in formules, en het bewijs dat n! sneller dan elke 2ⁿ groeit (vwo: werkblad opdracht 5b).
+Wat er niet bij komt: wat de faculteit voor grotere n betekent in formules, en het bewijs dat n! sneller dan elke 2ⁿ groeit (vwo: werkblad opdracht 5e en 5f).
 -->
 
 ---
@@ -255,7 +255,7 @@ Schrijf het antwoord op en laat het zien.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 1. Ik doe 1a: "Zes steden. A ligt vast, vijf keuzes erna: 5 · 4 · 3 · 2 · 1 = 120, delen door 2: 60." Wij doen 1b in tweetallen: acht steden: 7! = 5040, gedeeld door 2: 2520. Jij doet 1c alleen: negen steden.
 Na 1c schrijft iedereen het antwoord op het wisbordje en houdt het op mijn teken omhoog. Goed: 20 160 (8! = 40 320, gedeeld door 2).
 Wie 40 320 zegt, vergeet de deling door 2. Wie 362 880 zegt, neemt 9! in plaats van 8! en vergeet dat A vastligt. Ook fout: 81 (9²) of 18.
-Heeft minder dan 80% het goed, dan doen we 1c nog een keer klassikaal met de keuzes 8, 7, 6, 5, 4, 3, 2, 1. Het zelfstandig werken wordt dan korter: alleen opdracht 2 en 3.
+Heeft minder dan 80% het goed, dan doen we 1c nog een keer klassikaal met de keuzes 8, 7, 6, 5, 4, 3, 2, 1. Het zelfstandig werken wordt dan korter: alleen opdracht 2a en 3.
 -->
 
 ---
@@ -264,22 +264,22 @@ layout: default
 
 # Welke opdrachten maak je zelf?
 
-- Havo: 2, 3, 4a
-- Vwo: 2, 3, 5a
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2a, 3a tot en met 3d, 4a
+- Vwo: opdracht 2a, 3a tot en met 3d, 5a, 5b
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo 4b, vwo 5b, of 6. Ik kijk mee.
+Klaar? Havo 4b, vwo 5c. De rest maak je thuis.
 
 </div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo 4b, vwo 5b of 6). Alles op papier met rekenmachine. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk havo: opdracht 2d, 3d, 4b en 4c, en 6 (Python). Huiswerk vwo: opdracht 2d, 3d, 5b en 5c, en 6.
+ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Huiswerk is de rest: havo opdracht 2b, 3e, 4b, 4c en 6; vwo opdracht 2b, 3e, 5c tot en met 5f en 6. Voor opdracht 6 is een computer nodig.
 -->
 
 ---
@@ -294,7 +294,7 @@ layout: default
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1: 60. Vraag 2 is doel 2: 15 steden ongeveer 44 seconden, ja; 25 steden ongeveer 10 miljoen jaar, nee. Vraag 3 is doel 3: nakijken is n optellingen, vinden is (n − 1)! / 2 rondreizen en niemand kent een snelle methode.
-Na de les sorteer ik op vraag 3. Wie "moeilijk" schrijft zonder "n optellingen tegen veel rondreizen", heeft het contrast nog niet. Die leerlingen krijgen een opmerking op hun briefje en doen thuis opdracht 3d opnieuw.
+Na de les sorteer ik op vraag 3. Wie "moeilijk" schrijft zonder "n optellingen tegen veel rondreizen", heeft het contrast nog niet. Die leerlingen krijgen een opmerking op hun briefje en doen thuis opdracht 3e opnieuw.
 -->
 
 ---

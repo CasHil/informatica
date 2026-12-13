@@ -291,7 +291,7 @@ Ik ga pas verder als ongeveer 80% het goed heeft.
 - Iedereen: opdracht 1 tot en met 4
 - Thuis: havo opdracht 5, vwo opdracht 6
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -304,7 +304,7 @@ Klaar? Maak opdracht 5 of 6. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
 Tijdsindeling: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
-Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->

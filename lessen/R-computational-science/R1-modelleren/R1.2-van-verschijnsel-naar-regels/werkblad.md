@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo vind je de factor.** De **daling** is het verschil tussen twee metingen. Het **verschil met de kamer** neem je aan het begin van de stap: de temperatuur waarmee de stap begint, min de kamertemperatuur. Deel daarna de daling door dat verschil.
 
-Zo reken je met een stap: de **daling** is het verschil tussen twee metingen. Het **verschil met de kamer** neem je **vóór** de stap: de temperatuur waarmee de stap begon, min de kamertemperatuur. Daarna deel je de daling door dat verschil.
-
-## Opdracht 1: chocolademelk (samen)
+## Opdracht 1: welke factor past bij de chocolademelk?
 
 Een kopje chocolademelk begint op 70 graden. De kamer is 20 graden. Elke 5 minuten meten we.
 
@@ -14,14 +12,16 @@ Een kopje chocolademelk begint op 70 graden. De kamer is 20 graden. Elke 5 minut
 | --- | --- | --- | --- | --- | --- |
 | graden | 70 | 60 | 52 | 46 | 41 |
 
-| stap | daling | verschil met de kamer (vóór de stap) | daling : verschil |
+**a.** Vul de tabel in. De eerste rij staat er al.
+
+| stap | daling | verschil met de kamer | daling : verschil |
 | --- | --- | --- | --- |
 | 70 naar 60 | 10 | 50 | 0,20 |
 | 60 naar 52 | | | |
 | 52 naar 46 | | | |
 | 46 naar 41 | | | |
 
-Welke factor past bij deze chocolademelk? .......
+**b.** Welke factor past bij de chocolademelk?
 
 ## Opdracht 2: cola uit de koelkast
 
@@ -31,42 +31,52 @@ Een glas cola komt uit de koelkast (5 graden) en staat in een kamer van 20 grade
 | --- | --- | --- | --- | --- | --- |
 | graden | 5,0 | 8,0 | 10,4 | 12,3 | 13,8 |
 
-**a.** Vul de tabel in. Let op: nu stijgt de temperatuur en het verschil met de kamer is kamer min temperatuur.
+**a.** Vul de tabel in. De temperatuur stijgt nu, dus het verschil met de kamer is: kamer min temperatuur.
 
-| stap | stijging | verschil met de kamer (vóór de stap) | stijging : verschil |
+| stap | stijging | verschil met de kamer | stijging : verschil |
 | --- | --- | --- | --- |
 | 5,0 naar 8,0 | | | |
 | 8,0 naar 10,4 | | | |
 | 10,4 naar 12,3 | | | |
 | 12,3 naar 13,8 | | | |
 
-**b.** Welke factor past bij de cola? (afgerond op één decimaal)
+**b.** Welke factor past bij de cola? Rond af op één decimaal.
 
-**c.** Noem de toestand, de instellingen en de modelregel van dit model. Schrijf de modelregel in woorden.
+**c.** Noem de toestand en de instellingen van dit model.
 
-**d.** (schrijven) (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken.
+**d.** Schrijf de modelregel in woorden.
+
+**e.** (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken.
 
 ## Opdracht 3: een emmer met een gat
 
-Een emmer bevat 50 liter water. Elke minuut loopt 10% van het water weg dat er op dat moment in zit.
+Een emmer bevat 50 liter water. Elke minuut loopt 10% weg van het water dat er op dat moment in zit.
 
-**a.** Wat is de toestand? Welke instelling heeft dit model?
+**a.** Noem de toestand en de instelling van dit model.
 
-**b.** (schrijven) Schrijf de modelregel als één regel Python met de namen `water` en `weglopen`.
+**b.** Schrijf de modelregel als één regel Python, met de namen `water` en `weglopen`.
 
-**c.** Hoeveel water zit er na 1, 2 en 3 minuten in de emmer?
+**c.** Vul de tabel in.
 
-**d.** (huiswerk) Bij een andere emmer loopt elke minuut een vaste hoeveelheid van 5 liter weg. Wat is anders aan de modelregel? Schrijf hem op.
+| minuut | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **liter water** | 50 | | | |
 
-## Opdracht 4: de stap kiezen (vwo)
+**d.** Uit een andere emmer loopt elke minuut precies 5 liter weg. Schrijf de modelregel van deze emmer op.
 
-De thee uit de les: 80 graden, kamer 20, factor 0,1 per stap van 5 minuten.
+## Opdracht 4: een stap van 10 minuten (vwo)
 
-**a.** Neem een stap van 10 minuten in plaats van 5: reken uit hoeveel graden de thee in 10 minuten daalt, door twee stappen van 5 minuten te doen. Welke factor hoort dan bij een stap van 10 minuten? Is dat 0,2?
+De thee uit de les begint op 80 graden. De kamer is 20 graden en de factor is 0,1 per stap van 5 minuten.
 
-**b.** Wat betekent dit voor een model: kan je de factor zomaar met 2 vermenigvuldigen als je de stap twee keer zo groot maakt? Leg uit in twee zinnen.
+**a.** Reken twee stappen van 5 minuten uit. Hoe warm is de thee na 10 minuten?
 
-## Opdracht 5: Python (huiswerk, computer, ongeveer 20 minuten)
+**b.** Welke factor hoort bij één stap van 10 minuten? Deel de daling in 10 minuten door het verschil aan het begin (60).
+
+**c.** Je maakt de stap twee keer zo groot. Leg uit waarom de factor dan niet twee keer zo groot wordt.
+
+## Opdracht 5: thee in Python
+
+Het programma rekent de thee 12 stappen van 5 minuten door. Per stap print het de minuut, de temperatuur van het model (afgerond) en de meting.
 
 ```python
 gemeten = [74, 69, 64, 59, 55, 52, 48, 46, 43, 41, 39, 37]
@@ -78,12 +88,14 @@ for stap in range(12):
     print((stap + 1) * 5, round(temp), gemeten[stap])
 ```
 
-**a.** (traceren) Voorspel de eerste drie regels van de uitvoer. Typ de code over en controleer.
+**a.** Voorspel de eerste drie regels van de uitvoer. Typ de code daarna over en controleer.
 
-**b.** (uitleggen) Op welke regel van de uitvoer verschillen model en meting? Met hoeveel graden?
+**b.** Bij welke minuut verschillen model en meting? Hoeveel graden?
 
-**c.** (traceren) Verander `factor` in 0.2. Wat gebeurt er met het getal in de tweede kolom na 60 minuten? Welke factor past beter bij de metingen: 0.1 of 0.2?
+**c.** Verander `factor` in `0.2`. Hoe warm is de thee volgens het model na 60 minuten?
 
-## Opdracht 6: extra
+**d.** Welke factor past beter bij de metingen: 0.1 of 0.2?
 
-Meet zelf een afkoeling: een beker thee of water, een thermometer, elke 5 minuten een meting, zeker 6 metingen. Meet ook de kamertemperatuur. Zoek de factor met de methode van opdracht 1. Past dezelfde regel?
+## Opdracht 6: meet zelf een afkoeling (extra)
+
+Meet een beker thee of heet water met een thermometer: elke 5 minuten, minstens 6 metingen. Meet ook de kamertemperatuur. Zoek de factor zoals in opdracht 1. Is de factor bij elke stap ongeveer gelijk?

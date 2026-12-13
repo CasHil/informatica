@@ -31,7 +31,7 @@ Uitvoer: **6**. Aantal vergelijkingen: **7**.
 
 **c.** (T1) Zoek 30: alle tien plekken geven "nee". Uitvoer: **-1**. Aantal vergelijkingen: **10**.
 
-Veelgemaakte fouten: het aantal vergelijkingen gelijkstellen aan de plek (3 en 6): de plekken beginnen bij 0. Bij c: 9 vergelijkingen (plek 9 vergeten), of geen -1 maar "niets".
+Veelgemaakte fouten: het aantal vergelijkingen gelijkstellen aan de plek (3 en 6), terwijl de plekken bij 0 beginnen. Bij c: 9 vergelijkingen (plek 9 vergeten), of geen -1 maar "niets".
 
 ## Opdracht 2
 
@@ -56,7 +56,7 @@ Veelgemaakte fouten: het aantal vergelijkingen gelijkstellen aan de plek (3 en 6
 | 1000 | 1000 |
 | 1 000 000 | 1 000 000 |
 
-Bij twee keer zo lang komen er 1 000 000 vergelijkingen bij (2 000 000 in totaal).
+**e.** (T2) Er komen 1 000 000 vergelijkingen bij (2 000 000 in totaal).
 
 ## Opdracht 3
 
@@ -95,7 +95,7 @@ Veelgemaakte fout bij het overtypen: `return -1` een niveau te ver ingesprongen,
 
 ## Opdracht 4
 
-(T2) Eén mogelijke oplossing:
+**a.** (T2) Eén mogelijke oplossing:
 
 ```python
 def alle_plekken(lijst, doel):
@@ -106,9 +106,9 @@ def alle_plekken(lijst, doel):
     return plekken
 ```
 
-Uitvoer: `[1, 4]` en `[]`. Er staat geen `return` in de lus, want de functie moet alle plekken langs. Daarom doet hij altijd n vergelijkingen: er is geen beste of ergste geval, elk geval is even duur.
+Uitvoer: `[1, 4]` en `[]`. Veelgemaakte fout: `return plekken` in de lus laten staan. Dan geeft de functie alleen `[1]` (of `[]` na plek 0).
 
-Veelgemaakte fout: `return plekken` in de lus laten staan. Dan geeft de functie alleen `[1]` (of `[]` na plek 0).
+**b.** (T2) Altijd n. Er staat geen `return` in de lus, want de functie moet alle plekken langs. Er is dus geen beste of ergste geval: elk geval is even duur.
 
 ## Opdracht 5
 
@@ -120,7 +120,7 @@ Veelgemaakte fout: `return plekken` in de lus laten staan. Dan geeft de functie 
 
 ## Opdracht 6
 
-(T2)
+**a.** (T2)
 
 ```python
 def zoek_leerling(leerlingen, naam):
@@ -128,15 +128,21 @@ def zoek_leerling(leerlingen, naam):
         if leerlingen[i]["naam"] == naam:
             return i
     return -1
+```
 
+`zoek_leerling(leerlingen, "Daan")` geeft 2 en `zoek_leerling(leerlingen, "Yara")` geeft -1.
+
+**b.** (T2)
+
+```python
 plek = zoek_leerling(leerlingen, "Noor")
 print(leerlingen[plek]["cijfer"])
 ```
 
-Uitvoer: `5.0`. `zoek_leerling(leerlingen, "Daan")` geeft 2 en `zoek_leerling(leerlingen, "Yara")` geeft -1. Let op: met een naam die er niet in zit, geeft `leerlingen[-1]` geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment. Controleer dus eerst of de plek niet -1 is.
+Uitvoer: `5.0`. Let op: met een naam die er niet in zit, geeft `leerlingen[-1]` geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment. Controleer dus eerst of de plek niet -1 is.
 
 ## Exit-ticket
 
 1. (T1) Doel 1 en 2. 5, na zes vergelijkingen (plek 0 tot en met 5). Veelgemaakte antwoorden: 5 na vijf vergelijkingen (de plek geteld in plaats van de vergelijkingen) en 6 als uitvoer (het aantal vergelijkingen met de plek verward).
 2. (T1) Doel 2 en 3. 1000. Dat gebeurt als het doel op de laatste plek staat of er niet in zit. Veelgemaakte antwoorden: 500 (het gemiddelde geval) en 1 (het beste geval).
-3. Eigen antwoord, geen label.
+3. Eigen antwoord, zonder label. Gebruik de antwoorden voor de start van B1.3.

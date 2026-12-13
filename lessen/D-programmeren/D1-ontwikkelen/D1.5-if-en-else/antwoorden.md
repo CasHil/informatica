@@ -1,6 +1,6 @@
 # Antwoorden D1.5: Keuzes maken met if en else
 
-Alle programma's zijn uitgevoerd met Python 3. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat oudere versies melden, staat in het lesplan onder Materiaal.
+Alle programma's zijn uitgevoerd met Python 3.15. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat oudere versies melden, staat in het lesplan onder Materiaal.
 
 ## Opdracht 1
 
@@ -90,9 +90,13 @@ else:
 
 **a.** (I) 17, 18 en 19: net onder de grens, op de grens en net erboven. Op die plekken gaat een voorwaarde het vaakst fout, bijvoorbeeld als er `>` staat waar `>=` moet. Met 5 en 50 zie je die fout niet. Een leerling die 17 en 18 kiest met een derde waarde ver van de grens, heeft de kern ook te pakken.
 
-**b.** (I) Het programma stopt op regel 2 met een TypeError: `'>=' not supported between instances of 'str' and 'int'`. `input()` geeft tekst. In het vakje zit `"18"` en geen 18, en Python kan tekst niet met `>=` vergelijken met een getal.
+**b.** (T2) Het programma stopt op regel 2 met een TypeError: `'>=' not supported between instances of 'str' and 'int'`.
 
-**c.** (I) Er komt `False` op het scherm, zonder foutmelding. Tekst en een getal zijn voor Python nooit gelijk. Dat is gevaarlijker: het programma stopt niet, maar kiest stilletjes altijd de weg van False. Je merkt de fout alleen als je test.
+**c.** (I) `input()` geeft tekst. In het vakje zit `"18"` en geen 18, en Python kan tekst niet met `>=` vergelijken met een getal.
+
+**d.** (T2) `False`, zonder foutmelding. Tekst en een getal zijn voor Python nooit gelijk.
+
+**e.** (I) Het programma stopt niet, maar kiest stilletjes altijd de weg van False. Je merkt de fout alleen als je test.
 
 ## Opdracht 6
 
@@ -130,7 +134,9 @@ else:
     print("Het grootste getal is", b)
 ```
 
-**b.** (I) Bij 4 en 4 laat het programma `Het grootste getal is 4` zien. `4 > 4` is False, dus het blok onder `else` draait en het programma laat `b` zien. Dat klopt toch, want de getallen zijn gelijk. Wie liever "ze zijn gelijk" meldt, heeft een derde weg nodig: dat is de les van volgende keer.
+**b.** (T1) Bij 4 en 4 laat het programma `Het grootste getal is 4` zien.
+
+**c.** (I) Het blok onder `else`: `4 > 4` is False, dus het programma laat `b` zien. Dat klopt toch, want de getallen zijn gelijk. Wie liever "ze zijn gelijk" meldt, heeft een derde weg nodig: dat is de les van volgende keer.
 
 ## Exit-ticket
 

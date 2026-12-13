@@ -292,14 +292,14 @@ Heeft minder dan 80% het goed, dan doen we werkblad opdracht 2a samen voor het z
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2, 3 en 4a tot en met 4d
+- Vwo: opdracht 3a tot en met 3d, 4a tot en met 4d en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Twijfel je? Begin met opdracht 2. Klaar? Opdracht 5b of 6. Ik kijk mee.
+Klaar? Opdracht 4e. Opdracht 6 maak je thuis.
 
 </div>
 
@@ -307,9 +307,9 @@ Twijfel je? Begin met opdracht 2. Klaar? Opdracht 5b of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5b of 6).
+Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag.
 Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
+Huiswerk: opdracht 4e als die niet af is, en opdracht 6 (Python, daar is een computer voor nodig).
 -->
 
 ---

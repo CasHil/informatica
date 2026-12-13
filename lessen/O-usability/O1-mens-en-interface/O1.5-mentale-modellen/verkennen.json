@@ -3,7 +3,7 @@
     "component": "Thermostaat",
     "slug": "kraan-of-schakelaar",
     "titel": "Kraan of schakelaar",
-    "intro": "Veel mensen denken dat een thermostaat werkt als een kraan: zet je hem hoger, dan komt er meer warmte en is de kamer sneller warm. Is dat zo? Een kamer is 12 graden en je wilt 20. Je zet de thermostaat op 20 of op 30. Welke instelling maakt de kamer het snelst warm? Voorspel eerst en klik dan op **Volgende** om de grafiek stap voor stap op te bouwen. De ketel zet in dit voorbeeld steeds 4 graden per uur erbij.",
+    "intro": "Een kamer is 12 graden en je wilt 20. Je zet de thermostaat op 20 of op 30: welke instelling maakt de kamer het snelst warm? Voorspel eerst en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Thermostaat",
@@ -41,7 +41,7 @@
     "component": "TweeModellen",
     "slug": "twee-mentale-modellen",
     "titel": "Twee mentale modellen",
-    "intro": "Twee mensen denken verschillend over een thermostaat, dat is de knop waarmee je instelt hoe warm de kamer wordt. De een ziet hem als een **kraan** (hoger is meer warmte), de ander als een **aan-uit-schakelaar** (de ketel loopt tot de kamer zo warm is als ingesteld). Beide mensen hebben een mentaal model: een beeld in hun hoofd van hoe het werkt. Bij elke stap komt er een waarneming bij. Kijk of elk model blijft kloppen.",
+    "intro": "De een ziet een thermostaat als een **kraan** (hoger is meer warmte), de ander als een **aan-uitschakelaar** (de ketel loopt tot de kamer warm genoeg is). Bij elke stap komt er een waarneming bij. Kijk of elk model blijft kloppen.",
     "begrippen": [
       {
         "term": "Mentaal model",
@@ -70,7 +70,7 @@
     "dia": 11,
     "slug": "ontwerp-interface-en-mentaal-model",
     "titel": "Ontwerpmodel en mentaal model",
-    "intro": "Of iemand een apparaat begrijpt, hangt af van drie dingen: hoe het echt werkt (het **ontwerpmodel**), wat het scherm of de knop laat zien (**de interface**) en wat de gebruiker denkt dat er gebeurt (het **mentale model**). Gaat het mis, dan zit de fout vaak tussen die drie. Dit voorbeeld gaat over een thermostaat, de knop waarmee je instelt hoe warm de kamer wordt. Klik op **Volgende** om de drie vakken één voor één te zien.",
+    "intro": "Je ziet drie vakken: hoe de thermostaat echt werkt (het **ontwerpmodel**), wat de knop laat zien (**de interface**) en wat de gebruiker denkt (het **mentale model**). Klik op **Volgende** om ze één voor één te zien.",
     "begrippen": [
       {
         "term": "Mentaal model",
@@ -101,7 +101,7 @@
     "dia": 14,
     "slug": "slepen-naar-een-usb-stick",
     "titel": "Slepen naar een usb-stick",
-    "intro": "Hetzelfde idee als bij de thermostaat, met een ander voorbeeld. Sam sleept een bestand op de laptop naar een usb-stick. Wat het systeem echt doet (het ontwerpmodel), wat Sam ziet (de interface) en wat Sam denkt (het mentale model) kunnen van elkaar verschillen. Klik op **Volgende** om de drie vakken één voor één te zien.",
+    "intro": "Sam sleept een bestand van de laptop naar een usb-stick. Je ziet wat het systeem echt doet, wat Sam ziet en wat Sam denkt. Klik op **Volgende** om de drie vakken één voor één te zien.",
     "begrippen": [
       {
         "term": "Mentaal model",

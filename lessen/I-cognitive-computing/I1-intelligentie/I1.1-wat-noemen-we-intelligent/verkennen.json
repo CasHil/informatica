@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "programma-of-mens-herkennen",
     "titel": "Programma of mens herkennen",
-    "intro": "Hoe merk je of je met een computerprogramma praat of met een mens? Een programma volgt vaste regels van de maker, en die regels dekken niet elke vraag. Hier typ je dezelfde zinnen naar twee onbekenden, P en Q: een van de twee is een programma, de ander een mens. Klik op **Volgende** en lees bij elke vraag wat P en Q antwoorden. Bedenk steeds wie volgens jou het programma is.",
+    "intro": "Een van de twee, P of Q, is een programma; de ander is een mens. Klik op **Volgende** en lees wat ze antwoorden. Bedenk steeds wie het programma is.",
     "begrippen": [
       {
         "term": "Programma",
@@ -16,36 +16,36 @@
       }
     ],
     "onderschriften": [
-      "Links staan de vragen die jij typt, rechts de antwoorden van P en Q. Nog niemand heeft iets gezegd. Een van de twee is een programma.",
-      "Je vraagt: wat is groter, een olifant of een muis? P antwoordt met een wedervraag („Wat denk jij zelf?”). Q zegt: een olifant, en vraagt waarom je dat wilt weten. Beide antwoorden kloppen met wat een mens zou kunnen zeggen.",
-      "Je vraagt: wat is 17 keer 23? P zegt weer „Wat denk jij zelf?”, precies dezelfde zin als net. Q rekent het uit en zegt 391. Een herhaald antwoord dat niet bij de vraag past, wijst op vaste regels.",
-      "Nu staat het erbij: P is het programma, Q is de mens. P had geen antwoord op deze vragen en viel terug op een vaste reactie."
+      "Links staan de vragen, rechts de antwoorden van P en Q. Een van de twee is een programma.",
+      "Wat is groter, een olifant of een muis? P antwoordt met een wedervraag, Q zegt: een olifant. Allebei kan een mens zeggen.",
+      "Wat is 17 keer 23? P zegt weer precies hetzelfde. Q rekent het uit: 391. Een antwoord dat niet bij de vraag past, wijst op vaste regels.",
+      "P is het programma, Q is de mens. P had geen regel voor deze vragen en viel terug op een vaste reactie."
     ],
     "opdrachten": [
       {
         "vraag": "Kijk alleen naar de eerste vraag (olifant of muis). Wie lijkt jou het programma? Waarom?",
-        "antwoord": "Dat is lastig. Q geeft een natuurlijk antwoord, P antwoordt met een wedervraag. Je kunt allebei verdedigen, want een goed gemaakt programma kan zo’n antwoord ook geven."
+        "antwoord": "Dat is lastig. Q geeft een gewoon antwoord, P een wedervraag. Een goed gemaakt programma kan ook zo'n wedervraag stellen."
       },
       {
         "vraag": "Voorspel eerst na de tweede vraag (17 keer 23): wie is het programma? Klik daarna nog een keer op **Volgende**.",
-        "antwoord": "P is het programma. Beide keren zegt P „Wat denk jij zelf?” en dat is een vaste reactie. Q rekent echt: 17 keer 23 is 391."
+        "antwoord": "P. Beide keren zegt P „Wat denk jij zelf?”: een vaste reactie. Q rekent echt: 17 keer 23 is 391."
       },
       {
-        "vraag": "Wat deed je oordeel omslaan? Wat had P nodig gehad om je te overtuigen?",
-        "antwoord": "P had geen antwoord op een vraag die de maker niet had voorzien. P had dus een regel nodig gehad voor precies deze vraag."
+        "vraag": "Wat had P nodig gehad om je te overtuigen?",
+        "antwoord": "Een regel voor precies deze vraag. P heeft geen antwoord op een vraag die de maker niet voorzag."
       },
       {
         "vraag": "Bedenk zelf een vraag waarvan je verwacht dat een programma er niet mee uit de voeten kan.",
-        "antwoord": "Een vraag die niemand kan voorzien, bijvoorbeeld: wat voor weer past bij het woord „gezellig”? Een programma met vaste regels heeft daar geen antwoord op."
+        "antwoord": "Bijvoorbeeld: welk weer past bij het woord „gezellig”? Een programma met vaste regels heeft daar geen regel voor."
       }
     ],
-    "kern": "Een systeem laat zich het best beoordelen met een vraag die niemand voorzag. Een programma met vaste regels heeft daar geen antwoord op."
+    "kern": "Je beoordeelt een systeem het best met een vraag die niemand voorzag. Een programma met vaste regels heeft daar geen antwoord op."
   },
   {
     "component": "NieuweSituatie",
     "slug": "omgaan-met-iets-nieuws",
     "titel": "Omgaan met iets nieuws",
-    "intro": "Je kunt intelligent gedrag testen met een vraag: wat doet een systeem in een situatie die niemand vooraf heeft uitgeschreven? Hier zie je vier systemen. Naast elk systeem staat een situatie die het nog nooit meemaakte, en een vraagteken verbergt wat het doet. Bedenk eerst zelf wat je verwacht en klik dan op **Volgende**: elke klik laat het antwoord van een systeem zien.",
+    "intro": "Vier systemen krijgen elk een situatie die ze nog nooit meemaakten. Bedenk eerst wat elk systeem doet. Klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Intelligent gedrag",
@@ -57,33 +57,33 @@
       }
     ],
     "onderschriften": [
-      "Vier systemen, elk met een situatie die nieuw voor hen is. Achter elk vraagteken staat wat het systeem doet. Bedenk eerst wat je verwacht.",
-      "De rekenmachine krijgt een som die nog nooit is ingetikt. Hij rekent hem uit met dezelfde regels als altijd. De situatie is dus niet echt nieuw: een regel dekt alle sommen.",
-      "De automatische deur ziet iemand die er nog nooit was. De sensor ziet beweging en de deur gaat open. Ook hier dekt één regel elk geval.",
-      "Het schaakprogramma krijgt een stand die nog nooit is gespeeld, en kiest toch een goede zet. Dit is wel echt nieuw: er zijn zo veel standen dat niemand voor elke stand een regel kan schrijven.",
-      "De thermostaat meet 17 graden en zet de ketel aan, met één regel. Ook dit is niet echt nieuw. Alleen het schaakprogramma gaat slim om met iets wat niemand uitschreef."
+      "Vier systemen, elk met een situatie die nieuw voor ze is. Bedenk eerst wat je verwacht.",
+      "De rekenmachine rekent een nieuwe som uit met dezelfde regels als altijd. Eén regel dekt alle sommen, dus dit is niet echt nieuw.",
+      "De automatische deur ziet beweging en gaat open, ook voor iemand die er nooit eerder was. Ook hier dekt één regel elk geval.",
+      "Het schaakprogramma kiest een goede zet in een stand die nog nooit is gespeeld. Dit is echt nieuw: niemand kan voor elke stand een regel schrijven.",
+      "De thermostaat meet 17 graden en zet de ketel aan, met één regel. Alleen het schaakprogramma gaat goed om met iets wat niemand uitschreef."
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel bij elk systeem wat het doet. Klik dan door. Bij welke systemen is de situatie eigenlijk niet echt nieuw?",
-        "antwoord": "Bij de rekenmachine, de deur en de thermostaat. Daar dekt één regel alle gevallen, dus een nieuwe som, persoon of temperatuur vraagt niets nieuws."
+        "vraag": "Bij welke systemen is de situatie niet echt nieuw?",
+        "antwoord": "Bij de rekenmachine, de deur en de thermostaat. Daar dekt één regel alle gevallen."
       },
       {
         "vraag": "Waarom is een stand die nog nooit is gespeeld wél echt nieuw voor het schaakprogramma?",
         "antwoord": "Er zijn zo veel standen dat niemand voor elke stand een regel kan schrijven. Het programma moet dus zelf een goede zet vinden."
       },
       {
-        "vraag": "Het schaakprogramma gaat goed om met iets nieuws. Betekent dat dat het geleerd heeft?",
-        "antwoord": "Niet per se. Het kan vooruit zoeken met een slimme regel die een mens schreef. Intelligent gedrag is iets anders dan leren."
+        "vraag": "Het schaakprogramma gaat goed om met iets nieuws. Heeft het dan geleerd?",
+        "antwoord": "Niet per se. Het kan vooruit zoeken met regels die een mens schreef. Intelligent gedrag is iets anders dan leren."
       }
     ],
-    "kern": "Je test intelligent gedrag met de vraag: wat doet het systeem in een situatie die niemand specifiek heeft uitgeschreven? Een systeem waarvoor één regel alles dekt, zoals een rekenmachine, heeft geen intelligentie nodig."
+    "kern": "Je test intelligent gedrag met de vraag: wat doet het systeem in een situatie die niemand vooraf uitschreef? Dekt één regel alles, zoals bij een rekenmachine, dan is er geen intelligentie nodig."
   },
   {
     "component": "Onderzoek",
     "slug": "ai-herkennen-met-drie-vragen",
     "titel": "AI herkennen met drie vragen",
-    "intro": "AI (kunstmatige intelligentie) noem je een systeem dat gedrag laat zien dat we bij een mens intelligent vinden, zonder dat iemand elke stap vooraf uitschreef. Om te beslissen of iets AI is, stel je drie vragen over het systeem. Hier loop je ze langs voor een app die foto’s met een hond zoekt. Beantwoord elke vraag eerst zelf en klik dan op **Volgende**: onder de vraag verschijnt het antwoord.",
+    "intro": "Of iets AI is, beslis je met drie vragen. Hier loop je ze langs voor een app die foto's met een hond zoekt. Beantwoord elke vraag eerst zelf en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "AI",
@@ -95,24 +95,24 @@
       }
     ],
     "onderschriften": [
-      "Het systeem is een app die foto’s met een hond zoekt. Je stelt er drie vragen over, en aan het eind komt het oordeel.",
-      "Vraag 1, het doel: wat probeert het systeem te bereiken? De app moet foto’s met een hond vinden.",
-      "Vraag 2, wat is nieuw: een hondenras en een houding die de app nog nooit zag. Hij moet ook zulke foto’s goed vinden.",
-      "Vraag 3, wie voorzag dat: niemand. Niemand schreef regels over oren en staarten, dus het gedrag komt niet uit vaste regels.",
+      "Een app die foto's met een hond zoekt. Je stelt er drie vragen over.",
+      "Vraag 1, het doel: foto's met een hond vinden.",
+      "Vraag 2, wat is nieuw: een ras en een houding die de app nog nooit zag.",
+      "Vraag 3, wie voorzag dat: niemand. Niemand schreef regels over oren en staarten.",
       "Het oordeel: ja, dit is AI. De app gaat goed om met iets nieuws dat niemand in regels kon uitschrijven."
     ],
     "opdrachten": [
       {
-        "vraag": "Bij de tweede vraag: wat is nieuw voor de app? Bedenk een voorbeeld voordat je klikt.",
-        "antwoord": "Een hondenras of een houding die de app nog nooit zag. Zo’n foto kwam niet voor bij wat de makers hadden voorzien."
+        "vraag": "Wat is nieuw voor de app? Bedenk een voorbeeld voordat je klikt.",
+        "antwoord": "Een hondenras of een houding die de app nog nooit zag."
       },
       {
-        "vraag": "Kon een programmeur regels schrijven voor elke hond? Waarom wel of niet?",
-        "antwoord": "Nee. Er zijn te veel rassen, kleuren en houdingen. Niemand schreef regels over oren en staarten, dus het gedrag komt niet uit vaste regels."
+        "vraag": "Kon een programmeur een regel schrijven voor elke hond?",
+        "antwoord": "Nee. Er zijn te veel rassen, kleuren en houdingen. Het gedrag komt dus niet uit vaste regels."
       },
       {
-        "vraag": "Bedenk zelf een systeem (een rekenmachine, een lift, een spamfilter) en loop de drie vragen langs. Wat is jouw oordeel?",
-        "antwoord": "Bij de rekenmachine of lift volgt alles uit vaste regels: geen AI. Een spamfilter dat nieuwe soorten spam herkent, is waarschijnlijk wel AI."
+        "vraag": "Kies zelf een systeem, bijvoorbeeld een lift of een spamfilter, en stel de drie vragen. Wat is je oordeel?",
+        "antwoord": "Bij een lift volgt alles uit vaste regels: geen AI. Een spamfilter dat nieuwe soorten spam herkent, is wel AI."
       }
     ],
     "kern": "Een systeem is AI als het goed omgaat met iets nieuws dat niemand in regels kon uitschrijven. Stel de drie vragen: wat is het doel, wat is nieuw, wie voorzag dat?"

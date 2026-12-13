@@ -5,19 +5,48 @@
     "slug": "waarom-hexadecimaal",
     "titel": "Waarom hexadecimaal",
     "begrippen": [
-      { "term": "Bit", "uitleg": "Een 0 of een 1. Een bitreeks is een rij bits, zoals `1011`." },
-      { "term": "Groepje van vier bits", "uitleg": "Vier bits samen kunnen 16 verschillende waarden hebben, van `0000` (0) tot en met `1111` (15). Zo'n groepje heet ook wel een nibble." },
-      { "term": "Hexadecimaal", "uitleg": "Een manier om bits kort op te schrijven, met één teken per groepje van vier bits. Je gebruikt de cijfers 0 tot en met 9 en de letters A tot en met F." }
+      {
+        "term": "Bit",
+        "uitleg": "Een 0 of een 1. Een bitreeks is een rij bits, zoals `1011`."
+      },
+      {
+        "term": "Groepje van vier bits",
+        "uitleg": "Vier bits samen kunnen 16 verschillende waarden hebben, van `0000` (0) tot en met `1111` (15). Zo'n groepje heet ook wel een nibble."
+      },
+      {
+        "term": "Hexadecimaal",
+        "uitleg": "Een manier om bits kort op te schrijven, met één teken per groepje van vier bits. Je gebruikt de cijfers 0 tot en met 9 en de letters A tot en met F."
+      }
     ],
     "instellingen": {
-      "bits": { "label": "De rij bits", "uitleg": "Kies een rij.", "opties": ["000111110001110101010010", "111111110000000010101010", "010100001111001001011001"] }
+      "bits": {
+        "label": "De rij bits",
+        "uitleg": "Kies een rij.",
+        "opties": [
+          "000111110001110101010010",
+          "111111110000000010101010",
+          "010100001111001001011001"
+        ]
+      }
     },
-    "intro": "Een computer slaat alles op als bits, en een lange rij nullen en enen is moeilijk te lezen en over te schrijven. Daarom verdelen we de bits in groepjes van vier en geven we elk groepje één teken. Dat heet hexadecimaal. Hier zie je een rij van 24 bits. Klik op **Volgende**: eerst komen de groepjes, dan de waarde van elk groepje, dan het probleem met getallen van twee cijfers, en tot slot het teken van elk groepje. Onder de bits staat steeds wat er gebeurt.",
+    "intro": "Een lange rij nullen en enen is lastig te lezen en over te schrijven. Klik op **Volgende**: de bits worden groepjes van vier, elk groepje krijgt een waarde en daarna één teken.",
     "opdrachten": [
-      { "vraag": "Klik naar stap 2. Welk getal staat er bij elk groepje van de standaardrij?", "antwoord": "1, 15, 1, 13, 5 en 2. Elk groepje van vier bits is een getal van 0 tot en met 15." },
-      { "vraag": "Klik naar stap 3. Welke getallen worden geel, en wat is het probleem?", "antwoord": "14, 10 en 11. Ze hebben twee cijfers voor één groepje. Dan weet je niet of `1 14 3` drie groepjes zijn of een ander getal." },
-      { "vraag": "Klik naar stap 4. Welk teken krijgt elk groepje, en welke tekens zijn nieuw?", "antwoord": "1, E, 3, A, 2 en B. De cijfers 0 tot en met 9 blijven hetzelfde. Voor 10 tot en met 15 gebruik je de letters A tot en met F." },
-      { "vraag": "Kies een andere rij en zeg eerst wat de tekens worden. Klik daarna naar het einde.", "antwoord": "Bij `111111110000000010101010` krijg je F, F, 0, 0, A en A: `1111` is 15 (F), `0000` is 0 en `1010` is 10 (A). Bij `010100001111001001011001` krijg je 5, 0, F, 2, 5 en 9." }
+      {
+        "vraag": "Klik naar stap 2. Welk getal staat er bij elk groepje van de standaardrij?",
+        "antwoord": "1, 15, 1, 13, 5 en 2. Elk groepje van vier bits is een getal van 0 tot en met 15."
+      },
+      {
+        "vraag": "Klik naar stap 3. Welke getallen worden geel, en wat is het probleem?",
+        "antwoord": "15 en 13. Ze hebben twee cijfers voor één groepje. Dan weet je niet meer waar het ene groepje ophoudt en het volgende begint."
+      },
+      {
+        "vraag": "Klik naar stap 4. Welk teken krijgt elk groepje?",
+        "antwoord": "1, F, 1, D, 5 en 2, dus `1F1D52`. Voor 10 tot en met 15 gebruik je de letters A tot en met F."
+      },
+      {
+        "vraag": "Kies een andere rij. Zeg eerst wat de tekens worden en klik dan naar het einde.",
+        "antwoord": "Bij `111111110000000010101010` krijg je F, F, 0, 0, A en A: `1111` is 15 (F), `0000` is 0 en `1010` is 10 (A). Bij `010100001111001001011001` krijg je 5, 0, F, 2, 5 en 9."
+      }
     ],
     "kern": "Een groepje van vier bits is een getal van 0 tot en met 15. Met één teken per groepje (0 tot en met 9 en A tot en met F) wordt een lange bitreeks veel korter. Dat heet hexadecimaal."
   },
@@ -26,18 +55,30 @@
     "slug": "de-zestien-hextekens",
     "titel": "De zestien hextekens",
     "begrippen": [
-      { "term": "Hexadecimaal", "uitleg": "Een getalsysteem met zestien tekens: de cijfers 0 tot en met 9 en de letters A tot en met F. Eén teken staat voor precies vier bits." }
+      {
+        "term": "Hexadecimaal",
+        "uitleg": "Een getalsysteem met zestien tekens: de cijfers 0 tot en met 9 en de letters A tot en met F. Eén teken staat voor precies vier bits."
+      }
     ],
     "onderschriften": [
       "Dit zijn alle zestien groepjes van vier bits, met de waarde die erbij hoort: van `0000` (0) tot en met `1111` (15). De tekens van hexadecimaal staan er nog niet.",
       "Bij 0 tot en met 9 komt het teken dat je al kent: 0 is `0`, 7 is `7`, 9 is `9`.",
       "Voor 10 tot en met 15 zijn er geen cijfers meer, dus komen er letters: A is 10, B is 11, C is 12, D is 13, E is 14 en F is 15."
     ],
-    "intro": "Vier bits kunnen zestien verschillende waarden hebben, van 0 tot en met 15. Hexadecimaal geeft elke waarde één teken. Zo kun je vier bits met één teken opschrijven. Hier staan alle zestien groepjes van vier bits met hun waarde. Klik op **Volgende**: eerst krijgen de waarden 0 tot en met 9 hun teken, daarna de waarden 10 tot en met 15.",
+    "intro": "Hier staan alle zestien groepjes van vier bits met hun waarde. Klik op **Volgende**: eerst krijgen 0 tot en met 9 hun teken, daarna 10 tot en met 15.",
     "opdrachten": [
-      { "vraag": "Welke tekens horen bij de getallen 0 tot en met 9? Wat valt op?", "antwoord": "Hetzelfde teken als het getal zelf: 0 is `0`, 7 is `7`, 9 is `9`." },
-      { "vraag": "Welke letter hoort bij `1010`, bij `1100` en bij `1111`?", "antwoord": "`1010` is 10 en dat is A. `1100` is 12 en dat is C. `1111` is 15 en dat is F." },
-      { "vraag": "Wat is het grootste teken, en welke bitreeks hoort erbij? Wat betekent dat voor één byte (acht bits)?", "antwoord": "F, dat is 15 en dus `1111`. Een byte is twee groepjes van vier bits, dus twee tekens. Het grootste is `FF` (255)." }
+      {
+        "vraag": "Welke tekens horen bij de getallen 0 tot en met 9? Wat valt op?",
+        "antwoord": "Hetzelfde teken als het getal zelf: 0 is `0`, 7 is `7`, 9 is `9`."
+      },
+      {
+        "vraag": "Welke letter hoort bij `1010`, bij `1100` en bij `1111`?",
+        "antwoord": "`1010` is 10 en dat is A. `1100` is 12 en dat is C. `1111` is 15 en dat is F."
+      },
+      {
+        "vraag": "Wat is het grootste teken, en welke bits horen erbij?",
+        "antwoord": "F: dat is 15, dus `1111`. Een byte is twee groepjes van vier bits, dus het grootste is `FF` (255)."
+      }
     ],
     "kern": "Hexadecimaal heeft zestien tekens: 0 tot en met 9 en A tot en met F. Elk teken staat voor precies vier bits."
   },
@@ -47,19 +88,50 @@
     "slug": "bits-omzetten-naar-hexadecimaal",
     "titel": "Bits omzetten naar hexadecimaal",
     "begrippen": [
-      { "term": "Byte", "uitleg": "Een groep van acht bits. Een byte past dus in twee groepjes van vier bits en wordt twee hextekens." },
-      { "term": "Waarde van een bit", "uitleg": "In een groepje van vier bits tellen de bits van links naar rechts voor 8, 4, 2 en 1, als er een 1 staat. `1011` is dus 8 + 2 + 1 = 11." },
-      { "term": "Hexadecimaal", "uitleg": "Zestien tekens: de cijfers 0 tot en met 9 en de letters A (10) tot en met F (15). Elk teken is één groepje van vier bits." }
+      {
+        "term": "Byte",
+        "uitleg": "Een groep van acht bits. Een byte past dus in twee groepjes van vier bits en wordt twee hextekens."
+      },
+      {
+        "term": "Waarde van een bit",
+        "uitleg": "In een groepje van vier bits tellen de bits van links naar rechts voor 8, 4, 2 en 1, als er een 1 staat. `1011` is dus 8 + 2 + 1 = 11."
+      },
+      {
+        "term": "Hexadecimaal",
+        "uitleg": "Zestien tekens: de cijfers 0 tot en met 9 en de letters A (10) tot en met F (15). Elk teken is één groepje van vier bits."
+      }
     ],
     "instellingen": {
-      "bits": { "label": "De bitreeks", "uitleg": "Kies een byte van acht bits.", "opties": ["10111100", "11110000", "00001010", "01111111", "11111111"] }
+      "bits": {
+        "label": "De bitreeks",
+        "uitleg": "Kies een byte van acht bits.",
+        "opties": [
+          "10111100",
+          "11110000",
+          "00001010",
+          "01111111",
+          "11111111"
+        ]
+      }
     },
-    "intro": "Bits omzetten naar hexadecimaal gaat per groepje van vier, los van de rest. Je hebt een byte van acht bits. Klik op **Volgende**: eerst deel je de byte in twee groepjes. Daarna rekent elke klik één groepje uit: welke bits staan aan, wat is dat samen, en welk teken hoort erbij. Onder de bits staat wat er gebeurt.",
+    "intro": "Je zet een byte om door hem in twee groepjes van vier bits te delen. Klik op **Volgende**: elke klik rekent één groepje uit en geeft het zijn teken.",
     "opdrachten": [
-      { "vraag": "Zet `10111100` om. Wat is het eerste groepje waard, en wat het tweede?", "antwoord": "`1011` is 8 + 2 + 1 = 11 en dat is B. `1100` is 8 + 4 = 12 en dat is C. Het antwoord is `BC`." },
-      { "vraag": "Kies `11110000`. Voorspel eerst de hexcode.", "antwoord": "`F0`: `1111` is 15 (F) en `0000` is 0." },
-      { "vraag": "Kies `00001010`. Wat doet het groepje `0000` voorop?", "antwoord": "Het wordt het teken 0, dus de code is `0A`. Je schrijft het nulletje gewoon op, zodat een byte altijd twee tekens heeft." },
-      { "vraag": "Kies `11111111`. Wat is het grootste getal dat in één byte past, in hexadecimaal?", "antwoord": "`FF`: beide groepjes zijn `1111`, dus 15, dus F. Een byte heeft altijd precies twee hextekens." }
+      {
+        "vraag": "Zet `10111100` om. Wat is het eerste groepje waard, en wat het tweede?",
+        "antwoord": "`1011` is 8 + 2 + 1 = 11 en dat is B. `1100` is 8 + 4 = 12 en dat is C. Het antwoord is `BC`."
+      },
+      {
+        "vraag": "Kies `11110000`. Voorspel eerst de hexcode.",
+        "antwoord": "`F0`: `1111` is 15 (F) en `0000` is 0."
+      },
+      {
+        "vraag": "Kies `00001010`. Wat doet het groepje `0000` voorop?",
+        "antwoord": "Het wordt het teken 0, dus de code is `0A`. Je schrijft het nulletje gewoon op, zodat een byte altijd twee tekens heeft."
+      },
+      {
+        "vraag": "Kies `11111111`. Wat is het grootste getal dat in één byte past, in hexadecimaal?",
+        "antwoord": "`FF`: beide groepjes zijn `1111`, dus 15, dus F. Een byte heeft altijd precies twee hextekens."
+      }
     ],
     "kern": "Om bits om te zetten naar hexadecimaal deel je ze in groepjes van vier, reken je elk groepje om en schrijf je het bijbehorende teken op."
   },
@@ -69,19 +141,51 @@
     "slug": "hexadecimaal-naar-decimaal",
     "titel": "Hexadecimaal naar decimaal",
     "begrippen": [
-      { "term": "Hexadecimaal", "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10, B is 11, C is 12, D is 13, E is 14 en F is 15." },
-      { "term": "Decimaal", "uitleg": "Het gewone getalsysteem met tien cijfers, 0 tot en met 9." },
-      { "term": "Plekwaarde", "uitleg": "Een teken telt anders mee op een andere plek. In 47 is de 4 veertig waard, omdat hij op de tientallen staat. In hexadecimaal staat het linkerteken op de zestientallen." }
+      {
+        "term": "Hexadecimaal",
+        "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10, B is 11, C is 12, D is 13, E is 14 en F is 15."
+      },
+      {
+        "term": "Decimaal",
+        "uitleg": "Het gewone getalsysteem met tien cijfers, 0 tot en met 9."
+      },
+      {
+        "term": "Plekwaarde",
+        "uitleg": "Een teken telt anders mee op een andere plek. In 47 is de 4 veertig waard, omdat hij op de tientallen staat. In hexadecimaal staat het linkerteken op de zestientallen."
+      }
     ],
     "instellingen": {
-      "hex": { "label": "De hexcode", "uitleg": "Kies een code van twee tekens.", "opties": ["3F", "A7", "FF", "10", "0B", "7E"] }
+      "hex": {
+        "label": "De hexcode",
+        "uitleg": "Kies een code van twee tekens.",
+        "opties": [
+          "3F",
+          "A7",
+          "FF",
+          "10",
+          "0B",
+          "7E"
+        ]
+      }
     },
-    "intro": "Een hexcode van twee tekens, zoals `3F`, is een getal tussen 0 en 255. Het linkerteken staat op de zestientallen en telt dus zestien keer, het rechterteken staat op de eenheden en telt één keer. Klik op **Volgende**: eerst staat de regel er, dan komt de waarde van elk teken, daarna de vermenigvuldiging en tot slot de optelling. Onder de tekens zie je de stappen.",
+    "intro": "Bij twee hextekens telt het linkse teken zestien keer en het rechtse één keer. Klik op **Volgende** om `3F` stap voor stap uit te rekenen.",
     "opdrachten": [
-      { "vraag": "Reken `3F` door. Wat is 3 keer 16, en welk getal is F?", "antwoord": "3 × 16 = 48 en F is 15. Samen 48 + 15 = 63." },
-      { "vraag": "Kies `FF`. Voorspel eerst het getal.", "antwoord": "255. F is 15: 15 × 16 = 240 en 240 + 15 = 255. Dat is het grootste getal dat in één byte past." },
-      { "vraag": "Kies `10`. Waarom is dit geen tien?", "antwoord": "Het is 16. Het linkerteken 1 telt zestien keer en het rechterteken 0 telt nul keer: 1 × 16 + 0 = 16." },
-      { "vraag": "Kies `A7`. Voorspel eerst het getal.", "antwoord": "167. A is 10: 10 × 16 = 160, en 160 + 7 = 167." }
+      {
+        "vraag": "Reken `3F` door. Wat is 3 keer 16, en welk getal is F?",
+        "antwoord": "3 × 16 = 48 en F is 15. Samen 48 + 15 = 63."
+      },
+      {
+        "vraag": "Kies `FF`. Voorspel eerst het getal.",
+        "antwoord": "255. F is 15: 15 × 16 = 240 en 240 + 15 = 255. Dat is het grootste getal dat in één byte past."
+      },
+      {
+        "vraag": "Kies `10`. Waarom is dit geen tien?",
+        "antwoord": "Het is 16. Het linkerteken 1 telt zestien keer en het rechterteken 0 telt nul keer: 1 × 16 + 0 = 16."
+      },
+      {
+        "vraag": "Kies `A7`. Voorspel eerst het getal.",
+        "antwoord": "167. A is 10: 10 × 16 = 160, en 160 + 7 = 167."
+      }
     ],
     "kern": "Bij een hexcode van twee tekens telt het linkerteken zestien keer en het rechterteken één keer. Reken de letters eerst om: A is 10 en F is 15."
   },
@@ -91,18 +195,42 @@
     "slug": "decimaal-naar-hexadecimaal",
     "titel": "Decimaal naar hexadecimaal",
     "begrippen": [
-      { "term": "Hexadecimaal", "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10, B is 11, C is 12, D is 13, E is 14 en F is 15." },
-      { "term": "// en %", "uitleg": "Twee rekenoperatoren uit Python. `200 // 16` is 12: zo vaak past 16 helemaal in 200. `200 % 16` is 8: dat is wat er overblijft." }
+      {
+        "term": "Hexadecimaal",
+        "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10, B is 11, C is 12, D is 13, E is 14 en F is 15."
+      },
+      {
+        "term": "// en %",
+        "uitleg": "Twee rekenoperatoren uit Python. `200 // 16` is 12: zo vaak past 16 helemaal in 200. `200 % 16` is 8: dat is wat er overblijft."
+      }
     ],
     "instellingen": {
-      "getal": { "label": "Het getal", "uitleg": "Kies een getal van 0 tot en met 255.", "min": 0, "max": 255, "stap": 1 }
+      "getal": {
+        "label": "Het getal",
+        "uitleg": "Kies een getal van 0 tot en met 255.",
+        "min": 0,
+        "max": 255,
+        "stap": 1
+      }
     },
-    "intro": "Je zet een getal van 0 tot en met 255 om naar hexadecimaal, met twee tekens. Het linkerteken zegt hoe vaak zestien in het getal past, het rechterteken wat er overblijft. Klik op **Volgende**: eerst reken je uit hoe vaak 16 erin past, dan wat er overblijft, dan geef je beide getallen hun teken, en tot slot controleer je het antwoord. Met **Het getal** kies je een ander getal.",
+    "intro": "Het linkse teken zegt hoe vaak 16 in het getal past, het rechtse wat er overblijft. Klik op **Volgende** om 200 om te zetten. Met **Het getal** kies je een ander getal.",
     "opdrachten": [
-      { "vraag": "Zet 200 om. Wat is `200 // 16` en wat is `200 % 16`?", "antwoord": "`200 // 16` is 12 en `200 % 16` is 8. 12 is het teken C, dus 200 is `C8`." },
-      { "vraag": "Kies **255**. Wat krijg je en waarom?", "antwoord": "`FF`. `255 // 16` is 15 (F) en `255 % 16` is 15 (F)." },
-      { "vraag": "Kies **16**. Voorspel eerst de hexcode.", "antwoord": "`10`. `16 // 16` is 1 en `16 % 16` is 0." },
-      { "vraag": "Kies **10**. Wat is het linkerteken, en waarom?", "antwoord": "0, dus de code is `0A`. `10 // 16` is 0: er past geen zestien in, en wat overblijft (10) is het teken A." }
+      {
+        "vraag": "Zet 200 om. Wat is `200 // 16` en wat is `200 % 16`?",
+        "antwoord": "`200 // 16` is 12 en `200 % 16` is 8. 12 is het teken C, dus 200 is `C8`."
+      },
+      {
+        "vraag": "Kies **255**. Wat krijg je en waarom?",
+        "antwoord": "`FF`. `255 // 16` is 15 (F) en `255 % 16` is 15 (F)."
+      },
+      {
+        "vraag": "Kies **16**. Voorspel eerst de hexcode.",
+        "antwoord": "`10`. `16 // 16` is 1 en `16 % 16` is 0."
+      },
+      {
+        "vraag": "Kies **10**. Wat is het linkerteken, en waarom?",
+        "antwoord": "0, dus de code is `0A`. `10 // 16` is 0: er past geen zestien in, en wat overblijft (10) is het teken A."
+      }
     ],
     "kern": "Een getal van 0 tot en met 255 zet je om naar hexadecimaal met `// 16` voor het linkerteken en `% 16` voor het rechterteken."
   },
@@ -111,16 +239,37 @@
     "slug": "kleurcodes-in-hexadecimaal",
     "titel": "Kleurcodes in hexadecimaal",
     "begrippen": [
-      { "term": "Rood, groen en blauw", "uitleg": "Een scherm maakt elke kleur door rood, groen en blauw licht te mengen. Hoe meer van elk, hoe lichter de kleur. Alle drie op nul is zwart, alle drie op het maximum is wit." },
-      { "term": "Byte", "uitleg": "Acht bits. Een byte is een getal van 0 tot en met 255 en past in precies twee hextekens." },
-      { "term": "Hexadecimaal", "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10 en F is 15." }
+      {
+        "term": "Rood, groen en blauw",
+        "uitleg": "Een scherm maakt elke kleur door rood, groen en blauw licht te mengen. Hoe meer van elk, hoe lichter de kleur. Alle drie op nul is zwart, alle drie op het maximum is wit."
+      },
+      {
+        "term": "Byte",
+        "uitleg": "Acht bits. Een byte is een getal van 0 tot en met 255 en past in precies twee hextekens."
+      },
+      {
+        "term": "Hexadecimaal",
+        "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10 en F is 15."
+      }
     ],
-    "intro": "Websites en ontwerpprogramma's beschrijven een kleur met een kleurcode, zoals `#1F1D52`. Die code bestaat uit drie bytes achter elkaar, als zes hextekens: de eerste twee staan voor rood, de volgende twee voor groen en de laatste twee voor blauw. Typ zelf een code van zes tekens, of klik op een kleur. Je ziet de kleur zelf, het getal van 0 tot en met 255 voor rood, groen en blauw, en daaronder de bits van elke byte.",
+    "intro": "Een kleurcode als `#1F1D52` is drie bytes: twee tekens rood, twee groen en twee blauw. Typ een code van zes tekens of klik op een kleur. Je ziet de kleur, de drie waarden en hun bits.",
     "opdrachten": [
-      { "vraag": "Klik op **donkerblauw** (`1F1D52`). Hoeveel rood, groen en blauw zit erin?", "antwoord": "Rood 31 (`1F`), groen 29 (`1D`) en blauw 82 (`52`). Blauw is het grootst en alle drie zijn laag, dus de kleur is donkerblauw." },
-      { "vraag": "Klik op **zwart** en daarna op **wit**. Welke getallen horen erbij?", "antwoord": "Zwart is `000000`: van alle drie 0, geen licht. Wit is `FFFFFF`: alle drie 255, het meeste licht." },
-      { "vraag": "Typ de code `FF0000`. Welke kleur krijg je, en waarom?", "antwoord": "Felrood. Rood is `FF` (255), groen en blauw zijn `00` (0)." },
-      { "vraag": "Typ `00FF00` en `0000FF`. Wat gebeurt er met de kleuren?", "antwoord": "`00FF00` is felgroen en `0000FF` is felblauw. Op welke plek de `FF` staat, bepaalt welke kleur het is." }
+      {
+        "vraag": "Klik op **donkerblauw** (`1F1D52`). Hoeveel rood, groen en blauw zit erin?",
+        "antwoord": "Rood 31 (`1F`), groen 29 (`1D`) en blauw 82 (`52`). Blauw is het grootst en alle drie zijn laag, dus de kleur is donkerblauw."
+      },
+      {
+        "vraag": "Klik op **zwart** en daarna op **wit**. Welke getallen horen erbij?",
+        "antwoord": "Zwart is `000000`: van alle drie 0, geen licht. Wit is `FFFFFF`: alle drie 255, het meeste licht."
+      },
+      {
+        "vraag": "Typ de code `FF0000`. Welke kleur krijg je, en waarom?",
+        "antwoord": "Felrood. Rood is `FF` (255), groen en blauw zijn `00` (0)."
+      },
+      {
+        "vraag": "Typ `00FF00` en `0000FF`. Wat gebeurt er met de kleuren?",
+        "antwoord": "`00FF00` is felgroen en `0000FF` is felblauw. Op welke plek de `FF` staat, bepaalt welke kleur het is."
+      }
     ],
     "kern": "Een kleurcode is drie bytes achter elkaar, als zes hextekens: rood, groen en blauw. Elke byte is een getal van 0 tot en met 255."
   }

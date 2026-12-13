@@ -1,56 +1,68 @@
 # Antwoorden R1.2: Van meting naar regel
 
+Alle getallen en uitvoer zijn nagerekend met Python 3.13.
+
 ## Opdracht 1
 
-(T1) Chocolademelk.
+**a.** (T1)
 
-| stap | daling | verschil met de kamer (vóór de stap) | daling : verschil |
+| stap | daling | verschil met de kamer | daling : verschil |
 | --- | --- | --- | --- |
 | 70 naar 60 | 10 | 50 | 0,20 |
 | 60 naar 52 | 8 | 40 | 0,20 |
 | 52 naar 46 | 6 | 32 | 0,1875 (afgerond 0,19) |
 | 46 naar 41 | 5 | 26 | 0,1923 (afgerond 0,19) |
 
-De factor is ongeveer 0,2 (alles tussen 0,18 en 0,20 is goed). De afwijking komt doordat de metingen op hele graden zijn afgerond.
-
 Veelgemaakte fouten: het verschil na de stap gebruiken (6 : 26 = 0,23), of niet delen (6).
+
+**b.** (T1) Ongeveer 0,2. Alles van 0,18 tot 0,20 is goed: de metingen zijn afgerond op hele graden.
 
 ## Opdracht 2
 
 **a.** (T2)
 
-| stap | stijging | verschil met de kamer (vóór de stap) | stijging : verschil |
+| stap | stijging | verschil met de kamer | stijging : verschil |
 | --- | --- | --- | --- |
 | 5,0 naar 8,0 | 3,0 | 15,0 | 0,20 |
 | 8,0 naar 10,4 | 2,4 | 12,0 | 0,20 |
 | 10,4 naar 12,3 | 1,9 | 9,6 | 0,20 (0,198) |
 | 12,3 naar 13,8 | 1,5 | 7,7 | 0,19 (0,195) |
 
-**b.** (T2) De factor is 0,2 (per stap van 10 minuten).
+**b.** (T2) 0,2, per stap van 10 minuten.
 
-**c.** (T1) Toestand: de temperatuur van de cola. Instellingen: de kamertemperatuur (20) en de factor (0,2); het begin (5) is ook een getal dat je kiest. Modelregel: de nieuwe temperatuur is de oude temperatuur plus de factor keer het verschil tussen de kamer en de oude temperatuur.
+**c.** (T1) Toestand: de temperatuur van de cola. Instellingen: de kamertemperatuur (20) en de factor (0,2). De begintemperatuur (5) is ook een getal dat je kiest.
 
-**d.** (T2) `temp = temp + factor * (kamer - temp)`. Bij een kamer die warmer is dan het glas, moet het verschil `kamer - temp` zijn en moet je optellen. Controle: 5 + 0,2 maal 15 = 8; dan 8 + 0,2 maal 12 = 10,4.
+**d.** (T1) De nieuwe temperatuur is de oude temperatuur plus de factor keer het verschil tussen de kamer en de oude temperatuur.
+
+**e.** (T2) `temp = temp + factor * (kamer - temp)`. De kamer is warmer dan de cola, dus het verschil is `kamer - temp` en je telt op. Controle: 5 + 0,2 × 15 = 8; 8 + 0,2 × 12 = 10,4.
 
 ## Opdracht 3
 
-**a.** (T2) Toestand: de hoeveelheid water in de emmer. Instelling: het deel dat per minuut weglekt, 0,1 (10%). Het begin, 50 liter, is ook een instelling.
+**a.** (T2) Toestand: de hoeveelheid water in de emmer. Instelling: het deel dat per minuut wegloopt, 0,1. Het begin, 50 liter, mag ook.
 
-**b.** (T2) `water = water - weglopen * water` (met `weglopen = 0.1`). Hier is `water - 0.1 * water` ook goed.
+**b.** (T2) `water = water - weglopen * water` (met `weglopen = 0.1`). `water = water - 0.1 * water` is ook goed.
 
-**c.** (T2) Na 1 minuut 45 liter, na 2 minuten 40,5 liter, na 3 minuten 36,45 liter. Veelgemaakte fout: 10% van 50 steeds af te trekken (45, 40, 35).
+**c.** (T2)
 
-**d.** (I) De modelregel wordt `water = water - 5`: de verandering hangt niet af van de toestand, ze is elke stap hetzelfde. Dan loopt de emmer in 10 minuten leeg, en dat is een rechte lijn in plaats van een kromme die langzaam afvlakt.
+| minuut | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **liter water** | 50 | 45 | 40,5 | 36,45 |
 
-## Opdracht 4 (vwo)
+Veelgemaakte fout: steeds 10% van 50 eraf (45, 40, 35).
 
-**a.** (I) Twee stappen van 5 minuten: 80 naar 74 naar 68,6. De daling is 11,4. Het verschil met de kamer was 60, dus de factor voor 10 minuten is 11,4 : 60 = 0,19. Niet 0,2. Controle: 0,9 keer 0,9 is 0,81 en 1 min 0,81 is 0,19.
+**d.** (I) `water = water - 5`. De verandering hangt nu niet af van de toestand: elke minuut gaat er evenveel af. De emmer is na 10 minuten leeg, en de lijn is recht in plaats van een kromme die afvlakt.
 
-**b.** (I) Nee. Elke stap laat 90% van het verschil over; na twee stappen blijft 0,9 keer 0,9 is 0,81 over, dus de factor wordt 0,19. De factor hoort bij de stapgrootte: een andere stap vraagt een andere factor, of een andere regel. Hoe groot een stap mag zijn, onderzoeken we in R1.3.
+## Opdracht 4
+
+**a.** (I) 80 − 0,1 × 60 = 74, daarna 74 − 0,1 × 54 = 68,6 graden.
+
+**b.** (I) De daling is 80 − 68,6 = 11,4. De factor voor 10 minuten is 11,4 : 60 = 0,19.
+
+**c.** (I) Na elke stap blijft 90% van het verschil over. Na twee stappen is dat 0,9 × 0,9 = 0,81, dus verdwijnt 0,19 en niet 0,2. De factor hoort bij de grootte van de stap; in R1.3 onderzoek je hoe groot een stap mag zijn.
 
 ## Opdracht 5
 
-**a.** (T1) Uitvoer, eerste drie regels:
+**a.** (T1) De eerste drie regels:
 
 ```
 5 74 74
@@ -75,17 +87,19 @@ De hele uitvoer:
 60 37 37
 ```
 
-**b.** (T1) Bij 35 minuten: het model geeft 49, de meting is 48. Eén graad verschil. Alle andere regels komen overeen.
+**b.** (T1) Bij 35 minuten: het model geeft 49, de meting is 48. Eén graad verschil. Alle andere regels zijn gelijk.
 
-**c.** (T2) Met factor 0.2 geeft het model na 60 minuten 24 graden, terwijl de meting 37 is. Factor 0.1 past beter. Of een afwijking van één graad bij 35 minuten acceptabel is, hangt af van wat je met het model wilt weten.
+**c.** (T2) 24 graden (de meting is 37).
+
+**d.** (T2) 0.1. Met 0.2 koelt de thee veel te snel af.
 
 ## Opdracht 6
 
-(I) Open. Een goed antwoord heeft minstens 6 metingen met kamertemperatuur, de berekening daling gedeeld door verschil per stap en een factor met een bandbreedte (bijvoorbeeld tussen 0,08 en 0,12). Als de factoren sterk verschillen per stap, past de regel niet goed: dan klopt een aanname niet (bijvoorbeeld dat de kamer constant is).
+(I) Eigen antwoord. Een goed antwoord heeft minstens 6 metingen en de kamertemperatuur, per stap de daling gedeeld door het verschil, en een factor met een marge (bijvoorbeeld van 0,08 tot 0,12). Verschillen de factoren sterk per stap, dan klopt een aanname niet, bijvoorbeeld dat de kamer even warm blijft.
 
 ## Exit-ticket
 
-1. (T1) Doel 1. 3 : 30 = 0,1. Veelgemaakte antwoorden: 10 (30 : 3, omgekeerd gedeeld) en 27 (verschil min daling).
-2. (R) Doel 2. Toestand: de temperatuur van de thee. Modelregel: de nieuwe temperatuur is de oude temperatuur min de factor keer het verschil met de kamer. Veelgemaakte antwoorden: de kamertemperatuur als toestand, of de factor keer de temperatuur (zonder het verschil met de kamer).
-3. (T1) Doel 3. 50 - 0,2 maal (50 - 20) = 50 - 6 = 44. Veelgemaakte antwoorden: 40 (0,2 keer 50 afgetrokken) en 6 (alleen de daling).
-4. Eigen antwoord, geen label. Gebruik deze antwoorden voor het begin van R1.3.
+1. (T1) Doel 1. 3 : 30 = 0,1. Veelgemaakte antwoorden: 10 (omgekeerd gedeeld) en 27 (verschil min daling).
+2. (R) Doel 2. Toestand: de temperatuur van de thee. Modelregel: de nieuwe temperatuur is de oude min de factor keer het verschil met de kamer. Veelgemaakte antwoorden: de kamertemperatuur als toestand, of de factor keer de temperatuur (zonder het verschil met de kamer).
+3. (T1) Doel 3. 50 − 0,2 × (50 − 20) = 50 − 6 = 44. Veelgemaakte antwoorden: 40 (0,2 × 50 afgetrokken) en 6 (alleen de daling).
+4. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van R1.3.

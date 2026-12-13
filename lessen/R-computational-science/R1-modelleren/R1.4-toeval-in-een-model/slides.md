@@ -172,7 +172,7 @@ Bij klik 3: "Licht 3. 0,764. Groen." Bij klik 4: "Licht 4. 0,255. Kleiner dan ee
 Bij klik 5: "Licht 5. 0,495. Groen."
 Bij klik 6: "Alle lichten gehad. return wachten: de functie geeft 2 terug. Dit was één rit. De volgende rit trekt vijf nieuwe getallen."
 Ik benoem: KANS_ROOD en LICHTEN zijn instellingen; de aanname is dat elk licht rood is met kans een derde en de lichten elkaar niet beïnvloeden.
-Ik benoem: de getallen onder een derde liggen in het donkere stuk. Eén derde van de balk, dus eén derde van de lichten is rood.
+Ik benoem: de getallen onder een derde liggen in het rode stuk. Eén derde van de balk, dus één derde van de lichten is rood.
 -->
 
 ---
@@ -288,9 +288,9 @@ Ik maak de brug naar het zelfstandig werken: "Straks draai je het programma met 
 
 # Draai nu zelf het model
 
-- Opdracht 1 en 2, alle routes
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Iedereen: opdracht 1 en 2
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Havo 3, vwo 4, dan 5
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -303,7 +303,7 @@ Opdracht 2 doe je met z'n tweeën: de bestuurder typt, de navigator denkt mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
 Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 1.
 De computer starten kost een minuut of twee. Opdracht 1 is op papier en kan meteen. Opdracht 2 heeft Python nodig.
 Opdracht 1 en 2 passen in de tijd (4 plus 6 minuten, met 2 minuten opstarten erbij; de timer staat op 11). Opdracht 3 (havo, 6 minuten) en 4 (vwo, 8 minuten) zijn voor wie klaar is of huiswerk.

@@ -4,100 +4,100 @@
     "dia": 3,
     "slug": "geheugen-en-bestanden",
     "titel": "Geheugen en bestanden",
-    "intro": "Een programma onthoudt zijn variabelen alleen zolang het draait. Stopt het programma, dan zijn ze weg. Dit gastenboek bewaart de namen van gasten in een lijst. Je ziet links de code en rechts het geheugen en de uitvoer. Klik op **Volgende** en let op wat er in het geheugen gebeurt als het programma stopt en daarna opnieuw start.",
+    "intro": "Dit gastenboek bewaart de namen in een lijst. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en let op het geheugen als het programma stopt en opnieuw start.",
     "begrippen": [
       {
         "term": "Geheugen",
-        "uitleg": "De plek waar een programma zijn variabelen bewaart terwijl het draait. Zodra het programma stopt, is alles daaruit weg."
+        "uitleg": "Waar een programma zijn variabelen bewaart terwijl het draait. Als het programma stopt, is alles weg."
       },
       {
         "term": "Bestand",
-        "uitleg": "Een stuk tekst dat op de schijf van de computer staat, bijvoorbeeld `gasten.txt`. Het blijft bestaan als het programma stopt."
+        "uitleg": "Tekst die op de schijf van de computer staat, zoals `gasten.txt`. Het blijft bestaan als het programma stopt."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 4. Voorspel eerst: wat staat er in het geheugen als je een stap verder gaat, naar stap 5 (het programma stopt)?",
-        "antwoord": "Niets meer. Alle vakjes zijn weg. Het geheugen is tijdelijk: als het programma stopt, verdwijnt alles wat erin zat."
+        "vraag": "Ga naar stap 4. Wat staat er in het geheugen na stap 5, als het programma stopt? Schrijf eerst je voorspelling op.",
+        "antwoord": "Niets meer. Als het programma stopt, verdwijnt alles uit het geheugen."
       },
       {
-        "vraag": "Ga naar stap 9, het einde van de tweede keer. Wat staat er in de lijst `gasten`? Waar is Sam gebleven?",
-        "antwoord": "In `gasten` staat alleen `[\"Noor\"]`. Sam is weg: het programma begint op regel 1 weer met een lege lijst en weet niets van de vorige keer."
+        "vraag": "Ga naar stap 9. Wat staat er in `gasten`?",
+        "antwoord": "Alleen `[\"Noor\"]`. Het programma begint weer met een lege lijst en weet niets van de vorige keer."
       },
       {
-        "vraag": "Je wilt dat het gastenboek Sam de tweede keer nog kent. Wat moet het programma doen voordat het stopt, en wat bij de start?",
-        "antwoord": "Voordat het stopt moet het de namen opschrijven op een plek die blijft, en bij de start moet het ze teruglezen. Zo'n plek heet een bestand."
+        "vraag": "Wat moet het gastenboek doen om Sam de tweede keer nog te kennen?",
+        "antwoord": "Vóór het stoppen de namen opschrijven op een plek die blijft, en bij de start ze teruglezen. Zo'n plek heet een bestand."
       }
     ],
-    "kern": "Het geheugen van een programma is tijdelijk: alles verdwijnt als het programma stopt. Wat je wilt bewaren, moet je opschrijven op een plek die blijft."
+    "kern": "Het geheugen is tijdelijk: alles verdwijnt als het programma stopt. Wat je wilt bewaren, schrijf je op een plek die blijft."
   },
   {
     "component": "BestandSpoor",
     "dia": 7,
     "slug": "een-bestand-lezen",
     "titel": "Een bestand lezen",
-    "intro": "Een programma kan de tekst uit een bestand lezen, regel voor regel, met een `for`-lus. Hier staat het bestand `gasten.txt` met drie namen. Je ziet de code, de uitvoer en het bestand op de schijf. De regel die gelezen wordt, licht op. Klik op **Volgende** en kijk wat er op het scherm komt.",
+    "intro": "In het bestand `gasten.txt` staan drie namen. De regel die gelezen wordt, licht op. Klik op **Volgende** en kijk wat er op het scherm komt.",
     "begrippen": [
       {
         "term": "Bestand",
-        "uitleg": "Een stuk tekst dat op de schijf van de computer staat, bijvoorbeeld `gasten.txt`. Het blijft bestaan als het programma stopt."
+        "uitleg": "Tekst die op de schijf van de computer staat, zoals `gasten.txt`. Het blijft bestaan als het programma stopt."
       },
       {
         "term": "with open",
-        "uitleg": "Zo opent Python een bestand: `with open(\"gasten.txt\") as bestand:`. In het blok eronder heet het bestand `bestand`. Als het blok klaar is, sluit Python het bestand vanzelf."
+        "uitleg": "Zo open je een bestand: `with open(\"gasten.txt\") as bestand:`. Na het blok sluit Python het bestand vanzelf."
       }
     ],
     "opdrachten": [
       {
         "vraag": "Ga naar stap 3. Wat staat er nu op het scherm?",
-        "antwoord": "`Sam`, en daaronder een lege regel. Het is nog geen verklaring, maar let er alvast op."
+        "antwoord": "`Sam`, met een lege regel eronder. Let daar alvast op."
       },
       {
-        "vraag": "Voorspel eerst: hoeveel regels komen er op het scherm als het programma klaar is, lege regels meegeteld? Klik daarna door naar stap 8.",
-        "antwoord": "Zes: Sam, een lege regel, Noor, een lege regel, Daan, een lege regel. Het bestand heeft maar drie regels, maar bij elke naam komt er een lege regel bij."
+        "vraag": "Hoeveel regels staan er op het scherm als het programma klaar is, lege regels meegeteld? Schrijf eerst je voorspelling op en ga dan naar stap 8.",
+        "antwoord": "Zes: bij elke naam komt er een lege regel bij."
       },
       {
-        "vraag": "Kijk naar het bestand op de schijf. Wat doet `for regel in bestand` bij elke ronde?",
-        "antwoord": "Het pakt de volgende regel van het bestand, net zoals een `for` de volgende waarde uit een lijst pakt. Je ziet de regel oplichten die nu gelezen wordt."
+        "vraag": "Wat doet `for regel in bestand` bij elke ronde?",
+        "antwoord": "Het pakt de volgende regel van het bestand, zoals `for` de volgende waarde uit een lijst pakt."
       },
       {
         "vraag": "Ga naar stap 8. Wat gebeurt er als er geen regels meer zijn?",
-        "antwoord": "Er licht geen regel meer op: de lus is klaar. Daarna gaat het programma het `with`-blok uit en wordt het bestand gesloten."
+        "antwoord": "De lus is klaar. Het programma gaat het blok van `with` uit, en het bestand wordt gesloten."
       }
     ],
-    "kern": "Met `with open(...) as bestand:` open je een bestand, en met een `for`-lus krijg je de regels één voor één. Er komen lege regels op het scherm: waar die vandaan komen, zie je bij het regeleinde."
+    "kern": "Met `with open(...) as bestand:` open je een bestand, en een `for`-lus geeft de regels één voor één. Waar de lege regels vandaan komen, zie je bij het regeleinde."
   },
   {
     "component": "BestandSpoor",
     "dia": 8,
     "slug": "regeleinden-en-strip",
     "titel": "Regeleinden en strip",
-    "intro": "Elke regel die je uit een bestand leest, heeft aan het eind een regeleinde: het teken `\\n`. Je ziet het niet, maar het zit er wel. Met `strip()` haal je het weg. Het bestand heeft drie namen. Je ziet de code, de variabelen en het bestand met de regeleinden zichtbaar. Klik op **Volgende** en kijk wat `regel` en `naam` bevatten.",
+    "intro": "Elke regel uit een bestand eindigt met een regeleinde, `\\n`. Hier zie je de regeleinden in het bestand. Klik op **Volgende** en kijk wat er in `regel` en `naam` zit.",
     "begrippen": [
       {
         "term": "Regeleinde",
-        "uitleg": "Het onzichtbare teken `\\n` aan het eind van een regel tekst: de Enter. Het is één teken."
+        "uitleg": "Het teken `\\n` aan het eind van een regel: de Enter. Je ziet het niet, maar het is één teken."
       },
       {
         "term": "Bestand",
-        "uitleg": "Een stuk tekst dat op de schijf van de computer staat, bijvoorbeeld `gasten.txt`. Het blijft bestaan als het programma stopt."
+        "uitleg": "Tekst die op de schijf van de computer staat, zoals `gasten.txt`. Het blijft bestaan als het programma stopt."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 2. Wat zit er in het vakje `regel`? Uit hoeveel tekens bestaat dat?",
-        "antwoord": "`\"Sam\\n\"`: vier tekens, de S, de a, de m en het regeleinde. `\\n` is één teken: de Enter aan het eind van de regel."
+        "vraag": "Ga naar stap 2. Hoeveel tekens zitten er in `regel`?",
+        "antwoord": "Vier: S, a, m en het regeleinde `\\n`."
       },
       {
-        "vraag": "Ga naar stap 3. Kijk naar beide vakjes. Welke van de twee is veranderd door `strip()`?",
-        "antwoord": "Geen van de twee: `regel` blijft `\"Sam\\n\"`, en er komt een nieuw vakje `naam` met `\"Sam\"` bij. `strip()` verandert de tekst niet, maar geeft een nieuwe tekst terug. Daarom staat er `naam =` voor."
+        "vraag": "Ga naar stap 3. Is `regel` veranderd door `strip()`?",
+        "antwoord": "Nee. `regel` is nog `\"Sam\\n\"`, en `naam` krijgt de nieuwe tekst `\"Sam\"`. Daarom staat er `naam =` voor."
       },
       {
-        "vraag": "Kijk naar de uitvoer na stap 10. Er staan geen lege regels meer tussen de namen, terwijl het bestand nog steeds regeleinden heeft. Hoe kan dat?",
-        "antwoord": "Er wordt nu `naam` geprint, zonder regeleinde. `print` zet zelf één Enter achter wat hij print. Vroeger waren dat er twee: één uit het bestand en één van `print`."
+        "vraag": "Na stap 10 staan er geen lege regels meer tussen de namen. Hoe kan dat?",
+        "antwoord": "Nu wordt `naam` geprint, zonder regeleinde. Alleen `print` zet er nog één Enter achter."
       }
     ],
-    "kern": "Elke regel die je uit een bestand leest, eindigt op een regeleinde (`\\n`). Met `regel.strip()` krijg je de tekst zonder regeleinde terug.",
+    "kern": "Elke regel uit een bestand eindigt op `\\n`. `regel.strip()` geeft de tekst zonder regeleinde terug.",
     "props": {
       "stappen": [
         {
@@ -178,75 +178,75 @@
     "dia": 10,
     "slug": "naar-een-bestand-schrijven",
     "titel": "Naar een bestand schrijven",
-    "intro": "Een programma kan ook tekst naar een bestand schrijven. Wat je schrijft, blijft op de schijf staan, ook als het programma stopt. Je moet zelf het regeleinde `\\n` achter elke regel zetten. Hier schrijft een programma twee namen naar `gasten.txt`. Klik op **Volgende** en kijk hoe het bestand groeit.",
+    "intro": "Dit programma schrijft twee namen naar `gasten.txt`. Het regeleinde zet je er zelf achter. Klik op **Volgende** en kijk hoe het bestand groeit.",
     "begrippen": [
       {
         "term": "Bestand",
-        "uitleg": "Een stuk tekst dat op de schijf van de computer staat, bijvoorbeeld `gasten.txt`. Het blijft bestaan als het programma stopt."
+        "uitleg": "Tekst die op de schijf van de computer staat, zoals `gasten.txt`. Het blijft bestaan als het programma stopt."
       },
       {
         "term": "Regeleinde",
-        "uitleg": "Het onzichtbare teken `\\n` aan het eind van een regel tekst: de Enter. Het is één teken."
+        "uitleg": "Het teken `\\n` aan het eind van een regel: de Enter. Je ziet het niet, maar het is één teken."
       },
       {
         "term": "with open",
-        "uitleg": "Zo opent Python een bestand: `with open(\"gasten.txt\") as bestand:`. In het blok eronder heet het bestand `bestand`. Als het blok klaar is, sluit Python het bestand vanzelf."
+        "uitleg": "Zo open je een bestand: `with open(\"gasten.txt\") as bestand:`. Na het blok sluit Python het bestand vanzelf."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 2. Het bestand bestond nog niet. Wat is er nu mee gebeurd?",
-        "antwoord": "Het is gemaakt, en het is nog leeg. De `\"w\"` in `open` staat voor write: schrijven. Bestaat het bestand niet, dan maakt Python het."
+        "vraag": "Ga naar stap 2. Het bestand bestond nog niet. Wat is ermee gebeurd?",
+        "antwoord": "Python heeft het gemaakt, en het is nog leeg."
       },
       {
-        "vraag": "Vergelijk het bestand na stap 4 en na stap 6. Waarom staat Noor op een nieuwe regel?",
-        "antwoord": "Omdat er achter Sam een `\\n` staat. Dat heb je zelf geschreven met `naam + \"\\n\"`. Anders dan `print` zet `write` zelf geen regeleinde."
+        "vraag": "Waarom staat Noor na stap 6 op een nieuwe regel?",
+        "antwoord": "Omdat er achter Sam een `\\n` staat, van `naam + \"\\n\"`. `write` zet zelf geen regeleinde."
       },
       {
-        "vraag": "Stel dat je `+ \"\\n\"` vergeet. Wat zou er dan in het bestand staan?",
-        "antwoord": "`SamNoor` op één regel: Noor komt direct achter Sam, want er is geen regeleinde tussen."
+        "vraag": "Wat staat er in het bestand als je `+ \"\\n\"` vergeet?",
+        "antwoord": "`SamNoor`, op één regel."
       },
       {
-        "vraag": "Ga naar stap 7. Waar staan Sam en Noor nu: in het geheugen, in het bestand, of allebei? En wat blijft er over als het programma stopt?",
-        "antwoord": "Allebei. Maar als het programma stopt, verdwijnt het geheugen en blijft het bestand op de schijf staan."
+        "vraag": "Ga naar stap 7. Wat blijft er over als het programma stopt: het geheugen of het bestand?",
+        "antwoord": "Het bestand. Het geheugen wordt leeg."
       }
     ],
-    "kern": "Met de modus `\"w\"` open je een bestand om te schrijven, en `bestand.write(tekst)` schrijft precies de tekst die je geeft. Het regeleinde `\\n` zet je er zelf achter."
+    "kern": "Met `\"w\"` open je een bestand om te schrijven. `bestand.write(tekst)` schrijft precies wat je geeft; het regeleinde zet je er zelf achter."
   },
   {
     "component": "BestandSpoor",
     "dia": 11,
     "slug": "schrijfmodus-w-en-a",
     "titel": "Schrijfmodus w en a",
-    "intro": "Bij het openen van een bestand kies je een modus: `\"w\"` (write) of `\"a\"` (append). Ze gedragen zich heel anders als het bestand al tekst bevat. Hier bevat `gasten.txt` al twee namen en schrijft het programma er een derde naam naartoe. Klik op **Volgende** en vergelijk wat er met het bestand gebeurt.",
+    "intro": "In `gasten.txt` staan al twee namen, en het programma schrijft er een derde naam bij. Eerst met `\"w\"`, daarna met `\"a\"`. Klik op **Volgende** en vergelijk.",
     "begrippen": [
       {
         "term": "Bestand",
-        "uitleg": "Een stuk tekst dat op de schijf van de computer staat, bijvoorbeeld `gasten.txt`. Het blijft bestaan als het programma stopt."
+        "uitleg": "Tekst die op de schijf van de computer staat, zoals `gasten.txt`. Het blijft bestaan als het programma stopt."
       },
       {
         "term": "Regeleinde",
-        "uitleg": "Het onzichtbare teken `\\n` aan het eind van een regel tekst: de Enter. Het is één teken."
+        "uitleg": "Het teken `\\n` aan het eind van een regel: de Enter. Je ziet het niet, maar het is één teken."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 1. Wat staat er in het bestand zodra het geopend is met `\"w\"`, nog voordat er iets geschreven is?",
-        "antwoord": "Niets: het bestand is leeg. Met `\"w\"` begin je met een leeg bestand, en wat er stond, is meteen weg."
+        "vraag": "Ga naar stap 1. Wat staat er in het bestand zodra het met `\"w\"` geopend is?",
+        "antwoord": "Niets. Met `\"w\"` is wat er stond meteen weg."
       },
       {
-        "vraag": "Ga naar stap 2. Welke namen staan er nu in het bestand? Kun je Sam en Noor terughalen?",
-        "antwoord": "Alleen Daan. Sam en Noor zijn weg, zonder waarschuwing en zonder prullenbak."
+        "vraag": "Ga naar stap 2. Welke namen staan er nu in het bestand?",
+        "antwoord": "Alleen Daan. Sam en Noor zijn weg, zonder waarschuwing."
       },
       {
-        "vraag": "Ga naar stap 5. Wat is er anders met de modus `\"a\"`?",
-        "antwoord": "Er staan drie namen: Sam, Noor, Daan. Met `\"a\"` (append) blijft staan wat er stond en schrijf je erachter."
+        "vraag": "Ga naar stap 5. Wat is er anders met `\"a\"`?",
+        "antwoord": "Er staan drie namen: Sam, Noor en Daan. Daan komt erachter."
       },
       {
-        "vraag": "Welke modus kies je voor een gastenboek waar elke gast er één bij krijgt? En welke voor een bestand met alleen de laatste highscore?",
-        "antwoord": "Het gastenboek: `\"a\"`, zodat de oude namen blijven staan. De highscore: `\"w\"`, want je wilt de oude waarde juist vervangen."
+        "vraag": "Welke modus kies je voor een gastenboek? En welke voor de laatste highscore?",
+        "antwoord": "Het gastenboek: `\"a\"`, zodat de oude namen blijven. De highscore: `\"w\"`, want de oude waarde moet weg."
       }
     ],
-    "kern": "`\"w\"` maakt het bestand eerst leeg en begint opnieuw. `\"a\"` laat staan wat er staat en schrijft erachter."
+    "kern": "`\"w\"` maakt het bestand eerst leeg. `\"a\"` laat staan wat er staat en schrijft erachter."
   }
 ]

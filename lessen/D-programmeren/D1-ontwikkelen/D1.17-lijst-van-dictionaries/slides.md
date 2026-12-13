@@ -51,10 +51,10 @@ Tweede vraag, mondeling, uit S.2: "De robot voert herhaal 3 keer: vooruit, draai
   { naam: 'Yara', klas: '4B', cijfer: '7.0' },
 ] }]" />
 
-Werkblad, opdracht Ontdekken. In tweetallen, drie minuten.
+Werkblad opdracht 1. In tweetallen, drie minuten.
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). De kaarten staan ook bovenaan het werkblad. Tweetallen maken a, b en c met de hand en schrijven bij d hun idee op.
+ONTDEKKEN (0:03 tot 0:08). De kaarten staan ook bovenaan het werkblad. Tweetallen maken opdracht 1a, 1b en 1c met de hand en schrijven bij 1d hun idee op.
 a) Het cijfer op de derde kaart. b) De namen van iedereen in 4B. c) Het gemiddelde cijfer.
 Ik zeg niets over Python. Ik loop rond en luister hoe ze zoeken.
 Na drie minuten bespreek ik alleen het hoe: "Wat deed je bij a, in welke volgorde?" Eerst de derde kaart pakken, dan op die kaart het cijfer lezen. "En bij b?" Elke kaart langs, kijken naar de klas, de naam opschrijven als het klopt.
@@ -89,7 +89,7 @@ leerlingen = [
 </div>
 
 <!--
-ONTDEKKEN (0:08 tot 0:10). Vraag d van het werkblad.
+ONTDEKKEN (0:08 tot 0:10). Opdracht 1d van het werkblad.
 Voor klik 1: "Eén kaart heeft drie gegevens met elk een naam. Welke structuur ken je daarvoor?" Een dictionary, net als de speler van de ophaalvraag.
 Klik 1: één kaart als dictionary. De sleutels zijn de eigenschappen: naam, klas, cijfer.
 Voor klik 2: "Nu heb je er vier. Of dertig. Hoe bewaar je veel waarden onder één naam?" Een lijst.
@@ -274,7 +274,7 @@ CONTROLE 2 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: de lus gaat vier kaarten langs, twee keer is de klas 4A, dus twee keer komt er 1 bij. Dit is het telrecept uit D1.14.
 Wie B kiest, telt alle kaarten en ziet de if niet. Wie C kiest, telt de cijfers van 4A op: er staat + 1, niet + leerling["cijfer"].
 Wie D kiest, denkt dat de lus namen print zoals op de vorige slide. De enige print staat buiten de lus.
-Vervolgvraag, mondeling: "Wat moet ik veranderen om de cijfers van 4A op te tellen?" totaal + leerling["cijfer"]. Dat komt terug in opdracht 1c.
+Vervolgvraag, mondeling: "Wat moet ik veranderen om de cijfers van 4A op te tellen?" totaal + leerling["cijfer"]. Dat komt terug in opdracht 2c.
 Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kolommen leerling["naam"], leerling["klas"] en totaal.
 -->
 
@@ -351,7 +351,7 @@ clicks: 1
 
 # Samen: lezen, lopen, rekenen
 
-Werkblad opdracht 1, met de vier kaarten bovenaan je werkblad.
+Werkblad opdracht 2, met de lijst `leerlingen` van je werkblad.
 
 ```python
 totaal = 0
@@ -362,28 +362,28 @@ print(totaal / len(leerlingen))
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 1c: schrijf de uitvoer op je wisbordje.
+Opdracht 2c: schrijf de uitvoer op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die bovenaan het werkblad staat (vier kaarten, Daan heeft 5.5).
-1a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
-1b: de lus met cijfer >= 7, in tweetallen (wij doen). Uitvoer: Noor 4B en Yara 4B.
-1c is het programma op deze slide: alleen (jij doet). Dit is vraag c van het ontdekken. Dan klikken en op het wisbordje: de uitvoer.
+2a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
+2b: de lus met cijfer >= 7, in tweetallen (wij doen). Uitvoer: Noor 4B en Yara 4B.
+2c is het programma op deze slide: alleen (jij doet). Dit is vraag 1c van het ontdekken. Dan klikken en op het wisbordje: de uitvoer.
 Goed: 6.75. Het totaal is 27.0, gedeeld door 4 kaarten.
 Wie 27.0 schrijft, vergeet de laatste regel. Wie 9.0 schrijft, deelt door 3: het aantal sleutels in plaats van het aantal kaarten. Wie vier getallen schrijft, denkt dat de print in de lus staat.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord met een spoortabel. Pas daarna gaat de klas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met een spoortabel. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, dan 3a en 3b
-- Vwo: opdracht 3, dan 5a en 5b
+- Havo: opdracht 3, dan 4a en 4b
+- Vwo: opdracht 4a en 4b, dan 5a en 5b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -395,11 +395,11 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 2 en 4 goed gingen.
-Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 3 en 5a zijn op papier. Opdracht 4 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 2 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5c en 6.
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
+Wie bij controle 2 of 4 fout had, werkt eerst met mij aan opdracht 3a of 4a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Huiswerk havo, ongeveer 20 minuten: 4c tot en met 4f. Huiswerk vwo, ongeveer 30 minuten: 4d tot en met 4f, 5c tot en met 5e, en 6.
 -->
 
 ---

@@ -147,8 +147,8 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. log₂ n is de langzaamste groei, 2ⁿ de snelste.
-A: de leerling zet n² vóór log₂ n. Ik wijs naar de ladder: de balk van log₂ n blijft het kortst. B: de leerling zet 2ⁿ en log₂ n op de verkeerde plek, vaak omdat "log" onbekend voelt. D: de leerling zet 2ⁿ vóór n²: bij n = 10 lijken ze gelijk (1024 tegen 100), maar bij n = 100 niet.
-Heeft minder dan 80% het goed, dan ga ik terug naar slide 9 en vraag ik per klasse: "Hoeveel cijfers heeft het getal bij n = 1000?"
+A: de leerling zet n² vóór log₂ n. Ik wijs naar de ladder: de balk van log₂ n blijft het kortst. B: de leerling zet 2ⁿ en log₂ n op de verkeerde plek, vaak omdat "log" onbekend voelt. D: de leerling zet 2ⁿ vóór n²: bij n = 4 zijn ze gelijk (16), maar bij n = 100 niet.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en vraag ik per klasse: "Hoeveel cijfers heeft het getal bij n = 1000?"
 -->
 
 ---
@@ -230,7 +230,7 @@ UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: de vaste factor telt bij kleine 
 n = 10: X doet 10 000, Y doet 100: Y wint. n = 100: Y. n = 1000: allebei een miljoen, gelijk. n = 10 000: X wint, 10 miljoen tegen 100 miljoen. n = 1 miljoen: X wint, een miljard tegen een biljoen.
 Ik zeg waarop de klas let: wie de minste stappen heeft. Een leerling verklaart waarom de winnaar na n = 1000 wisselt. Het getal n waarbij ze evenveel stappen doen, noem ik het kruispunt.
 Ik zeg: "Y lijkt beter tot n = 1000. Daarna wint X, en het verschil wordt steeds groter. Kies je op een tabel met alleen kleine n, dan kies je verkeerd." Dit is de misconceptie van G1.1 (kleine getallen in de tabel).
-Wat er niet bij komt: formele O-notatie. Vwo kent die uit B1.10 en past hem toe in opdracht 5.
+Wat er niet bij komt: formele O-notatie. Vwo kent die uit B1.10.
 -->
 
 ---
@@ -258,16 +258,16 @@ layout: default
 
 Opdracht 1: het grootste n. Schrijf je antwoord op en laat het zien.
 
-1. n² met 10⁶ stappen
-2. n² met 10¹⁰ stappen
-3. 2ⁿ met 10¹² stappen
+- **a.** n² stappen, hoogstens 10⁶
+- **b.** n² stappen, hoogstens 10¹⁰
+- **c.** 2ⁿ stappen, hoogstens 10¹²
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1. Eén voor één: ik doe, wij doen, jij doet. Antwoorden: 1000; 100 000; 39.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1. 1a doe ik voor, 1b doen we samen, 1c doet iedereen alleen. Antwoorden: 1000; 100 000; 39.
 Ik doe 1a: "n² is een miljoen, dus n is de wortel: 1000."
 Wij doen 1b: "n² is 10¹⁰: de wortel van 10¹⁰ is 10⁵, dus 100 000." Daarna schrijft iedereen het antwoord op 1c op het wisbordje en houdt het op mijn teken omhoog: 2ⁿ met 10¹² stappen. 2⁴⁰ = 1 099 511 627 776 is net te veel, dus 39. Goed: 39.
 Wie 40 zegt, neemt 2⁴⁰ als "ongeveer 10¹²", maar dat ligt net erboven. Wie 12 of 100 zegt, deelt of neemt de macht van 10. Wie 10⁶ zegt, gebruikt n² in plaats van 2ⁿ.
-Heeft minder dan 80% het goed, dan doen we opdracht 1c nog een keer, nu met de verdubbelrij 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰. Het zelfstandig werken wordt dan korter (alleen opdracht 1 en 2).
+Heeft minder dan 80% het goed, dan doen we opdracht 1c nog een keer, nu met de verdubbelrij 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰. Het zelfstandig werken wordt dan korter (alleen opdracht 2).
 -->
 
 ---
@@ -276,22 +276,22 @@ layout: default
 
 # Welke opdrachten maak je zelf?
 
-- Havo: 2, 3a, 3b, 4
-- Vwo: 2, 4, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2, 3a, 3b, 4a en 4b
+- Vwo: opdracht 2, 4a, 4b en 5a tot en met 5c
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? 3c of 6. Ik kijk mee.
+Klaar? Havo 3c, vwo 5d. De rest maak je thuis.
 
 </div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46, 12 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3c of 6). Alles op papier met rekenmachine. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk havo: opdracht 3c, 4c en 6 (Python, 15 minuten). Huiswerk vwo: opdracht 4c, 5c en 6.
+ZELFSTANDIG WERKEN (0:34 tot 0:46, 12 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Huiswerk is de rest: havo opdracht 3c, 3d, 4c en 6; vwo opdracht 4c, 5d tot en met 5f en 6. Voor opdracht 6 is een computer nodig.
 -->
 
 ---

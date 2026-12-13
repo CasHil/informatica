@@ -270,9 +270,9 @@ Alleen: welk proces is "het bericht gaat naar de spammap"? Schrijf het op je wis
 
 <!--
 BEGELEIDE INOEFENING (0:33 tot 0:38). Opdracht 1: het spamfilter, vier vakken invullen.
-Waarnemen doe ik voor op het bord (het lezen van de woorden). Leren doen we samen in tweetallen. Redeneren doet iedereen alleen. Dan klik ik en vraag ik op het wisbordje: welk proces is "naar de spammap"? Antwoord: handelen (D).
+Waarnemen doe ik voor op het bord (het lezen van de woorden). Leren doen we samen in tweetallen. Redeneren doet iedereen alleen. Dan klik ik en vraag ik op het wisbordje: welk proces is "naar de spammap"? Antwoord: handelen.
 CONTROLE 4 (0:37): wie dit kan, mag door naar zelfstandig werken.
-Heeft minder dan 80% het goed, dan doe ik opdracht 1 handelen klassikaal en vullen we de laatste vakken samen in voordat ik de klas loslaat.
+Heeft minder dan 80% het goed, dan doe ik handelen van opdracht 1 klassikaal en vullen we de laatste vakken samen in voordat ik de klas loslaat.
 -->
 
 ---
@@ -282,7 +282,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1 handelen klassikaal en vull
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 4
 - De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -294,9 +294,9 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:45). Begin pas als controle 1 tot 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
 Wie bij controle 1 tot 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (3 min); 4c is huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
+Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a tot en met 4c (3 min); 4d is huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
 -->
 
 ---

@@ -2,11 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
-
-Dit heb je nodig:
+Deze tabel heb je bij alle opdrachten nodig.
 
 | type | wat het is | voorbeelden | omzetten |
 | --- | --- | --- | --- |
@@ -16,11 +12,11 @@ Dit heb je nodig:
 
 `input()` geeft altijd tekst terug, ook als de gebruiker cijfers typt.
 
-## Opdracht 1: samen, wat zit er in de vakjes?
+## Opdracht 1: wat zit er in de vakjes?
 
-Bij alle drie de programma's typt de gebruiker **8**. Schrijf op wat er na elke regel in het vakje zit. Tekst schrijf je met aanhalingstekens (`"8"`), een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg.
+Bij alle drie de programma's typt de gebruiker **8**. Vul in wat er na elke regel in de vakjes zit. Schrijf tekst met aanhalingstekens (`"8"`) en een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg.
 
-**a.** (traceren) Dit programma doen we samen.
+**a.** Dit programma doen we samen.
 
 ```python
 x = input("Getal? ")
@@ -35,7 +31,7 @@ print(y)
 
 Op het scherm komt: ........................
 
-**b.** (traceren) In tweetallen.
+**b.** Dit programma doe je met je buur.
 
 ```python
 x = input("Getal? ")
@@ -52,7 +48,7 @@ print(y)
 
 Op het scherm komt: ........................
 
-**c.** (traceren) Alleen.
+**c.** Dit programma doe je alleen.
 
 ```python
 x = input("Getal? ")
@@ -71,9 +67,9 @@ print(x, y)
 
 Op het scherm komt: ........................
 
-## Opdracht 2: welk type? (havo)
+## Opdracht 2: welk type is het? (havo)
 
-(traceren) Schrijf bij elke waarde het type: `str`, `int` of `float`.
+Schrijf bij elke waarde het type: `str`, `int` of `float`.
 
 | waarde | type |
 | --- | --- |
@@ -86,9 +82,9 @@ Op het scherm komt: ........................
 | `"4.2"` | |
 | `input("Getal? ")` als de gebruiker 42 typt | |
 
-## Opdracht 3: volgend jaar (havo en vwo)
+## Opdracht 3: hoe oud ben je volgend jaar?
 
-Schrijf een programma dat eerst je naam vraagt en daarna je leeftijd. Het programma zegt daarna hoe oud je volgend jaar bent. Zo ziet het eruit als Sam van 15 het gebruikt:
+Schrijf een programma dat eerst je naam vraagt en daarna je leeftijd. Daarna zegt het hoe oud je volgend jaar bent. Zo ziet het eruit bij Sam van 15:
 
 ```text
 Hoe heet je? Sam
@@ -97,19 +93,15 @@ Hoi Sam
 Volgend jaar ben je 16
 ```
 
-**a.** (uitleggen) Welke van de twee antwoorden moet je omzetten in een getal? Waarom de andere niet?
+**a.** Welk van de twee antwoorden moet je omzetten in een getal? En waarom het andere niet?
 
-**b.** (schrijven) Schrijf het programma en test het met je eigen naam en leeftijd.
+> **Tip.** De leeftijd vragen en omzetten kan in twee regels, of in één: `leeftijd = int(input("Hoe oud ben je? "))`
 
-Hulp: de leeftijd vragen en omzetten kan in twee regels, of in één:
+**b.** Schrijf het programma en test het met je eigen naam en leeftijd.
 
-```python
-leeftijd = int(input("Hoe oud ben je? "))
-```
+**c.** Test het nog een keer en typ bij de leeftijd `vijftien`. Schrijf de laatste regel van de foutmelding over.
 
-**c.** (traceren) Test nog een keer, maar typ nu bij de leeftijd `vijftien`. Wat gebeurt er? Schrijf de laatste regel van de foutmelding over.
-
-## Opdracht 4: spoor de fout op (havo en vwo)
+## Opdracht 4: spoor de fout op
 
 Yara krijgt bij een spel 10 bonuspunten. Dit programma moet het totaal uitrekenen:
 
@@ -120,17 +112,19 @@ totaal = punten + bonus
 print("Totaal:", totaal)
 ```
 
-**a.** (traceren) Typ het programma over en test het met 25 punten. Op welke regel stopt het programma? Schrijf de laatste regel van de foutmelding over.
+**a.** Typ het programma over en test het met 25 punten. Op welke regel stopt het?
 
-**b.** (uitleggen) Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
+**b.** Schrijf de laatste regel van de foutmelding over.
 
-**c.** (schrijven) Verbeter het programma. Wat komt er nu op het scherm bij 25 punten?
+**c.** Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
 
-**d.** (traceren) Daan lost het anders op: hij verandert regel 2 in `bonus = "10"`. De foutmelding is weg. Wat komt er nu op het scherm bij 25 punten? Is het programma daarmee goed?
+**d.** Verbeter het programma. Wat komt er nu op het scherm bij 25 punten?
 
-## Opdracht 5: de randen opzoeken (vwo)
+**e.** Daan lost het anders op: hij verandert regel 2 in `bonus = "10"`. De foutmelding is weg. Wat komt er nu op het scherm bij 25 punten? Is het programma daarmee goed?
 
-**a.** (traceren) Voorspel eerst, zonder de computer. Wat is de uitkomst, of krijg je een foutmelding?
+## Opdracht 5: zoek de grenzen van int() en float() op (vwo)
+
+**a.** Voorspel eerst, zonder computer: wat is de uitkomst, of krijg je een foutmelding? Test daarna elke regel met `print(...)` eromheen en vul de laatste kolom in.
 
 | code | jouw voorspelling | wat Python doet |
 | --- | --- | --- |
@@ -143,17 +137,15 @@ print("Totaal:", totaal)
 | `float("2,5")` | | |
 | `str(3) + str(4)` | | |
 
-Test daarna elke regel met `print(...)` eromheen en vul de laatste kolom in.
+**b.** Bij `"5" + 3` krijg je een TypeError, bij `int("vijf")` een ValueError. Wat is er bij de eerste mis, en wat bij de tweede?
 
-**b.** (uitleggen) Bij `"5" + 3` krijg je een TypeError. Bij `int("vijf")` krijg je een ValueError. Leg het verschil uit: wat is er bij de eerste mis, en wat bij de tweede?
+**c.** `int(2.9)` geeft geen 3. Wat doet `int()` dus met een kommagetal?
 
-**c.** (uitleggen) `int(2.9)` geeft geen 3. Wat doet `int()` dus met een kommagetal?
+**d.** Een webwinkel vraagt om een aantal en jij typt `2 stuks`. Wat gebeurt er als de programmeur `int()` gebruikt? En wat zou een goed programma moeten doen? Je hoeft het niet te programmeren.
 
-**d.** (uitleggen) Een webwinkel vraagt je om een aantal en jij typt `2 stuks`. Wat gebeurt er als de programmeur `int()` gebruikt? Wat zou een goed programma moeten doen? Je hoeft het niet te programmeren.
+## Opdracht 6: maak een kassa
 
-## Opdracht 6: de kassa (huiswerk)
-
-Schrijf een programma dat twee prijzen vraagt en het totaal laat zien. Prijzen zijn kommagetallen: de gebruiker typt een punt, geen komma.
+Schrijf een programma dat twee prijzen vraagt en het totaal laat zien. De gebruiker typt een punt, geen komma.
 
 ```text
 Eerste prijs? 2.50
@@ -161,13 +153,13 @@ Tweede prijs? 1.25
 Samen: 3.75
 ```
 
-**a.** (schrijven) Schrijf het programma en test het met 2.50 en 1.25.
+**a.** Schrijf het programma en test het met 2.50 en 1.25.
 
-**b.** (uitleggen) Test het met 3 en 4. Wat komt er op het scherm? Leg uit waarom er `.0` achter staat.
+**b.** Test het met 3 en 4. Waarom staat er `.0` achter het totaal?
 
-**c.** (traceren) Wat komt er op het scherm als je `float()` vergeet en 2.50 en 1.25 typt?
+**c.** Wat komt er op het scherm als je `float()` vergeet en 2.50 en 1.25 typt?
 
-## Opdracht 7: extra, plakken met str()
+## Opdracht 7: plak tekst aan elkaar met str() (extra)
 
 Met een komma zet `print` een spatie tussen de stukken. Soms wil je dat niet.
 
@@ -177,8 +169,10 @@ leeftijd = 15
 print("Gebruikersnaam:", naam + leeftijd)
 ```
 
-**a.** (uitleggen) Dit programma stopt met een foutmelding. Waarom?
+**a.** Dit programma stopt met een foutmelding. Waarom?
 
-**b.** (schrijven) Verbeter het met `str()`, zodat er `Gebruikersnaam: Noor15` op het scherm komt.
+**b.** Verbeter het met `str()`, zodat er `Gebruikersnaam: Noor15` op het scherm komt.
 
-**c.** (schrijven) Pas het programma aan zodat het de naam en het geboortejaar vraagt en een gebruikersnaam maakt zoals `Noor2010`. Moet je het geboortejaar nu omzetten? Leg uit.
+**c.** Pas het programma aan: het vraagt de naam en het geboortejaar, en maakt een gebruikersnaam zoals `Noor2010`.
+
+**d.** Moest je het geboortejaar bij c omzetten? Leg uit waarom wel of niet.

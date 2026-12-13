@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "de-wet-van-fitts",
     "titel": "De wet van Fitts",
-    "intro": "De **wet van Fitts** zegt hoe lang je nodig hebt om een doel met je muis of vinger te raken, zoals een knop: hoe verder weg en hoe kleiner, hoe langer het duurt. Het bolletje links is je muis. De gele balk is het doel. Met de twee schuifjes verander je de afstand **D** en de breedte **W** van het doel, allebei in millimeter. Eronder zie je hoe moeilijk het doel is en hoe lang het ongeveer duurt. Dat zijn voorbeeldwaarden: echte tijden hangen van het apparaat en de persoon af.",
+    "intro": "Het bolletje links is je muis, de gele balk het doel. Met de schuifjes verander je de afstand **D** en de breedte **W** van het doel, in mm. Eronder zie je hoe moeilijk het doel is en hoe lang het ongeveer duurt.",
     "begrippen": [
       {
         "term": "D : W",
@@ -30,16 +30,16 @@
       },
       {
         "vraag": "Klik op de knop **Doel aan de rand: uit**, zodat er **aan** staat, en zet D = 120. Hoe snel is het nu?",
-        "antwoord": "De tijd wordt 0,18 s, veel sneller dan voorheen. De cursor stopt aan de rand van het scherm, dus je kunt niet te ver schieten. Het doel telt dan als heel breed (200 mm). Daarom zijn knoppen in een hoek of aan de rand zo snel te raken."
+        "antwoord": "De tijd wordt 0,18 s. De cursor stopt aan de rand, dus je kunt niet te ver schieten en het doel telt als heel breed (200 mm). Daarom zijn knoppen aan de rand zo snel te raken."
       }
     ],
-    "kern": "Hoe groter het doel en hoe dichterbij, hoe sneller je het raakt. Het gaat om de verhouding afstand gedeeld door breedte (D : W). Een doel aan de rand van het scherm is bijna oneindig breed."
+    "kern": "Hoe groter het doel en hoe dichterbij, hoe sneller je het raakt: het gaat om de verhouding D : W. Een doel aan de rand van het scherm is bijna oneindig breed."
   },
   {
     "component": "Beslis",
     "slug": "twee-knoppen-vergelijken",
     "titel": "Twee knoppen vergelijken",
-    "intro": "Met de wet van Fitts kun je voor je iets bouwt uitrekenen welke knop sneller te raken is: hoe verder weg en hoe kleiner, hoe langer het duurt. Hier staan twee ontwerpen voor een knop **Opslaan**, A en B, op schaal. De muis staat links. Voorspel eerst welke knop sneller te raken is. Klik dan op **Volgende** en volg de berekening.",
+    "intro": "Hier staan twee ontwerpen voor een knop **Opslaan**, A en B, op schaal. De muis staat links. Voorspel welke knop sneller te raken is, klik dan op **Volgende** en volg de berekening.",
     "begrippen": [
       {
         "term": "D en W",
@@ -76,13 +76,13 @@
         "antwoord": "A kost 0,26 s en B 0,52 s: twee keer zoveel. Dat geldt bij elke klik, voor elke gebruiker."
       }
     ],
-    "kern": "Je kunt voor je het bouwt voorspellen welk ontwerp sneller werkt: reken D : W uit. Een groter getal is een moeilijker doel."
+    "kern": "Reken D : W uit en je weet vooraf welk ontwerp sneller werkt. Een groter getal is een moeilijker doel."
   },
   {
     "component": "Hick",
     "slug": "de-wet-van-hick",
     "titel": "De wet van Hick",
-    "intro": "De **wet van Hick** zegt hoe lang je nodig hebt om te kiezen: hoe meer opties je hebt, hoe langer het duurt. Elke balk is de tijd die je ongeveer nodig hebt om te kiezen uit een aantal opties. Onder de balk staat dat aantal. Klik op **Volgende**: er komt steeds een balk bij, met twee keer zoveel opties als de vorige. Voorspel eerst hoe hoog de volgende balk wordt. De tijden zijn voorbeeldwaarden.",
+    "intro": "Elke balk is de tijd om te kiezen uit het aantal opties eronder. Klik op **Volgende**: de nieuwe balk heeft steeds twee keer zoveel opties. Voorspel eerst hoe hoog hij wordt.",
     "begrippen": [
       {
         "term": "Optie",
@@ -101,7 +101,7 @@
     "opdrachten": [
       {
         "vraag": "Kijk naar de eerste vier balken (2, 4, 8 en 16 opties). Hoeveel tijd komt er bij elke verdubbeling bij?",
-        "antwoord": "Steeds 0,15 s: 0,35 s, 0,50 s, 0,65 s, 0,80 s. De tijd groeit dus niet twee keer zo snel, maar met een vast stukje."
+        "antwoord": "Steeds 0,15 s: 0,35 s, 0,50 s, 0,65 s, 0,80 s. De tijd groeit met een vast stukje, niet twee keer zo snel."
       },
       {
         "vraag": "Ga naar het eind. Hoeveel opties heb je bij de laatste balk, en hoeveel keer zo lang duurt kiezen vergeleken met 2 opties?",
@@ -109,7 +109,7 @@
       },
       {
         "vraag": "Een menu heeft 16 opties. Je haalt de helft weg, dus 8 over. Hoeveel tijd win je ongeveer?",
-        "antwoord": "0,15 s: van 0,80 s naar 0,65 s. Halveer je het aantal opties, dan win je steeds één vast stukje tijd, en dat is niet veel."
+        "antwoord": "0,15 s: van 0,80 s naar 0,65 s. Halveer je het aantal opties, dan win je steeds één vast stukje tijd."
       }
     ],
     "kern": "Elke verdubbeling van het aantal opties kost een vast stukje tijd extra. De keuzetijd groeit dus langzaam, maar opties kosten altijd tijd."
@@ -119,7 +119,7 @@
     "dia": 4,
     "slug": "tikproef-breedte-en-afstand",
     "titel": "Breedte en afstand van een doel",
-    "intro": "Hoe snel je een knop raakt, hangt af van hoe groot hij is en hoe ver hij weg staat. Bij een tikproef tik je tien seconden lang om en om met een pen op twee vlakken en tel je de tikken in de vlakken. Er zijn vier borden: bord 1 heeft brede vlakken (30 mm) dicht bij elkaar (60 mm tussen de middens), bord 2 smalle vlakken (5 mm) dichtbij, bord 3 brede vlakken ver uit elkaar (180 mm) en bord 4 smalle vlakken ver uit elkaar. Je ziet hier de uitslagen als balken. Klik op **Voorbeeld** voor verzonnen uitslagen, of vul bij elk bord zelf het gemiddelde in.",
+    "intro": "Bij een tikproef tik je tien seconden om en om op twee vlakken: breed (30 mm) of smal (5 mm), dichtbij (60 mm) of ver (180 mm). Klik op **Voorbeeld** voor de uitslagen van een klas, of vul per bord zelf het gemiddelde in.",
     "opdrachten": [
       {
         "vraag": "Klik op **Voorbeeld**. Welk bord geeft de meeste tikken en welk de minste?",

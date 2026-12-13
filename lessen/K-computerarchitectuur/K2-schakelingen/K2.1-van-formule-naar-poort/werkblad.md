@@ -2,26 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-1 betekent aan (stroom), 0 betekent uit. Rijen in de volgorde van tellen: 00, 01, 10, 11.
+1 betekent aan (stroom), 0 betekent uit. Zet de rijen altijd in de volgorde van binair tellen: 00, 01, 10, 11.
 
 ## Opdracht 1: schakelaars en een lamp
 
-Voorspel eerst, controleer daarna op het scherm.
+Voorspel eerst wanneer de lamp brandt. Je docent test daarna alle standen.
 
-**a.** Twee schakelaars achter elkaar (in serie).
-
-| A | B | lamp |
-| --- | --- | --- |
-| 0 | 0 | |
-| 0 | 1 | |
-| 1 | 0 | |
-| 1 | 1 | |
-
-Welke operator is dit? ........
-
-**b.** Twee schakelaars naast elkaar (parallel).
+**a.** Twee schakelaars staan achter elkaar (in serie). Vul de tabel in.
 
 | A | B | lamp |
 | --- | --- | --- |
@@ -30,23 +17,34 @@ Welke operator is dit? ........
 | 1 | 0 | |
 | 1 | 1 | |
 
-Welke operator is dit? ........
+**b.** Welke operator is dit? ........
 
-## Opdracht 2: van formule naar schakeling (samen)
+**c.** Twee schakelaars staan naast elkaar (parallel). Vul de tabel in.
 
-Teken op ruitjespapier. Elke operator wordt één poort. Elke letter is een schakelaar.
+| A | B | lamp |
+| --- | --- | --- |
+| 0 | 0 | |
+| 0 | 1 | |
+| 1 | 0 | |
+| 1 | 1 | |
 
-Poorten: AND heeft een rechte rug en twee ingangen. OR heeft een gebogen rug en twee ingangen. NOT is een driehoek met een rondje en heeft één ingang.
+**d.** Welke operator is dit? ........
 
-**a.** (ik doe) `NOT (A AND B)`
+## Opdracht 2: teken de schakeling
 
-**b.** (wij doen) `A OR NOT B`
+> **De poorten.** AND heeft een rechte rug en twee ingangen. OR heeft een gebogen rug en twee ingangen. NOT is een driehoek met een rondje en heeft één ingang.
 
-**c.** (jij doet) `A AND (B OR NOT C)`
+Elke operator wordt één poort, elke letter een schakelaar. Teken op ruitjespapier.
 
-## Opdracht 3: een schakeling doorrekenen (havo)
+**a.** `NOT (A AND B)`
 
-De schakeling heeft drie schakelaars en drie poorten:
+**b.** `A OR NOT B`
+
+**c.** `A AND (B OR NOT C)`
+
+## Opdracht 3: reken de schakeling door (havo)
+
+De schakeling heeft drie schakelaars en drie poorten. De lamp zit aan de uitgang van poort 3.
 
 | Poort | Soort | Ingang 1 | Ingang 2 |
 | --- | --- | --- | --- |
@@ -54,7 +52,7 @@ De schakeling heeft drie schakelaars en drie poorten:
 | 2 | NOT | C | |
 | 3 | OR | uitgang poort 1 | uitgang poort 2 |
 
-De lamp zit aan de uitgang van poort 3. Vul de tabel in voor alle acht standen. Reken van links naar rechts.
+**a.** Vul de tabel in. Reken van links naar rechts.
 
 | A | B | C | poort 1 | poort 2 | lamp |
 | --- | --- | --- | --- | --- | --- |
@@ -67,11 +65,11 @@ De lamp zit aan de uitgang van poort 3. Vul de tabel in voor alle acht standen. 
 | 1 | 1 | 0 | | | |
 | 1 | 1 | 1 | | | |
 
-Welke formule hoort bij deze schakeling? ......................................
+**b.** Welke formule hoort bij deze schakeling?
 
 ## Opdracht 4: van schakeling naar formule
 
-**a.** Een schakeling met vier poorten:
+**Schakeling 1.** De lamp zit aan poort 4.
 
 | Poort | Soort | Ingang 1 | Ingang 2 |
 | --- | --- | --- | --- |
@@ -80,9 +78,13 @@ Welke formule hoort bij deze schakeling? ......................................
 | 3 | AND | uitgang poort 1 | uitgang poort 2 |
 | 4 | NOT | uitgang poort 3 | |
 
-De lamp zit aan poort 4. Schrijf de formule. Hoe kun je die korter schrijven met K1.2? Hoeveel poorten heeft de korte schakeling?
+**a.** Schrijf de formule op.
 
-**b.** Een schakeling met vier poorten:
+**b.** Schrijf de formule korter met de regels uit K1.2.
+
+**c.** Hoeveel poorten heeft de schakeling van je korte formule?
+
+**Schakeling 2.** De lamp zit aan poort 4.
 
 | Poort | Soort | Ingang 1 | Ingang 2 |
 | --- | --- | --- | --- |
@@ -91,29 +93,70 @@ De lamp zit aan poort 4. Schrijf de formule. Hoe kun je die korter schrijven met
 | 3 | NOT | uitgang poort 2 | |
 | 4 | AND | uitgang poort 1 | uitgang poort 3 |
 
-De lamp zit aan poort 4. Schrijf de formule en maak de tabel van de lamp (rijen 00, 01, 10, 11). Wanneer brandt de lamp, in gewone woorden?
+**d.** Schrijf de formule op.
+
+**e.** Vul de tabel in.
+
+| A | B | lamp |
+| --- | --- | --- |
+| 0 | 0 | |
+| 0 | 1 | |
+| 1 | 0 | |
+| 1 | 1 | |
+
+**f.** Wanneer brandt de lamp? Zeg het in gewone woorden.
 
 ## Opdracht 5: van woorden naar schakeling
 
-**a.** De lamp brandt als knop C is ingedrukt, of als knop A en knop B allebei zijn ingedrukt. Schrijf de formule en teken de schakeling. Test: A = 1, B = 1, C = 0.
+De lamp brandt als knop C is ingedrukt, of als knop A en knop B allebei zijn ingedrukt.
 
-**b.** (vwo) De sirene gaat af als de deur open is (A) en niet allebei de sleutels (B en C) zijn gebruikt. Schrijf de formule, teken de schakeling en maak de tabel met acht rijen.
+**a.** Schrijf de formule op.
 
-## Opdracht 6: NAND (vwo, havo extra)
+**b.** Teken de schakeling.
 
-Een **NAND**-poort is een AND-poort met een NOT erachter. Zijn symbool is een AND met een rondje. NAND is 0 als A en B allebei 1 zijn, anders 1.
+**c.** Brandt de lamp bij A = 1, B = 1 en C = 0? Reken het na met je schakeling.
 
-**a.** Maak de tabel van NAND voor de rijen 00, 01, 10, 11.
+De sirene gaat af als de deur open is (A) en niet allebei de sleutels (B en C) zijn gebruikt.
 
-**b.** Wat doet een NAND als je beide ingangen aan dezelfde schakelaar A zet? Welke poort heb je dan gemaakt?
+**d.** (vwo) Schrijf de formule op.
 
-**c.** Maak A AND B met alleen NAND-poorten. Hint: NAND van A en B, en dan nog een keer omdraaien met wat je bij b ontdekte.
+**e.** (vwo) Teken de schakeling.
 
-**d.** Maak A OR B met alleen NAND-poorten. Hint: De Morgan uit K1.2: `A OR B` is gelijk aan `NOT (NOT A AND NOT B)`.
+**f.** (vwo) Vul de tabel in.
 
-## Opdracht 7: Python (huiswerk, computer)
+| A | B | C | sirene |
+| --- | --- | --- | --- |
+| 0 | 0 | 0 | |
+| 0 | 0 | 1 | |
+| 0 | 1 | 0 | |
+| 0 | 1 | 1 | |
+| 1 | 0 | 0 | |
+| 1 | 0 | 1 | |
+| 1 | 1 | 0 | |
+| 1 | 1 | 1 | |
 
-De schakeling van opdracht 3 als functie. Voorspel de acht regels uitvoer en voer daarna uit.
+## Opdracht 6: alles met NAND (vwo)
+
+> **NAND.** Een NAND-poort is een AND-poort met een NOT erachter. Het symbool is een AND met een rondje. NAND is 0 als A en B allebei 1 zijn, en anders 1.
+
+**a.** Vul de tabel van NAND in.
+
+| A | B | NAND |
+| --- | --- | --- |
+| 0 | 0 | |
+| 0 | 1 | |
+| 1 | 0 | |
+| 1 | 1 | |
+
+**b.** Je zet beide ingangen van een NAND aan dezelfde schakelaar A. Welke poort heb je dan gemaakt?
+
+**c.** Maak A AND B met alleen NAND-poorten. Tip: neem de NAND van A en B, en draai die om met wat je bij b ontdekte.
+
+**d.** Maak A OR B met alleen NAND-poorten. Tip: volgens De Morgan is `A OR B` gelijk aan `NOT (NOT A AND NOT B)`.
+
+## Opdracht 7: de schakeling in Python
+
+Dit is de schakeling van opdracht 3 als functie.
 
 ```python
 def lamp(a, b, c):
@@ -128,6 +171,6 @@ for a in [False, True]:
             print(int(a), int(b), int(c), int(lamp(a, b, c)))
 ```
 
-**a.** (traceren) Klopt de uitvoer met je tabel van opdracht 3?
+**a.** Voer het programma uit. Klopt de uitvoer met je tabel van opdracht 3?
 
-**b.** (schrijven) Schrijf een functie voor de schakeling van opdracht 4b en print de vier regels.
+**b.** Schrijf een functie voor schakeling 2 van opdracht 4, en print de vier regels.

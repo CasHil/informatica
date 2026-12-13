@@ -3,7 +3,7 @@
     "component": "TaakTest",
     "slug": "een-goede-testtaak",
     "titel": "Een goede testtaak",
-    "intro": "Bij een gebruikerstest laat je iemand een taak doen met een app. Hoe je die taak formuleert, bepaalt wat je ontdekt. Links zie je de app van een bibliotheek, Leesplein, waarmee je boeken kunt reserveren. Zes verzonnen testers doen een taak, op twee manieren gevraagd. Voorspel steeds hoeveel van de zes slagen en klik dan op **Volgende**.",
+    "intro": "Links zie je Leesplein, de app van een bibliotheek. Zes testers doen dezelfde taak, op twee manieren gevraagd. Voorspel steeds hoeveel van de zes slagen en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Gebruikerstest",
@@ -33,13 +33,13 @@
         "antwoord": "De naam van de knop. Wat je aan de tester vraagt, bepaalt wat je vindt. Een goede taak geeft een doel, geen aanwijzing."
       }
     ],
-    "kern": "De manier waarop je de taak vraagt, bepaalt de uitkomst. Geef de tester een doel en niet de woorden van het scherm, anders test je of iemand kan lezen en niet of de app werkt."
+    "kern": "Hoe je de taak vraagt, bepaalt de uitkomst. Geef de tester een doel en niet de woorden van het scherm, anders test je of iemand kan lezen en niet of de app werkt."
   },
   {
     "component": "VraagTrap",
     "slug": "een-testvraag-stellen",
     "titel": "Een testvraag stellen",
-    "intro": "Voor je test, bedenk je wat je wilt weten. De vraag \"Is de app goed?\" kun je met een test niet beantwoorden, want niemand weet wat goed is. Een goede testvraag zegt vooraf wanneer het antwoord ja of nee is. Klik op **Volgende** en bouw stap voor stap de vraag om, voor de app van een bibliotheek.",
+    "intro": "\"Is de app goed?\" kun je met een test niet beantwoorden. Een goede testvraag zegt vooraf wanneer het antwoord ja is. Klik op **Volgende** en bouw de vraag stap voor stap om.",
     "begrippen": [
       {
         "term": "Gebruikerstest",
@@ -66,7 +66,7 @@
     "component": "Testers",
     "slug": "testers-kiezen",
     "titel": "Testers kiezen",
-    "intro": "Een gebruikerstest vertelt je alleen iets als de testers lijken op de mensen voor wie de app is. Elke stip is een lid van een bibliotheek, gekleurd op leeftijd. De app is bedoeld voor leden van 60 jaar en ouder. Klik op **Volgende** om testers te kiezen: eerst vijf klasgenoten, dan vijf mensen uit de doelgroep.",
+    "intro": "Elke stip is een lid van de bibliotheek, gekleurd op leeftijd. De app is voor leden van 60 jaar en ouder. Klik op **Volgende**: eerst kies je vijf klasgenoten, dan vijf mensen uit de doelgroep.",
     "begrippen": [
       {
         "term": "Doelgroep",
@@ -93,7 +93,7 @@
     "component": "TestplanKaart",
     "slug": "een-testplan",
     "titel": "Een testplan",
-    "intro": "Een testplan zegt van tevoren hoe je een gebruikerstest doet, zodat je niets vergeet. Het past op één blad met vijf vakken. Hier wordt elk vak ingevuld voor Leesplein, de app van een bibliotheek waarmee je boeken kunt reserveren. Klik op **Volgende** om een vak in te vullen. Let op de volgorde: wat komt eerst?",
+    "intro": "Een testplan past op één blad met vijf vakken. Klik op **Volgende** om voor Leesplein een vak in te vullen. Let op de volgorde: wat komt eerst?",
     "begrippen": [
       {
         "term": "Gebruikerstest",

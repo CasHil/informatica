@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Sorteer de kaartjes
 
-## Het kaartjesspel
-
-Leg je acht kaartjes in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Je mag alleen twee kaartjes van plek laten wisselen. Je buur turft elke wissel.
+Leg de acht kaartjes in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Sorteer ze van klein naar groot. Je mag alleen twee kaartjes met elkaar wisselen. Je buur turft elke wissel.
 
 | plek | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,11 +12,11 @@ Leg je acht kaartjes in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 
 
 Aantal wissels, eerste keer: ........ tweede keer: ........
 
-**Sorteren door selectie (selection sort).** Elke ronde: zoek de kleinste in het ongesorteerde deel (rechts), en wissel hem met de eerste plek van dat deel. Het gesorteerde deel (links) groeit elke ronde met één. Bij n getallen ben je na n − 1 rondes klaar.
+> **Zo werkt sorteren door selectie (selection sort).** Zoek elke ronde de kleinste in het ongesorteerde deel (rechts) en wissel hem met de eerste plek van dat deel. Het gesorteerde deel (links) groeit elke ronde met één. Bij n getallen ben je na n − 1 rondes klaar.
 
-## Opdracht 1: samen sorteren
+## Opdracht 1: sorteer zes getallen
 
-Sorteer `41 16 33 8 27 12` door selectie. Ronde 1 doen we samen, ronde 2 met je buur, de rest alleen.
+Sorteer `41 16 33 8 27 12` door selectie. Ronde 1 vul je samen met de klas in, ronde 2 met je buur en de rest alleen.
 
 | ronde | ongesorteerd deel begint op plek | kleinste (op plek) | wissel plek ... met plek ... | rij na de ronde |
 | --- | --- | --- | --- | --- |
@@ -28,13 +26,15 @@ Sorteer `41 16 33 8 27 12` door selectie. Ronde 1 doen we samen, ronde 2 met je 
 | 4 | | | | |
 | 5 | | | | |
 
-## Opdracht 2: nog een keer (havo)
+## Opdracht 2: tel de wissels
 
 **a.** Sorteer `9 4 7 1 8 2` door selectie. Maak een tabel zoals bij opdracht 1. Hoeveel wissels waren er nodig?
 
-**b.** (huiswerk, havo en vwo) Sorteer `10 20 30 40 50` door selectie. Hoeveel rondes doet het algoritme? Hoeveel wissels? Merkt het algoritme dat de rij al klaar was?
+**b.** Sorteer `10 20 30 40 50` door selectie. Hoeveel rondes en hoeveel wissels zijn er nodig?
 
-## Opdracht 3: de code lezen (vwo in de les; havo huiswerk)
+**c.** Merkt het algoritme dat de rij van b al gesorteerd was? Leg uit.
+
+## Opdracht 3: de code lezen
 
 ```python
 def plek_van_kleinste(lijst, start):
@@ -52,7 +52,7 @@ def sorteer(lijst):
         lijst[k] = hulp
 ```
 
-**a.** (traceren) Spoor `plek_van_kleinste([30, 12, 25, 9, 14], 1)`. Wat geeft de functie terug?
+**a.** Vul de spoortabel in voor `plek_van_kleinste([30, 12, 25, 9, 14], 1)`. Wat geeft de functie terug?
 
 | i | `lijst[i]` | `lijst[plek_kleinste]` | kleiner? | `plek_kleinste` |
 | --- | --- | --- | --- | --- |
@@ -61,13 +61,13 @@ def sorteer(lijst):
 | 3 | | | | |
 | 4 | | | | |
 
-**b.** (traceren) Iemand verandert in regel 4 het teken `<` in `>`. Wat doet `sorteer` dan met de lijst `[4, 7, 1, 6, 3]`? Wat is de lijst na afloop?
+**b.** Iemand verandert in regel 4 het teken `<` in `>`. Hoe ziet de lijst `[4, 7, 1, 6, 3]` eruit na `sorteer`?
 
-**c.** (uitleggen) De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Waarom is dat genoeg? Gaat het mis als je `len(lijst)` schrijft?
+**c.** De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Leg uit waarom dat genoeg is. Gaat het mis als je `len(lijst)` schrijft?
 
-## Opdracht 4: typen en testen (vwo huiswerk, computer; havo extra)
+## Opdracht 4: typen en testen (vwo)
 
-(schrijven) Typ beide functies over. Maak eerst de testtabel af, voer daarna de tests uit. Omdat `sorteer` niets teruggeeft, print je de lijst na de aanroep:
+Vul eerst de kolom "verwacht" in. Typ daarna beide functies over op de computer, voer de tests uit en vul de kolom "gekregen" in. `sorteer` geeft niets terug, dus je print de lijst na de aanroep:
 
 ```python
 getallen = [41, 16, 33, 8, 27, 12]
@@ -84,9 +84,9 @@ print(getallen)
 | rand: één element | `[5]` | | |
 | rand: lege lijst | `[]` | | |
 
-## Opdracht 5: loont sorteren? (havo en vwo)
+## Opdracht 5: loont sorteren?
 
-Zeg bij elke situatie of het loont om de lijst eerst te sorteren. Geef in één zin de reden.
+Loont het om de lijst eerst te sorteren? Schrijf bij elke situatie ja of nee, met de reden in één zin.
 
 **a.** Je zoekt één keer of Daan in de klassenlijst van 28 leerlingen staat.
 
@@ -96,23 +96,25 @@ Zeg bij elke situatie of het loont om de lijst eerst te sorteren. Geef in één 
 
 **d.** Je telt één keer alle metingen in een lijst op om het gemiddelde te berekenen.
 
-## Opdracht 6: redeneren (vwo)
+## Opdracht 6: waarom het werkt (vwo)
 
-**a.** Na elke ronde van sorteren door selectie gelden er twee dingen voor het linkerdeel (de plekken voor de grenslijn). Welke twee? Kijk naar slide 6 of je kaartjes.
+**a.** Na elke ronde gelden er twee dingen voor het gesorteerde deel links. Welke twee?
 
 **b.** Leg uit waarom sorteren door selectie bij n getallen nooit meer dan n − 1 wissels doet.
 
-**c.** Bij het kaartjesspel lukte het niemand met minder dan 7 wissels. Bedenk een rij van acht kaartjes waarbij één wissel genoeg is. Doet sorteren door selectie dan ook maar één wissel?
+**c.** Bij het kaartjesspel lukte het niemand met minder dan 7 wissels. Bedenk een rij van acht kaartjes waarbij één wissel genoeg is.
 
-## Opdracht 7: extra
+**d.** Doet sorteren door selectie bij jouw rij van c ook maar één wissel?
 
-**a.** (uitleggen) Wat doet `sorteer` met `["Noor", "Daan", "Sam", "Yara"]`? Waarom werkt dat?
+## Opdracht 7: andere volgordes (extra)
 
-**b.** (schrijven) Pas de code aan zodat de lijst van groot naar klein komt te staan. Welke regel verander je?
+**a.** Wat doet `sorteer` met `["Noor", "Daan", "Sam", "Yara"]`? Waarom werkt dat?
+
+**b.** Je wilt de lijst van groot naar klein sorteren. Welke regel verander je, en hoe?
 
 ---
 
-## Kaartjes (de docent knipt ze vooraf uit; één setje per tweetal)
+## Kaartjes om uit te knippen
 
 | | | | |
 | :---: | :---: | :---: | :---: |

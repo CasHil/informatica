@@ -132,7 +132,7 @@ UITLEG stap 2 (0:20 tot 0:24). De klas voorspelt eerst met handen omhoog: wie is
 Waarop de klas let: de twee tellers. Na klik 7 verklaart een leerling in eigen woorden waarom selection sort 28 doet.
 Klik 1: "Selection sort weet niet dat de 1 al vooraan staat. Hij moet alle zeven anderen bekijken. Insertion sort pakt de 2, vraagt één keer: is 1 groter? Nee. Klaar."
 Klik 2 tot en met 7: de klas voorspelt de tellers. Eindstand 28 en 0 tegen 7 en 0.
-Slotzin: "Selection sort merkt niet dat de rij al klaar is. Hij doet altijd hetzelfde zoekwerk." Dat is het antwoord op opdracht 2b van B1.4.
+Slotzin: "Selection sort merkt niet dat de rij al klaar is. Hij doet altijd hetzelfde zoekwerk." Dat is het antwoord op opdracht 2c van B1.4.
 Nul wissels: een kaart die al goed ligt, wisselen we niet met zichzelf, net als in B1.4.
 -->
 
@@ -241,11 +241,11 @@ Heeft minder dan 80% het goed, dan doen we ronde 4 en 5 samen op het bord.
 - Havo: opdracht 2, dan opdracht 3
 - Vwo: opdracht 3, dan 4a tot en met 4c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen. Kaartjes mogen op tafel. Klaar? Opdracht 6.
+Kaartjes mogen op tafel. Klaar? Maak opdracht 6.
 
 </div>
 
@@ -253,7 +253,7 @@ Alleen. Kaartjes mogen op tafel. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 1 of 4 twijfelde.
 Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer 20 minuten). Opdracht 6 is extra.

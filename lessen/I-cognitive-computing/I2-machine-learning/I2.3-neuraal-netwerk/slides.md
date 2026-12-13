@@ -142,9 +142,9 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: w1 = 
 
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: waarom lukt XOR niet. Bedien in het venster dat de klas ziet.
-De vier invoeren zijn de hoeken van een vierkant (x1 horizontaal, x2 verticaal). Geel is "moet 1 zijn", wit is "moet 0 zijn". De lijn is de plek waar de som precies 0 is: aan de ene kant 1, aan de andere kant 0.
-Eerst doel EN: "Eén gele hoek. Kan één lijn die afknippen?" Ja, zet w1 = 1, w2 = 1, b = −1: de lijn gaat schuin door het vierkant en het gekleurde gebied bevat alleen (1, 1). Dan OF: één witte hoek afknippen.
-Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de witte?" Ik probeer het: nee. De klas let op welke gele hoek altijd aan de verkeerde kant ligt. Een leerling legt uit waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
+De vier invoeren zijn de hoeken van een vierkant (x1 horizontaal, x2 verticaal). Geel is "moet 1 zijn", licht is "moet 0 zijn". De lijn is de plek waar de som precies 0 is: aan de ene kant 1, aan de andere kant 0.
+Eerst doel EN: "Eén gele hoek. Kan één lijn die afknippen?" Ja, zet w1 = 1, w2 = 1, b = −1: de lijn gaat schuin door het vierkant en het gekleurde gebied bevat alleen (1, 1). Dan OF: één lichte hoek afknippen.
+Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de lichte?" Ik probeer het: nee. De klas let op welke gele hoek altijd aan de verkeerde kant ligt. Een leerling legt uit waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
 Verwijzing naar I2.2: dit is dezelfde lijn y = ax + b, nu als scheidslijn.
 -->
 
@@ -167,7 +167,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar het vierkant, schuif ik de l
 clicks: 3
 ---
 
-# Twee lagen: de uitvoer wordt weer invoer
+# De uitvoer wordt weer invoer
 
 <NetwerkSpoor soort="xor" :invoer="[1, 0]" />
 
@@ -298,10 +298,10 @@ Tel samen: h1 heeft w1, w2 en b (3), h2 ook (3), het laatste neuron ook (3): 9.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 4a en 4b
+- Havo: opdracht 2, 4a tot en met 4c
 - Vwo: opdracht 2, dan 5
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -313,7 +313,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Anders doe ik eerst opdracht 2 voor één neuron klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
 -->

@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "eisen-prioriteren",
     "titel": "Eisen prioriteren",
-    "intro": "Een eis is iets wat een programma moet kunnen. Je kunt nooit alles bouwen, dus je moet kiezen welke eisen echt nodig zijn. Een handige test is schrappen: haal een eis weg en kijk of het probleem dan nog is opgelost. Noor traint een voetbalteam en wil een Python-programma waarmee ze ziet wie er naar de training komt en of er genoeg spelers zijn. Je ziet negen wensen van Noor. Klik op **Volgende** om steeds één wens te schrappen en te zien wat dat met haar probleem doet.",
+    "intro": "Noor traint een jeugdteam en wil een programma dat laat zien wie er naar de training komt. Ze heeft negen wensen, maar je kunt niet alles bouwen. Klik op **Volgende** om steeds één wens te schrappen en te zien of haar probleem dan nog is opgelost.",
     "begrippen": [
       {
         "term": "Probleem van Noor",
@@ -17,7 +17,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel voor de wens ‘Tonen wie komt en hoeveel’: is Noors probleem nog opgelost zonder deze wens? Klik daarna door tot je de reden ziet.",
+        "vraag": "Is Noors probleem nog opgelost zonder de wens ‘Tonen wie komt en hoeveel’? Voorspel het en klik door tot je de reden ziet.",
         "antwoord": "Nee. Zonder deze wens weet Noor nog niet wie er komt. Het is een **moet**-eis."
       },
       {
@@ -26,13 +26,13 @@
       },
       {
         "vraag": "Tel na de laatste stap hoeveel wensen er in elke soort zitten.",
-        "antwoord": "Vier moet-eisen (bewaren, tonen wie komt en hoeveel, aanmeldingen invoeren, melden of er genoeg spelers zijn), één zou-moeten (tonen wie nog niet reageerde), twee kan (rooster, kleuren en logo) en twee nu-niet (doelpunten, herinnering naar ouders). Samen negen."
+        "antwoord": "Vier moet-eisen (bewaren, tonen wie komt en hoeveel, aanmeldingen invoeren, melden of er genoeg spelers zijn), één zou-moeten (tonen wie nog niet reageerde), twee kan (rooster, kleuren en logo) en twee nu-niet (doelpunten, herinnering naar ouders)."
       },
       {
-        "vraag": "Noor wil toch een herinnering naar ouders sturen. Waarom staat die op ‘nu niet’ en niet op ‘zou moeten’?",
+        "vraag": "Waarom staat ‘Een herinnering naar ouders sturen’ op ‘nu niet’ en niet op ‘zou moeten’?",
         "antwoord": "Een tekstprogramma kan geen berichten sturen. De eis lost dus een ander probleem op en past niet bij wat het programma kan."
       }
     ],
-    "kern": "Schrap in gedachten elke eis en kijk of het probleem dan nog is opgelost. Zo blijkt wat echt moet, wat lastiger wordt, wat je amper merkt en wat niet bij dit programma hoort."
+    "kern": "Schrap in gedachten elke eis en kijk of het probleem dan nog is opgelost. Zo zie je wat echt moet, wat lastiger wordt, wat je amper merkt en wat niet bij dit programma hoort."
   }
 ]

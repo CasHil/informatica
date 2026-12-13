@@ -1,10 +1,6 @@
 # Antwoorden D1.15: Tekst als rij tekens
 
-Alle programma's zijn uitgevoerd met Python 3.13. De foutmeldingen zijn die van Python 3.11 en nieuwer.
-
-## Het spel galgje (slide 3)
-
-De voorspelvraag: om alle a's in banaan te vinden bekijkt de computer **alle zes** de vakjes, niet drie. Hij weet vooraf niet waar de a's staan, en na een treffer kan er nog een komen. Met "Toon hoe de computer zoekt" aan telt de teller er bij elke letter de lengte van het woord bij op.
+Alle programma's zijn uitgevoerd met Python 3.11 of nieuwer.
 
 ## Opdracht 1
 
@@ -48,21 +44,21 @@ Veelgemaakte fouten: `_p___` (gestopt na de eerste p), `pp` (de `else` vergeten)
 
 ## Opdracht 2
 
-Labels: a tot en met d (R), e tot en met g (T1).
+**a.** (R en T1)
 
 | | expressie | waarde |
 | --- | --- | --- |
-| a | `vak[0]` | `"i"` |
-| b | `vak[2]` | `"f"` |
-| c | `len(vak)` | `11` |
-| d | `vak[len(vak) - 1]` | `"a"` |
-| e | `vak[11]` | fout: `IndexError: string index out of range` |
-| f | `len(zin)` | `8` |
-| g | `zin[3]` | `" "` (een spatie) |
+| 1 | `vak[0]` | `"i"` |
+| 2 | `vak[2]` | `"f"` |
+| 3 | `len(vak)` | `11` |
+| 4 | `vak[len(vak) - 1]` | `"a"` |
+| 5 | `vak[11]` | fout: `IndexError: string index out of range` |
+| 6 | `len(zin)` | `8` |
+| 7 | `zin[3]` | `" "` (een spatie) |
 
-**h.** (I) Acht rondes: één per teken. De spatie en het uitroepteken zijn ook tekens.
+Veelgemaakte fouten: bij 2 `"n"` (tellen vanaf 1), bij 6 `6` of `7` (de spatie of het uitroepteken niet meegeteld), bij 7 `"S"` (de spatie overgeslagen).
 
-Veelgemaakte fouten: bij b `"n"` (tellen vanaf 1), bij f `6` of `7` (de spatie of het uitroepteken niet meegeteld), bij g `"S"` (de spatie overgeslagen).
+**b.** (I) Acht rondes: één per teken. De spatie en het uitroepteken zijn ook tekens.
 
 ## Opdracht 3
 
@@ -95,7 +91,7 @@ print(nieuw)
 
 Uitvoer bij `Sam de Vries`: `Sam_de_Vries`.
 
-Wie de naam zelf probeert te veranderen, bijvoorbeeld met `naam[3] = "_"`, krijgt `TypeError: 'str' object does not support item assignment`.
+Wie de naam zelf probeert te veranderen, bijvoorbeeld met `naam[3] = "_"`, krijgt `TypeError: 'str' object does not support item assignment`. Wijs dan op slide 9.
 
 Veelgemaakte fouten: `nieuw = ""` in de lus (dan print het programma alleen `s`, het laatste teken), en de `else` vergeten (dan print het alleen de streepjes: `__`).
 
@@ -115,7 +111,7 @@ print("De letter", letter, "komt", aantal, "keer voor.")
 
 Bij `Een kleine kikker` en `e` is het aantal nu 5. Met alleen `zin = zin.lower()` gaat het bij de letter `E` mis: dan zoekt het programma een hoofdletter in een zin zonder hoofdletters en komt er 0 uit. Daarom ook `letter = letter.lower()`. Ook goed: `for teken in zin.lower():`, of in de `if` vergelijken met `teken.lower() == letter.lower()`.
 
-Veelgemaakte fout: `zin.lower()` op een eigen regel, zonder `zin =` ervoor. Dan maakt Python de nieuwe tekst en gooit hem weg; `zin` is niet veranderd en het aantal blijft 4. Dit is de fout van controle 3 (slide 13).
+Veelgemaakte fout: `zin.lower()` op een eigen regel, zonder `zin =` ervoor. Dan maakt Python de nieuwe tekst en gooit hem weg; `zin` is niet veranderd en het aantal blijft 4. Dit is de fout van moment 3 (slide 13).
 
 ## Opdracht 4
 
@@ -131,9 +127,9 @@ print(totaal)
 
 Uitvoer: `9`.
 
-Met `totaal = totaal + teken` krijg je `TypeError: unsupported operand type(s) for +: 'int' and 'str'`: een getal en een tekst kun je niet optellen (D1.3). `int(teken)` maakt van het teken `"2"` het getal 2. Wie begint met `totaal = ""`, krijgt geen foutmelding en als uitvoer `2025`: dan is er geplakt en niet opgeteld.
+**b.** (T2) Met `totaal = totaal + teken` krijg je `TypeError: unsupported operand type(s) for +: 'int' and 'str'`: een getal en een tekst kun je niet optellen (D1.3). `int(teken)` maakt van het teken `"2"` het getal 2. Wie begint met `totaal = ""`, krijgt geen foutmelding maar `2025`: dan is er geplakt en niet opgeteld.
 
-**b.** (I)
+**c.** (I)
 
 ```python
 woord = input("Typ een woord: ")
@@ -152,30 +148,22 @@ else:
 
 **a.** (T1) `pro`, `gram` en `amma`.
 
-**b.** (I) Het eerste getal is de index waar het stuk begint. Het tweede getal is de index waar het stopt, en dat teken zelf doet niet meer mee. `woord[3:7]` zijn de tekens met index 3, 4, 5 en 6. Dat is dezelfde regel als bij `range(3, 7)` uit D1.8: de stop doet niet mee. Het aantal tekens is stop min start.
+**b.** (I) Het eerste getal is de index waar het stuk begint. Het tweede getal is de index waar het stopt; dat teken doet zelf niet meer mee. `woord[3:7]` zijn dus de tekens met index 3, 4, 5 en 6. Dat is dezelfde regel als bij `range(3, 7)` uit D1.8. Het aantal tekens is stop min start.
 
-**c.** (T2) `woord[2:3]` is `"o"`: alleen index 2. `woord[4:4]` is de lege tekst `""`: het stuk stopt waar het begint, dus er zit niets in.
+**c.** (T2) `woord[2:3]` is `"o"`: alleen index 2. `woord[4:4]` is de lege tekst `""`: het stuk stopt waar het begint.
 
 **d.** (T2)
-
-```python
-voornaam = input("Voornaam: ")
-achternaam = input("Achternaam: ")
-print(voornaam[0] + achternaam[0])
-```
-
-**e.** (T2)
 
 ```python
 naam = input("Naam: ")
 print(naam[0:3] + "...")
 ```
 
-Bij een naam van twee tekens, zoals `Jo`, geeft `naam[0:3]` geen foutmelding: je krijgt gewoon `Jo`. Een stuk mag voorbij het einde wijzen, een losse index niet. Een leerling die dat ontdekt, heeft goed getest.
+Bij een naam van twee tekens, zoals `Jo`, geeft `naam[0:3]` geen foutmelding maar gewoon `Jo`. Een stuk mag voorbij het einde wijzen, een losse index niet.
 
 ## Opdracht 6
 
-(T2) De geheimtaal is een nieuwe situatie van het opbouwrecept; de vraag over de lengte is (I).
+**a.** (T2)
 
 ```python
 zin = input("Typ een zin: ")
@@ -194,9 +182,9 @@ print(nieuw)
 
 Uitvoer bij `een goede les over tekst`: `33n g03d3 l3s 0v3r t3kst`.
 
-De nieuwe tekst is even lang als de oude (24 tekens): elke ronde komt er precies één teken bij, en er is één ronde per teken van de zin.
+**b.** (I) Ja, allebei 24 tekens: elke ronde komt er precies één teken bij, en er is één ronde per teken van de zin.
 
-Veelgemaakte fout: drie losse `if`'s in plaats van `if`, `elif`, `elif`, `else`. Dan hoort de `else` alleen bij de laatste `if`, en komt een `e` twee keer in de nieuwe tekst: als `3` en als `e`.
+Veelgemaakte fout bij a: drie losse `if`'s in plaats van `if`, `elif`, `elif`, `else`. Dan hoort de `else` alleen bij de laatste `if`, en komt een `e` twee keer in de nieuwe tekst: als `3` en als `e`.
 
 ## Opdracht 7
 

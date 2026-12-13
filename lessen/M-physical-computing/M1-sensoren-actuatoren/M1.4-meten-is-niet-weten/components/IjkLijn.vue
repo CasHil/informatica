@@ -70,8 +70,8 @@ const ty = [0, 10, 20, 30, 40, 50]
     </svg>
     <div class="ij-uitleg">
       <p v-if="k === 0">Je hebt een sensor. Hoe weet je welk getal bij welke temperatuur hoort?</p>
-      <p v-else-if="k === 1">Ijkpunt 1: in ijswater geeft de sensor gemiddeld 140.</p>
-      <p v-else-if="k === 2">Ijkpunt 2: in water van 40 graden geeft hij 268.</p>
+      <p v-else-if="k === 1">IJkpunt 1: in ijswater geeft de sensor gemiddeld 140.</p>
+      <p v-else-if="k === 2">IJkpunt 2: in water van 40 graden geeft hij 268.</p>
       <p v-else-if="k === 3">Tussen de punten ligt een rechte lijn. Daarop lees je alles af.</p>
       <p v-else>De sensor geeft 236. Omhoog naar de lijn, dan opzij: <b>30 graden</b>.</p>
     </div>

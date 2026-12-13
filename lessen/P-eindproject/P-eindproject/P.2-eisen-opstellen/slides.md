@@ -236,7 +236,7 @@ Wie B of C kiest, test ver van de grens. Wie D kiest, test niet net eronder: dan
 
 - Blad 4, in de groep
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je groep, dan ik
 - Klaar? Schrijf criteria bij zou-moeten-eisen
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -249,7 +249,7 @@ Niet af? Huiswerk.
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:30 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 4. Tijden: stap 1 drie minuten, stap 2 drie minuten, stap 3 zeven minuten, stap 4 twee minuten.
-Ik zeg de zes punten: wat (blad 4, stap 1 tot en met 4), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik lees de eisenlijst na de les; wat niet af is, is huiswerk) en klaar (ook bij de zou-moeten-eisen een criterium schrijven).
+Ik zeg de zes punten: wat (blad 4, stap 1 tot en met 4), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees de eisenlijst na de les; wat niet af is, is huiswerk) en klaar (ook bij de zou-moeten-eisen een criterium schrijven).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan stap 1. Tijdens het rondlopen vraag ik "Hoe weet je dat het probleem nog is opgelost?" of "Hoe controleer je dat twee mensen hetzelfde zien?".
 Elk groepslid schrijft de criteria bij een deel van de moet-eisen (parallel, dan wisselen). Wat niet af is, is huiswerk.
 Ik loop langs en kijk: is de moet-lijst vier tot zes lang? Lost hij de probleemstelling op? Staat er bij elk criterium een getal?

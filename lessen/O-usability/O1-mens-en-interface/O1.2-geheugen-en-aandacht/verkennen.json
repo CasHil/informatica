@@ -3,7 +3,7 @@
     "component": "Onthouden",
     "slug": "onthouden-in-brokken",
     "titel": "Onthouden in brokken",
-    "intro": "Je kunt maar een paar dingen tegelijk in je hoofd houden. Hoeveel dat er zijn, hangt af van hoe je ze groepeert. Je ziet straks een rij van 11 letters, 7 seconden lang. Daarna verdwijnt hij en schrijf je op wat je nog weet. Kies eerst **Rij 1** of **Rij 2** en klik op **Toon**. Met **Antwoord** zie je de rij nog eens, met de brokken onderstreept.",
+    "intro": "Je ziet een rij van 11 letters, 7 seconden lang. Daarna schrijf je op wat je nog weet. Kies **Rij 1** of **Rij 2** en klik op **Toon**; met **Antwoord** zie je de brokken.",
     "begrippen": [
       {
         "term": "Werkgeheugen",
@@ -34,7 +34,7 @@
     "component": "Herkennen",
     "slug": "herinneren-en-herkennen",
     "titel": "Herinneren en herkennen",
-    "intro": "Iets herinneren en iets herkennen zijn twee verschillende dingen. Bij herinneren haal je het zelf uit je geheugen, bij herkennen zie je het en weet je: die ken ik. Herkennen is veel makkelijker. Je ziet straks negen woorden uit het menu van een app, een paar seconden lang. Klik op **Start** en daarna steeds op de knop links, die elke keer een andere tekst heeft. Eerst schrijf je op wat je nog weet. Daarna zie je een lijst van 18 woorden en kruis je aan wat erbij stond.",
+    "intro": "Klik op **Start**: je ziet negen woorden uit het menu van een app. Schrijf daarna op wat je nog weet. Dan kruis je in een lijst van 18 woorden aan wat erbij stond.",
     "begrippen": [
       {
         "term": "Menu",
@@ -61,7 +61,7 @@
     "component": "Werkgeheugen",
     "slug": "het-werkgeheugen",
     "titel": "Het werkgeheugen",
-    "intro": "Je werkgeheugen is het deel van je hoofd waarin je dingen even vasthoudt terwijl je ermee bezig bent. Er past maar weinig in: ongeveer vier brokken. Hier is het getekend als vier vakjes, met daarboven een scherm. Klik op **Volgende** en kijk wat erin past, wat eruit valt en wat een app kan doen om je te helpen.",
+    "intro": "Je werkgeheugen is hier getekend als vier vakjes, met een scherm erboven. Klik op **Volgende** en kijk wat erin past en wat eruit valt.",
     "begrippen": [
       {
         "term": "Brok",
@@ -92,19 +92,19 @@
     "component": "Rijen",
     "slug": "aandacht-en-automatisch-lezen",
     "titel": "Aandacht en automatisch lezen",
-    "intro": "Lezen gaat vanzelf: zodra je een woord ziet, lees je het, of je dat nu wilt of niet. Dat kan je in de weg zitten als het woord iets anders zegt dan wat je moet doen. Hier zie je twee lijsten met het woord LINKS of RECHTS. Het woord staat links of rechts op het scherm. Je moet steeds zeggen waar het woord **staat**, niet wat er staat. Klik op **Volgende** voor lijst A en nog een keer voor lijst B. Meet je tijd met **Start** en **Stop**.",
+    "intro": "Het woord LINKS of RECHTS staat links of rechts op het scherm. Zeg steeds hardop waar het woord **staat**, niet wat er staat. Klik op **Volgende** voor lijst A en B, en meet je tijd met **Start** en **Stop**.",
     "onderschriften": [
       "Je moet zeggen waar elk woord staat, niet wat het woord zegt. Er is nog geen lijst. Klik op Volgende.",
-      "Lijst A: elk woord staat aan de kant die het zelf noemt. LINKS staat links en RECHTS staat rechts. Wat je leest en wat je ziet is hetzelfde.",
-      "Lijst B: elk woord staat aan de andere kant dan het zegt. LINKS staat rechts en RECHTS staat links. Wat je leest botst met wat je moet zeggen."
+      "Lijst A: elk woord staat aan de kant die het noemt. Wat je leest en wat je ziet, is hetzelfde.",
+      "Lijst B: elk woord staat aan de andere kant dan het noemt. Wat je leest, botst met wat je moet zeggen."
     ],
     "opdrachten": [
       {
-        "vraag": "Bij lijst A zegt het woord wat het doet: LINKS staat links, RECHTS staat rechts. Zeg hardop waar elk woord staat en meet je tijd.",
+        "vraag": "Doe lijst A. Zeg hardop waar elk woord staat en meet je tijd.",
         "antwoord": "Dit gaat snel en bijna zonder fouten. Wat je leest en wat je ziet is hetzelfde."
       },
       {
-        "vraag": "Doe nu lijst B, waarin het woord het tegenovergestelde zegt van waar het staat. Meet weer je tijd. Is het langzamer?",
+        "vraag": "Doe nu lijst B en meet weer je tijd. Gaat het langzamer?",
         "antwoord": "Ja, meestal duidelijk. Lezen gaat vanzelf, ook als je dat niet wilt. Dat botst met wat je moet zeggen en kost aandacht."
       },
       {

@@ -4,62 +4,70 @@ Alle getallen zijn met Python nagerekend (aantal rugzakken, kleuringen, tijden b
 
 ## Opdracht 1
 
-**1a.** (T1) Er zijn twaalf goede kleuringen: twee verschillende indelingen, elk met de kleuren op 6 manieren verwisseld. Een voorbeeld: A2, B3, C1, D1, E2, F3, G1, H3. Controle: elke van de 12 kanten heeft twee verschillende cijfers.
+**a.** (T1) Er zijn twaalf goede kleuringen. Een voorbeeld: A2, B3, C1, D1, E2, F3, G1, H3. Controle: bij elk van de 12 kanten staan twee verschillende cijfers.
 
-**1b.** (T2) Nee. A, B en D zijn alle drie elkaars buur (kanten A-B, A-D, B-D). Drie knopen die elkaar allemaal raken, hebben drie verschillende kleuren nodig. Met twee kleuren komt er altijd een botsing.
+**b.** (T2) Nee. A, B en D zijn alle drie elkaars buur. Die drie knopen hebben drie verschillende kleuren nodig.
 
-**1c.** (T2) Knoop H wordt kleur 3. De botsing was A-H (beide 2). A kan niet veranderen: de buren B (3), D (1), C (1) en H (2) gebruiken alle drie de kleuren. H heeft buren A (2) en C (1), dus alleen 3 is vrij.
+**c.** (T2) Knoop H krijgt kleur 3. A en H botsten (allebei 2). A kan niet veranderen, want de buren van A gebruiken alle drie de kleuren. H heeft buren A (2) en C (1), dus alleen 3 is vrij.
 
-Veelgemaakte fouten: een leerling verandert A en schuift de botsing door; vraag dan welke buren A heeft. Een leerling kleurt twee knopen met één kant tussen elkaar hetzelfde "omdat het ver uit elkaar staat".
+Veelgemaakte fout: de leerling verandert A en schuift de botsing door. Vraag dan welke buren A heeft.
 
 ## Opdracht 2
 
 | | Antwoord | Waarom |
 | --- | --- | --- |
-| a (T1) | R | Gewicht (maximum 20 kg) en vergoeding per pakket: kiezen wat mee mag |
-| b (T2) | K | Proefwerken zijn knopen, twee proefwerken met dezelfde leerling een kant, tijdsloten zijn kleuren |
-| c (T1) | G | Zoeken in een gesorteerde lijst is binair zoeken (B1.3): snel |
+| a (T1) | R | Maximaal 20 kilo, en een vergoeding per pakket |
+| b (T2) | K | Proefwerken zijn knopen, dezelfde leerling is een kant, tijdsloten zijn kleuren |
+| c (T1) | G | Zoeken in een gesorteerde lijst: binair zoeken (B1.3) |
 | d (T2) | K | Podia zijn knopen, "dicht bij elkaar" is een kant, frequenties zijn kleuren |
 | e (T2) | R | Breedte is het gewicht (30 cm), winst is de waarde |
 | f (T1) | G | Sorteren is snel (B1.4 tot en met B1.6) |
 
-Bij c en f denken leerlingen soms "veel gegevens, dus moeilijk". Vraag: "Hoeveel kandidaten zijn er, en hoe zoek je?" Bij c en f hoef je niet alle mogelijkheden te proberen.
+Bij c en f denken leerlingen soms "veel gegevens, dus moeilijk". Vraag: "Moet je hier alle mogelijkheden proberen?"
 
 ## Opdracht 3
 
-**3a.** (T1) 4 + 3 + 2 = 9 kg, past. Punten: 9 + 7 + 5 = 21.
+**a.** (T1) 4 + 3 + 2 = 9 kg, past. Punten: 9 + 7 + 5 = 21.
 
-**3b.** (T1) 4 + 3 + 2 + 2 = 11 kg. Te zwaar (de functie geeft -1).
+**b.** (T1) 4 + 3 + 2 + 2 = 11 kg. Te zwaar.
 
-**3c.** (T1) 8 stappen en 1000 stappen: één stap per voorwerp. Het werk is n, het groeit lineair met het aantal voorwerpen.
+**c.** (T1) 8 stappen en 1000 stappen: één stap per voorwerp.
 
-**3d.** (T2) Tijdslot 3 bevat sk en bi, en Yara maakt allebei: Yara heeft een probleem. De andere vijf leerlingen hebben geen botsing (Sam 1, 2, 3; Noor 1, 2; Daan 2, 3; Lotte 3, 1; Finn 2, 1). Nakijken: Sam 3 toetsen, Noor 2, Daan 2, Yara 3, Lotte 2, Finn 2: samen 14 keer.
+**d.** (T1) Lineair: het werk is n stappen.
+
+**e.** (T2) Nee. Yara maakt sk en bi, en die staan allebei in tijdslot 3. De andere vijf hebben geen probleem.
+
+**f.** (T1) 14 keer: Sam 3, Noor 2, Daan 2, Yara 3, Lotte 2, Finn 2.
 
 ## Opdracht 4
 
-**4a.** (T1) 2¹⁰ = 1024; 2¹⁵ = 32 768; 2²⁰ = 1 048 576.
+**a.** (T1) 2¹⁰ = 1024; 2¹⁵ = 32 768; 2²⁰ = 1 048 576.
 
-**4b.** (T1) 3⁵ = 243; 3¹⁰ = 59 049. Eén knoop erbij: drie keer zoveel.
+**b.** (T1) 3⁵ = 243; 3¹⁰ = 59 049.
 
-**4c.** (T2) 2⁵⁰ ≈ 1,13 × 10¹⁵. Gedeeld door 10⁹ is dat ongeveer 1,13 × 10⁶ seconden. Eén dag is 86 400 seconden, dus 1,13 × 10⁶ / 86 400 ≈ 13 dagen.
+**c.** (T1) Drie keer zoveel.
 
-**4d.** (T2) 3²⁵ = 847 288 609 443 ≈ 8,5 × 10¹¹. Gedeeld door 10⁹: ongeveer 847 seconden, dat is 14 minuten.
+**d.** (T2) 2⁵⁰ ≈ 1,13 · 10¹⁵ kandidaten, gedeeld door 10⁹ is ongeveer 1,13 · 10⁶ seconden. Gedeeld door 86 400: ongeveer **13 dagen**.
 
-Veelgemaakte fouten: 2 × 50 = 100 (verdubbelen met optellen verward), of 50² = 2500.
+**e.** (T2) 3²⁵ = 847 288 609 443 ≈ 8,5 · 10¹¹. Gedeeld door 10⁹: ongeveer 847 seconden, ongeveer **14 minuten**.
+
+Veelgemaakte fouten: 2 · 50 = 100 of 50² = 2500 in plaats van 2⁵⁰.
 
 ## Opdracht 5 (vwo)
 
-**5a.** (I) Elk voorwerp heeft twee mogelijkheden: erin of eruit. De keuze bij het ene voorwerp hangt niet af van de keuze bij een ander. Dus 2 × 2 × ... × 2 (n keer) = 2ⁿ rugzakken.
+**a.** (I) Elk voorwerp gaat erin of eruit: twee mogelijkheden. De keuze bij het ene voorwerp hangt niet af van de andere. Dus 2 · 2 · … · 2 (n keer) = 2ⁿ.
 
-**5b.** (I) Met A vast op kleur 1 blijven 3⁷ = 2187 kleuringen over, drie keer minder dan 3⁸ = 6561. Bij 40 knopen: 3³⁹ ≈ 4,05 × 10¹⁸, dat is ongeveer 129 jaar (voor 40 knopen zonder de truc 386 jaar). Niet haalbaar. Een constante factor, hier 3, helpt niet tegen een exponentiële groei: één knoop erbij maakt het weer drie keer zo erg (zie G1.1).
+**b.** (T2) 3⁷ = 2187 kleuringen, drie keer minder dan 3⁸ = 6561.
 
-## Opdracht 6 (huiswerk)
+**c.** (I) 3³⁹ ≈ 4,05 · 10¹⁸ kandidaten: ongeveer 128 jaar (zonder de truc 385 jaar). Niet haalbaar. Een vaste factor helpt niet tegen exponentiële groei: één knoop erbij maakt het weer drie keer zoveel (G1.1).
 
-**6a.** (T1) De tijden hangen af van de computer. Gemeten op een snelle computer: 10 voorwerpen 0,001 s, 12 voorwerpen 0,006 s, 14 voorwerpen 0,03 s, 16 voorwerpen 0,1 s, 18 voorwerpen 0,5 s. Een schoolcomputer is vaak twee tot drie keer trager. Kleine tijden zijn onnauwkeurig; kijk vooral naar 14 en hoger.
+## Opdracht 6
 
-**6b.** (T2) Ongeveer 4 tot 5 keer zoveel: twee voorwerpen erbij is 2 × 2 = 4 keer zoveel rugzakken, en elke rugzak kost iets meer werk om na te kijken.
+**a.** (T1) De tijden hangen af van de computer. Eén meting: 0,001 s, 0,003 s, 0,014 s, 0,063 s en 0,28 s. Een schoolcomputer is vaak twee tot drie keer trager. Kijk vooral naar 14 voorwerpen en meer.
 
-**6c.** (T2) Van 18 naar 24 voorwerpen is drie keer "twee erbij", dus ongeveer 4³ = 64 keer zoveel tijd. Bij 0,5 seconde voor 18 voorwerpen is dat ruim een halve minuut; op een tragere computer ongeveer een minuut. Leerlingen die 2 × 6 = 12 keer zoveel zeggen, rekenen lineair: laat ze 20 en 22 voorwerpen uitrekenen.
+**b.** (T2) Ongeveer 4 tot 5 keer zoveel. Twee voorwerpen erbij is 2 · 2 = 4 keer zoveel rugzakken, en elke rugzak kost iets meer werk.
+
+**c.** (T2) Van 18 naar 24 is drie keer "twee erbij": ongeveer 4³ = 64 keer zoveel tijd. Bij 0,28 seconde voor 18 voorwerpen is dat ongeveer 18 seconden; op een tragere computer ongeveer een minuut. Wie 2 · 6 = 12 keer zegt, rekent lineair: laat 20 en 22 voorwerpen uitrekenen.
 
 ## Exit-ticket
 

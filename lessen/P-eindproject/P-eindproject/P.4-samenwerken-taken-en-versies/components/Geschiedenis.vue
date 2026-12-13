@@ -15,7 +15,7 @@
  *   <Geschiedenis :vanaf="0" />   zet `clicks: 3` (stand 0 tot 3)
  *   <Geschiedenis :vanaf="3" />   zet `clicks: 3` (stand 3 tot 6)
  *
- * De ids (a1f3 enzovoort) zijn verzonnen en korter dan echte.
+ * De ids (a1f3 enzovoort) zijn korter dan echte.
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'

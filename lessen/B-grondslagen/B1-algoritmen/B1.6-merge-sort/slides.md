@@ -196,7 +196,7 @@ clicks: 1
 
 # Samen: merge sort op het werkblad
 
-Opdracht 1. Vul de ruit in en tel de vergelijkingen.
+Opdracht 1. Vul de tabel in en tel de vergelijkingen.
 
 <p class="rij-groot">14  3  9  21  7  18  2  11</p>
 
@@ -275,14 +275,14 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ro
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a en 2b
-- Vwo: opdracht 2b en 4a
+- Havo: opdracht 2a tot en met 2d
+- Vwo: opdracht 2c, 2d, 4a en 4b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen. Klaar? Opdracht 5. Ik kijk mee.
+Klaar? Maak opdracht 5.
 
 </div>
 
@@ -290,10 +290,10 @@ Alleen. Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:40 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 2 antwoord C koos.
-Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3, 4b en 4c (ongeveer 25 minuten).
+Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten).
 -->
 
 ---
