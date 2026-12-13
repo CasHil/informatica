@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "invoer-met-input",
     "titel": "Invoer met input",
-    "intro": "Met `input()` vraagt je programma de gebruiker iets te typen en bewaart het antwoord in een variabele. Wat je terugkrijgt is altijd tekst, ook als de gebruiker cijfers typt. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende**: dan voert de computer één regel uit. Kijk goed naar wat er in het vakje `leeftijd` komt te staan, vooral naar de aanhalingstekens.",
+    "intro": "Met `input()` typt de gebruiker iets, en het antwoord komt in een variabele. Klik op **Volgende**: de computer voert dan één regel uit. Let op wat er in het vakje `leeftijd` komt, vooral op de aanhalingstekens.",
     "begrippen": [
       {
         "term": "Variabele",
@@ -36,7 +36,7 @@
     "dia": 8,
     "slug": "datatypes-in-python",
     "titel": "Datatypes in Python",
-    "intro": "Elke waarde in Python heeft een type: het soort waarde dat het is, bijvoorbeeld tekst of een getal. Met `type()` vraag je dat aan Python. Links staan drie regels, rechts de uitvoer. Klik op **Volgende**: dan voert de computer één regel uit en zie je wat Python antwoordt. Voorspel het antwoord eerst.",
+    "intro": "Elke waarde heeft een type, bijvoorbeeld tekst of een getal. Met `type()` vraag je dat aan Python. Voorspel het antwoord en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "str",
@@ -71,7 +71,7 @@
     "component": "PlusProef",
     "slug": "plus-bij-tekst-en-getallen",
     "titel": "Plus bij tekst en getallen",
-    "intro": "Het plusteken doet niet altijd hetzelfde. Wat het doet, hangt af van het type van de waarden ernaast: een getal of een tekst. Hier staan drie sommen met een plus. Onder elke waarde staat het type, en rechts van de pijl staat eerst een vraagteken. Klik op **Volgende** om de uitkomst te zien en de volgende som erbij te halen. Voorspel steeds eerst wat er uitkomt.",
+    "intro": "Hier staan drie sommen met een plus. Onder elke waarde staat het type. Voorspel de uitkomst en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Type",
@@ -101,7 +101,7 @@
       },
       {
         "vraag": "Wat gebeurt er bij `\"5\" + 3`, een tekst en een getal?",
-        "antwoord": "Een `TypeError`. Python weet niet of hij moet plakken of optellen en zegt dat het niet kan."
+        "antwoord": "Een `TypeError`. Python weet niet of hij moet plakken of optellen, en stopt."
       }
     ],
     "kern": "Wat `+` doet, hangt af van het type. Twee getallen worden opgeteld, twee teksten aan elkaar geplakt, en een tekst met een getal mag niet."
@@ -111,7 +111,7 @@
     "dia": 13,
     "slug": "tekst-omzetten-met-int",
     "titel": "Tekst omzetten met int",
-    "intro": "Wat `input()` teruggeeft is tekst, dus je kunt er niet mee rekenen. Met `int()` zet je zo'n tekst om in een echt getal. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende**: dan voert de computer één regel uit. Let op het verschil tussen de vakjes `tekst` en `leeftijd`.",
+    "intro": "Met `int()` maak je van een tekst een getal, zodat je ermee kunt rekenen. Klik op **Volgende**: de computer voert dan één regel uit. Let op het verschil tussen de vakjes `tekst` en `leeftijd`.",
     "begrippen": [
       {
         "term": "Tekst en getal",
@@ -147,7 +147,7 @@
       "waarde": "\"42\"",
       "functie": "int"
     },
-    "intro": "Elke waarde in Python heeft een type: tekst (str), geheel getal (int) of kommagetal (float). Wat je met `input()` binnenkrijgt, is altijd tekst, ook als je cijfers typt. Met `int()`, `float()` en `str()` zet je een waarde om naar een ander type, maar dat lukt alleen als de waarde erbij past. Klik op **Volgende** en kijk wat Python met de waarde doet. Probeer daarna andere waarden en functies.",
+    "intro": "Met `int()`, `float()` en `str()` zet je een waarde om naar een ander type. Dat lukt alleen als de waarde erbij past. Klik op **Volgende**, en probeer daarna andere waarden en functies.",
     "begrippen": [
       {
         "term": "Tekst en getal",
@@ -184,11 +184,11 @@
     "opdrachten": [
       {
         "vraag": "Voorspel wat `int(\"42\")` geeft. Ga dan naar de laatste stap.",
-        "antwoord": "Het gehele getal 42. De tekst staat vol cijfers, dus dat past; nu kun je ermee rekenen."
+        "antwoord": "Het hele getal 42. De tekst bestaat uit cijfers, dus dat past. Nu kun je ermee rekenen."
       },
       {
         "vraag": "Kies de waarde \"abc\" met int. Wat gebeurt er?",
-        "antwoord": "Een ValueError: invalid literal for int() with base 10: 'abc'. Er is geen getal van te maken, dus het programma stopt."
+        "antwoord": "Een ValueError: `invalid literal for int() with base 10: 'abc'`. Van deze tekst kan Python geen getal maken, dus het programma stopt."
       },
       {
         "vraag": "Kies de tekst \"3.7\" en zet hem om met int, daarna met float. Wat is het verschil?",
@@ -196,7 +196,7 @@
       },
       {
         "vraag": "Kies het kommagetal 3.7 (zonder aanhalingstekens) en zet het om met int. Wat komt eruit?",
-        "antwoord": "3. Het stuk achter de komma wordt weggelaten, er wordt niet afgerond."
+        "antwoord": "3. Het stuk achter de punt valt weg; er wordt niet afgerond."
       },
       {
         "vraag": "Kies 42 met str. Wat is het resultaat, en wat kun je er nu niet meer mee?",
