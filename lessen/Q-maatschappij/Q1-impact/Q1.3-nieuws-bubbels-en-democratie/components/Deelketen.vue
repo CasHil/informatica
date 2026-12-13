@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een nepbericht en de correctie in een groep van 36 mensen (verzonnen speelgoedmodel).
+ * Een nepbericht en de correctie in een groep van 36 mensen (een eenvoudig model).
  * Elk punt kent vier anderen: de punten 3 en 8 stappen verderop, links en rechts rond de cirkel.
  * Het bericht begint bij persoon 0. De correctie begint bij persoon 9, drie rondes later.
  * Wie het bericht ziet, stuurt het door met een vaste regel: 8 van de 10 mensen doen dat

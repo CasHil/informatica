@@ -14,7 +14,7 @@ Wat doet techniek met wat we weten?
 <!--
 Les Q1.3. Vorige les: Q1.2 (werk en automatisering). Volgende les in het curriculum: Q1.4 (voorspellen). Deze les belooft daar niets van.
 Klaarleggen: wisbordjes en stiften, werkblad Q1.3 (één per leerling), exit-tickets.
-Geen computer nodig. De groep van 36, de gemeente Lindeveen en alle personen zijn verzonnen.
+Geen computer nodig.
 -->
 
 ---
@@ -58,7 +58,7 @@ layout: statement
 Een groep van 36 mensen. Het bericht begint bij één persoon, de correctie drie rondes later.
 
 <!--
-ONTDEKKEN (0:05 tot 0:06). Verzonnen groep, verzonnen bericht. "Zesendertig mensen. Elk punt kent vier anderen. Eén persoon plaatst een nepbericht. Wie het ziet, stuurt het soms door. Drie rondes later komt een correctie bij een andere persoon, en die wordt ook soms doorgestuurd."
+ONTDEKKEN (0:05 tot 0:06). "Zesendertig mensen. Elk punt kent vier anderen. Eén persoon plaatst een nepbericht. Wie het ziet, stuurt het soms door. Drie rondes later komt een correctie bij een andere persoon, en die wordt ook soms doorgestuurd."
 In het model delen 8 van de 10 mensen het bericht door en 4 van de 10 de correctie. Ik zeg nu nog niet wie van de twee verder komt.
 -->
 
@@ -236,12 +236,12 @@ clicks: 4
 </style>
 
 <!--
-VOORDOEN, hardop denken (0:21 tot 0:25). De burgemeester van Lindeveen en de opname zijn verzonnen. Elke klik is één denkstap, steeds de vier vragen in dezelfde volgorde. De klas zegt de vraag voordat ik klik.
+VOORDOEN, hardop denken (0:21 tot 0:25). Elke klik is één denkstap, steeds de vier vragen in dezelfde volgorde. De klas zegt de vraag voordat ik klik.
 Klik 1: "Eerst de schakel. Iemand maakt de opname met een programma: dus maken."
 Klik 2: "Plus of min? Voor de maker is het goedkoop. Voor wie het hoort, misleidend. Voor de democratie: kiezers kunnen niet meer afgaan op wat ze horen. Dat is een min."
 Klik 3: "Wie wint, wie verliest? Zoals in Q1.1. Wie wil misleiden, wint. De kiezers verliezen. Ook de burgemeester verliest, al heeft hij niets gedaan: een verliezer die er niet voor koos."
 Klik 4: "Nu de keten, met dus: een stem is goedkoop te maken, dus er komen nepopnames, dus mensen geloven straks ook echte opnames niet meer. Dat laatste vervolgeffect is voor een democratie misschien het ergste."
-Ik zeg erbij: de opname is verzonnen en het hele voorbeeld ook. Of dit zo gaat in het echt, kun je onderzoeken. Vanaf klik 3 zegt de klas het antwoord zelf.
+Ik zeg erbij: dit is een voorbeeld. Of het in het echt zo gaat, kun je onderzoeken. Vanaf klik 3 zegt de klas het antwoord zelf.
 -->
 
 ---
@@ -319,7 +319,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2a klassikaal en kort ik het 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4, 5a, 5b
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -331,7 +331,7 @@ Klaar? Dan maak je opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
 Havo: opdracht 3 (5 minuten), opdracht 4 (4 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a en 5b (5 minuten). Opstarten en materiaal pakken kost 2 minuten. Reken niet meer in. Opdracht 5c en 6 zijn huiswerk.
 Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?" Bij vwo vraag ik: "Welke maatregel kost de vrijheid van wie?"
 -->
@@ -345,7 +345,7 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aa
 3. Een maatregel, een winnaar en een verliezer
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Noem twee redenen waarom de correctie in het model achterliep. (doel 1) 2 Een app laat gebruikers met één knop een nepfoto maken van een gebouw dat brandt (verzonnen). Welke schakel, en plus of min? Leg uit. (doel 2) 3 Een gemeente laat alleen berichten van erkende kranten zien in haar nieuws-app (verzonnen). Noem een winnaar en een verliezer. (doel 3)
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Noem twee redenen waarom de correctie in het model achterliep. (doel 1) 2 Een app laat gebruikers met één knop een nepfoto maken van een gebouw dat brandt. Welke schakel, en plus of min? Leg uit. (doel 2) 3 Een gemeente laat alleen berichten van erkende kranten zien in haar nieuws-app. Noem een winnaar en een verliezer. (doel 3)
 Antwoorden: 1 later begonnen en minder doorgevers. 2 maken, min (iemand kan goedkoop misleiden); een plus kan ook met reden. 3 bijvoorbeeld winnaar: inwoners die betrouwbaar nieuws willen; verliezer: een nieuwe lokale nieuwssite of buurtblog die er niet bij mag, of inwoners die zo minder stemmen horen. Elk antwoord met een reden telt als goed.
 Ik sorteer de briefjes na de les op vraag 3: komt er een groep die de maatregel niet kiest, maar wel merkt? Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan geef ik aan het begin van Q1.4 één extra voorbeeld van een groep die een maatregel niet koos maar er last van heeft.
 -->
