@@ -2,11 +2,11 @@
 
 ## Ontdekken
 
-1. Regel 1 en 2. De router moet weten naar wie het pakketje gaat (regel 2) en welke buur de volgende is (regel 1). Regel 3 en 4 hoeft hij niet te lezen.
-2. Regel 1: het pakketje gaat naar een nieuwe buur.
-3. Regel 3 en 4. De poorten, het stuknummer en het bericht zijn voor de computers aan het eind. De routers hebben ze niet nodig.
+**a.** Regel 1 en 2. De router moet weten naar wie het pakketje gaat (regel 2) en welke buur de volgende is (regel 1). Regel 3 en 4 hoeft hij niet te lezen.
+**b.** Regel 1: het pakketje gaat naar een nieuwe buur.
+**c.** Regel 3 en 4. De poorten, het stuknummer en het bericht zijn voor de computers aan het eind. De routers hebben ze niet nodig.
 
-Veelgemaakte fouten: regel 4 bij de router aankruisen (de router opent het bericht niet); regel 1 vergeten (de router moet ook weten van welke buur het komt en naar welke het gaat); bij vraag 2 regel 2 noemen.
+Veelgemaakte fouten: regel 4 bij de router aankruisen (de router opent het bericht niet); regel 1 vergeten (de router moet weten welke buur het pakketje bracht en naar welke het gaat); bij b regel 2 noemen.
 
 ## Opdracht 1
 
@@ -25,11 +25,11 @@ Veelgemaakte fouten: regel 4 bij de router aankruisen (de router opent het beric
 
 **d.** (T1) Regel 2, 3 en 4.
 
-Veelgemaakte fouten: regel 3 bij internet zetten (poort lijkt op adres); regel 1 niet vervangen en regel 2 wel ("Van 192.0.2.44" wordt `router-school`); bij d regel 1 meetellen.
+Veelgemaakte fouten: regel 3 bij internet zetten (een poort lijkt op een adres), bij c regel 2 aanpassen in plaats van regel 1, en bij d regel 1 meetellen.
 
 ## Opdracht 2
 
-**a.** (T1) Het adres blijft gelijk: van 192.0.2.10 aan 198.51.100.7.
+**a.** (T1) De kop internet blijft gelijk: van 192.0.2.10 aan 198.51.100.7.
 
 | sprong | kop verbinding | kop internet |
 | --- | --- | --- |
@@ -38,13 +38,23 @@ Veelgemaakte fouten: regel 3 bij internet zetten (poort lijkt op adres); regel 1
 | 3 | van router-A naar router-B | van 192.0.2.10 aan 198.51.100.7 |
 | 4 | van router-B naar server-weer | van 192.0.2.10 aan 198.51.100.7 |
 
-**b.** (T1) De kop verbinding is **4 keer** gemaakt (één keer per sprong: door de laptop en door elk van de drie routers). De kop internet is **0 keer** vervangen: hij is bij Noor gemaakt en blijft tot de server.
+**b.** (T1) **4 keer**: één keer per sprong, door de laptop en door elk van de drie routers.
+
+**c.** (T1) **0 keer**: de kop internet is bij Noor gemaakt en blijft zo tot de server.
 
 Veelgemaakte fouten: 3 keer tellen (alleen de routers) of 5 (alle apparaten, ook de server); denken dat de routers hun eigen adres in de kop internet zetten.
 
 ## Opdracht 3
 
-**a.** (R) Het mailprogramma. **b.** (R) Het webprogramma. **c.** (R) Het naamprogramma. **d.** (T2) De muziekapp (poort 50400). **e.** (R) In de kop transport.
+**a.** (R) Het mailprogramma.
+
+**b.** (R) Het webprogramma.
+
+**c.** (R) Het naamprogramma.
+
+**d.** (T2) De muziekapp (poort 50400).
+
+**e.** (R) In de kop transport.
 
 Veelgemaakte fouten: bij e de kop internet noemen (adres en poort zijn niet hetzelfde); bij d de browser noemen omdat die "internet doet".
 
@@ -52,9 +62,11 @@ Veelgemaakte fouten: bij e de kop internet noemen (adres en poort zijn niet hetz
 
 **a.** (I) De kop verbinding gaat over de volgende buur, en elke router heeft andere buren. De kop internet gaat over de eindbestemming; die moet onderweg hetzelfde blijven, anders weet geen router meer waar het pakketje heen moet.
 
-**b.** (T2) Alleen de laag verbinding: de nieuwe satelliet krijgt een nieuwe manier om de kop verbinding te lezen en te maken. Internet, transport en toepassing hoeven niet te veranderen, omdat ze alleen hun eigen kop gebruiken.
+**b.** (T2) Alleen de laag verbinding: die krijgt een nieuwe manier om de kop verbinding te maken en te lezen.
 
-**c.** (I) De app hangt dan af van een laag die niet de laag toepassing is. Als er een nieuw soort verbinding komt, moet de app ook worden aangepast. Het idee van lagen is juist dat elke laag los te wisselen is.
+**c.** (T2) Internet, transport en toepassing gebruiken alleen hun eigen kop. Ze merken niet hoe het pakketje naar de volgende buur gaat.
+
+**d.** (I) De app hangt dan af van een laag die niet de laag toepassing is. Als er een nieuw soort verbinding komt, moet de app ook worden aangepast. Het idee van lagen is juist dat elke laag los te wisselen is.
 
 ## Opdracht 5
 
@@ -66,18 +78,18 @@ GET /over.html
 80
 ```
 
-(Uitgevoerd met `python3`: de uitvoer klopt.)
+**b.** (T1) Uitgevoerd met `python3`: de uitvoer hierboven klopt.
 
-**b.** (T2)
+**c.** (T2)
 
 ```python
 def volgende_sprong(pakketje, van, naar):
     return {"van": van, "naar": naar, "inhoud": pakketje["inhoud"]}
 ```
 
-Uitvoer bij de test: `router-thuis`, `router-aanbieder`, `GET /over.html`. De inhoud erbinnen is dezelfde dictionary: `q["inhoud"] is p["inhoud"]` is `True`.
+**d.** (T1) De test print `router-thuis`, `router-aanbieder` en `GET /over.html`.
 
-**c. (vwo)** (I)
+**e.** (vwo) (I)
 
 ```python
 route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]
@@ -94,13 +106,22 @@ router-thuis naar router-aanbieder 198.51.100.7
 router-aanbieder naar server 198.51.100.7
 ```
 
-Het adres `aan` verandert niet: de kop internet is onderweg nooit vervangen. De eerste sprong (laptop-Sam naar router-thuis) is al gemaakt door `inpakken`.
+De eerste sprong (laptop-Sam naar router-thuis) maakt `inpakken` al; daarom begint de lus bij 1.
+
+**f.** (vwo) (I) Het adres `aan` verandert niet: de kop internet wordt onderweg nooit vervangen.
 
 Veelgemaakte fouten: `pakketje["inhoud"]["van"]` gebruiken in plaats van `pakketje["van"]`; de nieuwe dictionary zonder `"inhoud"` maken; `range(len(route))` gebruiken en dan een `IndexError` krijgen.
 
 ## Opdracht 6
 
-**a.** (T2) Verbinding is lagen 1 en 2 (fysiek en datalink). Internet is laag 3 (netwerk). Transport is laag 4. Toepassing is lagen 5, 6 en 7 (sessie, presentatie en toepassing).
+**a.** (T2)
+
+| onze laag | lagen van het OSI-model |
+| --- | --- |
+| Verbinding | 1 en 2 (fysiek en datalink) |
+| Internet | 3 (netwerk) |
+| Transport | 4 (transport) |
+| Toepassing | 5, 6 en 7 (sessie, presentatie en toepassing) |
 
 **b.** (I) Het internet is gebouwd met de vier lagen van het TCP/IP-model; in de praktijk zitten sessie en presentatie in de toepassing zelf. Voor het begrijpen van het internet zijn vier lagen genoeg; de zeven lagen zijn vooral een leermodel.
 
