@@ -278,9 +278,9 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1b nog eens klassikaal. Daarn
 # Aan het werk: kies je route
 
 - Basis: opdracht 1c, 2a, 2b
-- Verdieping: opdracht 2a, 4a, 4b
+- Verdieping: opdracht 2a, 4a tot en met 4c
 - De eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -292,9 +292,9 @@ Klaar? Opdracht 3, 5 of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Ging het niet goed, dan doe ik eerst opdracht 1b klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 1c alleen, opdracht 2 en 4 in een tweetal met bestuurder en navigator die ik heb samengesteld; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 5 of 6).
+Ik zeg de zes punten: wat (de route), hoe (opdracht 1c alleen, opdracht 2 en 4 in een tweetal met bestuurder en navigator die ik heb samengesteld; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 5 of 6).
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik vraag onderweg "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Basis in de les: 1c (2 minuten), 2a en 2b (5 minuten met opstarten). Verdieping: 2a (3 minuten, het programma draaien) en 4a en 4b (ontbinden en d uitrekenen, 5 minuten). De rest is huiswerk.
+Basis in de les: 1c (2 minuten), 2a en 2b (5 minuten met opstarten). Verdieping: 2a (3 minuten, het programma draaien) en 4a tot en met 4c (ontbinden en d uitrekenen, 5 minuten). De rest is huiswerk.
 Ik loop eerst langs wie bij controle 5 of 6 twijfelde. Waar nodig sluit ik af met: "Wat is p, wat is q, wat is phi?"
 Computers: iedereen start Python in de eerste minuut. Wie Python niet snel start, doet 1c op papier.
 -->

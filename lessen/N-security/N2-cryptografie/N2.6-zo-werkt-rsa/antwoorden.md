@@ -2,7 +2,7 @@
 
 Alle getallen zijn met Python nagerekend (Python 3.13; elke versie vanaf 3.8 geeft hetzelfde).
 
-## Opdracht 1
+## Opdracht 1: Maak een sleutel
 
 **a.** (T1) n = 3 × 11 = **33**. phi = (3 - 1) × (11 - 1) = 2 × 10 = **20**.
 
@@ -17,25 +17,35 @@ d = **7**.
 
 **c.** (T1) p = 3, q = 23, e = 3: n = **69**, phi = 2 × 22 = **44**, d = **15** (3 × 15 = 45, rest bij 44 is 1; kleinere d geeft geen 1).
 
-**d.** (T1) m = 5: 5 tot de 3 is 125, 125 - 3 × 33 = 26. Het versleutelde getal is **26**. Terug: `pow(26, 7, 33)` geeft **5**.
+**d.** (T1) m = 5: 5 tot de 3 is 125, 125 - 3 × 33 = 26. Het versleutelde getal is **26**.
+
+**e.** (T1) `pow(26, 7, 33)` geeft **5**, de E.
 
 Veelgemaakte fouten: phi = 3 × 11 = 33 (dat is n); phi = (3 + 1) × (11 + 1); d als 20 + 1 = 21 (dat is 3 × 7 en zegt niets).
 
-## Opdracht 2
+## Opdracht 2: Voer het programma uit
 
 **a.** (T1) `[17, 14]` (H = 8 geeft 17, I = 9 geeft 14). Slide 9 gaf 17 voor de H.
 
 **b.** (T1) `ontsleutel([31, 20, 15, 11])` geeft **ZOEK**.
 
-**c.** (T2) Het programma laat **0** zien: voor geen enkele m gaat er iets mis. Met d = 26 laat het **51** zien: bijna alles gaat mis. Alleen een d met `e * d % phi == 1` werkt gegarandeerd. Een leerling die ook d = 7 probeert, ziet 0 fouten en heeft gelijk: bij n = 55 werkt elke d met `3 * d % 20 == 1`, omdat 20 het kleinste getal is dat zowel in 4 als in 10 past (de kleinste gemene veelvoud van p - 1 en q - 1). Dat is niet nodig voor de les. Zeg alleen: "de d uit phi werkt altijd; soms werkt ook een kleinere".
+**c.** (T1) **0**: voor geen enkele m gaat er iets mis.
 
-**d.** (I) `versleutel("HALLO")` geeft `[17, 1, 23, 23, 20]`. Twee dezelfde letters geven twee dezelfde getallen. Dat verraadt patronen: de aanvaller telt hoe vaak een getal voorkomt, zoals bij het Caesar-geheimschrift. Dat is een zwakte van letter voor letter versleutelen.
+**d.** (T1) **51**: bijna alles gaat mis.
 
-## Opdracht 3
+**e.** (T2) Alleen een d met `e * d % phi == 1` werkt gegarandeerd. Een leerling die ook d = 7 probeert, ziet 0 fouten en heeft gelijk: bij n = 55 werkt elke d met `3 * d % 20 == 1`, omdat 20 het kleinste getal is dat zowel in 4 als in 10 past (de kleinste gemene veelvoud van p - 1 en q - 1). Dat is niet nodig voor de les. Zeg alleen: "de d uit phi werkt altijd; soms werkt ook een kleinere".
+
+**f.** (T1) `versleutel("HALLO")` geeft `[17, 1, 23, 23, 20]`. Twee dezelfde letters geven twee dezelfde getallen.
+
+**g.** (I) Dat verraadt patronen: de aanvaller telt hoe vaak een getal voorkomt, zoals bij het Caesar-geheimschrift. Dat is een zwakte van letter voor letter versleutelen.
+
+## Opdracht 3: Maak je eigen sleutel
 
 **a.** (T1) n = 7 × 11 = **77**, phi = 6 × 10 = **60**.
 
-**b.** (T2) 7 en 60 hebben geen gemeenschappelijke deler (60 = 2 × 2 × 3 × 5). Voorbeeldcode:
+**b.** (T1) 7 en 60 hebben geen gemeenschappelijke deler (60 = 2 × 2 × 3 × 5).
+
+**c.** (T2) Voorbeeldcode:
 
 ```python
 phi = 60
@@ -48,29 +58,35 @@ print(d)
 
 Uitvoer: **43** (7 × 43 = 301, 5 × 60 = 300, rest 1).
 
-**c.** (I) 5 is een deler van 60. Dan is `5 * d % 60` altijd een veelvoud van 5: 0, 5, 10, ... Het wordt dus nooit 1, en er bestaat geen d. (Een leerling die antwoordt "5 is geen goede e omdat phi deelbaar is door 5" heeft het.)
+**d.** (I) 5 is een deler van 60. Dan is `5 * d % 60` altijd een veelvoud van 5: 0, 5, 10, ... Het wordt dus nooit 1, en er bestaat geen d. (Een leerling die antwoordt "5 is geen goede e omdat phi deelbaar is door 5" heeft het.)
 
-**d.** (T1) T = 20: `pow(20, 7, 77)` is **48**. Terug: `pow(48, 43, 77)` is **20**.
+**e.** (T1) T = 20: `pow(20, 7, 77)` is **48**. Terug: `pow(48, 43, 77)` is **20**.
 
-## Opdracht 4
+## Opdracht 4: Kraak de sleutel als aanvaller (verdieping)
 
 **a.** (T2) De voorwaarde is `n % p == 0`. Uitvoer: `(11, 13)`. p = **11**, q = **13**.
 
-**b.** (T2) phi = 10 × 12 = **120**. Met de lus voor e = 7: d = **103** (7 × 103 = 721 = 6 × 120 + 1).
+**b.** (T1) phi = 10 × 12 = **120**.
 
-**c.** (T1) Met n = 143 en d = 103: `ontsleutel([104, 115, 47, 132])` geeft **ZOEK**.
+**c.** (T2) Met de lus voor e = 7: d = **103** (7 × 103 = 721 = 6 × 120 + 1).
 
-**d.** (I) De meting hangt af van de computer: ongeveer **0,4 seconde** (0,2 tot 1 seconde is goed). Schatting voor priemgetallen van 20 cijfers: dat zijn 12 cijfers meer. Elke twee cijfers erbij is honderd keer zoveel werk, dus zes keer honderd keer zoveel: 10 tot de macht 12 keer zoveel. Dat is ongeveer 4 maal 10 tot de macht 11 seconden, rond de **12 000 jaar**. Goed is: tienduizenden jaren of "veel langer dan een mensenleven". Een leerling die 10 seconden of 100 seconden zegt, denkt nog lineair: terug naar slide 5.
+**d.** (T1) Met n = 143 en d = 103: `ontsleutel([104, 115, 47, 132])` geeft **ZOEK**.
 
-## Opdracht 5
+**e.** (T1) De meting hangt af van de computer: ongeveer **0,4 seconde** (0,2 tot 1 seconde is goed).
+
+**f.** (I) Schatting voor priemgetallen van 20 cijfers: dat zijn 12 cijfers meer. Elke twee cijfers erbij is honderd keer zoveel werk, dus zes keer honderd keer zoveel: 10 tot de macht 12 keer zoveel. Dat is ongeveer 4 maal 10 tot de macht 11 seconden, rond de **12 000 jaar**. Goed is: tienduizenden jaren of "veel langer dan een mensenleven". Een leerling die 10 seconden of 100 seconden zegt, denkt nog lineair: terug naar slide 5.
+
+## Opdracht 5: Lees een bericht zonder d (verdieping)
 
 **a.** (T2) De tabel koppelt 17 aan H, 1 aan A, 23 aan L, 20 aan O, enzovoort.
 
 **b.** (T2) `HALLO`.
 
-**c.** (I) Het kan omdat de aanvaller het slot ook heeft: hij versleutelt alle mogelijke berichten (26 letters) en legt ze naast het onderschepte bericht. Dat werkt zolang er weinig mogelijke berichten zijn. Wat helpt: veel langere blokken (een bericht van 200 cijfers kan niet in een tabel), en willekeurige opvulling (padding) zodat elke versleuteling van hetzelfde bericht anders is. Echte RSA versleutelt ook daarom meestal een korte, willekeurige sessiesleutel.
+**c.** (I) De aanvaller heeft het slot ook: hij versleutelt alle mogelijke berichten (26 letters) en legt ze naast het onderschepte bericht. Dat werkt zolang er weinig mogelijke berichten zijn.
 
-## Opdracht 6
+**d.** (I) Wat helpt: veel langere blokken (een bericht van 200 cijfers kan niet in een tabel), en willekeurige opvulling (padding) zodat elke versleuteling van hetzelfde bericht anders is. Echte RSA versleutelt ook daarom meestal een korte, willekeurige sessiesleutel.
+
+## Opdracht 6: Zet een handtekening (extra)
 
 **a.** (T1) `pow(8, 27, 55)` is **2**. `pow(2, 3, 55)` is **8**. Je krijgt de oorspronkelijke 8 terug.
 
