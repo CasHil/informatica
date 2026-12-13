@@ -3,7 +3,7 @@
     "component": "TweeDagen",
     "slug": "een-robuuste-besturing",
     "titel": "Een robuuste besturing",
-    "intro": "Een besturing die op de dag van de test goed werkt, werkt niet altijd goed. Hier zie je een slagboom die voor elke auto open moet gaan, binnen een deadline van 3,5 seconde. De boom zelf heeft 2000 milliseconden (ms) nodig om te openen. Het programma kijkt na elke sleep of er een auto staat: eerst met een sleep van 2000 ms. Links zie je een oefendag met drie auto’s, rechts een andere dag met vijf. Elke balk is de tijd die een auto wacht, de streep is de deadline. Ga met **Volgende** door de stappen.",
+    "intro": "Een slagboom gaat open voor elke auto, en een auto mag hoogstens 3,5 seconde wachten. De boom heeft 2000 ms nodig om open te gaan, en het programma kijkt na elke sleep van 2000 ms of er een auto staat. Links zie je een oefendag met drie auto's, rechts een andere dag met vijf. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Deadline",
@@ -11,7 +11,7 @@
       },
       {
         "term": "Sleep",
-        "uitleg": "De tijd dat het programma wacht tussen twee blikken. Een auto die net na een blik aankomt, wacht dus een hele sleep voordat de boom begint te openen."
+        "uitleg": "De tijd dat het programma wacht tussen twee blikken. Een auto die net na een blik aankomt, wacht een hele sleep voordat de boom opengaat."
       },
       {
         "term": "Robuust",
@@ -20,22 +20,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: haalt de besturing de deadline op dag 1? En op dag 2? Klik daarna op stap 1 en stap 2.",
-        "antwoord": "Dag 1: ja, alle auto's wachten 3,0 s, 2,0 s en 2,5 s. Dag 2: nee. De laatste auto wacht 3,9 s, dat is te lang. Het is dezelfde besturing, maar een andere dag."
+        "vraag": "Voorspel eerst: haalt de besturing de deadline op dag 1? En op dag 2? Ga daarna naar stap 1 en stap 2.",
+        "antwoord": "Dag 1 wel: de auto's wachten 3,0 s, 2,0 s en 2,5 s. Dag 2 niet: de laatste auto wacht 3,9 s. Het is dezelfde besturing op een andere dag."
       },
       {
         "vraag": "Waarom ging dag 1 wel goed?",
-        "antwoord": "De auto's kwamen toevallig niet vlak na een blik. Een toets op één dag laat dus niet zien of de besturing altijd werkt."
+        "antwoord": "De auto's kwamen toevallig niet vlak na een blik. Eén goede dag zegt dus niet dat de besturing altijd werkt."
       },
       {
-        "vraag": "Stap 3: nu is de sleep 1500 ms. Wat gebeurt er op beide dagen?",
-        "antwoord": "Beide dagen halen de deadline. De langste wachttijd is nu 3,0 s op dag 1 en 2,4 s op dag 2."
+        "vraag": "Ga naar stap 3: nu is de sleep 1500 ms. Halen beide dagen de deadline?",
+        "antwoord": "Ja. De langste wachttijd is 3,0 s op dag 1 en 2,4 s op dag 2."
       },
       {
-        "vraag": "Waarom is dat niet toevallig? Reken het na.",
-        "antwoord": "De boom heeft 2000 ms nodig. Met een sleep van 1500 wacht een auto in het slechtste geval 1500 plus 2000 is 3500 ms, en dat past precies. Met een sleep van 2000 is het slechtste geval 4000, en dat past niet."
+        "vraag": "Reken uit waarom een sleep van 1500 ms altijd genoeg is.",
+        "antwoord": "In het slechtste geval wacht een auto een hele sleep en daarna de boom: 1500 + 2000 = 3500 ms, precies de deadline. Met 2000 ms is het slechtste geval 4000 ms."
       }
     ],
-    "kern": "Een besturing is robuust als hij de eis op elke dag haalt, niet alleen op de dag dat je hem test. Reken daarom met het slechtste geval."
+    "kern": "Een besturing is robuust als hij de eis op elke dag haalt, niet alleen op de dag van de test. Reken daarom met het slechtste geval."
   }
 ]

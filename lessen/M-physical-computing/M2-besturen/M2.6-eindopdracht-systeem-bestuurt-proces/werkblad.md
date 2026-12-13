@@ -2,16 +2,14 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Leg de werkbladen van M2.4 en M2.5 naast dit blad. Samen met je programma vormen ze je dossier.
 
 ## De eindopdracht
 
-Je hebt in drie lessen een systeem gebouwd dat een proces bestuurt: eisen, model, opstelling, besturing en testen. Vandaag laat je zien dat het ook op een andere dag en bij een storing werkt, verbeter je wat niet goed is en laat je het zien. Wat je inlevert:
+Je systeem werkt op de oefendag. Vandaag laat je zien of het ook op een andere dag en bij een storing werkt. Je verbetert wat niet goed gaat en laat het systeem zien in een demo. Je levert in:
 
-1. de werkbladen van M2.4, M2.5 en M2.6, ingevuld;
-2. je programma (één `.py`-bestand, met `SCENARIO = 0` bovenaan);
+1. de ingevulde werkbladen van M2.4, M2.5 en M2.6;
+2. je programma: één `.py`-bestand, met `SCENARIO = 0` bovenaan;
 3. het reflectieformulier en de verklaring eigen werk (onderaan dit blad).
 
 ## De mijlpalen
@@ -20,16 +18,16 @@ Je hebt in drie lessen een systeem gebouwd dat een proces bestuurt: eisen, model
 | --- | --- | --- | --- | --- |
 | 1 | het model is goedgekeurd (M2.4) | docent | | |
 | 2 | de opstelling meet goed (M2.4) | docent | | |
-| 3 | de besturing draait en haalt de oefenronde (M2.5) | buurtweetal | | |
-| 4 | de proefronde is getest, regelvraag beantwoord (M2.5) | docent | | |
+| 3 | de besturing haalt de oefenronde (M2.5) | buurtweetal | | |
+| 4 | de proefronde is getest, de regelvraag beantwoord (M2.5) | docent | | |
 | 5 | de toets is gedaan en verbeterd, de eindbalans is ingevuld (vandaag) | docent | | |
 | 6 | ingeleverd en gedemonstreerd (vandaag) | docent | | |
 
-Mijlpaal 4 nog niet af? Doe die als eerste: je docent stelt je een vraag over een regel van je besturing.
+Is mijlpaal 4 nog niet af? Begin daarmee: je docent stelt je een vraag over een regel van je besturing.
 
-## Stap 1: de toets op alle scenario's (ongeveer 2 minuten)
+## Stap 1: de toets op alle scenario's
 
-Zet `draai_scenarios.py` naast je programma en voer uit in het terminalvenster: `python3 draai_scenarios.py mijn_besturing.py` (vervang de naam). Het script draait scenario 0, 1 en 2. Scenario 0 is de oefenronde, scenario 1 een andere dag, scenario 2 de storing. Schrijf de uitkomst per eis op.
+Zet `draai_scenarios.py` in de map van je programma. Typ in het terminalvenster `python3 draai_scenarios.py` met de naam van je programma erachter, bijvoorbeeld `python3 draai_scenarios.py kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Schrijf per eis de uitkomst op.
 
 | scenario | eis | uitkomst | goed of fout |
 | --- | --- | --- | --- |
@@ -39,67 +37,69 @@ Zet `draai_scenarios.py` naast je programma en voer uit in het terminalvenster: 
 | 1 | | | |
 | 2 | | | |
 
-## Stap 2: verbeteren (ongeveer 6 minuten)
+## Stap 2: verbeteren
 
-Valt een eis? Bepaal eerst **welke eis** valt en wat het **zoekgebied** is (welke regel of welk getal bepaalt de uitkomst). Verander dan **één ding** en draai opnieuw. Zijn alle eisen goed? Maak het dan moeilijker (vwo: zie onderaan) of help een buurtweetal.
+Gaat een eis fout? Schrijf eerst op **welke eis** fout gaat en wat het **zoekgebied** is: welke regel of welk getal bepaalt die uitkomst. Verander dan **één ding** en draai de toets opnieuw.
 
-| de eis die viel | het zoekgebied | wat ik veranderde (één ding) | uitkomst voor | uitkomst na |
+| eis die fout ging | zoekgebied | wat ik veranderde (één ding) | uitkomst ervoor | uitkomst erna |
 | --- | --- | --- | --- | --- |
 | | | | | |
 | | | | | |
 | | | | | |
 
-## Stap 3: de eindbalans (ongeveer 4 minuten)
+Zijn alle eisen goed? Help dan een buurtweetal, of maak stap 5 (vwo).
 
-Eén regel per eis. Wees eerlijk: een eis die niet gehaald is, schrijf je op met het getal en je poging.
+## Stap 3: de eindbalans
 
-| eis | bewezen met (scenario en test) | uitkomst | gehaald? | bekend gebrek en wat je probeerde |
+Schrijf voor elke eis één regel. Is een eis niet gehaald, schrijf dan het getal op en wat je hebt geprobeerd.
+
+| eis | bewezen met (scenario of test) | uitkomst | gehaald? | bekend gebrek en wat je probeerde |
 | --- | --- | --- | --- | --- |
 | | | | | |
 | | | | | |
 | | | | | |
 | | | | | |
 
-## Stap 4: de proef voor de demo (ongeveer 2 minuten)
+## Stap 4: de proef voor de demo
 
-Een demo laat zien wat je systeem doet met een proef: je zegt vooraf wat je verwacht, draait, en vergelijkt.
+In de demo laat je een proef zien: je zegt vooraf wat je verwacht, draait de toets en vergelijkt.
 
-| onderdeel | invullen |
+| | invullen |
 | --- | --- |
-| wat verander je (andere ronde, een storing, een andere dag, een eigen scenario)? | |
-| je voorspelling vooraf, met een getal | |
-| wat zei de toets? | |
-| klopte je voorspelling? Zo niet: waarom niet? | |
+| Wat verander je? (een andere ronde, een andere dag, de storing, een eigen scenario) | |
+| Je voorspelling, met een getal | |
+| Wat zei de toets? | |
+| Klopte je voorspelling? Zo niet: waarom niet? | |
 
 ## De demoronde
 
-Vier minuten per tweetal, voor een buurtweetal. Zeg je voorspelling, draai, vergelijk, en laat de ander een top en een tip opschrijven.
+Elk tweetal krijgt vier minuten, voor een ander tweetal. Zeg je voorspelling, draai de toets en vergelijk. Het andere tweetal schrijft een top en een tip op.
 
-| van wie | top (wat werkte goed, met een voorbeeld) | tip (wat kan beter, met een voorbeeld) |
+| van wie | top: wat werkte goed? Geef een voorbeeld. | tip: wat kan beter? Geef een voorbeeld. |
 | --- | --- | --- |
 | | | |
 | | | |
 
 ## Zo word je beoordeeld
 
-Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je docent van iedereen verwacht. Het cijfer is een gewogen gemiddelde.
+Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je docent van iedereen verwacht. Je cijfer is een gewogen gemiddelde.
 
 | Onderdeel | Telt voor | Niveau 2 betekent | Samen of alleen |
 | --- | --- | --- | --- |
-| Eisen en model | 15% | drie meetbare eisen (getal, grens, moment) waarvan één met een deadline; diagram met voorwaarden op elke pijl; regelkring volledig | samen |
-| Opstelling en ijking | 10% | aansluiting beschreven; ijkfactor binnen de marge; omzetting staat in het programma | samen |
-| Werking | 20% | alle eisen van de oefenronde goed en de code volgt het diagram | samen |
-| Realtime: de ronde | 10% | de ronde volgt uit deadline min actuator en staat in het programma | samen |
-| Testen en de storing | 15% | zes tests met soorten en verwachting vooraf, scenario 1 en 2 gedraaid, één fout verbeterd, eindbalans ingevuld | samen |
-| Samenwerken en proces | 10% | logboek elke les ingevuld, mijlpalen gehaald, tops en tips bruikbaar | alleen |
-| Je eigen besturing uitleggen | 15% | twee regelvragen: je legt uit wat een regel doet en waarom | alleen |
-| Demo en terugblik | 5% | een voorbereide proef en een reflectieformulier met wat werkt, wat niet en een verbeterpunt | alleen |
+| Eisen en model | 15% | drie meetbare eisen, één met een deadline; een voorwaarde op elke pijl; regelkring volledig | samen |
+| Opstelling en ijking | 10% | aansluiting beschreven; ijking klopt en staat in het programma | samen |
+| Werking | 20% | alle eisen van de oefenronde gehaald; de code volgt het diagram | samen |
+| Realtime: de ronde | 10% | de ronde komt uit deadline min actuator en staat in het programma | samen |
+| Testen en de storing | 15% | zes tests met soort en verwachting vooraf; scenario 1 en 2 gedraaid; één fout verbeterd; eindbalans ingevuld | samen |
+| Samenwerken en proces | 10% | logboek elke les ingevuld; mijlpalen gehaald; bruikbare tops en tips | alleen |
+| Je eigen besturing uitleggen | 15% | bij twee regelvragen leg je uit wat een regel doet en waarom | alleen |
+| Demo en terugblik | 5% | een voorbereide proef; een reflectieformulier met wat werkt, wat niet en een verbeterpunt | alleen |
 
-Wie de eigen besturing niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
+Kun je je eigen besturing niet uitleggen, dan volgt eerst een gesprek en krijg je nog geen cijfer.
 
-## Voor vwo
+## Stap 5: een eigen scenario (vwo)
 
-**Maak zelf een scenario dat je besturing moeilijk vindt.** Verander in je programma de regel met `scenarios.wereld(...)` in een eigen wereld, bijvoorbeeld een kamer die kouder is, een plantenbak met meer ruis of een slagboom met auto's dicht op elkaar (de eigenschappen van de werelden staan in de uitleg bij `Kamer`, `Plantenbak` en `Slagboom` in `scenarios.py`):
+Bedenk een wereld die je besturing moeilijk vindt: een kamer die kouder is, een plantenbak met meer ruis of een slagboom met auto's dicht op elkaar. Wat je kunt instellen, staat in `scenarios.py` bij `Kamer`, `Plantenbak` en `Slagboom`. Zet bijvoorbeeld dit in de plaats van de regel met `scenarios.wereld(...)`:
 
 ```python
 kamer = scenarios.Kamer(begin=14, buiten=4, ruis=15)
@@ -109,19 +109,35 @@ sim.stil = True
 scenarios.rapport_bij_einde(kamer)
 ```
 
-Zet dit in plaats van de regel met `scenarios.wereld(...)`. Draai, kijk in het rapport en beoordeel zelf met de eisen van M2.4. Schrijf in de eindbalans wat er gebeurde en of je besturing het aankan. Doe ook het ronde-onderzoek van M2.5 als je dat nog niet deed.
+Start het programma en lees het rapport. Haalt je besturing de eisen uit M2.4? Schrijf in de eindbalans wat er gebeurde.
 
-## Het reflectieformulier (alleen, ongeveer 15 minuten, thuis)
+## Het reflectieformulier
 
-1. Wat werkte goed in het practicum? Noem een concreet moment.
-2. Kies één regel of functie van je partner. Leg uit wat hij doet en waarom hij zo is geschreven.
-3. Hoe verliep de samenwerking? Wat deed je zelf, wat deed je partner, en wat zou je de volgende keer anders doen?
-4. Wat is het eerste wat je zou verbeteren, en waarom?
-5. Een systeem dat op één dag goed is, is nog niet robuust. Wat heb je in dit practicum gedaan om dat te weten te komen?
+Vul dit thuis in, alleen. Het kost ongeveer 15 minuten.
+
+1. Wat werkte goed in het practicum? Noem een moment.
+
+    ......................................................
+
+2. Kies een regel of functie die je partner schreef. Leg uit wat die doet en waarom hij zo geschreven is.
+
+    ......................................................
+
+3. Wat deed jij en wat deed je partner? Wat zou je de volgende keer anders doen in de samenwerking?
+
+    ......................................................
+
+4. Wat zou je als eerste verbeteren aan je systeem, en waarom?
+
+    ......................................................
+
+5. Een systeem dat op één dag goed werkt, is nog niet robuust. Hoe heb je in dit practicum gecontroleerd of het jouwe robuust is?
+
+    ......................................................
 
 ## Verklaring eigen werk
 
-Ik heb dit werk zelf gemaakt met mijn partner. Wat ik uit een andere bron haalde (een stuk code van hoogstens vijf regels, uitleg van een AI-hulp), staat met de bron in mijn logboek. Ik kan elke regel van mijn programma uitleggen.
+Ik heb dit werk zelf gemaakt met mijn partner. Wat ik uit een andere bron haalde (een stuk code van hoogstens vijf regels, of uitleg van een AI-hulp), staat met de bron in mijn logboek. Ik kan elke regel van mijn programma uitleggen.
 
 Handtekening: ............................................  Datum: ..............
 
