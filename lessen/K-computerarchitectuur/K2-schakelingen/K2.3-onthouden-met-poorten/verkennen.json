@@ -4,34 +4,34 @@
     "dia": 4,
     "slug": "flipflop",
     "titel": "De flipflop als geheugen",
-    "intro": "Een geheugen onthoudt een bit, ook als de invoer verdwijnt. Een gewone schakeling kan dat niet, want haar uitkomst hangt alleen van de huidige invoer af. Een flipflop bestaat uit twee NOR-poorten die elkaars uitgang als ingang krijgen. Met **S** zet je Q op 1, met **R** zet je Q op 0, en bij S = 0 en R = 0 blijft Q zoals hij was. Klik op **Volgende** en kijk wat Q doet bij elke stand van S en R. Onder het plaatje staat wat er gebeurt.",
+    "intro": "Twee NOR-poorten krijgen elkaars uitgang als ingang. Met **S** zet je Q op 1, met **R** op 0. Klik op **Volgende** en kijk wat Q doet bij elke stand van S en R.",
     "opdrachten": [
       {
-        "vraag": "Bij stap 1, 3 en 5 staan S en R allebei op 0. Voorspel Q bij stap 3 voordat je klikt. Is Q hetzelfde als bij stap 1?",
-        "antwoord": "Nee. Bij stap 1 is Q 0, bij stap 3 is Q 1 en bij stap 5 weer 0. Dezelfde ingangen, andere uitgang: de schakeling onthoudt wat er daarvoor gebeurde."
+        "vraag": "Bij stap 1, 3 en 5 zijn S en R allebei 0. Voorspel Q bij stap 3. Is Q hetzelfde als bij stap 1?",
+        "antwoord": "Nee. Bij stap 1 is Q 0, bij stap 3 is Q 1 en bij stap 5 weer 0. Dezelfde invoer, een andere uitgang: de schakeling onthoudt wat er daarvoor gebeurde."
       },
       {
-        "vraag": "Wat doet S = 1, en wat doet R = 1?",
+        "vraag": "Wat doet S = 1? En R = 1?",
         "antwoord": "S = 1 zet Q op 1 (instellen). R = 1 zet Q op 0 (wissen)."
       },
       {
         "vraag": "Wat doet de schakeling bij S = 0 en R = 0?",
-        "antwoord": "Hij houdt vast: Q blijft zoals hij was. Zo bewaart hij één bit."
+        "antwoord": "Hij houdt Q vast. Zo bewaart hij één bit."
       }
     ],
-    "kern": "Een flipflop bewaart één bit. Bij S = 0 en R = 0 houdt hij Q vast, dus de uitgang hangt ook af van wat er eerder gebeurde.",
+    "kern": "Een flipflop bewaart één bit. Bij S = 0 en R = 0 houdt hij Q vast, dus Q hangt ook af van wat er eerder gebeurde.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "NOR",
-        "uitleg": "Een OR-poort met een rondje erachter: de uitkomst is 1 alleen als beide ingangen 0 zijn. Zodra één ingang 1 is, is de uitkomst 0."
+        "uitleg": "Een OR-poort met een rondje erachter. Hij geeft alleen 1 als beide ingangen 0 zijn."
       },
       {
         "term": "S, R, Q en niet Q",
-        "uitleg": "S (instellen) en R (wissen) zijn de ingangen. Q is de bewaarde bit. Niet Q is altijd het omgekeerde van Q."
+        "uitleg": "S (instellen) en R (wissen) zijn de ingangen. Q is de bewaarde bit, niet Q het omgekeerde."
       }
     ],
     "props": {
@@ -50,7 +50,7 @@
     "dia": 7,
     "slug": "flipflop-uitproberen",
     "titel": "Een flipflop uitproberen",
-    "intro": "Een flipflop is een schakeling van twee NOR-poorten die één bit bewaart. De ingangen zijn **S** (instellen) en **R** (wissen). Q is de bewaarde bit en niet Q het omgekeerde. Klik op het vakje bij **S** of **R** om de ingang tussen 0 en 1 om te zetten. De poorten rekenen meteen opnieuw. Aan het begin is Q 0.",
+    "intro": "Klik op het vakje bij **S** of **R** om de ingang om te zetten. De poorten rekenen meteen opnieuw. Aan het begin is Q 0.",
     "stappen": 0,
     "opdrachten": [
       {
@@ -62,27 +62,23 @@
         "antwoord": "Q wordt 0 en blijft 0."
       },
       {
-        "vraag": "Je begint met S = 0, R = 0 en Q = 0. Na je klikjes op S staan S en R weer allebei op 0. Wat is nu anders dan aan het begin?",
-        "antwoord": "Q is nu 1. De ingangen zijn precies hetzelfde als aan het begin, maar de uitgang is anders: de flipflop heeft onthouden dat S even 1 was."
-      },
-      {
         "vraag": "Zet S en R allebei op 1. Wat zie je bij Q en niet Q?",
-        "antwoord": "Allebei zijn ze 0. Dat is verwarrend, want niet Q hoort het omgekeerde van Q te zijn. Daarom gebruik je S = 1 en R = 1 tegelijk niet."
+        "antwoord": "Ze zijn allebei 0, terwijl niet Q het omgekeerde van Q hoort te zijn. Daarom mag S = 1 en R = 1 niet."
       }
     ],
     "kern": "De lus houdt de waarde vast: Q blijft zoals hij was zolang S en R allebei 0 zijn.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "NOR",
-        "uitleg": "Een OR-poort met een rondje erachter: de uitkomst is 1 alleen als beide ingangen 0 zijn. Zodra één ingang 1 is, is de uitkomst 0."
+        "uitleg": "Een OR-poort met een rondje erachter. Hij geeft alleen 1 als beide ingangen 0 zijn."
       },
       {
         "term": "S, R, Q en niet Q",
-        "uitleg": "S (instellen) en R (wissen) zijn de ingangen. Q is de bewaarde bit. Niet Q is altijd het omgekeerde van Q."
+        "uitleg": "S (instellen) en R (wissen) zijn de ingangen. Q is de bewaarde bit, niet Q het omgekeerde."
       }
     ]
   },
@@ -91,38 +87,34 @@
     "dia": 11,
     "slug": "hoe-een-flipflop-vasthoudt",
     "titel": "Hoe een flipflop vasthoudt",
-    "intro": "Een flipflop onthoudt omdat elke NOR-poort de uitgang van de andere poort als ingang heeft. Hier zie je dat in tikken. Een **tik** is een ronde waarin alle poorten tegelijk naar hun ingangen kijken en hun uitgang bijwerken. Klik op **Volgende** en volg wat er na elke tik verandert. Let op de poort die verandert en op waarom Q blijft staan nadat S weer 0 is.",
+    "intro": "Hier zie je in tikken hoe de twee poorten elkaar vasthouden. Een **tik** is een ronde waarin alle poorten tegelijk hun uitgang bijwerken. Klik op **Volgende** en kijk welke poort na elke tik verandert.",
     "opdrachten": [
       {
-        "vraag": "Voorspel voor de laatste stap: S gaat terug naar 0. Wat wordt Q?",
-        "antwoord": "Q blijft 1. De onderste NOR heeft nu Q = 1 als ingang en geeft daardoor 0. De bovenste NOR ziet dan R = 0 en niet Q = 0, dus Q blijft 1."
+        "vraag": "Waarom verandert Q niet meteen als S 1 wordt?",
+        "antwoord": "Alle poorten rekenen tegelijk, met wat er voor de tik stond. Eerst verandert de onderste poort, pas een tik later ziet de bovenste dat."
       },
       {
-        "vraag": "Waarom verandert Q niet meteen als S naar 1 gaat?",
-        "antwoord": "Alle poorten rekenen tegelijk, op basis van wat er vóór de tik stond. Eerst verandert alleen de onderste poort, daarna pas ziet de bovenste dat."
-      },
-      {
-        "vraag": "Wat houdt Q vast als S en R allebei 0 zijn?",
-        "antwoord": "De twee poorten houden elkaar vast. Q en niet Q zijn elkaars omgekeerde en elke poort leest de uitgang van de andere."
+        "vraag": "Voorspel voor de laatste stap: S wordt weer 0. Wat wordt Q?",
+        "antwoord": "Q blijft 1. De onderste NOR krijgt Q = 1 en geeft dus 0. De bovenste krijgt dan twee nullen en geeft 1."
       }
     ],
-    "kern": "In een flipflop leest elke poort de uitgang van de andere. Die lus houdt de waarde vast, ook als S en R weer 0 zijn.",
+    "kern": "In een flipflop leest elke poort de uitgang van de andere. Die lus houdt de waarde vast.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "NOR",
-        "uitleg": "Een OR-poort met een rondje erachter: de uitkomst is 1 alleen als beide ingangen 0 zijn. Zodra één ingang 1 is, is de uitkomst 0."
+        "uitleg": "Een OR-poort met een rondje erachter. Hij geeft alleen 1 als beide ingangen 0 zijn."
       },
       {
         "term": "Tik",
-        "uitleg": "Een ronde waarin alle poorten tegelijk hun ingangen bekijken en hun uitgang bijwerken. Een echte chip doet dat in een miljardste seconde."
+        "uitleg": "Een ronde waarin alle poorten tegelijk hun ingangen bekijken en hun uitgang bijwerken. Een chip doet dat in een miljardste seconde."
       },
       {
         "term": "S, R, Q en niet Q",
-        "uitleg": "S (instellen) en R (wissen) zijn de ingangen. Q is de bewaarde bit. Niet Q is altijd het omgekeerde van Q."
+        "uitleg": "S (instellen) en R (wissen) zijn de ingangen. Q is de bewaarde bit, niet Q het omgekeerde."
       }
     ],
     "props": {
@@ -141,26 +133,26 @@
     "dia": 13,
     "slug": "een-byte-in-flipflops",
     "titel": "Een byte in acht flipflops",
-    "intro": "Eén flipflop bewaart één bit. Zet je er acht naast elkaar, dan bewaren ze samen een getal in binair: een byte. Elke flipflop heeft een gewicht, dat boven hem staat. Het getal is de som van de gewichten van de flipflops die op 1 staan. Klik op **Volgende** om drie getallen na elkaar op te slaan. Onder het plaatje staat hoe het getal is opgebouwd.",
+    "intro": "Acht flipflops naast elkaar bewaren een getal: een byte. Boven elke flipflop staat zijn gewicht. Klik op **Volgende** om drie getallen na elkaar op te slaan.",
     "opdrachten": [
       {
-        "vraag": "Welke flipflops staan op 1 als je het getal 37 wilt bewaren? Reken: 37 = 32 + 4 + 1.",
-        "antwoord": "De flipflops met gewicht 32, 4 en 1. In bits: 00100101."
+        "vraag": "Welke flipflops staan op 1 bij het getal 37?",
+        "antwoord": "De flipflops met gewicht 32, 4 en 1, want 37 = 32 + 4 + 1. In bits: 00100101."
       },
       {
         "vraag": "Wat is het grootste getal dat in acht flipflops past?",
-        "antwoord": "255: alle flipflops staan op 1, 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1."
+        "antwoord": "255: alle acht staan op 1."
       },
       {
         "vraag": "Hoeveel flipflops heb je minstens nodig voor het getal 300?",
-        "antwoord": "9. Acht flipflops halen niet verder dan 255. Negen geven 2 tot de macht 9 = 512 standen, dus 0 tot en met 511."
+        "antwoord": "9. Acht flipflops komen maar tot 255, negen tot 511."
       }
     ],
-    "kern": "Acht flipflops bewaren samen een byte: een getal van 0 tot en met 255. Elke extra flipflop verdubbelt het aantal getallen.",
+    "kern": "Acht flipflops bewaren een getal van 0 tot en met 255. Elke extra flipflop verdubbelt het aantal getallen.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "Byte",
@@ -168,7 +160,7 @@
       },
       {
         "term": "Gewicht",
-        "uitleg": "Wat een 1 op die plek waard is. Van rechts naar links zijn de gewichten 1, 2, 4, 8, 16, 32, 64 en 128. Het getal is de som van de gewichten waar een 1 staat."
+        "uitleg": "Wat een 1 op die plek waard is. Van rechts naar links: 1, 2, 4, 8, 16, 32, 64 en 128."
       }
     ],
     "props": {
@@ -185,7 +177,7 @@
     "dia": 15,
     "slug": "binair-tellen-met-flipflops",
     "titel": "Binair tellen met acht bits",
-    "intro": "Acht flipflops naast elkaar bewaren samen een getal tussen 0 en 255. Elke flipflop heeft een gewicht en het getal is de som van de gewichten van de flipflops die op 1 staan. Hier zie je 16 getallen na elkaar. Klik op **Volgende** en kijk welke flipflops er bij elk getal op 1 staan. Onder het plaatje staat hoe het getal is opgebouwd.",
+    "intro": "Hier zie je zestien getallen na elkaar in acht flipflops, van 0 tot en met 255. Klik op **Volgende** en kijk welke flipflops bij elk getal op 1 staan.",
     "props": {
       "waarden": [
         0,
@@ -227,12 +219,12 @@
     "stappen": 15,
     "opdrachten": [
       {
-        "vraag": "Voorspel: welke flipflops staan op 1 bij het getal 9? Klik tot je er bent.",
+        "vraag": "Voorspel welke flipflops op 1 staan bij het getal 9. Klik daarna tot je er bent.",
         "antwoord": "De flipflops met gewicht 8 en 1, want 8 + 1 = 9."
       },
       {
         "vraag": "Wat gebeurt er met de flipflops als je van 127 naar 128 gaat?",
-        "antwoord": "Alle zeven flipflops rechts gaan van 1 naar 0 en de flipflop met gewicht 128 gaat naar 1. Eén erbij verandert dus alle bits."
+        "antwoord": "De zeven rechter flipflops gaan van 1 naar 0, en de flipflop met gewicht 128 gaat naar 1. Eén erbij verandert dus alle bits."
       },
       {
         "vraag": "Wat valt je op aan de getallen 1, 2, 4, 8 en 16?",
@@ -243,7 +235,7 @@
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "Byte",
@@ -251,7 +243,7 @@
       },
       {
         "term": "Gewicht",
-        "uitleg": "Wat een 1 op die plek waard is. Van rechts naar links zijn de gewichten 1, 2, 4, 8, 16, 32, 64 en 128. Het getal is de som van de gewichten waar een 1 staat."
+        "uitleg": "Wat een 1 op die plek waard is. Van rechts naar links: 1, 2, 4, 8, 16, 32, 64 en 128."
       }
     ]
   }
