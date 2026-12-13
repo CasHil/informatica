@@ -1,6 +1,6 @@
 # Antwoorden B1.5: Twee sorteeralgoritmen vergelijken
 
-Alle getallen zijn nageteld met het programma `sorteertellen.py` uit deze map (Python 3.13).
+Alle getallen zijn nageteld met het programma `sorteertellen.py` uit deze map.
 
 ## Opdracht 1
 
@@ -44,7 +44,7 @@ Totaal: **15 vergelijkingen en 5 wissels**.
 
 Nagerekend: omgekeerde rij van 20 geeft selection sort (190, 10) en insertion sort (190, 190).
 
-**c.** (I) Ja: insertion sort doet nooit meer vergelijkingen dan selection sort. Op een omgekeerde rij evenveel, op de meeste rijen minder. Havo mag dit baseren op de tabel uit de les en opdracht 2; vwo legt het uit in 4c.
+**c.** (I) Ja, insertion sort: die doet nooit meer vergelijkingen dan selection sort. Op een omgekeerde rij evenveel, op de meeste rijen minder. Havo mag dit baseren op de tabel uit de les en opdracht 2; vwo legt het uit in 4c.
 
 ## Opdracht 4
 
@@ -66,9 +66,9 @@ Wie verder denkt: insertion sort doet evenveel wissels als er paren in de verkee
 | --- | --- | --- | --- | --- |
 | gesorteerd | 4950 | 0 | 99 | 0 |
 | omgekeerd | 4950 | 50 | 4950 | 4950 |
-| door elkaar | 4950 | ongeveer 90 tot 99 | meestal 2300 tot 2850 | meestal 2200 tot 2750 |
+| door elkaar | 4950 | ongeveer 88 tot 99 | meestal 2300 tot 2850 | meestal 2200 tot 2750 |
 
-Vijf keer uitgevoerd gaf voor insertion sort (2725, 2631), (2520, 2424), (2645, 2552), (2703, 2608) en (2906, 2814), en voor selection sort steeds 4950 vergelijkingen en 94 of 95 wissels. Het gemiddelde over veel rijen ligt rond 2570 vergelijkingen en 2475 wissels.
+Over 2000 rijen gaf insertion sort gemiddeld ongeveer 2570 vergelijkingen en 2475 wissels; selection sort deed altijd 4950 vergelijkingen en 88 tot 99 wissels.
 
 Havo voorspelt hier zonder formule. Goed genoeg is: selection sort doet altijd evenveel vergelijkingen en veel meer dan 100; insertion sort doet op de gesorteerde rij 99 en op de omgekeerde rij evenveel als selection sort.
 
