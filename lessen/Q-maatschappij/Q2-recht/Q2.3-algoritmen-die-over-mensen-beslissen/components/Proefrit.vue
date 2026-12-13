@@ -4,7 +4,6 @@
  * Modus "burger": je ziet alleen de uitkomst van je laatste aanvraag, zonder score en zonder geschiedenis.
  * Modus "onderzoeker": score en geschiedenis staan in beeld, je mag onbeperkt proberen.
  * De regel is een zuivere functie van de invoer. Het beeld hangt niet aan het kliknummer.
- * Alle gegevens zijn verzonnen (Gemeente Dorpsveld, kamerhuursubsidie).
  */
 import { computed, ref } from 'vue'
 

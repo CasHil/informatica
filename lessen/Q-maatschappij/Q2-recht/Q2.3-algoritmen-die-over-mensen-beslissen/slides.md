@@ -14,7 +14,7 @@ Algoritmen die over mensen beslissen
 <!--
 Les Q2.3, alleen vwo. Vorige les: Q2.2 (juridische aspecten). Volgende les: Q3.1 (hv-les).
 Klaarleggen: wisbordjes en stiften, werkblad Q2.3 (één per leerling), exit-tickets.
-Geen computer nodig voor de les. Alle gemeenten, personen en bedragen in de oefeningen zijn verzonnen.
+Geen computer nodig voor de les.
 Het echte geval op slide 14 is een gedocumenteerd feit met bron en jaartal (zie lesplan, Materiaal); er worden geen personen genoemd.
 -->
 
@@ -46,7 +46,7 @@ layout: statement
 Gemeente Dorpsveld, kamerhuursubsidie. Kom erachter hoe.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Alles is verzonnen: de gemeente, de regel en de aanvragers.
+ONTDEKKEN (0:03 tot 0:04).
 Opdracht aan de klas: "Het systeem heeft een geheime regel. Jullie mogen aanvragen invullen en kijken wat eruit komt. Raad welke kenmerken meetellen."
 Eerst speel ik de burger: één aanvraag, één uitkomst. Daarna mogen jullie onderzoeker zijn.
 -->
@@ -169,7 +169,7 @@ clicks: 4
 <Brief />
 
 <!--
-VOORDOEN, hardop denken (0:19 tot 0:23). De brief is van Gemeente Dorpsveld (verzonnen), de aanvrager is Noor uit de ontdekking: 2 verhuizingen, wisselend inkomen, wijk Zuid, 65 punten, grens 50.
+VOORDOEN, hardop denken (0:19 tot 0:23). De brief is van Gemeente Dorpsveld, de aanvrager is Noor uit de ontdekking: 2 verhuizingen, wisselend inkomen, wijk Zuid, 65 punten, grens 50.
 Ik lees de brief eerst zoals hij nu is en zeg: "Wat weet Noor nu? Dat ze gecontroleerd wordt. Reden: een score. Dat is alles."
 Klik 1: "Eerste vraag: wie besliste? In de brief staat dat niet. Ik wil weten of een mens gekeken heeft. Ik voeg toe: een medewerker, met de score als hulp. Nu weet ik wie ik kan bellen."
 Klik 2: "Tweede vraag: welke feiten telden mee? Ik schrijf ze uit: 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu kan Noor zien of er een feit klopt, en ze ziet dat de wijk meetelt. Dat is een vraag voor de gemeente: mag dat?"
@@ -252,10 +252,10 @@ clicks: 4
 
 </Stagger>
 
-<div class="les-bijschrift">Na elk feit: wat ontbrak? A een mens, B uitleg of C herstel. Bronnen staan in het lesplan; geen personen genoemd.</div>
+<div class="les-bijschrift">Na elk feit: wat ontbrak? A een mens, B uitleg of C herstel.</div>
 
 <!--
-WIJ DOEN (0:28 tot 0:32). Gedocumenteerd, geen verzonnen casus. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
+WIJ DOEN (0:28 tot 0:32). Een echt, gedocumenteerd geval; ik noem geen personen. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
 Eén klik per feit. Na elk feit vraag ik de klas, op het wisbordje: "Welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg, C herstel?"
 Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van het probleem; de AP oordeelde dat dit niet mocht. Koppel aan I2.6: een kenmerk dat een groep verraadt.
 Feit 2: grote bedragen terugbetalen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.
@@ -288,7 +288,7 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 1a samen met de klas
 - Basis: opdracht 1 en 2
 - Verdieping: opdracht 1 en 5
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -300,7 +300,7 @@ Klaar? Dan maak je opdracht 3. Ik kijk tijdens het rondlopen mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1a klassikaal en kort ik het zelfstandig werken in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 3 is huiswerk) en klaar (opdracht 3).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 3 is huiswerk) en klaar (opdracht 3).
 Ik loop rond, begin bij wie bij controle 3 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Alles is op papier; geen computer nodig. Opdracht 4 (Python) is huiswerk voor de verdieping.
 -->
