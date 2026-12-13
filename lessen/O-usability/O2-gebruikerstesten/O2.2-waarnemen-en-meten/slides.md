@@ -56,7 +56,7 @@ clicks: 13
 ]" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:09). Het criterium uit O2.1: gelukt binnen 2 minuten. Dit is Leesplein, de app uit O2.1, en Yara doet taak B van toen (het boek volgende week ophalen). De sessie is verzonnen. Elke klik is een gebeurtenis; de klok rechts loopt mee.
+ONTDEKKEN (0:03 tot 0:09). Het criterium uit O2.1: gelukt binnen 2 minuten. Dit is Leesplein, de app uit O2.1, en Yara doet taak B van toen (het boek volgende week ophalen). Elke klik is een gebeurtenis; de klok rechts loopt mee.
 Opdracht aan de klas, zonder overleg, op het wisbordje: "Schrijf op: wanneer start jij de klok, wanneer stop je hem, en hoeveel fouten telt Yara?" Ik klik pas door als ze beginnen.
 Klik 1 tot en met 12: de gebeurtenissen. De klas schrijft mee. Bij klik 2 (Yara legt de kaart neer) en bij klik 12 even stilstaan.
 Vóór klik 13: "Slaagde Yara binnen 2 minuten? Ja of nee, en hoeveel fouten." Bordjes omhoog: de antwoorden van de klas zullen verschillen.
@@ -287,14 +287,14 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twe
 
 - Opdracht 2 en 3; vwo ook 4
 - De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 5: Python
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee regels klassikaal.
-Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk de telbladen mee na; opdracht 4 en 5 zijn huiswerk) en klaar (opdracht 5 of een derde tester).
+Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk de telbladen mee na; opdracht 4 en 5 zijn huiswerk) en klaar (opdracht 5 of een derde tester).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat je start en stop uit de regel haalt?".
 Havo: opdracht 2 (5 min), 3 (6 min). Vwo: 2 (4 min), 3 (4 min), 4 (3 min). Opstarten en lezen: 1 minuut.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (Python, computer nodig) is huiswerk; opdracht 4 is voor havo huiswerk.
