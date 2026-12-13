@@ -40,16 +40,20 @@ Veelgemaakte fouten:
 
 **a.** (T1) 7 overtochten.
 
-**b.** (T1) Twee. Wat de boer meeneemt:
+**b.** (T1) Twee.
+
+**c.** (T1) Wat de boer meeneemt, een van deze twee:
 
 - geit, -, wolf, geit, kool, -, geit
 - geit, -, kool, geit, wolf, -, geit
 
 De oplossingen verschillen alleen in de volgorde van de wolf en de kool.
 
-**c.** (T2) Dan ontstaat `GK | BW`: de geit en de kool staan samen links zonder de boer, en de geit eet de kool op. Die toestand is niet veilig en staat daarom niet op de kaart. Vanuit het begin loopt er maar één lijn, en die hoort bij "de geit mee".
+**d.** (T1) `GK | BW`.
 
-**d.** (I) In precies 8 overtochten kan het niet. Na elke overtocht is de boer aan de andere kant. Hij begint links en moet rechts eindigen, dus het aantal overtochten is oneven. In precies 9 kan het wel: vaar ergens één lijn heen en weer terug. Bijvoorbeeld: begin met geit heen, geit terug, en vaar daarna de oplossing van 7.
+**e.** (T2) De geit en de kool staan samen links zonder de boer, en de geit eet de kool op. Die toestand is niet veilig en staat daarom niet op de kaart. Vanuit het begin loopt er maar één lijn, en die hoort bij "de geit mee".
+
+**f.** (I) In precies 8 overtochten kan het niet. Na elke overtocht is de boer aan de andere kant. Hij begint links en moet rechts eindigen, dus het aantal overtochten is oneven. In precies 9 kan het wel: vaar ergens één lijn heen en weer terug. Bijvoorbeeld: begin met geit heen, geit terug, en vaar daarna de oplossing van 7.
 
 ## Opdracht 3
 
@@ -86,29 +90,35 @@ Alle zetten op een rij:
 
 Havo, de zes in te vullen toestanden: boven `_GGB`; op de middelste rij `GBG_` en `_BGG`; daaronder `G_BG`; op de onderste rij `_GBG` en `BG_G`.
 
-**c.** (T2) Elke oplossing heeft 5 zetten. Er zijn 3 oplossingen:
+**c.** (T2) Elke oplossing heeft 5 zetten.
+
+**d.** (T2) Er zijn 3 oplossingen:
 
 - `GG_B`, `G_GB`, `GBG_`, `GB_G`, `_BGG`, `B_GG`
 - `GG_B`, `GGB_`, `G_BG`, `GB_G`, `_BGG`, `B_GG`
 - `GG_B`, `GGB_`, `G_BG`, `_GBG`, `BG_G`, `B_GG`
 
-**d.** (T2) `_GGB`. De groene kikkers kunnen niet verder naar rechts en de bruine kan niet over twee kikkers springen.
+**e.** (T2) `_GGB`. De groene kikkers kunnen niet verder naar rechts en de bruine kan niet over twee kikkers springen.
 
 Veelgemaakte fouten: een kikker de verkeerde kant op laten gaan (dan komen er lijnen bij die niet bestaan), en de sprong van groen over groen vergeten (dan ontbreekt de pijl van `GG_B` naar `_GGB`).
 
 ## Opdracht 4
 
-**a.** (T2) 2 × 2 × 2 × 2 = 16 verdelingen. Zes zijn niet veilig:
+**a.** (T1) 2 × 2 × 2 × 2 = 16 verdelingen.
+
+**b.** (T2) Zes zijn niet veilig:
 
 `WGK | B`, `GK | BW`, `WG | BK`, `B | WGK`, `BW | GK`, `BK | WG`
 
-Er blijven 10 veilige over, en die staan alle 10 op de kaart. Met een kip erbij zijn er 2⁵ = 32 verdelingen. Elk ding erbij verdubbelt het aantal.
+Er blijven 10 veilige over, en die staan alle 10 op de kaart.
 
-**b.** (I) Bij elke overtocht wisselt de boer van kant. Hij begint links. Na een even aantal overtochten staat hij weer links, na een oneven aantal rechts. Aan het eind staat hij rechts, dus het aantal is oneven.
+**c.** (T2) Met een kip erbij zijn er 2⁵ = 32 verdelingen. Elk ding erbij verdubbelt het aantal.
 
-**c.** (I) De kaart moet volledig zijn: elke veilige toestand die je kunt bereiken staat erop, met elke veilige overtocht als lijn. Dan is elke oplossing een route op de kaart. De kortste route heeft 7 lijnen, dus een kortere oplossing bestaat niet. Een kaart waarop een lijn ontbreekt, bewijst niets.
+**d.** (I) Bij elke overtocht wisselt de boer van kant. Hij begint links. Na een even aantal overtochten staat hij weer links, na een oneven aantal rechts. Aan het eind staat hij rechts, dus het aantal is oneven.
 
-**d.** (I) Er zijn maar eindig veel toestanden (hier hoogstens 16). De computer behandelt elke toestand één keer, en bij elke toestand zijn er maar een paar overtochten om te proberen (hier hoogstens 4). Na hoogstens 16 × 4 = 64 pogingen komt er dus geen nieuwe toestand meer bij en is hij klaar. Het aantal kan bij een grotere puzzel heel groot worden, maar het houdt altijd op.
+**e.** (I) De kaart moet volledig zijn: elke veilige toestand die je kunt bereiken staat erop, met elke veilige overtocht als lijn. Dan is elke oplossing een route op de kaart. De kortste route heeft 7 lijnen, dus een kortere oplossing bestaat niet. Een kaart waarop een lijn ontbreekt, bewijst niets.
+
+**f.** (I) Er zijn maar eindig veel toestanden (hier hoogstens 16). De computer behandelt elke toestand één keer, en bij elke toestand zijn er maar een paar overtochten om te proberen (hier hoogstens 4). Na hoogstens 16 × 4 = 64 pogingen komt er dus geen nieuwe toestand meer bij en is hij klaar. Het aantal kan bij een grotere puzzel heel groot worden, maar het houdt altijd op.
 
 ## Opdracht 5
 
@@ -117,7 +127,9 @@ Er blijven 10 veilige over, en die staan alle 10 op de kaart. Met een kip erbij 
 - `GG_BB`, `G_GBB`, `GBG_B`, `GBGB_`, `GB_BG`, `_BGBG`, `B_GBG`, `BBG_G`, `BB_GG`
 - `GG_BB`, `GGB_B`, `G_BGB`, `_GBGB`, `BG_GB`, `BGBG_`, `BGB_G`, `B_BGG`, `BB_GG`
 
-**b.** (T2) 8 zetten. Korter kan niet: beide oplossingen hebben er 8, en andere oplossingen zijn er niet. De kaart heeft 23 toestanden, waarvan vier waarin alles vastzit (`_GGBB`, `GGBB_`, `B_GGB`, `GBB_G`).
+**b.** (T2) 8 zetten.
+
+**c.** (T2) Korter kan niet: beide oplossingen hebben er 8, en andere oplossingen zijn er niet. De kaart heeft 23 toestanden, waarvan vier waarin alles vastzit (`_GGBB`, `GGBB_`, `B_GGB`, `GBB_G`).
 
 ## Controlemomenten in de les
 
