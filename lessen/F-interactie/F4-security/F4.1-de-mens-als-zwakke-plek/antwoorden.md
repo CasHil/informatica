@@ -2,7 +2,9 @@
 
 ## Opdracht 1
 
-(T2) | bericht | E of N | waarom | hefbomen |
+**a.** en **b.** (T2)
+
+| bericht | E of N | waarom | hefbomen |
 | --- | --- | --- | --- |
 | 1 | N | haast, dreigement, raar adres, link naar een andere site | haast, angst |
 | 2 | E | Yara vroeg er zelf om, afzender en link horen bij elkaar, geen dreigement | geen (de 30 minuten zijn een gewone tijdslimiet) |
@@ -11,13 +13,15 @@
 | 5 | N | een titel, schrik, "blijf aan de lijn", vraag om een code | autoriteit, angst, haast |
 | 6 | N | prijs voor iets waar je niet aan meedeed, klok van 24 uur, inloggen met je schoolaccount | beloning, haast |
 
-Gemeen: ze zetten druk met een gevoel. Haast zit in alle vier de neppe berichten. De echte berichten vragen niets geheims en zetten niemand onder druk. Leerlingen die "alles is nep" schrijven, vragen om bericht 2 en 4 te bespreken.
+**c.** (T2) Ze zetten druk met een gevoel. Haast zit in alle vier de neppe berichten. De echte berichten vragen niets geheims en zetten niemand onder druk. Leerlingen die "alles is nep" schrijven, vragen om bericht 2 en 4 te bespreken.
 
 Veelgemaakte fouten: bericht 2 als N omdat er een link in staat (een link is geen bewijs); bericht 6 als E omdat het "gewoon een prijs" lijkt.
 
 ## Opdracht 2
 
-(T1) | Vraag | Antwoord |
+(T1)
+
+| Vraag | Antwoord |
 | --- | --- |
 | Hefbomen | vertrouwdheid (een vriend), angst (jij staat erin), haast (hij wordt zo verwijderd) |
 | Gevoel | nieuwsgierig en een beetje bang; "wat staat er over mij?" |
@@ -51,15 +55,19 @@ Goed is: wat, wanneer, kanaal, wat je deed. Fout is: "iemand heeft mij proberen 
 
 ## Opdracht 5 (vwo)
 
-**a.** (I) Aanvallers kunnen (ook met taalprogramma's) vloeiende tekst maken, dus taalfouten zeggen minder. Ook echte berichten kunnen fouten hebben (een snelle chat, een vertaling). De vuistregel moet dus vervangen worden door: let op wat het bericht van je vraagt en hoeveel druk het zet.
+**a.** (I) Aanvallers kunnen (ook met taalprogramma's) vloeiende tekst maken, dus taalfouten zeggen minder. Let liever op wat het bericht van je vraagt en hoeveel druk het zet.
 
-**b.** (T2) Twee gegevens zijn genoeg. Bijvoorbeeld geboortedatum, school of klas, namen van vrienden en familie, vakantieplaatsen en vakantiedata, sport of club. Wat je kunt veranderen: het profiel privé zetten, geen geboortedatum tonen, vrienden ordenen in een kleine groep, zorgen dat iemand je niet zomaar kan taggen.
+**b.** (T2) Bijvoorbeeld een snelle chat of een vertaling: ook echte berichten hebben soms fouten.
 
-**c.** (I) (huiswerk) Voordeel: je let extra op bij een link. Nadeel: te veel waarschuwingen slijten, ook bij echte berichten. Na een jaar zien mensen de waarschuwing niet meer, omdat hij bij bijna alles staat (waarschuwingsmoeheid). Een goede waarschuwing is zeldzaam en zegt wat je moet doen.
+**c.** (T2) Twee gegevens zijn genoeg. Bijvoorbeeld geboortedatum, school of klas, namen van vrienden en familie, vakantieplaatsen en vakantiedata, sport of club. Wat je kunt veranderen: het profiel privé zetten, geen geboortedatum tonen, vrienden ordenen in een kleine groep, zorgen dat iemand je niet zomaar kan taggen.
+
+**d.** (T2) Voordeel: je let extra op bij een link. Nadeel: de waarschuwing staat ook bij alle echte berichten, dus hij slijt.
+
+**e.** (I) Na een jaar zien mensen de waarschuwing niet meer, omdat hij bij bijna alles staat (waarschuwingsmoeheid). Een goede waarschuwing is zeldzaam en zegt wat je moet doen.
 
 ## Opdracht 6
 
-(T2) Geen vast antwoord. Goed is: een echt voorbeeld met minstens één hefboom benoemd, en een afspraak die concreet is (bijvoorbeeld een codewoord, en eerst terugbellen op het nummer dat je al had).
+(T2) Geen vast antwoord, niet inleveren. Goed is: een echt voorbeeld (a), minstens één hefboom met naam (b) en een concrete afspraak (c), bijvoorbeeld een codewoord, en eerst terugbellen op het nummer dat je al had.
 
 ## Controlemomenten en exit-ticket
 

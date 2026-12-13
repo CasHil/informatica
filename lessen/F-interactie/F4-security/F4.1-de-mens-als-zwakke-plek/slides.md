@@ -14,7 +14,7 @@ Social engineering herkennen
 <!--
 Les F4.1. Vorige les: F3.3 (gemak tegen vrijheid). Volgende les: F4.2 (afspraken en gewoontes).
 Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets.
-Alle berichten in deze les zijn verzonnen. De adressen eindigen op example.nl en de bedrijven bestaan niet.
+De adressen in de berichten eindigen op example.nl; de bedrijven bestaan niet.
 -->
 
 ---
@@ -310,18 +310,18 @@ Heeft minder dan 80% het goed, dan doen we opdracht 3a samen, voordat ze zelfsta
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo 3, 4. Vwo 3a, 4, 5.
+- Havo 3 en 4, vwo 3a, 4 en 5a tot en met 5c
 - Alleen; twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 6
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo opdracht 3a, 4 en 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 6 is huiswerk, ongeveer 10 minuten, computer niet nodig) en klaar (begin alvast aan opdracht 6).
+Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo opdracht 3a, 4 en 5a tot en met 5c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; vwo maakt 5d en 5e thuis, opdracht 6 is huiswerk voor iedereen, ongeveer 10 minuten, computer niet nodig) en klaar (begin alvast aan opdracht 6).
 Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Loopt de les uit, dan wordt opdracht 5 huiswerk.
+Loopt de les uit, dan wordt opdracht 5 helemaal huiswerk.
 -->
 
 ---
