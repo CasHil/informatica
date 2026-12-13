@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Het klikbare prototype van Fietsklaar (verzonnen app): schermen met knoppen, en de code erachter.
+ * Het klikbare prototype van Fietsklaar: schermen met knoppen, en de code erachter.
  * Het beeld hangt alleen af van het kliknummer.
  *
  *   fase="pad"      (clicks: 3)  klik 0 scherm start, klik 1 scherm tijd, klik 2 scherm gegevens,

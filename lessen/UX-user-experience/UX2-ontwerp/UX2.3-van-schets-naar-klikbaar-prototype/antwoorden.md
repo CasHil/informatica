@@ -1,8 +1,8 @@
 # Antwoorden UX2.3: Van schets naar klikbaar prototype
 
-Voor de docent: uitwerkingen en veelgemaakte fouten. De app Fietsklaar en de klimhal zijn verzonnen. De code is getest: `klikbaar.html` opent op `start` en de vier knoppen van de route leiden naar `tijd`, `gegevens`, `klaar` en terug naar `start`; `padcheck.py` meldt voor het ongewijzigde bestand dat het pad klopt.
+Voor de docent: uitwerkingen en veelgemaakte fouten. De code is getest: `klikbaar.html` opent op `start` en de vier knoppen van de route leiden naar `tijd`, `gegevens`, `klaar` en terug naar `start`; `padcheck.py` meldt voor het ongewijzigde bestand dat het pad klopt.
 
-## Opdracht 1 (huiswerk)
+## Opdracht 1 (thuis)
 
 **a.** (T1) `tijd`. **b.** (T1) Naar `start`. **c.** (T2) Een scherm met `id="gegevens"` (de naam achter het hekje, zonder het hekje).
 
@@ -10,7 +10,7 @@ Veelgemaakte fouten bij c: "een scherm met de tekst Woensdag 16:00" (de knop is 
 
 ## Opdracht 2 (T1)
 
-Controle 4: na een tik op Donderdag 10:00 staat de titel "Die tijd is net weg". De nieuwe sectie moet er zo uitzien:
+Stap 7 (controle 4): na een tik op Donderdag 10:00 staat de titel "Die tijd is net weg". De nieuwe sectie moet er zo uitzien:
 
 ```
 <section class="scherm" id="mislukt">
@@ -33,8 +33,8 @@ De uitwerking hangt af van het idee van het tweetal. Controleer bij mijlpaal 2:
 | Elk scherm behalve `start` heeft een knop die ernaar wijst | Elke naam in de kolom Scherm (behalve `start`) komt in "Leidt naar" voor | Een scherm voor mislukt dat niemand bereikt |
 | Namen | Kleine letters, geen spaties, kort | `Kies een tijd` als naam (spaties) |
 | Aantal schermen | Havo minstens drie, vwo vier met mislukt | Alleen het beginscherm |
-| Het ontwerpidee | Zit in een scherm dat de tester echt ziet; het meetteken is telbaar | Het idee zit in een scherm dat alleen in het bestand staat |
-| Meetteken | Aantal tikken tot de bevestiging, of: de tester ziet het scherm zonder zoeken | "Het is fijn" |
+| Het ontwerpidee (opdracht 3c) | Zit in een scherm dat de tester echt ziet | Het idee zit in een scherm dat alleen in het bestand staat |
+| Meetteken (opdracht 3d) | Telbaar: aantal tikken tot de bevestiging, of de tester ziet het scherm zonder zoeken | "Het is fijn" |
 
 Een voorbeeld van een kloppende lijst voor het idee van Noor (afspraak zonder account), vwo-niveau:
 
@@ -49,13 +49,13 @@ Een voorbeeld van een kloppende lijst voor het idee van Noor (afspraak zonder ac
 | klaar | Naar het begin | start |
 | mislukt | Terug | tijd |
 
-Controle 1: alle namen in de kolom "Leidt naar" (tijd, gegevens, mislukt, start, klaar) zijn schermen. Controle 2: tijd (van start), gegevens (van tijd), klaar (van gegevens), mislukt (van tijd): elk scherm behalve start heeft een knop die ernaar wijst. Het kleinste aantal tikken voor de taak "afspraak voor woensdag" is 3: Afspraak maken, Woensdag 16:00, Bevestig; daarna staat Gelukt op het scherm. Dat getal is het meetteken: 3 tikken tot de bevestiging.
+Opdracht 5a: alle namen in de kolom "Leidt naar" (tijd, gegevens, mislukt, start, klaar) zijn schermen. Opdracht 5b: tijd (van start), gegevens (van tijd), klaar (van gegevens), mislukt (van tijd): elk scherm behalve start heeft een knop die ernaar wijst. Het kleinste aantal tikken voor de taak "afspraak voor woensdag" is 3: Afspraak maken, Woensdag 16:00, Bevestig; daarna staat Gelukt op het scherm. Dat getal is het meetteken: 3 tikken tot de bevestiging.
 
 ## Opdracht 6: foutenjacht
 
-**a.** (T2) **Fout 1 (vraag 1):** de knop Annuleer leidt naar `begin`, maar er is geen scherm met die naam: een doodlopende knop. Repareren: de knop naar `start` laten wijzen (of een scherm `begin` maken).
+**a.** (T2) **Fout 1 (controlevraag 1):** de knop Annuleer leidt naar `begin`, maar er is geen scherm met die naam: een doodlopende knop. Repareren: de knop naar `start` laten wijzen (of een scherm `begin` maken).
 
-**Fout 2 (vraag 2):** het scherm `mislukt` heeft geen enkele knop die ernaar wijst: onbereikbaar. Repareren: een knop die ernaar wijst, bijvoorbeeld Dinsdag 18:00 in `kiesles` naar `mislukt` (die les is vol), of het scherm weglaten als het niet nodig is.
+**Fout 2 (controlevraag 2):** het scherm `mislukt` heeft geen enkele knop die ernaar wijst: onbereikbaar. Repareren: een knop die ernaar wijst, bijvoorbeeld Dinsdag 18:00 in `kiesles` naar `mislukt` (die les is vol), of het scherm weglaten als het niet nodig is.
 
 **b.** (T2) Zie de reparaties bij fout 1 en fout 2.
 
@@ -63,9 +63,11 @@ Controle 1: alle namen in de kolom "Leidt naar" (tijd, gegevens, mislukt, start,
 
 **a.** (T1) Het script haalt de namen van de schermen (achter `id=` in de `section`-regels) en de namen van de knoppen (achter `href="#`) uit het bestand. Het haalt eerst de commentaarblokken weg, zodat de voorbeelden in het commentaar niet meetellen.
 
-**b.** (T2) Voorbeeld: verander in `klikbaar.html` de naam `klaar` achter `href="#klaar"` in `klar`. Het script meldt: `Doodlopende knop: een knop wijst naar 'klar', maar er is geen scherm met die naam.` en `Onbereikbaar scherm: geen enkele knop wijst naar 'klaar'.` Eén tikfout geeft dus twee meldingen: de leerling leert dat een enkele verkeerde naam beide fouten tegelijk veroorzaakt.
+**b en c.** (T2) Voorbeeld: verander in `klikbaar.html` de naam `klaar` achter `href="#klaar"` in `klar`. Het script meldt (getest): `Doodlopende knop: een knop wijst naar 'klar', maar er is geen scherm met die naam.` en `Onbereikbaar scherm: geen enkele knop wijst naar 'klaar'.` Eén tikfout geeft dus twee meldingen: de leerling leert dat een enkele verkeerde naam beide fouten tegelijk veroorzaakt.
 
-**c.** (I) Het script meldt `Het pad klopt: elke knop leidt ergens heen en elk scherm is bereikbaar.` (getest). Dat is niet terecht: de schermen c en d wijzen alleen naar elkaar en geen enkele knop vanuit `start` of `b` leidt erheen, dus een tester kan ze nooit zien. Het script kijkt alleen of er ergens een knop naar een scherm wijst, niet of je er vanuit `start` kunt komen. Wie dat wil, moet het pad volgen vanaf `start` (dat is zoeken in een graaf, zoals in B1.9; hier niet nodig).
+**d.** (I) Het script meldt `Het pad klopt: elke knop leidt ergens heen en elk scherm is bereikbaar.` (getest).
+
+**e.** (I) Dat is niet terecht: de schermen c en d wijzen alleen naar elkaar en geen enkele knop vanuit `start` of `b` leidt erheen, dus een tester kan ze nooit zien. Het script kijkt alleen of er ergens een knop naar een scherm wijst, niet of je er vanuit `start` kunt komen. Wie dat wil, moet het pad volgen vanaf `start` (dat is zoeken in een graaf, zoals in B1.9; hier niet nodig).
 
 ## Controlevragen
 
@@ -79,9 +81,9 @@ Controle 1: alle namen in de kolom "Leidt naar" (tijd, gegevens, mislukt, start,
 
 De goede letters zijn C, B, D en A: ze volgen elkaar niet op dezelfde letter.
 
-## Exit-ticket
+## Exit-ticket (slide 15)
 
 1. (T1) (doel 1) **Rij: `tijd`, Woensdag 16:00, `gegevens`; `href="#gegevens"`.** Elke pijl wordt één rij en één `href`. Fout: `href="gegevens"` (hekje vergeten), `href="#tijd"` (de naam van het eigen scherm in plaats van het doel), of de rij omgekeerd (van `gegevens` naar `tijd`).
 2. (T1) (doel 2) **Niets.** De tester tikt en er gebeurt niets: de knop is doodlopend. De namen moeten precies gelijk zijn. Antwoorden als "de browser meldt een fout" kloppen niet: de browser zwijgt. Veelgemaakt: "er verschijnt een foutmelding" of "het gaat naar het begin".
 3. (R) (doel 3) **Een scherm waar geen enkele knop naar wijst** (behalve het eerste scherm `start`). De tester kan het nooit zien.
-4. (geen label) Vrije reflectie; ik sorteer de briefjes op vraag 2.
+4. (geen label) Vrije reflectie; sorteer de briefjes op vraag 2.
