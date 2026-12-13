@@ -18,7 +18,7 @@
         "uitleg": "Het verschil tussen twee percentages. 86% en 36% liggen 50 procentpunten uit elkaar."
       }
     ],
-    "intro": "Twee groepen (A en B) hebben een verschillende uitkomst. Is dat een effect van de maatregel, of kan het toeval zijn? Een manier om dat te onderzoeken is de schudtest: je gooit alle kaartjes bij elkaar, verdeelt ze opnieuw willekeurig over A en B, en kijkt hoe groot het verschil dan wordt. Bovenaan staan de aantallen: in A zeggen 12 van de 14 ja, in B 5 van de 14. Met **Schud 1 keer**, **10 keer** en **100 keer** schud je opnieuw, en de gele balken tellen de keren dat het verschil minstens zo groot was als in het echt. Je kunt de getallen ook zelf aanpassen.",
+    "intro": "In groep A zeggen 12 van de 14 ja, in groep B 5 van de 14. Is dat verschil een effect, of kan het toeval zijn? Klik op **Schud 1 keer**, **10 keer** of **100 keer**: de kaartjes worden opnieuw willekeurig verdeeld, en de gele balken tellen hoe vaak het verschil even groot of groter was.",
     "opdrachten": [
       {
         "vraag": "Hoe groot is het verschil tussen A en B in procentpunten?",
@@ -26,10 +26,10 @@
       },
       {
         "vraag": "Klik op **100 keer** (eerst op **Opnieuw** als je al geschud hebt). Hoe vaak is het verschil bij het schudden minstens zo groot als in het echt?",
-        "antwoord": "Ongeveer 1 keer van de 100. Was het alleen toeval, dan ontstaat zo'n groot verschil dus bijna nooit."
+        "antwoord": "Ongeveer 1 of 2 keer van de 100. Als het alleen toeval was, zou zo'n groot verschil dus bijna nooit ontstaan."
       },
       {
-        "vraag": "Pas de getallen aan: A 7 van 14, B 6 van 14. Schud daarna 100 keer. Wat valt er op?",
+        "vraag": "Verander de getallen in A 7 van 14 en B 6 van 14. Schud daarna 100 keer. Wat valt op?",
         "antwoord": "Het verschil is maar 7 procentpunten, en bij het schudden is het verschil elke keer even groot of groter (100 van de 100). Dat kan dus gewoon toeval zijn: er is geen aanwijzing voor een effect."
       },
       {

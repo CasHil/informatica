@@ -2,23 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle apps, scholen en personen op dit werkblad zijn verzonnen.
+> **Zo zet je een onderzoek op.** **Doel:** wat moet de maatregel tegenhouden? **Meting:** welk getal laat zien of dat lukt? Het getal moet over het doel gaan. **Vergelijking:** waarmee vergelijk je? Met een groep zonder de maatregel, of met dezelfde groep ervoor.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo schrijf je een conclusie.** **Uitkomst:** het getal. **Bewijst wel:** wat dat getal laat zien, zonder grote woorden. **Bewijst niet:** de grens. Kan het toeval zijn, zijn er te weinig gegevens, is er een andere oorzaak, of meet het getal iets naast het doel?
 
-## Zo zet je een onderzoek op
+## Opdracht 1: tel de kaartjes van de klas
 
-Drie vragen:
+**a.** Welk kaartje deelt volgens jou vaker? Omcirkel: A / B / even vaak
 
-1. **Doel:** wat moet de maatregel tegenhouden?
-2. **Meting:** welk getal laat zien of dat lukt? Het getal gaat over het doel.
-3. **Vergelijking:** waarmee vergelijk je? Een groep zonder de maatregel, of dezelfde groep ervoor.
-
-En drie delen in een conclusie: **uitkomst** (het getal), **bewijst wel** (wat dat laat zien, met kleine woorden), **bewijst niet** (de grens: toeval, te weinig gegevens, een andere oorzaak, het meet iets naast het doel).
-
-## Opdracht 1: onze kaartjes (tijdens de les)
-
-Voorspelling: welke letter deelt vaker? A / B / gelijk
+**b.** Vul de tabel in met de uitslag van de klas.
 
 | | Aantal kaartjes | Aantal D | Percentage D |
 | --- | --- | --- | --- |
@@ -27,39 +19,37 @@ Voorspelling: welke letter deelt vaker? A / B / gelijk
 
 Verschil: ........ procentpunten.
 
-Na de schudtest: in ........ van de ........ keer was het verschil even groot of groter.
+**c.** Na de schudtest: in ........ van de ........ keer was het verschil even groot of groter. Kan het verschil van de klas toeval zijn? Leg uit.
 
-Wat zeg ik hierover? ........................................................
+........................................................
 
-## Opdracht 2: een onderzoek opzetten
-
-Kies één maatregel en vul de tabel in.
-
-- a. Schoolcomputers loggen na 5 minuten niets doen automatisch uit.
-- b. Een school hangt een camera bij de fietsenstalling.
-- c. De school geeft een les over phishing (nepmails).
-
-| Doel | Meting | Vergelijking | Wat kan er anders zijn geweest? |
-| --- | --- | --- | --- |
-| | | | |
-
-## Opdracht 3: wordt het veiliger met een tweede stap? (samen)
+## Opdracht 2: wordt het veiliger met een tweede stap?
 
 Een school zet de tweede stap bij het inloggen standaard aan voor alle leerlingen.
 
-**a. Doel:** ........................................................
+**a.** Wat is het doel? ........................................................
 
-**b. Meting:** ........................................................
+**b.** Wat meet je? ........................................................
 
-**c. Vergelijking:** ........................................................
+**c.** Waarmee vergelijk je? ........................................................
 
-**d.** Wat kan er in de periode ervoor of erna anders zijn geweest? ........................................................
+**d.** Wat kan er in de periode ervoor of erna nog meer anders zijn geweest? ........................................................
 
-## Opdracht 4: een conclusie in drie delen
+## Opdracht 3: zet zelf een onderzoek op
 
-Het Berkenlaan College zet in januari de tweede stap standaard aan. In het kwartaal ervoor werden 30 accounts per 1000 leerlingen gehackt. In het kwartaal erna 12 per 1000. In het kwartaal ervoor zat de toetsweek, waarin leerlingen vaak wachtwoorden delen.
+Kies één maatregel. Vul de tabel in.
 
-Schrijf de conclusie:
+- a. Schoolcomputers loggen na 5 minuten niets doen vanzelf uit.
+- b. Een school hangt een camera bij de fietsenstalling.
+- c. De school geeft een les over phishing (nepmails).
+
+| Doel | Meting | Vergelijking | Wat kan er nog meer anders zijn geweest? |
+| --- | --- | --- | --- |
+| | | | |
+
+## Opdracht 4: schrijf een conclusie in drie delen
+
+Het Berkenlaan College zet in januari de tweede stap standaard aan. In het kwartaal ervoor werden 30 accounts per 1000 leerlingen gehackt, in het kwartaal erna 12 per 1000. In het kwartaal ervoor zat de toetsweek. Dan delen leerlingen vaak wachtwoorden.
 
 **Uitkomst:** ........................................................
 
@@ -67,24 +57,30 @@ Schrijf de conclusie:
 
 **Bewijst niet:** ........................................................
 
-## Opdracht 5 (vwo): toeval en meten wat je bedoelt
+## Opdracht 5: toeval en meten wat je bedoelt (vwo)
 
-**a.** Twee onderzoeken met kaartje A en kaartje B. Bij elk is 5000 keer geschud:
+Bij twee onderzoeken met kaartje A en kaartje B is 5000 keer geschud.
 
-| Uitkomst | Kaartjes per groep | Verschil | In hoeveel van de 5000 keer was het verschil even groot of groter? |
+| Uitkomst | Kaartjes per groep | Verschil | Hoe vaak van de 5000 keer was het verschil even groot of groter? |
 | --- | --- | --- | --- |
-| 9 van 12 tegen 6 van 12 | 12 | 25 procentpunten | ongeveer 2000 |
-| 90 van 120 tegen 60 van 120 | 120 | 25 procentpunten | 0 of 1 |
+| 9 van 12 tegen 6 van 12 | 12 | 25 procentpunten | ongeveer 2000 keer |
+| 90 van 120 tegen 60 van 120 | 120 | 25 procentpunten | 0 of 1 keer |
 
-Het verschil is hetzelfde. Waarom is het bewijs niet hetzelfde? ........................................................
+**a.** Het verschil is hetzelfde. Waarom is het bewijs niet even sterk?
 
-**b. (thuis)** Nederland kreeg in 2016 een meldplicht voor datalekken. Daarna steeg het aantal gemelde datalekken sterk. Een politicus zegt: "Door de wet is Nederland onveiliger geworden." Wat meet het aantal meldingen? Wat meet het niet? Wat is er mis met de conclusie van de politicus? ........................................................
+........................................................
 
-De cijfers per jaar staan op autoriteitpersoonsgegevens.nl; zoek ze op als je ze wilt gebruiken (bron: Autoriteit Persoonsgegevens, Rapportages datalekken).
+Vraag b tot en met d maak je thuis. Nederland kreeg in 2016 een meldplicht voor datalekken. Daarna steeg het aantal gemelde datalekken sterk. Een politicus zegt: "Door de wet is Nederland onveiliger geworden." De cijfers per jaar staan op autoriteitpersoonsgegevens.nl (Rapportages datalekken).
 
-## Opdracht 6 (huiswerk, ongeveer 15 minuten, met Python)
+**b.** Wat meet het aantal meldingen? ........................................................
 
-Dit is de ledenlijst van zwemclub De Brasem uit Q3.1, nu in Python:
+**c.** Wat meet het aantal meldingen niet? ........................................................
+
+**d.** Wat is er mis met de conclusie van de politicus? ........................................................
+
+## Opdracht 6: meet k met Python
+
+Deze opdracht maak je thuis, op de computer. Dit is de ledenlijst van zwemclub De Brasem uit Q3.1, nu in Python:
 
 ```python
 leden = [
@@ -112,7 +108,7 @@ def kleinste_groep(leden, velden):
     return min(groepen.values())
 ```
 
-**a. (traceren)** Voorspel zonder te runnen, en schrijf op wat de functie teruggeeft:
+**a.** Voorspel wat elke aanroep teruggeeft, zonder de code te draaien. Vul de kolom "Mijn voorspelling" in.
 
 | Aanroep | Mijn voorspelling | Uitkomst |
 | --- | --- | --- |
@@ -121,11 +117,15 @@ def kleinste_groep(leden, velden):
 | `kleinste_groep(leden, ["jaar"])` | | |
 | `kleinste_groep(leden, ["geslacht", "bijzonderheid"])` | | |
 
-**b. (uitleggen)** Draai het programma en vul de uitkomst in. Klopte je voorspelling? Welke ene kolom geeft de grootste k? ........
+**b.** Draai het programma. Vul de kolom "Uitkomst" in.
 
-**c. (schrijven, vwo)** Schrijf een functie `aantal_alleen(leden, velden)` die teruggeeft hoeveel groepen uit precies één lid bestaan. Test met `["jaar", "geslacht"]` en `["jaar", "postcode"]`. Wat valt op? ........................................................
+**c.** Welke kolom geeft in je tabel in haar eentje de grootste k? ........
 
-## Bijlage: de kaartjes (voor de docent: knippen, half A en half B)
+**d.** (vwo) Schrijf een functie `aantal_alleen(leden, velden)` die teruggeeft hoeveel groepen uit precies één lid bestaan. Test hem met `["jaar", "geslacht"]` en met `["jaar", "postcode"]`.
+
+**e.** (vwo) Wat valt op aan de twee uitkomsten van d? ........................................................
+
+## De kaartjes
 
 **Kaartje A**
 
