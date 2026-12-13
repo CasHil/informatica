@@ -2,15 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo lees je een adres met streep.** In `10.4.8.77/22` zijn de eerste 22 bits het **netwerkdeel** en de rest het **apparaatdeel**. Bij /8, /16 of /24 is het netwerkdeel het eerste getal, de eerste twee of de eerste drie getallen. Een netwerk met lengte n heeft 2 tot de macht (32 min n) adressen.
 
-Drie dingen die je nodig hebt:
+> **Zo kies je de route.** Zoek alle regels die passen bij de bestemming. De regel met de grootste lengte wint.
 
-- Een adres met streep, zoals `10.4.8.77/22`, heeft een **netwerkdeel** (de eerste 22 bits) en een **apparaatdeel** (de rest).
-- Het aantal adressen in een netwerk is 2 tot de macht (32 min n).
-- Bij een lengte van 8, 16 of 24 bits is het netwerkdeel het eerste, de eerste twee of de eerste drie getallen.
-
-## Opdracht 1: de route kiezen
+## Opdracht 1: kies samen de route
 
 De router van Noors school heeft vier regels.
 
@@ -21,15 +17,19 @@ De router van Noors school heeft vier regels.
 | 10.4.0.0 | /16 | R3 |
 | 10.4.8.0 | /24 | R4 |
 
-**a.** Pakketje voor 10.4.8.200. Welke regels passen? Welke wint?
+**a.** Vul in voor een pakketje naar 10.4.8.200. Je docent doet het voor.
 
 Passende regels: ................ Gaat naar: ........
 
-**b.** Pakketje voor 10.4.9.1.
+**b.** Vul in voor een pakketje naar 10.4.9.1. Doe het met je buur.
 
 Passende regels: ................ Gaat naar: ........
 
-**c.** Nog drie. De eerste is ingevuld.
+**c.** Vul in voor een pakketje naar 10.7.7.7. Doe het alleen.
+
+Passende regels: ................ Gaat naar: ........
+
+**d.** Vul de tabel in. De eerste rij is al ingevuld.
 
 | bestemming | passende regels | gaat naar |
 | --- | --- | --- |
@@ -38,9 +38,9 @@ Passende regels: ................ Gaat naar: ........
 | 198.51.100.77 | | |
 | 10.4.200.200 | | |
 
-## Opdracht 2: hoe groot is een netwerk?
+## Opdracht 2: bereken hoe groot een netwerk is
 
-**a.** Vul in.
+**a.** Vul de tabel in.
 
 | lengte | bits voor het apparaat | aantal adressen |
 | --- | --- | --- |
@@ -49,19 +49,19 @@ Passende regels: ................ Gaat naar: ........
 | /29 | | |
 | /16 | | |
 
-**b.** Welke lengte kies je, zo klein mogelijk, voor 2000 apparaten? En voor 200 apparaten? Schrijf je rekenwerk op.
+**b.** Bereken de kleinste lengte die past bij 2000 apparaten en bij 200 apparaten. Schrijf je rekenwerk op.
 
-**c.** (extra) Waarom geef je een gezin met 6 apparaten niet gewoon /8?
+**c.** (extra) Leg uit waarom je een gezin met 6 apparaten niet gewoon /8 geeft.
 
-**d.** (extra) In je instellingen staat een subnetmasker: `255.255.255.0`. Dat is dezelfde streep als /24 (24 bits aan). Welke lengte hoort bij `255.255.0.0`? En bij `255.0.0.0`?
+**d.** (extra) In je instellingen staat een subnetmasker: `255.255.255.0`. Dat is dezelfde streep als /24 (24 bits aan). Schrijf op welke lengte hoort bij `255.255.0.0` en bij `255.0.0.0`.
 
-## Opdracht 3: buren of niet?
+## Opdracht 3: zoek uit of een adres een buur is
 
 Sam heeft het adres `192.168.5.20` met lengte /24. De router van het netwerk is `192.168.5.1`.
 
-**a.** Wat is het netwerkdeel van Sams adres? ................
+**a.** Schrijf het netwerkdeel van Sams adres op. ................
 
-**b.** Zet een kruisje: direct bezorgen of naar de router?
+**b.** Zet bij elke bestemming een kruisje: direct bezorgen of naar de router.
 
 | bestemming | direct | naar de router |
 | --- | --- | --- |
@@ -70,9 +70,13 @@ Sam heeft het adres `192.168.5.20` met lengte /24. De router van het netwerk is 
 | 203.0.113.80 | | |
 | 192.168.5.1 | | |
 
-**c.** Het netwerk heeft nu lengte /16 in plaats van /24. Wat is dan het netwerkdeel? Welke bestemming uit b verandert van antwoord?
+Het netwerk krijgt nu lengte /16 in plaats van /24.
 
-## Opdracht 4: een grotere tabel (havo)
+**c.** Schrijf het nieuwe netwerkdeel op. ................
+
+**d.** Welke bestemming uit b verandert van antwoord? ................
+
+## Opdracht 4: kies de route in een grotere tabel (havo)
 
 Een router heeft vijf regels.
 
@@ -84,7 +88,7 @@ Een router heeft vijf regels.
 | 192.168.0.0 | /16 | R4 |
 | 192.168.10.0 | /24 | R5 |
 
-**a.** Waar gaan deze pakketjes heen?
+**a.** Vul in naar welke router elk pakketje gaat.
 
 | bestemming | gaat naar |
 | --- | --- |
@@ -94,25 +98,33 @@ Een router heeft vijf regels.
 | 192.168.11.7 | |
 | 203.0.113.9 | |
 
-**b.** Stel dat de regel met /0 ontbreekt. Wat gebeurt er met het pakketje voor 203.0.113.9?
+**b.** Stel dat de regel met /0 ontbreekt. Leg uit wat er dan gebeurt met het pakketje voor 203.0.113.9.
 
-## Opdracht 5: een netwerk op bits (vwo; havo extra)
+## Opdracht 5: werk een netwerk uit in bits (vwo)
 
 Het adres is `10.4.8.77/22`. Het derde getal is 8, in bits `00001000`.
 
-**a.** Hoeveel bits van het derde getal horen bij het netwerkdeel? Welke zes bits zijn dat? Wat is het kleinste en wat is het grootste adres in dit netwerk?
+**a.** Schrijf op welke bits van het derde getal bij het netwerkdeel horen. ................
 
-**b.** Zit `10.4.10.200` in dit netwerk? En `10.4.12.1`? Schrijf het derde getal als bits.
+**b.** Schrijf het kleinste en het grootste adres in dit netwerk op. ................
 
-**c.** Dit netwerk heeft 1024 adressen. Twee ervan zijn niet voor apparaten: het eerste (de naam van het netwerk) en het laatste (het adres dat alle apparaten bereikt). Hoeveel apparaten passen er echt in?
+**c.** Zoek uit of `10.4.10.200` en `10.4.12.1` in dit netwerk zitten. Schrijf daarvoor het derde getal als bits.
 
-**d.** De router heeft: /0 naar R1, `10.4.8.0/22` naar R2 en `10.4.9.0/24` naar R3. Waar gaan `10.4.9.50`, `10.4.10.50` en `10.4.12.50` heen?
+**d.** Dit netwerk heeft 1024 adressen. Twee ervan zijn niet voor apparaten: het eerste (de naam van het netwerk) en het laatste (het adres dat alle apparaten bereikt). Bereken hoeveel apparaten er echt in passen.
 
-## Opdracht 6: Python (huiswerk)
+**e.** De router heeft: /0 naar R1, `10.4.8.0/22` naar R2 en `10.4.9.0/24` naar R3. Vul in waar elk pakketje heen gaat.
+
+| bestemming | gaat naar |
+| --- | --- |
+| 10.4.9.50 | |
+| 10.4.10.50 | |
+| 10.4.12.50 | |
+
+## Opdracht 6: kies de route met Python (extra)
 
 Je hebt een computer met Python nodig. De module `ipaddress` zit in Python zelf.
 
-**a.** (traceren) Voorspel wat dit afdrukt en voer het dan uit.
+**a.** Voorspel wat dit programma afdrukt.
 
 ```python
 import ipaddress
@@ -124,7 +136,9 @@ print(ipaddress.ip_address("10.4.10.200") in netwerk)
 print(ipaddress.ip_address("10.4.12.1") in netwerk)
 ```
 
-**b.** (traceren) Dit programma kiest de route uit opdracht 1. Voorspel de uitvoer en voer het uit. Voeg daarna de regel `"10.4.9.0/24": "R5"` toe. Waar gaat 10.4.9.1 nu heen?
+**b.** Voer het programma uit en vergelijk de uitvoer met je voorspelling.
+
+**c.** Dit programma kiest de route uit opdracht 1. Voorspel wat het afdrukt en voer het uit.
 
 ```python
 import ipaddress
@@ -144,4 +158,6 @@ def kies(adres):
 print(kies("10.4.8.200"), kies("10.4.9.1"), kies("10.7.7.7"), kies("198.51.100.77"))
 ```
 
-**c.** (uitleggen) Leg in één zin uit wat de regel `netwerk.prefixlen > beste.prefixlen` doet.
+**d.** Voeg de regel `"10.4.9.0/24": "R5"` toe aan de tabel. Waar gaat 10.4.9.1 nu heen? ........
+
+**e.** Leg in één zin uit wat de regel `netwerk.prefixlen > beste.prefixlen` doet.

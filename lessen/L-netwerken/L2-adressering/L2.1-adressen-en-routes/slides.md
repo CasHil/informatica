@@ -94,7 +94,7 @@ build: words
 <!--
 ONTDEKKEN (0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
 Dit heet CIDR-notatie. Ik noem het woord één keer, de leerlingen hoeven het niet te kennen.
-Je ziet het ook in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als bonusvraag in opdracht 2e.
+Je ziet het ook in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als extra vraag in opdracht 2d.
 Wat E1.7 het begin noemde (drie getallen), is dus /24.
 -->
 
@@ -138,7 +138,7 @@ Elke bit apparaatdeel verdubbelt het aantal.
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: het aantal adressen volgt uit de lengte van het apparaatdeel. Apparaatdeel is 32 min n bits, en elke bit verdubbelt.
 Vóór elke klik schrijft iedereen de uitkomst op het wisbordje, daarna klik ik. Ik zeg waarop de klas let: 32 min n. Na de rijen verklaart een leerling hoe hij bij /20 aan 4 096 kwam. Bij /20: "32 min 20 is 12, 2 tot de macht 12 is 4 096." Bij /30: 32 min 30 is 2, dus 4.
 Een rekenmachine mag. Machten van twee tot en met 2^12 kennen ze uit C4.1.
-Hier nog niet: de twee adressen die in de praktijk niet voor apparaten zijn (het eerste en het laatste). Dat is vwo-opdracht 5. Ook nog niet: n die geen veelvoud van 8 is, op bits uitwerken (alleen vwo).
+Hier nog niet: de twee adressen die in de praktijk niet voor apparaten zijn (het eerste en het laatste). Dat is vwo-opdracht 5d. Ook nog niet: n die geen veelvoud van 8 is, op bits uitwerken (alleen vwo).
 -->
 
 ---
@@ -258,10 +258,10 @@ R3: de /16 past, de /24 niet.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Tabel van de school staat op het werkblad (opdracht 1): /0 naar R1, /8 naar R2, /16 naar R3, /24 voor 10.4.8 naar R4.
-Ik doe 10.4.8.200 voor (1 minuut): "Welke regels passen? /0, /8, /16 en /24. De langste is /24, dus R4." Wij doen 10.4.9.1 in tweetallen (2 minuten). Jij doet 10.7.7.7 alleen (2 minuten).
+Ik doe 10.4.8.200 voor (1 minuut): "Welke regels passen? /0, /8, /16 en /24. De langste is /24, dus R4." Wij doen 10.4.9.1 in tweetallen (2 minuten). Jij doet 10.7.7.7 alleen (2 minuten). Dat zijn 1a, 1b en 1c op het werkblad.
 Dan wisbordje: naar welke router gaat 10.4.9.1? Goed: R3 (/0, /8 en /16 passen, /24 niet want 9 is niet 8). Klik 1 toont de vraag voor het wisbordje, klik 2 het antwoord.
 Wie R4 schrijft, vergelijkt het derde getal niet. Wie R2 schrijft, kiest de eerste die past. Wie R1 schrijft, kiest de standaardroute.
-Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.
+Heeft minder dan 80% het goed, dan doe ik opdracht 1d klassikaal.
 -->
 
 ---
@@ -271,20 +271,20 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.
 - Havo: 2, 3, 4
 - Vwo: 2b, 3, 5
 - Eerst twee minuten alleen, zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1c. Klaar? 2c en 2d.
+Lastig? Begin met 1d. Klaar? 2c en 2d.
 
 </div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 1c klassikaal en kort ik de tijd in tot 9 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 1d klassikaal en kort ik de tijd in tot 9 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python met het pakket ipaddress) is huiswerk.
 -->
 

@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "ip-adres-en-netwerkdeel",
     "titel": "IP-adres en netwerkdeel",
-    "intro": "Elk apparaat op het internet heeft een IP-adres. Dat adres bestaat uit twee delen: het **netwerkdeel** (in welk netwerk zit het apparaat) en het **apparaatdeel** (welk apparaat in dat netwerk is het). Het getal achter de schuine streep, bijvoorbeeld /24, geeft aan uit hoeveel bits het netwerkdeel bestaat. Hier zie je het adres `10.4.8.77` als 32 bits, met het netwerkdeel donker. Klik op **Volgende** om de streep tussen de twee delen te verschuiven en kijk hoeveel adressen er dan in het netwerk passen.",
+    "intro": "Een IP-adres heeft een **netwerkdeel** en een **apparaatdeel**; het getal na de streep, zoals /24, is het aantal bits van het netwerkdeel. Hier zie je `10.4.8.77` als 32 bits. Klik op **Volgende** om de streep te verschuiven en kijk hoeveel adressen er in het netwerk passen.",
     "begrippen": [
       {
         "term": "IP-adres",
@@ -52,14 +52,14 @@
         "antwoord": "16, 8 en 4 adressen: 2^4, 2^3 en 2^2. Een /30 is dus een heel klein netwerk."
       }
     ],
-    "kern": "Het getal achter de slash is het aantal bits van het netwerkdeel. De bits die overblijven zijn voor de apparaten: bij /n zijn dat 2^(32 − n) adressen."
+    "kern": "Het getal achter de streep is het aantal bits van het netwerkdeel. De bits die overblijven zijn voor de apparaten: bij /n zijn dat 2^(32 − n) adressen."
   },
   {
     "component": "Buren",
     "dia": 10,
     "slug": "eigen-netwerk-of-via-de-router",
     "titel": "Eigen netwerk of via de router",
-    "intro": "Wil je een pakketje sturen, dan moet je eerst weten of de bestemming in je eigen netwerk zit. Zo ja, dan bezorg je het direct. Zo nee, dan geef je het aan de **router** van je netwerk, die het verder helpt. Daarvoor vergelijk je het netwerkdeel van het adres met dat van jezelf. Bovenaan staat je eigen adres met het netwerkdeel gemarkeerd. Klik op **Volgende** om bestemmingen één voor één te beoordelen.",
+    "intro": "Zit de bestemming in je eigen netwerk, dan bezorg je het pakketje direct; anders gaat het naar de **router**. Bovenaan staat je eigen adres, met het netwerkdeel gemarkeerd. Klik op **Volgende** om de bestemmingen een voor een te beoordelen.",
     "begrippen": [
       {
         "term": "IP-adres",
@@ -110,7 +110,7 @@
     "dia": 12,
     "slug": "routetabel-de-langste-regel-wint",
     "titel": "Routetabel, de langste regel wint",
-    "intro": "Een router kijkt in een tabel met regels om te beslissen waar hij een pakketje heen stuurt. Elke regel heeft een begin en een lengte, bijvoorbeeld `10.4.0.0/16`: adressen die beginnen met `10.4` gaan die kant op. Passen er meerdere regels, dan kiest de router de regel met de **langste** lengte, want die is het meest precies. Klik op **Volgende**: eerst verschijnt het adres van een pakketje, dan lichten de passende regels op en dan wint de langste. Je kunt zelf adressen invullen.",
+    "intro": "Een router kiest met een tabel waar een pakketje heen gaat. Passen er meerdere regels, dan wint de regel met de **langste** lengte. Klik op **Volgende**, of vul zelf een adres in.",
     "begrippen": [
       {
         "term": "Router",
@@ -157,7 +157,7 @@
     "component": "Netmasker",
     "slug": "netwerkadres-en-netmasker",
     "titel": "Netwerkadres en netmasker",
-    "intro": "Een IP-adres bestaat uit een **netwerkdeel** (het netwerk waarin een apparaat zit) en een **apparaatdeel** (welk apparaat in dat netwerk). Een computer haalt die twee uit elkaar met een **netmasker**: een rij van 32 bits die begint met enen (het netwerkdeel) en eindigt met nullen. Legt hij het adres en het masker bit voor bit over elkaar met EN, dan blijft alleen het netwerkdeel over: het **netwerkadres**. Hier zie je dat voor twee adressen, A en B. Verschuif het schuifje van het masker, typ eigen adressen of kies een voorbeeld, en kijk of A en B hetzelfde netwerkadres krijgen.",
+    "intro": "Een computer scheidt netwerkdeel en apparaatdeel met een **netmasker**: 32 bits, eerst enen en dan nullen. Leg je het adres en het masker bit voor bit over elkaar met EN, dan houd je het **netwerkadres** over. Verschuif het masker of typ eigen adressen, en kijk of A en B hetzelfde netwerkadres krijgen.",
     "begrippen": [
       {
         "term": "Bit",
