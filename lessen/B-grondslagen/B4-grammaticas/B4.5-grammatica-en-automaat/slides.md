@@ -248,7 +248,7 @@ import { evenA, regelsEvenA } from './components/automaten'
 BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
 Ik doe: de pijl van S naar T met a. "Links van de pijl komt waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: S → aT." Klik 1.
 Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regels voor de pijlen uit T. Iedereen schrijft ze op het wisbordje en laat ze zien. Goed: T → aS en T → bT. Dan klik ik 2 en 3 (de pijlen verschijnen mee).
-Jij doet: de rest, S → bS en een regel voor de eindtoestand. Zij schrijven dat op het werkblad (opdracht 1c); ik controleer met klik 4 (S → bS) en klik 5 (S → ε, S wordt een eindtoestand). Vraag: "Waarom is S de eindtoestand?" Het lege woord heeft nul a's en dat is even.
+Jij doet: de rest, S → bS en een regel voor de eindtoestand. Zij schrijven dat op het werkblad (opdracht 1c en 1d); ik controleer met klik 4 (S → bS) en klik 5 (S → ε, S wordt een eindtoestand). Vraag: "Waarom is S de eindtoestand?" Het lege woord heeft nul a's en dat is even.
 Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S → bS) niet als regel herkend. Minder dan 80% goed: ga terug naar slide 6, klik 1, en doe de twee regels samen pijl voor pijl; daarna schrijft de klas de regels voor S zelf.
 -->
 
@@ -256,23 +256,23 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Basis: opdracht 2, 3, 5
-- Verdieping: opdracht 2, 4, 5
+- Basis: opdracht 2, 3 en 5
+- Verdieping: opdracht 2, 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6.
+Klaar? Maak opdracht 6.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1c en 1d klassikaal en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c en 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1c tot en met 1e klassikaal en kort ik de tijd in tot 7 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c tot en met 1e. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
 Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en de rest van 5.
 -->
 

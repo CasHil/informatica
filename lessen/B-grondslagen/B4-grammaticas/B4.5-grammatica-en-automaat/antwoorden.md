@@ -4,9 +4,13 @@ Alle afleidingen zijn nagerekend. Elke grammatica is met een programma vergeleke
 
 ## Opdracht 1
 
+**a.** (T1) `S → aT` (dit doe je samen met de docent).
+
 **b.** (T1) `T → aS` en `T → bT`
 
-**c.** (T1) `S → bS`. De eindtoestand: `S → ε`.
+**c.** (T1) `S → bS`
+
+**d.** (T1) `S → ε`
 
 De hele grammatica:
 
@@ -18,7 +22,7 @@ T → aS
 T → bT
 ```
 
-**d.** (T1) S ⇒ aT ⇒ abT ⇒ abaS ⇒ ababS ⇒ abab. Regels: `S → aT`, `T → bT`, `T → aS`, `S → bS`, `S → ε`. Het woord heeft twee a's: even, en de afleiding eindigt in S, de eindtoestand.
+**e.** (T1) S ⇒ aT ⇒ abT ⇒ abaS ⇒ ababS ⇒ abab. Regels: `S → aT`, `T → bT`, `T → aS`, `S → bS`, `S → ε`. Het woord heeft twee a's: even, en de afleiding eindigt in S, de eindtoestand.
 
 Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet als regel herkend, de ε-regel vergeten.
 
@@ -36,7 +40,9 @@ Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet
 | ab | S, S, T | ja |
 | het lege woord | S | nee |
 
-**c.** (T2) Woorden die minstens één b bevatten (eerst nul of meer a's, dan een b, daarna alles). Reguliere expressie: `a*b[ab]*`. Ook goed: `a*b(a|b)*`.
+**c.** (T2) Woorden die minstens één b bevatten: eerst nul of meer a's, dan een b, daarna alles.
+
+**d.** (T2) `a*b[ab]*`. Ook goed: `a*b(a|b)*`.
 
 ## Opdracht 3
 
@@ -64,7 +70,7 @@ Let op wat hier wel en niet uit volgt. "Nee" betekent: deze regel kun je niet re
 
 ## Opdracht 5
 
-| | taal | past | reden |
+| | taal | nodig | reden |
 | --- | --- | --- | --- |
 | a (T2) | postcode | patroon | vaste vorm van vier cijfers en twee letters; er is een grens aan wat je onthoudt |
 | b (T2) | even aantal b's | patroon | twee toestanden volstaan: even en oneven; er is een grens |
@@ -78,7 +84,7 @@ Veelgemaakte fout bij a: "een postcode is lang, dus een grammatica". Lang is nie
 
 ## Opdracht 6
 
-(I) Eén goede grammatica:
+**a.** (I) Eén goede grammatica:
 
 ```text
 S → aSa
@@ -88,7 +94,9 @@ S → b
 S → ε
 ```
 
-abba: S ⇒ aSa ⇒ abSba ⇒ abba. De laatste stap is `S → ε`. De S staat steeds in het midden, tussen twee gelijke letters. Dat is dezelfde vorm als `S → aSb`: nesten. De regels `S → a` en `S → b` zijn voor palindromen met een oneven aantal letters (aba, bab, a), waar één letter in het midden overblijft.
+**b.** (I) S ⇒ aSa ⇒ abSba ⇒ abba. De laatste stap is `S → ε`.
+
+**c.** (I) In het midden, tussen twee gelijke letters. Dat is dezelfde vorm als `S → aSb`: nesten. De regels `S → a` en `S → b` zijn voor palindromen met een oneven aantal letters (aba, bab, a), waar één letter in het midden overblijft.
 
 ## Exit-ticket
 
