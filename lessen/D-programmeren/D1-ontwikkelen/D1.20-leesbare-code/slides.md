@@ -51,7 +51,7 @@ Ik verklap niets en ga naar de volgende slide.
 
 ---
 
-# En dit programma? Je krijgt tien seconden
+# En dit programma? Tien seconden
 
 <Opknappen :vast="5" />
 
@@ -245,7 +245,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1: een pro
 1a: de naam voor l doe ik voor op het bord (ik doe). "Wat zit erin? Ik kijk bij de aanroep: een lijst met getallen. Ze worden vergeleken met 18. Het zijn leeftijden." De andere drie namen in tweetallen (wij doen).
 1b: de naam voor de functie, alleen (jij doet). Dan klikken: de naam op het wisbordje.
 Goed: tel_volwassenen, of een andere naam met een werkwoord die zegt wat er geteld wordt. tel alleen is te vaag, volwassenen is geen werkwoord, bereken_n zegt niets.
-1c en 1d: de constante en de opbouw, alleen. Ik vraag twee leerlingen naar hun constante.
+1c tot en met 1e: de constante en de opbouw, alleen. Ik vraag twee leerlingen naar hun constante.
 Minder dan 80% goed bij de naam: drie namen van bordjes op het bord, de klas kiest de beste en zegt waarom.
 -->
 
@@ -256,7 +256,7 @@ Minder dan 80% goed bij de naam: drie namen van bordjes op het bord, de klas kie
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -270,7 +270,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Opdracht 2 is op papier, opdracht 3 op de computer: de leerlingen typen een onleesbaar programma over en geven het tijdens het typen betere namen. De uitvoer moet 21 en 53 blijven.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie een naam op één plek verandert en de NameError niet snapt.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
 Opdracht 5 is huiswerk voor iedereen.
 -->

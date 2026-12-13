@@ -2,19 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Dit heb je nodig
-
-Lees dit pas na de twee programma's op het bord.
-
-- **Variabele:** de naam zegt wat er in het vakje zit. `aantal`, `prijs`, `leeftijden`.
-- **Functie:** de naam zegt wat de functie doet en begint met een werkwoord. `bereken_totaal`, `tel_onvoldoendes`.
-- **Constante:** een getal met een betekenis krijgt een naam in hoofdletters, bovenaan. `GROEPSKORTING = 15`.
-- **Commentaar:** zegt wat je niet aan de code ziet. Wat een functie doet, of waarom iets zo moet. Niet wat er al staat.
-- **Opbouw:** eerst de constanten, dan de functies, dan het hoofdprogramma. Een witregel ertussen.
-- Namen schrijf je met kleine letters, met een onderstreepje tussen de woorden. Alleen constanten krijgen hoofdletters.
-- Na elke verandering voer je het programma uit. De uitvoer moet gelijk blijven.
+> **Zo maak je code leesbaar.**
+>
+> - Een **variabele** krijgt een naam die zegt wat erin zit: `aantal`, `leeftijden`.
+> - Een **functie** krijgt een naam die zegt wat hij doet, met een werkwoord: `bereken_totaal`.
+> - Een getal met een betekenis wordt een **constante**: een naam in hoofdletters, bovenaan. `GROEPSKORTING = 15`.
+> - **Commentaar** zegt wat je niet aan de code ziet: wat een functie doet, of waarom iets zo moet.
+> - De **opbouw** is altijd: constanten, functies, hoofdprogramma, met een witregel ertussen.
+>
+> Voer na elke verandering het programma uit. De uitvoer moet gelijk blijven.
 
 ```python
 GROEP_VANAF = 10
@@ -31,17 +27,9 @@ def bereken_totaal(aantal, prijs):
 print(bereken_totaal(12, 12.50))
 ```
 
-**Vijf vragen bij elk programma dat je inlevert**
+## Opdracht 1: knap dit programma op
 
-1. Kan ik bij elke naam zeggen wat het is, zonder de rest te lezen?
-2. Staat elk getal met een betekenis bovenaan als constante?
-3. Staat boven elke functie één zin die zegt wat hij doet?
-4. Is de volgorde constanten, functies, hoofdprogramma, met witregels?
-5. Geeft het programma nog dezelfde uitvoer?
-
-## Opdracht 1: samen, knap dit programma op
-
-Dit programma print `3`. Het telt hoeveel mensen 18 jaar of ouder zijn.
+Dit programma telt hoeveel mensen 18 jaar of ouder zijn. Het print `3`.
 
 ```python
 1  def g(l):
@@ -54,7 +42,7 @@ Dit programma print `3`. Het telt hoeveel mensen 18 jaar of ouder zijn.
 8  print(g(p))
 ```
 
-**a.** (schrijven) Geef elke variabele een betere naam. De eerste doen we samen.
+**a.** Geef elke variabele een betere naam.
 
 | oude naam | wat zit erin? | nieuwe naam |
 | --- | --- | --- |
@@ -63,36 +51,38 @@ Dit programma print `3`. Het telt hoeveel mensen 18 jaar of ouder zijn.
 | `n` | | |
 | `p` | | |
 
-**b.** (schrijven) Geef de functie `g` een betere naam. Begin met een werkwoord.
+**b.** Geef de functie `g` een betere naam, met een werkwoord.
 
 Nieuwe naam: ............................................
 
-**c.** (schrijven) Welk getal in dit programma heeft een betekenis? Schrijf de regel op waarmee je er een constante van maakt.
+**c.** Welk getal in dit programma heeft een betekenis? Schrijf de regel op die er een constante van maakt.
 
 ............................................................
 
-**d.** (schrijven) Schrijf het hele programma opnieuw op, in de vaste volgorde en met je nieuwe namen. Zet boven de functie één zin commentaar. Wat moet het programma printen als je klaar bent? ..............
+**d.** Schrijf het hele programma opnieuw op, met je nieuwe namen en in de vaste opbouw. Zet boven de functie één zin commentaar.
+
+**e.** Wat moet je programma printen?  ..............
 
 ## Opdracht 2: nuttig, overbodig of fout? (havo)
 
-**a.** (uitleggen) Bij elke regel code staat een regel commentaar. Zet een kruisje en schrijf in een paar woorden waarom.
+**a.** Is het commentaar nuttig, overbodig of fout? Schrijf in een paar woorden waarom.
 
-| | commentaar en code | nuttig | overbodig | fout |
-| --- | --- | --- | --- | --- |
-| 1 | `# tel 1 op bij score`<br>`score = score + 1` | | | |
-| 2 | `# een schooljaar heeft 40 lesweken`<br>`lessen = lessen_per_week * 40` | | | |
-| 3 | `# 10% korting`<br>`prijs = prijs * 0.8` | | | |
-| 4 | `# Geeft True terug als de leeftijd 18 of hoger is.`<br>`def is_volwassen(leeftijd):` | | | |
-| 5 | `# hier begint de lus`<br>`for cijfer in cijfers:` | | | |
-| 6 | `# de kassa kent geen halve centen`<br>`bedrag = round(bedrag, 2)` | | | |
+| | commentaar en code | nuttig, overbodig of fout? | waarom? |
+| --- | --- | --- | --- |
+| 1 | `# tel 1 op bij score`<br>`score = score + 1` | | |
+| 2 | `# een schooljaar heeft 40 lesweken`<br>`lessen = lessen_per_week * 40` | | |
+| 3 | `# 10% korting`<br>`prijs = prijs * 0.8` | | |
+| 4 | `# Geeft True terug als de leeftijd 18 of hoger is.`<br>`def is_volwassen(leeftijd):` | | |
+| 5 | `# hier begint de lus`<br>`for cijfer in cijfers:` | | |
+| 6 | `# de kassa kent geen halve centen`<br>`bedrag = round(bedrag, 2)` | | |
 
-**b.** (uitleggen) Bij nummer 2 kan het ook zonder commentaar. Hoe?
+**b.** Bij nummer 2 kan het ook zonder commentaar. Hoe?
 
-**c.** (uitleggen) Waarom is commentaar dat fout is erger dan geen commentaar?
+**c.** Leg uit waarom fout commentaar erger is dan geen commentaar.
 
-## Opdracht 3: de fietsverhuur (havo en vwo)
+## Opdracht 3: de fietsverhuur
 
-Dit programma rekent uit wat het huren van een fiets kost. Een fiets kost 9 euro per dag. Een helm erbij kost één keer 3 euro. Wie langer dan 5 dagen huurt, krijgt 10 euro korting.
+Een fiets huren kost 9 euro per dag. Een helm erbij kost één keer 3 euro. Wie langer dan 5 dagen huurt, krijgt 10 euro korting. Dit programma print `21` en `53`.
 
 ```python
 def h(d, k):
@@ -106,9 +96,7 @@ print(h(2, True))
 print(h(7, False))
 ```
 
-Het programma print `21` en `53`.
-
-**a.** (schrijven) Vul eerst op papier in.
+**a.** Bedenk voor elke naam en elk getal een nieuwe naam.
 
 | oude naam of getal | nieuwe naam |
 | --- | --- |
@@ -121,17 +109,17 @@ Het programma print `21` en `53`.
 | `5` | |
 | `10` | |
 
-**b.** (schrijven) Typ het programma over, maar typ meteen je nieuwe namen. Zet de vier constanten bovenaan. Houd de vaste volgorde aan, met witregels.
+**b.** Typ het programma over op de computer, meteen met je nieuwe namen. Zet de vier constanten bovenaan en houd de vaste opbouw aan.
 
-**c.** (traceren) Voer uit. Print je programma nog steeds `21` en `53`? Zo niet: wat heb je behalve de namen veranderd?
+**c.** Voer je programma uit. Print het nog steeds `21` en `53`? Zo niet: wat heb je behalve de namen veranderd?
 
-**d.** (schrijven) Zet boven de functie één zin commentaar die zegt wat de functie doet. Zet bij de helm één regel commentaar die zegt wat je niet aan de code ziet.
+**d.** Zet boven de functie één zin commentaar die zegt wat de functie doet. Zet bij de helm één regel commentaar die zegt wat je niet aan de code ziet.
 
-**e.** (traceren) De dagprijs gaat naar 10 euro. Hoeveel regels moet je veranderen? Wat print het programma daarna? Voorspel eerst, voer dan uit.
+**e.** De dagprijs wordt 10 euro. Hoeveel regels moet je veranderen? En wat print het programma dan? Voorspel eerst en voer daarna uit.
 
 ## Opdracht 4: de randen van leesbaar (vwo)
 
-**a.** (schrijven) Python heeft een eigen plek voor de zin die zegt wat een functie doet: de eerste regel van het blok, tussen drie dubbele aanhalingstekens. Dat heet een docstring.
+Python heeft een eigen plek voor de zin die zegt wat een functie doet: de eerste regel van het blok, tussen drie dubbele aanhalingstekens. Dat heet een docstring.
 
 ```python
 def bereken_huur(dagen, met_helm):
@@ -139,17 +127,19 @@ def bereken_huur(dagen, met_helm):
     totaal = dagen * DAGPRIJS
 ```
 
-Zet in je programma van opdracht 3 de zin boven de functie om in een docstring. Zet onderaan de regel `help(bereken_huur)` en voer uit. Wat laat Python zien? Wat is dus het verschil met commentaar achter een `#`?
+**a.** Maak van het commentaar boven je functie uit opdracht 3 een docstring. Zet onderaan `help(bereken_huur)` en voer uit. Wat laat Python zien?
 
-**b.** (uitleggen) In het vakje `k` zit `True` of `False`. Welke naam is het best: `helm`, `met_helm` of `helm_ja_nee`? Lees de regel `if ...:` hardop met elke naam en leg je keuze uit.
+**b.** Wat is dus het verschil tussen een docstring en commentaar achter een `#`?
 
-**c.** (uitleggen) Iemand schrijft `totaal = dagen * DAGPRIJS` en gebruikt het vakje `totaal` tien regels later voor het gemiddelde per dag. Wat is erger: een naam van één letter, of een naam die niet klopt? Leg uit.
+**c.** In `k` zit `True` of `False`. Welke naam is het best: `helm`, `met_helm` of `helm_ja_nee`? Lees `if ...:` hardop met elke naam en leg je keuze uit.
 
-**d.** (traceren) Zet onder je constanten de regel `DAGPRIJS = 12` en voer uit. Geeft Python een foutmelding? Wat betekenen de hoofdletters dus wel, en wat niet?
+**d.** Iemand schrijft `totaal = dagen * DAGPRIJS` en zet tien regels later het gemiddelde per dag in hetzelfde vakje `totaal`. Wat is erger: een naam van één letter, of een naam die niet klopt? Leg uit.
 
-## Opdracht 5: knap de quiz op (huiswerk, havo en vwo)
+**e.** Zet onder je constanten de regel `DAGPRIJS = 12` en voer uit. Geeft Python een foutmelding? Wat betekenen de hoofdletters dus wel, en wat niet?
 
-Dit is de quiz uit de vorige les, geschreven door iemand met haast. Met de antwoorden `8` en `x` print hij `Voldoende`: bij de helft goed of meer is het voldoende.
+## Opdracht 5: knap de quiz op
+
+Dit is de quiz uit de vorige les. Met de antwoorden `8` en `x` print hij `Voldoende`, want de helft goed of meer is voldoende.
 
 ```python
 def a(v):
@@ -170,14 +160,28 @@ p = a(q)
 print(c(p, len(q)))
 ```
 
-**a.** (schrijven) Maak een tabel met alle namen: `a`, `v`, `s`, `x`, `b`, `c`, `n`, `q` en `p`. Schrijf bij elke naam wat het is en geef een nieuwe naam.
+**a.** Vul de tabel in.
 
-**b.** (schrijven) Welk getal heeft een betekenis? Schrijf de regel met de constante op.
+| oude naam | wat is het? | nieuwe naam |
+| --- | --- | --- |
+| `a` | | |
+| `v` | | |
+| `s` | | |
+| `x` | | |
+| `b` | | |
+| `c` | | |
+| `n` | | |
+| `q` | | |
+| `p` | | |
 
-**c.** (schrijven) Schrijf boven elke functie één zin commentaar die zegt wat de functie doet.
+**b.** Welk getal heeft een betekenis? Schrijf de regel met de constante op.
 
-**d.** (schrijven) Schrijf het hele programma opnieuw, op papier of op de computer. Loop daarna de vijf vragen van dit werkblad na.
+**c.** Schrijf boven elke functie één zin commentaar die zegt wat de functie doet.
 
-## Opdracht 6: extra
+**d.** Schrijf het hele programma opnieuw, op papier of op de computer. Controleer het met het kader bovenaan dit werkblad.
 
-(schrijven) Open je programma van D1.19 (het cijferrapport) en loop de vijf vragen na. Er staan drie getallen met een betekenis in. Welke? Verbeter minstens drie dingen en voer na elke verbetering uit.
+## Opdracht 6: je eigen cijferrapport (extra)
+
+**a.** Open je cijferrapport van D1.19. Er staan drie getallen met een betekenis in. Welke?
+
+**b.** Knap het programma op met het kader bovenaan dit werkblad. Voer na elke verandering uit.

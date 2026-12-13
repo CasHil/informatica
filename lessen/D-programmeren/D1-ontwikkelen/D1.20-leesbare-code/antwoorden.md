@@ -79,13 +79,13 @@ leeftijden = [15, 22, 17, 30, 18]
 print(tel_volwassenen(leeftijden))
 ```
 
-Het programma print nog steeds `3` (22, 30 en 18).
+**e.** (T1) Nog steeds `3` (22, 30 en 18).
 
 ## Opdracht 2
 
 **a.** (I)
 
-| | oordeel | waarom |
+| | nuttig, overbodig of fout? | waarom? |
 | --- | --- | --- |
 | 1 | overbodig | het commentaar zegt precies wat de code al zegt |
 | 2 | nuttig | zegt wat 40 betekent; dat zie je niet aan het getal |
@@ -169,13 +169,15 @@ bereken_huur(dagen, met_helm)
     Geeft terug wat het huren van een fiets kost, in euro's.
 ```
 
-Het verschil: commentaar achter een `#` slaat Python over. Een docstring bewaart Python bij de functie, zodat iemand die de functie gebruikt de uitleg kan opvragen zonder de code te openen. In sommige editors sluit je het hulpscherm met de toets `q`.
+In sommige editors sluit je het hulpscherm met de toets `q`.
 
-**b.** (I) `met_helm`. De regel `if met_helm:` lees je als een zin: als (de huurder een fiets) met helm (wil). Bij `helm` denk je aan een ding, niet aan ja of nee. `helm_ja_nee` zegt niet welke van de twee `True` is. Namen voor `True`/`False` beginnen vaak met `is_`, `heeft_` of `met_`.
+**b.** (T2) Commentaar achter een `#` slaat Python over. Een docstring bewaart Python bij de functie, zodat iemand die de functie gebruikt de uitleg kan opvragen zonder de code te openen.
 
-**c.** (I) Een naam die niet klopt is erger. Bij `t` weet de lezer dat hij moet uitzoeken wat erin zit. Bij `totaal` gelooft hij de naam en rekent hij verder met een gemiddelde alsof het een totaal is. Oplossing: een tweede vakje met een eigen naam, zoals `gemiddeld_per_dag`.
+**c.** (I) `met_helm`. De regel `if met_helm:` lees je als een zin: als (de huurder een fiets) met helm (wil). Bij `helm` denk je aan een ding, niet aan ja of nee. `helm_ja_nee` zegt niet welke van de twee `True` is. Namen voor `True`/`False` beginnen vaak met `is_`, `heeft_` of `met_`.
 
-**d.** (T2) Nee, Python geeft geen foutmelding. Het programma rekent verder met 12 en print `27` en `74`. De hoofdletters zijn een afspraak tussen programmeurs: "dit vakje verander ik niet". Python controleert die afspraak niet.
+**d.** (I) Een naam die niet klopt is erger. Bij `t` weet de lezer dat hij moet uitzoeken wat erin zit. Bij `totaal` gelooft hij de naam en rekent hij verder met een gemiddelde alsof het een totaal is. Oplossing: een tweede vakje met een eigen naam, zoals `gemiddeld_per_dag`.
+
+**e.** (T2) Nee, Python geeft geen foutmelding. Het programma rekent verder met 12 en print `27` en `74`. De hoofdletters zijn een afspraak tussen programmeurs: "dit vakje verander ik niet". Python controleert die afspraak niet.
 
 ## Opdracht 5
 
@@ -228,7 +230,9 @@ Let op: de teksten `"tekst"` en `"antwoord"` tussen de rechte haken zijn geen na
 
 ## Opdracht 6
 
-(T2) De drie getallen met een betekenis in het cijferrapport: 5.5 (de grens voor een onvoldoende), 6 (het gemiddelde dat je nodig hebt) en 2 (het aantal onvoldoendes dat mag). Bijvoorbeeld `ONVOLDOENDE_ONDER = 5.5`, `GEMIDDELDE_VOOR_OVER = 6` en `MAX_ONVOLDOENDES = 2`. Het programma moet daarna nog steeds `Gemiddelde: 6.2`, `Onvoldoendes: 2` en `Over` printen.
+**a.** (T2) De drie getallen met een betekenis in het cijferrapport: 5.5 (de grens voor een onvoldoende), 6 (het gemiddelde dat je nodig hebt) en 2 (het aantal onvoldoendes dat mag). Bijvoorbeeld `ONVOLDOENDE_ONDER = 5.5`, `GEMIDDELDE_VOOR_OVER = 6` en `MAX_ONVOLDOENDES = 2`.
+
+**b.** (T2) Het programma moet daarna nog steeds `Gemiddelde: 6.2`, `Onvoldoendes: 2` en `Over` printen.
 
 ## Controlemomenten in de les
 
