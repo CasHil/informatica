@@ -200,7 +200,7 @@ Functionele route: dezelfde vraag, maar dan over filter(is_voldoende, ...): zond
 
 - Stap 1 tot en met 3, alleen
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Ga door met deel 2
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -212,7 +212,7 @@ Ik teken mijlpaal 1 en 2 af.
 <Timer :minuten="10" />
 
 <!--
-PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 en 2 af; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1, 2 of 3 onder de 80% zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?" De computers moeten opstarten: ik reken 3 minuten voor opstarten, openen en vergelijken met het vangnet.
+PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 1 en 2 af; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1, 2 of 3 onder de 80% zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?" De computers moeten opstarten: ik reken 3 minuten voor opstarten, openen en vergelijken met het vangnet.
 Mijlpaal 1: ik loop langs en teken af: je route staat en de uitvoer van startcode.py klopt met het vangnet. Wie een afwijking heeft (ik zie vaak 5.5 of 5,5), kijkt eerst of hij de data goed heeft overgetypt.
 Mijlpaal 2 begint in dit deel: het eerste stuk omzetten. Functioneel: namen_voldoende met filter en map. Objectgeoriënteerd: de klasse Leerling met is_voldoende.
 Ik begin bij wie bij controle 1 of 2 twijfelde.
@@ -223,16 +223,16 @@ Wie vastloopt, draait de laatste stap terug. Zie controle 3.
 clicks: 1
 ---
 
-# Je test is rood. Wat doe je eerst?
+# De uitvoer klopt niet meer. Wat doe je eerst?
 
 <Keuze :opties="['Alles opnieuw typen', 'De test aanpassen', 'De laatste stap bekijken', 'De computer herstarten']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:30 tot 0:32). Doel 1. Pen neer, handen van het toetsenbord. Wisbordjes.
-Goed: C. De laatste stap is het zoekgebied (D2.2): wat veranderde sinds het groen was?
-Wie B kiest: de test aanpassen zodat hij slaagt, is geen herschrijven maar het gedrag veranderen. Ik vraag: "Wat blijft er dan over van het vangnet?"
+Goed: C. De laatste stap is het zoekgebied (D2.2): wat veranderde sinds de uitvoer nog klopte?
+Wie B kiest: het vangnet aanpassen zodat het klopt, is geen herschrijven maar het gedrag veranderen. Ik vraag: "Wat blijft er dan over van het vangnet?"
 Wie A kiest, verspilt tijd. Wie D kiest, hoopt op toeval.
-Heeft minder dan 80% het goed, dan laat ik één rood voorbeeld op het scherm zien en wijst de klas de laatste stap aan.
+Heeft minder dan 80% het goed, dan laat ik één voorbeeld met een afwijkende uitvoer op het scherm zien en wijst de klas de laatste stap aan.
 Hierna: terug naar het werk. Mijlpaal 2: ik teken af met de vraag "Wijs aan waar het paradigma zit."
 -->
 
@@ -247,7 +247,7 @@ Hierna: terug naar het werk. Mijlpaal 2: ik teken af met de vraag "Wijs aan waar
 <Timer :minuten="14" />
 
 <!--
-PRACTICUM DEEL 2 (0:32 tot 0:46). 14 minuten. Werkblad stap 4 tot en met 6.
+PRACTICUM DEEL 2 (0:32 tot 0:46). 14 minuten. Werkblad stap 4 en 5, daarna stap 6.
 Mijlpaal 2: tijdens dit deel teken ik af met de regelvraag "Wijs aan waar het paradigma zit." Een goed antwoord wijst een functie zonder bijwerking aan (functioneel) of een klasse met attribuut en methode (objectgeoriënteerd).
 Mijlpaal 3: de uitvoer is gelijk. Havo: de eerste twee regels van het vangnet. Vwo: alle zes. Ik teken af met een paraaf.
 Om 0:44 zeg ik: "Leg je handen neer. Wat is er af? Schrijf het op je werkblad bij Logboek." Mijlpaal 4, de vergelijking, is huiswerk.

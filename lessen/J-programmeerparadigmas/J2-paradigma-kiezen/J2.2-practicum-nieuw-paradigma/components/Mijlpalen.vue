@@ -8,7 +8,7 @@
 const props = withDefaults(defineProps<{ nu?: number }>(), { nu: 1 })
 const stappen = [
   { titel: 'Route en vangnet', wat: 'Je hebt een route gekozen. De uitvoer van het oude programma komt overeen met het vangnet.', tijd: '0:20' },
-  { titel: 'Eerste stuk omgezet', wat: 'Eén stuk werkt in het nieuwe paradigma. Vangnet groen.', tijd: '0:30 tot 0:36' },
+  { titel: 'Eerste stuk omgezet', wat: 'Eén stuk werkt in het nieuwe paradigma. De uitvoer klopt nog.', tijd: '0:30 tot 0:36' },
   { titel: 'De uitvoer is gelijk', wat: 'Het hele programma is omgezet. De uitvoer is gelijk.', tijd: '0:46' },
   { titel: 'De vergelijking', wat: 'Vier zinnen: wat is beter of slechter, en waarom.', tijd: 'huiswerk' },
 ]
