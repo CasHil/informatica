@@ -1,6 +1,6 @@
 # Antwoorden J1.6: Overerving en polymorfie
 
-Alle code is uitgevoerd met Python 3.13; de foutmeldingen zijn die van 3.11 en nieuwer.
+Alle code is uitgevoerd met Python 3.15; de foutmeldingen zijn die van 3.11 en nieuwer.
 
 ## Ophaalvraag (slide 2)
 
@@ -8,13 +8,13 @@ Alle code is uitgevoerd met Python 3.13; de foutmeldingen zijn die van 3.11 en n
 
 ## Ontdekken
 
-**a.** (T1) De methode `opnemen`. De regel `if bedrag > self.saldo:` wordt `if self.saldo - bedrag < -100:`. Alles wat daarna komt kan hetzelfde blijven.
+**a.** (T1) De regel `if bedrag > self.saldo:` in `opnemen` wordt `if self.saldo - bedrag < -100:`. De rest blijft hetzelfde.
 
-**b.** (T1) Ook `opnemen`. De regel wordt `if bedrag > 50 or bedrag > self.saldo:`.
+**b.** (T1) Weer die regel in `opnemen`. Hij wordt `if bedrag > 50 or bedrag > self.saldo:`.
 
-**c.** (T1) Twee van de drie methoden: `__init__` en `storten`.
+**c.** (T1) Twee van de drie: `__init__` en `storten`.
 
-**d.** (I) Op drie plekken. Als je er één vergeet, gedraagt die soort rekening zich anders dan de andere twee, terwijl de bank dat niet wil. Dat is het nadeel van kopiëren.
+**d.** (I) Op drie plekken. Vergeet je er één, dan accepteert die soort rekening nog steeds een bedrag onder 0, terwijl de bank dat niet wil. Dat is het nadeel van kopiëren.
 
 ## Opdracht 1
 
@@ -22,33 +22,46 @@ Alle code is uitgevoerd met Python 3.13; de foutmeldingen zijn die van 3.11 en n
 
 **b.** (T1) `self.saldo = self.saldo + bedrag + bedrag // 10`
 
-**c.** (T1) 133: 100 + 30 + 30 // 10 = 100 + 30 + 3. Veelgemaakte fouten: 130 (de eigen `storten` van de subklasse niet gebruikt), 100 (de storting niet gezien), 163 (10 procent van 100 in plaats van van 30).
+**c.** (T1) 133: 100 + 30 + 30 // 10 = 100 + 30 + 3.
+
+Veelgemaakte fouten: 130 (de eigen `storten` van de subklasse niet gebruikt), 100 (de storting niet gezien) en 163 (10 procent van 100 in plaats van van 30).
 
 ## Opdracht 2
 
 (T1)
 
-| aanroep | klasse waar de methode staat | uitkomst |
+| regel | klasse waar de methode staat | uitkomst |
 | --- | --- | --- |
-| `Bonusrekening("Yara", 0)` | Rekening (`__init__`) | saldo van y: 0 |
+| `y = Bonusrekening("Yara", 0)` | Rekening (`__init__`) | saldo van y: 0 |
 | `y.storten(50)` | Bonusrekening | saldo van y: 55 (0 + 50 + 5) |
 | `y.opnemen(10)` | Rekening | geeft `True`, saldo van y: 45 |
-| `Spaarrekening("Daan", 200)` en `daan.storten(10)` | Rekening (`__init__` en `storten`) | saldo van daan: 210 |
+| `daan = Spaarrekening("Daan", 200)` en `daan.storten(10)` | Rekening (`__init__` en `storten`) | saldo van daan: 210 |
 | `daan.opnemen(60)` | Spaarrekening | geeft `False` (60 is meer dan 50), saldo van daan: 210 |
 
-Veelgemaakte fout: `y.opnemen(10)` bij Bonusrekening zoeken: die klasse heeft geen eigen `opnemen`, dus Python gaat naar Rekening.
+Veelgemaakte fout: Bonusrekening noemen bij `y.opnemen(10)`. Die klasse heeft geen eigen `opnemen`, dus Python gaat naar Rekening.
 
 ## Opdracht 3
 
 **a.** (T1) `TypeError: Betaalrekening() takes no arguments`. Achter de klassenaam ontbreekt `(Rekening)`. Zonder de bovenklasse heeft de klasse geen `__init__` en zijn er dus geen parameters. Goed: `class Betaalrekening(Rekening):`.
 
-**b.** (T2) `False`. Er had `True` moeten staan: 20 - 100 is -80, niet onder -100. Python geeft geen foutmelding, want `opnemen` bestaat gewoon in de bovenklasse `Rekening`, en die wordt uitgevoerd omdat de subklasse geen methode met precies die naam heeft: 100 is meer dan 20, dus `False`. Een typfout in de naam geeft dus geen overschrijving en geen fout.
+**b.** (T2) `False`. Python geeft geen foutmelding, want `opnemen` bestaat gewoon in de bovenklasse `Rekening`. De subklasse heeft geen methode met precies die naam, dus Python voert die van `Rekening` uit: 100 is meer dan 20, dus `False`. Met de goede naam had er `True` gestaan (20 - 100 is -80, niet onder -100).
 
-**c.** (I) `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`. De `__init__` van de subklasse overschrijft die van `Rekening`, en zet alleen `rente`. `saldo` wordt nooit gezet. Wat er mist: `super().__init__(eigenaar, saldo)` als eerste regel.
+**c.** (I) `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`. De `__init__` van de subklasse overschrijft die van `Rekening`, en zet alleen `rente`. `saldo` wordt nooit gezet. De ontbrekende regel: `super().__init__(eigenaar, saldo)`, als eerste regel van `__init__`.
 
 ## Opdracht 4
 
-(T2) Uitvoer:
+**a.** (T2)
+
+```python
+class Jeugdrekening(Rekening):
+    def opnemen(self, bedrag):
+        if bedrag > 20 or bedrag > self.saldo:
+            return False
+        self.saldo = self.saldo - bedrag
+        return True
+```
+
+**b.** (T2)
 
 ```
 60 Sam True 20
@@ -61,16 +74,7 @@ Veelgemaakte fout: `y.opnemen(10)` bij Bonusrekening zoeken: die klasse heeft ge
 150 Yara False 80
 ```
 
-De lus hoefde niet te veranderen: dezelfde aanroep `r.opnemen(bedrag)` werkt voor elke soort. De `Jeugdrekening`:
-
-```python
-class Jeugdrekening(Rekening):
-    def opnemen(self, bedrag):
-        if bedrag > 20 or bedrag > self.saldo:
-            return False
-        self.saldo = self.saldo - bedrag
-        return True
-```
+**c.** (I) Nee. Dezelfde aanroep `r.opnemen(bedrag)` werkt voor elke soort: elk object voert zijn eigen `opnemen` uit. Dat is polymorfie.
 
 ## Opdracht 5
 
@@ -93,17 +97,17 @@ class Spaarrekening(Rekening):
 True 200
 ```
 
-200 + 200 * 5 // 100 = 200 + 10 = 210. `opnemen(10)` is `True` en het saldo wordt 200. Deze Spaarrekening is die van opdracht 2 met zijn eigen `opnemen`: 10 is niet meer dan 50 en niet meer dan 210, dus het mag. Alleen `__init__` en `rente_bijschrijven` staan in de klasse van 5a erbij; `opnemen` blijft zoals in opdracht 2.
+200 + 200 * 5 // 100 = 200 + 10 = 210. Daarna voert Python de eigen `opnemen` van Spaarrekening uit: 10 is niet meer dan 50 en niet meer dan 210, dus `True`, en het saldo wordt 200.
 
 ## Opdracht 6
 
-**a.** (I) In de `if`-versie moet je in `opnemen` een `elif` bijschrijven en alle plaatsen waar `soort` wordt gecontroleerd nalopen (hier één methode, maar bij meer methoden is het elke methode). In de versie met subklassen schrijf je een nieuwe subklasse en pas je niets aan wat er al staat. De lus bij de aanroep verandert in beide gevallen niet, maar alleen bij subklassen blijft de bestaande code onaangeroerd.
+**a.** (I) In deze versie schrijf je een `elif` bij in `opnemen`, en loop je elke methode na die naar `soort` kijkt. In de versie met subklassen schrijf je alleen een nieuwe subklasse en blijft de bestaande code zoals hij is.
 
 **b.** (I) Bijvoorbeeld: als er maar twee soorten zijn die nooit veranderen, en het verschil één regel is, kan één klasse met een `if` korter en overzichtelijker zijn. Of: als je alle soorten bij elkaar wilt zien om te vergelijken. Overerving loont bij veel soorten die nog groeien, of als elke soort meerdere methoden anders doet.
 
 ## Opdracht 7
 
-(T2)
+**a.** (T2)
 
 ```python
 class Dier:
@@ -119,7 +123,7 @@ class Kat(Dier):
         return "Miauw"
 ```
 
-`[d.geluid() for d in [Dier(), Hond(), Kat()]]` geeft `['...', 'Woef', 'Miauw']`.
+**b.** (T1) `['...', 'Woef', 'Miauw']`
 
 ## Exit-ticket (slide 15)
 
