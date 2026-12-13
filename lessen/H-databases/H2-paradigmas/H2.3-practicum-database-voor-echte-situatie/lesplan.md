@@ -12,219 +12,194 @@
 | **Volgende les** | H2.4 Eindopdracht: model, database en verantwoording |
 | **Voorkennis** | entiteit, attribuut, verband, veel-op-veel (H1.1); ER-diagram met 1 en N (H1.2); van model naar tabellen en de tussentabel (H1.3); een lijst normaliseren (H1.4); `CREATE TABLE`, `INSERT INTO`, foutmeldingen lezen (H1.5); `NOT NULL`, `REFERENCES`, de volgorde van vullen en de drie meldingen (H1.6); `SELECT`, `JOIN`, `COUNT` en `GROUP BY` (C5.2 tot en met C5.4 en C5.3) |
 
-**Het practicum in het kort.** Elk tweetal bouwt de database van een repaircafé, van verhaal tot bewezen werkende vragen, in drie mijlpalen. Alle kennis is van H1 en C5; nieuw is de volgorde en het gereedschap om te controleren. Het is niet nieuw wat ze typen, maar wanneer ze het typen: eerst de vragen, dan het model, dan pas de database.
+**De kern van de les.** Elk tweetal bouwt de database van een repaircafé, van verhaal tot bewezen werkende vragen. Alle stof komt uit H1 en C5; nieuw is de volgorde: eerst de vragen, dan het model, dan pas de database. Het practicum telt niet voor een cijfer en is de oefening voor de eindopdracht H2.4.
 
 | Mijlpaal | Wat | Duur | Wie tekent af |
 | --- | --- | --- | --- |
-| 1 | Het model op papier, met de vragentest | 8 min | ik |
+| 1 | Het model op papier, met de vragentest | 8 min | docent |
 | 2 | De database draait: tabellen met regels, rijen geladen | 11 min | het buurtweetal |
-| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | ik |
+| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | docent |
 
-Dit practicum telt niet voor een cijfer. Het is de generale repetitie voor de eindopdracht (H2.4), waar dezelfde stappen individueel en met een eigen situatie terugkomen, en waar de beoordeling met niveaus staat. De afgetekende mijlpalen laten leerlingen en mij zien wat ze al kunnen.
+**Nieuwe woorden.** **Vragentest**: je volgt elke vraag als pad door het model, en waar het pad stopt, mist iets. **Pad**: de tabellen die een vraag nodig heeft, in volgorde, met een verwijzing tussen elke twee. Nieuw als gewoonte, niet als stof: een `SELECT` bouwen uit een pad, met eerst `FROM`, dan een `JOIN` per stap, en `SELECT` als laatste.
 
 ## Leerdoelen
 
 Aan het eind van deze les kan de leerling:
 
-1. een model **testen** met de vragen die de database moet beantwoorden: per vraag het pad door de tabellen volgen en aanwijzen waar het stopt (toepassen). Je laat het zien door per vraag het pad op te schrijven en bij een ontbrekende verwijzing te zeggen welke (mijlpaal 1 en exit-ticket 1);
-2. een database met regels **bouwen**: tabellen met `NOT NULL` en `REFERENCES`, rijen laden in de goede volgorde, en met foute rijen en de melding laten zien dat de regels werken (creëren). Je laat het zien door `tabellen.sql` en `rijen.sql` zonder fout te laden en bij drie foute rijen de melding en de regel te noemen (mijlpaal 2 en 3; exit-ticket 2 toetst de volgorde);
-3. bij een vraag het pad door de tabellen **omzetten** in een `SELECT` met één `JOIN` per stap van het pad (toepassen). Je laat het zien door de `JOIN`-regels van een pad te schrijven (controlemoment 2, mijlpaal 3 en exit-ticket 3).
+1. een model **testen** met de vragen die de database moet beantwoorden (toepassen). Je laat het zien door per vraag het pad op te schrijven en te zeggen welke verwijzing ontbreekt (mijlpaal 1 en exit-ticket 1);
+2. een database met regels **bouwen**: tabellen met `NOT NULL` en `REFERENCES`, rijen in de goede volgorde, en met foute rijen laten zien dat de regels werken (creëren). Je laat het zien door `tabellen.sql` en `rijen.sql` zonder fout te laden en bij drie foute rijen de regel te noemen (mijlpaal 2 en 3, exit-ticket 2);
+3. een pad **omzetten** in een `SELECT` met één `JOIN` per stap (toepassen). Je laat het zien door de `JOIN`-regels van een pad te schrijven (controle 2, mijlpaal 3 en exit-ticket 3).
 
-Waarom dit ertoe doet: wie een database bouwt zonder vragen, ontdekt pas als de gebruiker iets vraagt dat het model niet kan. Een gat in het model is op papier in een minuut te vinden en in een gevulde database een uur werk. Wie vooraf test, bouwt één keer.
-
-De doelen komen op slide 5, na de ontdekking: de klas voorspelt zelf bij een kantinemodel van drie tabellen welke vragen het aankan, ziet dat één ontbrekende verwijzing twee vragen breekt, en geeft het idee zelf een naam (de vragentest, slide 4). De slide toont per doel het werkwoord en het criterium.
-
-**Aanname:** H1.1 tot en met H1.6 bestaan en zijn gegeven: de klas kent de woorden entiteit, attribuut, verband, sleutel, verwijzing, tussentabel, `NOT NULL`, `REFERENCES`, de volgorde van vullen, en leest de meldingen `UNIQUE`, `NOT NULL` en `FOREIGN KEY constraint failed`. H1.5 en H1.6 laten leerlingen werken met `bouw.py`: de versie van deze les is die van H1.6 (verwijzingen aan) met `cafe.db` als bestand en een `tabellen`-opdracht die de verwijzingen toont. Over C5 neem ik aan dat de klas `SELECT`, `JOIN ... ON`, `COUNT` en `GROUP BY` kent (C5.3 en C5.4); de `JOIN` met twee stappen is nieuw als gewoonte, niet als stof. H2.1 (documenten en grafen) en H2.2 (welk paradigma past) zijn de vorige twee lessen. Uit H2.2 komen de drie vragen (lijken alle dingen op elkaar, wat gebeurt het vaakst, hoe erg is een tegenspraak); ik gebruik ze één keer, op slide 6, om te zeggen waarom het café in tabellen past. Verder gebruikt deze les H2.1 en H2.2 niet; H2.4 wel (de afweging in de verantwoording). H2.2 zegt op zijn laatste slide dat de klas de drie vragen in H2.3 "voor een eigen situatie" gebruikt. Dat is hier alleen de gegeven casus; een eigen situatie komt pas in H2.4.
-
-Nieuw in deze les: **de vragentest** (een pad door het model volgen om te zien of een vraag te beantwoorden is), en de gewoonte om een `SELECT` te bouwen uit een pad, met `FROM` eerst, dan een `JOIN` per stap, en `SELECT` als laatste. Het veel-op-veel verband tussen bezoekers en vrijwilligers, met `reparaties` als tussentabel, is de tweede ontdekking van het practicum (zie mijlpaal 1).
+Waarom dit ertoe doet: een gat in het model vind je op papier in een minuut, in een gevulde database kost het een uur. De doelen komen op slide 5, na de ontdekking.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over het veel-op-veel verband (H1.3), wisbordjes | Schrijft een letter, steekt op |
-| 0:03 | Ontdekken | 3, 4 | Kantinemodel met drie vragen; bij elke vraag eerst voorspellen | Schrijft J of N, steekt op; zegt wat er ontbreekt |
-| 0:09 | Leerdoelen | 5 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:10 | Casus en route | 6, 7 | Laat de drie vragen van het café zien, de klas kiest de vorm met de drie vragen van H2.2, dan de drie mijlpalen | Zegt in koor tabel, pakt het werkblad |
-| 0:12 | Voordoen | 8 | Bouwt hardop de `SELECT` uit een pad | Zegt mee, schrijft de JOIN-regels over |
-| 0:16 | Controle 2 en 3 | 9, 10 | Twee wisbordvragen: aantal JOINs en de vragentest zonder plaatje | Schrijft, steekt op |
-| 0:18 | Practicum, mijlpaal 1 | 11 | Loopt langs, tekent af, deelt het namenblad uit | Model op papier, vragentest |
-| 0:26 | Controle 4 | 12 | Wisbordvraag over de volgorde van de rijen; computers aan | Schrijft, steekt op, start de computer |
-| 0:28 | Practicum, mijlpaal 2 | 13 | Loopt langs, helpt bij foutmeldingen | `tabellen.sql` schrijven, bouwen, rijen laden |
-| 0:39 | Practicum, mijlpaal 3 | 14 | Tekent af met een vraag aan beide leerlingen | Drie foute rijen, vraag 1 |
-| 0:46 | Afsluiting | 15, 16 | Exit-ticket, huiswerk, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over veel-op-veel (H1.3) | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 en 4 | Het kantinemodel en drie vragen | Voorspelt J of N, zegt wat ontbreekt |
+| 0:09 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
+| 0:10 | Casus en route | 6 en 7 | De vragen van het café, de drie mijlpalen | Kiest in koor de vorm |
+| 0:12 | Voordoen | 8 | Bouwt hardop een `SELECT` uit een pad | Vult opdracht 2 in |
+| 0:16 | Controle 2 en 3 | 9 en 10 | Aantal `JOIN`s, de vragentest zonder plaatje | Schrijft een letter op |
+| 0:18 | Mijlpaal 1 | 11 | Loopt rond, tekent af, deelt het namenblad uit | Model op papier, vragentest |
+| 0:26 | Controle 4 | 12 | De volgorde van de rijen; computers aan | Schrijft een letter op |
+| 0:28 | Mijlpaal 2 | 13 | Helpt bij foutmeldingen | Schrijft `tabellen.sql`, laadt de rijen |
+| 0:39 | Mijlpaal 3 | 14 | Tekent af met een vraag aan beide leerlingen | Drie foute rijen, vraag 1 |
+| 0:46 | Afsluiting | 15 en 16 | Exit-ticket, huiswerk, vooruitblik | Vult het briefje in |
 
-Tijden: 3 + 6 + 1 + 2 + 4 + 2 + 8 + 2 + 11 + 7 + 4 = 50 minuten (slide 4 hoort bij het ontdekken, 1 minuut van de 6).
+Een practicumles wijkt af van het lesmodel: de instructie duurt 18 minuten, de rest werken de tweetallen. Het langste stuk uitleg achter elkaar is slide 6 tot en met 8: 6 minuten, waarin de klas meedoet.
 
-Het langste stuk uitleg achter elkaar is van 0:10 tot 0:16 (casus, route en voordoen op slide 6 tot en met 8): 6 minuten, waarin de klas in koor antwoordt en de `JOIN`-regels overschrijft. Een practicumles wijkt af van het lesmodel: de instructie duurt 18 minuten, de rest werken de tweetallen.
-
-Loopt de les uit: laat controle 3 (slide 10) vallen en doe de vragentest alleen in mijlpaal 1; bij mijlpaal 3 doe je alleen de drie foute rijen en wordt vraag 1 huiswerk. Mijlpaal 1, controle 4 en het exit-ticket sla ik nooit over: zonder model geen database, en zonder volgorde geen geladen rijen.
+> **Loopt de les uit?** Sla controle 3 (slide 10) over. Laat bij mijlpaal 3 alleen de drie foute rijen doen; vraag 1 wordt huiswerk. Sla mijlpaal 1, controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit H1.3: een lid leent veel boeken, een boek wordt door veel leden geleend. Waar komt die koppeling? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Een lid leent veel boeken, een boek wordt door veel leden geleend. Waar komt die koppeling?
 
-- Goed antwoord: B (een tussentabel met twee verwijzingen).
-- Wie A kiest, wil meer waarden in één cel zetten: een lid met meerdere boeken in één kolom. Dat is wat H1.4 verbiedt.
-- Wie C kiest, herhaalt dezelfde fout aan de andere kant.
-- Wie D kiest, kent de tussentabel nog niet. Wijs op `uitleningen`: dat is precies die tabel, met een datum erbij.
-- Tweede vraag, mondeling, uit C5.3: "Wat doet `GROUP BY` in een vraag met `COUNT`?" Het telt per groep: één regel per waarde van de kolom, met de telling erbij. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij mijlpaal 3.
-- Weet de klas het niet meer, dan schrijf ik `SELECT klas, COUNT(*) FROM leerlingen GROUP BY klas` op het bord en lees ik het voor. Wie hier faalt, loop ik bij mijlpaal 3 als eerste langs.
+- Goed: B (een tussentabel met twee verwijzingen), zoals `uitleningen` in H1.3.
+- A of C: wil meer waarden in één cel of herhaalt rijen (H1.4).
+- D: kent de tussentabel nog niet. Wijs op `uitleningen`.
 
-Mijn brugzin: "Vandaag is de tussentabel de tafel waar alles aan hangt. Eerst kijken we naar de kantine."
+Vraag daarna mondeling: "Wat doet `GROUP BY` in een vraag met `COUNT`?" (C5.3: één regel per waarde, met de telling erbij). Weet de klas het niet meer, schrijf dan `SELECT klas, COUNT(*) FROM leerlingen GROUP BY klas` op het bord en lees het voor. Je hebt het nodig bij mijlpaal 3.
 
 ## Uitleg in kleine stappen
 
-Er komt geen nieuwe SQL bij. Er zijn twee nieuwe ideeën, elk op het moment dat de klas ze nodig heeft.
+Er komt geen nieuwe SQL bij, wel twee nieuwe ideeën.
 
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4 | Een model test je met de vragen die de database moet beantwoorden: volg het pad, en waar het stopt, mist iets (zelf ontdekt) | Geen test van de gegevens zelf (rijen komen later) |
-| 1 | 8 | Een pad met n tabellen wordt een `SELECT` met `FROM` en n min 1 `JOIN`s; `SELECT` schrijf je het laatst | `LEFT JOIN`, subvragen, meerdere `WHERE`-voorwaarden |
+| 0 | 3 en 4 | Test een model met de vragen: volg het pad, en waar het stopt, mist iets | De rijen zelf testen |
+| 1 | 8 | Een pad met n tabellen wordt `FROM` plus n min 1 `JOIN`s; `SELECT` schrijf je als laatste | `LEFT JOIN`, subvragen |
 
-Bewust niet in deze les:
+Bewust niet in deze les: andere paradigma's (die komen in de verantwoording van H2.4) en een eigen situatie kiezen (ook H2.4). Vraagt iemand "had dit niet in een document gekund?", zeg dan: "Schrijf het op. Volgende les is dat je verantwoording."
 
-- **Een ander paradigma.** Documenten en grafen komen terug in H2.4, in de verantwoording. Wie nu vraagt "had dit niet in een document gekund?", krijgt: "Goede vraag, schrijf hem op. Volgende les is dat jouw verantwoording."
-- **Normaliseren als aparte stap.** De leerlingen gebruiken het al in het model (tafel staat bij de vrijwilliger, niet bij de reparatie), zonder dat het een apart onderdeel is. In mijlpaal 1 let ik erop.
-- **Zelf een situatie kiezen.** Dat is H2.4. Vandaag werkt iedereen aan dezelfde casus, zodat ik het model, de rijen en de uitkomsten kan nalopen.
+**Slide 3, 5 minuten, werkblad opdracht 1.** "Daan heeft een model voor de kantine gemaakt. Kan het de drie vragen aan?" Bij elke vraag schrijft iedereen eerst J of N op het wisbordje; pas daarna klik je.
 
-**Verbinding:** op slide 8 zet ik het pad van de kantine (de tekening) naast de `SELECT` met zijn `JOIN`-regels (van weergave naar weergave), en een regel per stap van het pad.
+1. Klik 1 en 2: vraag 1, het pad loopt van leerlingen naar bestellingen. Ja.
+2. Klik 3 en 4: vraag 2, het pad stopt bij het vraagteken. Nee.
+3. Klik 5 en 6: vraag 3, het pad komt tot bestellingen en stopt. Nee.
+4. Vraag: "Wat ontbreekt, en in welke tabel?" Laat twee leerlingen antwoorden. Klik 7: `broodje_id` in `bestellingen`.
 
-**Demo (slide 3).** De klas voorspelt bij elke vraag J of N, en let daarna op de plek waar het pad stopt (de gele `?`). Een leerling verklaart waarom één ontbrekende verwijzing twee vragen breekt.
+Zegt iemand bij vraag 2 "het broodje staat toch in het model"? Het broodje wel, maar niet bij welke bestelling het hoort.
 
-**Ontdekken (slide 3 en 4, 6 minuten).**
+**Slide 4, 1 minuut.** Vraag: "Wie had dit gezien voordat er iets gebouwd was?" Noem dan het idee: de vragentest.
 
-1. Slide 3, 5 minuten, werkblad opdracht 1. "De kantine wil drie vragen beantwoorden. Daan heeft een model gemaakt: leerlingen, bestellingen, broodjes. Voor elke vraag: kan zijn model hem aan? Schrijf J of N op het bordje. Eerst voorspellen, dan klik ik." Klik 1: vraag 1, de klas voorspelt. Klik 2: het pad loopt van leerlingen naar bestellingen: ja. Klik 3: vraag 2, voorspellen. Klik 4: het pad stopt bij een gele `?`: nee. Klik 5 en 6 voor vraag 3: het pad komt halverwege en stopt. Ik vraag: "Wat ontbreekt, en in welke tabel?" Dan klik 7: `broodje_id` verschijnt in `bestellingen`, en het pad van vraag 3 loopt helemaal door.
-2. Ik zeg: "Eén kolom vergeten, twee vragen kapot. Wie had dat gezien voor er iets gebouwd was?" Slide 4: "Loop elke vraag door je model. Dat is de vragentest."
+**Slide 6, 1 minuut.** Laat de klas in koor de vorm kiezen met de drie vragen van H2.2: alle reparaties hebben dezelfde zes gegevens, het café telt vaak, en een tegenspraak maakt een telling fout. Dus: tabellen met regels. Lees het verhaal niet voor; de tweetallen lezen het bij mijlpaal 1.
 
-Vragen die helpen: "Staat de informatie wel in het model?" (bij vraag 2: het broodje wel, maar niet bij welke bestelling.) "Waarom stopt het pad bij de gele ?" "Welke tabel heeft de verwijzing nodig?"
+**Slide 7, 1 minuut.** De drie mijlpalen. Typer en meelezer wisselen bij elke mijlpaal. Havo krijgt een sjabloon voor `tabellen.sql`, vwo schrijft het zelf.
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 4 minuten.** Ik lees de `SELECT` regel voor regel hardop en zeg bij elke `JOIN` welke tabel en welke kolommen ik pak; dat is mijn uitleg van de code. Haakt een leerling af, dan teken ik het pad op het bord met pijlen en laat ik hem de volgende regel zeggen. De `SELECT` bouwen uit het pad leerlingen, bestellingen, broodjes, in vijf klikken. Eerst voorspel ik hardop welke tabel ik als eerste neem.
+**Slide 8, 4 minuten, werkblad opdracht 2.** De vraag is: welke leerling bestelde welk broodje? Het pad is leerlingen, bestellingen, broodjes. Eén klik per gedachte:
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "De vraag is: welke leerling bestelde welk broodje. Het pad is leerlingen, bestellingen, broodjes. Ik begin niet links. Ik zoek de tabel waar de verwijzingen staan: bestellingen heeft `leerling_id` en `broodje_id`. Dat is het midden van het pad. `FROM bestellingen`." |
-| 2 | "Eerste stap van het pad: naar leerlingen. De verwijzing is `leerling_id` in bestellingen. Links van `=` staat de kolom die wijst, rechts de sleutel waar hij naartoe wijst, beide met de tabelnaam ervoor. Dat is één `JOIN`." |
-| 3 | "Tweede stap: naar broodjes, met `broodje_id`. Dezelfde vorm. Twee stappen, twee `JOIN`s." |
-| 4 | "Nu pas het `SELECT`, bovenaan. Ik weet nu welke tabellen er zijn, dus ik kan kiezen wat ik wil zien: de naam van de leerling en het broodje." |
+| 1 | "Ik begin niet links. Ik zoek de tabel met de verwijzingen: bestellingen heeft `leerling_id` en `broodje_id`. Dat is het midden van het pad. `FROM bestellingen`." |
+| 2 | "Eerste stap: naar leerlingen. Links van `=` de kolom die wijst, rechts de sleutel waar hij naartoe wijst. Allebei met de tabelnaam ervoor." |
+| 3 | "Tweede stap: naar broodjes, met `broodje_id`. Twee stappen, twee `JOIN`s." |
+| 4 | "Nu pas `SELECT`, bovenaan. Ik weet welke tabellen er zijn, dus ik kies wat ik wil zien: de naam en het broodje." |
 | 5 | "Vijf bestellingen, vijf regels. Klopt: Noor bestelde twee keer hummus." |
 
-Dan zeg ik: "Een pad met n tabellen heeft n min 1 `JOIN`s. En ik schrijf `SELECT` als laatste, want pas dan weet ik wat er is."
+Sluit af met: "Een pad met n tabellen heeft n min 1 `JOIN`s." Haakt iemand af, teken het pad dan met pijlen op het bord en laat die leerling de volgende regel zeggen.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten, plus de ophaalvraag en de voorspellingen van de ontdekking. Elke keer schrijft iedereen op een wisbordje en steekt tegelijk op. Ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas aan het werk.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft; anders volgt de actie uit de laatste kolom.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 3 | Kan dit model vraag 1, 2, 3 aan? (J of N, drie keer) | J, N, N | 1 | Niets: dit is de ontdekking, geen controle; de antwoorden zijn het begin |
-| 2 | 9 | Pad met vier tabellen: hoeveel JOINs? | C (3) | 3 | Slide 8 terug op klik 3 en tel hardop: een JOIN per stap |
-| 3 | 10 | Welke vraag kan dit model niet aan? | D (de prijs van een broodje) | 1 | Vraag C samen: welke kolommen heeft de vraag nodig? Staan ze er? |
-| 4 | 12 | In welke volgorde vul je de rijen? | A (tafels, vrijwilligers, bezoekers, reparaties) | 2 | Pijlen op het bord en "eerst waar naar gewezen wordt" (H1.6) |
+| 1 | 3 | Kan dit model vraag 1, 2 en 3 aan? | J, N, N | 1 | Niets: dit is de ontdekking |
+| 2 | 9 | Pad met vier tabellen: hoeveel `JOIN`s? | C (3) | 3 | Slide 8, klik 3, en hardop tellen: een `JOIN` per stap |
+| 3 | 10 | Welke vraag kan dit model niet aan? | D (de prijs) | 1 | Vraag C samen: welke kolommen heeft de vraag nodig? |
+| 4 | 12 | In welke volgorde vul je de rijen? | A (tafels, vrijwilligers, bezoekers, reparaties) | 2 | Pijlen op het bord: eerst waar naar gewezen wordt (H1.6) |
 
-Wat de foute antwoorden betekenen:
+Wat een fout antwoord betekent:
 
-- Moment 2: D telt de tabellen in plaats van de stappen ertussen. B telt de eerste stap niet mee. A denkt dat alles in één `JOIN` kan.
-- Moment 3: A, B en C kijken niet naar de kolommen. Bij A staat `datum` er wel, bij B kan `COUNT` met `klant_id`, bij C staan `klas` en `broodje` in verschillende tabellen die al samenhangen. D is de enige vraag waarvoor een kolom ontbreekt, geen verwijzing.
-- Moment 4: B is de volgorde van weggooien. C vult `reparaties` voor `vrijwilligers`. D vult `vrijwilligers` voor `tafels`: een vrijwilliger wijst naar een tafel die er nog niet is.
+- Moment 2, D: telt de tabellen in plaats van de stappen. B: telt de eerste stap niet mee. A: denkt dat alles in één `JOIN` kan.
+- Moment 3, A, B of C: kijkt niet naar de kolommen. Alleen bij D ontbreekt een kolom: er staat nergens een prijs.
+- Moment 4, B: de volgorde van weggooien. C: vult `reparaties` vóór `vrijwilligers`. D: vult `vrijwilligers` vóór hun tafel.
 
-**Begeleide inoefening: de drie mijlpalen.** Ik doe de pijplijn voor in de kantine (slide 3 en 8). In mijlpaal 1 doen de tweetallen het zelf, met mij in de buurt: wij doen is het aftekenen van mijlpaal 1, jij doet is mijlpaal 2 en 3.
+**Mijlpaal 1, slide 11, 8 minuten, werkblad opdracht 3.** Geen computers. Teken af als:
 
-**Mijlpaal 1: het model op papier (slide 11, 8 minuten, werkblad opdracht 3).** Geen computers. Het tweetal leest het verhaal, tekent het ER-diagram en doet de vragentest met potlood. Ik teken af als:
+1. er vier entiteiten zijn (tafel, vrijwilliger, bezoeker, reparatie), elk met een sleutel;
+2. elke lijn een 1 en een N op de goede plek heeft;
+3. de drie paden doorlopen;
+4. voorwerp, datum en uitkomst bij de reparatie staan.
 
-1. er vier entiteiten zijn (tafel, vrijwilliger, bezoeker, reparatie) met een sleutel elk (tafel: de naam van de tafel; de rest een verzonnen nummer);
-2. elke lijn een 1 en een N heeft op de goede plek: de 1 naast de tafel, de N naast de vrijwilligers; bezoeker 1, reparaties N; vrijwilliger 1, reparaties N;
-3. de drie vragen elk een pad hebben dat doorloopt (opgeschreven op het werkblad);
-4. voorwerp, datum en uitkomst bij reparaties staan, en niet bij de bezoeker of de vrijwilliger.
+Vraag bij het aftekenen: "Welk pad loopt vraag 3?" en "Waarom staat de tafel niet bij de reparatie?" (via de vrijwilliger ken je de tafel al, H1.4). Wat je vaak ziet en wat je dan vraagt, staat in de antwoorden. Een model dat anders is maar klopt, laat je staan, zolang het tweetal bij mijlpaal 2 de namen van het namenblad gebruikt.
 
-Vragen die ik stel bij het aftekenen: "Welk pad loopt vraag 3?" (reparaties, vrijwilligers, tafels) en "Waarom staat de tafel niet bij de reparatie?" (via de vrijwilliger weet je de tafel al: anders staat het feit dubbel, H1.4). Wat ik vaak zie: de verwijzing in de verkeerde tabel (de vrijwilliger in `tafels`: dan kan een tafel maar één vrijwilliger hebben); `naam` als sleutel van bezoekers (twee bezoekers heten Sam); een aparte entiteit voor de uitkomst; de tafel ook in `reparaties`. Als een tweetal het model anders heeft dan het mijne en het klopt, laat ik het zo, op voorwaarde dat bij mijlpaal 2 de namen van het namenblad worden gebruikt. De afwijking is gespreksstof in H2.4.
+Geef bij het aftekenen het **namenblad** (laatste bladzijde van het werkblad); eerder niet, want het verraadt het model. Je haalt niet alle tweetallen in 8 minuten: om 0:26 krijgt iedereen het namenblad, en wie je nog niet zag, loop je tijdens mijlpaal 2 langs.
 
-Het aftekenen van 12 tot 15 tweetallen in 8 minuten haal ik niet bij iedereen. Daarom: ik begin bij de tweetallen die klaar zijn, en om 0:26 krijgt iedereen het namenblad, afgetekend of niet. Tweetallen die ik nog niet zag, loop ik tijdens mijlpaal 2 langs; ze bouwen intussen met hun eigen model (wijkt het af van het namenblad, dan eerst het namenblad volgen).
+**Mijlpaal 2, slide 13, 11 minuten, werkblad opdracht 4.** De computers gaan al aan tijdens controle 4. Havo vult `tabellen_sjabloon.sql` in, vwo schrijft `tabellen.sql` zelf. Het buurtweetal typt `nieuw`, `@tabellen.sql`, `@rijen.sql` en `tabellen`, leest de verwijzingen voor en tekent af. Geeft `rijen.sql` een fout als "no such column", dan passen ze `tabellen.sql` aan, niet `rijen.sql`.
 
-Bij het aftekenen geef ik het **namenblad** (laatste bladzijde van het werkblad): de namen en types van tabellen en kolommen, zodat `rijen.sql` past. De leerlingen zien het niet eerder dan het einde van mijlpaal 1: het geeft het model prijs.
-
-**Mijlpaal 2: de database draait (slide 13, 11 minuten, werkblad opdracht 4).** Havo vult het sjabloon in `tabellen_sjabloon.sql` (de gaten staan op de plekken van `NOT NULL`, `PRIMARY KEY` en `REFERENCES`); vwo schrijft `tabellen.sql` zelf. Daarna: `nieuw`, `@tabellen.sql`, `@rijen.sql`, `tabellen`. Het buurtweetal typt het zelf na en leest de verwijzingen voor (de pijlen `->` in de uitvoer van `tabellen`); dat tekent af. Doel 2 wordt hier en bij moment 4 gecontroleerd.
-
-**Mijlpaal 3: regels en vragen getest (slide 14, 7 minuten, werkblad opdracht 5).** Eerst voorspellen welke melding komt, dan typen: drie foute rijen. Dan vraag 1 met `COUNT` en `GROUP BY`. Ik teken af met een vraag aan elke leerling: "Welke regel hield deze rij tegen?" en "Welk pad loopt jouw vraag, en hoeveel `JOIN`s?" Doel 3 wordt gecontroleerd bij moment 2 en bij het exit-ticket.
+**Mijlpaal 3, slide 14, 7 minuten, werkblad opdracht 5a en 5b.** Eerst voorspellen welke melding komt, dan typen. Daarna vraag 1. Teken af met een vraag aan elke leerling: "Welke regel hield deze rij tegen?" en "Waarom staat er `GROUP BY`?"
 
 ## Zelfstandig werken
 
-Het practicum is het zelfstandig werken: 26 minuten in drie delen. Begin pas als moment 3 goed ging, en mijlpaal 2 pas na moment 4. De computers gaan aan tijdens moment 4 (typers wisselen), zodat het opstarten niet van de 11 minuten afgaat.
+Het practicum is het zelfstandig werken: 26 minuten in drie mijlpalen. Begin pas als controle 3 goed ging, en mijlpaal 2 pas na controle 4. Vertel bij slide 11:
 
-De instructie telt mee in de acht minuten van mijlpaal 1 en staat ook op de slide (slide 11):
+- Wat: mijlpaal 1, daarna 2 en 3. De slides tonen steeds de stappen.
+- Hoe: in je tweetal, typer en meelezer. De eerste twee minuten zonder hulp. Hulp: eerst je partner, dan de docent.
+- Klaar: bedenk een vierde vraag voor het café en volg zijn pad door het model.
 
-- Wat: mijlpaal 1, het model op papier met de vragentest; daarna mijlpaal 2 en 3 (de slides erbij zeggen het).
-- Hoe: in een tweetal, typer en meelezer, die ik heb samengesteld en die bij elke mijlpaal wisselen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: acht, elf en zeven minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je partner, dan ik.
-- Het werk: ik teken de mijlpalen af; er is geen cijfer. Wat huiswerk heet, doe je thuis.
-- Klaar: een vierde vraag voor het café bedenken en zijn pad volgen.
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- |
+| 3 | Het model en de vragentest (mijlpaal 1) | in de les | in de les | 8 |
+| 4a | De volgorde van de rijen | in de les | in de les | 1 |
+| 4b | `tabellen.sql` | met het sjabloon | zelf | havo 6, vwo 8 |
+| 4c | Bouwen en controleren (mijlpaal 2) | in de les | in de les | 3 |
+| 5a | Drie foute rijen | in de les | in de les | 3 |
+| 5b | Vraag 1 | met puntjes | zelf | 4 |
+| 5c en 5d | Vraag 2 en 3 | thuis | thuis | |
+| 6 | `CHECK` en de tabel `helpers` | niet | thuis | |
 
-| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- | --- |
-| 3 | synthese | Het model op papier en de vragentest (mijlpaal 1) | in de les | in de les | 8 |
-| 4a | vastzetting | De volgorde van de rijen opschrijven | in de les, in mijlpaal 1 als de tijd er is | idem | 1 |
-| 4b | vastzetting (havo), synthese (vwo) | `tabellen.sql` schrijven | sjabloon met gaten, in de les | zelf schrijven, in de les | havo 6, vwo 8 |
-| 4c | vastzetting | Bouwen, rijen laden, controleren (mijlpaal 2) | in de les | in de les | 3 |
-| 5a | verdieping | Drie foute rijen (mijlpaal 3) | in de les | in de les | 3 |
-| 5b | vastzetting (havo), synthese (vwo) | Vraag 1 met een `SELECT` | met gaten, in de les | zelf, in de les | 4 |
-| 5c | verdieping | Vraag 2 | huiswerk | huiswerk | n.v.t. |
-| 5d | verdieping | Vraag 3 | huiswerk | huiswerk | n.v.t. |
-| 6 | verdieping | `CHECK` op de uitkomst en twee vrijwilligers bij één reparatie | niet | huiswerk | n.v.t. |
+Voor vwo is mijlpaal 2 krap. Wat niet af is, wordt huiswerk; wie mijlpaal 2 niet haalt, doet mijlpaal 3 thuis.
 
-Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht (4a, de volgorde, of het model van het bord) en gaat daarna met zijn partner verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij mijlpaal 1 vraag ik "Wat is je volgende stap?", bij mijlpaal 2 en 3 "Hoe controleer je dat?".
+**Huiswerk.** Havo: opdracht 5c en 5d, ongeveer 25 minuten, met computer. Vwo: opdracht 5c, 5d en 6, ongeveer 40 minuten. Zonder computer schrijft de leerling de SQL op papier. Wie een mijlpaal niet haalde, maakt die eerst af.
 
-Haalbaarheid: mijlpaal 1 is 8 minuten voor 8 minuten werk, mijlpaal 2 is 11 minuten (havo: 6 + 3 + 2 marge, vwo: 8 + 3), mijlpaal 3 is 7 minuten voor 3 + 4. Dat is krap voor vwo bij mijlpaal 2, en dat weet ik: wat niet af is, is huiswerk, en wie mijlpaal 2 niet haalt, doet mijlpaal 3 thuis.
-
-**Huiswerk:** havo opdracht 5c en 5d, met gaten (ongeveer 25 minuten, met computer). Vwo opdracht 5c, 5d zonder gaten, 6a en 6b (ongeveer 40 minuten, met computer). Zonder computer: de SQL op papier schrijven telt ook. Wie een mijlpaal niet haalde, maakt die eerst af.
-
-Ik loop eerst langs de tweetallen die bij moment 2 tot en met 4 een foute letter hadden. Als niemand mijlpaal 2 haalt: ik doe `nieuw` en `@tabellen.sql` klassikaal met één tweetal aan het toetsenbord, en de andere tweetallen vergelijken met hun eigen bestand.
+Loop eerst langs de tweetallen die bij controle 2, 3 of 4 een fout antwoord hadden. Haalt bijna niemand mijlpaal 2, doe dan `nieuw` en `@tabellen.sql` klassikaal met één tweetal aan het toetsenbord.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 15, 4 minuten.** Drie vragen op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan op de laatste bladzijde van het werkblad.
+**Slide 15, 4 minuten.** Drie vragen op een briefje met naam; ze staan ook op het werkblad.
 
-1. Het model `klanten(klant_id, naam)`, `bestellingen(bestelling_id, klant_id, datum)` en `producten(product_id, naam, prijs)` en de vraag "Welke klanten kochten een fietsbel?". Wat ontbreekt? (doel 1; goed: een verwijzing `product_id` in `bestellingen`, of: het pad van de vraag stopt bij `bestellingen`)
-2. In welke volgorde vul je `klanten`, `bestellingen` en `producten`? (doel 2; goed: `klanten` en `producten` eerst, in elke volgorde, `bestellingen` als laatste)
-3. Het pad `reparaties`, `vrijwilligers`, `tafels`: schrijf de twee `JOIN`-regels. (doel 3; goed: `JOIN vrijwilligers ON reparaties.vrijwilliger_id = vrijwilligers.vrijwilliger_id` en `JOIN tafels ON vrijwilligers.tafel = tafels.tafel`, met `FROM reparaties`)
+1. Model `klanten`, `bestellingen`, `producten`, en de vraag "Welke klanten kochten een fietsbel?" Wat ontbreekt? (doel 1; de verwijzing `product_id` in `bestellingen`)
+2. In welke volgorde vul je de drie tabellen? (doel 2; `klanten` en `producten` eerst, `bestellingen` als laatste)
+3. Schrijf de twee `JOIN`-regels voor het pad reparaties, vrijwilligers, tafels. (doel 3; zie de antwoorden)
 
-Doel 1 is ook gecontroleerd bij moment 3 en mijlpaal 1; doel 2 bij moment 4 en mijlpaal 2 en 3; doel 3 bij moment 2 en mijlpaal 3. Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … % (verwijzing naar `klanten` of `naam` genoemd … %). Vraag 2: goed … %, fout … % (`bestellingen` als eerste … %). Vraag 3: goed … %, fout … % (kanten omgedraaid … %). Heeft minder dan 80% vraag 1 of 3 goed, dan loop ik in H2.4 eerst langs die leerlingen voordat de klas verder werkt.
+Na de les: vraag 1 goed … %, verwijzing in `klanten` … %. Vraag 2 goed … %, `bestellingen` eerst … %. Vraag 3 goed … %, kanten omgedraaid … %. Heeft minder dan 80% vraag 1 of 3 goed, loop in H2.4 dan eerst langs die leerlingen.
 
-**Slide 16, 1 minuut:** vooruitblik. Volgende les is de eindopdracht: dezelfde stappen, nu alleen, met een eigen situatie en een verantwoording. Ik zeg wat huiswerk is.
+**Slide 16, 1 minuut.** Volgende les is de eindopdracht: dezelfde stappen, nu alleen, met een eigen situatie en een verantwoording. Zeg wat het huiswerk is.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** het sjabloon in `tabellen_sjabloon.sql`: de gaten zijn de regels, de volgorde en de namen staan er. Vraag 1 tot en met 3 met gaten in de `SELECT` (opdracht 5b tot 5d, vastzetting). Het gesprek bij het aftekenen gaat over: welke regel bewaakt dit?
-- **Vwo:** `tabellen.sql` zelf schrijven; alle drie de vragen zonder gaten; opdracht 6: een `CHECK` op `uitkomst` (alleen de drie toegestane waarden) en wat er verandert als twee vrijwilligers aan één reparatie werken (veel-op-veel tussen reparaties en vrijwilligers: een nieuwe tussentabel `helpers`).
-- **Sneller klaar (beide):** de vragentest op een eigen vraag (verdieping): bedenk een vierde vraag voor het café en volg het pad door het model. Past hij niet, wat moet er dan bij?
-- **Meer steun nodig:** alleen mijlpaal 1 en 2 in de les, met het sjabloon en het model van het bord naast zich. Mijlpaal 3 wordt dan huiswerk met mij als terugkoppeling bij H2.4.
+- **Havo:** `tabellen_sjabloon.sql` met puntjes op de plekken van de regels, en vraag 1 met puntjes. Bij het aftekenen vraag je: welke regel bewaakt dit?
+- **Vwo:** `tabellen.sql` en de vragen zelf schrijven. Opdracht 6: een `CHECK` op de uitkomst, en een tussentabel als twee vrijwilligers aan één reparatie werken.
+- **Sneller klaar:** een vierde vraag voor het café bedenken en zijn pad volgen. Past hij niet, wat moet er dan bij?
+- **Meer steun nodig:** alleen mijlpaal 1 en 2 in de les, met het sjabloon en het model van het bord. Mijlpaal 3 wordt huiswerk.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Een vraag door het model volgen | vragentest | Voor je bouwt, volg je elke vraag door het model om te zien of het pad doorloopt | Het pad leerlingen, bestellingen, broodjes | De rijen controleren nadat de database gevuld is |
-| De tabellen die een vraag nodig heeft, in volgorde | pad | De tabellen van een vraag, met een verwijzing tussen elke twee | reparaties, vrijwilligers, tafels | Alle tabellen van het model |
+| Een vraag door het model volgen | vragentest | Voor je bouwt, volg je elke vraag door het model | Het pad leerlingen, bestellingen, broodjes | De rijen controleren als de database gevuld is |
+| De tabellen die een vraag nodig heeft | pad | De tabellen in volgorde, met een verwijzing tussen elke twee | reparaties, vrijwilligers, tafels | Alle tabellen van het model |
 | Een tabel die twee andere koppelt | tussentabel | Een tabel met twee verwijzingen en de gegevens van de combinatie | `reparaties` tussen bezoekers en vrijwilligers | Een tabel met één verwijzing |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Je test een database pas als hij af is | "We kijken wel of het werkt" bij mijlpaal 1 | De kantine op slide 3: een gat zien voordat er iets gebouwd is | De kantine: een gat op papier kost een minuut, in een gevulde database niet. Volg de paden voor je typt | Hypothese |
-| Een model dat de gegevens bevat, kan de vraag ook aan | Antwoord A of B bij moment 3 | Bij elke vraag eerst J of N voorspellen (slide 3) | Staan de gegevens erin, en lopen ze door verwijzingen naar elkaar? Het pad is de proef | Hypothese |
-| Elke tabel heeft recht op alle gegevens | Tafel ook in `reparaties` | Bij mijlpaal 1 vragen waar een feit al staat | Vraag: "Staat dit feit al ergens anders?" (H1.4) | Hypothese |
-| `SELECT` begin je met schrijven, de rest volgt | Leerling typt `SELECT *` en weet niet verder | Slide 8 bouwt de `SELECT` als laatste | Begin bij `FROM` met de tabel die de verwijzingen heeft en volg het pad | Hypothese |
-| Een melding betekent dat het stuk is | Leerling vraagt "het werkt niet" bij een foute rij die moet mislukken | Eerst voorspellen welke melding komt (mijlpaal 3) | De melding is het bewijs: de regel hield de foute rij tegen | Hypothese |
-| Rijen laad je in elke volgorde | Fout bij `@rijen.sql` met FOREIGN KEY | Controle 4 voor de computers aangaan | Eerst waar naar gewezen wordt (H1.6). `tabellen.sql` mag in elke volgorde, de rijen niet | Hypothese |
-| `rijen.sql` past altijd | "no such column" | Het namenblad na mijlpaal 1 uitdelen | De namen moeten die van het namenblad zijn. Pas `tabellen.sql` aan, niet `rijen.sql` | Hypothese |
+| Misconceptie | Herkennen | Herstellen |
+| --- | --- | --- |
+| Je test een database pas als hij af is | "We kijken wel of het werkt" bij mijlpaal 1 | De kantine: een gat op papier kost een minuut |
+| Als de gegevens erin staan, kan het model de vraag aan | A of B bij controle 3 | Lopen de gegevens via verwijzingen naar elkaar? Het pad is de proef |
+| Elk feit mag in elke tabel | De tafel ook in `reparaties` | "Staat dit feit al ergens anders?" (H1.4) |
+| Je begint met `SELECT` | `SELECT *` en dan vastlopen | Begin bij `FROM` met de tabel met de verwijzingen |
+| Een melding betekent dat het stuk is | "Het werkt niet" bij een rij die moet mislukken | De melding is het bewijs dat de regel werkt |
+| Rijen laad je in elke volgorde | `FOREIGN KEY` bij `@rijen.sql` | Eerst waar naar gewezen wordt (H1.6) |
+| `rijen.sql` past altijd | "no such column" | Gebruik de namen van het namenblad; pas `tabellen.sql` aan |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H2.3` vanuit `tooling/projects/informatica`). Slide 3 gebruikt `<VraagPad>`, slide 8 `<PadSql>` en de slides 7, 11, 13 en 14 `<Mijlpalen>` (alle drie in `components/`; het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde beeld). `Mijlpalen` staat ook in H2.4: kandidaat voor `addon/`. De kantinegegevens in `data.ts` zijn gecontroleerd met een Python-programma dat de SQL echt uitvoerde.
-- [Werkblad](werkblad.md), één per leerling: de ontdekking, de casus, de drie mijlpalen, de uitkomsten om in te vullen, opdracht 6 voor vwo, het exit-ticket en (afknipbaar) het namenblad. [Antwoorden](antwoorden.md): het model, `tabellen.sql`, de drie vragen met uitkomsten en de meldingen, per mijlpaal wat ik zie en wat ik vraag.
-- In deze map (dienen doel 2 en 3): `bouw.py` (verbonden met `cafe.db`; verwijzingen staan aan), `rijen.sql` (3 tafels, 5 vrijwilligers, 6 bezoekers en 14 reparaties), `tabellen_sjabloon.sql` (voor havo). Python 3.11 of nieuwer en alleen de ingebouwde `sqlite3`. Zet alles in één map per tweetal. Test vooraf op één computer: `python3 bouw.py`, dan `tabellen` (nog geen tabellen), `@tabellen.sql` met de uitwerking uit de antwoorden en `@rijen.sql`.
-- Meldingen: `UNIQUE constraint failed: tafels.tafel`, `NOT NULL constraint failed: vrijwilligers.tafel` en `FOREIGN KEY constraint failed` zijn van SQLite 3.53.1. Oudere versies kunnen andere woorden gebruiken; de oorzaak is gelijk. Er staan geen Python-foutmeldingen in de les, dus de cursus-baseline Python 3.11 geeft geen verschil.
-- Alternatief voor `bouw.py` (zelfde doel 2 en 3): DB Browser for SQLite of een online SQL-tool. Controleer dat verwijzingen aanstaan (nakijken: bediening op de schoolcomputers); anders is moment 4 en mijlpaal 3 niet te bewijzen.
-- Wisbordjes en stiften (controle van begrip, doel 1 tot en met 3), A3 of kladpapier voor het model (doel 1), briefjes voor het exit-ticket, een pen om af te tekenen, de lijst met tweetallen (typer en meelezer) bij de deur.
-- Alle namen, bedrijven en gegevens zijn verzonnen; `Repaircafé De Schroef` bestaat niet.
+- Deck: `slides.md` in deze map (`npm run les -- H2.3` vanuit `tooling/projects/informatica`). Slide 3, 7, 8, 11, 13 en 14 hebben een eigen beeld dat alleen van het kliknummer afhangt.
+- [Werkblad](werkblad.md), één per leerling, met het namenblad op de laatste bladzijde (afknippen). De [antwoorden](antwoorden.md) zeggen per mijlpaal wat je ziet en wat je vraagt.
+- Per tweetal een computer met Python 3.11 of nieuwer en een map met `bouw.py`, `rijen.sql` (3 tafels, 5 vrijwilligers, 6 bezoekers, 14 reparaties) en `tabellen_sjabloon.sql`. Test vooraf op één computer: `python3 bouw.py`, dan `nieuw`, `@tabellen.sql` met de uitwerking uit de antwoorden, en `@rijen.sql`.
+- De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken, de oorzaak is dezelfde. Gebruik je DB Browser for SQLite of een online tool, controleer dan dat verwijzingen aanstaan; anders werkt controle 4 en mijlpaal 3 niet.
+- Wisbordjes en stiften, A3 of kladpapier voor het model, briefjes voor het exit-ticket, een pen om af te tekenen, en de lijst met tweetallen bij de deur.
