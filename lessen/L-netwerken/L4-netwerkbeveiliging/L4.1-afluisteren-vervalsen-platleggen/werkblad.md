@@ -4,29 +4,24 @@ Naam: ............................................  Klas: ..............
 
 Dit werkblad gaat over wat een aanvaller kan, zodat je kunt kiezen wat ertegen helpt. Je probeert niets uit op een echt systeem: dat is strafbaar.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo bekijk je een aanval.** Stel vier vragen. **Waar zit de aanvaller?** Op welke plek van de route? **Wat doet hij?** Lezen, veranderen, vervalsen of tegenhouden? **Welke eigenschap raakt het?** Vertrouwelijkheid, integriteit of beschikbaarheid? **Passief of actief?** Raakt hij het pakketje aan?
 
-Bij elke aanval stel je vier vragen. Ze staan ook op het bord.
+## Opdracht 1: deel samen aanvallen in
 
-1. **Waar zit de aanvaller?** Op welke plek van de route?
-2. **Wat doet hij?** Lezen, veranderen, vervalsen of tegenhouden?
-3. **Welke eigenschap?** Vertrouwelijkheid, integriteit of beschikbaarheid?
-4. **Passief of actief?** Raakt hij het pakketje aan?
-
-## Opdracht 1: samen analyseren
+Vul de tabel in. Rij a doet je docent voor. Rij b doe je met je buur, rij c en d alleen.
 
 | | Geval | Waar | Wat doet hij | Eigenschap | Passief of actief |
 | --- | --- | --- | --- | --- | --- |
-| a | In de trein leest iemand mee wat anderen op open wifi versturen (**ik doe**) | | | | |
-| b | Een betaalopdracht wordt onderweg veranderd: het rekeningnummer is anders (**wij doen**) | | | | |
-| c | Een mail met "Van: directeur" vraagt een medewerker geld over te maken, maar komt van een vreemde (**jij doet**) | | | | |
-| d | Een nep-wifi heeft de naam van een café. Alles wat je verstuurt, loopt via de aanvaller (**jij doet**) | | | | |
+| a | In de trein leest iemand mee wat anderen op open wifi versturen | | | | |
+| b | Een betaalopdracht wordt onderweg veranderd: het rekeningnummer is anders | | | | |
+| c | Een mail met "Van: directeur" vraagt een medewerker geld over te maken, maar komt van een vreemde | | | | |
+| d | Een nep-wifi heeft de naam van een café. Alles wat je verstuurt, loopt via de aanvaller | | | | |
 
-## Opdracht 2: de route
+## Opdracht 2: zoek de aanvallers op de route
 
 Sam bestelt iets bij een webwinkel. Het pakketje gaat van Sams telefoon naar de wifi-router thuis, dan naar de provider, dan langs twee routers, dan naar de server van de winkel.
 
-Vul de tabel in. Noem per plek een aanvaller die daar kan zitten (er is geen goed of fout in de naam, het gaat om de plek) en wat die kan doen.
+**a.** Vul de tabel in. Noem per plek een aanvaller die daar kan zitten en wat die kan doen. Het gaat om de plek, niet om de naam van de aanvaller.
 
 | Plek | Wie kan daar zitten? | Wat kan hij doen? |
 | --- | --- | --- |
@@ -35,33 +30,43 @@ Vul de tabel in. Noem per plek een aanvaller die daar kan zitten (er is geen goe
 | Tussenrouters | | |
 | Server van de winkel | | |
 
-Welke plek kun je zelf het beste in de hand houden? En welke het slechtst?
+**b.** Welke plek kun je zelf het beste in de hand houden? ........................
 
-## Opdracht 3: platleggen
+**c.** Welke plek kun je het slechtst in de hand houden? ........................
+
+## Opdracht 3: bereken hoeveel klanten er nog door komen
 
 Een server kan 200 verzoeken per seconde aan. Op een gewone dag komen er 50 verzoeken per seconde van echte klanten. Als er meer binnenkomt dan de server aankan, valt een deel weg, door elkaar: echte klanten en nepverzoeken.
 
-**a.** Aanval 1: één afzender stuurt er 5000 per seconde bij. Hoeveel verzoeken per seconde komen er in totaal binnen? Welk deel (in procenten, afgerond op hele procenten) van de verzoeken wordt bediend? Dat deel geldt ook voor de echte klanten.
+**a.** Aanval 1: één afzender stuurt er 5000 per seconde bij. Dat deel van de verzoeken dat wordt bediend, geldt ook voor de echte klanten.
 
-**b.** Aanval 2: 1000 afzenders sturen er elk 10 per seconde bij. Hoeveel is dat in totaal bij elkaar? Welk deel wordt nu bediend?
+In totaal per seconde: ........ Bediend, in hele procenten: ........
 
-**c.** De beheerder blokkeert bij aanval 1 het ene adres. Welk deel van de echte klanten komt nu door?
+**b.** Aanval 2: 1000 afzenders sturen er elk 10 per seconde bij.
 
-**d.** Waarom helpt blokkeren niet goed bij aanval 2? Noem twee redenen.
+In totaal per seconde: ........ Bediend, in hele procenten: ........
 
-**e.** (vwo) De beheerder zet er servers bij van elk 200 verzoeken per seconde. Hoeveel servers heeft hij nodig om aanval 1 aan te kunnen, en hoeveel voor aanval 2? Wat betekent dat voor een beheerder die moet betalen voor elke server?
+**c.** De beheerder blokkeert bij aanval 1 het ene adres. Welk deel van de echte klanten komt nu door? ........
 
-## Opdracht 4: peer-to-peer (vwo)
+**d.** Noem twee redenen waarom blokkeren niet goed helpt bij aanval 2.
+
+**e.** (vwo) De beheerder zet er servers bij die elk 200 verzoeken per seconde aankunnen. Bereken hoeveel servers hij in totaal nodig heeft.
+
+Aanval 1: ........ Aanval 2: ........
+
+**f.** (vwo) Wat betekent dat voor een beheerder die voor elke server moet betalen?
+
+## Opdracht 4: zoek uit wat een valse peer kan doen (vwo)
 
 In L3.1 stond elke foto op twee computers. Een peer geeft een veranderde kopie van foto A door aan een andere peer.
 
-**a.** Welke eigenschap is geraakt? Passief of actief?
+**a.** Welke eigenschap is geraakt? ........ Passief of actief? ........
 
-**b.** Hoe zou de ontvanger kunnen merken dat de kopie niet klopt? Gebruik wat je in E2.3 over een hash leerde.
+**b.** Leg uit hoe de ontvanger kan merken dat de kopie niet klopt. Gebruik wat je in E2.3 over een hash leerde.
 
-**c.** Wat zegt dit over de claim "peer-to-peer heeft geen zwakke schakel"? (Wie L3.2 deed: daar mochten knopen niet liegen. Wat verandert er als een knoop dat wel doet?)
+**c.** Wat zegt dit over de bewering "peer-to-peer heeft geen zwakke schakel"? Deed je L3.2, denk dan aan de knopen die daar niet mochten liegen.
 
-## Opdracht 5: Python, welk aandeel komt erdoor? (extra)
+## Opdracht 5: reken het aandeel uit met Python (extra)
 
 ```python
 def aandeel(capaciteit, echt, nep):
@@ -75,8 +80,10 @@ print(round(aandeel(200, 50, 5000), 2))
 print(round(aandeel(200, 50, 10000), 2))
 ```
 
-**a.** (traceren) Voorspel wat deze drie regels afdrukken. Typ de code daarna over en controleer.
+**a.** Voorspel wat deze drie regels afdrukken.
 
-**b.** (schrijven) Tot hoeveel nepverzoeken per seconde merken de echte klanten niets? Zoek het met een lus die nep laat oplopen in stappen van 10, of redeneer het uit.
+**b.** Typ de code over en controleer je voorspelling.
 
-**c.** (uitleggen) Wat laat deze functie niet zien over een echte aanval? Noem één ding.
+**c.** Zoek uit tot hoeveel nepverzoeken per seconde de echte klanten niets merken. Gebruik een lus die `nep` in stappen van 10 laat oplopen, of redeneer het uit. ........
+
+**d.** Noem één ding dat deze functie niet laat zien over een echte aanval.

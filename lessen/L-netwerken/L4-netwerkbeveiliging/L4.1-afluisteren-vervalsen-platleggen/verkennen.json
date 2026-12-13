@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "wat-een-slecht-tussenstation-kan",
     "titel": "Wat een slecht tussenstation kan",
-    "intro": "Een bericht over het internet reist langs veel tussenstations, zoals wifi en routers. Elk station hoort het bericht netjes door te geven, maar dat is niet gezegd. Hier stuurt Sam een briefje met 'Maak 10 euro over aan Noor' naar de bank. Het middelste tussenstation is slecht. Klik op **Volgende** om te zien wat een slecht station met het briefje kan doen. Boven de tekening staat steeds wat er gebeurt.",
+    "intro": "Sam stuurt de bank een briefje: 'Maak 10 euro over aan Noor'. Het middelste tussenstation op de route is slecht. Klik op **Volgende** en kijk wat dat station met het briefje kan doen.",
     "begrippen": [
       {
         "term": "Tussenstation",
@@ -48,7 +48,7 @@
     "dia": 11,
     "slug": "man-in-the-middle",
     "titel": "Man-in-the-middle",
-    "intro": "Bij een man-in-the-middle-aanval zit er stiekem iemand tussen twee partijen die denken dat ze rechtstreeks met elkaar praten. Hij speelt voor allebei de ander en stuurt alles door, dus ze merken niets. Hier praat Sam met zijn bank. Klik op **Volgende** en kijk wie denkt met wie te praten en wie echt met wie praat.",
+    "intro": "Bij een **tussenman** (man-in-the-middle) zit er stiekem iemand tussen twee partijen die denken dat ze rechtstreeks praten. Hier praat Sam met zijn bank. Klik op **Volgende** en kijk wie denkt met wie te praten, en wie echt met wie praat.",
     "begrippen": [
       {
         "term": "Tussenman",
@@ -76,7 +76,7 @@
     "dia": 13,
     "slug": "een-server-platleggen-dos",
     "titel": "Een server platleggen (DoS)",
-    "intro": "Een server kan maar een beperkt aantal verzoeken tegelijk aan. Stuurt een aanvaller er veel meer dan echte klanten nodig hebben, dan komen die klanten er niet meer door. Dat heet een **DoS-aanval**. Hier kan de server 10 verzoeken tegelijk aan. Elk stipje is één verzoek: donker is een echte klant, geel een nepverzoek en doorzichtig valt weg. Klik op **Volgende** en kijk hoeveel echte klanten er nog doorkomen.",
+    "intro": "Deze server kan 10 verzoeken tegelijk aan; een aanvaller stuurt er veel meer (een **DoS-aanval**). Elk stipje is een verzoek: donker is een echte klant, geel een nepverzoek, doorzichtig valt weg. Klik op **Volgende** en kijk hoeveel echte klanten er nog doorkomen.",
     "begrippen": [
       {
         "term": "Verzoek",
