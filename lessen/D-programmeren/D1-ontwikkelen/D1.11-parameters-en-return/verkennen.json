@@ -4,9 +4,12 @@
     "dia": 3,
     "slug": "een-functie-als-machine",
     "titel": "Een functie als machine",
-    "intro": "Een functie lijkt op een machine met een dichte doos: je stopt er iets in, hij doet er altijd hetzelfde mee en er komt iets uit. Je hoeft niet te weten wat er in de doos gebeurt om hem te gebruiken. Hier gaat een getal in de machine en er komt een getal uit. Rechts noteert een tabel wat erin en eruit ging. Klik op **Volgende** om steeds een getal erin te doen. Bij het laatste getal staat eerst een vraagteken: bedenk zelf wat eruit komt.",
+    "intro": "Een functie lijkt op een machine met een dichte doos: er gaat een getal in en er komt een getal uit. Klik op **Volgende** om steeds een getal erin te doen. Bij het laatste getal bedenk je zelf wat eruit komt.",
     "begrippen": [
-      { "term": "Functie", "uitleg": "Een stukje code met een naam. Je geeft er een waarde aan, het doet er iets mee en geeft een uitkomst terug." }
+      {
+        "term": "Functie",
+        "uitleg": "Een stukje code met een naam. Je geeft er een waarde aan, het doet er iets mee en geeft een uitkomst terug."
+      }
     ],
     "onderschriften": [
       "Een machine met een dichte doos. Er gaat een getal in en er komt een getal uit. In de tabel rechts komen straks de paren te staan.",
@@ -17,25 +20,31 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Bekijk de eerste twee getallen: 3 geeft 6 en 5 geeft 10. Wat doet de machine volgens jou? Wat voorspel je bij 10?",
-        "antwoord": "De machine verdubbelt. Bij 10 komt 20 eruit. Klik door om het te controleren."
+        "vraag": "3 geeft 6 en 5 geeft 10. Wat voorspel je bij 10?",
+        "antwoord": "20: de machine verdubbelt."
       },
       {
-        "vraag": "Kan het ook iets anders zijn dan verdubbelen als je maar één voorbeeld hebt, bijvoorbeeld alleen 3 geeft 6?",
-        "antwoord": "Ja: 3 + 3 geeft ook 6, en 3 · 2 ook. Met meer voorbeelden valt de verkeerde regel af. Daarom probeer je de machine meer dan één keer."
+        "vraag": "Stel dat je alleen weet dat 3 eruit komt als 6. Kan de regel dan ook iets anders zijn dan verdubbelen?",
+        "antwoord": "Ja: 3 + 3 geeft ook 6. Met meer voorbeelden valt de verkeerde regel af."
       }
     ],
-    "kern": "Een functie is als een machine: je stopt er een waarde in, hij doet altijd hetzelfde ermee, en er komt een waarde uit."
+    "kern": "Een functie is als een machine: je stopt er een waarde in en er komt een waarde uit. Met dezelfde waarde komt er altijd hetzelfde uit."
   },
   {
     "component": "RaadMachine",
     "dia": 4,
     "slug": "parameter-en-return",
     "titel": "Parameter en return",
-    "intro": "De waarde die je in een functie stopt, heet een parameter en krijgt in de functie een naam. De waarde die eruit komt, geeft de functie terug met het woord `return`. Hier staat weer een machine met een dichte doos. Klik op **Volgende** om steeds een getal erin te doen. Het laatste antwoord moet je zelf bedenken. Bij de laatste klik gaat de doos open en zie je de functie.",
+    "intro": "Weer een machine met een dichte doos. Klik op **Volgende** om steeds een getal erin te doen. Bij de laatste klik gaat de doos open en zie je de functie.",
     "begrippen": [
-      { "term": "Parameter", "uitleg": "Een naam tussen de haakjes achter `def`, bijvoorbeeld `x`. Het is een vakje dat bij elke aanroep gevuld wordt met de waarde die erin gaat." },
-      { "term": "return", "uitleg": "Het woord waarmee een functie een waarde teruggeeft aan de plek waar hij werd aangeroepen." }
+      {
+        "term": "Parameter",
+        "uitleg": "Een naam tussen de haakjes achter `def`, bijvoorbeeld `x`. Het is een vakje dat bij elke aanroep gevuld wordt met de waarde die erin gaat."
+      },
+      {
+        "term": "return",
+        "uitleg": "Het woord waarmee een functie een waarde teruggeeft aan de plek waar ze werd aangeroepen."
+      }
     ],
     "onderschriften": [
       "Een nieuwe machine met een dichte doos. Er gaat een getal in en er komt een getal uit.",
@@ -47,30 +56,36 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Er gaat 2 in en er komt 5 uit, bij 4 komt 9. Wat doet de machine? Wat komt er uit bij 10?",
-        "antwoord": "De machine verdubbelt en telt er 1 bij op. Bij 10 komt 21 uit."
+        "vraag": "2 geeft 5 en 4 geeft 9. Wat komt er uit bij 10?",
+        "antwoord": "21. De machine verdubbelt en telt er 1 bij op."
       },
       {
-        "vraag": "Kijk in de doos: `def machine(x): return x * 2 + 1`. Waar vind je de `x` terug in de rij getallen die erin gaan?",
-        "antwoord": "`x` is de waarde die erin gaat: elke keer een ander getal (2, 4 of 10). De regel `x * 2 + 1` blijft altijd hetzelfde."
+        "vraag": "Kijk in de doos: `def machine(x): return x * 2 + 1`. Wat is `x` bij de drie getallen die erin gingen?",
+        "antwoord": "Elke keer de waarde die erin gaat: 2, 4 en 10. De regel `x * 2 + 1` blijft gelijk."
       }
     ],
-    "kern": "De waarde die erin gaat noem je een parameter, hier `x`. De functie doet met elke waarde hetzelfde en geeft het resultaat met `return` terug."
+    "kern": "De waarde die erin gaat, komt in de parameter `x`. De functie geeft het resultaat met `return` terug."
   },
   {
     "component": "CodeSpoor",
     "dia": 7,
     "slug": "een-waarde-meegeven",
     "titel": "Een waarde meegeven",
-    "intro": "Met een parameter geef je een functie bij elke aanroep een andere waarde mee. De parameter staat tussen de haakjes achter `def`. De waarde zelf zet je tussen de haakjes bij de aanroep. Hier krijgt de functie `groet` een naam mee. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat er bij elke aanroep met het vakje `naam` gebeurt.",
+    "intro": "Met een parameter geef je een functie bij elke aanroep een andere waarde mee. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat er bij elke aanroep met het vakje `naam` gebeurt.",
     "begrippen": [
-      { "term": "Parameter", "uitleg": "Een naam tussen de haakjes achter `def`. Het is een vakje dat bij elke aanroep gevuld wordt met de waarde die je meegeeft." },
-      { "term": "Aanroep", "uitleg": "De naam van een functie met haakjes erachter, zoals `groet(\"Sam\")`. Dan voert de computer het blok van de functie uit." }
+      {
+        "term": "Parameter",
+        "uitleg": "Een naam tussen de haakjes achter `def`. Het is een vakje dat bij elke aanroep gevuld wordt met de waarde die je meegeeft."
+      },
+      {
+        "term": "Aanroep",
+        "uitleg": "De naam van een functie met haakjes erachter, zoals `groet(\"Sam\")`. Dan voert de computer het blok van de functie uit."
+      }
     ],
     "opdrachten": [
       {
-        "vraag": "Wanneer bestaat het vakje `naam`, en wanneer is het weer weg?",
-        "antwoord": "Het vakje wordt gemaakt bij een aanroep, met de waarde die je meegeeft. Als de functie klaar is, verdwijnt het weer."
+        "vraag": "Wanneer ontstaat het vakje `naam`?",
+        "antwoord": "Bij elke aanroep, met de waarde die je meegeeft. Als de functie klaar is, verdwijnt het weer."
       },
       {
         "vraag": "De functie wordt twee keer aangeroepen, met `\"Sam\"` en met `\"Noor\"`. Wat staat er op het scherm?",
@@ -88,15 +103,21 @@
     "dia": 9,
     "slug": "return",
     "titel": "return",
-    "intro": "Met `return` geeft een functie een waarde terug aan de plek waar hij werd aangeroepen. De aanroep wordt daar vervangen door die waarde, en het programma rekent daarmee verder. Links staat het programma, in het midden zie je wat erin en eruit gaat, rechts de functie als machine met een vakje voor de parameter. Klik op **Volgende** en volg stap voor stap wat er gebeurt met `dubbel(4)`.",
+    "intro": "Met `return` geeft een functie een waarde terug aan de plek waar ze werd aangeroepen. Rechts staat de functie als machine. Klik op **Volgende** en volg wat er met `dubbel(4)` gebeurt.",
     "begrippen": [
-      { "term": "Parameter", "uitleg": "Een naam tussen de haakjes achter `def`, hier `x`. Het is een vakje dat bij elke aanroep gevuld wordt met de waarde die je meegeeft." },
-      { "term": "Aanroep", "uitleg": "De naam van een functie met haakjes erachter, zoals `dubbel(4)`. Dan voert de computer het blok van de functie uit." }
+      {
+        "term": "Parameter",
+        "uitleg": "Een naam tussen de haakjes achter `def`, hier `x`. Het is een vakje dat bij elke aanroep gevuld wordt met de waarde die je meegeeft."
+      },
+      {
+        "term": "Aanroep",
+        "uitleg": "De naam van een functie met haakjes erachter, zoals `dubbel(4)`. Dan voert de computer het blok van de functie uit."
+      }
     ],
     "opdrachten": [
       {
-        "vraag": "Welke waarde gaat in het vakje `x`, en wat rekent de functie uit?",
-        "antwoord": "De 4 gaat in `x`. De functie rekent `4 * 2`, en dat is 8."
+        "vraag": "Welke waarde gaat in het vakje `x`?",
+        "antwoord": "De 4. De functie rekent daarmee `4 * 2`, en dat is 8."
       },
       {
         "vraag": "Wat gebeurt er met de aanroep `dubbel(4)` in het programma nadat de functie klaar is?",
@@ -107,17 +128,23 @@
         "antwoord": "`9`: 8 + 1."
       }
     ],
-    "kern": "`return` geeft een waarde terug. De aanroep wordt op die plek vervangen door die waarde, en daarmee rekent het programma verder."
+    "kern": "`return` geeft een waarde terug. Op de plek van de aanroep komt die waarde te staan."
   },
   {
     "component": "Functiemachine",
     "dia": 11,
     "slug": "twee-parameters",
     "titel": "Twee parameters",
-    "intro": "Een functie kan meer dan één parameter hebben. Bij de aanroep komt de eerste waarde in de eerste parameter, de tweede waarde in de tweede, enzovoort. De volgorde bepaalt dus wat waar komt. Hier heeft de functie `verschil` twee parameters, `a` en `b`. Klik op **Volgende** en kijk welk getal in welk vakje komt.",
+    "intro": "Een functie kan meer dan één parameter hebben. Deze functie `verschil` heeft er twee: `a` en `b`. Klik op **Volgende** en kijk welk getal in welk vakje komt.",
     "begrippen": [
-      { "term": "Parameter", "uitleg": "Een naam tussen de haakjes achter `def`. Het is een vakje dat bij elke aanroep gevuld wordt met een waarde die je meegeeft." },
-      { "term": "return", "uitleg": "Het woord waarmee een functie een waarde teruggeeft aan de plek waar hij werd aangeroepen." }
+      {
+        "term": "Parameter",
+        "uitleg": "Een naam tussen de haakjes achter `def`. Het is een vakje dat bij elke aanroep gevuld wordt met een waarde die je meegeeft."
+      },
+      {
+        "term": "return",
+        "uitleg": "Het woord waarmee een functie een waarde teruggeeft aan de plek waar ze werd aangeroepen."
+      }
     ],
     "opdrachten": [
       {
@@ -125,28 +152,31 @@
         "antwoord": "Aan de volgorde: de eerste waarde gaat in de eerste parameter, de tweede in de tweede."
       },
       {
-        "vraag": "Wat is de uitkomst van `verschil(10, 3)`? Wat zou het zijn bij `verschil(3, 10)`?",
-        "antwoord": "Bij `verschil(10, 3)` is dat `10 - 3 = 7`. Bij `verschil(3, 10)` wordt het `3 - 10 = -7`. Andere volgorde, andere uitkomst."
+        "vraag": "Wat is de uitkomst van `verschil(10, 3)`?",
+        "antwoord": "`10 - 3 = 7`. Bij `verschil(3, 10)` wordt het `3 - 10 = -7`: andere volgorde, andere uitkomst."
       }
     ],
-    "kern": "Bij meer dan één parameter bepaalt de volgorde van de waarden tussen de haakjes welke waarde in welk vakje komt."
+    "kern": "Bij meer parameters bepaalt de volgorde welke waarde in welk vakje komt."
   },
   {
     "component": "Functiemachine",
     "dia": 14,
     "slug": "print-of-return",
     "titel": "print of return",
-    "intro": "Een functie kan iets op het scherm zetten met `print`, of een waarde teruggeven met `return`. Dat is niet hetzelfde. Deze functie `groet` heeft alleen een `print` en geen `return`. Links staat het programma met wat er op het scherm komt, rechts de functie als machine. Klik op **Volgende** en kijk wat er op het scherm komt en wat er in `resultaat` terechtkomt.",
+    "intro": "Deze functie `groet` heeft een `print` en geen `return`. Klik op **Volgende** en kijk wat er op het scherm komt en wat er in `resultaat` terechtkomt.",
     "begrippen": [
-      { "term": "None", "uitleg": "De waarde die Python gebruikt voor ‘niets’. Een functie zonder `return` geeft `None` terug." }
+      {
+        "term": "None",
+        "uitleg": "De waarde die Python gebruikt voor ‘niets’. Een functie zonder `return` geeft `None` terug."
+      }
     ],
     "opdrachten": [
       {
-        "vraag": "Wat zet de functie op het scherm, en wat geeft hij terug?",
-        "antwoord": "Hij zet `Hoi Sam` op het scherm met `print`. Maar hij geeft niets terug: er staat geen `return`."
+        "vraag": "Wat zet de functie op het scherm?",
+        "antwoord": "`Hoi Sam`. Maar ze geeft niets terug: er staat geen `return`."
       },
       {
-        "vraag": "Wat zit er daarna in `resultaat`, en wat laat de laatste regel zien?",
+        "vraag": "Wat zit er daarna in `resultaat`?",
         "antwoord": "`None`: de waarde die Python gebruikt als er niets terugkomt. De laatste regel laat dus `None` zien."
       },
       {
@@ -154,7 +184,7 @@
         "antwoord": "`print` laat iets zien aan de mens. `return` geeft een waarde terug aan het programma, zodat je ermee verder kunt rekenen."
       }
     ],
-    "kern": "`print` laat iets zien voor de mens die kijkt. `return` geeft iets terug aan het programma. Een functie zonder `return` geeft `None` terug.",
+    "kern": "`print` laat iets zien aan de mens. `return` geeft iets terug aan het programma; zonder `return` komt er `None` terug.",
     "props": {
       "args": [
         "\"Sam\""

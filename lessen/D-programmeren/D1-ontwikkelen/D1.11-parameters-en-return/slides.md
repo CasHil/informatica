@@ -37,7 +37,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.10: definiëren is onthouden, aanroep
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: twee aanroepen, dus twee keer.
 Wie D kiest, telt de definitie mee als uitvoering. Wie B kiest, denkt dat een functie maar één keer werkt.
-Tweede vraag mondeling, uit S.2: "herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?" (zes). Je schrijft een stuk één keer op en laat het vaker uitvoeren; een functie doet dat ook. Wie drie zegt, telt de opdrachten één keer: laat hem de zes uitschrijven.
+Tweede vraag mondeling, uit S.2: "herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?" (zes). Je schrijft een stuk één keer op en laat het vaker uitvoeren; een functie doet dat ook. Wie drie zegt, telt de opdrachten één keer: laat die leerling de zes uitschrijven.
 Brug: "groet() zegt elke keer precies hetzelfde. Ik wil Sam groeten, en daarna Noor. Moet ik dan twee functies schrijven?" Ik laat de vraag even hangen. Eerst een spel.
 -->
 
@@ -306,46 +306,46 @@ Werkblad opdracht 1. Eerst lezen, dan zelf een functie schrijven.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
 
-Opdracht 1c: schrijf de uitvoer op je wisbordje.
+Opdracht 1e: schrijf de uitvoer op je wisbordje.
 
 </div>
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 12px">
 
-En als er in je functie print staat in plaats van return?
+Opdracht 1f: en als er in je functie print staat in plaats van return?
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 en 6 (0:30 tot 0:36). Op papier.
 1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 7, 13 en 14.
-1b in tweetallen (wij doen): de functie kwadraat, en de uitkomst 25.
-1c alleen (jij doet): de functie gemiddelde met twee parameters. Dan klikken en op het wisbordje: 7.5.
+1b en 1c in tweetallen (wij doen): de functie kwadraat, en de uitkomst 25.
+1d tot en met 1f alleen (jij doet): de functie gemiddelde met twee parameters. Dan klikken en 1e op het wisbordje: 7.5.
 Wie 10.5 schrijft, vergeet de haakjes: a + b / 2. Dat is D1.4. Wie None schrijft of twee regels, heeft print in de functie gezet.
-Ik loop bij 1c langs en kijk of er return staat en geen print.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
-CONTROLE 6, klik 2, één minuut: de tweede vraag van 1c op het wisbordje. Goed: 7.5 en daaronder None. Dit is doel 3, nu na de uitleg. Wie alleen 7.5 schrijft, denkt dat print en return op hetzelfde neerkomen. Wie twee keer 7.5 schrijft, denkt dat wat geprint is ook terugkomt.
-Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf klik 3. Dan maakt ook vwo eerst opdracht 2c en 2e.
+Ik loop bij 1d langs en kijk of er return staat en geen print.
+Heeft minder dan 80% het goed, dan doen we 1d en 1e samen op het bord. Pas daarna gaat de klas zelfstandig werken.
+CONTROLE 6, klik 2, één minuut: vraag 1f op het wisbordje. Goed: 7.5 en daaronder None. Dit is doel 3, nu na de uitleg. Wie alleen 7.5 schrijft, denkt dat print en return op hetzelfde neerkomen. Wie twee keer 7.5 schrijft, denkt dat wat geprint is ook terugkomt.
+Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf klik 3. Dan maakt ook vwo eerst opdracht 2c, 2e en 2f.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2, 3. Vwo: 3, 4
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 7. Ik kijk mee
+- Havo: 2 en 3. Vwo: 3 en 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 7
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
-Huiswerk: opdracht 3d en 6 (havo, ongeveer 20 minuten), opdracht 3d, 5 en 6 (vwo, ongeveer 30 minuten).
+Huiswerk: opdracht 3d, 3e en 6 (havo, ongeveer 20 minuten), opdracht 3d, 3e, 5 en 6 (vwo, ongeveer 30 minuten).
 -->
 
 ---
