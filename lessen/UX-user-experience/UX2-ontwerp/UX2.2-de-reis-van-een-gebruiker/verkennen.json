@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "de-gevoelslijn",
     "titel": "De gevoelslijn",
-    "intro": "Als je wilt weten waar een app lastig is, kijk je hoe iemand zich bij elke stap voelt. Dat teken je als een gevoelslijn: hoog is blij, laag is boos. Noor wil een afspraak maken bij een fietsenmaker via Fietsklaar (verzonnen). Er zijn vijf stappen. De lijnen laten zien hoe vier leerlingen denken dat ze zich voelt. Voorspel eerst waar de lijnen het laagst zakken en klik dan op **Volgende**.",
+    "intro": "Waar een app lastig is, zie je aan een gevoelslijn: hoe voelt iemand zich bij elke stap, van blij (hoog) tot boos (laag)? Noor maakt in vijf stappen een afspraak bij een fietsenmaker via Fietsklaar, en vier leerlingen tekenden hoe zij zich volgens hen voelt. Voorspel waar de lijnen het laagst zakken en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
@@ -45,7 +45,7 @@
     "dia": 7,
     "slug": "doet-denkt-en-voelt",
     "titel": "Doet, denkt en voelt",
-    "intro": "Een gebruikersreis beschrijft per stap drie dingen: wat de gebruiker doet, wat hij denkt en wat hij voelt. Noor wil een afspraak bij een fietsenmaker maken via Fietsklaar (verzonnen). Hier zie je haar reis in vijf stappen. Voorspel de rij en klik dan op **Volgende**: eerst komt Doet, dan Denkt, dan Voelt.",
+    "intro": "Een gebruikersreis beschrijft per stap wat de gebruiker doet, denkt en voelt. Hier zie je de reis van Noor, die via Fietsklaar een afspraak bij een fietsenmaker maakt. Voorspel de rij en klik dan op **Volgende**: eerst komt Doet, dan Denkt, dan Voelt.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
@@ -83,7 +83,7 @@
     "dia": 9,
     "slug": "dalpunt-en-oorzaak",
     "titel": "Dalpunt en oorzaak",
-    "intro": "Op de reis van een gebruiker is er vaak één stap waarop hij zich het slechtst voelt: het dalpunt. Daar moet je eerst iets aan doen. Maar waarom is het daar zo? De oorzaak vind je in wat de gebruiker denkt. Hier zie je de reis van Noor bij Fietsklaar (verzonnen), met wat ze doet, denkt en voelt. Met **Volgende** komt eerst de gevoelslijn (een cijfer van 1 tot 5 per stap), dan het dalpunt en dan de oorzaak.",
+    "intro": "Het dalpunt is de stap waarop de gebruiker zich het slechtst voelt, en de oorzaak vind je in wat hij denkt. Hier zie je de reis van Noor bij Fietsklaar, met wat ze doet, denkt en voelt. Met **Volgende** komt eerst de gevoelslijn (een cijfer van 1 tot 5 per stap), dan het dalpunt en dan de oorzaak.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
@@ -121,7 +121,7 @@
     "dia": 11,
     "slug": "van-dalpunt-naar-ontwerpidee",
     "titel": "Van dalpunt naar ontwerpidee",
-    "intro": "Als je het dalpunt en de oorzaak kent, bedenk je wat je verandert: een ontwerpidee. Een goed idee zegt ook welk effect je verwacht en wat je in een test kunt meten om dat te controleren. Hier staat de reis van Noor bij Fietsklaar (verzonnen), met het dalpunt bij stap 3: ze snapt niet waarom het formulier een account en een framenummer vraagt. Voorspel eerst wat jij zou doen. Met **Volgende** zie je het ontwerpidee, het effect en het meetteken.",
+    "intro": "Bij het dalpunt bedenk je een ontwerpidee, met het effect dat je verwacht en wat je in een test kunt meten. Bij Fietsklaar ligt het dalpunt bij stap 3: Noor snapt niet waarom het formulier een account en een framenummer vraagt. Voorspel wat jij zou doen; met **Volgende** zie je het ontwerpidee, het effect en het meetteken.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
