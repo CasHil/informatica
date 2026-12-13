@@ -13,7 +13,7 @@ Alle antwoorden volgen de drie vragen van het bord.
 | e (T2) | Bestanden delen, elke deelnemer geeft stukken door | verdeeld over alle deelnemers | peer-to-peer | Eén deelnemer uit: de rest kan nog steeds stukken halen bij anderen, zolang er genoeg kopieën zijn |
 | f (T2) | Bel-app met server die de twee laat vinden | de afspraak wie wie is bij de server, het gesprek zelf tussen de telefoons | gemengd | Server uit: nieuwe gesprekken starten niet, een lopend gesprek kan doorgaan. Eén telefoon uit: dat gesprek stopt |
 
-Bij f: het vinden van elkaar is client-server (de server weet wie waar is), het gesprek zelf is peer-to-peer. Een leerling die "client-server" of "peer-to-peer" zegt en daarbij uitlegt welk deel, heeft het goed. Goed antwoord is niet één woord maar de uitleg.
+**g.** (T2) Bij f: het vinden van elkaar is client-server (de server weet wie waar is), het gesprek zelf is peer-to-peer. Een leerling die "client-server" of "peer-to-peer" zegt en daarbij uitlegt welk deel, heeft het goed. Goed antwoord is niet één woord maar de uitleg.
 
 Controle 5 (slide 15) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: "client-server, want de ene telefoon vraagt en de andere antwoordt". Dan is iedereen client én server, en dat is precies peer-to-peer.
 
@@ -23,9 +23,13 @@ Controle 5 (slide 15) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fou
 
 **b.** (T1) Ja. Foto A en B staan ook op computer 4 (A) en computer 2 (B), want elke foto staat op twee computers; computer 1 was maar één van de twee. De computers 2, 3 en 4 hebben samen A, B, C en D.
 
-**c.** (T2) Foto A staat op 1 en 4, foto B op 1 en 2, foto C op 2 en 3, foto D op 3 en 4. Dus 1 en 4 samen laten A verdwijnen, 1 en 2 laten B verdwijnen, 2 en 3 laten C verdwijnen, 3 en 4 laten D verdwijnen. Computer 1 en 3 samen mogen uit (A staat nog op 4, B op 2, C op 2 en D op 4), en 2 en 4 samen ook.
+**c.** (T2) Foto A staat op 1 en 4, foto B op 1 en 2, foto C op 2 en 3, foto D op 3 en 4. Dus 1 en 4 samen laten A verdwijnen, 1 en 2 laten B verdwijnen, 2 en 3 laten C verdwijnen, 3 en 4 laten D verdwijnen.
 
-**d.** (T2) Schema 1: 4 foto's (A tot en met D, elk één keer). Schema 2: 8 (elke foto twee keer). Schema 2 kost dubbel zoveel opslag en je moet kopieën gelijk houden, en je wint dat er geen zwakke schakel is.
+**d.** (T2) Computer 1 en 3 samen mogen uit (A staat nog op 4, B op 2, C op 2 en D op 4), en 2 en 4 samen ook.
+
+**e.** (T1) Schema 1: 4 foto's (A tot en met D, elk één keer). Schema 2: 8 (elke foto twee keer).
+
+**f.** (T2) Schema 2 kost dubbel zoveel opslag en je moet kopieën gelijk houden, en je wint dat er geen zwakke schakel is.
 
 ## Opdracht 3
 
@@ -53,7 +57,9 @@ Voorbeeld van een goed antwoord (havo):
 - **b.** (T2) Client-server. De telefoons (clients) tonen de planning en sturen wijzigingen. De server bewaart de planning en past wijzigingen toe.
 - **c.** (I) De server. Valt hij uit, dan ziet niemand de planning. Oplossing: de planning staat ook bij de aanbieder in de cloud, of er is een tweede server met een kopie.
 
-**d.** (I) Het probleem: er zijn twee kopieën met een verschillende deadline en geen van beide weet dat de ander veranderd is; welke is de goede? Twee regels met een nadeel:
+**d.** (I) Vraag 1, het probleem: er zijn twee kopieën met een verschillende deadline en geen van beide weet dat de ander veranderd is. Welke is de goede?
+
+Vraag 2 en 3, twee regels met elk een nadeel:
 
 - De laatste wijziging wint. Nadeel: Sams wijziging gaat verloren zonder dat iemand dat merkt; de klok van een telefoon kan ook verkeerd staan.
 - Iemand beslist (bijvoorbeeld de projectleider) of beide kopieën worden getoond met de vraag welke klopt. Nadeel: er moet iemand beschikbaar zijn, en het kost tijd.
@@ -62,9 +68,13 @@ Een leerling die ziet dat dit "welke kopie is de goede" is, heeft het kernproble
 
 ## Opdracht 5
 
+**a.**
+
 1. (T2) App gebruiken (de aanbieder doet alles, jij gebruikt alleen): minste werk, minste controle.
 2. (T2) Omgeving voor je eigen programma (de aanbieder doet het besturingssysteem, jij je programma).
 3. (T2) Een lege server huren: jij doet alles, ook de updates. Meeste controle, meeste werk.
+
+**b.** (T2) Meeste controle: een lege server huren. Minste werk: app gebruiken. Hoe meer de aanbieder voor je doet, hoe minder je zelf kunt bepalen.
 
 Bron: NIST SP 800-145 (2011), de drie service models (software, platform, infrastructure).
 
@@ -80,7 +90,9 @@ Bron: NIST SP 800-145 (2011), de drie service models (software, platform, infras
 
 Eén computer uit laat nooit een foto verdwijnen, omdat elke foto op twee computers staat. Comp1 en comp4 samen halen beide kopieën van A weg. Comp2 en comp3 staan niet bij dezelfde foto: B staat op comp2 en comp5, C op comp3 en comp6.
 
-**b.** (T2)
+**b.** (T1) De uitvoer staat bij a.
+
+**c.** (T2)
 
 ```python
 namen = ["comp1", "comp2", "comp3", "comp4", "comp5", "comp6"]
@@ -103,9 +115,9 @@ comp3 comp6 ['C']
 4
 ```
 
-Vier van de vijftien paren. Dat zijn precies de paren die dezelfde foto delen.
+**d.** (T1) Vier van de vijftien paren. Dat zijn precies de paren die dezelfde foto delen.
 
-**c.** (T2) `['A', 'B', 'C', 'D']`: als de server uitvalt, verdwijnt alles.
+**e.** (T2) `['A', 'B', 'C', 'D']`: als de server uitvalt, verdwijnt alles.
 
 ## Exit-ticket
 
