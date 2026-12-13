@@ -3,7 +3,7 @@
     "component": "StapGrootte",
     "slug": "de-tijdstap",
     "titel": "De tijdstap",
-    "intro": "Een computer kan een bewegende bal niet in één keer volgen. Hij rekent in kleine stukjes tijd, **tijdstappen**, en bepaalt bij elke stap waar de bal nu is. Hier valt een bal 1 seconde lang. In het echt valt hij dan 4,9 meter (de gele lijn). Kies met de knoppen in hoeveel stappen de computer die seconde rekent, en kijk hoe dicht het antwoord bij 4,9 komt.",
+    "intro": "Een bal valt 1 seconde lang. In het echt valt hij dan 4,9 meter: de gele lijn. Kies met de knoppen in hoeveel **tijdstappen** de computer die seconde uitrekent.",
     "begrippen": [
       {
         "term": "Tijdstap",
@@ -11,13 +11,13 @@
       },
       {
         "term": "Snelheid van een vallende bal",
-        "uitleg": "Een bal begint met snelheid 0 en valt elke seconde 9,8 meter per seconde sneller. In een stap rekent de computer met de snelheid van het begin van die stap."
+        "uitleg": "De bal begint met snelheid 0 en wordt elke seconde 9,8 meter per seconde sneller. In een stap rekent de computer met de snelheid van het begin van die stap."
       }
     ],
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoe ver is de bal gevallen als je maar 1 stap neemt? Klik daarna op 1.",
-        "antwoord": "0 meter. De bal begint met snelheid 0, en met één stap wordt de plaats berekend met die beginsnelheid."
+        "antwoord": "0 meter. De bal begint met snelheid 0, en de computer rekent de hele stap met die snelheid."
       },
       {
         "vraag": "Klik op 2, 4, 10 en 100. Welke uitkomsten krijg je?",
@@ -25,11 +25,11 @@
       },
       {
         "vraag": "Wat gebeurt er met de uitkomst als de stap kleiner wordt?",
-        "antwoord": "De uitkomst komt dichter bij het echte antwoord. Bij 100 stappen zit je er maar 0,05 meter vanaf."
+        "antwoord": "Het antwoord komt dichter bij 4,9 meter. Bij 100 stappen zit de computer er nog maar 0,05 meter naast."
       },
       {
         "vraag": "Waarom is de uitkomst bij 2 stappen zo veel te klein?",
-        "antwoord": "Per stap gebruikt de berekening de snelheid van het begin van de stap. De bal wordt tijdens de stap sneller, en dat telt pas in de volgende stap mee."
+        "antwoord": "De computer rekent elke stap met de snelheid van het begin van die stap. De bal wordt tijdens de stap sneller, maar dat telt pas in de volgende stap mee."
       }
     ],
     "kern": "Een kleinere tijdstap geeft een nauwkeuriger antwoord, maar kost meer rekenwerk."
@@ -38,11 +38,11 @@
     "component": "CodeSpoor",
     "slug": "een-stap-in-python",
     "titel": "Een tijdstap in Python",
-    "intro": "Dit programma laat een bal 1 seconde vallen, in 2 tijdstappen van een halve seconde. Rechts staan de getallen die de computer onthoudt, vooral de **plaats** (hoeveel meter de bal is gevallen) en de **snelheid** (in meter per seconde). De regels in de lus worden twee keer uitgevoerd, één keer per stap. Klik op **Volgende**: de computer voert één regel uit, en een zin vertelt wat er gebeurt.",
+    "intro": "Dit programma laat een bal 1 seconde vallen, in 2 tijdstappen van een halve seconde. Rechts staan de **plaats** (gevallen meters) en de **snelheid** (meter per seconde). Klik op **Volgende** om één regel uit te voeren.",
     "begrippen": [
       {
         "term": "Lus (`for`)",
-        "uitleg": "Een stukje programma dat een vast aantal keer opnieuw wordt uitgevoerd. Hier is dat één keer per tijdstap."
+        "uitleg": "Een stuk programma dat een vast aantal keer opnieuw draait. Hier één keer per tijdstap."
       },
       {
         "term": "Snelheid",
@@ -51,16 +51,16 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar regel 7 en 8 in de eerste ronde. Welke snelheid gebruikt de plaats, de oude of de nieuwe?",
-        "antwoord": "De oude, die van het begin van de stap. Daarom blijft de plaats in de eerste ronde 0, ook al wordt de snelheid 4,9."
+        "vraag": "Kijk naar regel 7 en 8 in de eerste ronde. Rekent regel 7 met de oude of met de nieuwe snelheid?",
+        "antwoord": "Met de oude, die van het begin van de stap. Daarom blijft de plaats in de eerste ronde 0, ook al wordt de snelheid 4,9."
       },
       {
         "vraag": "Wat zijn de plaats en de snelheid na de tweede ronde?",
         "antwoord": "De plaats is 2,45 meter en de snelheid is 9,8 meter per seconde."
       },
       {
-        "vraag": "Hoe verandert het eindantwoord als je meer stappen neemt?",
-        "antwoord": "Het gaat naar 4,9 meter. Bij 10 stappen is het 4,41 en bij 100 stappen 4,85."
+        "vraag": "Wat gebeurt er met het eindantwoord als je meer stappen neemt?",
+        "antwoord": "Het komt dichter bij 4,9 meter: 4,41 bij 10 stappen en 4,85 bij 100 stappen."
       }
     ],
     "kern": "In elke stap reken je met de waarden van het begin van de stap: eerst de plaats, daarna de snelheid."
@@ -70,11 +70,11 @@
     "slug": "fout-en-tijdstap",
     "titel": "Fout en tijdstap",
     "stappen": 4,
-    "intro": "Een computer rekent een beweging niet in één keer uit, maar in kleine stukjes tijd: **tijdstappen**. Hoe kleiner de stap, hoe nauwkeuriger het antwoord, maar hoe meer rekenwerk. Hier valt een bal 2 seconden. De gele lijn is het exacte antwoord, 19,6 meter. Klik op **Volgende**: de computer rekent de val achter elkaar met een tijdstap van 1, 0,1 en 0,01 seconde, en rechts staat hoe ver hij ernaast zit.",
+    "intro": "Een bal valt 2 seconden. In het echt valt hij dan 19,6 meter: de gele lijn. Klik op **Volgende**: de computer rekent de val met een tijdstap van 1, 0,1 en 0,01 seconde.",
     "begrippen": [
       {
         "term": "Tijdstap",
-        "uitleg": "Een klein stukje tijd waarin de computer één keer rekent. In zo'n stap neemt hij de snelheid als constant."
+        "uitleg": "Een klein stukje tijd waarin de computer één keer rekent. In zo'n stap neemt hij de snelheid als vast."
       },
       {
         "term": "Fout",
@@ -83,22 +83,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat gebeurt er met de fout als je de tijdstap tien keer kleiner maakt? Kijk bij de stap met het overzicht.",
+        "vraag": "Voorspel eerst: wat gebeurt er met de fout als je de tijdstap tien keer kleiner maakt? Kijk daarna bij het overzicht.",
         "antwoord": "De fout wordt ongeveer tien keer kleiner: 9,8 m bij 1 s, 0,98 m bij 0,1 s en 0,098 m bij 0,01 s."
       },
       {
-        "vraag": "Hoeveel berekeningen doet de computer bij elke tijdstap, en wat zegt dat over de prijs van nauwkeurigheid?",
-        "antwoord": "2, 20 en 200 berekeningen. Tien keer zo nauwkeurig kost tien keer zoveel rekenwerk."
+        "vraag": "Hoeveel berekeningen doet de computer bij elke tijdstap?",
+        "antwoord": "2, 20 en 200. Tien keer zo nauwkeurig kost tien keer zoveel rekenwerk."
       },
       {
-        "vraag": "Is het antwoord van de computer te hoog of te laag? Kijk naar de lijnen en leg uit waarom.",
-        "antwoord": "Te laag: de lijn blijft onder de gele. In elke stap gebruikt de computer de snelheid van het begin van de stap, en die is te klein omdat de bal nog versnelt."
+        "vraag": "Is het antwoord van de computer te hoog of te laag?",
+        "antwoord": "Te laag: de lijn blijft onder de gele. De computer rekent elke stap met de snelheid van het begin, en die is te klein omdat de bal steeds sneller gaat."
       },
       {
-        "vraag": "Bij welke tijdstap zit de computer binnen 1 meter van het goede antwoord, en bij welke binnen 10 centimeter?",
-        "antwoord": "Binnen 1 meter bij 0,1 s (fout 0,98 m), binnen 10 centimeter bij 0,01 s (fout 0,098 m)."
+        "vraag": "Bij welke tijdstap zit de computer minder dan 10 centimeter naast het echte antwoord?",
+        "antwoord": "Bij 0,01 seconde: de fout is dan 0,098 meter."
       }
     ],
-    "kern": "Een kleinere tijdstap geeft een kleinere fout, hier ongeveer evenredig, maar kost meer rekenwerk. Je kiest een stap die nauwkeurig genoeg is zonder dat de computer er eindeloos over doet."
+    "kern": "Een kleinere tijdstap geeft een kleinere fout, maar kost meer rekenwerk. Je kiest een stap die nauwkeurig genoeg is."
   }
 ]
