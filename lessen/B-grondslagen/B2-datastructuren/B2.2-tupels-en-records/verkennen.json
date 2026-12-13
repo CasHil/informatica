@@ -18,7 +18,7 @@
         "uitleg": "Twee getallen die samen een plek op aarde aanwijzen: hoe ver je noordelijk of zuidelijk van de evenaar zit, en hoe ver oostelijk of westelijk. Eerst de breedtegraad, dan de lengtegraad."
       }
     ],
-    "intro": "Gegevens kun je op verschillende manieren bij elkaar bewaren. Een **tupel** is een vaste groep waarden die bij elkaar horen, zoals de twee getallen van een plek op aarde. Een **rij** is een lange rij waarden van hetzelfde soort, zoals de temperaturen van een week. Links staat een plek als tupel, rechts verschijnt later een rij. Ga met **Volgende** door de stappen: onder het beeld staat bij elke stap wat er gebeurt en waarom.",
+    "intro": "Een **tupel** is een vaste groep waarden die bij elkaar horen, zoals de twee getallen van een plek op aarde. Een **rij** bewaart veel waarden van hetzelfde soort, zoals de temperaturen van een week. Ga met **Volgende** door de stappen; onder het beeld staat wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst wat er gebeurt als je de twee getallen van de plek omdraait. Klik daarna naar stap 1.",
@@ -30,14 +30,14 @@
       },
       {
         "vraag": "Bedenk een ander voorbeeld van een tupel en een ander voorbeeld van een rij.",
-        "antwoord": "Tupel: de positie van een speler op een bord `(x, y)`, een tijdstip `(uur, minuut)` of een afmeting `(breedte, hoogte)`. Rij: de prijzen op een kassabon, de namen van een klas of de scores van een spel. Bij een tupel is het aantal vast en heeft elke plek een eigen betekenis; bij een rij zijn de waarden van hetzelfde soort en kan het aantal groeien."
+        "antwoord": "Tupel: de positie op een bord `(x, y)`, een tijdstip `(uur, minuut)` of een afmeting `(breedte, hoogte)`. Rij: de prijzen op een kassabon of de namen van een klas. Bij een tupel is het aantal vast; een rij kan groeien."
       },
       {
         "vraag": "Bewaar je een datum (dag, maand, jaar) liever als tupel of als rij? Leg uit.",
         "antwoord": "Als tupel: het zijn altijd drie waarden in een vaste volgorde, en elke plek betekent iets anders (dag, maand of jaar). Het aantal groeit nooit."
       }
     ],
-    "kern": "Een tupel is een vaste groep waarden in een vaste volgorde, waarvan elke plek iets anders betekent. Een rij is voor veel waarden van hetzelfde soort, en mag groeien."
+    "kern": "Een tupel is een vaste groep waarden in een vaste volgorde, waarvan elke plek iets anders betekent. Een rij bewaart veel waarden van hetzelfde soort en mag groeien."
   },
   {
     "component": "RecordKaart",
@@ -58,7 +58,7 @@
         "uitleg": "De Python-manier om een record op te schrijven: accolades, met per veld een veldnaam, een dubbele punt en de waarde. In Python heet een veldnaam een sleutel."
       }
     ],
-    "intro": "Hier staan zes gegevens van één leerling. Zonder namen weet je niet wat een waarde betekent. Een **record** geeft elke waarde een **veldnaam** en elk veld een **datatype**. Ga met **Volgende** door de stappen: eerst staan de zes waarden zonder namen, dan komen er veldnamen en datatypen bij, dan zie je het record in Python, en tot slot wissel je twee waarden om. Onder het beeld staat bij elke stap wat er gebeurt.",
+    "intro": "Hier staan zes gegevens van één leerling, eerst zonder namen. Een **record** geeft elke waarde een **veldnaam** en elk veld een **datatype**. Ga met **Volgende** door de stappen; onder het beeld staat wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Kijk bij stap 0 naar de zes waarden. Wat denk je dat 214 is? Klik daarna naar stap 1.",
@@ -74,10 +74,10 @@
       },
       {
         "vraag": "Bedenk een record voor een auto met vier velden. Noem bij elk veld het datatype.",
-        "antwoord": "Bijvoorbeeld `merk` (tekst), `bouwjaar` (geheel getal), `verbruik` (kommagetal, liter per 100 km) en `elektrisch` (waar of onwaar). Andere velden zijn goed, als elk veld een eigen naam en datatype heeft."
+        "antwoord": "Bijvoorbeeld `merk` (tekst), `bouwjaar` (geheel getal), `verbruik` (kommagetal) en `elektrisch` (waar of onwaar). Andere velden zijn ook goed, als elk veld een eigen naam en datatype heeft."
       }
     ],
-    "kern": "Een record is een groep waarden met veldnamen, en elk veld heeft een datatype. De veldnaam laat zien wat een waarde betekent, en je vraagt een waarde op met zijn naam in plaats van met zijn plek."
+    "kern": "Een record is een groep waarden met veldnamen, en elk veld heeft een datatype. Je vraagt een waarde op met zijn naam, niet met zijn plek."
   },
   {
     "component": "KiesStructuur",
@@ -101,7 +101,7 @@
         "uitleg": "Veel waarden van hetzelfde soort achter elkaar, met een nummer (index) per plek. In Python is een rij een lijst."
       }
     ],
-    "intro": "Gegevens die bij elkaar horen kun je bewaren als tupel, als record of als rij. Een **tupel** is een vaste groep waarden in een vaste volgorde. Een **record** heeft veldnamen en past bij waarden van verschillende soorten. Een **rij** is voor veel waarden van hetzelfde soort. Hier krijg je acht situaties. Kies bij elke situatie wat past; daarna staat er of je het goed had, en waarom. Stel jezelf drie vragen: zijn de waarden van hetzelfde soort, is het aantal vast, en heeft elke waarde een eigen betekenis die je wilt kunnen zien?",
+    "intro": "Kies bij elk van de acht situaties: tupel, record of rij. Stel jezelf drie vragen: zijn de waarden van hetzelfde soort, is het aantal vast, en heeft elke waarde een eigen betekenis? Daarna zie je of je het goed had, en waarom.",
     "opdrachten": [
       {
         "vraag": "Doe alle acht de situaties. Welke zijn een tupel, welke een record en welke een rij?",
@@ -113,9 +113,9 @@
       },
       {
         "vraag": "Bedenk een situatie waarbij je twijfelt tussen een tupel en een record. Welke vraag helpt?",
-        "antwoord": "Bijvoorbeeld een kleur met rood, groen en blauw: drie getallen in een vaste volgorde. Een tupel is kort, een record met de veldnamen `rood`, `groen` en `blauw` is duidelijker. De vraag die helpt: moet een lezer meteen zien wat elke waarde betekent, of is de volgorde een bekende afspraak?"
+        "antwoord": "Bijvoorbeeld een kleur met rood, groen en blauw. Een tupel is kort, een record met de veldnamen `rood`, `groen` en `blauw` is duidelijker. De vraag die helpt: moet een lezer meteen zien wat elke waarde betekent?"
       }
     ],
-    "kern": "Kies een tupel voor een vaste groep in een vaste volgorde, een record voor waarden met een eigen naam en betekenis, en een rij voor veel waarden van hetzelfde soort. Een klas is een rij van records."
+    "kern": "Kies een tupel voor een vaste groep in een vaste volgorde, een record voor waarden met elk een eigen naam, en een rij voor veel waarden van hetzelfde soort. Een klas is een rij van records."
   }
 ]
