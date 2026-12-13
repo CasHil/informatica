@@ -4,15 +4,15 @@
     "dia": 5,
     "slug": "plekken-waar-het-misgaat",
     "titel": "Waar kan het misgaan",
-    "intro": "Elk systeem bestaat uit onderdelen en verbindingen, en bij elk ervan kan iets misgaan. Hier zie je als voorbeeld een slimme fietsenstalling: je opent het slot met een qr-code in de app, een camera kijkt mee en de beheerder ziet wie er staat. Met elke klik op **Volgende** komt er een genummerde plek bij waar iets mis kan gaan, met een zin eronder. Bedenk eerst zelf hoeveel plekken je ziet, en klik dan door.",
+    "intro": "Een slimme fietsenstalling: je opent het slot met een qr-code in de app, een camera kijkt mee en de beheerder ziet wie er staat. Bedenk eerst zelf hoeveel plekken je ziet waar iets mis kan gaan. Klik daarna op **Volgende**: elke klik voegt een genummerde plek toe.",
     "opdrachten": [
       {
-        "vraag": "Kijk eerst naar de tekening en bedenk zelf hoeveel plekken je kunt vinden. Ga daarna met **Volgende** door de kaart. Hoeveel plekken zijn het, en welke had je niet bedacht?",
+        "vraag": "Ga met **Volgende** door de kaart. Welke plekken had je zelf niet bedacht?",
         "antwoord": "Er zijn 9 plekken. Veel mensen missen de mens (de gebruiker, de beheerder) en de database. Elke plek is een plek waar iemand iets kan proberen."
       },
       {
-        "vraag": "Welke plekken gaan over mensen? Welke over code, het netwerk en de hardware?",
-        "antwoord": "Mensen: de gebruiker (1) en de beheerder (9). Code: de app (3). Netwerk: de verbinding tussen app en server (4). Hardware: het slot (6)."
+        "vraag": "Welke plekken gaan over mensen?",
+        "antwoord": "De gebruiker (1) en de beheerder (9). De andere plekken gaan over code, zoals de app (3), het netwerk (4) of hardware, zoals het slot (6)."
       },
       {
         "vraag": "Plek 5 gaat over de qr-code. Waarom staat het nummer op de lijn tussen gebruiker en slot?",
@@ -23,7 +23,7 @@
         "antwoord": "Je beveiligt alleen wat je ziet. Een plek die je niet had bedacht, blijft onbeschermd."
       }
     ],
-    "kern": "Een systeem bestaat uit onderdelen en verbindingen, en bij elk ervan kan iets misgaan, ook bij de mensen. Zoek eerst alle plekken, dan pas kun je kiezen wat je beschermt.",
+    "kern": "Bij elk onderdeel en elke verbinding van een systeem kan iets misgaan, ook bij de mensen. Zoek eerst alle plekken, dan pas kun je kiezen wat je beschermt.",
     "begrippen": [
       {
         "term": "Server",
@@ -44,26 +44,26 @@
     "dia": 17,
     "slug": "de-aanvallersblik",
     "titel": "De aanvallersblik",
-    "intro": "Om een systeem te beveiligen, denk je eerst als een aanvaller: wat is hier de moeite waard, wie wil het en waar kom je binnen? Hier zie je een verzonnen schoolportaal met een leerling, een docent, het portaal en de cijferlijst. In vijf stappen komt er telkens één vraag bij die een aanvaller zich stelt, met het antwoord eronder. Klik op **Volgende** en lees bij elke stap het antwoord.",
+    "intro": "Een schoolportaal met een leerling, een docent, het portaal en de cijferlijst, bedacht voor de les. In vijf stappen komt er telkens een vraag bij die een aanvaller zich stelt, met het antwoord eronder. Klik op **Volgende** en lees bij elke stap het antwoord.",
     "opdrachten": [
       {
-        "vraag": "Stap 1 en 2: wat is hier waardevol, en wie wil dat hebben?",
-        "antwoord": "De cijfers zijn het activum: ze moeten kloppen en privé blijven. De aanvaller is een leerling, met als motief een hoger cijfer."
+        "vraag": "Stap 1 en 2: wat is hier de buit?",
+        "antwoord": "De cijfers: ze moeten kloppen en privé blijven. De aanvaller is een leerling die een hoger cijfer wil."
       },
       {
-        "vraag": "Stap 3: waar zit de zwakke plek, en waarom is het niet het portaal zelf?",
+        "vraag": "Stap 3: waarom zit de zwakke plek niet in het portaal zelf?",
         "antwoord": "Docenten gebruiken overal hetzelfde wachtwoord. Als dat uitlekt, kan iemand inloggen, ook al is het portaal zelf prima. Dat is de kwetsbaarheid."
       },
       {
-        "vraag": "Stap 4: wat kan de leerling doen met die zwakke plek, en welke eigenschap raakt dat?",
-        "antwoord": "Inloggen als docent en een cijfer veranderen. Dat is de bedreiging. Het raakt of de cijfers kloppen: de integriteit."
+        "vraag": "Stap 4: welke eigenschap raakt de bedreiging?",
+        "antwoord": "De integriteit: de leerling logt in als docent en verandert een cijfer, dus de cijfers kloppen niet meer."
       },
       {
-        "vraag": "Stap 5: wat is het oppervlak, en wat zou je dichtdoen?",
-        "antwoord": "Alle plekken waar iemand iets kan proberen, zoals de inlog van de docent en van de leerling. Zijn ze allemaal nodig? Wat niet nodig is, doe je dicht."
+        "vraag": "Stap 5: wat zou je dichtdoen?",
+        "antwoord": "Elke plek die niet nodig is. Het oppervlak is alle plekken waar iemand iets kan proberen, zoals de inlog van de docent en van de leerling."
       }
     ],
-    "kern": "Een aanvaller zoekt eerst de buit, dan wie hem wil en waarom, dan de zwakste plek en wat hij daar kan doen. Als verdediger doe je dezelfde stappen om te zien wat je moet beschermen.",
+    "kern": "Een aanvaller zoekt eerst de buit, dan de zwakste plek en wat hij daar kan doen. Als verdediger doe je dezelfde stappen om te zien wat je moet beschermen.",
     "begrippen": [
       {
         "term": "Activum",
