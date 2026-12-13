@@ -2,13 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: zet de opdrachten in de goede volgorde
 
-Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
-
-## Opdracht 1: vijf opdrachten door elkaar (tweetallen, zonder computer)
-
-Deze vijf opdrachten horen bij één programma. Ze staan door elkaar.
+Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar.
 
 | | |
 | --- | --- |
@@ -18,11 +14,11 @@ Deze vijf opdrachten horen bij één programma. Ze staan door elkaar.
 | **D** | `print("Wie is daar?")` |
 | **E** | `print("Boe.")` |
 
-**a.** (schrijven) In welke volgorde moeten ze staan? Schrijf de letters op.
+**a.** In welke volgorde moeten ze staan? Schrijf de letters op.
 
 Volgorde: ....  ....  ....  ....  ....
 
-**b.** (traceren) Wat denk je dat de computer op het scherm zet als hij jouw programma uitvoert? Schrijf het precies op, letter voor letter.
+**b.** Wat zet de computer op het scherm als hij jouw programma uitvoert? Schrijf het precies op, letter voor letter.
 
 ```
 .....................................
@@ -32,11 +28,11 @@ Volgorde: ....  ....  ....  ....  ....
 .....................................
 ```
 
-**c.** (uitleggen, na de demonstratie) Schrijf twee dingen op die je nu weet over hoe de computer een programma uitvoert.
+**c.** Schrijf na de demonstratie twee dingen op die je nu weet over hoe de computer een programma uitvoert.
 
-## Opdracht 2: samen je eerste programma uitvoeren (computer)
+## Opdracht 2: voer je eerste programma uit
 
-**a.** (schrijven) Open de editor. Typ dit programma precies over, bewaar het als `eerste.py` en voer het uit.
+**a.** Open de editor. Typ dit programma precies over, bewaar het als `eerste.py` en voer het uit.
 
 ```python
 print("Hallo, ik ben er!")
@@ -50,20 +46,21 @@ Hallo, ik ben er!
 Dit is mijn eerste programma.
 ```
 
-**b.** (uitleggen) Haal het laatste aanhalingsteken van regel 2 weg en voer het programma uit.
+> **Zo lees je een foutmelding.** Zoek eerst het regelnummer (`line 2`). Kijk dan waar het pijltje `^` naar wijst. De laatste regel zegt wat er mis is.
 
-1. Welk regelnummer staat in de foutmelding? ........
-2. Wat staat er op de laatste regel van de melding?
-3. Staat `Hallo, ik ben er!` nog op het scherm? ........
-4. Zet het aanhalingsteken terug en voer opnieuw uit.
+**b.** Haal het laatste aanhalingsteken van regel 2 weg en voer het programma uit. Welk regelnummer staat in de foutmelding? ........
 
-**c.** (uitleggen) Extra oefening. Haal nu het laatste haakje van regel 1 weg en voer uit. Welk regelnummer staat er, en wat zegt de laatste regel? Herstel de fout.
+**c.** Wat staat er op de laatste regel van de foutmelding?
 
-## Opdracht 3: voorspellen (havo: a en b, vwo: c)
+**d.** Staat `Hallo, ik ben er!` nog op het scherm? ........
+
+Zet het aanhalingsteken daarna terug en voer het programma opnieuw uit.
+
+## Opdracht 3: wat komt er op het scherm?
 
 Schrijf eerst op wat er volgens jou op het scherm komt. Typ het programma daarna over en controleer.
 
-**a.** (traceren)
+**a.**
 
 ```python
 print("Een")
@@ -71,7 +68,7 @@ print("Twee", "Drie")
 print("Vier")
 ```
 
-**b.** (traceren)
+**b.**
 
 ```python
 # print("Goedemorgen")
@@ -79,7 +76,7 @@ print("Goedemiddag")
 print("Sam", "en", "Noor")
 ```
 
-**c.** (traceren en uitleggen)
+**c.** (vwo)
 
 ```python
 print("Regel 1")  # print("Regel 2")
@@ -87,11 +84,11 @@ print("# Regel 3")
 print("Komma, in de tekst", "en erbuiten")
 ```
 
-Leg bij c ook uit: waarom is het hekje in regel 2 geen commentaar?
+**d.** (vwo) Leg uit waarom het hekje in regel 2 van c geen commentaar is.
 
-## Opdracht 4: fouten opsporen (havo: a en b, vwo: a, b en c)
+## Opdracht 4: lees een foutmelding
 
-**a.** (uitleggen) Daan voert het programma `raadsel.py` uit.
+Daan voert het programma `raadsel.py` uit.
 
 ```python
 print("Wat is het toppunt van geduld?")
@@ -108,12 +105,15 @@ Python antwoordt:
 SyntaxError: unterminated string literal (detected at line 2)
 ```
 
-1. In welke regel zit de fout?
-2. Wat ontbreekt er?
-3. Schrijf de regel op zoals hij moet zijn.
-4. Wat stond er op het scherm vóór de foutmelding?
+**a.** In welke regel zit de fout?
 
-**b.** (schrijven) In dit programma zitten twee fouten. Typ het precies zo over (met de fouten), bewaar het als `brief.py` en voer het uit. Herstel de fout die Python meldt en voer opnieuw uit. Ga door tot het werkt.
+**b.** Schrijf die regel op zoals hij moet zijn.
+
+**c.** Wat stond er op het scherm vóór de foutmelding?
+
+## Opdracht 5: herstel de fouten
+
+In dit programma zitten twee fouten.
 
 ```python
 print("Beste Yara,")
@@ -122,10 +122,13 @@ print("Het begint om acht uur.)
 print("Groetjes, Daan")
 ```
 
-1. Welke twee tekens ontbraken, en in welke regels?
-2. Hoeveel fouten meldt Python per keer?
+**a.** Typ het precies zo over, met de fouten, en bewaar het als `brief.py`. Voer het uit, herstel de fout die Python meldt en voer het opnieuw uit. Ga door tot het werkt.
 
-**c.** (traceren en uitleggen, vwo) Voorspel eerst: wat gebeurt er als je dit programma uitvoert? Let op de hoofdletter in regel 2.
+**b.** Welke twee tekens ontbraken, en in welke regels?
+
+**c.** Hoeveel fouten meldt Python per keer?
+
+Bij d, e en f gebruik je dit programma. Let op de hoofdletter in regel 2.
 
 ```python
 print("Een")
@@ -133,13 +136,15 @@ Print("Twee")
 print("Drie")
 ```
 
-1. Voer het uit. Wat staat er op het scherm vóór de foutmelding?
-2. Bij de fout uit opdracht 2b kwam er geen enkele regel op het scherm. Hier wel. Bedenk een verklaring voor dat verschil.
-3. Wat leert dit je over hoofdletters in Python?
+**d.** (vwo) Wat komt er op het scherm als je het uitvoert? Schrijf eerst je voorspelling op. Voer het daarna uit en controleer.
 
-## Opdracht 5: een eigen programma (havo: huiswerk, vwo: begin in de les)
+**e.** (vwo) Bij de fout in opdracht 2 kwam er geen enkele regel op het scherm. Hier wel. Hoe komt dat, denk je?
 
-Schrijf een programma dat een visitekaartje van jezelf of van een verzonnen persoon op het scherm zet. Bijvoorbeeld:
+**f.** (vwo) Wat leert dit je over hoofdletters in Python?
+
+## Opdracht 6: maak een visitekaartje
+
+Schrijf een programma dat een visitekaartje op het scherm zet, van jezelf of van iemand anders. Bijvoorbeeld:
 
 ```
 *********************
@@ -156,23 +161,25 @@ Je programma voldoet aan deze eisen:
 - Minstens één `print` krijgt twee of meer stukken tekst, met een komma ertussen.
 - Het programma werkt zonder foutmelding.
 
-## Opdracht 6: extra uitzoeken
+## Opdracht 7: zoek het uit (extra)
 
 Voorspel steeds eerst en probeer het dan uit.
 
-**a.** (traceren en uitleggen) Wat is het verschil tussen deze twee regels? Wat doen de aanhalingstekens dus?
+**a.** Wat is het verschil tussen wat deze twee regels op het scherm zetten?
 
 ```python
 print("3 + 4")
 print(3 + 4)
 ```
 
-**b.** (schrijven) Je wilt dat er precies dit op het scherm komt, met de aanhalingstekens:
+**b.** Je wilt dat er precies dit op het scherm komt, met de aanhalingstekens:
 
 ```
 Zij zei: "Hoi!"
 ```
 
-Met `print("Zij zei: "Hoi!"")` lukt het niet. Waarom niet? Python kent ook het enkele aanhalingsteken `'`. Gebruik dat om het wel voor elkaar te krijgen.
+Waarom lukt dat niet met `print("Zij zei: "Hoi!"")`?
 
-**c.** (uitleggen) Wat doet een `print()` zonder iets tussen de haakjes? Gebruik het in je visitekaartje.
+**c.** Python kent ook het enkele aanhalingsteken `'`. Schrijf daarmee een regel die `Zij zei: "Hoi!"` wel goed op het scherm zet.
+
+**d.** Wat doet `print()` zonder iets tussen de haakjes?
