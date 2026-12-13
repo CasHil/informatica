@@ -160,7 +160,7 @@ clicks: 5
 <BurenTeller />
 
 <!--
-VOORDOEN, hardop denken (0:16 tot 0:23). Het zweefvliegtuig in een rooster van 5 bij 5, generatie 0. Dikke zwarte rand: de cel waar ik naar kijk. Gele rand: de acht buren. Ik zeg elke cel dezelfde vier zinnen: "Leeft deze cel?" "Hoeveel van de acht buren leven?" "Welke regel past?" "Wat wordt hij?"
+VOORDOEN, hardop denken (0:16 tot 0:23). Het zweefvliegtuig in een rooster van 5 bij 5, generatie 0. Dikke donkere rand: de cel waar ik naar kijk. Gele rand: de acht buren. Ik zeg elke cel dezelfde vier zinnen: "Leeft deze cel?" "Hoeveel van de acht buren leven?" "Welke regel past?" "Wat wordt hij?"
 Bij klik 0: "Dit is generatie 0. Alle cellen veranderen tegelijk, dus ik kijk steeds naar dit rooster, niet naar het nieuwe."
 Bij klik 1: "De cel bovenaan leeft. Buren: alleen de cel rechtsonder leeft. Dat is één. Te weinig, dus dood."
 Bij klik 2: "Deze cel is dood. Ik tel de buren: drie levende. Precies drie, dus hij wordt levend."
@@ -268,18 +268,18 @@ Heeft minder dan 80% het goed, dan wijs ik de dode cel rechtsboven in de L aan (
 
 # Werk nu zelf verder
 
-- Alle routes: opdracht 1b en 2
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Iedereen: opdracht 1b tot en met 1d, en 2
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Havo opdracht 3, vwo opdracht 4
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen; anders doe ik eerst opdracht 1b klassikaal. Het bestand leven.py staat klaar op de leeromgeving.
-Ik zeg de zes punten: wat (opdracht 1b en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
-Wie bij controle 2, 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 1b. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 1b (3 minuten) is op papier en kan meteen, ook terwijl de computers opstarten. Opdracht 2 (6 minuten, de 2 minuten opstarten komen daar bovenop): leven.py draaien en een ander patroon kiezen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen; anders doe ik eerst de T van opdracht 1 klassikaal. Het bestand leven.py staat klaar op de leeromgeving.
+Ik zeg de zes punten: wat (opdracht 1b tot en met 1d en opdracht 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
+Wie bij controle 2, 3 of 4 een fout antwoord gaf, werkt eerst met mij aan de T van opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+De T van opdracht 1 (3 minuten) is op papier en kan meteen, ook terwijl de computers opstarten. Opdracht 2 (6 minuten, de 2 minuten opstarten komen daar bovenop): leven.py draaien en een ander patroon kiezen.
 Opdracht 3 (havo) en 4 (vwo) zijn voor wie klaar is, anders huiswerk (ongeveer 12 minuten).
 Ik loop eerst langs wie bij controle 2 of 3 twijfelde.
 -->

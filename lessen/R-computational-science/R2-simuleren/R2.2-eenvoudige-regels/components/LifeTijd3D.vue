@@ -1,11 +1,11 @@
 <script setup lang="ts">
 /**
  * Game of Life met de tijd als derde richting: elke generatie is een laagje blokjes, de oudste
- * onderop, de nieuwste bovenop (geel). Een patroon wordt zo een vorm in de ruimte: een knipperlicht
+ * onderop, de nieuwste bovenop (geel). Een patroon wordt zo een vorm in de ruimte: een knipper
  * een zuil die heen en weer wisselt, een blok een rechte zuil, een zweefvliegtuig een schuine trap.
  * Regels van Conway met een dode rand, zoals LifeSpoor.
  *
- * Klikken (zet `clicks: 3` op de slide): knipperlicht, zweefvliegtuig, blok, R-pentomino.
+ * Klikken (zet `clicks: 3` op de slide): knipper, zweefvliegtuig, blok, R-pentomino.
  * Daarna kun je zelf cellen aan- en uitzetten in het kleine rooster en de stapel opnieuw laten groeien.
  */
 import { computed, onBeforeUnmount, onMounted, ref, watch, inject, type Ref } from 'vue'
@@ -26,8 +26,8 @@ const N = 14
 const G = 30
 interface Patroon { naam: string; cellen: [number, number][]; tekst: string }
 const PATRONEN: Patroon[] = [
-  { naam: 'knipperlicht', cellen: [[6, 5], [6, 6], [6, 7]], tekst: 'Een knipperlicht wisselt tussen liggend en staand. Elke laag is een generatie, de oudste onderop. De stapel wordt een zuil die steeds hetzelfde herhaalt.' },
-  { naam: 'zweefvliegtuig', cellen: [[6, 7], [7, 8], [8, 6], [8, 7], [8, 8]], tekst: 'Het zweefvliegtuig heeft na 4 generaties weer dezelfde vorm, één hokje schuin verder. Daarom helt de stapel: een schuine trap. In de hoek loopt hij vast en wordt hij een blok.' },
+  { naam: 'knipper', cellen: [[6, 5], [6, 6], [6, 7]], tekst: 'Een knipper wisselt tussen liggend en staand. Elke laag is een generatie, de oudste onderop. De stapel wordt een zuil die steeds hetzelfde herhaalt.' },
+  { naam: 'zweefvliegtuig', cellen: [[6, 7], [7, 8], [8, 6], [8, 7], [8, 8]], tekst: 'Het zweefvliegtuig heeft na 4 generaties weer dezelfde vorm, één cel schuin verder. Daarom helt de stapel: een schuine trap. In de hoek loopt hij vast en wordt hij een blok.' },
   { naam: 'blok', cellen: [[6, 6], [6, 7], [7, 6], [7, 7]], tekst: 'Een blok verandert nooit: elke levende cel heeft precies 3 buren en geen dode cel heeft er 3. De stapel is een rechte zuil.' },
   { naam: 'R-pentomino', cellen: [[5, 7], [5, 8], [6, 6], [6, 7], [7, 7]], tekst: 'Vijf cellen, en toch groeit er een chaos die alle kanten op gaat. Wat er gebeurt, weet je pas als je het uitrekent.' },
 ]
@@ -65,7 +65,7 @@ let groeiStart = klok()
 watch(generaties, () => { groeiStart = klok(); zichtbaar.value = 1 }, { immediate: true })
 const bovenste = computed(() => generaties.value[Math.max(0, Math.min(G, zichtbaar.value) - 1)])
 const levend = computed(() => bovenste.value.size)
-const tekst = computed(() => eigen.value ? 'Jouw patroon. Klik op hokjes om cellen aan of uit te zetten; de stapel groeit opnieuw.' : PATRONEN[stap.value].tekst)
+const tekst = computed(() => eigen.value ? 'Jouw patroon. Klik op een cel om hem aan of uit te zetten. De stapel groeit opnieuw.' : PATRONEN[stap.value].tekst)
 
 function wissel(i: number) {
   const s = new Set(start.value)
