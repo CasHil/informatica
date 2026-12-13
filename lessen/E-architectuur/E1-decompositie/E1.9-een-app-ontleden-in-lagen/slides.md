@@ -194,9 +194,9 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: alle 
 
 Noor stuurt Sam het bericht Hoi. Werkblad opdracht 1.
 
-- Ik doe: de toepassingslaag
-- Wij doen: logische en fysieke laag
-- Jij doet: de server
+- 1a: de toepassingslaag, ik doe het voor
+- 1b: de andere twee lagen, in tweetallen
+- 1c: de server, alleen
 
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:33). De ontleedkaart staat leeg op het werkblad: drie lagen, kolommen Telefoon en Server. Onderaan de lijst met onderdelen waaruit ze kiezen.
@@ -224,14 +224,14 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1c klassikaal en noem ik het
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2, 3, 4
-- Vwo: 2, 3, 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 2, 3 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 3e of 6. Ik kijk mee.
+Klaar? Opdracht 3e of 6.
 
 </div>
 
@@ -239,7 +239,7 @@ Klaar? Opdracht 3e of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3e of 6).
+Ik zeg wat er op de slide staat en wijs de timer aan.
 Alles kan op papier. Opdracht 6 (thuis) heeft niets nodig.
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
 Ik let op de tijd: na 12 minuten stop ik, ook als opdracht 4 of 5 niet af is. Wat niet af is, is huiswerk.
