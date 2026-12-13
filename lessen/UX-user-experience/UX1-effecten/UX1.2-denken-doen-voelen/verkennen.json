@@ -3,7 +3,7 @@
     "component": "EffectKaarten",
     "slug": "denken-doen-en-voelen",
     "titel": "Denken, doen en voelen",
-    "intro": "Een ontwerpkeuze, bijvoorbeeld een melding, heeft effect op drie dingen: wat je denkt, wat je doet en wat je voelt. De app Taaltik (verzonnen) leert je een taal en telt je reeks: het aantal dagen achter elkaar dat je geoefend hebt. Taaltik stuurt Noor: je reeks van 12 dagen is bijna weg, nog 2 uur. Bovenaan staat steeds één reactie van Noor. Bedenk in welke van de drie groepen hij hoort en klik dan op **Volgende**. Dan staat de kaart in zijn groep en komt de volgende.",
+    "intro": "Een ontwerpkeuze heeft effect op wat je denkt, wat je doet en wat je voelt. De taalapp Taaltik stuurt Noor: je reeks van 12 dagen achter elkaar oefenen is bijna weg, nog 2 uur. Bedenk bij elke reactie bovenaan in welke groep hij hoort en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Melding",
@@ -49,7 +49,7 @@
     "dia": 10,
     "slug": "een-keten-van-effecten",
     "titel": "Een keten van effecten",
-    "intro": "Eén ontwerpkeuze kan een hele keten van effecten in gang zetten: eerst denk je iets, dan voel je iets, dan doe je iets. Bovenaan staat de ontwerpkeuze: een melding van Taaltik, een app waarmee je een taal oefent en een reeks bijhoudt (het aantal dagen achter elkaar dat je geoefend hebt). Daaronder komen met **Volgende** de effecten, een voor een, elk met een soort: denken, doen of voelen. Elk effect volgt uit het vorige.",
+    "intro": "Eén ontwerpkeuze kan een keten van effecten in gang zetten: eerst denk je iets, dan voel je iets, dan doe je iets. Bovenaan staat een melding van de taalapp Taaltik over je reeks van dagen achter elkaar oefenen. Met **Volgende** komen de effecten een voor een, elk met een soort: denken, doen of voelen.",
     "begrippen": [
       {
         "term": "Melding",

@@ -20,9 +20,9 @@ De negen reacties van slide 5, ingedeeld:
 | Ik snap dat mijn reeks weg is als ik niet speel | Ik doe snel nog één oefening | Ik word een beetje gestrest |
 | Ik onthoud dat ik elke dag moet oefenen | Ik zet een wekker voor morgen | Ik heb zin om mijn reeks te houden |
 
-## Opdracht 2 (T1)
+## Opdracht 2
 
-Voorbeeldantwoord (eigen woorden zijn goed, als de soort klopt):
+**a.** (T1) Voorbeeldantwoord. Eigen woorden zijn goed, als de soort klopt.
 
 | Soort | Voorbeeld |
 | --- | --- |
@@ -30,9 +30,11 @@ Voorbeeldantwoord (eigen woorden zijn goed, als de soort klopt):
 | Voelen | Ik ben trots en wil de reeks niet kwijt. |
 | Doen | Ik oefen morgen weer, ook als ik weinig tijd heb. |
 
-Pijlen: denken naar voelen naar doen. Wie wil, tekent ook een pijl terug van doen naar voelen (trots na de oefening). Een leerling mag een andere volgorde vinden, als hij die uitlegt.
+**b.** Pijlen: denken naar voelen naar doen. Wie wil, tekent ook een pijl terug van doen naar voelen (trots na de oefening). Een leerling mag een andere volgorde vinden, als hij die uitlegt.
 
-## Opdracht 3 (T1)
+## Opdracht 3
+
+(T1)
 
 | Effect | Soort | Waarom |
 | --- | --- | --- |
@@ -46,9 +48,9 @@ Pijlen: denken naar voelen naar doen. Wie wil, tekent ook een pijl terug van doe
 | h | doen | De camera ziet dat je opnieuw kijkt |
 | i | denken | Je onthoudt iets |
 
-Tel: drie van elke soort. Wie er veel mist, laat het de camera-toets op de kaart opnieuw doen.
+Tel: drie van elke soort. Wie er veel mist, doet de camera-toets uit het kader opnieuw.
 
-## Opdracht 4 (vwo)
+## Opdracht 4
 
 **a.** (T2) Voorbeeld: denken (ik snap dat ik mijn reeks kwijtraak) naar voelen (ik schrik en word gestrest) naar doen (ik open de app) naar voelen (ik ben opgelucht). Ook goed: een andere volgorde of een kortere keten, met uitleg.
 
@@ -56,13 +58,13 @@ Tel: drie van elke soort. Wie er veel mist, laat het de camera-toets op de kaart
 
 **c.** (I) Een effect is wat het ontwerp met een persoon doet. Dat verschilt per persoon, dus een ontwerper kan het alleen verwachten en niet garanderen. Bijvoorbeeld: Noor schrikt, Sam haalt zijn schouders op.
 
-## Opdracht 5 (huiswerk) (T2)
+## Opdracht 5
 
-Eigen antwoorden. Controleer per ontwerpkeuze:
+(T2) Eigen antwoorden. Controleer:
 
 - Is het een keuze die de ontwerper kan veranderen?
-- Past elke zin in de gekozen soort? (camera-toets)
-- Staat er bij "daardoor" een volgorde met minstens één pijl?
+- a: past elke zin in de gekozen soort? (camera-toets)
+- b: staat er bij "daardoor" een volgorde met minstens één pijl?
 
 ## Opdracht 6
 
@@ -84,9 +86,9 @@ Veelgemaakte foute antwoorden: twee effecten van dezelfde soort ("Ik schrik en i
 
 Veelgemaakte foute antwoorden: een keuze zonder verwacht effect; een verwachting zonder soort; een gevoel noemen ("blij") terwijl het gedrag langer lezen is; "de gebruiker leest langer" als zekerheid, zonder "ik verwacht".
 
-**4.** Wat de leerling nog niet snapt. Sorteer op vraag 2. Geen label: dit is geen toetsvraag.
+**4.** Eigen antwoord, zonder label.
 
-## Antwoorden op de controlemomenten
+## Bij de slides
 
 | Moment | Goed | Opmerking |
 | --- | --- | --- |

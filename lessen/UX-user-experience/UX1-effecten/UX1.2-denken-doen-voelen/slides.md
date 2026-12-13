@@ -42,7 +42,7 @@ layout: statement
 Melding van Taaltik, een taalapp. Schrijf drie zinnen op: wat doet dit met jou?
 
 <!--
-ONTDEKKEN (0:04 tot 0:06). Taaltik is een verzonnen taalapp; de melding is: "Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."
+ONTDEKKEN (0:04 tot 0:06). Taaltik is een taalapp; de melding is: "Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."
 Iedereen schrijft in twee minuten drie losse zinnen op, over zichzelf, zo eerlijk mogelijk (werkblad opdracht 1). Ik geef geen voorbeelden en zeg niet welke soorten er zijn.
 Ik loop rond en kijk of de zinnen ongeveer drie soorten zijn. Dat laat ik nu nog in het midden.
 -->
@@ -71,7 +71,7 @@ clicks: 11
 <EffectKaarten />
 
 <!--
-ONTDEKKEN (0:09 tot 0:13). Negen reacties van een verzonnen klas op dezelfde melding. De klas voorspelt de groep vóór elke volgende klik.
+ONTDEKKEN (0:09 tot 0:13). Negen reacties van een klas op dezelfde melding. De klas voorspelt de groep vóór elke volgende klik.
 Bij klik 1 verschijnt de eerste kaart en vraag ik: "Welke groep?" Bij klik 2 gaat de kaart in zijn groep en verschijnt de volgende. De eerste drie kaarten doe ik met een voorspelling, de rest gaat sneller. Ik zeg waarop de klas let: het werkwoord in de reactie (snap, schrik, open). Een leerling verklaart waarom de kaart in die groep hoort.
 Na klik 10 staan alle negen in drie groepen. Vraag: "Komen jullie groepjes hierop uit? Welke namen hadden jullie?"
 Bij klik 11 krijgen de groepen de namen Denken, Doen en Voelen. Ik vergelijk die met de namen die ik net op het bord zette.
@@ -208,7 +208,7 @@ clicks: 3
 />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:29). Wij doen. Woordje is een verzonnen oefenapp.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:29). Wij doen. Woordje is een oefenapp.
 Voordat ik klik, schrijft iedereen op het wisbordje één effect van de keuze en de soort, bijvoorbeeld "Denken: ik tel mijn dagen". Daarna gaan de bordjes omhoog. Ik kies twee antwoorden van verschillende soorten.
 Klik 1, 2 en 3 geven het voorbeeld. De klas let op de zin bij elke soort; een leerling verklaart welk effect uit welk volgt. Het gaat er niet om dat de zin hetzelfde is, maar dat de soort bij de zin past.
 Zet iemand een soort bij de verkeerde zin, dan pas ik de camera-toets toe. Schrijft iemand een oordeel ("leuk"), dan vraag ik: "Wat voel je dan?"
@@ -237,7 +237,7 @@ Ik laat ze pas zelfstandig werken als controle 2, 3, 4 en 5 goed gingen.
 
 - Havo 3 en 6, vwo 3 en 4
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5
 
 <Timer :minuten="15" />
@@ -245,7 +245,7 @@ Ik laat ze pas zelfstandig werken als controle 2, 3, 4 en 5 goed gingen.
 <!--
 ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen.
 Havo: opdracht 3 (6 minuten) en opdracht 6 (5 minuten). Vwo: opdracht 3 (5 minuten) en opdracht 4 (7 minuten). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Tijdens het rondlopen vraag ik bij opdracht 3 "Hoe controleer je dat?" en bij opdracht 4 en 6 "Wat is je volgende stap?".
 -->
 
