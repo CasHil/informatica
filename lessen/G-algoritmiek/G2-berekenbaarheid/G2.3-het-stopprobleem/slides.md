@@ -32,7 +32,7 @@ clicks: 1
 <Keuze :opties="['Hij stopt na drie stappen', 'Hij stopt nooit', 'Hij loopt vast', 'Hij schrijft een 1']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit G2.2, opdracht 3c: een machine met een foute laatste regel. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit G2.2, opdracht 4: een machine met een foute laatste regel. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik.
 Goed: B. Na de 1 van 101 komt een leeg vakje. De derde regel zegt: laat leeg, ga naar rechts, blijf in q0. Dat herhaalt zich eindeloos. De machine stopt nooit.
 Wie A kiest, denkt dat het einde van het getal het einde van de machine is. Wie C kiest, ziet niet dat er wel een regel is (de derde). Wie D kiest, verwart dit met plus één.
 Vervolgvraag: "Is dit vastlopen?" Nee: bij vastlopen is er geen regel. Hier is er steeds een regel. Dat is het verschil, en dat hebben we vandaag nodig.
@@ -203,7 +203,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:19 tot 0:20), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: A. stopt zegt True: p stopt. Dan voert dwars de lus uit (`while True`) en gaat eeuwig door.
-Wie B kiest, leest het programma verkeerd: bij True komt de lus. Wie C kiest, haalt vastlopen en eeuwig doorgaan door elkaar (G2.2, opdracht 3c). Wie D kiest, ziet niet dat dit uit het programma volgt.
+Wie B kiest, leest het programma verkeerd: bij True komt de lus. Wie C kiest, haalt vastlopen en eeuwig doorgaan door elkaar (G2.2, opdracht 4). Wie D kiest, ziet niet dat dit uit het programma volgt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en lees ik de twee bijschriften nog eens, met een voorbeeld p erbij.
 -->
 
@@ -308,14 +308,14 @@ Ik ga door als ongeveer 80% rij 2 en 3 goed heeft. Anders ga ik terug naar slide
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3, 4
-- Vwo: opdracht 2, 3, 5
+- Havo: opdracht 3, 4 en 5
+- Vwo: opdracht 3, 4 en 6
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Begin aan opdracht 7.
 
 </div>
 
@@ -323,12 +323,12 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 4 en 5 goed gingen.
-Opdracht 1 (sorteren) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 2.
-Tijdsindeling, 12 minuten met opstarten: havo opdracht 2 vier minuten, opdracht 3 vier minuten, opdracht 4 drie minuten. Vwo: opdracht 2 drie minuten, opdracht 3 drie minuten, opdracht 5 vijf minuten. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 6).
+Opdracht 2 (makkelijk, te traag of onmogelijk) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 3.
+Tijdsindeling, 12 minuten met opstarten: havo opdracht 3 vier minuten, opdracht 4 vier minuten, opdracht 5 drie minuten. Vwo: opdracht 3 drie minuten, opdracht 4 drie minuten, opdracht 6 vijf minuten. Alles op papier.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Welke aanname maak je hier?".
-Wat niet af is, is huiswerk (zie lesplan). Opdracht 6 (Python) is huiswerk en heeft een computer nodig.
-Gingen controle 4 en 5 slecht, dan doe ik opdracht 3 nog een keer klassikaal. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2.
+Wat niet af is, is huiswerk (zie lesplan). Opdracht 7 (Python) is huiswerk en heeft een computer nodig.
+Gingen controle 4 en 5 slecht, dan doe ik opdracht 4 nog een keer klassikaal. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3.
 -->
 
 ---
