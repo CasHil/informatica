@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Terugkijken op een gebruikerstest van het verzonnen programma Kluslijst (Daan en Yara, tester Ria).
+ * Terugkijken op een gebruikerstest van het programma Kluslijst (Daan en Yara, tester Ria).
  * Links het scherm van het programma, rechts wat Ria zegt. Per klik één stap erbij.
  * Op de laatste klik staan de vijf momenten waarop Ria vastliep onder elkaar, genummerd.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 10` op de slide.
