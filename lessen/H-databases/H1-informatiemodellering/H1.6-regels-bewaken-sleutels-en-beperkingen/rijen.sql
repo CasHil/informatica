@@ -1,5 +1,5 @@
 -- De rijen die je nog niet zelf hebt getypt: leden 4 en 5, alle boeken en alle uitleningen.
--- Maak eerst de tabellen boeken en uitleningen (opdracht 4). Je hebt klassen en leden 1 tot en met 3 al gevuld.
+-- Maak eerst de tabellen boeken en uitleningen (werkblad opdracht 4). Je hebt klassen en leden 1 tot en met 3 al gevuld.
 -- De volgorde staat vast: wat naar niets wijst (boeken) eerst, dan de leden, dan de uitleningen.
 INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, 'De Gouden Kaart', 'Mila Vos');
 INSERT INTO boeken (boek_id, titel, schrijver) VALUES (2, 'Nachtvlucht', 'Joris Kok');

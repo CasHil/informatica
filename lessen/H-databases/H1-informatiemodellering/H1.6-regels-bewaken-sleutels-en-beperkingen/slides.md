@@ -16,7 +16,6 @@ Les H1.6. Vorige les: H1.5 (een database bouwen met SQL). Volgende les: H2.1 (ni
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de map met bouw.py (de versie van deze les, die verwijzingen aanzet), rijen.sql en bieb_zonder_regels.sql. Verder het werkblad H1.6, wisbordjes en exit-tickets.
 Ik test bouw.py op één computer: `python3 bouw.py`. Ik gebruik niet de bouw.py van H1.5, want die controleert geen verwijzingen.
 Heeft een leerling de H1.5-database niet meer, dan typt die `@bieb_zonder_regels.sql`.
-Alle namen, titels en gegevens zijn verzonnen.
 -->
 
 ---
@@ -124,7 +123,7 @@ UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: NOT NULL achter het type. Bij kl
 Klik 1: CREATE TABLE met `naam TEXT NOT NULL`. De tabel is gemaakt. Klik 2: INSERT met NULL (leeg) als naam: de database weigert: NOT NULL constraint failed: leden.naam. Klik 3: met een naam gaat het goed.
 Ik zeg: "NULL is het woord voor leeg: er staat niets, geen tekst en geen getal. Dat is iets anders dan een lege tekst."
 Laat je de kolom in de INSERT weg, dan is die ook leeg en weigert de database de rij.
-Standaardwaarden (DEFAULT) komen er bewust niet bij. Een eigenaardigheid van SQLite hoort bij de vwo-opdracht: een TEXT PRIMARY KEY accepteert toch NULL (opdracht 6a). Daarom staat in klassen NOT NULL achter klas.
+Standaardwaarden (DEFAULT) komen er bewust niet bij. Een eigenaardigheid van SQLite hoort bij de vwo-opdracht: een TEXT PRIMARY KEY accepteert toch NULL (opdracht 6a en 6b). Daarom staat in klassen NOT NULL achter klas.
 -->
 
 ---
@@ -267,7 +266,7 @@ Heeft minder dan 80% het goed, dan zet ik de drie meldingen naast elkaar op het 
 4. Voeg rijen toe, eerst de klassen
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, wij doen) en 3 (leden, jij doet). Computers aan.
+BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): de klas start bouw.py, in de versie van deze les. `nieuw` gooit de H1.5-database weg.
 Regel 2 (wij doen, 2 minuten): ik typ en zeg hardop mee wat ik typ: CREATE TABLE klassen (klas TEXT NOT NULL PRIMARY KEY, mentor TEXT NOT NULL); En twee INSERTs: 4H Jansen en 4V De Wit. Daarna `tabellen`.
 Regel 3 (jij doet, 3 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna drie rijen uit het werkblad (Sam 4H, Noor 4V, Daan 4H). Eén ervan is fout, zodat de klas de weigering leest.
@@ -279,14 +278,14 @@ Is minder dan 80% van de leerlingen na 3 minuten bij `leden`? Dan laat ik regel 
 
 # Nu jij: bouw de rest van de bieb
 
-- Havo: 4 en 5
-- Vwo: 4, 5 en 6
+- Havo: 4, 5a en 5b
+- Vwo: 4, 5a, 5b, 6a en 6b
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Lees de melding, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Een fout? Lees de melding. Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Opdracht 7. Ik kijk mee.
 
 </div>
 
@@ -294,11 +293,11 @@ Een fout? Lees de melding. Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen `leden` hebben. Lukt dat niet, dan gaan we eerst samen verder.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5c en 7 doe je thuis) en klaar (opdracht 7).
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de melding lezen, dan de buur, dan ik) en klaar (opdracht 7).
 Wie bij controle 1 tot 4 een fout antwoord had, werkt eerst met mij aan opdracht 4a.
-Tijd: havo opdracht 4 (boeken en uitleningen, 2 CREATE TABLEs) in 5 minuten, opdracht 5 (@rijen.sql en testen) in 4. Vwo opdracht 4 in 4, 5 in 3, 6 (UNIQUE, TEXT PRIMARY KEY) in 2 en daarna als huiswerk.
+Tijd: havo opdracht 4 (boeken en uitleningen, 2 CREATE TABLEs) in 5 minuten, opdracht 5 (@rijen.sql en testen) in 4. Vwo opdracht 4 in 4, 5 in 3, 6a en 6b (TEXT PRIMARY KEY) in 2; de rest van opdracht 6 is huiswerk.
 Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden en vraag "Hoe controleer je dat de regel werkt?" of "Wat is je volgende stap?".
-Wat niet af is, en opdracht 7, is huiswerk.
+Huiswerk: havo opdracht 5c, 5d en 7, vwo opdracht 5c, 5d, 6c tot en met 6f en 7.
 -->
 
 ---
