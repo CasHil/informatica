@@ -1,6 +1,6 @@
 # Antwoorden K4.1: Van telefoon tot supercomputer
 
-Alle getallen met het model zijn nagerekend in Python (tijd = 100 / klok × ((1 − p) + p / kernen), vermogen = 0,25 × kernen × klok³). De feitenkaart en de transistortellingen zijn afgerond en moeten nog worden nagekeken (zie Materiaal in het lesplan).
+Alle getallen met het model zijn nagerekend in Python (tijd = 100 / klok × ((1 − p) + p / kernen), vermogen = 0,25 × kernen × klok³). De feitenkaart en de transistortellingen zijn afgerond. Controleer ze vóór de les met de bronnen onder Materiaal in het lesplan.
 
 ## Opdracht 1
 

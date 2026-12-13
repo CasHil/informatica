@@ -5,8 +5,8 @@
 :root { --vk-ease: cubic-bezier(0.32, 0.72, 0, 1); }
 
 .vk { position: relative; touch-action: manipulation; }
-.vk-speler { position: relative; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px #e6dec9, 0 18px 48px -24px rgb(31 29 82 / 0.35); overflow: hidden; }
-.vk-podium { position: relative; width: 100%; overflow: hidden; overscroll-behavior-x: contain; background: var(--c-cream); }
+.vk-speler { position: relative; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px #e6dec9, 0 18px 48px -24px rgb(31 29 82 / 0.35); overflow: hidden; overflow: clip; }
+.vk-podium { position: relative; width: 100%; overflow: hidden; overflow: clip; overscroll-behavior-x: contain; background: var(--c-cream); }
 .vk-dia.slidev-layout { position: absolute; top: 0; left: 0; width: 960px; height: auto; min-height: 120px; padding: 28px 40px 32px; transform-origin: top left; box-sizing: border-box; container: dia / inline-size; }
 /* On a phone the stage is narrower than a slide (see Verkenner.vue); components can adapt with
    @container dia (max-width: 700px) { … }. In the deck the slide is always wide, so those rules never apply there. */

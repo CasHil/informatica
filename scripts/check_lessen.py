@@ -184,7 +184,7 @@ INTERN_RE = re.compile(
 
 def check_intern(folder: Path, bad):
     teksten = []
-    for name in ("lesplan.md", "werkblad.md"):
+    for name in ("lesplan.md", "werkblad.md", "antwoorden.md"):  # answers are on the site too
         f = folder / name
         if f.is_file():
             in_code = False
@@ -203,12 +203,14 @@ def check_intern(folder: Path, bad):
     if verk.is_file():
         teksten += [("verkennen.json", i, r) for i, r in enumerate(verk.read_text(encoding="utf-8").splitlines(), 1)
                     if not re.match(r'\s*"(component|slug|dia|props|stappen|stappenMax)"', r)]
+    # A file name the worksheet itself uses (E1.8: stijl.css in an HTTP example) is lesson content.
+    werkblad = (folder / "werkblad.md").read_text(encoding="utf-8") if (folder / "werkblad.md").is_file() else ""
     for name, i, regel in teksten:
         if regel.startswith("| **Gemaakt door**"):
             continue
         zichtbaar = re.sub(r"\]\([^)]*\)", "]", regel)  # link targets
         zichtbaar = re.sub(r"https?://\S+", "", zichtbaar)
-        m = INTERN_RE.search(zichtbaar)
+        m = next((m for m in INTERN_RE.finditer(zichtbaar) if not (name == "antwoorden.md" and "." in m.group(0) and m.group(0) in werkblad)), None)
         if m:
             bad(f"{name}:{i}: interne verwijzing '{m.group(0)}' (leerling en docent zien de repository niet)")
 

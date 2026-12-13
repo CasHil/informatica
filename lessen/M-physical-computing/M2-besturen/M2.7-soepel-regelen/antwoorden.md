@@ -1,6 +1,6 @@
 # Antwoorden M2.7: Soepel regelen
 
-Alle getallen komen uit `materiaal/regelaar.py` (KP gezet zoals bij de opdracht, 60 minuten).
+Alle getallen komen uit `regelaar.py` (KP gezet zoals bij de opdracht, 60 minuten).
 
 ## Opdracht 1
 
@@ -86,7 +86,7 @@ Niet op een echte micro:bit geprobeerd (nakijken); op de computer met `sim_micro
 2. (I) Doel 2. Op het doel is de afwijking 0, dus vraagt de regelaar 0 procent; de kamer verliest warmte, dus de temperatuur zakt weer. Er blijft een afwijking nodig om vermogen te krijgen. Veelgemaakt fout antwoord: "de verwarming is te zwak" of "er zit een fout in het programma".
 3. (T2) Doel 3. De blijvende afwijking wordt kleiner, maar de kamer schiet verder door en de regeling lijkt meer op aan/uit. Veelgemaakt fout antwoord: alleen "nauwkeuriger", zonder het doorschieten.
 
-## Wisbordvragen in het deck
+## Wisbordvragen in de dia's
 
 | Moment | Vraag | Goed |
 | --- | --- | --- |

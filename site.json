@@ -1,7 +1,7 @@
 {
   "titel": "Informatica havo/vwo",
   "domein": "https://informatica.cashil.dev",
-  "antwoorden": false,
+  "antwoorden": true,
   "nakijken": "markeer",
   "licentie": {
     "naam": "CC BY-NC-SA 4.0",

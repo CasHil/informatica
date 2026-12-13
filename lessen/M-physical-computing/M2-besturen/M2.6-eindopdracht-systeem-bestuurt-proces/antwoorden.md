@@ -1,6 +1,6 @@
 # Antwoorden M2.6: Eindopdracht, een systeem dat een proces bestuurt
 
-Hier staat alles wat je nodig hebt om de eindopdracht te beoordelen. Alle uitkomsten komen uit `materiaal/draai_scenarios.py` met de uitwerkingen van M2.5 (opnieuw gedraaid op 13 december 2026).
+Hier staat alles wat je nodig hebt om de eindopdracht te beoordelen. Alle uitkomsten komen uit `draai_scenarios.py` met de uitwerkingen van M2.5 (gedraaid op 13 december 2026).
 
 1. [De uitkomsten van de toets](#de-uitkomsten-van-de-toets) en wat leerlingen vaak tegenkomen
 2. [De controlemomenten en het exit-ticket](#de-controlemomenten-en-het-exit-ticket)

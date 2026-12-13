@@ -1,6 +1,6 @@
 # Antwoorden M2.3: Op tijd reageren
 
-De uitkomsten van de simulatie komen uit `materiaal/slagboom_les.py`, `materiaal/scenarios.py` en `materiaal/sim_microbit.py` (opnieuw gedraaid op 13 december 2026). De uitvoer bestaat uit regels als `[  6000 ms] pin1: digitaal 1`, daarna `simulatie klaar` en een samenvatting: auto's doorgereden, botsingen, langste wachttijd en nog wachtend.
+De uitkomsten van de simulatie komen uit `slagboom_les.py`, `scenarios.py` en `sim_microbit.py` (gedraaid op 13 december 2026). De uitvoer bestaat uit regels als `[  6000 ms] pin1: digitaal 1`, daarna `simulatie klaar` en een samenvatting: auto's doorgereden, botsingen, langste wachttijd en nog wachtend.
 
 ## Opdracht 1
 

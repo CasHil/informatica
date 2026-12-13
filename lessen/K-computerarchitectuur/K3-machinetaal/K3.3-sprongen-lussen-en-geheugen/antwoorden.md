@@ -1,6 +1,6 @@
 # Antwoorden K3.3: Sprongen, lussen en het geheugen
 
-Alle uitkomsten zijn uitgerekend met `machine.py` uit deze map. Het productprogramma met `SPRING0`: 113, 1008, 314, 413, 112, 215, 412, 500, 0, met cel 12 tot en met 15 gelijk aan 0, 2, 1, 4.
+Alle uitkomsten zijn uitgerekend met `machine.py`, dat je bij deze les downloadt. Het productprogramma met `SPRING0`: 113, 1008, 314, 413, 112, 215, 412, 500, 0, met cel 12 tot en met 15 gelijk aan 0, 2, 1, 4.
 
 ## Opdracht 1
 

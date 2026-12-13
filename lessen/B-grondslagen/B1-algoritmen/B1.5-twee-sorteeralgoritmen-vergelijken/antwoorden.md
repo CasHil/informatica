@@ -1,6 +1,6 @@
 # Antwoorden B1.5: Twee sorteeralgoritmen vergelijken
 
-Alle getallen zijn nageteld met het programma `sorteertellen.py` uit deze map.
+Alle getallen zijn nageteld met het programma `sorteertellen.py` dat je bij deze les downloadt.
 
 ## Opdracht 1
 

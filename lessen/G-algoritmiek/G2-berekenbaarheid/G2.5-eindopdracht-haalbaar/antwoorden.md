@@ -1,6 +1,6 @@
 # Antwoorden G2.5: Eindopdracht, modelantwoorden en beoordelingsmodel
 
-Alle getallen zijn met Python 3 nagerekend. De tijden uit de meetkaart verschillen per computer; hieronder staan mijn getallen (zie de antwoorden van G2.4) en de ruimte die ik toesta.
+Alle getallen zijn met Python 3 nagerekend. De tijden uit de meetkaart verschillen per computer; hieronder staan de getallen uit de antwoorden van G2.4 en de ruimte die ik toesta.
 
 ## De controlemomenten
 
@@ -141,7 +141,7 @@ Eén regel per leerling, ingevuld bij mijlpaal 4 en bij het inleveren.
 
 ## De reserve-meetkaart
 
-Voor wie de eigen meetkaart mist. De kaart bevat mijn getallen; de leerling mag ze gebruiken voor casus 2.
+Voor wie de eigen meetkaart mist. De kaart bevat de getallen uit G2.4; de leerling mag ze gebruiken voor casus 2.
 
 **Spoor A (rondreis).** Regel 1: n = 10, tijd 1,7 s. Regel 2: de factor van 10 naar 11 steden is 10, van 11 naar 12 is 11, enzovoort (n voor de stap van n naar n + 1). Regel 3: grens van een minuut: 11 steden. Regel 4: 12 steden ongeveer 3 minuten. Regel 5: 16%, 3%, 23% (9 steden, zaad 2, 6 en 7). Regel 6: gemiddeld 14%, slechtste 23%. Regel 7: goed genoeg voor bezorgen. Regel 8: alleen 9 steden en drie kaarten gemeten.
 
@@ -155,7 +155,7 @@ Dezelfde afspraken als bij het eigen programma (D1.22 tot en met D1.25), korter.
 2. Je advies is je eigen tekst. Een getal uit je meetkaart noem je als zodanig; een zin van iemand anders neem je niet over.
 3. Je moet elk getal en elke keuze in je advies kunnen uitleggen. Wat je niet kunt uitleggen, telt niet mee.
 
-**Wat de opzet al voorkomt.** De getallen verschillen per computer en per spoor: een advies met precies mijn getallen valt op. De zin over wat niet zeker is, moet over de eigen meting gaan; algemene zinnen ("misschien is het anders") zijn niveau 1. En mijlpaal 4 is een vraag in de les.
+**Wat de opzet al voorkomt.** De getallen verschillen per computer en per spoor: een advies met precies de getallen uit deze antwoorden valt op. De zin over wat niet zeker is, moet over de eigen meting gaan; algemene zinnen ("misschien is het anders") zijn niveau 1. En mijlpaal 4 is een vraag in de les.
 
 **Signalen (reden voor een vraag, geen bewijs).** Het advies gebruikt woorden en bewijzen die we niet hebben gehad; de getallen kloppen niet met de meetkaart; de zin "niet zeker" is algemeen en geen enkele keer over de eigen kaart; twee adviezen zijn gelijk tot de komma.
 

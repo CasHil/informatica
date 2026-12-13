@@ -1,6 +1,6 @@
 # Antwoorden C5.6: Gegevens als bestand
 
-Alle code is uitgevoerd met Python 3 op de bestanden in deze map (`maak_bestanden.py` maakt ze uit `schooldb.sql`). Grootte van de bestanden met alle acht leerlingen: `leerlingen.csv` 175 bytes, `leerlingen.json` 805, `leerlingen.xml` 1235.
+Alle code is uitgevoerd met Python 3 op de bestanden bij deze les (`maak_bestanden.py` maakt ze uit `schooldb.sql`). Grootte van de bestanden met alle acht leerlingen: `leerlingen.csv` 175 bytes, `leerlingen.json` 805, `leerlingen.xml` 1235.
 
 ## Opdracht 1
 

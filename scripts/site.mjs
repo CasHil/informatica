@@ -272,7 +272,7 @@ ${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : 
 <script>${TABS}</script>
 ${kopExtra}</head>
 <body class="${klasse}">
-<header class="kop"><a class="merk" href="/">Informatica</a><a class="thuis" href="${PORTFOLIO}" hreflang="nl">Portfolio</a></header>
+<header class="kop"><a class="merk" href="/"><span class="merk-teken" aria-hidden="true"></span>Informatica</a><nav class="kop-nav" aria-label="Site"><a href="/visualisaties/">Zelf proberen</a><a class="kop-breed" href="/lesmodel/">Lesmodel</a><a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio</a></nav></header>
 <main>
 ${inhoud}
 </main>
@@ -396,7 +396,9 @@ function lesPaginas(les) {
       ? `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>` : ''
     const bestanden = sleutel === 'lesplan' && extra.length
       ? `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${extra.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>` : ''
-    return [sleutel, `${melding}
+    const rtti = sleutel === 'antwoorden' && /\((R|T1|T2|I)\)/.test(tekst)
+      ? '<p class="melding">Achter elke opdracht staat het niveau (RTTI): <b>R</b> reproductie, <b>T1</b> toepassen zoals geoefend, <b>T2</b> toepassen in een nieuwe situatie, <b>I</b> inzicht.</p>' : ''
+    return [sleutel, `${melding}${rtti}
 <article class="tekst ${sleutel}-tekst">
 ${opmaak[sleutel] ? opmaak[sleutel](render(tekst, join(map, bestand), code)) : render(tekst, join(map, bestand), code)}
 </article>
@@ -500,9 +502,9 @@ function voorpagina() {
   })
   const inhoud = `<section class="paneel held">
 <h1>Informatica voor havo en vwo</h1>
-<p class="lead">${volgorde.length} lessen van 50 minuten, elk met dia's, een lesplan en een werkblad.</p>
-<form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><input id="les-zoek" type="search" placeholder="zoals sorteren of D1.5" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></form>
-<div class="acties">${visAlle.length ? `<a class="knop rand" href="/visualisaties/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
+<p class="lead">${volgorde.length} lessen van 50 minuten, elk met dia's, een lesplan, een werkblad${config.antwoorden ? ' en de antwoorden' : ''}.</p>
+<form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><span class="zoek-veld"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="les-zoek" type="search" placeholder="Onderwerp of code" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></span></form>
+<div class="ingangen">${visAlle.length ? `<a class="ingang" href="/visualisaties/"><span class="ingang-titel">Zelf proberen</span><span class="ingang-tekst">${visAlle.length} visualisaties om mee te spelen</span><span class="ingang-pijl" aria-hidden="true"></span></a>` : ''}<a class="ingang" href="/lesmodel/"><span class="ingang-titel">Zo werken de lessen</span><span class="ingang-tekst">Het lesmodel en waarom het werkt</span><span class="ingang-pijl" aria-hidden="true"></span></a></div>
 </section>
 <section id="zoek-uit" class="blok" hidden><h2>Gevonden</h2><p id="les-tel" class="onder" aria-live="polite"></p><ul class="lijst"></ul></section>
 <div id="domeinen">
@@ -869,7 +871,7 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.ker
 <p class="pad"><a href="/">Alle lessen</a></p>
 <h1>Zelf proberen</h1>
 </section>
-<div class="vis-zoek"><label for="vis-zoek">Zoek een onderwerp</label><input id="vis-zoek" type="search" placeholder="bijvoorbeeld binair zoeken, pixels of firewall" autocomplete="off"><p id="vis-geen" hidden>Niets gevonden. Probeer een ander woord.</p></div>
+<div class="vis-zoek"><label for="vis-zoek">Zoek een onderwerp</label><input id="vis-zoek" type="search" placeholder="Binair zoeken, pixels, firewall" autocomplete="off"><p id="vis-geen" hidden>Niets gevonden. Probeer een ander woord.</p></div>
 ${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><ul class="lijst">${drieD.map((v) => item(v, true)).join('')}</ul></section>` : ''}
 <section class="blok"><h2>Kernprogramma</h2>${groep('kern').map(domeinBlok).join('')}</section>
 <section class="blok"><h2>Keuzethema's</h2><h3>Groep 1</h3>${groep('keuze1').map(domeinBlok).join('')}<h3>Groep 2</h3>${groep('keuze2').map(domeinBlok).join('')}</section>

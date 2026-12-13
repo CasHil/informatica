@@ -327,13 +327,16 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="dl">
+    <div class="dl-links">
     <div ref="doek" class="dl-doek" :style="{ width: `${BREED}px`, height: `${HOOG}px` }">
       <span v-for="(l, i) in ASLABELS" :key="i" class="dl-as" :class="{ 'is-kop': l.kop }" :style="{ left: `${labels[i].x}px`, top: `${labels[i].y}px` }">{{ l.t }}</span>
       <span v-if="toonMin" class="dl-min" :style="{ left: `${minLabel.x}px`, top: `${minLabel.y}px` }">laagste punt</span>
       <p v-if="buiten" class="dl-buiten">buiten beeld</p>
-      <p class="dl-hulp">Sleep om te draaien. Klik op het landschap om de bol neer te zetten.</p>
+    </div>
+    <p class="dl-hulp">Sleep om te draaien · tik op het landschap om de bol neer te zetten</p>
     </div>
     <div class="dl-paneel">
+      <p class="dl-kopje">De lijn bij deze a en b</p>
       <svg :viewBox="`0 0 ${PW} ${PH}`" class="dl-plot" role="img" aria-label="De acht leerlingen en de lijn die bij de bol hoort">
         <line :x1="PL" :y1="dy(0)" :x2="PW - PR" :y2="dy(0)" class="dl-as-lijn" />
         <line :x1="PL" :y1="dy(0)" :x2="PL" :y2="dy(10)" class="dl-as-lijn" />
@@ -346,27 +349,30 @@ onBeforeUnmount(() => {
         <circle v-for="(x, i) in UREN" :key="i" :cx="dx(x)" :cy="dy(CIJFERS[i])" r="5" class="dl-punt" />
       </svg>
       <div class="dl-meting">
-        <span>a = <b>{{ nl(nu[0]) }}</b></span>
-        <span>b = <b>{{ nl(nu[1]) }}</b></span>
-        <span>fout = <b>{{ foutNu > 9999 ? 'enorm' : nl(foutNu) }}</b></span>
-        <span>stap <b>{{ Math.min(k, route.length - 1) }}</b></span>
-      </div>
-      <div class="dl-zelf">
-        <label>stapgrootte
-          <select v-model.number="eigen.mu" @click.stop @keydown.stop>
-            <option v-for="m in STAPGROOTTES" :key="m" :value="m">{{ String(m).replace('.', ',') }}</option>
-          </select>
-        </label>
-        <label class="dl-vink"><input v-model="eigen.vast" type="checkbox" @click.stop @keydown.stop> b vast</label>
-        <button class="les-knop" @click.stop="eigen.start = [nu[0], nu[1]]; laatRollen()">Laat rollen</button>
+        <span class="dl-fout">fout <b>{{ foutNu > 9999 ? 'enorm' : nl(foutNu) }}</b></span>
+        <span>a = <b>{{ nl(nu[0]) }}</b> · b = <b>{{ nl(nu[1]) }}</b> · stap <b>{{ Math.min(k, route.length - 1) }}</b></span>
       </div>
       <p class="dl-tekst">{{ tekst }}</p>
+      <fieldset class="dl-zelf" @click.stop @keydown.stop>
+        <legend>Zelf proberen</legend>
+        <div class="dl-rij">
+          <span class="dl-label" aria-hidden="true">Stapgrootte</span>
+          <div class="dl-keuze" role="group" aria-label="Stapgrootte">
+            <button v-for="m in STAPGROOTTES" :key="m" type="button" :aria-pressed="eigen.mu === m" @click="eigen.mu = m">{{ String(m).replace('.', ',') }}</button>
+          </div>
+        </div>
+        <div class="dl-rij">
+          <button type="button" class="dl-schakel" role="switch" :aria-checked="eigen.vast" @click="eigen.vast = !eigen.vast"><span aria-hidden="true" />b vast</button>
+          <button type="button" class="les-knop" @click="eigen.start = [nu[0], nu[1]]; laatRollen()">Laat rollen</button>
+        </div>
+      </fieldset>
     </div>
   </div>
 </template>
 
 <style>
 .dl { display: grid; grid-template-columns: 560px 1fr; gap: 22px; width: 882px; margin-top: 4px; align-items: start; }
+.dl-links { display: flex; flex-direction: column; gap: 6px; }
 .dl-doek { position: relative; width: 560px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #fffdf6 0%, var(--c-cream) 70%, #ebe3cf 100%); }
 .dl-doek canvas { display: block; cursor: grab; touch-action: none; }
 .dl-doek canvas:active { cursor: grabbing; }
@@ -375,32 +381,52 @@ onBeforeUnmount(() => {
 .dl-as.is-kop { font-size: 19px; font-weight: 900; font-style: italic; }
 .dl-min { position: absolute; transform: translate(-50%, -190%); font-size: 14px; font-weight: 700; color: var(--c-ink); background: rgb(255 255 255 / 0.85); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
 .dl-buiten { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); margin: 0; font-size: 18px; font-weight: 700; color: #d62828; background: rgb(255 255 255 / 0.85); padding: 2px 10px; border-radius: 8px; }
-.dl-hulp { position: absolute; left: 8px; bottom: 6px; margin: 0; background: rgb(251 247 236 / 0.85); padding: 0 6px; border-radius: 6px; font-size: 14px; color: var(--c-moss); pointer-events: none; }
+.slidev-layout p.dl-hulp { margin: 0; font-size: 14px; line-height: 1.3; color: var(--c-moss); text-align: center; }
 .dl-paneel { display: flex; flex-direction: column; gap: 10px; }
+.slidev-layout p.dl-kopje { margin: 0 0 -4px; font-size: 14px; font-weight: 700; color: var(--c-moss); }
 .dl-plot { width: 300px; height: 190px; background: #fffdf6; border-radius: var(--r-sm); }
 .dl-as-lijn { stroke: var(--c-ink); stroke-width: 1.5; }
 .dl-tik { font-size: 12px; fill: var(--c-moss); }
 .dl-rest { stroke: #d62828; stroke-width: 1.5; stroke-dasharray: 3 3; }
 .dl-lijn { stroke: var(--c-ink); stroke-width: 3; stroke-linecap: round; }
 .dl-punt { fill: var(--c-sunflower, #f2b705); stroke: var(--c-ink); stroke-width: 1.5; }
-.dl-meting { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; font-size: 17px; }
-.dl-meting b { font-family: var(--f-mono); }
-.dl-zelf { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 16px; }
-.dl-zelf select { font: inherit; font-size: 16px; margin-left: 4px; }
-.dl-vink { display: flex; align-items: center; gap: 4px; }
-.slidev-layout p.dl-tekst { margin: 0; font-size: 18px; line-height: 1.35; }
+.dl-meting { display: flex; flex-direction: column; gap: 0; font-size: 15px; color: var(--c-moss); font-variant-numeric: tabular-nums; }
+.dl-meting b { font-family: var(--f-mono); color: var(--c-ink); }
+.dl-meting .dl-fout { font-size: 22px; font-weight: 700; color: var(--c-ink); }
+.slidev-layout p.dl-tekst { margin: 0; font-size: 17px; line-height: 1.35; min-height: 4.05em; }
+.dl-zelf { margin: 0; padding: 10px 12px 12px; border: 0; border-radius: var(--r-sm); background: #f3eddd; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.dl-zelf legend { float: left; width: 100%; padding: 0; margin: 0 0 2px; font-size: 13px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--c-moss); }
+.dl-rij { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.dl-label { font-size: 15px; font-weight: 600; }
+.dl-keuze { display: inline-flex; padding: 3px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #e6dec9; }
+.dl-keuze button { font: 600 14px/1 var(--f-sans, inherit); font-variant-numeric: tabular-nums; min-height: 30px; padding: 0 9px; border: 0; border-radius: 999px; background: transparent; color: var(--c-ink); cursor: pointer; transition: background-color 150ms, color 150ms; }
+.dl-keuze button[aria-pressed=true] { background: var(--c-ink); color: #fbf7ec; }
+.dl-schakel { display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--f-sans, inherit); padding: 0; border: 0; background: none; color: var(--c-ink); cursor: pointer; min-height: 32px; }
+.dl-schakel span { position: relative; width: 36px; height: 22px; border-radius: 999px; background: #d6d3e8; transition: background-color 150ms; }
+.dl-schakel span::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(31 29 82 / 0.3); transition: transform 200ms cubic-bezier(0.32, 0.72, 0, 1); }
+.dl-schakel[aria-checked=true] span { background: var(--c-ink); }
+.dl-schakel[aria-checked=true] span::after { transform: translateX(14px); }
+.dl-zelf .les-knop { margin-left: auto; }
+.dl-keuze button:focus-visible, .dl-schakel:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
 @container dia (max-width: 700px) {
-  .dl { grid-template-columns: 1fr; width: 100%; gap: 12px; }
-  .dl-as, .dl-min, .dl-hulp { font-size: 16px; }
+  .dl { grid-template-columns: 1fr; width: 100%; gap: 14px; }
+  .dl-as, .dl-min { font-size: 16px; }
   .dl-as.is-kop { font-size: 19px; }
+  .slidev-layout p.dl-hulp, .slidev-layout p.dl-kopje { font-size: 17px; }
   .dl-plot { width: 100%; max-width: 400px; height: auto; }
-  .dl-tik { font-size: 16px; }
-  .dl-meting { font-size: 20px; }
-  .dl-zelf { font-size: 18px; gap: 10px 14px; }
-  .dl-zelf select { font-size: 18px; min-height: 38px; }
-  .dl-vink { gap: 10px; }
-  .dl-vink input { width: 34px; height: 34px; margin: 0; }
-  .dl-zelf .les-knop { min-height: 38px; }
-  .slidev-layout p.dl-tekst { font-size: 20px; }
+  .dl-tik { font-size: 15px; }
+  .dl-meting { font-size: 19px; }
+  .dl-meting .dl-fout { font-size: 28px; }
+  .slidev-layout p.dl-tekst { font-size: 20px; min-height: 0; }
+  .dl-zelf { padding: 14px 16px 16px; gap: 14px; }
+  .dl-zelf legend { font-size: 16px; }
+  .dl-label, .dl-schakel { font-size: 19px; }
+  .dl-keuze { width: 100%; }
+  .dl-keuze button { flex: 1; font-size: 18px; min-height: 48px; }
+  .dl-schakel { min-height: 48px; gap: 12px; }
+  .dl-schakel span { width: 48px; height: 28px; }
+  .dl-schakel span::after { width: 22px; height: 22px; }
+  .dl-schakel[aria-checked=true] span::after { transform: translateX(20px); }
+  .dl-zelf .les-knop { min-height: 48px; font-size: 19px; padding: 0 22px; }
 }
 </style>

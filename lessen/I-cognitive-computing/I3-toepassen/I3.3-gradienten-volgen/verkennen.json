@@ -197,7 +197,7 @@
     "component": "Dal3D",
     "slug": "dalen-met-twee-knoppen",
     "titel": "Dalen met twee knoppen",
-    "intro": "Een lijn heeft twee knoppen: **cijfer = a · uren + b**. Elke plek op de grond is een keuze voor a en b, en de hoogte is de fout van die lijn: zo wordt de fout een landschap. Ga met **Volgende** door het verhaal; klik daarna zelf op het landschap, kies een stapgrootte en klik op **Laat rollen**.",
+    "intro": "Hoe vind je de beste lijn als je **twee** getallen moet kiezen, a en b in **cijfer = a · uren + b**? Maak er een landschap van: elke plek op de grond is een keuze voor a en b, de hoogte is de fout van die lijn. Een bol rolt naar het laagste punt, en daar past de lijn het best. Klik op **Start** voor het verhaal en probeer het daarna zelf.",
     "begrippen": [
       {
         "term": "Fout",

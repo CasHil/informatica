@@ -1,6 +1,6 @@
 # Antwoorden M2.4: Practicum, het proces modelleren en de opstelling bouwen
 
-Alle getallen komen uit `materiaal/opstelling_test.py` met `materiaal/scenarios.py` en `materiaal/sim_microbit.py` (opnieuw gedraaid op 13 december 2026). De nagebootste wereld geeft bij dezelfde invoer altijd dezelfde uitvoer, ook met ruis.
+Alle getallen komen uit `opstelling_test.py` met `scenarios.py` en `sim_microbit.py` (gedraaid op 13 december 2026). De nagebootste wereld geeft bij dezelfde invoer altijd dezelfde uitvoer, ook met ruis.
 
 ## Het ingevulde blad per proces
 

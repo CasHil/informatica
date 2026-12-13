@@ -1,6 +1,6 @@
 # Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken
 
-Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer van de leerling (tijden) staat erbij met een bereik en de manier waarop je het nakijkt. Tijden hieronder zijn gemeten op mijn laptop (een drukke machine, dus iets grillig); de leerlingen zien andere getallen.
+Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer van de leerling (tijden) staat erbij met een bereik en de manier waarop je het nakijkt. Tijden hieronder zijn gemeten op één laptop (een drukke machine, dus iets grillig); de leerlingen zien andere getallen.
 
 ## De controlemomenten
 
@@ -16,7 +16,7 @@ Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer
 
 ## Stap 1: meten en voorspellen
 
-**Factor (1a en 1b).** Tijd gedeeld door de tijd erboven. Voorbeeld spoor A (mijn laptop): 8 steden 0,017 s, 9 steden 0,16 s (× 9,6), 10 steden 1,7 s (× 10,1). Voorbeeld spoor B: 14 voorwerpen 0,036 s, 16 voorwerpen 0,14 s (× 3,9), 18 voorwerpen 0,61 s (× 4,4). De leerling neemt de laatste factor. In de kleine rijen (tijden onder 0,01 s) is de factor erg grillig: wie daar mee rekent, krijgt een rare factor. Dat is een goed moment voor de vraag: "Welke meting vertrouw je het meest?" (de langste: daar is de meetfout het kleinst).
+**Factor (1a en 1b).** Tijd gedeeld door de tijd erboven. Voorbeeld spoor A (dezelfde laptop): 8 steden 0,017 s, 9 steden 0,16 s (× 9,6), 10 steden 1,7 s (× 10,1). Voorbeeld spoor B: 14 voorwerpen 0,036 s, 16 voorwerpen 0,14 s (× 3,9), 18 voorwerpen 0,61 s (× 4,4). De leerling neemt de laatste factor. In de kleine rijen (tijden onder 0,01 s) is de factor erg grillig: wie daar mee rekent, krijgt een rare factor. Dat is een goed moment voor de vraag: "Welke meting vertrouw je het meest?" (de langste: daar is de meetfout het kleinst).
 
 **Voorspellen (1c).** Spoor A, 10 steden: laatste factor ongeveer 10, dus 10 keer de tijd van 9 steden (1,6 s op mijn laptop). Spoor B, 20 voorwerpen: laatste factor 4,4, dus 0,61 × 4,4 = 2,7 s. **Meten en vergelijken (1d en 1e):** A 1,7 s, B 2,9 s. De voorspelling is bijna altijd iets te laag (een route of rugzak nakijken kost bij grotere n ook meer werk). Mijlpaal 1 is goed als de meting minder dan een factor twee van de voorspelling afwijkt.
 
@@ -24,13 +24,13 @@ Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer
 
 **2a en 2b, de grens van een minuut.** De leerling rekent door tot boven 60 seconden en neemt de n daarvoor.
 
-- Spoor A met mijn getallen: 10 steden 1,7 s; 11 steden 17 s (factor 10); 12 steden 187 s (factor 11). Grens: **11 steden**. Gemeten: 11 steden 21 s, ook binnen een minuut.
-- Spoor B met mijn getallen (factor 2 per voorwerp, vanaf 20 voorwerpen = 2,9 s): 21 voorwerpen 5,8 s; 22: 11,6 s; 23: 23,2 s; 24: 46,4 s; 25: 92,8 s. Grens: **24 voorwerpen**. Echt gemeten loopt de tijd iets sneller op (22 voorwerpen duurde 15 s, 24 voorwerpen duurt dan ongeveer 70 s). Daarom is de grens in de praktijk 23 of 24. Nakijken: een grens die één lager of hoger uitkomt dan mijn getal is goed, als de leerling de eigen tijden gebruikte.
+- Spoor A met deze getallen: 10 steden 1,7 s; 11 steden 17 s (factor 10); 12 steden 187 s (factor 11). Grens: **11 steden**. Gemeten: 11 steden 21 s, ook binnen een minuut.
+- Spoor B met deze getallen (factor 2 per voorwerp, vanaf 20 voorwerpen = 2,9 s): 21 voorwerpen 5,8 s; 22: 11,6 s; 23: 23,2 s; 24: 46,4 s; 25: 92,8 s. Grens: **24 voorwerpen**. Echt gemeten loopt de tijd iets sneller op (22 voorwerpen duurde 15 s, 24 voorwerpen duurt dan ongeveer 70 s). Daarom is de grens in de praktijk 23 of 24. Nakijken: een grens die één lager of hoger uitkomt dan het getal hier is goed, als de leerling de eigen tijden gebruikte.
 - Op een trage computer ligt de grens een of twee lager (spoor A: 10, spoor B: 22 of 23). Dat is het punt van de les: **de grens is van de computer, de groei niet.**
 
 **2c, het grote getal.** Spoor A, 15 steden: 1,7 s × 10 × 11 × 12 × 13 × 14 = 408 408 s, dat is ongeveer **4,7 dagen** (reken met de factor n voor elke stap van 10 naar 15: 10, 11, 12, 13, 14). Met meer realistische factoren (de gemeten factor loopt op) wordt het 5 tot 10 dagen. Spoor B, 40 voorwerpen: 0,61 s × 2²² = 2,6 miljoen s, ongeveer **30 dagen** (met de factor 4,4 per twee voorwerpen: ongeveer 85 dagen). Goed is: "een maand tot drie maanden", met de methode erbij.
 
-**2d tot en met 2f (vwo), de grens van een dag.** Met mijn getallen: spoor A start `tijd = 1.7`, `n = 10`: de lus stopt bij n = 15 met tijd = 408 408; de grens van een dag is **14 steden** (29 172 s, ongeveer 8 uur). Spoor B met `tijd = 0.61`, `n = 18` en `tijd * 2`: de lus stopt bij n = 36 met 159 908 s; de grens is **35 voorwerpen**. Met een computer 1000 keer zo snel (2f, de tijd gedeeld door 1000): spoor A grens **16 steden** (twee steden meer), spoor B grens **45 voorwerpen** (tien meer). De les voor vwo: bij een exponentiële of faculteitsgroei levert een veel snellere computer maar een paar extra voorwerpen op. Een goede leerling zegt: 1000 is ongeveer 2¹⁰, dus tien voorwerpen.
+**2d tot en met 2f (vwo), de grens van een dag.** Met deze getallen: spoor A start `tijd = 1.7`, `n = 10`: de lus stopt bij n = 15 met tijd = 408 408; de grens van een dag is **14 steden** (29 172 s, ongeveer 8 uur). Spoor B met `tijd = 0.61`, `n = 18` en `tijd * 2`: de lus stopt bij n = 36 met 159 908 s; de grens is **35 voorwerpen**. Met een computer 1000 keer zo snel (2f, de tijd gedeeld door 1000): spoor A grens **16 steden** (twee steden meer), spoor B grens **45 voorwerpen** (tien meer). De les voor vwo: bij een exponentiële of faculteitsgroei levert een veel snellere computer maar een paar extra voorwerpen op. Een goede leerling zegt: 1000 is ongeveer 2¹⁰, dus tien voorwerpen.
 
 ## Stap 3: de gulzige regel
 

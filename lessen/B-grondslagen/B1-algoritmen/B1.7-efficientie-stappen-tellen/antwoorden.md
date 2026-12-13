@@ -1,6 +1,6 @@
 # Antwoorden B1.7: Efficiëntie: stappen tellen
 
-Alle getallen zijn nagerekend met Python 3.13 (`verdubbelproef.py` uit deze map en een telversie van merge sort).
+Alle getallen zijn nagerekend met Python 3.13 (`verdubbelproef.py`, dat je bij deze les downloadt, en een telversie van merge sort).
 
 ## Opdracht 1
 

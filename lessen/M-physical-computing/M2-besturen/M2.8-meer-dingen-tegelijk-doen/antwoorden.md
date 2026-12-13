@@ -1,6 +1,6 @@
 # Antwoorden M2.8: Meer dingen tegelijk doen
 
-Alle getallen komen uit de rapporten van `materiaal/` (`sim_microbit.py` van M1.1 met `taken_wereld.py`, 7000 ms).
+Alle getallen komen uit de rapporten van de simulatie (`sim_microbit.py` van M1.1 met `taken_wereld.py`, 7000 ms).
 
 ## Opdracht 1
 
@@ -87,7 +87,7 @@ Niet op een echte micro:bit geprobeerd (nakijken). Verwachting:
 2. (T1) Doel 2. 600 is minstens 500, dus de lamp wisselt. `laatste_knipper` wordt 2600. Veelgemaakte foute antwoorden: `laatste_knipper` blijft 2000 (bijwerken vergeten) en de lamp wisselt niet.
 3. (T2) Doel 3. Onthoud wanneer de meting begon en zet de toestand op bezig. Kijk elke ronde of 800 ms voorbij zijn. Zo ja: lees de meting en zet de toestand terug op rust. Geen sleep(800). Veelgemaakt fout antwoord: een kortere `sleep` (bijvoorbeeld `sleep(100)`), waardoor de knop nog steeds blind is.
 
-## Wisbordvragen in het deck
+## Wisbordvragen in de dia's
 
 | Moment | Vraag | Goed |
 | --- | --- | --- |

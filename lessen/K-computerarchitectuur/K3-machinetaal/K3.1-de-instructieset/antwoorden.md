@@ -1,6 +1,6 @@
 # Antwoorden K3.1: De instructieset
 
-Alle getallen en programma's zijn nagerekend met een Python-versie van de machine (dezelfde regels als `motor.ts` in deze map).
+Alle getallen en programma's zijn nagerekend met een Python-versie van de machine uit de dia's, die dezelfde regels volgt.
 
 ## Opdracht 1
 

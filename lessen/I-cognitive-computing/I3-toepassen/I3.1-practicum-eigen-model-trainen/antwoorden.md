@@ -1,6 +1,6 @@
 # Antwoorden I3.1: Practicum, een eigen model trainen
 
-Alle uitvoer is gemeten met Python en de bestanden in de map `materiaal`: `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen). De tekeningen van leerlingen verschillen, dus hun scores ook.
+Alle uitvoer is gemeten met Python en de bestanden `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen). De tekeningen van leerlingen verschillen, dus hun scores ook.
 
 ## De oplossing van `voorspel` (stap 3, T1)
 
@@ -12,7 +12,7 @@ def voorspel(gewichten, bias, pixels):
     return 1 / (1 + math.exp(-som))
 ```
 
-Het hele werkende programma staat in [`materiaal/leer_compleet.py`](materiaal/leer_compleet.py). Zonder de lus (de leerlingversie) is `som` alleen de bias; het model geeft voor elke tekening hetzelfde getal terug. Op de zes startvoorbeelden scoort het dan 3 van 6 (50%), op `test_voorbeeld.txt` 6 van 12 (50%). Dat is wat je op het scherm ziet als `voorspel` nog niet klopt.
+Het hele werkende programma staat in [`leer_compleet.py`](materiaal/leer_compleet.py). Zonder de lus (de leerlingversie) is `som` alleen de bias; het model geeft voor elke tekening hetzelfde getal terug. Op de zes startvoorbeelden scoort het dan 3 van 6 (50%), op `test_voorbeeld.txt` 6 van 12 (50%). Dat is wat je op het scherm ziet als `voorspel` nog niet klopt.
 
 Veelgemaakte fouten:
 

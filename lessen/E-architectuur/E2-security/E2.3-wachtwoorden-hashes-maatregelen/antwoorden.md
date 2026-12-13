@@ -110,7 +110,7 @@ Uitvoer: `gevonden: welkom` (`c7052310ddf1`). `9871e0edd0ca` is `tulp7x`; dat st
 3. (T2, doel 3) Een back-up op een andere plek, fysieke laag. Veelgemaakte fout: "updates" of "firewall": die helpen bij fouten en pakketjes, niet bij verbrande hardware.
 4. Eigen antwoord, zonder label.
 
-## Controle van de moment-antwoorden in het deck
+## Controle van de moment-antwoorden in de dia's
 
 | Moment | Slide | Goed |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Antwoorden D1.25: Practicum eigen programma, afronden en beoordelen
 
-Dit bestand hoort bij de laatste les van het practicum en bij het nakijken. Het bevat:
+Deze antwoorden horen bij de laatste les van het practicum en bij het nakijken. Ze bevatten:
 
 1. [De eindbalans en het eindprogramma van de uitleenlijst](#de-eindbalans-van-de-uitleenlijst)
 2. [De controlemomenten, de demo en de tops en tips](#de-controlemomenten)

@@ -1,6 +1,6 @@
 # Antwoorden M2.5: Practicum, de besturing programmeren en testen
 
-Alle uitkomsten komen uit `materiaal/oplossing_*.py` met `sim_microbit.py` en `scenarios.py` uit M2.4 (opnieuw gedraaid op 13 december 2026). Dezelfde invoer geeft steeds dezelfde uitkomst.
+Alle uitkomsten komen uit de drie uitwerkingen hieronder met `sim_microbit.py` en `scenarios.py` uit M2.4 (gedraaid op 13 december 2026). Dezelfde invoer geeft steeds dezelfde uitkomst.
 
 ## Niveau per opdracht (RTTI)
 
@@ -15,7 +15,7 @@ Alle uitkomsten komen uit `materiaal/oplossing_*.py` met `sim_microbit.py` en `s
 
 ## De uitwerkingen
 
-De drie programma's staan in `materiaal/`: [oplossing_kamer.py](materiaal/oplossing_kamer.py), [oplossing_plantenbak.py](materiaal/oplossing_plantenbak.py) en [oplossing_slagboom.py](materiaal/oplossing_slagboom.py). Andere uitwerkingen met dezelfde werking zijn goed. De kamer, in het kort:
+De drie programma's: [oplossing_kamer.py](materiaal/oplossing_kamer.py), [oplossing_plantenbak.py](materiaal/oplossing_plantenbak.py) en [oplossing_slagboom.py](materiaal/oplossing_slagboom.py). Andere uitwerkingen met dezelfde werking zijn goed. De kamer, in het kort:
 
 ```python
 PER_GRAAD = 20      # ijking: sensorwaarde per graad

@@ -89,7 +89,7 @@ Bij sleutel 9 staat WE ZETTEN DE PRESENTATIE EEN DAG EERDER. De leerling ziet 25
 3. (T2, doel 3) Onleesbare tekens en dat je met een server praat; de eigenschap is vertrouwelijkheid, de laag is de logische laag (waar de pakketjes reizen). Veelgemaakt: "je wachtwoord" of "de pagina" (dat is HTTP, niet HTTPS), of "toepassingslaag" omdat het versleutelen daar gebeurt.
 4. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van E2.3.
 
-## Controle van de moment-antwoorden in het deck
+## Controle van de moment-antwoorden in de dia's
 
 | Moment | Slide | Goed |
 | --- | --- | --- |

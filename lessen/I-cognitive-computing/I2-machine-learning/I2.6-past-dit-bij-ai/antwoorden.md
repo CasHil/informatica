@@ -95,7 +95,7 @@ def percentage(besluiten, kolom, waarde):
 
 ## Opdracht 5
 
-Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). Nakijken: de voorbeelden en de datums, zie het lesplan.
+Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in: controleer de voorbeelden en de datums vóór de les met de bronnen in het lesplan.
 
 1. (T1) Spamfilter: **minimaal risico**.
 2. (T1) Chatbot van een webwinkel: **beperkt risico**; de klant moet weten dat hij met een machine praat.

@@ -8,7 +8,7 @@ Inhoud:
 4. [Eigen werk, plagiaat en hulp van een chatbot](#eigen-werk-plagiaat-en-hulp-van-een-chatbot)
 5. [Wisbordvragen en exit-ticket](#wisbordvragen-en-exit-ticket)
 
-Het planblad en het sjabloon staan op het [werkblad](werkblad.md). Alle getallen in het voorbeeldverslag zijn gemeten met Python en de bestanden in de map `materiaal`. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat is hier niet na te gaan.
+Het planblad en het sjabloon staan op het [werkblad](werkblad.md). Alle getallen in het voorbeeldverslag zijn gemeten met Python en de bestanden van de opdracht. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school.
 
 ## Het beoordelingsmodel
 
@@ -110,7 +110,7 @@ Op onze trainingsdata scoort het model 100%, maar dat zegt weinig. Op de testdat
 
 **Wat een beoordelaar hier ziet.** Onderdeel 1: 2 tot 3 (alternatief genoemd). 2: 2 (herkomst en wat ontbreekt staan er; de data bevat niet bewust moeilijke gevallen). 3: 2 (zekerheid en weet ik niet; de drempel is niet onderzocht). 4: 2 (eerlijke test, kleine set). 5: 2 tot 3 (verklaring met gewichten, meting met kleine set). 6: 2 (groep en grens genoemd; bewijs ontbreekt, dus niet 3). 7 en 8: volgens logboek en gesprek.
 
-De cijfers in dit voorbeeld zijn gemeten met `herken_bericht.py` en `model.py` uit de map `materiaal` (de score bij 10, 20, 40 en 80 woorden: 9, 9, 11 en 10 van 12).
+De cijfers in dit voorbeeld zijn gemeten met `herken_bericht.py` en `model.py` (de score bij 10, 20, 40 en 80 woorden: 9, 9, 11 en 10 van 12).
 
 ## Eigen werk, plagiaat en hulp van een chatbot
 

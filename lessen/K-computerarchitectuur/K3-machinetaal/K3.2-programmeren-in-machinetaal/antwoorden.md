@@ -1,6 +1,6 @@
 # Antwoorden K3.2: Programmeren in machinetaal
 
-Alle programma's zijn uitgevoerd met `machine.py` in deze map.
+Alle programma's zijn uitgevoerd met `machine.py`, dat je bij deze les downloadt.
 
 ## Opdracht 1
 

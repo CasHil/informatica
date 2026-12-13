@@ -88,7 +88,7 @@ Veelgemaakte fouten:
 
 Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij niet bij hoort": er is niets veranderd. Bij 2 "logische laag" omdat het om een server gaat: een server is hardware met software erop, en het water raakt de hardware.
 
-## Controle van de moment-antwoorden in het deck
+## Controle van de moment-antwoorden in de dia's
 
 | Moment | Slide | Goed |
 | --- | --- | --- |

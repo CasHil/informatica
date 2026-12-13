@@ -1,6 +1,6 @@
 # Antwoorden K4.2: Eindopdracht computerarchitectuur
 
-Alle schakelingen en programma's in dit bestand zijn uitgevoerd: de schakelingen met een Python-controle over alle rijen, de programma's met `machine.py` in deze map. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken.
+Alle schakelingen en programma's in deze antwoorden zijn uitgevoerd: de schakelingen met een Python-controle over alle rijen, de programma's met `machine.py`, dat je bij deze les downloadt. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken.
 
 ## Inhoud
 

@@ -4,7 +4,7 @@ Het voorbeeld: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de beheerder va
 
 ## De map (slide 4)
 
-(T1) Het programma start met C (`voorraad_nieuw2_def.py`); de tests zijn E (`test.py`). Dat kun je niet raden: alleen de maker weet het, en dat is de les. Opgeruimd: `README.md`, `voorraadhulp.py` en `test_voorraadhulp.py`, met in de README de regel `python voorraadhulp.py`.
+(T1) Het programma start met C (`voorraad_nieuw2_def.py`); de tests zijn E (`test.py`). Dat kun je niet raden: alleen de maker weet het, en dat is de les. Opgeruimd: een README, `voorraadhulp.py` en `test_voorraadhulp.py`, met in de README de regel `python voorraadhulp.py`.
 
 ## Opdracht 1 (voorbeeld)
 
