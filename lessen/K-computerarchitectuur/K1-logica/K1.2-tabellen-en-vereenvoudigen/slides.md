@@ -229,7 +229,7 @@ clicks: 3
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: er zijn meer regels, en elke regel bewijs je met een tabel. Deze heet opname: A AND (A OR B) is gelijk aan A.
 Eerst laat ik de klas voorspellen: "Wat denk je: komt er A uit?" Bij klik 1 en 2 verschijnen de kolommen, bij klik 3 kolom A. "Kolom 2 en 3 zijn gelijk: de regel klopt voor alle standen."
 Ik zeg: "Dit staat op de regelkaart, met nog een paar. Jullie hoeven ze niet te leren; je moet ze kunnen gebruiken en controleren."
-Is de tijd krap, dan sla ik deze slide over; opdracht 4a vraagt hetzelfde.
+Is de tijd krap, dan sla ik deze slide over; opdracht 4 vraagt hetzelfde.
 -->
 
 ---
@@ -250,7 +250,7 @@ Zet de korte formule op je wisbordje.
 BEGELEIDE INOEFENING (0:30 tot 0:34). Ik doe, wij doen, jij doet.
 Ik doe (1 min): eerste stap op het bord: "NOT voor een haakje, dus De Morgan: NOT A AND NOT NOT B."
 Wij doen (1 min): de klas zegt de volgende stap: NOT NOT B is B. Dus NOT A AND B.
-Jij doet (2 min): je controleert het antwoord alleen met een tabel (opdracht 3b). Dan klik ik en laten ze het wisbordje met de korte formule zien.
+Jij doet (2 min): iedereen controleert het antwoord alleen met de tabel van opdracht 3b. Dan klik ik en houden ze het wisbordje met de korte formule omhoog.
 -->
 
 ---
@@ -272,14 +272,14 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2, 4a en 5a
-- Vwo: 4b, 5a en 5b
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: 2, 4 en 6a
+- Vwo: 5, 6a en 6c
+- De eerste twee minuten werk je alleen
+- Vast? Regelkaart, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Opdracht 7. Ik kijk mee.
 
 </div>
 
@@ -287,10 +287,10 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
-Havo: opdracht 2 (4 minuten, acht rijen met drie kolommen), 4a (3 minuten), 5a (3 minuten). Vwo: 4b (5 minuten, acht rijen met vier kolommen), 5a (2 minuten), 5b (3 minuten).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer).
-Huiswerk: havo ongeveer 15 minuten (5b en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
+Havo: opdracht 2 (4 minuten, acht rijen met drie kolommen), 4 (3 minuten), 6a (3 minuten). Vwo: 5 (5 minuten, acht rijen met vier kolommen), 6a (2 minuten), 6c (3 minuten).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer).
+Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is).
 -->
 
 ---

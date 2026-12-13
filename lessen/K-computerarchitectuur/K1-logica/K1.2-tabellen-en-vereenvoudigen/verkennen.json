@@ -4,56 +4,56 @@
     "dia": 4,
     "slug": "gelijke-formules-herkennen",
     "titel": "Gelijke formules herkennen",
-    "intro": "Twee formules met bits zijn gelijk als ze voor elke stand van de ingangen dezelfde uitkomst geven, ook al zien ze er anders uit. Bovenaan staan zes formules, **a** tot en met **f**. Daaronder groeit een waarheidstabel met één kolom per formule. Klik op **Volgende** om de kolommen een voor een te zien en zoek welke kolommen precies hetzelfde zijn.",
+    "intro": "Bovenaan staan zes formules, **a** tot en met **f**. Klik op **Volgende** om hun kolommen een voor een te zien. Zoek welke kolommen precies hetzelfde zijn.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': 1 alleen als beide bits 1 zijn. OR betekent 'of': 1 als minstens één bit 1 is. NOT draait een bit om."
+        "uitleg": "AND: 1 alleen als beide bits 1 zijn. OR: 1 als minstens één bit 1 is. NOT draait een bit om."
       }
     ],
     "onderschriften": [
-      "De tabel heeft de vier standen van A en B (00, 01, 10 en 11). Bovenaan staat welke letter bij welke formule hoort. De kolommen komen daarna.",
-      "Kolom **a**, `NOT (A AND B)`: 1, 1, 1, 0. Alleen bij A = 1 en B = 1 is de AND waar, en NOT draait dat om.",
-      "Kolom **b**, `NOT A AND NOT B`: 1, 0, 0, 0. Beide bits moeten 0 zijn om een 1 te krijgen.",
-      "Kolom **c**, `A AND (A OR B)`: 0, 0, 1, 1. Dit is precies de kolom die A alleen zou geven.",
-      "Kolom **d**, `NOT A OR NOT B`: 1, 1, 1, 0. Die is hetzelfde als kolom **a**.",
-      "Kolom **e**, gewoon `A`: 0, 0, 1, 1. Die is hetzelfde als kolom **c**.",
-      "Kolom **f**, `NOT (A OR B)`: 1, 0, 0, 0. Die is hetzelfde als kolom **b**. Je ziet nu drie paren: a en d, b en f, c en e."
+      "De vier standen van A en B staan er. De kolommen komen hierna.",
+      "Kolom **a**, `NOT (A AND B)`: 1, 1, 1, 0.",
+      "Kolom **b**, `NOT A AND NOT B`: 1, 0, 0, 0.",
+      "Kolom **c**, `A AND (A OR B)`: 0, 0, 1, 1. Dat is precies de kolom van A.",
+      "Kolom **d**, `NOT A OR NOT B`: 1, 1, 1, 0. Dezelfde als kolom **a**.",
+      "Kolom **e**, gewoon `A`: 0, 0, 1, 1. Dezelfde als kolom **c**.",
+      "Kolom **f**, `NOT (A OR B)`: 1, 0, 0, 0. Dezelfde als kolom **b**. Er zijn drie paren: a en d, b en f, c en e."
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de zes kolommen als ze er allemaal staan. Welke paren formules hebben dezelfde kolom?",
+        "vraag": "Welke formules hebben dezelfde kolom?",
         "antwoord": "Drie paren: a en d (1, 1, 1, 0), b en f (1, 0, 0, 0) en c en e (0, 0, 1, 1). Zulke formules heten gelijk."
       },
       {
-        "vraag": "Formule a is `NOT (A AND B)` en formule b is `NOT A AND NOT B`. Ze lijken op elkaar. Zijn ze gelijk? Zoek een rij waar ze verschillen.",
-        "antwoord": "Nee. In de rij A = 0, B = 1 geeft a een 1 en b een 0. Eén rij die verschilt is genoeg om niet gelijk te zijn."
+        "vraag": "Formule a en b lijken op elkaar. Zoek een rij waarin ze verschillen.",
+        "antwoord": "De rij A = 0, B = 1: a geeft 1 en b geeft 0. Eén rij die verschilt, is genoeg: ze zijn niet gelijk."
       },
       {
-        "vraag": "Formule c is `A AND (A OR B)` en formule e is gewoon `A`. Wat zegt dat over de B in formule c?",
-        "antwoord": "De B doet niets: de kolom van c is precies de kolom van A. Je kunt c dus korter schrijven als `A`. Zo bewijs je ook met een tabel dat twee formules gelijk zijn."
+        "vraag": "Kolom c is precies de kolom van A. Wat doet de B in formule c?",
+        "antwoord": "Niets. Je kunt `A AND (A OR B)` dus korter schrijven als `A`."
       }
     ],
-    "kern": "Twee formules zijn gelijk als hun laatste kolom in elke rij hetzelfde is. Hoe ze eruitzien zegt niets: de tabel beslist."
+    "kern": "Twee formules zijn gelijk als hun laatste kolom in elke rij hetzelfde is. Hoe ze eruitzien, maakt niet uit."
   },
   {
     "component": "FormuleTabel",
     "dia": 8,
     "slug": "tabel-met-drie-ingangen",
     "titel": "Waarheidstabel met drie ingangen",
-    "intro": "Een formule kan meer dan twee ingangen hebben. Hoe meer ingangen, hoe meer rijen de waarheidstabel nodig heeft, want elke stand krijgt een eigen rij. Hier staat de formule `(A AND B) OR NOT C`. Klik op **Volgende**: eerst verschijnen de rijen, daarna een kolom voor `A AND B`, een voor `NOT C` en als laatste de uitkomst.",
+    "intro": "Je maakt de tabel van `(A AND B) OR NOT C`, met drie ingangen. Klik op **Volgende**: eerst komen de rijen, daarna de kolommen `A AND B`, `NOT C` en de uitkomst.",
     "begrippen": [
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
         "term": "Ingang",
@@ -61,82 +61,82 @@
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': 1 alleen als beide bits 1 zijn. OR betekent 'of': 1 als minstens één bit 1 is. NOT draait een bit om."
+        "uitleg": "AND: 1 alleen als beide bits 1 zijn. OR: 1 als minstens één bit 1 is. NOT draait een bit om."
       }
     ],
     "onderschriften": [
-      "Er staan nog geen rijen, alleen de koppen A, B en C. Voorspel eerst hoeveel rijen er nodig zijn.",
-      "Alle 8 standen van A, B en C staan er, van 000 tot 111. Met twee ingangen waren het er 4: elke extra ingang verdubbelt het aantal.",
-      "De kolom `A AND B` is ingevuld. Alleen in de laatste twee rijen (110 en 111) zijn A en B allebei 1. Wat C doet, maakt voor deze kolom niet uit.",
-      "De kolom `NOT C` is ingevuld: 1, 0, 1, 0, 1, 0, 1, 0. Hij draait C om, dus hij wisselt bij elke rij.",
-      "De uitkomst `(A AND B) OR NOT C` is klaar: 1, 0, 1, 0, 1, 0, 1, 1. Een OR geeft een 1 als `A AND B` of `NOT C` een 1 heeft. Dat is in 5 van de 8 rijen zo."
+      "Alleen de koppen A, B en C staan er. Hoeveel rijen komen er?",
+      "Alle 8 standen, van 000 tot 111. Met twee ingangen waren het er 4: elke extra ingang verdubbelt het aantal.",
+      "`A AND B` is alleen 1 in de laatste twee rijen, 110 en 111.",
+      "`NOT C` draait C om: 1, 0, 1, 0, 1, 0, 1, 0.",
+      "De uitkomst is 1 als `A AND B` of `NOT C` een 1 heeft: 1, 0, 1, 0, 1, 0, 1, 1."
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: hoeveel rijen krijgt de tabel met drie ingangen? En met vier? Klik daarna op **Volgende**.",
-        "antwoord": "Met drie ingangen 8 rijen, met vier ingangen 16. Elke extra ingang verdubbelt het aantal rijen: 4, 8, 16."
+        "vraag": "Voorspel: hoeveel rijen krijgt een tabel met drie ingangen? Klik daarna op **Volgende**.",
+        "antwoord": "8 rijen. Elke extra ingang verdubbelt het aantal: 4, 8, 16."
       },
       {
         "vraag": "In welke rijen is `A AND B` gelijk aan 1?",
-        "antwoord": "Alleen in de laatste twee rijen (110 en 111): daar zijn A en B allebei 1. Wat C doet, maakt voor deze kolom niet uit."
+        "antwoord": "Alleen in 110 en 111: daar zijn A en B allebei 1. C maakt voor deze kolom niet uit."
       },
       {
-        "vraag": "In hoeveel van de 8 rijen is de uitkomst gelijk aan 1? Welke rij is de enige waar `NOT C` een 0 heeft, maar de uitkomst toch 1 is?",
-        "antwoord": "In 5 rijen. In rij 111 is `NOT C` gelijk aan 0, maar `A AND B` is 1, dus de OR geeft toch een 1."
+        "vraag": "In welke rij is `NOT C` gelijk aan 0, maar de uitkomst toch 1?",
+        "antwoord": "In rij 111. Daar is `A AND B` gelijk aan 1, dus de OR geeft toch 1."
       }
     ],
-    "kern": "Elke extra ingang verdubbelt het aantal rijen. Met een kolom per tussenstap houd je ook een grote tabel overzichtelijk."
+    "kern": "Elke extra ingang verdubbelt het aantal rijen. Met een kolom per tussenstap blijft ook een grote tabel overzichtelijk."
   },
   {
     "component": "Regels",
     "dia": 11,
     "slug": "wet-van-de-morgan",
     "titel": "De wet van De Morgan",
-    "intro": "Soms kun je een formule korter schrijven zonder dat de uitkomst verandert. De wet van De Morgan zegt hoe je een NOT voor een haakje naar binnen haalt. Hier schrijf je `NOT (A AND NOT B)` om. Elke regel is een stap, met rechts de reden. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Je schrijft `NOT (A AND NOT B)` korter, zonder dat de uitkomst verandert. Elke regel is een stap, met rechts de regel die je gebruikt. Klik op **Volgende** voor de volgende stap.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': 1 alleen als beide bits 1 zijn. OR betekent 'of': 1 als minstens één bit 1 is. NOT draait een bit om."
+        "uitleg": "AND: 1 alleen als beide bits 1 zijn. OR: 1 als minstens één bit 1 is. NOT draait een bit om."
       },
       {
         "term": "De Morgan",
-        "uitleg": "Een regel voor NOT voor een haakje. NOT (X AND Y) is gelijk aan NOT X OR NOT Y, en NOT (X OR Y) is gelijk aan NOT X AND NOT Y."
+        "uitleg": "Een regel voor een NOT voor een haakje: `NOT (X AND Y)` is gelijk aan `NOT X OR NOT Y`, en `NOT (X OR Y)` is gelijk aan `NOT X AND NOT Y`."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Wat gebeurt er met de AND als het NOT naar binnen gaat? Kijk bij regel 2.",
-        "antwoord": "De AND wordt een OR, en elk deel krijgt zijn eigen NOT: `NOT A OR NOT NOT B`. Dat is de wet van De Morgan."
+        "vraag": "Wat gebeurt er met de AND als het NOT naar binnen gaat?",
+        "antwoord": "De AND wordt een OR, en elk deel krijgt een eigen NOT: `NOT A OR NOT NOT B`."
       },
       {
-        "vraag": "Waarom wordt `NOT NOT B` in regel 3 gewoon `B`?",
-        "antwoord": "Twee keer omdraaien brengt je terug bij het begin: NOT NOT B is hetzelfde als B."
+        "vraag": "Waarom wordt `NOT NOT B` gewoon `B`?",
+        "antwoord": "Twee keer omdraaien brengt je terug bij het begin."
       },
       {
-        "vraag": "De laatste regel zegt dat beide formules in de tabel dezelfde kolom geven: 1, 1, 0, 1. Reken de rij A = 1, B = 0 na met de begin- en de eindformule.",
-        "antwoord": "Begin: `NOT (1 AND NOT 0)` is `NOT (1 AND 1)`, dus 0. Eind: `NOT 1 OR 0` is `0 OR 0`, dus 0. Allebei 0, net als in de kolom (derde rij)."
+        "vraag": "Reken de rij A = 1, B = 0 na met de begin- en de eindformule.",
+        "antwoord": "Begin: `NOT (1 AND NOT 0)` is `NOT (1 AND 1)`, dus 0. Eind: `NOT 1 OR 0` is `0 OR 0`, dus 0. Allebei 0."
       }
     ],
-    "kern": "Bij De Morgan gaat een NOT voor een haakje naar binnen en wisselen AND en OR van plaats. Twee keer NOT heft elkaar op."
+    "kern": "Bij De Morgan gaat een NOT voor een haakje naar binnen, en AND en OR wisselen. Twee keer NOT heft zichzelf op."
   },
   {
     "component": "Gelijkwaardig",
     "slug": "tautologie-en-contradictie",
     "titel": "Tautologie en contradictie",
     "stappen": 5,
-    "intro": "Met een waarheidstabel kun je zeker weten of twee formules hetzelfde doen: reken ze voor elke stand van de ingangen uit en vergelijk de kolommen. Zijn die rij voor rij gelijk, dan zijn de formules **gelijkwaardig**. Met dezelfde tabel zie je ook formules die altijd 1 of altijd 0 geven. Kies bovenaan een voorbeeld en klik op **Volgende** om de rijen een voor een in te vullen.",
+    "intro": "Kies bovenaan een voorbeeld en klik op **Volgende** om de tabel rij voor rij in te vullen. Zijn twee kolommen in elke rij gelijk, dan zijn de formules gelijk.",
     "begrippen": [
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen."
+        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand."
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': 1 alleen als beide bits 1 zijn. OR betekent 'of': 1 als minstens één bit 1 is. NOT draait een bit om: 0 wordt 1 en 1 wordt 0."
+        "uitleg": "AND: 1 alleen als beide bits 1 zijn. OR: 1 als minstens één bit 1 is. NOT draait een bit om."
       },
       {
         "term": "Tautologie",
@@ -149,22 +149,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kies **Twee formules vergelijken**. Zijn de twee kolommen op elke rij gelijk? Wat zegt dat over de formules?",
-        "antwoord": "Ja: in beide kolommen staat 1, 1, 1, 0. De formules `NOT (A AND B)` en `(NOT A) OR (NOT B)` zijn gelijkwaardig. Dat is de wet van De Morgan."
+        "vraag": "Kies **Twee formules vergelijken**. Zijn de twee kolommen in elke rij gelijk?",
+        "antwoord": "Ja: allebei 1, 1, 1, 0. `NOT (A AND B)` en `(NOT A) OR (NOT B)` zijn gelijk. Dat is De Morgan."
       },
       {
-        "vraag": "Kies **Altijd 1**. Wat komt er in de kolom en hoe heet zo'n formule?",
-        "antwoord": "In beide rijen een 1: als A = 0 is NOT A gelijk aan 1, als A = 1 is A zelf 1. Zo'n formule heet een tautologie."
+        "vraag": "Kies **Altijd 1**. Wat staat er in de kolom?",
+        "antwoord": "In beide rijen een 1. Is A = 0, dan is NOT A gelijk aan 1, en is A = 1, dan is A zelf 1. Zo'n formule heet een tautologie."
       },
       {
         "vraag": "Kies **Altijd 0**. Waarom kan `A AND (NOT A)` nooit 1 zijn?",
-        "antwoord": "Voor een 1 moeten A en NOT A allebei 1 zijn, maar NOT A is altijd het tegenovergestelde van A. Dus de uitkomst is altijd 0: een contradictie."
+        "antwoord": "Daarvoor moeten A en NOT A allebei 1 zijn, maar NOT A is altijd het omgekeerde van A. Zo'n formule heet een contradictie."
       },
       {
-        "vraag": "Wat is de uitkomst van `(A OR (NOT A)) AND (A AND (NOT A))`, wat A ook is?",
-        "antwoord": "Altijd 0. Het linkerdeel is een tautologie (altijd 1) en het rechterdeel een contradictie (altijd 0), en 1 AND 0 is 0."
+        "vraag": "Wat geeft `(A OR (NOT A)) AND (A AND (NOT A))`, wat A ook is?",
+        "antwoord": "Altijd 0. Links staat een tautologie (altijd 1), rechts een contradictie (altijd 0), en 1 AND 0 is 0."
       }
     ],
-    "kern": "Twee formules zijn gelijkwaardig als hun kolommen in de waarheidstabel op elke rij gelijk zijn. Een formule die altijd 1 geeft is een tautologie, een formule die altijd 0 geeft een contradictie."
+    "kern": "Twee formules zijn gelijk als hun kolommen in elke rij gelijk zijn. Altijd 1 heet een tautologie, altijd 0 een contradictie."
   }
 ]
