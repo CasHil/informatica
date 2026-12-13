@@ -1,8 +1,8 @@
 # Antwoorden D1.17: Een lijst van dictionaries
 
-Alle code is uitgevoerd met Python 3.13. Foutmeldingen zijn die van Python 3.11 en nieuwer.
+Alle code is uitgevoerd met Python 3.11 of nieuwer.
 
-De lijst bij de opdracht Ontdekken, opdracht 1 en opdracht 6:
+De lijst bij opdracht 2 en 6:
 
 ```python
 leerlingen = [
@@ -13,7 +13,7 @@ leerlingen = [
 ]
 ```
 
-## Opdracht Ontdekken
+## Opdracht 1
 
 **a.** (T1) 5.5. Je pakt eerst de derde kaart (die van Daan) en leest daarop het cijfer.
 
@@ -21,9 +21,9 @@ leerlingen = [
 
 **c.** (T1) 6.75. Je telt de vier cijfers op (6.5 + 8.0 + 5.5 + 7.0 = 27) en deelt door het aantal kaarten (4).
 
-**d.** (T2) Eén kaart past in een dictionary: elk gegeven heeft een naam (naam, klas, cijfer). De stapel past in een lijst: veel dezelfde dingen onder één naam, op volgorde. Ook goed, en het bespreken waard: drie losse lijsten (namen, klassen, cijfers). Dat is het probleem van D1.16: de lijsten kunnen uit elkaar gaan lopen.
+**d.** (T2) Eén kaart past in een dictionary: elk gegeven heeft een naam (naam, klas, cijfer). De stapel past in een lijst: veel dezelfde dingen op volgorde. Ook het bespreken waard: drie losse lijsten. Dat is het probleem van D1.16: de lijsten kunnen uit elkaar gaan lopen.
 
-## Opdracht 1
+## Opdracht 2
 
 **a.** (T1)
 
@@ -50,21 +50,25 @@ Veelgemaakte fouten:
 
 - `27.0`: de deling op de laatste regel vergeten.
 - `9.0`: gedeeld door 3. `len(leerlingen)` telt de kaarten in de lijst, niet de sleutels op een kaart.
-- Vier getallen onder elkaar: de leerling denkt dat de `print` in de lus staat. Hij springt niet in.
+- Vier getallen onder elkaar: de leerling denkt dat de `print` in de lus staat, maar die regel springt niet in.
 
-## Opdracht 2
+## Opdracht 3
 
 **a.** (T1)
 
-1. `"Nachtbus"`
-2. `150`
-3. `4`
-4. `"De Lantaarns"`
+| expressie | waarde |
+| --- | --- |
+| `nummers[1]["titel"]` | `"Nachtbus"` |
+| `nummers[3]["seconden"]` | `150` |
+| `len(nummers)` | `4` |
+| `nummers[0]["artiest"]` | `"De Lantaarns"` |
 
 **b.** (T1)
 
-1. `nummers[2]["artiest"]` (het derde nummer staat op index 2)
-2. `nummers[0]["seconden"]`
+| gevraagd | expressie |
+| --- | --- |
+| de artiest van het derde nummer | `nummers[2]["artiest"]` (het derde nummer heeft index 2) |
+| het aantal seconden van het eerste nummer | `nummers[0]["seconden"]` |
 
 **c.** (T1)
 
@@ -75,13 +79,13 @@ Stil water
 
 240 en 200 zijn groter dan 190; 180 en 150 niet.
 
-**d.** (T2) `nummers` is de lijst. Een lijst heeft indexen, geen sleutels. De klasgenoot vergeet eerst een kaart te pakken. Goed is:
+**d.** (T2) `nummers` is de lijst, en een lijst heeft indexen, geen sleutels. De klasgenoot vergeet eerst een kaart te pakken. Goed is:
 
 ```python
 print(nummers[0]["titel"])
 ```
 
-## Opdracht 3
+## Opdracht 4
 
 De lijst, om klaar te zetten als `nummers.py`:
 
@@ -134,17 +138,15 @@ for nummer in nummers:
     print(nummer["titel"], "van", nummer["artiest"])
 ```
 
-Het aantal nummers is 5, en het nieuwe nummer staat onderaan.
+Het aantal nummers is 5.
 
 Punten om op te letten:
 
 - De sleutels van de nieuwe kaart zijn precies zo gespeld als in de lijst. Bij `"Titel"` met een hoofdletter geeft de lus een `KeyError: 'titel'` zodra hij bij de nieuwe kaart komt.
 - In de dictionary staan de variabelen zonder aanhalingstekens (`"titel": titel`): links de sleutel, rechts het vakje met de invoer.
-- Zonder `int()` is het aantal seconden tekst. Dat merk je pas bij opdracht 4a: optellen geeft dan een `TypeError`.
+- Zonder `int()` is het aantal seconden tekst. Dat merk je pas bij 4d: optellen geeft dan een `TypeError`.
 
-## Opdracht 4
-
-**a.** (T2)
+**d.** (T2)
 
 ```python
 totaal = 0
@@ -154,9 +156,9 @@ print(totaal, "seconden")
 print(totaal // 60, "minuten en", totaal % 60, "seconden")
 ```
 
-Met de vier nummers van opdracht 2: `770 seconden` en `12 minuten en 50 seconden`. Wie bij 3c een nummer heeft toegevoegd, krijgt een hoger totaal.
+Met de vier nummers van opdracht 2: `770 seconden` en `12 minuten en 50 seconden`. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal.
 
-**b.** (T2)
+**e.** (T2)
 
 ```python
 langste = nummers[0]
@@ -168,9 +170,9 @@ print(langste["titel"])
 
 Uitvoer: `Nachtbus`.
 
-Dit is het recept van D1.14: begin met het eerste element en onthoud het grootste tot nu toe. Het onthoudvakje bevat hier een hele kaart, zodat je aan het eind elke eigenschap van het langste nummer kunt printen. Ook goed: twee vakjes bijhouden, het aantal seconden en de titel. Wie daarbij met `langste = 0` begint, krijgt hier het goede antwoord omdat een nummer nooit korter dan 0 seconden is; vraag wat D1.14 (opdracht 2d) daarover zei.
+Dit is het recept van D1.14: begin met het eerste element en onthoud het grootste tot nu toe. Het onthoudvakje bevat hier een hele kaart, zodat je aan het eind elke eigenschap van het langste nummer kunt printen. Ook goed: twee vakjes bijhouden, het aantal seconden en de titel. Wie met `langste = 0` begint, krijgt hier ook het goede antwoord, omdat een nummer nooit korter dan 0 seconden is.
 
-**c.** (T1) `nummers[2]["seconden"] = 210`. De regel moet vóór de lus van a staan. Het totaal wordt 780 seconden: 13 minuten en 0 seconden. Het langste nummer blijft Nachtbus (240).
+**f.** (T1) `nummers[2]["seconden"] = 210`. De regel moet vóór de lus van d staan. Het totaal wordt 780 seconden: 13 minuten en 0 seconden. Het langste nummer blijft Nachtbus (240).
 
 ## Opdracht 5
 
@@ -209,22 +211,21 @@ Daan 6.25
 
 De functie weet niets van leerlingen of dictionaries: hij krijgt een lijst met getallen via zijn parameter en geeft één getal terug (D1.12). Daardoor werkt hij voor elke lijst met cijfers. Het is dezelfde functie als in opdracht 5a van D1.14.
 
-**c.** (I)
+**c.** (I) Eén mogelijke oplossing:
 
-1. Eén mogelijke oplossing:
+```python
+beste = klas[0]
+for leerling in klas:
+    if gemiddelde(leerling["cijfers"]) > gemiddelde(beste["cijfers"]):
+        beste = leerling
+print(beste["naam"])
+```
 
-   ```python
-   beste = klas[0]
-   for leerling in klas:
-       if gemiddelde(leerling["cijfers"]) > gemiddelde(beste["cijfers"]):
-           beste = leerling
-   print(beste["naam"])
-   ```
+Uitvoer: `Noor`. Het recept van D1.14: begin met de eerste kaart en onthoud de beste tot nu toe. Ook goed: het hoogste gemiddelde en de naam in twee vakjes bijhouden.
 
-   Uitvoer: `Noor`. Het recept van D1.14: begin met de eerste kaart en onthoud de beste tot nu toe. Ook goed: het hoogste gemiddelde en de naam in twee vakjes bijhouden.
+**d.** (T2) `klas[2]["cijfers"].append(8.0)`. Van links naar rechts: `klas` is de lijst, `[2]` de kaart van Daan, `["cijfers"]` de lijst met zijn cijfers, en `.append(8.0)` zet er een cijfer achter.
 
-2. `klas[2]["cijfers"].append(8.0)`. Van links naar rechts: `klas` is de lijst, `[2]` de kaart van Daan, `["cijfers"]` de lijst met zijn cijfers, en `.append(8.0)` zet er een cijfer achter.
-3. 6.6 (33.0 gedeeld door 5).
+**e.** (T1) 6.6 (33.0 gedeeld door 5).
 
 ## Opdracht 6
 
@@ -234,7 +235,7 @@ De functie weet niets van leerlingen of dictionaries: hij krijgt een lijst met g
 
 **c.** (I) Bij a staat links van de `=` een sleutel op de kaart: `leerling["cijfer"]`. De lusvariabele `leerling` is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is `q[0] = 99` uit opdracht 5 van D1.13: via een tweede naamkaartje verander je de inhoud.
 
-Bij b staat links van de `=` de lusvariabele zelf. `getal = getal + 10` hangt het naamkaartje `getal` aan een nieuwe waarde. Aan de lijst wordt niets veranderd; in de volgende ronde krijgt `getal` gewoon het volgende element. Dit is wat slide 13 van D1.14 liet zien.
+Bij b staat links van de `=` de lusvariabele zelf. `getal = getal + 10` hangt het naamkaartje `getal` aan een nieuwe waarde. Aan de lijst wordt niets veranderd; in de volgende ronde krijgt `getal` gewoon het volgende element. Dat liet slide 13 van D1.14 zien.
 
 **d.** (I) "... de kaart zelf. `leerling` is in die ronde een tweede naamkaartje aan dezelfde dictionary die in de lijst zit."
 
@@ -242,7 +243,9 @@ Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 5: twee
 
 ## Opdracht 7
 
-(I) ```python
+(I)
+
+```python
 def zoek(leerlingen, naam):
     for leerling in leerlingen:
         if leerling["naam"] == naam:
@@ -261,7 +264,7 @@ Met `Daan`: `5.5`. Met `Finn`: `Die leerling ken ik niet`.
 
 De `return` in de lus stopt de functie meteen bij de eerste kaart die klopt. De regel `return None` wordt alleen bereikt als de lus alle kaarten heeft gehad zonder iets te vinden. Dit is lineair zoeken (B1.2).
 
-Denkvraag. Voordeel: bij elke leerling passen meer gegevens (ook de klas), en je kunt op elk gegeven zoeken en selecteren, bijvoorbeeld iedereen uit 4B. Nadeel: zoeken op naam kost een lus over alle kaarten, terwijl een dictionary met de naam als sleutel dat in één stap doet.
+Voordeel: bij elke leerling passen meer gegevens (ook de klas), en je kunt op elk gegeven zoeken en selecteren, bijvoorbeeld iedereen uit 4B. Nadeel: zoeken op naam kost een lus over alle kaarten, terwijl een dictionary met de naam als sleutel dat in één stap doet.
 
 ## Exit-ticket
 
