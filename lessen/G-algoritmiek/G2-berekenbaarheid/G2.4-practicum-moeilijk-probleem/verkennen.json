@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "rekentijd-van-de-rondreis",
     "titel": "Rekentijd van de rondreis",
-    "intro": "Een handelsreiziger moet langs een aantal steden en weer terug naar huis. Een programma probeert alle mogelijke volgordes, de routes, en kiest de kortste. Het aantal routes groeit snel met elke stad erbij. In de tabel staat hoe lang het programma deed over 8, 9 en 10 steden. Kun je daaruit voorspellen hoe lang 11 steden duurt, zonder het te draaien? Klik op **Volgende**: onder de tabel staat wat er gebeurt.",
+    "intro": "Een programma zoekt de kortste route langs een aantal steden door alle routes te proberen. In de tabel staat hoe lang dat duurde bij 8, 9 en 10 steden. Voorspel hoe lang 11 steden duurt, zonder het programma te draaien.",
     "opdrachten": [
       {
         "vraag": "Kijk naar het aantal routes bij 8, 9 en 10 steden. Met welke factor wordt het aantal routes groter bij elke stad erbij?",
@@ -20,7 +20,7 @@
       },
       {
         "vraag": "Waarom wordt de tijd bij elke stad erbij steeds sneller langer?",
-        "antwoord": "De factor zelf wordt steeds groter: × 8, × 9, × 10, × 11 en zo verder. Bij een groei waarbij de tijd telkens verdubbelt, blijft de factor 2. Hier groeit de factor ook nog."
+        "antwoord": "De factor zelf wordt steeds groter: × 8, × 9, × 10, × 11 en zo verder. Als de tijd telkens verdubbelt, blijft de factor 2; hier groeit de factor ook nog."
       }
     ],
     "kern": "Je hoeft een langzaam programma niet te laten draaien om te weten hoe lang het duurt. Meet een paar kleine gevallen, kijk naar de factor en reken door.",
@@ -36,7 +36,7 @@
     "dia": 6,
     "slug": "rekentijd-van-de-rugzak",
     "titel": "Rekentijd van de rugzak",
-    "intro": "Bij het rugzakprobleem kies je welke voorwerpen je meeneemt, zodat de rugzak zoveel mogelijk oplevert. Een programma probeert alle mogelijke combinaties van voorwerpen. Elk voorwerp erbij verdubbelt het aantal combinaties. In de tabel staan gemeten tijden bij 14, 16 en 18 voorwerpen. Klik op **Volgende**: eerst de factor, dan de voorspellingen, dan de controle en de grens van een minuut.",
+    "intro": "Bij het rugzakprobleem kies je welke voorwerpen je meeneemt, zodat de rugzak zoveel mogelijk oplevert. Een programma probeert alle combinaties, en elk voorwerp erbij verdubbelt dat aantal. In de tabel staan gemeten tijden bij 14, 16 en 18 voorwerpen.",
     "stappen": 3,
     "opdrachten": [
       {
@@ -53,7 +53,7 @@
       },
       {
         "vraag": "Je koopt een computer die 4 keer zo snel is. Hoeveel voorwerpen kun je er extra mee aan binnen een minuut?",
-        "antwoord": "Maar 2 extra, dus 26. Twee voorwerpen erbij kosten ongeveer 4,4 keer zoveel tijd. Een computer die 4 keer zo snel is, haalt dat net in, maar meer niet."
+        "antwoord": "Maar 2 extra, dus 26. Twee voorwerpen erbij kosten ongeveer 4,4 keer zoveel tijd, en dat haalt een computer die 4 keer zo snel is net in."
       }
     ],
     "kern": "De grens van haalbaar is een getal: de grootste n waarvoor alles proberen binnen de tijd klaar is. Bij exponentiële groei schuift die grens maar een paar stappen op als de computer sneller wordt.",
