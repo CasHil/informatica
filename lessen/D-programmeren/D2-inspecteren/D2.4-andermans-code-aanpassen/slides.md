@@ -15,7 +15,7 @@ Eerst begrijpen, dan veranderen
 VOORAF. Les D2.4. Vorige les: testen (D2.3). Volgende les: herschrijven (D2.5).
 Klaarleggen: wisbordjes en stiften, werkblad D2.4 (één per leerling), briefjes voor het exit-ticket.
 Het bestand zwembad.py staat klaar op de plek waar de leerlingen bestanden ophalen. Bij binnenkomst: computer aan, zwembad.py openen, scherm omlaag.
-Zonder computers kan de les op papier: opdracht 2 heeft een papieren route.
+Zonder computers kan de les op papier: opdracht 2 heeft een route zonder computer.
 -->
 
 ---
@@ -412,19 +412,19 @@ Heeft minder dan 80% het goed bij het wisbordje, dan sporen we eerst samen prijs
 
 - Eerst opdracht 2; daarna havo 3, vwo 4
 - Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Ik kijk mee. Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
-Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk is, zeg ik erbij) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk is, zeg ik erbij) en klaar (opdracht 6).
 Schermen omhoog: zwembad.py staat open. Eerst een kopie bewaren onder een nieuwe naam.
 Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij controle 4 "na regel 10" schreven.
 Mijn vaste vragen: "Heb je de tests uitgevoerd vóór je iets veranderde?" "Welke functie maakt dit getal?" "Wat doen de regels vóór en na jouw plek met bedrag?" "Welke tests voer je nu uit?"
-Huiswerk: havo opdracht 3c tot en met 3e. Vwo opdracht 3, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 3c tot en met 3f. Vwo opdracht 3, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
 -->
 
 ---
