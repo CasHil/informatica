@@ -1,6 +1,6 @@
 # Antwoorden B1.4: Sorteren, waarom en hoe
 
-## Het kaartjesspel
+## Sorteer de kaartjes
 
 Beginvolgorde 61, 18, 4, 37, 12, 29, 85, 50. Het kan met **7 wissels**, en niet met minder. Sorteren door selectie doet precies 7 wissels:
 
@@ -44,7 +44,9 @@ Veelgemaakte fouten: in ronde 2 de kleinste naar plek 0 wisselen (dan raak je 8 
 
 Vier wissels.
 
-**b.** (T2) Vier rondes en nul wissels. Het algoritme merkt niet dat de rij al klaar was: het zoekt in elke ronde toch de kleinste, en bekijkt daarvoor alle kaarten van het ongesorteerde deel.
+**b.** (T1) Vier rondes en nul wissels.
+
+**c.** (T2) Nee. Het zoekt in elke ronde toch de kleinste, en bekijkt daarvoor alle getallen van het ongesorteerde deel.
 
 ## Opdracht 3
 
@@ -98,16 +100,18 @@ Bij b: 200 000 halveren tot 1 gaat 18 keer (2¹⁷ = 131 072 is kleiner dan 200 
 
 **b.** (I) Elke ronde doet hoogstens één wissel, en er zijn n − 1 rondes.
 
-**c.** (I) Bijvoorbeeld 4, 12, 18, 29, 37, 50, 85, 61: alleen 85 en 61 staan verkeerd. Ja: in ronde 1 tot en met 6 ligt de kleinste al vooraan, er wordt niet gewisseld. In ronde 7 wisselen 85 en 61. Het algoritme bekijkt wel in elke ronde alle kaarten rechts.
+**c.** (T2) Bijvoorbeeld 4, 12, 18, 29, 37, 50, 85, 61: alleen 85 en 61 staan verkeerd. Elke rij waarin precies twee kaartjes verwisseld zijn, is goed.
+
+**d.** (I) Ja. Bij 4, 12, 18, 29, 37, 50, 85, 61 ligt in ronde 1 tot en met 6 de kleinste al vooraan, dus er wordt niet gewisseld. In ronde 7 wisselen 85 en 61. Het algoritme bekijkt wel in elke ronde alle kaarten rechts.
 
 ## Opdracht 7
 
 **a.** (T2) `["Daan", "Noor", "Sam", "Yara"]`. Python kan teksten vergelijken met `<`: in alfabetische volgorde, teken voor teken. Let op: hoofdletters komen voor kleine letters, dus `"yara"` zou achter `"Yara"` en ook achter `"Sam"` komen.
 
-**b.** (T2) In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het ook om de naam aan te passen (`plek_van_grootste`).
+**b.** (T2) In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het om ook de naam aan te passen (`plek_van_grootste`).
 
 ## Exit-ticket
 
 1. (T1) Doel 2. Na ronde 1: `1 4 6 7 3` (de kleinste is 1 op plek 2, wissel met plek 0). Na ronde 2: `1 3 6 7 4` (de kleinste van de rest is 3 op plek 4, wissel met plek 1). Veelgemaakte fouten: `1 6 4 7 3` na ronde 1 (opschuiven in plaats van wisselen) en `1 3 4 6 7` na ronde 2 (in het hoofd doorgesorteerd).
 2. (T2) Doel 1. Daarna kan de app binair zoeken: zo'n 20 vergelijkingen per zoekvraag in plaats van tot een miljoen. Het sorteren gebeurt maar één keer, het zoeken heel vaak. Veelgemaakte antwoorden: "sorteren is sneller dan zoeken" (ronde 1 kost al evenveel als één keer lineair zoeken) en "dan staat de lijst netjes", zonder binair zoeken te noemen.
-3. Eigen antwoord, geen label.
+3. Eigen antwoord, zonder label. Gebruik de antwoorden voor de start van B1.5.

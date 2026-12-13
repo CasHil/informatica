@@ -287,11 +287,11 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien: re
 - Havo: opdracht 2a en 5
 - Vwo: opdracht 3 en 6
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen. Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Maak opdracht 7.
 
 </div>
 
@@ -299,9 +299,9 @@ Alleen. Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 3 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 5 een fout had, werkt eerst met mij aan opdracht 1.
-Alles op papier. Huiswerk havo: 2b en 3. Huiswerk vwo: 2b, 4 (computer) en 5.
+Alles op papier. Huiswerk havo: 2b, 2c en 3. Huiswerk vwo: 2b, 2c, 4 (computer) en 5.
 Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"
 -->
 
