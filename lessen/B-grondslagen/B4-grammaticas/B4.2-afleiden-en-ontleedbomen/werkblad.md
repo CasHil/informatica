@@ -2,8 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 De regels van de **Rekentaal** (startsymbool SOM):
 
 ```text
@@ -12,13 +10,13 @@ TERM   → CIJFER | CIJFER * TERM
 CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
 
-Afspraak: in een afleiding vervang je in elke stap het meest linkse hoofdletterwoord. Je schrijft elke stap met een dubbele pijl ⇒. In een boom staan de terminals onderaan (de bladeren). Lees je ze van links naar rechts, dan krijg je het woord.
+> **Zo werkt het.** In een afleiding vervang je in elke stap het meest linkse hoofdletterwoord. In een ontleedboom staan de terminals onderaan: de bladeren. Lees je de bladeren van links naar rechts, dan krijg je het woord.
 
-## Opdracht 1: samen afleiden en tekenen
+## Opdracht 1: leid 3\*2+4 af en teken de boom
 
-**a.** Leid het woord **3\*2+4** af. De eerste drie stappen staan er al. Er zijn in totaal acht stappen.
+**a.** Leid het woord **3\*2+4** af. Vul de tabel in; de eerste drie stappen staan er al.
 
-| stap | regel die ik gebruik | wat er nu staat |
+| stap | regel die je gebruikt | wat er nu staat |
 | --- | --- | --- |
 | 0 | (begin) | SOM |
 | 1 | SOM → TERM + SOM | TERM + SOM |
@@ -30,19 +28,25 @@ Afspraak: in een afleiding vervang je in elke stap het meest linkse hoofdletterw
 | 7 | | |
 | 8 | | |
 
-**b.** Teken de ontleedboom van 3\*2+4. Begin met SOM bovenaan. Bij elke stap uit de tabel hang je kinderen onder één knoop.
+**b.** Teken hieronder de ontleedboom van 3\*2+4. Zet SOM bovenaan. Hang bij elke stap uit de tabel de nieuwe symbolen onder het symbool dat je vervangt.
 
-**c.** Welk stuk van het woord wordt als eerste uitgerekend? Wat is de uitkomst?
+&nbsp;
 
-## Opdracht 2: een korter woord (begin hier als opdracht 1 lastig was)
+&nbsp;
 
-**a.** Leid **5\*6** af. Je hebt vijf stappen nodig. Maak zelf een tabel: stap, regel, wat er nu staat.
+&nbsp;
 
-**b.** Teken de ontleedboom van 5\*6. Er komt geen plusteken in voor. Waarom hangt er geen tweede SOM in de boom?
+&nbsp;
 
-## Opdracht 3: een boom lezen
+&nbsp;
 
-Hieronder staat de boom van een woord. Elke regel is een knoop; wat ingesprongen staat, hangt eronder.
+**c.** Welk stuk van het woord reken je als eerste uit? ..................
+
+**d.** Wat is de uitkomst? ........
+
+## Opdracht 2: lees de boom
+
+Dit is de boom van een woord. Wat ingesprongen staat, hangt onder het symbool erboven.
 
 ```text
 SOM
@@ -60,17 +64,17 @@ SOM
             └─ 3
 ```
 
-**a.** Welk woord staat in de bladeren, van boven naar beneden gelezen?
+**a.** Welk woord staat in de bladeren? Lees ze van boven naar beneden. ..................
 
-**b.** Welk stuk hangt het diepst in de boom? Wordt dat eerst of laatst uitgerekend?
+**b.** Welk stuk hangt het diepst in de boom? ..................
 
-**c.** Wat is de uitkomst van het woord?
+**c.** Wat is de uitkomst van het woord? ........
 
-## Opdracht 4: ontleden
+## Opdracht 3: kun je een boom maken?
 
-Probeer van elk woord een boom te maken met de regels van de Rekentaal. Schrijf op: boom ja of nee, en bij nee: bij welk teken loopt het vast?
+Probeer van elk woord een boom te maken met de regels van de Rekentaal. Lukt het niet, schrijf dan op waar het vastloopt.
 
-| woord | boom? | waarom niet / opmerking |
+| woord | boom: ja of nee? | waar loopt het vast? |
 | --- | --- | --- |
 | 4\*5\*6 | | |
 | \*4+5 | | |
@@ -78,15 +82,17 @@ Probeer van elk woord een boom te maken met de regels van de Rekentaal. Schrijf 
 | 4\*\*5 | | |
 | 45 | | |
 
-## Opdracht 5: eigen woord (havo)
+## Opdracht 4: je eigen woord (havo)
 
-**a.** Bedenk een woord van de Rekentaal met drie cijfers, één plusteken en één sterretje. Het woord mag niet gelijk zijn aan 3\*2+4.
+**a.** Bedenk een woord van de Rekentaal met drie cijfers, één plusteken en één sterretje, maar niet 3\*2+4. ..................
 
-**b.** Leid het af en teken de boom op een los blad.
+**b.** Leid je woord af en teken de boom, op de achterkant.
 
-**c.** Ruil met je buur en controleer de afleiding: staat in elke stap het meest linkse hoofdletterwoord? Wat is de uitkomst?
+**c.** Ruil met je buur. Controleer zijn of haar afleiding: is in elke stap het meest linkse hoofdletterwoord vervangen?
 
-## Opdracht 6: twee bomen voor één woord (vwo)
+**d.** Wat is de uitkomst van het woord van je buur? ........
+
+## Opdracht 5: twee bomen voor één woord (vwo)
 
 Een andere grammatica, met aftrekken:
 
@@ -95,36 +101,50 @@ SOM    → SOM - SOM | CIJFER
 CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
 
-**a.** Teken twee verschillende ontleedbomen voor het woord **8-3-2**.
+**a.** Teken op de achterkant twee verschillende ontleedbomen voor het woord **8-3-2**.
 
-**b.** Lees van beide bomen af welk stuk als eerste wordt uitgerekend en bereken de uitkomst.
+**b.** Reken met elke boom de uitkomst uit. Boom 1: ........ Boom 2: ........
 
-**c.** Zo'n grammatica heet dubbelzinnig. Leg in twee zinnen uit waarom dat voor een computer een probleem is.
+**c.** Zo'n grammatica heet **dubbelzinnig**. Leg in twee zinnen uit waarom dat voor een computer een probleem is.
 
-## Opdracht 7: dezelfde woorden, een andere grammatica (extra, vwo)
+..................................................................................
 
-De platte grammatica uit B4.1 (opdracht 4) was:
+..................................................................................
+
+## Opdracht 6: dezelfde woorden, een andere grammatica (extra)
+
+In B4.1 (opdracht 4) maakte je deze grammatica:
 
 ```text
 SOM    → CIJFER | CIJFER + SOM | CIJFER * SOM
 CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
 
-**a.** Teken de boom van **3\*4+5** met deze platte grammatica.
+**a.** Teken de boom van **3\*4+5** met deze grammatica, op de achterkant.
 
-**b.** Lees uit je boom af welk stuk als eerste wordt uitgerekend en wat de uitkomst dan is. Vergelijk met de uitkomst van het woord met de Rekentaal.
+**b.** Welk stuk hangt het diepst, en wat is dan de uitkomst? ..................
 
-**c.** Beide grammatica's maken precies dezelfde woorden. Wat is dan toch het verschil?
+**c.** Wat is de uitkomst van 3\*4+5 met de Rekentaal? ........
 
-## Opdracht 8: Python bouwt een boom (extra of huiswerk, computer nodig)
+**d.** Beide grammatica's maken precies dezelfde woorden. Wat is dan toch het verschil?
 
-**a.** Typ in Thonny (of de Python-omgeving van school):
+..................................................................................
+
+## Opdracht 7: Python bouwt een boom (extra)
+
+Hiervoor heb je een computer met Python nodig, bijvoorbeeld Thonny.
+
+**a.** Typ deze twee regels en draai ze.
 
 ```python
 import ast
 print(ast.dump(ast.parse("3*2+4", mode="eval"), indent=2))
 ```
 
-Welk stuk hangt het diepst? Klopt dat met jouw boom uit opdracht 1?
+Welk stuk hangt het diepst? Klopt dat met je boom uit opdracht 1? ..................
 
-**b.** Typ `4**5` en `*4+5` ieder apart in de shell. Wat gebeurt er? Staat `4**5` ook in de Rekentaal? Wat betekent dat voor de taal van Python?
+**b.** Typ `4**5` en `*4+5` elk apart in de shell. Wat gebeurt er? ..................
+
+**c.** `4**5` hoort niet bij de Rekentaal. Wat zegt dat over de taal van Python?
+
+..................................................................................

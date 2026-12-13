@@ -320,7 +320,7 @@ Neem de voorvoegsels met alleen `(`.
 BEGELEIDE INOEFENING (0:31 tot 0:35), werkblad opdracht 1. Hetzelfde argument, nu voor een andere taal.
 Ik doe: de voorvoegsels opschrijven: het lege woord, (, ((, (((. Vier stuks, drie toestanden, dus twee eindigen samen. Welke twee, dat weten we niet.
 Wij doen (CONTROLE 4 op de volgende slide): stel dat het (( en ((( zijn. Welke staart maakt het verschil? Eerst op kladpapier.
-Jij doet: werkblad opdracht 1c, een ander paar kiezen en hetzelfde argument.
+Jij doet: werkblad opdracht 1d en 1e, een ander paar met hetzelfde argument.
 -->
 
 ---
@@ -343,14 +343,14 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis 2, 3. Verdieping 2, 4
-- De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Basis: opdracht 2 en 3
+- Verdieping: opdracht 2 en 4
+- Vast? Eerst je buur, dan ik
 - Thuis: opdracht 5
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6.
+Klaar? Maak opdracht 6.
 
 </div>
 
@@ -358,7 +358,7 @@ Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 

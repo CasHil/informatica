@@ -2,29 +2,29 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Woorden.** Een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal: die komt in het woord. **S** is het startsymbool. **ε** is het lege woord: met de regel `A → ε` mag A verdwijnen, en dan stopt het woord.
 
-Afspraken: een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal (komt in het woord), **S** is het startsymbool, en **ε** is het lege woord: een regel `A → ε` betekent dat A mag verdwijnen, dus dat het woord hier mag stoppen. In een automaat is een nonterminal een toestand, een regel `A → aB` een pijl van A naar B met a, en een regel `A → ε` maakt A tot een eindtoestand. S is de begintoestand.
+> **Van regel naar automaat.** Een nonterminal is een toestand, en S is de begintoestand. De regel `A → aB` is een pijl van A naar B met a. De regel `A → ε` maakt van A een eindtoestand.
 
-## Opdracht 1: samen (even aantal a's)
+## Opdracht 1: schrijf de regels bij een automaat
 
-Deze automaat accepteert woorden met een even aantal a's. S is begin- en eindtoestand.
+Deze automaat accepteert woorden met een even aantal a's. S is de begintoestand en ook een eindtoestand.
 
 ![Automaat met S en T: a wisselt tussen S en T, b blijft](afb/even-a-grammatica.svg)
 
-**a.** De pijl van S naar T met a hoort bij `S → aT`.
+**a.** Schrijf de regel bij de pijl van S naar T. ..............................
 
-**b.** De twee pijlen die uit T vertrekken: `T → ....` en `T → ....`
+**b.** Schrijf de regels bij de twee pijlen die uit T vertrekken. ..............................
 
-**c.** De andere pijl uit S: `S → ....` De regel voor de eindtoestand: `S → ....`
+**c.** Schrijf de regel bij de lus op S. ..............................
 
-**d.** Leid het woord **abab** af met jouw regels. Het begin is al gedaan.
+**d.** S is een eindtoestand. Schrijf de regel die daarbij hoort. ..............................
+
+**e.** Leid het woord **abab** af met jouw regels. Het begin staat er al.
 
 S ⇒ aT ⇒ ..................................................................
 
-## Opdracht 2: van grammatica naar automaat
-
-De regels:
+## Opdracht 2: teken de automaat bij een grammatica
 
 ```text
 S → aS
@@ -34,15 +34,27 @@ T → bT
 T → ε
 ```
 
-**a.** Teken de automaat. Welke toestand is de begintoestand? Welke is een eindtoestand?
+**a.** Teken de automaat op de achterkant. Geef de begintoestand een pijl en de eindtoestand een dubbele cirkel.
 
-**b.** Welke woorden accepteert de automaat? Zet een kruisje bij die woorden: abba, aaa, b, ab, het lege woord. Schrijf voor elk woord de toestanden op.
+**b.** Laat elk woord door je automaat lopen. Vul de tabel in.
 
-**c.** Beschrijf de taal in één zin. Schrijf er ook een reguliere expressie voor op (zie B4.4).
+| woord | toestanden | geaccepteerd? |
+| --- | --- | --- |
+| abba | | ja / nee |
+| aaa | | ja / nee |
+| b | | ja / nee |
+| ab | | ja / nee |
+| het lege woord | | ja / nee |
 
-## Opdracht 3: kan een regel een pijl zijn?
+**c.** Beschrijf de taal in één zin.
 
-Een regel wordt een pijl (of een eindtoestand) alleen als de nonterminal helemaal achteraan staat. Kruis aan.
+..................................................................................
+
+**d.** Schrijf een patroon voor deze taal (zie B4.4). ..............................
+
+## Opdracht 3: kan een regel een pijl worden? (basis)
+
+Een regel wordt alleen een pijl of een eindtoestand als de nonterminal helemaal achteraan staat. Omcirkel ja of nee en schrijf de reden op.
 
 | regel | pijl of eindtoestand? | reden |
 | --- | --- | --- |
@@ -52,7 +64,7 @@ Een regel wordt een pijl (of een eindtoestand) alleen als de nonterminal helemaa
 | `A → bA` | ja / nee | |
 | `S → (S)S` | ja / nee | |
 
-## Opdracht 4: haakjes (verdieping, basis thuis)
+## Opdracht 4: haakjes
 
 Een grammatica voor haakjes die kloppen:
 
@@ -61,19 +73,31 @@ S → (S)S
 S → ε
 ```
 
-**a.** Leid `()()` af. Begin: S ⇒ (S)S ⇒ ...
+**a.** Leid `()()` af. Het begin staat er al.
+
+S ⇒ (S)S ⇒ ..................................................................
 
 **b.** Leid `(())` af.
 
-**c.** In welke regel staat een nonterminal niet helemaal achteraan? Waarom kan die regel geen pijl zijn?
+S ⇒ ..................................................................
+
+**c.** In welke regel staat een nonterminal niet helemaal achteraan? Leg uit waarom die regel geen pijl kan zijn.
+
+..................................................................................
 
 **d.** Leg in drie of vier zinnen uit waarom geen eindige automaat alle goede haakjeswoorden herkent. Gebruik het duivenhokargument uit B3.5.
 
-## Opdracht 5: kies de beschrijving die past
+..................................................................................
 
-Kies voor elke taal: volstaat een **patroon of automaat**, of heb je een **grammatica met nesten** nodig? Schrijf in één zin waarom en gebruik het woord "grens" of "onbegrensd".
+..................................................................................
 
-| | taal | past | reden |
+..................................................................................
+
+## Opdracht 5: patroon of grammatica?
+
+Kies bij elke taal: volstaat een **patroon** (of automaat), of heb je een **grammatica** nodig? Schrijf de reden op en gebruik daarin het woord "grens" of "onbegrensd".
+
+| | taal | nodig | reden |
 | --- | --- | --- | --- |
 | a | een postcode (vier cijfers, twee letters) | patroon / grammatica | |
 | b | woorden met een even aantal b's | patroon / grammatica | |
@@ -83,8 +107,16 @@ Kies voor elke taal: volstaat een **patroon of automaat**, of heb je een **gramm
 | f | een tijd zoals 9:05 | patroon / grammatica | |
 | g | woorden die achterstevoren hetzelfde zijn (abba, aba) | patroon / grammatica | |
 
-## Opdracht 6: extra (palindromen)
+## Opdracht 6: een grammatica voor palindromen (extra)
 
-Schrijf een grammatica voor alle woorden van a's en b's die hetzelfde blijven als je ze omdraait: het lege woord, a, b, aa, bb, aba, abba, bab, ...
+Een palindroom blijft hetzelfde als je het omdraait: het lege woord, a, b, aa, bb, aba, abba, bab, … Een palindroom begint en eindigt met dezelfde letter, en wat ertussen zit, is zelf weer een palindroom.
 
-Tip: een palindroom begint en eindigt met dezelfde letter, en wat ertussen zit, is zelf weer een palindroom. Leid **abba** af met je regels. Waar staat de S?
+**a.** Schrijf een grammatica voor alle palindromen van a's en b's.
+
+..................................................................................
+
+**b.** Leid **abba** af met je regels.
+
+S ⇒ ..................................................................
+
+**c.** Waar in je regels staat de S? ..............................

@@ -2,36 +2,44 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Woorden.** Een **voorvoegsel** is het begin van een woord: het lege woord, a, aa, aaa, … Een **staart** is wat je erachter zet. De taal a<sup>n</sup>b<sup>n</sup> bestaat uit n keer a gevolgd door n keer b: het lege woord, ab, aabb, aaabbb, …
 
-Woorden: een **voorvoegsel** is het begin van een woord (het lege woord, a, aa, aaa, ...). Een **staart** is wat je erachter zet. De taal a<sup>n</sup>b<sup>n</sup> bestaat uit n keer a gevolgd door n keer b: het lege woord, ab, aabb, aaabbb, ...
+> **Zo werkt het duivenhokargument.** Stel dat een eindige automaat met 3 toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert, en niets anders.
+>
+> 1. Neem de vier voorvoegsels het lege woord, a, aa en aaa.
+> 2. Er zijn maar 3 toestanden, dus twee voorvoegsels eindigen in dezelfde toestand. Stel: a en aaa.
+> 3. Zet de staart b erachter. ab hoort bij de taal, aaab niet.
+> 4. Na a en na aaa staat de automaat in dezelfde toestand en leest hij dezelfde b. Hij geeft dus hetzelfde antwoord voor ab en aaab. Dat kan niet kloppen.
 
-## Opdracht 1: samen (het duivenhokargument)
+## Opdracht 1: haakjes die kloppen
 
-**a. Ik doe: a<sup>n</sup>b<sup>n</sup>.** Stel dat een eindige automaat met 3 toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert en niets anders.
+Goede woorden: `()`, `(())`, `()()`. Foute woorden: `)(`, `(()`, `())`.
 
-1. Neem de vier voorvoegsels: het lege woord, a, aa, aaa.
-2. Er zijn maar 3 toestanden, dus twee voorvoegsels eindigen in dezelfde toestand. Stel: a en aaa.
-3. Zet er de staart b achter. ab hoort bij de taal, aaab niet.
-4. Maar na a en na aaa zit de automaat in dezelfde toestand en leest dezelfde b. Hij geeft hetzelfde antwoord voor ab en aaab. Dat kan niet kloppen.
+Stel dat een eindige automaat met 3 toestanden alle goede haakjeswoorden accepteert, en niets anders.
 
-**b. Wij doen: haakjes die kloppen.** Goede woorden: `()`, `(())`, `()()`. Foute woorden: `)(`, `(()`, `())`.
+**a.** Schrijf vier voorvoegsels op die alleen uit `(` bestaan.
 
-Stel dat een eindige automaat met 3 toestanden alle goede haakjeswoorden accepteert en niets anders.
+.............  .............  .............  .............
 
-1. Schrijf vier voorvoegsels op die alleen uit `(` bestaan: ............., ............., ............., .............
-2. Er zijn maar 3 toestanden, dus twee van de vier eindigen in dezelfde toestand. Stel: `((` en `(((`. Welke staart maakt `((` goed en `(((` fout? Staart: ..........
-3. Waarom is dat een tegenspraak?
+**b.** Stel dat `((` en `(((` in dezelfde toestand eindigen. Welke staart maakt `((` goed en `(((` fout? ..........
 
-**c. Jij doet.** Stel nu dat het een ander paar is: `(` en `(((` eindigen in dezelfde toestand.
+**c.** Waarom kan zo'n automaat dus niet bestaan?
 
-Welke staart maakt `(` goed en `(((` fout? Staart: ..........  Schrijf de twee woorden op: ......................... en .........................
+..................................................................................
 
-**d.** Waarom werkt dit argument ook voor een automaat met 100 toestanden? Schrijf het op in twee zinnen.
+**d.** Stel nu dat `(` en `(((` in dezelfde toestand eindigen. Welke staart maakt `(` goed en `(((` fout? ..........
+
+**e.** Schrijf de twee woorden op die je met die staart krijgt. ......................... en .........................
+
+**f.** Waarom werkt dit argument ook voor een automaat met 100 toestanden? Schrijf het op in twee zinnen.
+
+..................................................................................
+
+..................................................................................
 
 ## Opdracht 2: kan een eindige automaat dit?
 
-Alle talen gaan over woorden van a's en b's. Kruis aan en geef een reden van één zin. Een goede reden zegt iets over een **grens** (of het ontbreken ervan).
+Alle woorden bestaan uit a's en b's. Omcirkel ja of nee en schrijf er een reden van één zin bij. Vraag jezelf af: heeft wat de automaat moet onthouden een grens?
 
 | | taal | kan een eindige automaat dit? | reden |
 | --- | --- | --- | --- |
@@ -41,35 +49,55 @@ Alle talen gaan over woorden van a's en b's. Kruis aan en geef een reden van é�
 | d | woorden van precies 1000 symbolen | ja / nee | |
 | e | woorden die gelijk blijven als je ze omdraait (abba, aba, a, bab) | ja / nee | |
 
-## Opdracht 3: de telmachine
+## Opdracht 3: de telmachine (basis)
 
 Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3.
 
 ![Automaat met bovenin q0 tot q3 en onderin r0 tot r2](afb/telmachine-3.svg)
 
-**a.** Hoeveel toestanden heeft hij? Wat onthoudt q2? Wat onthoudt r1?
+**a.** Hoeveel toestanden heeft hij? ........
 
-**b.** Hoeveel toestanden heeft zo'n machine voor n tot en met 10? Voor n tot en met k?
+**b.** Wat onthoudt de toestand q2? ..................................................
 
-**c. (huiswerk)** Je wilt n tot en met 1 000 000. Kan dat met een eindige automaat? Hoeveel toestanden? En voor elke n?
+**c.** Wat onthoudt de toestand r1? ..................................................
 
-## Opdracht 4: het argument zelf opschrijven (verdieping)
+**d.** Hoeveel toestanden heeft zo'n machine voor n tot en met 10? ........
 
-**a.** Vul in. Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert en niets anders.
+**e.** Hoeveel toestanden heeft zo'n machine voor n tot en met k? ........
 
-0. Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel a<sup>i</sup> leest? Leg uit waarom niet.
+**f.** Je wilt n tot en met 1 000 000. Kan dat met een eindige automaat? Hoeveel toestanden heb je dan nodig?
 
-1. Neem de ........ voorvoegsels a<sup>0</sup>, a<sup>1</sup>, ..., a<sup>k</sup>.
+..................................................................................
+
+**g.** Kan een eindige automaat a<sup>n</sup>b<sup>n</sup> herkennen voor elke n? Leg uit.
+
+..................................................................................
+
+## Opdracht 4: schrijf het argument zelf op (verdieping)
+
+**a.** Vul in.
+
+Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert, en niets anders.
+
+1. Neem de ........ voorvoegsels a<sup>0</sup>, a<sup>1</sup>, …, a<sup>k</sup>.
 2. Er zijn k ........, dus twee voorvoegsels a<sup>i</sup> en a<sup>j</sup> (met i < j) eindigen in dezelfde ........
-3. Zet de staart b<sup>i</sup> erachter. Het woord a<sup>i</sup>b<sup>i</sup> hoort ........ de taal en het woord a<sup>j</sup>b<sup>i</sup> hoort ........ de taal.
-4. De automaat is na a<sup>i</sup> en na a<sup>j</sup> in dezelfde ........ en leest dezelfde ......... Dus geeft hij ........ antwoord.
+3. Zet de staart b<sup>i</sup> erachter. Het woord a<sup>i</sup>b<sup>i</sup> hoort ........ de taal, en het woord a<sup>j</sup>b<sup>i</sup> hoort ........ de taal.
+4. Na a<sup>i</sup> en na a<sup>j</sup> staat de automaat in dezelfde ........ en leest hij dezelfde ........ Dus geeft hij ........ antwoord.
 5. Dat is een ........, dus de automaat bestaat niet.
 
-**b.** Doe hetzelfde voor "evenveel a's als b's, in elke volgorde". Welke voorvoegsels, welke staart? Schrijf het in je eigen woorden.
+**b.** Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel a<sup>i</sup> leest? Leg uit waarom niet.
 
-**c.** Probeer hetzelfde argument voor "even aantal a's". Welke voorvoegsels en welke staart? Waar loopt het vast? Wat zegt dat over de automaat voor een even aantal a's?
+..................................................................................
 
-## Opdracht 5: een programma met een teller (computer, thuis)
+**c.** Gebruik hetzelfde argument voor "evenveel a's als b's, in elke volgorde". Welke voorvoegsels en welke staart neem je?
+
+..................................................................................
+
+**d.** Probeer hetzelfde argument voor "een even aantal a's". Bij welke stap loopt het vast? Wat zegt dat over de automaat voor een even aantal a's?
+
+..................................................................................
+
+## Opdracht 5: haakjes tellen in Python
 
 Deze functie controleert of haakjes kloppen. Typ hem over.
 
@@ -86,17 +114,27 @@ def klopt(haakjes):
     return aantal == 0
 ```
 
-**a.** (traceren) Voorspel eerst, draai dan: `klopt("(())")`, `klopt("()()")`, `klopt("())(")`, `klopt("(()")`, `klopt("")`.
+**a.** Voorspel eerst wat `klopt` geeft. Draai daarna.
 
-**b.** (traceren) `"(" * 1000` is een tekst van duizend keer `(`. Draai `klopt("(" * 1000 + ")" * 1000)`. Wat komt eruit? Wat is de grootste waarde die `aantal` onderweg krijgt?
+| aanroep | mijn voorspelling | uitkomst |
+| --- | --- | --- |
+| `klopt("(())")` | | |
+| `klopt("()()")` | | |
+| `klopt("())(")` | | |
+| `klopt("(()")` | | |
+| `klopt("")` | | |
 
-**c.** (uitleggen) Welk onderdeel van dit programma kan een eindige automaat niet? Schrijf het in één zin op.
+**b.** `"(" * 1000` is een tekst van duizend keer `(`. Wat geeft `klopt("(" * 1000 + ")" * 1000)`? ........
 
-## Opdracht 6: extra (deelbaar door 3)
+**c.** Wat is de grootste waarde die `aantal` onderweg krijgt? ........
 
-Een automaat leest een binair getal, van links naar rechts (bijvoorbeeld 110 voor 6). Hij accepteert als het getal deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (let op: hier staat de r voor rest, anders dan bij de telmachine van opdracht 3). Begintoestand en eindtoestand: r0.
+**d.** Welk onderdeel van dit programma heeft een eindige automaat niet? Schrijf het op in één zin.
 
-Als je een cijfer d leest in rest r, wordt de nieuwe rest (2 × r + d) mod 3.
+..................................................................................
+
+## Opdracht 6: deelbaar door 3 (extra)
+
+Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3.
 
 **a.** Vul de tabel in.
 
@@ -106,6 +144,12 @@ Als je een cijfer d leest in rest r, wordt de nieuwe rest (2 × r + d) mod 3.
 | r1 | | |
 | r2 | | |
 
-**b.** Volg 110 (6) en 101 (5) door de tabel: schrijf de rest na elk cijfer op. Welke van de twee accepteert hij?
+**b.** Volg 110 (6) en 101 (5). Schrijf de rest na elk cijfer op.
 
-**c.** Dit lijkt op tellen, maar het kan met drie toestanden. Leg uit waarom je niet hoeft te onthouden hoe groot het getal is.
+110: r0, ..............................  101: r0, ..............................
+
+**c.** Welk van de twee getallen accepteert de automaat? ........
+
+**d.** Dit lijkt op tellen, maar het kan met drie toestanden. Leg uit waarom je niet hoeft te onthouden hoe groot het getal is.
+
+..................................................................................

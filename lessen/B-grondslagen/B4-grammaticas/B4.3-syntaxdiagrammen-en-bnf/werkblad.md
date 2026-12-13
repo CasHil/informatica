@@ -2,15 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo lees je diagrammen en BNF.**
+>
+> - Een **ovaal** is een terminal, een **rechthoek** een nonterminal. Op dit werkblad staat een ovaal als `( x )` en een rechthoek als `[ x ]`.
+> - In BNF staat een nonterminal tussen punthaken, `<naam>`, en een terminal tussen aanhalingstekens, `"x"`. `::=` betekent "bestaat uit" en `|` betekent "of".
+> - `*` achter iets betekent: nul of meer keer. `+` betekent: één of meer keer. In een diagram is dat een lus; bij `*` loopt er ook een weg omheen.
 
-Afspraken voor diagrammen en BNF:
-
-- Een **ovaal** (in tekst: `( x )`) is een terminal. Een **rechthoek** (in tekst: `[ x ]`) is een nonterminal.
-- In BNF staat een nonterminal tussen punthaken, `<naam>`, een terminal tussen aanhalingstekens, `"x"`, en `::=` betekent "bestaat uit". Een streepje `|` betekent "of".
-- `*` achter iets betekent: nul of meer keer. `+` betekent: één of meer keer. Dat is in een diagram een lus (bij `*` met een omweg erboven om het over te slaan).
-
-De minitaal van de les (een stukje van een toekenning in Python). Een letter is a tot en met z, een cijfer is 0 tot en met 9, een niet_nul is 1 tot en met 9. Er komen geen spaties in voor.
+Dit is de minitaal van de les, een stukje van een toekenning in Python. Een letter is a tot en met z, een cijfer 0 tot en met 9, een niet_nul 1 tot en met 9. Er staan geen spaties in.
 
 ```text
 <toekenning> ::= <naam> "=" <getal>
@@ -18,11 +16,11 @@ De minitaal van de les (een stukje van een toekenning in Python). Een letter is 
 <getal>      ::= "0" | <niet_nul> <cijfer>*
 ```
 
-## Opdracht 1: samen woorden controleren
+## Opdracht 1: hoort het bij de minitaal?
 
-Is het een woord van de minitaal? Schrijf ja of nee en zeg bij nee welk stuk niet klopt.
+Schrijf ja of nee. Schrijf bij nee welk stuk niet klopt.
 
-| woord | ja of nee | waarom |
+| woord | ja of nee | wat klopt er niet? |
 | --- | --- | --- |
 | ab=42 | | |
 | a1=5 | | |
@@ -31,9 +29,11 @@ Is het een woord van de minitaal? Schrijf ja of nee en zeg bij nee welk stuk nie
 | =5 | | |
 | abc=100 | | |
 
-## Opdracht 2: een diagram lezen (begin hier als opdracht 1 lastig was)
+## Opdracht 2: lees het diagram
 
-Dit diagram heeft één rechthoek en één ovaal. Je volgt de pijlen van links naar rechts. De lus loopt van rechts naar links terug.
+Vond je opdracht 1 lastig? Begin dan hier.
+
+Je volgt de pijlen van links naar rechts. De lus bovenaan loopt van rechts terug naar links.
 
 ```text
           ┌────────── ( , ) ◀──────────┐
@@ -41,7 +41,7 @@ Dit diagram heeft één rechthoek en één ovaal. Je volgt de pijlen van links n
   ──▶─────┴────▶ [ cijfer ] ────▶──────┴────▶
 ```
 
-Welke van deze woorden kun je maken? Zet een kruisje bij de goede.
+Kun je dit woord met het diagram maken? Zet een kruisje.
 
 | woord | kan | kan niet |
 | --- | --- | --- |
@@ -51,21 +51,23 @@ Welke van deze woorden kun je maken? Zet een kruisje bij de goede.
 | ,7,7 | | |
 | 7,7,7,7 | | |
 
-## Opdracht 3: van BNF naar diagram
+## Opdracht 3: teken het diagram
 
-Teken (op papier) het diagram bij elke regel. Gebruik ovalen en rechthoeken en zet pijlen in de goede richting.
+Teken op de achterkant het diagram bij elke regel. Gebruik ovalen en rechthoeken, en zet pijlen in de goede richting. Havo maakt a, b en c; vwo alleen c.
 
 **a.** `<plek> ::= <letter> <cijfer> <cijfer>`
 
 **b.** `<groet> ::= "hoi" | "hallo" | "hey"`
 
-**c.** `<getal> ::= "0" | <niet_nul> <cijfer>*` (vwo: alleen deze; havo: alle drie)
+**c.** `<getal> ::= "0" | <niet_nul> <cijfer>*`
 
-## Opdracht 4: van diagram naar BNF
+## Opdracht 4: schrijf de BNF
 
-**a.** Schrijf de BNF van het diagram uit opdracht 2. Je mag een lus schrijven met een regel die zichzelf noemt, of met `*`.
+**a.** Schrijf de BNF van het diagram uit opdracht 2. Je mag een regel gebruiken die zichzelf noemt, of `*`.
 
-**b.** Schrijf de BNF van dit diagram:
+..................................................................................
+
+**b.** Schrijf de BNF van dit diagram.
 
 ```text
           ┌─▶ ( ja ) ───┐
@@ -73,13 +75,19 @@ Teken (op papier) het diagram bij elke regel. Gebruik ovalen en rechthoeken en z
           └─▶ ( nee ) ──┘
 ```
 
-## Opdracht 5: de naam uitbreiden (havo)
+..................................................................................
 
-In Python mag een naam ook cijfers bevatten, zoals `a1`, zolang hij maar met een letter begint.
+## Opdracht 5: cijfers in een naam (havo)
+
+In Python mag een naam ook cijfers bevatten, zoals `a1`, als hij maar met een letter begint.
 
 **a.** Schrijf de regel voor `<naam>` opnieuw, zodat na de eerste letter letters en cijfers in elke volgorde mogen. Gebruik `*` en `|`.
 
-**b.** Welke van deze toekenningen zijn woorden van je nieuwe minitaal? `a1=5`, `1a=5`, `ab12=0`.
+..................................................................................
+
+**b.** Welke van deze toekenningen horen bij je nieuwe minitaal: `a1=5`, `1a=5`, `ab12=0`?
+
+..................................................................................
 
 ## Opdracht 6: haakjes (vwo)
 
@@ -89,16 +97,26 @@ Een taal voor sommen met haakjes. Een cijfer is 0 tot en met 9.
 <expr> ::= <cijfer> | "(" <expr> "+" <expr> ")"
 ```
 
-**a.** Welke woorden horen erbij? `(1+2)`, `(1+2+3)`, `((1+2)+3)`, `1+2`, `(1+(2+3))`.
+**a.** Welke van deze woorden horen bij de taal: `(1+2)`, `(1+2+3)`, `((1+2)+3)`, `1+2`, `(1+(2+3))`?
 
-**b.** Teken het diagram van `<expr>`. Wat valt op aan het diagram?
+..................................................................................
 
-**c.** Kun je deze taal ook beschrijven met alleen lussen (`*` en `+`), zonder dat `<expr>` zichzelf noemt? Leg uit waarom wel of niet. Denk aan de haakjes.
+**b.** Teken op de achterkant het diagram van `<expr>`. Wat valt op aan het diagram?
 
-## Opdracht 7: Python zelf testen (extra of huiswerk, computer nodig)
+..................................................................................
 
-**a.** Typ in Thonny (of de Python-omgeving van school) deze regels, één voor één: `x=007`, `a1=5`, `x=0`, `ab=42`. Welke geven een SyntaxError? Past dat bij de regels van de minitaal?
+**c.** Kun je deze taal ook beschrijven met alleen `*` en `+`, zonder dat `<expr>` zichzelf noemt? Leg uit waarom wel of niet. Denk aan de haakjes.
 
-**b.** Waar is de taal van Python groter dan de minitaal? Noem twee verschillen die je bij opdracht 5 of 7a hebt gezien.
+..................................................................................
 
-**c.** Zoek in de documentatie van Python (docs.python.org, bij "Lexical analysis", het stukje "Integer literals") de echte regel voor `decinteger`. Welk teken staat in die regel dat in onze versie ontbreekt?
+## Opdracht 7: test Python zelf (extra)
+
+Hiervoor heb je een computer met Python nodig, bijvoorbeeld Thonny.
+
+**a.** Typ deze toekenningen één voor één: `x=007`, `a1=5`, `x=0`, `ab=42`. Welke geven een SyntaxError? ..................
+
+**b.** Noem twee dingen die Python wel toestaat en de minitaal niet.
+
+..................................................................................
+
+**c.** Zoek op docs.python.org, bij "Lexical analysis" onder "Integer literals", de echte regel voor `decinteger`. Welk teken staat daarin dat in de regel van de les ontbreekt? ........

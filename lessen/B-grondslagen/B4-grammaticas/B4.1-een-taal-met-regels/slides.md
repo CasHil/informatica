@@ -325,8 +325,8 @@ Startsymbool: PLEK. Zoals A07 of C99.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30), doel 1. Werkblad opdracht 1 en 2.
-Ik doe, wij doen, jij doet: ik bouw A07 hardop op het bord. Dan bouwen de tweetallen C99 (wij doen). Dan schrijft iedereen alleen een woord van de Stallingtaal en een bijna-woord dat er niet in zit, op het wisbordje (jij doet).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30), doel 1. Werkblad opdracht 1.
+Ik doe, wij doen, jij doet: ik bouw A07 hardop op het bord (1a). Dan bouwen de tweetallen C99 (1b). Dan schrijft iedereen alleen een woord van de Stallingtaal en een bijna-woord dat er niet in zit op het wisbordje (1c en 1d).
 Controle: ik loop langs de bordjes. Goede woorden hebben een letter A, B of C en daarna twee cijfers. Veelgemaakte fouten: A7 (te kort), D12 (D is geen LETTER), 12A (volgorde omgedraaid).
 Klik: het startsymbool en twee voorbeelden, na de controle.
 Minder dan 80% goed: opdracht 1 samen doen, ronde voor ronde met de regels op het bord.
@@ -376,14 +376,14 @@ De klas zegt eerst ja of nee en let op wat bij 007 en 4 2 misgaat. Een leerling 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4, 5
-- Vwo: opdracht 3, 4, 6
+- Havo: opdracht 3, 4 en 5
+- Vwo: opdracht 3, 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2. Klaar? Opdracht 7.
+Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
 
 </div>
 
@@ -391,7 +391,7 @@ Lastig? Begin met 2. Klaar? Opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
 -->
 

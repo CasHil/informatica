@@ -4,22 +4,13 @@ Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend.
 
 ## Opdracht 1
 
-**b.** (T1) `"q1": {"a": "q0", "b": "q1"},`
+**a.** (T1) `"q1": {"a": "q0", "b": "q1"},`
+
+**b.** (T1) `begin = "q0"` en `eind = ["q0"]`.
+
+Veelgemaakte fouten: q1 als eindtoestand (de laatste toestand op het papier is niet vanzelf de eindtoestand), aanhalingstekens vergeten, a en b omgedraaid.
 
 **c.** (T1)
-
-```python
-tabel = {
-    "q0": {"a": "q1", "b": "q0"},
-    "q1": {"a": "q0", "b": "q1"},
-}
-begin = "q0"
-eind = ["q0"]
-```
-
-Veelgemaakte fouten: de eindtoestand is niet q1 maar q0 (de laatste toestand op het papier is niet automatisch de eindtoestand); aanhalingstekens vergeten; a en b omgedraaid.
-
-**d.** (T1)
 
 | symbool | toestand voor | toestand na |
 | --- | --- | --- |
@@ -28,7 +19,7 @@ Veelgemaakte fouten: de eindtoestand is niet q1 maar q0 (de laatste toestand op 
 | a | q1 | q0 |
 | a | q0 | q1 |
 
-Na het laatste symbool zit de automaat in q1, geen eindtoestand: `False`. Het woord heeft drie a's, dus een oneven aantal.
+**d.** (T1) `False`. Na het laatste symbool zit de automaat in q1, en dat is geen eindtoestand. Het woord heeft drie a's: een oneven aantal.
 
 ## Opdracht 2
 
@@ -44,11 +35,11 @@ begin = "q0"
 eind = ["q2"]
 ```
 
-**b.** (T1) aabba: q0, q0, q0, q1, q1, q2. Het woord eindigt in q2: geaccepteerd.
+**b.** (T1) q0, q0, q0, q1, q1, q2. Het woord eindigt in q2: geaccepteerd.
 
-**c.** (T1) abab: q0, q0, q1, q2, q2. Geaccepteerd.
+**c.** (T1) q0, q0, q1, q2, q2. Geaccepteerd.
 
-**d.** (I) q2. Daarna blijft de automaat in q2, wat er ook komt (a en b wijzen allebei naar q2). Dat klopt: zodra `ba` is voorgekomen, blijft dat waar. De automaat accepteert dus alle woorden die `ba` bevatten.
+**d.** (I) In q2. a en b wijzen daar allebei naar q2 zelf. Dat moet zo: zodra `ba` is voorgekomen, bevat het woord `ba`, wat er ook nog volgt.
 
 ## Opdracht 3
 
@@ -56,16 +47,16 @@ eind = ["q2"]
 
 | woord | uitkomst |
 | --- | --- |
-| ab | True |
-| aab | True |
-| abb | False |
-| ba | False |
-| abaab | True |
-| (leeg woord) | False |
+| `"ab"` | True |
+| `"aab"` | True |
+| `"abb"` | False |
+| `"ba"` | False |
+| `"abaab"` | True |
+| `""` (het lege woord) | False |
 
-Het lege woord laat de lus nul keer lopen. De functie blijft in q0, en q0 staat niet in `eind`. Veel leerlingen voorspellen dit niet. Laat een leerling die het goed had uitleggen waarom de lus hier niets doet.
+Bij het lege woord loopt de lus nul keer. De functie blijft in q0, en q0 staat niet in `eind`. Veel leerlingen voorspellen dit niet; laat iemand die het goed had uitleggen waarom.
 
-**c.** (T2) Met de tabel van opdracht 2 geeft `accepteert("aabba")` `True`, `accepteert("abab")` `True`, `accepteert("aab")` `False` en `accepteert("ba")` `True`. Dat klopt met de antwoorden van 2b en 2c. De functie is niet veranderd, alleen de gegevens.
+**c.** (T2) aabba: `True`. abab: `True`. aab: `False`. ba: `True`. Dat klopt met 2b en 2c. De functie is niet veranderd, alleen de gegevens.
 
 ## Opdracht 4
 
@@ -75,26 +66,30 @@ Het lege woord laat de lus nul keer lopen. De functie blijft in q0, en q0 staat 
 | --- | --- | --- |
 | `accepteert("ab")` | True | q0, q1, q2; q2 staat in `eind` |
 | `accepteert("a")` | False | q0, q1; q1 is geen eindtoestand |
-| `accepteert("abb")` | False | in q2 is geen pijl voor b (leeg laatje), dus `return False` |
-| `accepteert("ba")` | False | in q0 is geen pijl voor b |
+| `accepteert("abb")` | False | q2 heeft geen pijl voor b (leeg laatje), dus `return False` |
+| `accepteert("ba")` | False | q0 heeft geen pijl voor b |
 
-**c.** (T2) Zonder de twee regels: `KeyError: 'b'`. In Python 3.11 en nieuwer staat in de foutmelding de regel `toestand = tabel[toestand][symbool]` met daaronder `~~~~~~~~~~~~~~~^^^^^^^^^`, waarmee Python aanwijst waar het misgaat; oudere versies laten die aanwijzing weg. Python zocht in het laatje q0 naar de sleutel `"b"` en die staat er niet. Dezelfde fout als in D1.16.
+**c.** (T2) `KeyError: 'b'`. In Python 3.11 en nieuwer wijst de foutmelding met `~~~~~~~~~~~~~~~^^^^^^^^^` onder `tabel[toestand][symbool]` aan waar het misgaat; oudere versies laten die regel weg. Dezelfde fout als in D1.16.
 
-**d.** (I) De regels kijken eerst of de sleutel in het laatje staat. Zo niet, dan stopt de functie met `False` (de automaat zit vast, het woord is afgewezen) in plaats van met een foutmelding.
+**d.** (T2) De sleutel `"b"`, in het laatje van q0.
+
+**e.** (I) De regels kijken eerst of het symbool in het laatje staat. Staat het er niet in, dan geeft de functie `False` terug (de automaat zit vast, het woord is afgewezen) in plaats van een foutmelding.
 
 ## Opdracht 5
 
-**a.** (T2) Drie toestanden q0, q1, q2. q0: a naar q0, b naar q1. q1: a naar q1, b naar q2. q2: a naar q2, geen pijl voor b. Begin q0, eind q2.
+**a.** (T2) Drie toestanden. q0: a naar q0, b naar q1. q1: a naar q1, b naar q2. q2: a naar q2, geen pijl voor b. Beginpijl naar q0, ring om q2.
 
-**b.** (T2) `abab` True, `bb` True, `b` False, `bbb` False. De automaat accepteert woorden met precies twee b's. Elke b brengt je een toestand verder; de a's veranderen niets. Een derde b heeft geen pijl, dus het woord is afgewezen.
+**b.** (T2) abab: ja. bb: ja. b: nee. bbb: nee.
 
-**c.** (I) 101 laatjes. Je moet kunnen onthouden hoeveel b's je al hebt gezien: 0 tot en met 100. Dat zijn 101 verschillende situaties, en elke situatie is een toestand, dus een laatje. (Een 101ste b heeft geen pijl.) Dit is de aanloop naar B3.5: een automaat onthoudt alleen via zijn toestanden.
+**c.** (T2) De woorden met precies twee b's. Elke b brengt je een toestand verder, de a's veranderen niets, en een derde b heeft geen pijl.
 
-**d.** (I) Eigen antwoord. Een goed antwoord merkt op dat je steeds meer toestanden nodig hebt als de woorden langer mogen worden, want elke extra a moet je onthouden. Een leerling die zegt dat het kan met "een teller", denkt aan een programma en niet aan een automaat. Laat dit staan; B3.5 gaat erover.
+**d.** (I) 101 laatjes. De automaat moet onthouden hoeveel b's hij al heeft gezien: 0 tot en met 100. Dat zijn 101 situaties, en elke situatie is een toestand, dus een laatje. Een 101ste b heeft geen pijl. Dit is de aanloop naar B3.5: een automaat onthoudt alleen met zijn toestanden.
+
+**e.** (I) Eigen antwoord. Een goed antwoord merkt op dat je steeds meer toestanden nodig hebt als de woorden langer mogen worden. Wie zegt "met een teller", denkt aan een programma en niet aan een automaat. Laat dit staan; B3.5 gaat erover.
 
 ## Opdracht 6
 
-(T2) Eén mogelijke oplossing:
+**a en b.** (T2) Eén mogelijke oplossing:
 
 ```python
 def accepteert(tabel, begin, eind, woord):

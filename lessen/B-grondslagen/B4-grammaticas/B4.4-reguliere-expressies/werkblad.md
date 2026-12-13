@@ -2,8 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Een patroon past bij een woord als het **hele** woord eraan voldoet. Dit zijn de tekens:
 
 | teken | betekenis | voorbeeld |
@@ -12,21 +10,19 @@ Een patroon past bij een woord als het **hele** woord eraan voldoet. Dit zijn de
 | `?` | 0 of 1 keer wat ervoor staat | `ab?` past bij a en ab |
 | `*` | 0 of meer keer wat ervoor staat | `ab*` past bij a, ab, abb |
 | `+` | 1 of meer keer wat ervoor staat | `ab+` past bij ab, abb |
-| `( )` | een groep als één eenheid | `(ab)+` past bij ab, abab |
+| `( )` | een groep als één geheel | `(ab)+` past bij ab, abab |
 | `\|` | of | `ja\|nee` past bij ja en bij nee |
 | `[ ]` | één teken uit de rij | `[0-9]` is één cijfer, `[a-c]` is a, b of c |
 
-## Opdracht 1: samen (een postcode)
+## Opdracht 1: een patroon voor een postcode
 
-Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB`. De spatie mag ook ontbreken (`1234AB`). Het eerste cijfer is geen 0. In het echt worden de lettercombinaties SA, SD en SS niet gebruikt. Wij houden het eenvoudig: elke combinatie van twee hoofdletters mag.
+Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB`. De spatie mag ook ontbreken: `1234AB`. Het eerste cijfer is geen 0, dus het patroon begint met `[1-9]`. Elke combinatie van twee hoofdletters mag.
 
-**a.** Het eerste cijfer doen we samen: `[1-9]`.
+**a.** Schrijf het hele patroon op. ........................................................
 
-**b.** (schrijven) Schrijf het hele patroon op: ........................................................
+## Opdracht 2: past het woord?
 
-## Opdracht 2: patronen lezen
-
-(traceren) Kruis aan of het woord past. Het hele woord moet passen.
+Omcirkel ja of nee. Het hele woord moet passen.
 
 | patroon | woord | past? |
 | --- | --- | --- |
@@ -37,15 +33,15 @@ Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB
 | `(ab)+` | abab | ja / nee |
 | `(ab)+` | aba | ja / nee |
 | `(ab)+` | ab | ja / nee |
-| `(ab)+` | (leeg woord) | ja / nee |
+| `(ab)+` | het lege woord | ja / nee |
 | `[a-c][0-9]?` | a | ja / nee |
 | `[a-c][0-9]?` | c7 | ja / nee |
 | `[a-c][0-9]?` | d3 | ja / nee |
 | `[a-c][0-9]?` | a77 | ja / nee |
 
-## Opdracht 3: Python (computer)
+## Opdracht 3: test patronen in Python
 
-Typ dit over:
+Hiervoor heb je een computer met Python nodig. Typ dit over:
 
 ```python
 import re
@@ -54,7 +50,7 @@ def past(patroon, tekst):
     return re.fullmatch(patroon, tekst) is not None
 ```
 
-**a.** (traceren) Voorspel eerst, draai dan. Gebruik voor elke regel een print, zoals `print(past("ab*", "abbb"))`.
+**a.** Voorspel eerst wat `past` geeft. Draai daarna, bijvoorbeeld met `print(past("ab*", "abbb"))`.
 
 | patroon | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- | --- |
@@ -65,7 +61,7 @@ def past(patroon, tekst):
 | `(ha)+` | hahah | | |
 | `a+b+` | aab | | |
 
-**b.** (traceren) Test je postcodepatroon van opdracht 1b op deze woorden. Voorspel eerst.
+**b.** Test je postcodepatroon uit opdracht 1. Voorspel eerst.
 
 | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- |
@@ -76,34 +72,56 @@ def past(patroon, tekst):
 | `12345 AB` | | |
 | `1234 ab` | | |
 
-Verzin zelf nog twee woorden die bij je patroon moeten passen, en twee die er niet bij mogen passen. Klopt het?
+**c.** Bedenk twee woorden die bij je postcodepatroon moeten passen en twee die er niet bij mogen passen. Test ze. Klopt je patroon?
 
-## Opdracht 4: patronen schrijven
+..................................................................................
 
-Schrijf een patroon bij elke beschrijving. Test het met `past`.
+## Opdracht 4: schrijf patronen
 
-**a.** (schrijven) Een of meer keer `ha`, en eventueel een uitroepteken erachter: ha, haha!, hahaha. Patroon: ..............................
+Schrijf bij elke beschrijving een patroon. Test het met `past` als je een computer hebt.
 
-**b.** (schrijven) Een tijd zoals `9:05` of `12:30`: één of twee cijfers, een dubbele punt, en twee cijfers voor de minuten (tussen 00 en 59; de uren controleer je niet). Patroon: ..............................
+**a.** Een of meer keer `ha`, met eventueel een uitroepteken erachter: ha, haha!, hahaha.
 
-**c.** (schrijven) `ja` of `nee`, gevolgd door nul of meer uitroeptekens. Patroon: ..............................
+..............................
 
-**d.** (schrijven) Een geldbedrag: één of meer cijfers, en eventueel een komma met precies twee cijfers erachter (12, 12,50 en 7,05 passen; 12,5 en ,50 niet). Patroon: ..............................
+**b.** Een tijd zoals `9:05` of `12:30`: één of twee cijfers, een dubbele punt, en twee cijfers voor de minuten, van 00 tot en met 59. De uren hoef je niet te controleren.
 
-**e.** (schrijven, extra) In B4.3 stond de regel voor een geheel getal in Python: `decinteger ::= nonzerodigit digit* | "0"+`. Schrijf die regel als patroon. Test: 0, 000 en 700 passen, 007 niet. Patroon: ..............................
+..............................
+
+**c.** `ja` of `nee`, met nul of meer uitroeptekens erachter.
+
+..............................
+
+**d.** Een geldbedrag: één of meer cijfers, met eventueel een komma en precies twee cijfers erachter. 12, 12,50 en 7,05 passen; 12,5 en ,50 niet.
+
+..............................
+
+**e. (extra)** In B4.3 stond de regel voor een geheel getal in Python: `decinteger ::= nonzerodigit digit* | "0"+`. Schrijf die regel als patroon. 0, 000 en 700 moeten passen, 007 niet.
+
+..............................
 
 ## Opdracht 5: patroon en automaat
 
-**a.** Teken de automaat bij `ab*` en bij `(ab)+`. Geef de eindtoestanden een dubbele cirkel. Een pijl die je niet tekent, betekent: afgewezen.
+Teken de automaten op de achterkant. Geef eindtoestanden een dubbele cirkel. Een pijl die je niet tekent, betekent: afgewezen.
 
-**b.** Welk patroon hoort bij deze automaat? De woorden beginnen met een vaste letter en eindigen op een vaste letter.
+**a.** Teken de automaat bij `ab*`.
+
+**b.** Teken de automaat bij `(ab)+`.
+
+**c.** Welk patroon hoort bij deze automaat? Begin bij de pijl van q0 naar q1.
 
 ![Automaat met q0, q1 en q2: een a, dan a of b, eindigend op b](afb/begint-a-eindigt-b.svg)
 
-Patroon: ..............................  Tip: begin met de pijl van q0 naar q1.
+..............................
 
-## Opdracht 6: extra (vwo, na B3.5)
+## Opdracht 6: evenveel a's als b's (vwo, extra)
 
-**a.** Probeer een patroon te schrijven voor a<sup>n</sup>b<sup>n</sup>: evenveel b's als a's, eerst alle a's en dan alle b's (ab, aabb, aaabbb). Welk patroon komt het dichtst bij? Welk woord past er dan toch bij, terwijl het niet bij a<sup>n</sup>b<sup>n</sup> hoort?
+De taal a<sup>n</sup>b<sup>n</sup> bestaat uit eerst een aantal a's en dan evenveel b's: ab, aabb, aaabbb, …
 
-**b.** Leg uit waarom het nooit lukt. Gebruik wat je weet van B3.5 en van de les: een patroon is een automaat.
+**a.** Welk patroon komt het dichtst bij deze taal? ..............................
+
+**b.** Noem een woord dat bij je patroon past, maar niet bij a<sup>n</sup>b<sup>n</sup> hoort. ..................
+
+**c.** Leg uit waarom geen enkel patroon precies a<sup>n</sup>b<sup>n</sup> beschrijft. Gebruik wat je weet uit B3.5.
+
+..................................................................................

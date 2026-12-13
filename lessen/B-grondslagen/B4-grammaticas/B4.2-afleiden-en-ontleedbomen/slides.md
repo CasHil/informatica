@@ -140,7 +140,7 @@ Startsymbool: SOM.
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Geen nieuw begrip, wel nieuwe regels. De klas leest ze en ik vraag: "Wat is hier anders dan in de Somtaal?" Er is een TERM erbij. Ik laat de vraag even hangen.
 "Een SOM is een of meer TERMen met plussen ertussen. Een TERM is een of meer cijfers met sterretjes ertussen." Het sterretje * is het maalteken in Python.
-Ik zeg nog niet waarom: dat zien ze straks in de boom. De Rekentaal maakt dezelfde woorden als de platte regel uit B4.1 opdracht 4; die vergelijking is een vraag voor vwo (werkblad opdracht 7).
+Ik zeg nog niet waarom: dat zien ze straks in de boom. De Rekentaal maakt dezelfde woorden als de platte regel uit B4.1 opdracht 4; die vergelijking is een extra vraag (werkblad opdracht 6).
 -->
 
 ---
@@ -285,7 +285,7 @@ UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Ik voer de code live uit. 
 Ik lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
 Typ ik 2+*3, dan krijg ik een SyntaxError: Python kan geen boom maken.
 De klas voorspelt eerst of de boom op die van slide 10 lijkt en let op welk stuk dieper hangt. Een leerling verklaart waarom 3 maal 4 rechts hangt.
-Ik leg niet uit wat ast is. Het gaat om de vorm. Voor wie het wil proberen: werkblad opdracht 8.
+Ik leg niet uit wat ast is. Het gaat om de vorm. Voor wie het wil proberen: werkblad opdracht 7.
 -->
 
 ---
@@ -323,30 +323,30 @@ Werkblad opdracht 1. Wat wordt eerst uitgerekend? Schrijf het op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:33 tot 0:38), doel 1 en 2. Werkblad opdracht 1. Ik doe de eerste drie stappen op het bord (de eerste drie regels van de afleiding staan al op het werkblad), de tweetallen maken de afleiding af (wij doen), daarna tekent iedereen de boom alleen (jij doet).
 Controle: wisbordje met wat eerst rekent. Daarna klik ik het antwoord. Wie 4 + 2 of 2 + 4 schrijft, haalt twee getallen bij elkaar die in de boom geen buren zijn. Wie 18 antwoordt (3 * (2 + 4)), rekent 2 + 4 eerst: terug naar de boom.
-Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdracht 3).
+Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdracht 2).
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4, 5
-- Vwo: opdracht 3, 4, 6
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 2, 3 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2. Klaar? 7 of 8.
+Klaar? Maak opdracht 6 of 7.
 
 </div>
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 8).
-Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 en 8 zijn huiswerk of extra (8 heeft een computer nodig).
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst klassikaal het kortere woord 5*6 op het bord.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7).
+Wie bij controle 4 fout had, doet eerst met mij 5*6 op het bord. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 en 7 zijn extra (7 heeft een computer nodig).
 -->
 
 ---

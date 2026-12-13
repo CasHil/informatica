@@ -4,15 +4,17 @@ Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend. Dat 
 
 ## Opdracht 1
 
-**b.** (T2)
+**a.** (T1) Het lege woord, `(`, `((`, `(((`.
 
-1. Bijvoorbeeld: het lege woord, `(`, `((`, `(((`.
-2. De staart `))`. Dan is `(())` goed en `((())` fout (er blijft één haakje open). De staart `)))` is ook een goed antwoord op "welke staart verraadt het": die maakt `(((` goed en `((` fout.
-3. De automaat is na `((` en na `(((` in dezelfde toestand en leest dezelfde staart `))`. Hij komt dan in dezelfde toestand uit en geeft dus hetzelfde antwoord, maar één woord is goed en het andere fout.
+**b.** (T2) De staart `))`. Dan is `(())` goed en `((())` fout: er blijft één haakje open.
 
-**c.** (T2) De staart `)`. Dan is `()` goed en `((()` fout.
+**c.** (T2) Na `((` en na `(((` staat de automaat in dezelfde toestand en leest hij dezelfde staart `))`. Hij geeft dus hetzelfde antwoord, maar het ene woord is goed en het andere fout.
 
-**d.** (I) Met k toestanden zijn er altijd k + 1 voorvoegsels (a<sup>0</sup> tot en met a<sup>k</sup>), dus altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.
+**d.** (T2) De staart `)`.
+
+**e.** (T1) `()` (goed) en `((()` (fout).
+
+**f.** (I) Met k toestanden neem je k + 1 voorvoegsels (a<sup>0</sup> tot en met a<sup>k</sup>), dus er eindigen altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.
 
 ## Opdracht 2
 
@@ -28,26 +30,35 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 
 ## Opdracht 3
 
-**a.** (T1) 7 toestanden: q0, q1, q2, q3 en r0, r1, r2. q2 betekent: ik heb twee a's gezien. r1 betekent: ik moet nog één b zien. q0 en r0 zijn eindtoestanden (het lege woord en het complete woord).
+**a.** (T1) 7 toestanden: q0, q1, q2, q3 en r0, r1, r2.
 
-**b.** (T2) Voor n tot en met 10: 21 toestanden (q0 tot en met q10, en r0 tot en met r9). Voor n tot en met k: 2k + 1.
+**b.** (T1) q2: ik heb twee a's gezien.
 
-**c.** (I) Voor n tot en met 1 000 000: ja, met 2 000 001 toestanden. Dat is een gigantische automaat, maar eindig. Voor elke n: nee, je zou oneindig veel toestanden nodig hebben.
+**c.** (T1) r1: ik moet nog één b zien.
+
+**d.** (T2) 21 toestanden: q0 tot en met q10, en r0 tot en met r9.
+
+**e.** (T2) 2k + 1.
+
+**f.** (I) Ja, met 2 000 001 toestanden. Dat is een gigantische automaat, maar eindig.
+
+**g.** (I) Nee. Voor elke n heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal.
 
 ## Opdracht 4
 
 **a.** (T2)
 
-0. Nee. Achter a<sup>i</sup> past nog b<sup>i</sup>, en het woord a<sup>i</sup>b<sup>i</sup> moet hij accepteren. Zat hij al vast, dan was dat woord afgewezen. Elk voorvoegsel eindigt dus in een van de k toestanden.
 1. k + 1 voorvoegsels.
 2. Er zijn k toestanden, dus twee voorvoegsels eindigen in dezelfde toestand.
 3. a<sup>i</sup>b<sup>i</sup> hoort bij de taal; a<sup>j</sup>b<sup>i</sup> hoort er niet bij (j is niet gelijk aan i).
-4. Dezelfde toestand, dezelfde staart b<sup>i</sup>: dus hetzelfde antwoord (allebei geaccepteerd of allebei afgewezen).
-5. Een tegenspraak; er bestaat geen eindige automaat voor a<sup>n</sup>b<sup>n</sup>.
+4. Dezelfde toestand en dezelfde staart b<sup>i</sup>, dus hetzelfde antwoord (allebei geaccepteerd of allebei afgewezen).
+5. Een tegenspraak: er bestaat geen eindige automaat voor a<sup>n</sup>b<sup>n</sup>.
 
-**b.** (I) Dezelfde voorvoegsels a<sup>0</sup>, ..., a<sup>k</sup>; staart b<sup>i</sup>. a<sup>i</sup>b<sup>i</sup> heeft evenveel a's als b's, a<sup>j</sup>b<sup>i</sup> niet.
+**b.** (T2) Nee. Achter a<sup>i</sup> past nog b<sup>i</sup>, en dat woord moet hij accepteren. Zat hij al vast, dan werd dat woord afgewezen. Elk voorvoegsel eindigt dus in een van de k toestanden.
 
-**c.** (I) Ook hier eindigen twee van de voorvoegsels a<sup>0</sup> tot en met a<sup>k</sup> in dezelfde toestand. Maar nu is er een automaat waarbij dat geen kwaad kan: als de twee voorvoegsels allebei een even of allebei een oneven aantal a's hebben, bijvoorbeeld a<sup>i</sup> en a<sup>i+2</sup>, is er geen staart die het ene woord goed en het andere fout maakt. Voor elke staart horen ze hetzelfde antwoord te krijgen. Er is dus geen tegenspraak; het argument loopt vast bij stap 3. Dat past bij de automaat met twee toestanden: de toestand onthoudt alleen even of oneven, en dat is genoeg. (Eindigen een even en een oneven voorvoegsel samen, dan is die automaat wel fout: de lege staart verraadt het.)
+**c.** (I) Dezelfde voorvoegsels a<sup>0</sup>, …, a<sup>k</sup> en de staart b<sup>i</sup>. a<sup>i</sup>b<sup>i</sup> heeft evenveel a's als b's, a<sup>j</sup>b<sup>i</sup> niet.
+
+**d.** (I) Het loopt vast bij stap 3. Ook hier eindigen twee voorvoegsels in dezelfde toestand, maar bij de goede automaat hebben die allebei een even of allebei een oneven aantal a's, bijvoorbeeld a<sup>i</sup> en a<sup>i+2</sup>. Dan maakt geen enkele staart het ene woord goed en het andere fout, dus er is geen tegenspraak. Dat past bij de automaat met twee toestanden: hij hoeft alleen even of oneven te onthouden.
 
 ## Opdracht 5
 
@@ -61,9 +72,11 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 | `klopt("(()")` | False |
 | `klopt("")` | True |
 
-**b.** (T1) `True`. `aantal` wordt 1000 onderweg.
+**b.** (T1) `True`.
 
-**c.** (I) De variabele `aantal`: die kan elk getal bewaren, ook 1000 of een miljoen. Een eindige automaat heeft alleen zijn toestand, en dat zijn er een vast aantal. (Ook goed: het getal kan groeien, het aantal toestanden niet.)
+**c.** (T1) 1000.
+
+**d.** (I) De variabele `aantal`: die kan elk getal bewaren, ook 1000 of een miljoen. Een eindige automaat heeft alleen zijn toestand, en daarvan heeft hij een vast aantal.
 
 ## Opdracht 6
 
@@ -75,9 +88,11 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 | r1 | r2 | r0 |
 | r2 | r1 | r2 |
 
-**b.** (T1) 110: r0, r1, r0, r0 (accepteert; 6 is deelbaar door 3). 101: r0, r1, r2, r2 (afgewezen; 5 niet).
+**b.** (T1) 110: r0, r1, r0, r0. 101: r0, r1, r2, r2.
 
-**c.** (I) Voor de deelbaarheid door 3 telt alleen de rest. Elk volgend cijfer verandert de rest volgens de regel (2 × r + d) mod 3, en de rest is altijd 0, 1 of 2, hoe lang het getal ook is. Dat is een grens, dus past het in een eindige automaat.
+**c.** (T1) 110: het eindigt in r0, want 6 is deelbaar door 3. 101 eindigt in r2 en wordt afgewezen.
+
+**d.** (I) Voor de deelbaarheid door 3 telt alleen de rest. Elk volgend cijfer verandert de rest volgens de regel (2 × r + d) mod 3, en de rest is altijd 0, 1 of 2, hoe lang het getal ook is. Dat is een grens, dus past het in een eindige automaat.
 
 ## Exit-ticket
 

@@ -1,10 +1,10 @@
 # Antwoorden B4.4: Reguliere expressies
 
-Alle patronen zijn met `re.fullmatch` in Python 3.13 getest en alle uitkomsten zijn nagerekend. De automaten van de slides zijn met een programma vergeleken met hun patroon, voor alle woorden tot en met zeven tekens.
+Alle patronen zijn met `re.fullmatch` in Python 3.15 getest en alle uitkomsten zijn nagerekend. De automaten van de slides zijn met een programma vergeleken met hun patroon, voor alle woorden tot en met zeven tekens.
 
 ## Opdracht 1
 
-**b.** (T2) `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
+**a.** (T2) `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
 
 Veelgemaakte fouten:
 
@@ -61,7 +61,9 @@ Waarom: `ab*` is een a met nul of meer b's erachter. `(ab)+` is ab, één of mee
 | `12345 AB` | False |
 | `1234 ab` | False |
 
-Een correct patroon geeft deze zes uitkomsten. Als er een afwijkt, ligt het meestal aan de spatie, aan `[A-Z]` of aan een plus waar een vast aantal cijfers hoort.
+Een goed patroon geeft deze zes uitkomsten. Wijkt er een af, dan ligt het meestal aan de spatie, aan `[A-Z]` of aan een plus waar een vast aantal cijfers hoort.
+
+**c.** (T2) Eigen antwoord. Bijvoorbeeld: `9999ZZ` en `1000 AA` moeten passen; `1234-AB` en `1234  AB` (twee spaties) niet.
 
 ## Opdracht 4
 
@@ -77,18 +79,19 @@ Een correct patroon geeft deze zes uitkomsten. Als er een afwijkt, ligt het mees
 
 ## Opdracht 5
 
-**a.** (T1)
+**a.** (T1) q0 (begintoestand, geen eindtoestand) heeft een pijl a naar q1. q1 is een eindtoestand en heeft een lus voor b. q0 heeft geen pijl voor b.
 
-- `ab*`: q0 (begintoestand, geen eindtoestand) heeft een pijl a naar q1. q1 is een eindtoestand en heeft een lus voor b. q0 heeft geen pijl voor b.
-- `(ab)+`: q0 heeft een pijl a naar q1, q1 een pijl b naar q2. q2 is een eindtoestand en heeft een pijl a terug naar q1. Zo past abab: q0, q1, q2, q1, q2.
+**b.** (T1) q0 heeft een pijl a naar q1, q1 een pijl b naar q2. q2 is een eindtoestand en heeft een pijl a terug naar q1. Zo past abab: q0, q1, q2, q1, q2.
 
-**b.** (T2) `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon beschrijft woorden die met a beginnen en op b eindigen. De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.
+**c.** (T2) `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon beschrijft woorden die met a beginnen en op b eindigen. De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.
 
 ## Opdracht 6
 
-**a.** (I) `a*b*` komt het dichtst bij, maar past ook bij aab, abb en a, die niet bij a<sup>n</sup>b<sup>n</sup> horen. Een patroon dat telt hoeveel a's er waren, bestaat niet.
+**a.** (I) `a*b*` (of `a+b+`).
 
-**b.** (I) Elk patroon is een automaat (slide 13 en 14). Een eindige automaat heeft een eindig geheugen en kan niet tellen zonder grens (B3.5, duivenhokargument). Dus geen enkel patroon kan a<sup>n</sup>b<sup>n</sup> beschrijven. Daarvoor is iets sterkers nodig, zoals een grammatica (B4.5).
+**b.** (I) Bijvoorbeeld aab of abb. Bij `a*b*` past ook a.
+
+**c.** (I) Elk patroon is een automaat (slide 13 en 14). Een eindige automaat heeft een eindig geheugen en kan niet tellen zonder grens (B3.5, duivenhokargument). Dus geen enkel patroon kan a<sup>n</sup>b<sup>n</sup> beschrijven. Daarvoor is iets sterkers nodig, zoals een grammatica (B4.5).
 
 ## Exit-ticket
 
