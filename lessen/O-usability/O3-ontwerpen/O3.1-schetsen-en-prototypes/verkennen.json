@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "een-prototype-met-schermen",
     "titel": "Een prototype met schermen",
-    "intro": "Een prototype is een snelle versie van een app waarmee je ideeën kunt testen voordat je de echte app bouwt. Zo'n prototype bestaat uit schermen, met pijlen ertussen: wat gebeurt er als je op een knop tikt? Dit is een prototype van de app Leenbox (verzonnen), waarin je de lening van een oplader verlengt. Eerst zie je scherm 1, met geel de knop die je moet tikken. Met **Volgende** komen de volgende schermen en de pijlen ertussen.",
+    "intro": "Een prototype is een reeks schermen met pijlen ertussen: wat gebeurt er als je op een knop tikt? Dit prototype van de app Leenbox laat zien hoe je de lening van een oplader verlengt; de gele rand wijst de knop aan waarop je tikt. Met **Volgende** komen de volgende schermen en de pijlen erbij.",
     "begrippen": [
       {
         "term": "Prototype",
@@ -41,7 +41,7 @@
     "component": "Ladder",
     "slug": "soorten-prototypes",
     "titel": "Soorten prototypes",
-    "intro": "Een prototype kun je op veel manieren maken, van een schetsje tot een echt gebouwde app. Hoe verder je gaat, hoe duurder het wordt. Je kiest daarom het goedkoopste prototype waarmee je je vraag nog kunt beantwoorden. Hier zie je vier soorten, van schets tot echt gebouwd. Bij elke soort staat welke vraag je ermee beantwoordt en hoeveel het ongeveer kost. Ga met **Volgende** door de vier treden. De kosten zijn richtgetallen.",
+    "intro": "Een prototype kan een schets zijn, maar ook een echt gebouwde app; hoe verder je gaat, hoe duurder. Bij elke trede staat welke vraag je ermee beantwoordt en ongeveer wat het kost. Ga met **Volgende** door de vier treden.",
     "begrippen": [
       {
         "term": "Prototype",
@@ -76,7 +76,7 @@
     "dia": 13,
     "slug": "toestanden-van-een-knop",
     "titel": "Toestanden van een knop",
-    "intro": "Een knop in een app doet niet altijd hetzelfde. Hij kan klaar staan, bezig zijn, gelukt zijn of mislukken. Dat noem je de toestanden. Een goed prototype ontwerpt ze alle vier, want de gebruiker ziet ze in het echt ook. Hier zie je de knop **Verleng** van de app Leenbox (verzonnen) in vier toestanden. Bedenk eerst zelf: wat kan er bij verlengen nog meer gebeuren dan dat het lukt? Ga dan met **Volgende** door de vier schermen.",
+    "intro": "Na een tik kan een scherm klaarstaan, bezig zijn, gelukt zijn of mislukken: dat zijn de toestanden. Bedenk eerst wat er bij **Verleng** in de app Leenbox nog meer kan gebeuren dan dat het lukt. Ga dan met **Volgende** door de vier schermen.",
     "begrippen": [
       {
         "term": "Toestand",

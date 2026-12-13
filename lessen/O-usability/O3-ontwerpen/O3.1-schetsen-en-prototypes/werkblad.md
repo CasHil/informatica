@@ -2,15 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Leenbox is een verzonnen app van de mediatheek (O2.3). Je tekent met potlood of stift op de kaders hieronder, of op losse velletjes papier.
+Je tekent met potlood of stift in de kaders, of op losse velletjes papier.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: teken, ruil, tik
 
-## Opdracht 1: teken, ruil, tik (ontdekken)
+In de app Leenbox van de mediatheek verleng je een lening met een knop met een klok erop. Testers snapten die klok niet. Het team vervangt hem door een knop met tekst.
 
-In O2.3 hoorde je dat de klok bij Verlengen niet werd herkend. Het team vervangt hem door een knop. Teken het ene scherm waarop iemand zijn lening verlengt.
-
-**a.** Teken het scherm (versie 1).
+**a.** Teken het scherm waarop iemand zijn lening verlengt.
 
 ```
 +--------------------------+
@@ -28,31 +26,31 @@ In O2.3 hoorde je dat de klok bij Verlengen niet werd herkend. Het team vervangt
 +--------------------------+
 ```
 
-**b.** Je buur doet de taak op jouw schets. Hij zegt hardop wat hij verwacht, jij zwijgt. Schrijf op wat hij zegt.
+**b.** Je buur doet de taak op jouw schets en zegt hardop wat hij verwacht. Jij zwijgt. Schrijf op wat hij zegt of doet.
 
-| Wat zei hij of deed hij? | Wat verwachtte hij? |
+| Wat zei of deed hij? | Wat verwachtte hij? |
 | --- | --- |
 | | |
 | | |
 | | |
 
-Aantal problemen in ronde 2: ........
+**c.** Teken op een tweede vel het scherm dat verschijnt na zijn tik. Je buur doet de taak opnieuw. Schrijf weer op wat hij zegt of doet.
 
-**c.** Teken op een tweede vel het scherm dat verschijnt na zijn tik. Je buur doet de taak opnieuw. Schrijf op wat je nu zag.
-
-| Wat zei hij of deed hij? | Wat verwachtte hij? |
+| Wat zei of deed hij? | Wat verwachtte hij? |
 | --- | --- |
 | | |
 | | |
 | | |
 
-Aantal problemen in ronde 3: ........
+**d.** Welk probleem zag je bij c, dat je bij b nog niet zag?
 
-Wat zag je in ronde 3 wat je in ronde 2 miste? ..............................................................
+...............................................................................................
 
-## Opdracht 2: Reserveren (begeleide inoefening)
+## Opdracht 2: teken het prototype van Reserveren
 
-Taak: een oplader voor morgen reserveren. We tekenen samen scherm 1 tot en met 3. Scherm 4 doe je alleen. Zet een gele of dikke rand om het onderdeel waar de tester tikt, en schrijf bij elk scherm naar welk scherm de tik leidt.
+Taak: een oplader voor morgen reserveren. Scherm 1 tot en met 3 teken je samen met je docent, scherm 4 alleen.
+
+**a.** Teken de vier schermen. Zet een dikke rand om de knop waarop de tester tikt, en schrijf eronder naar welk scherm die tik gaat.
 
 Scherm 1
 
@@ -132,19 +130,19 @@ Scherm 4
 +--------------------------+
 ```
 
-Toestand van dit scherm: ........................  Tik op ........................ en ga naar scherm ........
+Tik op ........................ en ga naar scherm ........
 
-Hoeveel schermen heeft je prototype minstens? ........
+**b.** Hoeveel schermen heeft dit prototype minstens nodig? ........
 
-## Opdracht 3: Zeg een reservering af (havo en vwo)
+## Opdracht 3: maak een prototype voor afzeggen
 
-Probleem E uit O2.3: afzeggen gaat zonder vraag vooraf en je kunt het niet terugdraaien. Maak een papieren prototype van de taak "zeg je reservering voor donderdag af" met minstens vier schermen, met de bevestiging en een manier om het terug te draaien.
+In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per ongeluk, dan ben je je reservering kwijt. Maak een papieren prototype voor de taak "zeg je reservering voor donderdag af". Zorg dat de app eerst vraagt of je het zeker weet, en dat je het kunt terugdraaien.
 
-**a.** Teken de schermen op losse velletjes. Wil je ze later niet kwijt, nummer ze.
+**a.** Teken minstens vier schermen op losse velletjes. Nummer ze.
 
-**b.** Maak een tabel van je prototype:
+**b.** Vul de tabel van je prototype in.
 
-| Scherm | Titel | Wat staat erop (knoppen)? | Tik op | Gaat naar scherm |
+| Scherm | Titel | Knoppen | Tik op | Gaat naar scherm |
 | --- | --- | --- | --- | --- |
 | 1 | | | | |
 | 2 | | | | |
@@ -152,9 +150,11 @@ Probleem E uit O2.3: afzeggen gaat zonder vraag vooraf en je kunt het niet terug
 | 4 | | | | |
 | 5 | | | | |
 
-Welke toestand heb je getekend (normaal, bezig, gelukt, mislukt, anders)? ..........................
+**c.** Welke toestanden heb je getekend? Kies uit normaal, bezig, gelukt en mislukt.
 
-**c.** Test met je buur (3 minuten): jij speelt de computer, hij doet de taak. Je zegt niets en schrijft op.
+...............................................................................................
+
+**d.** Test je prototype met je buur, 3 minuten. Jij speelt de computer en zegt niets. Schrijf op wat je ziet.
 
 | Wat deed of zei hij? | Wat verwachtte hij? | Probleem in je prototype |
 | --- | --- | --- |
@@ -162,29 +162,42 @@ Welke toestand heb je getekend (normaal, bezig, gelukt, mislukt, anders)? ......
 | | | |
 | | | |
 
-## Opdracht 4: een keuze met een reden (vwo in de les, havo huiswerk, ongeveer 8 minuten)
+## Opdracht 4: onderbouw twee keuzes
 
-Kies twee ontwerpkeuzes in je prototype van opdracht 3 en zeg bij elk welk model uit O1 erbij past. De modellenkaart staat achterop. Schrijf ook wat je verwacht dat de tester doet.
+Kies twee ontwerpkeuzes uit je prototype van opdracht 3. Schrijf bij elke keuze welk model uit de tabel erbij past, en wat je verwacht dat de tester doet.
 
-| Ontwerpkeuze | Model | Wat verwacht je dat er gebeurt? |
+| Model | Wat zegt het? | Wat betekent het voor een ontwerp? |
+| --- | --- | --- |
+| Opvallen | Eén kenmerk dat afwijkt (kleur, grootte) valt meteen op. Een combinatie van kenmerken niet | Geef alleen de belangrijkste knop een eigen kleur of grootte |
+| Groeperen | Wat dicht bij elkaar staat of op elkaar lijkt, hoort bij elkaar | Zet bij elkaar wat bij elkaar hoort; wat anders is, krijgt ruimte |
+| Werkgeheugen | Je onthoudt ongeveer vier dingen tegelijk | Laat de gebruiker niet meer dan vier dingen onthouden |
+| Herkennen | Herkennen is makkelijker dan herinneren | Laat zien wat kan, zodat de gebruiker niets hoeft te onthouden |
+| Aandacht | Je let op één ding tegelijk; iets opvallends trekt je weg van je taak | Geen meldingen of beweging die niet bij de taak horen |
+| Fitts | Een doel raak je sneller als het dichtbij en breed is. Een doel aan de rand telt als heel breed | Maak vaak gebruikte knoppen groot en dichtbij, of zet ze aan de rand |
+| Hick | Elke verdubbeling van het aantal keuzes kost een vast stukje tijd extra | Minder keuzes per scherm |
+| Kleur en contrast | Sommige mensen zien het verschil tussen rood en groen niet. Gewone tekst heeft een contrast van minstens 4,5 : 1 nodig | Gebruik naast kleur ook tekst of vorm, en donkere tekst op een lichte achtergrond |
+
+| Ontwerpkeuze | Model | Wat verwacht je dat de tester doet? |
 | --- | --- | --- |
 | | | |
 | | | |
 
-## Opdracht 5: kies het prototype (huiswerk, ongeveer 6 minuten)
+## Opdracht 5: kies het prototype
 
-Kies bij elke vraag het goedkoopste prototype dat antwoord kan geven (schets, papier, klikbaar, echt gebouwd) en zeg waarom.
+Kies bij elke vraag het goedkoopste prototype dat antwoord geeft: schets, papier, klikbaar of echt gebouwd. Schrijf erbij waarom.
 
-| Vraag | Prototype | Waarom |
+| Vraag | Prototype | Waarom? |
 | --- | --- | --- |
 | Snapt een tester wat de knop met de klok betekent? | | |
 | Hoeveel seconden duurt het om een lening te verlengen? | | |
 | Werkt het verlengen als er duizend leningen zijn? | | |
 | Weet iemand wat hij na Verleng moet tikken? | | |
 
-## Opdracht 6: toestanden van een zoekveld (huiswerk, ongeveer 8 minuten, vwo)
+## Opdracht 6: toestanden van een zoekveld (vwo)
 
-Een zoekveld in Leenbox kan in meer toestanden staan dan alleen "leeg" en "gevuld". Noem vijf toestanden en schrijf bij elk wat de gebruiker ziet. Teken er twee.
+Een zoekveld in Leenbox kan in meer toestanden staan dan alleen leeg en gevuld.
+
+**a.** Noem vijf toestanden. Schrijf bij elke toestand wat de gebruiker ziet.
 
 | Toestand | Wat ziet de gebruiker? |
 | --- | --- |
@@ -194,28 +207,4 @@ Een zoekveld in Leenbox kan in meer toestanden staan dan alleen "leeg" en "gevul
 | 4. | |
 | 5. | |
 
-## Exit-ticket (op een los briefje)
-
-1. Wat kan alleen een prototype?
-2. Je wilt weten of testers de knop Verleng vinden. Welk prototype past, en waarom?
-3. Een prototype voor "bestel een tosti" heeft drie schermen: kies, betaal, klaar. Welk scherm mist?
-4. Wat snap je nog niet helemaal?
-
-<div style="page-break-before: always"></div>
-
-## Modellenkaart (thema O)
-
-Dit zijn de modellen uit O1.1 tot en met O1.4 in een regel. Bij een ontwerpkeuze noem je het model, en zeg je wat je ervan verwacht.
-
-| Model | Wat zegt het | Vertaling naar een ontwerp |
-| --- | --- | --- |
-| Opvallen (O1.1) | Eén kenmerk dat afwijkt (kleur, grootte) valt op zonder zoeken. Een combinatie van kenmerken valt niet op | Geef alleen het belangrijkste, zoals de actieknop, een eigen kleur of grootte |
-| Groeperen (O1.1) | Wat dichtbij staat (nabijheid) of er gelijk uitziet (gelijkheid), hoort bij elkaar | Zet bij elkaar wat bij elkaar hoort. Wat anders is, krijgt meer ruimte of een ander uiterlijk |
-| Werkgeheugen (O1.2) | Je houdt ongeveer vier brokken tegelijk vast | Vraag niet om meer dan ongeveer vier dingen tegelijk te onthouden |
-| Herkennen (O1.2) | Herkennen (zien en weten) is makkelijker dan herinneren (uit je hoofd halen) | Laat zien wat kan. De gebruiker hoeft niets te onthouden (regel 6) |
-| Aandacht (O1.2) | Je richt je aandacht op één ding tegelijk. Iets opvallends haalt hem van de taak | Gebruik geen melding of beweging die niet bij de taak hoort |
-| Fitts (O1.3) | Een doel raak je sneller als de verhouding afstand : breedte kleiner is. Een doel aan de rand telt als heel breed | Maak vaak gebruikte knoppen groot en dichtbij, of zet ze in een hoek of aan een rand |
-| Hick (O1.3) | Elke verdubbeling van het aantal opties kost een vast stukje keuzetijd extra | Minder opties per scherm |
-| Kleur en contrast (O1.4) | Sommige mensen verwarren rood en groen (kegeltjes). Gewone tekst heeft een contrast van minstens 4,5 : 1 nodig | Zet naast kleur ook tekst of vorm. Kies donkere tekst op een lichte achtergrond |
-
-Wijkt een model af van wat je in de les kreeg, gebruik dan je eigen aantekeningen. Het gaat om de gedachtegang: keuze, model, verwachting.
+**b.** Teken twee van die toestanden.

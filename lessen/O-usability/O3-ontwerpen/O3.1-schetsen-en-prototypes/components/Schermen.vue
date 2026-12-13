@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Schermen van een prototype voor Leenbox (verzonnen app): "verleng je lening".
+ * Schermen van een prototype voor Leenbox: "verleng je lening".
  * Het beeld hangt alleen af van het kliknummer (zet `clicks:` op 3).
  *
  *   modus="pad"          schermen verbonden met pijlen: klik 0 scherm 1, klik 1 scherm 2, klik 2 scherm 3,
