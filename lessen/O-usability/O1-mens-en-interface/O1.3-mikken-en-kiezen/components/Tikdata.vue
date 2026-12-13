@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * De docent vult in hoeveel tikken de klas gemiddeld haalde per bord (in tien seconden).
- * De balken groeien mee. "Voorbeeld" laadt verzonnen waarden als de klas geen gegevens heeft.
+ * De balken groeien mee. "Voorbeeld" laadt voorbeeldwaarden als de klas geen gegevens heeft.
  * Interactief onderdeel; geen kliknummer.
  */
 import { computed, ref } from 'vue'
