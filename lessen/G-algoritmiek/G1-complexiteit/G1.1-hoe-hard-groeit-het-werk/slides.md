@@ -261,7 +261,7 @@ Het 2ⁿ-algoritme duurt bij n = 40 achttien minuten.
 CONTROLE 3 (0:30 tot 0:31). Doel 3. De klas gebruikt de wisbordjes. Een dag is 1440 minuten. Elke n erbij verdubbelt: 18, 36, 72, 144, 288, 576, 1152 (n = 46, ongeveer 19 uur; zonder afronden 19,5 uur), 2304 (n = 47, ruim een dag).
 Goed: A. Een leerling zegt de verdubbelrij hardop.
 B: de leerling rekent lineair: 18 minuten erbij per n. C: de leerling stopt na één verdubbeling. D: de leerling onthoudt dat n = 50 al 13 dagen is en kiest dat getal.
-Heeft minder dan 80% het goed, dan verdubbel ik de rij op het bord en begint het zelfstandig werken met opdracht 2 klassikaal.
+Heeft minder dan 80% het goed, dan verdubbel ik de rij op het bord en begint het zelfstandig werken met opdracht 2a klassikaal.
 -->
 
 ---
@@ -281,32 +281,33 @@ Exponentieel: bij één n erbij verdubbelt het werk. Bij een dubbele n wordt het
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Werkblad opdracht 1. 1a doe ik voor (ik doe): "Ik deel 140 door 70 en 280 door 140: beide 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal, zelfs lineair." 1b in tweetallen (wij doen). 1c alleen (jij doet).
-Na 1c, op het wisbordje, voordat ik klik: "Polynomiaal of exponentieel? En met welke factor groeit het van n = 10 naar n = 11?" Goed: exponentieel, × 2 (5 · 2ⁿ).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Werkblad opdracht 1. Het voorbeeld in het kader doe ik voor: "Ik deel 140 door 70 en 280 door 140: allebei 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal, zelfs lineair." 1a in tweetallen, 1b alleen.
+Na 1b, op het wisbordje, voordat ik klik: "Polynomiaal of exponentieel? En met welke factor groeit het van n = 10 naar n = 11?" Goed: exponentieel, × 2 (5 · 2ⁿ).
 Wie polynomiaal zegt, deelde 5 242 880 door 10 240 en zag niet dat de factor zelf groeit: ik ga terug naar slide 12, rij D. Wie × 1,1 zegt, kijkt naar het verschil en niet naar de factor.
-Heeft minder dan 80% het goed, dan doen we opdracht 1c nog een keer samen en wordt het zelfstandig werken korter (alleen opdracht 2).
+Heeft minder dan 80% het goed, dan doen we opdracht 1b nog een keer samen en wordt het zelfstandig werken korter (alleen opdracht 2a).
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3a, 3b
-- Vwo: opdracht 2, 4a, 4b
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2a, 3a en 3b
+- Vwo: opdracht 2a, 4a, 4b en 4c
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo 3c, vwo 4c. Ik kijk mee.
+Klaar? Havo 3c, vwo 4d. De rest maak je thuis.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo 3c, vwo 4c). Alles gaat op papier, rekenmachine mag. Een dag is 86 400 seconden, een jaar ongeveer 31 miljoen.
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Huiswerk: opdracht 6 (Python, 15 minuten), voor vwo ook 4c en 5.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles gaat op papier, een rekenmachine mag.
+Huiswerk is de rest: havo opdracht 2b tot en met 2d, 3c, 3d en 6; vwo 2b tot en met 2d, 4d, 4e, 5 en 6. Voor opdracht 6 is een computer nodig.
+Ik loop eerst langs wie bij controle 3 of 4 twijfelde: die werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---
