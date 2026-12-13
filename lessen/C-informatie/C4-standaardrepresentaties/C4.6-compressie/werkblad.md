@@ -2,25 +2,23 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo schrijf je een rij als stukken.** `#` is zwart, `.` is wit. Je schrijft op hoe lang elk stuk van dezelfde kleur is. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0.
 
-Afspraak bij alle plaatjes: `#` is zwart, `.` is wit. Een rij wordt geschreven als stukken. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0.
+## Opdracht 1: schrijf rijen als stukken
 
-## Opdracht 1: samen
-
-**a.** Schrijf deze rij als stukken (ik doe voor).
+**a.** Schrijf deze rij als stukken.
 
 `........####............`  Stukken: ..............
 
-**b.** Schrijf deze rij als stukken (wij doen samen).
+**b.** Schrijf deze rij als stukken.
 
 `####....####....####....`  Stukken: ..............
 
-**c.** Schrijf deze rij als stukken (jij doet, op je wisbordje).
+**c.** Schrijf deze rij als stukken.
 
 `......##########......##`  Stukken: ..............
 
-**d.** Teken de rijen bij deze stukken. Elke rij is 24 pixels lang. Controleer of de getallen optellen tot 24.
+**d.** Teken de rij bij deze stukken. Elke rij is 24 pixels lang.
 
 1. 0 3 9 3 9: ........................
 2. 4 6 4 2 8: ........................
@@ -36,27 +34,44 @@ Afspraak bij alle plaatjes: `#` is zwart, `.` is wit. Een rij wordt geschreven a
 ............
 ```
 
-**a.** Schrijf elke rij als stukken en tel hoeveel getallen je in totaal hebt.
+**a.** Schrijf elke rij als stukken.
 
-**b.** Elk getal past in 4 bits (de stukken zijn hoogstens 12 lang, en 2 tot de macht 4 is 16). Hoeveel bits kost het plaatje met stukken? En zonder, met één bit per pixel?
+| rij | stukken |
+| --- | --- |
+| 1 | |
+| 2 | |
+| 3 | |
+| 4 | |
+| 5 | |
+| 6 | |
 
-**c.** (huiswerk) Een dambord van 12 bij 6 heeft rijen als `#.#.#.#.#.#.` en `.#.#.#.#.#.#`. Schrijf de eerste rij als stukken. Past het hele dambord met stukken in minder bits dan met één bit per pixel? Reken het uit.
+**b.** Elk getal past in 4 bits. Hoeveel bits kost het plaatje met stukken?
 
-## Opdracht 3: codes lezen en tellen (havo en vwo)
+**c.** Hoeveel bits kost het plaatje zonder stukken, met één bit per pixel?
+
+**d.** Een dambord van 12 bij 6 heeft om en om de rijen `#.#.#.#.#.#.` en `.#.#.#.#.#.#`. Schrijf de rij `#.#.#.#.#.#.` als stukken.
+
+**e.** Kost het hele dambord met stukken minder bits dan met één bit per pixel? Reken het uit.
+
+## Opdracht 3: codes lezen en bits tellen
 
 Deze codes horen bij een weerbericht: zon is `0`, wolk is `10`, regen is `110`, storm is `111`.
 
-**a.** Lees `1110100110` met de boom. Schrijf op wat er staat.
+**a.** Wat staat er in `1110100110`?
 
-**b.** Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes? Hoeveel bits met de vaste code van 2 bits per uur?
+**b.** Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes?
 
-**c.** (vwo: huiswerk) Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes? Wat zegt dit over deze codes?
+**c.** Hoeveel bits kost hetzelfde bericht met een vaste code van 2 bits per uur?
 
-## Opdracht 4: met of zonder verlies? (havo en vwo)
+**d.** (vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes van a?
 
-**a.** Zet een kruisje: mag dit met verlies gecomprimeerd worden, of juist niet? Schrijf erbij waarom.
+**e.** (vwo) Wat zegt dat over deze codes?
 
-| Bestand | Met verlies mag | Zonder verlies | Waarom |
+## Opdracht 4: met of zonder verlies?
+
+**a.** Mag dit bestand met verlies kleiner gemaakt worden, of alleen zonder verlies? Zet een kruisje en schrijf erbij waarom.
+
+| Bestand | Met verlies mag | Alleen zonder verlies | Waarom |
 | --- | --- | --- | --- |
 | De programmacode van je project | | | |
 | Een vakantiefoto in een chat | | | |
@@ -65,28 +80,37 @@ Deze codes horen bij een weerbericht: zon is `0`, wolk is `10`, regen is `110`, 
 | Een röntgenfoto voor een arts | | | |
 | Een logo met drie kleuren | | | |
 
-**b.** (huiswerk) Een cd gebruikt 1 411 200 bits per seconde. Een mp3 gebruikt 128 000 bits per seconde. Reken uit:
+Een cd gebruikt 1 411 200 bits per seconde, een mp3 128 000 bits per seconde. Een byte is 8 bits, een megabyte is 1 000 000 bytes.
 
-1. Hoeveel megabyte kost 1 minuut op een cd? (1 byte is 8 bits, 1 megabyte is 1 000 000 bytes.)
-2. Hoeveel megabyte kost 1 minuut als mp3?
-3. Hoeveel keer kleiner is de mp3?
-4. Hoeveel liedjes van 3,5 minuut als mp3 passen er op 1000 megabyte?
+**b.** Hoeveel megabyte kost 1 minuut op een cd?
 
-## Opdracht 5: een boom bouwen (vwo)
+**c.** Hoeveel megabyte kost 1 minuut als mp3?
 
-Een robot stuurt elk uur een melding, 20 uur lang. G (alles goed) komt 9 keer voor, B (batterij laag) 6 keer, C (geen contact) 3 keer, D (deur open) 1 keer en E (alarm) 1 keer.
+**d.** Hoeveel keer kleiner is de mp3?
 
-**a.** Met een vaste code van 3 bits per melding: hoeveel bits kost dit bericht?
+**e.** Hoeveel liedjes van 3,5 minuut passen er als mp3 in 1000 megabyte?
 
-**b.** Bouw een boom met dit idee. Zet de vijf meldingen met hun aantal naast elkaar. Voeg steeds de twee met het laagste aantal samen tot één knoop met de som. Ga door tot er één knoop over is. Schrijf op wat je steeds samenvoegt.
+## Opdracht 5: een codeboom bouwen (vwo)
 
-**c.** Zet links op 0 en rechts op 1 en schrijf de code van elke melding op.
+Een robot stuurt 20 uur lang elk uur een melding:
 
-**d.** Hoeveel bits kost het bericht nu? Hoeveel is dat minder dan bij a?
+| melding | G (alles goed) | B (batterij laag) | C (geen contact) | D (deur open) | E (alarm) |
+| --- | --- | --- | --- | --- | --- |
+| aantal | 9 | 6 | 3 | 1 | 1 |
 
-**e.** (huiswerk) Leg uit waarom geen code het begin van een andere is.
+**a.** Hoeveel bits kost dit bericht met een vaste code van 3 bits per melding?
 
-## Opdracht 6: Python (extra, huiswerk)
+> **Zo bouw je de boom.** Zet de meldingen met hun aantal naast elkaar. Voeg steeds de twee met het laagste aantal samen tot één knoop, met de som als aantal. Ga door tot er één knoop over is.
+
+**b.** Bouw de boom. Schrijf op wat je bij elke stap samenvoegt.
+
+**c.** Zet links een 0 en rechts een 1. Schrijf de code van elke melding op.
+
+**d.** Hoeveel bits kost het bericht nu? Hoeveel minder is dat dan bij a?
+
+**e.** Leg uit waarom geen enkele code het begin van een andere code is.
+
+## Opdracht 6: run-length in Python (extra)
 
 Deze functie maakt van een rij de stukken, beginnend met wit:
 
@@ -106,16 +130,21 @@ def stukken(rij):
     return uit
 ```
 
-**a.** (traceren) Voorspel en controleer: `stukken("........####............")` en `stukken("####....####....####....")`.
+**a.** Wat geven deze twee regels? Voorspel eerst en draai ze daarna.
 
-**b.** (schrijven) Schrijf de functie `terug(lijst)` die van de stukken weer de rij maakt. Test met `terug(stukken(rij)) == rij`.
+```python
+print(stukken("........####............"))
+print(stukken("####....####....####...."))
+```
 
-## Opdracht 7: kan alles kleiner? (vwo, huiswerk)
+**b.** Schrijf een functie `terug(lijst)` die van de stukken weer de rij maakt. Test: `terug(stukken(rij)) == rij` moet `True` geven.
 
-**a.** Hoeveel verschillende bitrijen van precies 3 bits zijn er? Hoeveel bitrijen zijn er van 0, 1 of 2 bits samen?
+## Opdracht 7: kan alles kleiner? (vwo)
 
-**b.** Een slimme programmeur zegt: "Mijn programma maakt elk bestand van 3 bits kleiner." Waarom kan dat niet?
+**a.** Hoeveel verschillende bitrijen van precies 3 bits zijn er? En hoeveel bitrijen van 0, 1 of 2 bits samen?
 
-**c.** Hetzelfde voor n bits. Hoeveel bitrijen van n bits en hoeveel van korter?
+**b.** Iemand zegt: "Mijn programma maakt elk bestand van 3 bits kleiner." Leg uit waarom dat niet kan.
 
-**d.** Waarom werkt zip dan wel op de meeste bestanden die je zelf hebt?
+**c.** Hoeveel bitrijen van n bits zijn er? En hoeveel die korter zijn?
+
+**d.** Waarom maakt zip de meeste bestanden die je zelf hebt toch kleiner?

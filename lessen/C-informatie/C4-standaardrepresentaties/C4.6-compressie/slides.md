@@ -160,7 +160,7 @@ Klik 1, 2 en 3 laten de antwoorden zien, in die volgorde. Rij a: ik doe voor en 
 Rij b: wij doen. De rij begint met zwart, dus het eerste getal is 0. Klik 2 laat het antwoord zien. Check: 0 plus 6 keer 4 is 24.
 Rij c: jij doet, alleen. Op het wisbordje schrijven ze de getallen. Tegelijk omhoog, dan klik 3: 6 10 6 2 (samen 24).
 Wie "6 10 6" schrijft, is het laatste stuk vergeten. Wie "6 10 8" schrijft, telt de laatste twee zwarte pixels bij de witte. Controleer altijd of het optelt tot 24.
-Minder dan 80% goed: nog één rij op het bord, "..####..####..####.....", dan opdracht 1 samen.
+Minder dan 80% goed: nog één rij op het bord, "..####..####..####......", dan opdracht 1 samen.
 -->
 
 ---
@@ -312,14 +312,14 @@ Minder dan 80% goed: nog drie voorbeelden: een zip met je programmeercode (zonde
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a, 2b, 3 en 4a
-- Vwo: opdracht 3a, 3b en 5
+- Havo: 2a tot en met 2c, 3a tot en met 3c, 4a
+- Vwo: 3a tot en met 3c, 5a tot en met 5d
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6. Ik kijk mee.
+Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6.
 
 </div>
 
@@ -327,10 +327,10 @@ Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6, als de computer er staat).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, is huiswerk) en klaar (opdracht 6, als de computer er staat).
 Wie bij controle 3, 5 of 6 fout had, werkt eerst met mij aan opdracht 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Havo: opdracht 2a en 2b (3 min), 3 (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a en 3b (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2c en 4b, vwo 3c, 5e, 4a, 4b en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
+Havo: opdracht 2a tot en met 2c (3 min), 3a tot en met 3c (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a tot en met 3c (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2d, 2e en 4b tot en met 4e, vwo 3d, 3e, 4, 5e en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
 -->
 
 ---
