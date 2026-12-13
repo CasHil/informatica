@@ -2,31 +2,21 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle clubs, apps en personen op dit werkblad zijn verzonnen.
+> **Zo bekijk je een maatregel.** Stel drie vragen. 1 **Welke soort?** Kijk wie of wat hem uitvoert: het systeem zelf (technisch), een regel voor een organisatie (juridisch) of mensen, door gedrag of een afspraak (sociaal). 2 **Wat houdt hij tegen?** 3 **Wat is het gat?** Wat laat hij open?
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: bekijk drie maatregelen van Trapper
 
-## Zo bekijk je een maatregel
-
-Drie vragen bij elke maatregel:
-
-1. **Welke soort?** Wie of wat voert hem uit? Het systeem zelf (technisch), een regel voor een organisatie (juridisch), of mensen door gedrag of afspraak (sociaal).
-2. **Wat houdt hij tegen?**
-3. **Wat is het gat?** Wat laat hij open?
-
-## Opdracht 1: de fietsapp Trapper (samen)
-
-Trapper bewaart je fietsritten, met begin en eind van elke rit. Drie maatregelen:
+De fietsapp Trapper bewaart je fietsritten, met het begin en het eind van elke rit. Vul bij elke maatregel de drie kolommen in.
 
 | | Maatregel | Soort | Houdt tegen | Het gat |
 | --- | --- | --- | --- | --- |
-| a (ik doe) | Trapper wist ritten na 30 dagen vanzelf | | | |
-| b (wij doen) | Een regel verplicht Trapper een lek binnen 72 uur te melden | | | |
-| c (jij doet) | De leden van de fietsclub spreken af geen routes naar iemands huis te delen | | | |
+| a | Trapper wist ritten na 30 dagen vanzelf | | | |
+| b | Een regel verplicht Trapper om een lek binnen 72 uur te melden | | | |
+| c | De leden van de fietsclub spreken af geen routes naar iemands huis te delen | | | |
 
-## Opdracht 2: de kleinste groep tellen
+## Opdracht 2: tel de kleinste groep
 
-Schaakclub Loper (verzonnen) heeft acht leden. In de lijst staan geen namen.
+Schaakclub Loper heeft acht leden. In de lijst staan geen namen.
 
 | Rij | Leeftijd | Wijk | School |
 | --- | --- | --- | --- |
@@ -39,11 +29,11 @@ Schaakclub Loper (verzonnen) heeft acht leden. In de lijst staan geen namen.
 | 7 | 17 | Noord | havo |
 | 8 | 15 | Oost | havo |
 
-Een groep is een stel rijen die precies hetzelfde zijn. **k** is de grootte van de kleinste groep.
+> **Zo tel je k.** Een groep is een stel rijen die precies hetzelfde zijn. **k** is het aantal rijen in de kleinste groep.
 
-**a.** Wat is k als je alle drie de kolommen gebruikt? ........ Hoeveel leden staan er helemaal alleen? ........
+**a.** Wat is k als je alle drie de kolommen gebruikt? En hoeveel leden staan er helemaal alleen? ........
 
-**b.** De club maakt de lijst grover. Tel bij elke versimpeling de groepen en vul k in.
+**b.** De club maakt de lijst grover. Vul bij elke versimpeling k in.
 
 | Versimpeling | Wat blijft staan | k |
 | --- | --- | --- |
@@ -51,15 +41,13 @@ Een groep is een stel rijen die precies hetzelfde zijn. **k** is de grootte van 
 | B: de wijk en de school weglaten | alleen de leeftijd | |
 | C: leeftijd in twee groepen (14 of 15, 16 of 17) en de wijk weglaten | leeftijdsgroep en school | |
 
-**c.** De club wil k van minstens 2 en zoveel mogelijk kolommen houden. Welke versimpeling kiest ze? ........
+**c.** De club wil dat k minstens 2 is, en zo veel mogelijk kolommen houden. Welke versimpeling kiest ze? ........
 
-**d.** Wat kan de club na die versimpeling niet meer vragen? Schrijf twee vragen. ........................................................
+**d.** Schrijf twee vragen op die de club na die versimpeling niet meer kan beantwoorden. ........................................................
 
-## Opdracht 3: drie maatregelen voor één situatie
+## Opdracht 3: bedenk drie maatregelen voor Studiehulp
 
-De huiswerkapp Studiehulp (verzonnen) bewaart je cijfers, je school en wanneer je oefent.
-
-Bedenk bij elke soort één maatregel en zeg wat hij houdt tegen en wat het gat is.
+De huiswerkapp Studiehulp bewaart je cijfers, je school en wanneer je oefent. Bedenk bij elke soort één maatregel. Schrijf erbij wat hij tegenhoudt en wat het gat is.
 
 | Soort | Maatregel | Houdt tegen | Het gat |
 | --- | --- | --- | --- |
@@ -67,7 +55,7 @@ Bedenk bij elke soort één maatregel en zeg wat hij houdt tegen en wat het gat 
 | Juridisch | | | |
 | Sociaal | | | |
 
-## Opdracht 4 (vwo): een groep waar iedereen hetzelfde heeft
+## Opdracht 4: een groep waarin iedereen hetzelfde heeft (vwo)
 
 De zwemclub heeft zes leden grover gemaakt. Nu is k gelijk aan 3.
 
@@ -80,32 +68,22 @@ De zwemclub heeft zes leden grover gemaakt. Nu is k gelijk aan 3.
 | 5 | 2012 of 2013 | 741* | astma |
 | 6 | 2012 of 2013 | 741* | geen |
 
-**a.** Je weet dat Yara in 742* woont en in 2010 is geboren. Wat weet je over haar? ........................................................
+**a.** Yara woont in 742* en is in 2010 geboren. Wat weet je nu over haar? ........................................................
 
-**b.** Je weet dat Sam in 741* woont en in 2013 is geboren. Wat weet je zeker en wat niet? ........................................................
+**b.** Sam woont in 741* en is in 2013 geboren. Wat weet je zeker over hem, en wat niet? ........................................................
 
-**c.** Zeg in één zin waarom k = 3 hier niet genoeg is. ........................................................
+**c.** Leg in één zin uit waarom k = 3 hier niet genoeg is. ........................................................
 
-**d.** Bedenk een oplossing en zeg wat die kost. ........................................................
+**d.** Bedenk een oplossing. Wat kost die? ........................................................
 
-## Opdracht 5 (huiswerk, ongeveer 10 minuten)
+## Opdracht 5: zoek drie maatregelen in een app
 
-Kies een app die je gebruikt. Zoek in de instellingen of de privacyverklaring:
-
-- één technische maatregel (bijvoorbeeld: berichten versleuteld, automatisch wissen);
-- één juridische maatregel (bijvoorbeeld: waar staat wat je mag vragen, hoe lang ze bewaren, wie je mag mailen);
-- één sociale maatregel (iets wat jij kunt kiezen of afspreken).
-
-Vwo: schrijf bij elke maatregel ook het gat.
+Deze opdracht maak je thuis. Kies een app die je gebruikt. Zoek in de instellingen of in de privacyverklaring één maatregel van elke soort. Vwo schrijft bij elke maatregel ook het gat op.
 
 Naam van de app: ........................................................
 
-Technisch: ........................................................
+Technisch (bijvoorbeeld: berichten versleuteld, automatisch wissen): ........................................................
 
-Juridisch: ........................................................
+Juridisch (bijvoorbeeld: hoe lang ze je gegevens bewaren, hoe je inzage vraagt): ........................................................
 
-Sociaal: ........................................................
-
-## Het exit-ticket
-
-Je krijgt aan het eind een briefje met vier vragen. Je hoeft nu niets in te vullen.
+Sociaal (iets wat jij zelf kiest of afspreekt): ........................................................

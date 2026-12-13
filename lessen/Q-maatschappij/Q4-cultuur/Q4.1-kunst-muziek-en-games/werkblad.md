@@ -2,49 +2,40 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle nummers, apps en personen op dit werkblad zijn verzonnen.
+> **Drie vragen bij een effect op cultuur.** Wat komt erbij? Wat verdwijnt? Voor wie? Bij "voor wie" noem je een groep die wint en een groep die verliest, nooit "iedereen".
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: bekijk de hitlijst
 
-Dit werkblad heeft twee delen. Opdracht 1 en 2 horen bij de les. Opdracht 3 is de start van de eindopdracht (Q4.2), opdracht 4 is het huiswerk daarbij.
+Acht nummers zijn even goed. Veertig luisteraars kiezen na elkaar één nummer.
 
-## Wat je nodig hebt
+**a.** Voorspel: hoeveel luisteraars krijgt het populairste nummer als niemand ziet wat anderen kiezen? ........
 
-- **Techniek grijpt op drie plekken in:** maken, verspreiden, kiezen.
-- **Populair wordt populairder:** een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Dat is een lus.
-- **Drie vragen bij een effect:** wat komt erbij? wat verdwijnt? voor wie?
-- **Een bewering met een reden:** "..., want ...". Een ander moet de reden kunnen nakijken.
+**b.** Voorspel: hoeveel krijgt het als iedereen de tellers ziet? ........
 
-## Opdracht 1: de hitlijst
-
-Voorspelling zonder te zien wat anderen kiezen: het populairste nummer krijgt ........ luisteraars (van de 40).
-
-Voorspelling met zicht op de tellers: ........ luisteraars.
-
-Wat zag ik?
+**c.** Vul de tabel in terwijl je kijkt.
 
 | | Wereld 1 | Wereld 2 | Wereld 3 |
 | --- | --- | --- | --- |
-| Zonder zicht: nummer dat wint, en aantal | | | |
-| Met zicht: nummer dat wint, en aantal | | | |
+| Zonder zicht: welk nummer wint, met hoeveel luisteraars? | | | |
+| Met zicht: welk nummer wint, met hoeveel luisteraars? | | | |
 
-Wat is het verschil tussen de twee rijen? ........................................................
+**d.** Wat is het verschil tussen de twee rijen? ........................................................
 
-## Opdracht 2: een beeld uit een tekstregel (samen)
+## Opdracht 2: wat doet een beeldgenerator?
 
-Een beeldgenerator maakt in seconden een beeld uit een tekstregel.
+Een beeldgenerator maakt in een paar seconden een beeld uit een tekstregel.
 
-**a. (ik doe) Wat komt erbij?** ........................................................
+**a.** Wat komt erbij? ........................................................
 
-**b. (wij doen) Wat verdwijnt?** ........................................................
+**b.** Wat verdwijnt? ........................................................
 
-**c. (jij doet) Voor wie?** Noem een groep die wint en een groep die verliest.
+**c.** Voor wie? Noem een groep die wint en een groep die verliest.
 
 Wint: ........................................................
 
 Verliest: ........................................................
 
-## Opdracht 3: kies je stelling (start van de eindopdracht)
+## Opdracht 3: kies je stelling voor de eindopdracht
 
 | | Stelling | Past bij |
 | --- | --- | --- |
@@ -55,41 +46,39 @@ Verliest: ........................................................
 | e | Scholen mogen gezichtsherkenning gebruiken | privacy, recht |
 | f | Streamingdiensten moeten kleine artiesten meer betalen | cultuur, maatschappij |
 
-**a. Mijn stelling:** ........ Ik ben voor / tegen.
+> **De vier invalshoeken.** **Maatschappij:** wie wint en wie verliest, wat gebeurt er over tien jaar? **Recht:** wat mag, is er toestemming, wie betaalt de schade? **Privacy:** welk gegeven, welke maatregel, wat is het gat? **Cultuur:** wat komt erbij, wat verdwijnt, voor wie?
 
-**b. Mijn invalshoeken** (havo: drie, vwo: vier). Kies uit maatschappij (wie wint en wie verliest, de keten met "dus", wat gebeurt er over tien jaar), recht (wat mag, is er toestemming, wie betaalt schade), privacy (welk gegeven, welke maatregel, wat is het gat) en cultuur (wat komt erbij, wat verdwijnt, voor wie):
+**a.** Welke stelling kies je? Ben je voor of tegen? ........................................................
+
+**b.** Kies je invalshoeken: havo drie, vwo vier.
 
 1. ........................................................
 2. ........................................................
 3. ........................................................
 4. (vwo) ........................................................
 
-**c. Mijn kernvraag** (een vraag waar je met je standpunt op antwoordt): ........................................................
+**c.** Schrijf je kernvraag op: de vraag die je met je standpunt beantwoordt. ........................................................
 
-**d. Mijn eerste bewering, met een reden** ("..., want ..."): ........................................................
+**d.** Schrijf je eerste bewering op, met een reden die een ander kan nakijken: "…, want …". ........................................................
 
-## Mijlpalen
-
-| Mijlpaal | Wat | Afgetekend (docent) |
+| Mijlpaal | Wat | Afgetekend |
 | --- | --- | --- |
-| 1 | Stelling, invalshoeken en kernvraag staan, plus één bewering met een reden | |
-| 2 | Per invalshoek één feit met bron en jaar (huiswerk, controle aan het begin van Q4.2) | |
+| 1 | Opdracht 3 is af | |
+| 2 | Opdracht 4 is af (de docent kijkt het na aan het begin van Q4.2) | |
 
-## Opdracht 4 (huiswerk, mijlpaal 2): feiten zoeken
+## Opdracht 4: zoek feiten voor je eindopdracht
 
-Zoek bij elke invalshoek één feit dat je straks kunt gebruiken. Een feit is iets wat een ander kan nakijken. Schrijf op waar je het vond (de bron) en uit welk jaar het is. Plaatsen om te zoeken: rijksoverheid.nl, autoriteitpersoonsgegevens.nl, een krant met datum, een onderzoek. Een mening of "iedereen weet dat" is geen feit.
+Deze opdracht maak je thuis. Zoek bij elke invalshoek één feit: iets wat een ander kan nakijken. Schrijf op waar je het vond en uit welk jaar het is. Goede plekken zijn rijksoverheid.nl, autoriteitpersoonsgegevens.nl, een krant met datum of een onderzoek. Een mening of "iedereen weet dat" is geen feit.
 
-Havo: drie rijen. Vwo: vier rijen. Havo ongeveer 20 minuten, vwo ongeveer 25.
+| Invalshoek | Het feit | Bron | Jaar |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |
+| | | | |
+| (vwo) | | | |
 
-| Invalshoek | Het feit | Bron | Jaar | Feit of mening? |
-| --- | --- | --- | --- | --- |
-| | | | | |
-| | | | | |
-| | | | | |
-| (vwo) | | | | |
+## Opdracht 5: model en werkelijkheid (extra)
 
-## Opdracht 5 (extra, voor wie klaar is): model en werkelijkheid
+**a.** De hitlijst is een model. Noem één ding dat in het echt ook meespeelt, maar in het model ontbreekt. ........................................................
 
-**a.** Het model van de hitlijst laat zien wat er kan gebeuren. Wat laat het weg? Noem één ding dat in het echt ook meespeelt. ........................................................
-
-**b. (vwo)** Je wilt onderzoeken of een lijst met tellers de keuzes verandert. Schrijf doel, meting en vergelijking (Q3.2). ........................................................
+**b.** (vwo) Je wilt onderzoeken of een lijst met tellers de keuzes van luisteraars verandert. Schrijf het doel, de meting en de vergelijking op (Q3.2). ........................................................

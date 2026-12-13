@@ -13,7 +13,7 @@
         "uitleg": "Een computer of account gebruiken waarvoor je geen toestemming hebt, ook al is het niet beveiligd of denk je er niets slechts mee te doen."
       }
     ],
-    "intro": "Wanneer is iets computervredebreuk? Dat hangt af van twee vragen: ben je zonder toestemming binnengedrongen, en is er schade? Hier zie je vier keer dezelfde situatie met een kleine verandering: Sam en Daans laptop. Met **Volgende** verschijnen eerst de vier versies, en daarna per versie of er is binnengedrongen, of er schade is en wat het gevolg is.",
+    "intro": "Vier keer dezelfde situatie: Sam zit naast Daans laptop, en steeds doet Sam iets anders. Klik op **Volgende**: eerst zie je de vier versies, daarna per versie of Sam binnendringt, of er schade is en wat het gevolg is.",
     "stappen": 7,
     "onderschriften": [
       "Er is nog niets te zien. Hier komen vier versies van dezelfde situatie met Sam en Daans laptop.",
@@ -27,22 +27,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de eerste versie (Sam kijkt mee over de schouder). Is dat binnendringen?",
+        "vraag": "In versie 1 kijkt Sam mee over Daans schouder. Is dat binnendringen?",
         "antwoord": "Nee. De laptop staat open en Sam doet niets op de computer, dus er is niet binnengedrongen."
       },
       {
-        "vraag": "In de derde versie ziet Sam een gat in de beveiliging en vertelt het Daan meteen. Is dat niet goed bedoeld, dus toegestaan?",
+        "vraag": "In versie 3 ziet Sam een gat in de beveiliging en vertelt hij het Daan meteen. Mag dat, omdat hij het goed bedoelt?",
         "antwoord": "Het blijft binnendringen. Sam raadde het wachtwoord zonder toestemming, ook al deed hij niets slechts. Goede bedoelingen veranderen dat niet."
       },
       {
         "vraag": "Wat verandert er tussen de tweede en vierde versie?",
-        "antwoord": "In versie 2 leest Sam alleen mee en is er geen schade. In versie 4 wist hij Daans huiswerk: er is schade, en Sam moet die betalen."
+        "antwoord": "In versie 2 leest Sam alleen mee: er is geen schade. In versie 4 wist hij Daans huiswerk: er is schade, en Sam moet die betalen."
       },
       {
-        "vraag": "Welke twee vragen stel je om te bepalen of iets computervredebreuk is?",
-        "antwoord": "Eerst: is er zonder toestemming binnengedrongen? Daarna: is er schade? Binnendringen is al strafbaar, schade komt erbij."
+        "vraag": "Welke twee dingen veranderen er van versie tot versie?",
+        "antwoord": "Of Sam zonder toestemming binnendringt, en of er schade is. Binnendringen is al strafbaar; door de schade moet Sam ook betalen."
       }
     ],
-    "kern": "Zonder toestemming binnendringen in andermans computer is al strafbaar, ook zonder schade en ook met goede bedoelingen. Schade maakt het erger."
+    "kern": "Zonder toestemming binnendringen in andermans computer is al strafbaar, ook zonder schade en met goede bedoelingen. Maak je schade, dan moet je die ook betalen."
   }
 ]

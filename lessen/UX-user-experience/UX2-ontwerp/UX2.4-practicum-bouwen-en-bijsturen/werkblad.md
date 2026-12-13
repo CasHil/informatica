@@ -3,37 +3,32 @@
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je werkt met je partner aan jullie prototype uit UX2.3. Het logboek vul je alleen in. Bewaar dit werkblad: je hebt het nodig in UX2.5.
 
-Dit is het dossier van je tweetal, vandaag drie mijlpalen: versie 1 loopt (3), de test is gedaan (4), versie 2 is klaar (5). Het logboek vul je alleen in. Bewaar dit werkblad: je gebruikt het in UX2.5.
+## Opdracht 1: bouw versie 1 af
 
-## Opdracht 1: bouw versie 1 af (mijlpaal 3)
+Werk in jullie bestand uit UX2.3. Havo: minstens vijf schermen. Vwo: minstens zes. Bij allebei hoort er een scherm voor mislukt bij.
 
-Werk in je bestand uit UX2.3. Havo: minstens vijf schermen, waaronder een scherm voor mislukt. Vwo: minstens zes schermen, ook met een scherm voor mislukt.
+- [ ] Alle schermen uit onze schermenlijst staan in het bestand.
+- [ ] De twee controlevragen kloppen: elke knop leidt naar een scherm dat bestaat, en naar elk scherm behalve `start` wijst een knop.
+- [ ] Vwo: `python3 padcheck.py onsbestand.html` meldt dat het pad klopt.
+- [ ] We hebben een kopie bewaard met de naam `v1`. Die veranderen we niet meer.
 
-- [ ] Alle schermen uit mijn schermenlijst staan in het bestand.
-- [ ] De twee controlevragen kloppen (elke knop leidt ergens heen, elk scherm behalve `start` is bereikbaar).
-- [ ] Vwo: `python3 padcheck.py mijnbestand.html` meldt dat het pad klopt (had je opdracht 7 van UX2.3 al gedaan, dan draai je het opnieuw).
-- [ ] Ik heb het bewaard als `v1` (een kopie met die naam, die ik niet meer verander).
+**Taakkaart.** Schrijf in de laatste twee minuten één taak voor jullie tester. Haal hem uit je scenario en noem geen knop of scherm.
 
-**Mijlpaal 3** (docent): ........  Ik tikte de hele taak van `start` tot de bevestiging.
+................................................
 
-## Opdracht 2: de test (mijlpaal 4)
+**Mijlpaal 3** (handtekening docent): ........  We tikten de hele taak, van `start` tot de bevestiging.
 
-Jullie krijgen een tester uit een ander tweetal. Hij kent jullie prototype niet.
+> **Zo test je.** 1 Geef de tester alleen de taakkaart. 2 Zwijg. Vraagt hij iets, antwoord dan niet, maar schrijf op wat hij vroeg. 3 De een noteert elke tik en waar hij zoekt, de ander noteert wat hij zegt. 4 Vraag na de taak: "Hoe voelde dit, van 1 tot 5?"
 
-**Taakkaart voor de tester** (schrijf hem in de laatste twee minuten van opdracht 1; uit je scenario, zonder aanwijzing): ................................................
+## Opdracht 2: test jullie prototype
 
-Spelregels:
+Een tester uit een ander tweetal doet de taak. Hij kent jullie prototype niet.
 
-1. Je geeft alleen de taakkaart. Je zegt niet waar hij moet tikken.
-2. Je zwijgt. Vraagt hij iets, dan antwoord je niet; je schrijft op wat hij vroeg.
-3. Eén van jullie noteert de tikken en waar hij zoekt, de ander wat hij zegt.
-4. Na de taak vraag je: "Hoe voelde dit, van 1 tot 5?"
+Tester: ................  Datum: ........
 
-**Testnotitie.** Tester: ................  Datum: ........
-
-| Tik | Scherm | Waar tikte hij | Nodig? (ja of nee) |
+| Tik | Scherm | Waar tikte hij? | Nodig? (ja of nee) |
 | --- | --- | --- | --- |
 | 1 | | | |
 | 2 | | | |
@@ -46,66 +41,60 @@ Spelregels:
 
 Aantal tikken: ........ Aantal nodige tikken: ........ Extra tikken: ........
 
-Waar zocht hij? (schrijf op wat je zag, zonder oordeel): ................................................
+Waar zocht hij? Schrijf op wat je zag, zonder oordeel: ................................................
 
-Wat zei hij? (letterlijk): ................................................
+Wat zei hij? Schrijf het letterlijk op: ................................................
 
-Gevoel van de tester, 1 tot 5: ........ Het cijfer in onze reis voor dat dalpunt was: ........
+Gevoel van de tester, van 1 tot 5: ........ Het cijfer in jullie reis voor dat dalpunt: ........
 
-Wat leren we hiervan? ................................................
-
-**Mijlpaal 4** (docent): ........  De notitie is ingevuld en de tester heeft zijn naam gezet: ........
+**Mijlpaal 4** (handtekening docent): ........  De testnotitie is ingevuld. Handtekening van de tester: ........
 
 ## Opdracht 3: kies één probleem
 
-Kijk naar je notitie. Waar zaten de extra tikken?
+**a.** Waar zaten de extra tikken? Zet elk probleem in een rij.
 
-| Probleem (scherm en wat er gebeurde) | Extra tikken | Gevoelscijfer | Past bij dalpunt uit de reis? |
+| Probleem (scherm en wat er gebeurde) | Extra tikken | Gevoelscijfer | Past bij het dalpunt uit de reis? |
 | --- | --- | --- | --- |
 | | | | |
 | | | | |
 | | | | |
 
-Ons gekozen probleem: ................................................  (Havo: het probleem met de meeste extra tikken.)
+**b.** Kies het probleem met de meeste extra tikken. ................................................
 
-Vwo: waarom dit probleem eerst en niet het volgende? Gebruik extra tikken en gevoelscijfer. ................................................
+**c.** (vwo) Waarom pak je dit probleem eerst aan en niet het volgende? Gebruik de extra tikken en het gevoelscijfer. ................................................
 
-## Opdracht 4: versie 2 (mijlpaal 5)
+## Opdracht 4: maak versie 2
 
 1. Maak een kopie van `v1` en noem hem `v2`. Verander alleen `v2`.
-2. Doe precies één wijziging: ................................................
-3. Schrijf je verwachting op, vóór een nieuwe test, als een getal: ................................................
+2. Doe precies één wijziging. Welke? ................................................
+3. Hoeveel tikken verwacht je bij een nieuwe test? Schrijf een getal op, bijvoorbeeld "4 tikken of minder, met 3 nodig": ................................................
+4. Hoe tel je dat bij de volgende test? ................................................
 
-   Bijvoorbeeld: "4 tikken of minder, met 3 nodig."
-4. Hoe tel je het bij de volgende test? ................................................
+**Mijlpaal 5** (handtekening docent): ........  Versie 2 is bewaard met één wijziging, en de verwachting staat er als getal.
 
-**Mijlpaal 5** (docent): ........  Versie 2 is bewaard met één wijziging, en de verwachting staat er als getal.
+## Opdracht 5: vul je logboek in
 
-## Opdracht 5: logboek (alleen jij)
+Dit doe je alleen.
 
-| Wat deed ik zelf | Welke hulp kreeg ik, van wie of wat | Wat ging anders dan gepland |
+| Wat deed ik zelf? | Welke hulp kreeg ik, van wie of wat? | Wat ging anders dan gepland? |
 | --- | --- | --- |
 | | | |
 | | | |
 
-## Opdracht 6: een tweede tester (vwo, huiswerk)
+## Opdracht 6: laat een tweede tester versie 1 testen (vwo)
 
-Laat versie 1 door een tweede tester uitproberen (thuis of in de pauze). Gebruik een nieuw testnotitieblad.
+Deze opdracht maak je thuis of in de pauze. Gebruik een nieuwe testnotitie, net als bij opdracht 2.
 
-**a.** Hoeveel tikken had hij, en hoeveel waren nodig? ........
+**a.** Hoeveel tikken had de tweede tester, en hoeveel waren nodig? ........
 
-**b.** Wat is gelijk aan de eerste test, wat verschilt? ................................................
+**b.** Wat is gelijk aan de eerste test, en wat verschilt? ................................................
 
-**c.** Wat zegt dat over wat één tester je kan vertellen? ................................................
+**c.** Wat kan één tester je wel en niet vertellen? ................................................
 
-## Opdracht 7: hertest van versie 2 (extra)
+## Opdracht 7: test versie 2 (extra)
 
-Test versie 2 met een nieuwe tester. Klopt je verwachting? ........ Zo ja, wat is nu het volgende probleem? Zo nee, wat zegt dat? ................................................
+Laat een nieuwe tester versie 2 testen.
 
-## Exit-ticket (op een los briefje)
+**a.** Klopt je verwachting uit opdracht 4? ........
 
-1. Waarom zwijg je als de tester vastloopt?
-2. Een test: 7 tikken, 3 nodig. Wat is je meetteken?
-3. Scherm A kostte 1 extra tik, scherm B 3. Welk probleem pak je eerst?
-4. Wat verander je in versie 2, en wat schrijf je vooraf op?
-5. Wat snap je nog niet?
+**b.** Klopt hij, wat is dan het volgende probleem? Klopt hij niet, wat zegt dat? ................................................

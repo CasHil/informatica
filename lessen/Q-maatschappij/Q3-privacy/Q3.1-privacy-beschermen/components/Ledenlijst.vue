@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De gelekte ledenlijst van zwemclub De Brasem (verzonnen, 12 leden, zonder namen).
+ * De gelekte ledenlijst van zwemclub De Brasem (12 leden, zonder namen).
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 3` (modus zoek of grover)
  * of `clicks: 1` (modus homogeen) op de slide.
  *

@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "een-klikbaar-prototype",
     "titel": "Een klikbaar prototype",
-    "intro": "Een klikbaar prototype is een voorbeeld van een app waarop je kunt tikken, om het pad van een gebruiker te testen voordat de echte app gebouwd is. Elke knop brengt je naar een volgend scherm. Dit is een prototype van Fietsklaar (verzonnen), een app om een afspraak bij een fietsenmaker te maken. Links zie je het scherm, rechts de tikken tot nu toe. Ga met **Volgende** een scherm verder: bij elke stap wordt er getikt op een knop. Let goed op wat er bij de laatste tik gebeurt.",
+    "intro": "Een klikbaar prototype is een voorbeeld van een app waarop je kunt tikken. Dit is Fietsklaar, een app om een afspraak bij een fietsenmaker te maken. Tik met **Volgende** het pad door en let op wat er bij de laatste tik gebeurt.",
     "begrippen": [
       {
         "term": "Klikbaar prototype",
@@ -38,7 +38,7 @@
     "dia": 4,
     "slug": "een-knop-die-niets-doet",
     "titel": "Een knop die niets doet",
-    "intro": "In een klikbaar prototype wijst elke knop met een naam naar een scherm. Is er een typefout in die naam, dan wijst de knop naar niets en gebeurt er niets bij een tik. Hier zie je de code van de knop Bevestig uit Fietsklaar (verzonnen) en van het scherm waar hij heen moet. Achter het hekje (#) staat een naam. Voorspel eerst wat er stuk is. Ga dan met **Volgende** door de stappen.",
+    "intro": "Een knop wijst met de naam achter het hekje (#) naar een scherm. Hier zie je de code van de knop Bevestig en van het scherm waar hij heen moet. Voorspel wat er stuk is en ga dan met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Naam achter het hekje",
@@ -53,7 +53,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de twee stukken code. Welke twee woorden lichten op bij stap 1, en wat is er mis?",
+        "vraag": "Kijk naar stap 1. Welke twee woorden lichten op?",
         "antwoord": "bevestigd (achter het hekje bij de knop) en klaar (de naam van het scherm). De namen zijn niet gelijk, dus de knop wijst naar niets."
       },
       {
@@ -68,7 +68,7 @@
     "dia": 9,
     "slug": "knoppen-koppelen-aan-schermen",
     "titel": "Knoppen koppelen aan schermen",
-    "intro": "In een prototype is elke pijl tussen twee schermen eigenlijk een knop met een naam. De naam achter het hekje (#) is de naam van het scherm waar de knop heen gaat. Links zie je het scherm Kies een tijd van Fietsklaar (verzonnen), een app om een afspraak bij een fietsenmaker te maken. Ga met **Volgende** door de stappen om te zien waar de knop Woensdag 16:00 heen gaat.",
+    "intro": "Elke pijl tussen twee schermen is een knop met een naam. Links zie je het scherm Kies een tijd van Fietsklaar. Ga met **Volgende** door de stappen en kijk waar de knop Woensdag 16:00 heen gaat.",
     "begrippen": [
       {
         "term": "Naam achter het hekje",
@@ -87,12 +87,12 @@
         "antwoord": "gegevens: de naam van het scherm waar je je gegevens invult."
       },
       {
-        "vraag": "Waar staat dezelfde naam nog meer, en wat betekent dat?",
+        "vraag": "Waar staat dezelfde naam nog meer?",
         "antwoord": "Het scherm daarachter heet ook gegevens. De twee namen zijn gelijk, dus de knop werkt."
       },
       {
-        "vraag": "Hoeveel pijlen heb je in je tekening en hoeveel knoppen met een naam in het bestand?",
-        "antwoord": "Evenveel. Elke pijl is één knop met een naam."
+        "vraag": "Je tekening heeft drie pijlen. Hoeveel knoppen met een naam heeft het bestand dan?",
+        "antwoord": "Drie. Elke pijl is één knop met een naam."
       }
     ],
     "kern": "Elke pijl tussen twee schermen is één knop met de naam van het scherm waar hij heen gaat. Heb je drie pijlen, dan heb je drie knoppen met een naam."
@@ -101,7 +101,7 @@
     "component": "Padcontrole",
     "slug": "het-pad-controleren",
     "titel": "Het pad controleren",
-    "intro": "Voor je een prototype laat testen, controleer je of elk scherm bereikbaar is en of elke knop ergens heen gaat. Dat doe je met een schermenlijst: elke rij is een knop, met het scherm waar hij vandaan komt en waar hij heen gaat. Dit is de lijst van Fietsklaar (verzonnen), een app om een afspraak bij een fietsenmaker te maken. Er zit een fout in. Zoek hem eerst zelf. Met **Volgende** doe je twee controles en repareer je het prototype.",
+    "intro": "Een schermenlijst heeft per knop een rij: het scherm waar hij staat, en waar hij heen leidt. In de lijst van Fietsklaar zit een fout: zoek hem eerst zelf. Met **Volgende** doe je de twee controles en repareer je het prototype.",
     "begrippen": [
       {
         "term": "Doodlopende knop",

@@ -48,7 +48,7 @@ Ik als maker: 3. Schrijf je voorspelling op voor een tester die de app nog nooit
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Prototype van Noor uit UX2.3: start, tijd, gegevens, klaar. Ik als maker tik in 3: Afspraak maken, Woensdag 16:00, Bevestig. Eerst voorspellen op het wisbordje: hoeveel tikken heeft een tester nodig die het nooit zag? Ik tel de verdeling op het bord. Pas daarna klik ik.
-Klik 1: tikken 1 en 2. De tweede (geel) is een tik op de titel: er gebeurt niets. Klik 2: tikken 3 en 4. De vierde is Andere tijd kiezen op het scherm gegevens. Klik 3: tikken 5 en 6 en de samenvatting: 6 tikken, 3 nodig. Dit is een verzonnen test.
+Klik 1: tikken 1 en 2. De tweede (geel) is een tik op de titel: er gebeurt niets. Klik 2: tikken 3 en 4. De vierde is Andere tijd kiezen op het scherm gegevens. Klik 3: tikken 5 en 6 en de samenvatting: 6 tikken, 3 nodig.
 Vragen die helpen zonder te verklappen: "Waarom 6 en niet 3?", "Waar zitten de gele cirkels?", "Wat zei de tester volgens jou op dat moment?"
 Waarop de klas let: de gele cirkels. Een leerling verklaart waarom het er zes zijn en geen drie.
 Ik zeg nog niet dat dit een test is; dat komt op de volgende slide.
@@ -169,9 +169,9 @@ Rooster: bouwen 11 minuten, testen 9, bijsturen 8. Ik zeg de overgangen hardop e
 
 # Bouw versie 1 af
 
-- Maak versie 1 af en bewaar hem als v1
+- Opdracht 1: maak versie 1 af, bewaar hem als v1
 - Tweetal; eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Laat mij mijlpaal 3 aftekenen
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -184,10 +184,10 @@ Havo: minstens vijf schermen, vwo: zes. Klaar? Check of je meetteken telbaar is.
 
 <!--
 PRACTICUM A: BOUWEN (0:16 tot 0:27). Werkblad opdracht 1. Tweetallen werken in hun bestand uit UX2.3. Opstarten en bestand terugvinden: reken op 2 minuten.
-Ik zeg de zes punten: wat (versie 1 afmaken, per niveau), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer, 11 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 3 af; wat niet af is, is huiswerk) en klaar (is het meetteken telbaar). Elke knop leidt ergens heen en elk scherm is bereikbaar: dat zijn de twee controlevragen uit UX2.3.
+Ik zeg de zes punten: wat (versie 1 afmaken, per niveau), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer, 11 minuten), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 3 af; wat niet af is, is huiswerk) en klaar (is het meetteken telbaar). Elke knop leidt ergens heen en elk scherm is bereikbaar: dat zijn de twee controlevragen uit UX2.3.
 Zit een tweetal bij controle 2 of 3 onder de 80%? Dan werk ik eerst met dat tweetal aan de taakkaart en het bewaren als v1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat elke knop ergens heen leidt?"
 Havo: minstens vijf schermen, een scherm voor mislukt, de twee controlevragen goed (schermenlijst uit UX2.3), bewaard als v1 (een kopie die niet meer verandert). Vwo: minstens zes schermen, ook een scherm voor mislukt, padcheck.py gedraaid (wie opdracht 7 van UX2.3 niet deed, draait het nu).
-Taakkaart: in de laatste twee minuten schrijft elk tweetal één zin uit het scenario zonder aanwijzing (werkblad opdracht 2). Controle 3 toetst die zin.
+Taakkaart: in de laatste twee minuten schrijft elk tweetal de taakkaart: één zin uit het scenario, zonder aanwijzing (onderaan werkblad opdracht 1). Controle 3 toetst die zin.
 Ik loop eerst langs de tweetallen die in UX2.3 niet af waren. Mijlpaal 3 teken ik af zodra een tweetal klaar is: ze tikken de hele taak voor mij. Dat kost ongeveer een halve minuut per tweetal.
 Wie klaar is, kijkt of het meetteken uit UX2.2 telbaar is in het prototype.
 Valt het tegen, dan geldt: wie na 8 minuten nog geen vijf schermen heeft, test met wat er is (minstens de route van de taak) en maakt versie 1 thuis af.
@@ -211,7 +211,7 @@ Valt het tegen, dan schrijven we de taak uit het scenario van elk tweetal klassi
 
 # Test het prototype van het andere tweetal
 
-- Vier minuten per test, dan wisselen
+- Opdracht 2: vier minuten per test, dan wisselen
 - De tester kent het prototype niet
 - Eén telt tikken, de ander noteert
 - Niemand helpt de tester
@@ -229,10 +229,10 @@ Vwo: een tweede tester doet het thuis of in de pauze (niet in de les; zie het le
 
 # Stuur bij: één wijziging
 
-- Kies het probleem met de meeste extra tikken
-- Maak één wijziging in een kopie
+- Opdracht 3: kies het probleem met de meeste extra tikken
+- Opdracht 4: maak één wijziging in een kopie
 - Schrijf je verwachting als getal op
-- Laat mij mijlpaal 4 en 5 aftekenen
+- Opdracht 5: vul je logboek in
 
 <Timer :minuten="8" />
 

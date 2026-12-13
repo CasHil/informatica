@@ -14,7 +14,6 @@ Effecten meten
 <!--
 Les UX2.6 (alleen vwo). Bouwt voort op O2.4 (de schudtest) en op het Fitrun-voorbeeld uit UX1.6.
 Klaarleggen: wisbordjes en stiften, werkblad UX2.6, exit-tickets. Computers voor het zelfstandig werken; schudscores.py en schudtest.py (uit O2.4) staan klaar in de digitale leeromgeving.
-Alle apps en getallen zijn verzonnen (Fitrun, Dommel).
 -->
 
 ---
@@ -43,7 +42,7 @@ layout: statement
 Schrijf op je wisbordje één ding dat je zou meten.
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Fitrun (uit UX1.6, verzonnen). Versie A: stil abonnement na de proefweek. Versie B: de eerlijke melding op dag 6 met opzeggen in één tik. Elke versie krijgt 200 gebruikers.
+ONTDEKKEN (0:03 tot 0:05). Fitrun (uit UX1.6). Versie A: stil abonnement na de proefweek. Versie B: de eerlijke melding op dag 6 met opzeggen in één tik. Elke versie krijgt 200 gebruikers.
 Iedereen schrijft één ding dat hij zou tellen en houdt het bordje op mijn teken tegelijk omhoog. Ik schrijf drie of vier voorbeelden op het bord: abonnees, tevredenheid, opzeggers, klachten.
 Ik zeg nog niet welke maat "de goede" is.
 -->
@@ -270,7 +269,7 @@ Cijfer 1 tot 5 voor "ik voel me uitgerust", na een week. Werkblad opdracht 2.
 </Stagger>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:34), doel 2. Werkblad opdracht 2. Dommel is verzonnen.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:34), doel 2. Werkblad opdracht 2.
 Klik 1, ik doe: A is 31, B is 35; verschil 4 punten (gemiddeld 3,1 tegen 3,5). "Is dat veel? Dat weet ik pas na de schudtest."
 Klik 2, wij doen: eerst voorspellen op het bordje: "groter of kleiner dan 5%?" Tweetallen, handen tellen. Dan draai ik schudscores.py met deze getallen op het scherm. De klas let op de uitvoer tegenover 0.05; een leerling verklaart waarom de uitvoer niet precies 0.15 hoeft te zijn. Uitvoer ongeveer 0.15 (exact 0,154; 0.13 tot 0.18 is normaal).
 Klik 3, jij doet: iedereen schrijft de conclusie in één zin op het wisbordje en houdt het omhoog. Goed: "Niet aangetoond dat B uitgeruster maakt: toeval geeft zo'n verschil in ongeveer 15% van de rondes." Fout: "B is niet beter" of "A en B zijn gelijk" (O2.4), of "15% kans dat B beter is". Fout: "bewezen".
@@ -281,16 +280,16 @@ Controle 4: heeft ongeveer 80% het goed? Zo niet, dan doen we het reservevoorbee
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 3, daarna basis 4 of verdieping 5
+- Opdracht 3, daarna 4 of 5 (ik zeg welke)
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Computers nodig. Begin pas als controle 2 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst een nieuw voorbeeld klassikaal en kort ik in tot 9 minuten.
-Ik zeg de zes punten: wat (opdracht 3 en 4 of 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie onder de 80% zat bij controle 2 of 4, werkt eerst met mij aan 3a. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je de versies de goede kant op hebt gezet?"
+Ik zeg de zes punten: wat (opdracht 3 en 4 of 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie onder de 80% zat bij controle 2 of 4, werkt eerst met mij aan 3a. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je de versies de goede kant op hebt gezet?"
 Basis: lezen 1 minuut, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 4 in drie zinnen 4 = 12. Verdieping: lezen 1, opstarten 2, 3a 2, 3b 2, 3c 1, opdracht 5 (redeneren) 4 = 12.
 Het bestand schudscores.py voor cijfers en schudtest.py (O2.4) voor ja/nee-uitkomsten staan klaar. Overtypen kost ongeveer 4 minuten.
 Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdracht 4 en 6 (ongeveer 8 minuten).

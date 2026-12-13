@@ -2,31 +2,23 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Strafbaar of betalen?** **Strafbaar** (computervredebreuk) ben je als je met opzet en zonder toestemming binnendringt in een computer of account van een ander. **Betalen** (aansprakelijkheid) kan ook zonder opzet. Stel dan vier vragen: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor?
 
-Drie dingen om bij elke situatie te vragen:
+> **Zie je per toeval een gat?** Kijk niet verder. Kopieer of verander niets. Meld het bij de organisatie. Zet niets online voordat het opgelost is.
 
-1. **Binnengedrongen zonder toestemming?** Dan is het computervredebreuk, als het opzettelijk is.
-2. **Schade?** Dan kan iemand moeten betalen.
-3. **Iets bedoeld of een fout?** Een fout kan toch kosten, maar is niet strafbaar.
-
-Vier vragen over betalen: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor?
-
-Een gat gevonden? Niet verder kijken, niets kopiëren of veranderen, melden, niet online zetten.
-
-## Opdracht 1: samen
+## Opdracht 1: beslis samen met je buur
 
 Schrijf per situatie: **strafbaar**, **betalen**, **allebei** of **geen van beide**. Geef een reden in één zin.
 
 | | Situatie | Uitkomst | Reden |
 | --- | --- | --- | --- |
-| 1 | Noor ziet dat de site van de sportclub een gat heeft. Ze meldt het meteen en kopieert niets. | | |
-| 2 | Yara wist met het wachtwoord van Noor haar bestanden. | | |
-| 3 | In Daans app zit een fout. Er was geen opzet. Een klant mist daardoor geld. | | |
+| a | Noor ziet dat de site van de sportclub een gat heeft. Ze meldt het meteen en kopieert niets. | | |
+| b | Yara wist met het wachtwoord van Noor haar bestanden. | | |
+| c | In Daans app zit een fout. Er was geen opzet. Een klant loopt daardoor geld mis. | | |
 
-## Opdracht 2: zes situaties
+## Opdracht 2: beslis zelf bij zes situaties
 
-Schrijf per situatie: strafbaar, betalen, allebei of geen van beide.
+Schrijf per situatie: strafbaar, betalen, allebei of geen van beide. Geef een reden in één zin.
 
 | | Situatie | Uitkomst | Reden |
 | --- | --- | --- | --- |
@@ -37,9 +29,11 @@ Schrijf per situatie: strafbaar, betalen, allebei of geen van beide.
 | e | Noor stuurt klasgenoten een nepbericht: "Uw account wordt geblokkeerd, log hier in." De pagina bewaart de wachtwoorden. | | |
 | f | Yara ziet per toeval dat de ledenlijst van de club openstaat. Ze meldt het bij de club en kopieert niets. | | |
 
-## Opdracht 3: de vier vragen op een eigen voorbeeld (havo in de les, vwo overslaan)
+## Opdracht 3: moet Noor betalen? (havo)
 
-Noor maakt een gratis spelletjesapp. Een fout laat de app bij 200 spelers vastlopen. Spelers verliezen hun voortgang.
+Noor maakt een gratis spelletjesapp. Door een fout loopt de app bij 200 spelers vast. Die spelers verliezen hun voortgang.
+
+**a.** Beantwoord de vier vragen.
 
 | Vraag | Jouw antwoord |
 | --- | --- |
@@ -48,34 +42,41 @@ Noor maakt een gratis spelletjesapp. Een fout laat de app bij 200 spelers vastlo
 | Is er schade? | |
 | Komt de schade hierdoor? | |
 
-Moet Noor betalen? Schrijf je conclusie in twee zinnen.
+**b.** Moet Noor betalen? Leg het uit in twee zinnen.
 
-## Opdracht 4: leeftijd (vwo in de les, havo extra)
+## Opdracht 4: maakt je leeftijd uit? (vwo)
 
-Sam is 15 en doet versie 4 van de ontdekking: hij raadt het wachtwoord van Daan en wist zijn huiswerk.
+Sam is 15. Hij raadt het wachtwoord van Daan en wist zijn huiswerk.
 
-Gegevens (kijk goed na of dit nog zo is op rijksoverheid.nl): het jeugdstrafrecht geldt vanaf 12 jaar; vanaf 14 jaar ben je zelf aansprakelijk voor schade; bij 14 en 15 jaar zijn ouders ook aansprakelijk, tenzij hun niet te verwijten valt dat ze het gedrag niet hebben belet; vanaf 16 jaar alleen jijzelf.
+- Vanaf 12 jaar geldt het jeugdstrafrecht.
+- Vanaf 14 jaar moet je zelf de schade betalen die je maakt.
+- Ben je 14 of 15, dan moeten je ouders ook betalen, tenzij hun niets te verwijten valt.
+- Vanaf 16 jaar betaal je alleen zelf.
 
-**a.** Wat kan er voor Sam in het strafrecht gebeuren, en wie moet de schade betalen?
+**a.** Kan Sam gestraft worden?
 
-**b.** Verandert het iets als Sam 17 was?
+**b.** Wie moet de schade betalen?
 
-## Opdracht 5: eerlijk of niet? (vwo in de les, havo extra)
+**c.** Wat verandert er als Sam 17 is?
 
-Je bent strafbaar als je binnendringt zonder toestemming, ook als je niets stukmaakt en het goed bedoelt.
+## Opdracht 5: is het eerlijk? (vwo)
+
+Je bent strafbaar als je zonder toestemming binnendringt, ook als je niets stukmaakt en het goed bedoelt.
 
 **a.** Geef één argument waarom dat eerlijk is.
 
 **b.** Geef één argument waarom dat oneerlijk kan zijn.
 
-**c.** Wat vind jij, en wat is het sterkste argument van de andere kant?
+**c.** Wat vind jij? Noem ook het sterkste argument van de andere kant.
 
-## Opdracht 6: huiswerk, ongeveer 15 minuten, met computer
+## Opdracht 6: lees de regels van een meldpagina
 
-Zoek de website van een Nederlandse organisatie (bijvoorbeeld een gemeente of een bedrijf) met een pagina waar je een zwakke plek kunt melden (meestal "responsible disclosure" of "kwetsbaarheid melden"). Schrijf op:
+Deze opdracht maak je thuis, op de computer. Zoek een Nederlandse organisatie, zoals een gemeente of een bedrijf, met een pagina om een zwakke plek te melden. Zoek op "kwetsbaarheid melden" of "responsible disclosure".
 
-- welke organisatie het is;
-- wat je moet doen en wat niet;
-- of je een reactie krijgt en hoe lang dat duurt.
+**a.** Welke organisatie heb je gevonden?
 
-Meld geen echt gat. Het gaat om het lezen van de regels.
+**b.** Wat moet je doen als je een gat meldt, en wat mag je niet doen?
+
+**c.** Krijg je een reactie? Binnen hoeveel tijd?
+
+Meld zelf geen gat. Je leest alleen de regels.

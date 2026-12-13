@@ -17,10 +17,10 @@
         "uitleg": "Geld van de overheid dat helpt bij het betalen van de huur van een kamer, als je daar recht op hebt."
       }
     ],
-    "intro": "Steeds vaker beslist een systeem mee over mensen, bijvoorbeeld wie extra wordt gecontroleerd. Maar waarom beslist het zo? Een gemeente (verzonnen) gebruikt een systeem om aanvragen voor kamerhuursubsidie te controleren. Je vult een aanvraag in met de knoppen en klikt op **Beoordeel deze aanvraag**. Als **Burger** zie je alleen de uitkomst. Als **Onderzoeker** zie je ook de score en de geschiedenis van je pogingen. Met **Toon de regel** zie je hoe de score wordt berekend.",
+    "intro": "Gemeente Dorpsveld laat een systeem kiezen welke aanvragen voor kamerhuursubsidie extra gecontroleerd worden. Vul een aanvraag in en klik op **Beoordeel deze aanvraag**. Als **Burger** zie je alleen de uitkomst, als **Onderzoeker** ook de score; met **Toon de regel** zie je hoe de score berekend wordt.",
     "opdrachten": [
       {
-        "vraag": "Speel eerst als **Burger**. Probeer een aantal aanvragen en raad welke kenmerken meetellen. Zet daarna **Onderzoeker** aan en kijk of je gelijk had.",
+        "vraag": "Speel eerst als **Burger** en probeer een paar aanvragen. Welke kenmerken tellen volgens jou mee? Zet daarna **Onderzoeker** aan en kijk of je gelijk had.",
         "antwoord": "Alle vier tellen mee: elke verhuizing 10 punten, wisselend inkomen 20, wijk Zuid 25 en eerder een fout verbeterd 15. Vanaf 50 punten volgt een extra controle."
       },
       {
@@ -43,7 +43,7 @@
     "dia": 7,
     "slug": "uitsluitend-geautomatiseerd-besluit",
     "titel": "Uitsluitend geautomatiseerd besluit",
-    "intro": "Organisaties gebruiken systemen die over mensen meebeslissen, bijvoorbeeld over een lening of een uitkering. Een systeem berekent een score, en daarna volgt een besluit. Soms zit er een mens tussen, soms niet. Maar telt een mens ook echt mee? Je ziet drie besluitlijnen van aanvraag tot besluit. Beslis eerst zelf bij elke lijn of het besluit uitsluitend geautomatiseerd is, en klik dan op **Volgende**.",
+    "intro": "Drie besluitlijnen: steeds rekent een systeem een score uit en volgt een besluit, soms met een mens ertussen. Beslis bij elke lijn of het besluit uitsluitend geautomatiseerd is. Klik daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Score",
@@ -79,10 +79,10 @@
         "antwoord": "Nee. Als een mens in de praktijk altijd het systeem volgt, beslist het systeem in feite alleen."
       },
       {
-        "vraag": "Waarom is het van belang of een besluit uitsluitend geautomatiseerd is?",
+        "vraag": "Waarom maakt het uit of een besluit uitsluitend geautomatiseerd is?",
         "antwoord": "Bij grote gevolgen heb je het recht dat niet alleen een systeem beslist. Is het besluit uitsluitend geautomatiseerd, dan geldt die regel."
       }
     ],
-    "kern": "Een mens tussen het systeem en het besluit maakt het besluit nog niet menselijk. Hij moet echt kunnen afwijken en het dossier kennen."
+    "kern": "Een mens tussen het systeem en het besluit maakt het besluit nog niet menselijk. Hij moet het dossier kennen en echt kunnen afwijken."
   }
 ]

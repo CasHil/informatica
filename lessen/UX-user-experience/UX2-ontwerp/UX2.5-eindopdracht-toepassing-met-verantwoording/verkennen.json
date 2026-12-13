@@ -3,7 +3,7 @@
     "component": "Waarom",
     "slug": "de-waarom-ladder",
     "titel": "De waarom-ladder",
-    "intro": "Als je een ontwerpkeuze moet verantwoorden, helpt het om jezelf drie keer te vragen: waarom? Een goede reden houdt stand. Een zwakke reden is na twee keer op. Hier zie je dezelfde ontwerpkeuze twee keer, met links een zwak antwoord en rechts een sterk antwoord. De keuze: Andere tijd kiezen is een klein tekstlinkje (bij een app om een afspraak bij een fietsenmaker te maken). Voorspel eerst waar de keten bij A stopt. Klik dan op **Volgende**.",
+    "intro": "Een goede reden voor een ontwerpkeuze houdt stand als je drie keer vraagt: waarom? De keuze: Andere tijd kiezen is een klein tekstlinkje, links met een zwak en rechts met een sterk antwoord. Voorspel waar de keten bij A stopt en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Verantwoorden",
@@ -23,8 +23,8 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Ga door tot de derde waarom. Wat gebeurt er bij antwoord A, en wat bij B?",
-        "antwoord": "Bij A houdt de keten op: Dat ziet er netter uit, Het is gewoon mooier, en dan niets meer. Bij B blijft hij staan, tot en met het bewijs uit de test (versie 1: 6 tikken, versie 2: 4)."
+        "vraag": "Ga door tot de derde waarom. Waar houdt de keten bij A op?",
+        "antwoord": "Na twee keer: Dat ziet er netter uit, Het is gewoon mooier, en dan niets meer. B blijft staan tot en met het bewijs uit de test (versie 1: 6 tikken, versie 2: 4)."
       },
       {
         "vraag": "Welk antwoord kan een lezer nakijken?",
@@ -42,11 +42,11 @@
     "dia": 6,
     "slug": "een-ontwerpkeuze-verantwoorden",
     "titel": "Een ontwerpkeuze verantwoorden",
-    "intro": "Een ontwerper moet kunnen uitleggen waarom een keuze goed is. Een verantwoording doet dat in vier delen: de keuze, voor wie en waar hij telt, welk effect je verwacht, en het bewijs uit een test. Noor is een verzonnen gebruiker van een app waarmee je een afspraak maakt. Het voorbeeld gaat over één scherm van die app. Klik op **Volgende** en lees steeds één deel erbij.",
+    "intro": "Een verantwoording heeft vier delen: de keuze, voor wie en waar, het effect en het bewijs uit een test. Het voorbeeld gaat over Noor en één scherm van een app om een afspraak te maken. Klik op **Volgende** en lees steeds één deel erbij.",
     "begrippen": [
       {
         "term": "Persona",
-        "uitleg": "Een verzonnen gebruiker met een naam en eigenschappen, die voor een groep echte gebruikers staat."
+        "uitleg": "Een voorbeeldgebruiker met een naam en eigenschappen, die staat voor een groep echte gebruikers."
       },
       {
         "term": "Reis en dalpunt",

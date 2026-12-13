@@ -4,7 +4,7 @@ Een uitvoer van de schudtest wijkt iets af (1000 rondes: ongeveer 0,01 tot 0,02 
 
 ## Opdracht 1
 
-(T1) per maat.
+**a.** (T1) Per maat.
 
 | maat | A | B | keuze |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Een uitvoer van de schudtest wijkt iets af (1000 rondes: ongeveer 0,01 tot 0,02 
 | cijfer na 30 dagen | 2,9 | 3,8 | B |
 | abonnee na dag 60 | 54 | 62 | B, maar de klas twijfelt: dat is toeval of niet |
 
-**Waarom is de winnaar niet steeds dezelfde?** (I) Elke maat laat iets anders zien: dag 8 laat zien wie nog niet heeft opgezegd, het cijfer wat gebruikers ervan vinden, dag 60 wie blijft. Goed antwoord: "ze meten andere dingen". Fout: "een van de maten klopt niet".
+**b.** (I) Elke maat laat iets anders zien: dag 8 laat zien wie nog niet heeft opgezegd, het cijfer wat gebruikers ervan vinden, dag 60 wie blijft. Goed antwoord: "ze meten andere dingen". Fout: "een van de maten klopt niet".
 
 ## Opdracht 2
 
@@ -30,7 +30,9 @@ Een uitvoer van de schudtest wijkt iets af (1000 rondes: ongeveer 0,01 tot 0,02 
 
 **b.** (T1) Dag 60: toevalskans ongeveer 0.22 (exact 0,220). Niet aangetoond dat er een verschil is.
 
-**c.** (I) Dag 8, versies omgedraaid: de uitvoer is 0.0 (soms 0.001; exact ongeveer 0,00002). Aangetoond dat A meer abonnees heeft op dag 8. Zonder omdraaien (A 124, B 82) is B min A negatief; bijna elke ronde geeft dan een verschil dat minstens zo groot is, dus de uitvoer is ongeveer 1.0. Dat betekent niet dat B beter is: de test vroeg of B hoger is.
+**c.** (I) Dag 8, versies omgedraaid: de uitvoer is 0.0 (soms 0.001; exact ongeveer 0,00002). Aangetoond dat A meer abonnees heeft op dag 8.
+
+**d.** (I) Zonder omdraaien (A 124, B 82) is B min A negatief; bijna elke ronde geeft dan een verschil dat minstens zo groot is, dus de uitvoer is ongeveer 1.0. Dat betekent niet dat B beter is: de test vroeg of B hoger is.
 
 ## Opdracht 4
 
@@ -42,19 +44,21 @@ Een uitvoer van de schudtest wijkt iets af (1000 rondes: ongeveer 0,01 tot 0,02 
 
 Controleer: staat "niet aangetoond" waar het hoort (niet "gelijk"), is de tegenmaat gebruikt, en staat het besluit met reden. Een leerling die A kiest vanwege dag 8 heeft de snelle maat als hoofdmaat gebruikt: vraag "wat was het echte doel?"
 
-## Opdracht 5 (verdieping)
+## Opdracht 5
 
 **a.** (T1) 20 maal 0,05 is 1 vals alarm.
 
 **b.** (T2) 1 min 0,95 tot de macht 20 = 1 min 0,358 = ongeveer 0,64. Er is dus ongeveer 64% kans dat minstens één maat "aangetoond" lijkt, terwijl er niets is.
 
-**c.** (I) Wie achteraf de mooiste uitslag kiest, vindt bijna altijd een winnaar. Vooraf kies je één hoofdmaat en één tegenmaat, en je schrijft ze op. Dat is de zin van de afsluiting: een goede maat kies je vóór je test.
+**c.** (I) Wie achteraf de mooiste uitslag kiest, vindt bijna altijd een winnaar, ook als de versies gelijk zijn.
+
+**d.** (I) Vooraf kies je één hoofdmaat en één tegenmaat, en je schrijft ze op. Dat is de zin van de afsluiting: een goede maat kies je vóór je test.
 
 ## Opdracht 6
 
-(I) Geen vast antwoord. Controleer: past de maat bij het effect (denken: goed of fout; doen: tellen; voelen: cijfer), staat er wat de maat niet laat zien, en zijn hoofdmaat en tegenmaat verschillend. Voorbeeld: Kletsnet, voelen: cijfer voor "ik voel me niet gestoord door meldingen"; laat niet zien of iemand dat ook echt doet.
+**a en b.** (I) Geen vast antwoord. Controleer: past de maat bij het effect (denken: goed of fout; doen: tellen; voelen: cijfer), staat er wat de maat niet laat zien, en zijn hoofdmaat en tegenmaat verschillend. Voorbeeld: Kletsnet, voelen: cijfer voor "ik voel me niet gestoord door meldingen"; laat niet zien of iemand dat ook echt doet.
 
-## Exit-ticket
+## Exit-ticket (slide 17)
 
 1. (T2) Doel 1. Effect denken. Maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout. De maat laat niet zien of iemand het ook fijn vindt. Veelgemaakt: een cijfer 1 tot 5 (dat meet voelen) of het aantal klikken (dat meet doen).
 2. (T1) Doel 2. Niet aangetoond dat er een verschil is: toeval geeft zo'n verschil in 31% van de rondes. Niet "gelijk", niet "bewezen". Veelgemaakt: "A en B zijn gelijk", "31% kans dat B beter is", "bewezen".

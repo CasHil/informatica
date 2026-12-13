@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een brief van een gemeente (verzonnen) waar bij elke klik één antwoord op een vraag van de burger
+ * Een brief van een gemeente waar bij elke klik één antwoord op een vraag van de burger
  * bijkomt. De vier vragen staan links; ze worden afgevinkt naarmate de brief ze beantwoordt.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de slide.
  */

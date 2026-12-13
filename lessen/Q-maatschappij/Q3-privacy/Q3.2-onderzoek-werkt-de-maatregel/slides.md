@@ -13,7 +13,7 @@ Een maatregel onderzoeken
 
 <!--
 Les Q3.2. Vorige les: Q3.1 (privacy beschermen: techniek, wet en gedrag). Volgende les in het thema: Q4.1 (kunst, muziek en games).
-Klaarleggen: de kaartjes A en B (uit het werkblad, voor de les geknipt, half A en half B, in een bakje; één per leerling), wisbordjes en stiften, werkblad Q3.2, exit-tickets. Geen computer nodig. De app Ritmo en alle clubs en scholen zijn verzonnen.
+Klaarleggen: de kaartjes A en B (uit het werkblad, voor de les geknipt, half A en half B, in een bakje; één per leerling), wisbordjes en stiften, werkblad Q3.2, exit-tickets. Geen computer nodig.
 De getallen op slide 4 en 8 zijn voorbeeldgetallen tot ik de getallen van de klas heb ingetypt.
 -->
 
@@ -44,7 +44,7 @@ Pak een kaartje. Lees het, schrijf D of N, en leg het ondersteboven neer.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Elke leerling trekt nu (of bij binnenkomst) een kaartje A of B uit het bakje. Ze lezen alleen hun eigen kaartje en laten het niet zien. De tekst staat op het werkblad (bijlage), in twee versies:
-Kaartje A: "De app Ritmo (verzonnen) is net geïnstalleerd. Bovenaan staat: Mijn locatie delen met vrienden: AAN. Je kunt dit laten staan of uitzetten. Wat doe je? Schrijf D als je het laat staan (je deelt). Schrijf N als je het uitzet."
+Kaartje A: "De app Ritmo is net geïnstalleerd. Bovenaan staat: Mijn locatie delen met vrienden: AAN. Je kunt dit laten staan of uitzetten. Wat doe je? Schrijf D als je het laat staan (je deelt). Schrijf N als je het uitzet."
 Kaartje B: dezelfde tekst, maar "UIT", "laten staan of aanzetten", "D als je het aanzet (je deelt), N als je het uit laat staan".
 Eerst voorspellen, op het wisbordje: welke letter deelt vaker, A, B of gelijk? Ik zeg niet wat het verschil tussen A en B is. Dan schrijft iedereen D of N op het kaartje (zonder naam). Ik haal ze op en tel: hoeveel D op A, hoeveel op B.
 Heb ik geen kaartjes, dan deel ik de klas in twee helften (links en rechts van het gangpad). Dat kan, maar de groepen kunnen dan al verschillen; dat is een goed gesprek bij controle 3. Liever kaartjes.
@@ -57,7 +57,7 @@ Heb ik geen kaartjes, dan deel ik de klas in twee helften (links en rechts van h
 <Schudden fase="tel" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik typ de getallen van de klas in (A: aantal D van aantal kaartjes, B: dito). De balken en het verschil verschijnen.
+ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik typ de getallen van de klas in (A: aantal D van aantal kaartjes, B: dito). De balken en het verschil verschijnen. Iedereen vult werkblad opdracht 1b in.
 Eerst gaan we terug naar de voorspellingen. Daarna: "Bewijst dit dat de standaard iets doet? Hoeveel van jullie vinden van wel? Wie zegt: misschien toeval?"
 Vragen die helpen: "Stel dat we dit morgen met een andere klas doen: krijgen we dan hetzelfde?" "Wat als het één leerling anders was geweest?"
 Achtergrond voor mezelf: standaardinstellingen sturen gedrag sterk (bijvoorbeeld bij orgaandonatie: Johnson en Goldstein, Science, 2003). De AVG vraagt "gegevensbescherming door standaardinstellingen" (artikel 25 lid 2). Bron: Johnson en Goldstein (2003), Do Defaults Save Lives?, Science 302(5649), pp. 1338–1339; Verordening (EU) 2016/679 (AVG), art. 25 lid 2. Ik zeg dit pas nadat de klas het verschil gezien heeft.
@@ -143,7 +143,7 @@ Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die [aanta
 Dit heet de schudtest. De klas let op de gele balken, de beurten met een even groot verschil. Een leerling verklaart wat veel of weinig gele balken betekent.
 Knop "Schud 1 keer": de vakjes veranderen (gevuld is D). "Dit verschil was ... Ik schud nog een keer."
 Knop "10 keer", dan "100 keer". Het staafdiagram laat zien hoe vaak welk verschil voorkomt. De gele balken zijn "even groot of groter dan ons verschil".
-"Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" Dan de conclusie, die eerst de klas zegt: alleen bij "zelden" komt dit verschil waarschijnlijk niet door toeval.
+"Kijk: in [aantal] van de [totaal] keer was een willekeurig verdeeld verschil net zo groot als dat van ons. Is dat vaak of zelden?" Dan de conclusie, die eerst de klas zegt: alleen bij "zelden" komt dit verschil waarschijnlijk niet door toeval. Iedereen vult werkblad opdracht 1c in.
 Wat de getallen betekenen: ik noem geen p-waarde. De klas ziet gewoon "hoe vaak". Heeft de klas O2.4 gehad, dan zeg ik: "Dit is de schudtest van O2.4: het deel van de rondes met een even groot verschil is de toevalskans." Anders gebruik ik dat woord niet.
 Achtergrond voor mezelf: dit is een permutatietest. Bron: SciPy-documentatie, scipy.stats.permutation_test.
 Met de voorbeeldgetallen (12 van 14 tegen 5 van 14) is het verschil 50 procentpunten; in mijn controle was het in ongeveer 2% van de schudbeurten zo groot (python3, 20.000 keer). Met jullie eigen getallen kan dat heel anders zijn: dat is het punt.
@@ -308,21 +308,21 @@ Een school zet de tweede stap bij het inloggen standaard aan voor alle leerlinge
 </style>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:39), doel 1. Werkblad opdracht 3. Ik doe, wij doen, jij doet.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:39), doel 1. Werkblad opdracht 2. Ik doe, wij doen, jij doet.
 Ik doe (klik 1): het doel. Wij doen (klik 2): de meting; ik vraag eerst "welk getal?" en laat een tweetal het zeggen: aantal gehackte accounts per 100 leerlingen, in een kwartaal. Het gaat over het doel (controle 1). Jij doet (klik 3): de vergelijking, alleen, op het wisbordje, tegelijk omhoog.
 Goede antwoorden: "dezelfde school in het kwartaal ervoor", "een andere school zonder tweede stap", "de helft van de klassen zonder, de helft met, willekeurig verdeeld" (het sterkste). Geen vergelijking: "kijken of het lukt", "het aantal nu" (zonder iets om het mee te vergelijken).
 Bij "het kwartaal ervoor" vraag ik: "Wat kan er in dat kwartaal anders zijn geweest?" (de toetsweek, een lek bij een andere dienst). Dat is geen fout, het is een zwakte voor de conclusie.
-Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal en wordt het zelfstandig werken korter. Ik schrijf op het bord: "doel, meting, vergelijking" en vul samen een tweede voorbeeld in (een camera bij de fietsenstalling).
+Heeft minder dan 80% het goed, dan doe ik opdracht 2c klassikaal en wordt het zelfstandig werken korter. Ik schrijf op het bord: "doel, meting, vergelijking" en vul samen een tweede voorbeeld in (een camera bij de fietsenstalling).
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 4
+- Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5a
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -333,9 +333,9 @@ Klaar? Dan maak je opdracht 6a op papier. Ik kijk mee.
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 3c klassikaal en werken ze korter zelfstandig.
-Havo: opdracht 2 (een onderzoek opzetten voor een eigen maatregel, 4 minuten) en opdracht 4 (een conclusie schrijven bij gegeven getallen, 3 minuten). Vwo: opdracht 4 (3 minuten) en opdracht 5a (de schudtest lezen, 4 minuten; 5b over de datalekmeldingen is huiswerk). Opdracht 6 (het programma op een nieuwe lijst) is huiswerk voor iedereen, ongeveer 15 minuten, met een computer.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; 5b en 6 zijn huiswerk) en klaar (opdracht 6a op papier).
+ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 2c klassikaal en werken ze korter zelfstandig.
+Havo: opdracht 3 (een onderzoek opzetten voor een eigen maatregel, 4 minuten) en opdracht 4 (een conclusie schrijven bij gegeven getallen, 3 minuten). Vwo: opdracht 4 (3 minuten) en opdracht 5a (de schudtest lezen, 4 minuten; 5b tot en met d over de datalekmeldingen is huiswerk). Opdracht 6 (het programma op een nieuwe lijst) is huiswerk voor iedereen, ongeveer 15 minuten, met een computer.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; 5b tot en met d en 6 zijn huiswerk) en klaar (opdracht 6a op papier).
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Ze hebben alleen een werkblad en een pen nodig.
 -->
 
