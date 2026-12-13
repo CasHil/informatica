@@ -282,11 +282,11 @@ import { evenAKlein, tabelEvenA } from './components/automaten'
 <TabelCode :automaat="evenAKlein" :tabel="tabelEvenA" :rest="true" :eind="['q0']" />
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:33), werkblad opdracht 1a tot en met 1c. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
+BEGELEIDE INOEFENING (0:29 tot 0:33), werkblad opdracht 1a en 1b. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
 Ik doe: de regel van q0, hardop. "q0: bij a ga ik naar q1, bij b blijf ik in q0." Ik schrijf het op het bord en klik dan 1.
 Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regel van q1. Iedereen schrijft hem op het wisbordje en laat hem zien, dan klik ik 2. Goed: "q1": {"a": "q0", "b": "q1"}. Let op: de eindtoestand is nu q0, niet q2.
 Fout: a en b omgedraaid, of een toestand zonder aanhalingstekens. Ik laat dan zien dat de sleutels teksten zijn. Minder dan 80% goed: nog een laatje samen, voor de pijlen van q0.
-Jij doet: klik 3 geeft begin en eind. Daarna schrijft iedereen op het werkblad (opdracht 1d) de spoortabel van abaa, voor CONTROLE 5.
+Jij doet: klik 3 geeft begin en eind. Daarna vult iedereen op het werkblad de spoortabel van abaa in (opdracht 1c), voor CONTROLE 5.
 -->
 
 ---
@@ -310,30 +310,30 @@ CONTROLE 5 (0:33 tot 0:34), doel 2. Schrijf-en-laat-zien: eerst de spoortabel op
 Goed: A (False). Toestanden: q0, q1, q1, q0, q1. Drie a's, dus oneven, en q1 is geen eindtoestand.
 Wie B kiest, telt twee a's of leest q0 als laatste toestand. Wie C kiest, denkt aan een ontbrekende pijl: hier heeft elke toestand een pijl voor a en b.
 Wie D kiest, geeft de toestand terug.
-Minder dan 80% goed: opdracht 1d eerst klassikaal, dan pas zelfstandig werken.
+Minder dan 80% goed: opdracht 1c eerst klassikaal, dan pas zelfstandig werken.
 -->
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo 2, 3. Vwo 2, 3, 5
-- Opdracht 3: in tweetallen, wissel halverwege
-- De eerste twee minuten geef ik geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2, 3 en 5
+- Opdracht 3 maak je met z'n tweeën
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6.
+Klaar? Maak opdracht 6. Opdracht 4 is huiswerk.
 
 </div>
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1d klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (opdracht 6).
-Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en kort ik de tijd in.
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (opdracht 6).
+Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
 -->
 
 ---
