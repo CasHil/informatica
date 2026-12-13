@@ -47,7 +47,7 @@ clicks: 5
 ONTDEKKEN (0:03 tot 0:11). Eerst kiezen, dan kijken. Klik 0: twee verantwoordingen van hetzelfde programma (metingen van een weerstation).
 Stap 1 (0:03 tot 0:06). De klas leest. Tweetallen: "Welke is beter en waarom?" Eén minuut, en ze schrijven het waarom in vier woorden op. Dan handen: Sam of Noor?
 Stap 2 (0:06 tot 0:10). Ik vraag: "Wat heeft Noor wat Sam niet heeft?" Leerlingen noemen dingen. Pas daarna de klikken: per klik één rij, de klas voorspelt vooraf ✓ of ✗.
-Rij 1: probleem. Rij 2: twee criteria met reden (Sam noemt "nieuwer en sneller": zwak argument uit J2.1). Rij 3: nadeel. Rij 4: alternatief. Rij 5: bewijs ("ik heb het getest" is een bewering; "zes tests, alle groen" is een bewijs).
+Rij 1: probleem. Rij 2: twee criteria met reden (Sam noemt "nieuwer en sneller": zwak argument uit J2.1). Rij 3: nadeel. Rij 4: alternatief. Rij 5: bewijs ("ik heb het getest" is een bewering; "zes tests, alle geslaagd" is een bewijs).
 Stap 3 (0:10 tot 0:11). Een leerling vat samen: wat moet jouw verantwoording hebben? Ik schrijf de vijf woorden op het bord. Pas daarna slide 4.
 Beide programma's werken even goed. Het verschil zit alleen in de verantwoording. Dat is de les van deze eindopdracht.
 Ik zeg waarop de klas let: welke van de vijf dingen staat in de tekst. Een leerling verklaart waarom Noors rij een vinkje krijgt.
@@ -255,7 +255,7 @@ Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met r
 
 - Gegevens, eerste functie, één test
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Schrijf een tweede test
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -268,7 +268,7 @@ Wat niet af is, is huiswerk.
 
 <!--
 ZELFSTANDIG (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gaan die niet goed, dan doe ik eerst het planblad klassikaal en kort ik dit deel in.
-Ik zeg de zes punten: wat (gegevens, eerste functie of klasse, één test), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (een tweede test).
+Ik zeg de zes punten: wat (gegevens, eerste functie of klasse, één test), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (een tweede test).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan het planblad. Ik vraag onderweg: "Hoe controleer je dat je eerste functie klopt?"
 Reken drie minuten voor opstarten van computer en Python. Daarna: gegevens (de lijst), de eerste functie of klasse, één test. Wat niet af is, is huiswerk.
 Ik loop eerst langs wie bij een controle twijfelde.

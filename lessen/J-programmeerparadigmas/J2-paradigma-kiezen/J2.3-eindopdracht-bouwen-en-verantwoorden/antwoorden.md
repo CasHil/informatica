@@ -51,7 +51,7 @@ Punten per onderdeel = weging × niveau : 3. Het cijfer = 1 + 9 × (totaal aanta
 
 De grens voor een 5,5 ligt bij 50 punten.
 
-**Voorbeeld.** Een leerling krijgt voor onderdeel 1 tot en met 7 de niveaus 2, 1, 3, 2, 2, 2 en 1. Dat is 10 + 6,7 + 20 + 10 + 6,7 + 6,7 + 3,3 = 63,4 punten, dus een cijfer van 1 + 9 × 0,634 = 6,7. De afweging op niveau 1 trekt het cijfer omlaag, hoewel het programma sterk is. Dat is bedoeld.
+**Voorbeeld.** Een leerling krijgt voor onderdeel 1 tot en met 7 de niveaus 2, 1, 3, 2, 2, 2 en 1. Dat is 10 + 6,7 + 20 + 10 + 6,7 + 6,7 + 3,3 = 63,3 punten (exact opgeteld), dus een cijfer van 1 + 9 × 0,633 = 6,7. De afweging op niveau 1 trekt het cijfer omlaag, hoewel het programma sterk is. Dat is bedoeld.
 
 **Onderdeel 7 en het gesprek.** Het niveau van onderdeel 7 is het gemiddelde van de niveaus van de twee regelvragen. Komt dat op een half uit, dan beslist de vraag over de tweede versie: is die goed, dan rond ik naar boven af, anders naar beneden.
 
@@ -273,7 +273,7 @@ Een sterke verantwoording (niveau 2 tot 3, voor probleem B):
 > **Criteria.** Testbaar: elke functie testte ik los met een lijst van twee of drie dagen, zonder het hele programma. Begrijpelijk: de stappen staan in dezelfde volgorde als in de opdracht.
 > **Nadeel.** Wie `map` en `reduce` niet kent, leest het moeilijker. Ik moest bovendien `list(...)` om `filter` zetten.
 > **Alternatief.** Een lus met drie variabelen kon ook. Ik heb dat gebouwd voor `gemiddelde_temp`: 7 regels tegenover 3 regels functioneel, maar de lus laat filteren en rekenen door elkaar lopen. Als het programma ook moest onthouden welke dag het warmst was tot nu toe, zou ik de lus kiezen.
-> **Bewijs.** Acht tests, alle groen: drie gewone gevallen, een lege lijst, een lijst met alleen fouten (die ik moest afvangen) en de grens (regen precies 0). De tweede versie geeft dezelfde uitkomst.
+> **Bewijs.** Acht tests, alle geslaagd: drie gewone gevallen, een lege lijst, een lijst met alleen fouten (die ik moest afvangen) en de grens (regen precies 0). De tweede versie geeft dezelfde uitkomst.
 
 Waarom dit niveau 3 haalt: het noemt het alternatief uitgewerkt, benoemt (voor vwo vereist) een situatie waarin de leerling anders zou kiezen, en onderbouwt de vergelijking met gemeten regels.
 

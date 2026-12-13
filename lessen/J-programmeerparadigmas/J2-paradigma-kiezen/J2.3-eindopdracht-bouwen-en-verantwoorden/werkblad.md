@@ -2,16 +2,14 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## De opdracht
 
-Je kiest een probleem, bouwt het programma en verantwoordt je keuze van een paradigma. Je levert in:
+Je kiest een probleem, bouwt een programma en legt uit waarom je dat paradigma koos. Je levert vier dingen in:
 
 1. **De kern**: het programma, in het paradigma dat bij je probleem past.
-2. **Een tweede versie van één onderdeel**: havo één functie of methode, vwo de kern. De regel: minstens één van de twee versies is functioneel of objectgeoriënteerd.
-3. **De verantwoording**: havo één pagina, vwo anderhalve pagina, met de vijf dingen van de les.
-4. **De tests**: de tests staan in een eigen bestand of onder aan je programma, met de uitkomst.
+2. **Een tweede versie** in een ander paradigma: havo van één functie of methode, vwo van de kern. Minstens één van de twee versies is functioneel of objectgeoriënteerd.
+3. **De verantwoording**: havo één pagina, vwo anderhalve pagina. Zie "De verantwoording" verderop.
+4. **De tests**: in een eigen bestand of onder aan je programma, met de uitkomsten erbij.
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -22,7 +20,7 @@ Je kiest een probleem, bouwt het programma en verantwoordt je keuze van een para
 
 ## Vijf problemen
 
-Kies er één, of kom met een eigen idee dat ik goedkeur (het moet haalbaar zijn in de uren hierboven en gegevens en eisen hebben). Het paradigma kies je niet vooraf: dat volgt uit je antwoord op de drie vragen.
+Kies er één. Een eigen idee mag ook, als je docent het goedkeurt: het heeft gegevens en eisen, en past in de uren. Het paradigma kies je pas daarna, met de drie vragen.
 
 ### A. Bibliotheek
 
@@ -31,7 +29,7 @@ Een bibliotheek leent boeken uit aan leden.
 - Boeken: "De Verdwenen Fiets", "Zeven Sterren", "Het Zwarte Boek", "Wolken boven Zee".
 - Leden: Sam, Noor, Daan.
 
-Kern-eisen:
+Eisen voor de kern:
 
 1. Een boek uitlenen aan een lid op een dag; dat lukt niet als het al is uitgeleend.
 2. Een boek terugbrengen op een dag; je krijgt het aantal dagen dat het weg was.
@@ -53,7 +51,7 @@ dagen = [
 ]
 ```
 
-Kern-eisen:
+Eisen voor de kern:
 
 1. De dagen zonder foute meting.
 2. De gemiddelde temperatuur van die dagen.
@@ -75,7 +73,7 @@ lessen = [
 ]
 ```
 
-Kern-eisen:
+Eisen voor de kern:
 
 1. Twee lessen zijn in conflict als ze op dezelfde dag en hetzelfde uur zijn, en dezelfde docent of hetzelfde lokaal hebben.
 2. Alle paren lessen in conflict.
@@ -89,7 +87,7 @@ Een held en monsters vechten. Elk wezen heeft een naam, levens en een aanvalskra
 - Held: Noor, 20 levens, aanval 4.
 - Monsters: Goblin (10 levens, aanval 3) en Trol (18 levens, aanval 5).
 
-Kern-eisen:
+Eisen voor de kern:
 
 1. Een wezen valt een ander aan: de levens van de ander gaan omlaag met de aanvalskracht, niet onder 0.
 2. Een wezen is verslagen bij 0 levens.
@@ -105,7 +103,7 @@ namen = ["Foto Zomer 1.JPG", "foto zomer 1.jpg", "Verslag  Final.docx",
          "verslag_final.docx", "Notities Les 3.txt", "foto zomer 2.jpg"]
 ```
 
-Kern-eisen:
+Eisen voor de kern:
 
 1. Kleine letters.
 2. Spaties (ook dubbele) worden één onderstreepje.
@@ -136,7 +134,7 @@ Paraaf mijlpaal 1: ......................
 
 ## De verantwoording
 
-Schrijf in deze volgorde. Een zin per regel is genoeg; gebruik je eigen woorden.
+Schrijf in deze volgorde, in je eigen woorden.
 
 1. **Het probleem.** Wat moet het programma doen? Welke van de drie vragen was ja, en waarom?
 2. **Mijn keuze.** Ik kies ...  omdat ...
@@ -144,9 +142,9 @@ Schrijf in deze volgorde. Een zin per regel is genoeg; gebruik je eigen woorden.
 4. **Het nadeel.** Wat kost je keuze? Wat gaat er lastiger?
 5. **Het alternatief.** Welk ander paradigma kon ook? Wat zou dat hebben gekost of opgeleverd?
 6. **Het bewijs.** Hoeveel tests, en wat laten ze zien? Bij de tweede versie: wat is er gelijk gebleven, wat veranderde, hoeveel regels?
-7. **(vwo) Waar zou ik anders kiezen?** Noem één situatie waarin een ander paradigma beter zou zijn.
+7. **Waar zou ik anders kiezen?** (vwo) Noem één situatie waarin een ander paradigma beter zou zijn.
 
-Zwakke argumenten ("het is nieuwer", "ik ken alleen dit", "het is altijd sneller") noem je niet als reden.
+Gebruik geen zwakke argumenten als reden, zoals "het is nieuwer", "ik ken alleen dit" of "het is altijd sneller".
 
 ## Checklist voor het inleveren
 
@@ -154,13 +152,13 @@ Zwakke argumenten ("het is nieuwer", "ik ken alleen dit", "het is altijd sneller
 - [ ] Minstens zes (havo) of acht (vwo) tests, met de uitkomsten erbij.
 - [ ] Het tweede paradigma voor één onderdeel (havo) of de kern (vwo).
 - [ ] Vwo: de wijzigingstest, met het aantal regels per versie.
-- [ ] De verantwoording heeft de vijf dingen: probleem, twee criteria, nadeel, alternatief, bewijs.
+- [ ] De verantwoording noemt het probleem, twee criteria, een nadeel, een alternatief en het bewijs.
 - [ ] Mijn logboek is ingevuld.
 - [ ] Ik kan elke regel van mijn programma uitleggen.
 
 ## Waarop word je beoordeeld
 
-Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en met 3; niveau 2 is wat ik van iedereen verwacht.
+Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en met 3; niveau 2 wordt van iedereen verwacht.
 
 | # | Onderdeel | Punten |
 | --- | --- | --- |
@@ -176,7 +174,7 @@ Cijfer = 1 + 9 × (punten : 100). Hoe zwaar het cijfer meetelt, staat in het PTA
 
 ## Regels over eigen werk
 
-1. Hulp vragen om iets te begrijpen mag altijd: aan mij, een klasgenoot, de documentatie. Of daar ook een AI-hulp bij mag, zegt je docent.
+1. Hulp vragen om iets te begrijpen mag altijd: aan je docent, een klasgenoot of de documentatie. Of een AI-hulp ook mag, zegt je docent.
 2. Code en tekst van iemand anders of van een AI-hulp neem je niet over. Een kort stukje dat je hebt gevonden (hoogstens vijf regels) mag alleen met de bron in je logboek.
 3. In het gesprek leg je uit wat je hebt gebouwd. Wie dat kan, heeft het zelf gemaakt.
 
