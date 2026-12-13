@@ -2,7 +2,7 @@
 
 ## Opdracht 1: Daan
 
-(T1) De uitkomst is een eigen oordeel; er is geen goed of fout. Verwacht bij laag 1 een 1 of 2, bij laag 2 een 2 tot 4, bij laag 3 een 3 tot 5. Goede zinnen:
+**a en b.** (T1) De uitkomst is een eigen oordeel; er is geen goed of fout. Verwacht bij laag 1 een 1 of 2, bij laag 2 een 2 tot 4, bij laag 3 een 3 tot 5. Goede zinnen:
 
 | laag | voorbeeld van een zin |
 | --- | --- |
@@ -10,17 +10,21 @@
 | 2 Plekken erbij | "Hij woont in Oostwijk, sport woensdagavond en is vrijdagavond ver weg." |
 | 3 Aankopen erbij | "Hij sport, heeft waarschijnlijk een blessure (zalf) en gaat naar een concert." |
 
-**Wat viel je op?** (I) De cijfers worden hoger terwijl elke laag op zichzelf weinig onthult: samen zeggen ze meer dan apart. Goed antwoord noemt dat het profiel groeit door combineren, niet door één gevoelig gegeven.
+**c.** (I) De cijfers worden hoger terwijl elke laag op zichzelf weinig onthult: samen zeggen ze meer dan apart. Goed antwoord noemt dat het profiel groeit door combineren, niet door één gevoelig gegeven.
 
 ## Opdracht 2: Yara
 
-(T1) | Ik zie | Dus | Hoe zeker? |
+**a.** (T1)
+
+| Ik zie | Dus | Hoe zeker? |
 | --- | --- | --- |
 | Station Noord, elke werkdag om 7:41 | Ze is op werkdagen onderweg via station Noord, waarschijnlijk naar school of werk | zeker of waarschijnlijk |
 | Bibliotheek, elke dinsdag om 16:00 | Ze leert of werkt daar op dinsdag, of haalt boeken | waarschijnlijk |
 | Supermarkt, zondag: glutenvrij brood | Iemand in haar huis eet glutenvrij | gok (het hoeft Yara niet te zijn) |
 
-(T2) Het minst zeker is regel 3. Het brood kan voor iemand anders zijn, en één aankoop zegt weinig. Let op: ook als het klopt, gaat het over gezondheid, en dat is gevoelig.
+**b.** (T2) Regel 3.
+
+**c.** (T2) Het brood kan voor iemand anders zijn, en één aankoop zegt weinig. Let op: ook als het klopt, gaat het over gezondheid, en dat is gevoelig.
 
 ## Opdracht 3 (havo)
 
@@ -50,15 +54,19 @@
 
 ## Opdracht 5
 
-(T2) Geen vaste antwoorden. Voorbeelden van sporen: de OV-chipkaart, een bezorgde maaltijd, een zoekopdracht, de schoolpas, een camera bij de supermarkt, een foto met locatie. Een goede vwo-conclusie combineert twee sporen (bijvoorbeeld pas bij de deur plus fietskaart: wanneer ben je thuis).
+**a en b.** (T2) Geen vaste antwoorden. Voorbeelden van sporen: de OV-chipkaart, een bezorgde maaltijd, een zoekopdracht, de schoolpas, een camera bij de supermarkt, een foto met locatie.
+
+**c.** (T2) Een goede conclusie combineert twee sporen (bijvoorbeeld pas bij de deur plus fietskaart: wanneer ben je thuis).
 
 ## Opdracht 6
 
 **a.** (T1) Leeftijd in een tabel: G. Spraakbericht: O. Foto: O. Bonnetje met totaalbedrag in een kolom: G. Chatbericht: O. Fout die je vaak ziet: "alles op de computer is gestructureerd". Het gaat om de vorm, niet om waar het staat.
 
-**b.** (T2) De winkel voorspelt dat ze binnenkort gaat kamperen en laat reclame voor slaapzakken of een reisverzekering zien. Een tent kan ook voor in de tuin zijn, het weer opzoeken doet iedereen en muggenspray kun je overal voor kopen: geen van de drie bewijst het. Samen wijzen ze één kant op. Dat is het idee van big data: veel gegevens combineren om gedrag te voorspellen.
+**b.** (T2) De winkel voorspelt dat ze binnenkort gaat kamperen en laat reclame voor slaapzakken of een reisverzekering zien.
 
-**c.** (I) Een voorspelling is een kans, geen feit. Is hij fout, dan krijgt de klant reclame die niet past, of een winkel past de prijs of het aanbod aan op een gok. Voorbeeld: de tent was voor een festival in een hotelkamer, en ze krijgt weken reclame voor het verkeerde.
+**c.** (T2) Een tent kan ook voor in de tuin zijn, het weer opzoeken doet iedereen en muggenspray kun je overal voor kopen: geen van de drie bewijst het. Samen wijzen ze één kant op. Dat is het idee van big data: veel gegevens combineren om gedrag te voorspellen.
+
+**d.** (I) Een voorspelling is een kans, geen feit. Is hij fout, dan krijgt de klant reclame die niet past, of een winkel past de prijs of het aanbod aan op een gok. Voorbeeld: de tent was een cadeau, en ze krijgt wekenlang reclame die niet bij haar past.
 
 ## Exit-ticket
 

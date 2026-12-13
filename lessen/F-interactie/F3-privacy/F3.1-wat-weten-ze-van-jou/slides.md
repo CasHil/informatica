@@ -14,7 +14,7 @@ Losse gegevens, één profiel
 <!--
 Les F3.1. Vorige les in het curriculum: F2.2 (aandacht, algoritmen en sociale media). Volgende les: F3.2 (de AVG).
 Klaarleggen: wisbordjes en stiften, werkblad F3.1 (één per leerling), exit-tickets.
-Geen computer nodig. Alle personen in deze les zijn verzonnen.
+Geen computer nodig. Er komen geen echte personen in deze les.
 -->
 
 ---
@@ -254,7 +254,7 @@ clicks: 2
 <!--
 UITLEG stap 4 (0:30 tot 0:32). Eén nieuw idee: gestructureerde en ongestructureerde gegevens. Klik 0: de tabel (vaste kolommen, een computer telt in een oogwenk). Klik 1: dezelfde feiten als berichten: zoeken op "tent" mist Daan en vindt Lotte alleen via het woord. Klik 2: een programma moet de feiten uit tekst, foto's en spraak eerst halen.
 Ik vraag voor elke klik: "Hoeveel kopers van een tent vindt de computer?" Het gaat om het verschil in vorm, niet om welke vorm beter is. De meeste gegevens in de wereld zijn ongestructureerd: berichten, foto's, spraak.
-Begrippen: gestructureerd (vaste kolommen), ongestructureerd (vrije tekst, beeld, geluid). Alle personen zijn verzonnen.
+Begrippen: gestructureerd (vaste kolommen), ongestructureerd (vrije tekst, beeld, geluid).
 -->
 
 ---
@@ -267,7 +267,7 @@ clicks: 4
 
 <!--
 UITLEG stap 4, vervolg (0:32 tot 0:34). Big data: heel veel gegevens van beide soorten bij elkaar, van heel veel mensen, met genoeg rekenkracht om er verbanden in te vinden. Een bedrijf voorspelt zo (koop)gedrag.
-Klik 1 tot 4: een gegeven over Mila erbij. Elk gegeven alleen geeft een lage kans (10 tot 24%), samen 88%. De getallen zijn verzonnen en worden in het onderdeel berekend: begin bij 5% en vermenigvuldig de odds met de factor van elk gegeven (4, 6, 2 en 3).
+Klik 1 tot 4: een gegeven over Mila erbij. Elk gegeven alleen geeft een lage kans (10 tot 24%), samen 88%. De getallen zijn een rekenvoorbeeld en worden in het onderdeel berekend: begin bij 5% en vermenigvuldig de odds met de factor van elk gegeven (4, 6, 2 en 3).
 Ik koppel aan de DataLagen van Daan: zelfde idee als profiel, nu automatisch, voor miljoenen klanten tegelijk, en gericht op wat je gaat kopen of doen. Voorspelling is geen zekerheid: 88% is ook 12% fout.
 -->
 
@@ -316,17 +316,18 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, me
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3a. Vwo: 4a tot en met 4c
-- Alleen; twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 6 of 5
+- Havo: opdracht 2 afmaken, dan 3a
+- Vwo: opdracht 2 afmaken, dan 4a tot en met 4c
+- Vast? Eerst je buur, dan ik
+- Klaar? Havo opdracht 4, vwo opdracht 6
 
 <Timer :minuten="6" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:45). Begin pas als controle 5 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 5 is huiswerk) en klaar (havo opdracht 4, vwo alvast opdracht 5).
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Niemand levert iets in.
 Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Huiswerk: opdracht 5 en 6 voor iedereen; havo ook 3b en 3c, vwo ook 4d en 4e.
 -->
 
 ---
