@@ -4,7 +4,7 @@
     "dia": 6,
     "slug": "een-attribuut-dat-objecten-vasthoudt",
     "titel": "Een attribuut met objecten",
-    "intro": "Een attribuut van een object kan zelf een lijst met andere objecten zijn. Zo houdt een team zijn spelers vast. Je ziet hier twee klassen: `Speler` (een naam en 3 levens, hier niet getoond) en `Team` (een naam en een lijst `spelers`). Klik op **Volgende** en kijk wat er in de lijst van het team komt: een kopie van de speler, of de speler zelf.",
+    "intro": "Een team houdt een lijst met spelers vast. Klik op **Volgende** en kijk wat er in die lijst komt: een kopie van de speler, of de speler zelf.",
     "begrippen": [
       {
         "term": "Klasse en object",
@@ -25,15 +25,15 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 4, `rood.voeg_toe(noor)`. Welke twee namen heeft kaart 1 nu? Wat is `self`?",
-        "antwoord": "`noor` en `speler`: twee naamkaartjes aan dezelfde kaart. `self` is het team (kaart 3), want rood staat voor de punt."
+        "vraag": "Ga naar stap 4, `rood.voeg_toe(noor)`. Welke twee namen heeft kaart 1 nu?",
+        "antwoord": "`noor` en `speler`: twee naamkaartjes aan dezelfde kaart. `self` is het team, want `rood` staat voor de punt."
       },
       {
         "vraag": "Ga naar stap 5. Wat komt er in de lijst `spelers` van het team: een kopie van Noor of de kaart zelf?",
         "antwoord": "De kaart zelf: in de lijst staat het nummer van kaart 1. De lijst houdt de kaart vast, er is geen tweede Noor."
       },
       {
-        "vraag": "Voorspel eerst wat `print(rood.spelers[1].naam)` laat zien en ga dan naar stap 7. Lees de uitdrukking van links naar rechts.",
+        "vraag": "Ga naar stap 7. Wat laat `print(rood.spelers[1].naam)` zien? Voorspel het eerst.",
         "antwoord": "`Daan`. Eerst het team (rood), dan zijn lijst `spelers`, dan de kaart op index 1 (kaart 2) en dan de naam op die kaart."
       },
       {
@@ -153,7 +153,7 @@
     "dia": 8,
     "slug": "objecten-laten-samenwerken",
     "titel": "Objecten laten samenwerken",
-    "intro": "Een object kan een ander object iets vragen door een methode van dat object aan te roepen. Hier telt een team hoeveel van zijn spelers nog leven. Het team vraagt dat per speler aan de speler zelf, want de speler weet of hij nog levens heeft. Rechts staan de kaarten, links de code van twee methodes. Klik op **Volgende** en kijk welk kaartje `self` waar hangt.",
+    "intro": "Een team telt hoeveel van zijn spelers nog leven, en vraagt dat aan elke speler zelf. Klik op **Volgende** en kijk aan welke kaart het kaartje `self` hangt.",
     "begrippen": [
       {
         "term": "Klasse en object",
@@ -170,20 +170,20 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 5, `speler.leeft()`. Hoeveel kaartjes `self` hangen er nu, en aan welke kaarten?",
+        "vraag": "Ga naar stap 5, `speler.leeft()`. Hoeveel kaartjes `self` hangen er nu?",
         "antwoord": "Twee: één aan het team (in `aantal_levend`) en één aan kaart 1, de speler (in `leeft`). Elke methode heeft zijn eigen `self`."
       },
       {
-        "vraag": "Voorspel wat `leeft()` teruggeeft voor Daan, en ga dan naar stap 9. Wat is `self` daar?",
-        "antwoord": "`False`. Daan heeft 0 levens, en 0 is niet groter dan 0. In `leeft` is `self` nu kaart 2."
+        "vraag": "Ga naar stap 9. Wat geeft `leeft()` terug voor Daan? Voorspel het eerst.",
+        "antwoord": "`False`: Daan heeft 0 levens, en 0 is niet groter dan 0. In `leeft` is `self` nu kaart 2."
       },
       {
-        "vraag": "Ga naar stap 11. Wat print het, en hoe vaak is `leeft` aangeroepen?",
-        "antwoord": "`1`, en `leeft` is twee keer aangeroepen: één keer per speler."
+        "vraag": "Ga naar stap 11. Hoe vaak is `leeft` aangeroepen?",
+        "antwoord": "Twee keer: één keer per speler. Het programma print `1`."
       },
       {
-        "vraag": "Stel dat het team dertig spelers had. Hoe vaak wordt `leeft` dan aangeroepen, en verandert de regel `print(rood.aantal_levend())`?",
-        "antwoord": "Dertig keer. De regel verandert niet: het team vraagt het aan elke speler in zijn lijst."
+        "vraag": "Stel dat het team dertig spelers had. Hoe vaak wordt `leeft` dan aangeroepen?",
+        "antwoord": "Dertig keer. De regel `print(rood.aantal_levend())` blijft hetzelfde."
       }
     ],
     "kern": "Een methode van het ene object kan een methode van een ander object aanroepen. Het team vraagt het aan de speler, want de speler weet zelf of hij leeft.",
@@ -348,7 +348,7 @@
     "dia": 10,
     "slug": "een-gedeeld-object",
     "titel": "Een gedeeld object",
-    "intro": "Twee objecten kunnen hetzelfde object vasthouden. Er is dan maar één exemplaar, dat wordt gedeeld, niet gekopieerd. Hier zitten twee teams allebei met dezelfde speler, Noor. Verandert Noor, dan zien beide teams dat. Voorspel wat het programma print en klik dan op **Volgende**.",
+    "intro": "Twee teams houden allebei dezelfde speler vast: Noor. Voorspel wat het programma print en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Klasse en object",
@@ -365,18 +365,18 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst wat er op het scherm komt na regel 7 en regel 8. Veel mensen zeggen 2 en 3. Ga naar stap 7 om te kijken.",
+        "vraag": "Wat komt er op het scherm na regel 7 en regel 8? Voorspel het eerst en ga dan naar stap 7.",
         "antwoord": "Allebei 2. Rood en Blauw kijken naar dezelfde kaart."
       },
       {
-        "vraag": "Ga naar stap 4. Hoeveel kaarten van Noor zijn er, en welke plekken houden hem vast?",
+        "vraag": "Ga naar stap 4. Hoeveel kaarten van Noor zijn er?",
         "antwoord": "Eén kaart, en drie plekken die hem vasthouden: het naamkaartje `noor` en de lijsten van Rood en Blauw."
       },
       {
-        "vraag": "Ga naar stap 5, `noor.raak()`. Hoeveel kaarten veranderen er, en hoeveel plekken zien die verandering?",
-        "antwoord": "Eén kaart verandert (levens 3 naar 2). Allebei de teams zien dat, want ze houden dezelfde kaart vast."
+        "vraag": "Ga naar stap 5, `noor.raak()`. Hoeveel kaarten veranderen er?",
+        "antwoord": "Eén: de levens gaan van 3 naar 2. Beide teams zien dat, want ze houden dezelfde kaart vast."
       }
     ],
-    "kern": "Twee objecten kunnen hetzelfde object vasthouden. Het is dan gedeeld, niet gekopieerd: verandert het, dan verandert het voor iedereen die het vasthoudt."
+    "kern": "Twee objecten kunnen hetzelfde object vasthouden: het is gedeeld, niet gekopieerd. Verandert het, dan ziet iedereen die het vasthoudt dat."
   }
 ]
