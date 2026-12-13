@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "losse-ifs",
     "titel": "Losse if-vragen",
-    "intro": "Als je meerdere `if`-vragen onder elkaar zet, stelt Python ze allemaal, ook als een eerdere vraag al `True` was. In dit programma bepalen drie `if`-vragen de prijs van een kaartje, afhankelijk van de leeftijd. Links staat de code, rechts valt een munt met de leeftijd langs de vragen. Is een vraag `True`, dan laat de munt een bakje met een prijs achter. Voorspel eerst wat er op het scherm komt en klik dan op **Volgende**. Bij 'Probeer zelf' kies je andere leeftijden.",
+    "intro": "Drie losse `if`-vragen bepalen de prijs van een kaartje. De munt met de leeftijd valt langs alle vragen. Voorspel wat er op het scherm komt en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "if",
@@ -30,7 +30,7 @@
       },
       {
         "vraag": "Wat komt er op het scherm bij de leeftijd 8? Is dat wat het programma bedoelt?",
-        "antwoord": "Twee regels: `5 euro` en `8 euro`. Dat is fout: een kind van 8 moet één prijs betalen. `8 < 12` en `8 < 18` zijn allebei `True`."
+        "antwoord": "Twee regels: `5 euro` en `8 euro`. Dat is fout, want een kind betaalt één prijs. `8 < 12` en `8 < 18` zijn allebei `True`."
       },
       {
         "vraag": "Zet de leeftijd op 12. Wat komt er op het scherm?",
@@ -44,7 +44,7 @@
     "dia": 7,
     "slug": "if-elif-else",
     "titel": "if, elif en else",
-    "intro": "Met `elif` (kort voor ‘anders als’) en `else` (‘anders’) maak je van losse vragen één keten. Python stelt de vragen van boven naar beneden en stopt bij de eerste vraag die `True` is. Daardoor draait er precies één blok. Links staat de code, rechts valt een munt met de leeftijd langs de vragen en stopt in het eerste bakje waar de vraag `True` is. Klik op **Volgende**. Bij 'Probeer zelf' kies je andere leeftijden.",
+    "intro": "Met `elif` (anders als) en `else` (anders) maak je van losse vragen één keten. De munt stopt bij de eerste vraag die `True` is. Klik op **Volgende**.",
     "begrippen": [
       {
         "term": "Blok",
@@ -84,7 +84,7 @@
     "dia": 9,
     "slug": "volgorde-van-elif",
     "titel": "De volgorde van elif",
-    "intro": "In een keten met `elif` wint de eerste vraag die `True` is. Daarom maakt het uit in welke volgorde je de vragen zet. Dit programma heeft dezelfde vragen en prijzen als bij de vorige keten, maar de vragen staan in een andere volgorde: eerst `< 18`, dan `< 12`. Een kind van 8 hoort 5 euro te betalen. Klik op **Volgende** en kijk wat het programma doet.",
+    "intro": "Dezelfde keten, maar de eerste twee vragen zijn omgewisseld. Een kind van 8 hoort 5 euro te betalen. Klik op **Volgende** en kijk wat het programma doet.",
     "begrippen": [
       {
         "term": "elif",
@@ -113,14 +113,14 @@
         "antwoord": "Zet de vragen in de goede volgorde: eerst de strengste, `< 12`, dan `< 18`. Bij een `elif`-keten telt de volgorde."
       }
     ],
-    "kern": "Bij `elif` wint de eerste vraag die `True` is. Zet daarom de strengste vraag bovenaan, anders wordt een latere vraag nooit bereikt."
+    "kern": "Bij `elif` wint de eerste vraag die `True` is. Zet daarom de strengste vraag bovenaan."
   },
   {
     "component": "Waarheid",
     "dia": 10,
     "slug": "and",
     "titel": "De voorwaarde and",
-    "intro": "Soms hangt een besluit van twee dingen tegelijk af. Met `and` verbind je twee vergelijkingen: het geheel is alleen `True` als allebei `True` zijn. Neem de regel ‘je mag naar binnen als je 16 of ouder bent en een kaartje hebt’. In de tabel staan alle vier de mogelijke gevallen, elk met een vraagteken bij de uitkomst. Bedenk bij elke rij of je naar binnen mag en klik dan op **Volgende**. De laatste klik toont de regel in Python.",
+    "intro": "De regel: je mag naar binnen als je 16 of ouder bent en een kaartje hebt. Bedenk bij elke rij of je naar binnen mag. Klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "True en False",
@@ -128,11 +128,11 @@
       }
     ],
     "onderschriften": [
-      "De vier mogelijke gevallen staan in de tabel. Bedenk bij elke rij zelf of je naar binnen mag.",
+      "Vier gevallen. Bedenk bij elke rij zelf of je naar binnen mag.",
       "Je bent 16 of ouder én hebt een kaartje: ja, je mag naar binnen. Beide voorwaarden kloppen.",
       "Je bent 16 of ouder, maar hebt geen kaartje: nee. Eén voorwaarde klopt niet, dus je mag niet naar binnen.",
       "Je bent jonger dan 16, maar hebt wel een kaartje: nee. Weer klopt één voorwaarde niet.",
-      "Je bent jonger dan 16 en hebt geen kaartje: nee. Ook hier klopt geen van beide.",
+      "Je bent jonger dan 16 en hebt geen kaartje: nee. Geen van beide klopt.",
       "Dit heet in Python `and`. Alleen als beide kanten `True` zijn, is het geheel `True`."
     ],
     "opdrachten": [
@@ -156,7 +156,7 @@
     "dia": 11,
     "slug": "or",
     "titel": "De voorwaarde or",
-    "intro": "Met `or` verbind je twee vergelijkingen op een andere manier dan met `and`: het geheel is `True` als minstens één van de twee `True` is. Neem de regel ‘je krijgt korting met een schoolpas of met een kortingsbon’. In de tabel staan alle vier de mogelijke gevallen, elk met een vraagteken bij de uitkomst. Bedenk bij elke rij of je korting krijgt en klik dan op **Volgende**. De laatste klik toont de regel in Python.",
+    "intro": "De regel: je krijgt korting met een schoolpas of met een kortingsbon. Bedenk bij elke rij of je korting krijgt. Klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "True en False",
@@ -164,7 +164,7 @@
       }
     ],
     "onderschriften": [
-      "De vier mogelijke gevallen staan in de tabel. Bedenk bij elke rij zelf of je korting krijgt.",
+      "Vier gevallen. Bedenk bij elke rij zelf of je korting krijgt.",
       "Je hebt een schoolpas én een kortingsbon: ja, je krijgt korting. Allebei mag ook.",
       "Je hebt een schoolpas, maar geen kortingsbon: ja. Eén van de twee is genoeg.",
       "Je hebt geen schoolpas, maar wel een kortingsbon: ja. Ook nu is één genoeg.",
@@ -182,7 +182,7 @@
       },
       {
         "vraag": "Hoe verschilt dit van `and`?",
-        "antwoord": "Bij `and` moet alles `True` zijn, dus slaagt maar één van de vier gevallen. Bij `or` is één `True` genoeg, en mislukt alleen het geval waarin allebei `False` zijn."
+        "antwoord": "Bij `and` moet alles `True` zijn: maar één van de vier gevallen is `True`. Bij `or` is één `True` genoeg: alleen als allebei `False` zijn, is de uitkomst `False`."
       }
     ],
     "kern": "`a or b` is `True` als minstens één van de twee `True` is."
@@ -193,7 +193,7 @@
     "titel": "Not, and en or samen",
     "stappen": 3,
     "stappenMax": 5,
-    "intro": "Met `and`, `or` en `not` combineer je voorwaarden. Staan er meer dan één in een uitdrukking, dan rekent Python niet van links naar rechts, maar in een vaste volgorde: eerst wat tussen haakjes staat, dan `not`, dan `and`, dan `or`. Hieronder zie je een uitdrukking met drie waarden, a, b en c. Elke regel onder elkaar is één stap van het uitrekenen. Klik op **Volgende** en let op welke twee waarden Python steeds samen neemt.",
+    "intro": "Python rekent eerst uit wat tussen haakjes staat, dan `not`, dan `and` en als laatste `or`. Elke regel is één stap van het uitrekenen. Klik op **Volgende** en let op welke twee waarden Python samen neemt.",
     "begrippen": [
       {
         "term": "True en False",
@@ -254,17 +254,17 @@
       },
       {
         "vraag": "Kies bij 'De uitdrukking' de versie met haakjes, `(a or b) and c`, en laat de waarden staan. Wat is nu de uitkomst, en waarom is die anders?",
-        "antwoord": "False. Nu gaat `a or b` eerst (True or False is True), daarna `True and False`, en dat is False. Dezelfde letters en woorden, een andere volgorde, een andere uitkomst."
+        "antwoord": "False. Nu gaat `a or b` eerst (True or False is True), daarna `True and False`, en dat is False. Een andere volgorde geeft een andere uitkomst."
       },
       {
         "vraag": "Zoek waarden voor a, b en c waarbij `a or b and c` en `(a or b) and c` verschillende uitkomsten geven.",
-        "antwoord": "Het lukt als a True is en c False is: zonder haakjes is de uitkomst True (a is al genoeg voor or), met haakjes False (and heeft een False). Wat b is, maakt niet uit."
+        "antwoord": "Dat lukt als a True is en c False. Zonder haakjes is de uitkomst True, met haakjes False. Wat b is, maakt niet uit."
       },
       {
         "vraag": "Kies `not a or b and c` met a, b en c allemaal True. Welke stap gaat eerst, en wat is de uitkomst?",
         "antwoord": "`not a` gaat eerst en geeft False. Dan `b and c`, dat is True. Tot slot `False or True`, en dat is True."
       }
     ],
-    "kern": "Python rekent haakjes eerst uit, dan `not`, dan `and`, dan `or`. Twijfel je over de volgorde, zet dan haakjes: dan lees jij hetzelfde als Python."
+    "kern": "Python rekent haakjes eerst uit, dan `not`, dan `and`, dan `or`. Twijfel je over de volgorde, zet dan haakjes."
   }
 ]
