@@ -3,7 +3,7 @@
     "component": "Kluisjes",
     "slug": "het-geheugen-adres-en-inhoud",
     "titel": "Geheugen met adres en inhoud",
-    "intro": "Een computer onthoudt getallen in zijn **geheugen**: een lange rij vakjes die elk een nummer hebben, het **adres**. Het geheugen kent geen namen, alleen die nummers. Hier zijn de vakjes kluisjes, en jij speelt de **processor**, het onderdeel dat de opdrachten uitvoert. Bij **LEES** klik je een kluisje open om te zien wat erin zit. Bij **SCHRIJF** kies je eerst een getal en zet je het daarna in een kluisje. Onder de rij staat hoeveel vragen je het geheugen al hebt gesteld.",
+    "intro": "Jij speelt de **processor**, de kluisjes zijn het geheugen. Elk kluisje heeft een nummer: het **adres**. Bij **LEES** klik je een kluisje open, bij **SCHRIJF** zet je een getal in een kluisje.",
     "instellingen": {
       "start": {
         "label": "Getallen in de kluisjes",
@@ -46,15 +46,15 @@
     "dia": 8,
     "slug": "processor-en-geheugen-samen",
     "titel": "Processor en geheugen samen",
-    "intro": "De processor rekent, het geheugen onthoudt. Ze werken samen: de processor vraagt een getal aan het geheugen met het **adres** van een vakje, en het geheugen stuurt de **inhoud** terug. Bovenaan zie je de processor met twee vakjes om mee te rekenen, A en B. Onderaan zie je het geheugen: het getal in een vakje is de inhoud, het nummer eronder is het adres. De opdracht is 7 + 5 uitrekenen en de uitkomst bewaren op adres 6. Klik op **Volgende** en let op de pijl: die laat zien wat er tussen processor en geheugen heen en terug gaat.",
+    "intro": "Bovenaan zie je de processor met twee vakjes, A en B. Onderaan het geheugen: het nummer onder een vakje is het **adres**, het getal erin de **inhoud**. De processor rekent 7 + 5 en bewaart de uitkomst op adres 6; klik op **Volgende** en volg de pijl.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat komt er terug als de processor LEES 3 vraagt? Klik daarna twee keer op **Volgende**.",
+        "vraag": "Wat komt er terug als de processor LEES 3 vraagt? Voorspel het eerst en klik dan twee keer op **Volgende**.",
         "antwoord": "De inhoud 7. De processor stuurt het adres (3), het geheugen stuurt de inhoud terug. Die komt in A."
       },
       {
-        "vraag": "Hoe vaak praat de processor met het geheugen in dit hele voorbeeld, en welke stap gebruikt het geheugen niet?",
-        "antwoord": "Drie keer: twee keer lezen (adres 3 en 4) en één keer schrijven (adres 6). Het optellen A = A + B gebeurt in de processor, zonder geheugen."
+        "vraag": "Hoe vaak praat de processor in dit voorbeeld met het geheugen?",
+        "antwoord": "Drie keer: twee keer lezen (adres 3 en 4) en één keer schrijven (adres 6). Het optellen gebeurt in de processor zelf."
       },
       {
         "vraag": "Kijk bij de laatste stap naar adres 6. Wat stond daar eerst en wat staat er nu?",
@@ -62,7 +62,7 @@
       },
       {
         "vraag": "Wat is het verschil tussen een adres en een inhoud?",
-        "antwoord": "Het adres is het nummer van het vakje, onder het vakje. De inhoud is het getal dat erin staat. De processor stuurt adressen heen en krijgt inhoud terug."
+        "antwoord": "Het adres is het nummer onder het vakje, de inhoud is het getal erin. De processor stuurt een adres en krijgt een inhoud terug."
       }
     ],
     "kern": "De processor rekent alleen met A en B. Wat hij nodig heeft, haalt hij met een adres uit het geheugen (LEES), en wat hij wil bewaren, zet hij met een adres terug (SCHRIJF).",
@@ -92,7 +92,7 @@
     "slug": "werkgeheugen-en-opslag",
     "stappen": 4,
     "titel": "Werkgeheugen en opslag",
-    "intro": "Een computer heeft twee soorten geheugen. De **opslag** bewaart je programma's en bestanden ook als de stroom uitvalt. Het **werkgeheugen** is veel sneller, maar vergeet alles zodra de stroom uitvalt. Hier zie je het moederbord van een computer in 3D, met de **processor** in het midden, twee repen werkgeheugen en een SSD als opslag. Sleep om te draaien, scroll om in te zoomen en klik op een onderdeel voor uitleg. Klik op **Volgende** om te zien wat er gebeurt als je Word start, een verslag opent en typt, en dan de stroom uitvalt.",
+    "intro": "Je ziet het moederbord van een computer, met de **processor**, het **werkgeheugen** en een SSD als **opslag**. Sleep om te draaien en klik op een onderdeel voor uitleg. Klik op **Volgende**: je start Word, opent een verslag, typt, en dan valt de stroom uit.",
     "opdrachten": [
       {
         "vraag": "Klik op de drie onderdelen. Welk onderdeel kan het meeste bewaren, en welk is het snelst?",
@@ -103,11 +103,11 @@
         "antwoord": "Van de SSD naar het werkgeheugen. Er gaat een kopie: Word blijft ook op de SSD staan."
       },
       {
-        "vraag": "Klik door tot je typt (stap 3). Tussen welke twee onderdelen is het meeste verkeer, en waarom niet naar de SSD?",
-        "antwoord": "Tussen de processor en het werkgeheugen. De nieuwe alinea staat alleen in het werkgeheugen zolang je niet opslaat. De SSD heeft nog de oude versie."
+        "vraag": "Klik door tot je typt (stap 3). Tussen welke twee onderdelen gaat het meeste verkeer?",
+        "antwoord": "Tussen de processor en het werkgeheugen. De nieuwe alinea staat alleen in het werkgeheugen zolang je niet opslaat; de SSD heeft nog de oude versie."
       },
       {
-        "vraag": "Voorspel bij stap 4: wat gebeurt er met het werkgeheugen, en wat staat er daarna nog op de SSD?",
+        "vraag": "Wat staat er na stap 4 nog op de SSD? Voorspel het eerst.",
         "antwoord": "Het werkgeheugen is leeg. Op de SSD staan nog Word en het verslag zonder de nieuwe alinea."
       }
     ],
@@ -132,7 +132,7 @@
     "slug": "de-geheugentrap",
     "titel": "De geheugentrap",
     "stappen": 7,
-    "intro": "Een computer heeft niet één soort geheugen maar vijf, en ze verschillen sterk in grootte en snelheid. Hoe sneller een geheugen is, hoe duurder het is en hoe minder erin past. Hier staan ze als een trap: bovenaan het snelste en kleinste, onderaan het grootste en traagste. Klik op **Volgende** om elke tree te bekijken. Aan het eind zie je wat die tijden betekenen als je ze opschaalt naar seconden.",
+    "intro": "Een computer heeft vijf soorten geheugen, als een trap: bovenaan het snelste en kleinste, onderaan het grootste en traagste. Klik op **Volgende** om elke tree te bekijken. Aan het eind zie je de tijden omgerekend naar seconden.",
     "begrippen": [
       {
         "term": "Toegangstijd",
@@ -149,8 +149,8 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: hoeveel keer zo traag is een toegang tot het werkgeheugen vergeleken met een register? Kijk daarna bij de tree van het werkgeheugen.",
-        "antwoord": "100 keer zo traag: 100 ns tegenover 1 ns. Als een registertoegang 1 seconde duurt, duurt het werkgeheugen 100 seconden, dus bijna 2 minuten."
+        "vraag": "Hoeveel keer zo traag is het werkgeheugen als een register? Voorspel het eerst en kijk dan bij de tree van het werkgeheugen.",
+        "antwoord": "100 keer: 100 ns tegenover 1 ns. Duurt een register 1 seconde, dan duurt het werkgeheugen 100 seconden, bijna 2 minuten."
       },
       {
         "vraag": "Ga naar de laatste stap. Hoe lang zou een toegang via het netwerk duren als een registertoegang 1 seconde duurt?",
@@ -158,11 +158,11 @@
       },
       {
         "vraag": "Waarom zet een computer niet gewoon al zijn geheugen in snelle registers?",
-        "antwoord": "Snel geheugen is duur en neemt veel plek in beslag, dus er past maar weinig van. Daarom is er een trap: een klein stukje snel geheugen voor wat nu nodig is, en veel traag geheugen om alles te bewaren."
+        "antwoord": "Snel geheugen is duur en neemt veel ruimte in, dus er past weinig van. Daarom een trap: een beetje snel geheugen voor wat nu nodig is, en veel traag geheugen om alles te bewaren."
       },
       {
         "vraag": "Een programma moet duizend keer hetzelfde getal uit het werkgeheugen halen. Waarom is het slim dat de cache dat getal onthoudt?",
-        "antwoord": "Het getal is dan na de eerste keer in de cache (4 ns in plaats van 100 ns) en de processor hoeft niet 999 keer op het werkgeheugen te wachten."
+        "antwoord": "Na de eerste keer staat het getal in de cache (4 ns in plaats van 100 ns). De processor hoeft dan niet 999 keer op het werkgeheugen te wachten."
       }
     ],
     "kern": "Hoe dichter bij de processor, hoe sneller en kleiner het geheugen. Een computer gebruikt een trap van vijf soorten geheugen, omdat snel geheugen duur is en klein blijft."
