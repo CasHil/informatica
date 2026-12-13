@@ -14,7 +14,7 @@ De AVG
 <!--
 Les F3.2. Vorige les: F3.1 (wat weten ze van jou?). Volgende les: F3.3 (gemak tegen vrijheid).
 Klaarleggen: wisbordjes en stiften, werkblad F3.2 (één per leerling), exit-tickets.
-Geen computer nodig. Alle personen en bedrijven zijn verzonnen.
+Geen computer nodig.
 -->
 
 ---
@@ -30,7 +30,7 @@ Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F3.1. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Daarna klik ik.
 Goed: A. Wie B kiest, haalt C2.1 erbij (een gebeurtenis is een ding); wie C kiest, bedoelt de verzameling gegevens, niet wat je eruit afleidt.
-Vervolgvraag mondeling: "Wie had van de week een gedachte over wat een bedrijf van jou weet?" Eén of twee antwoorden.
+Vervolgvraag mondeling: "Wie heeft weleens gedacht: wat weet dat bedrijf eigenlijk van mij?" Eén of twee antwoorden.
 Ik zeg erbij: "Vandaag: wat mag jij daar zelf aan doen?"
 Tweede vraag mondeling, uit F2.1 (een eerdere unit): "Bij chatten bewaart een bedrijf een kopie van je bericht. Welke van de drie vragen uit F2.1 is dat: snelheid, bereik of blijvendheid?" Goed: blijvendheid. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
 -->
@@ -270,7 +270,7 @@ clicks: 5
 </style>
 
 <!--
-VOORDOEN, hardop denken (0:26 tot 0:30). Eén klik per onderdeel. Het bedrijf is verzonnen (Webwinkel Zonnebloem BV). Ik denk steeds: wat moet de lezer weten om dit te kunnen uitvoeren?
+VOORDOEN, hardop denken (0:26 tot 0:30). Eén klik per onderdeel. Ik denk steeds: wat moet de lezer weten om dit te kunnen uitvoeren?
 Klik 1: "Eerst zeg ik wat dit is. In het onderwerp staat 'inzage' en het artikel, dan weet de lezer meteen bij welke afdeling het hoort."
 Klik 2: "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus het adres van mijn account."
 Klik 3: "Nu de kern: wat ik wil. Een kopie, en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg."
@@ -311,9 +311,9 @@ Schrijf op je wisbordje de eerste zin van het onderdeel "Wat wil ik".
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord (Webwinkel Zonnebloem BV is verzonnen). Daarna doen we "wie ik ben" samen en schrijft iedereen "wat wil ik" alleen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord. Daarna doen we "wie ik ben" samen en schrijft iedereen "wat wil ik" alleen.
 Na het alleen schrijven op het wisbordje: de eerste zin van "wat wil ik". Ik loop langs en kijk of een kopie en minstens twee van de vragen erin staan: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan.
-Een fout is: alleen "wat hebt u van mij?", zonder kopie of vragen. Dan krijgt Noor mogelijk een kaal bestand. Een andere fout is: geen artikel of onderwerp. dat is minder erg, het bedrijf begrijpt het toch.
+Een fout is: alleen "wat hebt u van mij?", zonder kopie of vragen. Dan krijgt Noor mogelijk een kaal bestand. Een andere fout is: geen artikel of onderwerp. Dat is minder erg, het bedrijf begrijpt het toch.
 Heeft minder dan 80% het goed, dan doe ik opdracht 4b klassikaal.
 -->
 
@@ -321,16 +321,16 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 4b klassikaal.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Eerst opdracht 4c en 4d afmaken
+- Eerst opdracht 4c tot en met 4e
 - Havo 2 en 3, vwo 2 en 5
 - Alleen; twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten.
-Ik zeg de zes punten: wat (eerst 4c en 4d, dan de route; vwo doet bij opdracht 2 alleen de sterretjes en daarna 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 6 is huiswerk, computer of telefoon nodig) en klaar (begin alvast aan opdracht 6).
+Ik zeg de zes punten: wat (eerst 4c tot en met 4e, dan de route; vwo doet bij opdracht 2 alleen de sterretjes en daarna 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; opdracht 6 is huiswerk, computer of telefoon nodig) en klaar (begin alvast aan opdracht 6).
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 4b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
