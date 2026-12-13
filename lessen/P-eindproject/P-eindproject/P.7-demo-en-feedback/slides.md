@@ -13,9 +13,9 @@ Eindproject, les 7: demo en feedback
 
 <!--
 VOORAF. Les P.7. Vorige les: bouwronde 2 (P.6). Volgende les: bouwronde 3, feedback verwerken (P.8).
-Klaarleggen: de koppeling van de groepen in paren (en wie in ronde 1 en ronde 2 laat zien), de opdrachtkaart van elke groep (huiswerk van P.6, uit de moet-eisen van P.2; zie het lesplan, Materiaal), werkblad P.7 (één per leerling), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met wie de echte gebruiker van elke groep is en of die er is.
+Klaarleggen: de koppeling van de groepen in paren (en wie in ronde 1 en ronde 2 laat zien), de opdrachtkaart van elke groep (werkblad opdracht 1, huiswerk van P.6), werkblad P.7 (één per leerling), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met wie de echte gebruiker van elke groep is en of die er is.
 Ik zet de tafels klaar: per paar groepen één computer met het programma van de groep die laat zien, de kijkers erachter of ernaast.
-Het voorbeeldprogramma in deze les is de voorraadhulp van de kantine (gebruiker: Dewi, de kantinebeheerder). Die is verzonnen.
+Het voorbeeldprogramma in deze les is de voorraadhulp van de kantine (gebruiker: Dewi, de kantinebeheerder).
 -->
 
 ---
@@ -183,7 +183,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, regel 3 en 4.
 <!--
 OPSTELLEN (0:12 tot 0:13). Elke groep zit bij een andere groep (de paren staan op het bord). Ronde 1: de ene groep laat zien, de andere kijkt. Ronde 2: omgekeerd.
 Wie bedient: de echte gebruiker van de groep als die er is. Is die er niet, dan bedient iemand van de andere groep, met de contextkaart en de probleemstelling van de makers in de hand (P.1): "Jij bent Dewi: kantinebeheerder, niet handig met code, wil snel weten wat besteld moet worden."
-De makers zitten naast de bediener en zwijgen. De andere groep kijkt mee en vult het formulier in (werkblad deel A). Een van hen kijkt alleen naar de bediener, een ander naar het scherm.
+De makers zitten naast de bediener en zwijgen. De andere groep kijkt mee en vult het formulier in (werkblad opdracht 2). Een van hen kijkt alleen naar de bediener, een ander naar het scherm.
 Het gesprek in de laatste drie minuten: de makers vragen "Wat viel je op?" en schrijven op. Ze verdedigen niets.
 Ik loop rond en kijk vooral of de makers zwijgen.
 -->
@@ -195,7 +195,7 @@ Ik loop rond en kijk vooral of de makers zwijgen.
 <Timer :minuten="8" />
 
 <!--
-DEMORONDE 1 (0:13 tot 0:21). Werkblad deel A, opdracht 1 en 2.
+DEMORONDE 1 (0:13 tot 0:21). De kijkers maken werkblad opdracht 2.
 Om 0:14 zeg ik: "De gebruiker bedient. Makers: zwijgen."
 Om 0:18 zeg ik: "Formulier afmaken. Makers: vraag wat opviel en schrijf het op."
 Ik zie vaak makers die toch uitleggen ("dat moet je zo doen"). Dan zeg ik: "Schrijf op dat het nodig was. Dat is een haakmoment."
@@ -254,21 +254,21 @@ Heeft minder dan 80% het goed, dan zet ik nog twee opmerkingen uit de formuliere
 
 # Maak je feedbacklijst
 
-1. Deel B en C, in de groep
+1. Opdracht 3 en 4, in de groep
 2. Eerste twee minuten: geen hulp
-3. Vast? Hulpkaart, dan buur, dan ik
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Hand omhoog: ik teken af
 
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:45). Werkblad deel B en C. De groep werkt samen aan één lijst; elke leerling heeft een eigen formulier van de ander in handen.
-Ik zeg de zes punten: wat (deel B en C), hoe (in de groep, last en werk eerst alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 7 af; wat niet af is, is huiswerk) en klaar (de gekozen opmerkingen omzetten in taken, zonder te bouwen).
-Wie bij controle 3 fout had, werkt eerst met mij aan stap 1. Ik vraag "Hoe bepaal je dat dit last 3 is?" en "Hoe controleer je dat dit in één les past?".
-Stap 1 (drie minuten): schrijf alle opmerkingen op de lijst, ook die van de echte gebruiker en die uit de eerdere lessen die nog open staan. Geen dubbele.
-Stap 2 (vier minuten): last 1, 2 of 3; werk klein, middel of groot. Eerst alleen, dan vergelijken.
-Stap 3 (drie minuten): kies drie tot vijf. Schrijf bij elke keuze waarom. Kies minstens één opmerking om te laten, met reden.
-Stap 4 (drie minuten): ik kom langs en teken de mijlpaal af: de lijst is compleet, er is een keuze met reden, en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Werkblad opdracht 3 en 4. De groep werkt samen aan één lijst; elke leerling heeft een eigen formulier van de ander in handen.
+Ik zeg de zes punten: wat (opdracht 3 en 4), hoe (in de groep, last en werk eerst alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 7 af; wat niet af is, is huiswerk) en klaar (opdracht 7: de gekozen opmerkingen omzetten in taken, zonder te bouwen).
+Wie bij controle 3 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Hoe bepaal je dat dit last 3 is?" en "Hoe controleer je dat dit in één les past?".
+Opdracht 3a (drie minuten): schrijf alle opmerkingen op de lijst, ook die van de echte gebruiker en die uit de eerdere lessen die nog open staan. Geen dubbele.
+Opdracht 3b en 3c (vier minuten): last 1, 2 of 3; werk klein, middel of groot. Eerst alleen, dan vergelijken. Dan het besluit: nu, later of laten.
+Opdracht 4 (drie minuten): kies drie tot vijf. Schrijf bij elke keuze waarom. Kies minstens één opmerking om te laten, met reden.
+Aftekenen (drie minuten): ik kom langs en teken de mijlpaal af: de lijst is compleet, er is een keuze met reden, en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.
 Ik loop eerst langs groepen die bij de controle twijfelden.
 Bij elke groep vraag ik: "Welke opmerking is van de gebruiker, en welke van de klas? Waar verschillen ze?"
 -->
@@ -287,7 +287,7 @@ EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per antwoord het percentage. Ee
 1) De maker zwijgt, laat de gebruiker bedienen, noteert haakmomenten en helpt pas na een minuut. Doel 1.
 2) Waar, wat ik merkte, voorstel. Doel 2.
 3) Een opmerking met veel last en weinig werk; of een die de hoofdtaak blokkeert. Doel 3.
-Huiswerk: de lijst afmaken, de beoordeling van je groepsgenoten invullen (deel E, vijf minuten) en je logboek. In totaal ongeveer vijftien tot achttien minuten voor havo en ongeveer achtentwintig minuten voor vwo, met een korte tekst over wat de echte gebruiker zag dat de klas niet zag.
+Huiswerk: de lijst afmaken, de beoordeling van je groepsgenoten invullen (opdracht 6, vijf minuten) en je logboek. In totaal ongeveer vijftien tot achttien minuten voor havo en ongeveer achtentwintig minuten voor vwo, met opdracht 5: wat zag de echte gebruiker dat de klas niet zag?
 -->
 
 ---
