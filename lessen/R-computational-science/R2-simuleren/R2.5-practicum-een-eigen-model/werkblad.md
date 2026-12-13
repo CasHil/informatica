@@ -3,13 +3,9 @@
 Naam: ............................................  Klas: ..............
 Partner: .........................................  Mijn model (A tot F): ........
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je bouwt met je partner een model van een verschijnsel uit een ander vak. Je controleert het met iets wat je al weet. In R2.6 beantwoord je er alleen een eigen vraag mee. Vandaag maak je de modelkaart en het begin van het programma. Bewaar dit werkblad tot en met R2.6.
 
-Bewaar dit werkblad tot en met R2.6. Je werkt in een tweetal: een typer en een meelezer, wissel regelmatig. Het model en de controle maken jullie samen; de vraag, de proeven, de conclusie en het verslag maak je alleen (R2.6).
-
-## Opdracht in het kort
-
-Je bouwt een model van een verschijnsel uit een ander vak, controleert het tegen iets wat je al weet (het **controlefeit**) en beantwoordt er in R2.6 een eigen vraag mee. Vandaag: de modelkaart en het begin van het programma.
+Jullie zijn typer en meelezer. Wissel na opdracht 4b.
 
 ## De vijf mijlpalen
 
@@ -21,7 +17,7 @@ Je bouwt een model van een verschijnsel uit een ander vak, controleert het tegen
 | 4 | Proeven en conclusie staan er | R2.6 | docent |
 | 5 | Verslag ingeleverd, gesprek gehad | inleverdatum: ................ | docent |
 
-## Stap 1: kies een model uit het menu
+## Opdracht 1: kies een model
 
 | | verschijnsel | toestand | instellingen |
 | --- | --- | --- | --- |
@@ -30,47 +26,42 @@ Je bouwt een model van een verschijnsel uit een ander vak, controleert het tegen
 | C | Valschermspringer (natuurkunde) | snelheid in m/s | g, c (luchtweerstand) |
 | D | Sparen en bijstorten (economie) | saldo in euro | begin, rente, inleg |
 | E | Een medicijn in het bloed (biologie) | hoeveelheid in het bloed | dosis, afbraak, interval |
-| F | Eigen idee, ik keur het goed | één getal dat per stap verandert | zelf bedenken |
+| F | Eigen idee, de docent keurt het goed | één getal dat per stap verandert | zelf bedenken |
 
-Het epidemiemodel van R2.1 mag niet: dat is al gebouwd. Kies niet het moeilijkste, maar een model waar je een vraag over wilt stellen.
+Het epidemiemodel van R2.1 mag niet: dat is al gebouwd. Kies niet het moeilijkste model, maar een model waar je een vraag over wilt stellen.
 
 Gekozen: ........  Waarom: ..................................................................
 
-## Stap 2: de modelkaart
+## Opdracht 2: vul de modelkaart in
 
 | onderdeel | jouw antwoord |
 | --- | --- |
 | Verschijnsel (uit welk vak) | |
 | Toestand (het getal dat per stap verandert, met eenheid) | |
-| Modelregel (hoe wordt de nieuwe toestand uit de oude?) | |
+| Modelregel (hoe maak je de nieuwe toestand uit de oude?) | |
 | Instellingen (naam, waarde, eenheid) | |
 | Begin en duur (begintoestand, tijdstap, aantal stappen) | |
 | Controlefeit (iets wat je weet zonder het model) | |
-| Aanname (alleen vwo: wat laat je weg of houd je gelijk?) | |
+| Aanname (vwo: wat laat het model weg of houdt het gelijk?) | |
 
-Een controlefeit is **geen** uitkomst van je eigen programma. Het is een meting of bekend feit, zoals de metingen in R2.3, maar dan voordat je het model bouwt. Voorbeelden: een eindwaarde, een formule, een tijd die je kent.
+> **Controlefeit.** Een controlefeit is geen uitkomst van je eigen programma. Het is een meting of een bekend feit, zoals de metingen in R2.3, maar dan van voordat je het model bouwt. Bijvoorbeeld een eindwaarde, een formule of een tijd die je kent.
 
-## Stap 3: twee stappen met de hand
+## Opdracht 3: reken twee stappen met de hand
 
-Reken met de modelregel de eerste twee stappen met de hand uit. Schrijf elke tussenstap op.
+a. Reken met je modelregel de eerste twee stappen uit. Schrijf elke berekening op.
 
 | stap | toestand voor | berekening | toestand na |
 | --- | --- | --- | --- |
 | 1 | | | |
 | 2 | | | |
 
-Laat nu **mijlpaal 1** aftekenen: toestand is één getal, instellingen hebben namen en getallen, controlefeit staat erbij, handrekening staat op papier. Afgetekend: ........ (paraaf docent)
+b. Laat mijlpaal 1 aftekenen. De docent kijkt of de toestand één getal is, of de instellingen namen en getallen hebben, of het controlefeit erbij staat en of de handrekening klopt.
 
-## Stap 4: bouw het programma in vier stappen
+Afgetekend: ........ (paraaf docent)
 
-Controleer na elke stap. Verschilt je programma van je handrekening, zoek dan eerst waarom.
+## Opdracht 4: bouw het programma in vier stappen
 
-1. **Eén stap.** Zet de instellingen en de begintoestand bovenaan, met namen. Doe één keer de modelregel en print het resultaat. Klopt het met je handrekening?
-2. **De lus.** Zet de modelregel in een `for`-lus, eerst drie ronden. Klopt dat nog? Maak er daarna de hele duur van.
-3. **De uitvoer.** Print niet elke stap als dat te veel is: bijvoorbeeld elke vijfde stap met `if stap % 5 == 0:`.
-4. **Het controlefeit.** Leg de uitvoer naast je controlefeit. Klopt het? Zo niet, zoek de oorzaak en schrijf op wat het was.
-
-Skelet (vul aan voor jouw model):
+Begin met dit skelet en vul het aan voor jouw model:
 
 ```python
 toestand = ...        # begin
@@ -80,16 +71,32 @@ for stap in range(1, ... + 1):
     print(stap, round(toestand, 1))
 ```
 
+Verschilt je programma van je handrekening? Zoek dan eerst waarom.
+
+a. Zet de begintoestand en de instellingen bovenaan, met namen. Voer de modelregel één keer uit en print de uitkomst. Vergelijk die met je handrekening.
+
+b. Zet de modelregel in de `for`-lus en laat hem eerst drie stappen doen. Klopt het nog met je handrekening? Laat hem daarna de hele duur doen.
+
+c. Print alleen de stappen die je nodig hebt, bijvoorbeeld elke vijfde met `if stap % 5 == 0:`.
+
+d. Leg de uitvoer naast je controlefeit. Schrijf in je logboek of het klopt. Klopt het niet, zoek dan de oorzaak en schrijf die op.
+
+## Opdracht 5 (extra): laat de uitvoer zien als staafjes
+
+a. Print achter elke uitkomst een staafje van hekjes, bijvoorbeeld met `print(stap, '#' * round(toestand / 10))`. Kies zelf het getal waardoor je deelt, zodat het staafje op het scherm past.
+
+b. Bedenk een tweede controlefeit en leg je uitvoer daarnaast.
+
 ## Planning en logboek
 
 | wat | af voor | gedaan |
 | --- | --- | --- |
-| Mijlpaal 1 (modelkaart) | einde R2.5 | |
-| Stap 4.1 en 4.2 (een stap en de lus) | einde R2.5 | |
-| Stap 4.3 en 4.4 (uitvoer en controle) | thuis | |
+| Mijlpaal 1 (opdracht 1 tot en met 3) | einde R2.5 | |
+| Opdracht 4a en 4b | einde R2.5 | |
+| Opdracht 4c en 4d | thuis | |
 | Mijlpaal 2 laten aftekenen | begin R2.6 | |
 
-**Logboek.** Schrijf na elke keer werken drie regels: wat is af, wat ging mis (en de oorzaak), wat doe ik de volgende keer.
+Schrijf na elke keer werken een regel in je logboek.
 
 | datum | wat af is | wat mis ging en waarom | volgende keer |
 | --- | --- | --- | --- |
@@ -98,9 +105,9 @@ for stap in range(1, ... + 1):
 
 ## Beoordeling en eigen werk
 
-Je krijgt punten voor zeven onderdelen, samen 100: modelkaart en model 25 (samen), controle van het model 10 (samen), vraag en proefplan 15, proeven en resultaten 15, conclusie 15, verslag 5 en uitleg in het gesprek 15 (alleen). Je cijfer is 1 plus 9 keer je punten gedeeld door 100 (zie R2.6).
+Je krijgt punten voor zeven onderdelen, samen 100. Samen met je partner: modelkaart en model 25, controle van het model 10. Alleen: vraag en proefplan 15, proeven en resultaten 15, conclusie 15, verslag 5 en uitleg in het gesprek 15. Je cijfer is 1 plus 9 keer je punten gedeeld door 100.
 
 - De vraag, de proeven, de conclusie en het verslag zijn je eigen werk, ook als je het model samen bouwt.
-- Mag: hulp van je partner bij het model, een voorbeeld uit de les als hulp. Niet toegestaan: werk van iemand anders overschrijven, een programma laten schrijven door een ander of door een taalmodel zonder dat je het kunt uitleggen.
-- Je moet je eigen code kunnen uitleggen in het gesprek. Lukt dat niet, dan krijg je eerst een gesprek en nog geen cijfer.
-- Heb je hulp gebruikt (een website, een taalmodel, een voorbeeld)? Schrijf op waarvoor, in je logboek.
+- Dit mag: hulp van je partner bij het model en een voorbeeld uit de les. Dit mag niet: werk van iemand anders overschrijven, of een programma laten schrijven door een ander of een taalmodel als je het niet kunt uitleggen.
+- In het gesprek leg je je eigen code uit. Lukt dat niet, dan krijg je nog geen cijfer, maar eerst een extra gesprek over je code.
+- Heb je hulp gebruikt, zoals een website, een taalmodel of een voorbeeld? Schrijf in je logboek waarvoor.

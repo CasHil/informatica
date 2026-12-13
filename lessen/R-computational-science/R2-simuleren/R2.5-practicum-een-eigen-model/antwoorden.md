@@ -1,6 +1,6 @@
 # Antwoorden R2.5: Practicum: een eigen model
 
-Alle getallen zijn uitgevoerd met Python 3.13 (`random.seed(1)` bij model A). De code per model gebruikt alleen de standaardbibliotheek. Een leerling hoeft niet precies deze code te hebben; hij moet wel dezelfde getallen krijgen bij dezelfde instellingen.
+Alle getallen zijn nagerekend met Python 3.15 (`random.seed(1)` bij model A). De code gebruikt alleen de standaardbibliotheek. De code van de leerling mag anders zijn, maar geeft bij dezelfde instellingen dezelfde getallen.
 
 ## Slides: antwoorden op de wisbordvragen
 
@@ -18,7 +18,11 @@ Alle getallen zijn uitgevoerd met Python 3.13 (`random.seed(1)` bij model A). De
 
 ## RTTI van het werkblad
 
-Het werkblad heeft stappen in plaats van opdrachtletters. Stap 1 (model kiezen): (T1). Stap 2 (modelkaart): (T2), een nieuw verschijnsel. Stap 3 (twee stappen met de hand): (T1). Stap 4 (programma in vier stappen): (T2). Aanname op de kaart (vwo): (I).
+- Opdracht 1 (model kiezen): T1.
+- Opdracht 2 (modelkaart): T2, een nieuw verschijnsel. De aanname op de kaart (vwo): I.
+- Opdracht 3 (twee stappen met de hand): T1.
+- Opdracht 4 (programma in vier stappen): T2.
+- Opdracht 5 (extra, staafjes en een tweede controlefeit): T2 en I.
 
 ## Per model: ingevulde kaart, code en controle
 
@@ -73,7 +77,7 @@ for jaar in range(1, 21):
     print(jaar, round(aantal, 1))
 ```
 
-Uitvoer: 29,8; 44,3; 65,4; 96,0; 139,3; ... jaar 13: 904,7 (eerste jaar boven 900); jaar 20: 999,1. Bij groei 2,5 springt het aantal heen en weer (1223, 541, 1162, ...) en gaat het over de plaats heen: dat is geen fout van het programma, maar de eigenschap van dit model bij een grote groei. Controlefeit voor vwo: groei klein houden of het verschijnsel noemen.
+Uitvoer: 29,8; 44,3; 65,4; 96,0; 139,3; ... jaar 13: 904,7 (eerste jaar boven 900); jaar 20: 999,1. Bij groei 2,5 springt het aantal heen en weer (1223, 541, 1162, ...) en gaat het over de plaats heen: dat is geen fout van het programma, maar zo werkt dit model bij een grote groei. Kiest een vwo-leerling zo'n groei, dan beschrijft die dit gedrag in het verslag.
 
 ### C. Valschermspringer
 
@@ -161,12 +165,25 @@ Goedkeuren als: het verschijnsel komt uit een ander vak, er is één getal dat p
 - D: rente en inleg blijven elk jaar gelijk.
 - E: de afbraak is elk uur 15% van wat er is; de dosis wordt in één keer opgenomen.
 
-## Handrekening (stap 3): voorbeeld voor model B
+## Handrekening (opdracht 3): voorbeeld voor model B
 
 | stap | toestand voor | berekening | toestand na |
 | --- | --- | --- | --- |
 | 1 | 20 | 20 + 0,5 * 20 * (1 - 20/1000) = 20 + 9,8 | 29,8 |
 | 2 | 29,8 | 29,8 + 0,5 * 29,8 * (1 - 29,8/1000) = 29,8 + 14,5 | 44,3 |
+
+## Opdracht 5 (extra): staafjes, voorbeeld voor model B
+
+Met `if jaar % 5 == 0:` en `print(jaar, round(aantal, 1), '#' * round(aantal / 100))`:
+
+```text
+5 139.3 #
+10 622.5 ######
+15 972.5 ##########
+20 999.1 ##########
+```
+
+Een tweede controlefeit voor model B: zolang het aantal klein is, groeit het elk jaar met ongeveer de helft (20, 29,8, 44,3).
 
 ## Criteria mijlpaal 1 en 2
 
