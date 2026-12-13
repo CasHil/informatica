@@ -34,7 +34,7 @@ Bij A (leeftijd en school): de groepen zijn (14 vwo), (14 havo), (15 havo), (15 
 
 **d.** (T2) Voorbeelden: "Hoeveel leden komen uit Noord?" (de wijk is weg), "Hoeveel leden zijn 15?" (de leeftijd is in groepen). Elke vraag die de weggelaten of grovere gegevens nodig heeft, is goed.
 
-Alle combinaties voor mijzelf (python3, k en het aantal leden dat alleen staat): leeftijd, wijk en school: k = 1 (8 alleen); leeftijd en wijk: k = 1 (6 alleen); leeftijd en school: k = 1 (4 alleen); alleen leeftijd: k = 2; leeftijdsgroep, wijk en school: k = 1 (4 alleen); leeftijdsgroep en wijk: k = 1 (3 alleen); leeftijdsgroep en school: k = 2; alleen leeftijdsgroep: k = 4; wijk en school: k = 1 (4 alleen); alleen wijk: k = 1; alleen school: k = 2.
+Alle combinaties, voor de docent (python3, k en het aantal leden dat alleen staat): leeftijd, wijk en school: k = 1 (8 alleen); leeftijd en wijk: k = 1 (6 alleen); leeftijd en school: k = 1 (4 alleen); alleen leeftijd: k = 2; leeftijdsgroep, wijk en school: k = 1 (4 alleen); leeftijdsgroep en wijk: k = 1 (3 alleen); leeftijdsgroep en school: k = 2; alleen leeftijdsgroep: k = 4; wijk en school: k = 1 (4 alleen); alleen wijk: k = 1; alleen school: k = 2.
 
 ## Opdracht 3
 
@@ -58,9 +58,9 @@ Let bij het gat op de zin "werkt alleen als": dat is de test voor een goed gat. 
 
 **d.** (I) Voorbeelden: de twee groepen samenvoegen tot één groep van zes (k = 6; in de groep zitten drie keer diabetes, twee keer geen en één keer astma, dus niemand is zeker); kosten: de club weet niet meer in welk deel van de stad of welk geboortejaar diabetes voorkomt. Of: de bijzonderheid weghalen (kosten: de club kan er geen vragen meer over stellen). Niet goed: de bijzonderheid grover maken tot "ziek of niet", want dan zijn de drie rijen in groep 1 nog steeds hetzelfde.
 
-## Opdracht 5 (huiswerk)
+## Opdracht 5
 
-(T2) Eigen antwoord. Goed is een maatregel die bij de soort past en die de leerling kan aanwijzen in de app of de privacyverklaring. Controleer de soort met "wie of wat voert het uit?". Voorbeelden:
+(T2) Eigen antwoord. Vwo schrijft bij elke maatregel ook het gat. Goed is een maatregel die bij de soort past en die de leerling kan aanwijzen in de app of de privacyverklaring. Controleer de soort met "wie of wat voert het uit?". Voorbeelden:
 
 - Technisch: berichten zijn versleuteld; automatisch uitloggen; een tweede stap bij het inloggen (zie E2.3).
 - Juridisch: de privacyverklaring noemt de bewaartermijn, de reden en hoe je inzage vraagt (zie F3.2); de app moet een lek melden.

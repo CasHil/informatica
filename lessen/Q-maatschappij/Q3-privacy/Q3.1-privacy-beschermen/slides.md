@@ -13,7 +13,7 @@ Techniek, wet en gedrag
 
 <!--
 Les Q3.1. Vorige les in het thema: Q2.2 (wat mag niet, wie betaalt; vwo had daarna Q2.3, dat eindigde met "hoe bescherm je jezelf?"). Deze les is het antwoord. Volgende les: Q3.2 (onderzoek: werkt deze maatregel?). Voorkennis komt uit F3.1 (herleidbaar), F3.2 (AVG en AP) en F3.3 (afwegen).
-Klaarleggen: wisbordjes en stiften, werkblad Q3.1 (één per leerling), exit-tickets. Geen computer nodig. Zwemclub De Brasem, Noor en alle gegevens zijn verzonnen.
+Klaarleggen: wisbordjes en stiften, werkblad Q3.1 (één per leerling), exit-tickets. Geen computer nodig.
 -->
 
 ---
@@ -56,7 +56,7 @@ layout: statement
 Hoeveel gegevens over Noor heb je nodig om haar rij te vinden?
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Zwemclub De Brasem en Noor zijn verzonnen. De lijst heeft twaalf leden, zonder naam, met geboortejaar, postcode, geslacht en een bijzonderheid.
+ONTDEKKEN (0:03 tot 0:04). De lijst heeft twaalf leden, zonder naam, met geboortejaar, postcode, geslacht en een bijzonderheid.
 Voorspelling: iedereen schrijft een getal van 1 tot 4 op het wisbordje. Op mijn teken gaan de bordjes omhoog en ik tel de getallen op het bord. Ik klik nog niet en zeg nog niets over de uitkomst.
 -->
 
@@ -250,7 +250,7 @@ clicks: 1
 <!--
 UITLEG stap 3, deel 1 (0:27 tot 0:29). Eén nieuw idee: een maatregel houdt iets tegen, en laat iets anders open. Dit is het gat van de techniek.
 Voordat ik klik, vraag ik: "Hier is k = 3. Is iedereen veilig?" Ik neem eerst twee antwoorden aan.
-Klik 1: de drie gele rijen: iedereen in die groep heeft diabetes. Wie weet dat Yara (verzonnen) in 742* woont en in 2010 is geboren, weet dat ze diabetes heeft, ook al is haar rij niet te vinden. k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden. Havo: ik laat het hierbij. Vwo: dit is het verschil tussen "rij niet te vinden" en "niets te leren" (opdracht 4).
+Klik 1: de drie gele rijen: iedereen in die groep heeft diabetes. Wie weet dat Yara in 742* woont en in 2010 is geboren, weet dat ze diabetes heeft, ook al is haar rij niet te vinden. k telt hoeveel rijen er passen, niet hoeveel verschillende bijzonderheden. Havo: ik laat het hierbij. Vwo: dit is het verschil tussen "rij niet te vinden" en "niets te leren" (opdracht 4).
 -->
 
 ---
@@ -305,7 +305,7 @@ clicks: 2
 
 # Samen: de fietsapp Trapper
 
-Werkblad opdracht 1. Trapper (verzonnen) bewaart je ritten. De maatregel: na 30 dagen worden ritten vanzelf gewist.
+Werkblad opdracht 1. Trapper bewaart je ritten. De maatregel: na 30 dagen worden ritten vanzelf gewist.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 Wat is het gat van deze maatregel?
@@ -330,7 +330,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c eerst klassikaal en wordt 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2a, 3 en 4
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -343,7 +343,7 @@ Klaar? Begin alvast aan opdracht 5. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en werken ze korter zelfstandig.
 Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut), 3 (3 minuten) en 4 (3 minuten; de rest thuis). Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (begin alvast aan opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (begin alvast aan opdracht 5).
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Ze hebben alleen een werkblad en een pen nodig.
 -->
 
