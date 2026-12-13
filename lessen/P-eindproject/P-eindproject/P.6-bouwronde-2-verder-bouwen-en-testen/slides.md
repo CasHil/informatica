@@ -236,7 +236,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en vullen we samen 
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vast? Hulpkaart, dan buur, dan ik.
+Vast? Eerst je groep, dan ik.
 
 </div>
 
@@ -244,7 +244,7 @@ Vast? Hulpkaart, dan buur, dan ik.
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:30). Werkblad opdracht 1 tot en met 3.
-Ik zeg de zes punten: wat (opdracht 1 tot en met 3), hoe (groep en alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs de borden) en klaar (de test van de volgende eis schrijven, of bugkaarten van een andere groep lezen).
+Ik zeg de zes punten: wat (opdracht 1 tot en met 3), hoe (groep en alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs de borden) en klaar (de test van de volgende eis schrijven, of bugkaarten van een andere groep lezen).
 Eerst de testtabel op het groepsblad: per criterium van de eisen die al gebouwd zijn (de kern) een test, en een test hoeft maar één criterium te dekken. Eisen die nog niet gebouwd zijn, krijgen hun test in deel 2, vóór de code. Iedereen schrijft de test voor zijn eigen eis; de testleider voert alles uit op de gedeelde versie.
 Tijden: testtabel vijf minuten, alles uitvoeren vier, één rode test herstellen drie.
 Bij groepen waarvan de kern uit P.5 niet af is, begin ik met het afteken-punt. Daar loop ik als eerste langs.
@@ -273,7 +273,7 @@ Wie door wil bouwen, begint met de volgende moet-eis door alle onderdelen, met z
 
 1. Opdracht 4 en 5, vwo 6 thuis
 2. Eerste twee minuten: geen hulp
-3. Vast? Hulpkaart, dan buur, dan ik
+3. Vast? Eerst je groep, dan ik
 4. Klaar? Test voor de volgende eis
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -286,7 +286,7 @@ Afteken-punt klaar? Hand omhoog.
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad opdracht 4 en 5.
-Ik zeg de zes punten: wat (opdracht 4 en 5, vwo 6 thuis), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs de borden en teken het afteken-punt af) en klaar (de test van de volgende eis schrijven).
+Ik zeg de zes punten: wat (opdracht 4 en 5, vwo 6 thuis), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs de borden en teken het afteken-punt af) en klaar (de test van de volgende eis schrijven).
 Pak de volgende moet-eis. Schrijf eerst de test, dan de code. Rood? Naspelen tot opnieuw testen. Ik vraag "Waar komt het verwachte antwoord vandaan?" en "Hoe controleer je dat?".
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 1.
 Afteken-punt: elke gebouwde moet-eis heeft een test per criterium, de tests staan in de gedeelde versie, minstens twee moet-eisen werken en slagen voor al hun tests, en voor elke rode test staat een bugkaart. Ik voer `tests.py` uit op de gedeelde versie en stel één leerling een vraag: "Welke stap van D2.2 doe je nu?"
