@@ -4,7 +4,7 @@
     "dia": 8,
     "slug": "verloren-pakketjes-herstellen",
     "titel": "Verloren pakketjes herstellen",
-    "intro": "Op het internet raakt weleens een pakketje onderweg kwijt. Een betrouwbare verbinding herstelt dat: de ontvanger **bevestigt** wat hij krijgt, en de zender stuurt opnieuw wat niet bevestigd wordt. Hier stuurt een zender het woord KANAAL in zes genummerde stukken over een kanaal dat dingen kwijtraakt. Elke kolom is één stuk: bovenaan de zender, dan de weg heen, de weg terug (de bevestiging) en onderaan de ontvanger. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Op het internet raakt weleens een pakketje kwijt; de ontvanger **bevestigt** daarom wat hij krijgt, en de zender stuurt opnieuw wat niet bevestigd wordt. Hier gaat het woord KANAAL in zes genummerde stukken over een kanaal dat dingen kwijtraakt. Elke kolom is één stuk, van de zender bovenaan tot de ontvanger onderaan; klik op **Volgende** voor de volgende stap.",
     "begrippen": [
       {
         "term": "Bevestiging",
@@ -36,7 +36,7 @@
     "dia": 10,
     "slug": "een-bevestiging-die-zoekraakt",
     "titel": "Een bevestiging die zoekraakt",
-    "intro": "Een betrouwbare verbinding werkt met **bevestigingen**: de ontvanger meldt elk stuk dat hij krijgt, en de zender stuurt opnieuw wat niet bevestigd wordt. Maar ook zo'n bevestiging kan onderweg zoekraken. Hier stuurt een zender het woord KANAAL in zes stukken, en raken stuk 2 en de bevestiging van stuk 5 zoek. Klik op **Volgende** en let op wat de zender weet en wat de ontvanger heeft.",
+    "intro": "Ook een **bevestiging** kan onderweg zoekraken. Hier gaat het woord KANAAL in zes stukken, en raken stuk 2 en de bevestiging van stuk 5 zoek. Klik op **Volgende** en let op wat de zender weet en wat de ontvanger heeft.",
     "begrippen": [
       {
         "term": "Bevestiging",
@@ -50,7 +50,7 @@
     "opdrachten": [
       {
         "vraag": "De zender mist twee bevestigingen: van stuk 2 en van stuk 5. Weet hij welke stukken niet aangekomen zijn?",
-        "antwoord": "Nee. Hij ziet twee keer stilte. Bij stuk 2 is het stuk kwijt, bij stuk 5 alleen de bevestiging. Aan de stilte zie je het verschil niet."
+        "antwoord": "Nee. Hij ziet twee keer stilte: bij stuk 2 is het stuk kwijt, bij stuk 5 alleen de bevestiging. Aan stilte zie je dat verschil niet."
       },
       {
         "vraag": "Stuk 5 wordt opnieuw gestuurd. Heeft de ontvanger het stuk al? Wat doet hij ermee?",
@@ -67,7 +67,7 @@
     "component": "Handdruk",
     "slug": "tcp-handdruk-en-time-out",
     "titel": "TCP-handdruk en time-out",
-    "intro": "Voordat twee computers gegevens sturen, controleren ze met een korte **handdruk** van drie berichten of de ander er is en luistert. Daarna gaan de gegevens in stukjes over de lijn, en elk stukje moet worden bevestigd. Komt een bevestiging niet, dan stuurt de zender het stukje na een wachttijd opnieuw. Zo werkt het protocol TCP. Links staat de client (jouw computer), rechts de server, en de tijd loopt naar beneden. Klik op **Volgende**: onder het plaatje staat bij elke stap wat er gebeurt.",
+    "intro": "Voordat twee computers gegevens sturen, controleren ze met een **handdruk** van drie berichten of de ander er is; daarna wordt elk stukje bevestigd, en wat niet bevestigd wordt, gaat na een wachttijd opnieuw. Zo werkt het protocol TCP. Links staat de client (jouw computer), rechts de server, en de tijd loopt naar beneden; klik op **Volgende** om stap voor stap te volgen.",
     "begrippen": [
       {
         "term": "Client en server",

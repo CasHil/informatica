@@ -2,21 +2,27 @@
 
 ## Ontdekken
 
-Verwacht in ronde 1 (alleen de zender praat): de ontvanger mist bij kaart A strookje 2 en 3 (K _ _ A A L), bij kaart B strookje 1 en 3 (_ A _ K E T) en bij kaart C strookje 3 en 4 (S E _ _ E R). Niemand heeft dan het hele woord. In ronde 2 bedenken leerlingen vaak een van deze terugmeldingen: een letter terug, een lijstje met wat er is, alleen "ontvangen" per nummer. Alles wat de ontvanger terugstuurt gaat ook door het kanaal en kan kwijtraken. Geen vast goed antwoord; zie slide 6 voor de woorden.
+Verwacht in ronde 1 (alleen de zender praat): de ontvanger mist bij kaart A strookje 2 en 3 (K _ _ A A L), bij kaart B strookje 1 en 3 (_ A _ K E T) en bij kaart C strookje 3 en 4 (S E _ _ E R). Niemand heeft dan het hele woord. In ronde 2 bedenken leerlingen vaak een van deze terugmeldingen: een letter terug, een lijstje met wat er is, alleen "ontvangen" per nummer. Alles wat de ontvanger terugstuurt gaat ook door het kanaal en kan kwijtraken. Er is geen vast goed antwoord; slide 6 geeft de woorden.
 
 ## Opdracht 1
 
-**a.** (T1) Stuk 2. De ontvanger gooit het tweede weg (hij heeft het al, het stuknummer laat dat zien) en bevestigt het toch weer.
+**a.** (T1) Stuk 2.
 
-**b.** (T1) 4 + 2 = **6** stukken.
+**b.** (T1) Hij gooit het weg, want het stuknummer laat zien dat hij het al heeft. Hij bevestigt het wel opnieuw.
 
-**c.** (T1) De ontvanger bevestigt eerst stuk 1, 2 en 4 (3 bevestigingen) en later stuk 2 en 3 (2 bevestigingen): **5** bevestigingen. Daarvan raakte **1** zoek (de bevestiging van stuk 2).
+**c.** (T1) 4 + 2 = **6** stukken.
 
-**d.** (T2) De zender zag alleen dat er geen bevestiging voor stuk 2 kwam. Hij kon niet zien of het stuk of de bevestiging kwijt was, dus hij stuurde het opnieuw.
+**d.** (T1) Eerst stuk 1, 2 en 4 (3 bevestigingen), later stuk 2 en 3 (2 bevestigingen): **5**.
 
-Veelgemaakte fouten: bij b 5 antwoorden (stuk 2 niet meegeteld omdat het was aangekomen); bij c 3 antwoorden (de latere bevestigingen vergeten); bij d zeggen dat de zender "stom" is in plaats van dat hij het niet kan zien.
+**e.** (T1) **1**: de bevestiging van stuk 2.
+
+**f.** (T2) De zender zag alleen dat er geen bevestiging voor stuk 2 kwam. Hij kon niet zien of het stuk of de bevestiging kwijt was, dus hij stuurde het opnieuw.
+
+Veelgemaakte fouten: bij c 5 antwoorden (stuk 2 niet meegeteld omdat het was aangekomen), bij d 3 antwoorden (de latere bevestigingen vergeten) en bij f zeggen dat de zender "dom" is, terwijl hij het niet kan zien.
 
 ## Opdracht 2
+
+**a.** (T1)
 
 | ronde | zender stuurt | worpen | kwijt | ontvanger bevestigt | worpen | kwijt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,11 +31,13 @@ Veelgemaakte fouten: bij b 5 antwoorden (stuk 2 niet meegeteld omdat het was aan
 | 3 | stuk 5 | 4 | geen | stuk 5 | 2 | de bevestiging van stuk 5 |
 | 4 | stuk 5 | 5 | geen | stuk 5 | 3 | geen |
 
-**a.** (T1) 4 rondes.
+**b.** (T1) 4 rondes.
 
-**b.** (T1) 5 + 2 + 1 + 1 = **9** stukken. Stuk 5 kwam twee keer aan (in ronde 3 en 4); de ontvanger gooit het tweede weg en bevestigt het weer.
+**c.** (T1) 5 + 2 + 1 + 1 = **9** stukken.
 
-Veelgemaakte fouten: de worpen in een andere volgorde gebruiken (de reeks van 15 loopt van links naar rechts, ronde voor ronde); niet zien dat in ronde 3 het stuk wel aankomt maar de bevestiging niet; bij a 3 antwoorden omdat de laatste ronde alleen een dubbel stuk bevat.
+**d.** (T1) Stuk 5, in ronde 3 en 4. De ontvanger gooit het tweede weg en bevestigt het opnieuw.
+
+Veelgemaakte fouten: de worpen in een andere volgorde gebruiken (de reeks van 15 loopt van links naar rechts, ronde voor ronde); niet zien dat in ronde 3 het stuk wel aankomt maar de bevestiging niet; bij b 3 antwoorden omdat de laatste ronde alleen een dubbel stuk bevat.
 
 ## Opdracht 3
 
@@ -54,15 +62,21 @@ Veelgemaakte fouten: "UDP is sneller" als enige reden (dat is waar, maar het gaa
 
 **c.** (I) In beide gevallen ziet de zender alleen stilte: er komt geen bevestiging.
 
-**d.** (I) De zender blijft het stuk opnieuw sturen, want hij ziet nooit een bevestiging. Het net loopt vol met dubbele stukken en de zender komt nooit verder.
+**d.** (T2) Hij blijft het stuk opnieuw sturen, want hij krijgt nooit een bevestiging.
 
-**e.** De bevestiging zegt wat is aangekomen, het stuknummer laat de ontvanger zien welk stuk het is. Zonder nummers kan hij een dubbel stuk niet van een nieuw onderscheiden en de volgorde niet herstellen.
+**e.** (I) Het net loopt vol met dubbele stukken en de zender komt nooit verder.
+
+**f.** (I) De bevestiging zegt wat is aangekomen, het stuknummer laat de ontvanger zien welk stuk het is. Zonder nummers kan hij een dubbel stuk niet van een nieuw onderscheiden en de volgorde niet herstellen.
 
 ## Opdracht 5
 
-**a.** (T1) `stuur_stuk(0)` geeft **1** terug: bij kans 0 raakt niets kwijt (`random.random() > 0` is bijna altijd `True`), dus het stuk komt de eerste keer aan en wordt bevestigd. `stuur_woord(0, 6)` geeft **6**.
+**a.** (T1) **1**.
 
-**b.** (T2)
+**b.** (T1) Bij kans 0 raakt niets kwijt (`random.random() > 0` is vrijwel altijd `True`), dus het stuk komt de eerste keer aan en wordt bevestigd.
+
+**c.** (T1) **6**.
+
+**d.** (T2)
 
 ```python
 def gemiddeld(kans, stukken, herhalingen):
@@ -72,11 +86,15 @@ def gemiddeld(kans, stukken, herhalingen):
     return totaal / herhalingen
 ```
 
-De uitkomst van `gemiddeld(0.25, 6, 1000)` ligt telkens ongeveer tussen 10,4 en 11,0 (het gemiddelde over veel herhalingen is 10,67). Het verschilt per run omdat `random` elke keer anders is; met `random.seed(1)` vooraf is het wel steeds hetzelfde.
+**e.** (T2) Ongeveer 10,7; de uitkomsten liggen telkens tussen ongeveer 10,4 en 11,0. Ze verschillen per keer omdat `random` steeds andere getallen geeft; met `random.seed(1)` vooraf zijn ze steeds gelijk.
 
-**c. (vwo)** (I) Per stuk is het verwachte aantal pogingen 1 / (1 − 0,25)² = 1 / 0,5625 = 1,78. Voor zes stukken: 6 × 1,78 = **10,67**. Dat komt overeen met b. Bij kans 0,5: 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24** voor zes stukken. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
+**f.** (vwo) (T2) Per stuk 1 / (1 − 0,25)² = 1 / 0,5625 = 1,78. Voor zes stukken: 6 / 0,5625 = **10,67**.
 
-Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij c het kwadraat vergeten (6 / 0,75 = 8).
+**g.** (vwo) (I) Het klopt met e: de simulatie komt uit rond 10,7.
+
+**h.** (vwo) (T2) 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24**. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
+
+Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij f het kwadraat vergeten (6 / 0,75 = 8).
 
 ## Exit-ticket
 
