@@ -161,7 +161,7 @@ Gegevens die bewust dubbel staan, komen hier niet aan bod (werkblad opdracht 7).
 clicks: 1
 ---
 
-# Rij 3 wordt gewist. Wat weet je niet meer?
+# Wat weet je niet meer zonder rij 3?
 
 | kaart | film | regisseur |
 | --- | --- | --- |
