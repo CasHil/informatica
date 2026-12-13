@@ -42,7 +42,7 @@ Brug: "Vandaag kijk je terug op jullie product. Niet alleen op wat het kan, maar
 Pauzehap is de bestel-app van de kantine uit F1.3. Schrijf drie mensen op die er beter van worden, en één die er slechter van wordt.
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Pauzehap kennen ze: een verzonnen bestel-app van een schoolkantine (F1.3). Bestel vooraf, haal om 10:25 af.
+ONTDEKKEN (0:03 tot 0:05). Pauzehap kennen ze: de bestel-app van de schoolkantine uit F1.3. Bestel vooraf, haal om 10:25 af.
 Iedereen schrijft op het wisbordje of papier drie mensen die winnen en één die verliest. Eerst alleen, één minuut. Dan met de buur, één minuut.
 Ik zeg nog niet wat ze zoeken en geef geen voorbeelden.
 -->
@@ -261,15 +261,15 @@ Havo: bij je terugblik schrijf je alleen op wat het product voor de gebruiker do
 
 # Groep: wie wint, wie verliest, wat zei de gebruiker?
 
-- Lees samen de reactie van de gebruiker
-- Vul de tabel in voor jullie product
+- Opdracht 2: lees wat de gebruiker zei
+- Opdracht 3: vul de tabel in
 - Kies één maatregel tegen het grootste verlies
 
 <Timer :minuten="6" />
 
 <!--
-PRACTICUM, GROEP (0:28 tot 0:34). Begin pas als controle 1 en 2 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten, ze gelden ook voor de terugblik: wat (opdracht 2 en 3, daarna 4; vwo ook 5 en 6), hoe (het groepsdeel samen, de terugblik alleen, de eerste twee minuten van de terugblik zonder hulp), hoe lang (de timer), hulp (hulpkaart, groepsgenoot, ik), het werk (de terugblik lever je in, ik kijk hem na met het raamwerk van P.1) en klaar (vwo met opdracht 5 en 6, havo de bekende gebreken in de README nalopen).
-Richttijd: twee minuten de reactie van de gebruiker (of de testers uit P.10) lezen en samenvatten, drie minuten de tabel met de vier vragen, één minuut één maatregel kiezen.
+PRACTICUM, GROEP (0:28 tot 0:34). Begin pas als controle 1 en 2 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten, ze gelden ook voor de terugblik: wat (opdracht 2 en 3, daarna 4; vwo ook 5 en 6), hoe (het groepsdeel samen, de terugblik alleen, de eerste twee minuten van de terugblik zonder hulp), hoe lang (de timer), hulp (eerst een groepsgenoot, dan ik), het werk (de terugblik lever je in, ik kijk hem na met het raamwerk van P.1) en klaar (vwo met opdracht 5 en 6, havo de bekende gebreken in de README nalopen).
+Richttijd: twee minuten de reactie van de gebruiker (of de testers uit P.10) lezen, drie minuten de tabel met de vier vragen, één minuut één maatregel kiezen.
 Ik loop langs de groepen: staat er iemand in de tabel die het product niet gebruikt? Staat er wat het product bewaart? Is de maatregel iets wat de groep echt kan doen (en past in een paar minuten)?
 Heeft een groep geen reactie van de gebruiker, dan volstaan de uitspraken van de testers uit P.10, en dat zeggen ze in de terugblik.
 -->
@@ -278,9 +278,9 @@ Heeft een groep geen reactie van de gebruiker, dan volstaan de uitspraken van de
 
 # Schrijf nu je eigen terugblik
 
-- Product, proces, samenwerking: elk een moment
+- Opdracht 4: product, proces, samenwerking
+- Bij elk onderdeel een moment
 - De ethische vraag van twee kanten
-- Vwo: lenzen en vakgebied
 - Klaar? Vwo: opdracht 5 en 6
 
 <Timer :minuten="13" />

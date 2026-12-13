@@ -4,29 +4,33 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 1: Pauzehap
+## Opdracht 1: wie wint en wie verliest door Pauzehap?
 
 Pauzehap is de bestel-app van de kantine uit F1.3: je bestelt vooraf en haalt om 10:25 af.
 
-Drie mensen die er beter van worden:
+**a.** Schrijf drie mensen op die er beter van worden.
 
 1. ..................................................
 2. ..................................................
 3. ..................................................
 
-Eén persoon die er slechter van wordt: ..................................................
+**b.** Schrijf één persoon op die er slechter van wordt. ..................................................
 
-Welke betrokkenen had ik niet bedacht? ..................................................
+**c.** Kijk naar slide 4. Wie had je niet bedacht? ..................................................
 
-## Opdracht 2: wie wint en wie verliest door ons product? (groep, 6 minuten)
+## Opdracht 2: lees wat de gebruiker zei (groep)
 
-**a.** Lees de reactie van de gebruiker (of wat de testers uit P.10 zeiden) en vat hem samen in één zin:
+Lees samen de reactie van de gebruiker op de oplevering. Is er geen reactie, gebruik dan wat de testers in P.10 zeiden ("tester 1", "tester 2").
+
+**a.** Wil de gebruiker het blijven gebruiken? Waarom? Schrijf zijn woorden op.
 
 ..................................................................................................
 
-**b.** Vul de tabel in. Denk ook aan mensen die het product niet gebruiken.
+**b.** Wat mist de gebruiker? ..................................................................................
+
+## Opdracht 3: wie wint en wie verliest door jullie product? (groep)
+
+**a.** Vul de tabel in. Zet er ook mensen in die het product niet gebruiken.
 
 | Wie | Gebruikt het product? | Wat wint die persoon? | Wat verliest die persoon? |
 | --- | --- | --- | --- |
@@ -35,47 +39,41 @@ Welke betrokkenen had ik niet bedacht? .........................................
 | | ja / nee | | |
 | | ja / nee | | |
 
-Wat bewaart ons product over mensen (namen, keuzes, tijden)? Hoe lang? ..................................................
+**b.** Wat bewaart jullie product over mensen (namen, keuzes, tijden)? Hoe lang? ..................................................
 
-**c.** Het grootste verlies is voor: ........................  Onze maatregel (iets wat we echt kunnen doen):
-
-..................................................................................................
-
-Wat laten we liggen, en schrijven we op als wat het product niet kan? ..................................................
-
-## Opdracht 3: wat zei de gebruiker?
-
-Wil de gebruiker het blijven gebruiken? Waarom? Wat mist hij of zij? Schrijf op wat hij of zij zei, of wat de testers zeiden (met "tester 1", "tester 2").
+**c.** Wie verliest het meest? ........................ Kies één maatregel die jullie echt kunnen doen:
 
 ..................................................................................................
 
-..................................................................................................
+**d.** Wat laten jullie liggen? Schrijf het in de README bij wat het product niet kan. ..................................................
 
-## Opdracht 4: mijn terugblik (individueel, in je eigen woorden)
+## Opdracht 4: schrijf je terugblik (alleen)
 
-Gebruik je logboek. Schrijf wat er gebeurde, niet wie schuld had. Per onderdeel drie of vier zinnen.
+> **Een moment** is iets wat echt gebeurde: wanneer, wat er gebeurde en wat je voortaan anders doet. "Ik ga beter plannen" is geen moment. Schrijf wat er gebeurde, niet wie schuld had.
 
-**a. Het product.** Wat doet het product voor de gebruiker? Gebruik zijn reactie. Wat werkte en wat niet? Geef een voorbeeld uit ons eigen project.
+Gebruik je logboek. Schrijf per onderdeel drie of vier zinnen.
+
+**a. Het product.** Wat doet het voor de gebruiker? Wat werkte en wat niet? Gebruik de reactie uit opdracht 2.
 
 ..................................................................................................
 
 ..................................................................................................
 
-**b. Het proces.** Schrijf een moment op. Welk moment was het (welke les)? Wat gebeurde er? Wat doe ik voortaan anders?
+**b. Het proces.** Beschrijf een moment.
 
-Moment: ..................................................................................................
+Wanneer (welke les): ..................................................................................................
 
 Wat er gebeurde: ..................................................................................................
 
-Voortaan: ..................................................................................................
+Wat ik voortaan doe: ..................................................................................................
 
-**c. De samenwerking.** Wat deed ik voor de groep? Wat deed een groepsgenoot goed, met een moment? Welke tip geef ik de groep voor een volgende keer?
-
-..................................................................................................
+**c. De samenwerking.** Wat deed jij voor de groep? Wat deed een groepsgenoot goed (een moment)? Welke tip geef je de groep voor een volgende keer?
 
 ..................................................................................................
 
-**d. De ethische vraag.** Welke vraag over wie wint of verliest hoort bij ons product? Kijk er van twee kanten naar: wat is er voor de keuze om het zo te doen, en wat is er tegen? Wat deed de groep eraan, en wat laten we liggen?
+..................................................................................................
+
+**d. De ethische vraag.** Kies een vraag uit opdracht 3: wie wint of verliest er door jullie product? Schrijf een kant voor en een kant tegen, en wat jullie eraan deden.
 
 Voor: ..................................................................................................
 
@@ -83,38 +81,38 @@ Tegen: .........................................................................
 
 Wat deden we eraan: ..................................................................................................
 
-## Opdracht 5: het dilemma met drie lenzen (vwo, huiswerk, 10 minuten)
+## Opdracht 5: weeg een dilemma af met drie lenzen (vwo)
 
-Kies een dilemma bij je product: een keuze tussen twee goede dingen die botsen. Voorbeeld voor Kluslijst: een ranglijst van wie de meeste klussen deed motiveert, maar maakt wie weinig doet voor het hele gezin zichtbaar.
+> **Een dilemma** is een keuze tussen twee goede dingen die botsen. Bij Kluslijst: een ranglijst van wie de meeste klussen deed, motiveert, maar laat aan het hele gezin zien wie weinig doet.
 
-**a.** Het dilemma in één zin: ..................................................................................
+**a.** Schrijf een dilemma bij jullie product in één zin. ..................................................................................
 
-**b.** Bekijk het met drie lenzen. Zoek bij elke lens ook een reden die een andere keuze oplevert.
+**b.** Vul de tabel in. Zoek bij minstens één lens een reden voor de andere keuze.
 
 | Lens | Wat zegt deze lens? | Welke keuze volgt eruit? |
 | --- | --- | --- |
-| Gevolgen: wie wint, wie verliest, hoeveel? | | |
+| Gevolgen: wie wint, wie verliest? | | |
 | Plichten en rechten: welke regel of welk recht geldt? | | |
-| Deugden: wat doet een eerlijk, zorgzaam, verstandig mens? | | |
+| Deugden: wat doet een eerlijk, zorgzaam mens? | | |
 
-**c.** Mijn keuze en de reden: ..................................................................................
+**c.** Wat kies jij, en waarom? ..................................................................................
 
-**d.** Mijn eigen handelen: wat doe ik zelf, als ik dit product verder bouw of laat gebruiken? Wat is het sterkste tegenargument? ..................................................................................
+**d.** Wat doe jij zelf als je dit product verder bouwt? Wat is het sterkste tegenargument? ..................................................................................
 
-## Opdracht 6: mijn product in een vakgebied (vwo, huiswerk, 10 minuten)
+## Opdracht 6: zet jullie product in een vakgebied (vwo)
 
-**a.** Welk vak of onderzoeksgebied speelt een rol bij mijn product? (De vierde regel van de contextkaart van P.1.) ..................................................
+**a.** Welk vak of onderzoeksgebied hoort bij jullie product? Kijk op de contextkaart van P.1. ..................................................
 
 **b.** Welke vraag zou een onderzoeker erover stellen? ..................................................
 
-**c.** Wat deed onze test: hoeveel testers, wie, hoe lang, welke taken? ..................................................
+**c.** Hoe zag jullie test eruit: hoeveel testers, wie, hoe lang, welke taken? ..................................................
 
-**d.** Wat mag ik daaruit zeggen? ..................................................
+**d.** Wat mag je uit die test concluderen? ..................................................
 
-**e.** Wat mag ik daaruit niet zeggen, en wat zou een onderzoeker erbij doen om het wel te kunnen zeggen? ..................................................
+**e.** Wat mag je er niet uit concluderen? Wat zou een onderzoeker extra doen? ..................................................
 
 ## Huiswerk
 
-- Havo: de terugblik afmaken (opdracht 4), ongeveer 10 minuten, en de beoordeling van je groepsgenoten (5 minuten).
-- Vwo: de terugblik afmaken, plus opdracht 5 en 6, ongeveer 25 minuten, en de beoordeling van je groepsgenoten (5 minuten).
-- De tweede beoordeling van je groepsgenoten: drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar), een niveau van 0 tot en met 3 en één zin per groepsgenoot.
+1. Maak je terugblik af (opdracht 4, ongeveer 10 minuten).
+2. Vul de tweede beoordeling van je groepsgenoten in: per groepsgenoot drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar), een niveau van 0 tot en met 3 en één zin (5 minuten).
+3. Vwo: maak opdracht 5 en 6 (ongeveer 20 minuten).
