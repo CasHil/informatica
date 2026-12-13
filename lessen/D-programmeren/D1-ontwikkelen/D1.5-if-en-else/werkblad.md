@@ -2,11 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Bij elke opdracht staat tussen haakjes wat je doet: traceren (nalopen wat de code doet), uitleggen (in woorden zeggen wat er gebeurt) of schrijven (zelf code maken of herstellen).
-
-Dit heb je nodig:
+Deze tabel heb je bij alle opdrachten nodig.
 
 | teken | betekenis | voorbeeld | uitkomst |
 | --- | --- | --- | --- |
@@ -19,7 +15,7 @@ Dit heb je nodig:
 
 Let op: één `=` stopt een waarde in een vakje. Twee `==` vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: `"ja" == "ja"` is `True`.
 
-Zo ziet een keuze eruit:
+> **Zo werkt een keuze.** Achter `if` staat de voorwaarde. Is die `True`, dan draait het blok onder `if`; is hij `False`, dan het blok onder `else`. Achter de voorwaarde en achter `else` staat een dubbele punt, en de regels van een blok springen vier spaties in.
 
 ```python
 if lengte >= 140:
@@ -28,11 +24,7 @@ else:
     print("Helaas, te klein.")
 ```
 
-- Achter `if` staat de voorwaarde. Achter de voorwaarde en achter `else` staat een dubbele punt.
-- De regels die bij een blok horen, springen vier spaties in.
-- Is de voorwaarde `True`, dan draait het blok onder `if`. Is hij `False`, dan draait het blok onder `else`.
-
-## Opdracht 1: samen, even of oneven
+## Opdracht 1: welke regels draaien?
 
 ```python
 getal = int(input("Getal? "))
@@ -43,14 +35,14 @@ else:
 print("klaar")
 ```
 
-De regels zijn genummerd van 1 tot en met 6. Vul per invoer de tabel in.
+De regels zijn genummerd van 1 tot en met 6. Vul per invoer de tabel in. Rij a doen we samen, rij b doe je met je buur.
 
 | | invoer | `getal % 2` | voorwaarde: True of False? | regels die draaien | op het scherm |
 | --- | --- | --- | --- | --- | --- |
-| **a.** (traceren) samen | 8 | | | | |
-| **b.** (traceren) in tweetallen | 7 | | | | |
+| **a.** | 8 | | | | |
+| **b.** | 7 | | | | |
 
-**c.** (traceren) Alleen. Dit is een ander programma.
+**c.** Dit programma doe je alleen. Vul de tabel in.
 
 ```python
 punten = int(input("Punten? "))
@@ -65,9 +57,9 @@ print("Je hebt", punten, "punten")
 | 10 | | | |
 | 9 | | | |
 
-## Opdracht 2: True of False (havo)
+## Opdracht 2: True of False? (havo)
 
-(traceren) In de vakjes zit dit: `a = 5`, `b = 8` en `naam = "Sam"`. Schrijf bij elke vergelijking de uitkomst.
+In de vakjes zit dit: `a = 5`, `b = 8` en `naam = "Sam"`. Schrijf bij elke vergelijking de uitkomst.
 
 | vergelijking | uitkomst |
 | --- | --- |
@@ -80,7 +72,7 @@ print("Je hebt", punten, "punten")
 | `naam == "sam"` | |
 | `b % 2 == 0` | |
 
-## Opdracht 3: het poortje van de achtbaan (havo en vwo)
+## Opdracht 3: maak het poortje van de achtbaan
 
 Je mag in de achtbaan als je 140 cm of langer bent. Drie stukken van het programma zijn nog niet af.
 
@@ -92,9 +84,9 @@ else:
     print(...............)
 ```
 
-**a.** (schrijven) Vul de drie lege plekken in. Bij `True` zegt het programma `Stap maar in!`, bij `False` zegt het `Helaas, te klein.`
+**a.** Vul de drie lege plekken in. Bij `True` zegt het programma `Stap maar in!`, bij `False` zegt het `Helaas, te klein.`
 
-**b.** (traceren) Typ het programma over en test het met deze lengtes. Schrijf op wat er op het scherm komt.
+**b.** Typ het programma over en test het met deze lengtes. Wat komt er op het scherm?
 
 | invoer | op het scherm |
 | --- | --- |
@@ -102,11 +94,11 @@ else:
 | 120 | |
 | 140 | |
 
-**c.** (schrijven) Het pretpark verandert de regel: je moet nu langer zijn dan 140 cm. Wie precies 140 cm is, mag er niet meer in. Wat pas je aan? Test het daarna opnieuw met 140.
+**c.** Het pretpark verandert de regel: je moet nu langer zijn dan 140 cm. Wie precies 140 cm is, mag er niet meer in. Pas het programma aan en test het opnieuw met 140. Wat heb je veranderd?
 
-**d.** (uitleggen) Waarom is 140 de belangrijkste lengte om mee te testen?
+**d.** Waarom is 140 de belangrijkste lengte om mee te testen?
 
-## Opdracht 4: zoek de fouten (havo en vwo)
+## Opdracht 4: zoek de drie fouten
 
 Dit programma moet "Welkom!" zeggen als het wachtwoord klopt. Er zitten drie fouten in.
 
@@ -118,13 +110,13 @@ else:
 print("Fout wachtwoord.")
 ```
 
-**a.** (schrijven) Omcirkel de drie fouten en schrijf het programma goed op.
+**a.** Omcirkel de drie fouten en schrijf het programma goed op.
 
-**b.** (uitleggen) Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?
+**b.** Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?
 
-**c.** (traceren) In het verbeterde programma typt iemand `Geheim`, met een hoofdletter. Wat komt er op het scherm? Leg uit waarom.
+**c.** In het verbeterde programma typt iemand `Geheim`, met een hoofdletter. Wat komt er op het scherm, en waarom?
 
-## Opdracht 5: testen op de grens (vwo)
+## Opdracht 5: test op de grens (vwo)
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -134,19 +126,23 @@ else:
     print("Nog niet.")
 ```
 
-**a.** (uitleggen) Je mag dit programma maar drie keer testen. Welke drie leeftijden kies je? Leg uit waarom juist deze drie.
+**a.** Je mag dit programma maar drie keer testen. Welke drie leeftijden kies je, en waarom juist deze?
 
-**b.** (traceren en uitleggen) Noor vergeet `int()` en schrijft `leeftijd = input("Leeftijd? ")`. Ze typt 18. Wat gebeurt er, en op welke regel? Leg uit waarom.
+**b.** Noor vergeet `int()` en schrijft `leeftijd = input("Leeftijd? ")`. Ze typt 18. Wat gebeurt er, en op welke regel?
 
-**c.** (uitleggen) Wat print `print("18" == 18)`? Komt er een foutmelding? Leg uit waarom dit gevaarlijker is dan de fout bij b.
+**c.** Waarom gaat het bij b mis?
 
-## Opdracht 6: korting (huiswerk)
+**d.** Wat print `print("18" == 18)`?
+
+**e.** Waarom is de fout bij d gevaarlijker dan de fout bij b?
+
+## Opdracht 6: geef korting
 
 Een webwinkel geeft 5 euro korting op een bestelling van 50 euro of meer.
 
-**a.** (schrijven) Schrijf een programma dat het bedrag vraagt en laat zien wat de klant moet betalen. Het bedrag kan een kommagetal zijn. Je hebt hier geen `else` nodig.
+**a.** Schrijf een programma dat het bedrag vraagt en laat zien wat de klant moet betalen. Het bedrag kan een kommagetal zijn. Je hebt hier geen `else` nodig.
 
-**b.** (traceren) Test je programma en vul in.
+**b.** Test je programma en vul de tabel in.
 
 | invoer | te betalen |
 | --- | --- |
@@ -154,10 +150,12 @@ Een webwinkel geeft 5 euro korting op een bestelling van 50 euro of meer.
 | 50 | |
 | 49.99 | |
 
-**c.** (uitleggen) Waarom heb je hier geen `else` nodig?
+**c.** Waarom heb je hier geen `else` nodig?
 
-## Opdracht 7: het grootste getal (extra)
+## Opdracht 7: kies het grootste getal (extra)
 
-**a.** (schrijven) Schrijf een programma dat twee hele getallen vraagt en het grootste van de twee laat zien.
+**a.** Schrijf een programma dat twee hele getallen vraagt en het grootste van de twee laat zien.
 
-**b.** (traceren en uitleggen) Test je programma met twee dezelfde getallen. Wat laat het zien? Leg uit welk blok er dan draait.
+**b.** Test je programma met twee dezelfde getallen. Wat laat het zien?
+
+**c.** Welk blok draait er bij b, en waarom?
