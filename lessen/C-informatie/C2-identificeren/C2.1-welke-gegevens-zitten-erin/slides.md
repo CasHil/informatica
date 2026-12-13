@@ -87,7 +87,7 @@ De klas let op: bij welke kaart komen 8:15 en 16:40 terecht, en klopt dat met mi
 Klik 1: Noor en de fiets krijgen een kaart. Drie gegevens passen. Twee houden een stippellijn: 8:15 en 16:40.
 Vraag voor klik 2: "Bij wie hoort 8:15? Bij Noor? Bij de fiets?" Het hoort bij geen van beide. Het hoort bij het lenen zelf.
 Klik 2: er komt een derde kaart: de uitlening. Die heeft zelf gegevens, en wijst naar Noor en naar fiets 14.
-Klik 3: het doel verandert wat je nodig hebt. Voor "Welke fietsen zijn nu uit?" zijn de tijden en het fietsnummer nodig. Het grijze kan blijven liggen.
+Klik 3: het doel verandert wat je nodig hebt. Voor "Welke fietsen zijn nu uit?" zijn de tijden en het fietsnummer nodig. Wat doorgestreept is, kan blijven liggen.
 Zeg niets over sleutels of tabellen. Dat is later.
 -->
 
@@ -223,7 +223,7 @@ clicks: 2
 
 <!--
 UITLEG stap 3 en voordoen (0:25 tot 0:28). Eén nieuw idee: het doel bepaalt welke gegevens je nodig hebt.
-Klik 1 toont de kaarten, klik 2 het doel. Hardop: "Het doel is: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is: Daan. Tot wanneer hij het moest inleveren: vrijdag. Het boeknummer en de kaft heb ik hiervoor niet nodig. Ze zijn grijs."
+Klik 1 toont de kaarten, klik 2 het doel. Hardop: "Het doel is: welke leerlingen zijn te laat? Wat heb ik nodig? Wie het is: Daan. Tot wanneer hij het moest inleveren: vrijdag. Het boeknummer en de kaft heb ik hiervoor niet nodig. Ze zijn doorgestreept."
 Dan: "Maar ik mis iets. Om te weten of hij te laat is, moet ik weten wanneer hij het terugbracht. Dat staat niet in de situatie. Ik zet een vraagteken: dat gegeven moet het systeem nog gaan vastleggen."
 Zo vind je ook gegevens die er nog niet zijn.
 Niet in deze les: of je alles wat in de situatie staat ook mag bewaren. Dat is een ander vraagstuk.
@@ -267,7 +267,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 2. Het ant
 Ik doe stap 1 voor: "Welke dingen staan erin? Yara, zaal 2 en de reservering."
 Wij doen stap 2: de klas zegt bij elk gegeven bij welk ding het hoort. Het bedrag? Bij de reservering.
 Jij doet stap 3 alleen: welke gegevens heb je nodig voor het doel "Welke zalen zijn vrijdag om 14:00 bezet?". Wisbordje: schrijf twee gegevens. Tegelijk omhoog.
-Klik 1: de drie kaarten. Klik 2: het doel en de gedimde gegevens. Goed: zaalnummer en "vrijdag 14:00".
+Klik 1: de drie kaarten. Klik 2: het doel en de doorgestreepte gegevens. Goed: zaalnummer en "vrijdag 14:00".
 Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
 -->
 
@@ -277,15 +277,15 @@ Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
 
 - Havo: 3 en 4. Vwo: 3 en 5.
 - Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst kaart, dan buur, dan ik
+- Hulp: eerst je buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
-Tijdsindeling: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten.
+Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Tijdsindeling: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Vwo maakt 3c, 3d, opdracht 4 en 5d thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.
 -->
 
