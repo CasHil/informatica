@@ -2,11 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: teken een golf uit metingen
 
-## Opdracht 1: geef een golf door in getallen
+Dezelfde geluidsgolf is drie keer gemeten, elke keer met een andere tussentijd. Werk in tweetallen: de een tekent lijst A en B, de ander lijst C.
 
-Een geluidsgolf is drie keer gemeten. De metingen zijn hoogtes tussen -4 en 4. De tijd loopt van 0 tot 16. Werk in tweetallen: één tekent A en B, de ander tekent C. Gebruik ruitjespapier: tijd horizontaal, hoogte verticaal, de nul in het midden. Teken elke meting als een punt en verbind de punten met rechte lijnen.
+> **Zo teken je een lijst.** Neem ruitjespapier. De tijd loopt naar rechts (0 tot 16), de hoogte omhoog (-4 tot 4), met de 0 in het midden. Zet elke meting als punt en verbind de punten met rechte lijnen.
 
 **Lijst A** (elke 4 stappen)
 
@@ -26,69 +26,75 @@ Een geluidsgolf is drie keer gemeten. De metingen zijn hoogtes tussen -4 en 4. D
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | hoogte | 2 | 4 | 3 | 1 | -2 | -4 | -3 | -1 | 2 | 4 | 3 | 1 | -2 | -4 | -3 | -1 | 2 |
 
-**a.** Welke lijst geeft de golf het best terug? En welke het slechtst?
+**a.** Welke lijst laat de golf het best zien? En welke het slechtst?
 
 **b.** Wat weet je niet over de golf tussen twee metingen?
 
-**c.** Je wilt de golf doorgeven met zo weinig getallen mogelijk, maar je moet de golf nog herkennen. Hoeveel metingen per golf kies je minstens? (Een golf is hier 8 tijdstappen lang.)
+**c.** Eén golf is hier 8 tijdstappen lang. Hoeveel metingen per golf heb je minstens nodig om de golf nog te herkennen?
 
-## Opdracht 2: samen rekenen
+## Opdracht 2: samples en bytes uitrekenen
 
-Je rekent met: **bytes = samples per seconde × bytes per sample × kanalen × seconden**. Een kanaal is mono, twee kanalen is stereo. Een sample van 8 bits is 1 byte, een van 16 bits is 2 bytes.
+> **Zo reken je de grootte uit.** Bytes = samples per seconde × bytes per sample × kanalen × seconden. Mono is één kanaal, stereo twee. Een sample van 8 bits is 1 byte, een sample van 16 bits is 2 bytes.
 
-**a.** (ik doe) Telefoongeluid: 8 000 samples per seconde, 1 byte per sample, mono, 60 seconden. Hoeveel bytes?
+**a.** Telefoongeluid: 8 000 samples per seconde, 1 byte per sample, mono, 60 seconden. Hoeveel bytes is dat?
 
-**b.** (wij doen) 44 100 samples per seconde, 2 bytes per sample, mono, 10 seconden. Hoeveel bytes?
+**b.** 44 100 samples per seconde, 2 bytes per sample, mono, 10 seconden. Hoeveel bytes is dat?
 
-**c.** (jij doet) 22 050 samples per seconde, 1 byte per sample, stereo, 5 seconden. Hoeveel bytes?
+**c.** 22 050 samples per seconde, 1 byte per sample, stereo, 5 seconden. Hoeveel bytes is dat?
 
-## Opdracht 3: samples tellen (havo en vwo)
+**d.** (havo) Een cd meet 44 100 keer per seconde. Hoeveel samples zijn dat in 1 minuut, voor één kanaal?
 
-**a.** (havo) Een cd heeft een samplefrequentie van 44 100 Hz. Hoeveel samples zijn er in 1 minuut, voor één kanaal?
+**e.** (vwo) Bij 8 000 Hz wordt er elke seconde 8 000 keer gemeten. Hoeveel milliseconden zitten er tussen twee samples? 1 seconde is 1000 milliseconden.
 
-**b.** (vwo) Bij 8 000 Hz is er elke seconde 8 000 keer een meting. Hoeveel seconden zitten er tussen twee samples? Schrijf het als breuk en als decimaal getal. Hoeveel milliseconden is dat? (1 seconde is 1000 milliseconden.)
+## Opdracht 3: bitdiepte
 
-## Opdracht 4: bitdiepte (havo en vwo)
-
-**a.** Vul de tabel in. Elke sample past in een aantal bits, en met n bits zijn er 2 tot de macht n niveaus.
+**a.** Met n bits per sample zijn er 2 tot de macht n niveaus. Vul de tabel in.
 
 | bits per sample | 1 | 2 | 8 | 16 |
 | --- | --- | --- | --- | --- |
 | aantal niveaus | | | | |
 
-**b.** (vwo) Een opname moet 1000 verschillende niveaus kunnen onderscheiden. Hoeveel bits per sample heb je minstens nodig? Laat zien hoe je het weet. Hoeveel hele bytes per sample is dat?
+**b.** (vwo) Een opname moet 1000 verschillende niveaus hebben. Hoeveel bits per sample heb je minstens nodig? Laat zien hoe je het weet.
 
-**c.** (havo) Noor neemt haar stem op met 4 bits per sample, Daan met 16 bits per sample. Dezelfde samplefrequentie. Wie klinkt zuiverder, en waarom?
+**c.** (vwo) Hoeveel hele bytes per sample is dat?
 
-## Opdracht 5: hoe groot is geluid? (havo en vwo)
+**d.** (havo) Noor neemt haar stem op met 4 bits per sample, Daan met 16 bits per sample. Ze meten even vaak. Wie klinkt zuiverder? Leg uit waarom.
 
-Reken zonder compressie. 1 MB is 1 000 000 bytes en 1 GB is 1 000 000 000 bytes.
+## Opdracht 4: hoe groot is geluid?
 
-**a.** (havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes?
+Reken zonder compressie, met de regel van opdracht 2. 1 MB is 1 000 000 bytes en 1 GB is 1 000 000 000 bytes.
 
-**b.** Een liedje van 3 minuten op een cd: 44 100 Hz, 16 bits, stereo. Hoeveel bytes, en hoeveel MB ongeveer?
+**a.** (havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes is dat?
 
-**c.** (vwo) Een studioopname: 48 000 Hz, 24 bits, stereo, 1 uur. Hoeveel bytes, en hoeveel GB ongeveer?
+**b.** Een liedje van 3 minuten op een cd: 44 100 Hz, 16 bits, stereo. Hoeveel bytes is dat? En ongeveer hoeveel MB?
 
-**d.** (vwo) Hoeveel minuten cd-geluid (44 100 Hz, 16 bits, stereo) passen in 1 GB? Rond af op hele minuten.
+**c.** (vwo) Een studio-opname: 48 000 Hz, 24 bits, stereo, 1 uur. Hoeveel bytes is dat? En ongeveer hoeveel GB?
 
-**e.** Je zet een opname van stereo op mono. Hoeveel keer kleiner wordt het bestand?
+**d.** (vwo) Hoeveel hele minuten cd-geluid (44 100 Hz, 16 bits, stereo) passen in 1 GB?
 
-## Opdracht 6: te weinig samples (havo en vwo)
+**e.** Je zet een opname om van stereo naar mono. Hoeveel keer kleiner wordt het bestand?
 
-**a.** (havo) Een toon heeft een frequentie van 500 Hz. Hoe vaak per seconde moet je minstens meten? Gebruik de regel: meer dan twee keer de frequentie.
+## Opdracht 5: hoe vaak moet je meten?
 
-**b.** Mensen horen tonen tot ongeveer 20 000 Hz. Waarom is een cd met 44 100 Hz genoeg, en waarom is 30 000 Hz niet genoeg?
+Je moet meer dan twee keer zo vaak per seconde meten als de hoogste toon, in hertz.
 
-**c.** (vwo) Een toon van 900 Hz wordt gemeten met 1 000 samples per seconde. Je ziet dan een toon die er niet was. Zijn frequentie is het verschil tussen de samplefrequentie en de echte toon: 1000 - 900. Welke toon zie je? Waarom is dit slechter dan alleen "minder nauwkeurig"?
+**a.** (havo) Een toon heeft een frequentie van 500 Hz. Hoe vaak per seconde moet je minstens meten?
 
-**d.** Een telefoon meet 8 000 keer per seconde. Wat is de hoogste toon die hij goed kan opnemen? Wat zegt dit over hoe een telefoon klinkt?
+**b.** Mensen horen tonen tot ongeveer 20 000 Hz. Waarom is een cd met 44 100 Hz genoeg? En waarom is 30 000 Hz niet genoeg?
 
-## Opdracht 7: Python (huiswerk, computer nodig)
+**c.** (vwo) Een toon van 900 Hz wordt 1 000 keer per seconde gemeten. Je hoort dan een toon die er niet was, van 1000 − 900 hertz. Welke toon hoor je?
 
-**a.** (schrijven) Schrijf een functie `geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden)` die het aantal bytes teruggeeft. Controleer: `geluidgrootte(44100, 2, 2, 60)` is 10584000.
+**d.** (vwo) Waarom is zo'n toon erger dan een opname die alleen minder nauwkeurig is?
 
-**b.** (traceren) Voorspel wat dit programma op het scherm zet. Draai het daarna. Je ziet lijst C van opdracht 1.
+**e.** Een telefoon meet 8 000 keer per seconde. Wat is de hoogste toon die hij goed kan opnemen?
+
+**f.** Wat betekent dat voor hoe een stem klinkt aan de telefoon?
+
+## Opdracht 6: controleer met Python
+
+**a.** Schrijf een functie `geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden)` die het aantal bytes teruggeeft. Test: `geluidgrootte(44100, 2, 2, 60)` moet 10584000 geven.
+
+**b.** Voorspel wat dit programma print. Draai het daarna.
 
 ```python
 import math
@@ -98,16 +104,16 @@ for tijd in range(17):
     print(tijd, hoogte)
 ```
 
-Verander `range(17)` in `range(0, 17, 2)`. Welke lijst krijg je? En in `range(0, 17, 4)`?
+**c.** Verander `range(17)` in `range(0, 17, 2)`. Welke lijst van opdracht 1 krijg je? En met `range(0, 17, 4)`?
 
-**c.** (vwo) (schrijven) Schrijf een functie `afronden(hoogte, bits)` die een hoogte tussen -4 en 4 afrondt op het dichtstbijzijnde van 2 ** bits niveaus. De niveaus liggen even ver uit elkaar, van -4 tot en met 4. Hint: de afstand tussen twee niveaus is `8 / (2 ** bits - 1)`. Controle: `afronden(2.26, 2)` is ongeveer 1.33 en `afronden(2.26, 1)` is 4.0.
+**d.** (vwo) Schrijf een functie `afronden(hoogte, bits)` die een hoogte tussen -4 en 4 afrondt op het dichtstbijzijnde van 2 ** bits niveaus. De niveaus liggen even ver uit elkaar, van -4 tot en met 4, met een afstand van `8 / (2 ** bits - 1)`. Test: `afronden(2.26, 2)` geeft ongeveer 1.33 en `afronden(2.26, 1)` geeft 4.0.
 
-## Opdracht 8: extra, notenschrift of opname
+## Opdracht 7: notenschrift of opname? (extra)
 
-Een lied van 4 noten, 2,5 seconden lang, staat op een notenbalk en ook als opname.
+Een lied van 4 noten duurt 2,5 seconden. Het staat op een notenbalk, en het is ook opgenomen.
 
-**a.** Wat staat er in het notenschrift over elke noot? Wat staat er niet in?
+**a.** Wat staat er in het notenschrift over elke noot? En wat niet?
 
-**b.** Een opname van die 2,5 seconden: 44 100 samples per seconde, 2 bytes per sample, mono. Hoeveel bytes is dat?
+**b.** De opname heeft 44 100 samples per seconde, 2 bytes per sample en is mono. Hoeveel bytes is de opname?
 
-**c.** Je wilt een opname van een hond die blaft bewaren. Past notenschrift of een opname beter? Leg uit.
+**c.** Je wilt een blaffende hond bewaren. Past notenschrift of een opname beter? Leg uit waarom.
