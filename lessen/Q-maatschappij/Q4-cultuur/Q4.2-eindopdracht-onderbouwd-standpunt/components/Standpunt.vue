@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Twee standpunten over dezelfde stelling (verzonnen: "In de pauze mag je op school niet gamen").
+ * Twee standpunten over dezelfde stelling: "In de pauze mag je op school niet gamen".
  * Links standpunt A: drie stellige zinnen. Rechts standpunt B: vijf zinnen. Klik 0: beide staan er,
  * zonder labels, en de klas kiest welk standpunt overtuigt. Klik 1 tot en met 5: bij elke zin van B
  * komt het label van het deel waar hij bij hoort. Het beeld hangt alleen af van het kliknummer.
