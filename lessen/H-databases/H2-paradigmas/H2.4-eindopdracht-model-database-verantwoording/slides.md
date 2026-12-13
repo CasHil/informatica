@@ -13,7 +13,7 @@ Model, database en verantwoording
 
 <!--
 Les H2.4, de eindopdracht die het thema Databases afsluit. Vorige les: H2.3 (practicum, repaircafé). Dit is de laatste les van thema H.
-Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (daar staat cafe.db; voor deze les mag het bestand een eigen naam krijgen, zie het lesplan), wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
+Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
 Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag (zie de antwoorden van D1.25, de twee keuzes). Ik zeg beide bij slide 7.
 Dit is een individuele opdracht. De les is het begin: het model wordt afgetekend en de eerste tabellen staan. De rest doen de leerlingen thuis.
 -->
@@ -69,7 +69,7 @@ const delen = [
 ONTDEKKEN (0:05 tot 0:08). Vóór elke klik voorspelt de klas: "Welke zin zegt wat het café nodig heeft?" Een leerling wijst aan en daarna klik ik.
 Klik 1: de eis. Staat in de situatie, niet in het paradigma. Klik 2: het voordeel, gekoppeld aan die eis. Klik 3: de prijs, dus wat dit paradigma voor deze situatie niet goed kan. Klik 4: de keuze, met een uitweg.
 Ik vraag: "Wat ontbreekt in A?" Alles: A noemt geen eis, geen reden en geen prijs. "Slechter" zegt niet waarvoor.
-De klas let op welke zin oplicht en in welke kleur. Een leerling legt uit waarom die zin bij dat deel hoort.
+De klas let op welke zin oplicht en welke naam erbij komt. Een leerling legt uit waarom die zin bij dat deel hoort.
 Ik zeg nog niets over de naam. Eerst één vraag: "Kan B ook zeggen: kies documenten?" Ja, met een andere eis. Dan is de afweging anders, niet de vorm.
 -->
 
@@ -203,7 +203,7 @@ Een padelclub overweegt documenten in plaats van tabellen.
 CONTROLE 2 (0:19 tot 0:20). Doel 2. De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed is C: een gegeven dat in veel documenten staat, moet je op veel plekken wijzigen. Dat is de prijs.
 A is de eis. B is het voordeel. D is de keuze.
-Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en laat ik de klas de vier kleuren benoemen. Bij elke zin vraag ik: "Kost het iets of levert het iets op?"
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en laat ik de klas de vier delen benoemen. Bij elke zin vraag ik: "Kost het iets of levert het iets op?"
 -->
 
 ---
@@ -253,13 +253,13 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 - Kies een kaart, teken het model
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <Timer :minuten="12" />
 
 <!--
 WERKTIJD, deel 1 (0:22 tot 0:34). Werkblad stap 1 en 2, alleen. Geen computer. Kiezen duurt drie minuten (wie twijfelt, neemt de kaart die het dichtst bij het repaircafé ligt: Padelclub) en het model negen.
-Ik zeg de zes punten: wat (kiezen, model en vragentest), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 af; de rest is bewijs in je werkblad en inleveren op de afgesproken dag) en klaar (een vierde vraag van jezelf).
+Ik zeg de zes punten: wat (kiezen, model en vragentest), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (buur, ik), het werk (ik teken mijlpaal 1 af; de rest is bewijs in je werkblad en inleveren op de afgesproken dag) en klaar (een vierde vraag van jezelf).
 Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan het model van de Padelclub. Ik vraag "Wat is je volgende stap?" en bij de tabellen "Hoe controleer je dat?".
 Ik loop langs en teken mijlpaal 1 af als er drie entiteiten met sleutel zijn, 1 en N op de goede plek staan, de tussentabel herkend is en eigen gegevens heeft (datum), en elk van de drie vragen een pad heeft dat doorloopt. Wat ik zie en vraag staat in het lesplan.
 Wie afgetekend is, begint met stap 3 (het model omzetten in tabellen op papier, met de regels). Een eigen situatie keur ik nu goed of af.
