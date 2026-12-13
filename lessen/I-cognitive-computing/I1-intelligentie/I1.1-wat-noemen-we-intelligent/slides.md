@@ -209,7 +209,7 @@ clicks: 4
 <Onderzoek systeem="Een app die foto's met een hond zoekt" :stappen="[{ vraag: 'Wat is het doel?', antwoord: 'Foto’s met een hond vinden.' }, { vraag: 'Wat is nieuw?', antwoord: 'Een ras en een houding die de app nog nooit zag.' }, { vraag: 'Wie voorzag dat?', antwoord: 'Niemand schreef regels over oren en staarten.' }]" oordeel="Ja: AI." />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:26). Één klik per denkstap. Ik zeg per klik:
+VOORDOEN, hardop denken (0:23 tot 0:26). Eén klik per denkstap. Ik zeg per klik:
 Klik 1: "Eerst het doel. Wat probeert dit systeem te bereiken? Foto's met een hond vinden."
 Klik 2: "Nu de test van daarnet. Wat is hier nieuw? Een hond die de app nog nooit zag, in een houding die niemand bedacht. Vindt hij hem toch? Ja."
 Klik 3: "Had een programmeur dat kunnen voorzien? Ik zou geen regel kunnen schrijven die elke hond dekt. Het gedrag komt dus niet uit regels die iemand uitschreef."
@@ -307,7 +307,7 @@ Heeft minder dan 80% het goed, dan doe ik systeem 4 van opdracht 1 klassikaal vo
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 4
 - De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -319,9 +319,9 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 1 tot 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
 Wie bij controle 1 tot 4 onder de 80% zat, werkt eerst met mij aan opdracht 2a en b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: opdracht 2 (5 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (4 min), 4c is huiswerk.
+Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: opdracht 2 (5 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (4 min), 4c en 4d zijn huiswerk.
 -->
 
 ---
