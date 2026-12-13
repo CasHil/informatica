@@ -2,19 +2,17 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo werkt de router.** Per tik doe je drie dingen, in deze volgorde:
+>
+> 1. **Erbij:** de pakketjes die binnenkomen.
+> 2. **Past het?** Er is plek voor `plekken - rij`. Wat niet past, valt weg.
+> 3. **Eruit:** de router stuurt er hoogstens `snelheid` door. Wat overblijft, is de rij.
+>
+> De **wachttijd** gaat over het laatste pakketje dat past: tel de pakketjes die vóór dat pakketje staan, deel door `snelheid` en rond naar beneden af. Past er niets, schrijf dan een streepje.
 
-Zo werkt de router in alle opdrachten. Per tik doe je drie dingen, in deze volgorde:
+## Opdracht 1: Vul de spoortabel van een router in
 
-1. **Erbij:** de pakketjes die binnenkomen.
-2. **Past het?** Er is plek voor `plekken - rij`. Wat niet past, valt weg.
-3. **Eruit:** de router stuurt er hoogstens `snelheid` door. Wat overblijft, is de rij.
-
-**Wachttijd** van het laatste pakketje dat past: het aantal pakketjes voor dat pakketje, gedeeld door `snelheid`, naar beneden afgerond. Past er niets, dan schrijf je een streepje.
-
-## Opdracht 1: samen de rij uitrekenen
-
-Router: **3 per tik**, rij van **5 plekken**. De rij is aan het begin leeg. Binnen per tik: 5, 5, 5, 2, 2, 2. Tik 1 doen we samen.
+Router: **3 per tik**, rij van **5 plekken**. De rij is aan het begin leeg. Tik 1 doet je docent voor.
 
 **a.** Vul de tabel in.
 
@@ -26,9 +24,9 @@ Router: **3 per tik**, rij van **5 plekken**. De rij is aan het begin leeg. Binn
 | blijft in de rij | 2 | | | | | |
 | wachttijd (tikken) | 1 | | | | | |
 
-Totaal weggevallen: ........
+**b.** Hoeveel pakketjes zijn er in totaal weggevallen? ........
 
-**b.** Extra oefening. Router: 2 per tik, rij van 4 plekken, binnen per tik 3, steeds. Tik 1 is ingevuld.
+**c.** Vul nog een tabel in. Router: **2 per tik**, rij van **4 plekken**. Er komen elke tik 3 pakketjes binnen.
 
 | tik | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,29 +36,54 @@ Totaal weggevallen: ........
 | blijft in de rij | 1 | | | | | |
 | wachttijd (tikken) | 1 | | | | | |
 
-Wat valt je op aan de rij vanaf tik 3? ..............................................................
+**d.** Wat valt je op aan de rij vanaf tik 3?
 
-## Opdracht 2: hoeveel afzenders kan de router aan?
+..............................................................
 
-Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1** pakketje.
+## Opdracht 2: Zoek uit hoeveel afzenders de router aankan
 
-**a.** Er zijn 2 afzenders. Wat gebeurt er met de rij en met het verlies?
+Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1** pakketje. De rij is aan het begin leeg.
 
-**b.** Er zijn 3 afzenders. Vanaf welke tik valt er voor het eerst iets weg? Reken het uit in een tabel op de achterkant.
+**a.** Er zijn 2 afzenders. Beschrijf wat er met de rij en met het verlies gebeurt.
 
-**c.** Er zijn 4 afzenders. Vanaf welke tik valt er iets weg en hoeveel per tik?
+..............................................................
 
-**d.** (vwo, huiswerk; havo extra) De rij heeft nu **10 plekken** en er zijn 3 afzenders. Vanaf welke tik valt er iets weg? Hoe lang is de wachttijd dan? Wat is er beter geworden en wat slechter?
+**b.** Er zijn 3 afzenders. Vul de tabel in.
 
-## Opdracht 3: uitleggen (havo)
+| tik | 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| komt binnen | 3 | 3 | 3 | 3 | 3 | 3 |
+| valt weg | | | | | | |
+| blijft in de rij | | | | | | |
+| wachttijd (tikken) | | | | | | |
 
-**a.** Een klasgenoot zegt: "Verloren pakketjes gewoon opnieuw sturen, dan komt alles alsnog aan." Leg in twee zinnen uit waarom dat in een volle rij niet genoeg is.
+**c.** Er zijn 4 afzenders. In welke tik valt er voor het eerst iets weg? ........
 
-**b.** Het is zaterdagavond en het hele huis kijkt streaming. Je videogesprek hapert. Welke twee dingen gebeuren er in de router van het huis? Gebruik de woorden wachtrij, vertraging en verlies.
+**d.** Hoeveel pakketjes vallen er vanaf dan per tik weg? ........
 
-## Opdracht 4: de zaagtand
+**e.** (vwo) De rij heeft nu **10 plekken** en er zijn 3 afzenders. In welke tik valt er voor het eerst iets weg? Reken het uit op de achterkant. ........
 
-Sam en Noor delen één verbinding van **10 pakketjes per ronde**. De regel: past alles (samen hoogstens 10), dan sturen ze volgende ronde elk 1 meer. Valt er iets weg (samen meer dan 10), dan sturen ze volgende ronde elk de helft, naar beneden afgerond (minstens 1). Ronde 1 tot en met 3 zijn ingevuld.
+**f.** (vwo) Hoe lang is de wachttijd in die tik? ........
+
+**g.** (vwo) Wat is er beter geworden door de grotere rij, en wat slechter?
+
+..............................................................
+
+## Opdracht 3: Leg uit wat een volle rij doet (havo)
+
+**a.** Een klasgenoot zegt: "Stuur verloren pakketjes gewoon opnieuw, dan komt alles alsnog aan." Leg in twee zinnen uit waarom dat bij een volle rij niet genoeg is.
+
+..............................................................
+
+**b.** Het is zaterdagavond en iedereen in huis kijkt een serie. Je videogesprek hapert. Beschrijf wat er in de router van het huis gebeurt. Gebruik de woorden wachtrij, vertraging en verlies.
+
+..............................................................
+
+## Opdracht 4: Zet de zaagtand voort
+
+> **De regel.** Sam en Noor delen één verbinding van **10 pakketjes per ronde**. Past alles (samen hoogstens 10), dan sturen ze de volgende ronde elk 1 meer. Valt er iets weg (samen meer dan 10), dan sturen ze de volgende ronde elk de helft, naar beneden afgerond, en minstens 1.
+
+Ronde 1 tot en met 3 zijn ingevuld.
 
 | ronde | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,25 +94,42 @@ Sam en Noor delen één verbinding van **10 pakketjes per ronde**. De regel: pas
 
 **a.** Vul de tabel verder in.
 
-**b.** In welke rondes gaat er iets verloren?
+**b.** In welke rondes gaat er iets verloren? ........
 
-**c.** Waarom blijft het totaal nooit lang boven de 10? Eén zin.
+**c.** Leg in één zin uit waarom het totaal nooit lang boven de 10 blijft.
 
-## Opdracht 5: waarom komen ze bij elkaar? (vwo; havo extra)
+..............................................................
 
-Sam en Noor beginnen ongelijk. Ze volgen de regel van opdracht 4.
+## Opdracht 5: Ontdek waarom Sam en Noor naar elkaar toe groeien (vwo)
 
-**a.** Sam stuurt 4 en Noor 12, en er valt iets weg. Wat sturen ze daarna, en wat is dan het verschil? Doe het nog twee keer, steeds met verlies.
+Sam en Noor volgen de regel van opdracht 4.
 
-**b.** Wat doet "elk één erbij" met het verschil tussen Sam en Noor? Wat doet "de helft" met het verschil?
+**a.** Sam stuurt 4 en Noor 12, en er valt iets weg. Daarna valt er nog twee keer iets weg. Vul de tabel in.
 
-**c.** Stel dat ze bij verlies elk 1 afhalen in plaats van te halveren, en bij succes 1 erbij doen. Wordt het verschil dan ooit kleiner? Leg uit.
+| | Sam | Noor | verschil |
+| --- | --- | --- | --- |
+| begin | 4 | 12 | 8 |
+| na 1 keer verlies | | | |
+| na 2 keer verlies | | | |
+| na 3 keer verlies | | | |
 
-## Opdracht 6: Python (huiswerk)
+**b.** Wat doet "elk 1 erbij" met het verschil tussen Sam en Noor?
 
-Je hebt Python op een computer nodig. `min(a, b)` geeft het kleinste van twee getallen, `max(a, b)` het grootste.
+..............................................................
 
-**a. (traceren)** Dit programma is de router van opdracht 1. Voorspel eerst wat het laatste regeltje afdrukt, voer het dan uit.
+**c.** Wat doet "de helft" met het verschil?
+
+..............................................................
+
+**d.** Stel: bij verlies halen ze elk 1 eraf in plaats van te halveren, en als alles past, doen ze er elk 1 bij. Wordt het verschil dan ooit kleiner? Leg uit.
+
+..............................................................
+
+## Opdracht 6: Programmeer de router in Python
+
+Je hebt een computer met Python nodig. `min(a, b)` geeft het kleinste van twee getallen, `max(a, b)` het grootste.
+
+Dit programma is de router van opdracht 1:
 
 ```python
 def router(binnen_per_tik, snelheid, plekken):
@@ -107,9 +147,21 @@ def router(binnen_per_tik, snelheid, plekken):
 router([5, 5, 5, 2, 2, 2], 3, 5)
 ```
 
-**b. (uitleggen)** Verander `plekken` in 8. Wat verandert er aan het verlies? Wat vermoed je over de wachttijd?
+**a.** Voorspel wat de laatste regel afdrukt.
 
-**c. (traceren)** Dit programma laat Sam en Noor volgens de regel van de les sturen. Wat drukt de regel van ronde 3 af?
+..............................................................
+
+**b.** Voer het programma uit en controleer je voorspelling.
+
+**c.** Verander `plekken` in 8. Wat verandert er aan het verlies?
+
+..............................................................
+
+**d.** Wat vermoed je over de wachttijd met 8 plekken?
+
+..............................................................
+
+Dit programma laat Sam en Noor sturen volgens de regel van de les:
 
 ```python
 sam = 2
@@ -126,4 +178,10 @@ for ronde in range(1, 9):
         noor = noor + 1
 ```
 
-**d. (vwo, schrijven)** Maak het programma zo dat er een derde afzender Yara bijkomt, die met 5 begint. Wat gebeurt er met de rondes waarin het mis gaat?
+**e.** Voorspel wat de regel van ronde 3 afdrukt. ........................
+
+**f.** (vwo) Voeg een derde afzender toe: Yara, die met 5 begint.
+
+**g.** (vwo) Wat gebeurt er met de rondes waarin het misgaat?
+
+..............................................................

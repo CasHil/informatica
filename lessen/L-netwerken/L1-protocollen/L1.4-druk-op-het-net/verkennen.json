@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "router-met-een-wachtrij",
     "titel": "Router met een wachtrij",
-    "intro": "Een router kan per tik maar een paar pakketjes doorsturen. Wat daarboven binnenkomt, wacht in de **wachtrij**, en is de rij vol, dan valt er iets weg. Hier komen elke tik 3 pakketjes binnen, stuurt de router er 2 door en heeft de rij 6 plekken. Klik op **Volgende** om tik voor tik te kijken. Rechts staat het totaal aantal verloren pakketjes, en onder de tekening staat een tabel.",
+    "intro": "Een router stuurt per tik maar een paar pakketjes door; wat daarboven binnenkomt, wacht in de **wachtrij**, en is die vol, dan valt er iets weg. Hier komen elke tik 3 pakketjes binnen, stuurt de router er 2 door en heeft de rij 6 plekken. Klik op **Volgende** om tik voor tik te kijken; rechts staat het aantal verloren pakketjes en onder de tekening een tabel.",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -63,14 +63,14 @@
         "antwoord": "Niets: er komt in elke tik evenveel binnen als er uitgaat. De rij blijft leeg en er valt niets weg."
       }
     ],
-    "kern": "Komt er langere tijd meer binnen dan de router kan doorsturen, dan groeit de rij tot hij vol is. Daarna valt er steeds iets weg. Een grotere rij stelt dat alleen uit."
+    "kern": "Komt er lang meer binnen dan de router kan doorsturen, dan groeit de rij tot hij vol is en valt er steeds iets weg. Een grotere rij stelt dat alleen uit."
   },
   {
     "component": "Wachtrij",
     "dia": 8,
     "slug": "een-korte-drukte-opvangen",
     "titel": "Een korte drukte opvangen",
-    "intro": "Een router stuurt per tik een vast aantal pakketjes door. Wat daarboven binnenkomt, wacht in de wachtrij, en is de rij vol, dan valt er iets weg. Hier komen drie tikken lang 4 pakketjes per tik binnen en daarna rustig 1 per tik. De router stuurt er 2 per tik door en de rij heeft 6 plekken. Klik op **Volgende** en kijk hoe de rij vol en weer leeg loopt.",
+    "intro": "Hier komen drie tikken lang 4 pakketjes per tik binnen en daarna rustig 1 per tik. De router stuurt er 2 per tik door en de rij heeft 6 plekken. Klik op **Volgende** en kijk hoe de rij vol en weer leeg loopt.",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -125,7 +125,7 @@
     "dia": 10,
     "slug": "verloren-pakketjes-opnieuw-sturen",
     "titel": "Verloren pakketjes opnieuw sturen",
-    "intro": "Raakt een pakketje kwijt, dan stuurt de zender het opnieuw. Dat is logisch, maar die herhalingen nemen ook plek in op het net. Hier komen 3 pakketjes per tik binnen, stuurt de router er 2 door en heeft de rij 6 plekken. Elk pakketje dat wegvalt, stuurt de zender in de volgende tik opnieuw. In de tabel zie je per tik **nieuw** (verse pakketjes), **opnieuw erbij** (de herhalingen) en **komt binnen** (samen). Klik op **Volgende**.",
+    "intro": "Raakt een pakketje kwijt, dan stuurt de zender het opnieuw, maar die herhalingen nemen ook plek in. Hier komen 3 nieuwe pakketjes per tik binnen, stuurt de router er 2 door en heeft de rij 6 plekken; elk pakketje dat wegvalt, komt de volgende tik opnieuw. Klik op **Volgende**; de tabel toont per tik **nieuw**, **opnieuw erbij** en **komt binnen** (samen).",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -171,7 +171,7 @@
     "dia": 13,
     "slug": "een-verbinding-eerlijk-delen",
     "titel": "Een verbinding eerlijk delen",
-    "intro": "Meerdere zenders delen vaak één verbinding. Die kan maar een vast aantal pakketjes per ronde aan: de **capaciteit** (de stippellijn). Hier delen Sam en Noor een verbinding met capaciteit 12. De regel is: past alles, dan sturen ze volgende ronde elk één pakketje meer. Gaat er iets verloren, dan sturen ze elk de helft (naar beneden afgerond). Klik op **Volgende** voor de volgende ronde. Onder de grafiek staat steeds wat er gebeurde.",
+    "intro": "Sam en Noor delen één verbinding met een **capaciteit** van 12 pakketjes per ronde (de stippellijn). Past alles, dan sturen ze de volgende ronde elk één pakketje meer; gaat er iets verloren, dan sturen ze elk de helft, naar beneden afgerond. Klik op **Volgende** voor de volgende ronde; onder de grafiek staat wat er gebeurde.",
     "begrippen": [
       {
         "term": "Pakketje",
