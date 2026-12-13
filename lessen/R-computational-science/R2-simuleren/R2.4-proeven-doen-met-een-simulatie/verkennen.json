@@ -3,48 +3,48 @@
     "component": "Herhaal",
     "slug": "aantal-runs-per-proef",
     "titel": "Aantal runs per proef",
-    "intro": "Een model met toeval geeft bij elke run een andere uitkomst. Daarom herhaal je het vaak en neem je het gemiddelde. Maar hoe vaak is vaak genoeg? Het model is een epidemie onder 100 mensen, van wie er 40 gevaccineerd zijn. Een **proef** is een aantal runs, met als uitkomst het gemiddeld aantal mensen dat ziek is geweest. Elke stip is één proef, en elke rij is dezelfde proef zes keer, met een andere seed. Klik op **Volgende**: elke proef bestaat dan uit meer runs.",
+    "intro": "Een epidemie onder 100 mensen, van wie er 40 gevaccineerd zijn. Een **proef** is een aantal runs; de uitkomst is het gemiddelde aantal mensen dat ziek is geweest. Elke stip is één proef, elke rij zes keer dezelfde proef met een andere seed: klik op **Volgende** voor proeven met meer runs.",
     "begrippen": [
       {
         "term": "Run",
-        "uitleg": "Eén keer het hele epidemiemodel afdraaien, van de eerste besmette tot de epidemie voorbij is. Door het toeval is elke run anders."
+        "uitleg": "Eén keer het epidemiemodel draaien, 50 dagen lang. Door het toeval is elke run anders."
       },
       {
         "term": "Seed",
-        "uitleg": "Het beginnetje van de willekeurige getallen van de computer. Met een andere seed krijg je een andere reeks toeval, met dezelfde seed precies dezelfde."
+        "uitleg": "Het startpunt van de toevalsgetallen van de computer. Een andere seed geeft ander toeval, dezelfde seed precies hetzelfde."
       }
     ],
     "onderschriften": [
       "Nog geen proeven. Voorspel: als je dezelfde proef zes keer doet, hoe ver liggen de uitkomsten dan uit elkaar?",
-      "Proeven van 5 runs. De zes uitkomsten liggen ver uit elkaar, van 1,2 tot 28,0 mensen ziek. Met 5 runs weet je het gemiddelde niet.",
+      "Proeven van 5 runs. De zes uitkomsten liggen ver uit elkaar: van 1,2 tot 28,0 mensen ziek geweest.",
       "Proeven van 100 runs. De uitkomsten liggen veel dichter bij elkaar: van 15,0 tot 21,7.",
-      "Proeven van 500 runs. Nu liggen de uitkomsten van 20,0 tot 20,6. Het gemiddelde is stabiel."
+      "Proeven van 500 runs. De uitkomsten liggen van 20,0 tot 20,6: het gemiddelde ligt nu bijna vast."
     ],
     "opdrachten": [
       {
         "vraag": "Kijk naar de proeven met 5 runs. Hoe ver liggen de zes uitkomsten uit elkaar?",
-        "antwoord": "Heel ver: van 1,2 tot 28,0. Met 5 runs weet je niet wat het echte gemiddelde is."
+        "antwoord": "Heel ver: van 1,2 tot 28,0. Met 5 runs weet je het gemiddelde niet."
       },
       {
         "vraag": "Wat gebeurt er met de spreiding bij 100 en bij 500 runs?",
-        "antwoord": "Bij 100 runs liggen ze tussen 15,0 en 21,7, bij 500 runs tussen 20,0 en 20,6. Hoe meer runs, hoe dichter de uitkomsten bij elkaar liggen."
+        "antwoord": "Bij 100 runs liggen ze tussen 15,0 en 21,7, bij 500 runs tussen 20,0 en 20,6. Hoe meer runs, hoe dichter ze bij elkaar liggen."
       },
       {
-        "vraag": "Hoeveel runs kies je voor een betrouwbare uitkomst?",
-        "antwoord": "Genoeg om de uitkomsten van herhaalde proeven dicht bij elkaar te laten liggen. Hier is 500 genoeg: de zes uitkomsten verschillen minder dan 1 persoon."
+        "vraag": "Hoeveel runs kies je voor een proef?",
+        "antwoord": "Dat hangt af van hoe precies je het wilt weten. Met 100 runs verschillen de uitkomsten een paar mensen, met 500 runs minder dan één."
       }
     ],
-    "kern": "Eén proef met weinig runs kan flink afwijken. Met meer runs wordt het gemiddelde stabiel, en dan kun je het vertrouwen."
+    "kern": "Een proef met weinig runs kan flink afwijken. Met meer runs ligt het gemiddelde vaster, en kun je het vertrouwen."
   },
   {
     "component": "Proefreeks",
     "slug": "gemiddelde-en-verdeling",
     "titel": "Gemiddelde en verdeling",
-    "intro": "Het gemiddelde van veel runs is handig, maar het vertelt niet alles. Hier zijn 100 runs van hetzelfde epidemiemodel (100 mensen, niemand gevaccineerd). Elke balk telt hoeveel runs eindigden met een bepaald aantal mensen dat ziek is geweest, per tiental. Zo zie je de **verdeling** van de uitkomsten. Klik op **Volgende**: dan komt het gemiddelde erbij.",
+    "intro": "Honderd runs van het epidemiemodel, zonder gevaccineerden. Elke balk telt hoeveel runs uitkwamen op een bepaald aantal mensen dat ziek is geweest, per tiental. Klik op **Volgende** om het gemiddelde erbij te zien.",
     "begrippen": [
       {
         "term": "Run",
-        "uitleg": "Eén keer het hele epidemiemodel afdraaien, van de eerste besmette tot de epidemie voorbij is. Door het toeval is elke run anders."
+        "uitleg": "Eén keer het epidemiemodel draaien, 50 dagen lang. Door het toeval is elke run anders."
       },
       {
         "term": "Verdeling",
@@ -57,16 +57,16 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de verdeling. Hoe vaak werd bijna niemand ziek, en hoe vaak bijna iedereen?",
+        "vraag": "Hoe vaak werd bijna niemand ziek, en hoe vaak bijna iedereen?",
         "antwoord": "In 19 van de 100 runs werden minder dan 10 mensen ziek. In 71 runs werden 90 tot 100 mensen ziek, en in 10 runs 80 tot 89. Van 10 tot 79 komt geen enkele run voor."
       },
       {
-        "vraag": "Voorspel eerst waar het gemiddelde komt te liggen, en klik dan op **Volgende**. Komt een run in de buurt van dat getal?",
-        "antwoord": "Het gemiddelde is 76,3. Geen enkele run zit in de buurt: de kolom 70 tot 79 is leeg. De meeste runs zijn ver erboven, een paar ver eronder."
+        "vraag": "Voorspel waar het gemiddelde komt te liggen en klik dan op **Volgende**. Zit er een run in de buurt?",
+        "antwoord": "Het gemiddelde is 76,3. Geen enkele run zit in de buurt: de kolom 70 tot 79 is leeg."
       },
       {
-        "vraag": "Waarom is het gemiddelde alleen niet genoeg om de epidemie te beschrijven?",
-        "antwoord": "Het gemiddelde beschrijft geen enkele run. De verdeling laat zien dat er twee soorten uitkomsten zijn: meestal een grote epidemie en soms bijna niets."
+        "vraag": "Waarom is het gemiddelde alleen niet genoeg?",
+        "antwoord": "Het gemiddelde past bij geen enkele run. Er zijn twee soorten uitkomsten: meestal een grote epidemie, soms bijna niets."
       }
     ],
     "kern": "Het gemiddelde vertelt maar de helft. Kijk ook naar de verdeling van alle runs."
