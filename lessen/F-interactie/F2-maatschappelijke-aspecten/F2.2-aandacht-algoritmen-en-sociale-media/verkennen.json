@@ -4,30 +4,30 @@
     "dia": 4,
     "slug": "het-algoritme-van-een-feed",
     "titel": "Het algoritme van een feed",
-    "intro": "Een feed is de eindeloze rij berichten in een app als TikTok of Instagram. Een **algoritme** kiest welke berichten je ziet, en leert daarbij van wat jij doet. Wat het algoritme probeert te bereiken, het doel, bepaalt wat jij te zien krijgt. Dit is een verzonnen, eenvoudig model met zes onderwerpen. Rechts zie je hoeveel van je feed bij je interesses past en hoe lang je per bericht kijkt. Boven kies je het doel: zo lang mogelijk laten kijken, of geven wat jij koos. Klik op **Volgende**: elke klik is een ronde van tien berichten. De donkere onderwerpen zijn je interesses (Muziek en Koken). Tik op een naam om te wisselen.",
+    "intro": "Een **algoritme** kiest welke berichten je in een feed ziet, en leert van wat jij doet. Kies boven het doel: zo lang mogelijk laten kijken, of geven wat jij koos. Klik op **Volgende** voor een ronde van tien berichten; je interesses zijn donker, en met een tik op een naam wissel je.",
     "opdrachten": [
       {
-        "vraag": "Begin met het doel **zo lang mogelijk kijken**. Voorspel eerst welk onderwerp na acht rondes het meest voorkomt. Klik dan door tot het einde.",
-        "antwoord": "Ophef: 63% van je feed. Je kijkt gemiddeld 25 seconden per bericht, maar slechts 26% past bij Muziek en Koken, dat jij koos."
+        "vraag": "Kies het doel **zo lang mogelijk kijken**. Welk onderwerp komt na acht rondes het meest voor? Voorspel het en klik dan door tot het einde.",
+        "antwoord": "Ophef: 63% van je feed. Je kijkt gemiddeld 25 seconden per bericht. Toch past maar 26% bij Muziek en Koken, die jij koos."
       },
       {
         "vraag": "Kies nu het doel **wat jij koos** en klik weer door tot het einde. Wat is er anders?",
-        "antwoord": "98% past bij je keuze, verdeeld over Muziek en Koken (49% elk). De kijktijd is lager: 20 seconden per bericht."
+        "antwoord": "Nu past 98% bij je keuze: 49% Muziek en 49% Koken. De kijktijd is lager: 20 seconden per bericht."
       },
       {
-        "vraag": "Je kijkt met het doel kijktijd langer dan met het doel van je keuze. Is dat een winst voor jou?",
-        "antwoord": "Nee. Je kijkt langer (25 seconden tegen 20), maar je krijgt veel minder van wat je zelf koos. Het gaat om de kijktijd, niet om wat jij wilt."
+        "vraag": "Met het doel kijktijd kijk je langer. Is dat winst voor jou?",
+        "antwoord": "Nee. Je kijkt langer (25 tegen 20 seconden), maar je krijgt veel minder van wat je zelf koos. Het doel is kijktijd, niet wat jij wilt."
       },
       {
-        "vraag": "Maak van Ophef je enige interesse (tik Ophef aan en Muziek en Koken uit) bij het doel kijktijd. Wat gebeurt er met de kijktijd?",
-        "antwoord": "Na acht rondes 98% bij je keuze en 44 seconden kijktijd per bericht. Ophef houdt je het langst vast, ook als je het zelf ook leuk vindt."
+        "vraag": "Maak Ophef je enige interesse: tik Ophef aan en Muziek en Koken uit. Wat gebeurt er bij het doel kijktijd?",
+        "antwoord": "Na acht rondes past 98% bij je keuze, met 44 seconden kijktijd per bericht. Ophef houdt je het langst vast."
       },
       {
-        "vraag": "Dit is een verzonnen model. Wat laat het wel en niet zien?",
+        "vraag": "Dit is een eenvoudig model. Wat laat het wel en niet zien?",
         "antwoord": "Het laat zien wat een doel doet: de feed schuift naar waar je langer naar kijkt. Het laat niet zien hoe een echt platform precies werkt."
       }
     ],
-    "kern": "Een feed geeft je meer van wat zijn doel beloont. Is dat doel zo lang mogelijk kijken, dan schuift de feed naar wat je het langst vasthoudt, ook al is dat niet wat jij koos.",
+    "kern": "Een feed geeft je meer van wat zijn doel beloont. Is het doel zo lang mogelijk kijken, dan schuift de feed naar wat je het langst vasthoudt, ook als jij dat niet koos.",
     "begrippen": [
       {
         "term": "Algoritme",
@@ -48,7 +48,7 @@
     "slug": "filterbubbel",
     "titel": "Filterbubbel",
     "stappen": 4,
-    "intro": "Een sociaal medium kiest welke berichten jij ziet, en doet dat op wat je eerder aanklikte. Daardoor zie je steeds meer van hetzelfde en steeds minder van de rest: een filterbubbel. Hier zie je de feed van een kijker in vier rondes: acht berichten uit zes onderwerpen. De kijker klikt alleen op games en één muziekbericht (de omrande berichten). Klik op **Volgende** en kijk wat er met de variatie gebeurt.",
+    "intro": "De feed van een kijker in vier rondes: acht berichten uit zes onderwerpen. De kijker klikt alleen op games en op één muziekbericht; die berichten zijn omrand. Klik op **Volgende** en kijk wat er met de variatie gebeurt.",
     "begrippen": [
       {
         "term": "Algoritme van een feed",
@@ -65,18 +65,18 @@
         "antwoord": "In ronde 0 zijn het alle 6 onderwerpen, in ronde 4 nog maar 2: 6 gamesberichten en 2 muziekberichten."
       },
       {
-        "vraag": "De kijker koos nooit om minder voetbal, koken, nieuws of dieren te zien. Waarom verdwijnen ze toch?",
-        "antwoord": "Het algoritme geeft plekken naar punten. Wat niemand aanklikt, krijgt geen punten, dus zijn plek gaat naar wat wel geklikt wordt. Na ronde 3 heeft games 22 punten en voetbal nog 1. De kijker hoeft niets te weigeren: niet klikken is genoeg."
+        "vraag": "De kijker koos er nooit voor om minder voetbal, koken, nieuws of dieren te zien. Waarom verdwijnen ze toch?",
+        "antwoord": "Het algoritme verdeelt de plekken naar punten, en wat niemand aanklikt, krijgt geen punten. Na ronde 3 heeft games 22 punten en voetbal nog 1. Niet klikken is dus genoeg."
       },
       {
         "vraag": "Wie bepaalt hier hoeveel gamesberichten er in de feed staan: de kijker of het algoritme?",
-        "antwoord": "Het algoritme. De kijker kiest alleen welke berichten hij aanklikt, het algoritme maakt daar steeds meer plekken van. Dat verschil tussen jouw keuze en wat het systeem ervan maakt is waarom een filterbubbel moeilijk te merken is."
+        "antwoord": "Het algoritme. De kijker kiest alleen wat hij aanklikt; het algoritme maakt daar steeds meer plekken van. Daarom is een filterbubbel moeilijk te merken."
       },
       {
         "vraag": "Wat zou de kijker moeten doen om uit de bubbel te komen?",
-        "antwoord": "Bewust op andere onderwerpen klikken, of er zelf naar zoeken. Eén klik helpt weinig: een nieuw onderwerp krijgt maar 1,5 punt per klik, terwijl games er na drie rondes al 22 heeft."
+        "antwoord": "Bewust op andere onderwerpen klikken, of er zelf naar zoeken. Eén klik helpt weinig: die levert 1,5 punt op, terwijl games na drie rondes al 22 punten heeft."
       }
     ],
-    "kern": "Een algoritme dat geeft wat je aanklikt, laat de variatie zonder dat jij het kiest steeds kleiner worden. Je ziet niet wat je mist, daarom merk je een filterbubbel zelf zo moeilijk."
+    "kern": "Een algoritme dat geeft wat je aanklikt, maakt de variatie steeds kleiner zonder dat je dat zelf kiest. Je ziet niet wat je mist; daarom merk je een filterbubbel zo moeilijk."
   }
 ]

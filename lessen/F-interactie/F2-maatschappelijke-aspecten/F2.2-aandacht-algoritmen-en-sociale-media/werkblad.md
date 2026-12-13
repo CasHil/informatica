@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+De vraag van vandaag: **Mag een app standaard je kijktijd optimaliseren?** Er is geen goed antwoord. Je standpunt is **J** (ja), **V** (ja, onder voorwaarden) of **N** (nee).
 
-De vraag van vandaag: **Mag een app standaard je kijktijd optimaliseren?** Er is geen goed antwoord. Je standpunt is: **J** (ja), **V** (ja, onder voorwaarden) of **N** (nee).
+## De argumentkaarten
 
-## Deel A: de argumentkaarten
-
-Lees alle acht kaarten. Elke kaart is een argument dat iemand zou kunnen geven. Geen kaart is het laatste woord.
+Elke kaart is een argument dat iemand zou kunnen geven. Geen kaart is het laatste woord.
 
 **Voor optimaliseren op kijktijd**
 
@@ -24,62 +22,80 @@ Lees alle acht kaarten. Elke kaart is een argument dat iemand zou kunnen geven. 
 - **T3.** De gebruiker ziet het doel niet. Je weet niet dat de feed op kijktijd stuurt.
 - **T4.** Een app bereikt miljoenen mensen tegelijk. Een kleine sturing is dan in totaal groot.
 
-## Deel B: zelfstandig
+## Opdracht 1: wat is jouw standpunt?
 
-### Opdracht 1: jouw standpunt (havo en vwo, 2 minuten)
+**a.** Omcirkel je standpunt: J / V / N
 
-Mijn standpunt: J / V / N (omcirkel).
+**b.** Welk argument steunt jouw standpunt het sterkst? Kies een kaart of schrijf een eigen argument.
 
-Het sterkste argument dat mijn standpunt steunt (kies een kaart of schrijf een eigen):
+.......................................................................................................
 
-Ik vind dit het sterkst omdat ...............................................................................
+**c.** Leg uit waarom je dit argument het sterkst vindt.
 
-### Opdracht 2: de andere kant (havo en vwo, 2 minuten)
+.......................................................................................................
 
-Het sterkste argument van de andere kant (kaartnummer): ........
+## Opdracht 2: wat zegt de andere kant?
 
-Dit overtuigt mij niet (helemaal), omdat ..........................................................
+**a.** Wat is het sterkste argument van de andere kant? Kaartnummer: ........
 
-Of: dit zou mij wel overtuigen als ................................................................
+**b.** Waarom overtuigt dit argument je niet helemaal? Of: wanneer zou het je wel overtuigen?
 
-### Opdracht 3: toetsbaar maken (havo in de les, vwo huiswerk, 4 minuten)
+.......................................................................................................
 
-Kies twee uitspraken: **V3** en **T2** hierboven. Voor elke uitspraak:
+## Opdracht 3: hoe zou je dit onderzoeken?
 
-1. Wat zou je moeten meten? Wie, hoe lang, en wat telt als uitkomst?
-2. Noem één andere verklaring voor wat je meet.
-3. Is dit iets wat de techniek kan, of iets wat je bij mensen moet onderzoeken?
+Neem de uitspraken op kaart **V3** en kaart **T2**.
+
+**a.** Wat zou je moeten meten? Bij wie, hoe lang, en wat telt als uitkomst?
+
+**b.** Noem een andere verklaring voor wat je meet.
+
+**c.** Kan de techniek dit meten, of moet je het bij mensen onderzoeken?
 
 | | V3 | T2 |
 | --- | --- | --- |
-| Meten | | |
-| Andere verklaring | | |
-| Kan of onderzoeken | | |
+| a. meten | | |
+| b. andere verklaring | | |
+| c. techniek of mensen | | |
 
-### Opdracht 4: jij zelf (vwo, in de les, 5 minuten)
+## Opdracht 4: wat zou jij doen? (vwo)
 
-Je werkt bij een verzonnen app. Je baas wil dat de kijktijd 10% omhoog gaat. Jij mag kiezen hoe:
+Je werkt bij een app. Je baas wil dat de kijktijd 10% omhoog gaat. Jij mag kiezen hoe:
 
-- **a.** De feed laat meer berichten met ophef zien.
-- **b.** De app begint automatisch het volgende bericht.
-- **c.** Je zet een eigen limiet aan, en de kijktijd zakt daardoor.
+- De feed laat meer berichten met ophef zien.
+- De app start automatisch het volgende bericht.
+- Je zet een limiet aan die de gebruiker zelf kiest; de kijktijd zakt daardoor.
 
-1. Kies. Wie wint, wie verliest bij jouw keuze? Waar is jouw eigen belang?
-2. Jij gebruikt zelf ook apps. Welke zou je morgen tien minuten korter gebruiken, en waarom lukt dat (niet)?
-3. Zijn je antwoorden op 1 en 2 consistent? Wat zegt dat?
+**a.** Welke manier kies je?
 
-.......................................................................................................
+**b.** Wie wint en wie verliest bij jouw keuze?
 
 .......................................................................................................
 
+**c.** Wat is jouw eigen belang bij deze keuze?
+
 .......................................................................................................
 
-## Deel C: extra (opdracht 5, vrijwillig, 5 minuten)
+**d.** Welke app zou jij morgen tien minuten korter willen gebruiken? Waarom lukt dat wel of niet?
+
+.......................................................................................................
+
+**e.** Passen je antwoorden bij b en d bij elkaar? Wat zegt dat?
+
+.......................................................................................................
+
+## Opdracht 5: een ander doel voor de feed (extra)
 
 Bedenk een derde doel voor de feed, naast "zo lang mogelijk kijken" en "wat jij koos". Bijvoorbeeld: "elk onderwerp even vaak" of "wat je vrienden delen".
 
-1. Wat zou er in de simulatie met de balken gebeuren, als de feed dit doel had? Voorspel eerst.
-2. Wie zou dit doel leuk vinden, en wie niet? Waarom?
-3. Verdient de app hieraan? Waarom wel of niet?
+**a.** Wat gebeurt er met de balken in de simulatie als de feed dit doel heeft? Voorspel het.
+
+.......................................................................................................
+
+**b.** Wie zou dit doel goed vinden, en wie niet? Waarom?
+
+.......................................................................................................
+
+**c.** Verdient de app hieraan? Waarom wel of niet?
 
 .......................................................................................................

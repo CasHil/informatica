@@ -14,7 +14,7 @@ Aandacht, algoritmen en sociale media
 <!--
 Les F2.2. Vorige les: F2.1 (hoe techniek ons contact veranderde). Volgende les: F3.1 (wat weten ze van jou?). Deze les belooft daar niets van.
 Klaarleggen: wisbordjes en stiften, werkblad F2.2 (één per leerling, met de argumentkaarten), exit-tickets.
-In deze les zijn de drie contexten verzonnen: generieke apps, verzonnen bedragen, verzonnen gebruikers (Sam, Noor).
+Er komen geen echte apps, bedragen of gebruikers in deze les; Sam en Noor zijn voorbeeldgebruikers.
 -->
 
 ---
@@ -186,7 +186,7 @@ Klik 1: "Een uur is zestig minuten. Elke halve minuut een advertentie. Zestig ge
 Klik 2: "120 keer 0,2 cent is 24 cent. Dat verdient de app aan jou op een dag, bij een uur kijken."
 Klik 3: "Nu kijk ik tien minuten langer. Tien minuten is twintig advertenties. 20 keer 0,2 is 4 cent. Dat lijkt niets."
 Klik 4: "Maar het zijn er een miljoen. 4 cent keer een miljoen is 40 000 euro, elke dag. Daarom wil een app dat jij blijft."
-Ik zeg: de getallen zijn verzonnen. Echte bedragen verschillen per app en per land en veranderen; ik noem er geen.
+Ik zeg: dit zijn rekenvoorbeelden. Echte bedragen verschillen per app en per land en veranderen; ik noem er geen.
 -->
 
 ---
@@ -328,18 +328,18 @@ Heeft minder dan 80% het goed, dan sorteren we de werkbladkaarten V1 en T1 samen
 
 # Nu jij: je standpunt met argumenten
 
-- Havo 1, 2, 3; vwo 1, 2, 4
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 5. Ik kijk mee.
+- Havo: opdracht 1, 2 en 3
+- Vwo: opdracht 1, 2 en 4
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 5
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5). Wie bij controle 5 onder de balk zat, sorteert eerst met mij de kaarten V1 en T1.
-Havo: 1 minuut pakken en beginnen, opdracht 1 (2 minuten), 2 (2 minuten), 3 (4 minuten). Vwo: opdracht 1 en 2 samen 4 minuten inclusief beginnen, opdracht 4 (5 minuten); opdracht 3 is huiswerk (4 minuten).
-Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de andere kant?" Ik beoordeel niet de keuze, wel de reden. Bij opdracht 3 vraag ik: "Hoe weet je dat je meting de uitspraak echt toetst?".
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Wie bij controle 5 onder de 80% bleef, sorteert eerst met mij de kaarten V1 en T1.
+Havo: 1 minuut beginnen, opdracht 1 (2 minuten), 2 (2 minuten), 3 (4 minuten). Vwo: opdracht 1 en 2 samen 4 minuten, opdracht 4 (5 minuten); opdracht 3 is huiswerk (4 minuten).
+Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de andere kant?" Ik beoordeel niet de keuze, wel de reden. Bij opdracht 3 vraag ik: "Meet je echt wat de uitspraak zegt?".
 -->
 
 ---
