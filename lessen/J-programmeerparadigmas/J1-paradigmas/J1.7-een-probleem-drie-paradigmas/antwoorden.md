@@ -1,6 +1,6 @@
 # Antwoorden J1.7: Eén probleem, drie paradigma's
 
-Alle code is uitgevoerd met Python 3.13. Alle uitkomsten zijn nagerekend: de mand geeft 18 (3 + 6 + 1 + 8), met een fles cola van 2 erbij 21 (18 + 3).
+Alle code is uitgevoerd met Python 3.15. Alle uitkomsten zijn nagerekend: de mand geeft 18 (3 + 6 + 1 + 8), met een fles cola van 2 erbij 21 (18 + 3).
 
 ## Ophaalvraag (slide 2)
 
@@ -8,17 +8,17 @@ Alle code is uitgevoerd met Python 3.13. Alle uitkomsten zijn nagerekend: de man
 
 ## Opdracht 1
 
-(T1)
+**a.** (T1) 18 (3 + 6 + 1 + 8). Wie 20 heeft, vergat de korting; wie 19 heeft, gaf maar één product korting.
+
+**b.** (T1)
 
 | | Sam | Noor | Daan |
 | --- | --- | --- | --- |
 | Welke variabele verandert van waarde? | `som` (vier keer: 0, 3, 9, 10, 18) en `prijs` (bij kaas en koffie) | Geen | `som` (in `totaal`) |
 | Waar staat de regel voor de korting? | In de lus van `totaal` | In de functie `met_korting` | In de methode `te_betalen` van `Product` |
-| Welk kenmerk valt het eerst op? | Een variabele die steeds verandert in een lus | Functies die niets buiten zichzelf veranderen; `map` en `sum` | Een klasse met gegevens (`prijs`) en gedrag (`te_betalen`) |
+| Wat valt je als eerste op aan de code? | Een variabele die steeds verandert in een lus | Functies die niets buiten zichzelf veranderen; `map` en `sum` | Een klasse met gegevens (`prijs`) en gedrag (`te_betalen`) |
 
-Het totaal is 18. Wie 20 heeft, vergat de korting; wie 19 heeft, gaf maar één product korting.
-
-Daans `totaal` heeft nog steeds een lus en een variabele die verandert (`som`). Dat klopt: een programma is zelden zuiver. Het paradigma dat overheerst, is bij Daan objectgeoriënteerd, omdat de kortingsregel bij het product woont. Neem het antwoord "ook imperatief" ook goed.
+Daans `totaal` heeft nog steeds een lus en een variabele die verandert (`som`): een programma is zelden zuiver één paradigma. Bij Daan overheerst objectgeoriënteerd, omdat de kortingsregel bij het product staat. Reken "ook imperatief" ook goed.
 
 ## Opdracht 2
 
@@ -36,11 +36,15 @@ def lange_namen(namen):
     return list(map(hoofdletters, filter(is_lang, namen)))
 ```
 
-Voor `["Sam", "Noor", "Daan", "Yara", "Ali", "Mirthe"]` geeft beide versies `['NOOR', 'DAAN', 'YARA', 'MIRTHE']`.
+Voor `["Sam", "Noor", "Daan", "Yara", "Ali", "Mirthe"]` geven beide versies `['NOOR', 'DAAN', 'YARA', 'MIRTHE']`.
 
-Veelgemaakte fouten: het `list(...)` vergeten (dan print je een `map`-object); eerst `map` en dan `filter` (`filter(is_lang, map(hoofdletters, namen))`): dat geeft hier toevallig hetzelfde, omdat hoofdletters de lengte niet veranderen, maar de volgorde maakt uit zodra de bewerking de voorwaarde verandert; `filter(is_lang(naam), namen)`: de functie wordt dan aangeroepen en niet doorgegeven.
+Veelgemaakte fouten:
 
-**c.** (T1) `uit`, de lijst die in de lus werd aangevuld met `uit.append`. De functionele versie bouwt geen lijst op die verandert.
+- `list(...)` vergeten: dan print je een `map`-object.
+- Eerst `map`, dan `filter` (`filter(is_lang, map(hoofdletters, namen))`). Dat geeft hier toevallig hetzelfde, omdat hoofdletters de lengte niet veranderen. Zodra de bewerking de voorwaarde verandert, maakt de volgorde wel uit.
+- `filter(is_lang(naam), namen)`: dan roep je de functie aan in plaats van hem door te geven.
+
+**c.** (T1) `uit`, de lijst die in de lus groeide met `uit.append`. Die is weg: de functionele versie bouwt geen lijst op die verandert.
 
 ## Opdracht 3 (havo)
 
@@ -57,7 +61,7 @@ def kwadraten_van_even(getallen):
     return list(map(kwadraat, filter(is_even, getallen)))
 ```
 
-Uitkomst voor `[1, 2, 3, 4]`: `[4, 16]`. Voor `[]` en `[1, 3]` komt een lege lijst: ook dat geven beide versies.
+`kwadraten_van_even([1, 2, 3, 4])` geeft `[4, 16]`.
 
 **b.** (T1)
 
@@ -98,13 +102,13 @@ def totaal(mand):
 
 Noor lijkt hierop, in `met_korting`. Beide geven 21 met `{"naam": "cola", "prijs": 2, "soort": "fles"}` in de mand.
 
-**b.** (T2) Bij Daan, de lus roept `product.te_betalen()` aan en weet niet of het een gewoon product of een fles is. Dat is polymorfie uit J1.6.
+**b.** (T2) Bij Daan. De lus roept `product.te_betalen()` aan en weet niet of het een gewoon product of een fles is. Dat is polymorfie uit J1.6.
 
 **c.** (I, vwo) Er is geen goed of fout; let op de afweging. Een goed antwoord kiest Daan (elke soort een eigen klasse met een eigen `te_betalen`; de lus blijft klein) en noemt als nadeel: veel klassen, meer regels vooraf. Een ander goed antwoord kiest Noor of Sam met een tabel van regels per soort, en noemt als nadeel: één functie die steeds langer wordt en bij elke nieuwe soort moet worden aangepast. Onvoldoende is een antwoord zonder nadeel ("is gewoon beter"). Dit is het onderwerp van J2.1.
 
 ## Opdracht 5 (vwo)
 
-(T2)
+**a.** (T2)
 
 ```python
 class Fles(Product):
@@ -112,11 +116,13 @@ class Fles(Product):
         return self.prijs + 1
 ```
 
-Uitkomst van `print(totaal(mand))`: 21. Het woord is **polymorfie**: dezelfde aanroep, `product.te_betalen()`, doet iets anders, afhankelijk van het soort object. Ook goed: overschrijven (van een methode).
+**b.** (T1) `21`: 3 + 6 + 1 + 8 + 3.
+
+**c.** (T1) **Polymorfie**: dezelfde aanroep, `product.te_betalen()`, doet iets anders per soort object. Ook goed: overschrijven (van een methode).
 
 ## Opdracht 6 (extra)
 
-(T2)
+**a.** (T2)
 
 ```python
 class Cijfer:
@@ -134,7 +140,9 @@ def aantal_voldoende(cijfers):
     return aantal
 ```
 
-`aantal_voldoende([Cijfer(4), Cijfer(5.5), Cijfer(8)])` geeft 2. Veranderd: de regel `>= 5.5` woont nu bij het cijfer, en er is een klasse bij. Niet veranderd: de lus en de teller; dit is dus nog steeds deels imperatief. Wie `filter` gebruikt in plaats van de lus, mengt twee paradigma's, wat in Python mag.
+`aantal_voldoende([Cijfer(4), Cijfer(5.5), Cijfer(8)])` geeft 2.
+
+**b.** (I) Veranderd: de regel `>= 5.5` staat nu bij het cijfer, in een klasse. Niet veranderd: tellen hoeveel er voldoende zijn. In deze versie doet een lus met een teller dat weer, dus hij is deels imperatief. Wie `filter` met `Cijfer.is_voldoende` gebruikt in plaats van de lus, mengt twee paradigma's; dat mag in Python.
 
 ## Exit-ticket
 
@@ -154,4 +162,4 @@ def aantal_even(lijst):
 
 - `print(filter(...))`: toont een `filter`-object. Altijd `list(...)` erom.
 - `map(is_lang, namen)` waar `filter` moest: `map` geeft `True` en `False` terug, geen namen.
-- In Opdracht 1 bij Noor "som" noemen: er is geen variabele die verandert. Wijs op `sum` als functie.
+- In opdracht 1 bij Noor "som" noemen: er is geen variabele die verandert. Wijs op `sum` als functie.
