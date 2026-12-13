@@ -279,14 +279,14 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% de groep en de aanpa
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2a en 3
-- Vwo: opdracht 2b en 3
-- De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2 en 4
+- Vwo: opdracht 3 en 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 4. Ik kijk mee.
+Klaar? Opdracht 5 of 6.
 
 </div>
 
@@ -294,9 +294,9 @@ Klaar? Opdracht 4. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Ging die niet goed, doe dan eerst geval 3 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
-Havo: 2a (4 min), 3 (7 min). Vwo: 2b (6 min), 3 (5 min). Opstarten en lezen: 1 minuut.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 4 (Python, computer nodig) en 5 (de wet) zijn huiswerk.
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Havo: opdracht 2 (4 minuten) en 4 (7 minuten). Vwo: opdracht 3 (6 minuten) en 4 (5 minuten).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: havo opdracht 6 (de wet), vwo opdracht 5 (Python, computer nodig).
 -->
 
 ---

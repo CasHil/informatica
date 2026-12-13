@@ -3,7 +3,7 @@
     "component": "KleurBord",
     "slug": "kleur-als-enig-teken",
     "titel": "Kleur als enig teken",
-    "intro": "Niet iedereen ziet kleuren hetzelfde. Ongeveer 1 op de 12 mannen kan rood en groen moeilijk uit elkaar houden. Zet je informatie alleen in kleur, dan missen sommige mensen die informatie. Je ziet een vertrekbord van een station waarop alleen de kleur van het bolletje zegt of een trein te laat is. Eerst zie je het zoals jij het ziet. Met **Volgende** zie je hoe het eruitziet voor iemand die rood en groen moeilijk uit elkaar houdt, daarna in grijstinten, en ten slotte een verbeterd bord.",
+    "intro": "Op dit vertrekbord zegt alleen de kleur van het bolletje of een trein te laat is. Klik op **Volgende**: je ziet het bord zoals iemand die rood en groen moeilijk uit elkaar houdt, dan in grijstinten, en dan verbeterd.",
     "begrippen": [
       {
         "term": "Rood-groenkleurenblind",
@@ -40,7 +40,7 @@
     "component": "KegelBeeld",
     "slug": "kegeltjes-in-je-oog",
     "titel": "Kegeltjes in je oog",
-    "intro": "Achter in je oog zitten kegeltjes, de cellen waarmee je kleur ziet. Er zijn drie soorten: **L**, **M** en **S**. Je hersenen zien een kleur doordat ze vergelijken hoe sterk de soorten reageren. Hier zie je twee lampjes, rood en groen, en hoe sterk de kegeltjes L en M op elk lampje reageren. De getallen zijn gekozen om het idee te laten zien, ze zijn niet echt gemeten. Ga met **Volgende** door de stappen.",
+    "intro": "Je ziet hoe sterk de kegeltjes **L** en **M** in je oog reageren op een rood en een groen lampje. De getallen zijn gekozen om het idee te laten zien. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Kegeltjes",
@@ -72,7 +72,7 @@
     "component": "ContrastRij",
     "slug": "contrast-van-tekst",
     "titel": "Contrast van tekst",
-    "intro": "Contrast is het verschil in helderheid tussen tekst en achtergrond. Is het te klein, dan kun je de tekst moeilijk lezen, zeker met zwakke ogen of in de zon. Je kunt contrast uitrekenen: het is een verhouding, bijvoorbeeld 4,5 : 1. Je ziet vier keer dezelfde zin in grijs op wit, steeds donkerder. Kijk eerst welke je goed kunt lezen. Met **Volgende** zie je het contrast van elke regel als getal, en aan het eind de grens. Onder **Probeer zelf** kun je de grens veranderen.",
+    "intro": "Je ziet vier keer dezelfde zin in grijs op wit, steeds donkerder. Kijk eerst welke regel je goed kunt lezen. Klik dan op **Volgende** voor het contrast van elke regel als getal, en de grens.",
     "begrippen": [
       {
         "term": "Contrast",
@@ -105,7 +105,7 @@
     "opdrachten": [
       {
         "vraag": "Schrijf eerst op welke regels (A tot D) je goed kunt lezen. Ga dan met **Volgende** door de getallen. Klopt het?",
-        "antwoord": "A is 1,92 : 1, B is 2,85 : 1, C is 4,54 : 1 en D is 7,00 : 1. Contrast is een getal, geen gevoel: je kunt het niet goed op het oog beoordelen."
+        "antwoord": "A is 1,92 : 1, B is 2,85 : 1, C is 4,54 : 1 en D is 7,00 : 1. Op het oog kun je contrast niet goed beoordelen."
       },
       {
         "vraag": "Welke regels halen de grens voor gewone tekst (4,5 : 1)? Welke haalt hem net?",
@@ -122,7 +122,7 @@
     "component": "ScherCheck",
     "slug": "toegankelijkheid-controleren",
     "titel": "Toegankelijkheid controleren",
-    "intro": "Een scherm is toegankelijk als zo veel mogelijk mensen het kunnen gebruiken, ook mensen die slecht zien of moeilijk mikken. Je kunt dat controleren met drie vragen. Dit bestelscherm is niet goed toegankelijk. Rechts staan de drie vragen. Ga met **Volgende** door de vragen: bij elke vraag licht het deel van het scherm op waar het misgaat. De laatste stap laat het verbeterde scherm zien.",
+    "intro": "Dit bestelscherm controleer je met drie vragen, rechts. Klik op **Volgende**: bij elke vraag licht het deel op waar het misgaat. De laatste stap laat het verbeterde scherm zien.",
     "begrippen": [
       {
         "term": "Toegankelijk",
@@ -161,7 +161,7 @@
     "dia": 10,
     "slug": "tijdelijke-en-situationele-beperkingen",
     "titel": "Tijdelijke en situationele beperkingen",
-    "intro": "Iemand die een scherm of knop niet goed kan gebruiken, heeft niet altijd een blijvende beperking. Soms is het tijdelijk, en soms hangt het van de situatie af. Daarom hebben veel meer mensen baat bij een toegankelijk ontwerp dan je zou denken. De tabel hoort bij vier manieren waarop je een app gebruikt: zien, horen, bewegen en denken. Klik op **Volgende** om een rij tevoorschijn te halen en lees van links naar rechts: altijd, een tijdje, nu even.",
+    "intro": "Elke rij hoort bij een manier waarop je een app gebruikt: zien, horen, bewegen of denken. Klik op **Volgende** voor de volgende rij en lees van links naar rechts: altijd, een tijdje, nu even.",
     "begrippen": [
       {
         "term": "Beperking",
@@ -186,7 +186,7 @@
       },
       {
         "vraag": "Welke ondersteuning voor horen helpt in alle drie de kolommen?",
-        "antwoord": "Ondertitels. Iemand die doof is leest mee, iemand met een oorontsteking ook, en in een lawaaiige trein hoor je niets en lees je ook mee."
+        "antwoord": "Ondertitels. Iemand die doof is, leest mee, iemand met een oorontsteking ook, en in een lawaaiige trein lees je ook mee."
       },
       {
         "vraag": "Bedenk bij bewegen een ontwerp dat in alle drie de situaties helpt.",
