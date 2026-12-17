@@ -91,6 +91,9 @@ def split_slides(text: str):
     return slides
 
 
+OUDE_GROENEN = re.compile(r"#(?:1E3A2B|3F6A4B|B8CFB0)\b", re.I)
+
+
 def check_lesson(folder: Path, curriculum: str, problems: list):
     rel = folder.relative_to(ROOT).as_posix()
 
@@ -143,6 +146,8 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
         # so it needs one "../" less than the theme path.
         if not addons or not all((folder.parent / a).is_dir() for a in addons):
             bad("slides.md: het pad bij 'addons:' bestaat niet")
+        if re.search(r"^transition:", head, re.M):
+            bad("slides.md: 'transition:' in de headmatter. Dia's wisselen zonder overgang (Casper vond de swipe afleidend): haal de regel weg")
         for n, (front, body) in enumerate(parts, 1):
             if "<!--" not in body:
                 bad(f"slides.md: slide {n} heeft geen sprekersnotities")
@@ -150,6 +155,10 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
                 bad(f"slides.md: slide {n} gebruikt <Keuze> zonder 'clicks:'")
 
     check_verkennen(folder, bad)
+
+    for styled in [slides, *folder.glob("components/*.vue")]:
+        if styled.is_file() and OUDE_GROENEN.search(styled.read_text(encoding="utf-8")):
+            bad(f"{styled.relative_to(folder)}: oud bosgroen ({OUDE_GROENEN.pattern}). Gebruik de themakleuren uit addon/styles/merk.css (var(--c-forest), var(--c-moss), var(--c-sage))")
 
     for md in folder.glob("*.md"):
         in_fence = False
@@ -327,6 +336,9 @@ def main():
                     continue
                 if not (md.parent / target.split("#")[0]).exists():
                     problems.append(f"{md.name}:{lineno}: link naar '{target}' bestaat niet")
+    for styled in sorted((ROOT / "addon").rglob("*")):
+        if styled.suffix in {".vue", ".css", ".ts"} and "node_modules" not in styled.parts and OUDE_GROENEN.search(styled.read_text(encoding="utf-8")):
+            problems.append(f"addon/{styled.relative_to(ROOT / 'addon')}: oud bosgroen. Gebruik de themakleuren uit addon/styles/merk.css")
     if problems:
         print(f"{len(problems)} probleem/problemen in {len(lessons)} les(sen):")
         for p in problems:
