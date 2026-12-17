@@ -1,6 +1,10 @@
 {
   "titel": "Informatica havo/vwo",
   "domein": "https://informatica.cashil.dev",
+  "held": {
+    "titel": "Lessen waarin leerlingen het idee eerst zelf ontdekken.",
+    "lead": "Gratis te gebruiken en aan te passen voor je eigen klas."
+  },
   "antwoorden": true,
   "nakijken": "markeer",
   "licentie": {
