@@ -22,8 +22,9 @@ const droog = args.includes('--droog')
 const win = process.platform === 'win32'
 
 function draai(cmd, cmdArgs, opties = {}) {
-  // Windows can only start npx.cmd through a shell.
-  const r = spawnSync(win && cmd === 'npx' ? 'npx.cmd' : cmd, cmdArgs, { cwd: root, encoding: 'utf8', shell: win && cmd === 'npx', ...opties })
+  // Windows can only start npx.cmd and pnpm.cmd through a shell.
+  const shell = win && (cmd === 'npx' || cmd === 'pnpm')
+  const r = spawnSync(shell ? `${cmd}.cmd` : cmd, cmdArgs, { cwd: root, encoding: 'utf8', shell, ...opties })
   if (r.error) throw r.error
   return r
 }
@@ -44,6 +45,12 @@ if (!voorbeeld && !droog) {
 
 const bouw = draai(process.execPath, [join(root, 'scripts', 'site.mjs')], { stdio: 'inherit' })
 if (bouw.status !== 0) stop('bouwen mislukt; er is niets gepubliceerd')
+// Poort: geen dode link en geen dia die buiten zijn vak valt (tooling/lint/site-check.mjs).
+// Dia's die al uitstaken staan in scripts/dia-overloop.json: die mogen niet erger worden.
+const lint = join(root, '..', '..', 'lint')
+if (draai('pnpm', ['install', '--frozen-lockfile', '--silent'], { cwd: lint, stdio: 'inherit' }).status !== 0) stop('tooling/lint installeren mislukt')
+const controle = draai(process.execPath, [join(lint, 'site-check.mjs'), join(root, 'dist', 'site'), '--decks', '/dia/', '--known', join(root, 'scripts', 'dia-overloop.json')], { stdio: 'inherit' })
+if (controle.status !== 0) stop('sitecontrole mislukt; er is niets gepubliceerd')
 if (droog) process.exit(0)
 
 const project = config.cloudflare.project
