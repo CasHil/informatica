@@ -8,6 +8,7 @@
     "bouw": "node scripts/les.mjs build",
     "pdf": "node scripts/les.mjs export",
     "check": "python3 scripts/check_lessen.py",
+    "test": "node --test \"test/**/*.test.mjs\"",
     "site": "node scripts/site.mjs",
     "publiceer": "node scripts/publiceer.mjs"
   },
