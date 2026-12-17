@@ -272,7 +272,7 @@ ${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : 
 <script>${TABS}</script>
 ${kopExtra}</head>
 <body class="${klasse}">
-<header class="kop"><a class="merk" href="/"><span class="merk-teken" aria-hidden="true"></span>Informatica</a><nav class="kop-nav" aria-label="Site"><a href="/visualisaties/">Zelf proberen</a><a class="kop-breed" href="/lesmodel/">Lesmodel</a><a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio</a></nav></header>
+<header class="kop"><a class="merk" href="/">Informatica<span class="merk-sub">havo en vwo</span></a><nav class="kop-nav" aria-label="Site"><a data-kop href="/">Lessen</a><a data-kop href="/visualisaties/">Zelf proberen</a><a data-kop href="/lesmodel/">Lesmodel</a><a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio<span class="extern" aria-hidden="true">↗</span></a></nav></header>
 <main>
 ${inhoud}
 </main>
@@ -284,7 +284,12 @@ ${inhoud}
 `
 }
 
+// Elke pagina laat in de kop zien bij welk deel hij hoort (NN/g: "waar ben ik?"): lessen en
+// domeinen onder Lessen, de visualisaties onder Zelf proberen.
+const kopDeel = (pad) => ['/visualisaties/', '/lesmodel/'].find((d) => pad.startsWith(d)) ?? (pad === '/' || pad.startsWith('/les/') || pad.startsWith('/domein/') ? '/' : '')
 function schrijf(sitePad, html) {
+  const deel = kopDeel(sitePad)
+  html = html.replace(/<a data-kop href="([^"]+)">/g, (_, href) => `<a href="${href}"${href === deel ? ' aria-current="page"' : ''}>`)
   const doel = join(uit, ...sitePad.split('/').filter(Boolean), sitePad.endsWith('/') ? 'index.html' : '')
   mkdirSync(dirname(doel), { recursive: true })
   writeFileSync(doel, html)
@@ -501,13 +506,15 @@ function voorpagina() {
     return [c, i.titel, `${c} ${i.titel} ${i.unit.naam} ${i.domein.naam} ${termen(c)} ${vis}`.replace(/\s+/g, ' '), i.niveau.startsWith('hv') ? '' : niveauTekst(i.niveau.split(' ')[0])]
   })
   const inhoud = `<section class="paneel held">
-<h1>Informatica voor havo en vwo</h1>
-<p class="lead">${volgorde.length} lessen van 50 minuten, elk met dia's, een lesplan, een werkblad${config.antwoorden ? ' en de antwoorden' : ''}.</p>
+<div class="held-tekst">
+<h1>${esc(config.held.titel)}</h1>
+<p class="lead">${volgorde.length} lessen van 50 minuten voor havo en vwo, elk met dia's, een lesplan, een werkblad${config.antwoorden ? ' en de antwoorden' : ''}. ${esc(config.held.lead)}</p>
 <form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><span class="zoek-veld"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="les-zoek" type="search" placeholder="Onderwerp of code" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></span></form>
-<div class="ingangen">${visAlle.length ? `<a class="ingang" href="/visualisaties/"><span class="ingang-titel">Zelf proberen</span><span class="ingang-tekst">${visAlle.length} visualisaties om mee te spelen</span><span class="ingang-pijl" aria-hidden="true"></span></a>` : ''}<a class="ingang" href="/lesmodel/"><span class="ingang-titel">Zo werken de lessen</span><span class="ingang-tekst">Het lesmodel en waarom het werkt</span><span class="ingang-pijl" aria-hidden="true"></span></a></div>
+</div>
+<div class="ingangen"><p class="ingangen-kop">Of begin hier</p><a class="ingang" href="/les/${volgorde[0]}/"><span class="ingang-titel">De eerste les</span><span class="ingang-tekst">${esc(volgorde[0])} ${esc(info.get(volgorde[0]).titel)}</span><span class="ingang-pijl" aria-hidden="true"></span></a>${visAlle.length ? `<a class="ingang" href="/visualisaties/"><span class="ingang-titel">Zelf proberen</span><span class="ingang-tekst">${visAlle.length} visualisaties om mee te spelen</span><span class="ingang-pijl" aria-hidden="true"></span></a>` : ''}<a class="ingang" href="/lesmodel/"><span class="ingang-titel">Zo werken de lessen</span><span class="ingang-tekst">Het lesmodel en waarom het werkt</span><span class="ingang-pijl" aria-hidden="true"></span></a></div>
 </section>
 <section id="zoek-uit" class="blok" hidden><h2>Gevonden</h2><p id="les-tel" class="onder" aria-live="polite"></p><ul class="lijst"></ul></section>
-<div id="domeinen">
+<div id="domeinen" class="domeinen-blok">
 <section class="blok">
 <h2>Kernprogramma</h2>
 <p class="onder">Verplicht voor iedereen, volgens de handreiking schoolexamen van SLO.</p>

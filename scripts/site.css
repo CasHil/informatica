@@ -45,15 +45,26 @@ small { font-size: 16px; }
 
 .kop, main, .voet { max-width: 1040px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
 .kop { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
-.merk { display: inline-flex; align-items: center; gap: 10px; font: 800 22px/1 var(--display); color: var(--indigo); text-decoration: none; letter-spacing: -0.01em; }
-/* The mark: an indigo tile with a sunflower cursor, as in a terminal. */
-.merk-teken { position: relative; width: 30px; height: 30px; border-radius: 9px; background: var(--indigo); }
-.merk-teken::after { content: ''; position: absolute; left: 9px; bottom: 8px; width: 12px; height: 4px; border-radius: 2px; background: var(--sunflower); }
+.merk { display: inline-flex; align-items: baseline; gap: 10px; font: 800 22px/1 var(--display); color: var(--indigo); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+/* Geen logotegel: zoals op cashil.dev is de naam het merk. Het kleine label zegt voor wie. */
+.merk-sub { padding-left: 10px; border-left: 1px solid var(--rule); font: 600 16px/1 var(--sans); color: var(--muted); letter-spacing: 0; }
 .kop-nav { display: flex; align-items: center; gap: 4px; }
-.kop-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; color: var(--body); font-weight: 600; font-size: 16px; text-decoration: none; transition: color 150ms var(--zacht), background-color 150ms var(--zacht); }
+.kop-nav a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: var(--body); font-weight: 600; font-size: 16px; text-decoration: none; white-space: nowrap; transition: color 150ms var(--zacht), background-color 150ms var(--zacht); }
 .kop-nav a:hover { color: var(--indigo); background: var(--track); }
+/* Het deel waar je bent is een zonnebloemgele pil, zoals op cashil.dev. */
+.kop-nav a[aria-current] { background: var(--sunflower); color: var(--indigo); }
 .kop-nav a:last-child { margin-right: -14px; }
-@media (max-width: 639px) { .kop-breed { display: none !important; } }
+.kop-nav .extern { font-size: 0.85em; color: var(--muted); }
+/* Telefoon: de navigatie krijgt een eigen rij onder de naam, zodat alles zichtbaar blijft
+   (NN/g: toon vier of vijf hoofdkeuzes in plaats van ze te verstoppen). Portfolio staat dan
+   alleen in de voet. */
+@media (max-width: 639px) {
+  .kop { flex-wrap: wrap; padding-top: 12px; row-gap: 4px; }
+  .merk { font-size: 20px; }
+  .kop-nav { width: 100%; margin-left: -14px; }
+  .kop-breed { display: none !important; }
+  .paneel { padding-top: 16px; }
+}
 main { padding-bottom: 48px; }
 .voet { border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px; font-size: 16px; color: var(--muted); }
 .voet a { color: var(--muted); }
@@ -68,7 +79,12 @@ main { padding-bottom: 48px; }
 .paneel .feiten { margin: 12px 0 0; font-size: 16px; color: var(--muted); }
 .code { font-variant-numeric: tabular-nums; }
 .paneel h1 .code { color: var(--muted); margin-right: 0.2em; }
-.held h1 { max-width: 13em; }
+/* De opening van de home: links de belofte, de zin over wat er is en het zoekveld; rechts
+   drie ingangen, zodat je meteen ziet waar je kunt beginnen. Daaronder alle domeinen. */
+.held { display: grid; grid-template-columns: 1fr; gap: 32px; margin-bottom: 56px; }
+@media (min-width: 960px) { .held { grid-template-columns: minmax(0, 1fr) 300px; gap: 64px; align-items: end; } }
+.held h1 { max-width: 13em; font-size: 60px; }
+@media (max-width: 639px) { .held h1 { font-size: 36px; } }
 .acties { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .knop { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 24px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; }
 .paneel .knop.vol, .knop.vol { background: var(--sunflower); color: var(--indigo); }
@@ -347,8 +363,9 @@ main { padding-bottom: 48px; }
 
 /* Home: two ways in besides search, equal in size so they read as a pair. Each sits under a
    hairline, with an arrow that moves on hover; no box around them. */
-.ingangen { display: grid; grid-template-columns: 1fr; gap: 0 40px; margin-top: 32px; max-width: 720px; }
-@media (min-width: 640px) { .ingangen { grid-template-columns: 1fr 1fr; } }
+.ingangen { display: flex; flex-direction: column; }
+.ingangen-kop { margin: 0 0 10px; font-size: 15px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.paneel a.ingang:last-child { border-bottom: 1px solid var(--rule); }
 .paneel a.ingang { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 16px 52px 16px 0; border-top: 1px solid var(--rule); color: var(--indigo); text-decoration: none; }
 .paneel a.ingang:active { opacity: 0.8; }
 .ingang-titel { font: 800 20px/1.15 var(--display); }
