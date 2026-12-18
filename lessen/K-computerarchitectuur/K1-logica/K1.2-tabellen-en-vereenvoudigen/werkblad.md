@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 Zet de rijen altijd in de volgorde van binair tellen: 00, 01, 10, 11 bij twee variabelen, en 000 tot en met 111 bij drie.
 
+> **Vereenvoudigen** is een formule korter opschrijven, met dezelfde uitkomst in elke rij.
+
 ## Opdracht 1: welke formules doen hetzelfde?
 
 Vul in tweetallen de tabel in. De een maakt kolom a, b en c, de ander kolom d, e en f.

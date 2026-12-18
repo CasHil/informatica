@@ -86,7 +86,7 @@ vrienden = {
 }
 ```
 
-**b.** Vul de tabel in. Een stap is één vriendenlijn.
+**b.** Vul de tabel in. Een stap is één vriendenlijn. Schrijf bij pad de namen onder elkaar met pijlen, bijvoorbeeld Noor → Yara → Milan.
 
 | van | naar | aantal stappen | pad |
 | --- | --- | --- | --- |
@@ -115,13 +115,13 @@ Kies bij a, b en c de vorm die het best past: **tabel**, **document** of **graaf
 
 ## Opdracht 5: de leesclub in Python
 
-Zet `leesclub.py` en `boeken.json` in dezelfde map en start `leesclub.py`.
+Je docent deelt `leesclub.py` en `boeken.json` uit. Zet ze in dezelfde map en start `leesclub.py`.
 
 **a.** Wat staat er na het starten op het scherm?
 
 **b.** Zet je document van opdracht 1 in `boeken.json`, achter *Sterrenkijken*. Let op de komma. Start opnieuw. Hoeveel pagina's zijn het nu samen?
 
-**c.** Zet onder de `print`-regels een regel die de tips voor Lotte print. Wat komt er op het scherm?
+**c.** Zet onder de `print`-regels een regel die de tips voor Lotte print. Gebruik de functie `tips`. Wat komt er op het scherm?
 
 **d.** Schrijf een functie `boeken_van(auteur, boeken)` die een lijst met de titels van die auteur teruggeeft. Wat geeft `boeken_van("Eva Lind", boeken)`?
 

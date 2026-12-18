@@ -1,0 +1,18 @@
+{"les": "E1.8", "bestand": "werkblad.md", "soort": "woord", "was": "Bovenaan staat steeds het verzoek", "wordt": "Browser en server praten volgens de afspraak HTTP. Bovenaan ...", "waarom": "HTTP werd op het werkblad niet genoemd of uitgelegd"}
+{"les": "E1.8", "bestand": "werkblad.md", "soort": "woord", "was": "Elk verzoek duurt 50 ms.", "wordt": "50 milliseconden (ms)", "waarom": "ms niet eerder uitgelegd"}
+{"les": "E1.8", "bestand": "werkblad.md", "soort": "woord", "was": "Eén kopregel van het antwoord", "wordt": "(een regel als Content-Type: text/html)", "waarom": "kopregel zonder voorbeeld"}
+{"les": "E1.9", "bestand": "werkblad.md", "soort": "woord", "was": "Kies uit deze onderdelen.", "wordt": "Een database is een programma dat gegevens ordelijk bewaart. Kies ...", "waarom": "database komt pas in domein H"}
+{"les": "E1.9", "bestand": "slides.md", "soort": "woord", "was": "Alles uit E1 in één app", "wordt": "Alles uit de vorige lessen in één app", "waarom": "bare lescode"}
+{"les": "E1.9", "bestand": "slides.md", "soort": "woord", "was": "Welke les van E1 hielp het meest?", "wordt": "Welke eerdere les hielp het meest?", "waarom": "bare lescode"}
+{"les": "E1.9", "bestand": "slides.md", "soort": "opdracht", "was": "tien kaartjes", "wordt": "tien kaartjes van de docent", "waarom": "wie levert de kaartjes"}
+{"les": "E1.9", "bestand": "components/AppReis.vue", "soort": "woord", "was": "hop voor hop door", "wordt": "van router naar router door", "waarom": "hop is jargon"}
+{"les": "E2.1", "bestand": "werkblad.md", "soort": "woord", "was": "(bevat DDoS en SQL-injectie zonder uitleg)", "wordt": "zin eronder: wat DDoS en SQL-injectie zijn", "waarom": "vaktermen niet uitgelegd"}
+{"les": "E2.1", "bestand": "slides.md", "soort": "woord", "was": "wachtwoorden, hashes en meer", "wordt": "wachtwoorden veilig bewaren en meer", "waarom": "hash nog niet bekend"}
+{"les": "E2.2", "bestand": "werkblad.md", "soort": "woord", "was": "bedreiging uit E2.1", "wordt": "bedreiging uit de vorige les", "waarom": "bare lescode"}
+{"les": "E2.2", "bestand": "werkblad.md", "soort": "woord", "was": "(machtsnotatie zonder uitleg)", "wordt": "5^8 betekent 5 tot de macht 8", "waarom": "^ niet uitgelegd"}
+{"les": "E2.2", "bestand": "slides.md", "soort": "woord", "was": "(2^56 zonder uitleg)", "wordt": "2^56 betekent 2 tot de macht 56", "waarom": "^ niet uitgelegd"}
+{"les": "E2.3", "bestand": "werkblad.md", "soort": "woord", "was": "firewall zonder uitleg", "wordt": "Een firewall blokkeert ongewenste pakketjes.", "waarom": "firewall kwam niet eerder voor"}
+{"les": "E2.3", "bestand": "werkblad.md", "soort": "woord", "was": "Pak je huiswerk van E2.1 (opdracht 5)", "wordt": "Pak opdracht 5 van het werkblad van de vorige les", "waarom": "bare lescode"}
+{"les": "E2.3", "bestand": "werkblad.md", "soort": "woord", "was": "zes bedreigingen uit E2.1 (opdracht 5)", "wordt": "uit opdracht 5 van het werkblad van de vorige les", "waarom": "bare lescode"}
+{"les": "E2.3", "bestand": "werkblad.md", "soort": "woord", "was": "26^6 zonder uitleg", "wordt": "26^6 betekent 26 tot de macht 6", "waarom": "^ niet uitgelegd"}
+{"les": "E2.3", "bestand": "slides.md", "soort": "woord", "was": "Pak je huiswerk van E2.1 (opdracht 5) erbij.", "wordt": "Pak opdracht 5 van het werkblad van de vorige les erbij.", "waarom": "bare lescode"}

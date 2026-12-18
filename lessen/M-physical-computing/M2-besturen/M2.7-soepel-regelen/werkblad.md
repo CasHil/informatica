@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **De proportionele regelaar.** Het doel is 20 graden. De regelaar krijgt de meting en geeft een vermogen tussen 0 en 100 procent.
+> **De proportionele regelaar.** Het vermogen is evenredig met de afwijking. Het doel is 20 graden. De regelaar krijgt de meting en geeft een vermogen tussen 0 en 100 procent. **KP** is het aantal procent vermogen per graad afwijking.
 >
 > **afwijking = doel min meting** en **vermogen = KP maal afwijking**. Daarna begrens je: boven 100 wordt het 100, onder 0 wordt het 0.
 
@@ -24,7 +24,7 @@ KP is 40. Rij a is al ingevuld. Vul rij b tot en met e in.
 
 ## Opdracht 2: KP veranderen op de computer
 
-Open `materiaal/regelaar.py` in Thonny of een andere editor. Bovenaan staat `KP = 40`. Het programma tekent de kamer eerst met een aan/uit-regeling en daarna met jouw regelaar. Bij elk plaatje staan vier getallen.
+Je docent geeft je het bestand `regelaar.py`. Open het in Thonny of een andere editor. Bovenaan staat `KP = 40`. Het programma tekent de kamer eerst met een aan/uit-regeling en daarna met jouw regelaar. Bij elk plaatje staan vier getallen.
 
 **a.** Zet `KP` op 10, 100 en 400 en draai het programma telkens. Schrijf eerst op welke KP volgens jou de kleinste afwijking na 60 minuten geeft: ........ Draai dan en vul de tabel in met de getallen onder het tweede plaatje (na `--- proportioneel`).
 
@@ -77,7 +77,7 @@ Dit doe je op papier. De kamer verliest warmte aan buiten (10 graden). Om op tem
 
 ## Opdracht 4: de afwijking wegwerken (extra)
 
-Vervang in `regelaar.py` de functie `regel` door de code hieronder. Zet `geheugen` boven de functie. De regelaar telt nu elke minuut de afwijking op en onthoudt het totaal.
+Vervang in `regelaar.py` de functie `regel` door de code hieronder. Zet `geheugen` boven de functie. De regelaar telt nu elke minuut de afwijking op en onthoudt het totaal. Een `dict` (woordenboek) is een plek met een naam: hier `"som"`.
 
 ```python
 geheugen = {"som": 0}
@@ -101,7 +101,7 @@ def regel(meting):
 
 ## Opdracht 5: de kamer op de micro:bit (extra)
 
-Zet `materiaal/microbit_kamer.py` op de micro:bit, met Mu of de online editor. Zonder micro:bit kan het ook op de computer: zet `sim_microbit.py` in dezelfde map en draai het bestand. Je ziet dan het laatste beeld van de ledjes als tekst. De ledjes tonen de temperatuur; het zwakke rijtje in het midden is 20 graden. Met knop A en B verander je KP.
+Je docent geeft je `microbit_kamer.py` (en `sim_microbit.py`). Zet het op de micro:bit, met Mu of de online editor. Zonder micro:bit kan het ook op de computer: zet `sim_microbit.py` in dezelfde map en draai `microbit_kamer.py`. Je ziet dan het laatste beeld van de ledjes als tekst. De ledjes tonen de temperatuur; het zwakke rijtje in het midden is 20 graden. Met knop A en B verander je KP.
 
 **a.** Welke KP houdt het ledje na 60 minuten het dichtst bij het midden? ........
 

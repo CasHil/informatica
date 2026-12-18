@@ -151,7 +151,7 @@
     "component": "CodeSpoor",
     "slug": "afwijking-uitrekenen-in-python",
     "titel": "Afwijking uitrekenen in Python",
-    "intro": "De computer rekent de gemiddelde afwijking uit met een lus: per meting het verschil, zonder min bij het totaal optellen, en aan het eind delen door het aantal. Hier zijn het vier metingen. Klik op **Volgende** om de computer regel voor regel te volgen.",
+    "intro": "De computer rekent de gemiddelde afwijking uit met een lus: per meting het verschil, dat zonder plus of min bij het totaal komt, en aan het eind delen door het aantal. Hier zijn het vier metingen. Klik op **Volgende** om de computer regel voor regel te volgen.",
     "begrippen": [
       {
         "term": "Lijst en index",

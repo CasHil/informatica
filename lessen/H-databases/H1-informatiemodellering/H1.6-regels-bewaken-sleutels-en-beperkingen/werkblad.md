@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je bouwt de bieb van H1.5 opnieuw, nu met regels. Gebruik `bouw.py` van deze les: alleen die controleert verwijzingen. In dezelfde map staan `rijen.sql` en `bieb_zonder_regels.sql`.
+Je bouwt de bieb van de vorige les opnieuw, nu met regels. Je docent deelt `bouw.py`, `rijen.sql` en `bieb_zonder_regels.sql` uit. Zet ze in één map. Gebruik deze `bouw.py`: alleen die controleert verwijzingen.
 
-> **De drie regels van vandaag.** Je schrijft een regel achter het type van een kolom.
+> **De drie regels van vandaag.** Je schrijft een regel achter het type van een kolom. `NULL` betekent: leeg.
 >
 > | regel | wat hij doet | voorbeeld |
 > | --- | --- | --- |
@@ -14,7 +14,7 @@ Je bouwt de bieb van H1.5 opnieuw, nu met regels. Gebruik `bouw.py` van deze les
 
 ## Opdracht 1: wat accepteert de database?
 
-De database van H1.5 heeft geen regels, behalve de primaire sleutels.
+De database van de vorige les heeft geen regels, behalve de primaire sleutels. Je docent voert de opdrachten uit op het scherm.
 
 **a.** Voorspel bij elke opdracht of de database hem uitvoert of een fout geeft. Vul daarna in wat er echt gebeurt.
 
@@ -114,7 +114,7 @@ klassen: ........  leden: ........  boeken: ........  uitleningen: ........
 | `INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (11, 1, 1, NULL);` | | |
 | `INSERT INTO uitleningen (uitleen_id, lid_id, boek_id, datum) VALUES (10, 1, 1, '2026-11-09');` | | |
 
-**c.** Typ `DELETE FROM boeken WHERE boek_id = 1;`. Wat gebeurt er? Leg uit waarom.
+**c.** `DELETE` gooit rijen weg. Typ `DELETE FROM boeken WHERE boek_id = 1;`. Wat gebeurt er? Leg uit waarom.
 
 .........................................................................................................
 
@@ -140,7 +140,7 @@ klassen: ........  leden: ........  boeken: ........  uitleningen: ........
 
 .........................................................................................................
 
-**e.** Met `CHECK (datum LIKE '____-__-__')` achter een kolom moet een datum eruitzien als `2026-11-09`. Maak een tabel met zo'n kolom en voeg de datum `gisteren` toe. Welke melding krijg je?
+**e.** Met `CHECK (datum LIKE '____-__-__')` achter een kolom moet een datum eruitzien als `2026-11-09` (elke `_` is één teken). Maak een tabel met zo'n kolom en voeg de datum `gisteren` toe. Welke melding krijg je?
 
 .........................................................................................................
 
@@ -150,7 +150,7 @@ klassen: ........  leden: ........  boeken: ........  uitleningen: ........
 
 ## Opdracht 7: bouw de ticketsite met regels
 
-Bouw de tabellen `concerten(concert, datum)`, `bezoekers(bezoeker, adres)` en `kaartjes(kaart, bezoeker, concert)` uit H1.4, met de regels die erbij horen. Typ eerst `nieuw`.
+Bouw de tabellen `concerten(concert, datum)`, `bezoekers(bezoeker, adres)` en `kaartjes(kaart, bezoeker, concert)` uit de vorige lessen, met de regels die erbij horen. Typ eerst `nieuw`.
 
 **a.** Schrijf de drie `CREATE TABLE`-opdrachten, in de goede volgorde.
 

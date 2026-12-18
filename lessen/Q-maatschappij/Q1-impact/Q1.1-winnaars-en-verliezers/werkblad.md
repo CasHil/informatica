@@ -4,9 +4,9 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: bekijk de routeapp in de Lindewijk
 
-Tien bestuurders rijden elke ochtend dezelfde kant op. Een routeapp wijst wie de app heeft de snelste route: over de hoofdweg of door de woonstraat.
+Tien bestuurders rijden elke ochtend dezelfde kant op. Een routeapp wijst de snelste route aan: over de hoofdweg of door de woonstraat.
 
-**a.** Een paar bestuurders krijgen de app. Wat gebeurt er? Schrijf je letter van slide 5 op: ........ (A, B, C of D)
+**a.** Een paar bestuurders krijgen de app. Wat gebeurt er? Schrijf de letter op die je bij de voorspelvraag koos: ........ (A, B, C of D)
 
 **b.** Vul de tabel in terwijl je de simulatie bekijkt. De tijden zijn in minuten.
 
@@ -27,7 +27,7 @@ Bewoners van de woonstraat: ....................................................
 
 ## Opdracht 2: zoek winnaars en verliezers bij een deelstep (samen)
 
-Een bedrijf zet deelsteps bij het station. Je pakt er een met een app en zet hem neer waar je wilt.
+Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je pakt er een met een app en zet hem neer waar je wilt.
 
 > **De vier vragen.** 1 Wie gebruikt het? 2 Wie gebruikt het niet, maar merkt het wel? 3 Wat was niet de bedoeling? 4 Wat is de keten?
 
@@ -99,7 +99,7 @@ Een school zet een groepschat op voor de hele klas, zodat huiswerk snel wordt ge
 
 ...........................................................................................
 
-**d.** Het model neemt aan dat alle bestuurders met de app de snelste route kiezen. Noem een aanname die in het echt kan afwijken. Wat doet dat met de uitkomst?
+**d.** Het model neemt aan dat alle bestuurders met de app de snelste route kiezen. Noem een aanname (iets wat je als waar neemt) die in het echt kan afwijken. Wat doet dat met de uitkomst?
 
 ...........................................................................................
 

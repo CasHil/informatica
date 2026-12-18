@@ -68,7 +68,7 @@ Een parkeergarage heeft een slagboom met twee sensoren. Sensor A kijkt vóór de
 
 ## Opdracht 3: van code naar diagram
 
-Een alarm op de micro:bit. Het display toont `.` (rustig), `I` (ingeschakeld) of `!` (alarm).
+Een alarm op de micro:bit. Het display toont `.` (rustig), `I` (ingeschakeld) of `!` (alarm). `button_a.was_pressed()` is `True` als knop A is ingedrukt sinds de vorige keer dat je het vroeg.
 
 ```python
 toestand = "rustig"
@@ -105,7 +105,7 @@ while True:
 
 ## Opdracht 4: het voetgangerslicht in Python
 
-Hiervoor heb je een computer nodig. Zet `sim_microbit.py` en `oversteek.py` in één map, open `oversteek.py` en start het. In de simulatie drukt iemand op de knop na 3, 7, 11 en 15 seconden.
+Hiervoor heb je een computer nodig. Je docent geeft je `sim_microbit.py` en `oversteek.py`. Zet ze in één map, open `oversteek.py` en start het. In de simulatie drukt iemand op de knop na 3, 7, 11 en 15 seconden.
 
 **a.** Schrijf op wanneer het display verandert, en wat het dan toont.
 

@@ -127,7 +127,7 @@ clicks: 3
 
 - Naspelen: een recursieve functie, met kaders
 - Aanwijzen: basisgeval en recursieve stap
-- Beargumenteren: lus of recursie
+- Kiezen: lus of recursie, en waarom
 
 </Stagger>
 

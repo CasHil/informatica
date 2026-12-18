@@ -2,11 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt met de machine uit E1.3: een accumulator A, een teller en nu twintig cellen (0 tot en met 19). De instructiekaart staat op de achterkant.
+Je werkt met de machine van de vorige lessen: een accumulator A, een teller en nu twintig cellen (0 tot en met 19). De instructiekaart staat achteraan dit werkblad. De **instructieset** is de lijst van alle instructies die de machine kent.
 
 ## Opdracht 1: wat betekent elk getal?
 
-Werk samen met je buur. In het geheugen staan geen woorden, alleen getallen. Hier staat het programma uit E1.3 (7 + 5 − 3) in woorden en als getal. Cel 8, 9 en 10 bevatten 7, 5 en 3.
+Werk samen met je buur. In het geheugen staan geen woorden, alleen getallen. Hier staat het programma van die machine (7 + 5 − 3) in woorden en als getal. Cel 8, 9 en 10 bevatten 7, 5 en 3.
 
 | cel | in woorden | als getal |
 | --- | --- | --- |
@@ -68,6 +68,8 @@ In het geheugen staat: cel 0 is 110, cel 1 is 211, cel 2 is 707, cel 3 is 412, c
 **c.** Cel 11 bevat nu 6 in plaats van 4. Wat komt er dan op het scherm? Reken het uit zonder de tabel opnieuw te maken. ..........
 
 ## Opdracht 4: maak 5 × x zonder `MAAL`
+
+`MAAL` zou vermenigvuldigen. Deze machine heeft die instructie niet.
 
 > **Uit de les: 3 × x** (x in cel 10, antwoord in cel 11): `LAAD 10`, `TEL 10`, `TEL 10`, `BEWAAR 11`, `TOON 11`, `STOP`.
 

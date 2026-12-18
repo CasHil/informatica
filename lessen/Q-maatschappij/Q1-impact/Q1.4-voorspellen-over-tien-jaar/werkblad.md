@@ -50,7 +50,7 @@ Kies een techniek:
 **a.** Schrijf of teken een keten: de techniek, een eerste gevolg en minstens twee vervolggevolgen. Zet bij elk gevolg een label.
 
 - Havo: één keten. Schrijf bij elk vervolggevolg een aanname.
-- Vwo: twee takken, elk met een eigen eerste gevolg en een vervolggevolg. Schrijf bij elk gevolg een aanname.
+- Vwo: twee takken (twee aparte ketens vanaf dezelfde techniek), elk met een eigen eerste gevolg en een vervolggevolg. Schrijf bij elk gevolg een aanname.
 
 **b.** Schrijf een signaal bij je keten. ................................................................
 

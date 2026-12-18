@@ -122,7 +122,7 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 
 ## Opdracht 4: uitvoeren en controleren
 
-Start `vraag.py` (of het programma in de browser met `schooldb.sql`).
+Start `vraag.py` (of het programma in de browser met `schooldb.sql`), zoals je docent liet zien.
 
 **a.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet, en wat had je anders moeten lezen?
 
@@ -161,7 +161,7 @@ Start `vraag.py` (of het programma in de browser met `schooldb.sql`).
 
 ## Opdracht 7: groeperen in Python
 
-Zet `schooldata.py` en `schooldb.sql` in dezelfde map. In D1.16 telde je met een dictionary.
+Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map. Je hebt eerder met een dictionary geteld.
 
 ```python
 from schooldata import lees_tabel

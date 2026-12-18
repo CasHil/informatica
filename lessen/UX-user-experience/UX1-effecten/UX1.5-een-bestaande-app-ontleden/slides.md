@@ -188,6 +188,8 @@ clicks: 4
 
 # We verwachten dit, maar weten het nog niet
 
+Een meetteken is iets wat je kunt tellen om je verwachting te controleren.
+
 <Keten :rijen="[
   { naam: 'Keuze', tekst: 'Het hartje toont 12.480.' },
   { naam: 'Effect', tekst: 'Ik verwacht dat je door de teller langer blijft kijken.', soort: 'voelen' },

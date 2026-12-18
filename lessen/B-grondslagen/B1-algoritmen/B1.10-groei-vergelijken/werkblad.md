@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo vergelijk je groei.** Reken met een computer die 1 miljard (10⁹) stappen per seconde doet; een rekenmachine mag. **Exponentieel** is 2ⁿ: groeit n met 1, dan verdubbelt het aantal stappen. **Polynomiaal** is een macht van n (n, n², n³, ...). In **O-notatie** houd je de grootste term en laat je de vaste factor weg: 3n² + 5n + 20 is O(n²).
+> **Zo vergelijk je groei.** Reken met een computer die 1 miljard (10⁹) stappen per seconde doet; een rekenmachine mag. **Exponentieel** is 2ⁿ: groeit n met 1, dan verdubbelt het aantal stappen. **Polynomiaal** is een macht van n (n, n², n³, ...). In **O-notatie** houd je de grootste term (het grootste deel van de som) en laat je de vaste factor weg: 3n² + 5n + 20 is O(n²).
 
 ## Opdracht 1: schrijf in O-notatie
 
@@ -67,7 +67,7 @@ Naam: ............................................  Klas: ..............
 
 **d.** Is n² ook O(n)? Leg uit waarom.
 
-**e.** Binair zoeken is ook O(n). Waarom zeggen we toch O(log n)?
+**e.** Binair zoeken is ook O(n). Waarom zeggen we toch O(log n), de klasse van binair zoeken (log n: hoe vaak je n kunt halveren)?
 
 ## Opdracht 5: wie wint uiteindelijk? (verdieping)
 

@@ -405,7 +405,7 @@ Opdracht 2 is voor vwo huiswerk.
 
 # Laat zien wat je meeneemt
 
-1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik doet niets. De lamp begint uit.
+1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik (een tweede soort invoer) doet niets. De lamp begint uit.
 2. Hoeveel overgangen heeft een automaat met vier toestanden en drie symbolen?
 3. Hoe weet je waar een automaat begint?
 

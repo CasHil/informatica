@@ -146,23 +146,23 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Hier bedien je zelf een slot met de toestanden **leeg**, **half** en **open**, met de knoppen **A** en **B**. Elke druk is één stap; de gele cirkel laat zien waar het slot nu zit. Met **Terug** en **Opnieuw** begin je opnieuw.",
+    "intro": "Hier bedien je zelf de kluis met de toestanden **leeg**, **half** en **open**, met de knoppen **A** en **B**. Elke druk is één stap; de gele cirkel laat zien waar de kluis nu zit. Met **Terug** ga je een stap terug, met **Opnieuw** begin je opnieuw.",
     "opdrachten": [
       {
-        "vraag": "Druk achter elkaar op B, B, A. In welke toestand zit het slot?",
-        "antwoord": "In half. B in leeg doet niets (het slot blijft leeg), en A brengt het naar half."
+        "vraag": "Druk achter elkaar op B, B, A. In welke toestand zit de kluis?",
+        "antwoord": "In half. B in leeg doet niets (de kluis blijft leeg), en A brengt het naar half."
       },
       {
-        "vraag": "Klik op **Opnieuw** en druk op A, A. In welke toestand zit het slot nu? Vergelijk met de vorige opdracht.",
-        "antwoord": "Ook in half. Het slot zit in dezelfde toestand, al kwam je er op een andere manier."
+        "vraag": "Klik op **Opnieuw** en druk op A, A. In welke toestand zit de kluis nu? Vergelijk met de vorige opdracht.",
+        "antwoord": "Ook in half. De kluis zit in dezelfde toestand, al kwam je er op een andere manier."
       },
       {
         "vraag": "Druk nu vanuit beide manieren (B, B, A en A, A) op B. Wat gebeurt er?",
-        "antwoord": "Het slot gaat open, allebei de keren. Dezelfde toestand betekent dezelfde toekomst, ongeacht hoe je er kwam."
+        "antwoord": "De kluis gaat open, allebei de keren. Dezelfde toestand betekent dezelfde toekomst, ongeacht hoe je er kwam."
       },
       {
-        "vraag": "Wat is de kortste invoer die het slot opent? En wat gebeurt er als het slot open is en je op A of B drukt?",
-        "antwoord": "A, B. Als het slot open is, blijft het open: elke volgende knop doet niets meer."
+        "vraag": "Wat is de kortste invoer die de kluis opent? En wat gebeurt er als de kluis open is en je op A of B drukt?",
+        "antwoord": "A, B. Als de kluis open is, blijft het open: elke volgende knop doet niets meer."
       }
     ],
     "kern": "Twee verschillende invoeren die in dezelfde toestand eindigen, hebben dezelfde toekomst. De toestand vat samen wat uit het verleden nog nodig is."

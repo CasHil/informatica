@@ -22,7 +22,7 @@ clicks: 1
 
 # Een app maakt de Nee-knop piepklein
 
-Uit F3.3. Welke vraag zakt? Schrijf de letter op je wisbordje.
+Drie vragen uit de les over ethiek. Welke zakt? Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Is het nodig voor het doel?', 'Kan ik nee zeggen zonder nadeel?', 'Kan het minder ingrijpend?', 'Geen van de drie']" :goed="1" />
 
@@ -183,7 +183,7 @@ clicks: 3
 
 <div v-click="3" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Toets 3, de uitweg, ken je al uit F3.3 en UX1.4: is nee zeggen even makkelijk?
+Toets 3, de uitweg, ken je al uit eerdere lessen: is nee zeggen even makkelijk?
 
 </div>
 
@@ -335,7 +335,7 @@ layout: end
 
 # Levert het eerlijke ontwerp ook iets op?
 
-Volgende les: UX2.1, en later UX2.6
+Volgende les: voor wie ontwerp je? Later: effecten meten
 
 <!--
 AFSLUITING (0:50). Vooruitblik. Het eerlijke Fitrun heeft misschien minder abonnees. Hoe meet je wat een ontwerp echt oplevert? Daar gaat UX2.6 (Effecten meten, ook voor vwo) over. UX2.6 begint met het Fitrun-voorbeeld van vandaag. De volgende les in de rij is UX2.1 voor hv; het meten staat in UX2.6.

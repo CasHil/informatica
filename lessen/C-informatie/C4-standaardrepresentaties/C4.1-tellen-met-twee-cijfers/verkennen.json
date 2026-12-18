@@ -247,7 +247,7 @@
         "antwoord": "44. De echte som is 300, maar een byte houdt maar tot 255 vast. De 1 voor de 256 valt weg, en 300 − 256 = 44."
       },
       {
-        "vraag": "Hoe zie je van tevoren of twee getallen overloop geven bij een byte?",
+        "vraag": "Hoe zie je van tevoren of de som niet meer in een byte past (overloop)?",
         "antwoord": "Als hun som groter is dan 255. Dan komt er na de linkse kolom nog een overdracht over, en daar is geen plek voor."
       }
     ],

@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat is een scenario?
 
-Uit UX2.1. Schrijf de letter op je wisbordje.
+Dit hadden we vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een kort verhaal over wat de persona wil doen', 'Een lijst met functies van de app', 'Een schets van het beginscherm', 'De uitslag van een test']" :goed="0" />
 
@@ -223,7 +223,7 @@ Ik ga pas door als ongeveer 80% stap 3 goed heeft.
 
 # Maak de reis van jullie eigen persona
 
-- Havo: 2, 3, 4a. Vwo: ook 4b
+- Havo: opdracht 2, 3, 4a. Vwo: ook 4b
 - Tweetal, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 5

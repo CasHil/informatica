@@ -21,7 +21,7 @@
     "opdrachten": [
       {
         "vraag": "Kies tien keer **100%**. Waar eindigt de lijn?",
-        "antwoord": "Op ongeveer 27 graden, ver boven het doel. De verwarming reageert traag en stoot door. De gemiddelde afwijking in de laatste 15 minuten is bijna 4 graden."
+        "antwoord": "Op ongeveer 27 graden, ver boven het doel. De verwarming reageert traag en stoot door. De gemiddelde afwijking (hoe ver je gemiddeld van 20 zit) in de laatste 15 minuten is bijna 4 graden."
       },
       {
         "vraag": "Begin met 100% en ga lager zodra je dicht bij 20 komt. Blijf je nu dichter bij het doel?",

@@ -23,7 +23,7 @@ clicks: 1
 
 # Hoe heet de reden die een bedrijf nodig heeft?
 
-Uit F3.2. Schrijf de letter op je wisbordje.
+Uit de vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Toestemming', 'Rectificatie', 'Grondslag', 'Profiel']" :goed="2" />
 
@@ -41,7 +41,7 @@ layout: statement
 
 # Het Lindehof wil een slimme deur
 
-Ik laat vijf stappen zien. Na elke stap schrijf je J of N.
+Het Lindehof is een school. Ik laat vijf stappen zien. Na elke stap schrijf je J of N.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Werkvorm: bij elke stap schrijf je J (doe ik mee) of N (hier stop ik) op werkblad opdracht 1a. Eerst schrijven, dan op mijn teken tegelijk omhoog.
@@ -104,6 +104,8 @@ clicks: 4
 ---
 
 # Wie wil wat? En waarom?
+
+Een belanghebbende wint of levert iets in. Een waarde is wat die belangrijk vindt.
 
 <div class="wi">
 
@@ -282,6 +284,8 @@ clicks: 3
 ---
 
 # Wie ICT-werk doet, heeft ook een beroepscode
+
+Een beroepscode zijn de regels van je vak.
 
 <Stagger :at="1">
 

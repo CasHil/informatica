@@ -190,7 +190,7 @@ feest()
 print("Buiten:", leeftijd)`
 const stappenA = [
   { regel: 1, zeg: 'def: ik onthoud de naam feest. Ik voer het blok niet uit.' },
-  { regel: 5, vars: { leeftijd: 15 }, zeg: 'Een vakje leeftijd bij het hoofdprogramma. Er gaat 15 in.' },
+  { regel: 5, vars: { leeftijd: 15 }, zeg: 'Het hoofdprogramma zijn de regels buiten de def. Daar maak ik een vakje leeftijd. Er gaat 15 in.' },
   { regel: 6, roep: 'feest()', zeg: 'Een aanroep. Bladwijzer bij regel 6. De functie krijgt een eigen kader voor zijn vakjes. Het is nog leeg.' },
   { regel: 2, vars: { leeftijd: 16 }, zeg: 'Een toekenning in de functie: het vakje komt in het kader. Het vakje van het hoofdprogramma blijft 15.' },
   { regel: 3, uit: 'Binnen: 16', zeg: 'Welke leeftijd? De functie kijkt eerst in zijn eigen kader. Daar zit 16.' },

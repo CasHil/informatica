@@ -126,7 +126,7 @@ Valt het tegen, dan ga ik terug naar slide 3 en laat ik C zien. Daarna lopen we 
 
 # Dit lever je in
 
-- Het dossier uit O3.2, afgerond
+- Het dossier van vorige les, afgerond
 - Een onderbouwing van elke keuze
 - Een terugblik van een alinea
 - Je logboek, ingevuld

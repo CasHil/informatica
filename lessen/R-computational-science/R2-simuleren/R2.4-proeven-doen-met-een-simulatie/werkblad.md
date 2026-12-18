@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt met het epidemiemodel van R2.1: 100 mensen, elke persoon is **V** (vatbaar), **B** (besmet) of **H** (hersteld of gevaccineerd, dus immuun). Eén persoon begint besmet. Een besmette persoon ontmoet elke dag `contacten` willekeurige mensen; een vatbare wordt dan besmet met kans `kans`. Elke besmette persoon herstelt per dag met kans `herstel`. Een gevaccineerde begint als H.
+Je werkt met het epidemiemodel uit les R2.1 (een ziekte die zich door een groep verspreidt): 100 mensen, elke persoon is **V** (vatbaar), **B** (besmet) of **H** (hersteld of gevaccineerd, dus immuun). Eén persoon begint besmet. Een besmette persoon ontmoet elke dag `contacten` willekeurige mensen; een vatbare wordt dan besmet met kans `kans`. Elke besmette persoon herstelt per dag met kans `herstel`. Een gevaccineerde begint als H.
 
-Het bestand `epidemie.py` heeft een functie `proef`, die het model vaak draait:
+Het bestand `epidemie.py` krijg je van je docent. Het heeft een functie `proef`, die het model vaak draait (`herhalingen` is het aantal runs):
 
 ```python
 gemiddelde, kleinste, grootste, op_gang = proef(gevaccineerd, herhalingen=100,
@@ -82,7 +82,7 @@ for seed in [1, 2, 3, 4, 5, 6]:
     print(seed, round(proef(40, 5, seed=seed)[0], 1))
 ```
 
-Dit draait zes keer dezelfde proef van 5 runs, met 40 gevaccineerden, elke keer met een andere seed.
+Dit draait zes keer dezelfde proef van 5 runs, met 40 gevaccineerden, elke keer met een andere seed. De `[0]` pakt het eerste getal van het antwoord: het gemiddelde.
 
 **a.** Draai het. Verander daarna de `5` in `100` en daarna in `500`. Schrijf telkens de laagste en de hoogste van de zes uitkomsten op.
 
@@ -106,7 +106,7 @@ Vanaf hoeveel gevaccineerden komt de epidemie in hoogstens 1 op de 20 runs (5 pr
 | --- | --- | --- | --- | --- |
 | **op gang (van 400 runs)** | | | | |
 
-**c.** Probeer een waarde tussen de twee waarden waar de 5 procent wordt bereikt. Zet die in de laatste kolom.
+**c.** De 5 procent wordt bereikt tussen twee van die drie waarden. Probeer een waarde daartussen en zet die in de laatste kolom.
 
 **d.** Schrijf een conclusie met de drie delen.
 

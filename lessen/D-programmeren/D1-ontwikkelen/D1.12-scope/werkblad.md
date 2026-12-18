@@ -55,7 +55,7 @@ print(score)
 >
 > - Bij elke aanroep krijgt een functie een **eigen kader** met vakjes. Als de functie klaar is, verdwijnt het kader.
 > - Een vakje in zo'n kader heet een **lokale variabele**. Ook een parameter is een lokale variabele.
-> - Een vakje van het hoofdprogramma heet een **globale variabele**.
+> - Het **hoofdprogramma** zijn de regels die niet in een `def` staan. Een vakje daarvan heet een **globale variabele**.
 > - Een functie krijgt haar gegevens **via de parameters** en geeft haar uitkomst terug **met return**.
 >
 > ```python

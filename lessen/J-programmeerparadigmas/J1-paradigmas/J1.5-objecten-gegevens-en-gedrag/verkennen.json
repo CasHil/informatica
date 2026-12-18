@@ -351,7 +351,7 @@
       },
       {
         "term": "return",
-        "uitleg": "Het commando waarmee een functie een uitkomst teruggeeft aan de plek waar hij werd aangeroepen."
+        "uitleg": "Het woord waarmee een functie een uitkomst teruggeeft aan de plek waar hij werd aangeroepen."
       }
     ],
     "intro": "De methode `opnemen` kijkt naar het saldo van het object en beslist zelf of een opname mag. Ze geeft **True** terug als het lukt en **False** als het niet mag. Klik op **Volgende** en let op de kaart en op wat de methode teruggeeft.",

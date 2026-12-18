@@ -1,0 +1,26 @@
+{"les": "K3.2", "bestand": "werkblad.md", "soort": "sprong", "was": "Zet machine.py in dezelfde map", "wordt": "Je docent geeft je het bestand machine.py; ... woordenboek (celnummer: getal)", "waarom": "bestand moet ergens vandaan komen; woordenboek-vorm uitgelegd"}
+{"les": "K3.2", "bestand": "slides.md", "soort": "wisselend", "was": "aantal popcorns", "wordt": "aantal porties popcorn", "waarom": "werkblad zegt porties popcorn"}
+{"les": "K3.3", "bestand": "werkblad.md", "soort": "woord", "was": "de machine van K3.1 en K3.2", "wordt": "dezelfde machine als in de vorige lessen", "waarom": "bare lescodes"}
+{"les": "K3.3", "bestand": "werkblad.md", "soort": "woord", "was": "de machine van K3.2 met SPRING0 erbij", "wordt": "de machine van vorige les, met SPRING0 erbij", "waarom": "bare lescode"}
+{"les": "K3.3", "bestand": "werkblad.md", "soort": "zin", "was": "A verandert niet.", "wordt": "A verandert niet. Let op: SPRING 0 (met spatie) springt altijd naar cel 0; SPRING0 (zonder spatie) is de nieuwe instructie.", "waarom": "SPRING 0 en SPRING0 lijken op elkaar en komen allebei in het programma voor"}
+{"les": "K4.1", "bestand": "slides.md", "soort": "woord", "was": "(K4.1) (K4.2) (K4.3) in de overzichtsslide", "wordt": "Vandaag / Volgende les / Vwo extra", "waarom": "bare lescodes"}
+{"les": "K4.1", "bestand": "werkblad.md", "soort": "woord", "was": "In K3.1 bouwde je", "wordt": "In een eerdere les bouwde je", "waarom": "bare lescode"}
+{"les": "K4.1", "bestand": "werkblad.md", "soort": "woord", "was": "Een chip met MAAL doet het in drie", "wordt": "Een chip met MAAL (A wordt A × de inhoud van een cel) doet het in drie", "waarom": "MAAL staat niet op de kaart; uitleg bij eerste gebruik"}
+{"les": "K4.1", "bestand": "werkblad.md", "soort": "woord", "was": "elke instructie één klokslag kost", "wordt": "één slag van de klok", "waarom": "klokslag pas in K4.3 uitgelegd"}
+{"les": "K4.1", "bestand": "werkblad.md", "soort": "woord", "was": "feitenkaart met ARM, x86, MHz", "wordt": "ARM en x86 zijn namen van instructiesets. 1 MHz is een miljoen slagen per seconde.", "waarom": "afkortingen niet eerder uitgelegd"}
+{"les": "K4.1", "bestand": "slides.md", "soort": "woord", "was": "Kies kernen en kloksnelheid.", "wordt": "Een kern is een processor op de chip. Kies kernen en kloksnelheid.", "waarom": "kern wordt alleen in de notities uitgelegd"}
+{"les": "K4.1", "bestand": "slides.md", "soort": "zin", "was": "Chip met MAAL (de 5 staat in cel 14)", "wordt": "Chip met MAAL (A maal cel 14; daar staat de 5)", "waarom": "MAAL in één zin uitgelegd op de slide"}
+{"les": "K4.2", "bestand": "werkblad.md", "soort": "woord", "was": "de regels van K1", "wordt": "de regels voor formules vereenvoudigen", "waarom": "bare lescode"}
+{"les": "K4.2", "bestand": "werkblad.md", "soort": "woord", "was": "oefenmachine met machine.py", "wordt": "Je docent geeft je machine.py: ...", "waarom": "bestand moet uitgedeeld worden"}
+{"les": "K4.2", "bestand": "werkblad.md", "soort": "woord", "was": "één klokslag", "wordt": "één slag van de klok", "waarom": "klokslag pas in K4.3"}
+{"les": "K4.2", "bestand": "werkblad.md", "soort": "woord", "was": "opcode 10 zoals in K3.1", "wordt": "opcode 10", "waarom": "bare lescode"}
+{"les": "K4.2", "bestand": "werkblad.md", "soort": "woord", "was": "feitenkaart van K4.1 (microcontroller, ...)", "wordt": "feitenkaart van vorige les (...). Een microcontroller is een heel kleine chip, zoals in een thermostaat.", "waarom": "bare lescode; microcontroller niet uitgelegd"}
+{"les": "K4.2", "bestand": "werkblad.md", "soort": "waarom", "was": "vóór mijlpaal 1", "wordt": "vóór mijlpaal 1 (zie \"De mijlpalen\")", "waarom": "mijlpaal wordt pas lager uitgelegd"}
+{"les": "K4.3", "bestand": "werkblad.md", "soort": "woord", "was": "Dit is het programma uit K3.3.", "wordt": "Dit is het productprogramma met de lus, uit de les over sprongen en lussen.", "waarom": "bare lescode"}
+{"les": "K4.3", "bestand": "werkblad.md", "soort": "woord", "was": "genomen sprongen (niet uitgelegd)", "wordt": "Een genomen sprong is een sprong waarbij de machine echt naar een andere cel gaat.", "waarom": "genomen sprong is jargon"}
+{"les": "K4.3", "bestand": "werkblad.md", "soort": "opdracht", "was": "Schrijf elke sprong op die de machine bij 4 keer 2 neemt.", "wordt": "... (van welke cel naar welke cel).", "waarom": "vorm van het antwoord onduidelijk"}
+{"les": "K4.3", "bestand": "werkblad.md", "soort": "woord", "was": "P = 8 min 3", "wordt": "P = 8 − 3", "waarom": "min leest als bijwoord/Engels"}
+{"les": "K4.3", "bestand": "werkblad.md", "soort": "sprong", "was": "list(range(8)) * 3 + [0, 1, 8]", "wordt": "... (* 3 herhaalt de lijst 0 tot en met 7 drie keer)", "waarom": "lijst vermenigvuldigen is nieuw"}
+{"les": "K4.3", "bestand": "slides.md", "soort": "woord", "was": "Samen: 4 keer 2 uit K3.3", "wordt": "Samen: de lus die 4 keer 2 uitrekent", "waarom": "bare lescode in kop"}
+{"les": "K4.3", "bestand": "slides.md", "soort": "woord", "was": "7 keer 3 uit K3.3", "wordt": "Dezelfde lus voor 7 keer 3", "waarom": "bare lescode in kop"}
+{"les": "K4.3", "bestand": "slides.md", "soort": "zin", "was": "SPRING 0 twee keer genomen, SPRING0 8 een keer", "wordt": "De sprong terug (SPRING 0) twee keer, de sprong naar STOP (SPRING0 8) een keer", "waarom": "SPRING 0 en SPRING0 lijken op elkaar"}

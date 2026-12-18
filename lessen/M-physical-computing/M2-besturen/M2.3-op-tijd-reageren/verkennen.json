@@ -42,7 +42,7 @@
     "component": "Budget",
     "slug": "deadline-en-sleep",
     "titel": "Deadline en sleep",
-    "intro": "Een auto mag hoogstens 3500 ms wachten. Die tijd verdeel je over de boom die opengaat en de sleep tot het programma weer kijkt. Reken met het slechtste geval: de auto komt net na een blik aan. Ga met **Volgende** door de stappen.",
+    "intro": "Een auto mag hoogstens 3500 ms wachten. Die tijd verdeel je over de boom die opengaat en de sleep tot het programma weer kijkt. Reken met het slechtste geval: de auto komt net na een keer kijken aan. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Deadline",

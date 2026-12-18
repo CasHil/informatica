@@ -20,6 +20,8 @@ def dag(toestand):
     return nieuw
 ```
 
+`random.randrange(AANTAL)` geeft een willekeurig nummer van 0 tot en met `AANTAL` − 1: de persoon die iemand ontmoet.
+
 ## Opdracht 1: één dag met de hand
 
 Zes mensen, nummer 0 tot en met 5. Elke besmette persoon ontmoet maar **één** persoon per dag. `KANS = 0.4` en `HERSTEL = 0.25`.
@@ -47,7 +49,7 @@ Eerst is persoon 1 aan de beurt, dan persoon 4. Persoon 1 ontmoet persoon 3. Per
 
 ## Opdracht 2: tien runs
 
-Open `epidemie.py` (bijvoorbeeld in Thonny) en draai het. Het programma draait het model met seed 1 tot en met 10. Per seed print het drie getallen: de seed, de piek (het hoogste aantal besmette mensen op één dag) en hoeveel mensen ziek zijn geweest.
+Open `epidemie.py` (dat bestand krijg je van je docent; bijvoorbeeld in Thonny) en draai het. Het programma draait het model tien keer, met seed 1 tot en met 10. Eén keer het model draaien heet een **run**. Per seed print het drie getallen: de seed, de piek (het hoogste aantal besmette mensen op één dag) en hoeveel mensen ziek zijn geweest.
 
 De epidemie komt **niet op gang** als minder dan 10 mensen ziek zijn geweest.
 
@@ -101,7 +103,7 @@ Je verandert `CONTACTEN = 4` in `CONTACTEN = 2`.
 
 ## Opdracht 4: een getal dat voorspelt (vwo)
 
-> **R₀.** Een besmette persoon is gemiddeld `1 / HERSTEL` dagen besmet: bij `HERSTEL = 0.2` is dat 5 dagen. Elke dag besmet hij gemiddeld `CONTACTEN × KANS` mensen, zolang bijna iedereen nog gezond is. Samen geeft dat het gemiddelde aantal mensen dat één besmette persoon besmet: R₀ = CONTACTEN × KANS × (1 / HERSTEL).
+> **R₀.** Een besmette persoon is gemiddeld `1 / HERSTEL` dagen besmet: bij `HERSTEL = 0.2` is dat 5 dagen. Elke dag besmet hij gemiddeld `CONTACTEN × KANS` mensen, zolang bijna iedereen nog gezond is. Samen geeft dat het gemiddelde aantal mensen dat één besmette persoon besmet: R₀ = CONTACTEN × KANS × (1 / HERSTEL). Is R₀ kleiner dan 1, dan besmet een zieke gemiddeld minder dan één ander.
 
 **a.** Bereken R₀.
 

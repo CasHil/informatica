@@ -40,7 +40,7 @@ Heeft minder dan 80% het goed, teken dan de drie lagen op het bord en laat de kl
 
 - Vandaag: wat kan er misgaan, en waar
 - Daarna: versleuteling tegen meekijken
-- Dan: wachtwoorden, hashes en meer
+- Dan: wachtwoorden veilig bewaren en meer
 - Elke maatregel hoort bij een gevaar
 
 <!--

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een while-lus.** De computer stelt de vraag van de voorwaarde vóór elke ronde, ook vóór de eerste. Na het blok springt hij terug naar de vraag.
+> **Zo werkt een while-lus.** Een lus herhaalt een blok; elke keer dat het blok draait, heet een ronde. Een lus die telt, met een start, een voorwaarde en een stap, heet een tellus. De computer stelt de vraag van de voorwaarde vóór elke ronde, ook vóór de eerste. Na het blok springt hij terug naar de vraag.
 
 ```python
 teller = 3              # start

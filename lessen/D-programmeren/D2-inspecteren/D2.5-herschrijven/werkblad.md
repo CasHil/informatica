@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **Zo herschrijf je.** Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde.
 >
-> 1. **Het vangnet.** Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
+> 1. **Het vangnet.** Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
 > 2. **Eén kleine stap.** Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen.
 > 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw.
 > 4. **Tests verander je niet.** Moet er een test veranderen, dan is het geen herschrijven maar een wens.
@@ -91,11 +91,11 @@ Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro.
 
 ............................................................................................
 
-**b.** Noor veranderde twee regels, en alle tests slaagden. Welke regel vergat ze? En waarom merkte geen test het?
+**b.** Noor veranderde regel 5 en regel 35, en alle tests slaagden. Welke regel vergat ze? En waarom merkte geen test het?
 
 ............................................................................................
 
-**c.** Daan veranderde vier regels. Welke regel had hij moeten laten staan, en waarom?
+**c.** Daan veranderde regel 5, 26, 32 en 35. Welke regel had hij moeten laten staan, en waarom?
 
 ............................................................................................
 
@@ -122,7 +122,7 @@ Regel 7: ............................................................
 
 Regel 37: ...........................................................
 
-**d.** Vul stap 2 tot en met 4 in, in de goede volgorde. Schrijf achter elke stap "alle tests".
+**d.** Vul stap 2 tot en met 4 in. Elke stap is één verandering, daarna voer je alle tests uit.
 
 | | stap |
 | --- | --- |
@@ -187,7 +187,7 @@ Je werkt verder in je kopie. Na elke stap: alle tests.
 
 **d.** (vwo) Maak de constanten voor de kindergrens, de seniorengrens en de grote groep. Eén constante per stap.
 
-**e.** (vwo) Loop de vijf vragen van D1.20 na. Welke vraag is nog niet in orde?
+**e.** (vwo) Loop de vijf vragen voor leesbare code na (werkblad D1.20: namen, constanten, commentaar, opbouw, zelfde uitvoer). Welke vraag is nog niet in orde?
 
 ............................................................................................
 

@@ -178,7 +178,7 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 - De kaartjes A en B, uitgeknipt, half A en half B, in een bakje.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 8 zijn de schudtest: bedien hem in het venster dat de klas ziet. Typ op slide 4 de getallen van de klas in (de voorbeeldgetallen zijn 12 van 14 tegen 5 van 14); ze blijven staan als je tussen slide 4 en 8 wisselt.
-- Thuis een computer met Python 3.11 of nieuwer voor opdracht 6.
+- Thuis een computer met Python 3.11 of nieuwer voor opdracht 6.  Geef het programma van opdracht 6 als .py-bestand mee.
 - **Bronnen en feiten** (alles hieronder is gecontroleerd tegen de bron, geraadpleegd 2026-12-07):
   - standaardinstellingen sturen gedrag: Eric Johnson en Daniel Goldstein, "Do Defaults Save Lives?", Science 302 (2003), over toestemming voor orgaandonatie in landen met opt-in en opt-out. (Science 302(5649), pp. 1338–1339; bron: Johnson en Goldstein, 2003, https://doi.org/10.1126/science.1091721, geraadpleegd 2026-12-07);
   - AVG artikel 25 lid 2 (gegevensbescherming door standaardinstellingen), artikel 33 (melding van een datalek aan de toezichthouder binnen 72 uur): Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (bron: Verordening (EU) 2016/679, https://eur-lex.europa.eu/eli/reg/2016/679/oj, art. 25 lid 2, 33 en 99 lid 2, geraadpleegd 2026-12-07);

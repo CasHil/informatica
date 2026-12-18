@@ -65,7 +65,7 @@ De lamp brandt als .............................................................
 
 > **Voorrang.** Eerst haakjes, dan NOT, dan AND, dan OR.
 
-Schrijf elke tussenstap op.
+Schrijf elke tussenstap op, zoals op de dia 'Reken van binnen naar buiten': één regel per stap.
 
 **a.** `A AND NOT B` met A = 1 en B = 1
 

@@ -19,7 +19,7 @@ const stellingen = [
   'Ik vond de app makkelijk te gebruiken',
   'Ik had hulp nodig om de app te gebruiken',
   'De onderdelen passen goed bij elkaar',
-  'Ik vond de app inconsequent',
+  'Ik vond de app tegenstrijdig',
   'De meeste mensen leren dit snel',
   'Ik vond de app lastig in gebruik',
   'Ik voelde me zelfverzekerd bij het gebruik',

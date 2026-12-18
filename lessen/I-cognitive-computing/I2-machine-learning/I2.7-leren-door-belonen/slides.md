@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad I2.7 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Wat wist het model bij elk voorbeeld in I2.2?
+# Wat stond bij elk voorbeeld bij de lijn door acht punten?
 
 <Keuze :opties="['Hoeveel beloning het kreeg', 'Het goede cijfer erbij', 'Alleen de uren', 'Niets']" :goed="1" />
 
@@ -106,7 +106,7 @@ class: cols-2-slide
 
 - Elk voorbeeld heeft het goede antwoord
 - De fout is meteen uit te rekenen
-- Zo trainden we in I2.2
+- Zo trainde je de lijn door acht punten
 
 </div>
 <div v-click>
@@ -222,6 +222,8 @@ clicks: 3
 
 # Alleen de beste kiezen? Dat gaat mis
 
+Verkennen: soms iets anders proberen. Benutten: de beste kiezen.
+
 <VerkenCurve />
 
 <!--
@@ -335,7 +337,7 @@ layout: end
 
 # Hoe weet een netwerk welke kant op?
 
-Volgende les: gradiënten volgen
+Volgende les: de steilste helling volgen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op I3.3. Vandaag was de stap een schatting die een vijfde van de verrassing opschuift; in I2.4 was het een toevalsduwtje. Met miljoenen knoppen is toeval te traag. I3.3 laat zien hoe je meet welke kant elke knop op moet, met de lijn uit I2.2 als voorbeeld.

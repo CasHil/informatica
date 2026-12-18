@@ -43,7 +43,7 @@ clicks: 1
 
 # Een springer valt 30 seconden. Welke uitkomst kan kloppen?
 
-Zonder open scherm. Ter vergelijking: wandelen is 1,5 m/s, een auto op de snelweg 33 m/s, geluid 340 m/s.
+Zijn parachute is nog dicht. Ter vergelijking: wandelen is 1,5 m/s, een auto op de snelweg 33 m/s, geluid 340 m/s.
 
 <Keuze :opties="['294 m/s', '55 m/s', '3 m/s', 'Dat kun je niet weten']" :goed="1" />
 
@@ -142,7 +142,7 @@ clicks: 1
 aantal = aantal + groei * aantal * (1 - aantal / plaats)
 ```
 
-Groei 0,5. Plaats voor 1000 konijnen.
+Groei 0,5. Plaats voor 1000 konijnen. Het stuk `1 - aantal / plaats` remt de groei als het eiland vol raakt.
 
 <Keuze :opties="['30', '10', '20,2', '29,8']" :goed="3" />
 

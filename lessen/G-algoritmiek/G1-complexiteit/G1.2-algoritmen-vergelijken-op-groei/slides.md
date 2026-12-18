@@ -161,9 +161,9 @@ clicks: 4
 
 <Voorspel :rijen="[
   { code: 'n²', uit: '31 622', bij: 'wortel van 10⁹' },
-  { code: 'n³', uit: '1000', bij: 'derdemachtswortel van 10⁹' },
+  { code: 'n³', uit: '1000', bij: 'n · n · n is 10⁹' },
   { code: '2ⁿ', uit: '29', bij: '2²⁹ is nog kleiner dan 10⁹' },
-  { code: 'n · log₂ n', uit: '39 620 077', bij: 'proberen, zoals bij B' },
+  { code: 'n · log₂ n', uit: '39 620 077', bij: 'proberen, zoals bij merge sort' },
 ]" :breed="190" />
 
 <style>

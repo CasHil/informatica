@@ -8,7 +8,7 @@ In stap 1 tot en met 3 bouw je het **geraamte**: het hoofdprogramma met voor elk
 
 ## Stap 1: het hoofdprogramma
 
-Typ het hoofdprogramma alsof je functies al bestaan: voor elke deeltaak uit je boom één aanroep. Vang op wat een functie teruggeeft.
+Typ het hoofdprogramma alsof je functies al bestaan: voor elke deeltaak uit je boom één aanroep. Geeft een functie iets terug, bewaar dat dan in een variabele.
 
 Kiest de gebruiker steeds wat hij wil doen, dan is je hoofdprogramma een menu. Zo ziet het menu van de uitleenlijst eruit:
 
@@ -58,7 +58,7 @@ Afgetekend door: ............................................
 
 Begin met een functie die je los kunt testen. Test steeds een gewoon geval en een **randgeval**: een test op de rand van wat kan, zoals een lege lijst, een naam die niet voorkomt of een waarde precies op de grens. Doe voor elke functie dit:
 
-1. Schrijf de tests in de tabel: wat roep je aan of wat typ je, en wat verwacht je?
+1. Schrijf de tests in de tabel: wat roep je aan of wat typ je, en wat verwacht je? Voorbeeld: `tel_spullen(spullen, "Noor")`, gewoon, verwacht 2.
 2. Vervang de voorlopige versie door de echte code.
 3. Test de functie los. Geeft de functie iets terug, zet dan tijdelijk een regel onder je proefgegevens, zoals `print(tel_spullen(spullen, "Noor"))`. Laat de functie alleen iets zien, roep hem dan daar aan.
 4. Vul de uitkomst in. Klopt het niet: de fout zit in deze functie.

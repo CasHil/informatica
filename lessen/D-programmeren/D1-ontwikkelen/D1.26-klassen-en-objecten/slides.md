@@ -159,7 +159,7 @@ noor.raak()
 print(noor.levens)`
 const paren = [
   { l: [1], r: [1, 2], zeg: 'In een klasse heet jullie maker __init__. Er komt een extra parameter voor: self, de kaart die gevuld wordt.' },
-  { l: [2, 3], r: [3, 4], zeg: 'Links krijgt de kaart sleutels. Rechts krijgt hij attributen: self, een punt, de naam.' },
+  { l: [2, 3], r: [3, 4], zeg: 'Links krijgt de kaart sleutels. Rechts krijgt hij attributen, eigenschappen van het object: self, een punt, de naam.' },
   { l: [5, 6], r: [6, 7], zeg: 'De functie raak staat nu in de klasse. De parameter speler heet daar self.' },
   { l: [9, 10, 11], r: [9, 10, 11], zeg: 'Maken: de naam van de klasse met haakjes. Aanroepen: eerst de speler, dan een punt.' },
 ]

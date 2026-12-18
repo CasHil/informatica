@@ -243,7 +243,7 @@ Hierna: terug naar het werk. Mijlpaal 2: ik teken af met de vraag "Wijs aan waar
 
 1. Zet de rest van `namen_voldoende` en `beste` om
 2. Vwo: ook `rapport`
-3. Begin met de vergelijking
+3. Klaar? Stap 6: de vergelijking
 
 <Timer :minuten="14" />
 

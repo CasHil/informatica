@@ -121,7 +121,7 @@ clicks: 4
 
 <div v-click class="les-stap">
 
-**1 die niet meeverandert.** Offline, of met oude versies. Synchroniseren is geen back-up.
+**1 die niet meeverandert.** Offline, of met oude versies. Synchroniseren (een map overal gelijk houden) is geen back-up.
 
 </div>
 
@@ -231,7 +231,7 @@ clicks: 4
 
 <div v-click class="les-stap">
 
-**2. Hoe lang mag het stil?** Hoogstens 2 uur. Dat kost 720 euro omzet.
+**2. Hoe lang mag het stil?** Hoogstens 2 uur. Dat kost 720 euro aan bestellingen.
 
 </div>
 

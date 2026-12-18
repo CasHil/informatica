@@ -7,7 +7,7 @@ info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Bool
 layout: cover
 ---
 
-# Dezelfde schakeling, kortere formule
+# Dezelfde uitkomst, kortere formule
 
 Waarheidstabellen en vereenvoudigen
 
@@ -314,9 +314,9 @@ Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of
 layout: end
 ---
 
-# Een formule wordt een schakeling
+# Een formule wordt een tekening met draden
 
-Volgende les: van formule naar poort
+Volgende les: formules bouwen met onderdelen en draden
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op K2.1. Elke operator is een onderdeel op een chip: een poort. Een kortere formule is een kleinere schakeling.

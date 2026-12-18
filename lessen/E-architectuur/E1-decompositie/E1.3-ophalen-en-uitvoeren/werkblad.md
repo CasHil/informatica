@@ -15,6 +15,8 @@ Vandaag speel je de processor van een kleine machine. De machine heeft één rek
 | SPRING n | de teller wordt n |
 | STOP | de machine houdt op |
 
+> **Zo werkt het.** De **teller** is het nummer van de cel met de volgende opdracht; hij begint op 0. Een opdracht **ophalen** is: lees cel [teller] en tel daarna 1 bij de teller op. Dan **voer je uit** wat er staat.
+
 ## Opdracht 1: speel de processor
 
 Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier. De ander is het geheugen en houdt een geheugenblad (achteraan dit werkblad) zo vast dat de processor het niet ziet. Het programma begint in cel 0. De processor mag het geheugen maar twee dingen vragen: "Wat staat er in cel n?" en "Zet dit getal in cel n."
@@ -41,7 +43,7 @@ Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier
 
 | stap | opdracht (uit cel) | teller na ophalen | teller na uitvoeren | A | wat verandert er in het geheugen? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | LAAD 7 (cel 0) | | | | |
+| 1 | LAAD 7 (cel 0) | 1 | 1 | 6 | niets |
 | 2 | | | | | |
 | 3 | | | | | |
 | 4 | | | | | |
@@ -143,7 +145,7 @@ print(geheugen[11])
 
 ## Opdracht 7: hoe een computer is gebouwd (extra)
 
-Een computer heeft een processor, een werkgeheugen, invoer en uitvoer. Een **bus** verbindt ze. De processor bestaat uit een **besturing** en een **rekeneenheid**.
+Een computer heeft een processor, een werkgeheugen, invoer en uitvoer. Een **bus** verbindt ze: de verbinding waar de getallen overheen gaan. De processor bestaat uit een **besturing** en een **rekeneenheid**.
 
 **a.** Wat doet de besturing, en wat doet de rekeneenheid?
 

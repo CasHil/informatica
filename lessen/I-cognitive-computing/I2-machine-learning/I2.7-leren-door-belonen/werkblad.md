@@ -117,7 +117,7 @@ Een robot loopt door een gang van vier vakjes, van vakje 0 naar vakje 3. Alleen 
 
 ## Opdracht 6: de automaten in Python
 
-Je hebt een computer met Python nodig. Maak een bestand `automaten.py` met deze code.
+Je hebt een computer met Python nodig. Maak een bestand `automaten.py` met deze code, of vraag de docent om het bestand.
 
 ```python
 import random
@@ -161,9 +161,9 @@ print("keer getrokken:", aantal)
 print("schattingen:", [round(s, 2) for s in schatting])
 ```
 
-**a.** Voorspel eerst welke automaat het vaakst getrokken wordt. Voer het programma daarna uit, vergelijk en leg uit waarom.
+**a.** De 212 is het startgetal van het toeval: met hetzelfde getal krijg je steeds dezelfde uitkomst. Voorspel eerst welke automaat het vaakst getrokken wordt. Voer het programma daarna uit, vergelijk en leg uit waarom.
 
-**b.** Verander `speel(212)` in `speel(212, epsilon=0)`. Wat zie je nu bij `keer getrokken`?
+**b.** Verander `speel(212)` in `speel(212, epsilon=0)` (epsilon is de kans om te verkennen). Wat zie je nu bij `keer getrokken`?
 
 **c.** Verander het in `speel(212, epsilon=1)`. De schattingen kloppen nu goed. Waarom haalt het programma toch minder munten dan bij a?
 

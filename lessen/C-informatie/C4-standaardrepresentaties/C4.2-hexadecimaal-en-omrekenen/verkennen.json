@@ -201,7 +201,7 @@
       },
       {
         "term": "// en %",
-        "uitleg": "Twee rekenoperatoren uit Python. `200 // 16` is 12: zo vaak past 16 helemaal in 200. `200 % 16` is 8: dat is wat er overblijft."
+        "uitleg": "Twee rekentekens uit Python. `200 // 16` is 12: zo vaak past 16 helemaal in 200. `200 % 16` is 8: dat is wat er overblijft."
       }
     ],
     "instellingen": {

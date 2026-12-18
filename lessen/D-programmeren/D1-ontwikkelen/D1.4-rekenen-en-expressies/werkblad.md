@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Deze tabel heb je bij alle opdrachten nodig.
+Een stuk code dat Python uitrekent tot één waarde, heet een *expressie*. `7 + 2` is een expressie. Deze tabel heb je bij alle opdrachten nodig.
 
 | teken | betekenis | voorbeeld | uitkomst |
 | --- | --- | --- | --- |
@@ -121,14 +121,14 @@ print(40 + 20 / 2)
 
 Een hardloper doet 3725 seconden over een wedstrijd. Dat wil je laten zien in uren, minuten en seconden. Een uur is 3600 seconden.
 
-**a.** Reken met de hand uit.
+**a.** Reken met de hand uit. Met "de rest" bedoelen we de uitkomst van de tweede rij.
 
 | expressie | uitkomst | wat het betekent |
 | --- | --- | --- |
 | `3725 // 3600` | | |
 | `3725 % 3600` | | |
-| de rest van hierboven `// 60` | | |
-| de rest van hierboven `% 60` | | |
+| de rest `// 60` | | |
+| de rest `% 60` | | |
 
 **b.** Schrijf een programma dat een aantal seconden vraagt en de uren, minuten en seconden laat zien. Test het met 3725 en met 86399.
 

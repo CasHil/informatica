@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je hebt `consensus.py` en `knopen.py` in dezelfde map. In `knopen.py` schrijf je twee functies. Twee simulaties staan klaar:
+De docent deelt `consensus.py` en `knopen.py` uit; zet ze in dezelfde map. In `knopen.py` schrijf je twee functies. In `consensus.py` staan twee nabootsingen (simulaties) klaar. Een **knoop** is een computer in de groep, met een eigen kopie van de lijst met verkochte kaarten.
 
-- `proef(n, drempel, uitval)`: Sam en Noor vragen tegelijk alle `n` knopen om de laatste kaart. Elke knoop die nog werkt zegt ja tegen de eerste die vraagt. Wie minstens `drempel` ja's heeft, denkt dat hij de kaart heeft. De simulatie draait 10000 keer en laat zien hoe vaak de kaart **dubbel verkocht** is, **een koper** heeft of **niemand**.
+- `proef(n, drempel, uitval)`: Sam en Noor vragen tegelijk alle `n` knopen om de laatste kaart. `uitval` is het aantal knopen dat kapot is. Elke knoop die nog werkt zegt ja tegen de eerste die vraagt. De **drempel** is het aantal ja's dat je nodig hebt. Wie minstens `drempel` ja's heeft, denkt dat hij de kaart heeft. De simulatie draait 10000 keer en laat zien hoe vaak de kaart **dubbel verkocht** is, **een koper** heeft of **niemand**.
 - `pat_kans(n, kandidaten, uitval)`: meerdere knopen willen tegelijk leider zijn (voor opdracht 5).
 
 ## Opdracht 1: bouw samen de twee functies
@@ -157,7 +157,7 @@ Een lijst staat op 5 knopen. Een **schrijfactie** moet W knopen bereiken, een **
 
 **b.** Schrijf de regel in R, W en n op die zegt wanneer het veilig is. ........
 
-**c.** Leg met de gedeelde knoop van slide 9 uit waarom die regel werkt.
+**c.** Leg uit met de knoop die in twee groepen zit (slide 9) waarom die regel werkt.
 
 ........................................................................................
 

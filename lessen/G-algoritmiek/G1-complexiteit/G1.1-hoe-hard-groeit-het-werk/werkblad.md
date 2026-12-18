@@ -34,7 +34,7 @@ Soort groei: ............................................
 
 ## Opdracht 2: haalbaar binnen een dag?
 
-**a.** Vul de tabel in.
+**a.** Vul de tabel in. Schrijf de tijd in seconden, minuten, uren, dagen of jaren, wat het handigst is.
 
 | algoritme | n | stappen | tijd | haalbaar? |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Een algoritme doet 1,01ⁿ stappen. Dat is exponentieel, want n staat in de mach
 
 ## Opdracht 6: teams tellen in Python
 
-Open `teams.py` in je programmeeromgeving, bijvoorbeeld Thonny. Het programma bekijkt voor n = 12 tot en met 21 spelers alle teams. Per n print het n, het aantal teams (`2 ** n`), hoeveel teams samen hoogstens 25 punten hebben, en hoeveel seconden het kostte. Zet de grens niet hoger dan n = 21, anders loopt het geheugen vol.
+Je docent geeft je het bestand `teams.py`. Open het in je programmeeromgeving, bijvoorbeeld Thonny. Elke speler heeft een score. Het programma bekijkt voor n = 12 tot en met 21 spelers alle teams. Per n print het n, het aantal teams (`2 ** n`), hoeveel teams een totaalscore van hoogstens 25 hebben, en hoeveel seconden het kostte. Zet de grens niet hoger dan n = 21, anders loopt het geheugen vol.
 
 **a.** Hoeveel teams bekijkt het programma bij n = 20? En hoeveel keer zo lang duurt n = 20 als n = 19, denk je?
 

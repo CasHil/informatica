@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **De volledige opteller.** Hij telt drie bits op: `A`, `B` en `Oin`, de overdracht van de kolom rechts. Er komen twee bits uit: `som` en `Ouit`, de overdracht naar de kolom links. Hij heeft vijf poorten:
+> **De volledige opteller.** Hij telt drie bits op: `A`, `B` en `Oin` (overdracht in), het getal dat je onthoudt uit de kolom rechts. Er komen twee bits uit: `som` en `Ouit` (overdracht uit), het getal dat naar de kolom links gaat. Hij heeft vijf poorten:
 >
 > | poort | soort | ingangen |
 > | --- | --- | --- |

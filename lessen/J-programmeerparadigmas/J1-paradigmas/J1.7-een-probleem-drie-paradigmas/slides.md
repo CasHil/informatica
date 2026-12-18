@@ -54,7 +54,7 @@ Vanaf 5 euro: 1 euro korting per product.
 
 <div v-click>
 
-Schrijf je antwoord op. **18**
+Controleer je antwoord: **18**
 
 </div>
 
@@ -198,6 +198,8 @@ clicks: 3
 - Objectgeoriënteerd: gegevens en gedrag samen
 
 </Stagger>
+
+Meestal overheerst één paradigma: daar zit het meeste van het denken.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: je herkent een paradigma aan wat er verandert en waar de regel woont.

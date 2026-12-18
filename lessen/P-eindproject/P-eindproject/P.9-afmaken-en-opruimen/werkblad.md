@@ -2,11 +2,11 @@
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
 
-Leg je plan en je bouwlogboek van P.8 ernaast.
+Leg je plan en je bouwlogboek van de vorige les ernaast.
 
 ## Opdracht 1: vergelijk je schatting met de werkelijke tijd (groep)
 
-**a.** Neem de taken uit je bouwlogboek van P.8 (opdracht 3). Vul de tabel in.
+**a.** Neem de taken uit je bouwlogboek van de vorige les (opdracht 3). Vul de tabel in. Bij "Klopte keer 1,5?" zet je ja als de werkelijke tijd niet meer was dan de kolom "Keer 1,5".
 
 | Taak | Schatting | Keer 1,5 | Werkelijk | Klopte keer 1,5? |
 | --- | --- | --- | --- | --- |
@@ -27,9 +27,9 @@ Samen: schatting ........ , keer 1,5 ........ , werkelijk ........
 
 ## Opdracht 2: maak de bevroren lijst (groep)
 
-> **Bevriezen.** Vanaf nu komen er geen nieuwe functies bij. Je mag nog wel fouten herstellen (zeker als ze de hoofdtaak blokkeren), opruimen en de README schrijven. Wat niet af is, wordt een **bekend gebrek**: je schrijft op waarom je het laat liggen, en wat de gebruiker dan kan doen.
+> **Bevriezen.** Vanaf nu komen er geen nieuwe functies bij. Je mag nog wel fouten herstellen (zeker als ze de hoofdtaak blokkeren), opruimen en de README schrijven (een tekstbestand dat uitlegt hoe je het product gebruikt). Wat niet af is, wordt een **bekend gebrek**: je schrijft op waarom je het laat liggen, en wat de gebruiker dan kan doen.
 
-**a.** Zet alle taken uit P.8 in de tabel.
+**a.** Zet alle taken van het plan van de vorige les in de tabel.
 
 | Taak | Af of open? | Open: waarom laten we het liggen? | Zin voor de gebruiker |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Samen: schatting ........ , keer 1,5 ........ , werkelijk ........
 | | | | |
 | | | | |
 
-**b.** Kloppen je eisenlijst en functiekaarten met wat je in P.8 bouwde? Werk ze anders nu bij.
+**b.** Kloppen je eisenlijst en functiekaarten met wat je hebt gebouwd? Werk ze anders nu bij.
 
 **c.** Schrijf nieuwe ideeën hier op. Die zijn voor later, niet voor deze les.
 
@@ -47,7 +47,7 @@ Steek je hand op: je docent tekent de bevroren lijst af (mijlpaal 9a).
 
 ## Opdracht 3: ruim je code op
 
-> **Opruimen** verandert de code, niet wat het programma doet. Doe één stap en voer dan alle tests uit. Faalt er een test? Draai de laatste stap terug. Bij elke stap helpen de vijf vragen van D1.20:
+> **Opruimen** verandert de code, niet wat het programma doet. Doe één stap en voer dan alle tests uit. Faalt er een test? Maak de laatste stap ongedaan. Bij elke stap helpen de vijf vragen over leesbare code:
 >
 > 1. Zegt elke naam wat het is, zonder dat je de rest leest?
 > 2. Staat elk getal met een betekenis bovenaan als constante?
@@ -67,7 +67,7 @@ Steek je hand op: je docent tekent de bevroren lijst af (mijlpaal 9a).
 | 4 | | |
 | 5 | | |
 
-**c.** (vwo) Zet dubbele code in een functie (D2.5). Schrijf eerst op welke tests je vangnet zijn, en schrijf één test voor de nieuwe functie.
+**c.** (vwo) Zet dubbele code in een functie. Schrijf eerst op welke tests controleren dat het gedrag gelijk blijft, en schrijf één test voor de nieuwe functie.
 
 ............................................................................................................
 
@@ -99,9 +99,9 @@ Een lid van een andere groep leest alleen jullie README en probeert het product 
 
 Steek je hand op: je docent tekent af (mijlpaal 9b) en stelt elk lid een vraag over zijn code.
 
-## Opdracht 6: regel je testers voor P.10 (groep)
+## Opdracht 6: regel je testers voor de volgende les (groep)
 
-In P.10 testen echte gebruikers jullie product. Schrijf op wie er komt, en wanneer. Liefst de echte gebruiker.
+In de volgende les testen echte gebruikers jullie product. Schrijf op wie er komt, en wanneer. Liefst de echte gebruiker.
 
 | Naam | Wanneer | Hoort bij de doelgroep? |
 | --- | --- | --- |

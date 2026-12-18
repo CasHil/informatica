@@ -195,7 +195,7 @@ Menu
 
 **b.** Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert.
 
-**c.** Als Python op regel 2 is, liggen er twee bladwijzers. Bij welke regels liggen ze de eerste keer? En de tweede keer?
+**c.** Een bladwijzer is de regel van een aanroep: daar gaat Python verder als de functie klaar is. Als Python op regel 2 is, liggen er twee bladwijzers. Bij welke regels liggen ze de eerste keer? En de tweede keer?
 
 **d.** Sam zet het blok van `kop` boven het blok van `lijn`. De regels 9 tot en met 11 blijven onderaan staan. Werkt het programma nog? Voorspel het en test het daarna.
 

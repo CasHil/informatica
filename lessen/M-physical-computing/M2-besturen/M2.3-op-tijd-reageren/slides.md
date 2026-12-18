@@ -193,8 +193,10 @@ clicks: 1
 
 # Kijk op de klok in plaats van te wachten
 
+Hoe vaak kijkt de lus tussen twee meldingen naar de auto?
+
 ```python
-laatste = running_time()
+laatste = running_time()   # milliseconden sinds de start
 while True:
     pin1.write_digital(pin0.read_digital())
     sleep(100)

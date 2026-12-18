@@ -40,7 +40,7 @@ De doelen komen op slide 6, nadat de klas heeft gezien dat de tijd tot een vol e
 | 0:19 | Begeleide inoefening | 9 | De niveaus van de conclusie | Beoordeelt twee voorbeeldzinnen |
 | 0:22 | Controle van begrip | 10 | Welke conclusie scoort het hoogst? | Schrijft een letter op |
 | 0:24 | Planning | 11 | De route, inleverdatum en gesprek | Schrijft de data op |
-| 0:25 | Controle van begrip | 12 | Een taalmodel schrijft je code | Schrijft een letter op |
+| 0:25 | Controle van begrip | 12 | Een AI-chatbot schrijft je code | Schrijft een letter op |
 | 0:27 | Zelfstandig werken, deel 1 | 13 | Tekent mijlpaal 3 af | Opdracht 2 op papier |
 | 0:33 | Zelfstandig werken, deel 2 | 14 | Loopt rond, tekent mijlpaal 4 af | Opdracht 3 en 5 op de computer |
 | 0:46 | Afsluiting | 15 | Exit-ticket, sluit het thema af | Vult het briefje in |
@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Welke proef is eerlijk bij de vraag over de plaats? | C: alleen de plaats veranderen | 2 | Een kolom per instelling op het bord; kruis aan wat verandert |
 | 1b | 7 | Een tweetal draait eerst het programma en bedenkt dan wat het meet. Is dat een proefplan? (ja of nee) | Nee | 2 | Zeg: het plan staat er vóór de run, met de vijf regels van slide 8 |
 | 2 | 10 | Welke conclusie scoort het hoogst? | A: in dit model, 12, 13 en 15 jaar, met voorwaarden | 3 | Leg elke optie langs de drie delen |
-| 3 | 12 | Je laat een taalmodel je code schrijven. Wat doe je? | D: opschrijven wat het deed en de code kunnen uitleggen | 3 | Lees "Eigen werk" op het werkblad samen |
+| 3 | 12 | Je laat een AI-chatbot je code schrijven. Wat doe je? | D: opschrijven wat het deed en de code kunnen uitleggen | 3 | Lees "Eigen werk" op het werkblad samen |
 
 Wat een fout antwoord betekent:
 

@@ -139,6 +139,8 @@ clicks: 2
 
 # Schrijf eerst het hoofdprogramma, alsof alles al bestaat
 
+Het hoofdprogramma: de regels buiten de functies.
+
 <Bouwplaats />
 
 <!--

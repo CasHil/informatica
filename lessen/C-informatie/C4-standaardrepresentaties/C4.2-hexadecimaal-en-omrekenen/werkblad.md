@@ -26,7 +26,7 @@ Zet elk groepje van vier bits om met de kaarten 8, 4, 2 en 1, en zoek het teken 
 
 Groepjes: ........ en ........  Hex: ........
 
-**b.** Zet 90 om naar hex.
+**b.** Zet 90 om naar hex. `//` geeft hoe vaak 16 erin past, `%` wat er overblijft.
 
 `90 // 16` is ........ en `90 % 16` is ........  Hex: ........
 
@@ -99,7 +99,7 @@ print(hex(255))
 
 **b.** Controleer je antwoorden van opdracht 3c en 3d met `int("1A", 16)` en `hex(45)`. Python schrijft de letters klein en zet `0x` ervoor.
 
-**c.** (vwo) Vul de functie aan, zodat `kleurcode(31, 29, 82)` de tekst `"#1F1D52"` teruggeeft.
+**c.** (vwo) Vul de functie aan (denk aan `//` en `%` uit opdracht 2b), zodat `kleurcode(31, 29, 82)` de tekst `"#1F1D52"` teruggeeft.
 
 ```python
 CIJFERS = "0123456789ABCDEF"
@@ -129,6 +129,6 @@ print(kleurcode(31, 29, 82))
 
 ## Opdracht 7: hex in het wild (extra)
 
-**a.** Een netwerkkaart heeft een adres van 48 bits, geschreven in hex. Uit hoeveel tekens bestaat het?
+**a.** Elke netwerkkaart in een computer heeft een eigen nummer van 48 bits, geschreven in hex. Uit hoeveel tekens bestaat dat nummer?
 
 **b.** Het rode deel van `#FF0000` is FF. Leg met bits uit waarom FF het grootste rode deel is.

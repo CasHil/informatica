@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: Groepeer je reacties op Taaltik
 
-De taalapp Taaltik stuurt: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."*
+De taalapp Taaltik stuurt: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."* Een reeks is het aantal dagen achter elkaar dat je oefent.
 
 **a.** Schrijf drie losse zinnen over wat dit met jou doet.
 
@@ -34,7 +34,7 @@ Woordje toont na elke oefening: *"Je reeks is 5 dagen. Goed bezig!"* Werk samen 
 | Voelen | |
 | Doen | |
 
-**b.** Teken pijlen van het ene effect naar het effect dat eruit volgt.
+**b.** Teken pijlen van het ene effect naar het effect dat eruit volgt, zoals op de slide met Noor.
 
 ## Opdracht 3: Sorteer effecten
 

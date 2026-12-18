@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............  Partne
 
 Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toestandsdiagram en ronde.
 
-**Voor je begint.** Zet in één map: `sim_microbit.py` en `scenarios.py` uit de map van M2.4, en het sjabloon van jullie proces uit de map van deze les (`sjabloon_kamer.py`, `sjabloon_plantenbak.py` of `sjabloon_slagboom.py`). Open het sjabloon.
+**Voor je begint.** Je docent geeft je de bestanden. Zet in één map: `sim_microbit.py` en `scenarios.py` (dezelfde als vorige les) en het sjabloon van jullie proces (`sjabloon_kamer.py`, `sjabloon_plantenbak.py` of `sjabloon_slagboom.py`). Open het sjabloon.
 
 ## Stap 1: het sjabloon invullen
 
@@ -69,7 +69,7 @@ Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = OND
 
 ## Mijlpaal 4: de proefronde is getest
 
-Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt ieder van jullie een vraag over een regel uit jullie programma.
+De proefronde zijn jullie eigen tests uit stap 2 en 3. Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt ieder van jullie een vraag over een regel uit jullie programma.
 
 Paraaf: ............
 

@@ -218,6 +218,8 @@ layout: statement
 
 # Ook zonder naam ben je herleidbaar
 
+Herleidbaar: je kunt uitzoeken bij wie het hoort. Anoniem: niemand kan dat.
+
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
 Ik vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
@@ -249,6 +251,8 @@ clicks: 2
 ---
 
 # Dezelfde feiten: tabel of tekst
+
+Een tabel heet gestructureerd. Tekst, foto en spraak heten ongestructureerd.
 
 <DataSoorten />
 

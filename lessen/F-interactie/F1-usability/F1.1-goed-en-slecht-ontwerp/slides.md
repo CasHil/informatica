@@ -22,7 +22,7 @@ clicks: 1
 
 # Je typt "dertien" bij een leeftijdsvraag. Wat gebeurt er?
 
-Jouw programma gebruikt `int(input())`, zoals in D1.3. Schrijf de letter op je wisbordje.
+Jouw programma gebruikt `int(input())`, dat tekst omzet in een geheel getal. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Het rekent door met 13', 'Het stopt met een foutmelding', 'Het vraagt het opnieuw', 'Het maakt er 0 van']" :goed="1" />
 

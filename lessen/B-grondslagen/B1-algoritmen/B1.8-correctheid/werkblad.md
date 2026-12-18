@@ -172,7 +172,7 @@ Insertion sort: in ronde k pak je het getal op index k en schuif je het naar lin
 
 **d.** Leg uit waarom jouw zin na elke ronde waar blijft, en wat hij zegt na de laatste ronde.
 
-**e.** (extra) Het wisselgeld-algoritme uit B1.1 kiest steeds de grootste munt die past. Met munten van 4, 3 en 1 cent: bij welk bedrag onder de 10 cent geeft het niet het kleinste aantal munten?
+**e.** (extra) Het wisselgeld-algoritme uit de eerste les over algoritmen kiest steeds de grootste munt die past. Met munten van 4, 3 en 1 cent: bij welk bedrag onder de 10 cent geeft het niet het kleinste aantal munten?
 
 **f.** (extra) Het bestand `munten.py` test het algoritme voor alle bedragen tot en met 1000 cent, met de euromunten 200, 100, 50, 20, 10, 5, 2 en 1. Voer het uit. Is de uitkomst een bewijs dat het algoritme altijd klopt?
 

@@ -26,7 +26,7 @@ Werk samen met je buur. Twee leerlingen schreven een verantwoording bij dezelfde
 
 ## De opdrachten
 
-Kies één opdracht. **Havo** kiest uit A1, A2, B1 en B2. **Vwo** kiest uit A2, A3, B2 en B3 en doet de uitbreiding bij het onderdeel "Twee versies". Een eigen idee mag, als je docent het vóór mijlpaal 1 goedkeurt.
+Kies één opdracht. **Havo** kiest uit A1, A2, B1 en B2. **Vwo** kiest uit A2, A3, B2 en B3 en doet de uitbreiding bij het onderdeel "Twee versies". Een eigen idee mag, als je docent het goedkeurt vóór mijlpaal 1 (zie "De mijlpalen").
 
 ### Kant A: een schakeling
 
@@ -47,7 +47,7 @@ Wat je inlevert bij kant A:
 5. een tabel met het aantal poorten en de diepte van elke versie;
 6. de verantwoording.
 
-**Twee versies.** Versie 1 is je eerste ontwerp. Versie 2 is een andere schakeling met dezelfde tabel, bijvoorbeeld vereenvoudigd met de regels van K1, of met een XOR-poort in plaats van losse poorten. Tel poorten en diepte van beide. **Vwo-uitbreiding:** bij A2 en A3 bouw je een derde versie zonder XOR-poort (alleen AND, OR, NOT) en vergelijk je de drie.
+**Twee versies.** Versie 1 is je eerste ontwerp. Versie 2 is een andere schakeling met dezelfde tabel, bijvoorbeeld vereenvoudigd met de regels voor formules vereenvoudigen, of met een XOR-poort in plaats van losse poorten. Tel poorten en diepte van beide. **Vwo-uitbreiding:** bij A2 en A3 bouw je een derde versie zonder XOR-poort (alleen AND, OR, NOT) en vergelijk je de drie.
 
 **Python-sjabloon voor de controle (kant A).** Zet de tabel erin zoals jij hem vooraf hebt gemaakt (niet uit je schakeling gehaald), schrijf per versie een functie en laat hem alle rijen nalopen.
 
@@ -86,7 +86,7 @@ Bij A2 en A3 heeft de tabel vier ingangen per rij, en bij A3 drie uitgangen: zet
 
 ### Kant B: een machinetaalprogramma
 
-Je gebruikt de oefenmachine met `machine.py` (32 cellen). Zet je programma in cel 0 tot en met 19 en je gegevens in cel 20 en verder. Je programma toont de uitkomst met `TOON` en eindigt met `STOP`. Elke instructie kost één klokslag.
+Je docent geeft je `machine.py`: de oefenmachine met 32 cellen. Zet je programma in cel 0 tot en met 19 en je gegevens in cel 20 en verder. Je programma toont de uitkomst met `TOON` en eindigt met `STOP`. Elke instructie kost één slag van de klok.
 
 | code | opdracht | gegevens en uitkomst |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ Wat je inlevert bij kant B:
 5. een tabel met het aantal instructies en het aantal cellen van elke versie;
 6. de verantwoording.
 
-**Twee versies.** Versie 1 is je eerste programma. Versie 2 doet hetzelfde op een andere manier, bijvoorbeeld korter met een tijdelijke cel, of zonder tijdelijke cel. Tel instructies en cellen. **Vwo-uitbreiding:** voeg een eigen instructie toe aan `machine.py` (via `EXTRA`, zie het bestand), schrijf een derde versie met die instructie en vergelijk de klokslagen (zeg zelf hoeveel slagen jouw nieuwe instructie kost, en leg uit waarom). Bij B3 is versie 2 altijd de versie met een nieuwe instructie (bijvoorbeeld `MAAL n`: A wordt A × cel n, met opcode 10 zoals in K3.1).
+**Twee versies.** Versie 1 is je eerste programma. Versie 2 doet hetzelfde op een andere manier, bijvoorbeeld korter met een tijdelijke cel, of zonder tijdelijke cel. Tel instructies en cellen. **Vwo-uitbreiding:** voeg een eigen instructie toe aan `machine.py` (via `EXTRA`, zie het bestand), schrijf een derde versie met die instructie en vergelijk de klokslagen (zeg zelf hoeveel slagen jouw nieuwe instructie kost, en leg uit waarom). Bij B3 is versie 2 altijd de versie met een nieuwe instructie (bijvoorbeeld `MAAL n`: A wordt A × cel n, met opcode 10).
 
 **Python-sjabloon voor de tests (kant B).**
 
@@ -168,7 +168,7 @@ Schrijf in deze volgorde. Een tot twee zinnen per regel is genoeg; gebruik je ei
 2. **Mijn twee versies.** Wat is anders tussen versie 1 en versie 2?
 3. **De getallen.** Schakeling: poorten en diepte van elke versie. Programma: instructies en cellen van elke versie. (Vwo: ook de derde versie.)
 4. **Mijn keuze.** Ik kies versie ... omdat ...
-5. **Het apparaat en de grens.** Kies een apparaat van de feitenkaart van K4.1 (microcontroller, slim horloge, telefoon, laptop, server, supercomputer). Welke grens telt daar het zwaarst (energie, warmte, prijs)? Past jouw gekozen versie daarbij, en waarom?
+5. **Het apparaat en de grens.** Kies een apparaat van de feitenkaart van vorige les (microcontroller, slim horloge, telefoon, laptop, server, supercomputer). Een microcontroller is een heel kleine chip, zoals in een thermostaat. Welke grens telt daar het zwaarst (energie, warmte, prijs)? Past jouw gekozen versie daarbij, en waarom?
 6. **Het bewijs.** Noem de tests en wat ze lieten zien. Eén zin over wat niet (helemaal) werkt, als dat zo is.
 7. **(vwo) Waar zou ik anders kiezen?** Noem een ander apparaat waar de andere versie beter is.
 

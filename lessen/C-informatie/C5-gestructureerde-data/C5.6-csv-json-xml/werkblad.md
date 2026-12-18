@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml` staan in de map van de les. Ze komen uit de schooldatabase van C5.1 tot en met C5.5. Op papier gebruik je de fragmenten hieronder.
+De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml` krijg je van je docent. Ze komen uit de schooldatabase van de vorige lessen. Op papier gebruik je de fragmenten hieronder.
 
 ## Opdracht 1: dezelfde gegevens, drie bestanden
 
@@ -62,7 +62,7 @@ Noor,4V,Utrecht
 
 .......................................................................................................
 
-**e.** Sam heeft twee cijfers: Wiskunde 6,5 en Engels 7,0. Maak de drie bestanden hieronder af, met die cijfers erbij.
+**e.** Sam heeft twee cijfers: Wiskunde 6,5 en Engels 7,0. Maak de drie bestanden hieronder af, met die cijfers erbij. Bedenk zelf hoe ze erin passen; daar gaat vraag f over.
 
 Bestand 1:
 
@@ -174,6 +174,8 @@ with open("leerlingen.csv", encoding="utf-8") as bestand:
 **d.** Schrijf op de computer een programma dat het gemiddelde van Noors cijfers uit `cijfers.json` print, afgerond op twee cijfers achter de komma.
 
 ## Opdracht 5: vorm en bibliotheek (vwo)
+
+> **Zo werkt het.** `getroot()` is het bovenste ding, hier `<leerlingen>`. Een lus erover geeft elke `<leerling>`. `find("voornaam")` zoekt het stuk daarin en `.text` is de waarde.
 
 Elk `<cijfers>` in `cijfers.xml` is een lijst; `len` telt de dingen erin.
 

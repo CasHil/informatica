@@ -124,7 +124,7 @@ print("Dat kost", prijzen[keuze], "euro")
 
 **d.** Typ als bestelling `Cola`, met een hoofdletter. Wat gebeurt er, en waarom?
 
-**e.** Los dat op met `keuze = keuze.lower()`. Die regel maakt van de invoer kleine letters.
+**e.** Los dat op met `keuze = keuze.lower()`. Die regel maakt van wat je typt kleine letters.
 
 ## Opdracht 4: lijst of dictionary?
 
@@ -193,7 +193,7 @@ for naam in cijfers:
 
 **a.** Wat print dit programma? Schrijf eerst je voorspelling op. Typ het programma daarna over en controleer.
 
-**b.** Laat het programma het gemiddelde cijfer uitrekenen en printen. Gebruik een totaal, zoals in D1.8. `len(cijfers)` geeft het aantal paren.
+**b.** Laat het programma het gemiddelde cijfer uitrekenen en printen. Gebruik een totaal dat je elke ronde ophoogt, zoals in D1.8. `len(cijfers)` geeft het aantal paren.
 
 **c.** Laat het programma de naam printen van de leerling met het hoogste cijfer. Houd twee vakjes bij: `hoogste` en `beste`. Begin met `hoogste = 0` en `beste = ""`; dat kan, want een cijfer is nooit lager dan 0.
 

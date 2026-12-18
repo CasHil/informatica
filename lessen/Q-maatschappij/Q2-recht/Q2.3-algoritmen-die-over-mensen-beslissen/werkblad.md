@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: beslist een mens echt mee?
 
-Is het besluit uitsluitend geautomatiseerd? Schrijf ja of nee, en waarom in één zin.
+Is het besluit uitsluitend geautomatiseerd? Dat is: het systeem beslist en een mens kan niet echt afwijken. Schrijf ja of nee, en waarom in één zin.
 
 **a.** Een webwinkel keurt een betaling automatisch goed of af op basis van een score. Niemand kijkt mee.
 
@@ -16,7 +16,7 @@ Is het besluit uitsluitend geautomatiseerd? Schrijf ja of nee, en waarom in éé
 
 **c.** Een medewerker krijgt de score als advies, leest het dossier, belt de aanvrager en wijkt in één op de tien gevallen af.
 
-**d.** Een bank gebruikt een kredietscore van een ander bedrijf. De medewerker van de bank volgt die score bijna altijd. Volgens de Europese rechter kan zo'n score zelf een geautomatiseerd besluit zijn, ook al tekent de bank. Leg uit waarom. Gebruik de woorden "in beslissende mate".
+**d.** Een bank gebruikt een kredietscore van een ander bedrijf. De medewerker van de bank volgt die score bijna altijd. Volgens de Europese rechter kan zo'n score zelf een geautomatiseerd besluit zijn, ook al tekent de bank. Leg uit waarom. Gebruik de woorden "in beslissende mate" (dat is: de score bepaalt het besluit grotendeels).
 
 ## Opdracht 2: herschrijf een brief
 

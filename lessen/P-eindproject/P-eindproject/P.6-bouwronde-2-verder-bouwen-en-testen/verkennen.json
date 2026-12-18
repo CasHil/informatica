@@ -3,11 +3,11 @@
     "component": "Eistest",
     "dia": 4,
     "slug": "acceptatiecriteria-en-tests",
-    "titel": "Acceptatiecriteria en tests",
-    "intro": "Bij een eis schrijf je acceptatiecriteria: voorbeelden waaraan je ziet dat de eis goed werkt. Bij elk criterium hoort een test, een regel code die controleert of het klopt. Klik op **Volgende** en kijk welke criteria al een test hebben en welke test slaagt.",
+    "titel": "Criteria en tests",
+    "intro": "Bij een eis schrijf je criteria: voorbeelden waaraan je ziet dat de eis goed werkt. Bij elk criterium hoort een test, een regel code die controleert of het klopt. Klik op **Volgende** en kijk welke criteria al een test hebben en welke test slaagt.",
     "begrippen": [
       {
-        "term": "Acceptatiecriterium",
+        "term": "Criterium",
         "uitleg": "Een voorbeeld waarmee je kunt controleren of een eis goed werkt, zoals: Mila met 8 van 10 trainingen toont 80%."
       },
       {

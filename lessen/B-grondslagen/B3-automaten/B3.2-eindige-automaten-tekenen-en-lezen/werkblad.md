@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo teken je een automaat.** Een tekening van een automaat heeft een **cirkel** per toestand, een **pijl** per overgang met een **label** (de invoer), en een **pijl van nergens** naar de begintoestand.
+> **Zo teken je een automaat.** Een tekening van een machine met toestanden heet een **automaat**. Hij heeft een **cirkel** per toestand, een **pijl** per overgang met een **label** (de invoer, bijvoorbeeld kort of lang) en een **pijl van nergens** naar de begintoestand, de toestand waarin je begint.
 
 ## Opdracht 1: teken de lamp
 
@@ -14,7 +14,7 @@ De lamp begint uit.
 | zacht | fel | uit |
 | fel | uit | uit |
 
-**a.** Teken de automaat in het vak hieronder. Begin met de cirkels en de beginpijl. De rijen uit en zacht doen we samen; de rij fel teken je zelf.
+**a.** Teken de automaat in het vak hieronder. Begin met de cirkels en de pijl van nergens. De rijen uit en zacht doen we samen; de rij fel teken je zelf.
 
 &nbsp;
 
@@ -24,7 +24,7 @@ De lamp begint uit.
 
 &nbsp;
 
-**b.** Hoeveel overgangen moet je tekening hebben? ........ toestanden keer ........ symbolen is ........ overgangen.
+**b.** Hoeveel overgangen moet je tekening hebben? ........ toestanden keer ........ symbolen (soorten invoer) is ........ overgangen.
 
 **c.** Tel de labels bij alle pijlen in je tekening. Klopt dat met b? ........
 

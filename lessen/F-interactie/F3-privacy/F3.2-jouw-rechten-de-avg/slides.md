@@ -241,7 +241,7 @@ layout: statement
 
 # Geen antwoord? Ga naar de Autoriteit Persoonsgegevens
 
-De toezichthouder in Nederland. Bij een klacht onderzoekt zij het.
+Zij controleert in Nederland of bedrijven zich aan de AVG houden. Bij een klacht onderzoekt zij het.
 
 <!--
 UITLEG stap 5 (0:25 tot 0:26). Kort. De AP (autoriteitpersoonsgegevens.nl) houdt toezicht, behandelt klachten en kan boetes opleggen. Je kunt ook naar de rechter. De AP heeft een voorbeeldbrief voor een inzageverzoek (jongeren van 12 tot 16 jaar mogen zelf een inzageverzoek indienen, net als hun wettelijk vertegenwoordiger; onder de 12 via de wettelijk vertegenwoordiger en vanaf 16 volledig zelfstandig). Bron: Autoriteit Persoonsgegevens, Voorbeeldbrief inzage; privacyrechten van kinderen.
@@ -307,7 +307,7 @@ Werkblad opdracht 4. Noor kreeg na een aankoop reclame die ze niet snapt.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Schrijf op je wisbordje de eerste zin van het onderdeel "Wat wil ik".
+Schrijf op je wisbordje de eerste zin van opdracht 4b: wat Noor vraagt.
 
 </div>
 

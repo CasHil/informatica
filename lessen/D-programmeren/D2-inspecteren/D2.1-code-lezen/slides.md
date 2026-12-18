@@ -49,7 +49,7 @@ layout: default
 
 - D2.1: lezen en uitleggen wat code doet
 - D2.2 en D2.3: fouten zoeken en testen
-- D2.4 en D2.5: aanpassen en herschrijven
+- D2.4 en D2.5: aanpassen en opknappen
 - D2.6: elkaars code beoordelen
 
 <!--

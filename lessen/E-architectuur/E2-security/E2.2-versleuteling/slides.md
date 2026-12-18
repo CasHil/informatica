@@ -144,7 +144,7 @@ clicks: 3
 .vs-ruim :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 220px 1fr; }
 </style>
 
-<div class="les-bijschrift">Aanname: 1 biljoen sleutels per seconde. Hoe lang duurt het om ze allemaal te proberen?</div>
+<div class="les-bijschrift">Aanname: 1 biljoen sleutels per seconde. 2^56 betekent 2 tot de macht 56. Hoe lang duurt het om ze allemaal te proberen?</div>
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe langer proberen duurt. De klas voorspelt eerst: "Hoe lang duurt het om alle sleutels te proberen?" Iedereen schrijft de gok op een briefje. Daarna klik ik.

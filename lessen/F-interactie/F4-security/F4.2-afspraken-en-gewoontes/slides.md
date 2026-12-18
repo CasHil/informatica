@@ -21,7 +21,7 @@ Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer
 
 # Noem een hefboom en een technische maatregel
 
-Schrijf beide op je wisbordje. Eén uit F4.1, één uit E2.
+Schrijf beide op je wisbordje. Een hefboom uit vorige les, een maatregel uit de lessen over beveiliging.
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Iedereen schrijft twee woorden op en houdt het bordje op mijn teken tegelijk omhoog.

@@ -54,7 +54,7 @@ def regel(temperatuur):
 
 ## Opdracht 3: de regelaar volgen
 
-De verwarming heeft `DOEL = 20`. De regelaar krijgt de ruwe waarde van de sensor en rekent die om naar graden:
+De verwarming heeft `DOEL = 20`. `regel` is de functie uit de les: 1 (verwarming aan) als het kouder is dan het doel, anders 0. De regelaar krijgt de ruwe waarde van de sensor en rekent die om naar graden:
 
 `graden = (ruw - 140) * 40 / 128`
 
@@ -72,13 +72,13 @@ De verwarming heeft `DOEL = 20`. De regelaar krijgt de ruwe waarde van de sensor
 
 ......................................................
 
-**c.** (vwo) Wat doet de verwarming als de metingen steeds wisselen tussen 203 en 205? Hoe los je dat op met wat je in M1.4 leerde?
+**c.** (vwo) Wat doet de verwarming als de metingen steeds wisselen tussen 203 en 205? Hoe los je dat op met wat je over ruis leerde?
 
 ......................................................
 
 ## Opdracht 4: de kamer op de computer
 
-Zet `sim_microbit.py`, `kamer_wereld.py` en `regelkring.py` in één map. Open `regelkring.py` en start het. Eén seconde slapen is in de kamer één minuut. Na een uur stopt het programma en print het vier getallen.
+Je docent geeft je `sim_microbit.py`, `kamer_wereld.py` en `regelkring.py`. Zet ze in één map. Open `regelkring.py` en start het. Eén seconde slapen is in de kamer één minuut. Na een uur stopt het programma en print het vier getallen.
 
 **a.** Schrijf de vier getallen op.
 
@@ -104,16 +104,16 @@ Zet `sim_microbit.py`, `kamer_wereld.py` en `regelkring.py` in één map. Open `
 
 Je hebt hiervoor de computer nodig, zoals bij opdracht 4.
 
-**a.** Verander `sleep(1000)` in `sleep(5000)`. Het programma meet nu maar eens in de 5 minuten. Voorspel eerst: wordt het slingeren groter of kleiner? Start het programma en schrijf de vier getallen op.
+**a.** Verander `sleep(1000)` in `sleep(5000)`. Het programma meet nu maar eens in de 5 minuten. Voorspel eerst: wordt het schommelen groter of kleiner? Start het programma en schrijf de vier getallen op.
 
 | hoogste temperatuur | laagste na minuut 20 | na 60 minuten | aan of uit gezet |
 | --- | --- | --- | --- |
 | | | | |
 
-**b.** Leg uit waarom het slingeren verandert. Denk aan wat de verwarming doet tussen twee metingen.
+**b.** Leg uit waarom het schommelen verandert. Denk aan wat de verwarming doet tussen twee metingen.
 
 ......................................................
 
-**c.** Bedenk hoe de regelaar minder kan slingeren zonder vaker te meten. Schrijf in twee zinnen wat de regelaar dan anders doet. Programmeren hoeft niet.
+**c.** Bedenk hoe de regelaar minder kan schommelen zonder vaker te meten. Schrijf in twee zinnen wat de regelaar dan anders doet. Programmeren hoeft niet.
 
 ......................................................

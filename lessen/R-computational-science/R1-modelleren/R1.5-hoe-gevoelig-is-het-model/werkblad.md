@@ -31,13 +31,13 @@ def gebruikers(start, groei, vertrek, weken):
 
 **c.** Reken het verschil in procenten uit voor vertrek.
 
-**d.** Zet de drie instellingen op volgorde van invloed, de grootste eerst.
+**d.** Zet de drie instellingen op volgorde van invloed, de grootste eerst Het min-teken laat je weg.
 
 **e.** Je mag één instelling nauwkeuriger meten. Welke kies je? Waarom?
 
 ## Opdracht 2: dag 5, dag 12 en dag 30
 
-Typ dit programma over. De functie `simuleer` is het algenmodel van de vijver.
+Typ dit programma over. De functie `simuleer` is het algenmodel van de vijver. Hier is `n` het aantal algen: hoe voller de vijver, hoe minder groei.
 
 ```python
 def simuleer(start, groei, maximum, dagen):

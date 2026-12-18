@@ -1,0 +1,41 @@
+{"les": "I2.6", "bestand": "werkblad.md", "soort": "woord", "was": "krediet", "wordt": "een lening", "waarom": "krediet is een woord dat een 15-jarige niet kent"}
+{"les": "I2.6", "bestand": "slides.md", "soort": "woord", "was": "krediet", "wordt": "lening", "waarom": "idem"}
+{"les": "I2.6", "bestand": "slides.md", "soort": "woord", "was": "een mens controleert een steekproef", "wordt": "een mens kijkt een deel van de uitkomsten na", "waarom": "steekproef vermijden"}
+{"les": "I2.6", "bestand": "werkblad.md", "soort": "sprong", "was": "Een model gaat hiervan leren.", "wordt": "+ uitleg van de kolommen cijfer en club", "waarom": "kolommen werden nergens uitgelegd"}
+{"les": "I2.6", "bestand": "werkblad.md", "soort": "opdracht", "was": "Je hebt een computer met Python nodig.", "wordt": "de docent geeft je het bestand", "waarom": "werkblad noemde geen bestand"}
+{"les": "I2.6", "bestand": "werkblad.md", "soort": "sprong", "was": "deelt ... door het totaal en rondt af", "wordt": "... vermenigvuldigt met 100 en rondt af", "waarom": "van deel naar procent was een stap zonder uitleg"}
+{"les": "I2.7", "bestand": "slides.md", "soort": "woord", "was": "bij elk voorbeeld in I2.2", "wordt": "bij de lijn door acht punten", "waarom": "kale lescode op een slide"}
+{"les": "I2.7", "bestand": "slides.md", "soort": "woord", "was": "Zo trainden we in I2.2", "wordt": "Zo trainde je de lijn door acht punten", "waarom": "kale lescode"}
+{"les": "I2.7", "bestand": "slides.md", "soort": "woord", "was": "verkennen/benutten ongedefinieerd", "wordt": "een uitlegregel onder de kop", "waarom": "termen stonden alleen in de notities"}
+{"les": "I2.7", "bestand": "slides.md", "soort": "woord", "was": "gradiënten volgen", "wordt": "de steilste helling volgen", "waarom": "gradiënt wordt pas in I3.3 uitgelegd"}
+{"les": "I2.7", "bestand": "werkblad.md", "soort": "opdracht", "was": "Maak een bestand ... met deze code", "wordt": "of vraag de docent om het bestand", "waarom": "30 regels overtikken is een drempel"}
+{"les": "I2.7", "bestand": "werkblad.md", "soort": "woord", "was": "speel(212)", "wordt": "uitleg van het startgetal (seed)", "waarom": "seed werd nergens uitgelegd"}
+{"les": "I2.7", "bestand": "werkblad.md", "soort": "woord", "was": "epsilon", "wordt": "epsilon is de kans om te verkennen", "waarom": "epsilon onbekend"}
+{"les": "I3.1", "bestand": "slides.md", "soort": "woord", "was": "I3.1 / I3.2 / I3.3 (vwo)", "wordt": "Vandaag / Volgende les / Daarna (vwo)", "waarom": "kale lescodes op een slide"}
+{"les": "I3.1", "bestand": "slides.md", "soort": "opdracht", "was": "(geen instructie op de slide)", "wordt": "Kleur op je blaadje de vakjes die voor T pleiten, en die voor L.", "waarom": "de opdracht stond alleen in de notities"}
+{"les": "I3.1", "bestand": "slides.md", "soort": "woord", "was": "Tweetal: de eerste twee minuten geen hulp", "wordt": "Eén typt, de ander denkt mee", "waarom": "de rollen bestuurder en navigator werden nergens uitgelegd; de regel van twee minuten staat in de notities"}
+{"les": "I3.1", "bestand": "slides.md", "soort": "woord", "was": "Wissel van bestuurder en navigator", "wordt": "Wissel: de ander typt nu", "waarom": "idem"}
+{"les": "I3.1", "bestand": "slides.md", "soort": "woord", "was": "doel, p ongedefinieerd", "wordt": "een uitlegregel onder de kop", "waarom": "variabelen werden alleen in de notities uitgelegd"}
+{"les": "I3.1", "bestand": "werkblad.md", "soort": "opdracht", "was": "Je krijgt twee bestanden", "wordt": "Je krijgt van de docent twee bestanden", "waarom": "duidelijk wie ze uitdeelt"}
+{"les": "I3.1", "bestand": "werkblad.md", "soort": "woord", "was": "paraaf", "wordt": "paraaf (handtekening)", "waarom": "paraaf kent niet iedere leerling"}
+{"les": "I3.1", "bestand": "werkblad.md", "soort": "woord", "was": "LEERSNELHEID", "wordt": "LEERSNELHEID (hoe groot elke stap is)", "waarom": "begrip niet uitgelegd op het werkblad"}
+{"les": "I3.1", "bestand": "werkblad.md", "soort": "woord", "was": "RONDES", "wordt": "RONDES (hoe vaak ... langsloopt)", "waarom": "idem"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "net als in I3.1", "wordt": "net als in het vorige practicum", "waarom": "kale lescode"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "uit I3.1", "wordt": "uit het vorige practicum", "waarom": "kale lescode"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "(uit I2.6)", "wordt": "(uit de les \"Past dit bij AI?\")", "waarom": "kale lescode"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "opdracht", "was": "Je gebruikt model.py en tekst.py", "wordt": "de docent geeft je die bestanden", "waarom": "werkblad zei niet waar de bestanden vandaan komen"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "per klasse (3 plekken)", "wordt": "per soort (letter of onderwerp)", "waarom": "klasse betekent eerder in de cursus een Python-klasse"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "Dit planblad", "wordt": "Dit blad, het planblad", "waarom": "planblad nergens uitgelegd"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "PTA", "wordt": "PTA (programma van toetsing)", "waarom": "afkorting"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "een andere drempel", "wordt": "een andere drempel (het getal waarbij ...)", "waarom": "drempel onbekend"}
+{"les": "I3.2", "bestand": "werkblad.md", "soort": "woord", "was": "verwarringstabel", "wordt": "verwarringstabel (telt ... goed en fout)", "waarom": "term uit het vwo-deel van I3.1 niet voor iedereen bekend"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "woord", "was": "In I3.1 stelde je", "wordt": "In het practicum met de T en de L stelde je", "waarom": "kale lescode"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "woord", "was": "in I3.1", "wordt": "in dat practicum", "waarom": "kale lescode"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "woord", "was": "de beste lijn uit I2.2", "wordt": "de beste lijn die je eerder vond (lijn door de acht punten)", "waarom": "kale lescode"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "woord", "was": "De toevalslus van I2.4", "wordt": "De methode met toevalsstappen van eerder", "waarom": "kale lescode"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "opdracht", "was": "Maak een bestand daal.py", "wordt": "of vraag de docent om het bestand", "waarom": "30 regels overtikken is een drempel"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "woord", "was": "lijnen", "wordt": "lijnen (elke combinatie van standen is één lijn)", "waarom": "onduidelijk wat een lijn is"}
+{"les": "I3.3", "bestand": "werkblad.md", "soort": "zin", "was": "blokcitaat met lege regel", "wordt": "één kader", "waarom": "het kader viel in tweeën"}
+{"les": "I3.3", "bestand": "slides.md", "soort": "woord", "was": "zoals in I2.7", "wordt": "zoals bij leren door belonen", "waarom": "kale lescode"}
+{"les": "I3.3", "bestand": "slides.md", "soort": "woord", "was": "a niet uitgelegd", "wordt": "a is het getal dat je verandert", "waarom": "a ontbrak op de slide"}
+{"les": "I3.3", "bestand": "slides.md", "soort": "woord", "was": "f en h ongedefinieerd", "wordt": "een uitlegregel onder de kop", "waarom": "variabelen werden alleen in de notities uitgelegd"}

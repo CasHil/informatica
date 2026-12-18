@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen op slide 7, na het spel: de leerlingen vinden eerst zelf dat je een trap oplost met de trap eronder, en dat iemand het antwoord moet weten zonder te vragen.
 
-Vaste woorden: **recursie** en een **recursieve functie** (een functie die zichzelf aanroept), het **basisgeval** (de invoer waarbij de functie het antwoord meteen geeft) en de **recursieve stap** (de aanroep van zichzelf met een invoer die dichter bij het basisgeval ligt). **Kader**, **bladwijzer** en **stapel** gebruik je zoals in D1.12. Het voorbeeld heet overal `blokjes(n)`: het aantal blokjes in een trap van hoogte n.
+Vaste woorden: **recursie** en een **recursieve functie** (een functie die zichzelf aanroept), het **basisgeval** (de waarde van n waarbij de functie het antwoord meteen geeft) en de **recursieve stap** (de aanroep van zichzelf met een waarde die dichter bij het basisgeval ligt). **Kader**, **bladwijzer** en **stapel** gebruik je zoals in D1.12. Het voorbeeld heet overal `blokjes(n)`: het aantal blokjes in een trap van hoogte n.
 
 ## Lesverloop in één oogopslag
 
@@ -208,7 +208,7 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Recursieve functie | recursieve functie | Een functie die zichzelf aanroept | `blokjes(n)` | `plus_kwadraat`, die een andere functie aanroept |
-| Basisgeval | basisgeval | De invoer waarbij de functie het antwoord meteen geeft | Regel 2 en 3 van `blokjes` | De regel met `blokjes(n - 1)` |
+| Basisgeval | basisgeval | De waarde van n waarbij de functie het antwoord meteen geeft | Regel 2 en 3 van `blokjes` | De regel met `blokjes(n - 1)` |
 | Recursieve stap | recursieve stap | De aanroep van zichzelf, dichter bij het basisgeval | `n + blokjes(n - 1)` | `tel(n + 1)` |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |

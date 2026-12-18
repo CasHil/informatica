@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo lees je de regels.** Een woord in hoofdletters is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan. Je vervangt steeds het meest linkse hoofdletterwoord. Een streepje `|` betekent "of".
+> **Zo lees je de regels.** Een woord in hoofdletters is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan. Je vervangt steeds het meest linkse hoofdletterwoord. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is het woord waar je mee begint.
 
 ## Opdracht 1: maak woorden met de Stallingtaal
 
@@ -36,7 +36,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 **c.** Schrijf een ander woord op dat bij de Stallingtaal hoort. ................
 
-**d.** Schrijf een bijna-woord op dat er niet bij hoort. Welke regel past niet?
+**d.** Schrijf een bijna-woord op: lijkt op een woord, maar hoort er niet bij. Welke regel past niet?
 
 Bijna-woord: ................ Omdat: ......................................................
 

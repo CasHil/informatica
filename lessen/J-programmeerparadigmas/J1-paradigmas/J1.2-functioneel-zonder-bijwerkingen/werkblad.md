@@ -20,7 +20,7 @@ print(namen)
 
 **a.** Schrijf op wat het programma print.
 
-**b.** Teken het geheugen tijdens de aanroep: de rij vakjes en welke namen eraan hangen (`namen`, `lijst`, `naam`, `aantal`). Controleer je antwoord bij a.
+**b.** Teken het geheugen tijdens de aanroep: de rij vakjes en welke namen eraan hangen (`namen`, `lijst`, `naam`, `aantal`). Een naam is een kaartje aan een rij vakjes, en twee namen kunnen aan dezelfde rij hangen. Controleer je antwoord bij a.
 
 **c.** Welke bijwerking heeft `voeg_toe`?
 
@@ -36,6 +36,8 @@ Schrijf achter elke functie Z (zuiver) of N (niet zuiver). Schrijf bij N de rede
 | d | `def kleinste(lijst): return min(lijst)` | | |
 | e | `def keer(lijst): lijst.reverse(); return lijst` | | |
 | f | `def gooi(): return random()` (na `from random import random`) | | |
+
+`lijst.reverse()` draait de lijst zelf om. `random()` geeft een willekeurig getal tussen 0 en 1.
 
 ## Opdracht 3: maak functies zuiver
 

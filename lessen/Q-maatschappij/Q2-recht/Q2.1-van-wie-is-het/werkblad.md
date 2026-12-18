@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **De drie vragen.** 1 **Van wie is het?** De maker heeft vanzelf auteursrecht. 2 **Heeft de maker toestemming gegeven?** Bijvoorbeeld in een licentie. 3 **Valt het onder een uitzondering?** Citeren (kort, met bron) of een kopie voor jezelf (niet doorgeven).
 
-> **Creative Commons.** **BY**: noem de maker. **SA**: jouw versie komt onder dezelfde licentie. **NC**: niet voor geld. **ND**: niet aanpassen. **CC0**: de maker geeft alle rechten op. Een vermelding heeft vier delen: titel, maker, bron en licentie.
+> **Creative Commons.** Dit zijn standaardlicenties van losse bouwstenen. **BY**: noem de maker. **SA**: jouw versie komt onder dezelfde licentie. **NC**: niet voor geld. **ND**: niet aanpassen. **CC0**: de maker geeft alle rechten op. Een vermelding heeft vier delen: titel, maker, bron en licentie.
 
 ## Opdracht 1: schrijf samen een vermelding
 
@@ -24,7 +24,7 @@ Licentie: ............................................
 
 ## Opdracht 2: beslis of het mag
 
-Beantwoord bij elke situatie de drie vragen. Schrijf als uitkomst: mag, mag niet of mag met voorwaarde. Rij e en f zijn voor vwo.
+Beantwoord bij elke situatie de drie vragen. Schrijf als uitkomst: mag, mag niet of mag met voorwaarde. Rij e en f zijn voor vwo. Tip bij e: zoek de MIT-licentie op (opensource.org/license/mit). Tip bij f: wie in loondienst iets maakt, doet dat in opdracht van zijn werkgever.
 
 | | Situatie | Van wie? | Toestemming? | Uitzondering? | Uitkomst |
 | --- | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Daan maakt een muziekloopje en zet het online.
 
 Havo: maak deze opdracht als je klaar bent.
 
-Je vindt een kleine bibliotheek met een LICENSE-bestand: de MIT-licentie. Je wilt hem in je eigen programma gebruiken.
+Je vindt een kleine bibliotheek met een LICENSE-bestand (een tekstbestand bij de code met wat je mag): de MIT-licentie. Je wilt hem in je eigen programma gebruiken.
 
 **a.** Wat mag je met de code doen?
 

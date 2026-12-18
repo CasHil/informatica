@@ -1,0 +1,399 @@
+{
+ "S.1": [
+  "begintoestand",
+  "stappenplan",
+  "teller"
+ ],
+ "S.2": [
+  "bereik",
+  "lijst",
+  "programma",
+  "uitvoer"
+ ],
+ "D1.1": [
+  "bestand",
+  "variabele"
+ ],
+ "D1.2": [
+  "datatype",
+  "invoer, uitvoer"
+ ],
+ "D1.3": [
+  "datatype",
+  "functie",
+  "invoer, uitvoer",
+  "kommagetal (type `float`)"
+ ],
+ "D1.4": [
+  "invoer, uitvoer",
+  "verdeel en heers"
+ ],
+ "D1.5": [
+  "invoer, uitvoer"
+ ],
+ "D1.6": [
+  "invoer, uitvoer"
+ ],
+ "D1.7": [
+  "`range`",
+  "teller"
+ ],
+ "D1.8": [
+  "teller"
+ ],
+ "D1.9": [
+  "functie"
+ ],
+ "D1.12": [
+  "hoofdprogramma",
+  "lijst"
+ ],
+ "D1.13": [
+  "hoofdprogramma",
+  "overschrijven"
+ ],
+ "D1.14": [
+  "teller"
+ ],
+ "D1.15": [
+  "teller"
+ ],
+ "D1.16": [
+  "lijst van dictionaries"
+ ],
+ "D1.17": [
+  "bestand"
+ ],
+ "D1.18": [
+  "record, veldnaam"
+ ],
+ "D1.19": [
+  "leesbare code"
+ ],
+ "D1.20": [
+  "invoer, uitvoer",
+  "opknappen"
+ ],
+ "D1.22": [
+  "demo",
+  "opknappen",
+  "randgeval",
+  "record, veldnaam"
+ ],
+ "D1.24": [
+  "invoer, uitvoer"
+ ],
+ "D1.28": [
+  "faculteit"
+ ],
+ "D2.2": [
+  "invoer, uitvoer"
+ ],
+ "D2.3": [
+  "invoer, uitvoer"
+ ],
+ "D2.4": [
+  "herschrijven",
+  "overschrijven"
+ ],
+ "D2.6": [
+  "criterium",
+  "invoer, uitvoer"
+ ],
+ "C3.2": [
+  "de drie vragen"
+ ],
+ "C4.1": [
+  "overloop"
+ ],
+ "C4.3": [
+  "teller"
+ ],
+ "C4.5": [
+  "tijdstap"
+ ],
+ "C4.6": [
+  "samenvoegen",
+  "stapgrootte"
+ ],
+ "C5.1": [
+  "kruispunt"
+ ],
+ "C5.2": [
+  "query"
+ ],
+ "C5.3": [
+  "JOIN",
+  "rij (array)"
+ ],
+ "C5.4": [
+  "query"
+ ],
+ "C5.5": [
+  "CSV",
+  "JSON",
+  "query"
+ ],
+ "C5.6": [
+  "sensor"
+ ],
+ "B1.2": [
+  "beste geval, ergste geval",
+  "binair zoeken",
+  "lineair",
+  "wijzer"
+ ],
+ "B1.3": [
+  "lineair",
+  "log₂ n",
+  "wijzer"
+ ],
+ "B1.5": [
+  "teller",
+  "verdeel en heers"
+ ],
+ "B1.6": [
+  "wijzer"
+ ],
+ "B1.7": [
+  "teller"
+ ],
+ "B1.10": [
+  "groeiklasse"
+ ],
+ "B2.1": [
+  "record, veldnaam",
+  "tupel"
+ ],
+ "B2.2": [
+  "de drie vragen"
+ ],
+ "B2.4": [
+  "zwakke plek"
+ ],
+ "B3.2": [
+  "ontbrekende pijl"
+ ],
+ "B4.2": [
+  "BNF"
+ ],
+ "B4.3": [
+  "omweg"
+ ],
+ "B4.5": [
+  "compiler"
+ ],
+ "E1.1": [
+  "besturingssysteem",
+  "sensor",
+  "werkgeheugen"
+ ],
+ "E1.2": [
+  "overschrijven"
+ ],
+ "E1.3": [
+  "besturingssysteem",
+  "rekeneenheid"
+ ],
+ "E1.4": [
+  "machinecode"
+ ],
+ "E1.5": [
+  "pakketje"
+ ],
+ "E1.7": [
+  "bereik"
+ ],
+ "E2.2": [
+  "open slot"
+ ],
+ "E2.3": [
+  "correctie"
+ ],
+ "F1.1": [
+  "contrastverhouding",
+  "vergissing"
+ ],
+ "P.1": [
+  "moet-eis"
+ ],
+ "P.4": [
+  "dunste lijn",
+  "klaar-als"
+ ],
+ "P.6": [
+  "opdrachtkaart"
+ ],
+ "P.8": [
+  "README"
+ ],
+ "G1.6": [
+  "Turingmachine"
+ ],
+ "G2.2": [
+  "stopprobleem"
+ ],
+ "G2.4": [
+  "doorrekenen"
+ ],
+ "H1.5": [
+  "query"
+ ],
+ "I1.1": [
+  "instructie"
+ ],
+ "I1.2": [
+  "sensor"
+ ],
+ "I2.3": [
+  "XOR",
+  "doorrekenen"
+ ],
+ "I2.4": [
+  "`filter`",
+  "ruis",
+  "trainingsdata"
+ ],
+ "I2.7": [
+  "helling"
+ ],
+ "I3.2": [
+  "drempel",
+  "planblad"
+ ],
+ "J1.1": [
+  "functioneel"
+ ],
+ "J1.2": [
+  "`filter`",
+  "`reduce`"
+ ],
+ "J1.5": [
+  "overerving (bovenklasse, subklasse)"
+ ],
+ "J1.8": [
+  "hogere-ordefunctie"
+ ],
+ "J2.1": [
+  "sensor"
+ ],
+ "K3.1": [
+  "instructieset"
+ ],
+ "K4.1": [
+  "klokslag",
+  "microcontroller",
+  "sensor"
+ ],
+ "K4.2": [
+  "klokslag",
+  "microcontroller",
+  "planblad",
+  "signaal"
+ ],
+ "L3.1": [
+  "deadline"
+ ],
+ "L3.2": [
+  "drempel",
+  "simulatie"
+ ],
+ "L4.1": [
+  "bewijst niet",
+  "opvallen"
+ ],
+ "L4.2": [
+  "certificaat",
+  "sleutelpaar"
+ ],
+ "L4.3": [
+  "restrisico"
+ ],
+ "M1.1": [
+  "simulatie"
+ ],
+ "M1.2": [
+  "signaal",
+  "simulatie"
+ ],
+ "M1.3": [
+  "signaal",
+  "simulatie"
+ ],
+ "M1.4": [
+  "afwijking",
+  "simulatie"
+ ],
+ "M2.1": [
+  "regelkring",
+  "simulatie"
+ ],
+ "M2.4": [
+  "commando"
+ ],
+ "M2.7": [
+  "gemiddelde afwijking"
+ ],
+ "N1.6": [
+  "computervredebreuk"
+ ],
+ "N2.2": [
+  "open slot"
+ ],
+ "N2.3": [
+  "open slot"
+ ],
+ "N2.5": [
+  "open slot",
+  "poort"
+ ],
+ "O2.1": [
+  "test vooraf"
+ ],
+ "O3.3": [
+  "instructie"
+ ],
+ "Q1.1": [
+  "simulatie"
+ ],
+ "Q1.2": [
+  "simulatie"
+ ],
+ "Q1.3": [
+  "simulatie"
+ ],
+ "Q2.2": [
+  "kwetsbaarheid"
+ ],
+ "Q4.1": [
+  "opvallen",
+  "simulatie"
+ ],
+ "R2.5": [
+  "overschrijven",
+  "proefplan"
+ ],
+ "R2.6": [
+  "overschrijven"
+ ],
+ "UX2.1": [
+  "prototype"
+ ],
+ "UX2.2": [
+  "prototype"
+ ],
+ "UX2.3": [
+  "prototype"
+ ],
+ "UX2.4": [
+  "prototype"
+ ],
+ "UX2.5": [
+  "prototype"
+ ],
+ "UX2.6": [
+  "run",
+  "schudtest",
+  "toevalskans"
+ ]
+}

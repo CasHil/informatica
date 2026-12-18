@@ -268,11 +268,11 @@ Ik loop eerst langs de leerlingen die bij controle 1 en 4 twijfelden.
 
 # Exit-ticket
 
-Z: Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2.
+Probleem Z: Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2.
 
 1. Teken de rij van Z in de matrix
 2. Wat is de score van Z?
-3. Y: ernst 4, één tester. Aanpakken?
+3. Probleem Y: ernst 4, één tester. Aanpakken?
 4. Schrijf een verbeterpunt voor Z
 
 <!--

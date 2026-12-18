@@ -24,7 +24,7 @@ clicks: 1
 
 # Een naam staat niet in het DNS-boek. Wat gebeurt er?
 
-Zoals in E1.7. Schrijf de letter op je wisbordje.
+Dit ken je uit de kernles over DNS. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['De router kiest een ander adres', 'Het pakketje wordt toch verstuurd', 'De computer maakt zelf een adres', 'Je krijgt geen adres: server niet gevonden']" :goed="3" />
 
@@ -185,6 +185,8 @@ clicks: 5
 ---
 
 # Een onthouden adres kan verouderd zijn
+
+TTL is de tijd dat de resolver een adres onthoudt.
 
 <TtlLijn />
 

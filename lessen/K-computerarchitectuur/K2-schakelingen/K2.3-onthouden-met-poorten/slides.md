@@ -22,7 +22,7 @@ clicks: 1
 
 # 1 + 1 + 1 in de volledige opteller: wat komt eruit?
 
-Ophalen uit K2.2. Schrijf de letter op je wisbordje.
+Ophalen van de vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['som 0, Ouit 1', 'som 1, Ouit 0', 'som 1, Ouit 1', 'som 0, Ouit 0']" :goed="2" />
 
@@ -52,6 +52,8 @@ clicks: 5
 ---
 
 # Wat is Q na elke klik?
+
+Q is de bit die de schakeling bewaart. S en R zijn twee schakelaars.
 
 <Schakeling
   :ingangen="['S', 'R']"
@@ -120,6 +122,8 @@ layout: default
 ---
 
 # De uitvoer loopt terug naar de ingang
+
+NOR is een OR met een NOT erachter: 1 alleen als beide ingangen 0 zijn.
 
 <Schakeling
   :ingangen="['S', 'R']"
@@ -202,7 +206,7 @@ Wie 1, 1, 0, 1 heeft, kijkt niet naar wat er vóór de laatste stap gebeurde. He
 clicks: 5
 ---
 
-# Zo loopt een signaal rond: stap voor stap
+# Zo loopt de waarde rond: stap voor stap
 
 <Schakeling
   :ingangen="['S', 'R']"
@@ -215,7 +219,7 @@ clicks: 5
   :uitgangen="[{ naam: 'Q', van: 'n1' }, { naam: 'niet Q', van: 'n2' }]"
   :tekst="[
     'Q is 0 en niet Q is 1. S en R zijn 0: dit blijft zo.',
-    'Ik zet S op 1. De poorten hebben nog niet gerekend.',
+    'Ik zet S op 1. Een tik is een ronde waarin alle poorten opnieuw rekenen. Die is er nog niet.',
     'Tik 1: de onderste NOR krijgt S = 1, dus zijn uitvoer wordt 0.',
     'Tik 2: de bovenste NOR ziet R = 0 en niet Q = 0, dus Q wordt 1.',
     'Ik zet S weer op 0.',
@@ -345,7 +349,7 @@ layout: end
 
 # Optellen en onthouden: wat kan een chip nog meer?
 
-Volgende les: de rekeneenheid
+Volgende les: een schakeling die optelt, aftrekt en meer
 
 <!--
 AFSLUITING (0:49). We hebben twee bouwstenen: een opteller en een geheugenbit. In K2.4 zetten we vier volledige optellers achter elkaar en laten we ze ook aftrekken: een rekeneenheid.

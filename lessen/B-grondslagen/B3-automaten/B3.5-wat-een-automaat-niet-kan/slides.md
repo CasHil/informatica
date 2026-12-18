@@ -186,6 +186,8 @@ clicks: 5
 
 <Duivenhok :k="3" :toewijzing="[0, 1, 2, 1]" />
 
+<p class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">Een voorvoegsel is het begin van een woord. Een staart komt erachter.</p>
+
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Stel dat er een automaat met drie toestanden is die aabb, aaabbb en alle woorden a^n b^n kan. Ik laat zien dat dat niet kan. Eén klik per denkstap.
 De klas voorspelt per klik in welke toestand het voorvoegsel eindigt; ik zeg dat ze letten op welke toestand dubbel is, en een leerling verklaart waarom dat een tegenspraak geeft.
@@ -386,7 +388,7 @@ layout: end
 
 # Wie kan dit dan wel?
 
-Volgende les: grammatica's
+Volgende les: regels die woorden maken
 
 <!--
 AFSLUITING (0:49). Een programma met een teller kan het, een eindige automaat niet. De volgende les is B4.1: een taal beschrijven met regels, een grammatica. In B4.5 zien we waarom zulke regels deze taal wel aankunnen.

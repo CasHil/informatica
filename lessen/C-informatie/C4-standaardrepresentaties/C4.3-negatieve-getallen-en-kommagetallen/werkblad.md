@@ -94,7 +94,7 @@ print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 
 **a.** Tel 00000101 (5) en 11111011 (-5) onder elkaar op. Wat gebeurt er met de negende bit?
 
-**b.** Leg uit waarom "alle bits omdraaien en er 1 bijtellen" altijd het getal met een min-teken geeft. Gebruik dit: n plus n met alle bits omgedraaid is 11111111, dat is 255.
+**b.** Leg uit waarom "alle bits omdraaien en er 1 bijtellen" altijd het getal met een min-teken geeft. Gebruik dit: een getal plus datzelfde getal met alle bits omgedraaid is 11111111, dat is 255.
 
 **c.** Van welk getal tot welk getal loopt een getal met min-teken in 16 bits? En in 32 bits? Schrijf het met machten van 2.
 
@@ -115,7 +115,7 @@ print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 
 ## Opdracht 7: controleer met Python
 
-**a.** Draai deze drie regels. Welk getal bewaart Python precies?
+**a.** Draai deze drie regels. `".20f"` laat 20 cijfers achter de komma zien. Welk getal bewaart Python precies?
 
 ```python
 print(format(0.1, ".20f"))

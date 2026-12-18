@@ -33,7 +33,7 @@ AXXM ZWO QPUWPQ AWWQ NW VXUNW QWW WA DWMOWR ZWO ATWO XXA KW XAKWMWA
 
 **b.** Welke letter komt het vaakst voor?
 
-**c.** Welke letter is dat echt, denk je? Leg uit waarom.
+**c.** Welke letter is dat echt, denk je? Leg uit waarom. Tip: welke letter zit in veel korte woorden zoals "de", "het" en "een"?
 
 **d.** Schrijf de eerste twee woorden van het briefje op.
 
@@ -109,7 +109,7 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 1. Caesar, met een geheime sleutel van 1 tot en met 25.
 2. Een gehusseld alfabet als sleutel.
 3. Een sleutelwoord van 12 willekeurige letters.
-4. AES met een sleutel van 128 bit, in een bekende chat-app die dat standaard doet.
+4. AES (een moderne, geteste manier van versleutelen) met een sleutel van 128 bit, in een bekende chat-app die dat standaard doet.
 
 **a.** Zet de voorstellen van minst naar meest veilig.
 
@@ -117,7 +117,7 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 
 **c.** Voorstel 3 en 4 hebben allebei een sleutel. Leg uit waarom voorstel 4 toch beter is.
 
-**d.** Welk risico uit je risicoanalyse (N1.5) dekt versleuteling?
+**d.** Welk risico uit de risicoanalyse van de zwemclub dekt versleuteling?
 
 **e.** Welke eigenschap beschermt versleuteling: vertrouwelijkheid, integriteit of beschikbaarheid?
 
@@ -144,7 +144,7 @@ Reken met de nummers van de alfabetstrook. Na 25 begin je weer bij 0 (modulo 26)
 
 ## Opdracht 6: Programmeer het geheimschrift
 
-Je hebt een computer nodig; reken op ongeveer 15 minuten. `ALFABET.find("D")` geeft de plek van de letter D in ALFABET, hier 3 (de eerste plek is 0). Dat is het getal van de alfabetstrook.
+Je hebt een computer nodig; reken op ongeveer 15 minuten. In `a % b` is `%` de rest na delen door `b`: zo begin je na Z weer bij A. `ALFABET.find("D")` geeft de plek van de letter D in ALFABET, hier 3 (de eerste plek is 0). Dat is het getal van de alfabetstrook.
 
 ```python
 ALFABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"

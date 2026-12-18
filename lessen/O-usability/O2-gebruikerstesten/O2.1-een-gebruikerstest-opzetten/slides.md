@@ -22,7 +22,7 @@ clicks: 1
 
 # Welke notitie is een waarneming?
 
-Zoals in P.10: wat je ziet en hoort, zonder oordeel.
+Een waarneming is wat je ziet en hoort, zonder oordeel.
 
 <Keuze :opties="['Ria vindt de knop onduidelijk', 'Ria wacht tien seconden en tikt op Terug', 'De knop is te klein', 'Ria is niet handig']" :goed="1" />
 
@@ -101,7 +101,7 @@ Elk doel komt terug: doel 1 bij controle 1 en 5, doel 2 bij controle 2, doel 3 b
 clicks: 3
 ---
 
-# Een taak heeft een doel en een situatie
+# Een taak (een scenario) heeft een doel en een situatie
 
 <Onthul :kop="['Onderdeel', 'Voorbeeld']" :breed="[330, 560]" :rijen="[
   ['Een doel: wat wil je bereiken?', 'het boek ophalen'],

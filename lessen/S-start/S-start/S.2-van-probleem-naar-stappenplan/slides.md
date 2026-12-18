@@ -86,7 +86,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: eindvakje en kijkrichting noemen
+- Uitvoeren: zeggen waar de robot eindigt en kijkt
 - Schrijven: een stappenplan, een fout verbeteren
 - Opschrijven: een herhaling met herhaal
 
@@ -283,7 +283,7 @@ vooruit, draai rechts, vooruit, vooruit
 
 1. Waar eindigt de robot, en waar kijkt hij heen?
 2. De vlag staat op B3. Verbeter het stappenplan.
-3. Schrijf korter: `vooruit, draai links, vooruit, draai links`
+3. Schrijf korter met `herhaal`: `vooruit, draai links, vooruit, draai links`
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

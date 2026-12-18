@@ -37,7 +37,7 @@ Na de klik zeg ik: "Een afspraak. Maar wat spreek je dan precies af? Dat gaan ju
 
 ---
 
-# Deze unit gaat over afspraken in een netwerk
+# Dit thema gaat over afspraken in een netwerk
 
 - Nu: wat een protocol is
 - Daarna: lagen van kabel tot app
@@ -133,7 +133,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Uitleggen: formaat en volgorde noemen
-- Controleren: de geschonden regel aanwijzen
+- Controleren: de regel aanwijzen die niet klopt
 - Uitleggen: waarom standaarden apparaten laten samenwerken
 
 </Stagger>
@@ -186,7 +186,7 @@ clicks: 1
 
 # Een klant stuurt als eerste bericht BESTEL 2 jam
 
-Welk deel van de afspraak is geschonden?
+Welk deel van de afspraak klopt niet?
 
 <Keuze :opties="['Het formaat', 'De volgorde', 'Allebei', 'Geen van beide']" :goed="1" />
 
@@ -311,6 +311,8 @@ clicks: 7
 ---
 
 # Echte protocollen lijken op BESTEL
+
+SMTP is het protocol waarmee je e-mail verstuurt.
 
 <Gesprek :beurt="false" :berichten="[
   { van: 'server', tekst: '220 mail.example.org klaar' },

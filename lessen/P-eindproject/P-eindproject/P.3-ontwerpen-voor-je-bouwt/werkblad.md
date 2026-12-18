@@ -14,7 +14,7 @@ Leg je eisenlijst van P.2 op tafel. Blad 5 tot en met 9 samen zijn mijlpaal 3: h
 | --- | --- | --- | --- |
 | genoeg_spelers | | | genoeg_spelers(8, 8) geeft ........ |
 
-**De kaart van de buren.** Je krijgt een functiekaart van de buurgroep. Schrijf een aanroep op, en wat eruit komt.
+**De kaart van de buren.** Schrijf op papier de kaart van één functie van jullie product en ruil met de buurgroep. Je krijgt hun kaart. Schrijf een aanroep op, en wat eruit komt.
 
 Aanroep: ............................................  Uitkomst: ............................................
 
@@ -100,7 +100,7 @@ Waar staat het bestand uiteindelijk? ...........................................
 
 ## Blad 9: past alles?
 
-Controleer het ontwerp. Verdeel de punten over de groep.
+Controleer het ontwerp. Verdeel de zes controles over de groep.
 
 | Controle | Klopt? | Wat moet er aan? |
 | --- | --- | --- |
@@ -125,4 +125,4 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 - Maak de bladen af die nog niet af zijn (ongeveer 25 minuten).
 - Vwo: een randgeval bij elke kaart, de tweede structuur met je keuze en de drie situaties bij de lagen (ongeveer 5 minuten extra).
-- Lever blad 5 tot en met 9 samen in. Je docent leest het en schrijft er terugkoppeling bij.
+- Lever blad 5 tot en met 9 samen in. Je docent leest het en schrijft er commentaar bij.

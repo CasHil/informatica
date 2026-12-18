@@ -252,7 +252,7 @@ Heeft minder dan 80% het goed, dan zet ik de twee grensvragen van slide 13 op he
 
 # Onlineplatforms mogen niet misleiden met hun schermen
 
-De Digital Services Act (EU, 2022), artikel 25. Het geldt voor onlineplatforms, niet voor kleine bedrijven.
+De Digital Services Act (EU, 2022), artikel 25. Een onlineplatform is een site of app zoals sociale media of een marktplaats. Kleine bedrijven vallen erbuiten.
 
 <!--
 UITLEG, de regel erbij (0:30 tot 0:31). Ik zeg het in één zin, als feit en niet als antwoord op de vraag wat jij ervan vindt.

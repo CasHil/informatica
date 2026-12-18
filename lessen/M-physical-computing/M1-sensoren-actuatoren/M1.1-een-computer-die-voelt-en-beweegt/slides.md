@@ -284,7 +284,7 @@ class: cols-2-slide
 **Zo start je**
 
 1. Open de editor
-2. Plak de regels uit `start.py`
+2. Plak de regels uit `start.py` (van je docent)
 3. Zet het programma erachter
 4. Start op de micro:bit of computer
 

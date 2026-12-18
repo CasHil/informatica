@@ -126,7 +126,7 @@ Zeg dan:
 
 1. "Maak in je tweetal opdracht 1 tot en met 4. Vwo stelt de vragen van opdracht 2 aan een ander tweetal."
 2. "De eerste twee minuten werk je zonder hulp. Vast? Eerst je buur, dan ik."
-3. "Klaar? Begin aan opdracht 5. Bewaar het werkblad voor UX2.2."
+3. "Klaar? Begin aan opdracht 5. Bewaar het werkblad voor de volgende les."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |

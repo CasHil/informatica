@@ -6,7 +6,7 @@ De websites op dit blad zijn voorbeelden: example.com en example.nl.
 
 ## Opdracht 1: lees een uitwisseling
 
-Bovenaan staat steeds het verzoek van de browser, daaronder het antwoord van de server.
+Browser en server praten met elkaar volgens de afspraak HTTP. Bovenaan staat steeds het verzoek van de browser, daaronder het antwoord van de server.
 
 **a.** Vul in.
 
@@ -112,7 +112,7 @@ GET  /plaatje.jpg    404
 
 **b.** Waarom kan de browser de plaatjes niet tegelijk met de HTML opvragen?
 
-**c.** Elk verzoek duurt 50 ms. Een pagina heeft één HTML-bestand en daarna 20 andere bestanden. Hoe lang duurt het laden als alles achter elkaar gaat? En als de browser na de HTML steeds vijf bestanden tegelijk ophaalt?
+**c.** Elk verzoek duurt 50 milliseconden (ms). Een pagina heeft één HTML-bestand en daarna 20 andere bestanden. Hoe lang duurt het laden als alles achter elkaar gaat? En als de browser na de HTML steeds vijf bestanden tegelijk ophaalt?
 
 ## Opdracht 6: kijk mee in je browser (extra)
 
@@ -126,7 +126,7 @@ Vul in.
 
 Statuscode van het eerste verzoek: ........  Aantal verzoeken: ........
 
-Eén kopregel van het antwoord: ............................
+Eén kopregel van het antwoord (een regel als `Content-Type: text/html`): ............................
 
 ## Opdracht 7: laat Python het verzoek sturen (extra)
 

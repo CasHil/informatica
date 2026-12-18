@@ -84,7 +84,7 @@ Met p is 0,9 en één klok van 1 GHz: tijd = 100 × (0,1 + 0,9 : kernen).
 
 ## Opdracht 5: `MAAL` en klokslagen (vwo)
 
-In K3.1 bouwde je 5 × x met `LAAD` en vier keer `TEL`. Zonder `TOON` en `STOP` is dat `LAAD 12`, vier keer `TEL 12`, `BEWAAR 13`: zes instructies. Een chip met `MAAL` doet het in drie: `LAAD 12`, `MAAL 14`, `BEWAAR 13`. Neem aan dat elke instructie één klokslag kost, behalve `MAAL`: die kost m slagen.
+In een eerdere les bouwde je 5 × x met `LAAD` en vier keer `TEL`. Zonder `TOON` en `STOP` is dat `LAAD 12`, vier keer `TEL 12`, `BEWAAR 13`: zes instructies. Een chip met `MAAL` (A wordt A × de inhoud van een cel) doet het in drie: `LAAD 12`, `MAAL 14`, `BEWAAR 13`. Neem aan dat elke instructie één slag van de klok kost, behalve `MAAL`: die kost m slagen.
 
 **a.** Hoeveel slagen kost het programma zonder `MAAL`? En met `MAAL`, uitgedrukt in m?
 
@@ -134,3 +134,5 @@ Afgeronde ordes van grootte, voor opdracht 2.
 | laptop | 4 tot 16 | 3 tot 5 GHz | 15 tot 60 W | x86 of ARM |
 | server | tientallen tot ruim honderd | 2 tot 4 GHz | 150 tot 400 W per chip | veel gebruikers tegelijk, veel geheugen |
 | supercomputer | miljoenen (met grafische chips) | 2 tot 3 GHz | miljoenen watts voor de hele machine | taken die extreem goed te verdelen zijn |
+
+ARM en x86 zijn namen van instructiesets. 1 MHz is een miljoen slagen per seconde.

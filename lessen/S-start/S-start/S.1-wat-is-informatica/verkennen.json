@@ -35,7 +35,7 @@
     "dia": 10,
     "slug": "toestanden-en-overtochten",
     "titel": "Toestanden en overtochten",
-    "intro": "Je ziet de puzzel als kaart: elke toestand is een vakje (wie links | wie rechts, met B, W, G en K), elke overtocht een lijn. Het begin is BWGK | -: iedereen links. Klik op **Volgende**: de kaart groeit stap voor stap.",
+    "intro": "Je ziet de puzzel als kaart: elke toestand is een vakje (wie links | wie rechts; B is de boer, W de wolf, G de geit, K de kool), elke overtocht een lijn. Het begin is BWGK | -: iedereen links. Klik op **Volgende**: de kaart groeit stap voor stap.",
     "begrippen": [
       {
         "term": "Onveilige toestand",

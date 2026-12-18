@@ -96,7 +96,7 @@ CONTROLE 2b (mondeling, wisbordje ja of nee): "Is 47 × 53 = 2491 uitrekenen ook
 # Na deze les kun je …
 
 - Uitleggen: waarom een open slot veilig is
-- Versleutelen en ontsleutelen met pow
+- Versleutelen en ontsleutelen met de functie pow
 - Uitrekenen: de private sleutel d
 
 Zo zie je dat het slot van HTTPS rekenwerk is, geen magie.
@@ -113,7 +113,7 @@ clicks: 3
 
 # Versleutelen is rekenen met de rest
 
-Je letter is m (A is 1). Het slot is c = m ** e % n, met n = 55 en e = 3.
+Je letter is m (A is 1). Het versleutelde getal is c = m ** e % n, met n = 55 (een klok met 55 plekken) en e = 3.
 
 <Voorspel :breed="260" :rijen="[
   { code: '8 ** 3 % 55', uit: '17', bij: 'de letter H wordt 17' },
@@ -164,7 +164,7 @@ const stappenO = [
   { regel: 2, vars: { e: 3 }, zeg: 'Het getal e hoort bij het slot. Ook openbaar.' },
   { regel: 3, vars: { d: 27 }, zeg: 'Dit is de sleutel. Alleen Sam kent hem.' },
   { regel: 4, vars: { m: 8 }, zeg: 'Noor wil de H sturen: m is 8.' },
-  { regel: 5, vars: { c: 17 }, zeg: 'Noor doet het slot dicht: 8 tot de 3, rest bij 55. Dat geeft 17.' },
+  { regel: 5, vars: { c: 17 }, zeg: 'Noor doet het slot dicht: pow(8, 3, 55) is 8 ** 3 % 55, dus 8 tot de 3, rest bij 55. Dat geeft 17.' },
   { regel: 6, vars: { terug: 8 }, zeg: 'Sam doet het open met zijn sleutel: 17 tot de 27, rest bij 55. Dat geeft weer 8.' },
   { regel: 7, uit: '17 8', zeg: 'De 17 ging over het internet. De 8 is alleen bij Sam.' },
 ]

@@ -93,7 +93,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: kaartjes met NOT NULL en REFERENCES
+- Schrijven: tabellen met NOT NULL en REFERENCES
 - Voorspellen: wordt deze INSERT geweigerd, en waarom?
 - Bouwen: de bieb in de goede volgorde
 
@@ -248,6 +248,8 @@ clicks: 1
 ---
 
 # FOREIGN KEY constraint failed. Wat is mis?
+
+Een constraint is een regel van de database.
 
 <Keuze :opties="['De tabel bestaat niet', 'Een verwijzing wijst naar een rij die niet bestaat', 'Een kolom is leeg', 'Een sleutel komt dubbel voor']" :goed="1" />
 

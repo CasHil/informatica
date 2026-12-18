@@ -344,7 +344,7 @@ Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1c. 
 # Laat zien wat je meeneemt
 
 1. Schrijf het laatje voor q1 + a → q1 en q1 + b → q2
-2. Wat doet de lus bij een ontbrekende pijl?
+2. Wat doet de functie bij een ontbrekende pijl?
 3. Wat snap je nog niet helemaal?
 
 <!--
@@ -360,7 +360,7 @@ layout: end
 
 # Dezelfde functie, andere tabel
 
-Vwo: wat een automaat niet kan. Havo: grammatica's
+Vwo: wat een automaat niet kan. Havo: regels die woorden maken
 
 <!--
 AFSLUITING (0:49). Eén functie werkt voor elke automaat: je verandert alleen de tabel. Vwo: in B3.5 zien we wat een automaat niet kan, omdat hij maar een vast aantal toestanden heeft. Havo: B4.1 gaat over grammatica's.

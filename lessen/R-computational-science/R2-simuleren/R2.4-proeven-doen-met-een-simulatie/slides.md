@@ -41,6 +41,8 @@ clicks: 1
 
 # Sam en Noor doen dezelfde proef van 5 runs
 
+Een proef is een aantal runs; de uitkomst is hun gemiddelde.
+
 <div style="display: flex; gap: 60px; align-items: flex-end; margin: 14px 0 10px">
 <div><div class="les-bijschrift" style="margin: 0">Sam: 40 van de 100 gevaccineerd</div><div style="font-size: 110px; font-weight: 900; line-height: 1">27,6</div><div class="les-bijschrift" style="margin: 0">gemiddeld ziek geweest</div></div>
 <div><div class="les-bijschrift" style="margin: 0">Noor: precies dezelfde instellingen</div><div style="font-size: 110px; font-weight: 900; line-height: 1">1,2</div><div class="les-bijschrift" style="margin: 0">gemiddeld ziek geweest</div></div>
@@ -120,6 +122,8 @@ gemiddelde, kleinste, grootste, op_gang = proef(0, 100)
 ```
 
 `69.65  1  100  74`
+
+Dat zijn: het gemiddelde, de kleinste, de grootste en hoe vaak het op gang kwam.
 
 <!--
 UITLEG stap 1, vervolg en CONTROLE 1 (0:13 tot 0:14). proef(gevaccineerd, herhalingen) draait een_run zo vaak en geeft vier getallen terug: het gemiddelde aantal ziek geweest, de kleinste en de grootste uitkomst, en in hoeveel runs de epidemie op gang kwam (10 of meer ziek geweest).
@@ -308,7 +312,7 @@ Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huis
 
 # Wat neem je mee uit deze les?
 
-1. Vijf runs geven 2,0. Dus het werkt?
+1. Een proef van vijf runs geeft 2,0. Is dat genoeg?
 2. Je test de contacten. Wat houd je gelijk?
 3. Schrijf een conclusie bij de getallen hieronder.
 

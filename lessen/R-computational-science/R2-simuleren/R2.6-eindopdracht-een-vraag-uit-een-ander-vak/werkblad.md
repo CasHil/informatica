@@ -75,7 +75,7 @@ Schrijf in je eigen woorden een verslag van één tot twee pagina's, met zes del
 5. **Conclusie**: je conclusie van opdracht 5.
 6. **Terugblik**: wat ging mis, wat was de oorzaak en wat kan dit model niet?
 
-Voeg je programma toe. Schrijf onderaan waarbij je hulp had (partner, voorbeeld, website, taalmodel) en waarvoor.
+Voeg je programma toe. Schrijf onderaan waarbij je hulp had (partner, voorbeeld, website, AI-chatbot) en waarvoor.
 
 ## Hier krijg je een cijfer voor
 
@@ -95,8 +95,8 @@ Je krijgt alleen een cijfer als je het verslag hebt ingeleverd en het gesprek he
 
 ## Eigen werk
 
-- Dit mag: hulp van je partner bij het model, een voorbeeld uit de les, en uitleg van een website of een taalmodel.
-- Dit mag niet: werk overschrijven, of een programma of verslag laten schrijven door een ander of een taalmodel als je het niet kunt uitleggen.
+- Dit mag: hulp van je partner bij het model, een voorbeeld uit de les, en uitleg van een website of een AI-chatbot.
+- Dit mag niet: werk overschrijven, of een programma of verslag laten schrijven door een ander of een AI-chatbot als je het niet kunt uitleggen.
 - In het gesprek leg je je eigen code uit, en wat er gebeurt als je een instelling verandert. Lukt dat niet, dan krijg je nog geen cijfer, maar eerst een extra gesprek.
 - Schrijf in je logboek waarvoor je hulp had.
 

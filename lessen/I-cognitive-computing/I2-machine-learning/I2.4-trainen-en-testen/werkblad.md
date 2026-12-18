@@ -37,7 +37,7 @@ Gemiddelde fout per leerling (het totaal gedeeld door 4): ........
 
 ## Opdracht 2: welk model kies je?
 
-Vier modellen met hun gemiddelde fout per voorbeeld.
+Vier modellen met hun gemiddelde fout per voorbeeld. De trainingsfout is de fout op de voorbeelden waarop het model leerde, de testfout die op nieuwe voorbeelden. Te simpel: beide fouten zijn groot.
 
 **a.** Vul de tabel in.
 
@@ -78,6 +78,8 @@ for ronde in range(200):
 
 **a.** Aan het begin is `a` = 0, `b` = 0 en `beste` = 299,0. In de tabel staan de proeven van de eerste vijf rondes. Vul de rest in.
 
+> **Zo werkt het.** Is de fout van de proef kleiner dan `beste`? Dan houd je de proef (ja): a, b en `beste` worden die van de proef. Anders (nee) blijven ze zoals ze waren.
+
 | ronde | proef a | proef b | fout van de proef | houden? (ja of nee) | a en b daarna | beste daarna |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | −0,073 | 0,208 | 314,99 | | | |
@@ -98,7 +100,7 @@ for ronde in range(200):
 
 ## Opdracht 6: de kloof in Python
 
-Je hebt een computer met Python nodig. Dit programma maakt zelf cijfers: 0,7 · uren + 2,7, plus toeval tussen −1 en 1. Het traint de lijn op de eerste *n* voorbeelden en meet de fout op 200 testvoorbeelden.
+Je hebt een computer met Python nodig. Dit programma maakt zelf cijfers: 0,7 · uren + 2,7, plus toeval tussen −1 en 1 (dezelfde `seed` geeft steeds hetzelfde "toeval"). Het traint de lijn op de eerste *n* voorbeelden en meet de fout op 200 testvoorbeelden.
 
 ```python
 import random

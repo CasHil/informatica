@@ -21,7 +21,7 @@ De korte versie van het project en de beoordeling staat op het werkblad; vandaag
 clicks: 1
 ---
 
-# Noor zegt: "De app is stom." Wat mis je?
+# Noor zegt: "De app is stom." Wat weet je nog niet?
 
 Schrijf de letter op je wisbordje.
 

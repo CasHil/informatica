@@ -171,7 +171,7 @@ print(percentage(voldoendes, len(cijfers)), "procent")
 | eerste regel van de uitvoer | | |
 | tweede regel van de uitvoer | | |
 
-**b.** Inperken. Zet prints en houd een logboek bij: elke regel is één print.
+**b.** Inperken. Zet prints en houd een logboek bij: elke rij van de tabel is één print.
 
 | waar zet ik de print? | wat verwacht ik? | wat krijg ik? | wat weet ik nu? |
 | --- | --- | --- | --- |

@@ -57,7 +57,7 @@ De huiswerkapp Studiehulp bewaart je cijfers, je school en wanneer je oefent. Be
 
 ## Opdracht 4: een groep waarin iedereen hetzelfde heeft (vwo)
 
-De zwemclub heeft zes leden grover gemaakt. Nu is k gelijk aan 3.
+De zwemclub heeft zes leden grover gemaakt. Nu is k gelijk aan 3. Een bijzonderheid is een medische eigenschap, zoals diabetes.
 
 | Rij | Geboortejaar | Postcode | Bijzonderheid |
 | --- | --- | --- | --- |

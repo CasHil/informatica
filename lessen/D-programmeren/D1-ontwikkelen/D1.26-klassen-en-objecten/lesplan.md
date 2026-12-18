@@ -219,6 +219,7 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 | Klasse | klasse | De mal waarmee je objecten maakt | `class Speler:` | `noor`, dat is een object |
 | Object | object | Eén ding dat met de mal is gemaakt | `noor = Speler("Noor")` | De klasse `Speler` zelf |
 | `self` | `self` | Het object voor de punt, bij een aanroep van een methode | Bij `daan.raak()` het object van `daan` | De klasse, of alle objecten |
+| Eigenschap van een object | attribuut | Een vakje dat bij één object hoort, met een punt erachter | `noor.levens` | `levens` zonder object ervoor |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

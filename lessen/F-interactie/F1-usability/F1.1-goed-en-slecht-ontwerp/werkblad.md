@@ -25,14 +25,14 @@ Je zag drie voorbeelden: het formulier, de pictogrammen en de deur.
 
 ## Opdracht 2: bij welke vraag hoort de klacht?
 
-Zet bij elke klacht het nummer van de vraag: 1, 2 of 3. Een grensgeval mag twee nummers hebben, als je uitlegt waarom.
+Zet bij elke klacht het nummer van de vraag: 1, 2 of 3. Past een klacht bij twee vragen, dan mag je twee nummers noteren, als je uitlegt waarom.
 
 | klacht | vraag |
 | --- | --- |
 | **a.** Een kaartjesautomaat heeft vier knoppen zonder tekst. | |
 | **b.** Je steekt je pas in een automaat. Het scherm toont niets, je weet niet of de pas is gelezen. | |
 | **c.** In de schoolapp tik je per ongeluk op "Uitschrijven" en je staat meteen uitgeschreven, zonder vraag. | |
-| **d.** Een kookplaat heeft vier knoppen in een rij, de pitten staan in een vierkant. Je ziet niet welke knop bij welke pit hoort. | |
+| **d.** Een kookplaat heeft vier knoppen in een rij, de kookpitten staan in een vierkant. Je ziet niet welke knop bij welke kookpit hoort. | |
 | **e.** Een wasmachine toont alleen "E4". Je weet niet wat er mis is. | |
 | **f.** Een app laat je een afspraak maken op een dag dat de praktijk dicht is. | |
 

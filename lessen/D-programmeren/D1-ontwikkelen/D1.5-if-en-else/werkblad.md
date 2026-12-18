@@ -15,7 +15,7 @@ Deze tabel heb je bij alle opdrachten nodig.
 
 Let op: één `=` stopt een waarde in een vakje. Twee `==` vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: `"ja" == "ja"` is `True`.
 
-> **Zo werkt een keuze.** Achter `if` staat de voorwaarde. Is die `True`, dan draait het blok onder `if`; is hij `False`, dan het blok onder `else`. Achter de voorwaarde en achter `else` staat een dubbele punt, en de regels van een blok springen vier spaties in.
+> **Zo werkt een keuze.** Achter `if` staat de voorwaarde: een vergelijking met `True` of `False` als uitkomst. Is die `True`, dan draait het blok onder `if` (de ingesprongen regels); is hij `False`, dan het blok onder `else`. Achter de voorwaarde en achter `else` staat een dubbele punt, en de regels van een blok springen vier spaties in.
 
 ```python
 if lengte >= 140:
@@ -35,7 +35,7 @@ else:
 print("klaar")
 ```
 
-De regels zijn genummerd van 1 tot en met 6. Vul per invoer de tabel in. Rij a doen we samen, rij b doe je met je buur.
+Tel de regels van boven af: `getal = ...` is regel 1 en `print("klaar")` is regel 6. Vul per invoer de tabel in. Rij a doen we samen, rij b doe je met je buur.
 
 | | invoer | `getal % 2` | voorwaarde: True of False? | regels die draaien | op het scherm |
 | --- | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ else:
 
 Een webwinkel geeft 5 euro korting op een bestelling van 50 euro of meer.
 
-**a.** Schrijf een programma dat het bedrag vraagt en laat zien wat de klant moet betalen. Het bedrag kan een kommagetal zijn. Je hebt hier geen `else` nodig.
+**a.** Schrijf een programma dat het bedrag vraagt en laat zien wat de klant moet betalen. Het bedrag kan een kommagetal zijn, dus gebruik `float()` in plaats van `int()`. Je hebt hier geen `else` nodig.
 
 **b.** Test je programma en vul de tabel in.
 

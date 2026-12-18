@@ -43,7 +43,7 @@ Ik zeg: "Dit soort gegevens, een ding met dingen erin, past niet netjes in een t
 
 ---
 
-# Na deze unit kies en verantwoord je een vorm
+# Na vier lessen kies en verantwoord je een vorm
 
 - H2.1: documenten en grafen leren kennen
 - H2.2: kiezen en afwegen
@@ -277,7 +277,7 @@ class: cols-2-slide
 <div class="cols-2">
 <div>
 
-**Tabellen (C5)**
+**Tabellen**
 
 Vrienden van vrienden: de tabel `vriendschap` twee keer koppelen.
 

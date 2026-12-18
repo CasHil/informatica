@@ -49,6 +49,8 @@ dubbel = leeftijd + leeftijd
 print("Dubbel:", dubbel)
 ```
 
+`input` laat de vraag zien en bewaart wat je typt in het vakje.
+
 Schrijf je voorspelling op je wisbordje.
 
 <!--
@@ -127,7 +129,7 @@ Waarom dit ertoe doet: bijna elk programma krijgt gegevens van buiten, van een g
 | --- | --- | --- |
 | `str` | tekst | `"Sam"`  `"15"` |
 | `int` | heel getal | `15`  `-3` |
-| `float` | kommagetal | `1.75`  `15.0` |
+| `float` | kommagetal (met een punt) | `1.75`  `15.0` |
 
 <p class="les-bijschrift">Er is ook nog <code>bool</code>. Dat type komt in les D1.5.</p>
 
@@ -201,7 +203,7 @@ Nog niet: andere tekens dan +. Die komen in D1.4.
 clicks: 1
 ---
 
-# Wat print print("2" + "2")?
+# Wat laat print("2" + "2") zien?
 
 <Keuze :opties="['4', '22', '2 2', 'een foutmelding']" :goed="1" />
 

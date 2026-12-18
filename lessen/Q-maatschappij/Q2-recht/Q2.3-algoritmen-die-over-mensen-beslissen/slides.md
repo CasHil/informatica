@@ -24,7 +24,7 @@ clicks: 1
 
 # De wijk is weggehaald. Toch meer controles in Zuid. Waarom?
 
-Schrijf de letter op je wisbordje.
+Een model koos wie gecontroleerd werd. Daarna haalden ze de kolom "wijk" weg. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een andere kolom verraadt de wijk', 'Het model is kapot', 'De data is te klein', 'Computers hebben voorkeuren']" :goed="0" />
 
@@ -208,7 +208,7 @@ Verantwoordelijk is de organisatie, niet het algoritme.
 - Vraag uitleg en inzage
 - Maak bezwaar bij de organisatie
 - Leg het voor aan de rechter
-- Klaag bij de toezichthouder
+- Klaag bij de Autoriteit Persoonsgegevens
 
 </Stagger>
 

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-In het bestand `lui.py` staan deze functies al klaar:
+In het bestand `lui.py` staan deze functies al klaar (je docent geeft je het bestand):
 
 ```python
 def kwadraat(x):            # x * x
@@ -11,7 +11,7 @@ def neem(reeks, n):         # de eerste n elementen van een luie reeks, in een l
 def telwerk():              # een luie reeks: 1, 2, 3, ... zonder einde
 def groter_dan(grens):      # geeft een functie terug: x > grens
 def maal(k):                # geeft een functie terug: x * k
-def deelbaar_door(d):       # geeft een functie terug: x % d == 0
+def deelbaar_door(d):       # geeft een functie terug: x % d == 0 (rest 0)
 ```
 
 > **Lui rekenen.** `map` en `filter` rekenen pas als iemand om het volgende element vraagt. Dat doen `next`, `list` en een `for`-lus. `neem` vraagt precies n keer.
@@ -35,7 +35,7 @@ print("klaar met map")
 
 ## Opdracht 1: lees een keten
 
-Schrijf bij elke regel de lijst op die eruit komt.
+Een keten lees je van binnen naar buiten: de binnenste functie werkt eerst. Schrijf bij elke regel de lijst op die eruit komt.
 
 **a.** `neem(map(maal(3), telwerk()), 4)`
 
@@ -51,6 +51,8 @@ Schrijf bij elke regel de lijst op die eruit komt.
 neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 2)
 ```
 
+(`1_000_000` is een miljoen; de streepjes maken het leesbaar.)
+
 **b.** Wat toont `print(map(kwadraat, [1, 2, 3]))`? Wat zegt dat over `map`?
 
 **c.** Wat tonen de twee `print`-regels? Leg uit waarom de tweede anders is.
@@ -65,7 +67,7 @@ print(list(m))
 
 ## Opdracht 3: maak zelf een luie reeks (computer)
 
-Open `lui.py`.
+Open `lui.py` van je docent.
 
 **a.** Zet in `kwadraat` de regel `print("reken", x)`. Draai `neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3)`. Hoe vaak staat er `reken` op het scherm?
 
@@ -100,7 +102,7 @@ print(list(filter(kleiner_dan(4), [1, 5, 3, 8, 2])))
 
 **b.** Schrijf `na_elkaar(f, g)`. Die geeft een nieuwe functie terug: eerst `g` op `x`, daarna `f` op de uitkomst.
 
-**c.** Schrijf ook `plus_een(x)`, die `x + 1` teruggeeft. Wat geven `na_elkaar(kwadraat, plus_een)(3)` en `na_elkaar(plus_een, kwadraat)(3)`? Waarom verschillen ze?
+**c.** Schrijf ook `plus_een(x)`, die `x + 1` teruggeeft. Wat geven `na_elkaar(kwadraat, plus_een)(3)` (maak de functie, roep hem aan met 3) en `na_elkaar(plus_een, kwadraat)(3)`? Waarom verschillen ze?
 
 **d.** Wat geeft `list(map(na_elkaar(kwadraat, plus_een), [1, 2, 3]))`?
 

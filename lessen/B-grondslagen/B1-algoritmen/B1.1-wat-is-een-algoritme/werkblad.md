@@ -60,10 +60,10 @@ Vul de tabel in. Is het stappenplan geen algoritme, schrijf dan op welke eis ont
 De invoer is twee hele getallen `a` en `b`, allebei groter dan 0.
 
 1. Zolang `a` en `b` niet gelijk zijn:
-2. &nbsp;&nbsp;&nbsp;&nbsp;Trek het kleinste getal af van het grootste. Het grootste wordt de uitkomst.
+2. &nbsp;&nbsp;&nbsp;&nbsp;Trek het kleinste getal af van het grootste. De uitkomst komt in de plaats van het grootste getal.
 3. De uitvoer is `a`.
 
-**a.** Vul de spoortabel in voor `a` = 12 en `b` = 18.
+**a.** Vul de spoortabel in voor `a` = 12 en `b` = 18. Eén ronde is één keer stap 2.
 
 | ronde | a | b |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Uitvoer: ........
 
 ## Opdracht 4: het algoritme in Python
 
-De regels zijn genummerd van 1 (`def`) tot en met 11 (`return`).
+Tel de regels van boven af: regel 1 is `def`, regel 11 is `return`.
 
 ```python
 def wisselgeld(bedrag):

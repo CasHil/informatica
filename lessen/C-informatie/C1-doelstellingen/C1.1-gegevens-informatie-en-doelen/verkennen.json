@@ -59,8 +59,8 @@
     "component": "Ontleed",
     "dia": 10,
     "slug": "een-situatie-ontleden",
-    "titel": "Een situatie ontleden",
-    "intro": "Een thermostaat meet de temperatuur en zet de verwarming aan of uit. Je ontleedt die situatie met drie vragen: wat zijn de gegevens, wat gebeurt ermee en wat wil iemand ermee? Klik op **Volgende** voor het antwoord op elke vraag.",
+    "titel": "Een situatie uitpluizen",
+    "intro": "Een thermostaat meet de temperatuur en zet de verwarming aan of uit. Je pluist die situatie uit met drie vragen: wat zijn de gegevens, wat gebeurt ermee en wat wil iemand ermee? Klik op **Volgende** voor het antwoord op elke vraag.",
     "begrippen": [
       {
         "term": "Thermostaat",
@@ -85,6 +85,6 @@
         "antwoord": "Je kiest het doel dat in de situatie gebeurt: de verwarming gaat aan. Dat hij iets opslaat, staat er niet."
       }
     ],
-    "kern": "Je ontleedt een situatie met drie vragen: wat zijn de gegevens, wat gebeurt ermee en wat wil iemand ermee? Het doel is wat er in de situatie echt gebeurt."
+    "kern": "Je pluist een situatie uit met drie vragen: wat zijn de gegevens, wat gebeurt ermee en wat wil iemand ermee? Het doel is wat er in de situatie echt gebeurt."
   }
 ]

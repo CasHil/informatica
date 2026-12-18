@@ -91,6 +91,8 @@ build: words
 
 # Schrijf het begin als <Marker>/22</Marker>: de eerste 22 bits
 
+Het begin heet het netwerkdeel, de rest het apparaatdeel.
+
 <!--
 ONTDEKKEN (0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
 Dit heet CIDR-notatie. Ik noem het woord één keer, de leerlingen hoeven het niet te kennen.
@@ -125,7 +127,7 @@ clicks: 5
 
 # Aantal adressen = 2^(32 − n)
 
-Elke bit apparaatdeel verdubbelt het aantal.
+Elk bit verdubbelt het aantal. 2^8 is 2 tot de macht 8.
 
 <Voorspel :breed="140" :rijen="[
   { code: '/24', uit: '256', bij: '2^8' },

@@ -6,9 +6,9 @@ Naam: ............................................  Klas: ..............
 
 Gooi 10 keer voor versie A en 10 keer voor versie B, met dezelfde dobbelsteen. Elke worp is één gebruiker: 1 tot en met 4 is gelukt, 5 of 6 is mislukt.
 
-**a.** Vul de tabel in. B min A is het aantal geslaagden bij B min het aantal geslaagden bij A.
+**a.** Vul de tabel in. B min A is het aantal gelukt bij B min het aantal gelukt bij A.
 
-| | geslaagd van 10 |
+| | gelukt van 10 |
 | --- | --- |
 | versie A | |
 | versie B | |
@@ -92,7 +92,7 @@ print("vals alarm:", alarm, "van", TESTS)
 
 **a.** Voorspel eerst hoeveel van de 200 tests een vals alarm geven bij een grens van 0,05. Draai het programma daarna drie keer en vergelijk: ........ ........ ........ (van 200)
 
-**b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schat het met je uitkomsten bij a.
+**b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schat het met je uitkomsten bij a: dat is de kans per knop, en het team probeert het 20 keer.
 
 ...............................................................................................
 

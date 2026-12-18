@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 Noor stuurt Sam het bericht Hoi in een berichten-app. Het bericht gaat van Noors telefoon naar een server, en de server stuurt het door naar Sam.
 
-Kies uit deze onderdelen. Sommige horen in beide kolommen.
+Een database is een programma dat gegevens ordelijk bewaart. Kies uit deze onderdelen. Sommige horen in beide kolommen.
 
 chatvenster, besturingssysteem, wifi-chip, touchscreen, processor, werkgeheugen, berichtenserver-programma, database met berichten, netwerkkaart, schijf
 

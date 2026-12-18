@@ -159,7 +159,7 @@ draai links
 
 1. Schrijf het korter met `herhaal`.
 2. Waar eindigt de robot, en waar kijkt hij heen?
-3. Op welke figuur lijkt het spoor van de robot?
+3. Op welke figuur lijkt de route van de robot?
 
 **b.** De robot staat op E1 en kijkt omhoog.
 

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Fietsklik.** Met de app Fietsklik huur je een deelfiets bij een station. Het scherm "Fiets huren" is nieuw. De app is voor mensen die voor het eerst in een stad zijn, zoals bezoekers en toeristen, en die de app nog nooit gebruikten. Een testplan heeft vijf vakken: **vraag, testers, taak, draaiboek** en **proefronde**.
+> **Fietsklik.** Met de app Fietsklik huur je een deelfiets bij een station. Het scherm "Fiets huren" is nieuw. De app is voor mensen die voor het eerst in een stad zijn, zoals bezoekers en toeristen, en die de app nog nooit gebruikten. Een testplan heeft vijf vakken: **vraag, testers, taak, draaiboek** (wat je tegen elke tester zegt) en **proefronde** (een test vooraf met één persoon).
 
 ## Opdracht 1: schrijf de taak
 

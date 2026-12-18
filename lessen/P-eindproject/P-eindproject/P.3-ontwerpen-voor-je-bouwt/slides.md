@@ -39,7 +39,7 @@ Brug: "Dit is de gegevens-stap van het ontwerp. Er komen er vandaag drie bij."
 
 # Yara en Daan bouwen elk één functie
 
-Los werkt elke functie prima. Wat gebeurt er als je ze koppelt?
+Ze maken Noors programma. Los werkt elke functie prima. Wat gebeurt er als je ze koppelt?
 
 Schrijf op: werkt, foutmelding of verkeerd antwoord.
 

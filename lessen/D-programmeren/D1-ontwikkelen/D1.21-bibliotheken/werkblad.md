@@ -191,7 +191,7 @@ print("Dubbel na", worpen, "keer gooien")
 
 **d.** Maak `gooi` af met een functie van de kaart en de constante `ZIJDEN`. Voer het programma drie keer uit. Na hoeveel keer gooien was het dubbel?
 
-**e.** Uit welke vier delen bestaat dit programma, van boven naar beneden?
+**e.** Uit welke vier delen bestaat dit programma, van boven naar beneden? Denk aan de vaste opbouw uit D1.20, met de `import` erbij.
 
 **f.** Je wilt spelen met dobbelstenen met twintig vlakken. Hoeveel regels moet je veranderen?
 
@@ -232,7 +232,7 @@ Noem een voordeel en een nadeel van deze manier, vergeleken met `import random`.
 
 **d.** Een klasgenoot slaat het programma van opdracht 3 op als `random.py`. Python zegt dan dat `random` geen `choice` heeft. Leg uit hoe dat kan. Tip: waar zoekt Python eerst als er `import random` staat?
 
-**e.** Voer dit programma uit: `import random` en daaronder `help(random.choice)`. Wat mag je volgens de zin die Python laat zien niet aan `random.choice` geven?
+**e.** Voer dit programma uit: `import random` en daaronder `help(random.choice)`. Wat mag je volgens de eerste zin die Python laat zien niet aan `random.choice` geven? Het is Engels: *non-empty* betekent niet leeg.
 
 **f.** Probeer `random.choice([])`. Wat is de laatste regel van de foutmelding?
 

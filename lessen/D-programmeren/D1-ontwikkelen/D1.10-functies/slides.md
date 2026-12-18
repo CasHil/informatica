@@ -347,7 +347,7 @@ layout: end
 
 # En als het refrein elke keer iets anders moet zijn?
 
-Volgende les: parameters en return
+Volgende les: een functie iets meegeven en iets terug laten sturen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op D1.11. De functie van vandaag doet elke keer precies hetzelfde. Volgende les geef je hem iets mee tussen de haakjes, en geeft hij iets terug.

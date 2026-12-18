@@ -112,12 +112,12 @@
       "Regel 2, **vooruit**: naar C3. Dit is de rij van de vlag. De vlag ligt rechts van de robot, maar hij kijkt nog omhoog.",
       "Regel 3, **draai links**: de robot kijkt nu naar links, van de vlag af. Hier gaat het mis: hier had **draai rechts** moeten staan.",
       "Regel 4, **vooruit**: de robot loopt naar links, naar B3.",
-      "Regel 5, **vooruit**: naar A3. Het stappenplan is klaar, maar de robot staat vier vakjes links van de vlag. Er is geen foutmelding: hij deed precies wat er stond."
+      "Regel 5, **vooruit**: naar A3. Het stappenplan is klaar, maar de robot staat vier vakjes links van de vlag. De robot meldt niets: hij deed precies wat er stond."
     ],
     "opdrachten": [
       {
         "vraag": "Komt de robot op de vlag? Voorspel het eerst, en klik dan door tot het einde.",
-        "antwoord": "Nee. Hij eindigt op A3, vier vakjes links van de vlag. Er komt geen foutmelding: de robot doet precies wat er staat."
+        "antwoord": "Nee. Hij eindigt op A3, vier vakjes links van de vlag. Er verschijnt geen waarschuwing: de robot doet precies wat er staat."
       },
       {
         "vraag": "Welke regel is fout? Zoek de eerste regel waarna de robot niet meer staat of kijkt zoals jij wilt.",
@@ -244,7 +244,7 @@
       },
       {
         "vraag": "Zet het aantal op **8**. Wat gebeurt er na ronde 4?",
-        "antwoord": "Hij loopt het vierkant nog een keer: ronde 5 tot en met 8 volgen precies hetzelfde spoor."
+        "antwoord": "Hij loopt het vierkant nog een keer: ronde 5 tot en met 8 volgen precies dezelfde route."
       },
       {
         "vraag": "Waarom staan de drie regels ingesprongen onder 'herhaal 4 keer'?",

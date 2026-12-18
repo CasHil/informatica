@@ -90,7 +90,7 @@ Schrijf de meldingen op die jullie kregen. Kies bij elke melding: herstellen, er
 
 ## Stap 7: opknappen
 
-**Opknappen** verandert de code, niet de uitvoer. Loop de vijf vragen van D1.20 na. Verander één ding tegelijk en doe daarna je tests opnieuw. Zet een kruisje als het in orde is.
+**Opknappen** verandert de code, niet de uitvoer. Loop de vijf vragen voor leesbare code (D1.20) na. Verander één ding tegelijk en doe daarna je tests opnieuw. Zet een kruisje als het in orde is.
 
 | de vijf vragen | in orde | dit hebben we veranderd |
 | --- | --- | --- |
@@ -103,6 +103,8 @@ Schrijf de meldingen op die jullie kregen. Kies bij elke melding: herstellen, er
 Haal ook de testregels met `print` weg. De proefgegevens mogen blijven als je programma zonder gegevens niets kan laten zien; zet er dan een regel commentaar boven.
 
 ## Gegevens bewaren in een bestand
+
+Kozen jullie "bewaren in een bestand" als uitbreiding? Dan helpen deze voorbeelden.
 
 **Een lijst met teksten** (havo en vwo, D1.18): elke tekst op een eigen regel.
 

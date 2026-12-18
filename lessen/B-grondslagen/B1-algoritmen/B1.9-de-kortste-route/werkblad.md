@@ -15,7 +15,7 @@ Naam: ............................................  Klas: ..............
 
 De kanten van kaart 3: A–B 5, A–D 2, B–C 9, B–D 2, C–F 2, C–E 9, D–E 4, E–F 3. Begin in A.
 
-Schrijf in elke cel de afstand met via erachter, bijvoorbeeld 5 (A). Een kruisje betekent: nog onbekend. Verbetert een afstand, streep de oude dan door.
+Schrijf in elke cel de afstand met via erachter, bijvoorbeeld 5 (A). Een punt (·) betekent: nog onbekend. Verbetert een afstand, streep de oude dan door.
 
 | ronde | vastgezet | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Drie plaatsen A, B en C. De gewichten zijn euro's: A–B kost 3 en A–C kost 4.
 
 Een kaart bestaat uit n ruiten achter elkaar. In elke ruit kun je bovenlangs of onderlangs.
 
-**a.** Vul in hoeveel routes er zijn.
+**a.** Vul in hoeveel routes er zijn. Bij n = 1 zijn het er 2.
 
 | n | 1 | 2 | 3 | 10 | 30 |
 | --- | --- | --- | --- | --- | --- |

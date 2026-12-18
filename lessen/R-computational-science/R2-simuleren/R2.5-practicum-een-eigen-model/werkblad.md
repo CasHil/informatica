@@ -3,7 +3,7 @@
 Naam: ............................................  Klas: ..............
 Partner: .........................................  Mijn model (A tot F): ........
 
-Je bouwt met je partner een model van een verschijnsel uit een ander vak. Je controleert het met iets wat je al weet. In R2.6 beantwoord je er alleen een eigen vraag mee. Vandaag maak je de modelkaart en het begin van het programma. Bewaar dit werkblad tot en met R2.6.
+Je bouwt met je partner een model van een verschijnsel uit een ander vak. Je controleert het met iets wat je al weet. In de volgende les (R2.6) beantwoord je er alleen een eigen vraag mee. Vandaag maak je de modelkaart en het begin van het programma. Bewaar dit werkblad tot en met R2.6.
 
 Jullie zijn typer en meelezer. Wissel na opdracht 4b.
 
@@ -13,7 +13,7 @@ Jullie zijn typer en meelezer. Wissel na opdracht 4b.
 | --- | --- | --- | --- |
 | 1 | De modelkaart is goedgekeurd | R2.5, deel 1 | docent |
 | 2 | Het model draait en klopt met het controlefeit | thuis, tonen aan het begin van R2.6 | buurtweetal, docent bij steekproef |
-| 3 | Vraag en proefplan zijn goedgekeurd | R2.6 | docent |
+| 3 | Vraag en proefplan zijn goedgekeurd (een proefplan zegt wat je verandert, wat gelijk blijft en wat je meet) | R2.6 | docent |
 | 4 | Proeven en conclusie staan er | R2.6 | docent |
 | 5 | Verslag ingeleverd, gesprek gehad | inleverdatum: ................ | docent |
 
@@ -23,12 +23,12 @@ Jullie zijn typer en meelezer. Wissel na opdracht 4b.
 | --- | --- | --- | --- |
 | A | Radioactief verval (natuurkunde) | aantal atomen dat nog over is | begin, kans per stap |
 | B | Konijnen op een eiland (biologie) | aantal konijnen | begin, groei, plaats |
-| C | Valschermspringer (natuurkunde) | snelheid in m/s | g, c (luchtweerstand) |
+| C | Valschermspringer (natuurkunde) | snelheid in m/s | g (zwaartekracht), c (luchtweerstand) |
 | D | Sparen en bijstorten (economie) | saldo in euro | begin, rente, inleg |
 | E | Een medicijn in het bloed (biologie) | hoeveelheid in het bloed | dosis, afbraak, interval |
 | F | Eigen idee, de docent keurt het goed | één getal dat per stap verandert | zelf bedenken |
 
-Het epidemiemodel van R2.1 mag niet: dat is al gebouwd. Kies niet het moeilijkste model, maar een model waar je een vraag over wilt stellen.
+Het epidemiemodel uit les R2.1 (de ziekte in een groep) mag niet: dat is al gebouwd. Kies niet het moeilijkste model, maar een model waar je een vraag over wilt stellen.
 
 Gekozen: ........  Waarom: ..................................................................
 
@@ -44,7 +44,7 @@ Gekozen: ........  Waarom: .....................................................
 | Controlefeit (iets wat je weet zonder het model) | |
 | Aanname (vwo: wat laat het model weg of houdt het gelijk?) | |
 
-> **Controlefeit.** Een controlefeit is geen uitkomst van je eigen programma. Het is een meting of een bekend feit, zoals de metingen in R2.3, maar dan van voordat je het model bouwt. Bijvoorbeeld een eindwaarde, een formule of een tijd die je kent.
+> **Controlefeit.** Een controlefeit is geen uitkomst van je eigen programma. Het is een meting of een bekend feit, zoals de thee-metingen uit les R2.3, maar dan van voordat je het model bouwt. Bijvoorbeeld een eindwaarde, een formule of een tijd die je kent.
 
 ## Opdracht 3: reken twee stappen met de hand
 
@@ -61,7 +61,7 @@ Afgetekend: ........ (paraaf docent)
 
 ## Opdracht 4: bouw het programma in vier stappen
 
-Begin met dit skelet en vul het aan voor jouw model:
+Begin met dit skelet en vul het aan voor jouw model. Elke `...` vul je zelf in.
 
 ```python
 toestand = ...        # begin
@@ -77,13 +77,13 @@ a. Zet de begintoestand en de instellingen bovenaan, met namen. Voer de modelreg
 
 b. Zet de modelregel in de `for`-lus en laat hem eerst drie stappen doen. Klopt het nog met je handrekening? Laat hem daarna de hele duur doen.
 
-c. Print alleen de stappen die je nodig hebt, bijvoorbeeld elke vijfde met `if stap % 5 == 0:`.
+c. Print alleen de stappen die je nodig hebt, bijvoorbeeld elke vijfde met `if stap % 5 == 0:`. Het teken `%` geeft de rest bij delen, dus dit klopt bij stap 5, 10, 15 enzovoort.
 
 d. Leg de uitvoer naast je controlefeit. Schrijf in je logboek of het klopt. Klopt het niet, zoek dan de oorzaak en schrijf die op.
 
 ## Opdracht 5 (extra): laat de uitvoer zien als staafjes
 
-a. Print achter elke uitkomst een staafje van hekjes, bijvoorbeeld met `print(stap, '#' * round(toestand / 10))`. Kies zelf het getal waardoor je deelt, zodat het staafje op het scherm past.
+a. Print achter elke uitkomst een staafje van hekjes, bijvoorbeeld met `print(stap, '#' * round(toestand / 10))`. Kies zelf het getal waardoor je deelt, zodat het staafje op het scherm past. (`'#' * 3` geeft `###`.)
 
 b. Bedenk een tweede controlefeit en leg je uitvoer daarnaast.
 
@@ -108,6 +108,6 @@ Schrijf na elke keer werken een regel in je logboek.
 Je krijgt punten voor zeven onderdelen, samen 100. Samen met je partner: modelkaart en model 25, controle van het model 10. Alleen: vraag en proefplan 15, proeven en resultaten 15, conclusie 15, verslag 5 en uitleg in het gesprek 15. Je cijfer is 1 plus 9 keer je punten gedeeld door 100.
 
 - De vraag, de proeven, de conclusie en het verslag zijn je eigen werk, ook als je het model samen bouwt.
-- Dit mag: hulp van je partner bij het model en een voorbeeld uit de les. Dit mag niet: werk van iemand anders overschrijven, of een programma laten schrijven door een ander of een taalmodel als je het niet kunt uitleggen.
+- Dit mag: hulp van je partner bij het model en een voorbeeld uit de les. Dit mag niet: werk van iemand anders overschrijven, of een programma laten schrijven door een ander of een AI-chatbot als je het niet kunt uitleggen.
 - In het gesprek leg je je eigen code uit. Lukt dat niet, dan krijg je nog geen cijfer, maar eerst een extra gesprek over je code.
-- Heb je hulp gebruikt, zoals een website, een taalmodel of een voorbeeld? Schrijf in je logboek waarvoor.
+- Heb je hulp gebruikt, zoals een website, een AI-chatbot of een voorbeeld? Schrijf in je logboek waarvoor.

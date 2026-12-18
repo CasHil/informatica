@@ -177,6 +177,8 @@ clicks: 6
 
 # Meer voorbeelden dichten de kloof
 
+Kloof: het verschil tussen testfout en trainingsfout. Ruis: het toeval in de cijfers.
+
 <LeerCurve />
 
 <!--

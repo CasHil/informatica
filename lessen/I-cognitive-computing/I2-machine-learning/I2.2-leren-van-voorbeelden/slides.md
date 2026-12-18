@@ -298,7 +298,7 @@ clicks: 1
 
 # Dit model is getraind. Welk cijfer voor 6 uur?
 
-`a = 0,7` en `b = 2,7`
+De computer zocht zelf de beste knoppen bij de acht leerlingen: `a = 0,7` en `b = 2,7`
 
 <Keuze :opties="['6,9', '4,2', '8,7', '1,9']" :goed="0" />
 

@@ -20,7 +20,7 @@ De eis voor de functie `oordeel(cijfer)`:
 
 **a.** Drie tests kloppen: `oordeel(7)`, `oordeel(3)` en `oordeel(9)`. Is de functie goed? Omcirkel: ja / nee
 
-**b.** Schrijf de tests op die de klas doet.
+**b.** Schrijf de tests op die je klas kiest.
 
 | invoer | verwacht | gekregen | klopt het? |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ De eis voor de functie `oordeel(cijfer)`:
 
 ## Opdracht 1: maak samen een testtabel
 
-Dezelfde eis als hierboven. Er zijn twee nieuwe versies van `oordeel`, elk met een andere fout. Maak een testtabel waarmee je ze allebei vangt. Vul alleen invoer en verwacht in; rij 1 doet je docent voor.
+Dezelfde eis als hierboven. Er zijn twee nieuwe versies van `oordeel`, elk met een andere fout. Maak een testtabel waarmee je ze allebei vangt. Vul alleen invoer en verwacht in. Je docent doet rij 1 voor en test daarna versie B en C met jouw invoer.
 
 | | soort | invoer | verwacht | gekregen (versie B) | gekregen (versie C) |
 | --- | --- | --- | --- | --- | --- |
@@ -102,11 +102,11 @@ def verzendkosten(bedrag):
 
 **e.** Welke regel van de functie is fout? Schrijf op hoe hij moet zijn.
 
-**f.** Noor heeft alleen getest met 50, 8 en −5. Wat had zij over deze functie gezegd?
+**f.** Noor heeft alleen getest met 50, 8 en −5. Had zij de fout gevonden? Leg uit.
 
 ## Opdracht 3: schrijf tests als code
 
-Onder de functie van opdracht 2 (met de fout er nog in) staan deze regels. De functie staat op regel 1 tot en met 6, regel 7 is leeg.
+Een `assert` is een test in code: klopt hij, dan gebeurt er niets; klopt hij niet, dan stopt het programma met een `AssertionError`. Onder de functie van opdracht 2 (met de fout er nog in) staan deze regels. De functie staat op regel 1 tot en met 6, regel 7 is leeg.
 
 ```python
 assert verzendkosten(50) == 0
@@ -209,7 +209,7 @@ print("Alle tests geslaagd")
 
 **b.** Print `gemiddelde(0.1, 0.2)`. Wat zie je?
 
-> **Kommagetallen.** De functie is goed, maar de computer kan sommige kommagetallen niet precies bewaren (daarover gaat C4.3). `round(x, 2)` rondt `x` af op twee cijfers achter de komma.
+> **Kommagetallen.** De functie is goed, maar de computer kan sommige kommagetallen niet precies bewaren (daar leer je later meer over). `round(x, 2)` rondt `x` af op twee cijfers achter de komma.
 
 **c.** Herstel de test met `round`. Schrijf de nieuwe regel op.
 

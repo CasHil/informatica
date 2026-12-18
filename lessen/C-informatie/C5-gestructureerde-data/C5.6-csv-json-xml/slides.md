@@ -79,6 +79,7 @@ build: words
 ---
 
 # CSV is plat, JSON en XML zetten <Marker>dingen in dingen</Marker>
+Plat: elke cel heeft één waarde
 
 <!--
 ONTDEKKEN (0:11). De ontdekking in één zin. CSV is een tabel (C5.1): rijen en kolommen, één waarde per cel. JSON en XML mogen in een ding weer een lijst of een ander ding zetten.

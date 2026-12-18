@@ -2,11 +2,11 @@
 
 Naam: ............................................  Klas: ..............  Inleveren uiterlijk: ..............
 
-Je maakt in je eentje een database voor een situatie naar keuze. Daarbij schrijf je een verantwoording waarin je tabellen afweegt tegen een ander paradigma. Je werkt met `bouw.py` van H2.3, en je zet de tabellen en de rijen samen in `tabellen.sql`.
+Je maakt in je eentje een database voor een situatie naar keuze. Daarbij schrijf je een verantwoording waarin je tabellen afweegt tegen een ander paradigma. Je werkt met `bouw.py` van het practicum met het repaircafé, en je zet de tabellen en de rijen samen in `tabellen.sql`.
 
 ## De regels over eigen werk
 
-1. Hulp vragen om iets te begrijpen mag altijd: aan de docent, een klasgenoot, je werkbladen van H1 en H2. Of een AI-hulp mag, en waarvoor, zegt de docent: ..................................
+1. Hulp vragen om iets te begrijpen mag altijd: aan de docent, een klasgenoot, je eerdere werkbladen over databases. Of een AI-hulp mag, en waarvoor, zegt de docent: ..................................
 2. Code van een ander of van een AI-hulp neem je niet over. Een kort stukje dat je hebt gevonden (hoogstens vijf regels) mag alleen als de bron in je logboek staat.
 3. Je moet elke regel van je database kunnen uitleggen. Wat je niet kunt uitleggen, telt niet mee. De docent kan je vragen een regel uit te leggen.
 
@@ -96,7 +96,7 @@ Afgetekend door de docent: ............
 | --- | --- | --- |
 | Tabellen | drie, met `PRIMARY KEY` en `NOT NULL` waar nodig, en `REFERENCES` bij elke verwijzing | vier (een extra entiteit met een één-op-veel verband, zelf bedacht, bijvoorbeeld een locatie of een begeleider; overleg met de docent) |
 | Rijen | 3 in de twee basistabellen, 8 in de tussentabel | idem, en 3 in de vierde tabel |
-| Extra regel | niet verplicht | een `CHECK` op een kolom met vaste waarden (bij een kaart: zie de bijlage) |
+| Extra regel | niet verplicht | een `CHECK` op een kolom met vaste waarden (zie de bijlage) |
 | Het bestand | draait vanaf nul: `nieuw` en dan `@tabellen.sql` geeft nergens een fout | idem |
 
 **b.** Typ in `bouw.py` `nieuw`, `@tabellen.sql` en `tabellen`. Plak de uitvoer hier of in een apart bestand, of schrijf het aantal tabellen en rijen op.
@@ -124,7 +124,7 @@ Schrijf in hele zinnen. Gebruik "omdat" en "daarom".
 
 .........................................................................................................
 
-**2. Geen dubbele gegevens.** Noem één gegeven dat je dubbel had kunnen bewaren en leg uit hoe je model dat voorkomt (H1.4).
+**2. Geen dubbele gegevens.** Noem één gegeven dat je dubbel had kunnen bewaren en leg uit hoe je model dat voorkomt (zoals in de les over dubbele gegevens).
 
 .........................................................................................................
 
@@ -132,7 +132,7 @@ Schrijf in hele zinnen. Gebruik "omdat" en "daarom".
 
 .........................................................................................................
 
-**4. De afweging.** Beantwoord eerst de drie vragen van H2.2 voor je situatie: hebben alle dingen dezelfde vakjes, wat gebeurt het vaakst, en hoe erg is een tegenspraak? Vul daarna de vier delen in voor documenten of voor een graaf. Havo kiest er één, vwo doet allebei.
+**4. De afweging.** Beantwoord eerst de drie vragen om een vorm te kiezen (uit de les over welk paradigma past) voor je situatie: hebben alle dingen dezelfde vakjes, wat gebeurt het vaakst, en hoe erg is een tegenspraak? Vul daarna de vier delen in voor documenten of voor een graaf. Havo kiest er één, vwo doet allebei.
 
 .........................................................................................................
 
@@ -143,7 +143,7 @@ Schrijf in hele zinnen. Gebruik "omdat" en "daarom".
 | Prijs | | |
 | Keuze en wanneer ik anders zou kiezen | | |
 
-Schrijf één rij van je database als document, of als een paar knopen met lijnen (zoals in H2.1).
+Schrijf één rij van je database als document, of als een paar knopen met lijnen (zoals in de les over documenten en grafen).
 
 .........................................................................................................
 

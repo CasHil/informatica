@@ -17,7 +17,7 @@ Noor werkt 36 uur per week in een supermarkt.
 | Schoonmaken | 3 | |
 | Klachten en retouren | 3 | |
 
-**b.** De winkel zet zelfscankassa's neer. Hoeveel uur neemt de kassa over? Schrijf je letter van slide 5 op: ........
+**b.** De winkel zet zelfscankassa's neer. Hoeveel uur neemt de kassa over? Schrijf de letter op die je bij de voorspelvraag koos: ........
 
 **c.** Bekijk de simulatie. Hoeveel uur scannen blijft er over, en waarom?
 
@@ -40,7 +40,7 @@ Een bibliotheekmedewerker werkt 36 uur per week. Een uitleenpaal neemt de uitlee
 
 **a.** Hoeveel uur neemt de paal over? .......... uur
 
-**b.** Je bent de directeur. Wat doe je met die uren: minder uren, andere taken of groei? Wie wint, en wie verliest?
+**b.** Je bent de directeur. Wat doe je met die uren: minder uren (minder personeel betalen), andere taken of groei (meer klanten bedienen)? Wie wint, en wie verliest?
 
 ...........................................................................................
 
@@ -103,7 +103,7 @@ Een magazijn heeft 10 medewerkers. Ze werken 8 uur per dag en pakken samen 400 p
 
 ...........................................................................................
 
-**c.** (huiswerk) Een politicus zegt: "Automatisering kost netto geen banen, want er komen altijd nieuwe banen voor in de plaats." Welke getallen heb je nodig om dat te toetsen? Wat bedoel je met "nieuwe banen"?
+**c.** (huiswerk) Een politicus zegt: "Automatisering kost per saldo geen banen, want er komen altijd nieuwe banen voor in de plaats." Welke getallen heb je nodig om dat te toetsen? Wat bedoel je met "nieuwe banen"?
 
 ...........................................................................................
 

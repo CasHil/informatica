@@ -10,13 +10,13 @@ Groepsleden: ...................................................................
 
 In twaalf lessen maak je met je groep van drie of vier een echt product voor een echte gebruiker. Het product is een Python-programma dat op een laptop draait, met functies, lijsten en dictionaries, bestanden en tests.
 
-| Les | Wat je doet | Mijlpaal: dit laat je zien |
+| Les | Wat je doet | Mijlpaal (tussenresultaat): dit laat je zien |
 | --- | --- | --- |
 | P.1 | Een gebruiker kiezen en zijn probleem opsporen | 1: het kansblad (gebruiker, interview, probleemstelling) |
 | P.2 | Eisen opstellen | 2: de eisenlijst |
 | P.3 | Ontwerpen | 3: het ontwerp |
 | P.4 | Taken verdelen, plannen, versiebeheer | 4: plan en afspraken |
-| P.5 en P.6 | Bouwen en testen | 5: de kern werkt; 6: alle moet-eisen werken en zijn getest |
+| P.5 en P.6 | Bouwen en testen | 5: de kern werkt; 6: alle moet-eisen (wat echt nodig is) werken en zijn getest |
 | P.7 | Tussentijdse demo en feedback | 7: de feedbacklijst |
 | P.8 en P.9 | Feedback verwerken, afmaken en opruimen | 8: plan en een taak klaar; 9: het product is af en opgeruimd |
 | P.10 | Testen met echte gebruikers | 10: het testrapport |
@@ -61,13 +61,13 @@ Samen 70%, alleen 30%. Kun je je eigen onderdeel niet uitleggen, dan krijg je ee
 
 > **Op zoek naar een gebruiker?** Denk aan iemand van je bijbaantje, een trainer van je club, een docent, iemand thuis met een vaste taak (de boodschappen, de administratie) of een leerling met een eigen taak (leerlingenraad, schoolkrant).
 
-**Stap 2.** Kies één gebruiker met de drie toetsen. Zet ja of nee in elk vak.
+**Stap 2.** Neem de drie beste kandidaten uit stap 1 en kies er één met de drie toetsen. Zet ja of nee in elk vak.
 
 | Toets | Vraag | Gebruiker 1 | Gebruiker 2 | Gebruiker 3 |
 | --- | --- | --- | --- | --- |
 | Bereikbaar | Kunnen we hem de komende weken drie keer spreken? | | | |
 | Software | Kan een Python-programma op een laptop hier iets aan doen? | | | |
-| Klein | Is de kern in vier bouwronden klaar? | | | |
+| Klein | Is de kern (het belangrijkste deel dat werkt) klaar in vier bouwronden (lessen waarin je bouwt)? | | | |
 
 Wij kiezen: ............................................................................
 
@@ -107,8 +107,8 @@ Vijf vragen, alle vijf naar een verhaal:
 1. Vertel over de laatste keer dat ...............................................
 2. Wat deed je toen?
 3. En wat gebeurde er daarna?
-4. ...............................................
-5. ...............................................
+4. Schrijf zelf een vraag die om een verhaal vraagt: ..............................................
+5. Schrijf nog een vraag die om een verhaal vraagt: ..............................................
 
 ## Blad 3: het interviewblad
 
@@ -152,6 +152,6 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 - **Twee groepsleden** nemen het interview af en vullen blad 3 in (ongeveer 25 minuten).
 - **De andere groepsleden** zoeken uit wat de gebruiker nu gebruikt en vullen de contextkaart aan (ongeveer 20 minuten).
-- **Vwo:** ongeveer 10 minuten extra voor een tweede betrokkene of de vraag van de onderzoeker.
+- **Vwo:** ongeveer 10 minuten extra voor een tweede persoon uit de wereld van de gebruiker of de vraag van de onderzoeker.
 
 Neem blad 1 tot en met 3 mee naar de volgende les.

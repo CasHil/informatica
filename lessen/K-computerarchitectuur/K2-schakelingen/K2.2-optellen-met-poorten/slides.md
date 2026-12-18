@@ -22,7 +22,7 @@ clicks: 1
 
 # Wat is binair 011 + 001?
 
-Rekenen zoals in C4.1. Schrijf de letter op je wisbordje.
+Binair rekenen, zoals bij binaire getallen. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['100', '012', '010', '111']" :goed="0" />
 
@@ -101,7 +101,7 @@ clicks: 3
 
 - Geven: som en overdracht van twee bits
 - Uitleggen: waarom er een derde ingang is
-- Doorrekenen: som en Ouit van drie bits
+- Doorrekenen: som en overdracht van drie bits
 
 </Stagger>
 
@@ -221,8 +221,8 @@ clicks: 5
   :uitgangen="[{ naam: 'som', van: 's', toon: 1 }, { naam: 'Ouit', van: 'o', toon: 2 }]"
   :tekst="[
     'Halve opteller 1 telt A en B op: 1 + 1 geeft som 0 en overdracht 1.',
-    'Halve opteller 2 telt die som op bij Oin. Oin is 0, dus de som blijft 0.',
-    'De OR voegt de overdrachten samen. 1 + 1 + 0 = 10.',
+    'Halve opteller 2 telt die som op bij Oin, de overdracht van rechts. Oin is 0, dus de som blijft 0.',
+    'De OR maakt Ouit, de overdracht naar links. 1 + 1 + 0 = 10.',
     'Oin is 1: 1 + 1 + 1 = 11. Som 1, overdracht uit 1.',
     '1 + 0 + 1 = 10. Nu komt de overdracht uit de tweede halve opteller.',
     '0 + 0 + 1 = 01. Geen overdracht uit.',

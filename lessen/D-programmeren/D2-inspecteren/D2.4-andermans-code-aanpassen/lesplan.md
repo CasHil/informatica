@@ -190,6 +190,7 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 | Wat een functie doet | functiekaart | Wat erin gaat, wat eruit komt en wat hij aanroept | `totaal`: een lijst erin, een getal eruit, roept `prijs` aan | Een functie regel voor regel nagelopen |
 | Waar de verandering komt | plek | De functie en de regel voor de nieuwe regels | `totaal`, na de lus en vóór de `return` | Waar je het resultaat ziet |
 | Wat het programma erbij moet kunnen | wens | Iets nieuws dat pas een eis is als je het kunt testen | Kinderen onder de 4 zijn gratis | "Maak het mooier" |
+| Je tests als zekerheid | vangnet | De tests die na elke verandering laten zien dat alles nog werkt | Alle tests draaien na de nieuwe regel | Eén keer met de hand iets proberen |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

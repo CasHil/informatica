@@ -16,6 +16,8 @@ Naam: ............................................  Klas: ..............
 > | **Het helpt bij** | begrijpelijk, wijzigbaar of testbaar: ... |
 > | **Het kost** | ... |
 > | **Ook mogelijk** | ... , maar ... |
+>
+> Begrijpelijk: leest een ander het snel? Wijzigbaar: hoe groot is een nieuwe eis? Testbaar: test je een deel los?
 
 ## Opdracht 1: kies bij elk probleem een paradigma
 
@@ -86,7 +88,7 @@ Een weerstation heeft twintig sensoren. Elke sensor onthoudt zijn naam en zijn l
 
 ## Opdracht 5: maak een zwak argument sterker (extra)
 
-Een klasgenoot zegt drie dingen. Schrijf bij elke zin op wat er zwak aan is. Schrijf er daarna een sterkere zin van, met het probleem erin.
+Een zwak argument noemt het probleem niet. Een klasgenoot zegt drie dingen. Schrijf bij elke zin op wat er zwak aan is. Schrijf er daarna een sterkere zin van, met het probleem erin.
 
 | Zin | Wat is er zwak aan? | Sterkere zin |
 | --- | --- | --- |

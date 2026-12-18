@@ -54,7 +54,7 @@ Spam of geen spam? ..............
 2. is er pizza
 3. gratis les nu
 
-**c.** Er komt een zesde voorbeeld bij: "gratis les voor jou", geen spam (−1). Reken de som van bericht 3 opnieuw uit.
+**c.** Er komt een zesde voorbeeld bij: "gratis les voor jou", geen spam (−1). Reken de som van bericht 3 uit **b** opnieuw uit.
 
 **d.** Wat zegt je antwoord bij **c** over een programma dat leert?
 
@@ -72,7 +72,7 @@ Schrijf bij elke stelling of hij klopt, en leg in één zin uit waarom.
 
 **b.** Hoe zou je dat in de code oplossen?
 
-**c.** Een spammer schrijft "gr4tis" in plaats van "gratis". Wat doet de regel `if "gratis" in bericht` met zo'n bericht? En het lerende programma?
+**c.** Een spammer schrijft "gr4tis" in plaats van "gratis". Wat doet een regel als `if "gratis" in bericht` met zo'n bericht? En het lerende programma?
 
 **d.** Wat moet er gebeuren voordat het lerende programma "gr4tis" herkent?
 

@@ -4,7 +4,7 @@ Naam: ______________________  Klas: __________
 
 ## De regelkaart
 
-Bij alle opdrachten gebruik je deze kaart. `_` is een leeg vakje, `→` is één vakje naar rechts en `←` één vakje naar links. In de toestand `stop` is de machine klaar.
+Bij alle opdrachten gebruik je deze kaart. Een strook (ook wel band genoemd) is de rij vakjes waar de machine op rekent. `_` is een leeg vakje, `→` is één vakje naar rechts en `←` één vakje naar links. In de toestand `stop` is de machine klaar.
 
 | toestand | leest | schrijft | ga | nieuwe toestand |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Bij alle opdrachten gebruik je deze kaart. `_` is een leeg vakje, `→` is één
 | q1 | _ | _ | ← | q2 |
 | q2 | 1 | _ | → | stop |
 
-> **Zo doe je één stap.** Zoek de rij met jouw toestand en het symbool onder de kop. Schrijf wat de rij zegt, schuif één vakje op en neem de nieuwe toestand. Je begint altijd in q0, met de kop op de eerste 1 links.
+> **Zo doe je één stap.** Zoek de rij met jouw toestand en het symbool onder de kop. Schrijf wat de rij zegt, schuif één vakje op en neem de nieuwe toestand. Je begint altijd in q0, met de kop op het eerste symbool links.
 
 ## Opdracht 1: jij bent de machine
 
@@ -78,7 +78,7 @@ De machine **stopt** als hij in `stop` komt. Hij **loopt vast** als er geen rege
 
 ## Opdracht 5: dezelfde som op drie niveaus
 
-**a.** Vul de tabel in voor de som 2 + 2.
+**a.** Vul de tabel in voor de som 2 + 2. Bij machinetaal bewaar je de uitkomst in cel 9.
 
 | niveau | wat je opschrijft | hoeveel opdrachten of stappen? |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ Een strook a + b heeft a enen, een plus en b enen.
 
 ## Opdracht 7: de machine in Python
 
-Open `turing.py` uit de digitale leeromgeving. Het programma voert de machine van de regelkaart uit.
+Je docent geeft je het bestand `turing.py`. Open het in je programmeeromgeving. Het programma voert de machine van de regelkaart uit.
 
 **a.** Lees de laatste twee regels van het bestand. Wat verwacht je op het scherm? Draai daarna het programma en vergelijk met opdracht 1.
 
@@ -112,4 +112,4 @@ Open `turing.py` uit de digitale leeromgeving. Het programma voert de machine va
 
 **c.** Verander de band in `["1", "1", "1"]`. Voorspel eerst. Welke melding krijg je?
 
-**d.** Schrijf een tweede dictionary `omkeren` voor een machine die elke 0 in een 1 verandert en elke 1 in een 0, en stopt bij het eerste lege vakje. Test hem met `["1", "0", "1", "1"]`.
+**d.** Schrijf een tweede dictionary `omkeren`, in dezelfde vorm als `regels`, voor een machine die elke 0 in een 1 verandert en elke 1 in een 0, en stopt bij het eerste lege vakje. Test hem met `["1", "0", "1", "1"]`.

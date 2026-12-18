@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo reken je om met twee ijkpunten.** In ijswater (0 graden) geeft de sensor gemiddeld 140, in water van 40 graden 268. Trek eerst 140 af van de ruwe waarde. Doe dat daarna keer 40 en deel door 128 (dat is 268 min 140). In Python: `graden = (ruw - 140) * 40 / 128`
+> **Zo reken je om met twee ijkpunten.** Een ijkpunt is een meting waarvan je de echte temperatuur kent. In ijswater (0 graden) geeft de sensor gemiddeld 140, in water van 40 graden 268. Trek eerst 140 af van de ruwe waarde. Doe dat daarna keer 40 en deel door 128 (dat is 268 min 140). In Python: `graden = (ruw - 140) * 40 / 128`
 
 ## Opdracht 1: van ruwe waarde naar graden
 
@@ -55,7 +55,7 @@ Vul de tabel in. Kies bij soort fout: ruis, afwijking, allebei of geen. Kies bij
 | **c.** In ijswater geeft een sensor 153, 157, 154, 158, 153. Dat hoort 140 te zijn. | | |
 | **d.** Een temperatuursensor in de zon geeft een uur lang steeds hogere getallen. Het wordt ook echt warmer. | | |
 
-**e.** (extra) De nachtlamp uit M1.2 gaat aan als het licht onder 100 komt. Het licht in de kamer is precies 100, maar de sensor geeft 97, 103, 99, 104, 98, 102. Wat doet de lamp bij elke meting?
+**e.** (extra) De nachtlamp uit de les over sensoren gaat aan als het licht onder 100 komt. Het licht in de kamer is precies 100, maar de sensor geeft 97, 103, 99, 104, 98, 102. Wat doet de lamp bij elke meting?
 
 ......................................................
 
@@ -65,7 +65,7 @@ Vul de tabel in. Kies bij soort fout: ruis, afwijking, allebei of geen. Kies bij
 
 ## Opdracht 4: ruis meten met Python
 
-Hiervoor heb je een computer nodig. Zet `sim_microbit.py`, `sensor_wereld.py` en `meten.py` in één map, open `meten.py` en start het.
+Hiervoor heb je een computer nodig. Je docent geeft je `sim_microbit.py`, `sensor_wereld.py` en `meten.py`. Zet ze in één map, open `meten.py` en start het.
 
 Het programma maakt 20 uitkomsten. Elke uitkomst is het gemiddelde van 1, 4 of 16 metingen. Daarna print het de spreiding van die 20 uitkomsten. `max` en `min` geven het grootste en het kleinste getal van een lijst, en `round(x, 1)` rondt af op één decimaal.
 
@@ -95,7 +95,7 @@ Het programma maakt 20 uitkomsten. Elke uitkomst is het gemiddelde van 1, 4 of 1
 
 ## Opdracht 5: een eigen ijkfunctie in Python
 
-Open `ijken.py` (in dezelfde map). Bovenaan staan twee lijsten met metingen voor de ijkpunten. De functies `gemiddelde` en `graden` rekenen alles uit.
+Open `ijken.py` (je docent geeft je dit bestand; zet het in dezelfde map). Bovenaan staan twee lijsten met metingen voor de ijkpunten. De functies `gemiddelde` en `graden` rekenen alles uit.
 
 **a.** Start het programma. Hoeveel graden is ruw 236? En ruw 172?
 

@@ -4,13 +4,13 @@ Naam: ............................................  Klas: ..............
 
 Je hebt een rekenmachine en een liniaal nodig.
 
-> **Afstand en breedte.** D is de afstand van de plek waar je begint tot het midden van het doel. W is de breedte van het doel in de richting waarin je beweegt. Allebei in mm. Hoe groter D : W, hoe moeilijker het doel. Vwo rekent ook met de moeilijkheid ID = log2(D/W + 1).
+> **Afstand en breedte.** D is de afstand van de plek waar je begint tot het midden van het doel. W is de breedte van het doel in de richting waarin je beweegt. Allebei in mm. Hoe groter D : W, hoe moeilijker het doel. Vwo rekent ook met de moeilijkheid ID = log2(D/W + 1). Wat log2 is, staat bij opdracht 4.
 
 ## Opdracht 1: de tikproef
 
-Op het tikblad staan vier borden. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm.
+Op het tikblad (de docent deelt het uit) staan vier borden. Je tikt tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telt de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm.
 
-| bord | breedte W | afstand D | D : W | mijn voorspelling (plaats 1 tot 4) | stippen in tien seconden | werkelijke plaats |
+| bord | breedte W | afstand D | D : W | mijn voorspelling (1 = snelst, 4 = traagst) | stippen in tien seconden | werkelijke plaats |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 breed, dichtbij | 30 | 60 | | | | |
 | 2 smal, dichtbij | 5 | 60 | | | | |
@@ -47,7 +47,7 @@ De knop "Bestellen" staat onderaan een formulier. Hij is 14 mm breed en staat 22
 
 **c.** Op een computer wil je de knop "Menu" makkelijk kunnen raken. Waar op het scherm zet je hem? Leg uit waarom.
 
-**d.** Vuistregel 5 uit F1.2 gaat over het voorkomen van fouten. Waarom is het gevaarlijk dat "Bestellen" en "Annuleren" vlak naast elkaar staan en even groot zijn?
+**d.** Een vuistregel voor interfaces gaat over het voorkomen van fouten. Waarom is het gevaarlijk dat "Bestellen" en "Annuleren" vlak naast elkaar staan en even groot zijn?
 
 **e.** Wat verander je daarom aan de twee knoppen?
 

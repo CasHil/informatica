@@ -76,13 +76,13 @@ Je schrijft hem op de plek waar je hem nodig hebt: `list(map(lambda x: x * 2, [1
 
 **a.** Schrijf opdracht 2a, 2b en 2c opnieuw met `lambda`, zonder `voldoende`, `verhoog` en `plus`.
 
-**b.** Zoek het grootste getal van `[4, 9, 2]` met `reduce` en een lambda die van twee getallen het grootste kiest. Tip: `a if a > b else b`. Zonder beginwaarde begint `reduce` met het eerste getal van de lijst.
+**b.** Zoek het grootste getal van `[4, 9, 2]` met `reduce` en een lambda die van twee getallen het grootste kiest. Tip: `a if a > b else b` (a als a groter is dan b, anders b). Zonder beginwaarde begint `reduce` met het eerste getal van de lijst.
 
 **c.** Geef twee redenen om liever een `def` met een naam te gebruiken dan een `lambda`.
 
 ## Opdracht 5: vergelijk een lus met map en filter (vwo)
 
-**a.** Schrijf opdracht 2d als gewone lus, zoals in J1.1: je zegt hoe.
+**a.** Schrijf opdracht 2d als gewone lus: jij bedenkt de stappen (hoe).
 
 **b.** Schrijf opdracht 2d met `map`, `filter` en `reduce`: je zegt wat.
 
@@ -90,7 +90,7 @@ Je schrijft hem op de plek waar je hem nodig hebt: `list(map(lambda x: x * 2, [1
 
 **d.** De grens voor een voldoende wordt 5,5. In welke versie pas je dat makkelijker aan?
 
-**e.** In J1.2 leerde je dat een zuivere functie geen bijwerkingen heeft. Waarom is het slim dat de functies die je aan `map` en `filter` meegeeft, zuiver zijn?
+**e.** In de vorige les leerde je dat een zuivere functie geen bijwerkingen heeft. Waarom is het slim dat de functies die je aan `map` en `filter` meegeeft, zuiver zijn?
 
 ## Opdracht 6: schrijf je eigen filter (extra)
 

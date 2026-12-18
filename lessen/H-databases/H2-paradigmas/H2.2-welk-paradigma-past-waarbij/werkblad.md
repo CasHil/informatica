@@ -8,7 +8,7 @@ Opdracht 6 doe je op de computer, de rest op papier.
 >
 > 1. Hebben alle dingen dezelfde vakjes? Ja: tabel. Nee: document.
 > 2. Wat gebeurt het vaakst? Eén ding helemaal lezen: document. Veel dingen tellen of vergelijken: tabel. Lijnen volgen: graaf.
-> 3. Hoe erg is een tegenspraak? Heel erg: tabel, met regels die de database bewaakt.
+> 3. Hoe erg is een tegenspraak (hetzelfde gegeven staat op twee plekken, en ze zeggen iets anders)? Heel erg: tabel, met regels die de database afdwingt.
 
 ## Opdracht 1: kies samen een vorm voor de profielen
 
@@ -59,7 +59,7 @@ In klas 4H zitten 30 leerlingen. Mevrouw Bakker wordt de nieuwe mentor van 4H.
 
 .........................................................................................................
 
-**e.** (vwo) Hoeveel opzoekingen kost het dan om een leerling met zijn mentor te tonen?
+**e.** (vwo) Hoeveel opzoekingen kost het dan om een leerling met zijn mentor te tonen? (Een opzoeking is: één document of één rij opzoeken.)
 
 .........................................................................................................
 
@@ -101,7 +101,7 @@ Een bioscoop-app heeft drie onderdelen: **films** (een speelfilm heeft acteurs e
 
 ## Opdracht 6: vergelijk de vormen in Python
 
-Start `afweging.py`. Het programma bewaart vijf boeken als documenten en als tabellen, en laat zien wat een wijziging en een pagina kosten.
+Je docent deelt `afweging.py` uit. Start het. Het programma bewaart vijf boeken als documenten en als tabellen, en laat zien wat een wijziging en een pagina kosten.
 
 **a.** Schrijf de twee regels onder "Wijzigen" op.
 

@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo kies je een maatregel.** Stel vier vragen. **Welke dreiging?** Welke aanval uit L4.1, en welke eigenschap raakt die? **Welke maatregel helpt?** **Wat dekt die?** **Wat niet?** Elke maatregel heeft een grens.
+> **Zo kies je een maatregel.** Stel vier vragen. **Welke dreiging?** Welke aanval uit de vorige les, en welke eigenschap raakt die? **Welke maatregel helpt?** **Wat dekt die?** **Wat niet?** Elke maatregel heeft een grens.
 
-> **Zo lees je een poort.** De **poort** (L1.2) is het nummer in de kop transport dat zegt welk programma het stuk krijgt. Vaste nummers: 443 beveiligd web, 80 gewoon web, 22 beheer op afstand, 25 e-mail versturen, 3389 bureaublad op afstand.
+> **Zo lees je een poort.** De **poort** is het nummer in een pakketje dat zegt welk programma het krijgt. **Van** is de afzender. Vaste nummers: 443 beveiligd web, 80 gewoon web, 22 beheer op afstand, 25 e-mail versturen, 3389 bureaublad op afstand.
 
 ## Opdracht 1: kies samen een maatregel
 
@@ -70,7 +70,7 @@ Sam krijgt een sms met een link naar `https://inlog-bank-sam.example`. Hij ziet 
 
 **c.** Noem één ding dat Sam zelf kan doen om zeker te zijn.
 
-**d.** Een tussenman wil zich op de wifi uitgeven voor `bank-van-sam.example` en stuurt Sam via een vals DNS-antwoord (L2.2) naar zijn eigen adres. Leg uit waarom het certificaat dan wel helpt.
+**d.** Een tussenman wil zich op de wifi uitgeven voor `bank-van-sam.example` en stuurt Sam via een vals DNS-antwoord (een DNS-antwoord met het verkeerde adres bij de naam) naar zijn eigen adres. Leg uit waarom het certificaat dan wel helpt.
 
 ## Opdracht 4: zoek uit wat een VPN verbergt
 
@@ -130,7 +130,7 @@ print(beslis({"van": "10.0.0.6", "poort": 22}, regels))
 
 Een certificaat zegt: "deze publieke sleutel hoort bij de naam `bank-van-sam.example`", en is ondertekend door een instantie die jouw browser vertrouwt (de browser kent de publieke sleutels van die instanties).
 
-De tussenman maakt zijn eigen sleutelpaar en zegt dat het van de bank is.
+De tussenman maakt zijn eigen publieke en private sleutel (samen een sleutelpaar) en zegt dat het van de bank is.
 
 **a.** Wat controleert de browser?
 

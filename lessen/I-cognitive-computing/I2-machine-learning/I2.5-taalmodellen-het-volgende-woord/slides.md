@@ -203,7 +203,7 @@ Nieuw voorbeeld voor de klas: "Wat geeft wat_volgt(woorden, 'op') terug?" ({'de'
 
 # Het grote model heeft een netwerk, geen tabel
 
-<Stat :value="175" label="miljard knoppen (gewichten) in GPT-3 (2020)" />
+<Stat :value="175" label="miljard knoppen (gewichten) in GPT-3, een groot taalmodel uit 2020" />
 
 <!--
 UITLEG stap 4 (0:26 tot 0:29). Het idee is hetzelfde: voorspel het volgende woord (eigenlijk het volgende token, een stukje tekst) uit wat ervoor staat. Het verschil: de tabel is een neuraal netwerk geworden (I2.3), dat veel woorden tegelijk leest, niet maar één. De knoppen (gewichten en biassen, I2.3) worden getraind, niet geteld.

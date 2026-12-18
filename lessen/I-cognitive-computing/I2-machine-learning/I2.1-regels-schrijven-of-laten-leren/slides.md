@@ -58,10 +58,10 @@ Wie B of C kiest, kan een dictionary-update nog niet naspelen. Dan loop ik de dr
 
 # Hoe leert een computer? Dat zoeken we uit
 
-- I2.1: regel of leren uit voorbeelden
-- I2.2 en I2.3: lijn en netwerk
-- I2.4: testen of het leren werkt
-- I2.5 tot I2.7: taal, grenzen, belonen
+- Vandaag: regel of leren uit voorbeelden
+- Daarna: een lijn en een netwerk
+- Dan: testen of het leren werkt
+- Later: taal, grenzen, belonen
 
 <!--
 OVERZICHT (binnen de vier minuten van de opener, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
@@ -71,6 +71,8 @@ Ik zeg: "Deze unit gaat over één vraag: hoe leert een computer? Vandaag begin 
 ---
 
 # Schrijf één regel die spam herkent
+
+Eén minuut, op papier: "als het bericht … bevat, dan spam".
 
 <div class="cols-2" style="font-size: 22px; margin-top: 18px; line-height: 1.5">
 <div>

@@ -51,7 +51,7 @@ Alle woorden bestaan uit a's en b's. Omcirkel ja of nee en schrijf er een reden 
 
 ## Opdracht 3: de telmachine (basis)
 
-Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3.
+Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3. De toestand q1 onthoudt bijvoorbeeld: één a gezien.
 
 ![Automaat met bovenin q0 tot q3 en onderin r0 tot r2](afb/telmachine-3.svg)
 
@@ -134,7 +134,7 @@ def klopt(haakjes):
 
 ## Opdracht 6: deelbaar door 3 (extra)
 
-Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3.
+Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1.
 
 **a.** Vul de tabel in.
 

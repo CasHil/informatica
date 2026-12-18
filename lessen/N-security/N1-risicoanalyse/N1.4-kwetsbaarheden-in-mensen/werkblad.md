@@ -32,6 +32,8 @@ De bedrijven, namen en berichten op dit werkblad bestaan niet echt. Er komt geen
 > - **Misleiding:** iemand zet je met opzet onder druk.
 > - **Vergissing:** je wilt het goed doen en het gaat per ongeluk mis.
 > - **Omweg:** je kent de regel en kiest een makkelijker weg.
+>
+> De **oorzaak** is waarom het gebeurt, bijvoorbeeld haast, druk of gemak.
 
 Vul voor elk geval de tabel in.
 

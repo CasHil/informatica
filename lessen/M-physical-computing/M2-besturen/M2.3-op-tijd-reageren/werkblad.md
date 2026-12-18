@@ -52,7 +52,7 @@ Bij d telt de rekentijd mee: de ronde is de sleep plus 300 ms.
 
 ## Opdracht 3: de slagboom op de computer
 
-Zet `sim_microbit.py`, `scenarios.py` en `slagboom_les.py` in één map. Open `slagboom_les.py`, bijvoorbeeld in Thonny. De nagebootste micro:bit draait 40 seconden en print daarna een samenvatting. De deadline is **3500 ms**.
+Je docent geeft je `sim_microbit.py`, `scenarios.py` en `slagboom_les.py`. Zet ze in één map. Open `slagboom_les.py`, bijvoorbeeld in Thonny. De nagebootste micro:bit draait 40 seconden en print daarna een samenvatting. De deadline is **3500 ms**.
 
 Geen computer? Dan start je docent het programma op het scherm.
 
@@ -75,7 +75,7 @@ Geen computer? Dan start je docent het programma op het scherm.
 
 ## Opdracht 4: tijd bijhouden zonder te wachten
 
-Dit programma bewaakt de slagboom en print elke 2 seconden "tik":
+Dit programma bewaakt de slagboom en print elke 2 seconden "tik". `running_time()` geeft het aantal milliseconden sinds het starten.
 
 ```python
 laatste = running_time()
@@ -124,7 +124,7 @@ while True:
 
 ## Opdracht 6: een korte knopdruk (vwo)
 
-Je hebt hiervoor de computer nodig. Zet dit programma in dezelfde map als `sim_microbit.py`:
+Je hebt hiervoor de computer nodig. Maak een bestand met dit programma en zet het in dezelfde map als `sim_microbit.py` (die krijg je van je docent):
 
 ```python
 from sim_microbit import *

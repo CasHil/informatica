@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-We gebruiken de schooldatabase (`schooldb.sql`) uit C5.1 tot en met C5.3. De drie tabellen staan onderaan dit werkblad, bij "Tabellen".
+We gebruiken dezelfde schooldatabase (`schooldb.sql`) als de vorige lessen. Een query is een zoekopdracht. De drie tabellen staan onderaan dit werkblad, bij "Tabellen".
 
 Schrijf een cijfer met een komma op papier (6,5). In SQL typ je een punt (6.5).
 
@@ -115,7 +115,7 @@ Hoeveel rijen: ........
 
 > **LEFT JOIN.** `LEFT JOIN` houdt alle rijen van de tabel links ervan, ook als ze geen partner hebben. De kolommen van de andere tabel zijn dan leeg. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom niet leeg is.
 
-Voorbeeld (slide 13): het aantal cijfers per leerling, ook voor Fenna, die geen cijfers heeft. Fenna krijgt 0.
+Voorbeeld: het aantal cijfers per leerling, ook voor Fenna, die geen cijfers heeft. Fenna krijgt 0.
 
 ```sql
 SELECT leerlingen.voornaam, COUNT(cijfers.cijfer_id) AS aantal
@@ -131,11 +131,11 @@ GROUP BY leerlingen.voornaam;
 
 **c.** Leg uit waarom.
 
-**d.** (extra) Schrijf een query: welke leerlingen hebben nog geen cijfer voor Wiskunde? Tip: zet de voorwaarde voor het vak met `AND` in de ON-regel, en zoek de rijen waar `cijfers.cijfer_id IS NULL`.
+**d.** (extra) Schrijf een query: welke leerlingen hebben nog geen cijfer voor Wiskunde? Tip: zet de voorwaarde voor het vak met `AND` in de ON-regel, en zoek de rijen waar `cijfers.cijfer_id IS NULL` (leeg is).
 
 ## Opdracht 6: controleer op de computer
 
-Zet `schooldb.sql` en `vraag.py` in één map en start `python3 vraag.py`, zoals bij C5.2 en C5.3. Of plak `schooldb.sql` in het programma in de browser dat je bij C5.1 gebruikte. Een query over meer regels mag: `vraag.py` wacht tot de puntkomma.
+Zet `schooldb.sql` en `vraag.py` in één map en start `python3 vraag.py`, zoals in de vorige lessen. Of plak `schooldb.sql` in het programma in de browser. Een query over meer regels mag: `vraag.py` wacht tot de puntkomma.
 
 Je kunt het ook zelf in Python doen:
 

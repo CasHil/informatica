@@ -422,7 +422,7 @@ layout: end
 
 # Eén klasse, meer soorten
 
-Volgende les: overerving
+Volgende les: overerving, klassen die van elkaar afstammen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op J1.6. Vandaag één klasse Rekening. Wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen? Dat is het onderwerp van de volgende les.

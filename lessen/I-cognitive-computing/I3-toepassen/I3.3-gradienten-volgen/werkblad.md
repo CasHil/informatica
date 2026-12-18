@@ -28,7 +28,6 @@ Alle waarden van 0 tot 2 in stapjes van 0,01 proberen kost 201 metingen.
 
 > **Recept voor één stap.**
 >
-
 > - helling = (fout bij a + 0,01 min fout bij a) gedeeld door 0,01
 > - stap = min stapgrootte maal helling
 > - nieuwe a = a plus stap
@@ -100,13 +99,13 @@ fout bij 1: ........  fout bij 1,01: ........  helling: ........
 
 .............................................................................................
 
-**d.** In I3.1 stelde je een gewicht bij met: gewicht min leersnelheid maal fout maal invoer. Welke berekening uit deze opdracht lijkt daarop? Leg uit waarom je in I3.1 niets hoefde te meten.
+**d.** In het practicum met de T en de L stelde je een gewicht bij met: gewicht min leersnelheid maal fout maal invoer. Welke berekening uit deze opdracht lijkt daarop? Leg uit waarom je in dat practicum niets hoefde te meten.
 
 .............................................................................................
 
 ## Opdracht 6: laat Python dalen
 
-Maak een bestand `daal.py` met deze code.
+Maak een bestand `daal.py` met deze code, of vraag de docent om het bestand.
 
 ```python
 UREN = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -138,14 +137,14 @@ a, b = daal(0.002, 1000)
 print(round(a, 3), round(b, 3), round(fout(a, b), 3))
 ```
 
-**a.** Voorspel eerst rond welke *a*, *b* en fout het programma uitkomt. Voer het daarna uit en vergelijk ze met de beste lijn uit I2.2: *a* = 0,70, *b* = 2,71, fout 2,15.
+**a.** Voorspel eerst rond welke *a*, *b* en fout het programma uitkomt. Voer het daarna uit en vergelijk ze met de beste lijn die je eerder vond (lijn door de acht punten): *a* = 0,70, *b* = 2,71, fout 2,15.
 
 **b.** Verander `0.002` in `0.0005` en daarna in `0.005`. Wat gebeurt er met de fout? Verklaar dat met wat je in opdracht 3 zag.
 
 **c.** Hoeveel rondes zijn nodig voordat de fout onder 2,3 komt, met stapgrootte 0,002? Pas `daal` aan: test na elke ronde `fout(a, b)`. Komt de fout onder 2,3, print dan `ronde + 1` en stop.
 
-**d.** (verdieping) Elke ronde roept `fout` drie keer aan. Hoeveel aanroepen kost deze methode tot de fout onder 2,3 is? De toevalslus van I2.4 had 200 aanroepen nodig voor een fout van 2,16. Wat valt je op bij twee knoppen?
+**d.** (verdieping) Elke ronde roept `fout` drie keer aan. Hoeveel aanroepen kost deze methode tot de fout onder 2,3 is? De methode met toevalsstappen van eerder had 200 aanroepen nodig voor een fout van 2,16. Wat valt je op bij twee knoppen?
 
-**e.** (verdieping) Een netwerk heeft 9 knoppen met elk 7 standen. Hoeveel lijnen kost het om alles te proberen? Hoeveel aanroepen kost deze methode bij 9 knoppen en 1000 rondes?
+**e.** (verdieping) Een netwerk heeft 9 knoppen met elk 7 standen. Hoeveel lijnen kost het om alles te proberen (elke combinatie van standen is één lijn)? Hoeveel aanroepen kost deze methode bij 9 knoppen en 1000 rondes?
 
 **f.** (verdieping) Hoeveel aanroepen per ronde kost deze methode bij een miljoen knoppen? Waarom is dat voor een echt netwerk nog steeds te veel?

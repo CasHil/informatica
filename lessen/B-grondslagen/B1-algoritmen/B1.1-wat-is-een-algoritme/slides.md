@@ -40,7 +40,7 @@ Brug: "Je hoort vaak: het algoritme van TikTok. Vandaag zoeken we uit wat dat wo
 clicks: 4
 ---
 
-# Dit leer je in de hele unit
+# Dit leer je de komende lessen
 
 <Stagger :at="1">
 

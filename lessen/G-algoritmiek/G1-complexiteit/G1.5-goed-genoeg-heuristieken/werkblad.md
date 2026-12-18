@@ -32,7 +32,7 @@ Begin en eindig in A. Bezoek elke stad één keer. Je hebt twee minuten.
 
 ## Opdracht 2: de rugzak op punten per kilo
 
-De rugzak uit G1.4 mag hoogstens 10 kilo wegen.
+De rugzak uit de vorige les mag hoogstens 10 kilo wegen.
 
 | voorwerp | kilo | punten | punten per kilo |
 | --- | --- | --- | --- |
@@ -56,6 +56,8 @@ De rugzak uit G1.4 mag hoogstens 10 kilo wegen.
 **d.** De beste rugzak heeft 30 punten. Hoeveel procent van het beste heb jij?
 
 ## Opdracht 3: de gulzige regel vanaf E
+
+Een regel die steeds de beste stap van dit moment kiest, heet een **gulzige regel**.
 
 **a.** Begin in E en ga steeds naar de dichtstbijzijnde stad waar je nog niet was. Schrijf de route op.
 
@@ -84,7 +86,7 @@ Een klasgenoot begint in H en komt uit op de route H, D, A, C, B, F, I, E, G, en
 
 Teken de route van je klasgenoot uit opdracht 3 (H, D, A, C, B, F, I, E, G) op de kaart.
 
-**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Schrijf de nieuwe route op.
+**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Voorbeeld: kruisen in A, B, C, D, E, F de kanten B–C en E–F, dan keer je C, D, E om en krijg je A, B, E, D, C, F. Schrijf de nieuwe route op.
 
 **b.** Hoe lang is de nieuwe route?
 
@@ -112,7 +114,7 @@ De rugzak mag 10 kilo wegen. Voorwerp X weegt 6 kilo en is 10 punten waard. Y en
 
 ## Opdracht 7: alle beginsteden in Python
 
-Open `rondes.py` uit de digitale leeromgeving. Het programma maakt de gulzige route vanaf A, probeert alle rondes en vergelijkt de twee.
+Je docent geeft je het bestand `rondes.py`. Open het in je programmeeromgeving. Het programma maakt de gulzige route vanaf A, probeert alle rondes en vergelijkt de twee.
 
 **a.** Lees regels 66 tot en met 70. Welke drie getallen verwacht je op het scherm? Draai daarna het programma en vergelijk met je voorspelling.
 

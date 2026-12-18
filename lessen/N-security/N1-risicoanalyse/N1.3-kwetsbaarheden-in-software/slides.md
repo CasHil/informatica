@@ -258,6 +258,7 @@ clicks: 1
 ---
 
 # Gebruik je een bibliotheek met een bekende zwakke plek?
+Het programma vergelijkt jouw versie met de versies waarin een zwakke plek zit.
 
 ```python
 gebruikt = {"plaatjes": "2.1", "betaalkoppeling": "1.4"}

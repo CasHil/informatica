@@ -210,6 +210,7 @@ clicks: 4
 ---
 
 # Samen: hoe sterk is "Tutor voor wie betaalt"?
+Elke kans geldt als de vorige schakel gebeurd is.
 
 <Stagger :at="1">
 
@@ -291,7 +292,7 @@ layout: end
 
 # Van wie is wat je maakt?
 
-Volgende les: auteursrecht en licenties
+Volgende les: wat een ander met jouw werk mag
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op Q2.1 (hv-les, havo en vwo samen). Techniek wordt gemaakt en gedeeld. Van wie is wat je maakt? Ik beloof geen onderdeel.

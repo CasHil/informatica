@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: jij bent de processor
 
-Werk samen met je buur. Jullie zijn de processor, je docent is het geheugen. Het geheugen is een rij dichte kluisjes met een nummer. Je mag het geheugen alleen iets vragen; rekenen doe je zelf.
+Werk samen met je buur. Jullie zijn de processor (het onderdeel dat rekent), je docent is het geheugen. Het geheugen is een rij dichte kluisjes met een nummer. Je mag het geheugen alleen iets vragen; rekenen doe je zelf.
 
 Tel de getallen in kluisje 0 tot en met 3 op en bewaar het totaal in kluisje 9.
 
@@ -38,11 +38,11 @@ Zo staat het geheugen aan het begin:
 7  SCHRIJF A naar 6
 ```
 
-**a.** Vul per regel A en B in, en wat er in het geheugen verandert.
+**a.** Vul per regel A en B in, en wat er in het geheugen verandert. Regel 1 is al ingevuld.
 
 | regel | A | B | wat verandert er in het geheugen? |
 | --- | --- | --- | --- |
-| 1 | | | |
+| 1 | 9 | – | niets (alleen gelezen) |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
@@ -66,7 +66,7 @@ Zo staat het geheugen aan het begin:
 | 2 | Je zet je telefoon uit. De volgende dag staan je foto's er nog. Waar staan ze? | |
 | 3 | 7 en 5 worden opgeteld. Wie doet dat? | |
 | 4 | Je opent 30 tabbladen en de computer wordt traag. Wat zit er vol? | |
-| 5 | Je start een spel dat op de schijf staat. Waar komt de kopie te staan die draait? | |
+| 5 | Je start een spel dat in de opslag staat. Waar komt de kopie te staan die draait? | |
 
 **b.** Een telefoon heeft "8 GB" en "128 GB". Welk getal is de opslag?
 

@@ -74,7 +74,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opmaken: bij elke eis de test
+- Eindbalans maken: bij elke eis de test
 - Demonstreren: voor wie, proef, één functie
 - Terugkijken: noem een moment en wat verandert
 

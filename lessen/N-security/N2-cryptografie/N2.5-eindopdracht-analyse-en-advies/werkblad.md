@@ -27,7 +27,7 @@ Schat hoeveel minuten je thuis nog nodig hebt (havo: reken op 35, vwo op 45): ..
 | Onderdeel | Weging | Dit betekent niveau 2 (goed) |
 | --- | --- | --- |
 | 1 Toepassing en gegevens | 10 | Een duidelijke schets met onderdelen, gebruikers en gegevens; bij elk gegeven de belangrijkste eigenschap (vertrouwelijk, juist of beschikbaar) |
-| 2 Risicoanalyse | 25 | Havo vier, vwo vijf risico's, elk met plek, wat gebeurt er, soort (mens, techniek, organisatie), kans en gevolg met een korte reden, en een score die klopt (kans maal gevolg) met de klasse (laag, midden, hoog) |
+| 2 Risicoanalyse | 25 | Havo vier, vwo vijf risico's, elk met plek, wat gebeurt er, soort (mens, techniek, organisatie), kans en gevolg met een korte reden, en een score die klopt (kans maal gevolg), met erbij of die laag, midden of hoog is |
 | 3 Technische maatregelen | 20 | Bij je hoogste risico's (havo de twee hoogste, vwo alle met score 6 of meer) een passende techniek met een concrete grens; minstens twee soorten techniek in het advies; vwo ook waarom niet een andere |
 | 4 Organisatorische maatregelen | 15 | Bij dezelfde risico's een regel, werkwijze of oefening met wie, wat en wanneer, en een grens |
 | 5 Afweging en restrisico | 10 | Per gekozen maatregel een restrisico met een nieuwe score; een keuze (verkleinen of accepteren) met een reden; vwo ook wat het kost en voor wie |
@@ -38,9 +38,9 @@ Niveau 0 is ontbreekt of fout. Niveau 1 is begonnen of niet af. Niveau 3 is meer
 
 ## Stap 2: Kies een scenario en teken het
 
-Kies één scenario (of bedenk er een met toestemming van de docent). Teken op papier de onderdelen (apparaten, servers, diensten van anderen), de gebruikers en welke gegevens waar staan. Zet bij elk gegeven (het activum, N1.1) de belangrijkste eigenschap: moet het geheim blijven, moet het kloppen, of moet het altijd beschikbaar zijn?
+Kies één scenario (of bedenk er een met toestemming van de docent). Teken op papier de onderdelen (apparaten, servers, diensten van anderen), de gebruikers en welke gegevens waar staan. Zet bij elk gegeven (het activum) de belangrijkste eigenschap: moet het geheim blijven, moet het kloppen, of moet het altijd beschikbaar zijn?
 
-**A. Thuiszorg Zonnebloem.** Vijftien zorgverleners bezoeken cliënten thuis. Een app toont het rooster en de afspraken met korte notities (wat een cliënt nodig heeft). De notities staan op een server bij een hostingbedrijf. Het kantoor heeft twee medewerkers die de roosters maken.
+**A. Thuiszorg Zonnebloem.** Vijftien zorgverleners bezoeken cliënten thuis. Een app toont het rooster en de afspraken met korte notities (wat een cliënt nodig heeft). De notities staan op een server bij een hostingbedrijf (een bedrijf dat servers verhuurt). Het kantoor heeft twee medewerkers die de roosters maken.
 
 **B. Sporthal Waterlelie.** Leden komen binnen met een app op hun telefoon die de deur opent. De sporthal heeft een ledenlijst (namen, abonnement), een kassa in het café en een beheerder die tijdelijk een vrijwilliger toegang geeft.
 
@@ -68,9 +68,9 @@ Gegevens en eigenschap:
 
 ## Stap 3: Beschrijf de risico's
 
-Schrijf voor M1 drie risico's, thuis maak je het aantal af: havo vier, vwo vijf. Gebruik de methode van N1.5. Kans en gevolg zijn cijfers van 1 tot 3, met een korte reden. Score = kans × gevolg; 6 of meer is hoog, 3 of 4 midden, 1 of 2 laag. De plek is de kwetsbaarheid, "wat gebeurt er" is de bedreiging (N1.1). Soort: mens, techniek of organisatie. De eerste rij is een voorbeeld uit de les.
+Schrijf voor M1 drie risico's, thuis maak je het aantal af: havo vier, vwo vijf. Gebruik de methode van de risicoanalyse (les N1.5). Kans en gevolg zijn cijfers van 1 tot 3, met een korte reden. Score = kans × gevolg; 6 of meer is hoog, 3 of 4 midden, 1 of 2 laag. De plek is de kwetsbaarheid, "wat gebeurt er" is de bedreiging. Soort: mens, techniek of organisatie. De eerste rij is een voorbeeld uit de les.
 
-| # | Plek | Wat gebeurt er | Soort | Kans en reden | Gevolg en reden | Score (klasse) |
+| # | Plek | Wat gebeurt er | Soort | Kans en reden | Gevolg en reden | Score (laag, midden, hoog) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fietsdeel | beheerportaal | beheerder hergebruikt een wachtwoord | mens | 3: gebeurt vaak | 3: portaal ziet alle ritten | 9 (hoog) |
 | 1 | | | | | | |
@@ -89,18 +89,18 @@ Staat de versleuteling zelf lager dan een menselijke fout? Ja / nee, want: .....
 
 Havo: bij de twee hoogste risico's. Vwo: bij elk risico met score 6 of meer. Per risico een technische maatregel én een organisatorische maatregel, elk met een grens. Eén rij (één maatregel) is ongeveer drie minuten; voor M2 schrijf je er drie.
 
-Technische maatregelen om uit te kiezen (mag ook een andere uit E2.3 of N2.2 tot en met N2.3):
+Technische maatregelen om uit te kiezen (mag ook een andere uit de lessen over wachtwoorden en maatregelen, of over sleutels en certificaten):
 
-| Techniek | Doet | Les |
+| Techniek | Doet | Les (waar je het leerde) |
 | --- | --- | --- |
-| versleutelen (gedeelde sleutel, sleutelpaar of hybride) | maakt de inhoud onleesbaar voor een luisteraar | N2.2 |
-| handtekening en certificaat | laat zien van wie iets komt en dat het niet is veranderd | N2.3 |
-| passkey of tweede stap | de server bewaart geen wachtwoord dat je kunt hergebruiken | N2.3, E2.3 |
-| uitdaging en antwoord | een afgeluisterd antwoord werkt niet een tweede keer | N2.3 |
-| hash met zout | gelekte wachtwoordlijsten zijn minder bruikbaar | E2.3 |
-| updates | bekende fouten worden gedicht | E2.3 |
+| versleutelen (gedeelde sleutel, sleutelpaar of hybride) | maakt de inhoud onleesbaar voor een luisteraar | N2.2, twee sleutels |
+| handtekening en certificaat | laat zien van wie iets komt en dat het niet is veranderd | N2.3, bewijzen wie je bent |
+| passkey of tweede stap | de server bewaart geen wachtwoord dat je kunt hergebruiken | N2.3, E2.3 wachtwoorden |
+| uitdaging en antwoord | een afgeluisterd antwoord werkt niet een tweede keer | N2.3, bewijzen wie je bent |
+| hash met zout | gelekte wachtwoordlijsten zijn minder bruikbaar | E2.3 wachtwoorden |
+| updates | bekende fouten worden gedicht | E2.3 wachtwoorden |
 
-Organisatorische maatregelen: back-up met 3-2-1 en een herstelproef, minste rechten, beleid (wie, wat, wanneer), een geoefend draaiboek, training tegen nepmails (N2.4).
+Organisatorische maatregelen: back-up met 3-2-1 en een herstelproef, minste rechten, beleid (wie, wat, wanneer), een geoefend draaiboek, training tegen nepmails (vorige les).
 
 | Risico | Maatregel | Techniek of organisatie | Wat dekt het | Grens: wat niet | Nieuwe score |
 | --- | --- | --- | --- | --- | --- |
@@ -121,11 +121,11 @@ Kies minstens twee soorten techniek uit het advies en leg uit waarom (havo: éé
 | | | | |
 | | | | |
 
-Restrisico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg, score en klasse?
+Restrisico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg en score (laag, midden of hoog)?
 
 ............................................................................................................
 
-Keuze uit de vier van N1.5 voor wat overblijft (verkleinen, vermijden, overdragen of accepteren) en de reden (havo: accepteren of nog iets doen; vwo: ook waarom niet overdragen of vermijden): ............................................................
+Keuze uit de vier mogelijkheden van de risicoanalyse voor wat overblijft (verkleinen, vermijden, overdragen of accepteren) en de reden (havo: accepteren of nog iets doen; vwo: ook waarom niet overdragen of vermijden): ............................................................
 
 Wat het kost, in tijd of geld, en voor wie: ............................................................
 

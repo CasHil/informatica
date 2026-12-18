@@ -352,7 +352,7 @@ class: cols-2-slide
 
 # Samen: welke maatregel hoort bij welke laag?
 
-Pak je huiswerk van E2.1 (opdracht 5) erbij. Noem maatregel en laag.
+Pak opdracht 5 van het werkblad van de vorige les erbij. Noem maatregel en laag.
 
 <div class="cols-2">
 <div>

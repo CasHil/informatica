@@ -28,7 +28,7 @@ Vul de tabel in.
 2. Een spamfilter dat een nieuwe phishingmail tegenhoudt die het nog nooit zag.
 3. Een rolluik dat om 22:00 uur dichtgaat.
 
-**c.** In de les hield de klas P eerst voor een mens. P is het programma met vier regels uit opdracht 5. Leg met de test uit **a** uit waarom P geen intelligent gedrag laat zien.
+**c.** In de les hield de klas P eerst voor een mens. P is het programma met vier regels uit opdracht 5. Gebruik je test uit **a** en leg uit waarom P geen intelligent gedrag laat zien.
 
 ## Opdracht 3: klopt de stelling? (havo)
 

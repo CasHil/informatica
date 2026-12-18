@@ -76,7 +76,7 @@ De computer trainde op alle acht leerlingen van opdracht 1 en vond: voorspeld ci
 
 **b.** Bij 14 uur komt er een cijfer uit dat niet kan. Waarom gaat het model hier mis?
 
-**c.** Hoeveel uur moet je volgens het model oefenen voor een 7? Rond af op één decimaal.
+**c.** Hoeveel uur moet je volgens het model oefenen voor een 7? Los 0,7 · uren + 2,7 = 7 op en rond af op één decimaal.
 
 ## Opdracht 5: waarom een kwadraat? (vwo)
 

@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **Zo lees je een adres met streep.** In `10.4.8.77/22` zijn de eerste 22 bits het **netwerkdeel** en de rest het **apparaatdeel**. Bij /8, /16 of /24 is het netwerkdeel het eerste getal, de eerste twee of de eerste drie getallen. Een netwerk met lengte n heeft 2 tot de macht (32 min n) adressen.
 
-> **Zo kies je de route.** Zoek alle regels die passen bij de bestemming. De regel met de grootste lengte wint.
+> **Zo kies je de route.** Een regel past als de eerste `lengte` bits van de bestemming gelijk zijn aan het begin van de regel; /0 past altijd. Zoek alle regels die passen bij de bestemming. De regel met de grootste lengte wint.
 
 ## Opdracht 1: kies samen de route
 
@@ -57,7 +57,7 @@ Passende regels: ................ Gaat naar: ........
 
 ## Opdracht 3: zoek uit of een adres een buur is
 
-Sam heeft het adres `192.168.5.20` met lengte /24. De router van het netwerk is `192.168.5.1`.
+Sam heeft het adres `192.168.5.20` met lengte /24. De router van het netwerk is `192.168.5.1`. Een buur zit in hetzelfde netwerk: dan is het netwerkdeel gelijk en bezorgt Sam het pakketje direct. Anders gaat het naar de router.
 
 **a.** Schrijf het netwerkdeel van Sams adres op. ................
 

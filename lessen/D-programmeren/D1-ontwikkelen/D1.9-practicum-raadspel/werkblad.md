@@ -9,7 +9,7 @@ Je bouwt een spel. De computer neemt een getal van 1 tot en met 100 in gedachten
 > 1. **Eisen** lezen: wat moet het programma na deze fase kunnen?
 > 2. **Plan** opschrijven in gewone woorden. Nog geen code.
 > 3. **Bouwen**: pas je programma van de vorige fase aan. Bewaar elke fase onder een eigen naam (`raadspel1.py`, `raadspel2.py`).
-> 4. **Testen** met de tests op dit werkblad, en laten **aftekenen** door je docent.
+> 4. **Testen** met de tests op dit werkblad, en laten **aftekenen** door je docent: je laat je tests zien en je docent zet er een handtekening bij.
 
 Havo maakt minstens fase 1 tot en met 3, vwo fase 1 tot en met 4. Wat in de les niet af is, maak je thuis af.
 
@@ -21,7 +21,7 @@ import random
 geheim = random.randint(1, 100)
 ```
 
-`random.randint(1, 100)` kiest een heel getal van 1 tot en met 100. Beide grenzen doen mee. Elke keer dat je het programma start, is het een ander getal.
+`import random` haalt de hulpmiddelen voor toeval erbij. `random.randint(1, 100)` kiest een heel getal van 1 tot en met 100. Beide grenzen doen mee. Elke keer dat je het programma start, is het een ander getal.
 
 > **Spiekregel.** Je kunt niet testen als je het geheime getal niet weet. Zet daarom tijdens het bouwen deze regel onder de regel met `randint`:
 >
@@ -32,6 +32,8 @@ geheim = random.randint(1, 100)
 > Haal de spiekregel weg als de fase is afgetekend en je het spel echt gaat spelen.
 
 ## Het plan in een plaatje
+
+Lees van boven naar beneden. De pijl links gaat terug naar "Vraag een gok": dat is de herhaling van fase 2. Fase 1 heeft die pijl nog niet.
 
 ```text
         Kies een geheim getal
@@ -154,7 +156,7 @@ De speler krijgt hoogstens zeven pogingen. Zijn die op, dan heeft de speler verl
 
 **Plan**
 
-**a.** De lus moet nu doorgaan zolang twee dingen allebei waar zijn. Welke twee? Welk woord uit D1.6 zet je ertussen?
+**a.** De lus moet nu doorgaan zolang twee dingen allebei waar zijn. Welke twee? Welk woord zet je ertussen: `and` of `or`?
 
 .......................................................................................
 

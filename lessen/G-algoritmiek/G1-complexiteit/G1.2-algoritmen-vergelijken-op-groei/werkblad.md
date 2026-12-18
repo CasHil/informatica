@@ -24,11 +24,11 @@ Zoek het grootste n waarbij het algoritme niet meer stappen doet dan gegeven.
 
 | algoritme | groeiklasse |
 | --- | --- |
-| lineair zoeken (B1.2) | |
-| binair zoeken (B1.3) | |
-| selection sort (B1.5) | |
-| merge sort (B1.6) | |
-| alle teams langslopen (G1.1) | |
+| lineair zoeken | |
+| binair zoeken | |
+| selection sort | |
+| merge sort | |
+| alle teams langslopen (vorige les) | |
 
 **b.** Vul de tabel in voor n = 1024. Gebruik log₂ 1024 = 10. Laat 2ⁿ leeg.
 
@@ -82,7 +82,7 @@ Algoritme A doet 100 · n stappen. Algoritme B doet n² stappen.
 
 ## Opdracht 6: sorteren in Python
 
-Open `sorteren.py`. Het telt de vergelijkingen van selection sort en merge sort voor n = 250, 500, 1000, 2000 en 4000. Per n print het n, de twee tellingen en selection sort gedeeld door merge sort.
+Je docent geeft je het bestand `sorteren.py`. Open het in je programmeeromgeving. Het telt de vergelijkingen van selection sort en merge sort voor n = 250, 500, 1000, 2000 en 4000. Per n print het n, de twee tellingen en selection sort gedeeld door merge sort.
 
 **a.** Hoeveel vergelijkingen doet selection sort bij n = 2000, denk je? Gebruik n(n − 1) / 2. En merge sort, met n · log₂ n?
 

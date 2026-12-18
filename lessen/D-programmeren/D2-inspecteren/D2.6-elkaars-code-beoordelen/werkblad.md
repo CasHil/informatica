@@ -2,13 +2,13 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-Je beoordeelt code op drie **criteria**:
+Je beoordeelt code op drie **criteria**: punten waarop je let.
 
 | criterium | de vraag | waar kijk je? |
 | --- | --- | --- |
-| **werkt** | Doet het wat de eisen zeggen, ook bij een rand en bij ongeldige invoer? | Je gebruikt het programma, met de eisen en de eindbalans ernaast (D1.24, D1.25, D2.3) |
-| **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code: de vijf vragen van D1.20, en D2.5 |
-| **getest** | Staan er tests? Welke soorten: gewoon, rand, ongeldig? | Je leest de tests in de code en op de eindbalans (D2.3) |
+| **werkt** | Doet het wat de eisen zeggen, ook bij een rand en bij ongeldige invoer? | Je gebruikt het programma, met de eisen en de eindbalans ernaast (uit het practicum en de les over testen) |
+| **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code: de vijf vragen voor leesbare code (werkblad D1.20), en wat je bij herschrijven leerde |
+| **getest** | Staan er tests? Welke soorten: gewoon, rand, ongeldig? | Je leest de tests in de code en op de eindbalans (zie de les over testen) |
 
 > **Zo schrijf je een opmerking.** Een bruikbare opmerking heeft drie delen:
 >
@@ -60,7 +60,7 @@ A: ............  B: ............  C: ............
 
 ## Opdracht 1: beoordeel samen het programma van Sem
 
-**a.** Schrijf een top bij leesbaar. Deze doet je docent voor.
+**a.** Schrijf een top bij leesbaar: wat is goed, en wat moet Sem houden? Je docent doet dit voor.
 
 ............................................................................................
 
@@ -83,11 +83,11 @@ Op de lijst bij de deur staat welk programma jullie samen beoordelen. Schuif doo
 | wat | tijd |
 | --- | --- |
 | Werkt: gebruik het programma met twee eisen van de eindbalans, een rand en iets ongeldigs | 3 minuten |
-| Leesbaar: loop de vijf vragen van D1.20 na. Staat er iets dubbel? | 3 minuten |
+| Leesbaar: loop de vijf vragen voor leesbare code na (werkblad D1.20). Staat er iets dubbel? | 3 minuten |
 | Getest: lees de tests in de code en op de eindbalans | 2 minuten |
 | Opschrijven en nalezen: heeft elke tip de drie delen? Staat er minstens één top? Gaat elke zin over de code? | 2 minuten |
 
-Schrijf bij elk criterium een tip, en minstens één top. Vwo: ook een tip over de opbouw, met je voorstel in code.
+Schrijf bij elk criterium een tip, en minstens één top. Vwo: ook een tip over de opbouw (staan constanten, functies en hoofdprogramma in die volgorde?), met je voorstel in code.
 
 Wij beoordelen het programma van: ............................................................
 

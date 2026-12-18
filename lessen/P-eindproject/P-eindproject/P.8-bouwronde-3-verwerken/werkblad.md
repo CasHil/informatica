@@ -2,15 +2,15 @@
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
 
-Leg je feedbacklijst van P.7 ernaast. Opdracht 1, 2 en 4 doe je met je groep, opdracht 3 alleen.
+Leg de feedbacklijst van de vorige les (de demo) ernaast. Opdracht 1, 2 en 4 doe je met je groep, opdracht 3 alleen.
 
 ## Opdracht 1: maak taken van jullie opmerkingen (groep)
 
 > **Zo ziet een taak eruit.** Een taak begint met een werkwoord, heeft één eigenaar, een schatting van hoogstens 12 minuten en een **klaar-als** dat een ander kan zien. Niet: "Het menu verbeteren." Wel: "Zet 'gekocht' in het menu. Klaar als het menu 'levering (gekocht)' toont."
 
-Maak van elke opmerking die jullie in P.7 kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
+Maak van elke opmerking die jullie in de vorige les kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
 
-| Nr uit P.7 | Taak (begin met een werkwoord) | Klaar als | Eigenaar | Schatting (minuten) | Keer 1,5 |
+| Nr op de feedbacklijst | Taak (begin met een werkwoord) | Klaar als | Eigenaar | Schatting (minuten) | Keer 1,5 (zie opdracht 2) |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 | | | | | | |
@@ -71,14 +71,14 @@ Is een taak af? Steek je hand op: je docent tekent af (mijlpaal 8b) en stelt een
 
 ## Opdracht 4: schrijf op wat jullie laten liggen (groep)
 
-Schrijf op wat in opdracht 2 niet paste. Deze lijst komt in P.9 in de README, als bekende gebreken.
+Schrijf op wat in opdracht 2 niet paste. Dit zijn jullie bekende gebreken: dingen die het product niet kan, die je weet en laat liggen. Ze komen volgende les in de README (het tekstbestand dat uitlegt hoe je het product gebruikt).
 
 | Wat we niet doen | Waarom niet (over de gebruiker) | Wat de gebruiker dan doet |
 | --- | --- | --- |
 | | | |
 | | | |
 
-Schrijf één zin voor de gebruiker: "We bouwen … niet, omdat … Daarom kun je …"
+Schrijf voor het eerste gebrek één zin voor de gebruiker: "We bouwen … niet, omdat … Daarom kun je …"
 
 ............................................................................................................
 

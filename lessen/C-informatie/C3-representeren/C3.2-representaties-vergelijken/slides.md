@@ -319,9 +319,9 @@ Na de les noteer ik per antwoord het percentage. Zit een vraag onder de 80%, dan
 layout: end
 ---
 
-# Gegevens in bits
+# Hoe slaat de computer dit op?
 
-Daarna: hoe slaat een computer ze op?
+Volgende les: tellen met twee cijfers
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik: vandaag ging het over de vorm in Python. Onder die vormen slaat de computer alles op als bits. Daar gaat C4 over.

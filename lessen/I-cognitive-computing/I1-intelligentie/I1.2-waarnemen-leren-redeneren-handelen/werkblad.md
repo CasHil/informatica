@@ -51,7 +51,7 @@ def redeneren(temp, verwacht, nu):
     return "uit"
 ```
 
-De sensor geeft `1850`. Je kwam de laatste vijf dagen thuis op deze tijden, in minuten na 17:00: `[30, 45, 60, 30, 45]`.
+De sensor geeft `1850`; reken dat eerst om met `waarnemen`. Je kwam de laatste vijf dagen thuis op deze tijden, in minuten na 17:00: `[30, 45, 60, 30, 45]`.
 
 **a.** Wat geeft `leren` terug? Reken het uit.
 

@@ -2,13 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt de router.** Per tik doe je drie dingen, in deze volgorde:
+> **Zo werkt de router.** Een tik is een klein tijdstapje. `snelheid` is het getal bij "per tik", `plekken` het aantal plekken in de rij. Per tik doe je drie dingen, in deze volgorde:
 >
 > 1. **Erbij:** de pakketjes die binnenkomen.
 > 2. **Past het?** Er is plek voor `plekken - rij`. Wat niet past, valt weg.
 > 3. **Eruit:** de router stuurt er hoogstens `snelheid` door. Wat overblijft, is de rij.
 >
-> De **wachttijd** gaat over het laatste pakketje dat past: tel de pakketjes die vóór dat pakketje staan, deel door `snelheid` en rond naar beneden af. Past er niets, schrijf dan een streepje.
+> De **wachttijd** gaat over het laatste pakketje dat past: tel de pakketjes die vóór dat pakketje staan (nog voor de router er iets uit stuurt), deel door `snelheid` en rond naar beneden af. Past er niets, schrijf dan een streepje.
 
 ## Opdracht 1: Vul de spoortabel van een router in
 
@@ -79,7 +79,7 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 
 ..............................................................
 
-## Opdracht 4: Zet de zaagtand voort
+## Opdracht 4: Zet de rondes van Sam en Noor voort
 
 > **De regel.** Sam en Noor delen één verbinding van **10 pakketjes per ronde**. Past alles (samen hoogstens 10), dan sturen ze de volgende ronde elk 1 meer. Valt er iets weg (samen meer dan 10), dan sturen ze de volgende ronde elk de helft, naar beneden afgerond, en minstens 1.
 
@@ -127,7 +127,7 @@ Sam en Noor volgen de regel van opdracht 4.
 
 ## Opdracht 6: Programmeer de router in Python
 
-Je hebt een computer met Python nodig. `min(a, b)` geeft het kleinste van twee getallen, `max(a, b)` het grootste.
+Je hebt een computer met Python nodig. `min(a, b)` geeft het kleinste van twee getallen, `max(a, b)` het grootste. `//` deelt en rondt naar beneden af.
 
 Dit programma is de router van opdracht 1:
 

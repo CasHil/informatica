@@ -9,7 +9,7 @@ layout: cover
 
 # Tien vuistregels
 
-Voor een interface die werkt
+Voor een interface: het scherm of apparaat waarmee je iets bedient
 
 <!--
 Les F1.2. Vorige les: F1.1 Goed en slecht ontwerp herkennen. Volgende les: F1.3 Een interface beoordelen en verbeteren.
@@ -51,7 +51,7 @@ Ik zeg niets over de tien regels.
 layout: statement
 ---
 
-# Nielsen bekeek 249 echte problemen
+# Onderzoeker Nielsen bekeek 249 echte problemen
 
 Daaruit haalde hij tien groepen: vuistregels
 

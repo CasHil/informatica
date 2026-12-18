@@ -87,7 +87,7 @@ layout: statement
 build: words
 ---
 
-# Een <Marker>sleutel</Marker> is een gegeven dat elk kaartje uniek maakt
+# Een <Marker>sleutel</Marker> is een gegeven dat elke rij uniek maakt
 
 <!--
 ONTDEKKEN (0:12 tot 0:13). De ontdekking krijgt een naam: de sleutel. In C5.1 heette dit de primaire sleutel: het is hetzelfde idee.
@@ -312,7 +312,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en
 2. Lees je lijn voor in twee zinnen
 3. Wat snap je nog niet helemaal?
 
-De gegevens staan op je werkblad.
+Je krijgt de gegevens op een briefje.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.

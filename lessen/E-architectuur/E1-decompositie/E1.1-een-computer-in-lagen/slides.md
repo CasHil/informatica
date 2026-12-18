@@ -23,7 +23,7 @@ clicks: 1
 
 # Waar staat x = 5 in de computer?
 
-Je typte dit in D1.2. Schrijf de letter op je wisbordje.
+Je typte dit bij het programmeren. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Op het scherm', 'In het geheugen', 'In het toetsenbord', 'In Python zelf']" :goed="1" />
 
@@ -92,7 +92,7 @@ Nog geen namen. Een leerling zegt in eigen woorden wat de drie rijen zijn.
 
 <div class="les-bijschrift">
 
-In het examenprogramma: fysiek, logisch, toepassingen. Logisch: besturingssysteem, compilers, DBMS, netwerk.
+In het examenprogramma: fysiek, logisch, toepassingen. Logisch: onder andere het besturingssysteem.
 
 </div>
 

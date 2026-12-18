@@ -3,15 +3,15 @@
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
 
-Je werkt met je partner aan jullie prototype uit UX2.3. Het logboek vul je alleen in. Bewaar dit werkblad: je hebt het nodig in UX2.5.
+Je werkt met je partner aan jullie prototype van de vorige les. Het logboek vul je alleen in. Bewaar dit werkblad: je hebt het nodig in UX2.5.
 
 ## Opdracht 1: bouw versie 1 af
 
-Werk in jullie bestand uit UX2.3. Havo: minstens vijf schermen. Vwo: minstens zes. Bij allebei hoort er een scherm voor mislukt bij.
+Werk in jullie bestand van de vorige les. Havo: minstens vijf schermen. Vwo: minstens zes. Bij allebei hoort ook een scherm voor mislukt.
 
 - [ ] Alle schermen uit onze schermenlijst staan in het bestand.
 - [ ] De twee controlevragen kloppen: elke knop leidt naar een scherm dat bestaat, en naar elk scherm behalve `start` wijst een knop.
-- [ ] Vwo: `python3 padcheck.py onsbestand.html` meldt dat het pad klopt.
+- [ ] Vwo: `python3 padcheck.py onsbestand.html` (het script van de vorige les, de docent deelt het uit) meldt dat het pad klopt.
 - [ ] We hebben een kopie bewaard met de naam `v1`. Die veranderen we niet meer.
 
 **Taakkaart.** Schrijf in de laatste twee minuten één taak voor jullie tester. Haal hem uit je scenario en noem geen knop of scherm.
@@ -20,7 +20,7 @@ Werk in jullie bestand uit UX2.3. Havo: minstens vijf schermen. Vwo: minstens ze
 
 **Mijlpaal 3** (handtekening docent): ........  We tikten de hele taak, van `start` tot de bevestiging.
 
-> **Zo test je.** 1 Geef de tester alleen de taakkaart. 2 Zwijg. Vraagt hij iets, antwoord dan niet, maar schrijf op wat hij vroeg. 3 De een noteert elke tik en waar hij zoekt, de ander noteert wat hij zegt. 4 Vraag na de taak: "Hoe voelde dit, van 1 tot 5?"
+> **Zo test je.** 1 Geef de tester alleen de taakkaart. 2 Zwijg. Vraagt hij iets, antwoord dan niet, maar schrijf op wat hij vroeg. 3 De een noteert elke tik en waar hij zoekt, de ander noteert wat hij zegt. 4 Vraag na de taak: "Hoe voelde dit, van 1 tot 5?" 5 Een **extra tik** is een tik die de tester niet nodig had, bijvoorbeeld op iets wat niets doet.
 
 ## Opdracht 2: test jullie prototype
 
@@ -97,4 +97,4 @@ Laat een nieuwe tester versie 2 testen.
 
 **a.** Klopt je verwachting uit opdracht 4? ........
 
-**b.** Klopt hij, wat is dan het volgende probleem? Klopt hij niet, wat zegt dat? ................................................
+**b.** Klopt je verwachting, wat is dan het volgende probleem? Klopt ze niet, wat zegt dat? ................................................

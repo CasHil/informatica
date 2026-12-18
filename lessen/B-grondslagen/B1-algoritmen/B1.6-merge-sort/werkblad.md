@@ -57,7 +57,7 @@ def samenvoegen(links, rechts):
 
 ## Opdracht 3: samenvoegen testen
 
-**a.** Wat geeft `samenvoegen([2, 6], [1, 3, 9])` terug? Loop de functie uit opdracht 2c na en vul de tabel in. Elke rij is één ronde van de eerste lus.
+**a.** Wat geeft `samenvoegen([2, 6], [1, 3, 9])` terug? Loop de functie uit opdracht 2c na en vul de tabel in. Elke rij is één ronde van de eerste lus. Schrijf bij "vergelijking" de twee getallen die je vergelijkt, bijvoorbeeld "2 of 1?".
 
 | ronde | `i` | `j` | vergelijking | gaat erachter |
 | --- | --- | --- | --- | --- |

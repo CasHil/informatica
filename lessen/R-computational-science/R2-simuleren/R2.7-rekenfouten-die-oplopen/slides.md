@@ -57,6 +57,8 @@ False
 1.1102230246251565e-16
 ```
 
+`e-16` betekent: keer 10⁻¹⁶. Een heel klein getal.
+
 </div>
 
 <!--
@@ -153,7 +155,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en lezen we samen de
 clicks: 1
 ---
 
-# Hoeveel stappen doet deze lus?
+# Hoe vaak draait deze lus?
 
 ```python
 t = 0.0
@@ -166,7 +168,7 @@ print(stappen)
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Antwoord: 11. De tijdlijn op de volgende slide laat zien waarom.
+Antwoord: 11 keer. De tijdlijn op de volgende slide laat zien waarom.
 
 </div>
 
@@ -231,6 +233,8 @@ Let op: dat het nul is, is hier geen garantie. 3 * 0.1 geeft bijvoorbeeld 0.3000
 
 # Tel hele stappen, reken de tijd uit
 
+Zo'n lus heet een stapteller: hij telt hele stappen en rekent de tijd uit het stapnummer.
+
 ```python {all|2|3-4}
 dt = 0.1
 stappen = round(1.0 / dt)
@@ -254,7 +258,7 @@ clicks: 1
 
 # Welke lus telt bij elke grens goed?
 
-<Keuze :opties="['while t < grens: t += dt', 'for stap in range(round(grens / dt))', 'for stap in range(int(grens / dt))', 'while t != grens: t += dt']" :goed="1" />
+<Keuze :opties="['while t < grens: t = t + dt', 'for stap in range(round(grens / dt))', 'for stap in range(int(grens / dt))', 'while t != grens: t = t + dt']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Goed: B.

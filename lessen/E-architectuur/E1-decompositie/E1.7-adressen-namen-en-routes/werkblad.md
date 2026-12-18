@@ -8,7 +8,7 @@ De adressen op dit blad zijn voorbeeldadressen. Ze horen bij geen echte computer
 
 Er zijn vier routers: A, B, C en D. Noor zit met haar laptop (198.51.100.25) achter router A.
 
-> **Zo werkt een router.** Een router leest in de regel Aan alleen het begin van het adres: de eerste drie getallen. Hij zoekt dat begin op in zijn tabel en geeft het pakketje door aan wie daar staat.
+> **Zo werkt een router.** Een router leest in de regel Aan alleen het begin van het adres: de eerste drie getallen. Hij zoekt dat begin op in zijn tabel en geeft het pakketje door aan wie daar staat. Staat er "bezorgen", dan is het pakketje bij zijn doel en levert de router het af.
 
 | Tabel van A | | Tabel van B | |
 | --- | --- | --- | --- |
@@ -41,6 +41,8 @@ Route: ............................................  Aantal routers: ........
 Route: ............................................
 
 ## Opdracht 2: is dit een geldig adres?
+
+Een IPv4-adres heeft vier getallen van 0 tot en met 255, met punten ertussen.
 
 **a.** Zet een kruisje. Schrijf erbij waarom een adres niet geldig is.
 
@@ -103,7 +105,7 @@ Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang dat d
 **b.** In het echt staat het DNS-boek niet op één computer. Sam zoekt www.example.nl op. Zet de stappen op volgorde: schrijf 1, 2 of 3 tussen de haakjes.
 
 - ( ) De server van example.nl antwoordt met het adres van www.example.nl.
-- ( ) Sam vraagt een wortelserver naar www.example.nl. Die kent het adres niet, maar verwijst hem door naar de server van .nl.
+- ( ) Sam vraagt een wortelserver (de bovenste DNS-server) naar www.example.nl. Die kent het adres niet, maar verwijst hem door naar de server van .nl.
 - ( ) De server van .nl kent het adres ook niet, maar verwijst hem door naar de server van example.nl.
 
 **c.** Geef twee redenen waarom één DNS-boek voor de hele wereld op één computer onhandig zou zijn.

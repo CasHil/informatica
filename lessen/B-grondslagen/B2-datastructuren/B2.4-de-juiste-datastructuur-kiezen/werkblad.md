@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **De kostentabel.** Dit zijn de stappen bij **n = 10 000** elementen, geteld zoals in B2.1 en B2.3. De keten is de gekoppelde lijst van B2.1, met alleen een kop. De boom is een zoekboom in balans met 14 niveaus. "Kan niet" betekent: de structuur heeft die bewerking niet.
+> **De kostentabel.** Dit zijn de stappen bij **n = 10 000** elementen, geteld zoals bij rij en keten en bij bomen. De keten is de gekoppelde lijst uit de les over rij en keten, met alleen een kop. De boom is een zoekboom in balans met 14 niveaus. "Kan niet" betekent: de structuur heeft die bewerking niet.
 
 | Bewerking | Rij | Keten | Boom |
 | --- | --- | --- | --- |
@@ -85,14 +85,14 @@ Zeg bij elk waarom je die structuur koos.
 
 ## Opdracht 5: vergelijk de zoekboom met een gesorteerde rij (vwo)
 
-Een zoekboom in balans is snel. Maar hij heeft een zwakke plek, en er is een andere manier om snel te zoeken: een gesorteerde rij met binair zoeken (B1.3). Bij 10 000 elementen:
+Een zoekboom in balans is snel. Maar hij heeft een zwakke plek, en er is een andere manier om snel te zoeken: een gesorteerde rij met binair zoeken. Bij 10 000 elementen:
 
 | Bewerking | Gesorteerde rij | Zoekboom, scheef |
 | --- | --- | --- |
 | Zoeken op waarde | 14 | 10 000 |
 | Toevoegen op de goede plek | 10 015 | 10 001 |
 
-De gesorteerde rij zoekt met binair zoeken: hoogstens ⌊log₂ 10 000⌋ + 1 = 14 stappen. Toevoegen is eerst de plek zoeken (14 stappen) en dan in het ergste geval 10 000 keer opschuiven en 1 keer neerzetten: 10 015 stappen. Een scheve zoekboom is een keten geworden: zoeken kost hoogstens 10 000 stappen, toevoegen 10 000 knopen bekijken en 1 maken (B2.3).
+De gesorteerde rij zoekt met binair zoeken: hoogstens 14 stappen: je kunt 10 000 dertien keer halveren (dat is ⌊log₂ 10 000⌋ = 13), plus 1. Toevoegen is eerst de plek zoeken (14 stappen) en dan in het ergste geval 10 000 keer opschuiven en 1 keer neerzetten: 10 015 stappen. Een scheve zoekboom is een keten geworden: zoeken kost hoogstens 10 000 stappen, toevoegen 10 000 knopen bekijken en 1 maken, zoals bij de scheve boom in de les over bomen.
 
 Een telefoonboek wordt 1000 keer doorzocht en krijgt 10 keer een naam erbij. Met de kostentabel kost dat: boom in balans 14 150, rij 10 000 010 en keten 10 000 020 stappen.
 
@@ -100,7 +100,7 @@ Een telefoonboek wordt 1000 keer doorzocht en krijgt 10 keer een naam erbij. Met
 
 **b.** Zet alle vijf de totalen op volgorde, van weinig naar veel stappen.
 
-**c.** Stel dat je z keer zoekt en t keer toevoegt. Schrijf het totaal op voor de gewone rij en voor de gesorteerde rij. Bij welke verhouding tussen z en t wint de gesorteerde rij?
+**c.** Stel dat je z keer zoekt en t keer toevoegt. Schrijf het totaal op voor de rij uit de kostentabel (niet gesorteerd) en voor de gesorteerde rij. Bij welke verhouding tussen z en t wint de gesorteerde rij?
 
 **d.** Voeg de getallen 1, 2, 3, 4, 5 in die volgorde toe aan een lege zoekboom. Teken de boom.
 

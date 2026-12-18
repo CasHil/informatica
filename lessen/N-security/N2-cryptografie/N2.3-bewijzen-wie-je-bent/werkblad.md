@@ -11,7 +11,7 @@ Je probeert niets uit op een echt systeem.
 > | handtekening | de hash van een bericht, afgesloten met de private sleutel van de maker; iedereen controleert hem met de publieke sleutel |
 > | certificaat | een handtekening van een partij die je vertrouwt onder een naam en een open slot; het zegt: dit slot hoort bij die naam |
 > | keten | certificaat onder certificaat, tot een partij die al in je apparaat staat |
-> | uitdaging en antwoord | de server stuurt een willekeurig getal, het apparaat ondertekent het met de private sleutel; er gaat geen geheim over de lijn (zo werkt een passkey) |
+> | uitdaging en antwoord | de server stuurt een willekeurig getal, het apparaat ondertekent het met de private sleutel; er gaat geen geheim over de lijn (zo werkt een passkey, inloggen zonder wachtwoord) |
 
 > **Drie vragen bij elke situatie**
 >
@@ -56,7 +56,7 @@ print(stempel(geheim, "Betaal Noor 50 euro"))
 
 **d.** Schrijf een functie `controleer(geheim, bericht, gegeven)` die `True` geeft als het gegeven stempel klopt, en anders `False`. Test hem met `"Betaal Noor 5 euro"` en het stempel dat je bij a vond, en daarna met `"Betaal Noor 500 euro"` en hetzelfde stempel.
 
-**e.** Eve kent het geheim niet, Noor wel. Maak met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`.
+**e.** Noor kent het geheim, Eve niet. Maak als Noor met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`.
 
 **f.** Wat zegt e over wie een stempel kan maken?
 
@@ -68,7 +68,7 @@ print(stempel(geheim, "Betaal Noor 50 euro"))
 
 Sam heeft het bericht "Betaal Noor 5 euro" ondertekend. In de handtekening zit de hash 48719fa9 (afgesloten met Sams private sleutel). Noor ontvangt vier berichten en maakt van elk zelf de hash.
 
-**a.** Vul in: gelijk of anders, en geldig of ongeldig.
+**a.** Vul in: gelijk of anders, en geldig of ongeldig. Zijn de twee hashes gelijk, dan is de handtekening geldig.
 
 | ontvangen bericht | hash die Noor berekent | hash uit de handtekening | gelijk of anders | geldig of ongeldig |
 | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ Sam heeft het bericht "Betaal Noor 5 euro" ondertekend. In de handtekening zit d
 
 ## Opdracht 4: Volg een keten van certificaten
 
-In het apparaat van Noor staan twee partijen die ze vertrouwt: Root A en Root B. Dit zijn vier sites.
+In het apparaat van Noor staan twee partijen die ze vertrouwt (de root-partijen): Root A en Root B. Dit zijn vier sites.
 
 | site | certificaat ondertekend door | die partij is ondertekend door |
 | --- | --- | --- |
@@ -123,6 +123,8 @@ In het apparaat van Noor staan twee partijen die ze vertrouwt: Root A en Root B.
 
 Je hebt een computer met Python nodig. De server en het apparaat delen hier een geheim (`kersen-42`) om de code kort te houden. Een echte passkey gebruikt een sleutelpaar.
 
+`hmac` maakt van een geheim en een tekst samen één hash.
+
 ```python
 import hmac
 
@@ -150,7 +152,7 @@ print(controleer("8d3f21", oud))
 
 ## Opdracht 6: Vergelijk drie manieren van inloggen (extra)
 
-Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk probleem (N1)?
+Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk probleem, zoals bij de risicoanalyse?
 
 | manier | lek bij de site | neppe site (phishing) | apparaat kwijt |
 | --- | --- | --- | --- |

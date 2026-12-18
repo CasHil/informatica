@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je gebruikt de kleine machine van E1.3, met twee dingen nieuw: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien.
+Je gebruikt de kleine machine van de les over ophalen en uitvoeren, met twee dingen nieuw: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
 
-| instructie | wat de machine doet |
+| opdracht | wat de machine doet |
 | --- | --- |
 | `LAAD a` | zet de inhoud van cel a in A |
 | `LAAD #n` | zet het getal n zelf in A |
@@ -95,7 +95,7 @@ Kies bij elke situatie interpreter of compiler. Schrijf er één reden bij.
 
 ## Opdracht 4: bytecode (vwo)
 
-Python vertaalt `def plus_een(x): return x + 1` naar deze bytecode (ingekort):
+**Bytecode** is een tussenstap: eenvoudiger dan Python, maar nog geen machinecode. Python vertaalt `def plus_een(x): return x + 1` naar deze bytecode (ingekort):
 
 ```text
 LOAD_FAST x
@@ -104,7 +104,7 @@ BINARY_OP +
 RETURN_VALUE
 ```
 
-**a.** Welke instructie van de kleine machine lijkt het meest op `LOAD_FAST x`? En welke op `BINARY_OP +`?
+**a.** Welke opdracht van de kleine machine lijkt het meest op `LOAD_FAST x`? En welke op `BINARY_OP +`?
 
 **b.** Waarom vertaalt Python niet meteen naar de machinecode van jouw processor? Noem een voordeel en een nadeel van bytecode.
 
@@ -114,7 +114,7 @@ RETURN_VALUE
 
 ## Opdracht 5: probeer het zelf in Python
 
-**a.** Typ dit programma over en voer het uit. Staan de vier instructies van opdracht 4 erin? Wat staat er nog meer? (De namen kunnen per Python-versie iets verschillen.)
+**a.** Typ dit programma over en voer het uit. Staan de vier opdrachten van opdracht 4 erin? Wat staat er nog meer? (De namen kunnen per Python-versie iets verschillen.)
 
 ```python
 import dis

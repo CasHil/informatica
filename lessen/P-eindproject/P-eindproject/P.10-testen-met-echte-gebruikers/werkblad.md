@@ -4,9 +4,11 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
-De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan achteraan. Je mag ze bij elke opdracht gebruiken.
+De vuistregelkaart en de ernstschaal staan achteraan. Je mag ze bij elke opdracht gebruiken.
 
 ## Opdracht 1: kijk naar Ria
+
+Je docent laat Ria's test stap voor stap zien. Jij schrijft op wat je ziet.
 
 Daan maakte met Yara het programma Kluslijst. Daan zegt: dit snapt iedereen.
 
@@ -29,9 +31,9 @@ Aantal momenten dat ik vond: ........ Aantal dat de klas samen vond: ........
 
 ## Opdracht 2: maak van een notitie een probleem
 
-Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). Schrijf alleen op wat in de notitie staat.
+Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). Schrijf alleen op wat in de notitie staat. Voor de ernst gebruik je de drie vragen op de ernstschaal achteraan.
 
-**a.** Notitie A (samen met je docent): Ria typt 7 bij "Nummer". Er staan twee klussen op de lijst. Het programma stopt met een foutmelding (IndexError).
+**a.** Notitie A (samen met je docent): Ria typt 7 bij "Nummer". Er staan twee klussen op de lijst. Het programma stopt met een foutmelding (IndexError: dat nummer staat niet in de lijst).
 
 | Onderdeel | Jouw antwoord |
 | --- | --- |
@@ -53,7 +55,7 @@ Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). 
 
 ## Opdracht 3: test met twee testers (groep)
 
-**a.** Kies twee taken. Taak 1 is de hoofdtaak van jullie opdrachtkaart uit P.7. Taak 2 komt uit een andere moet-eis (P.2). Een taak zegt wat de tester wil bereiken, niet hoe. Fout: "Druk op Toevoegen." Goed: "Zet de klus 'was ophangen' op donderdag."
+**a.** Kies twee taken. Taak 1 is de hoofdtaak van jullie opdrachtkaart. Taak 2 komt uit een andere moet-eis op jullie eisenlijst. Een taak zegt wat de tester wil bereiken, niet hoe. Fout: "Druk op Toevoegen." Goed: "Zet de klus 'was ophangen' op donderdag."
 
 | | Taak (één zin, zonder de naam van een knop) |
 | --- | --- |
@@ -67,7 +69,7 @@ Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). 
 | Tester 1 | | | |
 | Tester 2 | | | |
 
-**c.** Verdeel de rollen. De gespreksleider geeft de taak, zegt "Denk hardop, ik help niet", zwijgt en vraagt alleen "Wat denk je nu?". De notulist schrijft op wat hij ziet en hoort, met de tijd erbij, zonder oordeel.
+**c.** Verdeel de rollen. De gespreksleider geeft de taak, zegt "Denk hardop, ik help niet", zwijgt en vraagt alleen "Wat denk je nu?". De notulist schrijft op wat hij ziet en hoort, met de tijd erbij, zonder oordeel. De maker zet het product klaar en zwijgt.
 
 Gespreksleider: ............ Notulist: ............ Maker: ............ (vierde persoon: tijd en tweede notulist ............)
 
@@ -101,7 +103,7 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 
 **a.** Maak van elke waarneming over het product een probleem. Havo: minstens 4 problemen, vwo: minstens 5.
 
-| Nr | Wat deed de gebruiker? | Wat verwachtte hij of zij? | Wat gebeurde er? | Regel | Ernst | Testers (x van 2) | Minuten om op te lossen |
+| Nr | Wat deed de gebruiker? | Wat verwachtte hij of zij? | Wat gebeurde er? | Vuistregel (nr) | Ernst | Testers (x van 2) | Minuten om op te lossen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | | | | | | | |
 | 2 | | | | | | | |
@@ -111,7 +113,7 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 
 **b.** Sorteer de problemen: eerst op ernst (hoog eerst), dan op het aantal testers. Volgorde van de nummers: ..............................
 
-**c.** Jullie hebben 25 minuten om problemen op te lossen. Tel de minuten van boven af op tot 25. Wat niet past, wordt een bekend gebrek.
+**c.** Jullie hebben 25 minuten om problemen op te lossen. Tel de minuten van boven af op tot 25 (Samen is het totaal tot en met dit probleem). Wat niet past, wordt een bekend gebrek.
 
 | Plek | Nr | Minuten | Samen | Besluit (oplossen of bekend gebrek) |
 | --- | --- | --- | --- | --- |
@@ -127,7 +129,7 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 
 ## Opdracht 5: hoeveel testers zijn genoeg? (vwo)
 
-> **De formule.** Eén tester vindt gemiddeld ongeveer 31% van de problemen (Nielsen en Landauer, 1993). Elke tester heeft die kans, los van de anderen. Dan vinden n testers samen dit deel van de problemen: 1 − (1 − 0,31)ⁿ.
+> **De formule.** Eén tester vindt gemiddeld ongeveer 31% van de problemen (Nielsen en Landauer, 1993). Elke tester heeft die kans, los van de anderen. Dan vinden n testers samen dit deel van de problemen: 1 − (1 − 0,31)ⁿ. Voorbeeld: n = 1 geeft 1 − 0,69 = 0,31, dus 31%.
 
 **a.** Vul de tabel in. Rond af op hele procenten.
 
@@ -151,7 +153,7 @@ Doe dezelfde test met een derde tester, nadat jullie de gekozen problemen hebben
 
 **b.** Wat gaat er nu nieuw mis? ......................................................................
 
-## Vuistregelkaart (F1.2)
+## Vuistregelkaart
 
 | Nr | Regel | Wat het betekent |
 | --- | --- | --- |
@@ -166,7 +168,7 @@ Doe dezelfde test met een derde tester, nadat jullie de gekozen problemen hebben
 | 9 | Help bij fouten | Zeg in gewone taal wat er mis is en wat je kunt doen |
 | 10 | Geef hulp waar het nodig is | Kort, doorzoekbaar, bij de taak |
 
-## Ernstschaal (F1.3)
+## Ernstschaal
 
 Drie vragen: hoe vaak, hoe erg, te omzeilen? Daarna een cijfer.
 

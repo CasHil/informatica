@@ -86,7 +86,7 @@ clicks: 3
 
 - Beantwoorden: alle antwoorden op een vraag
 - Opstellen: een regel uit twee vragen
-- Voorspellen: wat de Python-motor teruggeeft
+- Voorspellen: wat het Python-programma teruggeeft
 
 </Stagger>
 
@@ -189,6 +189,8 @@ patroon = ["ouder", "sam", "X"]
 def is_variabele(woord):
     return woord[0] == woord[0].upper()
 ```
+
+<div class="les-bijschrift">Een patroon is één lijstje met woorden, mogelijk met een gat. De motor is het Python-programma dat vragen beantwoordt.</div>
 
 <!--
 UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: hoe de computer dit bewaart. Alles wat jullie al kennen: een lijst met lijstjes.

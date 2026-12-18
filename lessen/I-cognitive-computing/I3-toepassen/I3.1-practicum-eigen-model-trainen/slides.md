@@ -40,9 +40,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- I3.1: jij traint een eigen model
-- I3.2: jij bouwt en beoordeelt een toepassing
-- I3.3 (vwo): hoe een model zichzelf bijstelt
+- Vandaag: jij traint een eigen model
+- Volgende les: jij bouwt een toepassing
+- Daarna (vwo): hoe een model bijstelt
 
 </Stagger>
 
@@ -54,6 +54,8 @@ Elke les bouwt voort op de vorige. Ik zeg dat vandaag de eerste stap is en dat w
 ---
 
 # Welke vakjes tellen voor een T?
+
+Kleur op je blaadje de vakjes die voor T pleiten, en die voor L.
 
 ```text
 T       L
@@ -144,6 +146,8 @@ class: code-compact
 
 # Eén stap van het leren
 
+`doel` is het goede antwoord (T is 1, L is 0). `p` is wat het model zegt.
+
 ```python {all|1|2|3-4|5}
 p = voorspel(gewichten, bias, pixels)
 fout = p - doel
@@ -183,7 +187,7 @@ Daarna één nieuw geval samen op wisbordjes: het doel is L (0), het model zegt 
 # Deel 1: data klaar, model dat leert
 
 1. Werkblad stap 1 tot en met 4
-2. Tweetal: de eerste twee minuten geen hulp
+2. Eén typt, de ander denkt mee
 3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
 
@@ -218,7 +222,7 @@ Daarna deel 2: bestand van de buren opslaan als test.txt.
 # Deel 2: testen op andermans tekeningen
 
 1. Werkblad stap 5 tot en met 8
-2. Wissel van bestuurder en navigator
+2. Wissel: de ander typt nu
 3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
 

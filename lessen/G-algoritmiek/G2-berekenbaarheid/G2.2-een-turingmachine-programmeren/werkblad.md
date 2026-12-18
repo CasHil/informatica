@@ -70,7 +70,7 @@ Deze machine telt de enen op de band. Is het aantal even, dan schrijft hij een `
 | 6 | | | | | | |
 | 7 | | | | | | |
 
-**b.** 1101 is dertien. Welk getal staat er na afloop op de band? Klopt dat?
+**b.** 1101 is dertien. Welk getal staat er na afloop op de band? Klopt dat met 13 + 1?
 
 ## Opdracht 4: plus één testen
 
@@ -99,7 +99,7 @@ Deze machine moet een binair getal laten staan en stoppen aan het eind van het g
 
 **d.** Stopt deze machine ooit? Leg uit waarom.
 
-**e.** Welke regel zet je in de plaats van de derde regel?
+**e.** Je wilt dat de machine wel stopt. Welke regel zet je in de plaats van de derde regel?
 
 **f.** Sam test plus één met 1011, 1001, 1101, 11 en 10. Alles klopt. "Dan is mijn machine af", zegt Sam. Welke twee soorten invoer heeft Sam niet getest? Geef van elke soort een voorbeeld.
 
@@ -138,9 +138,9 @@ Een getal heeft n cijfers en eindigt op k enen achter elkaar. 1011 heeft n = 4 e
 
 **c.** Bij welke invoer met n cijfers kost plus één de meeste stappen? Hoeveel stappen zijn dat?
 
-**d.** Hoeveel stappen kost het bij een getal van 100 cijfers hoogstens? Welke groei is dit?
+**d.** Hoeveel stappen kost het bij een getal van 100 cijfers hoogstens? Is de groei lineair, kwadratisch of exponentieel?
 
-**e.** Python doet `getal + 1` in één opdracht. Wat zegt dat over de niveaus uit G2.1?
+**e.** Python doet `getal + 1` in één opdracht. Wat zegt dat over de niveaus van vorige les (Python, machinetaal, Turingmachine)?
 
 ## Opdracht 7: min één (vwo)
 

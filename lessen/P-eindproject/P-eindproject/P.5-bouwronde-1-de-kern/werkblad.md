@@ -6,7 +6,7 @@ Opdracht 2 en 6 doe je eerst alleen. De andere opdrachten doe je met je groep.
 
 ## Opdracht 1: welke drie vakjes bouw je eerst? (groep)
 
-In ronde 1 bouwen jullie maar drie van de negen vakjes. Kleur de drie die jullie kiezen.
+In ronde 1 bouwen jullie maar drie van de negen vakjes. Een vakje is één eis in één onderdeel, werk voor één persoon in één les. Kleur de drie die jullie kiezen.
 
 | | M1 tonen | M2 invoeren | M3 toevoegen |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Leg in één zin uit waarom jullie deze drie kiezen.
 
 ## Opdracht 2: schrijf je stand-up (alleen)
 
-Beantwoord elke vraag in één zin waar een ander iets aan heeft. Lees ze daarna staand voor in je groep.
+Een stand-up is een korte ronde waarin iedereen drie vragen beantwoordt. Beantwoord elke vraag in één zin waar een ander iets aan heeft. Lees ze daarna staand voor in je groep.
 
 1. Wat heb ik vorige les afgemaakt? ...................................................................
 
@@ -32,10 +32,10 @@ De planner houdt de tijd en zet blokkades op het bord. Praat er pas na de stand-
 
 ## Opdracht 3: kies de dunste lijn van jullie product (groep)
 
-Kies de moet-eis waar jullie gebruiker het meest aan heeft. Die bouwen jullie eerst door alle onderdelen heen.
+Kies de moet-eis waar jullie gebruiker het meest aan heeft. Die bouwen jullie eerst door alle onderdelen heen. Dat heet de dunste lijn: één eis die door alles loopt, ook als alles nog voorlopig is.
 
 - Eis: ........................................................................................
-- Acceptatiecriterium uit P.2: ......................................................................
+- Criterium uit P.2: ......................................................................
 
 | Onderdeel | Functie (uit de functiekaart) | Eigenaar | Voorlopige versie: wat geeft hij nu? | Echt klaar als |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Kies de moet-eis waar jullie gebruiker het meest aan heeft. Die bouwen jullie ee
 
 ## Opdracht 4: zet het delen op (groep)
 
-Werk steeds in deze volgorde: **ophalen, werken, vastleggen, delen.** Begin dus altijd met ophalen.
+De repository is de gedeelde map van je groep met alle versies. Werk steeds in deze volgorde: **ophalen, werken, vastleggen, delen.** Begin dus altijd met ophalen.
 
 | Handeling | Met knoppen | In de terminal |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ Vul samen met je docent de kolom met knoppen in. Het adres van de repository van
 
 ## Opdracht 5: bouw samen het geraamte (groep)
 
-Eén leerling typt, de rest leest mee en zegt wat er getypt moet worden. Wissel per bestand van typer. Elk onderdeel krijgt een eigen bestand met een voorlopige versie. Zo ziet het geraamte van de aanwezigheidslijst eruit:
+Eén leerling typt, de rest leest mee en zegt wat er getypt moet worden. Wissel per bestand van typer. Elk onderdeel krijgt een eigen bestand met een voorlopige versie. Een geraamte is een programma met van elk onderdeel een voorlopige versie. Zo ziet het geraamte van de aanwezigheidslijst eruit:
 
 `gegevens.py`
 
@@ -121,7 +121,7 @@ Onderzoek eerst dit voorbeeld.
 
 ## Opdracht 6: maak je eigen functie echt (alleen)
 
-Op het bord staat welke functie van jou is. Vul eerst de kolom Verwacht in.
+Op het bord staat welke functie van jou is. Vul eerst de kolom Verwacht in, voordat je iets uitvoert. Voorbeeld: test `percentage(Mila)`, verwacht 80.
 
 | Test (invoer) | Verwacht | Gekregen | Klopt? |
 | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ Slagen alle tests, dan staat er `Alle tests geslaagd`. Slaagt een test niet, dan
 
 ## Opdracht 7: controleer of de kern klaar is (groep)
 
-De kern is klaar als het acceptatiecriterium slaagt. Iemand die de functie niet schreef, controleert dat.
+De kern is klaar als het criterium slaagt. Iemand die de functie niet schreef, controleert dat.
 
 - Criterium: ........................................................................................
 - Wie controleert? (niet de bouwer van die functie) ................................

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf blijft. Aan het eind van elke regel in een bestand staat een regeleinde: `\n`. Dat is één teken.
+> **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Aan het eind van elke regel in een bestand staat een regeleinde: `\n`. Dat is één teken.
 
 ```python
 # lezen, regel voor regel
@@ -22,7 +22,7 @@ with open("gasten.txt", "w", encoding="utf-8") as bestand:
 | `"w"` | schrijven | is weg: het bestand wordt eerst leeg gemaakt |
 | `"a"` | erachter schrijven | blijft staan, het nieuwe komt erachter |
 
-Met `"w"` en `"a"` maakt Python het bestand aan als het nog niet bestaat. Alles in een tekstbestand is tekst: een getal schrijf je met `str()` en lees je terug met `int()`. Bewaar je programma eerst in je eigen map; het tekstbestand komt in dezelfde map.
+Met `"w"` en `"a"` maakt Python het bestand aan als het nog niet bestaat. Alles in een tekstbestand is tekst: een getal schrijf je met `str()` en lees je terug met `int()`. `encoding="utf-8"` zorgt dat letters als é goed blijven. Bewaar je programma eerst in je eigen map; het tekstbestand komt in dezelfde map.
 
 ## Opdracht 1: de boodschappenlijst
 
@@ -106,7 +106,7 @@ Pas het programma aan zodat het gastenboek alle namen onthoudt, en voer het drie
 
 **b.** Welke modus had je nodig om het op te lossen? Waarom?
 
-**c.** Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een teller die elke ronde 1 groter wordt.
+**c.** Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een vakje dat elke ronde 1 groter wordt.
 
 ```text
 1 Sam
@@ -173,7 +173,7 @@ print("De highscore is", highscore)
 
 **c.** Breid het programma van a uit. Het vraagt om je score. Is die hoger dan de highscore, dan print het `Nieuw record!` en schrijft het de nieuwe highscore in het bestand. Test met een paar scores.
 
-**d.** Haal `str()` weg en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?
+**d.** Haal in je programma van c `str()` weg en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?
 
 **e.** Waarom gebruik je hier `"w"` en niet `"a"`?
 

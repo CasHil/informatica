@@ -72,6 +72,8 @@ layout: statement
 
 # Niet te voorspellen? Dat is een <Marker>variabele beloning</Marker>
 
+Variabel is wisselend. Een vaste beloning weet je vooraf.
+
 <!--
 NAAM GEVEN (0:12 tot 0:13). De leerlingen hebben net gezien dat je in B niet weet wanneer het stopt.
 Variabel betekent: het verschilt, het wisselt. Een vaste beloning is voorspelbaar (A). Een variabele beloning is dat niet (B). Een leerling zegt het in eigen woorden.
@@ -246,7 +248,7 @@ Ik laat ze pas zelfstandig werken als controle 2 tot en met 5 goed gingen.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo 2 en 3, vwo 3 en 4
+- Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5

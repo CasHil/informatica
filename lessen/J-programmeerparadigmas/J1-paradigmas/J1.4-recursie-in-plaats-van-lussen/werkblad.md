@@ -41,7 +41,7 @@ def aantal(lijst):
 
 **a.** Hoeveel elementen heeft een lege lijst? Vul het eerste stuk in. Dit heet het basisgeval.
 
-**b.** Vul het tweede stuk in. Tip: wat telt dit kader zelf mee, en wat vraag je door?
+**b.** Vul het tweede stuk in. Dit heet de stap: de functie roept zichzelf aan met de rest. Tip: wat telt dit kader zelf mee, en wat vraag je door?
 
 **c.** Wat geeft `aantal([7, 7, 7])`? Schrijf eerst je voorspelling op. Speel de aanroep daarna na: vul eerst de vragen in van boven naar beneden, dan de antwoorden van onder naar boven.
 

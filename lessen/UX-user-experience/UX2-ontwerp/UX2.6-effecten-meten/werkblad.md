@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo gebruik je de schudtest.** Je kent hem uit O2.4. Gebruik `schudtest.py` voor uitkomsten als gelukt of niet (nullen en enen), en `schudscores.py` voor cijfers. Bovenin het bestand verander je alleen de getallen. De uitvoer wijkt bij elke run een beetje af; dat hoort. Ligt de toevalskans onder 5% (0,05), dan is het verschil aangetoond; anders is het niet aangetoond.
+> **Zo gebruik je de schudtest.** Je schudt alle uitkomsten van A en B in één pot, deelt ze opnieuw in twee groepen en telt hoe vaak toeval een verschil geeft dat minstens zo groot is als het echte. Dat deel is de **toevalskans**. De docent deelt `schudtest.py` en `schudscores.py` uit. Gebruik `schudtest.py` voor uitkomsten als gelukt of niet (nullen en enen), en `schudscores.py` voor cijfers. Bovenin het bestand verander je alleen de getallen. De uitvoer wijkt bij elke run een beetje af; dat hoort. Ligt de toevalskans onder 5% (0,05), dan is het verschil aangetoond; anders is het niet aangetoond.
 
 ## Opdracht 1: kies de beste versie van Fitrun
 
@@ -20,7 +20,7 @@ Versie A: na de proefweek loopt het abonnement stil door. Versie B: een melding 
 
 ## Opdracht 2: vergelijk de cijfers van Dommel
 
-Dommel test twee herinneringen. Na een week gaven gebruikers een cijfer van 1 tot 5 voor "ik voel me uitgerust".
+Dommel test twee versies van een herinnering in de app. Na een week gaven gebruikers een cijfer van 1 tot 5 voor "ik voel me uitgerust".
 
 | | Cijfers van 10 gebruikers | Som |
 | --- | --- | --- |

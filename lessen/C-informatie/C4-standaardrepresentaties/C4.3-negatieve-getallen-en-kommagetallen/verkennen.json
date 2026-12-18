@@ -197,7 +197,7 @@
         "antwoord": "-128. De bits worden `10000000`: een 1 vooraan. Gewoon gelezen is dat 128, met min-teken is het -128."
       },
       {
-        "vraag": "Welk getal komt er na -128, en wat zegt dit over het bereik van een byte?",
+        "vraag": "Welk getal komt er na -128, en wat zegt dit over de getallen die in een byte passen?",
         "antwoord": "-127 (bits `10000001`). De teller klapt om van het hoogste getal (127) naar het laagste (-128), zoals een kilometerteller. Dit heet overloop."
       },
       {

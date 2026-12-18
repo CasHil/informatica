@@ -54,7 +54,7 @@ Bij `sorted(namen)` zeg je alleen wat je wilt.
 
 **b.** Noem één nadeel. Beschrijf een situatie waarin je liever zelf de stappen schrijft.
 
-**c.** Uit B1.4 tot en met B1.6 ken je eigen sorteeralgoritmen. Waarom is het slim dat jij bij `sorted` niet kiest welk algoritme Python gebruikt?
+**c.** Je hebt eerder zelf sorteeralgoritmen bekeken (selection sort, merge sort). Waarom is het slim dat jij bij `sorted` niet kiest welk algoritme Python gebruikt?
 
 ## Opdracht 5: verstop hoe in een functie (extra)
 

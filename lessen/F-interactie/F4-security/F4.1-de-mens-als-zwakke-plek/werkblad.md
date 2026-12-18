@@ -106,7 +106,7 @@ Vul de tabel in.
 
 ## Opdracht 4: een melding schrijven
 
-Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf in drie of vier zinnen een melding aan ICT-beheer. Noem wat je kreeg, hoe laat, via welk kanaal en wat je ermee deed. Een melding gaat over wat er gebeurde, niet over wie de schuld heeft.
+Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf in drie of vier zinnen een melding aan ICT-beheer. Noem wat je kreeg, hoe laat, via mail, app of telefoon en wat je ermee deed. Een melding gaat over wat er gebeurde, niet over wie de schuld heeft.
 
 ......................................................................
 
@@ -137,7 +137,7 @@ Een school zet bij elke mail met een link de waarschuwing "Pas op, externe link"
 
 ...........................................................................................
 
-**e.** Wat gebeurt er na een jaar met die waarschuwing?
+**e.** Wat doen mensen na een jaar met die waarschuwing?
 
 ...........................................................................................
 

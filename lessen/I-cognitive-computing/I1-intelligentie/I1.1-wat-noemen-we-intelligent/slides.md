@@ -46,9 +46,9 @@ Tweede vraag mondeling, uit B1.1: "Wat is een algoritme?" (een stappenplan met p
 
 # Eerst wat intelligent is, dan hoe het werkt
 
-- I1.1: de test voor intelligent gedrag
-- I1.2: de vier processen erachter
-- Daarna: leren van voorbeelden (I2)
+- Vandaag: de test voor intelligent gedrag
+- Volgende les: de vier processen erachter
+- Daarna: leren van voorbeelden
 
 <!--
 OVERZICHT (0:03 tot 0:04). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
@@ -253,7 +253,7 @@ Het neemt waar, leert van data en redeneert, ook bij taal en beeld.
 
 **Anders dan vaste regels**
 
-Er is geen vooraf geschreven regel voor elk geval. Het systeem gaat om met onzekerheid.
+Er is geen vooraf geschreven regel voor elk geval. Het systeem redt zich ook als het niet zeker weet wat het ziet.
 
 </div>
 </div>

@@ -41,11 +41,11 @@ layout: statement
 
 # Dewi krijgt jullie map. Welk bestand start ze?
 
-Schrijf een letter op.
+Zo meteen zie je de map. Schrijf dan een letter op.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). Ik zeg: het is het einde van bouwronde 4. Jullie leveren je map aan Dewi. Wat ziet ze?
-Slide 4 laat de map van de groep van Eva, Tim en Mo zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met H: welk bestand start de voorraadhulp?
+Slide 4 laat de map van de groep van Eva, Tim en Mo zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met G: welk bestand start de voorraadhulp?
 Bordjes omhoog; ik turf. Dan pas naar de volgende slide.
 De klas let op: wat weet de maker dat Dewi niet weet? Straks legt een leerling uit waarom niemand het kon raden.
 -->
@@ -98,7 +98,7 @@ Koppeling aan de beoordeling: de opgeruimde code, de README en de bevroren lijst
 
 # Na vandaag komen er geen functies bij
 
-- Geen nieuwe functies meer
+- Bevriezen: geen nieuwe functies meer
 - Wel: fouten herstellen
 - Wel: opruimen en de README
 - Niet af? Bekend gebrek
@@ -361,7 +361,7 @@ Ik teken af (mijlpaal 9b): zie het lesplan.
 1. Wat mag na het bevriezen nog wel en niet?
 2. Een test faalt na een opruimstap. Wat doe je?
 3. Noem de vier vragen van de README
-4. Wie test jullie in P.10, en wanneer?
+4. Wie test jullie volgende les, en wanneer?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per vraag het percentage goed en fout. Eerst bewaren en delen de leerlingen hun werk (vastleggen en delen zoals in P.4). Dan schrijft iedereen alleen op een briefje met naam en levert het in bij de deur.

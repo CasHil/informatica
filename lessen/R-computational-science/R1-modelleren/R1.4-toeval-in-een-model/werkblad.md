@@ -8,7 +8,7 @@ Sam fietst langs 5 stoplichten. Gooi bij elk licht een dobbelsteen: een 1 of een
 
 Mijn voorspelling: ........ minuten. Mijn rit: ........ minuten.
 
-Geen dobbelsteen? Lees vijf cijfers uit deze rij. Begin bij je eigen nummer in de klas, en ga aan het eind vooraan verder.
+Geen dobbelsteen? Lees vijf cijfers uit deze rij. Begin bij je nummer op de klassenlijst en ga aan het eind vooraan verder.
 
 `4 1 6 3 5 2 2 6 3 1 5 4 6 6 2 3 1 4 5 3 6 2 4 1 5 3 6 4 2 5 1 3 6 4 5 2 3 1 6 5 4 3 2 6 1 5 4 3 2 6`
 
@@ -33,7 +33,7 @@ Een fietser komt langs 4 stoplichten. Elk licht is rood met kans 0,3. Een licht 
 
 ## Opdracht 2: draai het model
 
-Typ dit programma over (bijvoorbeeld in Thonny) en draai het.
+Typ dit programma over (bijvoorbeeld in Thonny) en draai het. De getallen in hoofdletters bovenaan zijn instellingen die je mag veranderen.
 
 ```python
 import random

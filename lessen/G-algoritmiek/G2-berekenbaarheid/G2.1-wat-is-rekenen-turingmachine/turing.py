@@ -1,4 +1,4 @@
-# Een Turingmachine in Python (G2.1, opdracht 6).
+# Een Turingmachine in Python (opdracht 7 van het werkblad).
 # Een regel staat in een dictionary in een dictionary:
 #   regels[toestand][symbool] = [wat de kop schrijft, "rechts" of "links", nieuwe toestand]
 # Een leeg vakje is "_". De machine stopt in de toestand "stop".

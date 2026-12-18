@@ -266,6 +266,8 @@ clicks: 5
 
 # Een expressie wordt altijd eerst één waarde
 
+Een expressie is code die Python uitrekent tot één waarde.
+
 <Uitrekenen expressie="minuten // 60" :vars="{ minuten: 200 }" doel="uren" />
 
 <!--

@@ -49,7 +49,7 @@ Daan stuurt hockeykleding terug naar een webwinkel.
 
 ## Opdracht 2: Maak jullie eigen reis
 
-Gebruik de persona en het scenario uit UX2.1. Heb je geen eigen persona, gebruik dan de reservekaart met Yara onderaan.
+Gebruik de persona en het scenario van de vorige les. Heb je geen eigen persona, gebruik dan de reservekaart met Yara onderaan.
 
 Knip het scenario in vijf stappen en vul de tabel in. Heeft je scenario minder dan vijf zinnen, splits dan een zin of voeg een stap toe, zoals de afloop. Schrijf boven elke kolom een korte naam.
 
@@ -86,7 +86,7 @@ Reden in één zin: ........................................
 
 Meetteken, dit zie of tel ik in een test: ........................................
 
-**Mijlpaal 1** (docent): ........  De reis heeft vijf stappen met doet, denkt, voelt en cijfer. Het dalpunt en de oorzaak staan erbij. Er is een ontwerpidee.
+**Mijlpaal 1** (een tussenstap van de eindopdracht; de docent tekent af): ........  De reis heeft vijf stappen met doet, denkt, voelt en cijfer. Het dalpunt en de oorzaak staan erbij. Er is een ontwerpidee.
 
 ## Opdracht 5: Kies een vervolg (huiswerk)
 
@@ -98,7 +98,7 @@ Kies a of b.
 
 ## Opdracht 6: Kies welk idee je bouwt (vwo)
 
-Dit is huiswerk. Je hebt twee ontwerpideeën voor twee dalpunten, maar je kunt er in UX2.3 maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
+Dit is huiswerk. Je hebt twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
 
 ## Reservekaart: Yara en de proefles
 

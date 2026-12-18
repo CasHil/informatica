@@ -1,0 +1,31 @@
+{"les":"UX2.2","bestand":"slides.md","soort":"zin","was":"Uit UX2.1. Schrijf de letter","wordt":"Dit hadden we vorige les. Schrijf de letter","waarom":"kale lescode"}
+{"les":"UX2.2","bestand":"werkblad.md","soort":"zin","was":"de persona en het scenario uit UX2.1","wordt":"de persona en het scenario van de vorige les","waarom":"kale lescode"}
+{"les":"UX2.2","bestand":"werkblad.md","soort":"zin","was":"in UX2.3 maar één bouwen","wordt":"in de volgende les maar één bouwen","waarom":"kale lescode"}
+{"les":"UX2.2","bestand":"werkblad.md","soort":"woord","was":"**Mijlpaal 1** (docent):","wordt":"**Mijlpaal 1** (een tussenstap van de eindopdracht; de docent tekent af):","waarom":"mijlpaal wordt nergens uitgelegd"}
+{"les":"UX2.2","bestand":"slides.md","soort":"opdracht","was":"Havo: 2, 3, 4a","wordt":"Havo: opdracht 2, 3, 4a","waarom":"kale nummers"}
+{"les":"UX2.3","bestand":"slides.md","soort":"zin","was":"Uit UX2.2. Schrijf de letter","wordt":"Dit hadden we vorige les. Schrijf de letter","waarom":"kale lescode"}
+{"les":"UX2.3","bestand":"werkblad.md","soort":"woord","was":"het ontwerpidee uit je reis (UX2.2).","wordt":"... van de vorige les. Een prototype is een voorbeeld van een app waarop je kunt tikken.","waarom":"kale lescode; prototype wordt in de kern nergens uitgelegd"}
+{"les":"UX2.3","bestand":"werkblad.md","soort":"opdracht","was":"1. Maak een kopie van klikbaar.html","wordt":"De docent deelt klikbaar.html uit.","waarom":"werkblad zegt niet waar het bestand vandaan komt"}
+{"les":"UX2.3","bestand":"werkblad.md","soort":"opdracht","was":"Het script padcheck.py leest","wordt":"De docent deelt padcheck.py uit. Het script leest","waarom":"bestand zonder herkomst"}
+{"les":"UX2.3","bestand":"werkblad.md","soort":"woord","was":"Vul de schermenlijst in. Elke pijl","wordt":"Vul de schermenlijst in. Die heeft per knop een rij. Elke pijl","waarom":"schermenlijst gebruikt vóór de uitleg"}
+{"les":"UX2.4","bestand":"slides.md","soort":"zin","was":"Uit UX2.3. Schrijf de letter","wordt":"Dit hadden we vorige les. Schrijf de letter","waarom":"kale lescode"}
+{"les":"UX2.4","bestand":"slides.md","soort":"woord","was":"meetteken telbaar is","wordt":"meetteken te tellen is","waarom":"telbaar is een gewone-taalprobleem"}
+{"les":"UX2.4","bestand":"werkblad.md","soort":"zin","was":"prototype uit UX2.3 / bestand uit UX2.3","wordt":"van de vorige les","waarom":"kale lescode"}
+{"les":"UX2.4","bestand":"werkblad.md","soort":"woord","was":"Vwo: padcheck.py ... meldt","wordt":"(het script van de vorige les, de docent deelt het uit)","waarom":"bestand zonder herkomst"}
+{"les":"UX2.4","bestand":"werkblad.md","soort":"woord","was":"(geen uitleg van extra tik op het werkblad)","wordt":"5 Een extra tik is een tik die de tester niet nodig had","waarom":"extra tik komt in de tabel voor zonder uitleg"}
+{"les":"UX2.4","bestand":"werkblad.md","soort":"zin","was":"Klopt hij, wat is dan ... Klopt hij niet","wordt":"Klopt je verwachting ... Klopt ze niet","waarom":"hij verwijst onduidelijk"}
+{"les":"UX2.4","bestand":"werkblad.md","soort":"zin","was":"Bij allebei hoort er een scherm voor mislukt bij.","wordt":"Bij allebei hoort ook een scherm voor mislukt.","waarom":"stroef"}
+{"les":"UX2.5","bestand":"slides.md","soort":"zin","was":"Uit UX2.4. Schrijf de letter","wordt":"Dit hadden we vorige les. Schrijf de letter","waarom":"kale lescode"}
+{"les":"UX2.5","bestand":"slides.md","soort":"zin","was":"Het dossier uit UX2.2 tot en met UX2.4","wordt":"Je dossier: reis, schermenlijst, testnotitie","waarom":"kale lescodes"}
+{"les":"UX2.5","bestand":"slides.md","soort":"woord","was":"Volgende keuze of de rubric","wordt":"Volgende keuze of de beoordeling","waarom":"rubric is een onuitgelegd Engels woord"}
+{"les":"UX2.5","bestand":"werkblad.md","soort":"zin","was":"je dossier uit UX2.2 tot en met UX2.4","wordt":"je dossier van de vorige lessen","waarom":"kale lescodes"}
+{"les":"UX2.5","bestand":"werkblad.md","soort":"woord","was":"Een neveneffect, of een gebruiker","wordt":"Een neveneffect (een effect dat je niet wilde) of een gebruiker","waarom":"neveneffect komt voor de uitleg"}
+{"les":"UX2.5","bestand":"werkblad.md","soort":"woord","was":"een hertest van v2","wordt":"een nieuwe test van v2","waarom":"hertest komt pas in N1.6"}
+{"les":"UX2.5","bestand":"werkblad.md","soort":"woord","was":"weging x niveau : 3","wordt":"... (de x is keer)","waarom":"formule zonder uitleg van x"}
+{"les":"UX2.6","bestand":"slides.md","soort":"sprong","was":"Uit O2.4. Welke conclusie klopt?","wordt":"Toevalskans: het deel van de schudrondes dat toevallig zo'n groot verschil geeft. Boven 0,05 is het verschil niet aangetoond. Welke conclusie klopt?","waarom":"O2.4 is een ander keuzethema; toevalskans en aangetoond waren onbekend"}
+{"les":"UX2.6","bestand":"werkblad.md","soort":"sprong","was":"Je kent hem uit O2.4. Gebruik schudtest.py","wordt":"Je schudt alle uitkomsten ... Dat deel is de toevalskans. De docent deelt schudtest.py en schudscores.py uit.","waarom":"schudtest uit ander keuzethema; bestanden zonder herkomst"}
+{"les":"UX2.6","bestand":"slides.md","soort":"waarom","was":"Fitrun test twee versies. Wat tel je? (geen uitleg Fitrun)","wordt":"Fitrun is een app voor hardlopers. A: ... B: een melding op dag 6.","waarom":"Fitrun komt uit UX1.6, niet uit de kern"}
+{"les":"UX2.6","bestand":"slides.md","soort":"woord","was":"Kies je maat dus met zorg.","wordt":"Een maat is een getal dat je meet om iets te weten. Kies hem dus met zorg.","waarom":"maat werd op de slide niet uitgelegd"}
+{"les":"UX2.6","bestand":"slides.md","soort":"woord","was":"Snelle maat, hoofdmaat of tegenmaat? (zonder uitleg)","wordt":"De snelle maat is makkelijk te meten, maar staat ver van het doel.","waarom":"snelle maat nergens uitgelegd"}
+{"les":"UX2.6","bestand":"slides.md","soort":"woord","was":"In de pot staan cijfers","wordt":"In de pot zitten alle cijfers van A en B samen","waarom":"pot uit O2.4"}
+{"les":"UX2.6","bestand":"werkblad.md","soort":"zin","was":"Dommel test twee herinneringen.","wordt":"Dommel test twee versies van een herinnering in de app.","waarom":"onduidelijk wat Dommel is"}

@@ -23,12 +23,14 @@ clicks: 1
 
 # Begin in q0. Lees a, b, a. Waar eindig je?
 
+Bij een rij (toestand) en een kolom (letter) staat de nieuwe toestand.
+
 | | a | b |
 | --- | --- | --- |
 | q0 | q1 | q0 |
 | q1 | q0 | q1 |
 
-<Keuze :opties="['q1', 'q0', 'q2', 'Vast: er is geen pijl']" :goed="1" />
+<Keuze :opties="['q1', 'q0', 'q2', 'Vast: er is geen regel']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B3.1 tot en met B3.4: een overgangstabel lezen.
@@ -40,12 +42,12 @@ Tweede vraag mondeling, uit E1.3 (een eerdere unit): "In de oefenmachine: wat do
 
 ---
 
-# Na deze unit weet je wat haalbaar is
+# Na deze vijf lessen weet je wat haalbaar is
 
-- G2.1 en G2.2: wat rekenen is
-- G2.3: wat geen computer kan
-- G2.4: een moeilijk probleem meten
-- G2.5: een advies over haalbaarheid
+- Les 1 en 2: wat rekenen is
+- Les 3: wat geen computer kan
+- Les 4: een moeilijk probleem meten
+- Les 5: een advies over haalbaarheid
 
 <!--
 OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. Ik leg uit wat de unit oplevert en hoe de lessen samenhangen.

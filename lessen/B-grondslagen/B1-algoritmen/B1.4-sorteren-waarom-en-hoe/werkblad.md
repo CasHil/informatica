@@ -4,13 +4,13 @@ Naam: ............................................  Klas: ..............
 
 ## Sorteer de kaartjes
 
-Leg de acht kaartjes in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Sorteer ze van klein naar groot. Je mag alleen twee kaartjes met elkaar wisselen. Je buur turft elke wissel.
+Knip de acht kaartjes onderaan dit blad uit. Leg ze in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Sorteer ze van klein naar groot. Je mag alleen twee kaartjes met elkaar wisselen. Je buur turft elke wissel.
 
 | plek | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | kaartje | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
-Aantal wissels, eerste keer: ........ tweede keer: ........
+Aantal wissels, eerste keer: ........ Begin opnieuw en probeer het met minder. Tweede keer: ........
 
 > **Zo werkt sorteren door selectie (selection sort).** Zoek elke ronde de kleinste in het ongesorteerde deel (rechts) en wissel hem met de eerste plek van dat deel. Het gesorteerde deel (links) groeit elke ronde met één. Bij n getallen ben je na n − 1 rondes klaar.
 
@@ -61,13 +61,13 @@ def sorteer(lijst):
 | 3 | | | | |
 | 4 | | | | |
 
-**b.** Iemand verandert in regel 4 het teken `<` in `>`. Hoe ziet de lijst `[4, 7, 1, 6, 3]` eruit na `sorteer`?
+**b.** Iemand verandert in `plek_van_kleinste` het teken `<` in `>`. Hoe ziet de lijst `[4, 7, 1, 6, 3]` eruit na `sorteer`?
 
 **c.** De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Leg uit waarom dat genoeg is. Gaat het mis als je `len(lijst)` schrijft?
 
 ## Opdracht 4: typen en testen (vwo)
 
-Vul eerst de kolom "verwacht" in. Typ daarna beide functies over op de computer, voer de tests uit en vul de kolom "gekregen" in. `sorteer` geeft niets terug, dus je print de lijst na de aanroep:
+Vul eerst de kolom "verwacht" in. Typ daarna beide functies over op de computer, laat de functie elke lijst uit de tabel sorteren en vul de kolom "gekregen" in. `sorteer` geeft niets terug, dus je print de lijst na de aanroep:
 
 ```python
 getallen = [41, 16, 33, 8, 27, 12]

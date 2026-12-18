@@ -2,7 +2,7 @@
 
 Namen van het tweetal: ............................................  Klas: ..............
 
-Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het in UX2.2 nodig.
+Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het volgende les nodig.
 
 ## Opdracht 1: Kies een app
 
@@ -25,7 +25,7 @@ Stel deze twee vragen aan iemand die zo'n app gebruikt. Havo vraagt het aan elka
 
 ## Opdracht 3: Maak een persona
 
-Bedenk een persoon op basis van de antwoorden bij opdracht 2. Vul de tabel in.
+Bedenk een persoon op basis van de antwoorden bij opdracht 2. Vul de tabel in, zoals bij Lars van Zaalklaar op de slides.
 
 | Onderdeel | Jouw persona |
 | --- | --- |
@@ -43,7 +43,7 @@ Controleer:
 
 ## Opdracht 4: Schrijf een scenario
 
-Schrijf in drie tot vijf zinnen over één taak van je persona, op één moment. Begin met een aanleiding en laat iets mislopen.
+Schrijf in drie tot vijf zinnen over één taak van je persona, op één moment. Begin met een aanleiding (waarom nu) en laat iets mislopen.
 
 ......................................................................
 
@@ -77,6 +77,8 @@ Dit is huiswerk.
 ## Opdracht 7: Controleer je persona op aannames (vwo)
 
 Dit is huiswerk.
+
+Een aanname is iets wat je dacht zonder het te weten.
 
 **a.** Schrijf bij leeftijd, doel en frustratie of het uit het gesprek komt of dat je het zelf aannam.
 

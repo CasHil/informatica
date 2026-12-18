@@ -9,7 +9,7 @@ layout: cover
 
 # Tabellen combineren
 
-JOIN
+JOIN: een query (zoekopdracht) over meer tabellen
 
 <!--
 Les C5.4. Vorige les: C5.3 Sorteren, tellen en groeperen. Volgende les: C5.5 Practicum: van vraag naar query.

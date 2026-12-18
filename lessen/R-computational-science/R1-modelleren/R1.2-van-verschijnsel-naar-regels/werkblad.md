@@ -46,7 +46,7 @@ Een glas cola komt uit de koelkast (5 graden) en staat in een kamer van 20 grade
 
 **d.** Schrijf de modelregel in woorden.
 
-**e.** (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken.
+**e.** (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken: de temperatuur stijgt.
 
 ## Opdracht 3: een emmer met een gat
 

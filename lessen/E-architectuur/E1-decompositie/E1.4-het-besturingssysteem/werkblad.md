@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............
 
 **De vier taken van het besturingssysteem**
 
+Een **beurt** is de tijd dat één programma de processor mag gebruiken.
+
 | taak | wat het besturingssysteem doet |
 | --- | --- |
 | **Processor** | Verdeelt de beurten over de programma's |
@@ -84,7 +86,7 @@ Elke keer dat de processor van programma wisselt, kost dat **0,1 milliseconde** 
 
 **d.** Waarom maakt een besturingssysteem de beurt niet zo kort mogelijk, maar ook niet heel lang? Schrijf het op in twee zinnen.
 
-**e.** Een processor heeft 4 kernen en er draaien 40 programma's. Moet het besturingssysteem dan nog wisselen? Leg uit.
+**e.** Een processor heeft 4 kernen (een kern is een eigen rekenonderdeel dat één programma tegelijk kan doen) en er draaien 40 programma's. Moet het besturingssysteem dan nog wisselen? Leg uit.
 
 ## Opdracht 6: jouw programma is een proces
 

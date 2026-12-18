@@ -3,7 +3,7 @@
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
 
-Dit is de eindopdracht van thema UX. Je levert in: je dossier uit UX2.2 tot en met UX2.4 (reis, schermenlijst, testnotitie), de bestanden `v1` en `v2`, en dit werkblad. Het prototype en de test zijn van jullie samen. De verantwoording, de terugblik en het logboek schrijf je alleen.
+Dit is de eindopdracht van thema UX. Je levert in: je dossier van de vorige lessen (reis, schermenlijst, testnotitie), de bestanden `v1` en `v2`, en dit werkblad. Het prototype en de test zijn van jullie samen. De verantwoording, de terugblik en het logboek schrijf je alleen.
 
 > **Zo verantwoord je één keuze.** Een verantwoording heeft vier delen. 1 **De keuze**, zo concreet dat je hem kunt tekenen. 2 **Voor wie en waar**: de persona, de stap in de reis en het gevoelscijfer. 3 **Het effect**: op denken, doen of voelen, hoe de keuze dat veroorzaakt, en een verwachting als getal. 4 **Bewijs en betekenis**: wat je test liet zien (ook als het niet klopte), wat dat zegt en wat je daarom verandert.
 >
@@ -63,7 +63,7 @@ Wat liet de test zien? ........................................................
 
 Wat zegt dat, en wat verander je? ........................................................
 
-Een neveneffect, of een gebruiker voor wie deze keuze anders uitpakt: ........................................................
+Een neveneffect (een effect dat je niet wilde) of een gebruiker voor wie deze keuze anders uitpakt: ........................................................
 
 ## Opdracht 2: lees de verantwoording van een ander
 
@@ -122,7 +122,7 @@ Het ontwerp, de notities en de zinnen zijn van jou en van jullie. Gebruik je hul
 
 ## Zo wordt je werk beoordeeld
 
-Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (sterk). Punten = weging x niveau : 3. Cijfer = 1 + 9 x (punten : 100). Alles op niveau 2 geeft een 7,0. Een 5,5 haal je bij 50 punten.
+Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (sterk). Punten = weging x niveau : 3 (de x is keer). Cijfer = 1 + 9 x (punten : 100). Alles op niveau 2 geeft een 7,0. Een 5,5 haal je bij 50 punten.
 
 | Onderdeel | Weging | Niveau 2 betekent |
 | --- | --- | --- |
@@ -135,4 +135,4 @@ Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (ster
 | 7 Terugblik en logboek (alleen) | 5 | Havo twee, vwo drie dingen die één tester niet kan zeggen, en één ding dat je anders doet; logboek ingevuld met hulp |
 | 8 Uitleg in gesprek (alleen) | 10 | Je legt een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze die je partner bedacht |
 
-Niveau 3 vraagt per onderdeel iets extra's, zoals een hertest van v2 (onderdeel 4), een uitleg van wat een verwachting die niet klopte zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.
+Niveau 3 vraagt per onderdeel iets extra's, zoals een nieuwe test van v2 (onderdeel 4), een uitleg van wat een verwachting die niet klopte zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.

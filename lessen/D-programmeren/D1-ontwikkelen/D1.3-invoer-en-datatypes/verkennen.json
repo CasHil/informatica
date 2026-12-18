@@ -147,7 +147,7 @@
       "waarde": "\"42\"",
       "functie": "int"
     },
-    "intro": "Met `int()`, `float()` en `str()` zet je een waarde om naar een ander type. Dat lukt alleen als de waarde erbij past. Klik op **Volgende**, en probeer daarna andere waarden en functies.",
+    "intro": "Met `int()`, `float()` en `str()` zet je een waarde om naar een ander type. Dat lukt alleen als de waarde erbij past. Klik op **Volgende**, en probeer daarna andere waarden en andere omzettingen.",
     "begrippen": [
       {
         "term": "Tekst en getal",

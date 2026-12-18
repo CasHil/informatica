@@ -9,7 +9,7 @@ layout: cover
 
 # Hoe stel je een tabel een vraag?
 
-SELECT en WHERE
+In SQL, de taal van databases: SELECT en WHERE
 
 <!--
 Les C5.2. Vorige les: C5.1 (tabellen en hun verbanden). Volgende les: C5.3 (sorteren, tellen en groeperen).

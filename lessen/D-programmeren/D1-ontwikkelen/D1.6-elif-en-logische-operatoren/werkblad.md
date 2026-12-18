@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een keten.** Python stelt de vragen van `if`, `elif` en `else` van boven naar beneden. Bij de eerste vraag die `True` is, draait het blok eronder en slaat Python de rest van de keten over. Is geen enkele vraag `True`, dan draait het blok onder `else`.
+> **Zo werkt een keten.** `elif` is kort voor "anders, als". Python stelt de vragen van `if`, `elif` en `else` van boven naar beneden. Bij de eerste vraag die `True` is, draait het blok eronder en slaat Python de rest van de keten over. Is geen enkele vraag `True`, dan draait het blok onder `else`.
 
 ```python
 if leeftijd < 12:
@@ -13,7 +13,7 @@ else:
     print("12 euro")
 ```
 
-Met `and` en `or` zet je twee vergelijkingen in één voorwaarde: `leeftijd >= 16 and kaartje == "ja"`.
+Met `and` ("en") en `or` ("of") zet je twee vergelijkingen in één voorwaarde: `leeftijd >= 16 and kaartje == "ja"`.
 
 | A | B | `A and B` | `A or B` |
 | --- | --- | --- | --- |
@@ -224,7 +224,7 @@ else:
 
 **b.** Vergelijk de vierde en de laatste kolom. Wat valt je op?
 
-**c.** Wanneer mag je dus niet de zaal in? Zeg het in een gewone zin.
+**c.** Je mag de zaal in met `A and B`, dus als je 16 of ouder bent en een kaartje hebt. Wanneer mag je dus niet de zaal in? Zeg het in een gewone zin.
 
 **d.** Schrijf zonder `not`: `not (leeftijd >= 16 and kaartje == "ja")`.
 

@@ -43,7 +43,7 @@ Tweede vraag mondeling, uit D1.17 (een eerdere unit): "Je hebt een lijst bonnen 
 - Stap 1: zoek de dingen in het verhaal
 - Stap 2: zet elk gegeven op een kaart
 - Stap 3: kies wat het doel nodig heeft
-- Straks (C3): dezelfde kaarten, andere vorm
+- Volgende les: dezelfde kaarten, andere vorm
 
 <!--
 OVERZICHT (binnen de vier minuten van het begin, een halve minuut). Unit C2 heeft één les, dus dit zijn de drie stappen van vandaag en hoe ze aansluiten.

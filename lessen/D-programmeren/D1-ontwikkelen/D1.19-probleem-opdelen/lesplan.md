@@ -186,6 +186,7 @@ Na de les: vraag 1 goed … %. Vraag 2: erin en eruit goed … %, `print` bij er
 | Deeltaak | deeltaak | Een stuk van het probleem dat één ding doet en met een werkwoord begint | "Bepaal het oordeel" | "Maak een variabele score" |
 | Functiekaart | functiekaart | De naam, wat erin gaat en wat eruit komt, vóór je code typt | `stel_vraag`: een vraag erin, `True` of `False` eruit | De code van de functie |
 | Voorlopige versie | voorlopige versie | Een functie met de goede naam en parameters die iets van de goede soort teruggeeft | `return "nog niet af"` | Een functie die `print` gebruikt |
+| De regels buiten de functies | hoofdprogramma | De regels die niet in een `def` staan en de functies aanroepen | `print(geef_oordeel(3, 3))` onderaan | De regels binnen `def stel_vraag` |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

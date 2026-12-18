@@ -62,10 +62,10 @@ const tekst = computed(() => {
   if (!u.ok) {
     return b.tekst === ''
       ? `Het lukt niet: een lege tekst bevat geen getal. Python stopt het programma met een **ValueError**.`
-      : `Het lukt niet: "${b.tekst}" ${props.functie === 'int' && /^\s*[+-]?\d*\.\d+\s*$/.test(b.tekst) ? 'heeft een komma-deel, en int() accepteert alleen hele getallen in tekst. Gebruik float() als het een kommagetal is' : 'is geen getal'}. Python stopt het programma met een **ValueError**.`
+      : `Het lukt niet: "${b.tekst}" ${props.functie === 'int' && /^\s*[+-]?\d*\.\d+\s*$/.test(b.tekst) ? 'heeft cijfers achter de punt, en int() accepteert alleen hele getallen in tekst. Gebruik float() als het een kommagetal is' : 'is geen getal'}. Python stopt het programma met een **ValueError**.`
   }
   if (props.functie === 'str') return `Het resultaat is de tekst ${toon(u.w)}. Bij \`str()\` gaat het altijd goed: elke waarde kun je als tekst opschrijven.`
-  if (props.functie === 'int' && b.soort === 'float') return `Het resultaat is het hele getal ${u.w.tekst}. Let op: \`int()\` rondt niet af, maar laat het stuk achter de komma gewoon weg.`
+  if (props.functie === 'int' && b.soort === 'float') return `Het resultaat is het hele getal ${u.w.tekst}. Let op: \`int()\` rondt niet af, maar laat het stuk achter de punt gewoon weg.`
   if (b.soort === 'str') return `Het lukt: de tekst ${toon(b)} wordt het ${props.functie === 'int' ? 'hele getal' : 'kommagetal'} ${u.w.tekst}. Nu kun je ermee rekenen.`
   return `Het resultaat is het ${props.functie === 'int' ? 'hele getal' : 'kommagetal'} ${u.w.tekst}.`
 })

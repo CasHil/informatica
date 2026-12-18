@@ -54,13 +54,13 @@ Beantwoord bij elk geval de twee grensvragen: klopt het, en kun je even makkelij
 
 ## Opdracht 4: Pas de wet toe (vwo)
 
-In de Digital Services Act (EU, 2022) staat in artikel 25 ongeveer dit (vrij samengevat; het geldt voor onlineplatforms en niet voor kleine bedrijven): een onlineplatform mag zijn schermen niet zo ontwerpen of inrichten dat het gebruikers misleidt of manipuleert, of hun vermogen om vrij en geïnformeerd te kiezen wezenlijk beperkt.
+In de Digital Services Act (EU, 2022) staat in artikel 25 ongeveer dit (vrij samengevat; het geldt voor onlineplatforms en niet voor kleine bedrijven): een onlineplatform mag zijn schermen niet zo ontwerpen of inrichten dat het gebruikers misleidt of manipuleert, of hun mogelijkheid om vrij en goed geïnformeerd te kiezen sterk beperkt.
 
 **a.** Neem aan dat de apps A tot en met D onlineplatforms zijn. Kies welke schermen volgens jou onder deze tekst vallen. Geef per scherm een reden.
 
-**b.** De wet noemt geen lijst met patronen. Noem daarvan een voordeel en een nadeel.
+**b.** De wet noemt geen lijst met patronen. Noem een voordeel en een nadeel van een wet zonder zo'n lijst.
 
-**c.** Het eerlijke aanbod van Sportvos (opdracht 2G) staat in een misleidende route. Kies wat een toezichthouder moet beoordelen: het aanbod, de route of het geheel. Onderbouw je keuze in drie zinnen.
+**c.** Het eerlijke aanbod van Sportvos (opdracht 2G) staat in een misleidende route. Kies wat een toezichthouder (iemand die controleert of bedrijven zich aan de wet houden) moet beoordelen: het aanbod, de route of het geheel. Onderbouw je keuze in drie zinnen.
 
 ## Opdracht 5: Test een scherm op je telefoon (extra)
 

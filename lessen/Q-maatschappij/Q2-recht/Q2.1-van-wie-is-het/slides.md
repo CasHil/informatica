@@ -23,7 +23,7 @@ clicks: 1
 
 # Een webwinkel bezorgt je pakje. Welke reden is dat?
 
-Uit F3.2. Schrijf de letter op je wisbordje.
+Uit de les over privacy: een organisatie heeft een reden nodig voor je gegevens. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Toestemming', 'Een wet', 'Een overeenkomst', 'Geen reden nodig']" :goed="2" />
 

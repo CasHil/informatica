@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo bouw je een groot programma.** Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma, geef elke functie een voorlopige versie, en maak daarna één functie tegelijk af.
+> **Zo bouw je een groot programma.** Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie, en maak daarna één functie tegelijk af.
 
 | naam | erin (parameters) | eruit (return) |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ else:
 
 Doe dit op de computer. `is_over` komt pas in opdracht 3.
 
-**a.** Voorspel eerst wat dit geraamte op het scherm zet. Typ het daarna over, voer het uit en vergelijk.
+**a.** Dit geraamte heeft alleen voorlopige versies. Voorspel eerst wat het op het scherm zet. Typ het daarna over, voer het uit en vergelijk.
 
 ```python
 def gemiddelde(cijfers):
@@ -113,7 +113,7 @@ Een programma vraagt om een wachtwoord en zegt hoe sterk het is:
 - het krijgt een punt als er een cijfer in zit;
 - 2 punten is "sterk", 1 punt is "matig", 0 punten is "zwak".
 
-**a.** Teken een boom met twee lagen, met bovenaan "wachtwoordtest". Eén deeltaak is nog te groot: deel die verder op.
+**a.** Teken een boom met twee lagen: bovenaan "wachtwoordtest", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op.
 
 **b.** Maak een functiekaart voor elke deeltaak die een functie wordt.
 

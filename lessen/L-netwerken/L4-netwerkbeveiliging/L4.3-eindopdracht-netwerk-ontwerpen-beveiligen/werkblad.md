@@ -52,7 +52,7 @@ Kies client-server, peer-to-peer of cloud. Leg je keuze uit met functies en gege
 
 ## Stap 3: zoek de dreigingen
 
-Schrijf minstens vier dreigingen op voor jullie eigen scenario, één per rij. Vwo schrijft er vijf, waarvan één volgt uit de gekozen indeling. De voorbeeldrij uit de les telt niet mee. Denk ook aan drukte (de volle rij van L1.4 lijkt op een aanval) en aan wat een tussenman kan doen (L4.1).
+Schrijf minstens vier dreigingen op voor jullie eigen scenario, één per rij. Vwo schrijft er vijf, waarvan één volgt uit de gekozen indeling. De voorbeeldrij uit de les telt niet mee. Denk ook aan drukte (een volle wachtrij bij een router of server lijkt op een aanval) en aan wat een tussenman kan doen (lezen, veranderen, vervalsen, tegenhouden).
 
 | # | Plek | Wat doet de aanvaller | Eigenschap | Passief of actief |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Schrijf minstens vier dreigingen op voor jullie eigen scenario, één per rij. V
 
 ## Stap 4: kies maatregelen en hun grens
 
-Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing, niet de vier netwerklagen van L1.2. Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24 (L2.1). Gebruik minstens twee soorten: TLS of VPN (L4.2), firewall (L4.2), hash met zout, tweede stap, updates of back-up (E2.3), versleuteling (E2.2), of cloud (L3.1, alleen als de gedachte klopt).
+Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing, niet de vier netwerklagen (verbinding, internet, transport, toepassing). Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt).
 
 | # | Maatregel | Laag | Wat dekt het | Wat niet (de grens) |
 | --- | --- | --- | --- | --- |
@@ -78,17 +78,17 @@ Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: 
 
 ## Stap 5: schrijf het restrisico op
 
-**Havo:** schrijf het belangrijkste restrisico op: wat blijft er over als alle maatregelen genomen zijn? Schrijf erbij wat de organisatie daarmee kan.
+**Havo:** schrijf het belangrijkste **restrisico** op: het risico dat overblijft als alle maatregelen genomen zijn? Schrijf erbij wat de organisatie daarmee kan.
 
 **Vwo:** schrijf bij elke maatregel op wat er overblijft. Weeg daarna één maatregel af tegen een alternatief (veiligheid tegenover gemak of kosten), en kies met een reden.
 
 ## Stap 6: beschrijf de route van een bezoeker
 
-Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe hij bij jullie server komt, met de woorden uit L1 en L2:
+Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe hij bij jullie server komt, met de woorden uit de lessen over lagen en adressen:
 
-- Wat doet de resolver met de naam (L2.2), en wat is het resultaat?
-- Welke koppen staan op een pakketje (L1.2): wat staat in de kop internet en wat in de kop transport (poort)?
-- Wat leest een router, welke kop vervangt hij, en hoe kiest hij de volgende stap (L2.1)?
+- Wat doet de resolver met de naam, en wat is het resultaat?
+- Welke koppen staan op een pakketje: wat staat in de kop internet en wat in de kop transport (poort)?
+- Wat leest een router, welke kop vervangt hij, en hoe kiest hij de volgende stap?
 - Welk protocol gebruikt de bezoeker met jullie server?
 - Bij welke netwerklaag grijpt elk van jullie maatregelen aan (verbinding, internet, transport of toepassing)?
 

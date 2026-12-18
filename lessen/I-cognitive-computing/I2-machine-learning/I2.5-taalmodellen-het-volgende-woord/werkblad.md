@@ -120,6 +120,8 @@ print(wat_volgt(woorden, "de"))
 
 Zet deze code onder de functie. Nu bouwt het programma zelf zinnen.
 
+> **Nieuwe Python.** `random.choices` kiest een woord; wat vaker volgde, heeft meer kans. `" ".join(zin)` plakt de woorden aan elkaar met een spatie ertussen.
+
 ```python
 import random
 
@@ -147,7 +149,7 @@ print(maak_zin(woorden, "de"))
 
 ## Opdracht 5: twee woorden als context (vwo)
 
-Tot nu toe keek het model naar één woord. Nu kijkt het naar de laatste **twee** woorden.
+Tot nu toe keek het model naar één woord (de context: het stuk tekst waar het model op let). Nu kijkt het naar de laatste **twee** woorden.
 
 **a.** Het model bouwt "de kat eet de …". Welke woorden kunnen volgen als het alleen naar "de" kijkt? En als het naar "eet de" kijkt?
 

@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **Woorden.** Een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal: die komt in het woord. **S** is het startsymbool. **ε** is het lege woord: met de regel `A → ε` mag A verdwijnen, en dan stopt het woord.
 
-> **Van regel naar automaat.** Een nonterminal is een toestand, en S is de begintoestand. De regel `A → aB` is een pijl van A naar B met a. De regel `A → ε` maakt van A een eindtoestand.
+> **Van regel naar automaat.** Een nonterminal is een toestand, en S is de begintoestand. De regel `A → aB` is een pijl van A naar B met a. De regel `A → ε` maakt van A een eindtoestand. Staat de nonterminal in het midden, zoals in `S → aSb`, dan zitten stukken in elkaar: dat heet **nesten**.
 
 ## Opdracht 1: voorspel, pas aan en schrijf de regels bij een automaat
 
@@ -65,7 +65,7 @@ T → ε
 
 ..................................................................................
 
-**d.** Schrijf een patroon voor deze taal (zie B4.4). ..............................
+**d.** Schrijf een patroon voor deze taal (zie de vorige les). ..............................
 
 ## Opdracht 3: kan een regel een pijl worden? (basis)
 
@@ -100,7 +100,7 @@ S ⇒ ..................................................................
 
 ..................................................................................
 
-**d.** Leg in drie of vier zinnen uit waarom geen eindige automaat alle goede haakjeswoorden herkent. Gebruik het duivenhokargument uit B3.5.
+**d.** Leg in drie of vier zinnen uit waarom geen eindige automaat alle goede haakjeswoorden herkent. Gebruik het duivenhokargument uit de les over wat een automaat niet kan.
 
 ..................................................................................
 

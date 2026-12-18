@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt lineair zoeken.** Begin op plek 0. Is het element op die plek het doel, dan stop je: de uitvoer is de plek. Zo niet, ga dan naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in. Elke keer dat je een element met het doel vergelijkt, is **één vergelijking**.
+> **Zo werkt lineair zoeken.** Begin op plek 0. Is het element op die plek het doel (het getal dat je zoekt), dan stop je: de uitvoer is de plek. Zo niet, ga dan naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in. Elke keer dat je een element met het doel vergelijkt, is **één vergelijking**.
 
 In Python (de plek heet hier `i`, de index):
 
@@ -81,7 +81,7 @@ Uitvoer: ........ Aantal vergelijkingen: ........
 | 50 | | |
 | 31 | | |
 
-**b.** Welk doel geeft het beste geval? Hoeveel vergelijkingen zijn dat?
+**b.** Welk doel geeft het beste geval (het minste werk)? Hoeveel vergelijkingen zijn dat?
 
 **c.** Bij welke twee soorten doelen krijg je het ergste geval? Hoeveel vergelijkingen zijn dat in deze lijst?
 
@@ -113,7 +113,7 @@ print(lineair_zoeken(namen, "Yara"))
 print(lineair_zoeken(namen, "yara"))
 ```
 
-**c.** Vul de lege aanroepen en de kolom "verwacht" in. Typ daarna de functie en de lijst `getallen` over op de computer, voer de tests uit en vul de kolom "gekregen" in.
+**c.** Vul de lege aanroepen en de kolom "verwacht" in. Typ daarna de functie en de lijst `getallen` over op de computer, voer de aanroepen uit en vul de kolom "gekregen" in.
 
 | soort | aanroep | verwacht | gekregen |
 | --- | --- | --- | --- |

@@ -136,7 +136,7 @@ Een rij heeft een vast aantal vakjes. Is de rij vol, dan maakt de computer een n
 
 ## Opdracht 7: meet de tijd (extra)
 
-Dit programma zet n getallen in een Python-lijst: achteraan met `append`, of voorin met `lijst.insert(0, x)` (dat zet `x` op index 0). `time.perf_counter()` geeft een tijd in seconden.
+Dit programma zet n getallen in een Python-lijst: achteraan met `append`, of voorin met `lijst.insert(0, x)` (dat zet `x` op index 0). `time.perf_counter()` geeft een tijd in seconden. In `25_000` zijn de streepjes alleen voor de leesbaarheid: het getal is 25000.
 
 ```python
 import time

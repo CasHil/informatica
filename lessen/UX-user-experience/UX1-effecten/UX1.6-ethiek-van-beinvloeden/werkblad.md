@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **De drie toetsen.** Je toetst een ontwerp dat je iets laat denken, doen of voelen. 1. **Hardop:** werkt het nog als de maker het hardop zegt? 2. **Mijn doel:** helpt het mij iets te halen wat ik zelf wil? 3. **Uitweg:** is nee zeggen even makkelijk als ja?
 
-> **Het oordeel.** Zakt er geen toets, dan overtuigt het ontwerp. Zakt er één, dan moet je wegen. Zakken er twee of drie, dan manipuleert het ontwerp.
+> **Het oordeel.** Zakt er geen toets, dan overtuigt het ontwerp. Zakt er één, dan moet je voor en tegen wegen. Zakken er twee of drie, dan manipuleert het ontwerp.
 
 ## Opdracht 1: Doe de hardoptoets
 
@@ -75,7 +75,7 @@ Dommel Slot staat standaard aan. Om 23:00 sluit het de rest van je telefoon tot 
 
 .....................................................................................................................
 
-**b.** Kies twee ethische lenzen uit F3.3: gevolgen, plichten en rechten, of deugden. Schrijf op wat elke lens over Dommel Slot zegt, en of ze hetzelfde antwoord geven.
+**b.** Kies twee ethische lenzen uit de les over ethiek: gevolgen, plichten en rechten, of deugden. Schrijf op wat elke lens over Dommel Slot zegt, en of ze hetzelfde antwoord geven.
 
 lens 1: ...............................................................................................................
 

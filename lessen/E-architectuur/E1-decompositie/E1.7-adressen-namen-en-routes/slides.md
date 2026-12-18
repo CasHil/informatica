@@ -139,7 +139,7 @@ Daarna vraag ik de klas: "Hoeveel mensen zijn er op aarde?" (ruim 8 miljard). En
 
 <div style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; color: var(--c-forest); margin-top: 40px">2001:db8::1a2b:3c4d</div>
 
-<div style="font-size: 32px; margin-top: 28px">Ongeveer 3,4 × 10³⁸ adressen.</div>
+<div style="font-size: 32px; margin-top: 28px">Ongeveer 3,4 × 10³⁸ adressen: een 34 met 37 nullen.</div>
 
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: een langer adres lost het tekort op.

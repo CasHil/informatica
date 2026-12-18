@@ -44,7 +44,7 @@ Beantwoord bij elk probleem de drie vragen. Kies daarna: **A** regels, **B** een
 
 ## Opdracht 2: wat leert het model?
 
-Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma. Een model gaat hiervan leren.
+Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma. Een model gaat hiervan leren. Cijfer is het gemiddelde cijfer; club betekent dat de leerling in een sportclub zit.
 
 | nr | wijk | cijfer | club | toegelaten |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma
 
 ## Opdracht 3: tellen met Python (vwo)
 
-Je hebt een computer met Python nodig. Dit programma zet de 24 besluiten in een lijst van dictionaries. De functie `kans` telt hoeveel leerlingen met een bepaalde waarde zijn toegelaten, en hoeveel het er in totaal zijn.
+Je hebt een computer met Python nodig; de docent geeft je het bestand. Dit programma zet de 24 besluiten in een lijst van dictionaries. De functie `kans` telt hoeveel leerlingen met een bepaalde waarde zijn toegelaten, en hoeveel het er in totaal zijn.
 
 ```python
 besluiten = [
@@ -151,7 +151,7 @@ print(kans(besluiten, "wijk", "A"))
 
 **c.** Pas de `for`-lus uit `kans` aan zodat het programma telt hoeveel leerlingen uit wijk B met een cijfer van 7 of hoger zijn toegelaten, en hoeveel het er in totaal zijn.
 
-**d.** Schrijf een functie `percentage(besluiten, kolom, waarde)`. Die roept `kans` aan, deelt het aantal toegelaten door het totaal en rondt af op hele procenten met `round(...)`.
+**d.** Schrijf een functie `percentage(besluiten, kolom, waarde)`. Die roept `kans` aan, deelt het aantal toegelaten door het totaal, vermenigvuldigt met 100 en rondt af op hele procenten met `round(...)`.
 
 ## Opdracht 4: klopt dit over AI?
 
@@ -166,7 +166,7 @@ Vul bij elke stelling in: klopt, klopt niet of klopt half. Leg het uit in één 
 
 ## Opdracht 5: in welke risicoklasse?
 
-> **Vier risicoklassen.** De Europese AI-verordening deelt AI-systemen in vier klassen in. **Onaanvaardbaar**: verboden. **Hoog risico**: bijvoorbeeld bij school, werk of krediet; er gelden strenge eisen, zoals een mens die toezicht houdt. **Beperkt risico**: je moet melden dat het AI is. **Minimaal risico**: geen extra eisen.
+> **Vier risicoklassen.** De Europese AI-verordening deelt AI-systemen in vier klassen in. **Onaanvaardbaar**: verboden. **Hoog risico**: bijvoorbeeld bij school, werk of een lening; er gelden strenge eisen, zoals een mens die toezicht houdt. **Beperkt risico**: je moet melden dat het AI is. **Minimaal risico**: geen extra eisen.
 
 Zet elk systeem in een klasse en schrijf een reden op. Twijfel je, noem dan twee klassen.
 

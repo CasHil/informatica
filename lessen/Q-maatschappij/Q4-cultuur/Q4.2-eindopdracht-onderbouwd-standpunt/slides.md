@@ -42,7 +42,7 @@ layout: statement
 
 # Welk standpunt overtuigt jou meer?
 
-Kijk naar A en naar B. Schrijf A of B op je wisbordje.
+De stelling: "In de pauze mag je op school niet gamen." Op de volgende slide staan twee standpunten, A en B.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg alleen: "Dit is de stelling: in de pauze mag je op school niet gamen. Twee standpunten, A en B. Welke overtuigt jou meer, en waarom?" Op de volgende slide staan ze. Ik zeg nog niets over onderdelen.
@@ -73,7 +73,7 @@ clicks: 3
 
 - Opbouwen: standpunt met vijf delen
 - Onderscheiden: feit met bron en jaar
-- Bijsturen: je werk met de rubric
+- Bijsturen: je werk met de rubric (beoordelingstabel)
 
 </Stagger>
 

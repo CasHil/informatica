@@ -88,7 +88,7 @@ clicks: 3
 
 - De factor uit daling en verschil berekenen
 - Toestand en modelregel noemen
-- De temp na één stap narekenen
+- De temperatuur na één stap narekenen
 
 </Stagger>
 

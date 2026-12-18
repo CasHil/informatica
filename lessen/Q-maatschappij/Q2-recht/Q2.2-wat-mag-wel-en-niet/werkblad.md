@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Strafbaar of betalen?** **Strafbaar** (computervredebreuk) ben je als je met opzet en zonder toestemming binnendringt in een computer of account van een ander. **Betalen** (aansprakelijkheid) kan ook zonder opzet. Stel dan vier vragen: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor?
+> **Strafbaar of betalen?** **Strafbaar** (computervredebreuk) ben je als je met opzet (je bedoelt het) en zonder toestemming binnendringt in een computer of account van een ander. **Betalen** (aansprakelijkheid) kan ook zonder opzet. Stel dan vier vragen: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor?
 
-> **Zie je per toeval een gat?** Kijk niet verder. Kopieer of verander niets. Meld het bij de organisatie. Zet niets online voordat het opgelost is.
+> **Zie je per toeval een gat (een zwakke plek in de beveiliging)?** Kijk niet verder. Kopieer of verander niets. Meld het bij de organisatie. Zet niets online voordat het opgelost is.
 
 ## Opdracht 1: beslis samen met je buur
 
@@ -48,7 +48,7 @@ Noor maakt een gratis spelletjesapp. Door een fout loopt de app bij 200 spelers 
 
 Sam is 15. Hij raadt het wachtwoord van Daan en wist zijn huiswerk.
 
-- Vanaf 12 jaar geldt het jeugdstrafrecht.
+- Vanaf 12 jaar geldt het jeugdstrafrecht (de strafregels voor jongeren).
 - Vanaf 14 jaar moet je zelf de schade betalen die je maakt.
 - Ben je 14 of 15, dan moeten je ouders ook betalen, tenzij hun niets te verwijten valt.
 - Vanaf 16 jaar betaal je alleen zelf.
@@ -71,7 +71,7 @@ Je bent strafbaar als je zonder toestemming binnendringt, ook als je niets stukm
 
 ## Opdracht 6: lees de regels van een meldpagina
 
-Deze opdracht maak je thuis, op de computer. Zoek een Nederlandse organisatie, zoals een gemeente of een bedrijf, met een pagina om een zwakke plek te melden. Zoek op "kwetsbaarheid melden" of "responsible disclosure".
+Deze opdracht maak je thuis, op de computer. Zoek een Nederlandse organisatie, zoals een gemeente of een bedrijf, met een pagina om een zwakke plek te melden. Zoek op "kwetsbaarheid (zwakke plek) melden" of "responsible disclosure".
 
 **a.** Welke organisatie heb je gevonden?
 

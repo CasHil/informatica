@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt met de machine van K3.1 en K3.2: twintig cellen (0 tot en met 19), A en de teller beginnen op 0. De instructiekaart staat op de achterkant.
+Je werkt met dezelfde machine als in de vorige lessen: twintig cellen (0 tot en met 19), A en de teller beginnen op 0. De instructiekaart staat op de achterkant.
 
-> **Nieuw: SPRING0.** Is A nul, dan wordt de teller n. Anders gaat de machine gewoon naar de volgende cel. A verandert niet.
+> **Nieuw: SPRING0.** Is A nul, dan wordt de teller n. Anders gaat de machine gewoon naar de volgende cel. A verandert niet. Let op: `SPRING 0` (met spatie) springt altijd naar cel 0; `SPRING0` (zonder spatie) is de nieuwe instructie.
 >
 > | getal | instructie |
 > | --- | --- |
@@ -141,7 +141,7 @@ Het productprogramma staat er weer, met `SPRING0 8` in cel 1, aantal 2 en getal 
 
 ## Opdracht 6: de machine in Python
 
-Hiervoor heb je een computer met Python nodig. Je docent geeft je `machine.py`: de machine van K3.2 met `SPRING0` erbij. Onderaan staat het productprogramma als `PRODUCT`. Zo draai je het in een eigen bestand:
+Hiervoor heb je een computer met Python nodig. Je docent geeft je `machine.py`: de machine van vorige les, met `SPRING0` erbij. Onderaan staat het productprogramma als `PRODUCT`. Zo draai je het in een eigen bestand:
 
 ```python
 from machine import draai, PRODUCT

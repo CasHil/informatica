@@ -112,7 +112,7 @@ Doel 1 controleren we bij controle 4 en mijlpaal 1. Doel 2 bij controle 2. Doel 
 
 # Jouw opdracht: model, database, verantwoording
 
-- Kies een situatie van de kaarten
+- Kies een situatie uit de bijlage
 - Teken het model en bouw de database
 - Beantwoord drie vragen met SELECT
 - Schrijf je verantwoording met afweging
@@ -253,7 +253,7 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 <Mijlpalen :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
-- Kies een kaart, teken het model
+- Kies een situatie, teken het model
 - Eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 

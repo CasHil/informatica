@@ -194,7 +194,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 11 klik 3 en wijs ik d
 clicks: 3
 ---
 
-# Samen: 4 keer 2 uit K3.3
+# Samen: de lus die 4 keer 2 uitrekent
 
 <div v-click="1">
 
@@ -204,7 +204,7 @@ clicks: 3
 
 <div v-click="2">
 
-SPRING 0 twee keer genomen, SPRING0 8 een keer: 3 sprongen.
+De sprong terug (SPRING 0) twee keer, de sprong naar STOP (SPRING0 8) een keer: 3 sprongen.
 
 </div>
 
@@ -225,7 +225,7 @@ Jij doet (2 min): je maakt 2d en 2e af. Daarna controle 4.
 clicks: 1
 ---
 
-# 7 keer 3 uit K3.3. Hoeveel klokslagen?
+# Dezelfde lus voor 7 keer 3. Hoeveel klokslagen?
 
 27 instructies, 4 genomen sprongen.
 

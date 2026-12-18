@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo pas je andermans code aan.** De laatste vier stappen ken je uit het practicum.
+> **Zo pas je andermans code aan.** Stap 3 tot en met 6 ken je uit het practicum. Je tests zijn je **vangnet**: ze vangen op wat je per ongeluk stukmaakt.
 >
 > 1. **Verkennen.** Voer het programma uit. Maak van elke functie de functiekaart: erin, eruit, welke functies hij aanroept.
 > 2. **De plek zoeken.** Welke functie gaat over de wens? Spoor alleen die functie, en kijk wat de regels vóór en na jouw plek doen.
@@ -106,11 +106,11 @@ Sam heeft de wens gebouwd (op plek C) en er een bon omheen gemaakt. Dit is het h
 
 ## Verkennen: vul de functiekaarten in
 
-**a.** Vul de functiekaarten in. De kaart van `bon` doet je docent voor.
+**a.** Vul de functiekaarten in. De kaart van `bon` is al ingevuld.
 
 | functie | erin | eruit | roept aan |
 | --- | --- | --- | --- |
-| `bon(groep)` | | | |
+| `bon(groep)` | een lijst met personen | niets: hij print de bon | `prijs`, `totaal` |
 | `totaal(groep)` | | | |
 | `prijs(leeftijd, heeft_pas)` | | | |
 
@@ -122,11 +122,11 @@ De wens: wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro k
 
 **a.** In welke functie komt de verandering? ........................
 
-**b.** Vul de tests aan. Verwacht haal je uit de wens. Rij 1 doet je docent voor.
+**b.** Vul de tests aan. Verwacht haal je uit de wens. Rij 1 is al ingevuld.
 
 | | soort | aanroep | verwacht |
 | --- | --- | --- | --- |
-| 1 | gewoon | `prijs(70, False)` | |
+| 1 | gewoon | `prijs(70, False)` | 5 |
 | 2 | rand | | |
 | 3 | rand | | |
 | 4 | met pas | | |

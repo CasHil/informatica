@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: tot welke stap doe jij mee?
 
-Het Lindehof wil een slimme deur. Je docent laat de stappen één voor één zien.
+Het Lindehof is een school en wil een slimme deur. Je docent laat de stappen één voor één zien.
 
 **a.** Schrijf bij elke stap **J** (ik doe mee) of **N** (hier stop ik). Doe het voordat je de volgende stap ziet.
 
@@ -130,7 +130,7 @@ De kantine van het Lindehof wil dat leerlingen met hun gezicht betalen, zonder p
 
 Je werkt als ICT'er bij het bedrijf dat de gezichtsdeur van het Lindehof bouwt. Je ziet dat de gezichten van de leerlingen ook worden gebruikt om een nieuw product te testen voor een andere klant. Je baas zegt: "Dat merkt niemand."
 
-**a.** Welke regel van de VRI-gedragscode past hierbij? Kies er één.
+**a.** Welke regel van de gedragscode voor ICT’ers (de VRI-gedragscode) past hierbij? Kies er één.
 
 1. Gebruik gegevens alleen voor het doel waarvoor ze zijn gegeven.
 2. Kies altijd de goedkoopste oplossing.

@@ -166,7 +166,7 @@ Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denk
 # Hoe groter het risico, hoe strenger de regels
 
 - Onaanvaardbaar: verboden, zoals een sociale score
-- Hoog risico: school, werk, krediet
+- Hoog risico: school, werk, lening
 - Beperkt risico: melden dat het AI is
 - Minimaal risico: spamfilter, spelletjes
 
@@ -204,7 +204,7 @@ Een bibliotheek wil boeken op genre sorteren aan de hand van de samenvatting.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Regel: nee, geen vaste regel. Voorbeelden: ja, veel. Verkeerde uitkomst: klein. Dus een model, en een mens controleert een steekproef.
+Regel: nee, geen vaste regel. Voorbeelden: ja, veel. Verkeerde uitkomst: klein. Dus een model, en een mens kijkt een deel van de uitkomsten na.
 
 </div>
 
