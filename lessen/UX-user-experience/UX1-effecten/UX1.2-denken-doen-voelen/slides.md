@@ -1,5 +1,5 @@
 ---
-theme: ../../../../../slidev-brand/theme
+theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "UX1.2 Denken, doen en voelen"

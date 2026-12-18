@@ -1,5 +1,5 @@
 ---
-theme: ../../../../../slidev-brand/theme
+theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "UX2.3 Van schets naar klikbaar prototype"

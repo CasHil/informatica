@@ -38,5 +38,5 @@ Doe per les:
 2. Loop de checklist langs per slide. Verander alleen wat beter moet. Een zin die al natuurlijk is, laat je staan.
 3. Citeert `lesplan.md`, `werkblad.md` of `antwoorden.md` een kop of zin die je veranderde, pas die plek dan aan zodat ze gelijk blijven (`grep` op de oude tekst). Raak die bestanden verder niet aan.
 4. Verander geen code, geen `clicks:`, `v-click`, `:goed`, getallen of Vue-logica. Alleen tekst tussen aanhalingstekens of in de template.
-5. Draai `python3 scripts/check_lessen.py` vanuit `tooling/projects/informatica`.
+5. Draai `python3 scripts/check_lessen.py` vanuit the repo root.
 6. Rapporteer per les het aantal aanpassingen en de twee of drie duidelijkste als "oud -> nieuw".

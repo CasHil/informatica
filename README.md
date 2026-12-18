@@ -9,9 +9,9 @@ Kant-en-klare lessen voor het hele examenprogramma informatica: per les een Slid
 ## Een les geven
 
 ```bash
-cd tooling/projects/informatica
+git clone --recurse-submodules https://github.com/CasHil/informatica && cd informatica
 npm install                               # één keer
-(cd ../slidev-brand/theme && npm install) # één keer
+(cd slidev-brand/theme && npm install) # één keer
 npm run les -- B1.3                       # opent het deck in de browser
 ```
 

@@ -17,7 +17,7 @@ import { spawnSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { promote, stage } from '../../../lint/staging.mjs'
+import { promote, stage } from '../lint/staging.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const config = JSON.parse(readFileSync(join(root, 'site.json'), 'utf8'))
@@ -41,7 +41,7 @@ function stop(melding) {
 }
 
 const tak = git('rev-parse', '--abbrev-ref', 'HEAD')
-const vuil = git('status', '--porcelain', '--', '.', '../slidev-brand')
+const vuil = git('status', '--porcelain', '--', '.', 'slidev-brand')
 if (!voorbeeld && !droog) {
   if (tak !== 'main') stop(`publiceren kan alleen vanaf main (nu: ${tak}); gebruik --voorbeeld voor een proefversie`)
   if (vuil) stop(`niet-gecommitte wijzigingen in de lessen of het thema:\n${vuil}`)
@@ -61,7 +61,7 @@ if (promoveer) {
 
 const bouw = draai(process.execPath, [join(root, 'scripts', 'site.mjs')], { stdio: 'inherit' })
 if (bouw.status !== 0) stop('bouwen mislukt; er is niets gepubliceerd')
-// Poort: geen dode link en geen dia die buiten zijn vak valt (tooling/lint/site-check.mjs).
+// Poort: geen dode link en geen dia die buiten zijn vak valt (lint/site-check.mjs).
 // Dia's die al uitstaken staan in scripts/dia-overloop.json: die mogen niet erger worden.
 const lint = join(root, '..', '..', 'lint')
 if (draai('pnpm', ['install', '--frozen-lockfile', '--silent'], { cwd: lint, stdio: 'inherit' }).status !== 0) stop('tooling/lint installeren mislukt')
