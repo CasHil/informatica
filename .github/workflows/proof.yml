@@ -1,0 +1,28 @@
+name: Proof
+
+# Every PR gets the cashil.dev proof: a preview on the informatica Pages project, a comment
+# with only the views that changed (main next to this PR), and a clip per criterion
+# in the PR description, played on the preview. The workflow lives in
+# CasHil/cashil.dev (.github/workflows/proof.yml).
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+jobs:
+  proof:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    uses: CasHil/cashil.dev/.github/workflows/proof.yml@main
+    with:
+      build: npm ci && (cd slidev-brand/theme && npm ci) && npm run site
+      dist: dist/site
+      routes: '["/", "/domein/s/", "/les/B1.1/", "/lesmodel/", "/bronnen/"]'
+      pages-project: informatica
+      pages-host: informatica-3jf.pages.dev
+      production-url: https://informatica.cashil.dev
+      timeout-minutes: 60
+    secrets: inherit
+    permissions:
+      contents: write
+      pull-requests: write
+      deployments: write

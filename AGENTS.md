@@ -32,7 +32,7 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | `scripts/publiceer.mjs` | Build the site from main, upload it to staging and list the pages that differ from the live site; `--promote` puts it live |
 | `scripts/nakijken.py`, `feitencheck/` | List the `nakijken:` notes; the fact-check brief (`BRIEF.md`), its reports (`rapport-<domein>.jsonl`) and how to apply them (`TOEPASSEN.md`) |
 
-Decks use Casper's brand theme from `../slidev-brand/theme` (layouts `cover`, `default`, `statement`, `divider`, `end`, components `Marker`, `Stagger`, `Stat`). Read `../slidev-brand/DESIGN.md`. Lesson decks differ from talk decks in four ways, on purpose:
+Decks use Casper's brand theme from `slidev-brand/theme` (layouts `cover`, `default`, `statement`, `divider`, `end`, components `Marker`, `Stagger`, `Stat`). Read `slidev-brand/DESIGN.md`. Lesson decks differ from talk decks in four ways, on purpose:
 
 - Brand: decks and visualisations wear the brand of the site (cashil.dev), not the forest green of the talks (Casper, 12 December 2026). `addon/styles/merk.css` maps the theme's colour variables to indigo, cream and sunflower (`--c-forest` and `--c-ink` are indigo #1F1D52, `--c-moss` is #4A4880, `--c-sage` is lavender #D6D3E8), sets Bricolage Grotesque 800 for headlines and Figtree for text, and makes `<Marker>` the cashil.dev highlight (sunflower at half strength; on a dark slide sunflower text). Code colours: `addon/setup/shiki.ts`. `check_lessen.py` fails on the old greens; never call something "groen" in a text when it is drawn in a theme colour.
 
@@ -45,9 +45,9 @@ Everything else in DESIGN.md holds: brand colours only, one idea per slide, head
 ## Run it
 
 ```bash
-cd tooling/projects/informatica
+git clone --recurse-submodules https://github.com/CasHil/informatica && cd informatica
 npm install                              # once
-(cd ../slidev-brand/theme && npm install) # once, for gsap
+(cd slidev-brand/theme && npm install) # once, for gsap
 npm run les -- B1.3                      # dev server for one lesson
 npm run bouw -- B1.3                     # static site in dist/B1.3/
 npm run pdf -- B1.3                      # PDF in dist/B1.3.pdf
@@ -71,7 +71,7 @@ node scripts/kiek.mjs B1.3               # screenshot every slide (click 0 and l
 
 Motion follows cashil.dev (Casper, 8 December 2026): a lesson's tab bar (Lesplan, Werkblad) works like cashil.dev's menu bar. Every lesson page holds all its parts, the inline script `TABS` in `site.mjs` switches them in place with their own URL, and the sunflower pill slides 220 to 560ms on cubic-bezier(0.32, 0.72, 0, 1) (`.pil` in `site.css`). Colours change in 150ms; nothing moves on first load or with reduced motion. Decks have no slide transition (`check_lessen.py`). The header button links to Casper's Dutch portfolio, https://cashil.dev/?lang=nl. The home page lists the domains alphabetically by letter within kern, groep 1 and groep 2, with Start (S) always first.
 
-The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev), live since 7 December 2026. `npm run publiceer` uploads to the `staging` branch, only from a clean main that matches origin/main, and lists every page that looks different from the live site (`dist/changes/index.html`, live next to staging; decks are left out, site-check covers them); `npm run publiceer -- --promote` then puts that same build live. `--voorbeeld` deploys a preview instead, `--droog` only builds. After the build and before any upload it runs `tooling/lint/site-check.mjs`: a dead link or a slide that sticks out of its box stops the deploy. The 11 slides that already overflowed on 17 December 2026 are in `scripts/dia-overloop.json` with their size in px; they may not get worse, and a fixed one comes out of the file. It needs `npx wrangler login` once on the machine, and Chromium for Playwright (`npx playwright install chromium`, already there if `kiek.mjs` works). Builds run locally, never in GitHub Actions or a Cloudflare build: the repo is private and the free minutes are spent. Going live and DNS changes need Casper's go.
+The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev), live since 7 December 2026. `npm run publiceer` uploads to the `staging` branch, only from a clean main that matches origin/main, and lists every page that looks different from the live site (`dist/changes/index.html`, live next to staging; decks are left out, site-check covers them); `npm run publiceer -- --promote` then puts that same build live. `--voorbeeld` deploys a preview instead, `--droog` only builds. After the build and before any upload it runs `lint/site-check.mjs`: a dead link or a slide that sticks out of its box stops the deploy. The 11 slides that already overflowed on 17 December 2026 are in `scripts/dia-overloop.json` with their size in px; they may not get worse, and a fixed one comes out of the file. It needs `npx wrangler login` once on the machine, and Chromium for Playwright (`npx playwright install chromium`, already there if `kiek.mjs` works). Every PR gets the cashil.dev proof in GitHub Actions (`.github/workflows/proof.yml`, the shared workflow in CasHil/cashil.dev): a preview on the Pages project as `pr-<n>`, a comment with the views that changed (main next to the PR) and a clip per criterion in the PR description. The repo is public, so Actions minutes are free. `.github/workflows/checks.yml` runs the checks, the lint ratchet, the tests, mutation testing and the secret scan on every PR. A PR's proof builds the site twice (main and the PR), about 8 minutes each. Going live stays local (`npm run publiceer`). Going live and DNS changes need Casper's go.
 
 ## Building a lesson
 
@@ -87,7 +87,7 @@ The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev
 - Facts that change (eindtermen, exam rules, laws such as the AVG) come from official sources (examenblad.nl, slo.nl, rijksoverheid.nl), with source and date in `curriculum.md` or the lesson plan.
 - No real student names or data in examples.
 - Python: the course assumes Python 3.11 or newer; error messages on slides and in answers are the 3.11+ wording. A lesson that shows an error message says in its lesson plan (Materiaal) what differs on older versions.
-- CI: only `scripts/check_lessen.py` runs in CI (standard library, under a second). Never build decks in CI; the repo stays inside the free Actions minutes.
+- CI: `checks.yml` (lessons, lint ratchet, tests, mutation testing, secrets) on every PR, and `proof.yml` builds the site for the PR proof. The repo is public, so minutes are free.
 - `dist/`, `node_modules/` and `.slidev/` are ignored by the root `.gitignore`.
 - Scope: the SLO *Handreiking schoolexamen informatica havo/vwo* is the source of truth (Casper, 12 December 2026). No topics beyond it; see `briefs/slo-aansluiting.md`.
 - WCAG 2.1 AA for every slide, page and visualisation: text contrast 4.5:1 (3:1 for large text), no dimming text with `opacity`, names for SVGs, inputs and icon buttons. `kiek.mjs` and `vis-test.mjs` report contrast failures (via `scripts/contrast.js`); colours that pass are in `briefs/toegankelijkheid.md`.

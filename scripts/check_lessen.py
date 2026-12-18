@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Check every lesson in tooling/projects/informatica/lessen against the lesson model.
+"""Check every lesson in lessen against the lesson model.
 
-Run from anywhere: python3 tooling/projects/informatica/scripts/check_lessen.py
+Run from anywhere: python3 scripts/check_lessen.py
 Exits 1 and lists every problem. Standard library only, runs in well under a second,
 so it can be a step in the single "Checks" CI job.
 

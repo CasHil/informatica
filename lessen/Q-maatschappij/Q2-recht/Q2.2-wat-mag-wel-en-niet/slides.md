@@ -1,5 +1,5 @@
 ---
-theme: ../../../../../slidev-brand/theme
+theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
