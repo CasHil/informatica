@@ -22,7 +22,7 @@ clicks: 1
 
 # Schatting 0,60, beloning 1, stap 0,2. Nieuwe schatting?
 
-Stapgrootte 0,2, zoals in I2.7.
+Stapgrootte 0,2, zoals bij leren door belonen.
 
 <Keuze :opties="['0,80', '0,72', '0,68', '1,00']" :goed="2" />
 
@@ -38,7 +38,7 @@ Brug: "In I2.7 wisten we hoe ver we ernaast zaten: de verrassing. En de stap was
 
 # Vind de laagste fout in de mist
 
-Je ziet de kromme niet. Elke meting geeft de fout bij a en bij a + 0,01.
+Je ziet de kromme niet. a is het getal dat je verandert. Elke meting geeft de fout bij a en bij a + 0,01.
 
 <Mist />
 
@@ -222,6 +222,8 @@ class: code-compact
 ---
 
 # Twee knoppen: één helling per knop
+
+`f` is de fout hier. `h` is een klein stapje.
 
 ```python {all|6-8|9-10}
 a = 0

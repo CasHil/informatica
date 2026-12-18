@@ -44,7 +44,7 @@ Tweede ophaalvraag, mondeling, uit B1.7 (een eerdere unit): "Lineair zoeken kost
 - Gegevens bewaren kan op veel manieren
 - Elke manier past bij andere taken
 - Je vergelijkt ze door stappen te tellen
-- Eerst rij en keten, dan tupel, record, boom
+- Eerst rij en keten, daarna nog drie andere manieren
 
 <!--
 OVERZICHT van de unit (0:02 tot 0:03, binnen de drie minuten van de opening). B2.1 is de eerste les van de unit, dus ik zeg in één minuut wat de unit oplevert en hoe de lessen samenhangen.

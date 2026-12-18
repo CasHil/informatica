@@ -8,7 +8,7 @@ Je mag bij alle opdrachten een rekenmachine gebruiken.
 
 ## Opdracht 1: knopen kleuren
 
-Werk samen met je buur. Twee knopen met een kant ertussen krijgen een andere kleur. Je hebt de kleuren 1, 2 en 3.
+Werk samen met je buur. Twee knopen met een lijn (kant) ertussen krijgen een andere kleur. Je hebt de kleuren 1, 2 en 3.
 
 ![Figuur 1](figuur-1.svg)
 
@@ -46,11 +46,11 @@ De rugzak mag hoogstens 10 kilo wegen.
 
 **b.** Je neemt de tent, het eten, de waterfles en het boek mee. Past dat?
 
-**c.** Hoeveel stappen kost het om één rugzak na te kijken als er 8 voorwerpen zijn? En bij 1000 voorwerpen?
+**c.** Je kijkt één rugzak na door elk voorwerp te bekijken: dat telt als één stap. Hoeveel stappen kost het als er 8 voorwerpen zijn? En bij 1000 voorwerpen?
 
 **d.** Hoe groeit het werk van nakijken met het aantal voorwerpen n?
 
-Een rooster voor zes toetsen. Sam maakt wi, na en sk. Noor maakt wi en ec. Daan maakt na en bi. Yara maakt sk, bi en ec. Lotte maakt bi en in. Finn maakt ec en in.
+Een rooster voor zes toetsen: wi (wiskunde), na (natuurkunde), sk (scheikunde), ec (economie), bi (biologie) en in (informatica). Een leerling kan niet twee toetsen tegelijk maken. Sam maakt wi, na en sk. Noor maakt wi en ec. Daan maakt na en bi. Yara maakt sk, bi en ec. Lotte maakt bi en in. Finn maakt ec en in.
 
 | tijdslot 1 | tijdslot 2 | tijdslot 3 |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ Een rooster voor zes toetsen. Sam maakt wi, na en sk. Noor maakt wi en ec. Daan 
 
 ## Opdracht 6: de tijd meten in Python
 
-Open `rugzak.py` uit de digitale leeromgeving. Het programma probeert alle rugzakken en meet de tijd.
+Je docent geeft je het bestand `rugzak.py`. Open het in je programmeeromgeving. Het programma probeert alle rugzakken en meet de tijd.
 
 **a.** Voorspel eerst: hoeveel rugzakken probeert het programma bij 18 voorwerpen? En hoeveel keer zoveel tijd kosten twee voorwerpen erbij, denk je?
 

@@ -23,7 +23,7 @@ De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste
 
 ## Opdracht 1: welke maatregel, welke laag?
 
-> **Zes maatregelen.** Versleutelen, hash met zout, tweede stap bij het inloggen, updates, firewall, back-up. De laag is de laag van de zwakke plek die de maatregel dichtmaakt. Bij een back-up is het de laag van de kopie.
+> **Zes maatregelen.** Versleutelen, hash met zout, tweede stap bij het inloggen, updates, firewall, back-up. De laag is de laag van de zwakke plek die de maatregel dichtmaakt. Bij een back-up is het de laag van de kopie. Een firewall blokkeert ongewenste pakketjes.
 
 **a.** Vul bij elke bedreiging de maatregel en de laag in.
 
@@ -33,7 +33,7 @@ De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste
 | Een virus versleutelt alle bestanden | | |
 | Water in de serverruimte | | |
 
-**b.** Pak je huiswerk van E2.1 (opdracht 5) erbij. Welk idee van jou past bij een van de zes maatregelen?
+**b.** Pak opdracht 5 van het werkblad van de vorige les erbij. Welk idee van jou past bij een van de zes maatregelen?
 
 ## Opdracht 2: inloggen met een hash (havo)
 
@@ -51,7 +51,7 @@ In de database staat voor Noor de hash `c7052310ddf1`. Drie keer probeert iemand
 
 ## Opdracht 3: hoe lang duurt raden?
 
-Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoord is willekeurig gekozen en de hash heeft geen zout. Je mag een rekenmachine gebruiken.
+Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoord is willekeurig gekozen en de hash heeft geen zout. 26^6 betekent 26 tot de macht 6. Je mag een rekenmachine gebruiken.
 
 | soort | aantal mogelijkheden | tijd om ze allemaal te proberen |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoor
 
 ## Opdracht 4: zes bedreigingen, zes maatregelen
 
-Dit zijn de zes bedreigingen uit E2.1 (opdracht 5).
+Dit zijn de zes bedreigingen uit opdracht 5 van het werkblad van de vorige les.
 
 **a.** Vul de tabel in. Kies de maatregel uit het kader bij opdracht 1; je mag er twee noemen.
 

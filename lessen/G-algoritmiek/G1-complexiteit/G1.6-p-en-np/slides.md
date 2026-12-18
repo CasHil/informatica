@@ -326,7 +326,7 @@ layout: end
 
 # Wat kan een computer eigenlijk?
 
-Volgende les: de Turingmachine
+Volgende les: de Turingmachine, een denkbeeldige rekenmachine
 
 <!--
 AFSLUITING (0:49). Vooruitblik: met P en NP vergelijken we de snelheid van algoritmen. In G2 vragen we wat een computer überhaupt kan. Een belofte voor G2.1 is er niet; het is alleen de rode draad van het thema.

@@ -26,11 +26,11 @@ const regels = computed<Regel[]>(() => {
   const [s1, s2] = props.stukken
   return [
     { soort: 'heen', kop: 'SYN', label: `SYN · mijn startgetal is ${props.clientStart}`, fase: 'handdruk',
-      zin: `De client begint met SYN: "ik wil een verbinding". Hij noemt zijn startgetal, ${props.clientStart}. Daarmee telt hij straks zijn tekens.` },
+      zin: `De klant begint met SYN: "ik wil een verbinding". Hij noemt zijn startgetal, ${props.clientStart}. Daarmee telt hij straks zijn tekens.` },
     { soort: 'terug', kop: 'SYN-ACK', label: `SYN-ACK · mijn startgetal is ${props.serverStart} · ik wacht op ${props.clientStart + 1}`, fase: 'handdruk',
       zin: `De server antwoordt met SYN-ACK: "goed, ik wil ook, en mijn startgetal is ${props.serverStart}". Met "ik wacht op ${props.clientStart + 1}" laat hij weten dat de SYN is aangekomen.` },
     { soort: 'heen', kop: 'ACK', label: `ACK · ik wacht op ${props.serverStart + 1}`, fase: 'handdruk',
-      zin: `De client bevestigt met ACK. Nu weten allebei dat de ander er is en luistert: de verbinding staat. Dit was de handdruk, met drie berichten.` },
+      zin: `De klant bevestigt met ACK. Nu weten allebei dat de ander er is en luistert: de verbinding staat. Dit was de handdruk, met drie berichten.` },
     { soort: 'heen', kop: `${s1}`, label: `gegevens "${s1}" · volgnummer ${begin(0)}`, fase: 'gegevens',
       zin: `Nu gaan de gegevens. Het eerste stuk is "${s1}", ${s1.length} tekens, met volgnummer ${begin(0)}. Aan dat nummer ziet de server waar het stuk in het geheel hoort.` },
     { soort: 'terug', kop: 'ACK', label: `ACK · ik wacht op ${begin(1)}`, fase: 'gegevens',
@@ -38,7 +38,7 @@ const regels = computed<Regel[]>(() => {
     { soort: 'heen', kop: `${s2}`, label: `gegevens "${s2}" · volgnummer ${begin(1)}`, verloren: true, fase: 'gegevens',
       zin: `Het tweede stuk, "${s2}", gaat onderweg verloren (het rode kruis). De server merkt niets, dus hij stuurt ook geen bevestiging.` },
     { soort: 'wacht', kop: 'time-out', label: 'geen ACK · time-out', fase: 'gegevens',
-      zin: `De client wacht op een bevestiging die niet komt. Na een vaste tijd, de time-out, neemt hij aan dat het stuk kwijt is.` },
+      zin: `De klant wacht op een bevestiging die niet komt. Na een vaste tijd, de time-out, neemt hij aan dat het stuk kwijt is.` },
     { soort: 'heen', kop: `${s2}`, label: `gegevens "${s2}" nog eens · volgnummer ${begin(1)}`, fase: 'gegevens',
       zin: `Hij stuurt "${s2}" opnieuw, met hetzelfde volgnummer ${begin(1)}. Zo komt het stuk op dezelfde plek in het geheel.` },
     { soort: 'terug', kop: 'ACK', label: `ACK · ik wacht op ${begin(2)}`, fase: 'gegevens',
@@ -49,7 +49,7 @@ const STAPPEN = 9
 const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 const zichtbaar = computed(() => regels.value.slice(0, stap.value))
 const tekst = computed(() => stap.value === 0
-  ? 'Twee computers willen gegevens uitwisselen. Eerst controleren ze of de ander er is. Dat gebeurt met een handdruk van drie korte berichten. Links de client, dit is jouw computer, rechts de server.'
+  ? 'Twee computers willen gegevens uitwisselen. Eerst controleren ze of de ander er is. Dat gebeurt met een handdruk van drie korte berichten. Links de klant, dit is jouw computer, rechts de server.'
   : regels.value[stap.value - 1].zin)
 
 // Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium,
@@ -66,7 +66,7 @@ const y = (i: number) => Y0.value + i * RIJ.value
 const H = computed(() => Y0.value + 9 * RIJ.value + 6)
 const regelsVan = (r: Regel) => {
   const d = r.label.split(' · ')
-  if (r.soort === 'wacht') d[d.length - 1] += ': de client wacht'
+  if (r.soort === 'wacht') d[d.length - 1] += ': de klant wacht'
   return d
 }
 const verloren = (r: Regel) => !!r.verloren
@@ -78,12 +78,12 @@ const bandGegAan = computed(() => stap.value >= 4)
 
 <template>
   <div class="hd">
-    <svg :viewBox="`0 0 ${W} ${H}`" class="hd-svg" role="img" aria-label="Tijdlijn van de berichten tussen client en server">
+    <svg :viewBox="`0 0 ${W} ${H}`" class="hd-svg" role="img" aria-label="Tijdlijn van de berichten tussen klant en server">
       <rect v-if="bandHandAan" x="6" :y="y(0) - OP" :width="W - 12" :height="3 * RIJ" rx="10" class="hd-band is-hand" />
       <rect v-if="bandGegAan" x="6" :y="y(3) - OP" :width="W - 12" :height="6 * RIJ" rx="10" class="hd-band is-geg" />
       <text v-if="bandHandAan" x="16" :y="smal ? y(0) - OP + 18 : y(0) - 4" class="hd-fase">Handdruk</text>
       <text v-if="bandGegAan" x="16" :y="smal ? y(3) - OP + 18 : y(3) - 4" class="hd-fase">Gegevens</text>
-      <text :x="LX" y="22" text-anchor="middle" class="hd-naam">Client</text>
+      <text :x="LX" y="22" text-anchor="middle" class="hd-naam">Klant</text>
       <text :x="RX" y="22" text-anchor="middle" class="hd-naam">Server</text>
       <line :x1="LX" y1="30" :x2="LX" :y2="H" class="hd-lijn" />
       <line :x1="RX" y1="30" :x2="RX" :y2="H" class="hd-lijn" />
@@ -102,7 +102,7 @@ const bandGegAan = computed(() => stap.value >= 4)
         </template>
         <template v-else>
           <rect :x="LX - 8" :y="y(i) - 20" width="16" :height="smal ? 44 : 34" rx="6" class="hd-wacht" />
-          <text v-if="!smal" :x="LX + 20" :y="y(i) + 4" class="hd-label is-wacht">{{ r.label }}: de client wacht</text>
+          <text v-if="!smal" :x="LX + 20" :y="y(i) + 4" class="hd-label is-wacht">{{ r.label }}: de klant wacht</text>
           <text v-else :x="LX + 20" :y="y(i) - 6" class="hd-label is-wacht">
             <tspan v-for="(l, k) in regelsVan(r)" :key="k" :x="LX + 20" :dy="k === 0 ? 0 : 19">{{ l }}</tspan>
           </text>

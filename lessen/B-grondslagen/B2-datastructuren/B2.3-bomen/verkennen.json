@@ -15,7 +15,7 @@
         "uitleg": "Eén getal bekijken en vergelijken met het getal dat je zoekt."
       }
     ],
-    "intro": "Bij **binair zoeken** in `3 7 11 14 19 23 28` kijk je steeds naar het middelste getal en ga je verder in de linker- of rechterhelft. Teken je alle plekken waar je kunt kijken, dan krijg je een **boom**. Elke klik op **Volgende** laat één laag zien; daarna zoek je een getal.",
+    "intro": "Bij **binair zoeken** in `3 7 11 14 19 23 28` kijk je steeds naar het middelste getal en ga je verder in de linker- of rechterhelft. Teken je alle plekken waar je kunt kijken, dan krijg je een **boom**. Elke klik op **Volgende** laat één niveau zien; daarna zoek je een getal.",
     "instellingen": {
       "zoek": {
         "label": "Wat je zoekt",
@@ -226,7 +226,7 @@
     "onderschriften": [
       "Drie manieren om 1023 getallen te bewaren, twee taken: zoeken en invoegen. De vakjes zijn nog verborgen.",
       "Zoeken in een gesorteerde lijst: 10 stappen. Met binair zoeken valt de helft af, en 1023 halveren is na tien keer klaar.",
-      "Zoeken in een boom in balans: ook 10 stappen. De boom heeft tien lagen en bij elke knoop valt de helft af.",
+      "Zoeken in een boom in balans: ook 10 stappen. De boom heeft tien niveaus en bij elke knoop valt de helft af.",
       "Zoeken in een scheve boom: 1023 stappen. De boom is een lange rij en je loopt langs elke knoop.",
       "Invoegen in een gesorteerde lijst: 1034 stappen. Eerst 10 stappen zoeken, dan 1023 getallen laten opschuiven en 1 neerzetten.",
       "Invoegen in een boom in balans: 11 stappen. Tien knopen bekijken en een nieuwe knoop maken. Er schuift niets op.",

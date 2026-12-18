@@ -24,7 +24,7 @@ clicks: 1
 
 # Een knop wijst naar niets. Hoe heet dat?
 
-Uit UX2.3. Schrijf de letter op je wisbordje.
+Dit hadden we vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een onbereikbaar scherm', 'Een toestand', 'Een doodlopende knop', 'Een persona']" :goed="2" />
 
@@ -179,7 +179,7 @@ Rooster: bouwen 11 minuten, testen 9, bijsturen 8. Ik zeg de overgangen hardop e
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Havo: minstens vijf schermen, vwo: zes. Klaar? Check of je meetteken telbaar is.
+Havo: minstens vijf schermen, vwo: zes. Klaar? Check of je meetteken te tellen is.
 
 </div>
 

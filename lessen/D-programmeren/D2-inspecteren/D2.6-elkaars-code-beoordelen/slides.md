@@ -23,7 +23,7 @@ clicks: 1
 
 # Welke melding helpt de makers het best?
 
-Denk aan de testronde van D1.24. Schrijf de letter op je wisbordje.
+Denk aan de testronde in het practicum. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Je programma doet het niet', 'Ik typte p en Noor. Ik verwachtte 2. Ik kreeg 0.', 'Regel 8 is fout', 'Het werkt bijna goed']" :goed="1" />
 

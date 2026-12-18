@@ -22,7 +22,7 @@ clicks: 1
 
 # Welke laag zet Aan en Van op het pakketje?
 
-Uit E1.6. Schrijf de letter op je wisbordje.
+Dit ken je uit de kernlessen over netwerken. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Verbinding', 'Internet', 'Transport', 'Toepassing']" :goed="1" />
 

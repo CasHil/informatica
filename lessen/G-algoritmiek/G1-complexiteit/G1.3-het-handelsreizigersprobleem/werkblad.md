@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 Je mag bij alle opdrachten een rekenmachine gebruiken.
 
-> **Wat je nodig hebt.** Een **rondreis** gaat langs alle steden en weer terug naar de stad waar je begon. Bij n steden zijn er **(n − 1)! / 2** rondreizen. Daarin is n! = n · (n − 1) · … · 2 · 1. Een computer bekijkt 10⁹ rondreizen per seconde. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen.
+> **Wat je nodig hebt.** Een **rondreis** gaat langs alle steden en weer terug naar de stad waar je begon. Bij n steden zijn er **(n − 1)! / 2** rondreizen. Hierin is n! (spreek uit: n faculteit) het product n · (n − 1) · … · 2 · 1. Een computer bekijkt 10⁹ rondreizen per seconde. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen.
 
 ## Opdracht 0: de kortste rondreis
 
@@ -77,7 +77,7 @@ Hulp: 18! = 6 402 373 705 728 000, 19! = 121 645 100 408 832 000, 20! = 2 432 90
 
 **a.** Een computer die 1000 keer sneller is, bekijkt 8,64 · 10¹⁶ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar? Hoeveel steden is dat meer dan in opdracht 2b?
 
-**b.** In G1.1 gaf een computer die 1000 keer sneller is bij 2ⁿ er 10 bij n bij. Hier zijn het er minder. Leg uit waarom. Vergelijk hoeveel keer zoveel werk één stad erbij kost (bij 20 steden) met één n erbij bij 2ⁿ.
+**b.** In de vorige lessen zag je dat een computer die 1000 keer sneller is, bij 2ⁿ er maar 10 bij n bij geeft. Hier zijn het er minder. Leg uit waarom. Vergelijk hoeveel keer zoveel werk één stad erbij kost (bij 20 steden) met één n erbij bij 2ⁿ.
 
 **c.** Een computer is een miljoen keer sneller: 8,64 · 10¹⁹ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar?
 
@@ -105,7 +105,7 @@ Er bestaat een methode die ongeveer n² · 2ⁿ stappen kost, in plaats van (n �
 
 ## Opdracht 6: alle rondreizen proberen in Python
 
-Open `rondreis.py`. Het programma probeert alle volgordes van n steden met stad 0 als start, en meet hoe lang dat duurt. `permutations` geeft alle volgordes van een rij. Per n print het n, het aantal geprobeerde volgordes, de kortste lengte en de seconden.
+Je docent geeft je het bestand `rondreis.py`. Open het in je programmeeromgeving. Het programma probeert alle volgordes van n steden met stad 0 als start, en meet hoe lang dat duurt. `permutations` geeft alle volgordes van een rij. Per n print het n, het aantal geprobeerde volgordes, de kortste lengte en de seconden.
 
 **a.** Hoeveel volgordes probeert het programma bij n = 10? En hoeveel keer zo lang duurt n = 10 als n = 9, denk je?
 

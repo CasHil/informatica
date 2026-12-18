@@ -30,7 +30,7 @@ Dezelfde geluidsgolf is drie keer gemeten, elke keer met een andere tussentijd. 
 
 **b.** Wat weet je niet over de golf tussen twee metingen?
 
-**c.** Eén golf is hier 8 tijdstappen lang. Hoeveel metingen per golf heb je minstens nodig om de golf nog te herkennen?
+**c.** Eén golf is hier 8 stappen lang. Hoeveel metingen per golf heb je minstens nodig om de golf nog te herkennen?
 
 ## Opdracht 2: samples en bytes uitrekenen
 
@@ -62,7 +62,7 @@ Dezelfde geluidsgolf is drie keer gemeten, elke keer met een andere tussentijd. 
 
 ## Opdracht 4: hoe groot is geluid?
 
-Reken zonder compressie, met de regel van opdracht 2. 1 MB is 1 000 000 bytes en 1 GB is 1 000 000 000 bytes.
+Reken met de regel van opdracht 2. Hz is samples per seconde. 1 MB is 1 000 000 bytes en 1 GB is 1 000 000 000 bytes.
 
 **a.** (havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes is dat?
 
@@ -76,7 +76,7 @@ Reken zonder compressie, met de regel van opdracht 2. 1 MB is 1 000 000 bytes en
 
 ## Opdracht 5: hoe vaak moet je meten?
 
-Je moet meer dan twee keer zo vaak per seconde meten als de hoogste toon, in hertz.
+De frequentie van een toon is het aantal trillingen per seconde, in hertz (Hz). Je moet meer dan twee keer zo vaak per seconde meten als de hoogste frequentie.
 
 **a.** (havo) Een toon heeft een frequentie van 500 Hz. Hoe vaak per seconde moet je minstens meten?
 
@@ -92,7 +92,7 @@ Je moet meer dan twee keer zo vaak per seconde meten als de hoogste toon, in her
 
 ## Opdracht 6: controleer met Python
 
-**a.** Voorspel wat dit programma print. Draai het daarna.
+**a.** Voorspel wat dit programma print. Draai het daarna. (`math.sin` geeft een golf die op en neer gaat. De rest van die regel hoef je niet te snappen.)
 
 ```python
 import math

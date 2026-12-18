@@ -2,7 +2,7 @@
 
 Naam: ______________________  Klas: __________  Spoor van mijn meetkaart: A rondreis / B rugzak
 
-Je schrijft een advies aan drie mensen: Yara, Sam en Noor. Schrijf je antwoorden op dit werkblad; je levert het aan het eind in. Je meetkaart van G2.4 heb je erbij, en een rekenmachine mag. Je schrijft je **eigen** advies, ook als je het practicum samen deed.
+Je schrijft een advies aan drie mensen: Yara, Sam en Noor. Schrijf je antwoorden op dit werkblad; je levert het aan het eind in. Je meetkaart van het practicum heb je erbij, en een rekenmachine mag. Je schrijft je **eigen** advies, ook als je het practicum samen deed.
 
 | Mijlpaal | Wat | Wie tekent | Handtekening |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Je hebt 25 minuten. Begin na 4 minuten aan casus 2, na 14 minuten aan casus 3 en
 | | |
 | --- | --- |
 | Een jaar | ongeveer 31 500 000 seconden (3 × 10⁷) |
-| Stappen per seconde | 10⁹ (de afspraak uit G1) |
+| Stappen per seconde | 10⁹ (zoveel stappen per seconde nemen we aan, zoals in de lessen over haalbaar) |
 | 9! = 9 × 8 × ... × 1 | 362 880 |
 | 19! | ongeveer 1,2 × 10¹⁷ (121 645 100 408 832 000) |
 | 2¹⁰ | 1 024 |
@@ -97,7 +97,7 @@ Mijlpaal 4: de docent stelt je een vraag. Schrijf de vraag op: .................
 
 ### Een snellere computer (vwo)
 
-**e.** Sam krijgt een computer die 1000 keer zo snel is. Reken uit hoeveel adressen of pakketten extra hij dan aankan in dezelfde tijd. Je deed dit in G2.4, stap 2f.
+**e.** Sam krijgt een computer die 1000 keer zo snel is. Reken uit hoeveel adressen of pakketten extra hij dan aankan in dezelfde tijd. Je deed dit in het practicum, stap 2f.
 
 ............................................................................................
 
@@ -119,7 +119,7 @@ Noor beheert de computers op school en wil een app die van elk programma dat een
 
 ............................................................................................
 
-**b.** Leg uit waarom, zodat Noor het begrijpt. Gebruik de woorden uit G2.3: stopprobleem, onberekenbaar en tegenspraak.
+**b.** Leg uit waarom, zodat Noor het begrijpt. Gebruik de woorden van de les over het stopprobleem: stopprobleem, onberekenbaar en tegenspraak.
 
 ............................................................................................
 
@@ -135,7 +135,7 @@ Noor beheert de computers op school en wil een app die van elk programma dat een
 
 ### Het bewijs (vwo)
 
-**e.** Leg in vier of vijf zinnen de gedachte van het bewijs uit. Hulp: stel dat de app bestaat. Maak een programma (in G2.3: `dwars`) dat de app op zichzelf laat kijken en dan het tegenovergestelde doet. Zegt de app dat het stopt, dan blijft het eeuwig doorgaan; zegt de app dat het blijft doorgaan, dan stopt het. Wat gaat er mis?
+**e.** Leg in vier of vijf zinnen de gedachte van het bewijs uit. Hulp: stel dat de app bestaat. Maak een programma (bij het stopprobleem heette dat `dwars`) dat de app op zichzelf laat kijken en dan het tegenovergestelde doet. Zegt de app dat het stopt, dan blijft het eeuwig doorgaan; zegt de app dat het blijft doorgaan, dan stopt het. Wat gaat er mis?
 
 ............................................................................................
 
@@ -164,7 +164,7 @@ Wat deed ik zelf? ..............................................................
 
 Hulp of bronnen (wie, wat, waarvoor): ...............................................................
 
-Afspraak, net als bij het practicum en bij het eigen programma: ik kan elke regel van mijn advies uitleggen, en ik zeg erbij waar een getal vandaan komt. Wat ik niet kan uitleggen, telt niet mee.
+Afspraak, net als bij het practicum: ik kan elke regel van mijn advies uitleggen, en ik zeg erbij waar een getal vandaan komt. Wat ik niet kan uitleggen, telt niet mee.
 
 ## Hoe wordt dit beoordeeld?
 

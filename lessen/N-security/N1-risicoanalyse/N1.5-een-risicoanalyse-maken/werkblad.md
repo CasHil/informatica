@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Zwemclub De Dolfijn heeft 120 leden (veel kinderen), een penningmeester, zes trainers en een jaarbudget van 10.000 euro.
+Zwemclub De Dolfijn heeft 120 leden (veel kinderen), een penningmeester, zes trainers en een jaarbudget van 10.000 euro. Een zorg is iets wat mis kan gaan.
 
 > **Zo geef je een zorg een score.** Geef elke zorg twee cijfers: kans (hoe vaak?) en gevolg (hoe erg?).
 >
@@ -76,7 +76,7 @@ Reden: ........................................................................
 
 ## Opdracht 4: wat doe je met een risico?
 
-Je hebt vier keuzes: **verkleinen** (een maatregel nemen), **vermijden** (stoppen met wat het risico geeft), **overdragen** (een verzekering of een dienst) of **accepteren** (bewust niets doen). Maatregelen uit eerdere lessen mag je gebruiken: hash, tweede stap, back-up, versleuteling, vierogenprincipe, stop-controleer-meld.
+Je hebt vier keuzes: **verkleinen** (een maatregel nemen), **vermijden** (stoppen met wat het risico geeft), **overdragen** (een verzekering of een dienst) of **accepteren** (bewust niets doen). Maatregelen uit eerdere lessen mag je gebruiken: hash, tweede stap, back-up, versleuteling, vierogenprincipe (een tweede persoon kijkt mee), stop-controleer-meld.
 
 **a.** Kies bij elke zorg één van de vier keuzes, met een reden. Noem bij verkleinen ook de maatregel.
 

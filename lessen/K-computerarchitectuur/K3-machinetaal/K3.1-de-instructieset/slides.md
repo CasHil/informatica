@@ -9,7 +9,7 @@ layout: cover
 
 # De instructieset
 
-Wat een processor kan
+De instructieset: alle instructies die een processor kent
 
 <!--
 Les K3.1. Vorige les: K2.4 (van optelsom tot rekeneenheid). Volgende les: K3.2 (programmeren in machinetaal).
@@ -40,7 +40,7 @@ Als brug zeg ik: "Deze machine kan dus zes dingen. Vandaag vragen we: wat kan ee
 clicks: 4
 ---
 
-# Dit leer je in K3
+# Dit leer je in de komende lessen
 
 <Stagger :at="1">
 
@@ -59,7 +59,7 @@ Ik klik één keer per punt. Daarna ga ik meteen door naar het programma uit E1.
 
 ---
 
-# Dit programma ken je uit E1.3
+# Dit programma ken je van de machine met A en teller
 
 <Machine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" />
 
@@ -118,7 +118,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Omzetten: instructie naar getal en terug
-- Bouwen: 5 × x zonder MAAL
+- Bouwen: 5 × x zonder vermenigvuldigen
 - Uitvoeren: A en geheugen opschrijven
 
 </Stagger>
@@ -251,7 +251,7 @@ Heeft minder dan 80% het goed, dan doe ik de drie stappen per instructie nog een
 clicks: 6
 ---
 
-# Er is geen MAAL. Hoe maak je 3 keer x?
+# Er is geen maal-instructie. Hoe maak je 3 keer x?
 
 <Machine :programma="['LAAD 10', 'TEL 10', 'TEL 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 10: 4 }" />
 
@@ -267,7 +267,7 @@ Nog niet vandaag: lussen en voorwaarden.
 clicks: 1
 ---
 
-# 5 keer x, zonder MAAL. Hoeveel keer TEL?
+# 5 keer x, zonder vermenigvuldigen. Hoeveel keer TEL?
 
 <Keuze :opties="['4', '5', '3', '6']" :goed="0" />
 
@@ -328,7 +328,7 @@ Huiswerk: wat niet af is, ongeveer 10 minuten.
 # Wat neem je mee uit deze les?
 
 1. Zet om: AFTREK #3 en 207
-2. Maak 4 keer x zonder MAAL (x in cel 12, antwoord in cel 13)
+2. Maak 4 keer x zonder te vermenigvuldigen (x in cel 12, antwoord in cel 13)
 3. Cel 0 tot 3: 609, 703, 410, 0. Wat staat in cel 10?
 4. Wat snap je nog niet helemaal?
 

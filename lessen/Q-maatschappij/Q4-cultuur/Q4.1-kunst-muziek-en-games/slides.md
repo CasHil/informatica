@@ -23,7 +23,7 @@ clicks: 1
 
 # Waar stuurt een gratis app vaak op?
 
-Uit F2.2. Schrijf de letter op je wisbordje.
+Uit de les over aandacht en sociale media. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Het aantal vrienden', 'De kijktijd', 'Het aantal foto’s', 'De snelheid van de app']" :goed="1" />
 
@@ -287,7 +287,7 @@ Havo: drie invalshoeken. Vwo: vier.
 | a | Aanbevelingen maken onze smaak armer | cultuur, privacy |
 | b | Apps horen standaard niets te delen | privacy, recht |
 | c | AI-beelden schaden kunstenaars meer dan ze helpen | cultuur, recht |
-| d | Loot boxes moeten voor jongeren onder 18 verboden zijn | recht, cultuur |
+| d | Loot boxes (betaalde verrassingskisten in games) moeten voor jongeren onder 18 verboden zijn | recht, cultuur |
 | e | Scholen mogen gezichtsherkenning gebruiken | privacy, recht |
 | f | Streamingdiensten moeten kleine artiesten meer betalen | cultuur, maatschappij |
 

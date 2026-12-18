@@ -122,6 +122,8 @@ In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en
 
 Een bibliotheek wil bewaren: van elk boek de titel en de schrijver, van elk lid de naam en de woonplaats, en wie welk boek op welke datum heeft geleend.
 
+> **Zo werkt het.** Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding.
+
 **a.** Welke tabellen maak je? Geef elke tabel een naam en schrijf de kolommen op.
 
 **b.** Kies bij elke tabel een primaire sleutel. Zet die als eerste kolom.
@@ -142,7 +144,7 @@ Gebruik je ontwerp van opdracht 4.
 
 ## Opdracht 6: opzoeken met Python (extra)
 
-Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel("cijfers")` krijg je de tabel als lijst van dictionaries.
+Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map als je programma. Met `lees_tabel("cijfers")` krijg je de tabel als lijst van dictionaries.
 
 ```python
 from schooldata import lees_tabel

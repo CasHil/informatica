@@ -14,7 +14,7 @@
     "stappen": 5,
     "stappenMax": 7,
     "onderschriften": [
-      "Vijf steden: A en vier andere. Je begint in A. Elk lege vakje is een plek in de rondreis. Hoeveel keuzes heb je voor de eerste stad na A?",
+      "Vijf steden: A en vier andere. Je begint in A. Elk leeg vakje is een plek in de rondreis. Hoeveel keuzes heb je voor de eerste stad na A?",
       "Eerste plek na A: 4 keuzes, namelijk B, C, D of E. Totaal tot nu toe: 4.",
       "Tweede plek: 3 keuzes, want de stad van net kan niet meer. Je vermenigvuldigt: 4 · 3 = 12.",
       "Derde plek: 2 keuzes. 4 · 3 · 2 = 24.",

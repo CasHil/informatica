@@ -35,7 +35,7 @@ Daarna zeg ik: "Vorige les tekenden we het model. Een database kent geen kaders 
 
 # Smash in de database: waar bewaar je wat?
 
-Werkblad opdracht 1. Jullie hebben de kaartjes van lid, team en toernooi.
+Werkblad opdracht 1. Je kent lid, team en toernooi uit de vorige les.
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1, alleen of in tweetallen, vier minuten. Op het werkblad staan drie tabellen: leden (lid_id, naam), teams (team_id, naam) en toernooien (toernooi_id, naam).
@@ -307,7 +307,7 @@ clicks: 1
 
 # Jij doet: welke tabellen heeft De Leeshoek?
 
-Afdeling 1 bevat N Boek. Boek N en Lid N.
+Een afdeling bevat meerdere boeken. Een boek wordt door meerdere leden geleend, en een lid leent meerdere boeken.
 
 <Keuze :opties="['leden, boeken (afdeling_id), afdelingen, uitleningen (lid_id, boek_id)', 'leden, boeken, afdelingen (boek_id), uitleningen (lid_id, boek_id)', 'leden, boeken (afdeling_id, lid_id), afdelingen', 'leden, boeken, afdelingen']" :goed="0" />
 
@@ -344,7 +344,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Da
 2. Leerling en vak: welke tabellen?
 3. Wat snap je nog niet helemaal?
 
-De vragen staan op je werkblad.
+Je krijgt de vragen op een briefje.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.

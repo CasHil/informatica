@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Ontdekken: speel het kanaalspel
 
-Begin pas als je docent het zegt. Jullie zijn met z'n drieën: zender (Z), kanaal (K) en ontvanger (O). K kijkt bij elk strookje naar het volgende getal op de kanaalkaart. Bij 1 of 2 raakt het strookje kwijt, anders geeft K het door.
+Begin pas als je docent het zegt. Jullie zijn met z'n drieën: zender (Z), kanaal (K) en ontvanger (O). K kijkt bij elk strookje naar het volgende getal op de kanaalkaart (die krijg je van je docent). Bij 1 of 2 raakt het strookje kwijt, anders geeft K het door.
 
 **Ronde 1.** Alleen Z stuurt. O schrijft elke letter die aankomt bij het goede nummer.
 
@@ -28,7 +28,7 @@ Hoeveel strookjes stuurde Z in totaal? ........
 
 ## Opdracht 1: Tel de stukken in een verhaal met verlies
 
-Een zender stuurt een woord in vier stukken.
+Een zender stuurt een woord in vier stukken. Een time-out is de tijd die de zender wacht op een bevestiging. Komt die niet, dan stuurt hij het stuk opnieuw.
 
 | stap | wat er gebeurt |
 | --- | --- |

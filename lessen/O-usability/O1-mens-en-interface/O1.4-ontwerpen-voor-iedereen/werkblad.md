@@ -27,7 +27,7 @@ Vul de tabel in. Schrijf bij elk geval één groep en één aanpassing.
 | 5 | donkergroen #3F6A4B op crème #F5EFE0 | 5,42 : 1 | ja / nee | ja / nee |
 | 6 | zonnebloemgeel #F2B705 op wit | 1,82 : 1 | ja / nee | ja / nee |
 
-**b.** Welke rij is het verraderlijkst? Je ziet het niet, maar het getal laat het wel zien. Leg het uit in één zin.
+**b.** Welke rij ziet er goed leesbaar uit, maar haalt de grens voor gewone tekst net niet? Je ziet het niet, maar het getal laat het wel zien. Leg het uit in één zin.
 
 ...............................................................................................
 
@@ -65,13 +65,13 @@ Vul de tabel in. Schrijf bij elk geval één groep en één aanpassing.
 
 Het aanmeldscherm van een schoolapp heeft vijf problemen:
 
-1. Het veld "Gebruikersnaam" heeft een hint in lichtgrijs (#BBBBBB) op wit.
+1. Het veld "Gebruikersnaam" heeft voorbeeldtekst in lichtgrijs (#BBBBBB) op wit.
 2. Bij een verkeerd wachtwoord wordt het veld rood. Verder gebeurt er niets.
 3. De knop "Inloggen" is 14 px hoog en staat in de hoek.
 4. De uitleg is een video zonder ondertitels.
 5. Een kaartje laat met een groene of rode cirkel zien of je bent aangemeld.
 
-Vul de tabel in voor minstens drie problemen (vwo: minstens vier). In de laatste kolom schrijf je wie er nog meer last van heeft, bijvoorbeeld door de plek waar die is of iets wat even duurt.
+Vul de tabel in voor minstens drie problemen (vwo: minstens vier). In de laatste kolom schrijf je wie de aanpassing ook helpt, bijvoorbeeld iemand die in de zon zit of haast heeft.
 
 | nr | groep | aanpassing | wie helpt het ook? |
 | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ def haalt_aa(tekst, achtergrond, groot=False):
 
 Lees dit fragment.
 
-> Overheidsorganisaties in Nederland moeten hun websites en mobiele apps toegankelijk maken. Dat staat in het Besluit digitale toegankelijkheid overheid (eerst het Tijdelijk besluit, Staatsblad 2018, 141). Het besluit verwijst naar een Europese norm, EN 301 549, die voor het web op de WCAG leunt. Nieuwe websites vanaf 23 september 2018 moesten voor 23 september 2019 voldoen, bestaande websites voor 23 september 2020 en mobiele apps voor 23 juni 2021.
+> Overheidsorganisaties in Nederland moeten hun websites en mobiele apps toegankelijk maken. Dat staat in het Besluit digitale toegankelijkheid overheid (eerst het Tijdelijk besluit, Staatsblad 2018, 141). Het besluit verwijst naar een Europese norm, EN 301 549, die voor het web gebruikmaakt van de WCAG (internationale regels voor toegankelijke websites). Nieuwe websites vanaf 23 september 2018 moesten voor 23 september 2019 voldoen, bestaande websites voor 23 september 2020 en mobiele apps voor 23 juni 2021.
 
 **a.** Voor wie geldt dit besluit? Geldt het ook voor je favoriete webwinkel?
 

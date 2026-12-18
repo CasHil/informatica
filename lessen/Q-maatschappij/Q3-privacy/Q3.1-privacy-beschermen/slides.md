@@ -22,7 +22,7 @@ clicks: 1
 
 # Waarom vind je iemand in een lijst zonder namen?
 
-Uit F3.1. Schrijf de letter op je wisbordje.
+Dit ken je van herleidbare gegevens. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['De gegevens samen passen bij één persoon', 'De computer raadt de namen', 'Er staat altijd een verborgen naam', 'Dat kan niet: zonder naam is het anoniem']" :goed="0" />
 
@@ -115,7 +115,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Indelen: techniek, wet of gedrag, met reden
-- Tellen: k, en wat grover maken kost
+- Tellen: k, de kleinste groep, en de kosten
 - Benoemen: wat een maatregel openlaat
 
 </Stagger>
@@ -263,7 +263,7 @@ clicks: 3
 <div class="ga">
 <div class="ga-kop"><span>Soort</span><span>Houdt tegen</span><span>Het gat</span></div>
 <div v-click="1" class="ga-rij"><b>Techniek</b><span>iemand vindt jouw rij</span><span>een hele groep heeft dezelfde bijzonderheid</span></div>
-<div v-click="2" class="ga-rij"><b>Wet</b><span>meer bewaren dan nodig</span><span>werkt alleen met naleving en toezicht</span></div>
+<div v-click="2" class="ga-rij"><b>Wet</b><span>meer bewaren dan nodig</span><span>werkt alleen als de club zich eraan houdt en iemand controleert</span></div>
 <div v-click="3" class="ga-rij"><b>Gedrag</b><span>jij deelt minder</span><span>beschermt alleen wie meedoet</span></div>
 </div>
 
@@ -352,7 +352,7 @@ Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgen
 
 # Wat neem je mee uit deze les?
 
-1. Soort maatregel: geen lijst in de groepsapp
+1. Welke soort maatregel is: geen lijst in de groepsapp zetten?
 2. Wat betekent k = 3? En wat kost het?
 3. Een maatregel en zijn gat
 4. Wat snap je nog niet?

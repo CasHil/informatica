@@ -270,7 +270,7 @@ In 16 minuten haalt de klas niveau 1, niveau 2 en het begin van niveau 3. Wat ni
 # Laat zien wat je meeneemt
 
 1. Maak "Welke film is het beste?" precies
-2. Welke tabellen: woonplaatsen bij Zilveren Maan?
+2. Welke tabellen: woonplaatsen van de klanten bij de film Zilveren Maan?
 3. Je telt 2000, er zijn 1814. Wat nu?
 4. Wat snap je nog niet helemaal?
 

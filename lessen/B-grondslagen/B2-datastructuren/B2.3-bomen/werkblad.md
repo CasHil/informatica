@@ -55,7 +55,7 @@ Dit is de boom van opdracht 1:
 | 31 | | |
 | 1023 | | |
 
-**d.** Bij 15 getallen hoort 4. Waar zag je die twee getallen eerder?
+**d.** Bij 15 getallen hoort 4. Waar zag je die twee getallen eerder in deze les?
 
 ## Opdracht 3: voeg getallen in
 
@@ -88,11 +88,11 @@ Dit is de boom van opdracht 1:
 | 7e getal | | |
 | samen | | |
 
-**d.** Aan welke structuur uit B2.1 doet de boom van a je denken?
+**d.** Aan welke structuur uit de les over rij en keten doet de boom van a je denken?
 
 **e.** In welke volgorde moet je de zeven getallen invoegen zodat de boom in balans is?
 
-**f.** Welke regel van binair zoeken (B1.3) herken je in die volgorde?
+**f.** Welke regel van binair zoeken herken je in die volgorde?
 
 ## Opdracht 5: kies een lijst of een boom
 
@@ -103,7 +103,7 @@ Dit is de boom van opdracht 1:
 | zoeken | | | |
 | invoegen | | | |
 
-Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken, B1.3) en dan opschuiven zoals in B2.1: in het ergste geval n opschuiven en één neerzetten.
+Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken) en dan opschuiven zoals bij de rij in de les over rij en keten: in het ergste geval n opschuiven en één neerzetten.
 
 **b.** Kies per situatie een gesorteerde lijst of een boom in balans. Leg je keuze uit met stappen.
 
@@ -176,7 +176,7 @@ def invoegen(boom, getal):
 
 ## Opdracht 7: bereken de diepte (vwo, extra)
 
-Je hebt een computer nodig en je kent recursie uit D1.28.
+Je hebt een computer nodig en je kent recursie uit de les over recursie.
 
 ```python
 def diepte(knoop):

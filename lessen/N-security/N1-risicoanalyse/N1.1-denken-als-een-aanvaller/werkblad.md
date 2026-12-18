@@ -71,7 +71,7 @@ Leerlingen bestellen een broodje in de app en betalen met hun saldo. Bij de kass
 
 ## Opdracht 3: het oppervlak tellen en verkleinen (havo)
 
-De kantine als lijst van dictionaries. Elk onderdeel heeft een naam en een lijst ingangen.
+De kantine als lijst van dictionaries. Elk onderdeel heeft een naam en een lijst ingangen (een ingang is een plek waar iets binnenkomt, zoals een knop).
 
 ```python
 kantine = [

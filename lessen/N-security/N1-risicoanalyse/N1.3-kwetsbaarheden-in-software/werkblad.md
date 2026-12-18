@@ -64,7 +64,7 @@ def korting(prijs, percentage):
 | `korting(-40, 25)` | | |
 | `korting("40", 25)` | | |
 
-**b.** Vul de ontbrekende regel in.
+**b.** Vul de ontbrekende voorwaarde in, zodat een percentage buiten 0 tot 100 wordt afgewezen.
 
 ```python
 def korting_veilig(prijs, percentage):
@@ -105,7 +105,7 @@ def naam_is_geldig(naam):
 
 **a.** Vul de tabel met de hand in: wat geeft `naam_is_geldig(...)`?
 
-| Invoer | `True` of `False`? | Welke regel beslist? |
+| Invoer | `True` of `False`? | Welke regel van de functie beslist? |
 | --- | --- | --- |
 | `"Sam"` | | |
 | `""` | | |
@@ -138,7 +138,7 @@ def bestel_veilig(aantal):
 
 **b.** De kantine staat nu hoogstens 4 broodjes per bestelling toe. Pas de grens en de melding aan. Wat geeft `bestel_veilig(5)` nu? ........
 
-**c.** Schrijf vier `assert`-tests voor je nieuwe functie, zoals in D2.3: een gewoon geval, de randen 4 en 5, en een ongeldig geval. Alle vier moeten slagen. ........
+**c.** Schrijf vier `assert`-tests voor je nieuwe functie, een gewoon geval, de randen 4 en 5, en een ongeldig geval. Alle vier moeten slagen. ........
 
 **d.** De kantine verhoogt de grens naar 6. Welke van je vier tests moet je veranderen, en waarom? ........
 
@@ -158,7 +158,7 @@ def bestel_veilig(aantal):
 
 Gebruik alleen je eigen code, nooit die van een ander.
 
-**a.** Kies een programma dat je zelf schreef, bijvoorbeeld uit D1.22 tot en met D1.25. Beantwoord de drie vragen uit het kader. ........
+**a.** Kies een programma dat je zelf schreef, bijvoorbeeld uit het practicum eigen programma. Beantwoord de drie vragen uit het kader. ........
 
 **b.** Schrijf drie ongeldige testgevallen op, voer ze uit en repareer wat breekt. ........
 
@@ -168,6 +168,6 @@ Gebruik alleen je eigen code, nooit die van een ander.
 
 Naam: ............................................
 
-1. Welke invoer breekt `def half(x): return 100 / x`, en wat raakt dat?
+1. Welke invoer breekt `def half(x): return 100 / x`, en welke eigenschap (geheim, kloppend of bereikbaar) raakt dat?
 2. Wat is injectie, in één zin?
 3. Wat snap je nog niet helemaal?

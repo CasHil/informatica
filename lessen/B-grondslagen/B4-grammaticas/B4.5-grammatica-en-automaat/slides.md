@@ -153,6 +153,8 @@ clicks: 4
 
 <Nesten :n="3" />
 
+<p class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: de stukken zitten in elkaar. Dat heet nesten.</p>
+
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Eén nieuw idee: een regel waarbij de nonterminal in het midden staat. We leiden aaabbb af. Eerst vraag ik: "Wat denk je dat er bij een regel met S in het midden gebeurt?" Dan klik ik.
 Klik 0: "We beginnen met het startsymbool S."
@@ -209,7 +211,7 @@ clicks: 3
 </div>
 </div>
 
-<p v-click="3" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Een compiler gebruikt allebei.</p>
+<p v-click="3" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Een compiler, het programma dat code voor de computer vertaalt, gebruikt allebei.</p>
 
 <!--
 UITLEG stap 3 (0:25 tot 0:29). Eén nieuw idee: welke beschrijving past bij welke taal. Vragen per regel: "Heeft dit een grens aan het onthouden?"

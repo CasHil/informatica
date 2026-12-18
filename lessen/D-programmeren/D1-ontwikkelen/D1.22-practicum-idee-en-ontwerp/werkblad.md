@@ -8,10 +8,10 @@ Naam: ............................................  Klas: ..............  Partne
 
 Je bouwt in vier lessen met z'n tweeën een eigen programma in Python. Het programma werkt met tekst: `input` en `print`. Alleen werken kan als je dat met je docent afspreekt; de eisen blijven dan hetzelfde.
 
-| Les | Wat je doet | Mijlpaal: dit laat je zien |
+| Les | Wat je doet | Mijlpaal: een punt waar je docent controleert |
 | --- | --- | --- |
 | 1 (vandaag) | Idee, eisen en ontwerp | 1: het ontwerp is goedgekeurd |
-| 2 | De kern bouwen en testen | 2: het geraamte draait. 3: de kern werkt |
+| 2 | De kern bouwen en testen | 2: het geraamte draait (je hoofdprogramma met voorlopige versies). 3: de kern werkt |
 | 3 | Uitbreiden en opknappen | 4: één uitbreiding werkt en alle tests zijn opnieuw gedaan |
 | 4 | Afronden, presenteren en terugkijken | 5: ingeleverd en gedemonstreerd |
 
@@ -29,7 +29,7 @@ Welk idee je ook kiest, je programma voldoet aan deze eisen.
 | Herhaling en keuze | een lus en een `if` | hetzelfde |
 | Extra | een tekstbestand of een bibliotheek (`random`, `math`) | een tekstbestand lezen of schrijven |
 | Uitbreidingen | minstens één gebouwd | minstens twee gebouwd |
-| Leesbaar | de vijf vragen van D1.20 | hetzelfde |
+| Leesbaar | je code voldoet aan de vijf vragen voor leesbare code (D1.20) | hetzelfde |
 
 ## Zo word je beoordeeld
 
@@ -78,6 +78,8 @@ Een eis begint met "Het programma" en je kunt hem testen. De **kern** is klein e
 
 **De kern** (drie eisen, hoogstens vier)
 
+> **Zo werkt het.** Voorbeeld voor de uitleenlijst. Eis: het programma toont alle spullen met een nummer. Test: ik voeg "boek, Noor" toe en kies "toon"; ik zie "1 boek, Noor".
+
 | nr | Het programma … | Test: wat typ ik, en wat moet ik dan zien? |
 | --- | --- | --- |
 | K1 | | |
@@ -115,7 +117,7 @@ Ons voorbeeld:
 
 ## Stap 4: de deeltaken
 
-Teken de boom: bovenaan je programma, daaronder de deeltaken. Elke deeltaak begint met een werkwoord en doet één ding. Zet een sterretje bij de deeltaak die in het hoofdprogramma blijft.
+Teken de boom: bovenaan je programma, daaronder de deeltaken. Elke deeltaak begint met een werkwoord en doet één ding. Zet een sterretje bij de deeltaak die in het hoofdprogramma blijft (de regels onderaan, buiten een `def`).
 
 ```text
 
@@ -169,4 +171,4 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 Maak het ontwerp af (stap 3 tot en met 6) en schrijf bij elke kern-eis een test in de tabel van stap 2. Typen mag nog niet.
 
-Vwo: schrijf bij één kern-eis ook een randgeval op, bijvoorbeeld een lege lijst of een naam die niet voorkomt.
+Vwo: schrijf bij één kern-eis ook een randgeval op, bijvoorbeeld een lege lijst of een naam die niet voorkomt. Zo'n test op de rand van wat kan heet een randgeval.

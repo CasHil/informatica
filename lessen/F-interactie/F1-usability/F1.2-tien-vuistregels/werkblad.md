@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-De vuistregelkaart staat op de achterkant. Je mag hem bij elke opdracht gebruiken.
+Een interface is het scherm of apparaat waarmee je iets bedient. De vuistregelkaart staat op de achterkant. Je mag hem bij elke opdracht gebruiken.
 
 ## Opdracht 1: welke problemen lijken op elkaar?
 
@@ -90,7 +90,7 @@ Kies een interface uit je omgeving: een automaat, een app of de website van scho
 
 ## Vuistregelkaart
 
-Naar de tien heuristieken van Jakob Nielsen (1994). De Nederlandse namen en voorbeelden zijn van deze les.
+Naar de tien vuistregels van onderzoeker Jakob Nielsen (1994). De Nederlandse namen en voorbeelden zijn van deze les.
 
 | Nr | Regel | Wat het betekent | Voorbeeld van een overtreding |
 | --- | --- | --- | --- |

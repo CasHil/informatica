@@ -68,11 +68,11 @@
         "uitleg": "Een pijl die uit een toestand komt en in dezelfde toestand terugkeert. De toestand verandert dan niet."
       }
     ],
-    "intro": "Het slot heeft de toestanden **leeg**, **half** en **open**, en de knoppen **A** en **B**; eerst A en dan B opent het. Hier zie je de tabel van het slot als tekening. Ga met **Volgende** door de stappen: bij elke klik verschijnen de pijlen van één rij van de tabel.",
+    "intro": "De kluis heeft de toestanden **leeg**, **half** en **open**, en de knoppen **A** en **B**; eerst A en dan B opent het. Hier zie je de tabel van de kluis als tekening. Ga met **Volgende** door de stappen: bij elke klik verschijnen de pijlen van één rij van de tabel.",
     "onderschriften": [
       "De tabel heeft drie rijen: leeg, half en open. De tekening is nog leeg.",
-      "Een cirkel voor elke rij van de tabel: leeg, half en open. De pijl van nergens naar leeg laat zien dat het slot in leeg begint.",
-      "De rij van leeg. Bij A gaat het slot naar half: een pijl van leeg naar half. Bij B blijft het leeg: een lus op leeg.",
+      "Een cirkel voor elke rij van de tabel: leeg, half en open. De pijl van nergens naar leeg laat zien dat de kluis in leeg begint.",
+      "De rij van leeg. Bij A gaat de kluis naar half: een pijl van leeg naar half. Bij B blijft het leeg: een lus op leeg.",
       "De rij van half. Bij A blijft het half: een lus op half. Bij B gaat het naar open: een pijl van half naar open.",
       "De rij van open. A en B geven allebei open: één lus op open met het label A, B."
     ],
@@ -126,11 +126,11 @@
     ],
     "intro": "Een automaat lezen is een invoer volgen met je vinger. Je begint in **leeg** en volgt bij elk symbool de pijl die bij de toestand van nu hoort; de gele cirkel is waar je nu bent. Ga met **Volgende** door de invoer.",
     "onderschriften": [
-      "Het slot begint in leeg. De invoer is B, A, A, B. Je leest het eerste symbool, B.",
-      "B: in leeg is er een lus met B. Het slot blijft in leeg.",
+      "De kluis begint in leeg. De invoer is B, A, A, B. Je leest het eerste symbool, B.",
+      "B: in leeg is er een lus met B. De kluis blijft in leeg.",
       "A: in leeg brengt A je naar half.",
-      "A: in half is er een lus met A. Het slot blijft in half.",
-      "B: in half brengt B je naar open. De invoer is op, dus het slot eindigt in open."
+      "A: in half is er een lus met A. De kluis blijft in half.",
+      "B: in half brengt B je naar open. De invoer is op, dus de kluis eindigt in open."
     ],
     "instellingen": {
       "invoer": {
@@ -146,15 +146,15 @@
       },
       {
         "vraag": "Zet de invoer op A, B. Welke toestand krijg je?",
-        "antwoord": "Open. A, B is de kortste invoer die het slot opent."
+        "antwoord": "Open. A, B is de kortste invoer die de kluis opent."
       },
       {
         "vraag": "Zet de invoer op B, B, B, B. Waar eindig je?",
-        "antwoord": "In leeg. B doet niets in toestand leeg, dus het slot blijft leeg."
+        "antwoord": "In leeg. B doet niets in toestand leeg, dus de kluis blijft leeg."
       },
       {
         "vraag": "Zet de invoer op A, B, A, B, A. Wat gebeurt er na open?",
-        "antwoord": "Het slot blijft open: in toestand open gaan A en B allebei terug naar open."
+        "antwoord": "De kluis blijft open: in toestand open gaan A en B allebei terug naar open."
       }
     ],
     "kern": "Je leest een automaat door bij elk symbool de pijl te volgen die bij de toestand waar je nu bent hoort. De toestand waar je na het laatste symbool staat, is de uitkomst."
@@ -185,9 +185,9 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Hier is weer het slot met **leeg**, **half** en **open**, maar er is iets mis met de tekening. Ga met **Volgende** door de invoer A, B en kijk wat er gebeurt.",
+    "intro": "Hier is weer de kluis met **leeg**, **half** en **open**, maar er is iets mis met de tekening. Ga met **Volgende** door de invoer A, B en kijk wat er gebeurt.",
     "onderschriften": [
-      "Het slot begint in leeg. De invoer is A, B. Kijk goed welke pijlen er uit elke cirkel gaan.",
+      "De kluis begint in leeg. De invoer is A, B. Kijk goed welke pijlen er uit elke cirkel gaan.",
       "A: in leeg brengt A je naar half.",
       "B: in half is er geen pijl met B. De automaat zit vast: hij weet niet wat hij moet doen."
     ],
@@ -205,7 +205,7 @@
       },
       {
         "vraag": "Welke pijl ontbreekt, en wat zou hij moeten doen?",
-        "antwoord": "De pijl van half naar open, met het label B. In het goede slot opent B het slot als het half is."
+        "antwoord": "De pijl van half naar open, met het label B. In de goede kluis opent B de kluis als het half is."
       },
       {
         "vraag": "Zet de invoer op B, B, A. Gaat het dan wel goed, en waarom?",

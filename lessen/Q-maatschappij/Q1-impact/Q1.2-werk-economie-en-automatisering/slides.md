@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat is een neveneffect?
 
-Uit Q1.1. Schrijf de letter op je wisbordje.
+Uit de vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Waarvoor de techniek is gemaakt', 'Een gevolg dat niet de bedoeling was', 'Een effect bij de gebruikers', 'Een effect dat slecht is']" :goed="1" />
 

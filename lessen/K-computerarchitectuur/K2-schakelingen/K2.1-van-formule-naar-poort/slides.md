@@ -36,12 +36,12 @@ Tweede vraag mondeling, uit C4.1 (andere unit): "Hoeveel verschillende getallen 
 
 ---
 
-# Zo bouwen we een rekeneenheid van poorten
+# Zo bouwen we een onderdeel dat rekent
 
 - Vandaag: poorten en schakelingen tekenen
 - Dan: optellen met poorten
 - Dan: onthouden met poorten
-- Aan het eind: de rekeneenheid
+- Aan het eind: een onderdeel dat optelt en aftrekt
 
 <!--
 OVERZICHT (0:02 tot 0:03). Dit is de eerste les van de unit. Ik zeg in één adem wat de vier lessen opleveren: K2.1 poorten en schakelingen tekenen, K2.2 optellen, K2.3 onthouden, K2.4 alles samen in een rekeneenheid.

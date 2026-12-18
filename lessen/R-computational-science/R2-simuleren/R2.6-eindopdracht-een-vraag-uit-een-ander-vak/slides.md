@@ -23,7 +23,7 @@ clicks: 1
 
 # Je model draait. Wat leg je naast de uitvoer?
 
-<Keuze :opties="['De uitvoer van je partner', 'Je vraag voor R2.6', 'Je controlefeit', 'Een tweede run']" :goed="2" />
+<Keuze :opties="['De uitvoer van je partner', 'Je vraag voor vandaag', 'Je controlefeit', 'Een tweede run']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:01). Ophalen uit R2.5. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
@@ -55,7 +55,7 @@ clicks: 1
 
 # Plaats 500, 1000 of 2000: na hoeveel jaar is het 90% vol?
 
-Konijnen, groei 0,5, begin 20. Wat gebeurt er met de tijd als het eiland groter wordt?
+Het konijnenmodel van vorige les: groei 0,5, begin 20. De plaats is het aantal konijnen dat op het eiland past. Wat gebeurt er met de tijd als het eiland groter wordt?
 
 <Keuze :opties="['Dubbel zo lang', 'Een paar jaar langer', 'Even lang', 'Korter']" :goed="1" />
 
@@ -203,7 +203,7 @@ Mijlpaal 3 teken ik af in deel 1. Zonder goedgekeurd plan begin je niet aan de p
 clicks: 1
 ---
 
-# Je laat een taalmodel je code schrijven. Wat doe je?
+# Je laat een AI-chatbot je code schrijven. Wat doe je?
 
 <Keuze :opties="['Niets, het is toch jouw programma', 'Het weglaten uit het verslag', 'Het naar je partner sturen', 'Opschrijven wat het deed, en de code kunnen uitleggen']" :goed="3" />
 

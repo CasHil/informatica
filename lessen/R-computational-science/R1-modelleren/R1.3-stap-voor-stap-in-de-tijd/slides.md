@@ -37,9 +37,9 @@ Tweede vraag mondeling, uit B1.7, aan een leerling die ik met een naamstokje kie
 
 # Hoe ver is de bal na 1 seconde gevallen?
 
-- Begin: snelheid 0, afstand 0
-- Eerst valt de bal snelheid × stap
-- Dan groeit de snelheid met 9,8 × stap
+- Begin: snelheid 0 en plaats 0 (meters gevallen)
+- Eerst komt er snelheid × stap bij de plaats
+- Dan komt er 9,8 × stap bij de snelheid
 - Probeer stappen van 1 en 0,5 seconde
 
 <!--
@@ -85,7 +85,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Stappen en fout voorspellen bij kleinere tijdstap
+- Voorspellen wat een kleinere tijdstap doet
 - Plaats en snelheid na twee ronden narekenen
 - De regel aanpassen voor een andere tijdstap
 

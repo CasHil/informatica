@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 Je zet een programma om van imperatief naar een ander paradigma. De code verandert, het gedrag niet. Het vangnet is de uitvoer.
 
-## Het programma (`startcode.py`)
+## Het programma (`startcode.py` krijg je van je docent)
 
 Een klas met vier leerlingen. Het programma geeft de namen van de leerlingen met een voldoende gemiddelde (5,5 of hoger), de leerling met het hoogste gemiddelde, en een rapport.
 
@@ -59,7 +59,7 @@ rapport(leerlingen)
 
 ## Het vangnet
 
-Dit is de uitvoer van `startcode.py`. Jouw omzetting klopt pas als de uitvoer **precies** zo is. Havo zet regel 1 en 2 om, vwo alle zes.
+Dit is de uitvoer van `startcode.py`. Jouw omzetting klopt pas als de uitvoer **precies** zo is. Havo zet het programma voor uitvoerregel 1 en 2 om, vwo alle zes.
 
 ```text
 ['Sam', 'Daan', 'Yara']
@@ -78,7 +78,7 @@ Let op Yara: zij heeft precies 5,5 gemiddeld, en dat is voldoende.
 | --- | --- | --- |
 | 1 | Route gekozen, en `startcode.py` geeft de uitvoer van het vangnet | |
 | 2 | Eerste stuk omgezet, de uitvoer klopt nog, en ik wijs aan waar het paradigma zit | |
-| 3 | De uitvoer is gelijk aan het vangnet (havo: regel 1 en 2, vwo: alle zes) | |
+| 3 | De uitvoer is gelijk aan het vangnet (havo: uitvoerregel 1 en 2, vwo: alle zes) | |
 | 4 | De vergelijking in vier zinnen | |
 
 ## Stap 1: start het programma
@@ -120,7 +120,7 @@ klas = [
 
 ## Stap 4: zet `namen_voldoende` en `beste` om
 
-**Functionele route.** Voor `beste` gebruik je `reduce` (`from functools import reduce`). Schrijf een functie `hoogste(a, b)` die van twee leerlingen degene met het hoogste gemiddelde teruggeeft; bij gelijke gemiddelden is dat `a`. Dan geeft `reduce(hoogste, leerlingen, leerlingen[0])` de beste leerling.
+**Functionele route.** Voor `beste` gebruik je `reduce` (`from functools import reduce`). Schrijf een functie `hoogste(a, b)` die van twee leerlingen degene met het hoogste gemiddelde teruggeeft; bij gelijke gemiddelden is dat `a`. Dan geeft `reduce(hoogste, leerlingen, leerlingen[0])` de beste leerling: `reduce` vergelijkt steeds de beste tot nu toe met de volgende leerling.
 
 **Objectgeoriënteerde route.** Schrijf een klasse `Klas` met `__init__(self, leerlingen)` en de methoden `namen_voldoende(self)` en `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, zoals `leerling.is_voldoende()`.
 
@@ -133,7 +133,7 @@ Zet ook `rapport` om, en vergelijk met de laatste vier regels van het vangnet.
 
 ## Stap 6: vergelijk de oude en de nieuwe versie
 
-Vul de tabel in. Gebruik de keuzekaart van J2.1.
+Vul de tabel in. Gebruik de keuzekaart van vorige les (probleem, keuze, voordeel, nadeel, alternatief).
 
 | | Jouw zin |
 | --- | --- |

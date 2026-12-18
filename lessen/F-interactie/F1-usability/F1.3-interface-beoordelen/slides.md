@@ -50,7 +50,7 @@ Doet de leerling alles goed (typt 10:25 meteen), dan vraag ik hem het nog een ke
 
 # Zoek alleen: hoeveel problemen vind je?
 
-Gebruik de plaat op je werkblad. Schrijf elk probleem in een korte regel.
+Gebruik de vier schermen op je werkblad. Schrijf elk probleem in een korte regel.
 
 <Timer :minuten="3" />
 
@@ -112,7 +112,7 @@ Waarom dit ertoe doet: een ontwerper heeft weinig tijd en geld. Een goede beoord
 
 # Beoordeel eerst alleen, vergelijk dan samen
 
-Zo vind je meer. Dit heet een <Marker>heuristische evaluatie</Marker>.
+Zo vind je meer. Dit heet een <Marker>heuristische evaluatie</Marker>: beoordelen met vuistregels.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:15). Eén nieuw idee: de werkwijze. Elke beoordelaar loopt de interface alleen door met de tien vuistregels, schrijft elk probleem op in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er) en noemt de regel. Pas daarna leg je de lijsten samen.

@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: zet de opdrachten in de goede volgorde
 
-Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar.
+Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. `print` zet de tekst tussen de aanhalingstekens op het scherm.
 
 | | |
 | --- | --- |
@@ -28,11 +28,11 @@ Volgorde: ....  ....  ....  ....  ....
 .....................................
 ```
 
-**c.** Schrijf na de demonstratie twee dingen op die je nu weet over hoe de computer een programma uitvoert.
+**c.** Kijk hoe je docent jouw programma uitvoert. Schrijf twee dingen op die je nu weet over hoe de computer een programma uitvoert.
 
 ## Opdracht 2: voer je eerste programma uit
 
-**a.** Open de editor. Typ dit programma precies over, bewaar het als `eerste.py` en voer het uit.
+**a.** Open de editor (bijvoorbeeld Thonny). Typ dit programma precies over, bewaar het als `eerste.py` en voer het uit.
 
 ```python
 print("Hallo, ik ben er!")
@@ -46,7 +46,7 @@ Hallo, ik ben er!
 Dit is mijn eerste programma.
 ```
 
-> **Zo lees je een foutmelding.** Zoek eerst het regelnummer (`line 2`). Kijk dan waar het pijltje `^` naar wijst. De laatste regel zegt wat er mis is.
+> **Zo lees je een foutmelding.** Zoek eerst het regelnummer (`line 2`). Kijk dan waar het pijltje `^` naar wijst. De laatste regel zegt wat er mis is, in het Engels. `unterminated string literal` betekent: een stuk tekst is niet afgesloten.
 
 **b.** Haal het laatste aanhalingsteken van regel 2 weg en voer het programma uit. Welk regelnummer staat in de foutmelding? ........
 

@@ -74,7 +74,7 @@
   {
     "component": "AnaloogNaarDigitaal",
     "slug": "van-signaal-naar-getal",
-    "titel": "Van signaal naar getal",
+    "titel": "Van spanning naar getal",
     "stappen": 5,
     "intro": "Een sensor geeft een spanning die vloeiend verandert. De computer meet die op vaste momenten en rondt elke meting af op een van 1024 niveaus (0 tot en met 1023). Klik op **Volgende** en kies bovenaan ook eens de omzetter met 3 bits.",
     "begrippen": [

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Ja of nee?** Een **eindtoestand** heeft een dubbele cirkel: de **ring**. Sta je na het laatste symbool in een eindtoestand, dan **accepteert** de automaat het woord. Anders **wijst hij het af**. Het lege woord heeft geen symbolen, dus daarbij blijf je in de begintoestand.
+> **Ja of nee?** Een **eindtoestand** heeft een dubbele cirkel: de **ring**. Een **woord** is hier een rij letters (symbolen), bijvoorbeeld abba. Sta je na het laatste symbool in een eindtoestand, dan **accepteert** de automaat het woord. Anders **wijst hij het af**. Het lege woord heeft geen symbolen, dus daarbij blijf je in de begintoestand.
 
 ## Opdracht 1: waar zet je de ring?
 
@@ -22,7 +22,7 @@ aab ........ aba ........ het lege woord ........
 
 aab ........ baa ........ het lege woord ........
 
-**e.** Je wilt de woorden die op **a** eindigen, en je zet de ring om niet b. Welk woord wordt dan ook geaccepteerd, terwijl het niet op a eindigt? ..................
+**e.** Je wilt de woorden die op **a** eindigen, en je zet de ring om de toestand niet b. Welk woord wordt dan ook geaccepteerd, terwijl het niet op a eindigt? ..................
 
 ## Opdracht 2: volg de woorden
 
@@ -61,7 +61,7 @@ abbaab ........ baba ........ bab ........ bba ........
 
 ## Opdracht 4: kies de ringen
 
-Deze automaat telt de a's: nul, een, of meer (twee of meer).
+Deze automaat telt de a's. De toestanden heten **nul**, **een** en **meer** (twee of meer a's).
 
 ![Tel de a's](figuren/tel-a.svg)
 
@@ -74,7 +74,7 @@ Deze automaat telt de a's: nul, een, of meer (twee of meer).
 | minstens één a | |
 | twee of meer a's | |
 
-**b.** Iemand zet alleen een ring om een. Welke van deze woorden worden dan geaccepteerd: bab, aab, bbb? ..................
+**b.** Iemand zet alleen een ring om de toestand een. Welke van deze woorden worden dan geaccepteerd: bab, aab, bbb? ..................
 
 ## Opdracht 5: ontwerp een automaat (vwo)
 

@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: schrijf je standpunt, argumenten en tegenargument
 
-Je stelling uit Q4.1: ........................................................
+Je stelling uit de vorige les: ........................................................
 
 Ik ben voor / tegen. Mijn invalshoeken (havo: drie, vwo: vier): ........................................................
 
@@ -56,7 +56,7 @@ Vwo: het feit bij mijn weerwoord is ............................................
 
 Wissel je werkblad met je buur. Lees alleen opdracht 1.
 
-**a.** Zet een kruisje bij wat je vindt.
+**a.** Zet een kruisje onder wat je in het werk van je buur ziet.
 
 | Een feit met bron en jaar | Een tegenargument | Een weerwoord |
 | --- | --- | --- |
@@ -108,8 +108,8 @@ Het standpunt en de zinnen zijn van jou. Hulp zet je in het logboek. Kun je een 
 
 | Mijlpaal | Wat | Af (handtekening docent) |
 | --- | --- | --- |
-| 1 | Stelling, voor of tegen, invalshoeken, kernvraag, één bewering met reden (Q4.1) | |
-| 2 | Per invalshoek een feit met bron en jaar (huiswerk Q4.1) | |
+| 1 | Stelling, voor of tegen, invalshoeken, kernvraag, één bewering met reden (vorige les) | |
+| 2 | Per invalshoek een feit met bron en jaar (huiswerk van de vorige les) | |
 | 3 | Elk van de vijf delen staat erin met minstens een zin (einde van deze les) | |
 | 4 | Afgemaakt, nagekeken met de rubric, ingeleverd | |
 
@@ -117,7 +117,7 @@ Thuis maak je je standpunt af: ongeveer 20 minuten (havo) of 30 minuten (vwo). I
 
 ## Zo wordt je werk beoordeeld
 
-Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 0 betekent dat het onderdeel ontbreekt. Punten = weging x niveau : 3. Cijfer = 1 + 9 x (totaal : 100). Overal niveau 2 geeft een 7,0.
+Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 0 betekent dat het onderdeel ontbreekt. Deze tabel heet de rubric. De weging is hoe zwaar een onderdeel telt. Punten = weging x niveau : 3. Cijfer = 1 + 9 x (totaal : 100). Overal niveau 2 geeft een 7,0.
 
 | Onderdeel | Weging | 1 begin | 2 voldoende | 3 sterk |
 | --- | --- | --- | --- | --- |

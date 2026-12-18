@@ -225,7 +225,7 @@ print(leerling["cijfer"])
 </div>
 </div>
 
-Allebei printen ze 9, in één stap. Rechts staat in de code wat de 9 is. Een tupel, ("Noor", 9), is zoals links maar kun je niet per ongeluk veranderen.
+Allebei printen ze 9 in één stap. Elegant is wat bij je gegevens past: rechts staat wat de 9 is. Een tupel, ("Noor", 9), werkt als links, maar verander je niet per ongeluk.
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: efficiëntie is niet het enige. Een keuze is elegant als hij past bij de vorm, korte code geeft en weinig fouten toelaat.

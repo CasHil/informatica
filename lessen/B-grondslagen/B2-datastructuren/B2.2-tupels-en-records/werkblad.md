@@ -101,7 +101,7 @@ leerlingen = [
 
 ## Opdracht 6: maak een record als klasse (vwo)
 
-Je kent klassen uit D1.26.
+Je kent klassen uit de les over klassen (class, `__init__`, attributen).
 
 **a.** Schrijf een klasse `Leerling` met de attributen `naam`, `klas` en `kluisnummer` (via `__init__`). Maak `noor = Leerling("Noor", "4a", 214)` en print haar klas.
 

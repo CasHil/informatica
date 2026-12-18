@@ -113,7 +113,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 ## Opdracht 6: dezelfde woorden, een andere grammatica (extra)
 
-In B4.1 (opdracht 4) maakte je deze grammatica:
+In de vorige les (opdracht 4, de Somtaal uitbreiden) maakte je deze grammatica:
 
 ```text
 SOM    → CIJFER | CIJFER + SOM | CIJFER * SOM
@@ -134,7 +134,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 Hiervoor heb je een computer met Python nodig, bijvoorbeeld Thonny.
 
-**a.** Typ deze twee regels en draai ze.
+**a.** Typ deze twee regels en draai ze. Python bouwt dan zelf de boom van `3*2+4`, als tekst.
 
 ```python
 import ast

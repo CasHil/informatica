@@ -9,7 +9,7 @@ layout: cover
 
 # Kleiner maken
 
-Compressie
+Compressie: een bestand kleiner maken
 
 <!--
 Les C4.6. Vorige les: geluid (C4.5). Volgende les: tabellen en verbanden (C5.1).
@@ -75,7 +75,7 @@ build: words
 
 # Tel <Marker>stukken</Marker> in plaats van pixels
 
-Dit heet run-length encoding
+Dit heet run-length encoding: de lengte van elk stuk opschrijven
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking krijgt een naam: run-length encoding. Een "run" is een stuk gelijke pixels achter elkaar, "length" is de lengte ervan. Je bewaart de lengtes in plaats van de pixels.
@@ -262,7 +262,7 @@ Minder dan 80% goed: samen de bits van wolk uitrekenen (6 keer 2 is 12) en de kl
 
 <GrijsBeeld />
 
-Afronden en dan weggooien heet compressie met verlies.
+Afronden en dan weggooien heet compressie met verlies. Bij compressie zonder verlies krijg je het origineel precies terug.
 
 <!--
 UITLEG stap 3 (0:29 tot 0:32). Eén idee: je mag informatie weggooien die je nauwelijks mist. Dat heet compressie met verlies (lossy). Run-length en de codeboom waren compressie zonder verlies (lossless): je krijgt precies het origineel terug.
@@ -282,8 +282,8 @@ layout: stats
 # Een mp3 is elf keer kleiner dan een cd
 
 <div class="stats-row">
-  <Stat :value="1411" label="kbit per seconde op een cd" />
-  <Stat :value="128" label="kbit per seconde als mp3" />
+  <Stat :value="1411" label="duizend bits per seconde op een cd" />
+  <Stat :value="128" label="duizend bits per seconde als mp3" />
 </div>
 
 <!--

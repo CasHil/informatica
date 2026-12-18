@@ -289,6 +289,7 @@ Ik teken af bij elk tweetal: de drie meldingen staan op het scherm en een leerli
 1. Wat ontbreekt in het model?
 2. In welke volgorde vul je de tabellen?
 3. Schrijf de JOIN-regels voor het pad.
+De volledige vragen staan onderaan je werkblad.
 
 <!--
 AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan ook op het werkblad, vóór het namenblad.

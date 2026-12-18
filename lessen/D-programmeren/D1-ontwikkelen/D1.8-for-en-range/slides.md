@@ -129,7 +129,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Voorspellen: de getallen van een range
-- Kiezen: for of while, met de range
+- Kiezen: for of while
 - Uitvoeren: een totaal per ronde bijhouden
 
 </Stagger>

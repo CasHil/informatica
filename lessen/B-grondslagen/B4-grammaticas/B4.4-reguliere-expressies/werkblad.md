@@ -106,7 +106,7 @@ Schrijf bij elke beschrijving een patroon. Test het met `past` als je een comput
 
 ..............................
 
-**e. (extra)** In B4.3 stond de regel voor een geheel getal in Python: `decinteger ::= nonzerodigit digit* | "0"+`. Schrijf die regel als patroon. 0, 000 en 700 moeten passen, 007 niet.
+**e. (extra)** In de vorige les stond de regel voor een geheel getal in Python: `decinteger ::= nonzerodigit digit* | "0"+`. Schrijf die regel als patroon. 0, 000 en 700 moeten passen, 007 niet.
 
 ..............................
 
@@ -132,6 +132,6 @@ De taal a<sup>n</sup>b<sup>n</sup> bestaat uit eerst een aantal a's en dan evenv
 
 **b.** Noem een woord dat bij je patroon past, maar niet bij a<sup>n</sup>b<sup>n</sup> hoort. ..................
 
-**c.** Leg uit waarom geen enkel patroon precies a<sup>n</sup>b<sup>n</sup> beschrijft. Gebruik wat je weet uit B3.5.
+**c.** Leg uit waarom geen enkel patroon precies a<sup>n</sup>b<sup>n</sup> beschrijft. Gebruik wat je weet uit de les over tellen met een automaat (B3.5).
 
 ..................................................................................

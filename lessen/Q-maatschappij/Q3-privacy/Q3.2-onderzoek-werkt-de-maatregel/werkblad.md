@@ -17,7 +17,7 @@ Naam: ............................................  Klas: ..............
 | A (standaard AAN) | | | |
 | B (standaard UIT) | | | |
 
-Verschil: ........ procentpunten.
+Verschil: ........ procentpunten (het verschil tussen de twee percentages, bijvoorbeeld 60% min 40% is 20 procentpunten).
 
 **c.** Na de schudtest: in ........ van de ........ keer was het verschil even groot of groter. Kan het verschil van de klas toeval zijn? Leg uit.
 
@@ -25,7 +25,7 @@ Verschil: ........ procentpunten.
 
 ## Opdracht 2: wordt het veiliger met een tweede stap?
 
-Een school zet de tweede stap bij het inloggen standaard aan voor alle leerlingen.
+Een school zet de tweede stap bij het inloggen (een extra code naast je wachtwoord) standaard aan voor alle leerlingen.
 
 **a.** Wat is het doel? ........................................................
 
@@ -80,7 +80,7 @@ Vraag b tot en met d maak je thuis. Nederland kreeg in 2016 een meldplicht voor 
 
 ## Opdracht 6: meet k met Python
 
-Deze opdracht maak je thuis, op de computer. Dit is de ledenlijst van zwemclub De Brasem uit Q3.1, nu in Python:
+Deze opdracht maak je thuis, op de computer. Dit is de ledenlijst van zwemclub De Brasem uit de vorige les, nu in Python. De docent geeft je dit programma ook als bestand. De regel `groepen.get(sleutel, 0)` geeft het aantal tot nu toe, of 0 als de groep nieuw is, en `groepen.values()` zijn alle aantallen:
 
 ```python
 leden = [

@@ -23,7 +23,7 @@ Opbouw van de les: tien minuten klassikaal, dan alleen oefenen, met twee korte k
 clicks: 1
 ---
 
-# Waarom bewaarde je in D1.24 een kopie?
+# Waarom bewaarde je een kopie voor je iets veranderde?
 
 <Keuze :opties="['Het ziet er netjes uit', 'De docent wil het zo', 'Als het misgaat, kun je terug', 'Het programma wordt er sneller van']" :goed="2" />
 
@@ -311,7 +311,7 @@ layout: end
 
 # Volgende les bouw je de kern
 
-De dunste lijn door je product, en je versies delen
+Eén eis die door je hele product werkt, en je versies delen
 
 <!--
 AFSLUITING (0:50). Vooruitblik op P.5. In P.5 bouwen we de dunste lijn en zetten we het delen van de versies binnen de groep op. Neem je werkblad en je takenbord mee.

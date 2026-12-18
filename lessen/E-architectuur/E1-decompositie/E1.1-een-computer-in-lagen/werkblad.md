@@ -14,7 +14,7 @@ Werk samen met je buur. Je krijgt twaalf kaartjes; ze staan ook achteraan dit we
 
 .................................................................................................
 
-> **De drie lagen.** De **fysieke laag** is alles wat je kunt aanraken, zoals de processor en het scherm. De **logische laag** is de software die de onderdelen aanstuurt: het besturingssysteem en de stuurprogramma's. De **toepassingslaag** zijn de programma's waar jij zelf mee werkt.
+> **De drie lagen.** De **fysieke laag** is alles wat je kunt aanraken, zoals de processor, het werkgeheugen (waar draaiende programma's staan) en het scherm. De **logische laag** is de software die de onderdelen aanstuurt: het besturingssysteem (zoals Windows) en de stuurprogramma's (kleine programma's die één apparaat bedienen, zoals een printer). De **toepassingslaag** zijn de programma's waar jij zelf mee werkt.
 
 ## Opdracht 2: een pinautomaat in lagen
 
@@ -50,7 +50,7 @@ Je tikt in de camera-app op de knop om een foto te maken. Dit zijn de stappen, d
 
 | letter | stap |
 | --- | --- |
-| a | De camerasensor legt het licht vast als getallen. |
+| a | De camerasensor (het lichtgevoelige onderdeel) legt het licht vast als getallen. |
 | b | De camera-app vraagt het besturingssysteem om een foto. |
 | c | Het besturingssysteem vraagt via het stuurprogramma de sensor om een foto. |
 | d | Je tikt op de knop. |

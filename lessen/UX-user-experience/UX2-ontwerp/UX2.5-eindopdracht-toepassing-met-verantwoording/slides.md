@@ -23,7 +23,7 @@ clicks: 1
 
 # Waarom verander je per versie één ding?
 
-Uit UX2.4. Schrijf de letter op je wisbordje.
+Dit hadden we vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Dan zie je welke wijziging het verschil maakte', 'Dat is sneller', 'Dat moet van de docent', 'Dan heb je minder schermen nodig']" :goed="0" />
 
@@ -124,7 +124,7 @@ Valt het tegen, dan ga ik terug naar slide 3 en herhaal ik klik 3. Daarna lopen 
 
 # Dit lever je in
 
-- Het dossier uit UX2.2 tot en met UX2.4
+- Je dossier: reis, schermenlijst, testnotitie
 - Versie 1 en versie 2 van je bestand
 - Een verantwoording van elke keuze
 - Een terugblik en je logboek
@@ -156,7 +156,7 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 - Opdracht 1: verantwoording 1 en 2
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Volgende keuze of de rubric
+- Klaar? Volgende keuze of de beoordeling
 
 <Timer :minuten="13" />
 

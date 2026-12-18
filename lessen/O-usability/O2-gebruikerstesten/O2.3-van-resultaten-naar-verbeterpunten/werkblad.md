@@ -48,7 +48,7 @@ Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een d
 | 9 | Joris, taak 2: ook "Fout 4" en een leeg formulier, hij begint opnieuw |
 | 10 | Ravi, taak 2: tikt op Verwijder bij Mijn kluis; de kluis is meteen losgekoppeld, zonder vraag |
 
-**a.** Vul de matrix in. Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip (●) bij elke tester die het probleem kreeg. Notitie 1 tot en met 3 doe je samen met je docent.
+**a.** Vul de matrix in: een tabel met een rij per probleem en een kolom per tester. Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip (●) bij elke tester die het probleem kreeg. Notitie 1 tot en met 3 doe je samen met je docent.
 
 | Letter | Probleem (korte naam) | Fenna | Ravi | Tess | Joris | Aantal van 4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een d
 
 > **Zo bepaal je de volgorde.** Score = ernst × aantal testers. De hoogste score pak je als eerste aan. Bij een gelijke score gaat de hoogste ernst voor. Een probleem met ernst 4 (een ramp) pak je altijd aan, ook als het maar één tester overkwam.
 
-**a. (vwo)** Bepaal zelf de ernst van P, Q, R en S, van 1 (cosmetisch) tot 4 (ramp). Gebruik de drie vragen: hoe vaak, hoe erg, te omzeilen? Schrijf bij elk cijfer een korte reden.
+**a. (vwo)** Bepaal zelf de ernst van P, Q, R en S, van 1 (kleine ergernis) tot 4 (ramp). Gebruik de drie vragen: hoe vaak, hoe erg, te omzeilen? Schrijf bij elk cijfer een korte reden.
 
 P: ...... ......................................................................................
 

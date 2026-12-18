@@ -19,7 +19,7 @@ De sportclub weet: Sam is trainer van Rijnoord. Rijnoord ligt in Utrecht.
 
 .........................................................................................................
 
-> **Een triple** heeft drie delen: onderwerp, predicaat en object. Teken een ding als afgeronde knoop en een tekst of getal (een waarde) als rechthoek.
+> **Een triple** heeft drie delen: onderwerp, predicaat en object. Teken een ding als afgeronde knoop (een puntje) en een tekst of getal (een waarde) als rechthoek. **Turtle** is een manier om triples als tekst te schrijven: onderwerp, predicaat, object en een punt.
 
 ## Opdracht 1: teken vier triples
 
@@ -64,7 +64,7 @@ ex:leerling31 ex:woontIn ex:houten .
 
 ## Opdracht 3: schrijf Turtle
 
-Gebruik `ex:` voor dingen en aanhalingstekens voor waarden. Elke regel eindigt met een punt.
+Gebruik `ex:` (een afkorting voor het begin van een adres) voor dingen en aanhalingstekens voor waarden. Elke regel eindigt met een punt.
 
 **a.** Deze regel zegt dat leerling9 in Houten woont. Pas hem aan, zodat leerling9 in Zeist woont.
 

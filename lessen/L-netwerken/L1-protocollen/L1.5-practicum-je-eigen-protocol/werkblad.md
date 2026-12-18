@@ -2,10 +2,10 @@
 
 Naam: ............................................  Klas: ..............
 
-Je hebt `kanaal.py` en `protocol.py` in dezelfde map. In `protocol.py` schrijf je twee functies: `zender` en `ontvanger`. Het kanaal raakt onderweg pakketjes en bevestigingen kwijt. Een test draait twintig keer met ander geluk en laat drie getallen zien:
+Je docent deelt `kanaal.py` en `protocol.py` uit; zet ze in dezelfde map. In `protocol.py` staan `test` en `test_alles` al klaar. Daarin schrijf je twee functies: `zender` en `ontvanger`. `staat` is een dictionary waarin de zender en de ontvanger bijhouden wat ze weten. Het kanaal raakt onderweg pakketjes en bevestigingen kwijt. Een test draait twintig keer met ander geluk en laat drie getallen zien:
 
 - **goed aangekomen**: in hoeveel van de twintig keer stond het hele bericht er aan het eind goed;
-- **rondes**: gemiddeld hoeveel rondes het duurde;
+- **rondes**: gemiddeld hoeveel rondes het duurde (in een ronde stuurt de zender pakketjes en komt er van alles aan);
 - **verstuurd**: gemiddeld hoeveel berichten (pakketjes en bevestigingen samen) over het kanaal gingen.
 
 De vier kanalen:
@@ -66,7 +66,7 @@ Regel: ........
 | druk | | | |
 | ver weg | | | |
 
-Mijlpaal M1: wisselvallig is 20 van 20. Laat het aftekenen: ........
+Mijlpaal M1: wisselvallig is 20 van 20. Laat je docent dit aftekenen: ........
 
 ## Opdracht 2: maak je protocol zuiniger op een druk kanaal
 
@@ -103,7 +103,7 @@ for venster in range(1, 9):
 
 ........................................................................................
 
-Mijlpaal M2: druk is 20 van 20 met minder dan 40 berichten. Laat het aftekenen: ........
+Mijlpaal M2: druk is 20 van 20 met minder dan 40 berichten. Laat je docent dit aftekenen: ........
 
 ## Opdracht 3: lees uit de test wat er mis is
 
@@ -154,7 +154,7 @@ Op "ver weg" is een pakketje een ronde onderweg, en de bevestiging nog een ronde
 
 **a.** Hoeveel berichten verstuurt jouw protocol gemiddeld op "ver weg"? ........
 
-**b.** Laat de zender per nummer onthouden in welke ronde hij het stuurde, en het pas opnieuw sturen als er minstens `timeout` rondes voorbij zijn. Gebruik deze regels:
+**b.** Laat de zender per nummer onthouden in welke ronde hij het stuurde, en het pas opnieuw sturen als er minstens `timeout` rondes voorbij zijn. Gebruik deze regels. De puntjes (`...`) zijn de regels die er al staan:
 
 ```python
 if ronde == 1:
@@ -182,7 +182,7 @@ for nummer in staat["open"]:
 
 ........................................................................................
 
-Mijlpaal M3: ver weg is 20 van 20 met minder dan 40 berichten. Laat het aftekenen: ........
+Mijlpaal M3: ver weg is 20 van 20 met minder dan 40 berichten. Laat je docent dit aftekenen: ........
 
 ## Opdracht 5: test één instelling op alle kanalen (extra)
 

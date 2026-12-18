@@ -16,7 +16,7 @@ Naam: ............................................  Klas: ..............
 > 1. Hoeveel mensen zijn het?
 > 2. Kennen ze elkaar? Kunnen ze een sleutel afspreken?
 > 3. Hoeveel gegevens zijn het?
-> 4. Wat is de grens van mijn keuze?
+> 4. Wat is de grens van mijn keuze? (Wat lost de keuze niet op?)
 
 ## Opdracht 1: Kies een sleutel voor twee situaties
 
@@ -26,7 +26,7 @@ Keuze: ............................  Reden: ....................................
 
 Grens: ...............................................................
 
-**b.** Een school heeft 660 mensen (leerlingen en docenten). Iedereen mag iedereen een bericht sturen. Reken uit hoeveel sleutels de school nodig heeft.
+**b.** Een school heeft 660 mensen (leerlingen en docenten). Iedereen mag iedereen een bericht sturen. Reken uit hoeveel sleutels de school nodig heeft. Gebruik `n × (n − 1) : 2` voor de gedeelde sleutels.
 
 Gedeelde sleutels, een per tweetal: ...............   Sleutelparen: ...............
 
@@ -99,8 +99,8 @@ Uitkomsten ronde 1: ............................  Uitkomsten ronde 2: ..........
 
 | zoeken | manier | stappen hoogstens |
 | --- | --- | --- |
-| naam naar nummer | halveren (B1.3) | |
-| nummer naar naam | alles doorlopen (B1.2) | |
+| naam naar nummer | halveren (binair zoeken) | |
+| nummer naar naam | alles doorlopen (lineair zoeken) | |
 
 **d.** Dezelfde lijst heeft nu een miljoen namen. Vul in hoeveel stappen het hoogstens kost.
 
@@ -110,7 +110,7 @@ Uitkomsten ronde 1: ............................  Uitkomsten ronde 2: ..........
 | nummer naar naam | alles doorlopen | |
 | nummer naar naam | halveren in een tweede lijst, gesorteerd op nummer | |
 
-**e.** Vul in: "Naam naar nummer" is de kant die ........................ is. "Nummer naar naam" is ............................. voor wie de tweede lijst niet heeft. De tweede lijst is de ............................, het geheim van de eigenaar.
+**e.** Vul in met: makkelijk, heel veel werk, valdeur. "Naam naar nummer" is de kant die ........................ is. "Nummer naar naam" is ............................. voor wie de tweede lijst niet heeft. De tweede lijst is de ............................, het geheim van de eigenaar.
 
 ## Opdracht 4: Kies en verantwoord
 

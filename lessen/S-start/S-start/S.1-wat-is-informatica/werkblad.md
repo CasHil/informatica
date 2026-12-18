@@ -95,7 +95,7 @@ GG_B  --->  G_GB  --->  .......  --->  GB_G  --->  .......  --->  B_GG
 
 Terug naar de wolf, de geit en de kool.
 
-Elk van de vier (boer, wolf, geit, kool) staat links of rechts.
+Elk van de vier (boer, wolf, geit, kool) staat links of rechts. Een mogelijke indeling noem je een verdeling.
 
 **a.** Hoeveel verschillende verdelingen zijn er in totaal?
 
@@ -105,9 +105,9 @@ Elk van de vier (boer, wolf, geit, kool) staat links of rechts.
 
 **d.** Leg uit waarom elke oplossing een oneven aantal overtochten heeft.
 
-**e.** In de les zeiden we: "Korter dan 7 kan niet, dat zie je op de kaart." Wat moet er waar zijn aan de kaart om dat te mogen zeggen?
+**e.** In de les zeiden we: "Korter dan 7 kan niet, dat zie je op de kaart." Wat moet er voor de kaart gelden om dat te mogen zeggen?
 
-**f.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer altijd een keer klaar is, hoe de puzzel er ook uitziet.
+**f.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer altijd ooit klaar is, hoe de puzzel er ook uitziet.
 
 ## Opdracht 5: vier kikkers (extra)
 

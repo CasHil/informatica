@@ -39,6 +39,8 @@ Zes keer ging er iets mis.
 | overbelasting door nepverkeer (DDoS-aanval) | logische laag |
 | misbruik van een fout (bijvoorbeeld SQL-injectie) | toepassingslaag |
 
+Bij overbelasting sturen veel computers tegelijk nepverkeer naar één server. Bij SQL-injectie typt iemand invoer waarmee de database iets anders doet dan bedoeld.
+
 Phishing is een nepbericht dat je zelf je wachtwoord laat geven.
 
 ## Opdracht 1: welke eigenschap, welke laag?

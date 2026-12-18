@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: hoeveel spelers leven nog?
 
-Vier klasgenoten spelen een object: drie spelers en team Rood. Het team mag de kaarten van de spelers niet lezen.
+Vier klasgenoten spelen elk een object: drie spelers en team Rood. Elke speler heeft een kaart met naam en levens. Het team mag die kaarten niet lezen.
 
 **a.** De docent roept `rood.aantal_levend()` aan. Schrijf in stappen op wat het team moet doen om het antwoord te geven.
 
@@ -117,7 +117,7 @@ print(daan.levens)
 
 ## Opdracht 3: lees de afspeellijst (basisroute)
 
-Op papier. De klasse `Nummer` ken je van het huiswerk van D1.26.
+Op papier. Na opdracht 2 kies je een route: basis (opdracht 3, dan 4a) of verdieping (4a, dan 6a en 6b). Klaar? Opdracht 7. De klasse `Nummer` ken je van het huiswerk van D1.26.
 
 ```python
  1  class Nummer:
@@ -179,7 +179,7 @@ Op de computer. Typ de klassen van opdracht 3 over, of open het bestand dat je d
 
 **a.** Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`; er moet `664` komen.
 
-**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Gebruik het recept van D1.14 voor het grootste zoeken. Test met:
+**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Houd het langste nummer tot nu toe bij, zoals je in D1.14 het grootste getal bijhield. Test met:
 
 ```python
 print(feest.langste().titel)
@@ -219,7 +219,7 @@ print(rustig.nummers[0].titel)
 
 **b.** Teken de kaarten na `rustig.voeg_toe(zomer)`. Hoeveel kaarten van de klasse `Nummer` zijn er?
 
-**c.** Leg met je tekening uit wat je bij a zag. Gebruik het woord gedeeld.
+**c.** Leg met je tekening uit wat je bij a zag. Gebruik het woord gedeeld: één kaart die op meer dan één plek wordt vastgehouden.
 
 ............................................................
 

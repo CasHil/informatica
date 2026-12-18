@@ -85,7 +85,7 @@ Teken op de achterkant het diagram bij elke regel. Gebruik ovalen en rechthoeken
 
 In Python mag een naam ook cijfers bevatten, zoals `a1`, als hij maar met een letter begint.
 
-**a.** Schrijf de regel voor `<naam>` opnieuw, zodat na de eerste letter letters en cijfers in elke volgorde mogen. Gebruik `*` en `|`.
+**a.** Schrijf de regel voor `<naam>` opnieuw, zodat na de eerste letter letters en cijfers in elke volgorde mogen. Gebruik `*` en `|`. Met haakjes maak je een groep: `("a" | "b")*` is een rij van a's en b's in elke volgorde.
 
 ..................................................................................
 

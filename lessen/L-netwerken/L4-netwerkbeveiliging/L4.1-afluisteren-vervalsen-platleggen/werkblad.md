@@ -19,7 +19,7 @@ Vul de tabel in. Rij a doet je docent voor. Rij b doe je met je buur, rij c en d
 
 ## Opdracht 2: zoek de aanvallers op de route
 
-Sam bestelt iets bij een webwinkel. Het pakketje gaat van Sams telefoon naar de wifi-router thuis, dan naar de provider, dan langs twee routers, dan naar de server van de winkel.
+Sam bestelt iets bij een webwinkel. Het pakketje gaat van Sams telefoon naar de wifi-router thuis, dan naar de provider (het bedrijf waar je internet van hebt), dan langs twee routers, dan naar de server van de winkel.
 
 **a.** Vul de tabel in. Noem per plek een aanvaller die daar kan zitten en wat die kan doen. Het gaat om de plek, niet om de naam van de aanvaller.
 
@@ -38,7 +38,7 @@ Sam bestelt iets bij een webwinkel. Het pakketje gaat van Sams telefoon naar de 
 
 Een server kan 200 verzoeken per seconde aan. Op een gewone dag komen er 50 verzoeken per seconde van echte klanten. Als er meer binnenkomt dan de server aankan, valt een deel weg, door elkaar: echte klanten en nepverzoeken.
 
-**a.** Aanval 1: één afzender stuurt er 5000 per seconde bij. Dat deel van de verzoeken dat wordt bediend, geldt ook voor de echte klanten.
+**a.** Aanval 1: één afzender stuurt er 5000 per seconde bij. Het deel van alle verzoeken dat wordt bediend, geldt ook voor de echte klanten. Voorbeeld: komt er 400 per seconde binnen, dan wordt 200 van de 400 bediend, dus 50%.
 
 In totaal per seconde: ........ Bediend, in hele procenten: ........
 
@@ -58,13 +58,13 @@ Aanval 1: ........ Aanval 2: ........
 
 ## Opdracht 4: zoek uit wat een valse peer kan doen (vwo)
 
-In L3.1 stond elke foto op twee computers. Een peer geeft een veranderde kopie van foto A door aan een andere peer.
+In de les over peer-to-peer stond elke foto op twee computers. Een peer geeft een veranderde kopie van foto A door aan een andere peer.
 
 **a.** Welke eigenschap is geraakt? ........ Passief of actief? ........
 
-**b.** Leg uit hoe de ontvanger kan merken dat de kopie niet klopt. Gebruik wat je in E2.3 over een hash leerde.
+**b.** Leg uit hoe de ontvanger kan merken dat de kopie niet klopt. Gebruik wat je over een hash leerde (de vingerafdruk van gegevens).
 
-**c.** Wat zegt dit over de bewering "peer-to-peer heeft geen zwakke schakel"? Deed je L3.2, denk dan aan de knopen die daar niet mochten liegen.
+**c.** Wat zegt dit over de bewering "peer-to-peer heeft geen zwakke schakel"? Deed je de les over het eens worden zonder baas, denk dan aan de knopen die daar niet mochten liegen.
 
 ## Opdracht 5: reken het aandeel uit met Python (extra)
 

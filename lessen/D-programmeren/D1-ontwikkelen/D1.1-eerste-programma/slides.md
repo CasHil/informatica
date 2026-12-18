@@ -58,7 +58,7 @@ Ik laat het kort: niemand hoeft dit te onthouden.
 
 # Vijf opdrachten liggen door elkaar
 
-Werkblad opdracht 1, in tweetallen. Zet ze in een volgorde die klopt. Schrijf de letters op je wisbordje.
+Werkblad opdracht 1, in tweetallen. `print` zet tekst op het scherm. Zet ze in een volgorde die klopt. Schrijf de letters op je wisbordje.
 
 <Timer :minuten="3" />
 
@@ -331,7 +331,7 @@ Sluit af met een nieuw voorbeeld op het wisbordje: "Wat komt er op het scherm bi
 
 # Zo voer je een programma uit
 
-1. Open de editor
+1. Open de editor (bijvoorbeeld Thonny)
 2. Typ het programma
 3. Bewaar het bestand
 4. Klik op uitvoeren

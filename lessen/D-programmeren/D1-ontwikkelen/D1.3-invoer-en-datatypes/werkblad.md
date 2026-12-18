@@ -105,7 +105,7 @@ print("Totaal:", totaal)
 
 ## Opdracht 4: hoe oud ben je volgend jaar?
 
-Schrijf een programma dat eerst je naam vraagt en daarna je leeftijd. Daarna zegt het hoe oud je volgend jaar bent. Zo ziet het eruit bij Sam van 15:
+Schrijf een programma dat eerst je naam vraagt en daarna je leeftijd. Daarna zegt het hoe oud je volgend jaar bent. Zo ziet het eruit bij Sam van 15 (Sam typt zelf `Sam` en `15`):
 
 ```text
 Hoe heet je? Sam

@@ -6,7 +6,7 @@ Product van de groep: ......................................................
 
 ## Opdracht 1: wie wint en wie verliest door Pauzehap?
 
-Pauzehap is de bestel-app van de kantine uit F1.3: je bestelt vooraf en haalt om 10:25 af.
+Pauzehap is de bestel-app van de kantine: je bestelt vooraf en haalt om 10:25 af.
 
 **a.** Schrijf drie mensen op die er beter van worden.
 
@@ -20,7 +20,7 @@ Pauzehap is de bestel-app van de kantine uit F1.3: je bestelt vooraf en haalt om
 
 ## Opdracht 2: lees wat de gebruiker zei (groep)
 
-Lees samen de reactie van de gebruiker op de oplevering. Is er geen reactie, gebruik dan wat de testers in P.10 zeiden ("tester 1", "tester 2").
+Lees samen de reactie van de gebruiker op jullie oplevering (de kaart uit de vorige les). Is er geen reactie, gebruik dan wat de testers bij de gebruikerstest zeiden ("tester 1", "tester 2").
 
 **a.** Wil de gebruiker het blijven gebruiken? Waarom? Schrijf zijn woorden op.
 
@@ -41,7 +41,7 @@ Lees samen de reactie van de gebruiker op de oplevering. Is er geen reactie, geb
 
 **b.** Wat bewaart jullie product over mensen (namen, keuzes, tijden)? Hoe lang? ..................................................
 
-**c.** Wie verliest het meest? ........................ Kies één maatregel die jullie echt kunnen doen:
+**c.** Wie verliest het meest? ........................ Kies één maatregel die jullie echt kunnen doen (iets kleins dat het verlies kleiner maakt, bijvoorbeeld een afdruk voor wie geen computer heeft):
 
 ..................................................................................................
 
@@ -73,7 +73,7 @@ Wat ik voortaan doe: ...........................................................
 
 ..................................................................................................
 
-**d. De ethische vraag.** Kies een vraag uit opdracht 3: wie wint of verliest er door jullie product? Schrijf een kant voor en een kant tegen, en wat jullie eraan deden.
+**d. De ethische vraag.** Kies één persoon uit je tabel in opdracht 3 die iets verliest. Schrijf een kant voor (wat het product goed doet), een kant tegen (wat het die persoon kost) en wat jullie eraan deden.
 
 Voor: ..................................................................................................
 
@@ -101,7 +101,7 @@ Wat deden we eraan: ............................................................
 
 ## Opdracht 6: zet jullie product in een vakgebied (vwo)
 
-**a.** Welk vak of onderzoeksgebied hoort bij jullie product? Kijk op de contextkaart van P.1. ..................................................
+**a.** Welk vak of onderzoeksgebied hoort bij jullie product? Kijk op de contextkaart van het begin van het eindproject. ..................................................
 
 **b.** Welke vraag zou een onderzoeker erover stellen? ..................................................
 
@@ -114,5 +114,5 @@ Wat deden we eraan: ............................................................
 ## Huiswerk
 
 1. Maak je terugblik af (opdracht 4, ongeveer 10 minuten).
-2. Vul de tweede beoordeling van je groepsgenoten in: per groepsgenoot drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar), een niveau van 0 tot en met 3 en één zin (5 minuten).
+2. Vul op het blaadje van je docent de tweede beoordeling van je groepsgenoten in (de eerste was eerder in het eindproject): per groepsgenoot drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar), een niveau van 0 tot en met 3 en één zin (5 minuten).
 3. Vwo: maak opdracht 5 en 6 (ongeveer 20 minuten).

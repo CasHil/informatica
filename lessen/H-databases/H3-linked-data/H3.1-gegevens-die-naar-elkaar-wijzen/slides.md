@@ -33,7 +33,7 @@ Tweede vraag mondeling, uit B1.9: "Wat is in een graaf een knoop en wat is een k
 
 ---
 
-# Na deze unit stel je één vraag aan meer bronnen
+# Na twee lessen stel je één vraag aan meer bronnen
 
 - H3.1: feiten als triples, met adres
 - H3.2: bronnen combineren met SPARQL

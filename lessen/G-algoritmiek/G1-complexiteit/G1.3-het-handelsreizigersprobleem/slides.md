@@ -123,7 +123,7 @@ clicks: 3
 
 # n! groeit nog harder dan 2ⁿ
 
-Zo'n product heet faculteit: 5! = 5 · 4 · 3 · 2 · 1. Bij n steden zijn er (n − 1)! / 2 rondreizen.
+Een product als 5 · 4 · 3 · 2 · 1 heet een faculteit. Je schrijft het als 5!. Bij n steden zijn er (n − 1)! / 2 rondreizen.
 
 <Voorspel :rijen="[
   { code: '5!', uit: '120', bij: '2⁵ is maar 32' },

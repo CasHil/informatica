@@ -40,7 +40,7 @@ Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zel
 
 # Dit komt er in M2: van proces tot systeem
 
-- M2.1 en M2.2: toestand, dan regelkring
+- M2.1 en M2.2: toestand, dan meten en bijsturen
 - M2.3: op tijd reageren
 - M2.4 en M2.5: model, opstelling, besturing
 - M2.6: de eindopdracht

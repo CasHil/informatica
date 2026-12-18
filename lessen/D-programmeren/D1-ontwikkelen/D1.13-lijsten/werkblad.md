@@ -56,13 +56,13 @@ nummer = int(input("Welk cijfer? "))
 > print(cijfers[0])       # 7: het element met index 0
 > print(len(cijfers))     # 5: de lengte
 > cijfers[1] = 6          # het element met index 1 wordt 6
-> cijfers.append(4)       # achteraan komt een element bij
+> cijfers.append(4)       # na de naam van de lijst een punt: er komt achteraan een element bij
 > leeg = []               # een lege lijst
 > ```
 >
 > Vraag je een index die niet bestaat, dan krijg je een `IndexError`. Print je een lijst met tekst erin, dan laat Python enkele aanhalingstekens zien: `['Sam', 'Noor']`. Dat betekent hetzelfde als dubbele.
 
-Schrijf na elke regel op hoe de lijst eruitziet. Staat er een `print`, schrijf dan ook op wat er op het scherm komt. Programma a doen we samen, b doe je met je buur en c alleen.
+Schrijf na elke regel op hoe de lijst eruitziet. Regel 1 is de bovenste regel. Staat er een `print`, schrijf dan ook op wat er op het scherm komt. Programma a doen we samen, b doe je met je buur en c alleen.
 
 **a.** Vul de tabel in.
 
@@ -190,7 +190,7 @@ print(cijfers[nummer])
 
 **e.** (vwo) Haal de `if` van d even weg en typ 0. Je krijgt geen foutmelding. Wat krijg je wel? ..........
 
-**f.** (vwo) Welke index gebruikt Python hier, en wat betekent die?
+**f.** (vwo) Welke index gebruikt Python hier, en wat betekent die? Tip: probeer `print(cijfers[-1])`.
 
 ..............................................................................
 
@@ -212,7 +212,7 @@ q[0] = 99
 print(p)
 ```
 
-**a.** Voorspel zonder computer wat regel 4 en regel 9 printen.
+**a.** Voorspel zonder computer wat regel 4 en regel 9 printen. Tel vanaf de bovenste regel en tel de lege regel mee.
 
 ..............................................................................
 
@@ -263,7 +263,7 @@ for i in range(60):
 print(tellers)
 ```
 
-**a.** Doe dit op papier. De lijst is `[2, 0, 1, 3, 0, 1]` en de volgende worp is 4. Hoe ziet de lijst eruit na regel 6? ..........
+**a.** Doe dit op papier. De lijst is `[2, 0, 1, 3, 0, 1]` en de volgende worp is 4. Hoe ziet de lijst eruit na de regel met `tellers[worp - 1]`? ..........
 
 **b.** Waarom staat er `worp - 1` en niet `worp`?
 

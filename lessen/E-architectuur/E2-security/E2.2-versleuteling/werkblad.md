@@ -65,13 +65,13 @@ Je logt op open wifi in op een site, met het wachtwoord `zomer`. Iemand luistert
 
 **b.** In welke laag gebeurt het versleutelen en ontsleutelen? En in welke laag zit de meeluisteraar?
 
-**c.** Tegen welke bedreiging uit E2.1 helpt HTTPS: afluisteren, diefstal of verlies, overbelasting of misbruik van een fout? Welke eigenschap beschermt het?
+**c.** Tegen welke bedreiging uit de vorige les helpt HTTPS: afluisteren, diefstal of verlies, overbelasting of misbruik van een fout? Welke eigenschap beschermt het?
 
 **d.** Een laptop is gestolen. De schijf is versleuteld en de dief heeft de sleutel niet. Welke eigenschap blijft in stand? En welke is voor de eigenaar wel geraakt?
 
 ## Opdracht 4: een sleutel afspreken met getallen (vwo)
 
-Daan en Yara spreken openlijk af: p = 23 en g = 5. Daan kiest het geheime getal 8, Yara het geheime getal 5. "x mod 23" is de rest bij deling door 23 (in Python: `x % 23`). Je mag een rekenmachine gebruiken.
+Daan en Yara spreken openlijk af: p = 23 en g = 5. Daan kiest het geheime getal 8, Yara het geheime getal 5. "x mod 23" is de rest bij deling door 23 (in Python: `x % 23`). 5^8 betekent 5 tot de macht 8, dus 8 keer 5 met elkaar vermenigvuldigd. Je mag een rekenmachine gebruiken.
 
 > **Zo houd je de getallen klein.** Reken in stappen en neem na elke stap de rest. 5^2 = 25, rest 2. Dus 5^4 = 2 · 2 = 4.
 

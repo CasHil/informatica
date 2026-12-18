@@ -39,7 +39,7 @@ Brug: "Vandaag kijk je terug op jullie product. Niet alleen op wat het kan, maar
 
 # Pauzehap: wie wint, wie verliest?
 
-Pauzehap is de bestel-app van de kantine uit F1.3. Schrijf drie mensen op die er beter van worden, en één die er slechter van wordt.
+Pauzehap is de bestel-app van de kantine. Schrijf drie mensen op die er beter van worden, en één die er slechter van wordt.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Pauzehap kennen ze: de bestel-app van de schoolkantine uit F1.3. Bestel vooraf, haal om 10:25 af.

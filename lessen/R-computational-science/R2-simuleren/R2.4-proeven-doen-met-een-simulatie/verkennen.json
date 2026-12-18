@@ -26,7 +26,7 @@
         "antwoord": "Heel ver: van 1,2 tot 28,0. Met 5 runs weet je het gemiddelde niet."
       },
       {
-        "vraag": "Wat gebeurt er met de spreiding bij 100 en bij 500 runs?",
+        "vraag": "Hoe ver liggen de uitkomsten uit elkaar bij 100 en bij 500 runs?",
         "antwoord": "Bij 100 runs liggen ze tussen 15,0 en 21,7, bij 500 runs tussen 20,0 en 20,6. Hoe meer runs, hoe dichter ze bij elkaar liggen."
       },
       {

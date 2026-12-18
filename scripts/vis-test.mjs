@@ -17,6 +17,7 @@ import { dirname, extname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
+import { kiesChromium } from './chromium.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
@@ -68,7 +69,7 @@ const srv = createServer((q, r) => {
   r.end(readFileSync(p))
 }).listen(0)
 const port = srv.address().port
-const { chromium } = require('playwright-chromium')
+const chromium = await kiesChromium(require)
 const browser = await chromium.launch()
 const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
 const contrastFouten = async (pg, waar) => (await pg.evaluate(CONTRAST)).map((c) => `contrast ${c.ratio}:1, nodig ${c.nodig}:1 (${waar}): "${c.tekst}" ${c.fg} op ${c.bg}, ${c.px}px, in ${c.doel}`)

@@ -111,7 +111,7 @@ Boek en afdeling: ..............................................................
 
 ## Opdracht 4: vier korte situaties
 
-Schrijf bij elke situatie het verband op, en zeg het in twee zinnen.
+Schrijf bij elke situatie het verband op, in twee zinnen.
 
 **a.** Een auto heeft één eigenaar. Een eigenaar kan meerdere auto's hebben.
 

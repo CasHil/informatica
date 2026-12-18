@@ -23,7 +23,7 @@ const rampen = [
   'De tas met laptop wordt gestolen',
   'De opslag in de laptop valt uit',
   'Een map is gewist en je merkt het pas na een week',
-  'Ransomware versleutelt alles',
+  'Ransomware: een virus versleutelt alles en eist losgeld',
   'Brand in het kantoor',
 ]
 /** overleeft[opzet][ramp] */

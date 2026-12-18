@@ -4,11 +4,11 @@ Naam: ______________________  Klas: __________  Partner: ______________________
 
 Wij kiezen spoor: **A de rondreis** (`rondreis.py`)  of  **B de rugzak** (`rugzak.py`). Omcirkel.
 
-Je meet samen met je partner, maar je vult je eigen meetkaart in (laatste bladzijde). Vandaag zijn er drie mijlpalen. Een handtekening zet je pas als het echt klopt.
+Je meet samen met je partner (je docent geeft je het bestand), maar je vult je eigen meetkaart in (laatste bladzijde). Vandaag zijn er drie mijlpalen. Een handtekening zet je pas als het echt klopt.
 
 | Mijlpaal | Wat | Wie tekent | Handtekening |
 | --- | --- | --- | --- |
-| 1 | Mijn voorspelling klopt (stap 1) | buurtweetal | |
+| 1 | Mijn voorspelling klopt (stap 1) | buurtweetal (het tweetal naast je) | |
 | 2 | De kwaliteit is gemeten (stap 3) | docent | |
 | 3 | Mijn meetkaart is af (stap 4) | buurtweetal | |
 
@@ -38,7 +38,7 @@ Open je bestand en draai het. Je ziet twee tabellen: eerst hoe lang **alles prob
 | 20 (voorspeld) | | | |
 | 20 (gemeten) | | | |
 
-**a.** Vul de laatste kolom in voor de gemeten rijen: deel elke tijd door de tijd in de rij erboven.
+**a.** Vul de laatste kolom in voor de gemeten rijen: deel elke tijd door de tijd in de rij erboven. De eerste rij heeft niets erboven: laat die leeg.
 
 **b.** Kies je factor: neem het laatste getal uit die kolom. Dat getal is het betrouwbaarst, want daar is de tijd het langst.
 
@@ -98,7 +98,7 @@ Mijn grens van een dag: n = ............
 
 ## Stap 3: hoe goed is de gulzige regel? (6 minuten)
 
-Onder aan de uitvoer staan drie kaarten (A) of drie sets (B). De gulzige regel is "steeds naar de dichtstbijzijnde stad" (A) of "steeds het voorwerp met de meeste punten per kilo dat nog past" (B).
+Onder aan de uitvoer staan drie kaarten (A) of drie sets (B). Het zaad is het nummer van de kaart of de set. De gulzige regel is "steeds naar de dichtstbijzijnde stad" (A) of "steeds het voorwerp met de meeste punten per kilo dat nog past" (B).
 
 **Spoor A: procent langer = (gulzig − beste) : beste × 100.**
 
@@ -130,7 +130,7 @@ Mijlpaal 2: de docent komt langs en stelt je een vraag over je kaart. Schrijf de
 
 ### Hoeveel stappen? (vwo)
 
-De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! routes (A) of 2ⁿ rugzakken (B) na.
+De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! routes (A; dat is (n − 1) × (n − 2) × … × 1) of 2ⁿ rugzakken (B) na.
 
 **e.** Reken beide uit. Spoor A bij 9 steden: n × n = ......, (n − 1)! = ...... Spoor B bij 16 voorwerpen: n × n = ......, 2ⁿ = ......
 
@@ -150,11 +150,11 @@ Wat deed mijn partner? .........................................................
 
 Hulp of bronnen (wie, wat, waarvoor): ...............................................................
 
-Afspraak, net als bij het eigen programma: ik kan elke regel van mijn meetkaart uitleggen, en ik zeg erbij waar een getal vandaan komt.
+Afspraak: ik kan elke regel van mijn meetkaart uitleggen, en ik zeg erbij waar een getal vandaan komt.
 
 ---
 
-# Mijn meetkaart (scheur hem van het werkblad af en neem hem mee naar G2.5)
+# Mijn meetkaart (scheur hem van het werkblad af en neem hem mee naar de volgende les, de eindopdracht)
 
 Naam: ______________________  Spoor: A rondreis / B rugzak  Mijn computer: ______________________
 

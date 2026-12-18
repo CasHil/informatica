@@ -67,11 +67,11 @@
     "component": "Handdruk",
     "slug": "tcp-handdruk-en-time-out",
     "titel": "TCP-handdruk en time-out",
-    "intro": "Voordat twee computers gegevens sturen, controleren ze met een **handdruk** van drie berichten of de ander er is; daarna wordt elk stukje bevestigd, en wat niet bevestigd wordt, gaat na een wachttijd opnieuw. Zo werkt het protocol TCP. Links staat de client (jouw computer), rechts de server, en de tijd loopt naar beneden; klik op **Volgende** om stap voor stap te volgen.",
+    "intro": "Voordat twee computers gegevens sturen, controleren ze met een **handdruk** van drie berichten of de ander er is; daarna wordt elk stukje bevestigd, en wat niet bevestigd wordt, gaat na een wachttijd opnieuw. Zo werkt het protocol TCP. Links staat de klant (jouw computer), rechts de server, en de tijd loopt naar beneden; klik op **Volgende** om stap voor stap te volgen.",
     "begrippen": [
       {
-        "term": "Client en server",
-        "uitleg": "De client is de computer die iets vraagt, zoals jouw laptop. De server is de computer die antwoordt, zoals die van een website."
+        "term": "Klant en server",
+        "uitleg": "De klant is de computer die iets vraagt, zoals jouw laptop. De server is de computer die antwoordt, zoals die van een website."
       },
       {
         "term": "Protocol",
@@ -101,12 +101,12 @@
         "antwoord": "Het eerste stuk, HAL, begint bij volgnummer 1001 en is 3 tekens lang: 1001, 1002 en 1003. Het eerstvolgende teken is dus 1004."
       },
       {
-        "vraag": "Stel dat niet stuk 2 verloren gaat, maar de bevestiging van stuk 1. Wat ziet de client, en wat doet hij?",
+        "vraag": "Stel dat niet stuk 2 verloren gaat, maar de bevestiging van stuk 1. Wat ziet de klant, en wat doet hij?",
         "antwoord": "Hij ziet alleen dat er geen bevestiging komt, precies als bij een verloren stuk. Na de time-out stuurt hij stuk 1 opnieuw. De server heeft het al, ziet aan het volgnummer 1001 dat het een herhaling is, en bevestigt nog eens."
       },
       {
-        "vraag": "Waarom heeft de client een time-out nodig? Waarom stuurt hij niet meteen opnieuw?",
-        "antwoord": "Een bevestiging kan ook gewoon wat later komen. Stuurt de client meteen opnieuw, dan krijgt de server steeds stukken dubbel en wordt het net onnodig druk."
+        "vraag": "Waarom heeft de klant een time-out nodig? Waarom stuurt hij niet meteen opnieuw?",
+        "antwoord": "Een bevestiging kan ook gewoon wat later komen. Stuurt de klant meteen opnieuw, dan krijgt de server steeds stukken dubbel en wordt het net onnodig druk."
       }
     ],
     "kern": "Voor de gegevens komt een handdruk van drie berichten, zodat beide kanten weten dat de ander er is. Elk stuk wordt bevestigd, en wat na een time-out niet is bevestigd, wordt opnieuw gestuurd."

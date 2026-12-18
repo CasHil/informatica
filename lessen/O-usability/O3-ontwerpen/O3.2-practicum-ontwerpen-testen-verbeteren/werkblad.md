@@ -2,16 +2,18 @@
 
 Namen: ............................................ en ............................................  Klas: ..............
 
-Dit werkblad is je dossier. Je vult het in deze les in, maakt het thuis af en neemt het mee naar O3.3, de eindopdracht.
+Dit werkblad is je dossier. Je vult het in deze les in, maakt het thuis af en neemt het mee naar de volgende les, de eindopdracht (O3.3).
 
 ## De planning en de mijlpalen
+
+Een mijlpaal is een moment waarop je laat zien wat er al ligt. Afgetekend betekent dat de docent of tester zijn handtekening zet.
 
 | Mijlpaal | Wanneer | Wat moet er liggen | Wie tekent af | Afgetekend |
 | --- | --- | --- | --- | --- |
 | 1 Ontwerp v1 klaar | 0:23 | Opdracht, taak, minstens vier schermen, drie keuzes met model en verwachting | docent, tijdens de testronde | |
 | 2 Twee tests gedaan | 0:34 | Notulistblad van twee testers, ondertekend door de testers | de testers zelf | |
 | 3 Verbeterlijst | 0:44 | Matrix met ernst en score, twee (havo) of drie (vwo) verbeterpunten in drie delen | docent, met een vraag aan jullie allebei | |
-| 4 Versie 2 | 0:46 of thuis | Minstens één verbetering getekend in versie 2, klopt-niet-regel ingevuld | docent, begin van O3.3 | |
+| 4 Versie 2 | 0:46 of thuis | Minstens één verbetering getekend in versie 2, de kolom "Klopt het?" ingevuld | docent, begin van O3.3 | |
 
 Wat niet af is, maak je thuis af voor O3.3.
 
@@ -98,7 +100,7 @@ Handtekening tester 2: ..............................
 
 **De matrix.** Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip bij elke tester die het probleem kreeg. Score = ernst × aantal testers.
 
-| Letter | Probleem (korte naam) | Tester 1 | Tester 2 | Aantal | Ernst (1 tot 4) | Score | Plek |
+| Letter | Probleem (korte naam) | Tester 1 | Tester 2 | Aantal | Ernst (1 tot 4) | Score | Plek in de volgorde |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Voorbeeld (Studieplek) | Niet te zien welke plek vrij is | ● | | 1 van 2 | 3 | 3 | 1 |
 | A | | | | | | | |

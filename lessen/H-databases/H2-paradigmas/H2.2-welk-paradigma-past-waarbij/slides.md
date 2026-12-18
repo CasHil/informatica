@@ -138,7 +138,7 @@ for boek in boeken:
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 22px">
 
-Een lus langs alle documenten. Mis je er één, dan heeft één persoon twee namen.
+Een lus langs alle documenten. Mis je er één, dan heeft één persoon twee namen: een tegenspraak.
 
 </div>
 

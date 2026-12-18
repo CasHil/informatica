@@ -4,9 +4,9 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: volg een nepbericht en de correctie
 
-In een groep van 36 mensen plaatst iemand een nepbericht. Drie rondes later komt er een correctie.
+In een groep van 36 mensen plaatst iemand een nepbericht. Drie rondes later komt er een correctie. Een ronde is één keer doorsturen: wie het bericht net zag, stuurt het misschien door naar vier contacten.
 
-**a.** Wie bereikt na acht rondes meer mensen? Schrijf je letter van slide 5 op: ........
+**a.** Wie bereikt na acht rondes meer mensen? Schrijf de letter op die je bij de voorspelvraag koos: ........
 
 **b.** Vul de tabel in terwijl je de simulatie bekijkt.
 
@@ -79,11 +79,11 @@ Schrijf bij elk effect de schakel (**M**aken, **V**erspreiden of **C**ontroleren
 
 ## Opdracht 5: denk na over het model (vwo)
 
-**a.** In het model sturen 8 van de 10 mensen het nepbericht door, en 4 van de 10 de correctie. Stel dat een label "niet gecontroleerd" het nepbericht terugbrengt naar 6 van de 10. Wat verwacht je van de twee tellers na acht rondes? Geef een reden; je hoeft niet te rekenen.
+**a.** In het model sturen 8 van de 10 mensen het nepbericht door, en 4 van de 10 de correctie. Stel dat een label "niet gecontroleerd" het nepbericht terugbrengt naar 6 van de 10. Wat verwacht je van het aantal mensen dat het nepbericht ziet en het aantal dat de correctie ziet, na acht rondes? Geef een reden; je hoeft niet te rekenen.
 
 ...........................................................................................
 
-**b.** Een lezer zegt: "In jullie model deelt iedereen met dezelfde vier mensen. In het echt kent iedereen ook mensen buiten zijn groep." Noem twee aannames van het model. Wat verandert er als ze niet kloppen?
+**b.** Een lezer zegt: "In jullie model deelt iedereen met dezelfde vier mensen. In het echt kent iedereen ook mensen buiten zijn groep." Noem twee aannames van het model (dingen die het model als waar neemt). Wat verandert er als ze niet kloppen?
 
 ...........................................................................................
 

@@ -7,7 +7,7 @@ Naam: ............................................  Klas: ..............
 > **De twee algoritmen.**
 >
 > - **Insertion sort** (sorteren door invoegen): pak elke ronde de volgende kaart en laat hem naar links zakken. Is de buur links groter, dan wissel je. Zo niet, dan ligt de kaart goed en is de ronde klaar. Ronde 1 pakt de tweede kaart.
-> - **Selection sort** (sorteren door selectie, uit B1.4): zoek elke ronde het kleinste getal in het ongesorteerde deel en wissel het met het eerste getal van dat deel.
+> - **Selection sort** (sorteren door selectie, uit de vorige les): zoek elke ronde het kleinste getal in het ongesorteerde deel en wissel het met het eerste getal van dat deel.
 
 ## Opdracht 1: sorteer met insertion sort
 

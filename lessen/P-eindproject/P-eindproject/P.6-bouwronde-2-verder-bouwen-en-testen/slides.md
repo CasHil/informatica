@@ -74,7 +74,7 @@ build: words
 # Elk criterium krijgt <Marker>een test</Marker>
 
 <!--
-ONTDEKKEN (0:08 tot 0:09). De ontdekking krijgt een naam. Een acceptatiecriterium zegt wanneer een eis klaar is; een test voert dat criterium uit. Bij een eis zonder test weet je niet of hij werkt.
+ONTDEKKEN (0:08 tot 0:09). De ontdekking krijgt een naam. Een criterium zegt wanneer een eis klaar is; een test voert dat criterium uit. Bij een eis zonder test weet je niet of hij werkt.
 Alles wat je in D2.3 deed (gewoon, rand, ongeldig; assert) is hier hetzelfde, nu per eis van de groep.
 -->
 

@@ -22,7 +22,7 @@ clicks: 1
 
 # Wat is -3 in vier bits?
 
-Ophalen uit C4.3. Schrijf de letter op je wisbordje.
+Ophalen van negatieve getallen in binair. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['1100', '1101', '1011', '0011']" :goed="1" />
 
@@ -195,6 +195,8 @@ clicks: 5
 
 # De opdrachtcode kiest welke uitkomst naar buiten gaat
 
+De nul-vlag is 1 als de uitkomst 0000 is.
+
 <Rekeneenheid :reeks="[
   { a: '0101', b: '0011', op: 0 },
   { a: '0101', b: '0011', op: 1 },
@@ -293,7 +295,7 @@ layout: end
 
 # Wat kan een processor allemaal?
 
-Volgende les: de instructieset
+Volgende les: de opdrachten die een processor begrijpt
 
 <!--
 AFSLUITING (0:49). We hebben een opteller, een geheugenbit en een rekeneenheid. Wat een processor allemaal kan, staat in een lijst opdrachten: de instructieset (K3.1). Ik stel de klas een vraag die ze nog niet beantwoorden: "Een rekeneenheid kiest met een code van twee bits. In welke vorm staat zo'n opdracht in het geheugen?" K3.1 begint met dat antwoord: een getal.

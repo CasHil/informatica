@@ -24,7 +24,7 @@ Schrijf het briefje volgens die vorm (Yara, 5 juni, 12:15 uur, 2 personen): ....
 
 ## Het protocol BESTEL
 
-Je hebt dit protocol bij alle opdrachten nodig. Een klant bestelt pannenkoeken bij een server. Elke pannenkoek kost 3 euro.
+Je hebt dit protocol bij alle opdrachten nodig. Een klant bestelt pannenkoeken bij een server. Elke pannenkoek kost 3 euro. De soort is de vulling, zoals jam of kaas.
 
 **Formaat**
 
@@ -152,7 +152,7 @@ Een slimme deurbel stuurt een melding naar je telefoon. Met je telefoon kun je d
 
 ## Opdracht 5: Programmeer een server in Python
 
-De functie `antwoord` bekijkt één bericht en geeft het antwoord van de server. Ze kijkt alleen naar het formaat.
+De functie `antwoord` bekijkt één bericht en geeft het antwoord van de server. Ze kijkt alleen naar het formaat. `isdigit()` geeft `True` als de tekst alleen uit cijfers bestaat.
 
 ```python
 def antwoord(bericht):

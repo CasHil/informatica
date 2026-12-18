@@ -22,7 +22,7 @@ clicks: 1
 
 # Criterium: 4 van de 5 binnen 2 minuten. Gehaald?
 
-Uit O2.1. Tijden van vijf testers: 1:30, 1:50, 3:30, 1:40, 1:55.
+Uit de vorige les. Tijden van vijf testers: 1:30, 1:50, 3:30, 1:40, 1:55.
 
 <Keuze :opties="['Ja, 4 van de 5 binnen 2 minuten', 'Nee, een tester was te traag', 'Nee, het gemiddelde is boven 2 minuten', 'Dat weet je niet']" :goed="0" />
 

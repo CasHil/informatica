@@ -8,9 +8,9 @@ Leg je kansblad van P.1 (blad 1 tot en met 3) op tafel. Blad 4 is mijlpaal 2: de
 
 ## Yara's korting: welke twee bedragen test je?
 
-Eis van de bakkerij: het programma geeft 10% korting als de bestelling 20 euro of meer is.
+Eis van Yara's bakkerij: het programma geeft 10% korting als de bestelling 20 euro of meer is.
 
-Kies twee bedragen: één op de grens en één net eronder. Vul in wat de klant dan betaalt.
+Kies twee bedragen: één op de grens (waar de uitkomst verandert) en één net eronder. Vul in wat de klant dan betaalt.
 
 | Als de bestelling ... euro is | dan betaalt de klant ... euro |
 | --- | --- |
@@ -32,7 +32,7 @@ Pak één briefje tegelijk en vraag: **wat gebeurt er met het probleem van de ge
 | Het probleem is niet meer opgelost | **moet** | 1 |
 | Opgelost, maar lastiger | **zou moeten** | 2 |
 | De gebruiker merkt het amper | **kan** | 3 |
-| Een ander probleem, of het kan niet met een tekstprogramma | **nu niet** | 4 |
+| Een ander probleem, of het kan niet met een programma dat alleen tekst toont | **nu niet** | 4 |
 
 Liggen er meer dan zes briefjes op stapel 1? Schrap er dan één en kijk of het probleem nog is opgelost. Vier tot zes is goed.
 
@@ -55,6 +55,8 @@ Schrijf de lijst over:
 ### Stap 3: schrijf bij elke moet-eis een criterium (7 minuten)
 
 Verdeel de moet-eisen over de groepsleden. Schrijf bij elke eis een invoer, wat de gebruiker dan ziet en een test op de grens. Heeft de eis geen getal ("toont de lijst")? Kies dan een randgeval, zoals "de lijst is leeg".
+
+> **Zo werkt het.** Eis: het programma meldt of er genoeg spelers zijn (minstens 8). Als: 8 spelers komen. Dan: er staat "Genoeg: de training gaat door". Test op de grens: bij 7 spelers staat er "Te weinig: nog 1 speler nodig".
 
 | nr | Als (invoer) | Dan (wat de gebruiker ziet) | Test op de grens: invoer en uitkomst | Wie schreef het? |
 | --- | --- | --- | --- | --- |

@@ -15,7 +15,7 @@
       },
       {
         "term": "Selection sort",
-        "uitleg": "Sorteert door elke ronde de kleinste van de rest naar voren te zetten. Bij n getallen zijn dat n(n − 1)/2 vergelijkingen."
+        "uitleg": "Sorteert door elke ronde de kleinste van de rest naar voren te zetten. Bij n getallen zijn dat n(n − 1)/2 vergelijkingen: bij n = 8 is dat 7 + 6 + … + 1 = 28."
       },
       {
         "term": "Lineair zoeken",
@@ -23,7 +23,7 @@
       },
       {
         "term": "Binair zoeken",
-        "uitleg": "Zoekt in een gesorteerde rij door steeds in het midden te kijken; de helft valt dan af. In het ergste geval zijn dat ⌊log₂ n⌋ + 1 vergelijkingen."
+        "uitleg": "Zoekt in een gesorteerde rij door steeds in het midden te kijken; de helft valt dan af. In het ergste geval zijn dat er 10 bij 1000 getallen, en bij elke verdubbeling van n komt er één bij."
       }
     ],
     "onderschriften": [
@@ -119,7 +119,7 @@
         "antwoord": "Bij n = 1000 heeft binair zoeken hoogstens 10 vergelijkingen nodig. Dat is een heel lage lijn, vlak boven de horizontale as."
       },
       {
-        "vraag": "Selection sort doet n(n − 1)/2 vergelijkingen. Wat gebeurt er met zijn lijn?",
+        "vraag": "Selection sort doet n(n − 1)/2 vergelijkingen (bij n = 8: 7 + 6 + … + 1 = 28). Wat gebeurt er met zijn lijn?",
         "antwoord": "De lijn gaat bij n = 46 door de bovenkant van de grafiek: bij n = 45 is het 990 en bij 46 al 1035. Lineair zoeken doet dan pas 46."
       },
       {

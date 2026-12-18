@@ -40,7 +40,7 @@ clicks: 1
 
 # Het bericht gaat naar 100 mensen. Kans op een misser?
 
-Elke medewerker let 19 van de 20 keer goed op. Schrijf je gok op.
+Een misser is een klik of fout. Elke medewerker let 19 van de 20 keer goed op. Schrijf je gok op.
 
 <Keuze :opties="['5%', '25%', '50%', 'Meer dan 99%']" :goed="3" />
 

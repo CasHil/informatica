@@ -81,7 +81,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het snelste doel voorspellen met D : W
+- Het snelste doel voorspellen met afstand en breedte
 - Een ontwerp verbeteren en de rand uitleggen
 - Voorspellen hoe keuzetijd groeit per verdubbeling
 

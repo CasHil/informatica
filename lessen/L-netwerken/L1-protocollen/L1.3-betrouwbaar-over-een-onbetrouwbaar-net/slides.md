@@ -22,7 +22,7 @@ clicks: 1
 
 # Een router stuurt een pakketje door. Welke kop is nieuw?
 
-Uit L1.2. Schrijf de letter op je wisbordje.
+Dit ging over de reis van het pakketje (vorige les). Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Verbinding', 'Internet', 'Transport', 'Toepassing']" :goed="0" />
 
@@ -212,6 +212,8 @@ class: cols-2-slide
 ---
 
 # Betrouwbaar kost tijd
+
+Twee protocollen voor de laag transport: TCP en UDP.
 
 <div class="cols-2">
 <div>

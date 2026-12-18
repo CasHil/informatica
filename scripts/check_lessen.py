@@ -339,6 +339,10 @@ def main():
     for styled in sorted((ROOT / "addon").rglob("*")):
         if styled.suffix in {".vue", ".css", ".ts"} and "node_modules" not in styled.parts and OUDE_GROENEN.search(styled.read_text(encoding="utf-8")):
             problems.append(f"addon/{styled.relative_to(ROOT / 'addon')}: oud bosgroen. Gebruik de themakleuren uit addon/styles/merk.css")
+    # Words a student meets before the lesson that explains them (ratchet over voorkennis-basis.json).
+    sys.path.insert(0, str(Path(__file__).parent))
+    import voorkennis
+    problems.extend(voorkennis.controleer())
     if problems:
         print(f"{len(problems)} probleem/problemen in {len(lessons)} les(sen):")
         for p in problems:

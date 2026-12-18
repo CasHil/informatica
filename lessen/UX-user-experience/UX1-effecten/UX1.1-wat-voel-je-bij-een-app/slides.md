@@ -269,7 +269,7 @@ Ik laat ze pas zelfstandig werken als controle 3, 4 en 5 goed gingen.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo 2 en 3, vwo 3 en 4
+- Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5

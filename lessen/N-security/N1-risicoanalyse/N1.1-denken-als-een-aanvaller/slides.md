@@ -160,6 +160,7 @@ build: words
 ---
 
 # Alle plekken samen: het <Marker>aanvalsoppervlak</Marker>
+Een plek is een ingang: waar iets binnenkomt, zoals een knop of een verbinding.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de naam voor wat ze net zelf vonden. Aanvalsoppervlak is: alle plekken waar een aanvaller iets kan proberen. Een plek is een plek waar iets binnenkomt, weggaat of een mens iets doet.

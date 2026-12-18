@@ -22,7 +22,7 @@ clicks: 1
 
 # Toevalskans 0,18, 15 gebruikers per versie
 
-Uit O2.4. Welke conclusie klopt? Schrijf de letter op.
+Toevalskans: het deel van de schudrondes dat toevallig zo'n groot verschil geeft. Boven 0,05 is het verschil niet aangetoond. Welke conclusie klopt?
 
 <Keuze :opties="['Bewezen dat B beter is', 'Niet aangetoond dat B beter is', 'A en B zijn gelijk', 'Aangetoond dat B beter is']" :goed="1" />
 
@@ -39,7 +39,7 @@ layout: statement
 
 # Fitrun test twee versies. Wat tel je?
 
-Schrijf op je wisbordje één ding dat je zou meten.
+Fitrun is een app voor hardlopers. A: het abonnement loopt stil door na de proefweek. B: een melding op dag 6. Schrijf op je wisbordje één ding dat je zou meten.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Fitrun (uit UX1.6). Versie A: stil abonnement na de proefweek. Versie B: de eerlijke melding op dag 6 met opzeggen in één tik. Elke versie krijgt 200 gebruikers.
@@ -70,7 +70,7 @@ build: words
 
 # Wat je meet, bepaalt <Marker>wie wint</Marker>
 
-Kies je maat dus met zorg.
+Een maat is een getal dat je meet om iets te weten. Kies hem dus met zorg.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een maat is een getal dat je meet om iets te weten over een effect. Het woord "maat" krijgt hier zijn betekenis; vanaf nu zeg ik "maat" en niet "meting" of "cijfer".
@@ -135,7 +135,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 7 opnieuw en vraag ik bij elke m
 
 # Dezelfde schudtest, nu met cijfers
 
-In de pot staan cijfers van 1 tot 5. Je vergelijkt de som van twee even grote groepen.
+In de pot zitten alle cijfers van A en B samen, van 1 tot 5. Je vergelijkt de som van twee even grote groepen.
 
 | | cijfers van 10 gebruikers | som |
 | --- | --- | --- |
@@ -219,6 +219,8 @@ clicks: 4
 ---
 
 # Snelle maat, hoofdmaat of tegenmaat?
+
+De snelle maat is makkelijk te meten, maar staat ver van het doel.
 
 <Besluit />
 

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo zoek je een naam op.** Lees de naam **van rechts naar links**. De resolver vraagt eerst de wortelserver, dan de server van het topniveau (zoals `.example`), dan de server van het domein. Elk loket geeft een **verwijzing** naar een volgend loket of een **adres**. De resolver **onthoudt** wat hij leert, zo lang als de TTL zegt.
+> **Zo zoek je een naam op.** Lees de naam **van rechts naar links**. De **resolver** is de server die voor jou de naam opzoekt. Hij vraagt eerst de wortelserver, dan de server van het topniveau (zoals `.example`), dan de server van het domein. Elk loket geeft een **verwijzing** naar een volgend loket of een **adres**. De resolver **onthoudt** wat hij leert, zo lang als de TTL zegt (de TTL is de tijd dat hij een antwoord mag onthouden).
 
 ## De loketten
 
@@ -77,7 +77,7 @@ De fietsclub gaat morgen verhuizen en wil dat iedereen snel het nieuwe adres kri
 
 ## Opdracht 4: leg uit waarom DNS niet één groot boek is (havo)
 
-**a.** Noem twee problemen als alle namen van de wereld in één DNS-boek op één computer stonden. (Denk aan de wachtrij van les L1.4 en aan wat er gebeurt als die computer uitvalt.)
+**a.** Noem twee problemen als alle namen van de wereld in één DNS-boek op één computer stonden. (Denk aan de volle rij in een router uit de les over drukte en aan wat er gebeurt als die computer uitvalt.)
 
 **b.** Schrijf op welk probleem het geheugen van de resolver oplost.
 
@@ -95,7 +95,7 @@ Een domeinserver geeft niet alleen adressen. Elk antwoord heeft een soort.
 | MX | |
 | CNAME | |
 
-Betekenissen: **a** de mailserver van het domein; **b** welke server over het domein gaat (een verwijzing); **c** een IPv4-adres bij de naam; **d** een andere naam voor dezelfde computer; **e** een IPv6-adres bij de naam.
+Betekenissen: **a** de mailserver van het domein; **b** welke server over het domein gaat (een verwijzing); **c** een IPv4-adres bij de naam; **d** een andere naam voor dezelfde computer; **e** een IPv6-adres bij de naam (een nieuwer, langer soort adres).
 
 **b.** In de loketten van dit werkblad is `fietsclub` in loket R een verwijzing en `www` in loket T een adres. Schrijf bij allebei de soort op.
 
@@ -103,7 +103,7 @@ Betekenissen: **a** de mailserver van het domein; **b** welke server over het do
 
 ## Opdracht 6: bouw een resolver in Python (extra)
 
-Je hebt een computer met Python nodig. Dit programma is de resolver van de loketten. Je kent dictionaries uit D1.16.
+Je hebt een computer met Python nodig. Dit programma is de resolver van de loketten. Je kent dictionaries uit de kernlessen over programmeren.
 
 ```python
 servers = {

@@ -2,13 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Een kop thee van 90 graden staat in een kamer van 20 graden. Elke vijf minuten is de temperatuur gemeten. Het model rekent elke minuut één keer `temp = temp - factor * (temp - 20)`.
+Een kop thee van 90 graden staat in een kamer van 20 graden. Elke vijf minuten is de temperatuur gemeten. Het model rekent elke minuut één keer `temp = temp - factor * (temp - 20)`. De *factor* is het deel van het verschil met de kamer dat elke minuut verdwijnt.
 
 | minuut | 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **meting** | 90,0 | 80,0 | 72,0 | 65,5 | 60,0 | 55,0 | 51,0 | 46,5 | 43,5 | 41,5 | 38,5 | 36,5 | 33,5 |
 
-> **Zo reken je.** De **afwijking** van een meetpunt is model min meting. Bij plus zit het model te hoog, bij min te laag. De **gemiddelde afwijking** is het gemiddelde van de afwijkingen zonder plus of min.
+> **Zo reken je.** De **afwijking** van een meetpunt is model min meting. Bij plus zit het model te hoog, bij min te laag. De **gemiddelde afwijking** is het gemiddelde van de afwijkingen zonder teken, dus zonder plus of min.
 
 ## Opdracht 1: welk model past beter?
 
@@ -44,7 +44,7 @@ De computer heeft de gemiddelde afwijking over het hele uur (alle 13 metingen) u
 
 ## Opdracht 3: toetsen op nieuwe metingen
 
-Noor stelt de factor af op de eerste zeven metingen (tot en met minuut 30). Ze vindt factor = 0,028, met een gemiddelde afwijking van 0,5 graden. Daarna kijkt ze naar de zes metingen van minuut 35 tot en met 60, die ze bij het afstellen niet gebruikte. Daar is de gemiddelde afwijking 1,3 graden.
+Noor stelt de factor af (ze kiest hem zo dat het model past) op de eerste zeven metingen (tot en met minuut 30). Ze vindt factor = 0,028, met een gemiddelde afwijking van 0,5 graden. Daarna kijkt ze naar de zes metingen van minuut 35 tot en met 60, die ze bij het afstellen niet gebruikte. Daar is de gemiddelde afwijking 1,3 graden.
 
 **a.** Is het model volgens deze getallen goed? Leg uit.
 
@@ -95,7 +95,7 @@ for factor in [0.02, 0.025, 0.03, 0.035]:
 
 **b.** Typ het programma over en draai het. Klopte je voorspelling?
 
-**c.** Zet factor 0,027 erbij in de lijst onderaan. Wat is de gemiddelde afwijking bij 0,027?
+**c.** Zet factor 0.027 erbij in de lijst onderaan (Python schrijft een punt, geen komma). Wat is de gemiddelde afwijking bij 0,027?
 
 ## Opdracht 6: kwadraten (vwo)
 
@@ -105,13 +105,13 @@ Twee modellen hebben elk vier afwijkingen (zonder teken). Model P: 1, 1, 1, 1. M
 
 **b.** Neem van elke afwijking het kwadraat (1 wordt 1, 4 wordt 16). Bereken voor P en voor Q het gemiddelde van die kwadraten.
 
-**c.** Welk model heeft een uitschieter? Welke van de twee rekenmanieren laat dat het duidelijkst zien?
+**c.** Welk model heeft een uitschieter (één afwijking die veel groter is dan de rest)? Welke van de twee rekenmanieren laat dat het duidelijkst zien?
 
 **d.** Noem een toepassing waarbij je geen enkele grote afwijking wilt, ook als de rest klopt.
 
 ## Opdracht 7: zelf de beste factor zoeken (extra)
 
-**a.** Zet in het programma van opdracht 5 de metingen van het glas in de lijst `metingen`. Probeer factoren van 0,030 tot 0,050. Welke factor geeft de kleinste gemiddelde afwijking?
+**a.** Zet in het programma van opdracht 5 de metingen van het glas in de lijst `metingen`. Probeer factoren van 0.030 tot 0.050 (met een punt). Welke factor geeft de kleinste gemiddelde afwijking?
 
 Metingen van het glas: 90,0 · 77,0 · 67,0 · 58,5 · 51,5 · 45,5 · 41,5 · 37,5 · 34,0 · 31,5 · 29,0 · 27,0 · 26,0
 

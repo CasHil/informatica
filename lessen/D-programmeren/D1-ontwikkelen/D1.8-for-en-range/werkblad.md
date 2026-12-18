@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt range.** `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: wil je tot en met 10, dan is de stop 11.
+> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: wil je tot en met 10, dan is de stop 11.
 
 ```python
 for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7

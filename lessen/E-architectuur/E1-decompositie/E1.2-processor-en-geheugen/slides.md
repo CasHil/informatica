@@ -106,7 +106,7 @@ clicks: 1
 
 # LEES 3 geeft 7. Wat is die 3?
 
-<Keuze :opties="['De inhoud', 'Het adres', 'De uitkomst', 'Een register']" :goed="1" />
+<Keuze :opties="['De inhoud', 'Het adres', 'De uitkomst', 'Een opdracht']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:15 tot 0:17). De bordjes gaan tegelijk omhoog. Doel 2.

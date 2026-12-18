@@ -73,7 +73,7 @@ Hieronder staat een T van vier levende cellen.
 
 ## Opdracht 2: drie patronen
 
-Open `leven.py` (bijvoorbeeld in Thonny) en draai het. Het rooster is 10 bij 10 en het patroon is het zweefvliegtuig. Het programma print generatie 0 tot en met 8.
+Open `leven.py` (dat bestand krijg je van je docent; bijvoorbeeld in Thonny) en draai het. Het rooster is 10 bij 10 en het patroon is het zweefvliegtuig. Het programma print generatie 0 tot en met 8.
 
 **a.** Hoeveel cellen leven er in generatie 0? En in generatie 8?
 
@@ -89,7 +89,7 @@ Open `leven.py` (bijvoorbeeld in Thonny) en draai het. Het rooster is 10 bij 10 
 
 ## Opdracht 3: de T in het programma (havo)
 
-Voeg in `PATRONEN` een regel toe voor de T uit opdracht 1:
+Voeg in `PATRONEN` een regel toe voor de T uit opdracht 1. Elk paar is [rij, kolom]:
 
 ```python
     "T": [[0, 0], [0, 1], [0, 2], [1, 1]],
@@ -119,7 +119,7 @@ De R-pentomino is een patroon van vijf cellen. Gebruik `START = "r-pentomino"`, 
 | --- | --- | --- | --- | --- | --- |
 | **levend** | | | | | |
 
-**b.** Draai het programma nog een keer, zonder iets te veranderen. Is de uitkomst hetzelfde? Leg uit waarom de epidemie van R2.1 zonder seed wel steeds iets anders gaf.
+**b.** Draai het programma nog een keer, zonder iets te veranderen. Is de uitkomst hetzelfde? Leg uit waarom de epidemie uit de vorige les zonder seed wel steeds iets anders gaf.
 
 **c.** Op een rooster zonder rand stopt de groei pas na 1103 generaties, bij 116 levende cellen. Kun je dat uit de drie regels afleiden zonder het programma te draaien? Leg uit.
 

@@ -50,6 +50,8 @@ def simuleer(start, groei, maximum, dagen):
     return n
 ```
 
+Hier is `n` het aantal algen. Hoe voller de vijver, hoe minder groei.
+
 `simuleer(10, 0.5, 1000, 12)` geeft 656,05. Stel dat één meting **10% te hoog** is. Welke fout verandert het antwoord het meest?
 
 **A** start 11, **B** groei 0,55, **C** maximum 1100

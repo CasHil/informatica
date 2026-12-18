@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat is een neveneffect?
 
-Uit Q1.1. Schrijf de letter op je wisbordje.
+Uit de eerste les van dit thema. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Wat de maker wilde bereiken', 'Een effect dat niet de bedoeling was', 'Een effect dat altijd slecht is', 'Een effect alleen voor gebruikers']" :goed="1" />
 
@@ -128,13 +128,13 @@ clicks: 1
 
 Een drone brengt een pakje binnen tien minuten. Mensen bestellen vaker online. Winkelstraten krijgen minder klanten.
 
-<Keuze :opties="['Een vervolggevolg', 'Een eerste gevolg', 'Een aanname', 'Een signaal']" :goed="0" />
+<Keuze :opties="['Een vervolggevolg', 'Een eerste gevolg', 'Een winnaar', 'Een verliezer']" :goed="0" />
 
 <!--
 CONTROLE 1 (0:12 tot 0:15). Doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed: A. Het eerste gevolg is "mensen bestellen vaker online". Het laatste volgt daaruit.
 Wie B kiest, legt de pijl verkeerd. Dan vraag ik: "Komt het direct van de drone, of via wat mensen gaan doen?"
-Wie C of D kiest, kent de woorden aanname en signaal nog niet: die komen pas straks. Dat zeg ik, en ik wijs terug naar de auto.
+Wie C of D kiest, haalt een andere vraag erbij: een winnaar of verliezer is een persoon, geen gevolg. Ik wijs terug naar de auto.
 Heeft minder dan 80% het goed, dan maak ik nog één keten samen met de klas op het bord (bijvoorbeeld de smartphone: foto's maken, delen, ...).
 -->
 

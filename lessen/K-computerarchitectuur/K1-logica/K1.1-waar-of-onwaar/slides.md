@@ -41,9 +41,9 @@ layout: default
 
 # Twee lessen: rekenen met 1 en 0
 
-- K1.1: rekenen met AND, OR en NOT
-- K1.2: formules korter schrijven
-- Daarna: schakelingen die dit doen (K2)
+- Vandaag: rekenen met AND, OR en NOT
+- Volgende les: formules korter schrijven
+- Daarna: hoe een computer dit met draadjes doet
 
 <!--
 OVERZICHT (0:02 tot 0:03). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
@@ -374,7 +374,7 @@ layout: end
 
 # Zijn twee formules hetzelfde?
 
-Volgende les: waarheidstabellen en vereenvoudigen
+Volgende les: formules vergelijken en korter schrijven
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op K1.2. Ik laat NOT (A AND B) en NOT A OR NOT B zien. Lijken ze op elkaar, en doen ze hetzelfde? Dat zoeken we volgende les uit met drie schakelaars en tabellen.

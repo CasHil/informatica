@@ -36,7 +36,7 @@ De systemen op dit werkblad bestaan niet echt.
 
 | Maatregel | Omhoog | Kan omlaag | Waarom |
 | --- | --- | --- | --- |
-| Het dossier versleutelen | geheim | bereikbaar | kwijte sleutel is alles kwijt |
+| Het dossier versleutelen | geheim | bereikbaar | sleutel kwijt is alles kwijt |
 | Een back-up op een andere plek | | | |
 | Een maatregel van jezelf: | | | |
 
@@ -75,7 +75,7 @@ De systemen op dit werkblad bestaan niet echt.
 
 **c.** Een extra negen in het percentage kost veel geld. Kies een systeem uit opdracht 0 waarvoor jij dat het waard vindt, en geef een reden. ........
 
-Een app werkt alleen als de app én de server werken. De beschikbaarheid van het geheel krijg je door de twee kansen te vermenigvuldigen.
+Een app werkt alleen als de app én de server werken. De beschikbaarheid van het geheel krijg je door de twee beschikbaarheden te vermenigvuldigen.
 
 **d.** (vwo) De app en de server zijn allebei 99,9% beschikbaar. Reken de beschikbaarheid van het geheel uit (0,999 × 0,999). ........
 
@@ -111,7 +111,7 @@ print(round(uitval_in_uren(99), 2))
 
 ## Opdracht 5: kloppend controleren met een hash (vwo)
 
-Deze opdracht maak je thuis.
+Deze opdracht maak je thuis. De hash van een tekst heet hier een vingerafdruk: dezelfde tekst geeft altijd dezelfde vingerafdruk.
 
 ```python
 import hashlib

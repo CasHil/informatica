@@ -25,7 +25,7 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Python-regels zoals print(b)', 'Instructies in machinecode', 'Elke programmeertaal', 'Alleen het besturingssysteem']" :goed="1" />
+<Keuze :opties="['Python-regels zoals print(b)', 'Opdrachten in machinecode', 'Elke programmeertaal', 'Alleen het besturingssysteem']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.3: de processor voert instructies van de kleine machine uit, zoals laden en optellen.
@@ -214,7 +214,7 @@ clicks: 2
 
 # Python vertaalt eerst naar bytecode
 
-Uit de functie `stap(a)`, met `dis.dis(stap)`:
+Uit de functie `stap(a)`, met `dis.dis(stap)`. Bytecode is een tussenstap: eenvoudiger dan Python, nog geen machinecode.
 
 <Vertaling :rijen="[
   { bron: 'b = a + 1', doel: ['LOAD_FAST a', 'LOAD_CONST 1', 'BINARY_OP +', 'STORE_FAST b'] },

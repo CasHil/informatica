@@ -12,25 +12,25 @@ Je bouwt een toepassing met een model dat je zelf traint. Daarna beoordeel je he
 2. het beoordelingsverslag (sjabloon hieronder),
 3. je logboek.
 
-Je eigen voorbeelden zijn je trainingsdata. De voorbeelden van een ander tweetal zijn je testdata, net als in I3.1.
+Je eigen voorbeelden zijn je trainingsdata. De voorbeelden van een ander tweetal zijn je testdata, net als in het vorige practicum.
 
-Je werkt in een tweetal. Het logboek en het gesprek met de docent zijn voor ieder apart. Hoe zwaar de opdracht meetelt voor je schoolexamen, staat in het PTA van je school.
+Je werkt in een tweetal. Het logboek en het gesprek met de docent zijn voor ieder apart. Hoe zwaar de opdracht meetelt voor je schoolexamen, staat in het PTA (programma van toetsing) van je school.
 
 ## Kies een route
 
-**Route A: tekeningen.** Je gebruikt je eigen `leer.py` en `voorbeelden.txt` uit I3.1. Kies twee letters of tekens en maak eigen tekeningen. Schrijf een programma dat een tekening vraagt en zegt welke letter het is, hoe zeker het model is, of "weet ik niet zeker". Een voorbeeld is `herken_tekening.py`.
+**Route A: tekeningen.** Je gebruikt je eigen `leer.py` en `voorbeelden.txt` uit het vorige practicum. Kies twee letters of tekens en maak eigen tekeningen. Schrijf een programma dat een tekening vraagt en zegt welke letter het is, hoe zeker het model is, of "weet ik niet zeker". Een voorbeeld is `herken_tekening.py`.
 
-**Route B: berichten.** Je gebruikt `model.py` en `tekst.py`. Kies twee onderwerpen, bijvoorbeeld sport en school, of eten en muziek. Schrijf berichten in de vorm `label|bericht` en train het model. Schrijf een programma dat een bericht vraagt en zegt bij welk onderwerp het hoort. Een voorbeeld is `herken_bericht.py`.
+**Route B: berichten.** Je gebruikt `model.py` en `tekst.py`; de docent geeft je die bestanden, met de voorbeeldprogramma's. Kies twee onderwerpen, bijvoorbeeld sport en school, of eten en muziek. Schrijf berichten in de vorm `label|bericht` en train het model. Schrijf een programma dat een bericht vraagt en zegt bij welk onderwerp het hoort. Een voorbeeld is `herken_bericht.py`.
 
 **Eigen idee.** Dat mag, als je data uit getallen of tekst bestaan, je hetzelfde model gebruikt en je idee door de drie vragen komt. Laat het eerst aan de docent zien.
 
 ## Maak je plan
 
-Dit planblad is mijlpaal 1. Je maakt het in de les.
+Dit blad, het planblad, is mijlpaal 1. Je maakt het in de les.
 
 **Probleem in één zin:** ........................................................................
 
-**De drie vragen** (uit I2.6):
+**De drie vragen** (uit de les "Past dit bij AI?"):
 
 | vraag | antwoord |
 | --- | --- |
@@ -42,7 +42,7 @@ Dit planblad is mijlpaal 1. Je maakt het in de les.
 **Je plan in vier regels:**
 
 1. Probleem en keuze: ........................................................................
-2. Data: wij maken ...... voorbeelden per klasse; ...... voorbeelden van een ander tweetal gebruiken we voor de test.
+2. Data: wij maken ...... voorbeelden per soort (letter of onderwerp); ...... voorbeelden van een ander tweetal gebruiken we voor de test.
 3. Test: we noteren de score op onze trainingsdata én op de testdata van een ander tweetal, en verklaren minstens één fout.
 4. Grens: als het model niet zeker is, dan ........................................................................
 
@@ -68,9 +68,9 @@ Dit planblad is mijlpaal 1. Je maakt het in de les.
 
 | | havo | vwo |
 | --- | --- | --- |
-| Data | minstens 8 voorbeelden per klasse, eigen werk | minstens 12 voorbeelden per klasse, eigen werk |
-| Toepassing | vraagt een invoer, geeft een antwoord met zekerheid, zegt "weet ik niet zeker" | hetzelfde, en je onderzoekt wat er gebeurt bij een andere drempel voor "weet ik niet zeker" |
-| Test | score op eigen en andermans data, minstens één fout verklaard | hetzelfde, plus een verwarringstabel en één verbetering met een meting |
+| Data | minstens 8 voorbeelden per soort (letter of onderwerp), eigen werk | minstens 12 voorbeelden per soort (letter of onderwerp), eigen werk |
+| Toepassing | vraagt een invoer, geeft een antwoord met zekerheid, zegt "weet ik niet zeker" | hetzelfde, en je onderzoekt wat er gebeurt bij een andere drempel (het getal waarbij het programma "weet ik niet zeker" zegt) |
+| Test | score op eigen en andermans data, minstens één fout verklaard | hetzelfde, plus een verwarringstabel (telt per letter of onderwerp hoe vaak het model goed en fout zat) en één verbetering met een meting |
 | Vooroordeel | één groep of soort invoer die het model kan benadelen, met bewijs of een onderbouwde verwachting | analyse met cijfers: score per groep, en een voorstel voor toezicht door een mens |
 
 ## Sjabloon beoordelingsverslag
@@ -79,7 +79,7 @@ Schrijf per kop een korte tekst. Havo schrijft ongeveer een A4, vwo anderhalf. Z
 
 **1. Probleem en keuze.** Welk probleem lost je toepassing op? Beantwoord de drie vragen. Waarom een model en geen regels?
 
-**2. De data.** Hoeveel voorbeelden per klasse? Wie maakte ze? Wat zit er niet in (wie of wat ontbreekt)?
+**2. De data.** Hoeveel voorbeelden per soort (letter of onderwerp)? Wie maakte ze? Wat zit er niet in (wie of wat ontbreekt)?
 
 **3. De toepassing.** Wat doet het programma, stap voor stap? Wat doet het bij "weet ik niet zeker", en bij welke drempel?
 

@@ -18,7 +18,7 @@ Hoeveel van de 1000 scholen in de regio gebruiken de leerhulp-app?
 
 **b.** De verzadigingslijn geeft in 2031 ongeveer 389. Welke van de drie lijnen kan niet kloppen? Waarom niet?
 
-**c.** Wat moet er in de wereld waar zijn om elke lijn te laten kloppen? Schrijf bij elke lijn één aanname.
+**c.** Wat moet er in de wereld waar zijn om elke lijn te laten kloppen? Schrijf bij elke lijn één aanname (iets wat waar moet zijn).
 
 ## Opdracht 2: bedenk vier werelden voor een bezorgrobot
 
@@ -31,7 +31,7 @@ Stel: een bezorgrobot rijdt over de stoep en brengt pakketten rond. Maak **a**, 
 | **Overal op de stoep** | naam: ........ wint: ........ verliest: ........ | naam: ........ wint: ........ verliest: ........ |
 | **Alleen aangewezen routes** | naam: ........ wint: ........ verliest: ........ | naam: ........ wint: ........ verliest: ........ |
 
-**b.** Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke kandidaat of hij onzeker is (ja of nee) en of hij veel invloed heeft (ja of nee). Vul daarna een schema in zoals bij a.
+**b.** Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke mogelijke onzekerheid of hij onzeker is (ja of nee) en of hij veel invloed heeft (ja of nee). Vul daarna een schema in zoals bij a.
 
 - (a) Wat een robot kost
 - (b) Of gemeenten de stoep openstellen
@@ -42,6 +42,8 @@ Stel: een bezorgrobot rijdt over de stoep en brengt pakketten rond. Maak **a**, 
 ## Opdracht 3: reken de kans op een scenario uit
 
 Het scenario "Robots overal" heeft vier schakels. Elke kans geldt als de schakel ervoor gebeurd is. De percentages zijn schattingen.
+
+> **Zo werkt het.** Moeten alle schakels gebeuren, dan vermenigvuldig je de kansen. Bij 80% en 50% reken je 0,8 × 0,5 = 0,4, dus 40%.
 
 | Schakel | Kans |
 | --- | --- |
@@ -69,7 +71,7 @@ Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen:
 
 ## Opdracht 5: reken het na met Python (verdieping, huiswerk)
 
-Je hebt een computer met Python nodig.
+Je hebt een computer met Python nodig. De formules voor `factor` en `verzadiging` hoef je niet te begrijpen.
 
 ```python
 import math

@@ -188,7 +188,7 @@ clicks: 6
 
 **Voor de volgende maker**
 
-<div v-click="4">README uit P.9, bijgewerkt</div>
+<div v-click="4">De README, bijgewerkt</div>
 <div v-click="5">De code met tests en testrapport</div>
 <div v-click="6">Eigen werk en hulp van anderen</div>
 
@@ -281,7 +281,7 @@ De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bi
 
 ---
 
-# Ronde 1: blijvers vertellen, bezoekers kijken
+# Ronde 1: twee blijven en vertellen, de rest bezoekt
 
 <Timer :minuten="8" />
 

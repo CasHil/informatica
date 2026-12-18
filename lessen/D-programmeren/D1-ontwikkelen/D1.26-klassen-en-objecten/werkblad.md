@@ -51,7 +51,7 @@ Werk met je buur, op papier. Een spel houdt drie spelers bij. Elke speler is een
 
 ............................................................
 
-**e.** Kijk naar de functies `raak` en `leeft`. Wat hebben ze gemeen?
+**e.** Kijk naar de functies `raak` en `leeft`. Wat hebben ze gemeen? Let op de parameter.
 
 ............................................................
 
@@ -125,7 +125,7 @@ print(daan.leeft())
 
 ## Opdracht 3: lees de klasse Huisdier (basisroute)
 
-Op papier.
+Op papier. Na opdracht 2 kies je een route: basis (opdracht 3, dan 4a) of verdieping (4a, 4b, dan 6a tot en met 6d). Klaar? Opdracht 7.
 
 ```python
  1  class Huisdier:
@@ -221,7 +221,7 @@ nummer = {"titel": "Zomerregen", "artiest": "De Kust", "seconden": 215}
 
 **a.** Schrijf een klasse `Nummer` met de attributen `titel`, `artiest` en `seconden`. Alle drie geef je mee bij het maken.
 
-**b.** Schrijf een methode `minuten` die teruggeeft hoeveel hele minuten het nummer duurt. Gebruik `//`.
+**b.** Schrijf een methode `minuten` die teruggeeft hoeveel hele minuten het nummer duurt. Gebruik `//` (hoe vaak past 60 erin).
 
 **c.** Schrijf een methode `toon` die een regel print als `Zomerregen van De Kust duurt 3 minuten`.
 

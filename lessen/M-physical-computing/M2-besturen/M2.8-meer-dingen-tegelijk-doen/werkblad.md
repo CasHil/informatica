@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **De programma's in `materiaal/`.** Ze draaien in Thonny of een andere editor, met de nagebootste micro:bit `sim_microbit.py` uit M1.1 en `taken_wereld.py`. Na 7 seconden stopt het programma en geeft een rapport: hoe vaak de lamp wisselde, hoe lang er tussen twee wissels zat en wat er met elke knopdruk gebeurde.
+> **De programma's.** Je docent geeft je de bestanden. Ze draaien in Thonny of een andere editor, met de nagebootste micro:bit `sim_microbit.py` (die ken je al) en `taken_wereld.py`. Na 7 seconden stopt het programma en geeft een rapport: hoe vaak de lamp wisselde, hoe lang er tussen twee wissels zat en wat er met elke knopdruk gebeurde.
 >
 > De knop wordt drie keer ingedrukt: van 2203 tot 3200 ms, van 4105 tot 4200 ms en van 5207 tot 6400 ms. De noodstop moet binnen 100 ms reageren.
 
@@ -20,7 +20,7 @@ De lamp wisselt om de `KNIPPER = 500` ms. Elke ronde duurt 10 ms. Bij het begin 
 
 Na rij e heeft het programma even iets anders te doen. Het kijkt pas weer bij `nu` is 1760.
 
-**f.** Hoe vaak wisselt de lamp bij `nu` is 1760? ........
+**f.** Doe dezelfde rekenstappen als in de tabel. Hoe vaak wisselt de lamp bij `nu` is 1760? ........
 
 **g.** Wat wordt `laatste_knipper`? ........
 

@@ -165,7 +165,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: hefbomen in een bericht
+- Aanwijzen: hefbomen, gevoelens die druk zetten
 - Reageren: stop, controleer, meld
 - Uitleggen: waarom schaamte meldingen tegenhoudt
 

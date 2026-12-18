@@ -21,7 +21,7 @@ Geen computer nodig.
 clicks: 1
 ---
 
-# Wat is een filterbubbel volgens F2.2?
+# Wat is een filterbubbel volgens de les over sociale media?
 
 Schrijf de letter op je wisbordje.
 
@@ -255,7 +255,7 @@ clicks: 3
 <div class="mt-kop"><span>Maatregel</span><span>Wint</span><span>Verliest</span></div>
 <div v-click="1" class="mt-rij"><b>Label "niet gecontroleerd"</b><span>lezers</span><span>wie ten onrechte een label krijgt</span></div>
 <div v-click="2" class="mt-rij"><b>Berichten verwijderen</b><span>wie niet wordt misleid</span><span>wie echt iets zegt en wordt verwijderd</span></div>
-<div v-click="3" class="mt-rij"><b>Mediawijsheid op school</b><span>leerlingen</span><span>lestijd voor andere vakken</span></div>
+<div v-click="3" class="mt-rij"><b>Les over bronnen controleren</b><span>leerlingen</span><span>lestijd voor andere vakken</span></div>
 
 </div>
 

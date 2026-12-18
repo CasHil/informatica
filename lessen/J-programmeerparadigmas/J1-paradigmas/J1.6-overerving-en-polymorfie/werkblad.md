@@ -120,7 +120,7 @@ Vul de tabel in. Schrijf per regel op in welke klasse Python de methode vindt, e
 
 ## Opdracht 3: zoek de fout
 
-**a.** Dit programma geeft een foutmelding.
+**a.** Dit programma geeft een foutmelding. Typ het over als je niet zeker weet wat Python zegt.
 
 ```python
 class Betaalrekening:
@@ -230,4 +230,9 @@ class Rekening:
 
 **a.** Schrijf de klassen `Dier`, `Hond` en `Kat`. `Dier` heeft een methode `geluid` die `"..."` teruggeeft. `Hond` en `Kat` erven van `Dier`; bij `Hond` geeft `geluid` `"Woef"` terug, bij `Kat` `"Miauw"`.
 
-**b.** Wat print `print([d.geluid() for d in [Dier(), Hond(), Kat()]])`?
+**b.** Wat print dit programma?
+
+```python
+for d in [Dier(), Hond(), Kat()]:
+    print(d.geluid())
+```

@@ -57,7 +57,7 @@ def ..........................
 
 **e.** Wat print `print(gemiddelde(6, 9))`? ..........
 
-**f.** Stel dat er in je functie `print` staat in plaats van `return`. Wat komt er dan op het scherm?
+**f.** Stel dat er in je functie `gemiddelde` een `print` staat in plaats van `return`. Wat komt er dan op het scherm bij `print(gemiddelde(6, 9))`?
 
 ..............................................................................
 
@@ -272,6 +272,6 @@ In D1.9 maakte je het spel "raad het getal". Schrijf een functie `vergelijk(gok,
 
 **b.** Gebruik de functie in je spel. De lus stopt als de functie `"goed"` teruggeeft.
 
-**c.** De functie print zelf niets. Waarom is dat handig als je het spel later in een andere taal wilt laten praten?
+**c.** De functie print zelf niets. Waarom is dat handig als je het spel later iets anders wilt laten zeggen, bijvoorbeeld in het Engels?
 
 ..............................................................................

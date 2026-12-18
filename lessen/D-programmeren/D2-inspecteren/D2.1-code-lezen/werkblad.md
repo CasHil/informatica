@@ -61,12 +61,12 @@ print(g([3, 5, 4, 8, 6, 7]))
 
 ............................................................
 
-**b.** Dan sporen. Ronde 1 doen we samen.
+**b.** Dan sporen. Ronde 1 is al ingevuld.
 
 | ronde | `x` | `x < p`? | `k` | `p` na deze ronde |
 | --- | --- | --- | --- | --- |
 | start | | | 0 | 3 |
-| 1 | | | | |
+| 1 | 3 | nee | 0 | 3 |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
@@ -147,7 +147,7 @@ for leerling in klas:
 
 **a.** Op welke regel begint het programma? Tel vanaf 1; de lege regels tellen mee. ........
 
-**b.** Vul voor elke functie de functiekaart in.
+**b.** Vul voor elke functie de functiekaart in: de naam, wat erin gaat en wat eruit komt.
 
 | naam | wat gaat erin? | wat komt eruit? |
 | --- | --- | --- |
@@ -194,7 +194,7 @@ def m(tekst):
 | 4 | | | | |
 | 5 | | | | |
 
-**b.** Wat geeft `m("koffiezeep")` terug? Als je het patroon ziet, hoef je geen hele tabel te maken. Controleer je antwoord wel bij twee letters. ........
+**b.** Wat geeft `m("koffiezeep")` terug? Als je het patroon ziet, hoef je geen hele tabel te maken. Controleer je antwoord met een spoor van twee letters. ........
 
 **c.** Wat doet de functie `m`? Schrijf één zin.
 

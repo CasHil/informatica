@@ -26,6 +26,7 @@ clicks: 1
 temp = 90
 temp = temp - 0.03 * (temp - 20)
 ```
+Het getal 0,03 heet de factor.
 
 <Keuze :opties="['90', '87,9', '2,1', '70']" :goed="1" />
 
@@ -244,6 +245,8 @@ print(beste_factor, round(beste_afwijking, 2))
 
 `0.027 0.57`
 
+De lus probeert 0.011, 0.012 tot en met 0.059. De functie `gemiddelde_afwijking` staat op je werkblad.
+
 <!--
 UITLEG stap 3, vervolg (0:24 tot 0:26). Geen nieuw idee, wel een vertaling: de handeling van de vorige slide in een lus. gemiddelde_afwijking(factor) is de functie van het voordoen, nu met de factor als invoer (zie het werkblad, opdracht 5).
 Ik vraag: "Welke regel onthoudt de beste tot nu toe?" De if. Ik wijs op het patroon: "kleinste zoeken" met een lus en een bijhouder, bekend uit D1.14.
@@ -353,7 +356,7 @@ Ik loop eerst langs wie bij controle 3 of 6 twijfelde.
 # Wat neem je mee uit deze les?
 
 1. Afwijkingen 1, −3, 2, 0. Gemiddelde afwijking?
-2. Drie factoren: 1,7, 2,0, 5,1. Wat nu?
+2. Gemiddelde afwijking 1,7, 2,0 en 5,1. Welke factor probeer je nu?
 3. Waarom toets je ook op nieuwe metingen?
 
 Bij vraag 2: de factoren 0,025, 0,030 en 0,035 geven die gemiddelde afwijkingen.

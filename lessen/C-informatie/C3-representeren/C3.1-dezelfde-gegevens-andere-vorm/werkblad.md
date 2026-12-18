@@ -65,7 +65,7 @@ Yara;4A;8.5
 
 ## Opdracht 3: wat staat er na de lus?
 
-Gebruik de lijst `leerlingen` van vorm 3. Schrijf op wat er na de lus in de variabele staat.
+Gebruik de lijst `leerlingen` van vorm 3: elk element is een kaart. Schrijf op wat er na de lus in de variabele staat.
 
 **a.**
 

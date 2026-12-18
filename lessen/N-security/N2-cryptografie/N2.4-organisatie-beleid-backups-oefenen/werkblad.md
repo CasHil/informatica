@@ -13,6 +13,7 @@ Je probeert niets uit op een echt systeem.
 > | dataverlies | het werk sinds de laatste back-up dat je kwijt bent |
 > | hersteltijd | hoe lang het stil ligt tot alles terug is |
 > | herstelproef | een back-up echt terugzetten, om te weten of het werkt en hoe lang het duurt |
+> | ransomware | een virus dat je bestanden versleutelt en losgeld eist |
 > | minste rechten | iedereen krijgt alleen de rechten die hij nodig heeft |
 > | beleid | een afspraak op papier: wie, wat en wanneer |
 > | draaiboek | de handelingen, in volgorde en met namen, voor als het misgaat |
@@ -22,7 +23,7 @@ Je probeert niets uit op een echt systeem.
 > 1. Wat mag ik kwijt?
 > 2. Hoe lang mag het stil?
 > 3. Wat kost het?
-> 4. Wat is de grens van mijn keuze?
+> 4. Wat is de grens van mijn keuze? (Wat lost de keuze niet op?)
 
 ## Opdracht 1: Oefen samen
 
@@ -80,7 +81,7 @@ Bakkerij De Korenbloem heeft een bestelsysteem op een server in de achterkamer. 
 | elke vrijdag om 18:00 | zondag 12:00 | |
 | elke avond om 22:00 | 03:00 (de nacht erna) | |
 
-**b.** Bakkerij De Korenbloem verkoopt overdag 6 bestellingen per uur van gemiddeld 25 euro. Herstellen duurt 3 uur. Hoeveel omzet loopt de bakker mis zolang het stil ligt?
+**b.** Bakkerij De Korenbloem verkoopt overdag 6 bestellingen per uur van gemiddeld 25 euro. Herstellen duurt 3 uur. Hoeveel euro aan bestellingen loopt de bakker mis zolang het stil ligt?
 
 ...............................................................
 
@@ -91,7 +92,7 @@ Bakkerij De Korenbloem heeft een bestelsysteem op een server in de achterkamer. 
 | elke nacht om 02:00 | | | |
 | elk uur | | | |
 
-**d.** (vwo) Een storing komt gemiddeld eens per twee jaar voor (kans 0,5 per jaar). Reken voor beide schema's de verwachte schade per jaar uit: kans maal schade (N1.5).
+**d.** (vwo) Een storing komt gemiddeld eens per twee jaar voor (kans 0,5 per jaar). Reken voor beide schema's de verwachte schade per jaar uit: kans maal schade, zoals bij de risicoanalyse.
 
 ...............................................................
 
@@ -159,7 +160,7 @@ Bereken met een lijst of lus voor elk storingsuur 0 tot en met 23 het grootste e
 
 ## Opdracht 6: Kies maatregelen binnen een budget (extra)
 
-Fotostudio Lente heeft 150 euro per jaar. De top drie risico's (N1.5, kans maal gevolg, elk 6): ransomware, de laptop wordt gestolen en een account wordt gekraakt.
+Fotostudio Lente heeft 150 euro per jaar. De top drie risico's (risico is kans maal gevolg, elk 6): ransomware, de laptop wordt gestolen en een account wordt gekraakt.
 
 | maatregel | kosten per jaar |
 | --- | --- |

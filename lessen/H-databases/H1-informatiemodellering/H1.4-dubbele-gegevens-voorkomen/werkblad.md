@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-In deze lijsten komt elke naam maar één keer voor. In het echt kies je een nummer als sleutel, zoals in H1.2.
+In deze lijsten komt elke naam maar één keer voor. In het echt kies je een nummer als sleutel, zoals lid_id.
 
 ## Opdracht 1: wat gaat er mis in de uitleenlijst?
 
@@ -143,7 +143,7 @@ De leiding schrijft per deelnemer de hut en de activiteiten op.
 
 .........................................................................................................
 
-**d.** Welke van je tabellen is een tussentabel (zie H1.3)?
+**d.** Welke van je tabellen is een tussentabel, met één rij per combinatie van twee dingen?
 
 .........................................................................................................
 
@@ -167,7 +167,7 @@ Staat er iets dubbel, of een lijstje in een cel? Schrijf dan op hoe je het oplos
 
 .........................................................................................................
 
-**e.** `leden(lid_id, naam, team, trainingsdag)` van de club Smash uit H1.3.
+**e.** `leden(lid_id, naam, team, trainingsdag)` van volleybalclub Smash.
 
 .........................................................................................................
 

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt in een tweetal, met het ontwerpidee uit je reis (UX2.2).
+Je werkt in een tweetal, met het ontwerpidee uit je reis van de vorige les. Een prototype is een voorbeeld van een app waarop je kunt tikken.
 
 > **Zo werkt het bestand.** Elk blok `<section class="scherm" id="naam">` is één scherm; de naam staat achter `id=`. Elke knop is `<a class="knop" href="#naam">Tekst</a>`; de naam achter het hekje is het scherm waar de knop heen leidt. De twee namen moeten precies gelijk zijn: kleine letters, geen spaties.
 
@@ -28,6 +28,8 @@ Deze opdracht maak je thuis. Hier is een stukje van het bestand van Fietsklaar.
 
 ## Opdracht 2: pas het bestand aan
 
+De docent deelt `klikbaar.html` uit.
+
 1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar-v1.html`.
 2. Open de kopie met een dubbelklik in de browser. Tik door alle schermen.
 3. Open de kopie nu met Kladblok (Windows) of TextEdit (Mac): rechtermuisknop, Openen met.
@@ -46,7 +48,7 @@ Gaat er iets mis? Vergelijk de naam van het scherm met de naam achter het hekje 
 
 **a.** Teken jullie schermen op papier. Teken per scherm een kader met de naam erboven. Teken per knop een pijl naar het kader waar de knop heen leidt, met de knoptekst bij de pijl. Havo: minstens drie schermen. Vwo: minstens vier, met een scherm voor mislukt.
 
-**b.** Vul de schermenlijst in. Elke pijl uit je schets is een rij.
+**b.** Vul de schermenlijst in. Die heeft per knop een rij. Elke pijl uit je schets is een rij.
 
 | Scherm (naam) | Wat staat erop | Knop | Leidt naar |
 | --- | --- | --- | --- |
@@ -117,7 +119,7 @@ Fout 2: ........................................................
 
 ## Opdracht 7: laat een script je pad controleren (vwo)
 
-Deze opdracht maak je thuis. Het script `padcheck.py` leest een bestand en stelt dezelfde twee controlevragen. De regels met `re.` hoef je niet te begrijpen: ze zoeken de namen.
+Deze opdracht maak je thuis. De docent deelt `padcheck.py` uit. Het script leest een bestand en stelt dezelfde twee controlevragen. De regels met `re.` hoef je niet te begrijpen: ze zoeken de namen.
 
 **a.** Open `padcheck.py` en lees het. Welke twee dingen haalt het uit het bestand? ........................
 

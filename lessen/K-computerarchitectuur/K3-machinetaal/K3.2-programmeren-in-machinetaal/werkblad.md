@@ -121,7 +121,7 @@ Een vuistregel: Fahrenheit is ongeveer 2 × Celsius + 30. Celsius staat in cel 1
 
 ## Opdracht 6: de machine in Python
 
-Hiervoor heb je een computer met Python nodig. Zet `machine.py` in dezelfde map als je programma. Een programma schrijf je als tekst tussen drie aanhalingstekens; de beginwaarden van de cellen geef je als woordenboek.
+Hiervoor heb je een computer met Python nodig. Je docent geeft je het bestand `machine.py`; zet het in dezelfde map als je programma. Een programma schrijf je als tekst tussen drie aanhalingstekens; de beginwaarden van de cellen geef je als woordenboek (celnummer: getal).
 
 ```python
 from machine import draai

@@ -226,6 +226,8 @@ clicks: 4
 
 `reduce(plus, getallen, 0)`
 
+De stand is wat er tot nu toe is opgebouwd.
+
 Eerst: `from functools import reduce`
 
 <!--

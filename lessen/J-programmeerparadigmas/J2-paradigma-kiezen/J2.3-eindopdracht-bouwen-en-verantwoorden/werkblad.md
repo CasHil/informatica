@@ -15,7 +15,7 @@ Je kiest een probleem, bouwt een programma en legt uit waarom je dat paradigma k
 | --- | --- | --- |
 | Kern | minstens 3 functies, of 2 klassen met 3 methoden | minstens 4 functies, of 2 klassen met 4 methoden |
 | Tests | 6, waarvan 1 randgeval | 8, waarvan 2 randgevallen |
-| Tweede versie | één functie of methode | de kern, plus de wijzigingstest |
+| Tweede versie | één functie of methode | de kern, plus de wijzigingstest (een nieuwe eis doorvoeren in beide versies en de aangepaste regels tellen, zoals vorige les) |
 | Verantwoording | één pagina | anderhalve pagina |
 
 ## Vijf problemen
@@ -169,6 +169,8 @@ Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en
 | 5 | Tests | 10 |
 | 6 | Vergelijking met de tweede versie | 10 |
 | 7 | Uitleg van je werk in een gesprek | 10 |
+
+Je docent geeft je per onderdeel de eisen van elk niveau. Een verantwoording zonder nadeel of alternatief haalt bij onderdeel 2 hoogstens niveau 1.
 
 Cijfer = 1 + 9 × (punten : 100). Hoe zwaar het cijfer meetelt, staat in het PTA van je school.
 

@@ -24,7 +24,7 @@ clicks: 1
 
 # Foto met CC BY-ND. Mag je hem aanpassen?
 
-Uit Q2.1. Schrijf de letter op je wisbordje.
+Uit de vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Ja, met naam van de maker', 'Nee, ND verbiedt aanpassen', 'Ja, als niet voor geld', 'Alleen als je betaalt']" :goed="1" />
 
@@ -72,7 +72,7 @@ build: words
 
 # Binnendringen zonder toestemming heet <Marker>computervredebreuk</Marker>
 
-Als je het met opzet doet.
+Als je het met opzet doet: je bedoelt het.
 
 <!--
 UITLEG stap 1 (0:12). Het woord krijgt een naam. Het staat in artikel 138ab van het Wetboek van Strafrecht: wie opzettelijk en wederrechtelijk (dus zonder toestemming) binnendringt in een geautomatiseerd werk, begaat computervredebreuk. Bron: Wetboek van Strafrecht, wetten.overheid.nl; de tekst van lid 1 is bevestigd via de pagina van het OM (om.nl). Let op: het artikel noemt ook hoe je binnendringt (een beveiliging doorbreken, een technische ingreep, een valse sleutel); de les zegt dat vereenvoudigd. Bij een vraag "geldt een open laptop?" zeg ik: dat hangt van de omstandigheden af.
@@ -203,7 +203,7 @@ clicks: 4
 
 # Zo meld je een gevonden gat
 
-Als je het per toeval ziet. Zelf zoeken zonder toestemming mag niet.
+Een gat is een zwakke plek in de beveiliging. Zie je die per toeval? Zelf zoeken zonder toestemming mag niet.
 
 1. <span v-click>Stop en kijk niet verder</span>
 2. <span v-click>Kopieer of verander niets</span>
@@ -305,7 +305,7 @@ layout: end
 
 # Weet jij waar jouw grens ligt?
 
-Toestemming was de grens in Q2.1 en Q2.2. Volgende les: wat doe je zodat gegevens niet lekken?
+Toestemming was de grens in de vorige les en vandaag. Volgende les: wat doe je zodat gegevens niet lekken?
 
 <!--
 AFSLUITING (0:50). Kort: toestemming was in beide lessen (Q2.1 en Q2.2) de grens. Vooruitblik op Q3.1: tot nu toe ging het over wat niet mag en wie betaalt. In Q3.1 draaien we het om: wat kan een organisatie, en wat kun jij doen, zodat gegevens niet lekken, en wat laat zo'n maatregel nog open? De meldplicht voor een datalek (opdracht 2c) komt daar terug. Is er tijd, dan vraag ik: "Wat is jouw eerste stap als je morgen iets ziet dat niet klopt?"

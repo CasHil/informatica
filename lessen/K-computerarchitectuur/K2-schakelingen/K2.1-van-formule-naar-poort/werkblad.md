@@ -52,7 +52,7 @@ De schakeling heeft drie schakelaars en drie poorten. De lamp zit aan de uitgang
 | 2 | NOT | C | |
 | 3 | OR | uitgang poort 1 | uitgang poort 2 |
 
-**a.** Vul de tabel in. Reken van links naar rechts.
+**a.** Vul de tabel in. Reken van links naar rechts. Rij 1: poort 1 is 0, poort 2 is 1, dus de lamp is 1.
 
 | A | B | C | poort 1 | poort 2 | lamp |
 | --- | --- | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ De schakeling heeft drie schakelaars en drie poorten. De lamp zit aan de uitgang
 
 **a.** Schrijf de formule op.
 
-**b.** Schrijf de formule korter met de regels uit K1.2.
+**b.** Schrijf de formule korter met de regels van de vorige les (De Morgan en dubbele ontkenning). Schrijf elke stap op.
 
 **c.** Hoeveel poorten heeft de schakeling van je korte formule?
 

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo start je.** Werk op een micro:bit of in de simulatie. Zet de regels uit `start.py` bovenaan je programma. Dan werkt hetzelfde programma op allebei.
+> **Zo start je.** Werk op een micro:bit of in de simulatie. Zet de regels uit `start.py` bovenaan je programma (dat bestand krijg je van je docent). Dan werkt hetzelfde programma op allebei.
 
 ## Opdracht 1: voorspel en test knop A en knop B
 
@@ -16,6 +16,8 @@ while True:
         display.clear()
     sleep(100)
 ```
+
+> **Zo werkt `sleep`.** `sleep(100)` laat het programma 100 milliseconden wachten: een tiende seconde.
 
 **a.** Voorspel wat je op het display ziet. Schrijf in elke rij: leeg, blij of verdrietig.
 
@@ -85,7 +87,7 @@ while True:
     sleep(1000)
 ```
 
-In de simulatie: zet in `start.py` de regel `button_a.script([(500, 900)])` in plaats van de twee regels met `script`. Op de micro:bit: druk één keer kort op A, vlak na de start.
+In de simulatie: vervang in `start.py` de twee regels met `button_a.script` door deze ene regel: `button_a.script([(500, 900)])`. Op de micro:bit: druk één keer kort op A, vlak na de start.
 
 **a.** Wat staat er na 4 seconden op het display? Leg uit waarom.
 

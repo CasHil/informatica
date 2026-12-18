@@ -4,11 +4,11 @@ Namen: ............................................  Klas: ..............
 
 Je traint een klein model dat op een raster van 5 bij 5 vakjes een **T** van een **L** onderscheidt. Je maakt zelf de voorbeelden, schrijft één stuk van het model en test het op de tekeningen van een ander tweetal.
 
-Je krijgt twee bestanden: `leer.py` (het model, met een gat) en `voorbeelden.txt` (zes startvoorbeelden). Zet ze samen in één map.
+Je krijgt van de docent twee bestanden: `leer.py` (het model, met een gat) en `voorbeelden.txt` (zes startvoorbeelden). Zet ze samen in één map.
 
 ## De mijlpalen
 
-Laat elke mijlpaal aftekenen door de docent. Zonder paraaf ga je niet verder.
+Laat elke mijlpaal aftekenen door de docent. Zonder paraaf (handtekening) ga je niet verder.
 
 | Mijlpaal | Wat de docent ziet | Paraaf |
 | --- | --- | --- |
@@ -88,8 +88,8 @@ Vraag mijlpaal 3 aan.
 **Stap 8 (4 minuten).** Probeer één verbetering en meet wat er gebeurt. Kies één van deze drie:
 
 - Voeg drie tekeningen toe die op de fout lijken en train opnieuw.
-- Verander `LEERSNELHEID` (bovenaan `leer.py`) van 0.1 naar 0.5, of naar 0.01.
-- Verander `RONDES` van 200 naar 20, of naar 2000.
+- Verander `LEERSNELHEID` (bovenaan `leer.py`; hoe groot elke stap is) van 0.1 naar 0.5, of naar 0.01.
+- Verander `RONDES` (hoe vaak het model alle tekeningen langsloopt) van 200 naar 20, of naar 2000.
 
 | wat je veranderde | score trainingsdata | score testdata (tekeningen van het andere tweetal) |
 | --- | --- | --- |

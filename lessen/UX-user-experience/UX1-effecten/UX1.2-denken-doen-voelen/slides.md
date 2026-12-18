@@ -39,7 +39,7 @@ layout: statement
 
 # Je reeks van 12 dagen is bijna weg!
 
-Melding van Taaltik, een taalapp. Schrijf drie zinnen op: wat doet dit met jou?
+Melding van Taaltik, een taalapp. Een reeks is het aantal dagen achter elkaar dat je oefent. Schrijf drie zinnen op: wat doet dit met jou?
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Taaltik is een taalapp; de melding is: "Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."
@@ -236,7 +236,7 @@ Ik laat ze pas zelfstandig werken als controle 2, 3, 4 en 5 goed gingen.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo 3 en 6, vwo 3 en 4
+- Havo: opdracht 3 en 6. Vwo: opdracht 3 en 4
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5

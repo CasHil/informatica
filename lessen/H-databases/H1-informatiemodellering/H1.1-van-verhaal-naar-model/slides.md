@@ -323,7 +323,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan rij c van opdr
 2. Klant en product: welk verband, in twee zinnen?
 3. Wat snap je nog niet helemaal?
 
-De vragen staan op je werkblad.
+Je krijgt de vragen op een briefje.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.

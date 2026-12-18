@@ -65,7 +65,7 @@ De eis is r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d bedoelen 
 
 ### Alle gevallen nalopen met Python
 
-**e.** Open `lift.py`. Het bestand loopt alle acht combinaties af en print elk tegenvoorbeeld van de eis. Schrijf eerst op hoeveel tegenvoorbeelden je verwacht. Draai het bestand en schrijf op wat je ziet.
+**e.** Open `lift.py` (je docent geeft je het bestand). Het bestand loopt alle acht combinaties af en print elk tegenvoorbeeld van de eis. Schrijf eerst op hoeveel tegenvoorbeelden je verwacht. Draai het bestand en schrijf op wat je ziet.
 
 **f.** Verander `lift_rijdt` in het bestand zoals in d en draai het opnieuw. Schrijf op wat je nu ziet.
 
@@ -84,7 +84,7 @@ De eis is r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d bedoelen 
 
 **b.** Vergelijk de twee laatste kolommen. Wat zie je?
 
-**c.** Schrijf `not (a and b)` in Python op zonder haakjes om `a and b`.
+**c.** Schrijf `not (a and b)` in Python op met `not a`, `not b` en `or`, zonder haakjes.
 
 **d.** Vul de tabel in.
 

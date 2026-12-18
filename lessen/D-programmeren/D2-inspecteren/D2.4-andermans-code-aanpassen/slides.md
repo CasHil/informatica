@@ -12,7 +12,7 @@ layout: cover
 Eerst begrijpen, dan veranderen
 
 <!--
-VOORAF. Les D2.4. Vorige les: testen (D2.3). Volgende les: herschrijven (D2.5).
+VOORAF. Les D2.4. Vorige les: testen (D2.3). Volgende les: opknappen zonder het gedrag te veranderen (D2.5).
 Klaarleggen: wisbordjes en stiften, werkblad D2.4 (één per leerling), briefjes voor het exit-ticket.
 Het bestand zwembad.py staat klaar op de plek waar de leerlingen bestanden ophalen. Bij binnenkomst: computer aan, zwembad.py openen, scherm omlaag.
 Zonder computers kan de les op papier: opdracht 2 heeft een route zonder computer.
@@ -409,7 +409,7 @@ Heeft minder dan 80% het goed bij het wisbordje, dan sporen we eerst samen prijs
 
 ---
 
-# Nu jij: bouw de wens, met vangnet
+# Nu jij: bouw de wens, met tests erbij
 
 - Eerst opdracht 2; daarna havo 3, vwo 4
 - Alleen; eerste twee minuten geen hulp

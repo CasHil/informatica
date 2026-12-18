@@ -9,7 +9,7 @@ layout: cover
 
 # Een app ontleden
 
-Alles uit E1 in één app
+Alles uit de vorige lessen in één app
 
 <!--
 Les E1.9, de laatste les van E1. Vorige les: het web, client, server en HTTP (E1.8). Volgende les: wat kan er misgaan (E2.1).
@@ -39,7 +39,7 @@ Was bij vraag 2 van het exit-ticket van E1.8 minder dan 80% goed, dan vraag ik m
 
 # Zet de reis van één tik in volgorde
 
-Je tikt op Morgen in de rooster-app. Je werkt in tweetallen met tien kaartjes. Leg ze in de volgorde waarin het gebeurt.
+Je tikt op Morgen in de rooster-app. Je werkt in tweetallen met tien kaartjes van de docent. Leg ze in de volgorde waarin het gebeurt.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Per tweetal één set kaartjes, door elkaar, met letters A tot en met J. Ze schrijven de volgorde van letters op een briefje.
@@ -252,7 +252,7 @@ Ik let op de tijd: na 12 minuten stop ik, ook als opdracht 4 of 5 niet af is. Wa
 1. Noem een onderdeel per laag
 2. Door welke lagen gaat een bericht?
 3. Eén app doet het niet. Welke laag?
-4. Welke les van E1 hielp het meest?
+4. Welke eerdere les hielp het meest?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.

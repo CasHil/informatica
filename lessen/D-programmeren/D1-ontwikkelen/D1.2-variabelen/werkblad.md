@@ -63,7 +63,7 @@ Op het scherm komt: ..................
 
 ## Opdracht 3: houd zelf de vakjes bij
 
-Vul bij a en b de tabel in en schrijf op wat er op het scherm komt.
+Vul bij a en b de tabel in en schrijf op wat er op het scherm komt. Een regel met `print` verandert niets in de vakjes, dus die staat niet in de tabel.
 
 **a.**
 
@@ -155,7 +155,7 @@ c = "4B"
 print(a, "is", b, "jaar en zit in klas", c)
 ```
 
-Sam voert dit programma uit:
+Bij c en d: Sam voert dit programma uit.
 
 ```python
 leeftijd = 15
@@ -172,6 +172,8 @@ Traceback (most recent call last):
 NameError: name 'leeftjd' is not defined. Did you mean: 'leeftijd'?
 ```
 
+Python zegt hier met `NameError` en `is not defined`: deze naam ken ik niet.
+
 **c.** In welke regel zit de fout? En wat is er mis? Gebruik het woord vakje.
 
 **d.** Schrijf die regel op zoals hij moet zijn.
@@ -185,7 +187,7 @@ aantal = 5
 5 = aantal
 ```
 
-Na dit programma moet `a` de waarde 8 hebben en `b` de waarde 3. Op de stippellijnen mag je alleen regels van de vorm `naam = naam` schrijven, dus geen getallen.
+Bij b tot en met d: na dit programma moet `a` de waarde 8 hebben en `b` de waarde 3. Op de stippellijnen mag je alleen regels van de vorm `naam = naam` schrijven, dus geen getallen.
 
 ```python
 a = 3
@@ -194,7 +196,7 @@ b = 8
 print(a, b)   # moet 8 3 laten zien
 ```
 
-**b.** Daan schrijft `a = b` en daarna `b = a`. Vul de tabel in. Wat komt er op het scherm?
+**b.** Daan schrijft op de stippellijnen `a = b` en daarna `b = a`. Vul de tabel in. Wat komt er op het scherm?
 
 | na regel | a | b |
 | --- | --- | --- |

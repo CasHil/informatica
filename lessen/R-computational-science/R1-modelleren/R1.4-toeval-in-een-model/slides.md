@@ -255,6 +255,8 @@ clicks: 4
 
 # Als je het twee keer draait, krijg je dan hetzelfde?
 
+Elke rij: de wachttijden van vier ritten, in minuten.
+
 <Voorspel :rijen="[
   { code: 'rit 1, zonder seed', uit: '0 1 3 1' },
   { code: 'rit 2, zonder seed', uit: '2 1 2 2' },

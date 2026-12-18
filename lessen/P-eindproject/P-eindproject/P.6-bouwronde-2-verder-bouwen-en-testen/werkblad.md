@@ -6,9 +6,9 @@ Opdracht 1, 2 en 5 doe je met je groep. Opdracht 3, 4 en 6 doe je alleen.
 
 ## Opdracht 1: maak de testtabel (groep)
 
-Zet elk criterium van jullie moet-eisen uit P.2 in de tabel. Is de eis al gebouwd? Schrijf er dan een test bij. Het verwachte antwoord komt uit het criterium, niet uit je programma. Een eis die nog niet gebouwd is, krijgt zijn test pas in opdracht 4.
+Zet elk criterium van jullie moet-eisen uit P.2 in de tabel. Is de eis al gebouwd? Schrijf er dan een test bij. Het verwachte antwoord komt uit het criterium, niet uit je programma. Een eis die nog niet gebouwd is, krijgt zijn test pas in opdracht 4. Vul in de tabel hieronder je eigen eisen in; het voorbeeld van de aanwezigheidslijst staat eronder.
 
-| Eis | Acceptatiecriterium | Test (invoer, verwacht) | Eigenaar | Uitslag |
+| Eis | Criterium | Test (invoer, verwacht) | Eigenaar | Uitslag |
 | --- | --- | --- | --- | --- |
 | | | | | |
 | | | | | |
@@ -18,7 +18,7 @@ Zet elk criterium van jullie moet-eisen uit P.2 in de tabel. Is de eis al gebouw
 
 Zo begint de tabel van de aanwezigheidslijst. M2 en M3 zijn nog niet gebouwd.
 
-| Eis | Acceptatiecriterium | Test (invoer, verwacht) | Eigenaar | Uitslag |
+| Eis | Criterium | Test (invoer, verwacht) | Eigenaar | Uitslag |
 | --- | --- | --- | --- | --- |
 | M1 | Mila met 8 van 10 toont 80% | `percentage(mila) == 80` | Lotte | groen |
 | M1 | Finn zonder trainingen toont nog geen training | | | |
@@ -34,7 +34,7 @@ mila = {"naam": "Mila", "aanwezig": 8, "trainingen": 10}
 assert logica.percentage(mila) == 80
 ```
 
-> **Zo lees je de uitslag.** Slaagt de test, dan gebeurt er niets. Slaagt hij niet, dan krijg je een `AssertionError`. Geeft de code zelf een fout, zoals `ZeroDivisionError`, dan stopt het programma ook; de tests daarna worden dan niet uitgevoerd.
+> **Zo lees je de uitslag.** Groen betekent geslaagd, rood niet geslaagd. Slaagt de test, dan gebeurt er niets. Slaagt hij niet, dan krijg je een `AssertionError`. Geeft de code zelf een fout, zoals `ZeroDivisionError`, dan stopt het programma ook; de tests daarna worden dan niet uitgevoerd.
 
 ## Opdracht 2: voer alle tests uit (groep)
 
@@ -113,5 +113,5 @@ Een speler was bij 1 van de 8 trainingen. Dat is 12,5 procent.
 1. Maak je test en functie af, leg vast en deel.
 2. Werk het bord bij, ook de bugkaarten.
 3. Vul je logboek in: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt?
-4. Maak de opdrachtkaart voor de demo: de eerste bladzijde van werkblad P.7 (ongeveer 5 minuten).
+4. Maak de opdrachtkaart voor de demo (één taak in één zin, in de woorden van de gebruiker): de eerste bladzijde van werkblad P.7 (ongeveer 5 minuten).
 5. Vwo: opdracht 6, als je die in de les niet deed.

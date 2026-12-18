@@ -52,7 +52,7 @@ const zinnen = [
   'De app schrijft een verzoek: GET /klas4/morgen, Host: rooster.example.nl.',
   'Het besturingssysteem zoekt het adres bij DNS en maakt pakketjes.',
   'De wifi-chip stuurt de pakketjes weg als radiosignaal.',
-  'Routers geven de pakketjes hop voor hop door.',
+  'Routers geven de pakketjes van router naar router door.',
   'De server ontvangt de pakketjes en zet ze weer in elkaar.',
   'Het server-programma vraagt de database om het rooster. De database leest de schijf.',
   'Het antwoord, 200 met het rooster, reist dezelfde weg terug.',

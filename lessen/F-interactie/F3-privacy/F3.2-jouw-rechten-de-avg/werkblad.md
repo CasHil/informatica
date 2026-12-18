@@ -22,7 +22,7 @@ Een **persoonsgegeven** zegt iets over een herkenbare persoon.
 
 **a.** Zet bij elk gegeven een P (persoonsgegeven) of een N (niet).
 
-**b.** Zet een sterretje bij elk gegeven dat extra gevoelig is.
+**b.** Zet een sterretje bij elk gegeven dat extra gevoelig is (extra beschermd, zoals gezondheid).
 
 | gegeven | P of N | * |
 | --- | --- | --- |

@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: meet jouw licht
 
-Dit is het programma van de les, met `print(licht)` erbij. Zet het onder de regels uit `start.py`.
+Dit is het programma van de les, met `print(licht)` erbij. Zet het onder de regels uit `start.py` van vorige les (heb je ze niet meer, vraag ze dan aan je docent).
 
 ```python
 DREMPEL = 100
@@ -27,7 +27,7 @@ Werk je in de simulatie? Zet dan deze drie regels in `start.py`, onder `except I
     sim.stop_na = 24000
 ```
 
-**a.** Start het programma. Op de micro:bit: leg je hand op het display en haal hem weer weg. Schrijf het laagste en het hoogste getal op dat je ziet.
+**a.** Start het programma. De getallen die `print` schrijft, staan in de uitvoer (op de micro:bit: de console van de editor). Op de micro:bit: leg je hand op het display en haal hem weer weg. Schrijf het laagste en het hoogste getal op dat je ziet.
 
 laagste getal: ........  hoogste getal: ........
 

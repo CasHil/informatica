@@ -136,11 +136,11 @@ Tik op ........................ en ga naar scherm ........
 
 ## Opdracht 3: maak een prototype voor afzeggen
 
-In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per ongeluk, dan ben je je reservering kwijt. Maak een papieren prototype voor de taak "zeg je reservering voor donderdag af". Zorg dat de app eerst vraagt of je het zeker weet, en dat je het kunt terugdraaien.
+In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per ongeluk, dan ben je je reservering kwijt. Maak een papieren prototype (losse schermen op papier, jij legt na elke tik het juiste scherm neer) voor de taak "zeg je reservering voor donderdag af". Zorg dat de app eerst vraagt of je het zeker weet, en dat je het kunt terugdraaien.
 
 **a.** Teken minstens vier schermen op losse velletjes. Nummer ze.
 
-**b.** Vul de tabel van je prototype in.
+**b.** Vul de tabel van je prototype in. Zo zou een rij voor opdracht 1 eruitzien: Mijn leningen | Verleng | Verleng | scherm 2.
 
 | Scherm | Titel | Knoppen | Tik op | Gaat naar scherm |
 | --- | --- | --- | --- | --- |
@@ -184,7 +184,7 @@ Kies twee ontwerpkeuzes uit je prototype van opdracht 3. Schrijf bij elke keuze 
 
 ## Opdracht 5: kies het prototype
 
-Kies bij elke vraag het goedkoopste prototype dat antwoord geeft: schets, papier, klikbaar of echt gebouwd. Schrijf erbij waarom.
+Kies bij elke vraag het goedkoopste prototype dat antwoord geeft: schets, papier, klikbaar (een scherm waarop je echt kunt tikken) of echt gebouwd. Schrijf erbij waarom.
 
 | Vraag | Prototype | Waarom? |
 | --- | --- | --- |

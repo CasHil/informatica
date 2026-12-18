@@ -6,7 +6,7 @@ Product van de groep: ......................................................
 
 ## Opdracht 1: luister als Ria
 
-Je hoort twee pitches over Kluslijst. Jij bent Ria.
+Je hoort twee pitches over Kluslijst. Jij bent Ria, de moeder die Kluslijst testte.
 
 **a.** Wat weet je als Ria nog niet? Schrijf het op na elke pitch.
 
@@ -30,7 +30,7 @@ Je hoort twee pitches over Kluslijst. Jij bent Ria.
 | 3 Bewijs uit de test | "[Aantal] testers deden … en dat ging …" of "Na de test hebben we … veranderd." | |
 | 4 Wat het nog niet kan | "Wat nog niet kan: …" | |
 
-**b.** Kies de proef voor deel 2: welke taak laten jullie zien, en wat typen jullie precies, in welke volgorde? Schrijf het op, dan gaat er niets mis.
+**b.** Kies de proef (een voorbereide taak die je live laat zien) voor deel 2: welke taak laten jullie zien, en wat typen jullie precies, in welke volgorde? Schrijf het op, dan gaat er niets mis.
 
 ..................................................................................................
 
@@ -45,6 +45,8 @@ Je hoort twee pitches over Kluslijst. Jij bent Ria.
 
 ## Opdracht 3: controleer het opleverdossier (groep)
 
+Het opleverdossier is de map met alles wat je aan de gebruiker en de volgende maker geeft.
+
 **a.** Vink af wat in de map staat.
 
 | Klaar | Wat | Voor wie |
@@ -52,10 +54,10 @@ Je hoort twee pitches over Kluslijst. Jij bent Ria.
 | | Het product start met één regel: ...................................... | gebruiker |
 | | README: wat het is, en voor wie | gebruiker |
 | | README: de hoofdtaak, met een voorbeeld | gebruiker |
-| | README: wat het niet kan (de bekende gebreken uit P.10) | gebruiker |
+| | README: wat het niet kan (de bekende gebreken uit jullie testrapport) | gebruiker |
 | | README: hoe de code is opgebouwd en hoe je de tests uitvoert | volgende maker |
 | | De code met alle tests; alle tests slagen na de laatste verandering | volgende maker |
-| | Het testrapport van P.10 | volgende maker, docent |
+| | Het testrapport van de gebruikerstest | volgende maker, docent |
 | | In het logboek staat wat jullie van anderen of van een AI-hulp gebruikten | docent |
 | | Geen wachtwoorden, geen namen van testers, geen persoonsgegevens | iedereen |
 
@@ -63,7 +65,7 @@ Je hoort twee pitches over Kluslijst. Jij bent Ria.
 
 ..............................................................
 
-Tip: werk de README van P.9 bij met vijf koppen: **Wat is het?**, **Starten**, **Wat kan het?**, **Wat kan het niet?** en **Voor de volgende maker**.
+Tip: werk de README die je eerder schreef bij met vijf koppen: **Wat is het?**, **Starten**, **Wat kan het?**, **Wat kan het niet?** en **Voor de volgende maker**.
 
 ## Opdracht 4: geef feedback op een pitch
 
@@ -95,7 +97,7 @@ Top (wat zag je, bij welk criterium?): .........................................
 
 Tip (wat had je anders gedaan?): ..................................................................
 
-**Kaart voor de gebruiker** (geef hem aan de echte gebruiker, op de markt of bij de oplevering)
+**Kaart voor de gebruiker** (geef hem aan de echte gebruiker, op de demomarkt of bij de oplevering)
 
 - Wil je dit blijven gebruiken? Waarom? ..................................................................
 - Wat mis je? ..................................................................
@@ -113,5 +115,5 @@ Kies twee bekende gebreken uit jullie testrapport. Schrijf bij elk op wat je zou
 ## Huiswerk (ongeveer 15 minuten)
 
 1. Werk de README bij en vul het opleverdossier aan. Verdeel het werk in de groep.
-2. Geef of stuur de oplevering aan de echte gebruiker, met de kaart voor de gebruiker. Neem het antwoord mee naar P.12. Komt er geen antwoord, neem dan mee wat de testers in P.10 zeiden.
+2. Geef of stuur de oplevering aan de echte gebruiker, met de kaart voor de gebruiker. Neem het antwoord mee naar de volgende les (terugkijken). Komt er geen antwoord, neem dan mee wat de testers bij de gebruikerstest zeiden.
 3. Vwo: maak opdracht 5.

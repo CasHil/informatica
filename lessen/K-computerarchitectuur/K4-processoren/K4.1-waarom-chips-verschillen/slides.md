@@ -40,9 +40,9 @@ Als brug zeg ik: "Een chipontwerper kan MAAL wel toevoegen. Wat kost dat? En waa
 
 # Zo hangen de lessen over chips samen
 
-- Eerst: waarom chips verschillen (K4.1)
-- Dan: zelf bouwen en verantwoorden (K4.2)
-- Vwo extra: sneller dan één instructie (K4.3)
+- Vandaag: waarom chips verschillen
+- Volgende les: zelf bouwen en verantwoorden
+- Vwo extra: sneller dan één instructie
 - Steeds dezelfde vraag: wat kost het?
 
 <!--
@@ -54,7 +54,7 @@ De rode draad: elke keuze voor een chip kost iets anders. Daar beginnen we vanda
 
 # Jij ontwerpt de chip
 
-Kies kernen en kloksnelheid. Het apparaat bepaalt hoeveel vermogen de chip mag gebruiken.
+Een kern is een processor op de chip. Kies kernen en kloksnelheid. Het apparaat bepaalt hoeveel vermogen de chip mag gebruiken.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik lees de regels hardop voor. "Een kern is een processor op de chip. Een chip met vier kernen kan vier dingen tegelijk doen. De kloksnelheid is hoeveel instructies per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Jij kiest hoeveel kernen en hoe snel. Maar elke chip wordt warm, en een horloge kan veel minder warmte kwijt dan een server. Het apparaat zegt hoeveel vermogen de chip mag gebruiken."
@@ -259,7 +259,7 @@ clicks: 3
 </div>
 <div v-click>
 
-**Chip met MAAL** (de 5 staat in cel 14)
+**Chip met MAAL** (A maal cel 14; daar staat de 5)
 
 `LAAD 12`
 `MAAL 14`

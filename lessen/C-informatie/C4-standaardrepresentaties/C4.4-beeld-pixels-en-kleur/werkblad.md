@@ -64,7 +64,7 @@ Dit zijn 64 bits van een zwart-witplaatje. Een 1 is een zwart vakje, een 0 is ee
 
 > **Zo reken je de grootte uit.** Aantal pixels = breedte × hoogte. Bytes = pixels × bytes per pixel. Een byte is 8 bits. 1 kB is 1000 bytes, 1 MB is 1 000 000 bytes.
 
-**a.** Een zwart-witplaatje is 640 bij 480 pixels, met 1 bit per pixel. Hoeveel bytes is het?
+**a.** Een zwart-witplaatje is 640 bij 480 pixels, met 1 bit per pixel. Hoeveel bytes is het? Reken eerst uit hoeveel bits het zijn en deel door 8.
 
 **b.** Een plaatje is 10 bij 10 pixels, met 3 bytes per pixel. Hoeveel bytes is het?
 
@@ -98,6 +98,8 @@ Dit zijn 64 bits van een zwart-witplaatje. Een 1 is een zwart vakje, een 0 is ee
 
 ## Opdracht 4: kleuren
 
+> **Zo werkt het.** Met 3 bits heb je 2 × 2 × 2 = 8 tinten. Elke bit erbij verdubbelt het aantal.
+
 **a.** Hoeveel tinten kun je maken met zoveel bits per pixel? Vul de tabel in.
 
 | bits per pixel | 1 | 2 | 4 | 8 | 24 |
@@ -120,7 +122,7 @@ Dit zijn 64 bits van een zwart-witplaatje. Een 1 is een zwart vakje, een 0 is ee
 
 ## Opdracht 5: hoe groot is een plaatje?
 
-Reken zonder compressie, met de regels van opdracht 2.
+Reken met de regels van opdracht 2. Je maakt het bestand niet kleiner.
 
 **a.** Een plaatje is 800 bij 600 pixels, met 3 bytes per pixel. Hoeveel bytes is het? En hoeveel MB?
 

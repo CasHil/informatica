@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: knopstanden zoeken
 
-Kies voor w1, w2 en b een geheel getal van −3 tot en met 3. Reken per rij de som uit en kijk of de uitvoer klopt.
+De getallen w1, w2 en b zijn de knoppen; een knopstand is een keuze voor alle drie. Kies voor elke knop een geheel getal van −3 tot en met 3. Reken per rij de som uit en kijk of de uitvoer klopt.
 
 **a.** Zoek een stand voor **EN**: de uitvoer is alleen 1 als x1 en x2 allebei 1 zijn.
 
@@ -57,7 +57,7 @@ Neuron **P** heeft w1 = 2, w2 = 3 en b = −1. Neuron **Q** heeft w1 = −2, w2 
 
 ## Opdracht 3: een netwerk met twee lagen
 
-Dit netwerk heeft twee neuronen in de verborgen laag, h1 en h2, en één uitvoerneuron.
+Dit netwerk heeft twee neuronen in de verborgen laag (de laag tussen invoer en uitvoer), h1 en h2, en één uitvoerneuron.
 
 - h1: w1 = 1, w2 = 1, b = −1
 - h2: w1 = −1, w2 = −1, b = 1
@@ -88,7 +88,7 @@ Elk neuron heeft evenveel gewichten als invoeren, plus één bias.
 
 **d.** (vwo) Een foto van 28 bij 28 pixels geeft 784 invoeren. Het netwerk heeft 16 neuronen in de verborgen laag en 10 uitvoerneuronen. Elk neuron in de verborgen laag krijgt alle 784 invoeren. Elk uitvoerneuron krijgt de 16 uitvoeren van de verborgen laag. Hoeveel knoppen heeft het netwerk?
 
-## Opdracht 5: zelf een netwerk afstellen (vwo)
+## Opdracht 5: zelf de knoppen van een netwerk zetten (vwo)
 
 Het XOR-netwerk uit de les heeft twee neuronen in de verborgen laag:
 

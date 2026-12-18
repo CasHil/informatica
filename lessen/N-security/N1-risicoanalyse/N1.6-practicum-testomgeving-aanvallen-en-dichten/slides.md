@@ -24,7 +24,7 @@ clicks: 1
 
 # Wat is een kwetsbaarheid?
 
-Je kent het woord uit N1.1.
+Je kent het woord uit de eerste les van dit thema.
 
 <Keuze :opties="['Wat een aanvaller wil bereiken', 'Een zwakke plek in het systeem', 'Iemand die iets wil stelen', 'Wat je wilt beschermen']" :goed="1" />
 
@@ -131,7 +131,7 @@ De klas let op hoe snel de teller loopt. Na klik 3 verklaart een leerling waarom
 - Aantonen: twee gaten, met een meting
 - Dichten: beide gaten, met hertest en nadeel
 
-Zo oefen je als aanvaller zonder iemand schade te doen.
+Een gat is een zwakke plek in je eigen kluis. Een probe is code die één gat meet. Hertest: alles opnieuw draaien na een fix.
 
 <!--
 LEERDOELEN (0:12 tot 0:13). Waarom: wie als aanvaller leert denken, bouwt beter. En je mag het alleen zo leren.

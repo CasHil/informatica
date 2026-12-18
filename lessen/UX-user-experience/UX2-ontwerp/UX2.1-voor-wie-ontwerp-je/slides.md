@@ -36,13 +36,13 @@ Mondeling, uit UX1.5: "Welke drie delen heeft een ontleding van een ontwerpkeuze
 clicks: 4
 ---
 
-# Dit leer je in UX2
+# Dit leer je in de komende lessen
 
 <Stagger :at="1">
 
 - Vandaag: voor wie je ontwerpt
 - Dan: de reis van die gebruiker
-- Daarna: een prototype om aan te tikken
+- Daarna: een tikbare proefversie (prototype)
 - Aan het eind: bouwen, testen, verantwoorden
 
 </Stagger>
@@ -105,7 +105,7 @@ clicks: 3
 
 - Een naam en een leeftijd
 - Een doel met de app
-- Een frustratie
+- Een frustratie: wat hem ergert
 
 </Stagger>
 
@@ -298,7 +298,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 16 nog eens en leg ik het versch
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Bewaar het werkblad voor UX2.2. Ik kijk mee.
+Bewaar het werkblad voor de volgende les. Ik kijk mee.
 
 </div>
 

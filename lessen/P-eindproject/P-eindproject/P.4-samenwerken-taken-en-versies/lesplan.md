@@ -61,7 +61,7 @@ Het langste stuk uitleg achter elkaar is het begin tot en met slide 9: ongeveer 
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** "Waarom bewaarde je in D1.24 een kopie voordat je een uitbreiding bouwde?" Bordjes tegelijk omhoog.
+**Slide 2, 2 minuten.** "Waarom bewaarde je een kopie voor je iets veranderde?" Bordjes tegelijk omhoog.
 
 - Goed: C, zodat je terug kunt als het misgaat.
 - A of B: de leerling ziet de kopie als een regel, niet als hulpmiddel.

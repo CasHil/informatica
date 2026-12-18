@@ -2,15 +2,17 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-Je bouwt met je partner de database van een repaircafé, in drie mijlpalen. Eén van jullie typt, de ander leest mee. Wissel bij elke mijlpaal.
+Je bouwt met je partner de database van een repaircafé, in drie mijlpalen. Eén van jullie typt, de ander leest mee. Wissel bij elke mijlpaal. Je docent deelt `bouw.py`, `rijen.sql` en `tabellen_sjabloon.sql` uit.
 
 | Mijlpaal | Wat | Af om | Afgetekend door |
 | --- | --- | --- | --- |
 | 1 | Het model op papier, met de vragentest | | docent |
-| 2 | De database draait: tabellen met regels, rijen geladen | | buurtweetal |
+| 2 | De database draait: tabellen met regels, rijen geladen | | buurtweetal (het tweetal naast je) |
 | 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | | docent |
 
 ## Opdracht 1: test het model van de kantine
+
+> **Zo werkt het.** Een pad is de rij tabellen waar je langs komt om een vraag te beantwoorden, met een verwijzing tussen elke twee. Stopt het pad ergens, dan mist je model iets. Dat testen heet de vragentest.
 
 De kantine heeft drie tabellen: `leerlingen(leerling_id, naam, klas)`, `bestellingen(bestelling_id, leerling_id, datum)` en `broodjes(broodje_id, broodje, prijs)`.
 
@@ -34,7 +36,7 @@ De kantine heeft drie tabellen: `leerlingen(leerling_id, naam, klas)`, `bestelli
 
 De vraag is: welke leerling bestelde welk broodje? Het pad is `leerlingen`, `bestellingen`, `broodjes`.
 
-**a.** Vul de `SELECT` in terwijl de docent hem bouwt. Begin bij de tabel in het midden.
+**a.** Vul de `SELECT` in terwijl de docent hem bouwt. Begin bij de tabel in het midden (de tabel met de verwijzingen).
 
 ```sql
 SELECT .......................................
@@ -85,7 +87,7 @@ De drie vragen van het café:
 
 ## Opdracht 4: bouw de database (mijlpaal 2)
 
-**a.** Schrijf op in welke volgorde je de rijen van de vier tabellen vult.
+**a.** Schrijf op in welke volgorde je de rijen van de vier tabellen vult. Een rij kan alleen verwijzen naar een rij die al bestaat.
 
 .........................................................................................................
 

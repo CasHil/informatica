@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: brokken tellen
 
-Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent.
+Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV).
 
 | tekens | losse tekens | brokken | wat maakt er een brok van? |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Bij **herkennen** zie je iets en weet je dat je het kent. Bij **herinneren** moe
 
 | ontwerp | H of R | verbetering (alleen bij R) |
 | --- | --- | --- |
-| Een opdrachtregel waar je zelf commando's typt | | |
+| Een scherm met alleen tekst (een opdrachtregel) waar je zelf opdrachten typt | | |
 | Een menu met woorden en pictogrammen | | |
 | Een zoekbalk die suggesties geeft terwijl je typt | | |
 | Een formulier dat vraagt: "Typ de bestelcode van het vorige scherm" | | |
@@ -47,9 +47,9 @@ Scherm 1 toont de code **7 4 1 5 2 8** en de knop "Verder". Scherm 2 vraagt: "Ty
 
 Je bent een formulier aan het invullen. Dat is je taak.
 
-**a.** Vul de tabel in. Trekt de gedraging je aandacht? Schrijf dan het kenmerk erbij: kleur, beweging, geluid of grootte.
+**a.** Vul de tabel in. Trekt het je aandacht? Schrijf dan het kenmerk erbij: kleur, beweging, geluid of grootte.
 
-| gedraging | trekt aandacht? | kenmerk |
+| wat het scherm doet | trekt aandacht? | kenmerk |
 | --- | --- | --- |
 | Een melding met geluid | | |
 | Een knipperende rode stip bij een menu | | |
@@ -60,7 +60,7 @@ Je bent een formulier aan het invullen. Dat is je taak.
 | Een pop-up "Meld je aan voor de nieuwsbrief" midden over het formulier | | |
 | Het veld waarin je nu typt, krijgt een andere kleur | | |
 
-**b.** Kies een gedraging uit de tabel die je taak nooit mag storen. Leg uit waarom.
+**b.** Kies een regel uit de tabel die je taak nooit mag storen. Leg uit waarom.
 
 **c.** Wanneer mag een app je taak wel storen? Geef een voorbeeld.
 
@@ -74,7 +74,7 @@ Miller (1956) vond dat mensen ongeveer zeven brokken onthouden. Cowan (2001) von
 
 **c.** Welk getal neemt een ontwerper het veiligst als bovengrens?
 
-**d.** Vuistregel 6 uit F1.2 zegt: laat herkennen, niet onthouden. Hoe lost die regel het probleem uit b op?
+**d.** Een vuistregel voor interfaces zegt: laat herkennen, niet onthouden. Hoe lost die regel het probleem uit b op?
 
 ## Opdracht 6: een eigen geheugentest (extra)
 

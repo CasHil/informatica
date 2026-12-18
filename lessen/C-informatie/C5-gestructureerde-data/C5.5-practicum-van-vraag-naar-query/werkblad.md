@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 Je werkt voor het filmhuis. De bedrijfsleider stelt vragen in gewone woorden. Jij maakt er een precieze vraag en een query van, en je laat zien dat het antwoord klopt.
 
-Zet `filmhuis.sql` en `vraag.py` in één map en start `python3 vraag.py`. Of plak `filmhuis.sql` in het programma in de browser dat je eerder gebruikte. Sluit een query af met een puntkomma. Cijfers schrijf je in SQL met een punt (7.5).
+Je docent geeft je `filmhuis.sql` en `vraag.py`. Zet ze in één map en start `python3 vraag.py`. Of plak `filmhuis.sql` in het programma in de browser. Sluit een query af met een puntkomma. Cijfers schrijf je in SQL met een punt (7.5).
 
 ## De tabellen
 
@@ -33,7 +33,7 @@ Van een kaartje naar een film loop je via de voorstelling: `kaartjes`, `voorstel
 
 ## Opdracht 1: van vraag naar query
 
-**1.1** Welke films zijn langer dan twee uur? Beantwoord de vier vragen en maak de query af. Toon de titel en de duur.
+**1.1** Welke films zijn langer dan twee uur? (`duur_min` is in minuten.) Beantwoord de vier vragen en maak de query af. Toon de titel en de duur.
 
 Wat wil ik zien? ........ Waar staat het? ........ Welke rijen? ........ Tellen of ordenen? ........
 
@@ -117,7 +117,7 @@ Vraagnummer: ........
 
 .......................................................................................................
 
-**Doel.** Wie gebruikt het antwoord, en waarvoor? Is het terugvinden of samenvatten?
+**Doel.** Wie gebruikt het antwoord, en waarvoor? Is het terugvinden (één of een paar rijen opzoeken) of samenvatten (één getal over veel rijen, zoals een aantal)?
 
 .......................................................................................................
 

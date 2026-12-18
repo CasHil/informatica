@@ -45,6 +45,7 @@ Zeg erna: "Zo'n lijst is vandaag ons onderwerp. Ze heet ook wel een tabel."
 ---
 
 # Na deze unit kun je vragen stellen aan een database
+Een database is een verzameling tabellen met gegevens.
 
 - C5.1: lezen hoe gegevens in tabellen staan
 - C5.2: een vraag stellen met SELECT en WHERE

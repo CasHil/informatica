@@ -37,11 +37,11 @@ De club heeft deze drie tabellen. Van het team weet de club nog niet welk lid er
 
 .............................................................................................
 
-> **Zo zet je een model om in tabellen.** Elk kader wordt een tabel, met de naam in het meervoud. Bij een één-op-veel-verband komt de verwijzing in de tabel aan de N-kant. Een veel-op-veel-verband wordt een tussentabel met twee verwijzingen en de gegevens die bij de combinatie horen.
+> **Zo zet je een model om in tabellen.** Elk kader wordt een tabel, met de naam in het meervoud. Bij een één-op-veel-verband komt de verwijzing in de tabel aan de N-kant. Een veel-op-veel-verband wordt een tussentabel met twee verwijzingen en de gegevens die bij de combinatie horen. Een cel is één vakje van een tabel: daar past één waarde in.
 
 ## Opdracht 2: samen oefenen, de bieb van De Leeshoek
 
-Dit is het diagram uit H1.2. Het getal staat bij het kader waar je naartoe kijkt.
+Dit is het diagram van de bibliotheek uit de vorige les. Het getal staat bij het kader waar je naartoe kijkt.
 
 ```
 Afdeling (afdeling_id, naam)  1 --- bevat --- N  Boek (boek_id, titel)
@@ -91,7 +91,7 @@ Lid  N --- volgt --- N  Les
 
 **a.** Er zijn twee tabellen: `boeken(boek_id, titel, schrijver_id)` en `schrijvers(schrijver_id, naam)`. Welk verband is dit? Schrijf het op in twee zinnen.
 
-**b.** Bij welk kader staat de N in het diagram van opdracht a?
+**b.** Teken het diagram bij vraag a. Bij welk kader staat de N?
 
 **c.** Er zijn drie tabellen: `leerlingen(leerling_id, naam)`, `vakken(vak_id, naam)` en `volgt(volgt_id, leerling_id, vak_id)`. Teken de lijn tussen Leerling en Vak, met de getallen.
 
@@ -103,12 +103,12 @@ In `inschrijvingen(inschrijving_id, lid_id, toernooi_id, betaald)` kan Yara twee
 
 **a.** Leg uit waarom dat een probleem is.
 
-**b.** Wat zou je kunnen doen met `lid_id` en `toernooi_id` samen?
+**b.** Wat kun je met `lid_id` en `toernooi_id` samen doen om dat te voorkomen?
 
 **c.** Een school wil bijhouden welke leerling welk vak volgt, zonder verdere gegevens. Heb je dan nog een tussentabel nodig? Leg uit.
 
-**d.** Schrijf alle tabellen van Smash op: lid, team, trainer, toernooi en inschrijving. Gebruik het diagram van H1.1 en H1.2: lid N bij team 1, team N bij trainer 1, lid N bij toernooi N.
+**d.** Schrijf alle tabellen van Smash op: lid, team, trainer, toernooi en inschrijving. Gebruik het diagram uit de eerste twee lessen: lid N bij team 1, team N bij trainer 1, lid N bij toernooi N.
 
 ## Opdracht 6: je eigen situatie
 
-Neem je ER-diagram uit H1.2 opdracht 6. Zet het om in tabellen: schrijf de kolommen op, onderstreep de primaire sleutels, zet een pijl bij elke verwijzing, en schrijf bij elke tabel twee voorbeeldrijen.
+Neem je ER-diagram van opdracht 6 uit de vorige les. Zet het om in tabellen: schrijf de kolommen op, onderstreep de primaire sleutels, zet een pijl bij elke verwijzing, en schrijf bij elke tabel twee voorbeeldrijen.

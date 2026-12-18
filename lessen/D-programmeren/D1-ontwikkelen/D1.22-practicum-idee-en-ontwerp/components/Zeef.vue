@@ -23,7 +23,7 @@ const wensen: { letter: string; tekst: string; bak: Bak }[] = [
   { letter: 'G', tekst: 'Hoofdletters negeren', bak: 'later' },
 ]
 const zinnen = [
-  'Eén les om te bouwen. Welke drie wensen eerst?',
+  'Een programma dat bijhoudt wie welke spullen van je heeft. Eén les: welke drie wensen eerst?',
   'Toevoegen, tonen en tellen: klein, en het doet al iets nuttigs.',
   'Dit maakt het beter, maar het programma werkt ook zonder.',
   'Dit kan niet met wat we kennen. Wegstrepen is ook kiezen.',

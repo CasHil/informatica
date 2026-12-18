@@ -120,6 +120,8 @@ const aanroepen = [
 
 # Een subklasse erft alles
 
+Betaalrekening is de subklasse van de bovenklasse Rekening. Dit heet overerving.
+
 ```python
 class Betaalrekening(Rekening):
     pass
@@ -246,6 +248,8 @@ const aanroepen4 = [
 </style>
 
 # Dezelfde aanroep, ander gedrag
+
+Dit heet polymorfie.
 
 ```python
 for r in [sam, noor, daan]:

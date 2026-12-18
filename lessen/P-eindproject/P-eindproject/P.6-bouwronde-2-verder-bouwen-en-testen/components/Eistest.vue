@@ -37,7 +37,7 @@ const zinnen = [
   <div class="et">
     <table>
       <tbody>
-      <tr><th>Eis</th><th>Acceptatiecriterium</th><th>Test</th></tr>
+      <tr><th>Eis</th><th>Criterium</th><th>Test</th></tr>
       <tr v-for="r in rijen" :key="r.criterium">
         <td class="et-eis">{{ r.eis }}</td>
         <td>{{ r.criterium }}</td>

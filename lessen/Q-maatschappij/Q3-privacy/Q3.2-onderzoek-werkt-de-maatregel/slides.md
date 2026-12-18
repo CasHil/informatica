@@ -23,7 +23,7 @@ clicks: 1
 
 # k = 2 in een ledenlijst. Wat betekent dat?
 
-Uit Q3.1. Schrijf de letter op je wisbordje.
+Uit de vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Er passen minstens twee leden bij je gegevens', 'Twee leden staan er alleen', 'De lijst heeft twee kolommen', 'Twee leden zijn weggehaald']" :goed="0" />
 
@@ -200,6 +200,8 @@ def kleinste_groep(leden, velden):
     return min(groepen.values())
 ```
 
+<div class="les-bijschrift">.get(sleutel, 0) geeft het aantal tot nu toe, of 0 als de groep nieuw is. .values() zijn alle aantallen.</div>
+
 <!--
 UITLEG stap 3, deel 1 (0:26 tot 0:29). Eén nieuw idee: een meting kun je ook door een programma laten doen, en het programma is dan zelf de meting. De klas kent alle onderdelen (D1.14, D1.16, D1.17).
 Ik loop de code regel voor regel na met het eerste lid {"wijk": "741", "geslacht": "v"} en velden ["wijk", "geslacht"], en zeg de waarden hardop: sleutel is eerst "", dan "741 ", dan "741 v "; groepen wordt {"741 v ": 1}. Haakt een leerling af, dan doe ik één lid met de hand op het bord.
@@ -292,7 +294,7 @@ clicks: 3
 
 # Samen: wordt het veiliger met een tweede stap?
 
-Een school zet de tweede stap bij het inloggen standaard aan voor alle leerlingen.
+Een school zet de tweede stap bij het inloggen (een extra code naast je wachtwoord) standaard aan voor alle leerlingen.
 
 <div class="bi">
 <div v-click="1" class="bi-rij"><b>Doel</b><span>minder gehackte leerlingaccounts</span></div>

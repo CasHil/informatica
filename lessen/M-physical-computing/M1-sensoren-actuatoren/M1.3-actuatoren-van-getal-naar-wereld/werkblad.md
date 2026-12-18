@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo start je.** Werk op een micro:bit of in de simulatie, met de regels uit `start.py` bovenaan. Een ledje op pin1 is mooi, maar niet nodig: in de simulatie zie je in de uitvoer wat de pin doet.
+> **Zo start je.** Werk op een micro:bit of in de simulatie, met de regels uit `start.py` bovenaan (die krijg je van je docent). Een ledje op pin1 is mooi, maar niet nodig: in de simulatie zie je in de uitvoer wat de pin doet.
 
 ## Opdracht 1: de dimmer uitrekenen
 
@@ -114,6 +114,6 @@ for waarde in range(0, 1024, 64):
 
 ......................................................
 
-**e.** Iemand zegt: "Bij `write_analog(512)` staat de halve spanning op de pin." Leg uit wat de pin echt doet.
+**e.** Iemand zegt: "Bij `write_analog(512)` staat de halve spanning op de pin." Leg uit wat de pin echt doet: staat de spanning half hoog, of iets anders?
 
 ......................................................

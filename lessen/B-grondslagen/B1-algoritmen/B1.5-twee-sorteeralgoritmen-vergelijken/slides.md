@@ -282,7 +282,7 @@ layout: end
 
 # Kan het met veel minder?
 
-Volgende les: verdeel en heers
+Volgende les: verdeel en heers (de rij in stukken knippen)
 
 <!--
 AFSLUITING (0:49). Vooruitblik op B1.6. Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Neem je kaartjes de volgende les weer mee, of lever ze in bij mij.

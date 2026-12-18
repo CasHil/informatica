@@ -49,8 +49,8 @@ Het aantal blokjes in een trap van hoogte n is ........ plus het aantal blokjes 
 | Woord | Betekenis | In `blokjes` |
 | --- | --- | --- |
 | recursieve functie | een functie die zichzelf aanroept | regel 4 roept `blokjes` aan |
-| basisgeval | de invoer waarbij de functie het antwoord meteen geeft, zonder zichzelf aan te roepen | regel 2 en 3 |
-| recursieve stap | de functie roept zichzelf aan met een invoer die dichter bij het basisgeval ligt | regel 4: `n - 1` |
+| basisgeval | de waarde van `n` waarbij de functie het antwoord meteen geeft, zonder zichzelf aan te roepen | regel 2 en 3 |
+| recursieve stap | de functie roept zichzelf aan met een waarde die dichter bij het basisgeval ligt | regel 4: `n - 1` |
 
 Naspelen doe je met een tabel: eerst de vragen van boven naar beneden, dan de antwoorden van onder naar boven.
 
@@ -62,7 +62,7 @@ Naspelen doe je met een tabel: eerst de vragen van boven naar beneden, dan de an
 
 ## Opdracht 2: speel faculteit na
 
-De faculteit van 4 is 4 × 3 × 2 × 1.
+De faculteit van 4 is 4 × 3 × 2 × 1. Dat is het product van alle getallen van 4 tot en met 1.
 
 ```python
 1  def faculteit(n):
@@ -150,7 +150,7 @@ heen_en_terug(2)
 
 ## Opdracht 4: repareer kapotte functies
 
-Op papier. Elke functie hieronder kan een `RecursionError` geven. Vul bij elke functie de tabel eronder in.
+Op papier. Elke functie hieronder kan een `RecursionError` geven: Python stopt omdat er te veel aanroepen op elkaar liggen. Vul bij elke functie de tabel eronder in.
 
 **a.** Alleen de basisroute. Wat gebeurt er bij `som_tot(3)`?
 
@@ -161,7 +161,7 @@ def som_tot(n):
 print(som_tot(3))
 ```
 
-| wat gaat er mis? | bij welke invoer? | hoe los je het op? |
+| wat gaat er mis? | bij welke waarde van n? | hoe los je het op? |
 | --- | --- | --- |
 | | | |
 
@@ -174,7 +174,7 @@ def som_even(n):
     return n + som_even(n - 2)
 ```
 
-| wat gaat er mis? | bij welke invoer? | hoe los je het op? |
+| wat gaat er mis? | bij welke waarde van n? | hoe los je het op? |
 | --- | --- | --- |
 | | | |
 
@@ -189,7 +189,7 @@ def omhoog(n):
 print(omhoog(3))
 ```
 
-| wat gaat er mis? | bij welke invoer? | hoe los je het op? |
+| wat gaat er mis? | bij welke waarde van n? | hoe los je het op? |
 | --- | --- | --- |
 | | | |
 
@@ -289,7 +289,7 @@ def fib(n):
 
 ............................................................
 
-**d.** Op de computer: roep `fib(10)`, `fib(25)`, `fib(32)` en `fib(36)` aan. Wat merk je? Ga niet hoger dan 38.
+**d.** Op de computer: roep `fib(10)`, `fib(25)`, `fib(32)` en `fib(36)` aan. Wat merk je? Ga niet hoger dan 38: dan duurt het veel te lang.
 
 ............................................................
 

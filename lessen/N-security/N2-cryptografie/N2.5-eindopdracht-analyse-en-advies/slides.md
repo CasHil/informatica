@@ -177,7 +177,7 @@ Wij doen, een nieuw geval: plek 4. "De server valt uit en de back-up laat zich n
 clicks: 1
 ---
 
-# Welk antwoord scoort het hoogst bij maatregelen?
+# Welk antwoord krijgt de meeste punten voor maatregelen?
 
 <Keuze :opties="['Versleuteling', 'Back-up, want die is belangrijk', 'Tweede stap voor beheerders en minste rechten, met grens', 'Alles beveiligen']" :goed="2" />
 

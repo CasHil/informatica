@@ -18,7 +18,7 @@ Naam: ............................................  Klas: ..............
 | 16:40 | |
 | lek | |
 
-> **Zo vind je de gegevens.** 1. Zoek de dingen: personen, voorwerpen en gebeurtenissen. 2. Zet elk gegeven op de kaart van zijn ding. 3. Kies welke gegevens het doel nodig heeft.
+> **Zo vind je de gegevens.** 1. Zoek de dingen: personen, voorwerpen en gebeurtenissen. 2. Zet elk gegeven op de kaart van zijn ding: een kaart is het lijstje met alle gegevens van één ding. 3. Kies welke gegevens het doel nodig heeft.
 >
 > Twijfel je bij stap 2? Stel je voor dat iemand anders het morgen leent. Blijft het gegeven hetzelfde, dan hoort het bij het voorwerp. Verandert het, dan hoort het bij de gebeurtenis.
 
@@ -28,7 +28,7 @@ Naam: ............................................  Klas: ..............
 
 **a.** Welke dingen komen voor? ................................................
 
-**b.** Zet de gegevens op de kaarten.
+**b.** Zet de gegevens op de kaarten. Schrijf bij elke kaart eerst de naam van het ding.
 
 | kaart | gegevens |
 | --- | --- |

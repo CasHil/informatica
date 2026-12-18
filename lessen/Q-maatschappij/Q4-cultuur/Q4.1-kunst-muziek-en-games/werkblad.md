@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: bekijk de hitlijst
 
-Acht nummers zijn even goed. Veertig luisteraars kiezen na elkaar één nummer.
+Acht nummers zijn even goed. Veertig luisteraars kiezen na elkaar één nummer. Een wereld is één ronde van de simulatie: een nieuwe groep van veertig luisteraars.
 
 **a.** Voorspel: hoeveel luisteraars krijgt het populairste nummer als niemand ziet wat anderen kiezen? ........
 
@@ -42,7 +42,7 @@ Verliest: ........................................................
 | a | Aanbevelingen maken onze smaak armer | cultuur, privacy |
 | b | Apps horen standaard niets te delen | privacy, recht |
 | c | AI-beelden schaden kunstenaars meer dan ze helpen | cultuur, recht |
-| d | Loot boxes moeten voor jongeren onder 18 verboden zijn | recht, cultuur |
+| d | Loot boxes (betaalde verrassingskisten in games) moeten voor jongeren onder 18 verboden zijn | recht, cultuur |
 | e | Scholen mogen gezichtsherkenning gebruiken | privacy, recht |
 | f | Streamingdiensten moeten kleine artiesten meer betalen | cultuur, maatschappij |
 
@@ -81,4 +81,4 @@ Deze opdracht maak je thuis. Zoek bij elke invalshoek één feit: iets wat een a
 
 **a.** De hitlijst is een model. Noem één ding dat in het echt ook meespeelt, maar in het model ontbreekt. ........................................................
 
-**b.** (vwo) Je wilt onderzoeken of een lijst met tellers de keuzes van luisteraars verandert. Schrijf het doel, de meting en de vergelijking op (Q3.2). ........................................................
+**b.** (vwo) Je wilt onderzoeken of een lijst met tellers de keuzes van luisteraars verandert. Schrijf het doel, de meting en de vergelijking op, zoals in de les over onderzoek. ........................................................

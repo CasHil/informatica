@@ -97,7 +97,7 @@ Open het bestand `verdubbelproef.py` dat je docent heeft klaargezet. Het telt de
 | 4000 | | | |
 | 4000 gedeeld door 2000 | | | |
 
-**b.** (vwo) Hieronder staat merge sort met een teller: de recursieve functie uit B1.6, met het samenvoegen erin. Hij geeft de gesorteerde lijst en het aantal vergelijkingen terug. Zet de functie in het bestand, vóór het hoofdprogramma.
+**b.** (vwo) Hieronder staat merge sort met een teller `v` die de vergelijkingen telt: de recursieve functie van merge sort, met het samenvoegen erin. Hij geeft de gesorteerde lijst en het aantal vergelijkingen terug. Zet de functie in het bestand, vóór het hoofdprogramma.
 
 ```python
 def samenvoeg_tel(lijst):

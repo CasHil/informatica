@@ -66,7 +66,7 @@ Yara stuurt dit pakketje van haar telefoon via router-school naar een server.
 
 ## Opdracht 2: Volg een reis langs drie routers (havo)
 
-Noor stuurt een pakketje van haar laptop naar een server. De route is: laptop-Noor, router-thuis, router-A, router-B, server-weer. Het adres van Noor is 192.0.2.10, dat van de server 198.51.100.7.
+Noor stuurt een pakketje van haar laptop naar een server. De route is: laptop-Noor, router-thuis, router-A, router-B, server-weer. Het adres van Noor is 192.0.2.10, dat van de server 198.51.100.7. Een sprong is één stuk van de reis, van het ene apparaat naar het volgende: sprong 1 gaat van laptop-Noor naar router-thuis.
 
 **a.** Vul de tabel in.
 

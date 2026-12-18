@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad J2.1 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Alle drie de programma's gaven 18. Wat verschilde?
+# Vorige les gaven drie programma's 18. Wat verschilde?
 
 <Keuze :opties="['De uitkomst', 'Wat verandert en waar de regel staat', 'De programmeertaal', 'Hoe snel ze waren']" :goed="1" />
 
@@ -39,9 +39,9 @@ layout: default
 
 # Drie lessen, één vaardigheid: kiezen
 
-- J2.1: een paradigma kiezen en verantwoorden
-- J2.2: een programma omzetten
-- J2.3: zelf bouwen en verantwoorden
+- Vandaag: een paradigma kiezen en verantwoorden
+- Volgende les: een programma omzetten
+- Daarna: zelf bouwen en verantwoorden
 - Elke les gebruikt de keuzekaart
 
 <!--

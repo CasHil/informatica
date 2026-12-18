@@ -2,14 +2,14 @@
 
 Naam: ............................................  Klas: ..............
 
-Je bouwt de database van de schoolbieb uit H1.4: vier tabellen. Start `bouw.py` (bijvoorbeeld in Thonny). In dezelfde map staan `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`.
+Je bouwt de database van de schoolbieb uit de vorige les: vier tabellen. Je docent deelt `bouw.py` en drie bestanden uit: `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`. Zet ze in één map en start `bouw.py` (bijvoorbeeld in Thonny).
 
 Achter `sql>` typ je een opdracht, met een puntkomma aan het eind. Verder kun je typen:
 
 | je typt | wat het doet |
 | --- | --- |
 | `tabellen` | toont de tabellen, met hun kolommen en het aantal rijen |
-| `@leden_rest.sql` | voert alle opdrachten uit dat bestand uit |
+| `@leden_rest.sql` | voert alle opdrachten in dat bestand uit |
 | `nieuw` | gooit de hele database weg, zodat je opnieuw kunt beginnen |
 
 ## Opdracht 1: wat moet een lege computer weten?
@@ -128,7 +128,7 @@ Hoeveel rijen komen eruit? ........ Wat staat er bij uitlening 4?
 
 naam: ........................  titel: ........................  schrijver: ........................
 
-**d.** Vergelijk de uitkomst met de uitleenlijst van H1.4. Is er iets verloren gegaan?
+**d.** Vergelijk de uitkomst met de uitleenlijst uit de vorige les. Is er iets verloren gegaan?
 
 .........................................................................................................
 
@@ -146,9 +146,9 @@ naam: ........................  titel: ........................  schrijver: ....
 
 ## Opdracht 6: verander de mentor (vwo)
 
-Mevrouw Bakker wordt de nieuwe mentor van 4H. In H1.4 moest je dat in zes rijen van de uitleenlijst aanpassen.
+Mevrouw Bakker wordt de nieuwe mentor van 4H. In de vorige les moest je dat in zes rijen van de uitleenlijst aanpassen.
 
-**a.** Typ `UPDATE klassen SET mentor = 'Bakker' WHERE klas = '4H';` en daarna de query van opdracht 5c. Bij hoeveel uitleningen staat nu Bakker? En hoeveel rijen heb je zelf veranderd?
+**a.** `UPDATE` past bestaande rijen aan. Typ `UPDATE klassen SET mentor = 'Bakker' WHERE klas = '4H';` en daarna de query van opdracht 5c. Bij hoeveel uitleningen staat nu Bakker? En hoeveel rijen heb je zelf veranderd?
 
 Uitleningen met Bakker: ........  Zelf veranderd: ........
 
@@ -162,7 +162,7 @@ Uitleningen met Bakker: ........  Zelf veranderd: ........
 
 ## Opdracht 7: bouw de database van de ticketsite
 
-In H1.4 maakte je deze tabellen: `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)` en `concerten(concert, datum)`.
+In de vorige les maakte je deze tabellen: `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)` en `concerten(concert, datum)`.
 
 | concert | datum |
 | --- | --- |

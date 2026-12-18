@@ -8,14 +8,14 @@ Dit zijn de zes afspraken uit de les, met de techniek die erbij hoort.
 
 | Afspraak | Wat de afspraak zegt | De techniek erbij |
 | --- | --- | --- |
-| Wachtwoordmanager en tweestapsverificatie | Iedereen gebruikt ze, voor elk account | Tweestapsverificatie (E2.3): iets wat je weet en iets wat je hebt |
-| Updatebeleid | Elke eerste maandag werken we alles bij | Updates (E2.3) dichten bekende kwetsbaarheden |
+| Wachtwoordmanager en tweestapsverificatie | Iedereen gebruikt ze, voor elk account | Tweestapsverificatie: iets wat je weet en iets wat je hebt |
+| Updatebeleid | Elke eerste maandag werken we alles bij | Updates dichten bekende zwakke plekken |
 | Vierogenprincipe | Een betaling gaat pas door als een tweede persoon meekijkt | Nieuw: een goedkeuringsstap, twee personen nodig |
 | Minste rechten | Iedereen krijgt alleen de rechten die hij nodig heeft | Nieuw: accounts met rollen |
 | Meldcultuur | Wie iets raars ziet, meldt het meteen, zonder straf | Nieuw: logbestanden, wie deed wat en wanneer |
-| Incidentplan | Eén A4 met wie wat doet bij een inbraak | Back-ups (E2.3) en versleuteling (E2.2) |
+| Incidentplan | Eén A4 met wie wat doet bij een inbraak | Back-ups en versleuteling (uit eerdere lessen) |
 
-> **Vier vragen voor een goede afspraak.** 1. Is hij **concreet**: wie doet wat, en wanneer? 2. Is hij **makkelijker dan de omweg**? 3. Steunt een **techniek** hem? 4. Worden **meldingen niet gestraft**?
+> **Vier vragen voor een goede afspraak.** 1. Is hij **concreet**: wie doet wat, en wanneer? 2. Is hij **makkelijker dan de omweg** (de makkelijke, maar onveilige weg)? 3. Steunt een **techniek** hem? 4. Worden **meldingen niet gestraft**?
 
 ## Opdracht 1: een afspraak over meldingen
 

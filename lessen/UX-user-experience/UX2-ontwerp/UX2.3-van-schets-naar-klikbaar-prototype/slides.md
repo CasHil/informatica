@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat hoort bij een ontwerpidee?
 
-Uit UX2.2. Schrijf de letter op je wisbordje.
+Dit hadden we vorige les. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een mooie afbeelding', 'Een lange uitleg', 'Een effect en een meetteken', 'Een nieuwe kleur']" :goed="2" />
 

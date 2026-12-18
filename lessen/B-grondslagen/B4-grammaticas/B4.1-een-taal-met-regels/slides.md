@@ -362,7 +362,7 @@ clicks: 4
   :breed="190"
   :rijen="[
     { code: '42', uit: 'ja', bij: 'Gewoon een getal' },
-    { code: '007', uit: 'nee', bij: 'SyntaxError: voorloopnullen mogen niet' },
+    { code: '007', uit: 'nee', bij: 'SyntaxError: nullen vooraan mogen niet' },
     { code: '0', uit: 'ja', bij: 'Eén nul is een getal' },
     { code: '4 2', uit: 'nee', bij: 'SyntaxError: een spatie mag niet in een getal' },
   ]"

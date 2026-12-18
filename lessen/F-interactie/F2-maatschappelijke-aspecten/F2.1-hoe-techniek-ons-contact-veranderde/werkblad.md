@@ -10,9 +10,9 @@ Knip de kaarten uit. Per tweetal is één set genoeg.
 
 **Kaart 1: Brief.** Noor schrijft een brief aan Sam en gooit hem in de brievenbus. Op de envelop staat het adres van het huis waar Sam woont. Een bezorger brengt de brief. Dat duurt een paar dagen. Sam bewaart de brief in een la.
 
-**Kaart 2: Telegram.** Noor geeft een korte tekst af op het telegraafkantoor. Elk woord kost geld. Een medewerker seint de tekst met elektrische signalen naar het kantoor in Sams stad. Daar schrijft iemand hem op en een bode brengt het papier naar het huis van Sam. Dat duurt minuten tot uren. Het papier blijft in huis.
+**Kaart 2: Telegram.** Noor geeft een korte tekst af op het telegraafkantoor. Elk woord kost geld. Een medewerker stuurt de tekst met elektrische signalen naar het kantoor in Sams stad. Daar schrijft iemand hem op en een bezorger brengt het papier naar het huis van Sam. Dat duurt minuten tot uren. Het papier blijft in huis.
 
-**Kaart 3: Telefoon.** Noor draait het nummer van het huis van Sam. Het toestel in de gang rinkelt. Wie opneemt, praat direct met Noor, ook al is dat niet Sam. Is er niemand thuis, dan lukt het niet. Na het gesprek is er niets bewaard.
+**Kaart 3: Telefoon.** Noor kiest het nummer van het huis van Sam. Het toestel in de gang rinkelt. Wie opneemt, praat direct met Noor, ook al is dat niet Sam. Is er niemand thuis, dan lukt het niet. Na het gesprek is er niets bewaard.
 
 **Kaart 4: Sms.** Noor tikt een bericht van hoogstens 160 tekens en stuurt het naar het nummer van Sams mobiele telefoon. Sam leest het binnen seconden, waar hij ook is, en antwoordt wanneer het hem uitkomt. Het bericht blijft op de telefoon van Noor en van Sam staan.
 
@@ -77,7 +77,7 @@ Zet bij elke zin een **K** als hij zegt wat de techniek kan. Zet een **V** als h
 | Wie niet binnen een uur antwoordt, is onbeleefd. | |
 | Een groepschat kan honderden leden hebben. | |
 | In een groepschat zeg je minder wat je echt denkt. | |
-| Wie het huisnummer belt, weet niet wie opneemt. | |
+| Wie het nummer van het huis belt, weet niet wie opneemt. | |
 
 ## Opdracht 5: een nieuw middel
 
@@ -109,7 +109,7 @@ Iemand zegt: "Door de smartphone praten jongeren minder met elkaar."
 
 ........................................................................................................
 
-**c.** Een onderzoeker vindt "een klein verband". Wat zegt dat wel, en wat niet?
+**c.** Een onderzoeker vindt "een klein verband" tussen smartphone en minder praten. Wat zegt dat wel, en wat niet?
 
 ........................................................................................................
 
@@ -128,7 +128,7 @@ Soms wilden mensen iets en kwam de techniek daarna: dat heet **market pull**. So
 | Digitale fotografie | | |
 | Sms | | |
 
-**c.** Kies cyberpesten, deeleconomie of internet of things. Wat veranderde het in de omgang tussen mensen? Schrijf één zin.
+**c.** Kies cyberpesten, deeleconomie (spullen delen via een app) of internet of things (apparaten met internet). Wat veranderde het in de omgang tussen mensen? Schrijf één zin.
 
 ........................................................................................................
 

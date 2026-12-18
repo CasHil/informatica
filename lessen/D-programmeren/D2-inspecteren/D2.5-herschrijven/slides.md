@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat controleerde je na elke stap van het opknappen?
 
-Denk aan D1.20. Schrijf de letter op je wisbordje.
+Denk aan de les over leesbare code. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Dezelfde uitvoer bij dezelfde invoer', 'Het programma is korter', 'Er staat commentaar bij', 'Het programma is sneller']" :goed="0" />
 
@@ -128,7 +128,7 @@ clicks: 1
 <div class="cols-2">
 <div>
 
-**Een wens** (D2.4)
+**Een wens** (vorige les)
 
 Het programma doet iets anders.
 

@@ -6,7 +6,7 @@ Vandaag lever je in. Leg je werkbladen van D1.22, D1.23 en D1.24 ernaast. Bouw n
 
 ## Stap 1: de eindbalans
 
-Je programma is af als elke eis bewezen is of eerlijk gemeld. Neem je eisen over van werkblad D1.22 (stap 2). Schrijf bij elke eis met welke test je hem bewees (werkblad D1.24, stap 4).
+Je programma is af als elke eis bewezen is of eerlijk gemeld. Die lijst per eis heet de **eindbalans**. Neem je eisen over van werkblad D1.22 (stap 2). Schrijf bij elke eis met welke test je hem bewees (werkblad D1.24, stap 4).
 
 | eis | Het programma … | bewezen met test | stand: goed, of niet (helemaal) |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Wat me opviel: .................................................................
 Vond je iets wat niet klopt? Kies:
 
 - **Herstellen**, als er tijd is. Schrijf de test erbij die je miste en doe daarna alle tests opnieuw.
-- **Melden** als bekend gebrek, als er geen tijd is. Vul de tabel in.
+- **Melden** als bekend gebrek (iets wat niet werkt en dat je zelf opschrijft), als er geen tijd is. Vul de tabel in.
 
 | bekend gebrek: wat typ ik? | wat zou er moeten gebeuren? | wat gebeurt er? |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ Zet een kruisje bij wat klopt.
 | Het programma start zonder foutmelding | |
 | Alle tests zijn na de laatste verandering opnieuw gedaan | |
 | Het programma voldoet aan de basiseisen van mijn niveau (tabel op het werkblad van D1.22) | |
-| De vijf vragen van D1.20 zijn nagelopen; de testregels zijn weg | |
+| De vijf vragen voor leesbare code (D1.20) zijn nagelopen; de testregels zijn weg | |
 | Bovenaan het programma staan in commentaar onze namen en in één zin wat het programma doet | |
 | We leveren in: het eindprogramma, de kopieën van les 2 en les 3, en het tekstbestand als we er een gebruiken | |
 | Mijn logboek is voor elke les ingevuld, met de hulp en de bronnen die ik heb gebruikt | |

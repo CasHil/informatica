@@ -23,7 +23,7 @@ clicks: 1
 
 # Hoe heet iemand die iets wint of inlevert?
 
-Uit F3.3. Schrijf de letter op je wisbordje.
+Uit de les over de slimme deur. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een leverancier', 'Een beheerder', 'Een bezoeker', 'Een belanghebbende']" :goed="3" />
 
@@ -375,7 +375,7 @@ layout: end
 
 # En wat doet een machine met je baan?
 
-Volgende les: werk en automatisering
+Volgende les: werk en machines
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op Q1.2: werk is de plek waar winnaars en verliezers het eerst zichtbaar worden. Daar gaat het om taken en banen. Ik beloof geen vast slot terug.

@@ -6,7 +6,7 @@ De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst vo
 
 (T2) De ingevulde tabel voor het voorbeeld, na het uitvoeren van `tests.py` op de kern uit P.5 (waar `percentage` nog door nul deelt). M2 en M3 zijn dan nog niet gebouwd: hun criterium staat in de tabel, hun test schrijft de groep in opdracht 4, vóór de code.
 
-| Eis | Acceptatiecriterium | Test | Eigenaar | Uitslag |
+| Eis | Criterium | Test | Eigenaar | Uitslag |
 | --- | --- | --- | --- | --- |
 | M1 | Mila met 8 van 10 toont 80% | `percentage(mila) == 80` | Lotte | groen |
 | M1 | Finn zonder trainingen toont nog geen training | `percentage(finn) is None` | Lotte | rood: `ZeroDivisionError` |

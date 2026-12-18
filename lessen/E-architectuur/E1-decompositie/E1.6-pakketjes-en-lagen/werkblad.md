@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Een bericht gaat in **pakketjes** door het netwerk. Elk pakketje heeft een buitenkant met **Aan**, **Van** en het **stuknummer** ("stuk 2 van 4"). Het netwerk heeft vier lagen:
+Een bericht gaat in **pakketjes** door het netwerk. Elk pakketje heeft een buitenkant met **Aan**, **Van** en het **stuknummer** ("stuk 2 van 4"). Onderweg geeft een **router** het pakketje door aan een buur: een apparaat dat pakketjes doorstuurt. Het netwerk heeft vier lagen:
 
 | laag | wat de laag doet |
 | --- | --- |
@@ -48,7 +48,7 @@ Bij Noor komen aan, in deze volgorde: stuk 3, stuk 1, stuk 5, stuk 2. Stuk 4 is 
 
 ## Opdracht 3: de kabel valt uit
 
-Dit is het netwerk uit de les. Sam zit bij Z, Yara bij O. A tot en met E zijn routers. Dit zijn de verbindingen:
+Sam zit bij Z, Yara bij O. A tot en met E zijn routers. Dit zijn de verbindingen:
 
 Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O
 

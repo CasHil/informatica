@@ -39,7 +39,7 @@ Smash heeft er nieuwe leden bij. Dit zijn zes leden:
 
 Teken mee met de klas.
 
-**a.** Teken Lid en Team uit het verhaal van Smash (H1.1): twee kaders met attributen en een onderstreepte sleutel, een lijn met "speelt in", een 1 en een N.
+**a.** Teken Lid en Team uit het verhaal van Smash (vorige les): twee kaders met attributen en een onderstreepte sleutel, een lijn met "speelt in", een 1 en een N.
 
 Ruimte voor tekening:
 

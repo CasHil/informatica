@@ -127,7 +127,7 @@ class Kat(Dier):
         return "Miauw"
 ```
 
-**b.** (T1) `['...', 'Woef', 'Miauw']`
+**b.** (T1) Drie regels: `...`, `Woef` en `Miauw`.
 
 ## Exit-ticket (slide 15)
 

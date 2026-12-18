@@ -49,7 +49,7 @@ Aantal antwoorden bij c: ........
 
 ## Opdracht 3: vragen aan de motor (computer)
 
-Open het bestand `logica.py` van je docent en draai het. Onderaan staan twee vragen. Hun antwoorden zie je als een lijst.
+De motor is het Python-programma dat vragen beantwoordt. Je docent geeft je het bestand `logica.py`. Draai het. Onderaan staan twee vragen, die je met `vraag(...)` stelt. Hun antwoorden zie je als een lijst.
 
 **a.** Voorspel op papier wat deze vier vragen geven. Typ ze daarna onderaan in het bestand en vergelijk.
 
@@ -63,6 +63,8 @@ Open het bestand `logica.py` van je docent en draai het. Onderaan staan twee vra
 **c.** Schrijf een functie `kleinkinderen_van(naam)` die een lijst met alleen de namen teruggeeft. Gebruik `vraag`. Test hem met `"sam"` en met `"noor"`.
 
 ## Opdracht 4: hoe `past` werkt (verdieping)
+
+> **Zo werkt het.** `past(patroon, feit, antwoord)` geeft het uitgebreide antwoord terug, of `None` (niets) als het patroon niet past op het feit. Het derde deel is het antwoord tot nu toe; `{}` is nog leeg.
 
 **a.** Voorspel met de hand wat `past` teruggeeft.
 
@@ -90,7 +92,7 @@ def grootouders_van_lus(naam):
     return resultaat
 ```
 
-**a.** Draai `grootouders_van_lus("mees")`. Vergelijk de uitkomst met de vraag `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]`.
+**a.** Typ de functie over in `logica.py` en draai `grootouders_van_lus("mees")`. Vergelijk de uitkomst met de vraag `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]`.
 
 **b.** Je wilt nu de kleinkinderen van Sam. Wat moet je daarvoor veranderen in de lusversie? En wat in de vraag aan de motor?
 

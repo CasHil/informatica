@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Opdracht 0 tot en met 4 maak je op papier, opdracht 5 tot en met 7 op de computer. Elke query begint met `PREFIX ex: <http://example.org/>`; op papier laat je die regel weg.
+SPARQL is de taal waarmee je vragen stelt aan triples. Opdracht 0 tot en met 4 maak je op papier, opdracht 5 tot en met 7 op de computer. Elke query begint met `PREFIX ex: <http://example.org/>`; op papier laat je die regel weg (hij zegt wat `ex:` betekent).
 
 ## De gegevens (drie bronnen)
 
@@ -103,7 +103,7 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 .........................................................................................................
 
-**b.** Met `FILTER (?leden > 100)` houd je alleen rijen over met meer dan 100 leden. Schrijf de query voor de naam en het aantal leden van die clubs, met `ORDER BY DESC(?leden)` erachter. Schrijf ook de uitkomst op.
+**b.** Met `FILTER (?leden > 100)` houd je alleen rijen over met meer dan 100 leden. Schrijf de query voor de naam en het aantal leden van die clubs, met `ORDER BY DESC(?leden)` erachter (sorteert van hoog naar laag). Schrijf ook de uitkomst op.
 
 .........................................................................................................
 
@@ -113,7 +113,7 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 ## Opdracht 5: stel dezelfde vraag in SQL (verdieping)
 
-Start `python3 naar_sql.py`. Dat maakt in `triples.db` de tabel `triples(onderwerp, predicaat, voorwerp, bron)`, zonder `ex:` en zonder aanhalingstekens.
+Je docent deelt `naar_sql.py` uit. Start `python3 naar_sql.py`. Dat maakt in `triples.db` de tabel `triples(onderwerp, predicaat, voorwerp, bron)`, zonder `ex:` en zonder aanhalingstekens. `voorwerp` is hier het object van de triple.
 
 **a.** De query `SELECT ?club WHERE { ?club ex:ligtIn ex:utrecht . }` is in SQL:
 
@@ -138,7 +138,7 @@ Voer deze SQL uit, in `sqlite3` of met Python. Klopt de uitkomst met de tabel Cl
 
 ## Opdracht 6: draai je queries met sparql.py
 
-In de map staan `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl` en `vraag.rq`. De puntkomma in de `.ttl`-bestanden is de verkorting uit H3.1: hetzelfde onderwerp, een nieuw predicaat. Start:
+Je docent deelt `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl` en `vraag.rq` uit. Zet ze in één map. De puntkomma in de `.ttl`-bestanden is de verkorting van vorige les: hetzelfde onderwerp, een nieuw predicaat. Start:
 
 `python3 sparql.py vraag.rq school.ttl club.ttl gemeente.ttl`
 
@@ -164,7 +164,7 @@ In de map staan `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl` en `vraag.
 
 ## Opdracht 7: vraag een echte kennisbank (extra)
 
-Op query.wikidata.org stel je SPARQL-vragen aan de gegevens van Wikidata. Voer in:
+Op query.wikidata.org stel je SPARQL-vragen aan de gegevens van Wikidata. Voer in (`wdt:P31` betekent "is een", `wd:Q146` is "huiskat"):
 
 ```sparql
 SELECT ?kat WHERE { ?kat wdt:P31 wd:Q146 . } LIMIT 10

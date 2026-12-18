@@ -256,7 +256,7 @@ clicks: 3
 <thead><tr><th>Soort</th><th>Voorbeeld</th><th>Kan een programma het?</th></tr></thead>
 <tbody>
 <tr v-click="1"><td>Makkelijk</td><td>Een lijst sorteren</td><td>Ja, snel</td></tr>
-<tr v-click="2"><td>Te traag</td><td>Kortste route langs 40 steden</td><td>Ja, maar het duurt veel te lang (G1)</td></tr>
+<tr v-click="2"><td>Te traag</td><td>Kortste route langs 40 steden</td><td>Ja, maar het duurt veel te lang</td></tr>
 <tr v-click="3"><td>Onberekenbaar</td><td>Stopt dit programma?</td><td>Nee, voor geen enkel programma</td></tr>
 </tbody>
 </table>

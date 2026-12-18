@@ -22,7 +22,7 @@ clicks: 1
 
 # Sam verhuist. Hoeveel rijen pas je aan?
 
-In de schooldatabase van C5. Sam staat in leerlingen en heeft vier cijfers.
+In de schooldatabase die je kent. Sam staat in leerlingen en heeft vier cijfers.
 
 <Keuze :opties="['4', '14', '1', '24']" :goed="2" />
 
@@ -129,7 +129,7 @@ clicks: 3
 
 - Voorspellen: de fout bij wijzigen, toevoegen, verwijderen
 - Bepalen: bij elke kolom het ding noemen
-- Normaliseren: tabellen opschrijven en een rij teruglezen
+- Splitsen: tabellen opschrijven, een rij teruglezen
 
 </Stagger>
 

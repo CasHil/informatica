@@ -30,8 +30,10 @@ Werk samen met je buur. Er zijn vier ladingen was. Elke lading wordt eerst **gew
 > **De pijplijn.** De processor haalt een instructie op, decodeert hem en voert hem uit. Elke stap kost een klokslag. De stappen van instructies na elkaar overlappen, zoals in de wasserette. Een sprong die de machine neemt, kost 2 klokslagen extra. Dan geldt:
 >
 > **klokslagen = instructies + 2 + 2 × genomen sprongen**
+>
+> Een genomen sprong is een sprong waarbij de machine echt naar een andere cel gaat.
 
-Dit is het programma uit K3.3. In cel 13 staat het aantal en in cel 15 het getal. Cel 14 bevat 1. De uitkomst komt in cel 12.
+Dit is het productprogramma met de lus, uit de les over sprongen en lussen. In cel 13 staat het aantal en in cel 15 het getal. Cel 14 bevat 1. De uitkomst komt in cel 12.
 
 | cel | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,7 +42,7 @@ Dit is het programma uit K3.3. In cel 13 staat het aantal en in cel 15 het getal
 
 Bij 4 keer 2 is het aantal 2 en het getal 4. De machine voert dan 19 instructies uit.
 
-**a.** Schrijf elke sprong op die de machine bij 4 keer 2 neemt.
+**a.** Schrijf elke sprong op die de machine bij 4 keer 2 neemt (van welke cel naar welke cel).
 
 .................................................................................................
 
@@ -88,7 +90,7 @@ Teken het tijdschema. Schrijf in elk vak O (ophalen), D (decoderen) of U (uitvoe
 
 Er zijn vijf rekentaken:
 
-- P = 8 min 3
+- P = 8 − 3
 - Q = 2 × 6
 - R = 7 + 1
 - S = P + Q
@@ -149,7 +151,7 @@ def klokslagen(spoor):
 
 **b.** Voorspel wat `klokslagen([0, 1, 4, 5, 6])` geeft. Controleer het daarna met Python. ........
 
-**c.** Het spoor voor 7 keer 3 is `list(range(8)) * 3 + [0, 1, 8]`. Wat geeft `klokslagen` ervoor? Vergelijk met opdracht 2e. ........
+**c.** Het spoor voor 7 keer 3 is `list(range(8)) * 3 + [0, 1, 8]` (`* 3` herhaalt de lijst 0 tot en met 7 drie keer). Wat geeft `klokslagen` ervoor? Vergelijk met opdracht 2e. ........
 
 **d.** Een lus gaat 10 keer rond: `list(range(8)) * 10 + [0, 1, 8]`. Hoeveel klokslagen kost dat? ........
 

@@ -48,7 +48,7 @@ Zeg erbij: zo'n toestand is een rij gegevens. Dit zijn drie kassabonnen. Waar zi
 - Eerst: waarvoor verwerk je gegevens?
 - Dan: welke gegevens zitten in een situatie?
 - Dan: dezelfde gegevens in een andere vorm
-- Daarna: getallen, media, tabellen en queries
+- Daarna: getallen, media en tabellen
 
 <!--
 OVERZICHT (binnen de vier minuten van het begin, een halve minuut). Unit C1 heeft maar één les, dus dit is het overzicht van domein C.

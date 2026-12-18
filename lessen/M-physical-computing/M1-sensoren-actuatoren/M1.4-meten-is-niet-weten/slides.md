@@ -244,7 +244,7 @@ Wat er nog niet bij komt: een formule. Die komt op de volgende slide, uit dezelf
 clicks: 4
 ---
 
-# Zo rekent de computer ruw 236 om
+# Ijken: zo rekent de computer 236 om
 
 <script setup>
 const code = `ruw = 236

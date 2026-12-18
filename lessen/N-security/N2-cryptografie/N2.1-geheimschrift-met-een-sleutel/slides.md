@@ -69,8 +69,8 @@ X Y L K W B F Z T N J R Q A H V G M U O P D I C S E
 ```
 
 <div class="vs-ruim"><Voorspel :breed="330" :rijen="[
-  { code: 'Aantal sleutels', uit: '4 · 10^26', bij: 'dat is 26!' },
-  { code: 'Alles proberen', uit: '13 miljoen jaar', bij: 'bij 10^12 per seconde' },
+  { code: 'Aantal sleutels', uit: '4 · 10^26', bij: '26 × 25 × 24 × … × 1' },
+  { code: 'Alles proberen', uit: '13 miljoen jaar', bij: 'bij een biljoen per seconde' },
 ]" /></div>
 
 <style>
@@ -130,6 +130,7 @@ build: words
 ---
 
 # Een vaste vervanging verraadt het <Marker>patroon</Marker>
+Elke letter wordt steeds dezelfde andere letter, dus de telling blijft zichtbaar.
 
 <!--
 UITLEG stap 1, de naam (0:13 tot 0:14). De ontdekking in één zin: elke letter wordt altijd dezelfde andere letter, dus de frequentie van de tekst blijft zichtbaar. Dit heet een vaste vervanging (vakterm: monoalfabetische substitutie; leerlingen hoeven alleen "vaste vervanging" te kunnen zeggen).
@@ -335,7 +336,7 @@ Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo
 
 1. Waarom is een vaste vervanging kraakbaar, ook met 10^30 sleutels?
 2. Ontsleutel EEQ met sleutelwoord BED
-3. Een klasgenoot zegt: "Mijn eigen code is veilig." Wat antwoord je?
+3. Een klasgenoot zegt: "Mijn zelfbedachte geheimschrift is veilig." Wat antwoord je?
 4. Wat snap je nog niet helemaal?
 
 <!--

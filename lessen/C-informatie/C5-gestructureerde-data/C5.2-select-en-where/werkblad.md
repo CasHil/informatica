@@ -55,7 +55,7 @@ Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige le
 | 23 | 2 | 3 | 8.5 | 2026-11-13 |
 | 24 | 7 | 3 | 5.0 | 2026-11-13 |
 
-Een zoekopdracht heeft deze vorm. Let op de aanhalingstekens: tekst staat tussen enkele aanhalingstekens, een getal niet.
+Een zoekopdracht schrijf je in SQL, de taal van databases. Hij heeft deze vorm. Let op de aanhalingstekens: tekst staat tussen enkele aanhalingstekens, een getal niet.
 
 ```sql
 SELECT kolommen
@@ -116,7 +116,7 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 | c | Schrijf zelf: cijfer_id en cijfer van alle cijfers van leerling 7 | | |
 | d | Schrijf zelf: de voornamen van de leerlingen uit 4H die in Zeist wonen | | |
 
-Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`).
+Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`). Je docent laat zien hoe.
 
 **e.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet, en wat had je anders moeten lezen?
 
@@ -166,7 +166,7 @@ WHERE (klas = '4V' OR woonplaats = 'Bunnik') AND voornaam = 'Ravi';
 
 ## Opdracht 6: dezelfde vraag in Python
 
-Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries.
+Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries.
 
 ```python
 from schooldata import lees_tabel

@@ -15,6 +15,8 @@ Naam: ............................................  Klas: ..............
 
 Handtekening: ............................................  (ik heb de regels gelezen)
 
+Vier keer laat je je werk aan de docent zien (M1 tot en met M4). De docent tekent dan af.
+
 ## Opdracht 1: Bouw de kluis
 
 **a.** Voorspel wat deze drie regels printen.
@@ -28,9 +30,9 @@ print(gebruikers["sam"] != "4821")
 
 Antwoord: ........ ........ ........
 
-**b.** Pas de dictionary aan, zodat de tweede regel `True` print. De pin is tekst.
+**b.** Pas de dictionary aan, zodat de tweede regel (`"eva" in gebruikers`) `True` print. De pin is tekst.
 
-Je programma krijgt een dictionary `gebruikers`: drie namen, elk met een pin van vier cijfers, als tekst. De functie `inloggen(naam, pin)` moet dit doen:
+Nu bouw je je eigen kluis. Je programma krijgt een dictionary `gebruikers`: drie namen, elk met een pin van vier cijfers, als tekst. De functie `inloggen(naam, pin)` moet dit doen:
 
 - Een goede pin geeft `"Welkom "` en de naam.
 - Een verkeerde pin geeft een melding.
@@ -63,7 +65,7 @@ Afgetekend door docent (M1): .........
 
 ## Opdracht 2: Lees je code als een aanvaller
 
-Beantwoord de drie vragen voor je eigen kluis, in één zin per vraag.
+Beantwoord de drie vragen hieronder voor je eigen kluis, in één zin per vraag.
 
 1. Wat verraadt de melding aan iemand die niet is ingelogd?
 
@@ -73,7 +75,7 @@ Beantwoord de drie vragen voor je eigen kluis, in één zin per vraag.
 
 ## Opdracht 3: Meet twee gaten
 
-Zet onder je tests twee probes. Een probe is een stukje code dat één zwakke plek test en meet. Hij roept alleen je eigen functie aan.
+Zet onder je tests twee probes. Een gat is een zwakke plek in je eigen kluis. Een probe is een stukje code dat één gat test en meet. Hij roept alleen je eigen functie aan.
 
 ```python
 def raad_pin(naam):
@@ -176,7 +178,7 @@ Afgetekend door docent (M4): .........
 
 ## Opdracht 6: Dicht het derde gat (extra)
 
-De pins staan leesbaar in je programma. Sla daarom alleen een hash met zout op, zoals in E2.3.
+De pins staan leesbaar in je programma. Sla daarom alleen een hash met zout op, zoals je bij wachtwoorden leerde.
 
 **a.** Maak een versie met `registreren(naam, pin)`. Hij bewaart een zout (een willekeurig getal als tekst) en de hash van zout plus pin. `inloggen` vergelijkt de hash van wat iemand typt met de bewaarde hash. Begin zo:
 
@@ -218,7 +220,7 @@ Je kluis heeft nu een teller. Schrijf in vier of vijf zinnen op:
 
 1. Twee risico's die nog over zijn (bijvoorbeeld: Sam wordt buitengesloten; of de blokkade gaat nooit meer weg).
 2. Welke eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) elk risico raakt.
-3. Kans en gevolg van elk risico, van 1 tot 3 (N1.5), en je keuze: verkleinen, vermijden, overdragen of accepteren.
+3. Kans en gevolg van elk risico, van 1 tot 3 (zoals in de risicoanalyse van de zwemclub), en je keuze: verkleinen, vermijden, overdragen of accepteren.
 4. Welke maatregel je zou kiezen en wat die kost.
 
 ## Zo word je beoordeeld

@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | P.6 Bouwronde 2: verder bouwen en testen |
 | **Volgende les** | P.8 Bouwronde 3: verwerken wat de demo opleverde |
-| **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met acceptatiecriteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
+| **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met criteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
 
 **Mijlpaal 7: demo en feedback.** De groep geeft een demo bij een andere groep (en bij de echte gebruiker als die er is) en maakt een feedbacklijst met last, werk, drie tot vijf keuzes en minstens één opmerking die blijft liggen. Dat is bewijs voor onderdeel 6 (gebruikerstest en feedback, samen) en onderdeel 8 (samenwerken, alleen). Na deze les vullen de leerlingen ook de eerste beoordeling van hun groepsgenoten in (werkblad opdracht 6).
 

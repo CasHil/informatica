@@ -12,7 +12,7 @@ Eigen antwoord. Goed is een opdracht in de woorden van de gebruiker, zonder knop
 
 | Opdracht | Gelukt? |
 | --- | --- |
-| Opdracht 1: drie pakken melk invoeren | met hulp (de maker zei één keer: kleine letters) |
+| Taak 1: drie pakken melk invoeren | met hulp (de maker zei één keer: kleine letters) |
 
 **b.** (T2)
 

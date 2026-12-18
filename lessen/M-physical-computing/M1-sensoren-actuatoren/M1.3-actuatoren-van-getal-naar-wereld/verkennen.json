@@ -3,7 +3,7 @@
     "component": "Pwm",
     "slug": "dimmen-met-pwm",
     "titel": "Dimmen met PWM",
-    "intro": "Een lamp kent alleen aan en uit. Toch kun je hem dimmen door hem heel snel aan en uit te zetten. Kies **Vertraagd** om te zien wat er echt gebeurt en **Echt snel** om te zien wat je oog ziet; met de schuif kies je hoe lang de lamp per keer aan is.",
+    "intro": "Een lamp kent alleen aan en uit. Toch kun je hem dimmen door hem heel snel aan en uit te zetten. Kies **Vertraagd** om te zien wat er echt gebeurt en **Echt snel** om te zien wat je oog ziet; met de schuif kies je hoe lang de lamp per keer aan is. Het signaal bovenin is hoog als de lamp aan staat en laag als hij uit staat.",
     "begrippen": [
       {
         "term": "Inschakelduur",

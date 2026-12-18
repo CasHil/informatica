@@ -262,7 +262,7 @@ class: cols-2-slide
 
 **Bouw de dimmer**
 
-1. Open `start.py` en het programma van slide 12
+1. Open `start.py` (van je docent) en het programma van slide 12
 2. Zet `sleep(200)` in een `while True`
 3. Start het programma
 4. Verander het licht (hand erop, of de simulatie)
@@ -331,7 +331,7 @@ layout: end
 
 # Mag je een sensorgetal geloven?
 
-Volgende les: ruis en ijken
+Volgende les: meten is niet weten
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M1.4. We hebben tot nu toe gedaan alsof elke meting precies klopt. Maar een sensor schommelt, en dat verandert hoe je een drempel kiest.

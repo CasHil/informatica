@@ -107,7 +107,7 @@ Vul na elke aanroep in wat hij teruggeeft en wat de saldo's zijn. Geeft een meth
 
 ## Opdracht 3: zoek de fout
 
-**a.** Dit programma geeft een foutmelding.
+**a.** Dit programma geeft een foutmelding. Typ het over en lees wat Python zegt.
 
 ```python
 class Rekening:

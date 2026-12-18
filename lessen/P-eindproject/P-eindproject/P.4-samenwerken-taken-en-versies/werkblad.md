@@ -8,7 +8,7 @@ Deel A doe je alleen, op je eigen computer. Deel B, C en D doe je met je groep.
 
 Je oefent met een klein programma dat niets met jullie product te maken heeft. Zo kun je niets stukmaken.
 
-Je docent zegt welk programma je gebruikt. Vul samen de kolom met knoppen in.
+Versiebeheer is een programma dat elke versie van je werk bewaart, met een bijschrift. Je docent zegt welk programma je gebruikt. Vul de kolom met knoppen in terwijl je docent het laat zien.
 
 | Handeling | Met knoppen | In de terminal |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Je docent zegt welk programma je gebruikt. Vul samen de kolom met knoppen in.
 | Geschiedenis bekijken | ........................ | `git log --oneline` |
 | Een commit terugdraaien | ........................ | `git revert --no-edit <id>` (de id staat in `git log --oneline`) |
 
-**Stap 1.** Maak een map `oefen` met daarin het bestand `punten.py` (kopieer `punten_1.py` van je docent, of typ het over). Start versiebeheer in die map.
+**Stap 1.** Maak een map `oefen` met daarin het bestand `punten.py` (je docent geeft je `punten_1.py`, of typ het over). Start versiebeheer in die map.
 
 ```python
 def totaal(punten):
@@ -33,7 +33,7 @@ print(totaal([3, 5, 2]))
 
 Voer het uit en controleer. Leg daarna vast met de boodschap `Totaal van een lijst punten werkt`.
 
-**Stap 3.** Vervang de inhoud van `punten.py` door deze code (of kopieer `punten_2.py`) en voer het uit:
+**Stap 3.** Vervang de inhoud van `punten.py` door deze code (of gebruik `punten_2.py` van je docent) en voer het uit:
 
 ```python
 def totaal(punten):
@@ -61,7 +61,7 @@ Wat print het programma nu? ........ Wat had het moeten zijn? ........
 
 *Hier stopt het eerste stuk. Wacht op de uitleg van je docent.*
 
-**Stap 5.** Open de geschiedenis en klik de laatste commit aan (in de terminal: `git show HEAD`, sluit af met `q`).
+**Stap 5.** Open de geschiedenis en klik de laatste commit aan (in de terminal: `git show HEAD`, de laatste commit; sluit af met `q`).
 
 **a.** Welke regel veranderde? ....................................................................
 
@@ -98,7 +98,7 @@ Hoeveel regels had het bestand toen? ........
 
 Met een rol let je ergens op. Iedereen bouwt mee, ook de planner. Schrijf bij elke rol een naam.
 
-| Rol | Wat die persoon bewaakt | Naam |
+| Rol | Waar die persoon op let | Naam |
 | --- | --- | --- |
 | Planner | Het takenbord klopt en staat aan het begin van elke les op de goede plek | |
 | Testleider | Elke moet-eis heeft een test, en de tests worden uitgevoerd voor je iets deelt | |
@@ -111,7 +111,7 @@ Maak de vier afspraken af. Schrijf ze zo dat een ander kan zien of jullie ze heb
 
 1. Een taak is klaar als ..................................................................................
 
-2. Als iemand een taak niet af heeft zegt hij het ........................................ en dan ....................
+2. Als iemand een taak niet af heeft, zegt hij het ........................................ en dan ....................
 
 3. Als we het oneens zijn, dan ......................................................................................
 
@@ -119,7 +119,7 @@ Maak de vier afspraken af. Schrijf ze zo dat een ander kan zien of jullie ze heb
 
 ## Deel C: maak het takenbord (groep)
 
-Leg de eisenlijst uit P.2 en de functiekaarten uit P.3 op tafel. Zet elke moet-eis van ronde 1 en 2 op het bord. Is een eis te groot voor één persoon in één les? Knip hem dan in taken.
+Leg de eisenlijst uit P.2 en de functiekaarten uit P.3 op tafel. Zet elke moet-eis van ronde 1 en 2 op het bord. Is een eis te groot voor één persoon in één les? Knip hem dan in taken. "Klaar als" is wat een ander kan zien of testen als de taak af is. Een ronde is een les waarin je bouwt: ronde 1 is P.5, ronde 2 is P.6.
 
 | Taak | Eis | Eigenaar (één naam) | Klaar als | Ronde | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ Vul in welke eisen jullie in elke les bouwen. P.7, P.10 en P.11 liggen vast.
 
 | Les | Ronde | Wat er klaar moet zijn | Eisen |
 | --- | --- | --- | --- |
-| P.5 | 1 | De kern: de dunste lijn door het product werkt | |
+| P.5 | 1 | De kern: één eis werkt door alle onderdelen heen (de dunste lijn) | |
 | P.6 | 2 | De rest van de moet-eisen, met tests | |
 | P.7 | | Demo en feedback | |
 | P.8 | 3 | Feedback verwerkt, de zou-moeten-eisen | |

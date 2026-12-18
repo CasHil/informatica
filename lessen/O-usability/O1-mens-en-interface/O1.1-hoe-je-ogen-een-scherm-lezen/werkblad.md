@@ -27,7 +27,7 @@ Steek je duim uit op armlengte en doe één oog dicht. Je duim is ongeveer **2 g
 
 **b.** Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf het op in één zin.
 
-**c.** Je merkt niet dat de rest wazig is. Leg uit waarom niet. Gebruik de woorden *sprong* en *fixatie*.
+**c.** Je merkt niet dat de rest wazig is. Leg uit waarom niet. Gebruik de woorden *sprong* en *fixatie* (een fixatie is een moment dat je oog stilstaat).
 
 ## Opdracht 3: rekenen met de hoek (vwo)
 

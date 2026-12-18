@@ -63,7 +63,7 @@ Je zoekt een groep met een bepaalde som uit n getallen. Eén voorstel controlere
 
 ## Opdracht 4: controleren en alles proberen in Python
 
-Open `som.py` uit de digitale leeromgeving. Het bestand bevat de functies `controleer` en `alles_proberen`.
+Je docent geeft je het bestand `som.py`. Open het in je programmeeromgeving. Het bestand bevat de functies `controleer` en `alles_proberen`.
 
 **a.** Lees regels 27 tot en met 33. Wat verwacht je in de eerste twee regels van de uitvoer? Draai daarna het bestand en vergelijk met je voorspelling.
 
@@ -86,11 +86,11 @@ Open `som.py` uit de digitale leeromgeving. Het bestand bevat de functies `contr
 
 ## Opdracht 5: factoriseren (extra)
 
-Iemand zegt dat 8633 het product is van twee getallen groter dan 1.
+Een getal als product van twee kleinere getallen schrijven heet factoriseren. Iemand zegt dat 8633 het product is van twee getallen groter dan 1.
 
 **a.** Het voorstel is 89 en 97. Controleer het. Hoeveel rekenstappen kost dat?
 
-**b.** Zonder voorstel probeer je 2, 3, 4, … als deler. Bij welk getal stop je?
+**b.** Zonder voorstel probeer je 2, 3, 4, … als deler. Bij welk getal vind je een deler, en stop je dus?
 
 **c.** Hoeveel getallen heb je dan geprobeerd?
 

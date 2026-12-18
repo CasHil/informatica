@@ -26,7 +26,7 @@ Schrijf bij elke persoon één werkwoord: wat doet die persoon met de rijen?
 | De boekhouder | Dit moet ik na een jaar nog kunnen nakijken. | |
 | De kassa | Ik heb 3 kaasbroodjes. Wat doe ik als ze op zijn? | |
 
-> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt één rij op. **Samenvatten**: je telt, telt op of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
+> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt één rij op. **Samenvatten**: je telt of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
 
 ## Opdracht 2: welk doel hoort bij de zin?
 

@@ -21,7 +21,7 @@ Voor het rollenspel: een bord met een raster van 12 vakjes (3 rijen van 4, genum
 clicks: 1
 ---
 
-# Hoeveel instructies voert één processor tegelijk uit?
+# Hoeveel opdrachten voert één processor tegelijk uit?
 
 Schrijf de letter op je wisbordje.
 

@@ -74,7 +74,7 @@ clicks: 3
 
 - Opstellen: meetbare eisen met getal, grens, moment
 - Modelleren: diagram en regelkring van je proces
-- Ijken: de sensor en de opstelling controleren
+- Ijken: uitrekenen hoeveel sensorwaarde bij één graad hoort
 
 </Stagger>
 

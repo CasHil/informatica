@@ -232,7 +232,7 @@ clicks: 1
 
 <div style="font-size: 26px; line-height: 1.5">
 
-Cel 10: aantal kaartjes. Cel 11: aantal popcorns.
+Cel 10: aantal kaartjes. Cel 11: aantal porties popcorn.
 
 Het totaal komt in cel 12 en op het scherm.
 

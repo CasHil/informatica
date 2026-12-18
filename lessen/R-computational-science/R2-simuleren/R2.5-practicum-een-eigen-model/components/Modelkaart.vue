@@ -18,7 +18,7 @@ const regels = [
   { kop: 'Modelregel', tekst: 'nieuwe snelheid = oude snelheid + (g min luchtweerstand), met luchtweerstand = c keer snelheid keer snelheid' },
   { kop: 'Instellingen', tekst: 'g = 9,8 · c = 0,0032' },
   { kop: 'Begin en duur', tekst: 'snelheid 0 · tijdstap 1 seconde · 60 stappen' },
-  { kop: 'Controlefeit', tekst: 'een springer zonder open scherm haalt ongeveer 55 m/s' },
+  { kop: 'Controlefeit', tekst: 'een springer met een dichte parachute haalt ongeveer 55 m/s' },
 ]
 </script>
 
@@ -26,7 +26,7 @@ const regels = [
   <div class="mk">
     <div class="mk-rij mk-vast">
       <span class="mk-kop">Verschijnsel</span>
-      <span class="mk-tekst">Een valschermspringer valt uit een vliegtuig, nog zonder open scherm</span>
+      <span class="mk-tekst">Een valschermspringer valt uit een vliegtuig, de parachute is nog dicht</span>
     </div>
     <div v-for="(r, i) in regels" :key="i" class="mk-rij" :class="{ 'is-zichtbaar': stap > i, 'is-nu': stap === i + 1 }">
       <span class="mk-kop">{{ r.kop }}</span>

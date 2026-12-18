@@ -401,7 +401,7 @@ layout: end
 
 # Hoe zit een plaatje in bits?
 
-Volgende les: beeld, pixels en kleur
+Volgende les: beeld en kleur
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.4. We hebben getallen in bits gezet. Een plaatje is ook een rij getallen: elk puntje heeft een waarde. Vraag: "Hoeveel bits heeft één puntje minstens nodig?"

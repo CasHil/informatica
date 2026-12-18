@@ -54,7 +54,7 @@
         "uitleg": "Het ene vaste punt van een keten: hij wijst naar de eerste knoop."
       }
     ],
-    "intro": "Yara moet voorin, voor Sam. Boven zie je de **rij** met genummerde vakjes, daaronder de **keten**. Een element verplaatsen, een knoop maken of een wijzer aanpassen is één stap; ga met **Volgende** door de stappen en vergelijk de tellers.",
+    "intro": "Yara moet voorin, voor Sam. Boven zie je de **rij** met genummerde vakjes, daaronder de **keten**. Een element verplaatsen, een knoop maken of een wijzer aanpassen is één stap; ga met **Volgende** door de stappen en vergelijk het aantal stappen.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst hoeveel stappen het kost om Yara voorin te zetten, bij de rij en bij de keten. Klik daarna naar het eind.",
@@ -126,7 +126,7 @@
         "uitleg": "Een lijst waarin elke naam in een knoop zit, en elke knoop wijst naar de volgende. De kop wijst naar de eerste."
       }
     ],
-    "intro": "Mila moet in een lijst van vijf namen komen, vlak na Noor. In de **rij** schuiven namen op; in de **keten** zoek je eerst de plek en pas je daarna twee wijzers aan. Ga met **Volgende** door de stappen en let op de teller.",
+    "intro": "Mila moet in een lijst van vijf namen komen, vlak na Noor. In de **rij** schuiven namen op; in de **keten** zoek je eerst de plek en pas je daarna twee wijzers aan. Ga met **Volgende** door de stappen en let op het aantal stappen.",
     "opdrachten": [
       {
         "vraag": "Hoeveel stappen kost het bij de rij, en waar zit het werk?",

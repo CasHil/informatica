@@ -155,7 +155,7 @@ CONTROLE 1b, doel 1, mondeling op een wisbordje: "Is een tekening met ja-nee-vra
   :breed="640"
 />
 
-`<plek> ::= <letter> <cijfer> <cijfer>`
+`<plek> ::= <letter> <cijfer> <cijfer>` (`::=` lees je als: bestaat uit)
 
 <div v-click>
 
@@ -238,7 +238,7 @@ nonzerodigit ::= "1"..."9"
 digit        ::= "0"..."9"
 ```
 
-`*` is nul of meer keer, `+` is één of meer keer.
+`*` is nul of meer keer, `+` is één of meer keer, `"1"..."9"` is 1 tot en met 9. Een decinteger is een geheel getal in gewone cijfers.
 
 <!--
 UITLEG stap 2 (0:24 tot 0:26). Eén nieuw idee: de ster en de plus in BNF. "Dit is een vereenvoudigde versie van wat in het handboek van Python staat (bij integer literals; de echte regel staat ook underscores toe, zoals 1_000, schrijft `:` in plaats van `::=` en zet de nullen in een aparte regel). Bron: Python Language Reference, 2.6.1. Integer literals (docs.python.org). Python schrijft de namen zonder punthaken, maar het is dezelfde BNF."

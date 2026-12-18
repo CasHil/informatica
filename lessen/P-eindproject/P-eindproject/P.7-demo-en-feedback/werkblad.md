@@ -8,12 +8,12 @@ Opdracht 1 maak je thuis, vóór de les. Opdracht 2 doe je als kijker bij een an
 
 Schrijf in de woorden van je gebruiker wat ze wil doen. Noem geen knoppen. Bijvoorbeeld: "Je hebt drie pakken melk gekocht. Zet ze in de lijst."
 
-Opdracht 1 op de kaart komt uit je eerste moet-eis (P.2). Maak van het acceptatiecriterium iets wat de gebruiker wil weten of doen. Dus niet "Als ik 8 van 10 invoer, dan toont het 80", maar "Je wilt weten hoeveel procent Mila er was." Opdracht 2 komt uit een andere moet-eis.
+Taak 1 op de kaart komt uit je eerste moet-eis (P.2). Maak van het criterium iets wat de gebruiker wil weten of doen. Dus niet "Als ik 8 van 10 invoer, dan toont het 80", maar "Je wilt weten hoeveel procent Mila er was." Taak 2 komt uit een andere moet-eis.
 
 | | De opdracht, in één zin |
 | --- | --- |
-| Opdracht 1 (de hoofdtaak, uit moet-eis ....) | |
-| Opdracht 2 (alleen als er tijd is, uit moet-eis ....) | |
+| Taak 1 (de hoofdtaak, uit moet-eis ....) | |
+| Taak 2 (alleen als er tijd is, uit moet-eis ....) | |
 
 Wie bedient in onze demo? ............................................ (de echte gebruiker, of een klasgenoot met jullie contextkaart en probleemstelling)
 
@@ -25,12 +25,12 @@ Vul dit in terwijl de gebruiker bedient.
 
 Groep die laat zien: ............................................  Bediener: ............................................
 
-**a.** Is elke opdracht gelukt? Kies: zonder hulp, met hulp of niet gelukt.
+**a.** Is elke taak van de kaart gelukt? Kies: zonder hulp, met hulp of niet gelukt.
 
-| Opdracht | Gelukt? |
+| Taak | Gelukt? |
 | --- | --- |
-| Opdracht 1 | |
-| Opdracht 2 | |
+| Taak 1 | |
+| Taak 2 | |
 
 **b.** Schrijf elk haakmoment op in drie delen.
 
@@ -56,7 +56,7 @@ Geef het formulier na de ronde aan de makers.
 
 **b.** Vul last en werk in, eerst alleen. Vergelijk daarna met je groep. Zijn jullie het niet eens? Vraag: "Kan de gebruiker de hoofdtaak nog doen?"
 
-**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden).
+**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden). Op de slides heette dat: doen en plannen (nu), als er tijd is (later), laten.
 
 **d.** (vwo) Schrijf bij elke opmerking van wie hij komt: G (gebruiker), K (klas) of Z (zelf, bijvoorbeeld een bugkaart uit P.6).
 

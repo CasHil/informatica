@@ -19,7 +19,7 @@ Schrijf elk probleem dat je vindt in een korte regel. Overleg nog niet.
 
 Aantal problemen dat ik vond: ........     Aantal van de klas: ........
 
-> **Zo bepaal je de ernst.** Stel drie vragen: **hoe vaak** komt het voor, **hoe erg** is het gevolg, en **kun je het omzeilen**?
+> **Zo bepaal je de ernst.** Stel drie vragen: **hoe vaak** komt het voor, **hoe erg** is het gevolg, en **kun je het omzeilen** (er omheen werken)?
 >
 > | cijfer | ernst | betekenis |
 > | --- | --- | --- |
@@ -62,15 +62,15 @@ Aantal problemen dat ik vond: ........     Aantal van de klas: ........
 
 **d.** Lost je verbetering het probleem zelf op? Of verandert ze alleen iets anders, zoals een grotere knop of een andere kleur?
 
-## Opdracht 4: controleer je werk met de rubric
+## Opdracht 4: controleer je werk met het beoordelingsschema
 
-Je docent kijkt je werkblad na met deze rubric.
+Je docent kijkt je werkblad na met dit beoordelingsschema.
 
-**a.** Geef jezelf bij elk criterium een score van 0 tot 3.
+**a.** Geef jezelf bij elk onderdeel een score van 0 tot 3.
 
 **b.** Verbeter wat beter kan, voordat je inlevert.
 
-| criterium | 0 | 1 | 2 | 3 | mijn score |
+| onderdeel | 0 | 1 | 2 | 3 | mijn score |
 | --- | --- | --- | --- | --- | --- |
 | **problemen** | Geen echte problemen | Minder dan het minimum, of vooral smaak ("lelijk") | Minimum gehaald, bijna alle echt | Minimum gehaald, alle echt, en een groot probleem of een ramp erbij | |
 | **drie delen en regel** | Niet gedaan | Delen of regel ontbreken | Drie delen, regel past meestal | Drie delen in eigen woorden, regel past, ook bij twijfel verdedigd | |
@@ -110,7 +110,7 @@ Noem twee dingen die Pauzehap goed doet. Bij welke regels horen ze?
 
 ## Vuistregelkaart
 
-Naar de tien heuristieken van Jakob Nielsen (1994). De Nederlandse namen zijn van deze les.
+Naar de tien vuistregels van Jakob Nielsen (1994). De Nederlandse namen zijn van deze les.
 
 | Nr | Regel | Wat het betekent |
 | --- | --- | --- |

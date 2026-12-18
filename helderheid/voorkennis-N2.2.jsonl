@@ -1,0 +1,32 @@
+{"les": "N2.2", "bestand": "werkblad.md", "soort": "woord", "was": "grens (zonder uitleg)", "wordt": "grens (Wat lost de keuze niet op?)", "waarom": "grens wordt pas in N2.5 uitgelegd"}
+{"les": "N2.2", "bestand": "werkblad.md", "soort": "sprong", "was": "Reken uit hoeveel sleutels de school nodig heeft.", "wordt": "+ Gebruik n × (n − 1) : 2", "waarom": "formule stond alleen bij 2c"}
+{"les": "N2.2", "bestand": "werkblad.md", "soort": "woord", "was": "halveren (B1.3) / alles doorlopen (B1.2)", "wordt": "halveren (binair zoeken) / alles doorlopen (lineair zoeken)", "waarom": "kale lescodes"}
+{"les": "N2.2", "bestand": "werkblad.md", "soort": "opdracht", "was": "Vul in: ... is de kant die ........ is", "wordt": "+ Vul in met: makkelijk, heel veel werk, valdeur", "waarom": "gaten zonder woordenlijst"}
+{"les": "N2.3", "bestand": "werkblad.md", "soort": "woord", "was": "(zo werkt een passkey)", "wordt": "(zo werkt een passkey, inloggen zonder wachtwoord)", "waarom": "passkey niet eerder uitgelegd"}
+{"les": "N2.3", "bestand": "werkblad.md", "soort": "opdracht", "was": "Eve kent het geheim niet, Noor wel. Maak met stempel", "wordt": "Noor kent het geheim, Eve niet. Maak als Noor met stempel", "waarom": "wie maakt het stempel was onduidelijk"}
+{"les": "N2.3", "bestand": "werkblad.md", "soort": "sprong", "was": "Vul in: gelijk of anders, en geldig of ongeldig.", "wordt": "+ Zijn de twee hashes gelijk, dan is de handtekening geldig.", "waarom": "verband gelijk/geldig niet gezegd"}
+{"les": "N2.3", "bestand": "werkblad.md", "soort": "woord", "was": "Root A en Root B", "wordt": "(de root-partijen)", "waarom": "root onbekend"}
+{"les": "N2.3", "bestand": "werkblad.md", "soort": "woord", "was": "menselijk probleem (N1)", "wordt": "zoals bij de risicoanalyse", "waarom": "kale lescode"}
+{"les": "N2.3", "bestand": "werkblad.md", "soort": "woord", "was": "import hmac (zonder uitleg)", "wordt": "hmac maakt van een geheim en een tekst samen één hash", "waarom": "hmac onbekend in opdracht 5"}
+{"les": "N2.4", "bestand": "components/BackupRamp.vue", "soort": "woord", "was": "Ransomware versleutelt alles", "wordt": "Ransomware: een virus versleutelt alles en eist losgeld", "waarom": "ransomware nergens uitgelegd"}
+{"les": "N2.4", "bestand": "werkblad.md", "soort": "woord", "was": "(geen rij ransomware)", "wordt": "rij ransomware in woordtabel", "waarom": "idem"}
+{"les": "N2.4", "bestand": "slides.md", "soort": "woord", "was": "Synchroniseren is geen back-up", "wordt": "Synchroniseren (een map overal gelijk houden) is geen back-up", "waarom": "term niet uitgelegd op slide"}
+{"les": "N2.4", "bestand": "werkblad.md", "soort": "woord", "was": "omzet", "wordt": "euro aan bestellingen", "waarom": "omzet is te formeel; ook slide 11"}
+{"les": "N2.4", "bestand": "werkblad.md", "soort": "woord", "was": "(N1.5)", "wordt": "zoals bij de risicoanalyse / risico is kans maal gevolg", "waarom": "kale lescodes"}
+{"les": "N2.4", "bestand": "werkblad.md", "soort": "woord", "was": "grens van mijn keuze?", "wordt": "+ (Wat lost de keuze niet op?)", "waarom": "grens niet uitgelegd"}
+{"les": "N2.5", "bestand": "werkblad.md", "soort": "woord", "was": "klasse (laag, midden, hoog)", "wordt": "laag, midden of hoog", "waarom": "klasse is een Python-begrip (D1.26)"}
+{"les": "N2.5", "bestand": "werkblad.md", "soort": "woord", "was": "(N1.1), methode van N1.5, vier van N1.5, (N2.4)", "wordt": "omschrijvingen zonder kale code", "waarom": "kale lescodes"}
+{"les": "N2.5", "bestand": "werkblad.md", "soort": "woord", "was": "hostingbedrijf", "wordt": "hostingbedrijf (een bedrijf dat servers verhuurt)", "waarom": "vakterm"}
+{"les": "N2.5", "bestand": "werkblad.md", "soort": "zin", "was": "Les-kolom N2.2 / N2.3 / E2.3", "wordt": "N2.2, twee sleutels enz.", "waarom": "kale codes"}
+{"les": "N2.5", "bestand": "slides.md", "soort": "zin", "was": "Welk antwoord scoort het hoogst bij maatregelen?", "wordt": "Welk antwoord krijgt de meeste punten voor maatregelen?", "waarom": "scoort dubbelzinnig naast risicoscore"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "woord", "was": "Het slot is pow(m,e,n)", "wordt": "+ m is het getal van je letter en c het versleutelde getal", "waarom": "c onbekend"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "woord", "was": "gemeenschappelijke deler met phi", "wordt": "geen gemeenschappelijke deler, behalve 1", "waarom": "onduidelijk"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "sprong", "was": "tabel 1b", "wordt": "+ voorbeeld bij d = 1", "waarom": "geen voorbeeld"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "opdracht", "was": "Ontsleutel het getal van d", "wordt": "Ontsleutel het getal dat je bij d kreeg", "waarom": "d is ook variabele"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "opdracht", "was": "Wat zeggen d en e over de keuze van d?", "wordt": "Welke d werkt zeker? Denk aan e * d % phi.", "waarom": "vraag met twee lezingen"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "woord", "was": "Opdracht 4 ontbind", "wordt": "+ uitleg ontbinden en hint n % p", "waarom": "ontbinden en deler niet uitgelegd"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "opdracht", "was": "Zet het bericht om met de tabel", "wordt": "Zoek elk getal op in tabel", "waarom": "onduidelijk hoe"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "woord", "was": "In N2.3 was dit een doosje", "wordt": "In de les over handtekeningen sloot Sam een hash af...", "waarom": "kale code, beeldspraak"}
+{"les": "N2.6", "bestand": "werkblad.md", "soort": "opdracht", "was": "Ontsleutel het met het programma", "wordt": "met ontsleutel uit het programma", "waarom": "welke functie"}
+{"les": "N2.6", "bestand": "slides.md", "soort": "woord", "was": "c = m ** e % n, n = 55", "wordt": "+ klok met 55 plekken, versleutelde getal c", "waarom": "klok en c niet uitgelegd"}
+{"les": "N2.6", "bestand": "slides.md", "soort": "woord", "was": "pow (zeg bij CodeSpoor)", "wordt": "pow(8, 3, 55) is 8 ** 3 % 55", "waarom": "pow niet uitgelegd"}

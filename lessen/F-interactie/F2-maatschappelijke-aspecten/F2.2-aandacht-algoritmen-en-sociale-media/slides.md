@@ -88,6 +88,8 @@ build: words
 
 # Wat je optimaliseert, <Marker>krijg</Marker> je
 
+Optimaliseren: alles sturen op één doel, hier kijktijd.
+
 <!--
 ONTDEKKEN, naam geven (0:11 tot 0:12). De klas zei het net zelf: dezelfde feed, ander doel, ander resultaat.
 Nu krijgt het een naam: optimaliseren. De app kiest één getal dat omhoog moet (kijktijd, of passend bij de keuze) en alles wat hij kiest, volgt daaruit.
@@ -178,7 +180,7 @@ Voorbeeldgetallen: elke 30 seconden een advertentie, 0,2 cent per advertentie.
   { code: '60 : 0,5', uit: '120', bij: 'advertenties per uur' },
   { code: '120 × 0,2', uit: '24', bij: 'cent per dag' },
   { code: '20 × 0,2', uit: '4', bij: 'cent extra bij 10 min' },
-  { code: '4 ct × 1 mln', uit: '40 000', bij: 'euro per dag' },
+  { code: '4 cent × 1 miljoen', uit: '40 000', bij: 'euro per dag' },
 ]" />
 
 <!--
@@ -213,7 +215,7 @@ build: words
 
 # Een filterbubbel is een <Marker>claim</Marker>, geen feit
 
-Je ziet vooral wat bij je past en bijna niets anders.
+Je ziet vooral wat bij je past en bijna niets anders. Een claim is een bewering die je met onderzoek kunt toetsen.
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: filterbubbel is een bewering waar mensen over strijden, geen vaststaand feit.

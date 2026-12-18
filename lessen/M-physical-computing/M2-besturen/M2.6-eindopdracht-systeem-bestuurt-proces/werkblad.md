@@ -6,7 +6,7 @@ Leg de werkbladen van M2.4 en M2.5 naast dit blad. Samen met je programma vormen
 
 ## De eindopdracht
 
-Je systeem werkt op de oefendag. Vandaag laat je zien of het ook op een andere dag en bij een storing werkt. Je verbetert wat niet goed gaat en laat het systeem zien in een demo. Je levert in:
+Je systeem werkt in de oefenronde (scenario 0). Vandaag laat je zien of het ook op een andere dag en bij een storing werkt. Je verbetert wat niet goed gaat en laat het systeem zien in een demo. Je levert in:
 
 1. de ingevulde werkbladen van M2.4, M2.5 en M2.6;
 2. je programma: één `.py`-bestand, met `SCENARIO = 0` bovenaan;
@@ -27,7 +27,7 @@ Is mijlpaal 4 nog niet af? Begin daarmee: je docent stelt je een vraag over een 
 
 ## Stap 1: de toets op alle scenario's
 
-Zet `draai_scenarios.py` in de map van je programma. Typ in het terminalvenster `python3 draai_scenarios.py` met de naam van je programma erachter, bijvoorbeeld `python3 draai_scenarios.py kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Voorspel eerst: welk scenario haalt jouw besturing volgens jou niet, en bij welke eis? Schrijf het hier op: ............................................ Draai dan de toets en schrijf per eis de uitkomst op. Klopte je voorspelling?
+Je docent geeft je het bestand `draai_scenarios.py`. Zet het in de map van je programma. Typ in het terminalvenster `python3 draai_scenarios.py` met de naam van je programma erachter, bijvoorbeeld `python3 draai_scenarios.py kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Voorspel eerst: welk scenario haalt jouw besturing volgens jou niet, en bij welke eis? Schrijf het hier op: ............................................ Draai dan de toets en schrijf per eis de uitkomst op. Klopte je voorspelling?
 
 | scenario | eis | uitkomst | goed of fout |
 | --- | --- | --- | --- |

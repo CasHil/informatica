@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-De vraag van vandaag: **Mag een app standaard je kijktijd optimaliseren?** Er is geen goed antwoord. Je standpunt is **J** (ja), **V** (ja, onder voorwaarden) of **N** (nee).
+De vraag van vandaag: **Mag een app standaard je kijktijd optimaliseren?** Optimaliseren is alles sturen op één doel, hier zo lang mogelijk kijken. Er is geen goed antwoord. Je standpunt is **J** (ja), **V** (ja, onder voorwaarden) of **N** (nee).
 
 ## De argumentkaarten
 
@@ -88,7 +88,7 @@ Je werkt bij een app. Je baas wil dat de kijktijd 10% omhoog gaat. Jij mag kieze
 
 Bedenk een derde doel voor de feed, naast "zo lang mogelijk kijken" en "wat jij koos". Bijvoorbeeld: "elk onderwerp even vaak" of "wat je vrienden delen".
 
-**a.** Wat gebeurt er met de balken in de simulatie als de feed dit doel heeft? Voorspel het.
+**a.** Wat gebeurt er in de feed uit de les als de feed dit doel heeft? Voorspel het.
 
 .......................................................................................................
 

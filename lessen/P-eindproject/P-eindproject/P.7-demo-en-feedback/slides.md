@@ -41,7 +41,7 @@ layout: statement
 
 # Dewi probeert de voorraadhulp zelf
 
-Hoe vaak blijft ze haken? Schrijf een getal op.
+Dewi beheert de kantine. Hoe vaak blijft ze haken, of zit ze vast? Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). Het voorbeeld: een groep (Eva, Tim en Mo) heeft een voorraadhulp gemaakt voor Dewi, de beheerder van de kantine.

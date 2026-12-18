@@ -21,7 +21,7 @@ Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht
 
 ## Opdracht 2: zet om naar binair
 
-Een open kaart schrijf je als **1**, een dichte kaart als **0**. Begin bij de grootste kaart die past en trek die af.
+Een open kaart schrijf je als **1**, een dichte kaart als **0**. Begin bij de grootste kaart die past en trek die af. Bij 13: 8 past (nog 5), 4 past (nog 1), 2 past niet, 1 past. Dat is 1101.
 
 | getal | 32 | 16 | 8 | 4 | 2 | 1 | binair getal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Controleer elk antwoord: tel de waarden van de enen op.
 
 ## Opdracht 3: omzetten
 
-**a.** Zet om naar een decimaal getal. Schrijf de optelling op.
+**a.** Zet om naar een decimaal getal. Schrijf de optelling op, bijvoorbeeld 1011 = 8 + 2 + 1 = 11.
 
 1. 101
 2. 1001
@@ -81,7 +81,7 @@ for n in range(8):
 
 ## Opdracht 6: omzetten door te delen (vwo)
 
-Je kunt een getal ook omzetten door steeds door 2 te delen en de rest op te schrijven. Daarvoor gebruik je `//` en `%`.
+Je kunt een getal ook omzetten door steeds door 2 te delen en de rest op te schrijven. Daarvoor gebruik je `//` (delen, naar beneden afgerond) en `%` (de rest).
 
 | n | n // 2 | n % 2 |
 | --- | --- | --- |

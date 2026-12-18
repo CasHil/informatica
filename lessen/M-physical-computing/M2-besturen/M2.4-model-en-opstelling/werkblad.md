@@ -75,7 +75,7 @@ Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "s
 | proces | |
 | een verstoring van buiten | |
 
-**c.** Reken de grootste ronde uit, zoals in M2.3. Bij de kamer en de plantenbak schakelt de actuator meteen (0 ms). Bij de slagboom meet je de tijd van de actuator in stap 3c.
+**c.** Reken de grootste ronde uit, zoals in de vorige les. De ronde is één keer door de lus: de sleep plus de rekentijd. Bij de kamer en de plantenbak schakelt de actuator meteen (0 ms). Bij de slagboom meet je de tijd van de actuator in stap 3c.
 
 | deadline van de reactie-eis | tijd van de actuator | grootste ronde (deadline min actuator) |
 | --- | --- | --- |
@@ -94,14 +94,14 @@ Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "s
 
 Heb je een echte micro:bit? Bouw dit dan ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Vraag je docent om het schema en laat het nakijken voordat je het aanzet.
 
-**b.** Open `opstelling_test.py`, zet bij `PROCES` je proces en start het. Bij de kamer en de plantenbak: neem de eerste en de laatste regel over. Bereken per regel het gemiddelde van de drie sensorwaarden.
+**b.** Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het. Bij de kamer en de plantenbak: neem de eerste en de laatste regel over. Bereken per regel het gemiddelde van de drie sensorwaarden.
 
 | tijd | thermometer of vochtmeter | sensor (gemiddelde van drie) |
 | --- | --- | --- |
 | | | |
 | | | |
 
-**c.** Kamer en plantenbak: ijk de sensor met je twee regels.
+**c.** Kamer en plantenbak: ijk de sensor met je twee regels. Ijken is uitrekenen hoeveel sensorwaarde bij één graad (of procent) hoort.
 
 | | sensor | graden of procent |
 | --- | --- | --- |
@@ -119,7 +119,7 @@ Is dat getal kleiner dan 10, dan is delen genoeg. Vul de regel in:
 
 **c.** Slagboom: lees af hoe lang de boom nodig heeft.
 
-Het programma geeft het commando 'open' op ........ ms. De boom staat op 90 graden op ........ ms. De boom heeft dus ........ ms nodig. Vul dat in bij stap 2c en reken de grootste ronde uit.
+Het programma geeft het commando 'open' (de opdracht aan de boom) op ........ ms. De boom staat op 90 graden op ........ ms. De boom heeft dus ........ ms nodig. Vul dat in bij stap 2c en reken de grootste ronde uit.
 
 **d.** Waarom lees je de sensor drie keer en neem je het gemiddelde?
 

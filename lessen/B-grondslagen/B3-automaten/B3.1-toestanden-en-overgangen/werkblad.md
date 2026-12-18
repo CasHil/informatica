@@ -47,7 +47,7 @@ Een kluis gaat open met de code A gevolgd door B. Hij begint in `leeg`. Zo reage
 
 ## Opdracht 2: volg de lamp (havo)
 
-De lamp begint uit.
+De lamp begint uit. Je drukt kort of lang op de knop.
 
 | Toestand | kort | lang |
 | --- | --- | --- |

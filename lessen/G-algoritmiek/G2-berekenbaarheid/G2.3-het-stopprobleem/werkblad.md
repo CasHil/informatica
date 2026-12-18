@@ -4,6 +4,8 @@ Naam: ______________________  Klas: __________
 
 ## Opdracht 1: het 3n+1-programma
 
+Is n even (`n % 2 == 0`), dan deelt het programma n door 2 (`//` is delen zonder komma). Is n oneven, dan wordt het 3n + 1.
+
 ```python
 n = 6
 stappen = 0
@@ -24,6 +26,8 @@ while n != 1:
 **d.** Je laat het programma lopen met een heel groot getal. Na een uur is het nog bezig. Wat weet je dan?
 
 ## Opdracht 2: makkelijk, te traag of onmogelijk?
+
+Makkelijk: een programma doet het snel. Te traag: het kan, maar duurt veel te lang. Onmogelijk: geen enkel programma kan het.
 
 **a.** Schrijf M (makkelijk), T (te traag) of O (onmogelijk).
 
@@ -49,6 +53,8 @@ while n != 1:
 **b.** Bij programma 1 tot en met 5 kun je het zeggen. Betekent dat dat er een programma `stopt` bestaat dat het voor elk programma kan? Leg het uit in één zin.
 
 ## Opdracht 4: het bewijs invullen
+
+Stel dat er een programma `stopt(p, i)` bestaat dat True geeft als programma p met invoer i ooit stopt, en anders False. Het bewijs laat zien dat dat niet kan.
 
 **a.** Vul de open plekken in. Elk woord gebruik je één keer, behalve *tegenspraak* (twee keer).
 
@@ -78,7 +84,7 @@ Een bedrijf belooft: "Onze tool controleert van elk programma of er een eeuwige 
 
 **c.** Wanneer heeft zo'n `stopt2` nut?
 
-**d.** In het bewijs krijgt `dwars` zichzelf als invoer. Waarom kan dat ook bij een Turingmachine (G2.1 en G2.2)?
+**d.** In het bewijs krijgt `dwars` zichzelf als invoer. Waarom kan dat ook bij een Turingmachine? Denk aan de regels op papier uit de vorige lessen.
 
 ## Opdracht 7: 3n+1 in Python
 

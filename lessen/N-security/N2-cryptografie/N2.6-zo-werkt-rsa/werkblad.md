@@ -4,22 +4,22 @@ Naam: ............................................  Klas: ..............
 
 > **Regels voor dit werkblad**
 >
-> A is 1, B is 2, tot en met Z is 26. Het slot is `pow(m, e, n)`. De sleutel is `pow(c, d, n)`. Je mag een rekenmachine gebruiken.
+> A is 1, B is 2, tot en met Z is 26. Het slot is `pow(m, e, n)`. De sleutel is `pow(c, d, n)`. Hierin is m het getal van je letter en c het versleutelde getal. Je mag een rekenmachine gebruiken.
 
 ## Opdracht 1: Maak een sleutel
 
-Een sleutel maak je van twee priemgetallen p en q. Je rekent: `n = p * q` en `phi = (p - 1) * (q - 1)`. Dan kies je e (zonder gemeenschappelijke deler met phi) en zoek je d met `e * d % phi == 1`.
+Een sleutel maak je van twee priemgetallen p en q. Je rekent: `n = p * q` en `phi = (p - 1) * (q - 1)`. Dan kies je e (e en phi hebben geen gemeenschappelijke deler, behalve 1) en zoek je d met `e * d % phi == 1`.
 
 **a.** Neem p = 3 en q = 11. Bereken n en phi.
 
 n = ........  phi = ........
 
-**b.** Neem e = 3. Vul de tabel in tot de rest 1 is.
+**b.** Neem e = 3. Vul de tabel in tot de rest 1 is. Bij d = 1 is 3 × d gelijk aan 3, met rest 3.
 
 | d | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 × d | | | | | | | |
-| rest bij 20 | | | | | | | |
+| rest na delen door 20 | | | | | | | |
 
 d = ........
 
@@ -29,7 +29,7 @@ n = ........  phi = ........  d = ........
 
 **d.** Neem n = 33, e = 3 en d = 7. Versleutel m = 5 (de E).
 
-**e.** Ontsleutel het getal van d met een rekenmachine of met `pow` in Python. Welk getal krijg je?
+**e.** Ontsleutel het getal dat je bij d kreeg met een rekenmachine of met `pow` in Python. Welk getal krijg je?
 
 ## Opdracht 2: Voer het programma uit
 
@@ -68,7 +68,7 @@ Mijn voorspelling: ........................  Uitvoer: ........................
 | 1 | H | 8 | 17 | [17] |
 | 2 | I | | | |
 
-**c.** Sam stuurt je dit bericht: `[31, 20, 15, 11]`. Ontsleutel het met het programma. Wat staat er?
+**c.** Sam stuurt je dit bericht: `[31, 20, 15, 11]`. Ontsleutel het met `ontsleutel` uit het programma. Wat staat er?
 
 **d.** Test of het slot voor elk getal van 0 tot en met 54 terugkomt. Voeg dit toe en voer het uit:
 
@@ -85,7 +85,7 @@ Welk getal laat de test zien?
 
 **e.** Verander d in 26 en voer de test opnieuw uit. Welk getal laat hij nu zien?
 
-**f.** Wat zeggen d en e over de keuze van d?
+**f.** Welke d werkt zeker? Denk aan `e * d % phi`.
 
 **g.** Voer `print(versleutel("HALLO"))` uit. Wat valt je op bij de twee L's?
 
@@ -107,14 +107,14 @@ Kies p = 7 en q = 11.
 
 ## Opdracht 4: Kraak de sleutel als aanvaller (verdieping)
 
-Daan heeft het open slot n = 143, e = 7 gepubliceerd. Je onderschept dit bericht: `[104, 115, 47, 132]`. Je kent d niet.
+Ontbinden is een getal schrijven als product van priemgetallen. Daan heeft het open slot n = 143, e = 7 gepubliceerd. Je onderschept dit bericht: `[104, 115, 47, 132]`. Je kent d niet.
 
 **a.** Vul de functie aan en voer hem uit voor 143.
 
 ```python
 def ontbind(n):
     for p in range(2, n):
-        if ........:
+        if ........:  # p is een deler van n als n % p gelijk is aan 0
             return p, n // p
 ```
 
@@ -146,7 +146,7 @@ for m in range(1, 27):
     tabel[pow(m, e, n)] = chr(m + 64)
 ```
 
-**b.** Zet het bericht om met de tabel. Wat staat er?
+**b.** Zoek elk getal van het bericht op in `tabel`. Wat staat er?
 
 **c.** Leg uit waarom dit werkt.
 
@@ -154,7 +154,7 @@ for m in range(1, 27):
 
 ## Opdracht 6: Zet een handtekening (extra)
 
-Draai het om: Sam versleutelt een getal met zijn private sleutel d. Iedereen met e kan controleren dat het van hem komt. In N2.3 was dit een doosje; zo gaat het met getallen.
+Draai het om: Sam versleutelt een getal met zijn private sleutel d. Iedereen met e kan controleren dat het van hem komt. In de les over handtekeningen sloot Sam een hash af met zijn private sleutel; hier doe je dat met getallen.
 
 **a.** Neem n = 55, e = 3, d = 27 en m = 8. Bereken `s = pow(8, 27, 55)` en daarna `pow(s, 3, 55)`. Wat komt eruit?
 

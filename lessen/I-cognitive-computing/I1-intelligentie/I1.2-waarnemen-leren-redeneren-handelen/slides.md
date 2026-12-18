@@ -86,7 +86,7 @@ clicks: 1
 
 # Waarnemen maakt ruwe signalen bruikbaar
 
-Een sensor geeft een getal. Een camera geeft pixels.
+Een sensor (een meter, zoals in een thermometer) geeft een getal. Een camera geeft pixels.
 
 <div v-click style="font-size: 24px; margin-top: 18px">
 
@@ -145,7 +145,7 @@ clicks: 1
 
 # Redeneren leidt een besluit af uit wat je weet
 
-Je combineert waargenomen en geleerde gegevens, ook bij onzekerheid.
+Je combineert waargenomen en geleerde gegevens, ook als je niet alles zeker weet.
 
 <div v-click style="font-size: 24px; margin-top: 18px">
 

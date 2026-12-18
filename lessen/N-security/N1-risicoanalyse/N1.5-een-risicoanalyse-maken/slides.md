@@ -180,7 +180,7 @@ clicks: 5
 
 <Denkstappen geval="Zorg E: een nepbericht 'van de bond' vraagt de penningmeester om de inloggegevens van de trainersapp." :stappen="[
   { vraag: 'Het risico in een zin', antwoord: 'Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.' },
-  { vraag: 'Kans: welk cijfer?', antwoord: '3. Zulke berichten komen meerdere keren per jaar. Elke keer is er kans dat iemand klikt (N1.4).' },
+  { vraag: 'Kans: welk cijfer?', antwoord: '3. Zulke berichten komen meerdere keren per jaar. Elke keer is er kans dat iemand klikt, zoals in de vorige les.' },
   { vraag: 'Gevolg: welk cijfer?', antwoord: '2. Rooster en nummers zijn weg of veranderd, de ledenlijst en het geld niet. Dagen werk.' },
   { vraag: 'Risico en klasse', antwoord: '3 maal 2 is 6: hoog.' },
   { vraag: 'En als mijn buur 2 zegt?', antwoord: 'Eén stap verschil: ik vraag naar zijn reden. Twee stappen: dan gaan we uit van iets anders.' },

@@ -38,7 +38,7 @@ Mondelinge vraag uit een eerdere unit (D1.6): "Wat geeft `True and False`, en wa
 
 # Zoek knopstanden voor EN en voor OF
 
-De uitvoer is 1 als `w1 · x1 + w2 · x2 + b` groter is dan 0.
+De uitvoer is 1 als `w1 · x1 + w2 · x2 + b` groter is dan 0. EN: 1 als allebei 1 zijn. OF: 1 als minstens één 1 is.
 
 <NeuronKnoppen doel="EN" />
 
@@ -72,8 +72,8 @@ Ik zeg: "Misschien heb ik hem alleen niet gevonden. Python heeft alle 343 stande
 
 `uitvoer = 1 als de som groter is dan 0, anders 0`
 
-- w1 en w2: de gewichten
-- b: de bias
+- w1 en w2: de gewichten, hoe zwaar een invoer meetelt
+- b: de bias, een getal dat er altijd bij komt
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De machine van net heet een neuron. De drie knoppen heten gewichten (w1 en w2) en bias (b).
@@ -91,7 +91,7 @@ clicks: 3
 
 - Uitrekenen: som en uitvoer van een neuron
 - Uitleggen: waarom XOR twee lagen nodig heeft
-- Doorrekenen: een netwerk, laag voor laag
+- Berekenen: een netwerk, laag voor laag
 
 </Stagger>
 

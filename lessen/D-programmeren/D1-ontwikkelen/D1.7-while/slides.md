@@ -112,7 +112,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Uitvoeren: de lus met de hand volgen
-- Schrijven: een tellus met start, voorwaarde, stap
+- Schrijven: een lus die telt, met drie onderdelen
 - Verklaren: waarom een lus nooit stopt
 
 </Stagger>

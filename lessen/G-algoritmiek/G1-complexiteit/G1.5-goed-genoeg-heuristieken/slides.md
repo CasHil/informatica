@@ -9,7 +9,7 @@ layout: cover
 
 # Goed genoeg
 
-Heuristieken
+Heuristieken: snel een goede oplossing
 
 <!--
 Les G1.5. Vorige les: meer moeilijke problemen (G1.4). Volgende les: P en NP voor vwo (G1.6), anders wat is rekenen (G2.1).

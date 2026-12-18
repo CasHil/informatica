@@ -38,7 +38,7 @@ clicks: 4
 <Stagger :at="1">
 
 - Vandaag: een probleem oplossen zonder computer
-- Ook vandaag: toestanden opschrijven, een kaart tekenen
+- Ook vandaag: precies opschrijven wie waar staat, en een kaart tekenen
 - Volgende les: een stappenplan voor een robot
 - Daarna: zulke stappen in Python
 
@@ -122,7 +122,7 @@ Links van de streep staan de wolf en de kool. Rechts staan de boer en de geit.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Schrijf op je wisbordje: de boer is alleen teruggevaren.
+Schrijf op je wisbordje de nieuwe toestand: de boer vaart alleen terug.
 
 </div>
 
@@ -150,6 +150,8 @@ clicks: 1
 ---
 
 # Welke toestand is niet veilig?
+
+Onveilig: er wordt iets opgegeten.
 
 <Keuze :opties="['WK | BG', 'G | BWK', 'WG | BK', 'BWG | K']" :goed="2" />
 
@@ -237,7 +239,7 @@ Ik zeg waarop de klas let: het aantal lijnen van elke route. Een leerling verkla
 
 # Zo maakt een computer de kaart, zonder na te denken
 
-1. Schrijf de begintoestand op
+1. Schrijf de toestand van het begin op
 2. Probeer daar elke overtocht
 3. Teken alleen de veilige toestanden
 4. Herhaal bij elke nieuwe toestand

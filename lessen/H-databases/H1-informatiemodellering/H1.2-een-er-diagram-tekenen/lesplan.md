@@ -68,7 +68,7 @@ Vraag daarna, uit C5.1: "Wat is één rij in de tabel `leerlingen`?" (één leer
 
 **Slide 4, 4 minuten.** De test op het scherm. Laat eerst voorspellen: werkt de naam, naam met geboortejaar, alle drie? Klik 1 tot en met 3 maken de rijen geel die gelijk blijven; klik 4 toont `lid_id`. Vraag: "Wat is er anders aan dit gegeven?" (je bedenkt het zelf, en geen twee leden krijgen hetzelfde).
 
-**Slide 5, 1 minuut.** "Een sleutel is een gegeven dat elk kaartje uniek maakt." In C5.1 heette dat de primaire sleutel.
+**Slide 5, 1 minuut.** "Een sleutel is een gegeven dat elke rij uniek maakt." In C5.1 heette dat de primaire sleutel.
 
 **Slide 8, 3 minuten.** Eén kader in drie klikken: de naam, de attributen, de streep onder de sleutel. Zeg: "Ik bedenk `lid_id`, want Sam komt drie keer voor." Pas het meteen toe: de klas zegt welke naam, welke attributen en welke sleutel het kader Boek krijgt.
 

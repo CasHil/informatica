@@ -71,7 +71,7 @@ De klas wil een app waarin iedereen taken en deadlines voor een groepsproject zi
 
 **b.** Teken een schema met de computers of telefoons. Schrijf erbij wie wat doet en welke vorm het is.
 
-**c.** Wijs de zwakke schakel van jouw ontwerp aan. Schrijf op wat er gebeurt als hij uitvalt.
+**c.** Wijs de zwakke schakel van jouw ontwerp aan: het onderdeel waardoor alles stilvalt als het uitvalt. Schrijf op wat er dan gebeurt.
 
 **d.** (vwo) Stel dat elke telefoon een kopie van de planning bewaart. Sam en Noor veranderen zonder verbinding allebei dezelfde deadline: Sam maakt er vrijdag van, Noor maandag.
 
@@ -111,6 +111,8 @@ def verloren(fotos, uitgevallen):
             weg.append(foto)
     return weg
 ```
+
+> **Zo werkt het.** `fotos.items()` geeft bij elke ronde een foto en zijn lijst computers. `[p for p in plekken if p not in uitgevallen]` maakt een nieuwe lijst met alleen de computers die niet uitvielen.
 
 **a.** Voorspel, zonder te draaien, wat deze drie regels afdrukken.
 

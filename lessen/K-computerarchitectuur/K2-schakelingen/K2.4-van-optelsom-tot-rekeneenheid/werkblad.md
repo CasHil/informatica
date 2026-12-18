@@ -65,7 +65,7 @@ Uitkomst in vier bits: ............
 
 ## Opdracht 3: trek af met de opteller
 
-**a.** Reken 0110 min 0100 uit.
+**a.** Reken 0110 min 0100 uit, zoals op de dia 'Zo rekent de schakeling 6 min 3 uit'.
 
 | stap | wat | bits |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ Uitkomst in vier bits: ............
 | 3 | A + omgedraaide B + Oin | |
 | 4 | uitkomst | |
 
-**c.** Lees de uitkomst van b als getal met min-teken (C4.3). Welk getal is het?
+**c.** Lees de uitkomst van b als getal met min-teken (zoals bij negatieve getallen in binair). Welk getal is het?
 
 ## Opdracht 4: bepaal uitkomst en nul-vlag (havo)
 
@@ -115,7 +115,7 @@ Een processor heeft geen aparte schakeling om twee getallen te vergelijken. Hij 
 
 ## Opdracht 6: tel de poorten en de wachttijd (vwo)
 
-Een volledige opteller heeft 5 poorten (K2.2). Voor aftrekken komt er per bit één XOR bij, voor B.
+Een volledige opteller heeft 5 poorten (de les over optellen). Voor aftrekken komt er per bit één XOR bij, voor B.
 
 **a.** Hoeveel poorten heeft een rekeneenheid die optelt en aftrekt? Reken het uit voor 4, 8 en 32 bits.
 
@@ -133,7 +133,7 @@ Een volledige opteller heeft 5 poorten (K2.2). Voor aftrekken komt er per bit é
 
 ## Opdracht 7: de rekeneenheid in Python (extra)
 
-`&` is AND en `|` is OR. `& 0b1111` houdt alleen de laatste vier bits over.
+`&` is AND en `|` is OR. `0b1111` is 1111 binair. `& 0b1111` houdt alleen de laatste vier bits over.
 
 ```python
 def rekeneenheid(a, b, code):
