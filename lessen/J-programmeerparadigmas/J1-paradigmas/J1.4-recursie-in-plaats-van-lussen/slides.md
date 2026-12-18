@@ -1,5 +1,5 @@
 ---
-theme: ../../../../../slidev-brand/theme
+theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "J1.4 Recursie in plaats van lussen"

@@ -34,7 +34,7 @@ Een samenvatting is genoeg als ze de misconceptie zelf noemt. Noemt ze alleen he
 
 ## Herstelronde
 
-Een rij die eruit ging omdat de bron niet te openen was, is niet "zonder bron". Zet zo'n rij terug (de oorspronkelijke tekst staat in git, `git show 2ca4d9f4:tooling/projects/informatica/<pad>/lesplan.md`, of in het logbestand) zodra je via een route hierboven een bron vindt die haar beschrijft. Haal de zin "Voor deze les is geen onderzoek naar misconcepties gevonden." weg zodra er weer een rij staat.
+Een rij die eruit ging omdat de bron niet te openen was, is niet "zonder bron". Zet zo'n rij terug (de oorspronkelijke tekst staat in git, `git show 2ca4d9f4:<pad>/lesplan.md`, of in het logbestand) zodra je via een route hierboven een bron vindt die haar beschrijft. Haal de zin "Voor deze les is geen onderzoek naar misconcepties gevonden." weg zodra er weer een rij staat.
 
 ## Wat niet verandert
 

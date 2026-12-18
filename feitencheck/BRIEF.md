@@ -4,7 +4,7 @@ You are checking facts in Dutch informatica lessons before they go public. The l
 
 ## Input
 
-Run `python3 scripts/nakijken.py --json feitencheck/claims.json` in `tooling/projects/informatica`. Each entry has `id`, `code` (lesson), `file`, `line` and `text`: the whole line with the note. The claim to check is what the note after `nakijken:` points at, read together with the sentence before it (for example: "de AVG, artikel 33 ... nakijken: de artikelnummers en de 72 uur"). One line can hold several claims; check each.
+Run `python3 scripts/nakijken.py --json feitencheck/claims.json` in the repo root. Each entry has `id`, `code` (lesson), `file`, `line` and `text`: the whole line with the note. The claim to check is what the note after `nakijken:` points at, read together with the sentence before it (for example: "de AVG, artikel 33 ... nakijken: de artikelnummers en de 72 uur"). One line can hold several claims; check each.
 
 Work one domain at a time (`--domein Q`), in this order: Q, M, O, F, N, L, C, E, G, H, UX, K, R, P, I, J, B, D.
 

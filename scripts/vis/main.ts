@@ -1,8 +1,8 @@
 // Mounts the explorer on a visualisation page. The page carries its settings as JSON in
 // <script id="vis-data">; the component and its slide props come from the registry.
 import { createApp } from 'vue'
-import '../../../slidev-brand/theme/styles/tokens.css'
-import '../../../slidev-brand/theme/styles/base.css'
+import '../../slidev-brand/theme/styles/tokens.css'
+import '../../slidev-brand/theme/styles/base.css'
 import '../../addon/styles/merk.css'
 import '../../addon/styles/les.css'
 import './verkenner.css'
