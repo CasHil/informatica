@@ -1,0 +1,18 @@
+{
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "Opdracht 1d reads as two sentences",
+      "path": "/les/R1.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"de grootste eerst. Het min-teken laat je weg.\""
+      ],
+      "ok": true,
+      "error": null,
+      "clip": "1.gif"
+    }
+  ]
+}
