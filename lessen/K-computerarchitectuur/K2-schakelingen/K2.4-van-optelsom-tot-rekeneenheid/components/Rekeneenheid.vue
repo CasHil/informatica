@@ -56,7 +56,7 @@ const dec = (s: string) => parseInt(s, 2)
 
 <style>
 .re { margin-top: 6px; }
-.re-kop, .re-rij, .re-voet { display: flex; align-items: center; gap: 14px; min-height: 52px; }
+.re-kop, .re-rij, .re-voet { display: flex; align-items: center; gap: 14px; min-height: 48px; }
 .re-kop { margin-bottom: 8px; }
 .re-let { font-size: 26px; font-weight: 700; color: var(--c-forest); width: 26px; }
 .re-let.re-b { margin-left: 40px; }

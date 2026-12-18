@@ -173,7 +173,7 @@ Deze les is alleen voor vwo. Binnen vwo zijn er twee routes:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het percentage rekenen vanaf de nieuwe uitkomst in plaats van vanaf de basis | Moment 1, ja; moment 2, D | Slide 7, klik 3: "vergeleken met waar ik begon" | Noem eerst de basis | [Cincinatus en Sheffet (2015)](https://doi.org/10.21890/ijres.75271), slot, 'Misconception: If the bigger number is bigger by 32% …' |
+| Het percentage rekenen vanaf de nieuwe uitkomst in plaats van vanaf de basis | Moment 1, ja; moment 2, D | Slide 7, klik 3: "vergeleken met waar ik begon" | Noem eerst de basis | [Cincinatus en Sheffet (2016)](https://ijres.net/index.php/ijres/article/view/825), slot, 'Misconception: If the bigger number is bigger by 32% …' |
 | Eén getal is het antwoord | Moment 5, B; exit-ticket vraag 3 | Slide 14: "Eén getal doet alsof je meer weet dan je weet" | Draai het model twee keer | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), hoofdstuk 1, 'point paradigm' en bespreking van Evangelinos e.a. (1998) |
 
 ## Materiaal

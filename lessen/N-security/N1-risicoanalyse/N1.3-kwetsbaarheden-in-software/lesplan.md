@@ -184,4 +184,4 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, begin N1.4
 - Wisbordjes en stiften.
 - Een computer met Python 3.11 of nieuwer, thuis, voor opdracht 4 en 6. De foutmeldingen in deze les zijn die van 3.11 en nieuwer.
 - Voor jou als achtergrond: binnendringen zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht). Een zwakke plek meld je bij het NCSC of volgens het meldbeleid van de organisatie. De lijst met bekende kwetsbaarheden waar slide 14 naar verwijst, heet CVE; de les noemt geen echte nummers of bibliotheken.
-- Bronnen, geraadpleegd 8 december 2026: [Wetboek van Strafrecht, artikel 138ab](https://wetten.overheid.nl/BWBR0001854), [NCSC, kwetsbaarheid melden](https://www.ncsc.nl/onderwerpen/kwetsbaarheid-melden-cvd) en [CVE Program](https://www.cve.org/About/Overview).
+- Bronnen, geraadpleegd 8 december 2026: [Wetboek van Strafrecht, artikel 138ab](https://wetten.overheid.nl/BWBR0001854), [NCSC, kwetsbaarheid melden (Engels)](https://www.ncsc.nl/en/services/report-a-vulnerability) en [CVE Program](https://www.cve.org/About/Overview).

@@ -211,4 +211,4 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 - Een micro:bit, alleen voor opdracht 6. De programma's proberen eerst `from microbit import *`; linksboven knippert de lamp, rechtsonder gaat een lampje aan bij knop A. Ze zijn niet op een echt bordje getest.
 - Een echte temperatuursensor kan 750 ms nodig hebben: de DS18B20 doet er bij de hoogste resolutie ongeveer zo lang over. In de simulatie is de sensor alleen een getal.
 - Leerlingen vragen soms naar interrupts, threads of `uasyncio`. Antwoord: dat is dezelfde gedachte, taken afwisselen, maar dan geregeld door het systeem in plaats van door je eigen lus.
-- Bronnen, geraadpleegd 7 december 2026: [BBC micro:bit MicroPython, Buttons](https://microbit-micropython.readthedocs.io/en/v2-docs/button.html) en [Analog Devices, DS18B20](https://www.analog.com/en/products/ds18b20.html).
+- Bronnen, geraadpleegd 7 december 2026: [BBC micro:bit MicroPython, Buttons](https://microbit-micropython.readthedocs.io/en/v2-docs/button.html) en Analog Devices, DS18B20, https://www.analog.com/en/products/ds18b20.html.

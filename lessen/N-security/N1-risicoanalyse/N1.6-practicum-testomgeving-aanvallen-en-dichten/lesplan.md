@@ -265,4 +265,4 @@ Alleen vwo doet deze les; de routes hieronder zijn het verschil binnen de klas.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en computers met Python 3.11 of nieuwer.
 - Je eigen kluis (het voorbeeld uit opdracht 1 van het werkblad) klaar in de editor, voor slide 6 en 8.
 - Een test die niet slaagt geeft `AssertionError`; vanaf Python 3.11 staan er dakjes (`^^^^`) onder.
-- Bronnen: computervredebreuk, artikel 138ab Wetboek van Strafrecht (wetten.overheid.nl/BWBR0001854). Melden van een zwakke plek: NCSC, Kwetsbaarheid melden (CVD), https://www.ncsc.nl/onderwerpen/kwetsbaarheid-melden-cvd, geraadpleegd 2026-12-08. De tijden (0,007 seconde voor de probe, ongeveer 0,01 seconde voor 10 000 hashes) verschillen per computer.
+- Bronnen: computervredebreuk, artikel 138ab Wetboek van Strafrecht (wetten.overheid.nl/BWBR0001854). Melden van een zwakke plek: NCSC, kwetsbaarheid melden (Engels), https://www.ncsc.nl/en/services/report-a-vulnerability, geraadpleegd 2026-12-08. De tijden (0,007 seconde voor de probe, ongeveer 0,01 seconde voor 10 000 hashes) verschillen per computer.
