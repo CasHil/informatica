@@ -1,5 +1,5 @@
 ---
-theme: ../../../../../slidev-brand/theme
+theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "M1.3 Actuatoren: van een getal naar de wereld"

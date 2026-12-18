@@ -1,5 +1,5 @@
 ---
-theme: ../../../../../slidev-brand/theme
+theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "P.5 Bouwronde 1: de kern"

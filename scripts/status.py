@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Link every built lesson in curriculum.md to its lesplan.md.
 
-Run after adding lessons: python3 tooling/projects/informatica/scripts/status.py
+Run after adding lessons: python3 scripts/status.py
 A lesson counts as built when its folder holds slides.md. In curriculum.md a built
 lesson's title becomes a link; a lesson without a link is still to be made.
 """

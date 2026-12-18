@@ -21,6 +21,7 @@ import { basename, dirname, extname, join, posix, relative, resolve, sep } from 
 import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
+import { THEMA } from './paden.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
@@ -28,7 +29,7 @@ const MarkdownIt = require('markdown-it')
 const config = JSON.parse(readFileSync(join(root, 'site.json'), 'utf8'))
 const uit = join(root, 'dist', 'site')
 const cachePad = join(root, 'dist', 'site-cache.json')
-const theme = resolve(root, '..', 'slidev-brand', 'theme')
+const theme = THEMA
 const addon = join(root, 'addon')
 // Bump when the deck build or its post-processing changes, so cached decks are rebuilt.
 const DIA_VERSIE = 3
