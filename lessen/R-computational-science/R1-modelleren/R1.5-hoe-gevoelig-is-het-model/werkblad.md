@@ -31,7 +31,7 @@ def gebruikers(start, groei, vertrek, weken):
 
 **c.** Reken het verschil in procenten uit voor vertrek.
 
-**d.** Zet de drie instellingen op volgorde van invloed, de grootste eerst Het min-teken laat je weg.
+**d.** Zet de drie instellingen op volgorde van invloed, de grootste eerst. Het min-teken laat je weg.
 
 **e.** Je mag één instelling nauwkeuriger meten. Welke kies je? Waarom?
 
