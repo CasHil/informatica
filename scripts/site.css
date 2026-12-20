@@ -55,8 +55,8 @@ small { font-size: 16px; }
 .kop-nav a[aria-current] { background: var(--sunflower); color: var(--indigo); }
 .kop-nav a:last-child { margin-right: -14px; }
 .kop-nav .extern { font-size: 0.85em; color: var(--muted); }
-/* Telefoon zonder JavaScript: de navigatie krijgt een eigen rij onder de naam. Portfolio staat
-   dan alleen in de voet. */
+/* Telefoon: Portfolio staat niet in de navigatie (een eigen route, Casper 20 december 2026),
+   alleen in de voet. Zonder JavaScript krijgt de navigatie een eigen rij onder de naam. */
 @media (max-width: 639px) {
   .kop { flex-wrap: wrap; padding-top: 12px; row-gap: 4px; }
   .merk { font-size: 20px; }
@@ -85,7 +85,6 @@ small { font-size: 16px; }
   .kop-js .kop-nav a, .kop-js .kop-nav a:last-child { min-height: 56px; margin: 0; padding: 0 0 0 16px; border-bottom: 1px solid var(--rule); border-radius: 0; font-size: 18px; position: relative; }
   .kop-js .kop-nav a[aria-current] { background: transparent; font-weight: 800; color: var(--indigo); }
   .kop-js .kop-nav a[aria-current]::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 4px; border-radius: 2px; background: var(--sunflower); }
-  .kop-js .kop-breed { display: inline-flex !important; }
 }
 @media (max-width: 639px) and (hover: hover) { .kop-js .menu-knop:hover, .kop-js .kop-nav a:hover { background: var(--track); } }
 /* Op de smalste telefoons past "havo en vwo" niet meer naast de knop. */

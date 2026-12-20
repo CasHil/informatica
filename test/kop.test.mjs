@@ -26,8 +26,14 @@ test('het menuscript staat direct na de kop en sluit met Escape en na een link',
   assert.ok(MENU.includes("kop.classList.add('kop-js')"))
 })
 
-test('alle delen van de site en het portfolio staan in het menu', () => {
+test('alle delen van de site staan in de kop; het portfolio alleen vanaf 640px, niet in het telefoonmenu', () => {
   assert.equal(PORTFOLIO, 'https://cashil.dev/?lang=nl')
   for (const href of ['/', '/visualisaties/', '/lesmodel/']) assert.ok(KOP.includes(`<a data-kop href="${href}">`), href)
   assert.ok(KOP.includes(`<a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio<span class="extern" aria-hidden="true">↗</span></a>`))
+})
+
+test('op een telefoon toont geen regel het portfolio weer in het menu', async () => {
+  const { readFile } = await import('node:fs/promises')
+  const css = await readFile(new URL('../scripts/site.css', import.meta.url), 'utf8')
+  assert.deepEqual(css.match(/[^\n]*\.kop-breed[^\n]*/g), ['  .kop-breed { display: none !important; }'])
 })
