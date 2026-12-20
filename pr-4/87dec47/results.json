@@ -5,15 +5,17 @@
     {
       "n": 1,
       "title": "On a phone the links open from the Menu button",
-      "path": null,
-      "options": {},
+      "path": "/les/B1.3/",
+      "options": {
+        "phone": true
+      },
       "steps": [
         "When click \"Menu\"",
         "Then see \"Portfolio\""
       ],
-      "ok": false,
-      "error": "No \"Page:\" line.",
-      "clip": null
+      "ok": true,
+      "error": null,
+      "clip": "1.gif"
     }
   ]
 }
