@@ -11,6 +11,8 @@ import { chromium } from 'playwright-core'
 
 const css = readFileSync(new URL('../../scripts/site.css', import.meta.url), 'utf8')
 const routes = ['/', '/visualisaties/', '/lesmodel/', 'https://cashil.dev/?lang=nl']
+// The phone menu holds only the site's own parts; Portfolio is a journey of its own, in the footer.
+const pages = routes.slice(0, 3)
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined })
 after(() => browser.close())
 
@@ -39,13 +41,13 @@ test('phone: the links are hidden behind a visible Menu button', async () => {
   await page.close()
 })
 
-test('phone: the button opens every route in rows of at least 48px, under the header', async () => {
+test('phone: the button opens the site\'s own parts, without Portfolio, in rows of at least 48px, under the header', async () => {
   const page = await open(390)
   await button(page).click()
   assert.equal(await button(page).getAttribute('aria-expanded'), 'true')
   assert.equal((await button(page).textContent()).trim(), 'Sluiten')
-  assert.deepEqual(await visibleLinks(page), routes)
-  const rows = await nav(page).locator('a').evaluateAll((links) => links.map((a) => [a.textContent, a.getBoundingClientRect().height, parseFloat(getComputedStyle(a).fontSize)]))
+  assert.deepEqual(await visibleLinks(page), pages)
+  const rows = await nav(page).locator('a').evaluateAll((links) => links.filter((a) => a.getBoundingClientRect().height > 0).map((a) => [a.textContent, a.getBoundingClientRect().height, parseFloat(getComputedStyle(a).fontSize)]))
   for (const [name, height, size] of rows) {
     assert.ok(height >= 48, `"${name}" is ${height}px high, at least 48 expected`)
     assert.ok(size >= 18, `"${name}" is ${size}px text, at least 18 expected`)
@@ -81,7 +83,7 @@ test('phone: following a link closes the menu', async () => {
 
 test('phone without JavaScript: the links stay visible and there is no dead button', async () => {
   const page = await open(390, { javaScriptEnabled: false })
-  assert.deepEqual(await visibleLinks(page), routes.slice(0, 3))
+  assert.deepEqual(await visibleLinks(page), pages)
   assert.equal(await page.locator('.menu-knop').isVisible(), false)
   await page.close()
 })
