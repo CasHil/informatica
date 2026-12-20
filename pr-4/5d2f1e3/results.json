@@ -1,0 +1,21 @@
+{
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "On a phone the links open from the Menu button",
+      "path": "/les/B1.3/",
+      "options": {
+        "phone": true
+      },
+      "steps": [
+        "When click \"Menu\"",
+        "Then see \"Portfolio\""
+      ],
+      "ok": false,
+      "error": "Expected to see \"Portfolio\", but it isn't on the page.",
+      "clip": "1.gif"
+    }
+  ]
+}
