@@ -1,0 +1,19 @@
+{
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "On a phone the links open from the Menu button",
+      "path": null,
+      "options": {},
+      "steps": [
+        "When click \"Menu\"",
+        "Then see \"Portfolio\""
+      ],
+      "ok": false,
+      "error": "No \"Page:\" line.",
+      "clip": null
+    }
+  ]
+}
