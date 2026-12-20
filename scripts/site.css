@@ -55,9 +55,8 @@ small { font-size: 16px; }
 .kop-nav a[aria-current] { background: var(--sunflower); color: var(--indigo); }
 .kop-nav a:last-child { margin-right: -14px; }
 .kop-nav .extern { font-size: 0.85em; color: var(--muted); }
-/* Telefoon: de navigatie krijgt een eigen rij onder de naam, zodat alles zichtbaar blijft
-   (NN/g: toon vier of vijf hoofdkeuzes in plaats van ze te verstoppen). Portfolio staat dan
-   alleen in de voet. */
+/* Telefoon zonder JavaScript: de navigatie krijgt een eigen rij onder de naam. Portfolio staat
+   dan alleen in de voet. */
 @media (max-width: 639px) {
   .kop { flex-wrap: wrap; padding-top: 12px; row-gap: 4px; }
   .merk { font-size: 20px; }
@@ -65,6 +64,33 @@ small { font-size: 16px; }
   .kop-breed { display: none !important; }
   .paneel { padding-top: 16px; }
 }
+/* Telefoon met JavaScript (Casper, 20 december 2026, op al zijn sites): de navigatie zit achter
+   een knop met het woord Menu. Open duwt hij de pagina omlaag: een link per rij, met lijntjes,
+   en het deel waar je bent vet met een zonnebloemgeel streepje. */
+.menu-knop { display: none; }
+@media (max-width: 639px) {
+  .kop-js .menu-knop { display: inline-flex; align-items: center; gap: 10px; min-width: 48px; min-height: 48px; margin-right: -12px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--indigo); font: 700 17px/1 var(--sans); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color 150ms var(--zacht); }
+  .kop-js { align-content: flex-start; min-height: 0; padding-bottom: 12px; }
+  .kop-js .menu-knop:focus-visible { outline: 3px solid var(--sunflower); outline-offset: 2px; }
+  .menu-icoon { position: relative; width: 20px; height: 14px; }
+  .menu-icoon span { position: absolute; left: 0; width: 20px; height: 2px; border-radius: 1px; background: currentColor; transition: transform 200ms var(--curve), opacity 200ms var(--curve); }
+  .menu-icoon span:nth-child(1) { top: 0; }
+  .menu-icoon span:nth-child(2) { top: 6px; }
+  .menu-icoon span:nth-child(3) { top: 12px; }
+  .kop-js.open .menu-icoon span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .kop-js.open .menu-icoon span:nth-child(2) { opacity: 0; }
+  .kop-js.open .menu-icoon span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .kop-js .kop-nav { display: none; }
+  .kop-js.open .kop-nav { display: flex; flex-direction: column; align-items: stretch; gap: 0; width: 100%; margin: 4px 0 4px; border-top: 1px solid var(--rule); animation: menu-open 200ms var(--curve); }
+  .kop-js .kop-nav a, .kop-js .kop-nav a:last-child { min-height: 56px; margin: 0; padding: 0 0 0 16px; border-bottom: 1px solid var(--rule); border-radius: 0; font-size: 18px; position: relative; }
+  .kop-js .kop-nav a[aria-current] { background: transparent; font-weight: 800; color: var(--indigo); }
+  .kop-js .kop-nav a[aria-current]::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 4px; border-radius: 2px; background: var(--sunflower); }
+  .kop-js .kop-breed { display: inline-flex !important; }
+}
+@media (max-width: 639px) and (hover: hover) { .kop-js .menu-knop:hover, .kop-js .kop-nav a:hover { background: var(--track); } }
+/* Op de smalste telefoons past "havo en vwo" niet meer naast de knop. */
+@media (max-width: 359px) { .kop-js .merk-sub { display: none; } }
+@keyframes menu-open { from { opacity: 0; transform: translateY(-4px); } }
 main { padding-bottom: 48px; }
 .voet { border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px; font-size: 16px; color: var(--muted); }
 .voet a { color: var(--muted); }

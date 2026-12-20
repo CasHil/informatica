@@ -50,9 +50,11 @@ jobs:
           pnpm run ratchet ${BASE:+-- --base "$BASE"}
 
       # StrykerJS breaks each changed line in scripts/ and a test must fail for every mutant.
+      # lint/test/phone-menu.test.mjs opens the site header in the runner's own Chrome.
       - name: Tests and mutation testing
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
+          CHROMIUM_PATH: /usr/bin/google-chrome
         run: |
           node --test "test/**/*.test.mjs"
           (cd lint && node --test "test/**/*.test.mjs")
