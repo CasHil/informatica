@@ -4,18 +4,17 @@
   "criteria": [
     {
       "n": 1,
-      "title": "On a phone the Menu button opens this site's parts, without Portfolio",
+      "title": "On a phone the links open from the Menu button",
       "path": "/les/B1.3/",
       "options": {
         "phone": true
       },
       "steps": [
         "When click \"Menu\"",
-        "Then see \"Lesmodel\"",
-        "And not see \"Portfolio\""
+        "Then see \"Portfolio\""
       ],
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Expected to see \"Portfolio\", but it isn't on the page.",
       "clip": "1.gif"
     }
   ]
