@@ -22,6 +22,7 @@ import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
 import { THEMA } from './paden.mjs'
+import { KOP, PORTFOLIO } from './kop.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
@@ -258,9 +259,6 @@ const eerste=[...links.keys()].find((id)=>zicht.has(id));if(eerste)links.forEach
 document.querySelectorAll('.lp-deel').forEach((d)=>io.observe(d))}
 })()`
 
-// Casper's portfolio, in Dutch (cashil.dev reads ?lang=nl).
-const PORTFOLIO = 'https://cashil.dev/?lang=nl'
-
 function pagina({ titel, inhoud, klasse = '', beschrijving = '', kopExtra = '' }) {
   return `<!doctype html>
 <html lang="nl">
@@ -273,7 +271,7 @@ ${beschrijving ? `<meta name="description" content="${esc(beschrijving)}">\n` : 
 <script>${TABS}</script>
 ${kopExtra}</head>
 <body class="${klasse}">
-<header class="kop"><a class="merk" href="/">Informatica<span class="merk-sub">havo en vwo</span></a><nav class="kop-nav" aria-label="Site"><a data-kop href="/">Lessen</a><a data-kop href="/visualisaties/">Zelf proberen</a><a data-kop href="/lesmodel/">Lesmodel</a><a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio<span class="extern" aria-hidden="true">↗</span></a></nav></header>
+${KOP}
 <main>
 ${inhoud}
 </main>
