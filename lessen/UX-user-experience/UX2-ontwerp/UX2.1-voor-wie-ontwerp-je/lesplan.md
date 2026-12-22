@@ -72,8 +72,8 @@ Vaste woorden: **persona** (een bedachte persoon, gebouwd op wat je weet over ec
 **Slide 4 tot en met 6, 8 minuten.**
 
 1. Slide 4: vraag "Welk startscherm van de bibliotheek-app Leenhoek is het beste?" Turf de letters en zeg niet wat goed is.
-2. Slide 5: per klik komt er een persoon bij, en de klas kiest vóór je klikt. Bep (74, een boek verlengen, bril in de andere kamer) past bij B, Sam (16, in de bus, met één hand) bij A en Yusuf (35, vergeet de datum) bij C.
-3. Klik 4: D past bij niemand. Vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
+2. Slide 5: per persoon twee klikken: eerst de persoon, de klas kiest, dan het passende scherm. Bep (74, een boek verlengen, bril in de andere kamer) past bij B, Sam (16, in de bus, met één hand) bij A en Yusuf (35, vergeet de datum) bij C.
+3. Klik 7: D past bij niemand. Vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
 4. Slide 6: "Het beste ontwerp hangt af van voor wie." In UX1.5 vroegen we voor wie het ontwerp wint; nu vragen we voor wie we het maken.
 
 **Slide 7, 11, 14 en 16.** Leg steeds één idee uit, met daarna een wisbordvraag. Zeg op slide 11 de drie regels: drie tot vijf zinnen, één taak, er gaat iets mis. Laat bij slide 14 de klas vragen: "Wat zou Lars doen?" Zeg bij slide 16: "Vraag eerst een echte gebruiker wanneer hij de app gebruikt en wat hem ergert. Bedenk daarna pas de naam."

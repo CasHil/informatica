@@ -29,7 +29,7 @@ Veelgemaakte fout: 7, 10, 13 (de kassa vergeten).
 
 **b.** (T2) Bijvoorbeeld: er komen elke minuut precies 3 klanten; de kassa helpt altijd precies 2 klanten; niemand gaat weg omdat de rij te lang is; er gaat geen tweede kassa open. Elk antwoord dat iets noemt wat het model aanneemt en wat in het echt niet precies zo gaat, is goed.
 
-**c.** (I) De kassa helpt 3 klanten per minuut, of er komen er 2 per minuut bij. De instellingen zijn 3 (erbij), 2 (geholpen) en 4 (het begin); het begin veranderen helpt niet.
+**c.** (I) De kassa helpt 3 klanten of meer per minuut, of er komen er 2 of minder per minuut bij. De instellingen zijn 3 (erbij), 2 (geholpen) en 4 (het begin); het begin veranderen helpt niet.
 
 **d.** (I) 4 + 60 = 64 mensen. In het echt gaan mensen weg als de rij te lang is, of gaat er een tweede kassa open. Het model neemt dat niet mee.
 

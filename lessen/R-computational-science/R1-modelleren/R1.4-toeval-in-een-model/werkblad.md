@@ -77,7 +77,7 @@ Mijn voorspelling: ........ Uitkomst: ........
 
 ## Opdracht 3: hoeveel ritten zijn genoeg? (havo)
 
-Zet `RITTEN = 10`. Draai het programma met seed 1, 2, 3, 4 en 5. Zet daarna `RITTEN = 1000` en doe hetzelfde. Vul de tabel in.
+Zet eerst `KANS_ROOD` terug op `1 / 3`. Zet dan `RITTEN = 10`. Draai het programma met seed 1, 2, 3, 4 en 5. Zet daarna `RITTEN = 1000` en doe hetzelfde. Vul de tabel in.
 
 | seed | gemiddelde bij 10 ritten | gemiddelde bij 1000 ritten |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Zet `RITTEN = 10`. Draai het programma met seed 1, 2, 3, 4 en 5. Zet daarna `RIT
 
 ## Opdracht 4: hoe vaak hoeft Sam niet te wachten? (vwo)
 
-**a.** Pas het programma van opdracht 2 aan, zodat het telt hoeveel ritten 0 minuten duren:
+**a.** Zet `KANS_ROOD` op `1 / 3`. Pas het programma van opdracht 2 aan, zodat het telt hoeveel ritten 0 minuten duren:
 
 1. Zet `nul = 0` boven de lus.
 2. Zet in de lus de uitkomst van `rit()` in `wachttijd`, en tel 1 op bij `nul` als `wachttijd` 0 is.

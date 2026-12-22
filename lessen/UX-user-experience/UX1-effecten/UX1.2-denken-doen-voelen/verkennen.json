@@ -30,8 +30,8 @@
     ],
     "opdrachten": [
       {
-        "vraag": "De eerste kaart is: Ik schrik even. In welke groep hoort hij? Waar kijk je naar?",
-        "antwoord": "In de groep met gevoelens (groep 3). Het gaat om wat Noor voelt, niet om wat hij doet of denkt."
+        "vraag": "De eerste kaart is: Ik schrik even. Waar gaat deze reactie over: iets wat Noor denkt, doet of voelt?",
+        "antwoord": "Iets wat Noor voelt. Na de volgende klik zie je dat de kaart in groep 3 staat."
       },
       {
         "vraag": "Kijk bij elke kaart naar het werkwoord in de zin (schrik, open, zie, snap, zet). Bij welke groep hoort welk soort werkwoord?",
@@ -81,6 +81,6 @@
         "antwoord": "Doen: je ziet iemand de app openen. Denken en voelen zitten in het hoofd en zie je niet."
       }
     ],
-    "kern": "Een ontwerpkeuze zet een keten van effecten in gang: eerst denken, dan voelen, dan doen. Alleen wat je doet, kun je zien."
+    "kern": "Een ontwerpkeuze kan een keten van effecten in gang zetten, bijvoorbeeld eerst denken, dan voelen, dan doen. De volgorde kan per persoon anders zijn. Alleen wat je doet, kun je zien."
   }
 ]

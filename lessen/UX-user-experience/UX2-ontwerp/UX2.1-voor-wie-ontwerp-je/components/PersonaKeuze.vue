@@ -1,9 +1,9 @@
 <script setup lang="ts">
 /**
  * Vier mogelijke startschermen voor de bibliotheek-app Leenhoek (A tot en
- * met D). Zonder klikken kiest de klas zelf. Klik 1 tot en met 3 laat een persoon
- * zien en markeert het scherm dat bij die persoon past; klik 4 laat zien dat D bij
- * niemand past. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de
+ * met D). Zonder klikken kiest de klas zelf. Per persoon twee klikken: eerst de persoon,
+ * dan het scherm dat bij die persoon past (klik 1 tot en met 6); klik 7 laat zien dat D bij
+ * niemand past. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 7` op de
  * slide en gebruik `:alleen="true"` voor de slide waarop de klas kiest.
  */
 import { computed } from 'vue'
@@ -19,12 +19,12 @@ const personen = [
 const tegels = ['A', 'B', 'C', 'D']
 const { $clicks } = useSlideContext()
 const klik = computed(() => Math.max(0, $clicks.value ?? 0))
-const persoon = computed(() => (klik.value >= 1 && klik.value <= 3 ? personen[klik.value - 1] : null))
-const past = computed(() => (persoon.value ? persoon.value.past : -1))
+const persoon = computed(() => (klik.value >= 1 && klik.value <= 6 ? personen[Math.ceil(klik.value / 2) - 1] : null))
+const past = computed(() => (persoon.value && klik.value % 2 === 0 ? persoon.value.past : -1))
 function status(i: number) {
   if (props.alleen) return ''
-  if (klik.value === 4) return i === 3 ? 'is-niemand' : 'is-stil'
-  if (klik.value === 0) return ''
+  if (klik.value >= 7) return i === 3 ? 'is-niemand' : 'is-stil'
+  if (past.value < 0) return ''
   return i === past.value ? 'is-past' : 'is-stil'
 }
 </script>
@@ -45,13 +45,13 @@ function status(i: number) {
     </div>
     <div v-if="!alleen" class="pk-rechts">
       <template v-if="persoon">
-        <p :key="klik" class="pk-pers-naam">{{ persoon.naam }}</p>
+        <p :key="persoon.naam" class="pk-pers-naam">{{ persoon.naam }}</p>
         <p class="pk-pers-kop">Doel</p>
         <p class="pk-pers-tekst">{{ persoon.doel }}</p>
         <p class="pk-pers-kop">Situatie</p>
         <p class="pk-pers-tekst">{{ persoon.context }}</p>
       </template>
-      <template v-else-if="klik === 4">
+      <template v-else-if="klik >= 7">
         <p class="pk-pers-naam">D past bij niemand</p>
         <p class="pk-pers-tekst">Mooi om te zien. Maar voor wie is het?</p>
       </template>

@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **De test.** Stel drie vragen: 1. Wat wil de app dat ik doe? 2. Wat zou ik kiezen als ik alles zag? 3. Werkt het ontwerp mij tegen?
 
-> **Soorten en grens.** Er zijn drie soorten misleidend ontwerp: **moeite** (effect: doen), **druk** (effect: voelen) en **verstopt** (effect: denken). Eerlijk overtuigen is het als het klopt en je even makkelijk nee kunt zeggen als ja.
+> **Soorten en grens.** Er zijn drie soorten misleidend ontwerp: **moeite** (effect: doen), **druk** (effect: voelen) en **verstopt** (effect: denken). Eerlijk overtuigen is het als het klopt, je alles op tijd ziet en je even makkelijk nee kunt zeggen als ja, zonder dat je je hoeft te schamen.
 
 ## Opdracht 1: Test vier schermen
 
@@ -38,7 +38,7 @@ Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, duwt het ont
 
 ## Opdracht 2: Beoordeel of het eerlijk is
 
-Beantwoord bij elk geval de twee grensvragen: klopt het, en kun je even makkelijk nee zeggen als ja? Schrijf daarna op of het eerlijk of misleidend is.
+Beantwoord bij elk geval de drie grensvragen: klopt het, zie je alles op tijd, en kun je even makkelijk nee zeggen als ja? Schrijf daarna op of het eerlijk of misleidend is.
 
 **E.** Treinbuddy toont bij een treinrit "Nog 2 plaatsen vrij". Het getal komt uit het boekingssysteem en wordt elke minuut ververst. Nee zeggen is één tik.
 

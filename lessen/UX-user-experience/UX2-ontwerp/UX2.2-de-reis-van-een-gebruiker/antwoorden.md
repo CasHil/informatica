@@ -86,5 +86,5 @@ De goede letters zijn A, B, C, D en bij moment 4 een eigen antwoord: ze volgen e
 
 1. (R) **Doet** (doel 1). Ze klikt op Terug is zichtbaar gedrag. Veelgemaakte antwoorden: Voelt (ze is geïrriteerd) of Denkt.
 2. (T1) **Stap 2** (doel 2, cijfer 1). Veelgemaakte antwoorden: stap 5 (het hoogste cijfer, of het laatste punt) en stap 3 (het middelste).
-3. (T2) (doel 3) Een idee dat de oorzaak aanpakt, met een meetteken: bijvoorbeeld "bij stap 2 een duidelijke titel boven het formulier; de tester vindt het formulier zonder zoeken, ik tel de tikken". Veelgemaakte antwoorden: "mooier maken" en "meer uitleg" zonder iets wat je in de test ziet.
+3. (T2) (doel 3) Een idee dat de oorzaak aanpakt, met een meetteken: bijvoorbeeld "het klantnummer niet verplicht maken; in de test tel ik hoeveel testers bij het formulier afhaken". Veelgemaakte antwoorden: "mooier maken" en "meer uitleg" zonder iets wat je in de test ziet.
 4. Eigen antwoord, zonder label.

@@ -71,8 +71,8 @@ clicks: 11
 <EffectKaarten />
 
 <!--
-ONTDEKKEN (0:09 tot 0:13). Negen reacties van een klas op dezelfde melding. De klas voorspelt de groep vóór elke volgende klik.
-Bij klik 1 verschijnt de eerste kaart en vraag ik: "Welke groep?" Bij klik 2 gaat de kaart in zijn groep en verschijnt de volgende. De eerste drie kaarten doe ik met een voorspelling, de rest gaat sneller. Ik zeg waarop de klas let: het werkwoord in de reactie (snap, schrik, open). Een leerling verklaart waarom de kaart in die groep hoort.
+ONTDEKKEN (0:09 tot 0:13). Negen reacties van een klas op dezelfde melding. De klas denkt mee vóór elke volgende klik.
+Bij klik 1 verschijnt de eerste kaart en vraag ik: "Waar gaat deze reactie over?" Bij klik 2 gaat de kaart in zijn groep en verschijnt de volgende. Bij de eerste drie kaarten vraag ik of hij bij een eerdere kaart past of een nieuwe groep begint. Vanaf kaart 4 voorspelt de klas de groep. Ik zeg waarop de klas let: het werkwoord in de reactie (snap, schrik, open). Een leerling verklaart waarom de kaart in die groep hoort.
 Na klik 10 staan alle negen in drie groepen. Vraag: "Komen jullie groepjes hierop uit? Welke namen hadden jullie?"
 Bij klik 11 krijgen de groepen de namen Denken, Doen en Voelen. Ik vergelijk die met de namen die ik net op het bord zette.
 -->
@@ -126,7 +126,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Kan een camera het zien? Dan doen
-- Gebeurt het in je hoofd? Dan denken
+- Merk, snap, onthoud of besluit je iets? Dan denken
 - Is het een gevoel? Dan voelen
 
 </Stagger>

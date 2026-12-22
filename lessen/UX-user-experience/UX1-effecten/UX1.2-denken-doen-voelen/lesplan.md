@@ -71,7 +71,7 @@ Was vraag 2 van het exit-ticket van UX1.1 bij minder dan 80% goed? Laat dan eers
 
 1. Slide 3: toon de melding van Taaltik: "Je reeks van 12 dagen is bijna weg! Nog 2 uur." Iedereen schrijft drie zinnen over zichzelf (opdracht 1a). Geef geen voorbeeld.
 2. Slide 4: tweetallen leggen hun zes zinnen in groepjes en geven elk groepje een naam (opdracht 1b). Schrijf drie namen die je hoort op het bord.
-3. Slide 5: klik negen reacties, een per klik. Laat de klas bij de eerste drie de groep voorspellen en ga daarna sneller. Bij klik 11 krijgen de groepen de namen Denken, Doen en Voelen. Vraag: "Waren jullie groepjes net zo?"
+3. Slide 5: klik negen reacties, een per klik. Vraag bij de eerste drie waar de reactie over gaat en of er een nieuwe groep begint; laat vanaf kaart 4 de groep voorspellen. Bij klik 11 krijgen de groepen de namen Denken, Doen en Voelen. Vraag: "Waren jullie groepjes net zo?"
 4. Slide 6: geef de vakwoorden. Het gevoel uit UX1.1 is een van de drie soorten.
 
 Heeft een tweetal maar twee groepjes? Vraag waar "Ik snap dat mijn reeks weg is" hoort. Zo vinden ze de derde groep zelf.

@@ -70,7 +70,7 @@ Punten per onderdeel = weging × niveau / 3.
 | **Verslag** (5) | niet ingeleverd | één of twee delen ontbreken | alle zes delen | alle delen, getallen kloppen met de proef, hulp is vermeld, code toegevoegd |
 | **Uitleg in het gesprek** (15) | kan de eigen code niet uitleggen | legt een deel uit, maar alleen met hulp | legt de code, de keuzes en de proef uit | idem, voorspelt wat er verandert als een instelling anders wordt, en zegt wat het model niet kan |
 
-Havo en vwo hebben dezelfde rubric; vwo heeft extra eisen voor niveau 3 (tweede controlefeit, tweede proef of 50 runs, aanname in de conclusie). Voor niveau 2 geldt in beide routes hetzelfde.
+Havo en vwo hebben dezelfde rubric; vwo heeft extra eisen voor niveau 3 (tweede controlefeit, tweede proef, bij toeval minstens 50 runs, aanname in de conclusie). Voor niveau 2 geldt in beide routes hetzelfde.
 
 ## Het cijfer
 

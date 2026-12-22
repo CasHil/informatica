@@ -316,7 +316,7 @@ Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huis
 2. Je test de contacten. Wat houd je gelijk?
 3. Schrijf een conclusie bij de getallen hieronder.
 
-20 gevaccineerd: gemiddeld 45,2 ziek geweest. 60 gevaccineerd: gemiddeld 5,6. Elk 100 runs.
+20 gevaccineerd: gemiddeld 45,2 ziek geweest. 60 gevaccineerd: gemiddeld 5,6. Elk 100 runs, 4 contacten per dag, kans 0,15, herstel 0,2.
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in. Alleen schrijven.

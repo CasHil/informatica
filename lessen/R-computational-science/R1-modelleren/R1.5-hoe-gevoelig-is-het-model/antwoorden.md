@@ -41,11 +41,11 @@ Bij dag 30 kan Python `-0.0` laten zien in plaats van `0.0`; dat is hetzelfde.
 
 **a.** (T2) Groei 0,4 geeft 399, groei 0,6 geeft 870. Tussen 399 en 870 algen.
 
-**b.** (T2) Maximum 900 geeft 900, maximum 1100 geeft 1100. Tussen 900 en 1100 algen.
+**b.** (T2) Maximum 900 geeft 619, maximum 1100 geeft 690. Tussen 619 en 690 algen.
 
-**c.** (T2) Start 9 geeft 65,7 en start 11 geeft 79,6. Tussen 65,7 en 79,6 algen.
+**c.** (T2) Start 9 geeft 624 en start 11 geeft 684. Tussen 624 en 684 algen.
 
-**d.** (I) Bij a: 471 van 656 (72%). Bij b: 200 van 1000 (20%). Bij c: 13,9 van 72,7 (19%). Het bereik is bij a het breedst.
+**d.** (I) Bij a: 471 van 656 (72%). Bij b: 71 van 656 (11%). Bij c: 60 van 656 (9%). Het bereik is bij a het breedst.
 
 **e.** (I) De groei. Let op: de groei is hier ook onzekerder gekozen (0,4 tot 0,6 is 20% naar beide kanten) dan het maximum en de start (10%). Een leerling die dat opmerkt, kijkt goed.
 
@@ -61,7 +61,7 @@ Bij dag 30 kan Python `-0.0` laten zien in plaats van `0.0`; dat is hetzelfde.
 
 **b.** (I) 1,9 : 1 = 1,9; 18,2 : 10 = 1,8; 50,9 : 50 = 1,0. Hoe groter de verandering, hoe kleiner dat getal.
 
-**c.** (I) Hoe groot de verandering was (hier 10%). Bij een andere verandering hoort een ander percentage.
+**c.** (I) Hoe groot de verandering was (hier 10%) en na hoeveel dagen je keek (hier 12). Bij een andere verandering of een andere dag hoort een ander percentage. Een van de twee is genoeg.
 
 ## Opdracht 5
 
@@ -101,7 +101,7 @@ for stap in range(1, 31):
         break
 ```
 
-**c.** (I) Een verschil van 0,0001 groeit uit tot een groot verschil: na 22 stappen is het meer dan 0,01, na 30 stappen lijken x en y niet meer op elkaar. Een weermodel dat zo gevoelig is, kan maar een paar dagen vooruit; daarna zegt de uitkomst niets meer, hoe goed je thermometer ook is.
+**c.** (I) Een verschil van 0,0001 groeit uit tot een groot verschil: na 22 stappen is het meer dan 0,01, rond stap 30 lijken x en y niet meer op elkaar. Een weermodel dat zo gevoelig is, kan maar een beperkte tijd vooruit. Met een betere thermometer kom je iets verder, maar ook een heel kleine meetfout wordt uiteindelijk groot.
 
 ## Exit-ticket
 

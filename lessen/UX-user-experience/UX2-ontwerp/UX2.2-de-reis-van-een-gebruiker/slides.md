@@ -58,7 +58,7 @@ clicks: 2
 <Reis fase="lijnen" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Waar liggen de lijnen van de klas het dichtst bij elkaar?" De klas stemt met een opgestoken vinger op stap 1 tot en met 5.
+ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Bij welke stap zakken de meeste lijnen van de klas het diepst?" De klas stemt met een opgestoken vinger op stap 1 tot en met 5.
 Klik 1: vier voorbeeldlijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
 De klas let op de stap waar de lijnen zakken; een leerling verklaart waarom ze op dezelfde plek zakken.
 Vragen die helpen zonder te verklappen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat in dat stukje van het scenario?", "Wat zou Noor liever hebben?"
@@ -250,7 +250,7 @@ Huiswerk: wat niet af is, plus opdracht 5. Ongeveer 15 minuten.
 
 1. Bij welke rij hoort: ze klikt Terug?
 2. Waar is het dalpunt?
-3. Bedenk een idee bij dat dalpunt, met meetteken
+3. Bij stap 2 denkt de gebruiker: "Wat is mijn klantnummer?" Bedenk een idee, met meetteken
 4. Wat snap je nog niet?
 
 Gevoel per stap bij vraag 2: 3, 1, 4, 2, 5.
@@ -258,7 +258,6 @@ Gevoel per stap bij vraag 2: 3, 1, 4, 2, 5.
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (Doet; ze klikt Terug is zichtbaar gedrag). Vraag 2 toetst doel 2 (de cijfers zijn 3, 1, 4, 2, 5: het laagste is 1, dus stap 2). Vraag 3 toetst doel 3: een idee dat de oorzaak aanpakt, met een getal of gedrag dat je kunt zien in een test. Vraag 4 is vrij.
 Na de les sorteer ik de briefjes op vraag 3. Noemen meer dan een kwart alleen "mooier maken", dan neem ik in UX2.3 bij de ophaalvraag extra tijd voor antwoord A en D: "Welke oorzaak lost dit op?"
-Bij het uitdelen zeg ik: "Pak de kaart van Daan erbij als je vastzit."
 -->
 
 ---

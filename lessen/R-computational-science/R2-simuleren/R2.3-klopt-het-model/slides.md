@@ -329,7 +329,7 @@ Gemiddelde afwijking: 0,025 geeft 1,9. 0,030 geeft 2,2.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:37). Werkblad opdracht 1. Ik doe: afwijking van minuut 10 bij factor = 0,025 (74,3 min 72,0 is +2,3). Wij doen: de rest van factor = 0,025 en het gemiddelde, de klas zegt het mee. Jij doet: factor = 0,030, alleen.
 Na het werken schrijft iedereen de gemiddelde afwijking van factor = 0,030 op één decimaal op het wisbordje. Daarna klik ik: 2,2 (11,2 gedeeld door 5). 0,025 geeft 1,9 (9,4 gedeeld door 5).
-Wie 0,0 of een klein getal schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen. Heeft minder dan 80% het goed, dan doen we opdracht 1 nog een keer samen, met factor = 0,030 op het bord.
+Wie −2,2 schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen. Heeft minder dan 80% het goed, dan doen we opdracht 1 nog een keer samen, met factor = 0,030 op het bord.
 -->
 
 ---

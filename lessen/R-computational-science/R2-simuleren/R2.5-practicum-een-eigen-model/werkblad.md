@@ -71,7 +71,7 @@ for stap in range(1, ... + 1):
     print(stap, round(toestand, 1))
 ```
 
-Verschilt je programma van je handrekening? Zoek dan eerst waarom.
+Verschilt je programma van je handrekening? Zoek dan eerst waarom. Werkt je model met toeval (model A), dan hoeft het alleen in de buurt te liggen.
 
 a. Zet de begintoestand en de instellingen bovenaan, met namen. Voer de modelregel één keer uit en print de uitkomst. Vergelijk die met je handrekening.
 

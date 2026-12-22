@@ -44,7 +44,7 @@ De doelen komen pas op slide 10: de klas ziet eerst zelf dat een patroon beweegt
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, en de klas zegt vanaf klik 3 mee.
 
-> **Loopt de les uit?** Sla slide 8 (de groei) en controle 4 (slide 13) over. Opdracht 2d tot en met 2f worden dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 8 (de groei) over en houd slide 13 kort: leg `rooster[r][k]` uit en vraag alleen `rooster[2][0]`. Opdracht 2d tot en met 2f worden dan huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 

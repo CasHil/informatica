@@ -32,13 +32,13 @@ De docent deelt `klikbaar.html` uit.
 
 1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar-v1.html`.
 2. Open de kopie met een dubbelklik in de browser. Tik door alle schermen.
-3. Open de kopie nu met Kladblok (Windows) of TextEdit (Mac): rechtermuisknop, Openen met.
+3. Open de kopie nu met Kladblok (Windows) of TextEdit (Mac): rechtermuisknop, Openen met. Zie je op een Mac geen code? Kies in Teksteditor Instellingen, dan "Open en bewaar", en zet aan dat HTML-bestanden als HTML-code worden getoond. Open het bestand opnieuw.
 4. Verander "Afspraak maken" in "Plan een afspraak". Sla op en ververs de browser (F5).
 5. Voeg een scherm toe:
    - Kopieer het blok van `<section ... id="klaar">` tot en met `</section>` en plak het eronder.
    - Geef het de naam `mislukt` en de titel "Die tijd is net weg".
    - Laat de knop Donderdag 10:00 in het scherm `tijd` wijzen naar `#mislukt`.
-6. Laat de knop in `mislukt` terugleiden naar `tijd`.
+6. Verander in het scherm `mislukt` de zin in "Kies een andere tijd." en de tekst op de knop in "Terug". Laat die knop terugleiden naar `tijd`.
 7. Voorspel: wat zie je als je op Donderdag 10:00 tikt? ........................
 8. Tik op Donderdag 10:00. Wat zie je? ........................
 
