@@ -17,14 +17,14 @@ Vandaag leg je uit waarom jullie ontwerp van de vorige les (O3.2) werkt. Leg het
 | Wanneer | Wat | Wie tekent af |
 | --- | --- | --- |
 | Vorige les (O3.2) | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
-| Thuis (ongeveer 15 minuten) | Dossier afmaken: blad 1 tot en met 3 | jij |
+| Thuis, vóór deze les | Dossier afmaken: blad 1 tot en met 4, en versie 2 tekenen | jij |
 | Vandaag, 0:00 tot 0:15 | Instructie en uitleg van de beoordeling | |
 | Vandaag, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, check door je buur om 0:30. Docent tekent mijlpaal 3 en 4 af, met een vraag aan jullie allebei | jij schrijft, docent tekent af |
 | Vandaag, 0:44 | Inleveren, of een dag afspreken voor wat niet af is | docent |
 
 ## 1 Onderbouw je ontwerpkeuzes
 
-Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4. Lees eerst het voorbeeld.
+Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4. Vwo schrijft bij "Wat het betekent" ook wat twee testers hier niet kunnen zeggen. Lees eerst het voorbeeld.
 
 | Voorbeeld (Studieplek) | |
 | --- | --- |

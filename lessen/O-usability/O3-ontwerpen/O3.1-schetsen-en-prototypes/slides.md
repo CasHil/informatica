@@ -117,7 +117,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Maken: schermen met tik en pijl tekenen
-- Kiezen: het goedkoopste prototype, met reden
+- Kiezen: schets of prototype, zo goedkoop mogelijk
 - Aanwijzen: de toestand die ontbreekt
 
 </Stagger>
@@ -166,12 +166,12 @@ Valt het tegen, dan laat ik slide 9 klik 1 nog een keer zien en vraag ik: "Wat w
 clicks: 4
 ---
 
-# Kies het goedkoopste prototype dat antwoord geeft
+# Kies de goedkoopste trede die antwoord geeft
 
 <Ladder />
 
 <!--
-UITLEG STAP 2 (0:18 tot 0:21). Eén nieuw idee: er zijn vier soorten prototypes, en je kiest er één op de vraag. De kosten zijn richtgetallen van deze les, niet op schaal.
+UITLEG STAP 2 (0:18 tot 0:21). Eén nieuw idee: er zijn vier treden, een schets en drie soorten prototypes, en je kiest er één op de vraag. De kosten zijn richtgetallen van deze les, niet op schaal.
 Bij elke klik hoort één trede. Vóór elke klik vraag ik: "Welke vraag past bij deze trede?" en laat raden.
 Klik 1: "Een schets. Eén minuut. Je ziet of iemand begrijpt wat het is."
 Klik 2: "Papier met schermen. Een kwartier. Je ziet of iemand weet wat hij moet tikken."
@@ -315,7 +315,7 @@ Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij co
 # Exit-ticket
 
 1. Wat kan alleen een prototype?
-2. Welk prototype: vinden mensen de knop Verleng?
+2. Welke trede: vinden mensen de knop Verleng?
 3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt?
 4. Wat snap je nog niet?
 

@@ -107,7 +107,7 @@ clicks: 2
 <!--
 UITLEG STAP 1 (0:12 tot 0:15). Eén nieuw idee: je ordent notities tot problemen, en zet ze in een matrix. Dit is ook het voordoen, hardop denken.
 Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klik ik. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de notities zijn de opmerkingen van het telblad uit O2.2.
-Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem, de knop zit onder in beeld. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 beschrijven samen één probleem: je krijgt geen teken dat het gelukt is."
+Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem: de knop staat onder aan de pagina en je ziet hem pas na scrollen. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 beschrijven samen één probleem: je krijgt geen teken dat het gelukt is."
 Klik 2: "Nu tel ik per rij hoeveel van de vijf testers het kregen. Reserveerknop: vier van vijf. De klok: drie van vijf. Een kleur die Noor lelijk vindt: één van vijf. Ik schrijf 'vier van vijf' en geen percentage: 80 procent klinkt stelliger dan vijf testers rechtvaardigen."
 Wat er niet bij komt: ernst en volgorde komen op slide 9.
 -->
@@ -268,7 +268,7 @@ Ik loop eerst langs de leerlingen die bij controle 1 en 4 twijfelden.
 
 # Exit-ticket
 
-Probleem Z: Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2.
+Probleem Z: Sam, Noor en Yara liepen er tegenaan, Daan en Mo niet. Ernst 2.
 
 1. Teken de rij van Z in de matrix
 2. Wat is de score van Z?
@@ -276,8 +276,8 @@ Probleem Z: Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2.
 4. Schrijf een verbeterpunt voor Z
 
 <!--
-AFSLUITING (0:45 tot 0:49). Briefje met naam. Z is het probleem "de zoekbalk vindt 'Oplader' niet als je een hoofdletter typt"; Sam en Yara typten het opnieuw. Ik lees dat voor.
-Vraag 1 toetst doel 1 (twee stippen, 2 van 5), vraag 2 en 3 doel 2 (score 4, ja meenemen), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
+AFSLUITING (0:45 tot 0:49). Briefje met naam. Z is het probleem "de zoekbalk vindt 'Oplader' niet als je een hoofdletter typt"; Sam, Noor en Yara typten het opnieuw. Ik lees dat voor.
+Vraag 1 toetst doel 1 (drie stippen, 3 van 5), vraag 2 en 3 doel 2 (score 6, ja meenemen), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
 Na de les noteer ik per vraag het percentage goed en fout. Schrijft meer dan een kwart alleen een wens, dan schrijf ik aan het begin van O3.1, vóór de ophaalvraag, één minuut samen met de klas het verbeterpunt voor Z op het bord.
 -->
 

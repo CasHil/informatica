@@ -102,7 +102,7 @@ Tel hardop de seconden en zet per ronde de tijd op het bord. Ronde 1 tot en met 
 | 3 | "Wat staat vlak bij de titel? De prijs. Die hoort erbij, dus ik lees hem mee." |
 | 4 | "Dan het grote vlak links: de foto." |
 | 5 | "Terug naar rechts. De levering staat vlak boven de knop, dus die hoort bij de knop." |
-| 6 | "Waar kijkt niemand naar? Het menu en de retourregel: klein en grijs. Is dat erg? Ja, als de retour een reden is om te kopen." |
+| 6 | "Waar kijkt niemand naar? Het menu en de retourregel: ze vallen niet op. Is dat erg? Ja, als de retour een reden is om te kopen." |
 
 ## Begeleide inoefening en controle van begrip
 
@@ -151,7 +151,7 @@ Wie bij moment 3, 4 of 6 fout had, doet opdracht 2 eerst met jou. Vraag tijdens 
 
 **Slide 18, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Waarom zie je maar een klein stuk scherp? (doel 1)
+1. Waarom zie je maar een klein stuk scherp, en waarom springt je blik? (doel 1)
 2. Vier grijze knoppen, één moet opvallen. Wat doe je? (doel 2)
 3. Waaraan zie je dat een label bij een veld hoort? (doel 3)
 4. Welk model is het oog, en welk model is opvallen? (de woorden van slide 14)

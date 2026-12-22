@@ -22,8 +22,8 @@ const wrap = ref<HTMLElement | null>(null)
 let id: ReturnType<typeof setInterval> | undefined
 
 // Een voorspelde blik over de pagina (plaatsen in pixels van de pagina).
-const padBreed = [[470, 241], [500, 80], [425, 134], [190, 180], [470, 179], [470, 241]]
-const padSmal = [[217, 251], [150, 63], [220, 115], [92, 152], [270, 159], [217, 251]]
+const padBreed = [[470, 241], [500, 80], [425, 134], [190, 180], [470, 199], [470, 241]]
+const padSmal = [[217, 251], [150, 63], [220, 115], [92, 152], [270, 199], [217, 251]]
 const xs = computed(() => Math.min(x.value, W.value - 34))
 const pad = computed(() => (smal.value ? padSmal : padBreed))
 

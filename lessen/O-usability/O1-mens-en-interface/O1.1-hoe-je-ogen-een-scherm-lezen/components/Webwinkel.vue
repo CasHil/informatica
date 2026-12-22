@@ -50,7 +50,7 @@ defineProps<{ beter?: boolean }>()
 .ww-klein { left: 390px; top: 300px; font-size: 20px; }
 .ww.is-beter .ww-titel { top: 58px; font-size: 40px; font-weight: 800; color: var(--c-forest); }
 .ww.is-beter .ww-prijs { top: 116px; font-size: 34px; font-weight: 800; }
-.ww.is-beter .ww-levering { top: 170px; font-size: 18px; color: var(--c-moss); }
+.ww.is-beter .ww-levering { top: 190px; font-size: 18px; color: var(--c-moss); }
 .ww.is-beter .ww-knop { top: 214px; width: 270px; height: 54px; padding: 0; line-height: 54px; text-align: center; text-decoration: none; font-size: 24px; font-weight: 800; background: var(--c-sunflower); color: var(--c-ink); }
 .ww.is-beter .ww-link { top: 286px; font-size: 15px; }
 .ww.is-beter .ww-klein { top: 312px; font-size: 12px; color: var(--c-moss); }
@@ -69,7 +69,7 @@ defineProps<{ beter?: boolean }>()
   .ww-klein { top: 278px; }
   .ww.is-beter .ww-titel { left: 12px; top: 44px; font-size: 32px; }
   .ww.is-beter .ww-prijs { left: 184px; top: 100px; font-size: 30px; }
-  .ww.is-beter .ww-levering { left: 184px; top: 150px; font-size: 18px; }
+  .ww.is-beter .ww-levering { left: 184px; top: 190px; font-size: 18px; }
   .ww.is-beter .ww-knop { left: 12px; top: 224px; width: 411px; height: 54px; font-size: 24px; }
   .ww.is-beter .ww-link { left: 12px; top: 288px; font-size: 16px; }
   .ww.is-beter .ww-klein { left: 12px; top: 316px; font-size: 12px; }

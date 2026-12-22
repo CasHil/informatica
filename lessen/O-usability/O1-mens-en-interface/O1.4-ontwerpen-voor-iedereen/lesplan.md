@@ -67,7 +67,7 @@ Vraag daarna: "Wie ziet dat rode randje niet?" Laat de vraag hangen. Vraag ook: 
 **Slides 3 en 4, 6 minuten.** Bij elke klik schrijft de klas op het wisbordje hoeveel treinen vertraagd zijn.
 
 1. Klik 0: de statuskolom heeft alleen gekleurde stippen. Antwoord: 3 (Zwolle, Den Haag, Leiden).
-2. Klik 1: hetzelfde bord zonder werkende M-kegeltjes (een benadering). Nu is het een gok.
+2. Klik 1: hetzelfde bord zonder werkende M-kegeltjes (een benadering). Nu is het veel lastiger.
 3. Klik 2: grijstinten. Vraag: "Wanneer zie je het zo?" Bij een zwart-witprint, een oud scherm of fel zonlicht.
 4. Klik 3: tekst en vorm bij de kleur, nog steeds grijs. Nu kan iedereen tellen.
 5. Slide 4: een leerling zegt de regel in eigen woorden. Laat dan de zin zien: "Zeg nooit alleen met kleur wat iets betekent."

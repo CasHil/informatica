@@ -39,7 +39,7 @@ Vaste woorden: **mentaal model**, **ontwerpmodel**, **de interface**, **botsen**
 | 0:25 | Voordoen | 14 en 15 | USB-stick, hardop denken, wisbordvraag | Denkt mee |
 | 0:30 | Begeleide inoefening | 16 | De liftknop | Schrijft model en verbetering op |
 | 0:33 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
-| 0:45 | Afsluiting | 18 en 19 | Exit-ticket, werkblad ophalen | Vult het briefje in |
+| 0:45 | Afsluiting | 18 en 19 | Exit-ticket; het werkblad gaat mee naar huis | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 4 minuten: slide 9, slide 11 en het voordoen op slide 14.
 
@@ -114,7 +114,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 12 minuten.** Begin pas als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 klopte. Zo niet, doe opdracht 1a dan eerst samen op het bord.
 
-De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdiepingsroute opdracht 1c, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Haal het werkblad aan het eind op. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4 (ongeveer 15 minuten, computer met Python nodig).
+De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdiepingsroute opdracht 1c, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. De leerlingen nemen het werkblad mee voor het huiswerk en leveren het de volgende les in. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4 (ongeveer 15 minuten, computer met Python nodig).
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
@@ -132,12 +132,12 @@ Wie bij moment 2, 3 of 4 fout had, doet opdracht 1a eerst met jou. Vraag tijdens
 **Slide 18, 5 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is een mentaal model? Geef een voorbeeld. (doel 1)
-2. Noor deelt een document met "iedereen met de link". Wat denkt zij, en wat is het ontwerpmodel? (doel 2)
+2. Noor stuurt alleen Ali een document met "iedereen met de link". Ook iemand anders leest het. Wat dacht zij, en wat is het ontwerpmodel? (doel 2)
 3. Wat moet de interface laten zien om dat te verbeteren? (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Beschrijft een kwart of meer bij vraag 2 alleen gedrag in plaats van het plaatje in Noors hoofd, zet de drie dozen dan nog eens op het bord als je de briefjes teruggeeft.
 
-**Slide 19.** Haal de werkbladen op.
+**Slide 19.** Herinner de klas eraan: het werkblad gaat mee naar huis en komt de volgende les terug.
 
 ## Differentiatie havo/vwo
 

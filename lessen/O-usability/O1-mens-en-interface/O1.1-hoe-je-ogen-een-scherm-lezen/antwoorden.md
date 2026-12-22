@@ -69,7 +69,7 @@ Eigen antwoord. Goed is een voorspelling met bij elk nummer een kenmerk (kleur, 
 
 ## Exit-ticket
 
-1. Doel 1. Het scherpe plekje is heel klein (ongeveer 2 graden), en je ogen springen en staan steeds even stil. Veelgemaakte antwoorden: "je ogen glijden over het scherm" en "je ziet het hele scherm scherp, maar traag".
+1. Doel 1. Alleen het scherpe plekje van je oog (ongeveer 2 graden) ziet scherp. Daarom springt je blik steeds naar een nieuwe plek en staat daar even stil. Veelgemaakte antwoorden: "je ogen glijden over het scherm" en "je ziet het hele scherm scherp, maar traag".
 2. Doel 2. Maak één kenmerk anders (kleur of grootte), alleen bij die ene knop. Veelgemaakt antwoord: alle vier de knoppen een kleur geven.
 3. Doel 3. Het label staat dichter bij dat veld dan bij het andere veld (nabijheid). Veelgemaakte antwoorden: het label groter maken of een kleur geven.
 4. Het oog is een biologisch model (hoe het lichaam werkt). Opvallen is een cognitief model (hoe het brein informatie verwerkt). Alleen de twee namen goed is genoeg.

@@ -19,7 +19,7 @@ Leenbox, de klok bij Verlengen en afzeggen zonder vraag komen uit O2.3. Zwijgen 
 Aan het eind van de les kan de leerling:
 
 1. bij een taak een papieren prototype **maken**: een scherm per stap, met de knop waarop de tester tikt en het scherm waar die tik naartoe gaat (toepassen). Je laat het zien met de schermen van Reserveren (opdracht 2).
-2. bij een onderzoeksvraag het goedkoopste soort prototype **kiezen**: schets, papier, klikbaar of echt gebouwd (toepassen). Je laat het zien bij moment 2 en exit-ticket vraag 2.
+2. bij een onderzoeksvraag de goedkoopste trede **kiezen**: schets, papieren prototype, klikbaar prototype of echt gebouwd (toepassen). Je laat het zien bij moment 2 en exit-ticket vraag 2.
 3. in een prototype de ontbrekende toestand **aanwijzen**: normaal, bezig, gelukt of mislukt (toepassen). Je laat het zien bij moment 3 en exit-ticket vraag 3.
 
 De doelen komen pas op slide 8: de klas merkt eerst zelf dat een schets niet laat zien wat er na een tik gebeurt.
@@ -34,7 +34,7 @@ Vaste woorden: **schets** (een tekening van één scherm), **prototype** (scherm
 | 0:03 | Ontdekken | 4 tot 7 | Teken, ruil, tik; zwijgt zelf ook | Tekent, test met de buur (opdracht 1) |
 | 0:13 | Leerdoelen | 8 | Noemt de drie doelen | Luistert |
 | 0:14 | Uitleg en voordoen: het pad | 9 en 10 | Schermen met pijlen; wisbordvraag | Voorspelt, kijkt |
-| 0:18 | Uitleg: de trap | 11 en 12 | Vier soorten prototypes; wisbordvraag | Voorspelt de vraag per trede |
+| 0:18 | Uitleg: de trap | 11 en 12 | Vier treden, van schets tot gebouwd; wisbordvraag | Voorspelt de vraag per trede |
 | 0:22 | Uitleg: toestanden | 13 en 14 | Vier toestanden; wisbordvraag | Schrijft twee toestanden op |
 | 0:26 | Voordoen: computer spelen | 15 en 16 | Speelt computer met een leerling; wisbordvraag | Kijkt, zegt de regels mee |
 | 0:30 | Begeleide inoefening | 17 | Ik doe, wij doen, jij doet | Tekent Reserveren (opdracht 2) |
@@ -63,7 +63,7 @@ Vraag daarna mondeling: "Wat was het verbeterpunt voor de klok bij Verlengen?" (
 | --- | --- | --- | --- |
 | 0 | 4 tot 7 | Pas als je buur kan tikken, zie je wat er gebeurt | De naam prototype, de trap |
 | 1 | 9 | Een prototype is een pad van schermen: elke tik gaat ergens heen | Toestanden, soorten prototypes |
-| 2 | 11 | Vier soorten; kies de laagste trede die je vraag beantwoordt | Een klikbaar prototype maken (O3.2) |
+| 2 | 11 | Vier treden: een schets en drie soorten prototypes; kies de laagste trede die je vraag beantwoordt | Een klikbaar prototype maken (O3.2) |
 | 3 | 13 | Een scherm heeft toestanden: normaal, bezig, gelukt, mislukt | De tien vuistregels herhalen |
 
 **Slides 4 tot 7, 10 minuten.** Geef geen voorbeeld van een schets.
@@ -157,7 +157,7 @@ Wie bij moment 5 fout had, tekent eerst met jou scherm 4. Vraag tijdens het rond
 **Slide 19, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat kan alleen een prototype? (doel 1; ermee tikken: je ziet wat er na een tik gebeurt)
-2. Je wilt weten of testers de knop Verleng vinden. Welk prototype past, en waarom? (doel 2; papier: een vraag over plek en betekenis)
+2. Je wilt weten of testers de knop Verleng vinden. Welke trede past, en waarom? (doel 2; papier: een vraag over plek en betekenis)
 3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt? (doel 3; de toestand mislukt)
 4. Wat snap je nog niet?
 

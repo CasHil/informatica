@@ -133,7 +133,7 @@ Valt het tegen, dan ga ik terug naar slide 3 en laat ik C zien. Daarna lopen we 
 
 <!--
 DE OPDRACHT (0:12 tot 0:14). Het werkblad van O3.3 heeft de onderbouwing per keuze (havo drie, vwo vier), de terugblik en het logboek. De leerlingen werken zelfstandig: het ontwerp en de test zijn van het tweetal, de onderbouwing is van jou. Ze mogen de uitslag en de matrix uit het gedeelde dossier gebruiken; de zinnen schrijft ieder zelf.
-Mijlpalen: wie mijlpaal 3 of 4 van O3.2 nog niet heeft afgetekend, meldt zich bij mij. Dat doe ik tijdens het schrijven; ik stel bij elk tweetal één vraag.
+Mijlpalen: wie mijlpaal 3 of 4 van O3.2 nog niet heeft afgetekend, meldt zich bij mij. Dat doe ik tijdens het schrijven; ik stel aan elke leerling apart één vraag.
 Inleveren: werkblad en dossier aan het eind van de les, bij mij. Wat nog niet af is, mag tot de afgesproken dag; dat bepaalt het PTA van de school.
 -->
 
@@ -226,7 +226,7 @@ Ik loop rond en kijk of ze het niveau van de rubric gebruiken. Een tip als "mooi
 
 <!--
 SCHRIJVEN 2 (0:34 tot 0:44). Doel 3, eerst 1 minuut voordoen, hardop denkend, met de voorbeeldterugblik van Studieplek: "Wat kunnen twee testers niet zeggen? Niet hoe vaak het voorkomt, dus ik schrijf 2 van 2 en geen 100 procent." "Beide testers zitten in mijn klas en kennen de mediatheek al. Over leerlingen die de app niet kennen weet ik niets." "Dan de volgende test, zo concreet dat een ander hem kan doen: vijf testers, de taak boek een plek voor morgen om tien uur, en ik tel hoeveel van de vijf de eerste keer op Kies tikken." Daarna schrijven de leerlingen zelfstandig (9 minuten). De rest van de onderbouwing, daarna de terugblik: wat kunnen twee testers niet zeggen (geen percentage, geen andere gebruikers), wat zou je nu anders doen, welke volgende test (welke taak, hoeveel testers, wat meten) zou het antwoord geven? Dan het logboek.
-Vwo: de terugblik noemt drie dingen die twee testers niet kunnen zeggen en een volgende test met een meting. Havo: twee dingen en een volgende test.
+Vwo: de terugblik noemt drie dingen die twee testers niet kunnen zeggen, één ding dat je nu anders zou doen en een volgende test met een meting. Havo: twee dingen en één ding dat je nu anders zou doen.
 Wie klaar is, controleert zijn werk met de rubric achterop het werkblad.
 Ik zeg bij 0:42 dat de laatste twee minuten voor het logboek zijn.
 -->
@@ -253,7 +253,7 @@ Uitslag bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
 
 1. Onderbouw: menu van drie links, Hick
 2. 1 van 2 tikte ernaast. Wat zegt dat?
-3. Noem iets wat twee testers niet bewijzen
+3. Wat bewijzen twee testers niet? Welke test wel?
 4. Wat neem je mee uit thema O?
 
 <!--

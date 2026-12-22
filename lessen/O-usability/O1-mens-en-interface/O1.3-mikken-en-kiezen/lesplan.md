@@ -43,7 +43,7 @@ Vaste woorden: **afstand D**, **breedte W**, **verhouding D : W**, **moeilijkhei
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten.
 
-> **Loopt de les uit?** Sla slide 9 en 10 over; de rand komt dan alleen terug in het exit-ticket. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 2 en 4 (vwo). De tikproef en het exit-ticket sla je nooit over.
+> **Loopt de les uit?** Sla slide 9 en 10 over en leg de rand in één zin uit: de cursor stopt aan de rand, dus je kunt niet te ver schieten. De rand komt terug in opdracht 3c en in het exit-ticket. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 2 en 4 (vwo). De tikproef en het exit-ticket sla je nooit over.
 
 ## Voorkennis activeren
 

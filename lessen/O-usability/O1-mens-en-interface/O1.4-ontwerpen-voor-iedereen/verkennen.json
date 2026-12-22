@@ -16,7 +16,7 @@
     ],
     "onderschriften": [
       "Zoals jij het ziet. Een rood bolletje betekent te laat, een groen bolletje op tijd. Welke treinen zijn te laat?",
-      "Zo ziet iemand het die rood en groen moeilijk uit elkaar houdt (een benadering). De bolletjes lijken op elkaar: je kunt de te late treinen niet meer vinden.",
+      "Zo ziet iemand het die rood en groen moeilijk uit elkaar houdt (een benadering). De bolletjes krijgen bijna dezelfde kleur, alleen is de ene lichter. Weet je de kleuren niet, dan zie je niet welke trein te laat is.",
       "Alles in grijstinten, zoals op een zwart-wit print. Rood en groen zijn nu allebei grijs en niet meer te onderscheiden.",
       "Het verbeterde bord, ook in grijstinten. Naast de kleur staat nu een vorm (driehoek bij te laat, rondje bij op tijd) en tekst (zoals +8 min of op tijd). Nu kun je de te late treinen weer vinden."
     ],
@@ -27,7 +27,7 @@
       },
       {
         "vraag": "Ga naar stap 1 (rood-groenkleurenblind) en stap 2 (grijstinten). Kun je nog zien welke treinen te laat zijn?",
-        "antwoord": "Nauwelijks of niet. Rood en groen lijken op elkaar of zijn allebei grijs. Er is geen ander teken meer dat de status laat zien."
+        "antwoord": "Bij stap 1 moeilijk: alleen licht en donker verschillen nog. Bij stap 2 niet meer: beide zijn grijs. Er is geen ander teken dat de status laat zien."
       },
       {
         "vraag": "Stap 3 is het verbeterde bord, ook in grijstinten. Wat is er nu anders?",
@@ -44,11 +44,11 @@
     "begrippen": [
       {
         "term": "Kegeltjes",
-        "uitleg": "Lichtgevoelige cellen achter in je oog waarmee je kleuren ziet. L reageert vooral op rood licht, M op groen licht en S op blauw licht."
+        "uitleg": "Lichtgevoelige cellen achter in je oog waarmee je kleuren ziet. Van de drie soorten is L het gevoeligst voor rood licht. M reageert vooral op groen licht en S op blauw licht."
       }
     ],
     "onderschriften": [
-      "Je oog heeft drie soorten kegeltjes: L (reageert het meest op rood licht), M (groen) en S (blauw). Rechts zie je twee lampjes, een rood en een groen.",
+      "Je oog heeft drie soorten kegeltjes: L (van de drie het gevoeligst voor rood licht), M (vooral groen) en S (vooral blauw). Rechts zie je twee lampjes, een rood en een groen.",
       "Hoe sterk reageren L en M? Bij het rode lampje is L 70 en M 35. Bij het groene lampje is L 70 en M 90. Je hersenen vergelijken L en M: het verschil is bij de twee lampjes anders, dus zie je twee kleuren.",
       "Nu doen de M-kegeltjes niet mee, zoals bij sommige mensen. Alleen L blijft over, en die geeft bij allebei de lampjes 70. Er is geen verschil meer, dus rood en groen zien er hetzelfde uit."
     ],

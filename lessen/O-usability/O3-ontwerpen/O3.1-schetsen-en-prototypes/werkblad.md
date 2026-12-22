@@ -182,9 +182,9 @@ Kies twee ontwerpkeuzes uit je prototype van opdracht 3. Schrijf bij elke keuze 
 | | | |
 | | | |
 
-## Opdracht 5: kies het prototype
+## Opdracht 5: schets of prototype?
 
-Kies bij elke vraag het goedkoopste prototype dat antwoord geeft: schets, papier, klikbaar (een scherm waarop je echt kunt tikken) of echt gebouwd. Schrijf erbij waarom.
+Kies bij elke vraag de goedkoopste trede die antwoord geeft: schets, papier, klikbaar (een scherm waarop je echt kunt tikken) of echt gebouwd. Schrijf erbij waarom.
 
 | Vraag | Prototype | Waarom? |
 | --- | --- | --- |
