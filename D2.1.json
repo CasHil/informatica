@@ -1,0 +1,37 @@
+{
+  "les": "D2.1",
+  "map": "lessen/D-programmeren/D2-inspecteren/D2.1-code-lezen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, leest groter dan als groter of gelijk: de tweede 5 telt niet. Wie D kiest, telt de rondes.",
+        "uitleg": "Reading > as >= in f([5, 5, 8]) gives 3 (option D), not 2 (option C). With v = 5: 5 >= 5 gives n = 1, the second 5 >= 5 gives n = 2, and 8 >= 5 gives n = 3. The teacher would misdiagnose both C and D answers. The same wrong diagnosis is in lesplan.md: \"Moment 2: C (2) leest `>` als \"groter of gelijk\"\".",
+        "voorstel": "Wie C kiest, telt de verschillende getallen (5 en 8) of telt het begingetal mee als record. Wie D kiest, leest groter dan als groter of gelijk, of telt de rondes. (Pas ook 'Moment 2' in lesplan.md zo aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran f([5, 5, 8]): with > it returns 1, and with >= it returns 3 (option D), not 2 (option C). The speaker notes of control 2 in slides.md and 'Moment 2' in lesplan.md both attribute C to reading > as >=, so the teacher would misdiagnose that error.",
+        "voorstel": "slides.md: \"Wie C kiest, telt waarschijnlijk het begingetal 5 ook als record, of telt de verschillende getallen (5 en 8). Wie D kiest, leest groter dan als groter of gelijk (dan tellen 5, 5 en 8 mee), of telt de rondes.\"\nlesplan.md: \"Moment 2: C (2) telt het begingetal ook als record of telt de verschillende getallen; D (3) leest `>` als \"groter of gelijk\" of telt de rondes; A (0) vergelijkt met het verkeerde vakje.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "1a klassikaal (eerst kijken): het programma begint op regel 10, er gaat een lijst van zes getallen in.",
+        "uitleg": "This is worksheet question 2a, not 1a (1a is the twenty-second guess about the riddle). The notes of the next slide have the same numbering slip: \"Twee leerlingen lezen hun eigen naam voor g voor (1e)\", but opdracht 1 has no part e; it should be 2e.",
+        "voorstel": "\"2a klassikaal (eerst kijken): …\" en op de volgende slide \"(2e)\"."
+      },
+      "tweede": null
+    }
+  ]
+}

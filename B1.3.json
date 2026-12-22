@@ -1,0 +1,75 @@
+{
+  "les": "B1.3",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "je vindt het even snel als een getal in het midden",
+        "uitleg": "This is false. In the default row, the middle number 31 (index 7) is found in 1 comparison. The edge numbers 3 and 70 each take 4 (indices 7, 3, 1, 0 and 7, 11, 13, 14), which is the worst case. Students would learn that every position is found equally fast.",
+        "voorstel": "Allebei 4. Bij lineair zoeken kost 3 maar 1 vergelijking en 70 er 15. Bij binair zoeken kosten beide randen er 4: dat is het ergste geval voor deze rij. Het getal precies in het midden (31) vind je al in 1 keer."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running the default row shows that 31, the middle number, is found in 1 comparison, while 3 (indices 7, 3, 1, 0) and 70 (indices 7, 11, 13, 14) each take 4, the worst case. The claim that an edge number is found as fast as a middle number is therefore false.",
+        "voorstel": "Allebei 4. Lineair zoeken heeft voor 3 maar 1 vergelijking nodig en voor 70 wel 15. Binair zoeken heeft voor beide randen 4 vergelijkingen nodig: dat is het ergste geval bij deze rij. Het middelste getal (31) vind je al in 1 keer.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "10. Na 10 keer halveren blijft er van 1000 nog maar één over.",
+        "uitleg": "One element is left after 9 halvings, not 10: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1. The 10 comparisons are those 9 halvings plus the last look, so this teaches exactly the off-by-one error the answer key warns about. The 8 billion answer (\"hoe vaak je kunt halveren tot er één over is\") also omits the +1: that is 32 halvings, but 33 comparisons.",
+        "voorstel": "Bij 1000: \"10. Na 9 keer halveren is er nog één over, en ook dat getal moet je bekijken.\" Bij 8 miljard: \"33. ... Je telt dus hoe vaak je kunt halveren tot er één over is, plus 1 voor dat laatste getal, en niet hoeveel elementen er zijn.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Halving 1000 with rounding down leaves one element after 9 halvings, and the 10th comparison is the look at that last element. For 8 billion it takes 32 halvings but 33 comparisons, so both answers drop the +1 that the worksheet and answer key stress.",
+        "voorstel": "Bij 1000: \"10. Na 9 keer halveren is er nog maar één over, en ook dat getal moet je nog bekijken.\" Bij 8 miljard: \"33. Elke vergelijking halveert wat er over is. Je telt dus hoe vaak je kunt halveren tot er één over is, plus 1 voor dat laatste getal, en niet hoeveel elementen er zijn.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Typ de code daarna over en controleer.",
+        "uitleg": "Exercise 4 is planned as in-class work for both havo and vwo, and 4a requires a computer with Python. The lesson plan only provides computers for other exercises (\"Computers met Python voor opdracht 5 en 7\"), and exercise 5 is made homework precisely because it needs a computer. Students would get stuck at this step in class.",
+        "voorstel": "Schrijf je voorspelling op. Controleer haar thuis (of later) door de code over te typen en uit te voeren."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Worksheet 4a tells students to type and run the code, and the lesson plan and slide 15 schedule exercise 4 in class. The materials list only provides computers for exercises 5 and 7, and exercise 5 is made homework because it needs a computer.",
+        "voorstel": "**a.** Wat printen deze drie regels? Schrijf eerst je voorspelling op. Heb je een computer, typ de code dan over en controleer. Anders doe je dat thuis.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "elke zoekfunctie in een app, database of zoekmachine gebruikt dit idee.",
+        "uitleg": "This is not true. Many search functions do not use halving: Ctrl+F or searching part of a name scans the text, and databases scan linearly when there is no index or use hash indexes. If the teacher says this aloud, students learn that all searching is binary search.",
+        "voorstel": "Waarom dit ertoe doet: veel programma's en databases gebruiken dit idee om snel te zoeken in gesorteerde gegevens."
+      },
+      "tweede": null
+    }
+  ]
+}

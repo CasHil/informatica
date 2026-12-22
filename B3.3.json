@@ -1,0 +1,56 @@
+{
+  "les": "B3.3",
+  "map": "lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Voor die tweede regel heb je een derde toestand nodig: de begintoestand krijgt dan geen ring.",
+        "uitleg": "This is false: 'ends in a' needs only two states. Take 'niet a' (start, no ring) and 'a' (ring), with a always going to 'a' and b always going to 'niet a'. The empty word stays in 'niet a' and is rejected, 'ba' is accepted and 'ab' is rejected. A third state is only one option if you keep the states 'niet b' and 'b'. A student with the correct two-state automaton could be marked wrong.",
+        "voorstel": "Voor die tweede regel moet de begintoestand zonder ring zijn. Dat kan met twee toestanden: niet a (begintoestand, geen ring) en a (ring); a brengt je altijd naar a, b altijd naar niet a. (De toestand niet b splitsen in drie toestanden mag ook, maar hoeft niet.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran the two-state automaton (start 'niet a' without ring, state 'a' with ring) on all 8191 words up to length 12, and it accepted exactly the words ending in a. So the claim that a third state is needed is false; three states are only needed if you keep the original 'niet b' and 'b' states and split off a separate start state.",
+        "voorstel": "Voor die tweede regel mag de begintoestand geen ring hebben. Dat kan al met twee toestanden: niet a (begintoestand, geen ring) en a (ring). Bij a ga je altijd naar a, bij b altijd naar niet a.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "lesplan.md",
+        "citaat": "De oplossing is een derde toestand: de begintoestand zonder ring, zodat het lege woord wordt afgewezen.",
+        "uitleg": "A third state is not necessary. A two-state automaton recognises exactly the words ending in a: start state 'niet a' without ring, state 'a' with ring, a goes to 'a' and b goes to 'niet a'. The empty word is then rejected. The teacher would pass this misconception on to the class.",
+        "voorstel": "De oplossing: de begintoestand mag geen ring hebben. Dat kan met twee toestanden, niet a (begin, geen ring) en a (ring): a brengt je altijd naar a, b altijd naar niet a."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The lesson plan presents a third state as the solution, but a two-state automaton (start 'niet a' without ring, 'a' with ring) matched 'ends in a' on all 8191 words up to length 12, including rejecting the empty word. Nothing nearby limits the claim to extending the given drawing, so the teacher would pass it on to the class.",
+        "voorstel": "Met de ring om niet b wordt ook het lege woord geaccepteerd, dus de regel klopt niet precies. De oplossing: de begintoestand mag geen ring hebben. Dat kan al met twee toestanden: niet a (begintoestand, geen ring) en a (ring). Bij a ga je altijd naar a, bij b altijd naar niet a.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Moment 2b, ja: de leerling denkt dat de begintoestand nooit een eindtoestand is, of dat een leeg woord altijd wordt afgewezen of altijd geaccepteerd.",
+        "uitleg": "The correct answer to 2b (ring on 'oneven', is the empty word accepted?) is 'nee'. A student who believes the start state is never accepting, or that the empty word is always rejected, would answer 'nee', not 'ja'. Those beliefs therefore can't explain the wrong answer.",
+        "voorstel": "Moment 2b, ja: de leerling denkt dat een leeg woord altijd wordt geaccepteerd (of dat de begintoestand altijd een eindtoestand is), of kijkt nog naar de oude ring om even."
+      },
+      "tweede": null
+    }
+  ]
+}

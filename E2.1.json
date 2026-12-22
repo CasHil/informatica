@@ -1,0 +1,56 @@
+{
+  "les": "E2.1",
+  "map": "lessen/E-architectuur/E2-security/E2.1-wat-kan-er-misgaan",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Bij overbelasting sturen veel computers tegelijk nepverkeer naar één server.",
+        "uitleg": "The worksheet defines overbelasting as requiring fake traffic (the table also says \"overbelasting door nepverkeer\"). Elsewhere the lesson says it can happen without an attacker: slides.md has \"Overbelasting kan ook door drukte die niemand bedoeld heeft\", and lesplan.md says the same. The model answer for 4a labels a rush of real ticket buyers as \"overbelasting\". Case 6 (\"te veel bezoekers tegelijk\") has no fake traffic either. A student following the worksheet would conclude these are not overbelasting.",
+        "voorstel": "Bij overbelasting komt er meer verkeer dan een server of netwerk aankan. Dat kan door gewone drukte, of expres: bij een DDoS-aanval sturen veel computers tegelijk nepverkeer. (Zet in de tabel: \"overbelasting (bijvoorbeeld een DDoS-aanval)\".)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet table and the sentence below it tie overbelasting to fake traffic, while the slide 11 notes and lesplan.md say it can also happen without an attacker. The model answers label a rush of real ticket buyers (4a) and a clogged festival network (case I, \"geen aanvaller nodig\") as overload or unavailability, and students only get the narrower definition on paper.",
+        "voorstel": "Werkblad, onder de tabel: \"Bij overbelasting komt er meer verkeer dan een server of netwerk aankan. Dat kan door gewone drukte, maar ook expres: bij een DDoS-aanval sturen veel computers tegelijk nepverkeer.\" Werkblad, tabelrij: \"overbelasting (door drukte, of expres met een DDoS-aanval)\". Slide 11: \"Overbelasting door drukte of een DDoS-aanval: logische laag\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "components/Gevallen.vue",
+        "citaat": "{ tekst: 'Een vreemde steekt een eigen stick in de kassa', eig: 1, laag: 2, volg: 6, leeg: true },",
+        "uitleg": "This card is shown as the example for integriteit on the fysieke laag, but its text says nothing was changed. A stick in a till could just as well copy data (vertrouwelijkheid) or block the till (beschikbaarheid). The lesson tells students to decide integriteit by asking whether something changed, so they cannot derive the intended answer from this card. The same text is quoted in verkennen.json.",
+        "voorstel": "Een vreemde stick in de kassa wijzigt de prijzen (pas ook de tekst in verkennen.json aan)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The card is the filled-in example for integriteit on the fysieke laag (eig 1, laag 2), but \"Een vreemde steekt een eigen stick in de kassa\" describes no change to any data. Neither the slide notes nor verkennen.json explains it, so students cannot tell why it is not vertrouwelijkheid or beschikbaarheid.",
+        "voorstel": "Kaartje in Gevallen.vue: \"Een vreemde stick in de kassa verandert de prijzen\". Pas in verkennen.json (antwoord bij de derde vraag en het laatste onderschrift) de tekst aan naar: \"een vreemde stick in de kassa die de prijzen verandert\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| toepassingslaag | een fout in de site laat iemand het kaartje van een ander afdrukken | vertrouwelijkheid of integriteit | misbruik van een fout |",
+        "uitleg": "Printing someone else's ticket changes no data, so by the lesson's definition (\"gegevens kloppen en blijven heel\") integriteit is not affected. The same answer key marks integriteit as a mistake for read-only access in the exit ticket: \"er is niets veranderd\".",
+        "voorstel": "| toepassingslaag | een fout in de site laat iemand het kaartje van een ander afdrukken | vertrouwelijkheid | misbruik van een fout |"
+      },
+      "tweede": null
+    }
+  ]
+}

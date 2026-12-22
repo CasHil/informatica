@@ -1,0 +1,81 @@
+{
+  "les": "B1.8",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Elke lijst met alleen getallen van 100 of hoger faalt. De fout zit in de startwaarde.",
+        "uitleg": "A list containing 100 does not fail. For [100] or [100, 150], `kleinste` starts at 100, no number is smaller, and the function returns 100, which is the correct minimum. It only fails when all numbers are greater than 100. A student's wrong counterexample [100] could be accepted.",
+        "voorstel": "Elke lijst met alleen getallen groter dan 100 faalt. De fout zit in de startwaarde."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running `kleinste_getal` shows that [100], [100, 100] and [100, 150] return 100, which is the correct minimum, so they do not fail. [101], [250] and [150, 101] return 100 and are wrong, so the function fails only when every number is greater than 100. A teacher following the answer key could accept [100] as a counterexample.",
+        "voorstel": "Elke lijst met alleen getallen groter dan 100 faalt. De fout zit in de startwaarde.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Elke lijst waarvan het kleinste getal achteraan staat, faalt (behalve een lijst van één getal).",
+        "uitleg": "This is false when the smallest value also occurs earlier. For [1, 5, 1] the smallest number is at the end, but the required answer is the first index, 0. The loop `range(1, 2)` leaves `plek = 0`, so the output is correct.",
+        "voorstel": "Elke lijst waarin het kleinste getal alleen achteraan staat, faalt (behalve een lijst van één getal)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Na vier rondes blijft er niets over en geeft het −1 terug.",
+        "uitleg": "On the right side [35, 9, 21, 42, 4, 27, 13], searching 27 takes three rounds: midden 3 (42) gives hoog = 2, midden 1 (9) gives laag = 2, midden 2 (21) gives laag = 3. Then laag > hoog. The fourth click only shows that nothing is left; it is not a fourth round.",
+        "voorstel": "Na drie rondes blijft er niets over en geeft het −1 terug."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Eén. Drie: leest de `if` niet. Twee: telt de gelijke 3 mee.",
+        "uitleg": "A student who also counts equal values (reads `<` as `<=`) counts all of 3, 1 and 3 and answers three, not two, because the loop skips no element. Two only results from counting exactly one of the two 3s. The same diagnosis is in the notes of slide 2 in slides.md (\"Wie twee zegt, telt de gelijke 3 mee\").",
+        "voorstel": "Eén. Drie: leest de `if` niet, of telt de gelijke getallen mee. (Pas ook de notitie bij slide 2 aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "munten.py",
+        "citaat": "# Hulpfunctie voor werkblad B1.8, opdracht 5d (vwo).",
+        "uitleg": "The worksheet uses munten.py in opdracht 5f, and the lesson plan also says 5f. Opdracht 5d asks the student to explain why their invariant stays true.",
+        "voorstel": "# Hulpfunctie voor werkblad B1.8, opdracht 5f (vwo)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/ZwarteDoos.vue",
+        "citaat": "const geslaagd = computed(() => rijen.value.filter(r => r.klopt).length)",
+        "uitleg": "`rijen` is cut to the last 7 tests (`.slice(0, 7)`), so \"Geslaagd\" never goes above 7, even after more passing tests. Once a failing test is followed by 7 newer ones, \"Het programma klopt niet.\" also disappears.",
+        "voorstel": "Keep the number of passed tests and a 'failed at least once' flag in separate refs that are updated in `test()` and reset in `opnieuw()`."
+      },
+      "tweede": null
+    }
+  ]
+}

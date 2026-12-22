@@ -1,0 +1,94 @@
+{
+  "les": "C1.1",
+  "map": "lessen/C-informatie/C1-doelstellingen/C1.1-gegevens-informatie-en-doelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| 4. Het gemiddelde van de toets is 5,8. Dat is een onvoldoende. | | | |",
+        "uitleg": "In the Dutch grading system a 5,5 or higher is a voldoende, so an average of 5,8 is not an onvoldoende. Students are likely to object in class that the sentence is false, which distracts from the gegevens/informatie question.",
+        "voorstel": "4. Het gemiddelde van de toets is 4,8. Dat is een onvoldoende."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the Dutch system a score from 5,5 upward counts as voldoende, so calling an average of 5,8 an onvoldoende is false. Nothing in the lesson signals that this is intentional, and students are likely to object instead of judging gegevens versus informatie.",
+        "voorstel": "4. Het gemiddelde van de toets is 4,8. Dat is een onvoldoende.",
+        "bron": "https://nl.wikipedia.org/wiki/Schoolcijfer",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**Terugvinden**: je zoekt één rij op.",
+        "uitleg": "In opdracht 4a the key labels \"Welke fietsen staan er om 13:00?\" as terugvinden, but the answer is four rows (4, 9, 7 and 5), found by comparing the times in all rows. By the worksheet definitions (terugvinden = één rij; samenvatten = \"je telt of vergelijkt\"), a student can reasonably answer samenvatten and be marked wrong.",
+        "voorstel": "**Terugvinden**: je zoekt de rij of rijen op die je nodig hebt, zonder ze tot één uitkomst samen te nemen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet defines terugvinden as looking up one row and samenvatten as counting or comparing, but the answer to 4a is four rows (4, 9, 7, 5), found by comparing times. The key still requires terugvinden and nothing nearby explains why, so a student can reasonably answer samenvatten.",
+        "voorstel": "Werkblad: \"**Terugvinden**: je zoekt de rij of rijen op die je nodig hebt. Je telt ze niet bij elkaar en maakt er geen totaal van.\" Pas dia 9 hierop aan: \"Terugvinden: de juiste rijen pakken\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| vergelijken | samenvatten: twee gegevens worden één uitspraak (te koud) |",
+        "uitleg": "On slide 10 this exact comparison (17 against 20) is only the processing step, and the doel of the situation is besturen. In opdracht 5b, where \"geen\" is allowed, a student who follows the slide can reasonably write \"geen\" or \"besturen\" for vergelijken and be marked wrong.",
+        "voorstel": "| vergelijken | samenvatten: twee gegevens worden één uitspraak (te koud). Ook goed: \"geen\" of \"besturen\", met als uitleg dat vergelijken een stap is op weg naar besturen |"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "The key's \"samenvatten\" is defensible, because the worksheet says \"Samenvatten: je telt of vergelijkt\", so it is not wrong. However, slide 10 treats this same comparison as a processing step within besturen, and 5b allows \"geen\", so the key should also accept those answers when explained.",
+        "voorstel": "| vergelijken | samenvatten: twee gegevens worden één uitspraak (te koud). Ook goed, met uitleg: \"geen\" of \"besturen\", omdat vergelijken hier een tussenstap is om de verwarming te besturen (zoals op dia 10) |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| het energiebedrijf | Hoeveel gas gebruikt deze wijk per dag? | samenvatten |",
+        "uitleg": "Opdracht 5e asks for questions answered by the same measurements, and the thermostat's measurements are temperatures. Temperatures alone cannot tell how much gas a neighbourhood uses, so this model answer does not meet the exercise's own condition.",
+        "voorstel": "| het energiebedrijf | Hoe warm is het gemiddeld in de huizen in deze wijk? | samenvatten |"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 5e requires questions that the same measurements answer, and the thermostat in this exercise measures only temperature. Temperatures alone cannot show how much gas a neighbourhood uses, so the model answer breaks the exercise's own condition.",
+        "voorstel": "| het energiebedrijf | Hoe warm was het gisteren gemiddeld in de huizen in deze wijk? | samenvatten |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "> **De vier doelen.** Je verwerkt gegevens altijd met een doel.",
+        "uitleg": "The lesson plan says the names of the doelen must not come up during the discovery activity (\"Zeg tot slide 6 niets over doelen\"; step 0 excludes \"Namen van de doelen\"). The worksheet prints all four names and definitions directly under the opdracht 1 table, so students can copy them instead of finding their own verbs.",
+        "voorstel": "Put a page break between the opdracht 1 table and the \"De vier doelen\" box, so the box is not visible during opdracht 1."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "les": "S.1",
+  "map": "lessen/S-start/S-start/S.1-wat-is-informatica",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Leg uit waarom de computer altijd ooit klaar is, hoe de puzzel er ook uitziet.",
+        "uitleg": "This is false for puzzles with infinitely many states, for example one where a counter or a pile can keep growing: there is always a new state, so the four steps never finish. The procedure only terminates if the number of states is finite. The answer key repeats the overgeneralisation (\"maar het houdt altijd op\"), and its argument simply assumes finiteness (\"Er zijn maar eindig veel toestanden\"). Vwo students would learn that trying everything always terminates.",
+        "voorstel": "Werkblad: \"Leg uit waarom de computer bij deze puzzel, en bij elke puzzel met eindig veel toestanden, altijd ooit klaar is.\" Antwoordenblad: vervang \"maar het houdt altijd op\" door \"maar zolang het aantal eindig is, houdt het op; bij oneindig veel toestanden hoeft dat niet.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The four steps only stop when the number of reachable states is finite: in a puzzle where you can always add one more coin to a pile, every state yields a new one, so \"hoe de puzzel er ook uitziet\" is false. The answer key's argument for 4f assumes finiteness (\"Er zijn maar eindig veel toestanden\") and then generalises to \"maar het houdt altijd op\", and nothing nearby limits \"puzzel\" to finite ones.",
+        "voorstel": "Werkblad 4f, laatste zin: \"Leg uit waarom de computer bij deze puzzel, en bij elke puzzel met eindig veel toestanden, altijd ooit klaar is.\"\n\nAntwoordenblad 4f, vervang de laatste zin door: \"Bij een grotere puzzel kan het aantal toestanden heel groot worden, maar zolang het eindig is, is de computer ooit klaar. Bij een puzzel met oneindig veel toestanden hoeft dat niet.\"\n\nLesplan (tabel en differentiatie): lees \"waarom de werkwijze altijd stopt\" als \"waarom de werkwijze stopt bij eindig veel toestanden\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "*Vwo:* teken de kaart zelf op de achterkant van dit blad.",
+        "uitleg": "The havo frame printed directly above this line, on the same sheet, already shows the shape of the map and several states, including G_GB and GGB_, which are two of the three answers to 3a. So vwo students cannot draw the map without help (lesplan: \"in de les, zonder hulp\"), and 3a is largely given away for everyone.",
+        "voorstel": "Print the havo frame on a separate havo version or strip, so that it is not on the vwo sheet and is handed out only after 3a."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Alleen varen, of de wolf, de geit of de kool meenemen. Dat geeft vier nieuwe toestanden.",
+        "uitleg": "The question asks \"Welke vier toestanden ontstaan?\", but the answer lists only the four actions and no states, so a student working alone cannot check the states they wrote down.",
+        "voorstel": "Alleen varen geeft WGK | B, de wolf meenemen GK | BW, de geit meenemen WK | BG en de kool meenemen WG | BK."
+      },
+      "tweede": null
+    }
+  ]
+}

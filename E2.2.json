@@ -1,0 +1,105 @@
+{
+  "les": "E2.2",
+  "map": "lessen/E-architectuur/E2-security/E2.2-versleuteling",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Daarom is p groot: net als bij de Caesar-code is het aantal mogelijkheden het geheim.",
+        "uitleg": "The number of possibilities is not the secret. It is public, since everyone may know p or that Caesar has 25 keys. The secret is the chosen number or key. This contradicts the core message on slide 6, \"Het geheim is de sleutel, niet de methode\". A large number of possibilities only makes the secret impractical to find by trying.",
+        "voorstel": "Daarom is p groot: het geheim blijft het gekozen getal, en door het grote aantal mogelijkheden is dat niet door proberen te vinden (bij Caesar kan dat wel, met maar 25 sleutels)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Answer 4d says the number of possibilities is the secret, but p and the number of possible keys are public; only the chosen number or key is secret. This contradicts slide 6 (\"Het geheim is de sleutel, niet de methode\"), and nothing nearby corrects it.",
+        "voorstel": "Daarom is p groot: het geheim blijft het gekozen getal, en door het grote aantal mogelijkheden kun je dat niet vinden door te proberen. Bij de Caesar-code kan dat wel, want er zijn maar 25 sleutels.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 19, vwo, 2 minuten.** Daan en Yara spreken openlijk een getal af terwijl iemand meeluistert",
+        "uitleg": "Slide 19 (DhSpoor) shows Noor and Sam, with secrets 3 and 7 and shared key 14. Daan and Yara are the pair in worksheet opdracht 4, with secrets 8 and 5 and shared key 6. The lesson plan mixes the two: it names Daan and Yara but gives the slide's result of 14.",
+        "voorstel": "**Slide 19, vwo, 2 minuten.** Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 19 (DhSpoor) shows Noor and Sam with secrets 3 and 7 and shared key 14, which is also the result the lesson plan quotes. Daan and Yara appear in opdracht 4, with secrets 8 and 5 and shared key 6.",
+        "voorstel": "**Slide 19, vwo, 2 minuten.** Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "- Klaar? Opdracht 2d of 5",
+        "uitleg": "The lesson plan says \"Sneller klaar: opdracht 2d of 6\". Opdracht 5 needs a computer with Python and is planned as homework (\"Opdracht 5 vraagt een computer met Python (thuis)\"), while for this work time \"een computer is niet nodig\". Students who finish early would be sent to an exercise they can't do in class.",
+        "voorstel": "- Klaar? Opdracht 2d of 6"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide sends fast students to opdracht 5, which needs a computer with Python and is set as homework, while the lesson plan says no computer is needed during this work time. The lesson plan itself says \"Sneller klaar: opdracht 2d of 6\".",
+        "voorstel": "- Klaar? Opdracht 2d of 6",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Hij kent alleen 23, 5, 10 en 17, en kan 14 dus niet uitrekenen.",
+        "uitleg": "With p = 23 the eavesdropper can compute 14. Trying powers gives 5^3 mod 23 = 10, so the secret is 3, and then 17^3 mod 23 = 14. Worksheet opdracht 4c has students do exactly this, and the next question in this file says the secrets can be guessed. Not knowing the secrets does not by itself make the key safe. The \"kern\" line \"vindt de sleutel niet\" has the same problem.",
+        "voorstel": "Hij kent alleen 23, 5, 10 en 17. Om 14 uit te rekenen heeft hij een van de geheimen nodig; bij zulke kleine getallen vindt hij dat door te proberen, bij heel grote getallen niet. (Voeg ook aan de kern toe: ‘bij grote getallen’.)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running it shows that the only exponent from 1 to 22 with 5^x mod 23 = 10 is 3, and then 17^3 mod 23 = 14, so the eavesdropper can compute the key. Opdracht 4c has students do exactly this, and the \"kern\" line \"vindt de sleutel niet\" makes the same unconditional claim.",
+        "voorstel": "Antwoord: \"De geheimen 3 en 7. Hij kent alleen 23, 5, 10 en 17. Om 14 uit te rekenen heeft hij een van de geheimen nodig. Bij zulke kleine getallen vindt hij die door te proberen, bij heel grote getallen niet.\" Kern: \"Met openbare getallen en een eigen geheim rekenen twee mensen toch dezelfde sleutel uit. De meeluisteraar ziet alleen de openbare getallen; als die heel groot zijn, kan hij de sleutel niet vinden.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "3. (T2, doel 3) Onleesbare tekens en dat je met een server praat;",
+        "uitleg": "With HTTPS an eavesdropper also sees which server you talk to (its IP address, and usually the site's domain name). Only the content and the specific page path are hidden. A student who writes \"welke website je bezoekt\" is right, but the key does not allow for it and it could be confused with the listed error \"de pagina\".",
+        "voorstel": "Onleesbare tekens en dat je met een server praat (ook goed: met welke server of website; niet welke pagina of wat erin staat);"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Versleuteld betekent dat niemand ziet dat je communiceert | Moment 5, B |",
+        "uitleg": "Option B of moment 5 is \"De pagina die je opent\". Choosing it means the student thinks more is visible, which is the opposite of believing nobody sees that you communicate. No option in moment 5 detects this misconception.",
+        "voorstel": "In de kolom Herkennen: ‘Mondelinge vraag na moment 5: \"Kan hij zien dát je iets verstuurt?\" (Nee)’."
+      },
+      "tweede": null
+    }
+  ]
+}

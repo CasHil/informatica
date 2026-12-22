@@ -1,0 +1,75 @@
+{
+  "les": "E1.9",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/AppReis.vue",
+        "citaat": "'Het server-programma vraagt de database om het rooster. De database leest de schijf.',",
+        "uitleg": "The lesson teaches that a layer only talks to its neighbours (\"Op de telefoon vraagt elke laag alleen de laag eronder\"; \"Op de server gaat het precies zo\"). Step 8 highlights only ['s-app', 's-db', 's-schijf']: the database (toepassingslaag) reads the disk (fysiek) and skips the operating system, although Ontleedkaart gives the server's operating system the task 'netwerk en schijf'. Step 10, ['t-app', 't-touch'], also skips the operating system. The slide 4 note says \"Niets slaat een rij over\", so students see the very misconception the lesson warns about.",
+        "voorstel": "Voeg 's-os' toe aan stap 8 en 't-os' aan stap 10, met de zinnen \"Het server-programma vraagt de database om het rooster. De database vraagt het besturingssysteem om de schijf te lezen.\" en \"De app vraagt het besturingssysteem om het rooster op het scherm te zetten.\"; pas in verkennen.json ook het antwoord over stap 8 aan en het aantal beurten van het besturingssysteem (dan vier keer)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Step 8 highlights only s-app, s-db and s-schijf and says the database reads the disk, and step 10 highlights only t-app and t-touch; both skip the operating system. This contradicts \"Elke laag praat alleen met de laag direct erboven en eronder\", the slide 4 note \"Niets slaat een rij over\" and the Ontleedkaart, which gives the server's operating system the task \"netwerk en schijf\".",
+        "voorstel": "In AppReis.vue: stap 8 wordt ['s-app', 's-db', 's-os', 's-schijf'] met de zin \"Het server-programma vraagt de database om het rooster. De database leest de schijf via het besturingssysteem.\" Stap 10 wordt ['t-app', 't-os', 't-touch'] met de zin \"De app laat via het besturingssysteem het rooster op het scherm zien.\" In verkennen.json, antwoord over stap 8: \"Het server-programma, de database, het besturingssysteem en de schijf. Het programma vraagt het rooster aan de database, en die leest de schijf via het besturingssysteem.\" Antwoord over het aantal beurten: \"Vier keer: de tik doorgeven (stap 2), pakketjes maken (stap 4), het antwoord ontvangen (stap 9) en het rooster naar het scherm brengen (stap 10).\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De machinecode van de ene soort telefoon begrijpt de andere niet (E1.5).",
+        "uitleg": "Phones with different operating systems (Android and iPhone) generally use the same processor instruction set (ARM64), so machine code is not why an app must be rebuilt. The reason is that the app asks the operating system for services, and each operating system offers these differently. With this key, students learn a wrong cause, and the correct answer may not be accepted.",
+        "voorstel": "De app-maker moet de app aanpassen en opnieuw bouwen voor het andere besturingssysteem: de app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Android phones use arm64-v8a (see source) and iPhones also use arm64, so different machine code is not why an app must be rebuilt for another operating system. The main reason is that each operating system offers its own services and interfaces to apps; a different processor is at most an extra reason.",
+        "voorstel": "(I) De app-maker moet de app aanpassen en opnieuw bouwen voor het andere besturingssysteem, en soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde.",
+        "bron": "https://developer.android.com/ndk/guides/abis",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Verwacht: de tik gaat eerst omlaag (app, besturingssysteem, wifi-chip)",
+        "uitleg": "In the animation on this same slide, and in the card order F, C, H, the tap first goes UP on the phone: step 1 touchscreen (fysiek), step 2 operating system (logisch), step 3 app (toepassing). Only then does the request go down. A student who says the tap first goes up is right, but the expected answer and the statement slide (\"Eén tik gaat omlaag en weer omhoog\") say it starts by going down.",
+        "voorstel": "Verwacht: de tik gaat eerst omhoog (scherm, besturingssysteem, app), dan gaat het verzoek omlaag (app, besturingssysteem, wifi-chip), over het netwerk, op de server omhoog en weer omlaag, en het antwoord gaat dezelfde weg terug."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In AppReis the tap first goes up on the phone (step 1 touchscreen, step 2 operating system, step 3 app), matching card order F, C, H, and only then does the request go down. The slide 4 note instead expects \"omlaag (app, besturingssysteem, wifi-chip)\" first, and the statement slide and lesson plan summary also leave out this first upward part.",
+        "voorstel": "Notitie bij slide 4: \"Verwacht: de tik gaat eerst omhoog (scherm, besturingssysteem, app), dan gaat het verzoek omlaag (app, besturingssysteem, wifi-chip), over het netwerk, op de server omhoog en weer omlaag, en het antwoord gaat dezelfde weg terug.\" Statementslide: \"Eén tik gaat <Marker>omhoog</Marker> en omlaag door de lagen\". Lesplan, slide 5: \"omhoog naar de app, omlaag, over het netwerk, omhoog en omlaag op de server, en terug.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Na klik 3 vraag ik al: \"Wat valt op aan de kleuren? Welke rij komt steeds terug?\"",
+        "uitleg": "After click 3 the AppReis animation has highlighted t-touch, t-os and t-app: each of the three rows exactly once. No row has come back yet, so the question has no answer. The first return is at click 4 (operating system again). The lesson plan has the same instruction (\"Vraag na klik 3\").",
+        "voorstel": "Na klik 4 vraag ik al: \"Wat valt op aan de kleuren? Welke rij komt terug?\" (pas ook \"Vraag na klik 3\" in het lesplan aan)."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "les": "C5.5",
+  "map": "lessen/C-informatie/C5-gestructureerde-data/C5.5-practicum-van-vraag-naar-query",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie B of D kiest, groepeert op iets wat voor elke klant anders is: dan krijg je één rij per klant en staat er overal 1.",
+        "uitleg": "This is false for option B (klanten.voornaam). First names are not unique: there are 20 names for 60 customers, each used three times, as antwoorden.md 4.2 also says. GROUP BY klanten.voornaam gives 20 rows with a count of 3, not one row per customer with 1. Only option D (klant_id) behaves as described.",
+        "voorstel": "Wie D kiest, groepeert op iets wat voor elke klant anders is: dan krijg je één rij per klant en staat er overal 1. Wie B kiest, groepeert op voornaam: dan krijg je één rij per voornaam (20 rijen met overal 3), niet per woonplaats."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "B of D: groepeert op iets wat per klant anders is, dus overal 1.",
+        "uitleg": "Option B is klanten.voornaam, which is not unique per customer: each of the 20 first names occurs three times. Grouping on it gives 20 rows with a count of 3, not 1.",
+        "voorstel": "B: groepeert op voornaam, dus 20 rijen met overal 3 (elke voornaam komt drie keer voor). D: groepeert op klant_id, dus 60 rijen met overal 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Verbinding:** op slide 4 hoort bij elke opvatting een ander doel uit C1.1.",
+        "uitleg": "The lesson defines 'doel' as terugvinden or samenvatten (from C1). All three interpretations on slide 4 (count tickets, sum revenue, average stars) are samenvatten, so they cannot have three different C1.1 goals. They differ only in who uses the answer and for what. The slide 4 notes make the same claim ('Dat zijn drie doelen (C1)'), which could lead students to give e.g. 'prijsverhoging' as the C1 goal.",
+        "voorstel": "**Verbinding:** op slide 4 hoort bij elke opvatting een andere gebruiker of beslissing; het doel uit C1.1 is bij alle drie samenvatten. (Pas ook de notitie bij slide 4 aan: 'Dat zijn drie verschillende toepassingen, alle drie samenvatten (C1).')"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Controle: `SELECT COUNT(*) FROM films` is 13, de JOIN geeft er 12.",
+        "uitleg": "An inner JOIN of films and voorstellingen returns 56 rows (one per screening), not 12. Only the number of distinct films in that result is 12, so a student running this check as written would get 56.",
+        "voorstel": "Controle: `SELECT COUNT(*) FROM films` is 13; `SELECT COUNT(DISTINCT films.film_id) FROM films JOIN voorstellingen ON voorstellingen.film_id = films.film_id` geeft 12."
+      },
+      "tweede": null
+    }
+  ]
+}

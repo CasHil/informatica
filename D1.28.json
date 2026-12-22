@@ -1,0 +1,81 @@
+{
+  "les": "D1.28",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.28-recursie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "en de `return` vergeten voor de recursieve aanroep (dan komt er `None` terug).",
+        "uitleg": "For the worksheet tests this mistake crashes instead of returning None. Without `return`, `macht(2, 1)` computes `2 * macht(2, 0)`, discards it and returns None. `macht(2, 2)` then evaluates `2 * None`, which raises `TypeError: unsupported operand type(s) for *: 'int' and 'NoneType'`. So `macht(2, 10)` and `macht(3, 4)` give a TypeError. Only n = 1 returns None.",
+        "voorstel": "en de `return` vergeten voor de recursieve aanroep (dan geeft `macht(2, 10)` een `TypeError`, omdat er met `None` wordt vermenigvuldigd; alleen bij n is 1 komt er `None` terug)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran `macht` without the `return` before `grondtal * macht(...)`: `macht(2, 10)`, `macht(3, 4)` and `macht(2, 2)` raise `TypeError`, not return `None`. Only n = 1 returns `None`, and `macht(5, 0)` still gives 1, so a teacher relying on the answer key would expect different behaviour from what students see.",
+        "voorstel": "en de `return` vergeten voor de recursieve aanroep (dan geven `macht(2, 10)` en `macht(3, 4)` een `TypeError`, omdat er met `None` wordt vermenigvuldigd; alleen bij n is 1 komt er `None` terug).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "`type()` (D1.3, alleen in opdracht 5)",
+        "uitleg": "`type()` is not used in opdracht 5 (`macht` and `blokjes_lus`). It is used in opdracht 6c of the worksheet: \"Met `type(ding) == list` vraag je of iets een lijst is.\"",
+        "voorstel": "`type()` (D1.3, alleen in opdracht 6)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Na klik 6: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.",
+        "uitleg": "After click 6 the frames are n = 3, 2 and 1, and only two of them are waiting (n = 3 and n = 2). The frame with n = 1 is the base case, like the student with sheet 1, who answered at once without waiting.",
+        "voorstel": "Na klik 6: drie kaders, drie vakjes n. Dat zijn de leerlingen uit het spel: twee wachten, de bovenste weet het antwoord meteen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De regels rechts zijn de vier leerlingen van net. Straks zijn het kaders.",
+        "uitleg": "This slide uses `<Trap :hoogte=\"5\" />`, which builds five lines on the right, `blokjes(5)` down to `blokjes(1)`. The game had only four students (4, 3, 2, 1), and the same note says \"nu in beeld voor hoogte 5\".",
+        "voorstel": "De regels rechts doen wat de leerlingen van net deden, nu met vijf in plaats van vier. Straks zijn het kaders."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 3, 5 en 8 zijn animaties.",
+        "uitleg": "Slide 3 shows `<Trap :hoogte=\"4\" kaal ... />`, which does not animate: in Trap.vue the step is fixed at 0 when `kaal` is set, and the component comment says \"alleen de trap, zonder regels (staat stil)\".",
+        "voorstel": "Slide 5 en 8 zijn animaties."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/OneindigeRecursie.vue",
+        "citaat": "if (metBasis.value) return s === 0 ? 7 : s <= 3 ? 5 : s === 4 ? 2 : s === 5 ? 3 : 5",
+        "uitleg": "With a base case, step 8 highlights line 5 (`aftellen(n - 1)`), although the text says the last frame (n = 3) disappears, the stack is empty and the program is finished. Execution is then back at line 7, `aftellen(3)`.",
+        "voorstel": "Add a case so that step 8 highlights line 7: `if (metBasis.value) return s === 0 || s === 8 ? 7 : s <= 3 ? 5 : s === 4 ? 2 : s === 5 ? 3 : 5`."
+      },
+      "tweede": null
+    }
+  ]
+}

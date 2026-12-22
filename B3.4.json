@@ -1,0 +1,56 @@
+{
+  "les": "B3.4",
+  "map": "lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/TabelCode.vue",
+        "citaat": ".tc-rij { color: #5F5D84; transition: color 0.3s ease, background-color 0.3s ease; }",
+        "uitleg": "The dictionary rows, including `begin` and `eind`, are always rendered with their full content. Before their click they only get a slightly lighter colour (#5F5D84 on #F3EDDD), which is still clearly readable. On slide 13 the class can therefore read the q1 row off the screen during CONTROLE 4 (\"Iedereen schrijft hem op het wisbordje\"), and also the answers to worksheet 1a and 1b. On slide 7 the predictions are given away in the same way. It also contradicts the component comment (\"de bijbehorende regel van de dictionary verschijnt\") and verkennen.json for slide 13 (\"Rechts staat de dictionary nog leeg\").",
+        "voorstel": "Hide the content of rows that are not yet revealed (for example, show `\"q1\": {…},` or make the inner text `visibility: hidden` until the row has `is-aan`), and do the same for the values of `begin` and `eind`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In TabelCode.vue every row is rendered with its full text, and before its click the only difference is the colour #5F5D84 on #F3EDDD, a contrast of 5.3:1 (computed), which is easy to read. This gives away the predictions on slide 7 and the q1 row and `eind` on slide 13 (CONTROLE 4, worksheet 1a and 1b). The component comment says the row appears on click and verkennen.json says the dictionary is still empty on slide 13, although its slide 7 caption (\"nog vaag\") suggests faint text was meant there.",
+        "voorstel": "Voeg in components/TabelCode.vue na de regel `.tc-rij.is-aan { color: inherit; }` toe: `.tc-rij:not(.is-aan) { color: transparent; }`. Pas in verkennen.json het eerste onderschrift van 'Een automaat als dictionary' aan: 'rechts de code, nog zonder laatjes'.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "CONTROLE 3b (wisbordje): \"q1 heeft een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? Ja of nee.\"",
+        "uitleg": "This is asked on slide 12, where the table on screen is `\"q1\": {\"b\": \"q2\"}`. There q1 has no a-arrow at all, so the premise is false for the visible automaton, and a student who answers \"ja, q1 mist de pijl met a\" is reasoning correctly from the slide. The question seems to refer to the earlier 'eindigt op ab' automaton without saying so. The same question is in lesplan.md (moment 3b).",
+        "voorstel": "Bij de automaat 'eindigt op ab' (slide 7) heeft q1 een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? Ja of nee."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "CONTROLE 3b belongs to slide 12, whose visible table is `\"q1\": {\"b\": \"q2\"}`, so in that automaton q1 has no a-arrow at all. The question means the 'eindigt op ab' automaton but does not say so, and a student answering \"ja\" from the screen would be reasoning correctly; lesplan.md moment 3b has the same wording.",
+        "voorstel": "CONTROLE 3b (wisbordje): \"Denk terug aan de automaat 'eindigt op ab' van slide 7: daar heeft q1 een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? Ja of nee.\" In lesplan.md, moment 3b: \"In de automaat 'eindigt op ab' (slide 7) heeft q1 een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? (ja of nee)\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"q1, q2, q1, q1 en q2. Het woord is op in q2, een eindtoestand, dus het wordt geaccepteerd.\"",
+        "uitleg": "The question is which states you visit for abaab. This answer leaves out the start state q0, while the slide 4 notes and lesplan.md give \"q0, q1, q2, q1, q1, q2\" for the same word. A student who correctly includes q0 would think the answer is wrong.",
+        "voorstel": "q0, q1, q2, q1, q1 en q2. Het woord is op in q2, een eindtoestand, dus het wordt geaccepteerd."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "les": "F1.3",
+  "map": "lessen/F-interactie/F1-usability/F1.3-interface-beoordelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "De school heeft tijd voor drie verbeteringen aan Pauzehap. Dit zijn de acht problemen die de klas vond.",
+        "uitleg": "The table under this line prints all eight problems on the handout every student gets at the start. Opdracht 1 asks them to find the problems themselves (\"Overleg nog niet\"), and slide 5 relies on nobody having found all eight. Students can read the answers further down their own sheet, and use them for opdracht 1 and 2.",
+        "voorstel": "Move opdracht 5 with its table to a separate sheet that is handed out as homework, after the lesson's discovery phase."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The opdracht 5 table in werkblad.md lists all eight problems, on the one handout that also holds the screen plate used for opdracht 1. The only page break comes before the vuistregelkaart, and no note says to hold back or fold away opdracht 5. Students can therefore read the answers during the solo search, which undercuts slide 5's point that one evaluator misses a lot.",
+        "voorstel": "Zet opdracht 5 (met de tabel) op een apart blad dat vwo-leerlingen pas na slide 5 krijgen, bijvoorbeeld bij het zelfstandig werken. Voeg in het lesplan bij Materiaal toe: \"Opdracht 5 staat op een apart blad. Deel het pas uit na slide 5, anders zien de leerlingen de acht problemen al bij opdracht 1.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Iedereen levert het werkblad in, ook als het niet af is, met op de rand wat thuis nog moet.",
+        "uitleg": "The homework is on this same worksheet: havo completes opdracht 2 up to five problems, and vwo does opdracht 5, whose task and table are only on the sheet. Students who hand it in at the door cannot do that homework. The slide 18 notes also say both \"Werkblad inleveren: ook wat niet af is\" and \"Wie niet af is, levert het volgende les in.\"",
+        "voorstel": "Wie klaar is, levert het werkblad nu in. Wie nog huiswerk heeft (havo: opdracht 2 afmaken, vwo: opdracht 5), neemt het mee en levert het de volgende les in. Pas slide 17/18, de notities en het lesplan hierop aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 16, its notes and the lesplan set homework on the worksheet (havo finishes opdracht 2, vwo does opdracht 5, which exists only there). Yet slide 18 and the lesplan have everyone hand the sheet in at the door, while the slide 18 notes also say unfinished work is handed in next lesson.",
+        "voorstel": "Slide 18: \"Klaar? Lever je werkblad in bij de deur. Nog huiswerk? Neem het mee en lever het de volgende les in.\" Notities en lesplan: \"Wie klaar is, levert het werkblad nu in. Wie nog huiswerk heeft (havo: opdracht 2 afmaken, vwo: opdracht 5), neemt het werkblad mee en levert het de volgende les in.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Regel 4 en regel 7 zijn niet overtreden:",
+        "uitleg": "The teacher is told to say that rule 4 is not violated (the lesplan says the same). The answer key, however, accepts a real rule 4 violation: \"Betaal staat bovenaan het scherm terwijl Verder op de andere schermen onderaan staat (regel 4). Tel zo'n probleem mee\". A student who found this would hear in class that it is not a violation.",
+        "voorstel": "Bij regel 4 en regel 7 zit geen van de acht bedoelde problemen (vind je er toch een, bijvoorbeeld de plek van Betaal, dan mag dat als je het uitlegt)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**a.** Kies uit opdracht 1 minstens drie problemen; op vwo minstens vier.",
+        "uitleg": "Opdracht 1 is done alone before the reveal, and the answer key says finding two or three problems is the usual range. Such a student cannot pick three (havo) or four (vwo) problems from opdracht 1.",
+        "voorstel": "**a.** Kies minstens drie problemen (op vwo minstens vier), uit opdracht 1 of uit de problemen die de klas samen vond."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Welke twee problemen gaan over iets wat je niet snapt of moet onthouden?",
+        "uitleg": "The answer names only problems 2 and 7, but problem 6 (\"Fout E-12\") is also something you don't understand. Problem 3 also qualifies: its own caption says \"met woorden die niemand begrijpt\". A student answering 6 or 3 would think they are wrong.",
+        "voorstel": "Welke problemen horen bij regel 2 (Spreek de taal van de gebruiker) en regel 6 (Laat herkennen, niet onthouden)?"
+      },
+      "tweede": null
+    }
+  ]
+}

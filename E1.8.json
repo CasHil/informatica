@@ -1,0 +1,89 @@
+{
+  "les": "E1.8",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.8-het-web-client-server-http",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "components/Waterval.vue",
+        "citaat": "'Alles is binnen. Nu pas tekent de browser de pagina. Eén pagina, vier verzoeken.',",
+        "uitleg": "Browsers do not wait for every file before drawing the page. They render progressively: text usually appears while images such as foto.jpg are still loading (they typically wait only for things like the stylesheet). Students would learn the wrong model, and a live demo or their own experience contradicts it. The same claim is in the slide 14 notes (\"Pas als alles binnen is, tekent hij de pagina\"), in lesplan.md (\"Pas als alles binnen is, teken ik de pagina\"), in verkennen.json (\"Pas als alles binnen is, dus aan het eind van de langste balk\") and in the row label \"Pagina getoond\".",
+        "voorstel": "Alles is binnen: nu is de pagina compleet. (De browser tekent de tekst vaak al eerder; plaatjes verschijnen zodra ze binnen zijn.) Eén pagina, vier verzoeken. Rename the row to \"Pagina compleet\" and adjust the slide notes, lesplan.md and verkennen.json to match."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Browsers do not wait for every file before drawing: by default CSS and scripts in the head can block rendering, but images such as logo.png and foto.jpg do not, and web.dev lists images outside the critical rendering path. The lesson states the opposite in the component, the slide 14 notes, lesplan.md and verkennen.json, and nothing nearby corrects it.",
+        "voorstel": "Waterval.vue (zin bij klik 4): 'Alles is binnen: de pagina is compleet. De browser tekent vaak al eerder; plaatjes verschijnen zodra ze binnen zijn. Eén pagina, vier verzoeken.' Rijlabel: 'Pagina compleet'. slides.md (notitie slide 14): \"Klik 4: \"Nu is alles binnen en is de pagina compleet. De browser hoeft niet op de plaatjes te wachten om al iets te tekenen. Eén pagina, vier verzoeken.\"\" lesplan.md (klik 4): 'Nu is alles binnen en is de pagina compleet. Tekst zie je vaak al eerder, plaatjes komen erbij. Eén pagina, vier verzoeken.' verkennen.json, vraag: 'Wanneer is de pagina compleet?' Antwoord: 'Als alles binnen is, dus aan het eind van de langste balk: foto.jpg. De browser begint vaak al eerder met tekenen; een plaatje verschijnt zodra het binnen is.'",
+        "bron": "https://web.dev/learn/performance/understanding-the-critical-path",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/Waterval.vue",
+        "citaat": ".wv-rij:not(.is-aan) .wv-naam, .wv-rij:not(.is-aan) .wv-code { color: #5F5D84; font-weight: 400; }",
+        "uitleg": "Rows that are not yet revealed still show their full name and status code (only greyed, with a dashed bar), so every line is readable from click 0. The lesson plan and slide notes say \"Vanaf klik 3 voorspelt de klas de volgende regel\", but that line is already on screen, and after click 3 only \"Pagina getoond\" remains. The prediction task in verkennen.json (how many requests?) is given away too.",
+        "voorstel": "Hide the name and code of rows that are not yet revealed (for example opacity 0), and have the class predict before click 3 which requests follow."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The CSS for unrevealed rows only greys the name and code and dashes the bar, so all requests, their 200 codes and timings are readable from click 0. This gives away the next-line prediction in the slide 14 notes and lesplan.md, and the 'Voorspel eerst: hoeveel verzoeken' task in verkennen.json.",
+        "voorstel": "In Waterval.vue de drie regels met '.wv-rij:not(.is-aan)' vervangen door: .wv-rij:not(.is-aan) { visibility: hidden; } Laat de klas vóór klik 3 voorspellen, want bij klik 3 verschijnen de drie bestanden tegelijk. In slides.md: 'Vóór klik 3 laat ik de klas voorspellen welke verzoeken er nu komen.' In lesplan.md: 'Vóór klik 3 voorspelt de klas welke verzoeken er nu komen.' Pas in lesplan.md ook de zin 'en vanaf klik 3 voorspelt de klas de volgende regel' zo aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "example.com en example.nl zijn gereserveerd voor voorbeelden (RFC 2606, 1999).",
+        "uitleg": "RFC 2606 reserves only example.com, example.net and example.org as second-level example domains (plus the TLDs .test, .example, .invalid and .localhost). It does not cover example.nl.",
+        "voorstel": "example.com is gereserveerd voor voorbeelden (RFC 2606, 1999). example.nl gebruiken we hier ook als voorbeeld, maar die naam valt niet onder deze RFC."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/UrlDelen.vue",
+        "citaat": "'Het schema: met welke afspraak praat de browser? Bij https wordt het verkeer tussen browser en server versleuteld.',",
+        "uitleg": "The on-screen text at click 1 explains encryption, while the slide 9 notes say that this comes in E2.2 (\"nu is het alleen de afspraak. Daar ga ik nu niet verder op in\") and lesplan.md says \"HTTPS noem je alleen als naam van het schema. Versleuteling komt in E2.2.\"",
+        "voorstel": "Het schema: met welke afspraak praat de browser?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Elke rij is één verzoek; de balk laat zien hoe lang het duurt.",
+        "uitleg": "The animation has six rows: a DNS lookup, four HTTP requests and \"Pagina getoond\", which is not a request. The component itself says DNS is \"nog geen HTTP-verzoek\" and the answer is four requests, so a student who counts rows gets the wrong number.",
+        "voorstel": "Boven staat de DNS-opzoeking, onderaan het moment dat de pagina klaar is; elke rij met GET is één verzoek. De balk laat zien hoe lang iets duurt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "3. Laad de pagina opnieuw.",
+        "uitleg": "On a normal reload the browser may revalidate its cached copy, so the first request can show 304 (Not Modified) instead of 200. The lesson teaches that 3xx means \"kijk ergens anders\" (moved), so a student would conclude the page has moved, and the answer key only expects 200.",
+        "voorstel": "3. Zet in het tabblad Netwerk \"Cache uitschakelen\" (Disable cache) aan en laad de pagina opnieuw."
+      },
+      "tweede": null
+    }
+  ]
+}

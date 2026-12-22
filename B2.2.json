@@ -1,0 +1,135 @@
+{
+  "les": "B2.2",
+  "map": "lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "- A (foutmelding): denkt dat dictionary en lijst niet in één `print` kunnen. B (`Noor 4a`): telt vanaf 1. D (`4a Noor`): haalt de twee door elkaar.",
+        "uitleg": "The diagnosis for counting from 1 is on the wrong option. In `print(leerling[\"klas\"], rij[1])` the first value is always `4a`. A student who counts from 1 reads `rij[1]` as \"Noor\" and therefore picks D (`4a Noor`), not B. The teacher would misread the whiteboards.",
+        "voorstel": "B (`Noor 4a`): haalt de volgorde of de twee regels door elkaar. D (`4a Noor`): telt vanaf 1."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the code gives `4a 4a`. A student who counts from 1 reads `rij[1]` as \"Noor\" while `leerling[\"klas\"]` stays \"4a\", so they pick D (`4a Noor`), not B.",
+        "voorstel": "- A (foutmelding): denkt dat dictionary en lijst niet in één `print` kunnen. B (`Noor 4a`): haalt de volgorde of de twee waarden door elkaar. D (`4a Noor`): telt vanaf 1.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie B kiest, begint bij 1 te tellen of wisselt de volgorde van de print om. Wie D kiest, haalt de twee regels door elkaar.",
+        "uitleg": "Counting from 1 gives `rij[1]` = \"Noor\". `leerling[\"klas\"]` is still `4a`, so the output that student expects is `4a Noor` (option D), not `Noor 4a` (option B).",
+        "voorstel": "Wie B kiest, haalt de volgorde of de twee regels door elkaar. Wie D kiest, begint bij 1 te tellen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The speaker note on slide 2 has the same error: counting from 1 changes only the second value, giving `4a Noor` (option D). Option B cannot come from counting from 1 alone.",
+        "voorstel": "Wie B kiest, haalt de volgorde van de print of de twee waarden door elkaar. Wie D kiest, begint bij 1 te tellen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| de rapportcijfers van één leerling voor al zijn vakken | rij | veel waarden van hetzelfde soort (cijfers); het aantal verschilt per leerling en per vakkenpakket |",
+        "uitleg": "A student can reasonably answer \"record\". By the worksheet's third question (\"Heeft elke waarde een eigen betekenis die je wilt kunnen zien?\") each grade does have its own meaning, namely the subject, and for one pupil the set of subjects is fixed. The key does not allow for this, so a well-argued answer would be marked wrong.",
+        "voorstel": "Voeg toe: \"Record (veldnaam = vak) is ook goed als de leerling zegt dat je bij elk cijfer het vak wilt zien\", of verander het gegeven in \"alle cijfers van één leerling voor het vak wiskunde\"."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "For one pupil the set of subjects is fixed and each grade has its own meaning (the subject), so by the worksheet's second and third questions \"record\" with the subject as field name is defensible. The key accepts only \"rij\" and nothing nearby resolves this.",
+        "voorstel": "Maak het gegeven eenduidig, in werkblad en antwoorden: \"alle cijfers die één leerling dit jaar voor wiskunde haalt\". Reden in de antwoorden: \"veel waarden van hetzelfde soort (cijfers); er komt er na elke toets een bij\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "en een klasse zegt vooraf welke velden een leerling heeft, terwijl een dictionary elk veld kan krijgen",
+        "uitleg": "In Python an object of an ordinary class can also get any new attribute: `noor.kals = \"4b\"` raises no error and silently creates a new attribute, just like adding a key to a dictionary. The contrast teaches that a class prevents extra fields.",
+        "voorstel": "en in de klasse zie je op één plek welke velden elke leerling bij het aanmaken krijgt (Python laat je daarna nog wel nieuwe attributen toevoegen)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran `x.kals = \"4b\"` on an object of an ordinary class: no error, and the new attribute was added next to `klas`. The Python tutorial also says data attributes need not be declared, so a class does not stop extra fields.",
+        "voorstel": "De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en in de klasse zie je op één plek welke velden elke leerling bij het aanmaken krijgt (Python laat je daarna nog wel nieuwe attributen toevoegen). Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.",
+        "bron": "https://docs.python.org/3/tutorial/classes.html",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klaar? Maak opdracht 5c of 7.",
+        "uitleg": "The slide sends early finishers to opdracht 7 during class, and the worksheet says for it \"Je hebt een computer nodig.\" The lesson plan says \"Geen computers in de les. Opdracht 5c, 5d en 6 (vwo) en opdracht 7 kunnen thuis op de computer.\", and the cover-slide note only provides computers for home use.",
+        "voorstel": "Zet op de slide \"Klaar? Maak opdracht 5c (op papier).\" of laat in het lesplan weten dat er voor snelle leerlingen een computer klaarstaat voor opdracht 7."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 and its note send early finishers to opdracht 7 during class (\"met een computer\"), and the worksheet says opdracht 7 needs a computer. The lesson plan says there are no computers in the lesson and that opdracht 7 can be done at home.",
+        "voorstel": "Op slide 15: \"Klaar? Maak opdracht 5c (op papier).\" In de notitie: \"klaar (opdracht 5c, op papier)\". Pas in lesplan.md de regel onder 'Op de slide staat' op dezelfde manier aan; opdracht 7 blijft extra voor thuis.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Vwo opdracht 2 (3 minuten), 3 (2), 4 (3) en 5a en 5b (5).",
+        "uitleg": "The lesson plan table gives vwo \"in de les, 3 min.\" for 5a and 5b, not 5. It adds 2 minutes of instruction to reach 13 (3+2+3+3+2), whereas the speaker note reaches 13 with 3+2+3+5 and no instruction time.",
+        "voorstel": "Vwo opdracht 2 (3 minuten), 3 (2), 4 (3) en 5a en 5b (3), plus 2 minuten instructie."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/TupelDoos.vue",
+        "citaat": "<code v-if=\"stap === 3\" class=\"td-code\">temperaturen.append(22)</code>",
+        "uitleg": "At step 3 the screen shows `temperaturen = [18, 21, 19, 23, 20, 22]` followed by `temperaturen.append(22)`. Read as a program, that gives seven elements with 22 twice, while the slide text says the list is now six long.",
+        "voorstel": "Show the original list in the first code line (`temperaturen = [18, 21, 19, 23, 20]`) above `temperaturen.append(22)`, and keep the six cells as the result."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "bespreek situatie 4 en 5 van slide 14 na het zelfstandig werken",
+        "uitleg": "Situations 4 and 5 are check moment 4, and the same plan says \"Begin pas als moment 3 en 4 goed gingen\" before independent work. If they are moved to after independent work, that condition cannot be checked.",
+        "voorstel": "Vervang door een andere inkorting, bijvoorbeeld: \"doe situatie 2 en 3 klassikaal in plaats van in tweetallen\"."
+      },
+      "tweede": null
+    }
+  ]
+}

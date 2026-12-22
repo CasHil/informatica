@@ -1,0 +1,48 @@
+{
+  "les": "G1.5",
+  "map": "lessen/G-algoritmiek/G1-complexiteit/G1.5-goed-genoeg-heuristieken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Ruilt een leerling eerst het andere kruisende paar, dan komt er een andere tussenroute en een iets andere eindlengte uit.",
+        "uitleg": "The end length is not different. The other crossing pair is E–I and F–B, and swapping it first gives H,D,A,C,B,I,F,E,G (length 30.4). The only crossing left is then C–B with G–H. Swapping that gives H,D,A,C,G,E,F,I,B, which is exactly the key's final route of length 28.1. A teacher relying on this note could accept a wrong end length.",
+        "voorstel": "Ruilt een leerling eerst het andere kruisende paar (E–I en F–B), dan is de tussenroute H, D, A, C, B, I, F, E, G (30,4). Na de tweede ruil komt dezelfde eindroute uit: H, D, A, C, G, E, F, I, B (28,1)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran it: swapping E–I and F–B first gives H,D,A,C,B,I,F,E,G (30.43), where the only crossing left is C–B with G–H. Swapping that gives H,D,A,C,G,E,F,I,B (28.08), the same final route and length as in the key, so the note's claim of a slightly different end length is false.",
+        "voorstel": "Ruilt een leerling eerst het andere kruisende paar (E–I en F–B), dan is de tussenroute H, D, A, C, B, I, F, E, G (terug naar H), lengte 30,4. Na het weghalen van de kruising tussen C–B en G–H komt dezelfde eindroute uit: H, D, A, C, G, E, F, I, B (terug naar H), lengte 28,1.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik zeg: \"n keer n is polynomiaal (G1.1): haalbaar, ook bij een miljoen steden is het in uren klaar.\"",
+        "uitleg": "With the course's convention of 10⁹ steps per second, 10⁶ × 10⁶ = 10¹² steps takes 1000 seconds, which is about 17 minutes, not hours.",
+        "voorstel": "Ik zeg: \"n keer n is polynomiaal (G1.1): haalbaar, ook bij een miljoen steden is het in ongeveer een kwartier klaar.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Uitrekenen: hoeveel procent langer of korter",
+        "uitleg": "The lesson never calculates \"procent korter\". The lesson plan's goal 2 is \"hoeveel procent langer een route is dan de beste, of hoeveel procent van het beste een rugzak haalt\", and worksheet exercise 4 is built on exactly that distinction (\"van het beste of langer dan het beste\"). The slide could lead students to answer the rugzak question as \"20% korter\".",
+        "voorstel": "- Uitrekenen: procent langer, of procent van het beste"
+      },
+      "tweede": null
+    }
+  ]
+}

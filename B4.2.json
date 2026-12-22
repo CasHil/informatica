@@ -1,0 +1,29 @@
+{
+  "les": "B4.2",
+  "map": "lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Waarom dit ertoe doet: elke compiler en elke rekenmachine maakt zo'n boom van wat jij typt.",
+        "uitleg": "Not every calculator builds a parse tree. A simple four-function calculator evaluates each operation as it is typed, so 2 + 3 × 4 gives 20, the wrong answer discussed on slide 3. A student with such a calculator can disprove this claim in class.",
+        "voorstel": "Waarom dit ertoe doet: elke compiler, en ook een wetenschappelijke of grafische rekenmachine, ontleedt wat jij typt volgens zulke regels."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdracht 2).",
+        "uitleg": "For the same checkpoint (controle 4, slide 15), lesplan.md says \"Doe 5*6 op het bord\", and the slide 16 note also says 5*6. The slide 15 note gives 6+2*3 instead. That is the word students have to work out on their own in opdracht 2 right afterwards, so doing it together gives away the answers.",
+        "voorstel": "Minder dan 80% goed: nog één woord samen, bijvoorbeeld 5*6 (zie het lesplan)."
+      },
+      "tweede": null
+    }
+  ]
+}

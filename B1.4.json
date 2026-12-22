@@ -1,0 +1,29 @@
+{
+  "les": "B1.4",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Knip de acht kaartjes onderaan dit blad uit.",
+        "uitleg": "The worksheet tells students to cut out the cards themselves. lesplan.md says \"knip ze vooraf uit, want knippen in de les kost te veel tijd\", and the cover notes in slides.md say \"vooraf geknipt\" with one set per pair. Following the worksheet, students would start cutting during the 9-minute discovery phase.",
+        "voorstel": "Pak per tweetal een setje van acht kaartjes (ze staan ook onderaan dit blad)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij b: 200 000 halveren tot 1 gaat 18 keer",
+        "uitleg": "200 000 can be halved 17 times before reaching 1: 100000, 50000, 25000, 12500, 6250, 3125, 1562, 781, 390, 195, 97, 48, 24, 12, 6, 3, 1. The number 18 is the maximum number of comparisons (the 18 numbers in the sequence including 200 000), not the number of halvings. The answer of 18 comparisons itself is correct.",
+        "voorstel": "Bij b: hoogstens 18 vergelijkingen: 200 000, 100 000, 50 000, …, 3, 1 zijn 18 getallen (17 keer halveren; 2¹⁷ = 131 072 is kleiner dan 200 000, 2¹⁸ = 262 144 groter)."
+      },
+      "tweede": null
+    }
+  ]
+}

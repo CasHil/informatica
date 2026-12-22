@@ -1,0 +1,86 @@
+{
+  "les": "P.6",
+  "map": "lessen/P-eindproject/P-eindproject/P.6-bouwronde-2-verder-bouwen-en-testen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "<Keuze :opties=\"['8 van 10 trainingen', '5 van 10 trainingen', '0 van 0 trainingen', '10 van 10 trainingen']\" :goed=\"2\" />",
+        "uitleg": "10 van 10 is also a boundary case (randgeval): it is the maximum, where aanwezig equals trainingen. A student who picks D is right but is marked wrong. The notes even call it \"een rand van de schaal\" and reject it because nothing goes wrong there, and lesplan.md calls A, B and D \"gewone gevallen\". This teaches that an edge case is only one where the code fails.",
+        "voorstel": "Vervang '10 van 10 trainingen' door '7 van 10 trainingen' en pas de toelichting over D aan in de notitie en in lesplan.md."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "10 van 10 is the maximum of the valid range (aanwezig equals trainingen), and ISTQB defines a boundary value as a minimum or maximum value, so a student who picks D is right but marked wrong. The slide note itself calls D \"een rand van de schaal\" and rejects it only because nothing fails there, and the lesson plan calls A, B and D \"gewone gevallen\".",
+        "voorstel": "Slide 2: vervang '10 van 10 trainingen' door '7 van 10 trainingen' (C blijft goed). Notitie: \"Goed is C: het uiterste geval, een speler die nog niets heeft meegemaakt. Wie A, B of D kiest, ziet een randgeval als 'een andere invoer'. Dat zijn gewone gevallen.\" In lesplan.md kan \"A, B of D: gewone gevallen\" dan blijven staan.",
+        "bron": "https://glossary.istqb.org/en_US/term/boundary-value",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Alle: in het voorbeeld vier `assert`-regels, plus het scherm met de hand.",
+        "uitleg": "This answers opdracht 3, which is done before M2 and M3 are built. The same file says that after opdracht 1 tests.py holds only the first lines and Finn's test (\"de rest komt in opdracht 4\"), which is two asserts (Mila and Finn), as slide 7 also shows. Four is the count at the end of the lesson, so a student who correctly writes 2 could be marked wrong.",
+        "voorstel": "Alle tests die op dat moment in `tests.py` staan (in de code hierboven bij opdracht 3 twee: Mila en Finn; aan het eind van de les vier), plus het scherm met de hand."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The sentence answers the last step of opdracht 3, but the same file says tests.py then holds only the first lines and Finn's test (two asserts: Mila and Finn), with the rest added in opdracht 4. Four asserts is the count at the end of the lesson, so the key can lead a teacher to reject a correct answer.",
+        "voorstel": "**Hoeveel tests in de laatste stap?** Alle tests die op dat moment in `tests.py` staan (in het voorbeeld bij opdracht 3 die van Mila en Finn, en die van Joep als die uit P.5 erin staat; aan het eind van de les zijn het vier `assert`-regels), plus het scherm met de hand. Een reparatie kan een ander onderdeel raken: dit is het voorbeeld.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Na opdracht 1 staan alleen de eerste regels en de test van Finn erin",
+        "uitleg": "Finn's test as shown uses `finn = spelers[0]`, which needs `spelers = []` and `logica.voeg_toe(spelers, \"Finn\")`, and voeg_toe is only built in opdracht 4. With only the first lines plus `finn = spelers[0]` and the assert, Python raises NameError (spelers is not defined), not the promised ZeroDivisionError.",
+        "voorstel": "Maak Finn in `tests.py` direct aan: `finn = {\"naam\": \"Finn\", \"aanwezig\": 0, \"trainingen\": 0}`, gevolgd door `assert logica.percentage(finn) is None`, los van `voeg_toe`."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the first lines plus Finn's test as shown (`finn = spelers[0]`): Python raises `NameError: name 'spelers' is not defined`, not the promised ZeroDivisionError, and `voeg_toe` is only built in opdracht 4. With Finn defined directly as a dict, the run gives the ZeroDivisionError at line 2 of `logica.py`.",
+        "voorstel": "Vervang in `tests.py` de regel `finn = spelers[0]` door `finn = {\"naam\": \"Finn\", \"aanwezig\": 0, \"trainingen\": 0}`, met daaronder `assert logica.percentage(finn) is None`. Zo werkt de test van Finn ook al vóór `voeg_toe` bestaat.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "In het voorbeeld had alleen M1 voor Mila en Joep een test (uit P.5, zie slide 4)",
+        "uitleg": "Joep's test exists since P.5, and slide 4 gives every M1 criterion a test, including Joep (5 van 10) and Tess (10 van 10). The example tests.py \"aan het eind van de les\" and the test table contain neither, although the afteken-punt requires a test for every criterion.",
+        "voorstel": "Voeg aan de testtabel en `tests.py` de tests `percentage(joep) == 50` (5 van 10) en `percentage(tess) == 100` (10 van 10) toe en pas het genoemde aantal `assert`-regels daarop aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/Eistest.vue",
+        "citaat": "{ eis: 'M1', criterium: 'Tess met 10 van 10 toont 100%', test: 'percentage(tess) == 100', uitslag: 'goed', bestond: false },",
+        "uitleg": "At click 3 Finn's test is red with ZeroDivisionError, yet Tess's test listed after it is shown green. The worksheet says that after such an error the program stops and \"de tests daarna worden dan niet uitgevoerd\", so in a tests.py in this order Tess's test would never run.",
+        "voorstel": "Zet de rij van Finn onderaan in `rijen`, na die van Tess."
+      },
+      "tweede": null
+    }
+  ]
+}

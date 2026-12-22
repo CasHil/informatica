@@ -1,0 +1,64 @@
+{
+  "les": "P.4",
+  "map": "lessen/P-eindproject/P-eindproject/P.4-samenwerken-taken-en-versies",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "a. (T1) `percentage(speler)` (twee pijlen naar zich toe, van de test en van het scherm).",
+        "uitleg": "The worksheet defines the arrow as: \"een pijl van taak A naar taak B als B pas kan beginnen als A klaar is\". With the dependencies in the key, the arrows are percentage → toon_percentages, proefspelers → toon_percentages and percentage → test. So percentage(speler) has 0 incoming and 2 outgoing arrows, and toon_percentages() has the most incoming arrows (2). A student who answers toon_percentages() is correct but would be marked wrong. Questions b and c are clearly about the blocking task, so the wording of question a is what needs to change.",
+        "voorstel": "Werkblad: \"a. Van welke taak gaan de meeste pijlen uit?\" Antwoorden: \"a. `percentage(speler)` (twee pijlen van zich af, naar de test en naar het scherm).\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Deel E of the worksheet draws an arrow from A to B when B can only start after A, so the key's own dependencies give percentage(speler) two outgoing and no incoming arrows. toon_percentages() has the most incoming arrows (from percentage and the proefspelers), so a student who answers that correctly would be marked wrong.",
+        "voorstel": "Werkblad, deel E, vraag a: \"Van welke taak gaan de meeste pijlen uit?\" Antwoorden, deel E: \"a. (T1) `percentage(speler)` (twee pijlen van zich af, naar de test en naar het scherm).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Commit 7 maakt alles kapot. Wat doe je?",
+        "uitleg": "The exit-ticket slide asks only what you do. The lesson plan asks \"Wat doe je, en blijft commit 7 in de geschiedenis?\", and the answer key expects \"Ja, commit 7 blijft in de geschiedenis staan\". Students answering from the slide will leave out the second part, which is half of learning goal 2.",
+        "voorstel": "2. Commit 7 maakt alles kapot. Wat doe je, en blijft commit 7 in de geschiedenis?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide asks only \"Wat doe je?\", while the lesson plan also asks whether commit 7 stays in the history and the answer key expects that answer. Students answering from the slide are likely to skip that part of learning goal 2.",
+        "voorstel": "2. Commit 7 maakt alles kapot. Wat doe je, en blijft commit 7 in de geschiedenis?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "wie één taak heeft in één bestand, schrijft zelden over iemand anders heen.",
+        "uitleg": "This is presented as the answer to the discovery, but in the discovery (slides 3 and 4) Sam, Lotte and Daan each had exactly one task (one function) in one file, and still overwrote each other's work completely. A task board with one owner per task does not prevent overwriting a shared file. The same sentence is in lesplan.md (slide 14, klik 4).",
+        "voorstel": "Met het bord weet je wie waaraan werkt, maar overschrijven voorkom je er niet mee: daarvoor heb je versiebeheer nodig, en in P.5 leer je de versies delen."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the discovery, Sam, Lotte and Daan each had exactly one task (one function) but shared one file, and work was still lost. A task board with one owner per task assigns no separate files, so it does not answer that problem; the sentence is in the slide 14 notes and in lesplan.md (slide 14, klik 4).",
+        "voorstel": "Notities bij slide 14, klik 4 (vervang vanaf \"Dit is ook het antwoord\"): \"Het bord laat zien wie waaraan werkt, maar het voorkomt overschrijven niet: ook Sam, Lotte en Daan hadden elk één taak. Daarvoor heb je versiebeheer nodig; in P.5 leer je de versies delen.\" Lesplan, klik 4 (vervang de laatste zin): \"Het bord laat zien wie waaraan werkt; om elkaars werk niet te overschrijven gebruiken we versiebeheer.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

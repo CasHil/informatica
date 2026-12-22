@@ -1,0 +1,37 @@
+{
+  "les": "B1.2",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.2-lineair-zoeken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Is 10 vergelijkingen, het gemiddelde, het ergste geval? Ja of nee.",
+        "uitleg": "The average for 20 elements is not 10. It is (1+2+...+20)/20 = 210/20 = 10.5, which follows the lesson's own formula (n + 1) / 2 in antwoorden.md 5a. Students would hear that the average is exactly half, and vwo students then find 5.5 for 10 elements in opdracht 5a. lesplan.md repeats it in the slide 12 text and in the check table (\"Is 10 (het gemiddelde) het ergste geval?\").",
+        "voorstel": "\"Een rij heeft 20 getallen. Is 10 vergelijkingen, de helft, het ergste geval? Ja of nee.\" Pas de twee plekken in lesplan.md op dezelfde manier aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running the sum gives an average of 10.5 comparisons for 20 elements (5.5 for 10), matching (n + 1) / 2 in antwoorden.md 5a, yet slides.md (note on the slide 'Hoeveel vergelijkingen? Dat hangt van de plek af') and lesplan.md (slide 12 text and check 3b) call 10 'het gemiddelde'. The same slip is in the exit-ticket answer in antwoorden.md, '500 (het gemiddelde geval)', where the average for 1000 is 500.5.",
+        "voorstel": "slides.md en lesplan.md (tekst bij slide 12): \"Een rij heeft 20 getallen. Is 10 vergelijkingen, de helft, het ergste geval? Ja of nee.\" Tabel in lesplan.md, moment 3b: \"Een rij heeft 20 getallen. Is 10 (de helft) het ergste geval? (ja of nee)\". antwoorden.md, exit-ticket 2: \"500 (ongeveer het gemiddelde geval)\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/ZoekKaarten.vue",
+        "citaat": "if (gevonden.value) return `Gevonden na ${n} ${n === 1 ? 'kaart' : 'kaarten'}.`",
+        "uitleg": "\"Alles open\" puts all 16 indices in `open`, so in rounds 1 and 3 `gevonden` is true and the status reads \"Gevonden na 16 kaarten.\" For example, after finding 8 in 4 cards in round 3, clicking \"Alles open\" changes the status from 4 to 16 cards, which is false.",
+        "voorstel": "Let \"Alles open\" set a separate flag or keep the earlier count, so the status does not report the revealed cards as the number needed to find the target."
+      },
+      "tweede": null
+    }
+  ]
+}

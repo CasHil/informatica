@@ -1,0 +1,45 @@
+{
+  "les": "D2.6",
+  "map": "lessen/D-programmeren/D2-inspecteren/D2.6-elkaars-code-beoordelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ t: 'Regel 4 en 5:', d: 'waar' }",
+        "uitleg": "Opmerking C is only about `s` (\"dat s het gespaarde geld is. Misschien gespaard?\"), but line 4 is `w = 0`; only line 5 is `s = 0`. The model example of a precise \"waar\" therefore points to a wrong line, and line 4 lights up on the slide. It also leads to mismatches: slide 4 says \"Sem verandert regel 4 tot 8\", the answer key says \"regel 4 en 5, en overal waar `s` staat (regel 6 en 7)\", and verkennen.json says Sem should rename both `w` and `s`, which C never suggests.",
+        "voorstel": "Maak er \"Regel 5:\" van met regels [5] en \"Sem verandert regel 5 tot 7.\"; pas ook werkblad.md, antwoorden.md, lesplan.md (\"4 en 5\") en verkennen.json (alleen `s`, niet `w`) aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the program, line 4 is `w = 0` and only line 5 is `s = 0`, while comment C is only about `s` (used on lines 5 to 7), so the model \"waar\" points partly to the wrong line. The lesson does not resolve this: slide 4 says Sem changes lines 4 to 8, the answer key says lines 4 and 5 plus 6 and 7, and verkennen.json says both `w` and `s` get a new name.",
+        "voorstel": "slides.md (opmerking C op beide dia's) en verkennen/werkblad: \"Regel 5: ik moest de hele lus lezen om te snappen dat s het gespaarde geld is. Misschien gespaard?\" met `regels: [5]`. Dia 4: \"Sem verandert regel 5 tot en met 7.\" Notities en lesplan: \"Bij C bijna iedereen 5.\" antwoorden.md a: \"C: regel 5, en overal waar `s` staat (regel 6 en 7).\" antwoorden.md b: \"C noemt de plek (regel 5)\". verkennen.json: \"Hij weet precies waar hij moet kijken: regel 5, de variabele `s`, en wat hij kan doen: die een betere naam geven, bijvoorbeeld `gespaard`.\" en \"Waar (regel 5)\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Daarna alle tests: dan blijkt dat `kan(50, 0)` nu `True` geeft, want -1 is kleiner dan 10.",
+        "uitleg": "Running all tests would not reveal this. The only tests are `assert weken(50, 10) == 5` and the new `assert weken(50, 0) == -1`, and both pass after the change. No test calls `kan(50, 0)`, so it silently returns True (-1 <= 10). The teacher would be telling the class that the existing tests catch a bug they cannot catch.",
+        "voorstel": "Daarna alle tests: die slagen allemaal, want geen test roept `kan(50, 0)` aan. Toch geeft `kan(50, 0)` nu `True`, want -1 is kleiner dan 10. Kijk dus ook waar `weken` gebruikt wordt, voeg `assert kan(50, 0) == False` toe en pas `kan` aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the changed program (`weken` returns -1 when `per_week <= 0`): both `assert weken(50, 10) == 5` and `assert weken(50, 0) == -1` pass, while `kan(50, 0)` returns `True`. No existing or proposed test calls `kan(50, 0)`, so running all tests does not reveal the problem.",
+        "voorstel": "Daarna alle tests: die slagen allemaal, want geen test roept `kan(50, 0)` aan. Toch geeft `kan(50, 0)` nu `True`, want -1 is kleiner dan 10. Kijk dus ook waar `weken` gebruikt wordt, voeg `assert kan(50, 0) == False` toe en pas `kan` aan. Daarna voer je alle tests opnieuw uit (D2.4).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    }
+  ]
+}

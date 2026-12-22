@@ -1,0 +1,59 @@
+{
+  "les": "D2.4",
+  "map": "lessen/D-programmeren/D2-inspecteren/D2.4-andermans-code-aanpassen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Welke tests kloppen nog niet, en is dat erg?",
+        "uitleg": "The question asks for all tests that don't pass yet, but running the program stops at the first failing assert, `prijs(70, False) == 5`. Before the new rules, three of the four fail: `prijs(70, False)` gives 6 (expected 5), `prijs(65, False)` gives 6 (expected 5) and `prijs(70, True)` gives 5 (expected 4). Only `prijs(64, False)` passes. A student can easily conclude that only test 1 fails, and the answer key names only that one.",
+        "voorstel": "Werkblad: \"Voer uit. Bij welke test stopt het programma? Welke van je andere tests kloppen ook nog niet (reken na), en is dat erg?\" Antwoorden 2c aanvullen: \"Ook test 3 (er komt 6 uit) en test 4 (er komt 5 uit) kloppen nog niet; test 2 klopt al.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running it shows that the program stops at `assert prijs(70, False) == 5`, while tests 1, 3 and 4 all fail before the change (results 6, 6 and 5) and only test 2 passes. Werkblad 2c asks which tests don't pass yet, but the answer key 2c only names the first failing test and never says that 3 and 4 fail too.",
+        "voorstel": "Werkblad 2c: \"**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Bij welke test stopt het programma? Reken na welke van je andere tests ook nog niet kloppen. Is dat erg?\"\n\nAntwoorden 2c: \"**c.** (T1) Met de tests erbij en nog zonder de nieuwe regels stopt het programma bij de eerste test die niet klopt: `assert prijs(70, False) == 5` (er komt 6 uit). Ook test 3 (er komt 6 uit) en test 4 (er komt 5 uit) kloppen nog niet; test 2 klopt al. Dat is niet erg: de wens is nog niet gebouwd. Het laat zien dat je test een fout kan vinden.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**f.** Welk getal staat er na deze opdracht op twee plekken in het programma?",
+        "uitleg": "The key expects 65, but 12 also appears in two places in the code (lines 5 and 22), as the key itself notes, so \"12\" is a correct answer to the question as written. Also, 65 then appears in more than two places, because of the test `prijs(65, False) == 5` added in opdracht 2.",
+        "voorstel": "**f.** Welk getal staat er door deze opdracht nu zowel in `prijs` als in `bon`, terwijl dat vóór opdracht 2 nog niet zo was?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** Bouw het in je kopie. Zet `bon(uitje)` onderaan het hoofdprogramma.",
+        "uitleg": "No step tells the student to type the list `uitje` into the program; it only appears in 3a as the group to predict the receipt for. Following 3c literally gives a `NameError`.",
+        "voorstel": "**c.** Bouw het in je kopie. Typ onderaan het hoofdprogramma de lijst `uitje` van 3a over, met daaronder `bon(uitje)`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "De enige foutmelding is een `AssertionError` (opdracht 2e)",
+        "uitleg": "Opdracht 2c already produces an `AssertionError`: the tests are run before the rules are built, and the answer key says the program stops at `assert prijs(70, False) == 5`. So 2e is not the only place where students see an error message.",
+        "voorstel": "De enige foutmelding is een `AssertionError` (opdracht 2c en 2e)"
+      },
+      "tweede": null
+    }
+  ]
+}

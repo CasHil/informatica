@@ -1,0 +1,67 @@
+{
+  "les": "D1.10",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.10-functies",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "`tik tak tik tik tak`: de def-blokken zijn als uitvoer gelezen.",
+        "uitleg": "A student who runs the def blocks while reading and then runs the calls gets six lines, not five: tik (line 2), tak (line 5), tak (line 7), tik, tik (loop), tak (line 10). The quoted five-line output drops the tak from line 7, so the teacher would not recognise the real mistake. The same string is in lesplan.md (Moment 6) and in the speaker notes of slide 13 in slides.md.",
+        "voorstel": "`tik tak tak tik tik tak`: de def-blokken zijn als uitvoer gelezen. (Ook aanpassen in lesplan.md bij moment 6 en in de notities van slide 13.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "I ran opdracht 2c: the correct output is tak tik tik tak, and running both def blocks while reading, then the calls, gives six lines: tik tak tak tik tik tak. The five-line string in the lesson drops the tak from line 7, and it appears in antwoorden.md, in lesplan.md (moment 6) and in the slide 13 notes.",
+        "voorstel": "`tik tak tak tik tik tak`: de def-blokken zijn als uitvoer gelezen. (Vervang `tik tak tik tik tak` ook in lesplan.md bij moment 6 en in de notities van slide 13.)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert.",
+        "uitleg": "The worksheet does not say whether the call line is written again when Python returns to it. The slide 9 demonstration does revisit it (steps 1, 5, 6, 2, 3, 6, 7, 8, 2, 3, 8), but the answer key leaves returns out (2a: 1, 4, 5, 2, 6, 7, 2, 8, 2; the same in 2b and 6b). A student who follows slide 9 writes 1, 4, 5, 2, 5, 6, 7, 2, 7, 8, 2, 8 for 2a and seems wrong.",
+        "voorstel": "Toevoegen: 'Ga je na een functie terug naar de aanroep, dan schrijf je dat regelnummer niet nog een keer op.'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide 9 demonstration visits the call line again on return (1, 5, 6, 2, 3, 6, 7, 8, 2, 3, 8), while the keys for 2a, 2b and 6b leave returns out, and the worksheet never says which to do. Doing 2a together can show the convention, but a student following slide 9 would write 1, 4, 5, 2, 5, 6, 7, 2, 7, 8, 2, 8 and think it matches what was taught.",
+        "voorstel": "Toevoegen in werkblad.md bij opdracht 2, na \"Lege regels sla je over.\": \"Ga je na een functie terug naar de regel van de aanroep, dan schrijf je dat regelnummer niet nog een keer op.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 16, 1 minuut.** Vooruitblik",
+        "uitleg": "The plan gives slide 15 four minutes ('**Slide 15, 4 minuten.**') and slide 16 one more minute. The overview gives slides 15 and 16 together only 0:46 to 0:50, so the lesson would run 51 minutes instead of 50. The slide notes put the look-ahead at 0:49.",
+        "voorstel": "**Slide 15, 3 minuten.**"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5 en 7.",
+        "uitleg": "Worksheet exercise 6d also needs a computer ('Voorspel het en test het daarna'), and vwo students do 6 in class according to the route. The lesson plan also says 'Opdracht 4, 5 en 7 zijn op de computer, de rest op papier', and 6d is listed as homework there.",
+        "voorstel": "Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5, 6d en 7. (Ook de zin 'de rest op papier' hierop aanpassen.)"
+      },
+      "tweede": null
+    }
+  ]
+}

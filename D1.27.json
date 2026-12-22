@@ -1,0 +1,29 @@
+{
+  "les": "D1.27",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.27-objecten-laten-samenwerken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Wie bij moment 3 of 4 twijfelde, werkt de eerste minuten met jou aan opdracht 3.",
+        "uitleg": "The same section says \"De eerste twee minuten werkt iedereen alleen en zonder hulp\", and slide 13 shows students \"Eerste twee minuten: geen hulp\". The doubting students can't both work alone without help and work with the teacher during those first minutes. The speaker notes of slide 13 contain the same clash.",
+        "voorstel": "Wie bij moment 3 of 4 twijfelde, werkt na de eerste twee minuten met jou aan opdracht 3. (Pas de notities van slide 13 op dezelfde manier aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "In `kast` zitten boek `a` (Duinpad, 200 pagina's) en boek `b` (Zeewind, 150).",
+        "uitleg": "Exit question 1 (`kast.boeken[1].titel`) depends on the order in which the books were added, but the slide students see does not state it. Only the speaker notes (\"a is als eerste in de kast gezet\") and the lesson plan (\"eerst `a` ... en dan `b`\") do.",
+        "voorstel": "In `kast` is eerst boek `a` (Duinpad, 200 pagina's) gezet en daarna boek `b` (Zeewind, 150)."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "les": "P.1",
+  "map": "lessen/P-eindproject/P-eindproject/P.1-een-kans-zien",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "'Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen.'",
+        "uitleg": "The lesson defines a problem statement as having four parts (wie, situatie, wat, gevolg), and rubric level 1 penalises a missing part. The 'correct' option D has no situation. The speaker note confirms this: \"D heeft wie, wat en gevolg.\" Students may conclude that the situation can be left out.",
+        "voorstel": "Optie D: 'Yara vergeet op drukke zaterdagen telefonische bestellingen, waardoor klanten soms niets krijgen.' Notitie: 'D heeft wie, situatie, wat en gevolg.' Pas ook moment 5 in lesplan.md en antwoorden.md aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 16, the lesplan and the exit ticket require four parts (wie, situatie, wat, gevolg), but correct option D states no situation, and the speaker note on slide 18 lists only \"wie, wat en gevolg\". The model sentence in antwoorden.md for Yara does include the situation (\"die op zaterdag in de bakkerij werkt\").",
+        "voorstel": "Optie D (slides.md): 'Yara vergeet op drukke zaterdagen telefonische bestellingen, waardoor klanten soms niets krijgen.' Sprekersnotitie: 'D heeft wie, situatie, wat en gevolg.' Zet dezelfde zin bij controlemoment 5 in lesplan.md en antwoorden.md.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Vraag 2 is goed als hij begint met \"Vertel over de laatste keer ...\".",
+        "uitleg": "antwoorden.md also accepts \"Wat gebeurde er de laatste keer dat je een briefje kwijt was?\", which does not begin that way. A teacher marking by the speaker note would reject a correct answer.",
+        "voorstel": "Vraag 2 is goed als hij naar een concrete gebeurtenis vraagt, bijvoorbeeld 'Vertel over de laatste keer ...' of 'Wat gebeurde er de laatste keer dat ...?'."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The speaker note on the exit-ticket slide says question 2 is correct if it begins with \"Vertel over de laatste keer\". antwoorden.md also accepts \"Wat gebeurde er de laatste keer dat je een briefje kwijt was?\", so a teacher following the note could mark a correct answer wrong.",
+        "voorstel": "Vraag 2 is goed als hij om een concrete gebeurtenis vraagt, bijvoorbeeld \"Vertel over de laatste keer dat ...\" of \"Wat gebeurde er de laatste keer dat ...?\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "naar beneden afgerond. De uitleg in de terugblik geeft de doorslag als het gemiddelde op een half uitkomt.",
+        "uitleg": "The average of two whole levels (0 to 3) is either a whole number or ends in a half, so rounding down only matters for halves. The first sentence says a half always goes down; the second says the terugblik decides it. The teacher cannot apply both.",
+        "voorstel": "Onderdeel 9 is het gemiddelde van de twee regelvragen. Komt dat op een half uit, dan geeft de uitleg in de terugblik de doorslag (naar boven of naar beneden)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran all pairs of levels 0 to 3: their average is always a whole number or ends in .5. Rounding down therefore only ever applies to halves, which contradicts the next sentence that lets the terugblik decide those same cases.",
+        "voorstel": "**Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9). Komt het gemiddelde op een half uit, dan geeft de uitleg in de terugblik de doorslag: laat die zien dat de leerling het hogere niveau haalt, dan rond ik naar boven af, anders naar beneden.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "elke leerling krijgt er twee, over een functie die een ander groepslid typte.",
+        "uitleg": "Both regelvragen are about another member's function. Yet onderdeel 9 is 'Eigen bijdrage uitleggen', level 0 is \"Kan een aangewezen regel van het eigen onderdeel niet uitleggen\", and \"Wie de eigen code niet kan uitleggen (onderdeel 9, niveau 0 na twee regelvragen)\". Questions only about others' code cannot show whether a student can explain their own.",
+        "voorstel": "Maak van de eerste regelvraag een vraag over het eigen onderdeel en van de tweede een vraag over een functie van een groepsgenoot (en pas 'Individueel beoordelen', punt 3, daarop aan)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Point 3 says both regelvragen are about a function another group member typed, while onderdeel 9 is \"Eigen bijdrage uitleggen\" and level 0 and the consequence rule concern the student's own part or code. Level 2 says \"ook in een functie die een groepsgenoot typte\", which implies own code is asked about too, but with two questions that are both about others' code it never is.",
+        "voorstel": "3. **De regelvragen**: elke leerling krijgt er twee: de eerste over een functie uit het eigen onderdeel, de tweede over een functie die een ander groepslid typte. (Laat de rest van punt 3 staan en controleer of de lesplannen P.5 tot en met P.9 hiermee overeenkomen.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Goed: \"de baas; afgelast: de training gaat niet door; minimaal 8: zo veel spelers moeten er zijn;",
+        "uitleg": "The model answer must describe one user's world, but it mixes two. 'De baas' belongs to Yara's bakery, while 'afgelast', 'minimaal 8' and 'komt / komt niet' belong to Noor's team.",
+        "voorstel": "Goed: \"een ouder; afgelast: de training gaat niet door; minimaal 8: zo veel spelers moeten er zijn; gegeven: naam en komt / komt niet\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Drie gebruikerskaarten (slide 14, uitprinten en knippen):**",
+        "uitleg": "lesplan.md and antwoorden.md both offer a different set of cards to print. The lesplan cards put the whole story in one answer and have no separate replies to \"Wat deed je toen?\", \"En wat gebeurde er daarna?\" or \"Zou een app helpen?\". The antwoorden.md cards do, so the group interview runs differently depending on which set is printed.",
+        "voorstel": "Vervang de kaarten in het lesplan door een verwijzing: 'Print de gebruikerskaarten uit antwoorden.md.'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Laat op slide 16 Noors zin in delen verschijnen",
+        "uitleg": "Slide 16 cannot show the sentence in parts: the whole example sentence sits in a single v-click block and appears at once.",
+        "voorstel": "Laat op slide 16 Noors zin verschijnen en wijs de delen een voor een aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slides 15 tot 17, 4 minuten.**",
+        "uitleg": "The speaker notes time slide 15 at 0:30–0:32, slide 16 at 0:32–0:34 and slide 17 at 0:34–0:35, which is 5 minutes. This also matches the overview, where slides 15–18 run from 0:30 to 0:36 with 1 minute for slide 18.",
+        "voorstel": "**Slides 15 tot 17, 5 minuten.**"
+      },
+      "tweede": null
+    }
+  ]
+}

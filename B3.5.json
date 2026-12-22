@@ -1,0 +1,97 @@
+{
+  "les": "B3.5",
+  "map": "lessen/B-grondslagen/B3-automaten/B3.5-wat-een-automaat-niet-kan",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**g.** (I) Nee. Voor elke n heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal.",
+        "uitleg": "As written this says that each n needs infinitely many states, which is false. It contradicts 3e (2k + 1 states) and 3f (2 000 001 states for n up to 1 000 000). Infinitely many states are only needed to handle all n with one automaton.",
+        "voorstel": "**g.** (I) Nee. Om elke n aan te kunnen, zonder grens, heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Read literally, \"Voor elke n heb je oneindig veel toestanden nodig\" says that each single n needs infinitely many states. Answers 3e (2k + 1) and 3f (2 000 001 states) in the same file show that this is false: the infinity is only needed for one automaton that handles all n.",
+        "voorstel": "**g.** (I) Nee. Eén automaat die elke n aankan, zou oneindig veel toestanden nodig hebben, en een eindige automaat heeft er een vast aantal.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Met k toestanden neem je k + 1 voorvoegsels (a<sup>0</sup> tot en met a<sup>k</sup>)",
+        "uitleg": "Opdracht 1 is about matching brackets, and 1a to 1e use prefixes made only of `(`. The prefixes a^0 to a^k belong to the a^n b^n language and don't occur in the bracket words.",
+        "voorstel": "Met k toestanden neem je k + 1 voorvoegsels (het lege woord, `(`, `((`, … tot en met k keer `(`)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Worksheet opdracht 1f asks about the bracket argument, and 1a to 1e use prefixes consisting only of `(`. The answer key switches to a^0 to a^k, which are prefixes from the a^n b^n language and not of any correct bracket word.",
+        "voorstel": "**f.** (I) Met k toestanden neem je k + 1 voorvoegsels (het lege woord, `(`, `((`, …, tot en met k keer `(`), dus er eindigen altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "zou alle woorden met evenveel a's als b's moeten herkennen",
+        "uitleg": "The Duivenhok argument is about a^n b^n, and the intro of the same item says \"ab, aabb, aaabbb, …\". \"All words with equal numbers of a's and b's\" is a different language (it also contains ba and abab), which the worksheet treats separately (2b \"in elke volgorde\", 4c).",
+        "voorstel": "Een automaat met 3 toestanden (q0, q1, q2) zou alle woorden ab, aabb, aaabbb, … (eerst a's, dan evenveel b's) moeten herkennen. We geven hem alleen a's: vier voorvoegsels, die elk ergens eindigen."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The intro of the same Duivenhok item describes the language as ab, aabb, aaabbb, …, but the first caption calls it all words with equal numbers of a's and b's, which also includes ba and abab. The lesson treats that as a separate language (worksheet 2b and 4c), so students could think the two are the same.",
+        "voorstel": "Een automaat met 3 toestanden (q0, q1, q2) zou alle woorden ab, aabb, aaabbb, … (eerst a's, dan evenveel b's) moeten herkennen. We geven hem alleen a's: vier voorvoegsels, die elk ergens eindigen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "\"Dit\" in het tweede doel is de taal van net: ab, aabb, aaabbb, enzovoort, voor elke lengte.",
+        "uitleg": "The second goal on this slide is \"De staart kiezen die het verschil laat zien\", which contains no word \"Dit\". The speaker note refers to text that is not on the slide.",
+        "voorstel": "Het tweede doel gaat over de taal van net: ab, aabb, aaabbb, enzovoort, voor elke lengte."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "een programma met een lus en een teller doet meer dan een lus met een tabel.",
+        "uitleg": "The program on this slide, `gelijk`, has no loop and no counter: it computes `n = len(woord) // 2` and compares two strings. The note (and \"het programma met een teller\" in the lesson plan) describes code that students don't see.",
+        "voorstel": "Een programma met een variabele die onbegrensd kan groeien, doet meer dan een lus met een tabel. (Ook in het lesplan \"het programma met een teller\" vervangen door \"het programma met de variabele n\".)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Thuis: Python 3.11 of nieuwer voor opdracht 5 en 6, bijvoorbeeld met Thonny.",
+        "uitleg": "Opdracht 6 on the worksheet is a pen-and-paper task (fill in a table, trace 110 and 101) with no code. Only opdracht 5 needs Python.",
+        "voorstel": "Thuis: Python 3.11 of nieuwer voor opdracht 5, bijvoorbeeld met Thonny."
+      },
+      "tweede": null
+    }
+  ]
+}

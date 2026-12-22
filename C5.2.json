@@ -1,0 +1,97 @@
+{
+  "les": "C5.2",
+  "map": "lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "2. Schrijf de voornamen van alle leerlingen uit 4H.",
+        "uitleg": "The exit ticket literally asks students to write the first names, so \"Sam, Daan, Milan, Ravi\" is a correct response. The notes, lesson plan and answer key expect a query (`SELECT voornaam FROM leerlingen WHERE klas = '4H'`), so a student who does what is asked is marked wrong on learning goal 2. The same wording is in lesplan.md under \"Afsluiting\".",
+        "voorstel": "2. Schrijf de zoekopdracht die de voornamen van alle leerlingen uit 4H geeft. (Ook aanpassen in lesplan.md.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Slide 18 and lesplan.md both ask students to write the first names, so \"Sam, Daan, Milan, Ravi\" correctly answers the question as worded. The slide notes and lesplan.md expect the query, and nothing on the slide says that a zoekopdracht is wanted, so a correct answer can be marked wrong on doel 2.",
+        "voorstel": "2. Schrijf de zoekopdracht die de voornamen van alle leerlingen uit 4H geeft. (Op slide 18 en in lesplan.md onder \"Afsluiting\".)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Tijdsindeling: 3a tot en met 3d vijf minuten op papier, 3e tot en met 3g vier minuten op de computer.",
+        "uitleg": "5 + 4 = 9 minutes, which is the whole timer. The same slide also has havo do 4a and 4b and vwo do 5a to 5c after opdracht 3. lesplan.md counts these as done in class, and they are not in the homework list (havo: 4c–4e and 6a; vwo: 5d, 5e and 6). No time is left for them.",
+        "voorstel": "Reserve explicit time for 4a/4b and 5a–5c within the 9 minutes (for example 4 minutes for 3a–3d, 2 for 3e–3g and 3 for opdracht 4 or 5), or move part of this work to homework and update lesplan.md to match."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The notes on slide 17 give 5 minutes to 3a–3d and 4 minutes to 3e–3g, which fills the whole 9-minute timer. The same slide and lesplan.md still expect 4a–4b (havo) or 5a–5c (vwo) in class, and the listed homework does not include them.",
+        "voorstel": "In de notities van slide 17: \"Tijdsindeling: 3a tot en met 3d ongeveer vier minuten op papier, 3e tot en met 3g ongeveer drie minuten op de computer, daarna twee minuten voor 4a en 4b (havo) of 5a tot en met 5c (vwo). Wat niet af is, is huiswerk.\" In lesplan.md bij Huiswerk toevoegen: \"Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af is gekomen.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Op het scherm lichten in de tabel leerlingen de kolommen voornaam en klas op, bij de leerlingen uit Zeist.",
+        "uitleg": "This sentence gives away the answer to 1a (\"voornaam en klas van de leerlingen uit Zeist\") and to 1b (which columns and rows). That conflicts with the discovery on slide 3 and in lesplan.md, where pairs have to work out the question from the highlighted cells (\"Jullie bedenken de vraag\").",
+        "voorstel": "Op het scherm lichten in de tabel leerlingen een aantal cellen op. Dat is het antwoord op een vraag."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet names the highlighted columns (voornaam, klas) and rows (leerlingen uit Zeist), which answers 1a and 1b before students have to think. Slide 3 and lesplan.md intend students to discover that question themselves from the highlighted cells.",
+        "voorstel": "Op het scherm lichten in de tabel leerlingen een aantal cellen op. Dat is het antwoord op een vraag. Welke vraag is dat?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, leest AND als \"of\": alle leerlingen uit Bunnik.",
+        "uitleg": "Option A is \"Yara en Ravi\", which is what you get by reading only the second condition. Reading AND as OR (4V or Bunnik) gives Noor, Yara, Lotte, Ravi and Fenna, and that is not among the options. The diagnosis is repeated in lesplan.md (moment 4 and the misconception \"AND geeft meer rijen ... Moment 4, A\"), so the teacher cannot detect that misconception with this question.",
+        "voorstel": "Change option A to 'Noor, Yara, Lotte, Ravi en Fenna' so that it really is the OR reading, and write in the notes: \"Wie A kiest, leest AND als \"of\": iedereen uit 4V en iedereen uit Bunnik.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, telt de rijen van Zeist of 4H (leest de voorwaarde niet).",
+        "uitleg": "Option C is 3. Zeist has 3 rows (Sam, Milan, Fenna), but 4H has 4 rows (Sam, Daan, Milan, Ravi). A student counting 4H would answer 4, which is option A, the correct one.",
+        "voorstel": "Wie C kiest, telt de rijen van Zeist (leest de voorwaarde niet)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Bij slide 10 en 11 voorspelt de klas eerst welke rijen geel blijven.",
+        "uitleg": "On slide 10 every TabelSpoor step shows the query and the yellow rows at the same moment. Click 0 already highlights 4 rows and says \"Hier: 4 rijen.\", and clicks 1 and 2 also change query and highlighting together. There is no state in which the class can predict first, although the slide notes also say \"Voorspel eerst in tweetallen, dan klikken.\"",
+        "voorstel": "Add a step on slide 10 before each highlighted state that shows only the query, without `rij` and `zeg`, and raise `clicks:` to match."
+      },
+      "tweede": null
+    }
+  ]
+}

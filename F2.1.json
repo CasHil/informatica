@@ -1,0 +1,105 @@
+{
+  "les": "F2.1",
+  "map": "lessen/F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Blijvendheid: 1 als niemand een schermafbeelding maakt, 3 als iemand dat wel doet.",
+        "uitleg": "On the lesson's own scale, 2 is 'bij jullie tweeën' and 3 is 'ook bij een bedrijf'. A screenshot means the recipient keeps a copy, which is level 2, just like an sms (which can also be screenshotted and is rated 2). A student who answers 2 is correct but would be marked wrong. The same jump to 3 appears in the exit-ticket answer (also in the slide 23 notes), in the videobellen remark under opdracht 2, and in the slide 13 notes ('ook een gesprek kan worden opgenomen. Dan is het niveau 3').",
+        "voorstel": "Blijvendheid: 1 als niemand iets bewaart, 2 als de ontvanger een schermafbeelding of opname bewaart, 3 als het ook bij een bedrijf bewaard blijft of verder wordt verspreid. (Pas ook het exit-ticket, opdracht 2 en de notitie bij dia 13 zo aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet scale defines 2 as 'bij jullie tweeën' and 3 as 'ook bij een bedrijf', so a screenshot or a locally saved recording alone is level 2, as with sms. The key, the exit-ticket answer and the slide 13 note jump to 3, so a correct 2 looks wrong, although opdracht 5 does allow other numbers with a reason.",
+        "voorstel": "Opdracht 5 en exit-ticket (antwoorden.md en notitie bij de exit-ticketdia): 'Blijvendheid: 1 als niemand iets bewaart, 2 als de ontvanger een schermafbeelding maakt, 3 als het ook bij het bedrijf bewaard blijft.' Notitie bij dia 13: 'Ook een gesprek kan worden opgenomen. Bewaar je de opname zelf, dan is het niveau 2; staat die ook bij een bedrijf, dan niveau 3.' Opdracht 2, veelgemaakte fouten: 'Wie 2 of 3 wil geven omdat opnemen kan, moet erbij zeggen dat het van mensen afhangt en waar de opname wordt bewaard.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 1 (brief).",
+        "uitleg": "The voice message gets blijvendheid 3 ('bij jullie en het bedrijf'), but kaart 1 (brief) is rated 2 in the timeline and answer key. The same claim is in the click 4 note ('met de blijvendheid van een brief') and in the lesplan voordoen table. Students would conclude that a letter is also level 3.",
+        "voorstel": "Het spraakbericht heeft de stem van kaart 3 (telefoon) en de blijvendheid van kaart 5 (chat). (Ook aanpassen bij klik 4 en in het lesplan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The voice message gets blijvendheid 3, but the letter (kaart 1) is rated 2 in the timeline and the answer key. The same comparison with a letter appears in the click 4 note on that slide and in the voordoen table of the lesplan.",
+        "voorstel": "Notitie, verbinding: 'Het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 5 (chat).' Klik 4 (notitie en lesplan): 'Wat is nieuw? De stem van de telefoon, maar het blijft bewaard zoals een chat. Eerst de drie cijfers, dan pas deze vraag.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, bij een groep kan het ook",
+        "uitleg": "Only bereik 3 is accepted for e-mail. In the voordoen just before, a message to one person is bereik 2 and becomes 3 only when sent to a group. The worksheet says e-mail goes to 'het e-mailadres van een persoon, met één of meer ontvangers', so a student following that model can defensibly answer 2. The notes and lesplan only explain the wrong answer 1.",
+        "voorstel": "Goed: 3, 3, 3. Bereik 2 is ook goed als de leerling erbij zegt dat de e-mail aan één persoon gaat; met meer ontvangers is het 3."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The voordoen just before rates a message to one person as bereik 2 and only the group version as 3, while the worksheet says e-mail goes to a person's address with one or more recipients. A student who follows that model can reasonably answer 2, but only 3 is accepted.",
+        "voorstel": "Goed: 3, 3, 3. Bij een middel kijk je naar wat het kan: met e-mail kun je een groep bereiken, dus bereik is 3. Wie 2 geeft en erbij zegt dat deze e-mail naar één persoon gaat, heeft het ook goed.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Verdwijnend bericht: geef de drie cijfers",
+        "uitleg": "The exit-ticket slide does not ask for a reason. The lesplan asks 'geef de drie cijfers, met een reden', and the answer key and notes require a reason ('drie cijfers zonder reden' is listed as a common mistake). Students following the slide will lose credit and the teacher cannot measure 'met reden'.",
+        "voorstel": "2. Verdwijnend bericht: geef de drie cijfers, met een reden"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide asks only for the three numbers, while the lesplan asks for 'met een reden' and the answer key lists numbers without a reason as a common mistake. Students who follow the slide will leave the reason out.",
+        "voorstel": "2. Verdwijnend bericht: geef de drie cijfers, met een reden",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**Kaart 1: Brief.**",
+        "uitleg": "The cards are numbered 1 to 6 in exactly the chronological order (brief, telegram, telefoon, sms, chat, videobellen). Students cutting them out can answer opdracht 1 and the slide 4 sorting task just by reading the numbers.",
+        "voorstel": "Remove the numbers from the cut-out cards or give them letters in a shuffled order, and adjust the references to card numbers accordingly."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 0 | 4 tot 6 | Je kunt elk middel met drie vragen beschrijven | De namen van de vragen |",
+        "uitleg": "The lesplan says the names of the three questions are not introduced yet on slides 4 to 6, and the slide 7 notes say 'Nu krijgen ze namen'. However, the slide 6 table and worksheet opdracht 2 already name them: Snelheid, Bereik, Blijvendheid.",
+        "voorstel": "In de kolom 'Wat er nog niet bij komt': 'De uitkomst van de drie rijen'. In de notitie bij dia 7: 'De drie vragen en hun namen zijn al bekend.'"
+      },
+      "tweede": null
+    }
+  ]
+}

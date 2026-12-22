@@ -1,0 +1,86 @@
+{
+  "les": "G1.2",
+  "map": "lessen/G-algoritmiek/G1-complexiteit/G1.2-algoritmen-vergelijken-op-groei",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/ProefN.vue",
+        "citaat": "Gele lijn: 1 seconde, 10⁹ stappen. Elk streepje op de as is tien keer zoveel.",
+        "uitleg": "The component draws no tick marks. `.pn-as` has only a left border, the yellow line and the bar. The slide text, the speaker notes and the lesson plan (\"Wijs op de as: elk streepje is tien keer zoveel\") all point students to ticks that do not exist, so they cannot read the logarithmic scale and may read bar lengths as linear.",
+        "voorstel": "Draw tick marks in `.pn-as` at 10⁷, 10⁸, 10⁹ and 10¹⁰ (positions (k − 6) / 4,2 · 100%), preferably with labels."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the ProefN.vue code shown, `.pn-as` has only a left border, and the only other elements in it are the yellow 1-second line and the bar, so no ticks are drawn. The on-screen legend, the slide 4 notes and verkennen.json still refer to ticks on a logarithmic axis, so students may read the bar lengths as linear.",
+        "voorstel": "Teken de streepjes. Zet in de template binnen `.pn-as`, vóór de gele lijn: <span v-for=\"k in [7, 8, 9, 10]\" :key=\"k\" class=\"pn-streep\" :style=\"{ left: ((k - L0) / (L1 - L0)) * 100 + '%' }\" /> en in de stijl: .pn-streep { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--c-forest); }",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Hoeveel streepjes verschillen n en n · log₂ n bij n = 1000?",
+        "uitleg": "Ladder.vue draws no tick marks: `.ld-as` has only a left border and the bar. Students cannot count any 'streepjes', so they cannot do this exercise from the animation. The speaker notes of slide 8 (\"elk streepje is tien keer zoveel\") refer to the same missing ticks.",
+        "voorstel": "Add a tick per power of ten to `.ld-as` in Ladder.vue (every 100/16 % of the width)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In Ladder.vue `.ld-as` has only a left border and the bar, so there are no 'streepjes' for students to count. The intended answer (9966 against 1000 steps, about 10 times as many) can be asked directly without ticks; the slide 8 notes also mention these missing ticks.",
+        "voorstel": "Vraag: \"Hoeveel keer zoveel stappen doet n · log₂ n als n bij n = 1000?\" Antwoord: \"Ongeveer 10 keer zoveel: 9966 tegen 1000 stappen, dus één cijfer meer. n · log₂ n groeit harder dan n, maar veel minder hard dan n².\" Teken daarnaast in `.ld-as` een streepje per macht van tien (om de 6,25% van de breedte) als de tekst \"elk streepje is tien keer zoveel\" bij slide 8 blijft staan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "de balk past niet meer op het scherm en heeft een pijl.",
+        "uitleg": "Ladder.vue renders no arrow. A bar that exceeds the maximum is capped at 100% width, and `.ld-balk.is-uit` only changes its background colour. Students will look for an arrow that is not there.",
+        "voorstel": "2ⁿ is ongeveer 1,3 · 10³⁰: de balk past niet meer op het scherm, stopt aan het eind en krijgt een donkerdere kleur."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Zet op volgorde: n², 2ⁿ, n · log₂ n, n, log₂ n",
+        "uitleg": "The exit ticket on the slide gives no direction. A student who correctly orders from fastest to slowest growth could be marked wrong, because the answer key expects slow to fast. The lesson plan's version does say \"van langzaam naar snel\".",
+        "voorstel": "1. Zet van langzaam naar snel groeiend: n², 2ⁿ, n · log₂ n, n, log₂ n"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Question 1 on the exit ticket slide says only \"Zet op volgorde\", with no direction, and the title does not supply one. The lesson plan asks for slow to fast and the answer key expects that order, so a correct reversed ordering could be marked wrong.",
+        "voorstel": "1. Zet van langzaam naar snel groeiend: n², 2ⁿ, n · log₂ n, n, log₂ n",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. P: 50 · n², Q: 2000 · n. Wie wint bij n = 1000?",
+        "uitleg": "The lesson plan's exit question is \"Wie wint bij n = 1000, en met hoeveel?\", goal 3 requires \"welk algoritme wint en met hoeveel\", and the answer key gives \"25 keer zo weinig stappen\". The slide students actually see does not ask by how much.",
+        "voorstel": "3. P: 50 · n², Q: 2000 · n. Wie wint bij n = 1000, en met hoeveel?"
+      },
+      "tweede": null
+    }
+  ]
+}

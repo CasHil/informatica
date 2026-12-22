@@ -1,0 +1,67 @@
+{
+  "les": "D2.3",
+  "map": "lessen/D-programmeren/D2-inspecteren/D2.3-testen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ soort: 'ongeldig', invoer: '-1', verwacht: 'ongeldig', gekregen: 'ongeldig' },",
+        "uitleg": "The modelled test table for `tarief` breaks the lesson's own rule of a value on each side of every boundary. The eis has three boundaries: 0, 12 and 65. The table has pairs 11/12 and 64/65, but at 0 it only has -1. The value 0 (expected: kind) is never tested, and 8 is labelled a gewoon case. `verkennen.json` says \"per grens een paar (aan elke kant één)\", and opdracht 2 does require the pair 0 / 0.01 at its lower boundary.",
+        "voorstel": "Add the row rand, '0', verwacht 'kind', gekregen 'kind' next to -1, and update the counts to nine tests of which eight pass (the step texts in slides.md, the lesson plan table and notes, and verkennen.json)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The eis has boundaries at 0, 12 and 65, but the modelled table only has pairs 11/12 and 64/65; at the lower boundary it tests -1 and never 0. This contradicts the lesson's own rule of a value on each side of every boundary, which the oordeel table and opdracht 2 (0 and 0.01) do follow. I ran a tarief function with the error at 65: 0 gives 'kind', so the added row passes.",
+        "voorstel": "slides.md, rijenT, vóór de rij met -1: { soort: 'rand', invoer: '0', verwacht: 'kind', gekregen: 'kind' },\nStap 4: { toon: 9, zeg: 'Wat mag niet? Een leeftijd onder de 0. Ook daar ligt een grens: 0 is nog kind, -1 is ongeldig.' }\nStap 5: { toon: 9, uitgevoerd: true, zeg: 'Nu pas voer ik uit. Acht kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand.' }\nDocentnotitie slide 9: 'Wie durft te zeggen dat alle negen kloppen?'\nlesplan.md, tabel slide 9: klik 4 'Wat mag niet? Een leeftijd onder de 0. Aan elke kant van die grens één: 0 is kind, -1 is ongeldig.'; vóór 5 'alle negen'; klik 5 'Acht kloppen.'\nverkennen.json: 'Ga naar stap 5. Hoeveel van de negen tests kloppen, en welke niet? ...' met antwoord 'Acht van de negen. ...'",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**f.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer.",
+        "uitleg": "The question \"Welk testgeval ontbreekt nog in de tabel?\" has a second correct answer that the key does not accept: the lowest mark at the end, e.g. `[8, 6, 4]`. Rows 2, 3 and 5 have the lowest first and row 1 has it in the middle, so no row has it last. The worksheet explicitly tells students to think about \"de plek van het laagste cijfer\", and row 2 is \"het laagste staat vooraan\".",
+        "voorstel": "Voeg toe: \"Ook goed: het laagste staat achteraan, bijvoorbeeld `[8, 6, 4]` (verwacht en gekregen 7.0). Het geval waarbij er nog iets misgaat, is de lege lijst `[]`: ...\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "No row in the table has the lowest mark last: it is first in rows 2, 3 and 5, in the middle in row 1, and rows 4 and 6 have no distinct lowest. The worksheet tells students to consider the position of the lowest mark, so [8, 6, 4] is a valid answer to f that the key omits; running eindcijfer([8, 6, 4]) gives 7.0, and [] raises IndexError as the key says.",
+        "voorstel": "**f.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer. Ook goed: het laagste cijfer staat achteraan, bijvoorbeeld `[8, 6, 4]`. Verwacht en gekregen zijn dan allebei 7.0.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk: havo opdracht 3b en 3c, vwo opdracht 3, opdracht 5 en wat van opdracht 4 over is.",
+        "uitleg": "The speaker note gives havo only 3b and 3c as homework. The lesson plan says \"3b tot en met 3d\" is homework, both in the table and under Differentiatie (\"Zelf asserts schrijven gebeurt thuis (3b tot en met 3d)\"), so 3d would be left out.",
+        "voorstel": "Huiswerk: havo opdracht 3b tot en met 3d, vwo opdracht 3, opdracht 5 en wat van opdracht 4 over is."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Ga je van de slide af, dan zijn de tests gewist.",
+        "uitleg": "Slidev normally keeps a visited slide mounted and only hides it. `Grenslijn.vue` keeps its tests in local refs and has no reset on leaving the slide, so the tests should still be there when the teacher returns. They are cleared by \"Wis de tests\", by switching version or by reloading the page.",
+        "voorstel": "Ga je van de slide af en weer terug, dan staan de tests er nog. Met Wis de tests begin je opnieuw."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "les": "D1.14",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.14-door-een-lijst-lopen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "**e.** (I) Bij de laatste index bestaat `worpen[i + 1]` niet, en dat geeft een `IndexError`.",
+        "uitleg": "With the key's own code, `if worpen[i] == 6 and worpen[i + 1] == 6:`, `and` short-circuits. If i runs to 99 and worpen[99] is not 6, worpen[100] is never evaluated and no error occurs. The IndexError appears only when the last throw is a 6, about 1 run in 6. A student who tries it will usually see no error, and may be marked wrong for saying so.",
+        "voorstel": "**e.** (I) Bij de laatste index bestaat `worpen[i + 1]` niet. Is de laatste worp een 6, dan krijg je een `IndexError`. Is het geen 6, dan stopt `and` na de eerste vergelijking en merk je niets, maar de grens is wel fout."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the key's loop with `range(len(worpen))`: `[1,6,6,2]` finishes without an error, while `[1,2,6]` raises IndexError, because `and` only evaluates `worpen[i + 1]` when `worpen[i] == 6`. In a simulation of 100 throws the error appeared in about 17% of runs, so most students who try it will see no error, although the key says they get one.",
+        "voorstel": "**e.** (I) Bij de laatste index bestaat `worpen[i + 1]` niet. Is de laatste worp een 6, dan krijg je een `IndexError`. Is de laatste worp geen 6, dan slaat Python bij `and` de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 1 | 1 | \"De eerste vier kaarten van het spel.\" |",
+        "uitleg": "Slide 11 uses [4, 9, 2, 12], but the first four cards of the game on slide 3 are 4, 9, 2, 7 (12 is the fifth card). The animation on slide 11 in slides.md says the same: 'De eerste kaarten van het spel.' Students who remember the cards will notice the mismatch.",
+        "voorstel": "\"Vier kaarten uit het spel: 4, 9, 2 en 12.\" (pas ook de tekst bij stap 1 van `stappenG` in slides.md aan)"
+      },
+      "tweede": null
+    }
+  ]
+}

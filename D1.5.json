@@ -1,0 +1,40 @@
+{
+  "les": "D1.5",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.5-if-en-else",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Tweesprong.vue",
+        "citaat": "weg: [210, 24], start: [210, 24], vraag: [210, 66], waar: [26, 190], onwaar: [394, 190], na: [112, 296],",
+        "uitleg": "On slide 10 (if without else), when 120 is False the ball jumps straight from 'vraag' (210,66) to 'na' (112,296). That straight line crosses the left True block (x 8–202, y 190–250): at y=190 the ball is at x≈157. The lit path is on the right, and the lesson plan has students predict 'links of rechts?' before click 7, but the ball visibly moves down-left through 'Stap maar in!'.",
+        "voorstel": "Let the ball follow the right-hand path when the block is skipped (via about (315,112) and (315,270) to the last block), for example with keyframes or offset-path."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?",
+        "uitleg": "Line 2 contains two errors (`=` and the missing colon), and nothing in the lesson tells students which one Python reports first. Exercise 4 never says to type and run the program, and the lesson plan lists computers only for exercises 3, 6 and 7, so students working on paper can only guess.",
+        "voorstel": "**b.** Typ het foute programma over en voer het uit. Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "**c.** (I) Het blok onder `else`: `4 > 4` is False, dus het programma laat `b` zien.",
+        "uitleg": "Which block runs depends on the student's own program. With the equally correct `if a >= b:`, the input 4 and 4 gives `4 >= 4` = True, so the `if` block runs. The key only accepts the `else` block.",
+        "voorstel": "Voeg toe: 'Wie `a >= b` schreef, antwoordt: het blok onder `if`, want `4 >= 4` is True. Dat is ook goed.'"
+      },
+      "tweede": null
+    }
+  ]
+}

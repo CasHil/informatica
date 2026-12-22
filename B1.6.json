@@ -1,0 +1,62 @@
+{
+  "les": "B1.6",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "en 3 7 5 1 (de paren achter elkaar geplakt).",
+        "uitleg": "For 7 3 5 1 the two pairs merge to 3 7 and 1 5, so gluing the merged pairs together gives 3 7 1 5. The sequence 3 7 5 1 would mean the second pair was never merged, so the teacher would look for the wrong answer on the exit tickets.",
+        "voorstel": "en 3 7 1 5 (de paren achter elkaar geplakt)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Moment 4, A: `links[i]` gelezen als het eerste getal. C: de verkeerde wijzer schuift door. D: beide fouten.",
+        "uitleg": "The diagnoses for A and D don't fit the options. Reading `links[i]` as the first number gives 2, so it cannot lead to A (`append(5)`, i becomes 2). A is what you get by taking the `if` branch (treating 5 <= 3 as true), and it has both the wrong number and the wrong pointer. D (`append(5)`, j becomes 1) has the correct pointer and only the wrong number, so it is not 'both errors'.",
+        "voorstel": "Moment 4, A: het `if`-blok genomen (`5 <= 3` als waar gelezen). C: de verkeerde wijzer schuift door. D: de goede wijzer, maar het verkeerde getal."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, leest links[i] als het kleinere getal of vergeet dat i al 1 is. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, doet beide fout.",
+        "uitleg": "A student who forgets that i is already 1 compares links[0] = 2 with 3 and would say append(2), which is not option A (`append(5)`, i becomes 2). D (`append(5)`, j becomes 1) moves the correct pointer and only appends the wrong number, so it is not wrong on both counts. A is the option that has both wrong.",
+        "voorstel": "Wie A kiest, neemt het if-blok (leest 5 <= 3 als waar): getal en wijzer fout. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, schuift de goede wijzer door maar pakt het verkeerde getal."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Na ronde 4 is `links` op. De tweede lus onderaan doet niets, de derde zet de 9 erachter.",
+        "uitleg": "There are only two loops 'onderaan', and the second of those (`while j < len(rechts)`) is the one that does append the 9. The writer is counting all three loops of the function, so 'de tweede lus onderaan' reads as the opposite of what is meant.",
+        "voorstel": "Na ronde 4 is `links` op. De eerste lus onderaan (`while i < len(links)`) doet niets, de tweede (`while j < len(rechts)`) zet de 9 erachter."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"vraag\": \"Hoe vaak moet je knippen tot er alleen losse kaarten zijn?\"",
+        "uitleg": "Going from 8 cards to single cards takes 7 cuts (1 + 2 + 4) in 3 rounds. A student who counts cuts would answer 7, while the given answer is 'Drie keer'.",
+        "voorstel": "Hoeveel splitsrondes zijn er nodig tot er alleen losse kaarten zijn?"
+      },
+      "tweede": null
+    }
+  ]
+}

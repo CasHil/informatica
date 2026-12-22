@@ -1,0 +1,97 @@
+{
+  "les": "G1.3",
+  "map": "lessen/G-algoritmiek/G1-complexiteit/G1.3-het-handelsreizigersprobleem",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Hoeveel steden is dat meer dan in opdracht 2b?",
+        "uitleg": "Havo students do 4a in class, but 2b is homework (slide 15: \"Havo: opdracht 2a, 3a tot en met 3d, 4a\"; lesson plan: \"2b | Tot hoeveel steden? | huiswerk\"). In class they don't yet have the 2b result (17 cities) that this question asks them to compare with.",
+        "voorstel": "Hoeveel steden is dat meer dan de 17 steden die met 10⁹ rondreizen per seconde binnen een dag lukken? (Geef dan in 2b niet meer weg dan nodig, of zet 2b bij het werk in de les vóór 4a.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 and the lesson plan have havo students do 4a in class, while 2b is homework. The second question of 4a asks for a comparison with the 2b answer (17 cities), which they don't have yet.",
+        "voorstel": "Voeg in werkblad.md aan het begin van 4a toe: \"Maak eerst opdracht 2b.\" Zet op slide 15: \"Havo: opdracht 2a, 2b, 3a tot en met 3d, 4a\" en zet 2b ook in het lesplan voor havo bij \"in de les\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij rondreizen geeft één stad erbij n − 1 keer zoveel werk: bij 20 steden 19 keer.",
+        "uitleg": "The worksheet asks what one extra city costs at 20 cities. Going from 20 to 21 cities multiplies the work by (20!/2)/(19!/2) = 20, not 19. The factor 19 belongs to the step from 19 to 20, so a student who correctly answers 20 would be marked wrong.",
+        "voorstel": "Bij rondreizen geeft de stap van n naar n + 1 steden n keer zoveel werk: van 20 naar 21 steden 20 keer (van 19 naar 20 steden 19 keer)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "The key's 19 is right for the step from 19 to 20 cities (19!/2 ÷ 18!/2 = 19), but the step from 20 to 21 cities multiplies the work by 20, as computed. The worksheet phrase \"één stad erbij kost (bij 20 steden)\" allows both readings, so a student answering 20 could be marked wrong.",
+        "voorstel": "werkblad.md 4b: \"Vergelijk hoeveel keer zoveel werk de stap van 19 naar 20 steden kost met één n erbij bij 2ⁿ.\" antwoorden.md 4b: \"Bij rondreizen geeft de stap van n − 1 naar n steden n − 1 keer zoveel werk: van 19 naar 20 steden 19 keer.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "rondreis.py",
+        "citaat": "alle_steden = [(random.randint(0, 100), random.randint(0, 100)) for _ in range(10)]",
+        "uitleg": "Only 10 cities are generated, yet the comment (and the lesson plan) says what n = 11 and n = 13 take. If someone extends the range, alle_steden[:11] or [:13] silently returns 10 cities: it prints n = 11 with 362880 tries in about 1 second instead of 3628800 tries in about 10 seconds.",
+        "voorstel": "alle_steden = [(random.randint(0, 100), random.randint(0, 100)) for _ in range(13)]"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running it shows alle_steden[:11] and [:13] both return only 10 cities, so extending the range as the comment suggests silently gives wrong counts and times. Generating 13 cities with the same seed keeps the first 10 identical, so the current results don't change.",
+        "voorstel": "alle_steden = [(random.randint(0, 100), random.randint(0, 100)) for _ in range(13)]",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Bij n steden zijn er **(n − 1)! / 2** rondreizen.",
+        "uitleg": "This box sits above Opdracht 0, so during the discovery phase students can answer 0b directly (4!/2 = 12). The lesson plan says \"Zeg tot slide 6 niets over n!\" and \"de klas telt eerst zelf de rondreizen\".",
+        "voorstel": "Move the box 'Wat je nodig hebt' to below Opdracht 0, just above Opdracht 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "0,98 / 0,083 ≈ 12: iets meer dan 9, omdat de meting klein is.",
+        "uitleg": "The program also does more work per ordering, because lengte() loops over n cities. The expected time ratio is therefore about 9 · 10/9 = 10, not 9, and the gap is not only due to the small measurement. The same applies to the prediction in 6a.",
+        "voorstel": "0,98 / 0,083 ≈ 12. Verwacht is ongeveer 10: 9 keer zoveel volgordes, en elke volgorde is ook een stuk langer om op te tellen (10 in plaats van 9). Bij zulke korte metingen schommelt de uitkomst bovendien. De orde van grootte klopt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "12, 16, 18: de leerling gebruikt n · 2 of n².",
+        "uitleg": "For 6, 8 and 9 cities, 12, 16 and 18 are only n · 2. The n² mistake would give 36, 64 and 81.",
+        "voorstel": "12, 16, 18: de leerling gebruikt n · 2. 36, 64, 81: de leerling gebruikt n²."
+      },
+      "tweede": null
+    }
+  ]
+}

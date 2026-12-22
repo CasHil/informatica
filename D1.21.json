@@ -1,0 +1,18 @@
+{
+  "les": "D1.21",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.21-bibliotheken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De leerlingen krijgen een kaart met acht functies uit random en math, en drie wensen.",
+        "uitleg": "The card has eight entries but only seven are functions (randint, choice, shuffle, random, sqrt, floor, ceil). The eighth is math.pi, which the worksheet explicitly calls not a function: \"geen haakjes: dit is een getal, geen functie\". The lesson plan also lists treating math.pi as a function as a misconception.",
+        "voorstel": "De leerlingen krijgen een kaart met zeven functies uit random en math (en het getal math.pi), en drie wensen."
+      },
+      "tweede": null
+    }
+  ]
+}

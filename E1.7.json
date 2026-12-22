@@ -1,0 +1,86 @@
+{
+  "les": "E1.7",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.7-adressen-namen-en-routes",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Voorspel eerst: weet R1 de hele route naar de server? Klik door tot stap 5.",
+        "uitleg": "R1 is at click 4, not 5. In PakketReis.vue the frames are: 0 name only, 1 DNS question, 2 DNS answer, 3 packet at Sam, 4 R1 with R1's table, 5 R2 with R2's table. The answer (\"Bij stap 5 staat dat in zijn tabel\") therefore points students to R2's table. The Adres questions in the same file number steps by click (\"Ga naar stap 2\" shows the 0–255 range at click 2).",
+        "voorstel": "Vraag: \"Klik door tot stap 4.\" Antwoord: \"Bij stap 4 staat dat in zijn tabel.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In PakketReis.vue R1's table appears at click 4 and click 5 shows R2's table, while the Adres question in the same file counts steps by click (\"stap 2\" is click 2, stappenMax 2). The viewer's step label is not among the files, but with 1-based labels the Adres question would be wrong instead, so the proposed wording avoids step numbers.",
+        "voorstel": "Vraag: \"Voorspel eerst: weet R1 de hele route naar de server? Klik door tot het pakketje bij R1 is.\" Antwoord: \"Nee. R1 kijkt naar het begin van het adres (203.0.113) en zegt alleen: geef het aan R2. Dat zie je in zijn tabel als het pakketje bij R1 is.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Elke router kent alleen de volgende stap, en heeft voor een storing een reserveregel in zijn tabel.",
+        "uitleg": "Not every router has a backup rule. In this lesson's own tables only R1 has one; R2, R3 and R4 have a single rule per prefix (PakketReis.vue and kaarten.md). In real networks, too, a router does not necessarily have an alternative route. Students would learn this as the key takeaway.",
+        "voorstel": "Elke router kiest alleen de volgende stap. R1 heeft hier een reserveregel voor als R2 uitvalt. Zo vindt het pakketje toch een weg, zonder dat iemand de hele route plant."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The \"kern\" says every router has a backup rule, but in PakketReis.vue and kaarten.md only R1 has a second rule for 203.0.113; R2, R3 and R4 have one rule per prefix. Students would take this false generalisation away as the main point.",
+        "voorstel": "Elke router kiest alleen de volgende stap. R1 had hier een reserveregel voor als R2 uitvalt. Zo kwam het pakketje toch aan, zonder dat iemand de hele route plande.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Welk adres geeft DNS voor school.example.nl?",
+        "uitleg": "The question slide has no DNS table, and school.example.nl is never looked up on the previous slide (the clicks show only www, mail and shop). Students would have to remember an IP address they had no reason to memorise. Learning goal 2 is to look it up with a DNS table. The notes confirm \"De klas doet het zonder tabel\".",
+        "voorstel": "Show the DNS table on this slide (or keep it on screen next to the question)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The notes show that asking without the table is deliberate, but school.example.nl only appears as one of four rows on the previous slide and is never looked up in its three clicks. The question therefore tests memory of an arbitrary address, whereas learning goal 2 is converting a name using a DNS table.",
+        "voorstel": "Zet op de dia, boven de keuzes:\n\n| naam | adres |\n| --- | --- |\n| example.com | 203.0.113.80 |\n| www.example.nl | 198.51.100.25 |\n| mail.example.nl | 198.51.100.26 |\n| school.example.nl | 192.0.2.40 |\n\nPas de notitie aan: \"CONTROLE 3 (0:26 tot 0:27). De klas zoekt de naam op in de tabel: eerst de naam, dan het adres in dezelfde rij.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Adres.vue",
+        "citaat": "<span v-if=\"stap === 0\">Het adres van een laptop thuis.</span>",
+        "uitleg": "The component takes the address as a prop, and verkennen.json lets students choose 255.255.255.255 or 0.0.0.0. The caption then calls these the address of a laptop at home. That is false: 255.255.255.255 is the broadcast address, and 0.0.0.0 is not an address a laptop on a network has.",
+        "voorstel": "Use a neutral caption such as \"Een IPv4-adres.\", or show the laptop sentence only when the address is 192.0.2.10."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Achter elke regel staat de tijd tot dat punt, in milliseconden (ms).",
+        "uitleg": "Traceroute reports round-trip times (to that hop and back), not the one-way time to that point.",
+        "voorstel": "Achter elke regel staat de tijd heen en terug naar dat punt, in milliseconden (ms)."
+      },
+      "tweede": null
+    }
+  ]
+}

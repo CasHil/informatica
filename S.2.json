@@ -1,0 +1,56 @@
+{
+  "les": "S.2",
+  "map": "lessen/S-start/S-start/S.2-van-probleem-naar-stappenplan",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "\"Zoek de eerste regel waarna de robot niet meer staat waar jij hem wilt.\"",
+        "uitleg": "Applied to Sam's plan, this rule gives the wrong answer. After rule 3 (`draai links`) the robot is still on C3, exactly where it should be; only its direction is wrong. The first rule after which it stands in the wrong place is rule 4 (B3), which is distractor C, although the correct answer is rule 3. The lesson plan (slide 9) has the correct version: \"niet meer staat of kijkt zoals jij bedoelde\".",
+        "voorstel": "\"Zoek de eerste regel waarna de robot niet meer staat of kijkt zoals jij bedoelde.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running Sam's plan shows that after rule 3 the robot is still on C3 and only faces the wrong way (left); it first stands on a wrong square (B3) after rule 4. The rule in the notes of the 'Welke regel moet Sam verbeteren?' slide therefore points to distractor 'Regel 4', while the lesson plan and verkennen.json correctly include the viewing direction.",
+        "voorstel": "\"Zoek de eerste regel waarna de robot niet meer staat of kijkt zoals jij bedoelde.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "9 of meer: vier keer vooruit van rij 1 naar rij 4, of een omweg.",
+        "uitleg": "Using `vooruit` four times instead of three for rows 1 to 4 gives 4 + 1 (turn) + 3 = 8 commands, not 9 or more; the robot ends on D5. Since 8 is accepted as correct (turn first, then walk), the whiteboard count does not catch this common mistake.",
+        "voorstel": "Moment 5, 6: de draai vergeten. 8 kan goed zijn (eerst draaien), maar ook fout (vier keer vooruit van rij 1 naar rij 4, de robot eindigt dan op D5): controleer de eindplek. 9 of meer: te veel stappen of een omweg."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running it shows that four times `vooruit`, `draai rechts`, three times `vooruit` is 8 commands and ends on D5, so the count alone looks like the accepted 8-command answer. The same mistake on the turn-first route gives 9 commands, so '9 of meer' only catches that variant.",
+        "voorstel": "Moment 5, 6: de draai vergeten. 8 kan goed zijn (eerst draaien, dan lopen), maar ook fout (vier keer vooruit van rij 1 naar rij 4, de robot eindigt dan op D5): controleer dus ook het eindvakje. 9 of meer: een stap te veel of een omweg.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Moment 4, links: kijkt vanuit zichzelf. Laat het werkblad een kwartslag draaien.",
+        "uitleg": "At moment 4 the robot has only done three times `vooruit` from A1, so it still faces up. Its left and right are then the same as the student's, so answering 'links' cannot come from using one's own point of view, and the suggested remedy does not address it. The same diagnosis appears in antwoorden.md under opdracht 1 (\"de leerling kijkt vanuit zichzelf en niet vanuit de robot\").",
+        "voorstel": "Moment 4, links: haalt links en rechts door elkaar of weet niet waar de vlag ligt ten opzichte van de robot. Laat de leerling aanwijzen waar de vlag ligt en de gum die kant op draaien. (Pas ook de uitleg bij opdracht 1 in antwoorden.md aan.)"
+      },
+      "tweede": null
+    }
+  ]
+}

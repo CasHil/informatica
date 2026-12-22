@@ -1,0 +1,48 @@
+{
+  "les": "B3.2",
+  "map": "lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "CONTROLE 4b (wisbordje): \"Drie toestanden en twee symbolen: is een tekening met vijf pijlen compleet? Ja of nee.\" Goed: nee, compleet is zes pijlen",
+        "uitleg": "A complete diagram needs six transitions, not six arrows. The lesson's own kluis (slides 7 and 9) and lamp (slides 10 and 14) each have five arrows and are complete, because one arrow carries two symbols (\"A, B\" / \"kort, lang\"): 1+1+1+1+2 = 6. A student who correctly answers \"ja, dat kan\" is marked wrong, and the others learn that complete means six arrows. The same question and explanation are in lesplan.md (moment 4b: \"compleet is zes pijlen\").",
+        "voorstel": "In slides.md en lesplan.md: \"Drie toestanden en twee symbolen: is een tekening met vijf overgangen compleet? Ja of nee.\" Goed: nee, compleet is zes overgangen, per cirkel één per symbool (een pijl met \"A, B\" telt voor twee, dus vijf pijlen kunnen wel genoeg zijn)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The kluis (slides 7 and 9) and the lamp (slides 10 and 14) each have five arrows and are complete, because one arrow (\"A, B\" or \"kort, lang\") covers two transitions. So \"ja, dat kan\" is a correct answer to \"vijf pijlen\" that the key marks wrong, and \"compleet is zes pijlen\" contradicts slide 7 and answers 1c. The same wording is in lesplan.md, moment 4b.",
+        "voorstel": "slides.md: CONTROLE 4b (wisbordje): \"Drie toestanden en twee symbolen: is een tekening met vijf overgangen compleet? Ja of nee.\" Goed: nee, compleet is zes overgangen, per cirkel één per symbool. Een pijl met \"A, B\" telt voor twee, dus een tekening met vijf pijlen kan wel compleet zijn.\n\nlesplan.md, rij 4b: vraag \"Drie toestanden en twee symbolen: is een tekening met vijf overgangen compleet? (ja of nee)\"; onder de 80%: \"Herhaal: compleet is zes overgangen, per cirkel één per symbool; een pijl met twee symbolen telt voor twee\".\n\nlesplan.md, foute antwoorden: \"Moment 4b, ja: de leerling ziet niet dat er per cirkel voor elk symbool een overgang nodig is.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3 De pijl van nergens naar de begintoestand (doel 2: lezen begint bij de begintoestand).",
+        "uitleg": "The speaker note assigns exit-ticket question 3 to learning goal 2, but lesplan.md says \"(doel 1: de pijl van nergens)\" and antwoorden.md says \"3. (R) Doel 1.\" This affects how the teacher records the results per goal.",
+        "voorstel": "3 De pijl van nergens naar de begintoestand (doel 1: de beginpijl hoort bij het tekenen)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Een tekening van een machine met toestanden heet een **automaat**.",
+        "uitleg": "The automaton is the machine or model itself; the drawing is only one representation of it (a toestandsdiagram), and the overgangstabel describes the same automaton. This definition teaches that the drawing is the automaton, so a table would not describe one.",
+        "voorstel": "Een machine met toestanden en overgangen heet een **automaat**. Je kunt hem als tabel opschrijven of tekenen (een toestandsdiagram). De tekening heeft een **cirkel** per toestand, ..."
+      },
+      "tweede": null
+    }
+  ]
+}

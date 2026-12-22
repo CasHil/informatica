@@ -1,0 +1,29 @@
+{
+  "les": "D1.6",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/LogicaStappen.vue",
+        "citaat": "const reden = b.h ? 'Wat tussen haakjes staat, gaat eerst.' : b.t === 'and' ? 'and gaat vóór or.' : 'or komt als laatste.'",
+        "uitleg": "With `(a or b) and c` (an option and an exercise in verkennen.json), step 1 computes the `or` in parentheses. Step 2 then computes the `and`, and its caption says \"and gaat vóór or.\", although the student has just seen the `or` done before the `and`. The same happens with `not (a or b) and c`.",
+        "voorstel": "Toon 'and gaat vóór or.' alleen als er buiten de haakjes nog een `or` in de uitdrukking staat; gebruik anders bijvoorbeeld 'Nu is de and aan de beurt.'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/LogicaStappen.vue",
+        "citaat": "Python rekent niet van links naar rechts, maar in een vaste volgorde",
+        "uitleg": "Precedence (`not` before `and` before `or`) decides how the expression is grouped, but Python does evaluate the operands from left to right and short-circuits. In `a or b and c` with a True, Python looks at `a` first and never computes `b and c`. Students would have to unlearn \"niet van links naar rechts\" later.",
+        "voorstel": "Bij `and`, `or` en `not` geldt een vaste voorrang: haakjes, dan `not`, dan `and`, dan `or`."
+      },
+      "tweede": null
+    }
+  ]
+}

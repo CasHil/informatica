@@ -1,0 +1,48 @@
+{
+  "les": "D1.23",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.23-practicum-kern-bouwen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Testen met toeval is lastig. Tip voor het tweetal: laat `gooi` tijdens het testen een vast getal teruggeven (`return 4`, daarna `return 1`).",
+        "uitleg": "With `return 1`, running the whole program never ends. `speel_beurt` rolls 1, sets `keuze = \"s\"` and returns 0 without ever calling `input`. So `while tel_op(beurten) < DOEL` stays 0 < 30 and keeps printing forever. A pair following this tip gets stuck.",
+        "voorstel": "Testen met toeval is lastig. Tip voor het tweetal: laat `gooi` tijdens het testen een vast getal teruggeven (`return 4`, daarna `return 1`) en test dan alleen `print(speel_beurt())`. Met `return 1` stopt het hele programma nooit, omdat je nooit punten haalt."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I simulated the dice game with `gooi` fixed at 1: every turn scores 0 without calling `input`, so `while tel_op(beurten) < DOEL` never ends (stopped by an output limit). With a fixed 4, choosing `s` lets the game finish normally, so only the `return 1` step traps a pair that runs the whole program; calling `speel_beurt()` once on its own is safe only if the main loop is disabled too.",
+        "voorstel": "Testen met toeval is lastig. Tip voor het tweetal: laat `gooi` tijdens het testen een vast getal teruggeven (`return 4`, daarna `return 1`). Dat is een voorlopige versie die je als proefgegevens gebruikt. Test met `return 1` alleen `print(speel_beurt())` en zet de `while`-lus van het hoofdprogramma zolang als commentaar (`#`): je haalt dan nooit punten, dus die lus stopt niet.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "keuze = input(\"t = toevoegen, l = lijst, s = stoppen: \")",
+        "uitleg": "The worksheet presents this as the menu of the uitleenlijst (\"Zo ziet het menu van de uitleenlijst eruit\"), but it lacks the `p = per persoon` choice that calls `tel_spullen`. The answer key skeleton and core use \"t = toevoegen, l = lijst, p = per persoon, s = stoppen: \", and slides 3 and 7 are about `tel_spullen`.",
+        "voorstel": "Voeg `p = per persoon` toe aan de invoervraag en voeg de tak `elif keuze == \"p\":` toe met `wie = input(\"Wie? \")` en `print(wie, \"heeft\", tel_spullen(spullen, wie), \"spullen van mij\")`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Wie bij moment 4 fout had, begint met jou aan stap 2.",
+        "uitleg": "Moment 4 checks what a randgeval is (`gemiddelde([])`), but stap 2 of the worksheet is writing voorlopige versies, which has nothing to do with edge cases. Stap 2 matches moment 2 (are all functions in a geraamte finished?), and edge-case tests are first written in stap 4. The teacher can't tell which was meant.",
+        "voorstel": "Wie bij moment 2 fout had, begint met jou aan stap 2."
+      },
+      "tweede": null
+    }
+  ]
+}

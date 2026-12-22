@@ -1,0 +1,48 @@
+{
+  "les": "B2.1",
+  "map": "lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "De volgorde is belangrijk: eerst Mo naar Eva, dan Daan naar Mo. Andersom is Eva kwijt.",
+        "uitleg": "In opdracht 4f this is false for the code shown, because the 2 is typed in literally. If you run `geheugen[1][\"volgende\"] = 5` first and then `geheugen.append({\"naam\": \"Mo\", \"volgende\": 2})`, you get exactly the same chain: Yara, Noor, Sam, Daan, Mo, Eva. A student who writes the two lines in that order is correct but would be marked wrong.",
+        "voorstel": "Hier maakt de volgorde van de twee regels niet uit, omdat je het vakjesnummer 2 zelf invult: beide volgordes zijn goed. De volgorde telt wel als je het nummer uit de keten leest (\"volgende\": geheugen[1][\"volgende\"]): pas je dan eerst Daan aan, dan wijst Mo naar zichzelf en ben je Eva kwijt."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran both orders with the literal 2, and each gives Yara, Noor, Sam, Daan, Mo, Eva, so \"Andersom is Eva kwijt\" is false for this code and a correct answer could be marked wrong. Order only matters if the number is read from the chain: after changing Daan first, `\"volgende\": geheugen[1][\"volgende\"]` makes Mo point to herself and Eva is lost.",
+        "voorstel": "Vervang \"De volgorde is belangrijk: eerst Mo naar Eva, dan Daan naar Mo. Andersom is Eva kwijt.\" door: \"Hier mogen de twee regels ook andersom, omdat je het vakjesnummer 2 zelf invult. De volgorde telt wel als je dat nummer uit de keten leest (`\"volgende\": geheugen[1][\"volgende\"]`): pas je dan eerst Daan aan, dan wijst Mo naar zichzelf en ben je Eva kwijt.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Daar gaat de volgende les over.",
+        "uitleg": "The notes of slide 17 say the next lesson is about using a rij at its fast end (appending at the back). But the last slide says \"Volgende les: tupels en records\", and the lesson plan also gives B2.2 Tupels en records as the next lesson.",
+        "voorstel": "Zeg: \"Slim: dan gebruik je de rij aan de kant waar hij snel is.\" (De zin \"Daar gaat de volgende les over\" schrappen, of de juiste latere les noemen.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "voor 5b `while` (D1.7), en voor 5c de klassen uit D1.26",
+        "uitleg": "Opdracht 5c only asks how many steps `lengte` takes for n nodes and needs no classes. The exercise that uses classes is 5d, as the worksheet and the lesson plan's own table (\"5d | De keten als klasse (D1.26)\") show. As written, the teacher would think the core vwo route requires D1.26.",
+        "voorstel": "voor 5b `while` (D1.7), en voor 5d (extra) de klassen uit D1.26"
+      },
+      "tweede": null
+    }
+  ]
+}

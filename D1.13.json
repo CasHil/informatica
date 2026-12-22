@@ -1,0 +1,18 @@
+{
+  "les": "D1.13",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.13-lijsten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fout: bij a `\"di\"` en bij f `\"wo\"` (tellen vanaf 1).",
+        "uitleg": "Counting from 1 cannot produce \"di\" for a (`dagen[0]`), because there is no element number 0 in that way of counting. It does explain f (`dagen[3]` read as the third element, \"wo\"), and for b (`dagen[4]`, the fourth element) it gives \"do\".",
+        "voorstel": "Veelgemaakte fout: bij b `\"do\"` en bij f `\"wo\"` (tellen vanaf 1)."
+      },
+      "tweede": null
+    }
+  ]
+}

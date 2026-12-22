@@ -1,0 +1,59 @@
+{
+  "les": "D1.9",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| **Eisen** (A1, vanaf fase 4; havo: exit-ticket vraag 1) |",
+        "uitleg": "For havo, this rubric row is scored on exit-ticket question 1. The row gives 2 points only for 'volledig, met het randgeval' and 1 point if 'het randgeval ontbreekt'. The question asks only for one requirement and one test, with no edge case. The same answer key says: 'Goed is elke eis die je kunt testen, met een test waarin invoer en verwachte uitvoer allebei genoemd zijn.' A fully correct havo answer could therefore get only 1 point.",
+        "voorstel": "Voeg aan de rij toe: 'Havo (exit-ticket vraag 1): 1 punt = eis te testen, maar de test mist invoer of verwachte uitkomst; 2 punten = eis te testen met een volledige test.'"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The rubric scores havo on exit-ticket question 1 and gives 2 points only for requirements that are complete 'met het randgeval', but slide 14 and the lesson plan ask for just one requirement and one test. The answer key counts any testable requirement with input and expected output as good, and nothing nearby says how to score that for havo, so a fully correct answer could get only 1 of 2 points.",
+        "voorstel": "Zet direct onder de tabel van het beoordelingsmodel: \"Havo, onderdeel Eisen (exit-ticket vraag 1): 0 punten = geen eis, of een eis die je niet kunt testen; 1 punt = de eis is te testen, maar de test ontbreekt of mist de invoer of de verwachte uitkomst; 2 punten = de eis is te testen en de test noemt de invoer én de verwachte uitkomst. Een randgeval is hier niet nodig.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Elke keer dat je het programma start, is het een ander getal.",
+        "uitleg": "`random.randint(1, 100)` can return the same number on consecutive runs (chance 1 in 100), so students would learn that random choices never repeat. The answer key (phase 5) itself relies on repeats being possible: 'Kiest de computer toevallig dat getal opnieuw'.",
+        "voorstel": "Elke keer dat je het programma start, kiest de computer opnieuw. Meestal is het dan een ander getal."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Fase 1 mag een buur aftekenen die zelf fase 1 door jou afgetekend heeft.",
+        "uitleg": "The worksheet tells students that every phase is signed off by the teacher: 'laten **aftekenen** door je docent: je laat je tests zien en je docent zet er een handtekening bij.' A student would not know that a neighbour may sign phase 1.",
+        "voorstel": "In werkblad.md: 'laten **aftekenen** door je docent (fase 1 mag ook door een buur die fase 1 al afgetekend heeft).'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 14, 5 minuten.** Eerst bewaren.",
+        "uitleg": "The closing starts at 0:45 in a 50-minute lesson. The plan gives slide 14 five minutes and then slide 15 another minute ('**Slide 15, 1 minuut.**'), which ends at 0:51. The speaker notes also overlap: the exit ticket runs '0:45 tot 0:50' while the slide 15 closing starts at 0:49.",
+        "voorstel": "**Slide 14, 4 minuten.** (en in slides.md: 'EXIT-TICKET (0:45 tot 0:49)')"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "les": "E1.3",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "> **Zo werkt het.** De **teller** is het nummer van de cel met de volgende opdracht; hij begint op 0.",
+        "uitleg": "This box sits above opdracht 1, the discovery game, and already gives the teller and 'ophalen'. That answers opdracht 1c ('Wat schreef je op je kladpapier om bij te houden?'). slides.md says 'Ik zeg de woorden teller, ophalen en decoderen nog niet. De leerlingen moeten zelf merken wat ze moeten bijhouden.' The lesson plan also keeps 'Namen' out of step 0.",
+        "voorstel": "Move the 'Zo werkt het' box to just above opdracht 2, and keep only 'Het programma begint in cel 0' and the STOP rule for opdracht 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Havo: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6.",
+        "uitleg": "Both routes add up to 9 minutes (5 + 4 and 3 + 6). The slide has <Timer :minuten=\"8\" />, and the lesson plan gives 8 minutes for independent work (0:37 to 0:45).",
+        "voorstel": "Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 5."
+      },
+      "tweede": null
+    }
+  ]
+}

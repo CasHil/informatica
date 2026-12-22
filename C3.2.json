@@ -1,0 +1,48 @@
+{
+  "les": "C3.2",
+  "map": "lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Hoe lang is de computer daarmee bezig? En met een dictionary?",
+        "uitleg": "Students can't answer the second question. The worksheet gives only the loop time (50 ms per search) and nothing about how long a dictionary lookup takes. The answer key expects \"een paar microseconden per keer, samen een paar duizendste seconde\", but that figure appears only in teacher material. It also looks too high: a CPython dict lookup normally takes well under 1 µs.",
+        "voorstel": "Voeg in opdracht 5d toe: \"Eén keer opzoeken in een dictionary duurt minder dan 1 microseconde (een miljoenste seconde).\" Antwoord: samen minder dan 2 milliseconden. Pas ook \"een paar microseconden\" in het lesplan aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 5d gives no dictionary timing, so students cannot work out the time the answer key expects (at best they can say \"much shorter\" or estimate it themselves). The key is also far too high: in a run on Python 3.11 one lookup took about 0.02–0.07 µs and 2000 lookups about 0.06–0.15 ms, while the loop over a million cards took about 46 ms. So \"een paar microseconden per keer, samen een paar duizendste seconde\" is wrong, and lesplan.md repeats \"een paar microseconden\".",
+        "voorstel": "Werkblad 5d: \"Een lus langs een miljoen kaarten duurt ongeveer 50 milliseconden. Eén keer opzoeken in een dictionary duurt minder dan 1 microseconde (een miljoenste seconde). Een docent zoekt 2 000 leerlingen op, elke keer met de lus. Hoe lang is de computer daarmee bezig? En hoe lang hoogstens met een dictionary?\"\n\nAntwoorden 5d: \"Met de lus: 2 000 × 50 ms = 100 000 ms = 100 seconden, ongeveer 1,7 minuut. Met een dictionary: hoogstens 2 000 × 1 microseconde = 2 000 microseconden = 2 milliseconden. De tijden hangen af van de computer.\"\n\nLesplan, Materiaal: vervang \"een dictionary een paar microseconden\" door \"een dictionary minder dan een microseconde\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Tweetallen schrijven twee getallen voor een groepje van 4. Klik 0 laat het zien: 4 en 1.",
+        "uitleg": "The notes (\"Eerst voorspellen. Voor ik klik...\") and the lesson plan ask pairs to predict the group of 4 before seeing it. StappenTellen shows groepen[0] at click 0, so 4 and 1 are already on screen as soon as the slide opens. The planned first prediction can't happen.",
+        "voorstel": "Laat het groepje van 4 als voorbeeld zien (4 en 1) en laat de tweetallen pas voor de school voorspellen; pas dit ook in het lesplan aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Een dictionary met de datum als sleutel is goed als de leerling zegt dat er maar één afspraak per dag is.",
+        "uitleg": "With the date as key, each appointment still has two other items (title and place), but the lesson teaches that a dictionary has \"één waarde per sleutel\". For the same kind of case the notes of slide 14 say \"Wie dictionary schrijft, ziet de drie gegevens niet\". One appointment per day doesn't solve this; it would need a list or dictionary as the value, which the answer doesn't require. The same allowance is in the notes of the exit ticket slide.",
+        "voorstel": "Een dictionary met de datum als sleutel is alleen goed als de leerling zegt dat er maar één afspraak per dag is én dat titel en plaats samen de waarde zijn (bijvoorbeeld als lijst)."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "les": "F1.1",
+  "map": "lessen/F-interactie/F1-usability/F1.1-goed-en-slecht-ontwerp",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Daarna: \"Maak een kopie van de notitie.\" Een leerling doet het via het menu: vier tikken, en de teller loopt mee.",
+        "uitleg": "The counter in Pictogrammen.vue adds up every tap until \"Opnieuw\" is pressed. Just before this task the teacher taps icons 2, 3 and 4 (3 taps), so menu → Extra → Opties → Kopie maken ends with \"Kopie gemaakt, na 7 tikken.\", not 4. The notes and lesplan (\"vier tikken\") don't say to reset; only verkennen.json says \"Begin met **Opnieuw**\".",
+        "voorstel": "Daarna: tik eerst op \"Opnieuw\", en zeg dan: \"Maak een kopie van de notitie.\" Een leerling doet het via het menu: vier tikken, en de teller loopt mee."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In Pictogrammen.vue `tikken` rises with every tap and is reset only by \"Opnieuw\". After the three prediction taps, menu → Extra → Opties → Kopie maken shows \"na 7 tikken\" (simulated count), and neither the slide notes nor the lesplan says to reset.",
+        "voorstel": "Daarna: tik eerst op \"Opnieuw\" en zeg dan: \"Maak een kopie van de notitie.\" Een leerling doet het via het menu: vier tikken, en de teller loopt mee.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "> Komt het probleem vóór je actie? Dan is het vraag 1. Erna, en je ziet niets? Vraag 2. Erna, en je kunt niet terug? Vraag 3.",
+        "uitleg": "This rule doesn't cover error prevention, which the key uses for 2f (and slide 13 for the impossible date): a closed day that can still be chosen is not a case of \"je kunt niet terug\". A student can reasonably answer 1, since the app offers something you shouldn't be able to do, much like the door handle. The key accepts only 3.",
+        "voorstel": "Komt het probleem vóór je actie? Dan is het vraag 1. Erna, en je ziet niet wat er gebeurde? Vraag 2. Laat het ontwerp je een fout maken, of kun je die niet herstellen? Vraag 3."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet rule gives question 3 only for \"je kunt niet terug\", while the key puts 2f there because the design should have prevented the mistake, so a student following the rule can reasonably answer 1. Slide 13 shows a similar case (the impossible date) under question 3, but the written rule still omits prevention; the first reader's replacement would also pull the door handle into question 3, so use the wording below.",
+        "voorstel": "> Weet je niet wat je kunt doen? Dan is het vraag 1. Weet je niet wat er gebeurt of gebeurd is? Vraag 2. Kun je iets kiezen of invullen wat niet kan, of kun je een vergissing niet herstellen? Vraag 3.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De knop \"Docent: de verborgen regel\" laat alleen ik zien, pas als de klas er echt niet uitkomt.",
+        "uitleg": "No button has that label. In VerwarrendFormulier.vue the button reads \"Toon de verborgen regel\". lesplan.md (Materiaal) uses the same wrong label.",
+        "voorstel": "De knop \"Toon de verborgen regel\" gebruik alleen ik, pas als de klas er echt niet uitkomt. (Ook in lesplan.md aanpassen.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Een onderzoeker heeft tientallen echte problemen bekeken en er tien regels uit gehaald.",
+        "uitleg": "Nielsen's ten heuristics (1994) come from an analysis of 249 usability problems, so hundreds, not tens.",
+        "voorstel": "Een onderzoeker heeft honderden echte problemen (249) bekeken en daaruit tien regels afgeleid."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Uit domein E is niets nodig: een school die F eerder geeft, kan deze les zonder aanpassing geven.",
+        "uitleg": "The warm-up on slide 2 (both in the notes and in this lesplan) asks a second question \"uit E2.1\" about the three properties a threat can affect (confidentiality, integrity, availability). Students at a school that teaches F before E can't answer it, so the lesson does need a change there.",
+        "voorstel": "Uit domein E is niets nodig; een school die F eerder geeft, slaat alleen de tweede ophaalvraag van slide 2 (uit E2.1) over."
+      },
+      "tweede": null
+    }
+  ]
+}

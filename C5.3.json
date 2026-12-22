@@ -1,0 +1,29 @@
+{
+  "les": "C5.3",
+  "map": "lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De computer werkt van boven naar beneden, behalve SELECT: dat komt als laatste",
+        "uitleg": "SELECT is not last. The parenthesis in the same sentence says \"dan SELECT, dan ORDER BY\", so ORDER BY comes after SELECT. A teacher reading this aloud would contradict themselves. The lesson plan puts it correctly: \"de computer doet het pas na FROM, WHERE en GROUP BY\".",
+        "voorstel": "De computer werkt van boven naar beneden, behalve SELECT: dat komt pas na FROM, WHERE en GROUP BY (en vóór ORDER BY)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/GroepRekenen.vue",
+        "citaat": "const kol = f === 'AVG' ? 'ROUND(AVG(cijfer), 1)' : f ? `${f}(cijfer)` : 'cijfer'",
+        "uitleg": "For the COUNT step the component displays `SELECT vak_id, COUNT(cijfer)`. The lesson plan says \"`COUNT(kolom)` komen niet voor\", and the slides, worksheet and answer key teach only `COUNT(*)`. Students exploring this animation meet a form that has not been explained.",
+        "voorstel": "Show `COUNT(*)` in the COUNT step, for example: const kol = f === 'AVG' ? 'ROUND(AVG(cijfer), 1)' : f === 'COUNT' ? 'COUNT(*)' : f ? `${f}(cijfer)` : 'cijfer'."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "les": "P.8",
+  "map": "lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Wie 6 of 7 schreef, keek niet naar de streep. Wie 5 schreef, sloeg de zoekfunctie over",
+        "uitleg": "The key interprets predictions made at slide 3 as if students could see the tasks, their estimates and the 60-minute line. Slide 3 shows only \"Zeven taken. Eén les. Wat past?\" and \"Schrijf op hoeveel taken je denkt dat passen.\" The tasks and the line first appear on slide 4. The lesson plan and notes only have the teacher say that there are estimates and 20 minutes per person, without giving the numbers. Students can therefore only guess, and none of the explanations in the key can apply.",
+        "voorstel": "Zet op slide 3 de zeven taken met hun schatting en de tekst '3 leden, elk 20 bouwminuten' (nog zonder tijdlijn en streep), zodat de klas echt kan voorspellen."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 3 shows only the title and \"Schrijf op hoeveel taken je denkt dat passen\"; the tasks, estimates and line first appear on slide 4. The teacher script gives 20 minutes per person and says there are estimates, but never states them, although the slide 3 note says \"Bij elke taak staat hoeveel minuten\". So students can only guess, and the key's explanations (\"keek niet naar de streep\", \"sloeg de zoekfunctie over\") cannot apply.",
+        "voorstel": "Zet op slide 3 onder de titel: '3 leden, elk 20 bouwminuten. Hoofdletters negeren (10), fout bij aantal afvangen (10), menu: gekocht erbij (6), eenheid tonen (8), zoekfunctie (40), menu in kleur (4), bestellijst mailen (60). Schrijf op hoeveel taken je denkt dat passen.' In de antwoorden: 'Wie 6 of 7 schreef, telde de minuten niet op tot 60.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De uitvoer toont melk 15 pakken, en alle oude tests geven hetzelfde",
+        "uitleg": "The task deliberately changes the output by adding 'pakken' after the number. An old test that expects the output 'melk 15' cannot give the same result afterwards. Slide 8's notes add that unchanged old tests 'hoort altijd bij klaar', and milestone 8b also requires an old test to give the same result. Students would learn that even an intended change in output must leave all test results identical, when the expected output of the affected tests has to be updated.",
+        "voorstel": "De uitvoer toont melk 15 pakken. Oude tests geven hetzelfde; alleen waar de uitvoer expres verandert, pas je eerst de verwachte uitvoer in de testtabel aan. (Neem dit ook op in de notitie bij slide 8 en bij mijlpaal 8b.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The task deliberately changes the output (\"15 wat?\" becomes \"melk 15 pakken\"), so any old test that expects the old screen output cannot give the same result. The slide 8 note says unchanged old tests are always part of done, and nothing in this lesson says to update the expected output for an intended change.",
+        "voorstel": "Antwoorden, opdracht 1: 'De uitvoer toont melk 15 pakken. De oude tests geven hetzelfde; waar de uitvoer expres verandert, pas je eerst de verwachte uitvoer in de testtabel aan.' Neem de tweede zin ook op in de notitie bij slide 8, en schrijf bij mijlpaal 8b: 'Eén oude test die je aanwijst en waarvan de uitvoer niet expres is veranderd, geeft nog hetzelfde.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, en er is reserve (minstens 5 minuten).",
+        "uitleg": "The answer key requires at least 5 minutes of reserve to sign off milestone 8a. The lesson plan's criteria for 8a say only that the summed tasks 'niet boven de capaciteit komen', and the worksheet gives no minimum either. A plan totalling 58 of 60 minutes passes by the lesson plan and fails by the answer key.",
+        "voorstel": "Zet in het lesplan (mijlpaal 8a, punt 2) en in het werkblad ook: 'en er blijft minstens 5 minuten reserve over', of schrap die eis uit de antwoorden."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The answer key's criteria for 8a require at least 5 minutes of reserve, while the lesson plan's 8a criteria only require staying within capacity, and neither the worksheet nor the slides give a minimum. A plan of 58 out of 60 minutes would be signed off under one and refused under the other.",
+        "voorstel": "Lesplan, mijlpaal 8a, punt 2: 'de taken keer 1,5 zijn opgeteld, niet boven de capaciteit komen en minstens 5 minuten reserve overlaten;'. Werkblad, onder opdracht 2c: 'Houd minstens 5 minuten reserve over.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "De groep kiest taak 1 tot en met 4.",
+        "uitleg": "The example plan fits only as a group total. The four tasks take 15, 15, 9 and 12 minutes (times 1.5), each task has one owner, and each member has 20 minutes. With three members, one person must take two tasks, and the smallest possible pair is 9 + 12 = 21 > 20. The lesson never tells groups to check the total per member, so a plan can pass while one student has too much work.",
+        "voorstel": "Voeg toe: 'Tel ook per lid: niemand krijgt meer dan 20 minuten. In het voorbeeld komt één lid op 9 + 12 = 21; een ander helpt dan met testen en vastleggen, of de taak wordt kleiner gemaakt.'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Wat P.9 nodig heeft:** het bouwlogboek met schatting en echte duur (werkblad opdracht 3)",
+        "uitleg": "The build log in worksheet opdracht 3 has no column for the estimate. Its columns are Taak, Begonnen om, Af om, Duur, Klaar-als, Alle tests, Vastgelegd en gedeeld and Afgevinkt. The estimates are only in the group table of opdracht 1, so the log that P.9 relies on to compare estimate and actual time is incomplete.",
+        "voorstel": "Voeg in de tabel van werkblad opdracht 3 een kolom 'Schatting (minuten)' toe."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "les": "P.10",
+  "map": "lessen/P-eindproject/P-eindproject/P.10-testen-met-echte-gebruikers",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Wie zes of meer momenten noemt, telde meestal Daans vraag of Ria's \"ja hoor\" mee.",
+        "uitleg": "There is a sixth valid moment. At click 5, before the crash, Ria says \"Welk nummer? Dat is toch de naam van de klus?\". The worksheet asks for every moment where she gets stuck, hesitates or says something Daan doesn't expect, and this is both a hesitation and unexpected. A student who lists it separately from the ValueError (click 6) has six correct moments, which the key treats as a counting mistake. The worksheet table also has six rows.",
+        "voorstel": "Vijf of zes momenten is goed: de twijfel bij \"Welk nummer?\" mag apart geteld worden of samen met moment 4. Daans vraag en Ria's \"ja hoor\" zijn geen momenten waarop ze vastloopt."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "At click 5 Ria says \"Welk nummer? Dat is toch de naam van de klus?\", which fits the worksheet's \"vastloopt, aarzelt of iets zegt wat Daan niet verwacht\". The component and key fold this into moment 4 (the crash at click 6), so a student who lists it separately has six valid moments, while the key suggests six usually means a counting mistake.",
+        "voorstel": "Vijf of zes momenten is goed: de twijfel bij \"Welk nummer?\" mag apart geteld worden of samen met moment 4 (de ValueError). Daans vraag en Ria's \"ja hoor\" zijn geen momenten waarop ze vastloopt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Ze zei het zelf: een dag in woorden.",
+        "uitleg": "Ria never says this. The note on the same slide quotes only \"Maandag is één, denk ik. Of begint het op zondag?\". The expectation \"een dag in woorden\" is the team's interpretation. Presenting it as her own words, in the worked example that teaches observation versus judgement, teaches students to put their inference in the tester's mouth. lesplan.md repeats it (\"Dat verzin ik niet; ze zei het zelf\").",
+        "voorstel": "Wat verwachtte ze? Dat zei ze niet letterlijk. Uit haar vraag \"Of begint het op zondag?\" leid ik af: ze denkt in dagnamen en verwacht niet te hoeven raden welk getal bij welke dag hoort. Twijfel je, vraag het dan na de test. (Pas ook lesplan.md, klik 2, aan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Ria never says she wants a day in words: the note and Testrun only have her doubt whether 1 is Monday or Sunday, and later \"Dat is donderdag, hoop ik\". The speaker notes in slides.md and the click-2 row in lesplan.md present the team's inference as her own words, in the very example that separates observation from judgement.",
+        "voorstel": "slides.md, klik 2: \"Wat verwachtte ze? Dat zei ze niet letterlijk. Ik leid het af uit haar vraag 'Of begint het op zondag?': ze denkt in dagen en verwacht niet te hoeven raden welk getal bij welke dag hoort. Twijfel je, vraag het dan na de test.\" lesplan.md, klik 2: \"Wat verwachtte ze? Dat zei ze niet letterlijk; ik leid het af uit haar vraag of de week op zondag begint: ze verwacht niet te hoeven raden.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Schrijf alleen op wat in de notitie staat.",
+        "uitleg": "Both tables ask \"Wat verwachtte hij of zij?\", but notitie A contains no expectation: it only says Ria types 7, there are two chores, and the program stops with an IndexError. The key expects \"Een melding dat die klus niet bestaat\", which a student following this instruction cannot write down.",
+        "voorstel": "Verzin geen gebeurtenissen die niet in de notitie staan. Wat de gebruiker verwachtte, leid je af uit wat ze deed of zei."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Notitie A gives only the input 7, the two chores and the stop with an IndexError, so the expectation the key asks for has to be inferred, despite \"Schrijf alleen op wat in de notitie staat\". The key's \"de lijst was weg\", which also supports its severity 3, is not in notitie A either; students can only take it from Ria's test in opdracht 1.",
+        "voorstel": "Werkblad opdracht 2: \"Verzin geen gebeurtenissen. Gebruik de notitie en wat je in de test van Ria hebt gezien. Wat de gebruiker verwachtte, leid je af uit wat hij of zij deed of zei.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/Notitie.vue",
+        "citaat": "Ze moest een dag kiezen, wachtte tien seconden en typte 4.",
+        "uitleg": "The notulist's note shown on the same slide says only \"Ria aarzelt bij \"Dag (1-7)\"\" and mentions no ten seconds. The worked example therefore adds a detail that was never observed, while the teacher says this note is what the notulist wrote down.",
+        "voorstel": "Zet in de notitie: 10:42 Ria wacht tien seconden bij \"Dag (1-7)\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Testrun.vue",
+        "citaat": "zegt: 'Daan start hem opnieuw. Mijn klus is weg. Moet ik alles opnieuw typen?'",
+        "uitleg": "The narration \"Daan start hem opnieuw\" is inside the speech bubble labelled Ria, so it appears as something Ria says. The teacher is told to read Ria's sentences aloud, and students are asked to write down what she says.",
+        "voorstel": "zegt: 'Mijn klus is weg. Moet ik alles opnieuw typen?' en zet in de regels na '(het programma is gestopt)' de regel '(Daan start het programma opnieuw)'."
+      },
+      "tweede": null
+    }
+  ]
+}

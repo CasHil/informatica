@@ -1,0 +1,78 @@
+{
+  "les": "P.2",
+  "map": "lessen/P-eindproject/P-eindproject/P.2-eisen-opstellen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Goed: een invoer, een uitkomst, een getal net op en net onder de grens.",
+        "uitleg": "The exit-ticket key requires a number on and just below the boundary. The worksheet says: \"Heeft de eis geen getal (\"toont de lijst\")? Kies dan een randgeval, zoals \"de lijst is leeg\"\", and the lesson plan accepts \"een grenstest of randgeval\". The key's own M1 and M4 also have no numeric boundary. A student who picks such a moet-eis and gives a correct edge case would be marked wrong.",
+        "voorstel": "Goed: een invoer, een uitkomst en een test op de grens (een getal net op en net onder de grens); heeft de eis geen getal, dan een randgeval, zoals een lege lijst."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket key demands a number on and just below the boundary, but werkblad.md (stap 3) tells students to use an edge case such as an empty list when a requirement has no number, and lesplan.md accepts \"een grenstest of randgeval\". The model list's own M1 and M4 have no numeric boundary, so a student who picks such a requirement could be counted wrong although they followed the instructions.",
+        "voorstel": "Goed: een invoer, een uitkomst en een test op de grens (een getal net op en net onder de grens). Heeft de eis geen getal, dan een randgeval, zoals een lege lijst.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Een tekstprogramma kan geen berichten sturen. De eis lost dus een ander probleem op en past niet bij wat het programma kan.",
+        "uitleg": "The conclusion does not follow. Being unable to send messages does not make the reminder solve a different problem: a reminder to parents is about the same problem (knowing in time who comes). These are two separate grounds for 'nu niet', and only 'cannot be done' applies here, as in N2 of the answer key: \"kan niet in een tekstprogramma\". Students would learn to mix up the two grounds.",
+        "voorstel": "Een programma dat alleen tekst toont, kan met wat we nu kennen geen berichten sturen. Daarom is het ‘nu niet’, ook al zou een herinnering Noor wel helpen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In verkennen.json, \"cannot send messages\" is followed by \"so it solves a different problem\", which does not follow, since a reminder to parents concerns the same problem of knowing who comes. Slide 7 lists \"ander probleem, of onmogelijk\" as separate grounds, and antwoorden.md gives only the second one for this wish (\"met wat we kennen. Later misschien\").",
+        "voorstel": "Een programma dat alleen tekst toont, kan met wat we nu kennen geen berichten sturen. Daarom staat de wens op ‘nu niet’, ook al zou een herinnering Noor wel kunnen helpen. Later kan het misschien.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie C of D kiest: dichtbij, maar niet op de grens zelf.",
+        "uitleg": "Option D is '310 en 330', and 310 is exactly the boundary (310 or more is full). What D lacks is the test just below it (309). The lesson plan states it correctly: \"niet op en net onder de grens\".",
+        "voorstel": "Wie C kiest: dichtbij, maar niet op de grens zelf. Wie D kiest: wel op de grens, maar niet net eronder."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Noor telt zelf wie er komt en of het er genoeg zijn. Dat kost haar tijd en ze vergeet er soms iemand bij.",
+        "uitleg": "This gives Noor a different problem from the one in the answer key and worksheet: \"weet bij regen te laat wie er komt, waardoor kinderen voor niets naar het veld gaan\". The must-have test depends on the problem statement, so students should see the same one.",
+        "voorstel": "Noor, trainer van een jeugdteam, weet bij regen te laat wie er komt, waardoor kinderen voor niets naar het veld gaan. Er moeten minstens 8 van de 14 spelers komen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Zijn er vier tot zes moet-eisen, minstens twee zou-moeten- of kan-eisen, en lost de lijst samen de probleemstelling op?",
+        "uitleg": "The milestone is checked on at least two should-have or could-have requirements, but the worksheet, slides and lesson plan never tell students this. The worksheet only asks for four to six must-haves, so a group can follow all instructions and still fall short on this point.",
+        "voorstel": "Voeg in werkblad stap 2 toe: \"Zorg ook voor minstens twee eisen die zou moeten of kan zijn.\""
+      },
+      "tweede": null
+    }
+  ]
+}

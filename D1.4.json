@@ -1,0 +1,70 @@
+{
+  "les": "D1.4",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "lesplan.md",
+        "citaat": "| 5 | 15 | Is `print(uren)` een expressie, ja of nee? | Nee | 2 |",
+        "uitleg": "In Python `print(uren)` is an expression: a function call that evaluates to one value (`None`). So a student who answers \"ja\" is right but is marked wrong, and the class learns that a function call with `print` is not an expression. The same claim is in the slide 15 notes in slides.md (\"print zet iets op het scherm\"), in the lesson plan text for slide 15 and moment 5, and in the Misconcepties table (\"Een regel met `print`\" as non-example).",
+        "voorstel": "Vervang moment 5 (ook in de notitie bij slide 15 en als 'geen voorbeeld' in de tabel) door: \"Is de hele regel `uren = minuten // 60` een expressie, ja of nee?\" (nee: het is een toekenning; alleen `minuten // 60` rechts van `=` is een expressie)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran it: `print(uren)` parses as an expression (a `Call` node) and evaluates to one value, `None`, and the Python reference likewise treats a procedure call as an expression that returns `None`. By the lesson's own definition a student answering \"ja\" is therefore right but marked wrong, and nothing nearby resolves this. An assignment such as `uren = minuten // 60` is a real non-example, because it is a statement.",
+        "voorstel": "Moment 5 (tabel): \"Is de hele regel `uren = minuten // 60` een expressie, ja of nee?\" | Nee. Onder de 80%: \"Zet `minuten // 60` en `uren = minuten // 60` naast elkaar: welke wordt alleen uitgerekend tot één waarde, en welke bewaart ook iets?\"\n\nUitleg bij moment 5: \"Moment 5, ja: de leerling ziet de hele toekenning als expressie. Alleen `minuten // 60`, rechts van `=`, is de expressie; de regel als geheel bewaart die waarde in `uren`.\"\n\nTekst bij slide 15: \"Sluit af met moment 5 op het wisbordje: 'Is de hele regel `uren = minuten // 60` een expressie, ja of nee?' (nee: alleen `minuten // 60` is de expressie; de regel bewaart de waarde in `uren`).\"\n\nNotitie bij slide 15: \"CONTROLE 5, wisbordje: 'Is de hele regel uren = minuten // 60 een expressie, ja of nee?' (nee: alleen minuten // 60 is de expressie; de regel bewaart de waarde in uren).\"\n\nMisconcepties, kolom 'Geen voorbeeld' bij Expressie: \"De hele regel `uren = minuten // 60`\"",
+        "bron": "https://docs.python.org/3/reference/simple_stmts.html",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Even sterke tekens gaan van links naar rechts.",
+        "uitleg": "The same exploration page offers \"2 ** 3 ** 2\" as an option. Its two operators are equally strong, but Python works right to left (3 ** 2 = 9, then 2 ** 9 = 512), and Uitrekenen.vue shows \"Machten achter elkaar: van rechts naar links.\" That contradicts this kern. Left to right would give 64.",
+        "voorstel": "Even sterke tekens gaan van links naar rechts, behalve machten achter elkaar (`**`): die gaan van rechts naar links. (Of haal \"2 ** 3 ** 2\" uit de opties.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Laat op slide 15 alleen de eerste twee klikken zien en zeg: \"Eerst uitrekenen, dan bewaren.\"",
+        "uitleg": "After two clicks on slide 15 the screen only shows `uren = 200 // 60`. The result 3 appears at click 4 and goes into the box `uren` at click 5. The class therefore sees neither the calculating nor the storing that the teacher is told to name, although the Misconcepties table relies on click 5.",
+        "voorstel": "Klik op slide 15 vlot door alle vijf de klikken, zeg alleen: \"Eerst uitrekenen, dan bewaren\", en sla de voorspelling en de wisbordvraag (moment 5) over."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 19, 1 minuut.**",
+        "uitleg": "The lesson lasts 50 minutes and the overview starts the closing (slides 18 and 19) at 0:46, leaving 4 minutes. The text gives slide 18 \"4 minuten\" plus slide 19 \"1 minuut\", which ends at 0:51. The slide notes also put the exit ticket at 0:46 to 0:50 and slide 19 at 0:49.",
+        "voorstel": "**Slide 18, 3 minuten.** (en in de notitie bij slide 18: 0:46 tot 0:49)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"label\": \"Minuten per uur\",",
+        "uitleg": "The student can set \"minutes per hour\" anywhere from 20 to 120, and the bar then labels each block \"1 uur\" (for example 1 uur = 20 minutes). An hour always has 60 minutes, so the setting reads as nonsense.",
+        "voorstel": "Remove the `per` setting so it stays at 60, or give the component a neutral unit (label \"Grootte van één groep\" with groep=\"groep\")."
+      },
+      "tweede": null
+    }
+  ]
+}

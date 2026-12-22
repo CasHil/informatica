@@ -1,0 +1,94 @@
+{
+  "les": "C2.1",
+  "map": "lessen/C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "CONTROLE 2 op het wisbordje: \"Is één rij met Daan, boek 207 en maandag één kaart, ja of nee?\"",
+        "uitleg": "A student can correctly answer \"ja\". Daan, boek 207 and maandag are exactly what the Uitlening card on this slide holds (\"wie: Daan\", \"welk boek: 207\", \"uitgeleend: maandag\"), so such a row is one uitlening card. The expected answer \"Nee: dat zijn gegevens van drie verschillende dingen\" marks that correct reasoning as wrong. The same question is in lesplan.md (moment 2).",
+        "voorstel": "Vervang in de dia-notitie en in het lesplan (moment 2) door: \"Horen 'kaft gescheurd' en 'uitgeleend op maandag' op dezelfde kaart, ja of nee?\" Goed: nee, de kaft hoort bij het boek en maandag bij de uitlening. Pas ook de vervolgvraag bij een fout antwoord hierop aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The Uitlening card on slide 10 holds exactly these three values (\"uitgeleend: maandag\", \"wie: Daan\", \"welk boek: 207\"), so a row with Daan, boek 207 and maandag can rightly be read as one uitlening card. The expected \"Nee\" in slides.md and lesplan.md (moment 2) would mark that correct reasoning as wrong.",
+        "voorstel": "Dia-notitie: \"CONTROLE 2 op het wisbordje: 'Horen \"kaft gescheurd\" en \"uitgeleend op maandag\" op dezelfde kaart, ja of nee?' (Nee: de kaft hoort bij het boek, maandag bij de uitlening.) Wie ja schrijft, vraag ik: 'Als iemand anders het boek morgen leent, wat blijft dan hetzelfde?'\"\n\nLesplan, moment 2: \"Horen 'kaft gescheurd' en 'uitgeleend op maandag' op dezelfde kaart, ja of nee?\" Goed: nee.\n\nLesplan, fout antwoord: \"Moment 2, ja: de leerling zet gegevens van verschillende dingen op één kaart. Vraag: 'Als iemand anders het boek morgen leent, wat blijft dan hetzelfde?'\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Stel je voor dat iemand anders het morgen leent. Blijft het gegeven hetzelfde, dan hoort het bij het voorwerp.",
+        "uitleg": "The test only allows \"voorwerp\" or \"gebeurtenis\" and gives the wrong result for data about a person. If someone else borrows tomorrow, \"Noor\" changes, so the test says it belongs to the gebeurtenis, while the answer key puts it with the leerling. The same happens with Yara in opdracht 2. The same two-way rule is in lesplan.md (\"Ja: het hoort bij het voorwerp. Nee: bij de gebeurtenis.\").",
+        "voorstel": "\"Twijfel je of een gegeven bij het voorwerp of bij de gebeurtenis hoort? (Een naam hoort bij de persoon.) Stel je voor dat iemand anders het morgen leent. Blijft het gegeven hetzelfde, dan hoort het bij het voorwerp. Verandert het, dan hoort het bij de gebeurtenis.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet offers this test for all of step 2, but \"Noor\" changes when someone else borrows, so it sends her name to the gebeurtenis while the answer key puts it on the Leerling card. The same happens with Yara, and the two-way rule is repeated under \"Voordoen\" in lesplan.md.",
+        "voorstel": "Werkblad: \"Twijfel je bij stap 2? Stel je voor dat hetzelfde later nog een keer gebeurt. Blijft het gegeven zo bij die persoon of dat voorwerp horen, dan zet je het op die kaart. Kan het die keer anders zijn, zoals een tijd of een prijs, dan hoort het bij de gebeurtenis.\"\n\nLesplan: \"Gebruik bij stap 2 steeds dezelfde test: 'Als dit later nog een keer gebeurt, blijft dit gegeven dan hetzelfde bij die persoon of dat voorwerp?' Ja: het hoort daarbij. Nee: het hoort bij de gebeurtenis.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Het doel is weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat?",
+        "uitleg": "The exit-ticket slide contains no text, so \"de tekst\" refers to nothing the student can see. The student has to guess that the Daan story from slides 8 to 12 is meant and remember which data it contained.",
+        "voorstel": "Zet de situatie boven de drie vragen: \"Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide shows only the three questions, and neither the notes nor the worksheet provide the Daan story there. Question 3 asks what is not \"in de tekst\", so students have to guess which text is meant and recall its data from memory.",
+        "voorstel": "Zet boven de drie vragen op de dia: \"Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**a.** (T2) De planten (B1 en R1), de meting (een gebeurtenis) en de proefopstelling of de kamer (21 graden).",
+        "uitleg": "Noor is missing as a thing, and the 5b table has no card for her. The lesson teaches that a person is a thing with its own card (Leerling Noor in opdracht 1, Persoon Yara in opdracht 2, Lid Daan in opdracht 3), and worksheet 5b lists \"Noor\" as a data item to place. A student who names Noor as a thing is right but does not match the key.",
+        "voorstel": "Voeg bij 5a \"Noor (een persoon)\" toe en bij 5b de kaart \"Persoon | naam: Noor\"; \"door: Noor\" bij de meting verwijst naar die kaart."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "The key does place Noor (\"door: Noor\" on each meting), and a separate card is only needed if you keep data about her, as the lesson says for trainer Yara in opdracht 3. However, 5a and 5b do not say that a student who lists Noor as a person with her own card is also right, although opdracht 1 to 3 give the acting person a card.",
+        "voorstel": "Voeg bij 5a toe: \"Een leerling die ook Noor (een persoon) noemt, heeft gelijk.\" Voeg bij 5b toe: \"Een extra kaart 'Persoon | naam: Noor' is ook goed; 'door: Noor' bij de meting verwijst dan naar die kaart.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Andere indelingen zijn goed als ze de test doorstaan: blijft het gegeven hetzelfde bij een volgende meting?",
+        "uitleg": "The key's own layout fails this test. She measures every morning with a ruler, so \"liniaal\" (and \"door: Noor\") stay the same at the next measurement. By the test they would not belong to the meting, yet the key puts them on Meting 1 and 2 and says the liniaal belongs to the meting.",
+        "voorstel": "Voeg toe: \"Liniaal en Noor blijven hier elke keer gelijk. Ze mogen bij de meting (zo is die gedaan) of bij de proefopstelling staan.\""
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "les": "C4.6",
+  "map": "lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Zeg: van 48 naar 38 bits is een kwart kleiner.",
+        "uitleg": "48 − 38 = 10 bits, and 10/48 ≈ 21%, which is about a fifth. A quarter smaller would be 36 bits. The teacher is told to say this aloud to the class.",
+        "voorstel": "Zeg: van 48 naar 38 bits is ongeveer een vijfde kleiner."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran it: the message costs 38 bits against 48, so it saves 10 bits, which is 10/48 = 20.8%. A quarter smaller would be 36 bits, and the teacher note on slide 14 tells the teacher to say \"een kwart\" aloud.",
+        "voorstel": "Zeg: van 48 naar 38 bits is ongeveer een vijfde kleiner.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Lees 1011100 met de boom van zon, wolk, regen, storm",
+        "uitleg": "The exit ticket slide shows neither the tree nor the codes. A student who does not remember them, and has no worksheet at hand, cannot solve question 2, so the result would measure memory instead of reading with the tree (goal 2).",
+        "voorstel": "2. Lees 1011100 (zon 0, wolk 10, regen 110, storm 111)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 19 refers to \"de boom van zon, wolk, regen, storm\" but shows neither the tree nor the codes, and the notes and lesson plan do not say to put them on the board. The codes are printed in worksheet task 3, but nothing tells students they may use it, so some may get stuck or have to rely on memory although goal 2 is about reading with a given tree.",
+        "voorstel": "2. Lees 1011100 (zon 0, wolk 10, regen 110, storm 111)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, ziet dat het vlak weinig zwart heeft maar niet dat de stukken groot zijn.",
+        "uitleg": "Picture A ('vlak') has 8 rows × 20 = 160 black pixels out of 288, which is more than half. It also has more black than the house (102 pixels), so it does not have little black.",
+        "voorstel": "Wie A kiest, let op het vele zwart, maar ziet niet dat lange stukken juist weinig getallen geven."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Je partner tekent het na. Zeg zo min mogelijk getallen.",
+        "uitleg": "The picture to be dictated is projected on this slide, and neither the slide, the notes nor the lesson plan says the drawing partner must not look at it. The partner can simply copy it from the screen, so no numbers need to be dictated.",
+        "voorstel": "Je partner zit met de rug naar het bord en tekent het na. Zeg zo min mogelijk getallen."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "les": "B2.3",
+  "map": "lessen/B-grondslagen/B2-datastructuren/B2.3-bomen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Een gesorteerde lijst. Zoeken kost 20 stappen (bij een miljoen is het ⌊log₂ 1 000 000⌋ + 1 = 20), invoegen is nooit nodig.",
+        "uitleg": "The worksheet (5b.1) says the list is searched a million times (\"daarna een miljoen keer doorzocht\"), not that it contains a million words. The key treats the number of searches as the list size. Situation 2 has the same gap: the key uses \"Bij 1000 namen\", but the worksheet gives no size. Students are told \"Leg je keuze uit met stappen\" and cannot count steps in either case.",
+        "voorstel": "In werkblad.md: \"1. Een woordenlijst van een miljoen woorden wordt één keer ingelezen en daarna heel vaak doorzocht. Er komt nooit iets bij.\" en \"2. Een telefoonboek met ongeveer 1000 namen, waarin dagelijks 100 nieuwe namen komen (in willekeurige volgorde) en waarin veel gezocht wordt.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "werkblad.md 5b.1 says the list is searched a million times and gives no list size, yet the key computes ⌊log₂ 1 000 000⌋ + 1 = 20 as if it held a million items. Situation 2 gives no size either, while the key argues with 1000 names. Nothing nearby supplies these numbers, so students cannot derive the step counts the key expects.",
+        "voorstel": "In werkblad.md, opdracht 5b:\n1. Een woordenlijst van een miljoen woorden wordt één keer ingelezen en daarna heel vaak doorzocht. Er komt nooit iets bij.\n2. Een telefoonboek met ongeveer 1000 namen, waarin dagelijks 100 nieuwe namen komen (in willekeurige volgorde) en waarin veel gezocht wordt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/BoomLoop.vue",
+        "citaat": "const HOOG = 230",
+        "uitleg": "The viewBox height is fixed at 230 and nodes are drawn at y = 28 + depth*52. A fifth level (depth 4) sits at y = 236, outside the drawing, so it is clipped. verkennen.json explicitly asks students to try 5, 4, 3, 2, 1: node 1, the first one written to the list, then falls almost entirely out of view. Longer chains (up to 9 numbers are allowed) lose even more nodes.",
+        "voorstel": "Derive the height from the tree depth, e.g. make HOOG a computed value of 28 + (maximum diep) * 52 + 28 (at least 230), and use it in the viewBox."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I computed the node positions: for 5, 4, 3, 2, 1 node 1 has its centre at y = 236 with radius 22, while the viewBox ends at 230, so only the top of the circle (214 to 230) shows and the number falls outside. verkennen.json asks students to try exactly this input and allows up to 9 numbers, so deeper nodes disappear entirely; the default tree fits.",
+        "voorstel": "In components/BoomLoop.vue: vervang `const HOOG = 230` door `const HOOG = computed(() => Math.max(230, 28 + Math.max(...boom.value.alle.map(k => k.diep)) * 52 + 28))`. In de template past `:viewBox` zich dan vanzelf aan; in het script is verder geen wijziging nodig.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Een boom in balans heeft alle niveaus vol. Vul de tabel in voor een boom in balans.",
+        "uitleg": "A balanced tree does not need all levels full; with 10 or 1000 nodes that is impossible. lesplan.md defines it as \"Elk niveau zo vol mogelijk\". With the worksheet definition, the 10-node tree of opdracht 3 would not be balanced. The key for 3b calls it only \"nog bijna in balans\", although it has the minimum 4 levels and levels 1 to 3 are full.",
+        "voorstel": "Werkblad: \"Een boom in balans heeft elk niveau zo vol mogelijk. Bij 7, 15, 31 en 1023 knopen zijn alle niveaus precies vol.\" Antwoorden 3b: \"De boom is nog in balans: bij 10 knopen hoort een boom in balans met 4 niveaus.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "werkblad.md 2c says a balanced tree has all levels full, but lesplan.md defines it as each level as full as possible. The 10-node tree of opdracht 3 has levels of 1, 2, 4 and 3 nodes: it has the minimum number of levels, yet fails the worksheet definition, and the key calls it only \"nog bijna in balans\".",
+        "voorstel": "Werkblad 2c: \"Een boom in balans heeft elk niveau zo vol mogelijk. Bij 7, 15, 31 en 1023 knopen zijn alle niveaus precies vol. Vul de tabel in voor een boom in balans.\" Antwoorden 3b: \"De boom is nog in balans: bij 10 knopen hoort een boom in balans met 4 niveaus.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Elk getal in deze boom staat op niveau 0, 1 of 2, dus je bent er altijd in hoogstens 3 stappen.",
+        "uitleg": "Here the root is on niveau 0. antwoorden.md counts the root as niveau 1: the new leaves on the fourth level are \"op niveau 4\" (3b), and \"een getal dat op niveau k van de boom komt, kost k stappen\" (4c).",
+        "voorstel": "Elk getal in deze boom staat op niveau 1, 2 of 3, dus je bent er altijd in hoogstens 3 stappen."
+      },
+      "tweede": null
+    }
+  ]
+}

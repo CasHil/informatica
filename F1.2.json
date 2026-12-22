@@ -1,0 +1,64 @@
+{
+  "les": "F1.2",
+  "map": "lessen/F-interactie/F1-usability/F1.2-tien-vuistregels",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Tien.vue",
+        "citaat": "<g v-else-if=\"e.id === 'kruisA'\"><rect x=\"6\" y=\"6\" width=\"28\" height=\"28\" rx=\"4\" /><path d=\"M14 14l12 12M26 14L14 26\" /></g>",
+        "uitleg": "The problem text says \"Twee gelijke kruisjes doen iets anders\", but the two icons drawn are not alike. kruisA is a small cross inside a rounded square, while kruisB is a larger cross without a square. A student can rightly say they look different, so rule 4 (\"Wat er hetzelfde uitziet, doet hetzelfde\") would not apply.",
+        "voorstel": "Draw both crosses in the 'Doe overal hetzelfde' scene with the same SVG (for example use kruisB twice, keeping the labels 'sluit' and 'verwijdert')."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the SVG code, kruisA is a small cross (14 to 26) inside a rounded square, while kruisB is a larger bare cross (10 to 30). The rule 4 scene shows exactly these two next to the text \"Twee gelijke kruisjes doen iets anders\", and nothing nearby explains the difference.",
+        "voorstel": "Gebruik in de scène van regel 4 in components/Tien.vue twee keer hetzelfde pictogram: scene: [{ t: 'icoon', id: 'kruisB', n: 'sluit' }, { t: 'icoon', id: 'kruisB', n: 'verwijdert' }]. De scène van regel 6 kan blijven zoals hij is.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "## Opdracht 5: als twee regels botsen (vwo)",
+        "uitleg": "The worksheet marks exercise 5 as vwo only, but the lesson plan table gives havo \"huiswerk\" for exercise 5, and the slide 16 notes say \"havo ook opdracht 5\". Havo students will think the homework is not meant for them.",
+        "voorstel": "## Opdracht 5: als twee regels botsen (vwo in de les, havo als huiswerk)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The worksheet heading marks opdracht 5 as \"(vwo)\" only. The lesson plan table gives havo this exercise as homework, and the slide 16 notes say \"havo ook opdracht 5\".",
+        "voorstel": "## Opdracht 5: als twee regels botsen (vwo in de les, havo als huiswerk)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "De doelen komen pas op slide 5: de leerlingen maken eerst een eigen indeling, voordat ze die van Nielsen zien.",
+        "uitleg": "Students do the sorting (opdracht 1) on a double-sided worksheet with the vuistregelkaart on the back (\"dubbelzijdig met de vuistregelkaart achterop\"). The card shows Nielsen's ten rules, and its ten examples are exactly problems A to J. Students can therefore see Nielsen's division and every answer before sorting and before the rounds.",
+        "voorstel": "Print the vuistregelkaart on a separate sheet and hand it out only at slide 6, and adjust \"achterop\" in the worksheet, slide notes and lesson plan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet is double-sided with the vuistregelkaart on the back, and its front says the card may be used with every exercise. The card's example column matches problems A to J one for one, so students can see Nielsen's grouping and all answers before sorting, against the stated aim in the lesson plan.",
+        "voorstel": "Druk de vuistregelkaart op een los blad en deel hem pas uit na slide 4. Werkblad: \"De vuistregelkaart krijg je na opdracht 1. Daarna mag je hem bij elke opdracht gebruiken.\" Pas ook \"achterop\" en \"achterkant\" aan in het werkblad, het lesplan en de notities bij de dia's.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

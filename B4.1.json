@@ -1,0 +1,97 @@
+{
+  "les": "B4.1",
+  "map": "lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, zet de letters bij de cijfers: dan is D5E een woord.",
+        "uitleg": "D5E is not a word under option C. PLEK → LETTER CIJFER CIJFER still requires the first symbol to be a LETTER, and LETTER is still A | B | C. Only CIJFER gains D and E, so words such as A5E or ADE appear, but D5E does not. lesplan.md repeats the error under Moment 5: \"dan is D5E een woord\".",
+        "voorstel": "Wie C kiest, zet de letters bij de cijfers: dan is A5E een woord, en D12 nog steeds niet. (Ook in lesplan.md, bij Moment 5, D5E vervangen door A5E.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I enumerated option C: D5E is not a word because PLEK still starts with LETTER, which stays A | B | C; A5E and ADE are words and D12 is not. The same error is in lesplan.md under \"Wat een fout antwoord betekent\", Moment 5, and the teacher may repeat it in class.",
+        "voorstel": "slides.md: \"Wie C kiest, zet de letters bij de cijfers: dan is A5E een woord, en D12 nog steeds niet.\" lesplan.md: \"Moment 5, C: letters bij de cijfers; dan is A5E een woord.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Een regel die zichzelf noemt, maakt oneindig veel woorden",
+        "uitleg": "The slide shows only SOM → CIJFER + SOM and lists 7, 7+7, 7+7+7 as results. With only that rule for SOM, no word can ever be made, because a SOM always remains. The stopping alternative SOM → CIJFER is missing. The answer key (6a) says exactly this about LACH → ha LACH without ha: \"krijgt nooit een woord\".",
+        "voorstel": "Toon op de slide SOM → CIJFER | CIJFER + SOM, met als titel: Een regel die zichzelf noemt (met een manier om te stoppen) maakt oneindig veel woorden."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With only SOM → CIJFER + SOM, enumeration gives no words at all; the listed 7, 7+7, ... also need SOM → CIJFER (and CIJFER → 7). The slide omits the stopping alternative, although the earlier rule machine and the notes' \"twee regels\" do not make clear on this slide that it is needed.",
+        "voorstel": "Zet op de slide: **SOM** → **CIJFER** | **CIJFER** `+` **SOM**. Titel: \"Een regel die zichzelf noemt, met een manier om te stoppen, maakt oneindig veel woorden\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Een woord in hoofdletters is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**",
+        "uitleg": "In the Stallingtaal of opdracht 1, A, B and C are capital letters but are terminals. A student following this rule would think that in \"A CIJFER CIJFER\" the A still has to be replaced, and that it is the leftmost capital word. The slide 9 notes also say \"hoofdletters zijn nonterminals, de rest zijn terminals. In deze les houden we die afspraak aan\", which the Stallingtaal breaks.",
+        "voorstel": "Een woord dat links van een pijl staat (zoals SOM, LETTER of CIJFER) is een nonterminal: dat moet je nog vervangen. Al het andere is een terminal, ook de hoofdletters A, B en C in de Stallingtaal."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet says capitalised words are nonterminals, but in the Stallingtaal A, B and C are capital letters and terminals, so a student may think the A in \"A CIJFER CIJFER\" still has to be replaced. The slide 9 note even states that capitals are nonterminals and the rest terminals, and nothing in the lesson addresses this exception.",
+        "voorstel": "Werkblad: \"Een symbool dat links van een pijl staat (zoals SOM, LETTER of CIJFER) is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan, ook de hoofdletters A, B en C in de Stallingtaal.\" Pas ook de docentnotitie bij slide 9 aan: \"Handig: een nonterminal staat links van een pijl; al het andere is een terminal.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "A: wil nog een plus; B: probeert een terminal te vervangen",
+        "uitleg": "Option B of controle 2 is CIJFER → 2. CIJFER is a nonterminal, so the student is not trying to replace a terminal. The problem is that there is no CIJFER yet in 7 + SOM, as lesplan.md says: \"B: er staat nog geen CIJFER om te vervangen\".",
+        "voorstel": "A: wil nog een plus; B: er staat nog geen CIJFER om te vervangen"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ze letten op wat er met het gele hoofdletterwoord gebeurt.",
+        "uitleg": "This note belongs to the Regelmachine slide, but Regelmachine.vue never marks a nonterminal in yellow. Nonterminals are only green and bold, and the yellow background (.is-klaar) appears on the whole row once the word is finished. The yellow marking of the replaced symbol exists only in Bouwen.vue (slide 11).",
+        "voorstel": "Ze letten op wat er met het meest linkse hoofdletterwoord gebeurt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Het streepje | in de machine betekent \"of\": SOM → CIJFER of SOM → CIJFER + SOM.",
+        "uitleg": "The Regelmachine shows no | at all: Regelmachine.vue renders each alternative as a separate button after \"SOM →\". The teacher and students will not find the symbol on that slide.",
+        "voorstel": "In de machine staan de keuzes als losse knoppen. Op papier schrijf je ze met een streepje |, dat \"of\" betekent: SOM → CIJFER | CIJFER + SOM."
+      },
+      "tweede": null
+    }
+  ]
+}

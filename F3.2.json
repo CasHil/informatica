@@ -1,0 +1,97 @@
+{
+  "les": "F3.2",
+  "map": "lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "een wet eist bewaren (belastinggegevens, medisch dossier)",
+        "uitleg": "A medical record is a wrong example of data you cannot have erased. There is a 20-year retention period, but under the WGBO (art. 7:455 BW) the care provider must destroy the record within three months of the patient's request. The exceptions are when keeping it matters considerably to someone else, or when a law forbids destruction. Students would learn the opposite.",
+        "voorstel": "een wet eist bewaren (bijvoorbeeld belastinggegevens). Schrap ‘medisch dossier’: een patiënt mag in beginsel om vernietiging van zijn medisch dossier vragen (art. 7:455 BW)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Under art. 7:455 BW a patient can have their medical record destroyed, despite the 20-year retention period, and KNMG confirms this right. The exceptions are a considerable interest of someone else or a law that forbids destruction, so a medical record is a misleading example of data you cannot have erased.",
+        "voorstel": "Bijvoorbeeld: een wet eist bewaren (zoals de bewaarplicht voor facturen voor de belasting), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.",
+        "bron": "https://www.knmg.nl/ik-ben-arts/praktijkdilemmas-1/praktijkdilemma/heeft-mijn-patient-recht-op-vernietiging-van-zijn-medisch-dossier",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting)",
+        "uitleg": "This garbles the freedom-of-expression exception (art. 17(3)(a) AVG). The exception is not about something you published that someone else has a right to, which sounds like copyright. It covers publications, typically by others and about you, that are needed for freedom of expression and information, such as a newspaper article.",
+        "voorstel": "of iemand anders heeft iets over je gepubliceerd dat onder de vrijheid van meningsuiting en informatie valt, zoals een nieuwsartikel in een krant."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Het bedrijf moet ze waarmaken als je erom vraagt.",
+        "uitleg": "This teaches that the rights are unconditional. Erasure has exceptions (art. 17(3)), portability applies only to data you provided under consent or a contract, and objection outside direct marketing can be weighed by the company. The answer key lists \"Een recht is absoluut\" as a common mistake.",
+        "voorstel": "Vraag je erom, dan moet het bedrijf reageren. Niet elk recht geldt altijd: sommige hebben voorwaarden of uitzonderingen."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The summary says the company must fulfil all five rights on request, but erasure, portability and objection have conditions or exceptions (AVG art. 17(3), 20(1), 21(1)). Only the erasure answer in the same file mentions limits, and the answer key itself lists \"Een recht is absoluut\" as a common mistake.",
+        "voorstel": "De AVG geeft jou rechten over je eigen gegevens, zoals inzage, rectificatie, vergetelheid, dataportabiliteit en bezwaar. Vraag je erom, dan moet het bedrijf reageren. Niet elk recht geldt altijd: sommige hebben voorwaarden of uitzonderingen.",
+        "bron": "https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/algemene-informatie-avg/rechten-van-betrokkenen?qa=verzoek",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Fout: alleen \"toestemming\" noemen alsof het de enige reden is",
+        "uitleg": "The exit ticket asks \"Wat is een grondslag? Noem er één\", so a student who explains it and names only \"toestemming\" answers exactly as asked. The teacher cannot tell whether the student thinks it is the only basis and may mark a correct answer wrong. The lesson plan also uses this to diagnose the misconception (\"Let bij vraag 2 op 'toestemming' als enige antwoord\").",
+        "voorstel": "Verander vraag 2 op de dia in: ‘Wat is een grondslag? Noem er één die geen toestemming is’, en pas antwoordmodel en lesplan daarop aan."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question asks for only one example, so naming only \"toestemming\" follows the instruction, yet the key marks it wrong if the student treats it as the only basis, which the teacher cannot see from that answer. The lesson plan also tells the teacher to watch for \"toestemming\" as the only answer as a sign of the misconception.",
+        "voorstel": "Vraag 2 (dia en lesplan): ‘Wat is een grondslag? Noem er één die geen toestemming is.’ Antwoordmodel: ‘Een reden uit de wet om persoonsgegevens te gebruiken, met als voorbeeld een overeenkomst uitvoeren of een wet. Fout: alleen “toestemming”, of “een reden van het bedrijf zelf”.’ Pas in het lesplan ook ‘Let bij vraag 2 op “toestemming” als enige antwoord’ en ‘Exit-ticket vraag 2’ bij de misconceptie hierop aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Noem de kopie en minstens drie van de vier vragen.",
+        "uitleg": "The worksheet and answer key 4b require the copy plus at least three of the four questions. Learning goal 3 (slide 6 \"kopie en minstens twee vragen\", and the lesson plan) and check 6 require only two. A student who meets the stated goal would fall short on the worksheet.",
+        "voorstel": "Gebruik overal hetzelfde criterium, bijvoorbeeld op het werkblad en in het antwoordmodel: ‘Noem de kopie en minstens twee van de vier vragen.’"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Havo 2 en 3, vwo 2 en 5",
+        "uitleg": "The lesson plan says vwo does only the stars of exercise 2 and only 5a and 5b in class, with 5c as homework, and claims \"De slide zegt het al\". The slide tells vwo students to do all of 2 and 5.",
+        "voorstel": "- Havo 2 en 3, vwo 2b en 5a, 5b"
+      },
+      "tweede": null
+    }
+  ]
+}

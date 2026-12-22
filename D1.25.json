@@ -1,0 +1,37 @@
+{
+  "les": "D1.25",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Wat heb ik vandaag gedaan? ............................................................................",
+        "uitleg": "The lesson 4 logbook only asks what the student did and which help or sources were used. The answer key requires the partner's work too: \"elke les schrijft elke leerling op wat hij zelf deed en wat de partner deed\", and level 2 of onderdeel 6 is \"Het logboek is elke les ingevuld, met wat de partner deed en met de gebruikte hulp\". A student who fills in this sheet completely would still miss that requirement for lesson 4.",
+        "voorstel": "Voeg onder 'Logboek les 4' de regel toe: 'Wat heeft mijn partner vandaag gedaan? ............'"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson 4 logbook in werkblad.md asks only what you did and which help or sources you used, while antwoorden.md says each lesson every student also records what the partner did, and level 2 of onderdeel 6 requires it. Nothing nearby fixes this: reflection question 3 is a general look at the collaboration, not the lesson 4 logbook, and the checklist in step 4 mentions only help and sources.",
+        "voorstel": "Voeg onder 'Logboek les 4 (ieder voor zich)', na de eerste vraag, deze regel toe: 'Wat heeft mijn partner vandaag gedaan? ............................................................................'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Bij onderdeel 3 loop ik tel_spullen regel voor regel na en noem ik de waarden hardop. De klas noemt daarna de vier onderdelen.",
+        "uitleg": "This sentence is in the notes of the check question on slide 10, but it describes the teacher's demo on slide 9, which is already over and where the class has already named the four parts. It also conflicts with slide 9, where part 3 is only a short in/out explanation and the notes stress that the demo does not read out the code (\"Wat deed ik niet?\" De code voorlezen). The teacher can't tell whether to walk through the function line by line, or when.",
+        "voorstel": "Schrap deze twee zinnen uit de notities van slide 10."
+      },
+      "tweede": null
+    }
+  ]
+}

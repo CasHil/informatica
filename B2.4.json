@@ -1,0 +1,48 @@
+{
+  "les": "B2.4",
+  "map": "lessen/B-grondslagen/B2-datastructuren/B2.4-de-juiste-datastructuur-kiezen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Wat je het vaakst doet, <Marker>beslist</Marker> de keuze",
+        "uitleg": "The most frequent operation does not by itself decide the choice; count × cost per structure does. The lesson's own exercise 2a disproves the rule: 2000× toevoegen and 5× zoeken. Following the rule, a student picks the rij (toevoegen costs 1; the boom is worst at 15). The totals are rij 52 000, keten 54 000 and boom 30 070, so the boom wins because of the rare operation. The same rule is in verkennen.json: \"Kijk naar welke bewerking het vaakst voorkomt en kies de structuur die daar goed in is.\"",
+        "voorstel": "Slide 7: \"Hoe vaak je iets doet én wat het kost, beslist de keuze\". Pas de kern in verkennen.json zo aan: \"Tel per bewerking het aantal keer maal de stappen; de structuur met het laagste totaal wint. Ook een zeldzame, dure bewerking kan de doorslag geven.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran exercise 2a (2000× toevoegen, 5× zoeken): rij 52 000, keten 54 000, boom 30 070, so the boom wins although it is the most expensive for the most frequent operation. Slide 11 and the worksheet teach the correct total-count method, but the headline rule on slide 7 contradicts it, and nothing nearby says a rare, expensive operation can decide. The same shortcut also appears in verkennen.json (the Duel kern and the answer to \"Wat bepaalt wie wint?\").",
+        "voorstel": "Slide 7: \"# Hoe vaak én hoe duur: het <Marker>totaal</Marker> beslist\". Kern van het eerste Duel in verkennen.json: \"De beste structuur hangt af van de klus. Tel per bewerking het aantal keer maal de stappen en kies het laagste totaal; ook een zeldzame, dure bewerking kan de doorslag geven.\" Antwoord op \"Wat bepaalt wie wint?\": \"Het totaal: per bewerking het aantal keer maal de stappen, bij elkaar opgeteld. Vaak is dat de bewerking die het meest voorkomt, maar niet altijd.\" Pas ook de vergelijkbare zinnen in de notities van slide 7 en in de andere kernzinnen van verkennen.json zo aan.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Keten wint: laatst geopend, 10 000 × voorin invoegen: keten 20 000, rij 100 010 000, boom kan niet.",
+        "uitleg": "Worksheet exercise 6 requires each job to be \"een mix van twee of drie bewerkingen uit de kostentabel\", but this model answer has only one operation, so it does not meet the exercise's own requirement.",
+        "voorstel": "Keten wint: laatst geopend, 10 000 × voorin invoegen en 10 × opvragen op index: keten 120 000, rij 100 010 010, boom kan niet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk: 2c en opdracht 4 voor iedereen (4f op de computer); vwo ook 5c tot en met 5f.",
+        "uitleg": "The lesson plan's table also lists exercise 1b as homework for both havo and vwo (\"| 1b | De webwinkel uitrekenen | huiswerk | huiswerk |\"), but the speaker notes leave it out, so a teacher reading the notes would not assign it.",
+        "voorstel": "Huiswerk: 1b, 2c en opdracht 4 voor iedereen (4f op de computer); vwo ook 5c tot en met 5f."
+      },
+      "tweede": null
+    }
+  ]
+}

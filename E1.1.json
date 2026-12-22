@@ -1,0 +1,45 @@
+{
+  "les": "E1.1",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Alleen hier verandert er echt iets in een onderdeel dat je kunt aanraken.",
+        "uitleg": "This is false. Typing the document already changes the working memory, the processor works at every step, and the screen changes when Word shows 'opgeslagen'. It also clashes with slide 2, where x = 5 is stored in memory, a physical chip. Students could conclude that software actions happen without any hardware. The same sentence is in the klik 4 row of lesplan.md.",
+        "voorstel": "Klik 4: \"De chip schrijft de bits. Nu staat je werkstuk blijvend opgeslagen, ook als de computer uitgaat.\" (ook aanpassen in lesplan.md)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The sentence is in the klik 4 note of slides.md, and lesplan.md has a shorter version (\"Alleen hier verandert er echt iets in een onderdeel\"). It is false: typing the document already changes the working memory, which the werkblad describes as the place for running programs, and the screen changes when Word shows 'opgeslagen'. Nothing nearby limits the claim to permanent storage.",
+        "voorstel": "slides.md, klik 4: Klik 4: \"De chip schrijft de bits. Nu is je werkstuk blijvend opgeslagen, ook als de computer uitgaat.\"\nlesplan.md, rij 4: | 4 | \"De chip schrijft de bits. Nu is je werkstuk blijvend opgeslagen, ook als de computer uitgaat.\" |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Let op de volgorde: de vraag gaat omlaag.",
+        "uitleg": "The model answer just before this note shows the spoken request going up first: microphone (fysiek), then driver and operating system (logisch), then spraakassistent (toepassing). Only after that does it go down to the speaker. A teacher who applies 'the request goes down' literally could reject a correct student answer that starts at a sensor.",
+        "voorstel": "Let op de volgorde: wat een sensor opvangt (zoals je stem) gaat eerst omhoog naar de app; de opdracht van de app gaat daarna omlaag naar het onderdeel."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In the model answer to opdracht 6b, the spoken request first goes up, from the microphone (fysiek) through the logical layer to the spraakassistent (toepassing), and only then down to the speaker. The note \"de vraag gaat omlaag\" does not say it means only the app's request, so a teacher could mark a correct answer that starts at a sensor as wrong.",
+        "voorstel": "Let op de volgorde: wat een sensor opvangt (zoals je stem) gaat eerst omhoog naar de app. De opdracht van de app gaat daarna omlaag naar het onderdeel.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

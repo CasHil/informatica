@@ -1,0 +1,64 @@
+{
+  "les": "B1.9",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "laat bij opdracht 2 alleen ronde 1 tot en met 4 en de route doen",
+        "uitleg": "The route to F can't be found after rounds 1 to 4 on kaart 4. The nodes fixed are A (0), C (3), B (4) and E (5). At that point D = 8 and G = 9, but F is still unknown. F only gets a distance (12) in round 5, when D is fixed, so the students who need the most support would get stuck.",
+        "voorstel": "laat bij opdracht 2 alleen ronde 1 tot en met 5 en de route doen (in ronde 5 krijgt F zijn afstand, 12)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran Dijkstra on kaart 4: after rounds 1 to 4 (A, C, B, E) F still has no distance. F first gets 12 in round 5 and is only fixed in round 7, after G (round 6) cannot improve it, so stopping at round 5 would not be a finished run either.",
+        "voorstel": "**Meer steun nodig:** vul bij opdracht 1 ronde 1 en 2 samen in, en doe bij opdracht 2 ook ronde 1 en 2 samen; daarna maakt de leerling de tabel af tot F vastligt en schrijft de route op.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "**Een graaf** bestaat uit **knopen** (de plaatsen), **kanten** (de wegen ertussen) en **gewichten**",
+        "uitleg": "This teaches that every graph has weights, which students must unlearn: a graph is nodes and edges, and weights are optional. The lesson plan and the slide 9 and slide 8 notes say the same. It also conflicts with antwoorden.md 4a, which accepts an unweighted graph: \"personen, vriendschappen, geen gewicht of de sterkte\".",
+        "voorstel": "**Een graaf** bestaat uit **knopen** (de plaatsen) en **kanten** (de verbindingen ertussen). Bij een gewogen graaf, zoals in deze les, hoort bij elke kant een **gewicht** (minuten, meters, euro's). (Pas de definitie in slides.md en lesplan.md op dezelfde manier aan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "NIST defines a graph as items connected by edges, and a weighted graph as the special case with a number on each edge, so weights are not part of every graph. The worksheet definition (repeated on slide 8 and in lesplan.md) also clashes with answer 4a, which accepts a friendship graph without weights.",
+        "voorstel": "> **Een graaf** bestaat uit **knopen** (de plaatsen) en **kanten** (de verbindingen ertussen). In een **gewogen graaf**, zoals in deze les, hoort bij elke kant een **gewicht** (minuten, meters, euro's). Twee knopen met een kant ertussen zijn **buren**.\n\n(Pas ook de uitleg bij slide 8, de tabel bij Misconcepties en de toelichting bij controle 1b op dezelfde manier aan.)",
+        "bron": "https://xlinux.nist.gov/dads/HTML/weightedGraph.html",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "\"Een plattegrond van de stad, op schaal getekend. Is dat een graaf? Ja of nee.\" Goed: nee",
+        "uitleg": "A student can reasonably answer yes: a city map has junctions (nodes), streets (edges) and lengths (weights), and antwoorden.md 4a uses exactly this for a route planner (\"kruisingen, wegen, kilometers\"). The stated reason, that a map also has shape and scale, does not stop you from reading it as a graph, so a defensible answer is marked wrong. The same question is check 1b in lesplan.md.",
+        "voorstel": "\"Een foto van een park, zonder paden of kruisingen aangegeven, is dat al een graaf?\" Of: \"Op een plattegrond wil je een route zoeken. Wat moet je aanwijzen om er een graaf van te maken?\" (antwoord: knopen, kanten en gewichten)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A scaled city map has junctions, streets and lengths, so a student can defensibly answer yes, and answer 4a itself models a route planner as a graph with junctions, roads and kilometres. The given reason (a map also has shape and scale) does not stop it from being read as a graph; the point is only that position and shape don't matter in a graph.",
+        "voorstel": "CONTROLE 1b (wisbordje): \"Ik teken kaart 1 opnieuw: de knopen staan op andere plekken, maar de kanten en gewichten blijven gelijk. Is het nog dezelfde graaf? Ja of nee.\" Goed: ja, alleen de knopen, kanten en gewichten tellen; de plaats en de vorm op de tekening niet.\n\n(Pas ook moment 1b en de toelichting \"Moment 1b\" in lesplan.md aan: het foute antwoord is dan \"nee\", de leerling ziet een graaf als een plattegrond.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

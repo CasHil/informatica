@@ -1,0 +1,70 @@
+{
+  "les": "C5.4",
+  "map": "lessen/C-informatie/C5-gestructureerde-data/C5.4-tabellen-combineren-met-join",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie B (5) kiest, leest < als \"kleiner dan of gelijk aan\": 5,5 staat er ook in, maar die telt niet mee.",
+        "uitleg": "Reading < as <= would give 6 rows, not 5. There are two grades of exactly 5.5 (cijfer_id 13 and 21), plus 4.5, 5.0, 4.0 and 5.0. So the diagnosis for answer B is wrong. The same claim is in lesplan.md: \"B (5): leest `<` als \"kleiner dan of gelijk aan\"\".",
+        "voorstel": "Wie B (5) kiest, heeft verkeerd geteld, bijvoorbeeld één van de twee 5,5'en meegenomen. Met <= zouden het er 6 zijn, want 5,5 komt twee keer voor; bij < tellen ze niet mee. (Pas ook lesplan.md aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running the query on the 24 grades gives 4 rows for `< 5.5` and 6 rows for `<= 5.5`, because 5.5 occurs twice (cijfer_id 13 and 21). So reading `<` as `<=` cannot lead to answer B (5), and the same wrong diagnosis appears in both the slides.md note and lesplan.md.",
+        "voorstel": "slides.md (notitie bij slide 2): \"Wie B (5) kiest, heeft waarschijnlijk verkeerd geteld of één 5,5 meegenomen. Bij < telt 5,5 niet mee; met <= zouden het er 6 zijn, want 5,5 komt twee keer voor.\"\n\nlesplan.md: \"- B (5): heeft waarschijnlijk verkeerd geteld of één 5,5 meegenomen. Bij `<` telt 5,5 niet mee; met `<=` zouden het er 6 zijn.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "8: telt de leerlingen of vergeet de ON-regel (zie opdracht 3b).",
+        "uitleg": "Forgetting an ON rule in 2c cannot give 8 rows. Without the ON rule for leerlingen, all 24 cijfers are combined with Ravi, giving 24 rows. Without the ON rule for vakken, Ravi's 3 cijfers are combined with 4 vakken, giving 12 rows. The same claim is in the speaker notes of slide 14 in slides.md.",
+        "voorstel": "8: telt de leerlingen. Wie de ON-regel bij leerlingen vergeet, krijgt 24 rijen; bij vakken 12. (Pas ook de notitie in slides.md aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "het resultaat is een nieuwe tabel die alleen bestaat zolang je hem bekijkt.",
+        "uitleg": "This contradicts the check question 1c. slides.md says \"het resultaat is een antwoord en geen nieuwe tabel\", and lesplan.md says \"het resultaat is een antwoord, geen nieuwe tabel\". A student who calls the result a new table could be judged differently depending on which file the teacher follows.",
+        "voorstel": "Een JOIN verandert niets aan de tabellen; het resultaat is een tijdelijke resultaattabel die niet in de database wordt opgeslagen. (Gebruik in lesplan.md en slides.md: \"het resultaat wordt niet als nieuwe tabel in de database opgeslagen\".)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Fout: ook 8,5 meenemen (dan is `>=` met `>` verward, of 9 met 8,5).",
+        "uitleg": "Confusing >= with > cannot bring in 8.5. With `> 9` only Yara's 9.5 remains, so the 9.0 rows drop out and nothing is added.",
+        "voorstel": "Fout: ook 8,5 meenemen (de grens van 9 niet goed toegepast). Fout: alleen Yara 9,5 (dan is `>=` met `>` verward)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/JoinVerlies.vue",
+        "citaat": "Achter elke naam staat hoeveel cijfers er naar die naam verwijzen. Dat tellen gebeurt pas bij de volgende stap.",
+        "uitleg": "At step 0 the count column is empty (`stap >= 1 ? aantalL(l[0]) : ''`), and the vakken counts only appear from step 2. The text says a number is shown behind every name and then says the counting happens later. The intro in verkennen.json (\"met achter elke naam hoeveel cijfers ernaar verwijzen\") makes the same claim about the starting view.",
+        "voorstel": "Links 8 leerlingen, rechts 4 vakken. In de tabel cijfers staan 24 cijfers, elk met een leerling_id en een vak_id. In de volgende stappen verschijnt achter elke naam hoeveel cijfers ernaar verwijzen."
+      },
+      "tweede": null
+    }
+  ]
+}

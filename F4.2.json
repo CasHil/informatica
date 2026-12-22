@@ -1,0 +1,37 @@
+{
+  "les": "F4.2",
+  "map": "lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "techniek (logbestand of het melden zelf laat zien wat er gebeurde), zonder straf.",
+        "uitleg": "The model answer for 1a is claimed to meet all four questions, but it (\"Wie iets raars ziet ... meldt het dezelfde dag bij Noor. Noor zegt dank en straft niet.\") names no technique, so question 3 (\"Steunt een techniek hem?\") is not met. \"Het melden zelf\" is not a technique: the lesson plan defines techniek as \"Wat het systeem zelf doet\". This blurs the distinction between agreement and technique that control moment 2 tests, and matters when the class judges in 1b which question is missing.",
+        "voorstel": "Voeg aan het voorbeeld toe: \"Het logbestand van het account laat zien wie wat deed, en wanneer.\" en schrijf bij de toelichting: \"techniek (logbestand)\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The model answer for 1a names no technique, yet the key says it meets all four questions, including \"Steunt een techniek hem?\". The fallback \"het melden zelf\" is a human action, while the lesson plan defines techniek as \"Wat het systeem zelf doet\", and the worksheet pairs meldcultuur with logbestanden. The lesson does not resolve this nearby: the example on slide 16 and in the lesson plan also names no technique.",
+        "voorstel": "**a.** (T2) Een goed voorbeeld: \"Wie iets raars ziet (een mail, een bericht, een telefoontje), meldt het dezelfde dag bij Noor. Noor kijkt in het logbestand van het account wie wat deed, en wanneer. Ze zegt dank en straft niet.\" Alle vier de vragen: concreet (wie meldt aan Noor, wanneer: dezelfde dag), makkelijk (één bericht), techniek (logbestand), zonder straf.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Drie regels van de Fotoclub, vier wegen",
+        "uitleg": "The animation on slide 4 (MinsteWeerstand.vue) has only three routes: \"Volgens de regel\", \"De omweg: een geeltje onder het toetsenbord\" and \"Wachtwoordmanager van de club\". The lesson plan's own description of slide 4 also covers only these three.",
+        "voorstel": "Drie regels van de Fotoclub, drie wegen"
+      },
+      "tweede": null
+    }
+  ]
+}

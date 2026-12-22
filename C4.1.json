@@ -1,0 +1,89 @@
+{
+  "les": "C4.1",
+  "map": "lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "Sam zegt: \"11001 is groter dan 10111, want er staan meer enen in.\"",
+        "uitleg": "The exercise is broken. 11001 has three ones and 10111 has four, so Sam's reason is false about the count itself. 11001 = 16+8+1 = 25 and 10111 = 16+4+2+1 = 23, so Sam's claim that 11001 is larger is true. The answer key says \"Nee\", so a student who correctly answers that 11001 is larger would be marked wrong. The two numbers in the quote are evidently swapped.",
+        "voorstel": "Sam zegt: \"10111 is groter dan 11001, want er staan meer enen in.\" Reken beide getallen uit. Heeft Sam gelijk?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running it gives 11001 = 25 with three ones and 10111 = 23 with four, so Sam's reason is false about the count, while his claim that 11001 is larger is true. The answer key answers \"Nee\", so a student who says 11001 is indeed larger can be marked wrong; the two numbers are evidently swapped.",
+        "voorstel": "**c.** Sam zegt: \"10111 is groter dan 11001, want er staan meer enen in.\" Reken beide getallen uit. Heeft Sam gelijk?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| Talstelsel | talstelsel | Een manier om getallen te schrijven; het grondtal is het aantal cijfers | Decimaal en binair | Romeinse getallen: elk teken heeft een vaste waarde |",
+        "uitleg": "Roman numerals are listed as a non-example of a talstelsel, but they are a way of writing numbers (a non-positional numeral system), so they meet the definition given in the same row. The same lesson plan also says for moment 6: \"de leerling denkt dat elk talstelsel een plekstelsel is\", which treats Roman numerals as a talstelsel that is not positional.",
+        "voorstel": "Rename the row to \"Plekstelsel\" (\"Een talstelsel waarin de plek de waarde van een cijfer bepaalt; het grondtal is het aantal cijfers\"), keeping Roman numerals as the non-example."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The row defines a talstelsel as a way of writing numbers and then gives Roman numerals as a non-example, but Roman numerals are a talstelsel (additive, not positional), as Dutch Wikipedia states. The contrast the row intends, and the one moment 6 of the lesson plan describes, is plekstelsel versus non-positional talstelsel.",
+        "voorstel": "| Plekstelsel | plekstelsel | Een talstelsel waarin de plek de waarde van een cijfer bepaalt; het grondtal is het aantal cijfers | Decimaal en binair | Romeinse getallen: wel een talstelsel, maar elk teken heeft een vaste waarde |",
+        "bron": "https://nl.wikipedia.org/wiki/Romeinse_cijfers",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt van 2 tot 128.",
+        "uitleg": "In Verdubbelen the number of bits is 1 + the click number. Click 5 shows 6 bits (64, the question just asked), click 6 shows 7 bits (row up to 128) and click 7 shows 8 bits (row up to 256). The lesson plan (moment 4) also says \"klik 6 en 7\".",
+        "voorstel": "Minder dan 80% goed: terug naar slide 13, klik 5 (6 bits: 64) en klik 6 (7 bits: 128). Pas in lesplan.md ook \"klik 6 en 7\" aan naar \"klik 5 en 6\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Hoeveel bits heb je minstens nodig om elk level een eigen nummer te geven? Hoeveel hele bytes zijn dat?",
+        "uitleg": "The answer is 7 bits, and 7 bits contain zero whole bytes, so a student can reasonably answer \"0, want het is minder dan een byte\". The answer key intends \"Dat past in 1 byte\".",
+        "voorstel": "Hoeveel bits heb je minstens nodig om elk level een eigen nummer te geven? In hoeveel bytes past dat?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Kies `1111` en daarna `0001`. Wat zijn het grootste en het kleinste getal met 4 bits?",
+        "uitleg": "The instruction suggests that 0001 (= 1) is the smallest 4-bit number, but the smallest is 0 (0000), which is not among the selectable options. The lesson stresses elsewhere that 0 counts.",
+        "voorstel": "Kies `1111` en daarna `0001`. Welke getallen zijn dit? Wat is het grootste getal met 4 bits, en wat het kleinste (denk aan alle kaarten dicht)?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Iedereen krijgt een ander lokaalnummer.",
+        "uitleg": "escaperoom-slot.ts picks a room at random on each device from LOKALEN, which holds only 20 numbers (8 with two ones, 8 with three, 4 with four, palindromes excluded). Students can get the same number, and in a class of more than 20 some certainly will.",
+        "voorstel": "Iedereen krijgt een willekeurig lokaalnummer (er zijn er 20, dus dubbele komen voor)."
+      },
+      "tweede": null
+    }
+  ]
+}

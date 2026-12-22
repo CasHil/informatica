@@ -1,0 +1,100 @@
+{
+  "les": "E1.6",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.6-pakketjes-en-lagen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "BEGELEIDE INOEFENING (0:29 tot 0:32). Werkblad opdracht 1.",
+        "uitleg": "The speaker-note times after slide 15 don't match the lesson plan and overlap. Slide 15 is already 0:29–0:31. The plan puts slides 16–17 at 0:31–0:36 and independent work at 0:36–0:46 (10 minutes). The notes say 0:29–0:32 (slide 16), 0:32–0:34 (slide 17) and 0:34–0:46 (slide 18), which is 12 minutes while the timer is set to 10.",
+        "voorstel": "Zet in de notities: slide 16 ‘0:31 tot 0:34’, slide 17 ‘0:34 tot 0:36’ en slide 18 ‘0:36 tot 0:46’."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The lesson plan puts slides 16–17 at 0:31–0:36 and slide 18 at 0:36–0:46. The notes give slide 15 as 0:29–0:31, slide 16 as 0:29–0:32 (overlapping), slide 17 as 0:32–0:34 and slide 18 as 0:34–0:46, which is 12 minutes against a 10-minute timer.",
+        "voorstel": "Slide 16: \"BEGELEIDE INOEFENING (0:31 tot 0:34). Werkblad opdracht 1.\" Slide 17: \"CONTROLE 4 (0:34 tot 0:36), doel 3.\" Slide 18: \"ZELFSTANDIG WERKEN (0:36 tot 0:46).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Het TCP/IP-model heeft er vijf: het splitst onze laag verbinding in **datalink**",
+        "uitleg": "The four-layer model taught here (toepassing, transport, internet, verbinding) is itself commonly called the TCP/IP model. It is also what the lesson plan's own source, RFC 1122 §1.1.3, lists: Application, Transport, Internet, Link. The worksheet, slide 15 and LagenModellen present five layers as the TCP/IP model and four as only a simplification of it. Students would think that \"TCP/IP has four layers\" is wrong.",
+        "voorstel": "Het model met vier lagen wordt vaak zelf het TCP/IP-model genoemd. Er is ook een versie met vijf lagen: die splitst verbinding in datalink (de afspraken tussen twee buren) en fysiek (de kabel of het radiosignaal zelf). (Pas de tekst op slide 15 en in LagenModellen op dezelfde manier aan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "Five layers is not wrong: SLO's guidance for subdomain E1, which the lesson follows, says TCP/IP has five layers. But RFC 1122 §1.1.3, the lesson plan's own source, uses four (application, transport, internet, link), so the worksheet, slide 15 and LagenModellen should not suggest that only the five-layer version is TCP/IP.",
+        "voorstel": "Werkblad: \"> **Andere modellen.** Ons model heeft vier lagen. Zo wordt het TCP/IP-model ook vaak beschreven. In dit vak gebruiken we voor TCP/IP de versie met vijf lagen: die splitst onze laag verbinding in **datalink** (de afspraken tussen twee buren) en **fysiek** (de kabel of het radiosignaal zelf). Het OSI-model heeft zeven lagen.\" LagenModellen, eerste tekst: \"Dit model heeft vier lagen: toepassing, transport, internet en verbinding. Ook het TCP/IP-model wordt vaak zo in vier lagen beschreven.\" Notitie slide 15: \"TCP/IP wordt in vier of in vijf lagen beschreven; wij gebruiken de versie met vijf.\"",
+        "bron": "https://www.rfc-editor.org/info/rfc1122/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "\"Stuk 2 van 4: eten bij mij\"",
+        "uitleg": "In this lesson's sentence, piece 2 of 4 is \"om zeven uur\" and \"eten bij mij\" is piece 3 (see Ontvangst.vue, the lesson plan's list of strips and Inpakken/Pakketje).",
+        "voorstel": "\"Stuk 2 van 4: om zeven uur\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Pas als D-O en E-O allebei uitvallen, is Yara onbereikbaar.",
+        "uitleg": "D-O and E-O are not the only pair that cuts Sam off from Yara. If Z-A and Z-B both fail, Sam (Z) has no connections left, so Yara can't be reached from him either. A student who names that pair is also right.",
+        "voorstel": "Pas als er twee verbindingen tegelijk uitvallen, kan het misgaan: D-O en E-O (bij Yara) of Z-A en Z-B (bij Sam)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Storm: ik haal één pakketje weg",
+        "uitleg": "This bullet on slide 4 uses the term \"pakketje\" before it is introduced on slide 6. The lesson plan says \"Zeg tot slide 6 niets over pakketjes, routers of lagen.\", and the discovery game is meant to come before the name.",
+        "voorstel": "- Storm: ik haal één strookje weg"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. Noem de vier netwerklagen en één klus.",
+        "uitleg": "Learning goal 3 on slide 7 and in the lesson plan is \"de vier lagen met elk één klus\". The exit ticket (and its answer key) asks for only one task in total, so it doesn't test the goal, and students may be unsure whether one task per layer is meant.",
+        "voorstel": "3. Noem de vier netwerklagen met elk één klus. (Pas ook het lesplan en het antwoordblad aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Sam (links) heeft vier pakketjes klaar, genummerd 1 tot en met 4.",
+        "uitleg": "On narrow screens (phones), Verzending.vue draws the map upright: Sam at the top, Yara at the bottom, A on the left and B on the right. The captions that say \"links\", \"rechts\", \"onderste router\" and \"rechteronderrouter\" then point to the wrong places. For example, the \"onderste router\" B is drawn on the right.",
+        "voorstel": "Name the routers in the captions without screen directions (for example by showing the letters A–E on the map), starting with ‘Sam heeft vier pakketjes klaar, genummerd 1 tot en met 4.’"
+      },
+      "tweede": null
+    }
+  ]
+}

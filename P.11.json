@@ -1,0 +1,67 @@
+{
+  "les": "P.11",
+  "map": "lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "In een groep van drie blijft in beide rondes de leerling die het minst sprak.",
+        "uitleg": "A student who stays at the table in both rounds never visits another table, so fills in no feedback card. The same section says \"Elke leerling vult dus twee kaarten in (opdracht 4)\", and goal 3 is assessed on those cards. With three members and two staying per round, one student always stays twice. The speaker note on slide 17 has the same arrangement.",
+        "voorstel": "In een groep van drie gaat de leerling die twee rondes blijft bij het tweede bezoek van ronde 2 zelf één tafel langs en vult één kaart in; voor deze leerling is één kaart genoeg."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With three members and two staying each round, one student stays in both rounds (lesplan.md and the slide 17 note) and so never visits another table. That contradicts \"Elke leerling vult dus twee kaarten in\", and this student also has no observed group for exit-ticket question 3 (\"een groep die je zag\"). Nothing nearby resolves it.",
+        "voorstel": "In een groep van drie blijft de leerling die het minst sprak ook in ronde 2 aan de tafel. Bij het tweede bezoek van ronde 2 gaat die leerling zelf één tafel langs en vult één kaart in (voor deze leerling is één kaart genoeg); het andere groepslid aan de tafel zegt dan alle vier de delen. (Pas ook de notitie bij slide 17 zo aan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Per groep een regel, drie minuten kijken in ronde 1 of 2:",
+        "uitleg": "This cannot be done. The lesson plan counts on ten groups, and 10 × 3 = 30 minutes, while the two market rounds give only 2 × 8 = 16 minutes. All tables also pitch at the same time in 4-minute visit slots. Yet milestone 11 requires the teacher to see every group's pitch (\"De pitch kan niet later\"). The speaker note on slide 16 also says \"Ik kijk per groep drie minuten naar een pitch\".",
+        "voorstel": "Change it to about 1.5 minutes per group (part of the pitch), here and in the slide 16 note, or give the teacher a way to see the remaining pitches later (and drop \"De pitch kan niet later\")."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson assumes ten groups, so 3 minutes each needs 30 minutes, while the two market rounds total 16. Visits also run in four synchronised 4-minute slots with the pitch in the first 2 minutes, so there are only 8 minutes of pitching: at most four full pitches one after another. The first reader's fix of 1.5 minutes per group (15 minutes) therefore does not fit either.",
+        "voorstel": "Onder 'De markt bijhouden': \"Per groep een regel. Kijk zo veel groepen als lukt, elk ongeveer een minuut, in ronde 1 of 2:\". Bij Aftekenen: \"Teken mijlpaal 11 af als het opleverdossier compleet is en je de pitch (deels) hebt gezien. Heb je een groep niet gezien, gebruik dan de feedbackkaarten die bij de groep zijn achtergebleven.\" Schrap \"De pitch kan niet later, dus die zie je in elk geval vandaag\" en pas \"Kijk bij elke groep naar een pitch\" (lesplan) en \"per groep drie minuten\" (notitie bij slide 16) op dezelfde manier aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "een proef met een gewoon geval, en een README met starten, wat het kan en wat het niet kan.",
+        "uitleg": "This havo route leaves out the README section for the next maker (code structure and how to run the tests) and \"wat het is, en voor wie\". The worksheet (opdracht 3) requires both of every group, and the answer key says \"De lijst op het werkblad is de norm: zijn alle punten gedaan, dan is de oplevering compleet\". The teacher cannot tell whether a havo dossier with only these three items may be signed off.",
+        "voorstel": "**Havo:** de vier delen met één bewijs uit de test, een proef met een gewoon geval, en een README met alle punten van opdracht 3; bij de volgende maker is kort genoeg."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "in opdracht 5 krijgt elk bekend gebrek een voorstel voor een oplossing.",
+        "uitleg": "The worksheet's opdracht 5 asks for only two known defects (\"Kies twee bekende gebreken uit jullie testrapport\"), not every one.",
+        "voorstel": "in opdracht 5 krijgen twee bekende gebreken een voorstel voor een oplossing."
+      },
+      "tweede": null
+    }
+  ]
+}

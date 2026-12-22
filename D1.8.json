@@ -1,0 +1,29 @@
+{
+  "les": "D1.8",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.8-for-en-range",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Dezelfde lus staat op slide 4 naast de `for`-lus. Wie hier 0 1 2 zegt, heeft straks ook de verklaring voor `range(3)`.",
+        "uitleg": "It is not the same loop. Slide 2 has `while i < 3:` (output 0 1 2), but slide 4 has `while i < 5:` next to `for i in range(5):`. `range(3)` does not appear on slide 4, so a teacher who announces \"the same loop\" will find a different one on screen.",
+        "voorstel": "Op slide 4 staat dezelfde soort lus (nu met `i < 5`) naast de `for`-lus. Wie hier 0 1 2 zegt, heeft straks ook de verklaring voor `range(5)`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 18, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur.",
+        "uitleg": "The overview gives slides 18 and 19 together 0:46 to 0:50, which is 4 minutes in a 50-minute lesson. Further down, slide 18 gets 4 minutes and there is also \"**Slide 19, 1 minuut.**\", 5 minutes in total, so the parts add up to 51 minutes. The speaker notes put slide 19 at 0:49.",
+        "voorstel": "**Slide 18, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "les": "D1.16",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.16-dictionaries",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Schrijf het zo op dat een naam en zijn cijfer nooit uit elkaar raken. Doe dat op je wisbordje.",
+        "uitleg": "Slide 4 asks students to write down \"dit\", but the names and grades are not on screen. The only list of them on this slide is inside the v-click block, which also reveals the expected answer. The previous slide is gone, and its last state shows the broken data with Noor removed. Students would have to remember four name–grade pairs.",
+        "voorstel": "Zet de gegevens boven de opdracht, zichtbaar vóór de klik, in de vorm van de twee lijsten: namen = Sam, Noor, Daan, Yara en cijfers = 6.5, 8.0, 5.5, 7.0."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On slide 4 the four name–grade pairs appear only inside the v-click block, which is also the model answer. Slide 3 ends with Noor's name removed (TweeLijsten, step 4), and neither the slide text nor the speaker notes say where students get the data, so during the task they must work from memory.",
+        "voorstel": "Zet op slide 4 vóór het v-click-blok, direct onder de titel:\n\n```python\nnamen = [\"Sam\", \"Noor\", \"Daan\", \"Yara\"]\ncijfers = [6.5, 8.0, 5.5, 7.0]\n```\n\nSchrijf deze gegevens zo op dat een naam en zijn cijfer nooit uit elkaar raken. Doe dat op je wisbordje.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

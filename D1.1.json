@@ -1,0 +1,26 @@
+{
+  "les": "D1.1",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**d.** Staat `Hallo, ik ben er!` nog op het scherm? ........",
+        "uitleg": "Students do 2d right after the successful run in 2a. In Thonny, the editor the lesson suggests, the Shell keeps the output of earlier runs unless it is cleared. `Hallo, ik ben er!` from 2a is therefore still visible above the new SyntaxError. A student can truthfully answer \"ja\" and conclude that line 1 still ran, while the answer key says \"Nee\" and the point is that no line runs.",
+        "voorstel": "**d.** Kijk alleen naar wat er bij deze laatste keer uitvoeren is verschenen. Heeft Python `Hallo, ik ben er!` nu weer op het scherm gezet? ........"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "afgewezen",
+        "ernst": 1,
+        "uitleg": "The finding rests on Thonny keeping earlier output, but since Thonny 4.0 the Shell is cleared by default before each Run, as the official changelog states. So after the failing run in 2d, the output from 2a is gone and the answer \"Nee\" matches what students see. It could only happen if that setting is turned off or in another editor that keeps old output.",
+        "voorstel": "",
+        "bron": "https://github.com/thonny/thonny/blob/master/CHANGELOG.rst",
+        "bewijs": "bron"
+      }
+    }
+  ]
+}

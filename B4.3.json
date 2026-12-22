@@ -1,0 +1,37 @@
+{
+  "les": "B4.3",
+  "map": "lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door de lus met een 0.",
+        "uitleg": "For 700 the loop is taken only once: nonzerodigit (7), digit (0), loop back, digit (0), exit. The route passes through `digit` twice but through the return loop once. The caption for the same animation says \"Je hebt de lus één keer gebruikt\".",
+        "voorstel": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door `digit` met een 0; de lus neem je daarbij één keer."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The walk on slide 13 is nonzerodigit (7), digit (0), digit (0), so `digit` is passed twice but the return loop is taken only once, between the two zeros. The last caption of the same animation in verkennen.json says \"Je hebt de lus één keer gebruikt\", so the answer contradicts it, and also the way the first animation counts loop rounds.",
+        "voorstel": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door `digit` met een 0. De lus neem je daarbij één keer.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Links: \"Dit diagram heeft maar één weg. Eerst een letter, dan een cijfer, dan nog een cijfer.",
+        "uitleg": "The speaker notes say \"Eerst links, dan klik voor rechts\", but the slide has no columns: the `<plek>` diagram is on top and the `<teken>` diagram appears below it in the v-click block. The table for slide 9 in lesplan.md uses the same \"Links\" and \"rechts\".",
+        "voorstel": "Replace \"Links\" with \"Boven\" and \"Rechts\" with \"Onder\" in the slide 9 notes and in the matching table in lesplan.md."
+      },
+      "tweede": null
+    }
+  ]
+}

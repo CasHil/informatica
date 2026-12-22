@@ -1,0 +1,62 @@
+{
+  "les": "B1.1",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.1-wat-is-een-algoritme",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Een leerling wijst het aan op de vorige slide (klik 0).",
+        "uitleg": "This note on slide 16 asks a student to point out the pseudocode line and the flowchart shape on the previous slide. The previous slide (15) shows only Python code. The pseudocode and flowchart (DrieVormen) are on slide 14, two slides back.",
+        "voorstel": "Een leerling wijst het aan op slide 14, Eén algoritme, drie schrijfwijzen (klik 0)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "kladpapier voor de stappenplannen bij slide 4",
+        "uitleg": "The students write their step plans on slide 5 (\"Schrijf op hoe je dat deed\"). Slide 4 only asks for the coins for 85 cent on the whiteboard. The lesson plan says \"kladpapier voor de stappenplannen (slide 5)\".",
+        "voorstel": "kladpapier voor de stappenplannen bij slide 5"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Laat daarna zien hoe dit een spoortabel wordt: één regel per klik, zoals in werkblad opdracht 1.",
+        "uitleg": "Worksheet exercise 1 says \"Vul een regel in voor elke munt die je bekijkt\", which is not one row per click. For 140 cent there are 8 clicks but only 6 coin checks: click 1 (take the largest coin) and click 8 (stop) get no row. For 190 cent the answer key has 7 rows, while the component would take 9 clicks. The slide 10 notes also say \"één regel per klik\".",
+        "voorstel": "Laat daarna zien hoe dit een spoortabel wordt: één regel voor elke munt die je bekijkt (klik 2 tot en met 7), zoals in werkblad opdracht 1. Pas de notitie bij slide 10 ook zo aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "100, 50, 20, 10: na een munt die paste meteen naar de volgende munt.",
+        "uitleg": "The described error does not produce this output. Moving to the next coin after each fit for 190 gives 100 (90 left), 50 (40 left), 20 (20 left), 10 (10 left), then 5 also fits (5 left). The result is 100, 50, 20, 10, 5. The listed 100, 50, 20, 10 adds up to only 180. The same example appears in the slide 12 notes and under \"Moment 3\" in the lesson plan.",
+        "voorstel": "100, 50, 20, 10, 5: na een munt die paste meteen naar de volgende munt (er blijft dan 5 cent over). Pas ook de notitie bij slide 12 en moment 3 in het lesplan aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/GulzigFalen.vue",
+        "citaat": "return `Maar kijk: ${lijst(beste.value)} = ${props.bedrag} kan ook, met ${beste.value.length} munten.",
+        "uitleg": "This text is shown even when the greedy solution is already optimal. For amount 8, which the exploration task in verkennen.json asks students to try, the greedy side shows 4 + 4 and the text then says \"Maar kijk: 4 + 4 = 8 kan ook, met 2 munten\". That suggests a different, better solution exists.",
+        "voorstel": "Show the \"Maar kijk: … kan ook\" sentence only when gulzig.length > beste.length; otherwise show \"Door alle mogelijkheden uit te proberen zie je dat het niet met minder munten kan.\""
+      },
+      "tweede": null
+    }
+  ]
+}

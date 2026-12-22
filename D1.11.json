@@ -1,0 +1,67 @@
+{
+  "les": "D1.11",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.11-parameters-en-return",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "`x` is de parameter, het getal dat erin gaat",
+        "uitleg": "This equates the parameter with the value passed in, which is the argument. It contradicts the lesson's own distinction (slides.md: \"de parameter is het vakje, het argument is wat erin gaat\"; worksheet: \"Een parameter is een vakje van de functie\"). It is exactly the mix-up that check 1b is meant to catch.",
+        "voorstel": "De doos gaat open. Dit is de functie: `x` is de parameter, het vakje waarin het getal terechtkomt, en `return` geeft het resultaat terug."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The caption for dia 4 in verkennen.json calls `x` both the parameter and \"het getal dat erin gaat\", which is the argument. slides.md (\"de parameter is het vakje, het argument is wat erin gaat\") and the worksheet keep these apart, and the glossary for the same dia also calls the parameter a vakje.",
+        "voorstel": "De doos gaat open. Dit is de functie: `x` is de parameter, het vakje waarin het getal terechtkomt, en `return` geeft het resultaat terug.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Verwacht bij opdracht 4b `groot` en `klein`",
+        "uitleg": "`groot` and `klein` is the correct output of 4b: print(test(15)) gives groot and print(test(3)) gives klein, as the answer key confirms. As written, the teacher would treat a correct prediction as the misconception that a function continues after return.",
+        "voorstel": "Verwacht bij opdracht 4b dat `test(15)` ook `klein` oplevert (voorspelt `groot`, `klein`, `klein`)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the program of opdracht 4b prints `groot` and then `klein`, which is exactly what the misconception table in lesplan.md lists as the sign of \"Na return gaat de functie verder\". A student with that misconception would expect an extra `klein` from `test(15)`, so the teacher could mistake a correct prediction for the error.",
+        "voorstel": "Verwacht bij opdracht 4b `groot`, `klein`, `klein` (dus ook `klein` bij `test(15)`)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie 11 of 15 schrijft, heeft een regel die maar bij één voorbeeld past.",
+        "uitleg": "The examples are 2→5 and 4→9. The simple rules that fit only one of them are x+3 (fits 2→5, gives 13 for 10) and x+5 (fits 4→9, gives 15 for 10). A rule such as x+1, giving 11, fits neither example. The same \"11 of 15\" appears in lesplan.md (slide 4, step 2).",
+        "voorstel": "Wie 13 of 15 schrijft, heeft een regel die maar bij één voorbeeld past. (Ook in lesplan.md aanpassen.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Met dezelfde waarde komt er altijd hetzelfde uit.",
+        "uitleg": "This is true for mathematical functions and for this machine, but not for functions in Python in general. Students already used random.randint(1, 100) in D1.9 (and use it again in task 7), which gives different results for the same arguments.",
+        "voorstel": "Bij deze machine komt er met dezelfde waarde altijd hetzelfde uit."
+      },
+      "tweede": null
+    }
+  ]
+}

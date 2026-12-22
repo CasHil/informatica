@@ -1,0 +1,78 @@
+{
+  "les": "F4.1",
+  "map": "lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| 2 | E | Yara vroeg er zelf om, afzender en link horen bij elkaar, geen dreigement | geen (de 30 minuten zijn een gewone tijdslimiet) |",
+        "uitleg": "The key says message 2 uses no hefboom, but berichten.ts tags '30 minuten' with hefboom: 'haast', so HefboomMatrix shows a ring for message 2 under haast. verkennen.json also says haast appears in five of six messages, one of them real. Line 1c of the key ('De echte berichten ... zetten niemand onder druk') also clashes with the matrix lesson 'Ook een echt bericht kan druk zetten'. A student who names haast for message 2, as the matrix teaches, would be told it is wrong.",
+        "voorstel": "In de tabel: 'haast (de 30 minuten; een gewone tijdslimiet, hier geen teken van nep)'. Bij c: 'De echte berichten vragen niets geheims en dreigen niet; bericht 2 heeft wel een gewone tijdslimiet.'"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "berichten.ts tags '30 minuten' in message 2 with hefboom 'haast', so the matrix shows a ring there, and verkennen.json says haast occurs in five of six messages, one of them real. The answer key says 'geen' for message 2, so a student who names haast, as slide 11 teaches, could be marked wrong. Line 1c ('zetten niemand onder druk') also contradicts the matrix lesson 'Ook een echt bericht kan druk zetten'.",
+        "voorstel": "Tabel, rij 2, kolom hefbomen: 'haast (de 30 minuten; een gewone tijdslimiet, dus geen bewijs dat het nep is)'. Bij 1c, vervang de zin 'De echte berichten vragen niets geheims en zetten niemand onder druk.' door: 'De echte berichten vragen niets geheims en dreigen niet. Bericht 2 heeft wel een gewone tijdslimiet: druk is een alarm, geen bewijs.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Waarom: bijna elke inbraak begint niet met een slim programma maar met iemand die iets aanklikt.",
+        "uitleg": "It is not true that almost every break-in starts with someone clicking something. Breach studies such as the Verizon DBIR find a human element in roughly two thirds of breaches, and that includes mistakes and misuse. Large shares of break-ins start with stolen passwords or unpatched software vulnerabilities, with no click involved.",
+        "voorstel": "Waarom: veel inbraken beginnen niet met een slim programma maar met een mens die wordt overgehaald of een fout maakt."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The claim that almost every break-in starts with someone clicking is false: in the 2026 Verizon DBIR, exploitation of software vulnerabilities is the most common initial access vector (31%), ahead of phishing and stolen credentials. Published figures from the 2025 and 2026 reports put human involvement at about 60% of breaches, which is a majority but not almost all, and covers more than clicking.",
+        "voorstel": "Waarom: bij veel inbraken speelt een mens een rol: iemand wordt overgehaald, klikt ergens op of maakt een fout. Wie dat herkent, kan helpen het te stoppen.",
+        "bron": "https://www.helpnetsecurity.com/2026/05/20/verizon-2026-dbir-findings/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden de aanvaller niet tegen; hier gaat het om jou.",
+        "uitleg": "Spam and phishing filters do stop attackers: they block a large share of malicious mail. They just don't stop everything. If the teacher repeats this note, students learn that filters are useless.",
+        "voorstel": "Wat er niet bij komt: techniek zoals een spamfilter. Die houdt veel tegen, maar niet alles; hier gaat het om jou."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. Waarom zeggen mensen niets na een misser?",
+        "uitleg": "The exit ticket only asks why people stay silent. The answer key also expects 'Hoe langer niemand het weet, hoe meer tijd de aanvaller heeft', and learning goal 3 is assessed by explaining why silence helps the attacker. A student can answer the question fully ('schaamte, angst voor straf') without ever showing that part.",
+        "voorstel": "3. Waarom zeggen mensen niets na een misser, en waarom helpt dat de aanvaller?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Tik daarna op de gekleurde stukjes, of klik op **Volgende** voor het oordeel en alle aanwijzingen.",
+        "uitleg": "Before the first click no part of the message is coloured. In Berichtkaart.vue only .is-open gets a background, while clickable parts (.is-klik) only get a pointer cursor. A student looking for 'gekleurde stukjes' finds none; the first caption for slide 5 says the same.",
+        "voorstel": "Tik daarna op stukjes van het bericht die je verdacht of juist betrouwbaar vindt, of klik op **Volgende** voor het oordeel en alle aanwijzingen. (Pas ook het eerste onderschrift bij dia 5 aan.)"
+      },
+      "tweede": null
+    }
+  ]
+}

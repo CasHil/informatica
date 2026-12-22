@@ -1,0 +1,67 @@
+{
+  "les": "P.7",
+  "map": "lessen/P-eindproject/P-eindproject/P.7-demo-en-feedback",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Op de slides heette dat: doen en plannen (nu), als er tijd is (later), laten.",
+        "uitleg": "The worksheet maps the \"plannen\" box to \"nu\". The answer key says \"plannen is nu als het in één les past, anders later; als er tijd is wordt later of laten\". Its example marks the search function (plannen) as \"later\" and \"Menu in kleur\" (als er tijd is) as \"laten\". verkennen.json also says of Plannen: \"je doet hem later of je maakt hem kleiner\". A student following the worksheet would put the one-hour search function under \"nu\" for P.8, while the answer key says \"later\".",
+        "voorstel": "Op de slides heette dat: doen (nu), plannen (nu als het in één les past, anders later), als er tijd is (later of laten), laten (laten)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet maps both 'doen' and 'plannen' to 'nu', but antwoorden.md says 'plannen' is 'nu' only if it fits in one lesson, and 'als er tijd is' becomes 'later' or 'laten'. Its model table marks the search function (plannen) as 'later' and the coloured menu (als er tijd is) as 'laten', and nothing on the slides supports the worksheet's fixed mapping.",
+        "voorstel": "Op de slides stonden vier vakken. Zo horen ze bij je besluit: doen is nu; plannen is nu als het in één les past, anders later; als er tijd is wordt later of laten; laten is laten.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# De knop heet q en Dewi zocht Sluiten. Waar hoort dit?",
+        "uitleg": "The slide does not give what is needed to choose: whether Dewi found the button, how quickly, whether she needed help, and how much work the fix is. These facts appear only in the speaker notes (\"vond de knop na een paar seconden, zonder hulp. Het werk is twee minuten\"). From the slide alone, a student can reasonably assume she got stuck and choose \"Doen\", which is then marked wrong.",
+        "voorstel": "De knop heet q. Dewi zocht Sluiten en vond hem na een paar seconden, zonder hulp. Aanpassen kost twee minuten. Waar hoort dit?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 shows only that the button is called q and that Dewi looked for 'Sluiten', not whether she found it or needed help, which determines the 'last'. Those facts are in the speaker notes and antwoorden.md, and the notes do not explicitly tell the teacher to say them before the vote, so a student who assumes she got stuck can reasonably choose 'Doen'.",
+        "voorstel": "# De knop heet q. Waar hoort dit?\n\nDewi zocht Sluiten en vond de knop na een paar seconden, zonder hulp. De tekst veranderen kost twee minuten.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 3d | Van wie is elke opmerking? | 1 minuut | | in de les |",
+        "uitleg": "The in-class block is 13 minutes (slide 16 timer, 0:32 to 0:45). For vwo the table adds up to 3 (3a) + 4 (3b/3c) + 1 (3d) + 3 (opdracht 4) + 3 (aftekenen) = 14 minutes. Only the havo route, without 3d, fits in 13.",
+        "voorstel": "Let vwo students note the source while writing the list in 3a, so that 3d needs no separate minute (3a en 3d samen 3 minuten)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.",
+        "uitleg": "The slide notes make sign-off depend on every group member being able to answer. The lesson plan (\"een lid van de groep antwoord geeft ... Wissel per groep wie je het vraagt\"), the answer key (\"Een lid van de groep beantwoordt\") and the worksheet (\"vraagt een van jullie\") require an answer from only one member.",
+        "voorstel": "en een lid van de groep (ik wissel wie ik het vraag) kan zeggen welke opmerking het meest opleverde, en van wie die kwam."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "les": "C5.6",
+  "map": "lessen/C-informatie/C5-gestructureerde-data/C5.6-csv-json-xml",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Bestand 1: de derde regel, het vierde veld (`Utrecht`).",
+        "uitleg": "In opdracht 1 the `leerling_id` column is left out, so Noor's line is `Noor,4V,Utrecht`. `Utrecht` is the third field, not the fourth. `verkennen.json` also says \"op de derde plek van haar regel\".",
+        "voorstel": "Bestand 1: de derde regel, het derde veld (`Utrecht`)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In the worksheet's Bestand 1 the header is `voornaam,klas,woonplaats` and line 3 is `Noor,4V,Utrecht`, so `Utrecht` is the third field. The answer key says fourth, which would only be true with the `leerling_id` column that was left out here.",
+        "voorstel": "Bestand 1: de derde regel, het derde veld (`Utrecht`).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Vijf vragen: a) streep Noors woonplaats aan in alle drie.",
+        "uitleg": "The slide 3 notes list five questions: c = easiest and shortest, d = add Sam's grades, e = which was hardest. The worksheet has six: c = easiest, d = shortest, e = add the grades, f = hardest. The slide 4 notes (\"antwoord op opdracht 1e\") and the lesson plan follow the worksheet, so a teacher using the slide 3 letters will point students to the wrong questions.",
+        "voorstel": "Zes vragen: a) streep Noors woonplaats aan; b) tel het woord woonplaats; c) welk bestand lees je het makkelijkst?; d) welk bestand is het kortst?; e) zet Sams twee cijfers erbij; f) bij welk bestand vond je e het lastigst? En verderop: \"Verwacht bij e\" in plaats van \"Verwacht bij d\"."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The slide 3 notes list five questions (a to e), but the worksheet has six (a to f) because easiest/shortest are split into c and d. So \"Verwacht bij d\" means worksheet question e, while the slide 4 notes and the lesson plan already use the worksheet letters.",
+        "voorstel": "Zes vragen: a) streep Noors woonplaats aan in alle drie. b) hoe vaak staat het woord woonplaats erin? c) welk bestand lees je het makkelijkst? d) welk bestand is het kortst? e) Sam heeft twee cijfers (Wiskunde 6,5 en Engels 7,0). Schrijf ze erbij, in elk van de drie vormen. f) bij welk bestand vond je e het lastigst?\nLoop rond. Verwacht bij e: in bestand 1 (CSV) weten leerlingen niet waar de cijfers heen moeten: ze maken extra kolommen of herhalen Sam. In bestand 2 en 3 (JSON, XML) zetten ze een lijst of tags in Sam.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/VormenDrie.vue",
+        "citaat": "['  \"cijfers\": [', ['6.5, 7.0', 'lijst'], ']'],",
+        "uitleg": "At click 3 the CSV panel stores the subject (`Sam,Wiskunde,6.5`, `Sam,Engels,7.0`), but the JSON and XML panels store only the numbers. The three panels therefore no longer hold the same data, although the lesson presents them as three representations of the same data. The answer key itself notes about `[6.5, 7.0]`: \"dan ontbreekt wel het vak\".",
+        "voorstel": "Zet het vak ook in JSON (`{\"vak\": \"Wiskunde\", \"cijfer\": 6.5}`, op twee regels voor de twee vakken) en in XML (`<cijfer vak=\"Wiskunde\">6.5</cijfer>`, `<cijfer vak=\"Engels\">7.0</cijfer>`)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "voornaam,klas,vak,cijfer",
+        "uitleg": "In opdracht 1e the worksheet already gives the header `voornaam,klas,woonplaats` and the row `Sam,4H,Zeist` to complete. The model answer replaces that header and drops `woonplaats`, so it cannot be produced from the given start.",
+        "voorstel": "voornaam,klas,woonplaats,vak,cijfer\nSam,4H,Zeist,Wiskunde,6.5\nSam,4H,Zeist,Engels,7.0"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Je maakt van `cijfers.csv` een JSON-bestand zoals `cijfers.json`: per leerling een lijst cijfers.",
+        "uitleg": "`cijfers.json` has `voornaam` and `klas` for each student, plus Fenna with an empty list. `cijfers.csv` only has `leerling_id`, vak, cijfer and datum, so a file like `cijfers.json` cannot be made from it alone. The answer key instead expects a dictionary keyed by `leerling_id`.",
+        "voorstel": "Je maakt van `cijfers.csv` een JSON-bestand met per `leerling_id` een lijst cijfers (vak en cijfer). Namen en klassen hoef je er niet bij te zetten."
+      },
+      "tweede": null
+    }
+  ]
+}

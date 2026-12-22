@@ -1,0 +1,48 @@
+{
+  "les": "E1.4",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.4-het-besturingssysteem",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "'Het geheugen rekent mee', 'Eén programma staat echt stil']\" :goed=\"1\"",
+        "uitleg": "On the control question \"Spel en muziek lopen tegelijk. Wat gebeurt er echt?\", option D (\"Eén programma staat echt stil\") is defensibly true. On one processor, at any moment one of the two programs really is not running, and the Beurten animation itself says \"De rest wacht\". A student who understands time slicing can choose D and be marked wrong.",
+        "voorstel": "Vervang optie D door: 'Eén programma wacht tot het andere helemaal klaar is'."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On one processor, the program without the turn really is not running at that moment: Beurten.vue says \"De rest wacht\", so option D can be defended although only B is marked correct. The teacher notes and lesplan concede this (a D-chooser sees the switching or that only one works at a time, but misses the speed), and nothing on the slide says that \"staat echt stil\" means stopped for good.",
+        "voorstel": "Optie D op slide 9: 'Eén programma wacht tot het andere helemaal klaar is'. Pas ook de notitie aan: 'Wie D kiest, denkt dat programma's na elkaar worden afgemaakt en mist dat ze om de beurt een kort stukje krijgen.' In het lesplan bij Moment 1: 'D: denkt dat het ene programma eerst helemaal klaar moet zijn voordat het andere verdergaat.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- **Sneller klaar:** opdracht 6 of 7.",
+        "uitleg": "The same lesson plan says \"Wie klaar is, maakt opdracht 5 (havo) of 7\", and the slide says \"Klaar? Opdracht 5 of 7. Thuis: opdracht 4, vwo ook 6.\" The slide notes also say opdracht 6 needs a computer and is homework.",
+        "voorstel": "- **Sneller klaar:** opdracht 5 (havo) of 7."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Beurten.vue",
+        "citaat": "<template v-else>Beurt {{ stap }}: {{ programmas[nu!].naam }}. De rest wacht.</template>",
+        "uitleg": "The turn order is Muziek, Chat, Spel, Muziek, Chat, Spel, Muziek, Spel, Spel. At turns 8 and 9 Muziek and Chat are both finished, and their status column says \"klaar\", but the caption still says \"De rest wacht\".",
+        "voorstel": "Toon \"De rest wacht.\" alleen als een ander programma nog werk heeft, en anders \"De anderen zijn klaar.\""
+      },
+      "tweede": null
+    }
+  ]
+}

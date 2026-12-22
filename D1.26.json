@@ -1,0 +1,70 @@
+{
+  "les": "D1.26",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.26-klassen-en-objecten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Op de computer, met de klasse `Speler` van opdracht 1.",
+        "uitleg": "Opdracht 1 has no class `Speler`; it uses dictionaries and the loose functions `raak` and `leeft`. The class is in the box \"Zo ziet een klasse eruit\" after opdracht 1, and is extended in opdracht 2. A student who takes the code from opdracht 1 cannot run `Speler(\"Noor\")`.",
+        "voorstel": "Op de computer, met de klasse `Speler` uit het kader boven opdracht 2."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The code of opdracht 1 (werkblad) has only dictionaries and the loose functions `raak` and `leeft`; the only `class Speler` is in the box \"Zo ziet een klasse eruit\". That box sits under the Opdracht 1 heading, after 1e, so most students will find it, but the wording is imprecise and could send some to the dictionary program.",
+        "voorstel": "Op de computer, met de klasse `Speler` uit het kader boven opdracht 2.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "`4 2` is de 5 kwijt.",
+        "uitleg": "A student who loses the 5 from `genees(5)` gets 3 - 1 - 1 = 1 for Noor and 3 - 1 = 2 for Daan, so the output is `1 2`, not `4 2`.",
+        "voorstel": "`1 2` is de 5 kwijt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "(controlemoment 2, opdracht 2a en 2b en exit-ticket vraag 2)",
+        "uitleg": "The control-moment numbers under the learning goals don't match the table of control moments. There, moment 2 (writing the line that creates Sam) tests goal 1, moment 3 (what is `self`) tests goal 2, and moments 4 and 5 test goal 3 (moment 5 also goal 2). The goals instead cite moment 1 for goal 1 (\"de regel te schrijven\"), moment 2 for goal 2, and moments 3 and 4 for goal 3.",
+        "voorstel": "Doel 1: controlemoment 1 en 2; doel 2: controlemoment 3 en 5; doel 3: controlemoment 4 en 5."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Wie bij moment 3 of 5 twijfelde, werkt de eerste minuten met jou aan opdracht 3.",
+        "uitleg": "The same section says \"De eerste twee minuten werkt iedereen alleen en zonder hulp\", and slide 14 says \"Eerste twee minuten: geen hulp\". The doubting students cannot both work alone without help and work with the teacher in those first minutes.",
+        "voorstel": "Wie bij moment 3 of 5 twijfelde, werkt na de eerste twee minuten met jou aan opdracht 3."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Ga naar stap 7. Voorspel: heeft Daan ook 3 levens?",
+        "uitleg": "Step 7 of slide 8 already creates Daan's card with `naam` \"Daan\" and `levens` 3 (`zet: { b: { naam: '\"Daan\"', levens: 3 } }`). The answer is on screen when the student is asked to predict it.",
+        "voorstel": "Blijf op stap 6. Voorspel: heeft Daan straks ook 3 levens? Klik daarna verder."
+      },
+      "tweede": null
+    }
+  ]
+}

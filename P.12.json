@@ -1,0 +1,64 @@
+{
+  "les": "P.12",
+  "map": "lessen/P-eindproject/P-eindproject/P.12-terugkijken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**a. Het product.** Wat doet het voor de gebruiker? Wat werkte en wat niet? Gebruik de reactie uit opdracht 2.",
+        "uitleg": "Exercise 4a asks for no moment and no future action. Elsewhere the lesson requires both for the product too: slide 17 says \"Bij elk onderdeel een moment\", the slide 11 notes say \"Je doet dit drie keer in je terugblik: voor het product, voor het proces en voor de samenwerking\", and learning goal 2 says \"elk met een concreet moment en wat je voortaan anders doet\". A student who follows the worksheet will miss this part of goal 2.",
+        "voorstel": "**a. Het product.** Wat doet het voor de gebruiker? Wat werkte en wat niet? Gebruik de reactie uit opdracht 2. Beschrijf ook een moment (wanneer, wat er gebeurde) en wat je voortaan anders doet."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Worksheet 4a asks for no moment or future action, while learning goal 2 (which names opdracht 4a to c), slide 6, slide 17 (\"Bij elk onderdeel een moment\"), the slide 11 notes and the havo differentiation all require a moment for the product too. The box defining a moment above 4a does not tell students to write one there, and the lesson plan's \"Wat je zoekt\" list names only proces and samenwerking, so the lesson is inconsistent.",
+        "voorstel": "**a. Het product.** Wat doet het voor de gebruiker? Wat werkte en wat niet? Gebruik de reactie uit opdracht 2. Beschrijf ook een moment met het product: wanneer, wat er gebeurde en wat je voortaan anders doet.\n\n(Pas in lesplan.md, \"Wat je zoekt in een terugblik\", ook aan: \"Een moment met een handeling voor de volgende keer, bij product, proces en samenwerking.\")",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Wie verliest, en welke maatregel?",
+        "uitleg": "The exit-ticket slide asks only who loses. The lesson plan asks \"Noem iemand die door je product verliest zonder het te gebruiken\", and the answer key lists \"alleen een gebruiker noemen\" as a mistake. A student who names a losing user (e.g. the children in Kluslijst) answers the slide correctly but is marked wrong.",
+        "voorstel": "1. Wie verliest zonder het te gebruiken, en welke maatregel?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide asks only \"Wie verliest, en welke maatregel?\", but the lesson plan and speaker notes require someone who loses without using the product, and the answer key lists naming only a user as a common mistake. A student who answers \"de kinderen\" answers the visible question correctly but would be counted as wrong.",
+        "voorstel": "1. Wie verliest zonder het te gebruiken, en welke maatregel?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Vwo: wat mag je niet zeggen?",
+        "uitleg": "The slide gives question 3 only for vwo, so havo students see no third question. The lesson plan and answer key do have one for them: \"Havo: noem een kant van de ethische vraag die je eerst niet zag.\" It appears only in the speaker notes and lesson plan.",
+        "voorstel": "3. Vwo: wat mag je niet zeggen over je test? Havo: welke kant van de ethische vraag zag je eerst niet?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide gives question 3 only for vwo, while the lesson plan has a havo version that appears on the slide nowhere, only in the speaker notes. Havo students see no third question unless the teacher says it aloud.",
+        "voorstel": "3. Vwo: wat mag je niet zeggen over je test? Havo: welke kant van de ethische vraag zag je eerst niet?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

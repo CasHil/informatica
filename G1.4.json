@@ -1,0 +1,119 @@
+{
+  "les": "G1.4",
+  "map": "lessen/G-algoritmiek/G1-complexiteit/G1.4-rugzak-roosters-kleuren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: alleen opdracht 2 en 3.",
+        "uitleg": "The fallback for running late says to skip slide 12 because exercise 4b will cover 3ⁿ. The next sentence limits independent work to exercises 2 and 3, so 4b is never done. Students would then get no practice with 3ⁿ, although exit ticket question 2 tests 3¹⁰.",
+        "voorstel": "Het zelfstandig werken wordt 8 minuten: alleen opdracht 2, 3a tot en met 3d en 4b."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The fallback in lesplan.md says to skip slide 12 because opdracht 4b covers 3ⁿ, but then limits independent work to opdracht 2 and 3, so 4b drops out. Nothing nearby resolves this, and exit ticket question 2 tests 3¹⁰.",
+        "voorstel": "Het zelfstandig werken wordt 8 minuten: havo maakt opdracht 2, 3 en 4b, vwo maakt opdracht 3a tot en met 3d en 4b.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**f.** Hoe vaak heb je bij e een toets van een leerling opgezocht in het rooster?",
+        "uitleg": "The answer depends on the method, which is not specified. The key's 14 assumes every student's subjects are all looked up (3+2+2+3+2+2). Stopping once Yara's clash is found gives at most 10 when going in the listed order. Checking the 10 edges one by one, as the lesson teaches for graphs, gives 20 lookups. A correct count could be marked wrong.",
+        "voorstel": "**f.** Stel dat je elke leerling controleert en daarbij al zijn toetsen opzoekt in het rooster. Hoe vaak zoek je dan in totaal een toets op?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The key's 14 only holds if every subject of every student is looked up, which the question does not say. Running it gives 9 lookups when stopping at Yara's clash in the listed order, stopping only within Yara gives 13, and checking the 10 edges one by one takes 20.",
+        "voorstel": "**f.** Stel dat je bij elke leerling al zijn toetsen opzoekt in het rooster. Hoe vaak zoek je dan in totaal een toets op?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Waarom mag C hier kiezen, terwijl de knopen ervoor niet konden kiezen?",
+        "uitleg": "Not all earlier nodes lacked a choice. D (step 1) could take any of the three colours, and A (step 2) could take 2 or 3, because its only coloured neighbour was D (1). That is the same situation as C. Only B, E, F and G were forced.",
+        "voorstel": "Waarom mag C hier kiezen, terwijl B, E, F en G niet konden kiezen?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In data.ts, D is coloured first and could get any of the three colours, and A then had only D (colour 1) as a coloured neighbour, so it could be 2 or 3. The question's claim that the nodes before C had no choice is therefore wrong; only B, E, F and G were forced.",
+        "voorstel": "Kijk bij stap 7, knoop C. Waarom mag C hier kiezen, terwijl B, E, F en G niet konden kiezen?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "C ligt alleen naast A. Kleur 1 of 3 mag; ik kies 1.",
+        "uitleg": "C has two neighbours, A and H (edges A-C and C-H), and the class can see both lines. At this step C has only one coloured neighbour.",
+        "voorstel": "C heeft pas één buur met een kleur: A (2). Kleur 1 of 3 mag; ik kies 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 0:16 | Controle 1 en 2 | 8 en 9 | Twee wisbordvragen | Schrijft op |",
+        "uitleg": "The table of checkpoints, the speaker notes and the answer key put check 1 on slide 7, checks 2 and 3 on slides 8 and 9, and check 4 on slide 11. The overview calls slides 8 and 9 'Controle 1 en 2', and two rows later calls slide 11 'Controle 3'.",
+        "voorstel": "Gebruik in het overzicht 'Controle 2 en 3' voor slide 8 en 9 en 'Controle 4' voor slide 11."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "dan doen we nog één kandidaat samen (slaapzak, kookset, eten, boek: 10 kg, 23 punten).",
+        "uitleg": "This extra example is exactly exit ticket question 1 (slide 18: 'slaapzak, kookset, eten, boek'). If the teacher works it through in class, the exit ticket no longer measures goal 1.",
+        "voorstel": "dan doen we nog één kandidaat samen (tent, kookset, waterfles, boek: 10 kg, 23 punten)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "ongeveer 128 jaar (zonder de truc 385 jaar)",
+        "uitleg": "For 40 nodes, the table on slide 12 (Combinaties.vue, 365-day years) shows 386 jaar, and verkennen.json also says 386. 3⁴⁰ / 10⁹ / (86400 · 365) = 385.5.",
+        "voorstel": "ongeveer 128 jaar (zonder de truc ongeveer 386 jaar)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Een botsing maakt de lijn dik; je bent klaar als er 0 botsingen zijn.",
+        "uitleg": "Before any node is coloured the counter already shows 'Botsingen: 0', because KleurGraaf.vue only counts a clash when both nodes have a colour. Read literally, the student is finished before starting.",
+        "voorstel": "Een botsing maakt de lijn dik; je bent klaar als elke knoop een kleur heeft en er 0 botsingen zijn."
+      },
+      "tweede": null
+    }
+  ]
+}

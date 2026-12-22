@@ -1,0 +1,56 @@
+{
+  "les": "B1.10",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Bij kleine n kan een exponentieel algoritme prima zijn, bij n = 10 doet het nog niet meer dan n³.",
+        "uitleg": "This is false: at n = 10, 2ⁿ = 1024 and n³ = 1000, so the exponential algorithm already does more steps. The same speaker note says \"Klik 5: de grens ligt bij n = 10: 2ⁿ = 1024, n³ = 1000\", and the slide shows that 2ⁿ overtakes n³ at n = 10.",
+        "voorstel": "Bij kleine n kan een exponentieel algoritme prima zijn: tot en met n = 9 doet 2ⁿ minder stappen dan n³."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running it gives 2¹⁰ = 1024 > 10³ = 1000, so \"bij n = 10 niet meer dan n³\" is false and contradicts the klik 5 line in the same speaker note. The first reader's replacement is also slightly off, because at n = 1 2ⁿ (2) is more than n³ (1); 2ⁿ is smaller only for n = 2 to 9.",
+        "voorstel": "Bij kleine n kan een exponentieel algoritme prima zijn: van n = 2 tot en met n = 9 doet 2ⁿ minder stappen dan n³.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "schiet daarna weg: bij n = 13 is hij al uit de grafiek",
+        "uitleg": "The y-axis goes to 10 000 and 2¹³ = 8192, so at n = 13 the curve is still inside the graph. It leaves at about n = 13.3, as the comment in Groei.vue says. verkennen.json also says \"tussen n = 13 en n = 14\" in its caption, but \"bij n = 13\" in an answer.",
+        "voorstel": "schiet daarna weg: even voorbij n = 13 is hij uit de grafiek"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Voorspel: een algoritme van O(n²) heeft bij n = 10 precies 100 stappen nodig. Hoeveel bij n = 20?",
+        "uitleg": "The number of steps at n = 20 does not follow from O(n²) and one value: O(n²) is only an upper bound up to a constant factor. For example, n² − 10n + 100 is O(n²), gives 100 at n = 10 and 300 at n = 20. The O(2ⁿ) part likewise assumes exactly 2ⁿ steps. This teaches the misconception that lesplan.md warns against (\"O is een gelijkheid: O(n²) betekent precies n²\").",
+        "voorstel": "Voorspel: een algoritme doet precies n² stappen. Hoeveel zijn dat bij n = 10 en bij n = 20? En een algoritme met precies 2ⁿ stappen? (In het antwoord ‘O(n²)’ en ‘O(2ⁿ)’ vervangen door ‘n² stappen’ en ‘2ⁿ stappen’.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "O(n²) plus one value at n = 10 does not fix the value at n = 20: n² − 10n + 100 is also O(n²), giving 100 at n = 10 but 300 at n = 20. The answer treats O(n²) and O(2ⁿ) as exact step counts, the misconception lesplan.md warns against, and nothing nearby in this exploration text corrects it.",
+        "voorstel": "Vraag: \"Voorspel: een algoritme doet precies n² stappen, dus bij n = 10 zijn dat er 100. Hoeveel bij n = 20? En hoeveel doet een algoritme met precies 2ⁿ stappen bij n = 10 en n = 20?\" Antwoord: \"Bij n² stappen: 400, vier keer zoveel, want n² verviervoudigt als n verdubbelt. Bij 2ⁿ stappen: 1024 bij n = 10 en 1 048 576 bij n = 20.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

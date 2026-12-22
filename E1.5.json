@@ -1,0 +1,29 @@
+{
+  "les": "E1.5",
+  "map": "lessen/E-architectuur/E1-decompositie/E1.5-van-broncode-naar-machinecode",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Aan de linkerkant wordt er per regel vertaald en meteen uitgevoerd. Aan de rechterkant eerst alles vertaald.",
+        "uitleg": "The Vertaal component stacks the two lanes vertically (two `.vt-baan` blocks, one under the other), not left and right. The same note later says \"bovenaan ronde 1, onderaan ronde 2\". The \"rechts\" references in the notes of this slide and the next (\"waarom rechts niets is uitgevoerd\", \"rechts sneller klaar\") are wrong for the same reason.",
+        "voorstel": "Bovenaan wordt er per regel vertaald en meteen uitgevoerd. Onderaan wordt eerst alles vertaald. (Vervang ook ‘rechts’ door ‘onderaan’ in de notities van slide 9 en 10.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Interpreter | interpreter | Vertaalt tijdens het draaien, elke keer opnieuw | Thonny voert Python uit |",
+        "uitleg": "Thonny running a Python file is given as the example of translating during execution. The lesson later teaches that Python first translates the whole text to bytecode before line 1 runs (slide 14, answer B), and the slide 14 note says it is both a compiler and an interpreter (\"Allebei dus\"). The SyntaxError demo shows the same. A teacher or student using this example would expect lines 1 and 2 to run before the error in line 3.",
+        "voorstel": "Voeg bij het voorbeeld toe: ‘Thonny voert Python uit (vereenvoudigd: Python vertaalt eerst alles naar bytecode, een interpreter voert die uit; zie slide 13)’."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "les": "D1.18",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.18-bestanden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "TypeError: write() argument must be str, not int",
+        "uitleg": "Exercise 5d says to remove `str()` from the program of 5c. The model solution has `bestand.write(str(score) + \"\\n\")`, so removing `str()` leaves `bestand.write(score + \"\\n\")`. Python evaluates `int + str` first and raises `TypeError: unsupported operand type(s) for +: 'int' and 'str'`; `write` is never called. A student who reports the correct message would be marked wrong. The rest of the answer (the file is left empty) is right.",
+        "voorstel": "Pas de opdracht op het werkblad aan: \"Vervang in je programma van c `str(score) + \"\\n\"` door `score` en haal een nieuw record.\" Dan klopt de foutmelding in het antwoordblad."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran the model solution of 5c without `str()`: `score + \"\\n\"` raises `TypeError: unsupported operand type(s) for +: 'int' and 'str'`, and the file is left empty. The message in the answer key only appears if the student writes the number without `+ \"\\n\"`, so a student following the model solution and reporting the right message would be marked wrong.",
+        "voorstel": "Werkblad 5d: \"Vervang in je programma van c de tekst tussen de haakjes van `write` door alleen `score` en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Zet `+ \"\\n\"` daarna weer terug.",
+        "uitleg": "After 2d, `hobbys.txt` contains one line, `voetbalgamentekenen`. The student is told to put `+ \"\\n\"` back but not to run the program again, so the file is unchanged. A correct program for 2e then prints `voetbalgamentekenen`, not the three lines the answer key promises (\"voetbal, gamen en tekenen onder elkaar\").",
+        "voorstel": "Zet `+ \"\\n\"` daarna weer terug en voer het programma nog een keer uit."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "After 2d, `hobbys.txt` contains `voetbalgamentekenen`, and restoring `+ \"\\n\"` in the code does not change the file unless the program is run again. I ran this: a correct reading program for 2e then prints that single line instead of the three lines in the answer key.",
+        "voorstel": "Zet `+ \"\\n\"` daarna weer terug en voer het programma nog een keer uit.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Meer steun nodig:** laat het lees- en schrijfvoorbeeld bovenaan het werkblad letterlijk overtypen",
+        "uitleg": "The example at the top of the worksheet first reads `gasten.txt` and only then writes it. Typed literally in a folder without that file, it stops at the first `with open` with `FileNotFoundError`, and the write block never runs. This hits exactly the students who need extra support.",
+        "voorstel": "Zet in het voorbeeld bovenaan het werkblad het blok `# schrijven` boven het blok `# lezen, regel voor regel`."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the worksheet example in an empty folder: it stops at the first `with open` with `FileNotFoundError`, so the writing block never runs and no file is created. The lesson plan tells students who need extra support to type this example literally, and nothing before it creates `gasten.txt` for them.",
+        "voorstel": "Zet in het voorbeeld bovenaan het werkblad het blok `# schrijven` boven het blok `# lezen, regel voor regel`.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Na drie keer uitvoeren met Sam, Noor en Daan:",
+        "uitleg": "The student has just run the original `\"w\"` program with Sam and then Noor (3a), so `gasten.txt` already contains `Noor`. Three runs of the `\"a\"` version with Sam, Noor and Daan then print Noor, Sam, Noor, Daan, not the three names shown. The same leftover affects the count in 3c.",
+        "voorstel": "Zet op het werkblad bij 3a: \"Verwijder eerst `gasten.txt`, en voer het aangepaste programma dan drie keer uit met drie verschillende namen.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Links staat de code, rechts het geheugen en de uitvoer.",
+        "uitleg": "BestandSpoor puts the code on top across the full width, with the output (left) and memory (right) below it. On narrow screens everything is stacked. The code is never on the left.",
+        "voorstel": "Bovenaan staat de code, daaronder de uitvoer en het geheugen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "`in` als vraag met True of False als antwoord (D1.16, alleen in opdracht 3c)",
+        "uitleg": "`in` as a True/False question is used in worksheet exercise 3d (`if naam in gasten:`), not in 3c, which only adds numbering and a counter.",
+        "voorstel": "`in` als vraag met True of False als antwoord (D1.16, alleen in opdracht 3d)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Vwo: opdracht 3a, dan 5a tot en met 5c",
+        "uitleg": "The lesson plan table says vwo does both 3a and 3b in class. The slide sends vwo from 3a straight to 5, and the vwo homework in the slide notes (4, 5d, 5e, 6) does not include 3b either, so following the slides vwo never does 3b.",
+        "voorstel": "- Vwo: opdracht 3a en 3b, dan 5a tot en met 5c"
+      },
+      "tweede": null
+    }
+  ]
+}

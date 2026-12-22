@@ -1,0 +1,86 @@
+{
+  "les": "F2.2",
+  "map": "lessen/F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "Heeft die app dan geen verdienmodel, ja of nee?",
+        "uitleg": "The negative yes/no question makes the answer ambiguous. The key says \"Nee\" is correct, meaning \"not true, it does have one\". In Dutch, \"Nee\" to \"Heeft die app dan geen verdienmodel?\" naturally means \"no, it has none\", which is exactly the misconception. A student who writes \"Ja\" (\"jawel, it has one\") is marked wrong. The same question and answer appear in lesplan.md (slide 10 and moment 2) and in antwoorden.md (Controle 2).",
+        "voorstel": "Vraag: \"Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?\" Goed: ja (de app verdient aan advertenties). Wie nee kiest, denkt dat gratis betekent dat niemand betaalt. Pas ook lesplan.md (slide 10, moment 2 en de uitleg bij het foute antwoord) en antwoorden.md (Controle 2) aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The question is negative (\"geen verdienmodel\"), so in Dutch a bare \"nee\" naturally confirms that there is none, while \"jawel\" or \"ja\" is how a student may contradict it. The key in slides.md, lesplan.md (moment 2) and antwoorden.md accepts only \"nee\" and reads \"ja\" as the misconception, and nothing nearby resolves this.",
+        "voorstel": "Vraag: \"Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?\" Goed: ja (de app verdient aan advertenties). Wie nee kiest, denkt dat gratis betekent dat niemand betaalt. Pas dit aan in slides.md (notitie bij slide 10), lesplan.md (slide 10, de tabel bij moment 2 en \"Moment 2, ja\" wordt \"Moment 2, nee\") en antwoorden.md (Controle 2: Ja).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Een algoritme dat geeft wat je aanklikt, maakt de variatie steeds kleiner zonder dat je dat zelf kiest.",
+        "uitleg": "This presents the toy model's outcome as a general fact, followed by \"daarom merk je een filterbubbel zo moeilijk\". Slide 13 says \"Een filterbubbel is een claim, geen feit\", slide 14 says researchers disagree, and antwoorden.md counts \"ja, het is een feit\" as a common mistake on the exit ticket.",
+        "voorstel": "In dit model maakt een algoritme dat geeft wat je aanklikt de variatie steeds kleiner, zonder dat je dat zelf kiest. Of en hoe sterk dat bij echte apps en mensen gebeurt, is een claim waarover onderzoekers het niet eens zijn."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The \"kern\" states the toy model's result as a general fact about algorithms and filter bubbles, and this Filterbubbel entry has no model caveat, unlike the Feed entry. Slides 13 and 14 teach that the filter bubble is a disputed claim, and antwoorden.md counts \"ja, het is een feit\" as a mistake; the answer to the third question (\"Daarom is een filterbubbel moeilijk te merken\") generalises in the same way.",
+        "voorstel": "\"kern\": \"In dit model maakt een algoritme dat geeft wat je aanklikt de variatie steeds kleiner, zonder dat je daar zelf voor kiest. Of en hoe sterk dat bij echte apps en mensen gebeurt, is een claim waarover onderzoekers het niet eens zijn.\" Antwoord bij de derde vraag, laatste zin: \"In dit model zie je niet vanzelf wat je mist.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/Filterbubbel.vue",
+        "citaat": "Het algoritme telt elke klik als een punt voor dat onderwerp.",
+        "uitleg": "The component adds 1.5 points per click (PUNT_PER_KLIK = 1.5), and verkennen.json says \"die levert 1,5 punt op\" and \"games na drie rondes al 22 punten\". With 1 start point and 2+3+4+5 = 14 clicks, 1.5 per click gives 22, but one point per click, as this text says, would give only 15.",
+        "voorstel": "Het algoritme telt elke klik als 1,5 punt voor dat onderwerp (elk onderwerp begint met 1 punt)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The code adds 1.5 points per click (PUNT_PER_KLIK = 1.5); running it gives games 22 points after 14 clicks, whereas one point per click would give 15. The on-screen text in round 0 therefore contradicts both the code and verkennen.json.",
+        "voorstel": "Het algoritme telt elke klik als 1,5 punt voor dat onderwerp (elk onderwerp begint met 1 punt).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**e.** Passen je antwoorden bij b en d bij elkaar? Wat zegt dat?",
+        "uitleg": "b asks who wins and loses from your choice; d asks which app you yourself want to use less and why that works or not. It is unclear how these two could fit together. The example in the answer key (\"Ik vind sturing op kijktijd ongewenst, maar ik zou zelf nooit stoppen\") compares your judgement or choice (a) with your own behaviour (d), not b with d.",
+        "voorstel": "**e.** Past je keuze bij a bij wat je bij d over je eigen gedrag schrijft? Wat zegt dat?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Feed.vue",
+        "citaat": "lijn(i => reeks[i].tijd, 30)",
+        "uitleg": "The watch-time graph is scaled to a maximum of 30 s. When Ophef is chosen as an interest (suggested in lesplan.md, the slide 5 notes and verkennen.json), watch time reaches 44 s. Then y = 54 - 44/30 × 54 ≈ -25, so the line leaves the SVG (overflow: visible) and runs through the label above it. The model's maximum is 45 s.",
+        "voorstel": "Change the maximum in this call from 30 to 45: lijn(i => reeks[i].tijd, 45)."
+      },
+      "tweede": null
+    }
+  ]
+}

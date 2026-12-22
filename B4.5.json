@@ -1,0 +1,67 @@
+{
+  "les": "B4.5",
+  "map": "lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/GrammaticaAutomaat.vue",
+        "citaat": ".ga-regel.is-weg { color: #5F5D84; }",
+        "uitleg": "With `onthul` (slide 12) the not-yet-revealed rules are not hidden. `.is-weg` only changes the text colour to a clearly readable grey-purple on the light background, and no opacity or visibility rule applies. All five answers (S → aT, T → aS, T → bT, S → bS, S → ε) are therefore on screen at click 0, while students are supposed to write them themselves (worksheet 1c–1f). This contradicts slides.md (\"de regels komen pas bij de klik\"), lesplan.md (\"De regels verschijnen bij de klik\") and verkennen.json (\"De regels van de grammatica staan er nog niet\").",
+        "voorstel": ".ga-regel.is-weg { opacity: 0; }"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "`.is-weg` only sets the text colour to #5F5D84, which still has about 5.3:1 contrast on the #F3EDDD panel, and nothing in the component hides the row, so all five rules can be read at click 0 on slide 12. This contradicts the slide notes, the lesson plan and verkennen.json, and gives away worksheet 1c–1f; I did not render the slide, and the theme files were not available to check for an extra global rule.",
+        "voorstel": ".ga-regel.is-weg { opacity: 0; }",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie B, C of D kiest, zet de b niet aan het eind",
+        "uitleg": "Option D is `abb`, which does end in b, so this explanation is false for D. `abb` cannot be derived because it has two b's: `S → b` can be used only once, since it removes S. The same error is in lesplan.md (\"B, C of D: de b staat niet achteraan\").",
+        "voorstel": "Wie B of C kiest, zet de b niet aan het eind. Wie D (abb) kiest, gebruikt twee b's: S → b kan maar één keer, want daarna is S weg. Er is dus precies één b, en die staat achteraan. (Ook zo aanpassen in lesplan.md.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Option D is `abb`, which does end in b, so the given reason is false for D; it cannot be derived because it has two b's, while `S → b` removes S and can be used only once. The same error is in lesplan.md under slide 2.",
+        "voorstel": "slides.md: \"Wie B of C kiest, zet de b niet aan het eind. Wie D (abb) kiest, gebruikt twee b's: S → b kan maar één keer, want daarna is S weg. Er is dus precies één b, en die staat achteraan.\"\nlesplan.md: \"B of C: de b staat niet achteraan. D: twee b's, maar `S → b` kan maar één keer, want daarna is S weg.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk basis: opdracht 4 en de rest van 5.",
+        "uitleg": "The lesson plan's route table says that for the basic route, opdracht 2 is done in class only for a and b, with \"c en d thuis\". The speaker note leaves 2c and 2d out of the basic homework.",
+        "voorstel": "Huiswerk basis: opdracht 2c en 2d, opdracht 4 en de rest van 5."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Een regel wordt alleen een pijl of een eindtoestand als de nonterminal helemaal achteraan staat.",
+        "uitleg": "The table includes `A → ε`, which has no nonterminal on the right-hand side. Read literally, this criterion means `A → ε` is neither an arrow nor an accepting state (\"nee\"), but the answer key says \"ja\".",
+        "voorstel": "Een regel wordt een pijl als er na de pijl één teken staat met de nonterminal helemaal achteraan. Een regel met ε wordt een eindtoestand."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "les": "P.3",
+  "map": "lessen/P-eindproject/P-eindproject/P.3-ontwerpen-voor-je-bouwt",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Noor krijgt een andere laptop: welke lagen? (de onderste twee)",
+        "uitleg": "This follow-up question expects two layers without saying the operating system differs. The answer key (exit ticket 3) says the physical layer changes, and the logical layer only \"als het besturingssysteem anders is\". A student who answers \"de fysieke laag\" would be marked wrong here but right on the exit ticket. The speaker note on slide 12 does include the condition (\"met een ander besturingssysteem\").",
+        "voorstel": "Noor krijgt een andere laptop met een ander besturingssysteem: welke lagen? (de onderste twee)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Zet een V bij elke vraag die de schets beantwoordt. Staat er geen V? Verbeter dan je schets.",
+        "uitleg": "The table has three questions for each of the two sketches, so students will read that all six cells need a V. The model answer does not meet that: its Moment 1 (menu and entering a reply) shows nothing for \"Wat als ik iets fout doe?\", which only appears in Moment 2. The assessment criteria in the answer key judge the two sketches together (\"Beantwoorden de twee schetsen de drie vragen\").",
+        "voorstel": "Zet een V bij elke vraag die de schets beantwoordt. Elke vraag moet in minstens één van de twee schetsen een V hebben. Zo niet, verbeter dan je schetsen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 0 | 3 tot 5 | Twee goede functies passen niet als je niet afspreekt wat erin en eruit gaat | De naam ontwerp |",
+        "uitleg": "The table says the name \"ontwerp\" is not yet introduced in step 0 (slides 3 to 5). The same lesson plan tells the teacher on slide 5 to say \"Dat heet een ontwerp\", and the slide 4 speaker note says \"Nu heet het een ontwerp\".",
+        "voorstel": "Remove \"De naam ontwerp\" from the column \"Wat er nog niet bij komt\" for step 0 and put something that really comes later there, for example \"De functiekaart met soort en voorbeeld als vaste vorm\"."
+      },
+      "tweede": null
+    }
+  ]
+}

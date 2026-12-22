@@ -1,0 +1,67 @@
+{
+  "les": "P.9",
+  "map": "lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Bordjes omhoog; ik turf. Dan pas naar de volgende slide.",
+        "uitleg": "The note on slide 3 has students write a letter and tallies the boards before moving on, but the lettered file list only appears on slide 4 (<Mapkeuze />). Slide 3 itself says \"Zo meteen zie je de map. Schrijf dan een letter op.\" Students can't choose a letter on slide 3. The lesson plan (\"Slide 3: ... Iedereen schrijft een letter\") has the same problem.",
+        "voorstel": "Ga eerst naar slide 4 (nog zonder klik); iedereen schrijft daar een letter, bordjes omhoog, ik turf, en pas dan klik ik. Pas het lesplan op dezelfde manier aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 3 shows no files, yet its note and the lesson plan have students write a letter and tally there; the lettered list first appears on slide 4, where Mapkeuze shows it at click 0 without the answer. The slide 3 note also says \"A tot en met G\", while the list and the lesson plan run to H.",
+        "voorstel": "Notitie slide 3: \"Slide 4 laat de map van de groep van Eva, Tim en Mo zien. Ga naar slide 4 en klik nog niet. Dan voorspelt iedereen: schrijf een letter, A tot en met H: welk bestand start de voorraadhulp? Bordjes omhoog; ik turf. Dan pas klik ik.\" Lesplan, stap 1 en 2: \"1. Slide 3: 'Het is het einde van bouwronde 4. Eva, Tim en Mo geven hun map aan Dewi.' 2. Slide 4, nog zonder klik: 'Welk bestand start de voorraadhulp?' Iedereen schrijft een letter (A tot en met H). Turf. Klik 1: het is C (`voorraad_nieuw2_def.py`); de tests zijn E. 'Kon Dewi dat raden?' Klik 2: de opgeruimde map, met een README met de startregel.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Eerst voorspellen: iedereen schrijft een letter, A tot en met G",
+        "uitleg": "Mapkeuze.vue shows eight items, A to H (H is 'oud/'), and the lesson plan says \"Iedereen schrijft een letter (A tot en met H)\".",
+        "voorstel": "iedereen schrijft een letter, A tot en met H"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "1. alle taken uit P.8 erop staan, met af of open, en de werkelijke tijd naast de schatting;",
+        "uitleg": "Milestone 9a requires the actual time next to the estimate for all tasks (also in antwoorden.md). The frozen-list table in werkblad opdracht 2 has no column for estimate or actual time. Those are only in opdracht 1, where the lesson plan lets havo students do just three tasks (\"drie taken\", \"schatting tegen werkelijk voor drie taken\"). A group that follows the worksheet and the havo route can therefore fail the 9a check.",
+        "voorstel": "1. alle taken uit P.8 erop staan, met af of open; de werkelijke tijd naast de schatting staat in opdracht 1 (havo: drie taken, vwo: alle taken). Pas criterium 1 in antwoorden.md op dezelfde manier aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Milestone 9a asks for all P.8 tasks with the actual time next to the estimate, but the frozen-list table in opdracht 2 has no time columns. The times are only compared in opdracht 1, where the havo route covers just three tasks, so a havo group that follows its route can fail the check unless it shows the P.8 logbook as well.",
+        "voorstel": "Lesplan, mijlpaal 9a, punt 1: \"alle taken uit P.8 erop staan, met af of open; in opdracht 1 staat de werkelijke tijd naast de schatting (havo: minstens drie taken, vwo: alle taken);\" Antwoorden, mijlpaal 9a, punt 1: \"Alle taken uit P.8 staan op de lijst, met af of open; in opdracht 1 staat de werkelijke tijd naast de schatting (havo: minstens drie taken, vwo: alle taken).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Wat niet af is, wordt een **bekend gebrek**: je schrijft op waarom je het laat liggen",
+        "uitleg": "The worksheet definition leaves out the condition that the item must not block the main task. A student could list a blocking error as a known defect, which is the misconception that check 1b targets. Slide 14 (\"Open en niet blokkerend: bekend gebrek\") and the answer key do include the condition.",
+        "voorstel": "Wat niet af is en de hoofdtaak niet blokkeert, wordt een **bekend gebrek**: je schrijft op waarom je het laat liggen, en wat de gebruiker dan kan doen."
+      },
+      "tweede": null
+    }
+  ]
+}

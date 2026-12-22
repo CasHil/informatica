@@ -1,0 +1,37 @@
+{
+  "les": "D1.12",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.12-scope",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij c `8 16`: de leerling denkt dat de functie het globale vakje `getal` verandert, twee keer. `8 8`: alleen de eerste keer.",
+        "uitleg": "The diagnoses don't match the outputs. If a student thinks both calls change the global `getal`, it goes 4 → 8 → 16 and `antwoord` is 16, so they would write `16 16`. If only the first call changes it, `getal` is 8 and line 7 returns 8 * 2 = 16, so they would write `8 16`, not `8 8`. The speaker notes of slide 15 in slides.md have the same error for `8 8` (\"alleen de eerste aanroep\").",
+        "voorstel": "Bij c `16 16`: de leerling denkt dat de functie het globale vakje `getal` verandert, bij beide aanroepen. `8 16`: alleen bij de eerste aanroep. `8 8`: de leerling denkt dat alleen de aanroep op regel 7 `getal` verandert. (Pas de notities bij slide 15 op dezelfde manier aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. `print(totaal)` geeft een NameError. Hoe los je dat op?",
+        "uitleg": "The exit-ticket question never says that `totaal` is created inside a function; the only code on the slide uses `getal` and belongs to question 1. A student can correctly answer \"create `totaal` first\" or \"check the spelling\", but the answer key only accepts `return` plus catching the value.",
+        "voorstel": "Een functie `bereken()` maakt het vakje `totaal`. Na de aanroep geeft `print(totaal)` een NameError. Hoe los je dat op?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On slide 18, question 2 never says that `totaal` is made inside a function, and the only code shown belongs to question 1 and uses `getal`; the speaker notes and lesplan add no context for students. The answer key expects `return` plus catching the value, so a reasonable answer such as \"maak eerst een variabele totaal\" would not count, although students may guess the intent from opdracht 4.",
+        "voorstel": "2. In de functie `bereken()` staat `totaal = 3 + 4`. Na de aanroep `bereken()` geeft `print(totaal)` een NameError. Hoe los je dat op? (Pas dit ook aan bij vraag 2 in het lesplan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

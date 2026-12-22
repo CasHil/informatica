@@ -1,0 +1,78 @@
+{
+  "les": "F3.3",
+  "map": "lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "Is iemand die nooit bij het Lindehof komt een belanghebbende bij de gezichtsdeur, ja of nee?",
+        "uitleg": "The keyed answer 'nee' is wrong as a general claim. Someone who never comes to the school can still gain or lose something: the supplier ('De leverancier', which sells the system) and possibly the parents are listed as stakeholders on this same slide 7. A student who answers 'ja' with the supplier in mind is correct but marked wrong, and may learn that only people on site are stakeholders. lesplan.md has the same question and answer (slide 7 text and control moment 2).",
+        "voorstel": "Is een leerling van een andere school, die niets met het Lindehof te maken heeft, een belanghebbende bij de gezichtsdeur, ja of nee? (Nee: die wint of levert niets in.) Pas ook lesplan.md aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question only says the person never comes to the Lindehof, yet slide 7 lists the leverancier, who has a stake (winst) without needing to come there, and an absent person such as a parent can gain something too. A student answering 'ja' for that reason is right but counted wrong; the justification 'die wint of levert niets in' does not follow from never visiting. The same question is in lesplan.md, both in the text for slides 7 and at control moment 2.",
+        "voorstel": "Iemand in een andere stad heeft niets met het Lindehof te maken: niet als leerling, ouder, medewerker of leverancier. Is die persoon een belanghebbende bij de gezichtsdeur, ja of nee? (Nee: die wint of levert niets in.) Pas dit aan in slides.md (notities bij slide 7) en in lesplan.md (tekst bij slide 7 en moment 2).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "3. (I) Doel 3. Een keuze met een reden en een voorwaarde",
+        "uitleg": "The key requires a condition for exit-ticket question 3, but the question does not ask for one. The slide asks 'Je keuze, met het sterkste tegenargument' and the lesson plan asks 'Wat kies je, waarom, en wat is het sterkste tegenargument?'. The slide notes call a condition only 'een mooie extra'. A complete answer without a condition would be marked wrong, and the required counterargument is missing from the key's description of a good answer.",
+        "voorstel": "3. (I) Doel 3. Een keuze met een reden en het sterkste tegenargument van een andere belanghebbende; een voorwaarde is een mooie extra. Vwo noemt ook de lens."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "antwoorden.md requires 'een keuze met een reden en een voorwaarde', but the question on slide 19 and in lesplan.md asks for a choice, reason and strongest counterargument, not a condition. The slide notes require a counterargument from another stakeholder and call a condition only 'een mooie extra'. A teacher following the key could reject a complete answer.",
+        "voorstel": "3. (I) Doel 3. Een keuze met een reden en het sterkste tegenargument van een andere belanghebbende. Een voorwaarde (alleen een pasje, alleen met toestemming, gegevens snel wissen) is een mooie extra. Vwo noemt ook de lens. Fout: een tegenargument van de eigen kant, of geen tegenargument.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Eerlijk zijn over de gevolgen voor de samenleving",
+        "uitleg": "The slide presents this as a rule of the code, but the notes on the same slide give gedragsregel 2 as 'zich bewust zijn van de gevolgen voor de samenleving'. Being aware of consequences is a different duty from being honest about them.",
+        "voorstel": "Je bewust zijn van de gevolgen voor de samenleving"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. Je keuze, met het sterkste tegenargument",
+        "uitleg": "The exit-ticket slide never says which dilemma the questions are about; only the notes and lesson plan say it is the face-recognition door. Students have just worked on the location app (havo, opdracht 4) or the corridor cameras (vwo, opdracht 5), so they may answer about those.",
+        "voorstel": "Zet boven de vragen op de slide: 'Over de gezichtsdeur:'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**e.** Schrijf minstens twee voorwaarden.",
+        "uitleg": "Opdracht 4a allows the choice 'niet invoeren'. A student who chose that does not know what conditions to write in 4e, since they reject the app altogether.",
+        "voorstel": "**e.** Schrijf minstens twee voorwaarden. (Koos je 'niet invoeren'? Schrijf dan onder welke voorwaarden je wel zou kunnen instemmen.)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "les": "D2.5",
+  "map": "lessen/D-programmeren/D2-inspecteren/D2.5-herschrijven",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "> 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw.",
+        "uitleg": "No assert ever calls `bon`, yet the lesson rewrites lines 35, 37 and 41 inside it and treats green tests as the proof (slide 9: \"Dan de bon. Groen.\"). If a student writes `is_senior(persoon)` on line 37, all asserts pass and \"Alle tests geslaagd\" is printed; `bon(familie)` then crashes with a TypeError. A wrong but non-crashing change in `bon` (for example a wrong `soort`) stays green and only shows in the printed receipt. This also conflicts with rule 1, \"Is alles wat je gaat aanraken getest\".",
+        "voorstel": "Voeg bij regel 3 toe: \"Let op: geen enkele test roept `bon` aan. Verander je iets in `bon`, vergelijk dan na die stap ook de bon onderaan met de bon van het begin.\" Noem dit ook bij slide 9 (klik 5) en slide 13 (regel 37)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran it: with `is_senior(persoon)` on line 37 every assert passes and \"Alle tests geslaagd\" prints, then `bon(familie)` raises a TypeError. No test calls `bon`, and opdracht 2d compares the receipt only after all the steps, while the worksheet and slides present green tests as the proof. A crash is visible in the output, but a wrong `soort` would only show to someone who reads the receipt.",
+        "voorstel": "Voeg in werkblad.md bij regel 3 toe: \"Let op: geen enkele test roept `bon` aan. Verander je iets in `bon`, vergelijk dan na die stap ook de hele bon met de bon van het begin. Alleen ‘Alle tests geslaagd’ is dan niet genoeg.\" Noem dit ook bij slide 9 (klik 5) en slide 13 (regel 37).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Een vergeten naam is dus een fout die het vangnet altijd vangt; een vergeten 12 was dat niet.",
+        "uitleg": "This is false for line 42, inside `bon`, which no test calls. If `tk` is renamed everywhere except line 42, all asserts pass and \"Alle tests geslaagd\" is printed. Only the main program `bon(familie)` then raises `NameError: name 'tk' is not defined`.",
+        "voorstel": "Vergeet je er één, dan geeft Python een `NameError`. Op regel 63 en in de test van opdracht 2 zie je dat bij de tests. Regel 42 staat in `bon`, en `bon` heeft geen test: die fout zie je pas als het hoofdprogramma de bon print. Lees dus de hele uitvoer, niet alleen \"Alle tests geslaagd\"."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the rename with line 42 left as `tk(groep)`: all asserts pass and \"Alle tests geslaagd\" prints. Only the main program `bon(familie)` then raises `NameError: name 'tk' is not defined`, so the tests do not always catch a forgotten name.",
+        "voorstel": "Vergeet je er één, dan geeft Python een `NameError`. Een vergeten naam in een test (regel 63 of de test van opdracht 2) zie je meteen. Regel 42 staat in `bon`, en `bon` heeft geen test: die fout zie je pas als het hoofdprogramma de bon print, ná ‘Alle tests geslaagd’. Lees dus de hele uitvoer.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "> 4. **Tests verander je niet.** Moet er een test veranderen, dan is het geen herschrijven maar een wens.",
+        "uitleg": "Opdracht 3a renames `tk` and says \"Vergeet de tests niet\", so the tests on line 63 and `tk(twaalf)` must be edited. By this rule a student would conclude that renaming is a wish, not rewriting, although slide 8 gives exactly this rename as the correct example of rewriting.",
+        "voorstel": "**Wat een test verwacht, verander je niet.** Geef je een functie een andere naam, dan verandert alleen de naam in de test. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Rule 4 says that if a test has to change, it is a wish, yet opdracht 3a requires renaming `tk` inside the tests, and slide 8 marks exactly this rename as rewriting. Only the teacher note on slide 8 explains that the name changes but what is checked stays the same; the student worksheet does not.",
+        "voorstel": "4. **Wat een test verwacht, verander je niet.** Geef je een functie een andere naam, dan verander je in de test alleen de naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "zeg: 'Stap 1: de functie is_kind, met twee tests. Nog niemand roept hem aan.' },",
+        "uitleg": "The slide numbers the steps differently from the worksheet and answer key. Slide 9 calls `is_kind` step 1, `prijs` step 2, `tk` step 3 and the receipt step 4 (slide 11 also calls `tk` \"Stap 3\"). The worksheet log has the added test as step 1, so these are steps 2 to 5. In verkennen.json, \"stap 1\" likewise means the added test.",
+        "voorstel": "Nummer op slide 9 en 11 zoals in het logboek: `is_kind` is stap 2, `prijs` stap 3, `tk` stap 4 en de bon stap 5 (ook in verkennen.json)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Noor veranderde regel 5 en regel 35, en alle tests slaagden. Welke regel vergat ze? En waarom merkte geen test het?",
+        "uitleg": "With only lines 5 and 35 changed, not all tests pass: `prijs(12, False)` returns 4, so the assert on line 55 (`== 6`) fails. Slide 4 and the lesson plan say Noor also changed that test, but the worksheet does not.",
+        "voorstel": "**b.** Noor veranderde regel 5 en regel 35, en de test op regel 55. Daarna slaagden alle tests. Welke regel vergat ze? En waarom merkte geen test het?"
+      },
+      "tweede": null
+    }
+  ]
+}

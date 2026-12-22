@@ -1,0 +1,37 @@
+{
+  "les": "D1.20",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.20-leesbare-code",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "print(bereken_totaal(12, 12.50))",
+        "uitleg": "This line is in the model program headed \"Zo ziet een leesbaar programma eruit\". It leaves the ticket price 12.50 as a bare number in the main program. Question 2 just above it asks: \"Staat elk getal met een betekenis bovenaan als constante, in hoofdletters?\" Slides 4, 9 and 13 and the answer key also make this same price a constant (PRIJS_PER_KAARTJE = 12.50). A student following the model could leave prices unnamed.",
+        "voorstel": "Voeg bovenaan `PRIJS_PER_KAARTJE = 12.50` toe en maak de laatste regel `print(bereken_totaal(12, PRIJS_PER_KAARTJE))`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The model program under \"Zo ziet een leesbaar programma eruit\" in werkblad.md passes the ticket price 12.50 as a bare number, although question 2 just above it requires every meaningful number to be a constant at the top. Slides 4, 9 and 13 and the answer key name this same price PRIJS_PER_KAARTJE, and nothing nearby explains the exception (the 12 is only a sample quantity).",
+        "voorstel": "```python\nPRIJS_PER_KAARTJE = 12.50\nGROEP_VANAF = 10\nGROEPSKORTING = 15\n\n# Geeft terug wat een bestelling kost, in euro's.\ndef bereken_totaal(aantal, prijs):\n    totaal = aantal * prijs\n    if aantal >= GROEP_VANAF:\n        # één korting per groep, niet per kaartje\n        totaal = totaal - GROEPSKORTING\n    return totaal\n\nprint(bereken_totaal(12, PRIJS_PER_KAARTJE))\n```",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Vervolgvraag: \"Kan het ook zonder commentaar?\" Ja: BTW = 1.21 als constante. Een goede naam is beter dan commentaar.",
+        "uitleg": "1.21 is not the VAT but the factor that gives the price including VAT (the VAT is 21%, or 0.21). A reader of `prijs * BTW` would expect the result to be the VAT amount. This breaks the lesson's own rule that a name must say what is in the variable. The same name appears in antwoorden.md, exit-ticket 1.",
+        "voorstel": "Ja: BTW_FACTOR = 1.21 als constante (pas ook `BTW = 1.21` in antwoorden.md aan)."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "les": "C5.1",
+  "map": "lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "- Moment 2, B: denkt dat elk getal een sleutel kan zijn. C: zoekt een naam. D: vraag wat \"sleutel\" betekent.",
+        "uitleg": "The diagnosis is reversed. The question is why leerling_id in cijfers is NOT a primary key, and option B is \"Het is een getal\". A student who picks B thinks that being a number disqualifies a column as a key, not that any number can be a key. The speaker note of slide 12 in slides.md has the same error (\"Wie B kiest, denkt dat een getal altijd een sleutel kan zijn: wijs op klas of cijfer\"), so the teacher would address the opposite misconception.",
+        "voorstel": "Moment 2, B: denkt dat een getal geen primaire sleutel kan zijn. Wijs op leerling_id in leerlingen: ook een getal, en daar wel de primaire sleutel. (Pas de notitie bij slide 12 in slides.md op dezelfde manier aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 12 asks why leerling_id in cijfers is NOT a primary key, and option B is \"Het is een getal\", so a student choosing B thinks being a number stops a column from being a key, the opposite of the stated diagnosis. The same error is in the slide 12 speaker note in slides.md, where the remedy (pointing to klas or cijfer, which are not keys) would reinforce the student's idea; nothing nearby corrects it.",
+        "voorstel": "lesplan.md: \"- Moment 2, B: denkt dat een getal geen primaire sleutel kan zijn. Wijs op leerling_id in leerlingen: ook een getal, en daar wél de primaire sleutel. C: zoekt een naam. D: vraag wat \"sleutel\" betekent.\"\n\nslides.md, notitie bij slide 12: \"Wie B kiest, denkt dat een getal geen sleutel kan zijn: wijs op leerling_id in leerlingen, ook een getal en daar wél de primaire sleutel.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Links staat een tabel, rechts dezelfde gegevens als Python-lijst van dictionaries.",
+        "uitleg": "Left and right are swapped. In TabelSpoor.vue the <pre class=\"ts-py\"> with the Python code comes before <div class=\"ts-blokken\"> with the table inside the flex row .ts-boven, and no CSS reverses the order. So the code is on the left and the table on the right (on narrow screens the code is on top).",
+        "voorstel": "Links staan de gegevens als Python-lijst van dictionaries, rechts dezelfde gegevens als tabel."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Haakt iemand af, doe dan cijfer 17 voor met de klas als koor.",
+        "uitleg": "This extra demonstration belongs to slide 13, but cijfer 17 is exactly the check question on the next slide (slide 14, \"Cijfer 17: wie en welk vak?\", moment 4). Demonstrating it first gives away the answer (Ravi, Engels), so the check no longer measures anything.",
+        "voorstel": "Haakt iemand af, doe dan cijfer 4 voor met de klas als koor."
+      },
+      "tweede": null
+    }
+  ]
+}

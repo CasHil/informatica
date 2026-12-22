@@ -1,0 +1,70 @@
+{
+  "les": "B1.5",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.5-twee-sorteeralgoritmen-vergelijken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "components/GevalVergelijken.vue",
+        "citaat": "vergelijkingen, ongeveer de helft van het ergste geval.",
+        "uitleg": "For 8 numbers the average the component computes is 19.3 comparisons and the worst case is 28. That is 19.3 / 28 = 69%, not about half. Half would be 14. The average number of swaps is half of the worst case (14 of 28), but comparisons also include the final \"nee\" checks. Students would see 19,3 next to 28 and learn a wrong rule.",
+        "voorstel": "vergelijkingen: ergens tussen het beste geval (7) en het ergste geval (28)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran all 40,320 permutations of 8: the average is 19.28 comparisons against a worst case of 28, which is 69%, not about half (only the swaps average half, 14 of 28). \"About half\" holds for large n, as in the worksheet's 100-number case, but not for the numbers shown on this screen (component used by the 'Beste en ergste geval' page in verkennen.json).",
+        "voorstel": "default: return `Gemiddeld over alle ${gemiddeld.value.aantal.toLocaleString('nl-NL')} mogelijke rijen: ${komma(gemiddeld.value.gem)} vergelijkingen, tussen het beste geval (${best.v}) en het ergste geval (${slecht.v}) in. Dezelfde methode heeft dus een beste, een gemiddeld en een ergste geval: het aantal stappen hangt af van de rij.`",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie B kiest, doet selection sort: \"Pak je het kleinste, of de volgende?\"",
+        "uitleg": "Option B (2 3 8 6 5 4) is not selection sort after round 3. On 6 3 8 2 5 4, round 1 gives 2 3 8 6 5 4, round 2 leaves it unchanged, and round 3 swaps 4 with 8, giving 2 3 4 6 5 8. A student who does selection sort for three rounds finds no matching option. The same diagnosis appears in lesplan.md (\"B: dat is selection sort\").",
+        "voorstel": "Change option B on slide 7 to '2 3 4 6 5 8' (selection sort after round 3)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "10 of 8 wissels: een wissel in ronde 5 vergeten.",
+        "uitleg": "The correct number of swaps is 9 (0 + 2 + 0 + 2 + 5). Forgetting a swap can give 8, but never 10. A student with 10 counted one swap too many, for example by counting a \"nee\" comparison as a swap.",
+        "voorstel": "8 wissels: een wissel vergeten (bijvoorbeeld in ronde 5). 10 wissels: een wissel te veel geteld, bijvoorbeeld bij een \"nee\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/InvoegSpoor.vue",
+        "citaat": "snap({ gesorteerdTot: j === 0 ? i : i - 1, hand: j === 0 ? null : j, buur: j === 0 ? null : j + 1,",
+        "uitleg": "While a card is still sinking, the sorted part runs only to i - 1, so the card at position i is drawn as unsorted although it belongs to the sorted part. For example, in round 3 after the first swap (3 5 1 8 6), the 8 loses its sorted colour and looks like the untouched 6. The card in hand is already excluded from the sorted colour by the template.",
+        "voorstel": "Use `gesorteerdTot: i` in this snap, for both j === 0 and j > 0."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Voeg in `maak_rij` een soort `\"bijna\"` toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling?",
+        "uitleg": "Slide 14 and lesplan.md send fast students to opdracht 6 during class, but lesplan.md also says \"Alles gaat op papier\". Part b requires editing and running sorteertellen.py, which students only get to use in opdracht 5 as homework. A fast student cannot do 6b in class as planned.",
+        "voorstel": "Zet bij 6b: \"(thuis, na opdracht 5, of op een laptop)\", en noem dit ook in het lesplan."
+      },
+      "tweede": null
+    }
+  ]
+}

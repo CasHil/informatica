@@ -1,0 +1,160 @@
+{
+  "les": "C4.4",
+  "map": "lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Welke drie lampjes maken een pixel?",
+        "uitleg": "The slide only asks which lamps make a pixel. The answer key expects \"elk een byte: drie bytes (24 bits) per pixel\", and the lesson plan words the question as \"Welke drie kleuren licht maken een pixel, en hoeveel bytes zijn dat?\". A student who answers \"rood, groen, blauw\" has fully answered the slide but looks incomplete against the key.",
+        "voorstel": "3. Welke drie lampjes maken een pixel, en hoeveel bytes zijn dat?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 19 only asks which three lamps make a pixel, but antwoorden.md and the lesson plan also expect three bytes, and lesplan.md words the question with \"en hoeveel bytes zijn dat?\". The slide's own speaker notes also expect \"elk een byte\", so a student who names only the three colours has answered what was asked but looks incomplete.",
+        "voorstel": "3. Welke drie lampjes maken een pixel, en hoeveel bytes zijn dat?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Vraag: \"Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed wordt, en wat links?\"",
+        "uitleg": "The note gives the answer \"Rechts 100 keer zo groot\". If the picture only becomes 10 times as wide, the bitmap becomes 10 times as big (320 × 32 × 3 = 30 720 bytes versus 3 072). It is 100 times only if the height also grows 10 times, as verkennen.json states. A student who answers \"10 keer\" is right.",
+        "voorstel": "Vraag: \"Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed en 10 keer zo hoog wordt, en wat links?\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "If only the width grows 10 times, the 32 × 32 bitmap goes from 3 072 to 30 720 bytes (10 times); the stated 100 times (307 200 bytes) requires the height to grow 10 times too. verkennen.json asks the same question with both dimensions.",
+        "voorstel": "Vraag: \"Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed en 10 keer zo hoog wordt, en wat links?\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Het punt schuift langs de blauwe as omhoog, van de gele hoek naar de witte hoek.",
+        "uitleg": "In KleurKubus3D.vue green is the vertical axis (y) and blue is the z axis (\"green along y (up), blue along z\"). With the starting camera at (8.1, 3.9, 5.0), increasing blue moves the point to the left and slightly down on screen, not up.",
+        "voorstel": "Het punt schuift evenwijdig aan de blauwe as, van de gele hoek naar de witte hoek."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In KleurKubus3D.vue green is the vertical axis and blue is the z axis. Projecting with the starting camera, going from yellow to white moves the point from about (415, 109) to (216, 146) px, so to the left and slightly down, not up.",
+        "voorstel": "Blauw van 0 naar 255. Het punt schuift evenwijdig aan de blauwe as, van de gele hoek naar de witte hoek.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Sla slide 17 over (opdracht 7 wordt huiswerk) en slide 13 (het komt terug in opdracht 5d).",
+        "uitleg": "The same box says \"Sla moment 1 tot en met 5 en het exit-ticket nooit over\", but moment 4 (does a higher resolution give more colours?) is on slide 13. The teacher can't follow both. Opdracht 5d also does not cover resolution versus number of colours.",
+        "voorstel": "Sla slide 17 over (opdracht 7 wordt huiswerk) en klik op slide 13 snel door naar 64 bij 64; stel daar wel moment 4."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "lesplan.md says to skip slide 13 when running late, but also never to skip moments 1 to 5, and moment 4 is on slide 13. Opdracht 5d only covers the fourfold size increase, not whether a higher resolution gives more colours.",
+        "voorstel": "Sla slide 17 over (opdracht 7 wordt huiswerk) en klik op slide 13 snel door naar 64 bij 64; stel daar wel moment 4. Kort het zelfstandig werken in tot opdracht 3a, 4a en 5a.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "D (5 150): opgeteld en de bytes per pixel vergeten.",
+        "uitleg": "Adding width and height and forgetting the bytes per pixel gives 100 + 50 = 150, not 5 150. The speaker note on slide 15 gives the same wrong diagnosis.",
+        "voorstel": "Vervang optie D op slide 15 door '5 000' en schrijf hier en in de notitie: \"D (5 000): de bytes per pixel vergeten.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "200 of 60: de bytes per pixel vergeten.",
+        "uitleg": "Forgetting the bytes per pixel gives 20 × 10 = 200, not 60. 60 comes from 20 × 3 (height forgotten) or 600 / 10; the answer key says \"60 (door 10 gedeeld)\". The speaker note on slide 16 repeats the error (\"Wie 60 schrijft, vergeet de bytes per pixel of deelt door 10\").",
+        "voorstel": "200: de bytes per pixel vergeten. 60: de hoogte vergeten (20 × 3)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie 5 kiest, rekent 48 min 8 min 8 of kapt af.",
+        "uitleg": "48 − 8 − 8 = 32, not 5, so this diagnosis can't produce the answer 5.",
+        "voorstel": "Wie 5 kiest, deelt verkeerd."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "links ongeveer 250 bytes tekst",
+        "uitleg": "VectorBitmap.vue computes the length of the SVG string and shows it on the slide: 27 + 47 + 59 + 73 + 6 = 212 bytes, not about 250.",
+        "voorstel": "links ongeveer 210 bytes tekst"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Elke klik voegt een bit per pixel toe aan de bol.",
+        "uitleg": "Kleurdiepte.vue uses bitsLijst = [1, 2, 3, 4, 8], so the last click jumps from 4 to 8 bits (16 to 256 tints). A teacher asking for a prediction would expect 5 bits and 32 tints.",
+        "voorstel": "De klikken tonen de bol met 1, 2, 3, 4 en 8 bits per pixel."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Kleurdiepte.vue",
+        "citaat": ".kd-verloop { width: 330px; height: 36px; border-radius: 4px; background: linear-gradient(to right, rgb(31,29,82), rgb(251,247,236));",
+        "uitleg": "The bar stands for the 256 tints of the sphere, but the sphere is drawn from donker = [30, 58, 43] (dark green) to [245, 239, 224], while the bar runs from dark blue. At 8 bits the sphere and its tint bar therefore show different colours. The component comment says the tints run from dark blue to cream.",
+        "voorstel": "Set `donker = [31, 29, 82]` and `licht = [251, 247, 236]` so the sphere, the swatches and the bar match."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Wie bij moment 5 of 6 fout zat, begint met jou aan 4a.",
+        "uitleg": "Moments 5 and 6 test calculating the size in bytes (goal 3), but 4a is the table of number of tints (goal 2), which practises no size calculation. The size exercise is 5a. The speaker note on slide 18 also says 4a.",
+        "voorstel": "Wie bij moment 5 of 6 fout zat, begint met jou aan 5a."
+      },
+      "tweede": null
+    }
+  ]
+}

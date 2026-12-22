@@ -1,0 +1,37 @@
+{
+  "les": "P.5",
+  "map": "lessen/P-eindproject/P-eindproject/P.5-bouwronde-1-de-kern",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Ik voer uit: Mila 0%, Joep 0%. Het draait van begin tot eind. De twee tests zijn nog rood.",
+        "uitleg": "On slide 7 at click 0 the code is `print(s[\"naam\"], percentage(s))`, so the output is `Mila 0` and `Joep 0`, without a percent sign. The slide text and speaker note also say \"Mila 0, Joep 0\". The `%` is only added at click 2 (\"Dan het scherm: naam en procentteken\").",
+        "voorstel": "Ik voer uit: Mila 0, Joep 0. Het draait van begin tot eind. De twee tests zijn nog rood."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "1. Een lege repository per groep bij een dienst die de school toestaat",
+        "uitleg": "The worksheet says \"Begin dus altijd met ophalen\". After cloning an empty repository, `git pull` fails until someone has pushed a first commit, with the message \"Your configuration specifies to merge with the ref 'refs/heads/main' from the remote, but no such ref was fetched.\" A group following the worksheet would hit this error right at the start, and neither the worksheet nor the answer key mentions it.",
+        "voorstel": "Zet per groep een repository klaar met al één eerste commit (bijvoorbeeld een bestand README), zodat `git pull` meteen werkt."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Git's source (builtin/pull.c) exits with \"no such ref was fetched\" when the configured upstream branch does not exist on the server, which is the case after cloning an empty repository until someone pushes (I could not run it, as git is not installed here). The lesson asks for an empty repository (lesplan, Materiaal) and tells students to always pull first (werkblad opdracht 4), and neither it nor the answer key mentions this error. It only affects the terminal or git-based route before the first push, and committing and pushing still works.",
+        "voorstel": "1. Een repository per groep bij een dienst die de school toestaat (school-GitLab, GitHub, een gedeelde map met git), met al één eerste commit (bijvoorbeeld een bestand README). Zonder die commit geeft de eerste `git pull` een foutmelding (\"no such ref was fetched\"). Zet de adressen op het groepsblad. **Nakijken:** het schoolbeleid over accounts van leerlingen.",
+        "bron": "https://github.com/git/git/blob/master/builtin/pull.c",
+        "bewijs": "bron"
+      }
+    }
+  ]
+}

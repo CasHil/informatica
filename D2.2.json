@@ -1,0 +1,97 @@
+{
+  "les": "D2.2",
+  "map": "lessen/D-programmeren/D2-inspecteren/D2.2-debuggen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| 3 | Het programma rekent 21% btw bij een prijs van 100 euro. Het print `21`. Er komt geen melding | |",
+        "uitleg": "21% VAT on 100 euros is 21 euros, so a student can reasonably conclude that the output is correct and there is no error. The answer key expects D, and 121 in question 2c, but the situation never says the program must print the price including VAT.",
+        "voorstel": "Het programma moet de prijs inclusief 21% btw uitrekenen. Bij een prijs van 100 euro print het `21`. Er komt geen melding"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Situation 3 never says the price must include VAT, and 21% of 100 euros is 21, so the printed value can look correct. The answer key expects D and, in 2c, 121, a requirement stated nowhere in the worksheet or slides. Having only S, U and D to choose from hints at D but does not help with 2c.",
+        "voorstel": "| 3 | Het programma moet de prijs inclusief 21% btw uitrekenen. Bij een prijs van 100 euro print het `21`. Er komt geen melding | |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Je krijgt 12, je verwachtte 15. Wat doe je eerst?",
+        "uitleg": "The worksheet defines step 1 (naspelen) as reproducing the error and writing down \"wat je verwacht en wat je krijgt\". The question already gives both, so \"een print halverwege zetten\" (step 2) is a defensible answer. The answer key only takes naspelen as the first action.",
+        "voorstel": "3. Een klasgenoot zegt: \"Je programma geeft soms een verkeerd getal.\" Wat doe je eerst?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The worksheet and slide 11 present naspelen as including the expected and actual result, and question 3 already gives both (15 and 12). A student can therefore reasonably answer 'put a print halfway', while the key expects reproducing the error with a small fixed input first.",
+        "voorstel": "3. Een klasgenoot zegt: \"Mijn programma geeft soms een verkeerd getal.\" Wat doe je eerst?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Waarom kom je de drie soorten altijd in deze volgorde tegen?",
+        "uitleg": "The order syntax, runtime, logic is not always the case. If line 16 (Warmste) ran before line 15, you would see the wrong `Warmste: 0` first and only then the TypeError. The answer key's \"De denkfout zie je pas als het programma tot het eind loopt\" is also contradicted by situation 5 of opdracht 2: an endless loop is marked D but never finishes. Only \"a syntax error comes first\" always holds.",
+        "voorstel": "**b.** Waarom kwam je de fouten in dit programma in deze volgorde tegen? (In antwoorden.md: een syntaxfout houdt altijd het hele programma tegen; hier stopt de uitvoeringsfout het programma al bij de eerste print, dus de verkeerde uitkomst van `warmste` zie je pas daarna.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran opdracht 5 with the syntax and len errors in place and the two print lines swapped: it printed the wrong `Warmste: 0` first and only then raised the TypeError. So only 'a syntax error comes first' always holds; the order of runtime and logic errors depends on the program, contrary to 'altijd' in the question and the general reasoning in the answer key.",
+        "voorstel": "Werkblad: **b.** Waarom kwam je de fouten in dit programma in deze volgorde tegen?\n\nAntwoorden.md: **b.** (I) Een syntaxfout houdt altijd het hele programma tegen: de andere twee krijg je pas te zien als hij weg is. In dit programma stopt de uitvoeringsfout het al bij de eerste print, dus de verkeerde uitkomst van `warmste` zie je pas daarna.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| De fout zit op de plek die de melding aanwijst | Moment 2, B |",
+        "uitleg": "Moment 2 answer B is line 6, the calling line, not the place where the program broke (line 4, the correct answer D). The same lesson plan explains B as \"leest van boven naar beneden en stopt bij het eerste regelnummer\", so B does not reveal this misconception.",
+        "voorstel": "In the \"Herkennen\" cell, replace \"Moment 2, B\" with \"Opdracht 3e: noemt regel 2 de foute regel\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Het onderste blok is de laatste aanroep.",
+        "uitleg": "The bottom block is not a call: in this example it is line 5, `return totaal / len(cijfers)`, where the program broke. The lesson (slide 9, exit ticket) distinguishes that place from the call that led to it.",
+        "voorstel": "Het onderste blok is de plek waar het stukging, in de functie die het laatst is aangeroepen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/SoortenFouten.vue",
+        "citaat": "Hieronder zie je de weg van code naar resultaat.",
+        "uitleg": "This text (`sf-tekst`) is rendered below the cards, while the timeline it refers to is at the top of the component. Students are sent to look in the wrong direction.",
+        "voorstel": "Bovenaan zie je de weg van code naar resultaat."
+      },
+      "tweede": null
+    }
+  ]
+}

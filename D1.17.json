@@ -1,0 +1,40 @@
+{
+  "les": "D1.17",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.17-lijst-van-dictionaries",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Met de vier nummers van opdracht 2: `770 seconden` en `12 minuten en 50 seconden`.",
+        "uitleg": "Opdracht 2 is about the `leerlingen` list and has no nummers. The four nummers are in opdracht 3 (180 + 240 + 200 + 150 = 770), and the worksheet says in opdracht 4: \"Begin met de lijst `nummers` van opdracht 3\".",
+        "voorstel": "Met de vier nummers van opdracht 3: `770 seconden` en `12 minuten en 50 seconden`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- Een komma vergeten tussen twee kaarten: een `SyntaxError` op de regel erna.",
+        "uitleg": "In Python 3.10 and newer (the plan says its error messages are those of 3.11+), a missing comma between two dicts inside a list gives \"invalid syntax. Perhaps you forgot a comma?\". The reported line is where the first expression starts, i.e. the card that lacks the comma, not the line after it. A teacher or student following this note would look one line too low.",
+        "voorstel": "Een komma vergeten tussen twee kaarten: een `SyntaxError` (\"Perhaps you forgot a comma?\") op de regel van de kaart waarachter de komma ontbreekt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk vwo, ongeveer 30 minuten: 4d tot en met 4f, 5c tot en met 5e, en 6.",
+        "uitleg": "The lesson plan table lists 4c for vwo as \"in de les of huiswerk\". The speaker notes leave 4c out of the vwo homework, and the slide's in-class route for vwo (4a, 4b, 5a, 5b) does not include it either. Following the slides, vwo students are never assigned 4c.",
+        "voorstel": "Huiswerk vwo, ongeveer 30 minuten: 4c tot en met 4f, 5c tot en met 5e, en 6."
+      },
+      "tweede": null
+    }
+  ]
+}

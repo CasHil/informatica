@@ -1,0 +1,37 @@
+{
+  "les": "D1.7",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.7-while",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| ronde | de vraag: `saldo < 100`? | `saldo` na het blok | `weken` na het blok |",
+        "uitleg": "The lesson defines a ronde as one execution of the block (\"elke keer dat het blok draait, heet een ronde\"), and check 2 on slide 7 says the final false test does not count as a ronde. Yet the trace tables in opdracht 1 and 2 number every test in the \"ronde\" column, so the answer key has a row \"5 | 110 < 100: niet waar\" although there are only 4 rounds (likewise row 5 in opdracht 2, where the block runs 4 times). The key even says \"In die ronde wordt het blok niet uitgevoerd\". A student can reasonably conclude there are 5 rounds, which is the misconception the lesson tries to prevent.",
+        "voorstel": "In both trace tables on the worksheet and in the answer key, rename the column \"ronde\" to \"vraag nr.\", and in antwoorden.md write: \"5: de vraag die \"niet waar\" oplevert, is meegeteld als ronde. Na die vraag wordt het blok niet uitgevoerd.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet and lesplan define a ronde as one run of the block, and the lesplan gives the final \"niet waar\" test as a non-example, yet the \"ronde\" column in opdracht 1 and 2 numbers that test as 5. The instruction \"één regel voor elke keer dat de computer de vraag stelt\" explains the extra row but not its label, and the answer key even says \"In die ronde wordt het blok niet uitgevoerd\". This invites exactly the wrong answer 5 that the lesson warns against.",
+        "voorstel": "Werkblad (opdracht 1 en 2) en antwoorden.md (beide spoortabellen): vervang de kolomkop \"ronde\" door \"vraag nr.\". In antwoorden.md: \"5: de vraag die \"niet waar\" oplevert, is meegeteld als ronde. Na die vraag wordt het blok niet uitgevoerd, dus het is geen ronde.\" Werkblad, onder opdracht 1: \"Ronde 1 doen we samen.\" kan blijven staan. In lesplan.md (begrippentabel en slide 13) en de notitie bij slide 13: vervang \"per ronde één regel\" door \"één regel voor elke keer dat de vraag gesteld wordt\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 15, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur.",
+        "uitleg": "The exit ticket starts at 0:46 and takes 4 minutes, followed by \"Slide 16, 1 minuut\", which ends at 0:51 in a 50-minute lesson. The speaker notes say the exit ticket runs 0:46 to 0:50 and slide 16 starts at 0:49, which leaves only 3 minutes for the ticket.",
+        "voorstel": "**Slide 15, 3 minuten.** (and in the slide 15 speaker notes: \"EXIT-TICKET (0:46 tot 0:49)\")"
+      },
+      "tweede": null
+    }
+  ]
+}

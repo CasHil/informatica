@@ -1,0 +1,89 @@
+{
+  "les": "B1.7",
+  "map": "lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Waarom?",
+        "uitleg": "The exit-ticket slide does not ask for the name of the growth. The lesson plan's version of question 2 asks \"Hoe heet die groei, en waarom?\", the answer key expects \"De groei heet kwadratisch\", and goal 2 is shown by \"de groei te noemen met een reden\". Students working from the slide will not name the growth, so goal 2 is not measured as planned.",
+        "voorstel": "2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Hoe heet die groei, en waarom?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide asks only \"Ongeveer hoeveel bij 200? Waarom?\", while question 2 in lesplan.md asks \"Hoe heet die groei, en waarom?\" and the answer key expects \"kwadratisch\". Goal 2 is shown by naming the growth with a reason, and nothing on the slide or in its notes tells students to give the name.",
+        "voorstel": "2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Hoe heet die groei, en waarom?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier, een rekenmachine mag. Wie klaar is, maakt opdracht 7.",
+        "uitleg": "Opdracht 7 cannot be done on paper: students must run Python with `time.perf_counter()` and time selection sort on up to 8000 numbers. The slide also says \"Klaar? Maak opdracht 7\", while the slide notes say \"De klas werkt op papier\", and no computers are listed for class use. A fast student gets stuck.",
+        "voorstel": "Alles op papier, een rekenmachine mag. Wie klaar is, maakt opdracht 7 op een laptop (Python nodig). (Zet laptops ook bij Materiaal, of kies een extra opdracht op papier.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "lesplan.md and the slide notes say students work on paper, yet fast students are sent to opdracht 7, which requires running Python with time.perf_counter() to time selection sort. The Materiaal list mentions no laptops or computers for use in class.",
+        "voorstel": "In lesplan.md, bij Zelfstandig werken: \"Alles op papier, een rekenmachine mag. Wie klaar is, maakt opdracht 7; daarvoor is een laptop met Python nodig.\" Bij Materiaal toevoegen: \"Een paar laptops met Python voor wie eerder klaar is (opdracht 7).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, denkt aan binair zoeken. Wie D kiest, doet × 4 twee keer.",
+        "uitleg": "Option D is 4 000 000. Applying × 4 twice to 500 000 gives 500 000 × 4 × 4 = 8 000 000, not 4 000 000. D is × 8 (or 2000 × 2000 = n²). lesplan.md has the same claim: \"D: × 4 twee keer\".",
+        "voorstel": "Wie D kiest, rekent waarschijnlijk 2000 × 2000 (n²) en vergeet de helft. (Ook in lesplan.md aanpassen.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "\"In het midden een vierkant van 8 bij 8: 64, ruim twee driehoeken. Samen ongeveer vier.\"",
+        "uitleg": "In Driehoek.vue the square consists of rows 1–8 and columns 1–8, with row 1 at the top and column 1 at the left. It is therefore in the top-left corner of the large triangle, not in the middle. The two small triangles are at the bottom and top right.",
+        "voorstel": "\"Linksboven een vierkant van 8 bij 8: 64, ruim twee driehoeken. Samen ongeveer vier.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "1. voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n **invullen** door te verdubbelen",
+        "uitleg": "The same goal says it is demonstrated by completing the table of opdracht 1, but that table (worksheet and slide 11) contains \"insertion sort, ergste geval\" and no selection sort.",
+        "voorstel": "voor lineair zoeken, binair zoeken en insertion sort in het ergste geval (net als selection sort kwadratisch) het aantal stappen bij n, 2n, 4n en 8n **invullen** door te verdubbelen"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "C of D: denkt dat het van de computer afhangt; terug naar slide 6.",
+        "uitleg": "On slide 12, option C is \"even veel\" and only option D is \"hangt af van de computer\". A student choosing C does not think the answer depends on the computer, so going back to slide 6 does not address that error.",
+        "voorstel": "C: rekent de rijen niet goed uit; verdubbel ze samen. D: denkt dat het van de computer afhangt; terug naar slide 6."
+      },
+      "tweede": null
+    }
+  ]
+}

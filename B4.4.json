@@ -1,0 +1,37 @@
+{
+  "les": "B4.4",
+  "map": "lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.",
+        "uitleg": "In the deterministic automaton for a(a|b)*b, q1 cannot both repeat on b and go to q2 on b. Only a loops on q1, and b goes to q2. The description also leaves out the b loop on q2, which is needed for abb: q0 -a-> q1 -b-> q2 -b-> q2. A teacher explaining 5c from this text would describe an automaton with two b arrows out of q1.",
+        "voorstel": "De automaat: in q1 (na de eerste a) blijft een a in q1 en gaat een b naar de eindtoestand q2. In q2 blijft een b in q2 en gaat een a terug naar q1."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "As written, q1 both repeats on b and goes to q2 on b, and the b loop on q2 is missing. I ran the deterministic version (q1: a to q1, b to q2; q2: b to q2, a to q1) and it matches a(a|b)*b on all words over a and b up to length 9. The figure file for 5c was not among the lesson files, so I could not compare the text with the drawing.",
+        "voorstel": "De automaat: q0 gaat met a naar q1. In q1 (na de eerste a) blijft de automaat bij een a in q1 en gaat hij bij een b naar de eindtoestand q2. In q2 blijft hij bij een b in q2 en gaat hij bij een a terug naar q1.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Test: 0, 000, 700 en 7 passen; 007 en 0042 niet. Dat is precies wat Python zelf als getal toelaat.",
+        "uitleg": "Python also accepts integer literals such as 1_000 and 0_0, which `[1-9][0-9]*|0+` rejects, and other numbers such as 3.14 or 0x1F. So the pattern is not exactly what Python allows as a number. It matches the simplified rule from B4.3.",
+        "voorstel": "Dat komt overeen met de regel uit B4.3 voor een geheel getal. (Python staat daarnaast ook een laag streepje toe, zoals in 1_000.)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "les": "G1.1",
+  "map": "lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "Exponentieel: bij één n erbij verdubbelt het werk. Bij een dubbele n wordt het 1024 keer zoveel.",
+        "uitleg": "The factor 1024 only holds for n = 10 to 20. For 5 · 2ⁿ, going from n = 20 to 40 gives × 1 048 576. As written, students learn that doubling n gives a fixed factor for exponential growth, which this lesson presents as the polynomial property. The answer key to 1b says the opposite: \"Verdubbelen geeft niet steeds dezelfde factor (1024, dan 1 048 576)\".",
+        "voorstel": "Exponentieel: bij één n erbij verdubbelt het werk. Van n = 10 naar n = 20 wordt het al 1024 keer zoveel."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "For 5 · 2ⁿ the factor is 1024 from n = 10 to 20 but 1 048 576 from 20 to 40 (computed). The slide sentence reads as a general rule that doubling n gives a fixed factor, which contradicts the answer to 1b and the slide 12 notes.",
+        "voorstel": "Exponentieel: bij één n erbij verdubbelt het werk. Van n = 10 naar n = 20 wordt het al 1024 keer zoveel.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"kern\": \"Algoritmen met n² of n³ stappen blijven haalbaar bij grote n.",
+        "uitleg": "This is false under the lesson's own definition of feasible. Worksheet 2a: n³ with n = 100 000 is 10¹⁵ steps, about 11.6 days, so not feasible. n² also exceeds a day above n ≈ 9.3 million. The answer key says \"Ook een polynomiaal algoritme kan onhaalbaar worden, alleen bij een veel grotere n\".",
+        "voorstel": "Algoritmen met n² of n³ stappen blijven tot veel grotere n haalbaar (maar niet onbeperkt). Algoritmen met 2ⁿ stappen gaan al bij een paar tientallen over de grens van een dag."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Under the lesson's definition of one day, n³ with n = 100 000 takes about 11.6 days, and n² exceeds a day above about 9.3 million (computed). The unqualified 'blijven haalbaar bij grote n' contradicts worksheet 2a and its answer key.",
+        "voorstel": "Algoritmen met n² of n³ stappen blijven tot veel grotere n haalbaar, maar niet onbeperkt. Algoritmen met 2ⁿ stappen gaan al bij een paar tientallen over de grens van een dag.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Het aantal verdubbelt bij elke stap. Je schrijft het als 2 tot de macht n: 2ⁿ.\"",
+        "uitleg": "This defines exponential growth as doubling. Exponential growth is multiplication by a fixed factor per step, which need not be 2: worksheet opdracht 5 uses 1,01ⁿ as exponential. The Proefjes term \"Exponentieel\" has the same problem (\"Dan verdubbelt het werk al bij één n erbij\" after \"een vast getal tot de macht n\").",
+        "voorstel": "Het aantal wordt bij elke stap met hetzelfde getal vermenigvuldigd. Bij teams is dat getal 2 (verdubbelen): 2ⁿ. Pas bij \"Exponentieel\" ook aan: bij 2ⁿ verdubbelt het werk bij één n erbij."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The term 'Exponentiële groei' is defined as doubling at every step, while the lesson plan says 'een vast getal tot de macht n' and worksheet opdracht 5 uses 1,01ⁿ, which does not double per step. The Proefjes term 'Exponentieel' likewise says the work doubles with one extra n, which only holds for base 2.",
+        "voorstel": "Bij 'Exponentiële groei': \"Bij elke stap wordt het aantal met hetzelfde getal vermenigvuldigd. Bij teams is dat getal 2 (verdubbelen): 2ⁿ.\" Bij 'Exponentieel': \"Het aantal stappen is een vast getal tot de macht n, zoals 2ⁿ. Eén n erbij geeft dan steeds dezelfde factor; bij 2ⁿ verdubbelt het werk.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "De as is logaritmisch: elk streepje is tien keer zoveel tijd.",
+        "uitleg": "Tijdmuur.vue draws no tick for each factor of ten. The only vertical lines are 1 s, 1 uur, 1 dag, 1 jaar and heelal, whose ratios are ×3600, ×24, ×365 and about ×1,4 · 10¹⁰. A teacher or student reading those lines as factors of 10 would read the axis completely wrong.",
+        "voorstel": "De as is logaritmisch: even ver naar rechts betekent steeds even veel keer zoveel tijd. De streepjes staan bij 1 s, 1 uur, 1 dag, 1 jaar en de leeftijd van het heelal."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Tijdmuur.vue draws vertical lines only at 1 s, 1 uur, 1 dag, 1 jaar and heelal, and no tick per factor of ten. Those lines are factors of 3600, 24, 365 and about 1,4 · 10¹⁰ apart, so the teacher note is wrong about what is on screen.",
+        "voorstel": "De as is logaritmisch: even ver naar rechts betekent steeds evenveel keer zoveel tijd. De streepjes staan bij 1 s, 1 uur, 1 dag, 1 jaar en de leeftijd van het heelal.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Zet de grens niet hoger dan n = 21, anders loopt het geheugen vol.",
+        "uitleg": "Memory does not fill at n = 22: that is about 4 million list entries, tens of MB. Even n = 25 peaks at roughly 0.5 GB, because the totals are small cached integers and only 8-byte pointers are stored. The lesson plan and teams.py give a different limit (\"Bij n = 25 of hoger\"), which is also too low. Also, \"grens\" in teams.py is the score limit (25), not the largest n, so students may change the wrong value.",
+        "voorstel": "Maak n niet veel groter dan 21 (de regel met range): elke speler erbij verdubbelt het geheugengebruik en de tijd, en bij ongeveer n = 30 loopt het geheugen vol. Pas in lesplan.md en teams.py ook \"n = 25\" aan."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the list-building code gave a peak of about 34 MB at n = 21, 67 MB at n = 22 and 545 MB at n = 25, so memory does not fill at 22 or 25 on a normal computer, contrary to the worksheet, lesplan.md and teams.py. 'De grens' is also confusing, because in teams.py `grens` is the score limit (25), not the largest n.",
+        "voorstel": "Werkblad: \"Maak n niet veel groter dan 21 (de regel met `range`): elke speler erbij verdubbelt ongeveer het geheugengebruik en de tijd, en rond n = 30 past de lijst niet meer in het geheugen.\" lesplan.md: \"Rond n = 30 loopt het geheugen vol.\" teams.py: \"# draai n = 30 NIET: dan loopt het geheugen vol\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Polynomiaal:** nᵏ voor een vaste k, of een som daarvan. Verdubbelen van n geeft een vaste factor (× 2ᵏ).",
+        "uitleg": "The fixed factor does not hold for sums. For the lesson's own handshake count n(n − 1)/2, n = 10, 20, 40 gives 45, 190, 780, so the factors are 4.22 and 4.11. For 3n² + 5n (slide 10 notes) they are 3.71 and 3.85. A student applying Proefje 1 to handshakes would conclude it is not polynomial.",
+        "voorstel": "**Polynomiaal:** nᵏ voor een vaste k, of een som daarvan. Bij alleen nᵏ geeft verdubbelen van n precies × 2ᵏ; bij een som nadert de factor bij grote n een vast getal (2 tot de hoogste macht)."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "For n(n − 1)/2 the doubling factors at n = 10, 20, 40 are 4.22 and 4.11, and for 3n² + 5n they are 3.71 and 3.85 (computed). So a sum of powers does not give a fixed factor, although this definition is meant for the whole theme.",
+        "voorstel": "**Polynomiaal:** nᵏ voor een vaste k, of een som daarvan. Bij alleen nᵏ geeft verdubbelen van n precies × 2ᵏ; bij een som komt de factor bij grote n steeds dichter bij 2ᵏ, met k de hoogste macht.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Bij n = 10 doen de vier algoritmen bijna evenveel werk: A 50 stappen, B 100, C 1000 en D 1024.",
+        "uitleg": "50, 100, 1000 and 1024 are not nearly equal: D does about 20 times as much work as A and 10 times as much as B.",
+        "voorstel": "Bij n = 10 doen de vier algoritmen allemaal nog weinig werk: A 50 stappen, B 100, C 1000 en D 1024."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie polynomiaal zegt, deelde 5 242 880 door 10 240 en zag niet dat de factor zelf groeit",
+        "uitleg": "5 242 880 / 10 240 = 512 compares n = 11 with n = 20, which is not the doubling test. The doubling factor is 5 242 880 / 5120 = 1024.",
+        "voorstel": "Wie polynomiaal zegt, deelde alleen 5 242 880 door 5120 en zag niet dat de factor bij verder verdubbelen zelf groeit"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "n = 60. 2ⁿ duurt 37 jaar. n³ duurt 220 microseconden.",
+        "uitleg": "The Tijdmuur animation also shows \"37 jaar\" (2⁶⁰ / 10⁹ / 31 557 600 = 36.53, rounded to two significant digits). The slide 14 notes, worksheet 3b and the answer key all say 36 jaar, so the screen differs from what the teacher says.",
+        "voorstel": "Gebruik overal \"ongeveer 37 jaar\" (notities slide 14 en 18, werkblad 3b, antwoorden 3b en exit-ticket)."
+      },
+      "tweede": null
+    }
+  ]
+}

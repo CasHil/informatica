@@ -1,0 +1,56 @@
+{
+  "les": "C4.3",
+  "map": "lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Van 10000000 (-128) tot 01111111 (127)",
+        "uitleg": "This line sits directly under the headline \"Een byte met een 1 vooraan is negatief\", so it reads as the range of the negative bytes. But 01111111 starts with a 0 and is positive (127). The negative bytes run from 10000000 (-128) to 11111111 (-1); -128 to 127 is the range of all bytes.",
+        "voorstel": "Negatief: van 10000000 (-128) tot en met 11111111 (-1). Een hele byte loopt van -128 tot en met 127."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On the statement slide, \"Van 10000000 (-128) tot 01111111 (127)\" sits directly under \"Een byte met een 1 vooraan is negatief\", so it reads as the range of the negative bytes. But 01111111 starts with 0 and is +127; the negative bytes run from 10000000 (-128) to 11111111 (-1), and the speaker note's remark about two halves is not visible to students.",
+        "voorstel": "Negatief: 10000000 (-128) tot en met 11111111 (-1). Alle bytes samen: -128 tot en met 127.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** Wat is het kleinste getal dat in één byte past? En het grootste? Schrijf ze ook als bits.",
+        "uitleg": "The question does not say \"met min-teken\". Slide 2 has just established that the largest number in one byte is 255, so a student can correctly answer 0 and 255, while the key only accepts -128 and 127. Question 2d has the same gap: \"Een teller\" at 01111111 adding 1 holds 128 when read as an ordinary number, as the \"gewoon\" column on slide 10 shows.",
+        "voorstel": "c: Wat is het kleinste getal dat in één byte met min-teken past? En het grootste? Schrijf ze ook als bits. d: Een teller met min-teken staat op 01111111 (127) en telt 1 op. Welk getal staat er daarna in de teller?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "afgewezen",
+        "ernst": 1,
+        "uitleg": "The worksheet opens with a box, \"Zo werkt een byte met min-teken\", listing the place values with -128, and opdrachten 1 and 2 all rely on that reading (2a and 2b only make sense with it). So 2c and 2d are settled by the context, and the lesson plan deliberately treats \"128\" at 2d as the misconception being tested.",
+        "voorstel": "",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Geen bewijs, geen `abs()`.",
+        "uitleg": "The lesson plan says havo does no abs(), and the slide 17 notes assign 7c to vwo. But the lesson plan table gives all of opdracht 7, including `bijna_gelijk`, to havo as homework, and worksheet 7c is not marked (vwo). Writing that function (difference smaller than 0.000001) needs abs() or a double comparison that havo has not been taught.",
+        "voorstel": "Zet \"(vwo)\" bij opdracht 7c op het werkblad en vermeld in de tabel van het lesplan dat havo alleen 7a en 7b maakt."
+      },
+      "tweede": null
+    }
+  ]
+}

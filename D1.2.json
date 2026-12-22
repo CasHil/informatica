@@ -1,0 +1,18 @@
+{
+  "les": "D1.2",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**a.** De eerste regel werkt, de tweede geeft een foutmelding.",
+        "uitleg": "The answer key says the opposite about running this program: \"Omdat het een `SyntaxError` is, voert Python ook regel 1 niet uit.\" A student could conclude that line 1 is executed and Python only stops at line 2.",
+        "voorstel": "**a.** De eerste regel is goed, de tweede kan niet: Python geeft een foutmelding. Leg uit waarom de tweede regel niet kan. Denk aan de volgorde: eerst rechts, dan links."
+      },
+      "tweede": null
+    }
+  ]
+}

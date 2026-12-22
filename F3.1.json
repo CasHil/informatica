@@ -1,0 +1,119 @@
+{
+  "les": "F3.1",
+  "map": "lessen/F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Is één soort gegevens al genoeg om dit te weten?",
+        "uitleg": "The model answer says \"Nee\", but \"dit\" refers to the three derived conclusions, and two of them follow from the location layer alone: \"Woont in Oostwijk\" (seven nights) and \"vrijdagavond weg\" (vr-avond: ver weg). The same file says at step 1 \"Nu weet je ook waar hij woont\", and slide 10 derives the home from locations only. A student who answers that locations already give much of this is right but would be told they are wrong.",
+        "voorstel": "Gedeeltelijk. De plekken alleen verraden al waar hij woont en dat hij vrijdagavond ver weg was. Maar door rooster, plekken en aankopen te combineren wordt het profiel veel rijker: zo kom je bijvoorbeeld op een mogelijke blessure."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "\"Nee\" is defensible for all three conclusions together, since the possible injury rests on zalf from the purchases layer. But the explanation skips the places layer, which alone already gives \"Woont in Oostwijk\" (seven nights) and Friday evening \"ver weg\"; the file itself says at step 1 \"Nu weet je ook waar hij woont\". The claim that you only get a profile by combining rooster, places and purchases is therefore wrong, and the rooster is not needed for any of the three.",
+        "voorstel": "Niet voor alles. De plekken alleen verraden al waar hij waarschijnlijk woont en dat hij vrijdagavond ver weg is. Voor de mogelijke blessure combineer je de plekken (de praktijk) met de aankopen (de zalf). Hoe meer soorten gegevens je combineert, hoe rijker het profiel.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/DataLagen.vue",
+        "citaat": "'Sport, met blessure',",
+        "uitleg": "The yellow \"Afgeleid\" line, which the teacher reads aloud, states the injury as fact. Slide 10 says \"Dus misschien een blessure\" and \"Een gok. De zalf kan voor iemand anders zijn.\" The lesson lists calling every conclusion equally certain as a common mistake. The last caption in verkennen.json (\"sport (met een blessure)\") has the same problem.",
+        "voorstel": "'Sport, misschien een blessure' (en in verkennen.json: \"sport (misschien met een blessure)\")."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "DataLagen.vue shows 'Sport, met blessure' as a derived fact, while slide 10 says \"misschien een blessure\" and calls it \"Een gok\"; the neighbouring Friday line is hedged with \"waarschijnlijk\", this one is not. The last caption in verkennen.json repeats it, and antwoorden.md (opdracht 1, laag 3) also overstates it as \"waarschijnlijk een blessure\".",
+        "voorstel": "In DataLagen.vue: 'Sport, misschien een blessure'. In verkennen.json: \"sport (misschien met een blessure)\". In antwoorden.md: \"Hij sport, heeft misschien een blessure (zalf) en gaat naar een concert.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "het volgt uit \"vrijdagavond ver weg\" bij elkaar met de vorige weken.",
+        "uitleg": "There are no previous weeks in the lesson's data: DataLagen shows a single week with one Friday evening \"ver weg\". The justification for \"waarschijnlijk niet thuis\" therefore relies on data that doesn't exist. By the lesson's own reasoning on slide 10 (one night can be chance, seven is not), a student can rightly object that one Friday is not a pattern.",
+        "voorstel": "Zeg in de notitie en op de dia (DataLagen) dat dit een gewone week is die elke week zo terugkomt, bijvoorbeeld: \"Goed: B. Het staat in geen enkel gegeven. Neem aan dat Daans week er elke week zo uitziet: dan volgt het uit 'vrijdagavond ver weg'.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The speaker note for slide 9 justifies the answer with \"de vorige weken\", but DataLagen shows only one week with a single Friday evening \"ver weg\", and no earlier weeks appear anywhere in the lesson. B is still clearly the intended answer, but a student could rightly object that one Friday is not a pattern.",
+        "voorstel": "Goed: B. Het staat in geen enkel gegeven, het is afgeleid uit \"vrijdagavond ver weg\". Zeg erbij: \"Neem aan dat dit een gewone week is die vaker zo terugkomt. Met maar één vrijdag is het veel minder zeker.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Welke gebruikers passen er nog als je het tweede gegeven erbij neemt (wo 19:00, sporthal)?",
+        "uitleg": "The introduction lists Noor's data as Monday station, Tuesday library, Wednesday sports hall, so the \"second\" datum is di 16:00 bibliotheek, not wo 19:00. A student who goes by \"tweede gegeven\" gets users 2 and 6, while the key says 1 and 2.",
+        "voorstel": "**b.** Welke gebruikers passen er nog als je bij maandag ook woensdag neemt (wo 19:00, sporthal)?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "de OV-chipkaart, een bezorgde maaltijd, een zoekopdracht",
+        "uitleg": "Worksheet 5a asks for traces left \"zonder iets te typen\", but the key gives \"een zoekopdracht\" as an example, which is normally typed.",
+        "voorstel": "Vervang \"een zoekopdracht\" door \"een video die je hebt bekeken\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. Waarom is een nummer niet anoniem?",
+        "uitleg": "The slide presents it as a general fact that a number is not anonymous. The lesson plan and the notes ask \"niet altijd anoniem\", and the lesson plan's table says a number that nobody can link to anything is anonymous.",
+        "voorstel": "3. Waarom is een nummer niet altijd anoniem?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/DataSoorten.vue",
+        "citaat": "wie “kampeerspullen” of “onderkomen” schrijft, glipt erdoor.",
+        "uitleg": "Lotte writes \"Mijn kampeerspullen zijn onderweg: een tent voor twee en een slaapzak\" and is found (tentWoord: true, highlighted), so writing \"kampeerspullen\" does not make her slip through. Only Daan (\"onderkomen\") is missed.",
+        "voorstel": "wie alleen “onderkomen” schrijft en niet “tent”, glipt erdoor."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, bedenkt iets onschuldigs: het kan, maar de vraag was wat gevaarlijk kan zijn.",
+        "uitleg": "The slide question is only \"Wat kan een onbekende met 'vrijdagavond ver weg'?\" and never asks about danger or risk. A student who picks A can object, especially since the note says \"het kan\".",
+        "voorstel": "Zet op de dia: \"Welk risico geeft 'vrijdagavond ver weg' als een onbekende het weet?\""
+      },
+      "tweede": null
+    }
+  ]
+}

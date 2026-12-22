@@ -1,0 +1,56 @@
+{
+  "les": "D1.22",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.22-practicum-idee-en-ontwerp",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "`gooi` (niets; een getal van 1 tot en met 6), `speel_beurt` (niets; de punten van de beurt), `tel_op` (de lijst; het totaal)",
+        "uitleg": "This example core for the dice game fails a basic requirement for both havo and vwo. The worksheet says \"minstens twee functies hebben een parameter\", but `gooi` and `speel_beurt` take nothing, so only `tel_op` has a parameter. The table \"Zo haalt elk idee de basiseisen\" still says havo needs nothing more (\"heeft `random` al\"), so the teacher could approve a design that does not meet the requirements.",
+        "voorstel": "`speel_beurt` (de stand tot nu toe; de punten van de beurt). Pas zo nodig ook de uitgewerkte kern in de antwoorden van D1.23 aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the dice example `gooi` and `speel_beurt` take nothing, so only `tel_op` has a parameter, while the worksheet requires at least two such functions for havo and vwo. The table \"Zo haalt elk idee de basiseisen\" says havo only needs a file or library, which `random` already covers, and no listed extension is sure to add a second parameter. I could not open the worked core in the D1.23 answers (the lesson folder was not accessible), so check whether it has the same signatures.",
+        "voorstel": "`gooi` (niets; een getal van 1 tot en met 6), `speel_beurt` (het totaal tot nu toe; de punten van de beurt), `tel_op` (de lijst; het totaal). Laat `speel_beurt` het totaal tot nu toe tonen, en pas zo nodig ook de uitgewerkte kern in de antwoorden van D1.23 aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Wat is af na les 2?",
+        "uitleg": "The exit-ticket slide does not ask who types the first function. The lesson plan's question 3 is \"Wat is af aan het eind van les 2, en wie typt de eerste functie?\", goal 3 requires it, and the answer key lists \"een antwoord zonder naam van de typer\" as a common mistake. Students answering what the slide asks would be judged incomplete.",
+        "voorstel": "3. Wat is af na les 2, en wie typt de eerste functie?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 13 asks only \"Wat is af na les 2?\", but question 3 in the lesson plan also asks who types the first function, and goal 3 requires that. The answer key counts a missing typer name as a common mistake, and the slide's speaker notes do not add the question.",
+        "voorstel": "3. Wat is af na les 2, en wie typt de eerste functie?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "**Het ontwerp (in practicum deel 2 of in D1.23).** Ja op alle vier:",
+        "uitleg": "The answer key requires four things for signing off milestone 1, the fourth being \"Het planningsblad en de afspraken zijn ingevuld\". The lesson plan (\"Kijk naar drie dingen\") and the notes of slide 12 name only three and leave out the planning sheet, so it is unclear whether a pair without a filled-in plan passes.",
+        "voorstel": "Add the filled-in planning sheet and agreements as a fourth check in the lesson plan and in the slide 12 notes (\"Ik kijk naar vier dingen\")."
+      },
+      "tweede": null
+    }
+  ]
+}

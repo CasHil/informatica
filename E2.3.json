@@ -1,0 +1,116 @@
+{
+  "les": "E2.3",
+  "map": "lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Pak opdracht 5 van het werkblad van de vorige les erbij.",
+        "uitleg": "The previous lesson is E2.2 (lesplan: \"Vorige les | E2.2 Versleuteling\"), but the six threats come from E2.1: the lesplan says \"De klas pakt het huiswerk van E2.1 (opdracht 5) erbij\", and the slide 1 notes say the same. Students will take out the wrong worksheet. The same wording is in werkblad opdracht 4 (\"uit opdracht 5 van het werkblad van de vorige les\") and on slide 19.",
+        "voorstel": "Vervang op alle drie de plekken \"de vorige les\" door \"les E2.1\": \"Pak opdracht 5 van het werkblad van les E2.1 erbij.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesplan names E2.2 as the previous lesson, but says students take out the E2.1 homework (opdracht 5), and the slide 1 notes say the same. The wording 'de vorige les' appears in werkblad opdracht 1b and 4 and on slide 19, so students are likely to take out the wrong worksheet.",
+        "voorstel": "Werkblad 1b: \"Pak opdracht 5 van het werkblad van les E2.1 erbij. Welk idee van jou past bij een van de zes maatregelen?\" Werkblad 4: \"Dit zijn de zes bedreigingen uit opdracht 5 van het werkblad van les E2.1.\" Slide 19: \"Pak opdracht 5 van het werkblad van les E2.1 erbij. Noem maatregel en laag.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag.",
+        "uitleg": "This puts updates in the application layer without qualification. The answer key for opdracht 1a and 4a, and slide 19, put updates against the virus in the logical layer (fault in the operating system), and the lesplan rule is \"Updates: de laag van de fout\". A student who learns from this page will answer 'toepassingslaag' and be marked wrong. The exercise answer \"Toepassingslaag: tweede stap bij het inloggen en updates\" has the same problem.",
+        "voorstel": "Een tweede stap werkt in de toepassingslaag, een firewall in de logische laag en een back-up in de fysieke laag. Updates werken op de laag waar de fout zit: in een app de toepassingslaag, in het besturingssysteem de logische laag."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The verkennen page puts updates in the application layer without qualification (kern, exercise answer and second onderschrift), and the Maatregelen component places the card there too. The answer key (1a and 4a) puts updates against the virus in the logical layer, and the rule that the layer follows the fault appears only in teacher material such as the slide notes and lesplan.",
+        "voorstel": "Kern: \"Bij elke bedreiging hoort een maatregel op een laag. Een tweede stap werkt in de toepassingslaag, een firewall in de logische laag en een back-up in de fysieke laag. Updates werken op de laag van de fout: in een app de toepassingslaag, in het besturingssysteem de logische laag.\" Antwoord: \"Toepassingslaag: tweede stap bij het inloggen en updates (voor een fout in een app; een fout in het besturingssysteem hoort bij de logische laag). Logische laag: firewall. Fysieke laag: back-up.\" Voeg in het tweede onderschrift na de eerste twee zinnen toe: \"Repareert een update een fout in het besturingssysteem, dan hoort hij bij de logische laag.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Dezelfde tekst geeft altijd dezelfde hash, maar de hash verraadt niets over de tekst.",
+        "uitleg": "This is false and teaches a misconception. Equal hashes reveal equal passwords (the Zout component says \"Dezelfde hash verraadt dat\"), and a common word can be found by hashing a word list and comparing (opdracht 5f finds 'welkom'). What the avalanche effect shows is only that a hash does not reveal how close a text is to another text. The answer \"Door het lawine-effect verraadt een hash niets.\" repeats the claim.",
+        "voorstel": "Kern: \"Dezelfde tekst geeft altijd dezelfde hash, maar aan de hash zie je niet of twee teksten op elkaar lijken.\" En in het antwoord: \"Door het lawine-effect zie je aan een hash niet hoe dicht een gok erbij zit.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running SHA-256 over the word list of opdracht 5f gives c7052310ddf1 for 'welkom', so an unsalted hash of a common word does give the text away by guessing and comparing. The lesson's Zout component also says equal hashes reveal equal passwords; the avalanche effect only hides how similar two texts are.",
+        "voorstel": "Kern: \"Een kleine verandering in de tekst verandert ongeveer de helft van de hash. Dezelfde tekst geeft altijd dezelfde hash, maar aan de hash zie je niet of twee teksten op elkaar lijken.\" Laatste antwoord: \"Dan zie je aan een hash dat het wachtwoord op een ander lijkt, en kun je gericht gokken. Door het lawine-effect zie je aan een hash niet hoe dicht een gok erbij zit.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Welke soort maatregel werkt voordat het virus er is? En welke pas als de schade er al is?",
+        "uitleg": "Detectie, repressie and correctie all act only once the virus is in and damage is building up (the timeline shows all three after 'virus komt binnen'). The model answer accepts only correctie, so a student who correctly names repressie or detectie thinks they are wrong.",
+        "voorstel": "Welke soort maatregel werkt voordat het virus er is? En welke soort herstelt achteraf de schade?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In the Tijdlijn component, detectie, repressie and correctie all act after the virus is in and damage is already rising or present. The second question therefore has three defensible answers, while the model answer gives only correctie.",
+        "voorstel": "Vraag: \"Welke soort maatregel werkt voordat het virus er is? En welke soort herstelt achteraf de schade?\" Antwoord: \"Preventie werkt vooraf. Correctie herstelt achteraf de schade.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "2. Je wachtwoord krijgt één letter erbij. Hoeveel keer meer pogingen?",
+        "uitleg": "The slide does not say the letter is lowercase, so 52 (upper and lower case) is a defensible answer. The lesplan asks \"één kleine letter erbij\" and the answer key expects 26.",
+        "voorstel": "Je wachtwoord van kleine letters krijgt er één kleine letter bij. Hoeveel keer zoveel pogingen?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Een hoge kans met kleine schade (een spamfilter dat soms faalt) is minder erg dan een kleine kans met grote schade (water in de serverruimte).",
+        "uitleg": "As worded this is a general rule, and it is not true: risk depends on both probability and damage, so a frequent small problem can outweigh a very rare large one. It also clashes with the discussion question in the same note, which says it is a matter of weighing with no single right answer.",
+        "voorstel": "Een hoge kans met kleine schade (een spamfilter dat soms faalt) kan minder erg zijn dan een kleine kans met grote schade (water in de serverruimte): je weegt ze allebei."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| Een webshop valt om bij te veel bezoekers | firewall (filtert nepverkeer), meer servers | logische laag | beschikbaarheid |",
+        "uitleg": "'Meer servers' is extra hardware, yet the key gives it the logical layer, so a student who writes 'meer servers, fysieke laag' would be marked wrong. The threat also says only 'te veel bezoekers'; a firewall does not help against many genuine visitors, only against fake traffic.",
+        "voorstel": "firewall (filtert nepverkeer): logische laag; meer servers (bij veel echte bezoekers): fysieke laag"
+      },
+      "tweede": null
+    }
+  ]
+}

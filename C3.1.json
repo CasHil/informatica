@@ -1,0 +1,40 @@
+{
+  "les": "C3.1",
+  "map": "lessen/C-informatie/C3-representeren/C3.1-dezelfde-gegevens-andere-vorm",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 5 | Een tekstbestand inlezen | 8 | extra | in de les |",
+        "uitleg": "The vwo route in class is opdracht 3 (4 minutes) plus opdracht 5 (8 minutes), which is 12 minutes. The independent work block is only 10 minutes (\"Slide 14, 10 minuten\", <Timer :minuten=\"10\" />). The havo route (4 + 6) does fit. The speaker notes on slide 14 give the same times (\"opdracht 5 ongeveer 8 minuten\").",
+        "voorstel": "Zet opdracht 5 op 6 minuten in de tabel in lesplan.md en in de sprekersnotities van slide 14, of vermeld dat vwo opdracht 5 thuis mag afmaken."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Helpende vragen: \"Wat gebeurt er met de klas in vorm 1?\" en \"Welke vorm zou je kiezen voor een schoolagenda?\"",
+        "uitleg": "The same section (slides 4 and 5) starts with \"Zeg tot slide 7 niets over \\\"representatie\\\" of over welke vorm beter is\", and the slide notes repeat this. The second helping question asks students to choose which form is better for a purpose, which is exactly what is ruled out there (and is the topic of C3.2).",
+        "voorstel": "Helpende vraag: \"Wat gebeurt er met de klas in vorm 1?\" (de vraag over de schoolagenda schrappen)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Leerlingen zijn de vier uit de eerste slide: Sam 4B, Noor 4A, Daan 4B, Yara 4A.",
+        "uitleg": "The first slide is the cover, with no students. The four students first appear on slide 4 (VormenKaart). This matters here because the slide just before (slide 11) uses a `leerlingen` list with only two cards. The notes of slide 8 have the same wrong reference (\"de vier leerlingen uit de eerste slide\").",
+        "voorstel": "Leerlingen zijn de vier van slide 4: Sam 4B, Noor 4A, Daan 4B, Yara 4A. (Ook in de notities van slide 8 \"de eerste slide\" vervangen door \"slide 4\".)"
+      },
+      "tweede": null
+    }
+  ]
+}

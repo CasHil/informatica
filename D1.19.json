@@ -1,0 +1,48 @@
+{
+  "les": "D1.19",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.19-probleem-opdelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Wat helpt: een uitkomst kiezen die opvalt (zoals de tekst \"nog niet af\"), een commentaarregel `# VOORLOPIG` erbij zetten",
+        "uitleg": "The question (5b) is about `is_over`. If `is_over` returns the string \"nog niet af\", then `if is_over(gem, onvoldoendes):` is true because a non-empty string is truthy. The program prints \"Over\", exactly as with `return True`, so nothing stands out. It also breaks the lesson's own rule that a provisional version returns a value of the right type (here True or False).",
+        "voorstel": "Wat helpt: een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie altijd `True` teruggeeft. (Een tekst zoals \"nog niet af\" helpt bij `is_over` niet: in een `if` telt die als waar.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Question 5b is about `is_over`, and I ran it: when it returns \"nog niet af\", the `if` prints \"Over\", exactly like `return True`, so nothing stands out. The advice only works where the value itself is shown, as with `geef_oordeel`, and it also conflicts with the lesson's rule that a provisional version returns the right type.",
+        "voorstel": "Wat helpt: een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie altijd `True` teruggeeft. (Een opvallende tekst zoals \"nog niet af\" helpt bij `is_over` niet: in een `if` telt een niet-lege tekst als waar, dus het programma zegt gewoon \"Over\".)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "4. Het hele programma:",
+        "uitleg": "The worksheet only has students remove the test lines in 2d (\"Haal de twee testregels weg\"). At 2c step 4, `print(gemiddelde([6, 8]))` and `print(tel_onvoldoendes([5.5, 5.4, 3]))` are therefore still at the bottom. The screen then shows four lines (Gemiddelde: 6.2, Onvoldoendes: 2, 7.0, 2), but the answer key shows only the first two.",
+        "voorstel": "Voeg onder de uitvoer toe: \"Staan de testregels er nog onderaan, dan volgen daarna ook `7.0` en `2`.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "heet vanaf 3.11 `expected an indented block after function definition on line 1`",
+        "uitleg": "The more descriptive IndentationError message (\"expected an indented block after function definition on line 1\") was introduced in Python 3.10, not 3.11. So Python 3.10 does not show the old short message.",
+        "voorstel": "De `IndentationError` bij controle 3 (D) heet vanaf 3.10 `expected an indented block after function definition on line 1`, in oudere versies `expected an indented block`."
+      },
+      "tweede": null
+    }
+  ]
+}
