@@ -79,7 +79,7 @@ assert bestel_veilig(-3) == "ongeldig: kies 1 tot en met 4"
 
 Alle vier slagen. De melding in de laatste twee moet precies kloppen, anders slaagt de test niet.
 
-**d.** (T2) Alle tests behalve de gewone (`bestel_veilig(2)`): de randen verschuiven van 4 en 5 naar 6 en 7, en de melding noemt de grens, dus die verandert in de twee ongeldige tests ook.
+**d.** (T2) De test met 5 faalt (5 is nu geldig: 12.5) en de test met -3 faalt (de melding noemt nu 6). De tests met 2 en 4 slagen nog. Om de randen te blijven testen, vervang je 4 en 5 door 6 en 7.
 
 **e.** (T2)
 

@@ -236,7 +236,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 4 (0:25 tot 0:26), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
-Goed: B (8,76 uur). Wie A kiest, rekent 0,1% van 8,76 uur in plaats van van 8760 uur. Wie C kiest, neemt 1% in plaats van 0,1%. Wie D vergeet het percentage helemaal: 10% van het jaar.
+Goed: B (8,76 uur). Wie A kiest, neemt 0,01% in plaats van 0,1% van 8760 uur: een factor tien te klein. Wie C kiest, neemt 1% in plaats van 0,1%. Wie D vergeet het percentage helemaal: 10% van het jaar.
 CONTROLE 4b, doel 3, mondeling op het wisbordje: "Is 99,9% het deel van het jaar dat de dienst uitvalt? Ja of nee." Goed: nee, het is het deel dat hij werkt. Wie ja zegt, verwart het percentage met de uitvaltijd: ik schrijf 99,9% werkt en 0,1% valt uit op het bord.
 Heeft minder dan 80% het goed, dan reken ik samen met de klas de rij op het bord uit: 100 min 99,9 is 0,1; 0,1% van 8760 is 8,76.
 -->

@@ -150,7 +150,7 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- |
 | M1 | 0:20 | De kluis draait en de drie tests slagen zonder `AssertionError`; geen `import` van een netwerkmodule | Het voorbeeld op het werkblad overtypen; wie na 0:25 nog niet draait, gaat naast een buur zitten voor de probes |
 | M2 | 0:30 | Twee metingen opgeschreven: Noor na 1591 pogingen; sam en daan bestaan, eva en joep niet; de probes roepen alleen het eigen `inloggen` aan | Probe 1 opnieuw met jou erbij; controleer eerst de pin van Noor in de dictionary |
-| M3 | 0:42 | Alle vier de tests slagen (voorbeeld hieronder); `raad_pin("noor")` geeft ("geblokkeerd na", 3); `bestaat` geeft True voor alle vier de namen | Eerst de tests laten slagen, pas dan de probes |
+| M3 | 0:42 | Alle vier de tests slagen (voorbeeld hieronder); `raad_pin("noor")` geeft ("geblokkeerd na", 3); `bestaat` geeft True voor alle vier de namen; vier keer inloggen met een foute pin geeft bij sam en bij eva hetzelfde rijtje antwoorden | Eerst de tests laten slagen, pas dan de probes |
 | M4 | 0:46 | Eén melding met drie delen: meting, wat een aanvaller kon, wat is gedaan en bewezen | Het voorbeeld uit de notities van slide 15 gebruiken als mal |
 
 **De kluis na het dichten (M3).** Zo ziet een goed bestand eruit:

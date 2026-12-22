@@ -22,7 +22,7 @@ Doe dit samen met je buur.
 - **B.** Een trainer laat een laptop met de ledenlijst (namen en adressen van 120 leden) in de auto liggen. Er zit geen wachtwoord op.
 - **C.** De ledenadministratie staat op één pc in de kelder. Er is geen back-up. De kelder loopt soms onder water.
 - **D.** Iemand verandert het wedstrijdschema op de website van de club.
-- **E.** Een nepbericht "van de bond" vraagt de penningmeester om de inloggegevens van de trainersapp (roosters en telefoonnummers van trainers).
+- **E.** Een nepbericht "van de bond" vraagt de zes trainers om hun inloggegevens van de trainersapp (roosters en telefoonnummers van trainers).
 - **F.** Het wifi-wachtwoord van de kantine hangt al vijf jaar op een briefje. De wifi is gescheiden van het ledensysteem.
 
 **a.** Vul de tabel in. Schrijf bij elke zorg een korte reden voor je kans en je gevolg.

@@ -105,7 +105,7 @@ Wat de foute antwoorden zeggen:
 - Moment 2, B (integriteit): de leerling denkt aan een vals alarm; vraag "Wat is erger: één keer te veel of één keer te weinig?" A: vraag "Wie wil iets weten van een alarm?"
 - Moment 2b, ja: de leerling noemt een voorkeur in plaats van de schade bij uitval.
 - Moment 3, C (alles omhoog): de leerling denkt dat een maatregel gratis is; terug naar slide 8. B of D draait de eigenschappen om; vraag per eigenschap "Wie kan er nu wel of niet bij?"
-- Moment 4, A (0,9 uur): 0,1% van 8,76 in plaats van 8760. C: 1% in plaats van 0,1%. D: 10% van het jaar.
+- Moment 4, A (0,9 uur): 0,01% van 8760 in plaats van 0,1%, een factor tien te klein. C: 1% in plaats van 0,1%. D: 10% van het jaar.
 - Moment 4b, ja: de leerling verwart het beschikbaarheidspercentage met de uitvaltijd.
 - Moment 5: een maatregel zonder prijs ("een goed wachtwoord"); vraag "Wat kost het?"
 

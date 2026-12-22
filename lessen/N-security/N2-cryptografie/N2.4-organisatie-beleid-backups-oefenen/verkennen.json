@@ -26,7 +26,7 @@
     "begrippen": [
       {
         "term": "Back-up",
-        "uitleg": "Een kopie van je bestanden op een andere plek, om ze terug te kunnen zetten als het origineel weg of kapot is."
+        "uitleg": "Een kopie van je bestanden die niet meeverandert als het origineel verandert of verdwijnt, zodat je ze kunt terugzetten. Het liefst bewaar je die op een andere plek."
       },
       {
         "term": "Cloudmap",
@@ -40,7 +40,7 @@
     "onderschriften": [
       "De vier opzetten om de foto's te bewaren. Welke overleeft de meeste rampen?",
       "Ramp 1: de tas met laptop wordt gestolen. Opzet 1 en 2 zijn weg, want de schijf van opzet 2 zat in dezelfde tas. Opzet 3 (cloud) en 4 (schijf thuis) blijven.",
-      "Ramp 2: de opslag in de laptop valt uit. Alleen opzet 1 is weg. De andere hebben een kopie op een andere plek.",
+      "Ramp 2: de opslag in de laptop valt uit. Alleen opzet 1 is weg. De andere hebben een kopie buiten de laptop zelf: op een aparte schijf of in de cloud.",
       "Ramp 3: een map is gewist en je merkt het pas na een week. Opzet 3 is weg: de cloudmap heeft het wissen meegenomen. Opzet 2 en 4 hebben nog de kopie van vorige vrijdag.",
       "Ramp 4: ransomware versleutelt alles. Alleen opzet 4 blijft. De schijf in opzet 2 zit aangesloten en wordt ook versleuteld, en de cloudmap neemt de versleutelde bestanden over.",
       "Ramp 5: brand in het kantoor. Opzet 1 en 2 zijn weg, opzet 3 en 4 blijven. Eindstand: opzet 1 overleeft 0 van de 5, opzet 2 twee, opzet 3 drie en opzet 4 alle vijf."

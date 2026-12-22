@@ -67,7 +67,7 @@ Bij `kantine` geeft hij `"app"` (3 ingangen).
 
 ## Opdracht 5
 
-**a.** (T2) Voorbeelden: de verbinding naar internet en de plek waar je iets kunt invoeren vervallen; er is geen app om te hacken; minder code om te onderhouden; geen app-winkel nodig.
+**a.** (T2) Voorbeelden: de verbinding van de app met internet en de plek waar leerlingen iets invoeren vervallen; er is geen app om te hacken; minder code om te onderhouden; geen app-winkel nodig. De beheerpagina blijft wel via internet bereikbaar.
 
 **b.** (T2) Voorbeelden: leerlingen kunnen niet meer bestellen en staan in de rij; de kantine verdient minder; het gemak is weg en leerlingen bedenken omwegen; er komt toch iets anders voor in de plaats (een kassa met een eigen netwerk).
 

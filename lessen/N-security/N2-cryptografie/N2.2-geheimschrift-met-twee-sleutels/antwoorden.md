@@ -84,7 +84,7 @@ Uitvoer: `46` (46 mensen: 1035 sleutels; 45 mensen: 990).
 
 **f.** (vwo, T2) Met `<= 1000000`: `1415` (1415 mensen: 1 000 405 sleutels; 1414: 998 991). Het aantal mensen is dus klein: een school is al een miljoen sleutels.
 
-Veelgemaakte fouten: `/` in plaats van `//` (dan komt er een kommagetal, `10.0`); de lus begint bij 0 of 1 (dan klopt `n - 1` niet meer als aantal gesprekspartners); `>` in plaats van `<=` in de voorwaarde van de `while` (dan draait de lus niet).
+Veelgemaakte fouten: `/` in plaats van `//` (dan komt er een kommagetal, `10.0`); `>` in plaats van `<=` in de voorwaarde van de `while` (dan draait de lus niet). Een `while`-lus die bij 0 of 1 begint, geeft ook het goede antwoord.
 
 ## Opdracht 6: Bouw de valdeur in Python (extra)
 

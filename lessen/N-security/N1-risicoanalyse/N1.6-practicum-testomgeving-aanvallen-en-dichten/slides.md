@@ -364,7 +364,7 @@ clicks: 3
 <!--
 HERTEST, M3 (0:39 tot 0:42). Ik bedien de slide met klikken. Links de kluis van de les, rechts de kluis na de teller. De leerlingen draaien hun eigen tests en probes opnieuw; deze slide laat zien wat er moet gebeuren. Eerst laat ik de klas voorspellen, dan klik ik.
 Klik 1: drie pogingen, allebei fout. Klik 2: links gaat het door, rechts "Geblokkeerd". Klik 3: links vindt de probe de pin na 4822 pogingen, rechts stopt hij na drie.
-In hun eigen programma: `raad_pin("noor")` geeft nu ("geblokkeerd na", 3) en `bestaat` geeft voor alle vier de namen True. Als ze dat zien, is het dicht.
+In hun eigen programma: `raad_pin("noor")` geeft nu ("geblokkeerd na", 3) en `bestaat` geeft voor alle vier de namen True. Ze controleren ook: roep `inloggen("sam", "0000")` en `inloggen("eva", "0000")` elk vier keer aan, in een vers gestart programma. Pas als beide rijtjes gelijk zijn, is gat 1 dicht.
 Verbinding: links het beeld van slide 6, rechts na de fix: dezelfde probe, voor en na. De klas let op het verschil in de teller; een leerling verklaart waarom de probe nu stopt.
 CONTROLE 4b, mondeling op het wisbordje: "Na de teller draai je alleen de nieuwe test. Is dat een hertest? Ja of nee." Goed: nee, een hertest is alle tests én alle probes opnieuw. Wie ja zegt, vergeet dat een fix iets anders kan breken: ik wijs terug naar de twee rode tests van slide 12.
 Regel voor elke fix: de tests opnieuw én de probes opnieuw. Wie dat vergeet, merkt niet dat een fix iets anders stuk maakt (zoals de tests van slide 12).

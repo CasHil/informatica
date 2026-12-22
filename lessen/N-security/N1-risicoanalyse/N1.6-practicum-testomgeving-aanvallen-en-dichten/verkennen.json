@@ -23,7 +23,7 @@
         "antwoord": "Een eis: dat het aantal pogingen beperkt is. Een kwetsbaarheid is vaak iets wat niemand bedacht had, en dan kan een test het niet vinden."
       }
     ],
-    "kern": "Een kwetsbaarheid is vaak een eis die er niet was. Een grens op het aantal pogingen maakt raden onmogelijk.",
+    "kern": "Een kwetsbaarheid is vaak een eis die er niet was. Met een grens op het aantal pogingen kun je niet meer alle pins aflopen, en wordt raden veel moeilijker.",
     "begrippen": [
       {
         "term": "Pin",

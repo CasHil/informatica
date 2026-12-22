@@ -178,8 +178,8 @@ clicks: 5
 
 # Zo geef je een risico een score en een reden
 
-<Denkstappen geval="Zorg E: een nepbericht 'van de bond' vraagt de penningmeester om de inloggegevens van de trainersapp." :stappen="[
-  { vraag: 'Het risico in een zin', antwoord: 'Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.' },
+<Denkstappen geval="Zorg E: een nepbericht 'van de bond' vraagt de zes trainers om hun inloggegevens van de trainersapp." :stappen="[
+  { vraag: 'Het risico in een zin', antwoord: 'Als iemand een trainer misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.' },
   { vraag: 'Kans: welk cijfer?', antwoord: '3. Zulke berichten komen meerdere keren per jaar. Elke keer is er kans dat iemand klikt, zoals in de vorige les.' },
   { vraag: 'Gevolg: welk cijfer?', antwoord: '2. Rooster en nummers zijn weg of veranderd, de ledenlijst en het geld niet. Dagen werk.' },
   { vraag: 'Risico en klasse', antwoord: '3 maal 2 is 6: hoog.' },
@@ -265,8 +265,8 @@ Ik ga alleen verder als controle 5 goed ging.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 3, 4a (A tot en met C), 4b
-- Vwo: 3a, 3b, 5
+- Havo: 3a, 3b, 4a (A tot en met C), 4b
+- Vwo: 3a, 3b, 5a, 5b
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
