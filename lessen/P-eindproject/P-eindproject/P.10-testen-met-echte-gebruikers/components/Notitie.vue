@@ -13,7 +13,7 @@ const { $clicks } = useSlideContext()
 const k = computed(() => Math.max(0, $clicks.value ?? 0))
 const rijen = [
   { kop: 'Wat deed ze?', tekst: 'Ze moest een dag kiezen, wachtte tien seconden en typte 4.' },
-  { kop: 'Wat verwachtte ze?', tekst: 'Een dag in woorden te kunnen kiezen.' },
+  { kop: 'Wat verwachtte ze?', tekst: 'Niet te hoeven raden welk getal bij welke dag hoort.' },
   { kop: 'Wat gebeurde er?', tekst: 'Het programma vroeg een getal en zei niet welke dag 1 is. Ze wist niet of 4 donderdag was.' },
   { kop: 'Vuistregel', tekst: 'Regel 2: spreek de taal van de gebruiker.' },
   { kop: 'Ernst', tekst: '2, klein. Elke keer, weinig schade, je kunt het niet goed controleren.' },

@@ -43,7 +43,7 @@ layout: statement
 
 # Zeven taken. Eén les. Wat past?
 
-Schrijf op hoeveel taken je denkt dat passen.
+De taken duren 10, 10, 6, 8, 40, 4 en 60 minuten. Drie leden hebben elk 20 bouwminuten. Schrijf op hoeveel taken passen.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). De groep van Eva, Tim en Mo heeft zeven taken van de feedbacklijst gemaakt, op volgorde van belang. Bij elke taak staat hoeveel minuten ze denken nodig te hebben.
@@ -128,7 +128,7 @@ clicks: 3
 <!--
 VOORDOEN, hardop denken (0:08 tot 0:09). Verbinding: het klaar-als is het verwachte antwoord van een test (D2.3, P.6). Opmerking uit P.7: "Bij het resultaat zei Dewi: 15 wat? Voorstel: zet pakken erachter."
 Klik 1: "Wat ga ik doen? Ik begin met een werkwoord: toon. Niet: het resultaat verbeteren."
-Klik 2: "Wanneer is het af? Als op het scherm melk 15 pakken staat. Dat kan Tim ook zien. En de oude tests geven nog hetzelfde: dat hoort altijd bij klaar."
+Klik 2: "Wanneer is het af? Als op het scherm melk 15 pakken staat. Dat kan Tim ook zien. En de oude tests geven nog hetzelfde: dat hoort altijd bij klaar. Alleen waar de uitvoer expres verandert, pas ik eerst de verwachte uitvoer aan."
 Klik 3: "Wie doet het? Mo. En hoe lang? Ik schat 8 minuten: één regel in de functie die het resultaat toont, plus testen."
 Ik zeg erbij: "Een oplossing zoeken zonder dat je weet wanneer ze klaar is, loopt altijd uit."
 -->

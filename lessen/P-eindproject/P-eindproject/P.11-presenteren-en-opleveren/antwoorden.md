@@ -102,9 +102,9 @@ Voorbeeld voor Kluslijst. Een goed antwoord noemt een concrete verandering en ee
 
 ## De markt bijhouden
 
-Per groep een regel, drie minuten kijken in ronde 1 of 2:
+Per groep een regel. Kijk ongeveer een minuut per groep, in ronde 1 of 2:
 
 | Groep | 1 Gebruiker | 2 Proef | 3 Bewijs | 4 Spreken (wie niet?) | Opleverdossier |
 | --- | --- | --- | --- | --- | --- |
 
-Teken mijlpaal 11 af als het opleverdossier compleet is en je de pitch hebt gezien. Is het dossier niet af, dan heeft de groep tot de volgende schooldag. De pitch kan niet later, dus die zie je in elk geval vandaag. Een ontbrekende README is geen reden om de pitch over te slaan.
+Teken mijlpaal 11 af als het opleverdossier compleet is en je de pitch (deels) hebt gezien. Heb je een groep niet gezien, gebruik dan de feedbackkaarten die daar liggen. Is het dossier niet af, dan heeft de groep tot de volgende schooldag. Een ontbrekende README is geen reden om de pitch over te slaan.

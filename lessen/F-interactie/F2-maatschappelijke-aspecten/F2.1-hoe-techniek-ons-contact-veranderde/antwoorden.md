@@ -30,7 +30,7 @@ Veelgemaakte fouten:
 - Telegram bij snelheid op 3. De kaart zegt "minuten tot uren", er is een bode nodig.
 - Telefoon bij bereik op 2. Noor belt het huis, niet de persoon. Dat verandert pas bij de mobiele telefoon (sms).
 - Chat bij blijvendheid op 2. Let op "ook op de computers van het bedrijf".
-- Videobellen bij blijvendheid op 3 omdat opnemen kan. Op de kaart staat "als niemand een opname start": niveau 1. Wie 3 wil geven, moet erbij zeggen dat het van mensen afhangt. Dat is ook een goed antwoord.
+- Videobellen bij blijvendheid op 3 omdat opnemen kan. Op de kaart staat "als niemand een opname start": niveau 1. Wie 2 of 3 wil geven, moet erbij zeggen dat het van mensen afhangt en waar de opname wordt bewaard. Dat is ook een goed antwoord.
 
 ## Opdracht 3 (T1)
 
@@ -56,7 +56,7 @@ Fout die je vaak ziet: "In een groepschat zeg je minder wat je echt denkt" als K
 
 **a tot en met c.** Voorbeeldantwoorden; de cijfers kunnen met een reden anders zijn.
 
-- Verdwijnend bericht: snelheid 3 (binnen seconden bij de ander). Bereik 2 of 3 (één persoon of een groep, afhankelijk van waar je het stuurt). Blijvendheid: 1 als niemand een schermafbeelding maakt, 3 als iemand dat wel doet. Een goed antwoord noemt dat de ontvanger het kan bewaren. Gewoonte: mensen sturen sneller iets losjes omdat ze denken dat het weg is (V). Het is geen garantie.
+- Verdwijnend bericht: snelheid 3 (binnen seconden bij de ander). Bereik 2 of 3 (één persoon of een groep, afhankelijk van waar je het stuurt). Blijvendheid: 1 als niemand iets bewaart, 2 als de ontvanger een schermafbeelding maakt, 3 als het ook bij het bedrijf bewaard blijft. Een goed antwoord noemt dat de ontvanger het kan bewaren. Gewoonte: mensen sturen sneller iets losjes omdat ze denken dat het weg is (V). Het is geen garantie.
 - Live-uitzending: snelheid 3. Bereik 3 (een groep, mogelijk heel groot). Blijvendheid 1 tijdens de uitzending, 3 als de opname wordt bewaard of doorgestuurd. Gewoonte: kijkers reageren tijdens het kijken (V). Dat reacties zichtbaar zijn voor de maker, is K.
 
 Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
@@ -80,7 +80,7 @@ Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
 ## Exit-ticket
 
 1. (doel 1, R) Bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft (tenzij iemand opneemt).
-2. (doel 2, T2) Verdwijnend bericht: snelheid 3, bereik 2 of 3 (met reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is een cijfer met een reden.
+2. (doel 2, T2) Verdwijnend bericht: snelheid 3, bereik 2 of 3 (met reden), blijvendheid 1 als niemand iets bewaart, 2 met een schermafbeelding, 3 als het ook bij het bedrijf blijft. Goed is een cijfer met een reden.
 3. (doel 3, T2) Een voorbeeld met erbij of het "kan" of "vinden" is. Bijvoorbeeld: "Gelezen-vinkjes: je ziet dat iemand je bericht las (kan). Mensen vinden het onbeleefd als je dan niet antwoordt (vinden)."
 
 Veelgemaakte fouten:

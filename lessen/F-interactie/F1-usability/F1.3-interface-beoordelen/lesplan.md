@@ -154,7 +154,7 @@ De rubric heeft vier criteria van 0 tot 3 punten, samen 12. Een voorstel voor he
 
 Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het ziet" … %. Vraag 3 lost het probleem op … %. Geeft een kwart of meer bij vraag 2 een hoog cijfer, bespreek de drie vragen dan opnieuw als je de werkbladen teruggeeft.
 
-**Slide 18, 2 minuten.** Iedereen levert het werkblad in, ook als het niet af is, met op de rand wat thuis nog moet.
+**Slide 18, 2 minuten.** Wie klaar is, levert het werkblad in. Wie nog huiswerk heeft (havo: opdracht 2 afmaken, vwo: opdracht 5), neemt het mee en levert het de volgende les in.
 
 ## Differentiatie havo/vwo
 
@@ -178,6 +178,7 @@ Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) met de plaat [pauzehap.svg](pauzehap.svg) en de rubric (één per leerling, op A4 in zwart-wit leesbaar).
+- Opdracht 5 en 6 staan op een apart blad. Deel het pas uit na slide 5, want de tabel verklapt opdracht 1.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Pauzehap is geen echte app; er staan geen echte merken of schermafbeeldingen van echte producten in.

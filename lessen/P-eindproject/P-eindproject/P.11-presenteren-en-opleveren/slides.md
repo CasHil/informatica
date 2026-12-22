@@ -289,7 +289,7 @@ De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bi
 DEMOMARKT RONDE 1 (0:29 tot 0:37). Twee bezoeken van vier minuten: pitch twee minuten, een vraag één minuut, de bezoeker schrijft de feedbackkaart één minuut. De blijvers delen de vier delen onder elkaar (elk twee delen).
 Bezoekers gaan in tweetallen naar een tafel van een groep die zij niet kennen; na vier minuten naar de volgende tafel. Geen tafel met meer dan twee bezoekers.
 De echte gebruiker (als die er is) schuift aan bij de tafel van de eigen groep en krijgt een eigen kaart: "Wil je dit blijven gebruiken? Waarom?"
-Ik kijk per groep drie minuten naar een pitch en schrijf op: gebruiker en probleem, proef, bewijs, spreken. Ik zeg zelf niets.
+Ik kijk per groep ongeveer een minuut naar een pitch en schrijf op: gebruiker en probleem, proef, bewijs, spreken. Ik zeg zelf niets.
 -->
 
 ---
@@ -299,7 +299,7 @@ Ik kijk per groep drie minuten naar een pitch en schrijf op: gebruiker en proble
 <Timer :minuten="8" />
 
 <!--
-DEMOMARKT RONDE 2 (0:37 tot 0:46). Eerst één minuut wisselen: wie bleef, gaat bezoeken, en andersom. Een groep van drie: de leerling die in ronde 1 bezocht, blijft nu, samen met de leerling die het minst sprak.
+DEMOMARKT RONDE 2 (0:37 tot 0:46). Eerst één minuut wisselen: wie bleef, gaat bezoeken, en andersom. Een groep van drie: de leerling die in ronde 1 bezocht, blijft nu, samen met de leerling die het minst sprak. Die leerling bezoekt bij het laatste bezoek zelf één tafel en vult één kaart in.
 Daarna weer twee bezoeken van vier minuten.
 Ik let op: alle groepsleden hebben gesproken (A3). Wie niet sprak, krijgt van mij een vraag bij de tafel.
 Om 0:45 zeg ik: "Laat de laatste feedbackkaart bij de groep achter."

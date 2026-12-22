@@ -7,13 +7,13 @@
 | bericht | E of N | waarom | hefbomen |
 | --- | --- | --- | --- |
 | 1 | N | haast, dreigement, raar adres, link naar een andere site | haast, angst |
-| 2 | E | Yara vroeg er zelf om, afzender en link horen bij elkaar, geen dreigement | geen (de 30 minuten zijn een gewone tijdslimiet) |
+| 2 | E | Yara vroeg er zelf om, afzender en link horen bij elkaar, geen dreigement | haast (de 30 minuten; een gewone tijdslimiet, dus geen bewijs dat het nep is) |
 | 3 | N | onbekend nummer, "het moet nu", bellen kan niet | vertrouwdheid, haast |
 | 4 | E | bekend contact, gaat over iets echts, geen druk, geen geld of code | geen |
 | 5 | N | een titel, schrik, "blijf aan de lijn", vraag om een code | autoriteit, angst, haast |
 | 6 | N | prijs voor iets waar je niet aan meedeed, klok van 24 uur, inloggen met je schoolaccount | beloning, haast |
 
-**c.** (T2) Ze zetten druk met een gevoel. Haast zit in alle vier de neppe berichten. De echte berichten vragen niets geheims en zetten niemand onder druk. Leerlingen die "alles is nep" schrijven, vragen om bericht 2 en 4 te bespreken.
+**c.** (T2) Ze zetten druk met een gevoel. Haast zit in alle vier de neppe berichten. De echte berichten vragen niets geheims en dreigen niet. Bericht 2 heeft wel een gewone tijdslimiet: druk is een alarm, geen bewijs. Leerlingen die "alles is nep" schrijven, vragen om bericht 2 en 4 te bespreken.
 
 Veelgemaakte fouten: bericht 2 als N omdat er een link in staat (een link is geen bewijs); bericht 6 als E omdat het "gewoon een prijs" lijkt.
 

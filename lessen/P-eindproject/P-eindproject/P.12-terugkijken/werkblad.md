@@ -53,7 +53,7 @@ Lees samen de reactie van de gebruiker op jullie oplevering (de kaart uit de vor
 
 Gebruik je logboek. Schrijf per onderdeel drie of vier zinnen.
 
-**a. Het product.** Wat doet het voor de gebruiker? Wat werkte en wat niet? Gebruik de reactie uit opdracht 2.
+**a. Het product.** Wat doet het voor de gebruiker? Wat werkte en wat niet? Gebruik de reactie uit opdracht 2. Noem een moment met het product, en wat je voortaan anders doet.
 
 ..................................................................................................
 

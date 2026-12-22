@@ -75,7 +75,7 @@ Vraag daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook go
 
 Helpende vraag: "Wat won de school hier? Wat leverde jij in?"
 
-**Slide 7, 2 minuten.** Laat eerst voorspellen: "Wie heeft er belang bij de gezichtsdeur?" Klik dan per rij. Zeg erbij dat ook de leerling veiligheid kan willen. Vraag op wisbordjes (moment 2): "Is iemand die nooit bij het Lindehof komt een belanghebbende bij de gezichtsdeur, ja of nee?" (nee: die wint of levert niets in).
+**Slide 7, 2 minuten.** Laat eerst voorspellen: "Wie heeft er belang bij de gezichtsdeur?" Klik dan per rij. Zeg erbij dat ook de leerling veiligheid kan willen. Vraag op wisbordjes (moment 2): "Iemand in een andere stad heeft niets met het Lindehof te maken: niet als leerling, ouder, medewerker of leverancier. Is die persoon een belanghebbende bij de gezichtsdeur, ja of nee?" (nee: die wint of levert niets in).
 
 **Slide 11, 2 minuten.** Koppel "nee kunnen zeggen" aan de vrije toestemming uit F3.2. Een voorwaarde maakt het dilemma kleiner; hij is geen nee.
 
@@ -103,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 5 | Is "Welk artikel in de AVG gaat over inzage?" een dilemma, ja of nee? | Nee (één goed antwoord) | 1 | Zet een feitenvraag naast de gezichtsdeur |
-| 2 | 7 | Is iemand die nooit bij het Lindehof komt een belanghebbende, ja of nee? | Nee (wint of levert niets in) | 1 | Vergelijk met de vier rijen van slide 7 |
+| 2 | 7 | Is iemand die niets met het Lindehof te maken heeft een belanghebbende, ja of nee? | Nee (wint of levert niets in) | 1 | Vergelijk met de vier rijen van slide 7 |
 | 3 | 8 | Ouders willen weten dat je er bent. Welke waarde? | B (zorg) | 1 | Slide 7: "Wat wil deze persoon, en waarom?" |
 | 4 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden |
 | 5 | 12 | Een pasje kan ook. Welke vraag hoort daarbij? | A (kan het minder ingrijpend?) | 2 | Slide 11, met het pasje bij klik 2 |

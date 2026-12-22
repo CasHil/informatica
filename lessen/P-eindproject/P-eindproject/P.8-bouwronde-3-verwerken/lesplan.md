@@ -140,7 +140,7 @@ Wat een fout antwoord betekent:
 **Mijlpaal 8a, het plan (slide 14).** Teken af als:
 
 1. elke taak een werkwoord, een eigenaar en een klaar-als heeft, en hoogstens 12 minuten is;
-2. de taken keer 1,5 zijn opgeteld en niet boven de capaciteit komen;
+2. de taken keer 1,5 zijn opgeteld, niet boven de capaciteit komen en minstens 5 minuten reserve overlaten;
 3. wat afvalt op de lijst staat, met een reden over de gebruiker.
 
 **Mijlpaal 8b, een taak klaar (slide 16).**

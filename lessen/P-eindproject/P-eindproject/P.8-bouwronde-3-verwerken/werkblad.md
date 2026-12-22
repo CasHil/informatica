@@ -38,7 +38,7 @@ Aantal leden: ........  Capaciteit: ........ keer 20 = ........ bouwminuten
 | | | | |
 | | | | |
 
-**c.** Hoeveel reserve houden jullie over? ........ minuten
+**c.** Hoeveel reserve houden jullie over? ........ minuten (minstens 5)
 
 **d.** (vwo) Welke taak moet af zijn voordat een andere kan beginnen? Schrijf de volgorde op.
 

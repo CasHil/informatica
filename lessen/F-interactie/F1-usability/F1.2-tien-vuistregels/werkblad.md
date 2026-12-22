@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Een interface is het scherm of apparaat waarmee je iets bedient. De vuistregelkaart staat op de achterkant. Je mag hem bij elke opdracht gebruiken.
+Een interface is het scherm of apparaat waarmee je iets bedient. De vuistregelkaart krijg je na opdracht 1. Daarna mag je hem bij elke opdracht gebruiken.
 
 ## Opdracht 1: welke problemen lijken op elkaar?
 

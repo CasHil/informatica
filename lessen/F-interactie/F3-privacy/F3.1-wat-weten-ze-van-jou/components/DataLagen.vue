@@ -44,7 +44,7 @@ const kaart: Rij[] = [
 ]
 const afgeleid = [
   'Woont in Oostwijk',
-  'Sport, met blessure',
+  'Sport, misschien een blessure',
   'Vr avond waarschijnlijk weg',
 ]
 const rijen = computed(() => kaart.filter((r) => r.laag <= c.value + 1))

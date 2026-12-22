@@ -340,7 +340,7 @@ Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 4b.
 # Laat zien wat je meeneemt
 
 1. Welk recht laat gegevens wissen?
-2. Wat is een grondslag? Noem er één
+2. Wat is een grondslag? Noem er één die geen toestemming is
 3. Noem twee onderdelen van een inzageverzoek
 4. Wat snap je nog niet?
 
