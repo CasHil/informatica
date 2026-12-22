@@ -1,0 +1,67 @@
+{
+  "les": "M2.2",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.2-de-regelkring",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Op een echte micro:bit kopieer je alleen het programma vanaf `DOEL = 20`.",
+        "uitleg": "In `regelkring.py`, `from microbit import *` sits in the try block above `DOEL = 20`. Copying only from `DOEL = 20` leaves `pin0`, `pin1` and `sleep` undefined, so the program stops with a NameError on the micro:bit at `ruw = pin0.read_analog()`.",
+        "voorstel": "Op een echte micro:bit zet je `from microbit import *` bovenaan en kopieer je daaronder het programma vanaf `DOEL = 20`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In `regelkring.py`, `from microbit import *` is above `DOEL = 20`. I ran the program from `DOEL = 20` onwards with a stand-in `microbit` module: it stops with `NameError: name 'pin0' is not defined`, and with the import line added it runs.",
+        "voorstel": "Op een echte micro:bit zet je `from microbit import *` bovenaan en kopieer je daaronder het programma vanaf `DOEL = 20`.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Noem de drie onderdelen van een regelkring en wat er terugkomt.",
+        "uitleg": "Learning goal 1 names four parts: \"sensor, regelaar met doel, actuator en proces\". The slide 6 explanation and the worksheet box also include the proces. The exit ticket asks for three, and the key accepts \"Sensor, regelaar en actuator\". A student who names the proces among the parts has learned it correctly but may be marked wrong. The same question is in lesplan.md.",
+        "voorstel": "1. Een regelkring regelt een proces. Noem de drie andere onderdelen en leg uit wat de terugkoppeling is. (Pas dezelfde vraag aan in lesplan.md.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Learning goal 1 and the slide 6 build-up treat the loop as sensor, regelaar met doel, actuator and proces, but the exit ticket asks for \"de drie onderdelen\" and the key accepts only sensor, regelaar and actuator. A student who names the proces as one of the three could wrongly be marked down; the same question and key are in slides.md, lesplan.md and antwoorden.md.",
+        "voorstel": "In slides.md en lesplan.md: \"1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling?\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "1. Jij doet: \"Een koelkast moet koud blijven, dus het teken draait om.",
+        "uitleg": "This first step is the teacher's modelling. The slide 13 notes label the same sentence \"Ik doe\", the overview says \"ik doe, wij doen, jij doet\", and step 3 of this list is already \"Jij doet\".",
+        "voorstel": "1. Ik doe: \"Een koelkast moet koud blijven, dus het teken draait om. Bij de verwarming stond kleiner dan, hier groter dan.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/KamerGrafiek.vue",
+        "citaat": "<circle v-for=\"(p, i) in schakel\" :key=\"i\" :cx=\"x(p.minuut)\" :cy=\"y(p.t)\" r=\"6\" class=\"kg-schakel\" />",
+        "uitleg": "The switching dots are drawn one minute late. `D[i].bevel` applies to the interval from minute i-1 to i, and the on/off strip correctly changes at i-1, but the dot is placed at `D[i]`. For example, the heating goes off at minute 16 (20.4 degrees), while the dot appears at minute 17 (20.8 degrees), so the dots don't line up with the strip edges.",
+        "voorstel": "Draw each dot at the previous point, for example `schakel = D.flatMap((p, i) => i > 1 && (p.bevel === 0) !== (D[i - 1].bevel === 0) ? [D[i - 1]] : [])`."
+      },
+      "tweede": null
+    }
+  ]
+}

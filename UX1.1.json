@@ -1,0 +1,26 @@
+{
+  "les": "UX1.1",
+  "map": "lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Ik verwacht dat zorgzame gebruikers vaker water geven. Toetsen kan met een vergelijking.",
+        "uitleg": "This model 'verwacht effect' for Plantje predicts behaviour (watering more often), not a feeling. The lesson plan says \"Het gaat vandaag alleen om het gevoel\" and keeps 'doen' for UX1.2. Goal 3 and worksheet 3b require \"Ik verwacht dat … bij … een gevoel van … geeft\", and the answer key checks \"keuze, bij wie, gevoel\". A student who copies this example would not meet those criteria: it names no feeling and no design choice.",
+        "voorstel": "Ik verwacht dat deze melding bij zorgzame gebruikers een gevoel van verantwoordelijkheid geeft. Toetsen kan door het ze te vragen."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 14 models the 'verwacht effect' as behaviour (\"vaker water geven\"), naming neither the design choice nor a feeling. This clashes with goal 3, worksheet 3b, the answer key (\"keuze, bij wie, gevoel\") and the lesson plan's \"vandaag alleen om het gevoel\", and nothing nearby explains the difference. The broader wording \"een gevoel of reactie\" in the misconception table does not make the example fit the required sentence form.",
+        "voorstel": "Ik verwacht dat deze melding bij zorgzame gebruikers een gevoel van verantwoordelijkheid geeft. Toetsen kan door het ze te vragen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

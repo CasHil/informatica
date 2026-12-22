@@ -1,0 +1,56 @@
+{
+  "les": "I1.1",
+  "map": "lessen/I-cognitive-computing/I1-intelligentie/I1.1-wat-noemen-we-intelligent",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Een systeem laat zulk gedrag zien als het goed omgaat met iets wat het nog nooit zag.",
+        "uitleg": "By this definition all four systems on the same page show intelligent behaviour. The intro says each gets a situation \"die ze nog nooit meemaakten\", and the calculator, door and thermostat all handle it well. The same page concludes \"Alleen het schaakprogramma gaat goed om met iets wat niemand uitschreef\". The lesson's test is about situations nobody wrote a rule for, not situations the system has never seen.",
+        "voorstel": "Een systeem laat zulk gedrag zien als het goed omgaat met een situatie die niemand vooraf had uitgeschreven. Een nieuwe som die onder dezelfde regel valt, telt niet."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The NieuweSituatie page in verkennen.json defines intelligent behaviour as handling something the system never saw, and its intro says all four systems get a situation they never experienced. By that definition the calculator, door and thermostat qualify too, yet the captions and \"kern\" on the same page say they do not, because one rule covers every case.",
+        "voorstel": "Gedrag waarvan je bij een mens zegt: dat is slim. Een systeem laat zulk gedrag zien als het goed omgaat met een situatie die niemand vooraf had uitgeschreven. Een nieuwe som of bezoeker die al onder een vaste regel valt, telt niet als nieuw.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "(Antwoord: ja, het neemt waar en leert van data. Wie nee schrijft, denkt alleen aan robots of medische foto's.)",
+        "uitleg": "The lesson defines cognitive computing by three features: perceives, learns from data and reasons (slide 14, slide 15 answer D, exit ticket). The check question only establishes perceiving and learning for a speech-to-text app, and the model answer skips reasoning. A student who applies the definition strictly and answers \"nee, het redeneert niet\" is marked wrong, and the teacher has no explanation for the third verb.",
+        "voorstel": "Voeg aan het voorbeeld het redeneren toe, bijvoorbeeld: \"Een app leert van duizenden opnames, verstaat wat je zegt, weegt af wat je waarschijnlijk bedoelt en kiest daar een antwoord bij. Is dat cognitive computing?\" Pas het antwoord en het lesplan daarop aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 14, slide 15 and the exit ticket define cognitive computing as perceiving, learning from data and reasoning. The speech-to-text question (slides.md notes, repeated in lesplan moment 3) mentions no reasoning and its model answer justifies \"ja\" with only the first two, so a student who answers \"nee, het redeneert niet\" has a fair case.",
+        "voorstel": "CONTROLE 3 (wisbordje), nieuw voorbeeld: \"Een app zet gesproken zinnen om in tekst. Hij leerde van duizenden opnames en leidt uit de rest van de zin af of je ‘mij’ of ‘mei’ bedoelt. Is dat cognitive computing, ja of nee?\" (Antwoord: ja. Het neemt waar (geluid), leert van data (opnames) en redeneert (het kiest uit de context het waarschijnlijkste woord).) Gebruik dezelfde vraag bij moment 3 in het lesplan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "En intelligent gedrag kan ook zonder leren (het schaakprogramma).",
+        "uitleg": "The statement is \"Een systeem dat leert, laat altijd intelligent gedrag zien\" (learning implies intelligent behaviour). Intelligent behaviour without learning is a counterexample to the converse and does not refute it. A teacher could accept this reversed reasoning as a correct justification. Only the first reason (learning from too few examples can still fail on something new) refutes the statement.",
+        "voorstel": "Schrap deze zin, of zet erbij: \"Let op: 'intelligent gedrag kan ook zonder leren' is waar, maar weerlegt deze stelling niet.\""
+      },
+      "tweede": null
+    }
+  ]
+}

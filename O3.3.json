@@ -1,0 +1,146 @@
+{
+  "les": "O3.3",
+  "map": "lessen/O-usability/O3-ontwerpen/O3.3-eindopdracht-interface-met-onderbouwing",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Havo: twee dingen en een volgende test.",
+        "uitleg": "The slide 14 notes require a next test from havo students. The worksheet asks havo for \"twee dingen die twee testers niet kunnen zeggen en één ding dat je nu anders zou doen\", and requires the next test only from vwo. The lesson plan agrees with the worksheet, and in the rubric a next test is level 3. A teacher following the notes would give havo students the wrong task.",
+        "voorstel": "Havo: twee dingen en één ding dat je nu anders zou doen. Vwo: drie dingen, één ding dat je anders zou doen en een volgende test met een meting."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide 14 notes say havo writes two things and a next test, but the worksheet, the rubric (level 2) and the differentiation section ask havo for two things and one thing to do differently; a next test is vwo, or level 3. The notes also leave out 'one thing differently' for vwo. Leerdoel 3 does mention a next test without distinguishing levels, so demonstrating it to everyone is still fine.",
+        "voorstel": "Vwo: de terugblik noemt drie dingen die twee testers niet kunnen zeggen, één ding dat je nu anders zou doen en een volgende test met een meting. Havo: twee dingen en één ding dat je nu anders zou doen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| **Wat het betekent, en wat twee testers hier niet kunnen zeggen** | |",
+        "uitleg": "Only Onderbouwing 4 (vwo) asks what two testers cannot tell. The lesson plan says \"Vwo: vier onderbouwingen, bij elke ook wat twee testers niet kunnen zeggen\", and the slide 10 notes say the same. Vwo students following the worksheet will leave this out for onderbouwing 1 to 3.",
+        "voorstel": "Zet boven de tabellen van opdracht 1: \"Vwo: schrijf bij elke onderbouwing onder 'Wat het betekent' ook wat twee testers hier niet kunnen zeggen.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan (differentiation and the Schrijven 1 row) and the slide 10 notes ask vwo to state for every onderbouwing what two testers cannot tell. The worksheet asks this only in the table for Onderbouwing 4, and its instructions for opdracht 1 do not mention it, so vwo students will probably skip it for 1 to 3.",
+        "voorstel": "Zet onder de instructie van opdracht 1: \"Vwo: schrijf bij elke onderbouwing onder 'Wat het betekent' ook wat twee testers hier niet kunnen zeggen.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Dat doe ik tijdens het schrijven; ik stel bij elk tweetal één vraag.",
+        "uitleg": "The slide 8 notes say one question per pair. The lesson plan says \"Stel daarna één vraag per leerling ... aan elke leerling apart\", the answer key says \"aan elke leerling apart\", and the slide 9 notes say two questions per student. Component 8 (10 points) is individual, so one question per pair would leave one student without a mark.",
+        "voorstel": "Dat doe ik tijdens het schrijven; ik stel aan elke leerling apart één vraag."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide 8 notes say one question per pair, while the lesson plan and the answer key require a question to each student separately, because 'Uitleg in gesprek' is marked individually. A teacher following the slide 8 notes could leave one partner of each pair without this second question.",
+        "voorstel": "Dat doe ik tijdens het schrijven; ik stel aan elke leerling apart één vraag.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| Thuis (ongeveer 15 minuten) | Dossier afmaken: blad 1 tot en met 3 | jij |",
+        "uitleg": "The worksheet requires \"blad 1 tot en met 4 compleet, versie 2 getekend\", and the teacher signs off mijlpaal 4 (version 2) during O3.3. The planning never says when version 2 and blad 4 are made: O3.2 covers mijlpaal 1, 2 and as much of 3 as possible, homework covers blad 1 to 3, and O3.3 has time only for instruction, writing, the peer check and handing in.",
+        "voorstel": "Zet in de planning wanneer versie 2 wordt gemaakt, bijvoorbeeld: \"Thuis: dossier afmaken: blad 1 tot en met 4, en versie 2 tekenen\" (en pas de tijdsschatting aan)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet requires blad 1 to 4 and a drawn versie 2, but its planning covers only mijlpaal 1 to (partly) 3 in O3.2 and blad 1 to 3 as homework, with no time in O3.3 to make them. The lesson plan lists versie 2 as prior knowledge, yet the worksheet never tells students when to make it.",
+        "voorstel": "| Thuis, vóór deze les | Dossier afmaken: blad 1 tot en met 4, en versie 2 tekenen | jij |\n\nControleer daarbij of de tijdsschatting van ongeveer 15 minuten nog klopt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Noem iets wat twee testers niet bewijzen",
+        "uitleg": "The students see only this question on the slide. The lesson plan asks \"Noem iets wat twee testers niet bewijzen, en een volgende test die het wel doet\", the answer key expects a next test, and doel 3 requires it. A student who answers the slide question completely would miss half of the expected answer.",
+        "voorstel": "3. Wat bewijzen twee testers niet? Welke test wel?"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Exit-ticket question 3 on the slide asks only what two testers do not prove. The lesson plan's version of the question and the answer key also expect a next test, which is part of doel 3, and students only see the slide.",
+        "voorstel": "3. Wat bewijzen twee testers niet? Welke test wel?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "2. 1 van 2 tikte ernaast. Wat zegt dat?",
+        "uitleg": "The slide leaves out the expectation. The lesson plan version adds \"terwijl je 2 van 2 verwachtte\", and doel 2 is about a failed expectation. Without it, students cannot know that this tests a prediction that did not come true.",
+        "voorstel": "2. Je verwachtte 2 van 2 goed, maar 1 van 2 tikte ernaast. Wat zegt dat?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik beslis vóór deze les wat voor AI-hulp mag",
+        "uitleg": "The lesson plan says \"Beslis vóór O3.2\" and to announce it at slide 9 of both lessons. The answer key also says the decision is made before O3.2. Deciding only before O3.3 would be too late for the work done in O3.2.",
+        "voorstel": "Ik heb vóór de les van O3.2 beslist wat voor AI-hulp mag (twee keuzes, zie het lesplan) en zeg dat opnieuw bij slide 9."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Voor niveau 2 (en 3 bij keuze 1 en 3).",
+        "uitleg": "Keuze 3 below is labelled \"(niveau 1, wat je niet wilt)\", so it is not a level 3 example. Only keuze 1 is labelled level 3, and keuze 2 is level 2.",
+        "voorstel": "Voor niveau 3 (keuze 1) en niveau 2 (keuze 2), met keuze 3 als voorbeeld van niveau 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag.",
+        "uitleg": "Exit-ticket 1 checks doel 1, which the lesson plan defines as an onderbouwing in four parts, including \"wat het betekent\". The slide 6 model also calls that the most important part. The key accepts an answer without it, and its three-part list does not name the expectation separately, although its own sample answer includes one.",
+        "voorstel": "Drie of vier zinnen: de keuze, het model in eigen woorden, de verwachting met de uitslag, en kort wat het betekent."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "les": "UX2.2",
+  "map": "lessen/UX-user-experience/UX2-ontwerp/UX2.2-de-reis-van-een-gebruiker",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Kijk naar de vier lijnen. Waar liggen ze het dichtst bij elkaar, en waar verschillen ze?",
+        "uitleg": "The expected answer is step 3, but the lines in Reis.vue are not closest there. Scores per step are: step 1 = 2,1,2,3; step 2 = 3,3,4,3; step 3 = 1,2,1,2; step 4 = 3,4,2,3; step 5 = 5,5,4,5. At steps 2 and 5, three of the four lines coincide and the spread is 1. At step 3 they split two and two, also with spread 1. A student who answers step 5 or step 2 is right but would be told it is wrong. The same question is in lesplan.md (slide 4) and in the speaker note of slide 4 in slides.md.",
+        "voorstel": "Vraag in alle drie de bestanden naar het diepste punt, bijvoorbeeld: \"Bij welke stap zakken de lijnen het diepst, en waar verschillen ze?\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the scores from Reis.vue gives a spread of 1 point at step 2 (3,3,4,3), step 3 (1,2,1,2) and step 5 (5,5,4,5), and at steps 2 and 5 three lines coincide, so step 3 is not where the lines are closest. Step 3 is only where three of the four lines have their lowest score, yet verkennen.json, lesplan.md (slide 4) and the slide 4 note ask where the lines lie closest together.",
+        "voorstel": "verkennen.json, vraag: \"Kijk naar de vier lijnen. Bij welke stap zakken de meeste lijnen het diepst, en waar verschillen ze?\" Antwoord: \"Drie van de vier zakken het diepst bij stap 3. De lijnen verschillen in hoe diep ze zakken; één lijn is het laagst bij stap 1.\" lesplan.md en de notitie bij slide 4: \"Bij welke stap zakken de meeste lijnen van de klas het diepst?\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Bedenk een idee bij dat dalpunt, met meetteken",
+        "uitleg": "The exit ticket gives only the scores 3, 1, 4, 2, 5. It gives no scenario, step names or thought, so students cannot know what happens at step 2 or what its cause is. The lesson requires an idea that tackles the cause from the row Denkt, and the answer key grades on exactly that (\"Een idee dat de oorzaak aanpakt\"). Students would have to invent the whole situation.",
+        "voorstel": "Voeg bij vraag 3 context toe, bijvoorbeeld: \"Stap 2 is een formulier invullen. De gebruiker denkt daar: 'Wat moet ik bij klantnummer invullen?' Bedenk een idee dat deze oorzaak aanpakt, met een meetteken.\" Pas het voorbeeldantwoord in antwoorden.md hierop aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Exit question 3 gives only five scores, with no scenario, step names or thought, while the answer key asks for an idea that tackles the cause (its example even assumes step 2 involves a form). The speaker note's hint to use the Daan card does not help, because Daan's low point is step 5, not step 2.",
+        "voorstel": "Dia, vraag 3: \"Bij stap 2 vult de gebruiker een formulier in en denkt: 'Wat is mijn klantnummer?' Bedenk een idee bij dat dalpunt, met meetteken.\" antwoorden.md, voorbeeld bij 3: \"Het klantnummer niet verplicht maken; in de test tel ik hoeveel testers bij het formulier afhaken.\" Pas ook het voorbeeld in de vraag-3-toelichting van de sprekersnotitie zo nodig aan en schrap daar de verwijzing naar de kaart van Daan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Dit is huiswerk. Je hebt twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen.",
+        "uitleg": "A second idea for a second low point is only made in assignment 5b. Assignment 5 says \"Kies a of b\", and 5a (a second persona) asks for no design idea. A vwo student who chose 5a has only one idea and cannot do assignment 6.",
+        "voorstel": "Zet boven opdracht 6: \"Hiervoor heb je opdracht 5b nodig. Vwo kiest bij opdracht 5 dus b.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 6 assumes two design ideas for two low points, but the second idea is only made in 5b. Opdracht 5 says \"Kies a of b\" and 5a asks for no idea, and nothing else in the lesson supplies a second one, so a student who chose 5a cannot start opdracht 6.",
+        "voorstel": "Zet onder de kop van opdracht 6: \"Hiervoor heb je twee ideeën nodig. Heb je bij opdracht 5 voor a gekozen, doe dan eerst ook 5b.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Hardop: \"Doet: bekijkt de broek, hij past niet. Denkt: dit gaat te veel gedoe worden. Voelt: balen. Cijfer 2.\"",
+        "uitleg": "The worked example for Daan step 1 differs from lesplan.md and antwoorden.md. Both of those give Doet \"trekt de broek aan, pakt hem in\" and Denkt \"Nu moet ik hem terugsturen\". The teacher would write something on the board that does not match the answer key.",
+        "voorstel": "Hardop: \"Doet: trekt de broek aan, pakt hem in. Denkt: 'Nu moet ik hem terugsturen.' Voelt: balen. Cijfer 2.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Bij het uitdelen zeg ik: \"Pak de kaart van Daan erbij als je vastzit.\"",
+        "uitleg": "The lesson has no card of Daan. Daan is assignment 1 on the worksheet, and the only card is the reserve card about Yara. Students would not know what to pick up.",
+        "voorstel": "Schrap de zin, of vervang hem door: \"Kijk bij opdracht 1 (Daan) op je werkblad als je vastzit.\""
+      },
+      "tweede": null
+    }
+  ]
+}

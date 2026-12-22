@@ -1,0 +1,97 @@
+{
+  "les": "I2.6",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"vraag\": \"Welke twee vragen helpen je kiezen?\",",
+        "uitleg": "The lesson teaches three questions everywhere (slide 5, worksheet box, exit ticket question 1, goal 1): can you write the rule, are there many good examples, what does a wrong outcome cost. This explore page says there are two and leaves out the examples question. A student who learns this would give an incomplete answer on the exit ticket.",
+        "voorstel": "Vraag: \"Welke drie vragen helpen je kiezen?\" Antwoord: \"Kun je de regel opschrijven, zijn er veel goede voorbeelden, en wat kost een verkeerde uitkomst? Is de regel bekend, kies dan regels; zijn er alleen goede voorbeelden en is een verkeerde uitkomst niet erg, dan voorbeelden. Zijn de gevolgen groot en is er geen duidelijke regel, dan beslist een mens.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "verkennen.json asks for \"twee vragen\" and its answer leaves out whether there are many good examples. Slide 5, the worksheet box, goal 1 and exit ticket question 1 all teach three questions, and nothing on the explore page resolves this.",
+        "voorstel": "Vraag: \"Welke drie vragen helpen je kiezen?\" Antwoord: \"Kun je de regel opschrijven, zijn er veel goede voorbeelden, en wat kost een verkeerde uitkomst? Kun je de regel opschrijven, kies dan regels. Kan dat niet, zijn er veel goede voorbeelden en is een verkeerde uitkomst niet erg, dan een model dat van voorbeelden leert. Is er geen duidelijke regel en zijn de gevolgen groot, dan beslist een mens.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst casus 1b klassikaal.",
+        "uitleg": "Moment 3 tests the proxy column (goal 2) and moment 4 tests the human who checks and corrects (goal 3). Case 1b (calculating a club membership fee, answer: rules) addresses neither, so a student who got 3 or 4 wrong is not helped. The same remedy is repeated further down: \"Wie bij moment 3 of 4 fout had, maakt eerst met jou casus 1b.\"",
+        "voorstel": "Replace casus 1b in both places with: for moment 3, do opdracht 2c together (count per club); for moment 4, do casus 1c and 1d together (what the model may and may not do, and who decides)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Moment 3 tests the proxy column and moment 4 the human who checks, but lesplan.md twice prescribes casus 1b (membership fee, answer: rules), which practises neither. The lesson's own table gives different remedies for moments 3 and 4, and casus 1b is the remedy for moment 5.",
+        "voorstel": "Bij slide 14: \"**Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Doe anders eerst klassikaal: bij moment 3 opdracht 2c (tellen per club), bij moment 4 casus 1c en 1d (wie beslist, en wat mag het model?).\" Onder de tabel: \"Wie moment 3 fout had, maakt eerst met jou opdracht 2c; wie moment 4 fout had, casus 1c en 1d.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Je hebt een computer met Python nodig; de docent geeft je het bestand.",
+        "uitleg": "The lesson contains no Python file for opdracht 3, and the lesson plan never tells the teacher to make or hand out one (under Materiaal only the `materiaal` folder of I3.1 is distributed). Opdracht 3 is vwo homework, so students would be left waiting for a file or retyping the whole program.",
+        "voorstel": "Add the .py file with the code from opdracht 3 to the lesson and mention in the lesson plan (Materiaal and slide 16) that it must be handed out."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "The worksheet promises that the teacher supplies a file, but lesplan.md never mentions that file, either under Materiaal or at slide 16, where only the I3.1 `materiaal` folder is handed out. None of the lesson files shown contains it, although I could not check the repository itself; the full code is printed on the worksheet, so it can be made from that.",
+        "voorstel": "Voeg onder Materiaal toe: \"Het Python-bestand bij opdracht 3 (de code van het werkblad, opgeslagen als `besluiten.py`). Deel het op slide 16 uit aan de vwo-leerlingen, en aan havo-leerlingen die de extra opdracht willen maken.\" Zet het bestand `besluiten.py` bij de les als het er nog niet is.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "de meeste regels voor hoog risico vanaf 2 augustus 2026",
+        "uitleg": "This date is outdated as far as I know: the Digital Omnibus on AI, agreed in 2026, postponed the high-risk obligations to 2 December 2027 (Annex III, such as education, work and credit) and 2 August 2028 (AI in regulated products). Confirm on EUR-Lex.",
+        "voorstel": "de regels voor hoog risico zijn uitgesteld: vanaf 2 december 2027 (onder andere onderwijs, werk en lening) en vanaf 2 augustus 2028 (AI in producten). Nakijken op eur-lex.europa.eu."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Dan klik ik voor het antwoord op 1a.",
+        "uitleg": "In the slide 13 notes the teacher reveals the 1a answer only after students have done 1b alone and answered on the whiteboard. The lesson plan reveals it directly after doing 1a together (step 2: \"Klik dan voor het antwoord.\"), before step 3, \"Casus 1b alleen\".",
+        "voorstel": "Zet in de sprekernotities \"Dan klik ik voor het antwoord op 1a.\" direct na het samen doen van casus 1a, vóór \"Jij doet: casus 1b alleen\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 11: wat staat bovenaan, en waarom?",
+        "uitleg": "This is the remedy for moment 4 (a human who checks and corrects decisions about benefits). The top item on slide 11 is \"Onaanvaardbaar: verboden, zoals een sociale score\", which says nothing about human oversight and may suggest such a model is forbidden. Oversight belongs to the second class, high risk.",
+        "voorstel": "Slide 11: bij hoog risico, welke eis is er voor toezicht door een mens, en waarom?"
+      },
+      "tweede": null
+    }
+  ]
+}

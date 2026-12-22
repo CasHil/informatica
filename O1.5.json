@@ -1,0 +1,127 @@
+{
+  "les": "O1.5",
+  "map": "lessen/O-usability/O1-mens-en-interface/O1.5-mentale-modellen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Tussen interface en mentaal model: de draaiknop lijkt een kraan (hoger is meer), maar werkt als een schakelaar.",
+        "uitleg": "The lesson teaches that the clash is between ontwerpmodel and mentaal model. The lesplan says \"de fout zit tussen ontwerpmodel en mentaal model\", the slide 11 notes say \"links en rechts verschillen\", and caption 4 of this same animation says \"het mentale model klopt niet met het ontwerpmodel\". A student who gives that correct answer would think it is wrong.",
+        "voorstel": "Tussen het ontwerpmodel en het mentale model: de gebruiker denkt aan een kraan, maar de thermostaat werkt als een schakelaar. De interface (een draaiknop zonder teken van aan of uit) wekt dat verkeerde beeld op."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The answer in verkennen.json places the problem between interface and mental model. Caption 4 of the same animation, the lesplan (\"tussen ontwerpmodel en mentaal model\") and the slide 11 notes (\"links en rechts verschillen\") all place it between ontwerpmodel and mentaal model. A student who answers as taught would think they are wrong.",
+        "voorstel": "Tussen het ontwerpmodel en het mentale model: de gebruiker denkt aan een kraan, maar de thermostaat werkt als een schakelaar. De interface (een draaiknop zonder teken van aan of uit) wekt dat verkeerde beeld op.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Thermostaat.vue",
+        "citaat": "const pad30 = `M ${x(0)} ${y(START)} L ${x(5)} ${y(START + TEMPO * 5)}`",
+        "uitleg": "The line for setting 30 rises straight to t = 5 h, ending at 12 + 4 × 5 = 32 degrees. An on/off thermostat set to 30 switches off at 30 degrees, reached after (30 − 12) / 4 = 4.5 h. The graph therefore shows the room overshooting the setting, against the on/off model and the caption \"na 4,5 uur is het 30 graden\".",
+        "voorstel": "const pad30 = `M ${x(0)} ${y(START)} L ${x(4.5)} ${y(30)} L ${x(5)} ${y(30)}`"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the calculation shows that pad30 ends at t = 5 h and 32 degrees (12 + 4 × 5), while setting 30 is reached at 4.5 h. The graph therefore shows the room rising above the setting, which contradicts the on/off model that the slide is teaching.",
+        "voorstel": "const pad30 = `M ${x(0)} ${y(START)} L ${x(4.5)} ${y(30)} L ${x(5)} ${y(30)}`",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Noor deelt een document met \"iedereen met de link\". Wat denkt zij, en wat is het ontwerpmodel?",
+        "uitleg": "The question gives nothing about what Noor expects or what goes wrong, so her mental model cannot be derived. A student can reasonably answer that she thinks anyone with the link can read it, which is exactly what the option says. The answer key expects \"alleen wie de link van haar krijgt\". The same question is in antwoorden.md and the lesplan.",
+        "voorstel": "Noor deelt een document met \"iedereen met de link\" en stuurt de link alleen aan Ali. Later is ze verbaasd dat ook iemand anders het heeft gelezen. Wat dacht zij, en wat is het ontwerpmodel?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket question says nothing about what Noor expects or what surprises her, and the lesson gives no context about Noor elsewhere. Her mental model therefore cannot be derived, yet the answer key expects one specific belief (only people who get the link from her can read it).",
+        "voorstel": "Noor deelt een document met \"iedereen met de link\" en stuurt de link alleen aan Ali. Later is ze verbaasd dat ook iemand anders het heeft gelezen. Wat dacht zij, en wat is het ontwerpmodel? (Pas dit aan op de dia en in het lesplan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Haal het werkblad aan het eind op. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4",
+        "uitleg": "Opdracht 4 and 5, including their answer spaces, are on the worksheet, which the teacher collects at the end of the lesson (also in the slide notes: \"leveren dan het werkblad in\"). Students then do not have their homework assignment at home, nor any unfinished work that the notes call homework.",
+        "voorstel": "Let students take the worksheet home and collect it next time, or give them opdracht 4 and 5 (and any unfinished work) separately, for example on the electronic learning environment, before collecting the worksheet."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesplan and slide notes say the worksheet is collected at the end, but opdracht 4 and 5 (the homework) and any unfinished work are on that worksheet. Only thermostaat.py is said to go on the electronic learning environment, not the questions.",
+        "voorstel": "Haal het werkblad niet op aan het eind van de les: leerlingen nemen het mee voor het huiswerk en leveren het de volgende les in. (Pas ook de dia \"Ik haal het werkblad op\", de docentnotities bij die dia en bij het exit-ticket, en slide 19 in het lesplan aan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Klik 4 bewaar ik voor de volgende slide, maar de klas mag ook voorspellen",
+        "uitleg": "The same note continues \"Dan klik ik en toont de slide het antwoord\", so click 4 is both saved and shown. The next slide is the wifi question (slide 12), and slide 13 is a text statement that cannot show the improved knob. Its note asks \"Wat deed de nieuwe knop op slide 11 klik 4?\", which assumes it was already shown. The lesplan also says to save click 4 for slide 13.",
+        "voorstel": "Laat klik 4 op slide 11 zien nadat de klas heeft voorspeld wat er op de knop moet staan, en kom er op slide 13 op terug (pas ook de zin in het lesplan aan)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik zeg niet welke letter goed is: ik klik op deze slide niet. Het antwoord komt op slide 6.",
+        "uitleg": "This slide (the temperature question) has `clicks: 1`, like the other Keuze slides where the click reveals the correct option. Pressing the normal forward button to reach slide 5 would therefore reveal answer D before the discovery phase.",
+        "voorstel": "Remove `clicks: 1` from this slide, or check that the Keuze component then keeps the answer hidden."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Welke waarneming laat zien dat het model fout is?",
+        "uitleg": "The previous slide compares two models (kraanmodel and aan-uit-model), so \"het model\" does not say which one is meant.",
+        "voorstel": "Welke waarneming laat zien dat het kraanmodel fout is?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"kern\": \"Een thermostaat is geen kraan maar een aan-uit-schakelaar",
+        "uitleg": "This student page states it for every thermostat and never mentions the exception. The answer key (5b) says \"het model hoeft niet voor elk apparaat fout te zijn\", and the lesplan says modulating boilers and some smart thermostats behave partly like the kraanmodel.",
+        "voorstel": "Een gewone aan-uit-thermostaat is geen kraan maar een schakelaar: hoger zetten maakt de kamer niet sneller warm, alleen warmer. Sommige slimme thermostaten en modulerende ketels doen het anders."
+      },
+      "tweede": null
+    }
+  ]
+}

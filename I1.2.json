@@ -1,0 +1,105 @@
+{
+  "les": "I1.2",
+  "map": "lessen/I-cognitive-computing/I1-intelligentie/I1.2-waarnemen-leren-redeneren-handelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Leren. Waarnemen levert alleen ruwe meetwaarden. Dat die waarden een fietser zijn, weet de auto uit duizenden voorbeelden.\"",
+        "uitleg": "This says that perceiving only delivers raw values and that recognising a cyclist is learning. The rest of the lesson says the opposite. The worksheet defines Waarnemen as \"ruwe signalen omzetten in iets bruikbaars\". The slide 6 notes give pixels becoming \"een fietser, 12 meter voor ons\" as perceiving. Opdracht 2e and exit question 2 (camera: pixels to a person) have the answer \"waarnemen\". Slide 4 has the same split (\"Camera en radar leveren ruwe meetwaarden\" / \"dit patroon is een fietser\" under Leren). Students who follow slide 4 will answer \"leren\" and be marked wrong.",
+        "voorstel": "Zet herkennen bij Waarnemen (\"Uit de camera- en radarsignalen herkent de auto: een fietser.\") en bij Leren alleen wat vooraf geleerd is (\"Vooraf, uit duizenden voorbeelden, geleerd hoe een fietser eruitziet.\"). Pas de onderschriften en deze vraag in verkennen.json net zo aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Slide 4 and verkennen.json put \"dit patroon is een fietser\" under Leren and say Waarnemen only delivers raw values. The worksheet, the slide 6 notes (pixels become \"een fietser, 12 meter voor ons\"), opdracht 2e and exit question 2 all call that recognition waarnemen, and nothing nearby reconciles the two. Learning is how the car came to know what a cyclist looks like; recognising this one now is perceiving.",
+        "voorstel": "Dia 4, Waarnemen: \"Uit camera- en radarsignalen herkent het: een fietser.\" Leren: \"Vooraf uit duizenden voorbeelden geleerd hoe een fietser eruitziet.\"\nverkennen.json, onderschrift Waarnemen: \"Waarnemen: camera en radar leveren ruwe meetwaarden. De auto maakt daar iets bruikbaars van: er is een fietser.\"\nOnderschrift Leren: \"Leren: de auto heeft vooraf uit duizenden voorbeelden geleerd hoe een fietser eruitziet. Daardoor kan hij die nu herkennen.\"\nVraag: \"Welk vak hoort bij „uit duizenden voorbeelden leren hoe een fietser eruitziet”?\" Antwoord: \"Leren. Dat gebeurde vooraf. Nu in de camerabeelden een fietser herkennen is waarnemen.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| e | Een camera maakt van pixels het besluit: er staat een persoon. | |",
+        "uitleg": "The expected answer is \"waarnemen\", but the item calls the result a \"besluit\". The box at the top of the same worksheet defines Redeneren as \"uit wat het systeem ziet en weet een besluit afleiden\". A student who applies that definition will reasonably answer \"redeneren\" and be marked wrong.",
+        "voorstel": "| e | Een camera herkent in de pixels dat er een persoon staat. | |"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The answer key says waarnemen, but item 2e calls the result a \"besluit\", while the box on the same worksheet defines Redeneren as deriving a \"besluit\". A student can reasonably answer redeneren and be marked wrong.",
+        "voorstel": "| e | Een camera herkent in de pixels dat er een persoon staat. | |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "`nu` is nooit kleiner dan 0, dus de ketel gaat bij elke waarde van `nu` aan",
+        "uitleg": "`nu` is in minutes after 17:00, so it is negative before 17:00, and nothing in the code prevents that. With the threshold at 42 − 45 = −3, `redeneren(18.5, 42.0, -10)` returns \"uit\". The correct answer is nu ≥ −3 (from 16:57). A student who answers that would be told it is wrong.",
+        "voorstel": "De grens wordt 42 − 45 = −3. De ketel gaat aan bij `nu >= -3` (vanaf 16:57), dus bij elke waarde vanaf 17:00, zolang het kouder is dan 20 graden."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "`nu` counts minutes after 17:00, so negative values are times before 17:00, and the code allows them. Running it with threshold 45 gives \"uit\" for nu = -10 and -4 and \"aan\" for nu = -3, so the key's claim that the ketel goes on for every `nu` is wrong.",
+        "voorstel": "**c.** (T2) De grens wordt 42 − 45 = −3. De ketel gaat aan als `nu >= -3` (vanaf 16:57), dus bij elke tijd vanaf 17:00, zolang het kouder is dan 20 graden.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "'Alles erna, want elke stap bouwt op de vorige'",
+        "uitleg": "In the thermostat, leren does not build on the sensor reading: `leren(aankomsten)` uses only the arrival times. Opdracht 4b says this explicitly: with a broken sensor \"het leren wel klopt\". The correct option therefore suggests that learning, the step right after perceiving, also goes wrong.",
+        "voorstel": "'Het besluit en de handeling, want die gebruiken de meting'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Uit veel voorbeelden zelf een patroon halen, zodat het systeem iets herkent wat het eerder zag. De auto leert zo wat een fietser is.\"",
+        "uitleg": "This definition suggests learning lets a system recognise only things it has already seen, which is a misconception. The point of learning from examples is to recognise new cases that resemble them, such as a cyclist the car has never seen. It also clashes with the slide 2 answer, that the test for intelligent behaviour is \"Wat doet het bij iets nieuws?\".",
+        "voorstel": "Uit veel voorbeelden zelf een patroon halen, zodat het systeem ook nieuwe gevallen herkent die erop lijken. De auto leert zo wat een fietser is."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The definition says the system learns a pattern so that it recognises something it saw before, which suggests it only recognises seen examples. Learning from examples is meant to generalise: Google's ML glossary defines generalization as making correct predictions on new, previously unseen data.",
+        "voorstel": "Uit veel voorbeelden zelf een patroon halen, zodat het systeem ook nieuwe gevallen herkent die erop lijken. De auto leert zo wat een fietser is.",
+        "bron": "https://developers.google.com/machine-learning/glossary/fundamentals",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 12, 2 minuten.** Per klik één functie van de thermostaat.",
+        "uitleg": "The lesson plan gives slide 12 two minutes and slide 13 five minutes (\"**Slide 13, 5 minuten.**\"). The speaker notes in slides.md time them as 0:23 to 0:26 (3 minutes) and 0:26 to 0:30 (4 minutes).",
+        "voorstel": "Gebruik in beide bestanden dezelfde verdeling, bijvoorbeeld in lesplan.md: \"Slide 12, 3 minuten\" en \"Slide 13, 4 minuten\"."
+      },
+      "tweede": null
+    }
+  ]
+}

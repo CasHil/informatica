@@ -1,0 +1,100 @@
+{
+  "les": "H2.3",
+  "map": "lessen/H-databases/H2-paradigmas/H2.3-practicum-database-voor-echte-situatie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Vraag 3 krijgt nu drie `JOIN`s: reparaties, helpers, vrijwilligers, tafels.",
+        "uitleg": "Adding the JOIN is not enough: with `COUNT(*)`, a repair with two helpers is counted twice. With the key's own extra helpers (Lotte on repair 1, Milan on repair 5, both repaired and at the same table as the first helper), the query gives Hal 5, Zaal 1 4, Zaal 2 2. The number of items actually repaired is still 4, 3 and 2.",
+        "voorstel": "Vraag 3 krijgt nu drie `JOIN`s: reparaties, helpers, vrijwilligers, tafels. Tel met `COUNT(DISTINCT reparaties.reparatie_id)` in plaats van `COUNT(*)`, anders telt een reparatie met twee helpers dubbel."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "I ran it with the key's rows and the two extra helpers: COUNT(*) gives Hal 5, Zaal 1 4, Zaal 2 2, while COUNT(DISTINCT reparaties.reparatie_id) gives the correct 4, 3, 2. The sentence about the three JOINs is right but leaves out this double counting; opdracht 6d only asks students about vraag 2, so the impact is small.",
+        "voorstel": "Vraag 3 krijgt nu drie `JOIN`s: reparaties, helpers, vrijwilligers, tafels. Tel daar met `COUNT(DISTINCT reparaties.reparatie_id)` in plaats van `COUNT(*)`, anders telt een reparatie met twee helpers dubbel.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "tabellen_sjabloon.sql",
+        "citaat": "-- bijvoorbeeld NOT NULL, PRIMARY KEY of REFERENCES tafel(kolom). Sla op als tabellen.sql.",
+        "uitleg": "Here `tafel` is meant as 'table' (tabel), but in this database `tafel` is a column and `tafels` is a table. A havo student can copy this as `REFERENCES tafel(tafel)`. SQLite accepts that in `CREATE TABLE`, and `@rijen.sql` then fails with the puzzling `no such table: main.tafel`.",
+        "voorstel": "-- bijvoorbeeld NOT NULL, PRIMARY KEY of REFERENCES tabel(kolom). Sla op als tabellen.sql."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The comment uses `tafel(kolom)` to mean table(column), but in this database `tafel` is a column and the table is `tafels`. I ran `REFERENCES tafel(tafel)`: CREATE TABLE succeeds, and only a later insert into vrijwilligers fails with `no such table: main.tafel`.",
+        "voorstel": "-- bijvoorbeeld NOT NULL, PRIMARY KEY of REFERENCES tabel(kolom). Sla op als tabellen.sql.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Typ daarna een reparatie met uitkomst `kapot`. Schrijf de melding op.",
+        "uitleg": "The step of rebuilding the database is missing. The `CHECK` added in 6a only takes effect after `nieuw`, `@tabellen.sql` and `@rijen.sql`. A student who only edits the file and types the row gets `Gedaan.`, and the bad row is accepted.",
+        "voorstel": "**b.** Zet de regel in `tabellen.sql`, typ `nieuw`, `@tabellen.sql` en `@rijen.sql`, en typ daarna een reparatie met uitkomst `kapot`. Schrijf de melding op."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan het model van het bord.",
+        "uitleg": "This note belongs to mijlpaal 1 (slide 11, 0:18 to 0:26). Controle 4 only comes afterwards, on slide 12 at 0:26, so its answers are not yet known.",
+        "voorstel": "Wie bij controle 3 een fout antwoord had, werkt eerst met mij aan het model van het bord."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Geeft `rijen.sql` een fout als \"no such column\", dan passen ze `tabellen.sql` aan, niet `rijen.sql`.",
+        "uitleg": "`rijen.sql` contains only INSERT statements. For a wrong column name, SQLite says `table vrijwilligers has no column named naam`, not `no such column`. The table further down in the lesson plan and the answer key give the correct message. The speaker note of slide 13 has the same error.",
+        "voorstel": "Geeft `rijen.sql` een fout als \"table ... has no column named ...\", dan passen ze `tabellen.sql` aan, niet `rijen.sql`. (Ook aanpassen in de notities van slide 13.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "anders werkt controle 4 en mijlpaal 3 niet.",
+        "uitleg": "Controle 4 (slide 12) is a multiple-choice question answered on mini whiteboards and does not use the database. Whether foreign keys are enforced cannot affect it. It does affect loading in mijlpaal 2 and the bad row in mijlpaal 3.",
+        "voorstel": "anders werkt de controle op verwijzingen in mijlpaal 2 en 3 niet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "GROUP BY bezoekers.naam;",
+        "uitleg": "Grouping by name merges two visitors who share a name, so it does not count per visitor. The lesson itself warns about this (\"Wat als er twee Sams komen?\"). The key also does not say that grouping by `bezoeker_id` is correct. The same applies to the volunteers in 5c.",
+        "voorstel": "Voeg onder 5b toe: \"Beter nog: `GROUP BY bezoekers.bezoeker_id, bezoekers.naam`, want twee bezoekers kunnen dezelfde naam hebben (bij 5c net zo met `vrijwilliger_id`). Ook goed rekenen.\""
+      },
+      "tweede": null
+    }
+  ]
+}

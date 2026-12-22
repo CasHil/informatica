@@ -1,0 +1,119 @@
+{
+  "les": "N1.4",
+  "map": "lessen/N-security/N1-risicoanalyse/N1.4-kwetsbaarheden-in-mensen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Eerst laat ik de klas voorspellen: \"Als de training 20 keer zo goed werkt (1 op 100), wat wordt de kans bij 100 mensen?\"",
+        "uitleg": "Going from 1 in 20 (5%) to 1 in 100 (1%) makes the chance per person 5 times smaller, not 20 times (0.05 / 0.01 = 5). The teacher would say this aloud.",
+        "voorstel": "\"Als de training 5 keer zo goed werkt (1 op 100), wat wordt de kans bij 100 mensen?\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Going from 1 in 20 (5%) to 1 in 100 (1%) makes the chance per person 5 times smaller, not 20 times (0.05 / 0.01 = 5, run in Python). The speaker note has the teacher say the wrong factor aloud.",
+        "voorstel": "Eerst laat ik de klas voorspellen: \"Als de training 5 keer zo goed werkt (1 op 100), wat wordt de kans bij 100 mensen?\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Werkmail naar je privéadres: soort en maatregel?",
+        "uitleg": "The slide leaves out why the mail was sent. Without that, 'vergissing' (sent to the private address by accident) is a reasonable answer, yet the answer key counts it as a typical mistake. The lesson plan's version includes the motive: \"om thuis te werken\".",
+        "voorstel": "2. Werkmail naar je privéadres om thuis te werken: soort en maatregel?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide drops the motive, so \"vergissing\" (accidentally sent to your own private address) is a defensible answer, yet lesplan.md lists it as a typical mistake. Both lesplan.md (\"om thuis te werken\") and the answer key (logging in from home is too hard) assume a motive that students never see on the slide.",
+        "voorstel": "2. Je mailt een werkbestand naar je privéadres om thuis te werken: welke soort en welke maatregel?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 1: \"Welk voorbeeld bij welke soort?\" De klas zegt het voordat ik klik (de voorbeelden staan al onder de juiste kop).",
+        "uitleg": "Before click 1 the examples are invisible (in Soorten.vue the rows have opacity 0 until klik > i). On click 1 they appear already placed under the correct heading. So the class can never do this matching, either before or after the click.",
+        "voorstel": "Change the note so the class invents its own example for each of the three names before click 1, then compares it with the examples shown."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In Soorten.vue both rows have opacity 0 until clicked, so at click 0 only the three headings show, and click 1 reveals the examples already placed under their headings. The note therefore asks for a matching task the class cannot do, and lesplan.md repeats it and also says \"één klik per soort\", while the clicks actually reveal one row each (voorbeeld, then oorzaak).",
+        "voorstel": "In slides.md: Klik 1: eerst vraag ik: \"Bedenk zelf een voorbeeld van misleiding, vergissing en omweg.\" Dan klik ik en vergelijken we met de voorbeelden op de dia. Klik 2: de oorzaak.\n\nIn lesplan.md (slide 11): De drie soorten: eerst de namen, dan per klik de voorbeelden en de oorzaken. De klas bedenkt vóór de eerste klik zelf een voorbeeld per soort.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "De drie soorten, één klik per soort. De klas zegt welk voorbeeld bij welke soort hoort.",
+        "uitleg": "Slide 11 does not reveal one type per click. It has `clicks: 2` and reveals one row per click (first all three examples, then all three causes), as the speaker notes also say.",
+        "voorstel": "De drie soorten, eerst alle voorbeelden en dan alle oorzaken (twee klikken)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "100% of 50% bij moment 2",
+        "uitleg": "Moment 2 (slide 9) has no 50% option. Its options are 10%, 35%, 65% and 100%, so the teacher cannot observe a 50% answer there.",
+        "voorstel": "10% of 100% bij moment 2"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Het bericht gaat naar 100 mensen. Kans op een misser?",
+        "uitleg": "The question does not say 'at least one'. Together with \"Elke medewerker let 19 van de 20 keer goed op\", a student can reasonably read it as the chance per person and correctly answer 5%. The lesson plan asks \"de kans dat het bij minstens één lukt\".",
+        "voorstel": "# Het bericht gaat naar 100 mensen. Kans op minstens één misser?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "- Een klik leidt niet altijd tot schade. Het model rekent met klikken, niet met schade; het gevolg (de schade) komt in N1.5.",
+        "uitleg": "This is listed as a good answer to 4c/4d, under \"elk met de richting van de echte kans\", but it gives no direction. It also cannot give one: whether a click causes damage does not change the chance of at least one misser, and it does not challenge either assumption (equal chance, independence).",
+        "voorstel": "Remove this bullet from the examples of good answers, or mark it as not counting for 4c/4d because it does not change the chance of at least one misser."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Als iedereen af en toe een misser maakt, gaat het met genoeg mensen elke keer mis.",
+        "uitleg": "The chance of at least one misser, 1 − (1 − p)^n, approaches 100% but never reaches it (99.4% for 100 people at 5%). 'Every time' teaches certainty, while the lesson marks 100% as a wrong answer at moment 2.",
+        "voorstel": "Als iedereen af en toe een misser maakt, gaat het met genoeg mensen vrijwel zeker mis."
+      },
+      "tweede": null
+    }
+  ]
+}

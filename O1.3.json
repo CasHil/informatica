@@ -1,0 +1,83 @@
+{
+  "les": "O1.3",
+  "map": "lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "> **log2.** log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken.",
+        "uitleg": "The top of the worksheet sends vwo students to this box to learn what log2 is for ID = log2(D/W + 1). This definition only works for powers of two. Opdracht 2 needs log2(2,33), log2(13,5), log2(3) and log2(26), and opdracht 5 needs log2(13), log2(7) and log2(37). Halving 13,5 never lands on 1, and the worksheet does not say how to compute these on a calculator.",
+        "voorstel": "Voeg toe: \"Is n geen macht van 2 (vwo, bij ID), dan reken je op je rekenmachine: log2(x) = log(x) : log(2). Bijvoorbeeld log2(13,5) = log(13,5) : log(2) = 3,75.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet sends vwo students to this box to learn log2, but halving only works for powers of two, while opdracht 2 and 5 need values such as log2(13,5) = 3,75 and log2(37) = 5,21. Neither the worksheet nor the slides say how to get these on a calculator; the lesson plan only says vwo already knows log2 from B1.3.",
+        "voorstel": "Voeg toe onder het log2-kader: \"Is n geen macht van 2 (vwo, bij ID), dan gebruik je je rekenmachine: log2(n) = log(n) : log(2). Bijvoorbeeld: log2(13,5) = log(13,5) : log(2) ≈ 3,75.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Een knop vlak bij de rand: waarom is hij makkelijk te raken?",
+        "uitleg": "The lesson teaches that a button near the edge, but not touching it, gains nothing: \"Een knop met een strookje ruimte tot de rand wint niets\" (lesplan.md), \"Een knop met 4 pixels ruimte erboven wint niets\" (slide notes). The lesson plan words this exit question as \"tegen de rand\". A student could correctly answer that a button \"vlak bij de rand\" is not especially easy to hit, or could learn that being near the edge is enough.",
+        "voorstel": "2. Een knop tegen de rand: waarom is hij makkelijk te raken?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 17 asks about a button \"vlak bij de rand\", but the slide 9 notes and the lesson plan say a button with a small gap to the edge gains nothing. The lesson plan's own version of this exit question says \"tegen de rand\".",
+        "voorstel": "2. Een knop tegen de rand: waarom is hij makkelijk te raken?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Sla slide 9 en 10 over; de rand komt dan alleen terug in het exit-ticket.",
+        "uitleg": "The edge does not only come back in the exit ticket. Opdracht 3c asks where to put the \"Menu\" button and why, and the expected answer is at the edge or in a corner. The same note keeps opdracht 3 for havo (\"opdracht 2 en 3 (havo)\"). If slides 9 and 10 are skipped, havo students get an exercise on something that was never explained.",
+        "voorstel": "Sla slide 9 en 10 over; leg de rand dan in één zin uit (de cursor stopt aan de rand, dus je kunt niet te ver schieten), want hij komt terug in opdracht 3c en in het exit-ticket."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The note says that after skipping slides 9 and 10 the edge only returns in the exit ticket, but opdracht 3c asks where to place a button and expects the edge or a corner as the answer. The same note keeps opdracht 3 for havo, so they would meet it without any explanation.",
+        "voorstel": "> **Loopt de les uit?** Sla slide 9 en 10 over en leg de rand dan in één zin uit: de cursor stopt aan de rand, dus je kunt niet te ver schieten. De rand komt terug in opdracht 3c en in het exit-ticket. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 2 en 4 (vwo). De tikproef en het exit-ticket sla je nooit over.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "components/Fitts.vue",
+        "citaat": "const wEff = computed(() => (rand.value ? 200 : w.value))",
+        "uitleg": "With \"Doel aan de rand\" on, the slide still shows \"Breedte W 10 mm\" and \"Afstand D 120 mm\" but \"D : W 0,6\", while 120 : 10 = 12. The effective width of 200 mm appears nowhere on the slide. The target is also drawn at the far right end of the track whatever D is (about 250 mm from the start on the drawing scale), so it seems to move further away while the time drops, and the D slider no longer moves it.",
+        "voorstel": "When rand is on, show \"telt als W = 200 mm\" next to the width, and draw the screen edge and target at distance D (or visibly state that the drawing is not to scale)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With the edge on, D = 120 and W = 10, the component still shows W = 10 mm but D : W = 0,6 (120 : 200) and 0,18 s; the value of 200 mm is not shown on the slide. The target is also fixed at the far right (about 250 mm from the start on the drawing scale) whatever D is, so it appears to jump further away while the time drops.",
+        "voorstel": "Toon de gebruikte breedte bij het schuifje: <label>Breedte W <b>{{ w }} mm</b><span v-if=\"rand\">aan de rand telt dit als 200 mm</span>. Laat het doel ook op afstand D staan, bijvoorbeeld met :style=\"rand ? { left: (40 + d * schaal - 30) / 8 + '%', width: '7.5%' } : …\", en teken aan de rechterkant ervan een dikke lijn met het bijschrift \"rand van het scherm\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    }
+  ]
+}

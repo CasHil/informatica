@@ -1,0 +1,146 @@
+{
+  "les": "R1.5",
+  "map": "lessen/R-computational-science/R1-modelleren/R1.5-hoe-gevoelig-is-het-model",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Groei ligt tussen 0,4 en 0,6. Wat schrijf je op?",
+        "uitleg": "The exit ticket names no model, number of days or outcomes, yet the lesson plan and answer key expect \"tussen 399 en 870 algen na 12 dagen\". Students cannot compute this on a slip of paper. Only the basis route meets these numbers (opdracht 3a), and verdieping skips opdracht 3.",
+        "voorstel": "3. Na 12 dagen geeft het vijvermodel 399 algen bij groei 0,4 en 870 algen bij groei 0,6. De groei ligt ergens daartussen. Wat schrijf je op?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 18 names no model, number of days or outcomes, while the lesson plan and answer key expect \"tussen 399 en 870 algen na 12 dagen\", which cannot be worked out on a paper slip. The speaker note expects students to run the model, the verdieping route skips opdracht 3a, and I checked that 399 and 870 are the correct day-12 values.",
+        "voorstel": "3. In het vijvermodel zijn er na 12 dagen 399 algen bij groei 0,4 en 870 algen bij groei 0,6. De groei ligt tussen 0,4 en 0,6. Wat schrijf je op?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**e.** (I) De groei. Let op: de groei is hier ook onzekerder gekozen",
+        "uitleg": "Opdracht 3d and 3e compare the ranges to decide which setting is most worth measuring, but the ranges are for different days: groei on day 12, maximum on day 30, start on day 5. This contradicts the lesson's own point that sensitivity depends on the day (on day 30 groei has no effect at all). A student who answers \"dat hangt van de dag af\" is right but would be marked wrong.",
+        "voorstel": "Let opdracht 3b en 3c ook na 12 dagen rekenen (maximum: tussen 619 en 690; start: tussen 624 en 684) en pas 3d en de antwoorden daarop aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 3d and 3e compare ranges taken on day 12 (groei), day 30 (maximum) and day 5 (start), although the lesson itself teaches that sensitivity depends on the day; on day 30 groei has no visible effect. Run on day 12 for all three, the ranges are 399–870 (groei), 619–690 (maximum) and 624–684 (start), so groei is then a sound answer.",
+        "voorstel": "Werkblad 3b: \"Het maximum ligt tussen 900 en 1100. Hoeveel algen zijn er na 12 dagen?\" 3c: \"De start ligt tussen 9 en 11. Hoeveel algen zijn er na 12 dagen?\" 3d: \"De beste schatting is steeds 656. Bij welke vraag is het bereik het breedst?\" 3e: \"Welke instelling loont het dus het meest om nauwkeuriger te meten voor dag 12?\" Antwoorden: b. Tussen 619 en 690 algen. c. Tussen 624 en 684 algen. d. Bij a: 471 van 656 (72%). Bij b: 71 van 656 (11%). Bij c: 60 van 656 (9%). Het bereik is bij a het breedst.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**c.** (I) Hoe groot de verandering was (hier 10%). Bij een andere verandering hoort een ander percentage.",
+        "uitleg": "The number of days must also be stated: the same 10% change in groei gives 17.0% on day 5, 18.2% on day 12 and 0.0% on day 30 (opdracht 2). The lesson also defines gevoeligheid as the effect of a 10% change, so \"na hoeveel dagen\" is a very natural correct answer that the key leaves out.",
+        "voorstel": "Hoe groot de verandering was (hier 10%) en na hoeveel dagen je keek (hier 12). Bij een andere verandering of een andere dag hoort een ander percentage."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The key for 4c only asks for the size of the change, but the same 10% increase in groei gives 17.0% on day 5, 18.2% on day 12 and 0.0% on day 30. A student who answers \"na hoeveel dagen\" is right, and the key does not allow for it.",
+        "voorstel": "**c.** (I) Hoe groot de verandering was (hier 10%) en na hoeveel dagen je keek (hier 12). Bij een andere verandering of een andere dag hoort een ander percentage. Reken elk van deze twee antwoorden goed; wie ze allebei noemt, heeft het volledig.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "daarna zegt de uitkomst niets meer, hoe goed je thermometer ook is.",
+        "uitleg": "This is false for this model too: a smaller measurement error keeps x and y close for more steps, so a better thermometer lets you predict somewhat further. What is true is that any nonzero error eventually grows large. A student who says a better thermometer helps a little would be marked wrong.",
+        "voorstel": "Een betere thermometer helpt wel, maar maar een beetje: je kunt iets verder vooruit, maar uiteindelijk wordt elke meetfout toch groot."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the model shows that the difference first exceeds 0.01 at step 22 for an initial error of 0.0001, at step 40 for 0.000001 and at step 59 for 0.00000001. A better thermometer therefore does let you predict further, contrary to \"hoe goed je thermometer ook is\".",
+        "voorstel": "**c.** (I) Een verschil van 0,0001 groeit uit tot een groot verschil: na 22 stappen is het meer dan 0,01, en rond stap 30 lijken x en y niet meer op elkaar. Een weermodel dat zo gevoelig is, kan maar een beperkte tijd vooruit. Met een betere thermometer kom je iets verder, maar uiteindelijk wordt ook een heel kleine meetfout groot.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "- De eerste twee minuten werk je alleen",
+        "uitleg": "The same slide says \"Opdracht 2 doe je met z'n tweeën\", and opdracht 2 is the first task in both routes, so students cannot tell whether to start alone or in pairs. The speaker note reads it as \"zonder hulp\".",
+        "voorstel": "- De eerste twee minuten vraag je geen hulp"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 17 says both \"De eerste twee minuten werk je alleen\" and \"Opdracht 2 doe je met z'n tweeën\", and opdracht 2 comes first in both routes. The speaker note shows that \"zonder hulp\" is meant, and the lesson plan has pairs working on opdracht 2 with a swap after three minutes.",
+        "voorstel": "- De eerste twee minuten vraag je nog geen hulp",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Dat doen we op het werkblad.",
+        "uitleg": "The note refers to groei 10% lower (19.9% less), but no worksheet exercise lowers groei by 10%. Opdracht 1 and 4 only raise settings, 3a uses 0.4 to 0.6 on a range basis, and 5 lowers only the maximum (verdieping).",
+        "voorstel": "Schrap de zin \"Dat doen we op het werkblad.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Moment 1, ja; moment 2, D |",
+        "uitleg": "This row is about dividing by the new outcome instead of the basis. Option D of moment 2 (115%) is 230 : 200, which divides by the old value, as the lesson plan itself says (\"nieuw gedeeld door oud\"). Dividing by the new value would give 30 : 230 = 13%, which is not among the options.",
+        "voorstel": "| Moment 1, ja; opdracht 1b: 17,1% in plaats van 20,7% |"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A noemt een bereik dat alle tien uitkomsten omvat, wat niets zegt.",
+        "uitleg": "There are no \"ten outcomes\" anywhere in this lesson, so the teacher cannot tell what is meant. Option A is \"0 tot 1100\".",
+        "voorstel": "Wie A kiest, noemt een veel te breed bereik (vanaf 0), dat niets zegt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Sla slide 11 (de gok voor dag 30) over; de klas ontdekt dag 30 dan in opdracht 2.",
+        "uitleg": "Skipping only slide 11 does not postpone the discovery: slide 12 (\"Na 30 dagen is de vijver vol\") still shows day 30, and controle 4 on slide 13 builds on it.",
+        "voorstel": "Sla slide 11 (de gok voor dag 30) over en ga meteen naar slide 12."
+      },
+      "tweede": null
+    }
+  ]
+}

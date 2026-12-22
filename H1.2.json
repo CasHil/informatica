@@ -1,0 +1,78 @@
+{
+  "les": "H1.2",
+  "map": "lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/SleutelTest.vue",
+        "citaat": "const zichtbaar = computed(() => props.kolommen.map((k) => { const e = eerste(k); return e === -1 || e <= i.value }))",
+        "uitleg": "At click 0 slide 4 shows an empty table. The first step that tests each column is naam 1, geboortejaar 2, woonplaats 3 and lid_id 4. All are greater than 0, so all four columns are hidden. The class is asked 'Welke Sam is dit? Voorspel: wat lukt er?' without any data on screen, and verkennen.json describes this step as 'Een tabel met zes leden [...] Er staan meerdere leden Sam in.' At clicks 1 and 2 the columns not yet tested are also missing.",
+        "voorstel": "Hide only the columns that must appear later (here lid_id), for example through a prop such as `later: ['lid_id']`, so that naam, geboortejaar and woonplaats are visible from click 0."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I reproduced the visibility logic in Python: click 0 shows no columns, clicks 1 to 3 add naam, geboortejaar and woonplaats one at a time, and lid_id appears at click 4. So the class is asked to predict with an empty table, although the notes and verkennen.json expect the six members to be visible with only lid_id hidden.",
+        "voorstel": "In components/SleutelTest.vue: vervang de regel met defineProps door `const props = defineProps<{ kolommen: string[]; rijen: (string | number)[][]; stappen: Stap[]; later?: string[] }>()` en de regel met `zichtbaar` door `const zichtbaar = computed(() => props.kolommen.map(k => !props.later?.includes(k) || eerste(k) <= i.value))`. Zet in slides.md op slide 4: `<SleutelTest :kolommen=\"kolommen\" :rijen=\"rijen\" :stappen=\"stappen\" :later=\"['lid_id']\" />`, en pas in het commentaar bovenin het component de regel over verborgen kolommen aan: \"Kolommen in `later` blijven verborgen tot de eerste stap die ze test.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 4: ik spreek de afspraak uit. De lijn tussen kaders komt pas op de volgende slide.",
+        "uitleg": "Slide 8 has `clicks: 3`, so there is no click 4, and the notes are one click off. With attrVanaf: 1 and sleutelVanaf: 2, the box with its name is shown at click 0, the attributes at click 1, the underline at click 2 and the closing sentence at click 3. The notes place these at clicks 1, 2, 3 and 4, so a teacher following them will talk about something that is not yet, or already, on screen.",
+        "voorstel": "Renumber the notes of slide 8 from 'Klik 1, 2, 3, 4' to 'Klik 0, 1, 2, 3'."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Slide 8 has `clicks: 3` and four `zeg` sentences (clicks 0 to 3), with attributes at click 1 and the underline at click 2. The notes number these steps 1 to 4, so they are one click off and mention a click 4 that does not exist.",
+        "voorstel": "Klik 0: \"Entiteit Lid, een kader. De naam staat in enkelvoud: Lid, niet Leden. Het kader is het soort.\"\nKlik 1: \"De attributen uit het verhaal: naam, geboortejaar. Ze staan onder elkaar.\"\nKlik 2: \"De sleutel onderstreep ik. Ik verzin lid_id, want Sam komt drie keer voor.\"\nKlik 3: ik spreek de afspraak uit. De lijn tussen kaders komt pas op de volgende slide.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De tabel met zes leden staat op het werkblad: lid, naam, geboortejaar, woonplaats.",
+        "uitleg": "The table in werkblad.md, opdracht 1, has only the columns naam, geboortejaar and woonplaats. There is no column 'lid', and a numbering column would give away the answer to 1d.",
+        "voorstel": "De tabel met zes leden staat op het werkblad: naam, geboortejaar, woonplaats."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Teken dit zelf: twee kaders met sleutel en attributen, een lijn met een werkwoord en de getallen.",
+        "uitleg": "The story in 2c ('Een film draait meerdere keren. Een vertoning is van één film.') names no attributes, and neither does slide 13. The answer key expects Film (titel) and Vertoning (tijd), so students may get stuck on what to put in the boxes.",
+        "voorstel": "Een film draait meerdere keren. Een vertoning is van één film. Van een film bewaart de bioscoop de titel, van een vertoning de tijd. Teken dit zelf: twee kaders met sleutel en attributen, een lijn met een werkwoord en de getallen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"vraag\": \"Lees de lijn in twee zinnen, van links naar rechts.\"",
+        "uitleg": "Only the first sentence of the answer reads left to right ('Een lid speelt in één team'). The second, 'Een team heeft veel leden', starts at the right-hand box and reads right to left. The speaker notes of slide 9 (klik 4) say the same 'van links naar rechts'.",
+        "voorstel": "Lees de lijn in twee zinnen: eerst van links naar rechts, dan van rechts naar links."
+      },
+      "tweede": null
+    }
+  ]
+}

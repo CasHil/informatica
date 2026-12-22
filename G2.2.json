@@ -1,0 +1,78 @@
+{
+  "les": "G2.2",
+  "map": "lessen/G-algoritmiek/G2-berekenbaarheid/G2.2-een-turingmachine-programmeren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "**f.** Sam test plus één met 1011, 1001, 1101, 11 en 10. Alles klopt.",
+        "uitleg": "11 consists only of ones, which the worksheet itself defines as a randgeval. On 11 the carry runs out of the number and uses `q1 _ 1 ← stop` (result 100). So the answer key is wrong when it says \"Sam testte alleen gewone gevallen. Niet getest: alleen enen\". A student who correctly sees that only-ones was tested, and names just 0 and the empty band, would be marked wrong.",
+        "voorstel": "Sam test plus één met 1011, 1001, 1101, 110 en 10. (De antwoordsleutel klopt dan ongewijzigd.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "A simulation shows that 11 becomes 100 and uses rule 6 (`q1 _ 1 ← stop`), and the worksheet itself defines 'alleen enen' as a randgeval. So the key's claim that Sam tested only ordinary cases is wrong, and a student who names only 0 and the empty band would be marked wrong. With 110 instead of 11 (result 111, rule 6 unused) the key is correct.",
+        "voorstel": "**f.** Sam test plus één met 1011, 1001, 1101, 110 en 10. Alles klopt. \"Dan is mijn machine af\", zegt Sam. Welke twee soorten invoer heeft Sam niet getest? Geef van elke soort een voorbeeld.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "1. Jij doet (2 minuten): typ `even 0 0 → even` en `even 1 1 → oneven` in de simulator.",
+        "uitleg": "The teacher has to type four rules with → or ← live on slide 13, and students do the same on the explorer page, but these arrows are not on a normal keyboard. The component also accepts `>`/`<` and `R`/`L`, but only its source comment says so. The error message only mentions \"→ of ←\", so the teacher or students can get stuck.",
+        "voorstel": "Zet in lesplan, dianotities van slide 13 en de intro in verkennen.json: 'Voor → typ je > (of R), voor ← typ je < (of L).'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The `richting` function in Turingmachine.vue accepts `>`, `<`, `R` and `L` (running the same mapping on 1011 gives 1100), but only a source comment says so, and the error message mentions only → and ←. The lesplan, slide notes and explorer intro ask people to type rules without saying how; copying an arrow from the two prefilled rules is the only visible workaround.",
+        "voorstel": "Voeg toe in het lesplan (slide 13), de dianotities van slide 13 en de intro in verkennen.json: \"Staat → of ← niet op je toetsenbord? Typ dan > of R voor →, en < of L voor ←.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- B (1111): de leerling plakt een 1 erachter als tekst.",
+        "uitleg": "Appending a 1 to 1011 as text gives 10111, not 1111. Option 1111 comes from changing the 0 into a 1 (11 + 4 = 15). The speaker note on slide 2 (\"Wie B kiest, zet er gewoon een 1 bij\") has the same wrong diagnosis.",
+        "voorstel": "B (1111): de leerling maakt van de 0 een 1 en laat de rest staan, zonder overdracht (dat is plus vier). Pas ook de notitie bij slide 2 aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie B kiest, telt de nullen mee of kijkt alleen naar het laatste cijfer (dat is een 1).",
+        "uitleg": "Counting the zeros too cannot lead to B (N): 1001 has four digits, which is even, so it still gives E. The answer key for opdracht 2 also lists \"de nullen meetellen\" as a common error, but it gives the right answer for 1001, and 111 has no zeros.",
+        "voorstel": "Wie B kiest, kijkt alleen naar het laatste cijfer (dat is een 1). Schrap in antwoorden.md ook \"of de nullen meetellen\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Er is geen regel voor de toestand en het symbool onder de kop. Dan stopt de machine zonder antwoord.",
+        "uitleg": "The lesson explicitly separates stopping from getting stuck. The slide 12 notes say \"Dat is een fout in het ontwerp, geen stoppen\", and the answer key counts \"de machine stopt\" as confusing stoppen with vastlopen. This glossary entry says a stuck machine stops.",
+        "voorstel": "Er is geen regel voor de toestand en het symbool onder de kop. Dan loopt de machine vast: hij kan niet verder en komt niet in `stop`."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "les": "N1.2",
+  "map": "lessen/N-security/N1-risicoanalyse/N1.2-vertrouwelijk-kloppend-beschikbaar",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, rekent 0,1% van 8,76 uur in plaats van van 8760 uur.",
+        "uitleg": "The diagnosis of wrong option A (0,9 uur) is wrong: 0,1% of 8,76 hours is 0,00876 hours, not 0,9. You get 0,9 by taking 0,01% of 8760 hours (0,876), so one factor of ten too small. lesplan.md repeats the error: \"Moment 4, A (0,9 uur): 0,1% van 8,76 in plaats van 8760.\" The teacher would give the student the wrong feedback.",
+        "voorstel": "Wie A kiest, neemt 0,01% in plaats van 0,1% (8760 × 0,0001 = 0,876 uur): een factor tien te klein. Pas ook in lesplan.md aan: \"Moment 4, A (0,9 uur): 0,01% in plaats van 0,1%.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the numbers gives 0.1% of 8.76 = 0.00876 hours, not 0.9, while 0.01% of 8760 = 0.876 hours, which rounds to 0.9. The same wrong diagnosis appears in the slides.md note for check 4 and in lesplan.md under \"Moment 4\", so the teacher would give the wrong feedback.",
+        "voorstel": "slides.md: \"Wie A kiest, neemt 0,01% in plaats van 0,1% van 8760 uur (0,876 uur) en zit er een factor tien naast.\" lesplan.md: \"Moment 4, A (0,9 uur): 0,01% van 8760 in plaats van 0,1%, een factor tien te klein.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "bij de weer-app valt alles laag uit",
+        "uitleg": "This cannot happen: exactly 10 points must be divided per system (\"per systeem precies 10 punten\"). If geheim gets 0, kloppend and bereikbaar add up to 10, so at least one gets 5 or more. The answer key gives 0-3-7 (or 0-4-6). The same sentence is in lesplan.md under \"Slide 4, 3 minuten\".",
+        "voorstel": "bij de weer-app krijgt geheim bijna niets (in slides.md en lesplan.md)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Exactly 10 points must be divided per system, so if geheim gets about 0 for the weather app, kloppend or bereikbaar must get at least 5; not everything can be low. The answer key itself gives 0-3-7 or 0-4-6, and the sentence appears in both the slides.md note for slide 4 and lesplan.md.",
+        "voorstel": "slides.md: \"bij de weer-app krijgt geheim bijna niets en gaan de punten naar kloppend en bereikbaar\". lesplan.md: \"bij de weer-app krijgt geheim bijna niets\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Dat kost ook tien keer meer moeite en geld.",
+        "uitleg": "There is no rule that each extra nine costs ten times as much. Only the allowed downtime shrinks by a factor of ten; the cost depends on the system. The worksheet only says \"Een extra negen in het percentage kost veel geld.\" As scripted, students would learn the factor of ten in cost as fact.",
+        "voorstel": "Elke extra negen maakt de uitval tien keer kleiner. Dat kost ook veel meer moeite en geld."
+      },
+      "tweede": null
+    }
+  ]
+}

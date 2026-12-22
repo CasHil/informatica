@@ -1,0 +1,94 @@
+{
+  "les": "L1.2",
+  "map": "lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Elke regel van het pakketje is de kop van één laag",
+        "uitleg": "Check 1a expects 'nee' to 'Is regel 4, GET /over.html, een kop?', but the lesson also says the opposite. The note says every line is the kop of a layer, the slide says 'Elke laag heeft zijn eigen kop' (with four layers), and lesplan.md says 'Elke regel hoort bij één laag en heet de kop van die laag'. The table on slide 8 also has a column 'De kop bevat' with 'Het bericht zelf' for Toepassing. A student who reasons that line 4 belongs to toepassing, so it is its kop, answers 'ja' and is marked wrong.",
+        "voorstel": "Vervang controle 1a in slides.md en lesplan.md door bijvoorbeeld 'Leest router-thuis regel 4, ja of nee?' (goed: nee), en haal de bewering weg dat het bericht geen kop is (ook 'Geen voorbeeld: Het bericht zelf' bij Kop in lesplan.md)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The slide 6 note says every line is the kop of a layer and then calls line 4 'het bericht zelf (toepassing)', and lesplan.md also says every line is called the kop of its layer. Check 1a then marks 'ja' as wrong, and nothing nearby explains why the toepassing line is not a kop, although slide 8 lists 'Het bericht zelf' under 'De kop bevat'.",
+        "voorstel": "Controle 1a (slides.md en lesplan.md): \"Leest router-thuis regel 4, GET /over.html? (ja of nee)\" Goed: nee. Bij ja: \"denkt dat een router het bericht opent\". Onder de 80%: \"Zeg: een router leest alleen de regels die hij nodig heeft om door te sturen, regel 1 en 2.\" Slidenotitie en lesplan bij slide 6: \"Regel 1, 2 en 3 zijn de koppen van verbinding, internet en transport. Regel 4 is van de laag toepassing: daar zit het bericht zelf.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Noem de vier lagen, van buiten naar binnen",
+        "uitleg": "The exit-ticket question asks only for the four layers. antwoorden.md ('Goed is de volgorde en minstens twee protocollen') and lesplan.md ('met minstens twee protocollen') also require protocols. A student who answers exactly what is asked would be counted as wrong.",
+        "voorstel": "1. Noem de vier lagen, van buiten naar binnen, met bij elke laag een protocol"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket on slide 17 and in lesplan.md asks only for the four layers in order. Both the answer key and the lesplan also require at least two protocols (learning goal 1 asks for a protocol per layer), so a student who answers exactly what is asked is counted as wrong.",
+        "voorstel": "1. Noem de vier lagen, van buiten naar binnen, met bij elke laag een protocol",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "for i in range(1, len(route) - 1):",
+        "uitleg": "Worksheet 5f says 'Print bij elke sprong de kop verbinding en het adres aan'. The route has three hops, but the model code prints only inside the loop (i = 1 and 2), giving two lines. The first hop, laptop-Sam naar router-thuis, is made by inpakken but never printed. A correct solution with three lines does not match the key.",
+        "voorstel": "Zet vóór de lus `print(pak[\"van\"], \"naar\", pak[\"naar\"], pak[\"inhoud\"][\"aan\"])` en voeg als eerste uitvoerregel toe: `laptop-Sam naar router-thuis 198.51.100.7`."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the model code prints only two lines (router-thuis to router-aanbieder, and router-aanbieder to server). Worksheet 5f asks to print at every hop, the route has three, and opdracht 2 counts laptop to router-thuis as hop 1, so a correct three-line solution does not match the key.",
+        "voorstel": "Zet vóór de lus: `print(pak[\"van\"], \"naar\", pak[\"naar\"], pak[\"inhoud\"][\"aan\"])`. Voeg als eerste uitvoerregel toe: `laptop-Sam naar router-thuis 198.51.100.7`. Vervang de zin onder de uitvoer door: \"De eerste sprong (laptop-Sam naar router-thuis) maakt `inpakken` al; die print je vóór de lus, en daarom begint de lus bij 1.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Hoe vaak is er een nieuwe kop verbinding gemaakt? ........",
+        "uitleg": "The lesson uses 'nieuw' for the header a router puts in place of the previous one. In Reis.vue the laptop's first header is not labelled 'nieuw'; only the router steps are. A student can therefore reasonably answer 3 (three routers), which the answer key lists as a mistake; the key's 4 also counts the laptop's first header.",
+        "voorstel": "**b.** Hoeveel keer wordt er tijdens de hele reis een kop verbinding gemaakt? Tel ook de eerste, op de laptop van Noor, mee. ........"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "The key's answer of 4 is right and matches the four rows of the table, and counting only the three routers is a deliberately listed mistake. The word 'nieuwe' is still slightly ambiguous, because the lesson's animation labels only the routers' replacement headers 'nieuw', so a student may read it as 'how often was it replaced'.",
+        "voorstel": "**b.** Hoeveel apparaten maken tijdens deze reis een kop verbinding? ........",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 18, 1 minuut.** Vooruitblik",
+        "uitleg": "The lesson lasts 50 minutes and the closing starts at 0:46. Slide 17 takes 4 minutes (the slides.md note says 0:46 tot 0:50) and slide 18 takes another minute, which makes 51 minutes. The slide 18 note puts it at 0:49, which overlaps the exit ticket.",
+        "voorstel": "Slide 17, 3 minuten (0:46 tot 0:49), en slide 18, 1 minuut (0:49 tot 0:50); pas ook de tijd in de notitie van slide 17 aan."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "les": "UX1.2",
+  "map": "lessen/UX-user-experience/UX1-effecten/UX1.2-denken-doen-voelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"kern\": \"Een ontwerpkeuze zet een keten van effecten in gang: eerst denken, dan voelen, dan doen. Alleen wat je doet, kun je zien.\"",
+        "uitleg": "This states a fixed order as a general rule, so students would learn that effects always run think, then feel, then do. The rest of the lesson says otherwise. The slide 10 notes say \"bij iemand anders is de volgorde of de uitkomst anders\", and the answer key accepts \"een andere volgorde of een kortere keten\". Even the example chain shown here ends with a fourth step, voelen.",
+        "voorstel": "Een ontwerpkeuze kan een keten van effecten in gang zetten, bijvoorbeeld denken, dan voelen, dan doen. De volgorde kan per persoon anders zijn. Alleen wat je doet, kun je zien."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The \"kern\" in verkennen.json states the order think, feel, do as a general rule, while the same example has a fourth step (voelen). The slide 10 notes and answer 4a allow other orders, and the \"kan\" in the intro does not carry over to this summary.",
+        "voorstel": "Een ontwerpkeuze kan een keten van effecten in gang zetten, bijvoorbeeld eerst denken, dan voelen, dan doen en dan weer voelen. De volgorde kan per persoon anders zijn. Alleen wat je doet, kun je zien.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "- Gebeurt het in je hoofd? Dan denken",
+        "uitleg": "Feelings also happen in your head; verkennen.json says \"Denken en voelen zitten in het hoofd en zie je niet\". A student who applies this test to \"Ik ben trots\" or \"Ik ben ongerust\" would answer denken before reaching the third question. The worksheet and lesson plan use the correct criterion: \"Merk, snap of onthoud je iets?\"",
+        "voorstel": "- Merk, snap of onthoud je iets? Dan denken"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On slide 8, \"Gebeurt het in je hoofd?\" comes before the feeling question, and feelings also happen in your head; verkennen.json itself says \"Denken en voelen zitten in het hoofd\". The worksheet uses a test that does separate them; adding \"besluit\" also covers the lesson's example \"Ik besluit te blijven\".",
+        "voorstel": "- Merk, snap, onthoud of besluit je iets? Dan denken",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Laat de klas bij de eerste drie de groep voorspellen en ga daarna sneller.",
+        "uitleg": "For the first three cards the columns are only \"Groep 1/2/3\", without names. The three cards go to group 3 (schrik), group 2 (open) and group 1 (zie), so each one is the first card of its group. Students cannot know which number is meant and can only guess. verkennen.json asks the same unsolvable question for the first card (\"In welke groep hoort hij?\", answer: groep 3).",
+        "voorstel": "Toon de eerste drie kaarten als start van de drie groepen en laat de klas vanaf kaart 4 voorspellen bij welke eerdere reactie de nieuwe hoort (pas ook de notitie bij slide 5 en de eerste vraag in verkennen.json aan)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "In EffectKaarten.vue the first three cards go to the empty, unnamed groups 3, 2 and 1, so students can only guess the number for cards 1 and 2; card 3 can be inferred by elimination if they see it is a new kind. verkennen.json has the same problem in its first question, which expects \"groep 3\".",
+        "voorstel": "Notitie slide 5: \"Bij de eerste drie kaarten vraag ik niet naar het groepsnummer, maar: 'Waar gaat deze reactie over? Past hij bij een eerdere kaart of begint er een nieuwe groep?' Vanaf kaart 4 voorspelt de klas de groep.\" Lesplan slide 5: \"Vraag bij de eerste drie waar de reactie over gaat; laat vanaf kaart 4 de groep voorspellen.\" verkennen.json, eerste vraag: \"De eerste kaart is: Ik schrik even. Waar gaat deze reactie over: iets wat Noor denkt, doet of voelt?\" met antwoord: \"Iets wat Noor voelt. Na de volgende klik zie je dat de kaart in groep 3 staat.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Je reeks van 12 dagen is bijna weg!",
+        "uitleg": "The lesson plan says slide 3 shows \"Je reeks van 12 dagen is bijna weg! Nog 2 uur.\", but the slide leaves out \"Nog 2 uur\". Students write their reactions to this slide, while slide 5 includes the reaction \"Ik zie dat er 2 uur bij staat\".",
+        "voorstel": "# Je reeks van 12 dagen is bijna weg! Nog 2 uur."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Klaar? Begin aan opdracht 5",
+        "uitleg": "The lesson plan says vwo does \"opdracht 5 en 6 thuis\". The slide, its notes and the worksheet only mark opdracht 5 as homework, so vwo students are never told that opdracht 6 is homework too.",
+        "voorstel": "- Klaar? Begin aan opdracht 5 (huiswerk; vwo maakt thuis ook opdracht 6)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "les": "Q1.4",
+  "map": "lessen/Q-maatschappij/Q1-impact/Q1.4-voorspellen-over-tien-jaar",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is \"mensen bestellen vaker online\".",
+        "uitleg": "The same drone chain is classified differently elsewhere. Opdracht 3 in this answer key has \"Eerste gevolg: pakjes komen veel sneller\" and \"Vervolggevolg 1: mensen bestellen vaker online\". The lesson's definition (a vervolggevolg arises because people do something with the first consequence) also makes ordering online a vervolggevolg. The speaker note of slide 8 in slides.md repeats the error, so students learn two different classifications.",
+        "voorstel": "Het eerste gevolg is \"pakjes komen binnen tien minuten\"; \"mensen bestellen vaker online\" en \"winkelstraten krijgen minder klanten\" zijn vervolggevolgen. (Ook aanpassen in de notitie bij slide 8.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 8's note and the answer key call \"mensen bestellen vaker online\" the first consequence, but opdracht 3 (A) in the same key calls it vervolggevolg 1, after \"pakjes komen veel sneller\". The lesson's definition (people start doing something with the first consequence) and check 1b support the opdracht 3 version; answer A to the quiz stays correct.",
+        "voorstel": "In antwoorden.md: \"Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is 'pakjes komen veel sneller'; 'mensen bestellen vaker online' en 'winkelstraten krijgen minder klanten' zijn vervolggevolgen.\" In de notitie bij slide 8: \"Goed: A. Het eerste gevolg is dat pakjes veel sneller komen. Dat mensen vaker online bestellen is al een vervolggevolg, en minder klanten in winkelstraten volgt daar weer uit.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Labels: zeker, mogelijk, waarschijnlijk (in deze volgorde).",
+        "uitleg": "In this order the shop/school rules (the third consequence in the exit-ticket example) get \"waarschijnlijk\". The lesson plan labels the same consequence differently: \"Winkels vragen om de bril af te doen\" (mogelijk), and the note on slide 16 does too. Also, \"in deze volgorde\" suggests that other well-argued labels are wrong, so a correct answer could be marked wrong.",
+        "voorstel": "Labels bijvoorbeeld: filmen zeker, anders gedragen mogelijk, regels mogelijk; elk label dat bij de redenering en aanname past is goed."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The answer key's order gives the shop rules \"waarschijnlijk\", while lesplan.md and the slide 16 note label shops asking people to take the glasses off \"mogelijk\". \"In deze volgorde\" also reads as one fixed answer, although the grading rule below it accepts any label that fits the reasoning.",
+        "voorstel": "2. (T1) Doel 2. Labels, bijvoorbeeld: filmen zeker, anders gedragen mogelijk, regels mogelijk. Een ander label is ook goed als het bij de redenering en de aanname past. Veelgemaakte fout: alles \"zeker\" noemen, of een label zonder aanname.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "C of D: aanname en signaal komen pas straks.",
+        "uitleg": "This is the feedback for check 1 (slide 8), but options C and D there are \"Een winnaar\" and \"Een verliezer\", not an assumption or a signal. The slide note says: \"Wie C of D kiest, haalt een andere vraag erbij: een winnaar of verliezer is een persoon, geen gevolg.\" A teacher following the lesson plan would respond to the wrong mistake.",
+        "voorstel": "C of D: een winnaar of verliezer is een persoon, geen gevolg; wijs terug naar de keten van de auto."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "On slide 8, options C and D are \"Een winnaar\" and \"Een verliezer\", but lesplan.md explains them as being about the assumption and the signal. The slide note gives the correct feedback.",
+        "voorstel": "C of D: een winnaar of verliezer is een persoon, geen gevolg. Wijs terug naar de keten van de auto.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klaar? Dan maak je opdracht 5. Ik kijk mee.",
+        "uitleg": "The worksheet tells havo students for opdracht 4: \"Havo: maak deze opdracht als je klaar bent\", and the lesson plan table lists opdracht 4 as \"extra\" for havo. The slide sends everyone who is finished to opdracht 5 instead. Opdracht 5 is homework that requires interviewing someone at least twenty years older, which students cannot do in class.",
+        "voorstel": "Klaar? Havo: maak opdracht 4. Vwo: maak opdracht 2. (Ook in de notities en in lesplan.md aanpassen.)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 and lesplan.md send students who finish to opdracht 5, a homework interview with someone at least twenty years older, which they cannot do with classmates in class. The worksheet instead tells havo students to do opdracht 4 when finished, and vwo still has opdracht 2 open as homework.",
+        "voorstel": "Op slide 15: \"Klaar? Havo: maak opdracht 4. Vwo: maak opdracht 2. Ik kijk mee.\" In lesplan.md bij Zelfstandig werken: \"Klaar? Havo opdracht 4, vwo opdracht 2.\" Bij Differentiatie: \"Sneller klaar: havo opdracht 4, vwo opdracht 2.\" Pas ook de notitie bij slide 15 aan (\"klaar (havo opdracht 4, vwo opdracht 2)\").",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Goed: eerste gevolg, daarna minstens twee vervolggevolgen, elk met zeker, waarschijnlijk of mogelijk, en een signaal met getal, plek of moment.",
+        "uitleg": "This marking criterion accepts a signal with only one of number, place or moment. The answer key requires all of them: \"een getal of gebeurtenis, een plek en een moment\", and the lesson plan and worksheet say the same.",
+        "voorstel": "... en een signaal met een getal of gebeurtenis, een plek en een moment. (Ook verderop in dezelfde notitie \"plek of moment\" aanpassen.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "'Het aantal bezorgde pakjes per jaar']\" :goed=\"3\"",
+        "uitleg": "The correct option has no place, although the lesson says a signal needs a number or event, a place and a moment (slide 12 note, worksheet). The lesson plan's own example includes the place: \"Het aantal bezorgde pakjes per jaar in de gemeente\".",
+        "voorstel": "Het aantal bezorgde pakjes per jaar in de gemeente"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Signaal: het gemiddeld aantal uren huiswerk dat leerlingen in de schoolenquête noemen.",
+        "uitleg": "This model signal has no moment (and no time unit for the hours), so it fails the lesson's own requirement of a number or event, a place and a moment.",
+        "voorstel": "Signaal: het gemiddelde aantal uren huiswerk per week dat leerlingen van onze school over een jaar in de schoolenquête noemen, vergeleken met nu."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Welk gevolg van de eerste kolom komt uit \\\"Bussen rijden zonder chauffeur\\\"?",
+        "uitleg": "The first column of the component is \"Techniek\" and contains only \"Bussen rijden zonder chauffeur\" itself. The model answer lists the items in the middle column, \"Eerste gevolg\".",
+        "voorstel": "Welke gevolgen in de kolom Eerste gevolg komen direct uit \"Bussen rijden zonder chauffeur\"?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Sla op slide 3 de tweede schrijfvraag over en doe slide 4 mondeling",
+        "uitleg": "Slide 4 asks \"Kon je het tweede gevolg zonder het eerste bedenken?\". If the second writing question on slide 3 is skipped, students have no second consequence, so they cannot answer it.",
+        "voorstel": "Doe de tweede schrijfvraag op slide 3 mondeling met twee of drie leerlingen en sla slide 4 over."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 1. Zet de keten in je schrift.",
+        "uitleg": "The note on the same slide says pairs fill in the chain \"op werkblad opdracht 1\", and the worksheet has a table for it. Students don't know whether to write in their notebook or on the worksheet.",
+        "voorstel": "Opdracht 1. Vul de keten in op je werkblad."
+      },
+      "tweede": null
+    }
+  ]
+}

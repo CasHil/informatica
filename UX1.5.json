@@ -1,0 +1,121 @@
+{
+  "les": "UX1.5",
+  "map": "lessen/UX-user-experience/UX1-effecten/UX1.5-een-bestaande-app-ontleden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Iets wat de ontwerper bewust zo maakt, zoals een knop, een tekst of een volgorde.\"",
+        "uitleg": "This definition (given twice, for dia 4 and dia 9) requires the designer to act consciously. Controle 1 on slide 6 marks \"Alleen als de ontwerper het wist\" as wrong, and the lesson plan says \"of iets een keuze is, hangt niet af van wat de ontwerper bedoelde\". A student who learns this definition will pick the wrong option. It also leaves out omissions, which are the key new idea of the lesson.",
+        "voorstel": "Iets op het scherm, of juist niet, dat een ontwerper heeft besloten, zoals een knop, een tekst, een volgorde of iets weglaten."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "verkennen.json says twice that a design choice is something the designer makes \"bewust\", while slide 6 marks \"Alleen als de ontwerper het wist\" as wrong and lesplan.md says it does not depend on what the designer intended. The definition also names only visible things, although the dia 4 intro beside it says omissions count too.",
+        "voorstel": "Iets aan het scherm dat de ontwerper ook anders had kunnen maken, zoals een knop, een tekst of een volgorde. Ook iets weglaten is een keuze, of de ontwerper daar nu bewust over nadacht of niet.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "{ naam: 'Effect', tekst: 'Ik verwacht dat je door de teller langer blijft kijken.', soort: 'voelen' },",
+        "uitleg": "\"Langer blijven kijken\" is behaviour, so by the lesson's own definition it is \"doen\" (\"wat je tikt of nalaat\"), not \"voelen\". Slides 9 and 10 classify continued watching as \"doen\". verkennen.json (dia 12) repeats the error: \"Het gaat over wat je voelt.\" Students would learn to classify effects wrongly.",
+        "voorstel": "Zet op de dia: 'Ik verwacht dat je door de teller nieuwsgierig wordt en daardoor langer blijft kijken.' met soort 'voelen en doen', en pas de zin in verkennen.json aan: 'Het gaat over wat je voelt en daardoor doet.'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The effect on slide 12, \"langer blijft kijken\", is behaviour, yet it is labelled \"voelen\", and verkennen.json (dia 12) repeats this. Slide 7 notes define doen as what you tap or leave undone, and slides 9 and 10 mark continued watching as doen; the sentence names no feeling at all.",
+        "voorstel": "Slide 12, rij Effect: tekst 'Ik verwacht dat je door de teller nieuwsgierig wordt en daardoor langer blijft kijken.', soort 'voelen en doen'. verkennen.json, onderschrift: 'Effect: ik verwacht dat je door de teller nieuwsgierig wordt en daardoor langer blijft kijken. Het staat er als verwachting en niet als feit, want we hebben het niet gemeten. Het gaat over wat je voelt en daardoor doet.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Acht. De meeste mensen vinden de zes die je ziet, maar missen de twee die niet op het scherm staan.\"",
+        "uitleg": "The question asks \"Hoeveel zijn het er echt?\", but the screen has more than eight design choices. The caption \"Kat valt van kast\", the progress bar, the buttons placed on the right and the colours are not in the list. Since the lesson teaches that everything on a screen is a choice, a student who counts ten or more is right but would be told the answer is eight.",
+        "voorstel": "Er worden er acht genummerd, maar er zijn er meer (bijvoorbeeld het onderschrift of de voortgangsbalk). Twee van de acht staan niet op het scherm en die mis je het snelst."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Ontleedscherm.vue also draws a caption, a progress bar, a \"Volgend\" tab and a placement of buttons that are not among the eight numbered choices. Since the lesson teaches that everything on a screen is a choice, a student who counts more than eight is right, but the answer to \"Hoeveel zijn het er echt?\" says eight.",
+        "voorstel": "Vraag: \"Kijk een minuut naar het scherm en schrijf op hoeveel ontwerpkeuzes je telt. Klik dan door tot het eind. Welke had je gemist?\" Antwoord: \"Er krijgen er acht een nummer, maar er zijn er meer, zoals het onderschrift en de voortgangsbalk. Twee van de acht staan niet op het scherm; die mis je snel.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**c.** (I) Voorbeeld: iemand met een blessure. Voor die persoon verandert de reeks in een bron van stress (voelen) en kan het doorlopen lopen schadelijk zijn.",
+        "uitleg": "The exercise asks for a user for whom the same choice has the OPPOSITE effect. The expected effect (3a) is that the streak makes people walk even on a bad day. The injured person in this example still walks, so the effect is the same and only the consequence is harmful. The model answer does not answer the question.",
+        "voorstel": "Voorbeeld: iemand die al eens een lange reeks is kwijtgeraakt. Omdat opnieuw beginnen bij 0 ontmoedigt, stopt hij met de app en loopt hij juist minder (voelen en doen)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 3c asks for a user for whom the same choice has the opposite effect, and the expected effect in 3a is that a streak makes people walk even on a bad day. The injured person in the model answer feels stress and apparently keeps walking, so the behaviour is the same and only its consequence is harmful.",
+        "voorstel": "**c.** (I) Voorbeeld: iemand die ziek is geweest en daardoor zijn lange reeks kwijt is. Omdat hij weer bij 0 moet beginnen, raakt hij ontmoedigd (voelen), daardoor loopt hij juist minder (doen). Een leerling die ook noemt dat \"iedereen anders reageert\", heeft het punt van \"verwacht\" begrepen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Er staat nergens een klok. Welk effect?",
+        "uitleg": "The question does not ask for the first or most direct effect, yet only \"Denken\" is marked correct. The speaker notes admit that B (Doen) \"kan ook gelijk hebben als bijeffect\", because you keep watching. A student with a defensible answer is therefore marked wrong, and the criterion \"Wat gebeurt er eerst?\" only comes afterwards.",
+        "voorstel": "Er staat nergens een klok. Welk effect komt eerst?"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question on slide 11 just asks \"Welk effect?\" and marks only Denken, while its own notes say a student choosing Doen \"kan ook gelijk hebben\" as a side effect. The criterion that decides it (what happens first) is not in the question.",
+        "voorstel": "# Er staat nergens een klok. Welk effect komt het eerst?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| 4b | 13 | \"Wat mensen ervan vinden\": is dat een meetteken? (ja of nee) | Nee (je telt wat ze doen, niet wat ze zeggen) | 3 |",
+        "uitleg": "Asking users is a legitimate measurement, especially for \"voelen\" effects (for example, counting how many users say the streak makes them anxious). The lesson defines a meetteken as anything you can count to check an expectation, so the follow-up \"Kun je dat tellen?\" can correctly be answered with yes. Students would learn that self-report is never a measurement. The same rule is applied in the answer key for exit ticket 3.",
+        "voorstel": "Maak het onderscheid afhankelijk van de verwachting: 'Bij een verwachting over doen tel je wat mensen doen, niet wat ze ervan vinden; bij voelen mag je het ook vragen en de antwoorden tellen.'"
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Self-reported metrics, collected by asking users how they feel, are standard UX measurements (NN/g), and they can be counted, which fits the lesson's own definition of a meetteken. Rejecting opinions for a behaviour expectation such as watch time is right, but the general rule \"not what they say\" is wrong, especially for voelen effects.",
+        "voorstel": "Controle 4b: \"Je verwacht dat mensen langer kijken. Is 'wat mensen ervan vinden' dan een goed meetteken? (ja of nee)\" Goed: nee, bij een verwachting over doen tel je wat mensen doen. Voeg toe: \"Bij een verwachting over voelen mag je het wel vragen en de antwoorden tellen.\" Pas de tabel Misconcepties, de notities bij slide 13 en antwoord 3 van het exit-ticket in antwoorden.md hierop aan.",
+        "bron": "https://www.nngroup.com/articles/quant-ux-glossary/",
+        "bewijs": "bron"
+      }
+    }
+  ]
+}

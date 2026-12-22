@@ -1,0 +1,157 @@
+{
+  "les": "G3.1",
+  "map": "lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, zegt \"b en niet m\": dat is de situatie die de eis verbiedt, niet de eis zelf.",
+        "uitleg": "The requirement is b → ¬m, which is false only when b is true and m is true. So the forbidden situation is b ∧ m. Option A (b ∧ ¬m: amount too high and refused) is allowed and is in fact the desired behaviour. lesplan.md repeats the error: \"Controle 3: A schrijft de verboden situatie op\".",
+        "voorstel": "Wie A kiest, zegt \"b en niet m\": dat beschrijft één situatie die mag (bedrag te groot en geweigerd), niet de eis. De verboden situatie is b ∧ m. Pas ook in lesplan.md de zin over A bij controle 3 aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running the table shows b → ¬m is false only for b and m both true; in the row b true, m false (option A) the requirement holds. So A is not the forbidden situation, and lesplan.md (\"A schrijft de verboden situatie op\") repeats the error.",
+        "voorstel": "slides.md: Wie A kiest, zegt \"b en niet m\": dat is een situatie die juist mag (bedrag te groot en niet opgenomen), niet de eis zelf. De eis verbiedt b én m.\nlesplan.md: Controle 3: A beschrijft een toegestane situatie (b en niet m) in plaats van de eis, B draait de belofte om (¬b → m), C draait p en q om.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "en laat ik de leerlingen b en ¬m noemen.",
+        "uitleg": "This answers \"Wanneer is de eis geschonden?\". b → ¬m is violated when b and m are both true, not b and ¬m. lesplan.md, controle 3, correctly says \"wanneer is de eis geschonden? (b en m)\".",
+        "voorstel": "en laat ik de leerlingen b en m noemen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The note answers \"Wanneer is de eis geschonden?\" with b and ¬m, but the computed table shows b → ¬m is false only when b and m are both true. lesplan.md, controle 3, correctly says \"b en m\".",
+        "voorstel": "Heeft minder dan 80% het goed, dan vraag ik \"Wanneer is de eis geschonden?\" en laat ik de leerlingen b en m noemen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Nieuw geval voor de volgende slide: een andere functie, `return not geblokkeerd`. Welke invoer schendt dezelfde eis?",
+        "uitleg": "On slide 16 the requirement is g → ¬m. `return not geblokkeerd` always satisfies it: if g is true the function returns False. So no input violates \"dezelfde eis\". Slide 18 actually uses a different requirement, b → ¬m (amount larger than balance). lesplan.md, stap 3, has the same question and links it to controle 4.",
+        "voorstel": "Nieuw geval voor slide 18: een andere functie, `return not geblokkeerd`. Welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)? Pas ook lesplan.md (stap 3) aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "\"Dezelfde eis\" on slide 16 (and in lesplan.md, stap 3) is g → ¬m, and `return not geblokkeerd` never violates it: a test over many inputs found no counterexample. The intended question, on slide 18, uses a different requirement, b → ¬m.",
+        "voorstel": "slides.md (dia 16): Nieuw geval voor dia 18: een andere functie, `return not geblokkeerd`. Welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?\nlesplan.md (stap 3): \"Eén andere functie, `return not geblokkeerd`: welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?\" (dat is controle 4 op slide 18).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "(p ∧ ¬q is juist het omgekeerde van p → q.)",
+        "uitleg": "p ∧ ¬q (O, W, O, O) is the negation of p → q (W, O, W, W), not its converse. In this lesson \"het omgekeerde\" means q → p (opdracht 4e, misconception table), so this mixes up negation and converse. lesplan.md (Uitkomsten, opdracht 2) says the same.",
+        "voorstel": "(p ∧ ¬q is juist de ontkenning van p → q.) Pas ook lesplan.md aan."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "p ∧ ¬q gives O, W, O, O, exactly the negation of p → q (W, O, W, W), while the converse q → p gives W, W, O, W. The lesson uses \"omgekeerde\" for q → p, and lesplan.md (Uitkomsten, opdracht 2) has the same wording.",
+        "voorstel": "antwoorden.md: (p ∧ ¬q is juist de ontkenning van p → q: waar precies als p → q onwaar is.)\nlesplan.md: b: ¬p ∨ q en p → q zijn gelijk; p ∧ ¬q is juist de ontkenning van p → q.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Ik vraag: \"Mag de lift rijden als de deur dicht is?\" Dat zegt de zin niet, alleen \"niet als de deur open is\".",
+        "uitleg": "\"De lift rijdt alleen als de deur dicht is\" does allow the lift to move when the door is closed, so the answer to \"Mag ...?\" is yes. What the sentence does not say, and what d → r wrongly claims, is that the lift must move then. lesplan.md (misconception table, Herstellen) has the same question.",
+        "voorstel": "Ik vraag: \"Moet de lift rijden als de deur dicht is?\" Nee, dat zegt de zin niet, alleen \"niet als de deur open is\". Pas ook lesplan.md aan."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "r → d does not forbid moving when the door is closed, so the natural answer to \"Mag de lift rijden als de deur dicht is?\" is yes, which clashes with \"Dat zegt de zin niet\". The point against d → r is that the lift does not have to move then; lesplan.md (misconception table, Herstellen) has the same question.",
+        "voorstel": "slides.md: Ik vraag: \"Moet de lift rijden als de deur dicht is?\" Nee, dat zegt de zin niet, alleen \"niet rijden als de deur niet dicht is\".\nlesplan.md: \"Moet de lift rijden als de deur dicht is? Dat zegt de zin niet.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Een lift is overbelast, en je belooft: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij.",
+        "uitleg": "The case first states that the lift is overloaded and then that it is empty. Students cannot tell whether p is true or false, while the intended answer depends on p being false. The speaker notes of slide 12 contain the same wording.",
+        "voorstel": "Je belooft: als de lift overbelast is, rijdt hij niet. Nu is de lift leeg en hij rijdt. Is de belofte gebroken? (Pas ook de notitie bij slide 12 aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "ga dan terug naar de tabel op slide 15 en vul in die rij b en m in.",
+        "uitleg": "The table on slide 15 has the variables g and m. b (amount larger than balance) is only introduced on slide 17.",
+        "voorstel": "ga dan terug naar de tabel op slide 15 en vul in die rij g en m in."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "(zie \"Een eis beschrijft wat het programma nu doet\")",
+        "uitleg": "This refers to a misconception that does not exist in the lesson. The Misconcepties table has no row with that name, so the teacher cannot find it.",
+        "voorstel": "Verwijder de verwijzing, of voeg de misconceptie \"Een eis beschrijft wat het programma nu doet\" toe aan de tabel Misconcepties."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 22, 1 minuut.**",
+        "uitleg": "The exit ticket starts at 0:46 and slide 21 takes 4 minutes, which fills the lesson up to 0:50. One more minute for slide 22 makes 51 minutes in a 50-minute lesson. The notes of slide 22 put it at 0:49, inside the exit-ticket time.",
+        "voorstel": "Geef slide 21 3 minuten (0:46 tot 0:49) en slide 22 1 minuut, en pas de tijd in de notitie van slide 21 aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "## Opdracht 3: een lift met een eis (6 minuten)",
+        "uitleg": "The heading gives 6 minutes for all of opdracht 3, but according to lesplan.md the 6 minutes cover only 3a–3d, and 3e–3g (about 10 minutes) are homework. The worksheet never says this, so students may start on the Python part before opdracht 4.",
+        "voorstel": "## Opdracht 3: een lift met een eis (a tot en met d: 6 minuten; e tot en met g: huiswerk)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "les": "Q2.2",
+  "map": "lessen/Q-maatschappij/Q2-recht/Q2.2-wat-mag-wel-en-niet",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Zonder opzet tot schade ook geen betalen",
+        "uitleg": "This contradicts the lesson's core rule that liability does not require intent: slide 8 says \"Wie schade veroorzaakt, moet soms betalen. Ook zonder opzet.\" If Daan accidentally broke something during the authorised test, lack of intent alone would not rule out paying. A teacher reading this aloud would teach the misconception that slide 10 is meant to remove.",
+        "voorstel": "Er is toestemming, dus niet wederrechtelijk. Er is ook geen schade beschreven, dus niets te betalen."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The key for 2d rules out payment because there is no intent to harm, but art. 6:162 BW requires an attributable wrongful act causing damage, not intent. This contradicts the lesson's own rule on slide 8 and the worksheet box that payment is possible without opzet.",
+        "voorstel": "Er is toestemming, dus niet wederrechtelijk en niet strafbaar. Er is geen schade beschreven, dus ook niets te betalen.",
+        "bron": "https://wetten.overheid.nl/BWBR0005289/2017-09-01/0/Boek6/Titeldeel3/Afdeling1/Artikel162/afdrukken",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Een nepbericht om wachtwoorden te verzamelen is strafbaar",
+        "uitleg": "The key says 'allebei' for 2e, but the worksheet describes no damage and does not even say that anyone entered a password. By the lesson's own rule (\"Zonder schade is er niets te betalen\"), a student who answers 'strafbaar' is right but would be marked wrong. Noor also does not break into anything here, while the worksheet box defines \"Strafbaar (computervredebreuk)\" only as breaking in, and students are never taught oplichting. So 'geen van beide' is a likely answer from a student who applies the box correctly.",
+        "voorstel": "Werkblad 2e: \"... De pagina bewaart de wachtwoorden. Een klasgenoot vult het in en raakt daardoor geld kwijt.\" Zet in het kader bovenaan ook: \"Ook ander gedrag kan strafbaar zijn, zoals mensen met een nepbericht oplichten.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Worksheet 2e mentions no damage and no classmate who actually enters a password, yet the key says 'allebei' and that damage must be paid. By the lesson's four questions a student answering 'strafbaar' is right; the box also only teaches computervredebreuk as 'strafbaar', while the key relies on oplichting (art. 326 Sr), marked 'nakijken'.",
+        "voorstel": "Werkblad 2e: \"Noor stuurt klasgenoten een nepbericht: 'Uw account wordt geblokkeerd, log hier in.' De pagina bewaart de wachtwoorden. Een klasgenoot vult zijn wachtwoord in. Noor logt daarmee in op zijn game-account en geeft zijn tegoed uit.\" Antwoorden 2e: \"allebei | Noor dringt met opzet en zonder toestemming binnen in het account (computervredebreuk) en de klasgenoot heeft schade. Het nepbericht zelf kan ook strafbaar zijn als oplichting (artikel 326).\"",
+        "bron": "https://maxius.nl/wetboek-van-strafrecht/artikel326/lid1",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "gegevens veranderen (artikel 350a) en schade of in elk geval een ongeldige uitslag",
+        "uitleg": "Worksheet 2b mentions no damage: Sam only changes his grades. An invalid result is not by itself damage that someone has to be paid for. A student who applies the four questions and answers 'strafbaar' has a sound argument (compare 2a: \"Betalen alleen bij schade\"), but the key expects 'allebei'.",
+        "voorstel": "Voeg in werkblad 2b toe: \"De school betaalt een ICT-bedrijf om alle cijfers te controleren en te herstellen.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Worksheet 2b only says Sam changes his grades, and the key's 'een ongeldige uitslag' is not in itself damage that someone has to compensate. A student answering 'strafbaar' because no damage is described follows the lesson's rule (compare 2a: payment only if there is damage).",
+        "voorstel": "Voeg in werkblad 2b toe: \"De school is daarna veel tijd en geld kwijt om alle cijfers te controleren en te herstellen.\" Antwoorden 2b: \"allebei | Binnendringen zonder toestemming en gegevens veranderen (artikel 350a) is strafbaar; de school heeft herstelkosten, dus Sam moet die schade betalen.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "In Nederland strafbaar: zonder toestemming binnendringen in een computer of account van een ander",
+        "uitleg": "This definition leaves out intent. The slides, worksheet and lesson plan say it is only computervredebreuk if done with opzet, and the exit-ticket key lists an answer without opzet or toestemming as a common error. A student who learns this definition would give an incomplete answer to exit question 1.",
+        "voorstel": "In Nederland strafbaar: met opzet en zonder toestemming binnendringen in een computer of account van een ander, bijvoorbeeld door een wachtwoord te raden."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Art. 138ab Sr requires that someone enters 'opzettelijk en wederrechtelijk', and the slides, worksheet and exit-ticket key all require opzet. The definition in verkennen.json, and its 'kern' sentence, leave intent out and nothing else on that page supplies it.",
+        "voorstel": "Uitleg: \"In Nederland strafbaar: met opzet (je bedoelt het) en zonder toestemming binnendringen in een computer of account van een ander, bijvoorbeeld door een wachtwoord te raden.\" Kern: \"Met opzet en zonder toestemming binnendringen in andermans computer is al strafbaar, ook zonder schade en met goede bedoelingen. Maak je schade, dan moet je die ook betalen.\"",
+        "bron": "https://maxius.nl/wetboek-van-strafrecht/artikel138ab/lid1",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Goede bedoelingen halen de toestemming niet weg",
+        "uitleg": "Read literally, this says good intentions do not take the permission away, as if permission exists. The intended point is that good intentions do not replace permission. The same phrase appears in the answer key under version 3.",
+        "voorstel": "Goede bedoelingen vervangen geen toestemming"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/VierVersies.vue",
+        "citaat": "Sam kijkt mee over Daans schouder. De laptop staat open.",
+        "uitleg": "Slide 3 sets the scene as \"Daan loopt weg. Zijn laptop staat aan.\" and says all four versions follow from it. In version 1 Sam looks over Daan's shoulder, which is impossible if Daan has walked away. The same sentence is echoed in verkennen.json.",
+        "voorstel": "Sam kijkt naar Daans scherm, maar raakt de laptop niet aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij 16 en 17 kan de rechter het volwassenenstrafrecht toepassen",
+        "uitleg": "The key for 4c expects that juvenile law applies up to 18 and that adult law is possible at 16 and 17. Neither is on the worksheet, which only says juvenile law applies from age 12 and gives the payment rules, and no slide covers it. Students can only derive the change in who pays.",
+        "voorstel": "Voeg bij opdracht 4 op het werkblad een punt toe: \"Het jeugdstrafrecht is de hoofdregel tot 18 jaar. Bij 16 en 17 jaar kan de rechter het strafrecht voor volwassenen gebruiken.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 12, 3 minuten.** Vier stappen bij een gevonden gat.",
+        "uitleg": "The speaker notes give slide 12 two minutes (0:25 to 0:27). With slide 11 at 0:24–0:25 and slide 13 at 0:27–0:28, three minutes does not fit the 0:24–0:28 block. Similarly, \"Slides 3 en 4, 8 minuten\" covers 0:03 to 0:12 in the table and notes, which is 9 minutes.",
+        "voorstel": "Schrijf \"Slide 12, 2 minuten\" en \"Slides 3 en 4, 9 minuten\"."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "les": "L3.1",
+  "map": "lessen/L-netwerken/L3-architecturen/L3.1-client-server-peer-to-peer-cloud",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** Zet foto A ook op `comp2`. Wat geeft `verloren(fotos, [\"comp1\", \"comp4\"])` nu?",
+        "uitleg": "Parts d and e don't say to undo this change. A student who works in order still has A on comp1, comp2 and comp4 when running the loop. comp1+comp4 then no longer loses A, so the loop prints only comp1 comp6, comp2 comp5 and comp3 comp6, and e gives 3. The answer key expects 4 pairs, including `comp1 comp4 ['A']`, so a correct answer would be marked wrong.",
+        "voorstel": "Voeg aan het begin van d toe: \"Haal `comp2` eerst weer weg bij foto A (gebruik de oorspronkelijke dictionary).\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran the loop: with the original dictionary it finds 4 pairs, but with A also on comp2 (the change from c) it finds 3, and comp1+comp4 drops out. Parts d to f never say to undo that change, so a student working in order can get 3 on e while the answer key expects 4.",
+        "voorstel": "**d.** Haal `comp2` eerst weer weg bij foto A, zodat je de oorspronkelijke dictionary hebt. Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Tip: met `if a < b` neem je elk paar maar één keer.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Foto op twee computers, één valt uit",
+        "uitleg": "This exit-ticket item on the slide contains no question, so students don't know what to write. The lesson plan has the actual question: \"Kan iedereen nog bij alle foto's?\"",
+        "voorstel": "2. Foto op twee computers, één valt uit: kan iedereen er nog bij?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide shows only a situation, \"Foto op twee computers, één valt uit\", with nothing to answer. The actual question (\"Kan iedereen nog bij alle foto's?\") appears only in the speaker notes, the lesson plan and the answer key, which students don't see on screen.",
+        "voorstel": "2. Foto op twee computers, één valt uit. Kan iedereen nog bij alle foto's?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Controle 5 (slide 15) is opdracht 1d: antwoord C, peer-to-peer.",
+        "uitleg": "Controle 5 is on slide 16, as the lesson plan table says. Slide 15 is controle 4 (the school timetable in the cloud, answer B).",
+        "voorstel": "Controle 5 (slide 16) is opdracht 1d: antwoord C, peer-to-peer."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De zes computers in de ster die vragen.",
+        "uitleg": "In the star layout one of the six computers is the server, so only five ask for photos. This matches the 20 requests (5 × 4), \"5 van 5\" and \"Een van de vijf computers die foto's vraagt\" on slide 6.",
+        "voorstel": "De vijf computers in de ster die vragen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De zelfstandige tijd wordt dan korter (huiswerk: opdracht 3 en 4).",
+        "uitleg": "This note would give everyone all of opdracht 3 and 4 as homework. The lesson plan table marks 3b and 4d as \"niet\" for havo, and the slide 17 notes give havo only 4a to 4c as homework.",
+        "voorstel": "De zelfstandige tijd wordt dan korter (huiswerk: havo 3a en 4a tot en met 4c; vwo 3 en 4)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Eén computer (de server) heeft alles en de andere computers (de clients) vragen hem om wat ze nodig hebben.\"",
+        "uitleg": "This definition limits client-server to exactly one server computer. The worksheet says \"één of meer servers\", and the lesson treats the cloud with five servers (slide 13) as client-server.",
+        "voorstel": "Eén of meer servers bewaren de gegevens en de andere computers (de clients) vragen de server om wat ze nodig hebben."
+      },
+      "tweede": null
+    }
+  ]
+}

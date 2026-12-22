@@ -1,0 +1,127 @@
+{
+  "les": "L4.1",
+  "map": "lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**d.** Zoek uit tot hoeveel nepverzoeken per seconde de echte klanten niets merken.",
+        "uitleg": "Part d does not state the capacity, and part c has just told the student to change 200 into 400. A student who continues with 400 correctly finds 400 - 50 = 350, but the answer key only accepts 150 (200 - 50).",
+        "voorstel": "**d.** Neem weer capaciteit 200 en 50 echte klanten. Zoek uit tot hoeveel nepverzoeken per seconde de echte klanten niets merken."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Part c tells students to change 200 into 400, and part d names no capacity. I ran the function: with 400 the limit is 350 fake requests, with 200 it is 150, and the answer key accepts only 150.",
+        "voorstel": "**d.** Neem weer capaciteit 200 en 50 echte klanten. Zoek uit tot hoeveel nepverzoeken per seconde de echte klanten niets merken. Gebruik een lus die `nep` in stappen van 10 laat oplopen, of redeneer het uit. ........",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Alleen bij lezen merkt niemand er iets van.",
+        "uitleg": "This says changing and forging are always noticed. The Tussenman summary in the same file says the opposite: \"kan hij alles lezen en veranderen, zonder dat een van beiden het merkt\". Slide 8 only says active attacks can be noticed (\"Dat kan opvallen\"). Students would learn that tampering is always detected.",
+        "voorstel": "Lezen laat nooit een spoor na; veranderen, vervalsen en tegenhouden kunnen opvallen, maar dat hoeft niet."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The summary says that only with reading does nobody notice anything, which implies that changing and forging are always noticed. The Tussenman summary in the same file says everything can be read and changed without either side noticing, and slide 8 only says active attacks can be noticed (\"Dat kan opvallen\").",
+        "voorstel": "Een slecht tussenstation kan lezen (vertrouwelijkheid), veranderen of vervalsen (integriteit) en tegenhouden (beschikbaarheid). Meelezen merk je niet; veranderen, vervalsen en tegenhouden kunnen opvallen, maar dat hoeft niet.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "**2. Wat doet hij?** Hij leest alles wat je verstuurt.",
+        "uitleg": "The slide is about banking on café wifi (\"Café-wifi en bankieren\"). Banking traffic is encrypted with TLS, so someone on the wifi cannot read everything you send. No \"without protection\" condition is given here, unlike slide 12 (\"Zonder afspraken\"), so students learn something they must unlearn in L4.2.",
+        "voorstel": "**2. Wat doet hij?** Zonder versleuteling leest hij alles wat je verstuurt."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 is about banking on café wifi and says without any condition that the attacker reads everything you send. Banking sites use HTTPS/TLS, which is designed to prevent eavesdropping, and the FTC says public wifi is usually safe because of widespread encryption. Unlike slide 12 (\"Zonder afspraken\"), this slide does not assume an unprotected connection.",
+        "voorstel": "**2. Wat doet hij?** Als er niets versleuteld is, leest hij alles wat je verstuurt. (Zeg erbij: een bank versleutelt de verbinding wel; hoe dat helpt, zie je in L4.2.)",
+        "bron": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Vraag bij elke klik wie dit had bedacht en welke eigenschap het raakt, voordat het woord verschijnt.",
+        "uitleg": "This cannot be done with BriefReis.vue: `uitleg` and `woord` both depend only on `stap`, so the property name appears on the same click as the action. The speaker note on slide 5 (\"Voordat ik klik, vraag ik eerst 'welke eigenschap?'\") assumes the same separate reveal.",
+        "voorstel": "Give BriefReis.vue a separate click that reveals the property word after each action (and adjust `clicks`), or tell the teacher to ask for the action and the property before each click."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In BriefReis.vue both the explanation sentence and the property word depend only on the click number, so they appear together with the action. The teacher cannot ask for the property after the click but before the word appears; asking before each click, as the slide 5 note suggests, does work.",
+        "voorstel": "Vraag vóór elke klik wat het slechte station nog meer kan doen en welke eigenschap dat raakt; klik daarna pas. Vraag na de klik wie dit had bedacht.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeg niets over aanvallen of eigenschappen tot slide 6.",
+        "uitleg": "On slide 5 the teacher must ask which property each action affects (\"Vraag bij elke klik ... welke eigenschap het raakt\"), and the animation itself shows vertrouwelijkheid, integriteit and beschikbaarheid. So properties are discussed before slide 6.",
+        "voorstel": "Zeg niets over aanvallen of eigenschappen tot slide 5."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 4: de route heeft vijf stations, elk kan lezen en veranderen",
+        "uitleg": "The route has three intermediate stations: the slide 4 note says \"Het briefje gaat langs drie tussenstations\", and BriefReis shows Sam, wifi, router, router, bank. Five only works if Sam and the bank count as stations.",
+        "voorstel": "Slide 4: de route heeft drie tussenstations, elk kan lezen en veranderen"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Tussenman.vue",
+        "citaat": "<span v-if=\"stap === 0\" class=\"tm-pijl\">⟷</span>",
+        "uitleg": "At click 0 Sam and the bank should appear to talk directly. Only the left connector has an arrow; the middle box is invisible (opacity 0) and the right connector renders only when `stap >= 2`. The arrow therefore goes from Sam into empty space and never reaches the bank.",
+        "voorstel": "Also show an arrow in the right connector at `stap === 0` (for example `v-if=\"stap === 0 || stap >= 2\"`), ideally with one continuous line across the hidden box."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Als hij tussen jullie zit, geeft hij Noor zijn eigen sleutel.",
+        "uitleg": "In this lesson the man in the middle sits between Sam and the bank. Noor only receives the 10 euros and is not a party to the conversation, so it is unclear why she would get the attacker's key.",
+        "voorstel": "Als hij tussen Sam en de bank zit, geeft hij Sam zijn eigen sleutel en zegt dat die van de bank is."
+      },
+      "tweede": null
+    }
+  ]
+}

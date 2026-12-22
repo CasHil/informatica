@@ -1,0 +1,157 @@
+{
+  "les": "J2.3",
+  "map": "lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.3-eindopdracht-bouwen-en-verantwoorden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Een leerling die de dag niet vergelijkt, geeft ten onrechte een conflict tussen les 2 en 3",
+        "uitleg": "This test case does not catch the bug. Lesson 2 is (ma, uur 2, Visser, A1) and lesson 3 is (di, uur 1, Visser, A1). The hours differ, so code that ignores only the day still reports no conflict. Counting from 1 does not work either, because lessons 2 and 3 then have different rooms and teachers. Ignoring the day actually produces the false pairs (0, 3) and (0, 4): both uur 1, both room A1.",
+        "voorstel": "Een leerling die de dag niet vergelijkt, geeft ten onrechte conflicten tussen les 0 en 3 en tussen les 0 en 4 (zelfde uur en lokaal, andere dag; geteld vanaf 0, net als in de uitkomst): goed testgeval."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the code on the six lessons: the correct version gives (0,1) and (3,4), while the version that ignores the day gives (0,1), (0,3), (0,4) and (3,4). Lessons 2 and 3 are not flagged, whether you count from 0 or from 1, so a teacher using this test case would look for the wrong symptom.",
+        "voorstel": "Een leerling die de dag niet vergelijkt, geeft ten onrechte conflicten tussen les 0 en 3 en tussen les 0 en 4 (zelfde uur en lokaal, andere dag; geteld vanaf 0, net als in de uitkomst): goed testgeval.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Dit zijn voorbeelden van wat op niveau 2 of 3 mag.",
+        "uitleg": "Level 2 for 'Het programma werkt' requires all core requirements plus the minimum size (havo: 3 functions, or 2 classes with 3 methods; vwo: 4 functions, or 2 classes with 4 methods). Example A has one class and no code for core requirement 4 (list of available books). Example D has one class with 2 methods plus 1 function. Example E has 2 functions (functional) or 1 (imperative). Example C has 3 functions, which is too few for vwo.",
+        "voorstel": "Breid de voorbeelden uit tot ze alle kerneisen en de basiseisen halen (bij A ook een functie voor de beschikbare boeken), of zet erboven dat het fragmenten zijn die op zichzelf niet aan de basiseisen voldoen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The examples are presented as level 2 or 3 work, but A has one class and nothing for core requirement 4 (available books), and E has only two functions (functional) or one (imperative), below the havo minimum of three. D's `gevecht` returns only the winner's name, not the lives left that core requirement 4 asks for, and C's three functions are below the vwo minimum of four.",
+        "voorstel": "Zet onder de kop 'Uitgewerkte voorbeelden per probleem': 'Dit zijn fragmenten die het paradigma laten zien. Ze halen niet allemaal elke kern-eis en de basiseisen (aantal functies of klassen) en zijn dus niet zonder aanvulling niveau 2.' Of vul ze aan: bij A een functie voor de beschikbare boeken, bij D ook de resterende levens teruggeven, en bij C en E meer functies.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| 2 | 9 | Zeven onderdelen; de afweging en de werking tellen het zwaarst | De niveaus per onderdeel (werkblad) |",
+        "uitleg": "The lesson plan says the levels per component are on the worksheet, but the worksheet lists only names and points and says 'Je docent geeft je per onderdeel de eisen van elk niveau.' The note on slide 10 also refers to a 'niveau-2-voorbeeld' there, which does not exist. No separate handout with the levels is listed under Materiaal, so students would not get them.",
+        "voorstel": "Voeg aan het werkblad een tabel toe met per onderdeel de eis voor niveau 2 (zoals in het lesplan), of neem het beoordelingsmodel als aparte hand-out op bij Materiaal en pas de verwijzingen aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan places the levels on the worksheet, but the worksheet has only names and points and says the teacher will supply the requirements per level. The slide note after the 'geen nadeel' question also refers to a level 2 example there that does not exist, and no separate handout is listed under Materiaal.",
+        "voorstel": "Voeg op het werkblad bij 'Waarop word je beoordeeld' een kolom 'Niveau 2' toe met de teksten uit de tabel 'Het beoordelingsmodel' in het lesplan, en vervang 'Je docent geeft je per onderdeel de eisen van elk niveau.' door 'In de tabel staat wat je voor niveau 2 laat zien.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 3.",
+        "uitleg": "Slide 13 and its note only ask for rows 1 to 3. The same note then signs off milestone 1 after reading nadeel, alternatief and uren (rows 4 and 6), and the lesson plan says 'Het planblad is helemaal ingevuld'. Students following the slide would stop at row 3 and could not be signed off.",
+        "voorstel": "Werkblad: planblad, regels 1 tot en met 6 (op de dia erbij: '3. Daarna: nadeel en alternatief, tweede paradigma, uren')."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide and its note direct students to rows 1 to 3 only, yet the same note signs off milestone 1 after checking nadeel, alternatief and uren, and the lesson plan requires a completely filled-in planblad. The lesson plan's 'De rest vult iedereen alleen in' does not remove the contradiction on the slide students see.",
+        "voorstel": "Op de dia een derde punt toevoegen: '3. Daarna: nadeel en alternatief, tweede paradigma, uren'. In de notitie: 'Werkblad: planblad, regels 1 tot en met 6; controle 4 gaat over regels 1 tot en met 3.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "**Nadeel:** meer regels. **Alternatief:** een lijst van dictionaries.",
+        "uitleg": "The worksheet asks for another paradigm as the alternative ('Welk ander paradigma kon ook?'), but the worked example names a data structure. It also skips planblad row 5 (which part, in which second paradigm), although the note says it models the six-row planblad. Students are not shown how to fill in the row that carries the rule about a non-imperative version.",
+        "voorstel": "**Alternatief:** imperatief, met een lijst van dictionaries. **Tweede versie:** aanwezigheid bijhouden, imperatief."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet asks which other paradigm was possible, but the worked example names only a data structure, a list of dictionaries. The note says it models the six-row planblad, yet row 5 (which part, in which second paradigm) is never filled in.",
+        "voorstel": "**Nadeel:** meer regels. **Alternatief:** imperatief, met een lijst van dictionaries. **Tweede versie:** aanwezigheid bijhouden, imperatief.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Eerste uur de kern met tests. Tweede uur de tweede versie.",
+        "uitleg": "The model plan gives the core with tests 1 hour out of 3. The home schedule in the lesson plan estimates 100 minutes for this for havo (120 for vwo) and only 30 minutes for the second version. A student copying the model plan would badly underestimate the core.",
+        "voorstel": "Laat het voorbeeldplan (dia 11, dia 12 en het lesplan) aansluiten bij de schatting, bijvoorbeeld: kern en tests 100 minuten, tweede versie 30, verantwoording 40, controle 10."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Acht tests, alle geslaagd: drie gewone gevallen, een lege lijst",
+        "uitleg": "The listed tests add up to six, not eight: 3 ordinary cases + 1 empty list + 1 list with only errors + 1 boundary case = 6.",
+        "voorstel": "Acht tests, alle geslaagd: vijf gewone gevallen, een lege lijst, een lijst met alleen fouten (die ik moest afvangen) en de grens (regen precies 0)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "maar de lus laat filteren en rekenen door elkaar lopen.",
+        "uitleg": "The 7-line loop referred to is gemiddelde_temp_i in the same file. It calls goede_dagen_i(dagen) for the filtering, so filtering and calculating are not mixed in that code.",
+        "voorstel": "maar in de lus staan optellen, tellen en delen los van elkaar, terwijl de functionele versie de stappen direct laat zien."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Een manier van programmeren waarbij gegevens door een reeks bewerkingen gaan en er niets wordt onthouden.",
+        "uitleg": "As a definition this is misleading. Functional programs do store values (names for intermediate results, the accumulator in reduce), and imperative code also passes data through a series of operations. The defining feature, which the answer key itself uses, is functions without side effects that do not modify existing data.",
+        "voorstel": "Een manier van programmeren met functies zonder bijwerkingen: ze veranderen bestaande gegevens niet, maar geven een nieuwe waarde terug."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Bij een paradigma hoort niet één \"juist\" probleem.",
+        "uitleg": "The two terms are swapped. The point, as the answer key says ('Er is geen \"juist\" paradigma bij een probleem') and as the next sentence about C and E shows, is that a problem has no single correct paradigm.",
+        "voorstel": "Bij een probleem hoort niet één \"juist\" paradigma."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "les": "K3.3",
+  "map": "lessen/K-computerarchitectuur/K3-machinetaal/K3.3-sprongen-lussen-en-geheugen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fouten: cel 4 (1009 gelezen als `LAAD 9`, of gedacht dat bij nul niet wordt gesprongen)",
+        "uitleg": "In the exit ticket, 1009 is in cel 4. A student who reads it as LAAD 9, or thinks no jump happens at zero, goes on to the next cell, which is cel 5, not cel 4. The same answer says \"Bij A gelijk aan 3 zou het cel 5 zijn\". \"Cel 4\" seems to be carried over from slide 8, where 1009 is in cel 3. A teacher tallying this mistake would look for the wrong answer.",
+        "voorstel": "Veelgemaakte fouten: cel 5 (1009 gelezen als `LAAD 9`, of gedacht dat bij nul niet wordt gesprongen) en cel 10 (de opcode als celnummer)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the exit ticket (slide 18) 1009 is in cel 4, so reading it as LAAD 9 or not jumping leads to cel 5, which a short simulation confirms; \"cel 4\" fits slide 8, where 1009 is in cel 3. The same slip is in lesplan.md under \"Afsluiting\" (\"cel 4 of 10 … %\"), so the teacher would tally the wrong answer.",
+        "voorstel": "antwoorden.md: \"Veelgemaakte fouten: cel 5 (1009 gelezen als `LAAD 9`, of gedacht dat bij nul niet wordt gesprongen) en cel 10 (de opcode als celnummer).\" lesplan.md: \"Na de les: vraag 1: cel 9 … %, cel 5 of 10 … %.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Na de les: vraag 1: cel 9 … %, cel 4 of 10 … %.",
+        "uitleg": "Exit ticket question 1 has 1009 in cel 4, so the typical wrong answer (no jump, or read as LAAD 9) is the next cell, cel 5. Cel 4 is the cell holding the instruction itself.",
+        "voorstel": "Na de les: vraag 1: cel 9 … %, cel 5 of 10 … %."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Klaar? Opdracht 6a. Huiswerk: 6. Ik kijk mee.",
+        "uitleg": "The slide gives only opdracht 6 as homework. The lesson plan says \"Huiswerk: opdracht 6 (...), basis ook opdracht 5\", and its table marks opdracht 5 as homework for the basis route. Basis students reading the slide would skip opdracht 5.",
+        "voorstel": "Klaar? Opdracht 6a. Huiswerk: 6 (basis ook 5). Ik kijk mee."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Dit moet 4 keer 2 uitrekenen. Cel 1 doet nog niets.",
+        "uitleg": "The program has aantal = 2 (cel 13) and getal = 4 (cel 15), so it adds 4 two times. A student reading \"4 keer 2\" may expect four rounds of adding 2, especially since worksheet opdracht 1a asks for four rounds and 1b asks when the machine should have stopped. verkennen.json calls the same program \"2 keer 4\", and the worksheet says it computes aantal × getal (2 × 4). Slide 9, the lesson plan, the answer key and machine.py also say \"4 keer 2\".",
+        "voorstel": "Gebruik overal \"2 keer 4\" voor het productprogramma, bijvoorbeeld: \"Dit moet 2 keer 4 uitrekenen. Cel 1 doet nog niets.\""
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "les": "UX1.6",
+  "map": "lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Manipuleren is beïnvloeden dat werkt omdat je het niet merkt, of dat tegen jouw eigen doel in gaat.",
+        "uitleg": "By this definition (also in the lesson plan and verkennen.json), failing test 1 alone or test 2 alone is already manipulation. The worksheet rule says \"Zakt er één, dan moet je voor en tegen wegen\". In 3b (Leerlijn streak alert) only test 2 fails, meaning it goes against the user's goal, and the key expects \"wegen\". A student who applies the definition and answers \"manipuleren\" would be marked wrong. The slide 11 note says one very heavy failing test can already be manipulation and promises to return to this on slide 15, but slides 15 and 16 never do, and the worksheet and key do not mention the exception.",
+        "voorstel": "Koppel de definitie aan de telregel, bijvoorbeeld: \"Eén toets die zakt is een waarschuwing: weeg. Is die ene heel zwaar, of zakken er twee of drie, dan is het manipuleren.\" Zet dit ook op het werkblad, reken bij 3b \"manipuleren\" met een goede reden goed en schrap of vervul de verwijzing naar slide 15."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The definition (slide 5 note, lesplan, verkennen.json) makes working against your goal enough for manipulation, but the counting rule gives \"wegen\" when only one test fails, as in 3b, where the key does not accept \"manipuleren\". The slide 11 note allows one very heavy failing test to count as manipulation and points to slide 15, but slides 15–16, the worksheet and the key never take this up.",
+        "voorstel": "Zet bij de telregel (slide 11 en werkblad): \"Zakt er één toets, dan weeg je voor en tegen. Weegt die ene toets heel zwaar, dan kan het toch manipuleren zijn.\" Voeg bij antwoord 3b toe: \"Ook goed: manipuleren, als de leerling uitlegt waarom het zakken van toets 2 hier zo zwaar weegt.\" Vervang in de notitie van slide 11 \"Daar komen we straks op terug.\" (Dat is slide 15.) door een concreet voorbeeld, of schrap die verwijzing.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Toets dit ontwerp met drie vragen",
+        "uitleg": "The exit-ticket slide does not ask for a verdict or a lens, but the key requires both (\"Oordeel: manipuleren\", and a lens with a reason for question 3). The lesson plan and speaker note do ask for them. \"Drie vragen\" can also be read as the three F3.3 questions from slide 2 (\"Drie vragen uit de les over ethiek\") instead of the three tests of this lesson.",
+        "voorstel": "\"1. Doe de drie toetsen en geef het oordeel\" en \"3. Dommel Slot: wie bepaalt wat goed is? Gebruik een lens\"."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide asks for neither a verdict nor a lens, while the key, lesplan and speaker note require both, so students writing from the slide are likely to leave them out. \"Drie vragen\" can also be confused with the three F3.3 questions that slide 2 calls \"drie vragen\".",
+        "voorstel": "\"1. Doe de drie toetsen en geef het oordeel\" en \"3. Dommel Slot: wie bepaalt wat goed is? Gebruik een lens\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 4, klik 1 en 2; laat de zin hardop zeggen",
+        "uitleg": "In Hardop.vue, click 1 reveals the Leerlijn counter (which still works) and click 2 only shows the Dommel screen with the small \"nee\". The maker's sentence for a failing design first appears at click 3. Stopping at click 2 therefore shows no design that fails test 1. The speaker note of slide 8 has the same \"klik 1 en 2\".",
+        "voorstel": "\"Slide 4, klik 1 tot en met 3; laat de zin hardop zeggen\" (ook in de notitie van slide 8)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 5a, 5b | Dommel Slot toetsen en wegen met twee lenzen | thuis (5a) | in de les | 4 |",
+        "uitleg": "The lesson plan gives basic-route students 5a as homework, and the stated 8 minutes of homework relies on it (6 minutes for task 6 plus 5a). The worksheet labels all of task 5 \"(verdieping)\" and slide 17 gives the basic route only tasks 3 and 4, so these students are never told to do 5a.",
+        "voorstel": "Zet op het werkblad bij opdracht 5: \"(verdieping; basis: alleen 5a, als huiswerk)\"."
+      },
+      "tweede": null
+    }
+  ]
+}

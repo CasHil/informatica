@@ -1,0 +1,105 @@
+{
+  "les": "I2.3",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Controle bij (−2, 2, 1): sommen 1, 0, 0, 1, dus uitvoer 1, 0, 0, 1.",
+        "uitleg": "The sums are wrong. With w1 = −2, w2 = 2, b = 1 and (h1, h2) = (0,0), (1,0), (1,0), (1,1): row 1 is 1, rows 2 and 3 are −2·1 + 2·0 + 1 = −1, and row 4 is −2 + 2 + 1 = 1. The outputs 1, 0, 0, 1 are right, but a student who correctly writes −1 would seem wrong against this key.",
+        "voorstel": "Controle bij (−2, 2, 1): sommen 1, −1, −1, 1, dus uitvoer 1, 0, 0, 1."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running it for (h1, h2) = (0,0), (1,0), (1,0), (1,1) with weights (−2, 2, 1) gives sums 1, −1, −1, 1, not 1, 0, 0, 1. The outputs 1, 0, 0, 1 are correct, but a teacher checking a student's sums against this key could mark a correct −1 as wrong.",
+        "voorstel": "Controle bij (−2, 2, 1): sommen 1, −1, −1, 1, dus uitvoer 1, 0, 0, 1.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Weer het vierkant, met het vlak als schuine strook.",
+        "uitleg": "Seen from above, the plane is not a diagonal strip. It is x1 + x2 − 2h − 0,5 = 0, clipped to the cube 0 ≤ x1, h, x2 ≤ 1 (the clipping planes in Xor3D.vue). So h = (x1 + x2 − 0,5)/2 lies in [0, 1] for every point with x1 + x2 ≥ 0,5. The plane therefore covers the whole square except a small triangle at (0, 0), about 7/8 of it.",
+        "voorstel": "Weer het vierkant: het schuine vlak ligt boven bijna het hele vierkant, alleen de hoek bij (0, 0) blijft vrij. Van boven zie je niet meer dat (1, 1) omhoog ligt. De derde richting, h, maakt het verschil: daar is één plat vlak wel genoeg."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Xor3D.vue clips the plane x1 + x2 − 2h − 0,5 = 0 to the unit cube, so h = (x1 + x2 − 0,5)/2 stays within 0 to 1 wherever x1 + x2 ≥ 0,5. Seen from above, the plane therefore covers about 7/8 of the square (all but a small triangle at (0, 0)), not a diagonal strip.",
+        "voorstel": "Weer het vierkant, met het schuine vlak boven bijna het hele vierkant: alleen de hoek bij (0, 0) blijft vrij. Van boven zie je niet goed dat (1, 1) omhoog ligt. Juist die derde richting, h, maakt het verschil: daardoor is één plat vlak wel genoeg.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "De klas let op welke gele hoek altijd aan de verkeerde kant ligt.",
+        "uitleg": "No particular yellow corner is always wrong, and the wrong corner is not always yellow. At this slide's own start setting (1, 1, 0) the sums are 0, 1, 1, 2: both yellow corners are correct and only the light corner (1, 1) is wrong. The slide 10 note repeats the claim ('altijd een gele hoek aan de verkeerde kant'), while lesplan.md correctly says 'altijd een hoek'.",
+        "voorstel": "De klas let erop dat er altijd minstens één hoek aan de verkeerde kant ligt. (Ook in de notitie van slide 10: 'altijd een hoek' in plaats van 'altijd een gele hoek'.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "At the slide's own start setting (1, 1, 0) both yellow corners are correct and only the light corner (1, 1) is wrong; 91 of the 343 settings get no yellow corner wrong. The note on slide 10 repeats the false claim, while lesplan.md correctly says 'altijd een hoek'.",
+        "voorstel": "Dia 9: \"De klas let erop dat er altijd minstens één hoek aan de verkeerde kant ligt.\" Dia 10: \"…schuif ik de lijn en laat ik zien dat er altijd een hoek aan de verkeerde kant ligt.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "is opgebouwd uit precies dit soort neuronen. Als je er één snapt, snap je ze allemaal: alleen het aantal verschilt.",
+        "uitleg": "This is false. Neurons in real networks such as language models do not give a hard 0/1 output based on 'sum > 0'. They use other activation functions (ReLU, GELU, sigmoid) with continuous outputs, and language models also contain other building blocks such as attention. More than the number differs, and students would have to unlearn this.",
+        "voorstel": "Waarom dit ertoe doet: neurale netwerken, van een spamfilter tot een taalmodel, bouwen voort op dit idee: invoer maal gewicht, optellen, bias erbij. In echte netwerken is de uitvoer meestal niet alleen 0 of 1 en zijn het er veel meer."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The Transformer paper behind modern language models uses multi-head attention plus feed-forward layers with ReLU activation, not only neurons that output 0 or 1 based on 'sum > 0'. So the difference is more than just the number of neurons, and a teacher reading this note aloud would teach something false.",
+        "voorstel": "Waarom dit ertoe doet: neurale netwerken, van een spamfilter tot een taalmodel, bouwen voort op dit idee: invoer keer gewicht, optellen, bias erbij. In echte netwerken is de uitvoer van een neuron meestal niet alleen 0 of 1, zitten er soms ook andere bouwstenen in en zijn er veel meer knoppen.",
+        "bron": "https://arxiv.org/html/1706.03762v7",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Verwijzing naar I2.2: dit is dezelfde lijn y = ax + b, nu als scheidslijn.",
+        "uitleg": "The separating line is w1·x1 + w2·x2 + b = 0, so x2 = −(w1/w2)·x1 − b/w2. Its intercept is not the bias: for (1, 1, −1) the line is x2 = −x1 + 1, with intercept +1 while the bias is −1. Together with 'de bias is dezelfde b', students could read the bias as the intercept of the drawn line.",
+        "voorstel": "Verwijzing naar I2.2: dit is weer een rechte lijn, nu als scheidslijn. Let op: de b van het neuron is niet het snijpunt van deze lijn met de as."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 20, 1 minuut.** Vooruitblik: een netwerk heeft veel knoppen. Hoe stel je ze in?",
+        "uitleg": "The plan gives slide 19 four minutes ('Slide 19, 4 minuten') and slide 20 one more minute. The overview puts both in 0:46–0:50, which is only four minutes, so the parts add up to 51 minutes in a 50-minute lesson. The slide notes also say the exit ticket runs 0:46 to 0:50 and the closing starts at 0:49.",
+        "voorstel": "Slide 19, 3 minuten (0:46 tot 0:49), en pas de notitie van slide 19 aan naar 'EXIT-TICKET (0:46 tot 0:49)'."
+      },
+      "tweede": null
+    }
+  ]
+}

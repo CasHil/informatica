@@ -1,0 +1,184 @@
+{
+  "les": "I3.2",
+  "map": "lessen/I-cognitive-computing/I3-toepassen/I3.2-eindopdracht-toepassing-bouwen-en-beoordelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "hebben een positief gewicht voor sport (0,85, 0,53 en 0,85): ze staan ook in ons sportbericht",
+        "uitleg": "The quoted sports message \"ik ben mijn sportschoenen vergeten voor de training\" does not contain \"het\". It contains \"ben\" and \"vergeten\", which also occur in the school message \"ik ben mijn boek vergeten voor wiskunde\". \"het\" occurs in other sports messages, such as \"wie neemt de ballen mee naar het veld\".",
+        "voorstel": "\"ben\" en \"vergeten\" staan ook in ons sportbericht \"ik ben mijn sportschoenen vergeten voor de training\"; \"het\" staat in andere sportberichten, bijvoorbeeld \"wie neemt de ballen mee naar het veld\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running the model reproduces the weights (ben 0.85, het 0.53, vergeten 0.85, ik -0.83; p = 0.81), but the quoted sports message does not contain \"het\". \"het\" occurs in three other sports messages and also in four school messages.",
+        "voorstel": "De woorden \"ben\", \"het\" en \"vergeten\" hebben een positief gewicht voor sport (0,85, 0,53 en 0,85). \"ben\" en \"vergeten\" staan ook in ons sportbericht \"ik ben mijn sportschoenen vergeten voor de training\"; \"het\" staat in andere sportberichten, bijvoorbeeld \"wie neemt de ballen mee naar het veld\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "We schreven alle berichten zelf, in de stijl van onze eigen klas",
+        "uitleg": "The sentence just before says the 6 sports and 6 school test messages came from another pair (\"van een ander tweetal voor de test\"). If the pair wrote all messages themselves, the test would not be a fair test on other people's data.",
+        "voorstel": "We schreven alle trainingsberichten zelf, in de stijl van onze eigen klas"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Kop 2 of the example report says the test messages were written by another pair, and the next sentence says \"We schreven alle berichten zelf\". This contradicts itself and the rule that test data must come from another pair.",
+        "voorstel": "We schreven alle trainingsberichten zelf, in de stijl van onze eigen klas: ze zijn kort en bevatten geen schooltaal van andere klassen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "dus het verschil tussen 10 en 12 goed is klein.",
+        "uitleg": "None of the reported test scores is 12 out of 12. The measurements for 10, 20, 40 and 80 words are 9, 9, 11 and 10 out of 12.",
+        "voorstel": "dus het verschil tussen 9 en 11 goed is klein."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Een chatbot hielp ons met de foutmelding bij `lees_berichten` (een regel zonder `|`)",
+        "uitleg": "A line without \"|\" cannot cause an error message. In tekst.py, lees_berichten only processes a line `if regel != \"\" and \"|\" in regel`, so such a line is silently skipped.",
+        "voorstel": "Een chatbot legde ons uit waarom `lees_berichten` een bericht oversloeg (een regel zonder `|`)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "naar beneden afgerond; de uitleg van het verslag (kop 5) geeft de doorslag als het gemiddelde op een half uitkomt.",
+        "uitleg": "With two whole-number levels, the only non-integer average is a half. Always rounding down therefore leaves nothing for the report to decide, so the teacher cannot tell whether an average of 2.5 becomes 2 or may become 3.",
+        "voorstel": "het gemiddelde van de twee regelvragen in het gesprek; komt dat op een half uit, dan geeft de uitleg in het verslag (kop 5) de doorslag of je naar boven of naar beneden afrondt."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The average of two whole levels is either whole or exactly a half. The text says to round down and also that the report decides in the half case, so a teacher cannot tell whether 2.5 is always 2 or may become 3.",
+        "voorstel": "**Onderdeel 8** bepaal je zo: het gemiddelde van de twee regelvragen in het gesprek. Komt dat op een half uit, dan geeft de uitleg in het verslag (kop 5) de doorslag of je naar boven of naar beneden afrondt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Te weinig voorbeelden (minder dan 6 per klasse), of alleen gewone gevallen",
+        "uitleg": "Level 1 covers fewer than 6 examples per class, while level 2 requires at least 8 (havo) or 12 (vwo). A havo pair with 6 or 7 per class, or a vwo pair with 6 to 11, fits no level.",
+        "voorstel": "Te weinig voorbeelden (havo: minder dan 8 per klasse, vwo: minder dan 12)"
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "For part 2, level 1 says fewer than 6 examples per class, while level 2 requires at least 8 (havo) or 12 (vwo), matching the worksheet. A havo set of 6 or 7, or a vwo set of 6 to 11, fits no level.",
+        "voorstel": "Te weinig voorbeelden (havo: minder dan 8 per klasse, vwo: minder dan 12), of de herkomst staat er niet bij",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "of alleen gewone gevallen, of de herkomst staat er niet bij",
+        "uitleg": "According to level 1, data with \"alleen gewone gevallen\" scores 1, but only level 3 requires deliberately difficult cases. The example report is given level 2 although \"de data bevat niet bewust moeilijke gevallen\", so the same data could be marked 1 or 2.",
+        "voorstel": "Schrap \"of alleen gewone gevallen\" bij niveau 1 van onderdeel 2."
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Level 1 includes data with only ordinary cases, but level 2 does not require difficult cases; only level 3 does. The example report gets level 2 although its data has no deliberately difficult cases, so it also matches level 1.",
+        "voorstel": "Schrap \"of alleen gewone gevallen\" bij niveau 1 van onderdeel 2. Samen met punt 6 wordt de cel: \"Te weinig voorbeelden (havo: minder dan 8 per klasse, vwo: minder dan 12), of de herkomst staat er niet bij\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Extra (beide):** de drempel voor \"weet ik niet zeker\" verschuiven en meten",
+        "uitleg": "The worksheet makes this compulsory for vwo (\"hetzelfde, en je onderzoekt wat er gebeurt bij een andere drempel\"), not extra. The rubric also places it only at level 3 of part 3 and says havo and vwo differ only in parts 2, 4, 5 and 6, so the teacher cannot tell what level a vwo student gets with or without it.",
+        "voorstel": "Make it \"Extra (havo)\" in the lesson plan, add it to the vwo requirements there, and in antwoorden.md add it as a vwo requirement to level 2 of part 3 (and list part 3 among the parts where havo and vwo differ)."
+      },
+      "tweede": {
+        "nummer": 8,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet requires vwo students to investigate another threshold, but the lesson plan calls this extra for both levels and leaves it out of the vwo requirements. The rubric puts it only at level 3 of part 3 and says havo and vwo differ only in parts 2, 4, 5 and 6.",
+        "voorstel": "lesplan.md: \"**Extra (havo):** de drempel voor \"weet ik niet zeker\" verschuiven en meten wat er met de score en het aantal keer \"weet ik niet\" gebeurt.\" Voeg bij **Vwo** toe: \"onderzoeken wat er gebeurt bij een andere drempel\". antwoorden.md, onderdeel 3: voeg bij niveau 2 toe \"Vwo: ook onderzocht wat er bij een andere drempel gebeurt\", maak niveau 3 \"Als 2, en ongeldige invoer wordt netjes opgevangen (havo: en de drempel is onderzocht)\", en schrijf \"onderdeel 2, 3, 4, 5 en 6\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Dit zijn de vier dingen waar je op beoordeeld wordt, en ik laat straks zien hoe zwaar elk telt.",
+        "uitleg": "The four things just shown are fair test, errors explained, data named and limit stated. Slide 11 gives weights for four different groups (problem and data, functioning and test, errors and limits, process and explanation), and the rubric has eight parts, so the teacher would tell students something untrue.",
+        "voorstel": "Deze vier dingen horen in een goed verslag. Straks laat ik zien waarop je in totaal beoordeeld wordt en hoe zwaar elk onderdeel telt."
+      },
+      "tweede": {
+        "nummer": 9,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The note after the comparison calls fair test, errors explained, data named and limit stated \"the four things\" you are assessed on, with weights to follow. Slide 11 instead weights four different groups, which also include problem, working program, process and explaining code.",
+        "voorstel": "Deze vier dingen horen in een goed verslag. Straks laat ik zien waarop je in totaal beoordeeld wordt en hoe zwaar elk onderdeel telt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Verslagen.vue",
+        "citaat": "Veertien tekeningen, alle door ons tweetal gemaakt, geen enkele schuin of dik.",
+        "uitleg": "Report B claims 98% on its own training drawings, but with 14 drawings 98% is impossible (14/14 = 100%, 13/14 = 93%). Also, 14 drawings is 7 per letter, below the havo minimum of 8, in the report presented as the good one.",
+        "voorstel": "Zestien tekeningen, alle door ons tweetal gemaakt, geen enkele schuin of dik. (En in rij \"Eerlijke test\" 94% in plaats van 98%, ook in verslag A en het lesplan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Samen is dat thuis ongeveer 3 uur voor havo en 4 uur voor vwo, voor een tweetal dat het werk verdeelt.",
+        "uitleg": "The task times add up to 180 minutes (havo) and 225 minutes (vwo). It is unclear whether this is per student or for the pair combined (then about 1.5 to 2 hours each), which matters for the planning on the worksheet and for exit-ticket question 3.",
+        "voorstel": "State explicitly, in the lesson plan and worksheet, whether the 3 or 4 hours are per student or for the pair together."
+      },
+      "tweede": null
+    }
+  ]
+}

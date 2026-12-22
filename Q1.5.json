@@ -1,0 +1,78 @@
+{
+  "les": "Q1.5",
+  "map": "lessen/Q-maatschappij/Q1-impact/Q1.5-een-toekomstscenario-onderbouwen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "er komen drie lijnen bij die allemaal door de punten gaan",
+        "uitleg": "The linear line does not go through or fit the six points. With 70 per year through 160 in 2026 it gives 90 (2025), 20 (2024), -50 (2023), -120 (2022) and -190 (2021), while the data are 90, 48, 25, 12 and 6. It only matches the last two points. The same false claim appears in this file (\"De lijnen passen alle drie bij de punten tot nu toe\", \"Alle drie de lijnen passen bij de gegevens tot nu toe\") and in the slide 4 notes (\"Alle drie passen bij de zes punten (of komen er dichtbij)\"). Students would learn that a linear model fits this clearly curved data.",
+        "voorstel": "Schrijf: \"er komen drie lijnen bij die vanaf 2026 heel anders doorlopen. De exponentiële lijn en de verzadiging passen bij alle zes punten; de lineaire lijn trekt alleen de laatste stap (van 90 naar 160) door.\" Pas de andere zinnen over 'alle drie passen' op dezelfde manier aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running it, the linear line (70 per year through 160 in 2026) gives -190, -120, -50, 20, 90, 160 for 2021–2026, against data 6, 12, 25, 48, 90, 160. The exponential (6, 11.6, 22, 43, 83, 160) and saturation curves (5, 11, 24, 49, 94, 161) do follow the data closely, but the linear one only matches the last two points. The graph draws the lines only from 2026, so nothing in the lesson shows students that the claim is false.",
+        "voorstel": "verkennen.json, intro: \"Dezelfde gegevens kunnen op verschillende manieren worden doorgetrokken. [...] Klik op **Start** en daarna op **Volgende**: er komen drie lijnen bij die na 2026 heel anders doorlopen.\" Vijfde onderschrift: \"Onder de grafiek staat bij elke lijn de aanname. De exponentiële lijn en de verzadiging passen ongeveer bij alle zes punten; de lineaire lijn trekt alleen de laatste stap (van 90 naar 160) door.\" Vierde opdracht, vraag: \"Alle drie de lijnen beginnen bij het punt van 2026, maar lopen daarna heel anders. Hoe kies je dan?\" Notitie slide 4: \"Exponentieel en verzadiging passen ongeveer bij de zes punten; lineair trekt alleen de laatste stap door.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie 3,4 of 340% uitkomt, telt op in plaats van te vermenigvuldigen.",
+        "uitleg": "The sum of the four links is 0.9 + 0.8 + 0.7 + 0.9 = 3.3 (330%), not 3.4 (340%). A teacher would be looking for the wrong wrong answer.",
+        "voorstel": "Wie 3,3 of 330% uitkomt, telt op in plaats van te vermenigvuldigen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The four chances on slide 13 are 90%, 80%, 70% and 90%, and their sum is 3.3 (330%), not 3.4 (340%). The teacher note therefore names the wrong incorrect answer.",
+        "voorstel": "Wie 3,3 of 330% uitkomt, telt op in plaats van te vermenigvuldigen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** (verdieping) Bedenk een signaal dat \"Robots overal\" scheidt van \"Alleen aangewezen routes\"",
+        "uitleg": "The worksheet labels 3c as extension work, but the lesson plan also assigns it to the basic route as homework (\"| 3c | Een scheidend signaal | huiswerk | in de les |\" and \"basis ongeveer 10 minuten (opdracht 1 en 3c)\"). Basic-route students would think they can skip it.",
+        "voorstel": "**c.** (basis: huiswerk; uitdaging: in de les) Bedenk een signaal ..."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 3c | Een scheidend signaal | huiswerk | in de les | 3 minuten |",
+        "uitleg": "The challenge route has to do 2b (6 min), 3a and b (5 min) and 3c (3 min) in class, which is 14 minutes by the plan's own table, but independent work on slide 15 lasts 11 minutes (or 8 in the shortened version).",
+        "voorstel": "Make 3c homework for the challenge route too if it does not fit, and say so in the table and on slide 15."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bijvoorbeeld: het aantal gemeenten dat de stoep voor robots openstelt, in 2030, in jullie provincie.",
+        "uitleg": "This model signal does not clearly separate \"Robots overal\" from \"Alleen aangewezen routes\": in the routes scenario municipalities also open (part of) the pavement to robots, so the count can be high in both. The same answer requires a signal that occurs in one scenario and not in the other.",
+        "voorstel": "Bijvoorbeeld: of in 2030 de meeste gemeenten in jullie provincie robots op alle stoepen toelaten, en niet alleen op aangewezen routes."
+      },
+      "tweede": null
+    }
+  ]
+}

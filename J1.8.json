@@ -1,0 +1,97 @@
+{
+  "les": "J1.8",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.8-logisch-programmeren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "`kleinkinderen_van(\"sam\")` geeft `['daan', 'fenna', 'mees']` en `kleinkinderen_van(\"noor\")` geeft `[]`.",
+        "uitleg": "Worksheet 3b has the student add `[\"ouder\", \"daan\", \"lars\"]`, and it is only removed at 4b (\"Haal het feit van 3b weer weg\"). A student doing 3c right after 3b therefore has that fact in the file. Trace for noor: ouder(noor, daan), then ouder(daan, lars), so `kleinkinderen_van(\"noor\")` returns `['lars']`, not `[]`. A correct program would be marked wrong. The result for sam is unchanged.",
+        "voorstel": "Zet in werkblad 3c: \"Haal eerst het feit van 3b weer weg.\" Of vermeld in het antwoordmodel: \"Staat het feit van 3b er nog in, dan geeft `kleinkinderen_van(\"noor\")` `['lars']`; dat is ook goed.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the engine: with the 3b fact `[\"ouder\", \"daan\", \"lars\"]` still in the file, `kleinkinderen_van(\"noor\")` returns `['lars']` instead of `[]`, while the result for sam is unchanged. The worksheet only says to remove the fact at 4b, and basic-route students do 3b and 3c as homework without doing 4b, so a correct function looks wrong against the answer key.",
+        "voorstel": "Werkblad 3c: \"**c.** Haal eerst het feit van 3b weer weg. Schrijf een functie `kleinkinderen_van(naam)` die een lijst met alleen de namen teruggeeft. Gebruik `vraag`. Test hem met `\"sam\"` en met `\"noor\"`.\" Werkblad 4b: vervang \"Haal het feit van 3b weer weg en draai de vraag\" door \"Controleer dat het feit van 3b weg is en draai de vraag\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "- B (daan): neemt de twee indexen in omgekeerde volgorde.",
+        "uitleg": "Reversing the indexes gives `ouders[0][1]` = [\"sam\", \"noor\"][1] = \"noor\", which is the correct answer, not \"daan\". \"daan\" is `ouders[1][1]`: the right pair but the second element (for example, counting from 1 within the pair). The speaker note on slide 2 in slides.md (\"Wie B kiest, neemt eerst [0] van het binnenste en dan [1] van het buitenste\") has the same error, so the teacher would misdiagnose this answer.",
+        "voorstel": "B (daan): kiest het goede paar, maar neemt daarin het tweede woord (leest `[1][1]`, telt binnen het paar vanaf 1). Pas de notitie bij slide 2 op dezelfde manier aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running it shows that `ouders[0][1]` (the reversed indexes) is \"noor\", the correct answer, while \"daan\" is `ouders[1][1]`. Both the lesson plan and the speaker note on slide 2 therefore give the teacher the wrong diagnosis for answer B.",
+        "voorstel": "Lesplan: \"- B (daan): kiest het goede paar, maar neemt daarin het tweede woord (leest `[1][1]`, bijvoorbeeld door binnen het paar vanaf 1 te tellen).\" Notitie bij slide 2: \"Wie B kiest, kiest het goede paar, maar neemt daarin het tweede woord: ouders[1][1].\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| Regel | regel | Twee of meer patronen die een variabele delen | `ouder(X, Y), ouder(Y, Z)` | Een los feit |",
+        "uitleg": "Patterns that share a variable form a (compound) query, not a rule. A rule also has a conclusion: \"X is grootouder van Z als ...\", as slide 8 and the discovery task themselves write it (Prolog: `grootouder(X, Z) :- ouder(X, Y), ouder(Y, Z).`). With this definition students learn that a query such as `ouder(X, Y), vrouw(Y)` is itself a rule, which they must unlearn in Prolog.",
+        "voorstel": "Regel: een nieuw verband dat volgt als een of meer patronen samen kloppen, bijvoorbeeld \"X is grootouder van Z als ouder(X, Y) en ouder(Y, Z)\". In onze motor stel je het deel na \"als\" als vraag. Pas ook de vaste woorden en leerdoel 2 hierop aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "A Prolog rule has a head (conclusion) and a body (`head :- body`), so patterns sharing a variable are only the body, or a query. Slides 4 and 8 and the slide 8 notes do show the conclusion, but the glossary table, the \"vaste woorden\" list and learning goal 2 define a rule without it (a shared variable alone does not make a rule).",
+        "voorstel": "Begrippentabel: \"| Regel | regel | Een conclusie die waar is als alle patronen na 'als' kloppen | X is grootouder van Z als `ouder(X, Y)` en `ouder(Y, Z)` | Alleen de vraag `ouder(X, Y), ouder(Y, Z)`, zonder conclusie |\". Vaste woorden: \"**regel** (een conclusie die waar is als de patronen na 'als' kloppen)\". Leerdoel 2: \"een regel **opstellen** (grootouder, moeder, dochter) en het deel na 'als' als vraag met een gedeelde variabele schrijven, en daarmee iets vinden wat niet in de feiten staat (toepassen).\"",
+        "bron": "https://www.let.rug.nl/bos/lpn//lpnpage.php?pagetype=html&pageid=lpn-htmlse1",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Daarna klik ik: 3.",
+        "uitleg": "Slide 16 has only one click (`clicks: 1`), and it reveals \"Hoeveel antwoorden? Schrijf het getal op je wisbordje.\" The number 3 appears nowhere on the slide, so clicking after the students have answered shows no answer.",
+        "voorstel": "Voeg een tweede klik toe die \"3 antwoorden\" toont (`clicks: 2`), of schrijf in de notitie: \"Klik voor de vraag; daarna zeg ik zelf het antwoord: 3.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "kan regels die regels aanroepen, lijsten in feiten en terugkeren bij een mislukte poging",
+        "uitleg": "This lists backtracking as something real Prolog has and the lesson's engine lacks. But `zoek` already backtracks: when a branch finds nothing (for example ouder(daan, Z)), the recursive call returns an empty list and the `for` loop goes on with the next fact.",
+        "voorstel": "Achtergrond: echt Prolog (rond 1972) kan regels die regels aanroepen en lijsten in feiten; terugkeren bij een mislukte poging doet onze kleine motor ook al."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 3, 4, 6 en 8 zijn interactief en werken met klikken.",
+        "uitleg": "Slide 3 uses `<FeitenKaarten />` without `markeer` and has no `clicks`; the component's own comment says \"Zonder `markeer` staat het stil\". Clicking on slide 3 just goes to the next slide.",
+        "voorstel": "Slide 4, 6 en 8 zijn interactief en werken met klikken."
+      },
+      "tweede": null
+    }
+  ]
+}

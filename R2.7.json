@@ -1,0 +1,40 @@
+{
+  "les": "R2.7",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 13, 1 minuut.** Drie klikken, één per regel.",
+        "uitleg": "The code on slide 13 is marked ```python {all|2|3-4}, which gives only two clicks after the initial full view: line 2, then lines 3-4. The speaker notes also describe only \"Bij klik 1\" and \"Bij klik 2\". A teacher who clicks three times will move on to the check question on slide 14.",
+        "voorstel": "**Slide 13, 1 minuut.** Twee klikken: eerst het aantal stappen (regel 2), dan de lus en de tijd (regel 3 en 4)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Aan: er komt een kolom bij met de uitkomst van het aantal keer 0,1.",
+        "uitleg": "In FoutSpoor.vue the `vergelijk` mode does not add a column with the outcome of n × 0,1. It removes the \"uitkomst in Python\" column (`v-if=\"!vergelijk\"`) and shows two deviation columns, \"optellen: afwijking\" and \"vermenigvuldigen: afwijking\".",
+        "voorstel": "Aan: in plaats van de uitkomst zie je twee kolommen: de afwijking bij optellen en de afwijking bij het aantal keer 0,1 rekenen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/TienBinair.vue",
+        "citaat": "dus het cijfer is 0 en je gaat verder met hetzelfde getal.",
+        "uitleg": "For the first step the text reads \"0,1 × 2 = 0,2 ... je gaat verder met hetzelfde getal\". A student can easily read \"hetzelfde getal\" as the starting number 0,1, but the next step uses the doubled value 0,2 (`nieuwRest`).",
+        "voorstel": "Vervang door: \"dus het cijfer is 0 en je gaat verder met ${dec(r.nieuwRest)}.\" (als template-string met backticks)."
+      },
+      "tweede": null
+    }
+  ]
+}

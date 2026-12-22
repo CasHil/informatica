@@ -1,0 +1,119 @@
+{
+  "les": "J1.9",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.9-hogere-ordefuncties-en-luie-evaluatie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "`[1, 4, 9]` (kwadraat voor het filter)",
+        "uitleg": "Squaring before filtering cannot give [1, 4, 9]. filter(deelbaar_door(3), map(kwadraat, telwerk())) sees 1, 4, 9, 16, 25, 36, 49, 64, 81 and keeps 9, 36, 81, which is the same as the correct answer. [1, 4, 9] comes from leaving out the filter. The same wrong diagnosis is in lesplan.md (\"`[1, 4, 9]`: kwadraat vóór het filter\") and in the slides.md notes for slide 15 (\"past kwadraat toe vóór filter\").",
+        "voorstel": "`[1, 4, 9]` (filter vergeten). Pas dit ook aan in lesplan.md (moment 4) en in de notities van slide 15."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running it shows that squaring before filtering gives [9, 36, 81], the same as the correct answer, while leaving out the filter gives [1, 4, 9]. The same wrong diagnosis appears in antwoorden.md (opdracht 1), lesplan.md (moment 4) and the slide 15 notes in slides.md.",
+        "voorstel": "antwoorden.md: `[1, 4, 9]` (filter vergeten). lesplan.md: `[1, 4, 9]`: filter vergeten. slides.md, notities slide 15: \"Wie [1, 4, 9] schrijft, vergeet het filter (deelbaar_door(3)).\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Daarna klik ik: het antwoord.",
+        "uitleg": "The only v-click on slide 15 reveals the instruction \"Schrijf de lijst die eruit komt op je wisbordje.\", not the answer [9, 36, 81]. The teacher will click expecting the answer, and no answer appears.",
+        "voorstel": "Zet de opdrachtzin altijd zichtbaar op de slide en zet `[9, 36, 81]` in het `v-click`-blok."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The only v-click block on slide 15 contains the instruction \"Schrijf de lijst die eruit komt op je wisbordje.\", not the answer. The notes say \"Daarna klik ik: het antwoord\", but [9, 36, 81] appears nowhere on the slide.",
+        "voorstel": "Schrijf de lijst die eruit komt op je wisbordje.\n\n<div v-click class=\"les-bijschrift\" style=\"font-size: 24px; color: var(--c-ink)\">\n\nAntwoord: `[9, 36, 81]`\n\n</div>",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# `neem(reeks, 1)`: hoe vaak rekent kwadraat?",
+        "uitleg": "On slide 7 `neem(reeks, 3)` has already consumed `reeks` up to 10, and slide 4 has just taught that fetched elements are gone. On that same `reeks`, `neem(reeks, 1)` returns 121 with exactly 1 call to kwadraat, so option '1' is defensible but marked wrong. The slide does not say that the chain is new.",
+        "voorstel": "Een nieuwe keten `reeks`, zoals op slide 7: `neem(reeks, 1)`. Hoe vaak rekent kwadraat?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running it shows that after neem(reeks, 3), a following neem(reeks, 1) on the same reeks returns [121] with exactly 1 call to kwadraat, so answer '1' is defensible. Only the teacher notes and lesplan imply a fresh chain; the slide itself does not say so.",
+        "voorstel": "# Nieuwe keten, zoals net: `neem(reeks, 1)`. Hoe vaak rekent kwadraat?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "`neem` vraagt twaalf keer, er zijn er maar negen.",
+        "uitleg": "`neem` does not ask twelve times. The 10th `next` raises StopIteration, which ends the loop and the function, so there are only 10 requests.",
+        "voorstel": "`neem` wil er twaalf, maar er zijn er maar negen: de tiende `next` vindt niets meer en geeft `StopIteration`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**a.** Zet in `kwadraat` de regel `print(\"reken\", x)`. Draai",
+        "uitleg": "lui.py already ends with `print(neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3))`. A student who adds the line from the worksheet and runs the file sees 20 times `reken`, while the answer key says 10.",
+        "voorstel": "Zet in `kwadraat` de regel `print(\"reken\", x)` en draai `lui.py`. De eerste regel onder \"Probeer maar\" is `neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3)`. Hoe vaak staat er `reken` op het scherm?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a)",
+        "uitleg": "This line and the task table make 3c (fibonacci) homework for the basic route. The Differentiatie section says the basic route does only \"thuis `even()` en `kleiner_dan`\" (3b, 4a) and lists \"`fibonacci()` (3c)\" under verdieping.",
+        "voorstel": "Kies of 3c bij de basisroute hoort; zo niet: \"Huiswerk: basis (3b, 4a)\" en in de tabel bij de basisroute voor 3c \"extra\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De woorden iterator en generator komen pas op de volgende slide.",
+        "uitleg": "The next slide (8) is a multiple-choice check that uses neither word. \"generator\" first appears in the notes of slide 9, and lesplan.md says \"het woord iterator laat je weg\".",
+        "voorstel": "Het woord generator komt pas op slide 9; het woord iterator gebruik ik niet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "om het resultaat te zien (J1.3, zie Aanname)",
+        "uitleg": "The lesson plan refers to an \"Aanname\" section or note that does not exist anywhere in the lesson, so the teacher cannot look up which assumption about prior knowledge is meant.",
+        "voorstel": "(J1.3, zie Aansluiting)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "les": "I2.1",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Wat is de score van \"kun je morgen even bellen\"?",
+        "uitleg": "Students can't work this out from what they have in front of them. The slide shows only the question and four options. The scores of \"kun\", \"even\" and \"bellen\" (each -1) were never shown: the WoordScores bars on slide 9 contain only nu, klik, hier, claim, prijs, gratis, je, morgen, is and de. The ten examples are not on this slide, and on the worksheet they appear only inside the code of opdracht 5. The fallback in the notes (\"met slide 9 erbij\") doesn't show these three words either.",
+        "voorstel": "Zet op de dia de scores die nodig zijn (kun −1, je 0, morgen −2, even −1, bellen −1) of de tien voorbeeldberichten."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I recomputed the scores from the ten examples: kun −1, je 0, morgen −2, even −1, bellen −1, so −5 is correct. The question slide shows none of them, and the WoordScores bars include only je and morgen from this sentence, not kun, even or bellen. The ten messages were on an earlier slide and appear on the worksheet only inside the code of opdracht 5, so students can't reasonably work this out during the check.",
+        "voorstel": "Zet onder de vraag op de dia: \"Scores: kun −1, je 0, morgen −2, even −1, bellen −1\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/BoomBeslis.vue",
+        "citaat": "const zichtbaar = (k: Knoop) => k.diepte === 0 || k.diepte <= zichtbaarTot.value",
+        "uitleg": "The root node (depth 0) is always visible, so at step 0 the tree already shows \"Schijnt de zon?\". The exercise in verkennen.json asks \"Welke vraag stelt de computer als eerste? Voorspel het en klik dan op **Volgende**.\", but the answer is on screen before the student clicks.",
+        "voorstel": "Show the root node's question only from step 1 (at step 0 hide the node or show \"?\" in it)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "`zichtbaar` is always true for depth 0, so at step 0 the root node already shows \"Schijnt de zon?\". The first exercise in verkennen.json asks students to predict that question before clicking Volgende (my check also confirms that zon gives the best split).",
+        "voorstel": "Vervang in BoomBeslis.vue de regel door: const zichtbaar = (k: Knoop) => stap.value > 0 && k.diepte <= zichtbaarTot.value",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Klik 2: regel 1 tot 7 is leren. Klik 3: regel 9 tot 13 is beoordelen",
+        "uitleg": "With ```python {all|1-7|9-13} the initial state is \"all\", click 1 highlights lines 1-7 and click 2 highlights lines 9-13. The notes are one click off, and the third click set by \"clicks: 3\" does nothing.",
+        "voorstel": "Klik 1: regel 1 tot 7 is leren. Klik 2: regel 9 tot 13 is beoordelen. (En zet `clicks: 2`.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "nu zakt van 3 naar 1 en ik en ben worden negatief",
+        "uitleg": "\"ben\" does not become negative because of the two new examples. It was already -1 (slide 13, first scores: ben: -1), and neither \"ik kom nu naar huis\" nor \"bel me nu even\" contains it. Only \"ik\" goes from 0 to -1.",
+        "voorstel": "nu zakt van 3 naar 1 en ik wordt negatief (ben was al −1)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "1 (alleen het gewone bericht)",
+        "uitleg": "Counting only the one non-spam message gives -1, not 1, so this explanation of the wrong answer 1 doesn't fit.",
+        "voorstel": "−1 (alleen het gewone bericht)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Elke aanpassing lost één bericht op, maar een ander bericht gaat weer fout",
+        "uitleg": "This is not true for the six messages the student is testing. Excluding \"concert\" from the \"gratis\" rule fixes message 3 and breaks none of the others (the rule then gets 5 of 6, with only message 6 wrong). A student who correctly finds this would think they are wrong.",
+        "voorstel": "Bij deze zes berichten gaat er dan niets anders fout (5 van de 6 goed), maar spam over een concert glipt er nu door. Elke uitzondering kan bij nieuwe berichten weer nieuwe fouten geven."
+      },
+      "tweede": null
+    }
+  ]
+}

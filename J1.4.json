@@ -1,0 +1,165 @@
+{
+  "les": "J1.4",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.4-recursie-in-plaats-van-lussen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "Vervolgvraag mondeling: \"Hoe vaak is de inhoud van dat ene vakje veranderd?\" Vier keer.",
+        "uitleg": "For [3, 1, 4], totaal takes the values 0, 3, 4, 8. It gets a start value and then changes three times. The same note says \"krijgt daarna drie keer een nieuwe waarde\", and so does the answer key. A student who correctly answers 3 would be marked wrong.",
+        "voorstel": "Vervolgvraag mondeling: \"Hoe vaak is de inhoud van dat ene vakje veranderd?\" Drie keer (na de beginwaarde 0)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running the loop gives totaal = 0, 3, 4, 8, so it changes three times after the start value, yet the note says \"Vier keer\" and would reject a correct answer. The same note and the answer key say \"drie keer een nieuwe waarde\"; the \"vier keer\" on slide 3 is correct because that row has four numbers.",
+        "voorstel": "Vervolgvraag mondeling: \"Hoe vaak is de inhoud van dat ene vakje veranderd?\" Drie keer (na de beginwaarde 0).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "elk wachtend kader kost geheugen, dat raakt op, en Python stopt zelf.",
+        "uitleg": "Memory does not run out here. Python raises RecursionError because a fixed recursion limit (1000 by default) is reached, long before memory is exhausted. The lesson plan itself says \"De grens is standaard 1000 kaders\". Students would learn the wrong cause of the error.",
+        "voorstel": "Het is geen eeuwige lus: elk wachtend kader kost geheugen, en daarom heeft Python een grens (standaard ongeveer duizend kaders). Bij die grens stopt Python zelf, ruim voordat het geheugen vol is."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Python stops because the recursion depth reaches a fixed limit (1000 by default, checked by running it), not because memory has run out. The Python docs describe this limit as a guard that prevents infinite recursion from overflowing the C stack and crashing Python.",
+        "voorstel": "Het is geen eeuwige lus: elk wachtend kader kost geheugen, en daarom heeft Python een grens (standaard ongeveer duizend kaders). Bij die grens stopt Python zelf, ruim voordat het geheugen van je computer vol is.",
+        "bron": "https://docs.python.org/3/library/sys.html",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Na de tabel schrijft de klas het antwoord op het wisbordje. Dan klik ik: 3.",
+        "uitleg": "The note says the click reveals the answer 3. The only v-click on this slide reveals the question \"Wat geeft aantal([7, 7, 7])? Schrijf het getal op je wisbordje.\" The number 3 never appears, so the teacher will click expecting an answer that isn't there.",
+        "voorstel": "Add a second click to the slide that shows the answer 3 (and set the slide's clicks to match), or change the note to say that the click shows the question and the teacher gives the answer 3 orally."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide has clicks: 1 and its only v-click reveals the question \"Wat geeft aantal([7, 7, 7])?\". The note says that after students write their answer, clicking shows 3, but no such click exists.",
+        "voorstel": "Zet bij deze slide `clicks: 2` en voeg onder het bestaande v-click-blok toe:\n\n<div v-click>\n\nAntwoord: **3**\n\n</div>",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.",
+        "uitleg": "The lesson plan table gives the basisroute only 2b, 3c and 4a as homework: 4b, 5 and 7 are \"extra\" and 6 is \"niet\". The slide tells everyone that 4 and higher is homework and leaves out 2b and 3c. It also sends fast students to opdracht 7, although the worksheet says 4 to 7 need a computer and this work is done on paper.",
+        "voorstel": "Huiswerk: basisroute 2b, 3c en 4a; verdiepingsroute 4a, 4b, 5 en 6. Klaar? Begin aan je huiswerk; opdracht 7 is extra."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan table gives the basisroute 2b, 3c and 4a as homework (4b, 5 and 7 are extra, 6 is not for them), but the slide says \"Opdracht 4 en verder is huiswerk\", which drops 2b and 3c and adds tasks. It also offers opdracht 7 as the in-class extra although it is part of \"4 en verder\" and the worksheet says it needs a computer.",
+        "voorstel": "Huiswerk basisroute: opdracht 2b, 3c en 4a. Huiswerk verdiepingsroute: opdracht 4, 5 en 6. Klaar? Begin aan je huiswerk; opdracht 7 is extra. (Pas ook punt 5 en 6 in de sprekersnotitie en in het lesplan zo aan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Welk vakje verandert in de lus, en wat in de recursie?",
+        "uitleg": "The exit-ticket slide shows only the recursive dubbel_som. There is no loop on screen, so students can't tell which loop or which variable is meant. The lesson plan phrases it as \"Een lus voor dubbel_som heeft een vakje dat steeds verandert\".",
+        "voorstel": "3. Stel je schrijft dubbel_som met een lus. Welk vakje verandert dan steeds, en wat verandert er in de recursieve versie?"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The exit-ticket slide shows only the recursive dubbel_som, while question 3 refers to \"de lus\" as if one were on screen. The lesson plan's wording (\"Een lus voor dubbel_som ...\") supplies the context the students do not get.",
+        "voorstel": "3. Stel dat je `dubbel_som` met een lus schrijft. Welk vakje verandert dan steeds, en wat verandert er in de recursieve versie?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "8 (de lege lijst niet meegeteld en alleen het eerste getal verdubbeld)",
+        "uitleg": "The explanation doesn't produce 8. Doubling only the first number gives 2*4 + 1 = 9, and leaving out the empty list changes nothing because it contributes 0. The answer 8 comes from counting only the first number (2*4) and ignoring the rest.",
+        "voorstel": "8 (alleen het eerste kader uitgerekend: 2 * 4, de rest niet meegeteld)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "zonder basisgeval een `IndexError`, zonder kleinere lijst een `RecursionError`",
+        "uitleg": "This reads as a general rule, but the IndexError only comes from using lijst[0] on an empty list. Without its base case, aantal from opdracht 1 (return 1 + aantal(lijst[1:])) gives a RecursionError, because [][1:] stays []. Students could learn that a missing base case always gives IndexError.",
+        "voorstel": "zonder basisgeval hier een `IndexError` (door `lijst[0]` op een lege lijst; zonder `lijst[0]` een `RecursionError`), zonder kleinere lijst een `RecursionError`"
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "afgewezen",
+        "ernst": 1,
+        "uitleg": "The cited line is a teacher-facing summary of slides 10 to 12, which are about som, where a missing base case does give IndexError and no [1:] gives RecursionError. Slide 11's note explicitly attributes the IndexError to lijst[0] on an empty list. It is true that aantal without a base case would give RecursionError, but the lesson never claims otherwise about it.",
+        "voorstel": "",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 19, 1 minuut.** Vooruitblik",
+        "uitleg": "The plan gives slide 18 4 minutes and slide 19 1 minute, but the schedule gives slides 18 and 19 together 0:46 to 0:50, which is 4 minutes. With 5 minutes the lesson adds up to 51 minutes instead of 50.",
+        "voorstel": "Zet bij slide 18 \"3 minuten\" (0:46 tot 0:49) en houd 1 minuut voor slide 19."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeg er eerlijk bij dat de lus in Python korter en sneller is",
+        "uitleg": "On slide 14 the loop version has 5 numbered lines and the recursive version has 4, so students can see that the loop is not shorter here. The slide notes repeat the claim (\"in Python is de lus korter en sneller\").",
+        "voorstel": "Zeg er eerlijk bij dat de lus in Python sneller is en ook lange lijsten aankan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**a.** Schrijf een recursieve functie `product(lijst)` zonder lus.",
+        "uitleg": "The complete code of product(lijst) is already printed on the same worksheet under opdracht 2, identical to the answer key for 4a. Students can simply copy it, so the \"zelf schrijven\" exercise, which is basisroute homework, tests nothing.",
+        "voorstel": "Vraag in 4a om een andere functie, bijvoorbeeld `aantal_even(lijst)` (hoeveel even getallen staan erin), en pas het antwoordmodel en de lesplantabel daarop aan."
+      },
+      "tweede": null
+    }
+  ]
+}

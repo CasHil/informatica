@@ -1,0 +1,56 @@
+{
+  "les": "M1.3",
+  "map": "lessen/M-physical-computing/M1-sensoren-actuatoren/M1.3-actuatoren-van-getal-naar-wereld",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Pwm.vue",
+        "citaat": "else d += ` L ${x + p} 8`",
+        "uitleg": "At 100% duty the signal is not drawn as a constant high line. Since duty > 0, each period draws `L x 8 L x+p 8 L x+p 70` (hoogDeel = p, so it drops to low), and then the else branch goes back up with `L x+p 8`. The result is a full-height vertical stroke at every period boundary, which looks like the signal briefly going off. This contradicts 'Bij 100% is het altijd hoog' in verkennen.json.",
+        "voorstel": "Draw the falling edge only when duty < 100: `if (duty.value > 0) d += ` L ${x} 8 L ${x + hoogDeel} 8`` followed by `if (duty.value < 100) d += ` L ${x + hoogDeel} ${hoogte} L ${x + p} ${hoogte}``."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the path code at duty 100 gives `L 90 8 L 90 70 L 90 8` at every period boundary, so full-height vertical strokes appear in what should be a flat high line. This contradicts 'Bij 100% is het altijd hoog' in verkennen.json, which students are asked to try.",
+        "voorstel": "Vervang de regels in de lus van `pad` door:\nif (duty.value > 0) d += ` L ${x} 8 L ${x + hoogDeel} 8`\nif (duty.value < 100) d += ` L ${x + hoogDeel} ${hoogte} L ${x + p} ${hoogte}`",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**d.** (T2) De stap moet een deler van 1023 zijn (1023 = 3 * 11 * 31).",
+        "uitleg": "This is only true when the range starts at 0. `range(63, 1024, 64)` gives 63, 127, ..., 1023 (63 + 15 × 64 = 1023), so it ends at full brightness with the same 16 steps, although 64 does not divide 1023. The worksheet only says 'Pas de range aan', so a student may change the start, and the key suggests that this correct answer is wrong.",
+        "voorstel": "Begint de range bij 0, dan moet de stap een deler van 1023 zijn (1023 = 3 * 11 * 31). Een andere start mag ook, bijvoorbeeld `range(63, 1024, 64)`: 16 waarden, de laatste is 1023."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "`range(63, 1024, 64)` was run and gives 16 values from 63 to 1023, although 64 does not divide 1023. The divisor rule only holds when the range starts at 0, and the worksheet allows changing the start, so a teacher could reject this correct answer.",
+        "voorstel": "**d.** (T2) Begint de range bij 0, dan moet de stap een deler van 1023 zijn (1023 = 3 * 11 * 31). Bijvoorbeeld `range(0, 1024, 33)` (32 waarden: …, 957, 990, 1023), `range(0, 1024, 93)` of `range(0, 1024, 341)` (0, 341, 682, 1023). Een andere start mag ook, bijvoorbeeld `range(63, 1024, 64)` (16 waarden: 63, 127, …, 1023). Ook goed: de lus met stap 64 houden en daarna `pin1.write_analog(1023)` zetten.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Bij 0% is het signaal altijd laag: de lamp is bijna uit.",
+        "uitleg": "At 0% duty the pin is never on, so the lamp is completely off, not 'almost off'. Slide 9 says `write_analog(0)` is 'uit'. The faint glow in the animation is only how the component draws an unlit lamp (opacity 0.08).",
+        "voorstel": "Bij 0% is het signaal altijd laag: de lamp is uit."
+      },
+      "tweede": null
+    }
+  ]
+}

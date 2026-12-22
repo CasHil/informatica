@@ -1,0 +1,92 @@
+{
+  "les": "K2.1",
+  "map": "lessen/K-computerarchitectuur/K2-schakelingen/K2.1-van-formule-naar-poort",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "haal `c` en de derde lus weg, en verander `poort2` in `not poort1`.",
+        "uitleg": "Following this instruction literally gives the wrong program. The line `poort3 = poort1 or poort2` and `return poort3` stay, so the function returns `p or not p`, which is always True. For a = 1, b = 1: poort1 = True, poort2 = False, poort3 = True, so it prints `1 1 1` instead of `1 1 0`. The answer key removes poort3 and returns poort2, but the worksheet never says to do that.",
+        "voorstel": "Haal `c`, de derde lus en de regel met `poort3` weg, verander `poort2` in `not poort1` en geef `poort2` terug met `return`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the program edited literally as instructed: `poort3 = poort1 or poort2` remains, so it prints `0 0 1`, `0 1 1`, `1 0 1`, `1 1 1`, while the last line should be `1 1 0`. The answer key removes `poort3` and returns `poort2`, but the worksheet never tells students to do that.",
+        "voorstel": "**b.** Pas het programma aan voor `NOT (A AND B)` uit opdracht 2a: haal `c`, de derde lus en de regel met `poort3` weg, verander `poort2` in `not poort1` en schrijf `return poort2`. Voer het uit en controleer de vier regels.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Voer het programma daarna uit en vergelijk de uitvoer met je tabel van opdracht 3.",
+        "uitleg": "Vwo students do opdracht 7 as homework, but opdracht 3 is marked '(havo)' on the worksheet and 'overslaan' for vwo in the lesson plan. They have no table to compare the output with.",
+        "voorstel": "Voer het programma daarna uit en vergelijk de uitvoer met je tabel van opdracht 3. Heb je opdracht 3 niet gemaakt, reken de acht regels dan eerst zelf uit."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 6 | verdieping | Alles met NAND | extra | in de les, 6d mag huiswerk |",
+        "uitleg": "This row gives havo students opdracht 6 (NAND) as extra work. The section 'Differentiatie havo/vwo' in the same file says 'Havo: ... Geen NAND.', and the worksheet labels opdracht 6 '(vwo)'.",
+        "voorstel": "Zet in de havo-kolom bij opdracht 6 ‘overslaan’, of vervang ‘Geen NAND.’ door ‘NAND (opdracht 6) alleen als extra.’"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Vwo: 4 (5 minuten), 5 (4 minuten), 6 (6 minuten; 6d mag huiswerk worden).",
+        "uitleg": "The vwo times add up to 5 + 4 + 6 = 15 minutes, but the independent work block and its timer are 12 minutes (0:33 to 0:45).",
+        "voorstel": "Vwo: 4 (4 minuten), 5 (4 minuten), 6a tot en met 6c (4 minuten); 6d is huiswerk of voor wie tijd over heeft."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Moment 7, A (3): telt haakjes of letters.",
+        "uitleg": "In `(A OR B) AND (NOT A OR NOT B)` there are 2 pairs of brackets and 4 letters (2 different ones), so neither count gives 3. The answer 3 is the number of OR and AND operators (OR, AND, OR): the student has left out both NOTs. The same wrong diagnosis is in the speaker notes of slide 15.",
+        "voorstel": "Moment 7, A (3): telt alleen de AND en de OR's en vergeet de twee NOT's."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Een NOT kun je niet maken met een gewone schakelaar. Daar is de poort voor.",
+        "uitleg": "This is false. An ordinary normally-closed switch (verbreekcontact), such as the button that controls a fridge light, does exactly NOT: the lamp is on when the button is not pressed.",
+        "voorstel": "Met onze schakelaars, die bij 1 dicht zijn, maak je geen NOT. Op een chip doet een NOT-poort dat."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Een poort is een schakelaar die door stroom wordt bediend.",
+        "uitleg": "This defines a transistor, not a gate. The speaker notes of slide 7 say a transistor is the current-controlled switch and 'Een poort is een paar transistoren bij elkaar.' A NOT or OR gate is not a single switch, and students could confuse gate and transistor.",
+        "voorstel": "Een poort bestaat uit een paar transistoren: schakelaars die door stroom worden bediend."
+      },
+      "tweede": null
+    }
+  ]
+}

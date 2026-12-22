@@ -1,0 +1,94 @@
+{
+  "les": "L2.1",
+  "map": "lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "Verwachte voorstellen: twee beginnen met drie getallen (203.0.113 en 203.0.114), of een begin van twee getallen (65 536 adressen). Beide kan.",
+        "uitleg": "Two three-number prefixes give 2 × 256 = 512 addresses, which is not enough for the 600 devices on this slide. The teacher would accept a wrong solution and go on to discuss only its drawback (two table rows). The same expectation is in lesplan.md (\"Verwacht: twee netwerken\").",
+        "voorstel": "Verwachte voorstellen: drie beginnen met drie getallen (bijvoorbeeld 203.0.113, 203.0.114 en 203.0.115: 768 adressen), of een begin van twee getallen (65 536 adressen). Beide kan. Twee beginnen is niet genoeg: 2 × 256 = 512. Nadeel van de eerste oplossing: drie regels in elke tabel. Pas ook het lesplan aan: \"drie netwerken\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Two three-number prefixes give only 2 × 256 = 512 addresses, fewer than the 600 devices, yet the slide note says \"Beide kan\". lesplan.md has the same error (\"Verwacht: twee netwerken\"), and nothing nearby corrects it.",
+        "voorstel": "In slides.md: \"Verwachte voorstellen: drie beginnen met drie getallen (bijvoorbeeld 203.0.113, 203.0.114 en 203.0.115: samen 768 adressen), of een begin van twee getallen (65 536 adressen). Beide kan. Twee beginnen met drie getallen is niet genoeg: 2 × 256 = 512. Ik vraag: \"Wat is het nadeel?\" Drie regels in elke tabel; 65 536 voor 600 is verspilling.\"\nIn lesplan.md: \"Verwacht: drie netwerken (twee is niet genoeg: 512 adressen), of een begin van twee getallen (65 536 adressen).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Bereken de kleinste lengte die past bij 2000 apparaten en bij 200 apparaten. Schrijf je rekenwerk op.",
+        "uitleg": "In this lesson \"lengte\" is the n in /n, and a smaller n means a bigger network. For 2000 devices every n from 0 to 21 fits, so the smallest fitting length is /0. The answer key's /21 is the largest fitting length (likewise /24 for 200 devices). lesplan.md has the same reversal (\"de kleinste passende n\", \"kleinste lengte kiezen\").",
+        "voorstel": "**b.** Bereken de lengte van het kleinste netwerk dat past bij 2000 apparaten en bij 200 apparaten. Schrijf je rekenwerk op. (In het lesplan: \"de grootste passende n\" en \"lengte van het kleinste passende netwerk\".)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A computation over n = 0 to 32 shows that 2000 devices fit for every n from 0 to 21, and 200 devices for every n from 0 to 24. The answer key's /21 and /24 are therefore the largest fitting lengths, not the smallest; lesplan.md uses the same reversed wording in learning goal 1 and in the table of assignments.",
+        "voorstel": "Werkblad: \"**b.** Je wilt een zo klein mogelijk netwerk waar alle apparaten in passen. Bereken welke lengte daarbij hoort voor 2000 apparaten en voor 200 apparaten. Schrijf je rekenwerk op.\"\nLesplan, doel 1: \"bij een aantal apparaten de lengte van het kleinste passende netwerk **kiezen**\"; in de opdrachtentabel: \"Aantal adressen, kleinste passende netwerk kiezen\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Zo klein mogelijk, maar alle apparaten moeten erin.",
+        "uitleg": "The slide asks \"Welke lengte?\" and then says \"Zo klein mogelijk\", which can be read as \"the smallest length that fits\". Among the options both /19 and /20 fit 3000 devices and /19 is the smaller length, so a student with that reading picks /19 and is marked wrong. The intended meaning is the smallest network.",
+        "voorstel": "Kies het kleinste netwerk waar alle apparaten in passen."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The title asks \"Welke lengte?\", so \"Zo klein mogelijk\" can easily be read as referring to the length. Both /19 and /20 hold 3000 devices, so a student with that reading picks /19 and is marked wrong, although the teacher notes show that the smallest network is meant.",
+        "voorstel": "Kies het kleinste netwerk waar alle apparaten in passen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Een tabel heeft /8 naar R2 en /16 naar R3. Waarheen gaat 10.4.1.1?",
+        "uitleg": "The exit ticket does not give the start of either rule, so students cannot tell whether a rule matches 10.4.1.1 and the question cannot be solved as given. lesplan.md adds \"(begin 10.4)\" and the answer key assumes both rules match, but the slide shows neither.",
+        "voorstel": "3. Een tabel heeft 10.0.0.0/8 naar R2 en 10.4.0.0/16 naar R3. Waarheen gaat 10.4.1.1?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide gives only /8 and /16 without the start of either rule, so students cannot tell whether a rule matches 10.4.1.1. The teacher note assumes both match, and lesplan.md adds only \"(begin 10.4)\", which students do not see on the slide.",
+        "voorstel": "Slide: \"3. Een tabel heeft 10.0.0.0/8 naar R2 en 10.4.0.0/16 naar R3. Waarheen gaat 10.4.1.1?\"\nLesplan: \"3. Een tabel heeft 10.0.0.0/8 naar R2 en 10.4.0.0/16 naar R3. Waarheen gaat 10.4.1.1? (doel 3; goed: R3)\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Vóór klik 3 vraag ik: \"Ik schuif de streep één bit naar links, van 24 naar 23. Hoeveel adressen zijn er dan?\"",
+        "uitleg": "The Adresbalk steps are [24, 16, 23, 22, 21], so before click 3 the screen shows /16 with 65 536 addresses, not /24. The line actually jumps from 16 to 23, which contradicts the spoken \"one bit to the left, from 24 to 23\". lesplan.md has the same instruction.",
+        "voorstel": "Change the steps on slide 5 to [16, 24, 23, 22, 21] so that /24 is on screen before click 3, and swap the descriptions of click 1 and click 2 in the notes."
+      },
+      "tweede": null
+    }
+  ]
+}

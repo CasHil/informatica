@@ -1,0 +1,40 @@
+{
+  "les": "Q1.2",
+  "map": "lessen/Q-maatschappij/Q1-impact/Q1.2-werk-economie-en-automatisering",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie D kiest, deelt andersom (30 van 36, of 10 van 12).",
+        "uitleg": "There is no 30 anywhere in this exercise (the hours are 10, 12, 36 and 26). Also, 10 of 12 is not dividing the wrong way round; it divides by the hours of one task instead of the whole job. 10/12 = 83% is the only traceable route to option D.",
+        "voorstel": "Wie D kiest, deelt door de uren van één taak in plaats van de hele baan (10 van 12)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "56% of 78% (andersom gedeeld of overgenomen en rest verwisseld)",
+        "uitleg": "56% does not follow from any plausible mistake with these numbers: reversed division gives 36 : 8 = 450%, 8 of 10 gives 80%, and 2 of 36 gives 6%. Only 78% (28 : 36, the remainder) can be traced, and the answer key lists only 28%, 10 and 78%.",
+        "voorstel": "Fouten: 28% (bij 10 uur, het getal van Noor), 10 (de uren niet als procent), 78% (de rest in plaats van het overgenomen deel)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "6% of 60% (uren als procent, of andersom gedeeld)",
+        "uitleg": "Dividing the wrong way round gives 40 : 6 = 6,67 (667%), not 60%. No obvious mistake with 6, 8 and 40 gives 60%, so the teacher cannot use this to diagnose a student's error.",
+        "voorstel": "6% (het aantal uren als procent) of 667% (andersom gedeeld: 40 : 6)."
+      },
+      "tweede": null
+    }
+  ]
+}

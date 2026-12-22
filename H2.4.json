@@ -1,0 +1,105 @@
+{
+  "les": "H2.4",
+  "map": "lessen/H-databases/H2-paradigmas/H2.4-eindopdracht-model-database-verantwoording",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Stap 2: begin met de database",
+        "uitleg": "On the worksheet, \"Stap 2\" is the model (\"## Stap 2: het model (mijlpaal 1, 9 minuten)\"). Building the database is stap 3 and 4, and the lesson plan says the same for this slide (\"Mijlpaal 2, slide 15, 12 minuten, werkblad stap 3 en 4\"). Students who follow the slide title will open the wrong section. Slide 14 (\"Stap 1\") likewise covers worksheet stap 1 and 2.",
+        "voorstel": "Dia 15: \"# Stap 3 en 4: begin met de database\"; dia 14: \"# Stap 1 en 2: kies een situatie, teken het model\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On the worksheet, \"Stap 2\" is the model and building the database is stap 3 and 4, but slide 15 is titled \"Stap 2: begin met de database\" while its own notes say \"Werkblad stap 3 en 4\". The slide title is counting mijlpalen, so students can open the wrong worksheet section; slide 14 likewise covers stap 1 and 2.",
+        "voorstel": "Dia 14: \"# Stap 1 en 2: kies een situatie, teken het model\". Dia 15: \"# Stap 3 en 4: begin met de database\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2 eis uit de situatie, voordeel én prijs; 3 ook een keuze met wat er verandert als de situatie groeit.",
+        "uitleg": "These notes say a keuze is first required at niveau 3. The worksheet rubric already requires it at niveau 2 (\"Eis uit je situatie, voordeel én prijs, keuze\"); niveau 3 only adds when you would choose differently. A teacher following the notes would tell students, or grade, that niveau 2 needs no keuze.",
+        "voorstel": "2 eis uit de situatie, voordeel én prijs, en een keuze; 3 ook wanneer je anders zou kiezen (als de situatie groeit of verandert)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet rubric already requires a keuze at niveau 2 (\"Eis uit je situatie, voordeel én prijs, keuze\"), and niveau 3 only adds when you would choose differently. The notes for slide 12 move the keuze to niveau 3, which could lead the teacher to explain or grade it wrongly.",
+        "voorstel": "2 eis uit de situatie, voordeel én prijs, en een keuze; 3 ook wanneer je anders zou kiezen (als de situatie groeit of verandert).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ soort: 'Prijs', tekst: \"Het kost flexibiliteit: wil het café later foto's of vrije opmerkingen per reparatie, dan passen die slecht in vaste kolommen.\" },",
+        "uitleg": "Slide 4 presents this as uitleg B, but its sentences differ from uitleg B on slide 3 and the worksheet. Worksheet 1b asks for the first words of each sentence in uitleg B, and the answer key gives \"Wil het later ...\" for the prijs. On slide 4, which is discussed together with 1b, the prijs starts with \"Het kost flexibiliteit\", so students get two different answers.",
+        "voorstel": "Use the same four sentences for uitleg B on slide 3, slide 4, the worksheet and in the answer key (and in the captions of verkennen.json)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 4 is headed \"uitleg B\" and is used for worksheet 1b, but it shows longer, different sentences than B on slide 3 and the worksheet. Its prijs starts with \"Het kost flexibiliteit\", while the worksheet text and answer key give \"Wil het later\".",
+        "voorstel": "Zet op dia 3 en in het werkblad (opdracht 1) bij B dezelfde tekst als op dia 4: \"Het café legt van elke reparatie dezelfde zes gegevens vast en telt per vrijwilliger en per ruimte. Dat past op vaste kolommen en JOINs, en de database dwingt zelf af dat een reparatie bij een bestaande vrijwilliger hoort. Het kost flexibiliteit: wil het café later foto's of vrije opmerkingen per reparatie, dan passen die slecht in vaste kolommen. Daarom kies ik tabellen, en bewaar ik opmerkingen later als losse documenten naast de tabellen.\" Antwoorden 1b, prijs: \"Het kost flexibiliteit ...\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "3. Welk boek ging naar welke ruiler, en wanneer?",
+        "uitleg": "Situation D records a date both when a ruiler brings a book and when they take one (\"een ruiler een boek brengt of meeneemt\"). The model in the answer key, ruilen(ruil_id, boek_id, ruiler_id, datum), does not store which of the two happened. Its query 3 therefore also lists books that were brought in as having gone to that ruiler, so the question cannot be answered. Question 1 is correctly worded as \"meegenomen of gebracht\".",
+        "voorstel": "Welke ruiler bracht of nam welk boek mee, en wanneer? (ook aanpassen bij vraag 3 van situatie D in antwoorden.md)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Situation D records a date both when a ruiler brings a book and when they take one, but the model ruilen(ruil_id, boek_id, ruiler_id, datum) does not store which happened. Question 3, \"Welk boek ging naar welke ruiler\", therefore cannot be answered, because brought books are listed too.",
+        "voorstel": "In het werkblad en in antwoorden.md (situatie D, vraag 3): \"Welk boek is door welke ruiler gebracht of meegenomen, en wanneer?\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "De Boekenruilkast bewaart boeken (titel en genre) en ruilers (naam, en soms de wijk).",
+        "uitleg": "Vwo students must put a CHECK on a column with fixed values \"(zie de bijlage)\", for D on genre. Situations A, B and C list their allowed values, but D lists none. The answer key assumes 'avontuur' and 'thriller', which students cannot know.",
+        "voorstel": "De Boekenruilkast bewaart boeken (titel en genre: avontuur of thriller) en ruilers (naam, en soms de wijk)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| A Padelclub | tellen per speler en per baan | tabellen: `COUNT` en `GROUP BY` | een document per speler: een baan wijzigen betekent alle documenten aanpassen | tabellen |",
+        "uitleg": "In this model answer the voordeel belongs to tables but the prijs belongs to documents. The worksheet table asks for eis, voordeel, prijs and keuze for one other paradigm (documenten or graaf), as rows B, C and D do. Used as a standard, row A mixes two paradigms within one afweging.",
+        "voorstel": "Voordeel: \"documenten: alle reserveringen van een speler staan bij elkaar\"; prijs en keuze blijven gelijk."
+      },
+      "tweede": null
+    }
+  ]
+}

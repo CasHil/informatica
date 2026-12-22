@@ -1,0 +1,40 @@
+{
+  "les": "K1.2",
+  "map": "lessen/K-computerarchitectuur/K1-logica/K1.2-tabellen-en-vereenvoudigen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- Moment 5, A: de dubbele ontkenning vergeten. B: AND niet omgewisseld. C: de verkeerde variabele omgedraaid.",
+        "uitleg": "Moment 5 is `NOT (NOT A OR B)`, which contains OR, not AND. Option B (`A OR NOT B`) results from leaving the OR unchanged. The same slip is in the next line for moment 6 (`C: AND niet omgewisseld`): option C is `NOT A OR B` for `NOT (A OR NOT B)`. The speaker note of that slide correctly says \"Wie C kiest, verandert OR niet in AND\".",
+        "voorstel": "Moment 5, B: OR niet omgewisseld. Moment 6, C: OR niet omgewisseld."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Bij De Morgan blijft de operator hetzelfde | Moment 3 of 5, B |",
+        "uitleg": "Moment 3 has no option B: it is a yes/no question (\"Wordt `NOT (A OR B)` met De Morgan gelijk aan `NOT A OR NOT B`?\"). Elsewhere in the lesson plan this mistake is recognised by the answer \"Ja\": \"Moment 3, Ja: vergeet AND en OR om te wisselen bij De Morgan.\"",
+        "voorstel": "Moment 3 (Ja) of moment 5 (B)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 6 | 15 | `NOT (A OR NOT B)` korter | B (`NOT A AND B`) | 3 | Opdracht 3 klassikaal met `NOT (NOT A AND B)` |",
+        "uitleg": "The reteach example `NOT (NOT A AND B)` is exactly exit-ticket question 3 (\"Schrijf `NOT (NOT A AND B)` korter\"). The speaker note of slide 15 names the same formula. If the class needs the reteach, the exit ticket answer has already been worked out on the board, so it no longer measures goal 3, and the decision for K2.1 is based on it.",
+        "voorstel": "Gebruik voor de herhaling een andere formule, bijvoorbeeld `NOT (NOT A OR NOT B)` (wordt `A AND B`), in lesplan en sprekersnotitie van slide 15."
+      },
+      "tweede": null
+    }
+  ]
+}

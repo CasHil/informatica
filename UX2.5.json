@@ -1,0 +1,94 @@
+{
+  "les": "UX2.5",
+  "map": "lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De test gaf 4 tikken: het linkje is weg, maar de tik op de titel is gebleven.",
+        "uitleg": "This model answer for exit-ticket question 1 says the link is gone. The link is the design being justified (\"Ik maak Andere tijd kiezen een tekstlinkje, geen knop\") and it is still there in version 2. What disappeared is the accidental tap on \"Andere tijd kiezen\" (6 taps in version 1, 4 in version 2, with the title tap remaining).",
+        "voorstel": "De test gaf 4 tikken: de verkeerde tik op Andere tijd kiezen is weg, maar de tik op de titel is gebleven."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The justified choice is that 'Andere tijd kiezen' is a small text link, and the same file's worked example keeps that link in version 2, saying the problem that disappeared was the wrong button on 'gegevens'. So 'het linkje is weg' in the model answer says the opposite of what is meant: the accidental tap is gone, not the link.",
+        "voorstel": "De test gaf 4 tikken: het per ongeluk tikken op Andere tijd kiezen is weg, maar de tik op de titel is gebleven.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Wat liet de test zien? ........................................................",
+        "uitleg": "Each justification needs a numeric expectation and what the test showed about it, and the examples compare version 1 with version 2 (6 → 4 taps). A retest of v2 is not required at level 2: milestone 5 only asks for \"v2 met één wijziging en verwachting\", and the hertest is a level 3 extra for onderdeel 4. A student without a retest (or with a choice the single test task never touched) is not told what to write, or whether this can still reach level 2 on onderdeel 5.",
+        "voorstel": "Voeg bij opdracht 1 toe: \"Heb je v2 niet opnieuw getest of raakte de test deze keuze niet? Schrijf dan wat je in de test van v1 wel zag, dat je verwachting nog niet is getoetst en hoe je die zou toetsen.\" Zet in de rubric dat dit voor niveau 2 telt."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Level 2 of onderdeel 5 asks for a numeric expectation plus evidence from the student's own test ('klopt of klopt niet'), while retesting v2 is only a level 3 extra for onderdeel 4 and a task for fast students. Nothing in the worksheet, lesplan or answer key says what to write for an untested v2 or for a choice the test did not touch, although havo needs three choices and vwo four.",
+        "voorstel": "Voeg bij opdracht 1 toe: \"Heb je v2 niet opnieuw getest, of raakte je test deze keuze niet? Schrijf dan wat je in je test wel of niet zag, dat je verwachting nog niet is getoetst en hoe je die zou toetsen.\" Voeg bij niveau 2 van onderdeel 5 toe: \"Een eerlijk 'nog niet getoetst', met hoe je het zou toetsen, telt ook als bewijs en betekenis.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Welk niveau bij Verantwoording?",
+        "uitleg": "Students must choose between levels 0, 1, 2 and 3, but they have only seen the description of level 2: the back of the worksheet has just a \"Niveau 2 betekent\" column, and slide 9 shows only the weights. They cannot tell level 0 from level 1. The speaker note to \"read level 1 and level 2 together\" also cannot be done from the worksheet.",
+        "voorstel": "Zet op deze dia of achterop het werkblad de vier niveaus van onderdeel 5: 0 geen verantwoording of alleen meningen; 1 een keuze met een algemene reden; 2 de vier delen met bewijs uit je eigen test; 3 ook wat een niet-uitgekomen verwachting zegt en wat daarom veranderde."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 9 shows only the weights, and the back of the worksheet names the four levels but describes only level 2, with a general hint about level 3. Students therefore have no description to tell level 0 from level 1 in control question 3, and the speaker note to read levels 1 and 2 together cannot be done from the worksheet.",
+        "voorstel": "Zet achterop het werkblad onder de tabel: \"Onderdeel 5, Verantwoording van keuzes. Niveau 0: geen verantwoording, of alleen meningen (\"mooi\", \"fijn\"). Niveau 1: een keuze met een algemene reden, zonder persona, getal of eigen test. Niveau 2: havo drie, vwo vier keuzes met de vier delen en bewijs uit je eigen test. Niveau 3: als 2, en bij een verwachting die niet klopte staat wat dat zegt over je ontwerp en wat je daarom veranderde.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "vwo zes schermen, een tweede tester, vier keuzes, drie dingen en een beschreven volgende test, en bij onderdeel 6 een neveneffect",
+        "uitleg": "This presents the described next test and the side effect as standard vwo requirements, and the worksheet (3c and justification 4) and the lesplan require them too. The rubric in the same file puts both only at level 3: onderdeel 7 level 3 \"een volgende test is beschreven\" and onderdeel 6 level 3 \"een neveneffect\", while level 2 omits them. The teacher cannot tell whether a vwo student who leaves them out gets level 2 or 1.",
+        "voorstel": "Kies één regel en zet die in de rubric, bijvoorbeeld bij niveau 2 van onderdeel 6 en 7: \"Vwo: ook een neveneffect\" en \"Vwo: ook een volgende test\"; of zeg bij \"Havo en vwo\" dat deze twee alleen voor niveau 3 nodig zijn."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The 'Havo en vwo' paragraph, the lesplan's differentiation section and the worksheet (justification 4 and 3c) treat the side effect and the next test as normal vwo requirements. The rubric lists the next test (onderdeel 7) and the side effect (onderdeel 6) only at level 3, so it is unclear what a vwo student gets who leaves them out.",
+        "voorstel": "Als het vwo-eisen zijn, voeg in de rubric (antwoorden.md, lesplan.md en werkblad.md) toe bij niveau 2 van onderdeel 6: \"Vwo: ook bij minstens één keuze een neveneffect of een gebruiker voor wie het anders uitpakt.\" En bij niveau 2 van onderdeel 7: \"Vwo: ook een volgende test (taak, aantal testers, wat meten).\" Niveau 3 houdt dan als extra: wie benadeeld kan worden en hoe je dat toetst (onderdeel 6), en waarom de volgende test het antwoord geeft plus het moment waarop de uitslag het plan veranderde (onderdeel 7).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Beslis vóór de les welke AI-hulp mag (twee keuzes onder Beoordelen, bij Zelfstandig werken)",
+        "uitleg": "The same lesplan says \"Kies vóór UX2.4 één van twee regels en zeg die bij het logboek in UX2.4\", and the answer key says \"Beslis vóór UX2.4 over AI-hulp\". A teacher following the preparation line would decide too late to announce the rule in UX2.4. The speaker note on slide 1 has the same \"vóór deze les\".",
+        "voorstel": "Je hebt vóór UX2.4 gekozen welke AI-hulp mag (zie Beoordelen); herhaal die keuze bij slide 9. Pas ook de notitie bij slide 1 aan."
+      },
+      "tweede": null
+    }
+  ]
+}

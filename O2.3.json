@@ -1,0 +1,138 @@
+{
+  "les": "O2.3",
+  "map": "lessen/O-usability/O2-gebruikerstesten/O2.3-van-resultaten-naar-verbeterpunten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "Havo gebruikt deze ernst: P = 3, Q = 3, R = 2, S = 4.",
+        "uitleg": "The severities are given by letter, but students decide which problem gets which letter. The answer key even says \"De letters en de volgorde van de rijen mogen anders zijn\". Filling the matrix in note order gives P = button (notes 1-3), Q = locker number (notes 4-7), R = \"Fout 4\" (notes 8-9), while the key assumes Q = \"Fout 4\" and R = locker number. Such a student gets locker number 4×3 = 12 (top), button 9, \"Fout 4\" 2×2 = 4 and delete 4, so a correctly built matrix leads to answers marked wrong in 3b, 3c and 3d.",
+        "voorstel": "Havo gebruikt deze ernst: grijze knop Open = 3, \"Fout 4\" en leeg formulier = 3, klein kluisnummer = 2, verwijderen zonder vraag = 4."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Filling the matrix in note order gives Q = locker number and R = \"Fout 4\", while the key assumes the reverse, so the havo severities land on the wrong problems. I computed locker 12, button 9, delete 4 and \"Fout 4\" 4, against the key's button 9, locker 8, \"Fout 4\" 6 and delete 4. The same problems still get chosen in 3c and 3d, but the scores, the top order and the letters differ from the key.",
+        "voorstel": "Werkblad 3b: \"Vul de tabel in. Havo gebruikt deze ernst: grijze knop Open = 3, \"Fout 4\" en leeg formulier = 3, klein kluisnummer = 2, verwijderen zonder vraag = 4. Vwo gebruikt de ernst van vraag a.\" Zet in antwoorden.md bij 3b erbij: \"De letters kunnen bij een leerling anders zijn; kijk naar het probleem, niet naar de letter.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/Prioriteit.vue",
+        "citaat": "{ l: 'A', naam: 'Reserveerknop zit onder in beeld', wie: [0, 2, 3, 4], ernst: 3 },",
+        "uitleg": "Problem A is that the Reserve button \"zit onder in beeld\", but the model fix on slide 13 is \"Reserveer komt vast onder in beeld, ook bij scrollen\". As written, the solution is the same as the problem. Presumably the button is at the bottom of the page, outside the visible screen. The same wording appears in the slide 7 notes, lesson plan, answer key and verkennen.json.",
+        "voorstel": "Noem probleem A overal \"Reserveerknop staat onderaan de pagina, buiten beeld\"."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The problem is named \"Reserveerknop zit onder in beeld\", while the fix on slide 13 is \"Reserveer komt vast onder in beeld, ook bij scrollen\", so problem and solution read as the same thing. The lesson never says that the current button is off screen until you scroll; \"ook bij scrollen\" only hints at it.",
+        "voorstel": "Noem probleem A \"Reserveerknop staat onder aan de pagina, buiten beeld\" (Prioriteit.vue, antwoorden.md, verkennen.json). Lesplan en notities bij slide 7: \"de knop staat onder aan de pagina en je ziet hem pas na scrollen\". De verandering \"Reserveer komt vast onder in beeld, ook bij scrollen\" kan zo blijven.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fouten: 2 of 5 (aantal testers of ernst plus testers), 22.",
+        "uitleg": "For Z (severity 2, 2 testers), severity plus testers is 2 + 2 = 4, the same as the correct product 2 × 2 = 4, not 5. So exit question 2 cannot detect the adding mistake, and pupils who add are counted as correct.",
+        "voorstel": "Give Z severity 3 on the exit-ticket slide, in the lesson plan and in the answer key (score 3 × 2 = 6; typical errors 2 = only testers, 5 = adding, 32 = digits side by side)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With severity 2 and 2 testers, adding (2 + 2) and multiplying (2 × 2) both give 4, so exit question 2 cannot show who adds, and the key's \"2 of 5\" is wrong about adding. Changing the number of testers to 3 fixes this and keeps severity 2, which fits a problem that testers solved by retyping (2 × 3 = 6, 2 + 3 = 5).",
+        "voorstel": "Exit-ticket: \"Probleem Z: Sam, Noor en Yara liepen er tegenaan, Daan en Mo niet. Ernst 2.\" Antwoorden: vraag 1: stippen onder Sam, Noor en Yara, \"3 van 5\"; vraag 2: \"Score: 2 × 3 = 6. Veelgemaakte fouten: 5 (optellen), 3 (alleen de testers), 23 (cijfers achter elkaar).\"; vraag 4: \"3 van 5 testers typten ...\". Pas in het lesplan ook de namen bij slide 17 en de score (6) aan.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| Notities met dezelfde oorzaak | probleem | Wat er moet veranderen | \"De knop Open ziet er uitgeschakeld uit\" | Eén notitie van één tester |",
+        "uitleg": "The non-example says one note from one tester is not a problem. In this lesson D and E (Leenbox) and S (Kluis) are each a problem based on exactly one note from one tester, and E is even a disaster that must be fixed. This would teach the misconception the lesson is trying to remove.",
+        "voorstel": "Geen voorbeeld: \"Fenna zoekt 40 s\" (alleen een waarneming, zonder oorzaak)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The table gives \"Eén notitie van één tester\" as a non-example of a problem, but Leenbox D and E and Kluis S are each a problem based on a single note from one tester. E is even a disaster that the lesson says must be fixed.",
+        "voorstel": "| Notities met dezelfde oorzaak | probleem | Wat er moet veranderen | \"De knop Open ziet er uitgeschakeld uit\" | \"Fenna zoekt 40 s\" (alleen een waarneming, zonder oorzaak) |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "- 1 schrijven: de leerling telt notities, niet testers.",
+        "uitleg": "There are three notes about the grey button (1, 2 and 3) from three testers, so a pupil who counts notes writes 3, the correct answer, not 1. The same diagnosis is in the lesson plan (\"1 of 2: telt notities\") and the slide 15 notes, so this check cannot reveal that mistake.",
+        "voorstel": "1 schrijven: de leerling telt het probleem of alleen de tester die opgaf (Joris), niet alle testers die het probleem kregen. (Pas ook het lesplan en de notities van slide 15 aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "dan alleen opdracht 4 in de les, opdracht 3 thuis.",
+        "uitleg": "Opdracht 4 asks for an improvement point for \"het probleem dat bovenaan staat in jouw volgorde\", and that order is only made in opdracht 3. If opdracht 3 is moved to homework, pupils cannot start opdracht 4.",
+        "voorstel": "dan alleen opdracht 4 in de les, voor probleem P (de grijze knop Open); opdracht 3 thuis."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| Probleem en bewijs | 3 van 4 testers tikten niet op de knop Open omdat hij grijs was; Joris gaf op. |",
+        "uitleg": "Note 2 says Ravi searched for 50 s \"en tikt hem dan toch aan\". Only Fenna and Joris are recorded as not tapping the button, so the evidence in the model answer is wrong.",
+        "voorstel": "3 van 4 testers dachten dat de grijze knop Open niet werkte of zochten daardoor lang; Joris gaf op."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bewijs: taak 2 mislukte bij 3 van 5 testers; zij zagen de klok als \"wekker\" of \"tijd\".",
+        "uitleg": "Only Sam (\"wekker\", note 7) and Mo (\"tijd\", note 9) said this. Note 8 only says Daan did not tap the clock and gave up.",
+        "voorstel": "Bewijs: taak 2 mislukte bij 3 van 5 testers; geen van hen tikte de klok aan om te verlengen (Sam: \"Vast een wekker\", Mo: \"De klok is de tijd\")."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Probleem Z: Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2.",
+        "uitleg": "The exit-ticket slide never says what problem Z is, yet question 4 asks for an improvement point for it. The description (search does not find \"Oplader\" with a capital) is only in the notes and read aloud, so a pupil who misses it cannot answer.",
+        "voorstel": "Probleem Z: de zoekbalk vindt \"Oplader\" niet als je een hoofdletter typt. Sam en Yara liepen er tegenaan, Noor, Daan en Mo niet. Ernst 2."
+      },
+      "tweede": null
+    }
+  ]
+}

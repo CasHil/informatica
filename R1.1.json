@@ -1,0 +1,124 @@
+{
+  "les": "R1.1",
+  "map": "lessen/R-computational-science/R1-modelleren/R1.1-waarom-nabouwen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"vraag\": \"Kijk hoeveel vissen er elk jaar af gaan. Is dat elk jaar hetzelfde?\"",
+        "uitleg": "As worded, the correct answer is yes: 40 fish are taken every year. The caption for year 1 uses the same phrase for the catch (\"Er gaan er 40 af\"). The answer key says \"Nee\" because it means the net decrease (10, 12, 14,4 … 35,8), so a student with a correct answer is told it is wrong.",
+        "voorstel": "Kijk met hoeveel het aantal vissen elk jaar daalt. Is dat elk jaar hetzelfde?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question asks how many fish \"af gaan\" each year, and the year 1 caption uses that wording for the catch (\"Er gaan er 40 af\"), so \"yes, always 40\" is a fair answer. The model answer means the net decrease, which I computed as 10, 12, 14.4 and so on up to 35.8.",
+        "voorstel": "Kijk met hoeveel het aantal vissen elk jaar daalt. Is dat elk jaar hetzelfde?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** Draai het programma met vangst 20. Wat gebeurt er nu met het aantal vissen?",
+        "uitleg": "Opdracht 6 builds on \"het programma van opdracht 5\", but after 5d that program has vissen = 100 and vangst = 30. Changing only vangst to 20 gives 100 + 20 − 20 = 100 every year, so the limit of 300 is never reached. The answer key (160, 172, … 300, and 2017 without a limit) assumes a start of 150.",
+        "voorstel": "**b.** Zet `vissen` op `150`, `groei` op `0.2` en `vangst` op `20` en draai het programma. Wat gebeurt er nu met het aantal vissen?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "After 5d the program has vissen = 100, groei = 0.2 and vangst = 30. Running it with only vangst changed to 20 prints 100 for all 20 years, while the answer key (160, 172 … 300) assumes a start of 150.",
+        "voorstel": "**b.** Zet `vissen` op `150`, `groei` op `0.2` en `vangst` op `20` en draai het programma. Wat gebeurt er nu met het aantal vissen?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/VijverSpoor.vue",
+        "citaat": "grid-template-columns: repeat(9, 1fr);",
+        "uitleg": "The grid has 9 columns and a fixed height of 270px, which only fits the default run (years 0 to 8). verkennen.json lets students change the settings and explicitly asks \"Zet de vangst op 30\". With start 150 the pond then stays at 150, and `jaren` gets 30 entries (stappenMax 29). These wrap into 4 rows of tall bars that overflow the chart. Vangst 31 gives 20 entries and has the same problem.",
+        "voorstel": "Make the number of columns follow the data, for example `grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr)`, and shrink or hide the value labels when there are many years."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With the settings offered in verkennen.json, `jaren` can have far more than 9 entries: 30 for start 150, groei 0.2, vangst 30, which the worked question asks for, and 20 for vangst 31. The CSS fixes 9 columns and 270px height, and hidden bars still take up space, so these wrap into extra rows that overflow (entry counts run, layout read from the CSS, not rendered).",
+        "voorstel": "Vervang in `.vij-balken` de regel `grid-template-columns: repeat(9, 1fr);` door `grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);`. Gebruik bij meer dan 9 jaren ook een kleinere tussenruimte (3px) en verberg of verklein de getallen boven de balken, anders overlappen ze.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**c.** (I) De kassa helpt 3 klanten per minuut, of er komen er 2 per minuut bij.",
+        "uitleg": "The question only asks that the queue \"niet langer wordt\". Any checkout rate of 3 or more (for example 4, so the queue shrinks) is also correct, as is any arrival rate of 2 or less. The key lists only the exact break-even values, so a correct answer could be marked wrong.",
+        "voorstel": "**c.** (I) De kassa helpt 3 klanten per minuut of meer, of er komen er 2 per minuut of minder bij."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet only asks that the queue does not get longer, so any checkout rate of 3 or more, or any arrival rate of 2 or less, is correct. The key gives only the break-even values 3 and 2, so an answer such as \"the checkout helps 4\" could be marked wrong.",
+        "voorstel": "**c.** (I) De kassa helpt 3 klanten of meer per minuut, of er komen er 2 of minder per minuut bij. De instellingen zijn 3 (erbij), 2 (geholpen) en 4 (het begin); het begin veranderen helpt niet.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Welke regel verander je voor groei 10%?",
+        "uitleg": "The exit ticket slide shows no program, so \"welke regel\" (expected answer: regel 2) can only be answered by remembering line numbers from a much earlier slide. The worksheet listing has no line numbers and belongs to homework opdracht 5. A student who knows that `groei` must change can still get stuck.",
+        "voorstel": "Show the numbered vijver program on the exit ticket slide."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "The exit ticket slide does ask for a line without showing the program, so it partly tests memory of line numbers. Students are not fully stuck, because their worksheet (opdracht 5) prints the program and they can count to line 2.",
+        "voorstel": "Op de slide: \"3. Je wilt groei 10%. Welke regel code verander je? Schrijf de nieuwe regel op.\" In antwoorden.md bij vraag 3: \"`groei = 0.1` (regel 2).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Is de reistijd van 12 minuten een aanname, ja of nee?",
+        "uitleg": "The question never says that the 12 minutes is calculated by the model. A student can reasonably read it as a value put into the model, so as an assumption, while the expected answer \"nee\" relies on it being an outcome. The lesson plan has the same wording.",
+        "voorstel": "In een rekenmodel voor een busrit neem je aan dat elk stoplicht op groen staat. Het model rekent uit dat de rit 12 minuten duurt. Is die 12 minuten een aanname, ja of nee?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.",
+        "uitleg": "At click 13 the slide's memory box shows vissen = -14.99 and jaar = 8, not 140.0. The value 140.0 is on screen at clicks 6 to 9, with output \"1 140\" at click 8. The misconception table also points to click 13.",
+        "voorstel": "Zeg bij klik 8 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van. (Pas in de misconceptietabel ook 'klik 13' aan naar 'klik 8'.)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "les": "O2.2",
+  "map": "lessen/O-usability/O2-gebruikerstesten/O2.2-waarnemen-en-meten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/SessieSpoor.vue",
+        "citaat": ".slidev-layout ol.ss-lijst > li.is-open { color: #5F5D84; }",
+        "uitleg": "Earlier events disappear instead of staying visible in grey. Every `li` has `opacity: 0`, only `.is-nu` sets `opacity: 1`, and `.is-open` only changes the colour. So at click 5 only event 5 is visible. At click 13 on slide 3 `stap - 1` = 12 matches none of the 12 items, so the whole list is blank while the class discusses why observers A and B disagree. The same happens on slide 12 for previous events.",
+        "voorstel": "Voeg `opacity: 1` toe aan de regel voor `li.is-open`: `{ opacity: 1; color: #5F5D84; }`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Every `li` gets `opacity: 0`, the `.is-open` rule only sets a colour, and only `.is-nu` restores `opacity: 1`, with no other rule in the lesson files changing this (the theme was not available and nothing was rendered). So only the current event shows, and at click 13 on slide 3 the whole list of 12 events is blank while the class compares observers A and B. The unused-looking grey colour on `.is-open` shows that earlier events were meant to stay visible.",
+        "voorstel": ".slidev-layout ol.ss-lijst > li.is-open { opacity: 1; color: #5F5D84; }",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Je hebt nu vijf telbladen en vijf scores.",
+        "uitleg": "The class does not have five of either. The only score sheets are Daan's (modelled on slide 12) and Mees's (opdracht 2), plus Yara's session. The SUS scores are the slide 10 tester, Noor and Daan, so three. The same sentence is in lesplan.md under 'Slide 17'.",
+        "voorstel": "Je kunt nu een telblad invullen en een SUS-score uitrekenen. Welke problemen zitten achter de getallen, en welke verbeter je eerst?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "het werk (ik kijk de telbladen mee na; opdracht 4 en 5 zijn huiswerk)",
+        "uitleg": "This says opdracht 4 is homework for everyone. The same notes say 'wat (havo opdracht 2 en 3, vwo ook 4)' with 3 minutes of class time for vwo, the slide says 'vwo ook 4', and lesplan.md lists opdracht 4 for vwo as 'in de les'.",
+        "voorstel": "het werk (ik kijk de telbladen mee na; opdracht 5 is huiswerk, opdracht 4 alleen voor havo)"
+      },
+      "tweede": null
+    }
+  ]
+}

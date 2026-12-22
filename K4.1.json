@@ -1,0 +1,97 @@
+{
+  "les": "K4.1",
+  "map": "lessen/K-computerarchitectuur/K4-processoren/K4.1-waarom-chips-verschillen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "De kloksnelheid is hoeveel instructies per seconde een kern doet: 2 GHz is twee miljard slagen per seconde.",
+        "uitleg": "Clock speed is the number of clock cycles per second, not instructions per second. This lesson itself has MAAL taking m cycles (slide 15, worksheet opdracht 5). The lesson plan and worksheet correctly say \"slagen per seconde\", and the teacher reads this note aloud.",
+        "voorstel": "De kloksnelheid is het aantal slagen van de klok per seconde: 2 GHz is twee miljard slagen per seconde. Een instructie kost één of meer slagen."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Clock rate is the number of clock cycles per second (Hz), not the number of instructions per second. The note, which the teacher reads aloud, even contradicts itself with \"slagen\" in the second half, and opdracht 5 lets MAAL take m cycles.",
+        "voorstel": "De kloksnelheid is hoeveel slagen per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Een instructie kost één of meer slagen.",
+        "bron": "https://en.wikipedia.org/wiki/Instructions_per_cycle",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "# Dubbele klok kost acht keer zoveel energie",
+        "uitleg": "The model (0,25 × kernen × klok³, in watt) gives power, not energy. At 2 GHz the power is 8 times higher, but the same task takes half the time, so the energy for the task is 8 × 1/2 = 4 times higher. A student who answers 4 to \"hoeveel keer zoveel energie?\" would be marked wrong. The same mix-up is in lesplan.md (slide 12 question and the 'Loopt de les uit?' line) and in antwoorden.md 1a (\"acht keer minder bij 1 GHz dan bij 2 GHz\").",
+        "voorstel": "Dubbele klok vraagt acht keer zoveel vermogen (energie per seconde). Pas de vraag bij slide 12, de notities, het lesplan en antwoord 1a op dezelfde manier aan: 'vermogen' in plaats van 'energie'."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running the lesson's model gives 8 times the power (in watts) at 2 GHz, but the task takes half as long, so the energy for the same task is only 4 times higher. A student answering 4 to \"hoeveel keer zoveel energie?\" would be wrongly marked wrong; the same mix-up is in the slide 12 notes, lesplan.md (slide 12 and \"Loopt de les uit?\") and antwoorden.md 1a.",
+        "voorstel": "Titel slide 12: \"Dubbele klok vraagt acht keer zoveel vermogen\". Vraag (notities en lesplan): \"Een kern op 2 GHz in plaats van 1 GHz: hoeveel keer zoveel vermogen (energie per seconde)?\" Lesplan, 'Loopt de les uit?': \"Een dubbele klok vraagt acht keer zoveel vermogen.\" Antwoord 1a: \"En omdat een lage klok veel minder vermogen vraagt (acht keer minder bij 1 GHz dan bij 2 GHz), ...\"",
+        "bron": "https://dl.acm.org/doi/pdf/10.1145/996566.996798",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "een supercomputer een eigen energiecentrale nodig heeft.",
+        "uitleg": "Supercomputers do not need their own power plant: they draw some megawatts to tens of megawatts from the ordinary electricity grid. The worksheet itself only says \"miljoenen watts voor de hele machine\".",
+        "voorstel": "... en een supercomputer miljoenen watts aan stroom en een grote koelinstallatie nodig heeft."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Large supercomputers do not as a rule need their own power plant: El Capitan, one of the fastest, needs about 30 MW at peak, supplied as site electricity. Some very large AI clusters have built their own generators, but that is not true of supercomputers in general, such as the weather-model machine in this lesson.",
+        "voorstel": "Wie de afwegingen kent, snapt waarom een telefoon op een batterij werkt en een grote supercomputer miljoenen watts aan stroom en een flinke koelinstallatie nodig heeft.",
+        "bron": "https://asc.llnl.gov/exascale/el-capitan",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Het lichte blokje is wat je krijgt als je elke twee jaar verdubbelt: dat zit er steeds dichtbij.",
+        "uitleg": "Moore.vue draws the doubling prediction only as a 4px dark line at its end (inset box-shadow, no fill), and verkennen.json calls it a \"streep\". The only light block on screen is the full-width bar track, so the teacher or students may read that as the prediction. The line also has no number, while the student's guess for 2022 is a number (the prediction is about 109 miljard).",
+        "voorstel": "De donkere streep is waar de balk zou eindigen als je elke twee jaar verdubbelt (in 2022: ongeveer 109 miljard): de echte chip zit daar steeds dicht bij."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/ChipKiezer.vue",
+        "citaat": "const fmt = (x: number) => (x >= 10 ? x.toFixed(0) : x >= 1 ? x.toFixed(1) : x.toFixed(2)).replace('.', ',')",
+        "uitleg": "Values of 10 or more are rounded to whole numbers, so the board shows 16, 28, 48, 91 and 46. The answer key, lesson plan and speaker notes give 15,6, 27,5, 47,5, 90,6 and 45,6, and students copy the times from the board onto the worksheet.",
+        "voorstel": "Show one decimal for times in the component (for example `x >= 1 ? x.toFixed(1)`), so the board matches the answer key."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Dit is wat vorige les al in vwo-opdracht 5 stond: een extra instructie bespaart regels.",
+        "uitleg": "The previous lesson is K3.2 (slide 1 notes and lesson plan), but this exercise is vwo-opdracht 5 of K3.1, as the same slide notes and the lesson plan say.",
+        "voorstel": "Dit stond al in vwo-opdracht 5 van K3.1: een extra instructie bespaart regels."
+      },
+      "tweede": null
+    }
+  ]
+}

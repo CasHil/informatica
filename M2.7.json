@@ -1,0 +1,181 @@
+{
+  "les": "M2.7",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Ongeveer 1,8: de kamer komt in 30 minuten op bijna 20 graden.",
+        "uitleg": "The question asks for the deviation at the end after ten times 50%. The temperature after 30 minutes is 19.68, so the end deviation is about 0.3. The value 1.8 is the score, i.e. the average deviation over the last 15 minutes (minutes 16-30, mean temperature 18.24). A student who answers 0.3 is told it is wrong, and the answer contradicts its own 'bijna 20 graden'.",
+        "voorstel": "Aan het eind is de afwijking ongeveer 0,3 (19,7 graden). De score onderaan (gemiddeld over de laatste 15 minuten) is ongeveer 1,8, omdat de kamer lang te koud was."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running ten rounds of 50% gives 19.68 °C after 30 minutes, so the deviation at the end is 0.32. The 1.8 is the score, the average deviation over minutes 16–30 (1.76), so a student with the correct answer is told something else.",
+        "voorstel": "Aan het eind is de afwijking ongeveer 0,3: de kamer is dan 19,7 graden. De score (de gemiddelde afwijking in de laatste 15 minuten) is ongeveer 1,8, omdat de kamer in die tijd eerst nog flink te koud was. Je geeft steeds hetzelfde vermogen, ook als je al dichtbij bent. Een regel met 'meer afwijking, meer vermogen' werkt beter.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De meting zelf maal KP rekenen (zoals 40 maal 19,2): dat is moment 1, antwoord D.",
+        "uitleg": "In moment 1 the options are A 0,5, B 39,5, C 780, D 20. Multiplying the measurement by KP (40 × 19.5 = 780) is answer C. D is the correct answer. The lesson plan also says C (780).",
+        "voorstel": "De meting zelf maal KP rekenen (zoals 40 maal 19,2): dat is bij moment 1 antwoord C (780)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In moment 1 the options are A 0,5, B 39,5, C 780 and D 20, with D correct. Multiplying the measurement by KP (40 × 19.5 = 780) is therefore answer C, as the lesson plan also says.",
+        "voorstel": "De meting zelf maal KP rekenen (zoals 40 maal 19,2): dat is bij moment 1 antwoord C (780).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "de laagste na minuut 20 (19,7) en de eindtemperatuur (20,2).",
+        "uitleg": "Tracing the on/off simulation, the temperature after minute 60 is 20.147, so KamerGrafiek shows 20,1. The trace gives peak 21.87, minimum 19.73 and 7 switches, matching the other figures. The caption contradicts the number on screen.",
+        "voorstel": "de laagste na minuut 20 (19,7) en de eindtemperatuur (20,1)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The on/off simulation ends at 20.147 °C after 60 minutes, so the graph shows 20,1, not 20,2. The peak of 21.9 and the minimum of 19.7 are correct.",
+        "voorstel": "Na een uur is de lijn heen en weer gegaan. Rechts staan de hoogste temperatuur (21,9), de laagste na minuut 20 (19,7) en de eindtemperatuur (20,1).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "bij 19,6 vraagt de regelaar nog maar 31%.",
+        "uitleg": "At 19.6 °C the controller asks 40 × 0.4 = 16% (16.6% at 19.585). The 31% bar at minute 15 was computed from the temperature at the start of that minute, 19.22 °C. A student checking this with the formula gets a different answer.",
+        "voorstel": "Na 15 minuten is het 19,6 graden. De staafjes zijn eerst vol (100%) en worden daarna lager: in minuut 15 vraagt de regelaar nog maar 31%."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The 31% bar at minute 15 is computed from the temperature at the start of that minute (19.22 °C), while 19.6 °C is the temperature at its end. A student applying the formula to 19.6 gets 16%, not 31%.",
+        "voorstel": "Na 15 minuten is het 19,6 graden. De staafjes zijn eerst vol (100%) en worden daarna lager. Het laatste staafje is 31%: dat vroeg de regelaar aan het begin van minuut 15, toen het nog ongeveer 19,2 graden was.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Evenwicht.vue",
+        "citaat": "<template v-else>De verwarming levert meer dan er wegloopt: de kamer wordt warmer.</template>",
+        "uitleg": "This sentence is shown for every temperature below 20 that is not in balance, including when the room cools. The exploration page lets students set KP from 1 to 400. With KP 10 at 19 °C the controller asks 10 and 27 is needed: the column says 'daalt', but the sentence says 'de kamer wordt warmer'.",
+        "voorstel": "Add a separate branch for nu.uitkomst === 'daalt' below the target with the text 'Er loopt meer warmte weg dan de verwarming levert: de kamer koelt af.'"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The last v-else shows 'de kamer wordt warmer' for every unbalanced temperature below 20, and the exploration page lets students set KP from 1 to 400. With KP 10 at 19 °C the controller asks 10 while 27 is needed, so the column says 'daalt' and the sentence says the opposite.",
+        "voorstel": "<template v-else-if=\"nu.uitkomst === 'stijgt'\">De verwarming levert meer dan er wegloopt: de kamer wordt warmer.</template>\n<template v-else>Er loopt meer warmte weg dan de verwarming levert: de kamer koelt af.</template>",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Die laatste 0,6 graden gaat niet meer weg. Dat noem ik de blijvende afwijking.",
+        "uitleg": "The notes of slide 13, the lesson plan and answer 3b give the persistent deviation at KP 40 as 0,7 (30/43 = 0.70). 0,6 is only the deviation at minute 60, while the temperature is still falling from 19.37 towards 19.30. verkennen.json repeats the 0,6 claim ('De laatste 0,6 graden gaat niet meer weg').",
+        "voorstel": "Na 60 minuten is de afwijking 0,6 en de kamer zakt nog heel langzaam naar 19,3. Er blijft dus 0,7 graden over: dat noem ik de blijvende afwijking. (Pas verkennen.json op dezelfde manier aan.)"
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "At KP 40 the room is at 19.37 °C after 60 minutes and is still falling to 19.30 °C, so the persistent deviation is 0.7, as the lesson plan and answer 3b say. The notes of slide 12 ('Hij komt niet op 20') and verkennen.json wrongly call 0.6 the persistent deviation.",
+        "voorstel": "slides.md: Na 60 minuten staat de kamer op 19,4 (afwijking 0,6) en zakt hij nog heel langzaam naar 19,3. Er blijft dus 0,7 graden over die niet meer weggaat. Dat noem ik de blijvende afwijking.\n\nverkennen.json: Op 19,4 graden, dus niet op 20. Daarna zakt de kamer nog heel langzaam naar 19,3. Die laatste 0,7 graden gaat niet meer weg. Dat heet de blijvende afwijking.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Zonder micro:bit kan het ook op de computer: zet `sim_microbit.py` in dezelfde map en draai `microbit_kamer.py`.",
+        "uitleg": "On the computer, the buttons follow a fixed script: only B is pressed once at 8 s, so only KP 40 and then KP 100 are run, and students cannot choose a KP. Only the last LED image is printed. Questions 5a and 5b need a comparison across KP values (including 400), so they cannot be answered this way.",
+        "voorstel": "Zonder micro:bit: verander in `microbit_kamer.py` het getal bij `keuze = 3` (0 tot en met 5 is KP 5, 10, 20, 40, 100, 400), haal de regel met `button_b.script` weg en draai het programma per KP; volg de temperatuur in de uitvoer van de plotterregels."
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In microbit_kamer.py the simulated buttons only press B once (at 8 s), so on the computer a student gets KP 40 and then KP 100, and cannot choose KP 400 or the others. Questions 5a and 5b therefore cannot be answered by following the worksheet (sim_microbit.py was not provided, so this comes from reading the script).",
+        "voorstel": "Zonder micro:bit kan het ook op de computer: zet `sim_microbit.py` in dezelfde map. Haal in `microbit_kamer.py` de regel met `button_b.script` weg. Kies KP met `keuze = 3` (0 tot en met 5 is KP 5, 10, 20, 40, 100 en 400) en draai het programma per KP. Lees in de uitvoer de temperaturen (het eerste getal van elk paar) en de regel met `fout` (de afwijking na 60 minuten).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "wordt `geheugen[\"som\"]` elke minuut groter, dus het gevraagde vermogen wordt steeds groter.",
+        "uitleg": "The total requested power does not keep rising while the room is below 20, because the KP × deviation part shrinks. Tracing the PI code at KP 40, the request goes 100, 89, 71, 52, 35 in minutes 12-16 while the room is still below 20 and 'som' keeps growing. Only the memory part increases.",
+        "voorstel": "Zolang de kamer onder 20 zit, wordt `geheugen[\"som\"]` elke minuut groter, dus het deel van het vermogen dat uit het geheugen komt wordt steeds groter."
+      },
+      "tweede": {
+        "nummer": 8,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the PI controller at KP 40, the requested power falls from 100 to 89, 71, 52 and 35 in minutes 13–16 while the room is still below 20 °C. Only the part that comes from the memory keeps growing, not the total request.",
+        "voorstel": "Zolang de kamer onder 20 zit, wordt `geheugen[\"som\"]` elke minuut groter, dus het deel van het vermogen dat uit het geheugen komt wordt steeds groter. Als de afwijking nul is, verandert de som niet meer. Het geheugen levert dan het vermogen dat nodig is, dus kan de kamer wel precies op 20 blijven.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Basis begint met 2, verdieping met 3",
+        "uitleg": "The lesson plan and these slide notes say everyone first does 1f and 1g, and the lesson plan says the slide shows that instruction. The slide says the basic route starts with 2 and the advanced route with 3, so students are likely to skip 1f and 1g.",
+        "voorstel": "- Eerst 1f en 1g; daarna basis opdracht 2, verdieping opdracht 3"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"kern\": \"Hoe dichter bij het doel, hoe minder vermogen je nodig hebt.",
+        "uitleg": "In this lesson the power 'needed' to hold a temperature is 3 × (t − 10), which rises closer to the target (24 at 18 °C, 30 at 20 °C). What decreases near the target is the power the proportional controller asks for, not the power that is needed.",
+        "voorstel": "Hoe dichter bij het doel, hoe minder vermogen een proportionele regelaar vraagt."
+      },
+      "tweede": null
+    }
+  ]
+}

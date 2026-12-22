@@ -1,0 +1,127 @@
+{
+  "les": "N1.6",
+  "map": "lessen/N-security/N1-risicoanalyse/N1.6-practicum-testomgeving-aanvallen-en-dichten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "lesplan.md",
+        "citaat": "Is een typefout in de code een gat? (ja of nee) | Nee, een gat is een eis die ontbrak",
+        "uitleg": "This teaches a misconception. A typo can easily be a vulnerability: `>= 30` instead of `>= 3`, or `or` instead of `and` in the login condition, opens the vault. The lesson itself defines a gat as a weak spot that is only *often* a missing requirement. A student who correctly answers \"ja, dat kan\" is marked wrong. The same claim is in the slide 10 notes (CONTROLE 3b) and in the Misconcepties table (\"Geen voorbeeld: Een typefout in de code\").",
+        "voorstel": "Vervang de vraag door: \"Kan code zonder één fout toch een gat hebben? (ja of nee)\" Goed: ja, bijvoorbeeld als een eis ontbrak. Haal ook in de tabel \"Een typefout in de code\" weg als geen voorbeeld (bijvoorbeeld: \"Een spelfout in een melding die niets verraadt\")."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "A coding slip can create a vulnerability: I ran a login condition with `or` instead of `and`, and it accepted Sam with a wrong pin. The lesson itself says a gat is only often a missing requirement, and NIST counts flaws and glitches in code as software vulnerabilities, so answering \"ja, dat kan\" is wrongly marked as wrong.",
+        "voorstel": "Controle 3b: \"Kan code waarin elke regel doet wat hij moet toch een gat hebben? (ja of nee)\" Goed: ja, bijvoorbeeld als een eis ontbrak. Bij 'Als het tegenvalt' en in de notities van slide 10: \"Een gat is een zwakke plek. Vaak ontbrak er een eis, maar ook een typefout kan een gat maken (bijvoorbeeld `or` in plaats van `and`).\" Uitleg bij het foute antwoord: \"de leerling denkt dat alleen code met een fout een gat kan hebben\". In de tabel bij 'Geen voorbeeld': \"Een spelfout in een melding die niets verraadt\".",
+        "bron": "https://csrc.nist.gov/glossary/term/software_vulnerability",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "en `bestaat` geeft voor alle vier de namen True. Als ze dat zien, is het dicht.",
+        "uitleg": "After gat 1 is fixed, `inloggen` never returns \"Onbekende gebruiker\", so `bestaat` returns True whatever else the code does. A version that only counts attempts for existing names still leaks names (sam gets \"Geblokkeerd\" on the fourth try, eva never does), yet it gives `('geblokkeerd na', 3)`, True for all four names, and passes all four tests. The answer key admits this (\"bestaat zelf geeft hier nog steeds True\"). So the M3 check in the slides and lesplan does not prove that gat 1 is closed.",
+        "voorstel": "Voeg aan de hertest (slide 14, M3 en werkblad 4c) toe: \"Roep `inloggen(\"sam\", \"0000\")` en `inloggen(\"eva\", \"0000\")` elk vier keer aan en print de antwoorden. Pas als beide rijtjes gelijk zijn, is gat 1 dicht.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "I ran a version that counts only existing names: it passes all four tests, gives ('geblokkeerd na', 3) and True for all four names, yet on the fourth try sam gets \"Geblokkeerd\" and eva does not. The lesplan (below the M3 code) and the answer key do describe this and give the extra check, but the slide 14 notes, the M3 sign-off row and werkblad 4c treat the `bestaat` result as proof that gat 1 is closed.",
+        "voorstel": "Voeg toe aan werkblad 4c, de M3-rij in het lesplan en de notities van slide 14: \"Controleer ook: roep `inloggen(\"sam\", \"0000\")` en `inloggen(\"eva\", \"0000\")` elk vier keer aan en print de antwoorden (start het programma eerst opnieuw en zet de probes even uit als de teller al loopt). Pas als beide rijtjes gelijk zijn, is gat 1 dicht.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "`bestaat(\"sam\")` geeft na vier pogingen `\"Geblokkeerd\"`, `bestaat(\"eva\")` blijft `\"Naam of pin klopt niet\"`",
+        "uitleg": "`bestaat` returns a boolean (`inloggen(...) != \"Onbekende gebruiker\"`), so it can never give these strings. The same paragraph then says `bestaat` returns True for both names. It is `inloggen` that gives these answers.",
+        "voorstel": "`inloggen(\"sam\", \"0000\")` geeft de vierde keer `\"Geblokkeerd\"`, `inloggen(\"eva\", \"0000\")` blijft `\"Naam of pin klopt niet\"`"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Een grens op het aantal pogingen maakt raden onmogelijk.",
+        "uitleg": "A limit of three attempts does not make guessing impossible. An attacker still has 3 guesses per name (a 3 in 10,000 chance with random pins) and can try them on many names. The limit only makes trying all pins impossible.",
+        "voorstel": "Een grens op het aantal pogingen maakt het bijna onmogelijk om een pin te raden: na drie pogingen kun je niet alle pins meer aflopen."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With a limit of three attempts a guesser still has three tries per name (3 in 10,000 for a random pin) and can repeat this over many names. The limit stops trying all pins for one account, but does not make guessing impossible.",
+        "voorstel": "Een kwetsbaarheid is vaak een eis die er niet was. Met een grens op het aantal pogingen kun je niet meer alle pins aflopen, en wordt raden veel moeilijker.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "3. Draai de tests. Welke falen, en waarom?",
+        "uitleg": "The tests are plain `assert` statements, so Python stops at the first AssertionError (the sam wrong-pin test). The eva test is never run. A student who runs the file sees only one failing test, while the answer key expects two (\"falen twee tests\").",
+        "voorstel": "Voorspel welke tests nu falen en waarom. Draai dan. Let op: Python stopt bij de eerste `assert` die faalt; pas die test aan en draai opnieuw om de volgende te zien."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the tests against the version with one message: Python stops at the AssertionError for sam's wrong pin, so the eva test never runs. A student therefore sees only one failure, while the answer key and slide 12 show two.",
+        "voorstel": "3. Voorspel welke tests nu falen en waarom. Draai daarna de tests. Let op: Python stopt bij de eerste `assert` die faalt. Pas die test aan en draai opnieuw om de volgende te zien.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Wie bij controle 3 of M1 onder de 80% zat, begint met jou aan opdracht 1.",
+        "uitleg": "Controle 3 is on slide 10 at 0:23, after opdracht 1 (0:13–0:20, M1) according to the lesplan's own schedule. So its result cannot decide who starts opdracht 1 with the teacher. Controle 1 (with the dictionary question) is the check that comes before it.",
+        "voorstel": "Wie bij controle 1 de vraag over de dictionary fout had, begint met jou aan opdracht 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "wie Noor toch in een test zet, krijgt een andere uitkomst en start het programma opnieuw.",
+        "uitleg": "Tests and probes are in the same file, so restarting runs the Noor test again before the probe and gives the same different result. For example, one wrong Noor test gives `('geblokkeerd na', 2)` on every run. The test has to be removed or changed to another name.",
+        "voorstel": "wie Noor toch in een test zet, krijgt een andere uitkomst: haal die test weg of gebruik een andere naam, en draai opnieuw."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Kijk links bij stap 2. Hoe snel is een programma vergeleken met een mens?",
+        "uitleg": "The answer refers to 1000 attempts, but that is the third caption in \"onderschriften\"; the second one shows only 3 attempts. If the viewer numbers the opening state as step 1, students looking at step 2 will not see the 1000 attempts.",
+        "voorstel": "Kijk links bij de stap met 1000 pogingen. Hoe snel is een programma vergeleken met een mens?"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "les": "J1.3",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.3-map-filter-reduce",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Wat geeft <code>list(map(dubbel, [1, 2, 3]))</code>?",
+        "uitleg": "The exit ticket on the slide asks only about `map`. The lesson plan's question 2 is \"Wat geven `list(map(dubbel, [1, 2, 3]))` en `list(filter(even, [1, 2, 3, 4]))`?\" (correct: `[2, 4, 6]` and `[2, 4]`). The answer key also gives both and lists `[1, 3]` as a common filter mistake. Students who answer from the slide are never checked on `filter`, and the slide notes only give `[2, 4, 6]`.",
+        "voorstel": "Op de slide: \"2. Wat geven <code>list(map(dubbel, [1, 2, 3]))</code> en <code>list(filter(even, [1, 2, 3, 4]))</code>?\" en in de notities: \"2 [2, 4, 6] en [2, 4].\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 17 and its notes ask and answer only the `map` expression, while lesplan.md question 2 and antwoorden.md also include `list(filter(even, [1, 2, 3, 4]))`, and nothing nearby explains the difference. Question 3 still tests writing a `filter` line, but with the slide version predicting `filter` output is not checked.",
+        "voorstel": "Op de slide: \"2. Wat geven <code>list(map(dubbel, [1, 2, 3]))</code> en <code>list(filter(even, [1, 2, 3, 4]))</code>?\" In de notities: \"2 [2, 4, 6] en [2, 4].\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Houdt over wat True geeft; er komen er minder uit",
+        "uitleg": "As a definition this is false: `filter` can keep every element, e.g. `list(filter(even, [2, 4]))` gives `[2, 4]`, as many out as in. Students could conclude that `filter` always removes something. `verkennen.json` states it correctly: \"De uitvoer is korter of even lang als de invoer.\" The same \"minder eruit dan erin\" appears in answer 3a in `antwoorden.md`.",
+        "voorstel": "\"Houdt over wat True geeft; er komen er evenveel of minder uit\" (pas ook antwoord 3a en 3b in antwoorden.md zo aan)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running `list(filter(even, [2, 4]))` gives `[2, 4]`, so `filter` does not always return fewer elements. The general wording is in the lesplan table, in answers 3a and 3b (where it is a marking criterion) and in the slide 11 note, while verkennen.json correctly says the output can be equally long.",
+        "voorstel": "lesplan.md, tabel: \"Houdt over wat True geeft; er komen er evenveel of minder uit\". antwoorden.md 3a: \"(of juist niet): evenveel of minder eruit dan erin.\" en 3b: \"evenveel uit als in (map), evenveel of minder uit door te selecteren (filter), of één ding uit (reduce).\" slides.md, notitie bij filter: \"Hier komen er minder uit dan erin gingen, in dezelfde volgorde. Bij filter zijn het er nooit meer.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Reduce | `reduce` | Maakt van een lijst één waarde met een stand | `reduce(plus, [3, 5], 0)` | `list(map(plus, [3, 5]))` |",
+        "uitleg": "The non-example `list(map(plus, [3, 5]))` does not run. `map` calls `plus(3)` with one argument, giving `TypeError: plus() missing 1 required positional argument: 'b'`. The other non-examples in the table are working code.",
+        "voorstel": "Vervang het geen-voorbeeld door `list(map(dubbel, [3, 5]))` (geeft een lijst `[6, 10]`, geen enkele waarde)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Meer steun:** neem bij opdracht 2 het voorbeeld van slide 5 over.",
+        "uitleg": "Opdracht 2 asks for lines with `filter`, `map` and `reduce`, but slide 5 only shows the self-written `pas_toe` with `print(pas_toe([3, 5], dubbel))`. A struggling student who copies that example cannot solve 2a (filtering) or 2c (total), and does not practise the `map` line for 2b.",
+        "voorstel": "\"**Meer steun:** laat bij opdracht 2 de regels van slide 10, 11 en 13 (`list(map(...))`, `list(filter(...))`, `reduce(...)`) als voorbeeld zien.\""
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "les": "K2.2",
+  "map": "lessen/K-computerarchitectuur/K2-schakelingen/K2.2-optellen-met-poorten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "In K2.4 zet je er vier achter elkaar.",
+        "uitleg": "The lesson plan says K2.4 chains four adders (also in the step table: \"Vier bits achter elkaar (K2.4)\"). The speaker note of the same closing slide 17 says eight: \"Voor acht bits zet je er acht achter elkaar: dat doen we in K2.4.\" The slide title is also \"En voor acht bits?\". The teacher gets two different previews of the next lesson.",
+        "voorstel": "Kies het aantal dat in K2.4 echt gebouwd wordt en gebruik het overal. Bij vier: diatitel \"En voor vier bits?\" en notitie \"Voor vier bits zet je er vier achter elkaar: dat doen we in K2.4.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Ging het niet goed, doe dan rij 5 tot en met 8 samen en houd 8 minuten over.",
+        "uitleg": "There are three different remedies for a failed check 5. Here it is rows 5 to 8 together (four rows). The same section of the lesson plan later says \"doet eerst met jou rij 1, 3, 5 en 7\". The speaker note on slide 14 says \"dan doen we nog twee rijen van opdracht 1 samen\". The teacher cannot tell which rows to do.",
+        "voorstel": "Gebruik op alle drie de plekken dezelfde instructie, bijvoorbeeld: \"Ging het niet goed, doe dan rij 5 en 7 samen en bespreek rij 6 en 8 na.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/XorPoort.vue",
+        "citaat": "Beide geven 1 als er een 1 binnenkomt, en bij 0 en 0 geven ze allebei 0.",
+        "uitleg": "A student can read \"als er een 1 binnenkomt\" as \"whenever a 1 comes in\". That is false for XOR: with inputs 1 and 1 a 1 comes in, but XOR gives 0. The intended meaning is exactly one 1.",
+        "voorstel": "Beide geven 1 als er precies één 1 binnenkomt, en bij 0 en 0 geven ze allebei 0."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "les": "M2.4",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.4-model-en-opstelling",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "De eis: het alarm klinkt binnen 60 s na het openen.",
+        "uitleg": "In the worked example the deadline equals the trigger time. The transition to `alarm` fires only when the door has been open for 60 s, so with any loop delay the alarm sounds after 60 s and the requirement \"binnen 60 s na het openen\" is missed. With the lesson's own rule (ronde = deadline minus actuator) the ronde could even be 60 s, and the alarm might then sound after about 120 s. Students who get stuck are told to use this example as their template, so they can learn to confuse a waiting time with a reaction deadline. Modelblad.vue (\"Het alarm moet binnen 60 s na openen klinken\"), lesplan.md and verkennen.json say the same.",
+        "voorstel": "Scheid wachttijd en deadline: \"Staat de deur 60 s open, dan klinkt het alarm binnen 1 s.\" De pijl blijft \"60 s open\" en de deadline is 1 s. Pas dit ook aan in Modelblad.vue, lesplan.md en verkennen.json."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The requirement is 'alarm within 60 s of opening', but the arrow to `alarm` only fires once the door has been open for 60 s. I simulated that loop: the worst case was 60.01 s with a 10 ms ronde, 61.0 s with 1 s and 120 s with 60 s, so the worked example misses its own requirement. Slides.md, Modelblad.vue, verkennen.json and lesplan.md all use it, and nothing nearby separates the waiting time from the reaction deadline.",
+        "voorstel": "Eis: \"Staat de deur 60 s open, dan klinkt binnen 1 s het alarm.\" De pijl blijft \"de deur staat 60 s open\" (60 s is de wachttijd, 1 s is de deadline). Pas aan: slides.md (voordoen klik 0 en klik 4), Modelblad.vue (begintekst, tekst bij klik 4 en het gele vak \"alarm binnen 1 s\"), verkennen.json (begrip Deadline en het antwoord bij stap 4) en lesplan.md (voordoen, klik 0 en klik 4: \"De deadline is 1 s na die 60 s\").",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Wie die als vierde eis toevoegt, doet het goed.",
+        "uitleg": "The model answer for the plantenbak lists three requirements (moisture, pump run time, switching count), none of which is a reaction requirement. The sensor-fault requirement is treated as an optional fourth. But milestone 1 says \"Minstens drie eisen met getal, grens en moment; één is een reactie-eis\", and learning goal 1 says the same. A pair that matches the model table would therefore fail milestone 1. Step 2c of this same answer also relies on B4 for the 5000 ms ronde.",
+        "voorstel": "Zet in de tabel als eis 3: \"Na een sensorfout staat de pomp niet lang meer aan | 5 s | hoogstens | na de fout | seconden dat pin1 op 1 staat na de fout\". Schrijf eronder: \"De reactie-eis is nummer 3. De eis over het schakelen (hoogstens 60 keer in 600 s) is ook goed als extra eis.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The plantenbak model table has three requirements (moisture, pump run length, switching count), and the text below it names the sensor-fault requirement as the reaction requirement, only as an optional fourth. Milestone 1, learning goal 1 and the worksheet require a reaction requirement among the (at least) three, so a pair copying the model table would fail. Step 2c of the same answer also uses B4 for the 5000 ms ronde.",
+        "voorstel": "Voeg aan de tabel van de plantenbak toe: \"| 4 | Na een sensorfout blijft de pomp niet draaien | 5 s | hoogstens | na de fout | seconden dat pin1 op 1 staat na de fout |\". Vervang de zin eronder door: \"De reactie-eis is nummer 4 (B4). Die hoort erbij: drie eisen is genoeg als een daarvan deze reactie-eis is, bijvoorbeeld nummer 1, 2 en 4.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Gebruik minstens drie toestanden.",
+        "uitleg": "The worksheet requires at least three states for every process. The answer key says for the slagboom \"`dicht` en `open`; twee is hier genoeg\", and the milestone criteria and lesson plan also allow two. Slagboom pairs will get stuck looking for a third state. The exit-ticket answers in the slides.md notes also say \"ten minste drie toestanden\", which would mark a correct slagboom answer (dicht, open) as wrong.",
+        "voorstel": "\"Gebruik bij de kamer en de plantenbak minstens drie toestanden; bij de slagboom zijn twee genoeg.\" Voeg in de exit-ticketnotitie in slides.md en in antwoorden.md ook toe dat bij de slagboom twee toestanden goed zijn."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet (step 2a) demands at least three states without exception, while the answer key, the milestone criteria and the lesson plan accept two (`dicht`, `open`) for the slagboom. The exit-ticket notes in slides.md and antwoorden.md also say at least three, although antwoorden.md then lists only two for the slagboom.",
+        "voorstel": "werkblad.md: \"Gebruik bij de kamer en de plantenbak minstens drie toestanden; bij de slagboom zijn twee genoeg.\" Notitie in slides.md: \"2: kamer en plantenbak minstens drie toestanden, waaronder fout; slagboom minstens twee (dicht en open) (doel 2).\" antwoorden.md, exit-ticket 2: \"Kamer en plantenbak: minstens drie toestanden (uit, aan, fout). Slagboom: twee is genoeg (dicht, open).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik vraag: \"De wens zag geen verschil. Waarom niet?\" Omdat \"lekker warm\" niet te meten is.",
+        "uitleg": "The explanation does not hold at this click. Requirement 1 is measurable and also shows no difference (both thermostats have 0 s outside the band). The difference only appears with requirement 2, because neither the wish nor requirement 1 says anything about switching. A student can rightly object that the measurable requirement saw no difference either. lesplan.md repeats this question and answer.",
+        "voorstel": "Stel de vraag na klik 2: \"Waarom zag de wens dit verschil niet?\" Antwoord: \"De wens zegt niet wat je meet en niets over schakelen.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Bij de slagboom komen er bij de storing twee auto's vlak na elkaar; dan tellen alleen S1 en S3.",
+        "uitleg": "In scenarios.py the fault scenario for the slagboom is `Slagboom((3000, 3600, 4200))` with `autos=3`, so three cars arrive close together, not two.",
+        "voorstel": "\"Bij de slagboom komen er bij de storing drie auto's vlak na elkaar; dan tellen alleen S1 en S3.\""
+      },
+      "tweede": null
+    }
+  ]
+}

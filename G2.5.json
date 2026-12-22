@@ -1,0 +1,124 @@
+{
+  "les": "G2.5",
+  "map": "lessen/G-algoritmiek/G2-berekenbaarheid/G2.5-eindopdracht-haalbaar",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "De enige zekere methode is alle routes proberen.",
+        "uitleg": "This is false, and so is the matching knapsack claim (\"De enige zekere methode is alle combinaties proberen.\"). Exact methods much faster than brute force exist. Held-Karp dynamic programming solves a 25-city tour in about 24² × 2²⁴ ≈ 10¹⁰ steps, which is seconds at 10⁹ per second, not 20 million years. Knapsack can be solved exactly with dynamic programming (integer weights) or branch-and-bound. Students would have to unlearn this.",
+        "voorstel": "Rondreis: \"Alle routes proberen is de eenvoudigste zekere methode, maar die wordt al snel te traag.\" Rugzak: \"Alle combinaties proberen is de eenvoudigste zekere methode, maar die wordt al snel te traag.\" Ook bij situatie 2 en 5 erbij zetten: \"door alles te proberen\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Held-Karp finds the guaranteed shortest tour in O(n²·2ⁿ), about 10¹⁰ steps for 25 cities instead of 20 million years, and my run solved 20 cities in under 1 s; dynamic programming solved 60-item knapsacks with integer weights (capacity 1000) in about 0.01 s. The error reaches further than the two glossary lines: situations 2 and 5 on slide 3 and Sam's \"te traag\" only hold if you try every possibility.",
+        "voorstel": "verkennen.json, rondreis: \"Alle routes proberen is de eenvoudigste zekere methode, maar die wordt al snel te traag. Er bestaan slimmere zekere methoden.\" Rugzak: \"Alle combinaties proberen is de eenvoudigste zekere methode, maar die wordt al snel te traag. Er bestaan slimmere zekere methoden.\" Drievakken.vue: \"De kortste rondreis langs 25 steden vinden door alle routes te proberen\" en \"De beste rugzak met 60 voorwerpen vinden door alle combinaties te proberen\". Werkblad casus 2: \"Sam wil iedere ochtend het beste antwoord op één vraag, met zekerheid, en wil daarvoor alle mogelijkheden proberen.\"",
+        "bron": "https://en.wikipedia.org/wiki/Held%E2%80%93Karp_algorithm",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Niet op tijd ingeleverd:** beoordeeld wordt wat er om 0:44 is.",
+        "uitleg": "The same lesson plan says a student who is not finished at 0:44 finishes at home: \"maakt de rest thuis af (hoogstens 15 minuten, inleveren de volgende schooldag)\", and under Huiswerk \"wat niet binnenkomt, krijgt bij die onderdelen niveau 0\". So the teacher cannot tell whether the homework part counts for the grade. antwoorden.md has the same 0:44 rule.",
+        "voorstel": "**Niet op tijd ingeleverd:** beoordeeld wordt wat er de volgende schooldag is ingeleverd (wie om 0:44 niet klaar was, mag thuis hoogstens 15 minuten afmaken). Voor later inleveren zonder geldige reden gelden de regels van de school."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan says the work as it stands at 0:44 is graded, but also lets unfinished students complete it at home (at most 15 minutes, due the next school day) and gives level 0 only for what never arrives. antwoorden.md repeats the 0:44 rule, so a teacher cannot tell whether the homework part counts.",
+        "voorstel": "**Niet op tijd ingeleverd:** beoordeeld wordt wat er uiterlijk de volgende schooldag is ingeleverd (wie om 0:44 niet klaar was, maakt het advies thuis af, in hoogstens 15 minuten). Voor later inleveren zonder geldige reden gelden de regels van de school.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| Bij elke casus staat een zin over wat ik niet zeker weet | |",
+        "uitleg": "The checklist, the criteria table (\"vier zinnen per casus\") and grading part 6 require a \"niet zeker\" sentence for every case. Casus 3 never asks for one: a is the kind, b the reason, c what Noor can do, d what that cannot do. The model answers for casus 3 have no such sentence either. Students can lose points on part 6 for following the questions exactly.",
+        "voorstel": "Zet bij casus 3: \"Je antwoorden a tot en met d samen zijn je advies aan Noor. Antwoord d (wat jouw oplossing niet kan) telt als de zin over wat niet zeker is.\" en pas de inleverlijst daarop aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The checklist and grading parts 6 require a \"niet zeker\" sentence for every case, but casus 3 questions a to f never ask for one, and its model answers do not label any sentence as such. Question d (what the workaround cannot do) comes close, but the lesson never says that it counts.",
+        "voorstel": "Werkblad, onder de inleiding van casus 3: \"Je antwoorden a tot en met d samen zijn je advies aan Noor. Antwoord d (wat jouw oplossing niet kan) is de zin over wat niet zeker is.\" Zet dezelfde opmerking bij het modelantwoord van 3c en 3d in lesplan.md en antwoorden.md.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "De grens van een minuut uit G2.4 scheidt haalbaar van te traag",
+        "uitleg": "The answer key and lesson plan call 1 million scores, about 500 s or more than 8 minutes, \"Nog haalbaar\", although that is far above one minute. The slide 4 notes also define te traag as \"niet binnen een mensenleven\", while situation 5 (about 36 years) is classed as te traag. The worksheet uses a third criterion, \"binnen de tijd die je wilt wachten\". A student applying the one-minute rule would call 8 minutes te traag.",
+        "voorstel": "Haalbaar is: binnen de tijd die je wilt wachten. In G2.4 kozen we daarvoor een minuut; voor een andere taak kan die grens anders liggen (8 minuten kan best). Schrap in de notities van slide 4 \"niet binnen een mensenleven\" en schrijf \"niet binnen de tijd die je wilt wachten\"."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan and slide 4 notes say the one-minute limit separates haalbaar from te traag, yet 1 million scores (about 500 s) is called \"Nog haalbaar\". The same notes also define haalbaar as \"within the time you want to wait\" and te traag as \"not within a lifetime\", although the 36-year case counts as te traag.",
+        "voorstel": "Lesplan, slide 4: \"Haalbaar is: binnen de tijd die je wilt wachten. In G2.4 kozen we daarvoor een minuut; bij een andere taak kan die grens anders liggen (8 minuten kan dan nog prima). G2.3 liet zien dat onmogelijk niet afhangt van de snelheid van de computer.\" Notities slide 4: vervang \"niet binnen een mensenleven\" door \"niet binnen de tijd die je wilt wachten\", en \"de grens van een minuut was het verschil tussen A en B\" door \"de grens van een minuut was daar onze keuze voor de tijd die we wilden wachten\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Vierde regel: ik stel bij mijlpaal 4 of 5 een vraag aan elke leerling over het eigen advies",
+        "uitleg": "The slide notes promise one question, at milestone 4 or 5, and the slide 12 notes plan a question only at milestone 4. The grading model computes part 7 as \"het gemiddelde van de regelvraag bij mijlpaal 4 en de vraag bij het inleveren\", so it needs two questions per student. A teacher following the slides would be missing one of the two scores.",
+        "voorstel": "Vierde regel: ik stel elke leerling twee vragen over het eigen advies, een bij mijlpaal 4 en een bij het inleveren. (Plan de tweede vraag ook in bij slide 12, of baseer onderdeel 7 op één vraag.)"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide 11 notes promise one question per student at milestone 4 or 5, and the slide 12 notes plan one only at milestone 4. The grading model averages two questions (milestone 4 and at hand-in, or in a conversation that only happens on a level 0 or warning signals), so most students would lack the second score.",
+        "voorstel": "Notities slide 11: \"Vierde regel: ik stel elke leerling twee vragen over het eigen advies, een bij mijlpaal 4 en een bij het inleveren.\" Voeg bij de notities van slide 12 toe: \"Mijlpaal 5: bij het inleveren stel ik elke leerling een tweede regelvraag en noteer ik het niveau.\" Is daar geen tijd voor, baseer onderdeel 7 dan in lesplan.md en antwoorden.md op alleen de vraag bij mijlpaal 4.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, deelt andersom.",
+        "uitleg": "Option A is 0,005 s. Dividing the wrong way round gives 10⁹ : (5 × 10⁹) = 0,2 s, not 0,005 s. The value 0,005 s comes from 5 × 10⁹ : 10¹², a wrong power of ten. The lesson plan repeats this (\"A deelt andersom\").",
+        "voorstel": "Wie A kiest, rekent met een verkeerde macht van tien (10¹² stappen per seconde). Pas dit ook in het lesplan aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "**3b, model.** Het stopprobleem is bewezen onmogelijk:",
+        "uitleg": "Worksheet question 3b tells students to use the words \"stopprobleem, onberekenbaar en tegenspraak\". The model answer uses neither \"onberekenbaar\" nor \"tegenspraak\", so it does not meet the question's own requirement. The same text is in lesplan.md.",
+        "voorstel": "Voeg aan het model toe: \"Het probleem is dus onberekenbaar. Dat is bewezen: als je aanneemt dat zo'n programma bestaat, kun je er een programma mee maken dat tot een tegenspraak leidt.\""
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "les": "J1.2",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.2-functioneel-zonder-bijwerkingen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "`aantal` is een apart vakje met 3.",
+        "uitleg": "The drawing is of memory during the call, but `aantal` does not exist then: in `aantal = voeg_toe(namen, \"Yara\")` it is only created after the function has returned. A student who correctly leaves it out would be marked wrong. The worksheet (1b) also lists `aantal` among the names that hang on the row. The moment is not fixed either: before `append` the row has 2 boxes, after it 3.",
+        "voorstel": "Antwoord: \"`aantal` bestaat tijdens de aanroep nog niet: het krijgt pas na `return` de waarde 3.\" Werkblad 1b: \"Teken het geheugen vlak vóór `return`. Welke namen bestaan er dan (`namen`, `lijst`, `naam`, `aantal`), en waaraan hangen ze?\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran the code: `aantal` does not exist during the call, because it is only assigned after `voeg_toe` returns, yet the answer key draws it as a box with 3. The worksheet also lists it among the names, so a student who correctly leaves it out would be marked wrong, and the row has 2 or 3 boxes depending on the unspecified moment.",
+        "voorstel": "Werkblad 1b: \"Teken het geheugen vlak vóór `return`: de rij vakjes en de namen die dan bestaan. Welke van de namen `namen`, `lijst`, `naam` en `aantal` hangen aan de rij, en welke bestaat nog niet?\" Antwoord 1b: \"Vlak vóór `return`: één rij met `\"Sam\"`, `\"Noor\"` en `\"Yara\"`, met de kaartjes `namen` en `lijst`. `naam` is een aparte naam voor `\"Yara\"`. `aantal` bestaat nog niet: het krijgt pas na `return` de waarde 3.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Iets wat een functie buiten zichzelf verandert, terwijl je dat niet vroeg, zoals een lijst die buiten de functie ligt.",
+        "uitleg": "A side effect does not have to be unwanted: a function written to print or to append still has a side effect. This definition would make a student say that an intended `print` is not one. It conflicts with the worksheet (\"iets tonen of iets opslaan\") and slide 8. The shorter version for slide 12 (\"terwijl je dat niet vroeg\") has the same problem.",
+        "voorstel": "Alles wat een functie buiten zichzelf verandert of doet, naast het teruggeven van een waarde, ook als dat de bedoeling is: een meegegeven lijst of globale variabele veranderen, iets tonen of opslaan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "A side effect is any observable effect besides returning a value, whether intended or not, so \"terwijl je dat niet vroeg\" is wrong. It also conflicts with the worksheet and slide 8, which count an intentional `print` or save, and it appears in both glossary entries of verkennen.json (slides 4 and 12).",
+        "voorstel": "Alles wat een functie naast het teruggeven van een waarde doet dat je erbuiten kunt merken, ook als dat de bedoeling is: een meegegeven lijst of een globale variabele veranderen, iets tonen of opslaan.",
+        "bron": "https://en.wikipedia.org/wiki/Side_effect_(computer_science)",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**e.** Een programma kan niet alleen uit zuivere functies bestaan.",
+        "uitleg": "The lesson defines functional as \"Een programma van alleen zuivere functies\" (lesplan.md, slide 14 row and Misconcepties table; slide 14: \"alleen zuivere functies, niets verandert\"). If a program cannot consist only of pure functions, as exercise 4e and its answer say, then by that definition no functional program can exist.",
+        "voorstel": "Maak de definitie overal: \"Functioneel: je bouwt de kern van een programma uit zuivere functies; bijwerkingen (invoer, tonen, opslaan) zet je alleen aan de rand.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 14, its notes and the lesson plan define functional as a program of only pure functions, while worksheet 4e and its answer say a program cannot consist only of pure functions. The lesson plan mentions putting side effects at the edge only as vwo material and never adjusts the definition.",
+        "voorstel": "Overal: \"Functioneel: je bouwt de kern van een programma uit zuivere functies; bijwerkingen (invoer, tonen, opslaan) zet je aan de rand.\" Titel van slide 14: \"Functioneel: bouw met <Marker>zuivere</Marker> functies\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Wat valt je op aan de volgorde waarin je de functies schrijft en de volgorde waarin ze werken?",
+        "uitleg": "Students write the definitions in the order `alleen_even`, `kwadrateer`, `som`, which is exactly the order in which they run. The answer key (\"wat je het laatst schrijft, werkt het eerst\") is only true for the names in the nested call `som(kwadrateer(alleen_even(getallen)))`, so a student who answers \"the same order\" is right for the question as asked.",
+        "voorstel": "Vergelijk in de regel met `print` de volgorde waarin de functienamen staan (van links naar rechts) met de volgorde waarin de functies werken. Wat valt je op?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The worksheet lists the functions as `alleen_even`, `kwadrateer`, `som`, and a traced run shows they execute in that same order. The key's \"wat je het laatst schrijft, werkt het eerst\" only holds for the names in the nested call, which the question does not say.",
+        "voorstel": "Kijk naar de regel met `print`. Vergelijk de volgorde waarin de drie functienamen daar van links naar rechts staan met de volgorde waarin de functies werken. Wat valt je op?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Een **bijwerking** is alles wat een functie doet buiten zijn `return`",
+        "uitleg": "Read literally, `resultaat.append(...)` in exercise 3c is something the function does besides `return`, so by this definition it would be a side effect, while the answer key says it is not. The definition never says the effect must be visible outside the function. The same wording appears in lesplan.md, antwoorden.md and the slide 8 notes.",
+        "voorstel": "Een **bijwerking** is alles wat een functie naast zijn `return` doet dat je buiten de functie kunt merken: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of iets opslaan."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "\"Alles wat een functie doet buiten zijn `return`\" read literally includes `resultaat.append` on a local list, which exercise 3c says is not a side effect. The missing condition is that the effect must be noticeable outside the function, which students need in order to answer 3c.",
+        "voorstel": "Een **bijwerking** is alles wat een functie naast zijn `return` doet dat je buiten de functie kunt merken: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of iets opslaan.",
+        "bron": "https://en.wikipedia.org/wiki/Side_effect_(computer_science)",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk: havo opdracht 3, vwo 3b en 4.",
+        "uitleg": "The lesson plan table gives vwo \"3a in de les, 3b en 3c huiswerk\" plus exercise 4 as homework. The slide notes leave out 3c, which the lesson plan names as one of the vwo-specific goals.",
+        "voorstel": "Huiswerk: havo opdracht 3, vwo 3b, 3c en 4."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The lesson plan table makes both 3b and 3c (plus exercise 4) homework for vwo, but the slide 16 notes say only \"vwo 3b en 4\". A teacher following the notes would drop 3c, which the plan lists as a vwo goal.",
+        "voorstel": "Huiswerk: havo opdracht 3, vwo 3b, 3c en 4.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "niet zuiver, ook al verandert er niets in het geheugen",
+        "uitleg": "`random()` does change something in memory: it advances the internal state of Python's global random generator, which is why the next call returns a different number. The same claim is in the slide 11 notes (\"niets verandert\") and in lesplan.md under Moment 2 (\"er verandert niets\").",
+        "voorstel": "Niet zuiver: dezelfde aanroep geeft elke keer iets anders (de toevalsgenerator houdt zelf een verborgen toestand bij die bij elke aanroep verandert)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "de naam functioneel komt terug in de vooruitblik en in J1.3",
+        "uitleg": "The preview on slide 18 (\"Kun je een functie doorgeven? Volgende les: map, filter, reduce\") and its notes never use the word \"functioneel\". A teacher who skips slide 14 on this assurance will not get the term again in this lesson's preview.",
+        "voorstel": "Sla slide 14 over en noem de naam functioneel zelf bij de vooruitblik op slide 18."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De klas let op het aantal rijen in het geheugen.",
+        "uitleg": "These are the notes for slide 5, which shows only code and one line of output: there is no memory drawing or animation, so there are no rows to look at. lesplan.md (slide 5) gives the same instruction.",
+        "voorstel": "Teken op het bord de twee rijen: `punten` aan [3, 5] en `nieuw` aan [6, 10], en laat de klas het aantal rijen tellen."
+      },
+      "tweede": null
+    }
+  ]
+}

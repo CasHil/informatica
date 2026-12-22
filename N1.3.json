@@ -1,0 +1,146 @@
+{
+  "les": "N1.3",
+  "map": "lessen/N-security/N1-risicoanalyse/N1.3-kwetsbaarheden-in-software",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie D kiest, vergeet dat hoofdletters rol=beheerder niet in iets anders veranderen",
+        "uitleg": "This is false for the code on slide 10. If the name is uppercased, the line becomes `naam=SAM;ROL=BEHEERDER;rol=gast`. `\"rol=beheerder\" in regel` is case-sensitive, so it returns False and option D does stop this attack. A student who traces the code can rightly argue for D. lesplan.md repeats the claim: \"C of D: lengte of hoofdletters veranderen niets aan de opdracht.\"",
+        "voorstel": "Change option D to \"De naam in kleine letters zetten\" (the attack then still works), and write in the notes and lesson plan: \"Wie D kiest: in kleine letters blijft rol=beheerder gewoon in de naam staan.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran the slide 10 code: the uppercased name gives `naam=SAM;ROL=BEHEERDER;rol=gast` and `is_beheerder` returns False, while the original and lowercased names return True. Option D therefore does stop this attack but is marked wrong, and both the slide notes and lesplan.md claim otherwise.",
+        "voorstel": "Optie D op de dia: \"De naam in kleine letters zetten\". Notitie: \"Wie D kiest, vergeet dat rol=beheerder in kleine letters gewoon in de naam blijft staan.\" Lesplan: \"C of D: de naam langer maken of in kleine letters zetten verandert niets aan de opdracht.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "De functie `is_beheerder(naam)` bouwt zo'n regel met de ingetypte naam en kijkt of `rol=beheerder` erin staat.",
+        "uitleg": "This contradicts the code on slide 10. There `maak_profielregel(naam)` builds the line, and `is_beheerder(regel)` takes a finished line and only checks whether `rol=beheerder` is in it. Students reading both will be confused about which function does what.",
+        "voorstel": "De functie `maak_profielregel(naam)` bouwt zo'n regel met de ingetypte naam; `is_beheerder(regel)` kijkt of `rol=beheerder` erin staat."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "On slide 10, `maak_profielregel(naam)` builds the line and `is_beheerder(regel)` only checks a finished line. The intro in verkennen.json merges the two into a non-existent `is_beheerder(naam)`.",
+        "voorstel": "Elke gebruiker staat als regel in de vorm `naam=Sam;rol=gast`. De functie `maak_profielregel(naam)` bouwt zo'n regel met de ingetypte naam, en `is_beheerder(regel)` kijkt of `rol=beheerder` erin staat. Bedenk eerst wat eruit komt en klik dan op **Volgende**.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Dit is dezelfde tabel als op slide 4, nu met controle.",
+        "uitleg": "The inputs are not the same. Slide 4 has 2, 0, -3, 1000 and the text \"2\". Slide 8 (\"Dezelfde invoer, nu met controle\") has 2, 0, -3, 1000 and 2.5. lesplan.md also tells the teacher to say it is the same input as on slide 4.",
+        "voorstel": "Dit zijn de getallen van slide 4, nu met controle; in plaats van het woord \"2\" staat er 2.5. (Adjust the sentence in lesplan.md in the same way.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Welke invoer breekt `half`, en waarom?",
+        "uitleg": "The slide asks \"waarom\". The worksheet exit ticket asks \"welke eigenschap (geheim, kloppend of bereikbaar) raakt dat?\", and lesplan.md asks \"wat raakt dat?\". The model answer and learning goal 1 require the property (beschikbaarheid), so a student following the slide may only answer \"je deelt door nul\".",
+        "voorstel": "Welke invoer breekt `half`, en welke eigenschap raakt dat?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The projected exit ticket asks \"en waarom?\", but the worksheet ticket and lesplan.md ask which property is affected, and the model answer and learning goal 1 require it. A student answering from the slide may leave out beschikbaarheid.",
+        "voorstel": "1. Welke invoer breekt `half`, en welke eigenschap (geheim, kloppend of bereikbaar) raakt dat?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**d.** (T2) Alle tests behalve de gewone (`bestel_veilig(2)`)",
+        "uitleg": "With the limit raised to 6, `assert bestel_veilig(4) == 10.0` still passes. Only the tests for 5 (now returns 12.5) and -3 (message changed) fail. A student who answers that only those two must change is defensibly right, but the key would mark this wrong. The 4 test only needs changing if it must remain a boundary test, and the question does not ask for that.",
+        "voorstel": "De tests met 5 en -3 falen (5 is nu geldig en de melding noemt een andere grens). De test met 4 slaagt nog, maar is geen randgeval meer: vervang de randen door 6 en 7. Ook goed: alleen 5 en -3, met de opmerking dat die falen."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the tests with the limit at 6: the tests for 2 and 4 still pass, while those for 5 (now 12.5) and -3 (message changed) fail. Changing the 4 test is only needed to keep it a boundary test, and an invalid test with text such as \"2\" would not need changing either, so the key is too strict.",
+        "voorstel": "**d.** (T2) De test met 5 faalt (5 is nu geldig: 12.5) en de test met -3 faalt (de melding noemt een andere grens). De tests met 2 en 4 slagen nog. Om de randen te blijven testen, vervang je 4 en 5 door 6 en 7. Een ongeldige test die de grens niet noemt, zoals `bestel_veilig(\"2\")`, hoeft niet te veranderen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "C: weggooien helpt niet.",
+        "uitleg": "Removing a vulnerable library (and its use) does remove that vulnerability, so this would teach a misconception. Option C on slide 15 is \"De bibliotheek niet meer noemen\", which is not the same as removing it. The notes on slide 15 repeat it: \"denkt dat weggooien helpt\".",
+        "voorstel": "C: de bibliotheek niet meer noemen verandert niets; de zwakke code zit nog in je programma. (Adjust the slide 15 notes in the same way.)"
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "\"Weggooien helpt niet\" is false: OWASP lists removing unused dependencies as a way to prevent vulnerable components. Option C only says to stop mentioning the library, which is not the same as removing it from the program, and the slide 15 notes make the same mix-up.",
+        "voorstel": "Lesplan: \"C: de bibliotheek niet meer noemen verandert niets; de zwakke code zit nog in je programma.\" Notitie bij dia 15: \"Wie C kiest, denkt dat niet meer noemen genoeg is, maar de code van de bibliotheek wordt nog gewoon gebruikt.\"",
+        "bron": "https://owasp.org/Top10/2021/A06_2021-Vulnerable_and_Outdated_Components/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeg: een invoercontrole komt vóór het rekenen; loop slide 8 nog eens na",
+        "uitleg": "The code that shows checking before calculating (\"Controleer eerst, reken dan\") is on slide 7. Slide 8 is only the table of results with and without the check. The slide 9 notes have the same wrong number (\"ik loop slide 8 nog eens na\").",
+        "voorstel": "loop slide 7 nog eens na (in both lesplan.md and the slide 9 notes)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Alles wat een gebruiker aan een programma geeft, zoals een getal dat iemand intypt.\"",
+        "uitleg": "The lesson defines invoer more broadly, as \"alles wat van buiten komt: getypt, een bestand, een bericht\" (worksheet, slide 5 notes, lesson plan). This definition suggests that only what a user types counts. It appears twice in verkennen.json.",
+        "voorstel": "Alles wat van buiten het programma komt: wat iemand typt, een bestand of een bericht van een andere computer."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Je test met -3 broodjes. Wat voor testgeval is dat?",
+        "uitleg": "The type of test case depends on the requirement, but the slide does not give it. \"1 tot en met 10\" appears only in the speaker notes and lesson plan, so students cannot tell where the boundaries are when choosing between \"randgeval\" and \"ongeldig geval\".",
+        "voorstel": "Add under the title: \"Eis: je bestelt 1 tot en met 10 broodjes.\""
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "les": "O3.2",
+  "map": "lessen/O-usability/O3-ontwerpen/O3.2-practicum-ontwerpen-testen-verbeteren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Drie plekken met kleur en het woord \"vrij\" of \"bezet\"",
+        "uitleg": "Version 1 of screen 2 already shows colour and the word \"vrij\" or \"bezet\". Yet verbeterpunt C says \"de plekken zagen er allemaal hetzelfde uit\", and its fix is to add a green bar and the word \"vrij\", with \"bezet\" in grey. Problem C and its fix make no sense against this screen.",
+        "voorstel": "Beschrijf scherm 2 in versie 1 als: \"Drie plekken die er hetzelfde uitzien (tafelnummer en kleine grijze tekst over de status); knop Boek deze plek groot onderaan\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In antwoorden.md, version 1 of screen 2 already has \"Drie plekken met kleur en het woord 'vrij' of 'bezet'\". Verbeterpunt C says the spots all looked the same and adds exactly that colour and word, and nothing nearby resolves this.",
+        "voorstel": "In de schermentabel, scherm 2, kolom 'Wat staat erop?': \"Drie plekken die er hetzelfde uitzien, met alleen in kleine grijze letters 'vrij' of 'bezet'; knop Boek deze plek groot onderaan\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Een doel aan de rand telt als heel breed",
+        "uitleg": "This holds for a mouse, because the pointer stops at the screen edge. It does not hold for a finger on a touchscreen, which can simply miss past the edge. The practicum apps are phone apps (one hand, gloves), so students may put buttons in a corner and cite Fitts. That also clashes with slide 3, where the small button in the corner is the Fitts problem.",
+        "voorstel": "Een doel raak je sneller als de verhouding afstand : breedte kleiner is. Met een muis telt een doel aan de rand als heel breed, omdat de aanwijzer daar stopt; op een aanraakscherm geldt dat niet. | Maak vaak gebruikte knoppen groot en dichtbij (op een telefoon: binnen bereik van de duim)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Nielsen Norman Group states that edge placement helps with a mouse or trackball but gives no advantage on touchscreens, because only the pointer is stopped by the edge. The werkblad states the rule without that limit and advises corners and edges, while the practicum apps are phone apps.",
+        "voorstel": "| Fitts (O1.3) | Een doel raak je sneller als de verhouding afstand : breedte kleiner is. Met een muis telt een doel aan de rand als heel breed, omdat de aanwijzer daar stopt; op een aanraakscherm geldt dat niet | Maak vaak gebruikte knoppen groot en dichtbij (op een telefoon: binnen bereik van de duim). Bij bediening met een muis helpt ook een hoek of rand |",
+        "bron": "https://www.nngroup.com/articles/fitts-law/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "de rondes duren dan 4 minuten",
+        "uitleg": "In a group of six, three pairs each need a test round for their prototype: 3 × 4 = 12 minutes. The testing block is only 10 minutes (0:24 to 0:34, two rounds of 5). The lesson plan repeats the 4-minute rounds.",
+        "voorstel": "de rondes duren dan 3 minuten (samen 9 minuten); pas dit ook aan in het lesplan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "With three pairs, each prototype needs its own round, so three rounds of 4 minutes take 12 minutes. The testing block is only 10 minutes (0:24 to 0:34), and both antwoorden.md and lesplan.md give the 4-minute figure.",
+        "voorstel": "In antwoorden.md: \"de drie rondes duren dan elk 3 minuten (samen 9 minuten, ongeveer anderhalve minuut per tester)\". In lesplan.md: \"of maak je één groep van zes met drie rondes van 3 minuten\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "'De tekst eerst: die is makkelijk'",
+        "uitleg": "Option A refers to \"de tekst\", but the question never mentions a text problem, so students cannot tell which of the two problems is meant. The question also does not say what is being asked (which one to tackle first).",
+        "voorstel": "Titel: \"Wat pak je eerst: een knopprobleem (twee testers, ernst 3) of een tekstprobleem (één tester, ernst 1)?\""
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Option A mentions \"De tekst\", but neither the question, the slide nor its notes introduce a text problem. The title also does not say that students must choose which problem to tackle first.",
+        "voorstel": "Titel: \"Wat pak je eerst: twee testers ernst 3, of één tester ernst 1?\" Optie A: \"Het tweede: dat is vast makkelijker\". De andere opties blijven gelijk.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Klik 4: niemand had zijn verwachting opgeschreven, dus niemand kan laten zien dat hij gelijk had.",
+        "uitleg": "Just before click 1, every student writes down A, B or C with a model word as the reason, so they did record a prediction and can show whether they were right. Students are likely to object. What is missing is a testable expectation with a number, set beforehand.",
+        "voorstel": "Klik 4: jullie schreven wel een letter op, maar niemand had vooraf een getal opgeschreven (wanneer gaat het mis?), dus niemand kan zeggen of zijn verwachting precies klopte."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "dan laat ik O2.3, slide 10 tot en met 13 nog een keer zien",
+        "uitleg": "The lesson plan gives a different range for the same remediation (moment 3): \"O2.3, slide 9 tot 12 opnieuw\".",
+        "voorstel": "Controleer de slidenummers in O2.3 en zet in de notitie en in het lesplan dezelfde reeks."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Vwo: ook A, of een argument waarom A kan wachten",
+        "uitleg": "Everywhere else vwo must deliver three verbeterpunten (lesson plan, worksheet, slide 15). The example has only problems A, B and C, so accepting an argument instead of a point for A would leave a vwo pair with only two.",
+        "voorstel": "Vwo: ook een verbeterpunt voor A (drie verbeterpunten)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "niet getest: geen tester kreeg Mislukt",
+        "uitleg": "The milestone 4 check requires \"klopt\" or \"klopt niet\" for every design choice, and the worksheet says the same. The model dossier uses a third value. Pairs whose testers never reach Mislukt will not know whether this is allowed.",
+        "voorstel": "Voeg bij mijlpaal 4 en op het werkblad \"niet getest (met reden)\" toe als derde mogelijkheid."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Ordenen | 14 | 4 min | Matrix, ernst, score, ramp (blad 3) | ja | ja, met een reden bij elke ernst |",
+        "uitleg": "This table requires a reason for each severity from vwo only. The milestone 3 check in the same plan and in the answer key asks \"Ernst 1 tot 4 met reden\" of everyone.",
+        "voorstel": "Kies één eis, bijvoorbeeld bij mijlpaal 3: \"Ernst 1 tot 4 (vwo met reden)\", ook in antwoorden.md."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "De tester leest de datum zonder het scherm te kantelen (Roosterbord, zon)",
+        "uitleg": "This is listed as a good, countable expectation but has no number. The worksheet requires \"een aantal bij een taak\", and the exit-ticket key calls an expectation without a number only half correct.",
+        "voorstel": "2 van 2 testers lezen de datum zonder het scherm te kantelen (Roosterbord, zon)"
+      },
+      "tweede": null
+    }
+  ]
+}

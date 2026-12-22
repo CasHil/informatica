@@ -1,0 +1,113 @@
+{
+  "les": "Q1.1",
+  "map": "lessen/Q-maatschappij/Q1-impact/Q1.1-winnaars-en-verliezers",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Elk antwoord met reden is goed; minstens één van de twee gebruikt de chat niet.",
+        "uitleg": "The key requires that the winner or the loser is a non-user, but worksheet 4b does not ask for this: \"Noem een winnaar en een verliezer. Schrijf erbij of ze de chat gebruiken.\" A student who names two users (winner: a pupil who gets the homework quickly; loser: a pupil kept busy by evening messages) answers the question correctly but would be marked wrong.",
+        "voorstel": "Zet in werkblad 4b: \"Noem een winnaar en een verliezer, van wie minstens één de chat niet gebruikt. Schrijf erbij of ze de chat gebruiken.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Worksheet 4b asks only for a winner and a loser and to state whether they use the chat, while the answer key adds that at least one of the two must be a non-user. A student who correctly names two users does what was asked but fails the key's requirement.",
+        "voorstel": "**b.** Noem een winnaar en een verliezer, van wie minstens één de chat niet gebruikt. Schrijf erbij of ze de chat gebruiken.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Sluipverkeer.vue",
+        "citaat": "'Zes bestuurders hebben de app. De woonstraat is nu net zo druk als de hoofdweg.',",
+        "uitleg": "At this click the animation shows 6 cars in the residential street and 10 - 6 = 4 cars on the main road, so the street is busier than the main road, not equally busy. Only the travel times are equal: 12 + 6 = 18 and 10 + 2 × 4 = 18.",
+        "voorstel": "'Zes bestuurders hebben de app. De woonstraat duurt nu net zo lang als de hoofdweg.',"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the component's model with 6 app users gives 6 cars in the residential street and 4 on the main road, with both travel times 18 minutes. The street is therefore not equally busy; only the travel time is equal.",
+        "voorstel": "'Zes bestuurders hebben de app. De rit door de woonstraat duurt nu net zo lang als die over de hoofdweg.',",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Dat is het verschil tussen kan en vinden uit F2.1.",
+        "uitleg": "The sentence before it contrasts what can happen in a model with what happens in a real neighbourhood. F2.1's distinction, as this lesson plan states it, is \"wat de techniek kan tegenover wat mensen ervan vinden of maken\": technical possibility versus people's opinion or use. Students would learn a wrong meaning of that pair. The speaker notes of slide 6 make the same link: \"(kan en vinden uit F2.1)\".",
+        "voorstel": "Schrap de verwijzing naar \"kan en vinden\" in het lesplan en in de notities van slide 6, of vervang de zin door: \"Of het in een echte wijk ook zo gaat, moet je onderzoeken.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan defines the F2.1 pair as what the technology can do versus what people think of it or make of it, and slide 2 uses \"kan\" for technical possibility. The model-versus-real-neighbourhood contrast is a different distinction, yet both the lesson plan and the slide 6 notes call it \"kan en vinden\".",
+        "voorstel": "Lesplan: vervang \"Dat is het verschil tussen kan en vinden uit F2.1.\" door \"Of het in een echte wijk ook zo gaat, moet je onderzoeken.\" Notities slide 6: \"Ik zeg erbij: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte wijk gebeurt. Of het daar ook zo gaat, moet je onderzoeken.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fouten: \"de bewoner\" of \"de koper\" (gebruikt hem wel), en \"het bedrijf\" (verkoopt hem).",
+        "uitleg": "The exit ticket asks for a winner and a loser who do not use the doorbell, and the company selling it does not use it: the suggested check \"Gebruikt die persoon de deurbel?\" gives \"no\". Answer 3a of the same key accepts the provider as a non-user winner: \"De gemeente wint [...] (zij gebruikt de app niet zelf, ze biedt hem aan)\". So an equivalent correct answer is accepted in one place and marked wrong in another.",
+        "voorstel": "Reken \"het bedrijf\" als winnaar goed (het gebruikt de deurbel niet en verdient eraan), ook in de notities van slide 18; of zet in de exit-ticketvraag en in opdracht 3a dat de aanbieder niet meetelt."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The exit ticket only requires a winner and a loser who do not use the doorbell, and a company that sells it fits as a winner, but the answer key and the slide 18 notes reject it. The same answer file accepts the provider as a non-user in 3a (the municipality) and lists the step company as a valid answer in 2a.",
+        "voorstel": "Antwoorden, exit-ticket 1: \"Veelgemaakte fouten: \"de bewoner\" of \"de koper\" (gebruikt hem wel). \"Het bedrijf dat de deurbel verkoopt\" is als winnaar ook goed (het verdient eraan); vraag dan om ook een groep te noemen die de bel in de straat merkt.\" Notities slide 18: vervang \"De bewoner zelf en het bedrijf dat de deurbel verkoopt tellen niet.\" door \"De bewoner zelf telt niet; het bedrijf dat de deurbel verkoopt mag als winnaar.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "of het filmen van de bewoner zelf als neveneffect zien.",
+        "uitleg": "By the lesson's definition (\"Een gevolg dat niet de bedoeling was\"), the resident being filmed and recorded every time they leave or come home is a side effect: the doorbell is meant to show who is ringing. A student giving this answer is correct but would be marked wrong.",
+        "voorstel": "Veelgemaakte fout: twee bedoelde effecten noemen. Ook goed als neveneffect: de bewoner zelf wordt gefilmd bij thuiskomen en weggaan."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson defines a side effect as a consequence that was not the purpose, and the stated purposes are seeing who rings and deterring burglars. Recording the resident's own comings and goings fits that definition, so listing it as a common mistake rejects a defensible answer.",
+        "voorstel": "Veelgemaakte fout: twee bedoelde effecten noemen. Ook goed als neveneffect: de bewoner zelf wordt gefilmd bij het thuiskomen en weggaan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "niet iedereen heeft de app; sommige straten zijn smaller en trager dan het model aanneemt;",
+        "uitleg": "\"Niet iedereen heeft de app\" is listed as an assumption that may differ in reality, but the model does not assume that everyone has the app; the worksheet says \"wie hem niet heeft, rijdt over de hoofdweg\", and the table runs from 0 to 6 app users.",
+        "voorstel": "Vervang \"niet iedereen heeft de app\" door \"in het model rijdt iedereen zonder app altijd over de hoofdweg, maar sommigen kennen de woonstraat zelf ook\"."
+      },
+      "tweede": null
+    }
+  ]
+}

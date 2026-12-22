@@ -1,0 +1,94 @@
+{
+  "les": "R2.2",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie vier of vijf cellen tekent, telt de buren van dode cellen niet (de cel boven het midden heeft drie). Wie twee cellen overhoudt, vergeet de geboorte.",
+        "uitleg": "Both diagnoses on slide 5 are wrong. A student who ignores the neighbours of dead cells gets no births, so only the middle cell survives (1 cell, not 4 or 5). Four or five cells come from letting the two end cells survive although each has only 1 neighbour (all 3 survive plus 2 births = 5). Forgetting births leaves 1 cell, not 2. The lesson plan says it correctly: \"meer dan drie cellen: laat levende cellen altijd leven\".",
+        "voorstel": "Wie vier of vijf cellen tekent, laat de uiteinden leven, terwijl die maar één buur hebben. Wie alleen de middelste cel overhoudt, vergeet de geboorte: de cel boven en onder het midden heeft precies drie buren."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the pattern: ignoring births leaves only the middle cell (1), and letting all three live cells survive plus the two births gives 5, so both diagnoses on slide 5 are wrong. Two cells would mean the student drew only the two births and dropped the surviving middle cell.",
+        "voorstel": "Wie vier of vijf cellen tekent, laat een of beide uiteinden leven, terwijl die maar één buur hebben. Wie alleen de middelste cel overhoudt, vergeet de geboorte: de cellen boven en onder het midden hebben precies drie buren. Wie alleen die twee nieuwe cellen tekent, vergeet dat de middelste cel met twee buren blijft leven.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Uit vijf cellen groeien er 121",
+        "uitleg": "The slide title shows the answer to the prediction the class is asked to make on this same slide. The note says \"De klas voorspelt eerst. Ik vraag: \"Hoeveel cellen leven er na 100 generaties?\"\", and the lesson plan says \"laat eerst een getal voorspellen\". Students can simply read 121 from the heading.",
+        "voorstel": "# Vijf cellen: hoeveel zijn het er na 100 generaties?"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The heading of slide 8 is visible before the first click and states 121. The speaker notes and the lesson plan both ask the class to predict that number on this slide, so students can simply read it off.",
+        "voorstel": "# Vijf cellen: hoeveel zijn het er na 100 generaties?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Sla slide 8 (de groei) en controle 4 (slide 13) over.",
+        "uitleg": "Slide 13 is not only check 4. It is the only explanation of a list of lists and `rooster[r][k]` (step 2 in the plan, learning goal 2), which slide 14 and exit-ticket question 2 rely on. The plan also says independent work starts only \"als controle 3, 4 en 6 goed gingen\", which cannot happen if check 4 is skipped.",
+        "voorstel": "Sla slide 8 (de groei) over. Houd slide 13 kort: leg rij en kolom uit en stel alleen de vraag over rooster[2][0]."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 13 is the only slide that explains a list of lists and `rooster[r][k]` (step 2, learning goal 2), and slide 14 and the exit ticket rely on it. The plan also says to start independent work only when check 4 went well, so skipping it conflicts with that.",
+        "voorstel": "> **Loopt de les uit?** Sla slide 8 (de groei) over en houd slide 13 kort: leg `rooster[r][k]` uit en vraag alleen `rooster[2][0]`. Opdracht 2d tot en met 2f worden dan huiswerk. Sla het exit-ticket nooit over.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Wijs op slide 11 de acht gele buurvakjes aan: het midden telt niet mee",
+        "uitleg": "Check 2 is asked after click 1, when the focused cell is (0,1) in the top row. BurenTeller then draws only 5 yellow neighbours: (0,0), (0,2), (1,0), (1,1) and (1,2). The slide note also refers to \"de acht gele vakjes eromheen\". Eight are visible only from click 3, cell (1,1).",
+        "voorstel": "Klik door naar klik 3 (rij 1, kolom 1) en wijs daar de acht gele buurvakjes aan: het midden telt niet mee. (Bij klik 1 zijn er aan de rand maar vijf.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Steeds 5 cellen. Er komen er niet bij en er verdwijnen er niet.",
+        "uitleg": "Cells do die and are born every generation; only the total stays 5. From generation 0 to 1, (0,1) and (2,0) die while (1,0) and (3,1) are born. The caption on the same page says \"er gaan cellen dood en er komen nieuwe bij\". The answer suggests that the same five cells move.",
+        "voorstel": "Steeds 5 cellen. Er gaan cellen dood en er komen er evenveel bij, dus het aantal blijft gelijk."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running generation 0 to 1 shows that (0,1) and (2,0) die while (1,0) and (3,1) are born; only the total stays 5. The answer says no cells are added or disappear, which contradicts the caption on the same page and suggests that the same five cells move.",
+        "voorstel": "Steeds 5 cellen. Er gaan cellen dood en er komen er evenveel bij, dus het aantal blijft gelijk.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    }
+  ]
+}

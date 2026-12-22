@@ -1,0 +1,89 @@
+{
+  "les": "G2.4",
+  "map": "lessen/G-algoritmiek/G2-berekenbaarheid/G2.4-practicum-moeilijk-probleem",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| \"Wat betekent 0 procent bij deze kaart?\" |",
+        "uitleg": "This milestone-2 question (also in lesplan.md and the slide 14 notes) doesn't fit the students' own results. The track A cards give 16%, 3% and 23%, so none is 0%. Track B uses \"procent van het beste\", where matching the best is 100% and 0% would mean the greedy rule scored no points, the opposite of the model answer. Only the example card A on slide 10 has 0%.",
+        "voorstel": "Vraag: \"Wat betekent 3 procent bij kaart zaad 6?\" (spoor A) of \"Wat betekent 100 procent bij set zaad 1?\" (spoor B), en pas het antwoord, het lesplan en de dianotitie daarop aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I recomputed the cards: track A gives 15.9%, 3.2% and 22.9% longer, and track B gives 100%, 96.3% and 94.8% of the best, so no standard card shows 0%. The question appears in antwoorden.md, lesplan.md (Mijlpaal 2) and the slide 14 notes, and on track B's scale 0% would mean no points at all, contradicting the model answer.",
+        "voorstel": "Vraag (antwoorden.md, lesplan.md en de notitie bij slide 14): \"Wat betekent het percentage bij deze kaart of set?\" Antwoord op niveau: \"Spoor A, bijvoorbeeld 3% bij zaad 6: op die kaart was de gulzige route 3% langer dan de beste route. Spoor B, bijvoorbeeld 96% bij zaad 3: op die set haalde de gulzige regel 96% van de punten van de beste rugzak.\" Een antwoord als \"het is bijna perfect\" is te mager: het gaat om één kaart of set.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klaarleggen: werkblad G2.4 (één per tweetal, plus een meetkaart per leerling)",
+        "uitleg": "lesplan.md says the worksheet is \"één per leerling, met de meetkaart op de laatste bladzijde\", and werkblad.md has the meetkaart attached, to be torn off. A teacher following the slide note would print half the worksheets and no usable separate meetkaarten.",
+        "voorstel": "Klaarleggen: werkblad G2.4 (één per leerling, met de meetkaart op de laatste bladzijde)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The note on the first slide says one worksheet per pair plus a meetkaart per student, but lesplan.md says one worksheet per student with the meetkaart on the last page. werkblad.md agrees with the lesson plan: the meetkaart is torn off that sheet, and the sheet has one name field, a partner field and a personal logbook.",
+        "voorstel": "Klaarleggen: werkblad G2.4 (één per leerling, met de meetkaart op de laatste bladzijde), wisbordjes en stiften, het bestand rondreis.py en rugzak.py op elke computer (of in de leeromgeving), exit-tickets.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik begin pas als controle 1 tot en met 4 goed gingen.",
+        "uitleg": "lesplan.md (slide 13) says \"Begin pas als controle 1 tot en met 3 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4\". The slide note requires checks 1 to 4 and gives a different fallback (repeat step 1 and shorten the practicum by two minutes).",
+        "voorstel": "Kies in beide bestanden dezelfde voorwaarde en dezelfde terugvaloptie, bijvoorbeeld: \"Ik begin pas als controle 1 tot en met 3 goed gingen. Zo niet, dan doe ik stap 1 klassikaal en maken de tweetallen stap 3 en 4.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Mijlpaal 1: de voorspelling klopt (stap 1 en 2).",
+        "uitleg": "werkblad.md says \"Mijn voorspelling klopt (stap 1)\" and asks for the signature right after step 1e, before step 2. The criterion in this same note (predict the next n, then measure) also covers only step 1.",
+        "voorstel": "Mijlpaal 1: de voorspelling klopt (stap 1)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, deelt in plaats van te vermenigvuldigen.",
+        "uitleg": "Option A is 0,3 s, which no natural division of the given numbers produces (0,16 : 4 = 0,04). It matches doubling once (0,16 × 2 = 0,32). In the same note, \"vier keer per voorwerp\" doesn't give D (10 s): 0,16 × 4⁴ ≈ 41 s. Only three steps (0,16 × 4³ ≈ 10 s) does. lesplan.md repeats the diagnosis for A.",
+        "voorstel": "Wie A kiest, verdubbelt de tijd maar één keer (0,16 × 2 ≈ 0,3). Wie D kiest, rekent drie stappen in plaats van twee. (Pas ook het lesplan aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. Schrijf je grens van een minuut op",
+        "uitleg": "The slide asks only for the limit, so \"n = 11\" is a complete answer to it. lesplan.md phrases the question \"met n en tijd\", and antwoorden.md expects the time with its unit for goal 3. Students who only see the slide will leave the time out.",
+        "voorstel": "3. Schrijf je grens van een minuut op, met n en tijd"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "les": "L1.1",
+  "map": "lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Dat staat niet in de afspraak: `HOI` hoort aan het begin. De server weet dan niet wat hij moet doen.",
+        "uitleg": "The protocol does cover this case. The worksheet says \"Eerst komt `HOI`, en maar één keer\" and the server may answer `FOUT reden`. Worksheet exercise 3, gesprek A, is exactly this case (`OK 6`, then `HOI Sam`), and the server answers `FOUT volgorde`. A student who gives that correct answer would be told it is wrong.",
+        "voorstel": "Dat mag niet: `HOI` komt eerst, en maar één keer. De server antwoordt `FOUT volgorde`. Een protocol zegt dus ook welk bericht wanneer mag."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson's protocol does cover a second `HOI`: the worksheet says `HOI` comes first and only once, and in gesprek A of opdracht 3 the server answers exactly this case with `FOUT volgorde`. The model answer in verkennen.json says it is not in the agreement and the server does not know what to do, so a student with the right answer would think it is wrong.",
+        "voorstel": "Dat mag niet: `HOI` komt eerst, en maar één keer. De server antwoordt `FOUT volgorde`. Een protocol zegt dus ook welk bericht wanneer mag.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Controleren.vue",
+        "citaat": "if (props.stappen[i].vakjes.includes(v)) return props.stappen[i].ok ? 'is-goed' : 'is-fout'",
+        "uitleg": "On slide 13 at the last click (n=4, nu=-1), box 1 (`drie`) matches step 2 first (vakjes [0,1,2], ok: true) and returns 'is-goed'. The loop never reaches step 3 (vakjes [1], ok: false). So `drie` gets the green 'correct' outline just as the server answers `FOUT aantal`.",
+        "voorstel": "In stand(), first return 'is-fout' if any already shown step with ok: false contains v, and only then check for 'is-goed'."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I simulated `stand()` with the slide 13 data: at click 3 `drie` is `is-fout`, but at click 4 all three boxes, including `drie`, are `is-goed`. The loop returns on step 2 (ok) before it reaches the failed step 3, so `drie` looks correct while the server answers `FOUT aantal`.",
+        "voorstel": "Vervang in stand() de for-lus en de laatste return door:\nconst getoond = props.stappen.slice(0, n.value).filter(s => s.vakjes.includes(v))\nif (getoond.some(s => !s.ok)) return 'is-fout'\nreturn getoond.length ? 'is-goed' : ''",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "- Aantal: een cijfer van 1 tot 9",
+        "uitleg": "\"1 tot 9\" can be read as excluding 9. The worksheet, lesson plan and answer key say \"1 tot en met 9\", and slide 14 counts `BESTEL 9 kaas` as valid. Students looking at slide 12 may reasonably call 9 invalid. The same wording is in the slide 13 check question and in verkennen.json.",
+        "voorstel": "Aantal: een cijfer van 1 tot en met 9 (ook in de controlevraag op slide 13 en in verkennen.json)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Taaladvies (Taalunie) says `tot` is ambiguous, is often read in the Netherlands as excluding the end point, and advises `tot en met`. Slide 12, the slide 13 check and verkennen.json say `1 tot 9`, while the worksheet and answer key say `1 tot en met 9` and slide 14 counts `BESTEL 9 kaas` as valid.",
+        "voorstel": "Slide 12: \"Aantal: een cijfer van 1 tot en met 9\". Slide 13 en verkennen.json: \"Aantal is een cijfer van 1 tot en met 9?\" (pas in verkennen.json ook het onderschrift van controle 3 en het modelantwoord aan).",
+        "bron": "https://taaladvies.net/tot-of-tot-en-met/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Het gesprek is net begonnen en `HOI` is gelukt. Schrijf bij elk bericht \"geldig\" of \"fout\".",
+        "uitleg": "The first two messages in the table are `HOI Noor` and `HOI Noor Jansen`. If `HOI` has already succeeded, a second `HOI` breaks the rule \"Eerst komt `HOI`, en maar één keer\". A student can rightly answer \"fout\" for `HOI Noor`, but the answer key says \"geldig\".",
+        "voorstel": "Kijk bij elk bericht alleen naar het formaat, niet naar de volgorde. Schrijf \"geldig\" of \"fout\"."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 2 states that `HOI` has already succeeded, so under \"maar één keer\" the message `HOI Noor` breaks the order, yet the answer key marks it `geldig`. The follow-up sentence about \"welke regel van het formaat\" only hints that order should be ignored, and only for wrong messages.",
+        "voorstel": "Kijk alleen naar het formaat van elk bericht, niet naar de volgorde. Schrijf bij elk bericht \"geldig\" of \"fout\". Schrijf bij een fout op welke regel van het formaat niet klopt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "De 6 hoort bij de bestelling van 2 potten jam.",
+        "uitleg": "In this lesson BESTEL orders pancakes: the worksheet says \"Een klant bestelt pannenkoeken ... De soort is de vulling, zoals jam of kaas\" at 3 euro per pancake. `BESTEL 2 jam` is 2 jam pancakes, not 2 jars of jam.",
+        "voorstel": "De 6 hoort bij de bestelling van 2 pannenkoeken met jam (3 euro per stuk)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slides 4 tot 7, 13 minuten.**",
+        "uitleg": "The parts listed below this heading add up to 3 + 2 + 4 + 1 = 10 minutes, and the timetable also runs from 0:04 to 0:14.",
+        "voorstel": "**Slides 4 tot 7, 10 minuten.**"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 21, 1 minuut.** Vooruitblik: één protocol is niet genoeg",
+        "uitleg": "The lesson plan gives slide 20 \"4 minuten\" starting at 0:46 and then slide 21 another minute, which ends at 0:51 in a 50-minute lesson. The slide 21 notes put it at 0:49, inside the exit-ticket time.",
+        "voorstel": "**Slide 20, 3 minuten.** (slide 21 blijft 1 minuut, vanaf 0:49)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Leerlingen hebben vandaag alleen pen en werkblad nodig. De computer is voor het huiswerk.",
+        "uitleg": "Slide 19 tells fast students in class \"Klaar? Opdracht 5 (computer). Ik kijk mee.\", and the lesson plan also says \"Wie klaar is, begint aan opdracht 5\". A teacher who follows this preparation note will have no computers ready for them.",
+        "voorstel": "Leerlingen hebben vandaag pen en werkblad nodig; wie snel klaar is, heeft voor opdracht 5 een computer met Python nodig."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "les": "L1.5",
+  "map": "lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "Op \"ver weg\" is een pakketje een ronde onderweg, en de bevestiging nog een ronde.",
+        "uitleg": "The acknowledgement takes two rounds on this channel, not one. In kanaal.py a packet sent in round r arrives in r + vertraging = r+1, and its ack arrives at r+1+1+vertraging = r+3. A student following this sentence gets a round trip of 2 and answers time-out 2 in 4d, but the key says 3 (timeout=2 still gives 55,5 messages). It also contradicts antwoorden.md 3f: \"de bevestiging er twee rondes over doet\".",
+        "voorstel": "Op de andere kanalen komt een pakketje in dezelfde ronde aan en de bevestiging een ronde later. Op \"ver weg\" doen ze er allebei een ronde langer over."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "In kanaal.py a packet sent in round r arrives in r+1, but its acknowledgement only reaches the sender in r+3, so the acknowledgement takes two rounds; a logged run showed the first ones arriving in round 4. The sentence suggests a round trip of 2, while the best time-out is 3 (time-out 2 gives 55,5 messages, time-out 3 gives 33,5).",
+        "voorstel": "Op \"ver weg\" doet alles er een ronde langer over: een pakketje is een ronde onderweg, en de bevestiging daarna twee rondes.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Moment 4, 0 van 20 behalve op rustig: een functie geeft niets terug.",
+        "uitleg": "A function without return cannot give this result. kanaal.py calls list(zender(...)) and list(ontvanger(...)), so a None return raises a TypeError in the very first run and no result line is printed. '20 van 20 on rustig, 0 elsewhere' is what you get when the start version of zender from protocol.py is still in use (it sets klaar in round 1), for example with the new ontvanger.",
+        "voorstel": "Moment 4, 0 van 20 behalve op rustig: de zender is nog de startversie (die zegt in ronde 1 al klaar) of het bestand is niet opgeslagen. `TypeError: 'NoneType' object is not iterable` betekent dat er een `return` mist."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A zender or ontvanger without return raises TypeError on every channel, so no result line appears. '20 van 20 on rustig, 0 elsewhere' does appear when the start version of zender is still in place, with either the start or the new ontvanger.",
+        "voorstel": "Moment 4, 0 van 20 behalve op rustig: de zender is nog de startversie (die zegt in ronde 1 al klaar), of het bestand is niet opgeslagen. `TypeError: 'NoneType' object is not iterable` betekent dat er een `return` mist.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Ontvanger en zender zijn het eens zodra de ontvanger alle zes woorden heeft.",
+        "uitleg": "This premise is false and contradicts the model answer to the same question: in round 3 the receiver has all six words, but the sender does not know this (the ack for word 4 is lost) and only finishes in round 5. It teaches that sender and receiver automatically agree once the data has arrived.",
+        "voorstel": "Op een bepaald moment heeft de ontvanger alle zes woorden. In welke ronde is dat, en is de zender dan al klaar?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question states that sender and receiver agree as soon as the receiver has all six words, but its own model answer says the sender does not know this in round 3, because the acknowledgement for word 4 is lost. The premise contradicts the point of the exercise.",
+        "voorstel": "Op een bepaald moment heeft de ontvanger alle zes woorden. In welke ronde is dat, en is de zender dan al klaar?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "met `timeout=3, venster=3` 18 van 20 met 74,2 berichten",
+        "uitleg": "The model answer for 5c does not meet the task. werkblad.md asks \"Zoek dan een instelling waarmee het weer goed gaat\" and says \"Eerst moet goed aangekomen 20 van 20 zijn\". The example setting is worse in reliability (18 of 20) than no setting at all (20 of 20), so a teacher cannot use it as an example of a correct answer.",
+        "voorstel": "Replace the example with a tested channel and setting that reaches 20 van 20, or label this one explicitly as an answer that does not yet meet the task because goed aangekomen drops to 18 van 20."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Task 5c asks for a setting that makes things go well again, but the example reaches only 18 van 20, while no setting reaches 20 van 20. A run on channel (0.5, 3, 1) shows that timeout=1, venster=3 gives 20 van 20 with 30,2 rounds and 110,8 messages, against 216,2 without a setting.",
+        "voorstel": "Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=1, venster=3` 20 van 20 met 30,2 rondes en 110,8 berichten. Met `timeout=3, venster=3` zijn het maar 74,2 berichten, maar dan komt het bericht 18 van de 20 keer aan: te krap kost betrouwbaarheid.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "de berichten verdubbelen of verdrievoudigen (78,4 en 55,5)",
+        "uitleg": "The numbers do not show doubling or tripling compared with 33,5: 78,4 / 33,5 = 2,3 and 55,5 / 33,5 = 1,7.",
+        "voorstel": "er gaan veel meer berichten over het kanaal: 78,4 (ruim twee keer zoveel) en 55,5 (ruim anderhalf keer zoveel) tegen 33,5."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "P: 20 van 20, 51,0 berichten. Q: 20 van 20, 33,6 berichten.",
+        "uitleg": "The exit ticket on the slide leaves out the speed, but lesplan.md gives Q as \"even snel\" and the answer key and speaker note expect \"even betrouwbaar en even snel maar zuiniger\". Students cannot know from the slide that P and Q are equally fast.",
+        "voorstel": "P: 20 van 20, 6,6 rondes, 51,0 berichten. Q: 20 van 20, 6,6 rondes, 33,6 berichten."
+      },
+      "tweede": null
+    }
+  ]
+}

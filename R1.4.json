@@ -1,0 +1,78 @@
+{
+  "les": "R1.4",
+  "map": "lessen/R-computational-science/R1-modelleren/R1.4-toeval-in-een-model",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Zet `RITTEN = 10`. Draai het programma met seed 1, 2, 3, 4 en 5.",
+        "uitleg": "Exercise 2e tells students to change `KANS_ROOD` to 0.5, and neither exercise 3 nor exercise 4 tells them to set it back to 1/3. A student who just continues gets averages around 2.5 in exercise 3, although 3b compares with 1,67 and the answer key uses 1/3. In exercise 4 the share of rides without waiting would be about 0.03 (0.5^5) instead of about 0.13.",
+        "voorstel": "Voeg aan het begin van opdracht 3 en opdracht 4 toe: \"Zet eerst `KANS_ROOD` terug op `1 / 3`.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Exercise 2e sets `KANS_ROOD` to 0.5 and nothing in exercise 3 or 4 sets it back, while 3b and the answer key assume 1/3. Running the code with 0.5 gives 2.49–2.55 at 1000 rides (seeds 1–5) instead of 1.65–1.69, and a share of rides without waiting of about 0.03 instead of 0.12–0.14.",
+        "voorstel": "Voeg vóór de eerste zin van opdracht 3 én van opdracht 4a toe: \"Zet eerst `KANS_ROOD` terug op `1 / 3`.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Dertig ritten: de balken van 2 en 1 minuut zijn het hoogst. Het gemiddelde is 1,53.",
+        "uitleg": "The first 30 digits of the ride string in RitenHistogram.vue give: 0 min 7 times, 1 min 7 times, 2 min 10 times, 3 min 5 times, 4 min once (sum 46, mean 1.53). So the 1-minute bar is exactly as high as the 0-minute bar (both 23%), and students see this on screen.",
+        "voorstel": "Dertig ritten: de balk van 2 minuten is het hoogst, daarna die van 0 en 1 minuut (even hoog). Het gemiddelde is 1,53."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 6: de eerste rit ligt ver van het gemiddelde",
+        "uitleg": "The first ride in the histogram (seed 3) is 1 minute, while the average of 1000 rides is 1,69. One minute is one of the two most common outcomes (327 of 1000), so it is not far from the average and the teacher cannot use it to make this point. The second ride is 4 minutes, which is far from the average.",
+        "voorstel": "Slide 6: de tweede rit (4 minuten) ligt ver van het gemiddelde; na 5 ritten is het gemiddelde 1,60."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ code: 'rit 1, zonder seed', uit: '0 1 3 1' },",
+        "uitleg": "The rows are labelled \"rit 1\" and \"rit 2\", but the slide says \"Elke rij: de wachttijden van vier ritten\". Each row is one run of the program containing four rides, so students can read \"rit 1\" as a single ride with four numbers. The same applies to the two seed(7) rows.",
+        "voorstel": "Gebruik als rijlabels 'keer 1, zonder seed', 'keer 2, zonder seed', 'keer 1, seed(7)' en 'keer 2, seed(7)'."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The slide says each row holds the waiting times of four rides, yet the rows are labelled \"rit 1\" and \"rit 2\", so \"rit\" means both a single ride and a whole run of the program. The speaker notes already call this a \"start\" (\"Voorspel de tweede start\").",
+        "voorstel": "Gebruik als rijlabels: 'start 1, zonder seed', 'start 2, zonder seed', 'start 1, seed(7)' en 'start 2, seed(7)'.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 3 (havo, 6 minuten) en 4 (vwo, 8 minuten) zijn voor wie klaar is of huiswerk.",
+        "uitleg": "The lesson plan gives different durations for the same exercises: \"Huiswerk: havo ongeveer 10 minuten (opdracht 3), vwo ongeveer 12 minuten (opdracht 4).\"",
+        "voorstel": "Gebruik op beide plaatsen dezelfde tijden, bijvoorbeeld in de notitie: \"Opdracht 3 (havo, ongeveer 10 minuten) en 4 (vwo, ongeveer 12 minuten)\"."
+      },
+      "tweede": null
+    }
+  ]
+}

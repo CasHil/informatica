@@ -1,0 +1,37 @@
+{
+  "les": "M2.3",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.3-op-tijd-reageren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Met `laatste = laatste + 2000` blijven de meldingen op vaste tijden: na de lange ronde komt de volgende melding meteen, zodat de achterstand is ingehaald.",
+        "uitleg": "An immediate message after the long round is not what distinguishes the two approaches. Example: the last scheduled message was at 2000 and a 700 ms round runs from 3900 to 4600. Both versions print the overdue message at 4600. With `laatste + 2000`, `laatste` becomes 4000, so the next message comes at 6000 (1400 ms later), not immediately. With `running_time()`, it comes at 6600. A 700 ms round never skips a whole 2000 ms interval, so there is no extra catch-up message. Also, the shift is at most about 700 ms (here 600), and zero if no message falls due during the long round.",
+        "voorstel": "Valt een melding tijdens de lange ronde, dan komt die bij beide aanpakken pas na die ronde. Met `laatste = running_time()` schuiven alle volgende meldingen evenveel op als deze te laat was (hoogstens ongeveer 700 ms). Met `laatste = laatste + 2000` komt de melding daarna weer op het oorspronkelijke tijdstip, dus al na minder dan 2 s. Valt er geen melding in de lange ronde, dan verandert er niets."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I simulated both versions with a 700 ms round from 3900 to 4600 ms: both print the overdue message at 4600, then `laatste + 2000` prints at 6000 (1400 ms later, not immediately) and `running_time()` at 6600. The shift is therefore not always 700 ms (600 ms here), and there is none if no message falls due during the long round. The answer model so misstates what distinguishes the two approaches.",
+        "voorstel": "**b.** (I) Valt een melding tijdens de lange ronde, dan komt die bij beide aanpakken pas na die ronde. Met `laatste = running_time()` schuiven alle volgende meldingen net zo veel op als deze melding te laat was (hoogstens ongeveer 700 ms). Met `laatste = laatste + 2000` komt de volgende melding weer op het oorspronkelijke tijdstip, dus al na minder dan 2 s: de achterstand is dan ingehaald. Valt er geen melding in de lange ronde, dan verandert er bij beide niets.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, deelt niet: 500 is 5000 gedeeld door 10.",
+        "uitleg": "The note contradicts itself: it says the student does not divide, then shows that 500 is the result of a division (5000 / 10). The actual mistake is dividing by 10 instead of by the 100 ms sleep. The \"C: niet gedeeld\" wording in lesplan.md and antwoorden.md has the same problem.",
+        "voorstel": "Wie C kiest, deelt door het verkeerde getal: 500 is 5000 gedeeld door 10, maar een ronde duurt 100 ms."
+      },
+      "tweede": null
+    }
+  ]
+}

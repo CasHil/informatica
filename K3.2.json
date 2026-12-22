@@ -1,0 +1,78 @@
+{
+  "les": "K3.2",
+  "map": "lessen/K-computerarchitectuur/K3-machinetaal/K3.2-programmeren-in-machinetaal",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"kern\": \"Om twee getallen te wisselen heb je een extra cel nodig. Bewaar eerst wat je anders kwijtraakt.\",",
+        "uitleg": "This is false, and opdracht 7 of the same lesson disproves it. LAAD 10, TEL 11, BEWAAR 10, AFTREK 11, BEWAAR 11, LAAD 10, AFTREK 11, BEWAAR 10, STOP swaps 7 and 2 using only cells 10 and 11 (cell 10 ends as 2, cell 11 as 7). The answer key says \"zonder tijdelijke cel | 9 | 2\".",
+        "voorstel": "Wissel je twee getallen door ze te kopiëren, dan heb je een extra cel nodig. Bewaar eerst wat je anders kwijtraakt."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the 9-instruction program from opdracht 7 with cell 10 = 7 and cell 11 = 2: it ends with 2 and 7, and cell 12 stays 0, so no extra cell is needed. The absolute claim in the 'kern' of the slide 7 exploration page contradicts opdracht 7 and its answer key, and nothing nearby limits it to swapping by copying.",
+        "voorstel": "\"kern\": \"Wissel je twee getallen door ze te kopiëren, dan heb je een extra cel nodig. Bewaar eerst wat je anders kwijtraakt.\",",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wijzig daarna een getal, bijvoorbeeld 10=0, 11=5: 15.",
+        "uitleg": "The note leaves out pressing Laad. In Speeltuin.vue, Draai does not reload the text fields, and after the first run the machine has stopped. Changing the data and pressing Draai therefore does nothing, and the screen still shows 17 instead of 15. The slide 4 note has the same gap (\"Ik typ het programma van een tweetal ... Dan druk ik op Draai\"): without Laad, the preloaded program runs instead of the typed one.",
+        "voorstel": "Wijzig daarna een getal, bijvoorbeeld 10=0, 11=5, klik op Laad en dan op Draai: 15. (Voeg ook in de notitie van slide 4 toe: eerst op Laad klikken.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In Speeltuin.vue only laad() reads the text fields, and draai() does nothing once the machine has stopped; my Python re-run of that logic still showed 17 after changing the data, and 15 only after reloading. The slide 4 and slide 15 speaker notes omit Laad; lesplan.md mentions it for slide 4 and under Materiaal, but a teacher following the notes would get the old result.",
+        "voorstel": "Slide 15: \"Wijzig daarna een getal, bijvoorbeeld 10=0, 11=5, klik op Laad en dan op Draai: 15. Een leerling mag een ander tweetal-programma typen; klik ook dan eerst op Laad.\" Slide 4: \"Ik typ het programma van een tweetal (meestal het hierboven) en klik op Laad.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- **Sneller klaar:** opdracht 6c.",
+        "uitleg": "The same lesson plan says \"Wie klaar is: havo opdracht 7, vwo opdracht 5\" and \"In de les is geen computer nodig\", and it makes opdracht 6 homework. Opdracht 6c needs a computer with Python.",
+        "voorstel": "- **Sneller klaar:** havo opdracht 7, vwo opdracht 5."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "een plan maken en programma's van acht tot tien instructies schrijven (opdracht 2, 4 en 5).",
+        "uitleg": "Opdracht 2 has 10 instructions and opdracht 4 has 9, but opdracht 5 has only 6: LAAD 10, TEL 10, TEL #30, BEWAAR 11, TOON 11, STOP.",
+        "voorstel": "een plan maken en programma's van zes tot tien instructies schrijven (opdracht 2, 4 en 5)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Klaar? Havo opdracht 7. Huiswerk: 6. Ik kijk mee.",
+        "uitleg": "The table in lesplan.md lists opdracht 5 as \"huiswerk\" for vwo (\"| 5 | vastzetting | Celsius naar Fahrenheit | in de les | huiswerk |\"). The slide gives only opdracht 6 as homework, so vwo students would not know they also have to do opdracht 5.",
+        "voorstel": "Klaar? Havo opdracht 7, vwo opdracht 5. Huiswerk: 6 (vwo ook 5). Ik kijk mee."
+      },
+      "tweede": null
+    }
+  ]
+}

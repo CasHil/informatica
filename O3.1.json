@@ -1,0 +1,152 @@
+{
+  "les": "O3.1",
+  "map": "lessen/O-usability/O3-ontwerpen/O3.1-schetsen-en-prototypes",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "3. (T2) Doel 3. Het scherm voor de toestand mislukt: de betaling lukt niet, of het product is op.",
+        "uitleg": "The question \"Tosti bestellen: kies, betaal, klaar. Wat ontbreekt?\" has two correct answers: both Bezig and Mislukt are missing. The lesson itself teaches Bezig for exactly this case (\"Je betaalt een schoolreisje in een app. Welke toestand zie je terwijl de betaling loopt?\" (bezig)). The key accepts only Mislukt, and the lesson plan counts answers without Mislukt as a gap, so a correct \"bezig\" is marked wrong.",
+        "voorstel": "Maak de vraag eenduidig op slide 19 en in het lesplan: \"Tosti bestellen: kies, betaal, bezig, gelukt. Welke toestand ontbreekt?\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The flow \"kies, betaal, klaar\" lacks both Bezig and Mislukt, and slide 13 and the lesson plan teach Bezig with a payment example. The key and the 'Na de les' note credit only Mislukt, so a student who correctly answers \"bezig\" is marked wrong; opdracht 2b treating Bezig as optional does not make that clear in this open question.",
+        "voorstel": "Vervang vraag 3 op slide 19 en in het lesplan door: \"Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt?\" Het antwoord blijft: mislukt.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| Prototype | prototype | Schermen met pijlen waarmee een tester iets kan doen | Drie schermen: kies, bevestig, gelukt | Een schets van één scherm |",
+        "uitleg": "Here a one-screen sketch is explicitly not a prototype, and slide 10 contrasts \"prototype\" with \"schets\". But slide 11 and its notes present \"Schets op papier\" as one of \"vier soorten prototypes\", and verkennen.json says \"Een prototype kan een schets zijn\". Students cannot tell whether a sketch is a prototype.",
+        "voorstel": "Kies één lijn, bijvoorbeeld: noem de trap \"van schets tot gebouwd\" (een schets, en daarna drie soorten prototypes) op slide 11, in het lesplan en in verkennen.json."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan's table gives \"Een schets van één scherm\" as a non-example of a prototype, and slide 10 contrasts the two. Yet slide 11, Ladder.vue, learning goal 2 and verkennen.json count \"Schets op papier\" as one of four kinds of prototype, and nothing nearby reconciles this.",
+        "voorstel": "Noem de trap overal \"van schets tot gebouwd\". Slide 8: \"Kiezen: schets of prototype, zo goedkoop mogelijk, met reden\". Titel slide 11: \"Kies de goedkoopste trede die antwoord geeft\". Lesplan, leerdoel 2: \"bij een onderzoeksvraag de goedkoopste trede kiezen: schets, papieren prototype, klikbaar prototype of echt gebouwd\"; stap 2: \"Vier treden: een schets en drie soorten prototypes\". verkennen.json, titel: \"Van schets tot gebouwd\"; intro: \"Een ontwerp kun je uitproberen met een schets, een prototype of een echt gebouwde app; hoe verder je gaat, hoe duurder.\"; eerste onderschrift: \"Er zijn vier treden: een schets en drie soorten prototypes.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Ongeveer 1 uur. Alleen hiermee kun je tijd meten.",
+        "uitleg": "This is false: you can also measure task time with a fully built app (the fourth rung), since the computer responds itself there too. The lesson's point is only that timing on paper is unreliable.",
+        "voorstel": "Ongeveer 1 uur. Vanaf deze trede kun je tijd meten."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The caption says only the clickable rung allows timing, but the next rung, a fully built app, also responds by itself and can be timed. The lesson's actual point is that timing on paper is unreliable.",
+        "voorstel": "Klikbaar op een scherm: Hoe lang duurt de taak en hoeveel keer klikt iemand mis? Ongeveer 1 uur. Vanaf deze trede kun je tijd meten.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "2. Welk prototype: vinden mensen de knop Verleng?",
+        "uitleg": "The lesson plan asks \"Welk prototype past, en waarom?\", and the answer key accepts \"schets\" only if the student explains why. The slide does not ask for a reason, so students will not give one.",
+        "voorstel": "2. Welk prototype: vinden mensen de knop Verleng? Waarom?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "## Opdracht 6: toestanden van een zoekveld (vwo)",
+        "uitleg": "The lesson plan lists opdracht 6 as \"extra\" for havo and tells anyone who finishes early to do it, and slide 18 says \"Klaar? Opdracht 6\". A havo student will read \"(vwo)\" as not meant for them.",
+        "voorstel": "## Opdracht 6: toestanden van een zoekveld (extra; vwo: huiswerk)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/Schermen.vue",
+        "citaat": "Elke knop heeft een pijl: ook Annuleer gaat ergens heen, terug naar scherm 1.",
+        "uitleg": "The diagram on slide 9 does not satisfy this rule. Only \"tik Verleng\" and \"tik Bevestig\" have arrows. The second Verleng button (HDMI-kabel), \"Annuleer\" and \"Naar mijn leningen\" have no arrow, and the sentence only mentions Annuleer.",
+        "voorstel": "Elke knop heeft een pijl nodig: Annuleer en Naar mijn leningen gaan terug naar scherm 1, de tweede Verleng gaat naar een eigen scherm voor de HDMI-kabel."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Toestand 2, Bezig: de gebruiker tikte Verleng en ziet Even wachten.",
+        "uitleg": "In the path on slide 9 (and the captions for dia 9), tapping Verleng leads to the confirmation screen with Bevestig, not to a busy screen. \"We verlengen je lening ...\" can only come after Bevestig.",
+        "voorstel": "Toestand 2, Bezig: de gebruiker tikte Verleng en daarna Bevestig, en ziet Even wachten."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**a.** Teken de vier schermen.",
+        "uitleg": "Question 2b (\"Hoeveel schermen heeft dit prototype minstens nodig?\", check moment 5) is already answered by this instruction and the four frames. Nearly everyone will write 4, so the 80% check and the key's diagnoses for answers 2 or 3 do not work.",
+        "voorstel": "Verander de instructie in \"Teken de schermen\" en zeg bij 2b dat de vier kaders niet allemaal nodig hoeven te zijn (voeg eventueel een vijfde kader toe), of stel moment 5 als \"Welke toestand staat op scherm 4?\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| 4 Mislukt | \"Deze oplader is net gereserveerd. Kies een andere.\" en een knop Terug naar kiezen | Terug naar kiezen | 1 |",
+        "uitleg": "No tap in the model answer leads to screen 4, because Bevestig goes only to screen 3. The lesson requires every screen to show where taps go, so students will ask how you ever reach Mislukt.",
+        "voorstel": "Zet bij scherm 2: \"Bevestig → 3, of → 4 als de oplader net weg is\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Moment 2 vóór je de kosten noemt",
+        "uitleg": "This cannot be done in this lesson. The costs appear on slide 11 (the ladder), and moment 2 is on slide 12, after it.",
+        "voorstel": "Laat bij slide 11 per trede eerst de vraag voorspellen en benadruk de laagste trede; controleer met moment 2."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Een doel aan de rand telt als heel breed",
+        "uitleg": "The screen-edge effect in Fitts's law applies to a mouse pointer, which stops at the edge. A finger on a phone touchscreen is not stopped by the edge, and this worksheet is about phone screens, so students could justify edge placement wrongly in opdracht 4.",
+        "voorstel": "Met een muis telt een doel aan de rand als heel breed (op een telefoon niet)."
+      },
+      "tweede": null
+    }
+  ]
+}

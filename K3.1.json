@@ -1,0 +1,59 @@
+{
+  "les": "K3.1",
+  "map": "lessen/K-computerarchitectuur/K3-machinetaal/K3.1-de-instructieset",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5.",
+        "uitleg": "In this shortened route vwo students skip opdracht 4, but opdracht 5b asks \"Hoeveel instructies bespaar je vergeleken met opdracht 4a?\". They have no 4a program to compare with, so they get stuck on 5b.",
+        "voorstel": "Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5 (vertel bij 5b dat 5 × x met alleen TEL 8 instructies kost)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The lesplan's shortened route gives vwo only opdracht 3 and 5, while werkblad 5b asks students to compare with opdracht 4a, and nothing nearby resolves this. It only matters when the lesson runs late, and students could still work out the 8 instructions from the 3 × x example in opdracht 4, so the impact is small.",
+        "voorstel": "Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5 (zeg bij 5b dat het programma van opdracht 4a, 5 × x met `TEL`, 8 instructies telt).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Bewaar tussenresultaten (2x, 4x, 8x) in cel 14 en 15.",
+        "uitleg": "This asks students to store three values in two cells. The key's 10-instruction solution stores only 2x (cel 14) and 4x (cel 15), and 8x stays in A. Adding a BEWAAR for 8x gives 11 instructions, which breaks the limit of \"hoogstens 10\".",
+        "voorstel": "Bewaar de tussenresultaten 2x en 4x in cel 14 en 15."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Hij gaat één omhoog: 0, 1, 2, 3, 4, 5. Bij STOP houdt de machine op.",
+        "uitleg": "In motor.ts, stap() does `t.teller += 1` before it handles STOP, so after the sixth click the animation shows teller 6. A student who watches the machine sees 0 to 6, not 0 to 5.",
+        "voorstel": "Hij gaat één omhoog: van 0 tot en met 6. Ook bij het ophalen van STOP (cel 5) gaat hij nog één omhoog; daarna houdt de machine op."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Iedereen rekent eerst zelf, twee minuten kladpapier mag.",
+        "uitleg": "The same note schedules this check as \"CONTROLE 6 (0:25 tot 0:26)\", which is one minute. Two minutes of scratch work do not fit, and the next slide starts at 0:26.",
+        "voorstel": "Iedereen rekent eerst zelf, een halve minuut kladpapier mag."
+      },
+      "tweede": null
+    }
+  ]
+}

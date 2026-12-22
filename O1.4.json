@@ -1,0 +1,124 @@
+{
+  "les": "O1.4",
+  "map": "lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "components/ContrastRij.vue",
+        "citaat": "Grens voor gewone tekst: {{ String(grens).replace(\".\", \",\") }} : 1 (WCAG, niveau AA)",
+        "uitleg": "In verkennen.json students can set `grens` to 3, and task 3 tells them to. The screen then reads \"Grens voor gewone tekst: 3 : 1 (WCAG, niveau AA)\", which is false: 3 : 1 applies to large text. It also contradicts the setting's own explanation, \"4,5 geldt voor gewone tekst, 3 voor grote tekst.\"",
+        "voorstel": "Let the label follow the limit: `Grens voor {{ grens === 3 ? 'grote' : 'gewone' }} tekst: ...`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "ContrastRij.vue hard-codes \"gewone tekst\" and only fills in the number, while verkennen.json offers `grens` = 3 and task 3 tells students to choose it. The screen then says the limit for normal text is 3 : 1, which contradicts the setting's own explanation and WCAG.",
+        "voorstel": "Grens voor {{ grens === 3 ? 'grote' : 'gewone' }} tekst: {{ String(grens).replace(\".\", \",\") }} : 1 (WCAG, niveau AA)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/KegelBeeld.vue",
+        "citaat": "{ k: 'L', naam: 'lang', tip: 'meeste reactie bij rood licht' },",
+        "uitleg": "The same animation gives L = 70 for the red lamp and L = 70 for the green lamp, so L does not react most to red light. Real L cones peak in yellow-green (about 565 nm). What is true is that L responds to red more strongly than M and S do. verkennen.json repeats the claim (\"L (reageert het meest op rood licht)\").",
+        "voorstel": "Tip bij L: 'van de drie het gevoeligst voor rood licht'. Pas de twee zinnen in verkennen.json op dezelfde manier aan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "L cones peak at about 555 to 565 nm (yellow-green), not in red, and the animation itself gives L = 70 for both the red and the green lamp. L is the most red-sensitive of the three types, but that is not the same as reacting most to red light; verkennen.json repeats the claim twice (the begrip and the first onderschrift).",
+        "voorstel": "KegelBeeld.vue, tip bij L: 'van de drie het gevoeligst voor rood licht'. verkennen.json, begrip: \"Van de drie soorten is L het gevoeligst voor rood licht; M reageert vooral op groen licht en S op blauw licht.\" verkennen.json, eerste onderschrift: \"Je oog heeft drie soorten kegeltjes: L (van de drie het gevoeligst voor rood licht), M (vooral groen) en S (vooral blauw). Rechts zie je twee lampjes, een rood en een groen.\"",
+        "bron": "https://www.ncbi.nlm.nih.gov/books/NBK470227/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/KegelBeeld.vue",
+        "citaat": "'Alleen L blijft over: beide lampjes geven 70. Geen verschil.'",
+        "uitleg": "Without M cones, both L and S remain. The left column of the same animation crosses out only M, so S is visibly still there while the text says only L is left. The same wording is in verkennen.json and in the slide 6 notes.",
+        "voorstel": "Van L en M blijft alleen L over: beide lampjes geven 70. Geen verschil."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/ScherCheck.vue",
+        "citaat": "font-size: 12px; font-weight: 700; background: var(--c-forest); color: #fff;",
+        "uitleg": "The slide 13 notes and lesplan.md say the button Koop is 12 px high, but 12px is only the font size. With `padding: 3px 8px` the button is at least 18 px high, about 20 px with normal line height, and 24 px if it inherits line-height 1.5. In the last case it would meet the 24 px limit that it is supposed to fail.",
+        "voorstel": "Give `.sc-knop` a fixed height of 12px (`height: 12px; line-height: 12px; padding: 0 8px`) and reset these for `.is-groot` (`height: auto; line-height: normal`)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "`.sc-knop` sets only a 12px font size plus 3px top and bottom padding and no height, so the button is about 20 px high with normal line height and 24 px if it inherits line-height 1.5 (calculated from the CSS; I could not render it). It is therefore not 12 px high as slide 13 and lesplan.md say, and may even meet the 24 px limit it is meant to fail.",
+        "voorstel": "Voeg aan `.sc-knop` toe: `height: 12px; line-height: 12px; box-sizing: border-box;` en zet daar `padding: 0 8px`. Voeg aan `.sc-knop.is-groot` toe: `height: auto; line-height: normal;` (de padding 12px 36px staat er al).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Vervolgvraag mondeling: \"Gewone tekst van 28 px met 3,5 : 1: haalt die het?\" (ja, het is grote tekst: 3 tegen 1).",
+        "uitleg": "The question calls it \"gewone tekst\", which in this lesson means the 4,5 : 1 category, while the answer says it is large text. A student who applies the rule to \"gewone tekst\" correctly answers no and is told they are wrong.",
+        "voorstel": "\"Tekst van 28 px, niet vet, met 3,5 : 1: haalt die het?\" (ja, het is grote tekst: 3 tegen 1)."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson uses \"gewone tekst\" as the opposite of \"grote tekst\" (4,5 : 1 against 3 : 1), yet this question calls 28 px text \"gewone tekst\" and then answers that it is large text. A student or teacher can reasonably get stuck on that.",
+        "voorstel": "Vervolgvraag mondeling: \"Tekst van 28 px, niet vet, met 3,5 : 1: haalt die de grens?\" (ja, het is grote tekst: 3 tegen 1).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "De bolletjes lijken op elkaar: je kunt de te late treinen niet meer vinden.",
+        "uitleg": "Applying the KleurBord matrix in linear RGB turns the red dot #D32F2F into about #7F7F20 and the green dot #286428 into about #57572A. Both are olive, but the late dots are clearly lighter (luminance ratio about 1.75 : 1). Students can still sort them on slide 3, klik 1, although the lesson says it becomes a guess.",
+        "voorstel": "Choose dot colours that also come out about equally light in the simulation (check that grayscale still works), or write: 'Beide bolletjes worden een soort olijfgroen: alleen een verschil in licht en donker blijft over.'"
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the KleurBord matrix gives about #7F7F20 for the late dot and #57572A for the on-time dot, a luminance ratio of 1,75 : 1. Both are olive but visibly light versus dark, so anyone who saw klik 0 can still pick out the late trains (in grayscale at klik 2 they really are nearly identical).",
+        "voorstel": "verkennen.json, tweede onderschrift: \"Zo ziet iemand het die rood en groen moeilijk uit elkaar houdt (een benadering). Beide bolletjes worden een soort olijfgroen. Er is alleen nog een verschil in licht en donker, en daaraan zie je niet welke trein te laat is als je de kleuren niet kent.\" Pas ook het antwoord bij opdracht 2 aan: \"Bij stap 1 moeilijk: alleen licht en donker verschillen nog. Bij stap 2 niet meer: beide zijn bijna hetzelfde grijs.\" Pas in de notitie van slide 3 \"Het wordt een gok\" aan tot \"Het wordt veel lastiger\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Maar die kleur op een crèmeachtergrond is 3,96: de achtergrond telt mee.",
+        "uitleg": "antwoorden.md says that on the cream background of the slides (#FBF7EC), #767676 gives 4,24 : 1. Recomputed, 4,24 is right for #FBF7EC, while 3,96 belongs to the darker cream #F5EFE0 from worksheet row 5. A teacher pointing at the slide background would quote the wrong number.",
+        "voorstel": "Maar die kleur op de crème achtergrond van deze dia (#FBF7EC) is 4,24: de achtergrond telt mee."
+      },
+      "tweede": null
+    }
+  ]
+}

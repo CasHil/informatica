@@ -1,0 +1,75 @@
+{
+  "les": "H1.4",
+  "map": "lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "`afspraken(afspraak, patiënt, tandarts, kamer)`",
+        "uitleg": "The exit ticket never says that each dentist always works in the same room. Without that fact, \"de kamer van de afspraak\" sounds perfectly natural in the lesson's test, so a student can reasonably answer that no column is misplaced, or pick another one. There is no data to infer it from either, unlike the other exercises. The answer key and lesson plan nevertheless require `kamer` → `tandartsen`, and that score decides whether extra practice follows.",
+        "voorstel": "Zet onder het schema (ook in de notities en het lesplan): \"Elke tandarts werkt altijd in dezelfde kamer.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Neither the slide nor its notes' student task says that a dentist has a fixed room; only the answer explanation asserts \"De kamer hoort bij de tandarts\". Without that fact, a room chosen per appointment is a reasonable reading, so keeping `kamer` in `afspraken` is defensible, yet the answer key counts it as a mistake and uses the score to decide on extra practice.",
+        "voorstel": "Zet op de exit-ticketdia onder het schema, en bij vraag 2 in het lesplan: \"Elke tandarts werkt altijd in dezelfde kamer.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt.\"",
+        "uitleg": "A key does not have to be a number. In this same animation `klas` (\"4H\", \"4V\") is underlined as the key of `klassen`, and `leden.klas` refers to it. The worksheet also has students use `sport` and `dier` as keys. The definition of \"Verwijzing\" (\"het nummer van een rij\") has the same error, so students would think `klas` cannot be a key or a reference.",
+        "voorstel": "Sleutel: \"Een kolom met een waarde die voor elke rij anders is (vaak een nummer), zodat je elke rij precies één keer terugvindt.\" Verwijzing: \"Een kolom met de sleutel van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The last step of the slide 5 animation underlines `klas` (values \"4H\", \"4V\") as the key of `klassen`, and `leden.klas` refers to it (`bieb.ts`). This contradicts both glossary entries in `verkennen.json`, which say a key and a reference are numbers.",
+        "voorstel": "Sleutel: \"Een kolom met een waarde die voor elke rij anders is (vaak een nummer), zodat je elke rij precies één keer terugvindt.\" Verwijzing: \"Een kolom met de sleutel van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "In `leden` hoort het nummer van het team, niet de naam: een naam is geen goede sleutel (H1.2).",
+        "uitleg": "The worksheet says every name occurs only once in these lists, and the answer key accepts names as keys and references elsewhere (`sporten(sport, trainer)`, `dieren(dier, …)`, `klanten(klant, woonplaats)` in 5b). A student who writes `leden(lid_id, naam, team)` and `teams(team, trainingsdag)` follows the lesson's rule, but this line marks it as wrong.",
+        "voorstel": "\"Maak `leden(lid_id, naam, team)` en `teams(team, trainingsdag)`. In het echt kies je een nummer, zoals in H1.3: `leden(lid_id, naam, team_id)` en `teams(team_id, naam, trainingsdag)`. Beide antwoorden zijn goed.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet states that every name occurs only once in these lists, and the answer key accepts names as keys elsewhere (2c, 3d, 4c, 5b). The given table in 5e has no `team_id`, so a student who writes `teams(team, trainingsdag)` applies the lesson's method correctly but is told by the key that the name does not belong there.",
+        "voorstel": "**e.** Fout. `trainingsdag` hoort bij het team (de trainingsdag van het team), maar staat bij elk lid: alle leden van Dames 1 hebben dinsdag. Maak `leden(lid_id, naam, team)` en `teams(team, trainingsdag)`. In het echt kies je een nummer als sleutel (H1.2), zoals in H1.3: `leden(lid_id, naam, team_id)` en `teams(team_id, naam, trainingsdag)`. Beide antwoorden zijn goed.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "In `inschrijvingen` is Sam een verwijzing, geen feit over Sam.",
+        "uitleg": "In the split shown (`inschrijvingen(nr, sporter, sport)` and `sporten(sport, trainer)`) there is no table of athletes, so `sporter` refers to nothing and is not a verwijzing as the course defines it. The speaker notes of slide 15 give a different reason: \"Sam is hier alleen een naam en heeft geen eigen gegevens.\"",
+        "voorstel": "\"Klopt, en dat mag. Sam is hier alleen een naam: er staan geen gegevens over Sam bij die dubbel kunnen raken.\""
+      },
+      "tweede": null
+    }
+  ]
+}

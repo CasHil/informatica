@@ -1,0 +1,146 @@
+{
+  "les": "UX1.4",
+  "map": "lessen/UX-user-experience/UX1-effecten/UX1.4-misleidend-ontwerp-herkennen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "Eerlijk overtuigen is het als het klopt en je even makkelijk nee kunt zeggen als ja.",
+        "uitleg": "This two-question test misses the whole 'verstopt' category. In Hapjes (opdracht 1B) the costs are true, and declining is as easy as ordering, so a student applying the definition concludes 'eerlijk'. The answer key says it is misleading (verstopt). The same happens with a pre-ticked box, and the lesson plan itself says that with verstopt everything can be true. The same definition is on slide 13 and in the lesson plan.",
+        "voorstel": "Eerlijk overtuigen is het als het klopt, je alles op tijd kunt zien en je even makkelijk nee kunt zeggen als ja. (Pas dit ook aan op slide 13, in de sprekersnotities en in het lesplan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Werkblad and slide 13 give only the two tests (true, and no as easy as yes), so Hapjes (1B) passes as 'eerlijk', while the key calls it misleading and the lesson plan says that with 'verstopt' everything can be true. The shaming button in check 2 also passes (true, one tap), although 'Eerlijk' is marked wrong there, so the fix must cover shaming as well as hidden information.",
+        "voorstel": "Eerlijk overtuigen is het als het klopt, je alles op tijd kunt zien en je even makkelijk nee kunt zeggen als ja, zonder dat je je daarvoor hoeft te schamen. (Pas ook slide 13 met sprekersnotities, leerdoel 3 en de misconceptietabel in het lesplan hierop aan; spreek daar van grensvragen in plaats van twee grensvragen, ook op slide 7 en in opdracht 2.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Nu krijgt het een naam: bij ja op vraag 3 is dit misleidend ontwerp.",
+        "uitleg": "A true 'Nog 4 kaarten' also pushes you through urgency, so this rule makes it misleading. Slide 14 and exit ticket 3 say it is not. The lesson plan's think-aloud also concludes 'Dit is misleidend ontwerp' at click 3, before the truth check, yet then says 'Zonder die controle weet je het niet zeker'.",
+        "voorstel": "Bij ja op vraag 3 kán dit misleidend ontwerp zijn; controleer dan of het klopt en of nee zeggen even makkelijk is. (Pas klik 3 in het lesplan op dezelfde manier aan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide 6 note and click 3 of the lesson plan's think-aloud declare the design misleading on a yes to question 3, but the same plan then says you cannot be sure without the truth check, and verkennen.json says only that check shows whether the pressure is fair. A student who feels pushed by a true 'Nog 4 kaarten' would call it misleading, which slide 14 marks wrong.",
+        "voorstel": "Bij ja op vraag 3 kán dit misleidend ontwerp zijn. Controleer dan of het klopt, of je alles op tijd kunt zien en of nee zeggen even makkelijk is als ja. (Lesplan, klik 3: \"Duwt het ontwerp mij een andere kant op? Ja. De klok en het getal maken me gejaagd. Dit kán misleidend ontwerp zijn.\")",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Het aanbod zelf is eerlijk: het klopt en je kunt nee zeggen (de link \"Nee, opzeggen\" is er).",
+        "uitleg": "On the screen students saw, 'Pak de korting' is a big button and 'Nee, opzeggen' a small link. For scherm D the key calls it a mistake to say 'eerlijk' just because a small link exists. A student who says the offer is not fair because no is not as easy as yes applies the lesson correctly but would be marked wrong.",
+        "voorstel": "Voeg toe: \"Ook goed: de korting zelf klopt, maar het scherm is niet eerlijk, omdat 'Pak de korting' een grote knop is en 'Nee, opzeggen' een kleine link.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In Opzegdemo.vue screen 7 has a large button 'Pak de korting' and only a small link 'Nee, opzeggen', so no is not as easy as yes by the lesson's own test. The key calls the offer fair because the link exists, although for screen D it treats that reasoning as a mistake.",
+        "voorstel": "Voeg toe bij G: \"Ook goed: de korting zelf klopt, maar het scherm waarop ze wordt aangeboden is niet eerlijk, want 'Pak de korting' is een grote knop en 'Nee, opzeggen' een kleine link. Nee zeggen is dus niet even makkelijk als ja.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. \"3 mensen kijken mee\" klopt niet. Welke soort?",
+        "uitleg": "The slide asks only for the type. The lesson plan asks 'Welke soort, en welk effect?', and the answer key and speaker note expect 'effect: voelen' (goal 2 is type and effect). Students will leave out the effect.",
+        "voorstel": "\"3 mensen kijken mee\" klopt niet. Welke soort, en welk effect?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide asks only 'Welke soort?', while the lesson plan asks for type and effect and both the answer key and the speaker note expect 'voelen'. Students will probably leave out the effect, which goal 2 is meant to test.",
+        "voorstel": "2. \"3 mensen kijken mee\" klopt niet. Welke soort, en welk effect?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk.",
+        "uitleg": "The lesson plan says vwo also does opdracht 3 at home: 'Vwo maakt opdracht 3 (8 minuten) en 4 (5 minuten) af.' Following the speaker note, the teacher would not assign opdracht 3 to vwo.",
+        "voorstel": "Huiswerk: havo maakt opdracht 3 af; vwo maakt opdracht 3 en de rest van opdracht 4."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The slide 16 note gives vwo only the rest of opdracht 4 as homework. The lesson plan's table and homework line also assign opdracht 3 to vwo at home.",
+        "voorstel": "Huiswerk: havo maakt opdracht 3 af. Vwo maakt opdracht 3 en de rest van opdracht 4.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Dat is ruim 68% meer dan de prijs die je eerst zag",
+        "uitleg": "15.95 − 9.50 = 6.45, and 6.45 / 9.50 = 67.9%. That is just under 68%, not more than 68%.",
+        "voorstel": "Dat is bijna 68% meer dan de prijs die je eerst zag"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Afrekenscherm.vue",
+        "citaat": "De servicekosten van ${euro(SERVICE)} staan alleen klein onderaan.",
+        "uitleg": "With 'Verborgen kosten' on, the amount € 6,50 appears nowhere on the mock screen. The small print only says 'Excl. servicekosten.'",
+        "voorstel": "Onderaan staat alleen klein „Excl. servicekosten”; het bedrag van ${euro(SERVICE)} zie je nergens."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Afrekenscherm.vue",
+        "citaat": "Een eerlijk scherm: het vakje voor de verzekering staat uit",
+        "uitleg": "With all tricks off, a student can still tick the insurance box. The text then says the box is off and, in the same message, 'met de verzekering die je zelf aanvinkte'.",
+        "voorstel": "Een eerlijk scherm: het vakje voor de verzekering staat niet vooraf aan"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Welke twee schermen kosten je tijd zonder dat ze iets te maken hebben met opzeggen?",
+        "uitleg": "There is no single pair. 'Liever pauzeren?' and the 'reeks' screen are retention screens just like the discount screen, so a student can reasonably name them instead of the two in the answer.",
+        "voorstel": "Welke schermen proberen je tegen te houden of vragen iets dat niet nodig is om op te zeggen? (Antwoord: Liever pauzeren?, Je reeks van 42 dagen gaat weg, Waarom ga je weg? en 50% korting, nu.)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "les": "O2.4",
+  "map": "lessen/O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Wie 20 keer probeert, vindt bijna zeker een toevalsverschil: de beste van 20 lijkt aangetoond, ook als alle 20 gelijk zijn.",
+        "uitleg": "This is false and contradicts answer 3b just above it. With a 2.7% false alarm rate per test, the chance of at least one false alarm in 20 tries is 1 − 0.973^20 ≈ 42%. So it is not nearly certain: in about 58% of cases none of the 20 equal buttons looks 'aangetoond'.",
+        "voorstel": "Wie 20 keer probeert, heeft een grote kans op een toevalstreffer (ongeveer 4 op 10): dan lijkt de beste van 20 aangetoond, ook als alle 20 gelijk zijn."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I computed it: with a 2.7% false alarm rate, the chance of at least one false alarm in 20 tests is about 42% (41.6% with the exact one-sided rate of 2.65% for n=20 and p=0.7). So 'bijna zeker' is wrong and contradicts answer 3b directly above, and a teacher could mark a correct student answer against it.",
+        "voorstel": "(I) De zin zegt te veel. Wie 20 keer probeert, heeft een grote kans op een toevalstreffer (ongeveer 4 op 10): dan lijkt de beste van 20 aangetoond, ook als alle 20 gelijk zijn. Goed: \"meerdere keren proberen vergroot de kans op een toevalstreffer; test de gekozen knop daarna opnieuw met nieuwe gebruikers\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "lesplan.md",
+        "citaat": "In 1 op 20 gevallen is het toch toeval",
+        "uitleg": "This repair sentence teaches the inverse-probability misconception. The 5% limit means that when there is no difference, at most about 1 in 20 tests still says 'aangetoond'. It does not mean that 1 in 20 'aangetoond' results is chance. For example, if all tested versions are identical, every 'aangetoond' result is chance.",
+        "voorstel": "Ook als er niets verschilt, zegt de test soms (hooguit ongeveer 1 op de 20 keer) toch 'aangetoond'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The 5% limit is the false alarm rate when there is no difference, not the share of 'aangetoond' results that are due to chance. Greenland et al. list exactly this reading (the chance a significant finding is a false positive is 5%) as misinterpretation 10.",
+        "voorstel": "Ook als er niets verschilt, zegt de test soms toch 'aangetoond' (hooguit ongeveer 1 op de 20 keer)",
+        "bron": "https://link.springer.com/article/10.1007/s10654-016-0149-3",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Is die kans klein, onder 5%, dan is het verschil waarschijnlijk echt.",
+        "uitleg": "A small chance-probability does not tell how likely it is that the difference is real. This is the misconception the lesson fights on slide 16 ('De kans dat B beter is, is 97,6%' is marked wrong). The Groepsgrootte caption for 50 users repeats it: 'Het verschil is waarschijnlijk echt.'",
+        "voorstel": "Is die kans 5% of minder, dan noemen we het verschil aangetoond: toeval is dan een slechte verklaring. (Pas ook het onderschrift bij 50 per versie aan: 'Het verschil is aangetoond.')"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "A small chance of getting this difference when A and B are equal does not say how probable it is that the difference is real. The student-facing term 'Kans door toeval' and the caption for 50 users both claim 'waarschijnlijk echt', which clashes with slide 16, where reading the value as the chance that B is better is marked wrong.",
+        "voorstel": "Begrip: \"Hoe groot de kans is dat je zo'n verschil (of een groter verschil) ziet terwijl A en B eigenlijk even goed zijn. Is die kans 5% of minder, dan noemen we het verschil aangetoond: toeval is dan een slechte verklaring.\" Onderschrift bij 50 per versie: \"50 gebruikers per versie: A haalt 30 en B haalt 40. De kans door toeval is 2,4% en komt onder de gele lijn van 5%. Het verschil is aangetoond.\"",
+        "bron": "https://link.springer.com/article/10.1007/s10654-016-0149-3",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 19, 5 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur. Haal daarna het werkblad op.",
+        "uitleg": "The worksheet is collected at the end of the lesson (also in the slide 19 notes: 'leveren dan het werkblad in'). But unfinished work is homework ('Wat niet af is, is huiswerk'), including 2b, 2d, 3b, 3c, 4 and 5 on that worksheet, and slide 20 points to 'Opdracht 5 op het werkblad'. Students can't do the homework without the sheet.",
+        "voorstel": "Laat de leerlingen het werkblad meenemen voor het huiswerk en haal het de volgende les op (pas ook de notities bij slide 18 en 19 aan)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan and the notes on slides 18 and 19 have the worksheet handed in at the end of the lesson, yet unfinished work on it is homework and the final slide points to opdracht 5 on that sheet. Nothing nearby says students get it back or have a digital copy.",
+        "voorstel": "Lesplan, slide 19: \"Drie vragen op een briefje met naam, inleveren bij de deur. De leerlingen nemen het werkblad mee voor het huiswerk; haal het de volgende les op.\" Pas ook de notities bij slide 18 (\"het werkblad neem je mee en lever je de volgende les in\") en slide 19 aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "valsalarm.py",
+        "citaat": "RONDES = 300       # schudrondes per test",
+        "uitleg": "The worksheet says 'Open valsalarm.py of typ de code over', but the two programs differ. The worksheet has RONDES = 1000, the extra condition gelukt_b > gelukt_a, other variable names, and prints 'vals alarm:'. The file has RONDES = 300 and prints 'tests die B beter noemden:'. Students who open the file see different code and output from those who type it.",
+        "voorstel": "Make valsalarm.py identical to the code on the worksheet (or the other way round)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "één keer draaien duurt ongeveer een seconde",
+        "uitleg": "With GROEP = 5000 the program shuffles a list of 10,000 elements 1000 times, about 10 million Python-level shuffle steps plus the sums. One random.shuffle of 10,000 elements takes several milliseconds in CPython, so a run takes around 5 seconds or more. Students or the teacher may think the program hangs.",
+        "voorstel": "één keer draaien duurt enkele seconden (ongeveer 5 tot 10)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "met 10 gebruikers per versie kun je geen conclusie trekken.",
+        "uitleg": "This is false as a general rule. With 10 users per version a large difference can be 'aangetoond': for A 3 and B 9 the chance-probability is (10·120 + 45)/125970 ≈ 1%. Only this particular difference (6 against 8, 31.4%) is not demonstrated.",
+        "voorstel": "Dat is bijna één op de drie: met 10 gebruikers per versie is een verschil van 6 tegen 8 niet aangetoond."
+      },
+      "tweede": null
+    }
+  ]
+}

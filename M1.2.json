@@ -1,0 +1,89 @@
+{
+  "les": "M1.2",
+  "map": "lessen/M-physical-computing/M1-sensoren-actuatoren/M1.2-sensoren-van-wereld-naar-getal",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "components/AnaloogNaarDigitaal.vue",
+        "citaat": "'De sensor geeft een spanning van 0 tot 5 volt. Die spanning verandert vloeiend:",
+        "uitleg": "The animation then says \"de microbit meet\" this 0–5 V signal and maps it to 0–1023. The micro:bit is a roughly 3.3 V board: 1023 corresponds to about its supply voltage, not 5 V, and putting 5 V on a pin can damage it. Students would learn a wrong input range and a wrong step size: 4.89 mV instead of about 3.2 mV. `verkennen.json` repeats this (\"5 volt gedeeld over 1023 stapjes: 4,9 mV\").",
+        "voorstel": "Change the range to 0–3,3 V: set VMAX = 3.3, scale `signaal` and the axis labels to match, and update the texts and `verkennen.json` (10 bits: about 3,2 mV per step; 3 bits: about 471 mV)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The MicroPython docs say read_analog() returns 0 for 0 V and 1023 for 3.3 V, but the component has the micro:bit mapping a 0–5 V signal onto 0–1023, and verkennen.json repeats it. So students learn the wrong range and step size (4.9 mV and 714 mV instead of about 3.2 mV and 471 mV).",
+        "voorstel": "In AnaloogNaarDigitaal.vue: `const VMAX = 3.3`; vermenigvuldig de uitkomst van `signaal` met 0.66; gebruik voor de aslabels `[0, 1, 2, 3]`; schrijf in de teksten 'van 0 tot 3,3 volt' en 'tussen 0 en 3,3', en toon VMAX met een komma (`fmt(VMAX, 1)`). In verkennen.json: '3,3 volt gedeeld over 1023 stapjes: ongeveer 3,2 mV. Een spanning die daartussen valt, wordt naar het dichtstbijzijnde niveau afgerond.' en bij 3 bits: '8 niveaus (0 tot en met 7), stapjes van ongeveer 471 mV. De rode punten staan duidelijk op een trap, ver van de echte lijn.'",
+        "bron": "https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "<span v-after style=\"font-size: 24px; padding-left: 16px\">256 stappen</span>",
+        "uitleg": "On slide 9 the other three rows are labelled digitaal or analoog, but the light sensor row says \"256 stappen\". The answer key labels this sensor \"analoog\" and names calling it digital as a common mistake. The count also conflicts with worksheet opdracht 7, \"Tussen 0 en 1023 zitten 1023 stappen\": 0–255 is 256 values but 255 steps. The speaker notes likewise say \"1024 stappen\" for read_analog(), so a vwo student could divide by 1024.",
+        "voorstel": "Zet in de derde rij \"analoog\" in plaats van \"256 stappen\", en schrijf in de notities \"256 verschillende waarden\" en \"1024 verschillende waarden\"."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On slide 9 three rows say digitaal or analoog, but the light sensor row says '256 stappen', although the answer key calls it analoog. The range 0–255 has 256 values but 255 steps, and the lesson itself (opdracht 7) counts 1023 steps for 0–1023, so '256 stappen' and '1024 stappen' in the notes contradict that.",
+        "voorstel": "Dia 9, derde rij: vervang '256 stappen' door 'analoog'. Notities: 'Klik 3: de lichtsensor van de micro:bit geeft 256 verschillende waarden, 0 tot en met 255. Klik 4: read_analog() geeft 1024 verschillende waarden, 0 tot en met 1023.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- Moment 5, B (10%): de leerling deelt door 10.",
+        "uitleg": "Dividing 256 by 10 gives 25.6, not 10, so this diagnosis cannot explain answer B. It would in fact lead to about the correct answer. The speaker notes of slide 13 make the same claim (\"Wie B kiest, deelt door 10\").",
+        "voorstel": "Moment 5, B (10%): de leerling noemt de deelfactor (1023 : 100 is ongeveer 10) als antwoord. Vraag: \"Is 256 de helft van 1023?\" (Pas ook de notitie bij slide 13 aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "De lamp is aan in 17 uur: hij brandt al om 8 uur en nog om 17 uur.",
+        "uitleg": "\"Al\" and \"nog\" are swapped. With threshold 150 the lamp has been on since midnight and is still on at 8:00 (130 < 150). It comes on again in the evening already at 17:00 (100 < 150). The speaker notes of slide 4 have the same sentence.",
+        "voorstel": "De lamp is aan in 17 uur: hij brandt nog om 8 uur en al om 17 uur. (Pas ook de notitie bij slide 4 aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "of in de simulatie de drempel zoeken die het minst vaak schakelt.",
+        "uitleg": "As stated, the task has a trivial solution. With DREMPEL 0 the lamp is never on, and with DREMPEL 221 or higher it is always on, so it switches zero times. The condition that the lamp must actually work as a night lamp is missing.",
+        "voorstel": "of in de simulatie een drempel zoeken waarbij de lamp 's nachts brandt, overdag uit is en zo min mogelijk schakelt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/AnaloogNaarDigitaal.vue",
+        "citaat": "' Bij 1024 niveaus zijn de trapjes te klein om te zien: kijk op de volgende stap.'",
+        "uitleg": "At step 2 with 10 bits, a large red staircase (the `trap` path, one tread per sample) is clearly visible, while the text says the steps are too small to see. The preceding sentence says the red dots are no longer on the real line, but the rounding error is at most about 2.4 mV, well under one pixel, so they visibly are on it.",
+        "voorstel": "Bij 1024 niveaus is de afronding te klein om te zien: de rode punten lijken nog op de lijn te liggen. Kijk op de volgende stap."
+      },
+      "tweede": null
+    }
+  ]
+}

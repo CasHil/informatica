@@ -1,0 +1,62 @@
+{
+  "les": "UX2.4",
+  "map": "lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "want daar tikten testers vaak op",
+        "uitleg": "The lesson has only one tester for version 1, who tapped 'Andere tijd kiezen' once (tik 4 of 6). The slides and notes stress 'één tester is geen bewijs'. 'Testers ... vaak' claims repeated evidence that does not exist.",
+        "voorstel": "De ene wijziging: Andere tijd kiezen wordt een klein tekstlinkje, want daar tikte de tester per ongeluk op en dat kostte 2 extra tikken. Het is er maar één, dus je weet straks wat gewerkt heeft."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Zit een tweetal bij controle 2 of 3 onder de 80%?",
+        "uitleg": "This note belongs to blok A (slide 11, 0:16 to 0:27), but controle 3 only comes afterwards (slide 12, 0:27). The lesson plan says 'Begin pas met blok A als controle 1 en 2 goed gingen'. Also, the 80% threshold is a class percentage, not something a single pair can score.",
+        "voorstel": "Had een tweetal controle 1 of 2 fout? Dan werk ik eerst met dat tweetal aan de taakkaart en het bewaren als v1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "De verwachting is een getal, zoals \"4 tikken of minder\", en het logboek is ingevuld.",
+        "uitleg": "This makes a filled-in logbook a condition for signing off mijlpaal 5. The same plan says 'Teken mijlpaal 5 af zodra versie 2, de wijziging en de verwachting er staan' and lists opdracht 5 (logboek) as 'C of thuis'. The worksheet's mijlpaal 5 line does not mention the logbook either.",
+        "voorstel": "De verwachting is een getal, zoals \"4 tikken of minder\". Het logboek mag ook thuis af."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- Moment 1b, ja: de leerling telt elke tik als extra, ook de tik die nodig was.",
+        "uitleg": "The control-question table has rows 1, 2, 2b and 3 but no row 1b, so this refers to a question the plan never states. It only appears in the speaker notes of slide 7 ('Een tik op Afspraak maken, die nodig was: is dat een extra tik?').",
+        "voorstel": "Add a row to the table: | 1b | 7 | Een nodige tik op Afspraak maken: is dat een extra tik? (ja of nee) | Nee (hij was nodig) | 1 | Vraag: kon de tester de taak doen zonder die tik? |"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Elk doel heeft een werkwoord en een criterium (Je laat het zien door …).",
+        "uitleg": "The slide with the goals (slide 5) shows only three short bullets; none has a criterion or the phrase 'Je laat het zien door'. The note describes text that is not there.",
+        "voorstel": "Remove this sentence from the notes, or add a 'Je laat het zien door …' criterion to each of the three goals on the slide."
+      },
+      "tweede": null
+    }
+  ]
+}

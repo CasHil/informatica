@@ -1,0 +1,75 @@
+{
+  "les": "Q2.1",
+  "map": "lessen/Q-maatschappij/Q2-recht/Q2.1-van-wie-is-het",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "- C: Programma van internet in je app",
+        "uitleg": "Slide 4 asks students to choose 'mag', 'mag niet' or 'hangt ervan af', but leaves out the deciding facts. For C the right answer on this slide is 'hangt ervan af', since the program could have an MIT licence. Slide 5 (MagHet.vue) then changes the case to 'Programma zonder licentie in je app' and answers 'Mag niet'. Likewise, A does not say that Noor was not asked, while slide 5 answers 'Nee, niet gevraagd'.",
+        "voorstel": "- A: Noors tekening, ongevraagd op andermans site\n- C: Programma zonder licentie in je app"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "The point about A does not hold, because the slide 4 title 'Mag dit zonder te vragen?' already says nobody was asked. The point about C does hold: slide 4 says 'Programma van internet in je app', so 'hangt ervan af' is defensible, while slide 5 (MagHet.vue) silently adds 'zonder licentie' and answers 'Mag niet'.",
+        "voorstel": "- C: Programma zonder licentie in je app",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Rij e en f zijn voor vwo.",
+        "uitleg": "The lesson plan assigns 2e and 2f to havo as homework (table row '2e en 2f | ... | huiswerk | in de les', and 'Huiswerk: havo ongeveer 20 minuten (opdracht 5, en 2e en 2f)'). A havo student reading the worksheet will think these rows are not for them and skip the homework.",
+        "voorstel": "Rij e en f: vwo in de les, havo als huiswerk."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet says 'Rij e en f zijn voor vwo', but the lesson plan's table and its 'Huiswerk' line give 2e and 2f to havo as homework. A havo student reading only the worksheet would likely skip them.",
+        "voorstel": "Rij e en f: vwo maakt ze in de les, havo als huiswerk.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Havo: 2a tot en met 2d, 3",
+        "uitleg": "The slide tells havo students to do all of opdracht 3, including 3c. The lesson plan says havo does only '3a en b' and lists 3c as 'overslaan' for havo; the worksheet marks 3c '(vwo)'.",
+        "voorstel": "- Havo: 2a tot en met 2d, 3a en 3b"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**a.** (T1) CC BY (gratis, met naam), of CC0 als hij zelfs de naam niet hoeft.",
+        "uitleg": "The worksheet question requires attribution: 'Iedereen mag het gratis gebruiken, als zijn naam erbij staat.' CC0 does not require the name, so it does not meet the condition. With this key a wrong answer could be marked correct.",
+        "voorstel": "**a.** (T1) CC BY (gratis, met naam). CC0 is hier niet goed: dan hoeft zijn naam er niet bij."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Question 3a on the worksheet requires that Daan's name is included, but CC0 does not require attribution, as the lesson itself states. The answer key's 'of CC0' changes the given condition, so a wrong answer could be accepted.",
+        "voorstel": "**a.** (T1) CC BY (gratis, met naam). CC0 past hier niet: dan hoeft zijn naam er niet bij te staan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

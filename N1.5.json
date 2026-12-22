@@ -1,0 +1,138 @@
+{
+  "les": "N1.5",
+  "map": "lessen/N-security/N1-risicoanalyse/N1.5-een-risicoanalyse-maken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Bij zes mensen met 5% is de kans op een misser per bericht ongeveer 26% (N1.4), en na vier berichten ruim 70%.",
+        "uitleg": "Zorg E is a message that asks only the penningmeester for the login, and the risk sentence is 'Als iemand de penningmeester misleidt'. A calculation for six people therefore doesn't apply. For one person at 5% it is 5% per message and 1 − 0,95^4 ≈ 19% after four messages, which on this scale (incident less than once a year) would not justify kans 3. The same reasoning appears in antwoorden.md (1a, E) and lesplan.md (slide 11).",
+        "voorstel": "Laat het nepbericht in zorg E overal naar de zes trainers gaan in plaats van naar de penningmeester (werkblad, slide 11, lesplan, antwoorden, verkennen.json), zodat de berekening met zes mensen past."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Zorg E is one message to the penningmeester, yet slide 11 and antwoorden.md justify kans 3 with six people. The code gives 26% per message and 71% after four messages for six people, but only 5% and 19% for one person, so the calculation does not fit this case.",
+        "voorstel": "Laat het bericht naar de trainers gaan: \"Zorg E: een nepbericht 'van de bond' vraagt de zes trainers om hun inloggegevens van de trainersapp.\" Risicozin: \"Als iemand een trainer misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.\" Pas dit ook aan in werkblad.md, de notities van slide 11, lesplan.md, antwoorden.md en verkennen.json.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "antwoord: '2. Rooster en nummers zijn weg of veranderd, de ledenlijst en het geld niet. Dagen werk.'",
+        "uitleg": "Zorg A says the penningmeester uses the same password everywhere, 'ook voor de bank en het ledensysteem'. If the penningmeester hands over the trainersapp login in zorg E, the attacker also gets the bank and the ledenlijst, so gevolg would be 3, not 2. A student who notices this is right, but the model answer says the opposite.",
+        "voorstel": "Laat het nepbericht in zorg E een trainer (niet de penningmeester) om de inloggegevens van de trainersapp vragen, in alle bestanden."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Zorg A says the penningmeester uses the same password everywhere, including the bank and ledensysteem, so giving away the trainersapp login in zorg E would expose those too. The model answer (gevolg 2, \"de ledenlijst en het geld niet\") contradicts this, and a student who argues gevolg 3 is right.",
+        "voorstel": "Laat zorg E over een trainer gaan in plaats van de penningmeester, in alle bestanden: \"Een nepbericht 'van de bond' vraagt de trainers om hun inloggegevens van de trainersapp (roosters en telefoonnummers van trainers).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "> **Risico = kans maal gevolg.** 6 of meer is **hoog**, 3 of 4 is **midden**, 1 of 2 is **laag**.",
+        "uitleg": "Students use this worksheet for opdracht 1 on slide 4 (discovery). The box at the top and the columns 'Risico (kans maal gevolg)' and 'Klasse' already give away the rule. The lesson plan says 'Zeg tot slide 6 niet \"risico\" of \"kans maal gevolg\"', and the slide 4 notes say it is not yet explained that you multiply.",
+        "voorstel": "Zet in opdracht 1 alleen de kolommen Zorg, Kans, Gevolg en Reden, en verplaats de regel 'Risico = kans maal gevolg' met de kolommen Risico en Klasse naar een deel dat pas na slide 6 wordt ingevuld."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Students fill in opdracht 1 during slide 4, but the box above it and the column headers already state \"kans maal gevolg\" and the classes. This gives away the discovery that lesplan.md and the slide notes say must stay unnamed until slide 6.",
+        "voorstel": "Geef de tabel van opdracht 1a alleen de kolommen Zorg, Kans (1 tot 3), Gevolg (1 tot 3) en Reden. Haal de regel \"Risico = kans maal gevolg ...\" uit het kader bovenaan en zet na 1a: \"Vul dit pas in na dia 6. **Risico = kans maal gevolg.** 6 of meer is **hoog**, 3 of 4 is **midden**, 1 of 2 is **laag**.\" met daaronder een tabel met de kolommen Zorg, Risico en Klasse voor A tot en met F.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "- Havo: 3, 4a (A tot en met C), 4b",
+        "uitleg": "'3' includes 3c, and '5' on the vwo line includes 5c and 5d. The table in lesplan.md marks 3c, 5c and 5d as 'thuis', and the 11 minutes only fit without them (havo: 1 + 5 + 5; vwo: 1 + 4 + 6). Students following the slide would spend about 5 extra minutes on 3c and not finish.",
+        "voorstel": "- Havo: 3a, 3b, 4a (A tot en met C), 4b\n- Vwo: 3a, 3b, 5a, 5b"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide assigns all of opdracht 3 and 5, but the table in lesplan.md marks 3c, 5c and 5d as homework, and the 11 minutes (1 + 5 + 5 for havo, 1 + 4 + 6 for vwo) exclude them. The same loose wording appears in the \"Wat\" line of lesplan.md under Zelfstandig werken.",
+        "voorstel": "Op slide 16: \"- Havo: 3a, 3b, 4a (A tot en met C), 4b\" en \"- Vwo: 3a, 3b, 5a, 5b\". In lesplan.md: \"Wat: havo opdracht 3a, 3b, 4a (A tot en met C) en 4b; vwo opdracht 3a, 3b, 5a en 5b.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Lastig? Begin met 3a. Klaar? Opdracht 6.",
+        "uitleg": "Opdracht 6 is labelled '(computer)' on the worksheet, but lesplan.md says for this phase 'Geen computer; een rekenmachine mag' and lists Python for opdracht 6 as 'thuis'. Students who finish early are sent to a task they can't carry out as written.",
+        "voorstel": "Lastig? Begin met 3a. Klaar? Opdracht 3c."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**f.** (extra) Voeg zorgen H, I en J uit opdracht 3 toe, met jouw cijfers. Klopt de volgorde met je lijst bij opdracht 3c?",
+        "uitleg": "Nothing in opdracht 6 sorts by risk: the loop prints in list order (A to J), so there is no 'volgorde' to compare with 3c. The list in 3c also contains G, which is not added here.",
+        "voorstel": "**f.** (extra) Voeg zorgen G, H, I en J toe, met jouw cijfers. Print eerst alle zorgen met risico 9, dan die met 6, enzovoort tot 1. Klopt die volgorde met je lijst bij opdracht 3c?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "A en B staan bovenaan, dus die los je eerst op.",
+        "uitleg": "B and E both have risk 6, so A and E is an equally valid choice. antwoorden.md (1c) says 'A (9) en één van B of E (beide 6)'. A student who picks A and E would think the answer is wrong.",
+        "voorstel": "A staat bovenaan (9). Daarna komt B of E (allebei 6): kies er een en geef een reden."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Vwo: 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 35 minuten.",
+        "uitleg": "The minutes in the table above add up to 32 for vwo: 3c 5 + 4a (A–C) and 4b 5 + 4a (D–F) 3 + 5c and 5d 4 + opdracht 6 15 = 32. The havo total of 26 does match the table.",
+        "voorstel": "Vwo: 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 32 minuten."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Niet in deze les: kans als percentage. Dat komt bij vwo (opdracht 5).",
+        "uitleg": "Opdracht 5 contains no percentages. It uses kans per jaar as a frequency (for example 1,5 times per year, which cannot be a probability) and damage in euros. lesplan.md makes the same claim: 'kans als percentage (alleen vwo, opdracht 5)'.",
+        "voorstel": "Niet in deze les: kans per jaar als getal en schade in euro's. Dat komt bij vwo (opdracht 5)."
+      },
+      "tweede": null
+    }
+  ]
+}

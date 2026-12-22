@@ -1,0 +1,67 @@
+{
+  "les": "O2.1",
+  "map": "lessen/O-usability/O2-gebruikerstesten/O2.1-een-gebruikerstest-opzetten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "lesplan.md",
+        "citaat": "Toestemming zit in de zin \"Je mag altijd stoppen\".",
+        "uitleg": "Telling a tester they may stop is not asking for or getting consent, so students would learn that no consent question is needed (F3 is a stated goal of this lesson). None of the four draaiboek sentences (slide 13, TestplanKaart, answer 2e) asks whether the tester agrees to take part. Yet antwoorden.md lists \"geen toestemming in het draaiboek\" as a common mistake, so the model answer itself would fail that check.",
+        "voorstel": "Maak van zin 3 overal: \"Vind je het goed om mee te doen? Je mag altijd stoppen.\" In het lesplan: \"Toestemming vraag je met 'Vind je het goed om mee te doen?'; daarna zeg je dat stoppen altijd mag.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The lesplan says consent sits in \"Je mag altijd stoppen\", but that sentence only gives the right to withdraw. None of the four script sentences asks the tester to agree, while consent needs a clear yes (GDPR art. 4(11); NN/g has participants explicitly agree to take part). The answer key itself lists \"geen toestemming in het draaiboek\" as a mistake.",
+        "voorstel": "Zin 3 wordt: \"Wil je meedoen? Je mag altijd stoppen.\" Pas dit aan op slide 13, in TestplanKaart.vue, verkennen.json (vak 4) en antwoorden.md (opdracht 2e en exit-ticket). In het lesplan: \"Toestemming vraag je met 'Wil je meedoen?'; wacht op een ja. 'Je mag altijd stoppen' zegt dat de tester die toestemming weer kan intrekken.\"",
+        "bron": "https://www.nngroup.com/articles/informed-consent/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "(keer in plaats van tot de macht). Dan wordt de kans groter dan 1.",
+        "uitleg": "With `1 - (1 - p) * n` the result can never exceed 1, because a positive number is subtracted from 1. It drops below 0: for p = 0.31 and n = 5, 1 - 0.69 × 5 = -2.45. In the while loop of 3c the value only decreases (0.31, -0.38, -1.07, …), so the program never stops.",
+        "voorstel": "Dan wordt de \"kans\" al snel negatief (bij p = 0,31 en n = 5: -2,45), en in het programma van 3c stopt de while-lus nooit."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running 1 - (1 - p) * n shows it never exceeds 1: it equals p at n = 1 and then falls below 0 (p = 0.31, n = 5 gives -2.45). In the while loop of 3c the value therefore never reaches 0.8 and the loop does not end.",
+        "voorstel": "Veelgemaakte fout: `1 - (1 - p) * n` (keer in plaats van tot de macht). Dan wordt de \"kans\" al snel negatief (bij p = 0,31 en n = 5: -2,45), en in het programma van 3c stopt de `while`-lus nooit.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/VraagTrap.vue",
+        "citaat": "{ tekst: 'Kunnen leden vanaf 60 jaar', label: 'wie en wat', vanaf: 1 },",
+        "uitleg": "This part of the animated question contains only the 'who'. The 'what' is the next part, which is separately labelled 'welke taak'. The label would confuse students about the four parts of a testvraag (wie, welke taak, wanneer gelukt, hoeveel).",
+        "voorstel": "label: 'wie'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.",
+        "uitleg": "Students cannot know this: TaakTest shows only each tester's name, 'niet gelukt' and 'gestopt', not what they tapped or searched. The same expectation appears in lesplan.md (\"Een leerling legt het verschil uit\").",
+        "voorstel": "Laat de leerlingen eerst raden waar de vier vastliepen en vertel daarna: \"Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken, Yara gaf het op.\""
+      },
+      "tweede": null
+    }
+  ]
+}

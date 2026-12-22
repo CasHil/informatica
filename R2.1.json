@@ -1,0 +1,29 @@
+{
+  "les": "R2.1",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.1-een-epidemie-simuleren",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Alleen zijn de getallen kleiner dan in het echte model.",
+        "uitleg": "This is not true for the probabilities in the worked example. The chance of infection is 0.5, which is larger than 0.15 in the real model, and the recovery chance of 0.2 is the same. Only the number of people (8 instead of 100) and of contacts (2 instead of 4) is smaller. A teacher who reads this aloud tells the class something that the slides contradict.",
+        "voorstel": "Er zijn minder mensen en minder ontmoetingen dan in het echte model, en de kans op besmetting is hier juist groter (0,5 in plaats van 0,15)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik ga pas na de simulatie naar de volgende slide, of laat de letter pas na de curves zien: dan is het een echte voorspelling.",
+        "uitleg": "The simulation (<EpidemieCurves />) is itself on the next slide, so the teacher can't stay on this slide until after the simulation. The slide also has `clicks: 1`, so pressing forward reveals the correct option before the curves appear, although the lesson plan says \"Laat het antwoord pas na de runs zien\".",
+        "voorstel": "Klik het antwoord hier nog niet aan: spring direct naar de volgende slide en kom na de curves terug om de letter te laten zien."
+      },
+      "tweede": null
+    }
+  ]
+}

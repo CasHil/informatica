@@ -1,0 +1,116 @@
+{
+  "les": "Q3.2",
+  "map": "lessen/Q-maatschappij/Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Typ op slide 8 90 van 120 tegen 60 van 120 in",
+        "uitleg": "The component cannot accept these numbers. In components/Schudden.vue both group sizes are clamped with `klem(v, 1, 30)`, so 120 becomes 30 and the counts are clamped to at most 30. The teacher cannot carry out this remedy in class.",
+        "voorstel": "Raise the limit in Schudden.vue to at least 120 (the dot grid and the yellow bins must still work), or change the text to: \"Laat de tabel van werkblad opdracht 5 zien: 90 van 120 tegen 60 van 120 gaf 0 of 1 keer van de 5000.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Schudden.vue clamps both group sizes with klem(v, 1, 30), and running that logic turns 120, 90 and 60 all into 30. The remedy in the misconception table of lesplan.md therefore cannot be carried out on slide 8.",
+        "voorstel": "Laat de tabel van werkblad opdracht 5 zien: bij 90 van 120 tegen 60 van 120 was het verschil maar 0 of 1 keer van de 5000 even groot of groter, bij 9 van 12 tegen 6 van 12 ongeveer 2000 keer.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Schudden.vue",
+        "citaat": "const nA = computed({ get: () => gedeeld.nA, set: (v) => { gedeeld.nA = klem(v, 1, 30); gedeeld.jaA = klem(gedeeld.jaA, 0, gedeeld.nA); gedeeld.aantal = 0 } })",
+        "uitleg": "The setter runs on every keystroke. Entering 9 in the first box and then typing 12 in the \"van\" box first sets nA = 1, which clamps jaA from 9 to 1. After the second digit nA = 12 but jaA stays 1, so the slide shows 1 of 12. This happens in class whenever the group size starts with a low digit (10 to 19). The same applies to B.",
+        "voorstel": "Use `v-model.lazy.number` on the four inputs, so the value is clamped only after the teacher has finished typing."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Without .lazy, Vue updates on every input event, and a simulation of the setter with 9 ja followed by typing 12 in 'van' ends at 1 of 12. It happens whenever the first digit typed for the group size is lower than the ja count already there, so also for some sizes in the twenties.",
+        "voorstel": "Gebruik bij alle vier de invoervelden v-model.lazy.number in plaats van v-model.number, en vul in de klas eerst het vak na 'van' in en dan het aantal ja (anders wordt het aantal ja begrensd door de oude groepsgrootte).",
+        "bron": "https://vuejs.org/guide/essentials/forms.html",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "<div v-click=\"1\" class=\"co-rij\"><b>Uitkomst</b><span>k is 3 voor deze lijst</span></div>",
+        "uitleg": "The previous slide shows that this list has k = 3 for wijk alone or geslacht alone, but k = 1 for wijk and geslacht together. Slide 13 then says \"k is 3 voor deze lijst\" and \"met deze kolommen is niemand precies te vinden\" without naming the columns. Students can reasonably conclude this is false, since two members stand alone with both columns. Controle 4 on slide 14 reuses the same unspecified \"deze kolommen\".",
+        "voorstel": "Uitkomst: \"k is 3 als je alleen de wijk weet\"; Bewijst wel: \"met alleen de wijk is niemand precies te vinden\". Adjust slide 14 the same way (\"Met alleen de wijk is niemand precies te vinden\")."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the six-member list of slide 12 gives k = 3 for wijk, 3 for geslacht and 1 for both together. Slides 13 and 14 then say 'k is 3 voor deze lijst' and 'met deze kolommen' without naming a list or columns, and neither the slides nor the notes resolve this.",
+        "voorstel": "Dia 13, Uitkomst: \"k is 3 als je alleen de wijk weet\"; Bewijst wel: \"met alleen de wijk is niemand precies te vinden\". Dia 14: \"Na k = 3 met alleen de wijk.\" en optie A: \"Met alleen de wijk is niemand precies te vinden\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| A (standaard AAN) | | | |",
+        "uitleg": "The speaker notes and lesson plan require that students do not know how the cards differ (\"Ik zeg niet wat het verschil tussen A en B is\", \"Zeg niet dat de kaartjes verschillen\"). Yet every student gets this worksheet, which labels A as \"standaard AAN\" and B as \"standaard UIT\" and prints both cards in full at the back, and they fill in 1a on it before answering their card. That can contaminate the experiment. A student who has not seen this has no basis for predicting A versus B in 1a.",
+        "voorstel": "Hand out the worksheet only after the D/N cards have been collected, print the cards on a separate sheet, and move the prediction in 1a to the moment when the two card texts are revealed, before the count is shown."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "werkblad.md labels A as 'standaard AAN' and B as 'standaard UIT' and prints both cards, while students fill in 1a on it before answering their card and lesplan.md says not to reveal that the cards differ. Nothing in the lesson tells the teacher to hold back the worksheet or remove these parts, so the experiment can be influenced.",
+        "voorstel": "Deel het werkblad pas uit nadat de kaartjes met D of N zijn opgehaald, en print de kaartjes op een apart blad voor de docent. Laat daarna de twee teksten zien en laat opdracht 1a invullen vóór de telling: \"Kaartje A had de standaard AAN, kaartje B de standaard UIT. Welk kaartje deelt volgens jou vaker?\" Pas lesplan (slide 3, stap 2) en de sprekersnotities van dia 3 op deze volgorde aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Schudden.vue",
+        "citaat": "<i :class=\"{ even: i >= waarBin }\" :style=\"{ height: (n / hoogste) * 120 + 'px' }\" />",
+        "uitleg": "The whole 10-point bin containing the class difference is coloured yellow, including shuffles with a smaller difference. For example, with 12 of 14 against 5 of 13 the observed difference is 47.3 points. A shuffle giving 6 of 14 against 11 of 13 differs by 41.8 points: it falls in the same yellow bin but is not counted in `even`. The yellow bars then do not match the count, or the explanation \"even groot of groter\". Unequal groups are likely with an odd class size.",
+        "voorstel": "Keep a separate count per bin of shuffles with d >= verschil and draw only that part of each bar in yellow."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "bijvoorbeeld \"741 meisje \"",
+        "uitleg": "The field geslacht holds \"v\" or \"m\", so the key built by the code is \"741 v \", as the same speaker note says a few lines earlier. It can never be \"741 meisje \".",
+        "voorstel": "bijvoorbeeld \"741 v \""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "ongeveer 0,2% bij 11 tegen 3 van 12",
+        "uitleg": "The exact permutation probability for 11 of 12 against 3 of 12 (two-sided) is (91 + 3640) × 2 / C(24,12) = 7462 / 2704156 = 0.276%, which rounds to 0.3%, not 0.2%. The same figure appears in the notes of slide 9 and as 0.002 in antwoorden.md.",
+        "voorstel": "ongeveer 0,3% bij 11 tegen 3 van 12"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "les": "R2.6",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.6-eindopdracht-een-vraag-uit-een-ander-vak",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "in het echt kan de groei dalen als het eiland vol raakt, en dan zou het langer duren.",
+        "uitleg": "This model answer says that growth falling as the island fills up is something reality might do and the model leaves out. Model B already does exactly that: N + 0,5·N·(1 − N/plaats), which reproduces the 12, 13 and 15 years. With plaats 1000 the yearly relative growth is 0,49 at N = 20 and only about 0,08 at N = 836. Vwo students would learn that their model has no brake, although the brake is the point of 'plaats'. The same sentence is in lesplan.md under 'Vwo, niveau 3', and the 'de groei is constant' example is under Differentiatie.",
+        "voorstel": "\"Dit geldt als de groei (0,5) en de plaats elk jaar hetzelfde zijn. In het echt kan bijvoorbeeld een strenge winter of een ziekte de groei in sommige jaren verlagen, en dan duurt het waarschijnlijk langer.\" Pas ook in lesplan.md de zin en het voorbeeld 'de groei is constant' aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran N + 0,5·N·(1 − N/plaats): it gives 12, 13 and 15 years, and with plaats 1000 the yearly relative growth falls from 0,49 at the start to 0,08 in year 13. So the model already slows growth as the island fills, yet the vwo model answer presents this as something only reality might do. The same error is in lesplan.md, both in the 'Vwo, niveau 3' sentence and in the 'de groei is constant' example under Differentiatie.",
+        "voorstel": "antwoorden.md en lesplan.md (Vwo, niveau 3): \"Dit geldt als de instelling groei (0,5) en de plaats elk jaar hetzelfde blijven. In het echt kan bijvoorbeeld een strenge winter of een ziekte de groei in sommige jaren verlagen, en dan duurt het waarschijnlijk langer.\" lesplan.md (Differentiatie): \"De conclusie noemt ook een aanname, bijvoorbeeld 'de instelling groei en de plaats zijn elk jaar hetzelfde' bij de konijnen.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie zonder werkend model komt, werkt de eerste 10 minuten van deel 1 eraan; vraag en proefplan komen daarna.",
+        "uitleg": "Deel 1 lasts only 6 minutes (0:27 to 0:33, <Timer :minuten=\"6\" />, and 'Slide 13, 6 minuten' in lesplan.md). A student cannot spend the first 10 minutes of it on the model and then still do the question and plan in that part.",
+        "voorstel": "Wie zonder werkend model komt, repareert dat eerst tijdens deel 1; vraag en proefplan komen daarna, zo nodig in deel 2."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The slide 3 note says a student without a working model spends the first 10 minutes of deel 1 on it, but deel 1 lasts only 6 minutes (0:27 to 0:33, timer 6, also in lesplan.md). The question and plan therefore cannot follow within deel 1.",
+        "voorstel": "Wie zonder werkend model komt, repareert dat eerst tijdens deel 1; vraag en proefplan komen daarna, zo nodig in deel 2.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "vwo heeft extra eisen voor niveau 3 (tweede controlefeit, tweede proef of 50 runs, aanname in de conclusie)",
+        "uitleg": "'Tweede proef of 50 runs' means one of the two is enough. lesplan.md requires both: 'Vwo: twee proeven (de tweede thuis, opdracht 4), twee controlefeiten en 50 runs bij een model met toeval'. The worksheet also makes the second experiment compulsory for vwo and asks for at least 50 runs with chance. A vwo student with a random model could be graded differently depending on which file is used.",
+        "voorstel": "(tweede controlefeit, tweede proef, bij toeval 50 runs, aanname in de conclusie)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "antwoorden.md asks vwo for a 'tweede proef of 50 runs', while lesplan.md (Differentiatie) requires both a second experiment and 50 runs for a model with chance. werkblad.md (opdracht 4 and the proefplan table) and the milestone rules also ask for both, so vwo students could be graded differently depending on the file used.",
+        "voorstel": "vwo heeft extra eisen voor niveau 3 (tweede controlefeit, tweede proef, bij toeval minstens 50 runs, aanname in de conclusie).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| Proeven en resultaten (15) | Geen tabel, of twee instellingen veranderd | Eén instelling, drie waarden, tabel | Ook herhaling met kleinste en grootste (vwo: tweede proef) |",
+        "uitleg": "For a model without chance (B, C, D, E) there is no smallest and largest outcome, so by this table a havo student with such a model cannot reach niveau 3. The rubric in antwoorden.md allows it: 'plus herhaling bij toeval met kleinste en grootste uitkomst, of een tweede proef (vwo verplicht)'.",
+        "voorstel": "Ook herhaling bij toeval met kleinste en grootste, of een tweede proef (vwo: tweede proef verplicht)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesplan.md rubric only offers havo 'herhaling met kleinste en grootste' for niveau 3, which a model without chance (B to E) cannot meaningfully provide. The rubric in antwoorden.md also accepts a second experiment, so the two rubrics can give different grades for the same work.",
+        "voorstel": "| Proeven en resultaten (15) | Geen tabel, of twee instellingen veranderd | Eén instelling, drie waarden, tabel | Ook herhaling bij toeval met kleinste en grootste, of een tweede proef (vwo: tweede proef verplicht) |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Heeft iemand vraag 2 niet goed, dan ga ik eerst terug naar slide 9 en 10.",
+        "uitleg": "The exit ticket is handed in at the door at the end of the last lesson of the theme, so the teacher cannot go back to slides 9 and 10. lesplan.md says: 'Er is geen volgende les; bespreek een conclusie zonder voorwaarden in het gesprek'.",
+        "voorstel": "Heeft iemand vraag 2 niet goed, dan bespreek ik dat in het gesprek."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 3 | 12 | Je laat een AI-chatbot je code schrijven. Wat doe je? | D: opschrijven wat het deed en de code kunnen uitleggen | 3 |",
+        "uitleg": "The 'Doel' column links this check to learning goal 3, which is writing a conclusion in three parts. The AI-chatbot question is about the rules for own work and tests none of the three learning goals.",
+        "voorstel": "Zet in de kolom Doel '–' (regels voor eigen werk, geen leerdoel)."
+      },
+      "tweede": null
+    }
+  ]
+}

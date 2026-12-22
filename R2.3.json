@@ -1,0 +1,108 @@
+{
+  "les": "R2.3",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.3-klopt-het-model",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie 0,0 of een klein getal schrijft, rekent met plus en min.",
+        "uitleg": "For factor 0,030 all five deviations are negative (−0,4, −1,9, −2,9, −2,8, −3,2). A signed calculation therefore gives −11,2 / 5 = −2,2, not 0,0 or a small number. The answer key says exactly this (\"geeft dat −11,2 en gedeeld door 5 is −2,2\"). The teacher would miss the real error. The same claim is in lesplan.md under Moment 6 (\"0 of een klein getal: rekent met plus en min\").",
+        "voorstel": "Wie −2,2 schrijft, rekent met plus en min. (Pas ook moment 6 in het lesplan zo aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the model shows all five deviations for factor 0,030 are negative, so a signed calculation gives −11,2 / 5 = −2,2, not 0,0 or a small number. The answer key says the same, but the slide 16 notes and lesplan moment 6 contradict it, so the teacher could miss the sign error.",
+        "voorstel": "slides.md: \"Wie −2,2 schrijft, rekent met plus en min.\" lesplan.md, moment 6: \"Moment 6, −2,2: rekent met plus en min. 11,2: vergeet te delen. 3,2: pakt de grootste afwijking.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**b.** De allerbeste factor ligt tussen twee factoren uit de tabel. Tussen welke twee? Leg uit hoe je dat ziet.",
+        "uitleg": "A student will pick two adjacent factors, 0,025 and 0,030, which is true (the best is 0,027) and is what verkennen.json gives (\"Tussen 0,025 en 0,030\"). The answer key instead expects the non-adjacent pair 0,020 and 0,030 and calls 0,025–0,030 only \"een goede gok\". The question does not signal that the neighbours of the lowest value are meant, so a true answer may be marked wrong.",
+        "voorstel": "**b.** Kijk naar de beste factor uit de tabel en zijn twee buren. Tussen welke twee buren ligt de allerbeste factor zeker? Leg uit hoe je dat ziet."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question only asks between which two table factors the best one lies, so 0,025 and 0,030 is a natural and true answer (the computed optimum is about 0,027), and verkennen.json gives exactly that. The answer key expects 0,020 and 0,030, the only interval the table alone guarantees, but the question does not make clear that certainty and both neighbours are meant.",
+        "voorstel": "**b.** De allerbeste factor hoeft niet in de tabel te staan. Kijk naar de factor met de kleinste afwijking en naar zijn buur links en rechts. Tussen welke twee buren ligt de allerbeste factor zeker? Leg uit hoe je dat ziet.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Meer steun nodig:** doe opdracht 1 nog eens, met factor 0,020 en 0,035.",
+        "uitleg": "Opdracht 1 needs the model temperatures, and these are not given for 0,020 or 0,035 in any lesson file. Slide 4 shows only the deviations on the graph. Students who need extra support cannot compute 50 model steps by hand.",
+        "voorstel": "Voeg de modelwaarden op minuut 10, 20, 30, 40 en 50 toe: factor 0,020: 77,2 · 66,7 · 58,2 · 51,2 · 45,5; factor 0,035: 69,0 · 54,3 · 44,0 · 36,8 · 31,8."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 1 needs model temperatures, and neither the worksheet nor the answer key gives them for 0,020 or 0,035; slide 4 only shows the differences on a graph, which would already give away the step to practise. Running the model confirms the proposed values, with five-point average deviations of 6,8 and 5,8.",
+        "voorstel": "**Meer steun nodig:** doe opdracht 1 nog eens, met factor 0,020 en 0,035. Modelwaarden op minuut 10, 20, 30, 40 en 50: bij 0,020: 77,2 · 66,7 · 58,2 · 51,2 · 45,5 (gemiddelde afwijking 6,8); bij 0,035: 69,0 · 54,3 · 44,0 · 36,8 · 31,8 (gemiddelde afwijking 5,8).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- Voor opdracht 5 en 7 (thuis): een computer met Python 3.11 of nieuwer (bijvoorbeeld Thonny).",
+        "uitleg": "The materials list provides a computer for opdracht 7 only at home. Slide 17 (\"Klaar? Opdracht 4 of 7a\") and the lesson plan (\"Sneller klaar: opdracht 7a\") send fast students to 7a during class, and 7a requires running the Python program.",
+        "voorstel": "Zet in het lesplan dat snelle leerlingen voor opdracht 7a in de les een computer nodig hebben, of verwijs op slide 17 alleen naar opdracht 4."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "\"Je hebt nu twaalf getallen per model. Hoe maak je daar één getal van?\"",
+        "uitleg": "The graph shows 12 deviations (minute 0 is not labelled), but the averages 6,1 and 5,1 divide by 13, including the 0 at minute 0. A student who averages the 12 visible numbers gets about 6,6 for A and 5,6 for B, not the values shown at click 3.",
+        "voorstel": "Zeg erbij: \"Op minuut 0 is de afwijking 0; die telt ook mee, dus je deelt door 13.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie bij controle 5 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a.",
+        "uitleg": "The same speaker note ends with \"Ik loop eerst langs wie bij controle 3 of 6 twijfelde\", and lesplan.md also says controle 3 or 6. The two instructions name different groups to help first with opdracht 2a.",
+        "voorstel": "Wie bij controle 3 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "In deze les komt dat alleen voor bij het glas (opdracht 4).",
+        "uitleg": "The pattern just described (model too high at first, too low later, showing the model misses something) occurs with the mug at factor 0,028 (slides 13): +0,7 early, down to −2,0 later. The glass does not show it: all its deviations are zero or positive, which only means the factor is wrong, and 0,039 then fits (0,3).",
+        "voorstel": "In deze les zie je dat alleen bij de mok (slide 13); bij het glas (opdracht 4) zijn alle afwijkingen plus, en dat wijst op een verkeerde factor."
+      },
+      "tweede": null
+    }
+  ]
+}

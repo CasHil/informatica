@@ -1,0 +1,173 @@
+{
+  "les": "M2.6",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Op het bord: \"K1, scenario 2, 3 graden te laag, ronde 1000 geprobeerd\"",
+        "uitleg": "K1 is not tested in scenario 2. In scenarios.py, scenario 2 of the kamer returns only K3 (sensor fault), and the answer key says K1 is proven with scenarios 0 and 1. This model entry, which the teacher is told to write on the board, is therefore impossible. K1 is also measured in seconds outside 19–21 °C, not in degrees too low.",
+        "voorstel": "Op het bord: \"K1, scenario 1, 16,8 s buiten 19 tot 21 graden, ronde 6000\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In scenarios.py, kamer scenario 2 tests only K3, and K1 counts seconds outside 19–21 °C, not degrees too low. A re-implementation of the room model with RONDE 6000 gives K1 = 16,8 s in scenario 1, matching the lesson's own table.",
+        "voorstel": "Op het bord: \"K1, scenario 1, 16,8 s buiten 19 tot 21 graden, ronde 6000 geprobeerd\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Onderdeel 7:** het gemiddelde van de regelvragen bij mijlpaal 4 en 5, naar beneden afgerond; reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt.",
+        "uitleg": "Two whole-number scores can only average to a whole number or a half. \"Round down\" therefore matters only for halves, yet the same sentence says reflection question 2 decides on halves. For scores 1 and 2, one rule gives level 1 and the other may give 2. antwoorden.md has the same two rules.",
+        "voorstel": "Onderdeel 7: het gemiddelde van de regelvragen bij mijlpaal 4 en 5. Komt het op een half uit, dan geeft reflectievraag 2 de doorslag (naar boven of naar beneden). (Ook aanpassen in antwoorden.md.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The average of two whole scores is either whole or ends in a half, so rounding down only matters for halves, and those are also said to be decided by reflection question 2. For scores 1 and 2 a teacher cannot tell whether the level is simply 1 or may become 2; antwoorden.md has the same wording.",
+        "voorstel": "**Onderdeel 7:** het gemiddelde van de regelvragen bij mijlpaal 4 en 5. Komt het gemiddelde op een half uit, dan bepaalt reflectievraag 2 of je naar boven of naar beneden afrondt. (Ook aanpassen in antwoorden.md.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Doe eerst mijlpaal 4 bij wie die nog mist: een regelvraag aan elke leerling (de vragen staan onder Beoordeling).",
+        "uitleg": "Onderdeel 7 (15%) is the average of the rule questions at milestone 4 AND milestone 5, and antwoorden.md says each student gets one today at milestone 5. The sign-off instructions for milestone 5 (here and in the notes of slides 6 and 13) ask a rule question only to pairs still missing milestone 4. A teacher following them would not collect the second score.",
+        "voorstel": "Stel bij het aftekenen van mijlpaal 5 elke leerling een regelvraag (regelvraag 2). Wie mijlpaal 4 nog mist, krijgt eerst de regelvraag daarvan. (Ook in de notities van slide 13.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Grading and antwoorden.md require a second rule question per student at milestone 5, and the note on slide 8 mentions today's question. The sign-off instructions in the lesplan and in the slide 13 note only ask one for milestone 4, so the second score is easily missed.",
+        "voorstel": "Stel bij het aftekenen van mijlpaal 5 aan elke leerling een regelvraag (regelvraag 2). Wie mijlpaal 4 nog mist, krijgt eerst de regelvraag daarvan (regelvraag 1). (Ook in de notitie van slide 13.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Reken uit waarom een sleep van 1500 ms altijd genoeg is.",
+        "uitleg": "1500 + 2000 = 3500 ms holds only for a car with nobody ahead of it. With the cars of slagboom scenario 2 (3000, 3600, 4200) and sleep 1500, car 1 drives off at about 5000 ms and takes 3 s. Car 2 then waits about 4.4 s and car 3 about 6.8 s. The worksheet (step 5) even suggests testing cars close together.",
+        "voorstel": "Reken uit waarom een sleep van 1500 ms genoeg is voor een auto die niet achter een andere auto hoeft te wachten. (In het antwoord toevoegen: staan er auto's achter elkaar, dan kan een auto toch langer dan 3,5 s wachten, omdat elke auto 3 s nodig heeft om door te rijden.)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A re-run of the slagboom model with sleep 1500 and cars at 3000, 3600 and 4200 ms (scenario 2) gives waits of 2,0, 4,4 and 6,8 s. The 3,5 s bound holds only for a car that does not have to wait behind another car (worst single arrival: 3490 ms).",
+        "voorstel": "Vraag: \"Reken uit waarom een sleep van 1500 ms genoeg is voor een auto die niet achter een andere auto hoeft te wachten.\" Antwoord: \"In het slechtste geval wacht zo'n auto een hele sleep en daarna de boom: 1500 + 2000 = 3500 ms, precies de deadline. Met 2000 ms is dat 4000 ms. Komen er auto's vlak na elkaar, dan kan een auto toch langer dan 3,5 s wachten, omdat elke auto 3 s nodig heeft om door te rijden.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "kamer = scenarios.Kamer(begin=14, buiten=4, ruis=15)",
+        "uitleg": "With buiten=4 the warmest the room can get is 4 + 0.15/0.01 = 19 °C, so no controller can keep it within 19–21 (K1). Also, rapport_bij_einde calls w.rapport() with vanaf=0, so the seconds outside the margin include the whole warm-up, whereas K1 counts only after 60 or 180 s. Students therefore cannot judge K1 from this report.",
+        "voorstel": "Gebruik buiten=6 en vervang de laatste regel door `import atexit` en `atexit.register(scenarios._einde, kamer, \"kamer\", 0, 180000)`, zodat K1 pas na 180 s telt en de toets wordt geprint."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "With buiten=4 the room never gets above 19 °C, but the answer key treats an unreachable requirement as a valid defect to write down, so that alone is defensible. The real problem is that rapport_bij_einde counts seconds outside 19–21 from 0 ms, including warm-up, and prints no toets: in a simulation with buiten=6 it reports 125,3 s, while K1 counted after 180 s is 0 s.",
+        "voorstel": "Vervang in het codeblok de regel `scenarios.rapport_bij_einde(kamer)` door:\n\nimport atexit\natexit.register(scenarios._einde, kamer, \"kamer\", 1, 180000)\n\nDan telt K1 pas na 180 s en wordt de toets geprint. Gebruik eventueel `buiten=6`, zodat de eis haalbaar is.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "materiaal/draai_scenarios.py",
+        "citaat": "print(\"Alle eisen goed.\" if fout_totaal == 0 else f\"Niet gehaald: {fout_totaal} eis(en) of scenario's.\")",
+        "uitleg": "If a program prints no toets lines at all, fout_totaal stays 0 and the script reports \"Alle eisen goed.\". This happens when a vwo student leaves the step 5 code in place of scenarios.wereld(...): the SCENARIO line is still there, but no test is run. The worksheet does not say to restore the line.",
+        "voorstel": "Count the goed/FOUT lines per scenario and report an error when there are none; also add to step 5: \"Zet daarna de regel met scenarios.wereld(...) weer terug.\""
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the script's counting logic on a program that prints a report but no goed/FOUT lines gives \"Alle eisen goed.\". This happens if the step 5 code is still in place of scenarios.wereld(...), and the worksheet never says to put that line back.",
+        "voorstel": "Vervang in draai_scenarios.py de lus over de regels door:\n\n    regels = [r for r in uitkomst.stdout.splitlines() if r.startswith((\"goed\", \"FOUT\"))]\n    if not regels:\n        print(\"geen toets gevonden: staat de regel met scenarios.wereld(...) in je programma?\")\n        fout_totaal += 1\n    for regel in regels:\n        print(regel)\n        fout_totaal += regel.startswith(\"FOUT\")\n\nZet in het werkblad bij stap 5: \"Zet daarna de regel met scenarios.wereld(...) weer terug.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Wat ik uit een andere bron haalde (een stuk code van hoogstens vijf regels, of uitleg van een AI-hulp), staat met de bron in mijn logboek.",
+        "uitleg": "The declaration allows taking up to five lines of code from another source. lesplan.md says \"code van een ander of een AI-hulp neem je niet over\", and antwoorden.md gives the same rule. Students and teacher cannot tell whether copied code is allowed.",
+        "voorstel": "Make the declaration and the rule in lesplan.md and antwoorden.md agree, for example: \"code van een ander of een AI-hulp neem je niet over, behalve een stuk van hoogstens vijf regels met bronvermelding in je logboek\", or remove the five-line exception."
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The declaration accepts up to five lines of code from another source if logged, while lesplan.md and antwoorden.md say students do not take over code from others. The exception covers AI explanation, not AI code; the M2.4 worksheet and D1.25 rules were not available to show which version is intended.",
+        "voorstel": "Als de uitzondering van vijf regels bedoeld is, in lesplan.md en antwoorden.md: \"Hulp vragen om iets te begrijpen mag. Code van een AI-hulp neem je niet over; code uit een andere bron hoogstens vijf regels, met de bron in je logboek.\" Anders in het werkblad het stuk \"een stuk code van hoogstens vijf regels, of\" schrappen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "scenario 1 en 2 gedraaid; een fout verbeterd met één verandering; eindbalans ingevuld",
+        "uitleg": "Level 2 of onderdeel 5 requires a fixed fault. A pair whose program passes every requirement at once (as the M2.5 solutions do) has nothing to fix, and the worksheet tells them to help another pair instead. It is unclear whether they can reach level 2.",
+        "voorstel": "een fout verbeterd met één verandering (ook een fout uit M2.5 telt; haalde het programma alles meteen, dan telt een proef die laat zien bij welke verandering een eis wel fout gaat)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "| scenario | eis | uitkomst | goed of fout |",
+        "uitleg": "The pre-filled table has five rows (2 for scenario 0, 2 for scenario 1, 1 for scenario 2), which fits only the kamer. According to scenarios.py the plantenbak has 3 + 3 + 1 = 7 results and the slagboom 3 + 3 + 2 = 8, while students are told to write down every requirement.",
+        "voorstel": "Maak acht lege rijen en laat de leerling zelf het scenarionummer invullen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "de niveaus (0 tot 3) staan op het werkblad van vandaag",
+        "uitleg": "The worksheet only describes level 2 (column \"Niveau 2 betekent\"); levels 0, 1 and 3 are only in lesplan.md and antwoorden.md. lesplan.md also says the worksheet shows the short version.",
+        "voorstel": "op het werkblad van vandaag staat wat niveau 2 betekent"
+      },
+      "tweede": null
+    }
+  ]
+}

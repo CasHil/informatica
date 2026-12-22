@@ -1,0 +1,97 @@
+{
+  "les": "L2.2",
+  "map": "lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "die hebben het misschien om 14:30 pas geleerd en zijn dan pas om 14:40 bijgewerkt.",
+        "uitleg": "The address changed at 14:03. A resolver that first learns it at 14:30 gets the new address (.60) straight away, so it is already up to date at 14:30. Only resolvers that cached the old address before 14:03 lag behind, and with a 600 s TTL all of those entries expire by 14:13.",
+        "voorstel": "Andere resolvers hebben hun eigen tijd: een resolver die het oude adres om 14:02 heeft geleerd, houdt het tot 14:12. Uiterlijk om 14:13 (10 minuten na de wijziging) is het oude adres overal verlopen."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The address changes at 14:03, so a resolver that first asks at 14:30 gets .60 at once and has nothing outdated to wait out until 14:40. I ran the timing: only answers cached before 14:03 are old, and with a TTL of 600 seconds they have all expired before 14:13.",
+        "voorstel": "Andere resolvers hebben hun eigen tijd. Een resolver die het oude adres om 14:02 heeft geleerd, houdt het tot 14:12. Uiterlijk om 14:13 (10 minuten na de wijziging) is het oude adres bij alle resolvers verlopen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 1 toont de vraag, klik 2 toont het antwoord.",
+        "uitleg": "On this slide the question is visible from the start and there is only one v-click element, the answer 'Loket U, via P en R.'. Click 1 therefore already reveals the answer and click 2 does nothing. A teacher who follows the note would give away the answer before students have written anything.",
+        "voorstel": "De vraag staat al op de slide; klik 1 toont het antwoord. (Zet ook `clicks: 1`.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On slide 14 the question is plain text that shows from the start, and the only v-click element is the answer, so click 1 reveals \"Loket U\" and click 2 (from `clicks: 2`) shows nothing new. A teacher who follows the note would give away the answer to controle 4 too early.",
+        "voorstel": "Zet in de frontmatter van deze slide `clicks: 1` en vervang de zin in de notitie door: \"De vraag staat al op de slide; klik pas als alle bordjes omhoog zijn, dan verschijnt het antwoord.\"",
+        "bron": "https://sli.dev/demo/starter/9",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "leg het antwoord van controle 2 mondeling uit met de tabel van slide 9",
+        "uitleg": "Slide 9 has no table. It is the message diagram `<DnsKetting scenario=\"antwoord\" />`, which shows the same name answered from memory in 2 messages and does not show the 4-message case of controle 2. A teacher who skips slide 11 will not find what the plan refers to.",
+        "voorstel": "Sla eerst slide 11 over en leg het antwoord van controle 2 mondeling uit met het schema van slide 7: de berichten naar de wortelserver en de .example-server vallen weg, dus blijven er 4 over."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Slide 9 is `<DnsKetting scenario=\"antwoord\" />`, a message diagram of the 2-message case with no table. Controle 2 asks about the 4-message case, which can be explained from the 8-message diagram on slide 7.",
+        "voorstel": "Sla eerst slide 11 over en leg het antwoord van controle 2 mondeling uit met het schema van slide 7: de vragen aan en de antwoorden van de wortelserver en de .example-server vallen weg, dus van de 8 berichten blijven er 4 over.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie D kiest, leest de naam in de goede richting maar begint met het domein.",
+        "uitleg": "Option D is 'wortelserver, domeinserver, .example-server'. It starts with the root server, not with the domain server. The mistake is that the last two are swapped.",
+        "voorstel": "Wie D kiest, begint goed bij de wortelserver, maar zet de domeinserver vóór de .example-server."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/DnsKetting.vue",
+        "citaat": "? 'Een resolver zoekt de naam voor je op. Welke server vraagt hij als eerste?'",
+        "uitleg": "This opening line is shown for every scenario. On slide 9 (answer from memory) the resolver asks no server at all, so the on-screen question suggests the wrong thing. It also differs from the speaker note's question 'Hoeveel servers moet de resolver nu vragen?'.",
+        "voorstel": "Maak de beginzin afhankelijk van het scenario, bijvoorbeeld bij \"antwoord\": 'Noor vraagt dezelfde naam. Hoeveel servers moet de resolver nu vragen?'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "if naam.endswith(sleutel):",
+        "uitleg": "The lesson plan says `naam.endswith(x)` is new to students, but neither the worksheet nor the slides explain it. Opdracht 6 is homework and 6a asks students to predict the output, which depends on this method.",
+        "voorstel": "Voeg boven de code toe: `naam.endswith(x)` is waar als `naam` op `x` eindigt."
+      },
+      "tweede": null
+    }
+  ]
+}

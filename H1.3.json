@@ -1,0 +1,62 @@
+{
+  "les": "H1.3",
+  "map": "lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, gebruikt de eerste poging van slide 4 (kolom per toernooi): bijna alles blijft leeg.",
+        "uitleg": "On slide 4 the column per tournament is the second attempt (click 2). The first attempt (click 1) is a single column `toernooi_id`. verkennen.json also says \"Tweede poging: een kolom per toernooi\". lesplan.md repeats the error under controle 3: \"C is de eerste poging van slide 4\".",
+        "voorstel": "Wie C kiest, gebruikt de tweede poging van slide 4 (kolom per toernooi): bijna alles blijft leeg. (In lesplan.md: \"C is de tweede poging van slide 4\".)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "In de tabel staan maar zes van de tien rijen, zodat het past. Het werkblad toont er tien.",
+        "uitleg": "werkblad.md has no filled-in `inschrijvingen` table. Opdracht 1 shows only leden, teams and toernooien, and opdracht 5 gives only the column names. A teacher who points students to the ten rows will find nothing there.",
+        "voorstel": "In de tabel staan maar zes van de tien rijen, zodat het past."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "- Havo: opdracht 3, 4. Vwo: 3, 5",
+        "uitleg": "The slide tells vwo students to do all of opdracht 5 in class. lesplan.md says \"vwo opdracht 3 en 5a tot en met 5c\" and sets 5d (10 minutes) as homework, which does not fit in the 10-minute timer.",
+        "voorstel": "- Havo: opdracht 3, 4. Vwo: 3, 5a tot en met 5c"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 11 en 12, 4 minuten.**",
+        "uitleg": "The speaker notes give slide 11 the time 0:24 to 0:27 and slide 12 0:27 to 0:29, which is 5 minutes. Likewise slide 7 runs 0:14 to 0:17 (3 minutes) in the notes, while the lesson plan says \"Slide 7, 2 minuten\".",
+        "voorstel": "**Slide 11 en 12, 5 minuten.** En bij slide 7: **Slide 7, 3 minuten.**"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**d.** Schrijf alle tabellen van Smash op: lid, team, trainer, toernooi en inschrijving.",
+        "uitleg": "The exercise gives only the relationships and no attributes. The answer key expects diploma, zaal, trainingsdag, geboortejaar and woonplaats, among others; diploma and zaal appear nowhere else in this lesson. A vwo student doing this at home without the H1.2 diagram cannot produce the columns.",
+        "voorstel": "Voeg toe: \"Attributen: lid (naam, geboortejaar, woonplaats), team (naam, trainingsdag, zaal), trainer (naam, diploma), toernooi (naam, datum, plaats), inschrijving (betaald).\""
+      },
+      "tweede": null
+    }
+  ]
+}

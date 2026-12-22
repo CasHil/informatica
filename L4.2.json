@@ -1,0 +1,67 @@
+{
+  "les": "L4.2",
+  "map": "lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Schrijf één firewallregel: web voor iedereen",
+        "uitleg": "The slide asks for only one rule. The lesson plan asks for more: \"Welke regel komt als laatste? (doel 1; goed: toelaten, elk, 443, en als laatste blokkeren, elk, elk)\". The answer key counts \"geen laatste regel schrijven\" as a common mistake. A student who does exactly what the slide asks would be marked incomplete. \"web\" is also ambiguous, because the worksheet lists both 443 (beveiligd web) and 80 (gewoon web).",
+        "voorstel": "1. Schrijf de firewallregel: iedereen mag de beveiligde site zien. Welke regel komt als laatste?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide asks for one rule, but the lesson plan's model answer also requires a final block rule, and the answer key lists leaving it out as a common mistake. The speaker notes mention that last rule too, but students only see the slide, and \"web\" could mean port 80 or 443 on the worksheet.",
+        "voorstel": "1. Iedereen mag de beveiligde site zien: schrijf die regel én de laatste regel",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 2: onveranderd. TLS voegt een controlegetal toe, net als de hash uit E2.3. Pakketje veranderd? Dan klopt het getal niet. Tegen veranderen.",
+        "uitleg": "A plain hash does not protect against a man in the middle: he can change the data and simply recompute the hash. TLS uses a check value that can only be made with the secret session key (the AEAD authentication tag in TLS 1.3). As written, students would learn that adding a hash is enough to stop tampering.",
+        "voorstel": "Klik 2: onveranderd. TLS voegt een controlegetal toe dat lijkt op de hash uit E2.3, maar dat je alleen met de geheime sleutel kunt maken. De tussenman heeft die sleutel niet, dus na een verandering klopt het getal niet. Tegen veranderen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A plain hash does not stop a man in the middle, because he can change the data and compute a new hash. TLS 1.3 protects each record with AEAD using secret traffic keys (RFC 8446, section 5.2), so \"net als de hash uit E2.3\" leaves out the essential difference.",
+        "voorstel": "Klik 2: niet veranderd. TLS stuurt bij elk stukje een controlegetal mee. Het lijkt op de hash uit E2.3, maar je kunt het alleen maken met een geheime sleutel die jouw browser en de server samen hebben. De tussenman heeft die sleutel niet, dus een verandering valt op. Tegen veranderen.",
+        "bron": "https://www.rfc-editor.org/info/rfc8446/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** Voeg een regel toe waarmee `10.0.0.6` op poort 22 mag. Draai `past` met die regel en `10.0.0.6`.",
+        "uitleg": "It does not say whether the rule goes into `regels`. A student who adds it correctly, above the block rule, then gets `toelaten` for the second print in 5d. That does not match the correct prediction from 5a (`blokkeren`, as in the answer key), so the student may think the prediction or `beslis` is wrong.",
+        "voorstel": "**c.** Maak een losse regel `nieuw` (niet in `regels` zetten) waarmee `10.0.0.6` op poort 22 mag. Draai `past` met `nieuw` en `10.0.0.6`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "De naam klopt: een certificaat bewijst dat de sleutel echt bij het adres `bank-van-sam.example` hoort.",
+        "uitleg": "The lesson plan and slide notes stress the opposite distinction: \"het certificaat hoort bij de naam, niet bij het adres\", where the address is what DNS returns for a name. This student-facing caption calls the name an address.",
+        "voorstel": "De naam klopt: een certificaat bewijst dat de sleutel echt bij de naam `bank-van-sam.example` hoort."
+      },
+      "tweede": null
+    }
+  ]
+}

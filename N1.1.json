@@ -1,0 +1,64 @@
+{
+  "les": "N1.1",
+  "map": "lessen/N-security/N1-risicoanalyse/N1.1-denken-als-een-aanvaller",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "A (5): er gaat een heel onderdeel weg.",
+        "uitleg": "Removing a whole component can never give 5. The counts are app 3, slot 1, beheerpagina 3: without the app it is 4, without the slot 6, without the beheerpagina 4. The teacher would therefore misdiagnose students who pick A. The same claim is in the speaker notes of slide 10 in slides.md: \"Wie A kiest, haalt een heel onderdeel weg in plaats van één ingang.\" A plausible route to 5 is counting \"inloggen\" only once (6 − 1) or removing two entries.",
+        "voorstel": "A (5): er gaan twee ingangen af, bijvoorbeeld doordat \"inloggen\" maar één keer wordt geteld. (Pas ook de sprekersnotitie bij slide 10 in slides.md zo aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "I ran the counts: after removing \"instellingen\" the answer is 6, while removing a whole component instead gives 4 (app), 6 (slot) or 4 (beheerpagina), never 5. The same wrong diagnosis is in the speaker note of slide 10, and 5 more plausibly comes from removing two entries or counting \"inloggen\" only once.",
+        "voorstel": "lesplan.md: \"A (5): er gaan twee ingangen af in plaats van één, bijvoorbeeld doordat \"inloggen\" maar één keer wordt geteld.\" slides.md, notitie bij slide 10: \"Wie A kiest, haalt twee ingangen weg in plaats van één, of telt \"inloggen\" maar één keer.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Een collega zegt: \"Haal de app weg, dan heeft de kantine geen aanvalsoppervlak meer op internet.\"",
+        "uitleg": "This claim is false for this system: opdracht 2 says \"Een beheerder past het menu aan op een pagina op internet\", so the admin page is still attack surface on the internet after the app is removed. The exercise only asks for reasons for and against, and the answer key never corrects the claim (it even says \"de verbinding naar internet ... vervallen\"). Students can leave believing that removing the app removes all internet exposure.",
+        "voorstel": "Een collega zegt: \"Haal de app weg, dan heeft de kantine een veel kleiner aanvalsoppervlak op internet.\" (Zet in het antwoordmodel bij 5a dat de beheerpagina nog wel via internet bereikbaar is.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 2 says the beheerder changes the menu on a page on the internet, so removing the app does not remove all attack surface on the internet. Neither opdracht 5 nor its answer key asks students to spot or correct the colleague's claim.",
+        "voorstel": "Werkblad: Een collega zegt: \"Haal de app weg, dan is het aanvalsoppervlak van de kantine op internet een stuk kleiner.\" Antwoorden 5a: \"Voorbeelden: de verbinding van de app met internet en de plek waar leerlingen iets invoeren vervallen; er is geen app om te hacken; minder code om te onderhouden; geen app-winkel nodig. De beheerpagina blijft wel via internet bereikbaar.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "tekst: 'Oppervlak: elke plek hierboven is een deur. Zijn ze allemaal nodig?'",
+        "uitleg": "The numbered spots before this one (1 to 4) are the activum (cijferlijst), the attacker (the student), the kwetsbaarheid and the bedreiging. Calling each of them a \"deur\" says that an asset and an attacker are part of the attack surface. This contradicts the lesson's definition on slide 8 (\"Een plek is een ingang: waar iets binnenkomt\"). The class also cannot sensibly answer \"hoeveel deuren heeft dit systeem?\" from these numbers.",
+        "voorstel": "Oppervlak: de deuren zijn het inloggen van de leerling, het inloggen van de docent en de verbinding met de cijferlijst. Zijn ze allemaal nodig?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "The markers above point 5 are labelled activum, aanvaller, kwetsbaarheid and bedreiging, so \"elke plek hierboven is een deur\" mixes these concepts with entry points and gives the class nothing clear to count. A database or a person can itself be a \"plek\" in this lesson (slide 5, points 1 and 7), so the problem is that the four labelled concepts are called doors, not that those parts of the system can never belong to the attack surface.",
+        "voorstel": "Oppervlak: waar kan iemand iets proberen? Denk aan het inloggen van de leerling en van de docent. Zijn alle deuren nodig?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "les": "K1.1",
+  "map": "lessen/K-computerarchitectuur/K1-logica/K1.1-waar-of-onwaar",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Is `A + B` een formule met AND, OR en NOT? | Nee",
+        "uitleg": "In Boolean algebra `A + B` is the standard notation for A OR B, so presenting it as \"not a formula\" teaches something students must unlearn. The same lesson plan says the school exam may require the symbols \"(·, +, ¬)\". The same example appears as CONTROLE 3 in the slide 11 notes, as \"Geen voorbeeld\" of a formule in the Misconcepties table, and in the explanation of a wrong answer (\"Moment 3, Ja\").",
+        "voorstel": "Replace `A + B` in all these places with a non-example that is not valid Boolean notation, for instance `A AND OR B` (\"Is `A AND OR B` een formule? Nee: tussen AND en OR ontbreekt een waarde.\"), and adjust the explanation and remediation for moment 3 to match."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In standard Boolean algebra `A + B` means A OR B (Dutch Wikipedia states that + stands for OR), yet the lesson uses it as the example of something that is not a formula, while lesplan.md also says the school exam may require ·, + and ¬. The lesson's narrow definition (AND, OR, NOT in words) does not resolve this, and students may have to unlearn the answer. It appears in four places: moment 3 in the check table, the \"Moment 3, Ja\" explanation, the Misconcepties table and the CONTROLE 3 note on slide 11.",
+        "voorstel": "Vraag (lesplan, tabel moment 3): \"Is `A AND OR B` een formule? | Nee\". Onder de 80%: \"Zet `A AND OR B` naast `A AND NOT B`: tussen AND en OR ontbreekt een waarde, NOT mag wel direct na AND staan\". Wat een fout antwoord betekent: \"Moment 3, Ja: de leerling ziet nog niet dat AND en OR aan beide kanten een waarde nodig hebben.\" Misconcepties, kolom Geen voorbeeld: `A AND OR B`. Slide 11, notitie: \"CONTROLE 3 (wisbordje): 'Is A AND OR B een formule, ja of nee?' (Nee: tussen AND en OR ontbreekt een waarde.)\"",
+        "bron": "https://nl.wikipedia.org/wiki/Booleaanse_algebra",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "<Keuze :opties=\"['1, want 0 AND 1 is 1',",
+        "uitleg": "The notes (and the lesson plan) diagnose option A as \"OR gelezen als AND\". A student who does that gets 0 AND 1 = 0 without the NOT, or NOT 0 AND 1 = 1 AND 1 = 1 with it. Neither gives the reasoning \"0 AND 1 is 1\", so the option does not match the diagnosis.",
+        "voorstel": "1, want NOT 0 is 1 en 1 AND 1 is 1"
+      },
+      "tweede": null
+    }
+  ]
+}

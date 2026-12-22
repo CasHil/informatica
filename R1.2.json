@@ -1,0 +1,102 @@
+{
+  "les": "R1.2",
+  "map": "lessen/R-computational-science/R1-modelleren/R1.2-van-verschijnsel-naar-regels",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "**e.** (T2) `temp = temp + factor * (kamer - temp)`. De kamer is warmer dan de cola, dus het verschil is `kamer - temp` en je telt op.",
+        "uitleg": "The lesson's own rule `temp = temp - factor * (temp - kamer)` is also correct for the warming cola. 5 - 0.2 × (5 - 20) = 8, and 8 - 0.2 × (8 - 20) = 10.4. A student who writes it could be marked wrong. The hint 'Let op het teken' in the worksheet also suggests that the thee rule doesn't work for warming.",
+        "voorstel": "Toevoegen: `temp = temp - factor * (temp - kamer)` is ook goed: `temp - kamer` is hier negatief, dus de temperatuur stijgt vanzelf."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran both rules from 5 degrees with factor 0.2 and they give identical values (8.0, 10.4, 12.32, 13.856). The answer key for 2e lists only the plus form and, unlike 3b, names no accepted alternative, so a correct answer using the lesson's own rule could be marked wrong.",
+        "voorstel": "Toevoegen aan antwoord 2e: `temp = temp - factor * (temp - kamer)` is ook goed: `temp - kamer` is hier negatief, dus de temperatuur stijgt vanzelf.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie D kiest, past het begin aan, maar dat verandert de snelheid niet.",
+        "uitleg": "A lower start temperature does change how fast the drink cools, because the drop depends on the difference with the room, which is the point of this lesson. With factor 0.1, starting at 80 gives a drop of 6 in the first step, but starting at 40 gives only 2. What stays the same is the factor. lesplan.md repeats the claim ('D: het begin verandert de snelheid niet').",
+        "voorstel": "Wie D kiest, past het begin aan: de eerste daling wordt dan wel kleiner, maar de factor blijft gelijk, dus de mok is niet nagebootst. (Ook in lesplan.md bij moment 3 aanpassen.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With factor 0.1 and a room of 20, the first step drops 6 degrees from 80 but only 2 degrees from 40, so a lower start does change how fast the drink cools; only the factor stays the same. The same claim is in lesplan.md at moment 3.",
+        "voorstel": "slides.md: Wie D kiest, past het begin aan: de eerste daling wordt dan kleiner, maar de factor blijft gelijk, dus de dunne mok is niet nagebootst. lesplan.md, moment 3: D: een lager begin geeft een kleinere daling, maar de factor blijft gelijk.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Kopje van 40 graden. Hoeveel daalt het per stap?",
+        "uitleg": "'Per stap' suggests a fixed drop in every step, which is the linear-thinking misconception listed in lesplan.md. The drop of 2 holds only for the step that starts at 40 degrees. The next step starts at 38 and drops 1.8.",
+        "voorstel": "# Kopje van 40 graden. Hoeveel daalt het in de volgende stap?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The successive drops from 40 degrees are 2, 1.8 and 1.62, so 2 holds only for the first step. \"Per stap\" suggests a fixed drop, which is the linear-thinking misconception that lesplan.md wants to prevent.",
+        "voorstel": "# Kopje van 40 graden. Hoeveel daalt het in de volgende stap?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ code: 'stap 3: 6 : 32', uit: '0,19', bij: 'jij doet' },",
+        "uitleg": "If Voorspel shows the `code` column before the click and reveals only `uit`, students see '6 : 32' during check 6. They then only have to divide, not find the drop and the difference. The check no longer tests goal 1, and the errors listed in the notes (0,23 from dividing by 26, 0,12 from dividing by 52, 6 from not dividing) can hardly occur.",
+        "voorstel": "Zet in de derde rij alleen de stap, bijvoorbeeld { code: 'stap 3: 52 naar 46', uit: '6 : 32 = 0,19', bij: 'jij doet' }."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The row's `code` field is '6 : 32', and `Voorspel` by its design shows the code first and reveals `uit` on the click (its source was not among the files, so check this on the slide). Students then only have to divide, although the notes expect errors such as 0,23, 0,12 and 6 that require choosing the drop and difference themselves.",
+        "voorstel": "{ code: 'stap 3: 52 naar 46', uit: '6 : 32 = 0,19', bij: 'jij doet' },",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 6.",
+        "uitleg": "Opdracht 6 needs a hot drink, a thermometer and at least 6 measurements 5 minutes apart, so at least 25 minutes. The independent work block lasts 10 minutes, and the materials list provides no thermometer or hot water. Fast students, especially vwo students who only have opdracht 2 left, can't do this in class.",
+        "voorstel": "Give fast students a task that fits in class (for example vwo opdracht 3 or 4, which would then no longer be homework) and make opdracht 6 a home task, also on slide 16."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 6 asks for at least 6 measurements 5 minutes apart, which takes at least 25 minutes, but the independent work lasts 10 minutes. The materials list also has no thermometer or hot water, yet slide 16 and lesplan.md send fast students to this task.",
+        "voorstel": "Slide 16: Maak eerst opdracht 1 af. Klaar? Havo: opdracht 4. Vwo: opdracht 3. Thuis: havo 3d en 5, vwo wat nog open staat van 3, 4 en 5. Extra voor thuis: opdracht 6. Pas in lesplan.md onder 'Zelfstandig werken' dezelfde route aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

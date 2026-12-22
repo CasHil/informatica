@@ -1,0 +1,97 @@
+{
+  "les": "O1.1",
+  "map": "lessen/O-usability/O1-mens-en-interface/O1.1-hoe-je-ogen-een-scherm-lezen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 5: \"Terug naar de rechterkant: de levering staat vlak boven de knop, dus bij de knop.\"",
+        "uitleg": "On the drawn page the delivery line is closer to the price than to the button, so by the lesson's own proximity rule it groups with the price. In Webwinkel.vue (wide, improved) the price has top 116px and 34px × 1.1 line height, so it ends at about 153px. The delivery line runs from 170 to about 190px, and the button starts at 214px. That is a gap of about 17px to the price and 24px to the button. In the narrow layout it is 17px against 54px. lesplan.md and the Scanpad caption (\"het staat bij de knop\") repeat the claim.",
+        "voorstel": "Move the delivery line down in Webwinkel.vue (improved state: top about 190px wide, about 200px narrow) and shift the matching Scanpad and Blikvenster points, so it is clearly closest to the button."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Computed from the CSS boxes in Webwinkel.vue (improved state), the delivery line is 16.6px below the price and 24.2px above the button in the wide layout, and 17px versus 54px in the narrow one. So by the lesson's own proximity rule it does not belong to the button, although slide 15 and the Scanpad caption say it does (in the wide layout the visible text gaps look roughly equal at best).",
+        "voorstel": "Zet in Webwinkel.vue bij de verbeterde pagina de levering lager: `.ww.is-beter .ww-levering { top: 190px; }` en in de smalle weergave `top: 200px`. Pas de bijbehorende punten aan: in Scanpad.vue y 179 → 200 (breed) en 159 → 209 (smal), in Blikvenster.vue [470, 179] → [470, 200] en [270, 159] → [270, 209].",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Welke twee stukken van de pagina krijgen geen stip, en waarom?",
+        "uitleg": "More than two parts get no dot. Scanpad places dots only on the button, title, price, photo and delivery line, so the link \"Meer foto's\" (and the logo) get none either. A student who names the link is told they are wrong. The answer's reason \"klein en grijs\" also does not hold for the menu: .ww-nav has no grey colour (it inherits the dark ink colour), and at 16px it is larger than the 15px link.",
+        "voorstel": "Vraag: \"Ga naar de laatste stap. Welke stukken zijn met een stippellijn omrand, en waarom kijkt daar bijna niemand naar?\" Antwoord: \"Het menu rechtsboven en de retourregel onderaan. Ze zijn klein en vallen niet op.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Scanpad puts dots only on the button, title, price, photo and delivery line, so \"Meer foto's\" and the logo also get no dot; only the menu and the return line get a dashed outline, which the question does not mention. The answer also calls the menu grey, but .ww-nav sets no colour and inherits the dark ink colour.",
+        "voorstel": "Vraag: \"Ga naar de laatste stap. Welke twee stukken zijn met een stippellijn omrand, en waarom kijkt daar bijna niemand naar?\" Antwoord: \"Het menu rechtsboven en de retourregel onderaan. Ze zijn niet groot en hebben geen opvallende kleur, dus ze vallen niet op.\" Vervang ook \"klein en grijs\" voor het menu in lesplan.md (klik 6) en in de notitie bij slide 15 door \"ze vallen niet op\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "1. Doel 1. Het scherpe plekje is heel klein (ongeveer 2 graden), en je ogen springen en staan steeds even stil.",
+        "uitleg": "The exit-ticket question on slide 18 asks only \"Waarom zie je maar een klein stuk scherp?\", but the key also expects the jumps and pauses, so a student who answers exactly the question looks incomplete. Goal 1 on slide 6 is \"Uitleggen waarom je blik springt, in twee zinnen\", and the ticket never asks that.",
+        "voorstel": "Change question 1 on slide 18 (and in lesplan.md) to: \"Waarom zie je maar een klein stuk scherp, en waarom springt je blik? Schrijf twee zinnen.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 18 asks only why you see just a small area sharply, but the key (also in the slide notes) expects the jumping gaze as well. Goal 1 on slide 6 and in lesplan.md is about explaining why your gaze jumps, in two sentences, and the ticket never asks that.",
+        "voorstel": "Vraag 1 (slide 18 en lesplan.md): \"Waarom zie je maar een klein stuk scherp, en waarom springt je blik? Schrijf twee zinnen.\" Antwoord: \"Alleen een heel klein plekje van je oog (de fovea, ongeveer 2 graden) ziet scherp. Daarom springt je blik steeds naar een nieuwe plek en staat daar even stil.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "ook tussen 72 donkerblauwe rondjes",
+        "uitleg": "With \"Veel\", Opvallen.vue draws 12 × 6 = 72 figures in total, and one of them is the yellow target. There are therefore 71 dark blue circles.",
+        "voorstel": "ook tussen 71 donkerblauwe rondjes"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "een liniaal per leerling (opdracht 2)",
+        "uitleg": "Worksheet task 2 (thumb test and a division) needs no ruler. The ruler is needed for task 4c, where students draw the form with their own distances in cm.",
+        "voorstel": "een liniaal per leerling (opdracht 4)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Hoe laat je met kleur zien welke velden bij elkaar horen?",
+        "uitleg": "The form has only two fields (Straat and Huisnummer), so a student may read this as whether those two fields belong together. The intended problem, and the answer key's \"per paar label en veld\", is which label belongs to which field.",
+        "voorstel": "Hoe laat je met kleur zien welk label bij welk veld hoort?"
+      },
+      "tweede": null
+    }
+  ]
+}

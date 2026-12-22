@@ -1,0 +1,105 @@
+{
+  "les": "Q2.3",
+  "map": "lessen/Q-maatschappij/Q2-recht/Q2.3-algoritmen-die-over-mensen-beslissen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/Brief.vue",
+        "citaat": "'Samen gaf dat 65 punten. Vanaf 50 punten controleren wij.',",
+        "uitleg": "The third briefvraag is \"Hoe zwaar telde elk feit?\", but this model letter gives only the total and the threshold, yet ticks the question off. Noor cannot tell from it that wijk Zuid counted for 25 points; the speaker notes of slide 10 know this only from the secret rule. The model answer to opdracht 2c and its \"Goed als\" list have the same gap. The answer to opdracht 5b does require \"de punten per feit en de grens\". Students will learn that a total score answers how heavily each fact counted.",
+        "voorstel": "In Brief.vue: 'Verhuizingen telden voor 20 punten, wisselend inkomen voor 20 en wijk Zuid voor 25: samen 65. Vanaf 50 punten controleren wij.' In opdracht 2c: '3 verhuizingen 30, wisselend inkomen 20, eerder verbeterde fout 15: samen 65', en neem 'punten per feit' op bij \"Goed als\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Brief.vue ticks off \"Hoe zwaar telden ze?\" with only a total and a threshold, while the lesson's question is \"Hoe zwaar telde elk feit?\" and opdracht 5b asks for \"de punten per feit en de grens\". The model answer to 2c, its \"Goed als\" list and the correct option D on slide 11 have the same gap. The points follow from the rule (Noor 20+20+25=65, Yara 30+20+15=65).",
+        "voorstel": "Brief.vue: 'Verhuizingen telden voor 20 punten, een wisselend inkomen voor 20 en de wijk Zuid voor 25: samen 65. Vanaf 50 punten controleren wij.' Opdracht 2c: 'Uw 3 verhuizingen telden voor 30 punten, uw wisselend inkomen voor 20 en de eerder verbeterde fout voor 15: samen 65 punten.' Neem bij \"Goed als\" ook 'de punten per feit' op. Slide 11, optie D: 'Afgewezen: 2 verhuizingen (20), wisselend inkomen (20) en wijk Zuid (25), samen 65 punten (grens 50). Bezwaar kan binnen zes weken.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Brief.vue",
+        "citaat": "'Bent u het er niet mee eens? Maak binnen zes weken bezwaar. Een medewerker kijkt dan opnieuw.',",
+        "uitleg": "The letter only says the application was selected for extra control. Under Dutch administrative law that is a preparatory step, not a besluit (Awb art. 1:3 and 6:3), so normally no bezwaar is possible against the selection itself, only against the later decision on the application. The model answer to opdracht 2c teaches the same. Slide 10 also calls this letter an \"afwijzingsbrief\", although nothing has been rejected.",
+        "voorstel": "Maak van de brief een echt besluit (bijvoorbeeld 'Uw aanvraag is afgewezen na extra controle'), of zeg erbij: 'Tegen de selectie zelf kun je meestal geen bezwaar maken, wel tegen het besluit op je aanvraag.'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Awb art. 6:3 bars bezwaar against a decision about the procedure preparing a besluit, unless it affects the person directly, apart from that besluit; selection for extra control is normally such a preparatory step. Brief.vue and the model answer to 2c nevertheless offer bezwaar within six weeks against the selection, and slide 10 calls the letter an \"afwijzingsbrief\" although nothing is rejected.",
+        "voorstel": "Brief.vue, regel 1: 'De keuze voor extra controle is gemaakt door een medewerker, met een score van het systeem als hulp.' Regel 4: 'U kunt uitleg en inzage vragen. Bent u het later niet eens met het besluit op uw aanvraag? Maak dan binnen zes weken bezwaar.' Pas de laatste zinnen van het modelantwoord 2c op dezelfde manier aan (ook 'Dit besluit' wordt 'Deze keuze') en de \"Goed als\"-lijst. Slide 10, titel: 'Zo lees je een brief van de gemeente'.",
+        "bron": "https://wetten.overheid.nl/BWBR0005537/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Ik vraag door: \"Welke van de vier is de proxy uit I2.6?\" (wijk, als andere gegevens de wijk verraden; hier staat de wijk er zelfs direct in).",
+        "uitleg": "This reverses the concept of a proxy. If other data reveal the wijk, those other data are the proxies for wijk (slide 2: \"een andere kolom (postcode, club, school) verraadt de wijk\"). Wijk is a proxy only when it stands in for something else, such as origin. The lesplan asks the same question (\"Welk kenmerk is de proxy uit I2.6?\").",
+        "voorstel": "(wijk: die kan een proxy zijn voor bijvoorbeeld afkomst, ook als afkomst zelf niet in de regel staat. Op slide 2 was het andersom: daar verraadde een andere kolom de wijk.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On slide 2 the other column that reveals the removed wijk is the proxy, so \"wijk, als andere gegevens de wijk verraden\" turns the concept around. In the Proefrit rule wijk is used directly and is a proxy only if it stands in for something else, such as origin; the lesplan asks the same question without clarifying this.",
+        "voorstel": "Slide 4, notitie: 'Ik vraag door: \"Welk van de vier kan een proxy zijn, zoals in I2.6?\" (wijk: die kan bijvoorbeeld afkomst verraden, ook als afkomst zelf niet in de regel staat. Op slide 2 verraadde een andere kolom juist de wijk.)' Lesplan, stap 4: 'Vraag: \"Welk kenmerk kan een proxy zijn, en waarvoor?\"'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "<div class=\"les-bijschrift\">Na elk feit: wat ontbrak? A een mens, B uitleg of C herstel.</div>",
+        "uitleg": "Students must pick A, B or C after each of the four facts, but the lesplan says fact 1 (nationality) matches \"geen van drie\" and fact 4 (\"ongekend onrecht\") has \"geen vraag\". So after at least one bullet students are asked for an answer that does not exist.",
+        "voorstel": "Bij feit 2 en 3: wat ontbrak? A een mens, B uitleg of C herstel."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide asks students to choose A, B or C after each fact, but the lesplan says fact 1 matches \"geen van drie\" and fact 4 has \"geen vraag\". The speaker notes also call fact 1 not a safeguard, so students are asked for an answer that does not exist and nothing on the slide tells them so.",
+        "voorstel": "Slide 14: 'Bij feit 2 en 3: wat ontbrak? A een mens, B uitleg of C herstel.' Pas in de notities en het lesplan 'na elk feit' aan naar 'na feit 2 en 3'.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Is de score hoger dan een grens, dan volgt er een actie, zoals een extra controle.",
+        "uitleg": "The rule is \"vanaf 50\" (score >= 50 in Proefrit.vue). A score of exactly 50 is possible (3 verhuizingen + wisselend inkomen = 30 + 20) and leads to a check, although it is not higher than the threshold.",
+        "voorstel": "Haalt de score een grens (of komt hij erboven), dan volgt er een actie, zoals een extra controle."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Uitzonderingen (nodig voor een overeenkomst, toegestaan bij wet, uitdrukkelijke toestemming) komen alleen voor het vwo-werkblad terug",
+        "uitleg": "The note says the exceptions to AVG art. 22 come back in the worksheet, but no exercise or text in werkblad.md (or antwoorden.md) mentions them.",
+        "voorstel": "Uitzonderingen (nodig voor een overeenkomst, toegestaan bij wet, uitdrukkelijke toestemming) zeg ik hardop; ze staan niet op de slide of het werkblad."
+      },
+      "tweede": null
+    }
+  ]
+}

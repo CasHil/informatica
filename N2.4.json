@@ -1,0 +1,132 @@
+{
+  "les": "N2.4",
+  "map": "lessen/N-security/N2-cryptografie/N2.4-organisatie-beleid-backups-oefenen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "| elke nacht om 02:00 | 14 (vlak voor sluiting, vanaf de opening om 08:00) | 168 | 5040 |",
+        "uitleg": "The column asks for the worst data loss in hours. With a backup at 02:00 and a failure just before 22:00, the time since the last backup is 20 hours, not 14. The lesson itself counts it that way: 02:00 to 16:00 = 14 hours on slide 9, and Friday 18:00 to Sunday 12:00 = 42 hours in 3a. A student who answers 20 is applying the definition correctly but would be marked wrong. Only the number of hours with orders is 14 (08:00 to 22:00), so 168 orders and 5040 euro are correct.",
+        "voorstel": "Werkblad 3c: maak van de kolomkop 'uren met bestellingen die je kwijt bent'. Of zet in het antwoord: '20 uur dataverlies (02:00 tot 22:00), waarvan 14 uur met bestellingen (08:00 tot 22:00)'."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "From the 02:00 backup to a failure just before 22:00 is 20 hours ((22 − 2) % 24 = 20), and the lesson defines data loss as the time since the last backup. The 14 hours are only the opening hours with orders, so 168 orders and €5040 are right, but a student answering 20 hours would be marked wrong.",
+        "voorstel": "Werkblad 3c en antwoordtabel, vervang de kolomkop ‘slechtste dataverlies in uren’ door: ‘uren met bestellingen die je in het slechtste geval kwijt bent’. Antwoord nachtelijk: ‘14 (08:00 tot 22:00; het dataverlies sinds de back-up van 02:00 is 20 uur, maar vóór 08:00 rekenen we geen bestellingen)’.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "**1 die niet meeverandert.** Offline, of met oude versies. Synchroniseren (een map overal gelijk houden) is geen back-up.",
+        "uitleg": "Old versions alone do not protect against ransomware if the disk stays reachable, because the old versions can be encrypted or deleted too. The lesson's own exercise shows this: setup X keeps old versions for 30 days on a connected disk, and the answer key says ransomware destroys it. A student using this slide would reasonably answer that X survives.",
+        "voorstel": "**1 die niet meeverandert.** Offline, of met oude versies die een aanvaller niet kan versleutelen of wissen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The slide says old versions alone make a copy safe from changes, but the answer key says setup X, with 30 days of old versions on a connected disk, is lost to ransomware. CISA warns that ransomware actors try to delete or encrypt accessible backups, so old versions only help if the attacker cannot reach or erase them.",
+        "voorstel": "**1 die niet meeverandert.** Offline, of met oude versies die een aanvaller niet kan wissen of versleutelen. Synchroniseren (een map overal gelijk houden) is geen back-up.",
+        "bron": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Een andere logische volgorde van C en D is bespreekbaar zolang A eerst komt en B ontbreekt; wie D voor A zet, herstelt op een besmet netwerk.",
+        "uitleg": "A, C, E, D, F is also correct but would be marked wrong. Passwords can be changed from a clean computer before the restore, and incident guidance such as CISA #StopRansomware puts password resets before restoring data, so that stolen credentials cannot be used against the restored files. The reason given for D before E (use a clean computer) only shows where to change passwords, not that the restore must come first.",
+        "voorstel": "Ook goed: E vóór D (A, C, E, D, F), mits je de wachtwoorden vanaf een schone computer wijzigt. Pas ook de vraag 'Waarom D voor E?' in de notities van slide 14 aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The CISA ransomware checklist puts password resets (step 17, after cleaning and rebuilding) before restoring data (step 19), so A, C, E, D, F is defensible, yet the key only allows C and D to be swapped. The key's order is not wrong either, because a restore can bring old passwords back.",
+        "voorstel": "Ook goed: A, C, E, D, F (wachtwoorden wijzigen vóór het herstellen), zolang je dat vanaf een schone computer doet. Zet je met de back-up ook oude wachtwoorden terug, wijzig die dan na het herstellen opnieuw. Pas in de notities van slide 14 ook de vraag ‘Waarom D voor E?’ aan naar: ‘Waarom wijzig je wachtwoorden vanaf een schone computer?’",
+        "bron": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk: 2c, 4d en 5. Klaar? Opdracht 6. Ik kijk mee.",
+        "uitleg": "The lesson plan says vwo students also do 4a to 4c and the rest of 3c to 3e at home, but the slide does not mention this, so vwo students would not know. For havo, the lesson plan puts 4a to 4c in class, but the slide says 'opdracht 2, 3, 4a en 4b', so 4c appears neither in class nor in the homework.",
+        "voorstel": "Havo: opdracht 2, 3 en 4a tot en met 4c. Huiswerk: 2c, 4d en 5; vwo ook 4a tot en met 4c en de rest van 3c tot en met 3e."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan has havo doing 4a to 4c in class and vwo doing 4a to 4c and the rest of 3c to 3e at home. The slide lists only 4a and 4b for havo and only ‘2c, 4d en 5’ as homework, so 4c and the extra vwo homework are missing.",
+        "voorstel": "- Havo: opdracht 2a, 2b, 3a, 3b en 4a tot en met 4c\n- Vwo: opdracht 2a, 2b, 2d, 2e en 3a tot en met 3e\n\nHuiswerk: 2c, 4d en 5a tot en met 5e. Vwo ook: 4a tot en met 4c, de rest van 3, en 5f en 5g.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Ramp 2: de opslag in de laptop valt uit. Alleen opzet 1 is weg. De andere hebben een kopie op een andere plek.",
+        "uitleg": "Setup 2 does not have a copy in another place: its disk is in the laptop bag, as the caption for disaster 1 says ('de schijf van opzet 2 zat in dezelfde tas'). It survives because the copy is on separate storage.",
+        "voorstel": "Ramp 2: de opslag in de laptop valt uit. Alleen opzet 1 is weg. De andere hebben een kopie op een andere schijf of in de cloud."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Setup 2's disk is in the laptop bag, as the caption for disaster 1 says, so it has no copy in another place. It survives the laptop's storage failing only because the copy is on separate storage.",
+        "voorstel": "Ramp 2: de opslag in de laptop valt uit. Alleen opzet 1 is weg. De andere hebben een kopie buiten de laptop zelf: op een aparte schijf of in de cloud.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Een kopie van je bestanden op een andere plek, om ze terug te kunnen zetten als het origineel weg of kapot is.",
+        "uitleg": "By this definition a synchronised cloud folder is a backup (a copy of your files in another place), which is exactly the misconception the lesson wants to remove. The lesson plan defines a backup as 'Een kopie waarmee je na de schade herstelt, en die niet meeverandert'.",
+        "voorstel": "Een kopie van je bestanden die niet meeverandert als het origineel verandert of verdwijnt, zodat je ze na de schade kunt terugzetten."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "‘A copy in another place’ also describes a synchronised cloud folder, which the lesson insists is not a backup. The lesson plan's own definition requires that the copy does not change along with the original.",
+        "voorstel": "Een kopie van je bestanden die niet meeverandert als het origineel verandert of verdwijnt, zodat je ze na de schade kunt terugzetten. Het liefst bewaar je die op een andere plek.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Bij de tweede en derde regel moet je de dag goed tellen.",
+        "uitleg": "The second row (hourly backup, failure at 09:30) involves no day counting. The rows that cross a day boundary are the third (Friday 18:00 to Sunday 12:00) and the fourth (22:00 to 03:00 the next night).",
+        "voorstel": "Bij de derde en vierde regel moet je de dag goed tellen."
+      },
+      "tweede": null
+    }
+  ]
+}

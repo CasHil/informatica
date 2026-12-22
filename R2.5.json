@@ -1,0 +1,105 @@
+{
+  "les": "R2.5",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "de eerste twee stappen van het programma zijn gelijk aan de handrekening;",
+        "uitleg": "Model A (radioactive decay) uses chance, so it can't meet this mijlpaal 2 criterion. The answer key's hand calculation gives 900 and 810, but its own correct program with seed(1) gives 905 and 810, and it says \"Het programma geeft door toeval iets anders\". A buddy pair applying the criterion (also in lesplan.md) would reject a correct program. Worksheet steps 4a and 4b (\"Klopt het nog met je handrekening?\") have the same problem for A.",
+        "voorstel": "de eerste twee stappen van het programma zijn gelijk aan de handrekening (bij model A met toeval: in de buurt van 900 en 810);"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the model A code with seed(1) gives 905 and 810, while the hand calculation gives 900 and 810, so a correct program fails the criterion that the first two steps equal the hand calculation. The same criterion is in lesplan.md (mijlpaal 2), and worksheet steps 4a and 4b make no exception for chance, although the key itself says the program differs by chance.",
+        "voorstel": "In antwoorden.md: \"de eerste twee stappen van het programma zijn gelijk aan de handrekening (bij model A, met toeval: in de buurt van 900 en 810, niet precies gelijk);\". Zet dezelfde uitzondering bij mijlpaal 2 in lesplan.md, en op het werkblad onder opdracht 4: \"Werkt je model met toeval (model A)? Dan hoeft je uitvoer niet precies gelijk te zijn aan je handrekening, maar wel in de buurt.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Twee toestanden (bijvoorbeeld plaats en snelheid) mogen als de leerling de volgorde van R1.3 gebruikt",
+        "uitleg": "This allows a two-state model under F (lesplan.md does too). But the same section says to approve only if \"er is één getal dat per stap verandert\", mijlpaal 1 requires \"de toestand is één getal\", the slide 11 notes say the phenomenon must have one state, and worksheet row F says \"één getal dat per stap verandert\". The teacher can't tell whether to approve a two-state model.",
+        "voorstel": "Choose one rule: either remove the two-state exception (here and in lesplan.md), or add \"(bij F eventueel twee toestanden)\" to the approval criteria, the mijlpaal 1 criteria, the slide 11 notes and the worksheet."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The key and lesplan.md allow a two-state model under F, but the F approval criteria, the mijlpaal 1 criteria (\"de toestand is één getal\"), the slide 11 notes and worksheet row F all require a single state. The sentence about rejecting unexplainable multi-state models does not remove this conflict at sign-off.",
+        "voorstel": "Houd de uitzondering en noem haar ook bij de eisen. Bij F en bij mijlpaal 1: \"de toestand is één getal dat per stap verandert, met eenheid (alleen bij F mogen het er twee zijn, als de leerling ze kan uitleggen)\". Voeg dit ook toe aan de notities van slide 11 en aan rij F op het werkblad.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Twee controlefeiten en een aanname op de kaart.",
+        "uitleg": "The table under \"Zelfstandig werken\" says vwo needs \"twee controlefeiten of één met een getal\", while this line under \"Differentiatie\" requires two. The worksheet mentions neither requirement (only the vwo aanname), and treats a second controlefeit as optional (\"Opdracht 5 (extra)\"), so vwo students don't know what is required of them.",
+        "voorstel": "Gebruik op beide plekken \"twee controlefeiten of één met een getal, en een aanname\" en zet die eis ook bij opdracht 2 op het werkblad (vwo)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "lesplan.md asks vwo for \"twee controlefeiten of één met een getal\" in the Zelfstandig werken table, but for two controlefeiten under Differentiatie. The worksheet states only the vwo aanname and presents a second controlefeit as part of the optional opdracht 5.",
+        "voorstel": "In lesplan.md onder Differentiatie: \"Vwo: model A of E, of een eigen idee (F). Twee controlefeiten of één met een getal, en een aanname op de kaart.\" Op het werkblad in de rij Controlefeit: \"Controlefeit (iets wat je weet zonder het model; vwo: twee controlefeiten, of één met een getal)\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De code van de leerling mag anders zijn, maar geeft bij dezelfde instellingen dezelfde getallen.",
+        "uitleg": "For model E the printed numbers depend on the order of dosing, breakdown and printing. The worksheet skeleton prints after the model rule. A student who adds the dose and then applies the 15% breakdown in that rule sees a steady printed peak of 137,45 × 0,85 = 116,8, not 137,5. A valid program then seems to fail the controlefeit.",
+        "voorstel": "De code van de leerling mag anders zijn. Bij model E hangt de uitvoer af van de volgorde: wie pas na de afbraak print, ziet als piek 116,8 in plaats van 137,5 (vlak na de dosis)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running model E with the dose and the 15% breakdown before printing gives a steady highest printed value of 116,8 instead of 137,5 (the low stays 37,5). So the claim that any code with the same settings gives the same numbers is false, and a valid program can seem to fail the controlefeit.",
+        "voorstel": "\"De code van de leerling mag anders zijn. Bij dezelfde instellingen en dezelfde volgorde van rekenen en printen geeft die dezelfde getallen (bij model A alleen met dezelfde seed en dezelfde manier van loten).\" Bij model E toevoegen: \"Print een leerling pas na de afbraak, dan is de hoogste uitvoer 116,8 (137,5 keer 0,85). Dat is ook goed: de piek van 137,5 is de waarde vlak na een dosis, vóór de afbraak.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De 3 komt van een programma waarin de luchtweerstand te groot is. Dat zien we straks.",
+        "uitleg": "With this model and a 1 s time step, no value of c gives 3 m/s. A stable end speed requires sqrt(g·c) < 1, so c < 0,10 and an end speed above 9,8 m/s. For 3 m/s you need c ≈ 1,09, which gives 9,8, then about -85, then about -7900, and diverges. Nothing later in the lesson shows the 3 m/s case either.",
+        "voorstel": "De 3 m/s is een verzonnen uitkomst van een programma met veel te veel luchtweerstand. (Schrap \"Dat zien we straks\".)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De niveaus per onderdeel en de regels over eigen werk staan op het werkblad (korte versie) en bij R2.6.",
+        "uitleg": "The R2.5 worksheet section \"Beoordeling en eigen werk\" gives only the weights, the grade formula and the own-work rules. It has no level descriptions per part, not even a short version.",
+        "voorstel": "De wegingen en de regels over eigen werk staan op het werkblad; de niveaus per onderdeel staan bij R2.6."
+      },
+      "tweede": null
+    }
+  ]
+}

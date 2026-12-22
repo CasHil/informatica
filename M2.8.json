@@ -1,0 +1,125 @@
+{
+  "les": "M2.8",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Linksboven knippert de lamp, rechtsonder gaat een lampje aan als je knop A indrukt. Druk kort en daarna heel kort.",
+        "uitleg": "In taken_2_klok.py pixel (4,4) is switched on with set_pixel(4, 4, 9) and never switched off. After the first (short) press the light stays on, so the second (very short) press cannot be observed and question 6a can't be answered this way. The answer key's \"gaat het noodstoplampje bij elke druk aan\" only holds if the board is reset between presses.",
+        "voorstel": "Linksboven knippert de lamp, rechtsonder gaat een lampje aan als je knop A indrukt; het blijft daarna aan. Druk kort, druk op de resetknop achterop en druk dan heel kort. Reset na elke poging."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In taken_2_klok.py `display.set_pixel(4, 4, 9)` runs on a press and nothing in the program ever switches that pixel off, and neither the worksheet nor the lesson plan mentions resetting. After the first press the light stays on, so the second, very short press in 6 (and any repeat attempt in 6b) cannot be observed.",
+        "voorstel": "Linksboven knippert de lamp. Druk je op knop A, dan gaat rechtsonder een lampje aan; dat blijft daarna aan. Druk een keer kort, druk dan op de resetknop achterop en druk daarna heel kort. Reset vóór elke nieuwe poging, ook bij vraag b.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij c `500` als verschil: de leerling vergeet dat `laatste_knipper` bij b is bijgewerkt.",
+        "uitleg": "A student who forgets the update at row b still has laatste_knipper = 0, so at row c (nu 510) they get 510 - 0 = 510, not 500.",
+        "voorstel": "Bij c `510` als verschil: de leerling vergeet dat `laatste_knipper` bij b is bijgewerkt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij d `laatste_knipper` blijft 500: bijwerken vergeten (zelfde fout als moment 1 antwoord B).",
+        "uitleg": "Answer B on slide 9 is \"Niets, nog geen 500 ms\". Forgetting to update is answer C (\"Lamp wisselt, laatste_knipper blijft 800\"), as the lesson plan also says: \"C: `laatste_knipper` niet bijgewerkt\".",
+        "voorstel": "(zelfde fout als moment 1 antwoord C)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik wijs ook op de lamp: bij elke meting blijft hij een seconde in dezelfde stand in plaats van een halve.",
+        "uitleg": "In taken_3 the lamp toggles at 500, 1000, 1500, 2000, 2780, 3280, 3780, 4780, 5280, 5780 and 6780 ms. At the first measurement the gap is 780 ms (2000 to 2780). Only the second and third measurements give 1000 ms.",
+        "voorstel": "Ik wijs ook op de lamp: bij een meting blijft hij langer in dezelfde stand, tot wel een seconde in plaats van een halve."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De knop wordt binnen 10 ms gezien.",
+        "uitleg": "The same speaker note later asks why the reaction time is never more than 30 ms: \"De ronde duurt hooguit 10 ms plus een meting van 20 ms.\" A press just before a measuring round can take up to 30 ms to be seen, so \"binnen 10 ms\" is not true in general.",
+        "voorstel": "De knop wordt meestal binnen 10 ms gezien, en in een ronde met een meting binnen 30 ms."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "het onthoudt dat er gedrukt is, maar de reactie blijft 40 ms te laat. Tegenvoorbeeld: een noodstop die 40 ms te laat komt.",
+        "uitleg": "The deadline on this slide is 30 ms and task A takes 40 ms. The reaction therefore takes almost 40 ms, which is about 10 ms too late, not 40 ms too late.",
+        "voorstel": "het onthoudt dat er gedrukt is, maar de reactie kan nog steeds bijna 40 ms duren. Tegenvoorbeeld: een noodstop die pas na 40 ms komt, terwijl het binnen 30 ms moet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 1a | 9 | Mondeling: één ronde is 10 ms korte sleep plus de taken. Is de sensortaak van 750 ms één ronde? |",
+        "uitleg": "The lesson plan puts oral question 1a on slide 9 and 4a on slide 15, but the speaker notes ask them after slide 10 and slide 16. In both places for 1a, the 750 ms sensor task has not been introduced yet; it first appears on slide 13, so students can't know what it refers to.",
+        "voorstel": "Change the slide numbers to 10 (1a) and 16 (4a), and introduce the sensor in question 1a, for example: \"Stel dat een sensortaak 750 ms duurt. Is dat dan nog één korte ronde van 10 ms?\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 2d tot en met 2f | Uitleggen wat de programma's verschilt, KNIPPER veranderen | in de les | huiswerk | 1 |",
+        "uitleg": "For the basic route the in-class minutes add up to 1 + 6 + 1 + 3 = 11, but independent work is 10 minutes (the slide 17 notes count all of exercise 2 as 6 minutes). The basic homework in the table is only 3b to 3d (5 minutes), while the text below says \"basis ongeveer 10 minuten\".",
+        "voorstel": "Give 2a to 2c 5 minutes for the basic route (total 10) and write \"Huiswerk is voor basis ongeveer 5 minuten\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- **Verdiepingsroute:** opdracht 1, 2, 4 en 5.",
+        "uitleg": "The table under \"Zelfstandig werken\" gives the extension route 3a and 3b to 3d as homework. This list, slide 17 (\"Verdieping: 1f, 1g, 2, 4\") and the worksheet heading \"Opdracht 3 ... (basis)\" leave exercise 3 out of that route.",
+        "voorstel": "Put \"niet\" in the Verdieping column for 3a and 3b to 3d and lower the extension homework to about 20 minutes, or add exercise 3 to the extension route."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Nee, het ziet alle drie, maar nog steeds te laat: na 200, 150 en 50 ms.",
+        "uitleg": "In this lesson \"te laat\" means more than 100 ms (worksheet: \"De noodstop moet binnen 100 ms reageren\"). By that rule the 50 ms reaction is on time.",
+        "voorstel": "Nee, het ziet alle drie, maar niet meteen: na 200, 150 en 50 ms. Bij een grens van 100 ms zijn de eerste twee te laat."
+      },
+      "tweede": null
+    }
+  ]
+}

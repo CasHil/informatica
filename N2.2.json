@@ -1,0 +1,59 @@
+{
+  "les": "N2.2",
+  "map": "lessen/N-security/N2-cryptografie/N2.2-geheimschrift-met-twee-sleutels",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "de lus begint bij 0 of 1 (dan klopt `n - 1` niet meer als aantal gesprekspartners)",
+        "uitleg": "Starting the while loop of 5e/5f at 0 or 1 is not an error. aantal_sleutels(0) = 0 * -1 // 2 = 0 and aantal_sleutels(1) = 0, both <= 1000, so the loop just continues and still prints 46 (and 1415 for 5f). With this note, correct student code could be marked wrong. For 1 person, n - 1 = 0 partners is also correct.",
+        "voorstel": "Schrap dit uit de veelgemaakte fouten, of schrijf: \"Een `while`-lus die bij 0 of 1 begint, geeft ook het goede antwoord. Bij 5d moet de `for`-lus wel bij 2 beginnen, omdat de vraag 2 tot en met 10 is.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the while loops of 5e and 5f starting at 0, 1 and 2: every start gives 46 and 1415, because aantal_sleutels(0) and aantal_sleutels(1) are both 0. The answer key therefore lists a correct solution as a common mistake, and n - 1 = 0 partners for 1 person is also right.",
+        "voorstel": "Veelgemaakte fouten: `/` in plaats van `//` (dan komt er een kommagetal, `10.0`); `>` in plaats van `<=` in de voorwaarde van de `while` (dan draait de lus niet). Een `while`-lus die bij 0 of 1 begint, geeft ook het goede antwoord.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Geen formule met letters.",
+        "uitleg": "The lesson plan says havo gets no formula with letters (also in the step table and the slide 7 notes: 'de formule met letters is voor vwo'). But worksheet 2c, which havo does in class, says 'Reken het aantal gedeelde sleutels uit met `n × (n − 1) : 2`', and 1b, which everyone does, says to use the same formula.",
+        "voorstel": "Schrijf in het lesplan: \"Havo vult getallen in de formule n × (n − 1) : 2 in; uitleggen hoe het aantal groeit (2d en 2e) is alleen voor vwo.\" Pas de notitie bij slide 7 en de stappentabel op dezelfde manier aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "werkblad N2.2 (één per leerling, met de rekenwedstrijdkaarten)",
+        "uitleg": "The worksheet has no 'rekenwedstrijdkaarten', and the lesson plan's material list mentions none. The competition on slide 9 uses the kluislijst in opdracht 3, so the teacher may go looking for cards that don't exist.",
+        "voorstel": "Ik leg klaar: wisbordjes en stiften, werkblad N2.2 (één per leerling, met de kluislijst voor de zoekwedstrijd), exit-tickets."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Het langste stuk uitleg achter elkaar is 3 minuten (slide 8, 10, 12 en 14)",
+        "uitleg": "Slide 8 is the 1-minute multiple-choice check (controle 2, 0:14 to 0:15), not an explanation. The 3-minute explanation of step 1 is on slide 7 (0:11 to 0:14).",
+        "voorstel": "Het langste stuk uitleg achter elkaar is 3 minuten (slide 7, 10, 12 en 14)"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "les": "H2.2",
+  "map": "lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "de verbindingen zijn het gegeven, en \"vriend van een vriend\" heeft een onbekend aantal stappen",
+        "uitleg": "\"Friend of a friend\" is exactly 2 steps, not an unknown number. The worksheet describes the tips as \"deze film zag je vriend, en de vriend van je vriend\", so the depth is fixed, and a table would need just one extra JOIN. A student who points this out is right, and the key's reason is wrong.",
+        "voorstel": "de verbindingen zijn het gegeven: je volgt lijnen (vriend, vriend van een vriend), en elke stap verder zou in een tabel een extra koppeling kosten"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet (opdracht 5) defines the tips as your friend and your friend's friend, so the depth is at most 2 steps, yet the key in antwoorden.md says the number of steps is unknown. Slide 12 and Stappen.vue show that 2 steps in a table takes just one JOIN, so graaf remains a good choice but this reason is wrong and could lead a teacher to reject a valid objection. Opdracht 5 allows other well-argued choices, which limits the harm.",
+        "voorstel": "de verbindingen zijn het gegeven: je volgt lijnen van vriend naar vriend van een vriend, en elke stap verder zou in een tabel een extra koppeling kosten",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Hoeveel losse stukjes moet je bij elkaar zoeken, in tabellen en in documenten?",
+        "uitleg": "\"Losse stukjes\" can reasonably mean rows. The animation then highlights 7 rows (1 in boeken, 2 in boek_auteur, 2 in auteurs, 2 in reviews), but the intended answer and the counter say \"4 tabellen\". A student who writes 7 has answered the question correctly yet seems wrong. The lesson plan uses the same wording for slide 5.",
+        "voorstel": "Uit hoeveel tabellen moet je de pagina van Code en koffie samenstellen, en uit hoeveel documenten? (Pas dezelfde vraag aan in het lesplan bij slide 5.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Kopieën zijn niet erg (bij een document hoef je geen kopieën te vermijden) | D bij controle 1 |",
+        "uitleg": "Option D of check 1 is \"Alle 40 documenten zijn fout\", which does not reveal the belief that copies are harmless. The same lesson plan explains it as \"D: ziet niet dat 39 wel goed zijn\". The options that show a student thinks a forgotten copy does no harm are A (Python reports it) or B (the database repairs it).",
+        "voorstel": "A of B bij controle 1"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 12, 4 minuten.**",
+        "uitleg": "The speaker notes give slide 12 three minutes (\"0:19 tot 0:22\") and check 3 on slide 13 one minute (\"0:22 tot 0:23\"). The lesson plan's overview gives slides 12 and 13 together 0:19–0:23, so slide 12 alone cannot take 4 minutes.",
+        "voorstel": "**Slide 12, 3 minuten.**"
+      },
+      "tweede": null
+    }
+  ]
+}

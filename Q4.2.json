@@ -1,0 +1,162 @@
+{
+  "les": "Q4.2",
+  "map": "lessen/Q-maatschappij/Q4-cultuur/Q4.2-eindopdracht-onderbouwd-standpunt",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "B heeft vijf dingen die A niet heeft, in deze volgorde: een standpunt, een argument met een feit (1 op 5 spelers, enquête 2025)",
+        "uitleg": "A does have a standpoint (\"Het moet verboden worden.\"), so B does not have that and A lack it. The list also leaves out the conclusion with certainty, which is the fifth labelled part in Standpunt.vue (\"Conclusie met zekerheid\"). It counts tegenargument and weerwoord as two items instead. A student who names the certainty or conclusion would not find it in the key.",
+        "voorstel": "A heeft alleen een standpunt en beweringen zonder reden of feit. B heeft daarnaast: een argument met een feit (1 op 5 spelers, enquête 2025), een tegenargument met weerwoord, een voorwaarde en een conclusie met zekerheid."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A does state a position (\"Het moet verboden worden.\"), so B does not have a standpoint that A lacks. Standpunt.vue labels five parts of B, with tegenargument and weerwoord as one and \"Conclusie met zekerheid\" as the fifth, which the key leaves out. A teacher following the key would not expect a correct answer that names the conclusion or certainty.",
+        "voorstel": "A heeft alleen een standpunt en stellige beweringen, zonder feit dat je kunt nakijken. B heeft ook een standpunt, en daarbij: een argument met een feit (1 op 5 spelers, enquête 2025), een tegenargument met weerwoord, een voorwaarde en een conclusie met zekerheid. Een goed antwoord van een leerling noemt minstens de reden en het feit; het tegenargument komt vaak pas bij de labels.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Ik ben redelijk zeker, omdat één enquête op één school staat en niet voor alle scholen geldt.",
+        "uitleg": "In the model answer, the reason given for being fairly certain is actually a reason for doubt: only one survey at one school, not valid elsewhere. The preceding claim also overreaches. \"1 op 5 spelers heeft thuis geen computer\" does not prove that \"ten minste\" 1 in 5 have no alternative, since the same text says students play on their own phones.",
+        "voorstel": "Dat bewijst wel dat volgens de enquête 1 op 5 spelers op het Berkenlaan College thuis geen computer heeft; [...] Ik ben redelijk zeker, niet heel zeker, omdat ik maar één enquête van één school heb en die niets zegt over andere scholen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The model answer gives a reason for doubt (one survey at one school) as the reason for being fairly certain. It also claims proof that \"ten minste\" 1 in 5 players have no alternative, while the survey figure is about having no computer at home and the recht argument says students play on their own phones.",
+        "voorstel": "Ik concludeer dat een verbod meer kost dan het oplevert. Mijn feit laat wel zien dat volgens de enquête 1 op 5 spelers op het Berkenlaan College thuis geen computer heeft; het bewijst niet dat die leerlingen nergens anders kunnen spelen, dat gamen goed is voor leerlingen of dat een verbod nooit werkt. Ik ben redelijk zeker, maar niet heel zeker, omdat ik maar één enquête van één school heb en die niets zegt over andere scholen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Dat houdt urenlang spelen tegen.",
+        "uitleg": "The measure is a time limit during the break. The rebuttal just above says the break is limited to twenty minutes, addiction is about hours at home, and a measure in the break does not touch those hours. So a break limit cannot stop hours of play. The vwo research plan has the same mismatch: the goal is \"minder uren\" but the measurement is minutes during the break.",
+        "voorstel": "Dat zorgt dat niet de hele pauze aan gamen opgaat. (Vwo: doel: minder minuten gamen in de pauze.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The rebuttal says the break lasts twenty minutes, addiction is about hours at home, and a ban during the break does not affect those hours. A time limit during the break therefore cannot stop hours of play. The vwo research plan has the same mismatch: the goal is \"minder uren\" but it measures minutes during the break.",
+        "voorstel": "In opdeel 4: \"Dat houdt tegen dat de hele pauze aan gamen opgaat.\" In het vwo-onderzoeksplan: \"doel (minder minuten gamen in de pauze), meting (aantal minuten gamen in de pauze, twee maanden voor en na), vergelijking (een klas zonder maatregel)\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Feit: nakijken: een onderzoek naar de plek van games in vrije tijd van jongeren (bron en jaar zoeken).",
+        "uitleg": "The text is presented as showing what a strong answer looks like, but it does not meet its own rubric. Two of the three arguments (recht, cultuur) have no fact at all, only a search task, while level 2 on Feiten already requires source and year for most facts. The cultuur argument also omits \"wat erbij komt\", which level 3 requires.",
+        "voorstel": "Give the recht and cultuur arguments a concrete (clearly marked as fictional) fact with source and year and add \"wat erbij komt\" to the cultuur argument, or state explicitly that these parts are unfinished and would not score \"sterk\"."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The text is offered as an example of a strong answer, but the recht and cultuur arguments contain only a search task (\"nakijken: ...\") and no fact, while level 3 for arguments requires claim, reason and fact for each. The cultuur argument also lacks \"wat erbij komt\", which level 3 for that viewpoint requires.",
+        "voorstel": "Recht, vervang de feitzin door: \"Feit (verzonnen voorbeeld): volgens het schoolreglement van het Berkenlaan College (2025) mag alleen de schoolleiding de pauzeregels wijzigen.\" Cultuur, vervang de feitzin door: \"Wat erbij komt: samen gamen is een nieuwe manier om elkaar te ontmoeten, ook voor leerlingen uit verschillende klassen. Feit (verzonnen voorbeeld): de helft van de spelers speelt in de pauze met leerlingen uit een andere klas (enquête Berkenlaan College, 2025).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| Conclusie met zekerheid | 10 | Alleen een conclusie | Conclusie met wat het wel bewijst | Ook wat het niet bewijst en hoe zeker je bent |",
+        "uitleg": "The student rubric puts \"hoe zeker je bent\" only at level 3. The full rubric in antwoorden.md (and the slide 13 notes) already requires \"een reden voor de zekerheid\" at level 2, and for vwo \"wat hij nog zou willen weten\" at level 3. Similarly, for Tegenargument level 3 the worksheet omits \"vwo: met feit\" and \"wat klopt wordt toegegeven\". Students would estimate and write to a different standard than they are graded on.",
+        "voorstel": "Conclusie niveau 2: \"Conclusie met wat het wel bewijst en waarom je (niet) zeker bent\"; niveau 3: \"Ook wat het niet bewijst; vwo: wat je nog wilt weten\". Tegenargument niveau 3: \"Het sterkste tegenargument, je geeft toe wat klopt, weerwoord met reden of feit (vwo: met feit)\"."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "For Conclusie, the full rubric in antwoorden.md requires a reason for the certainty at level 2 and, for vwo, what the student still wants to know at level 3; the worksheet moves certainty to level 3 and omits the vwo requirement. For Tegenargument, the worksheet also drops the reason at level 2, and the vwo fact and conceding what is right at level 3. Students assess their own work against a lower standard than the one used to grade it.",
+        "voorstel": "| Tegenargument en weerwoord | 15 | Een tegenargument zonder antwoord | Een eerlijk tegenargument met een weerwoord met reden | Het sterkste tegenargument, je geeft toe wat klopt, en een weerwoord met reden of feit (vwo: met feit) |\n| Conclusie met zekerheid | 10 | Alleen een conclusie | Conclusie met wat het wel bewijst en waarom je wel of niet zeker bent | Ook wat het niet bewijst; vwo: wat je nog zou willen weten |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 16, 2 minuten.** Leerlingen leggen het werkblad op een stapel.",
+        "uitleg": "Students hand in the worksheet at the end of the lesson, yet the lesson plan and worksheet also say they finish it at home (20 or 30 minutes), check it with the rubric on the back and submit it later. Once the sheet is collected they have neither their draft nor the rubric, and nothing says when they get it back or that they should keep a copy.",
+        "voorstel": "Leerlingen laten het werkblad zien; teken mijlpaal 3 af en geef het meteen terug, zodat ze het thuis kunnen afmaken en op de inleverdag inleveren."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson plan and slide 16 notes have students leave the worksheet on a pile at the end of the lesson, yet they must finish it at home and check it with the rubric printed on it. Nowhere in the lesson does it say the sheet is returned or copied.",
+        "voorstel": "**Slide 16, 2 minuten.** Leerlingen laten hun werkblad zien. Teken mijlpaal 3 af als alle vijf de delen er met minstens een zin staan en geef het werkblad meteen terug: ze maken het thuis af en leveren het op de inleverdag in. Noem de inleverdag. (Pas de docentnotitie bij slide 16 in slides.md op dezelfde manier aan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "<div v-click=\"3\" class=\"ar-rij ar-nu\"><b>Feit</b><span>Op het Berkenlaan College is dat 1 op 5 spelers (enquête 2025).</span></div>",
+        "uitleg": "The class is shown this as a fact a reader can check, but the school and survey are invented (lesplan: \"een voorbeeld voor het schrijven, geen gegevens\"). Neither the slides nor the speaker notes tell students this, while their own work requires that every source really exists.",
+        "voorstel": "Voeg op de slide toe: \"(verzonnen voorbeeld: in jouw werk moet de bron echt bestaan)\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "2. (T2) Doel 2. Een feit heeft een getal, een bron en een jaar",
+        "uitleg": "A fact does not need a number. The lesson's own definition (worksheet) is that someone else can check it: \"wat, waar, welk jaar\". With this key, a checkable fact without a number (for example what a named school rule of a given year says) would be marked wrong, and students learn that only numbers count as facts.",
+        "voorstel": "Een feit kun je nakijken: het zegt wat, met een bron en een jaar (vaak, maar niet altijd, met een getal), bijvoorbeeld: ..."
+      },
+      "tweede": {
+        "nummer": 8,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson defines a fact as something a reader can check, with source and year (\"wat, waar, welk jaar\"), and does not require a number. The key's general rule that a fact has a number contradicts this and could lead a teacher to reject a checkable fact without one. The same requirement appears in the lesson plan and the exit-ticket notes on slide 17.",
+        "voorstel": "2. (T2) Doel 2. Een feit kan een lezer nakijken: het zegt wat, met een bron en een jaar (vaak met een getal, maar dat hoeft niet), bijvoorbeeld: \"In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023).\" (Pas ook lesplan.md, exit-ticket vraag 2, en de docentnotitie bij het exit-ticket aan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "en slide 16 (de planning van de eindopdracht) bedien je met klikken.",
+        "uitleg": "Slide 16 has no clicks: it sets no `clicks` value, and Planning.vue says \"Geen klikken: het beeld staat stil.\"",
+        "voorstel": "Slide 4 (twee standpunten naast elkaar, dient doel 2) en slide 10 (de rubric) bedien je met klikken."
+      },
+      "tweede": null
+    }
+  ]
+}

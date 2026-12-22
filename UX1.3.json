@@ -1,0 +1,26 @@
+{
+  "les": "UX1.3",
+  "map": "lessen/UX-user-experience/UX1-effecten/UX1.3-gewoontes-bouwen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Bedenk een haak voor een goede gewoonte. Schrijf je verwacht effect op",
+        "uitleg": "The exit-ticket slide does not ask for the kinds of effect, but the lesson plan's version of question 3 does: \"Schrijf je verwacht effect op, met de soorten effect.\" The answer key and the speaker notes require both a behavioural and an affective effect, and the key lists \"alleen een gedragsmatig effect zonder affectief effect\" as a wrong answer. They also require the reward to be labelled vast or variabel, and a habit the user wants (the slide says \"goede gewoonte\"). A student who answers the slide question correctly would be marked wrong.",
+        "voorstel": "3. Bedenk een haak voor een gewoonte die je zelf wilt. Zeg of de beloning vast of variabel is. Schrijf je verwacht effect op, met een gedragsmatig en een affectief effect"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 asks only for a hook for a \"goede gewoonte\" and an expected effect, while lesplan.md asks for a habit \"die je zelf wilt\" and \"met de soorten effect\". antwoorden.md also expects the reward to be labelled vast or variabel, plus both a behavioural and an affective effect, so a student who follows the slide can be marked down for leaving out things that were never asked.",
+        "voorstel": "3. Bedenk een haak voor een gewoonte die je zelf wilt. Zeg of de beloning vast of variabel is. Schrijf je verwacht effect op, met een gedragsmatig en een affectief effect",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

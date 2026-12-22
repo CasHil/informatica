@@ -1,0 +1,40 @@
+{
+  "les": "N2.6",
+  "map": "lessen/N-security/N2-cryptografie/N2.6-zo-werkt-rsa",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"vraag\": \"Dit zijn priemgetallen van 1 cijfer. Waarom is dit niet veilig?\",",
+        "uitleg": "The primes in this code are p = 5 and q = 11 (slide 11). 11 has two digits, so the statement that these are 1-digit primes is false.",
+        "voorstel": "Dit zijn heel kleine priemgetallen. Waarom is dit niet veilig?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Niet in deze les:** het bewijs (de stelling van Euler), het uitgebreide algoritme van Euclides, grote priemgetallen vinden (Miller-Rabin), opvulling (OAEP), lange teksten versleutelen en elke aanval behalve ontbinden.",
+        "uitleg": "The lesson does contain an attack other than factoring: worksheet opdracht 5, \"Lees een bericht zonder d\", reads the message with a table of all 26 encrypted letters, without factoring n. The slide 16 notes mention this attack too.",
+        "voorstel": "Change the end of the sentence to: \"en elke aanval behalve ontbinden en de lettertabel van opdracht 5 (verdieping).\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "- **Sneller klaar (beide):** opdracht 3 of 6.",
+        "uitleg": "Slide 14 says \"Klaar? Opdracht 3, 5 of 6\", and the self-study section of this lesson plan says \"Klaar: opdracht 3, 5 of 6.\" This line leaves out opdracht 5.",
+        "voorstel": "- **Sneller klaar (beide):** opdracht 3, 5 of 6."
+      },
+      "tweede": null
+    }
+  ]
+}

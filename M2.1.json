@@ -1,0 +1,146 @@
+{
+  "les": "M2.1",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.1-een-proces-als-toestandsdiagram",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Groen, oranje, oversteken en herstel.",
+        "uitleg": "The question is \"Welke twee toestanden hebben dezelfde actie?\", but the answer starts by listing all four states. Their actions differ (auto groen, auto oranje, voetganger groen, auto groen); only groen and herstel match.",
+        "voorstel": "\"Groen en herstel: in allebei staat het autolicht op groen. Toch zijn het twee toestanden, want in herstel doet de knop niets.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The question in verkennen.json asks which two states share an action, but the model answer opens by naming all four. Diagram.vue gives the actions auto groen, auto oranje, voetganger groen and auto groen, so only groen and herstel match.",
+        "voorstel": "\"Groen en herstel: in allebei staat het autolicht op groen. Toch zijn het twee toestanden, want in herstel doet de knop niets.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie D kiest, ziet tijd als iets wat in de cirkel hoort",
+        "uitleg": "Option D is \"Pijl: tijd. Cirkel: knop\": it puts time on the arrow and the button in the circle, the opposite of this diagnosis. The teacher would give the wrong feedback. lesplan.md repeats it: \"D: de leerling denkt dat tijd in de cirkel hoort\".",
+        "voorstel": "Wie D kiest, denkt dat alleen tijd op een pijl staat en dat de knop in de cirkel hoort. Ook de knop is een gebeurtenis, dus die staat op een pijl. (Pas ook lesplan.md aan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Option D reads \"Pijl: tijd. Cirkel: knop\", so it puts time on the arrow and the button in the circle. The slide note and lesplan.md both say a D student thinks time belongs in the circle, so the teacher would correct the wrong misconception.",
+        "voorstel": "slides.md: \"Wie D kiest, denkt dat op een pijl alleen tijd staat en dat de knop in de cirkel hoort. Ook een druk op de knop is een gebeurtenis, dus die staat op een pijl.\"\nlesplan.md: \"D: de leerling denkt dat de knop in de cirkel hoort en dat alleen tijd op een pijl staat; ook de knop is een gebeurtenis.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "if button_b.was_pressed():",
+        "uitleg": "`button_b.was_pressed()` is only called in \"ingeschakeld\", so a B press in \"rustig\" or \"alarm\" is remembered. The next time the program enters \"ingeschakeld\", it jumps straight to \"alarm\". In 3b (A, B, B, A, A, B), the second B is stored in \"alarm\", so after the second A the alarm goes off before the last B. The table in 3a and the trace in the key (\"A: ingeschakeld. B: alarm.\") therefore don't describe this program. A student who applies the memory of `was_pressed()`, as taught with regel 18, sees this.",
+        "voorstel": "Wis de oude druk op B bij het inschakelen: zet in de tak \"rustig\", onder `if button_a.was_pressed():`, de regel `button_b.was_pressed()` vóór `toestand = \"ingeschakeld\"`."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I simulated the program with the was_pressed() memory: for A, B, B, A, A, B the state after the second A is already \"alarm\", not \"ingeschakeld\", because the B pressed during \"alarm\" was remembered. The final answer is still \"alarm\", but the table in 3a and the trace in the key do not match how the program behaves; clearing B on arming makes them match.",
+        "voorstel": "Vervang in de code van opdracht 3 in de tak \"rustig\" de if door:\n        if button_a.was_pressed():\n            button_b.was_pressed()      # een oude druk op B tellen we niet mee\n            toestand = \"ingeschakeld\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Op een echte micro:bit kopieer je het programma vanaf `toestand = \"groen\"`",
+        "uitleg": "Copying from that line leaves out `from microbit import *`, which is inside the try block above it. On a real micro:bit the program then stops with a NameError on `display`. The whole file already works on a micro:bit, as its header says, because the import succeeds and the except block is skipped.",
+        "voorstel": "Op een echte micro:bit zet je het hele bestand `oversteek.py` erop en druk je zelf op knop A."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The line `from microbit import *` sits in the try block above `toestand = \"groen\"`, so copying from that line leaves it out; running such a fragment without the import gives NameError on `display`. The whole file is meant to run on a micro:bit (see its header): the import succeeds there and the except block is skipped.",
+        "voorstel": "Op een echte micro:bit zet je het hele bestand `oversteek.py` op de micro:bit en druk je zelf op knop A.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/Diagram.vue",
+        "citaat": "<g v-for=\"t in T\" :key=\"t.naam\" class=\"dg-toestand\">",
+        "uitleg": "The circles and state names have no `k >= 1` condition (in both SVG variants), so all four are visible at click 0 and click 1 changes nothing. The slide note says \"Klik 1: de vier toestanden uit de ontdekking. Ik vraag: 'Welke vier heb je gezien?'\", but the answer is already on screen. The component comment also says click 1 shows the states.",
+        "voorstel": "Add `v-if=\"k >= 1\"` to the state groups in both SVGs (and adjust the first two captions in verkennen.json), or renumber to four clicks and change the slide notes and lesson plan to match."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In both SVG variants of Diagram.vue the state circles and names have no click condition, so they show at click 0 and click 1 changes nothing, although the component comment and slide note say click 1 reveals the four states. The captions in verkennen.json currently follow the code, so they must change together with the fix.",
+        "voorstel": "Zet in beide SVG's `v-if=\"k >= 1\"` op de groep met de toestanden (in de v-for bijvoorbeeld via een omhullende `<g v-if=\"k >= 1\">`). Vervang in verkennen.json de eerste twee onderschriften door: \"Het diagram is nog leeg. Welke toestanden heb je bij het voetgangerslicht gezien?\" en \"Vier cirkels: de vier toestanden van het voetgangerslicht. Ze heten groen, oranje, oversteken en herstel.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest, telt de tweede knop als een nieuwe stap vooruit",
+        "uitleg": "Option A is \"Oranje\". A student who counts the second knop as a step goes groen, oranje, oversteken, and then moves further with 2 s and 5 s, so does not end at oranje. Oranje results from stopping after the two button presses, that is, not treating 2 s and 5 s as events. lesplan.md has the same explanation for A.",
+        "voorstel": "Wie A kiest, stopt na de knoppen en ziet 2 s en 5 s niet als gebeurtenissen: tijd die voorbij is brengt het systeem ook verder. (Pas ook lesplan.md aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "De nagebootste klok loopt in stapjes van 20 ms, daarom staat er 3020 en niet 3000.",
+        "uitleg": "The simulated clock advances in steps of at most 10 ms (`d = min(10, rest)`). The press is seen at exactly 3000 ms; O appears at 3020 because the loop first runs `sleep(20)` before the next round calls `display.show(\"O\")`.",
+        "voorstel": "De druk wordt op 3000 ms gezien; daarna wacht de lus eerst `sleep(20)`, en pas in de volgende ronde toont het display O. Daarom staat er 3020."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "De druk na 11 s wordt nu onthouden en in \"groen\" meteen gezien.",
+        "uitleg": "The press at 7 s is remembered too: `was_pressed()` is not called between 3000 and 14080 ms. Even without the 11 s press, the 7 s press alone would give O at 14100 ms. A student who names the 7 s press is also right.",
+        "voorstel": "De drukken na 7 s en na 11 s worden nu onthouden en in \"groen\" meteen gezien."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Ga naar stap 3: de knop na 7 seconden. Wat gebeurt er? Voorspel het en klik dan.",
+        "uitleg": "Stap 3 is the 7 s press itself, and the component already shows its result there (\"niets\" in the log), so there is nothing left to predict.",
+        "voorstel": "Ga naar stap 2. Voorspel wat er gebeurt als om 7 seconden op de knop wordt gedrukt en klik dan."
+      },
+      "tweede": null
+    }
+  ]
+}

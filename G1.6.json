@@ -1,0 +1,214 @@
+{
+  "les": "G1.6",
+  "map": "lessen/G-algoritmiek/G1-complexiteit/G1.6-p-en-np",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ code: 'Rugzak: 500 punten?', uit: 'NP', bij: 'punten optellen is snel' },",
+        "uitleg": "The weight limit is missing, here and in the speaker note (\"is er een rugzak met minstens 500 punten?\"). Without a limit the question is trivial: pack every item and add up the points, so it is in P. A student who answers P is right but would be marked wrong. The worksheet and answer key do include the limit (\"hoogstens 10 kilo\", \"gewicht en punten optellen\").",
+        "voorstel": "{ code: 'Rugzak: 500 punten, max 10 kg?', uit: 'NP', bij: 'punten en gewicht optellen is snel' }; pas ook de spreekaantekening aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide row and its speaker note drop the weight limit, while worksheet exercise 1 and the answer key include it. Without a limit you just add up all the items, so the question as written is in P.",
+        "voorstel": "{ code: 'Rugzak: 500 punten, max 10 kg?', uit: 'NP', bij: 'punten en gewicht optellen is snel' }\nSpreekaantekening: Rij 3 is de vraag \"is er een rugzak met minstens 500 punten en hoogstens 10 kilo?\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "De aanname van een miljard per seconde is ruim: Python haalt er ongeveer een miljoenste van.",
+        "uitleg": "Python manages about a thousandth of that, not a millionth. The answer key's own measurement is 18 numbers (262 144 groups) in 0.281 s, about 930 000 groups per second, and 10⁹ / 10⁶ = 1000. A millionth would be only 1000 groups per second.",
+        "voorstel": "De aanname van een miljard per seconde is ruim: Python haalt er ongeveer een duizendste van."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The answer key's timing (262 144 groups in 0.281 s) is about 930 000 groups per second, roughly one thousandth of 10⁹. My own run of the same loop reached about 300 000 per second, which is still far more than the 1000 per second that \"a millionth\" would mean.",
+        "voorstel": "De aanname van een miljard per seconde is ruim: Python haalt er ongeveer een duizendste van.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Iemand zegt dat 8633 het product is van twee getallen groter dan 1.",
+        "uitleg": "The only yes/no question the worksheet poses is whether the number is a product of two numbers greater than 1, i.e. whether it is composite. That is in P (AKS primality test). The answer to 5f (\"Niet zeker: of het in P zit\") holds for factoring, in decision form \"heeft n een deler tussen 1 en k?\", which the worksheet never states. The lesson plan does say \"als beslisvraag\".",
+        "voorstel": "Voeg bij f toe: \"Bekijk de vraag: heeft n een deler groter dan 1 en hoogstens k? (bijvoorbeeld n = 8633 en k = 90).\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Exercise 5 never states a yes/no question for factoring, and the one its opening sentence suggests (is 8633 a product of two numbers greater than 1?) is compositeness, which is in P by the AKS test. The answer \"not known to be in P\" holds for the question whether n has a divisor up to a bound k, which the worksheet does not give.",
+        "voorstel": "**f.** Bekijk de ja-nee-vraag: heeft n een deler groter dan 1 en hoogstens k? (Bijvoorbeeld n = 8633 en k = 90.) Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet.",
+        "bron": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/primality_journal.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**d.** Iemand zegt: \"In deze lijst is er geen groep met som 267.\"",
+        "uitleg": "No list appears in exercise 3 or anywhere on the worksheet. The answer key assumes 12 numbers (\"alle 4096 groepen\"). A student who takes \"deze lijst\" to be the puzzle list from class knows the claim is false, because 31+49+39+78+70 = 267.",
+        "voorstel": "**d.** Iemand zegt: \"In een andere lijst van 12 getallen is er geen groep met som 267.\" Kun je dat net zo snel controleren als een groep die wel klopt? Leg uit wat je zou moeten doen."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Exercise 3 only speaks of n numbers, so \"deze lijst\" refers to nothing, while the answer key assumes 12 numbers (4096 groups). A student who takes it to be the class puzzle list knows the claim is false, since 31+49+39+78+70 = 267.",
+        "voorstel": "**d.** Iemand zegt: \"In een andere lijst van 12 getallen is er geen groep met som 267.\" Kun je dat net zo snel controleren als een groep die wel klopt? Leg uit wat je zou moeten doen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/PenNP.vue",
+        "citaat": "<text x=\"20\" y=\"34\" class=\"pnp-kop\">Vragen met ja of nee als antwoord</text>",
+        "uitleg": "Inside this frame of yes/no questions, P contains \"sorteren\" and \"kortste route\". Neither is a yes/no question: the answer is a sorted list or a route. The lesson plan even says problems with answers other than yes or no are not part of this lesson. Students would conclude that sorting is a yes/no question. The narrow layout has the same labels.",
+        "voorstel": "Vervang de chips in P door ja-nee-vragen, bijvoorbeeld \"komt x in de lijst voor?\" en \"route korter dan 10 km?\", of zeg er expliciet bij dat sorteren en kortste route hier voor de bijbehorende ja-nee-vraag staan."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In both layouts the frame says it holds yes/no questions, yet P lists \"sorteren\" and \"kortste route\", which ask for a list and a route. The lesson plan explicitly leaves problems with other kinds of answers out of this lesson.",
+        "voorstel": "Vervang in beide layouts de twee woorden in P door ja-nee-vragen: \"komt x voor?\" en \"route onder 10 km?\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "components/PenNP.vue",
+        "citaat": "<text x=\"600\" y=\"160\" class=\"pnp-vraagtekst\" text-anchor=\"middle\">Staat hier iets in? Niemand weet het.</text>",
+        "uitleg": "The dashed oval this text refers to already contains \"handelsreiziger\", \"rugzak\" and \"kleuren\" (their coordinates fall inside it in both layouts). Students see three problems in the region and then read \"is anything in here?\". They may also conclude these three are proven to lie outside P.",
+        "voorstel": "Liggen deze echt buiten P? Niemand weet het."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The coordinates show that \"handelsreiziger\", \"rugzak\" and \"kleuren\" lie inside the dashed oval in both layouts, next to the text \"Staat hier iets in? Niemand weet het.\" The notes and verkennen.json explain that it is unproven whether these lie outside P, but the picture itself suggests they are there while asking whether anything is.",
+        "voorstel": "Breed: \"Liggen deze echt buiten P? Niemand weet het.\" Smal, op twee regels: \"Echt buiten P?\" / \"Niemand weet het.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**b.** Als je een probleem zelf snel oplost, los je het op en vergelijk je de uitkomst met het voorstel.",
+        "uitleg": "Comparing your own solution with the proposal fails when several solutions are valid. Another group with the right sum, another 3-colouring or another route under the limit would differ from yours and yet be correct. For a yes/no problem in P you simply solve it yourself and do not need the proposal. The same reasoning is in the notes of slides 11 and 14, the lesson plan (moment 5) and verkennen.json.",
+        "voorstel": "Als je een probleem zelf snel oplost, heb je het voorstel niet eens nodig: je rekent zelf snel uit of het antwoord ja is. Dus kun je een ja-antwoord ook snel controleren."
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A yes/no problem can have many valid proposals (another group, colouring or route), so your own solution differing from the proposal does not show the proposal is wrong. The standard argument for P ⊆ NP is that the checker ignores the proposal and solves the question itself; the same comparing argument appears in the notes of slides 11 and 14, the lesson plan (moment 5 and slide 11) and verkennen.json.",
+        "voorstel": "**b.** Als je een probleem zelf snel oplost, heb je het voorstel niet eens nodig: je rekent zelf snel uit of het antwoord ja is. Dus kun je een ja-antwoord ook snel controleren.",
+        "bron": "https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Het krijgt straks een naam: dit patroon heet NP.",
+        "uitleg": "\"Dit patroon\" is the slide statement \"Een voorstel controleren is snel. Zelf vinden niet.\" That defines NP as quick to check but not quick to find, which is wrong: sorting and everything else in P is also in NP. It contradicts slide 11 and teaches the misconception the lesson later tries to correct.",
+        "voorstel": "Het krijgt straks een naam: alle problemen waarbij controleren snel gaat, heten NP, ook als je ze zelf snel kunt oplossen."
+      },
+      "tweede": {
+        "nummer": 8,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the slide 7 note, \"dit patroon\" refers to \"checking is fast, finding is not\" and names it NP. NP only requires fast checking and includes all of P, as slide 11 and the lesson plan stress.",
+        "voorstel": "Het krijgt straks een naam: alle problemen waarbij je een voorstel snel controleert, heten NP, ook als je ze zelf snel kunt oplossen.",
+        "bron": "https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Per rij schrijft iedereen eerst \"P of NP\" op het wisbordje; daarna klik ik.",
+        "uitleg": "The slide title is \"P, NP of onbekend?\", the lesson plan says \"P, NP of ?\", and the answer to row 4 is \"?\". With only \"P of NP\" to choose from, students cannot give the right answer to row 4.",
+        "voorstel": "Per rij schrijft iedereen eerst P, NP of ? op het wisbordje; daarna klik ik."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Eén keer: bij 24 getallen 24 stappen.",
+        "uitleg": "Exercise 4 never uses 24 numbers: the file runs 12, 14, 16 and 18, and 4d adds 20 and 22. The 2²⁴ in answer 4f has the same problem, and a student answering with 12 or n is also correct.",
+        "voorstel": "Eén keer: bij n getallen n stappen (bij 22 getallen dus 22). Bij f: 2²² = 4 194 304."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "hoeveel stappen dat kost (begrijpen). Je laat het zien in de tabel van opdracht 1.",
+        "uitleg": "The table in exercise 1 has columns only for the question, the proposal, the check and P/NP/?. It has no column for the number of steps, so it cannot show that part of goal 1.",
+        "voorstel": "Je laat het zien in de tabel van opdracht 1 en in opdracht 2d (aantal stappen)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 11 zonder klikken: welke cirkel verdwijnt?",
+        "uitleg": "At click 0, PenNP shows only the frame and its heading: every circle has opacity 0 until clicked. Showing slide 11 \"zonder klikken\" therefore shows no circles to point at. The same instruction is in the speaker note of slide 16.",
+        "voorstel": "Slide 11 met alle drie de klikken zichtbaar: welke cirkel verdwijnt?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**d.** Een getal van 100 cijfers heeft delers rond 10⁵⁰.",
+        "uitleg": "This is not true of 100-digit numbers in general: many have 2 or 3 as a divisor, and primes have no divisors other than 1 and themselves. It holds for a product of two primes of about 50 digits each.",
+        "voorstel": "**d.** Stel dat een getal van 100 cijfers het product is van twee priemgetallen van ongeveer 50 cijfers. Hoeveel deelpogingen kost het dan ongeveer met deze methode?"
+      },
+      "tweede": null
+    }
+  ]
+}

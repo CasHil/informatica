@@ -1,0 +1,149 @@
+{
+  "les": "M1.1",
+  "map": "lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "In de simulatie: vervang in `start.py` de twee regels met `button_a.script` door deze ene regel",
+        "uitleg": "`start.py` has only one line with `button_a.script`. The second line is `button_b.script([(1500, 2500)])`. Students will look for two `button_a.script` lines that don't exist.",
+        "voorstel": "In de simulatie: vervang in `start.py` de regel met `button_a.script` door deze regel: `button_a.script([(500, 900)])`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "`start.py` has one `button_a.script` line and one `button_b.script` line, so there are no two `button_a.script` lines to replace. The exercise only reads button A, so leaving the B line in place does no harm.",
+        "voorstel": "In de simulatie: vervang in `start.py` de regel met `button_a.script` door deze regel: `button_a.script([(500, 900)])`.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Microbit3D.vue",
+        "citaat": "const draai = achter ? Math.PI * 0.78 : 0",
+        "uitleg": "In step 1 (sensors) and step 2 (actuators), `achter` is true because at least one part of the group is on the back (temperature and motion, or the speaker). The board turns about 140° and stays there, so `voorZichtbaar` is false. The front labels are then never shown: knop A, knop B and licht in step 1, and the 25 lampjes in step 2. Their glow is on the hidden side too. Students see only two of the five sensors and only the speaker as actuator, although the explorer asks why the lamps are also listed with the sensors.",
+        "voorstel": "Show the front first and then the back within a sensor or actuator step (for example with an extra click or a back-and-forth turn), so that every part of the group is visible and labelled."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the sensor and actuator steps the board turns to 0.78π, where the z component of the front normal is -0.76 (computed), so the labels for knop A, knop B, licht and 25 lampjes stay hidden apart from a brief flash during the turn (about 9 frames). Kantel mode shows no labels either; this affects the explorer view of `Microbit3D`, not the deck, which uses `MicrobitBord`.",
+        "voorstel": "Laat het bord binnen de stap sensoren en de stap actuatoren eerst de voorkant tonen en daarna pas de achterkant (bijvoorbeeld met een extra klik of door om de paar seconden te draaien), zodat elk onderdeel van de groep zichtbaar is en een label krijgt.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "materiaal/sim_microbit.py",
+        "citaat": "_log(f\"pixel({x},{y})\", str(waarde))",
+        "uitleg": "`set_pixel` logs under its own keys and does not reset the remembered `display` text, and `clear`/`show` do not reset the pixel keys. Trace of an exercise 3b program (A pressed: `set_pixel`, else: `display.clear()`): at 0 ms `display: leeg` is printed; at 500 ms the pixel lines are printed; at 900 ms `clear()` prints nothing because the last `display` text is still \"leeg\"; at 1500 ms the pixels print nothing because they are still remembered as \"9\". The student sees a face that apparently never disappears.",
+        "voorstel": "In `set_pixel`, remove the `display` key from `_laatste`; in `show` and `clear`, remove all `pixel(...)` keys from `_laatste`."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the logging logic with a `set_pixel`/`display.clear()` program and the A presses from `start.py` printed only `display: leeg` at 0 ms and the pixel lines at 500 ms; the clear at 900 ms and the second press at 1500 ms printed nothing. With the change below, all of these appear.",
+        "voorstel": "In `sim_microbit.py`: voeg in `set_pixel` vóór de `_log`-regel toe: `_laatste.pop(\"display\", None)`. Voeg in `show` en `clear` toe: `for k in [k for k in _laatste if k.startswith(\"pixel(\")]: del _laatste[k]`.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "De simulatie onthoudt niets; de echte micro:bit ook niet, tenzij het programma het zegt (zie werkblad, opdracht 2a).",
+        "uitleg": "Exercise 2a shows the opposite: the real micro:bit display keeps the last image until the program changes it. The answer key says \"een lampje blijft aan tot het programma iets anders zegt\". If the teacher says this note aloud, it reinforces the misconception that the display clears by itself.",
+        "voorstel": "Het display van de micro:bit onthoudt het laatste plaatje: het wordt pas leeg als het programma dat zegt, hier met de `else` (zie werkblad, opdracht 2a)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The note says the real micro:bit remembers nothing unless the program says so, but opdracht 2a, its answer (the happy face stays) and the lesplan say the display keeps its image until the program changes it. Only the slide 14 component is stateless, because its program sets all LEDs from the current input every time.",
+        "voorstel": "Het display van de echte micro:bit onthoudt het laatste plaatje: het wordt pas leeg als het programma dat zegt, hier met de `else` (zie werkblad, opdracht 2a).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| De sensor (of de motor) beslist wat er gebeurt, niet de microcontroller | Moment 1, B |",
+        "uitleg": "Option B at moment 1 (slide 9) is \"De rook\". The same lesson plan explains it as \"de leerling wijst de oorzaak aan, niet het onderdeel\". Choosing it does not reveal the belief that the sensor or motor makes the decision.",
+        "voorstel": "Herkennen: Moment 3, ‘ja’ (de leerling haalt de zoemer en de microcontroller door elkaar)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| 4 | verdieping | Drie apparaten: sensor, besluit, actuator | 3 | in de les | huiswerk |",
+        "uitleg": "The table gives vwo exercise 4 as homework. The worksheet labels it \"(havo)\", slide 17 says \"Havo: opdracht 4. Vwo: opdracht 5\", and the homework mentioned elsewhere is exercise 6 plus unfinished work. Vwo students would not know they have to do it.",
+        "voorstel": "Zet bij vwo ‘overslaan’ in plaats van ‘huiswerk’, of vermeld op het werkblad en slide 17 dat vwo opdracht 4 thuis maakt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Lees de vier lessen van het thema voor.",
+        "uitleg": "The same lesson plan calls this the first lesson of keuzethema M and describes agreements for \"het hele thema (M1.1 tot en met M2.8)\". So the theme has more than four lessons; the four on slide 3 are only M1.",
+        "voorstel": "Lees de vier lessen van het eerste deel van het thema (M1) voor."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "de zwaartekracht trekt de hele zwaartekracht langs de z-as",
+        "uitleg": "The sentence is garbled (gravity pulls all of gravity), so the explanation in this answer cannot be followed.",
+        "voorstel": "Ongeveer −1024: de hele zwaartekracht werkt dan langs de z-as. `get_x()` en `get_y()` zijn dan ongeveer 0."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Een van de pinnen 0, 1 of 2 voor de spanning naar de lamp, en GND om de stroomkring te sluiten.",
+        "uitleg": "The question is about \"een lamp\" in general. The lesson plan says a motor or a large lamp must never be connected directly to a pin (a pin supplies at most a few mA). The answer as written only holds for a small LED.",
+        "voorstel": "Voor een klein ledje (met weerstand): pin 0, 1 of 2 en GND. Een grotere lamp sluit je niet direct op een pin aan, maar via een driverbordje of transistor."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Links staat knop **A**, in het midden het display, rechts wat het programma doet.",
+        "uitleg": "With the slide 14 setup (`invoer` ['a'], default `uitvoer` ['display'], no `tekst` returned), MicrobitSim renders no right-hand column: the output column only exists for pin1, zoemer or tekst. There is only the button on the left and the display next to it.",
+        "voorstel": "Links staat knop **A** en daarnaast het display. Klik op **A** en kijk naar de lampjes."
+      },
+      "tweede": null
+    }
+  ]
+}

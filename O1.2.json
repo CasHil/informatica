@@ -1,0 +1,89 @@
+{
+  "les": "O1.2",
+  "map": "lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "| 2 4 6 8 10 12 | 6 | 1 | de regel \"steeds twee erbij\" |",
+        "uitleg": "The row has 6 numbers but 8 characters (2, 4, 6, 8, 1, 0, 1, 2), because 10 and 12 have two digits each. The column is 'losse tekens', and the worksheet example counts individual characters (USBTV = 5). A student who correctly writes 8 would be marked wrong.",
+        "voorstel": "| 2 4 6 8 10 12 | 8 | 1 | de regel \"steeds twee erbij\" |"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running the count gives 6 numbers but 8 characters without spaces. The column is 'losse tekens' and the worksheet example counts single characters (USBTV = 5), so a student who correctly writes 8 would be marked wrong.",
+        "voorstel": "| 2 4 6 8 10 12 | 8 | 1 | de regel \"steeds twee erbij\" |",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Onthouden.vue",
+        "citaat": "{ naam: 'Rij 1', tekst: 'KQZBHWLXNVR', brokken: [11] },",
+        "uitleg": "`brokken` lists the length of each chunk, so [11] means one chunk of 11 letters. Clicking 'Antwoord' on Rij 1 therefore underlines the whole random row as a single brok. The slide notes say the opposite ('Rij 1 was elf brokken'), and verkennen.json tells students 'met Antwoord zie je de brokken'.",
+        "voorstel": "{ naam: 'Rij 1', tekst: 'KQZBHWLXNVR', brokken: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] },"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the slicing logic with [11] gives one span, so 'Antwoord' underlines the whole of Rij 1 as a single chunk. This contradicts the slide note 'Rij 1 was elf brokken', and verkennen.json says 'Antwoord' shows the chunks.",
+        "voorstel": "{ naam: 'Rij 1', tekst: 'KQZBHWLXNVR', brokken: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] },",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken).",
+        "uitleg": "Exit question 1 only asks how many chunks working memory holds and gives no row of letters, so 'elf (letters in plaats van brokken)' does not fit it. Lesson goal 1 in lesplan.md also says students show it by writing down the number of chunks in a row, which this question does not ask. The lesplan tally 'elf … %' has the same problem.",
+        "voorstel": "Voeg aan exit-vraag 1 een rij toe (bijvoorbeeld: 'Hoeveel brokken is TVGPSUSB, en hoeveel houdt je werkgeheugen ongeveer vast?' Antwoord: 3 en ongeveer vier; 8 = letters geteld), of schrap 'elf' uit het antwoordmodel en de telling in het lesplan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Per doel staan het werkwoord en het criterium op de slide.",
+        "uitleg": "Slide 5 shows only three short goals ('Brokken tellen in een rij tekens', 'Kiezen tussen herkennen en herinneren', 'Uitleggen waarom een melding je taak stoort'). No success criterion is on the slide; the criteria ('Je laat het zien door …') appear only in lesplan.md.",
+        "voorstel": "Per doel staat het werkwoord op de slide; het criterium noem ik erbij."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Huiswerk: 2b, opdracht 4 en wat niet af is.",
+        "uitleg": "The lesplan table puts opdracht 3 as 'thuis' for vwo, and vwo's in-class route is 1, 2a and 5. This homework instruction omits opdracht 3, so vwo students may never do it. The lesplan sentence 'Wat niet af is, en opdracht 4, maken ze thuis' omits it too.",
+        "voorstel": "Huiswerk: 2b, opdracht 4 en wat niet af is; vwo ook opdracht 3."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| De maat; scherm 2 toont de maat zelf | 1 tot 3 |",
+        "uitleg": "The lesplan says check 5 (slide 15) covers goals 1 to 3, but the slide 15 notes say 'doelen 2 en 3'.",
+        "voorstel": "Gebruik op beide plekken dezelfde doelen, bijvoorbeeld '1 en 2' (brok tellen en ontwerp verbeteren; de vraag bevat geen melding of aandacht)."
+      },
+      "tweede": null
+    }
+  ]
+}

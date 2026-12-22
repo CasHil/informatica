@@ -1,0 +1,124 @@
+{
+  "les": "J2.2",
+  "map": "lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.2-practicum-nieuw-paradigma",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 3: \"self.cijfers. Groen. Nu heb ik één stuk omgezet. Het gedrag is gelijk.",
+        "uitleg": "The program in this state would not run. The free function `is_voldoende(leerling)` has been replaced by a method, but `namen_voldoende` and `rapport` still call `is_voldoende(leerling)`, which raises `NameError: name 'is_voldoende' is not defined`. No `Leerling` objects are created either, and the data are still dictionaries. A student who copies this step gets a crash where the slide shows all green.",
+        "voorstel": "Laat in stand 2 en 3 de oude functie staan tot de aanroepers zijn omgezet, of zeg bij klik 3: \"Het programma draait pas weer als ik ook de aanroepen verander in leerling.is_voldoende() en van de dictionaries Leerling-objecten maak.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the program in the state of click 3: it stops with `NameError: name 'is_voldoende' is not defined`, because the callers still use the free function and no `Leerling` objects exist. With a small bridge function the output is correct with `self.cijfers`, and still gives `NameError: cijfers` without `self.`, so the demonstration keeps working.",
+        "voorstel": "Laat in stand 2 en 3 onder de klasse een tijdelijke functie staan, zodat de rest van het programma blijft werken:\n\ndef is_voldoende(leerling):\n    l = Leerling(leerling[\"naam\"], leerling[\"cijfers\"])\n    return l.is_voldoende()\n\nSpreekt de docent bij klik 3: \"De oude functie roept nu de methode aan. Later pas ik de aanroepen aan en haal ik haar weg.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "components/Mijlpalen.vue",
+        "citaat": "wat: 'Het hele programma is omgezet. De uitvoer is gelijk.'",
+        "uitleg": "Slide 6 tells every student that milestone 3 requires the whole program to be converted. The worksheet says \"havo: uitvoerregel 1 en 2, vwo: alle zes\", and the lesson plan makes `rapport` (step 5) extra for havo. Havo students would think they must also convert `rapport`.",
+        "voorstel": "De uitvoer is gelijk. (Havo: namen_voldoende en beste omgezet; vwo: ook rapport.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The card for milestone 3 on slide 6 says the whole program has been converted. The worksheet, lesson plan and slide 12 notes require only output lines 1 and 2 for havo, with `rapport` as extra.",
+        "voorstel": "wat: 'Havo: namen_voldoende en beste zijn omgezet. Vwo: ook rapport. De uitvoer is gelijk.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/Mijlpalen.vue",
+        "citaat": "tijd: '0:20' },",
+        "uitleg": "The slide gives 0:20 for milestone 1, but 0:20 is when the practicum starts (slide 10). The lesson plan says milestone 1 is signed off \"rond 0:23\" and \"0:23: iedereen heeft een route en een uitvoer die klopt (mijlpaal 1)\".",
+        "voorstel": "tijd: '0:23'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Sla op slide 8 de klik over waarin `self` ontbreekt en stel controle 2 mondeling.",
+        "uitleg": "Controle 2 asks \"Wat ontbrak er in de methode?\" and refers to the faulty method shown in exactly the click the teacher is told to skip. Students would be asked about an error they never saw.",
+        "voorstel": "Loopt de les uit? Laat op slide 8 de klik zonder `self` wel zien, maar sla controle 2 (slide 9) over."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The lesson plan says to skip the only click that shows the method without `self.` and still ask controle 2 orally. That question, \"Wat ontbrak er in de methode?\", refers to the error students would then never have seen.",
+        "voorstel": "> **Loopt de les uit?** Stel controle 2 mondeling op slide 8, terwijl de rode stand zonder `self` in beeld staat, en sla slide 9 over. Kort het werken niet in. Sla controle 3 en het exit-ticket nooit over.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "functionele versie één functie erbij van 8 regels en 1 regel aangepast",
+        "uitleg": "The given `uitslag_van` has 7 lines, not 8: def, g = ..., if, return, if, return, return. Also, the functional version changes two functions (the new `uitslag_van` and `regel`). That is the number a student should enter under \"Aantal functies of methoden waarin je iets veranderde\", while the key then says \"Alle drie grijpen in op één plek\".",
+        "voorstel": "functionele versie één functie erbij van 7 regels, en in `regel` 3 regels vervangen door 1 (twee functies). In alle drie wordt de uitslag op één plek bepaald."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The given `uitslag_van` is 7 lines, not 8. The functional version also changes two functions (the new `uitslag_van` and `regel`), which matters for the worksheet row counting changed functions, while the key says all three versions change one place.",
+        "voorstel": "Typische telling: oude versie 3 regels vervangen door 7 (één functie: `rapport`), functionele versie één nieuwe functie van 7 regels en in `regel` 3 regels vervangen door 1 (twee functies), objectgeoriënteerde versie 3 regels vervangen door 7 (één methode: `regel`). In alle drie wordt de uitslag op één plek bepaald.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Testbaar: beter, want je maakt één `Leerling` en test `is_voldoende()` los",
+        "uitleg": "The old version can already test this on its own, e.g. `is_voldoende({\"cijfers\": [5.5]})`, because it is a separate function with a return value. So the reason does not show that the new version is more testable, and the model answer would teach that a class by itself improves testability.",
+        "voorstel": "Testbaar: gelijk, want `is_voldoende` kon je al los testen met één dictionary; nu maak je daarvoor een `Leerling`."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The old `is_voldoende` can already be tested on its own: `is_voldoende({\"cijfers\": [5.5]})` returns True. Making a `Leerling` object first therefore does not show that the new version is more testable.",
+        "voorstel": "Testbaar: gelijk, want de oude `is_voldoende` kon je al los testen met één dictionary; nu maak je daarvoor één `Leerling`.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "`namen_voldoende` geeft een `filter`-object op het scherm: `list(...)` vergeten.",
+        "uitleg": "In the intended solution `list(map(naam_van, filter(...)))` the outer call is `map`. Forgetting `list` therefore prints `<map object at ...>`, not a filter object.",
+        "voorstel": "`namen_voldoende` geeft een `map`-object (of zonder `map` een `filter`-object) op het scherm: `list(...)` vergeten."
+      },
+      "tweede": null
+    }
+  ]
+}

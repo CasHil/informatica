@@ -1,0 +1,116 @@
+{
+  "les": "R2.4",
+  "map": "lessen/R-computational-science/R2-simuleren/R2.4-proeven-doen-met-een-simulatie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "zieken ontmoeten in het model ook immune mensen",
+        "uitleg": "This is offered as a valid reason why the found threshold (76, 55) lies above the rule's (67, 33). Meeting immune people slows the spread, so it cannot push the required vaccination level up. It is also exactly the effect that the rule 1 − 1 ÷ basisgetal already accounts for. Since \"Eén reden is genoeg\", a student giving only this wrong reason would be marked correct.",
+        "voorstel": "Schrap \"zieken ontmoeten in het model ook immune mensen\" uit de lijst met redenen."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The rule 1 − 1 ÷ basisgetal is derived precisely from contacts with immune people: the effective reproduction number is basisgetal × (1 − vaccinated share). So this cannot explain why the found thresholds (76, 55) lie above the rule's (67, 33), yet the key accepts it as the single required reason.",
+        "voorstel": "**e.** (I) Eén reden is genoeg: de groep is klein (100), dus toeval telt zwaar mee; de regel gaat over het gemiddelde, niet over elke afzonderlijke uitbraak; \"op gang\" bij 10 zieken en de grens van 1 op de 20 runs zijn afspraken. Bij beide proeven ligt de gevonden grens boven die van de regel.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Wie weer 74 krijgt, heeft de seed laten staan.",
+        "uitleg": "Without a seed, 74 can easily occur by chance. With p ≈ 0.75 and 100 runs, P(exactly 74) is about 9%, so with two runs per student several students in a class will see 74 even though they removed the seed. It also conflicts with \"Nee, meestal niet precies 74\" in the same answer.",
+        "voorstel": "Wie weer 74 krijgt, kan toeval hebben: controleer of seed=1 echt weg is en draai nog een keer."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A simulation of 4000 unseeded runs gives a chance of about 0.73 of getting going, so exactly 74 out of 100 occurs in roughly 9% of experiments. With two tries per student, several students can get 74 once even though they removed the seed.",
+        "voorstel": "Krijg je twee keer precies 74, dan staat de seed waarschijnlijk nog in het programma. Eén keer 74 kan ook toeval zijn.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Wie 76 tot 78 vindt, zit goed. Zonder seed verschuiven de aantallen een paar runs.",
+        "uitleg": "At 75 the seeded result is 22 of 400, only 2 runs above the limit of 20. The standard deviation is about √(400 × 0,055 × 0,945) ≈ 4.6, so without a seed (which the worksheet says to use for measuring) a student has roughly a one in three chance of getting 20 or fewer at 75. That student correctly concludes that the limit is at or below 75, between 70 and 75, but the key would mark this as wrong.",
+        "voorstel": "Wie ongeveer 73 tot 78 vindt, zit goed. Zonder seed verschuiven de aantallen een paar runs; bij 75 kan het dan ook 20 of minder zijn, en dan ligt de grens tussen 70 en 75."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Seed 1 gives 22 of 400 at 75, but 6000 runs put the real chance there at about 4.5%, so an unseeded 400-run experiment gives 20 or fewer in about three of four cases (about half the time at 74, one in four at 73). Students who correctly find a limit of 73 to 75 fall outside the key's \"76 tot 78\", and \"bij 75 net niet\" holds only for this seed.",
+        "voorstel": "Wie een waarde van ongeveer 73 tot 78 vindt, zit goed. Zonder seed verschuiven de aantallen een paar runs: bij 75 kunnen het ook 20 of minder runs zijn, en dan ligt de grens tussen 70 en 75.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "20 gevaccineerd: gemiddeld 45,2 ziek geweest. 60 gevaccineerd: gemiddeld 5,6. Elk 100 runs.",
+        "uitleg": "The model answer in antwoorden.md requires the conditions \"4 contacten, kans 0,15, herstel 0,2\" and says a sentence without conditions only counts half. The exit ticket does not give contacts, kans or herstel (only 100 runs), so students cannot tell that they are expected to name them.",
+        "voorstel": "Voeg op de slide toe: \"Elk 100 runs, 4 contacten per dag, kans 0,15, herstel 0,2.\""
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide gives only the vaccination numbers, the averages and \"Elk 100 runs\", while the key in antwoorden.md also expects 4 contacts, kans 0,15 and herstel 0,2 and gives only half credit without conditions. The slide never tells students these settings apply, so they would have to assume them from earlier slides.",
+        "voorstel": "20 gevaccineerd: gemiddeld 45,2 ziek geweest. 60 gevaccineerd: gemiddeld 5,6. Elk 100 runs, 4 contacten per dag, kans 0,15, herstel 0,2.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "1. Een proef van vijf runs geeft 2,0. Is dat genoeg?",
+        "uitleg": "The lesson plan gives a different question: 'Vijf runs geven 2,0. \"Dus het werkt.\" Wat zeg je?'. The answer key's common mistake \"hij heeft gelijk\" and the tally \"het werkt … %\" only fit the lesson plan's version. The slide's version can be answered with just \"nee\".",
+        "voorstel": "1. Vijf runs geven 2,0. Iemand zegt: \"Dus het werkt.\" Wat zeg je?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "noemt geen getallen en geen voorwaarden",
+        "uitleg": "Sam does mention a number and condition (\"bij kans 0,30\"). The key also misses his clearest error: \"altijd bijna alle mensen ziek\" is contradicted by the table, where at kans 0,30 the smallest outcome is 1 and only 96 of 100 runs got going.",
+        "voorstel": "Sam: praat over \"een besmettelijke ziekte\" in het algemeen en niet over het model; \"altijd\" klopt niet (kleinste uitkomst 1, op gang in 96 van 100); hij noemt geen uitkomsten en niet het aantal runs en de andere instellingen; \"gevaarlijk\" meet de proef niet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Bij rij 3 (40) vraag ik: \"Is het de helft van 0?\"",
+        "uitleg": "Read literally, the teacher asks whether 19,3 is half of zero. The intended comparison is with the result at 0 vaccinated (69,7), as the lesson plan says.",
+        "voorstel": "Bij rij 3 (40) vraag ik: \"Is 19,3 de helft van 69,7?\""
+      },
+      "tweede": null
+    }
+  ]
+}

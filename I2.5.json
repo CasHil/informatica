@@ -1,0 +1,135 @@
+{
+  "les": "I2.5",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Het model kan dan bijna alleen de zinnen uit de trainingsdata terugzeggen: het is overfit.",
+        "uitleg": "With two words of context the model can still build many new sentences, because 'op de' is followed by both 'mat' and 'bank' whatever the subject is. Starting from 'de kat', 'de hond' or 'het kind' it can produce 13 sentences. 8 are in the text and 5 are new: 'de kat zit op de bank', 'de kat slaapt op de mat', 'de hond zit op de mat', 'de hond slaapt op de bank' and 'het kind zit op de mat'. So 'bijna alleen' and 'nauwelijks' are false, and a student who points out these new sentences would be marked wrong.",
+        "voorstel": "Het model heeft veel minder keuze en zegt vaker zinnen uit de trainingsdata na: het begint te overfitten. Nieuwe zinnen kan het nog wel maken, maar veel minder, bijvoorbeeld \"de kat zit op de bank\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running all two-word chains from the sentence openings gives 13 sentences: 8 from the text and 5 new ones, such as 'de kat zit op de bank .' and 'de kat slaapt op de mat .'. The count of 16 out of 20 pairs is right, but 'bijna alleen' and 'nauwelijks' overstate the effect, so a student who names these new sentences could be marked wrong.",
+        "voorstel": "**d.** (I) Bij 16 van de 20 paren is er maar één keuze. Het model zegt daardoor veel vaker zinnen uit de trainingsdata na: het begint te overfitten, net als Daan in I2.4. Nieuwe zinnen kan het nog wel maken, maar veel minder, bijvoorbeeld \"de kat zit op de bank .\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Klik 3: ik pak het woord erna. Klik 4: ik tel het in de dictionary. Klik 5: ik geef de tabel terug.",
+        "uitleg": "The notes describe 5 clicks, but the code block `{all|1-2|3-4|5-8|9}` has only 4. Click 1 highlights lines 1-2, click 2 lines 3-4, click 3 lines 5-8 (both taking the next word and counting it) and click 4 line 9 (return). A fifth click goes to the next slide.",
+        "voorstel": "Klik 3: ik pak het woord erna en tel het in de dictionary. Klik 4: ik geef de tabel terug."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In Slidev the first stage of `{all|1-2|3-4|5-8|9}` shows before any click, so there are only 4 clicks: lines 1-2, 3-4, 5-8 and 9. The notes put counting in a separate click 4 and the return at click 5, which does not exist on this slide.",
+        "voorstel": "Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: ik loop door de lijst en kijk of dit het woord is. Klik 3: ik pak het woord erna en tel het in de dictionary. Klik 4: ik geef de tabel terug.",
+        "bron": "https://sli.dev/features/line-highlighting",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Volgwoord.vue",
+        "citaat": "Klaar: een zin die nergens in de tekst stond.",
+        "uitleg": "This end message is hardcoded for every path. In the explore page, verkennen.json suggests the path 'de, hond, zit, op, de, bank, .', which is literally the second sentence of the text. The component then tells the student that this sentence was nowhere in the text.",
+        "voorstel": "Compare the built sentence with `corpus` and show either 'Klaar: een zin die nergens in de tekst stond.' or 'Klaar: deze zin stond ook in de tekst.'"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Volgwoord.vue shows 'een zin die nergens in de tekst stond' for every path that ends in '.', without checking the corpus. The example path in verkennen.json, 'de, hond, zit, op, de, bank, .', is literally the second sentence of the text.",
+        "voorstel": "Voeg in het script toe: const bestaat = computed(() => props.corpus.includes(zin.value.slice(0, -1).join(' ')))\nVervang de slotregel door: <p v-else class=\"vw-kop\">Het einde van de zin. {{ bestaat ? 'Klaar: deze zin stond ook in de tekst.' : 'Klaar: een zin die nergens in de tekst stond.' }}</p>",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/TokensTemperatuur.vue",
+        "citaat": "Bij zo’n hoge temperatuur zijn de kansen bijna gelijk: ook gekke woorden komen voor.",
+        "uitleg": "The probabilities are far from equal when this text shows (T > 1.3). Even at the maximum T = 2.0, softmax gives mat 35%, bank 23%, bal 16%, vloer 13%, maan 8% and auto 5%. At T = 1.4 it is mat 43% against auto 3%. The bars on screen contradict the sentence.",
+        "voorstel": "Bij zo’n hoge temperatuur liggen de kansen dichter bij elkaar: ook gekke woorden komen vaker voor."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Softmax on the component's scores gives 35.0, 23.4, 15.7, 12.9, 7.8 and 5.2% even at the maximum T = 2.0, and 43.3% against 2.9% at T = 1.4. The probabilities are therefore not 'bijna gelijk', and the bars on screen show this.",
+        "voorstel": "Bij zo’n hoge temperatuur liggen de kansen dichter bij elkaar: ook gekke woorden komen vaker voor.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Een model kiest steeds het vaakste woord. Wat merk je?",
+        "uitleg": "The exit ticket gives no start word, and the outcome depends on it. From 'het', the model produces 'het brood .' and stops (worksheet 3c), so there is no repetition. A student who answers that the sentence ends quickly can be right, yet the answer key lists this as a common mistake.",
+        "voorstel": "2. Een model begint bij \"de\" en kiest steeds het vaakste woord. Wat merk je?"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket question gives no start word: from 'de' the most-frequent chain loops, but from 'het' it gives 'het brood .' and stops. A student who answers that the sentence ends quickly can therefore be right, while the answer key lists that as a common mistake.",
+        "voorstel": "2. Een model begint bij \"de\" en kiest steeds het vaakste woord. Wat merk je?\n(Pas dit aan in slides.md en bij vraag 2 van het exit-ticket in lesplan.md.)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie \"het 2 van 4\" schrijft, telt \"de kat eet de vis\" of een andere zin mee.",
+        "uitleg": "'de kat eet de vis' must be counted: it is one of the 3 occurrences of 'eet' (het 2, de 1). Including it gives the correct total of 3, so it cannot explain a total of 4.",
+        "voorstel": "Wie \"het 2 van 4\" schrijft, telt een zin te veel mee."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Schrijf de eerste tien woorden op die het model kiest.",
+        "uitleg": "The start word 'de' is chosen by the student, not the model. Ten words chosen by the model would be 'kat zit op de kat zit op de kat zit'. The answer key ('de kat zit op de kat zit op de kat') counts the start word as one of the ten.",
+        "voorstel": "Schrijf de eerste tien woorden van de zin op, \"de\" telt mee."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Elke zin die klinkt als zijn trainingsdata, kan het bouwen.",
+        "uitleg": "This model can only build sentences in which every adjacent word pair occurred in the text. For example, 'het kind slaapt op de mat' sounds just like the training data, but 'slaapt' never follows 'kind', so the model cannot build it.",
+        "voorstel": "Elke zin waarin elk woord ooit op het vorige volgde, kan het bouwen, ook als die niet waar is."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "les": "R1.3",
+  "map": "lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Welke regel verander je voor stappen van 0,01 s?",
+        "uitleg": "The exit-ticket slide shows no program, so \"welke regel\" has nothing to refer to. The expected answer (\"Regel 2: stappen = 100\" in antwoorden.md and lesplan.md) requires students to remember the line numbers of the code from slide 13. Without it they can't tell which line is meant.",
+        "voorstel": "Toon op de exit-ticket-slide de eerste drie regels met nummers (g = 9.8, stappen = 10, dt = 1 / stappen), of vraag: \"In het programma staat dt = 1 / stappen. Welke regel code schrijf je om stappen van 0,01 s te krijgen?\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 16 and the exit-ticket text in lesplan.md show no program, yet the question asks which 'regel' to change and the model answer is 'Regel 2: stappen = 100'. A student can guess 'stappen = 100' from memory, but cannot reliably name a line number or know which program is meant.",
+        "voorstel": "Zet op de exit-ticketslide bij vraag 3 het begin van het programma met regelnummers:\n\n```python {lines:true}\ng = 9.8\nstappen = 10\ndt = 1 / stappen\n```\n\n3. Je wilt stappen van 0,01 s. Welke regel verander je, en wat komt er dan te staan?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: opdracht 5, vwo ook 3 en 4b.",
+        "uitleg": "Students who finish early are sent to opdracht 6 in class, but opdracht 6 says \"Draai het voor drie tijdstappen\" and needs Python (dt = 0.01 takes 501 loop steps, impossible by hand). lesplan.md says \"Alles in de les gaat op papier met een rekenmachine\" and the speaker notes keep Python (opdracht 5) as homework.",
+        "voorstel": "Zeg op de slide en in het lesplan dat wie klaar is voor opdracht 6 een computer met Python mag pakken, of geef een andere extra opdracht die op papier kan."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 6 says to run the program, and by my run it takes 6, 51 and 501 loop steps, so only the dt = 1 column is realistically doable by hand. The slide sends early finishers there during class, while lesplan.md says everything in the lesson is done on paper with a calculator.",
+        "voorstel": "Slide 15: \"Maak eerst opdracht 1 af. Klaar? Havo: opdracht 4. Vwo: opdracht 3 en 4b. Thuis: opdracht 5, vwo ook 3 en 4b (als je die nog niet af hebt).\" Pas ook de sprekersnotities en lesplan.md aan ('Wie klaar is'), en noem opdracht 6 als extra voor thuis of met een computer met Python.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, denkt dat het aantal stappen met de wortel groeit.",
+        "uitleg": "Option C is \"2 keer zoveel\". Square-root growth with a 100 times smaller time step would give √100 = 10 times as many steps, which is option B, not C. lesplan.md explains C differently: \"verdubbelen in plaats van vermenigvuldigen\".",
+        "voorstel": "Wie C kiest, denkt aan verdubbelen in plaats van aan 100 keer zoveel."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "dan doe ik stap 3 klassikaal, met een tabel met vier kolommen (stap, plaats, snelheid).",
+        "uitleg": "The note says four columns but lists three. lesplan.md says \"de tabel met drie kolommen (stap, plaats, snelheid)\".",
+        "voorstel": "met een tabel met drie kolommen (stap, plaats, snelheid)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/TijdstapFout.vue",
+        "citaat": "De computer kan de lijn niet in één keer uitrekenen. Hij rekent in tijdstappen",
+        "uitleg": "This is false for free fall: a computer can evaluate 0.5·g·t² directly, and this component draws the yellow exact line that way (echteLijn). Students could conclude that computers can't use such a formula. Time steps are a choice of this simulation method.",
+        "voorstel": "In deze simulatie gebruikt de computer die formule niet. Hij rekent in tijdstappen: kleine stukjes tijd waarin hij de snelheid als constant ziet."
+      },
+      "tweede": null
+    }
+  ]
+}

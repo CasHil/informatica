@@ -1,0 +1,143 @@
+{
+  "les": "N2.1",
+  "map": "lessen/N-security/N2-cryptografie/N2.1-geheimschrift-met-een-sleutel",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "components/SleutelwoordSpoor.vue",
+        "citaat": "if (opvallen.value) return 'Twee keer E, maar twee verschillende letters. Tellen helpt nu niet meer.'",
+        "uitleg": "The captions are hard-coded for GEEN + BED, but verkennen.json lets students choose D, A, AB or HERFST and the texts HEEL or EENEEN. With D, GEEN becomes JHHQ, so both E's become H, yet the animation says they become two different letters and counting no longer helps. With A, nothing changes at all. This contradicts the explorer answer 'Beide E's worden H: JHHQ'. Clicks 0 and 1 also always say 'Het sleutelwoord is BED' and list only B, D and E.",
+        "voorstel": "Build the captions from the props: show the chosen sleutelwoord and its numbers, and compare the actual output letters at the E positions (e.g. 'De E's worden allemaal H: tellen werkt nog' when they are equal)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "verkennen.json passes the chosen text and key to the component, but the captions stay hard-coded for BED. Running the cipher shows GEEN with D gives JHHQ (both E's become H) and with A stays GEEN, while the last caption still says the two E's differ and counting no longer helps. With EENEEN it also says 'Twee keer E' although there are four.",
+        "voorstel": "In SleutelwoordSpoor.vue:\nconst cijfers = computed(() => [...new Set(props.sleutelwoord)].map((k) => `${k} is ${ALFABET.indexOf(k)}`).join(', '))\nconst opvalUit = computed(() => new Set(kolommen.value.filter((c) => c.l === props.opval).map((c) => c.uit)))\nen in gedachte:\nif (klik.value === 0) return `Het sleutelwoord is ${props.sleutelwoord}. Elke letter ervan zegt hoeveel plekken je schuift.`\nif (klik.value === 1) return `Het sleutelwoord staat onder de tekst en herhaalt zich als dat nodig is. ${cijfers.value}.`\nif (opvallen.value) return opvalUit.value.size > 1 ? `Dezelfde letter ${props.opval}, maar verschillende uitkomsten. Gewoon tellen verraadt de ${props.opval} nu niet meer.` : `Elke ${props.opval} wordt hier ${[...opvalUit.value][0]}: tellen werkt nog.`",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Schuiven van `RHOLF` naar `BLIJF`: R min B is 16",
+        "uitleg": "The shifts that turn RHOLF into BLIJF (forward, as the alphabet strip defines shifting) are B−R, L−H, I−O, J−L, F−F = 10, 4, 20, 24, 0. The key's 16, 22, 6, 2, 0 are the shifts from BLIJF to RHOLF. A student who follows the worksheet question 'Welke schuiven maken van RHOLF het woord BLIJF?' literally would be marked wrong.",
+        "voorstel": "Werkblad 5a.1: 'Met welke schuiven wordt `BLIJF` versleuteld tot `RHOLF`?' Antwoorden: 'Schuiven van `BLIJF` naar `RHOLF`: R min B is 16, ... Dus 16, 22, 6, 2 en 0.'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Computed forward shifts from RHOLF to BLIJF are 10, 4, 20, 24, 0; the answer's 16, 22, 6, 2, 0 are the shifts from BLIJF to RHOLF (the key, or shifting RHOLF back). The key values are right for the intended idea, but the answer says 'Schuiven van RHOLF naar BLIJF' and a student who shifts forward, as the alphabet strip describes, gets the other numbers.",
+        "voorstel": "Werkblad 5a.1: 'Met welke schuiven wordt `BLIJF` versleuteld tot `RHOLF`?' Antwoorden 5a.1: '(T2) Schuiven van `BLIJF` naar `RHOLF`: R min B is 16, H min L is 22 (want 7 min 11 is min 4, plus 26), O min I is 6, L min J is 2, F min F is 0. Dus 16, 22, 6, 2 en 0.'",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "CONTROLE 2b, doel 1, mondeling op het wisbordje: \"BED versleutelt elke E van GEEN anders. Is dat een vaste vervanging? Ja of nee.\"",
+        "uitleg": "This check is on slide 10 (0:17), but the sleutelwoord and BED are first explained on slide 11 (0:18). Students have only seen BED named in the learning goals, so they can't yet know what it does to GEEN. The fallback (slide 9) doesn't show BED either. The lesson plan lists it as moment 2b on slide 10 too.",
+        "voorstel": "Move check 2b to slide 13 (after the BED demonstration), in both the speaker notes and the lesson plan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Check 2b is on slide 10 (0:17), but the keyword and what BED does are first explained on slide 11 (0:18). Before that, BED is only named in the learning goals on slide 8, and the fallback slide 9 does not show it either.",
+        "voorstel": "Verplaats 2b naar slide 13 (na de demonstratie van BED), in de notities en in de tabel van het lesplan: 'BED versleutelt de twee E's van GEEN verschillend. Is dat een vaste vervanging? (ja of nee)' Goed: nee. Als het tegenvalt: 'Bij een vaste vervanging wordt elke letter altijd dezelfde andere letter; terug naar slide 11.'",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**d.** Welk risico uit de risicoanalyse van de zwemclub dekt versleuteling?",
+        "uitleg": "Exercise 4 is about a 'schoolclub', and no swimming club or risk analysis appears anywhere in this lesson's materials. Students can't answer this without remembering N1.5, although the lesson plan says 'Is N1.5 niet gedaan, dan werkt de les ook'. Havo students do this exercise in class.",
+        "voorstel": "Welk risico dekt versleuteling van de chat van het bestuur?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Exercise 4 is about a school club's chat, and no swimming club or risk analysis appears anywhere in this lesson's materials. The lesson plan says the lesson also works without N1.5, yet 4d depends on remembering that case.",
+        "voorstel": "**d.** Tegen welk risico helpt het versleutelen van de chat van het bestuur?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| 4b | 15 | De sleutel is HERFST. Is dat een patroon in de versleutelde tekst? (ja of nee) | Nee,",
+        "uitleg": "It is unclear what 'dat' refers to. A student can reasonably answer 'ja' because the repeating key HERFST does leave a pattern in the ciphertext (every 6th letter has the same shift, as slide 12 and exercise 5c/5d say). That sound reasoning would be marked wrong. The same question is in the slide 15 notes.",
+        "voorstel": "Een kraker telt hoe vaak elke letter in de versleutelde tekst voorkomt. Is dat hetzelfde als de sleutel weten? (ja of nee) Goed: nee. (Also change it in slides.md.)"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "'Is dat een patroon' is meant to ask whether the key itself is the pattern, but it can easily be read as whether key HERFST leaves a pattern in the ciphertext. Slide 12 and exercise 5c/5d teach that a repeating keyword does, so a well-reasoned 'ja' would be marked wrong.",
+        "voorstel": "'De sleutel is HERFST. Wat bedoelen we met het patroon: A het woord HERFST zelf, of B wat in de versleutelde tekst nog verraadt hoe vaak een letter voorkomt?' Goed: B. Pas dit aan in slides.md (notities slide 15) en lesplan.md (4b en 'Wat de foute antwoorden betekenen').",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "components/Kraken.vue",
+        "citaat": "'Dubbele X: AXXM en FXXA. N_ _R en G_ _N: dubbele A. Probeer X = A.',",
+        "uitleg": "At this click only E, N and A are revealed, so the screen shows 'NAAM' and 'FAAN' (M and F are still cipher letters). The caption writes N_ _R and G_ _N as if R and G were already known. It skips the guess M = R and F = G, and students may read NAAM on screen and be confused.",
+        "voorstel": "Dubbele X: AXXM en FXXA. Met X = A past het bij NAAR en GAAN (dan is M = R en F = G). Probeer X = A."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running the reveal steps shows that at this click only E, N and A are decoded, so the screen reads NAAM and FAAN. The caption writes N_ _R and G_ _N without saying that R and G are guesses for the cipher letters M and F.",
+        "voorstel": "'Dubbele X: AXXM en FXXA. Is X = A, dan passen NAAR en GAAN (M is dan R en F is G). Probeer X = A.'",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Die is weg. De balken zijn bijna even hoog, hoogstens 32.",
+        "uitleg": "The HERFST data in Balken.vue ranges from 8 (D, N, Q) to 32 (L), a factor of four, so the bars are visibly not nearly equal. The speaker note on slide 12 makes the same claim ('de balken zijn bijna gelijk').",
+        "voorstel": "Die is weg. De balken liggen veel dichter bij elkaar, tussen 8 en 32. (Also adjust the slide 12 note.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "in de les (tot de eerste regel)",
+        "uitleg": "The message in exercise 2d is printed on a single line (`WIUUI OIIWO MHUED OMHNE QE`), so the teacher can't tell how far vwo students are supposed to decrypt in their 2 minutes.",
+        "voorstel": "in de les (alleen de eerste twee groepjes)"
+      },
+      "tweede": null
+    }
+  ]
+}

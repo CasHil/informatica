@@ -1,0 +1,67 @@
+{
+  "les": "H3.1",
+  "map": "lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "# Elk feit is een pijl tussen twee dingen",
+        "uitleg": "The lesson later says a waarde is not a thing: slide 11 asks \"Welk deel is een waarde, geen ding?\", and lesplan.md defines waarde as \"Een eindpunt van een pijl dat geen ding is\". In `ex:leerling12 ex:naam \"Sam\" .` the arrow therefore does not connect two things. Students who learn this heading as a rule have to unlearn it on slide 10. The same sentence is in the notes of slide 5 and in the lesplan table (step 0).",
+        "voorstel": "Elk feit is een pijl van een ding naar een ding of een waarde. Voor de kop kan ook: \"Elk feit is een pijl met een naam\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The slide 8 heading (repeated in the slide 5 notes and in step 0 of the lesplan table) says every arrow joins two things, but lesplan.md defines a waarde as an arrow end point that is not a thing, and ex:leerling12 ex:naam \"Sam\" is such a fact. The slide 8 drawing shows only things, but nothing nearby limits the rule to that drawing. Using \"knopen\" (known from B1.9) fixes it without introducing \"waarde\" before slide 10.",
+        "voorstel": "Dia 8, kop: \"Elk feit is een pijl tussen twee knopen\". Notities dia 5: \"(1) elk feit is een pijl tussen twee knopen\". Lesplan, stap 0: \"Een feit is een pijl tussen twee knopen; een naam is niet genoeg om bronnen te koppelen\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Het ding aan het eind van het feit. In Sam woont in Utrecht is Utrecht het object.\"",
+        "uitleg": "An object need not be a thing: it can be a value, as in `ex:leerling12 ex:naam \"Sam\" .`. The same file says under dia 10 \"Een waarde is geen ding met een adres\". This definition would teach that an object is always a thing.",
+        "voorstel": "Wat aan het eind van het feit staat: een ding of een waarde (een tekst of getal). In Sam woont in Utrecht is Utrecht het object."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "verkennen.json defines the object as \"het ding\" at the end of a fact, while the lesson itself uses values such as \"Sam\" as objects and says a value is not a thing. RDF 1.1 also allows the object to be a literal, not only a resource identified by an IRI or blank node.",
+        "voorstel": "Wat aan het eind van het feit staat: een ding of een waarde (een tekst of getal). In Sam woont in Utrecht is Utrecht het object.",
+        "bron": "https://www.w3.org/TR/rdf11-concepts/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 5, 5 minuten.**",
+        "uitleg": "The speaker notes of slide 5 say \"ONTDEKKEN (0:10 tot 0:13)\", which is 3 minutes, not 5. The notes give slide 4 the block 0:04 to 0:10, while the lesplan gives slide 4 only \"3 minuten tekenen\".",
+        "voorstel": "Make the times match, for example by writing in the lesplan \"Slide 4, 6 minuten (waarvan 3 tekenen)\" and \"Slide 5, 3 minuten\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij Utrecht is de koppeling wel veilig (dezelfde stad).",
+        "uitleg": "The notes of slide 5 say \"Bij Utrecht klopt dat waarschijnlijk\", and the lesplan also says \"waarschijnlijk\". The lesson's point is that an equal name is no proof, and answer 5c warns about places sharing a name. A student who writes that Utrecht is not certain either could be marked wrong.",
+        "voorstel": "Bij Utrecht klopt de koppeling waarschijnlijk (vermoedelijk dezelfde stad), maar ook daar is de naam alleen geen bewijs."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "les": "M2.5",
+  "map": "lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| De toestand opslaan in een lokale variabele die elke ronde `\"uit\"` wordt | de verwarming schakelt elke ronde |",
+        "uitleg": "The symptom is wrong. If `toestand = \"uit\"` is inside the loop, every round with graden < 19,5 gives \"aan\" and every other round stays \"uit\". At a steady 19,0 the heating stays on, and at a steady 20,0 it stays off. It does not switch every round. It behaves like a single threshold at ONDER, without memory.",
+        "voorstel": "| De toestand elke ronde weer op `\"uit\"` zetten | de marge werkt niet: de verwarming is alleen aan onder ONDER en schakelt veel vaker (K2 fout) | `toestand = \"uit\"` vóór de lus, niet erin |"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I simulated the kamer code with `toestand = \"uit\"` reset every round: at a steady 19,0 the heating stays on and at a steady 20,0 it stays off, with 0 switches in 20 rounds. It does not switch every round; it behaves as a single threshold at ONDER without memory.",
+        "voorstel": "| De toestand elke ronde weer op `\"uit\"` zetten (in de lus) | de marge werkt niet: de verwarming is alleen aan onder `ONDER`, dus hij schakelt veel vaker | `toestand = \"uit\"` vóór de lus, niet erin |",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "- De sensorfout als laatste voorwaarde: \"Welke tak krijgt een sensor die 0 geeft?\" Dat kost 150 s verwarming.",
+        "uitleg": "150 s is the K3 result for having no `fout` branch at all, not for putting it last. With `graden < 5` as the last elif and sensor 0, the states go uit → aan → fout → uit → aan, so the heating is on only about one round in three (about 50 s). If the test sits just before the `elif toestand == \"fout\"` line, it goes uit → aan → fout and stays in fout, so the heating is on for only one round.",
+        "voorstel": "- De sensorfout als laatste voorwaarde: \"Welke tak krijgt een sensor die 0 geeft?\" Eerst wordt dat `uit` naar `aan`: de verwarming gaat aan terwijl de sensor kapot is."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "With sensor value 0 and the fault test as the last `elif`, the simulation cycles aan, fout, uit, so the heating is on for 50 of 150 rounds (about 50 s). With the test just before the recovery branch it is on for at most one round; 150 s only occurs with no fault branch at all.",
+        "voorstel": "- De sensorfout als laatste voorwaarde: \"Welke tak krijgt een sensor die 0 geeft?\" Dan ziet het programma eerst een te lage temperatuur en gaat de verwarming toch aan, terwijl de sensor kapot is.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie B kiest, rekent niet of vergelijkt 2500 met 3000 zonder start af te trekken.",
+        "uitleg": "Comparing 2500 with 3000 without subtracting start gives 2500 >= 3000 = False, so the state stays \"open\", which is the correct answer C. This mistake cannot lead to B, and the question does not detect it. The same diagnosis is in lesplan.md (\"B: 2500 vergeleken met 3000 zonder `start` eraf te halen\") and in antwoorden.md (\"B: niet gerekend of start niet afgetrokken\").",
+        "voorstel": "Change the time in the question from 2500 to 3200 (3200 − 500 = 2700, so still \"open\"; forgetting start then gives \"alarm\"), and update the calculation in the notes, lesplan.md and antwoorden.md."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Forgetting to subtract `start` gives 2500 >= 3000, which is false, so the student still answers \"open\", the correct option. The diagnosis for B is therefore wrong and the question misses this mistake; with time 3000 the correct answer stays \"open\" (2500 < 3000), while forgetting `start` gives \"alarm\".",
+        "voorstel": "Slide 8, titel: \"De toestand is open, start is 500, de tijd is 3000\". Notitie: \"Goed is C: 3000 min 500 is 2500, minder dan 3000.\" en \"Wie B kiest, vergelijkt 3000 met 3000 zonder start af te trekken.\" lesplan.md, moment 1: \"tijd 3000\" en \"B: 3000 vergeleken met 3000 zonder `start` eraf te halen\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| 5 | ongeldig | `SCENARIO = 2` (de storing) | | | | |",
+        "uitleg": "For the slagboom, scenario 2 is not a fault. sjabloon_slagboom.py says \"2: twee auto's vlak na elkaar\", and antwoorden.md says the same. Slagboom pairs would label a valid situation as \"ongeldig\", and they get no other idea for the required invalid test.",
+        "voorstel": "| 5 | ongeldig (kamer, plantenbak) | `SCENARIO = 2` (de storing; bij de slagboom zijn dit twee auto's vlak na elkaar, geen ongeldig geval) | | | | | Also name a concrete invalid test for the slagboom."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet labels row 5 `SCENARIO = 2` as \"ongeldig (de storing)\", but sjabloon_slagboom.py and antwoorden.md say that for the slagboom this is two cars close together. That is a valid situation, and the worksheet gives slagboom pairs no other invalid test.",
+        "voorstel": "| 5 | ongeldig | kamer en plantenbak: `SCENARIO = 2` (de storing). Slagboom: kabel los, zet tijdelijk `auto = 0` in de lus | | | | |\n\nZet daaronder: \"Slagboom: draai ook `SCENARIO = 2` (twee auto's vlak na elkaar). Dat is geen ongeldig geval.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Schrijf één test op: invoer, verwachting, uitkomst",
+        "uitleg": "The slide does not ask for the kind of test. lesplan.md asks for \"soort, wat je kiest, verwachting en uitkomst\", and antwoorden.md counts an answer \"zonder soort\" as a common wrong answer. A student who does exactly what the slide says would be marked wrong.",
+        "voorstel": "2. Schrijf één test op: soort, invoer, verwachting, uitkomst"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide asks only for \"invoer, verwachting, uitkomst\". lesplan.md also asks for the kind of test, and antwoorden.md counts an answer without the kind as a common mistake.",
+        "voorstel": "2. Schrijf één test op: soort, invoer, verwachting, uitkomst",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| `RONDE` | | de grootste ronde, M2.4 stap 2c |",
+        "uitleg": "The worksheet tells students to program the largest allowed round time. antwoorden.md says that limit is \"een bovengrens, niet de beste keuze\" and that a good round is much smaller; the solutions use 1000. It also makes test 1 (own RONDE) identical to the suggested edge case \"zet `RONDE` op de grootste waarde uit M2.4\".",
+        "voorstel": "| `RONDE` | | kleiner dan de grootste ronde uit M2.4 stap 2c, zodat de eisen ruim gehaald worden (bijvoorbeeld 1000) |"
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The worksheet tells students to program the largest round from M2.4, while antwoorden.md calls that limit \"een bovengrens, niet de beste keuze\" and the solutions use 1000. It also makes test 1 (own `RONDE`) coincide with the suggested edge case using the largest value.",
+        "voorstel": "| `RONDE` | | kleiner dan de grootste ronde uit M2.4 stap 2c, zodat de eisen ruim gehaald worden (bijvoorbeeld 1000) |\n\nPas in de sjablonen het commentaar bij `RONDE` op dezelfde manier aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "{ code: 'sensor geeft 7', uit: 'open', bij: 'ongeldig: telt als open' },",
+        "uitleg": "The door sensor is read with `pin0.read_digital()` (slide 7), which can only return 0 or 1. A value of 7 cannot occur, so this test cannot be run and suggests a digital input can give other numbers. Slide 10 reuses it as an option.",
+        "voorstel": "{ code: 'kabel los: sensor geeft 0', uit: 'stil', bij: 'ongeldig: lijkt op een dichte deur' }, and change the option 'De sensor geeft 7' on slide 10 and the related note to match."
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The door sensor is read with `read_digital()`, which according to the MicroPython documentation returns only 1 or 0, so a value of 7 cannot occur. The same impossible example is used as an option on slide 10.",
+        "voorstel": "Slide 9: { code: 'kabel los: sensor 0', uit: 'stil', bij: 'ongeldig: lijkt op een dichte deur' }. Slide 10, optie: 'De kabel van de sensor zit los'. Pas in de notities van slide 9 en 10 \"een sensor die iets onmogelijks geeft\" en \"de waarde is niet toegestaan\" aan naar \"een storing: de kabel zit los\".",
+        "bron": "https://microbit-micropython.readthedocs.io/en/latest/pin.html",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Kamer: ronde 5000 of 6000 (K1 valt dan)",
+        "uitleg": "antwoorden.md gives K1 = 0,0 s (passed) at ronde 5000. K1 first fails at 6000 (2,8 s).",
+        "voorstel": "Kamer: ronde 5000 (de grens, K1 nog goed) of 6000 (K1 valt dan)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| 3 | rand | ronde 5000, de grens uit M2.4 | K3 goed, K1 net goed | K1 0,0; K2 15 | ja |",
+        "uitleg": "The prediction is about K3 and K1, but the outcome reports K1 and K2. K3 is only measured in the storing scenario, while this row is the practice run (K1 and K2).",
+        "voorstel": "| 3 | rand | ronde 5000, de grens uit M2.4 | K1 net goed, K2 goed | K1 0,0; K2 15 | ja |"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Scenario 1 en 2 zijn voor M2.6; in de les werken de leerlingen met scenario 0 en 2.",
+        "uitleg": "The sentence says scenario 2 is for M2.6 and also that students use it in this lesson. lesplan.md says only scenario 1 comes in M2.6. The worksheet does suggest SCENARIO = 1 to slagboom pairs as an optional edge case.",
+        "voorstel": "Scenario 1 is voor M2.6 (alleen bij de slagboom mag het nu al als randgeval); in de les werken de leerlingen met scenario 0 en 2."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Eén idee: elke eis krijgt een gewoon geval, een randgeval en een ongeldig geval (de storing)",
+        "uitleg": "This requires three tests per requirement (at least 9 for three requirements). The worksheet and antwoorden.md require at least six tests, at least one per requirement and each kind at least once. The same wording is in lesplan.md, stap 2.",
+        "voorstel": "Eén idee: elke eis krijgt minstens één test, en elke soort (gewoon geval, randgeval, ongeldig geval) komt minstens één keer voor"
+      },
+      "tweede": null
+    }
+  ]
+}

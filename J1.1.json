@@ -1,0 +1,78 @@
+{
+  "les": "J1.1",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.1-meer-dan-een-manier-van-denken",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "- Moment 2, A of C: een regel die een vakje een waarde geeft is een stap, dus hoe. B: `for` is een stap in een lus.",
+        "uitleg": "By this rule the correct answer D, `rij = sorted(prijzen)`, would also be 'hoe', because it gives a variable a value. It also contradicts the answer key (\"De toekenning bewaart alleen het antwoord\") and the lesson plan's moment 4, where judging by the `=` is treated as the mistake. A teacher who repeats this as feedback teaches that every assignment is 'hoe'.",
+        "voorstel": "Moment 2, A of C: hier bedenk jij zelf een stap (een teller klaarzetten of ophogen), dus hoe. Let niet op het `=`-teken: `rij = sorted(prijzen)` heeft dat ook en is toch wat."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The line in lesplan.md says any line that gives a variable a value is 'hoe', but the correct answer D, `rij = sorted(prijzen)`, also assigns a value. This contradicts antwoorden.md ('De toekenning bewaart alleen het antwoord') and the moment 4 feedback in the same lesson plan, which treats judging by the `=` as the mistake.",
+        "voorstel": "- Moment 2, A of C: hier bedenk jij zelf een stap (een teller klaarzetten of ophogen), dus hoe. Let niet op het `=`-teken: `rij = sorted(prijzen)` heeft dat ook en is toch wat. B: `for` is een stap in een lus.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "C (4): telt rondes in plaats van veranderingen.",
+        "uitleg": "The loop has 6 rounds, not 4, so counting rounds gives answer D (6). The value 4 is the number of rounds in which `laagste` does not change (14, 21, 17, 11); it changes only at 9 and 6. The speaker note on slide 10 in slides.md (\"telt de rondes met een vergelijking die iets deed\") is also wrong: that number is 2, the correct answer.",
+        "voorstel": "C (4): telt de rondes waarin `laagste` juist niet verandert (14, 21, 17 en 11). Pas ook de spreeknotitie bij slide 10 zo aan."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Hoeveel getallen staan er in <code>getallen</code>? Op twee manieren.",
+        "uitleg": "No list `getallen` is given, so the question 'how many numbers are in it?' cannot be answered as written. The slide also does not say that code is wanted, or which two ways. The lesson plan asks for code \"met een lus en zonder lus\".",
+        "voorstel": "3. Schrijf code die telt hoeveel getallen er in <code>getallen</code> staan: één keer met een lus en één keer zonder lus."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 17 gives no list `getallen` and does not ask for code, so students cannot tell that they must write a loop version and a `len` version. The intended task only appears in lesplan.md ('met een lus en zonder lus') and in the speaker notes' answer, not on the slide.",
+        "voorstel": "3. Schrijf Python-code die telt hoeveel getallen er in de lijst <code>getallen</code> staan: één keer met een lus en één keer zonder lus.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.",
+        "uitleg": "The same note then says the teacher models line 1, does lines 2 and 3 together with the class, and lets students do lines 4 and 5 alone (as in the lesson plan). That is impossible if students have already written all five letters first.",
+        "voorstel": "Remove the sentence about writing all five letters first, so the note follows the lesson plan: line 1 modelled, lines 2 and 3 together, lines 4 and 5 alone, one answer per click."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"Een stuk code dat opnieuw wordt uitgevoerd voor elk element van een lijst. Het regelnummer springt dan terug.\"",
+        "uitleg": "This defines every loop as iterating over the elements of a list. That is only one kind of `for` loop; the worksheet itself uses `while teller < 5:` (opdracht 1d), which does not go through a list.",
+        "voorstel": "Een stuk code dat meer dan één keer wordt uitgevoerd, bijvoorbeeld voor elk element van een lijst. Het regelnummer springt dan terug."
+      },
+      "tweede": null
+    }
+  ]
+}

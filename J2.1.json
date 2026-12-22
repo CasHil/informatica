@@ -1,0 +1,97 @@
+{
+  "les": "J2.1",
+  "map": "lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.1-welk-paradigma-past-bij-welk-probleem",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "| **Het helpt bij** | begrijpelijk, wijzigbaar of testbaar: ... |",
+        "uitleg": "Learning goal 2 (lesplan: \"onderbouwen met twee van de criteria\"; slide 6: \"twee criteria en een nadeel\") requires two criteria, shown by filling in the keuzekaart, and exit-ticket question 2 also asks for two. The keuzekaart asks for only one (\"of\"), the model card on slide 9 gives one (wijzigen), and slide 14 asks \"Welk criterium helpt?\". Students never practise giving two and are then marked on it.",
+        "voorstel": "Op het werkblad: \"twee van begrijpelijk, wijzigbaar en testbaar: ...\"; geef ook in de keuzekaart op slide 9, de vraag op slide 14 en de voorbeeldantwoorden twee criteria."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Learning goal 2, slide 6 and exit-ticket question 2 all require two criteria, and the lesson plan says students show this by filling in the keuzekaart. The werkblad card (\"of\"), the worked example on slide 9, the question on slide 14 and check 4 ask for or show only one, and nothing nearby tells students to give two.",
+        "voorstel": "Werkblad, keuzekaart: \"| **Het helpt bij** | twee van begrijpelijk, wijzigbaar en testbaar: ... |\". Slide 9, klik 3: \"**Het helpt bij** wijzigen (een dvd erbij is één klasse erbij) en begrijpen (de uitleenregels staan bij het boek).\" Slide 14, vraag 2: \"Welke twee criteria helpen?\" Geef ook in de voorbeeldantwoorden van opdracht 2 en 3 steeds twee criteria, in plaats van het tweede als \"Ook goed\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| **Het kost** | Een nieuwe controle (bijvoorbeeld ook voor klassen) vraagt een nieuwe functie, maar de bestaande veranderen niet.",
+        "uitleg": "This is listed as the drawback in the model answer for 3a, but it is an advantage: a new requirement is one new function and existing code stays unchanged. That is exactly the lesson's criterion 'wijzigbaar' (slide 9: \"een dvd erbij is één klasse erbij\"). A teacher following the key would accept an advantage as a drawback.",
+        "voorstel": "| **Het kost** | Wie `filter` niet kent, leest het moeilijker. |"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "The first sentence under \"Het kost\" in 3a mostly describes an advantage (wijzigbaar: add one function and leave the rest unchanged). The same cell does go on to give a real drawback (\"Nadeel: wie geen `filter` kent, vindt het lastig\"), which the first reader's quote left out, so only the first sentence needs to go.",
+        "voorstel": "| **Het kost** | Wie `filter` niet kent, leest het moeilijker |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "en een echt nadeel (meer regels vooraf, of je test één klasse tegelijk)",
+        "uitleg": "Testing one class at a time is an advantage, not a drawback: it is the criterion 'Testbaar: test je een deel los?', and the note on controle 2 calls separate testing a \"voordeel\". The answer key words it differently (\"je test een klasse in één keer\"). A teacher could accept an advantage as the required drawback on the exit ticket.",
+        "voorstel": "en een echt nadeel (meer regels vooraf, of weinig voordeel bij zestig rekeningen zonder nieuwe soorten)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The slide 16 note offers \"je test één klasse tegelijk\" as an example of a real drawback, but it reads as the advantage of testing a part separately, which is the lesson's criterion \"Testbaar\". The answer key's \"je test een klasse in één keer\" is also unclear as a drawback, so a teacher could mark an advantage as correct.",
+        "voorstel": "Slides.md: \"en een echt nadeel (meer regels vooraf, of weinig voordeel bij zestig rekeningen zonder nieuwe soorten)\". Antwoorden.md, exit-ticket vraag 2: \"en een echt nadeel (meer regels vooraf; weinig voordeel bij zestig rekeningen zonder nieuwe soorten)\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Vooruitblik: volgende les bouw je zelf een programma in een nieuw paradigma, met de uitvoer als vangnet.",
+        "uitleg": "Slide 3 and its note say J2.2 is converting a program (\"een programma omzetten\") and J2.3 is building your own. The lesson plan's preview also says \"volgende les zet je een programma om naar een ander paradigma\".",
+        "voorstel": "Vooruitblik: volgende les zet je een programma om naar een ander paradigma, met de uitvoer als vangnet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Zwak argument | zwak argument | Een reden die het probleem niet noemt | \"Het is nieuwer\" | \"Een nieuwe eis past op één plek\" |",
+        "uitleg": "By this definition (also on the worksheet: \"Een zwak argument noemt het probleem niet\") the non-example \"Een nieuwe eis past op één plek\" is weak too, since it names no problem. The same holds for options A, B and C on slide 13, so a student could defensibly say all four are weak.",
+        "voorstel": "Definieer als: \"Een reden die niets zegt over wat de oplossing bij dit probleem oplevert\", en gebruik die formulering ook bij opdracht 5 op het werkblad."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Goed: functioneel (de gegevens gaan door filter en map en een gemiddelde).",
+        "uitleg": "Opdracht 2 has no filtering step: the sensor app only converts Fahrenheit to Celsius and averages per day. The answer key correctly says \"(omrekenen, middelen)\".",
+        "voorstel": "Goed: functioneel (de gegevens gaan door map en een gemiddelde)."
+      },
+      "tweede": null
+    }
+  ]
+}

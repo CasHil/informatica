@@ -1,0 +1,200 @@
+{
+  "les": "K4.2",
+  "map": "lessen/K-computerarchitectuur/K4-processoren/K4.2-eindopdracht-schakeling-of-machinetaal",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "in een apparaat met weinig geheugen kies je versie 2, in een apparaat waar snelheid telt versie 1.",
+        "uitleg": "On this machine, instructions and data share one memory (machine.py: \"Opdrachten en getallen staan samen in het geheugen\"). B2 version 1 uses 13 instruction cells + 6 data cells = 19 cells. Version 2 uses 17 + 5 = 22 cells. So version 2 needs more memory, not less, and version 1 is both faster and smaller overall. The key would teach that only data cells count as memory.",
+        "voorstel": "Conclusie: versie 2 gebruikt een datacel minder, maar vier instructies meer. Programma en gegevens delen het geheugen, dus in totaal kost versie 1 19 cellen en versie 2 22 cellen. Versie 1 is dus sneller én zuiniger met geheugen; versie 2 is alleen beter als er geen vrije datacel is maar wel ruimte voor het programma."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran both B2 programs and both reverse the cells: version 1 takes 13 instructions + 6 data cells = 19, version 2 takes 17 + 5 = 22. machine.py stores program and data in the same memory, so version 1 is both faster and smaller, and the advice to pick version 2 when memory is scarce is wrong.",
+        "voorstel": "Conclusie: versie 2 gebruikt een gegevenscel minder, maar vier instructies meer. Programma en gegevens delen het geheugen, dus in totaal gebruikt versie 1 19 cellen en versie 2 22 cellen. Versie 1 is hier dus sneller en zuiniger met geheugen; versie 2 is alleen nuttig als er geen extra gegevenscel beschikbaar is, maar wel ruimte voor een langer programma.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Bij B2 en B3 toon je niets maar kijk je in `m.cellen[20:25]`",
+        "uitleg": "This is wrong for B3. Its result is one total in cell 22, and the model programs end with TOON 22. A B3 student who checks `m.cellen[20:25] == [5, 4, 3, 2, 1]` gets FOUT for a correct program. It also conflicts with \"Je programma toont de uitkomst met `TOON`\" higher up in the same section.",
+        "voorstel": "Bij B2 toon je niets (dit is de uitzondering op TOON), maar kijk je in de cellen: controleer `m.cellen[20:25] == [5, 4, 3, 2, 1]`. Bij B3 toon je cel 22 met TOON en gebruik je het sjabloon zoals het is."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "B3 puts one total in cell 22 and the model program shows it with TOON 22. Running that program with 2 min 5 s gives output 125 and cells 20–24 = [2, 5, 125, 60, 8], so the suggested check against [5, 4, 3, 2, 1] reports FOUT for a correct program.",
+        "voorstel": "Bij B2 toon je niets, maar kijk je in de cellen: vervang de controle door `m.cellen[20:25] == [5, 4, 3, 2, 1]`. Bij B3 toon je het totaal met `TOON 22` en controleer je `m.uitvoer`, zoals in het sjabloon.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "wat een leerling van een AI-hulp overneemt, staat in het logboek met de vraag erbij.",
+        "uitleg": "The key implies students may copy from an AI tool if they log it. The worksheet says \"Code, schema's en tekst van iemand anders of van een AI-hulp neem je niet over\", and the slide 8 notes say the same. The teacher could accept work that the students were told is forbidden.",
+        "voorstel": "Of AI-hulp om iets te begrijpen is toegestaan, bepaalt de docent; code, schema's en tekst van een AI-hulp neemt een leerling niet over. Gebruikte hulp staat in het logboek met de vraag erbij."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The answer key implies that copying from an AI tool is fine if it is logged, while worksheet rule 2 says code, diagrams and text from an AI tool may not be taken over. The only exception there is a short found fragment of at most five lines with its source, which the corrected text should keep consistent.",
+        "voorstel": "Of AI-hulp om iets te begrijpen is toegestaan, bepaalt de docent. Code, schema's en tekst van iemand anders of van een AI-hulp neemt een leerling niet over; een kort gevonden stukje (hoogstens vijf regels) mag alleen met de bron in het logboek.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Regel 7 (vwo): in een server zou ik bij gelijke poorten kiezen op diepte",
+        "uitleg": "This \"Sterk (niveau 3)\" example does not name a case where the other version is better. The two A1 versions have unequal gate counts (5 and 4) and equal depth (3 and 3), so choosing by depth at equal gate count never favours version 1. It therefore misses the level 3 requirement for parts 5 and 6, although \"Waarom sterk\" claims it has one. A1 is also havo-only, so a vwo line 7 does not fit this example.",
+        "voorstel": "Base the strong example on a vwo assignment with a real trade-off (for example B1 or B3 with an extra instruction, naming a device where the other version wins with a reason), or remove line 7 and the claim about \"een situatie waar het anders uitvalt\"."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The A1 versions have 5 and 4 gates and both have depth 3, so \"bij gelijke poorten kiezen op diepte\" never favours version 1. The example therefore does not meet level 3 for parts 5 and 6, although \"Waarom sterk\" says it names a case where the choice differs; line 7 is also vwo-only while A1 is havo-only.",
+        "voorstel": "Vervang het sterke voorbeeld door een voorbeeld bij B3 (vwo), met deze kern: \"Regel 3: versie 1 heeft 17 instructies en 5 cellen; versie 2 (met MAAL) heeft 6 instructies en 4 cellen. Regel 4 en 5: als MAAL minder dan 12 slagen kost, kies ik voor een telefoon versie 2, omdat die minder slagen en dus minder energie kost. Regel 7: voor een microcontroller, waar de prijs het zwaarst telt, kies ik versie 1, omdat een vermenigvuldiger de chip groter en duurder maakt.\" Pas ook de regels 1, 2 en 6 en het kopje \"Voor A1\" aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Bij B3 is versie 2 altijd de versie met een nieuwe instructie",
+        "uitleg": "B3 is vwo-only, and vwo must add \"een derde versie\" with a new instruction (rubric part 5: \"Vwo: ook de derde versie\"). If version 2 is already the new-instruction version, students can't tell whether a third version is still required, or what it should be. The model answer for B3 has only two versions.",
+        "voorstel": "Bij B3 is versie 2 de versie met een nieuwe instructie; die telt meteen als vwo-uitbreiding, je hoeft geen derde versie te maken. (Pas dit ook aan in het beoordelingsmodel.)"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet asks vwo students for a third version with a new instruction, then says that for B3 version 2 is always the new-instruction version. B3 is vwo-only and its model answer has just two versions, so students cannot tell whether a third one is required.",
+        "voorstel": "Bij B3 is versie 2 de versie met een nieuwe instructie (bijvoorbeeld `MAAL n`: A wordt A × cel n, met opcode 10). Die telt meteen als vwo-uitbreiding: je hoeft geen derde versie te maken. (Vermeld deze uitzondering ook bij onderdeel 5 van het beoordelingsmodel.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "return OR(OR(AND(a, b), AND(b, c)), AND(a, c))",
+        "uitleg": "The Python template on the graded assignment already contains the complete truth table and version 1 for A1. The B1 template likewise contains the complete 12-instruction version 1 and three test values with outcomes. A student who picks A1 or B1 gets much of the graded work (including 'Het ontwerp werkt', 25 points) handed out, while rule 2 says not to take over others' code.",
+        "voorstel": "Use examples in both templates that are not among the assignments (for example a two-input circuit and a program that computes 3 × x + 2)."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The A template contains the full A1 truth table and a working version 1, and the B template contains the full 12-instruction B1 version 1 with three of the four required tests, so A1 and B1 students get much of the graded work for free. Slides 10 and 11 also use A1 and B1 as worked examples, so changing the templates alone only partly solves this.",
+        "voorstel": "Gebruik in beide sjablonen een voorbeeld dat geen keuzeopdracht is, bijvoorbeeld de schakeling (A AND B) OR NOT C voor kant A en een programma voor 3 × x + 2 voor kant B. Overweeg ook de voorbeelden op dia 10 en 11 te vervangen, of A1 en B1 niet meer als keuzeopdracht aan te bieden.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "<Keuze :opties=\"['Het plan', 'Het ontwerp werkt', 'De verantwoording', 'Het gesprek']\" :goed=\"1\" />",
+        "uitleg": "The verantwoording is graded under parts 5 (15 points) and 6 (10 points), 25 points in total. That equals 'Het ontwerp werkt' (25). A student who picks C for this reason is right but is marked wrong. The speaker note itself names the 15 + 10 split.",
+        "voorstel": "Vervang de optie 'De verantwoording' door 'De tests' (15 punten) en pas de docentnotitie en het lesplan daarop aan."
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "afgewezen",
+        "ernst": 1,
+        "uitleg": "The question asks which onderdeel weighs most, and \"verantwoording\" is not one of the seven onderdelen on slide 8 or the worksheet. It is a deliberate distractor, explained in the speaker note and lesson plan, and part 5 also grades the comparison table, so it is not simply a 25-point item.",
+        "voorstel": "",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "5. een tabel met het aantal poorten en de diepte van elke versie;",
+        "uitleg": "The hand-in list for side A omits the explanation of one test with the value on each wire. That is graded (part 4, 10 points) and appears in the checklist (\"Een uitleg van één test: de waarde per draad, of een spoortabel\"). The side B list does include its spoortabel. Students following list A would lose those points.",
+        "voorstel": "Voeg aan de lijst van kant A toe: \"een uitleg van één test: de ingangen gevolgd met de waarde op elke draad;\""
+      },
+      "tweede": {
+        "nummer": 8,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The side A hand-in list has six items and none is the explanation of one test with the value on each wire, which part 4 grades for 10 points. The side B list includes its spoortabel; only the general checklist further down mentions the wire values.",
+        "voorstel": "Voeg toe aan de lijst van kant A, vóór de verantwoording: \"een uitleg van één test: één combinatie van ingangen gevolgd met de waarde op elke draad;\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Klopt de uitleg bij de tweede versie, dan geeft die de doorslag als het gemiddelde op een half uitkomt.",
+        "uitleg": "The previous sentence says the average of the two questions is rounded down, so 2.5 becomes 2. This sentence says the second-version question can decide a half, which could give 3. Separately, the AI section says anyone who cannot explain one gate or instruction gets level 0, but averaging levels 2 and 0 gives 1.",
+        "voorstel": "Het niveau van onderdeel 7 is het gemiddelde van de twee vragen. Komt dat op een half uit, dan geldt het niveau van de vraag over de tweede versie. Niveau 0 geldt alleen als de leerling geen van beide aangewezen onderdelen kan uitleggen."
+      },
+      "tweede": {
+        "nummer": 9,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The rule rounds the average down, then adds an unclear exception for halves without saying which level then applies, and nothing guarantees that one of the two questions is about version 2. The AI section also gives level 0 for failing to explain one gate or instruction, whereas averaging levels 2 and 0 gives 1.",
+        "voorstel": "Het niveau van onderdeel 7 is het gemiddelde van de twee vragen, waarvan er één over de tweede versie gaat. Komt het gemiddelde op een half uit, dan geldt het niveau van de vraag over de tweede versie. En bij Eigen werk: \"wie geen van beide aangewezen poorten of instructies kan uitleggen, krijgt voor onderdeel 7 niveau 0\". (Pas de regel over het gemiddelde ook aan in het lesplan.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Test: 1 min 0 s geeft 60; 0 min 59 s geeft 59; 2 min 5 s geeft 125; 3 min 30 s geeft 210.",
+        "uitleg": "B3 is vwo-only, and vwo requires five test values with two edge cases, but this model answer gives only four. The planblad, checklist and rubric part 3 also say only \"minstens vier testwaarden met een randgeval\".",
+        "voorstel": "Voeg een vijfde test toe, bijvoorbeeld 0 min 0 s geeft 0, en vermeld bij planblad, checklist en onderdeel 3: \"vwo: vijf testwaarden met twee randgevallen\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "versie 3 is sneller als 7 + 2m < 12, dus m < 2,5, bij m is 2 of 1.",
+        "uitleg": "This compares only with version 1 (12 cycles). Against version 2 (10 cycles), version 3 is faster only if 7 + 2m < 10, so only for m = 1. At m = 2 it takes 11 cycles and is slower than version 2. A student who concludes that is right.",
+        "voorstel": "Versie 3 is sneller dan versie 1 als m 1 of 2 is (7 + 2m < 12), maar alleen sneller dan versie 2 als m 1 is (7 + 2m < 10)."
+      },
+      "tweede": null
+    }
+  ]
+}

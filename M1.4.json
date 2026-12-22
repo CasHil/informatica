@@ -1,0 +1,97 @@
+{
+  "les": "M1.4",
+  "map": "lessen/M-physical-computing/M1-sensoren-actuatoren/M1.4-meten-is-niet-weten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fouten: 4 (207 min de eerste meting), 204 (het gemiddelde) of \"de sensor is stuk\".",
+        "uitleg": "In the exit-ticket row (201, 205, 203, 207) the first measurement is 201, which is also the smallest. So 207 minus the first measurement is 6, the correct answer, not 4. The explanation seems to come from control question 1, where the first value was 203.",
+        "voorstel": "Veelgemaakte fouten: 4 (207 min 203, niet de kleinste meting), 204 (het gemiddelde) of \"de sensor is stuk\"."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running the row 201, 205, 203, 207 shows that the first measurement is also the smallest, so 207 minus the first gives 6, the correct answer. A wrong answer of 4 comes from 207 − 203 (or 205 − 201), so the key's explanation of this mistake is wrong.",
+        "voorstel": "Veelgemaakte fouten: 4 (niet de kleinste meting gebruikt: 207 min 203), 204 (het gemiddelde) of \"de sensor is stuk\".",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "dus bijna alle temperaturen komen te laag uit (alleen bij het tweede ijkpunt klopt het nog)",
+        "uitleg": "If RUW_0 is too high, only temperatures below the second calibration point come out too low. Above it they come out too high. Example with RUW_0 = 150 instead of 140: ruw 300 (true value 50 degrees) gives (300 − 150) × 40 / 118 = 50,8. A student who answers this correctly could be marked wrong.",
+        "voorstel": "Dan komen alle temperaturen onder het tweede ijkpunt te laag uit (het meest bij 0 graden), bij het tweede ijkpunt klopt het nog, en daarboven komen ze iets te hoog uit. Dat is een afwijking, geen ruis: middelen helpt niet."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "With RUW_0 = 150 instead of 140, ruw 172 gives 7.46 instead of 10, ruw 268 still gives 40, but ruw 300 gives 50.85 instead of 50. So temperatures below the second calibration point come out too low and those above it too high, contrary to \"bijna alle temperaturen komen te laag uit\".",
+        "voorstel": "**d.** (I) Dan komen alle temperaturen onder het tweede ijkpunt (40 graden) te laag uit, het meest bij lage temperaturen. Bij het tweede ijkpunt klopt het nog, en daarboven komen ze iets te hoog uit. Dat is een afwijking, geen ruis: middelen helpt niet. Daarom neem je als ijkpunt het gemiddelde van veel metingen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "2. Je meet 8 keer, met 10 ms ertussen. Hoe lang duurt dat, en wat win je?",
+        "uitleg": "With 10 ms between 8 measurements there are only 7 gaps, so a student can reasonably answer 70 ms. The key expects 80 ms (8 × 10), which assumes a sleep(10) after every measurement. The same wording is in lesplan.md.",
+        "voorstel": "2. Je meet 8 keer, met na elke meting sleep(10). Hoe lang duurt dat, en wat win je?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Read literally, 8 measurements with 10 ms between them have 7 gaps (70 ms), while the key expects 80 ms, which assumes a sleep(10) after every measurement as in the lesson's code. The same wording is in the exit ticket in lesplan.md, so a careful student could answer 70 ms.",
+        "voorstel": "2. Je meet 8 keer, met na elke meting `sleep(10)`. Hoe lang duurt dat, en wat win je?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Eerste vier metingen van de vorige slide: 204, 207, 202, 205.",
+        "uitleg": "The previous slide (9, Middelen) starts with 202, 203, 203, 203. The values 204, 207, 202, 205 are from slide 4, as lesplan.md says: \"dezelfde als op slide 4 (204, 207, 202, 205)\".",
+        "voorstel": "Eerste vier metingen van slide 4: 204, 207, 202, 205."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Een sensor geeft het ware getal | A of D bij slide 3 |",
+        "uitleg": "Option D on slide 3 is \"Tien volkomen willekeurige getallen\". A student who picks it does not believe the sensor gives the true value; that is the opposite idea. Only A shows this misconception.",
+        "voorstel": "| Een sensor geeft het ware getal | A bij slide 3 |"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Niet bij iets snels, zoals een robot die niet mag omvallen of een slagboom waar een auto voor staat.",
+        "uitleg": "A barrier with a car in front of it is not a process where deciding every 200 ms is too slow: the car is standing or creeping and the arm takes seconds to move. A student who gives the barrier as an example where 200 ms is fine would be right.",
+        "voorstel": "Niet bij iets snels, zoals een robot die niet mag omvallen of een drone die zichzelf recht moet houden."
+      },
+      "tweede": null
+    }
+  ]
+}

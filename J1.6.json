@@ -1,0 +1,94 @@
+{
+  "les": "J1.6",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.6-overerving-en-polymorfie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "163 (10 procent van 100 in plaats van van 30).",
+        "uitleg": "Taking 10 percent of 100 instead of 30 gives 100 + 30 + 100 // 10 = 140, not 163 (163 would be 133 + 30). The teacher would look for the wrong answer on the whiteboards and miss this misconception. The same number is in lesplan.md (\"163: neemt 10 procent van 100\" and \"163: neemt 10 procent van 100.\" under Moment 4) and in the speaker notes of slides.md (\"Wie 163 schrijft\").",
+        "voorstel": "Vervang 163 door 140 in antwoorden.md, lesplan.md (Moment 4) en de sprekersnotities van slides.md."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Running it gives 100 + 30 + 100 // 10 = 140, while the correct answer is 133, so 163 does not follow from the described mistake. The wrong number appears in antwoorden.md, twice in lesplan.md (the text under slide 13 and under the check moments) and in the speaker notes of slide 13.",
+        "voorstel": "Vervang 163 door 140 op alle plekken: antwoorden.md (1e), lesplan.md (‘Wat een fout antwoord betekent’, moment 4, en ‘Slide 13’ als het daar staat) en de sprekersnotities van slide 13 in slides.md.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7.",
+        "uitleg": "The same slide says \"Verdiepingsroute: opdracht 3c en 5\" for work in class, but 5 falls under \"4 en verder is huiswerk\". The lesplan table puts opdracht 5 \"in de les, op papier\" for the advanced route, so these students will not know whether to do it now.",
+        "voorstel": "Opdracht 4 is huiswerk. Klaar? Opdracht 7."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 14 gives the advanced route opdracht 5 to do now, but the same slide says opdracht 4 and everything after it is homework. The lesplan table confirms that 5 is done in class on that route, 4 is homework, and 3c (basic) and 6 (advanced) are homework too.",
+        "voorstel": "Huiswerk: opdracht 4; basisroute ook 3c, verdiepingsroute ook 6. Klaar? Opdracht 7.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Welke foutmelding krijg je, en waarom? Schrijf de regel op die de klasse mist.",
+        "uitleg": "In 3c the missing line is super().__init__(eigenaar, saldo), but super() has not been taught anywhere before this point. It is first explained in the box under Opdracht 5, after 3c. Advanced-route students do 3c first, in class, with no help for the first two minutes, so they cannot write the line from what they have been given.",
+        "voorstel": "Zet het kader ‘Zo roep je de bovenklasse aan’ vóór opdracht 3c (of verwijs er in 3c naar)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 3c asks students to write the missing line super().__init__(eigenaar, saldo), but super() is first explained in the box under opdracht 5 and is not on any slide or in the listed prior knowledge. Advanced students do 3c before 5, and basic students get 3c as homework while 5 is only extra for them.",
+        "voorstel": "Verplaats dit kader in werkblad.md naar vlak vóór opdracht 3c (en haal het bij opdracht 5 weg of laat daar ‘Zie het kader bij opdracht 3c.’ staan):\n\n> **Zo roep je de bovenklasse aan.** Een eigen `__init__` vervangt die van `Rekening`. Met `super().__init__(eigenaar, saldo)` als eerste regel vult `Rekening` toch de eigenaar en het saldo in.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "1e alleen, op het wisbordje; daarna klik je: 133. Dat is moment 4.",
+        "uitleg": "Slide 13 has only one click (clicks: 1), and that click reveals the yara code and the question itself. No later step shows 133, so a second click goes on to slide 14. The speaker notes also say \"daarna klik ik: 133\".",
+        "voorstel": "Voeg op slide 13 een tweede klik toe die 133 (100 + 30 + 3) toont, en zet clicks: 2."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 13 has clicks: 1, and its only v-click reveals the yara code and the question; 133 appears nowhere on the slide. Both the lesplan and the speaker notes tell the teacher to click to show 133, so that click would move on to slide 14.",
+        "voorstel": "Zet op slide 13 `clicks: 2` en voeg onder het bestaande v-click-blok toe:\n\n<div v-click>\n\n**133**: 100 + 30 + 30 // 10\n\n</div>",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Bovenaan het schema staat `Rekening` met drie methoden, eronder `Betaalrekening` zonder methoden.",
+        "uitleg": "Zoekweg.vue puts the classes side by side (.zw-rij is a flex row). They are stacked only in containers of 700px or narrower. On the projected slide, Rekening is therefore to the left of Betaalrekening, not above it.",
+        "voorstel": "Links in het schema staat `Rekening` met drie methoden, rechts daarvan `Betaalrekening` zonder methoden. (Of zet in Zoekweg.vue de bovenklasse boven de subklassen.)"
+      },
+      "tweede": null
+    }
+  ]
+}

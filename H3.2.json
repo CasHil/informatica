@@ -1,0 +1,105 @@
+{
+  "les": "H3.2",
+  "map": "lessen/H-databases/H3-linked-data/H3.2-bronnen-combineren-met-sparql",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Daarna draai ik de query in de terminal: python3 sparql.py vraag.rq school.ttl club.ttl gemeente.ttl (uitkomst: leerling31).",
+        "uitleg": "The supplied vraag.rq asks for Utrecht (`?club ex:ligtIn ex:utrecht .`), not Houten. Run as written, it prints 'leerling7 rijnoord' and 'leerling9 rijnoord', not leerling31. The later run for question 3 (result \"Mees\") also needs a different query. Neither the notes nor the lesson plan says to edit the file or supplies another one.",
+        "voorstel": "Lever demo1b.rq (Houten, SELECT ?leerling) en demo1c.rq (Zwolle, drie patronen, SELECT ?naam) mee en draai die in plaats van vraag.rq. Zo blijft vraag.rq ongewijzigd voor opdracht 6. Noem deze bestanden ook in het lesplan en bij de klaarzetlijst op dia 1."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The supplied vraag.rq asks for Utrecht, and running it (with a condensed copy of the sparql.py logic) gives leerling7 and leerling9, not leerling31. The Houten query gives leerling31 and the Zwolle query gives \"Mees\", but neither the notes nor the lesson plan says to change the file or supplies these queries.",
+        "voorstel": "Vervang in de notities van dia 15 het commando door deze twee (of zet de query's klaar in demo1b.rq en demo1c.rq), en laat vraag.rq ongewijzigd voor opdracht 6.\nVraag 2 (uitkomst: leerling31): python3 sparql.py -e \"PREFIX ex: <http://example.org/> SELECT ?leerling WHERE { ?club ex:ligtIn ex:houten . ?leerling ex:speeltBij ?club . }\" school.ttl club.ttl gemeente.ttl\nVraag 3 (uitkomst: \"Mees\"): python3 sparql.py -e \"PREFIX ex: <http://example.org/> SELECT ?naam WHERE { ?club ex:ligtIn ex:zwolle . ?leerling ex:speeltBij ?club . ?leerling ex:naam ?naam . }\" school.ttl club.ttl gemeente.ttl",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** In de uitkomst van 3c staat één naam twee keer.",
+        "uitleg": "Question 4c is in the advanced route and depends on the result of 3c. That route is '3a, 3b en 4' (slide 16 and lesson plan), and 3c is marked '(basis)'. Advanced students therefore have no 3c query or result to refer to.",
+        "voorstel": "**c.** De query `SELECT ?clubnaam WHERE { ?l ex:zitInKlas ex:klas4b . ?l ex:speeltBij ?club . ?club ex:naam ?clubnaam . }` geeft één naam twee keer. Welk woord zet je achter `SELECT` om elk antwoord maar één keer te krijgen? Het begint met een D."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The advanced route is \"3a, 3b en 4\" on slide 16 and in the lesson plan, while 3c is marked \"(basis)\", yet 4c refers to the result of 3c. Advanced students can still guess DISTINCT from the hint, but they have not seen the result the question talks about.",
+        "voorstel": "**c.** De query `SELECT ?clubnaam WHERE { ?l ex:zitInKlas ex:klas4b . ?l ex:speeltBij ?club . ?club ex:naam ?clubnaam . }` geeft dezelfde clubnaam twee keer. Welk woord zet je achter `SELECT` om elk antwoord maar één keer te krijgen? Het begint met een D.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Met `FILTER (?leden > 100)` houd je alleen rijen over met meer dan 100 leden.",
+        "uitleg": "Nothing on the slides or worksheet says where FILTER goes, and students do 4b on their own on paper. The answer key puts it inside the WHERE braces. The word 'erachter' for ORDER BY suggests both can be appended after the query. FILTER after the closing brace is a syntax error (sparql.py reports 'onverwacht: FILTER').",
+        "voorstel": "Voeg toe: 'Zet `FILTER` binnen de accolades van `WHERE`, na de patronen. Zet `ORDER BY DESC(?leden)` na de sluitaccolade.'"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Neither the slides nor the worksheet shows that FILTER belongs inside the WHERE braces, and students do 4b on their own on paper. Running the parser logic of sparql.py, FILTER inside the braces works, while FILTER after the closing brace gives \"onverwacht: FILTER\".",
+        "voorstel": "Voeg bij 4b toe: 'Zet `FILTER` binnen de accolades van `WHERE`, na de patronen. Zet `ORDER BY DESC(?leden)` na de sluitaccolade.'",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Je docent deelt `naar_sql.py` uit. Start `python3 naar_sql.py`.",
+        "uitleg": "naar_sql.py does `import sparql` and reads school.ttl, club.ttl and gemeente.ttl from the same folder. The worksheet only hands out those files in opdracht 6, which comes after opdracht 5. A student who has only naar_sql.py gets ModuleNotFoundError.",
+        "voorstel": "Je docent deelt `naar_sql.py`, `sparql.py`, `school.ttl`, `club.ttl` en `gemeente.ttl` uit. Zet ze in één map en start `python3 naar_sql.py`."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "With only naar_sql.py in a folder, Python stops with ModuleNotFoundError for sparql, and the script also needs the three .ttl files. The lesson plan (Materiaal) does tell the teacher to give students all these files for opdracht 5 and 6, so only the worksheet instruction is incomplete.",
+        "voorstel": "Je docent deelt `naar_sql.py`, `sparql.py`, `school.ttl`, `club.ttl` en `gemeente.ttl` uit. Zet ze in één map en start `python3 naar_sql.py`.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Alles gaat op papier. Vertel:",
+        "uitleg": "The same section says 'Klaar: opdracht 5 en 6', but the worksheet says opdracht 5 to 7 are done on the computer. The differentiation section also says 'Sneller klaar: opdracht 6 en 7', which differs from '5 en 6' here and on slide 16.",
+        "voorstel": "Kies één route voor wie klaar is, gelijk in lesplan en dia 16, en schrijf: 'Opdracht 2 tot en met 4 gaan op papier; voor de extra opdrachten is een computer nodig.'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 4, 4 minuten, werkblad opdracht 0b en 0c.**",
+        "uitleg": "The lesson plan gives slide 4 four minutes and slide 5 one minute. The speaker notes give slide 4 0:07 to 0:10 (three minutes) and slide 5 0:10 to 0:12 (two minutes).",
+        "voorstel": "**Slide 4, 3 minuten, werkblad opdracht 0b en 0c.** en bij dia 5: **Slide 5, 2 minuten.**"
+      },
+      "tweede": null
+    }
+  ]
+}

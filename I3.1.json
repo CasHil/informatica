@@ -1,0 +1,138 @@
+{
+  "les": "I3.1",
+  "map": "lessen/I-cognitive-computing/I3-toepassen/I3.1-practicum-eigen-model-trainen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "Stuur je `voorbeelden.txt` naar een ander tweetal. Sla hun bestand op als `test.txt`",
+        "uitleg": "The other pair's voorbeelden.txt still contains the six start examples that every pair got (step 2 says to type new drawings \"onder de zes die er al staan\"). With 4+4 own drawings, test.txt has 14 drawings, and 6 of them are identical to drawings in your own training data. This inflates the test score and contradicts the lesson's definition of testdata (\"Voorbeelden die het model nog niet zag\").",
+        "voorstel": "Stuur je `voorbeelden.txt` naar een ander tweetal. Sla hun bestand op als `test.txt`, in dezelfde map als `leer.py`, en verwijder daaruit de zes startvoorbeelden (de bovenste zes blokken): die heeft jouw model al gezien."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Step 2 adds drawings below the six start examples and step 5 sends the whole file, so test.txt contains six drawings the model trained on (6 of 14 with 4+4 own drawings). This inflates the test score and contradicts the lesson's definition of testdata. The reserve file test_voorbeeld.txt also repeats two training drawings (checked by running a comparison: the plain T with a full stem and the plain L).",
+        "voorstel": "Stuur je `voorbeelden.txt` naar een ander tweetal. Sla hun bestand op als `test.txt`, in dezelfde map als `leer.py`, en verwijder daaruit de zes startvoorbeelden (de bovenste zes blokken): die heeft jouw model al gezien.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**Stap 7 (3 minuten).** Kies één fout. Kijk naar de gewichten die het programma bovenaan laat zien.",
+        "uitleg": "A pair can score 100% on the test data (the answer key says scores are often between 70% and 100%, and the lesson plan mentions \"100% op beide\"). Then there is no error to choose, so step 7, milestone 3 and reflection question 3 cannot be done, and reflection question 2 (\"Je score was hoger op je eigen tekeningen\") does not apply. The worksheet gives no fallback.",
+        "voorstel": "Voeg bij stap 7 toe: 'Geen fout? Voeg aan `test.txt` een lastige tekening toe (bijvoorbeeld een T een rij lager of een L in de middelste kolom) tot het model zich vergist, en gebruik die fout.'"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "The worksheet indeed gives no fallback when the test score is 100%, so step 7, milestone 3 and reflection question 3 can stall. The lesson plan does give the teacher a hint (\"100% op beide\": try a T one row lower), but with the six start examples the model still calls that T a T (0.85), whereas an L in the middle column is misclassified (0.82 for T).",
+        "voorstel": "Bij stap 7: 'Geen fout? Noteer eerst je score. Voeg daarna aan `test.txt` lastige tekeningen toe, bijvoorbeeld een L met de stam in de middelste kolom, tot het model zich vergist, en gebruik die fout.' Reflectievraag 2: 'Vergelijk je score op je eigen tekeningen met die op de tekeningen van het andere tweetal. Wat zegt dat over het model?'",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Een tekening met 4 of 6 regels, of andere tekens dan `#` en `.`: `leer.py` meldt dat.",
+        "uitleg": "leer.py only checks the number of rows and their length (`len(rijen) != 5 or any(len(r) != 5 ...)`). Other characters are not reported: `pixels.append(1 if teken == \"#\" else 0)` silently treats X, * or o as white. A pair that uses such a character gets wrong results without any message.",
+        "voorstel": "Een tekening met 4 of 6 regels: `leer.py` meldt dat. Andere tekens dan `#` en `.` meldt het niet: die tellen stil als wit, dus controleer dat zelf."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "leer.py only checks that there are 5 rows of 5 characters; any character other than # becomes 0. Running that logic on a drawing made of X, * and o gave no error and an all-white drawing.",
+        "voorstel": "Een tekening met 4 of 6 regels: `leer.py` meldt dat. Andere tekens dan `#` en `.` meldt het niet: die tellen stilzwijgend als wit, dus controleer dat zelf.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Klopt een blok niet, dan zegt het programma welk.",
+        "uitleg": "The error message is `Fout bij letter {letter}: ...`, so it only names the letter (T or L), not which of the seven blocks with that letter is wrong. Wrong characters are not detected at all.",
+        "voorstel": "Heeft een blok niet 5 regels van 5 tekens, dan noemt het programma de letter van dat blok. Gebruik alleen `#` en `.`: andere tekens tellen zonder melding als wit."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "het hoogste gewicht moet op een plek zitten waar elke T zwart is en elke L wit, en het laagste omgekeerd",
+        "uitleg": "This holds for the six start examples but not in general for pupils' own drawings. The worksheet asks them to shift letters a row lower, and a shifted T has an empty top row, so there may be no cell that is black in every T and white in every L. A model that works correctly would then be judged wrong.",
+        "voorstel": "Het hoogste gewicht zit meestal op een plek die bij veel T's zwart is en bij weinig of geen L's; het laagste omgekeerd."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The rule works for the six start examples, but with shifted or small drawings there can be no cell that is black in every T and white in every L. In a run with 7 T's and 7 L's of that kind no such cell existed, yet the model scored 14 of 14, so the teacher's check would wrongly fail a correct model.",
+        "voorstel": "Nakijken per tweetal: het hoogste gewicht zit meestal op een plek die bij veel T's zwart is en bij weinig of geen L's; bij het laagste gewicht is het omgekeerd. Zo zie je of het model het patroon vond.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "ronde   1: gemiddelde fout 0.433",
+        "uitleg": "Slide 5 (Gewichtenkaart.vue) and verkennen.json give an average error of 0,29 after 1 round for the same six examples. Both can be computed: leer.py averages the errors during round 1, while the weights are still changing (0.433), whereas 0.288 is the error with the weights at the end of round 1. Nowhere is this difference explained, so pupils' output does not match the slide.",
+        "voorstel": "Add a note below the output in the answer key: 'leer.py middelt de fouten tijdens de ronde (0,433); slide 5 toont de fout met de gewichten aan het eind van ronde 1 (0,29).'"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "`leer.py` meldt zelf drie fouten in het Nederlands: een verkeerde tekening, maar één letter in het bestand, of een ontbrekend bestand.",
+        "uitleg": "Only a missing test.txt is caught (try/except around TESTBESTAND). `lees_voorbeelden(OEFENBESTAND)` is not protected, so a missing voorbeelden.txt (for instance in the wrong folder) gives an English FileNotFoundError traceback.",
+        "voorstel": "`leer.py` meldt zelf in het Nederlands: een verkeerd aantal regels of tekens, een ander aantal letters dan twee, en een ontbrekende `test.txt`. Ontbreekt `voorbeelden.txt`, dan zie je een Engelse `FileNotFoundError`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "De lus staat buiten de functie of `return` staat in de lus",
+        "uitleg": "A loop outside the function does not put \"one cell\" into som: the program stops with an error (the `return` line is then outside a function, or `gewichten` and `pixels` are not defined there). Only a `return` inside the loop leaves a single cell in som, because the function stops after i = 0.",
+        "voorstel": "- De lus staat buiten de functie: dan geeft Python een foutmelding. `return` staat in de lus: de functie stopt na het eerste vakje, dus er komt maar één vakje in `som`."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "3. (I, doel 3) Een vakje met een hoog positief gewicht dat bij de fout hoort",
+        "uitleg": "A positive weight only explains an L classified as T. If a T is classified as L, the correct explanation is a cell with a strongly negative weight (or a missing positive one), and this answer model would not accept it.",
+        "voorstel": "3. (I, doel 3) Een vakje met een groot gewicht dat bij de fout hoort (positief als een L voor een T werd aangezien, negatief andersom), of een vakje dat alleen in de trainingsdata zwart was."
+      },
+      "tweede": null
+    }
+  ]
+}

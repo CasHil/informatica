@@ -1,0 +1,105 @@
+{
+  "les": "K4.3",
+  "map": "lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Vraag aan wie 12 uur heeft: \"Wat doet de wasmachine in uur 4?\" (Niets.)",
+        "uitleg": "In the 12-hour (sequential) plan, load 1 takes hours 1–3 and load 2 starts washing in hour 4, so the washing machine is busy in hour 4, not idle. It is idle in hours 2 and 3. The answer key asks about hour 2 for the same mistake. The speaker notes of slide 4 in slides.md have the same error.",
+        "voorstel": "Vraag aan wie 12 uur heeft: \"Wat doet de wasmachine in uur 2?\" (Niets.) Pas ook de notities van slide 4 aan."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In the sequential 12-hour plan load 1 takes hours 1–3 and load 2 is washed in hour 4, so the washing machine is busy then; it is idle in hours 2 and 3. The same wrong question is in the slide 4 speaker notes, while antwoorden.md correctly asks about hour 2.",
+        "voorstel": "Lesplan: Vraag aan wie 12 uur heeft: \"Wat doet de wasmachine in uur 2?\" (Niets.)\nNotities slide 4: Ik vraag aan wie 12 heeft: \"Wat doet de wasmachine in uur 2?\" (niets)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "C (7): rekent 4 + 3. Dat klopt als de instructies overlappen; bewaar die gedachte voor de ontdekking.",
+        "uitleg": "With overlap, 4 instructions take n + 2 = 6 clock ticks, not 7 (slide 7 shows exactly this case ending at 6). The speaker notes of slide 2 also say \"dat is het antwoord als ze overlappen\", so the teacher might confirm 7 as the pipeline answer.",
+        "voorstel": "C (7): rekent 4 + 3. De leerling denkt misschien al aan overlappen, maar met overlap zijn het 4 + 2 = 6 stappen; bewaar die gedachte voor de ontdekking. (Ook de notities van slide 2 aanpassen.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With overlap, 4 instructions take 4 + 2 = 6 clock ticks, not 7, as slide 7 shows. Both the lesson plan and the slide 2 notes say 7 is the answer when the instructions overlap.",
+        "voorstel": "Lesplan: C (7): rekent 4 + 3. Deze leerling denkt misschien al aan overlappen, maar met overlap zijn het 4 + 2 = 6 klokslagen; bewaar die gedachte voor de ontdekking.\nNotities slide 2: Wie C kiest, rekent 4 + 3 en denkt misschien al aan overlappen (met overlap zijn het er 6). Die gedachte bewaar ik voor later.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "C (35): telt elke sprong één keer in plaats van twee.",
+        "uitleg": "Counting each jump once gives 27 + 2 + 4 × 1 = 33, not 35. The answer 35 comes from 27 + 4 × 2: the jumps are counted correctly, but the 2 ticks for filling the pipeline are forgotten. The speaker notes of slide 14 (\"Wie C kiest, telt de sprongen één keer\") have the same wrong diagnosis.",
+        "voorstel": "C (35): vergeet het vullen (27 + 4 × 2). Pas ook de notities van slide 14 aan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Counting each jump once gives 27 + 2 + 4 = 33, not 35. The option 35 equals 27 + 4 × 2, so the jumps are counted correctly and the 2 ticks for filling the pipeline are forgotten; the slide 14 notes have the same wrong diagnosis.",
+        "voorstel": "Lesplan: C (35): telt de sprongen goed, maar vergeet het vullen (27 + 4 × 2).\nNotities slide 14: Wie C kiest, vergeet het vullen (27 + 4 × 2).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Die zijn fout en moeten weg: de twee gele vakjes.",
+        "uitleg": "At click 4, Band.vue shows three yellow boxes: cel 2 in ticks 3 and 4 (weg: 2) and cel 3 in tick 4 (weg: 1). The answer key for opdracht 3 also has three X's. The remedy for controle 2 (\"tel de gele vakjes\", also in the notes of slide 10) would therefore give 3, which is wrong option D. The extra cost is 2 ticks because two instructions are thrown away, not because there are two yellow boxes.",
+        "voorstel": "\"Die zijn fout en moeten weg: de twee rijen met gele vakjes.\" En bij controle 2 (lesplan en notities slide 10): \"tel de weggegooide instructies (cel 2 en 3)\" in plaats van \"tel de gele vakjes\"."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Following the logic in Band.vue, click 4 shows three yellow boxes (cel 2 in ticks 3 and 4, cel 3 in tick 4), while two instructions are discarded. \"Tel de gele vakjes\" (lesson plan moment 2 and slide 10 notes) therefore leads to 3, which is wrong option D.",
+        "voorstel": "Lesplan slide 9, klik 4: \"Die zijn fout en moeten weg: de twee instructies met gele vakjes.\"\nLesplan controle 2: Slide 9, klik 4 en 5: tel de weggegooide instructies (cel 2 en cel 3).\nNotities slide 10: dan laat ik slide 9 klik 4 en 5 zien en tellen we de weggegooide instructies (cel 2 en cel 3).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "# Plan het zelf op je werkblad",
+        "uitleg": "This slide shows the empty Band grid for scenario 'was', which has exactly 6 hour columns (klokken: 6). It gives away the 6-hour answer while students are supposed to find it themselves; the notes say \"Ik zeg niet welke goed is\" and the worksheet deliberately has 12 columns.",
+        "voorstel": "Haal <Band scenario=\"was\" /> van slide 4 af, of toon daar een leeg schema met 12 uurkolommen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**c.** Verdeel de taken over twee kernen. Schrijf per tijdvak op welke taken je doet.",
+        "uitleg": "The question does not ask for the fastest schedule. A valid schedule such as Q+R, then P, then S, then T (4 slots) follows the instruction, while the answer key expects 3 slots.",
+        "voorstel": "**c.** Verdeel de taken zo over twee kernen dat alles zo snel mogelijk klaar is. Schrijf per tijdvak op welke taken je doet."
+      },
+      "tweede": null
+    }
+  ]
+}

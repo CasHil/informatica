@@ -1,0 +1,70 @@
+{
+  "les": "L3.2",
+  "map": "lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "dus kiest hij een kleine leesgroep en een grote schrijfgroep: W = 4 of 5 en R = 2 of 1.",
+        "uitleg": "Read as written, this allows any pairing, including W = 4 with R = 1. That gives R + W = 5, which is not > 5, so it is unsafe by the rule in 6b, and a teacher could mark an unsafe answer as correct. Also, W = 5 with R = 1 is not in the worksheet table, so only (4, 2) comes from the table.",
+        "voorstel": "Hij leest vaak en schrijft zelden, dus kiest hij een kleine leesgroep en een grote schrijfgroep: (W, R) = (4, 2) of (5, 1). Let op: (4, 1) is niet veilig, want 4 + 1 = 5."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I checked all read and write groups on 5 nodes: (4,2), (5,1) and (5,2) always overlap, but (4,1) does not (4 + 1 = 5). The answer \"W = 4 of 5 en R = 2 of 1\" can be read as allowing that unsafe pair, and nothing nearby rules it out except the general rule in 6b. That (5,1) is missing from the 6a table is not a problem in itself.",
+        "voorstel": "**d.** (T2) Hij leest vaak en schrijft zelden, dus kiest hij een kleine leesgroep en een grote schrijfgroep: (W, R) = (4, 2) of (5, 1). Let op: (4, 1) is niet veilig, want 4 + 1 = 5 en dat is niet groter dan n.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "verdieping opdracht 4, 5d, 5e en 6 (20 minuten).",
+        "uitleg": "The table in the same file says for verdieping '5a en 5b in de les, de rest thuis', which includes 5c. The homework list here and in the speaker notes of slide 16 names only 5d and 5e, so 5c is assigned nowhere.",
+        "voorstel": "verdieping opdracht 4, 5c, 5d, 5e en 6 (20 minuten). Pas dit ook aan in de notities van slide 16."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "D (1): rekent met 5 knopen.",
+        "uitleg": "Someone who calculates with 5 nodes gets a majority of 3 and therefore 5 - 3 = 2 failures, which is the correct answer for this question, not 1. An answer of 1 is what you get for 4 nodes (4 - 3 = 1).",
+        "voorstel": "D (1): rekent met 4 knopen, of is te voorzichtig."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "dan klopt `kan_besluiten(5, 3)` ineens (2 van 2 is genoeg)",
+        "uitleg": "This reads as if the bug makes the result correct. In fact meerderheid(2) = 2 and 2 >= 2, so kan_besluiten(5, 3) returns True, while knopen.py says it must be False.",
+        "voorstel": "dan geeft `kan_besluiten(5, 3)` ineens `True` (2 van 2 is genoeg), terwijl het `False` moet zijn."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "knoop 3 in de kaartverkoop is traag omdat zijn antwoord in een rij staat (L1.4)",
+        "uitleg": "The animation says 'Knoop 3 is traag en hoort nog niets', and on the last click it answers whoever it heard first. So it is the request to node 3 that is delayed, not its answer. The speaker notes of slide 4 ('zijn antwoord staat nog in een rij onderweg') have the same mismatch.",
+        "voorstel": "knoop 3 in de kaartverkoop is traag omdat de vraag aan hem nog in een rij staat (L1.4). Pas dit ook aan in de notities van slide 4."
+      },
+      "tweede": null
+    }
+  ]
+}

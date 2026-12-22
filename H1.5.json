@@ -1,0 +1,81 @@
+{
+  "les": "H1.5",
+  "map": "lessen/H-databases/H1-informatiemodellering/H1.5-een-database-bouwen-met-sql",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Een kolom die naar een andere tabel wijst, schrijf je nu als gewone INTEGER.",
+        "uitleg": "A reference column takes the type of the key it points to, which is not always INTEGER. The code on the same slide has `klas TEXT`, which refers to `klassen.klas` (TEXT). In opdracht 7, `kaartjes.bezoeker` and `kaartjes.concert` are also TEXT references. A student who follows this rule would declare `klas` as INTEGER. lesplan.md repeats it: \"Een verwijzing is nu een gewone `INTEGER`.\"",
+        "voorstel": "Een kolom die naar een andere tabel wijst, krijgt hetzelfde type als de sleutel daar (lid_id: INTEGER, klas: TEXT) en verder niets extra's. (Pas ook de zin in lesplan.md aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The note on slide 7 says a reference column is written as INTEGER, but the code on that same slide has `klas TEXT`, which refers to `klassen.klas TEXT PRIMARY KEY`; the answers to opdracht 7 also use TEXT references (`bezoeker`, `concert`). lesplan.md repeats the claim and nothing nearby limits it to number keys, although it is only in teacher-facing text.",
+        "voorstel": "slides.md (notities slide 7): \"Een kolom die naar een andere tabel wijst, krijgt nu alleen een type: hetzelfde als de sleutel waar hij naar wijst (lid_id is INTEGER, klas is TEXT).\" lesplan.md: \"Een verwijzing is nu een gewone kolom met hetzelfde type als de sleutel waar hij naar wijst.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Een kolom met het nummer van een rij in een andere tabel.",
+        "uitleg": "A reference holds the key value of a row in another table, not necessarily a number. In this database `leden.klas` refers to `klassen` with text such as '4H'. The same file says \"Ze verwijzen met nummers en namen naar elkaar.\"",
+        "voorstel": "Een kolom met de sleutelwaarde van een rij in een andere tabel. In uitleningen verwijst boek_id naar een rij in boeken."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Het soort waarde dat in een kolom mag staan. INTEGER is een heel getal, TEXT is tekst.",
+        "uitleg": "This says the type limits what may be stored. Opdracht 6c shows the opposite: SQLite accepts the number 5 in a TEXT column (\"Een type is in SQLite een voorkeur, geen harde eis\"). lesplan.md also lists \"Het type dwingt altijd af wat erin mag\" as a misconception.",
+        "voorstel": "De soort waarde die je in een kolom verwacht. INTEGER is een heel getal, TEXT is tekst."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Een oudere versie zegt bij een `INSERT` zonder kolomlijst bijvoorbeeld \"table leden has 3 columns but 2 values were supplied\".",
+        "uitleg": "This message does not depend on the SQLite version. Current versions, including 3.53, also give it for an INSERT without a column list; \"2 values for 3 columns\" appears only when there is a column list. The notes on slide 11 say this correctly.",
+        "voorstel": "Foutmeldingen: de tekst is die van SQLite 3.53. Bij een `INSERT` zonder kolomlijst is de melding anders: \"table leden has 3 columns but 2 values were supplied\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Voorspel eerst wat de computer meldt. Typ de opdracht daarna. Schrijf de opdracht op die wel werkt.",
+        "uitleg": "A student who runs the corrected command from 2b has already added (4H, Jansen). Typing the commands from 2c then gives \"UNIQUE constraint failed: klassen.klas\", an error the lesson does not explain.",
+        "voorstel": "c. Schrijf de opdracht die de rij (4V, De Wit) toevoegt en voer hem uit. De rij (4H, Jansen) staat er al als je je verbeterde opdracht van b hebt uitgevoerd. (Pas het antwoord van 2c hierop aan.)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik laat dan de tabel van slide 3 zien en vraag welke kolom nooit twee keer hetzelfde heeft.",
+        "uitleg": "In the slide 3 table, both `lid_id` (1, 2, 3) and `naam` (Sam, Noor, Daan) have no repeats; only `klas` repeats. A student answering \"naam\" fits the question, although `naam` is not meant as the key. lesplan.md gives the same instruction.",
+        "voorstel": "Ik laat dan de tabel van slide 3 zien en vraag: \"Welke kolom is voor elk lid gegarandeerd anders, ook als er nog een Sam bij komt?\" (Pas ook lesplan.md aan.)"
+      },
+      "tweede": null
+    }
+  ]
+}

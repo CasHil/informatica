@@ -1,0 +1,75 @@
+{
+  "les": "UX2.3",
+  "map": "lessen/UX-user-experience/UX2-ontwerp/UX2.3-van-schets-naar-klikbaar-prototype",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "klikbaar.html",
+        "citaat": "body:not(:has(:target)) #start { display: block; }",
+        "uitleg": "In this file a dead-end button does not do nothing: it jumps back to the start screen. Trace: on #gegevens, tap a link to #bevestigd. No element has that id, so nothing matches :target. `.scherm:target` no longer shows gegevens, and `body:not(:has(:target)) #start` now shows start. The lesson says the opposite: \"De tester tikt en er gebeurt niets\" (antwoorden, worksheet box, slide notes, verkennen.json, slide 3 animation). The answer key even marks \"het gaat naar het begin\" as a typical mistake on exit ticket 2, although that is what students will see. The note for control 4 (\"de oude titel of een leeg scherm\") is also off: with a mismatched name students see \"Fietsklaar\".",
+        "voorstel": "Keep the lesson texts and add this just before </body> in klikbaar.html, so a dead link really does nothing: <script>document.addEventListener('click',e=>{const a=e.target.closest('a[href^=\"#\"]');if(a&&!document.getElementById(a.getAttribute('href').slice(1)))e.preventDefault();});</script>"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Per the HTML standard, a fragment that matches no id sets the target element to null, so `.scherm:target` hides the current screen and `body:not(:has(:target)) #start` shows the start screen. So a dead-end button jumps to \"Fietsklaar\" instead of doing nothing, and students who answer that on exit ticket 2 are wrongly marked as mistaken. This follows from the CSS and the standard; no browser was available to run it.",
+        "voorstel": "Zet dit in klikbaar.html vlak vóór </body>, zodat een doodlopende knop echt niets doet (de lesteksten kunnen dan blijven):\n<!-- Niet aanpassen: zorgt dat een knop naar een onbekende naam niets doet. -->\n<script>\ndocument.addEventListener('click', e => {\n  const a = e.target.closest('a[href^=\"#\"]');\n  if (a && !document.getElementById(a.getAttribute('href').slice(1))) e.preventDefault();\n});\n</script>\nLeerlingen die al een kopie hebben, moeten de nieuwe versie krijgen.",
+        "bron": "https://html.spec.whatwg.org/multipage/browsing-the-web.html",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "- Geef het de naam `mislukt` en de titel \"Die tijd is net weg\".",
+        "uitleg": "Students copy the `klaar` block and are told to change only the name, the title and (step 6) the button's destination. Their new screen therefore reads \"Je afspraak staat. Tot woensdag!\" under \"Die tijd is net weg\", with a button \"Naar het begin\". The answer key says the section must contain \"<p>Kies een andere tijd.</p>\" and a button \"Terug\", and the slide 13 notes speak of \"de knop Terug in het scherm mislukt\".",
+        "voorstel": "Voeg toe bij stap 5: \"Verander de zin in 'Kies een andere tijd.' en de tekst op de knop in 'Terug'.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Worksheet steps 5 and 6 copy the `klaar` block but only change the name, the title and the button's destination, so the new screen still says \"Je afspraak staat. Tot woensdag!\" with a button \"Naar het begin\". The answer key expects \"Kies een andere tijd.\" and \"Terug\", and the slide 13 notes also call it the button Terug.",
+        "voorstel": "Vervang stap 6 door: \"6. Verander in het scherm `mislukt` de zin in \"Kies een andere tijd.\" en de tekst op de knop in \"Terug\". Laat die knop terugleiden naar `tijd`.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "3. Open de kopie nu met Kladblok (Windows) of TextEdit (Mac): rechtermuisknop, Openen met.",
+        "uitleg": "By default, TextEdit on a Mac opens an .html file as formatted text, not as source code. Mac users would not see any <section> or href and cannot do steps 4 to 6. The same instruction is in the comment in klikbaar.html.",
+        "voorstel": "Voeg toe: \"Mac: zet eerst in TextEdit bij Instellingen, tabblad Open en bewaar, 'Toon HTML-bestanden als HTML-code in plaats van opgemaakte tekst' aan en open het bestand daarna opnieuw.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Apple's TextEdit guide says an HTML file may open as formatted text, like in a browser, and that you must turn on a setting to see the code. A Mac user following only step 3 with default settings would not see the `<section>` and `href` lines.",
+        "voorstel": "Voeg toe aan stap 3 (en aan het commentaar in klikbaar.html): \"Mac: zie je geen code? Kies in Teksteditor in het menu Teksteditor de Instellingen, ga naar 'Open en bewaar' en vink de optie aan om HTML-bestanden als HTML-code te tonen in plaats van als opgemaakte tekst. Sluit het bestand en open het opnieuw.\"",
+        "bron": "https://support.apple.com/guide/textedit/work-with-html-documents-txted0b6cd61/mac",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "In de lijst van Fietsklaar zit een fout: zoek hem eerst zelf.",
+        "uitleg": "The list has two separate errors: Bevestig leads to \"bevestigd\" instead of \"klaar\", and Donderdag 10:00 leads to \"gegevens\" instead of \"mislukt\", so `mislukt` is unreachable. The last step repairs both. A student who finds the first one would think they are done. The first caption also says \"Er zit een fout in. Zie je hem?\".",
+        "voorstel": "\"In de lijst van Fietsklaar zitten twee fouten: zoek ze eerst zelf.\" En in het eerste onderschrift: \"Er zitten twee fouten in. Zie je ze?\""
+      },
+      "tweede": null
+    }
+  ]
+}

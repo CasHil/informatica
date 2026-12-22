@@ -1,0 +1,56 @@
+{
+  "les": "UX2.6",
+  "map": "lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "De test zegt dat het geen toeval is, niet dat het veel scheelt.",
+        "uitleg": "A shuffle test cannot establish that a difference is not due to chance. With toevalskans 0,011, chance alone still produces such a difference in about 1 of 100 rounds. The teacher is told to say this aloud, and it contradicts the slide 12 note \"Niet bewezen\". The slide 12 note in slides.md repeats it: \"de test zegt dat het niet toeval is\".",
+        "voorstel": "Toeval alleen geeft zo'n verschil maar zelden: aangetoond, niet bewezen. De test zegt niet dat het veel scheelt. (Ook aanpassen in de notitie bij slide 12.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The quote is in the lesplan (slide 12), and the slide 12 note in slides.md says the same: \"de test zegt dat het niet toeval is\". That is false: chance alone still gives such a difference with probability 0.0109 (re-computed over all splits), and the ASA statement says a p-value does not measure the probability that chance alone produced the data. It also clashes with \"Niet bewezen\" in the same slide note.",
+        "voorstel": "Lesplan: \"Toeval alleen geeft zo'n verschil maar zelden. Daarom: aangetoond, niet bewezen. De toevalskans zegt niet hoe groot het verschil is.\" Notitie bij slide 12: \"Klik: toeval alleen geeft zo'n verschil zelden, maar uitgesloten is het niet. De toevalskans zegt ook niet dat het veel scheelt.\"",
+        "bron": "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"B is op dag 60 niet aangetoond beter, maar ook niet slechter. Het besluit steunt op de tegenmaat.\"",
+        "uitleg": "The question is \"Waarom betekent niet aangetoond niet gelijk?\", but this answer gives no reason. It also states \"ook niet slechter\" as if established, while a toevalskans of 0,22 only says that chance could explain the observed difference (62 vs 54). A student checking their own answer would not learn why \"niet aangetoond\" differs from \"gelijk\". The slide 13 note in slides.md uses the same \"maar ook niet slechter\".",
+        "voorstel": "Niet aangetoond betekent dat toeval zo'n verschil ook kan geven. Er kan toch een echt verschil zijn: B had op dag 60 meer abonnees (62 tegen 54), maar met deze test weet je het nog niet."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In verkennen.json the question asks why \"niet aangetoond\" is not \"gelijk\", but the answer gives no reason, so students checking themselves learn nothing about why. It also asserts \"ook niet slechter\", which a toevalskans of 0.22 (re-computed, one-sided for B higher) does not establish, and the slide 13 note in slides.md repeats that claim.",
+        "voorstel": "verkennen.json: \"Niet aangetoond betekent dat toeval alleen zo'n verschil ook kan geven. Daarmee is niet aangetoond dat de versies even goed zijn: B had op dag 60 meer abonnees (62 tegen 54), en of daar een echt verschil achter zit, weet je met deze test nog niet.\" Notitie bij slide 13, klik 4: \"Let op: niet aangetoond is niet gelijk. B is op dag 60 niet aangetoond beter, en B is aangetoond prettiger. Het besluit steunt op de tegenmaat.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "1. Welke maat past bij \"snappen mensen de prijs?\"",
+        "uitleg": "The slide asks only for a measure. The answer key and lesson plan also expect the effect (\"Effect denken\"), and the answer key and speaker note also expect what the measure does not show (\"of iemand het ook fijn vindt\"), which is part of doel 1. No version of the question asks for that last part, so students answering exactly what is asked will seem incomplete.",
+        "voorstel": "1. Snappen mensen de prijs? Welk effect, welke maat, en wat laat die maat niet zien?"
+      },
+      "tweede": null
+    }
+  ]
+}

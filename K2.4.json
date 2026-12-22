@@ -1,0 +1,75 @@
+{
+  "les": "K2.4",
+  "map": "lessen/K-computerarchitectuur/K2-schakelingen/K2.4-van-optelsom-tot-rekeneenheid",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "**c.** (T2) 1111 + 0001 (of 0001 + 1111). Elke kolom geeft een overdracht door, ook uit kolom 4.",
+        "uitleg": "The key reads as if this pair (in either order) is the only answer, but many pairs carry through all four columns. Example 1011 + 0101: column 1 is 1+1=10, column 2 is 1+0+1=10, column 3 is 0+1+1=10, column 4 is 1+0+1=10. 1001 + 0111 and 1111 + 1111 also work, so correct student answers could be marked wrong.",
+        "voorstel": "Bijvoorbeeld 1111 + 0001. Er zijn meer goede antwoorden (zoals 1011 + 0101): goed is elk paar waarbij kolom 1 tot en met 4 allemaal een overdracht naar links geven."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran all pairs: 27 ordered pairs give a carry out of every column, including 1011 + 0101 and 1001 + 0111. The worksheet (6c) asks for any such pair, but the key names only 1111 + 0001 in either order, so a correct answer could be marked wrong.",
+        "voorstel": "**c.** (T2) Bijvoorbeeld 1111 + 0001. Er zijn meer goede antwoorden, zoals 1011 + 0101: goed is elk paar waarbij alle vier de kolommen een overdracht naar links geven, ook kolom 4.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "A + (15 - B) + 1 = A - B + 16. Het getal 16 is de vijfde bit en die valt weg. Wat overblijft is A - B.",
+        "uitleg": "This only holds when A ≥ B. For 0100 min 0110: 4 + 9 + 1 = 14 = 1110. There is no fifth bit, and what remains is A - B + 16 = 14, not -2. This conflicts with worksheet 3b and 5b, where the carry out of column 4 is 0.",
+        "voorstel": "A + (15 - B) + 1 = A - B + 16. Is A minstens B, dan is de 16 de vijfde bit: die valt weg en je houdt A - B over. Is A kleiner dan B, dan is er geen vijfde bit: de vier bits zijn dan A - B geschreven als getal met min-teken (1110 is -2)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "For 0100 min 0110 the sum is 4 + 9 + 1 = 14 = 1110, so there is no fifth bit to drop and the four bits are A - B + 16, not A - B as an ordinary number. The explanation only holds for A ≥ B, while 'Probeer zelf' lets students choose A < B and worksheet 3b does exactly that.",
+        "voorstel": "A + (15 - B) + 1 = A - B + 16. Is A minstens B, dan is de 16 de vijfde bit: die valt weg en je houdt A - B over. Is A kleiner dan B, dan is er geen vijfde bit en houd je A - B + 16 over: dat zijn de bits van het negatieve getal A - B (4 min 6 geeft 1110, dat is -2). Dat lezen met een min-teken kan tot en met -8.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"uitleg\": \"De overdracht links uit de laatste kolom. Bij optellen is de uitkomst dan fout. Bij aftrekken laat je hem gewoon vallen.\"",
+        "uitleg": "This defines overflow as the carry out itself, so students would conclude that 6 - 3 overflows. In subtraction a carry out of 1 just means A ≥ B and the result is correct. It also conflicts with the other definition in the same file: \"Een uitkomst die niet in vier bits past\".",
+        "voorstel": "Een uitkomst die niet in vier bits past. Bij optellen van gewone (positieve) getallen zie je dat aan de overdracht uit de laatste kolom. Bij aftrekken is die overdracht geen overloop: je laat hem gewoon vallen."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The glossary for the subtraction visual defines 'Overloop' as the carry out of the last column itself, so 6 - 3 (carry out 1, correct result 0011) would count as overflow. It also differs from the definition of 'Overloop' for the addition visual in the same file ('a result that does not fit in four bits').",
+        "voorstel": "Een uitkomst die niet in vier bits past. Bij optellen van gewone (positieve) getallen zie je dat aan de overdracht uit de laatste kolom. Bij aftrekken betekent die overdracht geen overloop: je laat hem gewoon vallen.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Laat eerst klik 4 en 5 van slide 13 vallen (de nul-vlag; sla dan ook slide 14 over)",
+        "uitleg": "The plan says to drop the nul-vlag explanation first when running late, but learning goal 3 includes the nul-vlag and exit-ticket question 3 asks \"En de nul-vlag?\". The same paragraph says never to skip the exit ticket, so students would be tested on a part that was cut.",
+        "voorstel": "Kort slide 13 niet in bij de nul-vlag (klik 4); laat hooguit klik 5 vallen en bespaar de tijd op het zelfstandig werken."
+      },
+      "tweede": null
+    }
+  ]
+}

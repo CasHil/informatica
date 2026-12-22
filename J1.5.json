@@ -1,0 +1,105 @@
+{
+  "les": "J1.5",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.5-objecten-gegevens-en-gedrag",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fout: de `10` bij `storten` aanpassen of een bedrag kiezen dat niet boven het saldo ligt.",
+        "uitleg": "The 10 is the argument of `opnemen`, not `storten` (the code has `noor.storten(5)`). The key also accepts only a withdrawal above 25, but the exercise says to change any one number. For example, `Rekening(\"Noor\", 4)` gives 4 + 5 = 9, so `opnemen(10)` fails and the program prints `False` and `9`. That is a correct answer the key would reject. The lesson plan and slide 14 notes also mention only \"een bedrag boven 25\".",
+        "voorstel": "Bijvoorbeeld `noor.opnemen(30)`: `False` en `25`. Ook goed: een ander getal aanpassen zodat er minder dan 10 op de rekening staat, bijvoorbeeld beginsaldo 4: `False` en `9`. Veelgemaakte fout: een opnamebedrag kiezen dat niet boven het saldo (25) ligt."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "In the code of 1a the 10 belongs to `opnemen`, and `storten` gets 5. I ran a variant with starting balance 4: it prints `False` and `9`, a correct one-number change that the key, the lesson plan and the slide 14 notes do not allow for.",
+        "voorstel": "Elke aanpassing van één getal waardoor de opname mislukt, is goed. Bijvoorbeeld `noor.opnemen(30)`: het programma print `False` en `25`. Of beginsaldo 4 in plaats van 20: het programma print `False` en `9`. Veelgemaakte fout: een getal kiezen waarbij het opnamebedrag niet boven het saldo uitkomt. (Pas ook in het lesplan bij slide 14 en in de notities van slide 14 \"een bedrag boven 25\" aan tot \"bijvoorbeeld een opname boven 25\".)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Dit programma geeft een foutmelding. Typ het over en lees wat Python zegt.",
+        "uitleg": "Opdracht 3a tells students to type the program and read Python's message. It is in the basisroute done in class, which the lesson plan says is on paper: \"Computers met Python [...] voor opdracht 4, 6 en 7. De rest is op papier.\" Without a computer, students can't do this step, and they can't know the exact error text asked for in 3a and 3b.",
+        "voorstel": "Zet de foutmelding bij 3a en 3b op het werkblad en vraag: \"Python geeft deze foutmelding: ... Leg uit wat er mis is en schrijf de goede regel op.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Worksheet 3a tells students to type the program and read Python's message, and 3b also asks which message they get. Both are in the in-class basic route, while the lesson plan reserves computers for opdracht 4, 6 and 7 (\"De rest is op papier\") and the slide 15 notes say starting a computer costs too much time.",
+        "voorstel": "3a: \"Dit programma geeft deze foutmelding: `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value`. Wat is er mis met `saldo = saldo + bedrag`? Schrijf ook de goede regel op.\" 3b: \"Je krijgt deze foutmelding: `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`. Leg uit hoeveel waarden Python meegeeft aan `storten` en hoeveel parameters de methode heeft. Schrijf ook de goede regel op.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Ronde 2: je mag alleen iets tegen de eigenaar roepen. \"Noor, stort 30.\" Noor schrijft 50.",
+        "uitleg": "In ronde 1 the teacher crosses out Noor's balance and writes -30 on her card. No step restores it to 20. From -30, depositing 30 gives 0, not 50, so the game and worksheet table b no longer match what is on the card. The speaker notes of slide 3 have the same gap.",
+        "voorstel": "Voeg vóór ronde 2 toe (ook in de notities van slide 3): \"Zet het saldo van Noor eerst weer op 20.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In round 1 the teacher crosses out Noor's balance and writes -30, and neither the lesson plan nor the slide 3 notes restore it to 20. Round 2 then has her write 50 after depositing 30, which only works from 20.",
+        "voorstel": "Voeg vóór ronde 2 toe, in het lesplan en in de notities van slide 3: \"Streep -30 door en zet het saldo van Noor weer op 20.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Veelgemaakte fouten: `self` weglaten in de parameters of bij `helderheid` (dan een `UnboundLocalError` of `NameError`)",
+        "uitleg": "Leaving `self` out of the parameters (`def dimmen():`) and calling `a.dimmen()` raises `TypeError: Lamp.dimmen() takes 0 positional arguments but 1 was given`, not `UnboundLocalError` or `NameError`. This is the same kind of error as in opdracht 3b.",
+        "voorstel": "Veelgemaakte fouten: `self` weglaten in de parameters (dan een `TypeError`) of bij `helderheid` (dan een `UnboundLocalError`), en de controle `if` vergeten (dan wordt de helderheid negatief)."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running `def dimmen():` and calling it on a lamp gives `TypeError: Lamp.dimmen() takes 0 positional arguments but 1 was given`. Leaving out `self.` before `helderheid` gives `UnboundLocalError` or `NameError`, depending on where it is left out, and no error at all if it is missing only left of the `=` inside the `if`.",
+        "voorstel": "Veelgemaakte fouten: `self` weglaten in de parameters (dan een `TypeError`), `self.` weglaten bij `helderheid` (meestal een `UnboundLocalError` of `NameError`; staat het alleen links van de `=` niet, dan verandert de lamp niet), en de controle `if` vergeten (dan wordt de helderheid negatief).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.",
+        "uitleg": "The same slide says \"Verdiepingsroute: opdracht 3c en 5\" for work in class, and the lesson plan table marks opdracht 5 as \"in de les, op papier\" for that route. \"Opdracht 4 en verder is huiswerk\" includes opdracht 5.",
+        "voorstel": "Opdracht 4 is huiswerk; wat niet af is ook. Klaar? Opdracht 7."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 17, 1 minuut.** Vooruitblik: wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen?",
+        "uitleg": "The per-slide durations (4+4+3+1+1+5+2+5+2+3+2+2+5+8+3+1) add up to 51 minutes for a 50-minute lesson. Slide 16 takes 3 minutes from 0:47 to 0:50, which leaves no time for slide 17; the slide notes put slide 17 at 0:49, inside the exit ticket.",
+        "voorstel": "Shorten one earlier step by one minute (for example independent work to 7 minutes) and shift the times so that the exit ticket ends at 0:49."
+      },
+      "tweede": null
+    }
+  ]
+}

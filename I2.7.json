@@ -1,0 +1,122 @@
+{
+  "les": "I2.7",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.7-leren-door-belonen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "C wordt 0,66, de hoogste schatting. Hoe beter de schatting klopt, hoe kleiner de stappen.",
+        "uitleg": "With a fixed step of 0.2, the step size is 0.2 × |reward − estimate|. It does not shrink as the estimate gets more accurate. For example, if C (true chance 0.7) has estimate 0.70 and gives nothing, the step is 0.14. That is larger than the step of 0.10 at draw 1, when nothing was known yet. Students would learn that the estimates settle down by themselves.",
+        "voorstel": "C wordt 0,66, de hoogste schatting. Hoe dichter de beloning bij de schatting ligt, hoe kleiner de stap."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The step is 0.2 × |reward − estimate|, so it depends on how far the outcome is from the estimate, not on how accurate the estimate is. Running it: C at its true chance of 0.70 that gives nothing moves 0.14, more than the 0.10 of draw 1 when nothing was known, and the lesson does not correct this elsewhere.",
+        "voorstel": "C wordt 0,66, de hoogste schatting. Hoe dichter de schatting al bij de beloning ligt, hoe kleiner de stap.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/SchattingSpoor.vue",
+        "citaat": "<span>verandering (0,2 maal verrassing)</span>",
+        "uitleg": "The label is hardcoded, but verkennen.json lets students set `stap` to 0.1, 0.5 or 1. With stap = 1, the first draw shows \"verandering (0,2 maal verrassing)\" next to +0,50 for a surprise of 0.50, which is wrong arithmetic on screen.",
+        "voorstel": "Build the label from the prop: `verandering ({{ String(props.stap).replace('.', ',') }} maal verrassing)`."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The label in SchattingSpoor.vue is the fixed text \"0,2 maal verrassing\", while verkennen.json offers steps 0.1, 0.2, 0.5 and 1, and its fourth task asks students to set the step to 1. Running the component's calculation with step 1 gives a change of +0,50 for a surprise of 0,50 at draw 1, next to a label that says 0,2 times.",
+        "voorstel": "<div class=\"sch-regel\"><span>verandering ({{ String(props.stap).replace('.', ',') }} maal verrassing)</span><b>{{ plus(nu.verandering!) }}</b></div>",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "De schattingen kloppen nu goed. Waarom haalt het programma toch minder munten dan bij a?",
+        "uitleg": "According to the answer key, the estimates with epsilon=1 are about 0.17, 0.59 and 0.90, while the true chances are 0.3, 0.5 and 0.7. They are off by up to 0.20. Only their order is right, so a student comparing the numbers will think something went wrong.",
+        "voorstel": "De volgorde van de schattingen klopt nu. Waarom haalt het programma toch minder munten dan bij a?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Na 100 trekkingen liggen de schattingen nog dicht bij 0 en dicht bij elkaar, dus kiest het vaker de verkeerde automaat.",
+        "uitleg": "This does not hold for the automaton that is chosen most. With step 0.05, after about 60 draws its estimate has covered 1 − 0.95^60 ≈ 95% of the way to its true chance (0.3, 0.5 or 0.7). Only the rarely tried automata stay near 0: after about 7 draws they have covered only about 30%. That is why a better automaton is slow to overtake the first favourite.",
+        "voorstel": "Met een kleine stap leert het programma te langzaam. De schatting van een automaat die je weinig trekt, blijft lang dicht bij 0, ook als hij de beste is. Daardoor blijft het programma langer een slechtere automaat kiezen."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Alle schattingen beginnen op 0; bij een gelijke stand kiest het programma A.",
+        "uitleg": "The function `beste` in opdracht 6 picks the first highest estimate in the order A, B, C. If B and C are tied above A (for example both 0.2 after one coin each), it picks B, not A.",
+        "voorstel": "Alle schattingen beginnen op 0; bij een gelijke stand kiest het programma de eerste in de rij A, B, C."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Ook goed: \"nee\", als de leerling erbij zegt dat er nog maar weinig trekkingen over zijn.",
+        "uitleg": "Opdracht 3 on the worksheet gives no total number of draws and says nothing about how many are left, so a student has no basis for this argument. A \"nee\" based on the table (F 0,74 against E 0,46) is not covered by the key.",
+        "voorstel": "Add to opdracht 3c on the worksheet, for example \"Je mag nog twintig keer trekken.\", or say in the key how to judge \"nee, want F staat op 0,74 en E op 0,46\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Opdracht 4b en 6 zijn huiswerk.",
+        "uitleg": "For the advanced route only 4a is done in class. The lesson plan says \"4a in de les, de rest thuis\", so 4b, 4c and 4d are all homework. The speaker note names only 4b.",
+        "voorstel": "Voor de verdiepingsroute zijn 4b tot en met 4d huiswerk; opdracht 6 is voor iedereen huiswerk."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "de vaktaal is \"actie\"; die noem ik later pas.",
+        "uitleg": "The term is never introduced later. The lesson plan says \"Engelse vaktaal zoals omgeving, actie, Q-waarde, epsilon-greedy en discount komt niet voor\", and the note on slide 7 also says these words are left out.",
+        "voorstel": "Het woord keuze is gewoon Nederlands; de vaktaal \"actie\" gebruik ik in deze les niet."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "3. Waarom kiest het systeem soms willekeurig?",
+        "uitleg": "Learning goal 3 also asks students to point out in the code where this happens, and both the speaker note and the answer key expect `if random.random() < 0.2` for this question. The exit-ticket question only asks why, so students will not give the code line.",
+        "voorstel": "3. Waarom kiest het systeem soms willekeurig? En welke regel in de code zorgt daarvoor?"
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "les": "L4.3",
+  "map": "lessen/L-netwerken/L4-netwerkbeveiliging/L4.3-eindopdracht-netwerk-ontwerpen-beveiligen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "slides.md",
+        "citaat": "**4. Wat het dekt en niet dekt.** Vreemde adressen komen er niet in. Een gelekt wachtwoord wel.",
+        "uitleg": "The rule is 'poort 22 alleen voor het adres van de beheerder'. An attacker with the leaked password who connects from another address is dropped by the firewall before any login prompt. A leaked password only helps someone who also comes in via the allowed address, for example through the admin's laptop or home network. Students would learn that a source-address rule does nothing against stolen passwords. The same claim is in the slide 5 and 9 notes, control questions 2 and 3, the lesplan, the worksheet example row and the answer key (also Dolfijn row 4, 'een gelekt wachtwoord én een gestolen tweede stap').",
+        "voorstel": "Vreemde adressen komen er niet in, ook niet met een gelekt wachtwoord. Grens: wie via het toegelaten adres binnenkomt (bijvoorbeeld met malware op de laptop van de beheerder), houdt de firewall niet tegen. (Pas ook de controlevragen, de voorbeeldrij en het antwoordmodel zo aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "A rule that allows port 22 only from the administrator's address drops every other source before any login, so a leaked password alone does not get an attacker in. The limit only applies to someone who comes in through the allowed address, such as via a taken-over laptop or home network of the administrator, and the lesson never says this.",
+        "voorstel": "Slide 9, stap 4: \"Vreemde adressen komen er niet in, ook niet met een gelekt wachtwoord. Wie de laptop of het thuisnetwerk van de beheerder overneemt, komt er wel door.\" Grens in de voorbeeldrij en bij controle 2 en 3: \"een aanvaller die via de overgenomen laptop van de beheerder binnenkomt\". Stap 5: \"Restrisico: de laptop van de beheerder kan worden overgenomen. Een tweede stap bij het inloggen (E2.3) maakt de kans kleiner dat de aanvaller dan binnenkomt.\" Pas ook de docentnotities, het lesplan en rij 4 van Dolfijn zo aan.",
+        "bron": "https://wiki.ubuntu.com/UFW",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie B kiest, legt uit waarom, maar geeft geen grens (niveau 2).",
+        "uitleg": "The rubric puts 'Maatregelen zonder grens' at niveau 1, and niveau 2 requires 'een concrete grens'. Option B has no limit, so it is niveau 1. The lesplan repeats the error ('B geeft een reden maar geen grens (niveau 2)').",
+        "voorstel": "Wie B kiest, legt uit waarom, maar geeft geen grens (nog steeds niveau 1). (Ook in het lesplan bij moment 3 aanpassen.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Option B, \"Een firewall, want hij houdt vreemden uit\", gives no limit. The rubric puts measures without a limit at level 1 and requires a concrete limit for level 2, so both the slide note and the lesplan assign the wrong level.",
+        "voorstel": "Slides: \"Wie B kiest, legt uit waarom, maar geeft geen grens (nog steeds niveau 1).\" Lesplan, moment 3: \"A noemt alleen de maatregel en B geeft wel een reden maar geen grens (allebei niveau 1), D kiest niet.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "maatregel 2 (de naam met certificaat) bij de naam die de resolver omzet.",
+        "uitleg": "A certificate plays no part in DNS resolution. The browser checks it during the TLS handshake with the server, after the resolver has returned the address. Also, 'de naam die de resolver omzet' is not one of the four network layers that worksheet step 6 asks for.",
+        "voorstel": "maatregel 2 (de naam met certificaat) bij de toepassing: de browser controleert bij het opzetten van TLS of het certificaat bij de naam hoort."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The resolver only turns the name into an address; the browser checks the certificate afterwards, while setting up the secured connection with the server (RFC 9110, section 4.3). \"De naam die de resolver omzet\" is also not one of the four network layers that worksheet step 6 asks for.",
+        "voorstel": "maatregel 2 (de naam met certificaat) bij de toepassingslaag: bij het opzetten van TLS controleert de browser of het certificaat bij de naam van de site hoort.",
+        "bron": "https://www.rfc-editor.org/rfc/rfc9110.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| de tussenman kan de naam niet krijgen | een klant die de naam niet nakijkt; een nepsite met eigen slotje (L4.2) |",
+        "uitleg": "Threat 2 is a fake site with a nearly identical name, not a man in the middle. A certificate for the real name does nothing to stop a look-alike site, which can have its own certificate. The 'wat dekt het' cell therefore describes a different threat. Only 'klanten vertellen hoe de echte naam eruitziet' addresses threat 2.",
+        "voorstel": "Wat dekt het: een klant die de echte naam kent en nakijkt, herkent de nepsite; het certificaat bewijst dan dat hij echt met die naam verbonden is."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Dolfijn threat 2 is a look-alike site with a nearly identical name, not a man in the middle. A certificate for the real name does not stop such a site, which can have its own certificate, as the limit cell in the same row says.",
+        "voorstel": "Wat dekt het: \"een klant die de echte naam kent en nakijkt, herkent de nepsite; het certificaat laat dan zien dat hij echt met die naam verbonden is\".",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| 2 | 10 | Welke zin is een goed restrisico? | B (een beheerder met een gelekt wachtwoord komt erin) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |",
+        "uitleg": "The teacher is told to have a student explain the difference between 'grens' and 'restrisico', but the lesson never makes it clear. The correct restrisico answer is the same sentence as the example 'grens' (worksheet example row, slide 5). The definitions ('wat een maatregel niet tegenhoudt' and 'wat overblijft als de maatregel genomen is') amount to the same. Vwo students writing the restrisico per measure would just copy the 'grens' column.",
+        "voorstel": "Grens: welke aanval één maatregel niet tegenhoudt. Restrisico: wat er na alle maatregelen samen nog mis kan gaan, wat dat voor de organisatie betekent en wat zij ermee doet (accepteren, verkleinen of voorbereiden)."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "deels",
+        "ernst": 2,
+        "uitleg": "The correct residual-risk answer in control 2 is the same as the example limit, and the two definitions barely differ, although the teacher is told to have a student explain the difference. The first reader's fix (only after all measures together) conflicts with the lesson and rubric, which tie residual risk to a measure, and slide 9 step 5 also mixes in cost.",
+        "voorstel": "\"Grens: welke aanval de maatregel niet tegenhoudt. Restrisico: wat er daardoor na de maatregel nog mis kan gaan voor de organisatie, en wat zij daarmee doet (accepteren, verkleinen of voorbereiden).\" Voorbeeld: grens \"een aanvaller via de overgenomen laptop van de beheerder\"; restrisico \"die aanvaller kan dossiers lezen of veranderen; de praktijk verkleint dit met een tweede stap en updates\". Haal \"Wat het kost\" uit het restrisico op slide 9, of noem het apart als afweging, en pas controle 2 op dit onderscheid aan.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Het verschil staat in niveau 2: havo vier dreigingen en één restrisico, vwo vijf dreigingen (waarvan één uit de gekozen indeling) en een afweging bij het restrisico.",
+        "uitleg": "In the rubric table, niveau 2 only mentions 'vwo vijf'. The threat that follows from the chosen architecture and the trade-off (afweging) are listed under niveau 3 (parts 2 and 4). A vwo pair with five threats, none from the architecture, and no trade-off gets niveau 2 by the table but not by this paragraph.",
+        "voorstel": "Zet in de rubriek bij niveau 2 van onderdeel 2 en 4 wat vwo extra moet doen (een dreiging uit de gekozen indeling; een afweging), in antwoorden.md, lesplan.md en op het werkblad."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The text says havo and vwo differ at level 2, including a threat from the chosen design and a trade-off for vwo. The level 2 cells only mention \"vwo vijf\", while the design threat and trade-off appear under level 3, so the same vwo work can be graded two ways.",
+        "voorstel": "Niveau 2, onderdeel 2: \"Minstens vier dreigingen (vwo vijf, waarvan één uit de gekozen indeling), elk met plek, handeling, eigenschap die klopt en passief of actief.\" Niveau 2, onderdeel 4: \"Een restrisico dat bij een maatregel hoort en wat de organisatie ermee kan (vwo: bij elke maatregel, met één afweging tegen een alternatief).\" Pas dit aan in antwoorden.md, lesplan.md en op het werkblad, en controleer dat niveau 3 meer vraagt dan dit.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Bij het restrisico weegt vwo per maatregel veiligheid af tegen gemak of kosten.",
+        "uitleg": "Worksheet step 5 asks vwo to write what remains for each measure, but to weigh only one measure: 'Weeg daarna één maatregel af tegen een alternatief'.",
+        "voorstel": "Bij het restrisico schrijft vwo per maatregel op wat er overblijft en weegt één maatregel af tegen een alternatief (veiligheid tegenover gemak of kosten)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "4. Wat moet je thuis nog doen?",
+        "uitleg": "The lesplan question is 'Hoeveel minuten heb je thuis nog nodig, en wat moet je nog doen?'. The answer key expects 'Een getal en een lijstje', and the slide note says '(in minuten)'. Students reading the slide will not write down the minutes.",
+        "voorstel": "4. Hoeveel minuten heb je thuis nog nodig, en wat moet je nog doen?"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 4 en 7 zijn animaties; terugklikken werkt.",
+        "uitleg": "Slide 7 shows <Verloop />, which has no clicks. The component says 'Geen klikken: het beeld staat stil.' Only slide 4 (and the click build-ups elsewhere) animates.",
+        "voorstel": "Slide 4 is een animatie; terugklikken werkt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "components/BeweegwijsNet.vue",
+        "citaat": "<div class=\"bn-kaart\">",
+        "uitleg": "The network drawing has five boxes but no connection lines. Students cannot see what is connected to what, for example whether the wifi reaches the server. The rubric itself requires a 'Duidelijk schema met verbindingen'.",
+        "voorstel": "Draw the connection lines: Internet–Router, Router–Server, Router–Wifi and Beheerder–Internet (in both the wide and narrow layouts)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Schrijf eerst op wat jullie verwachten dat er mis kan gaan, per onderdeel dat je ziet.",
+        "uitleg": "On slide 3 students see no parts yet: the network only appears on slide 4, and the lesplan says 'Laat het netwerk nog niet zien'.",
+        "voorstel": "Schrijf eerst op wat er volgens jullie mis kan gaan bij een praktijk met patiëntgegevens, een wachtkamer en een website."
+      },
+      "tweede": null
+    }
+  ]
+}

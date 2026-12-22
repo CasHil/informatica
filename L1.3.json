@@ -1,0 +1,37 @@
+{
+  "les": "L1.3",
+  "map": "lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "## Opdracht 4: Redeneer over het herstel (vwo)",
+        "uitleg": "The worksheet marks exercise 4 as vwo only, so havo students will think they should skip it. The lesson plan sets it as havo homework: \"havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g)\" and \"Redeneren (4) en Python (5a tot en met 5g) zijn huiswerk\". The speaker notes of slide 15 also leave it out: \"Huiswerk: opdracht 5 (computer) voor allebei; havo doet a tot en met g\".",
+        "voorstel": "Werkblad: \"## Opdracht 4: Redeneer over het herstel (vwo in de les, havo thuis)\". Notities slide 15: \"Huiswerk: havo opdracht 4 en 5a tot en met 5g; vwo opdracht 5.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The worksheet heading marks exercise 4 as \"(vwo)\", while the lesson plan makes it havo homework in three places (the homework line, the exercise table and the differentiation section). The speaker notes on slide 15 name only exercise 5 as homework, so a havo student or a teacher following the notes would skip exercise 4.",
+        "voorstel": "Werkblad: \"## Opdracht 4: Redeneer over het herstel (vwo in de les, havo als huiswerk)\". Notities slide 15: \"Huiswerk: havo maakt opdracht 4 en 5a tot en met 5g; vwo maakt opdracht 5.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/Handdruk.vue",
+        "citaat": "Na een vaste tijd, de time-out, neemt hij aan dat het stuk kwijt is.",
+        "uitleg": "The animation says the time-out is a fixed time. The lesson plan's misconception table lists \"Een vast aantal seconden voor altijd\" as a non-example of a time-out. Real TCP also adapts its retransmission time-out to the measured round-trip time.",
+        "voorstel": "Na een bepaalde wachttijd, de time-out, neemt hij aan dat het stuk kwijt is."
+      },
+      "tweede": null
+    }
+  ]
+}

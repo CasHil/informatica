@@ -1,0 +1,124 @@
+{
+  "les": "Q4.1",
+  "map": "lessen/Q-maatschappij/Q4-cultuur/Q4.1-kunst-muziek-en-games",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Met zicht krijgt de winnaar bijna twee keer zoveel luisteraars, sommige nummers krijgen er geen, en elke wereld heeft een andere winnaar.",
+        "uitleg": "\"A different winner in every world\" is given as part of the difference between the two rows, but it doesn't distinguish them. The table just above shows that without sight the winners also all differ (nummer 7, 1, 6), as they do with sight (7, 3, 2). A student who correctly writes that the winner changes in both rows could be marked wrong.",
+        "voorstel": "Met zicht krijgt de winnaar bijna twee keer zoveel luisteraars en blijven sommige nummers bijna of helemaal leeg. In beide rijen kan de winnaar per wereld verschillen, maar met zicht wordt de toevallige winnaar veel groter."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the component code gives winners 7, 1, 6 without sight and 7, 3, 2 with sight, so a changing winner occurs in both rows and is not a difference between them. A student who notes this correctly does not match the model answer for 1d.",
+        "voorstel": "(T2) Met zicht krijgt de winnaar bijna twee keer zoveel luisteraars en krijgen sommige nummers er geen. De winnaar verschilt in beide rijen van wereld tot wereld, maar met zicht loopt de toevallige winnaar veel verder uit. Een goed antwoord noemt het verschil én zegt dat de nummers even goed zijn.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "'Elke wereld krijgt een andere winnaar', 'Alle nummers krijgen evenveel'",
+        "uitleg": "The correct answer of check 2 teaches that the winner is always different in each world. In the model, the winner is random among 8 numbers, so worlds can and do share a winner (with 9 or more worlds it is certain). With the 6 worlds the button allows, the chance that all winners differ is only about 8% for random winners. The real point is that the winner can't be predicted.",
+        "voorstel": "Optie C: 'Welk nummer wint, kun je niet voorspellen' (pas ook de toelichting en ‘elke wereld een andere winnaar’ in lesplan.md aan)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the component with sight gives winners 7, 3, 2, 8, 3, 2 for worlds 1 to 6, so numbers 3 and 2 each win twice within the six worlds the button allows. The correct option of check 2 is therefore literally false; the real point is that you can't predict the winner.",
+        "voorstel": "Optie C in slides.md: 'Welk nummer wint, kun je niet voorspellen'. In lesplan.md bij moment 2: 'C (de winnaar kun je niet voorspellen)'. Pas in de notitie bij slide 5 en bij 1d in antwoorden.md 'elke wereld een andere winnaar' aan naar 'de winnaar verschilt van wereld tot wereld'.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Kernvraag: \"Moeten streamingdiensten kleine artiesten meer betalen, ook als mijn abonnement duurder wordt?\"",
+        "uitleg": "The model example of a signed-off milestone 1 is a plain yes/no question. Criterion 3 in the same file says the core question must not be answerable with only yes or no (\"niet met ja of nee alleen\"), and lesplan.md says the same. The teacher could reject student questions of exactly this form, or be unable to explain why the example passes.",
+        "voorstel": "Kernvraag: \"Hoe moeten streamingdiensten hun geld verdelen, zodat kleine artiesten een eerlijke kans krijgen en luisteren betaalbaar blijft?\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The example \"Moeten streamingdiensten kleine artiesten meer betalen, ook als mijn abonnement duurder wordt?\" can be answered with just yes or no. Criterion 3 in the same file, and in lesplan.md, says a core question must not be like that, so the signed-off example fails its own checklist.",
+        "voorstel": "Kernvraag: \"Wat weegt zwaarder: dat kleine artiesten meer verdienen, of dat mijn abonnement betaalbaar blijft?\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Welk nummer wint, bepaalt dan vooral het toeval aan het begin, niet de kwaliteit.",
+        "uitleg": "This is stated as a general truth about people seeing others' choices. The model cannot show that quality doesn't matter, because all songs are equally good by construction. In Salganik et al. the best songs rarely did poorly and the worst rarely did well. It also conflicts with the slides.md note \"In de echte wereld speelt kwaliteit ook mee\".",
+        "voorstel": "Als mensen zien wat anderen kiezen, trekt het populaire nummer nog meer luisteraars. In dit model, waarin alle nummers even goed zijn, beslist het toeval aan het begin wie wint. In het echt speelt kwaliteit ook mee, maar die beslist niet alleen."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The 'kern' in verkennen.json states generally that chance rather than quality mainly decides, but the model makes all songs equally good and so cannot show that. Salganik et al. found success was partly determined by quality: the best songs rarely did poorly and the worst rarely did well.",
+        "voorstel": "Als mensen zien wat anderen kiezen, trekt het populaire nummer nog meer luisteraars. In dit model zijn alle nummers even goed, dus hier beslist het toeval aan het begin wie wint. In het echt speelt kwaliteit ook mee, maar die beslist niet alleen.",
+        "bron": "https://www.princeton.edu/~mjs3/salganik_dodds_watts06_full.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "'Nieuwe makers vallen minder op, want de populairste nummers krijgen de meeste luisteraars'",
+        "uitleg": "The model example of a checkable reason is circular. The most popular songs are by definition the ones with the most listeners, so the \"want\" clause cannot be checked in any meaningful way and does not explain why new makers are noticed less. The same sentence is the model in lesplan.md and antwoorden.md, so students may learn that a tautology counts as a reason.",
+        "voorstel": "'Nieuwe makers vallen minder op, want mensen die zien wat al vaak beluisterd is, kiezen dat vaker' (ook in lesplan.md en antwoorden.md)."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "\"De populairste nummers krijgen de meeste luisteraars\" is true by definition, so it gives nothing to check and does not explain why new makers are noticed less. It is the model reason on slide 13 and in lesplan.md, and antwoorden.md uses the same 'want' clause; the actual mechanism (being seen leads to being chosen) is missing.",
+        "voorstel": "'Nieuwe makers vallen minder op, want luisteraars kiezen vaker nummers die al veel beluisterd zijn' (slides.md en lesplan.md). In antwoorden.md: \"Nieuwe makers hebben het moeilijk, want luisteraars kiezen vaker nummers die al veel beluisterd zijn (de lus van de hitlijst).\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/Planning.vue",
+        "citaat": "mijlpalen: ['1  Stelling, invalshoeken en kernvraag']",
+        "uitleg": "The route slide lists milestone 1 without the claim. The sign-off checklist in lesplan.md and antwoorden.md also requires a claim with a \"want\" (3d), and the worksheet says milestone 1 is all of opdracht 3. A student could think they are done after 3c.",
+        "voorstel": "'1  Stelling, invalshoeken, kernvraag en bewering' (ook in de docentnotitie bij die slide)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "1. Maken, verspreiden of kiezen? Noem een voorbeeld",
+        "uitleg": "The exit-ticket slide asks for one example. lesplan.md asks \"Noem bij elke plek een voorbeeld\", i.e. three examples. Students following the slide will hand in less than the teacher expects.",
+        "voorstel": "Maken, verspreiden, kiezen: noem bij elke plek een voorbeeld"
+      },
+      "tweede": null
+    }
+  ]
+}

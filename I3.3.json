@@ -1,0 +1,94 @@
+{
+  "les": "I3.3",
+  "map": "lessen/I-cognitive-computing/I3-toepassen/I3.3-gradienten-volgen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "De stap is groter dan de afstand tot de bodem en springt over het dal. Aan de overkant is het steiler",
+        "uitleg": "Stepping past the bottom does not by itself make the error grow. It grows only if you land farther from the bottom than you started, i.e. the step is more than twice the distance. With one knob and step size 0.004, each step multiplies the distance by 1 − 0.004·408 = −0.63: the ball jumps over the valley and still converges. The explorer in verkennen.json says this too (\"Met 0,004 springt de bol heen en weer, maar ... vindt hij de bodem\"). The same shortcut is in answer 3d, the speaker notes of slide 12 and lesplan.md.",
+        "voorstel": "De stap is zo groot (meer dan twee keer de afstand tot de bodem) dat je aan de overkant verder van de bodem uitkomt dan waar je begon. Daar is het steiler, dus de volgende stap is nog groter en de fout groeit. (Pas ook antwoord 3d, de notities bij slide 12 en het lesplan zo aan.)"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the fixed-b case shows that step size 0.003 or 0.004 jumps past the bottom and still converges; the error grows only when the step is more than twice the distance to the bottom. The general rule in exit-ticket answer 3 is therefore wrong, and the same shortcut is in the slide 12 notes and lesplan.md, although verkennen.json says 0.004 finds the bottom. The specific outcome in answer 3d (step size 0.01) is right, but its reasoning skips the same condition.",
+        "voorstel": "Exit-ticket 3: De stap is zo groot (meer dan twee keer de afstand tot de bodem) dat je aan de overkant verder van de bodem uitkomt dan waar je begon. Daar is het steiler, dus de volgende stap is nog groter en de fout groeit in plaats van te dalen. (Pas ook antwoord 3d, de notities bij slide 12 en het lesplan zo aan.)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "ronde 1, f is 299,00, helling_a is min 480, helling_b is min 94",
+        "uitleg": "The code on this slide uses h = 0.001, not 0.01. fout(0.001, 0) = 299 − 0.482 + 0.000204 = 298.518204, so helling_a = −481.8 (about −482). The value −480 belongs to h = 0.01 (worksheet exercise 4). helling_b = −93.99 ≈ −94, and a ≈ 0.96 and b ≈ 0.19 are still correct. lesplan.md (voordoen, slide 14) has the same −480.",
+        "voorstel": "ronde 1, f is 299,00, helling_a is ongeveer min 482, helling_b is min 94 (ook aanpassen in lesplan.md; in opdracht 4, met stapje 0,01, is het min 480)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "With h = 0.001, as in the slide's code, helling_a = -481.8 and helling_b = -94.0; -480 only comes out with a step of 0.01. The new values a ≈ 0.96 and b ≈ 0.19 are still correct, and lesplan.md repeats the -480 for slide 14.",
+        "voorstel": "ronde 1, f is 299,00, helling_a is ongeveer min 482, helling_b is ongeveer min 94, a wordt 0,96 en b 0,19. (Ook aanpassen in lesplan.md. In de notitie 'De eerste stap vanaf (0, 0) heeft helling min 480' erbij zetten: met stapje 0,01, zoals in opdracht 4.)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Stapgrootte 0,005: de fout loopt uit de hand (een enorm getal, orde 10 tot de macht 25)",
+        "uitleg": "The order of magnitude is far off. The largest curvature of fout(a, b) is about 420.8, so with step 0.005 the deviation is multiplied by 1 − 0.005·420.8 = −1.104 each round. After 1000 rounds a is about −1·10^43 and the error is about 10^88, not 10^25.",
+        "voorstel": "Stapgrootte 0,005: de fout loopt uit de hand (een enorm getal, orde 10 tot de macht 88)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "afgewezen",
+        "ernst": 1,
+        "uitleg": "Running the program with step size 0.005 gives a ≈ -3.5·10^11 and an error of 2.6·10^25, so the answer key is right. The 10^88 estimate assumes exact arithmetic, but in floating point the values stop changing before round 300.",
+        "voorstel": "",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Zet de bol hoog op de helling en laat hem rollen met stapgrootte 0,004 en daarna met 0,005. Wat is het verschil?",
+        "uitleg": "The given answer (0.004 finds the bottom) fails for many high starting points, because Dal3D stops the path once the ball leaves a ∈ [−0.25; 1.75]. Example: from a = 1.5, b = 5 (error about 305, visible) the a-gradient is about 490, so the first step with 0.004 goes to a ≈ −0.46. The ball then shows \"buiten beeld\" with 0.004 too. From a = 0, b = 2.7 the answer does hold.",
+        "voorstel": "Zet de bol op ongeveer a = 0 en b = 2,7 en laat hem rollen met stapgrootte 0,004 en daarna met 0,005. Wat is het verschil?"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Dal3D stops the path as soon as the ball leaves the plotted area, and from many high points this happens on the first step with 0.004 too (for example from a = 1.5, b = 5). Of the sampled visible starting points with an error above 200, about 77% go out of view with 0.004, contradicting the given answer; from a = 0, b = 2.7 the answer holds.",
+        "voorstel": "Zet de bol ongeveer op a = 0 en b = 2,7 en laat hem rollen met stapgrootte 0,004 en daarna met 0,005. Wat is het verschil?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Ik sorteer de briefjes op vraag 1: wie 5,30 of 1,06 antwoordt, vergeet het delen door 0,01 of het minteken.",
+        "uitleg": "1,06 is not an answer to question 1 (the slope, 530). antwoorden.md lists 1,06 as a mistake on question 2 (\"alleen de stap\"). lesplan.md says that for question 1 the mistakes are 5,30 (not divided by 0.01) and \"omhoog\" (following the slope).",
+        "voorstel": "Ik sorteer de briefjes op vraag 1: wie 5,30 antwoordt, deelt niet door 0,01; wie \"omhoog\" antwoordt, volgt de helling."
+      },
+      "tweede": null
+    }
+  ]
+}

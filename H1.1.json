@@ -1,0 +1,116 @@
+{
+  "les": "H1.1",
+  "map": "lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Elk gegeven in het verhaal is een attribuut van één entiteit.",
+        "uitleg": "This is false for this story. \"Betaald\" is a data item in the story but belongs to no single entity. antwoorden.md says it belongs to \"de combinatie van lid en toernooi\", and lesplan.md says \"niet bij het lid en niet bij het toernooi, maar bij allebei samen\". The sentence on slide 10 pushes students toward the misconception the lesson plan lists (\"'Betaald' hoort bij het lid\").",
+        "voorstel": "Een attribuut is één gegeven, bijvoorbeeld het geboortejaar van een lid."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The story in werkblad.md includes \"De club houdt ook bij of een inschrijving al betaald is\", and antwoorden.md and the notes on the last slide say this belongs to lid and toernooi together, not to one entity. Slide 10 shows the absolute claim on clicks 1 and 2, its diagram leaves out \"betaald\", and nothing there qualifies it.",
+        "voorstel": "Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid. (Vervang de zin in `zeg` op slide 10 bij klik 1 én klik 2.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "Elk gegeven is een attribuut van één entiteit.",
+        "uitleg": "Same false generalisation in the takeaway (\"kern\"). Whether an enrolment is paid (\"betaald\") belongs to the combination of lid and toernooi, not to one entity (see antwoorden.md and the notes on the last slide).",
+        "voorstel": "Een entiteit is een soort ding waar je gegevens van bewaart. Een attribuut is één gegeven, bijvoorbeeld over een entiteit."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The \"kern\" for dia 10 in verkennen.json says every data item is an attribute of one entity. The same Smash story has \"betaald\", which antwoorden.md assigns to the combination of lid and toernooi.",
+        "voorstel": "Een entiteit is een soort ding waar je gegevens van bewaart. Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "Schrijf bij elke situatie het verband op, in twee zinnen.",
+        "uitleg": "Each situation in opdracht 4 is already given as two sentences, one per side. A student can simply copy them and never say whether it is één-op-veel or veel-op-veel, although the answer key expects that name (\"**a.** Eén-op-veel. ...\").",
+        "voorstel": "Schrijf bij elke situatie of het verband één-op-veel of veel-op-veel is, en geef bij beide vragen het antwoord (bij één A, hoeveel B? en bij één B, hoeveel A?)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "deels",
+        "ernst": 1,
+        "uitleg": "The instruction does ask for \"het verband\", but it never explicitly asks for the name (één-op-veel or veel-op-veel) that the answer key expects. Since each situation is already given with both sides, a student can just rephrase the two sentences and skip the name.",
+        "voorstel": "Schrijf bij elke situatie op of het verband één-op-veel of veel-op-veel is. Leg dat uit in twee zinnen, één voor elke kant.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Laat een of twee lijsten voorlezen, klik dan: lid, team, trainer, toernooi.",
+        "uitleg": "Slide 4 in slides.md has no clicks, v-click or component; it shows only the title and the instruction. Clicking will not reveal the four entities but will move on to slide 5.",
+        "voorstel": "Laat een of twee lijsten voorlezen en noem of schrijf dan op het bord: lid, team, trainer, toernooi."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Slide 4 in slides.md has only a title and one instruction line, with no clicks, v-click or component. A click therefore goes to slide 5 instead of revealing the four entities that lesplan.md mentions.",
+        "voorstel": "Laat een of twee lijsten voorlezen en schrijf dan op het bord: lid, team, trainer, toernooi.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Slide 6, 7, 9 en 10 hebben een animatie.",
+        "uitleg": "Slide 9 has no click steps (no `clicks:` and no `vanaf` values), while slides 12 (`clicks: 3`) and 14 (`clicks: 2`) do have animated diagrams and are missing from the list.",
+        "voorstel": "Slide 6, 7, 10, 12 en 14 hebben een animatie."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "en zegt of \"Joris\" een entiteit of een attribuut is (controle 5).",
+        "uitleg": "The control table in the same file defines controle 5 (slide 11) as \"is geboortejaar een attribuut van lid, ja of nee? En Sam?\", and the slide 11 notes agree. The Joris question on slide 10 is not controle 5. Joris is also neither option: he is one example of the entity Trainer.",
+        "voorstel": "en zegt wat \"Joris\" is (geen entiteit en geen attribuut, maar één trainer). Verwijder hier \"(controle 5)\"."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "VOORKENNIS (0:00 tot 0:04).",
+        "uitleg": "The slide 2 notes give it 0:00 to 0:04, but the slide 3 notes start at 0:03 (\"OVERZICHT (0:03 tot 0:04)\"), and lesplan.md gives slide 2 three minutes.",
+        "voorstel": "VOORKENNIS (0:00 tot 0:03)."
+      },
+      "tweede": null
+    }
+  ]
+}

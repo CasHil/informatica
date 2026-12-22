@@ -1,0 +1,67 @@
+{
+  "les": "I2.2",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "werkblad.md",
+        "citaat": "**e.** (vwo) Maak de stapjes tien keer zo klein: gebruik `range(0, 201)` en `range(0, 601)`, en deel door 100.",
+        "uitleg": "In 6b the student replaces `uren` and `cijfers` with the data of opdracht 3, and nothing tells them to restore the original data. A student working in order therefore gets a = 1.2, b = 2.5, fout 1.8 in 6e, and the same line from linear_regression in 6f. The answer key assumes the original eight points (6e: 0.7 / 2.72 / 2.1552; 6f: 0.7024 / 2.7143), so a correct run would be marked wrong.",
+        "voorstel": "**e.** (vwo) Zet eerst de oorspronkelijke acht uren en cijfers terug. Maak dan de stapjes tien keer zo klein: gebruik `range(0, 201)` en `range(0, 601)`, en deel door 100."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Opdracht 6b replaces the data with that of opdracht 3, and 6e and 6f never say to restore it. I ran it: with those data both the fine search and linear_regression give a = 1.2, b = 2.5 (fout 1.8), while the answer key expects 0.7, 2.72, 2.1552 and 0.7024, 2.7143 from the original eight points.",
+        "voorstel": "**e.** (vwo) Zet eerst de oorspronkelijke acht uren en cijfers van opdracht 1 terug. Maak dan de stapjes tien keer zo klein: gebruik `range(0, 201)` en `range(0, 601)`, en deel door 100. Wat worden *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu?",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/LijnPassen.vue",
+        "citaat": "x2: px(9), y2: py(klem(a.value * 9 + b.value)),",
+        "uitleg": "Clamping the end points to 0–10 changes the slope of the drawn line. With a = 1.3 and b = 3 (two clicks on 'a +0,5' from the start), y at x = 9 is 14.7 but is drawn as 10, so the line runs from (0, 3) to (9, 10) with slope 0.78 instead of 1.3. At x = 4 it is drawn at 6.1 while the formula gives 8.2, and the dashed distance lines (which use a*x+b) then don't end on the line. This happens in the class demo on slide 4 as soon as students ask for a steeper line.",
+        "voorstel": "Draw the line with unclamped end points and cut it off at the plot area with an SVG clipPath (and apply the same clip to the distance lines)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The code clamps each end point's y separately, which tilts the whole line: with a = 1.3 and b = 3 the drawn slope is 0.78, and at x = 4 the line is at 6.1 instead of 8.2. The dashed distance lines still end at a·x + b, so they miss the drawn line, and the picture no longer matches the formula or the total error on slide 4.",
+        "voorstel": "In components/LijnPassen.vue:\n1. In het script: `const clipId = 'lp-clip-' + Math.random().toString(36).slice(2)`\n2. In `lijn`: `x1: px(0), y1: py(b.value), x2: px(9), y2: py(a.value * 9 + b.value),`\n3. Bij de afstandslijnen: `:y2=\"py(a * x + b)\"`\n4. In de svg: `<clipPath :id=\"clipId\"><rect :x=\"L\" :y=\"py(10)\" :width=\"W - L - R\" :height=\"py(0) - py(10)\" /></clipPath>`, en zet de afstandslijnen en de lijn samen in `<g :clip-path=\"`url(#${clipId})`\"> ... </g>`.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/FoutSpoor.vue",
+        "citaat": "if (klaar.value) return `Alle kwadraten bij elkaar: ${nl(totaal.value, 1)}. Dat is de fout van deze lijn.`",
+        "uitleg": "The sentence rounds the total to 1 decimal while the sum box uses 2. For a = 0.7, b = 2.7 (the last exercise in verkennen.json, which expects 2,16) the screen shows 'fout: 2,16' and, below it, 'Alle kwadraten bij elkaar: 2,2. Dat is de fout van deze lijn.'",
+        "voorstel": "Use `nl(totaal.value, 2)` in this sentence."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slides 13 en 14, 4 minuten.**",
+        "uitleg": "The speaker notes give slide 13 0:31–0:32 and slide 14 0:32–0:34, which is 3 minutes. The plan's overview gives slides 12–15 0:28–0:35 (7 minutes): 3 for slide 12 plus 4 for slides 13 and 14 leaves no time for the check on slide 15 (0:34–0:35).",
+        "voorstel": "**Slides 13 en 14, 3 minuten.**"
+      },
+      "tweede": null
+    }
+  ]
+}

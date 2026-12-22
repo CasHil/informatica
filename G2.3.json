@@ -1,0 +1,116 @@
+{
+  "les": "G2.3",
+  "map": "lessen/G-algoritmiek/G2-berekenbaarheid/G2.3-het-stopprobleem",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "components/TuringLus.vue",
+        "citaat": "return `Stap ${s}: beide machines lezen een 1 en gaan een vakje naar rechts. Tot nu toe verschilt er niets.`",
+        "uitleg": "This text is shown for steps 1, 2 and 3, but it is false at step 3. Trace of B (1 1 0 1): step 1 goes to position 1, step 2 goes to position 2 (the 0), and step 3 reads that 0 and moves LEFT into state 'terug', while A reads a 1 and moves right. The step 4 text is also off: it says B 'staat op een 0 en gaat naar links', but in step 4 B reads a 1 in 'terug' and moves right onto the 0.",
+        "voorstel": "Gebruik de huidige tekst alleen voor stap 1 en 2. Stap 3: 'Machine A leest een 1 en gaat naar rechts. Machine B leest een 0 en gaat een vakje terug naar links, in de toestand terug.' Stap 4: 'Machine A leest een leeg vakje en stopt. Machine B leest een 1 en gaat weer naar rechts, naar de 0: die is nog bezig.'"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the rules on 111 and 1101 shows that at step 3, B reads the 0 and moves left into 'terug', so the text 'beide machines lezen een 1' is false there. At step 4, B reads a 1 in 'terug' and moves right onto the 0, but the text says it stands on a 0 and goes left.",
+        "voorstel": "Gebruik de huidige tekst alleen voor stap 1 en 2 (`s < 3`). Stap 3: 'Stap 3: machine A leest een 1 en gaat naar rechts. Machine B leest een 0 en gaat een vakje terug naar links, in de toestand terug.' Stap 4: 'Stap 4: machine A leest een leeg vakje en stopt in de toestand stop. Machine B leest een 1 en gaat weer naar rechts, naar de 0: die is nog bezig.'",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "verkennen.json",
+        "citaat": "\"antwoord\": \"Nee, niet naar verhouding. 97 kost 118 stappen, maar 7 meer dan 27. 871 kost er 178. Er is geen eenvoudige formule.\"",
+        "uitleg": "The question is 'Kost een groter getal altijd meer stappen?', but every start value the student can click shows that it does: 6, 7, 27, 97, 871 take 8, 16, 111, 118, 178 steps. A student will reasonably answer 'ja'. The evidence given ('niet naar verhouding') does not support the 'Nee'. A real counterexample is needed, e.g. 9 takes 19 steps and 10 only 6.",
+        "voorstel": "Nee. Bij de getallen hier lijkt het zo, maar 9 kost 19 stappen en het grotere getal 10 maar 6. Er is geen eenvoudige regel."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The clickable start values 6, 7, 27, 97, 871 take 8, 16, 111, 118, 178 steps, so every larger value shown takes more steps and nothing on screen supports 'Nee'. The answer 'Nee' is right, but needs a counterexample: 9 takes 19 steps and 10 takes only 6.",
+        "voorstel": "Nee. Bij de getallen hier lijkt het zo, maar 9 kost 19 stappen en het grotere getal 10 maar 6. Er is geen eenvoudige regel.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "<tr v-click=\"3\"><td>Onberekenbaar</td><td>Stopt dit programma?</td><td>Nee, voor geen enkel programma</td></tr>",
+        "uitleg": "Under the header 'Kan een programma het?', this reads as 'no, it cannot be done for any single program'. That is false and clashes with opdracht 3, where students decide this for programs 1 to 5, and with the lesson plan ('Van veel kleine programma's kun je het wel zeggen'). The intended meaning is that no program can do it for all programs. The notes of slide 15 quote the same phrase.",
+        "voorstel": "Nee: geen enkel programma kan dit voor alle programma's (pas ook het citaat in de notitie van slide 15 aan)."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Under 'Kan een programma het?', the cell 'Nee, voor geen enkel programma' reads as if this cannot be decided for any single program. That contradicts opdracht 3 (programs 1 to 5) and the lesson plan, which says it can be decided for many small programs.",
+        "voorstel": "Nee: geen enkel programma kan dit voor alle programma's. (Pas in de notitie van de controlevraag na deze tabel ook het citaat aan: de laatste rij zegt 'geen enkel programma kan dit voor alle programma's'.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Voor vwo, mondeling: Turing bouwde in 1936 een machine die een andere machine als tekst op de band leest en nadoet.",
+        "uitleg": "Turing did not build any such machine in 1936. The universal machine is a theoretical construction described on paper in his article on computable numbers. Students would learn that it was a physical device. The same 'Turing bouwde' appears in lesplan.md (slide 9) and antwoorden.md (6d).",
+        "voorstel": "Turing bedacht (beschreef op papier) in 1936 een machine die een andere machine als tekst op de band leest en nadoet. (Ook in lesplan.md en antwoorden.md 6d: 'bedacht' in plaats van 'bouwde'.)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Turing's 1936 paper describes the universal machine only theoretically ('It is possible to invent a single machine...'); he did not build it. 'Turing bouwde' in slides.md, lesplan.md and antwoorden.md 6d suggests a physical device.",
+        "voorstel": "slides.md: 'Voor vwo, mondeling: Turing bedacht in 1936 (op papier) een machine die een andere machine als tekst op de band leest en nadoet.' lesplan.md: 'Turing bedacht zo een machine die elke andere machine kan nadoen.' antwoorden.md 6d: 'Turing beschreef op papier zo'n machine die elke andere machine kan nadoen: het idee achter een computer die programma's uitvoert.'",
+        "bron": "https://www.cs.mun.ca/~kol/courses/6743-w15/papers/turing_oncomputablenumbers_1936.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "<tr><td>Gaat dit programma ooit eeuwig door?</td><td><span v-click=\"3\">Onmogelijk voor alle programma's</span></td></tr>",
+        "uitleg": "The worksheet version of this question adds '(voor elk programma)', but the slide does not. As shown, it asks about one program, which students have just learned is not the stopping problem and can often be answered, so M or T is defensible.",
+        "voorstel": "Gaat dit programma ooit eeuwig door? (voor elk programma)"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "We zoeken een programma stopt dat voor elk programma en elke invoer na korte tijd zegt: True of False.",
+        "uitleg": "The stopping problem does not require a quick answer: the theorem says no program can always give a correct answer after any finite time. Requiring 'na korte tijd' blurs the distinction between 'te traag' and 'onmogelijk' that slide 14 teaches.",
+        "voorstel": "We zoeken een programma stopt dat voor elk programma en elke invoer na een eindige tijd zegt: True of False."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zet de drie rijen naast elkaar: makkelijk (in de tekst zoeken), te traag",
+        "uitleg": "The lesson plan says the easy row on slide 14 is 'in de tekst zoeken', but slide 14 shows 'Een lijst sorteren' in that row ('in de tekst zoeken' is the example on slide 16).",
+        "voorstel": "Zet de drie rijen naast elkaar: makkelijk (een lijst sorteren), te traag"
+      },
+      "tweede": null
+    }
+  ]
+}

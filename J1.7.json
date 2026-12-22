@@ -1,0 +1,86 @@
+{
+  "les": "J1.7",
+  "map": "lessen/J-programmeerparadigmas/J1-paradigmas/J1.7-een-probleem-drie-paradigmas",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie A kiest: sum telt de waarden op (4 plus 5,5 plus 8), niet het aantal.",
+        "uitleg": "The expression is sum(list(filter(is_voldoende, cijfers))). The filter removes 4 (4 >= 5.5 is False), so sum adds only 5.5 + 8 = 13.5, not 4 + 5.5 + 8 = 17.5. The same note later correctly says that sum gives 13,5 for [8, 5.5].",
+        "voorstel": "Wie A kiest: sum telt de waarden op die overblijven (5,5 plus 8 = 13,5), niet het aantal."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running it shows filter keeps only [5.5, 8] from [4, 5.5, 8], so sum in place of len gives 13.5, while the note's 4 + 5.5 + 8 is 17.5. A teacher repeating this would tell the class that the filtered-out 4 is still added.",
+        "voorstel": "Wie A kiest: sum telt de waarden op van de cijfers die overblijven (5,5 plus 8 = 13,5), niet het aantal.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "| 0:30 | Begeleide inoefening | 16 | Werkblad 2a voor, 2b samen, 2c alleen | Werkblad opdracht 2 |",
+        "uitleg": "The overview says 2b is done together and 2c alone. The detailed section says the opposite: \"2b alleen: de `return`-regel op het wisbordje. Dat is moment 4.\" and \"2c klassikaal: `uit` is weg.\"",
+        "voorstel": "Werkblad 2a voor en samen, 2b alleen (moment 4), 2c klassikaal"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The overview table in lesplan.md says \"2a voor, 2b samen, 2c alleen\", but the detailed section for slide 16 has 2a shown and then done together, 2b done alone (check moment 4) and 2c done as a class. The overview seems to have mixed up the three teaching steps with the exercise letters.",
+        "voorstel": "| 0:30 | Begeleide inoefening | 16 | Werkblad 2a voor en samen, 2b alleen, 2c klassikaal | Werkblad opdracht 2 |",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "3. Bij welk programma verandert de lus niet?",
+        "uitleg": "The exit ticket does not say under which change the loop stays the same, so the question cannot be answered from the slide. The lesson plan has the missing condition: \"Bij welk programma blijft de lus gelijk als er een soort product bij komt?\"",
+        "voorstel": "3. Bij welk programma blijft de lus gelijk als er een soort product bij komt?"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide asks in which program the loop does not change, without saying what change is meant, and nothing else on that slide supplies it. The lesson plan's version of the same question includes the condition \"als er een soort product bij komt\".",
+        "voorstel": "3. Bij welk programma blijft de lus gelijk als er een soort product bij komt?",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Bijwerking | bijwerking | Een functie die iets buiten zichzelf verandert |",
+        "uitleg": "This defines a side effect as a function. A side effect is the change a function makes outside itself, not the function that makes it.",
+        "voorstel": "| Bijwerking | bijwerking | Iets wat een functie buiten zichzelf verandert |"
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "Nee, niets verandert. Elke stap maakt een nieuwe lijst: de prijzen met korting, en daarna de som.",
+        "uitleg": "The last step, sum, does not produce a list; it produces a single number (18).",
+        "voorstel": "Nee, niets verandert. Elke stap maakt een nieuwe waarde: eerst de lijst met prijzen na korting, en daarna de som."
+      },
+      "tweede": null
+    }
+  ]
+}

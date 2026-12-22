@@ -1,0 +1,67 @@
+{
+  "les": "I2.4",
+  "map": "lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "De testfoto's kiest het bedrijf willekeurig uit diezelfde 1000 foto's. Wat gaat er mis?",
+        "uitleg": "As written, the company trains on all 1000 photos and then picks the test photos from those same photos, so the test photos are literally training photos. A student who answers \"it is tested on photos it trained on\" is correct. The answer key instead expects \"the same persons are in both sets\" and a split per person, which assumes the test photos were held out from training. Splitting per person also only makes sense if the recognizer must work on people it never saw; a system that has to name known people needs each of them in the training data.",
+        "voorstel": "**c.** Een bedrijf maakt een programma dat van twee foto's zegt of het dezelfde persoon is, ook bij mensen die het nog nooit zag. Het heeft 1000 foto's; elke persoon staat er tien keer op. Het kiest willekeurig 200 testfoto's en traint op de andere 800. Wat gaat er mis?"
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The text says the company trains with the 1000 photos and draws the test photos from those same photos, so \"it is tested on photos it trained on\" is a correct answer. The key in antwoorden.md (3c) instead assumes separate training and test photos that only share persons, and nothing nearby says the test photos were held out. Its per-person split also only fits a system that must work on unseen people, which the question never states.",
+        "voorstel": "Werkblad, opdracht 3c: \"**c.** Een bedrijf maakt een programma dat van twee foto's zegt of het dezelfde persoon is, ook bij mensen die het nog nooit zag. Het heeft 1000 foto's; elke persoon staat er tien keer op. Het kiest willekeurig 200 foto's om te testen en traint met de andere 800. Wat gaat er mis?\"\n\nAntwoorden, 3c: \"**c.** (I) Van bijna elke persoon in de test staan andere foto's in de trainingsdata. De test bevat dus geen nieuwe gezichten, en de score lijkt beter dan hij bij onbekende mensen is. Oplossing: verdeel per persoon, zodat elke persoon alleen bij trainen of alleen bij testen staat.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "components/TrainSpoor.vue",
+        "citaat": "<div class=\"ts-rij is-fout\"><span>beste fout</span><b>{{ nl(huidig.f, 2) }}</b></div>",
+        "uitleg": "On slide 14 the \"fout\" is the sum of the eight squared errors (299.0 down to 2.16). On slides 4 and 9 the \"fout\" for the same eight students and practically the same line is the mean (Noor 0.3). Students see 2,16 versus 0,3 for the same line. The slide, its notes and the lesson plan never say this one is a total (2.16 / 8 = 0.27); only worksheet exercise 4 does.",
+        "voorstel": "Zet bij de animatie en in de notities: \"Hier is de fout het totaal van de acht kwadraten, niet het gemiddelde: 2,16 / 8 = 0,27, dat is Noors 0,3.\""
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Running the code shows the line a = 0.7, b = 2.7 has a total squared error of 2.16 and a mean of 0.27 (shown as 0,3 for Noor), and the start value 299.0 is also a total. Slide 14 and its notes just say \"fout\" right after slides using the mean per student; only the worksheet (exercise 4) and the lesson plan's prior-knowledge row mention summing.",
+        "voorstel": "In TrainSpoor.vue: vervang het label \"beste fout\" door \"beste totale fout\". Voeg bij slide 14 aan de notities toe (en zeg het hardop): \"Let op: hier is de fout het totaal van de acht kwadraten, zoals in I2.2, niet het gemiddelde per leerling. 2,16 gedeeld door 8 is 0,27: dat is de 0,3 van Noor.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Klik 1, 2 voorbeelden: \"Door twee punten gaat precies één lijn: 0,03 op bekende, 1,41 op nieuwe voorbeelden.\"",
+        "uitleg": "If exactly one line goes through two points, the error on those two points would be 0, not 0.03. It is not 0 because the program behind the graph only tries a from 0 to 2 and b from 0 to 6 in steps of 0.1, so it often cannot hit that line. A student may well ask about this.",
+        "voorstel": "\"Door twee punten gaat precies één lijn. De fout is niet precies 0 (0,03), omdat het programma alleen a van 0 tot 2 en b van 0 tot 6 in stapjes van 0,1 probeert. Op nieuwe voorbeelden: 1,41.\""
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "De getallen op slide 11 en 14 zijn met Python berekend; opdracht 6 en 7 laten ze narekenen.",
+        "uitleg": "Exercises 6 and 7 use a grid search on generated data, which only reproduces the numbers of slide 11. The numbers of slide 14 (random steps with random.seed(1) on the eight students) are not recomputed by either exercise.",
+        "voorstel": "De getallen op slide 11 en 14 zijn met Python berekend; opdracht 7 laat die van slide 11 narekenen."
+      },
+      "tweede": null
+    }
+  ]
+}

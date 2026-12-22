@@ -1,0 +1,124 @@
+{
+  "les": "N2.5",
+  "map": "lessen/N-security/N2-cryptografie/N2.5-eindopdracht-analyse-en-advies",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "werkblad.md",
+        "citaat": "| passkey of tweede stap | de server bewaart geen wachtwoord dat je kunt hergebruiken | N2.3, E2.3 wachtwoorden |",
+        "uitleg": "This is false for a second step (2FA): the server still stores the password (hash), and the password can still be reused. A second step only means that a leaked password is not enough to log in. Only the passkey replaces the password, so students would learn a misconception from this row.",
+        "voorstel": "Splits de rij: 'passkey: de server bewaart geen wachtwoord, alleen de publieke sleutel' en 'tweede stap: met alleen een gelekt wachtwoord kom je niet binnen'."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "The row covers both a passkey and a second step, but with password plus second step the server still keeps a password hash and the password can still be reused elsewhere. NIST SP 800-63B-4 treats the password as one of the authenticators in multi-factor login, so only the passkey description fits \"no reusable password\".",
+        "voorstel": "| passkey | de server bewaart geen wachtwoord, alleen een publieke sleutel; er is niets om te hergebruiken | N2.3, bewijzen wie je bent |\n| tweede stap | met alleen een gelekt wachtwoord kom je nog niet binnen | E2.3 wachtwoorden |",
+        "bron": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "en bij vele duizenden gebruikers zijn dat vele sleutels (N2.2: n(n−1)/2)",
+        "uitleg": "n(n−1)/2 is the number of shared keys when each of n parties must communicate with every other party. Here each app talks only to the server, so n users need n keys (10,000 users: 10,000 keys, not 49,995,000).",
+        "voorstel": "Waarom niet alleen een gedeelde sleutel: de app en de server moeten hem dan eerst veilig uitwisselen, en de server moet voor elke gebruiker een geheime sleutel bewaren (n gebruikers: n sleutels; n(n−1)/2 geldt pas als iedereen met iedereen praat)."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "n(n−1)/2 counts the keys when every party talks to every other party, but here each app talks only to the server, so n users need n shared keys. For 10,000 users that is 10,000 keys, while the formula gives 49,995,000.",
+        "voorstel": "Waarom niet een gedeelde sleutel alleen: de app en de server moeten hem dan eerst veilig uitwisselen, en de server moet voor elke gebruiker een aparte geheime sleutel bewaren (bij n gebruikers n sleutels; n(n−1)/2 uit N2.2 geldt als iedereen met iedereen praat).",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "| een nepsite krijgt niets bruikbaars | een gebruiker die een code doorgeeft | 2 × 2 = 4 |",
+        "uitleg": "This is the limit given for the passkey, but a passkey login involves no code that the user could pass on to a fake site. That attack applies to a second step with a code. It would only apply here through a fallback or recovery login, which the row does not mention.",
+        "voorstel": "Grens: een nepsite die naar de herstelroute lokt (bijvoorbeeld inloggen met een code per sms of mail) als die naast de passkey blijft bestaan."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A passkey login has no typed code to pass on and is phishing-resistant, whereas NIST SP 800-63B-4 says manually entered one-time codes are not. The stated limit only applies if a code-based fallback or recovery login also exists, and the row does not mention one.",
+        "voorstel": "Grens: een nepsite die de gebruiker naar een herstelroute lokt, bijvoorbeeld inloggen met een code per sms of mail, als die naast de passkey blijft bestaan",
+        "bron": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "CONTROLE 4 (0:19 tot 0:21), schrijf-en-toon. Eerst alleen: \"Schrijf op het wisbordje je hoogste risico in vier delen",
+        "uitleg": "At 0:19 practicum part 1 has only just started. Students have not yet chosen a scenario or drawn it (step 2, 3 minutes per the lesson plan) and have no risks, so they cannot write down 'your highest risk'.",
+        "voorstel": "Zet controle 4 na stap 1 en 2 (rond 0:23): eerst scenario kiezen en schetsen, dan het eerste risico op het wisbordje."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 12 puts control 4 at 0:19–0:21 and asks for \"your highest risk\", but students only then choose and sketch a scenario (steps 1 and 2, about 4 minutes). The lesson plan itself places the 4 minutes of step 3 \"na controle 4\" and calls control 4 the first own risk, so at 0:19 there is nothing to write down.",
+        "voorstel": "CONTROLE 4 (ongeveer 0:23 tot 0:25, na stap 1 en 2), schrijf-en-toon. Eerst alleen: \"Schrijf op het wisbordje je eerste risico in vier delen: plek, wat gebeurt er, soort (mens, techniek of organisatie), score.\" (Zet in de dianotitie en het lesplan het kiezen en schetsen vóór controle 4.)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Een kantine laat alle medewerkers overal hetzelfde wachtwoord gebruiken.",
+        "uitleg": "The key accepts only 'mens'. But 'the canteen lets all staff use the same password' describes a missing rule or an organisational practice, so 'organisatie' is a defensible answer that would be marked wrong. verkennen.json defines organisation as 'een ontbrekende afspraak of voorziening'.",
+        "voorstel": "Een medewerker van een kantine gebruikt overal hetzelfde wachtwoord. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op? (Pas ook de notitie, het lesplan en de antwoorden aan.)"
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "\"Een kantine laat alle medewerkers ... gebruiken\" points to a practice the organisation allows, and verkennen.json defines organisation as a missing agreement or provision, yet only \"mens\" is accepted. The answer key also calls it a \"gedeeld wachtwoord\", which the slide-5 question does not clearly say.",
+        "voorstel": "Een medewerker van een kantine gebruikt overal hetzelfde wachtwoord. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op? (Antwoord: mens; nee, het wachtwoord zelf is het gat. Pas ook het lesplan aan, en in de antwoorden \"Een gedeeld wachtwoord\" naar \"Een hergebruikt wachtwoord\".)",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeg erbij dat de vier klikken de vier vragen zijn die straks de kolommen vormen.",
+        "uitleg": "The four clicks on slide 9 are risk, technical measure, organisational measure and residual risk. The four questions on the worksheet are risk and score, measure (technical or organisational), limit, and what remains. Clicks 2 and 3 both answer questions 2 and 3, so the clicks are not the four questions.",
+        "voorstel": "Zeg erbij dat je in deze vier klikken de vier vragen beantwoordt: het risico (klik 1), de maatregel met haar grens (klik 2 en 3) en wat er overblijft (klik 4)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Staat de versleuteling zelf lager dan een menselijke fout? Ja / nee, want:",
+        "uitleg": "This follows questions about the student's own risk list, but nothing requires that list to contain a risk about the encryption itself (or a human error). Many students will have nothing to compare, or won't know whether Fietsdeel is meant.",
+        "voorstel": "Denk aan Fietsdeel: waarom staat 'de versleuteling zelf wordt gekraakt' lager dan de menselijke fout bij het beheerportaal?"
+      },
+      "tweede": null
+    }
+  ]
+}

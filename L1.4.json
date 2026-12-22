@@ -1,0 +1,108 @@
+{
+  "les": "L1.4",
+  "map": "lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Dan wisbordje: totaal weggevallen. Goed: 4 (twee in tik 2, twee in tik 3). Daarna klik ik voor het antwoord.",
+        "uitleg": "Slide 15 has only one click (`clicks: 1`), and its `v-click` block holds just the question \"Hoeveel pakketjes zijn er in totaal weggevallen? Schrijf het getal op je wisbordje.\" The click therefore reveals the question, and the answer 4 never appears. A teacher who follows the note collects the boards, clicks for the answer and gets nothing.",
+        "voorstel": "Voeg op slide 15 een tweede klik toe die het antwoord toont (\"4: twee in tik 2 en twee in tik 3\") en zet `clicks: 2`."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Slide 15 has `clicks: 1`, and its only `v-click` block holds the question, not the answer. The speaker note says \"Daarna klik ik voor het antwoord\", but no click ever shows 4.",
+        "voorstel": "Zet op slide 15 `clicks: 2` en voeg na het bestaande v-click-blok toe:\n\n<div v-click class=\"les-bijschrift\" style=\"font-size: 24px; color: var(--c-ink)\">\n\nAntwoord: 4 (twee in tik 2 en twee in tik 3).\n\n</div>\n\nPas in de notitie aan: \"Ik klik voor de vraag. Dan wisbordje: totaal weggevallen. Goed: 4 (twee in tik 2, twee in tik 3). Daarna klik ik nog een keer voor het antwoord.\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Wie ping kent: de tijd die ping meet, bestaat voor een groot deel uit wachten in rijen. Dat is vertraging.",
+        "uitleg": "This is not true in general. On an uncongested path, ping time is mostly propagation delay (distance), and queueing delay is small. For example, Netherlands to New York and back is about 12,000 km of fibre at about 200,000 km/s, which is already about 60 ms without any queue. Queueing mainly explains why ping goes up when the network is busy.",
+        "voorstel": "Wie ping kent: ping meet de tijd heen en terug. Die hangt onder andere af van de afstand; is het druk, dan komt er wachten in rijen bij en wordt de tijd langer."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "Ping measures round-trip time, which includes propagation, transmission, processing and queueing delay. The source names propagation (distance) as the most important factor in general, so queueing is not a large part by default; it mainly adds time when a link is busy.",
+        "voorstel": "Wie ping kent: ping meet de tijd heen en terug. Die hangt onder andere af van de afstand. Is het druk, dan komt er wachten in rijen bij en wordt de tijd langer. Dat extra wachten is vertraging.",
+        "bron": "https://www.scaleway.com/en/blog/understanding-network-latency/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Waarom dit ertoe doet: elke keer dat een video hapert of een spel vertraagt, zit er ergens een rij vol.",
+        "uitleg": "This is false as a universal claim. Stuttering or lag can also come from a weak Wi-Fi signal or interference, a slow device, an overloaded server or a long distance, with no full router queue anywhere. Students would learn a single cause for every problem. lesplan.md makes a similar, somewhat weaker claim (\"bijna altijd\").",
+        "voorstel": "Waarom dit ertoe doet: als een video hapert of een spel vertraagt, komt dat vaak doordat ergens onderweg een rij vol zit."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "\"Elke keer\" is false: stuttering video can also come from Wi-Fi interference or a failing link, and lag can come from the device itself, for example a busy CPU. lesplan.md (\"bijna altijd door een volle rij\") also overstates this and should be softened in the same way.",
+        "voorstel": "slides.md: \"Waarom dit ertoe doet: als een video hapert of een spel vertraagt, komt dat vaak doordat er ergens onderweg een rij vol zit.\"\n\nlesplan.md: \"Waarom dit ertoe doet: een videogesprek dat hapert of een spel dat \"lagt\" komt vaak door een volle rij ergens onderweg.\"",
+        "bron": "https://www.benkuhn.net/vcnet/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**a.** Sam stuurt 4 en Noor 12, en er valt iets weg. Daarna valt er nog twee keer iets weg. Vul de tabel in.",
+        "uitleg": "The exercise says Sam and Noor follow the rule of opdracht 4, where loss happens only if the total is above 10. After the first halving they send 2 + 6 = 8, so nothing can be lost. Under that rule they would first add 1 (3 + 7 = 10, then 4 + 8 = 12) before the next loss. A student applying the rule cannot reconcile this with the table, which expects three halvings in a row (2/6, 1/3, 1/1).",
+        "voorstel": "**a.** Sam stuurt 4 en Noor 12. Kijk nu alleen naar het halveren (de capaciteit en de rondes ertussen tellen even niet): stel dat er drie keer achter elkaar iets wegvalt. Vul de tabel in."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "C: trekt de 2 af van de rij in plaats van van de plekken.",
+        "uitleg": "Subtracting the 2 sent packets from the queue first gives a queue of 4 - 2 = 2, so 4 free places and 5 - 4 = 1 packet lost. That is answer B, not C (2). The speaker note of slide 9 explains C differently: \"Wie C kiest, noemt het aantal vrije plekken (2) in plaats van het aantal dat wegvalt.\"",
+        "voorstel": "C: noemt het aantal vrije plekken (2) in plaats van het aantal dat wegvalt."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "**Slide 18, 1 minuut.** Vooruitblik:",
+        "uitleg": "The lesson plan gives slide 17 3 minutes and slide 18 1 minute starting at 0:47, which ends at 0:51 in a 50-minute lesson. The speaker notes put the exit ticket at 0:47 to 0:50 and the closing at 0:49.",
+        "voorstel": "Change the plan and speaker notes so that slide 17 runs from 0:47 to 0:49 (2 minutes) and slide 18 from 0:49 to 0:50."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "**g.** (vwo) Wat gebeurt er met de rondes waarin het misgaat?",
+        "uitleg": "A student can easily read this as \"what happens in the rounds where it goes wrong?\" and answer that everyone halves. The answer key expects a comparison of which and how many rounds now have loss (rounds 1, 4 and 8 instead of 3 and 7).",
+        "voorstel": "**g.** (vwo) In welke van de eerste acht rondes gaat het nu mis? Vergelijk met twee afzenders en leg het verschil uit."
+      },
+      "tweede": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "les": "Q1.3",
+  "map": "lessen/Q-maatschappij/Q1-impact/Q1.3-nieuws-bubbels-en-democratie",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Eerst vraag ik: \"Welke schakel hebben we net in het model gezien?\" (verspreiden en controleren).",
+        "uitleg": "The model has no checking step: it only simulates how two messages are forwarded, and the correction is simply injected at person 9 in round 3. The answer key (5b) even lists the absence of checking as an assumption of the model: \"niemand twijfelt of checkt\". A student answering only \"verspreiden\" is right.",
+        "voorstel": "Eerst vraag ik: \"Welke schakel hebben we net in het model gezien?\" (verspreiden; het controleren zelf zit niet in het model, je ziet alleen de correctie die eruit komt)."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "verkennen.json",
+        "citaat": "(donkerblauw met gele rand: hij zag ook het nepbericht)",
+        "uitleg": "Deelketen.vue fills these dots with var(--c-forest) (class is-beide), which by its name and the rest of the palette (sage, moss, forest) is dark green, not dark blue. The lesson plan and speaker notes only call it \"donker\". A student would look for a blue dot.",
+        "voorstel": "(donkergroen met gele rand: hij zag ook het nepbericht)"
+      },
+      "tweede": null
+    }
+  ]
+}

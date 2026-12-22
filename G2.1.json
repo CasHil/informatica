@@ -1,0 +1,116 @@
+{
+  "les": "G2.1",
+  "map": "lessen/G-algoritmiek/G2-berekenbaarheid/G2.1-wat-is-rekenen-turingmachine",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "verkennen.json",
+        "citaat": "In welke twee toestanden loopt de kop alleen naar rechts?",
+        "uitleg": "The given answer is \"q0 and q1\", but q1 does not only move right: the rule `q1 _ _ ← q2` moves left, as step 5 of 11+1 shows. The states whose rules only move right are q0 (`q0 1 1 → q0`, `q0 + 1 → q1`) and q2 (`q2 1 _ → stop`). A student who answers correctly would be marked wrong.",
+        "voorstel": "Vraag: \"In welke twee toestanden loopt de kop bij een 1 naar rechts en blijft de toestand hetzelfde?\" Antwoord: \"In `q0` en `q1`. In `q0` zoekt de kop de plus, in `q1` het einde van de enen.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "Running the rules shows that in q1 the head also moves left (`q1 _ _ ← q2`, step 5 of 11+1). The states that only move right are q0 and q2, so the given answer \"q0 en q1\" is wrong and a correct answer would be rejected.",
+        "voorstel": "Vraag: \"In welke twee toestanden gaat de kop bij een 1 naar rechts en blijft de machine in dezelfde toestand?\" Antwoord: \"In `q0` en `q1`. In `q0` zoekt de kop de plus, in `q1` het einde van de enen.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Onderdelen.vue",
+        "citaat": "De regels: bij elke toestand en elk symbool hoort één regel. Zonder regel kan hij niet verder.",
+        "uitleg": "Not every state and symbol pair has a rule. The lesson's machine has no rule for q0 with `_`, q0 with `*` or q1 with `+`, and getting stuck depends on exactly that. The speaker notes of slide 9 in slides.md repeat it: \"Bij elke toestand en elk symbool één regel.\"",
+        "voorstel": "De regels: bij elke toestand en elk symbool hoort hoogstens één regel. Is er geen regel, dan kan hij niet verder. (Pas ook de notitie bij slide 9 aan.)"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The lesson's machine has no rule for q0 with `_` or q1 with `+`, and slide 14 and verkennen.json rely on that. So \"bij elke toestand en elk symbool hoort één regel\" is false and clashes with the next sentence, \"Zonder regel kan hij niet verder\".",
+        "voorstel": "De regels: bij elke toestand en elk symbool hoort hoogstens één regel. Is er geen regel, dan kan de machine niet verder. (Pas in de notitie bij slide 9 ook aan: \"Bij elke toestand en elk symbool hoogstens één regel.\")",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "lesplan.md",
+        "citaat": "Sla klik 3 op slide 14 over.",
+        "uitleg": "Slide 14 runs strip 111 with 3 clicks. After clicks 1 and 2 the head still reads a 1. Only after click 3 does it read `_` in q0 and show \"Vastgelopen\". Skipping click 3 removes the whole point of the slide, getting stuck.",
+        "voorstel": "Schrap de zin \"Sla klik 3 op slide 14 over.\""
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "On strip 111 each click is one step: after click 2 the head is still on a 1, and only after step 3 does it read `_` in q0 and show \"Vastgelopen\". Skipping click 3 therefore drops the point of slide 14, which controle 5 tests.",
+        "voorstel": "Schrap de zin \"Sla klik 3 op slide 14 over.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Bij een echte computer kan dat niet, want die heeft te veel onderdelen.",
+        "uitleg": "The model answer to 5c gives only \"small and simple\" and says precise reasoning about a real computer is impossible, which is too strong. It leaves out the main reason: the machine can compute everything a real computer can, which the slide 8 notes and answer 6d state. A student who gives that reason finds no support in the key and may be marked wrong.",
+        "voorstel": "De machine is heel klein en eenvoudig, en toch kan hij alles uitrekenen wat je met een algoritme kunt beschrijven. Daardoor kun je er precies over redeneren wat wel en niet kan; bij een echte computer is dat veel lastiger. Beide redenen zijn goed."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The key to 5c gives only \"small and simple\" and omits the other essential reason: as far as is known, this simple machine can compute everything a computer can, which the Stanford Encyclopedia describes as computational equivalence for modern computers. \"Bij een echte computer kan dat niet\" is also too absolute.",
+        "voorstel": "**c.** De machine is heel klein en eenvoudig, en toch kan hij alles uitrekenen wat een gewone computer kan (alleen veel trager). Daardoor kun je er precies over redeneren wat wel en niet kan, en dat geldt dan ook voor echte computers. Bij een echte computer zelf is dat veel lastiger, omdat die veel meer onderdelen heeft. Wie alleen \"omdat het de eerste was\" schrijft, mist de kern.",
+        "bron": "https://plato.stanford.edu/entries/church-turing/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "werkblad.md",
+        "citaat": "Controleer dat met je antwoorden van opdracht 1, 2 en 3.",
+        "uitleg": "Vwo students do 6a in class, but slide 19 gives them only opdracht 4, 5 and 6, and lesplan.md makes opdracht 3 homework for vwo. So they have no answer to opdracht 3 to check against.",
+        "voorstel": "Controleer dat met je antwoorden van opdracht 1 en 2."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "De machine zet een vinger op het eerste vakje.",
+        "uitleg": "The strip on the worksheet starts with two empty boxes (`_ | _ | 1 | 1 | 1 | + ...`). Starting on the first box in q0 reads `_`, for which there is no rule, so the machine is stuck at once. The worksheet says to start on the first symbol on the left.",
+        "voorstel": "De machine zet een vinger op het eerste vakje met een 1."
+      },
+      "tweede": null
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Een tweetal dat klaar is, doet het nog een keer met 11+1.",
+        "uitleg": "Slide 6 then asks the class to predict the result of 11+1 \"zonder de machine uit te voeren\", and slide 12 demonstrates that same strip. Fast pairs will already have executed it and know the answer.",
+        "voorstel": "Een tweetal dat klaar is, doet het nog een keer met 1+111."
+      },
+      "tweede": null
+    }
+  ]
+}
