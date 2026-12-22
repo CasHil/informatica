@@ -268,7 +268,7 @@ CONTROLE 3 en 3b (0:28 tot 0:29), doel 3. Wisbordjes. Dezelfde functie als net, 
 Goed: D (False). a en b gaan goed en je zit in q2, maar het laatje q2 is leeg: voor de tweede b is geen pijl. Dan return False.
 Wie B kiest, stopt bij q2 en ziet niet dat er nog een b komt. Wie A kiest, vergeet de regel met not in: die vangt dit juist op.
 Wie C kiest, geeft een toestand terug.
-CONTROLE 3b (wisbordje): "q1 heeft een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? Ja of nee." Goed: nee, een lus is een pijl; ontbrekend is als het symbool niet in het laatje staat.
+CONTROLE 3b (wisbordje): "Denk terug aan de automaat 'eindigt op ab': daar heeft q1 een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? Ja of nee." Goed: nee, een lus is een pijl; ontbrekend is als het symbool niet in het laatje staat.
 Minder dan 80% goed: slide 11 nog eens, klik 3 en 4, en daarna abb samen op het bord: q0, q1, q2, en dan geen pijl voor b.
 -->
 

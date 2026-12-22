@@ -23,7 +23,7 @@ Deze les vergelijkt de structuren van B2.1 tot en met B2.3. De kostentabel (slid
 
 Tupel en record (B2.2) staan niet in de tabel: ze hebben een vast aantal gegevens, dus opvragen is 1 stap en toevoegen kan niet. Ze komen terug bij de vorm (slide 9) en de elegantie (slide 13). De tabel is een model: er blijven steeds 10 000 elementen, ook als een klus er duizend toevoegt. Dat verandert geen enkele winnaar. Niet in deze les: O-notatie, geheugengebruik en weghalen. De gesorteerde rij en de scheve zoekboom zijn alleen voor vwo (opdracht 5).
 
-Woorden in deze les: **bewerking**, **mix** (hoe vaak je elke bewerking doet), **kostentabel**, **elegant** (past bij de vorm, korte code, weinig kans op fouten) en **efficiënt** (weinig stappen voor wat je het vaakst doet). Zeg **rij** en **keten**, en noem één keer dat de keten de gekoppelde lijst is.
+Woorden in deze les: **bewerking**, **mix** (hoe vaak je elke bewerking doet), **kostentabel**, **elegant** (past bij de vorm, korte code, weinig kans op fouten) en **efficiënt** (weinig stappen in totaal). Zeg **rij** en **keten**, en noem één keer dat de keten de gekoppelde lijst is.
 
 ## Leerdoelen
 

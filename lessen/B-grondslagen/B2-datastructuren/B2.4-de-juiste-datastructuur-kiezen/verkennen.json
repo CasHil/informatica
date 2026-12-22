@@ -40,7 +40,7 @@
         "antwoord": "Een tupel en een record hebben een vast aantal gegevens. Toevoegen kan niet. Voor veel gegevens neem je een rij, een keten of een boom."
       }
     ],
-    "kern": "Kijk eerst naar de vorm van je gegevens: die geeft een eerste keuze voor de datastructuur. Hoort er meer dan één structuur bij, dan beslist wat je het vaakst doet."
+    "kern": "Kijk eerst naar de vorm van je gegevens: die geeft een eerste keuze voor de datastructuur. Hoort er meer dan één structuur bij, dan beslist het totaal aantal stappen."
   },
   {
     "component": "Kostentabel",
@@ -90,7 +90,7 @@
         "antwoord": "Nee. De boom wint bij zoeken, de rij bij opvragen op index, en de keten bij voorin invoegen. Je kiest dus de structuur die bij jouw klus past."
       }
     ],
-    "kern": "Elke datastructuur is goed in andere bewerkingen. Je kiest de structuur door te kijken welke bewerkingen je het vaakst doet."
+    "kern": "Elke datastructuur is goed in andere bewerkingen. Tel per bewerking het aantal keer maal de stappen en kies het laagste totaal."
   },
   {
     "component": "Duel",
@@ -148,10 +148,10 @@
       },
       {
         "vraag": "Bij de drie klussen won steeds een andere structuur. Wat bepaalt wie wint?",
-        "antwoord": "De bewerking die het vaakst voorkomt. Zoeken op waarde in een boom, opvragen op index in een rij, voorin invoegen in een keten."
+        "antwoord": "Het totaal: per bewerking het aantal keer maal de stappen. Vaak beslist de bewerking die het meest voorkomt: zoeken op waarde in een boom, opvragen op index in een rij, voorin invoegen in een keten."
       }
     ],
-    "kern": "De beste structuur hangt af van de klus. Kijk naar welke bewerking het vaakst voorkomt en kies de structuur die daar goed in is."
+    "kern": "De beste structuur hangt af van de klus. Tel per bewerking het aantal keer maal de stappen en kies het laagste totaal."
   },
   {
     "component": "Duel",

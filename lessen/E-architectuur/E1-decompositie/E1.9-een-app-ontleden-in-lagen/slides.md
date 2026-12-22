@@ -59,7 +59,7 @@ clicks: 10
 <!--
 ONTDEKKEN (0:08 tot 0:12). Bij elke klik hoort één stap. De klas controleert de eigen volgorde: hoeveel kaartjes lagen goed?
 Na klik 3 vraag ik al: "Wat valt op aan de kleuren? Welke rij komt steeds terug?" Na klik 10: "Wat hebben alle stappen gemeen?"
-Verwacht: de tik gaat eerst omlaag (app, besturingssysteem, wifi-chip), dan over het netwerk, dan op de server weer omhoog en omlaag, en het antwoord gaat dezelfde weg terug. Niets slaat een rij over.
+Verwacht: de tik gaat eerst omhoog (scherm, besturingssysteem, app). Dan gaat het verzoek omlaag (app, besturingssysteem, wifi-chip), dan over het netwerk, dan op de server weer omhoog en omlaag, en het antwoord gaat dezelfde weg terug. Niets slaat een rij over.
 Opmerking: in een echte app is het verzoek versleuteld (https). Dat is E2.2; nu gaat het om de onderdelen.
 -->
 
@@ -68,7 +68,7 @@ layout: statement
 build: words
 ---
 
-# Eén tik gaat <Marker>omlaag</Marker> en weer omhoog
+# Eén tik gaat <Marker>omhoog</Marker> en omlaag door de lagen
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in één zin, uit de klas gehaald. De drie rijen kennen ze: de toepassingslaag, de logische laag en de fysieke laag (E1.1). Nu gebruiken we ze voor een hele app.

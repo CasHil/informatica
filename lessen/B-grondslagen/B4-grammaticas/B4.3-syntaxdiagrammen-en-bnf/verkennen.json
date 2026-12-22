@@ -80,7 +80,7 @@
     "opdrachten": [
       {
         "vraag": "Welke weg neem je voor 700, de bovenste of de onderste?",
-        "antwoord": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door de lus met een 0."
+        "antwoord": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door `digit` met een 0. De lus neem je daarbij één keer."
       },
       {
         "vraag": "Kun je het getal **7** maken, zonder iets achter de 7?",

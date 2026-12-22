@@ -110,7 +110,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: de leerling denkt dat één processor echt twee dingen tegelijk doet. C: verwart processor en geheugen. D: ziet het wisselen, maar niet hoe snel het gaat.
+- Moment 1, A: de leerling denkt dat één processor echt twee dingen tegelijk doet. C: verwart processor en geheugen. D: denkt dat het ene programma eerst helemaal klaar moet zijn.
 - Moment 1b, ja: de leerling ziet een beurt als het hele programma.
 - Moment 2, A of B: ziet het besturingssysteem niet als bewaker. D: denkt dat één fout alles stillegt.
 - Moment 3, B of C: kijkt naar het beeld in plaats van naar wat er wordt aangesloten.

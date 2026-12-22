@@ -41,9 +41,9 @@ const aanDeBeurt: string[][] = [
   ['t-wifi'],
   ['net'],
   ['s-net', 's-os'],
-  ['s-app', 's-db', 's-schijf'],
+  ['s-app', 's-db', 's-os', 's-schijf'],
   ['s-app', 's-os', 's-net', 'net', 't-wifi', 't-os'],
-  ['t-app', 't-touch'],
+  ['t-app', 't-os', 't-touch'],
 ]
 const zinnen = [
   'Je tikt op Morgen in de rooster-app. Wat gebeurt er allemaal?',
@@ -54,9 +54,9 @@ const zinnen = [
   'De wifi-chip stuurt de pakketjes weg als radiosignaal.',
   'Routers geven de pakketjes van router naar router door.',
   'De server ontvangt de pakketjes en zet ze weer in elkaar.',
-  'Het server-programma vraagt de database om het rooster. De database leest de schijf.',
+  'Het server-programma vraagt de database om het rooster. De database leest de schijf via het besturingssysteem.',
   'Het antwoord, 200 met het rooster, reist dezelfde weg terug.',
-  'De app laat het rooster op het scherm zien.',
+  'De app laat via het besturingssysteem het rooster op het scherm zien.',
 ]
 function nu(id: string) { return aanDeBeurt[stap.value].includes(id) }
 function gehad(id: string) {

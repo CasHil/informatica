@@ -73,7 +73,7 @@
     "opdrachten": [
       {
         "vraag": "Op welke laag hoort elke maatregel? Voorspel het en klik dan op **Volgende**.",
-        "antwoord": "Toepassingslaag: tweede stap bij het inloggen en updates. Logische laag: firewall. Fysieke laag: back-up."
+        "antwoord": "Toepassingslaag: tweede stap bij het inloggen, en updates voor een app. Logische laag: firewall, en updates voor het besturingssysteem. Fysieke laag: back-up."
       },
       {
         "vraag": "Klik nog een keer. Tegen welk gevaar helpt een tweede stap bij het inloggen?",
@@ -84,7 +84,7 @@
         "antwoord": "Een back-up is een kopie op een andere plek: hardware. Hij helpt je herstellen, maar voorkomt niets."
       }
     ],
-    "kern": "Bij elke bedreiging hoort een maatregel op een laag. Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag.",
+    "kern": "Bij elke bedreiging hoort een maatregel op een laag. Een tweede stap werkt in de toepassingslaag, een firewall in de logische laag en een back-up in de fysieke laag. Een update werkt in de laag van de fout: in een app de toepassingslaag, in het besturingssysteem de logische laag.",
     "begrippen": [
       {
         "term": "De drie lagen",
@@ -105,7 +105,7 @@
     ],
     "onderschriften": [
       "Vier maatregelen liggen door elkaar: een tweede stap bij het inloggen, updates, een firewall en een back-up. Op welke laag werkt elk?",
-      "Elke maatregel staat op zijn laag. De tweede stap en de updates werken in de toepassingslaag, de firewall in de logische laag (het netwerk) en de back-up in de fysieke laag (de hardware).",
+      "Elke maatregel staat op zijn laag. De tweede stap en de updates werken in de toepassingslaag, de firewall in de logische laag (het netwerk) en de back-up in de fysieke laag (de hardware). Een update voor het besturingssysteem hoort bij de logische laag.",
       "Bij elke maatregel staat nu waartegen hij helpt: de tweede stap tegen een geraden of gelekt wachtwoord, updates tegen misbruik van een fout in een programma, de firewall tegen ongewenste pakketjes en een back-up tegen verlies, een schijfcrash of een virus."
     ]
   },
@@ -143,10 +143,10 @@
       },
       {
         "vraag": "Waarom zou het een probleem zijn als bijna gelijke teksten een bijna gelijke hash gaven?",
-        "antwoord": "Dan zie je aan een hash dat het wachtwoord op een ander lijkt, en kun je gericht gokken. Door het lawine-effect verraadt een hash niets."
+        "antwoord": "Dan zie je aan een hash dat het wachtwoord op een ander lijkt, en kun je gericht gokken. Door het lawine-effect zie je aan een hash niet hoe dicht een gok erbij zit."
       }
     ],
-    "kern": "Een kleine verandering in de tekst verandert ongeveer de helft van de hash. Dezelfde tekst geeft altijd dezelfde hash, maar de hash verraadt niets over de tekst."
+    "kern": "Een kleine verandering in de tekst verandert ongeveer de helft van de hash. Dezelfde tekst geeft altijd dezelfde hash, maar aan de hash zie je niet of twee teksten op elkaar lijken."
   },
   {
     "component": "Gokken",

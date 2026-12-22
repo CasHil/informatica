@@ -311,7 +311,7 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 4a en 4b
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 2d of 5
+- Klaar? Opdracht 2d of 6
 
 <Timer :minuten="8" />
 

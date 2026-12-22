@@ -83,7 +83,7 @@ SCHRIJF A naar 1
 
 Daarna staat op adres 0 de 8 en op adres 1 de 3. Beide LEES-opdrachten moeten vóór de eerste SCHRIJF staan, anders is een getal al overschreven.
 
-**b.** (I) LEES 0 naar A haalt de 3. SCHRIJF A naar 1 zet de 3 op adres 1, en dan is de 8 weg. Je hebt een tweede vakje nodig om de 8 vast te houden.
+**b.** (I) LEES 0 naar A haalt de 3. SCHRIJF A naar 1 zet de 3 op adres 1, en dan is de 8 weg. Je hebt een tweede plek nodig om de 8 vast te houden, bijvoorbeeld B.
 
 **c.** (I) Twee van deze redenen: snel geheugen is duur per GB; er past weinig van in een computer; werkgeheugen vergeet alles bij stroomuitval, dus je hebt toch opslag nodig die onthoudt; opslag is goedkoop per GB, dus daar past veel in.
 

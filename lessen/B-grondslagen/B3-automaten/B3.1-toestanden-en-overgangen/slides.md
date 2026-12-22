@@ -389,7 +389,7 @@ Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk.
 # Laat zien wat je meeneemt
 
 1. Een garagedeur heeft één knop. Elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer.
-2. Een rolluik: op zet het één stand omhoog, neer één stand omlaag, aan de rand blijft het staan. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu?
+2. Een rolluik staat boven, midden of onder. Op zet het één stand omhoog, neer één stand omlaag, aan de rand blijft het staan. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu?
 3. Moet het rolluik onthouden hoe vaak je op "op" hebt gedrukt? Leg uit.
 
 <!--

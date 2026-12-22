@@ -36,10 +36,10 @@ Zes keer ging er iets mis.
 | --- | --- |
 | diefstal, verlies of een schijfcrash | fysieke laag |
 | afluisteren of onderscheppen van pakketjes | logische laag |
-| overbelasting door nepverkeer (DDoS-aanval) | logische laag |
+| overbelasting (door drukte, of expres met een DDoS-aanval) | logische laag |
 | misbruik van een fout (bijvoorbeeld SQL-injectie) | toepassingslaag |
 
-Bij overbelasting sturen veel computers tegelijk nepverkeer naar één server. Bij SQL-injectie typt iemand invoer waarmee de database iets anders doet dan bedoeld.
+Bij overbelasting komt er meer verkeer dan een server of netwerk aankan. Dat kan door gewone drukte. Het kan ook expres: bij een DDoS-aanval sturen veel computers tegelijk nepverkeer. Bij SQL-injectie typt iemand invoer waarmee de database iets anders doet dan bedoeld.
 
 Phishing is een nepbericht dat je zelf je wachtwoord laat geven.
 

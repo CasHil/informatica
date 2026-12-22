@@ -107,8 +107,8 @@ Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken) e
 
 **b.** Kies per situatie een gesorteerde lijst of een boom in balans. Leg je keuze uit met stappen.
 
-1. Een woordenlijst wordt één keer ingelezen en daarna een miljoen keer doorzocht. Er komt nooit iets bij.
-2. Een telefoonboek waarin dagelijks 100 nieuwe namen komen (in willekeurige volgorde) en waarin veel gezocht wordt.
+1. Een woordenlijst van een miljoen woorden wordt één keer ingelezen en daarna heel vaak doorzocht. Er komt nooit iets bij.
+2. Een telefoonboek met ongeveer 1000 namen, waarin dagelijks 100 nieuwe namen komen (in willekeurige volgorde) en waarin veel gezocht wordt.
 
 **c.** (extra) Er komen telkens nieuwe getallen binnen, altijd groter dan alle getallen die er al zijn. Welke bouw kies je, een zoekboom of een gesorteerde lijst met `append`? Waarom?
 

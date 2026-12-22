@@ -240,8 +240,8 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel: een algoritme van O(n²) heeft bij n = 10 precies 100 stappen nodig. Hoeveel bij n = 20? En voor O(2ⁿ) bij n = 10 en n = 20?",
-        "antwoord": "O(n²): 400 stappen, vier keer zoveel, want n² verviervoudigt als n verdubbelt. O(2ⁿ): 1024 stappen bij n = 10 en 1 048 576 bij n = 20."
+        "vraag": "Voorspel: een algoritme doet precies n² stappen, dus bij n = 10 zijn dat er 100. Hoeveel bij n = 20? En hoeveel doet een algoritme met precies 2ⁿ stappen bij n = 10 en n = 20?",
+        "antwoord": "Bij n² stappen: 400, vier keer zoveel, want n² verviervoudigt als n verdubbelt. Bij 2ⁿ stappen: 1024 bij n = 10 en 1 048 576 bij n = 20."
       },
       {
         "vraag": "Welke klasse hoort bij binair zoeken en welke bij lineair zoeken? Hoeveel stappen hebben ze ongeveer bij n = 1000?",

@@ -57,7 +57,7 @@ const tekst = computed(() => {
     case 1: return `Al gesorteerd: elke kaart kijkt één keer naar zijn buur links, die kleiner is, en blijft liggen. Dat zijn ${best.v} vergelijkingen: het beste geval.`
     case 2: return `Door elkaar: kaarten schuiven een eind naar links. ${door.v} vergelijkingen, ergens tussen het beste en het ergste geval.`
     case 3: return `Omgekeerd: elke kaart zakt helemaal naar voren. ${slecht.v} vergelijkingen: het ergste geval, ${Math.round(slecht.v / best.v)} keer zoveel als het beste.`
-    default: return `Gemiddeld over alle ${gemiddeld.value.aantal.toLocaleString('nl-NL')} mogelijke rijen: ${komma(gemiddeld.value.gem)} vergelijkingen, ongeveer de helft van het ergste geval. Dezelfde methode heeft dus een beste, een gemiddeld en een ergste geval: het aantal stappen hangt af van de rij.`
+    default: return `Gemiddeld over alle ${gemiddeld.value.aantal.toLocaleString('nl-NL')} mogelijke rijen: ${komma(gemiddeld.value.gem)} default: return `Gemiddeld over alle ${gemiddeld.value.aantal.toLocaleString('nl-NL')} mogelijke rijen: ${komma(gemiddeld.value.gem)} vergelijkingen, tussen het beste geval (${best.v}) en het ergste geval (${slecht.v}) in. Dezelfde methode heeft dus een beste, een gemiddeld en een ergste geval: het aantal stappen hangt af van de rij.` Dezelfde methode heeft dus een beste, een gemiddeld en een ergste geval: het aantal stappen hangt af van de rij.`
   }
 })
 </script>

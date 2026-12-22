@@ -23,7 +23,7 @@
 
 ## Opdracht 2
 
-**a.** (T1) Tegenvoorbeeld [250]: verwacht 250, gekregen 100. Elke lijst met alleen getallen van 100 of hoger faalt. De fout zit in de startwaarde.
+**a.** (T1) Tegenvoorbeeld [250]: verwacht 250, gekregen 100. Elke lijst met alleen getallen groter dan 100 faalt. De fout zit in de startwaarde.
 
 **b.** (T2) Tegenvoorbeeld [5, 3, 1]: verwacht index 2, gekregen index 1. Het laatste getal wordt nooit bekeken (`range(1, len(lijst) - 1)`). Elke lijst waarvan het kleinste getal achteraan staat, faalt (behalve een lijst van één getal).
 
