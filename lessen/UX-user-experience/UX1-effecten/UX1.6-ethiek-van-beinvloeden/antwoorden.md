@@ -52,7 +52,7 @@ Fout: "haal de pop-up weg". Dat is geen herontwerp: het doel (de klant blijft ko
 
 Bij **a**: de teller klopt, dus hij werkt ook als je weet dat hij klopt. Hij helpt je kiezen. Je kunt nee zeggen: niet boeken. Ook "doen" mag als effect (je boekt eerder), met als reden dat de informatie wel waar is.
 
-**d, bij b.** "De melding is zichtbaar en je kunt hem wegtikken, maar de reeks is een spelletje van de maker en jij kwam Spaans leren: toets 2 zakt." Een leerling die toets 2 laat slagen omdat hij zelf een reeks wil houden, krijgt het oordeel overtuigen en heeft het goed als hij dat zegt. Zonder zo'n reden: wegen. Vraag: "Wiens doel is die reeks?"
+**d, bij b.** "De melding is zichtbaar en je kunt hem wegtikken, maar de reeks is een spelletje van de maker en jij kwam Spaans leren: toets 2 zakt." Een leerling die toets 2 laat slagen omdat hij zelf een reeks wil houden, krijgt het oordeel overtuigen en heeft het goed als hij dat zegt. Zonder zo'n reden: wegen. Ook goed: manipuleren, als de leerling uitlegt waarom toets 2 hier zo zwaar weegt. Vraag: "Wiens doel is die reeks?"
 
 **d, bij c.** "De maker rekent erop dat je het opgeeft, je wilde opzeggen en dat lukt niet even makkelijk als aanmelden." Alle drie de toetsen zakken: manipuleren. Hardop gezegd: "Wij maken opzeggen lastig, zodat je blijft betalen." Dat werkt niet meer.
 

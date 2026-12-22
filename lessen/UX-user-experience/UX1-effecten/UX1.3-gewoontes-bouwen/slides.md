@@ -268,7 +268,7 @@ Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Ti
 
 1. Noem de vier delen van een haak, met een voorbeeld
 2. Waarom houdt een variabele beloning je vast?
-3. Bedenk een haak voor een goede gewoonte. Schrijf je verwacht effect op
+3. Bedenk een haak voor een gewoonte die je zelf wilt, met een vaste of variabele beloning. Wat verwacht je dat je doet en voelt?
 4. Wat snap je nog niet?
 
 <!--

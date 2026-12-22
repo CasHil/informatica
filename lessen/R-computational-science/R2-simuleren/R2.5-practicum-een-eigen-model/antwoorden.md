@@ -1,6 +1,6 @@
 # Antwoorden R2.5: Practicum: een eigen model
 
-Alle getallen zijn nagerekend met Python 3.15 (`random.seed(1)` bij model A). De code gebruikt alleen de standaardbibliotheek. De code van de leerling mag anders zijn, maar geeft bij dezelfde instellingen dezelfde getallen.
+Alle getallen zijn nagerekend met Python 3.15 (`random.seed(1)` bij model A). De code gebruikt alleen de standaardbibliotheek. De code van de leerling mag anders zijn. Bij dezelfde instellingen en dezelfde volgorde van rekenen en printen geeft die dezelfde getallen (bij model A alleen met dezelfde seed en dezelfde manier van loten).
 
 ## Slides: antwoorden op de wisbordvragen
 
@@ -153,7 +153,7 @@ for uur in range(0, 96):
     hoeveelheid = hoeveelheid * (1 - afbraak)
 ```
 
-Uitvoer: 100,0; 85,0; 72,2; uur 8: 127,2; uur 9: 108,2; uur 88: 137,5 (de piek, vlak na een dosis); uur 95: 44,1. Het dal vlak voor de volgende dosis is 37,5. Dit is een model, geen medisch advies.
+Uitvoer: 100,0; 85,0; 72,2; uur 8: 127,2; uur 9: 108,2; uur 88: 137,5 (de piek, vlak na een dosis); uur 95: 44,1. Het dal vlak voor de volgende dosis is 37,5. Print een leerling pas na de afbraak, dan is de hoogste uitvoer 116,8 (137,5 keer 0,85); dat is ook goed. Dit is een model, geen medisch advies.
 
 ### F. Eigen idee
 
@@ -199,7 +199,7 @@ Mijlpaal 1 (modelkaart goedgekeurd), alle vier:
 Mijlpaal 2 (model draait en klopt), alle vier:
 
 - het programma draait zonder foutmelding;
-- de eerste twee stappen van het programma zijn gelijk aan de handrekening;
+- de eerste twee stappen van het programma zijn gelijk aan de handrekening (bij model A, met toeval: in de buurt van 900 en 810);
 - de uitvoer is naast het controlefeit gelegd en er staat een zin in het logboek (klopt het, en zo niet, wat was de oorzaak);
 - de leerling kan elke regel van de code uitleggen.
 

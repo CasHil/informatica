@@ -94,7 +94,7 @@ clicks: 3
 <!--
 UITLEG stap 1 (0:10 tot 0:12). Eén nieuw idee: de test. Per klik één vraag, ik pas hem hardop toe op Sportvos.
 1: de app wil dat je blijft. 2: ik zou weggaan, want ik wilde opzeggen. 3: ja, de moeite en de reeks werken me tegen.
-Nu krijgt het een naam: bij ja op vraag 3 is dit misleidend ontwerp. Het ontwerp gebruikt hoe mensen denken, doen en voelen om je iets te laten kiezen wat je anders niet had gekozen. Dat is een ontwerpkeuze (UX1.1) met een verwacht effect van de maker dat jij niet wilt: dat je blijft. In het Engels heet het ook wel dark pattern.
+Nu krijgt het een naam: bij ja op vraag 3 kan dit misleidend ontwerp zijn. Controleer dan of het klopt, of je alles op tijd ziet en of nee zeggen even makkelijk is als ja. Misleidend ontwerp gebruikt hoe mensen denken, doen en voelen om je iets te laten kiezen wat je anders niet had gekozen. Dat is een ontwerpkeuze (UX1.1) met een verwacht effect van de maker dat jij niet wilt: dat je blijft. In het Engels heet het ook wel dark pattern.
 Nog niet: de soorten (komen straks) en de wet.
 -->
 
@@ -108,7 +108,7 @@ clicks: 3
 
 - Een ontwerp beoordelen met de drie vragen
 - Een ontwerp indelen: soort en effect noemen
-- Met twee grensvragen eerlijk en misleidend onderscheiden
+- Met drie grensvragen eerlijk en misleidend onderscheiden
 
 </Stagger>
 
@@ -212,6 +212,7 @@ class: cols-2-slide
 
 - "Nog 4 kaarten" en het klopt
 - "Sale tot zondag" en hij stopt echt
+- Je ziet alles op tijd
 - Nee zeggen is even makkelijk als ja
 
 </div>
@@ -228,7 +229,7 @@ class: cols-2-slide
 
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: de grens. Een bedrijf mag je overtuigen, ook met haast, zolang het waar is en jij vrij nee kunt zeggen.
-Twee vragen voor de grens: klopt het? Kan ik even makkelijk nee zeggen als ja?
+Drie vragen voor de grens: klopt het? Zie ik alles op tijd? Kan ik even makkelijk nee zeggen als ja?
 Een misverstand dat ik voorkom: alle tijdsdruk is misleidend. Dat is niet zo. Een echte deadline is informatie.
 -->
 
@@ -245,7 +246,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
 Goed: D. Wie A kiest, vergeet dat druk pas misleidend is als het niet klopt of als nee zeggen moeilijk wordt. Wie B kiest, vergeet dat elke aanbieder wil verkopen en dat dit het nog niet misleidend maakt. Wie C kiest, koppelt de prijs aan de grens, en die hoort daar niet bij.
-Heeft minder dan 80% het goed, dan zet ik de twee grensvragen van slide 13 op het bord en doe ik de vraag opnieuw.
+Heeft minder dan 80% het goed, dan zet ik de drie grensvragen van slide 13 op het bord en doe ik de vraag opnieuw.
 -->
 
 ---
@@ -292,7 +293,7 @@ Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer n
 # Laat zien wat je meeneemt
 
 1. Sportvos opzeggen: pas de drie vragen toe
-2. "3 mensen kijken mee" klopt niet. Welke soort?
+2. "3 mensen kijken mee" klopt niet. Welke soort, en welk effect?
 3. "Sale tot zondag", en de sale stopt echt. Misleidend?
 
 <!--

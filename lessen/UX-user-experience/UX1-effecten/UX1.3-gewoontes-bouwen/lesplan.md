@@ -146,7 +146,7 @@ Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 2 "Hoe weet je dat di
 
 1. Noem de vier delen van een haak, met een voorbeeld. (Doel 1)
 2. Waarom houdt een variabele beloning je vast? (Doel 2)
-3. Bedenk een haak voor een gewoonte die je zelf wilt. Schrijf je verwacht effect op, met de soorten effect. (Doel 3)
+3. Bedenk een haak voor een gewoonte die je zelf wilt, met een vaste of variabele beloning. Wat verwacht je dat je doet en voelt? (Doel 3)
 4. Wat snap je nog niet?
 
 Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid genoemd wordt, en bij vraag 3 of de investering een beloning is. Is vraag 3 bij minder dan 80% goed, klik slide 7 dan aan het begin van de volgende les nog eens door.

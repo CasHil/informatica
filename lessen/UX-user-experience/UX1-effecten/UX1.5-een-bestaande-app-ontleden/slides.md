@@ -169,7 +169,7 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld met doen: een kno
 clicks: 1
 ---
 
-# Er staat nergens een klok. Welk effect?
+# Er staat nergens een klok. Welk effect komt het eerst?
 
 Schrijf de letter op je wisbordje.
 
@@ -192,7 +192,7 @@ Een meetteken is iets wat je kunt tellen om je verwachting te controleren.
 
 <Keten :rijen="[
   { naam: 'Keuze', tekst: 'Het hartje toont 12.480.' },
-  { naam: 'Effect', tekst: 'Ik verwacht dat je door de teller langer blijft kijken.', soort: 'voelen' },
+  { naam: 'Effect', tekst: 'Ik verwacht dat je door de teller nieuwsgierig wordt en langer blijft kijken.', soort: 'voelen, doen' },
   { naam: 'Voor wie', tekst: 'De app: meer kijktijd. Jij: het gevoel erbij te horen.' },
   { naam: 'Meetteken', tekst: 'Kijktijd met en zonder zichtbare teller.' },
 ]" />
@@ -217,7 +217,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: B.
 Wie A kiest, vergeet dat logisch geen bewijs is. Wie C kiest, zet een stempel zonder meting. Wie D kiest, laat een bruikbare gok vallen: een verwachting mag, als je het zo noemt.
-Tweede vraag, ook op het wisbordje: "Wat mensen ervan vinden: is dat een meetteken, ja of nee?" Goed: nee, want je telt niet wat ze doen maar wat ze zeggen. Zegt iemand ja, dan vraag ik: "Kun je dat tellen?"
+Tweede vraag, ook op het wisbordje: "Je verwacht dat mensen langer kijken. Is 'wat mensen ervan vinden' dan een goed meetteken, ja of nee?" Goed: nee, bij een verwachting over doen tel je wat mensen doen. Bij een verwachting over voelen mag je het wel vragen en de antwoorden tellen.
 Heeft minder dan 80% het goed, dan klik ik slide 12, klik 2 en 4 nog eens door en zegt de klas de zin "ik verwacht" hardop.
 -->
 

@@ -66,7 +66,7 @@ Verwacht: veel D (mooi) en A (gewoon). Dat is prima.
 -->
 
 ---
-clicks: 4
+clicks: 7
 ---
 
 # Drie mensen, drie verschillende antwoorden
@@ -74,12 +74,12 @@ clicks: 4
 <PersonaKeuze />
 
 <!--
-ONTDEKKEN (0:05 tot 0:10). Per klik komt er één persoon bij. Eerst schrijft de klas op het wisbordje welk scherm deze persoon kiest, dan klik ik.
-Klik 1: Bep, 74 (verlengen, tablet, bril in andere kamer): B, drie grote knoppen.
-Klik 2: Sam, 16 (boekverslag, in de bus): A, zoekbalk met direct resultaat.
-Klik 3: Yusuf, 35 (drie kinderboeken, vergeet de datum): C, mijn boeken met datum.
-Klik 4 laat zien dat D bij niemand past. Ik vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
-Waar de klas op let: wat de persoon wil en wat hem lastig valt. Na klik 4 verklaart een leerling waarom D bij niemand past.
+ONTDEKKEN (0:05 tot 0:10). Per persoon twee klikken: eerst verschijnt de persoon en schrijft de klas een letter op het wisbordje, dan klik ik voor het antwoord.
+Klik 1 en 2: Bep, 74 (verlengen, tablet, bril in andere kamer): B, drie grote knoppen.
+Klik 3 en 4: Sam, 16 (boekverslag, in de bus): A, zoekbalk met direct resultaat.
+Klik 5 en 6: Yusuf, 35 (drie kinderboeken, vergeet de datum): C, mijn boeken met datum.
+Klik 7 laat zien dat D bij niemand past. Ik vraag: "Wie koos D? Voor wie koos je?" Meestal voor zichzelf.
+Waar de klas op let: wat de persoon wil en wat hem lastig valt. Na klik 7 verklaart een leerling waarom D bij niemand past.
 Ik leg de klas de ontdekking niet in de mond: een leerling zegt dat het beste scherm afhangt van voor wie.
 -->
 

@@ -29,7 +29,7 @@
     "opdrachten": [
       {
         "vraag": "Hoeveel cellen leven er in elke generatie? Klik door tot generatie 4.",
-        "antwoord": "Steeds 5 cellen. Er komen er niet bij en er verdwijnen er niet."
+        "antwoord": "Steeds 5 cellen. Er gaan cellen dood en er komen er evenveel bij, dus het aantal blijft gelijk."
       },
       {
         "vraag": "Vergelijk generatie 0 met generatie 4. Wat is er veranderd?",

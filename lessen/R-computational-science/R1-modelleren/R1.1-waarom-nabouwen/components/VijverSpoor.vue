@@ -46,7 +46,7 @@ const leeg = computed(() => nu.value > 0 && jaren.value[nu.value] <= 0)
 <template>
   <div class="vij">
     <p class="vij-som" :class="{ 'is-leeg': leeg }">{{ som }}<span v-if="leeg"> : de vijver is leeg</span></p>
-    <div class="vij-balken">
+    <div class="vij-balken" :class="{ 'is-veel': jaren.length > 12 }" :style="{ gridTemplateColumns: `repeat(${Math.max(9, jaren.length)}, minmax(0, 1fr))` }">
       <div
         v-for="(w, i) in jaren"
         :key="i"
@@ -75,7 +75,6 @@ const leeg = computed(() => nu.value > 0 && jaren.value[nu.value] <= 0)
 .slidev-layout p.vij-som.is-leeg { color: var(--c-ink); }
 .vij-balken {
   display: grid;
-  grid-template-columns: repeat(9, 1fr);
   gap: 10px;
   align-items: end;
   height: 270px;
@@ -89,6 +88,8 @@ const leeg = computed(() => nu.value > 0 && jaren.value[nu.value] <= 0)
   transition: opacity 0.35s ease;
 }
 .vij-kolom.is-weg { opacity: 0; }
+.vij-balken.is-veel { gap: 3px; }
+.vij-balken.is-veel .vij-kolom:not(.is-nu) .vij-waarde { visibility: hidden; }
 .vij-balk {
   width: 100%;
   background: var(--c-sage);

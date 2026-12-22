@@ -345,7 +345,7 @@ Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: opdracht 5, vwo ook 3 en 4b.
+Maak eerst opdracht 1 af. Klaar? Havo: opdracht 4. Vwo: 3 en 4b. Thuis: opdracht 5, vwo ook 3 en 4b.
 
 </div>
 
@@ -353,9 +353,9 @@ Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: opdracht 5, vwo ook 3 en 4b.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 8 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 3 en 4b).
 Wie bij controle 8 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
-Wie klaar is, doet opdracht 6.
+Opdracht 6 vraagt een computer en is extra voor thuis.
 -->
 
 ---
@@ -364,12 +364,12 @@ Wie klaar is, doet opdracht 6.
 
 1. Tijdstap 10 keer kleiner: effect op stappen en fout?
 2. `g = 1.6`, 2 stappen in 1 s: plaats na stap 2?
-3. Welke regel verander je voor stappen van 0,01 s?
+3. Een programma begint met `stappen = 10` en `dt = 1 / stappen`. Wat verander je voor stappen van 0,01 s?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
-Antwoorden: 1. Tien keer zoveel stappen, ongeveer tien keer kleinere fout. 2. Snelheid na stap 1: 1,6 maal 0,5 is 0,8; plaats na stap 1 is 0; plaats na stap 2 is 0 plus 0,8 maal 0,5 is 0,4. 3. Regel 2: stappen = 100.
+Antwoorden: 1. Tien keer zoveel stappen, ongeveer tien keer kleinere fout. 2. Snelheid na stap 1: 1,6 maal 0,5 is 0,8; plaats na stap 1 is 0; plaats na stap 2 is 0 plus 0,8 maal 0,5 is 0,4. 3. stappen = 100.
 Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan reken ik aan het begin van R1.4 eerst één stap van de maan op het bord voor.
 -->
 

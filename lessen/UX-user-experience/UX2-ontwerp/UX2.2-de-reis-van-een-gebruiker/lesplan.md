@@ -69,7 +69,7 @@ Ging vraag 3 van het exit-ticket van UX2.1 vaak fout? Zet dan in plaats van vraa
 **Slide 3 tot en met 5, 8 minuten.** Zeg tot slide 5 niets over stappen, rijen of oorzaken.
 
 1. Slide 3: lees de vijf zinnen van Noor voor. Zeg: "Zet bij elke zin een punt: hoe voelt Noor zich? Boven is blij, onderin is boos." Geef drie minuten alleen en daarna een minuut om met de buur te vergelijken.
-2. Slide 4: vraag eerst "Op welke stap liggen de lijnen het dichtst bij elkaar?" Klik 1 toont vier voorbeeldlijnen, klik 2 de gele band om stap 3. Teken er ook een of twee van je eigen klas op het bord.
+2. Slide 4: vraag eerst "Bij welke stap zakken de meeste lijnen van de klas het diepst?" Klik 1 toont vier voorbeeldlijnen, klik 2 de gele band om stap 3. Teken er ook een of twee van je eigen klas op het bord.
 3. Slide 5: "Het laagste punt heet het dalpunt."
 
 Vraag zonder voor te zeggen: "Waarom zakken bijna alle lijnen op dezelfde plek? Wat zou Noor liever hebben?"
@@ -158,7 +158,7 @@ Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 2 en 3 "Wat is je vol
 
 1. In welke rij hoort "ze klikt op Terug"? (Doel 1)
 2. Gevoel per stap: 3, 1, 4, 2, 5. Waar is het dalpunt? (Doel 2)
-3. Bedenk een ontwerpidee bij dat dalpunt, met een meetteken dat je in een test kunt zien. (Doel 3)
+3. Bij stap 2 vult de gebruiker een formulier in en denkt: "Wat is mijn klantnummer?" Bedenk een ontwerpidee, met een meetteken dat je in een test kunt zien. (Doel 3)
 4. Wat snap je nog niet?
 
 Noteer na de les per vraag het percentage goed, en bij vraag 3 hoe vaak er alleen "mooier maken" staat. Is dat meer dan een kwart, vraag dan in UX2.3 bij de ophaalvraag: "Welke oorzaak lost dit op?"

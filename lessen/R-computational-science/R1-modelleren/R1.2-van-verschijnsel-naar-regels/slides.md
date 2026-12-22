@@ -134,7 +134,7 @@ Ik zeg erbij: toestand, instellingen en modelregel samen zijn het model van de t
 clicks: 1
 ---
 
-# Kopje van 40 graden. Hoeveel daalt het per stap?
+# Kopje van 40 graden. Hoeveel daalt het in de volgende stap?
 
 De kamer is 20 graden en de factor is 0,1.
 
@@ -158,7 +158,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:19 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog, daarna klik ik.
 Goed is A: dezelfde modelregel, een andere instelling. De dunne mok geeft warmte sneller af, dus een grotere factor.
-Wie B kiest, verwart de kamer met de mok. Wie C kiest, past het model aan in plaats van de instelling (zie R1.1). Wie D kiest, past het begin aan, maar dat verandert de snelheid niet.
+Wie B kiest, verwart de kamer met de mok. Wie C kiest, past het model aan in plaats van de instelling (zie R1.1). Wie D kiest, past het begin aan: de eerste daling wordt dan kleiner, maar de factor blijft gelijk, dus de dunne mok is niet nagebootst.
 Daarna op slide 11 zien we het effect.
 -->
 
@@ -265,9 +265,9 @@ clicks: 3
 Begin 70 graden, kamer 20 graden. Gemeten: 70, 60, 52, 46, 41.
 
 <Voorspel :rijen="[
-  { code: 'stap 1: 10 : 50', uit: '0,20', bij: 'ik doe' },
-  { code: 'stap 2: 8 : 40', uit: '0,20', bij: 'wij doen' },
-  { code: 'stap 3: 6 : 32', uit: '0,19', bij: 'jij doet' },
+  { code: 'van 70 naar 60', uit: '0,20', bij: '10 : 50, ik doe' },
+  { code: 'van 60 naar 52', uit: '0,20', bij: '8 : 40, wij doen' },
+  { code: 'van 52 naar 46', uit: '0,19', bij: '6 : 32, jij doet' },
 ]" :breed="300" />
 
 <!--
@@ -291,7 +291,7 @@ Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal met de tabelkolommen
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: havo 3d en 5, vwo 3, 4 en 5.
+Maak eerst opdracht 1 af. Klaar? Havo: opdracht 4. Vwo: opdracht 3. Thuis: havo 3d en 5, vwo 3, 4 en 5.
 
 </div>
 
@@ -299,9 +299,9 @@ Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: havo 3d en 5, vwo 3, 4 en 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 6 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 3).
 Wie bij controle 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo opdracht 3 en 4.
-Wie klaar is, doet opdracht 6.
+Opdracht 6 (zelf meten) duurt een halfuur en is extra voor thuis.
 -->
 
 ---

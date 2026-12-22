@@ -126,7 +126,7 @@ Wat een fout antwoord betekent:
 - Moment 3, B (0,8): rekent met plus en min. C (10): vergeet te delen. D (4): pakt de grootste afwijking.
 - Moment 4, ja: verwart nieuwe gegevens verzamelen met een instelling van het model kiezen.
 - Moment 5, B of C: vertrouwt op metingen die het model al kende. A: "het draait" is niet "het klopt".
-- Moment 6, 0 of een klein getal: rekent met plus en min. 11,2: vergeet te delen. 3,2: pakt de grootste afwijking.
+- Moment 6, −2,2: rekent met plus en min. 11,2: vergeet te delen. 3,2: pakt de grootste afwijking.
 
 **Slide 16, 6 minuten: werkblad opdracht 1.**
 
@@ -173,7 +173,7 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 - **Havo:** opdracht 2 en 3 in de les; opdracht 4 en 5 thuis. Het getal dat telt is de gemiddelde afwijking.
 - **Vwo:** opdracht 4a in de les. Aan het teken van de afwijkingen zie je wat het model mist. Opdracht 6: waarom je soms kwadraten gebruikt.
 - **Sneller klaar:** opdracht 7a, de beste factor voor het glas zoeken.
-- **Meer steun nodig:** doe opdracht 1 nog eens, met factor 0,020 en 0,035.
+- **Meer steun nodig:** doe opdracht 1 nog eens, met factor 0,020 en 0,035. Modelwaarden op minuut 10, 20, 30, 40 en 50: bij 0,020: 77,2 · 66,7 · 58,2 · 51,2 · 45,5 (gemiddelde afwijking 6,8); bij 0,035: 69,0 · 54,3 · 44,0 · 36,8 · 31,8 (gemiddelde afwijking 5,8).
 
 ## Misconcepties
 

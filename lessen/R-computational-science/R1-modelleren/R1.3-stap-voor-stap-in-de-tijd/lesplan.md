@@ -137,7 +137,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 11 minuten.** Begin pas als moment 8 goed ging; doe anders eerst stap 4 van opdracht 1c klassikaal. Alles in de les gaat op papier met een rekenmachine.
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 6.
+De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Klaar? Havo opdracht 4, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -158,10 +158,10 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2a vergeten leerl
 
 1. De tijdstap wordt 10 keer kleiner. Wat gebeurt er met het aantal stappen en met de fout? (doel 1)
 2. `g = 1.6`, 2 stappen in 1 seconde: wat is de plaats na stap 2? (doel 2, antwoord 0,4)
-3. Welke regel verander je voor stappen van 0,01 s? (doel 3, antwoord regel 2: `stappen = 100`)
+3. Een programma begint met `stappen = 10` en `dt = 1 / stappen`. Wat verander je voor stappen van 0,01 s? (doel 3, antwoord: `stappen = 100`)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 … % (volgorde omgedraaid), anders … %. Vraag 3: regel 2 … %, regel 3 … %, anders … %. Heeft minder dan 80% vraag 2 goed, reken dan aan het begin van R1.4 eerst één maanstap voor op het bord.
+Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 … % (volgorde omgedraaid), anders … %. Vraag 3: `stappen` … %, `dt` … %, anders … %. Heeft minder dan 80% vraag 2 goed, reken dan aan het begin van R1.4 eerst één maanstap voor op het bord.
 
 **Slide 17.** Vooruitblik: "De bal valt elke keer hetzelfde. Maar wat als het toeval meespeelt?"
 
@@ -169,7 +169,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 
 
 - **Havo:** het effect van een kleinere tijdstap voorspellen, twee toestanden narekenen, één regel in de code aanpassen.
 - **Vwo:** ook uitleggen waarom de fout 4,9 gedeeld door het aantal stappen is (opdracht 4b, thuis: de som 0 + 1 + … + (n − 1) uit B1.5 en B1.7), en zien dat het gemiddelde van de twee volgordes hier precies klopt (opdracht 4c en 4d).
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer.
 - **Meer steun nodig:** teken bij opdracht 1c de tabel met drie kolommen (stap, plaats, snelheid) voor op het bord en doe stap 2 samen.
 
 ## Misconcepties

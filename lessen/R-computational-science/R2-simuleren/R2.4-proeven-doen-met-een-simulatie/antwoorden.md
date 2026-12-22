@@ -39,7 +39,7 @@ Alle getallen komen uit `epidemie.py`, nagerekend met Python 3.15. Een proef met
 
 **c.** (T2) Bijvoorbeeld: "In dit model stijgt het gemiddeld aantal mensen dat ziek is geweest van 3,2 bij 1 contact per dag naar 81,8 bij 5 contacten, en komt de epidemie in 8 tegen 84 van de 100 runs op gang (100 runs per waarde, niemand gevaccineerd, kans 0,15, herstel 0,2)." Een goed antwoord noemt twee getallen en de voorwaarden.
 
-**d.** (T2) Nee, meestal niet precies 74. Zonder seed krijg je elke keer andere toevalsgetallen; het aantal ligt meestal tussen ongeveer 65 en 83. Wie weer 74 krijgt, heeft de seed laten staan.
+**d.** (T2) Nee, meestal niet precies 74. Zonder seed krijg je elke keer andere toevalsgetallen; het aantal ligt meestal tussen ongeveer 65 en 83. Krijg je twee keer precies 74, dan staat de seed waarschijnlijk nog in het programma. Eén keer 74 kan ook toeval zijn.
 
 ## Opdracht 3 (vwo)
 
@@ -88,7 +88,7 @@ Bij 70 te vaak, bij 75 net niet, bij 80 ruim binnen de grens. 5% van 400 is 20 r
 
 **d.** (T2) Met `seed=1` en 400 runs: 30 gevaccineerden geeft 77 runs op gang (19%), 40 geeft 44 (11%), 50 geeft 23 (5,75%) en 55 geeft 19 (4,75%). De grens ligt rond 55. Tussen 50 en 54 schommelt het rond de 20 runs (23, 21, 26, 24, 22).
 
-**e.** (I) Eén reden is genoeg: de groep is klein (100), dus toeval telt zwaar mee; de regel gaat over het gemiddelde, niet over geen enkele uitbraak; "op gang" bij 10 zieken is een afspraak; zieken ontmoeten in het model ook immune mensen. Bij beide proeven ligt de gevonden grens boven die van de regel.
+**e.** (I) Eén reden is genoeg: de groep is klein (100), dus toeval telt zwaar mee; de regel gaat over het gemiddelde, niet over elke afzonderlijke uitbraak; "op gang" bij 10 zieken en de grens van 1 op de 20 runs zijn afspraken. Bij beide proeven ligt de gevonden grens boven die van de regel.
 
 ## De controlemomenten
 
