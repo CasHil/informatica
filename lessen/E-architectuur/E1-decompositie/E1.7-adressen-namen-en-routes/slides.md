@@ -184,10 +184,17 @@ clicks: 1
 
 # Welk adres geeft DNS voor school.example.nl?
 
+| naam | adres |
+| --- | --- |
+| example.com | 203.0.113.80 |
+| www.example.nl | 198.51.100.25 |
+| mail.example.nl | 198.51.100.26 |
+| school.example.nl | 192.0.2.40 |
+
 <Keuze :opties="['192.0.2.4', '198.51.100.25', '192.0.2.40', '203.0.113.80']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). De tabel van de vorige slide moet nog in het hoofd zitten. De klas doet het zonder tabel en bij twijfel zet ik de tabel terug op het bord.
+CONTROLE 3 (0:26 tot 0:27). De klas zoekt de naam op in de tabel: eerst de naam, dan het adres in dezelfde rij.
 Goed: C (192.0.2.40). A: cijfer weggelaten, de leerling leest slordig. B: het adres van www.example.nl, de leerling pakt de verkeerde rij. D: het adres van example.com.
 Heeft minder dan 80% het goed, dan laat ik de tabel opnieuw zien en zoeken we samen: eerst de naam, dan het adres in dezelfde rij.
 -->

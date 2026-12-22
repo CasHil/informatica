@@ -18,7 +18,7 @@ Vul de tabel in. Schrijf bij de reden het antwoord op een van de drie vragen.
 
 | gegeven | tupel, record of rij? | reden |
 | --- | --- | --- |
-| de rapportcijfers van één leerling voor al zijn vakken | | |
+| alle cijfers die één leerling dit jaar voor wiskunde haalt | | |
 | de afmetingen van een foto in pixels: `(1920, 1080)` | | |
 | een film met titel, regisseur, jaar en of je hem gezien hebt | | |
 | de namen van alle spelers in een team | | |

@@ -139,7 +139,7 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Ging moment 4 slecht, schrijf dan de rijen van K en L samen uit; havo maakt opdracht 4 dan thuis.
 
-De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier, een rekenmachine mag. Wie klaar is, maakt opdracht 7.
+De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier, een rekenmachine mag. Wie klaar is, maakt opdracht 7; daarvoor is een laptop met Python nodig.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -188,4 +188,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 K … %, L … %. Wie
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`verdubbelproef.py`](verdubbelproef.py) voor opdracht 6, vooraf klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny, binnen een paar seconden.
+- Een paar laptops met Python voor wie eerder klaar is (opdracht 7).
 - Slide 3, 7 en 9 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.

@@ -15,7 +15,7 @@
       },
       {
         "vraag": "Ga naar stap 8. Welke onderdelen van de server zoeken samen het rooster op?",
-        "antwoord": "Het server-programma, de database en de schijf. Het programma vraagt het rooster aan de database, en die leest de schijf."
+        "antwoord": "Het server-programma, de database, het besturingssysteem en de schijf. Het programma vraagt het rooster aan de database, en die leest de schijf via het besturingssysteem."
       },
       {
         "vraag": "Ga naar het einde. Waar eindigt het antwoord?",
@@ -23,10 +23,10 @@
       },
       {
         "vraag": "Hoe vaak is het besturingssysteem van de telefoon aan de beurt?",
-        "antwoord": "Drie keer: de tik doorgeven (stap 2), pakketjes maken (stap 4) en het antwoord terugsturen (stap 9)."
+        "antwoord": "Vier keer: de tik doorgeven (stap 2), pakketjes maken (stap 4), het antwoord ontvangen (stap 9) en het rooster naar het scherm brengen (stap 10)."
       }
     ],
-    "kern": "Eén tik loopt langs veel onderdelen: omlaag door de lagen van de telefoon, over het netwerk, omhoog en weer omlaag op de server, en dezelfde weg terug.",
+    "kern": "Eén tik loopt langs veel onderdelen: omhoog naar de app, omlaag door de lagen van de telefoon, over het netwerk, omhoog en weer omlaag op de server, en dezelfde weg terug.",
     "begrippen": [
       {
         "term": "De drie lagen",

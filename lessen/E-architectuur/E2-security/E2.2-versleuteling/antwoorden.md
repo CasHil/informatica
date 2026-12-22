@@ -51,7 +51,7 @@ Veelgemaakte fouten: vooruit schuiven bij ontsleutelen; bij Z of A over de rand 
 
 **c.** (T2) De machten van 5 mod 23: 5, 2, 10, 4, 20, 8, 17, 16. A = 16 staat op de achtste plek: Daans geheim is 8. Acht pogingen. De sleutel is dan 20^8 mod 23 = 6, en de meeluisteraar heeft de sleutel.
 
-**d.** (I) Bij p van meer dan 600 cijfers zijn er te veel mogelijkheden om allemaal te proberen: het duurt veel langer dan het heelal bestaat. Daarom is p groot: net als bij de Caesar-code is het aantal mogelijkheden het geheim.
+**d.** (I) Bij p van meer dan 600 cijfers zijn er te veel mogelijkheden om allemaal te proberen: het duurt veel langer dan het heelal bestaat. Daarom is p groot: het geheim blijft het gekozen getal, en door het grote aantal mogelijkheden kun je dat niet vinden door te proberen. Bij de Caesar-code kan dat wel, want er zijn maar 25 sleutels.
 
 ## Opdracht 5
 

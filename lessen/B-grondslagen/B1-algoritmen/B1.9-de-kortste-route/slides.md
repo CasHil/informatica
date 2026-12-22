@@ -141,7 +141,7 @@ Een tekening van punten met lijnen ertussen heet een graaf.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de woorden voor wat jullie al deden. Bij klik 1 wijs ik een knoop aan, bij klik 2 een kant en bij klik 3 een gewicht (hier minuten).
-Een tekening van knopen, kanten en gewichten heet een graaf. Gewichten kunnen ook kilometers of euro's zijn. Twee knopen met een kant ertussen heten buren.
+Knopen met kanten ertussen heten een graaf. In deze les staat er bij elke kant een gewicht. Gewichten kunnen ook kilometers of euro's zijn. Twee knopen met een kant ertussen heten buren.
 Het woord afstand betekent in deze les altijd hoe ver een knoop van het begin ligt, nooit het getal bij één kant.
 Hoe een programma zo'n graaf opslaat, is hier niet nodig. Hier tekenen we de graaf en rekenen we met de hand; meer is niet nodig.
 -->
@@ -159,7 +159,7 @@ clicks: 1
 <!--
 CONTROLE 1 en 1b (0:16 tot 0:17), doel 3. Wisbordjes, tegelijk omhoog. Ik tel de gewichten op: 6 + 4 + 2 = 12.
 Wie 11 kiest, geeft de kortste route in plaats van deze. Wie 10 of 13 kiest, rekent fout of leest een gewicht verkeerd: wijs de kanten één voor één aan.
-CONTROLE 1b (wisbordje): "Een plattegrond van de stad, op schaal getekend. Is dat een graaf? Ja of nee." Goed: nee, een graaf heeft knopen, kanten en gewichten; een plattegrond heeft ook vorm en schaal.
+CONTROLE 1b (wisbordje): "Ik teken kaart 1 opnieuw. De knopen staan op andere plekken, de kanten en gewichten blijven gelijk. Is het nog dezelfde graaf? Ja of nee." Goed: ja, alleen de knopen, kanten en gewichten tellen, niet de plek op de tekening.
 Heeft minder dan 80% het goed, reken dan samen nog een route uit, bijvoorbeeld A, B, D, F (3 + 7 + 6 = 16).
 -->
 

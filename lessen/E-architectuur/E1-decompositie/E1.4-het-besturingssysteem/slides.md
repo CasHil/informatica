@@ -137,13 +137,13 @@ clicks: 1
 
 # Spel en muziek lopen tegelijk. Wat gebeurt er echt?
 
-<Keuze :opties="['Beide rekenen op precies hetzelfde moment', 'De processor wisselt razendsnel van beurt', 'Het geheugen rekent mee', 'Eén programma staat echt stil']" :goed="1" />
+<Keuze :opties="['Beide rekenen op precies hetzelfde moment', 'De processor wisselt razendsnel van beurt', 'Het geheugen rekent mee', 'Eén programma wacht tot het andere helemaal klaar is']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:17 tot 0:18), doel 1. De bordjes gaan tegelijk omhoog.
 Wie A kiest, denkt dat één processor twee dingen tegelijk kan: dan ga ik terug naar de slide met de beurten en speel ik klik 1 tot 3 nog een keer af.
 Wie C kiest, verwart geheugen met processor (E1.2): het geheugen bewaart, de processor rekent.
-Wie D kiest, ziet dat er steeds maar één werkt, maar vergeet dat het wisselen heel snel gaat.
+Wie D kiest, denkt dat programma's na elkaar worden afgemaakt en mist dat ze om de beurt een kort stukje krijgen.
 Heeft minder dan 80% het goed, dan speel ik slide 8 nog een keer af, klik 1 tot 3. Bij elke klik zegt de klas wie de processor heeft en wie wacht.
 -->
 

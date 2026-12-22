@@ -56,9 +56,7 @@ const kolom = 100
 .wv { margin-top: 10px; }
 .wv-tabel { display: flex; flex-direction: column; gap: 10px; }
 .wv-rij { display: flex; align-items: center; gap: 12px; }
-.wv-rij:not(.is-aan) .wv-naam, .wv-rij:not(.is-aan) .wv-code { color: #5F5D84; font-weight: 400; }
-.wv-rij:not(.is-aan) .wv-balk { background: transparent; outline: 2px dashed #5F5D84; outline-offset: -2px; }
-.wv-rij:not(.is-aan) .wv-streep { opacity: 0; }
+.wv-rij:not(.is-aan) { visibility: hidden; }
 .wv-naam { width: 260px; font-family: var(--f-mono); font-size: 20px; font-weight: 700; flex: none; }
 .wv-code { width: 56px; font-size: 20px; font-weight: 700; color: var(--c-moss); flex: none; }
 .wv-baan { position: relative; flex: 1; height: 28px; background: transparent; border-bottom: 1px solid var(--c-sage); }

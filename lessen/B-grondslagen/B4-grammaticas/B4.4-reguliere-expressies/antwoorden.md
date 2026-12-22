@@ -87,7 +87,7 @@ Een goed patroon geeft deze zes uitkomsten. Wijkt er een af, dan ligt het meesta
 
 **b.** (T1) q0 heeft een pijl a naar q1, q1 een pijl b naar q2. q2 is een eindtoestand en heeft een pijl a terug naar q1. Zo past abab: q0, q1, q2, q1, q2.
 
-**c.** (T2) `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon beschrijft woorden die met a beginnen en op b eindigen. De automaat: q1 (na de eerste a) herhaalt a of b, en gaat bij een b naar de eindtoestand q2. Komt er in q2 een a, dan terug naar q1.
+**c.** (T2) `a(a|b)*b`: een a, dan nul of meer keer a of b, dan een b. Ook goed: `a[ab]*b`. Het patroon beschrijft woorden die met a beginnen en op b eindigen. De automaat: q0 gaat met a naar q1. In q1 (na de eerste a) blijft de automaat bij een a in q1 en gaat hij bij een b naar de eindtoestand q2. In q2 blijft hij bij een b in q2 en gaat hij bij een a terug naar q1.
 
 ## Opdracht 6
 

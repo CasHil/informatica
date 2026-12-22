@@ -96,7 +96,7 @@ Zeg erbij: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerk
 | 1 | "Ik klik op Opslaan. Word weet dat het bestand bewaard moet worden. Maar Word weet niet hoe een opslagchip werkt." |
 | 2 | "Dus Word vraagt het aan de laag eronder: het besturingssysteem. Dat is de logische laag." |
 | 3 | "Het besturingssysteem weet hoe deze chip werkt en stuurt hem aan. Nu zijn we in de fysieke laag." |
-| 4 | "De chip schrijft de bits. Alleen hier verandert er echt iets in een onderdeel." |
+| 4 | "De chip schrijft de bits. Nu is je werkstuk blijvend opgeslagen, ook als de computer uitgaat." |
 | 5 | "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag." |
 | 6 | "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt." |
 

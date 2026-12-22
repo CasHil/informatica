@@ -158,7 +158,7 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 ## Differentiatie havo/vwo
 
 - **Havo:** de onderdelen herkennen (opdracht 3) en programma's met LEES, SCHRIJF en rekenen uitvoeren (opdracht 2 en 4).
-- **Vwo:** in opdracht 5 zelf een programma schrijven (omwisselen lukt alleen met twee registers) en redeneren waarom niet alles snel geheugen is.
+- **Vwo:** in opdracht 5 zelf een programma schrijven (omwisselen lukt alleen als je een van de getallen even ergens anders bewaart) en redeneren waarom niet alles snel geheugen is.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** doe opdracht 2 nog eens samen; leg bij opdracht 3 de drie onderdelen met hun taak op een kaartje.
 
