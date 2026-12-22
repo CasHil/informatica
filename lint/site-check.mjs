@@ -2,11 +2,12 @@
 // Check a built static site before it goes live: no dead links and no slide that
 // overflows its box. Used by the blog's and informatica's deploy scripts, so nothing
 // with a dead link or a clipped slide gets published.
-//   node lint/site-check.mjs <dist-dir> [--decks /slides/] [--known known.json] [--passed passed.json] [--offline]
+//   node lint/site-check.mjs <dist-dir> [--decks /slides/] [--known known.json] [--passed passed.json] [--offline | --only-external]
 // - Links: crawls every page from /, every internal link must resolve, every external
 //   link must answer (2xx/3xx; 401/403/429/999 mean bot blocking, not a dead page).
 //   A link to a host in BOT_BLOCKED (external-links.mjs) that fails is printed as a
-//   warning and doesn't fail the run. --offline skips the external ones.
+//   warning and doesn't fail the run. --offline skips the external ones;
+//   --only-external reports nothing else, for a build without decks and PDFs.
 // - Slides: every page under --decks that is a Slidev deck is opened slide by slide at
 //   its last click; an element that sticks out of the 16:9 slide box by more than
 //   2 px is reported with its text. --known names a JSON file of slides that already
@@ -26,6 +27,7 @@ if (!distArg) { console.error('usage: node site-check.mjs <dist-dir> [--decks /s
 const dist = resolve(distArg)
 const deckPrefix = rest.includes('--decks') ? rest[rest.indexOf('--decks') + 1] : null
 const offline = rest.includes('--offline')
+const onlyExternal = rest.includes('--only-external')
 const known = rest.includes('--known') ? JSON.parse(readFileSync(rest[rest.indexOf('--known') + 1], 'utf8')) : {}
 const passedFile = rest.includes('--passed') ? resolve(rest[rest.indexOf('--passed') + 1]) : null
 const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.pdf': 'application/pdf' }
@@ -136,7 +138,7 @@ server.close()
 
 if (warnings.length) console.warn(`Site check warnings (${warnings.length}), bot-blocked hosts that didn't answer; check them in a browser:\n${warnings.map((w) => `bot-blocked link: ${w}`).join('\n')}`)
 const report = [
-  ...dead.map((d) => `dead link: ${d}`),
+  ...(onlyExternal ? [] : dead).map((d) => `dead link: ${d}`),
   ...deadExternal.map((d) => `dead link: ${d}`),
   ...overflow.map((o) => `slide overflow: ${o}`),
 ]

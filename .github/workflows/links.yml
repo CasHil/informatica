@@ -1,0 +1,66 @@
+name: Links to other sites
+
+# Once a week, does every page that a lesson links to on another site still answer? Dead ones
+# go into one issue, which a run without dead links closes. Links within the site are checked
+# on every build (site.yml).
+on:
+  schedule:
+    - cron: '7 5 * * 1'
+  workflow_dispatch:
+  # A PR that changes this workflow tries it out, without touching the issue.
+  pull_request:
+    paths: ['.github/workflows/links.yml', 'lint/external-links.mjs']
+
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: lint/package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      # The pages are enough: the decks and PDFs come from the same lessons.
+      - run: |
+          npm ci
+          npm run site -- --zonder-dia --zonder-pdf
+          pnpm --dir lint install --frozen-lockfile
+      - id: check
+        # A PR isn't to blame for another site being down.
+        continue-on-error: ${{ github.event_name == 'pull_request' }}
+        shell: bash
+        run: node lint/site-check.mjs dist/site --only-external 2>&1 | tee "$RUNNER_TEMP/links.txt"
+      - if: always() && github.event_name != 'pull_request' && steps.check.outcome != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTCOME: ${{ steps.check.outcome }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title='Dead links to other sites'
+          api="repos/$GITHUB_REPOSITORY/issues"
+          number=$(gh api "$api?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
+            | jq -r --arg title "$title" '[.[] | select(.title == $title)][0].number // empty')
+          if [ "$OUTCOME" = success ]; then
+            if [ -n "$number" ]; then gh api -X PATCH "$api/$number" -f state=closed > /dev/null; fi
+            exit 0
+          fi
+          body="$RUNNER_TEMP/links.md"
+          printf 'These pages did not answer. Open each one in a browser first: a site can be down for a day. Replace a dead one with a source that says the same.\n\nRun: %s\n\n~~~~text\n%s\n~~~~\n' "$RUN" "$(cat "$RUNNER_TEMP/links.txt")" > "$body"
+          if [ -n "$number" ]; then
+            gh api -X PATCH "$api/$number" -F body=@"$body" > /dev/null
+          else
+            gh api "$api" -f title="$title" -F body=@"$body" > /dev/null
+          fi
