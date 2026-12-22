@@ -53,8 +53,9 @@ Verschil sensor: 456,3 − 360,3 = 96,0. Verschil graden: 22,9 − 18,0 = 4,9. P
 | 1 | Het vocht blijft tussen 30 en 60 procent | 2 s buiten dat gebied | hoogstens | na 60 s | seconden tellen |
 | 2 | De pomp draait niet te lang achter elkaar | 12 s | hoogstens | altijd | langste aaneengesloten tijd dat pin1 op 1 staat |
 | 3 | De pomp schakelt niet steeds | 60 omschakelingen | hoogstens | in 600 s | wissels van pin1 tellen |
+| 4 | Na een sensorfout blijft de pomp niet draaien | 5 s | hoogstens | na de fout | seconden dat pin1 op 1 staat na de fout |
 
-De reactie-eis is hier een eis over de sensorfout (B4: na een sensorfout staat de pomp hoogstens 5 s aan). Wie die als vierde eis toevoegt, doet het goed.
+De reactie-eis is nummer 4 (B4). Die hoort erbij. Drie eisen is genoeg als een daarvan deze reactie-eis is, bijvoorbeeld nummer 1, 2 en 4.
 
 **Stap 2a: toestanden.** (T2) `uit`, `aan` en `fout`. Uit naar aan: vocht onder 35 procent. Aan naar uit: vocht boven 45 procent. Naar fout: sensorwaarde onder 3 procent. Fout naar uit: sensor weer bruikbaar.
 
@@ -127,6 +128,6 @@ Bij twijfel stel je één vraag: "Wat ziet de sensor op het moment dat je van de
 ## Het exit-ticket
 
 1. (T2) Doel 1. Een goede eis heeft getal, grens en moment, bijvoorbeeld "hoogstens 5 s". Een wens als "lekker warm" is fout. Veelgemaakte fout: een eis zonder getal of zonder moment ("de pomp werkt goed").
-2. (T2) Doel 2. Minstens drie toestanden. Bij kamer en plantenbak horen `uit`, `aan` en `fout` erbij; bij de slagboom `dicht` en `open`. Veelgemaakte fout: de acties ("verwarming aan") als toestanden noemen, of `fout` vergeten.
+2. (T2) Doel 2. Kamer en plantenbak: minstens drie toestanden (`uit`, `aan`, `fout`). Slagboom: twee is genoeg (`dicht`, `open`). Veelgemaakte fout: de acties ("verwarming aan") als toestanden noemen, of `fout` vergeten.
 3. (T1) Doel 3. Kamer ongeveer 20 per graad; plantenbak ongeveer 10 per procent; slagboom: de boom opent in 2000 ms. Veelgemaakte fout: het getal zonder eenheid, of 400 gedeeld door 100 in plaats van door het gradenverschil.
 4. Eigen antwoord.

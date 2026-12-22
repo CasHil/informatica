@@ -102,14 +102,15 @@ Kun je je eigen besturing niet uitleggen, dan volgt eerst een gesprek en krijg j
 Bedenk een wereld die je besturing moeilijk vindt: een kamer die kouder is, een plantenbak met meer ruis of een slagboom met auto's dicht op elkaar. Wat je kunt instellen, staat in `scenarios.py` bij `Kamer`, `Plantenbak` en `Slagboom`. Zet bijvoorbeeld dit in de plaats van de regel met `scenarios.wereld(...)`:
 
 ```python
-kamer = scenarios.Kamer(begin=14, buiten=4, ruis=15)
+import atexit
+kamer = scenarios.Kamer(begin=14, buiten=6, ruis=15)
 sim.zet_wereld(kamer)
 sim.stop_na = 300000
 sim.stil = True
-scenarios.rapport_bij_einde(kamer)
+atexit.register(scenarios._einde, kamer, "kamer", 1, 180000)   # K1 telt vanaf 180 s
 ```
 
-Start het programma en lees het rapport. Haalt je besturing de eisen uit M2.4? Schrijf in de eindbalans wat er gebeurde.
+Start het programma en lees het rapport. Haalt je besturing de eisen uit M2.4? Schrijf in de eindbalans wat er gebeurde. Zet daarna de regel met `scenarios.wereld(...)` weer terug.
 
 ## Het reflectieformulier
 
@@ -137,7 +138,7 @@ Vul dit thuis in, alleen. Het kost ongeveer 15 minuten.
 
 ## Verklaring eigen werk
 
-Ik heb dit werk zelf gemaakt met mijn partner. Wat ik uit een andere bron haalde (een stuk code van hoogstens vijf regels, of uitleg van een AI-hulp), staat met de bron in mijn logboek. Ik kan elke regel van mijn programma uitleggen.
+Ik heb dit werk zelf gemaakt met mijn partner. Wat ik uit een andere bron haalde (uitleg van een site of van een AI-hulp), staat met de bron in mijn logboek. Ik kan elke regel van mijn programma uitleggen.
 
 Handtekening: ............................................  Datum: ..............
 

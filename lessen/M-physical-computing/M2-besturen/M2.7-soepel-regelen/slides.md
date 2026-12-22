@@ -217,7 +217,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:23 tot 0:25). Klik 1: de eerste 15 minuten, vol vermogen, dan zachter. Klik 2: tot 30 minuten, het schiet een beetje door (20,5) en zakt terug. Klik 3: de rest en de getallen.
-Na 60 minuten staat de kamer op 19,4 en verandert nauwelijks nog. Die laatste 0,6 graden gaat niet meer weg. Dat noem ik de blijvende afwijking.
+Na 60 minuten staat de kamer op 19,4 en zakt hij nog heel langzaam naar 19,3. Die laatste 0,7 graden gaat niet meer weg. Dat noem ik de blijvende afwijking.
 "Waarom stopt hij hier? De regelaar vraagt toch steeds meer als hij onder 20 zit?" Ik laat ze even denken en ga dan naar de volgende slide.
 Hebben leerlingen A gekozen, dan is dit precies de verrassing.
 -->

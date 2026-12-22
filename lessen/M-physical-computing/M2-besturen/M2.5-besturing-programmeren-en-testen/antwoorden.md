@@ -117,7 +117,7 @@ Een test waarvan de uitkomst afwijkt van de verwachting, is een **gevonden fout*
 | `ONDER` gelijk aan `BOVEN` | K2: 115 omschakelingen bij allebei 20, 131 bij allebei 19,5 (kamer, ronde 1000); B3: 170 (plantenbak) | een marge tussen de twee grenzen |
 | De boom na een vaste tijd sluiten (`sleep(3000)` en dicht) | S1: 3 botsingen en S3: 3 auto's niet door, in scenario 0 | de boom open laten zolang de sensor een auto ziet |
 | Alle voorwaarden achter `if` in plaats van `elif` | de toestand verandert twee keer in één ronde | `elif` gebruiken zodat er één pijl per ronde wordt gevolgd |
-| De toestand opslaan in een lokale variabele die elke ronde `"uit"` wordt | de verwarming schakelt elke ronde | `toestand = "uit"` vóór de lus, niet erin |
+| De toestand elke ronde weer op `"uit"` zetten (in de lus) | de marge werkt niet: de verwarming is alleen aan onder `ONDER`, dus hij schakelt veel vaker | `toestand = "uit"` vóór de lus, niet erin |
 | `pin1.write_digital(toestand == "aan")` | werkt in de simulatie (een waarheidswaarde telt als 0 of 1); op de micro:bit nakijken | `1 if ... else 0` of `int(...)` |
 
 ## Criteria voor het aftekenen

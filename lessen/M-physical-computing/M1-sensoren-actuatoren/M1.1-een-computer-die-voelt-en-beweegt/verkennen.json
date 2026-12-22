@@ -47,7 +47,7 @@
     "component": "Microbit3D",
     "slug": "de-microbit",
     "titel": "De microbit",
-    "intro": "De micro:bit is een kleine computer met sensoren en actuatoren aan twee kanten. Ga met **Volgende** langs de sensoren, de actuatoren en de pinnen. Klik daarna op **Kantel zelf** en sleep om het bordje te kantelen.",
+    "intro": "De micro:bit is een kleine computer met sensoren en actuatoren aan twee kanten. Ga met **Volgende** langs de sensoren, de actuatoren en de pinnen; het bordje draait af en toe om. Klik daarna op **Kantel zelf** en sleep om het bordje te kantelen.",
     "begrippen": [
       {
         "term": "Sensor en actuator",

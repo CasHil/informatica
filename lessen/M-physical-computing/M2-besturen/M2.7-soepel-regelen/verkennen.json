@@ -133,7 +133,7 @@
     ],
     "onderschriften": [
       "De kamer begint op 15 graden. Nog niets is getekend.",
-      "Na 15 minuten is het 19,6 graden. De staafjes zijn eerst vol (100%) en worden daarna lager: bij 19,6 vraagt de regelaar nog maar 31%.",
+      "Na 15 minuten is het 19,6 graden. De staafjes zijn eerst vol (100%) en worden daarna lager. Het laatste staafje is 31%: dat vroeg de regelaar aan het begin van minuut 15, toen het nog 19,2 graden was.",
       "Na 30 minuten is de kamer even boven het doel geweest (20,5) en teruggezakt naar 19,7.",
       "Na een uur is de temperatuur 19,4, dus niet 20. Rechts staan de hoogste (20,5), de laagste na minuut 20 en de eindtemperatuur."
     ],
@@ -144,7 +144,7 @@
       },
       {
         "vraag": "Waar eindigt de temperatuur na 60 minuten?",
-        "antwoord": "Op 19,4 graden, dus niet op 20. De laatste 0,6 graden gaat niet meer weg. Dat heet de blijvende afwijking."
+        "antwoord": "Op 19,4 graden, dus niet op 20. Daarna zakt de kamer nog heel langzaam naar 19,3. Die laatste 0,7 graden gaat niet meer weg. Dat heet de blijvende afwijking."
       },
       {
         "vraag": "Hoe hoog komt de temperatuur, vergeleken met aan/uit?",

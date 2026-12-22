@@ -77,7 +77,7 @@ Je hebt dit protocol bij alle opdrachten nodig. Een klant bestelt pannenkoeken b
 
 ## Opdracht 2: Controleer berichten (havo)
 
-Het gesprek is net begonnen en `HOI` is gelukt. Schrijf bij elk bericht "geldig" of "fout". Schrijf bij een fout op welke regel van het formaat niet klopt.
+Kijk alleen naar het formaat van elk bericht, niet naar de volgorde. Schrijf bij elk bericht "geldig" of "fout". Schrijf bij een fout op welke regel van het formaat niet klopt.
 
 | bericht | geldig of fout | welke regel? |
 | --- | --- | --- |

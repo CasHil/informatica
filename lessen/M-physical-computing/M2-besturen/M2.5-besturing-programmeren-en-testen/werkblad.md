@@ -51,10 +51,10 @@ Maak minstens zes tests. Elke eis krijgt minstens één test, en elke soort komt
 | 2 | gewoon | | | | | |
 | 3 | rand | | | | | |
 | 4 | rand | | | | | |
-| 5 | ongeldig | `SCENARIO = 2` (de storing) | | | | |
+| 5 | ongeldig | kamer en plantenbak: `SCENARIO = 2` (de storing); slagboom: kabel los, zet tijdelijk `auto = 0` in de lus | | | | |
 | 6 | | | | | | |
 
-Ideeën voor een randgeval: zet `RONDE` op de grootste waarde uit M2.4, en daarna net iets hoger. Of maak `ONDER` en `BOVEN` bijna gelijk. Bij de slagboom: `RONDE = 1500` en `RONDE = 2000`, ook met `SCENARIO = 1`.
+Ideeën voor een randgeval: zet `RONDE` op de grootste waarde uit M2.4, en daarna net iets hoger. Of maak `ONDER` en `BOVEN` bijna gelijk. Bij de slagboom: `RONDE = 1500` en `RONDE = 2000`, ook met `SCENARIO = 1`. Draai bij de slagboom ook `SCENARIO = 2` (twee auto's vlak na elkaar); dat is geen ongeldig geval.
 
 ## Stap 3: een fout inperken
 

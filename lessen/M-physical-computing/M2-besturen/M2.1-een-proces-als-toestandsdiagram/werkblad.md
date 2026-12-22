@@ -76,6 +76,7 @@ while True:
     if toestand == "rustig":
         display.show(".")
         if button_a.was_pressed():
+            button_b.was_pressed()   # een oude druk op B telt niet mee
             toestand = "ingeschakeld"
     elif toestand == "ingeschakeld":
         display.show("I")

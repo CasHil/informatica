@@ -157,15 +157,15 @@ Let op: regel 3 en regel 11 gelden in elke ronde; de rondes ertussen sla ik over
 clicks: 1
 ---
 
-# De toestand is open, start is 500, de tijd is 2500
+# De toestand is open, start is 500, de tijd is 3000
 
 De deur is nog open. Wat is de toestand na deze ronde?
 
 <Keuze :opties="['dicht', 'alarm', 'open', 'fout']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: 2500 min 500 is 2000, minder dan 3000. De eerste voorwaarde (deur dicht) geldt niet, de tweede (toestand dicht) ook niet, de derde (3000 ms voorbij) nog niet. De toestand blijft open.
-Wie B kiest, rekent niet of vergelijkt 2500 met 3000 zonder start af te trekken. Wie A kiest, leest "if not deur" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
+CONTROLE 1 (0:17 tot 0:19). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: 3000 min 500 is 2500, minder dan 3000. De eerste voorwaarde (deur dicht) geldt niet, de tweede (toestand dicht) ook niet, de derde (3000 ms voorbij) nog niet. De toestand blijft open.
+Wie B kiest, vergelijkt 3000 met 3000 zonder start af te trekken. Wie A kiest, leest "if not deur" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, klik 7 en 8, en doe ik deze ronde op het bord.
 CONTROLE 2 (mondeling op wisbordjes, doel 1): "De thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee?" Goed: nee. 19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit.
 -->
@@ -180,14 +180,14 @@ clicks: 4
   { code: 'deur 1 s open', uit: 'stil', bij: 'gewoon geval: geen alarm' },
   { code: 'deur 5 s open', uit: 'alarm', bij: 'gewoon geval: alarm na 3 s' },
   { code: 'precies 3 s open', uit: 'alarm', bij: 'randgeval: alarm op 3,5 s' },
-  { code: 'sensor geeft 7', uit: 'open', bij: 'ongeldig: telt als open' },
+  { code: 'kabel los: sensor 0', uit: 'stil', bij: 'ongeldig: lijkt op een dichte deur' },
 ]" :breed="310" />
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén idee: elke eis krijgt een gewoon geval, een randgeval en een ongeldig geval (de storing), met de uitkomst die je verwacht vóór je uitvoert. Het zijn dezelfde namen als bij D2.3 (testen): gewoon geval, randgeval, ongeldig.
 Per rij voorspelt de klas eerst: "Wat verwachten jullie?" Dan klik ik. Ik zeg waarop de klas let: de soort van de test en de verwachting vóór de uitkomst. Een leerling verklaart waarom een rij bij die soort hoort.
 Rij 3: precies op de grens. De deur gaat open op 500 ms, de eerste ronde na 3000 ms is 3500: dan geldt >=. Een randgeval vindt een fout in > tegenover >=.
-Rij 4: een sensor die iets onmogelijks geeft. Bij de kamer is dat sensorwaarde 0: de kabel zit los. Wat het programma dan doet is een ontwerpkeuze, en die staat in het model (toestand fout).
+Rij 4: een storing, de kabel zit los. De deursensor geeft dan 0, net als bij een dichte deur, dus het alarm blijft stil. Bij de kamer geeft de sensor dan ook 0, en dat is een onmogelijke temperatuur. Wat het programma dan doet is een ontwerpkeuze, en die staat in het model (toestand fout).
 Elke eis uit M2.4 krijgt zo'n rij in de testtabel van het werkblad. De verwachting schrijven jullie op vóór het uitvoeren.
 -->
 
@@ -197,11 +197,11 @@ clicks: 1
 
 # Welke test is een randgeval bij een alarm na 3000 ms?
 
-<Keuze :opties="['De deur 1 s open', 'De deur precies 3000 ms open', 'De sensor geeft 7', 'De deur 10 s open']" :goed="1" />
+<Keuze :opties="['De deur 1 s open', 'De deur precies 3000 ms open', 'De kabel van de sensor zit los', 'De deur 10 s open']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:22 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Goed is B: precies op de grens.
-Wie A of D kiest, noemt een gewoon geval. Wie C kiest, noemt een ongeldig geval: de waarde is niet toegestaan.
+Wie A of D kiest, noemt een gewoon geval. Wie C kiest, noemt een ongeldig geval: een storing.
 Vervolgvraag: "Wat is het randgeval voor jullie proces?" Kamer: ronde 5000 of 6000 (K1 valt dan); plantenbak: ronde 6000 (pompbeurt van 12 s); slagboom: ronde 1500 of 2000 (deadline).
 Heeft minder dan 80% het goed, dan vraag ik bij elke optie: "Waar zit dit tegenover de grens?"
 -->
@@ -267,7 +267,7 @@ Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario
 # Wat neem je mee uit deze les?
 
 1. Welke regel code hoort bij een pijl uit jullie diagram?
-2. Schrijf één test op: invoer, verwachting, uitkomst
+2. Schrijf één test op: soort, invoer, verwachting, uitkomst
 3. Wat veranderde je, en wat deed dat?
 4. Wat is nog onduidelijk?
 

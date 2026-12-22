@@ -130,7 +130,7 @@ Mijlpaal M3: voldoet aan time-out 3, 4 en 5 (alle onder 40).
 
 **b.** (T2) Op "wisselvallig" pakt het slecht uit: 17,4 rondes tegen 6,5 zonder instelling, omdat daar de bevestiging maar één ronde onderweg is en time-out 3 dus twee rondes te lang wacht. Op "druk" is de time-out 3 ook te lang (10,4 rondes tegen 6,6 met venster 4). Een goede leerling ziet dat één vaste instelling niet voor alle kanalen kan; echte protocollen meten en passen aan.
 
-**c.** (I) Open antwoord. Controleer: het kanaal staat in de vorm (verlies, capaciteit, vertraging), de leerling noemt wat er zonder instelling gebeurt en welke instelling hij koos met welke getallen. Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=3, venster=3` 18 van 20 met 74,2 berichten. Dat laatste is een mooi punt: het kost veel minder, maar het gaat niet meer altijd goed (te krap kost betrouwbaarheid).
+**c.** (I) Open antwoord. Controleer: het kanaal staat in de vorm (verlies, capaciteit, vertraging), de leerling noemt wat er zonder instelling gebeurt en welke instelling hij koos met welke getallen. Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=1, venster=3` 20 van 20 met 30,2 rondes en 110,8 berichten. Met `timeout=3, venster=3` zijn het maar 74,2 berichten, maar dan lukt het 18 van de 20 keer: te krap kost betrouwbaarheid.
 
 ## Exit-ticket
 

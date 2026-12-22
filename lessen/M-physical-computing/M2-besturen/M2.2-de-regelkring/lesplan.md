@@ -145,7 +145,7 @@ Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3b
 
 **Slide 15, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Noem de drie onderdelen van een regelkring en wat er terugkomt. (doel 1; sensor, regelaar, actuator en de terugkoppeling)
+1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling? (doel 1; sensor, regelaar, actuator en de terugkoppeling)
 2. `DOEL` is 20. Wat geven `regel(19.9)` en `regel(20.0)`? (doel 2; 1 en 0)
 3. Waarom schommelt de temperatuur bij aan/uit regelen? (doel 3; de verwarming reageert traag)
 
@@ -176,7 +176,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `kamer_wereld.py` (de nagebootste kamer) en `regelkring.py` (opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De uitkomsten zijn bij elke run gelijk. Op een echte micro:bit kopieer je alleen het programma vanaf `DOEL = 20`.
+- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `kamer_wereld.py` (de nagebootste kamer) en `regelkring.py` (opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De uitkomsten zijn bij elke run gelijk. Op een echte micro:bit zet je `from microbit import *` bovenaan en kopieer je daaronder het programma vanaf `DOEL = 20`.
 - De kamer is een eenvoudig model, geen natuurkunde: traagheid 0,1 per minuut, afkoeling 0,03 per graad verschil per minuut, de verwarming geeft 0,01 graad per procent per minuut. Dezelfde regels staan in `regelaar.py` van M2.7.
 - Met hardware (mag, hoeft niet): een micro:bit met een temperatuursensor op pin0 (bijvoorbeeld een TMP36) en een verwarmingselement of lampje op pin1 via een transistor of relais, in een dichte doos. Geen netspanning aan de leerlingopstelling. IJk de sensor eerst zoals in M1.4.
 - `pin1.write_digital(1)` zet de pin op 3,3 V en een pin levert weinig stroom; een verwarming of lamp loopt dus via een transistor of module (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07).

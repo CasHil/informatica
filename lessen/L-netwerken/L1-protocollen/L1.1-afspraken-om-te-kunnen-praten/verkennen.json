@@ -39,7 +39,7 @@
       },
       {
         "vraag": "Wat gebeurt er als de klant na `OK 6` meteen weer `HOI Sam` stuurt? Wat zegt de afspraak?",
-        "antwoord": "Dat staat niet in de afspraak: `HOI` hoort aan het begin. De server weet dan niet wat hij moet doen. Een protocol zegt dus ook welk bericht wanneer mag."
+        "antwoord": "Dat mag niet: `HOI` komt eerst, en maar één keer. De server antwoordt `FOUT volgorde`. Een protocol zegt dus ook welk bericht wanneer mag."
       }
     ],
     "kern": "Een protocol is een afspraak over de vorm van de berichten én over wie wanneer wat mag zeggen. Zonder die afspraak begrijpt de ander het niet."
@@ -64,13 +64,13 @@
       "Het bericht `BESTEL drie spek` bestaat uit drie woorden. De server gaat het controleren, regel voor regel.",
       "Controle 1: is het eerste woord een bekende opdracht in hoofdletters? `BESTEL` is er een. Dat klopt.",
       "Controle 2: heeft het bericht drie delen, namelijk opdracht, aantal en soort? `BESTEL`, `drie` en `spek`: dat klopt ook.",
-      "Controle 3: is het aantal een cijfer van 1 tot 9? `drie` is een woord, geen cijfer. Hier gaat het mis.",
+      "Controle 3: is het aantal een cijfer van 1 tot en met 9? `drie` is een woord, geen cijfer. Hier gaat het mis.",
       "De server stopt bij de eerste fout en antwoordt `FOUT aantal`."
     ],
     "opdrachten": [
       {
         "vraag": "Welke controle gaat mis, en welk woord is de oorzaak?",
-        "antwoord": "De derde controle: 'Aantal is een cijfer van 1 tot 9?'. Het woord `drie` is geen cijfer. Daarom antwoordt de server `FOUT aantal`."
+        "antwoord": "De derde controle: 'Aantal is een cijfer van 1 tot en met 9?'. Het woord `drie` is geen cijfer. Daarom antwoordt de server `FOUT aantal`."
       },
       {
         "vraag": "Welke controles gaan goed, en wat controleren ze?",

@@ -45,7 +45,7 @@
         "antwoord": "Bevestigd zijn 0, 2 en 5. Opnieuw gaan 1, 3 en 4. Woord 3 was wel aangekomen, maar de bevestiging ervan raakte kwijt."
       },
       {
-        "vraag": "Ontvanger en zender zijn het eens zodra de ontvanger alle zes woorden heeft. In welke ronde is dat, en is de zender dan al klaar?",
+        "vraag": "In welke ronde heeft de ontvanger alle zes woorden, en is de zender dan al klaar?",
         "antwoord": "In ronde 3 heeft de ontvanger alle woorden (het woord 'Ontvanger: compleet' verschijnt). Maar de zender merkt het nog niet: de bevestiging van woord 4 raakte kwijt, dus hij stuurt in ronde 4 woord 4 nog eens."
       },
       {
