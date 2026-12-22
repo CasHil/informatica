@@ -66,7 +66,7 @@ Zeg: "Vorige les zeiden we dat een grotere k iemand moeilijker te vinden maakt. 
 **Slides 3 en 4, 9 minuten.**
 
 1. Slide 3: elke leerling trekt een kaartje uit het bakje en laat het aan niemand zien. Zeg niet dat de kaartjes verschillen.
-2. Iedereen vult werkblad opdracht 1a in: welk kaartje deelt vaker? Daarna schrijft iedereen D of N op het kaartje. Haal ze op en tel.
+2. Iedereen schrijft D of N op het kaartje. Haal ze op en deel pas daarna het werkblad uit. Vertel dan het verschil: op A stond het delen aan, op B uit. Iedereen vult opdracht 1a in (welk kaartje deelt vaker?). Tel daarna.
 3. Slide 4: typ de getallen in. Iedereen vult opdracht 1b in.
 4. Vraag: "Bewijst dit dat de standaard iets doet?" Laat drie meningen horen, zonder oordeel. Helpende vragen: "Wat als één leerling iets anders had gekozen?" en "Krijgen we morgen met een andere klas hetzelfde?"
 5. Noem na de uitslag kort het onderzoek van Johnson en Goldstein (2003) naar orgaandonatie: standaardinstellingen sturen gedrag.
@@ -169,12 +169,12 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een verschil tussen de groepen in de steekproef is een echt verschil | "A deelt meer, dus het werkt" | Laat eerst voorspellen, vraag dan "kan dit toeval zijn?" | Slide 8: schud en tel de gele balken | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
-| Zelfde percentages, zelfde bewijs | Opdracht 5a: "gelijk" | Noem bij controle 2 de groepsgrootte | Typ op slide 8 90 van 120 tegen 60 van 120 in | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
+| Zelfde percentages, zelfde bewijs | Opdracht 5a: "gelijk" | Noem bij controle 2 de groepsgrootte | Laat de tabel van werkblad opdracht 5 zien: bij 120 per groep was een even groot verschil er 0 of 1 keer van de 5000, bij 12 per groep ongeveer 2000 keer | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 | Zelf of systematisch indelen is eerlijker dan loten | Moment 3 | Laat de kaartjes zelf trekken | Wie zelf kiest, bepaalt de groep al | [Fry (2017)](https://fpce.uc.pt/iase-web/documents/dissertations/17.ElizabethBrondosFry.Dissertation.pdf), pp. 25–26, over Garfield, delMas en Chance (2002) |
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaartjes achteraan).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; print het blad met de kaartjes apart en deel het werkblad pas na het ophalen van de kaartjes uit).
 - De kaartjes A en B, uitgeknipt, half A en half B, in een bakje.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 8 zijn de schudtest: bedien hem in het venster dat de klas ziet. Typ op slide 4 de getallen van de klas in (de voorbeeldgetallen zijn 12 van 14 tegen 5 van 14); ze blijven staan als je tussen slide 4 en 8 wisselt.

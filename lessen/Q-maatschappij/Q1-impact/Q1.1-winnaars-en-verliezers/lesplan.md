@@ -72,7 +72,7 @@ Vraag daarna, met een naamstokje: "Een chat bewaart berichten voor altijd. Is da
 3. Slide 6, 6 minuten: bedien de simulatie, ongeveer één klik per minuut. De klas vult bij elke klik de tabel van opdracht 1b in. Vraag bij klik 1: "Waarom wint ook wie geen app heeft?" (een auto minder op de hoofdweg). Vraag bij klik 3: "Waarom stopt het bij zes?" (de zevende zou 19 minuten doen in plaats van 18). Laat na klik 4 een leerling zeggen wie er verliest. De getallen van het model (reistijd met en zonder app): 0 apps 30 minuten; 1 app 13 en 28; 3 apps 15 en 24; 6 apps 18 en 18, met 6 auto's in de woonstraat.
 4. Slide 7, 1 minuut: "Verliezers gebruiken de techniek soms niet." De klas heeft het zelf gezien; nu krijgt het een naam.
 
-Zeg erbij: "Dit is een eenvoudig model. Het laat zien wat er kan gebeuren, niet wat er in een echte wijk gebeurt." Dat is het verschil tussen kan en vinden uit F2.1.
+Zeg erbij: "Dit is een eenvoudig model. Het laat zien wat er kan gebeuren, niet wat er in een echte wijk gebeurt." Of het in een echte wijk ook zo gaat, moet je onderzoeken.
 
 **Verbinding:** op slide 15 zet je de winkel en de voetgangers bij FlitsMarkt naast de bewoners van de woonstraat: dezelfde vier vragen bij een andere techniek.
 

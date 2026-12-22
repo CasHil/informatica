@@ -237,7 +237,7 @@ Schrijf de letter op je wisbordje.
 CONTROLE 3 (0:25 tot 0:27), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed is C. Wie A kiest, ziet de ruil niet: grover maken kost altijd detail. Wie B of D kiest, haalt iets erbij dat niet gebeurt.
 Valt het tegen, dan ga ik naar slide 10, het paneel rechts: de doorgestreepte vragen bij klik 1, 2 en 3.
-Ik verbind het: "Maak ik de lijst zo grof dat iedereen in één groep zit, dan is k heel groot. En wat kan de club dan nog?" (niets). Eerst een goede k, dan zo weinig mogelijk weggooien.
+Ik verbind het: "Maak ik de lijst zo grof dat iedereen in één groep zit, dan is k heel groot. En wat kan de club dan nog?" (alleen nog totalen, zoals hoeveel leden diabetes hebben; niets meer per postcode, geboortejaar of geslacht). Eerst een goede k, dan zo weinig mogelijk weggooien.
 -->
 
 ---

@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: tel de kaartjes van de klas
 
-**a.** Welk kaartje deelt volgens jou vaker? Omcirkel: A / B / even vaak
+**a.** Op kaartje A stond het delen al aan, op kaartje B uit. Welk kaartje deelt volgens jou vaker? Omcirkel: A / B / even vaak
 
 **b.** Vul de tabel in met de uitslag van de klas.
 
@@ -125,7 +125,7 @@ def kleinste_groep(leden, velden):
 
 **e.** (vwo) Wat valt op aan de twee uitkomsten van d? ........................................................
 
-## De kaartjes
+## De kaartjes (alleen voor de docent: apart printen)
 
 **Kaartje A**
 

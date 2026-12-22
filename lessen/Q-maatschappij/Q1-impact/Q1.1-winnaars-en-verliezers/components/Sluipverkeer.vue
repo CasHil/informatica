@@ -25,7 +25,7 @@ const tekst = [
   'Niemand heeft de app. Alle tien rijden over de hoofdweg.',
   'Eén bestuurder krijgt de app en rijdt om.',
   'Drie bestuurders hebben de app.',
-  'Zes bestuurders hebben de app. De woonstraat is nu net zo druk als de hoofdweg.',
+  'Zes bestuurders hebben de app. De rit door de woonstraat duurt nu net zo lang als die over de hoofdweg.',
   'Wie won en wie verloor?',
 ]
 

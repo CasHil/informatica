@@ -24,7 +24,7 @@ Licentie: ............................................
 
 ## Opdracht 2: beslis of het mag
 
-Beantwoord bij elke situatie de drie vragen. Schrijf als uitkomst: mag, mag niet of mag met voorwaarde. Rij e en f zijn voor vwo. Tip bij e: zoek de MIT-licentie op (opensource.org/license/mit). Tip bij f: wie in loondienst iets maakt, doet dat in opdracht van zijn werkgever.
+Beantwoord bij elke situatie de drie vragen. Schrijf als uitkomst: mag, mag niet of mag met voorwaarde. Rij e en f: vwo in de les, havo als huiswerk. Tip bij e: zoek de MIT-licentie op (opensource.org/license/mit). Tip bij f: wie in loondienst iets maakt, doet dat in opdracht van zijn werkgever.
 
 | | Situatie | Van wie? | Toestemming? | Uitzondering? | Uitkomst |
 | --- | --- | --- | --- | --- | --- |

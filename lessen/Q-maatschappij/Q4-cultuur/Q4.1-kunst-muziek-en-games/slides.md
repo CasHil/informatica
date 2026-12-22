@@ -73,7 +73,7 @@ Ik tel de getallen op het bord (twee kolommen). Ik klik nog niet en zeg nog niet
 <!--
 ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het is een model: een luisteraar kiest een nummer, en bij "met zicht" is de kans op een nummer groter naarmate het al meer luisteraars heeft.
 Eerst de knop "Zonder te zien wat anderen kiezen": wereld 1 (het populairste nummer krijgt 7). "Nog een wereld": wereld 2 geeft 7, wereld 3 geeft 8. Geen nummer is duidelijk de baas. Ik vergelijk met de voorspellingen. Iedereen vult de tabel van opdracht 1c in.
-Dan "Met zicht op de tellers": wereld 1 (het populairste nummer krijgt 14, nummer 7), wereld 2 (15, nummer 3), wereld 3 (14, nummer 2). Elke wereld krijgt een andere winnaar, met veel meer luisteraars, en andere nummers krijgen niets.
+Dan "Met zicht op de tellers": wereld 1 (het populairste nummer krijgt 14, nummer 7), wereld 2 (15, nummer 3), wereld 3 (14, nummer 2). De winnaar verschilt van wereld tot wereld, met veel meer luisteraars, en andere nummers krijgen niets.
 Vragen die helpen: "Welk nummer won? Was dat het beste? Waarom dit nummer en niet het andere?" en "Wat gebeurt er met nummer 6 in wereld 2?" (nul luisteraars).
 Mijn controle met python3: gemiddeld over 40.000 werelden krijgt de winnaar zonder zicht 8,4 luisteraars en met zicht 14,4. Het verschil tussen de winnaar en het gemiddelde (5) is dus ook zonder zicht al groot: toeval.
 De klas let op welk nummer wint, hoeveel luisteraars dat nummer krijgt en of dat per wereld hetzelfde nummer is. Een leerling verklaart waarom een andere wereld een andere winnaar geeft, terwijl alle nummers even goed zijn.
@@ -89,7 +89,7 @@ layout: statement
 Een nummer dat gezien wordt, wordt gekozen.
 
 <!--
-ONTDEKKEN, de naam (0:11 tot 0:12). De klas heeft het zelf gezien: bij gelijke nummers kiest een winnaar zich los zodra mensen elkaars keuzes zien, en elke wereld heeft een andere winnaar. Dat is de ontdekking.
+ONTDEKKEN, de naam (0:11 tot 0:12). De klas heeft het zelf gezien: bij gelijke nummers kiest een winnaar zich los zodra mensen elkaars keuzes zien, en welk nummer dat is, verschilt van wereld tot wereld. Dat is de ontdekking.
 Een zin voor mezelf: dit is het idee van het MusicLab-experiment van Salganik, Dodds en Watts (Science, 2006): ruim 14.000 deelnemers, 48 onbekende nummers, meerdere gescheiden werelden; in de werelden waar je zag wat anderen downloadden, was de ongelijkheid groter en was het minder voorspelbaar welk nummer won. Bron: Salganik, Dodds en Watts (2006), Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market, Science 311(5762), pp. 854–856. In de echte wereld speelt kwaliteit ook mee; dit is een model, geen meting.
 Ik zeg: "Dat is een model: het bewijst niet dat het zo gaat, het laat zien wat er kan gebeuren. Dat weet je sinds Q3.2: een voorbeeld of model laat zien wat kan gebeuren, het meet niet hoe het echt gaat."
 -->
@@ -185,7 +185,7 @@ clicks: 1
 
 Acht even goede nummers. Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Het beste nummer wint altijd', 'Het eerste nummer wint altijd', 'Elke wereld krijgt een andere winnaar', 'Alle nummers krijgen evenveel']" :goed="2" />
+<Keuze :opties="['Het beste nummer wint altijd', 'Het eerste nummer wint altijd', 'Welk nummer wint, kun je niet voorspellen', 'Alle nummers krijgen evenveel']" :goed="2" />
 
 <!--
 CONTROLE 2 (0:23 tot 0:25), doel 2. Alle bordjes gaan tegelijk omhoog.
@@ -230,7 +230,7 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Streaming is slecht voor muziek', 'Iedereen weet dat streaming slecht is', 'Muziek was vroeger beter', 'Nieuwe makers vallen minder op, want de populairste nummers krijgen de meeste luisteraars']" :goed="3" />
+<Keuze :opties="['Streaming is slecht voor muziek', 'Iedereen weet dat streaming slecht is', 'Muziek was vroeger beter', 'Nieuwe makers vallen minder op, want luisteraars kiezen vaker nummers die al veel beluisterd zijn']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:29 tot 0:31), doel 3. Alle bordjes gaan tegelijk omhoog.

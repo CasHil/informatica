@@ -65,7 +65,7 @@ Ik vraag in tweetallen: "Waarom wordt Noor gecontroleerd? Schrijf je gok op." Ik
 Stap 2, modus Onderzoeker (5 minuten): de klas dicteert aanvragen. Ik vraag steeds: "Wat verander je, en wat verwacht je?" Ik verander één ding tegelijk. Goede reeks: 2 verhuizingen, wisselend, Noord (score 40, geen controle); dezelfde aanvraag in Zuid (65, controle); 0 verhuizingen, vast, Zuid (25).
 De klas ontdekt: wijk Zuid telt zwaar, en dezelfde persoon in een andere wijk krijgt een andere uitkomst. Dat zie je alleen als je onbeperkt mag proberen.
 Pas als de klas de regel zelf heeft geformuleerd, klik ik op "Toon de regel" (10 per verhuizing, 20 wisselend inkomen, 25 wijk Zuid, 15 eerdere fout, grens 50).
-Ik zeg nog niets over artikelen of rechten. Ik vraag door: "Welke van de vier is de proxy uit I2.6?" (wijk, als andere gegevens de wijk verraden; hier staat de wijk er zelfs direct in).
+Ik zeg nog niets over artikelen of rechten. Ik vraag door: "Welk van de vier kan een proxy zijn, zoals in I2.6?" (wijk: die kan bijvoorbeeld afkomst verraden, ook als afkomst zelf niet in de regel staat).
 -->
 
 ---
@@ -164,7 +164,7 @@ Wat er niet bij komt: bedrijfsgeheim tegenover uitleg, artikel 22 lid 3 komt in 
 clicks: 4
 ---
 
-# Zo lees je een afwijzingsbrief
+# Zo lees je een brief van de gemeente
 
 <Brief />
 
@@ -173,8 +173,8 @@ VOORDOEN, hardop denken (0:19 tot 0:23). De brief is van Gemeente Dorpsveld, de 
 Ik lees de brief eerst zoals hij nu is en zeg: "Wat weet Noor nu? Dat ze gecontroleerd wordt. Reden: een score. Dat is alles."
 Klik 1: "Eerste vraag: wie besliste? In de brief staat dat niet. Ik wil weten of een mens gekeken heeft. Ik voeg toe: een medewerker, met de score als hulp. Nu weet ik wie ik kan bellen."
 Klik 2: "Tweede vraag: welke feiten telden mee? Ik schrijf ze uit: 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu kan Noor zien of er een feit klopt, en ze ziet dat de wijk meetelt. Dat is een vraag voor de gemeente: mag dat?"
-Klik 3: "Derde vraag: hoe zwaar? 65 punten, grens 50. Dan zie ik dat de wijk (25 punten) ruim een derde van de score is. Zonder de wijk had Noor 40 punten en was er geen controle. Een score zonder grens zegt niets."
-Klik 4: "Vierde vraag: wat kan ik doen? Bezwaar binnen zes weken, en een medewerker kijkt opnieuw. Zonder dit is de brief een dichte deur."
+Klik 3: "Derde vraag: hoe zwaar? Per feit staan de punten erbij: 20, 20 en 25, samen 65, grens 50. Dan zie ik dat de wijk (25 punten) ruim een derde van de score is. Zonder de wijk had Noor 40 punten en was er geen controle. Een score zonder grens zegt niets."
+Klik 4: "Vierde vraag: wat kan ik doen? Nu uitleg en inzage vragen. Tegen de extra controle zelf kan Noor in de regel nog geen bezwaar maken; tegen het besluit op haar aanvraag wel, binnen zes weken. Zonder dit is de brief een dichte deur."
 Ik zeg erbij: ik heb de brief niet vriendelijker gemaakt, maar controleerbaar.
 -->
 
@@ -186,7 +186,7 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen: 2 verhuizingen, wisselend inkomen en wijk Zuid, samen 65 punten (grens 50). Bezwaar kan binnen zes weken.']" :goed="3" />
+<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen: 2 verhuizingen (20), wisselend inkomen (20) en wijk Zuid (25), samen 65 punten (grens 50). Bezwaar kan binnen zes weken.']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:23 tot 0:24), doel 2. Alle bordjes gaan tegelijk omhoog.
@@ -252,11 +252,11 @@ clicks: 4
 
 </Stagger>
 
-<div class="les-bijschrift">Na elk feit: wat ontbrak? A een mens, B uitleg of C herstel.</div>
+<div class="les-bijschrift">Bij feit 2 en 3: wat ontbrak? A een mens, B uitleg of C herstel.</div>
 
 <!--
 WIJ DOEN (0:28 tot 0:32). Een echt, gedocumenteerd geval; ik noem geen personen. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
-Eén klik per feit. Na elk feit vraag ik de klas, op het wisbordje: "Welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg, C herstel?"
+Eén klik per feit. Na feit 2 en feit 3 vraag ik de klas, op het wisbordje: "Welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg, C herstel?"
 Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van het probleem; de AP oordeelde dat dit niet mocht. Koppel aan I2.6: een kenmerk dat een groep verraadt.
 Feit 2: grote bedragen terugbetalen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.
 Feit 3: geen duidelijke reden: B, uitleg.

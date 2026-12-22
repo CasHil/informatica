@@ -43,10 +43,10 @@ layout: statement
 Pak een kaartje. Lees het, schrijf D of N, en leg het ondersteboven neer.
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Elke leerling trekt nu (of bij binnenkomst) een kaartje A of B uit het bakje. Ze lezen alleen hun eigen kaartje en laten het niet zien. De tekst staat op het werkblad (bijlage), in twee versies:
+ONTDEKKEN (0:03 tot 0:07). Elke leerling trekt nu (of bij binnenkomst) een kaartje A of B uit het bakje. Ze lezen alleen hun eigen kaartje en laten het niet zien. De tekst staat op het laatste blad van het werkblad, dat ik apart print, in twee versies:
 Kaartje A: "De app Ritmo is net geïnstalleerd. Bovenaan staat: Mijn locatie delen met vrienden: AAN. Je kunt dit laten staan of uitzetten. Wat doe je? Schrijf D als je het laat staan (je deelt). Schrijf N als je het uitzet."
 Kaartje B: dezelfde tekst, maar "UIT", "laten staan of aanzetten", "D als je het aanzet (je deelt), N als je het uit laat staan".
-Eerst voorspellen, op het wisbordje: welke letter deelt vaker, A, B of gelijk? Ik zeg niet wat het verschil tussen A en B is. Dan schrijft iedereen D of N op het kaartje (zonder naam). Ik haal ze op en tel: hoeveel D op A, hoeveel op B.
+Iedereen schrijft D of N op het kaartje (zonder naam). Ik haal ze op en deel pas daarna het werkblad uit, want daar staat het verschil op. Dan zeg ik wat er anders was: op A stond het delen aan, op B uit. Iedereen voorspelt bij opdracht 1a welk kaartje vaker deelt. Pas dan tel ik: hoeveel D op A, hoeveel op B.
 Heb ik geen kaartjes, dan deel ik de klas in twee helften (links en rechts van het gangpad). Dat kan, maar de groepen kunnen dan al verschillen; dat is een goed gesprek bij controle 3. Liever kaartjes.
 -->
 
@@ -57,7 +57,7 @@ Heb ik geen kaartjes, dan deel ik de klas in twee helften (links en rechts van h
 <Schudden fase="tel" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik typ de getallen van de klas in (A: aantal D van aantal kaartjes, B: dito). De balken en het verschil verschijnen. Iedereen vult werkblad opdracht 1b in.
+ONTDEKKEN (0:07 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik typ de getallen van de klas in, eerst het vak na "van" en dan het aantal D (A: aantal D van aantal kaartjes, B: dito). De balken en het verschil verschijnen. Iedereen vult werkblad opdracht 1b in.
 Eerst gaan we terug naar de voorspellingen. Daarna: "Bewijst dit dat de standaard iets doet? Hoeveel van jullie vinden van wel? Wie zegt: misschien toeval?"
 Vragen die helpen: "Stel dat we dit morgen met een andere klas doen: krijgen we dan hetzelfde?" "Wat als het één leerling anders was geweest?"
 Achtergrond voor mezelf: standaardinstellingen sturen gedrag sterk (bijvoorbeeld bij orgaandonatie: Johnson en Goldstein, Science, 2003). De AVG vraagt "gegevensbescherming door standaardinstellingen" (artikel 25 lid 2). Bron: Johnson en Goldstein (2003), Do Defaults Save Lives?, Science 302(5649), pp. 1338–1339; Verordening (EU) 2016/679 (AVG), art. 25 lid 2. Ik zeg dit pas nadat de klas het verschil gezien heeft.
@@ -252,8 +252,8 @@ clicks: 3
 # Een conclusie heeft drie delen
 
 <div class="co">
-<div v-click="1" class="co-rij"><b>Uitkomst</b><span>k is 3 voor deze lijst</span></div>
-<div v-click="2" class="co-rij"><b>Bewijst wel</b><span>met deze kolommen is niemand precies te vinden</span></div>
+<div v-click="1" class="co-rij"><b>Uitkomst</b><span>k is 3 als je alleen de wijk weet</span></div>
+<div v-click="2" class="co-rij"><b>Bewijst wel</b><span>met alleen de wijk is niemand precies te vinden</span></div>
 <div v-click="3" class="co-rij"><b>Bewijst niet</b><span>dat de lijst veilig is: extra gegevens of een groep met dezelfde bijzonderheid kunnen iemand toch verraden</span></div>
 </div>
 
@@ -277,9 +277,9 @@ clicks: 1
 
 # Welke conclusie is te sterk?
 
-Na k = 3. Schrijf de letter op je wisbordje.
+Alleen de wijk bekend: k = 3. Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Met deze kolommen is niemand precies te vinden', 'Dit is één lijst, niet alle clubs', 'We weten niet wat iemand met extra gegevens kan', 'Daarom is de lijst veilig']" :goed="3" />
+<Keuze :opties="['Met alleen de wijk is niemand precies te vinden', 'Dit is één lijst, niet alle clubs', 'We weten niet wat iemand met extra gegevens kan', 'Daarom is de lijst veilig']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:33 tot 0:34), doel 3. Alle bordjes gaan tegelijk omhoog.

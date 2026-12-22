@@ -9,7 +9,7 @@ Alle tabellen zijn met python3 nagerekend (tellen van groepen met een dictionary
 | | Soort | Houdt tegen | Het gat |
 | --- | --- | --- | --- |
 | a (T1) | technisch (het systeem wist zelf) | dat oude ritten jarenlang blijven liggen | in die 30 dagen kan er nog steeds iets lekken; wat al gelekt is, wist niemand |
-| b (T1) | juridisch (een regel verplicht Trapper) | dat een lek lang geheim blijft en leden niet worden gewaarschuwd | melden voorkomt het lek niet; het werkt alleen als Trapper het lek merkt en zich aan de regel houdt |
+| b (T1) | juridisch (een regel verplicht Trapper) | dat een lek lang geheim blijft voor de toezichthouder (de leden zelf moet Trapper alleen waarschuwen bij een hoog risico) | melden voorkomt het lek niet; het werkt alleen als Trapper het lek merkt en zich aan de regel houdt |
 | c (T1) | sociaal (leden spreken het af) | dat een route naar iemands huis rondgaat in de club | werkt alleen als iedereen zich eraan houdt; wat een buitenstaander deelt, valt erbuiten |
 
 Een mengvorm bij b of c is goed als de leerling zegt wie het uitvoert. Bijvoorbeeld bij c: "Trapper kan de afspraak afdwingen met een instelling": dan is de afspraak sociaal en de instelling technisch.
@@ -64,7 +64,7 @@ Let bij het gat op de zin "werkt alleen als": dat is de test voor een goed gat. 
 
 - Technisch: berichten zijn versleuteld; automatisch uitloggen; een tweede stap bij het inloggen (zie E2.3).
 - Juridisch: de privacyverklaring noemt de bewaartermijn, de reden en hoe je inzage vraagt (zie F3.2); de app moet een lek melden.
-- Sociaal: een instelling die jij kiest (profiel op privé, locatie uit); een afspraak met vrienden.
+- Sociaal: wat jij zelf doet of afspreekt (minder invullen, een afspraak met vrienden). Een instelling die je zelf kiest (profiel op privé, locatie uit) is een mengvorm: jouw keuze is sociaal, de instelling technisch. Reken beide goed als de leerling zegt wie wat uitvoert.
 
 ## Het exit-ticket
 

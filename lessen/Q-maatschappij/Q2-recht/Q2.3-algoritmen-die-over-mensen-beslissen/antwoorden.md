@@ -30,9 +30,9 @@ Veelgemaakte fout: "Er tekent iemand, dus nee." Het gaat erom of die mens kan af
 
 **b.** (T1) 3 verhuizingen = 30, wisselend inkomen = 20, wijk Noord = 0, eerder fout = 15. Samen 30 + 20 + 15 = 65 punten. Grens 50, dus controle.
 
-**c.** (T2) Voorbeeld: "Uw aanvraag is geselecteerd voor extra controle. Dit besluit is genomen door een medewerker, met een score van het systeem als hulp. Bij uw aanvraag telden mee: 3 verhuizingen in twee jaar, een wisselend inkomen en een eerder verbeterde fout. Samen gaf dat 65 punten. Vanaf 50 punten controleren wij. Bent u het er niet mee eens, maak dan binnen zes weken bezwaar; een medewerker kijkt dan opnieuw."
+**c.** (T2) Voorbeeld: "Uw aanvraag is geselecteerd voor extra controle. De keuze voor extra controle is gemaakt door een medewerker, met een score van het systeem als hulp. Bij uw aanvraag telden mee: 3 verhuizingen in twee jaar, een wisselend inkomen en een eerder verbeterde fout. De verhuizingen telden voor 30 punten, het inkomen voor 20 en de fout voor 15: samen 65 punten. Vanaf 50 punten controleren wij. U kunt uitleg en inzage vragen. Bent u het straks niet eens met het besluit op uw aanvraag, maak dan binnen zes weken bezwaar."
 
-Goed als: wie besliste (mens of systeem), de drie feiten, 65 punten met de grens 50 en de bezwaarroute met termijn staan erin. Veelgemaakte fout: de score noemen zonder grens, of een bezwaarroute zonder termijn.
+Goed als: wie besliste (mens of systeem), de drie feiten met de punten per feit, 65 punten met de grens 50 en de bezwaarroute met termijn staan erin. Veelgemaakte fout: de score noemen zonder grens, of een bezwaarroute zonder termijn.
 
 ## Opdracht 3
 

@@ -68,7 +68,7 @@ Vraag daarna, met een naamstokje: "In Q1.1 ging het om de routeapp in De Lindewi
 1. Slide 4: "Acht nummers, even goed. Veertig luisteraars." Iedereen vult werkblad opdracht 1a en 1b in. Zet de voorspellingen in twee kolommen op het bord.
 2. Slide 5: klik op **Zonder te zien wat anderen kiezen**, wereld 1 tot en met 3 (7, 7 en 8 luisteraars). Iedereen vult opdracht 1c in.
 3. Klik op **Met zicht op de tellers**, wereld 1 tot en met 3 (14, 15 en 14, steeds een ander nummer). Vraag: "Welk nummer won? Was dat het beste?" en "Wat gebeurt er met nummer 6 in wereld 2?" (nul luisteraars).
-4. Een leerling legt uit waarom elke wereld een andere winnaar heeft, terwijl alle nummers even goed zijn.
+4. Een leerling legt uit waarom de winnaar per wereld kan verschillen, terwijl alle nummers even goed zijn.
 5. Slide 6: noem nu pas de naam: populair wordt populairder. Zeg: "Dit is een model. Het laat zien wat kan gebeuren, het bewijst niet hoe het echt gaat."
 
 **Slide 8, 3 minuten.** Vraag eerst: "Noem een manier waarop techniek muziek verandert." Sorteer drie antwoorden bij de drie plekken en klik dan. Verspreiden gaat over of het werk bij mensen kán komen; kiezen over wat zij te zien krijgen.
@@ -104,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Iemand maakt in een uur een nummer. Waar grijpt techniek in? | A (maken) | 1 | Slide 8 en nog een voorbeeld: "De app toont je nieuwe nummers" (kiezen) |
-| 2 | 11 | Met zicht op de tellers: wat klopt? | C (elke wereld een andere winnaar) | 2 | Slide 5, met zicht: kwam de winst door het nummer? |
+| 2 | 11 | Met zicht op de tellers: wat klopt? | C (welk nummer wint, kun je niet voorspellen) | 2 | Slide 5, met zicht: kwam de winst door het nummer? |
 | 3 | 13 | Welke bewering heeft een reden? | D (nieuwe makers vallen minder op, want …) | 3 | Vraag bij elke zin: "Waarom?" |
 | 4 | 14 | Beeldgenerator: voor wie? | Een groep met een kloppend effect | 3 | Maak opdracht 2c klassikaal |
 
@@ -171,7 +171,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 | --- | --- | --- | --- | --- |
 | Populair wordt populairder | lus | Een nummer dat gezien wordt, wordt gekozen en daardoor nog zichtbaarder | De hitlijst met zicht op de tellers | Een nummer dat wint omdat het beter is |
 | Waar techniek ingrijpt | maken, verspreiden, kiezen | Het moment waarop techniek cultuur verandert | Een nummer in een uur maken | De geschiedenis van de cd |
-| Een stelling onderbouwen | bewering met een reden | Een zin met "want" die een ander kan nakijken | "Nieuwe makers vallen minder op, want de populairste nummers krijgen de meeste luisteraars" | "Streaming is slecht" |
+| Een stelling onderbouwen | bewering met een reden | Een zin met "want" die een ander kan nakijken | "Nieuwe makers vallen minder op, want luisteraars kiezen vaker nummers die al veel beluisterd zijn" | "Streaming is slecht" |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
