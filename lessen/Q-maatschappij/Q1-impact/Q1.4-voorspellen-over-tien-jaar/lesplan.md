@@ -127,7 +127,7 @@ Bij opdracht 2 (de bussen) staan de labels op slide 10. De laatste regel, "over 
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 5."
+**Slide 15, 10 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Havo opdracht 4, vwo opdracht 2."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -158,7 +158,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal z
 
 - **Havo:** één keten met een eerste gevolg en twee vervolggevolgen, labels en één signaal.
 - **Vwo:** twee takken, een aanname bij elk gevolg, en in opdracht 4 het onzekerste gevolg met een winnaar en een verliezer. Q1.5 bouwt hierop een onderbouwd scenario.
-- **Sneller klaar:** opdracht 5, het interview.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 2. Opdracht 5, het interview, is huiswerk.
 - **Meer steun nodig:** de bussenketen van slide 9 als voorbeeld naast opdracht 3.
 
 ## Misconcepties

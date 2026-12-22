@@ -240,7 +240,7 @@ Klik 2: "Dan het grootste: de titel. Grootte valt op."
 Klik 3: "Wat staat dicht bij de titel? De prijs. Nabijheid: hij hoort bij de titel, dus ik lees hem mee."
 Klik 4: "Dan het grote vlak links: de foto. Veel oppervlak, dus mijn oog gaat er langs."
 Klik 5: "Terug naar de rechterkant: de levering staat vlak boven de knop, dus bij de knop."
-Klik 6: "Wat kijkt niemand naar? Het menu en het lettertje met de retourregel. Ze zijn klein en grijs. Is dat erg? Ja, als de retour een reden is om te kopen."
+Klik 6: "Wat kijkt niemand naar? Het menu en het lettertje met de retourregel. Ze vallen niet op. Is dat erg? Ja, als de retour een reden is om te kopen."
 Zeg: "Mijn drie vragen: wat is anders (opvallen), waar is het scherp (blik), wat hoort bij elkaar (afstand)."
 -->
 
@@ -289,7 +289,7 @@ Opdracht 1 en wat niet af is, zijn huiswerk. Opdracht 7 is extra.
 
 # Wat neem je mee uit deze les?
 
-1. Waarom zie je maar een klein stuk scherp?
+1. Waarom zie je maar een klein stuk scherp, en waarom springt je blik?
 2. Vier grijze knoppen, één moet opvallen. Wat doe je?
 3. Waaraan zie je dat een label bij een veld hoort?
 4. Welk model is het oog, welk model opvallen?

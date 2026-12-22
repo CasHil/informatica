@@ -45,12 +45,12 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Het bord staat op klik 0. De klas schrijft het aantal op het wisbordje en houdt het omhoog (3).
-Klik 1: "Zo ziet iemand zonder werkende M-kegeltjes het bord (een benadering)." De klas schrijft opnieuw en houdt het omhoog. Het wordt een gok.
-Klik 2: grijstinten, zoals een zwart-wit print of een scherm in fel zonlicht. Opnieuw gokken.
+Klik 1: "Zo ziet iemand zonder werkende M-kegeltjes het bord (een benadering)." De klas schrijft opnieuw en houdt het omhoog. Het wordt veel lastiger: alleen licht en donker verschillen nog.
+Klik 2: grijstinten, zoals een zwart-wit print of een scherm in fel zonlicht. Nu is het echt een gok.
 Klik 3: dezelfde grijstinten, maar nu staan er tekst en een vorm bij de kleur. Wie kan het nu wel zien?
-De klas let op wat er tussen klik 0 en klik 1 verandert; een leerling (naamstokje) verklaart waarom het bord ineens een gok is.
+De klas let op wat er tussen klik 0 en klik 1 verandert; een leerling (naamstokje) verklaart waarom het bord ineens zo lastig te lezen is.
 Vragen die helpen: "Wat veranderde er tussen klik 0 en klik 1?" "Wat stond er op het bord behalve kleur?" (niets: alleen kleur).
-Ik zeg nog niet "kleurenblind" of "contrast": eerst laten merken dat de informatie verdween. Bij klik 2 hebben rood en groen precies dezelfde grijswaarde: ook in grijstinten is het dan een gok.
+Ik zeg nog niet "kleurenblind" of "contrast": eerst laten merken dat de informatie verdween. Bij klik 2 hebben rood en groen precies dezelfde grijswaarde: dan is er niets meer om op af te gaan.
 -->
 
 ---
@@ -153,7 +153,7 @@ clicks: 1
 CONTROLE 2 (0:18 tot 0:19). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A. 4,48 zit net onder 4,5. Wie B kiest, leest de grens verkeerd (vanaf 4,5 is goed).
 Wie C of D kiest, denkt dat een hoger getal slechter is.
-Vervolgvraag mondeling: "Gewone tekst van 28 px met 3,5 : 1: haalt die het?" (ja, het is grote tekst: 3 tegen 1).
+Vervolgvraag mondeling: "Tekst van 28 px, niet vet, met 3,5 : 1: haalt die de grens?" (ja, het is grote tekst: 3 tegen 1).
 Heeft minder dan 80% het goed, dan laat ik slide 8 staan en zet ik de grens nog eens op het scherm.
 -->
 

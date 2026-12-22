@@ -52,9 +52,9 @@ const vragen = [
 .sc-melding { font-size: 18px; color: #B00020; margin: 4px 0 0; font-weight: 700; }
 .sc-knop {
   font-size: 12px; font-weight: 700; background: var(--c-forest); color: #fff;
-  border: 0; border-radius: 4px; padding: 3px 8px; margin-top: 12px; cursor: default;
+  border: 0; border-radius: 4px; height: 14px; line-height: 14px; box-sizing: border-box; padding: 0 8px; margin-top: 12px; cursor: default;
 }
-.sc-knop.is-groot { font-size: 22px; padding: 12px 36px; border-radius: 8px; }
+.sc-knop.is-groot { height: auto; line-height: normal; font-size: 22px; padding: 12px 36px; border-radius: 8px; }
 .is-markeer { outline: 4px solid var(--c-sunflower); outline-offset: 3px; }
 .sc-vragen { margin: 0; font-size: 26px; }
 .slidev-layout ol.sc-vragen > li { color: #5F5D84; margin: 22px 0; padding-left: 0; }

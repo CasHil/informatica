@@ -55,7 +55,7 @@ De knop "Bestellen" staat onderaan een formulier. Hij is 14 mm breed en staat 22
 
 De keuzetijd bij n opties is T = 0,2 + 0,15 × log2(n) seconden. Die getallen zijn voorbeeldwaarden.
 
-> **log2.** log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken. Dus log2(8) = 3, want 8, 4, 2, 1.
+> **log2.** log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken. Dus log2(8) = 3, want 8, 4, 2, 1. Kom je niet precies op 1 uit, gebruik dan je rekenmachine: log2(n) = log(n) : log(2). Bijvoorbeeld log2(13,5) = log(13,5) : log(2), ongeveer 3,75.
 
 **a.** Vul de tabel in.
 

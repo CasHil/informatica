@@ -271,7 +271,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en m
 # Wat neem je mee uit deze les?
 
 1. Wat zegt de wet van Fitts?
-2. Een knop vlak bij de rand: waarom is hij makkelijk te raken?
+2. Een knop tegen de rand: waarom is hij makkelijk te raken?
 3. Menu gaat van 8 naar 16 opties: wat verandert er met de keuzetijd?
 4. Wat snap je nog niet helemaal?
 

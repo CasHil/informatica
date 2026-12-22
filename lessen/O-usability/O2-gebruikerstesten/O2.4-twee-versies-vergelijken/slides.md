@@ -324,7 +324,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
-Ik zeg de zes punten: wat (de route), hoe (alleen achter een eigen computer, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst je buur, dan ik), het werk (ik lees de conclusies mee; het werkblad lever je in, en wat niet af is, is huiswerk) en klaar (opdracht 6). Start met het bestand schudtest.py.
+Ik zeg de zes punten: wat (de route), hoe (alleen achter een eigen computer, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst je buur, dan ik), het werk (ik lees de conclusies mee; het werkblad neem je mee: wat niet af is, is huiswerk, en je levert het de volgende les in) en klaar (opdracht 6). Start met het bestand schudtest.py.
 Wie bij controle 2 tot en met 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat je conclusie bij de toevalskans past?".
 Computers starten kost ongeveer 2 minuten; reken dat mee. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
 Basis: drie meetuitkomsten door het bestand laten draaien en een conclusie schrijven. Verdieping: twee uitkomsten, en dan zelf onderzoeken hoe vaak een test een vals alarm geeft.
@@ -340,7 +340,7 @@ Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de 
 3. 15 per versie, kans 0,18. Wat concludeer je, en wat doe je dan?
 
 <!--
-EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Ze schrijven eerst 4 minuten en leveren dan het werkblad in.
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Ze schrijven eerst 4 minuten. Het werkblad nemen ze mee naar huis.
 Antwoord 1: ja, bij gelijke knoppen komt dat vaak voor (een verschil van 3 of meer, in welke richting dan ook, komt bij gelijke knoppen in ongeveer 1 op 4 rondes voor); dat is toeval. Doel 1.
 Antwoord 2: in 3,2% van de schudrondes was toeval minstens zo groot als het gevonden verschil; aangetoond. Doel 2.
 Antwoord 3: niet aangetoond (meer dan 5%); meer gebruikers testen. Niet: "gelijk" of "bewezen". Doel 3.

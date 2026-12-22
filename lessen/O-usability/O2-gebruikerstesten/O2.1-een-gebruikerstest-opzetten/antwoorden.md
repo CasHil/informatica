@@ -55,7 +55,7 @@ for p in (0.5, 0.31, 0.1, 0.05):
 
 Uitvoer, elk paar op een eigen regel: 0.5 3, 0.31 5, 0.1 16, 0.05 32. Voor een zeldzaam probleem heb je veel meer testers nodig. Daarom schrijf je voor zo'n probleem liever een gerichte taak dan dat je meer mensen uitnodigt.
 
-Veelgemaakte fout: `1 - (1 - p) * n` (keer in plaats van tot de macht). Dan wordt de kans groter dan 1.
+Veelgemaakte fout: `1 - (1 - p) * n` (keer in plaats van tot de macht). Dan wordt de "kans" al snel negatief (bij p = 0,31 en n = 5: −2,45), en stopt de `while`-lus van 3c nooit.
 
 ## Opdracht 4
 

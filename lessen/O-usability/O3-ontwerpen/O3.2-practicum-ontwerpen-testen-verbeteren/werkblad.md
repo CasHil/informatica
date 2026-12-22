@@ -152,7 +152,7 @@ Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schr
 | Werkgeheugen (O1.2) | Je houdt ongeveer vier brokken tegelijk vast | Vraag niet om meer dan ongeveer vier dingen tegelijk te onthouden |
 | Herkennen (O1.2) | Herkennen (zien en weten) is makkelijker dan herinneren (uit je hoofd halen) | Laat zien wat kan. De gebruiker hoeft niets te onthouden |
 | Aandacht (O1.2) | Je richt je aandacht op één ding tegelijk. Iets opvallends haalt hem van de taak | Gebruik geen melding of beweging die niet bij de taak hoort |
-| Fitts (O1.3) | Een doel raak je sneller als de verhouding afstand : breedte kleiner is. Een doel aan de rand telt als heel breed | Maak vaak gebruikte knoppen groot en dichtbij, of zet ze in een hoek of aan een rand |
+| Fitts (O1.3) | Een doel raak je sneller als de verhouding afstand : breedte kleiner is. Met een muis telt een doel aan de rand als heel breed, want de cursor stopt daar; op een aanraakscherm niet | Maak vaak gebruikte knoppen groot en dichtbij (op een telefoon: bij de duim). Met een muis helpt ook een hoek of rand |
 | Hick (O1.3) | Elke verdubbeling van het aantal opties kost een vast stukje keuzetijd extra | Minder opties per scherm |
 | Kleur en contrast (O1.4) | Sommige mensen zien het verschil tussen rood en groen niet. Gewone tekst heeft een contrast van minstens 4,5 : 1 nodig | Zet naast kleur ook tekst of vorm. Kies donkere tekst op een lichte achtergrond |
 

@@ -81,7 +81,7 @@ Laat bij slide 7, 9 en 11 eerst voorspellen. Na de klik legt een leerling uit wa
 
 | Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Ik leg notities met dezelfde oorzaak bij elkaar. Notitie 1 tot en met 4 zoeken allemaal de knop: de knop zit onder in beeld. Dat is één probleem. Zo maak ik zes rijen. Elke stip is een tester." |
+| 1 | "Ik leg notities met dezelfde oorzaak bij elkaar. Notitie 1 tot en met 4 zoeken allemaal de knop: die staat onder aan de pagina en je ziet hem pas na scrollen. Dat is één probleem. Zo maak ik zes rijen. Elke stip is een tester." |
 | 2 | "Nu tel ik per rij. Reserveerknop: vier van vijf. De klok: drie van vijf. Ik schrijf 'vier van vijf', geen percentage: bij vijf testers zegt tachtig procent te veel." |
 
 **Slide 9, 3 minuten.** Voorspel vóór klik 2: "Welk probleem staat straks bovenaan?"
@@ -151,10 +151,10 @@ Wie bij moment 1 tot en met 5 fout had, begint opdracht 3 met jou. Vraag tijdens
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Lees Z voor: de zoekbalk van Leenbox vindt "Oplader" niet als je een hoofdletter typt. Sam en Yara typten het opnieuw in; Noor, Daan en Mo hadden er geen last van. Ernst 2. Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 17, 4 minuten.** Lees Z voor: de zoekbalk van Leenbox vindt "Oplader" niet als je een hoofdletter typt. Sam, Noor en Yara typten het opnieuw in; Daan en Mo hadden er geen last van. Ernst 2. Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Teken de rij van Z in de matrix. (doel 1; stippen bij Sam en Yara)
-2. Wat is de score van Z? (doel 2; 4)
+1. Teken de rij van Z in de matrix. (doel 1; stippen bij Sam, Noor en Yara)
+2. Wat is de score van Z? (doel 2; 6)
 3. Y heeft ernst 4 en één tester. Pak je Y aan? (doel 2; ja)
 4. Schrijf een verbeterpunt voor Z in drie delen. (doel 3)
 
@@ -173,7 +173,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Notities met dezelfde oorzaak | probleem | Wat er moet veranderen | "De knop Open ziet er uitgeschakeld uit" | Eén notitie van één tester |
+| Notities met dezelfde oorzaak | probleem | Wat er moet veranderen | "De knop Open ziet er uitgeschakeld uit" | "Fenna zoekt 40 s" (alleen een waarneming, zonder oorzaak) |
 | Rij per probleem, stip per tester | matrix | Welke tester welk probleem kreeg | Rij P van Kluis: 3 van 4 | Een lijst met tien notities |
 | Ernst × aantal testers | score | Het getal voor de volgorde | 3 × 4 = 12 | Het aantal notities |
 | Bewijs, verandering, controle | verbeterpunt | Een afspraak die je bij de volgende test nameet | "4 van 5 zochten lang. Knop vast onder. 5 van 5 binnen 10 s." | "Maak de app gebruiksvriendelijker." |

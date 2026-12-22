@@ -39,7 +39,7 @@ Vaste woorden: **versie A en B**, **gelukt**, **B min A**, **toeval**, **schudte
 | 0:28 | Uitleg: groepsgrootte | 15 en 16 | Vier groepsgroottes; wisbordvraag | Voorspelt de kans |
 | 0:32 | Begeleide inoefening | 17 | Laat een conclusie schrijven | Schrijft één zin |
 | 0:35 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelt | Werkblad op de computer |
-| 0:45 | Afsluiting | 19 en 20 | Exit-ticket, werkblad ophalen | Vult het briefje in |
+| 0:45 | Afsluiting | 19 en 20 | Exit-ticket; het werkblad gaat mee naar huis | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11 en 12: 5 minuten, en de klas zegt bij elke klik wat de teller doet.
 
@@ -131,7 +131,7 @@ Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 5 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur. Haal daarna het werkblad op.
+**Slide 19, 5 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur. De leerlingen nemen het werkblad mee voor het huiswerk; haal het de volgende les op.
 
 1. Twee gelijke knoppen: A 4 van 10, B 7 van 10. Kan dat? Leg uit. (doel 1; ja, toeval: een verschil van 3 of meer komt in ongeveer 1 op 4 rondes voor)
 2. De schudtest drukt 0.032 af. Wat betekent dat? (doel 2; in 3,2% van de schudrondes gaf toeval minstens zo'n verschil, dus aangetoond)

@@ -71,8 +71,8 @@ const meer = (n: number) => { gedeeld.aantal = Math.min(500, gedeeld.aantal + n)
 <template>
   <div class="sh">
     <div class="sh-in">
-      <div class="sh-rij"><b>A</b> <input type="number" v-model.number="jaA" min="0" aria-label="Aantal ja bij A" /> van <input type="number" v-model.number="nA" min="1" aria-label="Aantal delen bij A" /> delen</div>
-      <div class="sh-rij"><b>B</b> <input type="number" v-model.number="jaB" min="0" aria-label="Aantal ja bij B" /> van <input type="number" v-model.number="nB" min="1" aria-label="Aantal delen bij B" /> delen</div>
+      <div class="sh-rij"><b>A</b> <input type="number" v-model.lazy.number="jaA" min="0" aria-label="Aantal ja bij A" /> van <input type="number" v-model.lazy.number="nA" min="1" aria-label="Aantal delen bij A" /> delen</div>
+      <div class="sh-rij"><b>B</b> <input type="number" v-model.lazy.number="jaB" min="0" aria-label="Aantal ja bij B" /> van <input type="number" v-model.lazy.number="nB" min="1" aria-label="Aantal delen bij B" /> delen</div>
       <div class="sh-balk"><span>A</span><i :style="{ width: pct(pA) * 2.4 + 'px' }" /><em>{{ pct(pA) }}%</em></div>
       <div class="sh-balk"><span>B</span><i :style="{ width: pct(pB) * 2.4 + 'px' }" /><em>{{ pct(pB) }}%</em></div>
       <div class="sh-groot"><span>{{ Math.round(verschil * 100) }}</span> procentpunten verschil</div>

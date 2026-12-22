@@ -12,10 +12,10 @@ const c = computed(() => $clicks.value ?? 0)
 
 const vragen = ['Wie besliste?', 'Welke feiten telden?', 'Hoe zwaar telden ze?', 'Wat kan ik doen?']
 const regels = [
-  'Dit besluit is genomen door een medewerker, met een score van het systeem als hulp.',
+  'De keuze voor extra controle is gemaakt door een medewerker, met een score van het systeem als hulp.',
   'Bij uw aanvraag telden mee: 2 verhuizingen in twee jaar, een wisselend inkomen en de wijk Zuid.',
-  'Samen gaf dat 65 punten. Vanaf 50 punten controleren wij.',
-  'Bent u het er niet mee eens? Maak binnen zes weken bezwaar. Een medewerker kijkt dan opnieuw.',
+  'Verhuizingen: 20 punten, inkomen: 20, wijk: 25. Samen 65. Vanaf 50 punten controleren wij.',
+  'U kunt nu uitleg en inzage vragen. Bent u het straks niet eens met het besluit op uw aanvraag? Maak dan binnen zes weken bezwaar.',
 ]
 </script>
 
