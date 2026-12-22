@@ -37,14 +37,14 @@ De volgorde is 9, 6, 6, 6, 4, 3: de mensen en de organisatie staan bovenaan, de 
 | 1 | minste rechten per beheerder, elk kwartaal nakijken (N2.4) | organisatie | een gehackt account kan minder | mensen omzeilen een lastige regel | zie boven |
 | 2 | een test met twee testaccounts voor elke nieuwe versie, en updates (E2.3) | techniek | de fout valt op voor gebruikers hem zien | een fout die de test niet raakt | 1 × 3 = 3 |
 | 2 | beleid: elke wijziging door een tweede persoon bekijken | organisatie | een fout wordt gezien | twee mensen kunnen beide over het hoofd zien | 1 × 3 = 3 |
-| 3 | passkey: de passkey werkt alleen op het echte adres (N2.3, met het certificaat dat bij de naam hoort) | techniek | een nepsite krijgt niets bruikbaars | een gebruiker die een code doorgeeft | 2 × 2 = 4 |
+| 3 | passkey: de passkey werkt alleen op het echte adres (N2.3, met het certificaat dat bij de naam hoort) | techniek | een nepsite krijgt niets bruikbaars | een nepsite die de gebruiker naar een andere route lokt, zoals inloggen met een code per sms | 2 × 2 = 4 |
 | 3 | training: een nepmail melden, en wat je dan doet | organisatie | gebruikers herkennen de mail | een nieuwe truc | 2 × 2 = 4 |
 | 4 | 3-2-1 met een kopie die niet meeverandert (N2.4) | techniek en organisatie | herstel na brand of wissen | een kopie die niemand kan terugzetten | 1 × 3 = 3 |
 | 4 | herstelproef elk half jaar en een draaiboek (N2.4) | organisatie | je weet dat het werkt en hoe lang het duurt | een ramp die het draaiboek niet noemt | 1 × 2 = 2 |
 | 5 | uitdaging en antwoord (N2.3): elke keer een nieuw getal | techniek | een herhaald antwoord werkt niet | de aanvaller die ook de telefoon heeft | 1 × 2 = 2 |
 | 6 | een bekende, beproefde versleuteling, hybride (N2.2), niets zelf bedenken | techniek | de kans dat het zwakke punt in de versleuteling zit, is laag | een sleutel die lekt | 1 × 3 = 3 |
 
-**Cryptokeuze.** Hybride versleuteling voor het verkeer tussen de app en de server: de snelle gedeelde sleutel voor de gegevens, het sleutelpaar om hem veilig af te spreken (N2.2). Een certificaat bij de naam van de server, zodat de app het echte adres herkent (N2.3). Een handtekening op de opdracht aan het slot, zodat een ander hem niet kan maken (N2.3). Waarom niet een gedeelde sleutel alleen: de app en de server moeten hem dan eerst veilig uitwisselen, en bij vele duizenden gebruikers zijn dat vele sleutels (N2.2: n(n−1)/2).
+**Cryptokeuze.** Hybride versleuteling voor het verkeer tussen de app en de server: de snelle gedeelde sleutel voor de gegevens, het sleutelpaar om hem veilig af te spreken (N2.2). Een certificaat bij de naam van de server, zodat de app het echte adres herkent (N2.3). Een handtekening op de opdracht aan het slot, zodat een ander hem niet kan maken (N2.3). Waarom niet een gedeelde sleutel alleen: de app en de server moeten hem dan eerst veilig uitwisselen, en de server moet voor elke gebruiker een aparte geheime sleutel bewaren: bij n gebruikers n sleutels (n(n−1)/2 uit N2.2 geldt als iedereen met iedereen praat).
 
 **Restrisico en afweging.** Na deze maatregelen blijven over: de telefoon die kwijtraakt, een beheerder met te veel rechten voor even, en een back-up die in de praktijk toch niet snel terug te zetten is. De hoogste score wordt 4 (de nepmail), dus Fietsdeel verkleint en accepteert dit restrisico: het kost 50 euro per maand voor de passkey en de training, plus een extra handeling per inlog. Keuze uit de vier van N1.5: bij alle zes verkleint Fietsdeel eerst; wat overblijft is laag of midden. Plek 3 (4, midden) en plek 6 (3, midden) accepteert Fietsdeel met een reden. Overdragen past bij de betaalgegevens: die laat Fietsdeel bij de betaaldienst, zodat Fietsdeel ze niet zelf hoeft te beveiligen. Afweging: Fietsdeel kiest eerst plek 1 en plek 4, want dat zijn de risico's waarbij een enkele fout alle ritten of alle diensten raakt. Plek 6 accepteert het bedrijf met een reden: de kans is laag en de maatregel (niets zelf bedenken) kost niets.
 
@@ -56,7 +56,7 @@ Het beoordelingsmodel (zeven onderdelen, niveaus, cijferformule en de regelvrage
 
 **Wij doen: plek 4 (slide 9).** Organisatie; kans 2, gevolg 3, score 6 (hoog). Organisatorische maatregel: een herstelproef elk half jaar en een draaiboek. Grens: een ramp die het draaiboek niet noemt.
 
-**Sluitvraag bij slide 5.** Een gedeeld wachtwoord is een kwetsbaarheid van de soort mens. Versleuteling lost het niet op: het wachtwoord zelf is het gat.
+**Sluitvraag bij slide 5.** Een hergebruikt wachtwoord is een kwetsbaarheid van de soort mens. Versleuteling lost het niet op: het wachtwoord zelf is het gat.
 
 ## De controlemomenten en het exit-ticket
 

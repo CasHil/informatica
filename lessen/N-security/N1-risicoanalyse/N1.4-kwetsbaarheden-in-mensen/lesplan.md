@@ -76,7 +76,7 @@ Daarna mondeling: "Wat geeft `2 ** 3` in Python?" Acht; wie 6 zegt, verwart `**`
 
 **Slide 10, 2 minuten.** De tegenwerping: training verlaagt de kans per persoon, maar niet tot nul. Laat voorspellen: ook 1 op 1000 geeft bij 100 mensen nog 9,5% per bericht.
 
-**Slide 11, 3 minuten.** De drie soorten, één klik per soort. De klas zegt welk voorbeeld bij welke soort hoort.
+**Slide 11, 3 minuten.** De drie soorten: eerst de namen, dan een klik voor de voorbeelden en een klik voor de oorzaken. De klas bedenkt vóór de eerste klik zelf een voorbeeld per soort.
 
 ## Voordoen (hardop denken)
 

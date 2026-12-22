@@ -130,7 +130,7 @@ Elke fix doe je in vier stappen: de eis, de code, de tests, opnieuw meten.
 
 1. Eis: een onbekende naam en een foute pin krijgen dezelfde melding: `"Naam of pin klopt niet"`.
 2. Verander de code.
-3. Draai de tests. Welke falen, en waarom? ........................................
+3. Voorspel welke tests nu falen, en waarom. Draai ze daarna. Python stopt bij de eerste `assert` die faalt: pas die aan en draai opnieuw om de volgende te zien. ........................................
 4. Pas de tests aan de nieuwe eis aan en draai opnieuw.
 
 **b.** Dicht gat 2 met een teller.
@@ -148,7 +148,7 @@ assert inloggen("daan", "7305") == "Geblokkeerd"
 
 4. Draai alle tests. Ze moeten slagen. Zet de test met daan als laatste.
 
-**c.** Draai de tests en de probes opnieuw. Vul de tabel in.
+**c.** Draai de tests en de probes opnieuw. Vul de tabel in. Start daarna het programma opnieuw zonder probes en roep `inloggen("sam", "0000")` en `inloggen("eva", "0000")` elk vier keer aan. Zijn de twee rijtjes antwoorden gelijk? Pas dan is gat 1 dicht.
 
 | | voor de fix | na de fix |
 | --- | --- | --- |

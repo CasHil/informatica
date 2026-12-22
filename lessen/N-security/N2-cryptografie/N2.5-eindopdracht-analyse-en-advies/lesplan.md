@@ -41,7 +41,7 @@ De doelen staan pas op slide 6. De klas ziet eerst zelf dat de versleuteling ond
 | 0:10 | Leerdoelen | 6 | Noemt de doelen en het waarom | Luistert |
 | 0:11 | Route en beoordeling | 7, 8 | Planning, aftekenen en de zeven onderdelen | Kijkt, stelt vragen |
 | 0:14 | Voordoen | 9, 10, 11 | Eén rij hardop; controle 2 en 3 | Zegt mee, steekt op |
-| 0:19 | Practicum deel 1 | 12 | Controle 4 (schrijf en toon), loopt rond, tekent M1 af | Scenario kiezen, schets, risico's |
+| 0:19 | Practicum deel 1 | 12 | Loopt rond, controle 4 na de schets (schrijf en toon), tekent M1 af | Scenario kiezen, schets, risico's |
 | 0:29 | Practicum deel 2 | 13 | Tekent M2 af, stelt regelvragen | Maatregelen met grens, restrisico |
 | 0:40 | Afronden | 14 | Loopt rond | Controlelijst, uitleg voorbereiden |
 | 0:45 | Afsluiting (exit-ticket) | 15, 16 | Haalt briefjes op | Vult het briefje in, noteert thuiswerk |
@@ -71,7 +71,7 @@ Het langste stuk uitleg achter elkaar is 6 minuten: slide 7 tot en met 9 (route,
 
 **Slide 4, 4 minuten.** Laat de klas op de tekening van Fietsdeel bij klik 0 het systeem lezen. Bij klik 1 tot en met 6 komt per plek eerst "soort en score?" en dan het antwoord; de plekken komen in de volgorde 3, 6, 2, 5, 4, 1 van het advies. Vraag vóór klik 7: "Welke soort staat straks bovenaan, en waar de versleuteling?" Klik 7 zet de lijst op volgorde: 9, 6, 6, 6, 4, 3, met de versleuteling onderaan.
 
-**Slide 5, 1 minuut.** "Het grootste risico is zelden de versleuteling zelf." Laat een leerling met een naamstokje uitleggen waarom de versleuteling onderaan staat (kans 1, want door velen getest). Zeg erbij dat de zwakke plekken op papier staan en dat er niets wordt aangevallen. Sluit af met een nieuw geval: "Een kantine laat alle medewerkers overal hetzelfde wachtwoord gebruiken. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op?" (mens; nee, het wachtwoord zelf is het gat).
+**Slide 5, 1 minuut.** "Het grootste risico is zelden de versleuteling zelf." Laat een leerling met een naamstokje uitleggen waarom de versleuteling onderaan staat (kans 1, want door velen getest). Zeg erbij dat de zwakke plekken op papier staan en dat er niets wordt aangevallen. Sluit af met een nieuw geval: "Een medewerker van een kantine gebruikt overal hetzelfde wachtwoord. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op?" (mens; nee, het wachtwoord zelf is het gat).
 
 Koppel op slide 9 elke maatregel aan zijn les: de passkey aan N2.3, minste rechten aan N2.4 en de laatste klik aan de keuze verkleinen of accepteren uit N1.5.
 
@@ -100,7 +100,7 @@ Iedereen antwoordt tegelijk; wacht minstens drie seconden. Ga pas verder bij ong
 | 2 | 10 | Welk antwoord scoort het hoogst bij maatregelen? | C (tweede stap voor beheerders en minste rechten, met grens) | 2 | De rubric openslaan: maatregelen, niveau 1 tegenover niveau 3 |
 | 2b | 10 | Een passkey kost 50 euro per maand. Is dat de grens van de passkey? (wisbord ja/nee) | Nee: de grens is de aanval die nog doorkomt, zoals een kwijtgeraakte telefoon | 2 | Vraag: "Welke aanval komt er nog doorheen?" Kosten zijn een nadeel |
 | 3 | 11 | Welke zin is een goed restrisico? | D (een nepsite die ook de code vraagt: nu kans 2, gevolg 2) | 3 | Slide 9, klik 4: wat blijft er, met een nieuwe score en de keuze accepteren |
-| 4 | 12 | Schrijf op het bordje je hoogste risico in vier delen (schrijf en toon) | plek, wat gebeurt er, soort, score die klopt met kans maal gevolg | 1 | Twee voorbeelden (plek 2 en 3 van Fietsdeel) en nog een bordje |
+| 4 | 12 | Na stap 1 en 2: schrijf op het bordje je eerste risico in vier delen (schrijf en toon) | plek, wat gebeurt er, soort, score die klopt met kans maal gevolg | 1 | Twee voorbeelden (plek 2 en 3 van Fietsdeel) en nog een bordje |
 
 Wat de foute antwoorden betekenen:
 

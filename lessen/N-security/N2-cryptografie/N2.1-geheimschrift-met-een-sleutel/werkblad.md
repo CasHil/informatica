@@ -117,7 +117,7 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 
 **c.** Voorstel 3 en 4 hebben allebei een sleutel. Leg uit waarom voorstel 4 toch beter is.
 
-**d.** Welk risico uit de risicoanalyse van de zwemclub dekt versleuteling?
+**d.** Tegen welk risico helpt het versleutelen van de chat van het bestuur?
 
 **e.** Welke eigenschap beschermt versleuteling: vertrouwelijkheid, integriteit of beschikbaarheid?
 
@@ -129,7 +129,7 @@ Reken met de nummers van de alfabetstrook. Na 25 begin je weer bij 0 (modulo 26)
 
 **a.** Een sleutel kan zo lang zijn als het bericht, volledig willekeurig, en je gebruikt hem één keer. Het bericht `KOMNU` is versleuteld met de schuiven 7, 19, 2, 24 en 11. De uitkomst is `RHOLF`.
 
-1. Welke schuiven maken van `RHOLF` het woord `BLIJF`?
+1. Met welke schuiven wordt `BLIJF` versleuteld tot `RHOLF`?
 2. Een kraker onderschept `RHOLF`. Kan hij weten of het bericht `KOMNU` of `BLIJF` is? Leg uit.
 
 **b.** Nu hergebruikt iemand dezelfde sleutel voor een tweede bericht. Een kraker onderschept `RHOLF` en `IEKHQ`, beide met dezelfde schuiven 7, 19, 2, 24 en 11 versleuteld. Hij vermoedt dat het eerste bericht `KOMNU` is.

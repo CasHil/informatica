@@ -24,7 +24,7 @@ const zinnen = [
     <div class="kt-keten">
       <div class="kt-doos" :class="{ 'is-fout': klik === 3 }">
         <span class="kt-soort">{{ klik === 3 ? 'certificaat van Eve' : klik === 0 ? 'open slot' : 'certificaat' }}</span>
-        <b>{{ klik === 3 ? 'naam: Sam, slot van Eve' : 'naam: Sam, open slot van Sam' }}</b>
+        <b>{{ klik === 3 ? 'naam: Sam, slot van Eve' : klik === 0 ? 'naam: Sam, open slot' : 'naam: Sam, open slot van Sam' }}</b>
         <span v-if="klik >= 1" class="kt-handtekening">ondertekend door {{ klik === 3 ? 'Eve zelf' : 'Tussenpartij X' }}</span>
         <span v-else class="kt-handtekening is-vraag">van Sam? Geen handtekening</span>
       </div>
