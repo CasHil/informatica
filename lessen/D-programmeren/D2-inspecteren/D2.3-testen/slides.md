@@ -164,7 +164,7 @@ const stappenT = [
 ]
 </script>
 
-# Eerst verwacht opschrijven, dan uitvoeren
+# Eerst voorspellen, dan uitvoeren
 
 <TestTabel :eis="eisT" :rijen="rijenT" :stappen="stappenT" />
 
