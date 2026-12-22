@@ -1,0 +1,57 @@
+{
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The right bits open the door",
+      "path": "/visualisaties/C4.1/binaire-escaperoom/?lokaal=22",
+      "options": {
+        "phone": true
+      },
+      "steps": [
+        "When click \"Deur met slot\"",
+        "And wait 2s",
+        "And click \"Schakelaar 1\"",
+        "And click \"Schakelaar 3\"",
+        "And click \"Schakelaar 4\"",
+        "And click \"Hendel\"",
+        "Then see \"Je bent eruit!\""
+      ],
+      "ok": true,
+      "error": null,
+      "clip": "1.gif"
+    },
+    {
+      "n": 2,
+      "title": "A wrong answer says what is wrong",
+      "path": "/visualisaties/C4.1/binaire-escaperoom/?lokaal=22",
+      "options": {},
+      "steps": [
+        "When click \"Deur met slot\"",
+        "And wait 2s",
+        "And click \"Schakelaar 2\"",
+        "And click \"Schakelaar 3\"",
+        "And click \"Schakelaar 5\"",
+        "And click \"Hendel\"",
+        "Then see \"achterstevoren\""
+      ],
+      "ok": true,
+      "error": null,
+      "clip": "2.gif"
+    },
+    {
+      "n": 3,
+      "title": "The lesson links to the escape room",
+      "path": "/les/C4.1/",
+      "options": {},
+      "steps": [
+        "When click \"Binaire escaperoom\"",
+        "Then see \"Je zit opgesloten in het computerlokaal\""
+      ],
+      "ok": true,
+      "error": null,
+      "clip": "3.gif"
+    }
+  ]
+}
