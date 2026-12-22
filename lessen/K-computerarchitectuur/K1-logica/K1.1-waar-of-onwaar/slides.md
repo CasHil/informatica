@@ -216,7 +216,7 @@ Klik 1: "Eerst vul ik de waarden in. A wordt 1, B wordt 0."
 Klik 2: "Welke operator reken ik eerst? NOT hoort bij alleen B, dus NOT staat voor AND. NOT 0 is 1. Nu staat er 1 AND 1."
 Klik 3: "1 AND 1 is 1. De uitkomst is 1."
 De regel van voorrang: NOT eerst, dan AND, dan OR. Bij twijfel zet ik haakjes.
-CONTROLE 3 (wisbordje): "Is A + B een formule met AND, OR en NOT, ja of nee?" (Nee: een formule gebruikt alleen AND, OR en NOT en geeft 1 of 0.)
+CONTROLE 3 (wisbordje): "Is A AND OR B een formule, ja of nee?" (Nee: tussen AND en OR ontbreekt een waarde.)
 Nog niet vandaag: formules vereenvoudigen (K1.2).
 -->
 

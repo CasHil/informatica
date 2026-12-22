@@ -163,7 +163,7 @@ De woorden iterator en generator komen pas op de volgende slide.
 clicks: 1
 ---
 
-# `neem(reeks, 1)`: hoe vaak rekent kwadraat?
+# Nieuwe keten: `neem(reeks, 1)`. Hoe vaak rekent kwadraat?
 
 <Keuze :opties="['1', '8', '10', '1 000 000']" :goed="1" />
 
@@ -319,7 +319,7 @@ Daarna controle 3b, mondeling op het wisbordje: "Is kwadraat een hogere-ordefunc
 -->
 
 ---
-clicks: 1
+clicks: 2
 ---
 
 # Samen: bouw de keten op het werkblad
@@ -331,6 +331,12 @@ Opdracht 1. Eerst ik, dan wij, dan jij.
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
 Schrijf de lijst die eruit komt op je wisbordje.
+
+</div>
+
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Antwoord: `[9, 36, 81]`
 
 </div>
 

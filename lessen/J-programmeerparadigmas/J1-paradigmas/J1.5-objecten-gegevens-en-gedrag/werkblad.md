@@ -107,7 +107,7 @@ Vul na elke aanroep in wat hij teruggeeft en wat de saldo's zijn. Geeft een meth
 
 ## Opdracht 3: zoek de fout
 
-**a.** Dit programma geeft een foutmelding. Typ het over en lees wat Python zegt.
+**a.** Dit programma geeft de foutmelding `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value`.
 
 ```python
 class Rekening:
@@ -122,9 +122,9 @@ sam = Rekening("Sam", 100)
 sam.storten(30)
 ```
 
-Welke foutmelding krijg je, en wat is er mis met `saldo = saldo + bedrag`? Schrijf ook de goede regel op.
+Wat is er mis met `saldo = saldo + bedrag`? Schrijf ook de goede regel op.
 
-**b.** In deze klasse is `self` vergeten.
+**b.** In deze klasse is `self` vergeten. Python zegt: `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`.
 
 ```python
 class Rekening:
@@ -139,7 +139,7 @@ sam = Rekening("Sam", 100)
 sam.storten(30)
 ```
 
-Welke foutmelding krijg je? Leg uit hoeveel waarden Python meegeeft aan `storten` en hoeveel parameters de methode heeft. Schrijf ook de goede regel op.
+Leg uit hoeveel waarden Python meegeeft aan `storten` en hoeveel parameters de methode heeft. Schrijf ook de goede regel op.
 
 **c.** (verdieping) Een klasgenoot schrijft `opnemen` zo:
 

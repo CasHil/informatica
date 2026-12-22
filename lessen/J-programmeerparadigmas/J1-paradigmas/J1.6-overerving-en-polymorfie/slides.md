@@ -287,7 +287,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 tot 
 -->
 
 ---
-clicks: 1
+clicks: 2
 ---
 
 # Samen: schrijf de Bonusrekening
@@ -310,6 +310,12 @@ Wat staat er op het scherm? Schrijf het getal op je wisbordje.
 
 </div>
 
+<div v-click>
+
+**133**: 100 + 30 + 30 // 10
+
+</div>
+
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:38). Werkblad opdracht 1. Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen wat de Betaalrekening van Noor bij opnemen(150) print (False en 20) en één getal in de klasse aanpassen zodat de opname lukt (de grens -100 wordt -130 of lager: True en -130). Daarna de Bonusrekening: die krijgt bij elke storting 10 procent erbij, naar beneden afgerond op een heel getal (bedrag // 10).
 Ik doe 1c op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." We doen 1d in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet 1e: voorspellen. Eerst op het wisbordje, daarna klik ik: 133 (100 + 30 + 3).
@@ -328,7 +334,7 @@ Heeft minder dan 80% het goed, dan maken we 1d samen af op het bord en kort ik h
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7.
+Huiswerk: opdracht 4, basisroute ook 3c, verdiepingsroute ook 6. Klaar? Opdracht 7.
 
 </div>
 

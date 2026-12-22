@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Bijwerking en zuiver.** Een **bijwerking** is alles wat een functie doet buiten zijn `return`: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of iets opslaan. Een **zuivere** functie geeft bij dezelfde invoer altijd dezelfde uitkomst en heeft geen bijwerkingen.
+> **Bijwerking en zuiver.** Een **bijwerking** is alles wat een functie naast zijn `return` doet en wat je buiten de functie merkt: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of iets opslaan. Een **zuivere** functie geeft bij dezelfde invoer altijd dezelfde uitkomst en heeft geen bijwerkingen.
 
 ## Opdracht 1: teken de naamkaartjes (havo)
 

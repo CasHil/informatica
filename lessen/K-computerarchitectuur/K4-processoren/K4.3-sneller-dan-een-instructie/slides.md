@@ -28,7 +28,7 @@ Achter elkaar uitgevoerd. Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.3: ophalen, decoderen, uitvoeren. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
-Goed: B. Wie A kiest, telt instructies. Wie C kiest, rekent 4 + 3: dat is het antwoord als ze overlappen. Die gedachte bewaar ik voor later. Wie D kiest, rekent 4 keer 4.
+Goed: B. Wie A kiest, telt instructies. Wie C kiest, rekent 4 + 3 en denkt misschien al aan overlappen (met overlap zijn het er 6). Die gedachte bewaar ik voor later. Wie D kiest, rekent 4 keer 4.
 Mondeling uit K3.3: "4 keer 2 voerde 19 instructies uit. Hoeveel stappen?" Antwoord: 57. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het herhalen. Dan vraag ik: "Kan dat sneller?"
 -->
 
@@ -56,7 +56,7 @@ Eén wasmachine, één droger, één persoon die opvouwt. Elk apparaat doet éé
 ONTDEKKEN (0:04 tot 0:08). Tweetallen vullen op het werkblad (opdracht 1a) een tabel met uren in en schrijven op hoe lang het duurt.
 Regels: een lading mag pas drogen als hij gewassen is, en pas opvouwen als hij droog is.
 Ik loop rond en kijk wie achter elkaar plant (12 uur) en wie overlapt (6 uur). Ik zeg niet welke goed is.
-Ik vraag aan wie 12 heeft: "Wat doet de wasmachine in uur 4?" (niets)
+Ik vraag aan wie 12 heeft: "Wat doet de wasmachine in uur 2?" (niets)
 -->
 
 ---
@@ -157,7 +157,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:21 tot 0:22). Goed: A (2): de twee instructies achter de sprong gaan weg.
 Wie B (0) kiest, denkt dat de machine de sprong meteen weet. Wie C (1) kiest, telt één instructie. Wie D (3) kiest, telt de stappen van de sprong zelf mee.
-Heeft minder dan 80% het goed, dan laat ik slide 9 klik 4 en 5 zien en tellen we de gele vakjes.
+Heeft minder dan 80% het goed, dan laat ik slide 9 klik 4 en 5 zien en tellen we de weggegooide instructies (cel 2 en cel 3).
 -->
 
 ---
@@ -233,7 +233,7 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:32 tot 0:33). Goed: B. 27 + 2 + 4 × 2 = 37.
-Wie A kiest, vergeet het vullen en de sprongen. Wie C kiest, telt de sprongen één keer. Wie D kiest, rekent zonder pijplijn (3 keer 27).
+Wie A kiest, vergeet het vullen en de sprongen. Wie C kiest, vergeet het vullen (27 + 4 × 2). Wie D kiest, rekent zonder pijplijn (3 keer 27).
 Heeft minder dan 80% het goed, dan lopen we opdracht 2d en 2e samen na en wijzen we de sprongen aan in het spoor van K3.3.
 -->
 
