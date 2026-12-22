@@ -344,8 +344,8 @@ b: bedrag is groter dan saldo. m: de functie geeft `True`.
 <!--
 CONTROLE 3 (0:30 tot 0:31). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
 Goed: D. "Als b, dan niet m."
-Wie A kiest, zegt "b en niet m": dat is de situatie die de eis verbiedt, niet de eis zelf. Wie B kiest, draait de belofte om: ¬b → m zegt dat opnemen mag als het bedrag past, dat is een andere eis. Wie C kiest, draait p en q om.
-Heeft minder dan 80% het goed, dan vraag ik "Wanneer is de eis geschonden?" en laat ik de leerlingen b en ¬m noemen.
+Wie A kiest, zegt "b en niet m": dat is een situatie die juist mag (bedrag te groot en niet opgenomen), niet de eis zelf. De eis verbiedt b en m samen. Wie B kiest, draait de belofte om: ¬b → m zegt dat opnemen mag als het bedrag past, dat is een andere eis. Wie C kiest, draait p en q om.
+Heeft minder dan 80% het goed, dan vraag ik "Wanneer is de eis geschonden?" en laat ik de leerlingen b en m noemen.
 -->
 
 ---

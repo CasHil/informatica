@@ -146,7 +146,7 @@
         "antwoord": "7 in plaats van 6: één stap meer, want de kop moet over één 1 meer lopen."
       },
       {
-        "vraag": "In welke twee toestanden loopt de kop alleen naar rechts?",
+        "vraag": "In welke twee toestanden gaat de kop bij een 1 naar rechts en blijft de machine in dezelfde toestand?",
         "antwoord": "In `q0` en `q1`. In `q0` zoekt de kop de plus, in `q1` het einde van de enen."
       }
     ],

@@ -51,7 +51,7 @@ clicks: 5
 
 # Het systeem doet vier soorten werk
 
-<Kringloop :teksten="['Camera en radar leveren ruwe meetwaarden.', 'Uit duizenden voorbeelden weet het: dit patroon is een fietser.', 'Een fietser kan oversteken. Remmen is veiliger.', 'De rem gaat aan.']" terug="Kijk opnieuw: is de weg vrij?" />
+<Kringloop :teksten="['Uit camera- en radarsignalen herkent het: een fietser.', 'Vooraf geleerd uit duizenden voorbeelden: zo ziet een fietser eruit.', 'Een fietser kan oversteken. Remmen is veiliger.', 'De rem gaat aan.']" terug="Kijk opnieuw: is de weg vrij?" />
 
 <!--
 ONTDEKKEN (0:08 tot 0:12). Eén klik per vak. Bij elke klik vraag ik: "Welke stappen van het bord horen hier?" Een leerling wijst aan, ik verplaats ze.

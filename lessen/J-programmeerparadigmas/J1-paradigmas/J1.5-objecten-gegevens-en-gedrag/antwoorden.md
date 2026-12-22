@@ -24,7 +24,7 @@ Antwoord B: `scores` is de lijst waar `append` voor werkt. De methode is `append
 
 **a.** (T1) `True` en `15`. Na `storten(5)` is het saldo 25. De opname van 10 is niet groter dan 25, dus hij lukt: het saldo wordt 15. Veelgemaakte fout: 20 als saldo (de storting vergeten).
 
-**b.** (T1) Elk bedrag boven 25 laat de opname mislukken, bijvoorbeeld `noor.opnemen(30)`. Dan print het programma `False` en `25`: het saldo verandert niet. Veelgemaakte fout: de `10` bij `storten` aanpassen of een bedrag kiezen dat niet boven het saldo ligt.
+**b.** (T1) Elke aanpassing van één getal waardoor de opname mislukt, is goed. Bijvoorbeeld `noor.opnemen(30)`: het programma print `False` en `25`, want het saldo verandert niet. Of beginsaldo 4 in plaats van 20: `False` en `9`. Veelgemaakte fout: een getal kiezen waarbij het opnamebedrag niet boven het saldo uitkomt.
 
 **c.** (T1)
 
