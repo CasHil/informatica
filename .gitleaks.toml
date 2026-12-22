@@ -44,6 +44,11 @@ regexes = ['''^DSAIT[0-9]{4}$''']
 regexTarget = "line"
 regexes = ['''\b10\.[0-9]{4,9}/[A-Z]+-[A-Z0-9]{9}\.''']
 
+# Book ids in links to the NIH library, such as ncbi.nlm.nih.gov/books/NBK470227.
+[[rules.allowlists]]
+regexTarget = "line"
+regexes = ['''ncbi\.nlm\.nih\.gov/books/NBK[0-9]{6}\b''']
+
 [[rules]]
 id = "id-document-number"
 description = "Passport, ID card or driving licence number written after its name"
