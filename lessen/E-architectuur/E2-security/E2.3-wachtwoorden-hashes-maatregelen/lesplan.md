@@ -179,7 +179,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een hash kun je ontsleutelen (hashen en versleutelen zijn hetzelfde) | Moment 2, C | Slide 5: laat zien dat terugrekenen niet kan | Versleutelen kan terug, een hash niet (slide 7) | [Thompson e.a. (2018)](https://digitalcommons.kennesaw.edu/jcerp/vol2018/iss1/5), thema "Conflated concepts" |
-| Elk lang wachtwoord is veilig | Kiest een lange zin uit een liedje | Zeg bij slide 13 dat de tijden voor willekeurige keuzes gelden | Een zin op een lijst is snel geraden (opdracht 5f) | [Ur e.a. (2015)](https://www.andrew.cmu.edu/user/nicolasc/publications/U+-SOUPS15.pdf), §4.5.1 (P17 en P46: een bekende zin of tekstregel) |
+| Elk lang wachtwoord is veilig | Kiest een lange zin uit een liedje | Zeg bij slide 13 dat de tijden voor willekeurige keuzes gelden | Een zin op een lijst is snel geraden (opdracht 5f) | [Ur e.a. (2015)](https://www.usenix.org/conference/soups2015/proceedings/presentation/ur), §4.5.1 (P17 en P46: een bekende zin of tekstregel) |
 | Een maatregel beschermt tegen alles (zoals een firewall) | "Dan kan er niets meer gebeuren" | Slide 15: de firewall filtert op regels | Een fout in de app houdt hij niet tegen (moment 5) | [Story e.a. (2021)](https://doi.org/10.2478/popets-2021-0049), §4.7.1, thema Overconfidence |
 | Een back-up beschermt tegen alles | Moment 5, A | Noem de back-up op slide 15 als uitzondering | Een back-up herstelt, hij voorkomt niets | [Thompson e.a. (2018)](https://digitalcommons.kennesaw.edu/jcerp/vol2018/iss1/5), thema "Overgeneralizations" (bespreking) |
 
