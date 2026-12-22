@@ -53,9 +53,9 @@ Uitleg: X staat in dezelfde kast en blijft aangesloten (brand, ransomware); de o
 
 **c.** (vwo, T2)
 
-| schema | slechtste dataverlies in uren | bestellingen kwijt | schade in euro |
+| schema | uren met bestellingen die je kwijt bent | bestellingen kwijt | schade in euro |
 | --- | --- | --- | --- |
-| elke nacht om 02:00 | 14 (vlak voor sluiting, vanaf de opening om 08:00) | 168 | 5040 |
+| elke nacht om 02:00 | 14 (08:00 tot 22:00; sinds de back-up zijn 20 uur voorbij, maar vóór 08:00 zijn er geen bestellingen) | 168 | 5040 |
 | elk uur | 1 | 12 | 360 |
 
 **d.** (vwo, T2) Verwachte schade per jaar: nachtelijk 0,5 × 5040 = 2520 euro; elk uur 0,5 × 360 = 180 euro.

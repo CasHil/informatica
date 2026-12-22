@@ -87,7 +87,7 @@ Bakkerij De Korenbloem heeft een bestelsysteem op een server in de achterkamer. 
 
 **c.** (vwo) Webwinkel Bloem verkoopt overdag (08:00 tot 22:00) 12 bestellingen per uur van 30 euro. De storing komt in het slechtste geval vlak voor sluiting. Vul de tabel in voor twee schema's.
 
-| schema | slechtste dataverlies in uren | bestellingen kwijt | schade in euro |
+| schema | uren met bestellingen die je kwijt bent | bestellingen kwijt | schade in euro |
 | --- | --- | --- | --- |
 | elke nacht om 02:00 | | | |
 | elk uur | | | |

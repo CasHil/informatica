@@ -102,10 +102,10 @@ build: words
 # Elke laag heeft zijn eigen <Marker>kop</Marker>
 
 <!--
-DE NAAM (0:12). Elke regel van het pakketje is de kop van één laag: regel 1 van verbinding, regel 2 van internet, regel 3 van transport, regel 4 is het bericht zelf (toepassing). In E1.6 heette dit de buitenkant van het pakketje en in E1.8 kopregels bij HTTP: dat is dezelfde gedachte, nu voor elke laag.
+DE NAAM (0:12). Regel 1, 2 en 3 zijn de koppen van verbinding, internet en transport. Regel 4 hoort bij de laag toepassing: dat is het bericht zelf. In E1.6 heette dit de buitenkant van het pakketje en in E1.8 kopregels bij HTTP: dat is dezelfde gedachte, nu voor elke laag.
 Een laag leest alleen zijn eigen kop. Dat verklaart waarom een router de pagina niet hoeft te openen.
 Ik schrijf op het bord: verbinding, internet, transport, toepassing, van buiten naar binnen.
-Wisbordvraag (controle 1a): "Is regel 4, GET /over.html, een kop, ja of nee?" Goed is nee: het is het bericht zelf. Wie ja zegt, ziet het bericht ook als kop.
+Wisbordvraag (controle 1a): "Leest router-thuis regel 4, GET /over.html, ja of nee?" Goed is nee: een router leest alleen regel 1 en 2. Wie ja zegt, denkt dat een router het bericht opent.
 -->
 
 ---

@@ -150,7 +150,7 @@ ValueError: list.remove(x): x not in list
 
 ## Opdracht 4: bouw een time-out in (verdieping)
 
-Op "ver weg" is een pakketje een ronde onderweg, en de bevestiging nog een ronde. Jouw zender stuurt elke ronde opnieuw wat nog open staat, ook als de bevestiging al onderweg is.
+Op "ver weg" doet alles er een ronde langer over: een pakketje is een ronde onderweg, en de bevestiging daarna twee rondes. Jouw zender stuurt elke ronde opnieuw wat nog open staat, ook als de bevestiging al onderweg is.
 
 **a.** Hoeveel berichten verstuurt jouw protocol gemiddeld op "ver weg"? ........
 

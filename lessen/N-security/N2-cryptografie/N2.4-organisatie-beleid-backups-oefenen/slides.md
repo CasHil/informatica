@@ -121,7 +121,7 @@ clicks: 4
 
 <div v-click class="les-stap">
 
-**1 die niet meeverandert.** Offline, of met oude versies. Synchroniseren (een map overal gelijk houden) is geen back-up.
+**1 die niet meeverandert.** Offline, of met oude versies die een aanvaller niet kan wissen. Synchroniseren (een map overal gelijk houden) is geen back-up.
 
 </div>
 

@@ -98,7 +98,7 @@ de sensor meet ruw 219.6875 dat is 24.9 graden
 
 **c.** (I) De tweede. De sensor loopt niet recht: van 0 naar 20 graden stijgt hij 70, van 20 naar 40 graden maar 58. Hoe dichter de ijkpunten bij de meting liggen, hoe minder die kromming uitmaakt. Je moet daarvoor wel een extra ijkpunt meten, en met een `if` kiezen welk stuk je gebruikt.
 
-**d.** (I) Dan wordt `ruw - RUW_0` te klein, dus bijna alle temperaturen komen te laag uit (alleen bij het tweede ijkpunt klopt het nog). Dat is een afwijking, geen ruis: middelen helpt niet. Daarom neem je als ijkpunt het gemiddelde van veel metingen.
+**d.** (I) Dan komen alle temperaturen onder het tweede ijkpunt te laag uit, het meest bij lage temperaturen. Bij het tweede ijkpunt klopt het nog, en daarboven komen ze iets te hoog uit. Dat is een afwijking, geen ruis: middelen helpt niet. Daarom neem je als ijkpunt het gemiddelde van veel metingen.
 
 ## Opdracht 7 (vwo)
 

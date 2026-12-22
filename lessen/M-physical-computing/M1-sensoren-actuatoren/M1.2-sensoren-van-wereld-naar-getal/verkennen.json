@@ -93,12 +93,12 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Hoe groot is bij 1024 niveaus over 5 volt het verschil tussen twee niveaus? Voorspel het en ga dan naar de stap met de uitvergroting.",
-        "antwoord": "5 volt gedeeld over 1023 stapjes: 4,9 mV. Een spanning die daartussen valt, wordt naar het dichtstbijzijnde niveau afgerond."
+        "vraag": "Hoe groot is bij 1024 niveaus over 3,3 volt het verschil tussen twee niveaus? Voorspel het en ga dan naar de stap met de uitvergroting.",
+        "antwoord": "3,3 volt gedeeld over 1023 stapjes: ongeveer 3,2 mV. Een spanning die daartussen valt, wordt naar het dichtstbijzijnde niveau afgerond."
       },
       {
         "vraag": "Kies de omzetter met 3 bits en ga naar de stap met de afronding. Hoeveel niveaus zijn er, en hoe groot is één stapje?",
-        "antwoord": "8 niveaus (0 tot en met 7), stapjes van 714 mV. De rode punten staan duidelijk op een trap, ver van de echte lijn."
+        "antwoord": "8 niveaus (0 tot en met 7), stapjes van ongeveer 471 mV. De rode punten staan duidelijk op een trap, ver van de echte lijn."
       },
       {
         "vraag": "Wat gebeurt er met de afronding als je bits toevoegt?",
