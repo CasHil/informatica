@@ -5,22 +5,22 @@ import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, relative } from 'node:path'
 
-function filesIn(dir) {
+function filesIn(dir: string): string[] {
   return readdirSync(dir, { withFileTypes: true, recursive: true })
     .filter((e) => e.isFile())
     .map((e) => join(e.parentPath, e.name))
     .sort()
 }
 
-export function deckHash(dir, rules) {
+export function deckHash(dir: string, rules: string): string {
   const h = createHash('sha256').update(rules)
   for (const file of filesIn(dir)) h.update(`\0${relative(dir, file)}\0`).update(readFileSync(file))
   return h.digest('hex')
 }
 
 /** `decks`: path -> hash. `todo()` lists the ones to open, `save(failed)` stores the rest. */
-export function passedDecks(file, decks) {
-  const before = file && existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}
+export function passedDecks(file: string | null, decks: Map<string, string>): { todo: () => string[], save: (failed: Set<string>) => void } {
+  const before: Record<string, string> = file && existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}
   return {
     todo: () => [...decks.keys()].filter((path) => before[path] !== decks.get(path)),
     save: (failed) => {
