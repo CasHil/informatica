@@ -476,7 +476,7 @@ Vooruitblik: een functie mag ook zichzelf aanroepen. Dan krijg je een stapel kad
 <div>
 
 1. Wat print het programma hiernaast? Leg uit.
-2. `print(totaal)` geeft een NameError. Hoe los je dat op?
+2. In `bereken()` staat `totaal = 3 + 4`. Na de aanroep `bereken()` geeft `print(totaal)` een NameError. Hoe los je dat op?
 3. Hoe krijgt een functie zijn gegevens, en hoe komt de uitkomst terug?
 4. Wat snap je nog niet?
 

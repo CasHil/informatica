@@ -174,4 +174,4 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
-- Voor jezelf: op een gewone computer met Python 3.13 doet een lus langs een miljoen kaarten er ongeveer 50 milliseconden over, een dictionary een paar microseconden. Het hangt van de computer af; daarom staat er "ongeveer".
+- Voor jezelf: op een gewone computer met Python 3.13 doet een lus langs een miljoen kaarten er ongeveer 50 milliseconden over, een dictionary minder dan een microseconde. Het hangt van de computer af; daarom staat er "ongeveer".

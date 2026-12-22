@@ -75,7 +75,7 @@ Een school bewaart de leerlingen als lijst van dictionaries. Elke kaart heeft `"
 
 **c.** Hoeveel keer moet je opzoeken om de mentor van Sam te vinden? Geef het antwoord voor je nieuwe opzet en voor de oude.
 
-**d.** Een lus langs een miljoen kaarten duurt ongeveer 50 milliseconden. Een docent zoekt 2 000 leerlingen op, elke keer met de lus. Hoe lang is de computer daarmee bezig? En met een dictionary?
+**d.** Een lus langs een miljoen kaarten duurt ongeveer 50 milliseconden. Een docent zoekt 2 000 leerlingen op, elke keer met de lus. Hoe lang is de computer daarmee bezig? Eén keer opzoeken in een dictionary duurt minder dan 1 microseconde (een miljoenste seconde). Hoelang duurt het dan hoogstens met een dictionary?
 
 ## Opdracht 6: ontwerp een app (extra)
 

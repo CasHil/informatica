@@ -146,7 +146,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1: A leest van boven naar beneden en voert de `def`-regels uit; B denkt dat functies vóór het hoofdprogramma draaien; D ziet de aanroep op regel 6 niet.
 - Moment 1b, ja: de leerling denkt dat elke regel zonder inspringen bij het hoofdprogramma hoort. Moment 2b, ja: de leerling denkt dat sporen hetzelfde is als de uitvoer snel nalezen. Moment 4b, ja: de leerling haalt print en return door elkaar.
-- Moment 2: C (2) leest `>` als "groter of gelijk"; D (3) telt de rondes; A (0) vergelijkt met het verkeerde vakje.
+- Moment 2: C (2) telt het begingetal ook als record, of telt de verschillende getallen; D (3) leest `>` als "groter of gelijk", of telt de rondes; A (0) vergelijkt met het verkeerde vakje.
 - Moment 3: 0 vergelijkt elke `x` met het eerste getal (`p = x` staat buiten de `if`); 3 telt de stijgingen.
 - Moment 4: A herkent "het kleinste zoeken", dezelfde valkuil als het raadsel; B ziet niet dat `p` verandert; C vertelt de regels na ("Kun je er een naam van maken?").
 

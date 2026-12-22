@@ -234,7 +234,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:21 tot 0:23). Doel 1 en voorbereiding op doel 3. Kijk in de tabel cijfers op het werkblad.
 Goed: A. In cijfers komt leerling_id 1 vier keer voor (cijfer 1, 2, 3 en 19). De primaire sleutel van cijfers is cijfer_id.
-Wie B kiest, denkt dat een getal altijd een sleutel kan zijn: wijs op klas of cijfer. Wie C kiest, zoekt een naam: een sleutel is een nummer, geen naam.
+Wie B kiest, denkt dat een getal geen sleutel kan zijn: wijs op leerling_id in leerlingen, ook een getal en daar wel de primaire sleutel. Wie C kiest, zoekt een naam: een sleutel is een nummer, geen naam.
 Daarna: "Wat doet leerling_id dan in cijfers?" Laat ze het zelf zeggen: het wijst naar een rij in leerlingen. Dat is de volgende slide.
 Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien, klik 2 en 3.
 -->

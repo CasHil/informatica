@@ -61,8 +61,8 @@
         "antwoord": "64 (volwassene) en 65 (senior)."
       },
       {
-        "vraag": "Ga naar stap 5. Hoeveel van de acht tests kloppen, en welke niet? Had een gewone test (zoals 70) de fout gevonden?",
-        "antwoord": "Zeven van de acht. Bij 65 verwacht je senior en krijg je volwassene. 70 geeft wel senior, dus een gewone test had de fout gemist."
+        "vraag": "Ga naar stap 5. Hoeveel van de negen tests kloppen, en welke niet? Had een gewone test (zoals 70) de fout gevonden?",
+        "antwoord": "Acht van de negen. Bij 65 verwacht je senior en krijg je volwassene. 70 geeft wel senior, dus een gewone test had de fout gemist."
       }
     ],
     "kern": "Een goede testtabel heeft per stuk een gewoon geval, per grens een paar (aan elke kant één) en iets wat niet mag. De kolom `verwacht` vul je in uit de eis, vóór je uitvoert."

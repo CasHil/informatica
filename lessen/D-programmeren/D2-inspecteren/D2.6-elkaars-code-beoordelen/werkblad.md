@@ -48,7 +48,7 @@ Drie klasgenoten schreven een opmerking bij het programma.
 
 - A: "Ziet er goed uit!"
 - B: "Je bent echt slordig met namen."
-- C: "Regel 4 en 5: ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is. Misschien `gespaard`?"
+- C: "Regel 5: ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is. Misschien `gespaard`?"
 
 **a.** Stel dat jij Sem bent. Wat verander je bij elke opmerking? Schrijf een regelnummer, of een streep als je het niet weet.
 

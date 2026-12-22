@@ -145,7 +145,7 @@ Open `zwembad.py` op de computer.
 
 **b.** Voer het programma uit voordat je iets verandert. Wat staat er bovenaan de uitvoer? ........................
 
-**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Welke tests kloppen nog niet, en is dat erg?
+**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Bij welke test stopt het programma? Reken na welke andere tests ook nog niet kloppen. Is dat erg?
 
 ............................................................................................
 

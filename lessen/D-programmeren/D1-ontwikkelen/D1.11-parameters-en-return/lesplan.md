@@ -211,7 +211,7 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 | --- | --- | --- | --- | --- |
 | `print` en `return` zijn hetzelfde | B bij moment 4; `print` in de functie bij opdracht 1 | Laat slide 13 eerst voorspellen | Slide 14: twee uitgangen. Opdracht 2 en 6: met `None` kun je niet rekenen | [Bart e.a. (2020)](https://ceur-ws.org/Vol-2734/paper8.pdf), §5.5 (Return/Print) |
 | De parameter moet dezelfde naam hebben als de variabele die je meegeeft | Durft `oppervlakte` niet aan te roepen met andere namen of met getallen | Opdracht 3b: aanroepen met getallen | Slide 11: alleen de volgorde telt, de waarde gaat erin | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 44 |
-| Na `return` gaat de functie verder | Verwacht bij opdracht 4b `groot` en `klein` | Laat 4b eerst voorspellen | Opdracht 4c tot en met 4f | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.3 U |
+| Na `return` gaat de functie verder | Verwacht bij opdracht 4b `groot`, `klein`, `klein` (dus ook `klein` bij `test(15)`) | Laat 4b eerst voorspellen | Opdracht 4c tot en met 4f | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.3 U |
 
 ## Materiaal
 

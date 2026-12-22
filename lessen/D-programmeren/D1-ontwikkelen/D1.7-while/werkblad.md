@@ -27,9 +27,9 @@ while saldo < 100:
 print(weken)
 ```
 
-Vul de spoortabel in: één regel voor elke keer dat de computer de vraag stelt. Is het antwoord "waar", schrijf dan op wat er na het blok in de vakjes zit. Ronde 1 doen we samen.
+Vul de spoortabel in: één regel voor elke keer dat de computer de vraag stelt. Is het antwoord "waar", schrijf dan op wat er na het blok in de vakjes zit. Vraag 1 doen we samen.
 
-| ronde | de vraag: `saldo < 100`? | `saldo` na het blok | `weken` na het blok |
+| vraag nr. | de vraag: `saldo < 100`? | `saldo` na het blok | `weken` na het blok |
 | --- | --- | --- | --- |
 | start | | 50 | 0 |
 | 1 | 50 < 100: waar | | |
@@ -53,9 +53,9 @@ while n > 0:
 print("klaar")
 ```
 
-**a.** Vul de spoortabel in. Ronde 1 is al ingevuld.
+**a.** Vul de spoortabel in. Vraag 1 is al ingevuld.
 
-| ronde | de vraag: `n > 0`? | uitvoer | `n` na het blok |
+| vraag nr. | de vraag: `n > 0`? | uitvoer | `n` na het blok |
 | --- | --- | --- | --- |
 | start | | | 10 |
 | 1 | 10 > 0: waar | 10 | 7 |

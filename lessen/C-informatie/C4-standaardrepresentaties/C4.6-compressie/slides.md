@@ -252,7 +252,7 @@ clicks: 2
 CONTROLE 5 (0:27 tot 0:29). Doel 2, rekenen. Iedereen rekent zelf, anderhalve minuut: 14 maal 1, 6 maal 2, 3 maal 3, 1 maal 3. Wisbordje, tegelijk omhoog.
 Klik 1: 38 is goed (14 + 12 + 9 + 3). Klik 2: het bericht met de korte codes eronder.
 Wie 24 kiest, geeft elk uur één bit. Wie 36 kiest, geeft storm één bit in plaats van drie. Wie 48 kiest, rekent nog met de vaste code.
-Zeg: van 48 naar 38 bits is een kwart kleiner. Dat komt alleen doordat zon vaak voorkomt. Hoe scheefer het bericht, hoe groter de winst. Het bericht blijft precies hetzelfde: je kunt het terugkrijgen.
+Zeg: van 48 naar 38 bits is ongeveer een vijfde kleiner. Dat komt alleen doordat zon vaak voorkomt. Hoe scheefer het bericht, hoe groter de winst. Het bericht blijft precies hetzelfde: je kunt het terugkrijgen.
 Minder dan 80% goed: samen de bits van wolk uitrekenen (6 keer 2 is 12) en de klas de rest zelf laten doen.
 -->
 
@@ -339,7 +339,7 @@ Havo: opdracht 2a tot en met 2c (3 min), 3a tot en met 3c (4 min), 4a (3 min). V
 # Laat zien wat je meeneemt
 
 1. Schrijf 0 6 12 6 als rij van 24 pixels
-2. Lees 1011100 met de boom van zon, wolk, regen, storm
+2. Lees 1011100 (zon 0, wolk 10, regen 110, storm 111)
 3. Wanneer mag compressie wel verlies hebben?
 4. Wat snap je nog niet?
 

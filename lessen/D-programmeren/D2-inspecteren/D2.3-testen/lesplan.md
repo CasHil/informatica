@@ -89,8 +89,8 @@ Kan de klas een rij niet voorzeggen, ga dan een klik terug en laat een leerling 
 | 2 | "Waar houdt kind op? Bij 11. Volwassene begint bij 12. Aan elke kant één." |
 | 3 | "De tweede grens: 64 is nog volwassene, 65 is senior." |
 | 4 | "Wat mag niet? Een leeftijd onder de 0: ongeldig." |
-| vóór 5 | "Verwacht is vol en ik heb nog niets uitgevoerd. Wie durft te zeggen dat alle acht kloppen?" |
-| 5 | "Zeven kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand." |
+| vóór 5 | "Verwacht is vol en ik heb nog niets uitgevoerd. Wie durft te zeggen dat alle negen kloppen?" |
+| 5 | "Acht kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand." |
 | na 5 | "Had ik verwacht pas na het uitvoeren ingevuld, dan had ik deze fout goedgekeurd." |
 
 **Slide 11, 4 minuten.** Drie rijen van de tabel als code, onder de functie. De functie staat op regel 1 tot en met 9, dus de asserts beginnen bij regel 11.

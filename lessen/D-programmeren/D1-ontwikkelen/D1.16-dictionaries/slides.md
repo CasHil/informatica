@@ -60,7 +60,12 @@ clicks: 1
 
 # Hoe schrijf jij dit op papier op?
 
-Schrijf het zo op dat een naam en zijn cijfer nooit uit elkaar raken. Doe dat op je wisbordje.
+```python
+namen = ["Sam", "Noor", "Daan", "Yara"]
+cijfers = [6.5, 8.0, 5.5, 7.0]
+```
+
+Schrijf dit zo op dat een naam en zijn cijfer nooit uit elkaar raken. Doe dat op je wisbordje.
 
 <div v-click>
 
