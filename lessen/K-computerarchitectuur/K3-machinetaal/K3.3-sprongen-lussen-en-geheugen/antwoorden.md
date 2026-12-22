@@ -105,7 +105,7 @@ Cel 7 bevatte `SPRING 0` (500); de uitkomst 4 staat er nu overheen. Het programm
 
 ## Exit-ticket
 
-1. (T1) Doel 1. Cel 9 (A is 0, 1009 is `SPRING0 9`, de sprong wordt genomen). Bij A gelijk aan 3 zou het cel 5 zijn. Veelgemaakte fouten: cel 4 (1009 gelezen als `LAAD 9`, of gedacht dat bij nul niet wordt gesprongen) en cel 10 (de opcode als celnummer).
+1. (T1) Doel 1. Cel 9 (A is 0, 1009 is `SPRING0 9`, de sprong wordt genomen). Bij A gelijk aan 3 zou het cel 5 zijn. Veelgemaakte fouten: cel 5 (1009 gelezen als `LAAD 9`, of gedacht dat bij nul niet wordt gesprongen) en cel 10 (de opcode als celnummer).
 2. (R) Doel 2. De SPRING terug (500) herhaalt de lus. SPRING0 stopt de lus als A nul is (de test). Veelgemaakte fouten: "SPRING0 herhaalt" (de leerling ziet de test als werk) en "SPRING0 springt altijd".
 3. (T2) Doel 3. Cel 3 is een instructie van het programma. BEWAAR zet er een getal in, dus de machine voert die cel straks als instructie uit en dat gaat mis (of het programma doet iets anders). Gebruik alleen cellen voor gegevens of vrije cellen. Veelgemaakte fouten: "BEWAAR 3 is veilig, want het is een gewone cel" en alleen zeggen dat het fout gaat, zonder te zeggen dat cel 3 een instructie is.
 4. Eigen antwoord, zonder label.

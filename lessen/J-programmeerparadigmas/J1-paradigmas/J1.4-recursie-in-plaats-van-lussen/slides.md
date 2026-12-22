@@ -336,7 +336,7 @@ Heeft minder dan 80% het goed, laat dan klik 1 van de vorige slide nog eens zien
 -->
 
 ---
-clicks: 1
+clicks: 2
 ---
 
 # Samen: schrijf aantal(lijst)
@@ -351,6 +351,12 @@ def aantal(lijst):
 <div v-click>
 
 Wat geeft `aantal([7, 7, 7])`? Schrijf het getal op je wisbordje.
+
+</div>
+
+<div v-click>
+
+Antwoord: **3**
 
 </div>
 
@@ -372,7 +378,7 @@ Heeft minder dan 80% het goed, maak dan de tabel van opdracht 1c samen af op het
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.
+Huiswerk basisroute: 2b, 3c en 4a. Verdiepingsroute: 4, 5 en 6. Klaar? Begin aan je huiswerk.
 
 </div>
 
@@ -380,7 +386,7 @@ Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 4 en verder is huiswerk) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk is voor de basisroute 2b, 3c en 4a, voor de verdiepingsroute 4, 5 en 6) en klaar (begin aan je huiswerk; opdracht 7 is extra).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: 2a (3 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 2b (3 minuten), 3c en 3d (4 minuten). Wat niet af is, wordt huiswerk.
 Vaste vraag aan wie vastloopt: "Teken de kaders. Welk kader is als eerste klaar?" Vraag over de aanpak: "Hoe controleer je dat je tabel klopt?"

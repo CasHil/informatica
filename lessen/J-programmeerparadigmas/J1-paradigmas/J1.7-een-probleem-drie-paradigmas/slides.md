@@ -280,7 +280,7 @@ return len(list(filter(is_voldoende, cijfers)))
 <!--
 CONTROLE 2 (0:24 tot 0:26). Doel 2. Wisbordjes.
 Goed: B. filter houdt de voldoendes over, len telt hoeveel er zijn.
-Wie D kiest: filter selecteert, het telt niet. Wie A kiest: sum telt de waarden op (4 plus 5,5 plus 8), niet het aantal. Wie C kiest, haalt map door elkaar met filter: map verandert elk getal, filter houdt er een deel over.
+Wie D kiest: filter selecteert, het telt niet. Wie A kiest: sum telt de overgebleven cijfers op (5,5 plus 8 is 13,5), niet het aantal. Wie C kiest, haalt map door elkaar met filter: map verandert elk getal, filter houdt er een deel over.
 Heeft minder dan 80% het goed, dan doe ik klik 3 van de vorige slide nog één keer en laat ik de lijst [8, 5.5] zien: len geeft 2, sum geeft 13,5.
 -->
 
@@ -371,7 +371,7 @@ Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de a
 
 1. Welk paradigma overheerst in Daans programma, en waarom?
 2. Schrijf `aantal_even(lijst)` functioneel.
-3. Bij welk programma verandert de lus niet?
+3. Bij welk programma blijft de lus gelijk als er een soort product bij komt?
 
 <!--
 AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.

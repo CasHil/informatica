@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en 
 
 - Goed: B (12).
 - A (4): telt instructies en vergeet de stappen.
-- C (7): rekent 4 + 3. Dat klopt als de instructies overlappen; bewaar die gedachte voor de ontdekking.
+- C (7): rekent 4 + 3. Deze leerling denkt misschien al aan overlappen, maar met overlap zijn het 4 + 2 = 6 klokslagen; bewaar die gedachte voor de ontdekking.
 - D (16): rekent 4 × 4.
 
 Vraag daarna mondeling: "Het programma voor 4 keer 2 uit K3.3 voerde 19 instructies uit. Hoeveel stappen is dat?" (57) Laat een tweede leerling het antwoord in eigen woorden herhalen en vraag: "Kan dat sneller?"
@@ -66,7 +66,7 @@ Vraag daarna mondeling: "Het programma voor 4 keer 2 uit K3.3 voerde 19 instruct
 
 1. Slide 3: "Vier ladingen was. Elke lading wordt gewassen, gedroogd en opgevouwen. Elke stap duurt een uur."
 2. Slide 4: leg de regels uit. Eén wasmachine, één droger, één persoon die opvouwt; elk doet één lading tegelijk. Tweetallen maken werkblad opdracht 1a tot en met 1c.
-3. Loop rond. Vraag aan wie 12 uur heeft: "Wat doet de wasmachine in uur 4?" (Niets.)
+3. Loop rond. Vraag aan wie 12 uur heeft: "Wat doet de wasmachine in uur 2?" (Niets.)
 4. Slide 5: klik uur voor uur. In uur 3 zijn drie ladingen tegelijk bezig. Vraag: "Wat doet de wasmachine in uur 5?" (Niets, er is geen lading meer.) Een leerling zegt in eigen woorden wat er gebeurde.
 
 **Slide 7, 3 minuten.** "Dit is dezelfde wasserette, met instructies in plaats van ladingen."
@@ -93,7 +93,7 @@ Vraag daarna mondeling: "Het programma voor 4 keer 2 uit K3.3 voerde 19 instruct
 | 1 | "Klokslag 1: cel 0 wordt opgehaald. De teller wordt 1." |
 | 2 | "Klokslag 2: cel 0 wordt gedecodeerd. Tegelijk haalt hij cel 1 op: `SPRING 4`." |
 | 3 | "Klokslag 3: `SPRING 4` wordt gedecodeerd, maar nog niet uitgevoerd. De teller staat op 2, dus hij haalt cel 2 op. Hij gaat ervan uit dat er geen sprong komt." |
-| 4 | "Klokslag 4: `SPRING 4` wordt uitgevoerd en de teller wordt 4. Maar cel 2 wordt al gedecodeerd en cel 3 is al opgehaald. Die zijn fout en moeten weg: de twee gele vakjes." |
+| 4 | "Klokslag 4: `SPRING 4` wordt uitgevoerd en de teller wordt 4. Maar cel 2 wordt al gedecodeerd en cel 3 is al opgehaald. Die zijn fout en moeten weg: de twee instructies met gele vakjes." |
 | 5 | "Klokslag 5: nu pas haalt hij cel 4 op. Zonder sprong was dat in klokslag 3 gebeurd. We zijn twee klokslagen kwijt." |
 | 6 tot 9 | "Daarna loopt de pijplijn weer vol: TEL, BEWAAR, STOP. Klaar in klokslag 9. Vijf instructies, plus twee om te vullen, plus twee voor de sprong." |
 
@@ -112,7 +112,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Hoeveel klokslagen kosten 6 instructies met een pijplijn? | D (8) | 1 | Slide 7 opnieuw: de eerste kost 3, elke volgende 1 erbij: 3 + 5 |
 | 1b | 8 | Is één klokslag hetzelfde als een hele instructie? (ja of nee) | Nee, één klokslag is één stap van een instructie | 1 | Slide 7, klik 3: instructie 1 doet er drie klokslagen over |
-| 2 | 10 | Hoeveel klokslagen kost één genomen sprong extra? | A (2) | 2 | Slide 9, klik 4 en 5: tel de gele vakjes |
+| 2 | 10 | Hoeveel klokslagen kost één genomen sprong extra? | A (2) | 2 | Slide 9, klik 4 en 5: tel de weggegooide instructies (cel 2 en cel 3) |
 | 3 | 12 | Vijf taken, vier kernen: hoeveel tijdvakken? | C (3) | 3 | Slide 11, klik 3: de keten A, C, E |
 | 4 | 14 | 7 keer 3 uit K3.3: hoeveel klokslagen? | B (37) | 1 en 2 | Loop opdracht 2d en 2e samen na: 27 instructies, 4 sprongen |
 
@@ -122,7 +122,7 @@ Wat een fout antwoord betekent:
 - Moment 1b, ja: de leerling denkt dat een klokslag een hele instructie is en telt dan n in plaats van n + 2.
 - Moment 2, B (0): denkt dat de machine de sprong meteen weet. C (1): telt één instructie die wegvalt. D (3): telt de drie stappen van de sprong zelf.
 - Moment 3, A (1): denkt dat meer kernen alles tegelijk doen. B (2): vergeet dat E op C wacht. D (5): denkt dat meer kernen niets uitmaken.
-- Moment 4, A (27): vergeet vullen en sprongen. C (35): telt elke sprong één keer in plaats van twee. D (81): rekent zonder pijplijn.
+- Moment 4, A (27): vergeet vullen en sprongen. C (35): telt de sprongen goed, maar vergeet het vullen (27 + 4 × 2). D (81): rekent zonder pijplijn.
 
 **Slides 13 en 14, 7 minuten: werkblad opdracht 2.**
 

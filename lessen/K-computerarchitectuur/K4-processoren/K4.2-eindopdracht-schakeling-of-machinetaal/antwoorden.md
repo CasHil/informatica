@@ -36,7 +36,7 @@ De eindopdracht levert één cijfer per leerling op, op basis van individueel we
 | **2 Het ontwerp werkt** (25) | Het ontwerp draait niet, of geen enkele test klopt | Het werkt voor een deel: de tabel klopt in minder dan alle rijen, of het programma klopt voor gewone gevallen maar niet voor het randgeval | Versie 1 klopt bij alle tests en voldoet aan de basiseisen van het niveau; versie 2 is geprobeerd en werkt | Als 2, en beide versies kloppen bij alle tests en zijn zuinig (geen overbodige poorten of instructies), of een extra eis is gehaald |
 | **3 Tests** (15) | Geen tests | Tests, maar niet alle rijen (A), of alleen gewone gevallen (B), of de uitkomsten zijn uit het ontwerp afgelezen | Schakeling: alle rijen, met de Python-controle. Programma: minstens vier testwaarden met een randgeval. De verwachting is vooraf uitgerekend; alle tests zijn uitgevoerd en de uitkomsten staan erbij; afwijkingen zijn verklaard | Als 2, en dezelfde tests lopen over beide versies, en bij een fout staat waar je zocht (zoekgebied) |
 | **4 Uitleg van de werking** (10) | Geen uitleg | Beschrijft wat het doet, maar niet hoe ("het telt op") | Schakeling: één ingangscombinatie gevolgd met de waarde op elke draad. Programma: een spoortabel van één test die klopt met `machine.py` | Als 2, en ook voor een tweede, lastiger geval (A: een rij waar twee AND-poorten tegelijk 1 geven; B: het randgeval) |
-| **5 Twee versies vergeleken** (15) | Geen tweede versie | Een tweede versie, maar de vergelijking heeft geen getallen | Tabel met getallen (A: poorten en diepte; B: instructies en cellen) en een conclusie die klopt met de getallen. Vwo: ook de derde versie | Als 2, en de conclusie noemt een situatie waarin de andere versie beter is (afweging) |
+| **5 Twee versies vergeleken** (15) | Geen tweede versie | Een tweede versie, maar de vergelijking heeft geen getallen | Tabel met getallen (A: poorten en diepte; B: instructies en cellen) en een conclusie die klopt met de getallen. Vwo: ook de derde versie (bij B3 is versie 2 de uitbreiding) | Als 2, en de conclusie noemt een situatie waarin de andere versie beter is (afweging) |
 | **6 Apparaat en grens** (10) | Geen koppeling aan een apparaat | Noemt een apparaat of een grens, maar legt geen verband met het ontwerp | Kiest een apparaat van de feitenkaart (K4.1), noemt de grens (energie, warmte, prijs) en past de keuze van versie daarbij, met een reden. Vwo: ook regel 7 | Als 2, en noemt een tweede apparaat waar de keuze andersom uitvalt, met reden |
 | **7 Uitleg in gesprek** (10) | Kan aangewezen poorten of instructies niet uitleggen | Zegt wat er staat, maar niet waarvoor het dient | Legt in eigen woorden uit wat een poort of instructie doet en waarom hij er staat, ook in het vergelijkingsstuk | Als 2, en voorspelt wat er gebeurt als een poort of instructie verandert of de invoer op de rand zit |
 
@@ -54,7 +54,7 @@ De grens voor een 5,5 ligt bij 50 punten.
 
 **Voorbeeld.** Een leerling krijgt voor onderdeel 1 tot en met 7 de niveaus 2, 3, 2, 2, 1, 2 en 2. Dat is 10 + 25 + 10 + 6,7 + 5 + 6,7 + 6,7 = 70,0 punten, dus een cijfer van 1 + 9 × 0,70 = 7,3. De vergelijking op niveau 1 trekt het cijfer omlaag, hoewel het ontwerp sterk is. Dat is bedoeld.
 
-**Onderdeel 7 en het gesprek.** Het niveau van onderdeel 7 is het gemiddelde van de twee vragen, naar beneden afgerond. Klopt de uitleg bij de tweede versie, dan geeft die de doorslag als het gemiddelde op een half uitkomt.
+**Onderdeel 7 en het gesprek.** Het niveau van onderdeel 7 is het gemiddelde van de twee vragen, waarvan er één over de tweede versie gaat. Komt dat op een half uit, dan geldt het niveau van de vraag over de tweede versie.
 
 ## Havo en vwo
 
@@ -78,7 +78,7 @@ Tabel (8 rijen): uitgang 1 bij 011, 101, 110 en 111, anders 0.
 | 1 | (A AND B) OR (B AND C) OR (A AND C) | 5 (3 AND, 2 OR) | 3 |
 | 2 | (A AND B) OR (C AND (A OR B)) | 4 (2 AND, 2 OR) | 3 |
 
-Beide versies geven bij alle 8 rijen de goede uitgang (Python-controle). Conclusie: versie 2 heeft een poort minder en dezelfde diepte, dus hier is versie 2 beter. Een sterke leerling noemt dat het bij meer ingangen anders kan zijn en dat hij de gelijkheid van de twee formules zelf heeft aangetoond (de tabellen gelijk, of met de regels van K1.2).
+Beide versies geven bij alle 8 rijen de goede uitgang (Python-controle). Conclusie: versie 2 heeft een poort minder en dezelfde diepte, dus hier is versie 2 beter. Een sterke leerling noemt dat het bij meer ingangen anders kan zijn en dat hij de gelijkheid van de twee formules zelf heeft aangetoond (de tabellen gelijk, of met de regels van K1.2). Beide versies komen in de les voorbij; een leerling die A1 kiest, maakt dus een eigen versie 2. Bijvoorbeeld (A AND B) OR (C AND (A XOR B)): 4 poorten, diepte 3.
 
 ### A2: gelijk (havo en vwo)
 
@@ -138,15 +138,13 @@ Versie 1 rekent met verdubbelen: 2m, 4m, 8m, 16m, min m is 15m, dan twee keer ve
 
 ## Een sterke en een zwakke verantwoording
 
-Voor A1.
-
-**Zwak (niveau 1 op onderdeel 5 en 6):** "Mijn schakeling werkt voor alle rijen. Ik heb twee versies gemaakt en versie 2 is beter. Hij heeft minder poorten. Dit past bij een telefoon."
+**Zwak, bij A1 (niveau 1 op onderdeel 5 en 6):** "Mijn schakeling werkt voor alle rijen. Ik heb twee versies gemaakt en versie 2 is beter. Hij heeft minder poorten. Dit past bij een telefoon."
 
 Wat ontbreekt: hoeveel poorten, wat "beter" is, welke grens van de telefoon, en wat versie 1 deed. Geen getallen, geen reden.
 
-**Sterk (niveau 3):** "Regel 1: de uitgang is 1 als minstens twee ingangen 1 zijn; ik testte alle 8 rijen, vooraf uitgerekend, en de Python-controle gaf 0 fouten. Regel 2 en 3: versie 1 heeft drie AND-poorten en twee OR-poorten, vijf poorten, diepte 3; versie 2 heeft (A AND B) OR (C AND (A OR B)), vier poorten, diepte 3. Regel 4: ik kies versie 2, omdat de diepte gelijk is en er een poort minder is. Regel 5: in een horloge telt energie het zwaarst (feitenkaart: minder dan 1 W). Elke poort schakelt en kost energie; dus minder poorten past beter. Regel 7 (vwo): in een server zou ik bij gelijke poorten kiezen op diepte, want een kortere diepte geeft een snellere schakeling."
+**Sterk, bij B3 voor vwo (niveau 3):** "Regel 1 en 6: het programma rekent minuten en seconden om naar seconden. Ik testte 1 min 0 s, 0 min 59 s, 2 min 5 s, 3 min 30 s en 0 min 0 s, vooraf uitgerekend; beide versies gaven 60, 59, 125, 210 en 0. Regel 2 en 3: versie 1 verdubbelt steeds, met 17 instructies en 5 cellen; versie 2 gebruikt mijn eigen instructie `MAAL`, met 6 instructies en 4 cellen. Regel 4 en 5: voor een telefoon telt energie het zwaarst. Ik kies versie 2, want zolang `MAAL` minder dan 12 slagen kost, heeft die minder slagen nodig en dus minder energie. Regel 7: voor een microcontroller telt de prijs het zwaarst. Daar kies ik versie 1, want een vermenigvuldiger maakt de chip groter en duurder."
 
-Waarom sterk: getallen (5, 4, diepte 3), een keuze (versie 2), een reden gekoppeld aan een grens (energie van een horloge), en een situatie waar het anders uitvalt.
+Waarom sterk: getallen (17 en 6 instructies, 5 en 4 cellen), een keuze (versie 2), een reden gekoppeld aan een grens (energie van een telefoon), en een apparaat waar de keuze andersom uitvalt.
 
 ## Het gesprek
 
@@ -157,8 +155,8 @@ Per leerling 5 minuten (mijlpaal 4), aan mijn bureau of bij het scherm. Ik wijs 
 De regels staan op het werkblad en gelden voor de hele opdracht.
 
 - Hulp vragen om iets te begrijpen mag altijd.
-- Of AI-hulp is toegestaan, bepaalt de docent; wat een leerling van een AI-hulp overneemt, staat in het logboek met de vraag erbij.
-- Het gesprek is de controle: wie een poort of instructie niet kan uitleggen, krijgt voor onderdeel 7 niveau 0, en bij twijfel kijk ik opnieuw naar onderdeel 4.
+- Of AI-hulp om iets te begrijpen is toegestaan, bepaalt de docent. Code, schema's en tekst van iemand anders of van een AI-hulp neemt een leerling niet over. Een gevonden stukje van hoogstens vijf regels mag, met de bron in het logboek.
+- Het gesprek is de controle: wie geen van beide aangewezen poorten of instructies kan uitleggen, krijgt voor onderdeel 7 niveau 0, en bij twijfel kijk ik opnieuw naar onderdeel 4.
 - Signalen voor een gesprek met de leerling: een verantwoording waarin de getallen niet kloppen met het ontwerp; een ontwerp dat te mooi is voor het logboek; een tweede versie die zo uit een voorbeeld lijkt te komen (bijvoorbeeld de voorbeelden in dit bestand).
 
 ## Antwoorden op opdracht 1, de controlevragen en het exit-ticket

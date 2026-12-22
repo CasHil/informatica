@@ -140,7 +140,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 2. Hoe: alleen, op papier; de eerste twee minuten zonder hulp.
 3. Hoe lang: zeven minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
-5. Het werk: jij kijkt mee. Opdracht 4 en verder is huiswerk.
+5. Het werk: jij kijkt mee. Huiswerk is voor de basisroute 2b, 3c en 4a, voor de verdiepingsroute 4, 5 en 6.
 6. Klaar: opdracht 7.
 
 Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.

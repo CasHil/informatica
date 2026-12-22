@@ -159,9 +159,9 @@ const standen = [
     tests: [{ t: 'Sam, Daan, Yara voldoende', s: 'goed' }, { t: 'Yara 5.5 voldoende', s: 'goed' }, { t: 'Noor 5.0 onvoldoende', s: 'goed' }] },
   { code: '«class Leerling:»\n«    def __init__(self, naam, cijfers):»\n«        self.naam = naam»\n«        self.cijfers = cijfers»\n\ndef is_voldoende(leerling):\n    g = gemiddelde(leerling["cijfers"])\n    return g >= 5.5',
     tests: [{ t: 'Sam, Daan, Yara voldoende', s: 'goed' }, { t: 'Yara 5.5 voldoende', s: 'goed' }, { t: 'Noor 5.0 onvoldoende', s: 'goed' }] },
-  { code: 'class Leerling:\n    def __init__(self, naam, cijfers):\n        self.naam = naam\n        self.cijfers = cijfers\n\n    «def is_voldoende(self):»\n«        g = gemiddelde(cijfers)»\n«        return g >= 5.5»',
+  { code: 'class Leerling:\n    def __init__(self, naam, cijfers):\n        self.naam = naam\n        self.cijfers = cijfers\n\n    «def is_voldoende(self):»\n«        g = gemiddelde(cijfers)»\n«        return g >= 5.5»\n\ndef is_voldoende(leerling):\n    l = Leerling(leerling["naam"], leerling["cijfers"])\n    return l.is_voldoende()',
     tests: [{ t: 'Sam, Daan, Yara voldoende', s: 'fout', kreeg: 'NameError' }, { t: 'Yara 5.5 voldoende', s: 'fout', kreeg: 'NameError' }, { t: 'Noor 5.0 onvoldoende', s: 'fout', kreeg: 'NameError' }] },
-  { code: 'class Leerling:\n    def __init__(self, naam, cijfers):\n        self.naam = naam\n        self.cijfers = cijfers\n\n    def is_voldoende(self):\n        g = gemiddelde(«self.»cijfers)\n        return g >= 5.5',
+  { code: 'class Leerling:\n    def __init__(self, naam, cijfers):\n        self.naam = naam\n        self.cijfers = cijfers\n\n    def is_voldoende(self):\n        g = gemiddelde(«self.»cijfers)\n        return g >= 5.5\n\ndef is_voldoende(leerling):\n    l = Leerling(leerling["naam"], leerling["cijfers"])\n    return l.is_voldoende()',
     tests: [{ t: 'Sam, Daan, Yara voldoende', s: 'goed' }, { t: 'Yara 5.5 voldoende', s: 'goed' }, { t: 'Noor 5.0 onvoldoende', s: 'goed' }] },
 ]
 </script>
@@ -172,9 +172,9 @@ const standen = [
 VOORDOEN (0:13 tot 0:18). Bij elke stand hoort één klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de laatste groene stand. Het vangnet blijft gelijk; de code verandert. De klas let op de kleur van het vangnet; een leerling verklaart de rode stand. Ik doe de objectgeoriënteerde route voor; de functionele route hebben jullie in J1.7 gezien (lus naar filter).
 Stand 0: "Dit is de oude functie. Ze krijgt een dictionary en kijkt naar leerling['cijfers']. Het vangnet is groen. Dat is mijn startpunt."
 Klik 1: "Stap 1: de gegevens krijgen een klasse. Alleen __init__: een Leerling heeft een naam en cijfers. De oude functie staat er nog naast. Het vangnet blijft groen: het gedrag is niet veranderd. Dit is de kleinste stap die ik kan zetten."
-Vóór klik 2 zeg ik: "Stap 2: de functie wordt een methode. Wat zet ik tussen de haakjes? self. En in plaats van leerling['cijfers']?" De klas antwoordt. Ik typ gemiddelde(cijfers), zonder self. Dan klik ik.
+Vóór klik 2 zeg ik: "Stap 2: de functie wordt een methode. Wat zet ik tussen de haakjes? self. En in plaats van leerling['cijfers']?" De klas antwoordt. Ik typ gemiddelde(cijfers), zonder self. "De oude functie roept nu de methode aan. Zo blijft de rest van het programma werken." Dan klik ik.
 Klik 2: "Rood, alles. NameError: cijfers bestaat hier niet. Ik ben self vergeten. Mijn vangnet zegt het meteen. Het zoekgebied is één regel."
-Klik 3: "self.cijfers. Groen. Nu heb ik één stuk omgezet. Het gedrag is gelijk. Zo ga ik verder: gemiddelde als methode, dan namen_voldoende in een klasse Klas."
+Klik 3: "self.cijfers. Groen. Nu heb ik één stuk omgezet. Het gedrag is gelijk. Zo ga ik verder: gemiddelde als methode, dan namen_voldoende in een klasse Klas. Roept niets de oude functie nog aan, dan haal ik haar weg."
 Ik behandel niet: @property, __str__ en overerving.
 -->
 

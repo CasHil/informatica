@@ -57,7 +57,7 @@ De rode draad: elke keuze voor een chip kost iets anders. Daar beginnen we vanda
 Een kern is een processor op de chip. Kies kernen en kloksnelheid. Het apparaat bepaalt hoeveel vermogen de chip mag gebruiken.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Ik lees de regels hardop voor. "Een kern is een processor op de chip. Een chip met vier kernen kan vier dingen tegelijk doen. De kloksnelheid is hoeveel instructies per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Jij kiest hoeveel kernen en hoe snel. Maar elke chip wordt warm, en een horloge kan veel minder warmte kwijt dan een server. Het apparaat zegt hoeveel vermogen de chip mag gebruiken."
+ONTDEKKEN (0:03 tot 0:04). Ik lees de regels hardop voor. "Een kern is een processor op de chip. Een chip met vier kernen kan vier dingen tegelijk doen. De kloksnelheid is hoeveel slagen per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Een instructie kost één of meer slagen. Jij kiest hoeveel kernen en hoe snel. Maar elke chip wordt warm, en een horloge kan veel minder warmte kwijt dan een server. Het apparaat zegt hoeveel vermogen de chip mag gebruiken."
 Op het werkblad (opdracht 1) staat een tabel voor drie rondes. Iedereen schrijft zijn eigen keuze eerst op.
 -->
 

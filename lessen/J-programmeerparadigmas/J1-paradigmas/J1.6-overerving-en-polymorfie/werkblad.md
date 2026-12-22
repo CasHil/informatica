@@ -151,6 +151,8 @@ print(noor.opnemen(100))
 
 Wat print dit programma? En waarom geeft Python geen foutmelding?
 
+> **Zo roep je de bovenklasse aan.** Een eigen `__init__` vervangt die van `Rekening`. Zet daarom als eerste regel `super().__init__(eigenaar, saldo)`: dan vult `Rekening` de eigenaar en het saldo in.
+
 **c.** (verdieping) Een klasgenoot wil een spaarrekening met een eigen rente.
 
 ```python
@@ -185,9 +187,7 @@ for bedrag in [60, 150]:
 
 De `Spaarrekening` uit opdracht 2 houdt zijn eigen `opnemen` en krijgt er een `rente` in procenten bij. De methode `rente_bijschrijven` telt `saldo * rente // 100` bij het saldo op.
 
-> **Zo roep je de bovenklasse aan.** Een eigen `__init__` vervangt die van `Rekening`. Zet daarom als eerste regel `super().__init__(eigenaar, saldo)`: dan vult `Rekening` de eigenaar en het saldo in.
-
-**a.** Schrijf de nieuwe `__init__` (met drie parameters na `self`) en de methode `rente_bijschrijven`.
+**a.** Schrijf de nieuwe `__init__` (met drie parameters na `self`; zie het kader bij opdracht 3c) en de methode `rente_bijschrijven`.
 
 **b.** Wat print dit programma?
 

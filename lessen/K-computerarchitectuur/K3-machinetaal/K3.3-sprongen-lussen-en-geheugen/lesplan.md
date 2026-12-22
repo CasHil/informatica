@@ -160,7 +160,7 @@ Wie bij controle 5 of 6 onder de 80% zat, doet eerst met jou opdracht 3, met all
 3. Een programma vult cel 0 tot en met 8 en bevat `BEWAAR 3`. Wat kan er misgaan? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1: cel 9 … %, cel 4 of 10 … %. Vraag 2: goed … %, "SPRING0 herhaalt" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin K4.3 dan met één minuut slide 10 van deze les.
+Na de les: vraag 1: cel 9 … %, cel 5 of 10 … %. Vraag 2: goed … %, "SPRING0 herhaalt" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin K4.3 dan met één minuut slide 10 van deze les.
 
 **Slide 19, 1 minuut.** Vooruitblik: een lus van negen instructies voerde er 19 uit. Elke instructie kost drie stappen (ophalen, decoderen, uitvoeren). Hoeveel stappen is dat? Daarmee begint K4.3 (antwoord 57).
 

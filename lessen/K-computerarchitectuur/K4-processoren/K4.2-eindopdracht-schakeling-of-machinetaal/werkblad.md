@@ -44,12 +44,13 @@ Wat je inlevert bij kant A:
 2. de formule van versie 1 en van versie 2;
 3. het schema van versie 1 (op papier of in de simulator van je school);
 4. een Python-controle die voor elke rij nagaat of de schakeling klopt (sjabloon hieronder);
-5. een tabel met het aantal poorten en de diepte van elke versie;
-6. de verantwoording.
+5. een uitleg van één test: één combinatie van ingangen, gevolgd met de waarde op elke draad;
+6. een tabel met het aantal poorten en de diepte van elke versie;
+7. de verantwoording.
 
-**Twee versies.** Versie 1 is je eerste ontwerp. Versie 2 is een andere schakeling met dezelfde tabel, bijvoorbeeld vereenvoudigd met de regels voor formules vereenvoudigen, of met een XOR-poort in plaats van losse poorten. Tel poorten en diepte van beide. **Vwo-uitbreiding:** bij A2 en A3 bouw je een derde versie zonder XOR-poort (alleen AND, OR, NOT) en vergelijk je de drie.
+**Twee versies.** Versie 1 is je eerste ontwerp. Versie 2 is een andere schakeling met dezelfde tabel, bijvoorbeeld vereenvoudigd met de regels voor formules vereenvoudigen, of met een XOR-poort in plaats van losse poorten. Tel poorten en diepte van beide. Kies je A1? In de les zie je daar al twee versies van. Jouw versie 2 is dan een andere, bijvoorbeeld met een XOR-poort. **Vwo-uitbreiding:** bij A2 en A3 bouw je een derde versie zonder XOR-poort (alleen AND, OR, NOT) en vergelijk je de drie.
 
-**Python-sjabloon voor de controle (kant A).** Zet de tabel erin zoals jij hem vooraf hebt gemaakt (niet uit je schakeling gehaald), schrijf per versie een functie en laat hem alle rijen nalopen.
+**Python-sjabloon voor de controle (kant A).** Zet de tabel erin zoals jij hem vooraf hebt gemaakt (niet uit je schakeling gehaald), schrijf per versie een functie en laat hem alle rijen nalopen. Het voorbeeld is (A AND B) OR NOT C; vervang het door jouw schakeling.
 
 ```python
 def AND(a, b):
@@ -65,12 +66,12 @@ def XOR(a, b):
     return 1 if a != b else 0
 
 tabel = {                       # jouw tabel, uit je hoofd, niet uit je schakeling
-    (0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 1,
-    (1, 0, 0): 0, (1, 0, 1): 1, (1, 1, 0): 1, (1, 1, 1): 1,
+    (0, 0, 0): 1, (0, 0, 1): 0, (0, 1, 0): 1, (0, 1, 1): 0,
+    (1, 0, 0): 1, (1, 0, 1): 0, (1, 1, 0): 1, (1, 1, 1): 1,
 }
 
 def versie1(a, b, c):           # jouw schakeling, poort voor poort
-    return OR(OR(AND(a, b), AND(b, c)), AND(a, c))
+    return OR(AND(a, b), NOT(c))
 
 for naam, schakeling in [("versie 1", versie1)]:
     fouten = 0
@@ -86,7 +87,7 @@ Bij A2 en A3 heeft de tabel vier ingangen per rij, en bij A3 drie uitgangen: zet
 
 ### Kant B: een machinetaalprogramma
 
-Je docent geeft je `machine.py`: de oefenmachine met 32 cellen. Zet je programma in cel 0 tot en met 19 en je gegevens in cel 20 en verder. Je programma toont de uitkomst met `TOON` en eindigt met `STOP`. Elke instructie kost één slag van de klok.
+Je docent geeft je `machine.py`: de oefenmachine met 32 cellen. Zet je programma in cel 0 tot en met 19 en je gegevens in cel 20 en verder. Je programma toont de uitkomst met `TOON` (niet bij B2) en eindigt met `STOP`. Elke instructie kost één slag van de klok.
 
 | code | opdracht | gegevens en uitkomst |
 | --- | --- | --- |
@@ -103,9 +104,9 @@ Wat je inlevert bij kant B:
 5. een tabel met het aantal instructies en het aantal cellen van elke versie;
 6. de verantwoording.
 
-**Twee versies.** Versie 1 is je eerste programma. Versie 2 doet hetzelfde op een andere manier, bijvoorbeeld korter met een tijdelijke cel, of zonder tijdelijke cel. Tel instructies en cellen. **Vwo-uitbreiding:** voeg een eigen instructie toe aan `machine.py` (via `EXTRA`, zie het bestand), schrijf een derde versie met die instructie en vergelijk de klokslagen (zeg zelf hoeveel slagen jouw nieuwe instructie kost, en leg uit waarom). Bij B3 is versie 2 altijd de versie met een nieuwe instructie (bijvoorbeeld `MAAL n`: A wordt A × cel n, met opcode 10).
+**Twee versies.** Versie 1 is je eerste programma. Versie 2 doet hetzelfde op een andere manier, bijvoorbeeld korter met een tijdelijke cel, of zonder tijdelijke cel. Tel instructies en cellen. **Vwo-uitbreiding:** voeg een eigen instructie toe aan `machine.py` (via `EXTRA`, zie het bestand), schrijf een derde versie met die instructie en vergelijk de klokslagen (zeg zelf hoeveel slagen jouw nieuwe instructie kost, en leg uit waarom). Bij B3 is versie 2 de versie met een nieuwe instructie (bijvoorbeeld `MAAL n`: A wordt A × cel n, met opcode 10). Die telt meteen als vwo-uitbreiding: je hoeft dan geen derde versie te maken.
 
-**Python-sjabloon voor de tests (kant B).**
+**Python-sjabloon voor de tests (kant B).** Het voorbeeld rekent 3 × x + 2 uit, met x in cel 20 en de 2 in cel 21; vervang het door jouw programma.
 
 ```python
 from machine import draai
@@ -114,29 +115,24 @@ programma = """
 LAAD 20
 TEL 20
 TEL 20
-TEL 20
 TEL 21
-TEL 21
-TEL 21
-TEL 22
-TEL 22
-BEWAAR 23
-TOON 23
+BEWAAR 22
+TOON 22
 STOP
 """
 
 # (cellen vooraf, wat je verwacht op het scherm): reken de verwachting zelf uit, vooraf
 tests = [
-    ({20: 1, 21: 1, 22: 1}, 9),
-    ({20: 0, 21: 0, 22: 0}, 0),
-    ({20: 2, 21: 3, 22: 4}, 25),
+    ({20: 0, 21: 2}, 2),
+    ({20: 1, 21: 2}, 5),
+    ({20: 5, 21: 2}, 17),
 ]
 for begin, verwacht in tests:
     m = draai(programma, begin)
     print("OK" if m.uitvoer == [verwacht] else "FOUT", begin, "verwacht", verwacht)
 ```
 
-Bij B2 en B3 toon je niets maar kijk je in `m.cellen[20:25]`: vervang de controle door `m.cellen[20:25] == [5, 4, 3, 2, 1]`.
+Bij B2 toon je niets, maar kijk je in de cellen: vervang `m.uitvoer == [verwacht]` door `m.cellen[20:25] == verwacht` en schrijf de verwachting als lijst, zoals `[5, 4, 3, 2, 1]`.
 
 ## Het planblad (mijlpaal 1)
 
@@ -180,7 +176,7 @@ Zwakke argumenten ("het is mooier", "het was makkelijker") noem je niet als rede
 - [ ] Alle rijen van de tabel (schakeling) of minstens vier testwaarden met een randgeval (programma), met de uitkomsten erbij.
 - [ ] Twee versies, met getallen (poorten en diepte, of instructies en cellen) naast elkaar.
 - [ ] Een uitleg van één test: de waarde per draad, of een spoortabel.
-- [ ] Vwo: de uitbreiding (derde versie).
+- [ ] Vwo: de uitbreiding (derde versie; bij B3 is dat versie 2).
 - [ ] De verantwoording heeft regel 1 tot en met 6 (vwo ook 7).
 - [ ] Mijn logboek is ingevuld.
 - [ ] Ik kan elke poort of elke instructie van mijn ontwerp uitleggen.

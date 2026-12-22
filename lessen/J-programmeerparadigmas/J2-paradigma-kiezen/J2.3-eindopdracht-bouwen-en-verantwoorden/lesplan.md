@@ -101,7 +101,7 @@ Punten per onderdeel zijn het aantal punten maal het niveau, gedeeld door 3. Het
 | 1 | "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwezigheid bij." |
 | 2 | "Blijft er iets bestaan dat verandert? Ja: elk lid heeft een aanwezigheid die groeit. Een reeks bewerkingen? Niet vooral. Een vaste volgorde? Nee." |
 | 3 | "Dus objectgeoriënteerd, omdat elk lid een toestand heeft." |
-| 4 | "Wat kost het? Meer regels vooraf. Alternatief: een lijst van dictionaries, maar dan staan de regels verspreid. Zonder nadeel haal ik hoogstens niveau 1." |
+| 4 | "Wat kost het? Meer regels vooraf. Alternatief: imperatief, met een lijst van dictionaries, maar dan staan de regels verspreid. Zonder nadeel haal ik hoogstens niveau 1." |
 | 5 | "Ik heb drie uur. Uur 1 de kern met tests, uur 2 de tweede versie, uur 3 de verantwoording en de controle. De kern laat ik zien bij mijlpaal 2." |
 
 Werk het sportclubprobleem niet verder uit: de klas heeft een eigen probleem.

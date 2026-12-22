@@ -116,7 +116,7 @@ Er is geen vijfde bit: de overdracht uit kolom 4 is 0.
 
 **b.** (T2) 0111 + 0001 = 1000. Kolom 1 (1 + 1) geeft een overdracht aan kolom 2, kolom 2 (1 + 0 + 1) aan kolom 3, kolom 3 (1 + 0 + 1) aan kolom 4. Kolom 4 wacht dus op kolom 3, die wacht op kolom 2, die wacht op kolom 1.
 
-**c.** (T2) 1111 + 0001 (of 0001 + 1111). Elke kolom geeft een overdracht door, ook uit kolom 4.
+**c.** (T2) Bijvoorbeeld 1111 + 0001. Er zijn meer goede antwoorden, zoals 1011 + 0101: goed is elk paar waarbij alle vier de kolommen een overdracht naar links geven, ook kolom 4.
 
 **d.** (I) De laatste kolom heeft pas de goede uitkomst als de overdracht door alle kolommen is gelopen, en hoe meer bits, hoe langer dat duurt. Echte rekeneenheden hebben daar slimmere schakelingen voor; die komen in deze les niet aan bod.
 

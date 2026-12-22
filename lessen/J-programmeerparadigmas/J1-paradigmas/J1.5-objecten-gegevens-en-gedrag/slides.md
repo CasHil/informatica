@@ -45,7 +45,7 @@ Eén kaart is een rekening. Wat gaat er mis?
 <!--
 ONTDEKKEN (0:04 tot 0:08). Drie leerlingen staan voor de klas, elk met een kaart: Sam saldo 100, Noor saldo 20, Daan saldo 0. Ik ben het programma.
 Ronde 1, wat we al kennen (een dictionary met sleutels): ik pak de kaart van Noor, kras haar saldo door en schrijf -30. De klas reageert. Ik vraag: "Kan dat bij een echte bank? Wat voor fouten kunnen er gebeuren als iedereen op elke kaart mag schrijven?"
-Ronde 2, de nieuwe regel: ik mag niet op een kaart schrijven. Ik mag alleen een bericht roepen en de eigenaar beslist. "Noor, stort 30." Noor schrijft zelf 50 op haar kaart. "Noor, neem 80 op." Noor kijkt op haar eigen kaart en zegt: dat gaat niet. "Noor, neem 15 op." Noor schrijft 35.
+Ik streep -30 door en zet het saldo van Noor weer op 20. Ronde 2, de nieuwe regel: ik mag niet op een kaart schrijven. Ik mag alleen een bericht roepen en de eigenaar beslist. "Noor, stort 30." Noor schrijft zelf 50 op haar kaart. "Noor, neem 80 op." Noor kijkt op haar eigen kaart en zegt: dat gaat niet. "Noor, neem 15 op." Noor schrijft 35.
 In tweetallen vullen de leerlingen op het werkblad de opdracht Ontdekken in (a en b). Ik zeg nog niet het woord object of methode. Vragen die helpen: "Wie weet het saldo van Noor?" "Wie beslist of het mag?"
 Vwo-leerlingen kennen klassen uit D1.26. Ik laat hen een kaart spelen en verklap niets.
 -->
