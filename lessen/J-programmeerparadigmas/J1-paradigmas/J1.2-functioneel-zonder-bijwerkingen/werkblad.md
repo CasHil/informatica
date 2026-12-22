@@ -20,7 +20,7 @@ print(namen)
 
 **a.** Schrijf op wat het programma print.
 
-**b.** Teken het geheugen tijdens de aanroep: de rij vakjes en welke namen eraan hangen (`namen`, `lijst`, `naam`, `aantal`). Een naam is een kaartje aan een rij vakjes, en twee namen kunnen aan dezelfde rij hangen. Controleer je antwoord bij a.
+**b.** Teken het geheugen vlak vóór `return`: de rij vakjes en de namen die dan bestaan. Welke van de namen `namen`, `lijst`, `naam` en `aantal` hangen aan de rij, en welke bestaat nog niet? Een naam is een kaartje aan een rij vakjes, en twee namen kunnen aan dezelfde rij hangen. Controleer je antwoord bij a.
 
 **c.** Welke bijwerking heeft `voeg_toe`?
 

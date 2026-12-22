@@ -63,7 +63,7 @@ Yara krijgt later 1 miljoen scores.
 
 ## Casus 2: Sam (10 minuten)
 
-Sam rijdt als fietskoerier en wil iedere ochtend het beste antwoord op één vraag, met zekerheid.
+Sam rijdt als fietskoerier en wil iedere ochtend het beste antwoord op één vraag, met zekerheid. Sam wil daarvoor alle mogelijkheden proberen.
 
 - **Spoor A:** de kortste ronde langs **20 adressen**.
 - **Spoor B:** de beste lading, met zoveel mogelijk punten, uit **50 pakketten**.

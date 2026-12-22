@@ -339,7 +339,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1. De hulp
 1a (ik doe): neem(map(maal(3), telwerk()), 4). Ik zeg: "telwerk geeft 1, 2, 3, 4. maal(3) is een machine die met 3 vermenigvuldigt: 3, 6, 9, 12."
 1b (wij doen): neem(filter(groter_dan(5), telwerk()), 2). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop." [6, 7]
 1c (jij doet): de regel op de slide, alleen. Eerst filter (deelbaar door 3: 3, 6, 9), dan kwadraat (9, 36, 81). Na ongeveer anderhalve minuut: de lijst op het wisbordje, tegelijk omhoog. Daarna klik ik: het antwoord.
-Goed antwoord [9, 36, 81]. Wie [3, 6, 9] schrijft, vergeet kwadraat. Wie [1, 4, 9] schrijft, past kwadraat toe vóór filter (volgorde: de binnenste keten werkt eerst). Wie [9, 36, 81, 144] schrijft, geeft vier getallen.
+Goed antwoord [9, 36, 81]. Wie [3, 6, 9] schrijft, vergeet kwadraat. Wie [1, 4, 9] schrijft, vergeet het filter. Wie [9, 36, 81, 144] schrijft, geeft vier getallen.
 Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, stap voor stap van binnen naar buiten, en kort ik het zelfstandig werken met drie minuten in.
 -->
 

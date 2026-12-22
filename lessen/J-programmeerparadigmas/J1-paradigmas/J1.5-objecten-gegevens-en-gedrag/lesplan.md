@@ -114,7 +114,7 @@ Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en la
 
 **Slide 14, 5 minuten.** Werkblad opdracht 1, de klasse `Boek`.
 
-- Jij doet 1a en 1b, 1 minuut, op het wisbordje: voorspel wat `noor.opnemen(10)` en het saldo geven, en pas één getal aan zodat de opname mislukt. Goed: `True` en 15; een bedrag boven 25, dan `False` en 25.
+- Jij doet 1a en 1b, 1 minuut, op het wisbordje: voorspel wat `noor.opnemen(10)` en het saldo geven, en pas één getal aan zodat de opname mislukt. Goed: `True` en 15; bijvoorbeeld een opname boven 25, dan `False` en 25.
 - Ik doe 1c: "De titel komt van buiten, dus `self.titel = titel`. Een nieuw boek is niet uitgeleend: `self.uitgeleend = False`."
 - Wij doen 1d in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - Jij doet 1e: voorspel op het wisbordje wat `print(b.uitlenen(), b.uitlenen())` geeft.
