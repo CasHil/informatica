@@ -15,7 +15,7 @@ const regels = [
   'De keuze voor extra controle is gemaakt door een medewerker, met een score van het systeem als hulp.',
   'Bij uw aanvraag telden mee: 2 verhuizingen in twee jaar, een wisselend inkomen en de wijk Zuid.',
   'Verhuizingen: 20 punten, inkomen: 20, wijk: 25. Samen 65. Vanaf 50 punten controleren wij.',
-  'U kunt nu uitleg en inzage vragen. Bent u het straks niet eens met het besluit op uw aanvraag? Maak dan binnen zes weken bezwaar.',
+  'U kunt nu uitleg en inzage vragen. Na het besluit op uw aanvraag kunt u binnen zes weken bezwaar maken.',
 ]
 </script>
 
@@ -41,8 +41,8 @@ const regels = [
 .br-vraag.is-ja { color: var(--c-forest); border: 2px solid var(--c-forest); }
 .br-vraag.is-nu { background: var(--c-forest); color: var(--c-cream); }
 .br-vink { display: inline-block; width: 28px; }
-.br-brief { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; }
-.br-r { font-size: 20px; line-height: 1.3; margin: 0 0 10px; }
+.br-brief { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 20px 4px; }
+.br-r { font-size: 20px; line-height: 1.3; margin: 0 0 8px; }
 .br-nieuw { border-left: 5px solid var(--c-forest); padding-left: 10px; animation: br-in 0.3s ease both; }
 @keyframes br-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .br-nieuw { animation: none; } }
