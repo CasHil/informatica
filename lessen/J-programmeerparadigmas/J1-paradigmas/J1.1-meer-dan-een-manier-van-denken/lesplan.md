@@ -113,7 +113,7 @@ Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beu
 | 5 | 15 | Het grootste cijfer van `[7, 5, 8]` op twee manieren | Een lus en `max(cijfers)` | 3 | Schrijf de lus samen op het bord, zin voor zin zoals op slide 9 |
 
 - Moment 1, D (6): telt elke ronde, ook als `laagste` gelijk blijft. C (4): telt rondes in plaats van veranderingen. A (1): mist 9 of 6.
-- Moment 2, A of C: een regel die een vakje een waarde geeft is een stap, dus hoe. B: `for` is een stap in een lus.
+- Moment 2, A of C: hier bedenk jij zelf een stap (een teller klaarzetten of ophogen), dus hoe. Let niet op het `=`-teken: `rij = sorted(prijzen)` heeft dat ook en is toch wat. B: `for` is een stap in een lus.
 - Moment 3, Ja: de leerling verwart een programmeertaal met een manier van denken.
 - Moment 4: wie `grootste = max(cijfers)` als H ziet, kijkt naar de `=`. Vraag: "Wie bedenkt hoe je het grootste vindt?"
 - Moment 5: wie `grootste = 0` als begin neemt, klopt hier, maar de vaste aanpak uit D1.14 is `cijfers[0]`.

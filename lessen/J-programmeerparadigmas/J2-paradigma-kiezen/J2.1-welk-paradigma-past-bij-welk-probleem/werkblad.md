@@ -13,7 +13,7 @@ Naam: ............................................  Klas: ..............
 > | --- | --- |
 > | **Probleem** | Het programma moet ... |
 > | **Ik kies** | ... , omdat ... |
-> | **Het helpt bij** | begrijpelijk, wijzigbaar of testbaar: ... |
+> | **Het helpt bij** | twee van begrijpelijk, wijzigbaar en testbaar: ... |
 > | **Het kost** | ... |
 > | **Ook mogelijk** | ... , maar ... |
 >

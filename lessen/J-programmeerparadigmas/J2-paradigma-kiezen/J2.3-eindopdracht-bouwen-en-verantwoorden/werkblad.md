@@ -160,17 +160,17 @@ Gebruik geen zwakke argumenten als reden, zoals "het is nieuwer", "ik ken alleen
 
 Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en met 3; niveau 2 wordt van iedereen verwacht.
 
-| # | Onderdeel | Punten |
-| --- | --- | --- |
-| 1 | Probleem en keuze | 15 |
-| 2 | De afweging in je verantwoording | 20 |
-| 3 | Het programma werkt | 20 |
-| 4 | Het paradigma echt gebruikt | 15 |
-| 5 | Tests | 10 |
-| 6 | Vergelijking met de tweede versie | 10 |
-| 7 | Uitleg van je werk in een gesprek | 10 |
+| # | Onderdeel | Punten | Niveau 2 |
+| --- | --- | --- | --- |
+| 1 | Probleem en keuze | 15 | De drie vragen zijn toegepast op jouw probleem en je keuze volgt daaruit |
+| 2 | De afweging in je verantwoording | 20 | Twee criteria met een reden, een echt nadeel en een alternatief |
+| 3 | Het programma werkt | 20 | Alle kerneisen werken in de gewone gevallen en de basiseisen zijn gehaald |
+| 4 | Het paradigma echt gebruikt | 15 | Je wijst het kenmerk van het paradigma in je code aan |
+| 5 | Tests | 10 | Havo zes tests met één randgeval, vwo acht met twee; uitgevoerd, met de uitkomst erbij |
+| 6 | Vergelijking met de tweede versie | 10 | Dezelfde uitkomst en een verschil dat in de code te zien is; vwo ook de wijzigingstest |
+| 7 | Uitleg van je werk in een gesprek | 10 | Je legt in eigen woorden uit wat een regel doet en waarom hij er staat |
 
-Je docent geeft je per onderdeel de eisen van elk niveau. Een verantwoording zonder nadeel of alternatief haalt bij onderdeel 2 hoogstens niveau 1.
+In de tabel staat wat je voor niveau 2 laat zien. Een verantwoording zonder nadeel of alternatief haalt bij onderdeel 2 hoogstens niveau 1.
 
 Cijfer = 1 + 9 × (punten : 100). Hoe zwaar het cijfer meetelt, staat in het PTA van je school.
 

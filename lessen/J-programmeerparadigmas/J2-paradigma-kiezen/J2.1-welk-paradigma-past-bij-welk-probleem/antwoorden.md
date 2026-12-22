@@ -1,6 +1,6 @@
 # Antwoorden J2.1: Welk paradigma past bij welk probleem?
 
-Er staat in deze les geen code. Bij elke opdracht gaat het erom dat de leerling een paradigma kiest, het probleem noemt, een criterium noemt, een nadeel noemt en een alternatief noemt. Er is vaak meer dan één goed antwoord. Beoordeel de redenering, niet het label.
+Er staat in deze les geen code. Bij elke opdracht gaat het erom dat de leerling een paradigma kiest, het probleem noemt, twee criteria noemt, een nadeel noemt en een alternatief noemt. Er is vaak meer dan één goed antwoord. Beoordeel de redenering, niet het label.
 
 ## Ophaalvraag (slide 2)
 
@@ -31,7 +31,7 @@ De antwoorden bij 4 en 5 mogen verschillen. Dat is de les: er is meer dan één 
 | --- | --- |
 | **Probleem** | Het programma neemt honderd getallen per uur, rekent ze om en bepaalt per dag het gemiddelde |
 | **Ik kies** | Functioneel, omdat de gegevens door een reeks bewerkingen gaan (omrekenen, middelen) en er niets onthouden hoeft te worden |
-| **Het helpt bij** | Testbaar: de functie `naar_celsius` kun je met één getal los uitproberen. Ook goed: begrijpelijk, want de bewerkingen staan in de volgorde waarin ze gebeuren |
+| **Het helpt bij** | Testbaar: de functie `naar_celsius` kun je met één getal los uitproberen. En begrijpelijk, want de bewerkingen staan in de volgorde waarin ze gebeuren |
 | **Het kost** | Wie `map` en `filter` niet kent, leest het moeilijker. Ook goed: een nieuwe eis die toestand vraagt (bijvoorbeeld "onthoud de hoogste meting") past er slecht in |
 | **Ook mogelijk** | Imperatief, met een lus die de som bijhoudt, maar dan staan omrekenen en middelen door elkaar |
 
@@ -43,7 +43,7 @@ De antwoorden bij 4 en 5 mogen verschillen. Dat is de les: er is meer dan één 
 | --- | --- |
 | **Probleem** | Het programma controleert of een docent of lokaal op één tijdstip twee keer voorkomt |
 | **Ik kies** | Functioneel, omdat er gegevens door een berekening gaan en er geen toestand verandert. Ook goed: imperatief |
-| **Het helpt bij** | Testbaar: een functie `heeft_dubbel(lessen)` met een lijst erin en ja of nee eruit |
+| **Het helpt bij** | Testbaar: een functie `heeft_dubbel(lessen)` met een lijst erin en ja of nee eruit. En begrijpelijk: de naam van de functie zegt wat ze controleert |
 | **Het kost** | Een nieuwe controle (bijvoorbeeld ook voor klassen) vraagt een nieuwe functie, maar de bestaande veranderen niet. Nadeel: wie geen `filter` kent, vindt het lastig |
 | **Ook mogelijk** | Imperatief, met twee lussen over de lessen, maar dan groeit de lus bij elke nieuwe controle |
 
@@ -53,7 +53,7 @@ De antwoorden bij 4 en 5 mogen verschillen. Dat is de les: er is meer dan één 
 | --- | --- |
 | **Probleem** | Het programma houdt van elke stoel bij of hij vrij, gereserveerd of bezet is, en laat reserveringen verlopen |
 | **Ik kies** | Objectgeoriënteerd, omdat elke stoel een status heeft die verandert en het gedrag (verlopen na tien minuten) bij de stoel hoort |
-| **Het helpt bij** | Wijzigbaar: een nieuw soort stoel (rolstoelplek) is een nieuwe klasse. Ook goed: begrijpelijk |
+| **Het helpt bij** | Wijzigbaar: een nieuw soort stoel (rolstoelplek) is een nieuwe klasse. En begrijpelijk: de regels over verlopen staan bij de stoel |
 | **Het kost** | Meer regels vooraf: een klasse `Stoel`, een klasse `Zaal`. Voor één zaal is een lijst met dictionaries genoeg |
 | **Ook mogelijk** | Imperatief met een lijst van dictionaries, maar de regels over verlopen komen dan in de lus |
 
@@ -76,7 +76,7 @@ De antwoorden bij 4 en 5 mogen verschillen. Dat is de les: er is meer dan één 
 ## Exit-ticket
 
 1. (T1, doel 1) Objectgeoriënteerd, want elke rekening heeft een saldo dat verandert. Ook goed: imperatief, met een lijst van dictionaries en een duidelijke reden. Veelgemaakte fout: functioneel, omdat "er wordt gerekend"; de leerling mist dat elke rekening iets onthoudt.
-2. (T2, doel 2) Twee van begrijpelijk, wijzigbaar en testbaar, en een echt nadeel (meer regels vooraf; je test een klasse in één keer; weinig voordeel bij zestig rekeningen zonder nieuwe soorten). "Het nadeel is er niet" is onvoldoende. Veelgemaakte fout: "snel" als criterium, of twee keer hetzelfde criterium in andere woorden.
+2. (T2, doel 2) Twee van begrijpelijk, wijzigbaar en testbaar, en een echt nadeel (meer regels vooraf; weinig voordeel bij zestig rekeningen zonder nieuwe soorten). "Het nadeel is er niet" is onvoldoende. Veelgemaakte fout: "snel" als criterium, of twee keer hetzelfde criterium in andere woorden.
 3. (I, doel 3) Dat is een zwak argument: snelheid hangt vooral af van het algoritme, en bij een klein probleem merk je geen verschil. Noem eerst wat het probleem nodig heeft. Veelgemaakte fout: "Ja, dat klopt", of "nee, objectgeoriënteerd is sneller"; beide mogen het probleem niet vergeten.
 
 ## Veelgemaakte fouten

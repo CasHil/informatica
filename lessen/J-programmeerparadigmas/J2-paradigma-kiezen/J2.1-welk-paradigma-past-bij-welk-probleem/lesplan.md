@@ -103,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Vijftig vissen groeien, eten en sterven: welk paradigma? | C (objectgeoriënteerd) | 1 | Terug naar slide 7: "Wat blijft bestaan en verandert?" |
 | 2 | 11 | "Een nieuwe eis is één klasse erbij": welk criterium? | A (wijzigbaar) | 2 | Drie zinnen op het bord; de klas noemt het criterium |
 | 3 | 13 | Welk argument is zwak? | D (nieuwer) | 3 | Slide 12 nog eens, met een voorbeeld per argument |
-| 4 | 14 | Sensoren: paradigma, criterium en nadeel | Functioneel, testbaar of begrijpelijk, een echt nadeel | 1 en 2 | Maak opdracht 2 samen, zin voor zin |
+| 4 | 14 | Sensoren: paradigma, twee criteria en nadeel | Functioneel, testbaar en begrijpelijk, een echt nadeel | 1 en 2 | Maak opdracht 2 samen, zin voor zin |
 
 Wat een fout antwoord betekent:
 
@@ -115,8 +115,8 @@ Wat een fout antwoord betekent:
 **Slide 14, 5 minuten: werkblad opdracht 2.**
 
 - De eerste zin doe jij voor: "Gegevens gaan door een reeks bewerkingen en er hoeft niets onthouden te worden."
-- Het criterium vullen de tweetallen samen in. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
-- Het nadeel schrijft iedereen alleen op. Dan gaan paradigma, criterium en nadeel op het wisbordje: dat is moment 4. Tel hoeveel leerlingen een nadeel noemen.
+- De twee criteria vullen de tweetallen samen in. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+- Het nadeel schrijft iedereen alleen op. Dan gaan paradigma, criteria en nadeel op het wisbordje: dat is moment 4. Tel hoeveel leerlingen een nadeel noemen.
 
 Imperatief is ook goed, als de reden klopt.
 

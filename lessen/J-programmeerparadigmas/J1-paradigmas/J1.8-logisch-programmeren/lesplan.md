@@ -17,12 +17,12 @@
 Aan het eind van de les kan de leerling:
 
 1. een vraag met een of twee variabelen aan een lijst feiten **beantwoorden** en alle antwoorden met de hand vinden (toepassen). Je laat het zien door alle antwoorden op te schrijven.
-2. een regel **opstellen** als twee of meer vragen die een variabele delen (grootouder, moeder, dochter), en daarmee iets vinden wat niet in de feiten staat (toepassen). Je laat het zien door de vragen met de gedeelde variabele op te schrijven.
+2. een regel **opstellen** (grootouder, moeder, dochter), het deel na 'als' als vraag met een gedeelde variabele schrijven, en daarmee iets vinden wat niet in de feiten staat (toepassen). Je laat het zien door de vragen met de gedeelde variabele op te schrijven.
 3. **voorspellen** wat `past` en `vraag` teruggeven in een kleine Prolog-achtige motor in Python (toepassen). Je laat het zien door de uitkomst op te schrijven, en in één zin te zeggen wat de programmeur opschrijft en wat de motor doet.
 
 De doelen komen op slide 5, na de ontdekking: de klas bedenkt eerst zelf een regel voor "grootouder".
 
-Vaste woorden: **feit** (`ouder(sam, noor)`), **vraag** (een of meer patronen), **patroon** of **doel** (één lijstje woorden met mogelijk een gat), **variabele** (een woord met een hoofdletter: een gat met in één antwoord overal dezelfde waarde), **antwoord** (een dictionary met de waarden van de variabelen), **regel** (patronen die een variabele delen) en **motor** (`past`, `zoek` en `vraag`).
+Vaste woorden: **feit** (`ouder(sam, noor)`), **vraag** (een of meer patronen), **patroon** of **doel** (één lijstje woorden met mogelijk een gat), **variabele** (een woord met een hoofdletter: een gat met in één antwoord overal dezelfde waarde), **antwoord** (een dictionary met de waarden van de variabelen), **regel** (een conclusie die waar is als de patronen na 'als' kloppen) en **motor** (`past`, `zoek` en `vraag`).
 
 ## Lesverloop in één oogopslag
 
@@ -193,7 +193,7 @@ Na de les: vraag 2 goed … %, `ouder(X, Y), ouder(Z, daan)` … %, anders … %
 | Feit | feit | Iets wat waar is, als een lijst woorden | `ouder(sam, noor)` | `ouder(sam, X)` |
 | Vraag | vraag | Patronen met gaten; de computer zoekt alle antwoorden | `ouder(sam, X)` | Een functie met invoer en uitvoer |
 | Variabele | variabele | Een gat met in één antwoord overal dezelfde waarde | `X` in `ouder(X, mees)` | Een vakje dat van waarde verandert |
-| Regel | regel | Twee of meer patronen die een variabele delen | `ouder(X, Y), ouder(Y, Z)` | Een los feit |
+| Regel | regel | Een conclusie die waar is als alle patronen na 'als' kloppen | X is grootouder van Z als `ouder(X, Y)` en `ouder(Y, Z)` | Alleen de vraag `ouder(X, Y), ouder(Y, Z)`, zonder conclusie |
 
 ## Materiaal
 

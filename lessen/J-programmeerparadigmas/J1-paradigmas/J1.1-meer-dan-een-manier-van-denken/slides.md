@@ -322,7 +322,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe
 
 1. Wat is een paradigma? Eén zin.
 2. Zegt <code>min(getallen)</code> hoe of wat?
-3. Hoeveel getallen staan er in <code>getallen</code>? Op twee manieren.
+3. Tel met code hoeveel getallen er in de lijst <code>getallen</code> staan: één keer met een lus en één keer zonder.
 4. Wat snap je nog niet?
 
 <!--

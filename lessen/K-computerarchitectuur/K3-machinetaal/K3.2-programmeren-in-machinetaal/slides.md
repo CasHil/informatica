@@ -57,7 +57,7 @@ Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. 
 <Speeltuin programma="LAAD 11&#10;BEWAAR 10&#10;LAAD 10&#10;BEWAAR 11&#10;STOP" data="10=7, 11=2" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik typ het programma van een tweetal (meestal het hierboven). Eerst voorspelt de klas: wat staat er in cel 10 en 11 na afloop? De klas let op cel 10 en 11 en op de instructie die de 7 kwijtmaakt. Dan druk ik op Draai.
+ONTDEKKEN (0:07 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Ik typ het programma van een tweetal (meestal het hierboven) en klik op Laad. Eerst voorspelt de klas: wat staat er in cel 10 en 11 na afloop? De klas let op cel 10 en 11 en op de instructie die de 7 kwijtmaakt. Dan druk ik op Draai.
 Uitkomst: 2 en 2. De 7 is weg. Ik vraag: "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" (BEWAAR 10 in stap 2: A bevatte de 2, de 7 stond alleen in cel 10 en werd overschreven).
 Een leerling zegt de fout in eigen woorden. Daarna pas ga ik naar de volgende slide. Wie het al goed had (met een derde cel), laat ik zeggen waarom hij die erbij nam.
 -->
@@ -254,7 +254,7 @@ Goed: 10 (LAAD, drie keer TEL 10, drie keer TEL 11, BEWAAR 12, TOON 12, STOP). W
 
 <!--
 BEGELEIDE INOEFENING, controle (0:32 tot 0:33). Bedien deze slide in het venster dat de klas ziet. Vooraf vraag ik: "Twee kaartjes en drie popcorns: wat zou het scherm zeggen?" (4 × 2 + 3 × 3 = 17). Dan draai ik het programma: 17.
-Wijzig daarna een getal, bijvoorbeeld 10=0, 11=5: 15. Een leerling mag een ander tweetal-programma typen.
+Wijzig daarna een getal, bijvoorbeeld 10=0, 11=5, klik op Laad en dan op Draai: 15. Een leerling mag een ander tweetal-programma typen; klik ook dan eerst op Laad.
 Het programma van een tweetal met een fout uitvoeren leert meer dan altijd het goede voorbeeld. Ik vraag eerst: "Wat verwacht je?"
 -->
 

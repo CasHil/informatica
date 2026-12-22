@@ -312,13 +312,13 @@ Huiswerk: havo 2c, 2d en 3; vwo 2d, 4 en 5.
 # Laat zien wat je meeneemt
 
 1. Wat is het verschil tussen <code>dubbel</code> en <code>dubbel(5)</code>?
-2. Wat geeft <code>list(map(dubbel, [1, 2, 3]))</code>?
+2. Wat geven <code>list(map(dubbel, [1, 2, 3]))</code> en <code>list(filter(even, [1, 2, 3, 4]))</code>?
 3. Schrijf één regel: de voldoendes uit <code>cijfers</code>.
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6]. 3 list(filter(voldoende, cijfers)).
+Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6] en [2, 4]. 3 list(filter(voldoende, cijfers)).
 Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage.
 -->
 
