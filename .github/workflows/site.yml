@@ -51,13 +51,14 @@ jobs:
           (cd slidev-brand/theme && npm ci)
           npm run site
 
-      # Links on every page, and slides that stick out of their box in the decks that changed.
+      # Links between pages, and slides that stick out of their box in the decks that changed.
+      # Links to other sites: links.yml, once a week, so a site that is down doesn't hold up this one.
       - name: Site check
         env:
           CHROMIUM_PATH: /usr/bin/google-chrome
         run: |
           pnpm --dir lint install --frozen-lockfile
-          node lint/site-check.mjs dist/site --decks /dia/ --known scripts/dia-overloop.json --passed dist/dia-ok.json
+          node lint/site-check.mjs dist/site --decks /dia/ --known scripts/dia-overloop.json --passed dist/dia-ok.json --offline
 
       - name: Go live
         if: github.ref == 'refs/heads/main'
