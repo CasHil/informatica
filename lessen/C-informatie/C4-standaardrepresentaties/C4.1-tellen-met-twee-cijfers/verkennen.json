@@ -302,5 +302,37 @@
       }
     ],
     "kern": "Bij decimaal en binair bepaalt de plek wat een cijfer waard is; bij Romeinse getallen heeft elk teken een vaste waarde. Een computer gebruikt een plekstelsel met maar twee cijfers, omdat een schakelaar twee standen heeft en je ermee kunt rekenen."
+  },
+  {
+    "component": "Escaperoom3D",
+    "dia": 18,
+    "slug": "binaire-escaperoom",
+    "titel": "Binaire escaperoom",
+    "begrippen": [
+      {
+        "term": "Bit",
+        "uitleg": "Een 0 of een 1. Een schakelaar die uit staat is een 0, een schakelaar die aan staat is een 1."
+      },
+      {
+        "term": "Waarde van een plek",
+        "uitleg": "Elke plek in een binair getal is twee keer zoveel waard als de plek rechts ervan. De plek helemaal rechts is 1 waard."
+      }
+    ],
+    "intro": "Je zit opgesloten in het computerlokaal. Zoek de aanwijzingen, zet de schakelaars goed en trek aan de hendel.",
+    "opdrachten": [
+      {
+        "vraag": "Ontsnap. Welk lokaal had je, en welke schakelaars stonden aan?",
+        "antwoord": "De waarden van de schakelaars die aan staan zijn samen het lokaalnummer. Bij lokaal 22 staan 16, 4 en 2 aan: `10110`."
+      },
+      {
+        "vraag": "Speel nog een keer met een ander lokaal. Schrijf de bits op **voordat** je een schakelaar aanraakt.",
+        "antwoord": "Begin links en vraag bij elke schakelaar: past zijn waarde in wat er over is? Zo ja, dan gaat hij aan en trek je de waarde af."
+      },
+      {
+        "vraag": "Kan een lokaal met vijf schakelaars nummer 32 hebben?",
+        "antwoord": "Nee. Met alles aan kom je tot 16 + 8 + 4 + 2 + 1 = 31. Voor 32 heb je een zesde schakelaar nodig."
+      }
+    ],
+    "kern": "Vijf schakelaars zijn vijf bits. Elk getal van 0 tot en met 31 heeft precies één stand, en die vind je door van links naar rechts te vragen welke waarde nog past."
   }
 ]
