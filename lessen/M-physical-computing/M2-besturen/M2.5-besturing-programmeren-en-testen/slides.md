@@ -181,7 +181,7 @@ clicks: 4
   { code: 'deur 5 s open', uit: 'alarm', bij: 'gewoon geval: alarm na 3 s' },
   { code: 'precies 3 s open', uit: 'alarm', bij: 'randgeval: alarm op 3,5 s' },
   { code: 'kabel los: sensor 0', uit: 'stil', bij: 'ongeldig: lijkt op een dichte deur' },
-]" :breed="310" />
+]" :breed="360" />
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén idee: elke eis krijgt een gewoon geval, een randgeval en een ongeldig geval (de storing), met de uitkomst die je verwacht vóór je uitvoert. Het zijn dezelfde namen als bij D2.3 (testen): gewoon geval, randgeval, ongeldig.
