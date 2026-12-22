@@ -273,7 +273,7 @@ Heeft minder dan 80% het goed, dan zet ik de drie meldingen naast elkaar op het 
 BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): de klas start bouw.py, in de versie van deze les. `nieuw` gooit de H1.5-database weg.
 Regel 2 (wij doen, 3 minuten): ik typ en zeg hardop mee wat ik typ: CREATE TABLE klassen (klas TEXT NOT NULL PRIMARY KEY, mentor TEXT NOT NULL); En twee INSERTs: 4H Jansen en 4V De Wit. Daarna `tabellen`. Dan opdracht 2c en 2d: de klas voorspelt de melding op een wisbordje, ik typ hem, en de klas past de opdracht van 2c aan zodat hij wel lukt (2e).
-Regel 3 (jij doet, 2 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna drie rijen uit het werkblad (Sam 4H, Noor 4V, Daan 4H). Eén ervan is fout, zodat de klas de weigering leest.
+Regel 3 (jij doet, 2 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna drie rijen uit het werkblad (Sam 4H, Noor 4V, Daan 4H). Alle drie lukken. Daarna proberen ze de twee foute rijen (opdracht 3c en 3d), zodat ze de weigering lezen.
 Regel 4 (1 minuut): zonder `@rijen.sql`. Dat bestand is voor opdracht 5, wanneer alle tabellen er zijn.
 Is minder dan 80% van de leerlingen na 3 minuten bij `leden`? Dan laat ik regel 3 met de klas afmaken en kort ik het zelfstandig werken in.
 -->
@@ -308,7 +308,7 @@ Huiswerk: havo opdracht 5c, 5d en 7, vwo opdracht 5c, 5d, 6c tot en met 6f en 7.
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf deze tabel met regels
+1. Schrijf de tabel `kaartjes` met regels
 2. Vul de tabellen: in welke volgorde?
 3. Wat snap je nog niet helemaal?
 

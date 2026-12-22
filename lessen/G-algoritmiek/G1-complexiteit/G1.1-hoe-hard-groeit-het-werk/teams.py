@@ -17,7 +17,7 @@ def tel_teams(scores, grens):
     return aantal
 
 
-for n in range(12, 22):                    # draai n = 25 NIET: dan loopt het geheugen vol
+for n in range(12, 22):                    # draai n = 30 NIET: dan loopt het geheugen vol
     scores = [3 + (i * 5) % 7 for i in range(n)]
     begin = time.perf_counter()
     gevonden = tel_teams(scores, 25)

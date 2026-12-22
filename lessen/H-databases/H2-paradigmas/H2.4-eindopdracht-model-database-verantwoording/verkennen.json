@@ -23,7 +23,7 @@
       "De verantwoording van één keuze voor het repaircafé, in vier zinnen. Welke zin zegt wat het café nodig heeft, welke wat goed gaat en welke wat het kost?",
       "De eerste zin is de eis: wat het café nodig heeft. Het legt zes gegevens per reparatie vast en telt per vrijwilliger en per ruimte.",
       "De tweede zin is het voordeel: vaste kolommen en JOIN's passen bij de vragen, en de database dwingt zelf af dat een reparatie bij een bestaande vrijwilliger hoort.",
-      "De derde zin is de prijs: wat het kost. Tabellen zijn minder flexibel, dus foto's of vrije opmerkingen passen er slecht in.",
+      "De derde zin is de prijs: wat het kost. Tabellen zijn minder flexibel, dus foto's passen er slecht in.",
       "De vierde zin is de keuze: tabellen, met opmerkingen later als losse documenten ernaast. Zonder deze zin weet de lezer niet wat je besluit."
     ],
     "opdrachten": [
@@ -33,7 +33,7 @@
       },
       {
         "vraag": "Welke zin zegt wat het kost?",
-        "antwoord": "De derde zin, de **prijs**: tabellen zijn minder flexibel, dus foto's of vrije opmerkingen passen er slecht in."
+        "antwoord": "De derde zin, de **prijs**: tabellen zijn minder flexibel, dus foto's passen er slecht in."
       },
       {
         "vraag": "Waarom is de laatste zin nodig?",

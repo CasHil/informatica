@@ -68,7 +68,7 @@ Beide antwoorden kunnen niet. De enige **aanname** was dat `stopt` bestaat. Dus 
 
 **c.** Als hij bij veel programma's True of False zegt, en alleen bij de rest "weet ik niet". Een `stopt2` die altijd "weet ik niet" zegt, heeft geen nut. Denk aan de tool uit opdracht 5b.
 
-**d.** De regels van een Turingmachine kun je als tekst opschrijven, en die tekst kun je op een band zetten. Een machine kan dus een andere machine, of zichzelf, als invoer krijgen. Turing bouwde zo een machine die elke andere machine kan nadoen: het idee achter een computer die programma's uitvoert.
+**d.** De regels van een Turingmachine kun je als tekst opschrijven, en die tekst kun je op een band zetten. Een machine kan dus een andere machine, of zichzelf, als invoer krijgen. Turing bedacht op papier zo een machine die elke andere machine kan nadoen: het idee achter een computer die programma's uitvoert.
 
 ## Opdracht 7
 

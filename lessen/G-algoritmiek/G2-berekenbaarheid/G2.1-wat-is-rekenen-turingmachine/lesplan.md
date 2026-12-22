@@ -45,7 +45,7 @@ De doelen komen op slide 8: de klas heeft de machine dan zelf al uitgevoerd.
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, en de klas schrijft mee in de spoortabel.
 
-> **Loopt de les uit?** Laat op slide 16 alleen klik 1 en 3 zien en doe controle 6 mondeling. Sla klik 3 op slide 14 over. Kort het zelfstandig werken in tot 7 minuten: havo opdracht 3 en 4, vwo opdracht 4 en 6a. Sla controle 1 tot en met 5, controle 7 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 16 alleen klik 1 en 3 zien en doe controle 6 mondeling. Kort het zelfstandig werken in tot 7 minuten: havo opdracht 3 en 4, vwo opdracht 4 en 6a. Sla controle 1 tot en met 5, controle 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 

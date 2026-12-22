@@ -59,7 +59,7 @@ Je zoekt een groep met een bepaalde som uit n getallen. Eén voorstel controlere
 
 **c.** Bij n = 60 is n · 2ⁿ ongeveer 7 · 10¹⁹. Hoeveel jaar duurt alles proberen dan? Reken met 3 · 10⁷ seconden per jaar.
 
-**d.** Iemand zegt: "In deze lijst is er geen groep met som 267." Kun je dat net zo snel controleren als een groep die wel klopt? Leg uit wat je zou moeten doen.
+**d.** Iemand zegt: "In een andere lijst van 12 getallen is er geen groep met som 267." Kun je dat net zo snel controleren als een groep die wel klopt? Leg uit wat je zou moeten doen.
 
 ## Opdracht 4: controleren en alles proberen in Python
 
@@ -98,4 +98,4 @@ Een getal als product van twee kleinere getallen schrijven heet factoriseren. Ie
 
 **e.** Hoeveel stappen kost het om een voorstel voor zo'n getal te controleren?
 
-**f.** Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet.
+**f.** Bekijk de ja-nee-vraag: heeft n een deler groter dan 1 en hoogstens k (bijvoorbeeld n = 8633 en k = 90)? Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet.

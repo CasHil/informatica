@@ -69,7 +69,7 @@ Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 
 - Stap 1 (slide 8): "Wat is ¬p ∧ q als p onwaar is en q waar?" (waar: ¬p is waar).
 - Stap 2 (slide 12): "Een lift is overbelast, en je belooft: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij. Is de belofte gebroken?" (nee: p is onwaar).
-- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer schendt dezelfde eis?" (dat is controle 4 op slide 18).
+- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?" (dat is controle 4 op slide 18).
 
 **Slide 4, 3 minuten.** De regel "De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat", met vier situaties. In tweetallen beslissen ze per situatie open of dicht. Zeg niets over haakjes; bij situatie 3 (pas ongeldig, geen lesuur, alarm aan) verschillen de antwoorden.
 
@@ -152,7 +152,7 @@ Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan
 ### Uitkomsten van het werkblad
 
 - **Opdracht 1.** a: k ∧ ¬o. b: o → ¬r. c: r → d. Veelgemaakt: bij c d → r (draait "alleen als" om), bij a ¬(k ∧ o) (de ontkenning gaat over de hele combinatie).
-- **Opdracht 2.** a: p ∧ ¬q geeft O, W, O, O; ¬p ∨ q geeft W, O, W, W; p → q geeft W, O, W, W (in de rijen WW, WO, OW, OO). b: ¬p ∨ q en p → q zijn gelijk; p ∧ ¬q is juist het omgekeerde. c: o → ¬r is alleen onwaar bij o waar en r waar. d: `not o or not r`.
+- **Opdracht 2.** a: p ∧ ¬q geeft O, W, O, O; ¬p ∨ q geeft W, O, W, W; p → q geeft W, O, W, W (in de rijen WW, WO, OW, OO). b: ¬p ∨ q en p → q zijn gelijk; p ∧ ¬q is juist de ontkenning van p → q. c: o → ¬r is alleen onwaar bij o waar en r waar. d: `not o or not r`.
 - **Opdracht 3.** a: r → d is onwaar als r waar is en d onwaar: de lift rijdt terwijl de deur niet dicht is. b en c: `(False, False, True)`: de functie geeft `True`, dus de lift rijdt met een open deur. Dit is het enige tegenvoorbeeld van de acht combinaties. d: `return deur_dicht and knop and not overbelast`; bij `(False, False, True)` geeft dat `False`. e: voorspelling één tegenvoorbeeld; het bestand print `Tegenvoorbeeld: False False True`. f: na de verbetering geen uitvoer. g: bij drie ja-nee-invoeren zijn er maar 2³ = 8 gevallen; dan kun je alle gevallen nalopen in plaats van een paar tests, wat bij gewone getallen niet kan.
 - **Opdracht 4.** a en b: ¬(p ∧ q) en ¬p ∨ ¬q zijn in alle vier de rijen gelijk (O, W, W, W); dat is de wet van De Morgan. c: `not a or not b`. d: p → q geeft W, O, W, W; q → p geeft W, W, O, W. e: de straat is nat door een sproeier of een schoonmaakwagen: p onwaar, q waar, dus p → q klopt en q → p niet.
 - **Opdracht 5.** a: eis 1 is onwaar in rij 1 en 3 van de tabel (o waar, r waar); eis 2 is onwaar in rij 2 en 6 (k waar, r onwaar); "beide" is waar in rij 4, 5, 7 en 8. b: o waar en k waar: de eisen spreken elkaar tegen (eis 1 wil niet rijden, eis 2 wil rijden). c en d: eis 2 wordt (k ∧ ¬o) → r; bij o waar is het linkerdeel onwaar, dus de eis is waar en het conflict is weg.
@@ -187,7 +187,7 @@ Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van s
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | p → q is onwaar als p onwaar is (het geval "p onwaar" telt niet mee) | B bij controle 2 | Slide 11 tot en met 13: de belofte, en de klas voorspelt per rij | De belofte: droog weer breekt niets (slide 12) | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding: leerlingen en volwassenen vinden het moeilijk dat een implicatie het geval met onware aanleiding meetelt |
-| "p alleen als q" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) | d → r bij controle 5 | Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen | "Mag de lift rijden als de deur dicht is? Dat zegt de zin niet." | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig |
+| "p alleen als q" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) | d → r bij controle 5 | Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen | "Moet de lift rijden als de deur dicht is? Dat zegt de zin niet." | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig |
 | Een paar voorbeelden nalopen bewijst dat het klopt | "Ik heb drie tests gedaan, dus het is goed" | Slide 16: de klas voorspelt eerst wat `mag_opnemen` geeft | Slide 16: alleen de test uit de gele rij vond de fout | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
 
 ## Materiaal

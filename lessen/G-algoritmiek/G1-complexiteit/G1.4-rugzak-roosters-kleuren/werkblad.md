@@ -58,7 +58,7 @@ Een rooster voor zes toetsen: wi (wiskunde), na (natuurkunde), sk (scheikunde), 
 
 **e.** Klopt dit rooster? Zo nee: wie heeft een probleem?
 
-**f.** Hoe vaak heb je bij e een toets van een leerling opgezocht in het rooster?
+**f.** Stel dat je bij elke leerling al zijn toetsen opzoekt in het rooster. Hoe vaak zoek je dan in totaal een toets op?
 
 ## Opdracht 4: hoeveel kandidaten?
 

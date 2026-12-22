@@ -15,7 +15,7 @@
 
 NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. Sorteren kun je zelf snel, dus P (en daarmee ook NP). Wie bij sorteren NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag "Kun je het ook zelf snel?". Bij "is dit de kortste?" moet je alle rondreizen langs; dat is niet snel.
 
-**b.** Als je een probleem zelf snel oplost, los je het op en vergelijk je de uitkomst met het voorstel. Dat is ook snel, dus het probleem zit in NP.
+**b.** Als je een probleem zelf snel oplost, heb je het voorstel niet eens nodig: je rekent zelf snel uit of het antwoord ja is. Dus kun je een ja-antwoord ook snel controleren. Dat is ook snel, dus het probleem zit in NP.
 
 ## Opdracht 2
 

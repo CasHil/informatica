@@ -154,7 +154,7 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 3a tot en met 3c. V
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam:
 
 1. Noem twee fouten die dubbele gegevens geven. (doel 1)
-2. `afspraken(afspraak, patiënt, tandarts, kamer)`: welke kolom hoort er niet in, en waar zet je hem? (doel 2 en 3; `kamer`, in `tandartsen(tandarts, kamer)`)
+2. `afspraken(afspraak, patiënt, tandarts, kamer)`, en elke tandarts werkt altijd in dezelfde kamer: welke kolom hoort er niet in, en waar zet je hem? (doel 2 en 3; `kamer`, in `tandartsen(tandarts, kamer)`)
 3. Wat snap je nog niet helemaal?
 
 Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan … %. Is minder dan 80% goed bij vraag 2, begin H1.5 dan met één extra splitsopgave op het bord.

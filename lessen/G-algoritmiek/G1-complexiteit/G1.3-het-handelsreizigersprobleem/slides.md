@@ -265,7 +265,7 @@ layout: default
 
 # Welke opdrachten maak je zelf?
 
-- Havo: opdracht 2a, 3a tot en met 3d, 4a
+- Havo: opdracht 2a, 2b, 3a tot en met 3d, 4a
 - Vwo: opdracht 2a, 3a tot en met 3d, 5a, 5b
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
@@ -280,7 +280,7 @@ Klaar? Havo 4b, vwo 5c. De rest maak je thuis.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Begin pas als controle 4 en 5 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 4 of 5 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk is de rest: havo opdracht 2b, 3e, 4b, 4c en 6; vwo opdracht 2b, 3e, 5c tot en met 5f en 6. Voor opdracht 6 is een computer nodig.
+Huiswerk is de rest: havo opdracht 3e, 4b, 4c en 6; vwo opdracht 2b, 3e, 5c tot en met 5f en 6. Voor opdracht 6 is een computer nodig.
 -->
 
 ---

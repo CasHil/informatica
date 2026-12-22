@@ -232,6 +232,6 @@ De drie vragen:
 
 1. Hoeveel boeken heeft elke ruiler meegenomen of gebracht?
 2. Hoe vaak is elk boek geruild?
-3. Welk boek ging naar welke ruiler, en wanneer?
+3. Welk boek is door welke ruiler gebracht of meegenomen, en wanneer?
 
 Voor vwo: een `CHECK` op `niveau` (A), `soort` (B), `thema` (C) of `genre` (D).

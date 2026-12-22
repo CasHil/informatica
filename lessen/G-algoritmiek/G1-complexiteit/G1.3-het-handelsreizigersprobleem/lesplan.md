@@ -122,7 +122,7 @@ Wat een fout antwoord betekent:
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 2a | Past alles proberen in een dag? | in de les | in de les |
-| 2b | Tot hoeveel steden? | huiswerk | huiswerk |
+| 2b | Tot hoeveel steden? | in de les | huiswerk |
 | 3a tot en met 3d | Rondreizen nakijken, zeker weten | in de les | in de les |
 | 3e | Nakijken tegenover vinden bij 20 steden | huiswerk | huiswerk |
 | 4a | Een 1000 keer snellere computer | in de les | niet |

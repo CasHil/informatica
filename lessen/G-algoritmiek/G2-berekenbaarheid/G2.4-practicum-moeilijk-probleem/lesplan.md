@@ -145,7 +145,7 @@ Het bestand draait in een paar seconden (`rondreis.py` met 10 steden ongeveer 2 
 
 Tijdbewaking: 0:30 "Heb je voorspeld voordat je mat?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is."
 
-**Mijlpaal 2.** Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: "Wat betekent 0 procent bij deze kaart?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst.
+**Mijlpaal 2.** Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: "Wat betekent het percentage bij deze kaart of set?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst.
 
 **Huiswerk.** Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten.
 

@@ -44,7 +44,7 @@ De doelen komen pas op slide 6: de klas merkt eerst zelf dat je alle rugzakken m
 
 Het langste stuk uitleg achter elkaar is het voordoen van het kleuren op slide 10: 5 minuten, en de klas zegt bij elke knoop mee.
 
-> **Loopt de les uit?** Sla slide 12 over en zeg: "Bij drie kleuren is het keer drie per knoop." Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: alleen opdracht 2 en 3. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 over en zeg: "Bij drie kleuren is het keer drie per knoop." Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: havo opdracht 2, 3 en 4b, vwo opdracht 3a tot en met 3d en 4b. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 

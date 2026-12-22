@@ -1,5 +1,5 @@
 -- Sjabloon voor havo. Vervang elk rijtje puntjes door de regel(s) die in het commentaar staan,
--- bijvoorbeeld NOT NULL, PRIMARY KEY of REFERENCES tafel(kolom). Sla op als tabellen.sql.
+-- bijvoorbeeld NOT NULL, PRIMARY KEY of REFERENCES tabel(kolom). Sla op als tabellen.sql.
 -- Gebruik: typ in bouw.py eerst nieuw en daarna @tabellen.sql
 CREATE TABLE tafels (
   tafel TEXT ........,                -- niet leeg, en de sleutel

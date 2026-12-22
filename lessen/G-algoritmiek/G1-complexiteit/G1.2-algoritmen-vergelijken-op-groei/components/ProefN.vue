@@ -78,7 +78,7 @@ const rijen = computed(() => proeven.map((p, i) => {
 .pn-rij { display: grid; grid-template-columns: 250px 340px 140px 120px; align-items: center; height: 36px; opacity: 0; transition: opacity 0.3s ease; }
 .pn-rij.is-zicht { opacity: 1; }
 .pn-n { font-family: var(--f-mono); font-size: 22px; font-weight: 700; }
-.pn-as { position: relative; width: 332px; height: 22px; display: block; border-left: 2px solid var(--c-forest); }
+.pn-as { background: linear-gradient(to right, var(--c-forest) 1px, transparent 1px) 0 0 / 23.81% 100%; position: relative; width: 332px; height: 22px; display: block; border-left: 2px solid var(--c-forest); }
 .pn-lijn { position: absolute; top: -6px; bottom: -6px; width: 3px; background: var(--c-sunflower); }
 .pn-balk { position: absolute; left: 0; top: 3px; height: 16px; background: var(--c-moss); border-radius: 0 3px 3px 0; }
 .pn-balk.is-over { background: var(--c-forest-deep); }

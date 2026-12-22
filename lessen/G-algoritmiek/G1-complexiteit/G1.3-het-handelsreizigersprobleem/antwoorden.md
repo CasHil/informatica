@@ -67,7 +67,7 @@ Veelgemaakte fouten:
 
 **a.** (T2) 19! / 2 ≈ 6,08 · 10¹⁶ past (20 steden), 20! / 2 ≈ 1,2 · 10¹⁸ niet (21 steden). Dus tot **20 steden**: **3 erbij**.
 
-**b.** (I) Bij 2ⁿ geeft één n erbij twee keer zoveel werk; 1000 is ongeveer 2¹⁰, dus 10 erbij. Bij rondreizen geeft één stad erbij n − 1 keer zoveel werk: bij 20 steden 19 keer. Daarom is de winst van een snellere computer hier sneller op: van 17 naar 20 steden is al 17 · 18 · 19 = 5814 keer zoveel werk.
+**b.** (I) Bij 2ⁿ geeft één n erbij twee keer zoveel werk; 1000 is ongeveer 2¹⁰, dus 10 erbij. Bij rondreizen geeft de stap van n − 1 naar n steden n − 1 keer zoveel werk: van 19 naar 20 steden 19 keer. Daarom is de winst van een snellere computer hier sneller op: van 17 naar 20 steden is al 17 · 18 · 19 = 5814 keer zoveel werk.
 
 **c.** (T2) 21! / 2 ≈ 2,55 · 10¹⁹ past (22 steden), 22! / 2 ≈ 5,6 · 10²⁰ niet. Dus tot **22 steden**: een miljoen keer sneller levert maar 5 steden op.
 

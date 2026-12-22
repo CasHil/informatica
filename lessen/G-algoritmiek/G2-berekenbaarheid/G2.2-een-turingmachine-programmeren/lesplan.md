@@ -129,7 +129,7 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 6 minuten: werkblad opdracht 2.** De machine telt de enen en schrijft E (even) of N (niet even) achter de rij.
 
-1. Jij doet (2 minuten): typ `even 0 0 → even` en `even 1 1 → oneven` in de simulator. Zeg: "Net als bij een automaat uit B3 onthoudt de toestand het enige wat nodig is: even of oneven." Laat de machine op 1101 één stap doen. Hij loopt vast: "Welke regel mist er?"
+1. Jij doet (2 minuten): typ `even 0 0 → even` en `even 1 1 → oneven` in de simulator. Geen → op je toetsenbord? Typ `>` voor → en `<` voor ←. Zeg: "Net als bij een automaat uit B3 onthoudt de toestand het enige wat nodig is: even of oneven." Laat de machine op 1101 één stap doen. Hij loopt vast: "Welke regel mist er?"
 2. Samen (2 minuten): de klas dicteert de andere vier regels, jij typt. Laat alleen 1101 draaien (drie enen: N). 1001 bewaar je voor controle 6.
 3. Alleen (2 minuten): iedereen vult opdracht 2a in en schrijft voor 1001 op het wisbordje wat de machine schrijft (moment 6).
 
