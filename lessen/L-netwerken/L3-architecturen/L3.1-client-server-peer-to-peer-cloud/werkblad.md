@@ -126,7 +126,7 @@ print(verloren(fotos, ["comp2", "comp3"]))
 
 **c.** Zet foto A ook op `comp2`. Wat geeft `verloren(fotos, ["comp1", "comp4"])` nu?
 
-**d.** Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Tip: met `if a < b` neem je elk paar maar één keer.
+**d.** Haal `comp2` eerst weer weg bij foto A. Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Tip: met `if a < b` neem je elk paar maar één keer.
 
 **e.** Hoeveel van de vijftien paren laten een foto verdwijnen? ........
 

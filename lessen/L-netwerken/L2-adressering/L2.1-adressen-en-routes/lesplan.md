@@ -71,7 +71,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 
 **Slide 4 tot en met 6, 8 minuten.** Noem tot slide 6 geen prefixlengte, netwerkdeel of subnet.
 
-1. **Slide 4, 3 minuten.** De school heeft 600 apparaten, maar drie getallen als begin geven er 256. Tweetallen bedenken twee oplossingen. Verwacht: twee netwerken, of een begin van twee getallen (65 536 adressen). Vraag naar het nadeel en dan: "Kan het begin ook korter of langer zijn dan een heel getal?"
+1. **Slide 4, 3 minuten.** De school heeft 600 apparaten, maar drie getallen als begin geven er 256. Tweetallen bedenken twee oplossingen. Verwacht: drie netwerken (twee is niet genoeg: 512 adressen), of een begin van twee getallen (65 536 adressen). Vraag naar het nadeel en dan: "Kan het begin ook korter of langer zijn dan een heel getal?"
 2. **Slide 5, 5 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
 3. Laat een leerling de regel zeggen: één bit naar links verdubbelt het aantal. Op slide 6 krijgt de streep de naam /22. Zeg dat de drie getallen uit E1.7 hetzelfde zijn als /24. Vraag op het wisbordje: "Is /22 het aantal adressen in het netwerk, ja of nee?" Goed: nee, 22 is het aantal bits (controle 1a).
 

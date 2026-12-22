@@ -34,7 +34,7 @@ Dit is één goed antwoord; er zijn veel andere goede.
 | 1 | TLS (HTTPS) op de hele site | logische laag | de inhoud is onleesbaar voor wie meeluistert | een klant die op een nepsite zit; malware op het apparaat van de klant |
 | 2 | Eén duidelijke naam, TLS met certificaat, klanten vertellen hoe de echte naam eruitziet | toepassingslaag | de tussenman kan de naam niet krijgen | een klant die de naam niet nakijkt; een nepsite met eigen slotje (L4.2) |
 | 3 | Extra servers per uur bij drukte (cloud) | fysieke laag (de servers) en logische laag | te veel bezoekers wordt opgevangen | een aanvaller kan meer sturen dan Dolfijn betaalt; de rekening loopt op |
-| 4 | Firewall: poort 22 alleen voor de adressen van de medewerkers, plus een tweede stap bij inloggen (E2.3) | logische laag | vreemde adressen komen er niet in | een gelekt wachtwoord én een gestolen tweede stap; een medewerker die zich laat misleiden (F4) |
+| 4 | Firewall: poort 22 alleen voor de adressen van de medewerkers, plus een tweede stap bij inloggen (E2.3) | logische laag | vreemde adressen komen er niet in | wie de laptop van een medewerker overneemt én de tweede stap steelt; een medewerker die zich laat misleiden (F4) |
 | 5 | Updates installeren zodra ze er zijn | toepassingslaag | bekende fouten | fouten die nog niet bekend zijn |
 
 **Restrisico.** (I) Een klant die op een nepsite betaalt, en een aanval die groter is dan wat de winkel kan betalen om op te vangen. Afweging: Dolfijn zet een maximum aan het aantal servers dat de cloud per uur mag bijzetten, zodat een aanval de rekening niet onbeperkt laat oplopen. Een deel van de klanten blijft dan buiten bereik tijdens een zware aanval. Dit is de afweging tussen beschikbaarheid en kosten.
@@ -108,12 +108,12 @@ Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit
 
 ## Het exit-ticket en de controlemomenten
 
-**Controle 1 (slide 2).** A: de firewall dekt niet wat onderweg gebeurt. **Controle 2 (slide 10).** B: een beheerder met een gelekt wachtwoord komt er nog in. **Controle 3 (slide 11).** C: firewall op poort 22 voor vreemden, grens een gelekt wachtwoord. **Controle 4 (slide 12).** Schrijf-en-toon: plek, wat de aanvaller doet, eigenschap die bij de handeling past.
+**Controle 1 (slide 2).** A: de firewall dekt niet wat onderweg gebeurt. **Controle 2 (slide 10).** B: wie de laptop van de beheerder overneemt, komt er nog in. **Controle 3 (slide 11).** C: firewall op poort 22 voor vreemden, grens de overgenomen laptop van de beheerder. **Controle 4 (slide 12).** Schrijf-en-toon: plek, wat de aanvaller doet, eigenschap die bij de handeling past.
 
 **Het exit-ticket (slide 15).** Goede antwoorden:
 
 1. (T2) Doel 1. Een indeling met een reden over gegevens of functies, bijvoorbeeld "cloud: de klantgegevens moeten op één plek kloppen en bij acties zijn er veel bezoekers". Veelgemaakte fout: een indeling noemen zonder reden, of "cloud, want dat is veilig".
-2. (T2) Doel 2. Eén zin met dreiging, maatregel en grens, bijvoorbeeld: "Een vreemde probeert in te loggen op de server; een firewall laat alleen het adres van de beheerder toe; een gelekt wachtwoord houdt hij niet tegen." Veelgemaakte fout: alleen "firewall" schrijven, zonder grens.
+2. (T2) Doel 2. Eén zin met dreiging, maatregel en grens, bijvoorbeeld: "Een vreemde probeert in te loggen op de server; een firewall laat alleen het adres van de beheerder toe; wie de laptop van de beheerder overneemt, houdt hij niet tegen." Veelgemaakte fout: alleen "firewall" schrijven, zonder grens.
 3. (I) Doel 3. Een restrisico dat bij die maatregel hoort ("een beheerder kan zich vergissen of zijn wachtwoord kwijtraken"), geen kostenpost. Veelgemaakte fout: een nadeel noemen ("het kost veel") in plaats van wat blijft.
 4. Geen label. Een getal en een lijstje van wat er nog moet. Wie meer dan 40 minuten schrijft, krijgt van mij een tip om te schrappen.
 

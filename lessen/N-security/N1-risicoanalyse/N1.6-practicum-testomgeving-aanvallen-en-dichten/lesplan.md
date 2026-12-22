@@ -130,7 +130,7 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | Controle 1 | 2 | Wat is een kwetsbaarheid? | B (een zwakke plek) | voorkennis | De vier woorden nog eens op het bord |
 | Controle 2 | 4 | Het inlogscherm van school telt geen pogingen. Wat doe je? | C (niet proberen, wel melden) | 1 | Nog één keer de regels; bij elk antwoord vragen: "mag ik dit op mijn eigen programma?" |
 | Controle 3 | 10 | Noors pin is 1590. Hoeveel pogingen? | A (1591) | 2 | 0000, 0001, 0002 samen tellen op het bord |
-| Controle 3b | 10 | Is een typefout in de code een gat? (ja of nee) | Nee, een gat is een eis die ontbrak | 2 | Vraag: "Doet elke regel wat hij moet?" Zeg: een gat is een zwakke plek, geen fout in de code |
+| Controle 3b | 10 | Kan code waarin elke regel doet wat hij moet, toch een gat hebben? (ja of nee) | Ja, bijvoorbeeld als een eis ontbrak | 2 | Zeg: een gat is een zwakke plek. Vaak ontbrak er een eis, maar ook een typefout kan een gat maken, zoals `or` in plaats van `and` |
 | Controle 3c | 10 | Is een programma dat een echte site aanvalt een probe? (ja of nee) | Nee | 1 en 2 | Herhaal: een probe roept alleen je eigen `inloggen` aan (spelregel 2) |
 | Controle 4 | 13 | Wat is het nadeel van blokkeren na drie pogingen? | C (een aanvaller kan Sam buitensluiten) | 3 | Klik 3 van slide 12 nog eens, met de vraag "wat kan iemand doen die alleen Sams naam kent?" |
 | Controle 4b | 14 | Na de teller draai je alleen de nieuwe test. Is dat een hertest? (ja of nee) | Nee, alle tests en alle probes | 3 | Slide 12: twee tests werden rood door een fix; herhaal wat een hertest is |
@@ -139,7 +139,7 @@ Wat de foute antwoorden betekenen:
 
 - Controle 2: A denkt dat een goede bedoeling de wet opzijzet, B begint een aanval op een echt systeem, D laat een ander het risico lopen.
 - Controle 3: B vergeet dat tellen bij 1 begint, C denkt dat je alles moet proberen, D ziet niet dat de probe elke pin probeert.
-- Controle 3b, ja: de leerling denkt dat een gat een bug is.
+- Controle 3b, nee: de leerling denkt dat alleen code met een fout een gat kan hebben.
 - Controle 3c, ja: de leerling denkt dat elke aanval een probe is, ook buiten het eigen programma.
 - Controle 4b, ja: de leerling denkt dat het genoeg is om alleen de nieuwe test te draaien.
 - Controle 4: A klopt misschien maar is niet de zwakte, B verwart de teller met de pin, D denkt dat een oplossing nooit een nadeel heeft.
@@ -250,7 +250,7 @@ Alleen vwo doet deze les; de routes hieronder zijn het verschil binnen de klas.
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Een kwetsbaarheid in je eigen programma | gat | Een zwakke plek in je eigen kluis, vaak een eis die ontbrak | Onbeperkt pogingen | Een typefout in de code |
+| Een kwetsbaarheid in je eigen programma | gat | Een zwakke plek in je eigen kluis, vaak een eis die ontbrak | Onbeperkt pogingen | Een spelfout in een melding die niets verraadt |
 | Een meting van één zwakke plek | probe | Een stukje code dat één zwakke plek test en meet in je eigen programma | `raad_pin("noor")` | Een programma dat een echte site aanvalt |
 | Alles opnieuw draaien na een verandering | hertest | Alle tests en alle probes opnieuw na een fix | Na de teller de tests én `raad_pin` draaien | Alleen de nieuwe test draaien |
 

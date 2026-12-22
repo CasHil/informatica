@@ -67,7 +67,7 @@ Minder dan 80% goed? Herhaal in één minuut de keten met de café-wifi uit L4.2
 
 1. **Slide 3, 2 minuten.** "Beweegwijs is een fysiotherapiepraktijk met vijf medewerkers." Laat het netwerk nog niet zien. Tweetallen schrijven op wat er mis kan gaan bij een praktijk met patiëntgegevens, een wachtkamer en een website.
 2. **Slide 4, 3 minuten.** Het netwerk zonder merktekens: één server met dossiers, afspraken en website, één wifi, beheer op afstand open, geen kopie. Vraag bij klik 1 tot en met 5 eerst de eigenschap en passief of actief, en onthul dan. Laat na elke klik iemand uitleggen waarom die plek een dreiging is.
-3. **Slide 5, 1 minuut.** De keten bij plek 3: een vreemd adres op de beheerpoort, de firewall uit L4.2, en een gelekt wachtwoord als grens.
+3. **Slide 5, 1 minuut.** De keten bij plek 3: een vreemd adres op de beheerpoort, de firewall uit L4.2, en de overgenomen laptop van de beheerder als grens.
 
 ## Voordoen (hardop denken)
 
@@ -78,7 +78,7 @@ Minder dan 80% goed? Herhaal in één minuut de keten met de café-wifi uit L4.2
 | 1 | "Eerst de plek. De beheerpoort van de server is open voor elk adres, dus iemand van buiten kan het proberen." |
 | 2 | "Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen: vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief." |
 | 3 | "Maatregel: de firewall uit L4.2. Poort 22 alleen toelaten voor het adres van de beheerder, de rest blokkeren." |
-| 4 | "Wat dekt het, wat niet? Vreemde adressen blijven buiten. Maar een gelekt wachtwoord van de beheerder houdt de firewall niet tegen: hij leest alleen de koppen." |
+| 4 | "Wat dekt het, wat niet? Vreemde adressen blijven buiten. Ook met een gelekt wachtwoord komen ze er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall ziet dan het goede adres." |
 | 5 | "Wat blijft er over? Een beheerder die zich vergist, of wiens wachtwoord gelekt is. Een tweede stap (E2.3) maakt dat kleiner, maar kost een extra handeling per keer." |
 
 **Slide 10 en 11, 2 minuten.** Controle 2 (restrisico) en controle 3 (wat scoort het hoogst) volgen direct.
@@ -90,9 +90,9 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een firewall tegen meelezen op wifi: wat klopt niet? | A (hij dekt niet wat onderweg gebeurt) | voorkennis | De vier vragen opzeggen |
-| 2 | 10 | Welke zin is een goed restrisico? | B (een beheerder met een gelekt wachtwoord komt erin) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |
+| 2 | 10 | Welke zin is een goed restrisico? | B (wie de laptop van de beheerder overneemt, komt erin) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |
 | 2b | 10 | Is "de maatregel kost veel" een grens? (ja of nee) | Nee | 2 | Zeg: een grens is wat de maatregel niet tegenhoudt |
-| 3 | 11 | Welk antwoord scoort het hoogst bij maatregelen? | C (firewall op poort 22 voor vreemden, grens: gelekt wachtwoord) | 2 | Het beoordelingsmodel: niveau 1 tegenover niveau 3 |
+| 3 | 11 | Welk antwoord scoort het hoogst bij maatregelen? | C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) | 2 | Het beoordelingsmodel: niveau 1 tegenover niveau 3 |
 | 4 | 12 | Schrijf je eerste dreiging op in drie delen | Plek, wat de aanvaller doet, eigenschap die daarbij past | 1, 2 | Twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) |
 
 Wat foute antwoorden betekenen:
@@ -193,7 +193,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 4 welke tweetallen 
 | Begrip | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- |
 | Dreiging | Een plek, wat de aanvaller daar doet en welke eigenschap het raakt | Een vreemd adres op de beheerpoort van de server | "Hackers" |
-| Grens | Wat een maatregel niet tegenhoudt | Een firewall houdt een gelekt wachtwoord niet tegen | Wat de maatregel kost |
+| Grens | Wat een maatregel niet tegenhoudt | Een firewall houdt een overgenomen laptop met een toegelaten adres niet tegen | Wat de maatregel kost |
 | Restrisico | Wat overblijft als de maatregel genomen is | Een beheerder kan zich vergissen | Een nadeel zoals de kosten |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
