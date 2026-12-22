@@ -12,10 +12,11 @@ on:
 jobs:
   proof:
     if: github.event.pull_request.head.repo.full_name == github.repository
-    uses: CasHil/cashil.dev/.github/workflows/proof.yml@main
+    uses: CasHil/cashil.dev/.github/workflows/proof.yml@chore/proof-build-cache
     with:
       build: npm ci && (cd slidev-brand/theme && npm ci) && npm run site
       dist: dist/site
+      cache: dist
       routes: '["/", "/domein/s/", "/les/B1.1/", "/lesmodel/", "/bronnen/"]'
       pages-project: informatica
       pages-host: informatica-3jf.pages.dev
