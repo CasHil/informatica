@@ -66,7 +66,7 @@ if (bouw.status !== 0) stop('bouwen mislukt; er is niets gepubliceerd')
 // Dia's die al uitstaken staan in scripts/dia-overloop.json: die mogen niet erger worden.
 const lint = LINT
 if (draai('pnpm', ['install', '--frozen-lockfile', '--silent'], { cwd: lint, stdio: 'inherit' }).status !== 0) stop('tooling/lint installeren mislukt')
-const controle = draai(process.execPath, [join(lint, 'site-check.mjs'), join(root, 'dist', 'site'), '--decks', '/dia/', '--known', join(root, 'scripts', 'dia-overloop.json')], { stdio: 'inherit' })
+const controle = draai(process.execPath, [join(lint, 'site-check.mjs'), join(root, 'dist', 'site'), '--decks', '/dia/', '--known', join(root, 'scripts', 'dia-overloop.json'), '--passed', join(root, 'dist', 'dia-ok.json')], { stdio: 'inherit' })
 if (controle.status !== 0) stop('sitecontrole mislukt; er is niets gepubliceerd')
 if (droog) process.exit(0)
 

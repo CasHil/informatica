@@ -2,7 +2,7 @@
 // Check a built static site before it goes live: no dead links and no slide that
 // overflows its box. Used by the blog's and informatica's deploy scripts, so nothing
 // with a dead link or a clipped slide gets published.
-//   node lint/site-check.mjs <dist-dir> [--decks /slides/] [--known known.json] [--offline]
+//   node lint/site-check.mjs <dist-dir> [--decks /slides/] [--known known.json] [--passed passed.json] [--offline]
 // - Links: crawls every page from /, every internal link must resolve, every external
 //   link must answer (2xx/3xx; 401/403/429/999 mean bot blocking, not a dead page).
 //   A link to a host in BOT_BLOCKED (external-links.mjs) that fails is printed as a
@@ -11,12 +11,14 @@
 //   its last click; an element that sticks out of the 16:9 slide box by more than
 //   2 px is reported with its text. --known names a JSON file of slides that already
 //   overflowed ({"/dia/B1.9/#/4": 8}): those may stay, but never get worse; fix one and
-//   take it out of the file.
+//   take it out of the file. --passed names a file that remembers the decks that passed
+//   (passed-decks.mjs): only new and changed decks are opened.
 import { createServer } from 'node:http'
 import { existsSync, readFileSync, statSync } from 'node:fs'
-import { extname, join, resolve } from 'node:path'
+import { dirname, extname, join, resolve } from 'node:path'
 import { chromium } from 'playwright-core'
 import { checkExternal } from './external-links.mjs'
+import { deckHash, passedDecks } from './passed-decks.mjs'
 import { retryOnce } from './retry.mjs'
 
 const [distArg, ...rest] = process.argv.slice(2)
@@ -25,6 +27,7 @@ const dist = resolve(distArg)
 const deckPrefix = rest.includes('--decks') ? rest[rest.indexOf('--decks') + 1] : null
 const offline = rest.includes('--offline')
 const known = rest.includes('--known') ? JSON.parse(readFileSync(rest[rest.indexOf('--known') + 1], 'utf8')) : {}
+const passedFile = rest.includes('--passed') ? resolve(rest[rest.indexOf('--passed') + 1]) : null
 const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.pdf': 'application/pdf' }
 
 function fileFor(urlPath) {
@@ -101,8 +104,16 @@ async function checkDeck(tab, deck) {
   return problems
 }
 
+// What decides whether a deck passes, besides the deck itself.
+const rules = () => readFileSync(import.meta.filename, 'utf8') + JSON.stringify(known)
+
 async function checkDecks(pages) {
-  const decks = pages.filter((p) => deckPrefix && new URL(p).pathname.startsWith(deckPrefix) && readFileSync(fileFor(new URL(p).pathname), 'utf8').includes('slidev'))
+  const all = pages.filter((p) => deckPrefix && new URL(p).pathname.startsWith(deckPrefix) && readFileSync(fileFor(new URL(p).pathname), 'utf8').includes('slidev'))
+  const path = (deck) => new URL(deck).pathname
+  const passed = passedDecks(passedFile, new Map(all.map((d) => [path(d), deckHash(dirname(fileFor(path(d))), rules())])))
+  const todo = new Set(passed.todo())
+  const decks = all.filter((d) => todo.has(path(d)))
+  console.log(`Site check: opening ${decks.length} of ${all.length} decks${passedFile ? ', the rest already passed' : ''}`)
   if (!decks.length) return []
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined })
   const problems = []
@@ -113,6 +124,7 @@ async function checkDecks(pages) {
   // 4 decks at a time, not 6: with 6 a slide sometimes took over 30 s to load (18 December 2026).
   await Promise.all(Array.from({ length: 4 }, worker))
   await browser.close()
+  passed.save(new Set(problems.map((p) => p.slice(0, p.indexOf('#')))))
   return problems.sort()
 }
 
