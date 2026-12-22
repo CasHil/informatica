@@ -13,7 +13,8 @@ on:
 
 concurrency:
   group: site-${{ github.ref }}
-  cancel-in-progress: false
+  # Never cancel a run on main; a newer one waits for it.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   site:
