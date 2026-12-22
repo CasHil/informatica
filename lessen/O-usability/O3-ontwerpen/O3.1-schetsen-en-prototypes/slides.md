@@ -316,7 +316,7 @@ Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij co
 
 1. Wat kan alleen een prototype?
 2. Welk prototype: vinden mensen de knop Verleng?
-3. Tosti bestellen: kies, betaal, klaar. Wat ontbreekt?
+3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt?
 4. Wat snap je nog niet?
 
 <!--

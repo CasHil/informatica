@@ -34,7 +34,7 @@ Veelgemaakte fouten bij opdracht 2:
 
 **b.** (I) Ongeveer 1 op 40 tests (exact 2,7%) noemt B aangetoond beter, terwijl er niets verschilt. Bij 20 knoppen is de kans op minstens één vals alarm ongeveer 1 − 0,973²⁰ ≈ 42%. Een leerling hoeft de macht niet uit te rekenen: "bijna 1 op 2" of "20 × 2,5% = ongeveer een halve knop" is goed.
 
-**c.** (I) De zin zegt te veel. Wie 20 keer probeert, vindt bijna zeker een toevalsverschil: de beste van 20 lijkt aangetoond, ook als alle 20 gelijk zijn. Goed: "meerdere keren proberen vergroot de kans op een toevalstreffer; test de gekozen knop daarna opnieuw met nieuwe gebruikers".
+**c.** (I) De zin zegt te veel. Wie 20 keer probeert, heeft een grote kans op een toevalstreffer (ongeveer 4 op 10): dan lijkt de beste van 20 aangetoond, ook als alle 20 gelijk zijn. Goed: "meerdere keren proberen vergroot de kans op een toevalstreffer; test de gekozen knop daarna opnieuw met nieuwe gebruikers".
 
 ## Opdracht 4
 

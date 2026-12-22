@@ -158,7 +158,7 @@ Wie bij moment 5 fout had, tekent eerst met jou scherm 4. Vraag tijdens het rond
 
 1. Wat kan alleen een prototype? (doel 1; ermee tikken: je ziet wat er na een tik gebeurt)
 2. Je wilt weten of testers de knop Verleng vinden. Welk prototype past, en waarom? (doel 2; papier: een vraag over plek en betekenis)
-3. Tosti bestellen: kies, betaal, klaar. Wat ontbreekt? (doel 3; de toestand mislukt)
+3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt? (doel 3; de toestand mislukt)
 4. Wat snap je nog niet?
 
 Na de les: noteer per vraag hoeveel procent goed is. Noemt meer dan een kwart bij vraag 3 geen mislukte toestand, loop de vier toestanden dan aan het begin van O3.2 nog eens langs met de tosti.

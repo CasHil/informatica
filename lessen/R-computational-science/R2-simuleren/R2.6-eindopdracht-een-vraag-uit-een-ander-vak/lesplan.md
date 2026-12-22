@@ -153,7 +153,7 @@ Een leerling mag een eigen vraag kiezen. Gebruik deze vragen als iemand vastzit.
 - **Niveau 1:** "Op een groot eiland duurt het langer." Geen getallen, en het eiland is geen echt eiland.
 - **Niveau 2:** "In dit model duurt het bij plaats 500, 1000 en 2000 12, 13 en 15 jaar voor het eiland voor 90% vol is."
 - **Niveau 3:** dezelfde zin, plus de voorwaarden: "(groei 0,5, begin 20 konijnen, één run per plaats). De plaats telt dus weinig: een eiland dat vier keer zo groot is, kost maar drie jaar extra."
-- **Vwo, niveau 3:** ook een aanname: "Dit geldt als de groei constant is. In het echt kan de groei dalen als het eiland vol raakt, en dan duurt het langer."
+- **Vwo, niveau 3:** ook een aanname: "Dit geldt als de instelling groei (0,5) elk jaar hetzelfde blijft. In het echt kan een strenge winter of een ziekte de groei in sommige jaren verlagen, en dan duurt het langer."
 
 ### Beoordelen
 
@@ -196,7 +196,7 @@ Sluit het thema af (laatste minuut): "Jullie hebben een model gebouwd, getest en
 ## Differentiatie havo/vwo
 
 - **Havo:** één proef met één instelling en drie waarden, één controlefeit, een conclusie in drie delen.
-- **Vwo:** twee proeven (de tweede thuis, opdracht 4), twee controlefeiten en 50 runs bij een model met toeval. De conclusie noemt ook een aanname, bijvoorbeeld "de groei is constant" bij de konijnen.
+- **Vwo:** twee proeven (de tweede thuis, opdracht 4), twee controlefeiten en 50 runs bij een model met toeval. De conclusie noemt ook een aanname, bijvoorbeeld "de instelling groei is elk jaar hetzelfde" bij de konijnen.
 - **Sneller klaar:** opdracht 4.
 - **Meer steun nodig:** model D of B, een voorbeeldvraag uit de tabel, en het proefplan samen invullen.
 

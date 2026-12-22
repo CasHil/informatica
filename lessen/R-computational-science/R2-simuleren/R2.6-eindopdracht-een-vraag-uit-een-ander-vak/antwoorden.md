@@ -54,7 +54,7 @@ Opmerkingen bij de tabel:
 - **Niveau 1:** "Op een groot eiland duurt het langer." (geen getallen, en het eiland is geen echt eiland)
 - **Niveau 2:** "In dit model duurt het bij plaats 500, 1000 en 2000 12, 13 en 15 jaar voor het eiland voor 90% vol is."
 - **Niveau 3:** "In dit model duurt het bij plaats 500, 1000 en 2000 12, 13 en 15 jaar voor het eiland voor 90% vol is (groei 0,5, begin 20 konijnen, één run per plaats, het eerste jaar met 90% van de plaats). De plaats telt dus weinig: een eiland dat vier keer zo groot is, kost maar drie jaar extra."
-- **Vwo, niveau 3:** idem, plus: "Dit geldt als de groei constant is; in het echt kan de groei dalen als het eiland vol raakt, en dan zou het langer duren."
+- **Vwo, niveau 3:** idem, plus: "Dit geldt als de instelling groei (0,5) elk jaar hetzelfde blijft; in het echt kan een strenge winter of een ziekte de groei in sommige jaren verlagen, en dan zou het langer duren."
 
 ## Rubric: niveaus 0 tot 3
 

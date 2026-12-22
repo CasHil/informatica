@@ -211,7 +211,7 @@ De gemiddelde cijfers: A 2,9 en B 3,8. De test zegt niet hoe groot het verschil 
 
 <!--
 VOORDOEN (0:22 tot 0:23). De uitvoer van een eigen run wijkt iets af: 0.004 tot 0.018 is normaal (1000 rondes). De exacte waarde is 0,0109 (alle 184.756 indelingen nagelopen).
-Ik zeg de conclusie in de zinnen van O2.4: "Aangetoond dat B hoger scoort. Niet bewezen." Klik: de test zegt dat het niet toeval is, niet dat het veel scheelt.
+Ik zeg de conclusie in de zinnen van O2.4: "Aangetoond dat B hoger scoort. Niet bewezen." Klik: toeval alleen geeft zo'n verschil zelden, maar uitgesloten is het niet. De toevalskans zegt ook niet dat het veel scheelt.
 -->
 
 ---
