@@ -234,7 +234,7 @@ Klik 1: het vangnet nakijken. prijs is getest bij 12 (regel 55), tk alleen met d
 Klik 2: is_kind bovenaan. Erin een leeftijd, eruit True of False. De vergelijking geeft zelf al True of False, dus die geef ik meteen terug. Een paar tests: 11 en 12.
 Vóór klik 3, 4 en 5 vraag ik: "Groen of rood?" Daarna klik ik. De klas let op de lijst met tests en op welke regel verandert; na klik 3 verklaart een leerling waarom de tests nog groen zijn.
 Klik 4: in tk zit de leeftijd in de dictionary, dus is_kind(p["leeftijd"]).
-Klik 5: de bon. De vraag staat nu op één plek.
+Klik 5: de bon. De vraag staat nu op één plek. Geen test roept bon aan, dus na deze stap vergelijk ik ook de bon met die van het begin.
 Klik 6: de wens van slide 3. Eén regel. Het gedrag verandert, dus de tests over 12 veranderen mee (D2.4). De 12 van de grote groep heb ik niet aangeraakt.
 Na klik 6: "Vier stappen, en na elke stap alle tests. Dat voelt langzaam. Kijk wat er gebeurt als het misgaat."
 -->

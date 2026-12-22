@@ -6,7 +6,7 @@ Alle programma's zijn uitgevoerd met Python 3.15. De uitvoer staat erbij.
 
 (T1)
 
-| ronde | de vraag: `saldo < 100`? | `saldo` na het blok | `weken` na het blok |
+| vraag nr. | de vraag: `saldo < 100`? | `saldo` na het blok | `weken` na het blok |
 | --- | --- | --- | --- |
 | start | | 50 | 0 |
 | 1 | 50 < 100: waar | 65 | 1 |
@@ -20,7 +20,7 @@ Regel 6 blijft leeg. Het programma print: **4**.
 Veelgemaakte fouten:
 
 - 3: gestopt bij 95. De vraag is `saldo < 100`, en 95 is kleiner dan 100. Er komt dus nog een ronde.
-- 5: de vraag die "niet waar" oplevert, is meegeteld als ronde. In die ronde wordt het blok niet uitgevoerd.
+- 5: de vraag die "niet waar" oplevert, is meegeteld als ronde. Na die vraag wordt het blok niet uitgevoerd, dus het is geen ronde.
 - 110: dat is het saldo. Het programma print `weken`.
 
 Let op: het saldo komt uit op 110, niet op 100. De lus stopt niet op het moment dat het saldo over de 100 gaat. Hij stopt pas als de vraag opnieuw gesteld wordt.
@@ -29,7 +29,7 @@ Let op: het saldo komt uit op 110, niet op 100. De lus stopt niet op het moment 
 
 **a.** (T1)
 
-| ronde | de vraag: `n > 0`? | uitvoer | `n` na het blok |
+| vraag nr. | de vraag: `n > 0`? | uitvoer | `n` na het blok |
 | --- | --- | --- | --- |
 | start | | | 10 |
 | 1 | 10 > 0: waar | 10 | 7 |

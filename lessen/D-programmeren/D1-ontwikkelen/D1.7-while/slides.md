@@ -316,7 +316,7 @@ Wat print het programma? Schrijf het getal op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 7 en 8 (0:30 tot 0:36). Werkblad opdracht 1: de spoortabel. Dat woord is nieuw: een tabel waarin je het spoor van de computer bijhoudt, per ronde één regel.
+BEGELEIDE INOEFENING en CONTROLE 7 en 8 (0:30 tot 0:36). Werkblad opdracht 1: de spoortabel. Dat woord is nieuw: een tabel waarin je het spoor van de computer bijhoudt, één regel voor elke keer dat hij de vraag stelt.
 CONTROLE 7, wisbordje: "Staat in een spoortabel alleen wat er op het scherm komt, ja of nee?" (nee: ook de voorwaarde en de vakjes na elke ronde).
 Ronde 1 vul ik op het bord in, de klas zegt voor. Ronde 2 in tweetallen. Ronde 3 en verder alleen.
 Ik zeg weer de drie zinnen: "Ik ben bij de vraag. Wat zit er in saldo? Is het nog waar?"

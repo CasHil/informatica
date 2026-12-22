@@ -177,7 +177,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog, dan klikken.
 B: regel 3 moet draai rechts zijn. Alles daarna klopt, maar gaat door die ene regel de verkeerde kant op.
-Wie C of D kiest, wijst de plek aan waar je het ziet misgaan, niet de plek waar het misgaat. "Zoek de eerste regel waarna de robot niet meer staat waar jij hem wilt."
+Wie C of D kiest, wijst de plek aan waar je het ziet misgaan, niet de plek waar het misgaat. "Zoek de eerste regel waarna de robot niet meer staat of kijkt zoals jij bedoelde."
 Zo spoor je een fout op: voer het stappenplan zelf uit, regel voor regel, en kijk waar het afwijkt van wat je bedoelde.
 -->
 

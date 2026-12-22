@@ -94,7 +94,7 @@ Verwacht: ........  Gekregen: `30`
 | --- | --- | --- |
 | 1 | Je klikt op uitvoeren. Er draait geen enkele regel. Melding: `SyntaxError: '(' was never closed` | |
 | 2 | Het programma vraagt drie getallen. Bij het tweede typ je `vijf`. Melding: `ValueError: invalid literal for int() with base 10: 'vijf'` | |
-| 3 | Het programma rekent 21% btw bij een prijs van 100 euro. Het print `21`. Er komt geen melding | |
+| 3 | Het programma moet de prijs inclusief 21% btw uitrekenen. Bij een prijs van 100 euro print het `21`. Er komt geen melding | |
 | 4 | Er draait geen enkele regel. Melding: `IndentationError: expected an indented block after 'if' statement on line 1` | |
 | 5 | Het programma moet tellen van 1 tot en met 10. Het blijft eindeloos `1` printen. Er komt geen melding | |
 | 6 | Het programma print drie namen en stopt dan. Melding: `IndexError: list index out of range` | |
@@ -222,7 +222,7 @@ print("Warmste:", warmste(temperaturen))
 | 2 | | | | |
 | 3 | | | | |
 
-**b.** Waarom kom je de drie soorten altijd in deze volgorde tegen?
+**b.** Waarom kwam je de fouten in dit programma in deze volgorde tegen?
 
 **c.** De derde fout zie je niet bij de lijst `[18, 21, 16, 25]`. Leg uit waarom niet.
 

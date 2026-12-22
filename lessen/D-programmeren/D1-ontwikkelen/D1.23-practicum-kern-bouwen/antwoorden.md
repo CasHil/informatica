@@ -349,8 +349,9 @@ DOEL = 30
 def gooi():
     return random.randint(1, 6)
 
-# Speelt één beurt. Geeft de punten van deze beurt terug.
-def speel_beurt():
+# Laat het totaal tot nu toe zien en speelt één beurt. Geeft de punten van deze beurt terug.
+def speel_beurt(totaal):
+    print("Je totaal:", totaal)
     punten = 0
     keuze = "g"
     while keuze == "g":
@@ -375,12 +376,11 @@ def tel_op(beurten):
 
 beurten = []
 while tel_op(beurten) < DOEL:
-    beurten.append(speel_beurt())
-    print("Je totaal:", tel_op(beurten))
+    beurten.append(speel_beurt(tel_op(beurten)))
 print("Je hebt", DOEL, "punten gehaald in", len(beurten), "beurten.")
 ```
 
-Testen met toeval is lastig. Tip voor het tweetal: laat `gooi` tijdens het testen een vast getal teruggeven (`return 4`, daarna `return 1`). Dat is een voorlopige versie die je als proefgegevens gebruikt.
+Testen met toeval is lastig. Tip voor het tweetal: laat `gooi` tijdens het testen een vast getal teruggeven (`return 4`, daarna `return 1`). Test met `return 1` alleen de functie, met `print(speel_beurt(0))`, en zet de `while`-lus van het hoofdprogramma zolang uit met `#`: je haalt dan nooit punten, dus die lus stopt niet. Dat is een voorlopige versie die je als proefgegevens gebruikt.
 
 ### 6 Tekstavontuur
 

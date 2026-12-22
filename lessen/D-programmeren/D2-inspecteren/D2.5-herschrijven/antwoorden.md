@@ -82,7 +82,7 @@ Totaal: 14
 
 ## Opdracht 3
 
-**a.** (T1) Bijvoorbeeld `tel_kinderen`. De naam staat op regel 23 (de `def`), regel 42 (in `bon`), regel 63 (de test) en in de test `tk(twaalf)` van opdracht 2. Vergeet je er één, dan geeft Python een `NameError`, en dan zie je het meteen bij de tests. Een vergeten naam is dus een fout die het vangnet altijd vangt; een vergeten 12 was dat niet.
+**a.** (T1) Bijvoorbeeld `tel_kinderen`. De naam staat op regel 23 (de `def`), regel 42 (in `bon`), regel 63 (de test) en in de test `tk(twaalf)` van opdracht 2. Vergeet je er één, dan geeft Python een `NameError`. In een test zie je dat meteen. Regel 42 staat in `bon`, en die functie heeft geen test: die fout zie je pas als het hoofdprogramma de bon print, na `Alle tests geslaagd`. Lees dus de hele uitvoer.
 
 **b.** (T1) `n` wordt `aantal`, `p` wordt `persoon` (de lijst heet `groep`, één element is een persoon, zoals in de andere functies).
 

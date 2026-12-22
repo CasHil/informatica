@@ -170,7 +170,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 | Bit | bit | Eén 0 of één 1: een kaart die dicht of open ligt | De eerste 1 in 1011 | Het hele getal 1011 |
 | Byte | byte | Acht bits bij elkaar | 10110011 | 1011 (vier bits) |
 | Binair getal | binair getal | Een getal met alleen nullen en enen, waarbij de plek de waarde bepaalt | 1101, dat is 13 | 1101 als duizend honderd en één |
-| Talstelsel | talstelsel | Een manier om getallen te schrijven; het grondtal is het aantal cijfers | Decimaal en binair | Romeinse getallen: elk teken heeft een vaste waarde |
+| Plekstelsel | plekstelsel | Een talstelsel waarin de plek de waarde van een cijfer bepaalt; het grondtal is het aantal cijfers | Decimaal en binair | Romeinse getallen: wel een talstelsel, maar elk teken heeft een vaste waarde |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

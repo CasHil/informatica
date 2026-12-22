@@ -4,9 +4,9 @@ Alle code is uitgevoerd met Python 3.13 op 2026-12-06. Het programma van Sem pri
 
 ## Ontdekken
 
-**a.** (T1) A: een streep. Sem weet niet wat goed is, en dus ook niet wat hij moet houden. B: een streep, of "alle namen". Welke namen? En B gaat over Sem ("je bent slordig"), niet over de code; wie zo'n opmerking krijgt, gaat zich verdedigen. C: regel 4 en 5, en overal waar `s` staat (regel 6 en 7).
+**a.** (T1) A: een streep. Sem weet niet wat goed is, en dus ook niet wat hij moet houden. B: een streep, of "alle namen". Welke namen? En B gaat over Sem ("je bent slordig"), niet over de code; wie zo'n opmerking krijgt, gaat zich verdedigen. C: regel 5, en overal waar `s` staat (regel 6 en 7).
 
-**b.** (I) C noemt de plek (regel 4 en 5), zegt wat de lezer merkte (ik moest de hele lus lezen), en doet een voorstel (`gespaard`). En C gaat over de code, niet over Sem.
+**b.** (I) C noemt de plek (regel 5), zegt wat de lezer merkte (ik moest de hele lus lezen), en doet een voorstel (`gespaard`). En C gaat over de code, niet over Sem.
 
 ## Opdracht 1
 
@@ -42,7 +42,7 @@ Veelgemaakte fouten:
 | Gebruik een for-lus in plaats van while | niet overnemen | Je weet vooraf niet hoeveel weken het wordt; daarvoor is `while` (D1.7, D1.8). Zonder "wat ik merkte" is deze tip smaak |
 | Regel 3: de naam is verwarrend | navragen | Welke naam, `weken` of `doel`? En wat verwachtte de beoordelaar? |
 
-Als Sem ook de tip bij werkt overneemt (een melding bij 0 euro), is dat een wens: het gedrag verandert. Eerst afspreken wat eruit moet komen, bijvoorbeeld -1, dan de test `assert weken(50, 0) == -1`, dan de verandering. Daarna alle tests: dan blijkt dat `kan(50, 0)` nu `True` geeft, want -1 is kleiner dan 10. Ook `kan` moet dus mee veranderen. Dat is precies waarom alle tests opnieuw moeten (D2.4).
+Als Sem ook de tip bij werkt overneemt (een melding bij 0 euro), is dat een wens: het gedrag verandert. Eerst afspreken wat eruit moet komen, bijvoorbeeld -1, dan de test `assert weken(50, 0) == -1`, dan de verandering. Daarna alle tests: die slagen, want geen test roept `kan(50, 0)` aan. Toch geeft `kan(50, 0)` nu `True`, want -1 is kleiner dan 10. Kijk dus ook waar `weken` gebruikt wordt: voeg `assert kan(50, 0) == False` toe, pas `kan` aan en doe alle tests opnieuw (D2.4).
 
 ## Opdracht 2
 

@@ -171,7 +171,7 @@ Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3a. Loop na de vwo-i
 **Slide 18, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat print het programma op de slide? Leg uit. (doel 1, antwoord 7)
-2. `print(totaal)` geeft een `NameError`. Hoe los je dat op? (doel 2)
+2. In `bereken()` staat `totaal = 3 + 4`. Na de aanroep `bereken()` geeft `print(totaal)` een `NameError`. Hoe los je dat op? (doel 2)
 3. Hoe krijgt een functie haar gegevens, en hoe komt de uitkomst terug? (doel 3)
 4. Wat snap je nog niet?
 

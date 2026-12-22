@@ -62,7 +62,7 @@ Veelgemaakte fout bij a: fiets 2 meetellen.
 | stap | doel |
 | --- | --- |
 | meten | geen: meten levert de gegevens |
-| vergelijken | samenvatten: twee gegevens worden één uitspraak (te koud) |
+| vergelijken | samenvatten: twee gegevens worden één uitspraak (te koud). Ook goed, met uitleg: "geen" of "besturen", omdat vergelijken hier een tussenstap is om de verwarming te besturen (zoals op dia 10) |
 | verwarming aan of uit | besturen |
 | opnieuw meten | geen |
 
@@ -75,7 +75,7 @@ Veelgemaakte fout bij a: fiets 2 meetellen.
 | wie | vraag | doel |
 | --- | --- | --- |
 | de bewoner | Was het gisteren warm genoeg in huis? | terugvinden |
-| het energiebedrijf | Hoeveel gas gebruikt deze wijk per dag? | samenvatten |
+| het energiebedrijf | Hoe warm was het gisteren gemiddeld in de huizen in deze wijk? | samenvatten |
 
 Het punt: dezelfde metingen beantwoorden verschillende vragen.
 

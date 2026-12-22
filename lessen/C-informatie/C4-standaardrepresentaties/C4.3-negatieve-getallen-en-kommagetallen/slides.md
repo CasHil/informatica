@@ -58,7 +58,7 @@ build: words
 
 # Een byte met een 1 vooraan is <Marker>negatief</Marker>
 
-Van 10000000 (-128) tot 01111111 (127)
+Negatief: 10000000 (-128) tot en met 11111111 (-1). Alle bytes samen: -128 tot en met 127.
 
 <!--
 ONTDEKKEN deel 1 (0:07 tot 0:08). De ontdekking krijgt een naam: twee-complement. De helft van de bytes (de 128 die met een 1 beginnen) is negatief, de andere helft is 0 of positief. Zo kan een computer met dezelfde optelschakeling optellen en aftrekken.

@@ -104,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A of B: het aantal rijen of kolommen genoemd. C (12): opgeteld in plaats van vermenigvuldigd.
-- Moment 2, B: denkt dat elk getal een sleutel kan zijn. C: zoekt een naam. D: vraag wat "sleutel" betekent.
+- Moment 2, B: denkt dat een getal geen primaire sleutel kan zijn. Wijs op leerling_id in leerlingen: ook een getal, en daar wel de primaire sleutel. C: zoekt een naam. D: vraag wat "sleutel" betekent.
 - Moment 3, ja: de leerling ziet elk id-nummer als een verwijzing. Vraag: "Naar welke andere tabel zou `cijfer_id` wijzen?"
 - Moment 4, A of D: de verkeerde rij in vakken. B (Noor): het vak_id opgezocht in leerlingen.
 - Moment 5, Ravi en Engels: bij cijfer 17 gekeken. Een andere naam: de verkeerde rij in cijfers.

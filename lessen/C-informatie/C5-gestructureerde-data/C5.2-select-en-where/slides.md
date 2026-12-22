@@ -382,7 +382,7 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
 De instructie zeg ik hardop: wat (opdracht 3 voor iedereen; daarna havo 4a en 4b, vwo 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst je buur, dan ik) en klaar (opdracht 6).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met 3a tot en met 3d op papier." Opstarten kost zo'n 3 minuten.
-Tijdsindeling: 3a tot en met 3d vijf minuten op papier, 3e tot en met 3g vier minuten op de computer.
+Tijdsindeling: 3a tot en met 3d vier minuten op papier, 3e tot en met 3g drie minuten op de computer, daarna twee minuten voor 4a en 4b (havo) of 5a tot en met 5c (vwo). Wat niet af is, is huiswerk.
 Valt de computer uit: 3e tot en met 3g doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
 Ik loop eerst langs de leerlingen die bij controle 5 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
 -->
