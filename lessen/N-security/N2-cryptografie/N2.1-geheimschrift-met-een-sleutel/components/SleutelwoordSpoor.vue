@@ -30,10 +30,17 @@ const kolommen = computed(() =>
 )
 const klaar = computed(() => Math.max(0, Math.min(n.value, klik.value - 1)))
 const opvallen = computed(() => klik.value >= n.value + 2)
+const cijfers = computed(() => [...new Set(props.sleutelwoord)].map((k) => `${k} is ${ALFABET.indexOf(k)}`).join(', '))
+const opvalUit = computed(() => [...new Set(kolommen.value.filter((c) => c.l === props.opval).map((c) => c.uit))])
 const gedachte = computed(() => {
-  if (klik.value === 0) return 'Het sleutelwoord is BED. Elke letter van het woord is een sleutel.'
-  if (klik.value === 1) return 'Het sleutelwoord herhaalt zich onder de tekst. A is 0, B is 1, D is 3, E is 4.'
-  if (opvallen.value) return 'Twee keer E, maar twee verschillende letters. Tellen helpt nu niet meer.'
+  if (klik.value === 0) return `Het sleutelwoord is ${props.sleutelwoord}. Elke letter ervan zegt hoeveel plekken je schuift.`
+  if (klik.value === 1) return `Het sleutelwoord staat onder de tekst en herhaalt zich. ${cijfers.value}.`
+  if (opvallen.value) {
+    if (!opvalUit.value.length) return 'Klaar: elke letter is geschoven.'
+    return opvalUit.value.length > 1
+      ? `Dezelfde letter ${props.opval}, maar verschillende uitkomsten. Gewoon tellen helpt nu niet meer.`
+      : `Elke ${props.opval} wordt hier ${opvalUit.value[0]}: tellen werkt nog.`
+  }
   const c = kolommen.value[klik.value - 2]
   return `${c.l} schuift ${c.s} plekken (${c.k}): ${c.uit}.`
 })

@@ -50,11 +50,11 @@
     "component": "Denkstappen",
     "slug": "risico-score-en-reden",
     "titel": "Een risico beoordelen",
-    "intro": "Een nepbericht 'van de bond' vraagt de penningmeester van een zwemclub om de inloggegevens van de trainersapp. Bij elke klik op **Volgende** komt er een vraag met een antwoord bij. Bedenk eerst zelf een antwoord.",
+    "intro": "Een nepbericht 'van de bond' vraagt de zes trainers van een zwemclub om hun inloggegevens van de trainersapp. Bij elke klik op **Volgende** komt er een vraag met een antwoord bij. Bedenk eerst zelf een antwoord.",
     "opdrachten": [
       {
         "vraag": "Hoe zeg je het risico in één zin?",
-        "antwoord": "Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen. Zo weet je waar je over praat."
+        "antwoord": "Als iemand een trainer misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen. Zo weet je waar je over praat."
       },
       {
         "vraag": "Welke kans en welk gevolg krijgt zorg E, en wat is dus het risico?",

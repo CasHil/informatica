@@ -89,7 +89,7 @@ Alle getallen zijn modulo 26.
 
 **a.**
 
-1. (T2) Schuiven van `RHOLF` naar `BLIJF`: R min B is 16, H min L is 22 (want 7 min 11 is min 4, plus 26), O min I is 6, L min J is 2, F min F is 0. Dus 16, 22, 6, 2 en 0.
+1. (T2) Schuiven van `BLIJF` naar `RHOLF`: R min B is 16, H min L is 22 (want 7 min 11 is min 4, plus 26), O min I is 6, L min J is 2, F min F is 0. Dus 16, 22, 6, 2 en 0.
 2. (I) Nee. Voor elk woord van vijf letters bestaat een sleutel die `RHOLF` ervan maakt (zoals hierboven voor `BLIJF`), en elke sleutel is even waarschijnlijk. De uitkomst zegt niets over het bericht. Dit heet een eenmalig sleutelblok en het is de enige versleuteling waarvan het bewezen is dat hij niet te kraken is. Het nadeel: de sleutel is net zo lang als het bericht en moet een keer veilig bij de ander komen.
 
 **b.**

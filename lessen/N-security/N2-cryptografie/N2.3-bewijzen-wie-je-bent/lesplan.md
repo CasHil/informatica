@@ -86,7 +86,7 @@ Laat bij elke demo (slide 5, 8, 10 en 12) eerst voorspellen en daarna een leerli
 | 0 | "Sam heeft een sleutelpaar, net als vorige les. Vorige les sloten we af met het open slot. Nu doen we het andersom: Sam sluit af met zijn eigen sleutel." |
 | 1 | "Eerst de hash van het bericht: een vingerafdruk. 48719fa9." |
 | 2 | "Dan sluit Sam de hash af met zijn private sleutel. Alleen Sam kan dat. Dat is de handtekening." |
-| 3 | "Bericht en handtekening reizen samen. Eve ziet ze, maar kan er niets mee." |
+| 3 | "Bericht en handtekening reizen samen. Eve ziet ze, maar kan het bericht niet veranderen zonder dat het opvalt." |
 | 4 | "Noor maakt zelf de hash van het bericht en opent de handtekening met Sams publieke sleutel. Beide 48719fa9. Gelijk, dus van Sam en niet veranderd." |
 | 5 | "Eve verandert het bericht. Noors hash is nu 7f80ba98, in de handtekening staat 48719fa9. Ongeldig, en een nieuwe handtekening kan Eve niet maken." |
 

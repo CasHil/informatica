@@ -113,7 +113,7 @@ Wat de foute antwoorden zeggen:
 - Moment 2, C of D (120 of 0): de rand gezien als fout; randgevallen horen erbij (D2.3). A: "afwijzen" verkeerd gelezen.
 - Moment 3b, ja: de leerling noemt elke vreemde invoer injectie.
 - Moment 3, B (het scherm mooier): de leerling denkt aan het uiterlijk. C of D: een langere naam of kleine letters veranderen niets aan de opdracht.
-- Moment 4, A (wachten): wachten tot de schade er is. B: de reparatie bestaat al. C: weggooien helpt niet.
+- Moment 4, A (wachten): wachten tot de schade er is. B: de reparatie bestaat al. C: de bibliotheek niet meer noemen verandert niets; de zwakke code zit nog in je programma.
 - Moment 5, "een groot getal" zonder reden: vraag "Wat breekt er dan, en welke eigenschap raakt het?"
 
 **Slide 17, 5 minuten: werkblad opdracht 1, een kortingsfunctie.**

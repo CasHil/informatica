@@ -128,7 +128,7 @@ UITLEG stap 1 en VOORDOEN (0:13 tot 0:19). Eén klik per denkstap. Ik zeg elke s
 Klik 0: "Sam heeft een sleutelpaar, net als vorige les. De private sleutel blijft bij hem, de publieke is voor iedereen. Ik let op: vorige les sloten we af met het open slot. Nu doen we het andersom: Sam sluit af met zijn eigen sleutel."
 Klik 1: "Eerst de hash van het bericht: een vingerafdruk. 48719fa9."
 Klik 2: "Dan sluit Sam de hash af met zijn private sleutel. Alleen Sam kan dat. Dat is de handtekening."
-Klik 3: "Bericht en handtekening reizen samen. Eve ziet ze, maar kan er niets mee."
+Klik 3: "Bericht en handtekening reizen samen. Eve ziet ze, maar kan het bericht niet veranderen zonder dat het opvalt."
 Klik 4: "Noor doet twee dingen. Eén: ze maakt zelf de hash van het bericht. Twee: ze opent de handtekening met Sams publieke sleutel. Beide 48719fa9. Gelijk, dus van Sam en niet veranderd."
 Klik 5: "Eve verandert het bericht. Noors hash is nu 7f80ba98. In de handtekening staat 48719fa9. Niet gelijk: ongeldig. Eve kan geen nieuwe handtekening maken, want ze heeft Sams private sleutel niet."
 De klas let op de twee hashes naast elkaar; een leerling verklaart waarom Eve geen nieuwe handtekening kan maken.

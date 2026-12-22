@@ -119,7 +119,7 @@ def aantal_ingangen(systeem):
 
 ## Opdracht 5: afwegen of kleiner beter is (vwo)
 
-Een collega zegt: "Haal de app weg, dan heeft de kantine geen aanvalsoppervlak meer op internet."
+Een collega zegt: "Haal de app weg, dan is het aanvalsoppervlak van de kantine op internet een stuk kleiner."
 
 **a.** Geef twee redenen waarom dat een goed idee is. ........
 

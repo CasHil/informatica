@@ -31,7 +31,7 @@ const stappen = [
   {
     onderweg: { b: 'Betaal Noor 500 euro', s: '8d34d6fa', veranderd: true },
     check: { eigen: '8d34d6fa', ok: true },
-    zin: 'Maar Noor kent het geheim ook, want zij moet kunnen controleren. Zij maakt een geldig stempel.',
+    zin: 'Wil Noor ook kunnen controleren, dan krijgt zij het geheim. Dan kan zij zelf een geldig stempel maken.',
   },
   {
     onderweg: { b: 'Betaal Noor 500 euro', s: '8d34d6fa', veranderd: true },
