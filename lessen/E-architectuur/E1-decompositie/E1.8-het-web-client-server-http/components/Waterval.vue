@@ -24,7 +24,7 @@ const zinnen = [
   'Eerst DNS: de naam wordt een adres. Dat is nog geen HTTP-verzoek.',
   'Dan het verzoek om de HTML. De browser leest die pas als hij binnen is.',
   'In de HTML staan drie bestanden. Voor elk stuurt de browser een nieuw verzoek.',
-  'Alles is binnen. Nu pas tekent de browser de pagina. Eén pagina, vier verzoeken.',
+  'Alles is binnen: de pagina is compleet. De tekst zag je vaak al eerder. Eén pagina, vier verzoeken.',
 ]
 const kolom = 100
 </script>
@@ -43,7 +43,7 @@ const kolom = 100
         </div>
       </div>
       <div class="wv-rij wv-klaar" :class="{ 'is-aan': stap >= 4 }">
-        <div class="wv-naam">Pagina getoond</div>
+        <div class="wv-naam">Pagina compleet</div>
         <div class="wv-code" />
         <div class="wv-baan"><div class="wv-streep" :style="{ left: `${(6 / 7) * 100}%` }" /></div>
       </div>

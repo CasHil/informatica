@@ -115,7 +115,7 @@ Wat een fout antwoord betekent:
 
 1. Jij doet het voor: "Ik wil de woorden die op b eindigen. De ring moet om de toestand die zegt: het laatste was een b." Klik 1. Test aab (ja), aba (nee), het lege woord (nee).
 2. Samen: "Nu de woorden die niet op b eindigen." De klas zegt waar de ring heen moet. Klik 2. Test aab (nee) en het lege woord (ja).
-3. Alleen: opdracht 1e, de woorden die op a eindigen. Met de ring om niet b wordt ook het lege woord geaccepteerd, dus de regel klopt niet precies. De oplossing is een derde toestand: de begintoestand zonder ring, zodat het lege woord wordt afgewezen.
+3. Alleen: opdracht 1e, de woorden die op a eindigen. Met de ring om niet b wordt ook het lege woord geaccepteerd, dus de regel klopt niet precies. De oplossing: de begintoestand mag geen ring hebben, zodat het lege woord wordt afgewezen. Dat kan met twee toestanden: niet a (begintoestand, geen ring) en a (ring). Bij a ga je altijd naar a, bij b altijd naar niet a.
 
 ## Zelfstandig werken
 

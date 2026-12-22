@@ -332,7 +332,7 @@ clicks: 1
 CONTROLE 4 en 4b (0:28 tot 0:30). Doel 3. Tel per cirkel: gezond raak en genees, gewond raak en genees, dood alleen raak. Antwoord D.
 Wie B kiest, telt de pijl genees van gewond naar gezond bij gezond mee: wijs alleen de pijlen aan die uit gezond vertrekken (raak en genees, elk één). Wie C kiest, ziet niet dat gewond zowel raak als genees heeft: tel per cirkel de pijlen die eruit gaan.
 Wie A kiest, vindt dat de spelfiguur toch dood blijft. Ook dan moet er een pijl zijn, anders weet de machine niet wat hij moet doen.
-CONTROLE 4b (wisbordje): "Drie toestanden en twee symbolen: is een tekening met vijf pijlen compleet? Ja of nee." Goed: nee, compleet is zes pijlen, per cirkel één per symbool.
+CONTROLE 4b (wisbordje): "Drie toestanden en twee symbolen: is een tekening met vijf overgangen compleet? Ja of nee." Goed: nee, compleet is zes overgangen, per cirkel één per symbool. Een pijl met "A, B" telt voor twee, dus een tekening met vijf pijlen kan wel compleet zijn.
 Minder dan 80% goed: tel samen de pijlen bij dood en daarna bij gewond.
 Ik ga alleen verder met het begeleid tekenen als dit goed gaat.
 -->

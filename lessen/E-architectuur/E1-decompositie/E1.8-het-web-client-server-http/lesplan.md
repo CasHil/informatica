@@ -86,7 +86,7 @@ Zeg bij slide 3 dat het antwoord een ingekort voorbeeld is: het echte heeft meer
 | 1 | "De host is een naam. Een router kan er niets mee, dus eerst DNS. Dat is nog geen HTTP." |
 | 2 | "Nu het verzoek om de HTML. Welke plaatjes erbij horen, weet ik nog niet: dat staat in de HTML." |
 | 3 | "Ik lees de HTML en zie drie bestanden. Voor elk stuur ik een verzoek, en die lopen tegelijk." |
-| 4 | "Pas als alles binnen is, teken ik de pagina. Eén pagina, vier verzoeken." |
+| 4 | "Nu is alles binnen en is de pagina compleet. De tekst zie je vaak al eerder, plaatjes komen erbij. Eén pagina, vier verzoeken." |
 
 Vanaf klik 3 voorspelt de klas de volgende regel. Laat daarna, als het kan, het tabblad Netwerk in de ontwikkelaarstools zien (F12).
 

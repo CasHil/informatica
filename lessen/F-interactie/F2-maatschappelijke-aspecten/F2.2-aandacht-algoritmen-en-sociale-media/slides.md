@@ -165,7 +165,7 @@ build: words
 UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: waarom kijktijd het doel is.
 De app is gratis voor jou. Adverteerders betalen voor elke advertentie die jij ziet. Meer tijd in de app is meer advertenties. Dit heet een verdienmodel.
 Ik zeg erbij: dit is geen geheim en niet "slecht" op zichzelf: kranten en televisie werkten ook zo. Het nieuwe is hoeveel en hoe precies de app kan sturen.
-CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Een app is gratis te downloaden. Heeft die app dan geen verdienmodel, ja of nee?" Goed: nee, de app verdient aan advertenties. Wie ja kiest, denkt dat gratis betekent dat niemand betaalt. Onder de 80%: vergelijk met een gratis krant vol advertenties.
+CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?" Goed: ja, de app verdient aan advertenties. Wie nee kiest, denkt dat gratis betekent dat niemand betaalt. Onder de 80%: vergelijk met een gratis krant vol advertenties.
 -->
 
 ---

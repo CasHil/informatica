@@ -136,7 +136,7 @@
         "antwoord": "Nee. R1 had al een reserveregel, en R4 en R3 deden hun gewone werk. Niemand hoefde de hele route te kennen."
       }
     ],
-    "kern": "Elke router kent alleen de volgende stap, en heeft voor een storing een reserveregel in zijn tabel. Zo vindt het pakketje toch een weg, zonder dat iemand de hele route plant.",
+    "kern": "Elke router kent alleen de volgende stap. R1 had hier een reserveregel voor als R2 uitvalt. Zo kwam het pakketje toch aan, zonder dat iemand de hele route plande.",
     "begrippen": [
       {
         "term": "Router",

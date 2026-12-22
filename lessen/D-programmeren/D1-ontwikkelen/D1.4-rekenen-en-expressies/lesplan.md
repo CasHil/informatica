@@ -78,7 +78,7 @@ Helpende vragen: "Hoe wist je dat het geen 4 uur was?" en "Wat doe je met die la
 
 **Slides 9 en 11, 3 minuten.** Zeg bij `**` hardop: "2 keer 2 keer 2." Keer is altijd een sterretje.
 
-**Slide 15, 3 minuten.** Laat voorspellen wat er in `uren` komt en klik door. Sluit af met moment 5 op het wisbordje: "Is `print(uren)` een expressie, ja of nee?" (nee: een expressie zoals `minuten % 60` rekent Python uit tot één waarde, `print` zet iets op het scherm).
+**Slide 15, 3 minuten.** Laat voorspellen wat er in `uren` komt en klik door. Sluit af met moment 5 op het wisbordje: "Is de hele regel `uren = minuten // 60` een expressie, ja of nee?" (nee: alleen `minuten // 60` is de expressie; de regel bewaart de waarde in `uren`).
 
 **Verbinding:** koppel op slide 5 de balk aan `//` en `%`: dezelfde verdeling als plaatje en als code. Koppel op slide 15 de expressie aan `x = x + 1` uit D1.2: eerst rechts uitrekenen, dan bewaren.
 
@@ -122,7 +122,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | `7 / 2`, `6 / 2`, `7 // 2`, `7 % 2` | 3.5, 3.0, 3 en 1 | 1 | Extra: wat print `print(10 / 5)`? (`2.0`) |
 | 3 | 10 | `2 + 3 * 4`: 20 of 14? | 14 | 2 | De animatie laat het zien |
 | 4 | 14 | `10 - 4 / 2` | B (`8.0`) | 1 en 2 | Samen op het bord uitschrijven |
-| 5 | 15 | Is `print(uren)` een expressie, ja of nee? | Nee | 2 | Zet `minuten % 60` en `print(uren)` naast elkaar: welke levert één waarde op? |
+| 5 | 15 | Is de hele regel `uren = minuten // 60` een expressie, ja of nee? | Nee | 2 | Zet `minuten // 60` en `uren = minuten // 60` naast elkaar: welke reken je alleen uit, en welke bewaart ook iets? |
 | 6 | 16 | Opdracht 1d: `1 + 2 ** 3 / 4` | `3.0` | 1 en 2 | 1d samen op het bord |
 
 Wat een fout antwoord betekent:
@@ -130,7 +130,7 @@ Wat een fout antwoord betekent:
 - Moment 1, B (3.4 en 0): gewoon gedeeld. C (2 en 3): de tekens omgewisseld. D (3 en 5): de rest is altijd kleiner dan het getal waardoor je deelt.
 - Moment 2, `3` bij `6 / 2`: goed gerekend, het type vergeten. `3.5` of `4` bij `7 // 2`: gewoon gedeeld of afgerond.
 - Moment 4, A (`3.0`): van links naar rechts. C (`8`): het kommagetal vergeten. D (`3`): beide fouten.
-- Moment 5, ja: de leerling ziet elk stuk code als een expressie. Een expressie zoals `minuten % 60` levert één waarde op; `print` zet alleen iets op het scherm.
+- Moment 5, ja: de leerling ziet de hele toekenning als expressie. Alleen `minuten // 60`, rechts van `=`, is de expressie; de regel als geheel bewaart die waarde in `uren`.
 - Moment 6, `3`: het kommagetal vergeten. `6.75`: van links naar rechts. `2.5`: `**` gelezen als keer.
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
@@ -181,7 +181,7 @@ Na de les: vraag 1 goed … %, 14 en 14 … %. Vraag 2 goed … %, `3` … %. Vr
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Expressie | expressie | Code die Python uitrekent tot één waarde | `minuten // 60` | Een regel met `print` |
+| Expressie | expressie | Code die Python uitrekent tot één waarde | `minuten // 60` | De hele regel `uren = minuten // 60` |
 | Rest | rest | Wat overblijft als je in hele keren verdeelt, met `%` | `200 % 60` is 20 | Het stuk achter de komma |
 | Kommagetal | kommagetal (type `float`) | Een getal met een punt erin | `3.0` | `3` |
 

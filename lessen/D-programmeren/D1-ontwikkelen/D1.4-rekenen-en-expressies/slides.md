@@ -277,7 +277,7 @@ Klik 1 en 2: Python kijkt eerst in het vakje en zet de waarde op de plek van de 
 Klik 3 en 4: dan rekent hij de som uit tot er één waarde over is.
 Klik 5: nu pas gaat die waarde het vakje in. In het vakje zit 3, niet de som.
 Verbinding: dit zagen we al bij x = x + 1 in D1.2: eerst rechts uitrekenen. Het geldt overal waar een expressie staat, ook tussen de haakjes van print().
-CONTROLE 5, wisbordje: "Is print(uren) een expressie, ja of nee?" (nee: een expressie zoals minuten % 60 rekent Python uit tot één waarde, print zet iets op het scherm).
+CONTROLE 5, wisbordje: "Is de hele regel uren = minuten // 60 een expressie, ja of nee?" (nee: alleen minuten // 60 is de expressie; de regel bewaart de waarde in uren).
 -->
 
 ---

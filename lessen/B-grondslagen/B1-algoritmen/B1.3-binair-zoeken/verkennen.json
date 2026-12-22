@@ -67,7 +67,7 @@
       },
       {
         "vraag": "Zet het getal dat je zoekt op **3**, het kleinste getal. Hoeveel vergelijkingen kost het nu? En met **70**, het grootste?",
-        "antwoord": "Allebei 4. Bij binair zoeken staat het getal aan de rand niet achteraan in de rij: je vindt het even snel als een getal in het midden."
+        "antwoord": "Allebei 4. Lineair zoeken heeft voor 3 maar 1 vergelijking nodig en voor 70 wel 15. Binair zoeken heeft voor beide randen 4 vergelijkingen nodig: dat is het ergste geval bij deze rij. Het middelste getal (31) vind je al in 1 keer."
       },
       {
         "vraag": "Zoek een getal dat **niet** in de rij staat, bijvoorbeeld 30. Wat gebeurt er met laag en hoog aan het eind?",
@@ -94,7 +94,7 @@
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel vergelijkingen heb je in het ergste geval nodig bij een rij van 1000? Klik daarna op 1000.",
-        "antwoord": "10. Na 10 keer halveren blijft er van 1000 nog maar één over."
+        "antwoord": "10. Na 9 keer halveren is er nog maar één over, en ook dat getal moet je nog bekijken."
       },
       {
         "vraag": "Van 1000 naar 1 miljoen is 1000 keer zo veel. Hoeveel vergelijkingen komen erbij?",
@@ -102,7 +102,7 @@
       },
       {
         "vraag": "Klik op 8 miljard, ongeveer alle mensen op aarde. Waarom zijn het er zo weinig?",
-        "antwoord": "33. Elke vergelijking halveert wat er over is. Je telt dus hoe vaak je kunt halveren tot er één over is, en niet hoeveel elementen er zijn."
+        "antwoord": "33. Elke vergelijking halveert wat er over is. Je telt dus hoe vaak je kunt halveren tot er één over is, plus 1 voor dat laatste getal, en niet hoeveel elementen er zijn."
       }
     ],
     "kern": "Een twee keer zo lange rij kost binair zoeken maar één vergelijking extra. Daarom blijft het snel, ook bij enorme rijen. Vwo: dat aantal is ⌊log₂ n⌋ + 1."
