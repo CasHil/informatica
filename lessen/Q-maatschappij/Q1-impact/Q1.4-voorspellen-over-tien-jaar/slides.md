@@ -259,7 +259,7 @@ Ik zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Dan maak je opdracht 5. Ik kijk mee.
+Klaar? Havo: opdracht 4. Vwo: opdracht 2. Ik kijk mee.
 
 </div>
 
@@ -267,7 +267,7 @@ Klaar? Dan maak je opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als bij het wij-doen-moment de handen omhoog gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 2). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij de controles twijfelden. Havo kiest een techniek uit opdracht 3 en maakt één keten; vwo maakt twee takken en doet opdracht 4.
 Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 -->

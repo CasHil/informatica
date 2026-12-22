@@ -151,7 +151,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten: opdracht 3 en 4.** Zeg bij 0:42: "De laatste twee minuten zijn voor het logboek."
 
-**Slide 16, 2 minuten.** Leerlingen leggen het werkblad op een stapel. Teken mijlpaal 3 af als alle vijf de delen er met minstens een zin staan. Noem de inleverdag.
+**Slide 16, 2 minuten.** Leerlingen laten hun werkblad zien. Teken mijlpaal 3 af als alle vijf de delen er met minstens een zin staan en geef het werkblad meteen terug: ze maken het thuis af en leveren het op de inleverdag in. Noem die dag.
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -190,7 +190,7 @@ Kan de leerling vraag 1 en 2 goed uitleggen, dan is het eigen werk. Lukt dat nie
 **Slide 17, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Noem de vijf delen van een standpunt. (doel 1; fout: "inleiding, kern, slot", of het tegenargument vergeten)
-2. Maak een feit van: "Veel jongeren gamen te veel." (doel 2; een zin met een getal, een bron en een jaar; "nakijken:" mag)
+2. Maak een feit van: "Veel jongeren gamen te veel." (doel 2; een zin die een lezer kan nakijken, met een bron en een jaar; "nakijken:" mag)
 3. Wat doe je met een tegenargument? (doel 3; noemen en erop antwoorden met een reden, of toegeven wat klopt)
 4. Wat neem je mee uit thema Q?
 

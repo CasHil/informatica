@@ -59,7 +59,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:05 tot 0:11). Eerst vraag ik de klas: "Wie heeft een rechte lijn? Een lijn die steeds steiler wordt? Een lijn die afvlakt?" De klas steekt de hand op en ik noteer de aantallen op het bord.
-Klik 1: lineair, elk jaar 70 erbij (160 min 90). In 2036: 860 scholen. Klik 2: exponentieel, elk jaar ongeveer 1,93 keer zoveel (de factor van 2021 naar 2026). In 2029 al meer dan 1000 scholen, en dat kan niet: er zijn er maar 1000. Klik 3: verzadiging, er is een grens van 400 (budget en lessen); in 2036 komt die uit op 400. Alle drie passen bij de zes punten (of komen er dichtbij).
+Klik 1: lineair, elk jaar 70 erbij (160 min 90). In 2036: 860 scholen. Klik 2: exponentieel, elk jaar ongeveer 1,93 keer zoveel (de factor van 2021 naar 2026). In 2029 al meer dan 1000 scholen, en dat kan niet: er zijn er maar 1000. Klik 3: verzadiging, er is een grens van 400 (budget en lessen); in 2036 komt die uit op 400. Exponentieel en verzadiging passen ongeveer bij de zes punten; lineair trekt alleen de laatste stap door.
 Ik zeg waarop de klas let: waar elke lijn in 2036 uitkomt en welke aanname erbij hoort. Na klik 4 verklaart een leerling waarom de exponentiële lijn onmogelijk is, en een tweede leerling zegt dat in eigen woorden na.
 Ik vraag: "Welke is de goede?" De klas stemt en verdedigt haar keuze. Pas daarna doe ik klik 4: de aannames.
 De ontdekking: de gegevens geven geen antwoord. De aanname geeft het antwoord.

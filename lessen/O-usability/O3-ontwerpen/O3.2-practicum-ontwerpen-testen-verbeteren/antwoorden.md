@@ -31,7 +31,7 @@ Vragen bij mijlpaal 3 (een per leerling, ik kies): "Waarom staat dit probleem bo
 | Scherm | Titel | Wat staat erop? | Tik op | Gaat naar |
 | --- | --- | --- | --- | --- |
 | 1 | Kies uur | Dagen en uren; "Morgen" in groot lettertype; een rij per uur met knop Kies | Kies bij 10 uur | 2 |
-| 2 | Kies plek | Drie plekken met kleur en het woord "vrij" of "bezet"; knop Boek deze plek groot onderaan | Boek deze plek | 3 (of 4 bij een bezette plek) |
+| 2 | Kies plek | Drie plekken die er hetzelfde uitzien, met alleen in kleine grijze letters "vrij" of "bezet"; knop Boek deze plek groot onderaan | Boek deze plek | 3 (of 4 bij een bezette plek) |
 | 3 | Gelukt | "Je plek: tafel 4, morgen 10 uur" en knop Klaar | Klaar | einde |
 | 4 | Mislukt | "Deze plek is net bezet. Kies een andere." en knop Terug, op dezelfde plek als Boek | Terug | 2 |
 

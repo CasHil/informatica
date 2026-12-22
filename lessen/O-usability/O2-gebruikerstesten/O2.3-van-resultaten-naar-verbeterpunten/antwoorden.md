@@ -8,7 +8,7 @@ Wat de notities werkelijk zijn:
 
 | Probleem | Notities | Testers | Ernst | Score |
 | --- | --- | --- | --- | --- |
-| A Reserveerknop zit onder in beeld | 1, 2, 3, 4 | Sam, Daan, Yara, Mo (4 van 5) | 3 (Daan gaf op) | 12 |
+| A Reserveerknop staat buiten beeld, onder aan de pagina | 1, 2, 3, 4 | Sam, Daan, Yara, Mo (4 van 5) | 3 (Daan gaf op) | 12 |
 | B Klok betekent "verlengen" niet | 7, 8, 9 | Sam, Daan, Mo (3 van 5) | 3 (taak 2 mislukt bij 3 van 5) | 9 |
 | C Reserveren geeft geen teken | 5, 6 | Sam, Yara (2 van 5) | 2 (een dubbele reservering is terug te draaien) | 4 |
 | D Kleur is lelijk | 10 | Noor (1 van 5) | 1 (smaak, geen probleem voor de taak) | 1 |
@@ -85,10 +85,10 @@ Wat telt: een getal bij het bewijs, een verandering die je kunt tekenen (kleur, 
 
 ## Exit-ticket
 
-1. (T1) Doel 1. Twee stippen: onder Sam en onder Yara; drie lege vakjes (Noor, Daan, Mo). "2 van 5." Veelgemaakte fouten: een stip bij alle vijf of bij Noor, Daan en Mo (de testers zonder probleem).
-2. (T1) Doel 2. Score: 2 × 2 = **4**. Veelgemaakte fouten: 2 of 5 (aantal testers of ernst plus testers), 22.
+1. (T1) Doel 1. Drie stippen: onder Sam, Noor en Yara; twee lege vakjes (Daan, Mo). "3 van 5." Veelgemaakte fouten: een stip bij alle vijf of bij Daan en Mo (de testers zonder probleem).
+2. (T1) Doel 2. Score: 2 × 3 = **6**. Veelgemaakte fouten: 5 (optellen), 3 (alleen het aantal testers), 23 (de cijfers achter elkaar).
 3. (T1) Doel 2. **Ja.** Ernst 4 gaat mee, ook bij één tester: een ramp laat je niet liggen. Een leerling die "nee" schrijft omdat score 4 laag is, ziet de score als wet.
-4. (T2) Doel 3. Voorbeeld: Bewijs: 2 van 5 testers typten "Oplader" met een hoofdletter en vonden niets; ze tikten het opnieuw in. Verandering: het zoekveld maakt geen verschil tussen hoofdletters en kleine letters. Controle: volgende test, taak 1: 5 van 5 vinden de oplader bij de eerste zoekopdracht, ook met een hoofdletter. Veelgemaakte fouten: een wens ("maak de zoekbalk beter"), een controle zonder getal ("kijken of het werkt"), bewijs zonder aantal.
+4. (T2) Doel 3. Voorbeeld: Bewijs: 3 van 5 testers typten "Oplader" met een hoofdletter en vonden niets; ze tikten het opnieuw in. Verandering: het zoekveld maakt geen verschil tussen hoofdletters en kleine letters. Controle: volgende test, taak 1: 5 van 5 vinden de oplader bij de eerste zoekopdracht, ook met een hoofdletter. Veelgemaakte fouten: een wens ("maak de zoekbalk beter"), een controle zonder getal ("kijken of het werkt"), bewijs zonder aantal.
 5. Vrije vraag; sorteer op vraag 4 (zie het lesplan).
 
 ## Bij de slides

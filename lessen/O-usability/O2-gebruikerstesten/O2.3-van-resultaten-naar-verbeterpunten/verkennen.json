@@ -18,7 +18,7 @@
     "onderschriften": [
       "Twaalf losse notities van vijf testers (Sam, Noor, Daan, Yara en Mo). Er staan problemen in, maar ze staan door elkaar en sommige notities gaan over hetzelfde.",
       "Je legt notities bij elkaar die dezelfde oorzaak hebben. Zo worden het zes problemen, A tot en met F. Een stip betekent: deze tester kwam dit probleem tegen.",
-      "Per probleem tel je hoeveel van de vijf testers het tegenkwamen. F, het tabblad Mijn leningen, kwam bij alle 5 voor. A, de reserveerknop onder in beeld, bij 4 van 5, en de klok bij 3 van 5.",
+      "Per probleem tel je hoeveel van de vijf testers het tegenkwamen. F, het tabblad Mijn leningen, kwam bij alle 5 voor. A, de reserveerknop die buiten beeld staat, bij 4 van 5, en de klok bij 3 van 5.",
       "Bij elk probleem komt de ernst, van 1 tot 4. Afzeggen zonder vraag vooraf (E) heeft ernst 4: de reservering is weg en komt niet terug. Het tabblad en de kleur zijn ernst 1.",
       "De score is de ernst maal het aantal testers: A is 3 × 4 = 12, B is 3 × 3 = 9, F is 1 × 5 = 5, E is 4 × 1 = 4, C is 2 × 2 = 4 en D is 1 × 1 = 1. De rijen staan nu op volgorde van de score. Bij gelijke score gaat de ernst voor, dus E staat boven C.",
       "Wat je aanpakt: de bovenste drie (A, B en F) en ook E, want ernst 4 is een ramp en die laat je nooit liggen. C en D worden grijs: die komen later."
@@ -27,7 +27,7 @@
     "opdrachten": [
       {
         "vraag": "Stap 1: de notities zijn samengevoegd tot zes problemen, A tot en met F. Welk probleem kwam bij de meeste testers voor?",
-        "antwoord": "F, het tabblad Mijn leningen valt niet op: alle 5 testers. Daarna A, de reserveerknop onder in beeld: 4 van 5."
+        "antwoord": "F, het tabblad Mijn leningen valt niet op: alle 5 testers. Daarna A, de reserveerknop die buiten beeld staat: 4 van 5."
       },
       {
         "vraag": "Stap 2 en 3: bij elk probleem staat ook de ernst, van 1 tot 4. Welk probleem is het ernstigst, en hoeveel testers kwamen het tegen?",

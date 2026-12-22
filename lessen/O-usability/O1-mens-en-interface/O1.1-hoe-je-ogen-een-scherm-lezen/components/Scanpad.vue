@@ -17,13 +17,13 @@ const W = computed(() => (smal.value ? Math.max(300, stageB.value - 40) : 800))
 
 // Positions follow the layout of Webwinkel (narrow layout under 700px stage width).
 const punten = computed(() => smal.value
-  ? [{ x: 217, y: 251 }, { x: 130, y: 63 }, { x: 229, y: 115 }, { x: 92, y: 152 }, { x: 289, y: 159 }]
+  ? [{ x: 217, y: 251 }, { x: 130, y: 63 }, { x: 229, y: 115 }, { x: 92, y: 152 }, { x: 289, y: 199 }]
   : [
     { x: 410, y: 241 }, // knop
     { x: 350, y: 80 },  // titel
     { x: 350, y: 134 }, // prijs
     { x: 190, y: 180 }, // foto
-    { x: 350, y: 179 }, // levering
+    { x: 350, y: 199 }, // levering
   ])
 const H = computed(() => (smal.value ? 345 : 340))
 const gedachten = [

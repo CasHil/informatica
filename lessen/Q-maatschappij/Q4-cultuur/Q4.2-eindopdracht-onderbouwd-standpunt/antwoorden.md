@@ -19,7 +19,7 @@ Opdracht 1 tot en met 3 hebben geen vast antwoord: het uitgewerkte standpunt hie
 
 ## Bij de slide met A en B (slide 4)
 
-B heeft vijf dingen die A niet heeft, in deze volgorde: een standpunt, een argument met een feit (1 op 5 spelers, enquête 2025), een tegenargument ("sommigen zeggen: het is verslavend"), een weerwoord (een pauze is begrensd) en een maatregel of voorwaarde. Een goed antwoord van een leerling noemt minstens de reden en het feit; het tegenargument komt vaak pas bij de labels.
+A heeft alleen een standpunt en stellige beweringen, zonder feit dat je kunt nakijken. B heeft ook een standpunt, en daarbij: een argument met een feit (1 op 5 spelers, enquête 2025), een tegenargument ("sommigen zeggen: het is verslavend"), een weerwoord (een pauze is begrensd), een maatregel of voorwaarde en een conclusie met zekerheid. Een goed antwoord van een leerling noemt minstens de reden en het feit; het tegenargument komt vaak pas bij de labels.
 
 ## Het volledige beoordelingsmodel
 
@@ -68,16 +68,16 @@ Stelling: "In de pauze mag je op school niet gamen." In een eigen standpunt staa
 **2 Argumenten.**
 
 - Maatschappij (wie verliest, keten met "dus"): een verbod treft leerlingen die thuis geen computer hebben, want zij spelen alleen in de pauze met vrienden; dus verdwijnt hun enige speeltijd, dus missen zij ook het contact met vrienden dat daaruit komt (vervolgeffect, niveau 3). Feit: op het Berkenlaan College is dat 1 op 5 spelers (enquête onder de leerlingen, 2025).
-- Recht (wat mag): een school mag regels voor de pauze stellen, maar leerlingen spelen op hun eigen telefoon; de regel moet in het reglement staan en iedereen moet hem kunnen kennen. Wie een telefoon afpakt zonder dat de regel dat zegt, riskeert schade aan het toestel te moeten vergoeden (aansprakelijkheid, Q2.2). Feit: nakijken: wat staat er in het schoolreglement en wie mag het wijzigen (bron en jaar zoeken).
-- Cultuur (wat komt erbij, wat verdwijnt, voor wie): gamen is voor veel jongeren een gedeelde bezigheid, net als muziek delen; een verbod laat een gezamenlijke bezigheid verdwijnen voor de leerlingen die samen spelen. Feit: nakijken: een onderzoek naar de plek van games in vrije tijd van jongeren (bron en jaar zoeken).
+- Recht (wat mag): een school mag regels voor de pauze stellen, maar leerlingen spelen op hun eigen telefoon; de regel moet in het reglement staan en iedereen moet hem kunnen kennen. Wie een telefoon afpakt zonder dat de regel dat zegt, riskeert schade aan het toestel te moeten vergoeden (aansprakelijkheid, Q2.2). Feit (verzonnen voorbeeld): volgens het schoolreglement van het Berkenlaan College (2025) mag alleen de schoolleiding de pauzeregels wijzigen.
+- Cultuur (wat komt erbij, wat verdwijnt, voor wie): gamen is voor veel jongeren een gedeelde bezigheid, net als muziek delen; een verbod laat een gezamenlijke bezigheid verdwijnen voor de leerlingen die samen spelen. Wat erbij komt: leerlingen uit verschillende klassen leren elkaar kennen. Feit (verzonnen voorbeeld): de helft van de spelers speelt in de pauze met leerlingen uit een andere klas (enquête Berkenlaan College, 2025).
 
 **3 Tegenargument en weerwoord.** Sommigen zeggen: gamen is verslavend en leidt af. Dat is een serieus punt, want sommige spelers verliezen de tijd uit het oog. Maar een pauze is begrensd (twintig minuten), en verslaving gaat over uren thuis; een verbod in de pauze raakt die uren niet.
 
-**4 Voorwaarde of maatregel.** In plaats van een verbod: een sociale maatregel (afspraken in de klas over tijd en plek) en een technische (de schoolwifi niet voor games blokkeren, maar wel een tijdslimiet in de pauze). Dat houdt urenlang spelen tegen. Het gat: leerlingen kunnen mobiel internet gebruiken, dus de maatregel werkt alleen als de klas hem steunt.
+**4 Voorwaarde of maatregel.** In plaats van een verbod: een sociale maatregel (afspraken in de klas over tijd en plek) en een technische (de schoolwifi niet voor games blokkeren, maar wel een tijdslimiet in de pauze). Dat houdt tegen dat de hele pauze aan gamen opgaat. Het gat: leerlingen kunnen mobiel internet gebruiken, dus de maatregel werkt alleen als de klas hem steunt.
 
-**5 Conclusie met zekerheid.** Ik concludeer dat een verbod meer kost dan oplevert. Dat bewijst wel dat ten minste een op de vijf spelers op het Berkenlaan College er geen alternatief voor heeft; het bewijst niet dat gamen goed is voor leerlingen of dat een verbod nooit werkt. Ik ben redelijk zeker, omdat één enquête op één school staat en niet voor alle scholen geldt.
+**5 Conclusie met zekerheid.** Ik concludeer dat een verbod meer kost dan oplevert. Mijn feit laat wel zien dat volgens de enquête 1 op 5 spelers op het Berkenlaan College thuis geen computer heeft; het bewijst niet dat zij nergens anders kunnen spelen, dat gamen goed is voor leerlingen of dat een verbod nooit werkt. Ik ben redelijk zeker, maar niet heel zeker: ik heb maar één enquête van één school, en die zegt niets over andere scholen.
 
-Wat een vwo-versie meer heeft: een vierde argument (privacy: welk gegeven de school over wie wat speelt zou moeten verzamelen om het verbod te handhaven, welke maatregel dat beperkt en wat het gat is) en bij het maatschappij-argument een signaal (het aantal leerlingen dat in de pauze nog samen speelt, na een half jaar), een weerwoord met een feit, en een onderzoeksplan bij de maatregel: doel (minder uren), meting (aantal minuten in de pauze, twee maanden voor en na), vergelijking (een klas zonder maatregel). In de conclusie komt erbij: "dit wil ik nog weten: gebeurt het gamen dan thuis meer?".
+Wat een vwo-versie meer heeft: een vierde argument (privacy: welk gegeven de school over wie wat speelt zou moeten verzamelen om het verbod te handhaven, welke maatregel dat beperkt en wat het gat is) en bij het maatschappij-argument een signaal (het aantal leerlingen dat in de pauze nog samen speelt, na een half jaar), een weerwoord met een feit, en een onderzoeksplan bij de maatregel: doel (minder gamen in de pauze), meting (aantal minuten in de pauze, twee maanden voor en na), vergelijking (een klas zonder maatregel). In de conclusie komt erbij: "dit wil ik nog weten: gebeurt het gamen dan thuis meer?".
 
 ## Checklist voor aftekenen
 
@@ -112,7 +112,7 @@ Beslissing: kan de leerling 1 en 2 goed uitleggen, dan is het zijn werk. Lukt da
 ## Antwoorden bij het exit-ticket
 
 1. (R) Doel 1. De vijf delen: standpunt (met kernvraag), argumenten (per invalshoek), tegenargument met weerwoord, voorwaarde of maatregel, conclusie met zekerheid. Veelgemaakte fouten: vorm in plaats van delen ("inleiding, kern, slot"), of een deel vergeten, meestal het tegenargument.
-2. (T2) Doel 2. Een feit heeft een getal, een bron en een jaar, bijvoorbeeld: "In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het gaat om de vorm, niet om het getal. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
+2. (T2) Doel 2. Een feit kan een lezer nakijken: wat, met een bron en een jaar (vaak met een getal, maar dat hoeft niet), bijvoorbeeld: "In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het gaat om de vorm, niet om het getal. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
 3. (T1) Doel 3. Een tegenargument noem je eerlijk, je antwoordt met een reden of een feit, of je geeft toe wat klopt en zegt wat je daarom aanpast. Veelgemaakte fout: het tegenargument weglaten of niet beantwoorden.
 4. Open: geen goed of fout. Noteer voor je eigen lesplan wat vaak terugkomt.
 
