@@ -23,7 +23,7 @@ Veelgemaakte fouten:
 
 **F.** (T1) Misleidend (druk). Het getal klopt niet met de werkelijkheid: er zijn twintig kamers vrij. De haast is nep. Effect: voelen.
 
-**G (vwo).** (I) Het aanbod zelf is eerlijk: het klopt en je kunt nee zeggen (de link "Nee, opzeggen" is er). De route is dat niet: zeven schermen voordat je kunt weg, en de aanbieder wint bij elk scherm. Antwoord: het aanbod is niet het probleem, de moeite eromheen wel. Het geheel is misleidend.
+**G (vwo).** (I) Het aanbod zelf is eerlijk: het klopt en je kunt nee zeggen (de link "Nee, opzeggen" is er). De route is dat niet: zeven schermen voordat je kunt weg, en de aanbieder wint bij elk scherm. Antwoord: het aanbod is niet het probleem, de moeite eromheen wel. Het geheel is misleidend. Ook goed: het scherm met het aanbod is zelf niet eerlijk, want "Pak de korting" is een grote knop en "Nee, opzeggen" een kleine link.
 
 ## Opdracht 3
 

@@ -121,7 +121,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, ja: de leerling verwart een vaste instelling met de toestand die elke stap verandert.
 - Moment 2, A (0,1): alleen de factor. B (4): 10% van 40, maar de factor hoort bij het verschil. D (20): het verschil zelf.
-- Moment 3, B: de leerling verwart kamer en mok. C: past het model aan in plaats van een instelling. D: het begin verandert de snelheid niet.
+- Moment 3, B: de leerling verwart kamer en mok. C: past het model aan in plaats van een instelling. D: een lager begin geeft een kleinere daling, maar de factor blijft gelijk.
 - Moment 4, A (30): 60 gedeeld door 2. C (50): 0,5 keer 20 afgetrokken. D (20): de daling in plaats van het nieuwe getal.
 - Moment 5, A en C: een vaste hoeveelheid eraf. B: alleen 10% blijft over.
 - Moment 6, 0,23: het verschil na de stap gebruikt. 0,12: gedeeld door de temperatuur. 6: niet gedeeld.
@@ -136,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 6 goed ging; doe anders eerst stap 4 van opdracht 1 klassikaal. Alles in de les kan op papier met een rekenmachine.
 
-De slide geeft de route: havo maakt opdracht 2a tot en met 2d en 3a tot en met 3c, vwo opdracht 2. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 6.
+De slide geeft de route: havo maakt opdracht 2a tot en met 2d en 3a tot en met 3c, vwo opdracht 2. Iedereen maakt eerst opdracht 1 af. Klaar? Havo opdracht 4, vwo opdracht 3. Opdracht 6 (zelf meten, ongeveer een halfuur) is extra voor thuis.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Na de les: vraag 1: 0,1 … %, 10 … % (omgekeerd gedeeld), anders … %. Vraag
 
 - **Havo:** de factor uit een tabel halen, toestand en modelregel noemen, de regel in code lezen en narekenen.
 - **Vwo:** ook de modelregel zelf als code schrijven als het teken omdraait (opdracht 2e), en thuis redeneren over de grootte van de stap (opdracht 4).
-- **Sneller klaar:** opdracht 6, zelf een afkoeling meten.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 3. Thuis: opdracht 6, zelf een afkoeling meten.
 - **Meer steun nodig:** doe op het bord nog een factor voor met de kolommen daling, verschil en daling gedeeld door verschil. Laat de rekenmachine gebruiken.
 
 ## Misconcepties

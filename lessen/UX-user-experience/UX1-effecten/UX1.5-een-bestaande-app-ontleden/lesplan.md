@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 2, 3 en 5 overleggen 
 | 2 | 10 | "De video start vanzelf": welk effect? | C (doen) | 2 | Terug naar slide 9, klik 2 |
 | 3 | 11 | "Er staat nergens een klok": welk effect? | A (denken) | 2 | Deel 6 van opdracht 1b samen invullen |
 | 4 | 13 | "De teller maakt dat mensen langer kijken": wat is beter? | B ("Ik verwacht dat ..." met wat je zou tellen) | 3 | Slide 12 nog eens, "ik verwacht" laten zeggen |
-| 4b | 13 | "Wat mensen ervan vinden": is dat een meetteken? (ja of nee) | Nee (je telt wat ze doen, niet wat ze zeggen) | 3 | Terug naar slide 12, klik 4: wat zie of tel je? |
+| 4b | 13 | Je verwacht dat mensen langer kijken. Is "wat mensen ervan vinden" dan een goed meetteken? (ja of nee) | Nee (bij een verwachting over doen tel je wat ze doen) | 3 | Terug naar slide 12, klik 4: wat zie of tel je? |
 | 5 | 14 | Het rode bolletje: welk effect, en voor wie? | Doen of voelen met "omdat, daardoor"; de app wint, jij alleen als de melding nuttig is | 2 | De drie delen onder elkaar op het bord |
 
 **Slide 14, 4 minuten.** Dit is opdracht 1a. Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed.
@@ -107,7 +107,7 @@ Wat foute antwoorden betekenen:
 - Moment 2, A: de leerling kijkt naar wat je ziet, niet naar wat je moet doen. B: het gevoel komt pas daarna.
 - Moment 3, B: doorkijken kan een gevolg zijn, maar eerst weet je niet hoe lang je kijkt. Dat is denken.
 - Moment 4, A: logisch is geen bewijs. C is een stempel zonder meting. D gooit een bruikbare verwachting weg.
-- Moment 4b, ja: de leerling denkt dat een mening een meting is. Vraag: "Kun je dat tellen?"
+- Moment 4b, ja: de leerling kijkt niet waar de verwachting over gaat. Vraag: "Gaat het over doen of over voelen?" Bij een verwachting over voelen mag je het wel vragen en de antwoorden tellen.
 
 ## Zelfstandig werken
 
@@ -155,7 +155,7 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 3 hoe vaak er "vr
 | --- | --- | --- | --- |
 | Ontwerpkeuze | Iets op het scherm, of juist niet, dat een ontwerper besloot | Geen klok op het scherm van Flitsfilm | Het toestel waarop je kijkt |
 | Verwacht effect | Wat je denkt dat een keuze doet, zonder meting | "Ik verwacht dat je door de teller blijft kijken" | "De teller maakt dat mensen langer kijken" |
-| Meetteken | Wat je kunt zien of tellen om een verwachting te controleren | Kijktijd met en zonder zichtbare teller | Wat mensen ervan vinden |
+| Meetteken | Wat je kunt zien of tellen om een verwachting te controleren | Kijktijd met en zonder zichtbare teller | Wat mensen ervan vinden, als je iets over doen verwacht |
 
 Voor deze les is geen onderzoek naar misconcepties gevonden.
 

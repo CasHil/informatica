@@ -72,7 +72,7 @@ clicks: 2
 <!--
 CONTROLE 1 (0:06 tot 0:09). Doel 1. Dit is het "wij doen" met de regels. Eerst zonder te klikken: iedereen tekent de volgende generatie van deze drie cellen op het wisbordje en houdt het tegelijk omhoog.
 Goed (klik 1): drie cellen onder elkaar, in het midden. De cel in het midden had twee buren en blijft leven. De twee uiteinden hadden één buur: dood. De cellen boven en onder het midden hadden precies drie buren: levend.
-Wie vier of vijf cellen tekent, telt de buren van dode cellen niet (de cel boven het midden heeft drie). Wie twee cellen overhoudt, vergeet de geboorte.
+Wie vier of vijf cellen tekent, laat een of beide uiteinden leven, terwijl die maar één buur hebben. Wie alleen de middelste cel overhoudt, vergeet de geboorte: de cellen boven en onder het midden hebben precies drie buren. Wie alleen die twee nieuwe cellen tekent, vergeet dat de middelste cel met twee buren blijft leven.
 Bij klik 2: weer de rij. Dit patroon heet de knipper. Heeft minder dan 80% het goed, dan doen we het samen cel voor cel, zoals bij de voordoen-slide hierna.
 -->
 
@@ -109,7 +109,7 @@ Ik zeg nog niets over de regels.
 clicks: 4
 ---
 
-# Uit vijf cellen groeien er 121
+# Vijf cellen: hoeveel zijn het er na 100 generaties?
 
 <LifeSpoor :rijen="30" :kolommen="60" :start="[[14, 37], [14, 38], [15, 36], [15, 37], [16, 37]]" :gens="[0, 10, 30, 60, 100]" :cel="11" />
 

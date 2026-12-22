@@ -89,7 +89,7 @@ Met vangst 20 groeit het aantal vissen in het model steeds harder: na 20 jaar zi
 
 **a.** Welke aanname voeg je hiermee aan het model toe?
 
-**b.** Draai het programma met vangst 20. Wat gebeurt er nu met het aantal vissen?
+**b.** Zet `vissen` op `150`, `groei` op `0.2` en `vangst` op `20` en draai het programma. Wat gebeurt er nu met het aantal vissen?
 
 **c.** Wat moet je over een echte vijver weten om een goede grens te kiezen?
 

@@ -132,7 +132,7 @@ De volgorde is eerst voorspellen met de hand (opdracht 3), dan de code draaien e
 
 **Huiswerk:** opdracht 4c en 4d, zodat mijlpaal 2 af is. Havo ongeveer 30 minuten, vwo ongeveer 35. Wie thuis geen computer heeft, schrijft de code op papier en rekent vijf stappen met de hand.
 
-**Mijlpaal 2, aan het begin van R2.6.** Een buurtweetal tekent af, jij doet steekproeven. Eisen: het programma draait zonder fouten, de eerste twee stappen zijn gelijk aan de handrekening, en in het logboek staat of de uitvoer klopt met het controlefeit.
+**Mijlpaal 2, aan het begin van R2.6.** Een buurtweetal tekent af, jij doet steekproeven. Eisen: het programma draait zonder fouten, de eerste twee stappen zijn gelijk aan de handrekening (bij model A, met toeval: in de buurt van 900 en 810), en in het logboek staat of de uitvoer klopt met het controlefeit.
 
 ## Afsluiting (exit-ticket)
 

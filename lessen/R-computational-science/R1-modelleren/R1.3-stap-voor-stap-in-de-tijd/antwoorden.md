@@ -109,5 +109,5 @@ In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de t
 
 1. (T1) Doel 1. Tien keer zoveel stappen en een ongeveer tien keer kleinere fout. Veelgemaakte antwoorden: een tien keer grotere fout, of een fout die gelijk blijft.
 2. (T1) Doel 2. Na stap 1: plaats 0, snelheid 0,8. Na stap 2: plaats 0 + 0,8 · 0,5 = 0,4. Veelgemaakte antwoorden: 0,8 (de snelheid in plaats van de plaats) en 1,2 (de volgorde omgedraaid).
-3. (T1) Doel 3. Regel 2: `stappen = 100`. Veelgemaakte antwoorden: `dt = 0.01` (alleen de tijdstap aangepast) en regel 3.
+3. (T1) Doel 3. `stappen = 100`. Veelgemaakt antwoord: `dt = 0.01` (alleen de tijdstap aangepast).
 4. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van R1.4.

@@ -38,7 +38,7 @@ De computer heeft de gemiddelde afwijking over het hele uur (alle 13 metingen) u
 
 **a.** Welke factor uit de tabel past het best? ..................
 
-**b.** De allerbeste factor ligt tussen twee factoren uit de tabel. Tussen welke twee? Leg uit hoe je dat ziet.
+**b.** De allerbeste factor hoeft niet in de tabel te staan. Kijk naar de factor met de kleinste afwijking en naar zijn buur links en rechts. Tussen welke twee buren ligt de allerbeste factor zeker? Leg uit hoe je dat ziet.
 
 **c.** Welke factor probeer je nu? Leg uit waarom.
 

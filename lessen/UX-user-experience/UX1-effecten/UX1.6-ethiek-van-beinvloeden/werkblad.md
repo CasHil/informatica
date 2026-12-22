@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **De drie toetsen.** Je toetst een ontwerp dat je iets laat denken, doen of voelen. 1. **Hardop:** werkt het nog als de maker het hardop zegt? 2. **Mijn doel:** helpt het mij iets te halen wat ik zelf wil? 3. **Uitweg:** is nee zeggen even makkelijk als ja?
 
-> **Het oordeel.** Zakt er geen toets, dan overtuigt het ontwerp. Zakt er één, dan moet je voor en tegen wegen. Zakken er twee of drie, dan manipuleert het ontwerp.
+> **Het oordeel.** Zakt er geen toets, dan overtuigt het ontwerp. Zakt er één, dan moet je voor en tegen wegen. Weegt die ene toets heel zwaar, dan kan het toch manipuleren zijn. Zakken er twee of drie, dan manipuleert het ontwerp.
 
 ## Opdracht 1: Doe de hardoptoets
 
