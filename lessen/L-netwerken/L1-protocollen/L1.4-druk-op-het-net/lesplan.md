@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 2. **uitleggen** dat een volle rij vertraging en verlies geeft, en waarom opnieuw sturen een volle rij niet oplost (begrijpen). Je laat het zien in twee zinnen.
 3. met de regel "past alles: één erbij, valt er iets weg: de helft" **voorspellen** wat twee afzenders de volgende ronde sturen (toepassen). Je laat het zien door de getallen van de volgende ronde op te schrijven.
 
-Waarom dit ertoe doet: een videogesprek dat hapert of een spel dat "lagt" komt bijna altijd door een volle rij ergens onderweg. Meer gebruikers betekent niet vanzelf meer snelheid; daarom remmen afzenders zelf af. Dat is het schalingseffect uit de eindterm. De doelen komen pas op slide 6: de klas ziet eerst zelf een rij vollopen.
+Waarom dit ertoe doet: een videogesprek dat hapert of een spel dat "lagt" komt vaak door een volle rij ergens onderweg. Meer gebruikers betekent niet vanzelf meer snelheid; daarom remmen afzenders zelf af. Dat is het schalingseffect uit de eindterm. De doelen komen pas op slide 6: de klas ziet eerst zelf een rij vollopen.
 
 ## Lesverloop in één oogopslag
 

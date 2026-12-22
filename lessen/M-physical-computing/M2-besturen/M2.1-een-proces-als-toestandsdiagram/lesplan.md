@@ -113,7 +113,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: omgedraaid. D: de leerling denkt dat tijd in de cirkel hoort; "na 2 s" is een gebeurtenis.
+- Moment 1, A: omgedraaid. D: de leerling denkt dat de knop in de cirkel hoort; ook een druk op de knop is een gebeurtenis.
 - Moment 2, Ja: de leerling denkt dat de toestand hetzelfde is als het licht dat je ziet.
 - Moment 3, A: de tweede knop telt als stap, maar bij oranje staat geen pijl voor de knop. B: de 5 s vergeten. D: al terug naar groen (dat kost nog 4 s).
 - Moment 4, B: de oude pijl niet aangepast, dus knipperen komt nooit aan de beurt. C: een eigen lus per toestand.
@@ -180,7 +180,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1) en `oversteek.py` (het voetgangerslicht, opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De knop wordt in de simulatie na 3, 7, 11 en 15 seconden ingedrukt. Op een echte micro:bit kopieer je het programma vanaf `toestand = "groen"` en druk je zelf op knop A.
+- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1) en `oversteek.py` (het voetgangerslicht, opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De knop wordt in de simulatie na 3, 7, 11 en 15 seconden ingedrukt. Op een echte micro:bit zet je het hele bestand `oversteek.py` en druk je zelf op knop A.
 - Slide 4 en 7 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet.
 - `display.show` met één teken toont dat teken meteen; daarom één letter per licht (bron: BBC micro:bit MicroPython docs, Display, https://microbit-micropython.readthedocs.io/en/v2-docs/display.html, geraadpleegd 2026-12-07). `button_a.was_pressed()` is waar als de knop is ingedrukt sinds de vorige aanroep, en zet zich daarna terug (bron: BBC micro:bit MicroPython docs, Buttons, https://microbit-micropython.readthedocs.io/en/v2-docs/button.html, geraadpleegd 2026-12-07). De simulatie doet hetzelfde.
 - Computers met Python (voor opdracht 4 en 5).

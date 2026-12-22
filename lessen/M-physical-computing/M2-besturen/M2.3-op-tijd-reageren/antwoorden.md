@@ -54,7 +54,7 @@ Veelgemaakte fouten: de motortijd als sleep nemen (150 of 100), de motortijd ver
 
 **a.** (T2) Grootste sleep = D − A − R. Voor D = 3500, A = 2000 en R = 300: **1200 ms**, net als bij opdracht 2d.
 
-**b.** (I) Met `laatste = running_time()` begint de volgende 2000 ms pas na de melding: de lange ronde schuift alle volgende meldingen 700 ms op. Met `laatste = laatste + 2000` blijven de meldingen op vaste tijden: na de lange ronde komt de volgende melding meteen, zodat de achterstand is ingehaald.
+**b.** (I) Valt een melding tijdens de lange ronde, dan komt die bij beide aanpakken pas na die ronde. Met `laatste = running_time()` schuiven alle volgende meldingen net zo veel op als deze te laat was (hoogstens ongeveer 700 ms). Met `laatste = laatste + 2000` komt de volgende melding weer op het oorspronkelijke tijdstip, dus na minder dan 2 s: de achterstand is dan ingehaald.
 
 **c.** (I) Mag een melding ongeveer elke 2 s komen, dan is `laatste = running_time()` goed. Moet het precies op vaste tijden, bijvoorbeeld een meting elke seconde voor een grafiek, dan `laatste = laatste + 2000`.
 

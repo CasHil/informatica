@@ -114,14 +114,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Toestand open, start 500, tijd 2500, deur open. Toestand na deze ronde? | C (open) | 1 | Slide 7, klik 7 en 8, de ronde op het bord |
+| 1 | 8 | Toestand open, start 500, tijd 3000, deur open. Toestand na deze ronde? | C (open) | 1 | Slide 7, klik 7 en 8, de ronde op het bord |
 | 2 | 8 | Mondeling: de thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee? | Nee | 1 | "19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit" |
 | 3 | 10 | Welke test is een randgeval bij een alarm na 3000 ms? | B (precies 3000 ms) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
 | 4 | 12 | De toets zegt fout en je verandert twee dingen tegelijk. Wat is het probleem? | D (je weet niet wat hielp) | 3 | Slide 11 nog eens |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B: 2500 vergeleken met 3000 zonder `start` eraf te halen. A: `if not deur` verkeerd gelezen. D: verward met de kamer.
+- Moment 1, B: 3000 vergeleken met 3000 zonder `start` eraf te halen. A: `if not deur` verkeerd gelezen. D: verward met de kamer.
 - Moment 2, Ja: de leerling verwart de sensorwaarde met de variabele `toestand`.
 - Moment 3, A of D: een gewoon geval. C: een ongeldig geval.
 - Moment 4, A: snelheid gezien als winst. B of C: de fout buiten de eigen aanpassing gezocht.

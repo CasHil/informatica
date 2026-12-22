@@ -246,13 +246,19 @@ onMounted(() => {
   const v = new THREE.Vector3()
   const n = new THREE.Vector3()
   const start = klok()
+  let vorigeGroep: string | null = null
+  let groepStart = 0
   const loop = () => {
     frame = requestAnimationFrame(loop)
     if (!zichtbaar) return
     const t = (klok() - start) / 1000
     // Story mode: face front, or turn to the back when the highlighted parts sit there.
+    // A group with parts on both sides shows the front first and then swaps every 4 seconds.
     const groep = groepNu.value
-    const achter = !kantel.value && groep !== null && ONDERDELEN.some((o) => o.groep === groep && o.achter)
+    if (groep !== vorigeGroep) { vorigeGroep = groep; groepStart = t }
+    const inGroep = ONDERDELEN.filter((o) => o.groep === groep)
+    const beurtAchter = Math.floor((t - groepStart) / 4) % 2 === 1
+    const achter = !kantel.value && inGroep.some((o) => o.achter) && (inGroep.every((o) => o.achter) || beurtAchter)
     if (kantel.value) {
       qDoel.setFromEuler(kantelDoel)
     } else {

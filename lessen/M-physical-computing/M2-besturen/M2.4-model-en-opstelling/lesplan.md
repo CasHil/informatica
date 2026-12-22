@@ -95,11 +95,11 @@ Helpende vragen: "Hoe zou je dit testen?" en "Wat zou je tellen?"
 
 | Klik | Wat je zegt |
 | --- | --- |
-| 0 | "De sensor ziet of de deur open is. De eis: het alarm klinkt binnen 60 s na het openen. Getal 60, grens binnen, moment na het openen." |
+| 0 | "De sensor ziet of de deur open is. De eis: staat de deur 60 s open, dan klinkt binnen 1 s het alarm. Getal 1 s, grens binnen, moment na 60 s open." |
 | 1 | "Eerst de toestanden. De deur is dicht, de deur is open, of het alarm klinkt. Drie toestanden." |
 | 2 | "Nu de pijlen. Dicht naar open: de deur gaat open, dat ziet de sensor. Open naar alarm: de deur staat 60 s open, dat meet ik met de klok. Op elke pijl een voorwaarde die ik kan zien. Bij een kamer komt er ook een toestand `fout` bij." |
 | 3 | "De regelkring. De sensor meldt aan mijn programma, de regelaar. Dat stuurt de zoemer aan, de actuator. De zoemer werkt op de deur, het proces." |
-| 4 | "Een verstoring komt van buiten: iemand laat de deur open. De deadline zet ik bij de pijl waar hij hoort: 60 s." |
+| 4 | "Een verstoring komt van buiten: iemand laat de deur open. De deadline zet ik bij de pijl waar hij hoort: 1 s. De 60 s is de wachttijd." |
 
 Sluit af met: "Dit is mijn bouwtekening. Programmeren doe ik pas volgende les."
 

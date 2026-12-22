@@ -327,7 +327,7 @@ Huiswerk: havo opdracht 4a tot en met 4c (ongeveer 8 minuten); vwo opdracht 3b e
 # Wat neem je mee uit deze les?
 
 1. Cloud: één voordeel en één nadeel
-2. Foto op twee computers, één valt uit
+2. Elke foto op twee computers, één valt uit. Kan iedereen nog bij alle foto's?
 3. Schoolmail: client-server of peer-to-peer?
 4. Wat snap je nog niet?
 

@@ -126,11 +126,11 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:13 tot 0:18). Ik modelleer een ander systeem dan de drie van het werkblad: een koelkastdeur die alarm geeft als hij te lang openstaat. Eén klik per denkstap.
-Klik 0: "De sensor ziet of de deur open is: één bit. De eis: het alarm klinkt binnen 60 s na het openen. Dat is meetbaar: getal 60, grens binnen, moment na het openen."
+Klik 0: "De sensor ziet of de deur open is: één bit. De eis: staat de deur 60 s open, dan klinkt binnen 1 s het alarm. Dat is meetbaar: getal 1 s, grens binnen, moment na 60 s open."
 Klik 1: "Eerst de toestanden. Waar kan mijn systeem zijn? De deur is dicht. De deur is open. En het alarm klinkt. Drie toestanden."
 Klik 2: "Nu de overgangen. Van dicht naar open: de deur gaat open. Dat kan de sensor zien. Van open naar dicht: de deur gaat dicht. Van open naar alarm: de deur staat 60 s open. Dat kan ik meten met de klok. En van alarm naar dicht: de deur gaat dicht. Elke pijl heeft een voorwaarde die ik kan meten. Ontbreekt er een toestand? Wat als de sensor stuk is? Bij een kamer of een plantenbak zet ik daar een toestand fout voor."
 Klik 3: "De regelkring. De sensor meldt aan mijn programma, dat is de regelaar. Het programma stuurt de zoemer aan, de actuator. De zoemer grijpt in op de deur, het proces. De deur levert weer sensorwaarden: de kring is rond."
-Klik 4: "Een verstoring komt van buiten en maakt dat het proces anders gaat dan ik wil: iemand laat de deur open. En ik zet de deadline bij de pijl waar hij bij hoort: 60 s."
+Klik 4: "Een verstoring komt van buiten en maakt dat het proces anders gaat dan ik wil: iemand laat de deur open. En ik zet de deadline bij de pijl waar hij bij hoort: 1 s. De 60 s is de wachttijd, de 1 s is de deadline."
 Slotzin: "Dit blad is mijn bouwtekening. Ik programmeer pas in de volgende les."
 Er is vandaag geen code om na te lopen. Ik noem bij elke klik de waarden hardop, zoals "60 seconden open, dus naar alarm". Haakt een leerling af, dan wijs ik de pijl aan en vraag ik wat de sensor op dat moment ziet.
 -->
@@ -220,7 +220,7 @@ Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk t
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden alleen op een briefje met naam erop, ook als ze in een tweetal werkt, en levert het in bij de deur.
-Antwoorden. 1: een eis met getal, grens en moment (doel 1). 2: ten minste drie toestanden, waarvan bij kamer en plantenbak ook fout (doel 2). 3: kamer ongeveer 20 per graad, plantenbak ongeveer 10 per procent, slagboom: de boom opent in 2000 ms (doel 3).
+Antwoorden. 1: een eis met getal, grens en moment (doel 1). 2: kamer en plantenbak ten minste drie toestanden, waaronder fout; slagboom ten minste twee (dicht en open) (doel 2). 3: kamer ongeveer 20 per graad, plantenbak ongeveer 10 per procent, slagboom: de boom opent in 2000 ms (doel 3).
 Na de les noteer ik per antwoord het percentage. Dan leg ik de briefjes per tweetal naast elkaar. Schrijven twee partners iets anders op, dan begin ik in M2.5 bij dat tweetal. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van M2.5 bij de ijkgetallen eerst één tweetal de berekening op het bord voordoen.
 -->
 

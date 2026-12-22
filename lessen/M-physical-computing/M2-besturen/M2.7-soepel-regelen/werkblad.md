@@ -101,7 +101,7 @@ def regel(meting):
 
 ## Opdracht 5: de kamer op de micro:bit (extra)
 
-Je docent geeft je `microbit_kamer.py` (en `sim_microbit.py`). Zet het op de micro:bit, met Mu of de online editor. Zonder micro:bit kan het ook op de computer: zet `sim_microbit.py` in dezelfde map en draai `microbit_kamer.py`. Je ziet dan het laatste beeld van de ledjes als tekst. De ledjes tonen de temperatuur; het zwakke rijtje in het midden is 20 graden. Met knop A en B verander je KP.
+Je docent geeft je `microbit_kamer.py` (en `sim_microbit.py`). Zet het op de micro:bit, met Mu of de online editor. Zonder micro:bit kan het ook op de computer: zet `sim_microbit.py` in dezelfde map en haal in `microbit_kamer.py` de regel met `button_b.script` weg. Kies je KP met `keuze` (0 tot en met 5 is KP 5, 10, 20, 40, 100 en 400) en draai het programma per KP. In de uitvoer staat elke minuut de temperatuur, en na 60 minuten de afwijking bij `fout`. Je ziet dan het laatste beeld van de ledjes als tekst. De ledjes tonen de temperatuur; het zwakke rijtje in het midden is 20 graden. Met knop A en B verander je KP.
 
 **a.** Welke KP houdt het ledje na 60 minuten het dichtst bij het midden? ........
 

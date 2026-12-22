@@ -37,9 +37,12 @@ for scenario in (0, 1, 2):
         print(uitkomst.stderr.strip().splitlines()[-1] if uitkomst.stderr.strip() else "(geen melding)")
         fout_totaal += 1
         continue
-    for regel in uitkomst.stdout.splitlines():
-        if regel.startswith(("goed", "FOUT")):
-            print(regel)
-            fout_totaal += regel.startswith("FOUT")
+    regels = [r for r in uitkomst.stdout.splitlines() if r.startswith(("goed", "FOUT"))]
+    if not regels:
+        print("geen toets gevonden: staat de regel met scenarios.wereld(...) in je programma?")
+        fout_totaal += 1
+    for regel in regels:
+        print(regel)
+        fout_totaal += regel.startswith("FOUT")
 print()
 print("Alle eisen goed." if fout_totaal == 0 else f"Niet gehaald: {fout_totaal} eis(en) of scenario's.")

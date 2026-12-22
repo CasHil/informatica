@@ -104,7 +104,7 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de verwachting bij onderdeel 4 en 5. Havo: één ronde bepaald en de som uitgelegd; het ronde-onderzoek is geen eis. Vwo: een ronde-onderzoek met drie waarden, en bij onderdeel 5 een eigen scenario (werkblad, stap 5) om op niveau 3 uit te komen. Een havoleerling die die extra's doet, mag niveau 3 halen.
 
-**Onderdeel 7** bepaal je zo: het gemiddelde van de regelvragen bij mijlpaal 4 en 5, naar beneden afgerond. Reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt.
+**Onderdeel 7** bepaal je zo: het gemiddelde van de regelvragen bij mijlpaal 4 en 5. Komt dat op een half uit, dan bepaalt reflectievraag 2 of je naar boven of naar beneden afrondt.
 
 ### Het cijfer berekenen
 

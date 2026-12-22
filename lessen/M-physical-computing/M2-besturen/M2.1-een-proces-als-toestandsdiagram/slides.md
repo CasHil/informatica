@@ -134,7 +134,7 @@ clicks: 1
 CONTROLE 1 (0:18 tot 0:19), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Gebeurtenissen staan op de pijlen, toestanden en hun acties in de cirkels.
 Wie A kiest, draait het om: de actie gebeurt zolang het systeem in de toestand is, de gebeurtenis zet het systeem in beweging.
-Wie D kiest, ziet tijd als iets wat in de cirkel hoort: tijd is een gebeurtenis ("na 2 s"), dus een pijl.
+Wie D kiest, denkt dat de knop in de cirkel hoort. Ook een druk op de knop is een gebeurtenis, dus die staat op een pijl.
 Heeft minder dan 80% het goed, dan laat ik slide 7 bij klik 3 nog eens zien en wijs ik per onderdeel aan.
 CONTROLE 2 (mondeling op wisbordjes, doel 1): "Het autolicht staat op groen. Weet je dan zeker in welke toestand het systeem zit, ja of nee?" Goed: nee. Het kan groen of herstel zijn: het licht is de actie, niet de toestand.
 -->
