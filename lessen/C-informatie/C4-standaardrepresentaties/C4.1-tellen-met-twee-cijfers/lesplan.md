@@ -160,7 +160,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 - **Havo:** omzetten met de kaarten tot 8 bits, en uitrekenen hoeveel getallen n bits geven. Opdracht 3c hoort bij de basis.
 - **Vwo:** ook omzetten door te delen met `//` en `%`, met de uitleg waarom de resten de bits van rechts naar links geven (opdracht 6). En uitrekenen hoeveel bits een aantal mogelijkheden nodig heeft (opdracht 4d).
-- **Sneller klaar:** opdracht 7.
+- **Sneller klaar:** opdracht 7, of de binaire escaperoom.
 - **Meer steun nodig:** laat de leerling bij opdracht 3b de kaartenrij van opdracht 2 gebruiken.
 
 ## Misconcepties
@@ -182,4 +182,5 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Als je wilt: vier A4-bladen met 1, 2, 4 en 8 grote stippen, om voor de klas vast te houden.
 - Slide 4 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- De binaire escaperoom (bovenaan deze les, bij Zelf proberen), op een telefoon of computer. Iedereen krijgt een ander lokaalnummer. Zet `?lokaal=22` achter het adres en de hele klas krijgt hetzelfde.
 - Python (bijvoorbeeld Thonny) voor opdracht 5 en 6d, thuis.
