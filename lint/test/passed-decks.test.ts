@@ -3,9 +3,9 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { deckHash, passedDecks } from '../passed-decks.mjs'
+import { deckHash, passedDecks } from '../passed-decks.ts'
 
-function deck(files) {
+function deck(files: Record<string, string>): string {
   const dir = mkdtempSync(join(tmpdir(), 'deck-'))
   mkdirSync(join(dir, 'assets'))
   for (const [name, text] of Object.entries(files)) writeFileSync(join(dir, name), text)

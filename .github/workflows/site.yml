@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   # A PR that changes this workflow or the site check runs it too.
   pull_request:
-    paths: ['.github/workflows/site.yml', 'lint/site-check.mjs', 'lint/passed-decks.mjs']
+    paths: ['.github/workflows/site.yml', 'lint/site-check.mjs', 'lint/passed-decks.ts']
 
 concurrency:
   group: site-${{ github.ref }}

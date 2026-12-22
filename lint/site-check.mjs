@@ -12,13 +12,13 @@
 //   2 px is reported with its text. --known names a JSON file of slides that already
 //   overflowed ({"/dia/B1.9/#/4": 8}): those may stay, but never get worse; fix one and
 //   take it out of the file. --passed names a file that remembers the decks that passed
-//   (passed-decks.mjs): only new and changed decks are opened.
+//   (passed-decks.ts): only new and changed decks are opened.
 import { createServer } from 'node:http'
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { dirname, extname, join, resolve } from 'node:path'
 import { chromium } from 'playwright-core'
 import { checkExternal } from './external-links.mjs'
-import { deckHash, passedDecks } from './passed-decks.mjs'
+import { deckHash, passedDecks } from './passed-decks.ts'
 import { retryOnce } from './retry.mjs'
 
 const [distArg, ...rest] = process.argv.slice(2)
@@ -108,7 +108,7 @@ async function checkDeck(tab, deck) {
 const rules = () => readFileSync(import.meta.filename, 'utf8') + JSON.stringify(known)
 
 async function checkDecks(pages) {
-  const all = pages.filter((p) => deckPrefix && new URL(p).pathname.startsWith(deckPrefix) && readFileSync(fileFor(new URL(p).pathname), 'utf8').includes('slidev'))
+  const all = pages.filter((p) => deckPrefix && new URL(p).pathname.startsWith(deckPrefix) && fileFor(new URL(p).pathname).endsWith('.html') && readFileSync(fileFor(new URL(p).pathname), 'utf8').includes('slidev'))
   const path = (deck) => new URL(deck).pathname
   const passed = passedDecks(passedFile, new Map(all.map((d) => [path(d), deckHash(dirname(fileFor(path(d))), rules())])))
   const todo = new Set(passed.todo())
