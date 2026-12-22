@@ -1,11 +1,11 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdtempSync, mkdirSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { retryOnce, retrySyncOnce } from '../retry.mjs'
 import { assetsOf, samePage, stripInjected } from '../same-page.mjs'
-import { promote } from '../staging.mjs'
+import { promote, stage } from '../staging.mjs'
 
 const timeout = () => Object.assign(new Error('page.goto: Timeout 30000ms exceeded.\nCall log: …'), { name: 'TimeoutError' })
 const quiet = () => {}
@@ -140,4 +140,51 @@ test('samePage: a shared cache fetches each file once across pages', async () =>
   const cache = new Map()
   for (const path of ['/les/A/', '/les/B/']) assert.equal(await samePage({ path, built: B, live: L, fetch, cache }), true)
   assert.equal(requested.filter((u) => u.endsWith('/site.css')).length, 2)
+})
+
+// stage(): the upload to the `staging` branch and the step that must not write a marker unless it all worked
+
+const freshDist = () => {
+  const root = mkdtempSync(join(tmpdir(), 'staging-'))
+  mkdirSync(join(root, 'site'))
+  return join(root, 'site')
+}
+
+test('stage: uploads to the staging branch with the commit, and a failed upload stops before any comparison', (t) => {
+  t.mock.method(console, 'warn', quiet)
+  const sha = 'c'.repeat(40)
+  const dist = freshDist()
+  const calls = []
+  const wrangler = (args) => { calls.push(args); return { status: 1, stdout: '', stderr: '' } }
+  assert.deepEqual(stage({ wrangler, dist, project: 'informatica', sha, label: 'informatica', live: 'https://informatica.cashil.dev' }), { ok: false, message: 'uploading to staging failed' })
+  assert.equal(calls.length, 2)
+  const args = calls[0]
+  assert.equal(args[args.indexOf('--branch') + 1], 'staging')
+  assert.equal(args[args.indexOf('--project-name') + 1], 'informatica')
+  assert.equal(args[args.indexOf('--commit-hash') + 1], sha)
+  assert.equal(args[args.indexOf('--commit-message') + 1], 'informatica ccccccc')
+  assert.equal(existsSync(join(dist, '..', 'staged.json')), false)
+})
+
+test('stage: a successful upload that prints no staging URL is reported, and nothing is marked as staged', (t) => {
+  t.mock.method(process.stdout, 'write', () => true)
+  t.mock.method(process.stderr, 'write', () => true)
+  const dist = freshDist()
+  const wrangler = () => ({ status: 0, stdout: 'Deployed to https://abc123.informatica-3jf.pages.dev', stderr: '' })
+  const result = stage({ wrangler, dist, project: 'informatica', sha: 'd'.repeat(40), label: 'informatica', live: 'https://informatica.cashil.dev' })
+  assert.deepEqual(result, { ok: false, message: 'staging is up, but wrangler printed no staging URL to compare' })
+  assert.equal(existsSync(join(dist, '..', 'staged.json')), false)
+})
+
+test('stage: when the comparison fails, no marker is written, so promote refuses', (t) => {
+  t.mock.method(process.stdout, 'write', () => true)
+  t.mock.method(process.stderr, 'write', () => true)
+  const sha = 'e'.repeat(40)
+  const dist = freshDist()
+  const wrangler = () => ({ status: 0, stdout: '', stderr: 'Deployed to https://staging.informatica-3jf.pages.dev' })
+  // An empty live URL makes site-compare.mjs print its usage and exit 2 before it opens a browser.
+  const result = stage({ wrangler, dist, project: 'informatica', sha, label: 'informatica', live: '' })
+  assert.deepEqual(result, { ok: false, message: 'the before/after comparison failed' })
+  assert.equal(existsSync(join(dist, '..', 'staged.json')), false)
+  assert.equal(promote({ wrangler, dist, project: 'informatica', sha, label: 'informatica' }).ok, false)
 })
