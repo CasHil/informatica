@@ -1,0 +1,159 @@
+{
+  "les": "H1.6",
+  "map": "lessen/H-databases/H1-informatiemodellering/H1.6-regels-bewaken-sleutels-en-beperkingen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 3,
+        "bestand": "antwoorden.md",
+        "citaat": "**a.** klassen: 2, leden: 5, boeken: 5, uitleningen: 10.",
+        "uitleg": "In 2e students change the 2c statement so that it succeeds, for example `('5A', 'Bakker')`. The lesson plan and speaker notes have the class do this while typing along, and nothing removes the row afterwards. After `@rijen.sql`, `klassen` therefore has 4H, 4V and 5A: 3 rows. A student who correctly reports 3 would be marked wrong.",
+        "voorstel": "**a.** klassen: 3 (4H, 4V en de klas uit opdracht 2e; 2 als je die opdracht niet hebt uitgevoerd), leden: 5, boeken: 5, uitleningen: 10."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 3,
+        "uitleg": "I ran the worksheet steps: after 2c–2e with ('5A', 'Bakker') and `@rijen.sql`, the counts are klassen 3, leden 5, boeken 5, uitleningen 10. Nothing removes the extra class, and the lesson plan has the class type along, so a student who correctly reports 3 is marked wrong.",
+        "voorstel": "**a.** klassen: 3 (4H, 4V en de klas uit opdracht 2e; 2 als je die opdracht niet hebt getypt), leden: 5, boeken: 5, uitleningen: 10.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "Eén ervan is fout, zodat de klas de weigering leest.",
+        "uitleg": "The three rows are Sam 4H, Noor 4V and Daan 4H. All names are filled in and both classes exist, so all three are accepted. The answer key (3b) also lists them as valid. The teacher would wait for a refusal that never comes; the refusals are in 3c and 3d.",
+        "voorstel": "Alle drie lukken. Daarna proberen ze de twee foute rijen (opdracht 3c en 3d), zodat ze de weigering lezen."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the three inserts (Sam 4H, Noor 4V, Daan 4H) on `leden` with NOT NULL and REFERENCES, and all three succeed. The refusals only come with the two wrong rows of opdracht 3c and 3d.",
+        "voorstel": "Alle drie lukken. Daarna proberen ze de twee foute rijen (opdracht 3c en 3d), zodat ze de weigering lezen.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/SleutelLink.vue",
+        "citaat": "return `Elke uitlening wijst naar een lid dat bestaat.",
+        "uitleg": "At step 4 the table on screen still shows uitlening 4 with lid_id 9, and there is no member 9. So not every loan points to an existing member, as step 5 then says itself.",
+        "voorstel": "Uitlening 1, 2 en 3 wijzen naar een lid dat bestaat."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "At step 4 the table still shows uitlening 4 with lid_id 9 (only without a line or highlight), and there is no member 9. The sentence \"Elke uitlening wijst naar een lid dat bestaat\" is therefore false, and step 5 says so itself.",
+        "voorstel": "Uitlening 1, 2 en 3 wijzen naar een lid dat bestaat.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "De meeste leerlingen voorspellen dat 1 goed gaat en 2 tot en met 4 fout.",
+        "uitleg": "The speaker notes of slide 3 say the opposite about statement 1: \"Klik 1: lid 3 bestaat al: fout ... De meeste leerlingen voorspellen dit goed (de primaire sleutel).\" The answer key says most students predict that 1 succeeds.",
+        "voorstel": "De meeste leerlingen voorspellen dat 1 een fout geeft (de primaire sleutel) en verwachten ook bij 2 tot en met 4 een fout."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The answer key says most students predict that statement 1 succeeds (\"gaat goed\"), while the speaker notes of slide 3 say most students correctly predict that it fails because of the primary key. Both cannot be true.",
+        "voorstel": "De meeste leerlingen voorspellen dat 1 een fout geeft (de primaire sleutel) en verwachten ook bij 2 tot en met 4 een fout. Dat is de verrassing: een database zonder regels accepteert veel.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeg op slide 9 dat het lid in klas 5X dezelfde rij is die op slide 3 nog lukte",
+        "uitleg": "It is not the same row. Slide 3 inserts (7, 'Fenna', '5X'), while slide 9 inserts (1, 'Sam', '5X'). The speaker notes of slide 9 repeat the claim (\"dezelfde rij die in de ontdekking nog lukte\").",
+        "voorstel": "Zeg op slide 9 dat dit dezelfde fout is (een lid in klas 5X) die op slide 3 nog lukte (ook in de notities van slide 9 aanpassen)."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Slide 3 inserts (7, 'Fenna', '5X') and slide 9 inserts (1, 'Sam', '5X'), so it is the same kind of error but not the same row. Both the lesson plan and the speaker notes of slide 9 claim it is the same row.",
+        "voorstel": "Lesplan: Zeg op slide 9 dat op slide 3 een lid in klas 5X nog lukte en dat zo'n rij nu wordt geweigerd, en dat `bouw.py` de `PRAGMA` aanzet.\n\nNotities slide 9: Verbinding: in de ontdekking (opdracht 1, slide 3) lukte een lid in klas 5X nog. Nu wordt zo'n rij geweigerd. De klas let op het woord in de melding.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "components/WijzigSpoor.vue",
+        "citaat": "{ sql: ['DELETE FROM uitleningen', 'WHERE uitlening_id = 4;'], doe: db => verwijderUitl(db, u => u.id === 4) },",
+        "uitleg": "This component and SleutelLink.vue call the key `uitlening_id`. The slides, worksheet, answer key and SQL files call it `uitleen_id`. A student who types this statement in bouw.py gets \"no such column: uitlening_id\".",
+        "voorstel": "Gebruik `uitleen_id` in WijzigSpoor.vue (SQL en kolomkop) en in de kolomkop van SleutelLink.vue."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "WijzigSpoor.vue and SleutelLink.vue (both listed in verkennen.json) use `uitlening_id`, while the slides, worksheet, answer key and SQL files use `uitleen_id`. Running `DELETE FROM uitleningen WHERE uitlening_id = 4` on the lesson's tables gives \"no such column: uitlening_id\".",
+        "voorstel": "Vervang `uitlening_id` door `uitleen_id`: in WijzigSpoor.vue in de SQL ('WHERE uitleen_id = 4;') en in de kolomkop, en in SleutelLink.vue in de kolomkop.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "1. Schrijf deze tabel met regels",
+        "uitleg": "The exit-ticket slide lists three tables below (kaartjes, bezoekers, concerten), so students cannot tell which one \"deze tabel\" is. The lesson plan and answer key mean only `kaartjes`.",
+        "voorstel": "1. Schrijf de tabel `kaartjes` met regels"
+      },
+      "tweede": {
+        "nummer": 7,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The exit-ticket slide says \"deze tabel\" and then lists three tables (kaartjes, bezoekers, concerten) below the questions. The lesson plan and answer key show that only `kaartjes` is meant.",
+        "voorstel": "1. Schrijf de tabel `kaartjes` met regels",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "**c.** `leden` en `boeken`: een uitlening mag alleen verwijzen naar een lid en een boek die bestaan.",
+        "uitleg": "The question asks which tables must have rows before a loan can be added. `klassen` must also have rows, because every member needs `klas NOT NULL REFERENCES klassen(klas)`. A student answering klassen, leden and boeken is right but does not match the key.",
+        "voorstel": "**c.** `leden` en `boeken` (en daarvoor ook `klassen`, want een lid verwijst naar een klas; dat antwoord is ook goed)."
+      },
+      "tweede": {
+        "nummer": 8,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With an empty `klassen`, inserting a member fails (FOREIGN KEY, or NOT NULL without a class), so `klassen` must also have rows before any loan can be added. A student who answers klassen, leden and boeken is right, but the key names only `leden` and `boeken`.",
+        "voorstel": "**c.** `klassen`, `leden` en `boeken`: een uitlening verwijst naar een lid en een boek, en een lid verwijst naar een klas. Reken `leden` en `boeken` ook goed: daar verwijst de uitlening zelf naar.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    }
+  ]
+}

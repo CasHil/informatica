@@ -1,0 +1,121 @@
+{
+  "les": "N2.3",
+  "map": "lessen/N-security/N2-cryptografie/N2.3-bewijzen-wie-je-bent",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/Keten.vue",
+        "citaat": "<b>{{ klik === 3 ? 'naam: Sam, slot van Eve' : 'naam: Sam, open slot van Sam' }}</b>",
+        "uitleg": "At click 0 the sentence below says Eve sends the slot and that it is not Sam's (\"Eve stuurt Noor een open slot met de naam van Sam erbij. Noor kan niet zien dat het slot niet van Sam is.\"). The box at that moment reads \"naam: Sam, open slot van Sam\", which says the opposite. The ternary only shows Eve's slot at click 3.",
+        "voorstel": "Toon bij klik 0 en klik 3 'naam: Sam, slot van Eve', en alleen bij klik 1 en 2 'naam: Sam, open slot van Sam'."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "At click 0 the ternary in Keten.vue shows 'naam: Sam, open slot van Sam', while the sentence below it (and verkennen.json, stap 0) says this slot is not Sam's. The small line 'van Sam? Geen handtekening' softens this, but the bold text still says the opposite. Showing 'slot van Eve' at click 0 would give away what Noor cannot see, so a neutral label is better.",
+        "voorstel": "<b>{{ klik === 3 ? 'naam: Sam, slot van Eve' : klik === 0 ? 'naam: Sam, open slot' : 'naam: Sam, open slot van Sam' }}</b>",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 2,
+        "bestand": "components/Stempel.vue",
+        "citaat": "zin: 'Maar Noor kent het geheim ook, want zij moet kunnen controleren. Zij maakt een geldig stempel.',",
+        "uitleg": "Throughout the animation the checker is \"de bank\" (column header, and click 1: \"De bank kent het geheim en rekent hetzelfde uit\"). Noor only appears as the payee in the message. At click 4 she suddenly knows Sam's secret \"because she must be able to check\", although the screen shows the bank doing the checking. Students cannot tell why Noor has the secret or what her role is.",
+        "voorstel": "Stel dat Sam zijn geheim ook aan Noor geeft, zodat zij het stempel kan controleren. Dan kan Noor zelf een geldig stempel maken, en de bank gelooft het."
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "In Stempel.vue the checker is 'de bank' (column header and click 1), and Noor only appears as the payee until click 4 says she knows the secret 'want zij moet kunnen controleren'. The speaker notes, verkennen.json and answer 2f repeat this, but nowhere explains why Noor has the secret when the bank does the checking.",
+        "voorstel": "Stel: Noor wil het stempel ook kunnen controleren en krijgt daarom het geheim. Dan kan zij zelf een geldig stempel maken, en de bank gelooft het.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/Ondertekenen.vue",
+        "citaat": "'Bericht en handtekening reizen samen. De meeluisteraar ziet ze, maar kan er niets mee.',",
+        "uitleg": "A signature does not stop an eavesdropper from reading the message or from sending the same message and signature again. The copy would still verify as valid, so for \"Betaal Noor 5 euro\" Eve can do something with it (replay, which exercise 5b itself discusses). The same claim is in the slide 8 speaker notes and in the lesson plan.",
+        "voorstel": "Bericht en handtekening reizen samen. Eve ziet ze, maar kan het bericht niet veranderen zonder dat Noor het merkt."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "A test with a toy RSA signature showed that a captured copy of the message and signature still verifies when sent again, while only a changed message fails. So 'kan er niets mee' is too strong for a payment message; the same claim is in the slide 8 notes and the lesson plan table (klik 3).",
+        "voorstel": "Bericht en handtekening reizen samen. Eve ziet ze, maar kan het bericht niet veranderen zonder dat Noor het merkt.",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Browsers (en de root) moeten het certificaat van de tussenpartij intrekken en hem uit hun lijst halen",
+        "uitleg": "In this lesson's model the list in the browser or device holds only the root parties (worksheet exercise 4: \"Root A en Root B\"). Tussenpartij X is not in that list, so it cannot be removed from it. Its certificate has to be revoked or blocked. Removal from the trust list applies to a root, as in the 2011 example.",
+        "voorstel": "De root moet het certificaat van de tussenpartij intrekken, en browsers moeten het blokkeren, zodat ze niets meer accepteren wat daaronder is ondertekend."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "In the lesson's model only root parties are in the device's list (exercise 4), so an intermediate cannot be removed from it. In practice the intermediate certificate is revoked and browsers block it, for example through Mozilla's OneCRL list of revoked intermediate certificates.",
+        "voorstel": "De root moet het certificaat van de tussenpartij intrekken, en browsers moeten het blokkeren (op een lijst van ingetrokken certificaten), zodat ze niets meer accepteren wat daaronder is ondertekend.",
+        "bron": "https://blog.mozilla.org/security/2015/03/03/revoking-intermediate-certificates-introducing-onecrl/",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "| passkey | alleen open sloten: nutteloos; technisch | het apparaat ondertekent de naam van de nepsite: werkt niet; technisch | je hebt een herstelmanier nodig (tweede apparaat of code): organisatorisch (N2.4) |",
+        "uitleg": "The worksheet asks students to classify each problem as \"technisch of een menselijk probleem\", and the key itself says a good answer states \"of dat techniek of mens is\". The table then uses other categories, \"organisatorisch\" here and \"beschikbaarheid\" in the sms row, which a student following the instruction would not give.",
+        "voorstel": "Voeg in de werkbladvraag en de toelichting 'organisatorisch' toe als derde soort, en vervang in de sms-cel 'beschikbaarheid' door een van die soorten."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The worksheet asks 'technisch of een menselijk probleem' and the key repeats 'of dat techniek of mens is', but the model table uses 'organisatorisch' and 'beschikbaarheid'. 'Beschikbaarheid' is not a cause of that kind at all, so a student cannot arrive at it from the instruction.",
+        "voorstel": "Werkblad: 'Vul de tabel in: wat kan er misgaan, en is dat een technisch, menselijk of organisatorisch probleem, zoals bij de risicoanalyse?' Antwoorden: vervang in de sms-cel 'beschikbaarheid' door 'menselijk', en schrijf in de toelichting 'of dat techniek, mens of organisatie is'.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "ONTDEKKEN (0:04 tot 0:08). Elke leerling krijgt één strookje papier, schrijft \"Geef <naam van je buur> 5 euro\"",
+        "uitleg": "The slide itself tells students to write \"Geef Daan 5 euro\", and the lesson plan says the same (\"Iedereen schrijft \\\"Geef Daan 5 euro\\\" op een strookje\"). The speaker note gives a different instruction, with the neighbour's name.",
+        "voorstel": "Elke leerling krijgt één strookje papier, schrijft \"Geef Daan 5 euro\" en zet zijn handtekening eronder."
+      },
+      "tweede": {
+        "nummer": 6,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The slide students see says to write 'Geef Daan 5 euro', and the lesson plan says the same. The speaker note instead says 'Geef <naam van je buur> 5 euro', so the teacher could give an instruction that differs from the screen.",
+        "voorstel": "ONTDEKKEN (0:04 tot 0:08). Elke leerling krijgt één strookje papier, schrijft \"Geef Daan 5 euro\" en zet zijn handtekening eronder.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

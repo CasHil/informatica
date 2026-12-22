@@ -1,0 +1,83 @@
+{
+  "les": "D1.15",
+  "map": "lessen/D-programmeren/D1-ontwikkelen/D1.15-tekst-als-rij-tekens",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "components/TekstOnveranderlijk.vue",
+        "citaat": "const actieveRegel = computed(() => [1, 2, 2, 3, 4][stap.value])",
+        "uitleg": "The animation shows one program: `woord = \"kat\"`, `woord[0] = \"b\"`, `nieuw = \"b\" + woord[1:]`, `print(woord, nieuw)`. Line 2 raises a TypeError, and the animation then goes on to highlight and execute lines 3 and 4. In real Python the program stops at line 2, so `nieuw` is never made and `kat bat` is never printed. Students can learn that a program carries on after an error, and the explorer question about `print(woord, nieuw)` builds on this.",
+        "voorstel": "From step 3 on, show line 2 as removed (struck through or as a comment `# woord[0] = \"b\"`), and start the step 3 text with: \"Haal regel 2 weg, want daar stopt het programma. Bouw in plaats daarvan een nieuwe tekst.\""
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "I ran the four lines shown: Python stops with a TypeError at line 2 and prints nothing, while `kat bat` only appears once line 2 is removed or commented out. The component still highlights lines 3 and 4 after the error and never says line 2 is gone, and the explorer question in verkennen.json gives `kat bat` as the answer.",
+        "voorstel": "Toon regel 2 vanaf stap 3 als commentaar:\nconst REGELS = computed(() => [`woord = \"${props.woord}\"`, stap.value >= 3 ? `# ${poging.value}` : poging.value, bouw.value, 'print(woord, nieuw)'])\n\nBegin van de tekst bij stap 3: \"Bij de fout stopt het programma. Daarom is regel 2 nu uitgezet met `#`. De oplossing: bouw een **nieuwe** tekst.\" (De rest van de zin blijft gelijk.)",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "components/TekstSnijden.vue",
+        "citaat": ".ts-pijl::after { content: ' =\"'; }",
+        "uitleg": "The CSS adds `=\"` after the code, and the result element already has its own quotes (`\"{{ ... }}\"`). The screen therefore shows `woord[1:4] =\" \"onn\"` with a stray quote, and before the last step a dangling `woord[1:4] =\"`. This is confusing in a lesson about quotes and text.",
+        "voorstel": ".ts-pijl::after { content: ' ='; }"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The CSS `content: ' =\"'` adds an equals sign and a double quote, and the result element adds its own pair of quotes. The screen therefore reads `woord[1:4] =\" \"onn\"`, and before the last step (result hidden) `woord[1:4] =\"`; I read this from the code and did not render it in a browser.",
+        "voorstel": ".ts-pijl::after { content: ' ='; }",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "Zeven. Wie vijf zegt, telt alleen de letters: vraag of een spatie ook een teken is.",
+        "uitleg": "`WK | BG` has only 4 letters (W, K, B, G). A student who answers five has counted the letters and the `|` but skipped the two spaces (7 - 2 = 5). The speaker notes of slide 2 in slides.md contain the same sentence.",
+        "voorstel": "Zeven. Wie vijf zegt, slaat de twee spaties over: vraag of een spatie ook een teken is. (Ook aanpassen in de notities van slide 2.)"
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "`WK | BG` has 7 characters, of which 4 are letters, and 5 remain when the two spaces are skipped. A student who answers five has therefore counted the `|` and missed the spaces, and the same wrong diagnosis is in the notes of slide 2.",
+        "voorstel": "lesplan.md: \"Zeven. Wie vijf zegt, slaat de twee spaties over: vraag of een spatie ook een teken is.\"\nslides.md (notities slide 2): \"Wie vijf zegt, slaat de twee spaties over: is een spatie ook een teken? Dat komt vandaag terug bij len.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 1,
+        "bestand": "lesplan.md",
+        "citaat": "| Iets wat je met een punt aanroept | methode | Hoort bij een waarde en geeft een nieuwe tekst terug |",
+        "uitleg": "This defines every method as returning a new text. The same lesson plan says `append` from D1.13 is also a method, and the slide 12 notes say \"append verandert de lijst en geeft niets terug\". So the definition is false for the one other method the students know.",
+        "voorstel": "Iets wat je met een punt achter een waarde aanroept; een methode van een tekst, zoals `.lower()`, geeft een nieuwe tekst terug."
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "The table defines every method as returning a new text, but the same lesson plan calls `append` a method, and the slide 12 notes say it changes the list and returns nothing. The correct general wording under 'Vaste woorden' does not stop the table, or row 5 of 'Uitleg in kleine stappen', from overgeneralising.",
+        "voorstel": "Tabel Misconcepties: \"| Iets wat je met een punt aanroept | methode | Iets wat je met een punt achter een waarde aanroept; `.lower()` en `.upper()` geven zo een nieuwe tekst terug | `naam.lower()` | `len(naam)` |\"\nTabel Uitleg in kleine stappen, stap 5: \"Een methode roep je aan met een punt; `upper()` en `lower()` geven een nieuwe tekst terug\"",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}

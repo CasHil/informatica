@@ -1,0 +1,102 @@
+{
+  "les": "Q3.1",
+  "map": "lessen/Q-maatschappij/Q3-privacy/Q3.1-privacy-beschermen",
+  "model": "claude-sonnet-5-6",
+  "bevindingen": [
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "slides.md",
+        "citaat": "En wat kan de club dan nog?\" (niets).",
+        "uitleg": "Putting everyone in one group does not make the list useless. The 'Bijzonderheid' column stays, so the club can still count, for example, how many members have diabetes. The component marks that question as always answerable (`ok: () => true`), and verkennen.json says it can still be asked. Answer 4d also says that merging groups only loses where and in which birth year diabetes occurs.",
+        "voorstel": "\"En wat kan de club dan nog?\" (alleen nog totalen, zoals hoeveel leden diabetes hebben; niets meer per wijk, geboortejaar of geslacht)."
+      },
+      "tweede": {
+        "nummer": 1,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "With all 12 members in one group, the Bijzonderheid column is still there, so the club can still count 3 with diabetes, 2 with astma and 7 with none. The component marks the diabetes question as always answerable (`ok: () => true`) and verkennen.json says it can still be asked, so \"(niets)\" is wrong.",
+        "voorstel": "Ik verbind het: \"Maak ik de lijst zo grof dat iedereen in één groep zit, dan is k heel groot. En wat kan de club dan nog?\" (alleen nog totalen, zoals hoeveel leden diabetes hebben; niets meer per postcode, geboortejaar of geslacht).",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "dat een lek lang geheim blijft en leden niet worden gewaarschuwd",
+        "uitleg": "The 72-hour rule (AVG art. 33, as the slide 8 notes also say) is a report to the Autoriteit Persoonsgegevens, not a warning to members. Informing the people affected is a separate duty (art. 34) that applies only at high risk and has no 72-hour limit. This model answer teaches that the 72-hour report warns the members.",
+        "voorstel": "dat een lek lang geheim blijft voor de toezichthouder (de Autoriteit Persoonsgegevens); leden hoeven alleen bij een hoog risico zelf gewaarschuwd te worden"
+      },
+      "tweede": {
+        "nummer": 2,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The 72-hour duty (art. 33 AVG, as in the slide 8 notes) is a report to the Autoriteit Persoonsgegevens. Informing the people affected is a separate duty (art. 34) that applies only when the breach is likely to cause a high risk, as the AP page confirms, so the model answer wrongly suggests the 72-hour report warns members.",
+        "voorstel": "dat een lek lang geheim blijft voor de toezichthouder, de Autoriteit Persoonsgegevens (de leden zelf moet Trapper alleen waarschuwen bij een hoog risico)",
+        "bron": "https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/beveiliging/meldplicht-datalekken",
+        "bewijs": "bron"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "tegenspraak",
+        "ernst": 2,
+        "bestand": "antwoorden.md",
+        "citaat": "Sociaal: een instelling die jij kiest (profiel op privé, locatie uit); een afspraak met vrienden.",
+        "uitleg": "The note under opdracht 1 says \"dan is de afspraak sociaal en de instelling technisch\", but here a setting such as a private profile counts as social. By the lesson's test \"wie of wat voert het uit?\", the system enforces a private profile. A student who lists it as technical could be marked wrong.",
+        "voorstel": "Sociaal: wat jij zelf doet of afspreekt (minder invullen, geen foto's van anderen delen, een afspraak met vrienden). Een instelling zoals profiel op privé mag bij technisch, of bij sociaal als de leerling uitlegt dat het om de eigen keuze gaat."
+      },
+      "tweede": {
+        "nummer": 3,
+        "oordeel": "bevestigd",
+        "ernst": 2,
+        "uitleg": "The note under opdracht 1 calls a setting technical and the agreement social, while the opdracht 5 answers list \"een instelling die jij kiest\" as social. The worksheet's \"iets wat jij zelf kiest\" supports the social reading, but the lesson's test \"wie of wat voert het uit?\" points to the system, so both answers need to be accepted.",
+        "voorstel": "Sociaal: wat jij zelf doet of afspreekt (minder invullen, een afspraak met vrienden). Een instelling die je zelf kiest (profiel op privé, locatie uit) is een mengvorm: jouw keuze is sociaal, de instelling is technisch. Reken beide goed als de leerling zegt wie wat uitvoert.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "fout",
+        "ernst": 1,
+        "bestand": "slides.md",
+        "citaat": "Wie C kiest, telt de middelste groep (jongens). Wie D kiest, telt de grootste groep.",
+        "uitleg": "The groups on slide 11 are 2 (girls), 3 (boys) and 1. So C (3, the boys) is the largest group, not the middle one. D (5) is not a group at all: it comes from ignoring the gender column (2 + 3 rows with 2010 of 2011 and 741*). lesplan.md (\"C of D: telt de middelste of grootste groep\") has the same error.",
+        "voorstel": "Wie C kiest, telt de grootste groep (jongens). Wie D kiest, kijkt niet naar de kolom met meisje/jongen en telt 2 + 3 = 5. (Pas de regel bij moment 2 in het lesplan ook aan.)"
+      },
+      "tweede": {
+        "nummer": 4,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "Counting the slide 11 rows gives groups of 2 (girls), 3 (boys) and 1, so option C (3) is the largest group, although the boys do sit in the middle of the table. Option D (5) is no group: it only appears if you ignore the girl/boy column (2 + 3), and lesplan.md has the same misdiagnosis.",
+        "voorstel": "Slides: \"Wie C kiest, telt de grootste groep (jongens). Wie D kiest, kijkt niet naar de kolom met meisje en jongen en telt 2 + 3 = 5.\" Lesplan, moment 2: \"C: telt de grootste groep. D: kijkt niet naar de kolom met meisje en jongen.\"",
+        "bron": "",
+        "bewijs": "uitgevoerd"
+      }
+    },
+    {
+      "eerste": {
+        "soort": "onduidelijk",
+        "ernst": 1,
+        "bestand": "antwoorden.md",
+        "citaat": "Er passen minstens drie leden bij mijn gegevens en ik weet niet welke van de drie ik ben.",
+        "uitleg": "As written, the person does not know which of the three they are themselves. The intended meaning, as on slide 10, is that someone searching for me cannot tell which of the three rows is mine.",
+        "voorstel": "Er passen minstens drie leden bij mijn gegevens, dus wie mij zoekt, weet niet welke van de drie rijen van mij is."
+      },
+      "tweede": {
+        "nummer": 5,
+        "oordeel": "bevestigd",
+        "ernst": 1,
+        "uitleg": "\"Ik weet niet welke van de drie ik ben\" says that members cannot identify themselves. Slide 10 gives the intended meaning: someone searching for my row cannot tell which of the matching rows is mine.",
+        "voorstel": "Er passen minstens drie leden bij mijn gegevens, dus wie mij zoekt, weet niet welke van die rijen van mij is.",
+        "bron": "",
+        "bewijs": "gelezen"
+      }
+    }
+  ]
+}
