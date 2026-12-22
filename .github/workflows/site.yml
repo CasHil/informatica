@@ -60,7 +60,7 @@ jobs:
           node lint/site-check.mjs dist/site --decks /dia/ --known scripts/dia-overloop.json --passed dist/dia-ok.json
 
       - name: Go live
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main'
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
