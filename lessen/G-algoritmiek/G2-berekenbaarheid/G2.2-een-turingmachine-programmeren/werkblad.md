@@ -101,7 +101,7 @@ Deze machine moet een binair getal laten staan en stoppen aan het eind van het g
 
 **e.** Je wilt dat de machine wel stopt. Welke regel zet je in de plaats van de derde regel?
 
-**f.** Sam test plus één met 1011, 1001, 1101, 11 en 10. Alles klopt. "Dan is mijn machine af", zegt Sam. Welke twee soorten invoer heeft Sam niet getest? Geef van elke soort een voorbeeld.
+**f.** Sam test plus één met 1011, 1001, 1101, 110 en 10. Alles klopt. "Dan is mijn machine af", zegt Sam. Welke twee soorten invoer heeft Sam niet getest? Geef van elke soort een voorbeeld.
 
 ## Opdracht 5: zelf een machine ontwerpen (havo)
 

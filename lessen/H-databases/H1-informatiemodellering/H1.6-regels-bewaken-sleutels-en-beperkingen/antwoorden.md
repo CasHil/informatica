@@ -84,7 +84,7 @@ CREATE TABLE uitleningen (
 
 ## Opdracht 5
 
-**a.** klassen: 2, leden: 5, boeken: 5, uitleningen: 10.
+**a.** klassen: 3 (4H, 4V en de klas uit opdracht 2e; 2 als je die opdracht niet hebt getypt), leden: 5, boeken: 5, uitleningen: 10.
 
 **b.**
 

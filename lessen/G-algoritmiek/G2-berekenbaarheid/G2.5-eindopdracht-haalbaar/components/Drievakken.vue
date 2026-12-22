@@ -14,10 +14,10 @@ const k = computed(() => Math.min(5, $clicks.value ?? 0))
 
 const situaties = [
   { tekst: 'Het hoogste getal zoeken in een lijst van 1 miljoen getallen', kort: 'hoogste getal van 1 miljoen', vak: 0 },
-  { tekst: 'De kortste rondreis langs 25 steden vinden, zeker de beste', kort: 'beste rondreis, 25 steden', vak: 1 },
+  { tekst: 'De kortste rondreis langs 25 steden vinden door alle routes te proberen', kort: 'beste rondreis, 25 steden', vak: 1 },
   { tekst: 'Van elk programma zeggen of het ooit stopt', kort: 'stopt elk programma?', vak: 2 },
   { tekst: 'Twee gelijke scores zoeken in 100 000 scores, alle paren vergelijken', kort: 'dubbele score, 100 000', vak: 0 },
-  { tekst: 'De beste rugzak met 60 voorwerpen vinden, zeker de beste', kort: 'beste rugzak, 60 voorwerpen', vak: 1 },
+  { tekst: 'De beste rugzak met 60 voorwerpen vinden door alles te proberen', kort: 'beste rugzak, 60 voorwerpen', vak: 1 },
 ]
 const vakken = [
   { letter: 'A', tekst: 'Ja, in een paar seconden' },

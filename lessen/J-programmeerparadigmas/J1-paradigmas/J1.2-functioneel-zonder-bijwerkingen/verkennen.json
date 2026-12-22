@@ -19,7 +19,7 @@
       },
       {
         "term": "Bijwerking",
-        "uitleg": "Iets wat een functie buiten zichzelf verandert, terwijl je dat niet vroeg, zoals een lijst die buiten de functie ligt."
+        "uitleg": "Alles wat een functie doet buiten het teruggeven van een waarde, ook als dat de bedoeling is: een meegegeven lijst veranderen, iets tonen of opslaan."
       }
     ],
     "intro": "Geef je een lijst aan een functie, dan krijgt de functie geen kopie maar de lijst zelf. Links staat de code, rechts het geheugen met rijen vakjes en naamkaartjes. Klik op **Volgende** en kijk welke kaartjes aan welke rij hangen.",
@@ -59,7 +59,7 @@
       },
       {
         "term": "Bijwerking",
-        "uitleg": "Iets wat een functie buiten zichzelf verandert, terwijl je dat niet vroeg."
+        "uitleg": "Alles wat een functie doet buiten het teruggeven van een waarde, ook als dat de bedoeling is."
       }
     ],
     "intro": "Een functie kan de lijst die je meegeeft ook met rust laten en een nieuwe lijst maken. Zo'n functie heet zuiver: dezelfde invoer geeft dezelfde uitkomst, zonder bijwerking. Klik op **Volgende** en let op hoeveel rijen er in het geheugen staan.",

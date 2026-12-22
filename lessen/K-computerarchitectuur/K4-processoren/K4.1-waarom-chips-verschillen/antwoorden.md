@@ -12,7 +12,7 @@ Alle getallen met het model zijn nagerekend in Python (tijd = 100 / klok × ((1 
 
 Leerlingen vullen eigen keuzes in. Bij een keuze die te heet wordt, blijft de tijd leeg.
 
-**a.** (T1) Het werk is goed te verdelen, dus elke extra kern pakt een stuk. En omdat een lage klok veel minder energie kost (acht keer minder bij 1 GHz dan bij 2 GHz), kun je er veel meer van binnen de 5 watt kwijt.
+**a.** (T1) Het werk is goed te verdelen, dus elke extra kern pakt een stuk. En omdat een lage klok veel minder vermogen vraagt (acht keer minder bij 1 GHz dan bij 2 GHz), kun je er veel meer van binnen de 5 watt kwijt.
 
 **b.** (T1) Het werk gaat bijna alles na elkaar. Extra kernen wachten dan, en ze kosten energie. Dan is het slimmer om de energie in één snelle kern te steken.
 

@@ -187,7 +187,7 @@ Nog niet: hoe transistors kleiner worden, en of de wet nu afloopt (dat is een mo
 clicks: 4
 ---
 
-# Dubbele klok kost acht keer zoveel energie
+# Dubbele klok vraagt acht keer zoveel vermogen
 
 <div class="warmte">
 <div class="w-rij" :class="{ 'is-aan': $clicks >= 1 }"><span>1 GHz</span><div class="w-baan"><div class="w-vul" style="width: 1.6%"></div></div><b>1</b></div>
@@ -205,7 +205,7 @@ clicks: 4
 </style>
 
 <!--
-UITLEG stap 2b (0:20 tot 0:22). Eén nieuw idee: waarom stopte de klok? Vóór de eerste klik vraag ik: "Een kern op 2 GHz in plaats van 1 GHz. Hoeveel meer energie? Schrijf een getal." Dan klik ik. De klas let op de lengte van de balken. Een leerling legt uit waarom een dubbele klok geen dubbele energie geeft.
+UITLEG stap 2b (0:20 tot 0:22). Eén nieuw idee: waarom stopte de klok? Vóór de eerste klik vraag ik: "Een kern op 2 GHz in plaats van 1 GHz. Hoeveel keer zoveel vermogen, dus energie per seconde? Schrijf een getal." Dan klik ik. De klas let op de lengte van de balken. Een leerling legt uit waarom een dubbele klok meer dan het dubbele vermogen vraagt. De taak is wel in de helft van de tijd klaar, dus per taak kost het vier keer zoveel energie.
 Dit is het model uit de ontdekking: vermogen = 0,25 × kernen × klok tot de derde macht. Dubbele klok geeft acht keer zoveel (2 × 2 × 2), want een snellere chip heeft ook meer spanning nodig. Dat is een vereenvoudiging; de echte formule heeft meer termen, maar de richting klopt.
 Alle energie wordt warmte, en een chip kan maar een beperkte hoeveelheid warmte kwijt. Rond 2005 zaten pc-chips op ongeveer 3,5 GHz; daarna steeg de klok veel langzamer (basisklok nog rond 3 à 4 GHz, turbo in 2024 tot 6,2 GHz). Je krijgt nog steeds meer transistors, maar je mag ze niet allemaal harder laten werken. Bron: H. Sutter, "The Free Lunch Is Over", Dr. Dobb's Journal 30(3), maart 2005; Intel, specificaties Core i9-14900KS.
 -->
