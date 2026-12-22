@@ -173,8 +173,8 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 ## Differentiatie havo/vwo
 
 - **Havo:** één route, minstens 8 eigen voorbeelden per klasse, een test op andermans data, één verklaarde fout, en in het verslag de data, de grens en één mogelijk vooroordeel. Route A gebruikt `leer.py` uit I3.1; bij route B is `model.py` af en schrijft de leerling de toepassing.
-- **Vwo:** daarbij minstens 12 voorbeelden per klasse, een verwarringstabel, één verbetering met een meting, en in het verslag de score per groep en een voorstel voor toezicht door een mens.
-- **Extra (beide):** de drempel voor "weet ik niet zeker" verschuiven en meten wat er met de score en het aantal keer "weet ik niet" gebeurt.
+- **Vwo:** daarbij minstens 12 voorbeelden per klasse, een verwarringstabel, onderzoeken wat er bij een andere drempel gebeurt, één verbetering met een meting, en in het verslag de score per groep en een voorstel voor toezicht door een mens.
+- **Extra (havo):** de drempel voor "weet ik niet zeker" verschuiven en meten wat er met de score en het aantal keer "weet ik niet" gebeurt.
 - **Meer steun:** start vanuit `herken_tekening.py` (route A) of `herken_bericht.py` (route B) en maak alleen eigen data. Het verslag blijft verplicht.
 
 ## Misconcepties

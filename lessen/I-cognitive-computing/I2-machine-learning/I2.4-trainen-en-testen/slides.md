@@ -283,7 +283,7 @@ for ronde in range(200):
 <!--
 UITLEG (0:36 tot 0:37). Geen nieuw idee, dezelfde stappen in code. De functie fout(a, b) is die van I2.2.
 Ik loop de code regel voor regel na en zeg de waarden hardop: in ronde 1 is nieuw_a gelijk aan 0 plus −0,073, dus −0,073, en nieuw_b is 0 plus 0,208. De fout daarvan is 314,99, en dat is niet kleiner dan 299,0: de if klopt niet, a en b blijven 0. Haakt iemand af, dan ga ik terug naar de rondes van slide 14.
-Klik 1: de beginstand en de beste fout tot nu toe. Klik 2: random.uniform(-0.1, 0.1) geeft een toevallig kommagetal tussen min 0,1 en 0,1: een klein duwtje aan a. Hetzelfde voor b met een iets grotere stap. Klik 3: is de proef beter? Dan wordt de proef de nieuwe stand.
+Klik 1: de beginstand en de beste fout tot nu toe. Ik zeg erbij: "Hier is de fout het totaal van de acht kwadraten, zoals in I2.2, niet het gemiddelde per leerling." Klik 2: random.uniform(-0.1, 0.1) geeft een toevallig kommagetal tussen min 0,1 en 0,1: een klein duwtje aan a. Hetzelfde voor b met een iets grotere stap. Klik 3: is de proef beter? Dan wordt de proef de nieuwe stand.
 Zonder random.seed(1) geeft elke run andere getallen; de uitkomst na 200 rondes is wel steeds ongeveer a = 0,7 en b = 2,7.
 -->
 

@@ -74,7 +74,7 @@ Samen: 2/4 × 1/2 × 1/3 × 1/14 × 1 = 1/168, ongeveer 0,6 procent.
 
 **c.** (I) "de kat eet de bank", drie keer zo waarschijnlijk. Dat is juist de zin die niet klopt: na "eet de" kijkt het model alleen nog naar "de".
 
-**d.** (I) Bij 16 van de 20 paren is er maar één keuze. Het model kan dan bijna alleen de zinnen uit de trainingsdata terugzeggen: het is overfit. Nieuwe zinnen kan het nauwelijks nog maken, net als Daan in I2.4.
+**d.** (I) Bij 16 van de 20 paren is er maar één keuze. Het model zegt daardoor veel vaker zinnen uit de trainingsdata na: het begint te overfitten, net als Daan in I2.4. Nieuwe zinnen kan het nog wel maken, maar veel minder, bijvoorbeeld "de kat zit op de bank".
 
 **e.** (I) Veel meer tekst, zodat elk paar vaak genoeg voorkomt met verschillende woorden erna. Een echt taalmodel heeft miljarden woorden gelezen.
 

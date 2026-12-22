@@ -83,7 +83,7 @@ De eerste keuze is meestal heel ver of heel klein; na de tweede meting koppelt d
 
 **Slide 12, 3 minuten.** Drie bollen vanaf *a* = 0, met stapgrootte 0,0005, 0,002 en 0,006. Laat eerst voorspellen welke het eerst beneden is. Na klik 1 tot 3 kruipt de linker, is de middelste beneden en springt de rechter over het dal (naar 1,72); daarna springt de rechter steeds verder weg.
 
-Laat een leerling uitleggen waarom de rechter wegspringt. Zeg: "Te klein is traag. Te groot springt over de bodem, en aan de overkant is het steiler, dus de volgende stap is nog groter." Controle 4 op slide 13.
+Laat een leerling uitleggen waarom de rechter wegspringt. Zeg: "Te klein is traag. Te groot springt zo ver over de bodem dat je aan de overkant hoger uitkomt. Daar is het steiler, dus de volgende stap is nog groter." Controle 4 op slide 13.
 
 **Slides 14 tot 16, 6 minuten.** Slide 14 toont de code met twee knoppen; laat bij elke klik een leerling de regel aanwijzen die bij een kolom van opdracht 2 hoort. Op slide 16 zeg je dat het recept van I3.1 (gewicht min leersnelheid maal fout maal invoer) hetzelfde recept is, met de helling uit een formule in plaats van gemeten.
 

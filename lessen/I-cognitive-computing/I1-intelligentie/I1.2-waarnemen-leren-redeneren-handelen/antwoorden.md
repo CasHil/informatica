@@ -54,7 +54,7 @@ Veelgemaakte fout bij c en f: handelen. Handelen is pas het uitvoeren; kiezen is
 
 **b.** (T2) Het gemiddelde wordt 50 en de grens 20, dus nu print het `ketel uit`. De code is niet veranderd: alleen de ervaring.
 
-**c.** (T2) De grens wordt 42 − 45 = −3. `nu` is nooit kleiner dan 0, dus de ketel gaat bij elke waarde van `nu` aan, zolang het kouder is dan 20 graden.
+**c.** (T2) De grens wordt 42 − 45 = −3. De ketel gaat aan als `nu >= -3`, dus vanaf 16:57. Bij elke tijd vanaf 17:00 gaat hij aan, zolang het kouder is dan 20 graden.
 
 ## Exit-ticket
 

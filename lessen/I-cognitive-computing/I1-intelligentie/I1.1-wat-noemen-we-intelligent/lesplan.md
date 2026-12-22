@@ -76,7 +76,7 @@ Helpende vragen: "Waarom denk je dat?" en "Wat deed je oordeel omslaan?"
 
 **Slide 11, 3 minuten.** Eerst links: "Wat is een voorbeeld uit het begin van de les?" (`groet` en P). Klik dan voor rechts. AI omschrijf je door het gedrag, niet door de techniek.
 
-**Slide 14, 2 minuten.** Cognitive computing is de naam van dit thema. Voorbeeld: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft. Zeg eerlijk dat "cognitive computing" en "AI" in de praktijk door elkaar lopen. Stel daarna moment 3 (wisbordje) over een nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst door te leren van duizenden opnames. Is dat cognitive computing, ja of nee?" (Ja: het neemt waar en leert van data.)
+**Slide 14, 2 minuten.** Cognitive computing is de naam van dit thema. Voorbeeld: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft. Zeg eerlijk dat "cognitive computing" en "AI" in de praktijk door elkaar lopen. Stel daarna moment 3 (wisbordje) over een nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst. Hij leerde van duizenden opnames en leidt uit de rest van de zin af of je 'mij' of 'mei' zegt. Is dat cognitive computing, ja of nee?" (Ja: het neemt waar en leert van data.)
 
 ## Voordoen (hardop denken)
 

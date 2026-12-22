@@ -77,7 +77,7 @@ Veelgemaakte fouten: bij rij (0, 1) de som 0 voor h1 en h2 als uitvoer 1 tellen;
 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
-**b.** (T2) Er zijn 14 goede standen met knoppen van −3 tot en met 3, bijvoorbeeld (−2, 2, 1), (−1, 2, 1) en (−3, 3, 3). Controle bij (−2, 2, 1): sommen 1, 0, 0, 1, dus uitvoer 1, 0, 0, 1.
+**b.** (T2) Er zijn 14 goede standen met knoppen van −3 tot en met 3, bijvoorbeeld (−2, 2, 1), (−1, 2, 1) en (−3, 3, 3). Controle bij (−2, 2, 1): sommen 1, −1, −1, 1, dus uitvoer 1, 0, 0, 1.
 
 Veelgemaakte fouten: bij (h1, h2) = (1, 0) de som 0 als uitvoer 1 tellen; een stand zoeken met b = 0 (dan is bij (0, 0) de som 0 en de uitvoer 0, dus fout).
 

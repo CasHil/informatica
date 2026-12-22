@@ -284,6 +284,8 @@ clicks: 1
 
 # Wat is de score van "kun je morgen even bellen"?
 
+Scores: kun −1, je 0, morgen −2, even −1, bellen −1
+
 <Keuze :opties="['-1', '0', '5', '-5']" :goed="3" />
 
 <!--
