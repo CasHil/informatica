@@ -198,7 +198,7 @@ UITLEG stap 3 (0:28 tot 0:31). Eén nieuw idee: de stapgrootte is een knop die j
 Klik 1 tot 3: de linker kruipt, de middelste is al bijna beneden, de rechter springt over het dal (a = 1,72, dan min 0,78).
 Klik 4 tot 8: links is na 8 stappen nog niet beneden (0,59). Midden staat stil op 0,70. Rechts springt steeds verder weg: de fout wordt groter in plaats van kleiner.
 De klas let op waar elke bol na een klik landt ten opzichte van de bodem. Een leerling (naamstokje) legt uit waarom de rechter wegspringt.
-Ik zeg: te klein is te langzaam. Te groot springt over het dal heen, en aan de andere kant is het steiler, dus de volgende stap is nog groter. Dat is geen toeval: het gebeurt altijd als de stapgrootte te groot is voor deze kromme.
+Ik zeg: te klein is te langzaam. Te groot springt zo ver over het dal heen dat je aan de andere kant hoger uitkomt. Daar is het steiler, dus de volgende stap is nog groter. Dat is geen toeval: het gebeurt altijd als de stapgrootte te groot is voor deze kromme.
 In I2.4 en I2.7 had de stap ook zo'n knop (bij I2.7: 0,2). Het goede getal vind je door proberen. Vaktaal: stapgrootte is hier de leersnelheid uit I3.1.
 -->
 

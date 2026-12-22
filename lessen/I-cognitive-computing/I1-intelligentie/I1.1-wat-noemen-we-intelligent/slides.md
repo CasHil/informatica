@@ -262,7 +262,7 @@ Er is geen vooraf geschreven regel voor elk geval. Het systeem redt zich ook als
 UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: cognitive computing is de naam van dit thema. Het gaat om AI-systemen die waarnemen, leren van data en redeneren en anders werken dan programma's met vaste regels.
 Waarnemen, leren en redeneren werk ik hier nog niet uit: dat is de volgende les. Ik zeg dat: "Volgende week ontleden we die drie."
 Een voorbeeld dat de klas kent: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft.
-CONTROLE 3 (wisbordje), nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst door te leren van duizenden opnames. Is dat cognitive computing, ja of nee?" (Antwoord: ja, het neemt waar en leert van data. Wie nee schrijft, denkt alleen aan robots of medische foto's.)
+CONTROLE 3 (wisbordje), nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst. Hij leerde van duizenden opnames en leidt uit de rest van de zin af of je 'mij' of 'mei' zegt. Is dat cognitive computing, ja of nee?" (Antwoord: ja, het neemt geluid waar, leert van opnames en redeneert welk woord het beste past. Wie nee schrijft, denkt alleen aan robots of medische foto's.)
 Het examenprogramma definieert cognitive computing niet: I1 vraagt naar de processen voor intelligent gedrag en I2 naar de kenmerken en het verschil met traditionele digitale artefacten. In de praktijk lopen "cognitive computing" en "AI" door elkaar; dat zeg ik er eerlijk bij. Bron: Examenprogramma informatica havo/vwo (vanaf 2019), examenblad.nl; keuzethemas.nl/keuzemodule/cognitive-computing.
 -->
 

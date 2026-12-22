@@ -34,6 +34,7 @@ const telling = computed(() => {
 })
 
 const zin = computed(() => props.pad.slice(0, stand.value + 1))
+const bestaat = computed(() => props.corpus.includes(props.pad.slice(0, -1).join(' ')))
 const nu = computed(() => props.pad[stand.value])
 const einde = computed(() => nu.value === '.')
 const rijen = computed(() => {
@@ -64,7 +65,7 @@ const breed = computed(() => Math.max(1, ...rijen.value.map(r => r[1])))
         <span class="vw-n">{{ n }} van {{ totaal }}</span>
       </div>
     </div>
-    <p v-else class="vw-kop">Het einde van de zin. Klaar: een zin die nergens in de tekst stond.</p>
+    <p v-else class="vw-kop">Het einde van de zin. {{ bestaat ? 'Klaar: deze zin stond ook in de tekst.' : 'Klaar: een zin die nergens in de tekst stond.' }}</p>
   </div>
 </template>
 

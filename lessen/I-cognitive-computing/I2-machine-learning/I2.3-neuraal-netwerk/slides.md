@@ -98,7 +98,7 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen pas na de puzzel: de klas heeft zelf gemerkt dat één neuron XOR niet aankan.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: elk neuraal netwerk, van een spamfilter tot een taalmodel, is opgebouwd uit precies dit soort neuronen. Als je er één snapt, snap je ze allemaal: alleen het aantal verschilt.
+Waarom dit ertoe doet: neurale netwerken, van een spamfilter tot een taalmodel, bouwen voort op dit idee: invoer keer gewicht, optellen, bias erbij. In echte netwerken is de uitvoer meestal niet alleen 0 of 1, zitten er soms ook andere bouwstenen in en zijn er veel meer knoppen.
 -->
 
 ---
@@ -144,7 +144,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: w1 = 
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: waarom lukt XOR niet. Bedien in het venster dat de klas ziet.
 De vier invoeren zijn de hoeken van een vierkant (x1 horizontaal, x2 verticaal). Geel is "moet 1 zijn", licht is "moet 0 zijn". De lijn is de plek waar de som precies 0 is: aan de ene kant 1, aan de andere kant 0.
 Eerst doel EN: "Eén gele hoek. Kan één lijn die afknippen?" Ja, zet w1 = 1, w2 = 1, b = −1: de lijn gaat schuin door het vierkant en het gekleurde gebied bevat alleen (1, 1). Dan OF: één lichte hoek afknippen.
-Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de lichte?" Ik probeer het: nee. De klas let op welke gele hoek altijd aan de verkeerde kant ligt. Een leerling legt uit waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
+Dan XOR: "De gele hoeken zijn schuin tegenover elkaar. Kan één rechte lijn ze scheiden van de lichte?" Ik probeer het: nee. De klas let erop dat er altijd minstens één hoek aan de verkeerde kant ligt. Een leerling legt uit waarom dat bij elke lijn zo is. Dat is de reden dat geen enkele van de 343 standen werkte.
 Verwijzing naar I2.2: dit is dezelfde lijn y = ax + b, nu als scheidslijn.
 -->
 
@@ -160,7 +160,7 @@ clicks: 1
 CONTROLE 2 (0:19 tot 0:20). Iedereen houdt het wisbordje tegelijk omhoog.
 Goed: C. De enen liggen schuin tegenover elkaar. Er is geen rechte lijn met alle enen aan de ene kant en alle nullen aan de andere.
 Wie A kiest, denkt dat meer knopstanden zou helpen: Python probeerde er 343 en met meer standen verandert dat niets, want het ligt aan de vorm. Wie B kiest, verwart "één neuron" met "een computer". Wie D kiest, ziet de bias als de oorzaak: de bias verschuift de lijn, maar maakt hem niet krom.
-Heeft minder dan 80% het goed, dan ga ik terug naar het vierkant, schuif ik de lijn en laat ik zien dat er altijd een gele hoek aan de verkeerde kant ligt.
+Heeft minder dan 80% het goed, dan ga ik terug naar het vierkant, schuif ik de lijn en laat ik zien dat er altijd een hoek aan de verkeerde kant ligt.
 -->
 
 ---

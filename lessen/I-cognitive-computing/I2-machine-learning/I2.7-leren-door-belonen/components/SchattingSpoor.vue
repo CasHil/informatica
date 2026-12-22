@@ -65,7 +65,7 @@ const min = (v: number) => (v < 0 ? '−' : '') + nl(Math.abs(v))
         <div class="sch-regel"><span>beloning</span><b>{{ nu.b }}</b></div>
         <div class="sch-regel"><span>schatting was</span><b>{{ nl(nu.oud!) }}</b></div>
         <div class="sch-regel"><span>verrassing (beloning min schatting)</span><b>{{ min(nu.verrassing!) }}</b></div>
-        <div class="sch-regel"><span>verandering (0,2 maal verrassing)</span><b>{{ plus(nu.verandering!) }}</b></div>
+        <div class="sch-regel"><span>verandering ({{ String(stap).replace('.', ',') }} maal verrassing)</span><b>{{ plus(nu.verandering!) }}</b></div>
         <div class="sch-regel is-nieuw"><span>schatting wordt</span><b>{{ nl(nu.s[nu.m!]) }}</b></div>
       </template>
     </div>

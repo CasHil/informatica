@@ -67,7 +67,7 @@
       "Trekking 5: C geeft een munt. De schatting was 0,32, dus de verrassing is groot: 1 − 0,32 = 0,68. De verandering is 0,14 en C stijgt naar 0,46.",
       "Trekking 6: B geeft een munt. De verrassing is 1 − 0,40 = 0,60, de verandering 0,12. B wordt 0,52.",
       "Trekking 7: C geeft weer een munt. De verrassing is 1 − 0,46 = 0,54, de verandering ongeveer 0,11. C wordt 0,57.",
-      "Trekking 8: nog een munt voor C. De verrassing is 1 − 0,57 = 0,43, de verandering 0,09. C wordt 0,66, de hoogste schatting. Hoe beter de schatting klopt, hoe kleiner de stappen."
+      "Trekking 8: nog een munt voor C. De verrassing is 1 − 0,57 = 0,43, de verandering 0,09. C wordt 0,66, de hoogste schatting. Hoe dichter de schatting al bij de beloning ligt, hoe kleiner de stap."
     ],
     "stappenMax": 8,
     "instellingen": {

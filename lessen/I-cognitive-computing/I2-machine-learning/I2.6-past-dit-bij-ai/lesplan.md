@@ -129,7 +129,7 @@ Zeg bij moment 4 dat ook 95% op de testdata niets zegt over eerlijkheid: testdat
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst casus 1b klassikaal.
+**Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Doe anders eerst klassikaal: bij moment 3 opdracht 2c, bij moment 4 casus 1c en 1d.
 
 De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 3 (vwo, computer), 4 en 5 zijn huiswerk.
 
@@ -142,7 +142,7 @@ De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vw
 | 5 | vastzetting | Vier systemen in een risicoklasse | huiswerk | huiswerk |
 | 6 | synthese | Een eigen probleem beoordelen | extra | extra |
 
-Wie bij moment 3 of 4 fout had, maakt eerst met jou casus 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1) of "Hoe controleer je dat je telling klopt?" (opdracht 2).
+Wie moment 3 fout had, maakt eerst met jou opdracht 2c; wie moment 4 fout had, casus 1c en 1d. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1) of "Hoe controleer je dat je telling klopt?" (opdracht 2).
 
 ## Afsluiting (exit-ticket)
 
@@ -180,7 +180,7 @@ Na de les: vraag 1, alle drie … %. Vraag 2: "een andere kolom verraadt de groe
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Een computer met Python voor opdracht 3 (vwo, huiswerk).
+- Een computer met Python voor opdracht 3 (vwo, huiswerk), en de code van het werkblad als bestand `besluiten.py`. Deel het op slide 16 uit.
 - De map `materiaal` van I3.1, om op slide 16 uit te delen.
 - Bronnen (regels en voorbeelden veranderen):
   - Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de meeste regels voor hoog risico vanaf 2 augustus 2026. Nakijken: de datums (eind 2025 lag er een voorstel om delen uit te stellen) en de stand in december 2026, op eur-lex.europa.eu en digital-strategy.ec.europa.eu.

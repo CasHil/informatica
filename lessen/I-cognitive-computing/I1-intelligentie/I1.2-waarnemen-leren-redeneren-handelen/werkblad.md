@@ -31,7 +31,7 @@ Schrijf bij elke situatie waarnemen, leren, redeneren of handelen.
 | b | Na elke video die je afkijkt, past de app zijn advies aan. | |
 | c | Een robotstofzuiger bedenkt dat hij de kamer in banen moet doen om niets over te slaan. | |
 | d | Het stuur van een zelfrijdende auto draait naar links. | |
-| e | Een camera maakt van pixels het besluit: er staat een persoon. | |
+| e | Een camera herkent in de pixels dat er een persoon staat. | |
 | f | Een schaakprogramma kiest de zet met de beste score. | |
 
 ## Opdracht 3: de thermostaat met de hand (havo)
