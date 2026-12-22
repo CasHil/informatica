@@ -13,7 +13,7 @@ const vakken = [
   { kop: '1 Vraag', tekst: 'Kunnen leden vanaf 60 jaar zonder hulp binnen 2 minuten een boek laten vasthouden? Gelukt bij 4 van de 5 testers.' },
   { kop: '2 Testers', tekst: 'Vijf leden van 60 jaar of ouder die de app niet kennen.' },
   { kop: '3 Taak', tekst: 'Je wilt het boek De reis van Noor volgende week ophalen. Regel dat.' },
-  { kop: '4 Draaiboek', tekst: 'Ik test de app, niet jou. Denk hardop. Je mag altijd stoppen. Je naam komt niet in het verslag.' },
+  { kop: '4 Draaiboek', tekst: 'Ik test de app, niet jou. Denk hardop. Wil je meedoen? Je mag altijd stoppen. Je naam komt niet in het verslag.' },
   { kop: '5 Proefronde', tekst: 'Eerst één klasgenoot: klopt de taak, klopt de tijd, begrijpt hij de zinnen?' },
 ]
 </script>

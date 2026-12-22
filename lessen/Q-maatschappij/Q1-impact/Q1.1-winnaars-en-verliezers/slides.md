@@ -365,7 +365,7 @@ Over een slimme videodeurbel die ook de straat filmt.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen, over de slimme videodeurbel (je ziet wie er aanbelt, de bel filmt ook een stuk van de straat): 1 Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1) 2 Noem een bedoeld effect en een neveneffect. (doel 2) 3 Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
-Goed: 1 winnaar: een buurman die minder last heeft van inbrekers in de straat (kan; of het zo is, is te onderzoeken); verliezer: een voorbijganger of buurman die gefilmd wordt zonder het te kiezen. De bewoner zelf en het bedrijf dat de deurbel verkoopt tellen niet. 2 bedoeld: zien wie er aanbelt en inbrekers afschrikken; neven: buren en voorbijgangers worden gefilmd. 3 bijvoorbeeld: de deurbel filmt de straat, dus buren voelen zich bekeken, dus ruzie of wantrouwen in de straat.
+Goed: 1 winnaar: een buurman die minder last heeft van inbrekers in de straat (kan; of het zo is, is te onderzoeken); verliezer: een voorbijganger of buurman die gefilmd wordt zonder het te kiezen. De bewoner zelf telt niet; het bedrijf dat de deurbel verkoopt, mag als winnaar. 2 bedoeld: zien wie er aanbelt en inbrekers afschrikken; neven: buren en voorbijgangers worden gefilmd. 3 bijvoorbeeld: de deurbel filmt de straat, dus buren voelen zich bekeken, dus ruzie of wantrouwen in de straat.
 Ik sorteer de briefjes na de les op vraag 1: noemt de leerling nog steeds alleen gebruikers? Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan geef ik aan het begin van Q1.2 één extra voorbeeld van een groep die niet gebruikt maar wel merkt.
 -->
 

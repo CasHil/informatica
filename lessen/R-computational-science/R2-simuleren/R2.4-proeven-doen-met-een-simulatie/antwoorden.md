@@ -76,7 +76,7 @@ Bij 70 te vaak, bij 75 net niet, bij 80 ruim binnen de grens. 5% van 400 is 20 r
 
 **c.** (T1) Een waarde tussen 75 en 80, bijvoorbeeld 76: 15 van de 400 runs.
 
-**d.** (T2) Bijvoorbeeld: "In dit model komt de epidemie vanaf 76 gevaccineerden in minder dan 5% van de runs op gang (15 van 400 runs); bij 75 net niet (22 van 400). Dat is met 4 contacten per dag, kans 0,15 en herstel 0,2, in een groep van 100." Wie 76 tot 78 vindt, zit goed. Zonder seed verschuiven de aantallen een paar runs.
+**d.** (T2) Bijvoorbeeld: "In dit model komt de epidemie vanaf 76 gevaccineerden in minder dan 5% van de runs op gang (15 van 400 runs); bij 75 net niet (22 van 400). Dat is met 4 contacten per dag, kans 0,15 en herstel 0,2, in een groep van 100." Wie ongeveer 73 tot 78 vindt, zit goed. Zonder seed verschuiven de aantallen een paar runs: bij 75 kunnen het ook 20 of minder runs zijn, en dan ligt de grens tussen 70 en 75.
 
 ## Opdracht 6 (vwo)
 

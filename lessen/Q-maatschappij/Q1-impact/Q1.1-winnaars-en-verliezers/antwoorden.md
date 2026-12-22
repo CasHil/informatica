@@ -73,6 +73,6 @@ Zegt een leerling "bedoeld" bij de winkel, vraag dan: "Wat wilde het bedrijf? Da
 
 Zie slide 18. Het exit-ticket gaat over een slimme videodeurbel: je ziet wie er aanbelt, en de bel filmt ook een stuk van de straat.
 
-1. (T2) Doel 1. Een winnaar en een verliezer die de deurbel niet gebruiken. Goed: verliezer een voorbijganger of buurman die gefilmd wordt zonder het te kiezen; winnaar een buurman met minder inbraakrisico (kan, niet zeker). Veelgemaakte fouten: "de bewoner" of "de koper" (gebruikt hem wel), en "het bedrijf" (verkoopt hem). Vraag: "Gebruikt die persoon de deurbel?"
+1. (T2) Doel 1. Een winnaar en een verliezer die de deurbel niet gebruiken. Goed: verliezer een voorbijganger of buurman die gefilmd wordt zonder het te kiezen; winnaar een buurman met minder inbraakrisico (kan, niet zeker). Veelgemaakte fouten: "de bewoner" of "de koper" (gebruikt hem wel). Vraag: "Gebruikt die persoon de deurbel?" Het bedrijf dat de deurbel verkoopt, is als winnaar ook goed: het verdient eraan.
 2. (T1) Doel 2. Bedoeld is zien wie er aanbelt of inbrekers afschrikken; neveneffect is dat buren en voorbijgangers gefilmd worden. Veelgemaakte fout: twee bedoelde effecten noemen, of het filmen van de bewoner zelf als neveneffect zien.
 3. (T2) Doel 3. Elke schakel volgt uit de vorige, met "dus" tussen de schakels, bijvoorbeeld: de bel filmt de straat, dus buren voelen zich bekeken, dus wantrouwen in de straat. Veelgemaakte fout: drie losse effecten zonder "dus".

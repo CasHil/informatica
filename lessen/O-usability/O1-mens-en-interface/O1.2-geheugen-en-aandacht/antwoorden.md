@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | ABCDEFGH | 8 | 1 | het begin van het alfabet, op volgorde |
 | HFBDCAGE | 8 | 8 | niets: zonder regel blijven het acht losse letters |
-| 2 4 6 8 10 12 | 6 | 1 | de regel "steeds twee erbij" |
+| 2 4 6 8 10 12 | 8 | 1 | de regel "steeds twee erbij" |
 | FIETSBOOMKAARTLAMP | 18 | 4 | vier woorden: fiets, boom, kaart, lamp |
 | QXZVKJ | 6 | 6 | niets: de letters betekenen samen niets |
 

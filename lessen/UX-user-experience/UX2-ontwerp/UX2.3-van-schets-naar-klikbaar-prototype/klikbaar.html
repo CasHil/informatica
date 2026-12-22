@@ -62,5 +62,12 @@
   <a class="knop" href="#start">Naar het begin</a>
 </section>
 
+<!-- Niet aanpassen: een knop naar een naam die niet bestaat, doet niets. -->
+<script>
+document.addEventListener('click', (e) => {
+  const knop = e.target.closest('a[href^="#"]')
+  if (knop && !document.getElementById(knop.getAttribute('href').slice(1))) e.preventDefault()
+})
+</script>
 </body>
 </html>
