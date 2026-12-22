@@ -52,7 +52,7 @@ Nullen vooraan mogen blijven staan: 110 en 000110 zijn hetzelfde getal. Een nul 
 | 100 | 64 past (rest 36), 32 past (rest 4), 16 en 8 niet, 4 past, 2 en 1 niet | 1100100 |
 | 200 | 128 past (rest 72), 64 past (rest 8), 32 en 16 niet, 8 past, 4, 2 en 1 niet | 11001000 |
 
-**c.** (T2) Nee. 11001 = 16 + 8 + 1 = 25 en 10111 = 16 + 4 + 2 + 1 = 23. Het aantal enen maakt niet uit; de plek van de enen bepaalt de waarde.
+**c.** (T2) Nee. 10111 = 16 + 4 + 2 + 1 = 23 en 11001 = 16 + 8 + 1 = 25. Het aantal enen maakt niet uit; de plek van de enen bepaalt de waarde.
 
 ## Opdracht 4
 

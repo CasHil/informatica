@@ -132,7 +132,7 @@ Deel D begint in de les (5 minuten) en wordt thuis afgemaakt. Nakijken bij de pl
 
 Voor het voorbeeldbord: `toon_percentages()` hangt af van `percentage(speler)` en van de proefspelers, de test hangt af van `percentage(speler)`.
 
-a. (T1) `percentage(speler)` (twee pijlen naar zich toe, van de test en van het scherm).
+a. (T1) `percentage(speler)` (twee pijlen van zich af, naar de test en naar het scherm).
 
 b. (I) Sam en Daan kunnen hun taak niet afmaken, of alleen met een voorlopige versie. Ronde 1 loopt uit.
 

@@ -84,8 +84,8 @@
         "antwoord": "De browser weet pas welke bestanden hij nodig heeft als hij de HTML gelezen heeft. Die noemt ze."
       },
       {
-        "vraag": "Wanneer verschijnt de pagina?",
-        "antwoord": "Pas als alles binnen is, dus aan het eind van de langste balk: foto.jpg."
+        "vraag": "Wanneer is de pagina compleet?",
+        "antwoord": "Als alles binnen is, dus aan het eind van de langste balk: foto.jpg. De browser begint vaak al eerder met tekenen; een plaatje verschijnt zodra het binnen is."
       },
       {
         "vraag": "De drie bestanden starten tegelijk. Waarom is dat sneller dan achter elkaar?",

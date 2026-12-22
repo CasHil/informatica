@@ -143,7 +143,7 @@ De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdra
 | 2f | verdieping | Kan het in 8 overtochten? En in 9? | extra | in de les |
 | 3 | synthese | Nieuwe puzzel (kikkers): toestanden opschrijven en de kaart tekenen | in de les, met een voorgedrukte kaart | in de les, zonder hulp |
 | 4a tot en met 4d | verdieping | Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is | extra | huiswerk |
-| 4e, 4f | verdieping | Waarom de kaart bewijst dat 7 het kortst is, en waarom de werkwijze altijd stopt | niet | huiswerk |
+| 4e, 4f | verdieping | Waarom de kaart bewijst dat 7 het kortst is, en waarom de werkwijze stopt bij eindig veel toestanden | niet | huiswerk |
 | 5 | verdieping | Kikkers met twee tegen twee | extra | extra |
 
 Wie bij moment 4 of 5 fout zat, begint met jou aan 2a. Vraag bij het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 3 en 4). Reken op 3 minuten voor opdracht 2 en 6 voor opdracht 3.
@@ -163,7 +163,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Schrijven
 ## Differentiatie havo/vwo
 
 - **Havo:** een toestand opschrijven, de kaart tekenen met een voorgedrukt begin en de kortste route aflezen. Bij de kikkerpuzzel staat de vorm van de kaart al op het werkblad.
-- **Vwo:** tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze altijd stopt. Dat bereidt correctheid en efficiëntie in B1 voor.
+- **Vwo:** tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt correctheid en efficiëntie in B1 voor.
 - **Sneller klaar:** opdracht 5, de kikkerpuzzel met twee tegen twee.
 - **Meer steun nodig:** de papiertjes B, W, G en K blijven op tafel. Wie een overtocht niet in het hoofd kan doen, schuift hem.
 
