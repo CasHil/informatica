@@ -186,7 +186,6 @@ CONTROLE 2 (0:17 tot 0:18). Doel 1. De bordjes gaan tegelijk omhoog.
 Goed: C. Wie A kiest, denkt nog steeds aan alles proberen; 4 · 10^26 sleutels is daar te veel voor, we hebben er geen één geprobeerd.
 Wie B kiest, denkt dat het aan het alfabet ligt: het alfabet is lang genoeg.
 Wie D kiest, verwart "kennen" met "verklappen": de balken verraden het zonder dat iemand iets weet.
-CONTROLE 2b, doel 1, mondeling op het wisbordje: "BED versleutelt elke E van GEEN anders. Is dat een vaste vervanging? Ja of nee." Goed: nee. Bij een vaste vervanging wordt elke letter altijd dezelfde andere letter. Wie ja zegt, ziet geen verschil: ik wijs op slide 9 de hoogtes aan.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 0 en 1. Ik vraag: "Welke balk staat bij E, en welke bij W?"
 -->
 
@@ -208,6 +207,7 @@ Klik 4: "De volgende E, schuif 3: F, G, H. Dat is H. Dezelfde letter, andere uit
 Klik 5: "N, schuif 1 want het sleutelwoord begint opnieuw: O."
 Klik 6: "GEEN wordt HIHO. De twee E's werden I en H. Als ik nu tel, vind ik geen E meer."
 De klas let op de twee E's; een leerling verklaart waarom ze een andere uitkomst krijgen.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "BED versleutelt de twee E's van GEEN verschillend. Is dat een vaste vervanging? Ja of nee." Goed: nee. Bij een vaste vervanging wordt elke letter altijd dezelfde andere letter. Wie ja zegt, ziet geen verschil: ik wijs op slide 9 de hoogtes aan.
 Ontsleutelen is dezelfde schuif terug: min in plaats van plus (komt op slide 16).
 -->
 
@@ -271,7 +271,7 @@ clicks: 1
 CONTROLE 4 (0:29 tot 0:30). Doel 3. De bordjes gaan tegelijk omhoog.
 Goed: A. Wie B of C kiest, kijkt naar het aantal kleuren of naar de kleuren zelf, niet naar het patroon.
 Wie D kiest, haalt het aantal sleutels erbij: het kan ook zonder sleutel te kennen.
-CONTROLE 4b, doel 1 en 3, mondeling op het wisbordje: "De sleutel is HERFST. Is dat een patroon in de versleutelde tekst? Ja of nee." Goed: nee. Het patroon is wat de tekst verraadt, hoe vaak een letter voorkomt. Wie ja zegt, houdt het patroon voor de sleutel: ik ga terug naar slide 9.
+CONTROLE 4b, doel 1 en 3, mondeling op het wisbordje: "De sleutel is HERFST. Wat bedoelen we met het patroon: A het woord HERFST zelf, of B wat de versleutelde tekst nog verraadt over hoe vaak een letter voorkomt?" Goed: B. Wie A zegt, houdt het patroon voor de sleutel: ik ga terug naar slide 9.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14, klik 1. Ik vraag: "Wat zie je nog?"
 -->
 

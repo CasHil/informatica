@@ -295,7 +295,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 4 (0:26 tot 0:27), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
-Goed: D. De reparatie bestaat al. Wie A kiest, wacht tot de schade er is. Wie B kiest, doet veel werk terwijl de reparatie al klaar is. Wie C kiest, denkt dat weggooien helpt, maar de code draait gewoon verder.
+Goed: D. De reparatie bestaat al. Wie A kiest, wacht tot de schade er is. Wie B kiest, doet veel werk terwijl de reparatie al klaar is. Wie C kiest, denkt dat niet meer noemen genoeg is, maar de code van de bibliotheek wordt nog gewoon gebruikt.
 Heeft minder dan 80% het goed, dan ga ik terug naar de dictionary en vraag ik: welke versie staat in bekend_zwak? Dat is de versie die je niet meer wilt.
 -->
 

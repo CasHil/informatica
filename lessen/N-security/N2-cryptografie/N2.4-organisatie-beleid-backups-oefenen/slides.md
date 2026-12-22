@@ -287,7 +287,7 @@ Wat doe je? Zet de handelingen in de goede volgorde.
 
 <!--
 BEGELEIDE INOEFENING, ik doe en wij doen (0:30 tot 0:33). Ik doe de eerste handeling voor: "Wat verspreidt zich? De versleuteling gaat over het netwerk. Dus eerst loskoppelen, A. Dat stopt de schade."
-Wij doen: de klas zet de rest in volgorde, in tweetallen, 1 minuut op het wisbordje: B hoort er niet in. Klik 1 toont de handelingen, klik 2 het draaiboek. Daarna vraag ik "Waarom C na A?" (eerst stoppen, dan beslissen met mensen die er verstand van hebben), "Waarom D voor E?" (schone computer, anders ziet de aanvaller het nieuwe wachtwoord), "Waarom nooit B?" (geen garantie dat je de bestanden terugkrijgt; je betaalt de aanvaller; de aanvaller komt terug). Bij een datalek met persoonsgegevens (zoals een klantlijst) is melden bij de Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl) verplicht zonder onredelijke vertraging en zo mogelijk binnen 72 uur na kennisname, tenzij een risico voor betrokkenen onwaarschijnlijk is (AVG art. 33). Bron: Autoriteit Persoonsgegevens, Datalekken (autoriteitpersoonsgegevens.nl); Verordening (EU) 2016/679 (AVG), art. 33.
+Wij doen: de klas zet de rest in volgorde, in tweetallen, 1 minuut op het wisbordje: B hoort er niet in. Klik 1 toont de handelingen, klik 2 het draaiboek. Daarna vraag ik "Waarom C na A?" (eerst stoppen, dan beslissen met mensen die er verstand van hebben), "Waarom wijzig je wachtwoorden vanaf een schone computer?" (anders ziet de aanvaller het nieuwe wachtwoord; vanaf een schone computer mag E ook voor D), "Waarom nooit B?" (geen garantie dat je de bestanden terugkrijgt; je betaalt de aanvaller; de aanvaller komt terug). Bij een datalek met persoonsgegevens (zoals een klantlijst) is melden bij de Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl) verplicht zonder onredelijke vertraging en zo mogelijk binnen 72 uur na kennisname, tenzij een risico voor betrokkenen onwaarschijnlijk is (AVG art. 33). Bron: Autoriteit Persoonsgegevens, Datalekken (autoriteitpersoonsgegevens.nl); Verordening (EU) 2016/679 (AVG), art. 33.
 Dit is geen aanval en geen echte situatie: een oefening op papier.
 -->
 
@@ -321,14 +321,14 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een brandoefenin
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3, 4a en 4b
-- Vwo: opdracht 2, 2d, 2e, 3 en 3c tot en met 3e
+- Havo: opdracht 2a, 2b, 3a, 3b en 4a tot en met 4c
+- Vwo: opdracht 2a, 2b, 2d, 2e en 3a tot en met 3e
 - De eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Huiswerk: 2c, 4d en 5. Klaar? Opdracht 6. Ik kijk mee.
+Huiswerk: 2c, 4d en 5; vwo ook 4a tot en met 4c. Klaar? Opdracht 6.
 
 </div>
 

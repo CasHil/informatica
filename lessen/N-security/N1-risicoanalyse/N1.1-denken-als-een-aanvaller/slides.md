@@ -343,7 +343,7 @@ clicks: 5
     { label: '2', bij: 'leerling', tekst: 'Aanvaller: een leerling. Motief: een hoger cijfer.' },
     { label: '3', bij: ['docent','portaal'], tekst: 'Kwetsbaarheid: docenten gebruiken overal hetzelfde wachtwoord.' },
     { label: '4', bij: 'portaal', tekst: 'Bedreiging: de leerling logt in als docent en verandert een cijfer.' },
-    { label: '5', bij: ['portaal','db'], tekst: 'Oppervlak: elke plek hierboven is een deur. Zijn ze allemaal nodig?' },
+    { label: '5', bij: ['portaal','db'], tekst: 'Oppervlak: waar kan iemand iets proberen? Denk aan inloggen door leerling en docent.' },
   ]"
 />
 

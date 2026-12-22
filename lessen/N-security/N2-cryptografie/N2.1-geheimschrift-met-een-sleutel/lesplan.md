@@ -110,11 +110,11 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Waarom is Caesar met 25 sleutels niet veilig? | B (een computer probeert alle 25 meteen) | voorkennis | Slide 5 van E2.2 laten zien (de schijf); één voorbeeld op het bord |
 | 2 | 10 | Veel sleutels, maar een vaste vervanging: waarom kraakbaar? | C (de balken blijven even hoog, tellen verraadt de letters) | 1 | Terug naar slide 9, klik 0 en 1: "Welke balk staat bij E, en welke bij W?" |
-| 2b | 10 | BED versleutelt elke E van GEEN anders. Is dat een vaste vervanging? (ja of nee) | Nee | 1 | Herhaal: bij een vaste vervanging wordt elke letter altijd dezelfde andere letter; terug naar slide 9 |
+| 2b | 11 | BED versleutelt de twee E's van GEEN verschillend. Is dat een vaste vervanging? (ja of nee) | Nee | 1 | Herhaal: bij een vaste vervanging wordt elke letter altijd dezelfde andere letter; terug naar slide 9 |
 | 3 | 13 | Sleutelwoord BED: wat wordt KOM? | D (LSP) | 2 | De drie rijen opnieuw naast elkaar op het bord |
 | 3b | 13 | Is Caesar met sleutel 3 een sleutelwoord? (ja of nee) | Nee, het is één schuif voor alles | 2 | Zeg: een sleutelwoord geeft per letter een andere schuif, en herhaalt zich |
 | 4 | 15 | Elke kleur wordt steeds dezelfde andere kleur. Veilig? | A (nee, de vorm is nog te zien) | 3 | Terug naar slide 14, klik 1: "Wat zie je nog?" |
-| 4b | 15 | De sleutel is HERFST. Is dat een patroon in de versleutelde tekst? (ja of nee) | Nee, het patroon is wat de tekst verraadt | 1 en 3 | Zeg: patroon is hoe vaak een letter voorkomt, niet de sleutel; terug naar slide 9 |
+| 4b | 15 | De sleutel is HERFST. Wat is het patroon: A het woord HERFST zelf, of B wat de versleutelde tekst nog verraadt over hoe vaak een letter voorkomt? | B | 1 en 3 | Zeg: patroon is hoe vaak een letter voorkomt, niet de sleutel; terug naar slide 9 |
 | 5 | 16 | Versleutel WAT met sleutelwoord BED | XEW | 2 | Nog één woord op het bord (KOM) |
 
 Wat de foute antwoorden betekenen:
@@ -122,7 +122,7 @@ Wat de foute antwoorden betekenen:
 - Moment 2: A denkt nog aan alles proberen, B vindt het alfabet te kort, D haalt kennen en verraden door elkaar.
 - Moment 2b, ja: de leerling ziet geen verschil tussen een vaste vervanging en een sleutelwoord. Moment 3b, ja: de leerling denkt dat elke schuifcode een sleutelwoord is.
 - Moment 3: A (LPN) gebruikt maar één schuif, B (JKJ) schuift terug, C (NSN) neemt het sleutelwoord in de verkeerde volgorde.
-- Moment 4b, ja: de leerling denkt dat het patroon de sleutel is.
+- Moment 4b, A: de leerling denkt dat het patroon de sleutel is.
 - Moment 4: B of C kijkt naar de kleuren zelf en niet naar het patroon, D haalt het aantal sleutels erbij.
 - Moment 5: XBU gebruikt één schuif, VWQ schuift terug, ZEU neemt het sleutelwoord in de verkeerde volgorde.
 

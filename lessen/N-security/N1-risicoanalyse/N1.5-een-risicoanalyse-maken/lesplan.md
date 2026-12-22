@@ -89,7 +89,7 @@ Laat een leerling na klik 4 uitleggen waarom een grote kans met een klein gevolg
 
 ## Voordoen (hardop denken)
 
-**Slide 11, 5 minuten.** Zorg E: een nepbericht "van de bond" vraagt de penningmeester om de inloggegevens van de trainersapp. Vraag bij klik 0: "Welke cijfers geven jullie?" Zeg dan per klik:
+**Slide 11, 5 minuten.** Zorg E: een nepbericht "van de bond" vraagt de zes trainers om hun inloggegevens van de trainersapp. Vraag bij klik 0: "Welke cijfers geven jullie?" Zeg dan per klik:
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -133,7 +133,7 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: havo opdracht 3, 4a (A tot en met C) en 4b; vwo opdracht 3a, 3b en 5. Lastig? Begin met 3a.
+- Wat: havo opdracht 3a, 3b, 4a (A tot en met C) en 4b; vwo opdracht 3a, 3b, 5a en 5b. Lastig? Begin met 3a.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst je buur, dan de docent.
 - Klaar: opdracht 6 of 3c.

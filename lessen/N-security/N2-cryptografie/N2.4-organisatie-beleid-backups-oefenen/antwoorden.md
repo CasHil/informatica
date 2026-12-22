@@ -13,7 +13,7 @@ Alle getallen zijn nagerekend met Python 3 (`%` over de klok, de bedragen van op
 - F: informeren. Bij persoonsgegevens kan melden bij de toezichthouder binnen 72 uur verplicht zijn (AVG). Bron: Verordening (EU) 2016/679 (AVG), art. 33; Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken).
 - B nooit: er is geen garantie dat de bestanden terugkomen, het geld gaat naar de aanvaller en de aanvaller komt vaak terug.
 
-Een andere logische volgorde van C en D is bespreekbaar zolang A eerst komt en B ontbreekt; wie D voor A zet, herstelt op een besmet netwerk.
+Ook goed: A, C, E, D, F (wachtwoorden wijzigen vóór het herstellen), als je dat vanaf een schone computer doet. Zet je met de back-up ook oude wachtwoorden terug, wijzig die dan opnieuw. Wie D voor A zet, herstelt op een besmet netwerk.
 
 **b.** (T1) Elke zin die iets noemt wat pas bij het doen blijkt, is goed: een telefoonnummer klopt niet meer, de back-up blijkt niet terug te zetten, het herstel duurt veel langer dan gedacht, niemand weet wie beslist, een wachtwoord ligt op de computer die kapot is.
 

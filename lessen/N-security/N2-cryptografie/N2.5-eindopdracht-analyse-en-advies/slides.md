@@ -75,7 +75,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin. Een goed advies begint niet bij de techniek maar bij de hoogste score, en kiest dan de techniek of regel die daar past. Een leerling zegt: "Dus je kiest eerst wat het grootst is."
-Nieuw geval om af te sluiten: "Een kantine laat alle medewerkers overal hetzelfde wachtwoord gebruiken. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op?" Mens; nee, het wachtwoord zelf is het gat.
+Nieuw geval om af te sluiten: "Een medewerker van een kantine gebruikt overal hetzelfde wachtwoord. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op?" Mens; nee, het wachtwoord zelf is het gat.
 -->
 
 ---
@@ -223,8 +223,9 @@ Ik teken af bij M1. Wat niet af is, maak je thuis.
 
 <!--
 PRACTICUM DEEL 1 (0:19 tot 0:29). Mijlpaal 1 om 0:29.
-CONTROLE 4 (0:19 tot 0:21), schrijf-en-toon. Eerst alleen: "Schrijf op het wisbordje je hoogste risico in vier delen: plek, wat gebeurt er, soort (mens, techniek of organisatie), score." De bordjes gaan op mijn teken omhoog. Ik scan de bordjes: goed als de score klopt met kans maal gevolg en de soort past bij wat er gebeurt. Heeft minder dan 80% het goed, dan zet ik twee voorbeelden op het bord (plek 2 en 3 van Fietsdeel) en laat ik nog een bordje schrijven.
-Dan leggen ze de wisbordjes weg en werken ze in tweetallen of alleen (de eindopdracht is individueel, maar overleggen mag; ieder schrijft zijn eigen advies). Ik zeg de zes punten: wat (scenario, schets, risico's), hoe (alleen of met overleg, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken af bij M1; de rest thuis) en klaar (controlelijst en uitleg voorbereiden). Ik zeg: "Schets eerst, dan de gegevens, dan de risico's." Tijdens het rondlopen vraag ik "Hoe controleer je dat de score klopt?".
+Eerst kiest iedereen een scenario en maakt de schets (stap 1 en 2, ongeveer 4 minuten).
+CONTROLE 4 (0:23 tot 0:25), schrijf-en-toon, alleen: "Schrijf op het wisbordje je eerste risico in vier delen: plek, wat gebeurt er, soort (mens, techniek of organisatie), score." De bordjes gaan op mijn teken omhoog. Ik scan de bordjes: goed als de score klopt met kans maal gevolg en de soort past bij wat er gebeurt. Heeft minder dan 80% het goed, dan zet ik twee voorbeelden op het bord (plek 2 en 3 van Fietsdeel) en laat ik nog een bordje schrijven.
+Voor en na de controle werken ze in tweetallen of alleen (de eindopdracht is individueel, maar overleggen mag; ieder schrijft zijn eigen advies). Ik zeg de zes punten: wat (scenario, schets, risico's), hoe (alleen of met overleg, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken af bij M1; de rest thuis) en klaar (controlelijst en uitleg voorbereiden). Ik zeg: "Schets eerst, dan de gegevens, dan de risico's." Tijdens het rondlopen vraag ik "Hoe controleer je dat de score klopt?".
 Mijlpaal 1: ik teken af als drie dingen klaar zijn: de schets, de gegevens met de belangrijkste eigenschap, en drie risico's met plek, soort, kans, gevolg, een korte reden en een score. Regelvraag: "Waarom heeft dit risico deze score?" of "Welke soort is dit?"
 -->
 

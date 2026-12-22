@@ -16,7 +16,7 @@ const zinnen = [
   'Sam heeft een sleutelpaar. De private sleutel blijft bij Sam, de publieke sleutel is voor iedereen.',
   'Sam maakt de hash van het bericht: een vingerafdruk.',
   'Sam sluit de hash af met zijn private sleutel. Dat is de handtekening.',
-  'Bericht en handtekening reizen samen. De meeluisteraar ziet ze, maar kan er niets mee.',
+  'Bericht en handtekening reizen samen. Eve ziet ze, maar kan het bericht niet veranderen zonder dat het opvalt.',
   'Noor maakt zelf de hash en opent de handtekening met Sams publieke sleutel. Gelijk: van Sam en niet veranderd.',
   'Eve verandert het bericht. De hash van Noor is anders dan die in de handtekening: ongeldig.',
 ]

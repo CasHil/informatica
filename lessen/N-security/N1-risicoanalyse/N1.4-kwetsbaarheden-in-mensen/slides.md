@@ -180,7 +180,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1, de tegenwerping (0:17 tot 0:19). Eén nieuw idee: je kunt de kans per persoon verlagen, maar niet tot nul.
-Eerst laat ik de klas voorspellen: "Als de training 20 keer zo goed werkt (1 op 100), wat wordt de kans bij 100 mensen?" De klas schrijft een gok. Dan klik ik.
+Eerst laat ik de klas voorspellen: "Als de training 5 keer zo goed werkt (1 op 100), wat wordt de kans bij 100 mensen?" De klas schrijft een gok. Dan klik ik.
 Rij 2: 63,4%: nog steeds meer dan de helft. Rij 3 (1 op 1000, onhaalbaar voor de meeste mensen): nog 9,5%, en een aanvaller kan het bericht vaker sturen.
 Ik vraag: "Wat maakt de kans per persoon groter?" De klas noemt voorbeelden: haast, vermoeidheid, een onduidelijke regel, een bekend gezicht. "De kans is dus geen eigenschap van de persoon, maar van de situatie."
 Ik schrijf de conclusie op het bord: "Bouw het zo dat één misser niet genoeg is." Dat is de rest van de les.
@@ -196,7 +196,7 @@ clicks: 2
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: niet elke menselijke fout is hetzelfde. Eerst de namen (klik 0 is al zichtbaar), dan een voorbeeld, dan de oorzaak.
-Klik 1: "Welk voorbeeld bij welke soort?" De klas zegt het voordat ik klik (de voorbeelden staan al onder de juiste kop). Klik 2: de oorzaak.
+Klik 1: eerst vraag ik: "Bedenk zelf een voorbeeld van misleiding, vergissing en omweg." Dan klik ik en vergelijken we met de voorbeelden op de slide. Klik 2: de oorzaak.
 Misleiding is F4.1 (de aanvaller zet druk). Vergissing is nieuw: je wilt het goed doen. Omweg is F4.2 (de veilige weg is te lastig).
 Ik zeg: "Alle drie zijn menselijk. Geen van de drie is dom."
 Niet in deze les: binnenstaanders met kwade bedoelingen en hoe een aanvaller iemand overhaalt.
@@ -306,7 +306,7 @@ Opdracht 5 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 4 min opdr
 # Wat neem je mee uit deze les?
 
 1. Kans dat minstens één van 20 mensen klikt, elk 5%?
-2. Werkmail naar je privéadres: soort en maatregel?
+2. Je mailt een werkbestand naar je privéadres om thuis te werken: welke soort en welke maatregel?
 3. Waarom helpt "let beter op" niet tegen vergissingen?
 4. Wat snap je nog niet helemaal?
 
