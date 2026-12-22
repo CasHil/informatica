@@ -220,7 +220,7 @@ clicks: 4
 <Voorspel :breed="430" :rijen="[
   { code: 'Sorteren', uit: 'P', bij: 'snel te vinden' },
   { code: 'Rondreis onder 900 km?', uit: 'NP', bij: 'lengte optellen is snel' },
-  { code: 'Rugzak: 500 punten, max 10 kg?', uit: 'NP', bij: 'punten en gewicht optellen is snel' },
+  { code: 'Rugzak, 500 punten?', uit: 'NP', bij: 'max 10 kg: optellen is snel' },
   { code: 'Kortste rondreis?', uit: '?', bij: 'controleren: alle rondreizen vergelijken' },
 ]" />
 
