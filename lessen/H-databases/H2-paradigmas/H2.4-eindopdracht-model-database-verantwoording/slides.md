@@ -249,7 +249,7 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 ---
 
-# Stap 1 en 2: kies een situatie, teken het model
+# Stap 1 en 2: kies en teken
 
 <Mijlpalen :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
