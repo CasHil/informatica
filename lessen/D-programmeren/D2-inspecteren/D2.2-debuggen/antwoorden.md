@@ -169,7 +169,7 @@ Veelgemaakte fouten:
 
 De melding bij fout 2 heeft twee blokken: regel 15 (de aanroep) en regel 5 (waar het stukging).
 
-**b.** (I) Een syntaxfout houdt het hele programma tegen: de andere twee krijg je pas te zien als hij weg is. Een uitvoeringsfout stopt het programma voordat je de uitkomst kunt nalezen. De denkfout zie je pas als het programma tot het eind loopt.
+**b.** (I) Een syntaxfout houdt altijd het hele programma tegen: de andere twee krijg je pas te zien als hij weg is. In dit programma stopt de uitvoeringsfout het al bij de eerste `print`, dus de verkeerde uitkomst van `warmste` zie je pas daarna.
 
 **c.** (I) Bij positieve getallen is elk getal groter dan 0. Het eerste getal vervangt de 0 dus meteen, en de uitkomst klopt (25). Alleen als alle getallen negatief zijn, blijft de 0 staan.
 

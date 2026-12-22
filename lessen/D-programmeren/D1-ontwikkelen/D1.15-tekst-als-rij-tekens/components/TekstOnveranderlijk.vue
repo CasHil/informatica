@@ -18,13 +18,13 @@ const rest = computed(() => props.woord.slice(1))
 const nieuw = computed(() => props.letter + rest.value)
 const poging = computed(() => `woord[0] = "${props.letter}"`)
 const bouw = computed(() => `nieuw = "${props.letter}" + woord[1:]`)
-const REGELS = computed(() => [`woord = "${props.woord}"`, poging.value, bouw.value, 'print(woord, nieuw)'])
+const REGELS = computed(() => [`woord = "${props.woord}"`, stap.value >= 3 ? `# ${poging.value}` : poging.value, bouw.value, 'print(woord, nieuw)'])
 const actieveRegel = computed(() => [1, 2, 2, 3, 4][stap.value])
 const TEKST = computed(() => [
   `De variabele \`woord\` bevat de tekst "${props.woord}": ${props.woord.length} tekens, elk in een eigen vakje met een nummer. Stel, je wilt van "${props.woord}" de tekst "${nieuw.value}" maken.`,
   `Je probeert het eerste teken te vervangen: \`${poging.value}\`. Bij een lijst zou dat werken, maar een tekst is niet zo te veranderen.`,
   `Python weigert met een **TypeError**: een tekst ondersteunt geen toewijzing aan één plek. De tekst blijft zoals hij was.`,
-  `De oplossing: bouw een **nieuwe** tekst. Neem "${props.letter}" en plak er de rest van het woord achter: \`woord[1:]\` is alles vanaf teken 1, dus "${rest.value}".`,
+  `Bij de fout stopt het programma, dus regel 2 staat nu uit met \`#\`. De oplossing: bouw een **nieuwe** tekst. Neem "${props.letter}" en plak er de rest van het woord achter: \`woord[1:]\` is alles vanaf teken 1, dus "${rest.value}".`,
   `\`nieuw\` is "${nieuw.value}". En \`woord\` is nog steeds "${props.woord}": je hebt een tweede tekst gemaakt en de eerste niet aangepast.`,
 ][stap.value])
 const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter(Boolean).map((t) => (

@@ -60,7 +60,7 @@ print(weken(45, 10), kan(45, 10))`
 const opm = [
   { kop: 'A', regels: [], delen: [{ t: 'Ziet er goed uit!' }] },
   { kop: 'B', regels: [], delen: [{ t: 'Je bent echt slordig met namen.' }] },
-  { kop: 'C', regels: [4, 5], delen: [{ t: 'Regel 4 en 5:', d: 'waar' }, { t: 'ik moest de hele lus lezen om te snappen dat s het gespaarde geld is.', d: 'merk' }, { t: 'Misschien gespaard?', d: 'voorstel' }] },
+  { kop: 'C', regels: [5], delen: [{ t: 'Regel 5:', d: 'waar' }, { t: 'ik moest de hele lus lezen om te snappen dat s het gespaarde geld is.', d: 'merk' }, { t: 'Misschien gespaard?', d: 'voorstel' }] },
 ]
 const stappen = [
   { toon: 1, zeg: 'Jij bent Sem. Wat ga je veranderen? Een regelnummer, of een streep.' },
@@ -76,7 +76,7 @@ const stappen = [
 <!--
 ONTDEKKEN (0:03 tot 0:07). Het spaarprogramma van Sem werkt: het print 5 True. Drie klasgenoten schreven er een opmerking bij. Werkblad, Ontdekken a.
 "Jij bent Sem. Na elke opmerking schrijf je op je wisbordje wat je gaat veranderen: een regelnummer, of een streep als je het niet weet." Na elke klik bordjes omhoog, ik turf.
-Verwacht: bij A strepen. Bij B strepen en "alle namen", en een paar leerlingen vinden B gemeen. Bij C bijna iedereen 4 en 5.
+Verwacht: bij A strepen. Bij B strepen en "alle namen", en een paar leerlingen vinden B gemeen. Bij C bijna iedereen 5.
 -->
 
 ---
@@ -104,13 +104,13 @@ print(weken(45, 10), kan(45, 10))`
 const opm = [
   { kop: 'A', regels: [], delen: [{ t: 'Ziet er goed uit!' }] },
   { kop: 'B', regels: [], delen: [{ t: 'Je bent echt slordig met namen.' }] },
-  { kop: 'C', regels: [4, 5], delen: [{ t: 'Regel 4 en 5:', d: 'waar' }, { t: 'ik moest de hele lus lezen om te snappen dat s het gespaarde geld is.', d: 'merk' }, { t: 'Misschien gespaard?', d: 'voorstel' }] },
+  { kop: 'C', regels: [5], delen: [{ t: 'Regel 5:', d: 'waar' }, { t: 'ik moest de hele lus lezen om te snappen dat s het gespaarde geld is.', d: 'merk' }, { t: 'Misschien gespaard?', d: 'voorstel' }] },
 ]
 const stappen = [
   { toon: 3, licht: 0, besluit: { 0: 'Sem weet niet wat goed is.' }, zeg: 'A is aardig. Maar wat moet Sem houden?' },
   { toon: 3, licht: 1, besluit: { 0: 'Sem weet niet wat goed is.', 1: 'Welke namen? En het gaat over Sem.' }, zeg: 'B gaat over Sem, niet over de code. Sem gaat zich verdedigen.' },
-  { toon: 3, licht: 2, besluit: { 0: 'Sem weet niet wat goed is.', 1: 'Welke namen? En het gaat over Sem.', 2: 'Sem verandert regel 4 tot 8.' }, zeg: 'Met C kan Sem meteen aan de slag.' },
-  { toon: 3, licht: 2, ontleed: [2], besluit: { 0: 'Sem weet niet wat goed is.', 1: 'Welke namen? En het gaat over Sem.', 2: 'Sem verandert regel 4 tot 8.' }, zeg: 'Wat heeft C dat A en B niet hebben? Drie delen.' },
+  { toon: 3, licht: 2, besluit: { 0: 'Sem weet niet wat goed is.', 1: 'Welke namen? En het gaat over Sem.', 2: 'Sem verandert regel 5 tot en met 7.' }, zeg: 'Met C kan Sem meteen aan de slag.' },
+  { toon: 3, licht: 2, ontleed: [2], besluit: { 0: 'Sem weet niet wat goed is.', 1: 'Welke namen? En het gaat over Sem.', 2: 'Sem verandert regel 5 tot en met 7.' }, zeg: 'Wat heeft C dat A en B niet hebben? Drie delen.' },
 ]
 </script>
 

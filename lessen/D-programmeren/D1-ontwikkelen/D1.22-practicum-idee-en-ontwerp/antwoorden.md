@@ -75,7 +75,7 @@ Dit zijn voorbeelden, geen norm. Een ander ontwerp dat aan de criteria voldoet, 
 | 2 Cijferoverzicht | lijst van dictionaries: `{"vak": "wiskunde", "cijfer": 6.5}` | `vraag_cijfer` (niets; één cijfer als dictionary), `toon_cijfers` (de lijst; niets, laat zien), `gemiddelde` (de lijst; een getal) |
 | 3 Kantinekassa | dictionary met prijzen: `{"broodje": 2.50, "soep": 1.75}`; de bestelling is een lijst van dictionaries: `{"product": "broodje", "aantal": 2}` | `vraag_bestelling` (niets; de bestelling), `bereken_totaal` (de bestelling; een getal), `toon_bon` (de bestelling; niets, laat zien) |
 | 4 Stembus | lijst van dictionaries: `{"naam": "pretpark", "stemmen": 0}` | `toon_opties` (de lijst; niets, laat zien), `tel_stemmen` (de lijst; een getal), `zoek_winnaar` (de lijst; een naam) |
-| 5 Dobbelspel | een lijst met de punten per beurt: `[9, 0, 14]` | `gooi` (niets; een getal van 1 tot en met 6), `speel_beurt` (niets; de punten van de beurt), `tel_op` (de lijst; het totaal) |
+| 5 Dobbelspel | een lijst met de punten per beurt: `[9, 0, 14]` | `gooi` (niets; een getal van 1 tot en met 6), `speel_beurt` (het totaal tot nu toe; de punten van de beurt), `tel_op` (de lijst; het totaal) |
 | 6 Tekstavontuur | de rugzak is een lijst met teksten: `["sleutel", "lamp"]` | `kies` (een vraag en twee keuzes; de gekozen tekst), `zit_in` (de rugzak, een voorwerp; `True` of `False`), `toon_rugzak` (de rugzak; niets, laat zien) |
 
 Opmerkingen bij de ideeën:

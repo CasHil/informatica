@@ -13,6 +13,7 @@ Naam: ............................................  Klas: ..............
 Zo ziet een leesbaar programma eruit:
 
 ```python
+PRIJS_PER_KAARTJE = 12.50
 GROEP_VANAF = 10
 GROEPSKORTING = 15
 
@@ -24,7 +25,7 @@ def bereken_totaal(aantal, prijs):
         totaal = totaal - GROEPSKORTING
     return totaal
 
-print(bereken_totaal(12, 12.50))
+print(bereken_totaal(12, PRIJS_PER_KAARTJE))
 ```
 
 ## Opdracht 1: knap dit programma op

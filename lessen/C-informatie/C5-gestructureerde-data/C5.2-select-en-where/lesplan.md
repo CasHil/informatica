@@ -148,7 +148,7 @@ Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a to
 
 Wie bij moment 4 of 5 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je zoekopdracht klopt?" Is er geen computer, doe 3e tot en met 3g dan klassikaal op het scherm.
 
-**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (5d, 5e en 6a tot en met 6d).
+**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (5d, 5e en 6a tot en met 6d). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam.
 
 ## Afsluiting (exit-ticket)
 

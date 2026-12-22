@@ -16,7 +16,7 @@
 
 Aan het eind van de les kan de leerling:
 
-1. een `while`-lus met de hand **uitvoeren** (toepassen). Je laat het zien door in een spoortabel per ronde de voorwaarde, de waarden van de variabelen en de uitvoer te noteren.
+1. een `while`-lus met de hand **uitvoeren** (toepassen). Je laat het zien door in een spoortabel bij elke vraag de voorwaarde, de waarden van de variabelen en de uitvoer te noteren.
 2. een tellus met `while` **schrijven** die optelt of aftelt (toepassen). Je laat het zien door een lus op te schrijven met een startwaarde, een voorwaarde en een stap.
 3. **verklaren** waarom een lus oneindig doorloopt (begrijpen). Je laat het zien door op te schrijven welke regel het antwoord op de vraag niet verandert, hoe je de lus herstelt en hoe je een lopend programma stopt.
 
@@ -153,7 +153,7 @@ Wat een fout antwoord betekent:
 - Moment 7, ja: de leerling verwart de spoortabel met de uitvoer van het programma.
 - Moment 8, 3: gestopt bij 95. 5: de vraag die nee oplevert meegeteld als ronde. 110: het saldo in plaats van de weken.
 
-**Slide 13, 6 minuten: werkblad opdracht 1.** Noor spaart: per ronde de vraag, het saldo en de weken. Zeg: "Een spoortabel is een tabel waarin je bijhoudt wat de computer doet: per ronde één regel." Stel eerst moment 7 op het wisbordje.
+**Slide 13, 6 minuten: werkblad opdracht 1.** Noor spaart: de vraag, het saldo en de weken. Zeg: "Een spoortabel is een tabel waarin je bijhoudt wat de computer doet: één regel voor elke keer dat hij de vraag stelt." Stel eerst moment 7 op het wisbordje.
 
 1. Ronde 1 vul jij op het bord in; de klas zegt voor. Gebruik de drie zinnen: "Ik ben bij de vraag. Wat zit er in saldo? 50. Is 50 kleiner dan 100? Ja."
 2. Ronde 2 in tweetallen. Vraag bij wie twijfelt: "Wat zit er na ronde 1 in `saldo`?"
@@ -213,7 +213,7 @@ Na de les: vraag 1 16 … %, 8 … %. Vraag 2 goed … %, stap vergeten … %. V
 | Lus | lus | Een blok dat de computer herhaalt zolang de voorwaarde waar is | `while teller > 0:` met het blok eronder | Een `if`, die het blok één keer uitvoert |
 | Ronde | ronde | Eén keer het blok doorlopen | Het blok dat `3` laat zien | De vraag die "niet waar" oplevert |
 | Tellus | tellus | Een lus met een start, een voorwaarde en een stap | Aftellen van 3 naar 1 | De lus die om een wachtwoord blijft vragen |
-| Spoortabel | spoortabel | Een tabel met per ronde één regel voor de vraag en de vakjes | Werkblad opdracht 1 | De uitvoer van het programma |
+| Spoortabel | spoortabel | Een tabel met één regel voor elke keer dat de vraag gesteld wordt | Werkblad opdracht 1 | De uitvoer van het programma |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

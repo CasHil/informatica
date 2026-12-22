@@ -6,8 +6,8 @@ Naam: ............................................  Klas: ..............
 >
 > 1. **Het vangnet.** Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
 > 2. **Eén kleine stap.** Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen.
-> 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw.
-> 4. **Tests verander je niet.** Moet er een test veranderen, dan is het geen herschrijven maar een wens.
+> 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept `bon` aan: verander je iets in `bon`, vergelijk dan ook de bon met die van het begin.
+> 4. **Wat een test verwacht, verander je niet.** Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens.
 
 ## Het programma van Daan
 

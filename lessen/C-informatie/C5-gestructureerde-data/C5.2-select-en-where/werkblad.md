@@ -67,7 +67,7 @@ Drie vragen bij elke vertaling: welke tabel (FROM)? welke rijen (WHERE)? welke k
 
 ## Opdracht 1: welke vraag hoort erbij?
 
-Op het scherm lichten in de tabel leerlingen de kolommen voornaam en klas op, bij de leerlingen uit Zeist.
+Op het scherm lichten in de tabel leerlingen een aantal cellen op. Dat is het antwoord op een vraag. Welke vraag is dat?
 
 **a.** Schrijf de vraag in gewone woorden op.
 

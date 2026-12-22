@@ -57,7 +57,7 @@ Bij c kan ook een lijst van dictionaries met `"speler"` en `"score"`. De diction
 
 **c.** (I) Nieuwe opzet: twee keer. Eerst de kaart van Sam, dan `mentoren[kaart["klas"]]`. Oude opzet: één keer, want de kaart van Sam noemt de mentor al. De nieuwe opzet kost een stap extra, maar je kunt niet meer een kaart vergeten aan te passen.
 
-**d.** (T2) Met de lus: 2 000 × 50 ms = 100 000 ms = 100 seconden, ongeveer 1,7 minuut. Met een dictionary: een paar microseconden per keer, samen een paar duizendste seconde. De 50 ms hangt af van de computer, dus "ongeveer" is goed.
+**d.** (T2) Met de lus: 2 000 × 50 ms = 100 000 ms = 100 seconden, ongeveer 1,7 minuut. Met een dictionary: hoogstens 2 000 × 1 microseconde = 2 milliseconde. De 50 ms hangt af van de computer, dus "ongeveer" is goed.
 
 ## Opdracht 6
 

@@ -69,7 +69,7 @@ ONTDEKKEN (0:06 tot 0:10). Eerst een paar opvattingen uit de klas ophalen, dan k
 Zeg waarop de klas let: de film verandert, de vraag niet. Na de laatste klik verklaart een leerling waarom de winnaar per opvatting verschilt.
 Klik 1: meeste kaartjes: Pixelpret (447). Klik 2: meeste opbrengst: Zilveren Maan (4004 euro). Klik 3: hoogste gemiddelde sterren: Stofjes (4,45; 67 beoordelingen).
 Vraag na klik 3: "Welke film is nu echt het populairst?" Antwoord: dat hangt af van wat jij met het antwoord wilt. Eén vraag in gewone woorden, drie vragen aan de database.
-Opdracht aan de klas: wie wil weten welke film hij vaker moet draaien, wie voor een prijsverhoging en wie voor een tevredenheidsrapport? Dat zijn drie doelen (C1).
+Opdracht aan de klas: wie wil weten welke film hij vaker moet draaien, wie voor een prijsverhoging en wie voor een tevredenheidsrapport? Dat zijn drie gebruikers met elk een eigen vraag; het doel is steeds samenvatten (C1).
 Kijk of een leerling een andere opvatting had (meeste verschillende klanten, meeste voorstellingen): ook goed, als hij zegt wat hij telt.
 -->
 
@@ -196,7 +196,7 @@ Wat komt er na GROUP BY?
 CONTROLE 2 (0:20 tot 0:22). Doel 2. Wisbordjes, dan klikken.
 Goed: C. "Per woonplaats" betekent: één rij per woonplaats, dus daarop groepeer je. COUNT(*) staat in SELECT en telt per groep.
 Wie A kiest, zet het getal bij GROUP BY: dat is wat je wilt weten, niet waar je op groepeert.
-Wie B of D kiest, groepeert op iets wat voor elke klant anders is: dan krijg je één rij per klant en staat er overal 1.
+Wie D kiest, groepeert op iets wat voor elke klant anders is: dan krijg je één rij per klant en staat er overal 1. Wie B kiest, groepeert op voornaam: dan krijg je één rij per voornaam (20 rijen met overal 3), niet per woonplaats.
 Minder dan 80% goed: het woord "per" onderstrepen in de vraag: het woord na "per" is de kolom bij GROUP BY.
 CONTROLE 2b op het wisbordje: "Is 'om het te weten' een doel van een vraag, ja of nee?" Goed: nee, een doel zegt wie het antwoord gebruikt en waarvoor: terugvinden of samenvatten. Wie ja zegt, denkt dat het doel er niet toe doet.
 -->

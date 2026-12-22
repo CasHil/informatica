@@ -20,7 +20,7 @@ Naam: ............................................  Klas: ..............
 
 > **Zo vind je de gegevens.** 1. Zoek de dingen: personen, voorwerpen en gebeurtenissen. 2. Zet elk gegeven op de kaart van zijn ding: een kaart is het lijstje met alle gegevens van één ding. 3. Kies welke gegevens het doel nodig heeft.
 >
-> Twijfel je bij stap 2? Stel je voor dat iemand anders het morgen leent. Blijft het gegeven hetzelfde, dan hoort het bij het voorwerp. Verandert het, dan hoort het bij de gebeurtenis.
+> Twijfel je bij stap 2? Stel je voor dat hetzelfde later nog een keer gebeurt. Hoort het gegeven dan nog steeds bij die persoon of dat voorwerp, dan zet je het op die kaart. Kan het die keer anders zijn, zoals een tijd of een prijs, dan hoort het bij de gebeurtenis.
 
 ## Opdracht 2: Yara reserveert een zaal
 

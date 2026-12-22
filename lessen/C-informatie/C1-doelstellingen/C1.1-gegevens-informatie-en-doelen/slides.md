@@ -165,7 +165,7 @@ clicks: 4
 <Stagger :at="1">
 
 - Bewaren: het blijft bestaan
-- Terugvinden: de juiste rij pakken
+- Terugvinden: de juiste rijen pakken
 - Samenvatten: tellen en vergelijken
 - Besturen: het gegeven zet iets in gang
 

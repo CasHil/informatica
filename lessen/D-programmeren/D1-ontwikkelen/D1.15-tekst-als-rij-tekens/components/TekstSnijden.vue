@@ -82,7 +82,7 @@ const binnen = (i: number) => stap.value >= 3 && i >= van.value && i < tot.value
 .ts-label.is-stop { background: #1f1d52; }
 .ts-uit { display: flex; align-items: center; gap: 14px; }
 .ts-pijl { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; color: #5f5d84; }
-.ts-pijl::after { content: ' ="'; }
+.ts-pijl::after { content: ' ='; }
 .ts-resultaat { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 24px; min-width: 40px; opacity: 0; transition: opacity 300ms ease; }
 .ts-resultaat.is-aan { opacity: 1; }
 p.ts-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }

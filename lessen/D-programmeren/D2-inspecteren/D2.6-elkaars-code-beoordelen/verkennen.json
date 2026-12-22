@@ -22,11 +22,11 @@
       },
       {
         "vraag": "Ga naar stap 3. Wat kan Sem met opmerking C? Welke regels lichten op?",
-        "antwoord": "Hij weet precies waar hij moet kijken: regel 4 en 5, de variabelen `w` en `s`, en wat hij kan doen: ze een betere naam geven. Hij verandert meteen die regels."
+        "antwoord": "Hij weet precies waar hij moet kijken: regel 5, de variabele `s`, en wat hij kan doen: die een betere naam geven, bijvoorbeeld `gespaard`."
       },
       {
         "vraag": "Ga naar stap 4. Welke drie delen heeft opmerking C die A en B niet hebben?",
-        "antwoord": "Waar (regel 4 en 5), wat ik merkte (ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is) en een voorstel (misschien `gespaard`?)."
+        "antwoord": "Waar (regel 5), wat ik merkte (ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is) en een voorstel (misschien `gespaard`?)."
       }
     ],
     "kern": "Een opmerking helpt als de maker er iets mee kan: ze zegt waar, wat je merkte en wat je voorstelt, en ze gaat over de code, niet over de maker."
