@@ -225,7 +225,7 @@ De regel "geblokkeerd" doet nu nog niets; die is voor straks.
 Iedereen voorspelt: de klas schrijft, de bordjes gaan op mijn teken omhoog, dan klik ik. Daarna draaien ze de probe zelf met Noor en schrijven de uitkomst op het werkblad (opdracht 3).
 Goed: A. Pin 1590 is de 1591e pin vanaf 0000: 0000 is poging 1, dus 1590 is poging 1591.
 Wie B kiest, vergeet dat het tellen bij 1 begint (de index is 1590, de poging is 1591). Wie C kiest, denkt dat je alles moet proberen. Wie D kiest, ziet niet dat de probe elke pin probeert.
-CONTROLE 3b en 3c, mondeling op het wisbordje: "Is een typefout in de code een gat? Ja of nee." Goed: nee. Een gat is een zwakke plek, vaak een eis die ontbrak; elke regel doet wat hij moet. En: "Is een programma dat een echte site aanvalt een probe? Ja of nee." Goed: nee. Een probe roept alleen je eigen inloggen aan (spelregel 2).
+CONTROLE 3b en 3c, mondeling op het wisbordje: "Kan code waarin elke regel doet wat hij moet, toch een gat hebben? Ja of nee." Goed: ja. Een gat is een zwakke plek, vaak een eis die ontbrak. Ook een typefout kan een gat maken, zoals or in plaats van and. En: "Is een programma dat een echte site aanvalt een probe? Ja of nee." Goed: nee. Een probe roept alleen je eigen inloggen aan (spelregel 2).
 Heeft minder dan 80% het goed, dan tellen we samen 0000, 0001, 0002 op het bord: de derde poging heeft pin 0002.
 Eis aan de uitvoer: alle leerlingen halen ('gevonden na', 1591). Wie iets anders krijgt, kijkt eerst of de pin van noor 1590 is en of de tests nog slagen.
 -->

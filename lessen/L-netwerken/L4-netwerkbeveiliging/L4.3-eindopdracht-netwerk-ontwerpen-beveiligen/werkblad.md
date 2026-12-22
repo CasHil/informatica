@@ -69,7 +69,7 @@ Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: 
 
 | # | Maatregel | Laag | Wat dekt het | Wat niet (de grens) |
 | --- | --- | --- | --- | --- |
-| voorbeeld | firewall: poort 22 alleen voor het adres van de beheerder | logische laag | vreemde adressen komen er niet in | een beheerder met een gelekt wachtwoord |
+| voorbeeld | firewall: poort 22 alleen voor het adres van de beheerder | logische laag | vreemde adressen komen er niet in | wie de laptop van de beheerder overneemt |
 | 1 | | | | |
 | 2 | | | | |
 | 3 | | | | |
