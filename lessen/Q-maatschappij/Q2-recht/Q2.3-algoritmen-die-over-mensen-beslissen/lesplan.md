@@ -68,7 +68,7 @@ Vraag daarna, met een naamstokje: "Met welk recht uit de AVG zie je welke gegeve
 1. Slide 3: Gemeente Dorpsveld laat een systeem kiezen wie bij de kamerhuursubsidie extra gecontroleerd wordt.
 2. Slide 4, modus **Burger** (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op **Beoordeel deze aanvraag**. Uitkomst: extra controle, zonder score. Tweetallen schrijven op waarom Noor gecontroleerd wordt.
 3. Modus **Onderzoeker** (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: "Wat verander je, en wat verwacht je?" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25).
-4. Klik op **Toon de regel** pas als de klas hem zelf heeft gezegd. Vraag: "Welk kenmerk is de proxy uit I2.6?"
+4. Klik op **Toon de regel** pas als de klas hem zelf heeft gezegd. Vraag: "Welk kenmerk kan een proxy zijn, zoals in I2.6, en waarvoor?" (wijk, bijvoorbeeld voor afkomst)
 5. Slide 5: vraag één leerling: "Wat zou je als burger willen weten?" Laat het antwoord op het bord staan.
 
 **Slide 7, 3 minuten.** Drie besluitlijnen. Iedereen schrijft vóór elke klik ja of nee op: uitsluitend geautomatiseerd?
@@ -92,7 +92,7 @@ Zeg: "Volgt een mens in de praktijk altijd het systeem, dan telt hij niet." Voor
 | --- | --- |
 | 1 | "Wie besliste? Dat staat er niet. Ik voeg toe: een medewerker, met de score als hulp. Nu weet Noor wie ze kan bellen." |
 | 2 | "Welke feiten telden mee? 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu ziet Noor dat de wijk meetelt. Mag dat eigenlijk?" |
-| 3 | "Hoe zwaar? 65 punten, grens 50. De wijk is 25 punten. Zonder de wijk had Noor 40 en geen controle." |
+| 3 | "Hoe zwaar? 20, 20 en 25: samen 65 punten, grens 50. De wijk is 25 punten. Zonder de wijk had Noor 40 en geen controle." |
 | 4 | "Wat kan ik doen? Bezwaar binnen zes weken, en een medewerker kijkt opnieuw. Zonder dit is de brief een dichte deur." |
 
 Slotzin: "Ik heb de brief niet vriendelijker gemaakt, maar controleerbaar."
@@ -115,9 +115,9 @@ Wat een fout antwoord betekent:
 - Moment 3, A: de leverancier kan de gemeente aanspreken, maar de burger klopt aan bij de gemeente. B: geeft het algoritme een eigen wil. D: legt het bij de burger.
 - Moment 4, B of C: heeft de briefvragen niet langs de situatie gelegd. D: ziet bezwaar niet als aparte waarborg.
 
-**Slide 14, 4 minuten: het echte geval.** Na elk feit schrijft iedereen welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg of C herstel. Help wie twijfelt met een vraag: "Wat weet je nu al over deze drie?"
+**Slide 14, 4 minuten: het echte geval.** Na feit 2 en feit 3 schrijft iedereen welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg of C herstel. Help wie twijfelt met een vraag: "Wat weet je nu al over deze drie?"
 
-1. Nationaliteit telde mee: geen van drie. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Verwijs naar de proxy uit I2.6.
+1. Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Verwijs naar de proxy uit I2.6.
 2. Grote bedragen terugbetalen: C, herstel.
 3. Geen duidelijke reden: B, uitleg.
 4. "Ongekend onrecht": geen vraag. Noem niet meer dan op de slide staat.
@@ -170,7 +170,7 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Uitsluitend geautomatiseerd | uitsluitend geautomatiseerd | Het systeem beslist, en een mens kan niet echt afwijken | Een medewerker die in 3 seconden "akkoord" klikt | Een medewerker die het dossier leest en afwijkt |
-| De vier briefvragen | de vier briefvragen | Wie besliste, welke feiten, hoe zwaar, wat kan ik doen | "Wijk Zuid, 2 verhuizingen, wisselend inkomen: 65 punten, grens 50. Bezwaar binnen zes weken." | "Afgewezen: risicoscore te hoog." |
+| De vier briefvragen | de vier briefvragen | Wie besliste, welke feiten, hoe zwaar, wat kan ik doen | "Wijk Zuid (25), 2 verhuizingen (20), wisselend inkomen (20): 65 punten, grens 50. Bezwaar binnen zes weken." | "Afgewezen: risicoscore te hoog." |
 | Verantwoordelijke | de verantwoordelijke | De organisatie die het systeem inzet | De gemeente | Het algoritme of de leverancier |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |

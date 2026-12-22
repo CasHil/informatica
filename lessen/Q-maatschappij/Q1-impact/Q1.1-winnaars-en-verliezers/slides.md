@@ -93,7 +93,7 @@ Klik 2: drie apps, 15 en 24 minuten.
 Klik 3: zes apps, 18 minuten voor iedereen. Het voordeel van de app is weg. Ik vraag: "Waarom stopt het bij zes?" (bij de zevende zou de woonstraat 19 minuten kosten en de hoofdweg 18).
 Klik 4: de balans. Bestuurders: van 30 naar 18 minuten. Bewoners van de woonstraat: van 0 naar 6 auto's langs de deur, en zij hebben de app nooit gebruikt.
 Ik zeg waarop de klas let: de reistijd van wie geen app heeft en het aantal auto's in de woonstraat. Na klik 3 verklaart een leerling waarom het bij zes apps stopt, en na klik 4 zegt een tweede leerling in eigen woorden wie er verliest.
-Ik zeg erbij: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte wijk gebeurt (kan en vinden uit F2.1).
+Ik zeg erbij: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte wijk gebeurt. Of het daar ook zo gaat, moet je onderzoeken.
 -->
 
 ---

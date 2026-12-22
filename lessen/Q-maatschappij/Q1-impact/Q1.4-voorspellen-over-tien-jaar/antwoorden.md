@@ -5,7 +5,7 @@ De antwoorden bij open vragen zijn voorbeelden. Kijk naar de vorm: staan er een 
 ## Controlemomenten in de les
 
 - Slide 2 (voorkennis): B, een effect dat niet de bedoeling was (neveneffect, Q1.1).
-- Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is "mensen bestellen vaker online".
+- Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is "pakjes komen veel sneller"; "mensen bestellen vaker online" en "winkelstraten krijgen minder klanten" zijn vervolggevolgen.
 - Slide 11 (controle 2): B, waarschijnlijk. Past bij een trend, maar hangt af van geld en regels, dus niet zeker.
 - Slide 13 (controle 3): D, het aantal bezorgde pakjes per jaar.
 - Slide 14 (controle 4): opdracht 1 in tweetallen; zie hieronder.
@@ -78,7 +78,7 @@ Vwo: de tweede tak heeft een ander eerste gevolg, geen kopie.
 Over een slimme bril die filmt en je alles om je heen toont. Voorbeeld:
 
 1. (T1) Doel 1. Eerste gevolg: mensen filmen elkaar zonder dat het opvalt. Vervolggevolgen: mensen gedragen zich anders waar iemand een bril draagt; winkels, scholen of sportclubs maken regels. Veelgemaakte fout: drie losse gevolgen naast elkaar, of een keten van alleen eerste gevolgen.
-2. (T1) Doel 2. Labels: zeker, mogelijk, waarschijnlijk (in deze volgorde). Veelgemaakte fout: alles "zeker" noemen, of een label zonder aanname.
+2. (T1) Doel 2. Labels, bijvoorbeeld: filmen zeker, anders gedragen mogelijk, regels mogelijk. Een ander label is ook goed als het bij de aanname past. Veelgemaakte fout: alles "zeker" noemen, of een label zonder aanname.
 3. (T2) Doel 3. Signaal: het aantal winkels met een bordje "bril af" in de binnenstad, over een jaar. Veelgemaakte fout: een mening ("mensen vinden het eng") of iets zonder getal, plek of moment.
 
 Beoordeling: doel 1 als er een eerste en minstens twee vervolggevolgen staan; doel 2 als de labels bij de redenering passen; doel 3 als het signaal een getal of gebeurtenis, een plek en een moment bevat.

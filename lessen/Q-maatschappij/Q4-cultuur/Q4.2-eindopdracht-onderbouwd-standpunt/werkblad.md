@@ -124,9 +124,9 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 0 betekent dat het on
 | Standpunt en kernvraag | 10 | Je zegt voor of tegen | Voor of tegen, met een kernvraag | De kernvraag is scherp en het standpunt volgt eruit |
 | Argumenten per invalshoek | 25 | Beweringen zonder reden, of een invalshoek is alleen een naam | Elk argument heeft een reden en beantwoordt de vraag van zijn invalshoek; het aantal klopt | Bewering, reden en feit; de vraag van de invalshoek is helemaal beantwoord (bijvoorbeeld de keten tot het vervolgeffect); de invalshoeken verschillen echt |
 | Feiten en bronnen | 20 | Feiten zonder bron | Bron en jaar bij de meeste feiten | Elk feit is na te kijken; wat onzeker is, staat als "nakijken:" |
-| Tegenargument en weerwoord | 15 | Een tegenargument zonder antwoord | Een eerlijk tegenargument met een weerwoord | Het sterkste tegenargument, en een weerwoord met reden of feit |
+| Tegenargument en weerwoord | 15 | Een tegenargument zonder antwoord | Een eerlijk tegenargument met een weerwoord met reden | Het sterkste tegenargument, je geeft toe wat klopt, en een weerwoord met reden of feit (vwo: met feit) |
 | Voorwaarde of maatregel | 10 | "Er moet iets gebeuren" | Een maatregel met soort en wat hij tegenhoudt | Ook het gat; vwo: een onderzoeksplan |
-| Conclusie met zekerheid | 10 | Alleen een conclusie | Conclusie met wat het wel bewijst | Ook wat het niet bewijst en hoe zeker je bent |
+| Conclusie met zekerheid | 10 | Alleen een conclusie | Conclusie met wat het wel bewijst en waarom je wel of niet zeker bent | Ook wat het niet bewijst; vwo: wat je nog wilt weten |
 | Taal, opbouw en logboek | 10 | Vijf delen, maar warrig | Duidelijk opgebouwd; logboek ingevuld | Je lezer kan je volgen; het logboek klopt |
 
 Lengte: havo ongeveer 300 tot 400 woorden, vwo ongeveer 450 tot 550.

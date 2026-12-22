@@ -280,7 +280,7 @@ Ik tel af: bij 0:42 zeg ik dat de laatste twee minuten voor het logboek zijn. Wa
 <Planning :nu="3" />
 
 <!--
-INLEVEREN (0:45 tot 0:47). De leerlingen leggen werkblad, logboek en eventuele extra bladen op een stapel bij de deur. Mijlpaal 3: eerste versie klaar, ik teken af als elk van de vijf delen er in ieder geval met een zin staat. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ik controleer in de rij of mijlpaal 1 en 2 getekend zijn; wat niet getekend is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.
+INLEVEREN (0:45 tot 0:47). De leerlingen laten werkblad, logboek en eventuele extra bladen zien en nemen ze weer mee: ze maken het thuis af. Mijlpaal 3: eerste versie klaar, ik teken af als elk van de vijf delen er in ieder geval met een zin staat. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ik controleer in de rij of mijlpaal 1 en 2 getekend zijn; wat niet getekend is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.
 Wie wil, kan thuis de rubric nogmaals doorlopen.
 -->
 
@@ -294,7 +294,7 @@ Wie wil, kan thuis de rubric nogmaals doorlopen.
 4. Wat neem je mee uit thema Q?
 
 <!--
-AFSLUITING (0:47 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 (doel 1): standpunt, argumenten (met feit), tegenargument (met weerwoord), voorwaarde, conclusie met zekerheid. Vraag 2 (doel 2): een zin met een getal, een bron en een jaar (bijvoorbeeld "Volgens ... (2024) speelt ... % van de jongeren meer dan ... uur per dag"); het gaat om de vorm, niet om het echte getal; de leerling schrijft erbij "nakijken:" als hij het niet weet. Vraag 3 (doel 3): ik noem het, ik antwoord erop met een reden of ik geef toe wat klopt (het weerwoord); ik negeer het niet. Vraag 4: reflectie op het hele thema.
+AFSLUITING (0:47 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 (doel 1): standpunt, argumenten (met feit), tegenargument (met weerwoord), voorwaarde, conclusie met zekerheid. Vraag 2 (doel 2): een zin die een lezer kan nakijken, met een bron en een jaar (bijvoorbeeld "Volgens ... (2024) speelt ... % van de jongeren meer dan ... uur per dag"); het gaat om de vorm, niet om het echte getal; de leerling schrijft erbij "nakijken:" als hij het niet weet. Vraag 3 (doel 3): ik noem het, ik antwoord erop met een reden of ik geef toe wat klopt (het weerwoord); ik negeer het niet. Vraag 4: reflectie op het hele thema.
 Na de les lees ik de briefjes. Dit is de laatste les van thema Q; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren van de definitieve versie.
 -->
 

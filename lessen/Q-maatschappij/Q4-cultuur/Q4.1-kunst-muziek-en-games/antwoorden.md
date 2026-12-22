@@ -13,7 +13,7 @@ Bronnen: Salganik, Dodds en Watts, Science (2006); AVG art. 25 lid 2; rijksoverh
 | Zonder zicht | nummer 7, 7 luisteraars | nummer 1, 7 luisteraars | nummer 6, 8 luisteraars |
 | Met zicht | nummer 7, 14 luisteraars | nummer 3, 15 luisteraars | nummer 2, 14 luisteraars |
 
-**d.** (T2) Met zicht krijgt de winnaar bijna twee keer zoveel luisteraars, sommige nummers krijgen er geen, en elke wereld heeft een andere winnaar. Een goed antwoord noemt het verschil én zegt dat de nummers even goed zijn. Gemiddeld over 40.000 werelden (python3) krijgt de winnaar zonder zicht 8,4 luisteraars, met zicht 14,4.
+**d.** (T2) Met zicht krijgt de winnaar bijna twee keer zoveel luisteraars en krijgen sommige nummers er geen. De winnaar verschilt in beide rijen van wereld tot wereld, maar met zicht loopt de toevallige winnaar veel verder uit. Een goed antwoord noemt het verschil én zegt dat de nummers even goed zijn. Gemiddeld over 40.000 werelden (python3) krijgt de winnaar zonder zicht 8,4 luisteraars, met zicht 14,4.
 
 Controle (python3):
 
@@ -69,8 +69,8 @@ Voorbeeld van een afgetekende mijlpaal 1 (stelling f):
 
 - Stelling f, ik ben voor.
 - Invalshoeken (havo): cultuur (wat verandert er aan wat mensen luisteren), maatschappij (wie wint en verliest), recht (wat mag een dienst met afspraken met makers).
-- Kernvraag: "Moeten streamingdiensten kleine artiesten meer betalen, ook als mijn abonnement duurder wordt?"
-- Bewering: "Nieuwe makers hebben het moeilijk, want de populairste nummers krijgen de meeste luisteraars (de lus van de hitlijst)."
+- Kernvraag: "Wat weegt zwaarder: dat kleine artiesten meer verdienen, of dat mijn abonnement betaalbaar blijft?"
+- Bewering: "Nieuwe makers hebben het moeilijk, want luisteraars kiezen vaker nummers die al veel beluisterd zijn (de lus van de hitlijst)."
 
 ## Opdracht 4: feiten zoeken (mijlpaal 2)
 

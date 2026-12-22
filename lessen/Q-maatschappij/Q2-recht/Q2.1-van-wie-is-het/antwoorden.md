@@ -42,7 +42,7 @@ Bij c eist artikel 15a Auteurswet dat het citaat naar de regels van het maatscha
 
 ## Opdracht 3
 
-**a.** (T1) CC BY (gratis, met naam), of CC0 als hij zelfs de naam niet hoeft.
+**a.** (T1) CC BY (gratis, met naam). CC0 past hier niet: dan hoeft zijn naam er niet bij te staan.
 
 **b.** (T1) CC BY-NC (niet voor geld, met naam).
 

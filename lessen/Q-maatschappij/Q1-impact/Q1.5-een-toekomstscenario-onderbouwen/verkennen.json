@@ -17,14 +17,14 @@
         "uitleg": "De groei stopt bij een grens, omdat er niet meer mensen of scholen zijn die mee kunnen doen."
       }
     ],
-    "intro": "Dezelfde gegevens kunnen passen bij lijnen die daarna heel anders doorlopen. De punten zijn het aantal van de 1000 scholen in de regio dat een leerhulp-app gebruikt, van 2021 tot en met 2026. Klik op **Start** en daarna op **Volgende**: er komen drie lijnen bij die allemaal door de punten gaan.",
+    "intro": "Dezelfde gegevens kun je op verschillende manieren doortrekken. De punten zijn het aantal van de 1000 scholen in de regio dat een leerhulp-app gebruikt, van 2021 tot en met 2026. Klik op **Start** en daarna op **Volgende**: er komen drie lijnen bij die na 2026 heel anders doorlopen.",
     "stappen": 4,
     "onderschriften": [
       "Zes punten: het aantal scholen met de app in 2021 tot en met 2026 (6, 12, 25, 48, 90 en 160). De verticale streep is nu. Wat gebeurt er hierna?",
       "Lineair: elk jaar komt er evenveel bij, net als het laatste jaar (70 scholen). In 2036 zijn dat ongeveer 860 scholen.",
       "Exponentieel: elk jaar ongeveer 1,9 keer zoveel scholen. Rond 2029 loopt de lijn tegen de 1000, want meer scholen dan er zijn kan niet.",
       "Verzadiging: de groei vlakt af en stopt bij 400 scholen. De aanname is dat er een grens is.",
-      "Onder de grafiek staat bij elke lijn de aanname. De lijnen passen alle drie bij de punten tot nu toe, maar hun aannames over de toekomst zijn verschillend."
+      "Onder de grafiek staat bij elke lijn de aanname. De exponentiële lijn en de verzadiging passen ongeveer bij alle zes de punten; de lineaire lijn trekt alleen de laatste stap (van 90 naar 160) door."
     ],
     "opdrachten": [
       {
@@ -40,11 +40,11 @@
         "antwoord": "Dat er een grens is: ongeveer 400 scholen willen of kunnen de app gebruiken. Daarna groeit het niet meer."
       },
       {
-        "vraag": "Alle drie de lijnen passen bij de gegevens tot nu toe. Hoe kies je dan?",
+        "vraag": "Alle drie de lijnen lopen na 2026 heel anders door. Hoe kies je dan?",
         "antwoord": "Je kunt dat niet uit de punten alleen halen. Je kiest met een aanname over de toekomst, en schrijft die erbij."
       }
     ],
-    "kern": "Dezelfde gegevens passen bij verschillende lijnen. Wat er daarna gebeurt, hangt af van de aanname die je kiest."
+    "kern": "Dezelfde gegevens kun je op verschillende manieren doortrekken. Wat er daarna gebeurt, hangt af van de aanname die je kiest."
   },
   {
     "component": "Ketenkans",
