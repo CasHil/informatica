@@ -265,9 +265,9 @@ clicks: 3
 Begin 70 graden, kamer 20 graden. Gemeten: 70, 60, 52, 46, 41.
 
 <Voorspel :rijen="[
-  { code: 'stap 1: 70 naar 60', uit: '10 : 50 = 0,20', bij: 'ik doe' },
-  { code: 'stap 2: 60 naar 52', uit: '8 : 40 = 0,20', bij: 'wij doen' },
-  { code: 'stap 3: 52 naar 46', uit: '6 : 32 = 0,19', bij: 'jij doet' },
+  { code: 'van 70 naar 60', uit: '0,20', bij: '10 : 50, ik doe' },
+  { code: 'van 60 naar 52', uit: '0,20', bij: '8 : 40, wij doen' },
+  { code: 'van 52 naar 46', uit: '0,19', bij: '6 : 32, jij doet' },
 ]" :breed="300" />
 
 <!--
