@@ -23,12 +23,12 @@ clicks: 1
 
 # Welke test is een randgeval voor percentage?
 
-<Keuze :opties="['8 van 10 trainingen', '5 van 10 trainingen', '0 van 0 trainingen', '10 van 10 trainingen']" :goed="2" />
+<Keuze :opties="['8 van 10 trainingen', '5 van 10 trainingen', '0 van 0 trainingen', '7 van 10 trainingen']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:02). Ophalen uit D1.23 en D2.3.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
-Goed is C: het meest extreme geval, een speler die nog niets heeft meegemaakt. Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn gewone gevallen; D is een rand van de schaal (alles), maar daar gaat niets mis.
+Goed is C: het meest extreme geval, een speler die nog niets heeft meegemaakt. Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn gewone gevallen.
 Vervolgvraag: "Wat doet percentage hier?" Delen door nul. Dat zien we zo.
 Tweede vraag, mondeling, uit D2.2: "Je programma geeft een fout. Wat is de eerste stap van het debuggen?" (naspelen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->

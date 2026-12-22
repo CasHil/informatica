@@ -84,7 +84,7 @@ geheugen.append({"naam": "Mo", "volgende": 2})
 geheugen[1]["volgende"] = 5
 ```
 
-De volgorde is belangrijk: eerst Mo naar Eva, dan Daan naar Mo. Andersom is Eva kwijt. De kop blijft 0. De keten is nu Yara, Noor, Sam, Daan, Mo, Eva.
+Hier mogen de twee regels ook andersom, omdat je het vakjesnummer 2 zelf invult. De volgorde telt wel als je dat nummer uit de keten leest (`"volgende": geheugen[1]["volgende"]`): pas je dan eerst Daan aan, dan wijst Mo naar zichzelf en ben je Eva kwijt. De kop blijft 0. De keten is nu Yara, Noor, Sam, Daan, Mo, Eva.
 
 ## Opdracht 5
 

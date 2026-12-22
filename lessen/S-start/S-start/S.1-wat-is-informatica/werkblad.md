@@ -107,7 +107,7 @@ Elk van de vier (boer, wolf, geit, kool) staat links of rechts. Een mogelijke in
 
 **e.** In de les zeiden we: "Korter dan 7 kan niet, dat zie je op de kaart." Wat moet er voor de kaart gelden om dat te mogen zeggen?
 
-**f.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer altijd ooit klaar is, hoe de puzzel er ook uitziet.
+**f.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer bij deze puzzel, en bij elke puzzel met eindig veel toestanden, ooit klaar is.
 
 ## Opdracht 5: vier kikkers (extra)
 

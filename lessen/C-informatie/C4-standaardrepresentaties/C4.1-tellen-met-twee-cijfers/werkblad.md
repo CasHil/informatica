@@ -45,7 +45,7 @@ Controleer elk antwoord: tel de waarden van de enen op.
 - Havo: 9, 20 en 45.
 - Vwo: 45, 100 en 200.
 
-**c.** Sam zegt: "11001 is groter dan 10111, want er staan meer enen in." Reken beide getallen uit. Heeft Sam gelijk?
+**c.** Sam zegt: "10111 is groter dan 11001, want er staan meer enen in." Reken beide getallen uit. Heeft Sam gelijk?
 
 ## Opdracht 4: bits en bytes
 
