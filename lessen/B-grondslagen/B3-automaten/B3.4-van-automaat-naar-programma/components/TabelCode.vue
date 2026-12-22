@@ -73,8 +73,8 @@ const regel = (n: string) => Object.entries(props.tabel[n] ?? {})
   white-space: pre;
   border-radius: 4px;
 }
-.tc-rij { color: #5F5D84; transition: color 0.3s ease, background-color 0.3s ease; }
-.tc-rij.is-aan { color: inherit; }
+.tc-rij { transition: background-color 0.3s ease; }
+.tc-rij:not(.is-aan) { visibility: hidden; }
 .tc-rij.is-nu { background: var(--c-sunflower); }
 @container dia (max-width: 700px) {
   .tc { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }

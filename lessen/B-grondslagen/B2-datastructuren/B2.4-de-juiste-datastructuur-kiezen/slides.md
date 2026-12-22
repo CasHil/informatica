@@ -97,7 +97,7 @@ clicks: 1
 <!--
 ONTDEKKEN (0:11 tot 0:14). Dezelfde werkwijze. De klus: het overzicht "laatst geopend", het nieuwste bestand komt steeds voorin. Nu wint de keten, met 20 000 stappen, tegen ruim 100 miljoen voor de rij. De boom kan het niet: hij heeft geen voorkant.
 Ik zeg waarop de klas moet letten: waar de rij veel stappen voor nodig heeft. Een leerling verklaart waarom de keten hier wint.
-Er is nu een derde winnaar in drie duels. Ik vraag: "Welke structuur is de beste?" De klas zegt zelf dat die niet bestaat; het hangt af van wat je het vaakst doet.
+Er is nu een derde winnaar in drie duels. Ik vraag: "Welke structuur is de beste?" De klas zegt zelf dat die niet bestaat; het hangt af van wat je doet, en hoe vaak.
 Zegt een leerling: "Zet het nieuwste dan achteraan in de rij en lees van achteren naar voren"? Geef die leerling gelijk: zo doet een programmeur het, en dan is de dure bewerking weg. Het duel telt de bewerking voorin invoegen zoals B2.1 die telde. Slim kiezen wat je bewaart en waar je het bewaart, is precies het onderwerp van vandaag.
 -->
 
@@ -106,10 +106,10 @@ layout: statement
 build: words
 ---
 
-# Wat je het vaakst doet, <Marker>beslist</Marker> de keuze
+# Hoe vaak én hoe duur: het <Marker>totaal</Marker> beslist
 
 <!--
-ONTDEKKEN (0:14 tot 0:15). De ontdekking in één zin. Nu krijgt de werkwijze een naam: kiezen op de bewerking die je het vaakst doet.
+ONTDEKKEN (0:14 tot 0:15). De ontdekking in één zin. Nu krijgt de werkwijze een naam: per bewerking het aantal keer maal de stappen, en het laagste totaal kiezen.
 -->
 
 ---
@@ -146,7 +146,7 @@ UITLEG stap 1 (0:16 tot 0:19). Eén nieuw idee: de vorm van de gegevens geeft ee
 Vóór de klik: de klas schrijft bij elk plaatje de structuur op (zes woorden op het wisbordje). Alle zes kennen ze al: rij en keten uit B2.1, tupel en record uit B2.2, boom en zoekboom uit B2.3. Dan klik 1: de namen.
 Tupel en record bewaren één ding met een vast aantal gegevens. Een tupel vindt een gegeven op zijn plek (het derde gegeven), een record op zijn veldnaam (het cijfer). Een gegeven opvragen is bij beide 1 stap. Toevoegen kan niet: het aantal gegevens ligt vast. Daarom bewaar je met een tupel of record geen lange rij dingen.
 Bij de boom: in B2.3 was de boom een zoekboom, met hoogstens twee kinderen per knoop. Ik zeg hier uitdrukkelijk: elke hiërarchie is een boom, ook met meer kinderen per knoop. Een map bevat mappen, die weer mappen bevatten. De zoekboom is de boom die je gebruikt om snel op waarde te zoeken.
-Ik zeg erbij: bij dezelfde vorm kunnen twee structuren passen (veel dingen in volgorde kunnen een rij of een keten zijn). Dan kijk je naar wat je het vaakst doet: dat is stap 2.
+Ik zeg erbij: bij dezelfde vorm kunnen twee structuren passen (veel dingen in volgorde kunnen een rij of een keten zijn). Dan tel je hoe vaak je elke bewerking doet: dat is stap 2.
 Een keuze noemen we elegant als hij bij de vorm past: de code is kort en er is weinig kans op fouten. Dat komt terug op slide 13.
 -->
 
@@ -232,7 +232,7 @@ UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: efficiëntie is niet het enige. 
 Links een rij met twee gegevens, rechts een record met veldnamen. Beide kosten 1 stap: dat merkt niemand. Dan beslist de elegantie. Wat is `leerling[1]`? Je moet het onthouden. Rechts staat het er: `cijfer`. Verandert iemand de volgorde in de rij, dan wijst `[1]` ineens naar iets anders.
 Een tupel is zoals de rij links, maar je kunt hem niet veranderen: `leerling[1] = 10` geeft een foutmelding. Dat is elegant voor een gegeven dat vast moet blijven, zoals een punt (3, 4) of een datum.
 Bij 10 000 gegevens in een rij of keten telt efficiëntie wel: dan is een zoekboom 700 keer zo snel bij zoeken. Dus: weinig gegevens, kies de elegantste. Veel gegevens, tel.
-De regel in één zin: eerst de vorm, dan tellen wat je het vaakst doet, en kies bij een kleine n voor de eenvoudigste.
+De regel in één zin: eerst de vorm, dan het totaal aantal stappen tellen, en kies bij een kleine n voor de eenvoudigste.
 -->
 
 ---

@@ -76,7 +76,7 @@
     ],
     "intro": "Stel dat een automaat met **3 toestanden** alle woorden ab, aabb, aaabbb, … herkent. Lees alleen de a's: de voorvoegsels **het lege woord**, **a**, **aa** en **aaa**. Dat zijn vier voorvoegsels bij drie toestanden. Ga met **Volgende** door de voorvoegsels.",
     "onderschriften": [
-      "Een automaat met 3 toestanden (q0, q1, q2) zou alle woorden met evenveel a's als b's moeten herkennen. We geven hem alleen a's: vier voorvoegsels, die elk ergens eindigen.",
+      "Een automaat met 3 toestanden (q0, q1, q2) zou alle woorden ab, aabb, aaabbb, … (eerst a's, dan evenveel b's) moeten herkennen. We geven hem alleen a's: vier voorvoegsels, die elk ergens eindigen.",
       "Het lege woord eindigt in de begintoestand, q0.",
       "Eén a: de automaat staat in q1.",
       "Twee a's: de automaat staat in q2. Tot nu toe eindigt elk voorvoegsel in een andere toestand.",

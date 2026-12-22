@@ -126,7 +126,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 10 | `accepteert("abb")` met de tabel van slide 7 | B (False) | 2 | Spoor van abb op het bord: q0, q1, q2, q0 |
 | 2b | 10 | Is de lijst `["q0", "q1", "q2"]` een overgangstabel? (ja of nee) | Nee | 1 | Herhaal: een tabel is een dictionary met per toestand een laatje met pijlen |
 | 3 | 12 | `accepteert("abb")` als het laatje van q2 leeg is | D (False) | 3 | Slide 11, klik 3 en 4, nu met abb |
-| 3b | 12 | q1 heeft een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? (ja of nee) | Nee | 3 | Herhaal: een lus is een pijl; ontbrekend is als het symbool niet in het laatje staat |
+| 3b | 12 | In de automaat 'eindigt op ab' heeft q1 een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? (ja of nee) | Nee | 3 | Herhaal: een lus is een pijl; ontbrekend is als het symbool niet in het laatje staat |
 | 4 | 13 | Schrijf het laatje van q1 (even aantal a's) | `"q1": {"a": "q0", "b": "q1"}` | 1 | Lees samen het laatje van q0 af |
 | 5 | 14 | `accepteert("abaa")` (even aantal a's) | A (False) | 2 | Opdracht 1c klassikaal: q0, q1, q1, q0, q1 |
 

@@ -33,7 +33,7 @@ De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste
 | Een virus versleutelt alle bestanden | | |
 | Water in de serverruimte | | |
 
-**b.** Pak opdracht 5 van het werkblad van de vorige les erbij. Welk idee van jou past bij een van de zes maatregelen?
+**b.** Pak opdracht 5 van het werkblad van E2.1 erbij. Welk idee van jou past bij een van de zes maatregelen?
 
 ## Opdracht 2: inloggen met een hash (havo)
 
@@ -73,7 +73,7 @@ Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoor
 
 ## Opdracht 4: zes bedreigingen, zes maatregelen
 
-Dit zijn de zes bedreigingen uit opdracht 5 van het werkblad van de vorige les.
+Dit zijn de zes bedreigingen uit opdracht 5 van het werkblad van E2.1.
 
 **a.** Vul de tabel in. Kies de maatregel uit het kader bij opdracht 1; je mag er twee noemen.
 

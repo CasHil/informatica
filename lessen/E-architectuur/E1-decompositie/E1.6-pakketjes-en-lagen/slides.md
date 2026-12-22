@@ -253,7 +253,7 @@ clicks: 2
 <LagenModellen />
 
 <!--
-UITLEG stap 4 (0:29 tot 0:31). Eén nieuw idee: ons model met vier lagen is een vereenvoudiging. Het TCP/IP-model van het internet heeft vijf lagen en het OSI-model zeven. Het zijn dezelfde taken, anders verdeeld.
+UITLEG stap 4 (0:29 tot 0:31). Eén nieuw idee: ons model met vier lagen is een vereenvoudiging. Het TCP/IP-model van het internet wordt in vier of in vijf lagen beschreven; wij nemen de versie met vijf. Het OSI-model heeft er zeven. Het zijn dezelfde taken, anders verdeeld.
 Klik 0: "Dit zijn onze vier lagen." Klik 1: "TCP/IP heeft vijf lagen: de laag verbinding is in tweeën gesplitst. Datalink regelt de afspraken tussen twee buren, fysiek is de kabel of het radiosignaal zelf." Klik 2: "OSI heeft zeven lagen: de toepassing is in drieën gesplitst, en internet heet netwerk." Presentatie en sessie hoeven ze alleen te herkennen als namen.
 Vraag aan de klas (naamstokje): "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). Nog niet: wat elke OSI-laag precies doet, protocollen per laag. Ik zeg erbij dat in dit blok vooral het idee telt: elke laag één klus.
 -->

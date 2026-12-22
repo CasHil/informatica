@@ -88,8 +88,8 @@
     "intro": "Sam stuurt een pakketje naar example.com. Hij zoekt eerst het adres op bij **DNS**, daarna gaat het pakketje langs de routers R1, R2 en R3. Klik op **Volgende** en kijk in de tabel onder het plaatje wat elke router doet.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: weet R1 de hele route naar de server? Klik door tot stap 5.",
-        "antwoord": "Nee. R1 kijkt naar het begin van het adres (203.0.113) en zegt alleen: geef het aan R2. Bij stap 5 staat dat in zijn tabel."
+        "vraag": "Voorspel eerst: weet R1 de hele route naar de server? Klik door tot het pakketje bij R1 is.",
+        "antwoord": "Nee. R1 kijkt naar het begin van het adres (203.0.113) en zegt alleen: geef het aan R2. Dat zie je in zijn tabel als het pakketje bij R1 is."
       },
       {
         "vraag": "Welke regel van hun tabel gebruiken de routers onderweg?",

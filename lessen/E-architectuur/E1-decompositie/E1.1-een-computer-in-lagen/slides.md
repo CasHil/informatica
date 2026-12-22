@@ -158,7 +158,7 @@ Beginstand: "Ik typ een werkstuk. Alles gebeurt in de toepassingslaag: dat is Wo
 Klik 1: "Ik klik op Opslaan. Word weet dat het bestand bewaard moet worden, maar Word weet niet hoe een opslagchip werkt."
 Klik 2: "Dus Word vraagt het aan de laag eronder: het besturingssysteem. Dat is de logische laag. De vraag gaat omlaag."
 Klik 3: "Het besturingssysteem weet hoe deze chip werkt en stuurt hem aan. Nu zijn we bij de fysieke laag."
-Klik 4: "De chip schrijft de bits. Alleen hier verandert er echt iets in een onderdeel dat je kunt aanraken."
+Klik 4: "De chip schrijft de bits. Nu is je werkstuk blijvend opgeslagen, ook als de computer uitgaat."
 Klik 5: "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag."
 Klik 6: "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt."
 Ik zeg steeds: "Elke laag praat alleen met de laag onder zich en de laag boven zich."

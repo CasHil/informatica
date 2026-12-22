@@ -265,7 +265,7 @@ VOORDOEN (0:28 tot 0:33). Bij elke klik hoort één denkstap. Zo ziet het tabbla
 Klik 0: "Ik typ www.example.nl/nieuws.html. Wat doet de browser?"
 Klik 1: "Eerst DNS: de naam moet een adres worden. Dat is nog geen HTTP." Klik 2: "Nu het verzoek om de HTML. Hij leest die pas als hij binnen is, want daar staat wat er nog meer nodig is."
 Klik 3: "In de HTML staan drie bestanden: een stijlbestand, een logo en een foto. Voor elk stuurt de browser een nieuw verzoek. Die lopen tegelijk." Klik 4: "Nu is alles binnen en is de pagina compleet. De tekst zie je vaak al eerder, plaatjes komen erbij. Eén pagina, vier verzoeken."
-Vanaf klik 3 laat ik de klas voorspellen wat de volgende regel is. De klas let op welk verzoek pas begint nadat de HTML binnen is. Een leerling verklaart waarom dat niet eerder kon. Ik zeg erbij: de browser weet niet vooraf welke bestanden erbij horen; dat leest hij in de HTML.
+Vóór klik 3 laat ik de klas voorspellen welke verzoeken er nu komen. De klas let op welk verzoek pas begint nadat de HTML binnen is. Een leerling verklaart waarom dat niet eerder kon. Ik zeg erbij: de browser weet niet vooraf welke bestanden erbij horen; dat leest hij in de HTML.
 -->
 
 ---

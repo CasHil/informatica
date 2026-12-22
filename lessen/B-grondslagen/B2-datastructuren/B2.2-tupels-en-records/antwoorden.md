@@ -8,7 +8,7 @@ Drie vragen om te kiezen: Zijn de waarden van hetzelfde soort? Is het aantal vas
 
 | gegeven | tupel, record of rij? | reden |
 | --- | --- | --- |
-| de rapportcijfers van één leerling voor al zijn vakken | rij | veel waarden van hetzelfde soort (cijfers); het aantal verschilt per leerling en per vakkenpakket |
+| alle cijfers die één leerling dit jaar voor wiskunde haalt | rij | veel waarden van hetzelfde soort (cijfers); na elke toets komt er een bij |
 | de afmetingen van een foto in pixels: `(1920, 1080)` | tupel | twee waarden in een vaste volgorde (breedte, hoogte) met een vaste lengte |
 | een film met titel, regisseur, jaar en of je hem gezien hebt | record | verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar), elk met een eigen betekenis |
 | de namen van alle spelers in een team | rij | veel waarden van hetzelfde soort (tekst); er kunnen spelers bij komen of af gaan |
@@ -124,7 +124,7 @@ De uitvoer is `4a`.
 
 **d.** (T1) `KeyError: 'kals'`. Ook dan stopt het programma.
 
-**e.** (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en een klasse zegt vooraf welke velden een leerling heeft, terwijl een dictionary elk veld kan krijgen. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.
+**e.** (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en in de klasse zie je op één plek welke velden elke leerling bij het aanmaken krijgt (Python laat je daarna nog wel nieuwe attributen toevoegen). Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.
 
 ## Opdracht 7
 

@@ -140,7 +140,7 @@ Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Wie bij controle 3 of 4 onde
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
 
 1. Een garagedeur heeft één knop; elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer. (doel 1: open en dicht; drukken op de knop. Fout: de knop als toestand)
-2. Een rolluik begint in het midden: op, op, neer, neer, neer. Waar staat het nu? (doel 2: onder)
+2. Een rolluik staat boven, midden of onder. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu? (doel 2: onder)
 3. Moet het rolluik onthouden hoe vaak je op "op" hebt gedrukt? Leg uit. (doel 3: nee, de stand is genoeg)
 
 Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin de volgende les dan met een goed antwoord van een leerling en de kluis-demo van slide 15. Is vraag 2 onder de 80%, reken de rij van het rolluik dan samen uit.

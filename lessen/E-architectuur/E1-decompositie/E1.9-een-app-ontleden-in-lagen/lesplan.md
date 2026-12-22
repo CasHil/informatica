@@ -19,7 +19,7 @@ Deze les gebruikt de drie lagen van E1.1. De vier netwerklagen van E1.6 passen e
 Aan het eind van de les kan de leerling:
 
 1. de onderdelen van een app op de telefoon en op de server **indelen** in de fysieke, de logische of de toepassingslaag (toepassen). Je laat het zien door bij een berichten-app een onderdeel per laag te noemen.
-2. **uitleggen** hoe één tik door de lagen reist: omlaag op de telefoon, over het netwerk, omhoog en omlaag op de server, en terug, waarbij een laag alleen met zijn buren praat (begrijpen). Je laat het zien door de lagen op te noemen waar een bericht doorheen gaat.
+2. **uitleggen** hoe één tik door de lagen reist: omhoog naar de app, omlaag op de telefoon, over het netwerk, omhoog en omlaag op de server, en terug, waarbij een laag alleen met zijn buren praat (begrijpen). Je laat het zien door de lagen op te noemen waar een bericht doorheen gaat.
 3. met de lagen **bepalen** in welke laag een storing zit, of welke laag verandert bij een wijziging (toepassen). Je laat het zien door bij "één app doet niets, de rest werkt" de laag te noemen.
 
 De doelen komen pas op slide 6: de klas zet eerst zelf de reis van één tik op volgorde en ziet daarna dat die reis lagen heeft.
@@ -57,7 +57,7 @@ Vraag daarna: "En de browser?" (toepassingslaag). En: "Een functie roept een and
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3 tot 5 | Eén tik reist omlaag, over het netwerk, omhoog en terug | De woorden onderdeel en interactie |
+| 0 | 3 tot 5 | Eén tik reist omhoog naar de app, omlaag, over het netwerk, omhoog en terug | De woorden onderdeel en interactie |
 | 1 | 7 | Een onderdeel heeft één taak in één laag | Processor en werkgeheugen |
 | 2 | 9 | Een laag praat alleen met zijn buren; HTTP en IP tussen gelijke lagen | Andere afspraken |
 | 3 | 11 | "Wat werkt nog wel?" wijst de laag aan | Storingen in het netwerk (werkblad) |
@@ -67,7 +67,7 @@ Vraag daarna: "En de browser?" (toepassingslaag). En: "Een functie roept een and
 1. Slide 3: elk tweetal krijgt de tien [kaartjes](kaarten.md), door elkaar. "Je tikt op Morgen in de rooster-app. Leg de kaartjes op volgorde." 5 minuten. Zeg niets over lagen.
 2. Loop rond. Twijfel zit meestal bij de pakketjes en de server. Helpende vragen: "Wat moet eerst gebeuren?" en "Wie weet wat een rooster is?"
 3. Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 3: "Welke rij komt steeds terug?"
-4. Slide 5: een leerling zegt de ontdekking in eigen woorden: omlaag, over het netwerk, omhoog.
+4. Slide 5: een leerling zegt de ontdekking in eigen woorden: omhoog naar de app, omlaag, over het netwerk, omhoog en omlaag op de server, en terug.
 
 De goede volgorde: F, C, H, A, J, D, B, I, E, G.
 

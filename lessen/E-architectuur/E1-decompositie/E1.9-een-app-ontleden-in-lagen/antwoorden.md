@@ -49,7 +49,7 @@ Veelgemaakte fouten:
 
 **b.** (T2) De toepassingslaag van de telefoon verandert (het chatvenster). Besturingssysteem en wifi-chip blijven hetzelfde; waarschijnlijk verandert ook de server als het bericht echt verwijderd moet worden.
 
-**c.** (I) De app-maker moet de app opnieuw bouwen (vertalen) voor het andere besturingssysteem en soms voor een andere processor. De machinecode van de ene soort telefoon begrijpt de andere niet (E1.5). Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde.
+**c.** (I) De app-maker moet de app opnieuw bouwen (vertalen) voor het andere besturingssysteem en soms voor een andere processor. (I) De app-maker moet de app aanpassen en opnieuw bouwen voor het andere besturingssysteem, en soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde.
 
 ## Opdracht 5 (vwo)
 
