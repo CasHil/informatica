@@ -26,8 +26,8 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de vier lijnen. Waar liggen ze het dichtst bij elkaar, en waar verschillen ze?",
-        "antwoord": "De lijnen verschillen niet overal, maar bijna alle lijnen zakken op dezelfde plek: bij stap 3."
+        "vraag": "Kijk naar de vier lijnen. Bij welke stap zakken de meeste lijnen het diepst, en waar verschillen ze?",
+        "antwoord": "Drie van de vier zakken het diepst bij stap 3. Ze verschillen in hoe diep ze zakken; één lijn is het laagst bij stap 1."
       },
       {
         "vraag": "Ga naar de laatste stap. Hoeveel van de vier zakken het diepst bij stap 3, en wat is stap 3?",

@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 
 1. bij een scherm met de drie vragen **beoordelen** of het ontwerp misleidt (controle 1, exit-ticket 1);
 2. een misleidend scherm **indelen** als moeite, druk of verstopt, met het effect: doen, voelen of denken (controle 2 en 3, exit-ticket 2);
-3. eerlijk overtuigen en misleiden **onderscheiden** met twee vragen: klopt het, en kun je even makkelijk nee zeggen als ja? (controle 4, exit-ticket 3).
+3. eerlijk overtuigen en misleiden **onderscheiden** met drie vragen: klopt het, zie je alles op tijd, en kun je even makkelijk nee zeggen als ja? (controle 4, exit-ticket 3).
 
 Waarom: elke dag kiezen schermen mee voor jou. Wie het herkent, kiest zelf. Wie later een app ontwerpt, weet waar de grens ligt, en dat de Europese Digital Services Act die grens in de wet heeft gezet.
 
@@ -64,7 +64,7 @@ Vaste woorden: **misleidend ontwerp** (in het Engels dark pattern), **de drie vr
 | 0 | 3 tot 5 | Het ontwerp kan de kant van de app kiezen: aanmelden kost 3 schermen, opzeggen 8 |
 | 1 | 6 | Met drie vragen test je dat |
 | 2 | 10 | Drie soorten: moeite, druk en verstopt, elk met een effect |
-| 3 | 13 | De grens: klopt het, en is nee zeggen even makkelijk? |
+| 3 | 13 | De grens: klopt het, zie je alles op tijd, en is nee zeggen even makkelijk? |
 | 4 | 15 | Onlineplatforms mogen niet misleiden (Digital Services Act, artikel 25) |
 
 **Slide 3 tot en met 5, 7 minuten.** Zeg nog niet "misleidend".
@@ -88,7 +88,7 @@ Laat de klas de regel meteen toepassen op een wisbordje: "Een webwinkel met twee
 | --- | --- |
 | 1 | "Wat wil de site dat ik doe? Dat ik nu boek. De site verdient aan een boeking." |
 | 2 | "Wat zou ik doen als ik alles zag? Rustig vergelijken, ook met andere hotels." |
-| 3 | "Duwt het ontwerp mij een andere kant op? Ja. De klok en het getal maken me gejaagd. Dit is misleidend ontwerp." |
+| 3 | "Duwt het ontwerp mij een andere kant op? Ja. De klok en het getal maken me gejaagd. Dit kan misleidend ontwerp zijn." |
 | 4 | "Klopt het wel? Ik laad de pagina opnieuw en de klok staat weer op 04:59. De haast is nep. Dit is geen aanbieding, dit is druk." |
 
 Zeg erbij dat stap 4 een extra controle is. Zonder die controle weet je het niet zeker; dat is de grens van slide 13.
@@ -102,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 1 en 2 mogen de leerl
 | 1 | 9 | Plaatje: aanmelden in 1 tik, account verwijderen per brief. Misleidend? | B (de app wil dat je blijft, jij wilt weg, het ontwerp duwt) | 1 | Nog een voorbeeld: een proefabonnement dat zonder melding doorloopt |
 | 2 | 11 | Weigerknop "Nee, ik wil niet gezond leven": welke soort? | C (druk) | 2 | Terug naar slide 10, rij 2 |
 | 3 | 12 | Servicekosten pas op de laatste pagina, klein en grijs: welke soort? | A (verstopt) | 2 | Opdracht 1B klassikaal |
-| 4 | 14 | "Nog 4 kaarten" en het klopt: misleidend? | D (nee: het klopt en nee zeggen blijft makkelijk) | 3 | De twee grensvragen op het bord, dan "Sale tot zondag" |
+| 4 | 14 | "Nog 4 kaarten" en het klopt: misleidend? | D (nee: het klopt en nee zeggen blijft makkelijk) | 3 | De drie grensvragen op het bord, dan "Sale tot zondag" |
 
 Wat foute antwoorden betekenen:
 
@@ -159,7 +159,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 | Begrip | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- |
 | Misleidend ontwerp | Een ontwerp dat je iets laat kiezen wat je niet had gekozen als je het doorzag | Opzeggen bij Sportvos kost 8 schermen | "Nog 4 kaarten" en het klopt |
-| Eerlijk overtuigen | Het klopt en nee zeggen is even makkelijk als ja | "Sale tot zondag" en de sale stopt echt | De klok die terugspringt |
+| Eerlijk overtuigen | Het klopt, je ziet alles op tijd en nee zeggen is even makkelijk als ja | "Sale tot zondag" en de sale stopt echt | De klok die terugspringt |
 | Moeite, druk, verstopt | Hoe het ontwerp je duwt: met werk, met gevoel of door iets niet te laten zien | Een weigerknop die je beschaamt (druk) | Een onhandige knop zonder winnaar |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |

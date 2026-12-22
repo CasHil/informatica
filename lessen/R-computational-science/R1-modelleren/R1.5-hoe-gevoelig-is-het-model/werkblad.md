@@ -72,13 +72,13 @@ Gebruik `simuleer` uit opdracht 2. Schrijf elk antwoord op als "tussen … en �
 
 **a.** De groei ligt tussen 0,4 en 0,6. Hoeveel algen zijn er na 12 dagen?
 
-**b.** Het maximum ligt tussen 900 en 1100. Hoeveel algen zijn er na 30 dagen?
+**b.** Het maximum ligt tussen 900 en 1100. Hoeveel algen zijn er na 12 dagen?
 
-**c.** De start ligt tussen 9 en 11. Hoeveel algen zijn er na 5 dagen? Rond af op één decimaal.
+**c.** De start ligt tussen 9 en 11. Hoeveel algen zijn er na 12 dagen?
 
-**d.** De beste schattingen zijn 656 (a), 1000 (b) en 72,7 (c). Bij welke vraag is het bereik het breedst, vergeleken met de beste schatting?
+**d.** De beste schatting is steeds 656. Bij welke vraag is het bereik het breedst?
 
-**e.** Welke instelling loont het dus het meest om nauwkeuriger te meten?
+**e.** Welke instelling loont het dus het meest om nauwkeuriger te meten voor dag 12?
 
 ## Opdracht 4: geeft elke verandering dezelfde gevoeligheid? (verdieping)
 

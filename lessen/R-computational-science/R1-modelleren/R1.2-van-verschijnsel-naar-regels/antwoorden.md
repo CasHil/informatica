@@ -34,7 +34,7 @@ Veelgemaakte fouten: het verschil na de stap gebruiken (6 : 26 = 0,23), of niet 
 
 **d.** (T1) De nieuwe temperatuur is de oude temperatuur plus de factor keer het verschil tussen de kamer en de oude temperatuur.
 
-**e.** (T2) `temp = temp + factor * (kamer - temp)`. De kamer is warmer dan de cola, dus het verschil is `kamer - temp` en je telt op. Controle: 5 + 0,2 × 15 = 8; 8 + 0,2 × 12 = 10,4.
+**e.** (T2) `temp = temp + factor * (kamer - temp)`. De kamer is warmer dan de cola, dus het verschil is `kamer - temp` en je telt op. Ook goed: `temp = temp - factor * (temp - kamer)`, want `temp - kamer` is hier negatief, dus de temperatuur stijgt. Controle: 5 + 0,2 × 15 = 8; 8 + 0,2 × 12 = 10,4.
 
 ## Opdracht 3
 

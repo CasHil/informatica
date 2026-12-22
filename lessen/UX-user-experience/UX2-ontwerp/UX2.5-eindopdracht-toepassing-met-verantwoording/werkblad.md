@@ -13,7 +13,7 @@ Dit is de eindopdracht van thema UX. Je levert in: je dossier van de vorige less
 
 ## Opdracht 1: verantwoord je keuzes
 
-Havo verantwoordt drie keuzes, vwo vier.
+Havo verantwoordt drie keuzes, vwo vier. Raakte je test een keuze niet? Schrijf dan dat je verwachting nog niet is getoetst en hoe je die zou toetsen.
 
 **Verantwoording 1**
 
@@ -131,8 +131,10 @@ Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (ster
 | 3 Prototype (samen) | 20 | Havo minstens vijf schermen, vwo zes, met een scherm voor mislukt; elke knop leidt ergens heen; v1 en v2 bewaard |
 | 4 Test en bijsturen (samen) | 15 | Testnotitie met taak zonder aanwijzing, tikken, plek, uitspraak, gevoel; v2 met één wijziging en een verwachting als getal (vwo: ook een tweede tester) |
 | 5 Verantwoording van keuzes (alleen) | 20 | Havo drie, vwo vier keuzes met de vier delen: keuze, voor wie en waar, effect met getal, bewijs uit je eigen test |
-| 6 Effecten verklaren (alleen) | 15 | Bij elke keuze het soort effect (denken, doen of voelen) en hoe de keuze dat veroorzaakt; minstens twee soorten in je dossier |
-| 7 Terugblik en logboek (alleen) | 5 | Havo twee, vwo drie dingen die één tester niet kan zeggen, en één ding dat je anders doet; logboek ingevuld met hulp |
+| 6 Effecten verklaren (alleen) | 15 | Bij elke keuze het soort effect (denken, doen of voelen) en hoe de keuze dat veroorzaakt; minstens twee soorten in je dossier. Vwo: ook bij minstens één keuze een neveneffect of een gebruiker voor wie het anders uitpakt |
+| 7 Terugblik en logboek (alleen) | 5 | Havo twee, vwo drie dingen die één tester niet kan zeggen, en één ding dat je anders doet; logboek ingevuld met hulp. Vwo: ook een volgende test (taak, aantal testers, wat meten) |
 | 8 Uitleg in gesprek (alleen) | 10 | Je legt een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze die je partner bedacht |
 
 Niveau 3 vraagt per onderdeel iets extra's, zoals een nieuwe test van v2 (onderdeel 4), een uitleg van wat een verwachting die niet klopte zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.
+
+**Onderdeel 5, Verantwoording van keuzes.** Niveau 0: geen verantwoording, of alleen meningen ("mooi", "fijn"). Niveau 1: een keuze met een algemene reden, zonder persona, getal of eigen test. Niveau 2: zie de tabel; een eerlijk "nog niet getoetst", met hoe je het zou toetsen, telt ook als bewijs. Niveau 3: als 2, en bij een verwachting die niet klopte staat wat dat zegt en wat je daarom veranderde.

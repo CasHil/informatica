@@ -148,7 +148,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2 "Hoe cont
 
 1. Groei gaat van 50 naar 56. Hoeveel procent is dat? (doel 1, antwoord 12%)
 2. Welke instelling is op dag 30 het gevoeligst? (doel 2, antwoord maximum)
-3. De groei ligt tussen 0,4 en 0,6. Wat schrijf je op? (doel 3, antwoord "tussen 399 en 870 algen na 12 dagen")
+3. Na 12 dagen: 399 algen bij groei 0,4 en 870 bij groei 0,6. De groei ligt ertussen. Wat schrijf je op? (doel 3, antwoord "tussen 399 en 870 algen na 12 dagen")
 
 Na de les: vraag 1: 12% … %, 10,7% … % (gedeeld door 56), 6 … %, anders … %. Vraag 2: maximum … %, groei … %, anders … %. Vraag 3: bereik … %, één getal … %, anders … %. Heeft minder dan 80% vraag 3 goed, laat de klas dan aan het begin van de volgende les een model twee keer draaien en de uitkomst als bereik opschrijven.
 

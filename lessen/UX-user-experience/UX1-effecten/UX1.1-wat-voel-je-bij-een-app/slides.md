@@ -238,7 +238,7 @@ clicks: 3
   { kop: 'Ontwerpkeuze', tekst: 'De melding zegt: Je ficus heeft dorst en rekent op jou.' },
   { kop: 'Effect', tekst: 'Je voelt je verantwoordelijk, misschien een beetje schuldig.' },
   { kop: 'Bij wie', tekst: 'Past bij wie graag zorgt. Wie het kinderachtig vindt, zet meldingen uit.' },
-  { kop: 'Verwacht effect', tekst: 'Ik verwacht dat zorgzame gebruikers vaker water geven. Toetsen kan met een vergelijking.' },
+  { kop: 'Verwacht effect', tekst: 'Ik verwacht dat deze melding zorgzame gebruikers een gevoel van verantwoordelijkheid geeft. Toetsen kan door het te vragen.' },
 ]" />
 
 <!--

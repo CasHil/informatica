@@ -229,7 +229,7 @@ UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: je kiest vooraf een hoofdmaat (h
 Klik 1: abonnee na dag 8: A 124, B 82, toevalskans bijna 0: A is aangetoond beter op de snelle maat. De stille verlenging werkt op dag 8.
 Klik 2: hoofdmaat: abonnees na dag 60. A 54, B 62, toevalskans 0,22: niet aangetoond dat er een verschil is. De winst van A is weg.
 Klik 3: tegenmaat: het cijfer. A 2,9, B 3,8, toevalskans 0,011: B is aangetoond prettiger.
-Klik 4: besluit: B. Let op de zin: niet aangetoond is niet gelijk. B is op dag 60 niet aangetoond beter, maar ook niet slechter, en aangetoond prettiger. Het besluit steunt op de tegenmaat.
+Klik 4: besluit: B. Let op de zin: niet aangetoond is niet gelijk. B is op dag 60 niet aangetoond beter, en B is wel aangetoond prettiger. Het besluit steunt op de tegenmaat.
 Wat er niet bij komt: hoe je kiest wat zwaarder weegt (dat is een ontwerpbesluit, geen rekensom).
 -->
 

@@ -164,7 +164,7 @@ Punten per onderdeel = weging × niveau : 3. Niveau 0 betekent dat het onderdeel
 | Modelkaart en model (25, samen) | Kaart onvolledig, of model past niet bij de kaart | Volledige kaart, model draait zoals de kaart | Ook namen bovenaan en leesbare code |
 | Controle van het model (10, samen) | Controlefeit, uitvoer er niet naast gelegd | Handrekening en uitvoer naast het controlefeit | Ook een gevonden verschil met oorzaak (vwo: tweede controlefeit) |
 | Vraag en proefplan (15) | Vage vraag, of plan onvolledig | Precieze vraag en de vijf regels van het plan | Ook een reden voor de waarden en het aantal runs |
-| Proeven en resultaten (15) | Geen tabel, of twee instellingen veranderd | Eén instelling, drie waarden, tabel | Ook herhaling met kleinste en grootste (vwo: tweede proef) |
+| Proeven en resultaten (15) | Geen tabel, of twee instellingen veranderd | Eén instelling, drie waarden, tabel | Ook herhaling bij toeval met kleinste en grootste, of een tweede proef (vwo: tweede proef verplicht) |
 | Conclusie (15) | Zonder getallen, of over de echte wereld | In dit model, met getallen | Ook voorwaarden (vwo: en een aanname) |
 | Verslag (5) | Een of twee delen ontbreken | Alle zes delen | Ook getallen kloppen, hulp vermeld, code erbij |
 | Uitleg in het gesprek (15) | Legt een deel uit, met hulp | Legt code, keuzes en proef uit | Ook voorspellen en zeggen wat het model niet kan |

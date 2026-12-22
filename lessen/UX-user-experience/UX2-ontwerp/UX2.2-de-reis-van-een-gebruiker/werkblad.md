@@ -98,7 +98,7 @@ Kies a of b.
 
 ## Opdracht 6: Kies welk idee je bouwt (vwo)
 
-Dit is huiswerk. Je hebt twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
+Dit is huiswerk. Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
 
 ## Reservekaart: Yara en de proefles
 

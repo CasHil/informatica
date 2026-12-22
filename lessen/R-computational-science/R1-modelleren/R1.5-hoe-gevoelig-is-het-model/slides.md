@@ -283,7 +283,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfs
 
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 2, 4 en 5
-- De eerste twee minuten werk je alleen
+- De eerste twee minuten vraag je nog geen hulp
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -307,7 +307,7 @@ Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 
 1. Groei gaat van 50 naar 56. Hoeveel procent?
 2. Gevoeligst op dag 30: start, groei of maximum?
-3. Groei ligt tussen 0,4 en 0,6. Wat schrijf je op?
+3. Na 12 dagen: 399 algen bij groei 0,4 en 870 bij groei 0,6. De groei ligt ertussen. Wat schrijf je op?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
