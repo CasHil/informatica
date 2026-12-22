@@ -204,14 +204,14 @@ clicks: 4
 
 - Ik test de app, niet jou
 - Denk hardop
-- Je mag altijd stoppen
+- Wil je meedoen? Je mag altijd stoppen
 - Je naam komt niet in het verslag
 
 </Stagger>
 
 <!--
 UITLEG stap 3, vervolg (0:22 tot 0:24). Het draaiboek: de vier zinnen die je elke tester vooraf voorleest, in dezelfde woorden. Dat maakt de test eerlijk en de uitslag vergelijkbaar.
-Dit kennen ze grotendeels uit P.10: ik laat de leerlingen de inhoud zelf ophalen en leg niets opnieuw uit. Bij elke zin vraag ik: "Waar kennen we dit van?" Zin 1 en 2: de regels van P.10 (hardop denken, de tester is niet de proefpersoon die faalt). Zin 3 en 4: toestemming en privacy (P.10, F3.2): stoppen mag altijd, alleen een voornaam of nummer.
+Dit kennen ze grotendeels uit P.10: ik laat de leerlingen de inhoud zelf ophalen en leg niets opnieuw uit. Bij elke zin vraag ik: "Waar kennen we dit van?" Zin 1 en 2: de regels van P.10 (hardop denken, de tester is niet de proefpersoon die faalt). Zin 3 en 4: toestemming en privacy (P.10, F3.2): de tester zegt ja en mag altijd stoppen, alleen een voornaam of nummer.
 Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester onder de 16 heeft ook toestemming van thuis nodig (P.10); bij een test op school gelden de regels van school (nakijken). Ik pas het toe op een nieuw geval: "Een tester twijfelt en kijkt jou aan tijdens de test. Welke zin uit het draaiboek helpt vooraf?" ("Ik test de app, niet jou.")
 Nog niet in deze stap: filmen en opnemen, bewaartermijnen.
 -->
@@ -306,7 +306,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Huiswerk: op
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 1) Je bent je pas kwijt. Zorg dat er een nieuwe komt. Een doel en een situatie, geen woorden van het scherm. 2 (doel 2) Kunnen leden binnen 3 minuten zonder hulp ... gelukt bij 4 van de 5 testers. Wie, taak, tijd en aantal. 3 (doel 3) Klasgenoten zijn jong en kennen apps, dus ze lopen niet vast waar de doelgroep vastloopt. Zin: ik test de app, niet jou; denk hardop; je mag altijd stoppen; je naam komt niet in het verslag.
+Antwoorden: 1 (doel 1) Je bent je pas kwijt. Zorg dat er een nieuwe komt. Een doel en een situatie, geen woorden van het scherm. 2 (doel 2) Kunnen leden binnen 3 minuten zonder hulp ... gelukt bij 4 van de 5 testers. Wie, taak, tijd en aantal. 3 (doel 3) Klasgenoten zijn jong en kennen apps, dus ze lopen niet vast waar de doelgroep vastloopt. Zin: ik test de app, niet jou; denk hardop; wil je meedoen? Je mag altijd stoppen; je naam komt niet in het verslag.
 Na de les noteer ik per vraag het percentage goed en fout. Heeft minder dan 80% vraag 1 goed (een aanwijzing in plaats van een doel), dan begin ik O2.2 met één taak verbeteren.
 -->
 

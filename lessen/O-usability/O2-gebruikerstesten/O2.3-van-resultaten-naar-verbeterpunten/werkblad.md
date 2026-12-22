@@ -73,7 +73,7 @@ R: ...... ......................................................................
 
 S: ...... ......................................................................................
 
-**b.** Vul de tabel in. Havo gebruikt deze ernst: P = 3, Q = 3, R = 2, S = 4. Vwo gebruikt de ernst van vraag a.
+**b.** Vul de tabel in. Havo gebruikt deze ernst: grijze knop Open = 3, "Fout 4" en leeg formulier = 3, klein kluisnummer = 2, verwijderen zonder vraag = 4. Vwo gebruikt de ernst van vraag a.
 
 | Letter | Probleem | Testers | Ernst | Score | Plek in de volgorde |
 | --- | --- | --- | --- | --- | --- |

@@ -87,7 +87,7 @@
     "opdrachten": [
       {
         "vraag": "Ga naar de stap waar een van de drie vakken geel omrand wordt. Waar zit het probleem?",
-        "antwoord": "Tussen interface en mentaal model: de draaiknop lijkt een kraan (hoger is meer), maar werkt als een schakelaar. De gebruiker denkt dus iets wat niet klopt."
+        "antwoord": "Tussen het ontwerpmodel en het mentale model: de gebruiker denkt aan een kraan (hoger is meer), maar de thermostaat werkt als een schakelaar. De draaiknop wekt dat verkeerde beeld op."
       },
       {
         "vraag": "Ga naar het eind. Wat is er in de interface veranderd en wat is er dan in het hoofd van de gebruiker veranderd?",

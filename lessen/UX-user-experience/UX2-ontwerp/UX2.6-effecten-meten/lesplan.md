@@ -87,7 +87,7 @@ Stel met een naamstokje een tweede vraag, uit D1.21: "Wat doet `random.shuffle(p
 | 3 | "De eerste tien zijn nep-A, de rest nep-B. Is nep-B minstens 9 hoger? Dan telt de ronde mee." |
 | 4 | "Hoe vaak is toeval zo groot? Delen door duizend: ongeveer 0,011." |
 
-Slide 12: de uitvoer ligt meestal tussen 0,004 en 0,018. Zeg: "In ongeveer 1 van de 100 rondes geeft toeval zo'n verschil. Dat is onder 5%: aangetoond dat B hoger scoort. De test zegt dat het geen toeval is, niet dat het veel scheelt." Haakt een leerling af bij `sum(pot[10:]) - sum(pot[:10])`, doe dan één ronde met een pot van zes cijfers op het bord.
+Slide 12: de uitvoer ligt meestal tussen 0,004 en 0,018. Zeg: "In ongeveer 1 van de 100 rondes geeft toeval zo'n verschil. Dat is onder 5%: aangetoond dat B hoger scoort. Uitgesloten is toeval niet, en de toevalskans zegt niet hoe groot het verschil is." Haakt een leerling af bij `sum(pot[10:]) - sum(pot[:10])`, doe dan één ronde met een pot van zes cijfers op het bord.
 
 ## Begeleide inoefening en controle van begrip
 

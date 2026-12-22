@@ -33,7 +33,7 @@ Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering
 | b (T1) | allebei | Binnendringen zonder toestemming, gegevens veranderen (artikel 350a) en schade of in elk geval een ongeldige uitslag |
 | c (T1) | betalen | Geen opzet, dus niet strafbaar. Er is een fout, schade en verband: Yara kan aansprakelijk zijn. Bovendien moet een datalek in de regel gemeld worden bij de Autoriteit Persoonsgegevens (AVG artikel 33, binnen 72 uur; bron: Verordening (EU) 2016/679, art. 33, en autoriteitpersoonsgegevens.nl). Dit staat niet in F3.2: de docent noemt het in één zin, en Q3.1 komt erop terug |
 | d (T2) | geen van beide | Er is toestemming, dus niet wederrechtelijk. Zonder opzet tot schade ook geen betalen |
-| e (T2) | allebei | Een nepbericht om wachtwoorden te verzamelen is strafbaar (onder meer oplichting, artikel 326; nakijken) en de schade moet vergoed worden |
+| e (T2) | allebei | Noor dringt met opzet en zonder toestemming binnen in het account (computervredebreuk) en de klasgenoot heeft schade. Het nepbericht zelf kan ook strafbaar zijn als oplichting (artikel 326; nakijken) |
 | f (T2) | geen van beide | Gemeld, niets gekopieerd of veranderd. Het blijft grijs als ze meer deed dan nodig |
 
 Veelgemaakte fouten:

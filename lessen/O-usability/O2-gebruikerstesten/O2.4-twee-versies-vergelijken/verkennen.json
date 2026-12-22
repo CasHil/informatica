@@ -113,13 +113,13 @@
       },
       {
         "term": "Kans door toeval",
-        "uitleg": "Hoe groot de kans is dat je zo'n verschil (of een groter verschil) ziet terwijl A en B eigenlijk even goed zijn. Is die kans klein, onder 5%, dan is het verschil waarschijnlijk echt."
+        "uitleg": "Hoe groot de kans is dat je zo'n verschil (of een groter verschil) ziet terwijl A en B eigenlijk even goed zijn. Is die kans 5% of minder, dan noemen we het verschil aangetoond: toeval is dan een slechte verklaring."
       }
     ],
     "onderschriften": [
       "10 gebruikers per versie: A haalt 6 en B haalt 8. De kans dat toeval alleen dit verschil geeft is 31,4%, bijna één op de drie. Dat is ver boven de gele lijn van 5%.",
       "20 gebruikers per versie: A haalt 12 en B haalt 16. Dat is nog steeds 60% tegen 80%, maar de kans door toeval is nu 15,0%.",
-      "50 gebruikers per versie: A haalt 30 en B haalt 40. De kans door toeval is 2,4% en komt onder de gele lijn van 5%. Het verschil is waarschijnlijk echt.",
+      "50 gebruikers per versie: A haalt 30 en B haalt 40. De kans door toeval is 2,4% en komt onder de gele lijn van 5%. Het verschil is aangetoond.",
       "100 gebruikers per versie: A haalt 60 en B haalt 80. De kans door toeval is nog maar 0,16%. Het verschil is gelijk gebleven, we zijn alleen zekerder."
     ],
     "opdrachten": [
