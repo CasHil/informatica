@@ -242,12 +242,12 @@ clicks: 1
 
 De naam mag nooit opdrachten bevatten. Schrijf de letter op.
 
-<Keuze :opties="['Alleen letters toestaan in de naam', 'Het scherm mooier maken', 'De naam langer maken', 'De naam in hoofdletters zetten']" :goed="0" />
+<Keuze :opties="['Alleen letters toestaan in de naam', 'Het scherm mooier maken', 'De naam langer maken', 'De naam in kleine letters zetten']" :goed="0" />
 
 <!--
 CONTROLE 3 (0:22 tot 0:23), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
 Goed: A. Als de naam alleen letters mag bevatten, kunnen er geen = en ; in. Een aanvaller kan er dan geen opdracht in verstoppen.
-Wie B kiest, denkt aan het uiterlijk. Wie C kiest, vergeet dat de lengte niets aan de opdracht verandert. Wie D kiest, vergeet dat hoofdletters rol=beheerder niet in iets anders veranderen (is_beheerder zoekt "rol=beheerder" in kleine letters, maar Sam;ROL=beheerder blijft dezelfde soort fout).
+Wie B kiest, denkt aan het uiterlijk. Wie C kiest, vergeet dat de lengte niets aan de opdracht verandert. Wie D kiest, vergeet dat rol=beheerder in kleine letters gewoon in de naam blijft staan.
 CONTROLE 3b, doel 3, mondeling op het wisbordje: "Is een naam met een typfout, zoals Saam, injectie? Ja of nee." Goed: nee, er wordt niets als opdracht gelezen. Wie ja zegt, noemt elke vreemde invoer injectie.
 Heeft minder dan 80% het goed, dan bekijk ik nog één keer de derde rij van slide 11 en vraag ik "Welk teken heeft de opdracht mogelijk gemaakt?"
 -->

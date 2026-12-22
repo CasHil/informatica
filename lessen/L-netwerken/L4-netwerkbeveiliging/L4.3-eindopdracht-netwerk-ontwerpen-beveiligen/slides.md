@@ -75,7 +75,7 @@ build: words
 # Een advies is een <Marker>keten</Marker>: dreiging, maatregel, grens
 
 <!--
-ONTDEKKEN (0:08 tot 0:09). De ontdekking: elke plek heeft een dreiging, een maatregel en een grens. De klas zegt de keten bij plek 3: "vreemde adressen op poort 22 → firewall → een beheerder met een gelekt wachtwoord kan er nog in".
+ONTDEKKEN (0:08 tot 0:09). De ontdekking: elke plek heeft een dreiging, een maatregel en een grens. De klas zegt de keten bij plek 3: "vreemde adressen op poort 22 → firewall → wie de laptop van de beheerder overneemt, kan er nog in".
 -->
 
 ---
@@ -154,13 +154,13 @@ clicks: 5
 
 <div v-click class="les-stap">
 
-**4. Wat het dekt en niet dekt.** Vreemde adressen komen er niet in. Een gelekt wachtwoord wel.
+**4. Wat het dekt en niet dekt.** Vreemde adressen komen er niet in. Wie de laptop van de beheerder overneemt wel.
 
 </div>
 
 <div v-click class="les-stap">
 
-**5. Restrisico.** Er blijft een beheerder over die zich kan vergissen. Wat het kost: een regel en een tweede stap.
+**5. Restrisico.** De laptop van de beheerder kan worden overgenomen. Wat het kost: een regel en een tweede stap.
 
 </div>
 
@@ -174,7 +174,7 @@ VOORDOEN (0:13 tot 0:16). Eén rij uit het advies, hardop. Per klik zeg ik lette
 Klik 1: "Eerst de dreiging en de plek. De beheerpoort van de server is open voor elk adres. Dus iemand van buiten kan het proberen. Dat staat in de rij met de plek: de server."
 Klik 2: "Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen. Vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief."
 Klik 3: "Maatregel: de firewall uit L4.2. Eén regel: poort 22 alleen toelaten voor het adres van de beheerder. De rest geblokkeerd."
-Klik 4: "Wat dekt het, wat niet? Het houdt vreemde adressen buiten. Maar een gelekt wachtwoord van de beheerder helpt de firewall niet: die leest alleen de koppen internet en transport. Dat staat in de kolom grens."
+Klik 4: "Wat dekt het, wat niet? Het houdt vreemde adressen buiten. Ook met een gelekt wachtwoord komen die er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall leest alleen de koppen internet en transport en ziet het goede adres. Dat staat in de kolom grens."
 Klik 5: "En wat blijft er over? Een beheerder die zich vergist, of wiens wachtwoord gelekt is. Een tweede stap (E2.3) maakt het kleiner. Het kost een extra handeling per keer: dat noem ik, zodat de praktijk kan kiezen."
 Ik schrijf bij elke klik de rij in de tabel van het werkblad; de leerlingen zien mijn voorbeeld erbij.
 Bij elke klik zeg ik uit welke les het onderdeel komt: plek en eigenschap uit L4.1, maatregel en grens uit L4.2. Alleen het restrisico is nieuw.
@@ -186,7 +186,7 @@ clicks: 1
 
 # Welke zin is een goed restrisico?
 
-<Keuze :opties="['De firewall lost alles op', 'Een beheerder met een gelekt wachtwoord komt er nog in', 'De firewall is te duur', 'Poort 22 bestaat niet']" :goed="1" />
+<Keuze :opties="['De firewall lost alles op', 'Wie de laptop van de beheerder overneemt, komt er nog in', 'De firewall is te duur', 'Poort 22 bestaat niet']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:16 tot 0:17). Doel 3. Wisbordjes, tegelijk omhoog.
@@ -202,7 +202,7 @@ clicks: 1
 
 # Welk antwoord scoort het hoogst bij maatregelen?
 
-<Keuze :opties="['Een firewall', 'Een firewall, want hij houdt vreemden uit', 'Firewall op poort 22 voor vreemden. Grens: een gelekt wachtwoord', 'Alles beveiligen']" :goed="2" />
+<Keuze :opties="['Een firewall', 'Een firewall, want hij houdt vreemden uit', 'Firewall op poort 22 voor vreemden. Grens: overgenomen laptop van de beheerder', 'Alles beveiligen']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.

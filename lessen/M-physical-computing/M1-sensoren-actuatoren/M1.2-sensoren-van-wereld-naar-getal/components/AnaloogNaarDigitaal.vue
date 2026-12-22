@@ -1,9 +1,9 @@
 <script setup lang="ts">
 /**
- * Van een vloeiend sensorsignaal naar hele getallen. Een sensor geeft een spanning van 0 tot 5 volt
+ * Van een vloeiend sensorsignaal naar hele getallen. Een sensor geeft een spanning van 0 tot 3,3 volt
  * die elke waarde kan hebben. De microbit meet die spanning op vaste momenten (bemonsteren) en
  * rondt elke meting af op het dichtstbijzijnde van 1024 niveaus (0 tot en met 1023): een stapje is
- * dus ongeveer 4,9 millivolt. Stap 0 tot 5 laten dat achtereenvolgens zien, stap 3 zoomt in op één meting.
+ * dus ongeveer 3,2 millivolt. Stap 0 tot 5 laten dat achtereenvolgens zien, stap 3 zoomt in op één meting.
  * Het beeld hangt alleen af van het kliknummer. Met de knoppen kies je ook een grove omzetter met
  * maar 3 bits (8 niveaus), waar je de afronding met het blote oog ziet.
  *
@@ -22,10 +22,10 @@ const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) -
 const gekozen = ref<number | null>(null)
 const bits = computed(() => gekozen.value ?? props.bits)
 const MAXC = computed(() => 2 ** bits.value - 1)
-const VMAX = 5
+const VMAX = 3.3
 
 /** Het echte, vloeiende signaal in volt. */
-const signaal = (t: number) => 2.5 + 1.7 * Math.sin(2 * Math.PI * (t * 1.15 + 0.1)) + 0.5 * Math.sin(2 * Math.PI * t * 3.1)
+const signaal = (t: number) => 1.65 + 1.12 * Math.sin(2 * Math.PI * (t * 1.15 + 0.1)) + 0.33 * Math.sin(2 * Math.PI * t * 3.1)
 const code = (v: number) => Math.round((v / VMAX) * MAXC.value)
 const spanning = (c: number) => (c / MAXC.value) * VMAX
 
@@ -73,12 +73,12 @@ const zoomRij = computed(() => {
 const tekst = computed(() => {
   const s = stap.value
   const m = zm.value
-  if (s === 0) return 'De sensor geeft een spanning van 0 tot 5 volt. Die spanning verandert vloeiend: ze kan elke waarde tussen 0 en 5 hebben, ook 2,3047 volt. Een computer kan alleen hele getallen opslaan.'
+  if (s === 0) return 'De sensor geeft een spanning van 0 tot 3,3 volt. Die spanning verandert vloeiend: ze kan elke waarde tussen 0 en 3,3 hebben, ook 2,3047 volt. Een computer kan alleen hele getallen opslaan.'
   if (s === 1) return `Stap 1: de microbit meet niet voortdurend, maar op ${props.monsters} vaste momenten. Dat heet bemonsteren. Wat er tussen twee metingen gebeurt, ziet hij niet.`
   if (s === 2) return `Stap 2: elke meting wordt afgerond op een van ${MAXC.value + 1} niveaus, genummerd 0 tot en met ${MAXC.value}. De rode punten staan daardoor op een trap, niet meer op de echte lijn.${bits.value > 5 ? ' Bij 1024 niveaus zijn de trapjes te klein om te zien: kijk op de volgende stap.' : ''}`
   if (s === 3) return `Stap 3: een meting uitvergroot. De sensor gaf ${fmt(m.v, 4)} volt. De dichtstbijzijnde niveaus zijn ${m.c} (${fmt(spanning(m.c), 4)} volt) en ${m.v > m.vr ? m.c + 1 : m.c - 1}. Afronden geeft ${m.c}. Het verschil tussen twee niveaus, de stapgrootte, is ${fmt(stapMV.value)} millivolt.`
   if (s === 4) return `Stap 4: dit is wat het programma krijgt: alleen hele getallen, ${props.monsters} stuks, in plaats van een vloeiende lijn. Het programma ziet nooit de volt, alleen het niveau.`
-  return `Het bereik van ${VMAX} volt is verdeeld in ${MAXC.value} stapjes van ${fmt(stapMV.value)} millivolt. Meer bits geven kleinere stapjes en dus een nauwkeurigere meting, maar nooit een perfecte.`
+  return `Het bereik van ${fmt(VMAX, 1)} volt is verdeeld in ${MAXC.value} stapjes van ${fmt(stapMV.value)} millivolt. Meer bits geven kleinere stapjes en dus een nauwkeurigere meting, maar nooit een perfecte.`
 })
 </script>
 
@@ -91,7 +91,7 @@ const tekst = computed(() => {
     <svg :viewBox="`0 0 ${vbB} ${vbH}`" class="ad-svg" role="img" aria-label="Sensorsignaal en de afgeronde metingen">
       <!-- assen -->
       <g class="ad-as">
-        <template v-for="v in [0, 1, 2, 3, 4, 5]" :key="v">
+        <template v-for="v in [0, 1, 2, 3]" :key="v">
           <line :x1="L" :x2="B - R" :y1="Y(v)" :y2="Y(v)" class="ad-raster" />
           <text :x="L - 6" :y="Y(v) + 5" text-anchor="end">{{ v }} V</text>
         </template>

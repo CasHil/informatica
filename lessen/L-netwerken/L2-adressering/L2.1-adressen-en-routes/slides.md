@@ -63,7 +63,7 @@ Wat doe je als een school meer apparaten heeft?
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik zet het probleem neer: de school heeft 600 apparaten (laptops, telefoons, printers, beamers). Elk apparaat heeft een eigen adres nodig. Een begin van drie getallen, zoals 203.0.113, laat er 256 toe: het laatste getal loopt van 0 tot en met 255.
 Tweetallen, 2 minuten, wisbordje: "Welk begin geef je de school? Bedenk twee manieren."
-Verwachte voorstellen: twee beginnen met drie getallen (203.0.113 en 203.0.114), of een begin van twee getallen (65 536 adressen). Beide kan. Ik vraag: "Wat is het nadeel?" Twee regels in elke tabel; 65 536 voor 600 is verspilling.
+Verwachte voorstellen: drie beginnen met drie getallen (bijvoorbeeld 203.0.113, 203.0.114 en 203.0.115: samen 768 adressen), of een begin van twee getallen (65 536 adressen). Beide kan. Twee beginnen met drie getallen is niet genoeg: 2 × 256 = 512. Ik vraag: "Wat is het nadeel?" Drie regels in elke tabel; 65 536 voor 600 is verspilling.
 Dan de prikkel: "Kan het begin ook korter of langer dan een heel getal zijn?" Ik laat dat even hangen en zeg nog niets over bits of /22.
 -->
 

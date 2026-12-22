@@ -71,7 +71,7 @@ Had een deel van de klas op het exit-ticket van L1.1 alleen "een afspraak" gesch
 1. Slide 3, 3 minuten: "Dit pakketje gaat via router-thuis naar een server." Tweetallen maken de ontdekvragen a, b en c op het werkblad. Luister of ze regel 4 meetellen voor de router.
 2. Slide 4, 2 minuten: welke regels heeft router-thuis nodig? Goed is D (regel 1 en 2). Dit is een voorspelling, geen controle.
 3. Slide 5, 3 minuten: drie rijen, één per klik. Vraag: "Waarom is regel 1 telkens anders en regel 2 niet?" (Een router kent alleen zijn buren.)
-4. Slide 6, 1 minuut: "Elke regel hoort bij één laag en heet de kop van die laag." Zet op het bord: verbinding, internet, transport, toepassing. Vraag op het wisbordje: "Is regel 4, `GET /over.html`, een kop, ja of nee?" Goed: nee, het is het bericht zelf (controle 1a).
+4. Slide 6, 1 minuut: "Regel 1, 2 en 3 zijn de koppen van verbinding, internet en transport. Regel 4 hoort bij toepassing: dat is het bericht zelf." Zet op het bord: verbinding, internet, transport, toepassing. Vraag op het wisbordje: "Leest router-thuis regel 4, `GET /over.html`, ja of nee?" Goed: nee, een router leest alleen regel 1 en 2 (controle 1a).
 
 **Slides 12 en 14.** Laat de klas eerst voorspellen. Wijs aan waar ze op moeten letten: welk programma oplicht (slide 12) en welke rij geel wordt (slide 14). Laat daarna een leerling uitleggen waarom de browser ook een poort heeft, of waarom de browser niets merkt van een kabel.
 
@@ -99,7 +99,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1a | 6 | Is regel 4, `GET /over.html`, een kop? (ja of nee) | Nee | 1 | Zeg: een kop is een regel van een laag; regel 4 is het bericht zelf |
+| 1a | 6 | Leest router-thuis regel 4, `GET /over.html`? (ja of nee) | Nee | 1 | Zeg: een router leest alleen de regels die hij nodig heeft om door te sturen, regel 1 en 2 |
 | 1 | 9 | De kop zegt Van en Aan, bijvoorbeeld 192.0.2.10. Welke laag? | C (internet) | 1 | Slide 8, klik 2 en 3: wijs de rij aan en lees "de kop bevat" voor |
 | 1b | 9 | Is een router een laag? (ja of nee) | Nee | 1 | Zeg: een laag is een taak. De laptop doet er vier, de router twee |
 | 2 | 11 | Wat is bij de server nog hetzelfde als bij Sam? | B (internet, transport en het bericht) | 2 | Slide 10, klik 1 en 2, met de vinger op de rij verbinding |
@@ -109,7 +109,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1a, ja: ziet het bericht zelf ook als kop.
+- Moment 1a, ja: denkt dat een router het bericht opent.
 - Moment 1b, ja: ziet een laag als apart apparaat.
 - Moment 1, A: verwart het adres van de buur met dat van de eindbestemming. B: ziet het adres als deel van het bericht. D: haalt adres en poort door elkaar.
 - Moment 2, A: ziet niet dat de kop verbinding nieuw is; ga terug naar slide 10, klik 2. C: denkt dat alleen het bericht blijft. D: denkt dat een router alles opnieuw maakt.

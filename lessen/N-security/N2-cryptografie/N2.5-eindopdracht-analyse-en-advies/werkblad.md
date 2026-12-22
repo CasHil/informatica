@@ -95,7 +95,8 @@ Technische maatregelen om uit te kiezen (mag ook een andere uit de lessen over w
 | --- | --- | --- |
 | versleutelen (gedeelde sleutel, sleutelpaar of hybride) | maakt de inhoud onleesbaar voor een luisteraar | N2.2, twee sleutels |
 | handtekening en certificaat | laat zien van wie iets komt en dat het niet is veranderd | N2.3, bewijzen wie je bent |
-| passkey of tweede stap | de server bewaart geen wachtwoord dat je kunt hergebruiken | N2.3, E2.3 wachtwoorden |
+| passkey | de server bewaart geen wachtwoord; er is niets om te hergebruiken | N2.3, bewijzen wie je bent |
+| tweede stap | met alleen een gelekt wachtwoord kom je nog niet binnen | E2.3 wachtwoorden |
 | uitdaging en antwoord | een afgeluisterd antwoord werkt niet een tweede keer | N2.3, bewijzen wie je bent |
 | hash met zout | gelekte wachtwoordlijsten zijn minder bruikbaar | E2.3 wachtwoorden |
 | updates | bekende fouten worden gedicht | E2.3 wachtwoorden |

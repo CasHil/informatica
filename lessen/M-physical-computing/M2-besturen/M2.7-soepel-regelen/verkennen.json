@@ -29,7 +29,7 @@
       },
       {
         "vraag": "Kies tien keer **50%**. Hoe groot is de afwijking aan het eind?",
-        "antwoord": "Ongeveer 1,8: de kamer komt in 30 minuten op bijna 20 graden. Je geeft steeds hetzelfde vermogen, ook als je al dichtbij bent. Een regel met 'meer afwijking, meer vermogen' werkt beter."
+        "antwoord": "Ongeveer 0,3: de kamer is dan 19,7 graden. De score, de gemiddelde afwijking in de laatste 15 minuten, is ongeveer 1,8, omdat de kamer eerst nog flink te koud was. Je geeft steeds hetzelfde vermogen, ook als je al dichtbij bent. Een regel met 'meer afwijking, meer vermogen' werkt beter."
       },
       {
         "vraag": "Wat deed jij met het vermogen toen je dicht bij 20 kwam?",
