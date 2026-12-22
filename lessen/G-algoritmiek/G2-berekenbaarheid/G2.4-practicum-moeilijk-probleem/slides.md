@@ -235,7 +235,7 @@ Stap 1 kost zes minuten, stap 2 vier, stap 3 zes, stap 4 vier. Wie op 0:35 nog b
 <!--
 PRACTICUM (0:25 tot 0:45). Ik zet de klok op 20 minuten en klik op start.
 Mijlpaal 1: de voorspelling klopt (stap 1 en 2). Een tweetal in de buurt tekent af en controleert: heeft het tweetal de tijd van de volgende n voorspeld, daarna gemeten, en is het verschil kleiner dan een factor twee?
-Mijlpaal 2: de kwaliteit is gemeten (stap 3). Ik teken af, met één regelvraag aan elke leerling: "Wat betekent 0 procent op deze kaart?" of "Waarom meet je op drie kaarten?"
+Mijlpaal 2: de kwaliteit is gemeten (stap 3). Ik teken af, met één regelvraag aan elke leerling: "Wat betekent het percentage bij deze kaart of set?" of "Waarom meet je op drie kaarten?"
 Mijlpaal 3: de meetkaart is af (stap 4). Het buurtweetal tekent af. De meetkaart neem je mee naar de volgende les: het is je bewijs in de eindopdracht.
 Tijdbewaking: 0:30 "Je hebt je eerste tabel. Heb je voorspeld voordat je gemeten hebt?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is: schrijf op wat je niet weet."
 Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij een controle fout had, werkt de eerste minuten met mij aan stap 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan deze factor?". Haalbaar in 20 minuten: stap 1 tot en met 4. Havo mag stap 2c thuis afmaken; de vwo-delen (de grens van een dag, 2d tot en met 2f, en het aantal stappen, 3e en 3f) zijn huiswerk.

@@ -56,7 +56,7 @@ const zin = computed(() => {
     case 3: return `Uitlening ${u0[0]} heeft lid_id ${u0[1]}. De lijn gaat naar het lid met nummer ${u0[1]} in leden: ${lid0[1]}. Zo weet je wie ${u0[2]} leende, zonder de naam nog eens op te slaan.`
     case 4: {
       const naam = (i: number) => leden[lidIndex(uitleningen[i][1])][1]
-      return `Elke uitlening wijst naar een lid dat bestaat. Uitlening ${uitleningen[0][0]} en ${uitleningen[2][0]} wijzen allebei naar ${naam(0)}: meerdere uitleningen mogen naar hetzelfde lid wijzen, want ${naam(0)} mag meer boeken lenen. Uitlening ${uitleningen[1][0]} wijst naar ${naam(1)}.`
+      return `Uitlening 1, 2 en 3 wijzen naar een lid dat bestaat. Uitlening ${uitleningen[0][0]} en ${uitleningen[2][0]} wijzen allebei naar ${naam(0)}: meerdere uitleningen mogen naar hetzelfde lid wijzen, want ${naam(0)} mag meer boeken lenen. Uitlening ${uitleningen[1][0]} wijst naar ${naam(1)}.`
     }
     default: {
       const kapotte = uitleningen.find(u => lidIndex(u[1]) < 0)!

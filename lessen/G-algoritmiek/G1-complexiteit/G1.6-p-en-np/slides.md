@@ -111,7 +111,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een leerling zegt hem na in eigen woorden.
-Het krijgt straks een naam: dit patroon heet NP.
+Het krijgt straks een naam: alle problemen waarbij je een voorstel snel controleert, heten NP, ook als je ze zelf snel kunt oplossen.
 -->
 
 ---
@@ -220,7 +220,7 @@ clicks: 4
 <Voorspel :breed="430" :rijen="[
   { code: 'Sorteren', uit: 'P', bij: 'snel te vinden' },
   { code: 'Rondreis onder 900 km?', uit: 'NP', bij: 'lengte optellen is snel' },
-  { code: 'Rugzak: 500 punten?', uit: 'NP', bij: 'punten optellen is snel' },
+  { code: 'Rugzak: 500 punten, max 10 kg?', uit: 'NP', bij: 'punten en gewicht optellen is snel' },
   { code: 'Kortste rondreis?', uit: '?', bij: 'controleren: alle rondreizen vergelijken' },
 ]" />
 
@@ -229,7 +229,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Per rij schrijft ied
 De klas let op wat het voorstel is en of ik het snel kan controleren; een leerling verklaart waarom de uitkomst klopt.
 Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
-Rij 3 is de vraag "is er een rugzak met minstens 500 punten?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Ik wijs erop dat de kortste route van A naar B (B1.9) iets anders is en gewoon in P zit.
+Rij 3 is de vraag "is er een rugzak met minstens 500 punten en hoogstens 10 kilo?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Ik wijs erop dat de kortste route van A naar B (B1.9) iets anders is en gewoon in P zit.
 Wie bij rij 4 NP kiest, ziet niet dat de vorm van de vraag telt. Dan ga ik terug naar slide 11.
 Heeft minder dan 80% het goed, dan vullen we samen de tweede regel van werkblad opdracht 1 in.
 -->

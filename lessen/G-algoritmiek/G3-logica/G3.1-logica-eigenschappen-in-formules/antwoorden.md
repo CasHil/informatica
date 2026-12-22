@@ -21,7 +21,7 @@ Veelgemaakte fouten: bij c is d → r fout (dat zegt dat de lift altijd rijdt al
 | O | W | O | W | W |
 | O | O | O | W | W |
 
-**b.** ¬p ∨ q en p → q zijn in alle rijen gelijk. (p ∧ ¬q is juist het omgekeerde van p → q.)
+**b.** ¬p ∨ q en p → q zijn in alle rijen gelijk. (p ∧ ¬q is juist de ontkenning van p → q.)
 
 **c.**
 

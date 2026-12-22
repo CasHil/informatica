@@ -75,9 +75,9 @@ Gebruik de afstanden van opdracht 0.
 
 Hulp: 18! = 6 402 373 705 728 000, 19! = 121 645 100 408 832 000, 20! = 2 432 902 008 176 640 000 en 21! ≈ 5,11 · 10¹⁹.
 
-**a.** Een computer die 1000 keer sneller is, bekijkt 8,64 · 10¹⁶ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar? Hoeveel steden is dat meer dan in opdracht 2b?
+**a.** Een computer die 1000 keer sneller is, bekijkt 8,64 · 10¹⁶ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar? Hoeveel steden is dat meer dan in opdracht 2b? (Maak 2b eerst.)
 
-**b.** In de vorige lessen zag je dat een computer die 1000 keer sneller is, bij 2ⁿ er maar 10 bij n bij geeft. Hier zijn het er minder. Leg uit waarom. Vergelijk hoeveel keer zoveel werk één stad erbij kost (bij 20 steden) met één n erbij bij 2ⁿ.
+**b.** In de vorige lessen zag je dat een computer die 1000 keer sneller is, bij 2ⁿ er maar 10 bij n bij geeft. Hier zijn het er minder. Leg uit waarom. Vergelijk hoeveel keer zoveel werk de stap van 19 naar 20 steden kost met één n erbij bij 2ⁿ.
 
 **c.** Een computer is een miljoen keer sneller: 8,64 · 10¹⁹ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar?
 

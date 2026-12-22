@@ -51,7 +51,7 @@
       },
       {
         "term": "Object",
-        "uitleg": "Het ding aan het eind van het feit. In Sam woont in Utrecht is Utrecht het object."
+        "uitleg": "Wat aan het eind van het feit staat: een ding of een waarde (een tekst of getal). In Sam woont in Utrecht is Utrecht het object."
       }
     ],
     "intro": "Elk feit bestaat uit drie delen: een onderwerp, een predicaat (het verband) en een object; zo'n feit heet een triple. In de tekening is elk feit een pijl van onderwerp naar object, met het predicaat op de pijl. Klik op **Volgende** voor het volgende feit.",

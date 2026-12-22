@@ -406,7 +406,7 @@ Nachtvlucht      3
 (3 rijen)
 ```
 
-Vraag 3: Welk boek ging naar welke ruiler, en wanneer?
+Vraag 3: Welk boek is door welke ruiler gebracht of meegenomen, en wanneer?
 
 ```sql
 SELECT boeken.titel, ruilers.naam, ruilen.datum

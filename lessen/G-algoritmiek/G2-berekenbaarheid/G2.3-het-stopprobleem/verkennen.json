@@ -24,7 +24,7 @@
       },
       {
         "vraag": "Klik naar 97 en 871. Kost een groter getal altijd meer stappen?",
-        "antwoord": "Nee, niet naar verhouding. 97 kost 118 stappen, maar 7 meer dan 27. 871 kost er 178. Er is geen eenvoudige formule."
+        "antwoord": "Nee. Bij de getallen hier lijkt het zo, maar 9 kost 19 stappen en het grotere getal 10 maar 6. Er is geen eenvoudige regel."
       },
       {
         "vraag": "Stopt dit programma voor elk startgetal?",

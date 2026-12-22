@@ -49,11 +49,11 @@
     "begrippen": [
       {
         "term": "Sleutel",
-        "uitleg": "Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt."
+        "uitleg": "Een kolom met een waarde die voor elke rij anders is (vaak een nummer), zodat je elke rij precies één keer terugvindt."
       },
       {
         "term": "Verwijzing",
-        "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan."
+        "uitleg": "Een kolom met de sleutel van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan."
       }
     ],
     "intro": "Je ziet weer de uitleenlijst van de schoolbieb. Klik op **Volgende**: eerst zie je welke kolommen bij elkaar horen, dan de losse tabellen, en dan hoe de tabellen naar elkaar verwijzen.",

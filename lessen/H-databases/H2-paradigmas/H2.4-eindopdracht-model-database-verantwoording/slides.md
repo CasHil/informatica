@@ -56,10 +56,10 @@ clicks: 4
 
 <script setup lang="ts">
 const delen = [
-  { soort: 'Eis', tekst: 'Het café legt van elke reparatie dezelfde zes gegevens vast en telt per vrijwilliger en per ruimte.' },
-  { soort: 'Voordeel', tekst: 'Dat past op vaste kolommen en JOINs, en de database dwingt zelf af dat een reparatie bij een bestaande vrijwilliger hoort.' },
-  { soort: 'Prijs', tekst: "Het kost flexibiliteit: wil het café later foto's of vrije opmerkingen per reparatie, dan passen die slecht in vaste kolommen." },
-  { soort: 'Keuze', tekst: 'Daarom kies ik tabellen, en bewaar ik opmerkingen later als losse documenten naast de tabellen.' },
+  { soort: 'Eis', tekst: 'Het café legt van elke reparatie dezelfde zes gegevens vast en telt per vrijwilliger.' },
+  { soort: 'Voordeel', tekst: 'Dat past op vaste kolommen.' },
+  { soort: 'Prijs', tekst: "Wil het later foto's per reparatie, dan past dat slecht." },
+  { soort: 'Keuze', tekst: "Daarom tabellen, en foto's naast de tabellen." },
 ]
 </script>
 
@@ -218,7 +218,7 @@ clicks: 1
 <Keuze :opties="['Niveau 0', 'Niveau 1', 'Niveau 2', 'Niveau 3']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:20 tot 0:21). Doel 3. Onderdeel "Afweging tussen paradigma's": 0 geen afweging; 1 noemt een voordeel zonder de situatie; 2 eis uit de situatie, voordeel én prijs; 3 ook een keuze met wat er verandert als de situatie groeit. De tekst staat in het werkblad (rubric).
+CONTROLE 3 (0:20 tot 0:21). Doel 3. Onderdeel "Afweging tussen paradigma's": 0 geen afweging; 1 noemt een voordeel zonder de situatie; 2 eis uit de situatie, voordeel én prijs, en een keuze; 3 ook wanneer je anders zou kiezen (als de situatie groeit of verandert). De tekst staat in het werkblad (rubric).
 De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed is B: één voordeel ("makkelijk"), geen eis uit de situatie, geen prijs. Wie A kiest, ziet over het hoofd dat er wel iets staat. Wie C kiest, zoekt de eis en de prijs niet. Wie D kiest, rekent de keuze mee.
 Een leerling zegt wat er nodig is voor niveau 2. Het antwoord: de eis en de prijs.
@@ -249,7 +249,7 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 ---
 
-# Stap 1: kies een situatie, teken het model
+# Stap 1 en 2: kies een situatie, teken het model
 
 <Mijlpalen :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
@@ -269,7 +269,7 @@ Wie afgetekend is, begint met stap 3 (het model omzetten in tabellen op papier, 
 
 ---
 
-# Stap 2: begin met de database
+# Stap 3 en 4: begin met de database
 
 <Mijlpalen :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 

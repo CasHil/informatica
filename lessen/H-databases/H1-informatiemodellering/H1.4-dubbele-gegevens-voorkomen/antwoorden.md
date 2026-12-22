@@ -123,7 +123,7 @@ Wie `deelnemer` en `activiteit` samen als sleutel kiest, heeft het ook goed: dat
 
 **d.** Goed. Elke kolom hoort bij de reis: de bestemming van de reis, de datum van de reis. Dat Rome vaker voorkomt, is geen probleem zolang er geen gegevens over Rome bij staan. Met een kolom `land` wordt het wel een probleem (slide 13).
 
-**e.** Fout. `trainingsdag` hoort bij het team (de trainingsdag van het team), maar staat bij elk lid: alle leden van Dames 1 hebben dinsdag. Maak `leden(lid_id, naam, team_id)` en `teams(team_id, naam, trainingsdag)`, zoals in H1.3. In `leden` hoort het nummer van het team, niet de naam: een naam is geen goede sleutel (H1.2).
+**e.** Fout. `trainingsdag` hoort bij het team (de trainingsdag van het team), maar staat bij elk lid: alle leden van Dames 1 hebben dinsdag. Maak `leden(lid_id, naam, team_id)` en `teams(team_id, naam, trainingsdag)`, zoals in H1.3. In het echt kies je een nummer als sleutel (H1.2). Hier komt elke naam één keer voor, dus `leden(lid_id, naam, team)` met `teams(team, trainingsdag)` is ook goed.
 
 ## Opdracht 6 (vwo)
 

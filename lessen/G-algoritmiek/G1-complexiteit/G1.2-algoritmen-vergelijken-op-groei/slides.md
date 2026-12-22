@@ -303,7 +303,7 @@ layout: default
 
 # Wat neem je mee uit deze les?
 
-1. Zet op volgorde: n², 2ⁿ, n · log₂ n, n, log₂ n
+1. Zet van langzaam naar snel groeiend: n², 2ⁿ, n · log₂ n, n, log₂ n
 2. Een n²-algoritme, 10 seconden, 10⁹ stappen per seconde. Grootste n?
 3. P: 50 · n², Q: 2000 · n. Wie wint bij n = 1000?
 

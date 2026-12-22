@@ -19,7 +19,7 @@
 - **Probleem en algoritme.** Een probleem is een vraag met een gewenst antwoord, een algoritme een manier om het op te lossen. Eén probleem kan snelle en trage algoritmen hebben.
 - **n:** de omvang van de invoer (spelers, getallen, steden).
 - **Complexiteit:** hoe het aantal stappen in het ergste geval groeit als n groter wordt.
-- **Polynomiaal:** nᵏ voor een vaste k, of een som daarvan. Verdubbelen van n geeft een vaste factor (× 2ᵏ).
+- **Polynomiaal:** nᵏ voor een vaste k, of een som daarvan. Bij alleen nᵏ geeft verdubbelen van n precies × 2ᵏ; bij een som komt de factor bij grote n steeds dichter bij 2ᵏ, met k de hoogste macht.
 - **Exponentieel:** een vast getal tot de macht n, zoals 2ⁿ. Eén n erbij geeft een vaste factor.
 - **Haalbaar:** klaar binnen een dag op een computer die 10⁹ stappen per seconde doet.
 
@@ -180,5 +180,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, "heel snel" of "heel groot" �
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
-- [`teams.py`](teams.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait in een paar seconden in elke Python 3-omgeving, zonder foutmelding. Bij n = 25 of hoger loopt het geheugen vol.
+- [`teams.py`](teams.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait in een paar seconden in elke Python 3-omgeving, zonder foutmelding. Rond n = 30 loopt het geheugen vol.
 - 10⁹ stappen per seconde is een rekenafspraak; een gewone computer doet er ongeveer 10⁸ tot 10⁹. De leeftijd van het heelal (13,8 miljard jaar) komt van Planck Collaboration, Planck 2018 results VI, A&A 641, A6 (2020), arXiv:1807.06209, geraadpleegd 8 december 2026.
