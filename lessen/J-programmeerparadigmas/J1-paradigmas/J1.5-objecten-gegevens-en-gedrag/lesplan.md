@@ -69,7 +69,7 @@ Valt de ophaalvraag tegen, zet dan drie voorbeelden op het bord en laat de klas 
 
 **Slide 3, 4 minuten.** Drie leerlingen staan voor de klas met een kaart: Sam saldo 100, Noor 20, Daan 0. Jij bent het programma. Ronde 1: pak de kaart van Noor, kras haar saldo door en schrijf -30. Vraag: "Wat kan er misgaan als iedereen op elke kaart mag schrijven?"
 
-Ronde 2: je mag alleen iets tegen de eigenaar roepen. "Noor, stort 30." Noor schrijft 50. "Noor, neem 80 op." Noor weigert. "Noor, neem 15 op." Noor schrijft 35. Tweetallen vullen werkblad Ontdekken a en b in.
+Streep -30 door en zet het saldo van Noor weer op 20. Ronde 2: je mag alleen iets tegen de eigenaar roepen. "Noor, stort 30." Noor schrijft 50. "Noor, neem 80 op." Noor weigert. "Noor, neem 15 op." Noor schrijft 35. Tweetallen vullen werkblad Ontdekken a en b in.
 
 **Slide 4, 3 minuten.** Hetzelfde in beeld. Laat bij elke klik voorspellen wat de kaart doet. Klik 2 is de weigering; bij klik 4 mag je precies je saldo opnemen.
 

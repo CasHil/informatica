@@ -197,7 +197,7 @@ clicks: 5
 
 <div v-click>
 
-**Nadeel:** meer regels. **Alternatief:** een lijst van dictionaries.
+**Nadeel:** meer regels. **Alternatief:** imperatief, met een lijst van dictionaries.
 
 </div>
 
@@ -212,7 +212,7 @@ VOORDOEN (0:22 tot 0:28). Bij elke klik hoort één regel. Ik denk hardop; dit i
 Klik 1: "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwezigheid bij."
 Klik 2: "Dan de drie vragen. Blijven er dingen bestaan die veranderen? Ja: elk lid heeft een aanwezigheid die groeit. Gaan gegevens door een reeks bewerkingen? Nee, niet vooral. Vaste volgorde van stappen? Nee. Eén keer ja."
 Klik 3: "Dus objectgeoriënteerd, en ik zeg erbij waarom: elk lid heeft een toestand."
-Klik 4: "Wat kost het? Meer regels vooraf. En wat is het alternatief? Een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid staan dan verspreid. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1."
+Klik 4: "Wat kost het? Meer regels vooraf. En wat is het alternatief? Imperatief, met een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid staan dan verspreid. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1."
 Klik 5: "Dan de uren. Ik heb drie uur. Eerste uur de kern met tests. Tweede uur de tweede versie. Derde uur de verantwoording en de controle. Ik zet erbij wanneer ik de kern aan jou laat zien: dat is mijlpaal 2."
 Ik geef geen volledige oplossing van het sportclub-probleem.
 -->
@@ -241,9 +241,10 @@ Kies je probleem. Schrijf op:
 
 1. Ja of nee bij elke vraag
 2. Je paradigma en één reden
+3. Daarna: nadeel, alternatief, tweede versie en uren
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 3. Ik doe de eerste (het probleem uit het menu kiezen), we doen de tweede (de drie vragen, klassikaal bij het gekozen probleem van één leerling), jij doet de rest alleen. Bij het wij doen help ik met een vraag, niet met het antwoord: "Wat weet je nu al?"
+BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 6; controle 4 gaat over regels 1 tot en met 3. Ik doe de eerste (het probleem uit het menu kiezen), we doen de tweede (de drie vragen, klassikaal bij het gekozen probleem van één leerling), jij doet de rest alleen. Bij het wij doen help ik met een vraag, niet met het antwoord: "Wat weet je nu al?"
 CONTROLE 4: iedereen schrijft op het wisbordje de letter van het probleem, drie keer ja of nee, en het paradigma. Op mijn teken omhoog. Doel 1. 80% is genoeg; wie een ander paradigma kiest dan ik zou kiezen, zit niet per se fout. Dan vraag ik naar de reden.
 Noteert een leerling bij A "functioneel" zonder reden, dan vraag ik: "Welke van de drie vragen was ja?"
 Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met reden, nadeel, alternatief, uren) en zet een paraaf. Wie J2.2 mijlpaal 3 niet haalde, komt voordat ik de paraaf zet eerst bij mij zitten: ik kijk wat hij heeft omgezet.

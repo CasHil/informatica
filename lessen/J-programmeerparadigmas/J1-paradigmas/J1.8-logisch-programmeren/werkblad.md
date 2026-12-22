@@ -60,7 +60,7 @@ De motor is het Python-programma dat vragen beantwoordt. Je docent geeft je het 
 
 **b.** Zet het feit `["ouder", "daan", "lars"]` onder de andere feiten. Schrijf een vraag met drie doelen die de achterkleinkinderen van Sam vindt.
 
-**c.** Schrijf een functie `kleinkinderen_van(naam)` die een lijst met alleen de namen teruggeeft. Gebruik `vraag`. Test hem met `"sam"` en met `"noor"`.
+**c.** Haal eerst het feit van 3b weer weg. Schrijf een functie `kleinkinderen_van(naam)` die een lijst met alleen de namen teruggeeft. Gebruik `vraag`. Test hem met `"sam"` en met `"noor"`.
 
 ## Opdracht 4: hoe `past` werkt (verdieping)
 
@@ -73,7 +73,7 @@ De motor is het Python-programma dat vragen beantwoordt. Je docent geeft je het 
 3. `past(["ouder", "X", "X"], ["ouder", "sam", "noor"], {})`
 4. `past(["ouder", "Y", "Z"], ["ouder", "noor", "daan"], {"Y": "noor"})`
 
-**b.** Broers en zussen hebben dezelfde ouder. Haal het feit van 3b weer weg en draai de vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"]]`. Hoeveel antwoorden krijg je, en wat is daar mis mee?
+**b.** Broers en zussen hebben dezelfde ouder. Controleer dat het feit van 3b weg is en draai de vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"]]`. Hoeveel antwoorden krijg je, en wat is daar mis mee?
 
 **c.** Pas `zoek` aan: een doel `["ongelijk", "X", "Y"]` gaat alleen door als X en Y een verschillende waarde hebben. Zet daarvoor in `zoek`, onder het basisgeval, een `if`.
 

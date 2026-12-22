@@ -159,7 +159,7 @@ clicks: 4
 
 <div v-click>
 
-**Het helpt bij** wijzigen: een dvd erbij is één klasse erbij.
+**Het helpt bij** wijzigen (een dvd is één klasse erbij) en begrijpen (de regels staan bij het boek).
 
 </div>
 
@@ -173,7 +173,7 @@ clicks: 4
 VOORDOEN (0:17 tot 0:24). Bij elke klik hoort één zin. Ik denk hardop; de zinnen staan op het werkblad als keuzekaart.
 Klik 1: "Eerst het probleem in één zin. Wat moet het programma doen? Leden lenen boeken en brengen ze terug. Welke dingen blijven bestaan? Boeken en leden. Verandert er iets aan? Ja: een boek is uitgeleend of in de kast. Dat is vraag 1 uit de drie vragen: ja."
 Klik 2: "Dus ik kies objectgeoriënteerd. Ik zeg erbij waarom: omdat elk boek een status heeft die verandert. Een keuze zonder 'omdat' is een gok."
-Klik 3: "Wat levert het op? Ik kies een criterium: wijzigbaar. Komt er een dvd bij? Dan maak ik één klasse erbij en laat de rest staan. Dat is het voordeel dat bij dit probleem hoort."
+Klik 3: "Wat levert het op? Ik kies twee criteria. Wijzigbaar: komt er een dvd bij, dan maak ik één klasse erbij en laat de rest staan. Begrijpelijk: de uitleenregels staan bij het boek."
 Klik 4: "En wat kost het? Meer regels vooraf: een klasse Boek, een klasse Lid. Voor drie boeken is een lijst met dictionaries (D1.17) genoeg en veel korter. Ik zeg dat, want een keuze waar niets tegenover staat, is geen afweging. En ik noem het alternatief: imperatief met een lijst van dictionaries kan ook, maar de uitleenregels staan dan verspreid in de lussen."
 Vwo: de vraag van J1.7 opdracht 4c is dit voorbeeld: veertig soorten producten, elk met een eigen regel. Dezelfde afweging.
 -->
@@ -259,13 +259,13 @@ Heeft minder dan 80% het goed, dan doe ik slide 12 nog eens met één voorbeeld 
 Werkblad opdracht 2. Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag.
 
 1. Welk paradigma, en waarom?
-2. Welk criterium helpt?
+2. Welke twee criteria helpen?
 3. Wat kost het?
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36). Werkblad opdracht 2. Ik doe de eerste zin (probleem in één zin: gegevens door een reeks bewerkingen, geen toestand). We doen de tweede in tweetallen (criterium). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet de derde alleen.
-CONTROLE 4: iedereen schrijft op het wisbordje het paradigma, het criterium en één nadeel; op mijn teken omhoog. Ik tel hoeveel leerlingen een nadeel noemen. 80% is genoeg.
-Goed: functioneel (de gegevens gaan door filter en map en een gemiddelde). Criterium: testbaar of begrijpelijk. Nadeel: bijvoorbeeld alleen geschikt als er geen toestand is, of voor wie map en filter niet kent.
+BEGELEIDE INOEFENING (0:31 tot 0:36). Werkblad opdracht 2. Ik doe de eerste zin (probleem in één zin: gegevens door een reeks bewerkingen, geen toestand). We doen de tweede in tweetallen (twee criteria). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet de derde alleen.
+CONTROLE 4: iedereen schrijft op het wisbordje het paradigma, twee criteria en één nadeel; op mijn teken omhoog. Ik tel hoeveel leerlingen een nadeel noemen. 80% is genoeg.
+Goed: functioneel (de gegevens gaan door filter en map en een gemiddelde). Criteria: testbaar en begrijpelijk. Nadeel: bijvoorbeeld alleen geschikt als er geen toestand is, of voor wie map en filter niet kent.
 Ook goed als iemand imperatief kiest met een goede reden, bijvoorbeeld begrijpelijk voor wie de lus kent.
 -->
 
@@ -305,7 +305,7 @@ Ik loop eerst langs wie bij een controle twijfelde.
 
 <!--
 AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.
-Vraag 1 (doel 1): objectgeoriënteerd, want elke rekening heeft een saldo dat verandert. Ook goed: imperatief met een duidelijke reden. Vraag 2 (doel 2): twee criteria van de drie, en een echt nadeel (meer regels vooraf, of je test één klasse tegelijk). Vraag 3 (doel 3): "Dat is een zwak argument. Waar zit de snelheid? Dat hangt vooral van het algoritme af."
+Vraag 1 (doel 1): objectgeoriënteerd, want elke rekening heeft een saldo dat verandert. Ook goed: imperatief met een duidelijke reden. Vraag 2 (doel 2): twee criteria van de drie, en een echt nadeel (meer regels vooraf, of weinig voordeel bij zestig rekeningen zonder nieuwe soorten). Vraag 3 (doel 3): "Dat is een zwak argument. Waar zit de snelheid? Dat hangt vooral van het algoritme af."
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik J2.2 met de keuzekaart van de bibliotheek en vraag ik de klas het nadeel aan te wijzen.
 Vooruitblik: volgende les bouw je zelf een programma in een nieuw paradigma, met de uitvoer als vangnet.
 -->

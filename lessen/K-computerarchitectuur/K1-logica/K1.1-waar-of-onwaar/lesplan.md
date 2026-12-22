@@ -111,7 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Je schrijft alleen de stand op waarbij de lamp brandt. Is dat een waarheidstabel? | Nee | 1 | Wijs op slide 7 alle vier de rijen aan: elke stand hoort erbij |
 | 2 | 10 | A OR B bij A = 1 en B = 1 | A (1) | 1 | Loop de laatste rij van de OR-tabel samen na |
-| 3 | 11 | Is `A + B` een formule met AND, OR en NOT? | Nee | 2 | Zet `A + B` naast `A AND NOT B`: hier reken je alleen met AND, OR en NOT |
+| 3 | 11 | Is `A AND OR B` een formule? | Nee | 2 | Zet `A AND OR B` naast `A AND NOT B`: tussen AND en OR ontbreekt een waarde, NOT mag wel direct na AND staan |
 | 4 | 13 | NOT A OR B bij A = 0 en B = 1 | D (1) | 2 | Nog een voorbeeld: `NOT A AND B` bij A = 1, B = 0 |
 | 5 | 14 | Is de laatste kolom van een tabel een tussenkolom? | Nee | 3 | Wijs `NOT B` en de laatste kolom aan: een tussenkolom is één tussenstap |
 | 6 | 15 | Laatste kolom van NOT A OR B | C (1 1 0 1) | 3 | Doe samen kolom NOT A, dan de OR |
@@ -179,7 +179,7 @@ Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 �
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Waarheidstabel | waarheidstabel | Een tabel met alle standen van de invoer en de uitkomst | De tabel van doos 1 | Alleen de stand waarbij de lamp brandt |
-| Formule | formule | Een uitdrukking met AND, OR en NOT die 1 of 0 geeft | `A AND NOT B` | `A + B` |
+| Formule | formule | Een uitdrukking met AND, OR en NOT die 1 of 0 geeft | `A AND NOT B` | `A AND OR B` |
 | Tussenkolom | tussenkolom | Een kolom met de uitkomst van één stap | `NOT B` bij `A AND NOT B` | De laatste kolom |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |

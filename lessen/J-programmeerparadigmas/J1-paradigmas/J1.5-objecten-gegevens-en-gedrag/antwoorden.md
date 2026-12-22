@@ -154,6 +154,6 @@ Bij het programma van opdracht 2 is de geschiedenis van `noor`: `[('storten', 15
            self.helderheid = self.helderheid - 1
    ```
 
-   Veelgemaakte fouten: `self` weglaten in de parameters of bij `helderheid` (dan een `UnboundLocalError` of `NameError`), en de controle `if` vergeten (dan wordt de helderheid negatief).
+   Veelgemaakte fouten: `self` weglaten in de parameters (dan een `TypeError`), `self.` weglaten bij `helderheid` (meestal een `UnboundLocalError` of `NameError`; ontbreekt het alleen links van de `=`, dan verandert de lamp niet), en de controle `if` vergeten (dan wordt de helderheid negatief).
 3. (R) Bijvoorbeeld: gegevens en gedrag zitten samen in één object; je gebruikt het object via zijn methoden; het object beheert zijn eigen gegevens. Veelgemaakte antwoorden: "het gebruikt klassen" of "het is sneller", zonder de twee kenmerken.
 4. Vrije vraag, geen label.

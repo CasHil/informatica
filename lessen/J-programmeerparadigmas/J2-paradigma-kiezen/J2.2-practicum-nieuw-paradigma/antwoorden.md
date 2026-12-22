@@ -153,7 +153,7 @@ Voorbeeld (objectgeoriënteerd):
 | --- | --- |
 | **Wat bleef gelijk en wat veranderde?** | De uitvoer is gelijk. De cijfers zijn nu van het object `Leerling`, en `namen_voldoende` loopt over objecten |
 | **Waar zit het paradigma?** | `self.cijfers` in `gemiddelde`: de gegevens horen bij het object |
-| **Criterium 1** | Begrijpelijk: gelijk. `leerling.is_voldoende()` leest als een zin, maar je moet `self` begrijpen. Testbaar: beter, want je maakt één `Leerling` en test `is_voldoende()` los |
+| **Criterium 1** | Begrijpelijk: gelijk. `leerling.is_voldoende()` leest als een zin, maar je moet `self` begrijpen. Testbaar: gelijk, want ook de oude `is_voldoende` kon je los testen, met één dictionary; nu maak je daarvoor één `Leerling` |
 | **Een nadeel** | Meer regels voor hetzelfde resultaat: de klassen komen erbij. Voor vier leerlingen is de oude versie korter |
 
 Een vergelijking is goed als ze een criterium noemt met een reden, een nadeel noemt dat echt een nadeel is, en niet zegt dat de nieuwe versie "gewoon beter" is. Dat laatste is een zwak argument uit J2.1. "Sneller" zonder meting: zwak.

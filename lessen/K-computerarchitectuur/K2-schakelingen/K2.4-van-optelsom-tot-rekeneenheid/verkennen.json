@@ -154,7 +154,7 @@
       },
       {
         "vraag": "Waarom werkt omdraaien plus 1? Probeer het met vier bits: B omgedraaid is 15 - B.",
-        "antwoord": "A + (15 - B) + 1 = A - B + 16. Het getal 16 is de vijfde bit en die valt weg. Wat overblijft is A - B."
+        "antwoord": "A + (15 - B) + 1 = A - B + 16. Is A minstens B, dan is de 16 de vijfde bit: die valt weg en je houdt A - B over. Is A kleiner dan B, dan is er geen vijfde bit. De vier bits zijn dan die van het negatieve getal A - B: 4 min 6 geeft 1110, dat is -2."
       }
     ],
     "kern": "Aftrekken is optellen met een omgedraaide B en een extra 1. Zo kan één schakeling optellen én aftrekken.",
@@ -169,7 +169,7 @@
       },
       {
         "term": "Overloop",
-        "uitleg": "De overdracht links uit de laatste kolom. Bij optellen is de uitkomst dan fout. Bij aftrekken laat je hem gewoon vallen."
+        "uitleg": "Een uitkomst die niet in vier bits past. Bij optellen van gewone getallen zie je dat aan de overdracht uit de laatste kolom. Bij aftrekken betekent die overdracht geen overloop: je laat hem gewoon vallen."
       }
     ]
   },

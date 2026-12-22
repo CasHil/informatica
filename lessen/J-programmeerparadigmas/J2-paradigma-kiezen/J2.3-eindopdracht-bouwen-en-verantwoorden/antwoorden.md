@@ -68,7 +68,7 @@ Het model is hetzelfde; het verschil zit in de basiseisen waar onderdeel 3, 5 en
 
 ## Uitgewerkte voorbeelden per probleem
 
-Dit zijn voorbeelden van wat op niveau 2 of 3 mag. Een andere aanpak met een goede reden is ook goed. Per probleem staat welke vragen ja zeggen, een paradigma dat bij mij het meest voor de hand ligt, en een uitgevoerde uitwerking.
+Dit zijn fragmenten die het paradigma laten zien. Ze halen niet allemaal elke kerneis en basiseis, dus zonder aanvulling zijn ze niet altijd niveau 2. Een andere aanpak met een goede reden is ook goed. Per probleem staat welke vragen ja zeggen, een paradigma dat bij mij het meest voor de hand ligt, en een uitgevoerde uitwerking.
 
 ### A. Bibliotheek
 
@@ -197,7 +197,7 @@ def conflicten_per_docent(lessen):
 
 ```
 
-Uitkomst (uitgevoerd): `conflicten(lessen)` geeft `[(0, 1), (3, 4)]`; het rooster is niet zonder conflict; per docent: Boer 1, Visser 1, Smit 1 (een paar telt voor elke docent die erin zit, één keer). Randgeval: een lege lijst lessen geeft geen conflicten. Een leerling die de dag niet vergelijkt, geeft ten onrechte een conflict tussen les 2 en 3 (zelfde lokaal, andere dag of uur): goed testgeval.
+Uitkomst (uitgevoerd): `conflicten(lessen)` geeft `[(0, 1), (3, 4)]`; het rooster is niet zonder conflict; per docent: Boer 1, Visser 1, Smit 1 (een paar telt voor elke docent die erin zit, één keer). Randgeval: een lege lijst lessen geeft geen conflicten. Een leerling die de dag niet vergelijkt, geeft ten onrechte ook conflicten tussen les 0 en 3 en tussen les 0 en 4 (zelfde uur en lokaal, andere dag; geteld vanaf 0): goed testgeval.
 
 ### D. Spelwereld
 
