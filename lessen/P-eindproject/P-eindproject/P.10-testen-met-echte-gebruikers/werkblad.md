@@ -31,7 +31,7 @@ Aantal momenten dat ik vond: ........ Aantal dat de klas samen vond: ........
 
 ## Opdracht 2: maak van een notitie een probleem
 
-Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). Schrijf alleen op wat in de notitie staat. Voor de ernst gebruik je de drie vragen op de ernstschaal achteraan.
+Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). Verzin geen gebeurtenissen: gebruik de notitie. Wat de gebruiker verwachtte, leid je af uit wat hij of zij deed of zei. Voor de ernst gebruik je de drie vragen op de ernstschaal achteraan.
 
 **a.** Notitie A (samen met je docent): Ria typt 7 bij "Nummer". Er staan twee klussen op de lijst. Het programma stopt met een foutmelding (IndexError: dat nummer staat niet in de lijst).
 

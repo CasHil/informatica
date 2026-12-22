@@ -56,7 +56,7 @@ Geef het formulier na de ronde aan de makers.
 
 **b.** Vul last en werk in, eerst alleen. Vergelijk daarna met je groep. Zijn jullie het niet eens? Vraag: "Kan de gebruiker de hoofdtaak nog doen?"
 
-**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden). Op de slides heette dat: doen en plannen (nu), als er tijd is (later), laten.
+**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden). Op de slides stonden vier vakken. Zo horen ze bij je besluit: doen is nu; plannen is nu als het in één les past, anders later; als er tijd is wordt later of laten; laten is laten.
 
 **d.** (vwo) Schrijf bij elke opmerking van wie hij komt: G (gebruiker), K (klas) of Z (zelf, bijvoorbeeld een bugkaart uit P.6).
 

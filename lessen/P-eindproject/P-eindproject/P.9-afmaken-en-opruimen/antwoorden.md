@@ -88,7 +88,7 @@ Eigen antwoord. Bij opdracht 5 heeft elk punt een besluit; het product herstel j
 
 Af als alle drie kloppen:
 
-1. Alle taken uit P.8 staan op de lijst, met af of open, en met de werkelijke tijd naast de schatting.
+1. Alle taken uit P.8 staan op de lijst, met af of open; in opdracht 1 staat de werkelijke tijd naast de schatting (havo: minstens drie taken, vwo: alle taken).
 2. Wat open is en de hoofdtaak niet blokkeert, heeft een reden en een zin voor de gebruiker.
 3. Nieuwe ideeën staan apart, niet in het plan.
 

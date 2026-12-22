@@ -45,8 +45,8 @@ Zo meteen zie je de map. Schrijf dan een letter op.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). Ik zeg: het is het einde van bouwronde 4. Jullie leveren je map aan Dewi. Wat ziet ze?
-Slide 4 laat de map van de groep van Eva, Tim en Mo zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met G: welk bestand start de voorraadhulp?
-Bordjes omhoog; ik turf. Dan pas naar de volgende slide.
+Slide 4 laat de map van de groep van Eva, Tim en Mo zien. Ik ga naar slide 4 en klik nog niet. Eerst voorspellen: iedereen schrijft een letter, A tot en met H: welk bestand start de voorraadhulp?
+Bordjes omhoog; ik turf. Dan pas klik ik.
 De klas let op: wat weet de maker dat Dewi niet weet? Straks legt een leerling uit waarom niemand het kon raden.
 -->
 

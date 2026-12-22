@@ -144,11 +144,11 @@ Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 4b. Vraag tijdens h
 **Slide 20, 5 minuten.** Een briefje met naam, inleveren bij de deur:
 
 1. Welk recht gebruik je om gegevens te laten wissen? (doel 1)
-2. Wat is een grondslag? Noem er één. (doel 2)
+2. Wat is een grondslag? Noem er één die geen toestemming is. (doel 2)
 3. Noem twee onderdelen van een inzageverzoek. (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les: per vraag goed … %. Let bij vraag 2 op "toestemming" als enige antwoord. Heeft minder dan 80% vraag 2 goed, begin F3.3 dan met een grondslag die geen toestemming is (de webshop die bezorgt).
+Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt. Heeft minder dan 80% vraag 2 goed, begin F3.3 dan met een grondslag die geen toestemming is (de webshop die bezorgt).
 
 **Slide 21.** Vooruitblik: mag de school je gezicht scannen? Dat is F3.3.
 

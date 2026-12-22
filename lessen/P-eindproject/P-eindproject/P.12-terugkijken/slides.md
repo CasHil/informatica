@@ -296,9 +296,9 @@ Wie niet klaar is, maakt af als huiswerk.
 
 # Wat neem je mee uit deze les?
 
-1. Wie verliest, en welke maatregel?
+1. Wie verliest zonder het te gebruiken, en welke maatregel?
 2. Maak van "beter plannen" een moment
-3. Vwo: wat mag je niet zeggen?
+3. Vwo: wat mag je niet zeggen over je test? Havo: welke kant van de ethische vraag zag je eerst niet?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Na de les noteer ik per antwoord het percentage. Er is geen volgende les. Hebben minder dan 80% vraag 2 goed, dan schrijf ik bij het nakijken bij elke algemene zin "Wanneer was dat, en wat deed je toen?". Iedereen werkt alleen, op een briefje met naam, en levert het in bij de deur, samen met de terugblik als die af is.

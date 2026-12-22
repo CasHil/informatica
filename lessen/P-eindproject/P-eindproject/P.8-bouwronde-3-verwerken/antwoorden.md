@@ -8,7 +8,7 @@ Het voorbeeld: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de beheerder va
 
 | Opmerking | Taak | Klaar als | Eigenaar | Schatting |
 | --- | --- | --- | --- | --- |
-| Bij het resultaat zei Dewi: 15 wat? | Toon pakken achter het aantal | De uitvoer toont melk 15 pakken, en alle oude tests geven hetzelfde | Mo | 8 minuten, keer 1,5 is 12 |
+| Bij het resultaat zei Dewi: 15 wat? | Toon pakken achter het aantal | De uitvoer toont melk 15 pakken. De oude tests geven hetzelfde; waar de uitvoer expres verandert, pas je eerst de verwachte uitvoer aan | Mo | 8 minuten, keer 1,5 is 12 |
 | Dewi typte Melk met hoofdletter: onbekend product | Maak de naam kleine letters voor het zoeken | Melk en melk geven allebei hetzelfde resultaat | Tim | 10 minuten, keer 1,5 is 15 |
 
 Een goede taak heeft een werkwoord ("toon", "maak", "vang af"), een klaar-als dat een ander op het scherm of in een test kan zien, en een eigenaar. Fout: "het menu verbeteren" (geen klaar-als), "zorgen dat Dewi tevreden is" (een wens), "alles opnieuw bouwen met een database" (veel te groot).
@@ -29,7 +29,7 @@ Een goede taak heeft een werkwoord ("toon", "maak", "vang af"), een klaar-als da
 
 Reserve: 60 − 51 = 9 minuten. Zonder de factor is het opgeteld 10, 20, 26, 34, 74, 78, 138: dan passen ook de eerste vier, maar met 26 minuten reserve. De groep kiest taak 1 tot en met 4. De zoekfunctie past niet, het menu in kleur geeft weinig last en de bestellijst mailen is veel werk en weinig last (P.7).
 
-Voorspelling bij slide 3: volgens de schatting passen vier taken (34 minuten). Wie 6 of 7 schreef, keek niet naar de streep. Wie 5 schreef, sloeg de zoekfunctie over en nam het menu in kleur erbij (38 minuten). Dat kan, maar dan valt de belangrijkere zoekfunctie weg.
+Voorspelling bij slide 3: volgens de schatting passen vier taken (34 minuten). Wie 6 of 7 schreef, telde de minuten niet op tot 60. Wie 5 schreef, sloeg de zoekfunctie over en nam het menu in kleur erbij (38 minuten). Dat kan, maar dan valt de belangrijkere zoekfunctie weg.
 
 **d.** (vwo) Eigen antwoord. Goed: een volgorde met een reden, zoals "taak A eerst, want taak B gebruikt de functie die A maakt".
 
@@ -52,13 +52,13 @@ Eigen antwoord, in dezelfde vorm als de zin bij opdracht 4.
 Af als alle drie kloppen:
 
 1. Elke taak heeft een werkwoord, een eigenaar en een klaar-als dat je kunt zien, en de schatting is hoogstens 12 minuten.
-2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, en er is reserve (minstens 5 minuten).
+2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, en er is minstens 5 minuten reserve.
 3. Wat afvalt staat op de lijst, met een reden over de gebruiker. "Dat is te moeilijk" is geen reden; "De zoekfunctie helpt Dewi, maar het is een uur werk, en ze zoekt maar in 80 producten" wel.
 
 ## Mijlpaal 8b: een taak klaar
 
 1. Het klaar-als staat op het scherm of in een test.
-2. Eén oude test die je aanwijst, geeft nog hetzelfde.
+2. Eén oude test die je aanwijst en waarvan de uitvoer niet expres is veranderd, geeft nog hetzelfde.
 3. Een regelvraag over de code van de taak. Niveau 0: weet het niet. Niveau 1: leest de regel voor. Niveau 2: legt uit wat de regel doet en waarom hij daar staat. Niveau 3: zegt ook wat er gebeurt als je hem weglaat of verandert.
 
 ## Exit-ticket

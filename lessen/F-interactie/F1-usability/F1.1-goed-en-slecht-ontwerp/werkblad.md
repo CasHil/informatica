@@ -21,7 +21,7 @@ Je zag drie voorbeelden: het formulier, de pictogrammen en de deur.
 > 2. Wat gebeurt er nu?
 > 3. Wat als ik iets fout doe?
 >
-> Komt het probleem vóór je actie? Dan is het vraag 1. Erna, en je ziet niets? Vraag 2. Erna, en je kunt niet terug? Vraag 3.
+> Weet je niet wat je kunt doen? Dan is het vraag 1. Weet je niet wat er gebeurt of gebeurd is? Vraag 2. Kun je iets kiezen wat niet kan, of een vergissing niet herstellen? Vraag 3.
 
 ## Opdracht 2: bij welke vraag hoort de klacht?
 

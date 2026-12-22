@@ -115,7 +115,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 13 | Welke vraag levert een verhaal op? | C (vertel over de laatste keer dat de kassa uitviel) | 1 | Herschrijf A, B en D samen naar "de laatste keer dat …" |
 | 3 | 14 | Schrijf het ene feit op dat het probleem laat zien | Een getal, tijd of naam, zoals "12 minuten in de rij" | 1 | Eén groep leest het verhaal voor, de klas zoekt het feit |
 | 4 | 17 | Een groep kiest een groepslid als gebruiker. Mag dat, ja of nee? | Nee (echt iemand buiten de groep) | 3 | Lees afspraak 1 en 2 op het werkblad samen voor |
-| 5 | 18 | Welke probleemstelling is bruikbaar? | D (Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen) | 3 | Herschrijf zin A samen met de vier delen |
+| 5 | 18 | Welke probleemstelling is bruikbaar? | D (Yara vergeet op drukke zaterdagen telefonische bestellingen, waardoor klanten soms niets krijgen) | 3 | Herschrijf zin A samen met de vier delen |
 
 Wat een fout antwoord betekent:
 

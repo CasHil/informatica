@@ -79,6 +79,8 @@ Je docent kijkt je werkblad na met dit beoordelingsschema.
 
 Totaal: ........ van 12 punten.
 
+<div style="page-break-before: always"></div>
+
 ## Opdracht 5: kies met een beperkt budget (vwo)
 
 De school heeft tijd voor drie verbeteringen aan Pauzehap. Dit zijn de acht problemen die de klas vond.

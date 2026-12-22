@@ -65,7 +65,7 @@ De grens ligt bij 20,00: net eronder geen korting, op de grens wel. Een groep di
 ## Het exit-ticket
 
 1. (T1) **Eén moet-eis en waarom.** Doel 1. Goed: een eis uit hun lijst, en "zonder dit is het probleem niet opgelost" met de naam van het probleem ("zonder dit weet Noor niet wie er komt"). Veelgemaakte foute antwoorden: "omdat het belangrijk is", "omdat de gebruiker het wil".
-2. (T2) **Het criterium met een grenstest.** Doel 2. Goed: een invoer, een uitkomst, een getal net op en net onder de grens. Veelgemaakte foute antwoorden: "het werkt goed", "het is snel".
+2. (T2) **Het criterium met een grenstest.** Doel 2. Goed: een invoer, een uitkomst en een test op de grens (een getal net op en net onder de grens). Heeft de eis geen getal, dan een randgeval, zoals een lege lijst. Veelgemaakte foute antwoorden: "het werkt goed", "het is snel".
 3. (I) **Lost je moet-lijst de probleemstelling op?** Doel 3. Goed: de probleemstelling wordt genoemd en er staat welke eis welk deel oplost, of wat ontbreekt. Veelgemaakt fout antwoord: "ja" zonder reden.
 
 ## Mijlpaal 2 beoordelen

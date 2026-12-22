@@ -208,7 +208,7 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Het geraamte staat erop in vier bestanden.
 - Het takenbord en de planning van elke groep uit P.4.
 - **Zet het delen vooraf klaar**, op een van twee manieren:
-  1. Een lege repository per groep bij een dienst die de school toestaat (school-GitLab, GitHub, een gedeelde map met git). Zet de adressen op het groepsblad. **Nakijken:** het schoolbeleid over accounts van leerlingen.
+  1. Een repository per groep, met één eerste commit erin (bijvoorbeeld een bestand README), want bij een lege repository geeft de eerste `git pull` een foutmelding. Kies een dienst die de school toestaat (school-GitLab, GitHub, een gedeelde map met git). Zet de adressen op het groepsblad. **Nakijken:** het schoolbeleid over accounts van leerlingen.
   2. Noodoplossing zonder dienst: één computer per groep met de repository, de typer wisselt elke 6 minuten, de anderen sturen hun bestanden via de gedeelde map van de school.
 - Zet op elke computer `git config --global pull.rebase false`, anders geeft `git pull` soms een melding over "divergent branches". **Nakijken:** of dat bij jouw git-versie nodig is.
 - **Nakijken:** de knopnamen voor ophalen en delen (GitHub Desktop: Fetch origin of Pull origin, Push origin; VS Code: Sync Changes). Vul ze samen met de klas in bij opdracht 4.

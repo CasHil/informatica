@@ -13,7 +13,7 @@ Voor een interface: het scherm of apparaat waarmee je iets bedient
 
 <!--
 Les F1.2. Vorige les: F1.1 Goed en slecht ontwerp herkennen. Volgende les: F1.3 Een interface beoordelen en verbeteren.
-Klaarleggen: wisbordjes en stiften, werkblad F1.2 (één per leerling, met de vuistregelkaart achterop), briefjes voor het exit-ticket. Geen computers nodig.
+Klaarleggen: wisbordjes en stiften, werkblad F1.2 (één per leerling), de vuistregelkaart op een los blad (uitdelen na slide 4), briefjes voor het exit-ticket. Geen computers nodig.
 -->
 
 ---
@@ -193,7 +193,7 @@ Heeft minder dan 80% het goed, dan vergelijk ik met het formulier: Verzenden zit
 
 <!--
 SAMENVATTING (0:29 tot 0:30). De tien regels, genummerd zoals in de bron. De klas ziet de lijst een halve minuut en zegt hardop de nummers van de regels die ze het lastigst vinden.
-Ik zeg: "Je hoeft ze niet uit je hoofd te kennen. Op de vuistregelkaart achterop je werkblad staan ze met uitleg, en die heb je ook volgende les. Wel moet je bij elk probleem snel de goede kunnen vinden."
+Ik zeg: "Je hoeft ze niet uit je hoofd te kennen. Op de vuistregelkaart staan ze met uitleg, en die heb je ook volgende les. Wel moet je bij elk probleem snel de goede kunnen vinden."
 -->
 
 ---

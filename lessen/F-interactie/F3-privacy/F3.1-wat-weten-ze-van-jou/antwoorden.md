@@ -8,7 +8,7 @@
 | --- | --- |
 | 1 Rooster | "Hij zit op het Lindehof, heeft woensdag eerder vrij." |
 | 2 Plekken erbij | "Hij woont in Oostwijk, sport woensdagavond en is vrijdagavond ver weg." |
-| 3 Aankopen erbij | "Hij sport, heeft waarschijnlijk een blessure (zalf) en gaat naar een concert." |
+| 3 Aankopen erbij | "Hij sport, heeft misschien een blessure (zalf) en gaat naar een concert." |
 
 **c.** (I) De cijfers worden hoger terwijl elke laag op zichzelf weinig onthult: samen zeggen ze meer dan apart. Goed antwoord noemt dat het profiel groeit door combineren, niet door één gevoelig gegeven.
 

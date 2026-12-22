@@ -283,9 +283,9 @@ layout: end
 
 # Kijk anders naar elk scherm
 
-Lever je werkblad in bij de deur
+Klaar? Lever je werkblad in. Nog huiswerk? Neem het mee.
 
 <!--
-AFSLUITING (0:48 tot 0:50). Werkblad inleveren: ook wat niet af is, met op de rand wat je thuis nog doet. Wie niet af is, levert het volgende les in.
+AFSLUITING (0:48 tot 0:50). Wie klaar is, levert het werkblad in. Wie nog huiswerk heeft, neemt het mee en levert het de volgende les in.
 Ik zeg: "Jullie kunnen vanaf nu elk scherm beoordelen: zoek de problemen alleen, geef ze een cijfer en bedenk een verbetering die het probleem zelf wegneemt. Gebruik het bij je eigen project."
 -->

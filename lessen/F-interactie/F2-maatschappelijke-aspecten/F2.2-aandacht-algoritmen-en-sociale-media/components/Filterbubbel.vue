@@ -61,7 +61,7 @@ const tekst = computed(() => {
   const v = nu.value
   const rest = PLAATSEN - v.plaatsen[0] - v.plaatsen[1]
   const klik = `De kijker klikt op ${v.klikken[0]} gamesbericht${v.klikken[0] === 1 ? '' : 'en'} en ${v.klikken[1]} muziekbericht (de omrande berichten).`
-  if (ronde.value === 0) return `Het algoritme kent jou nog niet en toont van elk onderwerp ongeveer evenveel: ${aantalOnderwerpen.value} onderwerpen in ${PLAATSEN} berichten. ${klik} Het algoritme telt elke klik als een punt voor dat onderwerp.`
+  if (ronde.value === 0) return `Het algoritme kent jou nog niet en toont van elk onderwerp ongeveer evenveel: ${aantalOnderwerpen.value} onderwerpen in ${PLAATSEN} berichten. ${klik} Het algoritme telt elke klik als 1,5 punt voor dat onderwerp.`
   const eind = ronde.value === RONDES
     ? ` Verdwenen uit de feed: ${lijstMet(verdwenen.value.map((x) => x.toLowerCase()))}. De kijker koos nooit om minder te zien: elke klik was gewoon een klik, en het algoritme gaf steeds meer van wat werkte.`
     : verdwenen.value.length ? ` Al verdwenen: ${lijstMet(verdwenen.value.map((x) => x.toLowerCase()))}.` : ''
