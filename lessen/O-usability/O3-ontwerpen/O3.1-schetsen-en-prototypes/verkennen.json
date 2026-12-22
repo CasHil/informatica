@@ -40,8 +40,8 @@
   {
     "component": "Ladder",
     "slug": "soorten-prototypes",
-    "titel": "Soorten prototypes",
-    "intro": "Een prototype kan een schets zijn, maar ook een echt gebouwde app; hoe verder je gaat, hoe duurder. Bij elke trede staat welke vraag je ermee beantwoordt en ongeveer wat het kost. Ga met **Volgende** door de vier treden.",
+    "titel": "Van schets tot gebouwd",
+    "intro": "Een ontwerp kun je uitproberen met een schets, een prototype of een echt gebouwde app; hoe verder je gaat, hoe duurder. Bij elke trede staat welke vraag je ermee beantwoordt en ongeveer wat het kost. Ga met **Volgende** door de vier treden.",
     "begrippen": [
       {
         "term": "Prototype",
@@ -49,7 +49,7 @@
       }
     ],
     "onderschriften": [
-      "Er zijn vier soorten prototypes. Straks komt er bij elke stap een bij, van goedkoop naar duur.",
+      "Er zijn vier treden: een schets en drie soorten prototypes. Straks komt er bij elke stap een bij, van goedkoop naar duur.",
       "Een schets op papier: je beantwoordt de vraag Snapt iemand wat dit is? Het kost ongeveer 1 minuut.",
       "Een papieren prototype, met losse schermen die je laat zien en verschuift: Weet iemand wat hij moet tikken en wat daarna komt? Ongeveer 15 minuten.",
       "Klikbaar op een scherm: Hoe lang duurt de taak en hoeveel keer klikt iemand mis? Ongeveer 1 uur. Alleen hiermee kun je tijd meten.",
@@ -57,11 +57,11 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Welk soort prototype kost het minst, en welke vraag beantwoord je ermee?",
+        "vraag": "Welke trede kost het minst, en welke vraag beantwoord je ermee?",
         "antwoord": "De schets op papier: 1 minuut. Je ziet of iemand snapt wat het is."
       },
       {
-        "vraag": "Je wilt weten hoe lang een taak duurt en hoeveel misklikken er zijn. Welk soort heb je minstens nodig?",
+        "vraag": "Je wilt weten hoe lang een taak duurt en hoeveel misklikken er zijn. Welke trede heb je minstens nodig?",
         "antwoord": "Klikbaar op een scherm (ongeveer 1 uur). Met papier kun je geen tijd meten."
       },
       {
@@ -69,7 +69,7 @@
         "antwoord": "Die kost dagen of weken. Veel vragen kun je al met een schets of papier beantwoorden. Alleen voor vragen over echte gegevens en een trage verbinding heb je een echt gebouwde app nodig."
       }
     ],
-    "kern": "Kies het goedkoopste prototype dat antwoord geeft op je vraag. Een duurder prototype heb je pas nodig als een goedkoper de vraag niet kan beantwoorden."
+    "kern": "Kies de goedkoopste trede die antwoord geeft op je vraag. Een duurdere heb je pas nodig als een goedkopere de vraag niet kan beantwoorden."
   },
   {
     "component": "Schermen",

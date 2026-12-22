@@ -37,7 +37,7 @@ const notities = [
   'Alle vijf: zoeken 2 tot 3 s naar Mijn leningen',
 ]
 const problemen = [
-  { l: 'A', naam: 'Reserveerknop zit onder in beeld', wie: [0, 2, 3, 4], ernst: 3 },
+  { l: 'A', naam: 'Reserveerknop staat buiten beeld, onder aan de pagina', wie: [0, 2, 3, 4], ernst: 3 },
   { l: 'B', naam: 'Klok betekent "verlengen" niet', wie: [0, 2, 4], ernst: 3 },
   { l: 'C', naam: 'Reserveren geeft geen teken', wie: [0, 3], ernst: 2 },
   { l: 'D', naam: 'Kleur is lelijk', wie: [1], ernst: 1 },

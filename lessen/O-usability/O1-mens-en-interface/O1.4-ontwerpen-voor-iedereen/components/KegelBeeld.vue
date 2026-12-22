@@ -18,7 +18,7 @@ const lampjes = [
   { naam: 'groen lampje', kleur: '#388E3C', L: 70, M: 90 },
 ]
 const soorten = [
-  { k: 'L', naam: 'lang', tip: 'meeste reactie bij rood licht' },
+  { k: 'L', naam: 'lang', tip: 'van de drie het gevoeligst voor rood licht' },
   { k: 'M', naam: 'middel', tip: 'meeste reactie bij groen licht' },
   { k: 'S', naam: 'kort', tip: 'meeste reactie bij blauw licht' },
 ]

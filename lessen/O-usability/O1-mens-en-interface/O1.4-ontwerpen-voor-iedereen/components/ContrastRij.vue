@@ -52,7 +52,7 @@ const rijenMetUitkomst = computed(() =>
       </div>
     </div>
     <p class="cr-grens" :class="{ 'is-open': stap > rijen.length }">
-      Grens voor gewone tekst: {{ String(grens).replace(".", ",") }} : 1 (WCAG, niveau AA)
+      Grens voor {{ grens === 3 ? 'grote' : 'gewone' }} tekst: {{ String(grens).replace(".", ",") }} : 1 (WCAG, niveau AA)
     </p>
   </div>
 </template>

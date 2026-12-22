@@ -27,7 +27,7 @@ const y = (g: number) => H - 30 - ((g - 10) / 22) * (H - 50)
 const START = 12
 const TEMPO = 4
 const pad20 = `M ${x(0)} ${y(START)} L ${x(2)} ${y(20)} L ${x(5)} ${y(20)}`
-const pad30 = `M ${x(0)} ${y(START)} L ${x(5)} ${y(START + TEMPO * 5)}`
+const pad30 = `M ${x(0)} ${y(START)} L ${x(4.5)} ${y(30)} L ${x(5)} ${y(30)}`
 const verwacht = `M ${x(0)} ${y(START)} L ${x(1)} ${y(20)} L ${x(1.5)} ${y(24)}`
 const eindT = START + TEMPO * 4.5
 </script>

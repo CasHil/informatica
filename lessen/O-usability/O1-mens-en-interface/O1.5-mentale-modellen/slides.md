@@ -283,7 +283,7 @@ Heeft minder dan 80% het goed, dan doe ik nog een voorbeeld op het bord (de knop
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 5. Ik haal het werkblad op.
+Klaar? Opdracht 5. Neem het werkblad mee naar huis.
 
 </div>
 
@@ -291,7 +291,7 @@ Klaar? Opdracht 5. Ik haal het werkblad op.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik. Ik haal het werkblad aan het eind op; wat niet af is, is huiswerk.
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik. Het werkblad gaat mee naar huis: wat niet af is, is huiswerk. Ik haal het de volgende les op.
 Geen computer nodig. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden. Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping (opdracht 4 met thermostaat.py, computer nodig).
 -->
@@ -301,11 +301,11 @@ Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de 
 # Wat neem je mee uit deze les?
 
 1. Wat is een mentaal model? Geef een voorbeeld.
-2. Noor deelt een document met "iedereen met de link". Wat denkt zij, en wat is het ontwerpmodel?
+2. Noor stuurt alleen Ali een document met "iedereen met de link". Ook iemand anders leest het. Wat dacht zij, en wat is het ontwerpmodel?
 3. Wat laat de interface zien om dat te verbeteren?
 
 <!--
-EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Ze schrijven eerst 4 minuten en leveren dan het werkblad in.
+EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Ze schrijven eerst 4 minuten. Het werkblad nemen ze mee naar huis.
 Antwoord 1: het plaatje in je hoofd van hoe iets werkt, waarmee je voorspelt; voorbeeld de thermostaat als kraan. Doel 1.
 Antwoord 2: Noor denkt dat alleen wie de link van haar krijgt het kan lezen. Het ontwerpmodel: iedereen met de link kan lezen, ook als iemand de link doorstuurt. Doel 2.
 Antwoord 3: een zichtbare tekst of pictogram bij het delen: "iedereen met de link kan dit lezen, ook als de link wordt doorgestuurd". Niet: "een andere kleur". Doel 3.

@@ -9,7 +9,7 @@
 import { computed, onBeforeUnmount, ref } from 'vue'
 
 const rijen = [
-  { naam: 'Rij 1', tekst: 'KQZBHWLXNVR', brokken: [11] },
+  { naam: 'Rij 1', tekst: 'KQZBHWLXNVR', brokken: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] },
   { naam: 'Rij 2', tekst: 'USBTVDVDGPS', brokken: [3, 2, 3, 3] },
 ]
 const gekozen = ref(0)
