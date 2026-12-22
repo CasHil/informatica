@@ -1,0 +1,67 @@
+name: Site
+
+# Builds the site from main and keeps the result, so the next build (here and in a PR's
+# proof) only rebuilds the decks, PDFs and visualisations that changed. The cache is saved
+# only after the site check, so a deck that failed it is never taken as good.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  # A PR that changes this workflow or the site check runs it too.
+  pull_request:
+    paths: ['.github/workflows/site.yml', 'lint/site-check.mjs', 'lint/passed-decks.ts']
+
+concurrency:
+  group: site-${{ github.ref }}
+  # Never cancel a run on main; a newer one waits for it.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: lint/package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      # The same path as in CasHil/cashil.dev's proof.yml: it is part of the cache's key.
+      - id: last
+        uses: actions/cache/restore@v4
+        with:
+          path: .site-cache
+          key: site-build-${{ github.sha }}
+          restore-keys: site-build-
+      - if: steps.last.outputs.cache-matched-key != ''
+        run: mv .site-cache dist
+
+      - name: Build what changed
+        run: |
+          npm ci
+          (cd slidev-brand/theme && npm ci)
+          npm run site
+
+      # Links between pages, and slides that stick out of their box in the decks that changed.
+      # Links to other sites: links.yml, once a week, so a site that is down doesn't hold up this one.
+      - name: Site check
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
+        run: |
+          pnpm --dir lint install --frozen-lockfile
+          node lint/site-check.mjs dist/site --decks /dia/ --known scripts/dia-overloop.json --passed dist/dia-ok.json --offline
+
+      - run: mv dist .site-cache
+      - if: steps.last.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .site-cache
+          key: site-build-${{ github.sha }}
