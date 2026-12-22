@@ -233,10 +233,11 @@ De klas let op de volgorde van de stappen: eerst langs de vriendenlijnen, dan la
 
 # In Python: twee dictionaries van lijsten
 
-```python {all|1-3|5|6|7-8}
+```python {all|1-4|6|7|8-9}
 vrienden = {"Sam": ["Noor", "Daan"], "Noor": ["Sam"]}  # en de rest
-gelezen = {"Sam": ["Het stille meer"], "Noor": ["Code en koffie", "Sterrenkijken"],
-           "Daan": ["Het stille meer", "Sterrenkijken"]}  # en de rest
+gelezen = {"Sam": ["Het stille meer"],
+    "Noor": ["Code en koffie", "Sterrenkijken"],
+    "Daan": ["Het stille meer", "Sterrenkijken"]}  # en de rest
 tips = []
 for vriend in vrienden["Sam"]:
     for boek in gelezen[vriend]:
