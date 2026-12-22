@@ -157,7 +157,7 @@
       },
       {
         "vraag": "Geel is 255, 255, 0. Wat moet je veranderen om naar wit te gaan, en waar zie je dat in de kubus?",
-        "antwoord": "Blauw van 0 naar 255. Het punt schuift langs de blauwe as omhoog, van de gele hoek naar de witte hoek."
+        "antwoord": "Blauw van 0 naar 255. Blauw van 0 naar 255. Het punt schuift evenwijdig aan de blauwe as, van de gele hoek naar de witte hoek."
       }
     ],
     "kern": "Een kleur is drie bytes: rood, groen en blauw. Zwart is 0, 0, 0, wit is 255, 255, 255, en drie gelijke getallen geven grijs."

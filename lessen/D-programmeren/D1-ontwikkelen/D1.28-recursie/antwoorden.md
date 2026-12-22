@@ -123,7 +123,7 @@ print(macht(5, 0))
 1
 ```
 
-Veelgemaakte fouten: het basisgeval `return 0` (dan is elke uitkomst 0, want alles wordt met 0 vermenigvuldigd), `macht(grondtal - 1, n)` (het verkeerde argument wordt kleiner, en n komt nooit bij 0), en de `return` vergeten voor de recursieve aanroep (dan komt er `None` terug).
+Veelgemaakte fouten: het basisgeval `return 0` (dan is elke uitkomst 0, want alles wordt met 0 vermenigvuldigd), `macht(grondtal - 1, n)` (het verkeerde argument wordt kleiner, en n komt nooit bij 0), en de `return` vergeten voor de recursieve aanroep (dan geven `macht(2, 10)` en `macht(3, 4)` een `TypeError`, omdat er met `None` wordt vermenigvuldigd; alleen bij n is 1 komt er `None` terug).
 
 **b.** (T2)
 

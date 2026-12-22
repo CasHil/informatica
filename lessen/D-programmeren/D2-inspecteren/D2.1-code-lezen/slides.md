@@ -349,7 +349,7 @@ def f(rij):
 <!--
 CONTROLE 2 (0:25 tot 0:27), doel 2. Iedereen maakt een kleine spoortabel op het wisbordje en omcirkelt de letter. Tegelijk omhoog, daarna klikken.
 Goed is B: v begint op 5. 5 is niet groter dan 5 (twee keer nee), 8 wel: n wordt 1.
-Wie C kiest, leest groter dan als groter of gelijk: de tweede 5 telt niet. Wie D kiest, telt de rondes. Wie A kiest, stopt na de eerste twee rondes of vergelijkt 8 met het verkeerde vakje.
+Wie C kiest, telt het begingetal ook als record, of telt de verschillende getallen (5 en 8). Wie D kiest, leest groter dan als groter of gelijk, of telt de rondes. Wie A kiest, stopt na de eerste twee rondes of vergelijkt 8 met het verkeerde vakje.
 Heeft minder dan 80% het goed, dan vul ik de tabel voor [5, 5, 8] samen met de klas op het bord in voordat ik verder ga.
 CONTROLE 2b, wisbordje: "Is de uitvoer van f raden op het oog sporen, ja of nee?" (nee: sporen is elke ronde een regel in de spoortabel invullen).
 -->

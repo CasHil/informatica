@@ -125,7 +125,7 @@ Wat een fout antwoord betekent:
 - Moment 2, ja: leest wat Sam bedoelde in plaats van wat er staat. Precies de fout van het huisje.
 - Moment 3, C of D: wijst aan waar je het ziet misgaan, niet waar het misgaat.
 - Moment 4, links: kijkt vanuit zichzelf. Laat het werkblad een kwartslag draaien.
-- Moment 5, 6: de draai vergeten. 9 of meer: vier keer vooruit van rij 1 naar rij 4, of een omweg.
+- Moment 5, 6: de draai vergeten. 8 kan ook fout zijn: vier keer vooruit van rij 1 naar rij 4 geeft 8 opdrachten, maar de robot eindigt dan op D5. Kijk dus ook naar het eindvakje. 9 of meer: een stap te veel, of een omweg.
 - Moment 7, B (3): telt de rondes. A (2): leest de herhaling niet mee. C (5): telt op in plaats van te vermenigvuldigen.
 - Moment 7b, ja: verwart steeds opnieuw uitschrijven met een herhaling.
 

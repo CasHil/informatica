@@ -52,7 +52,7 @@
       "Er gaat 4 in en er komt 9 uit. Zoek de regel die bij 2 → 5 en 4 → 9 past.",
       "Nu gaat 10 erin. De uitkomst is een vraagteken: bedenk zelf wat eruit komt.",
       "Er komt 21 uit: eerst verdubbelen, dan 1 erbij.",
-      "De doos gaat open. Dit is de functie: `x` is de parameter, het getal dat erin gaat, en `return` geeft het resultaat terug."
+      "De doos gaat open. Dit is de functie: De doos gaat open. Dit is de functie: `x` is de parameter, het vakje waarin het getal terechtkomt, en `return` geeft het resultaat terug., en `return` geeft het resultaat terug."
     ],
     "opdrachten": [
       {

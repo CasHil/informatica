@@ -89,7 +89,7 @@ Helpende vraag: "Als Sam morgen dezelfde fiets leent, blijft 8:15 dan hetzelfde?
 | 12, klik 2 | "Wie is te laat? Ik heb Daan en vrijdag nodig. Nummer en kaft niet." |
 | 12, klik 2 | "Ik mis wanneer het boek terugkwam. Dat moet het systeem nog vastleggen." |
 
-Gebruik bij stap 2 steeds dezelfde test: "Als iemand anders het morgen leent, blijft dit gegeven dan hetzelfde?" Ja: het hoort bij het voorwerp. Nee: bij de gebeurtenis.
+Gebruik bij stap 2 steeds dezelfde test: "Als dit later nog een keer gebeurt, hoort dit gegeven dan nog steeds bij die persoon of dat voorwerp?" Ja: het hoort daarbij. Nee: bij de gebeurtenis.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -136,7 +136,7 @@ Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe weet je dat dit ge
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij? (doel 1)
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening? (doel 2, antwoord: boek)
-3. Je wilt weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat? (doel 3, antwoord: de datum waarop het boek terugkwam)
+3. Daan leent boek 207 op maandag. Hij moet het vrijdag inleveren. Je wilt weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat? (doel 3, antwoord: de datum waarop het boek terugkwam)
 
 Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%, begin de volgende les dan met één extra situatie bij dat doel.
 

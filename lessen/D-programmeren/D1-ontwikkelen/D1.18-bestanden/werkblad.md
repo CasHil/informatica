@@ -5,15 +5,15 @@ Naam: ............................................  Klas: ..............
 > **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Aan het eind van elke regel in een bestand staat een regeleinde: `\n`. Dat is één teken.
 
 ```python
+# schrijven
+with open("gasten.txt", "w", encoding="utf-8") as bestand:
+    bestand.write("Sam" + "\n")     # write zet zelf geen regeleinde: dat doe jij
+
 # lezen, regel voor regel
 with open("gasten.txt", encoding="utf-8") as bestand:
     for regel in bestand:
         naam = regel.strip()        # strip() geeft de regel zonder regeleinde terug
         print(naam)
-
-# schrijven
-with open("gasten.txt", "w", encoding="utf-8") as bestand:
-    bestand.write("Sam" + "\n")     # write zet zelf geen regeleinde: dat doe jij
 ```
 
 | modus | betekenis | wat er al in het bestand stond |
@@ -81,7 +81,7 @@ print("Klaar")
 
 **c.** Verander `"w"` in `"a"` en voer het programma twee keer uit. Hoeveel regels heeft het bestand nu? Leg het verschil met b uit.
 
-**d.** Zet `"w"` terug en haal `+ "\n"` weg. Voer het programma uit. Wat staat er nu in het bestand, en hoe komt dat? Zet `+ "\n"` daarna weer terug.
+**d.** Zet `"w"` terug en haal `+ "\n"` weg. Voer het programma uit. Wat staat er nu in het bestand, en hoe komt dat? Zet `+ "\n"` daarna weer terug en voer het programma nog een keer uit.
 
 **e.** Schrijf een tweede programma dat `hobbys.txt` leest en elke hobby op het scherm zet, zonder lege regels ertussen.
 

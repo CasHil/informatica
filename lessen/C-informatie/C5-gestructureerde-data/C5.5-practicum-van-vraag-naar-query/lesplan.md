@@ -77,7 +77,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 4. Een leerling legt uit waarom de winnaar steeds anders is. Vraag: "Wie wil dit weten, en wat doet hij ermee?" Het doel (C1) bepaalt wat je telt.
 5. Slide 5: "Eerst de vraag precies maken, dan de query." Een leerling zegt het in eigen woorden.
 
-**Verbinding:** op slide 4 hoort bij elke opvatting een ander doel uit C1.1. Op slide 9 hoort bij elk van de vier vragen een stuk SQL uit C5.2 tot en met C5.4.
+**Verbinding:** op slide 4 hoort bij elke opvatting een andere gebruiker. Het doel uit C1.1 is bij alle drie samenvatten. Op slide 9 hoort bij elk van de vier vragen een stuk SQL uit C5.2 tot en met C5.4.
 
 ## Voordoen (hardop denken)
 
@@ -112,7 +112,7 @@ Wat de foute antwoorden betekenen:
 
 - Moment 0, ja: de leerling denkt dat één vraag één goed antwoord heeft. Moment 1b, ja: de leerling denkt dat een query die werkt ook klopt. Moment 2b, ja: de leerling denkt dat het doel er niet toe doet.
 - Moment 1. A: ziet een directe verbinding die niet bestaat. C of D: kijkt naar tabellen die niet op de route liggen.
-- Moment 2. A: zet bij `GROUP BY` wat je wilt weten, niet waarop je groepeert. B of D: groepeert op iets wat per klant anders is, dus overal 1.
+- Moment 2. A: zet bij `GROUP BY` wat je wilt weten, niet waarop je groepeert. B: groepeert op voornaam, dus 20 rijen met overal 3. D: groepeert op klant_id, dus 60 rijen met overal 1.
 - Moment 3. A (3): telt de zalen. C (12): telt de films. D (56): vergeet de `WHERE`.
 
 **Slide 12, 6 minuten: werkblad opdracht 1.** Laat de computers nu starten (map met `vraag.py` en `filmhuis.sql`).

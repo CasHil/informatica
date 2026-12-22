@@ -43,7 +43,7 @@ refrein()                   # aanroep: Python springt naar het blok, voert het u
 
 De definitie staat boven de eerste aanroep.
 
-Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met `def` telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Programma a doen we samen, b doe je met je buur en c alleen.
+Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met `def` telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Gaat Python na de functie terug naar de aanroep, dan schrijf je dat regelnummer niet nog een keer op. Programma a doen we samen, b doe je met je buur en c alleen.
 
 **a.**
 

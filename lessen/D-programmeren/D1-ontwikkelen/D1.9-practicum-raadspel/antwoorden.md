@@ -312,11 +312,13 @@ Het practicum telt als handelingsdeel of als klein cijfer. Per onderdeel 0, 1 of
 | Onderdeel | 0 punten | 1 punt | 2 punten |
 | --- | --- | --- | --- |
 | **Plan vóór de code** (A1) | Planvragen leeg of achteraf ingevuld | Plan ingevuld voor de meeste fasen, deels in code in plaats van woorden | Bij elke gemaakte fase een plan in eigen woorden dat past bij de code |
-| **Eisen** (A1, vanaf fase 4; havo: exit-ticket vraag 1) | Geen eisen, of eisen die je niet kunt testen | Eisen te testen, maar het randgeval ontbreekt | Eisen te testen en volledig, met het randgeval |
+| **Eisen** (A1, vwo, vanaf fase 4) | Geen eisen, of eisen die je niet kunt testen | Eisen te testen, maar het randgeval ontbreekt | Eisen te testen en volledig, met het randgeval |
 | **Werking** (D1) | Havo: fase 2 werkt niet. Vwo: fase 3 werkt niet | Havo: fase 2 werkt. Vwo: fase 3 werkt | Havo: fase 3 voldoet aan alle eisen. Vwo: fase 4 voldoet aan alle eisen |
 | **Testen** | Geen tests ingevuld | Tests ingevuld, maar niet elke tak of het randgeval | Elke tak getest; vanaf fase 4 eigen tests met het randgeval |
 | **Leesbaarheid** | Namen als `a` en `x`, spiekregel en proefregels staan er nog in | Duidelijke namen, hier en daar resten | Duidelijke namen, geen resten, inspringen klopt overal |
 | **Uitleg bij het aftekenen** | Kan de aftekenvraag niet beantwoorden | Antwoord klopt met hulp | Legt in eigen woorden uit wat er gebeurt en waarom |
+
+Havo scoort **Eisen** op exit-ticket vraag 1. 0: geen eis, of een eis die je niet kunt testen. 1: de eis is te testen, maar de test mist de invoer of de verwachte uitkomst. 2: de eis is te testen en de test noemt allebei. Een randgeval is daar niet nodig.
 
 Maximaal 12 punten. Voldoende vanaf 7 punten, mits "Werking" minstens 1 punt is. Fase 5 of een extra uitbreiding die werkt en getest is, levert één bonuspunt op (tot het maximum van 12).
 

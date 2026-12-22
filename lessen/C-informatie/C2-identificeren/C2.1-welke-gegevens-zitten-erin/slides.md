@@ -296,7 +296,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij?
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening?
-3. Het doel is weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat?
+3. Daan leent boek 207 op maandag. Hij moet het vrijdag inleveren. Je wilt weten wie te laat is. Welk gegeven mist nog?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.

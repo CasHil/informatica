@@ -122,7 +122,7 @@ assert eindcijfer([4, 4, 9]) == 6.5
 assert eindcijfer([6, 8]) == 8.0
 ```
 
-**f.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer.
+**f.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer. Ook goed: het laagste cijfer staat achteraan, bijvoorbeeld `[8, 6, 4]`. Verwacht en gekregen zijn dan allebei 7.0.
 
 ## Opdracht 5
 

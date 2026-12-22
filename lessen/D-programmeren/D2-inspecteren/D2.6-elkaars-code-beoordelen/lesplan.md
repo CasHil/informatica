@@ -69,7 +69,7 @@ Vraag daarna: "Wat waren de drie delen?" Zeg: "Vandaag kijk je ook naar de code 
 **Slides 3 tot 5, 7 minuten.** Zeg tot slide 5 niets over de delen.
 
 1. Slide 3: het spaarprogramma van Sem print `5 True`. Bij elke klik komt er een opmerking bij: A, B en C.
-2. "Jij bent Sem. Wat ga je veranderen? Schrijf het regelnummer op je wisbordje, of een streep." Na elke opmerking bordjes omhoog; turf. Bij A vooral strepen, bij C bijna iedereen 4 en 5.
+2. "Jij bent Sem. Wat ga je veranderen? Schrijf het regelnummer op je wisbordje, of een streep." Na elke opmerking bordjes omhoog; turf. Bij A vooral strepen, bij C bijna iedereen 5.
 3. Slide 4: vraag per opmerking wat Sem ermee kan, en klik. "Wat heeft C dat A en B niet hebben?" Bij de laatste klik krijgen de drie delen een naam.
 4. Zeg wat B deed: B gaat over Sem, C over de code. Dan hoeft Sem zich niet te verdedigen.
 5. Een leerling zegt wanneer een opmerking helpt. Dan slide 5.

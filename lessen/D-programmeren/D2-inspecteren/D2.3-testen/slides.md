@@ -152,14 +152,15 @@ const rijenT = [
   { soort: 'rand', invoer: '12', verwacht: 'volwassene', gekregen: 'volwassene' },
   { soort: 'rand', invoer: '64', verwacht: 'volwassene', gekregen: 'volwassene' },
   { soort: 'rand', invoer: '65', verwacht: 'senior', gekregen: 'volwassene' },
+  { soort: 'rand', invoer: '0', verwacht: 'kind', gekregen: 'kind' },
   { soort: 'ongeldig', invoer: '-1', verwacht: 'ongeldig', gekregen: 'ongeldig' },
 ]
 const stappenT = [
   { toon: 3, zeg: 'Drie groepen in de eis, dus drie gewone waarden: 8, 30 en 70. Wat ik verwacht, haal ik uit de eis.' },
   { toon: 5, zeg: 'Nu de randen. Waar houdt kind op? Bij 11. Waar begint volwassene? Bij 12. Aan elke kant één.' },
   { toon: 7, zeg: 'De tweede grens: 64 is nog volwassene, 65 is senior.' },
-  { toon: 8, zeg: 'Wat mag niet? Een leeftijd onder de 0. De eis zegt: ongeldig.' },
-  { toon: 8, uitgevoerd: true, zeg: 'Nu pas voer ik uit. Zeven kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand.' },
+  { toon: 9, zeg: 'Wat mag niet? Een leeftijd onder de 0. Ook daar ligt een grens: 0 is nog kind, -1 is ongeldig.' },
+  { toon: 9, uitgevoerd: true, zeg: 'Nu pas voer ik uit. Acht kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand.' },
 ]
 </script>
 
@@ -172,7 +173,7 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:23). Eén nieuw idee: de ko
 De functie heet tarief(leeftijd). De code staat er expres niet bij: ik test tegen de eis.
 Eén klik per denkstap, de zinnen staan onder de tabel en in het lesplan. Ik stel mezelf steeds dezelfde drie vragen: "Welke stukken zijn er?" "Waar liggen de grenzen?" "Wat mag niet?"
 Vóór klik 2: "Welke twee leeftijden test ik bij de eerste grens?" De klas zegt het, dan klik ik.
-Vóór klik 5: "Wie durft te zeggen dat alle acht kloppen?" Dan klikken. De klas let op de rij bij 65; een leerling verklaart waarom die test de fout vindt.
+Vóór klik 5: "Wie durft te zeggen dat alle negen kloppen?" Dan klikken. De klas let op de rij bij 65; een leerling verklaart waarom die test de fout vindt.
 Ik loop de tabel regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling die rij uit de eis halen.
 Na klik 5: "Had ik de kolom verwacht pas na het uitvoeren ingevuld, dan had ik bij 65 volwassene opgeschreven en gedacht: zal wel kloppen."
 En: "Ik weet nu ook waar ik moet zoeken: bij de vergelijking met 65. De test is stap 1 van vorige les, het naspelen, en de helft van stap 2."

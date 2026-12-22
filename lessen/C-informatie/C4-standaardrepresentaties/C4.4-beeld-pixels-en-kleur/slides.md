@@ -283,7 +283,7 @@ clicks: 4
 <!--
 VERBREDING (0:34 tot 0:36). Tot nu toe was een plaatje een raster van pixels (bitmap). Er is nog een manier: een beschrijving van vormen met coördinaten en kleuren (vector). Voorspel eerst: "Ik zoom in. Wat blijft scherp, links of rechts?" Dan klikken.
 Klik 1 tot en met 4: ×2, ×4, ×8, ×16. Links rekent de computer de cirkel en de lijn opnieuw uit, dus de rand blijft scherp. Rechts zie je steeds minder pixels, elk een groot blok: er komt niets bij wat er niet was. Een leerling verklaart dat verschil.
-Bestandsgrootte: links ongeveer 250 bytes tekst, rechts 3 072 bytes voor 32 × 32 pixels (32 × 32 × 3). Vraag: "Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed wordt, en wat links?" Rechts 100 keer zo groot, links gelijk.
+Bestandsgrootte: links ongeveer 250 bytes tekst, rechts 3 072 bytes voor 32 × 32 pixels (32 × 32 × 3). Vraag: "Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed en 10 keer zo hoog wordt, en wat links?" Rechts 100 keer zo groot, links gelijk.
 Klik 4 laat zien wanneer je wat kiest: logo en tekening vector, foto bitmap. Een foto heeft geen vormen om te beschrijven.
 CONTROLE 7 op het wisbordje: "Is een vakantiefoto meestal een vector, ja of nee?" (Nee: een foto is een bitmap van pixels.) Wie ja schrijft, vraag ik: "Welke losse vormen zie je in een foto van een strand?"
 Niet in deze les: SVG zelf schrijven, bestandsformaten (JPEG, PNG), Bézierkrommen.
@@ -320,7 +320,7 @@ Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. I
 
 1. Wat moet je naast de bits weten voor een plaatje?
 2. Hoeveel tinten geven 3 bits per pixel?
-3. Welke drie lampjes maken een pixel?
+3. Welke drie lampjes maken een pixel, en hoeveel bytes zijn dat?
 4. Hoeveel bytes is 50 × 20 pixels, met 3 bytes per pixel?
 5. Wat snap je nog niet?
 

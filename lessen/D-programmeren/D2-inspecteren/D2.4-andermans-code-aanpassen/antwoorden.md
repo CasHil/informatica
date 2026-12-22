@@ -111,7 +111,7 @@ Veelgemaakte fouten:
 
 **b.** (T1) `Alle tests geslaagd`. Het programma werkte dus voordat je begon.
 
-**c.** (T1) Met de tests erbij en nog zonder de nieuwe regels stopt het programma bij de eerste test die niet klopt: `assert prijs(70, False) == 5` (er komt 6 uit). Dat is niet erg: de wens is nog niet gebouwd. Het laat zien dat je test een fout kan vinden.
+**c.** (T1) Met de tests erbij en nog zonder de nieuwe regels stopt het programma bij de eerste test die niet klopt: `assert prijs(70, False) == 5` (er komt 6 uit). Ook test 3 (er komt 6 uit) en test 4 (er komt 5 uit) kloppen nog niet; test 2 klopt al. Dat is niet erg: de wens is nog niet gebouwd. Het laat zien dat je test een fout kan vinden.
 
 **d.** (T1) De functie na de verandering:
 

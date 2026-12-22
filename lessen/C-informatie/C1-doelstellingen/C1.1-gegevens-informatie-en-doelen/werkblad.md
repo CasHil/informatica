@@ -26,7 +26,7 @@ Schrijf bij elke persoon één werkwoord: wat doet die persoon met de rijen?
 | De boekhouder | Dit moet ik na een jaar nog kunnen nakijken. | |
 | De kassa | Ik heb 3 kaasbroodjes. Wat doe ik als ze op zijn? | |
 
-> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt één rij op. **Samenvatten**: je telt of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
+> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt de rij of rijen op die je nodig hebt. **Samenvatten**: je telt of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
 
 ## Opdracht 2: welk doel hoort bij de zin?
 
@@ -48,7 +48,7 @@ Schrijf bij elke zin het doel.
 | 1. `4B  7,5  Sam` | | | |
 | 2. Sam heeft voor wiskunde een 7,5. | | | |
 | 3. `ma 30, di 50, wo 20, do 80, vr 60, za 50` (minuten sport van Sam) | | | |
-| 4. Het gemiddelde van de toets is 5,8. Dat is een onvoldoende. | | | |
+4. Het gemiddelde van de toets is 4,8. Dat is een onvoldoende.
 | 5. `10:15  thee  1,20` | | | |
 
 **a.** Zet bij elke regel een kruisje: gegevens of informatie?

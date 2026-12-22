@@ -212,7 +212,7 @@ Om 0:44: "Pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 
 1. Eén kern-eis van jullie, met een test
 2. Eén functie: naam, erin, eruit
-3. Wat is af na les 2?
+3. Wat is af na les 2, en wie typt de eerste functie?
 4. Wat is nog onduidelijk?
 
 <!--
