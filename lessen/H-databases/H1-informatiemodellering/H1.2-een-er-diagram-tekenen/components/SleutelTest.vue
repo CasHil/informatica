@@ -9,19 +9,19 @@
  *
  * - stap.kolommen: de kolommen die in deze stap getest worden (leeg: nog niets getest).
  * - stap.zeg: eigen tekst onder de tabel (anders volgt het oordeel automatisch).
- * - Een kolom die in geen enkele stap voor de huidige klik is getest en pas later voorkomt, blijft verborgen.
+ * - later: kolommen die verborgen blijven tot de eerste stap die ze test.
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Stap { kolommen: string[]; zeg?: string }
-const props = defineProps<{ kolommen: string[]; rijen: (string | number)[][]; stappen: Stap[] }>()
+const props = defineProps<{ kolommen: string[]; rijen: (string | number)[][]; stappen: Stap[]; later?: string[] }>()
 
 const { $clicks } = useSlideContext()
 const i = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), props.stappen.length - 1))
 const stap = computed(() => props.stappen[i.value])
 const eerste = (k: string) => props.stappen.findIndex(s => s.kolommen.includes(k))
-const zichtbaar = computed(() => props.kolommen.map((k) => { const e = eerste(k); return e === -1 || e <= i.value }))
+const zichtbaar = computed(() => props.kolommen.map((k) => !props.later?.includes(k) || eerste(k) <= i.value))
 const getest = computed(() => props.kolommen.map(k => stap.value.kolommen.includes(k)))
 
 const dubbel = computed(() => {

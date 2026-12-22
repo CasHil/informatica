@@ -119,7 +119,7 @@ Je docent deelt `leesclub.py` en `boeken.json` uit. Zet ze in dezelfde map en st
 
 **a.** Wat staat er na het starten op het scherm?
 
-**b.** Zet je document van opdracht 1 in `boeken.json`, achter *Sterrenkijken*. Let op de komma. Start opnieuw. Hoeveel pagina's zijn het nu samen?
+**b.** Zet je document van opdracht 1 (alleen van `{` tot en met `}`) in `boeken.json`, achter *Sterrenkijken*. Zet een komma tussen de twee boeken. Na de laatste waarde in een document mag geen komma staan. Start opnieuw. Hoeveel pagina's zijn het nu samen?
 
 **c.** Zet onder de `print`-regels een regel die de tips voor Lotte print. Gebruik de functie `tips`. Wat komt er op het scherm?
 

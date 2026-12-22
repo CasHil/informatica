@@ -277,8 +277,8 @@ Heeft minder dan 80% het goed, dan laat ik slide 13, klik 3, nog eens zien.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35). Werkblad opdracht 1.
 Ik doe vraag 1 voor op het bord: "Welke clubs liggen in Houten? Dat is het patroon: ?club ligtIn houten." (SELECT ?club WHERE { ?club ex:ligtIn ex:houten . })
-Wij doen vraag 2 samen, met twee patronen. De klas zegt: eerst de clubs, dan de spelers. Welke variabele staat in beide? (?club.) Daarna draai ik de query in de terminal: python3 sparql.py vraag.rq school.ttl club.ttl gemeente.ttl (uitkomst: leerling31).
-Jij doet vraag 3 alleen op het wisbordje en houdt het omhoog: drie patronen, ?club ligtIn zwolle, ?leerling speeltBij ?club, ?leerling naam ?naam. Daarna ook in de terminal: uitkomst "Mees".
+Wij doen vraag 2 samen, met twee patronen. De klas zegt: eerst de clubs, dan de spelers. Welke variabele staat in beide? (?club.) Daarna draai ik de query in de terminal: python3 sparql.py -e "PREFIX ex: <http://example.org/> SELECT ?leerling WHERE { ?club ex:ligtIn ex:houten . ?leerling ex:speeltBij ?club . }" school.ttl club.ttl gemeente.ttl (uitkomst: leerling31).
+Jij doet vraag 3 alleen op het wisbordje en houdt het omhoog: drie patronen, ?club ligtIn zwolle, ?leerling speeltBij ?club, ?leerling naam ?naam. Daarna ook in de terminal: python3 sparql.py -e "PREFIX ex: <http://example.org/> SELECT ?naam WHERE { ?club ex:ligtIn ex:zwolle . ?leerling ex:speeltBij ?club . ?leerling ex:naam ?naam . }" school.ttl club.ttl gemeente.ttl (uitkomst: "Mees").
 Controle 5 (iedereen schrijft en laat zien): goed als ?club of ?leerling in twee patronen staat. Wie het tweede en derde patroon niet koppelt (twee verschillende variabelen), kan het koppelen nog niet. Dan ga ik terug naar slide 10, klik 3.
 Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af en kort ik het zelfstandig werken met 3 minuten in.
 -->

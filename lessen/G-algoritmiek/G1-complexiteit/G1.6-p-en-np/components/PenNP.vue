@@ -38,7 +38,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
       </g>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 3 }">
         <ellipse cx="217" cy="400" rx="150" ry="80" class="pnp-vraag" />
-        <text x="335" y="268" class="pnp-vraagtekst" text-anchor="middle">Staat hier iets in?</text>
+        <text x="335" y="268" class="pnp-vraagtekst" text-anchor="middle">Echt buiten P?</text>
         <text x="335" y="290" class="pnp-vraagtekst" text-anchor="middle">Niemand weet het.</text>
       </g>
     </svg>
@@ -60,7 +60,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
       </g>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 3 }">
         <ellipse cx="660" cy="236" rx="135" ry="62" class="pnp-vraag" />
-        <text x="600" y="160" class="pnp-vraagtekst" text-anchor="middle">Staat hier iets in? Niemand weet het.</text>
+        <text x="600" y="160" class="pnp-vraagtekst" text-anchor="middle">Liggen deze echt buiten P? Niemand weet het.</text>
       </g>
     </svg>
   </div>

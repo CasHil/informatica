@@ -74,7 +74,7 @@ Vraag daarna: "Is dit vastlopen?" Nee: vastlopen is dat er geen regel is, en hie
 
 **Slide 7, 2 minuten.** Maak de vraag precies: `stopt(programma, invoer)` geeft voor elk programma en elke invoer altijd True of False. Stel meteen moment 1 op het wisbordje: "Is de vraag 'hoeveel stappen kost 3n+1 bij n = 6?' het stopprobleem, ja of nee?" (Nee: bij één getal reken je dat gewoon uit; het stopprobleem gaat over alle programma's en invoeren.)
 
-**Slide 9, 2 minuten.** Zeg: "Een programma is een tekstbestand. Een ander programma kan het lezen, net als een Turingmachine regels als tekst op een band kan hebben." Laat de klas het toepassen op het wisbordje: "Kan een spellingscontrole zijn eigen broncode als tekst nakijken, ja of nee?" (Ja, want broncode is ook tekst.) Vwo, mondeling: Turing bouwde zo een machine die elke andere machine kan nadoen.
+**Slide 9, 2 minuten.** Zeg: "Een programma is een tekstbestand. Een ander programma kan het lezen, net als een Turingmachine regels als tekst op een band kan hebben." Laat de klas het toepassen op het wisbordje: "Kan een spellingscontrole zijn eigen broncode als tekst nakijken, ja of nee?" (Ja, want broncode is ook tekst.) Vwo, mondeling: Turing bedacht zo een machine die elke andere machine kan nadoen.
 
 **Slide 14, 2 minuten.** Zet de drie rijen naast elkaar: makkelijk (in de tekst zoeken), te traag (de kortste route langs 40 steden: er bestaat een programma, maar het duurt te lang) en onmogelijk (het stopprobleem: er bestaat geen programma). Zeg erbij: "Het gaat om één programma voor alle programma's. Van veel kleine programma's kun je het wel zeggen."
 

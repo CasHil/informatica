@@ -73,7 +73,7 @@ const stappen = [
 ]
 </script>
 
-<SleutelTest :kolommen="kolommen" :rijen="rijen" :stappen="stappen" />
+<SleutelTest :kolommen="kolommen" :rijen="rijen" :stappen="stappen" :later="['lid_id']" />
 
 <!--
 ONTDEKKEN (0:08 tot 0:12). De kolom lid_id is nog verborgen. Ik zeg waarop de klas let: welke rijen nog gelijk zijn. De klas voorspelt eerst: "Werkt naam? Werkt naam met geboortejaar? Alle drie?" Daarna klik ik.

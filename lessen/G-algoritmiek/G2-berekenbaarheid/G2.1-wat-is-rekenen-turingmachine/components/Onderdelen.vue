@@ -25,7 +25,7 @@ const zinnen = [
   'De band: een rij vakjes, elk met één symbool of leeg (_). Hij is aan twee kanten oneindig lang.',
   'De kop: staat op één vakje. Hij leest dat vakje, schrijft erin, en stapt één vakje naar links of rechts.',
   'De toestand: een naam, zoals q0. De machine weet alleen in welke toestand hij zit.',
-  'De regels: bij elke toestand en elk symbool hoort één regel. Zonder regel kan hij niet verder.',
+  'De regels: bij elke toestand en elk symbool hoort hoogstens één regel. Is er geen regel, dan kan de machine niet verder.',
 ]
 </script>
 

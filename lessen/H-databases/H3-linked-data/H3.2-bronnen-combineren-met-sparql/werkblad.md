@@ -103,7 +103,7 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 .........................................................................................................
 
-**b.** Met `FILTER (?leden > 100)` houd je alleen rijen over met meer dan 100 leden. Schrijf de query voor de naam en het aantal leden van die clubs, met `ORDER BY DESC(?leden)` erachter (sorteert van hoog naar laag). Schrijf ook de uitkomst op.
+**b.** Met `FILTER (?leden > 100)`, binnen de accolades van `WHERE` en na de patronen, houd je alleen rijen over met meer dan 100 leden. Schrijf de query voor de naam en het aantal leden van die clubs, met `ORDER BY DESC(?leden)` erachter (sorteert van hoog naar laag). Schrijf ook de uitkomst op.
 
 .........................................................................................................
 

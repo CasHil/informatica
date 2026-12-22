@@ -48,7 +48,7 @@
     "opdrachten": [
       {
         "vraag": "Welke twee delen van de regel bepalen of deze regel aan de beurt is?",
-        "antwoord": "De toestand nu en het symbool dat de kop leest. Samen kiezen ze precies één regel."
+        "antwoord": "De toestand nu en het symbool dat de kop leest. Samen kiezen ze hoogstens één regel."
       },
       {
         "vraag": "Welke drie delen zeggen wat er daarna gebeurt?",

@@ -111,7 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 9 | Wat geeft `boek["auteurs"][1]`? | A (Lisa Mol) | 2 | Op het bord: `boek["reviews"][0]["lezer"]` (Noor) |
 | 1b | 9 | Mondeling: mag het ene boek een vakje hebben dat een ander boek niet heeft, ja of nee? | Ja (een document brengt zijn eigen vakjes mee) | 1 | Slide 5: drie kaartjes zonder lege vakjes |
 | 2 | 11 | Wat gebeurt er als je de `if` weglaat? | B (KeyError bij Sterrenkijken) | 2 | Slide 10: de lus met de hand voor Sterrenkijken |
-| 2b | 11 | Mondeling: is een kolom die elke rij moet hebben een vakje, ja of nee? | Nee (een vakje kan ontbreken, een kolom niet) | 2 | Slide 5: de vijf lege vakjes in de tabel |
+| 2b | 11 | Mondeling: kan in een tabel één rij een kolom helemaal missen, ja of nee? | Nee (een vakje kan ontbreken, een kolom niet) | 2 | Slide 5: de vijf lege vakjes in de tabel |
 | 3 | 14 | Wat geeft `gelezen[vrienden["Lotte"][0]]`? | C (`['Sterrenkijken']`) | 1 en 2 | Slide 12, klik 2 en 3; de uitdrukking in twee stappen |
 | 3b | 14 | Mondeling: is "is bevriend met" tussen Sam en Noor een lijn, ja of nee? En de tekening van de graaf? | Ja, en nee | 1 | Slide 12: de lijn is zelf een gegeven |
 | 4 | 16 | Tabel, document of graaf, bij drie vragen | T, D, G | 3 | Slide 5 en 12 nog een keer |

@@ -80,7 +80,7 @@ CREATE TABLE uitleningen (
 );
 ```
 
-**c.** `leden` en `boeken`: een uitlening mag alleen verwijzen naar een lid en een boek die bestaan. SQLite laat je `uitleningen` wel eerder maken, maar een `INSERT` geeft dan `no such table: main.leden`. Andere databases eisen de volgorde al bij `CREATE TABLE`. Maak dus eerst de tabellen waarnaar verwezen wordt.
+**c.** `klassen`, `leden` en `boeken`: een uitlening verwijst naar een lid en een boek, en een lid verwijst naar een klas. Reken `leden` en `boeken` ook goed: daar verwijst de uitlening zelf naar. SQLite laat je `uitleningen` wel eerder maken, maar een `INSERT` geeft dan `no such table: main.leden`. Andere databases eisen de volgorde al bij `CREATE TABLE`. Maak dus eerst de tabellen waarnaar verwezen wordt.
 
 ## Opdracht 5
 

@@ -57,7 +57,7 @@ Bij de rugzak zijn meer punten beter, dus "van het beste". Bij de route is korte
 
 **f.** Een route zonder kruisingen hoeft niet de beste te zijn. "Geen kruisingen meer" betekent alleen dat deze verbeterstap niets meer oplevert. Een andere beginstad of een andere soort ruil kan nog beter zijn.
 
-Ruilt een leerling eerst het andere kruisende paar, dan komt er een andere tussenroute en een iets andere eindlengte uit. Dat is goed, zolang er geen kruising overblijft en de lengtes kloppen.
+Ruilt een leerling eerst het andere kruisende paar (E–I en F–B), dan is de tussenroute H, D, A, C, B, I, F, E, G (terug naar H), lengte 30,4. Na het weghalen van de kruising tussen C–B en G–H komt dezelfde eindroute uit: H, D, A, C, G, E, F, I, B (terug naar H), lengte 28,1. Dat is goed, zolang er geen kruising overblijft en de lengtes kloppen.
 
 ## Opdracht 6 (vwo)
 

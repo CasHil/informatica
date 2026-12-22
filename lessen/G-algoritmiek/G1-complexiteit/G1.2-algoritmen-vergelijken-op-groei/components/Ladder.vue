@@ -65,7 +65,7 @@ const rijen = computed(() => klassen.map((k) => {
 .slidev-layout p.ld-n { font-size: 48px; font-weight: 900; line-height: 1; margin: 0 0 8px; color: var(--c-forest); }
 .ld-rij { display: grid; grid-template-columns: 150px 580px 1fr; align-items: center; height: 46px; }
 .ld-naam { font-size: 28px; font-weight: 900; color: var(--c-forest); }
-.ld-as { position: relative; display: block; width: 562px; height: 26px; border-left: 2px solid var(--c-forest); }
+.ld-as { background: linear-gradient(to right, var(--c-forest) 1px, transparent 1px) 0 0 / 6.25% 100%; position: relative; display: block; width: 562px; height: 26px; border-left: 2px solid var(--c-forest); }
 .ld-balk { position: absolute; left: 0; top: 3px; height: 20px; background: var(--c-moss); border-radius: 0 3px 3px 0; transition: width 0.5s ease; }
 .ld-balk.is-uit { background: var(--c-forest-deep); }
 .ld-tekst { font-size: 24px; font-weight: 700; padding-left: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }

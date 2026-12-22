@@ -10,7 +10,7 @@
       },
       {
         "term": "Exponentiële groei",
-        "uitleg": "Het aantal verdubbelt bij elke stap. Je schrijft het als 2 tot de macht n: 2ⁿ."
+        "uitleg": "Bij elke stap wordt het aantal met hetzelfde getal vermenigvuldigd. Bij teams is dat getal 2: 2ⁿ."
       }
     ],
     "intro": "Links schudt iedereen in een groep van **n** spelers elkaar één keer de hand: elke lijn is een handdruk. Rechts staat elk vierkantje voor een team van 0 tot en met n spelers. Klik op **Volgende** om een speler erbij te zetten, en kijk welk getal het hardst groeit.",
@@ -137,6 +137,6 @@
         "antwoord": "Nee. Je deelt de tijd maar door 1000, en dan duurt het nog steeds ongeveer 3 keer de leeftijd van het heelal. Bij exponentiële groei helpt een snellere computer weinig."
       }
     ],
-    "kern": "Algoritmen met n² of n³ stappen blijven haalbaar bij grote n. Algoritmen met 2ⁿ stappen gaan al bij een paar tientallen over de grens van een dag."
+    "kern": "Algoritmen met n² of n³ stappen blijven tot veel grotere n haalbaar, maar niet onbeperkt. Algoritmen met 2ⁿ stappen gaan al bij een paar tientallen over de grens van een dag."
   }
 ]

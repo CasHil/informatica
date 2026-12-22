@@ -63,8 +63,8 @@ layout: statement
 # Haalbaar, te traag, of <Marker>onmogelijk</Marker>
 
 <!--
-ONTDEKKEN (0:09). Nu krijgen de vakken hun naam. A is haalbaar: het lukt binnen de tijd die je wilt wachten. B is te traag: het lukt wel, maar niet binnen een mensenleven; daar zoek je een goede, snelle regel (een heuristiek). C is onmogelijk, ofwel onberekenbaar: er is geen programma voor, hoe snel de computer ook is.
-Verbind met het practicum: de grens van een minuut was het verschil tussen A en B.
+ONTDEKKEN (0:09). Nu krijgen de vakken hun naam. A is haalbaar: het lukt binnen de tijd die je wilt wachten. B is te traag: het lukt wel, maar niet binnen de tijd die je wilt wachten; daar zoek je een goede, snelle regel (een heuristiek). C is onmogelijk, ofwel onberekenbaar: er is geen programma voor, hoe snel de computer ook is.
+Verbind met het practicum: de grens van een minuut was daar onze keuze voor de tijd die we wilden wachten.
 Een leerling zegt het verschil tussen B en C in eigen woorden.
 -->
 
@@ -187,7 +187,7 @@ Het cijfer: dit advies telt samen met het practicum voor het cijfer van thema G.
 
 <!--
 OPZET (0:19 tot 0:20). Vier regels, ik lees ze voor en wijs naar het werkblad: daar staan de niveaus.
-Vierde regel: ik stel bij mijlpaal 4 of 5 een vraag aan elke leerling over het eigen advies ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
+Vierde regel: ik stel elke leerling twee vragen over het eigen advies, een bij mijlpaal 4 en een bij het inleveren ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
 Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je partner uit het practicum. Je schrijft je eigen advies. Of een AI-hulp mag, zeg ik hier (mijn keuze vooraf, de afspraken staan in het lesplan).
 -->
 
@@ -202,7 +202,7 @@ Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je part
 <!--
 EINDOPDRACHT (0:20 tot 0:45). Ik zet de klok op 25 minuten en klik op start.
 Planning: 0:20 casus 1 (4 minuten), 0:24 casus 2 (10 minuten, met mijlpaal 4), 0:34 casus 3 (7 minuten), 0:41 nalopen met de inleverlijst, 0:44 inleveren.
-Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2, met één regelvraag aan elke leerling. Mijlpaal 5: ingeleverd, om 0:44.
+Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2, met één regelvraag aan elke leerling. Mijlpaal 5: ingeleverd, om 0:44. Bij het inleveren stel ik elke leerling een tweede vraag en noteer ik het niveau.
 Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een getal met een eenheid?" 0:36 "Noor: wat kan er wél?" 0:41 "Inleverlijst. Staat bij elke casus een zin over wat je niet zeker weet?"
 Ik loop eerst langs leerlingen zonder meetkaart (reserve-meetkaart uit het lesplan) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".
 -->

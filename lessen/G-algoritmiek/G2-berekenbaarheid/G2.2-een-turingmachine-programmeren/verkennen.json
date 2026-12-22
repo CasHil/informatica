@@ -104,7 +104,7 @@
     "dia": 13,
     "slug": "even-of-oneven-aantal-enen",
     "titel": "Even of oneven aantal enen",
-    "intro": "Deze machine schrijft `E` achter de rij als er een even aantal enen op de band staat, en `N` (niet even) als het oneven is. Er staan pas twee regels; de rest typ je zelf in het veld **Regels**, bijvoorbeeld `even 0 0 → even`. Met **Stap** doe je één stap, met **Speel af** loopt de machine door.",
+    "intro": "Deze machine schrijft `E` achter de rij als er een even aantal enen op de band staat, en `N` (niet even) als het oneven is. Er staan pas twee regels; de rest typ je zelf in het veld **Regels**, bijvoorbeeld `even 0 0 → even`. Geen → op je toetsenbord? Typ `>` voor → en `<` voor ←. Met **Stap** doe je één stap, met **Speel af** loopt de machine door.",
     "opdrachten": [
       {
         "vraag": "Druk een paar keer op **Stap**. Waarom loopt de machine vast?",
