@@ -120,7 +120,7 @@ Foute antwoorden:
 
 - Controle 1: A leest "en" als "of", B vergeet de ontkenning, D draait d en l om.
 - Controle 2: B denkt dat → onwaar is als p onwaar is. C en D zoeken een uitzondering; elke rij heeft een uitkomst.
-- Controle 3: A schrijft de verboden situatie op, B draait de belofte om (¬b → m), C draait p en q om.
+- Controle 3: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om.
 - Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet geschonden.
 - Controle 5: d → r draait "alleen als" om.
 - Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie "Een eis beschrijft wat het programma nu doet").

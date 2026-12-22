@@ -34,7 +34,7 @@ for getal in [3, 1, 4]:
 VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.8 en D1.14: een lus met een totaal.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is C: het vakje begint met 0 en krijgt daarna drie keer een nieuwe waarde. Wie A kiest, kijkt naar de lijst en niet naar het vakje. Wie B kiest, ziet alleen begin en eind. Wie D kiest, vergeet de beginwaarde 0.
-Vervolgvraag mondeling: "Hoe vaak is de inhoud van dat ene vakje veranderd?" Vier keer. Dat veranderen is straks het hele idee.
+Vervolgvraag mondeling: "Hoe vaak is de inhoud van dat ene vakje veranderd?" Drie keer (na de beginwaarde 0). Dat veranderen is straks het hele idee.
 Tweede ophaalvraag mondeling, uit het dagelijks leven: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen.
 -->
 
@@ -261,7 +261,7 @@ RecursionError: maximum recursion depth exceeded
 
 <!--
 UITLEG stap 3, vervolg (0:26 tot 0:27). De klas voorspelt eerst. In regel 4 ontbreekt [1:]: de functie geeft de hele lijst door, niet de rest. De lijst wordt nooit leeg, dus het basisgeval komt nooit.
-De klas let op de lijst die niet kleiner wordt; een leerling verklaart waarom het basisgeval nooit komt. Elke aanroep wacht op een nieuwe aanroep. De kaders stapelen zich op. Na ongeveer duizend kaders grijpt Python in: RecursionError. Het is geen eeuwige lus: elk wachtend kader kost geheugen, dat raakt op, en Python stopt zelf.
+De klas let op de lijst die niet kleiner wordt; een leerling verklaart waarom het basisgeval nooit komt. Elke aanroep wacht op een nieuwe aanroep. De kaders stapelen zich op. Na ongeveer duizend kaders grijpt Python in: RecursionError. Het is geen eeuwige lus: elk wachtend kader kost geheugen, en daarom heeft Python een grens (standaard ongeveer duizend kaders). Bij die grens stopt Python zelf, ruim voordat het geheugen vol is.
 Ik vergelijk het met de rij: als niemand de rest doorgeeft maar de hele rij, vraagt iedereen aan zichzelf en weet niemand iets.
 -->
 

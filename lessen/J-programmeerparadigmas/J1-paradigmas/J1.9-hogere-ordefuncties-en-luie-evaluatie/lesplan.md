@@ -123,7 +123,7 @@ Wat een fout antwoord betekent:
 - Moment 2, A (1): denkt dat elke `next` opnieuw begint. Dit is de belangrijkste fout. B (2): telt de vorige aanroepen. D (4): geeft `n` na het ophogen.
 - Moment 3, A: leest "groter dan" als "groter of gelijk aan". D: draait de twee getallen om.
 - Moment 3b, ja: de leerling noemt elke functie die in een keten staat een hogere-ordefunctie.
-- Moment 4, `[3, 6, 9]`: kwadraat vergeten. `[1, 4, 9]`: kwadraat vóór het filter. `[9, 36, 81, 144]`: vier getallen.
+- Moment 4, `[3, 6, 9]`: kwadraat vergeten. `[1, 4, 9]`: filter vergeten. `[9, 36, 81, 144]`: vier getallen.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 

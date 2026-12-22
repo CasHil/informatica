@@ -18,7 +18,7 @@ Alle code is gedraaid met Python 3.11 of nieuwer.
 
 **c.** (T1) `[9, 36, 81]`. Van binnen naar buiten: `telwerk` geeft 1, 2, 3, ...; `deelbaar_door(3)` laat 3, 6, 9, ... door; `kwadraat` maakt er 9, 36, 81 van; `neem` pakt er drie.
 
-Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (kwadraat voor het filter), `[9, 36, 81, 144]` (te veel getallen).
+Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (filter vergeten), `[9, 36, 81, 144]` (te veel getallen).
 
 ## Opdracht 2
 

@@ -26,11 +26,11 @@
     "begrippen": [
       {
         "term": "Rondreisprobleem",
-        "uitleg": "De kortste route zoeken langs een aantal steden en weer terug. De enige zekere methode is alle routes proberen."
+        "uitleg": "De kortste route zoeken langs een aantal steden en weer terug. Alle routes proberen is de eenvoudigste zekere methode, maar die wordt al snel te traag. Er bestaan slimmere zekere methoden, maar ook die worden bij veel steden te traag."
       },
       {
         "term": "Rugzakprobleem",
-        "uitleg": "Kiezen welke voorwerpen je meeneemt, zodat de rugzak zoveel mogelijk oplevert zonder te zwaar te worden. De enige zekere methode is alle combinaties proberen."
+        "uitleg": "Kiezen welke voorwerpen je meeneemt, zodat de rugzak zoveel mogelijk oplevert zonder te zwaar te worden. Alle combinaties proberen is de eenvoudigste zekere methode, maar die wordt al snel te traag. Er bestaan slimmere zekere methoden, maar ook die worden bij veel voorwerpen te traag."
       },
       {
         "term": "Stopprobleem",

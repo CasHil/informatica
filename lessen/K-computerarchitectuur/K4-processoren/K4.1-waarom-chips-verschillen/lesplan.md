@@ -40,7 +40,7 @@ De doelen komen pas op slide 7: de klas ziet eerst met de chipkiezer dat geen ch
 
 Het langste stuk uitleg achter elkaar is slide 11 tot en met 13: 6 minuten, met een gok van de klas bij Moore en bij de warmte.
 
-> **Loopt de les uit?** Laat eerst ronde 3 van de chipkiezer vallen. Sla daarna slide 12 over en zeg alleen: "Een dubbele klok kost acht keer zoveel energie." Kort het zelfstandig werken in: havo alleen opdracht 2, vwo opdracht 3 en 4. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat eerst ronde 3 van de chipkiezer vallen. Sla daarna slide 12 over en zeg alleen: "Een dubbele klok vraagt acht keer zoveel vermogen, dus energie per seconde." Kort het zelfstandig werken in: havo alleen opdracht 2, vwo opdracht 3 en 4. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -81,7 +81,7 @@ Helpende vragen: "Waarom wint hier de langzame chip?", "Wat doen de andere kerne
 **Slides 11 tot 13, 6 minuten.**
 
 1. Slide 11, Moore: laat vooraf gokken: "Als het aantal transistors elke twee jaar verdubbelt, hoeveel zijn het er dan in 2022?" Klik door; een leerling vergelijkt de gok met de echte chip.
-2. Slide 12, warmte: vraag vóór de eerste klik: "Een kern op 2 GHz in plaats van 1 GHz: hoeveel keer zoveel energie?" Iedereen schrijft een getal op; het goede antwoord is 8.
+2. Slide 12, warmte: vraag vóór de eerste klik: "Een kern op 2 GHz in plaats van 1 GHz: hoeveel keer zoveel vermogen, dus energie per seconde?" Iedereen schrijft een getal op; het goede antwoord is 8.
 3. Slide 13: de conclusie. Meer transistors, maar de klok kan niet verder omhoog, dus komen er meer kernen.
 
 **Slide 15, 4 minuten.** 5 × x zonder en met `MAAL`: zes tegen drie instructies. "`MAAL` kost de chip een vermenigvuldiger, een stapel optellers zoals in K2.2 en K2.4, en duurt langer dan `TEL`. Kost `MAAL` drie slagen, dan is het 6 tegen 5. Kost hij vijf slagen, dan wint het programma zonder `MAAL`."

@@ -18,15 +18,15 @@
     "onderschriften": [
       "Vier lege vakken. Een zelfrijdende auto komt een fietser tegen.",
       "Waarnemen: camera en radar leveren ruwe meetwaarden. De auto weet nog niet wat hij ziet.",
-      "Leren: uit duizenden voorbeelden weet de auto dat dit patroon van getallen een fietser is.",
+      "Leren: de auto heeft vooraf uit duizenden voorbeelden geleerd hoe een fietser eruitziet. Daardoor kan hij die nu herkennen.",
       "Redeneren: een fietser kan oversteken, en dan is remmen veiliger. De auto kiest wat hij gaat doen.",
       "Handelen: de rem gaat aan. De auto voert het besluit uit.",
       "Na het remmen is de situatie anders. De auto kijkt opnieuw of de weg vrij is en begint weer bij waarnemen."
     ],
     "opdrachten": [
       {
-        "vraag": "Welk vak hoort bij „dit patroon is een fietser”?",
-        "antwoord": "Leren. Waarnemen levert alleen ruwe meetwaarden. Dat die waarden een fietser zijn, weet de auto uit duizenden voorbeelden."
+        "vraag": "Welk vak hoort bij „uit duizenden voorbeelden leren hoe een fietser eruitziet”?",
+        "antwoord": "Leren. Dat gebeurde vooraf. Nu in de camerabeelden een fietser herkennen, is waarnemen."
       },
       {
         "vraag": "Klik naar het eind. Waarom loopt er een pijl terug naar waarnemen?",
