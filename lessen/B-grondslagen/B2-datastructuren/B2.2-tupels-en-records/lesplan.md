@@ -51,7 +51,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten. Sl
 **Slide 2, 3 minuten.** Een dictionary en een lijst met dezelfde gegevens, en `print(leerling["klas"], rij[1])`. Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: C (`4a 4a`). De sleutel `"klas"` en de index 1 komen allebei op de klas uit.
-- A (foutmelding): denkt dat dictionary en lijst niet in één `print` kunnen. B (`Noor 4a`): telt vanaf 1. D (`4a Noor`): haalt de twee door elkaar.
+- A (foutmelding): denkt dat dictionary en lijst niet in één `print` kunnen. B (`Noor 4a`): haalt de volgorde of de twee waarden door elkaar. D (`4a Noor`): telt vanaf 1.
 
 Daarna twee vragen, mondeling. Wacht drie seconden en kies een leerling met een naamstokje.
 
@@ -135,7 +135,7 @@ Op de slide staat:
 - Havo: opdracht 1, 2, 3 en 4. Vwo: opdracht 2, 3, 4, 5a en 5b.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Opdracht 5c of 7.
+- Klaar? Opdracht 5c, op papier.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 onder de 80%, laat da
 
 - **Havo:** tupel, record en rij onderscheiden, een record als dictionary schrijven en lezen, code voorspellen. De nadruk ligt op de drie vragen.
 - **Vwo:** schrijft ook een functie op een rij van records (opdracht 5c) en bouwt het record als klasse (opdracht 6). Daar vergelijkt vwo op elegantie: een typfout geeft een `KeyError` of een `AttributeError`, en bij een klasse kent de editor de namen.
-- **Sneller klaar:** opdracht 7, `namedtuple`: een tupel met namen is een record dat je niet kunt veranderen.
+- **Sneller klaar:** opdracht 5c in de les; thuis opdracht 7, `namedtuple`: een tupel met namen is een record dat je niet kunt veranderen.
 - **Meer steun nodig:** vul bij opdracht 2 de eerste regel van de tabel samen in en laat de leerling bij opdracht 1 de drie vragen uit het kader hardop lezen.
 
 ## Misconcepties

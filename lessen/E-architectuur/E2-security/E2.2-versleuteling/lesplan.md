@@ -154,7 +154,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 4a en 4b. Een rek
 
 Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 4) of "Hoe controleer je dat?" (opdracht 3). Huiswerk kost havo ongeveer 18 minuten en vwo ongeveer 30 minuten; opdracht 5 vraagt een computer.
 
-**Slide 19, vwo, 2 minuten.** Daan en Yara spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. Zeg: "Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen." Bij p = 23 kan dat wel: opdracht 4c.
+**Slide 19, vwo, 2 minuten.** Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. Zeg: "Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen." Bij p = 23 kan dat wel: opdracht 4c.
 
 ## Afsluiting (exit-ticket)
 

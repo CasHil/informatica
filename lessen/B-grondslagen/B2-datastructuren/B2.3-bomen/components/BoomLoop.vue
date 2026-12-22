@@ -81,7 +81,7 @@ const s = computed(() => stappen.value[stap.value])
 // Smal scherm: de tekening is zo breed als het scherm (schaal 1) en de knopen worden smaller (op 960 breed: de oude maten).
 const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const BREED = computed(() => Math.min(880, stageBreedte.value - 40))
-const HOOG = 230
+const HOOG = computed(() => Math.max(230, 28 + Math.max(...boom.value.alle.map((k) => k.diep)) * 52 + 28))
 const dx = computed(() => BREED.value / boom.value.alle.length)
 const straal = computed(() => Math.min(22, Math.floor(dx.value / 2) - 2))
 const px = (k: Knoop) => (k.pos + 0.5) * dx.value

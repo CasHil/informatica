@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo lees je de regels.** Een woord in hoofdletters is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan. Je vervangt steeds het meest linkse hoofdletterwoord. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is het woord waar je mee begint.
+> **Zo lees je de regels.** Een symbool dat links van een pijl staat, zoals SOM, LETTER of CIJFER, is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan, ook de A, B en C in de Stallingtaal. Je vervangt steeds de meest linkse nonterminal. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is het woord waar je mee begint.
 
 ## Opdracht 1: maak woorden met de Stallingtaal
 

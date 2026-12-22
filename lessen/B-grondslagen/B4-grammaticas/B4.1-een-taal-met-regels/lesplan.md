@@ -123,7 +123,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A, B of D: de leerling stopt bij een vast aantal. Vraag: "Wat houdt me tegen om er nog een plus aan te hangen?"
 - Moment 3b, ja: de leerling ziet een grammatica als een lijst van woorden.
 - Moment 4: A7 (te kort), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters).
-- Moment 5, C: letters bij de cijfers; dan is D5E een woord. A of D: de leerling ziet de regels als één blok.
+- Moment 5, C: letters bij de cijfers; dan is A5E een woord. A of D: de leerling ziet de regels als één blok.
 
 **Slides 15 en 16, 7 minuten: werkblad opdracht 1.**
 

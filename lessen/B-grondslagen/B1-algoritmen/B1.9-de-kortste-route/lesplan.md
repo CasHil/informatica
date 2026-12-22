@@ -104,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Hoe lang is de route A, C, E, F? | B (12) | 3 | Wijs de kanten aan: 6 + 4 + 2 |
-| 1b | 9 | Een plattegrond van de stad, op schaal getekend. Is dat een graaf? (ja of nee) | Nee | 3 | Herhaal: een graaf heeft knopen, kanten en gewichten; een plattegrond heeft ook vorm en schaal |
+| 1b | 9 | Kaart 1 opnieuw getekend: knopen op andere plekken, dezelfde kanten en gewichten. Nog dezelfde graaf? (ja of nee) | Ja | 3 | Herhaal: alleen de knopen, kanten en gewichten tellen, niet de plek op de tekening |
 | 2 | 11 | Welke knoop zet je nu vast? (schrijf de naam) | C | 1 | Slide 10, klik 4: de regel hardop |
 | 2b | 11 | Na klik 1 heeft D afstand 7, via A. Ligt D vast? (ja of nee) | Nee | 1 | Herhaal: pas als D de kleinste afstand heeft van wat niet vastligt, ligt hij vast |
 | 3 | 12 | X vast met 5, kant 4, Y heeft 11. Wat wordt Y? | A (9) | 1 | Slide 10, klik 5: "Is het via mij korter?" |
@@ -115,7 +115,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A (11): geeft de kortste route, niet de gevraagde. C of D: een gewicht verkeerd gelezen.
-- Moment 1b, ja: de leerling ziet een graaf als een plattegrond.
+- Moment 1b, nee: de leerling ziet een graaf als een plattegrond.
 - Moment 2b, ja: de leerling denkt dat een opgeschreven afstand definitief is.
 - Moment 3b, ja: de leerling haalt het gewicht van één kant door elkaar met de afstand.
 - Moment 2, B: al vast. D: de volgende in de tabel. E: het laatst bijgewerkt. F: het einddoel.
@@ -164,13 +164,13 @@ Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. W
 - **Havo:** het algoritme met de hand op een kaart van zeven knopen, het tegenvoorbeeld van 2c en een graaf in de eigen omgeving (opdracht 4).
 - **Vwo:** opdracht 3 (waarom negatieve gewichten de redenering breken) en opdracht 5 (het aantal routes verdubbelt met elke ruit; de aanloop naar B1.10).
 - **Sneller klaar:** opdracht 4a op papier, of opdracht 6 op de computer.
-- **Meer steun nodig:** vul bij opdracht 1 ronde 1 en 2 samen in, en laat bij opdracht 2 alleen ronde 1 tot en met 4 en de route doen.
+- **Meer steun nodig:** vul bij opdracht 1 ronde 1 en 2 samen in, en doe bij opdracht 2 ook ronde 1 en 2 samen; daarna maakt de leerling de tabel af en schrijft de route op.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Graaf | graaf | Knopen met kanten ertussen, met een gewicht bij elke kant | Metrokaart: stations, verbindingen, reistijden | Een plattegrond op schaal |
+| Graaf | graaf | Knopen met kanten ertussen; in deze les met een gewicht bij elke kant | Metrokaart: stations, verbindingen, reistijden | Een plattegrond op schaal |
 | Afstand | afstand | De kortste route vanaf het begin die je tot nu toe kent | D eindigt op slide 10 op 6 | Het gewicht van één kant |
 | Vast | vast | Een knoop waarvan de afstand niet meer verbetert | B met 3 op slide 10 | D met 7 na klik 1 |
 

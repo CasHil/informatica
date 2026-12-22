@@ -33,7 +33,7 @@ print(leerling["klas"], rij[1])
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13 en D1.16: een lijst opvragen met een index, een dictionary met een sleutel. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: beide keren komt "4a" uit, de ene keer met de sleutel "klas", de andere keer met index 1.
-Wie A kiest, denkt dat een dictionary en een lijst niet samen in één print mogen, of leest `rij[1]` niet. Wie B kiest, begint bij 1 te tellen of wisselt de volgorde van de print om. Wie D kiest, haalt de twee regels door elkaar.
+Wie A kiest, denkt dat een dictionary en een lijst niet samen in één print mogen, of leest `rij[1]` niet. Wie B kiest, haalt de volgorde van de print of de twee waarden door elkaar. Wie D kiest, begint bij 1 te tellen.
 Tweede vraag, mondeling, een traceervraag uit D1.17 (een eerdere unit): `leerlingen = [{"naam": "Noor"}, {"naam": "Daan"}]` en `print(leerlingen[1]["naam"])`. "Wat komt eruit?" Daan. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 Derde vraag, mondeling, uit B2.1: "Hoeveel stappen kost het om index 500 uit een rij van 1000 namen op te vragen?" Eén.
 Ik zeg erbij: "Twee manieren om dezelfde gegevens op te schrijven, en je merkt het verschil pas als je zoekt. Daar gaat de les over."
@@ -294,7 +294,7 @@ De andere drie situaties staan op de visualisatiepagina en kunnen thuis.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 5c of 7.
+Klaar? Maak opdracht 5c, op papier.
 
 </div>
 
@@ -302,7 +302,7 @@ Klaar? Maak opdracht 5c of 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Ik begin pas als controle 3 en 4 goed gingen. Ging controle 4 slecht, dan doe ik opdracht 1 eerst klassikaal op het bord en wordt opdracht 4 voor havo huiswerk.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c of 7, met een computer).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c, op papier).
 Tijdsindeling: havo opdracht 1 (3 minuten), 2 (4), 3 (3) en 4 (3). Vwo opdracht 2 (3 minuten), 3 (2), 4 (3) en 5a en 5b (5).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Feedbackvragen: bij opdracht 2 en 3 "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 -->

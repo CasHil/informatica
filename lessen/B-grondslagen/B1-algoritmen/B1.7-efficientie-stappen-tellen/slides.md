@@ -236,7 +236,7 @@ Klaar? Maak opdracht 7.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag.
+ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag. Opdracht 7 (voor wie klaar is) vraagt een laptop met Python.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo maakt van opdracht 3 onderdeel a tot en met d; 3e en 3f zijn huiswerk.
@@ -248,7 +248,7 @@ Huiswerk havo: opdracht 3e, 3f en 6a (ongeveer 20 minuten). Vwo: opdracht 3 en 6
 # Laat zien wat je meeneemt
 
 1. Lineair zoeken in 500 getallen: 500 stappen, binair zoeken: 9. En bij 1000 en bij 2000?
-2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Waarom?
+2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Hoe heet die groei, en waarom?
 3. K doet 300 stappen bij n = 10 en groeit lineair. L doet er 20 en groeit kwadratisch. Wie wint bij n = 320?
 
 <!--

@@ -206,7 +206,7 @@ UITLEG stap 2 (0:14 tot 0:15). Eén nieuw idee: de tweede soort symbool.
 "Terminal" komt van "eindpunt": hier eindigt de afleiding. Een woord van de taal bestaat alleen uit terminals.
 Vraag: "Welke terminals staan in de machine?" De cijfers 0 tot en met 9 en het plusteken.
 Daarna een nieuw geval: "Welke terminals staan in CIJFER → 7?" Goed: alleen de 7.
-Handig voor de leerling: hoofdletters zijn nonterminals, de rest zijn terminals. In deze les houden we die afspraak aan.
+Handig voor de leerling: een nonterminal staat links van een pijl; al het andere is een terminal.
 -->
 
 ---
@@ -272,6 +272,8 @@ Minder dan 80% goed: nog één keer samen bouwen op het bord: 5+1.
 
 <div class="rg">
 
+**SOM** → **CIJFER**
+
 **SOM** → **CIJFER** `+` **SOM**
 
 </div>
@@ -284,13 +286,13 @@ Minder dan 80% goed: nog één keer samen bouwen op het bord: 5+1.
 
 <style>
 .zin code { font-size: 36px; }
-.rg p { font-size: 52px; margin: 0.5em 0 0.6em; }
+.rg p { font-size: 52px; margin: 0.3em 0; }
 .rg code { font-size: 46px; }
 </style>
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: een regel waar dezelfde nonterminal rechts weer in staat.
-"Kijk naar rechts: daar staat SOM weer. Elke keer dat ik die regel kies, komt er een plus en een cijfer bij. Ik mag dat zo vaak doen als ik wil."
+"Kijk naar rechts: daar staat SOM weer. Elke keer dat ik die regel kies, komt er een plus en een cijfer bij. Ik mag dat zo vaak doen als ik wil. Met de bovenste regel stop ik."
 Klik: dit zijn woorden die uit één cijfer worden gebouwd. De regel is een herhaling in één regel, net als een while-lus in Python.
 Een regel maakt zo een taal die nooit af is, terwijl de grammatica zelf maar twee regels heeft.
 -->
@@ -347,7 +349,7 @@ clicks: 1
 <!--
 CONTROLE 5 (0:30 tot 0:33), doel 3. Wisbordjes.
 Goed: B. Alleen de regel voor LETTER verandert; de rest van de taal blijft.
-Wie A kiest, wijzigt de vorm van het hele woord. Wie C kiest, zet de letters bij de cijfers: dan is D5E een woord. Wie D kiest, ziet de regels nog als één blok.
+Wie A kiest, wijzigt de vorm van het hele woord. Wie C kiest, zet de letters bij de cijfers: dan is A5E een woord, en D12 nog steeds niet. Wie D kiest, ziet de regels nog als één blok.
 Vervolgvraag: "Wat als de stalling ook plekken met drie cijfers krijgt, zoals A007?" Dan verandert de vorm: PLEK → LETTER CIJFER CIJFER CIJFER (of een extra regel). Dat is werkblad opdracht 3.
 Minder dan 80% goed: opdracht 3a samen doen vóór het zelfstandig werken.
 -->

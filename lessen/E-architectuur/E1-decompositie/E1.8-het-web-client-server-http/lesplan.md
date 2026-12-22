@@ -39,7 +39,7 @@ De doelen komen pas op slide 6: de klas schrijft eerst zelf een verzoek bij een 
 | 0:38 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten, en vanaf klik 3 voorspelt de klas de volgende regel.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten, en vóór klik 3 voorspelt de klas welke verzoeken er nu komen.
 
 > **Loopt de les uit?** Sla slide 12 over en noem het eerste cijfer in één zin bij slide 13. Kort daarna het zelfstandig werken in: opdracht 4 (havo) en 5 (vwo) worden huiswerk. Sla het ontdekken en het exit-ticket nooit over.
 
@@ -88,7 +88,7 @@ Zeg bij slide 3 dat het antwoord een ingekort voorbeeld is: het echte heeft meer
 | 3 | "Ik lees de HTML en zie drie bestanden. Voor elk stuur ik een verzoek, en die lopen tegelijk." |
 | 4 | "Nu is alles binnen en is de pagina compleet. De tekst zie je vaak al eerder, plaatjes komen erbij. Eén pagina, vier verzoeken." |
 
-Vanaf klik 3 voorspelt de klas de volgende regel. Laat daarna, als het kan, het tabblad Netwerk in de ontwikkelaarstools zien (F12).
+Vóór klik 3 voorspelt de klas welke verzoeken er nu komen. Laat daarna, als het kan, het tabblad Netwerk in de ontwikkelaarstools zien (F12).
 
 ## Begeleide inoefening en controle van begrip
 

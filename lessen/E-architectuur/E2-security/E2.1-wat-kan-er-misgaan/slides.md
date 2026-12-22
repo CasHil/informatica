@@ -186,7 +186,7 @@ clicks: 4
 
 - Diefstal, verlies of een schijfcrash: fysieke laag
 - Afluisteren of onderscheppen van pakketjes: logische laag
-- Overbelasting door nepverkeer, een DDoS-aanval: logische laag
+- Overbelasting door drukte of een DDoS-aanval: logische laag
 - Misbruik van een fout, zoals SQL-injectie: toepassingslaag
 
 </Stagger>

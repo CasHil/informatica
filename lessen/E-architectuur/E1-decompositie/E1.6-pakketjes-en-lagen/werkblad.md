@@ -95,7 +95,7 @@ Yara stuurt voor elk pakketje dat aankomt een korte bevestiging terug: "stuk 2 o
 
 ## Opdracht 7: vijf en zeven lagen (extra)
 
-> **Andere modellen.** Ons model heeft vier lagen. Het TCP/IP-model heeft er vijf: het splitst onze laag verbinding in **datalink** (de afspraken tussen twee buren) en **fysiek** (de kabel of het radiosignaal zelf). Het OSI-model heeft zeven lagen.
+> **Andere modellen.** Ons model heeft vier lagen. Zo wordt het TCP/IP-model ook vaak beschreven. In dit vak gebruiken we voor TCP/IP de versie met vijf lagen: die splitst onze laag verbinding in **datalink** (de afspraken tussen twee buren) en **fysiek** (de kabel of het radiosignaal zelf). Het OSI-model heeft zeven lagen.
 
 Een pakketje gaat over een netwerkkabel. Welke laag hoort bij de kabel zelf in ons model? En in het TCP/IP-model?
 

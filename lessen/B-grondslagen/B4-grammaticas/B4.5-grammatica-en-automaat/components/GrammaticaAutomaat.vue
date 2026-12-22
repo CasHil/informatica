@@ -71,7 +71,7 @@ const markeer = computed(() => (nu.value && nu.value.eind ? [nu.value.eind] : []
   transition: opacity 0.3s ease, background-color 0.3s ease;
 }
 .ga-regel.is-nu { background: var(--c-sunflower); }
-.ga-regel.is-weg { color: #5F5D84; }
+.ga-regel.is-weg { visibility: hidden; }
 @container dia (max-width: 700px) {
   .ga { grid-template-columns: 1fr; row-gap: 12px; }
 }

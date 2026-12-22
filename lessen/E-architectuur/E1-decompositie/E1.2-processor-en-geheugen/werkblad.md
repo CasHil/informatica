@@ -110,7 +110,7 @@ Zo staat het geheugen aan het begin:
 
 .................................................................................................
 
-**b.** Probeer het met alleen A. Waarom lukt dat niet?
+**b.** Probeer het met alleen A, en gebruik van het geheugen alleen adres 0 en 1. Waarom lukt dat niet?
 
 **c.** Waarom bestaat een computer niet alleen uit razendsnel werkgeheugen? Geef twee redenen. Gebruik de woorden *werkgeheugen* en *opslag*.
 

@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Een graaf** bestaat uit **knopen** (de plaatsen), **kanten** (de wegen ertussen) en **gewichten** (het getal bij een kant: minuten, meters, euro's). Twee knopen met een kant ertussen zijn **buren**.
+> **Een graaf** bestaat uit **knopen** (de plaatsen) en **kanten** (de verbindingen ertussen). In deze les hoort bij elke kant ook een **gewicht** (het getal bij een kant: minuten, meters, euro's). Twee knopen met een kant ertussen zijn **buren**.
 
 > **Zo werkt het algoritme van Dijkstra.** Je houdt per knoop de **afstand** bij (de kortste route vanaf het begin die je tot nu toe kent) en de knoop waar je vandaan komt (**via**).
 >
