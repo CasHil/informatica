@@ -63,7 +63,7 @@ Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "s
 
 ## Stap 2: het model
 
-**a.** Teken het toestandsdiagram, hieronder of op een apart blad. Gebruik minstens drie toestanden. Schrijf op elke pijl een voorwaarde die de sensor of de klok kan zien. Bij de kamer en de plantenbak hoort er een toestand `fout` bij: de sensor geeft een onmogelijke waarde.
+**a.** Teken het toestandsdiagram, hieronder of op een apart blad. Gebruik bij de kamer en de plantenbak minstens drie toestanden; bij de slagboom zijn twee genoeg. Schrijf op elke pijl een voorwaarde die de sensor of de klok kan zien. Bij de kamer en de plantenbak hoort er een toestand `fout` bij: de sensor geeft een onmogelijke waarde.
 
 **b.** Vul de regelkring in.
 

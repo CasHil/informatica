@@ -40,7 +40,8 @@ const nu = computed(() => (klik.value > 0 ? rijen.value[klik.value - 1] : null))
     <p class="ev-zin" v-if="nu">
       <template v-if="nu.uitkomst === 'blijft gelijk'">Vraag en nodig zijn gelijk: dit is waar de kamer blijft.</template>
       <template v-else-if="nu.t >= DOEL">Op het doel vraagt de regelaar niets, maar de kamer verliest wel warmte.</template>
-      <template v-else>De verwarming levert meer dan er wegloopt: de kamer wordt warmer.</template>
+      <template v-else-if="nu.uitkomst === 'stijgt'">De verwarming levert meer dan er wegloopt: de kamer wordt warmer.</template>
+      <template v-else>Er loopt meer warmte weg dan de verwarming levert: de kamer koelt af.</template>
     </p>
   </div>
 </template>

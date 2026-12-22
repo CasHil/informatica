@@ -144,7 +144,7 @@ Wie bij controle 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdrac
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Noem de vier lagen, van buiten naar binnen. (doel 1: verbinding, internet, transport, toepassing, met minstens twee protocollen)
+1. Noem de vier lagen, van buiten naar binnen, met bij twee lagen een protocol. (doel 1: verbinding, internet, transport, toepassing, met minstens twee protocollen)
 2. Een router stuurt een pakketje door. Welke kop is nieuw? (doel 2: de kop verbinding)
 3. Waarom hoeft een app niets te weten van wifi of een kabel? (doel 3: elke laag gebruikt alleen zijn eigen kop; de lagen eronder regelen het)
 4. Wat snap je nog niet helemaal?

@@ -194,6 +194,8 @@ class _Display:
 
     def _toon(self, wat):
         _aanroep()
+        for naam in [n for n in _laatste if n.startswith("pixel(")]:
+            del _laatste[naam]
         _log("display", wat)
 
     def show(self, wat, delay=400, wait=True, loop=False, clear=False):
@@ -216,6 +218,7 @@ class _Display:
         if not (0 <= waarde <= 9):
             raise ValueError("brightness out of bounds")
         self.pixels[y][x] = waarde
+        _laatste.pop("display", None)
         _log(f"pixel({x},{y})", str(waarde))
 
     def get_pixel(self, x, y):

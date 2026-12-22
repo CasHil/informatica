@@ -27,10 +27,9 @@ const nu = computed(() => (n.value >= 1 && n.value <= props.stappen.length ? n.v
 
 function stand(v: number): string {
   if (nu.value >= 0 && props.stappen[nu.value].vakjes.includes(v)) return props.stappen[nu.value].ok ? 'is-nu' : 'is-fout'
-  for (let i = 0; i < Math.min(n.value, props.stappen.length); i++) {
-    if (props.stappen[i].vakjes.includes(v)) return props.stappen[i].ok ? 'is-goed' : 'is-fout'
-  }
-  return ''
+  const getoond = props.stappen.slice(0, n.value).filter((s) => s.vakjes.includes(v))
+  if (getoond.some((s) => !s.ok)) return 'is-fout'
+  return getoond.length ? 'is-goed' : ''
 }
 </script>
 

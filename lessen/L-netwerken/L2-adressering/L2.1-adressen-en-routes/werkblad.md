@@ -49,7 +49,7 @@ Passende regels: ................ Gaat naar: ........
 | /29 | | |
 | /16 | | |
 
-**b.** Bereken de kleinste lengte die past bij 2000 apparaten en bij 200 apparaten. Schrijf je rekenwerk op.
+**b.** Je wilt een zo klein mogelijk netwerk waar alle apparaten in passen. Bereken welke lengte daarbij hoort voor 2000 apparaten en voor 200 apparaten. Schrijf je rekenwerk op.
 
 **c.** (extra) Leg uit waarom je een gezin met 6 apparaten niet gewoon /8 geeft.
 

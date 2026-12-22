@@ -282,7 +282,7 @@ clicks: 4
 
 <div v-click class="les-stap">
 
-**2. Wat doet hij?** Hij leest alles wat je verstuurt.
+**2. Wat doet hij?** Hij leest alles wat niet versleuteld is.
 
 </div>
 
@@ -306,7 +306,7 @@ clicks: 4
 <!--
 VOORDOEN (0:26 tot 0:30). Ik denk hardop. Bij elke klik zeg ik letterlijk:
 Klik 1: "Eerst vraag ik: waar zit hij? Mijn pakketje gaat van mijn telefoon naar de wifi van het café. Wie op die wifi kan meekijken, zit dus aan het begin van de route."
-Klik 2: "Wat doet hij? Hij leest alleen. Hij verandert niets en houdt niets tegen."
+Klik 2: "Wat doet hij? Hij leest alleen. Hij verandert niets en houdt niets tegen. Een bank versleutelt de verbinding; hoe dat helpt, zie je in L4.2."
 Klik 3: "Welke eigenschap? Een vreemde ziet wat hij niet mag zien: vertrouwelijkheid. Er is niets veranderd en alles komt nog aan."
 Klik 4: "Passief of actief? Hij raakt het pakketje niet aan, dus passief. Daarom merk ik het nooit."
 Dan: "Mijn vier vragen: plek, wat doet hij, eigenschap, passief of actief. Die gebruiken jullie nu zelf." Bij klik 3 en 4 laat ik de klas het antwoord eerst zeggen.

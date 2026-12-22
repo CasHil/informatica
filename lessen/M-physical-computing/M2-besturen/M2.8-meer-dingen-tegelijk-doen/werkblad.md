@@ -86,7 +86,7 @@ Dit doe je op papier. Een programma heeft vier taken die elke ronde iets doen al
 
 ## Opdracht 6: de taken op de micro:bit (extra)
 
-Zet `taken_2_klok.py` op de micro:bit, met Mu of de online editor. Linksboven knippert de lamp, rechtsonder gaat een lampje aan als je knop A indrukt. Druk kort en daarna heel kort. Vervang dan `sleep(10)` door `sleep(1000)`.
+Zet `taken_2_klok.py` op de micro:bit, met Mu of de online editor. Linksboven knippert de lamp. Druk je op knop A, dan gaat rechtsonder een lampje aan, en dat blijft aan. Druk een keer kort, druk op de resetknop achterop en druk daarna heel kort. Reset vóór elke nieuwe poging. Vervang dan `sleep(10)` door `sleep(1000)`.
 
 **a.** Wat zie je bij een heel korte knopdruk als de sleep 10 ms is? ........
 

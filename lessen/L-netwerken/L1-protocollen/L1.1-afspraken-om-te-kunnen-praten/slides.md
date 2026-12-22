@@ -212,7 +212,7 @@ class: cols-2-slide
 - Eén regel per bericht
 - HOI naam, BESTEL aantal soort, DAG
 - Opdracht in hoofdletters
-- Aantal: een cijfer van 1 tot 9
+- Aantal: een cijfer van 1 tot en met 9
 
 </div>
 <div>
@@ -247,7 +247,7 @@ clicks: 4
   :stappen="[
     { vraag: 'Bekende opdracht in hoofdletters?', vakjes: [0], ok: true },
     { vraag: 'Drie delen: opdracht, aantal, soort?', vakjes: [0, 1, 2], ok: true },
-    { vraag: 'Aantal is een cijfer van 1 tot 9?', vakjes: [1], ok: false },
+    { vraag: 'Aantal is een cijfer van 1 tot en met 9?', vakjes: [1], ok: false },
   ]"
   uit="FOUT aantal"
 />

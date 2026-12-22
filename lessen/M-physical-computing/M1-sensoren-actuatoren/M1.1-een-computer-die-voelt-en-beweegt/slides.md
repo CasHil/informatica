@@ -242,7 +242,7 @@ const programma = (inv) => ({ leds: inv.a ? HAPPY : Array(25).fill(0) })
 
 <!--
 VOORDOEN (vervolg). Bedien deze slide in het venster dat de klas ziet. Dit is de simulatie: dezelfde programma-uitleg, zonder micro:bit.
-Eerst voorspelt de klas: "Wat zie ik als ik A indruk?" De klas let op het display bij A in en bij A uit. Dan zet ik A aan en weer uit. Een leerling verklaart waarom het display leeg wordt bij loslaten (de else). De simulatie onthoudt niets; de echte micro:bit ook niet, tenzij het programma het zegt (zie werkblad, opdracht 2a).
+Eerst voorspelt de klas: "Wat zie ik als ik A indruk?" De klas let op het display bij A in en bij A uit. Dan zet ik A aan en weer uit. Een leerling verklaart waarom het display leeg wordt bij loslaten (de else). Het display van de echte micro:bit onthoudt het laatste plaatje: het wordt pas leeg als het programma dat zegt, hier met de `else` (zie werkblad, opdracht 2a).
 Ik zeg: "Ik doe nu niets met een knop. Ik zet de invoer, het programma beslist, de uitvoer volgt."
 -->
 

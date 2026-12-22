@@ -36,9 +36,8 @@ const pad = computed(() => {
   let d = `M 0 ${hoogte}`
   for (let i = 0; i < perioden; i++) {
     const x = i * p
-    if (duty.value > 0) d += ` L ${x} 8 L ${x + hoogDeel} 8 L ${x + hoogDeel} ${hoogte}`
-    if (duty.value < 100) d += ` L ${x + p} ${hoogte}`
-    else d += ` L ${x + p} 8`
+    if (duty.value > 0) d += ` L ${x} 8 L ${x + hoogDeel} 8`
+    if (duty.value < 100) d += ` L ${x + hoogDeel} ${hoogte} L ${x + p} ${hoogte}`
   }
   return d
 })

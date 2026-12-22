@@ -168,7 +168,7 @@ clicks: 4
 <span v-after style="font-size: 24px; padding-left: 16px">digitaal</span>
 <code style="font-size: 23px; font-weight: 700; background: none; padding: 0">display.read_light_level()</code>
 <b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 tot 255</b>
-<span v-after style="font-size: 24px; padding-left: 16px">256 stappen</span>
+<span v-after style="font-size: 24px; padding-left: 16px">analoog</span>
 <code style="font-size: 23px; font-weight: 700; background: none; padding: 0">pin0.read_analog()</code>
 <b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 tot 1023</b>
 <span v-after style="font-size: 24px; padding-left: 16px">analoog</span>
@@ -176,7 +176,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: digitaal is twee waarden, analoog is veel waarden. Eerst voorspelt de klas: ze schrijft voor elke rij het bereik op een papiertje. Dan klik ik.
-Klik 1: een knop is ingedrukt of niet. Klik 2: read_digital() geeft 0 of 1, hetzelfde idee voor een pin. Klik 3: de lichtsensor van de micro:bit geeft 256 stappen. Klik 4: read_analog() geeft 1024 stappen, 0 tot en met 1023.
+Klik 1: een knop is ingedrukt of niet. Klik 2: read_digital() geeft 0 of 1, hetzelfde idee voor een pin. Klik 3: de lichtsensor van de micro:bit geeft 256 verschillende waarden, 0 tot en met 255. Klik 4: read_analog() geeft 1024 verschillende waarden, 0 tot en met 1023.
 Klik 1 tot 4 laten elke keer de uitkomst en het woord ernaast zien.
 Ik zeg: "Digitaal: twee waarden. Analoog: een heel bereik. De computer zet een spanning om in een getal; hoe fijner de stappen, hoe nauwkeuriger."
 Wat er niet bij komt: hoe die omzetting werkt (alleen voor vwo, opdracht 7). En ruis, dat komt in M1.4.

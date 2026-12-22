@@ -100,7 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 0 | 4 | Mondeling: de slagboom met `RONDE = 2000` haalt dag 1 en mist dag 2. Is die robuust? | Nee: hij mist een andere dag | 1 | Terug naar slide 3: op welke dag viel de eis, en wat zegt dat? |
 | 1 | 9 | De toets zegt fout op dag 2. Wat doe je eerst? | B (eis en zoekgebied bepalen) | 2 | Samen de slagboom van slide 3: welke eis, welk getal? |
 | 2 | 11 | Wat hoort in een demo? | D (voorspel, draai, vergelijk) | 3 | Terug naar slide 3: eerst voorspellen, dan klikken |
-| 3 | 12 | De toets zegt K1 fout na je verbetering. Wat schrijf je op? | A (eis, scenario en getal) | 2 | Op het bord: "K1, scenario 2, 3 graden te laag, ronde 1000 geprobeerd" |
+| 3 | 12 | De toets zegt K1 fout na je verbetering. Wat schrijf je op? | A (eis, scenario en getal) | 2 | Op het bord: "K1, scenario 1, 16,8 s buiten 19 tot 21 graden, ronde 6000 geprobeerd" |
 
 Wat een fout antwoord betekent:
 
@@ -109,7 +109,7 @@ Wat een fout antwoord betekent:
 - Moment 2, A: leest voor. B: slaat de besturing over. C: bouwt iets nieuws in de demo.
 - Moment 3, B: laat het gebrek weg. C: vaag ("bijna goed"). D: geeft de toets de schuld zonder bewijs.
 
-Mijlpaal 5 teken je af tijdens het practicum: de toets is op alle scenario's gedraaid, één fout is verbeterd (of het gebrek staat in de eindbalans) en de eindbalans is ingevuld. Doe eerst mijlpaal 4 bij wie die nog mist: een regelvraag aan elke leerling (de vragen staan onder Beoordeling).
+Mijlpaal 5 teken je af tijdens het practicum: de toets is op alle scenario's gedraaid, één fout is verbeterd (of het gebrek staat in de eindbalans) en de eindbalans is ingevuld. Stel daarbij aan elke leerling een regelvraag (regelvraag 2; de vragen staan onder Beoordeling). Wie mijlpaal 4 nog mist, krijgt eerst regelvraag 1.
 
 ## Zelfstandig werken
 
@@ -173,7 +173,7 @@ Het practicum levert één cijfer per leerling op. Hoe zwaar het meetelt, staat 
 
 **Havo en vwo.** Het model is hetzelfde. Havo: één ronde bepaald en de som uitgelegd; het onderzoek naar de ronde is geen eis. Vwo: een onderzoek met drie waarden, en bij onderdeel 5 een eigen scenario (stap 5) om op niveau 3 uit te komen. Een havoleerling die die extra's doet, mag niveau 3 halen.
 
-**Onderdeel 7:** het gemiddelde van de regelvragen bij mijlpaal 4 en 5, naar beneden afgerond; reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt.
+**Onderdeel 7:** het gemiddelde van de regelvragen bij mijlpaal 4 en 5. Komt dat op een half uit, dan bepaalt reflectievraag 2 of je naar boven of naar beneden afrondt.
 
 **Het cijfer.** Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal aantal punten : 100), op één decimaal. Alles op niveau 1 geeft 33,3 punten (4,0), alles op niveau 2 geeft 66,7 (7,0), alles op niveau 3 geeft 100 (10,0). Een 5,5 ligt bij 50 punten.
 

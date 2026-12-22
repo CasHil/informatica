@@ -41,7 +41,7 @@
         "antwoord": "De beschikbaarheid: het briefje is niet beschikbaar voor de bank."
       }
     ],
-    "kern": "Een slecht tussenstation kan lezen (vertrouwelijkheid), veranderen of vervalsen (integriteit) en tegenhouden (beschikbaarheid). Alleen bij lezen merkt niemand er iets van."
+    "kern": "Een slecht tussenstation kan lezen (vertrouwelijkheid), veranderen of vervalsen (integriteit) en tegenhouden (beschikbaarheid). Meelezen merk je niet. Veranderen, vervalsen en tegenhouden kunnen opvallen, maar dat hoeft niet."
   },
   {
     "component": "Tussenman",

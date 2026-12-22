@@ -214,7 +214,7 @@ Heeft minder dan 80% het goed, dan klik ik de tijdlijn van de vorige slide nog e
 -->
 
 ---
-clicks: 2
+clicks: 1
 ---
 
 # Samen: zoek het adres op je werkblad
@@ -232,7 +232,7 @@ Loket U, via P en R.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Ik doe 1a voor (1 minuut): "shop.bakkerij.example. Eindigt op .example, dus P zegt: naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21."
 Wij doen 1b in tweetallen (2 minuten): mail.fietsclub.example. Jij doet 1c alleen (2 minuten): www.bakkerij.test, met een verrassing: het loket S heeft alleen klas en geen bakkerij.
-Dan komt het wisbordje, met de vraag op de slide: welk loket geeft het adres van shop.bakkerij.example? Goed: U. Klik 1 toont de vraag, klik 2 toont het antwoord.
+Dan komt het wisbordje, met de vraag op de slide: welk loket geeft het adres van shop.bakkerij.example? Goed: U. De klik toont het antwoord: klik pas als alle bordjes omhoog zijn.
 Wie R schrijft, stopt bij de verwijzing en haalt een verwijzing en een adres door elkaar. Wie P schrijft, denkt dat het hoofdloket alles weet. Wie T schrijft, denkt dat het domein van de fietsclub ook de bakkerij kent.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1b klassikaal.
 -->

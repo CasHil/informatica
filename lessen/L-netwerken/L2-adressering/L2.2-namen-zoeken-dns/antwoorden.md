@@ -36,7 +36,7 @@ Veelgemaakte fouten: de berichten tussen jou en de resolver vergeten (dan staat 
 | Daan | 14:09 | oud adres, 203.0.113.50 |
 | Sam | 14:12 | nieuw adres, 203.0.113.60 |
 
-**b.** (T1) Vanaf **14:10** vraagt de resolver opnieuw en krijgt hij het nieuwe adres. Vanaf dat moment is het bij deze resolver bijgewerkt. Andere resolvers hebben hun eigen tijd: die hebben het misschien om 14:30 pas geleerd en zijn dan pas om 14:40 bijgewerkt.
+**b.** (T1) Vanaf **14:10** vraagt de resolver opnieuw en krijgt hij het nieuwe adres. Vanaf dat moment is het bij deze resolver bijgewerkt. Andere resolvers hebben hun eigen tijd: een resolver die het oude adres om 14:02 leerde, houdt het tot 14:12. Uiterlijk om 14:13 (10 minuten na de wijziging) is het oude adres overal verlopen.
 
 **c.** (I) Adressen kunnen veranderen. Als de resolver ze voor altijd onthield, zou hij niet merken dat een site verhuist, en leerlingen zouden naar een oud adres blijven gaan. Ook zou het geheugen onbeperkt groeien. De TTL is het compromis: lang genoeg om verkeer te sparen, kort genoeg om wijzigingen door te laten komen.
 

@@ -15,11 +15,11 @@ const smal = computed(() => stageB.value < 700)
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), 4))
 const zeg = computed(() => [
-  'Een koelkastdeur. De sensor ziet of hij open is. Het alarm moet binnen 60 s na openen klinken.',
+  'Een koelkastdeur. De sensor ziet of hij open is. Staat hij 60 s open, dan klinkt binnen 1 s het alarm.',
   'Eerst de toestanden: waar kan het systeem zijn? Dicht, open, alarm.',
   'Dan de overgangen. Op elke pijl staat een voorwaarde die de sensor kan zien.',
   'De regelkring: sensor, regelaar, actuator, proces. De regelaar is jouw programma.',
-  'Een verstoring komt van buiten. De deadline hoort bij de overgang: alarm binnen 60 s.',
+  'Een verstoring komt van buiten. De deadline hoort bij de overgang: alarm binnen 1 s.',
 ][stap.value])
 </script>
 
@@ -67,7 +67,7 @@ const zeg = computed(() => [
         <text x="440" :y="smal ? 272 : 246" class="mb-v">verstoring: de deur blijft open</text>
         <path :d="smal ? 'M530 252 L545 204' : 'M530 226 L545 204'" class="mb-pijl is-geel" marker-end="url(#pk)" />
         <rect x="690" y="216" width="180" height="30" class="mb-deadline" />
-        <text x="780" y="237" class="mb-v" text-anchor="middle" style="fill: var(--c-ink)">alarm binnen 60 s</text>
+        <text x="780" y="237" class="mb-v" text-anchor="middle" style="fill: var(--c-ink)">alarm binnen 1 s</text>
       </g>
       </g>
       <defs>

@@ -115,7 +115,7 @@ Wat foute antwoorden betekenen:
 
 - Moment 2, A: denkt dat de nummers ontbreken, maar die staan er al. C: denkt dat sneller sturen helpt. D: vindt het kanaal te slecht, terwijl een protocol juist daartegen moet kunnen.
 - Moment 3, A: negeert het dubbele pakketje, dan wacht de zender eeuwig. B: denkt dat het woord twee keer in het bericht komt. C: wil alles weggooien.
-- Moment 4, 0 van 20 behalve op rustig: een functie geeft niets terug. `TypeError: 'NoneType' object is not iterable` betekent dat er een `return` mist.
+- Moment 4, 0 van 20 behalve op rustig: de zender is nog de startversie (die zegt in ronde 1 al klaar), of het bestand is niet opgeslagen. `TypeError: 'NoneType' object is not iterable` betekent dat er een `return` mist.
 - Moment 6a, ja: haalt venster en het aantal plekken in een rij door elkaar.
 - Moment 6b, ja: ziet de time-out als een wachttijd van één ronde.
 - Moment 5, B: denkt dat meer berichten betrouwbaarder is. C: kijkt alleen naar goed aangekomen. D: wil meer testen, maar het verschil is groot genoeg.

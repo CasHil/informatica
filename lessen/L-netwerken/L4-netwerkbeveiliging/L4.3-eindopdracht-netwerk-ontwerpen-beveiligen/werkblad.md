@@ -20,9 +20,9 @@ Thuis nog nodig volgens ons: ............ minuten. Wie doet wat? ...............
 | Onderdeel | Weging | Dit betekent niveau 2 (goed) |
 | --- | --- | --- |
 | 1 Ontwerp en keuze | 20 | Duidelijk schema; keuze client-server, peer-to-peer of cloud met een reden over gegevens of functies |
-| 2 Dreigingsanalyse | 20 | Minstens vier (vwo vijf) dreigingen met plek, handeling, eigenschap die klopt, passief of actief |
+| 2 Dreigingsanalyse | 20 | Minstens vier (vwo vijf, waarvan één uit de gekozen indeling) dreigingen met plek, handeling, eigenschap die klopt, passief of actief |
 | 3 Maatregelen en grenzen | 25 | Bij elke dreiging een passende maatregel met laag en een concrete grens |
-| 4 Restrisico en afweging | 10 | Een restrisico dat bij een maatregel hoort en wat de organisatie ermee kan |
+| 4 Restrisico en afweging | 10 | Een restrisico dat bij een maatregel hoort en wat de organisatie ermee kan. Vwo: met één afweging tussen veiligheid en gemak of kosten |
 | 5 Netwerkkennis | 10 | De route van een bezoeker: naam en resolver, adres, pakketjes met koppen, routers, poort en protocol, allemaal juist |
 | 6 Verzorging en werkwijze | 5 | Op tijd, leesbaar, hulp en bronnen vermeld |
 | 7 Uitleg in het gesprek | 10 | Eén rij zelfstandig uitleggen met de vier vragen |
