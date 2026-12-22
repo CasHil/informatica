@@ -11,7 +11,7 @@ Onderaan staat de **Beoordeling eindproject**: het beoordelingsmodel voor alle t
 | 2 | 13 | Welke vraag levert een verhaal op? | C: vertel over de laatste keer dat de kassa uitviel. A is een mening, B krijgt altijd ja, D is een wens |
 | 3 | 14 | Het ene feit uit het verhaal | Een getal, tijd of naam, bijvoorbeeld "12 minuten in de rij", "drie teams tegelijk", "23 fietsen buiten de rekken". Geen feit: "het is druk" |
 | 4 | 17 | Groepslid als gebruiker, mag dat? | Nee: de gebruiker is een echt iemand buiten de groep die je drie keer kunt spreken |
-| 5 | 18 | Welke probleemstelling is bruikbaar? | D: Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. A en C zijn alleen een oplossing, B is een mening |
+| 5 | 18 | Welke probleemstelling is bruikbaar? | D: Yara vergeet op drukke zaterdagen telefonische bestellingen, waardoor klanten soms niets krijgen. A en C zijn alleen een oplossing, B is een mening |
 
 ## Het Noor-script
 
@@ -185,7 +185,7 @@ Er zijn tien onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de basiseisen (hierboven), in de contextkaart van P.1 (vwo met de wetenschappelijke vraag, A6) en in de terugblik van P.12 (vwo met een ethisch dilemma, A4, en een wetenschappelijke context, A6).
 
-**Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9), naar beneden afgerond. De uitleg in de terugblik geeft de doorslag als het gemiddelde op een half uitkomt.
+**Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9), **Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9). Komt het gemiddelde op een half uit, dan geeft de uitleg in de terugblik de doorslag: laat die zien dat de leerling het hogere niveau haalt, dan rond ik naar boven af, anders naar beneden.
 
 ### Het cijfer berekenen
 
@@ -214,7 +214,7 @@ Het risico van een groep van drie of vier is groter dan van een tweetal: één l
 
 1. **Dertig procent is individueel** (onderdeel 8, 9 en 10). Zeventig procent is het product en is voor de groep gelijk. Dat is bewust: samenwerken (A3) is een eindterm en een groep die elkaar niet nodig heeft, is geen groep.
 2. **Elke leerling heeft een eigen onderdeel** van het product (afgesproken in P.4, met minstens twee eigen functies) dat hij typt, test en uitlegt.
-3. **De regelvragen**: elke leerling krijgt er twee, over een functie die een ander groepslid typte. De eerste valt in P.5 of P.6 (mijlpaal 6), de tweede in P.8 of P.9 (mijlpaal 8b en 9b). Een vraag duurt ongeveer anderhalve minuut. Bij dertig leerlingen zijn dat zestig vragen, ongeveer anderhalf uur verdeeld over vier bouwlessen: ruim twintig minuten per les, tijdens het zelfstandig werken. Lukt dat niet, dan stel ik de tweede vraag alleen aan leerlingen bij wie de eerste onder niveau 2 bleef of bij wie ik twijfel; de uitkomst is dan het niveau van de enige vraag. Ik noteer op de lijst hieronder.
+3. **De regelvragen**: elke leerling krijgt er twee: de eerste over een functie uit het eigen onderdeel, de tweede over een functie die een ander groepslid typte. De eerste valt in P.5 of P.6 (mijlpaal 6), de tweede in P.8 of P.9 (mijlpaal 8b en 9b). Een vraag duurt ongeveer anderhalve minuut. Bij dertig leerlingen zijn dat zestig vragen, ongeveer anderhalf uur verdeeld over vier bouwlessen: ruim twintig minuten per les, tijdens het zelfstandig werken. Lukt dat niet, dan stel ik de tweede vraag alleen aan leerlingen bij wie de eerste onder niveau 2 bleef of bij wie ik twijfel; de uitkomst is dan het niveau van de enige vraag. Ik noteer op de lijst hieronder.
 4. **Het logboek**: elke les schrijft elke leerling wat hij deed en wat de anderen deden. Logboeken die elkaar tegenspreken zijn een reden voor een vraag.
 5. **Het versiebeheer** (P.4): wie schreef welke functie, wie heeft wat gewijzigd. Eén leerling met bijna alle wijzigingen of met bijna geen is een reden voor een gesprek.
 6. **De beoordeling door de groepsgenoten**, twee keer: na P.7 (de demo) en na P.11. Het is een blaadje dat ik uitdeel; het kost geen lestijd en leerlingen vullen het thuis in (in P.12 nog eens als het ontbreekt). Elke leerling geeft elke groepsgenoot een niveau van 0 tot en met 3 voor drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar) en schrijft één zin. Dit is een signaal en geen cijfer: ik gebruik de uitkomst om vragen te stellen. Na P.7 is er nog tijd om bij te sturen.

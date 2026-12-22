@@ -12,7 +12,7 @@
 | **Volgende les** | F1.3 Een interface beoordelen en verbeteren |
 | **Voorkennis** | de drie vragen van een gebruiker, de klacht in drie delen en de drie voorbeelden formulier, pictogrammen en deur (F1.1) |
 
-Tien vuistregels zijn veel voor één les. Daarom leren de leerlingen ze niet uit het hoofd: ze zoeken bij een probleem de regel op de vuistregelkaart achter op het werkblad (ook in F1.3). Elke regel hangt aan een voorbeeld uit F1.1.
+Tien vuistregels zijn veel voor één les. Daarom leren de leerlingen ze niet uit het hoofd: ze zoeken bij een probleem de regel op de vuistregelkaart (ook in F1.3). Elke regel hangt aan een voorbeeld uit F1.1.
 
 ## Leerdoelen
 
@@ -165,7 +165,7 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, dubbelzijdig met de vuistregelkaart achterop).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Druk de vuistregelkaart op een los blad en deel hem uit na slide 4, want de voorbeelden erop verklappen opdracht 1.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
 - De voorbeelden op slide 3, 7, 9, 11 en 13 bevatten geen echte merken of schermafbeeldingen van echte producten.
 - De Nederlandse namen op de kaart zijn eigen vertalingen. De nummering volgt Nielsen Norman Group: 1 zichtbaarheid van de systeemstatus, 2 aansluiting bij de echte wereld, 3 gebruikerscontrole en vrijheid, 4 consistentie en standaarden, 5 foutpreventie, 6 herkennen in plaats van onthouden, 7 flexibiliteit en efficiëntie, 8 esthetisch en minimalistisch ontwerp, 9 fouten herkennen en herstellen, 10 hulp en documentatie. Welke regel bij welk probleem uit de rondes hoort, is een keuze van deze les; sommige problemen passen ook onder een tweede regel.

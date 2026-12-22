@@ -360,7 +360,7 @@ clicks: 1
 
 # Welke probleemstelling is bruikbaar?
 
-<Keuze :opties="['Wij maken een app voor de bakkerij.', 'De bakkerij heeft een slecht systeem.', 'Een site met bestellen, chat en kaart.', 'Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen.']" :goed="3" />
+<Keuze :opties="['Wij maken een app voor de bakkerij.', 'De bakkerij heeft een slecht systeem.', 'Een site met bestellen, chat en kaart.', 'Yara vergeet op drukke zaterdagen telefonische bestellingen, waardoor klanten soms niets krijgen.']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:35 tot 0:36). Wisbordjes, tegelijk omhoog. Goed: D.
@@ -404,7 +404,7 @@ Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, dee
 <!--
 EXIT-TICKET (0:46 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur.
 Per vraag het doel: vraag 1 doel 3, vraag 2 doel 1, vraag 3 doel 2. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan).
-Vraag 2 is goed als hij begint met "Vertel over de laatste keer ...". Vraag 1 is goed als de zin wie, situatie, wat en gevolg heeft en geen oplossing noemt. Vraag 3 is goed als de woorden echt uit de wereld van de gebruiker komen en niet uit informatica.
+Vraag 2 is goed als hij om een concrete gebeurtenis vraagt, bijvoorbeeld "Vertel over de laatste keer dat ..." of "Wat gebeurde er de laatste keer dat ...?". Vraag 1 is goed als de zin wie, situatie, wat en gevolg heeft en geen oplossing noemt. Vraag 3 is goed als de woorden echt uit de wereld van de gebruiker komen en niet uit informatica.
 -->
 
 ---

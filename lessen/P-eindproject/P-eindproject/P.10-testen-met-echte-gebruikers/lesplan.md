@@ -108,7 +108,7 @@ Helpende vragen: "Wat zei Ria, en wat deed ze?" en "Wat had Daan gehoord als hij
 | --- | --- |
 | 0 | "De notulist schreef: 10:42, Ria aarzelt bij Dag (1-7). Zegt: maandag is één, denk ik. Typt 4. Dat is een waarneming: geen oordeel." |
 | 1 | "Wat deed ze? Ze wachtte tien seconden en typte 4." |
-| 2 | "Wat verwachtte ze? Dat verzin ik niet; ze zei het zelf: een dag in woorden." |
+| 2 | "Wat verwachtte ze? Dat zei ze niet letterlijk. Ik leid het af uit haar vraag of de week op zondag begint: ze verwacht niet te hoeven raden." |
 | 3 | "Wat gebeurde er? Het programma vroeg een getal en zei niet welke dag 1 is." |
 | 4 | "Welke vuistregel? Het programma spreekt niet de taal van de gebruiker. Regel 2." |
 | 5 | "Ernst. Hoe vaak? Bij elke klus. Hoe erg? Je kunt een verkeerde dag kiezen. Te omzeilen? Niet goed, de lijst toont ook een getal. Ik geef een 2." |

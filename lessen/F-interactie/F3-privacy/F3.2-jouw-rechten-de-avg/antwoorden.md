@@ -61,7 +61,7 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **b.** (T2) Wissen: de nieuwsbrief en het klantprofiel. Niet wissen: de factuur, zolang de wet bewaren eist.
 
-**c.** (I) Bijvoorbeeld: een wet eist bewaren (belastinggegevens, medisch dossier), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
+**c.** (I) Bijvoorbeeld: Bijvoorbeeld: een wet eist bewaren (zoals de bewaarplicht voor facturen voor de belasting), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg., je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
 
 ## Opdracht 6
 
@@ -70,7 +70,7 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 ## Exit-ticket
 
 1. (R) Doel 1. Recht op vergetelheid (wissen, art. 17). Fout: inzage (kijken, niet wissen) of rectificatie (verbeteren).
-2. (R) Doel 2. Een reden uit de wet om gegevens te gebruiken: overeenkomst, wet of toestemming. Fout: alleen "toestemming" noemen alsof het de enige reden is, of "een reden van het bedrijf zelf".
+2. (R) Doel 2. Een reden uit de wet om gegevens te gebruiken: overeenkomst, wet of toestemming. Fout: alleen "toestemming" noemen, of "een reden van het bedrijf zelf".
 3. (R) Doel 3. Twee van: wie je bent; de kopie; waarvoor, met wie, hoe lang, waar vandaan; bewijs van identiteit; termijn. Fout: alleen "mijn naam" of "mijn klacht".
 4. Eigen antwoord; geen label.
 

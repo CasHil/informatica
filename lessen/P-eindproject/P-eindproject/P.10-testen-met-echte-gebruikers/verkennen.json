@@ -71,7 +71,7 @@
     "opdrachten": [
       {
         "vraag": "Welke drie delen heeft het probleem, voordat de vuistregel erbij komt?",
-        "antwoord": "Wat deed de gebruiker, wat verwachtte ze en wat gebeurde er. Hier: ze wachtte tien seconden en typte 4, ze verwachtte een dag in woorden, en het programma vroeg een getal zonder te zeggen welke dag 1 is."
+        "antwoord": "Wat deed de gebruiker, wat verwachtte ze en wat gebeurde er. Hier: ze wachtte tien seconden en typte 4, ze verwachtte niet te hoeven raden welk getal bij welke dag hoort, en het programma vroeg een getal zonder te zeggen welke dag 1 is."
       },
       {
         "vraag": "Waarom staat ‘Ria is niet handig’ er niet?",

@@ -119,7 +119,7 @@ De code van `punten.py` is alleen de drager van de versies; loop hem niet regel 
 | 1 | "Eerst de moet-eisen. Ronde 1 is M1, want dat wil Noor het meest." |
 | 2 | "M1 is te groot voor één persoon. Ik knip hem in taken: één per functiekaart, plus de test." |
 | 3 | "Elke taak krijgt één eigenaar, niet 'iedereen'. En een klaar-als dat ik zonder de eigenaar kan controleren: 8 van 10 geeft 80." |
-| 4 | "Yara is klaar, Lotte bezig, Sam en Daan beginnen nog. Wie één taak in één bestand heeft, schrijft zelden over een ander heen." |
+| 4 | "Yara is klaar, Lotte bezig, Sam en Daan beginnen nog. Het bord laat zien wie waaraan werkt; tegen overschrijven gebruiken we versiebeheer." |
 
 ## Begeleide inoefening en controle van begrip
 

@@ -157,7 +157,7 @@ Wat je zoekt in een terugblik:
 
 - Een voorbeeld uit het eigen project en wat het product voor de gebruiker doet.
 - Een ethische vraag, van twee kanten bekeken, met wat de groep eraan deed.
-- Een moment met een handeling voor de volgende keer, bij proces en bij samenwerking.
+- Een moment met een handeling voor de volgende keer, bij product, proces en samenwerking.
 - Vwo: een dilemma met de drie lenzen, een eigen keuze met het sterkste tegenargument, en een vakgebied met wat de test niet bewijst.
 
 Voorbeeld voor het dilemma van Kluslijst (opdracht 5): de lijst toont een ranglijst van wie de meeste klussen deed. Gevolgen: motivatie tegenover schaamte. Plichten en rechten: een kind heeft recht op respect, niet op een publieke vergelijking. Deugden: een zorgzame ouder waardeert inzet en vergelijkt niet met een cijfer. De lenzen hoeven niet hetzelfde te zeggen. Bij opdracht 6: de taken lukten bij drie testers, maar daaruit volgt niet dat gezinnen eerlijker verdelen.

@@ -90,7 +90,7 @@ Zeg de uitkomst niet; slide 8 tot 13 onthullen de rijen. Helpende vragen: "Wat s
 | 1 | "Snelheid. Het bericht is binnen seconden bij Sam. Niveau 3, net als chat." |
 | 2 | "Bereik. Het gaat naar Sam, één persoon, waar hij ook is. Niveau 2. In de groepsapp is het 3." |
 | 3 | "Blijvendheid. Het staat bij Sam, bij Noor en bij het bedrijf. Niveau 3, anders dan bij de telefoon." |
-| 4 | "Wat is nieuw? De stem van de telefoon met de blijvendheid van een brief. Eerst de drie cijfers, dan pas deze vraag." |
+| 4 | "Wat is nieuw? De stem van de telefoon, die bewaard blijft zoals een chat. Eerst de drie cijfers, dan pas deze vraag." |
 
 ## Begeleide inoefening en controle van begrip
 

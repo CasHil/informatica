@@ -241,7 +241,7 @@ Stand 0: "Dit zijn de eisen. Een lijst is nog geen plan: wie doet wat, en wannee
 Klik 1: "Eerst de moet-eisen, dan de zou-moeten-eisen. Kan-eisen alleen als er tijd over is. Ronde 1 is M1: dat is wat de gebruiker het meest wil."
 Klik 2: "M1 is te groot voor één persoon. Ik knip hem in taken, één per functiekaart uit P.3, plus één voor de test."
 Klik 3: "Elke taak heeft één eigenaar. Niet 'iedereen', want dan doet niemand het. En een 'klaar als' dat ik kan controleren zonder dat de eigenaar erbij is: 8 van 10 geeft 80."
-Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Dit is ook het antwoord op de ontdekking: wie één taak heeft in één bestand, schrijft zelden over iemand anders heen."
+Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Op de ontdekking is dit nog geen antwoord: het bord laat zien wie waaraan werkt, maar het voorkomt overschrijven niet. Daarvoor heb je versiebeheer nodig."
 -->
 
 ---
@@ -291,7 +291,7 @@ Ik loop eerst langs groepen die bij controle 4 twijfelden en vraag "Hoe weet iem
 # Wat neem je mee uit deze les?
 
 1. Schrijf een boodschap voor je commit van `percentage()`
-2. Commit 7 maakt alles kapot. Wat doe je?
+2. Commit 7 maakt alles kapot. Wat doe je, en blijft commit 7 in de geschiedenis?
 3. Schrijf een taakkaart voor eis M1 van jouw project
 4. Wat snap je nog niet?
 
