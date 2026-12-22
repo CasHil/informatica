@@ -23,6 +23,18 @@ export function lesMappen(root: string): Map<string, string> {
   return mappen;
 }
 
+const KERN = 'SDCBEFP';
+
+function plek(code: string): number {
+  const kern = KERN.indexOf(code.charAt(0));
+  return kern < 0 ? KERN.length : kern;
+}
+
+/** The core every student takes comes first, so that is what gets checked if the money runs out. */
+export function volgorde(a: string, b: string): number {
+  return plek(a) - plek(b) || a.localeCompare(b, 'nl', { numeric: true });
+}
+
 export function leesLes(root: string, code: string, map: string): Les {
   const bestanden = new Map<string, string>();
   const basis = path.join(root, map);

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 import { test } from 'node:test';
 import { hoogstens, kosten, pasIn } from '../scripts/lescheck/kosten.ts';
-import { alsPrompt, bevestigd, citaatKlopt, leesLes, lesMappen } from '../scripts/lescheck/les.ts';
+import { alsPrompt, bevestigd, citaatKlopt, leesLes, lesMappen, volgorde } from '../scripts/lescheck/les.ts';
 
 const root = path.resolve(import.meta.dirname, '..');
 const mappen = lesMappen(root);
@@ -11,6 +11,10 @@ const les = leesLes(root, 'B1.3', mappen.get('B1.3') ?? '');
 void test('every lesson is found by its code', () => {
   assert.equal(mappen.size, 254);
   assert.match(mappen.get('B1.3') ?? '', /B1\.3-binair-zoeken$/);
+});
+
+void test('core lessons come before the electives, in lesson order', () => {
+  assert.deepEqual(['Q3.1', 'B1.10', 'S.1', 'B1.9', 'D1.2'].toSorted(volgorde), ['S.1', 'D1.2', 'B1.9', 'B1.10', 'Q3.1']);
 });
 
 void test('the prompt holds the lesson files and its components', () => {
