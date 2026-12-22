@@ -74,7 +74,7 @@ Vraag daarna mondeling: "Hoe weet je dat het gedrag gelijk bleef?" Alle tests, n
 
 **Slides 3 tot 5, 3 minuten.** Zeg tot slide 5 niets over regels.
 
-1. Slide 3: "Het is het einde van bouwronde 4. Eva, Tim en Mo geven hun map aan Dewi. Welk bestand start de voorraadhulp?" Iedereen schrijft een letter (A tot en met H). Turf.
+1. Slide 3: "Het is het einde van bouwronde 4. Eva, Tim en Mo geven hun map aan Dewi." Ga naar slide 4 en klik nog niet: "Welk bestand start de voorraadhulp?" Iedereen schrijft een letter (A tot en met H). Turf.
 2. Slide 4, klik 1: het is C (`voorraad_nieuw2_def.py`); de tests zijn E. "Kon Dewi dat raden?" Klik 2: de opgeruimde map, met een README met de startregel.
 3. Een leerling zegt in eigen woorden wat er gebeurde. Dan slide 5: "Een map moet zichzelf uitleggen."
 
@@ -126,7 +126,7 @@ Wat een fout antwoord betekent:
 **Wij doen, slide 10.** Doe samen een volgende opruimstap in het voorbeeld: boven de functie `verkoop` staat nog geen zin. De klas schrijft de zin op een wisbordje. Help met een vraag: "Wat doet `verkoop` in één zin?" Goed: bijvoorbeeld "Trekt het aantal af van de voorraad en meldt als een product bijna op is." Daarna ruimt elke groep zelf op (opdracht 3).
 **Mijlpaal 9a, de bevroren lijst (slide 14).** Teken af als:
 
-1. alle taken uit P.8 erop staan, met af of open, en de werkelijke tijd naast de schatting;
+1. alle taken uit P.8 erop staan, met af of open; in opdracht 1 staat de werkelijke tijd naast de schatting (havo: minstens drie taken, vwo: alle taken);
 2. wat open is en niet blokkeert, een bekend gebrek is met een reden en een zin voor de gebruiker;
 3. nieuwe ideeën apart staan, niet in het plan.
 

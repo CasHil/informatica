@@ -173,7 +173,7 @@ clicks: 3
 
 <!--
 DOELEN (0:14 tot 0:15). De doelen staan na de ontdekking, omdat de hefbomen er anders al te veel van weggeven. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Waarom: bijna elke inbraak begint niet met een slim programma maar met iemand die iets aanklikt. Wie dat herkent, kan het stoppen.
+Waarom: bij veel inbraken wordt iemand overgehaald, klikt ergens op of maakt een fout. Wie dat herkent, kan het stoppen.
 Eén zin over wat we NIET doen: we leren geen berichten bedenken die mensen misleiden. We leren ze herkennen en melden.
 -->
 

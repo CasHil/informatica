@@ -237,7 +237,9 @@ Wat er niet bij komt: geen punten of formule, geen planning. Dat is P.8.
 clicks: 1
 ---
 
-# De knop heet q en Dewi zocht Sluiten. Waar hoort dit?
+# De knop heet q. Waar hoort dit?
+
+Dewi zocht Sluiten en vond de knop na een paar seconden, zonder hulp. De tekst veranderen kost twee minuten.
 
 <Keuze :opties="['Doen', 'Plannen', 'Als er tijd is', 'Laten']" :goed="2" />
 

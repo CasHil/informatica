@@ -151,7 +151,7 @@ clicks: 6
 VOORDOEN (0:16 tot 0:19). Eén klik per denkstap. Ik denk hardop en de klas zegt de volgende vraag mee.
 Vóór de eerste klik zeg ik: "Dit is wat de notulist opschreef. Het is een waarneming: wat ik zag en hoorde. Er staat geen oordeel in."
 Klik 1: "Wat deed ze? Ze wachtte tien seconden en typte 4. Dat is zichtbaar."
-Klik 2: "Wat verwachtte ze? Dat zeg ik niet uit mijn hoofd. Ze zei het zelf: een dag in woorden."
+Klik 2: "Wat verwachtte ze? Dat zeg ik niet uit mijn hoofd. Ze zei het niet letterlijk. Ik leid het af uit haar vraag of de week op zondag begint: ze verwacht niet te hoeven raden."
 Klik 3: "Wat gebeurde er? Het programma vroeg een getal en zei niet welke dag 1 is. Dat zijn de drie delen van F1.1."
 Klik 4: "Welke vuistregel? Een getal in plaats van een dag: de taal van de gebruiker wordt niet gesproken. Regel 2."
 Klik 5: "Ernst. Hoe vaak? Elke keer dat iemand een klus toevoegt. Hoe erg? Je twijfelt en kunt een verkeerde dag kiezen. Te omzeilen? Je kunt het niet goed controleren, want de lijst toont ook een getal. Ik geef een 2."

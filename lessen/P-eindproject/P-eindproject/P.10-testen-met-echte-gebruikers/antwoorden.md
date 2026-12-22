@@ -46,7 +46,7 @@ Ria's invoer in de test: `toevoegen`, `t`, `was ophangen`, `4`, `l`, `a`, `was o
 | 4 | Ria typt de naam van de klus bij "Nummer". Het programma stopt met een ValueError. Ze zegt: "Heb ik iets kapotgemaakt?" |
 | 5 | Na het opnieuw starten is de lijst leeg. Ria zegt: "Mijn klus is weg. Moet ik alles opnieuw typen?" |
 
-Een goed antwoord noemt wat Ria deed of zei. "De dag-vraag is onduidelijk" is een oordeel; vraag dan: "Wat zag je?" Wie zes of meer momenten noemt, telde meestal Daans vraag of Ria's "ja hoor" mee. Dat is geen moment waarop ze vastloopt.
+Een goed antwoord noemt wat Ria deed of zei. "De dag-vraag is onduidelijk" is een oordeel; vraag dan: "Wat zag je?" Vijf of zes momenten is goed: de twijfel bij "Welk nummer?" mag apart tellen of samen met moment 4. Daans vraag en Ria's "ja hoor" tellen niet mee.
 
 **c.** (T1) Daan vroeg: "Vond je het duidelijk?" Ria zei: "Ja hoor, ging prima." Wat ze zegt, klopt niet met wat ze deed.
 

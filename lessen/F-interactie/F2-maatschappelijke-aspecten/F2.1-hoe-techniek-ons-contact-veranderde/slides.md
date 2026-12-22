@@ -335,9 +335,9 @@ VOORDOEN, hardop denken (0:32 tot 0:35). Voor elke klik zegt de klas het cijfer,
 Klik 1: "Snelheid. Noor spreekt in, het bericht is binnen seconden bij Sam. Dat is niveau 3, net als chat."
 Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. Stuur ik het naar de groepsapp, dan is het 3."
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
-Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon met de blijvendheid van een brief. Sam hoeft er niet bij te zijn."
+Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon die bewaard blijft zoals een chat. Sam hoeft er niet bij te zijn."
 Ik zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
-Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 1 (brief). De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
+Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 5 (chat). De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
 -->
 
 ---
@@ -356,7 +356,7 @@ Schrijf drie cijfers op je wisbordje: snelheid, bereik, blijvendheid.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:35 tot 0:39). Eerst overleggen de tweetallen een minuut, daarna schrijven ze de cijfers op het wisbordje. Twijfelt een tweetal, dan vraag ik: "Wat zegt opdracht 3 over hoe lang het duurt, wie je bereikt en wat er overblijft?"
-Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, bij een groep kan het ook, bewaard bij jou, de ander en de aanbieder).
+Goed: 3, 3, 3 (seconden tot minuten; ook naar een groep; bewaard bij jou, de ander en de aanbieder). Bij een middel kijk je naar wat het kan, dus bereik is 3. Wie 2 geeft en zegt dat deze e-mail naar één persoon gaat, heeft het ook goed.
 Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
 Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.
 Klik: de vraag waarom het toch anders voelt. Mogelijke antwoorden: formeler, minder snel een antwoord verwacht, andere gewoontes. Dat is stap 4: gewoontes, niet techniek.
@@ -388,13 +388,13 @@ Huiswerk: havo opdracht 4, 7 en wat niet af is (ongeveer 10 minuten); vwo opdrac
 # Laat zien wat je meeneemt
 
 1. Waar ging blijvendheid omlaag, en waarom?
-2. Verdwijnend bericht: geef de drie cijfers
+2. Verdwijnend bericht: geef de drie cijfers, met een reden
 3. Een nieuwe gewoonte: kan of vinden?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft.
-Vraag 2 (doel 2): snelheid 3, bereik 2 of 3 (eis: reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is: een cijfer met een reden.
+Vraag 2 (doel 2): snelheid 3, bereik 2 of 3 (eis: reden), blijvendheid 1 als niemand iets bewaart, 2 met een schermafbeelding, 3 als het ook bij het bedrijf blijft. Goed is: een cijfer met een reden.
 Vraag 3 (doel 3): een voorbeeld van een gewoonte, met erbij of het wat de techniek kan is of wat mensen ervan maken.
 Vraag 1 meet doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik F2.2 met twee zinnen op het bord die de klas sorteert in kan en vinden.
 -->

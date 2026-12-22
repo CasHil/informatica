@@ -28,7 +28,7 @@ spelers = []
 logica.voeg_toe(spelers, "Finn")
 assert spelers[0] == {"naam": "Finn", "aanwezig": 0, "trainingen": 0}
 
-finn = spelers[0]
+finn = {"naam": "Finn", "aanwezig": 0, "trainingen": 0}
 assert logica.percentage(finn) is None
 print("Alle tests geslaagd")
 ```
@@ -103,7 +103,7 @@ Mila 80%
 Finn nog geen training
 ```
 
-**Hoeveel tests in de laatste stap?** Alle: in het voorbeeld vier `assert`-regels, plus het scherm met de hand. Een reparatie kan een ander onderdeel raken: dit is het voorbeeld.
+**Hoeveel tests in de laatste stap?** Alle tests die op dat moment in `tests.py` staan (bij opdracht 3 die van Mila en Finn; aan het eind van de les vier `assert`-regels), plus het scherm met de hand. Een reparatie kan een ander onderdeel raken: dit is het voorbeeld.
 
 **Zoekgebied (opdracht 4):** wat nieuw is sinds de laatste keer dat alle tests slaagden: de nieuwe functie en de regel die hem aanroept.
 

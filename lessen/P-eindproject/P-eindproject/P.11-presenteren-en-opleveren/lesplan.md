@@ -52,7 +52,7 @@ De doelen komen op slide 6, nadat de klas op slide 3 tot 5 zelf heeft gemerkt da
 | 0:19 | Uitleg: feedback | 13 | De vier criteria | Luistert |
 | 0:21 | Controle 4 | 14 | Wisbordvraag | Schrijft een letter op |
 | 0:22 | Voorbereiden | 15 | Loopt langs de groepen | Opdracht 2 en 3 |
-| 0:29 | Demomarkt, ronde 1 | 16 | Kijkt bij elke groep naar een pitch | Opdracht 4 |
+| 0:29 | Demomarkt, ronde 1 | 16 | Kijkt bij zo veel mogelijk groepen | Opdracht 4 |
 | 0:37 | Demomarkt, ronde 2 | 17 | Idem; let op wie nog niet sprak | Rollen omgedraaid |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, haalt de opleverdossiers op | Vult het briefje in |
 
@@ -154,11 +154,11 @@ De groepen hebben het bewijs en de bekende gebreken al in het testrapport van P.
 
 **Slide 16 en 17, 17 minuten: de demomarkt.** Twee rondes van 8 minuten, met 1 minuut wisselen.
 
-- In elke ronde blijven twee leerlingen aan de tafel en zeggen samen de vier delen. In een groep van drie blijft in beide rondes de leerling die het minst sprak.
+- In elke ronde blijven twee leerlingen aan de tafel en zeggen samen de vier delen. In een groep van drie blijft in beide rondes de leerling die het minst sprak. Bij het laatste bezoek van ronde 2 gaat die leerling zelf één tafel langs en vult één kaart in.
 - De anderen bezoeken in tweetallen twee tafels van een groep die ze niet kennen. Per bezoek 4 minuten: pitch 2 minuten, een vraag 1 minuut, de feedbackkaart 1 minuut. Elke leerling vult dus twee kaarten in (opdracht 4).
 - Is de echte gebruiker er, dan zit die bij de tafel van de eigen groep en krijgt de kaart voor de gebruiker.
 
-Kijk bij elke groep naar een pitch en noteer wat je ziet bij de vier criteria. Zeg zelf niets en help niet bij vragen. Wie niet sprak, krijgt van jou een vraag aan de tafel. Zeg om 0:45: "Laat de laatste feedbackkaart bij de groep achter."
+Kijk bij zo veel mogelijk groepen, ongeveer een minuut per groep, en noteer wat je ziet bij de vier criteria. Zeg zelf niets en help niet bij vragen. Wie niet sprak, krijgt van jou een vraag aan de tafel. Zeg om 0:45: "Laat de laatste feedbackkaart bij de groep achter."
 
 **Aftekenen.** Teken mijlpaal 11 af als het opleverdossier compleet is en je de groep hebt zien pitchen. Let voor het samenwerken op: spreekt iedereen, en kan iedereen een vraag over zijn deel beantwoorden?
 

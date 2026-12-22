@@ -91,7 +91,7 @@ Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij
 
 1. (T1) Doel 1. Bijvoorbeeld school (veiligheid) en leerling (privacy); ook ouders (zorg) of leverancier (winst). Fout: alleen de leerling en de school noemen zonder waarde, of een waarde bij de verkeerde persoon.
 2. (T1) Doel 2. Voor: vreemden komen er niet in, want de deur kent alleen leerlingen. Tegen: een gelekt gezicht kun je niet vervangen. Een argument heeft altijd een reden. Fout: een mening zonder "want", zoals "ik vind het eng".
-3. (I) Doel 3. Een keuze met een reden en een voorwaarde (alleen een pasje, alleen met toestemming, gegevens snel wissen). Vwo noemt ook de lens. Fout: een tegenargument van de eigen kant, of geen tegenargument.
+3. (I) Doel 3. Een keuze met een reden en het sterkste tegenargument van een andere belanghebbende. Een voorwaarde is een mooie extra (alleen een pasje, alleen met toestemming, gegevens snel wissen). Vwo noemt ook de lens. Fout: een tegenargument van de eigen kant, of geen tegenargument.
 4. Eigen antwoord; geen label.
 
 ## Veelgemaakte fouten

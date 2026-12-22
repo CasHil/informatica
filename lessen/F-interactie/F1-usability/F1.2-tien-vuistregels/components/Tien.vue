@@ -33,7 +33,7 @@ const alle: Record<string, Regel[]> = {
     { nr: 9, naam: 'Help bij fouten', regel: 'Zeg in gewone taal wat er mis is en wat de gebruiker kan doen.', probleem: '"Fout 17". Wat nu?', scene: [{ t: 'tekst', x: 'Fout 17', groot: true }] },
   ],
   pictogrammen: [
-    { nr: 4, naam: 'Doe overal hetzelfde', regel: 'Wat er hetzelfde uitziet, doet hetzelfde. Volg de gewoontes van andere apps.', probleem: 'Twee gelijke kruisjes doen iets anders.', scene: [{ t: 'icoon', id: 'kruisA', n: 'sluit' }, { t: 'icoon', id: 'kruisB', n: 'verwijdert' }] },
+    { nr: 4, naam: 'Doe overal hetzelfde', regel: 'Wat er hetzelfde uitziet, doet hetzelfde. Volg de gewoontes van andere apps.', probleem: 'Twee gelijke kruisjes doen iets anders.', scene: [{ t: 'icoon', id: 'kruisB', n: 'sluit' }, { t: 'icoon', id: 'kruisB', n: 'verwijdert' }] },
     { nr: 6, naam: 'Laat herkennen, niet onthouden', regel: 'Laat zien wat kan. Laat niemand onthouden wat een pictogram doet.', probleem: 'Zes pictogrammen zonder naam. Welke was delen?', scene: [{ t: 'icoon', id: 'delen' }, { t: 'icoon', id: 'prullenbak' }, { t: 'icoon', id: 'kruisA' }, { t: 'icoon', id: 'kruisB' }, { t: 'icoon', id: 'menu' }, { t: 'icoon', id: 'hulp' }] },
     { nr: 7, naam: 'Wees snel voor experts', regel: 'Beginners nemen de lange weg. Ervaren gebruikers willen een snelle weg: sneltoets, snelkoppeling.', probleem: 'Kopie maken: elke keer vier tikken.', scene: [{ t: 'tekst', x: 'menu, Extra, Opties, Kopie maken', groot: true }] },
     { nr: 10, naam: 'Geef hulp waar het nodig is', regel: 'Liefst is hulp niet nodig. Is ze wel nodig, dan kort, doorzoekbaar en bij de taak.', probleem: 'Hulp is een pdf van 212 pagina’s.', scene: [{ t: 'icoon', id: 'hulp' }, { t: 'tekst', x: 'Handleiding.pdf, 212 pagina’s' }] },

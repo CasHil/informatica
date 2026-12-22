@@ -130,7 +130,7 @@ UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een belanghebbende is iemand die
 Klik 1: de school. Klik 2: de leerling. Klik 3: de ouders. Klik 4: de leverancier.
 Het kan ook anders: de leerling wil misschien ook veiligheid (een slimme deur beschermt ook jou). Een waarde hoort niet vast bij één persoon.
 Wat er niet bij komt: een volledige lijst waarden of belanghebbenden.
-CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Is iemand die nooit bij het Lindehof komt een belanghebbende bij de gezichtsdeur, ja of nee?" Goed: nee, die wint of levert niets in. Onder de 80%: vergelijk met de vier rijen hierboven.
+CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Iemand in een andere stad heeft niets met het Lindehof te maken: niet als leerling, ouder, medewerker of leverancier. Is die persoon een belanghebbende bij de gezichtsdeur, ja of nee?" Goed: nee, die wint of levert niets in. Onder de 80%: vergelijk met de vier rijen hierboven.
 -->
 
 ---
