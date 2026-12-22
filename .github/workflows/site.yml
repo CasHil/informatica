@@ -1,6 +1,7 @@
 name: Site
 
-# Builds the site from main and keeps the result, so the next build (here and in a PR's
+# Every merge goes live: builds the site from main, checks it and deploys it. The PR's proof
+# showed what changes, so merging is the go-ahead. Keeps the build, so the next build (here and in a PR's
 # proof) only rebuilds the decks, PDFs and visualisations that changed. The cache is saved
 # only after the site check, so a deck that failed it is never taken as good.
 on:
@@ -57,6 +58,14 @@ jobs:
         run: |
           pnpm --dir lint install --frozen-lockfile
           node lint/site-check.mjs dist/site --decks /dia/ --known scripts/dia-overloop.json --passed dist/dia-ok.json
+
+      - name: Go live
+        if: github.event_name != 'pull_request'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist/site --project-name=informatica --branch=main
 
       - run: mv dist .site-cache
       - if: steps.last.outputs.cache-hit != 'true'
