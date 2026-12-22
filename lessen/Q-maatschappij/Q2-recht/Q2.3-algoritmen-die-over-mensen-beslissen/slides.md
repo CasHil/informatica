@@ -186,7 +186,7 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen: 2 verhuizingen (20), wisselend inkomen (20) en wijk Zuid (25), samen 65 punten (grens 50). Bezwaar kan binnen zes weken.']" :goed="3" />
+<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen: verhuizingen 20, inkomen 20, wijk 25. Samen 65, grens 50. Bezwaar kan binnen zes weken.']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:23 tot 0:24), doel 2. Alle bordjes gaan tegelijk omhoog.

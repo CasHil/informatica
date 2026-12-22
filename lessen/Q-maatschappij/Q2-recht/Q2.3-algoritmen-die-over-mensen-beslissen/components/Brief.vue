@@ -14,7 +14,7 @@ const vragen = ['Wie besliste?', 'Welke feiten telden?', 'Hoe zwaar telden ze?',
 const regels = [
   'De keuze voor extra controle is gemaakt door een medewerker, met een score van het systeem als hulp.',
   'Bij uw aanvraag telden mee: 2 verhuizingen in twee jaar, een wisselend inkomen en de wijk Zuid.',
-  'Verhuizingen telden voor 20 punten, het inkomen voor 20 en de wijk voor 25: samen 65. Vanaf 50 punten controleren wij.',
+  'Verhuizingen: 20 punten, inkomen: 20, wijk: 25. Samen 65. Vanaf 50 punten controleren wij.',
   'U kunt nu uitleg en inzage vragen. Bent u het straks niet eens met het besluit op uw aanvraag? Maak dan binnen zes weken bezwaar.',
 ]
 </script>
