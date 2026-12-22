@@ -118,7 +118,7 @@ Er blijven 10 veilige over, en die staan alle 10 op de kaart.
 
 **e.** (I) De kaart moet volledig zijn: elke veilige toestand die je kunt bereiken staat erop, met elke veilige overtocht als lijn. Dan is elke oplossing een route op de kaart. De kortste route heeft 7 lijnen, dus een kortere oplossing bestaat niet. Een kaart waarop een lijn ontbreekt, bewijst niets.
 
-**f.** (I) Er zijn maar eindig veel toestanden (hier hoogstens 16). De computer behandelt elke toestand één keer, en bij elke toestand zijn er maar een paar overtochten om te proberen (hier hoogstens 4). Na hoogstens 16 × 4 = 64 pogingen komt er dus geen nieuwe toestand meer bij en is hij klaar. Het aantal kan bij een grotere puzzel heel groot worden, maar het houdt altijd op.
+**f.** (I) Er zijn maar eindig veel toestanden (hier hoogstens 16). De computer behandelt elke toestand één keer, en bij elke toestand zijn er maar een paar overtochten om te proberen (hier hoogstens 4). Na hoogstens 16 × 4 = 64 pogingen komt er dus geen nieuwe toestand meer bij en is hij klaar. Bij een grotere puzzel kan het aantal heel groot worden, maar zolang het eindig is, is de computer ooit klaar. Bij een puzzel met oneindig veel toestanden hoeft dat niet.
 
 ## Opdracht 5
 

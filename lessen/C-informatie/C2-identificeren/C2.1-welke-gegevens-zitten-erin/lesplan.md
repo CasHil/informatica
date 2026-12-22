@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Sam reserveert om 18:30 een tafel. Waar hoort 18:30 bij? | C (de reservering) | 1 | Nog een situatie: "Yara leent een bal voor de gymles van donderdag" |
-| 2 | 10 | Is één rij met Daan, boek 207 en maandag één kaart, ja of nee? | Nee | 2 | Wijs op slide 10 aan dat elk ding een eigen kaart heeft |
+| 2 | 10 | Horen "kaft gescheurd" en "uitgeleend op maandag" op dezelfde kaart, ja of nee? | Nee | 2 | Wijs op slide 10 aan dat elk ding een eigen kaart heeft |
 | 3 | 11 | Welk gegeven hoort bij het boek? | B (titel) | 2 | De test "blijft het hetzelfde?" op twee gegevens |
 | 4 | 13 | Nieuwe banden voor lekke fietsen: welke twee gegevens? | A (fietsnummer en soort schade) | 3 | Vraag bij elk gegeven: "Welke vraag beantwoordt dit?" |
 | 5 | 14 | Opdracht 2c | zaalnummer en vrijdag 14:00 | 3 | Doe 2c samen |
@@ -107,7 +107,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, A of B: de leerling zet elk gegeven bij de persoon of het voorwerp. Vraag: "Is Sam 18:30?"
 - Moment 1, D: de pizzeria is er ook zonder reservering.
-- Moment 2, ja: de leerling zet gegevens van meerdere dingen op één kaart. Vraag: "Welke drie dingen staan er in die ene rij?"
+- Moment 2, ja: de leerling zet gegevens van verschillende dingen op één kaart. Vraag: "Als iemand anders het boek morgen leent, wat blijft dan hetzelfde?"
 - Moment 3, A of C: een gegeven van de gebeurtenis staat bij het voorwerp. Moment 3, D: een gegeven van de persoon staat bij het boek.
 - Moment 4, B of C: de leerling kijkt naar de tekst, niet naar het doel. Moment 4, D: half goed; de klas hoort bij de lener.
 

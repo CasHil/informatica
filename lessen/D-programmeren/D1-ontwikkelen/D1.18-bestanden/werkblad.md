@@ -173,7 +173,7 @@ print("De highscore is", highscore)
 
 **c.** Breid het programma van a uit. Het vraagt om je score. Is die hoger dan de highscore, dan print het `Nieuw record!` en schrijft het de nieuwe highscore in het bestand. Test met een paar scores.
 
-**d.** Haal in je programma van c `str()` weg en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?
+**d.** Vervang in je programma van c alles tussen de haakjes van `write` door alleen `score` en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?
 
 **e.** Waarom gebruik je hier `"w"` en niet `"a"`?
 

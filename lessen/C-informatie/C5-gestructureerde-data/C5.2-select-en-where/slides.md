@@ -392,7 +392,7 @@ Ik loop eerst langs de leerlingen die bij controle 5 twijfelden. Wie onder de ba
 # Laat zien wat je meeneemt
 
 1. Welk deel kiest de kolommen en welk deel de rijen?
-2. Schrijf de voornamen van alle leerlingen uit 4H.
+2. Schrijf de zoekopdracht die de voornamen van alle leerlingen uit 4H geeft.
 3. Hoeveel rijen geeft deze zoekopdracht?
 
 ```sql

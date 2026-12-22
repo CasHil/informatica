@@ -9,7 +9,7 @@ De vraag in deze les heeft geen goed antwoord. Beoordeel redenen, geen kanten.
 | Voorkennis | C (chat) |
 | Voorspellen, slide 3 | D (ongeveer een kwart: 26%) |
 | Controle 1 | B (de feed laat er minder van zien) |
-| Controle 2 | Nee (een gratis app verdient aan advertenties) |
+| Controle 2 | Ja (een gratis app verdient aan advertenties) |
 | Controle 3 | C (2 cent: 5 minuten is 10 advertenties, 10 keer 0,2 is 2 cent) |
 | Controle 4 | B (wie veel scrolt, ziet minder verschillende onderwerpen) |
 | Controle 5 | geen goed antwoord |

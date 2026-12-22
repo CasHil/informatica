@@ -155,7 +155,7 @@ Wie bij moment 4 of 5 fout zat, maakt eerst 3a samen met jou. Vraag bij het rond
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Welk deel van een zoekopdracht kiest de kolommen, en welk de rijen? (doel 1, antwoord: `SELECT` de kolommen, `WHERE` de rijen)
-2. Schrijf de voornamen van alle leerlingen uit 4H. (doel 2, antwoord: `SELECT voornaam FROM leerlingen WHERE klas = '4H'`)
+2. Schrijf de zoekopdracht die de voornamen van alle leerlingen uit 4H geeft. (doel 2, antwoord: `SELECT voornaam FROM leerlingen WHERE klas = '4H'`)
 3. Hoeveel rijen geeft `SELECT * FROM cijfers WHERE vak_id = 2 AND cijfer > 7;`? (doel 3, antwoord: 2)
 
 Plus: "Wat snap je nog niet helemaal?"

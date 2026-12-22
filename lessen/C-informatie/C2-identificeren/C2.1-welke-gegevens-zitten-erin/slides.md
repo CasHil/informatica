@@ -185,7 +185,7 @@ UITLEG stap 2 en voordoen (0:19 tot 0:23). Eén nieuw idee: bij elk gegeven vraa
 Per klik een kaart. Zeg hardop bij elk gegeven: "Daan: de naam van de leerling. Boek 207: het nummer van het boek. Gescheurd: hoort dat bij Daan? Nee. Bij de uitlening? Nee, het boek was ook gescheurd bij iemand anders. Dus bij het boek."
 Klik 3: "Maandag en vrijdag horen bij de uitlening. En de uitlening wijst naar wie en welk boek, zodat je weet bij wie en bij welk boek ze horen."
 Elk gegeven in de tekst heeft nu een kaart: de stippellijnen zijn weg. Dat is mijn controle: staat er nog een stippellijn, dan heb ik iets gemist.
-CONTROLE 2 op het wisbordje: "Is één rij met Daan, boek 207 en maandag één kaart, ja of nee?" (Nee: dat zijn gegevens van drie verschillende dingen; elke kaart hoort bij één ding.) Wie ja schrijft, vraag ik: "Welke drie dingen staan er in die ene rij?"
+CONTROLE 2 op het wisbordje: "Horen 'kaft gescheurd' en 'uitgeleend op maandag' op dezelfde kaart, ja of nee?" (Nee: de kaft hoort bij het boek, maandag bij de uitlening.) Wie ja schrijft, vraag ik: "Als iemand anders het boek morgen leent, wat blijft dan hetzelfde?"
 Niet in deze les: hoe je de verwijzing "wie: Daan" precies opslaat.
 -->
 

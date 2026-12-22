@@ -130,14 +130,14 @@
       },
       {
         "vraag": "Welke getallen kent de meeluisteraar niet?",
-        "antwoord": "De geheimen 3 en 7. Hij kent alleen 23, 5, 10 en 17, en kan 14 dus niet uitrekenen."
+        "antwoord": "De geheimen 3 en 7. Hij kent alleen 23, 5, 10 en 17. Om 14 uit te rekenen heeft hij een van de geheimen nodig. Bij zulke kleine getallen vindt hij die door te proberen, bij heel grote getallen niet."
       },
       {
         "vraag": "Met deze kleine getallen kun je de geheimen raden. Waarom lukt dat in het echt niet?",
         "antwoord": "In het echt zijn de getallen enorm groot. Dan duurt het uitproberen van alle mogelijkheden veel te lang."
       }
     ],
-    "kern": "Met openbare getallen en een eigen geheim rekenen twee mensen toch dezelfde sleutel uit. De meeluisteraar ziet alleen de openbare getallen en vindt de sleutel niet.",
+    "kern": "Met openbare getallen en een eigen geheim rekenen twee mensen toch dezelfde sleutel uit. De meeluisteraar ziet alleen de openbare getallen. Zijn die heel groot, dan vindt hij de sleutel niet.",
     "begrippen": [
       {
         "term": "Mod",

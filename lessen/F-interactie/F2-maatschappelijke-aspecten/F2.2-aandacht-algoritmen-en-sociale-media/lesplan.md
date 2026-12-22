@@ -77,7 +77,7 @@ Zeg bij slide 4 letterlijk: "Dit model neemt aan dat ophef iedereen langer vasth
 
 **Slides 13 en 14, 5 minuten.** Een filterbubbel is een claim: je kunt hem toetsen. Laat op slide 13 de klas een meting noemen. Slide 14 geeft onderzoek dat ervoor en ertegen pleit, even zwaar; zeg niet wie gelijk heeft.
 
-**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een app is gratis te downloaden. Heeft die app dan geen verdienmodel, ja of nee?" (nee: de app verdient aan advertenties).
+**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?" (ja: de app verdient aan advertenties).
 
 ## Voordoen (hardop denken)
 
@@ -108,7 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Je kijkt kort naar een bericht. Wat doet de feed? | B (laat er minder van zien) | 1 | Loop de lus van slide 8 door met een getal erbij |
-| 2 | 10 | Een app is gratis. Heeft die dan geen verdienmodel, ja of nee? | Nee (verdient aan advertenties) | 1 | Vergelijk met een gratis krant vol advertenties |
+| 2 | 10 | Een app is gratis. Heeft die een verdienmodel, ja of nee? | Ja (verdient aan advertenties) | 1 | Vergelijk met een gratis krant vol advertenties |
 | 3 | 12 | Vijf minuten langer: wat verdient de app extra? | C (2 cent) | 1 | Nog een som: 3 minuten (6 advertenties, 1,2 cent) |
 | 4 | 15 | Welke zin kun je met onderzoek toetsen? | B (minder verschillende onderwerpen) | 2 | Sorteer twee zinnen: één te meten, één mening |
 | 5 | 17 | Standpunt: J, V of N | geen goed antwoord; tel | 3 | Kiest iedereen hetzelfde, verdedig dan de andere kant |
@@ -117,7 +117,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, C: draait de lus om. D: denkt aan het andere doel van slide 5. A: denkt dat het bericht wordt gewist.
-- Moment 2, ja: denkt dat "gratis voor de gebruiker" betekent dat niemand betaalt. Vraag: "Wie betaalt dan voor de app?"
+- Moment 2, nee: denkt dat "gratis voor de gebruiker" betekent dat niemand betaalt. Vraag: "Wie betaalt dan voor de app?"
 - Moment 3, A (1 cent): rekent 5 advertenties. B (10 cent): rekent 1 cent per advertentie. D (20 cent): rekent 100 advertenties.
 - Moment 4, C ("gevaarlijk"): zegt niet voor wie en hoe je dat meet. A of D: een mening of een norm.
 - Moment 6, A, B of C: argumenten ervoor. Vraag: "Wat zou de andere kant antwoorden?"

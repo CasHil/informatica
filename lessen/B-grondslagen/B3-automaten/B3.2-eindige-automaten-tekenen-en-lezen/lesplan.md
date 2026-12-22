@@ -102,14 +102,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 10 | Lamp uit; kort, lang, kort, kort | B (fel) | 2 | Nog één rij, met de vinger op het scherm |
 | 3b | 10 | De cirkel die het meest links staat. Is dat de begintoestand? (ja of nee) | Nee | 2 | Herhaal: de pijl van nergens wijst de begintoestand aan, niet de plek |
 | 4 | 13 | Wat klopt er niet aan deze spelfiguur? | D (dood mist een pijl voor genees) | 3 | Tel samen per cirkel, eerst bij dood |
-| 4b | 13 | Drie toestanden en twee symbolen: is een tekening met vijf pijlen compleet? (ja of nee) | Nee | 3 | Herhaal: compleet is zes pijlen, per cirkel één per symbool |
+| 4b | 13 | Drie toestanden en twee symbolen: is een tekening met vijf overgangen compleet? (ja of nee) | Nee | 3 | Herhaal: compleet is zes overgangen, per cirkel één per symbool; een pijl met twee symbolen telt voor twee |
 
 Wat een fout antwoord betekent:
 
 - Moment 2b, ja: de leerling noemt elke pijl een lus.
 - Moment 2c, ja: de leerling ziet de cirkel als de overgang.
 - Moment 3b, ja: de leerling begint bij de cirkel die hij het eerst ziet.
-- Moment 4b, ja: de leerling telt de pijlen en let niet op de symbolen per cirkel.
+- Moment 4b, ja: de leerling ziet niet dat er per cirkel voor elk symbool een overgang nodig is.
 - Moment 2: A of B verwisselt van en naar of pakt de verkeerde rij. D denkt dat "niets verandert" geen pijl nodig heeft.
 - Moment 3: C (zacht) mist de laatste kort. A (uit) leest de lange druk bij zacht verkeerd. D heeft niet per cirkel gekeken.
 - Moment 4: B of C telt niet per cirkel. A vindt dat een dode spelfiguur niets meer hoeft te doen.

@@ -21,7 +21,7 @@ Alle woorden zijn nagerekend met een kort Python-script waarin de tabellen een d
 
 **d.** (T1) aab: nee. baa: ja. Het lege woord: ja.
 
-**e.** (T2) Het lege woord. Het eindigt niet op a, maar je blijft in niet b, dus het wordt geaccepteerd. Deze automaat accepteert "woorden die niet op b eindigen", en dat is iets anders dan "woorden die op a eindigen". Voor die tweede regel heb je een derde toestand nodig: de begintoestand krijgt dan geen ring.
+**e.** (T2) Het lege woord. Het eindigt niet op a, maar je blijft in niet b, dus het wordt geaccepteerd. Deze automaat accepteert "woorden die niet op b eindigen", en dat is iets anders dan "woorden die op a eindigen". Voor die tweede regel mag de begintoestand geen ring hebben. Dat kan met twee toestanden: niet a (begintoestand, geen ring) en a (ring). Bij a ga je altijd naar a, bij b altijd naar niet a.
 
 ## Opdracht 2
 
