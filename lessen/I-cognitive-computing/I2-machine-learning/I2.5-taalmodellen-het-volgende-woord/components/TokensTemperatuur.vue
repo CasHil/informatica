@@ -73,7 +73,7 @@ const tekst = computed(() => {
     default: {
       const top = [...kansen.value].sort((a, b) => b.kans - a.kans)[0]
       const T = temperatuur.value
-      const stijl = T < 0.5 ? `Bij zo’n lage temperatuur kiest het model bijna altijd het meest waarschijnlijke woord.` : T > 1.3 ? `Bij zo’n hoge temperatuur zijn de kansen bijna gelijk: ook gekke woorden komen voor.` : `Op de middelste stand blijft het meest waarschijnlijke woord favoriet, maar de rest heeft een kans.`
+      const stijl = T < 0.5 ? `Bij zo’n lage temperatuur kiest het model bijna altijd het meest waarschijnlijke woord.` : T > 1.3 ? `Bij zo’n hoge temperatuur liggen de kansen dichter bij elkaar: ook gekke woorden komen vaker voor.` : `Op de middelste stand blijft het meest waarschijnlijke woord favoriet, maar de rest heeft een kans.`
       return `Nu geeft het model elk mogelijk volgend woord een score en rekent die om naar een kans. Bij temperatuur ${nl1(T)} heeft „${top.woord}” ${pct(top.kans)}. ${stijl} Schuif aan de temperatuur en trek een woord.`
     }
   }

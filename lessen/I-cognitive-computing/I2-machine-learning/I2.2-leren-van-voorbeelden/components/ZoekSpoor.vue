@@ -78,7 +78,7 @@ const T = 10
 const B = 34
 const px = (x: number) => L + (x / 9) * (W - L - R)
 const py = (y: number) => H - B - (y / 10) * (H - T - B)
-const klem = (y: number) => Math.min(10, Math.max(0, y))
+const clipId = 'zs-clip-' + Math.random().toString(36).slice(2)
 </script>
 
 <template>
@@ -88,10 +88,13 @@ const klem = (y: number) => Math.min(10, Math.max(0, y))
       <line :x1="L" :y1="py(0)" :x2="L" :y2="py(10)" class="zs-as" />
       <text v-for="t in [0, 5, 10]" :key="'y' + t" :x="L - 6" :y="py(t) + 5" class="zs-tik" text-anchor="end">{{ t }}</text>
       <text v-for="t in [1, 2, 3, 4, 5, 6, 7, 8]" :key="'x' + t" :x="px(t)" :y="py(0) + 20" class="zs-tik" text-anchor="middle">{{ t }}</text>
-      <line v-for="(v, i) in vorige" :key="'v' + i"
-        :x1="px(0)" :y1="py(klem(v.b))" :x2="px(9)" :y2="py(klem(v.a * 9 + v.b))" class="zs-oud" />
-      <line :x1="px(0)" :y1="py(klem(huidig.b))" :x2="px(9)" :y2="py(klem(huidig.a * 9 + huidig.b))"
-        class="zs-lijn" :class="{ 'is-klaar': stap === MAX }" />
+      <clipPath :id="clipId"><rect :x="L" :y="py(10)" :width="W - L - R" :height="py(0) - py(10)" /></clipPath>
+      <g :clip-path="`url(#${clipId})`">
+        <line v-for="(v, i) in vorige" :key="'v' + i"
+          :x1="px(0)" :y1="py(v.b)" :x2="px(9)" :y2="py(v.a * 9 + v.b)" class="zs-oud" />
+        <line :x1="px(0)" :y1="py(huidig.b)" :x2="px(9)" :y2="py(huidig.a * 9 + huidig.b)"
+          class="zs-lijn" :class="{ 'is-klaar': stap === MAX }" />
+      </g>
       <circle v-for="(x, i) in uren" :key="'p' + i" :cx="px(x)" :cy="py(cijfers[i])" r="6" class="zs-punt" />
     </svg>
     <div class="zs-tel">

@@ -48,7 +48,7 @@ trainingsdata: 6 van 6 goed (100%)
 | Hoogste gewicht | 0,84, in de bovenste rij (vakje 2 tot en met 5) en in de middelste kolom |
 | Laagste gewicht | -0,89, in de linkerkolom (rij 2 tot en met 5) en in de onderste rij (vakje 1, 2 en 4) |
 
-Met meer eigen tekeningen verandert het raster een beetje. Nakijken per tweetal: het hoogste gewicht moet op een plek zitten waar elke T zwart is en elke L wit, en het laagste omgekeerd. Dat zegt of het model het patroon vond.
+Met meer eigen tekeningen verandert het raster een beetje. Nakijken per tweetal: het hoogste gewicht zit meestal op een plek die bij veel T's zwart is en bij weinig of geen L's; bij het laagste gewicht is het omgekeerd. Dat zegt of het model het patroon vond.
 
 Mijlpaal 1: minstens zes voorbeelden per letter, vier van de leerling zelf, geen foutmelding. Mijlpaal 2: `voorspel` is zelf geschreven; 100% op de trainingsdata. Is het minder dan 100%, dan kan het kloppen: twee tekeningen die op elkaar lijken maar een andere letter hebben (een T met een heel korte balk lijkt op een kruis), het model heeft dan te weinig om ze te scheiden. Het tweetal moet de tekeningen laten zien.
 

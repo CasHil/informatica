@@ -46,10 +46,10 @@ const T = 16
 const B = 40
 const px = (x: number) => L + (x / 9) * (W - L - R)
 const py = (y: number) => H - B - (y / 10) * (H - T - B)
-const klem = (y: number) => Math.min(10, Math.max(0, y))
+const clipId = 'lp-clip-' + Math.random().toString(36).slice(2)
 const lijn = computed(() => ({
-  x1: px(0), y1: py(klem(b.value)),
-  x2: px(9), y2: py(klem(a.value * 9 + b.value)),
+  x1: px(0), y1: py(b.value),
+  x2: px(9), y2: py(a.value * 9 + b.value),
 }))
 
 const nl = (n: number, d = 1) => n.toFixed(d).replace('.', ',')
@@ -81,15 +81,16 @@ const beste = computed(() =>
       </g>
       <text :x="W - R" :y="H - 6" class="lp-label" text-anchor="end">uren geoefend</text>
       <text :x="L + 6" :y="T + 8" class="lp-label">cijfer</text>
-      <template v-if="toonAfstand">
+      <clipPath :id="clipId"><rect :x="L" :y="py(10)" :width="W - L - R" :height="py(0) - py(10)" /></clipPath>
+      <g v-if="toonAfstand" :clip-path="`url(#${clipId})`">
         <line
           v-for="(x, i) in uren" :key="'d' + i"
           :x1="px(x)" :x2="px(x)"
-          :y1="py(cijfers[i])" :y2="py(klem(a * x + b))"
+          :y1="py(cijfers[i])" :y2="py(a * x + b)"
           class="lp-afstand"
         />
-      </template>
-      <line v-bind="lijn" class="lp-lijn" />
+      </g>
+      <line v-bind="lijn" class="lp-lijn" :clip-path="`url(#${clipId})`" />
       <circle v-for="(x, i) in uren" :key="'p' + i" :cx="px(x)" :cy="py(cijfers[i])" r="7" class="lp-punt" />
     </svg>
 

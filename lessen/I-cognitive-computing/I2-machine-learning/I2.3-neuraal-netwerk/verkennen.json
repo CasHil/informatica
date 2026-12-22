@@ -161,7 +161,7 @@
       },
       {
         "vraag": "Draai het beeld zo dat je recht van boven kijkt. Wat zie je?",
-        "antwoord": "Weer het vierkant, met het vlak als schuine strook. De derde richting, h, maakt het verschil: daar is één plat vlak wel genoeg."
+        "antwoord": "Weer het vierkant, nu met het schuine vlak boven bijna het hele vierkant: alleen de hoek bij (0, 0) blijft vrij. Dat (1, 1) omhoog ligt, zie je van boven niet goed. De derde richting, h, maakt het verschil: daar is één plat vlak wel genoeg."
       }
     ],
     "kern": "Eén neuron scheidt met één rechte lijn, en dat lukt niet voor XOR. Een verborgen neuron geeft elk punt een extra getal, en dan scheidt één plat vlak de punten wel."

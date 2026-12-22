@@ -92,7 +92,7 @@ const klem = (y: number) => Math.min(10, Math.max(0, y))
       <div class="ts-rij"><span>ronde</span><b>{{ nu ? nu[0] : 0 }}</b></div>
       <div class="ts-rij"><span>a en b nu</span><b>{{ nl(huidig.a, 2) }} en {{ nl(huidig.b, 2) }}</b></div>
       <div class="ts-rij"><span>proef: fout</span><b>{{ nu ? nl(nu[3], 2) : '' }}</b></div>
-      <div class="ts-rij is-fout"><span>beste fout</span><b>{{ nl(huidig.f, 2) }}</b></div>
+      <div class="ts-rij is-fout"><span>beste totale fout</span><b>{{ nl(huidig.f, 2) }}</b></div>
     </div>
     <p class="ts-gedachte">{{ gedachte }}</p>
   </div>

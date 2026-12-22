@@ -192,7 +192,7 @@ def wat_volgt(woorden, woord):
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Geen nieuwe Python: een lijst met woorden, een dictionary als teller, een for-lus. Per klik vraag ik: "Welke stap van de tabel is dit?"
-Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: ik loop door de lijst en kijk of dit het woord is. Klik 3: ik pak het woord erna. Klik 4: ik tel het in de dictionary. Klik 5: ik geef de tabel terug.
+Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaat. Klik 2: ik loop door de lijst en kijk of dit het woord is. Klik 3: ik pak het woord erna en tel het in de dictionary. Klik 4: ik geef de tabel terug.
 wat_volgt(woorden, "de") geeft {'kat': 4, 'mat': 3, 'hond': 3, 'bank': 3, 'vis': 1}. Dat is de tabel van slide 5.
 Ik loop de code regel voor regel na met "de" en zeg de waarden hardop: de teller is leeg, het eerste "de" wordt gevolgd door "kat", dus kat wordt 1. Haakt iemand af, dan laat ik eerst de tabel van slide 5 weer zien en maak ik de teller op het bord stap voor stap na.
 Het hele programma met de tekst staat op het werkblad (opdracht 4).
@@ -283,7 +283,7 @@ Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tij
 # Wat neem je mee uit deze les?
 
 1. Wat is de kans op "zit" na "kind"?
-2. Een model kiest steeds het vaakste woord. Wat merk je?
+2. Een model begint bij "de" en kiest steeds het vaakste woord. Wat merk je?
 3. Een chatbot noemt een bron die niet bestaat. Hoe kan dat?
 4. Wat snap je nog niet helemaal?
 

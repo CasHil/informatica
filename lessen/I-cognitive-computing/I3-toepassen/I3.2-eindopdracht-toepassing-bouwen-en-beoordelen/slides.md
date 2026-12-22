@@ -69,7 +69,7 @@ build: words
 # Een goed verslag laat zien <Marker>wat niet werkt</Marker>
 
 <!--
-ONTDEKKEN afgerond (0:09 tot 0:10). De ontdekking krijgt een zin. Dit zijn de vier dingen waar je op beoordeeld wordt, en ik laat straks zien hoe zwaar elk telt.
+ONTDEKKEN afgerond (0:09 tot 0:10). De ontdekking krijgt een zin. Deze vier dingen horen in een goed verslag. Straks laat ik zien waarop je in totaal beoordeeld wordt en hoe zwaar elk onderdeel telt.
 -->
 
 ---

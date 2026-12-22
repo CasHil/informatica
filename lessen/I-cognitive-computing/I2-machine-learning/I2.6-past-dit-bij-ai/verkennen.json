@@ -70,8 +70,8 @@
         "antwoord": "Een verkeerde keuze heeft grote gevolgen voor mensen. Dan wil je dat iemand de keuze maakt en kan uitleggen."
       },
       {
-        "vraag": "Welke twee vragen helpen je kiezen?",
-        "antwoord": "Kun je de regel opschrijven, en wat kost een fout? Is de regel bekend, kies dan regels; zijn er alleen voorbeelden en is een fout niet erg, dan voorbeelden. Zijn de gevolgen groot, dan beslist een mens."
+        "vraag": "Welke drie vragen helpen je kiezen?",
+        "antwoord": "Kun je de regel opschrijven, zijn er veel goede voorbeelden, en wat kost een fout? Is de regel bekend, kies dan regels. Kan dat niet, zijn er veel goede voorbeelden en is een fout niet erg, dan een model dat van voorbeelden leert. Zijn de gevolgen groot, dan beslist een mens."
       }
     ],
     "kern": "Kies regels als je de regel kunt opschrijven, en voorbeelden als dat niet kan en een fout niet erg is. Zijn de gevolgen groot, laat dan een mens beslissen."
