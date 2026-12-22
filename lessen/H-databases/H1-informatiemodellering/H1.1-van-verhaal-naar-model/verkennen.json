@@ -124,7 +124,7 @@
         "antwoord": "Sam is één lid, dus één voorbeeld van de entiteit Lid. De naam Sam is de waarde van het attribuut naam."
       }
     ],
-    "kern": "Een entiteit is een soort ding waar je gegevens van bewaart. Elk gegeven is een attribuut van één entiteit."
+    "kern": "Een entiteit is een soort ding waar je gegevens van bewaart. Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid."
   },
   {
     "component": "ErDiagram",

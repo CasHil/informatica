@@ -166,7 +166,7 @@ Dit programma leest zijn eigen bestand.
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: een programma mag een programma als invoer krijgen, ook zichzelf. Een programma is tekst en tekst is invoer. Voorbeeld: een tekstverwerker kan zijn eigen bestand openen. Hier leest `tel.py` zichzelf, regel voor regel (D1.18), en telt de tekens.
 Ik vraag: "Waar staat het programma dan?" In het bestand tel.py. De invoer is gewoon de tekst van dat bestand.
 Dit hebben we nodig voor het bewijs: straks geven we een programma zichzelf als invoer. Ik zeg nu nog niet waarom. Bij G2.1 en G2.2 stond de machine als regels op papier; die regels zijn ook tekst.
-Voor vwo, mondeling: Turing bouwde in 1936 een machine die een andere machine als tekst op de band leest en nadoet. Dat is de gedachte van een computer die programma's uitvoert.
+Voor vwo, mondeling: Turing bedacht in 1936, op papier, een machine die een andere machine als tekst op de band leest en nadoet. Dat is de gedachte van een computer die programma's uitvoert.
 Toepassing op het wisbordje: "Kan een spellingscontrole zijn eigen broncode als tekst nakijken, ja of nee?" Goed: ja, want broncode is ook tekst.
 -->
 
@@ -257,7 +257,7 @@ clicks: 3
 <tbody>
 <tr v-click="1"><td>Makkelijk</td><td>Een lijst sorteren</td><td>Ja, snel</td></tr>
 <tr v-click="2"><td>Te traag</td><td>Kortste route langs 40 steden</td><td>Ja, maar het duurt veel te lang</td></tr>
-<tr v-click="3"><td>Onberekenbaar</td><td>Stopt dit programma?</td><td>Nee, voor geen enkel programma</td></tr>
+<tr v-click="3"><td>Onberekenbaar</td><td>Stopt dit programma?</td><td>Nee, geen enkel programma kan dit voor alle programma's</td></tr>
 </tbody>
 </table>
 
@@ -280,7 +280,7 @@ clicks: 1
 CONTROLE 5 (0:27 tot 0:28), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: D. Het bewijs sluit uit dat zo'n programma ooit bestaat.
 Wie A kiest, denkt dat het een kwestie van wachten op een slimme programmeur is. Wie B kiest, haalt onberekenbaar en te traag door elkaar (G1). Wie C kiest, denkt dat het aan de machine ligt.
-Heeft minder dan 80% het goed, dan ga ik terug naar slide 14: de laatste rij zegt "voor geen enkel programma". Ik vraag: "Wat is het verschil met de tweede rij?"
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 14: de laatste rij zegt "geen enkel programma kan dit voor alle programma's". Ik vraag: "Wat is het verschil met de tweede rij?"
 -->
 
 ---

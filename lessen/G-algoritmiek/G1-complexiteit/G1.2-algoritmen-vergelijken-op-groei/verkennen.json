@@ -82,8 +82,8 @@
         "antwoord": "2ⁿ is een getal van 302 cijfers. n³ is 10⁹, een getal van 10 cijfers."
       },
       {
-        "vraag": "Hoeveel streepjes verschillen n en n · log₂ n bij n = 1000?",
-        "antwoord": "Bij n = 1000 zijn het 1000 en 9966 stappen: ongeveer één streepje verschil (10 keer zoveel). n · log₂ n groeit dus maar iets harder dan n."
+        "vraag": "Hoeveel keer zoveel stappen doet n · log₂ n als n bij n = 1000?",
+        "antwoord": "Ongeveer 10 keer zoveel: 9966 tegen 1000 stappen, dus één streepje verder. n · log₂ n groeit harder dan n, maar veel minder hard dan n²."
       }
     ],
     "kern": "De groeiklassen staan op volgorde: log₂ n, n, n · log₂ n, n², n³ en dan 2ⁿ. 2ⁿ groeit op een heel andere manier dan de rest."

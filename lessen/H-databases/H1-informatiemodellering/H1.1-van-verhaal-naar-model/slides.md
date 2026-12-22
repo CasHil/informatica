@@ -172,7 +172,7 @@ clicks: 2
   { id: 'team', naam: 'Team', attributen: ['naam', 'trainingsdag', 'zaal'], attrVanaf: 2, x: 213, y: 10 },
   { id: 'trainer', naam: 'Trainer', attributen: ['naam', 'diploma'], attrVanaf: 2, x: 426, y: 10 },
   { id: 'toernooi', naam: 'Toernooi', attributen: ['naam', 'datum', 'plaats'], attrVanaf: 2, x: 640, y: 10 },
-]" :hoogte="170" :zeg="['', 'Elk gegeven in het verhaal is een attribuut van één entiteit.', 'Elk gegeven in het verhaal is een attribuut van één entiteit.']" />
+]" :hoogte="170" :zeg="['', 'Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid.', 'Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid.']" />
 
 <!--
 UITLEG stap 1b (0:15 tot 0:17). Eén nieuw idee: attribuut. Klik 1: bij Lid. Ik vraag de klas: "Welk gegeven van een lid staat in het verhaal?" Klik 2: de rest.

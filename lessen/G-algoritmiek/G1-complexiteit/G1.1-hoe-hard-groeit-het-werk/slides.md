@@ -242,7 +242,7 @@ Haalbaar: klaar binnen een dag.
 <Tijdmuur />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Ik zeg het woord haalbaar hardop bij de gele lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: elk streepje is tien keer zoveel tijd. De gele lijn is één dag.
+UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Ik zeg het woord haalbaar hardop bij de gele lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: even ver naar rechts betekent steeds evenveel keer zoveel tijd. De streepjes staan bij 1 s, 1 uur, 1 dag, 1 jaar en de leeftijd van het heelal. De gele lijn is één dag.
 Bij elke klik vraag ik: "Haalt een balk de gele lijn? Welke?" Ik wijs aan. Een leerling verklaart waarom de balk bij elke n erbij twee keer zo lang wordt. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 36 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
 Terug naar slide 6: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 36 jaar duren.
 Ik zeg: n² en n³ blijven bij n = 100 hooguit een milliseconde. Een snellere computer verandert hier weinig aan: een computer die 1000 keer sneller is, haalt bij 2ⁿ maar 10 extra (vwo kent dit uit B1.10; havo: zie opdracht 3 van het werkblad).
@@ -277,7 +277,7 @@ clicks: 1
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Exponentieel: bij één n erbij verdubbelt het werk. Bij een dubbele n wordt het 1024 keer zoveel.
+Exponentieel: bij één n erbij verdubbelt het werk. Van n = 10 naar n = 20 wordt het al 1024 keer zoveel.
 
 </div>
 

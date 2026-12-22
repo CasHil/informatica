@@ -55,7 +55,7 @@ Veelgemaakte fouten:
 | --- | --- | --- |
 | Films | document | een speelfilm en een documentaire hebben andere vakjes, en je leest één film helemaal |
 | Kaartverkoop | tabel | stoelen en betalingen hebben vaste vakjes; een stoel mag niet twee keer verkocht zijn, en een betaling mag niet tegenspreken |
-| Tips van vrienden | graaf | de verbindingen zijn het gegeven, en "vriend van een vriend" heeft een onbekend aantal stappen |
+| Tips van vrienden | graaf | de verbindingen zijn het gegeven: je volgt lijnen van vriend naar vriend van een vriend, en elke stap verder zou in een tabel een extra koppeling kosten |
 
 **b.** Een goed advies noemt: (1) één vorm voor alles is eenvoudiger te beheren, (2) maar dan werkt een deel slecht: bijvoorbeeld de vriendentips in tabellen (een koppeling per stap) of de kaartverkoop in documenten (een kopie van de stoel kan tegenspreken), (3) twee of drie vormen kosten extra werk: gegevens moeten tussen de vormen kloppen (de film in het document en in de kaartverkoop), en het team moet alle vormen kennen. Streng nakijken op: een nadeel van elke keuze, niet alleen een voordeel.
 

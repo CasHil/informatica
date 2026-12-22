@@ -58,8 +58,8 @@ const tekst = computed(() => {
   const [a, b] = nu.value
   const sa = stopt.value[0]
   if (s === 0) return 'Eén machine met vier regels, twee verschillende invoeren. De pijl wijst de plek aan die de machine nu leest, en de machine begint in de toestand zoek. Klik om beide een stap te laten zetten.'
-  if (sa !== null && s < sa) return `Stap ${s}: beide machines lezen een 1 en gaan een vakje naar rechts. Tot nu toe verschilt er niets.`
-  if (sa !== null && s === sa) return `Stap ${s}: machine A leest een leeg vakje en stopt in de toestand stop. Machine B staat op een 0 en gaat naar links: die is nog bezig.`
+  if (sa !== null && s < sa) return s < sa - 1 ? `Stap ${s}: beide machines lezen een 1 en gaan een vakje naar rechts. Tot nu toe verschilt er niets.` : `Stap ${s}: machine A leest een 1 en gaat naar rechts. Machine B leest een 0 en gaat een vakje terug naar links, in de toestand terug.`
+  if (sa !== null && s === sa) return `Stap ${s}: machine A leest een leeg vakje en stopt in de toestand stop. Machine B leest een 1 en gaat weer naar rechts, naar de 0: die is nog bezig.`
   if (s <= 8) return `Stap ${s}: machine A staat stil, klaar. Machine B is nog bezig: hij loopt heen en weer tussen de 0 en de 1 ervoor, en komt telkens in dezelfde situatie terug.`
   if (s < STAPPEN) return `Stap ${s}: machine B is nog altijd bezig. Hij doet steeds hetzelfde en blijft dat doen. Zonder naar de regels te kijken, weet je niet of hij straks stopt.`
   return `Na ${s} stappen: A stopte na ${sa}, B niet. Hier zie je het aan de regels, maar dat lukt niet bij elk programma. Er bestaat geen programma dat voor elke machine en invoer van tevoren zegt: stopt hij of niet?`

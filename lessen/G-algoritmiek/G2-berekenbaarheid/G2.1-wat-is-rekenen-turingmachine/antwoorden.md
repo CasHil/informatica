@@ -68,7 +68,7 @@ Veelgemaakte fouten: de plus niet vervangen door een 1, of de laatste 1 niet wis
 
 **b.** Python: kort en leesbaar, en de uitvoerder kent getallen en optellen al. Je hoeft de kleine stappen niet zelf te bedenken.
 
-**c.** De machine is zo klein en eenvoudig dat je er precies over kunt redeneren: wat kan hij en wat niet. Bij een echte computer kan dat niet, want die heeft te veel onderdelen. Wie alleen "omdat het de eerste was" schrijft, mist het kleine en precieze.
+**c.** De machine is zo klein en eenvoudig dat je er precies over kunt redeneren: wat kan hij en wat niet. Een echte computer heeft daar te veel onderdelen voor. En toch kan deze eenvoudige machine alles uitrekenen wat een gewone computer kan, alleen veel trager. Wat hij niet kan, kan een computer dus ook niet. Wie alleen "omdat het de eerste was" schrijft, mist het kleine en precieze.
 
 ## Opdracht 6 (vwo)
 

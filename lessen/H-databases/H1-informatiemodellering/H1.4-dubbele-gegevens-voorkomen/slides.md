@@ -375,6 +375,8 @@ Huiswerk: havo opdracht 5 en 7, vwo opdracht 4, 6d, 6e en 7.
 
 `afspraken(afspraak, patiënt, tandarts, kamer)`
 
+Elke tandarts werkt altijd in dezelfde kamer.
+
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Vraag 1 (doel 1): twee van wijzigen (je vergeet een plek), toevoegen (je moet iets verzinnen) of verwijderen (je raakt iets kwijt).

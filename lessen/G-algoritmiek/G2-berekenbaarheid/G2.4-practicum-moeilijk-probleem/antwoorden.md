@@ -94,7 +94,7 @@ Goede regelvragen en wat ik verwacht:
 | Vraag | Een antwoord op niveau |
 | --- | --- |
 | "Hoe kom je aan je voorspelling voor n = ...?" | "De factor uit mijn laatste twee metingen, keer de tijd van n min één." Noemt de factor en de rij waar hij vandaan komt |
-| "Wat betekent 0 procent bij deze kaart?" | "Op die kaart was de gulzige route precies even lang als de beste." Een antwoord als "het is perfect" is te mager: het gaat om één kaart |
+| "Wat betekent het percentage bij deze kaart of set?" | "Bij zaad 6 was de gulzige route 3% langer dan de beste." Spoor B: "Bij zaad 3 haalde de gulzige regel 96% van de punten van de beste rugzak." Een antwoord als "het is bijna perfect" is te mager: het gaat om één kaart of set |
 | "Waarom meet je op drie kaarten?" | "Op één kaart kan de regel toevallig goed zitten: bij kaart zaad 7 is hij 23% langer." |
 | "Wat verandert er aan de grens als je computer twee keer zo snel is?" | "Spoor B: één voorwerp meer, spoor A: soms niets, want de factor is groter dan 2." Vwo: legt uit waarom |
 | "Waar komt dit getal vandaan?" (wijs er een aan op de kaart) | Wijst de meting, de som of de regel aan; niet "dat stond er al" |

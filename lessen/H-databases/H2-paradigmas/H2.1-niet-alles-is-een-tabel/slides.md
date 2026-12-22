@@ -207,7 +207,7 @@ CONTROLE 2 (0:20 tot 0:21). Goed is B: zonder de if vraagt de lus naar boek["pag
 Wie A kiest, denkt dat de lus vanzelf weet welk vakje er is. Wie C kiest, denkt dat een ontbrekend vakje 0 is. Een leeg vakje in een tabel heet NULL (H1.6, bij NOT NULL) en is ook geen 0; in een document bestaat het vakje gewoon niet. Wie D kiest, denkt dat Python de fout zelf vermijdt.
 De melding is in alle versies van Python 3 gelijk: KeyError: 'paginas'.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en doen we de lus met de hand voor Sterrenkijken.
-Controle 2b, mondeling: "Is een kolom die elke rij moet hebben een vakje, ja of nee?" Goed: nee. Een vakje kan ontbreken, een kolom niet.
+Controle 2b, mondeling: "Kan in een tabel één rij een kolom helemaal missen, zoals een document een vakje kan missen, ja of nee?" Goed: nee. Een vakje kan ontbreken, een kolom niet.
 -->
 
 ---
@@ -233,9 +233,11 @@ De klas let op de volgorde van de stappen: eerst langs de vriendenlijnen, dan la
 
 # In Python: twee dictionaries van lijsten
 
-```python {all|1-2|4|5|6-7}
+```python {all|1-4|6|7|8-9}
 vrienden = {"Sam": ["Noor", "Daan"], "Noor": ["Sam"]}  # en de rest
-gelezen = {"Sam": ["Het stille meer"], "Noor": ["Code en koffie"]}
+gelezen = {"Sam": ["Het stille meer"],
+    "Noor": ["Code en koffie", "Sterrenkijken"],
+    "Daan": ["Het stille meer", "Sterrenkijken"]}  # en de rest
 tips = []
 for vriend in vrienden["Sam"]:
     for boek in gelezen[vriend]:
@@ -258,6 +260,11 @@ clicks: 1
 ---
 
 # Wat geeft `gelezen[vrienden["Lotte"][0]]`?
+
+```python
+vrienden = {"Lotte": ["Milan"]}  # en de rest
+gelezen = {"Lotte": [], "Milan": ["Sterrenkijken"]}  # en de rest
+```
 
 <Keuze :opties="['[\'Milan\']', '[]', '[\'Sterrenkijken\']', 'Een foutmelding']" :goed="2" />
 
@@ -376,7 +383,7 @@ Huiswerk: havo opdracht 2h, 3d en 5a tot en met 5d; vwo opdracht 3d, 4c, 4d en 5
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf Sterrenkijken op als document
+1. Schrijf Sterrenkijken op als document: e-boek van Eva Lind, 4,2 MB, 2022
 2. Schrijf de vriendengraaf op
 3. Welke vorm past bij "via via"? Waarom?
 4. Wat snap je nog niet helemaal?

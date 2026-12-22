@@ -328,7 +328,7 @@ Klik 1: or wordt and; nu slagen alle drie.
 Ik zeg: "De formule vertelt waar ik moet zoeken. Zonder de tabel had ik misschien alleen de twee andere tests gedaan, en niets gemerkt."
 Ik zeg erbij: "Met drie of vier ja-nee-vragen kun je alle gevallen doen. Dat kon bij sorteren niet."
 Regel 2 is de regel die verandert.
-Nieuw geval voor de volgende slide: een andere functie, `return not geblokkeerd`. Welke invoer schendt dezelfde eis?
+Nieuw geval voor de volgende slide: een andere functie, `return not geblokkeerd`. Welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?
 -->
 
 ---
@@ -386,7 +386,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:35). Werkblad opdracht 1.
 Zin 1 doe ik voor (ik doe): "Twee beweringen met 'en'. Knop is k. Niet overbelast is ¬o."
 Zin 2 doen we samen (wij doen): wat is p, wat is q? Wie twijfelt, help ik met een vraag: "Wat weet je nu al?" "Als overbelast, dan niet rijden": o → ¬r.
 Zin 3 doet de klas alleen (jij doet): iedereen schrijft het op en houdt het omhoog, daarna klik ik. Goed: r → d.
-Wie d → r schrijft, draait "alleen als" om. Ik vraag: "Mag de lift rijden als de deur dicht is?" Dat zegt de zin niet, alleen "niet als de deur open is".
+Wie d → r schrijft, draait "alleen als" om. Ik vraag: "Moet de lift rijden als de deur dicht is?" Nee, dat zegt de zin niet, alleen "niet rijden als de deur open is".
 Heeft minder dan 80% zin 3 goed, dan bespreken we "alleen als" samen: r kan alleen waar zijn als d waar is.
 -->
 

@@ -115,6 +115,8 @@ Mijlpaal 4: de docent stelt je een vraag. Schrijf de vraag op: .................
 
 Noor beheert de computers op school en wil een app die van elk programma dat een leerling inlevert, vooraf zegt of het ooit stopt. "Dan hoef ik nooit meer te wachten op een programma dat blijft hangen."
 
+Je antwoorden a tot en met d zijn samen je advies aan Noor. Antwoord d zegt wat je oplossing niet kan: dat is je zin over wat niet zeker is.
+
 **a.** Kies: is zo'n app haalbaar, te traag of onmogelijk?
 
 ............................................................................................
