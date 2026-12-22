@@ -8,7 +8,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import { z } from 'zod';
 import { MAX_UIT, MAX_ZOEKEN, hoogstens, kosten, pasIn } from './kosten.ts';
-import { alsPrompt, bevestigd, citaatKlopt, leesLes, lesMappen, type Les } from './les.ts';
+import { alsPrompt, bevestigd, citaatKlopt, leesLes, lesMappen, volgorde, type Les } from './les.ts';
 import { TOETS, ZOEK } from './prompts.ts';
 
 const Bevindingen = z.object({
@@ -124,15 +124,20 @@ function zoekVerzoek(les: Les): Verzoek {
   };
 }
 
+/** Small findings skip the second pass: in the trial it kept all of them. */
+function zwaarste(bevindingen: Bevinding[]): (Omit<Bevinding, 'ernst'> & { nummer: number })[] {
+  return bevindingen.flatMap(({ ernst, ...rest }, i) => (ernst >= 2 ? [{ nummer: i + 1, ...rest }] : []));
+}
+
 function toetsVerzoek(les: Les, bevindingen: Bevinding[]): Verzoek {
-  const lijst = bevindingen.map(({ soort, bestand, citaat, uitleg, voorstel }, i) => ({ nummer: i + 1, soort, bestand, citaat, uitleg, voorstel }));
+  const lijst = zwaarste(bevindingen);
   return {
     custom_id: les.code.replaceAll('.', '_'),
     params: {
       model,
       max_tokens: MAX_UIT,
       system: TOETS,
-      output_config: { effort: 'high', format: zodOutputFormat(Oordelen) },
+      output_config: { effort: 'medium', format: zodOutputFormat(Oordelen) },
       tools: [
         { type: 'web_search_20260318', name: 'web_search', max_uses: MAX_ZOEKEN },
         { type: 'code_execution_20260521', name: 'code_execution' },
@@ -161,17 +166,20 @@ async function controleer(client: Anthropic, lessen: Les[]): Promise<void> {
     if (echt.length > 0) teToetsen.set(les, echt);
     else schrijf(les, [], []);
   }
-  const getoetst = await rondes(client, [...teToetsen].map(([les, lijst]) => toetsVerzoek(les, lijst)));
+  console.log(`First pass done, $${uitgegeven.toFixed(2)} spent so far`);
+  const zwaar = [...teToetsen].filter(([, lijst]) => zwaarste(lijst).length > 0);
+  const getoetst = await rondes(client, zwaar.map(([les, lijst]) => toetsVerzoek(les, lijst)));
   for (const [les, lijst] of teToetsen) {
     const oordelen = gelezen(Oordelen, getoetst.get(les.code.replaceAll('.', '_')))?.oordelen ?? [];
     schrijf(les, lijst, oordelen);
-    console.log(`${les.code}: ${lijst.length} found, ${oordelen.filter((o) => o.oordeel === 'bevestigd' || o.oordeel === 'deels').length} held`);
+    const gehouden = oordelen.filter((o) => o.oordeel === 'bevestigd' || o.oordeel === 'deels').length;
+    console.log(`${les.code}: ${lijst.length} found, ${zwaarste(lijst).length} read again, ${gehouden} held`);
   }
 }
 
 function gevraagd(): Les[] {
   const mappen = lesMappen(root);
-  const codes = opties.lessen ? opties.lessen.split(/[\s,]+/).filter(Boolean) : [...mappen.keys()];
+  const codes = opties.lessen ? opties.lessen.split(/[\s,]+/).filter(Boolean) : [...mappen.keys()].toSorted(volgorde);
   return codes.filter((code) => !fs.existsSync(path.join(uit, `${code}.json`))).map((code) => {
     const map = mappen.get(code);
     if (!map) throw new Error(`No lesson ${code}`);
