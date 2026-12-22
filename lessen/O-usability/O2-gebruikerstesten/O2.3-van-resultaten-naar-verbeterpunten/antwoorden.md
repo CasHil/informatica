@@ -29,7 +29,7 @@ Volgorde op score: A (12), B (9), F (5), E (4), C (4), D (1). C en E hebben deze
 | R | Het kluisnummer is klein en lichtgrijs | ● | ● | ● | ● | 4 |
 | S | Verwijderen zonder vraag vooraf | | ● | | | 1 |
 
-Notities per rij: P is 1, 2, 3; R is 4, 5, 6, 7; Q is 8, 9; S is 10. De letters en de volgorde van de rijen mogen anders zijn; de aantallen niet.
+Notities per rij: P is 1, 2, 3; R is 4, 5, 6, 7; Q is 8, 9; S is 10. De letters en de volgorde van de rijen mogen anders zijn; de aantallen niet. Kijk dus ook bij opdracht 3 naar het probleem en niet naar de letter.
 
 **b.** (T1) **3** van 4 (Fenna, Ravi en Joris).
 

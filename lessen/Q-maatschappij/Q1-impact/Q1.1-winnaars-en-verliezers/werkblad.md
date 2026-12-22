@@ -79,7 +79,7 @@ Een school zet een groepschat op voor de hele klas, zodat huiswerk snel wordt ge
 | 2 | |
 | 3 | Leerlingen klagen over berichten in de avond |
 
-**b.** Noem een winnaar en een verliezer. Schrijf erbij of ze de chat gebruiken.
+**b.** Noem een winnaar en een verliezer, van wie minstens één de chat niet gebruikt. Schrijf erbij of ze de chat gebruiken.
 
 ...........................................................................................
 

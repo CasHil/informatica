@@ -26,7 +26,7 @@ Schrijf per situatie: strafbaar, betalen, allebei of geen van beide. Geef een re
 | b | Sam logt in op het systeem van de school met een wachtwoord op een briefje dat een docent liet liggen. Hij verandert zijn cijfers. | | |
 | c | Yara schrijft een app. Door een fout lekt de app per ongeluk de e-mailadressen van alle gebruikers. Er is schade. | | |
 | d | Daan krijgt van de school schriftelijk toestemming om zijn eigen testserver in het lokaal aan te vallen. De school wil weten of die veilig is. | | |
-| e | Noor stuurt klasgenoten een nepbericht: "Uw account wordt geblokkeerd, log hier in." De pagina bewaart de wachtwoorden. | | |
+| e | Noor stuurt klasgenoten een nepbericht: "Uw account wordt geblokkeerd, log hier in." De pagina bewaart de wachtwoorden. Met het wachtwoord van een klasgenoot logt Noor in op zijn game-account en geeft zijn tegoed uit. | | |
 | f | Yara ziet per toeval dat de ledenlijst van de club openstaat. Ze meldt het bij de club en kopieert niets. | | |
 
 ## Opdracht 3: moet Noor betalen? (havo)
