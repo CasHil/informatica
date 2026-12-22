@@ -147,7 +147,7 @@ Wie onder de 80% zat bij controle 1, werkt de eerste minuten met jou aan stap 3.
 
 Wat je vaak ziet:
 
-- Een tekening met 4 of 6 regels, of andere tekens dan `#` en `.`: `leer.py` meldt dat. Vraag: "Hoeveel regels heeft elke tekening?"
+- Een tekening met 4 of 6 regels: `leer.py` meldt dat. Andere tekens dan `#` en `.` meldt het niet: die tellen als wit, dus kijk dat zelf na. Vraag: "Hoeveel regels heeft elke tekening?"
 - 50% op de trainingsdata: `voorspel` is nog niet af. Vraag: "Wat geeft `voorspel` terug als `som` alleen de bias is?"
 - 100% op beide: "Probeer een T die een rij lager staat. Wat doet het model?"
 - Een tweetal dat de gewichten niet leest: "Welk vakje heeft het hoogste gewicht? Past dat bij jullie tekeningen?"

@@ -56,7 +56,7 @@ Vier modellen met hun gemiddelde fout per voorbeeld. De trainingsfout is de fout
 
 **b.** Een leerling test zijn model op dezelfde voorbeelden waarop hij het trainde. Hij haalt 99 procent goed. Wat zegt dat over hoe goed het model is op nieuwe voorbeelden?
 
-**c.** Een bedrijf traint een gezichtsherkenner met 1000 foto's. Elke persoon staat er tien keer op. De testfoto's kiest het bedrijf willekeurig uit diezelfde 1000 foto's. Wat gaat er mis?
+**c.** Een bedrijf maakt een programma dat van twee foto's zegt of het dezelfde persoon is, ook bij mensen die het nog nooit zag. Het heeft 1000 foto's; elke persoon staat er tien keer op. Het kiest willekeurig 200 foto's om te testen en traint met de andere 800. Wat gaat er mis?
 
 ## Opdracht 4: de trainingslus met de hand
 

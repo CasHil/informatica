@@ -42,7 +42,7 @@ Veelgemaakte fouten: B kiezen om de trainingsfout van 0,0; A kiezen om het klein
 
 **b.** (T2) Niets. Het model kent die voorbeelden al en kan ze onthouden hebben. Op nieuwe voorbeelden kan het veel slechter zijn, net als Daan.
 
-**c.** (I) Dezelfde personen staan in de trainingsfoto's en in de testfoto's. De test bevat dus geen echt nieuwe gezichten, en de score lijkt beter dan hij is. Oplossing: verdeel per persoon, zodat elke persoon alleen bij trainen of alleen bij testen staat.
+**c.** (I) Van bijna elke persoon in de test staan andere foto's in de trainingsdata. De test bevat dus geen nieuwe gezichten, en de score lijkt beter dan hij bij onbekende mensen is. Oplossing: verdeel per persoon, zodat elke persoon alleen bij trainen of alleen bij testen staat.
 
 ## Opdracht 4
 

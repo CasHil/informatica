@@ -227,7 +227,7 @@
         "antwoord": "Bij a ≈ 0,70 en b ≈ 2,71, met fout ≈ 2,15. Dat is nauwelijks lager dan bij stap 1, omdat b = 2,7 al bijna de beste b was."
       },
       {
-        "vraag": "Zet de bol hoog op de helling en laat hem rollen met stapgrootte 0,004 en daarna met 0,005. Wat is het verschil?",
+        "vraag": "Zet de bol ongeveer op a = 0 en b = 2,7 en laat hem rollen met stapgrootte 0,004 en daarna met 0,005. Wat is het verschil?",
         "antwoord": "Met 0,004 springt de bol heen en weer, maar komt hij steeds iets lager uit en vindt hij de bodem. Met 0,005 komt hij bij elke sprong hoger uit en vliegt hij uit beeld."
       }
     ],

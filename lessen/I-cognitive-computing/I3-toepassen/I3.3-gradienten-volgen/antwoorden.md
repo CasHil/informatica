@@ -43,7 +43,7 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 
 **c.** (T2) Stap = −0,01 · (−204) = +2,04. Nieuwe a = 2,24. De fout is 482,89: slechter dan 54,16.
 
-**d.** (I) De stap is groter dan de afstand tot de bodem: de bodem ligt bij 0,70 en de stap springt naar 2,24. Aan de overkant is de wand steiler, dus de volgende stap is nog groter. Antwoord noemt "voorbij de bodem".
+**d.** (I) De stap is zo groot (meer dan twee keer de afstand tot de bodem) dat je aan de overkant verder van de bodem uitkomt dan waar je begon. De bodem ligt bij 0,70 en de stap springt naar 2,24. Daar is de wand steiler, dus de volgende stap is nog groter. Antwoord noemt "voorbij de bodem".
 
 ## Opdracht 4: twee knoppen
 
@@ -83,7 +83,7 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 
 1. (T1) Verschil 349,62 min 344,32 is 5,30. Gedeeld door 0,01 is 530. De helling is positief, dus *a* omlaag. (doel 1) Veelgemaakt: 5,30 (niet gedeeld door 0,01) of "omhoog" (de helling gevolgd in plaats van er tegenin).
 2. (T1) Stap is −0,002 · 530 = −1,06. Nieuwe a = 2,00 − 1,06 = 0,94. (doel 2) Veelgemaakt: 3,06 (de stap erbij opgeteld in plaats van afgetrokken) of 1,06 (alleen de stap).
-3. (R) De stap is groter dan de afstand tot de bodem en springt over het dal. Aan de overkant is het steiler, dus de volgende stap is nog groter: de fout groeit in plaats van te dalen. (doel 2) Veelgemaakt: "de stap is te groot" zonder te zeggen wat er dan gebeurt, of "dan stopt het".
+3. (R) De stap is zo groot (meer dan twee keer de afstand tot de bodem) dat je aan de overkant verder van de bodem uitkomt dan waar je begon. Daar is het steiler, dus de volgende stap is nog groter: de fout groeit in plaats van te dalen. (doel 2) Veelgemaakt: "de stap is te groot" zonder te zeggen wat er dan gebeurt, of "dan stopt het".
 
 ## Controlemomenten (samengevat)
 

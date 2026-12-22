@@ -67,7 +67,7 @@ Vraag mijlpaal 1 en 2 aan.
 
 ## Deel 2: testen op andermans tekeningen
 
-**Stap 5 (2 minuten).** Stuur je `voorbeelden.txt` naar een ander tweetal. Sla hun bestand op als `test.txt`, in dezelfde map als `leer.py`. Lukt dat niet? Vraag de docent om `test_voorbeeld.txt` en noem het `test.txt`.
+**Stap 5 (2 minuten).** Stuur je `voorbeelden.txt` naar een ander tweetal. Sla hun bestand op als `test.txt`, in dezelfde map als `leer.py`. Haal er de zes startvoorbeelden uit (de bovenste zes blokken): die heeft jouw model al gezien. Lukt dat niet? Vraag de docent om `test_voorbeeld.txt` en noem het `test.txt`.
 
 **Stap 6 (3 minuten).** Draai `leer.py`. Onderaan staat de score op de testdata: de tekeningen van het andere tweetal. Vul de tabel in.
 
@@ -77,7 +77,7 @@ Vraag mijlpaal 1 en 2 aan.
 | Score op de testdata (tekeningen van het andere tweetal) | |
 | Welke tekeningen gaan fout? Teken er één na. | |
 
-**Stap 7 (3 minuten).** Kies één fout. Kijk naar de gewichten die het programma bovenaan laat zien.
+**Stap 7 (3 minuten).** Kies één fout. Geen fout? Voeg aan `test.txt` lastige tekeningen toe, bijvoorbeeld een L met de stam in de middelste kolom, tot het model zich vergist. Kijk naar de gewichten die het programma bovenaan laat zien.
 
 1. Door welk vakje of welke vakjes ging het model de fout in? Schrijf rij en kolom op.
 2. Is dit vakje positief (trekt naar T) of negatief (trekt naar L)? Past dat bij de fout?
@@ -132,7 +132,7 @@ Vul dit alleen in, aan het eind van de les.
 
 1. Wat staat er in `voorbeelden.txt`, en waarom moeten er voorbeelden van beide letters in staan?
 
-2. Je score was hoger op je eigen tekeningen dan op die van het andere tweetal. Wat zegt dat over het model?
+2. Vergelijk je score op je eigen tekeningen met die op de tekeningen van het andere tweetal. Wat zegt dat over het model?
 
 3. Kies een fout die het model maakte. Welk vakje of welke vakjes verklaren die?
 

@@ -149,7 +149,7 @@ Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1b. Vraag tijdens h
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is de kans op "zit" na "kind"? (doel 1: 1 van 2)
-2. Een model kiest steeds het vaakste woord. Wat merk je? (doel 2: dezelfde woorden herhalen zich)
+2. Een model begint bij "de" en kiest steeds het vaakste woord. Wat merk je? (doel 2: dezelfde woorden herhalen zich)
 3. Een chatbot noemt een bron die niet bestaat. Hoe kan dat? (doel 3: het voorspelt wat bij zo'n antwoord past, en controleert niet of de bron bestaat)
 4. Wat snap je nog niet helemaal?
 
