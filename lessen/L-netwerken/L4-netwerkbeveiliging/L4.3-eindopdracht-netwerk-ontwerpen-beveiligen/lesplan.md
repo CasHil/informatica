@@ -79,7 +79,7 @@ Minder dan 80% goed? Herhaal in één minuut de keten met de café-wifi uit L4.2
 | 2 | "Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen: vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief." |
 | 3 | "Maatregel: de firewall uit L4.2. Poort 22 alleen toelaten voor het adres van de beheerder, de rest blokkeren." |
 | 4 | "Wat dekt het, wat niet? Vreemde adressen blijven buiten. Ook met een gelekt wachtwoord komen ze er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall ziet dan het goede adres." |
-| 5 | "Wat blijft er over? Een beheerder die zich vergist, of wiens wachtwoord gelekt is. Een tweede stap (E2.3) maakt dat kleiner, maar kost een extra handeling per keer." |
+| 5 | "Wat kan er dan nog misgaan voor de praktijk? Wie via die laptop binnenkomt, kan dossiers lezen of veranderen. Een tweede stap (E2.3) en updates maken die kans kleiner. Dat kost een extra handeling per keer: dat is de afweging." |
 
 **Slide 10 en 11, 2 minuten.** Controle 2 (restrisico) en controle 3 (wat scoort het hoogst) volgen direct.
 
@@ -90,7 +90,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een firewall tegen meelezen op wifi: wat klopt niet? | A (hij dekt niet wat onderweg gebeurt) | voorkennis | De vier vragen opzeggen |
-| 2 | 10 | Welke zin is een goed restrisico? | B (wie de laptop van de beheerder overneemt, komt erin) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |
+| 2 | 10 | Welke zin is een goed restrisico? | B (via een overgenomen laptop kan iemand nog dossiers lezen) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |
 | 2b | 10 | Is "de maatregel kost veel" een grens? (ja of nee) | Nee | 2 | Zeg: een grens is wat de maatregel niet tegenhoudt |
 | 3 | 11 | Welk antwoord scoort het hoogst bij maatregelen? | C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) | 2 | Het beoordelingsmodel: niveau 1 tegenover niveau 3 |
 | 4 | 12 | Schrijf je eerste dreiging op in drie delen | Plek, wat de aanvaller doet, eigenschap die daarbij past | 1, 2 | Twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) |
@@ -149,7 +149,7 @@ Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), a
 | 1 Ontwerp en keuze | 20 | Schema met apparaten; keuze zonder reden | Duidelijk schema met verbindingen; keuze met een reden over gegevens of functies | Ook per onderdeel wie bewaart en wie doet wat; vergeleken met een andere indeling; zwakke schakel genoemd (vwo verplicht) |
 | 2 Dreigingsanalyse | 20 | Zonder plek of eigenschap, of minder dan drie | Minstens vier (vwo vijf), elk met plek, handeling, juiste eigenschap, passief of actief | Ook verschillende plekken en eigenschappen, en een dreiging uit de gekozen indeling |
 | 3 Maatregelen en grenzen | 25 | Zonder grens, of niet te koppelen aan een dreiging | Per dreiging een passende maatregel met laag en een concrete grens | Ook minstens drie soorten maatregelen en één maatregel afgewogen tegen een alternatief |
-| 4 Restrisico en afweging | 10 | Een nadeel of kostenpost | Een restrisico dat bij een maatregel hoort, en wat de organisatie ermee kan | Per maatregel, met een afweging tussen veiligheid en gemak of kosten, met keuze en reden |
+| 4 Restrisico en afweging | 10 | Een nadeel of kostenpost | Een restrisico dat bij een maatregel hoort, en wat de organisatie ermee kan. Vwo: met één afweging | Per maatregel, met een afweging tussen veiligheid en gemak of kosten, met keuze en reden |
 | 5 Netwerkkennis | 10 | Alleen client en server, of een grote fout (een router leest het hele bericht) | Route met naam en resolver, adres, koppen internet en transport (poort), routers en protocol, juist | Ook per stap de netwerklaag, en waar de eigen maatregelen aangrijpen |
 | 6 Verzorging en werkwijze | 5 | M3 te laat, of M1 en M2 gemist | Op tijd, leesbaar, hulp en bronnen vermeld | Ook controlelijst aangevinkt en een terugblik van één zin |
 | 7 Uitleg in het gesprek | 10 | Legt de keten uit met hulp | Legt één rij zelfstandig uit met de vier vragen | Ook antwoord op een "wat als"-vraag en noemt een grens die niet in het advies staat |
@@ -194,7 +194,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 4 welke tweetallen 
 | --- | --- | --- | --- |
 | Dreiging | Een plek, wat de aanvaller daar doet en welke eigenschap het raakt | Een vreemd adres op de beheerpoort van de server | "Hackers" |
 | Grens | Wat een maatregel niet tegenhoudt | Een firewall houdt een overgenomen laptop met een toegelaten adres niet tegen | Wat de maatregel kost |
-| Restrisico | Wat overblijft als de maatregel genomen is | Een beheerder kan zich vergissen | Een nadeel zoals de kosten |
+| Restrisico | Wat er na de maatregel nog mis kan gaan voor de organisatie | Via een overgenomen laptop leest iemand dossiers | Een nadeel zoals de kosten |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

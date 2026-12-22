@@ -82,7 +82,7 @@ build: words
 ONTDEKKEN (0:10). De ontdekking in één zin, net door een leerling gezegd. Nu de namen:
 de rij heet wachtrij, het wachten heet vertraging, het weggevallen pakketje heet verlies, en het aantal dat de router per tik kan doorgeven heet capaciteit.
 Echte routers hebben veel grotere rijen en veel hogere snelheden, maar dezelfde regel: te veel aanbod, dan wachten en verlies.
-Wie ping kent: de tijd die ping meet, bestaat voor een groot deel uit wachten in rijen. Dat is vertraging.
+Wie ping kent: ping meet de tijd heen en terug. Die hangt onder andere af van de afstand. Is het druk, dan komt er wachten in rijen bij. Dat extra wachten is vertraging.
 Twee wisbordvragen. Controle 1a: "Pakketje 5 staat in de rij en moet nog wachten. Is dat vertraging of verlies?" Goed is vertraging. Controle 1b: "De router stuurt 2 per tik door en de rij heeft 6 plekken. Is de capaciteit 6, ja of nee?" Goed is nee: de capaciteit is 2 per tik. Wie 6 zegt, haalt capaciteit en plekken in de rij door elkaar.
 -->
 
@@ -101,7 +101,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: elke keer dat een video hapert of een spel vertraagt, zit er ergens een rij vol. Wie dat snapt, ziet ook waarom meer afzenders niet zomaar "gewoon meer snelheid" betekent.
+DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: als een video hapert of een spel vertraagt, komt dat vaak doordat er ergens onderweg een rij vol zit. Wie dat snapt, ziet ook waarom meer afzenders niet zomaar "gewoon meer snelheid" betekent.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we met controle 1, 2 en 5, doel 2 met controle 3, doel 3 met controle 4. Alle drie komen terug in het exit-ticket.
 -->
@@ -245,7 +245,7 @@ Heeft minder dan 80% het goed, dan geef ik een voorbeeld met Noor die 9 stuurt (
 -->
 
 ---
-clicks: 1
+clicks: 2
 ---
 
 # Samen: vul de spoortabel in op je werkblad
@@ -260,9 +260,15 @@ Hoeveel pakketjes zijn er in totaal weggevallen? Schrijf het getal op je wisbord
 
 </div>
 
+<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Antwoord: 4 (twee in tik 2 en twee in tik 3).
+
+</div>
+
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Ik doe tik 1 op het bord (1 minuut): 5 binnen, rij leeg, past alles, 3 verstuurd, 2 blijven, wachttijd 1. Wij doen tik 2 en 3 in tweetallen (2 minuten). Jij doet tik 4 tot 6 alleen (2 minuten).
-Dan wisbordje: totaal weggevallen. Goed: 4 (twee in tik 2, twee in tik 3). Daarna klik ik voor het antwoord.
+Dan klik ik voor de vraag, op het wisbordje: totaal weggevallen. Goed: 4 (twee in tik 2, twee in tik 3). Daarna klik ik voor het antwoord.
 Wie 2 schrijft, telt alleen tik 2. Dan laat ik de rij na tik 2 nog eens tellen (rij 2 van 5, plek voor 3, dus 2 weg) en wijs ik op tik 3.
 Wie 6 of 7 schrijft, telt de pakketjes die nog in de rij staan mee: die zijn niet weg.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.

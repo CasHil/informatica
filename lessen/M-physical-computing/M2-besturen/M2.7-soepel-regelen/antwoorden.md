@@ -22,7 +22,7 @@ Veelgemaakte fouten:
 - Bij c blijft het bij 160: begrenzen vergeten. De verwarming kan niet meer dan 100 procent.
 - Bij e blijft het bij -40: de verwarming kan niet koelen. Onder 0 wordt het 0.
 - Bij b een afwijking van -0,8: de leerling rekent meting min doel. Afspraak: afwijking is doel min meting, positief als de kamer te koud is.
-- De meting zelf maal KP rekenen (zoals 40 maal 19,2): dat is moment 1, antwoord D.
+- De meting zelf maal KP rekenen (zoals 40 maal 19,2): dat is bij moment 1 antwoord C (780).
 
 ## Opdracht 2
 
@@ -68,7 +68,7 @@ Veelgemaakte fout bij d: de leerling stelt vraag gelijk aan 3 maal (20 min 10) (
 ## Opdracht 4 (extra)
 
 - a. (T2) Afwijking 0,0 (de kamer staat op 20,0). Hoogste temperatuur 21,2.
-- b. (I) Zolang de kamer onder 20 zit, wordt `geheugen["som"]` elke minuut groter, dus het gevraagde vermogen wordt steeds groter. Pas als de afwijking nul is, groeit de som niet meer. Daar blijft het vermogen staan dat nodig is. Zo kan de kamer wel precies op 20 blijven.
+- b. (I) Zolang de kamer onder 20 zit, wordt `geheugen["som"]` elke minuut groter, dus het deel van het vermogen dat uit het geheugen komt, wordt steeds groter. Is de afwijking nul, dan verandert de som niet meer. Het geheugen levert dan het vermogen dat nodig is. Zo kan de kamer wel precies op 20 blijven.
 - c. (I) De temperatuur schiet verder door (21,2 in plaats van 20,5): het geheugen blijft vol zitten met de tekorten van het begin.
 
 Voor de docent: dit onderdeel heet het integrerende deel van een PI-regelaar (P van proportioneel, I van integreren). De leerlingen hoeven de naam niet te kennen.

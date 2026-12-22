@@ -228,7 +228,7 @@ clicks: 1
 
 # Een bedrijf heeft 3000 apparaten. Welke lengte?
 
-Zo klein mogelijk, maar alle apparaten moeten erin.
+Kies het kleinste netwerk waar alle apparaten in passen.
 
 <Keuze :opties="['/19', '/21', '/20', '/22']" :goed="2" />
 
@@ -298,7 +298,7 @@ Opdracht 6 (Python met het pakket ipaddress) is huiswerk.
 
 1. Hoeveel adressen heeft een netwerk met /26?
 2. Zit 172.16.40.9 in hetzelfde /16-netwerk als 172.16.200.1?
-3. Een tabel heeft /8 naar R2 en /16 naar R3. Waarheen gaat 10.4.1.1?
+3. Een tabel heeft 10.0.0.0/8 naar R2 en 10.4.0.0/16 naar R3. Waarheen gaat 10.4.1.1?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

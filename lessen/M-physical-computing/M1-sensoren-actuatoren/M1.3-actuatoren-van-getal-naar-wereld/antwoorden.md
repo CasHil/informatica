@@ -114,7 +114,7 @@ Bij 60 is `60 < 60` onwaar, dus de lamp is uit. Dat is het randgeval uit M1.2.
 
 **c.** (T2) 3000 ms gedeeld door 16 stappen is 187,5 ms. `sleep(187)` of `sleep(188)`; alles van 185 tot en met 190 is goed.
 
-**d.** (T2) De stap moet een deler van 1023 zijn (1023 = 3 * 11 * 31). Bijvoorbeeld `range(0, 1024, 33)` (32 waarden: …, 957, 990, 1023), `range(0, 1024, 93)` of `range(0, 1024, 341)` (0, 341, 682, 1023). Ook goed: de lus met stap 64 houden en daarna `pin1.write_analog(1023)` zetten.
+**d.** (T2) Begint de range bij 0, dan moet de stap een deler van 1023 zijn (1023 = 3 * 11 * 31). Bijvoorbeeld `range(0, 1024, 33)` (32 waarden: …, 957, 990, 1023), `range(0, 1024, 93)` of `range(0, 1024, 341)` (0, 341, 682, 1023). Een andere start mag ook, zoals `range(63, 1024, 64)` (63, 127, …, 1023). Ook goed: de lus met stap 64 houden en daarna `pin1.write_analog(1023)` zetten.
 
 **e.** (I) De pin staat steeds helemaal aan of helemaal uit, met altijd dezelfde spanning. Bij 512 staat hij de helft van de tijd aan en de helft uit, heel snel na elkaar. Alleen het gemiddelde is de helft; een lamp of je oog middelt het uit.
 

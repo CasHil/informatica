@@ -277,7 +277,7 @@ Opdracht 4 en 5 zijn huiswerk; vwo maakt thuis ook 3b en 3c. Wie klaar is en een
 
 # Wat neem je mee uit deze les?
 
-1. Noem de drie onderdelen van een regelkring en wat er terugkomt.
+1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling?
 2. DOEL is 20. Wat geven regel(19.9) en regel(20.0)?
 3. Waarom schommelt de temperatuur bij aan/uit regelen?
 

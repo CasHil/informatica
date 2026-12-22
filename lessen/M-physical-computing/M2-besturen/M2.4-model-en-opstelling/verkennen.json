@@ -54,7 +54,7 @@
       },
       {
         "term": "Deadline",
-        "uitleg": "De tijd waarbinnen het systeem moet reageren. Hier moet het alarm binnen 60 seconden klinken."
+        "uitleg": "De tijd waarbinnen het systeem moet reageren. Hier moet het alarm binnen 1 seconde klinken als de deur 60 seconden openstaat."
       }
     ],
     "opdrachten": [
@@ -72,7 +72,7 @@
       },
       {
         "vraag": "Ga naar stap 4. Wat is de verstoring?",
-        "antwoord": "Iemand laat de deur open staan. Dat komt van buiten. De deadline, alarm binnen 60 s, hoort bij de pijl naar alarm."
+        "antwoord": "Iemand laat de deur open staan. Dat komt van buiten. De deadline, alarm binnen 1 s, hoort bij de pijl naar alarm."
       }
     ],
     "kern": "Een model laat de toestanden met hun pijlen zien en de regelkring. Op elke pijl staat een voorwaarde die je kunt meten."

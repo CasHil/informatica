@@ -94,7 +94,7 @@ TCP bevestigt elk stuk en stuurt opnieuw bij verlies. UDP stuurt en vergeet.
 
 ..................................................................
 
-## Opdracht 4: Redeneer over het herstel (vwo)
+## Opdracht 4: Redeneer over het herstel (vwo in de les, havo als huiswerk)
 
 **a.** De time-out is te kort. Wat gebeurt er dan?
 

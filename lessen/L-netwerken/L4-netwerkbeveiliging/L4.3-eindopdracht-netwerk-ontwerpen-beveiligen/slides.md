@@ -160,7 +160,7 @@ clicks: 5
 
 <div v-click class="les-stap">
 
-**5. Restrisico.** De laptop van de beheerder kan worden overgenomen. Wat het kost: een regel en een tweede stap.
+**5. Restrisico.** Wie zo binnenkomt, kan dossiers lezen of veranderen. Een tweede stap en updates maken die kans kleiner.
 
 </div>
 
@@ -175,7 +175,7 @@ Klik 1: "Eerst de dreiging en de plek. De beheerpoort van de server is open voor
 Klik 2: "Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen. Vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief."
 Klik 3: "Maatregel: de firewall uit L4.2. Eén regel: poort 22 alleen toelaten voor het adres van de beheerder. De rest geblokkeerd."
 Klik 4: "Wat dekt het, wat niet? Het houdt vreemde adressen buiten. Ook met een gelekt wachtwoord komen die er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall leest alleen de koppen internet en transport en ziet het goede adres. Dat staat in de kolom grens."
-Klik 5: "En wat blijft er over? Een beheerder die zich vergist, of wiens wachtwoord gelekt is. Een tweede stap (E2.3) maakt het kleiner. Het kost een extra handeling per keer: dat noem ik, zodat de praktijk kan kiezen."
+Klik 5: "En wat kan er dan nog misgaan voor de praktijk? Wie via die laptop binnenkomt, kan dossiers lezen of veranderen. Een tweede stap (E2.3) en updates maken die kans kleiner. Dat kost een extra handeling per keer: dat noem ik apart, als afweging." De grens zegt welke aanval erdoor komt; het restrisico zegt wat er dan misgaat en wat de organisatie ermee doet.
 Ik schrijf bij elke klik de rij in de tabel van het werkblad; de leerlingen zien mijn voorbeeld erbij.
 Bij elke klik zeg ik uit welke les het onderdeel komt: plek en eigenschap uit L4.1, maatregel en grens uit L4.2. Alleen het restrisico is nieuw.
 -->
@@ -186,11 +186,11 @@ clicks: 1
 
 # Welke zin is een goed restrisico?
 
-<Keuze :opties="['De firewall lost alles op', 'Wie de laptop van de beheerder overneemt, komt er nog in', 'De firewall is te duur', 'Poort 22 bestaat niet']" :goed="1" />
+<Keuze :opties="['De firewall lost alles op', 'Via een overgenomen laptop kan iemand nog dossiers lezen', 'De firewall is te duur', 'Poort 22 bestaat niet']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:16 tot 0:17). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed: B. Een restrisico is wat blijft nadat je de maatregel hebt genomen, en het hoort bij de maatregel.
+Goed: B. Een restrisico is wat er na de maatregel nog mis kan gaan voor de organisatie, en het hoort bij de maatregel.
 Wie A kiest, vergeet de grens. Wie C kiest, noemt een nadeel, geen restrisico. Wie D kiest, weet niet meer wat poort 22 was. Dan ga ik terug naar L4.2, slide 4.
 Heeft minder dan 80% het goed, dan doe ik slide 9, klik 4 en 5, nog eens samen en zegt een leerling het verschil tussen grens en restrisico.
 Wisbordvraag (controle 2b): "Is 'de maatregel kost veel' een grens, ja of nee?" Goed is nee: een grens is wat de maatregel niet tegenhoudt. Wie ja zegt, haalt grens en kosten door elkaar.
@@ -207,7 +207,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: C. Het hoogste niveau heeft de maatregel, wat hij dekt en de grens.
-Wie A kiest, noemt alleen de maatregel (niveau 1). Wie B kiest, legt uit waarom, maar geeft geen grens (niveau 2). Wie D kiest, geeft geen keuze.
+Wie A kiest, noemt alleen de maatregel (niveau 1). Wie B kiest, legt uit waarom, maar geeft geen grens (nog steeds niveau 1). Wie D kiest, geeft geen keuze.
 Bij een fout antwoord laat ik de klas de rubric op het werkblad erbij pakken: maatregelen, niveau 1 tegenover niveau 3.
 -->
 

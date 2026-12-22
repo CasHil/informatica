@@ -133,7 +133,7 @@ for n in range(3, 10):
 
 **c.** (I) Dan passen de groep die schrijft en de groep die leest nooit naast elkaar in n knopen (samen zijn ze groter dan het geheel), net als bij slide 9: ze delen minstens één knoop. Die knoop kent de laatste schrijfactie, dus de lezer ziet hem. Bij R + W = n passen ze net naast elkaar: de lezer kan de nieuwste schrijfactie missen. Denk aan de resolver van L2.2: een onthouden adres is een kopie die kan verouderen.
 
-**d.** (T2) Hij leest vaak en schrijft zelden, dus kiest hij een kleine leesgroep en een grote schrijfgroep: W = 4 of 5 en R = 2 of 1.
+**d.** (T2) Hij leest vaak en schrijft zelden, dus kiest hij een kleine leesgroep en een grote schrijfgroep: W = 4 met R = 2, of W = 5 met R = 1. Let op: W = 4 met R = 1 is niet veilig, want 4 + 1 = 5 en dat is niet groter dan n.
 
 **e.** (T2) Kosten: bij W = 5 moet elke schrijfactie alle vijf knopen halen, dus één uitgevallen knoop legt het schrijven stil (hij vraagt beschikbaarheid in ruil voor snel lezen). W = 4 en R = 2 verdraagt één uitvaller bij het schrijven.
 

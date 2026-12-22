@@ -135,7 +135,7 @@ Wat foute antwoorden betekenen:
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 1d | Nog drie bestemmingen, de eerste ingevuld | als 1 lastig was | als 1 lastig was | 3 |
-| 2a, 2b | Aantal adressen, kleinste lengte kiezen | in de les | alleen 2b | havo 3, vwo 1 |
+| 2a, 2b | Aantal adressen, kleinste passende netwerk kiezen | in de les | alleen 2b | havo 3, vwo 1 |
 | 2c, 2d | Waarom niet altijd groot, het subnetmasker | extra | extra | |
 | 3 | Buren of niet, met /24 en /16 | in de les | in de les | 3 |
 | 4 | Routertabel met vijf regels | in de les | overslaan | 5 |
@@ -150,7 +150,7 @@ Opdracht 1 tot en met 5 kunnen op papier, opdracht 6 heeft een computer nodig. V
 
 1. Hoeveel adressen heeft een netwerk met /26? (doel 1; goed: 64)
 2. Zit 172.16.40.9 in hetzelfde /16-netwerk als 172.16.200.1? (doel 2; goed: ja, de eerste twee getallen zijn gelijk)
-3. Een tabel heeft /8 naar R2 en /16 naar R3 (begin 10.4). Waarheen gaat 10.4.1.1? (doel 3; goed: R3)
+3. Een tabel heeft 10.0.0.0/8 naar R2 en 10.4.0.0/16 naar R3. Waarheen gaat 10.4.1.1? (doel 3; goed: R3)
 
 Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 3 goed, begin L2.2 dan met één minuut over de langste passende regel.
 

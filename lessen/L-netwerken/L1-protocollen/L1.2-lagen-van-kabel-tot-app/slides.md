@@ -291,7 +291,7 @@ Huiswerk: opdracht 5 (computer) voor allebei, havo a tot en met e; opdracht 6 vo
 
 # Wat neem je mee uit deze les?
 
-1. Noem de vier lagen, van buiten naar binnen
+1. Noem de vier lagen, van buiten naar binnen, met bij twee lagen een protocol
 2. Een router stuurt door. Welke kop is nieuw?
 3. Waarom hoeft een app niets van wifi te weten?
 4. Wat snap je nog niet?

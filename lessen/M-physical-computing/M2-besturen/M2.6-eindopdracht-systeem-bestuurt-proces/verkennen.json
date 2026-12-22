@@ -32,8 +32,8 @@
         "antwoord": "Ja. De langste wachttijd is 3,0 s op dag 1 en 2,4 s op dag 2."
       },
       {
-        "vraag": "Reken uit waarom een sleep van 1500 ms altijd genoeg is.",
-        "antwoord": "In het slechtste geval wacht een auto een hele sleep en daarna de boom: 1500 + 2000 = 3500 ms, precies de deadline. Met 2000 ms is het slechtste geval 4000 ms."
+        "vraag": "Reken uit waarom een sleep van 1500 ms genoeg is voor een auto die niet op een andere auto hoeft te wachten.",
+        "antwoord": "In het slechtste geval wacht zo'n auto een hele sleep en daarna de boom: 1500 + 2000 = 3500 ms, precies de deadline. Met 2000 ms is dat 4000 ms. Komen er auto's vlak na elkaar, dan kan een auto toch langer wachten, omdat elke auto tijd nodig heeft om door te rijden."
       }
     ],
     "kern": "Een besturing is robuust als hij de eis op elke dag haalt, niet alleen op de dag van de test. Reken daarom met het slechtste geval."

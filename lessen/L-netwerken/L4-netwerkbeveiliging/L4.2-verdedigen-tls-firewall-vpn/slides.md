@@ -153,7 +153,7 @@ clicks: 4
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. De klas voorspelt eerst: "Wat betekent het slotje?" Ik zeg waarop de klas let: welke belofte hoort bij welke aanval uit L4.1. Na klik 4 verklaart een leerling wat het slotje van een nepsite wel en niet zegt.
 Klik 1: versleuteld. Dat kennen jullie uit E2.2 (HTTPS). Tegen lezen (L4.1).
-Klik 2: onveranderd. TLS voegt een controlegetal toe, net als de hash uit E2.3. Pakketje veranderd? Dan klopt het getal niet. Tegen veranderen.
+Klik 2: onveranderd. TLS stuurt bij elk stukje een controlegetal mee. Het lijkt op de hash uit E2.3, maar je kunt het alleen maken met een geheime sleutel die jouw browser en de server samen hebben. De tussenman heeft die niet, dus een verandering valt op. Tegen veranderen.
 Klik 3: de naam klopt. Denk aan L2.2: een naam wordt via DNS een adres. Het certificaat hoort bij de naam, niet bij het adres. Wordt je naar een ander adres gestuurd, dan moet dat adres toch een certificaat op de naam laten zien. De server laat een certificaat zien: een bewijs dat een sleutel bij deze naam hoort, ondertekend door een instantie die jouw browser vertrouwt. Een tussenman kan zichzelf bank noemen, maar krijgt geen certificaat op de naam van de bank. Tegen vervalsen.
 Klik 4: wat het slotje niet zegt. Een nep-site heeft ook een certificaat, op zijn eigen naam. Het slotje bewijst niet dat de site te vertrouwen is. Kijk dus naar de naam.
 TLS is de opvolger van SSL; HTTPS is HTTP met TLS erbij.
@@ -286,7 +286,7 @@ Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf één firewallregel: web voor iedereen
+1. Iedereen mag de beveiligde site zien. Schrijf die firewallregel en de laatste regel
 2. Noem drie dingen die het slotje zegt
 3. VPN: wat verandert er, wat niet?
 4. Wat snap je nog niet?

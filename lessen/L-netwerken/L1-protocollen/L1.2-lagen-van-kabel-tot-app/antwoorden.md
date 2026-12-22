@@ -96,6 +96,7 @@ def volgende_sprong(pakketje, van, naar):
 ```python
 route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]
 pak = inpakken("GET /over.html")
+print(pak["van"], "naar", pak["naar"], pak["inhoud"]["aan"])
 for i in range(1, len(route) - 1):
     pak = volgende_sprong(pak, route[i], route[i + 1])
     print(pak["van"], "naar", pak["naar"], pak["inhoud"]["aan"])
@@ -104,11 +105,12 @@ for i in range(1, len(route) - 1):
 Uitvoer:
 
 ```text
+laptop-Sam naar router-thuis 198.51.100.7
 router-thuis naar router-aanbieder 198.51.100.7
 router-aanbieder naar server 198.51.100.7
 ```
 
-De eerste sprong (laptop-Sam naar router-thuis) maakt `inpakken` al; daarom begint de lus bij 1.
+De eerste sprong (laptop-Sam naar router-thuis) maakt `inpakken` al. Die print je vóór de lus, en daarom begint de lus bij 1.
 
 **g.** (vwo) (I) Het adres `aan` verandert niet: de kop internet wordt onderweg nooit vervangen.
 
