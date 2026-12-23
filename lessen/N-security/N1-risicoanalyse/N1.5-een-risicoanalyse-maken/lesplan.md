@@ -1,5 +1,7 @@
 # Lesplan N1.5: Een risicoanalyse maken
 
+Zwemclub De Dolfijn heeft zes zorgen en geld voor twee oplossingen. Welke kies je? De stemmen gaan alle kanten op, tot de leerlingen elke zorg twee cijfers geven: hoe groot is de kans, en hoe erg is het? In een raster zie je ineens wat voorgaat. Aan het eind kunnen ze een risico uitrekenen, hun cijfers verdedigen en zeggen wanneer je iets ook gewoon mag accepteren.
+
 | | |
 | --- | --- |
 | **Code** | N1.5 |

@@ -1,5 +1,7 @@
 # Lesplan N1.4: Kwetsbaarheden in mensen
 
+Honderd medewerkers krijgen een nepmail, en elk van hen klikt maar in één op de twintig gevallen. Hoe groot is de kans dat het ergens misgaat? Bijna zeker, en dat verwacht niemand. De klas ziet het gebeuren bij een klein en een groot bedrijf. De leerlingen rekenen het na, onderscheiden drie soorten menselijke fouten en kiezen per soort iets wat echt helpt.
+
 | | |
 | --- | --- |
 | **Code** | N1.4 |

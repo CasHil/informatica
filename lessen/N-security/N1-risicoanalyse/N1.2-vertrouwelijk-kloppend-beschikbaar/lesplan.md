@@ -1,5 +1,7 @@
 # Lesplan N1.2: Vertrouwelijk, kloppend, beschikbaar
 
+Geheim, kloppend en bereikbaar: verdeel tien punten voor een ziekenhuisdossier, een weer-app en je banksaldo. Alles even belangrijk vinden mag niet. De klas ontdekt dat het antwoord afhangt van wat er misgaat als het stukgaat. Daarna zien de leerlingen dat elke maatregel ook iets kost, en rekenen ze uit hoeveel uur storing er schuilgaat achter een mooi percentage.
+
 | | |
 | --- | --- |
 | **Code** | N1.2 |
