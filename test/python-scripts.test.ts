@@ -67,7 +67,7 @@ test('voorkennis.py: kern in vaste volgorde, keuzethema’s erna, getallen numer
 
 test('voorkennis.py: varianten geeft term en afkorting, laat alledaagse en korte woorden weg', () => {
   const uit = JSON.parse(voorkennis('print(json.dumps(sorted(m.varianten("Structured Query Language (SQL)"))))'))
-  assert.deepEqual(uit, ['sql', 'structured query language'].map((v) => (v === 'sql' ? 'SQL' : v)).sort())
+  assert.deepEqual(uit, ['sql', 'structured query language'].map((v) => (v === 'sql' ? 'SQL' : v)).toSorted())
   assert.deepEqual(JSON.parse(voorkennis('print(json.dumps(sorted(m.varianten("`NULL`"))))')), ['NULL'])
   assert.deepEqual(JSON.parse(voorkennis('print(json.dumps(sorted(m.varianten("a"))))')), [])
 })
