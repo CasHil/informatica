@@ -1,5 +1,7 @@
 # Lesplan P.3: Ontwerpen voor je bouwt
 
+Yara en Daan schrijven allebei een functie die goed werkt. Ze voegen ze samen en krijgen een foutmelding. Wie deed het fout? Niemand: ze hadden niets afgesproken. Een ontwerp is dus een belofte aan elkaar. De groepen maken functiekaarten, schetsen hun schermen en verdelen het product in lagen. De proef op de som: kan een andere groep jullie functie gebruiken zonder de code te zien?
+
 | | |
 | --- | --- |
 | **Code** | P.3 |

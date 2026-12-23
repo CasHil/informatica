@@ -1,5 +1,7 @@
 # Lesplan P.5: Bouwronde 1, de kern
 
+Negen vakjes en drie rondes. Bouw je eerst alle schermen, of één eis helemaal af? De groepen kiezen en zien wanneer er iets is wat Noor kan proberen. Bij het ene plan al na de eerste ronde, bij het andere pas op het eind. Daarna kiest elke groep zelf één eis en bouwt die van scherm tot gegevens. De les begint met een kort overleg: wat is er af, wat doe je nu en waar zit je vast?
+
 | | |
 | --- | --- |
 | **Code** | P.5 |

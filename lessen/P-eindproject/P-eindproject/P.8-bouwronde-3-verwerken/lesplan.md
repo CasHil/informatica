@@ -1,5 +1,7 @@
 # Lesplan P.8: Bouwronde 3, verwerken wat de demo opleverde
 
+Zeven taken, drie makers, één les. Wat past erin? De klas schat, en al bij de vijfde taak is de tijd op. Een plan zegt dus ook wat je níét doet. De groepen maken van de opmerkingen uit de demo kleine taken, rekenen met anderhalf keer hun eigen schatting en kiezen. Daarna bouwen ze, één taak tegelijk, en sluiten ze elke taak af met alle tests.
+
 | | |
 | --- | --- |
 | **Code** | P.8 |

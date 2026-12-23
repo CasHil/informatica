@@ -1,5 +1,7 @@
 # Lesplan P.12: Terugkijken, wat heb je gemaakt en wat doet het met mensen?
 
+Wie wint er bij een bestel-app voor de kantine, en wie verliest? Aan de leerling zonder telefoon denkt bijna niemand, en juist die staat langer te wachten. Met die blik kijken de groepen naar hun eigen product: wie heeft er last van en wat bewaart het over mensen? Daarna schrijft iedereen een eigen terugblik, met een echt moment in plaats van "de volgende keer beter plannen".
+
 | | |
 | --- | --- |
 | **Code** | P.12 |

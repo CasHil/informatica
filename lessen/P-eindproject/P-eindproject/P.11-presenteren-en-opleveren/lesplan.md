@@ -1,5 +1,7 @@
 # Lesplan P.11: Presenteren en opleveren
 
+Twee verkooppraatjes over hetzelfde programma. Na het eerste weet Ria dat het in Python gemaakt is, na het tweede of ze er iets aan heeft. De leerlingen bereiden hun eigen verhaal van twee minuten voor, met een proef en eerlijk erbij wat nog niet werkt. Daarna is er markt: de helft vertelt, de andere helft loopt rond en geeft feedback. Aan het eind levert elke groep alles in.
+
 | | |
 | --- | --- |
 | **Code** | P.11 |

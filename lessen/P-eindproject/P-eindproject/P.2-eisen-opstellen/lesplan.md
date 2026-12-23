@@ -1,5 +1,7 @@
 # Lesplan P.2: Eisen opstellen
 
+Noor heeft negen wensen, en jij streept ze één voor één door. Is haar probleem dan nog opgelost? De klas antwoordt met een vuist of een vlakke hand, en is het niet altijd eens. Zo ontdekken de leerlingen het verschil tussen wat moet en wat leuk is. Daarna schrijft elke groep vier tot zes eisen op voor de eigen gebruiker, met erbij hoe je test of het gelukt is.
+
 | | |
 | --- | --- |
 | **Code** | P.2 |
