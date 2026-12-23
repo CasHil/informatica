@@ -49,3 +49,41 @@ test('herkomst.py: voegt de rij toe na Duur, met "nog niet" als er niemand nakee
       '| **Duur** | 50 minuten |\n| **Gemaakt door** | gebouwd: A; nagekeken: nog niet |\n| **Vorige les** | x |\n')
   } finally { rmSync(root, { recursive: true }) }
 })
+
+function voorkennis(code: string, ...args: string[]) {
+  const lader = [
+    'import importlib.util, sys, json',
+    `spec = importlib.util.spec_from_file_location("voorkennis", ${JSON.stringify(join(SCRIPTS, 'voorkennis.py'))})`,
+    'm = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)',
+    code,
+  ].join('\n')
+  return execFileSync('python3', ['-I', '-c', lader, ...args], { encoding: 'utf8' }).trim()
+}
+
+test('voorkennis.py: kern in vaste volgorde, keuzethema’s erna, getallen numeriek', () => {
+  const uit = JSON.parse(voorkennis('print(json.dumps(m.volgorde(["P1.1","B1.10","B1.9","Z2.1","D1.2","S.1","Q3.1","C1.1"])))'))
+  assert.deepEqual(uit, [['S.1', 'D1.2', 'C1.1', 'B1.9', 'B1.10', 'P1.1'], ['Q3.1', 'Z2.1']])
+})
+
+test('voorkennis.py: varianten geeft term en afkorting, laat alledaagse en korte woorden weg', () => {
+  const uit = JSON.parse(voorkennis('print(json.dumps(sorted(m.varianten("Structured Query Language (SQL)"))))'))
+  assert.deepEqual(uit, ['sql', 'structured query language'].map((v) => (v === 'sql' ? 'SQL' : v)).sort())
+  assert.deepEqual(JSON.parse(voorkennis('print(json.dumps(sorted(m.varianten("`NULL`"))))')), ['NULL'])
+  assert.deepEqual(JSON.parse(voorkennis('print(json.dumps(sorted(m.varianten("a"))))')), [])
+})
+
+test('voorkennis.py: termen_van leest de Begrippen-tabel en leerling_tekst laat notities en code weg', () => {
+  const { root, map } = tempRepoWithCopiedScripts(
+    '| Begrip | Vaste term | In één zin |\n| --- | --- | --- |\n| zoeken | binair zoeken | Halveer steeds. |\n| leeg | | x |\n',
+  )
+  writeFileSync(join(map, 'werkblad.md'), 'Werkblad `verborgen` tekst')
+  writeFileSync(join(map, 'slides.md'), '---\ntitle: kop\n---\nZichtbaar\n```py\ncode\n```\n<!-- notitie -->\n<Keuze />')
+  try {
+    const uit = JSON.parse(voorkennis(`p = __import__("pathlib").Path(sys.argv[1])
+print(json.dumps([m.termen_van(p), m.leerling_tekst(p)]))`, map))
+    assert.deepEqual(uit[0], [{ term: 'binair zoeken', begrip: 'zoeken', zin: 'Halveer steeds.' }])
+    assert.match(uit[1], /Werkblad\s+tekst/)
+    assert.match(uit[1], /Zichtbaar/)
+    for (const weg of ['verborgen', 'notitie', 'title', 'code', 'Keuze']) assert.doesNotMatch(uit[1], new RegExp(weg))
+  } finally { rmSync(root, { recursive: true }) }
+})
