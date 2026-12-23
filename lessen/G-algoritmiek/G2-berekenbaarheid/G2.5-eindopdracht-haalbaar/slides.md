@@ -12,7 +12,7 @@ layout: cover
 Eindopdracht thema G
 
 <!--
-Les G2.5, de laatste van thema G. Vorige les: het practicum (G2.4). Hierna niets meer in dit thema; vwo heeft nog G1.6 (P en NP) en G3.1 (logica) apart.
+Les G2.5, de eindopdracht van G1 en G2. Vorige les: het practicum (G2.4). Volgende les: logica (G3.1), die losstaat van G1 en G2.
 Klaarleggen: het werkblad G2.5 (één per leerling), de meetkaart van G2.4 bij elke leerling (reserve-meetkaarten voor wie hem mist, in het lesplan), wisbordjes en stiften, rekenmachines, mijn lijst voor de regelvragen, exit-tickets.
 Dit is een eindopdracht: er is een cijfer. Ik zeg dat bij de opzet (slide 10). De uitleg duurt 17 minuten, het schrijven 25.
 -->
@@ -227,5 +227,5 @@ layout: statement
 # Wat kan, wat kan niet, wat kost het?
 
 <!--
-AFSLUITING (0:49 tot 0:50). Thema G is hiermee af: groei, moeilijke problemen, goed genoeg, wat rekenen is, wat nooit kan. Ik zeg: "Bij elk probleem kun je nu de drie vragen stellen." Geen belofte over een volgende les in dit thema: wie vwo heeft, volgt G1.6 (P en NP) en G3.1 (logica) later, apart.
+AFSLUITING (0:49 tot 0:50). G1 en G2 zijn hiermee af: groei, moeilijke problemen, goed genoeg, wat rekenen is, wat nooit kan. Ik zeg: "Bij elk probleem kun je nu de drie vragen stellen." Hierna komt nog één losse les in dit thema: logica (G3.1).
 -->

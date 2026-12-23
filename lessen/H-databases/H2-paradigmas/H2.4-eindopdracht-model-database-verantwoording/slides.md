@@ -12,7 +12,7 @@ layout: cover
 Model, database en verantwoording
 
 <!--
-Les H2.4, de eindopdracht die het thema Databases afsluit. Vorige les: H2.3 (practicum, repaircafé). Dit is de laatste les van thema H.
+Les H2.4, de eindopdracht van H1 en H2. Vorige les: H2.3 (practicum, repaircafé). Volgende les: H3.1 (linked data).
 Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
 Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag (dezelfde keuze als bij D1.25, Practicum afronden). Ik zeg beide bij slide 7.
 Dit is een individuele opdracht. De les is het begin: het model wordt afgetekend en de eerste tabellen staan. De rest doen de leerlingen thuis.
@@ -313,5 +313,5 @@ layout: end
 Maak mijlpaal 2 tot en met 4 thuis af
 
 <!--
-VOORUITBLIK (0:49 tot 0:50). Dit sluit thema H af: model, database en afweging. Er is geen volgende les in dit thema (H3 is vwo-stof). De inleverdatum en de wijze van inleveren staan op het werkblad (door mij ingevuld).
+VOORUITBLIK (0:49 tot 0:50). Dit sluit H1 en H2 af: model, database en afweging. Hierna volgt linked data (H3.1), een apart onderwerp. De inleverdatum en de wijze van inleveren staan op het werkblad (door mij ingevuld).
 -->

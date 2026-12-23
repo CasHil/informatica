@@ -3,7 +3,7 @@ theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "H3.1 Linked data: gegevens die naar elkaar wijzen"
-info: Informatica vwo, keuzethema H Databases, subdomein H3 Linked data.
+info: Informatica havo/vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
 ---
 
@@ -12,7 +12,7 @@ layout: cover
 Linked data
 
 <!--
-Les H3.1 (alleen vwo). Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 Bronnen combineren met SPARQL.
+Les H3.1. Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 Bronnen combineren met SPARQL.
 Ik leg klaar: wisbordjes en stiften, werkblad H3.1 (één per leerling, met blanco ruimte voor opdracht 0) en exit-tickets.
 -->
 
@@ -202,7 +202,7 @@ clicks: 1
 CONTROLE 3 (0:26 tot 0:27). De klas gebruikt de wisbordjes. Doel 2.
 Goed: B. Het adres maakt de koppeling, niet de naam.
 Wie A kiest, zit nog bij de eerste tekening van de les. Dan ga ik terug naar slide 5 (de twee Sams).
-Wie D kiest: bij linked data spreek je juist af, zodat de computer niet hoeft te gokken. Ik zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5b, verdieping).
+Wie D kiest: bij linked data spreek je juist af, zodat de computer niet hoeft te gokken. Ik zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5b, vwo).
 Heeft minder dan 80% het goed, dan laat ik slide 10, klik 2, nog eens zien: de twee pijlen naar ex:utrecht.
 Controle 3b, mondeling: "Is de tekst Utrecht een adres, ja of nee? En ex:utrecht?" Goed: nee, en ja. Tekst tussen aanhalingstekens is een waarde.
 -->
@@ -227,7 +227,7 @@ Klik 1 (regel 1): "Deze regel zegt: ex: is een afkorting voor het begin van het 
 Ik loop de regels één voor één na en noem hardop welk deel onderwerp, predicaat en object is. Haken leerlingen af, dan teken ik de regel eerst als pijl op het bord.
 Klik 2 (regel 3): "Ik lees van links naar rechts: onderwerp leerling12, predicaat naam, object de waarde Sam. En een punt aan het eind."
 Klik 3 (regel 3 tot 5): "Dingen beginnen met ex:. Waarden staan tussen aanhalingstekens. Elke regel is één pijl uit de tekening."
-De puntkomma als verkorting (verdieping op het werkblad, opdracht 5), andere gegevenstypen dan tekst en andere schrijfwijzen zoals RDF/XML komen er niet bij.
+De puntkomma als verkorting (vwo, werkblad opdracht 5), andere gegevenstypen dan tekst en andere schrijfwijzen zoals RDF/XML komen er niet bij.
 -->
 
 ---
@@ -287,8 +287,8 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af voordat het zelf
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2, 3, 4
-- Verdieping: opdracht 3, 4, 5
+- Havo: opdracht 2, 3, 4
+- Vwo: opdracht 3, 4, 5
 - Eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
@@ -303,7 +303,7 @@ Klaar? Opdracht 6a. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 6a op papier).
-Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk (computer nodig).
+Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk (computer nodig): havo 6a en 6b, vwo alles.
 -->
 
 ---

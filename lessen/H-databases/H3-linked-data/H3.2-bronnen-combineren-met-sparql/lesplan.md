@@ -3,9 +3,9 @@
 | | |
 | --- | --- |
 | **Code** | H3.2 |
-| **Domein** | H Databases, subdomein H3 Linked data (keuzethema, alleen vwo) |
+| **Domein** | H Databases, subdomein H3 Linked data (keuzethema) |
 | **Eindtermen** | H3 (data uit verschillende bronnen met elkaar in verband brengen; deze les: met een SPARQL-vraag gegevens uit meer bronnen combineren), met C5 als voorkennis |
-| **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H3.1 Linked data: gegevens die naar elkaar wijzen |
@@ -14,9 +14,9 @@
 
 **De kern van de les.** Een vraag is een feit met een gat. De klas zoekt eerst met de hand in twee bronnen welke leerlingen bij een club in Utrecht spelen, en merkt dat elke stap het antwoord van de vorige gebruikt. Daarna schrijft de klas zulke vragen als SPARQL-patronen, waarin één variabele de bronnen koppelt.
 
-**Nieuwe woorden.** **SPARQL**: de taal waarmee je vragen stelt aan triples. **Query**: een vraag in SPARQL, met `PREFIX`, `SELECT` en `WHERE`. **Patroon**: een triple waarin een deel een **variabele** is, een naam met een `?` ervoor. Verdieping: `FILTER`, `ORDER BY` en `DISTINCT`. Noem de uitkomst gewoon "tabel".
+**Nieuwe woorden.** **SPARQL**: de taal waarmee je vragen stelt aan triples. **Query**: een vraag in SPARQL, met `PREFIX`, `SELECT` en `WHERE`. **Patroon**: een triple waarin een deel een **variabele** is, een naam met een `?` ervoor. Alleen vwo: `FILTER`, `ORDER BY` en `DISTINCT`. Noem de uitkomst gewoon "tabel".
 
-De klas kent uit H3.1 de triple, het adres met `ex:` en Turtle; uit C5.2 en C5.4 `SELECT`, `WHERE` en `JOIN`. De puntkomma en `owl:sameAs` deed alleen de verdieping van H3.1; de les gebruikt ze niet.
+De klas kent uit H3.1 de triple, het adres met `ex:` en Turtle; uit C5.2 en C5.4 `SELECT`, `WHERE` en `JOIN`. De puntkomma en `owl:sameAs` deed alleen vwo in H3.1 (opdracht 5); de les gebruikt ze niet.
 
 ## Leerdoelen
 
@@ -64,7 +64,7 @@ Vraag daarna mondeling: "Wat deed `SELECT` in SQL, en wat deed `WHERE`?" (C5.2: 
 | --- | --- | --- | --- |
 | 0 | 3 tot en met 5 | Een vraag is een feit met een gat | Schrijfwijze |
 | 1 | 7 | Een patroon is een triple met een variabele; de tabel bevat alle manieren om het gat te vullen | Meer patronen |
-| 2 | 8 | De schrijfwijze: `PREFIX`, `SELECT`, `WHERE` | `FILTER`, `ORDER BY`, `DISTINCT` (verdieping) |
+| 2 | 8 | De schrijfwijze: `PREFIX`, `SELECT`, `WHERE` | `FILTER`, `ORDER BY`, `DISTINCT` (vwo) |
 | 3 | 10 | Dezelfde variabele in twee patronen koppelt | Een derde patroon |
 | 4 | 13 | De query noemt geen bron; de gedeelde adressen doen het werk | `owl:sameAs`, `OPTIONAL`, `UNION` |
 
@@ -131,11 +131,11 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als controle 4 en 5 goed gingen. Alles gaat op papier. Vertel:
 
-- Basis: opdracht 2 en 3. Verdieping: opdracht 3a, 3b en 4.
+- Havo: opdracht 2 en 3. Vwo: opdracht 3a, 3b en 4.
 - De eerste twee minuten werkt iedereen alleen. Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 5 en 6.
+- Klaar: havo opdracht 6, vwo opdracht 5 en 6.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 2 | Voorspel de uitkomst van drie queries | in de les | niet | 3 |
 | 3 | Schrijf een query | a, b en c in de les | a en b in de les | 5 / 3 |
@@ -144,7 +144,7 @@ Wat een fout antwoord betekent:
 | 6 | Queries draaien met `sparql.py` | thuis | thuis | 15 |
 | 7 | Wikidata | extra | extra | 15 |
 
-**Huiswerk.** Iedereen: opdracht 6, ongeveer 15 minuten, met computer. Verdieping ook opdracht 5, ongeveer 15 minuten. Wie opdracht 3 of 4 niet af had, maakt die eerst.
+**Huiswerk.** Iedereen: opdracht 6, ongeveer 15 minuten, met computer. Vwo ook opdracht 5, ongeveer 15 minuten. Wie opdracht 3 of 4 niet af had, maakt die eerst.
 
 Wie bij controle 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen: "Wat is je volgende stap?" of "Hoe controleer je dat?"
 
@@ -163,10 +163,11 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er komt g
 
 ## Differentiatie havo/vwo
 
-- **Havo:** volgt deze les niet; thema H eindigt voor havo bij H2.4.
-- **Vwo basis:** opdracht 2 en 3: queries voorspellen en schrijven met één tot drie patronen.
-- **Vwo verdieping:** opdracht 3a, 3b en 4: dezelfde variabele in drie patronen, `FILTER`, `ORDER BY` en `DISTINCT`. Thuis het verband met `JOIN` in SQL (opdracht 5).
-- **Sneller klaar:** opdracht 6 en 7.
+Eindterm H3 is voor havo en vwo gelijk, dus de leerdoelen ook. Alleen het zelfstandig werken en het huiswerk verschillen.
+
+- **Havo:** opdracht 2 en 3: queries voorspellen en schrijven met één tot drie patronen.
+- **Vwo:** opdracht 3a, 3b en 4: dezelfde variabele in drie patronen, `FILTER`, `ORDER BY` en `DISTINCT`. Thuis het verband met `JOIN` in SQL (opdracht 5).
+- **Sneller klaar:** opdracht 6 en 7; havo kan ook opdracht 5 proberen.
 - **Meer steun nodig:** opdracht 1 klassikaal, daarna opdracht 2a en 2b.
 
 ## Misconcepties
