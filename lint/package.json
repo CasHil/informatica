@@ -9,6 +9,7 @@
   },
   "devDependencies": {
     "@stryker-mutator/core": "10.1.1",
+    "eslint-plugin-sonarjs": "4.2.3",
     "jscpd": "5.4.3",
     "markdown-it": "14.3.3",
     "oxlint": "1.98.0",
