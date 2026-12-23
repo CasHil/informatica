@@ -1,5 +1,7 @@
 # Lesplan E2.1: Wat kan er misgaan? Bedreigingen
 
+Zes keer ging er iets mis, van een gelekt bestand tot een server zonder stroom. Welke gevallen lijken op elkaar? Tweetallen maken groepen en bedenken er zelf namen voor. Die blijken goed te passen bij de drie woorden die beveiligers gebruiken: vertrouwelijkheid, integriteit en beschikbaarheid. Daarna bepalen de leerlingen bij een nieuw geval wat er in gevaar is en in welke laag de zwakke plek zit.
+
 | | |
 | --- | --- |
 | **Code** | E2.1 |

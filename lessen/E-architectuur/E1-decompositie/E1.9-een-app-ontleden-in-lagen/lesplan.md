@@ -1,5 +1,7 @@
 # Lesplan E1.9: Een app ontleden in lagen
 
+Je tikt op je rooster en een tel later staat het er. Wat gebeurde er in die tel? Tweetallen leggen tien kaartjes op volgorde en ontdekken een patroon: het gaat omhoog en omlaag door de lagen, eerst op je telefoon, dan op de server en weer terug. Daarna ontleden de leerlingen zelf een app en zoeken ze bij een storing uit in welke laag het probleem zit.
+
 | | |
 | --- | --- |
 | **Code** | E1.9 |

@@ -1,5 +1,7 @@
 # Lesplan E2.2: Versleuteling
 
+De juf onderschept een briefje in geheimschrift. Kan ze het lezen? Je leerlingen spelen de juf en merken dat 25 pogingen altijd genoeg zijn. Een geheim moet dus in een betere sleutel zitten. Maar hoe spreek je een sleutel af met iemand die je nooit ziet, terwijl er wordt meegeluisterd? Met een open slot dat iedereen mag hebben, begrijpen ze daarna wat het slotje van HTTPS doet.
+
 | | |
 | --- | --- |
 | **Code** | E2.2 |

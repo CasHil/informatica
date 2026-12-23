@@ -1,5 +1,7 @@
 # Lesplan E1.1: Een computer in lagen
 
+Heeft Minecraft Windows nodig, of Windows Minecraft? Tweetallen stapelen twaalf kaartjes, met onderop wat niets anders nodig heeft. Zo vinden ze zelf de drie lagen van een computer: wat je kunt aanraken, de software die dat aanstuurt en de programma's waar je mee werkt. Daarna volgen ze een bestand van Word tot de opslagchip en zeggen ze welke laag verandert bij een update of een nieuwe app.
+
 | | |
 | --- | --- |
 | **Code** | E1.1 |

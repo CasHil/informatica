@@ -1,5 +1,7 @@
 # Lesplan E1.7: Het internet: adressen, namen en routes
 
+Sam wil een bericht sturen naar example.com, maar de eerste router kent alleen getallen. Zeven leerlingen spelen het na en het loopt meteen vast, tot iemand de telefoongids erbij haalt: DNS. En wie kende eigenlijk de hele route? Niemand. De leerlingen herkennen daarna een IP-adres, zoeken een adres op bij een naam en volgen een pakketje van router naar router, ook als er een uitvalt.
+
 | | |
 | --- | --- |
 | **Code** | E1.7 |

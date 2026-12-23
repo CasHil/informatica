@@ -1,5 +1,7 @@
 # Lesplan E1.6: Hoe komt een bericht aan? Pakketjes en lagen
 
+"Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta." De zin gaat in vier strookjes van hand tot hand door een netwerk van leerlingen, en komt er als een puzzel uit. In de tweede ronde bedenkt elk groepje zelf wat er op de buitenkant moet staan, terwijl jij stiekem een strookje weghaalt. Zo komen de leerlingen uit bij pakketjes met een nummer, een ontvanger en een afzender.
+
 | | |
 | --- | --- |
 | **Code** | E1.6 |

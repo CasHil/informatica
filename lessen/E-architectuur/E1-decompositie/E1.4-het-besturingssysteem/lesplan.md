@@ -1,5 +1,7 @@
 # Lesplan E1.4: Het besturingssysteem
 
+Muziek, Chat, Spel en Tekst willen allemaal tegelijk iets op het bord laten schrijven, en er is maar één stift. Het wordt een chaos. In de tweede ronde komt er een beheerder bij: die geeft beurten, wijst eigen vakjes toe en stopt een programma dat bij een ander naar binnen wil. Precies dat doet een besturingssysteem. Aan het eind kennen de leerlingen zijn vier taken en weten ze in welke laag het werkt.
+
 | | |
 | --- | --- |
 | **Code** | E1.4 |

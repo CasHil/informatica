@@ -1,5 +1,7 @@
 # Lesplan E2.3: Wachtwoorden, hashes en andere technische maatregelen
 
+Een webshop is gehackt en de lijst met klanten staat online. De wachtwoorden zijn niet te lezen, maar Sam en Daan hebben wel dezelfde code. Wat weet je dan? De klas onderzoekt de machine die zulke codes maakt en snapt waarom een site geen wachtwoorden bewaart. Daarna rekenen de leerlingen uit waarom een lang wachtwoord sterker is, en kiezen ze een maatregel bij een bedreiging.
+
 | | |
 | --- | --- |
 | **Code** | E2.3 |
