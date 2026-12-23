@@ -1,5 +1,7 @@
 # Lesplan B2.4: De juiste datastructuur kiezen
 
+Een duel tussen de rij, de keten en de boom, in drie rondes. De klas stemt vooraf en elke ronde wint een andere structuur. De beste bestaat dus niet: het hangt ervan af wat je met de gegevens doet en hoe vaak. De leerlingen rekenen met een kostentabel uit hoeveel stappen een taak kost, kiezen een structuur en verdedigen die keuze met getallen.
+
 | | |
 | --- | --- |
 | **Code** | B2.4 |

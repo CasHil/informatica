@@ -1,5 +1,7 @@
 # Lesplan B1.10: Groei vergelijken, van lineair tot exponentieel
 
+Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme.
+
 | | |
 | --- | --- |
 | **Code** | B1.10 |

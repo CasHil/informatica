@@ -1,5 +1,7 @@
 # Lesplan B1.6: Verdeel en heers: merge sort
 
+Twee stapels kaarten liggen al op volgorde. Hoe maak je er snel één stapel van? Je hoeft steeds alleen naar de twee bovenste kaarten te kijken. Met dat idee sorteren de leerlingen een rij van acht getallen: ze knippen hem op tot losse kaarten en voegen die weer samen. Dit is merge sort. Havo doet het met de hand en leest de code van het samenvoegen, vwo leest ook de recursieve functie.
+
 | | |
 | --- | --- |
 | **Code** | B1.6 |

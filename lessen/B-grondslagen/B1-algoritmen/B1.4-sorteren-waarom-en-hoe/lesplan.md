@@ -1,5 +1,7 @@
 # Lesplan B1.4: Sorteren, waarom en hoe
 
+Hoe weinig wissels heb je nodig om acht kaartjes op volgorde te leggen? Tweetallen proberen het en vinden zelf een aanpak: zoek steeds de kleinste en wissel hem naar voren. Dat heet selection sort. Daarna rekenen de leerlingen uit wat sorteren kost en wat het oplevert. Aan het eind weten ze wanneer je beter eerst kunt sorteren en wanneer je gewoon meteen gaat zoeken.
+
 | | |
 | --- | --- |
 | **Code** | B1.4 |

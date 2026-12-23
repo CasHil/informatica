@@ -1,5 +1,7 @@
 # Lesplan B4.1: Een taal met regels, wat is een grammatica?
 
+Waarom is 2+9 wel een woord in de Somtaal en 34 niet? De klas zoekt de regel achter een lijst voorbeelden en ziet dan een machine die met maar twee regels al die woorden maakt. Zo'n stel regels heet een grammatica. De leerlingen maken er zelf woorden mee, tot en met een code voor een fietsenstalling, en veranderen een regel zodat er precies de gevraagde woorden bij komen.
+
 | | |
 | --- | --- |
 | **Code** | B4.1 |

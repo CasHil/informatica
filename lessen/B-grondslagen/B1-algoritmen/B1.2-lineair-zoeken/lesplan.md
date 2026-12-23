@@ -1,5 +1,7 @@
 # Lesplan B1.2: Lineair zoeken
 
+Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen.
+
 | | |
 | --- | --- |
 | **Code** | B1.2 |

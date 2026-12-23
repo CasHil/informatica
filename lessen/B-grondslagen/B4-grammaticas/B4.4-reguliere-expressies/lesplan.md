@@ -1,5 +1,7 @@
 # Lesplan B4.4: Reguliere expressies
 
+Raad mijn regel. De klas noemt woorden en ziet steeds of ze passen: ba wel, baaa ook, ba!! niet. Aan het eind blijkt die hele lijst in vijf tekens te passen, de reguliere expressie ba+!?. De leerlingen leren wat elk teken betekent, schrijven een patroon voor een postcode en testen dat in Python. Ze zien ook dat achter elk patroon een kleine automaat zit.
+
 | | |
 | --- | --- |
 | **Code** | B4.4 |

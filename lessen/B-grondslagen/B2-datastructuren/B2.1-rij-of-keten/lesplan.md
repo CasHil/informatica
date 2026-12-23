@@ -1,5 +1,7 @@
 # Lesplan B2.1: Rij of keten: array en gekoppelde lijst
 
+Yara dringt voor in een rij van vijf namen. Hoeveel namen moeten er opschuiven? In een rij allemaal, maar tweetallen bedenken een andere manier: elke naam onthoudt alleen wie er na hem komt. Dan zijn twee stappen genoeg. De leerlingen tekenen zo'n keten en voegen er een naam in. Ze merken ook wat je ervoor inlevert: de vijfde naam vinden duurt nu juist langer.
+
 | | |
 | --- | --- |
 | **Code** | B2.1 |

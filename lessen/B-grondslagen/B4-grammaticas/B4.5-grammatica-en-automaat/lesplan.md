@@ -1,5 +1,7 @@
 # Lesplan B4.5: Grammatica en automaat: twee kanten van één taal
 
+Links staat een grammatica, rechts een automaat. Tweetallen zoeken bij elke regel de pijl die erbij hoort en ontdekken dat ze twee keer dezelfde taal voor zich hebben. Daarna zetten ze de ene beschrijving om in de andere, tot er een regel komt die in geen enkele automaat past. Zo leren de leerlingen kiezen: wanneer is een patroon genoeg en wanneer heb je echt een grammatica nodig?
+
 | | |
 | --- | --- |
 | **Code** | B4.5 |
