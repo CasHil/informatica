@@ -19,7 +19,6 @@ jobs:
       cache: dist
       routes: '["/", "/domein/s/", "/les/B1.1/", "/lesmodel/", "/bronnen/"]'
       pages-project: informatica
-      pages-host: informatica-3jf.pages.dev
       production-url: https://informatica.cashil.dev
       timeout-minutes: 60
     secrets: inherit
