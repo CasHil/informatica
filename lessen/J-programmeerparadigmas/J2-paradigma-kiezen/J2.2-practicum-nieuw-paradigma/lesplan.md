@@ -1,5 +1,7 @@
 # Lesplan J2.2: Practicum, een programma in een nieuw paradigma
 
+Yara stond op de lijst met voldoendes en na het ombouwen van het programma is ze verdwenen. Welke regel deed dat? De klas vindt de fout, en ziet waarom je de oude uitvoer bewaart voordat je iets verandert. Daarna gaan de leerlingen zelf aan de slag. Ze zetten een programma stap voor stap om naar een andere stijl en controleren elke keer of alles nog klopt.
+
 | | |
 | --- | --- |
 | **Code** | J2.2 |

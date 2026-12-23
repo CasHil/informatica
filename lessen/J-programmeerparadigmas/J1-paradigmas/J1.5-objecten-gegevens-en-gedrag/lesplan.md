@@ -1,5 +1,7 @@
 # Lesplan J1.5: Objectgeoriënteerd: gegevens en gedrag samen
 
+Noor heeft 20 euro, en jij schrijft zomaar -30 op haar kaart. Kan dat bij een echte bank? In de tweede ronde beslist elke kaart zelf: genoeg saldo, anders gaat het niet door. Zo ontdekken de leerlingen wat een object is, een ding met gegevens en gedrag bij elkaar. Ze schrijven zelf een methode die eerst nadenkt en dan pas het saldo verandert.
+
 | | |
 | --- | --- |
 | **Code** | J1.5 |

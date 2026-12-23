@@ -1,5 +1,7 @@
 # Lesplan J1.6: Overerving en polymorfie
 
+Een betaalrekening mag 100 euro rood staan. Verder is hij gelijk aan een gewone rekening. De leerlingen kopiëren de code en veranderen één regel. Handig, tot de bank iets wijzigt en je dat op drie plekken moet bijwerken. Daarna schrijven ze alleen nog op wat anders is en erven ze de rest. Aan het eind voorspellen ze welke methode Python kiest bij elke soort rekening.
+
 | | |
 | --- | --- |
 | **Code** | J1.6 |

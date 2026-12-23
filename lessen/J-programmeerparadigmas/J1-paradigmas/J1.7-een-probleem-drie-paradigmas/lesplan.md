@@ -1,5 +1,7 @@
 # Lesplan J1.7: Eén probleem, drie paradigma's
 
+Sam, Noor en Daan schrijven een programma voor dezelfde kassa. Alle drie rekenen ze 18 euro, maar hun code lijkt nergens op elkaar. Sam laat een vakje steeds veranderen, Noor gebruikt functies en bij Daan kent elk product zijn eigen regel. De leerlingen zoeken waaraan je elke stijl herkent. Daarna bouwen ze een lus om en bedenken ze waar je een nieuwe eis inpast.
+
 | | |
 | --- | --- |
 | **Code** | J1.7 |

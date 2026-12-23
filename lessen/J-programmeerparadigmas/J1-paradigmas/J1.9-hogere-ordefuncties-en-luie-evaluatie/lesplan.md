@@ -1,5 +1,7 @@
 # Lesplan J1.9: Hogere-ordefuncties en luie evaluatie
 
+Je zet `map` aan het werk op een lijst, en er gebeurt niets. Pas als iemand om een antwoord vraagt, begint het rekenen. De klas stemt vooraf, en de meesten hebben het mis. Je vwo-leerlingen ontdekken waarom lui rekenen slim kan zijn en maken zelf een reeks die pas werkt als het moet. Ook schrijven ze een functie die een nieuwe functie teruggeeft.
+
 | | |
 | --- | --- |
 | **Code** | J1.9 |
