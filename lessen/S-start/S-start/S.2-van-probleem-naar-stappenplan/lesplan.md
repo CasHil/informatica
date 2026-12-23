@@ -1,5 +1,7 @@
 # Lesplan S.2: Van probleem naar stappenplan
 
+"Teken een vierkant en zet er een dak op." Jij bent de robot en doet letterlijk wat je klas opschrijft, dus het huisje mislukt. Daarna schrijven de leerlingen stappenplannen voor een robot die maar drie opdrachten kent. Ze splitsen een route in stukken, zoeken een fout in het plan van Sam en schrijven een stuk dat steeds terugkomt nog maar één keer op.
+
 | | |
 | --- | --- |
 | **Code** | S.2 |

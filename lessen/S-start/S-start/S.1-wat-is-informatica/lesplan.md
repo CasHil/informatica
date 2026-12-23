@@ -1,5 +1,7 @@
 # Lesplan S.1: Wat is informatica? Een probleem oplossen zonder computer
 
+Een boer wil een wolf, een geit en een kool naar de overkant brengen, maar er past er steeds maar één in de boot. Met snippers papier vinden tweetallen een oplossing in zeven overtochten. Kan het korter? Om dat zeker te weten tekenen de leerlingen een kaart van alle mogelijkheden. Precies zo lost een computer de puzzel op: hij probeert alles volgens vaste stappen en begrijpt er niets van.
+
 | | |
 | --- | --- |
 | **Code** | S.1 |
