@@ -20,7 +20,7 @@ Volgorde van de rijen in een uitkomst mag verschillen; kijk naar de inhoud. Alle
 
 **d.** Bij b staat `?club` in twee patronen, bij c staan `?club` en `?leerling` in twee patronen. Een veelgemaakte fout: twee verschillende variabelen gebruiken (`?club` en `?c`), waardoor de patronen niet koppelen. Dan geeft de query alle combinaties.
 
-## Opdracht 2
+## Opdracht 2 (havo)
 
 **a.** leerling9 (één rij).
 
@@ -36,7 +36,7 @@ Volgorde van de rijen in een uitkomst mag verschillen; kijk naar de inhoud. Alle
 
 **c.** `SELECT ?clubnaam WHERE { ?l ex:zitInKlas ex:klas4b . ?l ex:speeltBij ?club . ?club ex:naam ?clubnaam . }` Uitkomst: "Hockeyclub Rijnoord", twee keer (voor leerling7 en leerling9). Ja, de naam mag twee keer staan: er zijn twee manieren om de variabelen in te vullen.
 
-## Opdracht 4
+## Opdracht 4 (vwo)
 
 **a.** 
 ```sparql
@@ -61,7 +61,7 @@ Uitkomst: Hockeyclub Rijnoord 240, Atletiekclub IJsselstreek 150. (Let op: `ex:n
 
 **c.** `DISTINCT`: `SELECT DISTINCT ?clubnaam WHERE { ... }` geeft "Hockeyclub Rijnoord" één keer.
 
-## Opdracht 5
+## Opdracht 5 (vwo)
 
 **a.** rijnoord en domtoren. Dat klopt met de tabel Clubs: die twee liggen in utrecht.
 

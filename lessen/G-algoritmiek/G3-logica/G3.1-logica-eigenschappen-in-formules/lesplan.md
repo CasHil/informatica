@@ -5,7 +5,7 @@
 | **Code** | G3.1 |
 | **Domein** | G Algoritmiek, berekenbaarheid en logica (keuzethema), subdomein G3 Logica |
 | **Eindtermen** | G3 (eigenschappen van digitale artefacten uitdrukken in logische formules) |
-| **Niveau** | alleen vwo, met een basis- en een verdiepingsroute bij het zelfstandig werken |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | G2.5 Eindopdracht: is dit probleem haalbaar? (G3.1 staat los van G1 en G2) |
@@ -16,7 +16,7 @@
 
 **Nieuwe woorden.** **Stelling**: een bewering die waar of onwaar is. **Formule**: stellingen verbonden met ¬ (niet), ∧ (en), ∨ (of), → (als-dan, de **implicatie**) en haakjes. **Waarheidstabel**: alle combinaties van W (waar) en O (onwaar), met de uitkomst. **Eis**: een formule die moet gelden voor elk gebruik van het programma. **Tegenvoorbeeld**: een invoer waarbij de eis onwaar wordt.
 
-Niet in deze les: logische wetten en formules omzetten (alleen De Morgan als verdieping), bewijzen, kwantoren, predicaatlogica en tijd in formules.
+Niet in deze les: logische wetten en formules omzetten (alleen De Morgan, voor vwo), bewijzen, kwantoren, predicaatlogica en tijd in formules.
 
 ## Leerdoelen
 
@@ -131,23 +131,23 @@ Foute antwoorden:
 
 **Slide 20, 11 minuten.** Begin pas als controle 2, 4 en 5 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Vertel:
 
-- Wat: basisroute opdracht 2 en 3a tot en met 3d, verdiepingsroute opdracht 3a tot en met 3d en 4. De routes staan bovenaan het werkblad.
+- Wat: havo opdracht 2 en 3a tot en met 3d, vwo opdracht 3a tot en met 3d en 4. De routes staan bovenaan het werkblad.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: basis maakt opdracht 4, verdieping opdracht 5.
+- Klaar: havo maakt opdracht 4, vwo opdracht 5.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 1 | Drie zinnen vertalen | samen (slide 19) | samen (slide 19) | 3 |
 | 2 | Waarheidstabellen, wanneer een eis onwaar is | in de les | overslaan | 5 |
 | 3a tot en met 3d | Tegenvoorbeeld zoeken en de functie herstellen | in de les | in de les | 6 |
 | 3e tot en met 3g | Python: alle gevallen nalopen | thuis | thuis | 10 |
 | 4 | De Morgan en de omgekeerde implicatie | als je klaar bent | in de les | 5 |
-| 5 | Twee eisen die elkaar tegenspreken | als je klaar bent | thuis | 15 |
+| 5 | Twee eisen die elkaar tegenspreken | extra | thuis | 15 |
 
 Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?"
 
-**Huiswerk.** Basis: opdracht 3e tot en met 3g, ongeveer 10 minuten. Verdieping: 3e tot en met 3g en opdracht 5, ongeveer 25 minuten.
+**Huiswerk.** Havo: opdracht 3e tot en met 3g, ongeveer 10 minuten. Vwo: 3e tot en met 3g en opdracht 5, ongeveer 25 minuten.
 
 ### Uitkomsten van het werkblad
 
@@ -171,10 +171,11 @@ Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van s
 
 ## Differentiatie havo/vwo
 
-- **Havo:** slaat deze les over (G3 is vwo-stof in het examenprogramma).
-- **Vwo basis:** zinnen vertalen, tabellen invullen, een tegenvoorbeeld zoeken en de functie herstellen (opdracht 2 en 3).
-- **Vwo verdieping:** De Morgan en de omgekeerde implicatie (opdracht 4), en twee eisen die elkaar tegenspreken (opdracht 5).
-- **Meer steun nodig:** schrijf bij elke zin eerst de stellingen met hun letter op.
+Eindterm G3 is voor havo en vwo gelijk, dus de leerdoelen ook. Alleen het zelfstandig werken verschilt.
+
+- **Havo:** eerst tabellen invullen, dan een tegenvoorbeeld zoeken en de functie herstellen (opdracht 2 en 3).
+- **Vwo:** meteen het tegenvoorbeeld (opdracht 3), daarna De Morgan en de omgekeerde implicatie (opdracht 4), en thuis twee eisen die elkaar tegenspreken (opdracht 5).
+- **Meer steun nodig:** ook vwo begint dan met opdracht 2. Schrijf bij elke zin eerst de stellingen met hun letter op.
 
 ## Misconcepties
 

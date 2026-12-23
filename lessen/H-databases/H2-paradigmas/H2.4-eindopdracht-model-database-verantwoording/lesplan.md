@@ -9,7 +9,7 @@
 | **Duur** | 50 minuten in de les; de opdracht loopt thuis door (ongeveer 65 minuten havo, 90 vwo) tot de inleverdatum |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H2.3 Practicum: een database voor een echte situatie |
-| **Volgende les** | geen vaste volgende les in dit thema (H3.1 is voor vwo en is een apart onderwerp) |
+| **Volgende les** | H3.1 Linked data: gegevens die naar elkaar wijzen (een apart onderwerp) |
 | **Voorkennis** | het hele pad van H1: model, tabellen, normaliseren, `CREATE TABLE`, regels, de volgorde van vullen (H1.1 tot en met H1.6); de vragentest, de `SELECT` bouwen uit een pad, het repaircafé en `bouw.py` (H2.3); documenten en grafen en welk paradigma waarbij past (H2.1, H2.2); `COUNT`, `GROUP BY` en `JOIN` (C5.3, C5.4) |
 
 **De kern van de les.** Elke leerling maakt alleen een database voor een situatie naar keuze, met een verantwoording waarin de keuze voor tabellen wordt afgewogen tegen een ander paradigma. Alles komt uit H1, H2.1 tot en met H2.3 en C5; nieuw is alleen de afweging als schrijfvorm. In de les begint het werk, thuis maakt de leerling het af.
@@ -170,7 +170,7 @@ Zeg daarna de inleverdatum en wat erin moet (werkblad stap 7).
 
 Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 2 goed … %, een kenmerk van het paradigma … %. Vraag 3 met actie … %, zonder actie … %. Heeft minder dan 80% vraag 1 goed, voer dan vóór het inleveren een gesprek van twee minuten met die leerlingen.
 
-**Slide 17, 1 minuut.** Dit was de laatste les van thema H. Er is geen volgende les in dit thema.
+**Slide 17, 1 minuut.** H1 en H2 zijn af. Hierna volgt linked data (H3.1), een apart onderwerp.
 
 ## Differentiatie havo/vwo
 

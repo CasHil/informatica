@@ -3,7 +3,7 @@ theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "G3.1 Logica: eigenschappen in formules"
-info: Informatica vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G3 Logica.
+info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G3 Logica.
 layout: cover
 ---
 
@@ -12,7 +12,7 @@ layout: cover
 Logica: eigenschappen van een programma in formules
 
 <!--
-Les G3.1 (alleen vwo). Voorkennis: and, or, not (D1.6), tegenvoorbeeld en testen (B1.8, D2.3). Volgende les: geen in dit thema.
+Les G3.1. Voorkennis: and, or, not (D1.6), tegenvoorbeeld en testen (B1.8, D2.3). Volgende les: geen in dit thema.
 Klaarleggen: wisbordjes en stiften, werkblad G3.1, exit-tickets, papier voor de situaties.
 -->
 
@@ -394,18 +394,18 @@ Heeft minder dan 80% zin 3 goed, dan bespreken we "alleen als" samen: r kan alle
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 2, 3. Verdieping: 3, 4
+- Havo: opdracht 2, 3. Vwo: 3, 4
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Basis: opdracht 4. Verdieping: 5
+- Klaar? Havo: opdracht 4. Vwo: 5
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (basis opdracht 4, verdieping begint aan opdracht 5).
-Basis: opdracht 2 (5 minuten) en 3a tot en met 3d (6 minuten). Verdieping: opdracht 3a tot en met 3d (6 minuten) en opdracht 4 (5 minuten).
-Opdracht 3e tot en met 3g (Python) en opdracht 5 (verdieping) zijn huiswerk. Wie bij de wisbordjes onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo begint aan opdracht 5).
+Havo: opdracht 2 (5 minuten) en 3a tot en met 3d (6 minuten). Vwo: opdracht 3a tot en met 3d (6 minuten) en opdracht 4 (5 minuten).
+Opdracht 3e tot en met 3g (Python) en opdracht 5 (vwo) zijn huiswerk. Wie bij de wisbordjes onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---

@@ -3,12 +3,12 @@
 | | |
 | --- | --- |
 | **Code** | H3.1 |
-| **Domein** | H Databases, subdomein H3 Linked data (keuzethema, alleen vwo) |
+| **Domein** | H Databases, subdomein H3 Linked data (keuzethema) |
 | **Eindtermen** | H3 (data uit verschillende bronnen met elkaar in verband brengen; deze les: een feit als triple met eigen adressen), met C5 en B2 als voorkennis |
-| **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H2.4 Eindopdracht: model, database en verantwoording (vwo-vervolg op het thema) |
+| **Vorige les** | H2.4 Eindopdracht: model, database en verantwoording |
 | **Volgende les** | H3.2 Bronnen combineren met SPARQL |
 | **Voorkennis** | tabel, primaire sleutel en verwijzing (C5.1), een graaf met knopen en kanten (B1.9); de tabellen van H1 |
 
@@ -65,7 +65,7 @@ Vraag daarna: "En als twee scholen allebei een leerling 12 hebben?" Laat het ant
 | 0 | 4 tot en met 6 | Een feit is een pijl tussen twee dingen; een naam is niet genoeg om bronnen te koppelen | Woorden, schrijfwijze |
 | 1 | 8 | De triple: onderwerp, predicaat, object | Adressen |
 | 2 | 10 | Elk ding krijgt een eigen adres; teksten en getallen zijn waarden zonder adres | Echte webadressen |
-| 3 | 13 | Turtle: één triple per regel, met `ex:` als afkorting | De puntkomma (verdieping) |
+| 3 | 13 | Turtle: één triple per regel, met `ex:` als afkorting | De puntkomma (vwo, opdracht 5) |
 
 **Slide 4, 3 minuten tekenen, werkblad opdracht 0.** In tweetallen tekenen ze de vier feiten als puntjes en pijlen. Zeg niets over triples.
 
@@ -126,19 +126,19 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 10 minuten.** Begin pas als controle 4 en 5 goed gingen. Alles gaat op papier. Vertel:
 
-- Basis: opdracht 2, 3 en 4. Verdieping: opdracht 3, 4 en 5. Laat leerlingen die controle 4 en 5 vlot goed hadden de verdieping kiezen.
+- Havo: opdracht 2, 3 en 4. Vwo: opdracht 3, 4 en 5. Een havoleerling die controle 4 en 5 vlot goed had, mag de vwo-route kiezen.
 - De eerste twee minuten werkt iedereen alleen. Hulp: eerst je buur, dan de docent.
 - Klaar: begin op papier met opdracht 6a.
 
-| Opdracht | Inhoud | Basis | Verdieping | Minuten |
+| Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 2 | Turtle lezen | in de les | niet | 3 |
 | 3 | Een Turtle-regel aanpassen en Turtle schrijven | in de les | in de les | 3 |
 | 4 | Dezelfde naam, hetzelfde ding? | in de les | in de les | 3 |
 | 5 | Puntkomma en `owl:sameAs` | niet | in de les | 4 |
-| 6 | Python: zoeken in triples | thuis | thuis | 15 |
+| 6 | Python: zoeken in triples | a en b thuis | thuis | 5 / 15 |
 
-**Huiswerk.** Opdracht 6, ongeveer 15 minuten, met computer. Wie opdracht 2 of 4 niet af had, maakt die eerst.
+**Huiswerk.** Met computer. Havo: opdracht 6a en 6b, ongeveer 5 minuten. Vwo: heel opdracht 6, ongeveer 15 minuten. Wie opdracht 2 of 4 niet af had, maakt die eerst.
 
 Wie bij controle 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen: "Wat is je volgende stap?" of "Hoe controleer je dat?"
 
@@ -156,10 +156,11 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 
 ## Differentiatie havo/vwo
 
-- **Havo:** volgt deze les niet; het thema loopt voor havo van H1.1 tot en met H2.4.
-- **Vwo basis:** opdracht 2, 3 en 4: een triple lezen en schrijven, en uitleggen waarom een ding een adres krijgt.
-- **Vwo verdieping:** opdracht 3, 4 en 5: de puntkomma als verkorting, en `owl:sameAs` om twee adressen voor één ding te koppelen.
-- **Sneller klaar:** opdracht 6 (Python).
+Eindterm H3 is voor havo en vwo gelijk, dus de leerdoelen ook. Alleen het zelfstandig werken en het huiswerk verschillen.
+
+- **Havo:** opdracht 2, 3 en 4: een triple lezen en schrijven, en uitleggen waarom een ding een adres krijgt.
+- **Vwo:** opdracht 3, 4 en 5: de puntkomma als verkorting, en `owl:sameAs` om twee adressen voor één ding te koppelen.
+- **Sneller klaar:** opdracht 6 (Python); 6c en 6d vragen een lus in een lus en zijn voor vwo.
 - **Meer steun nodig:** opdracht 1 klassikaal, daarna opdracht 2.
 
 ## Misconcepties

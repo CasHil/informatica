@@ -36,7 +36,7 @@ ex:leerling9 ex:zitInKlas ex:klas4b .
 
 .........................................................................................................
 
-## Opdracht 2: lees Turtle (basis)
+## Opdracht 2: lees Turtle (havo)
 
 ```turtle
 ex:leerling5 ex:naam "Mees" .
@@ -100,7 +100,7 @@ De school schrijft `ex:leerling12 ex:woontIn ex:utrecht .` De sportclub schrijft
 
 .........................................................................................................
 
-## Opdracht 5: verkort en koppel (verdieping)
+## Opdracht 5: verkort en koppel (vwo)
 
 **a.** Als het onderwerp hetzelfde blijft, mag je in Turtle een puntkomma gebruiken. Je schrijft het onderwerp dan één keer; alleen het laatste deel eindigt op een punt. Bijvoorbeeld: `ex:leerling7 ex:naam "Daan" ; ex:zitInKlas ex:klas4b .` Schrijf deze drie regels zo op:
 
@@ -143,6 +143,8 @@ for feit in triples:
 
 .........................................................................................................
 
-**b.** Pas het programma aan zodat het de namen van de inwoners van Utrecht afdrukt. Je hebt een lus in de lus nodig.
+**b.** Verander één regel, zodat het programma afdrukt wie in Houten woont.
 
-**c.** Schrijf een programma dat telt hoeveel verschillende knopen (dingen en waarden) de tekening van deze zeven triples heeft.
+**c.** (vwo) Pas het programma van a aan zodat het de namen van de inwoners van Utrecht afdrukt. Je hebt een lus in de lus nodig.
+
+**d.** (vwo) Schrijf een programma dat telt hoeveel verschillende knopen (dingen en waarden) de tekening van deze zeven triples heeft.

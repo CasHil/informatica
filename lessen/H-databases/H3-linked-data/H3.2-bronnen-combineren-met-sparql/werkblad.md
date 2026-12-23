@@ -65,7 +65,7 @@ Schrijf de patronen op die bij de vraag horen. Zet een `?` voor wat je zoekt. Vr
 
 .........................................................................................................
 
-## Opdracht 2: voorspel de uitkomst (basis)
+## Opdracht 2: voorspel de uitkomst (havo)
 
 Schrijf op wat er in de tabel van de uitkomst komt.
 
@@ -93,11 +93,11 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 .........................................................................................................
 
-**c.** (basis) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Mag een naam twee keer in de uitkomst staan?
+**c.** (havo) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Mag een naam twee keer in de uitkomst staan?
 
 .........................................................................................................
 
-## Opdracht 4: combineer meer patronen (verdieping)
+## Opdracht 4: combineer meer patronen (vwo)
 
 **a.** Welke leerlingen wonen en spelen in dezelfde plaats? Schrijf de query en de namen in de uitkomst. Gebruik `?l ex:woontIn ?plaats .` en `?club ex:ligtIn ?plaats .`
 
@@ -107,11 +107,11 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 .........................................................................................................
 
-**c.** In de uitkomst van 3c staat één naam twee keer. Welk woord zet je achter `SELECT` om elk antwoord maar één keer te krijgen? Het begint met een D.
+**c.** De query `SELECT ?clubnaam WHERE { ?l ex:zitInKlas ex:klas4b . ?l ex:speeltBij ?club . ?club ex:naam ?clubnaam . }` geeft één naam twee keer. Welk woord zet je achter `SELECT` om elk antwoord maar één keer te krijgen? Het begint met een D.
 
 .........................................................................................................
 
-## Opdracht 5: stel dezelfde vraag in SQL (verdieping)
+## Opdracht 5: stel dezelfde vraag in SQL (vwo)
 
 Je docent deelt `naar_sql.py` uit. Start `python3 naar_sql.py`. Dat maakt in `triples.db` de tabel `triples(onderwerp, predicaat, voorwerp, bron)`, zonder `ex:` en zonder aanhalingstekens. `voorwerp` is hier het object van de triple.
 

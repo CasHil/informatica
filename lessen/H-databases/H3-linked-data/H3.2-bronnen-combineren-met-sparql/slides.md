@@ -3,7 +3,7 @@ theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "H3.2 Bronnen combineren met SPARQL"
-info: Informatica vwo, keuzethema H Databases, subdomein H3 Linked data.
+info: Informatica havo/vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
 ---
 
@@ -12,7 +12,7 @@ layout: cover
 SPARQL
 
 <!--
-Les H3.2 (alleen vwo). Vorige les: H3.1 Linked data. Dit is de laatste les van thema H.
+Les H3.2. Vorige les: H3.1 Linked data. Dit is de laatste les van thema H.
 Ik leg klaar: wisbordjes en stiften, werkblad H3.2 (één per leerling) en exit-tickets.
 Voor de demo op slide 15 heb ik een terminal nodig in de map van de les met sparql.py, school.ttl, club.ttl en gemeente.ttl (internet is niet nodig).
 -->
@@ -138,7 +138,7 @@ Klik 1 (regel 1): "PREFIX ex: is de afkorting voor het begin van het adres, zoal
 Klik 2 (regel 2): "SELECT: welke variabelen wil ik terug zien. Zoals de kolommen in SQL."
 Klik 3 (regel 3 tot 5): "WHERE: tussen de accolades staan de patronen. Zoals de voorwaarde in SQL."
 Klik 4 (regel 4): "Het patroon zelf, zoals je het net zag. Elk patroon sluit af met een punt."
-DISTINCT, FILTER, ORDER BY en LIMIT komen er niet bij (werkblad, verdieping).
+DISTINCT, FILTER, ORDER BY en LIMIT komen er niet bij (werkblad, vwo).
 -->
 
 ---
@@ -287,14 +287,14 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af en kort ik het z
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 3a, 3b en 4
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 3a, 3b en 4
 - Eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 5 en 6. Ik kijk mee.
+Klaar? Havo opdracht 6, vwo 5 en 6.
 
 </div>
 
@@ -302,8 +302,8 @@ Klaar? Opdracht 5 en 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 en 6 doe je thuis) en klaar (opdracht 5 en 6).
-Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 5 en 6 zijn huiswerk (computer nodig).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (havo opdracht 6, vwo opdracht 5 en 6).
+Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk voor iedereen, opdracht 5 alleen voor vwo (computer nodig).
 -->
 
 ---
@@ -327,7 +327,7 @@ layout: end
 
 # Afspraken over adressen maken koppelen mogelijk
 
-Thuis: opdracht 6, verdieping ook 5
+Thuis: opdracht 6, vwo ook 5
 
 <!--
 AFSLUITING (0:49 tot 0:50). Ik zeg: het hele web kan zo een gegevensbron worden, als we afspreken welk adres bij welk ding hoort. Dat is het idee van linked data. Er is geen volgende les in dit thema; wie door wil, doet opdracht 7 thuis (een echte kennisbank).

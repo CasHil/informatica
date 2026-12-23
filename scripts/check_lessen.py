@@ -262,6 +262,28 @@ def check_misconcepties(folder: Path, bad):
         bad("lesplan.md: misconcepties: geen tabel en geen zin dat er geen onderzoek is gevonden")
 
 
+NIVEAU_RIJ_RE = re.compile(r"^\|\s*(([A-Z]{1,2}\d?)\.\d+)\s*\|.*\|\s*(hv|v)\b[^|]*\|\s*$", re.M)
+
+
+def check_niveaus(curriculum: str, lessons: list, problems: list):
+    """The exam programme has no subdomain for vwo only, so havo needs a lesson in each one."""
+    niveau, per_subdomein = {}, {}
+    for code, subdomein, n in NIVEAU_RIJ_RE.findall(curriculum):
+        niveau[code] = n
+        per_subdomein.setdefault(subdomein, set()).add(n)
+    for subdomein, niveaus in per_subdomein.items():
+        if niveaus == {"v"}:
+            problems.append(f"curriculum.md: {subdomein} heeft alleen vwo-lessen. Elk subdomein hoort ook bij het havo-programma "
+                            "(https://wetten.overheid.nl/BWBR0022061/2026-10-01#Bijlage1): geef minstens één les niveau hv")
+    for folder in lessons:
+        code, plan = folder.name.split("-")[0], folder / "lesplan.md"
+        if code not in niveau or not plan.is_file():
+            continue
+        rij = header_value(plan.read_text(encoding="utf-8"), "Niveau") or ""
+        if (niveau[code] == "v") != rij.startswith("alleen vwo"):
+            problems.append(f"{folder.relative_to(ROOT).as_posix()}: niveau is '{niveau[code]}' in curriculum.md, maar '{rij}' in lesplan.md")
+
+
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 VERKENNEN_VELDEN = {"component", "dia", "slug", "titel", "intro", "props", "stappen", "stappenMax",
                     "instellingen", "opdrachten", "kern", "begrippen", "onderschriften"}
@@ -342,6 +364,7 @@ def main():
     # Words a student meets before the lesson that explains them (ratchet over voorkennis-basis.json).
     sys.path.insert(0, str(Path(__file__).parent))
     import voorkennis
+    check_niveaus(curriculum, lessons, problems)
     problems.extend(voorkennis.controleer())
     if problems:
         print(f"{len(problems)} probleem/problemen in {len(lessons)} les(sen):")
