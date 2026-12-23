@@ -1,5 +1,7 @@
 # Lesplan B1.7: Efficiëntie: stappen tellen
 
+Van drie onbekende algoritmen zie je alleen hoeveel stappen ze doen bij steeds langere lijsten. Wat staat er in de volgende kolom? De leerlingen merken dat je alleen hoeft te kijken wat er bij een verdubbeling gebeurt: één stap erbij, twee keer zoveel of vier keer zoveel. Daarmee voorspellen ze welk algoritme het bij een grote lijst wint, op welke computer het ook draait.
+
 | | |
 | --- | --- |
 | **Code** | B1.7 |

@@ -1,5 +1,7 @@
 # Lesplan B4.3: Syntaxdiagrammen en BNF
 
+Loop met je vinger door een diagram en schrijf op wat je onderweg tegenkomt: zo maken de leerlingen hun eerste woorden. Neem je de lus nog een keer, dan wordt het woord langer. Ze zien dat het diagram en de regels uit de vorige lessen hetzelfde zeggen, en schrijven die regels ook in BNF. Daarna lezen ze een stukje uit de echte documentatie van Python en beslissen ze welke getallen geldig zijn.
+
 | | |
 | --- | --- |
 | **Code** | B4.3 |

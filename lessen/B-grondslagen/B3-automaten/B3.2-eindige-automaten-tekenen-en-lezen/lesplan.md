@@ -1,5 +1,7 @@
 # Lesplan B3.2: Eindige automaten tekenen en lezen
 
+Hoe teken je een draaihek zo dat iemand anders meteen snapt hoe het werkt? Tweetallen bedenken eerst een eigen tekening en vergelijken die. Daarna spreekt de klas één manier af: een cirkel per toestand, een pijl per overgang en een pijl die laat zien waar je begint. De leerlingen volgen met hun vinger wat er bij een rij invoer gebeurt en sporen tekeningen op waar een pijl ontbreekt of dubbel is.
+
 | | |
 | --- | --- |
 | **Code** | B3.2 |

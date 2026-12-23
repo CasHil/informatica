@@ -1,5 +1,7 @@
 # Lesplan B4.2: Afleiden en ontleedbomen
 
+Wat is 2+3*4? Bijna iedereen zegt 14, maar nergens in die vijf tekens staat dat je eerst moet vermenigvuldigen. Zonder haakjes bedenken tweetallen een tekening die het wel laat zien, en zo komen ze uit bij de ontleedboom. Daarna maken de leerlingen een som stap voor stap met de regels van een grammatica, tekenen ze de boom erbij en zien ze dat Python van zo'n som ook een boom maakt.
+
 | | |
 | --- | --- |
 | **Code** | B4.2 |

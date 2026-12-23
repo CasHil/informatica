@@ -1,5 +1,7 @@
 # Lesplan B1.5: Twee sorteeralgoritmen vergelijken
 
+Op tafel ligt een stapel kaartjes. Je pakt er steeds één en legt hem goed tussen de kaarten die je al hebt, zoals bij een kaartspel. Zo vinden de leerlingen een tweede manier om te sorteren: insertion sort. Ze laten hem op dezelfde rij strijden tegen selection sort en tellen de vergelijkingen en wissels. Dan blijkt dat de winnaar afhangt van hoe de rij erbij ligt.
+
 | | |
 | --- | --- |
 | **Code** | B1.5 |

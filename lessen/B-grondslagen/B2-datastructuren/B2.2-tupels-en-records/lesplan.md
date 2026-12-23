@@ -1,5 +1,7 @@
 # Lesplan B2.2: Tupels en records
 
+Twee getallen op het bord: welk van de twee is de breedtegraad? Draai ze om en je zit in de Indische Oceaan. Bij zes losse gegevens over een leerling wordt het nog lastiger, want niemand weet wat 214 betekent. De klas komt zo zelf op het idee om elke waarde een naam te geven. Daarna kiezen de leerlingen bij een taak tussen een tupel, een record en een rij.
+
 | | |
 | --- | --- |
 | **Code** | B2.2 |

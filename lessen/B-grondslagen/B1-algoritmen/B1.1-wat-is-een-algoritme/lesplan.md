@@ -1,5 +1,7 @@
 # Lesplan B1.1: Wat is een algoritme?
 
+Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daarna schrijven de leerlingen op hoe een kassa het moet doen. Jij speelt de kassa, voert hun plan letterlijk uit en dan komt er een klant die 140 cent terugkrijgt. Zo ontdekken ze zelf wat een algoritme is: precieze stappen die voor elk bedrag werken en altijd stoppen. Hetzelfde plan herkennen ze daarna als flowchart en in Python.
+
 | | |
 | --- | --- |
 | **Code** | B1.1 |
