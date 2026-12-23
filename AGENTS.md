@@ -6,7 +6,7 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 
 - Talk to Casper in English.
 - Everything a teacher or student sees is **Dutch**: slides, speaker notes, lesson plans, worksheets, answers, `curriculum.md`, `lesmodel.md`, component labels. Code identifiers in lesson code are Dutch too (`laag`, `hoog`, `lijst`).
-- This file and code comments in scripts are English.
+- This file and scripts are English.
 
 ## Read first
 
@@ -91,6 +91,7 @@ The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev
 - Facts that change (eindtermen, exam rules, laws such as the AVG) come from official sources (examenblad.nl, slo.nl, rijksoverheid.nl), with source and date in `eindtermen.json`, `curriculum.md` or the lesson plan.
 - No real student names or data in examples.
 - Python: the course assumes Python 3.11 or newer; error messages on slides and in answers are the 3.11+ wording. A lesson that shows an error message says in its lesson plan (Materiaal) what differs on older versions.
+- No code comments: change the code until it's clear without one. One may stay if it links to the docs, issue or RFC of something outside our code, is a licence header or instructs a tool. CI fails on new ones (`no-new-comments`); old ones go when you change that code. Programs for students and the headers in `addon/components/` are left alone (`.allow-comments`).
 - CI: `checks.yml` (lessons, lint ratchet, tests, secrets) on every PR, `mutation.yml` (mutation testing) once a week, and `proof.yml` builds the site for the PR proof. The repo is public, so minutes are free.
 - `dist/`, `node_modules/` and `.slidev/` are ignored by the root `.gitignore`.
 - Scope: the SLO *Handreiking schoolexamen informatica havo/vwo* is the source of truth (Casper, 12 December 2026). No topics beyond it; see `briefs/slo-aansluiting.md`.
