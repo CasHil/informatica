@@ -1,5 +1,7 @@
 # Lesplan O1.3: Mikken en kiezen: de wetten van Fitts en Hick
 
+Tien seconden zo snel mogelijk heen en weer tikken met je pen, op vier verschillende borden. Welk bord gaat het snelst? Tweetallen voorspellen het eerst en meten het dan. Ver weg en smal blijkt dubbel lastig. De leerlingen gebruiken dat om knoppen op een betere plek te zetten en voorspellen ook hoeveel tijd het kost als je iemand meer keuzes geeft.
+
 | | |
 | --- | --- |
 | **Code** | O1.3 |

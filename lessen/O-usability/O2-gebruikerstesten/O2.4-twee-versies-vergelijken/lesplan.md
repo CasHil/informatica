@@ -1,5 +1,7 @@
 # Lesplan O2.4: Twee versies vergelijken, wat mag je concluderen?
 
+Twee knoppen die precies gelijk zijn, en toch wint de ene met 8 tegen 6. Tweetallen spelen de test na met een dobbelsteen en zien hoe vaak toeval een winnaar maakt. Wanneer mag je dan wél zeggen dat een versie beter is? Je vwo-leerlingen laten Python duizend keer schudden, lezen af wat de kans op toeval is en kiezen een conclusie die niet te veel belooft.
+
 | | |
 | --- | --- |
 | **Code** | O2.4 |

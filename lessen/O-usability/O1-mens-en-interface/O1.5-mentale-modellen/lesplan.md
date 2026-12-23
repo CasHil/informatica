@@ -1,5 +1,7 @@
 # Lesplan O1.5: Mentale modellen
 
+Het is 12 graden in de kamer en je wilt snel 20. Zet je de thermostaat dan op 30? De meeste leerlingen denken dat dat helpt, en het klopt niet. In hun hoofd is de thermostaat een kraan, in het echt is hij een schakelaar. Je vwo-leerlingen onderzoeken hoe zulke ideeën ontstaan, waarom ze zo logisch lijken en hoe een scherm mensen op het juiste spoor kan zetten.
+
 | | |
 | --- | --- |
 | **Code** | O1.5 |

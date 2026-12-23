@@ -1,5 +1,7 @@
 # Lesplan O1.4: Ontwerpen voor iedereen
 
+Hoeveel treinen zijn er vertraagd? Drie, dat zie je zo aan de kleur. Tot jij het bord laat zien zoals iemand het ziet die rood en groen verwart. Nu moet de klas gokken. De leerlingen ontdekken waarom je nooit alleen met kleur iets mag vertellen. Ze beoordelen of tekst genoeg afsteekt en bedenken aanpassingen waar uiteindelijk bijna iedereen iets aan heeft.
+
 | | |
 | --- | --- |
 | **Code** | O1.4 |

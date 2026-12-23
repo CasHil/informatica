@@ -1,5 +1,7 @@
 # Lesplan O2.3: Van resultaten naar verbeterpunten
 
+Vijf testers, twaalf notities, en je mag er maar drie als eerste aanpakken. Elk tweetal kiest andere, met heel goede redenen. Hoe kom je dan tot één lijst? De leerlingen ontdekken dat sommige notities over hetzelfde probleem gaan. Ze zetten ze in een overzicht, geven elk probleem een score en schrijven een verbeterpunt dat een ontwikkelaar meteen kan gebruiken.
+
 | | |
 | --- | --- |
 | **Code** | O2.3 |

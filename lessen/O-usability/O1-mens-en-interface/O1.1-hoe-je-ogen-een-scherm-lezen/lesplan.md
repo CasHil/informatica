@@ -1,5 +1,7 @@
 # Lesplan O1.1: Hoe je ogen een scherm lezen
 
+Steek je hand op als je hem ziet. Een geel rondje tussen blauwe vind je meteen, ook als het er honderd zijn. Maar zoek je op kleur én vorm tegelijk, dan blijven de handen veel langer beneden. De klas ontdekt zo hoe haar eigen ogen werken. De leerlingen voorspellen daarna wat er op een scherm opvalt en verbeteren een ontwerp met alleen afstand en kleur.
+
 | | |
 | --- | --- |
 | **Code** | O1.1 |

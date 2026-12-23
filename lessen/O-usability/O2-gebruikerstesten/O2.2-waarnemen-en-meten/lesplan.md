@@ -1,5 +1,7 @@
 # Lesplan O2.2: Waarnemen en meten
 
+De hele klas kijkt naar dezelfde test van Yara, met een klok erbij. Hoe lang deed ze erover, en hoeveel fouten maakte ze? Iedereen komt op iets anders uit. Wanneer start je eigenlijk, en wat telt als fout? De leerlingen spreken regels af tot twee kijkers hetzelfde opschrijven. Daarna kiezen ze wat je meet bij welke vraag, en berekenen ze hoe tevreden gebruikers zijn.
+
 | | |
 | --- | --- |
 | **Code** | O2.2 |

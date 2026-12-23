@@ -1,5 +1,7 @@
 # Lesplan O3.3: Eindopdracht, een interface met onderbouwing
 
+"Deze knop is mooi." "Deze knop is groot, en in de test vond iedereen hem." Welke uitspraak overtuigt je? De klas zet vier uitspraken op volgorde en ziet wat een ontwerp sterk maakt: een idee over mensen, een test en een aanpassing. Zo schrijven de leerlingen het nu ook op voor hun eigen ontwerp. Ze vertellen eerlijk wat anders uitpakte en wat twee testers nog niet bewijzen.
+
 | | |
 | --- | --- |
 | **Code** | O3.3 |

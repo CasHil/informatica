@@ -1,5 +1,7 @@
 # Lesplan O3.1: Schetsen en prototypes
 
+Teken een scherm waarop je een lening verlengt. Geef het aan je buur, die tikt met zijn vinger, en jij zegt niets. Dan blijkt al snel dat er een scherm ontbreekt. Met een paar velletjes papier vindt de klas fouten die in een echte app veel tijd hadden gekost. De leerlingen maken daarna een compleet prototype van papier, ook voor als er iets mislukt.
+
 | | |
 | --- | --- |
 | **Code** | O3.1 |
