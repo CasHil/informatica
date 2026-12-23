@@ -1,5 +1,7 @@
 # Lesplan L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen
 
+Praktijk Beweegwijs heeft vijf medewerkers, één server in de achterkamer en patiënten op de wifi. Je leerlingen zien vijf zwakke plekken en zoeken bij elke plek uit wat er mis kan gaan, wat je eraan doet en wat er dan nog overblijft. Dat is precies wat ze in de eindopdracht doen: een netwerk ontwerpen voor een kleine organisatie, het beveiligen en hun advies toelichten.
+
 | | |
 | --- | --- |
 | **Code** | L4.3 |

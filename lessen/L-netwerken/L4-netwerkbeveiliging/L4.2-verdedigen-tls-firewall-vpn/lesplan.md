@@ -1,5 +1,7 @@
 # Lesplan L4.2: Verdedigen: TLS, firewalls en VPN
 
+Jij bent de portier van het schoolnetwerk. Zes pakketjes staan voor de deur, en je mag alleen naar de buitenkant kijken. Wie laat je binnen? De leerlingen schrijven op welke regels ze gebruikten, en dat is hun eerste firewall. Daarna onderzoeken ze wat het slotje in de browser belooft en wat een VPN doet. Bij elke maatregel vertellen ze ook waar hij niet tegen helpt.
+
 | | |
 | --- | --- |
 | **Code** | L4.2 |

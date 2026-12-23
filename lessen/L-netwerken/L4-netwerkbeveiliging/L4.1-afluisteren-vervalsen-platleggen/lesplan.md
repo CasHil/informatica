@@ -1,5 +1,7 @@
 # Lesplan L4.1: Afluisteren, vervalsen en platleggen
 
+Sam stuurt een briefje naar de bank, langs drie tussenstations. Eén daarvan is niet te vertrouwen. Wat kan die allemaal doen? De klas verzint het zelf: lezen, veranderen, tegenhouden, of een eigen briefje sturen met Sams naam erop. De leerlingen delen aanvallen daarna in en leggen uit waarom een afzender niets bewijst en waarom je een overbelaste server lastig verdedigt.
+
 | | |
 | --- | --- |
 | **Code** | L4.1 |

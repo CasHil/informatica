@@ -1,5 +1,7 @@
 # Lesplan L1.2: Lagen: van kabel tot app
 
+Een pakketje reist van de telefoon van Sam naar een server. Welke regels op de buitenkant heeft een router nodig om het door te sturen? De leerlingen zetten kruisjes en ontdekken dat elke regel een eigen lezer heeft. Een router kijkt maar naar twee van de vier. Zo zien ze waarom het internet uit lagen bestaat, en waarom je wifi kunt ruilen voor een kabel zonder dat je app er iets van merkt.
+
 | | |
 | --- | --- |
 | **Code** | L1.2 |

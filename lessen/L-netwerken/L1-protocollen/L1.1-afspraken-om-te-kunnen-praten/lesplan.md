@@ -1,5 +1,7 @@
 # Lesplan L1.1: Afspraken om te kunnen praten: protocollen
 
+Noor reserveert een tafel, en jij schrijft dat zo kort mogelijk op: alleen haar naam en cijfers. De buur moet eruit halen wat je bedoelt. Is 3-4 nu 3 april of 4 maart? In ronde twee spreekt de klas eerst één vorm af, en dan lukt het. De leerlingen ontdekken zo wat een protocol is, controleren berichten met de regels en snappen waarom zulke afspraken openbaar moeten zijn.
+
 | | |
 | --- | --- |
 | **Code** | L1.1 |

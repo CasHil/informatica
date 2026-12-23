@@ -1,5 +1,7 @@
 # Lesplan L1.5: Practicum: je eigen protocol
 
+De dobbelsteen bepaalt of je post aankomt. Tweetallen verzinnen hoogstens drie regels om een bericht toch compleet over te krijgen, en spelen het uit. Wie weinig strookjes nodig had, had misschien alleen geluk. Daarom schrijven je vwo-leerlingen hun protocol daarna in Python en laten ze het heel vaak testen. Met die getallen kiezen ze welk protocol het beste is.
+
 | | |
 | --- | --- |
 | **Code** | L1.5 |

@@ -1,5 +1,7 @@
 # Lesplan L3.1: Client-server, peer-to-peer en de cloud
 
+Zes computers moeten vier foto's bewaren. Zet je alles op één, of verdeel je het? Tweetallen tekenen hun plan en daarna schakel je computers uit. Bij het ene plan is alles weg, bij het andere merkt niemand iets. De leerlingen kunnen daarna uitleggen wat client-server en peer-to-peer zijn, waar een netwerk kwetsbaar is en wat je eigenlijk huurt als je iets in de cloud zet.
+
 | | |
 | --- | --- |
 | **Code** | L3.1 |
