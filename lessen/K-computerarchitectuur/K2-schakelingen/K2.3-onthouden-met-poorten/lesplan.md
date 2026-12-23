@@ -1,5 +1,7 @@
 # Lesplan K2.3: Onthouden met poorten: de flipflop
 
+Geeft dezelfde invoer altijd dezelfde uitvoer? Bijna iedereen schrijft ja op het bordje. Dan komt er een schakeling waarvan de uitgang teruggaat naar de ingang, en die blijkt te weten wat er eerder gebeurde. Zo onthoudt een computer één bit. De leerlingen volgen wat er bij elke stap gebeurt en rekenen uit hoeveel van die schakelingen je nodig hebt voor een getal.
+
 | | |
 | --- | --- |
 | **Code** | K2.3 |

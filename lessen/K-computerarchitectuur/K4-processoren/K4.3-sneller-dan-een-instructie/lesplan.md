@@ -1,5 +1,7 @@
 # Lesplan K4.3: Sneller dan één instructie tegelijk
 
+Vier ladingen was, elk een uur in de machine, een uur drogen en een uur vouwen. Doe je dat na elkaar, dan ben je twaalf uur bezig. Het kan ook in zes. De klas vindt uit hoe, en ziet dat een processor hetzelfde doet met opdrachten. Je vwo-leerlingen rekenen uit wat dat oplevert, waarom een sprong tijd kost en waarom meer kernen niet altijd helpen.
+
 | | |
 | --- | --- |
 | **Code** | K4.3 |

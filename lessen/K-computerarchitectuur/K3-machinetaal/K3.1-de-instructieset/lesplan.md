@@ -1,5 +1,7 @@
 # Lesplan K3.1: De instructieset: wat een processor kan
 
+Een processor leest geen woorden. Hij ziet 108, 209, en moet daar iets mee. De klas krijgt een programma dat ze al kent, maar nu in kale getallen, en kraakt de code: welk cijfer zegt wat je moet doen, en welke cijfers zeggen waar? Daarna lezen en schrijven de leerlingen zelf opdrachten in machinetaal en voeren ze een programma uit dat alleen uit getallen bestaat.
+
 | | |
 | --- | --- |
 | **Code** | K3.1 |

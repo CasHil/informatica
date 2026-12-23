@@ -1,5 +1,7 @@
 # Lesplan K4.2: Eindopdracht: een schakeling of een machinetaalprogramma
 
+Twee leerlingen maakten dezelfde schakeling. De een schrijft dat het goed werkt, de ander noemt getallen, een keuze en een reden. Wie krijgt het hoogste cijfer? Na die vergelijking weet de klas wat er in een goede verantwoording hoort. Dan kiezen de leerlingen hun eindopdracht, een schakeling of een programma in machinetaal, en schrijven ze vooraf op hoe ze die gaan testen.
+
 | | |
 | --- | --- |
 | **Code** | K4.2 |

@@ -1,5 +1,7 @@
 # Lesplan K2.1: Van formule naar poort
 
+Twee schakelaars achter elkaar en een lamp: wanneer brandt hij? En als je ze naast elkaar zet? De klas voorspelt eerst en jij klikt daarna de stroom aan. Zo zien de leerlingen dat je een formule kunt bouwen. Ze leren de symbolen van drie poorten, volgen de enen en nullen door een schakeling en tekenen er zelf een bij een formule.
+
 | | |
 | --- | --- |
 | **Code** | K2.1 |

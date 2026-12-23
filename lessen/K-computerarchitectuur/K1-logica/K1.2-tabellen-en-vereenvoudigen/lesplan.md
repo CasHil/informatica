@@ -1,5 +1,7 @@
 # Lesplan K1.2: Waarheidstabellen en formules vereenvoudigen
 
+Zes formules die er allemaal anders uitzien. Tweetallen werken ze uit, en dan blijken er steeds twee dezelfde kolom te hebben: ze doen precies hetzelfde. Dan kun je dus de kortste kiezen. De leerlingen leren met de regels van De Morgan een formule korter te schrijven, en controleren met een tabel of de uitkomst echt gelijk is gebleven.
+
 | | |
 | --- | --- |
 | **Code** | K1.2 |

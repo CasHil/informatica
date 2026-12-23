@@ -1,5 +1,7 @@
 # Lesplan K3.3: Sprongen, lussen en het geheugen in machinetaal
 
+Duizend keer hetzelfde getal optellen, met een geheugen van twintig vakjes. Dan heb je een lus nodig. De klas voert er een uit, ronde na ronde, en merkt dat hij niet meer ophoudt: niets zegt hem wanneer het genoeg is. Met één nieuwe opdracht lossen je vwo-leerlingen dat op. Ze maken daarna zelf een lus af en zien wat er gebeurt als een programma over zichzelf heen schrijft.
+
 | | |
 | --- | --- |
 | **Code** | K3.3 |
