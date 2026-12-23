@@ -1,5 +1,7 @@
 # Lesplan G2.1: Wat is rekenen? De Turingmachine
 
+Eén leerling is een machine zonder verstand. Hij zet een vinger op een vakje, zoekt de regel op zijn kaart en doet precies wat er staat. Na acht stappen blijkt er iets uitgerekend te zijn, terwijl de machine geen idee had waarvan. Zo maken de leerlingen kennis met de Turingmachine. Ze voeren er zelf een uit en beschrijven dezelfde berekening ook in Python en in machinetaal.
+
 | | |
 | --- | --- |
 | **Code** | G2.1 |

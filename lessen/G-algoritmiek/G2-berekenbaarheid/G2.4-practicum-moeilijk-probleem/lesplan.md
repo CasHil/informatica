@@ -1,5 +1,7 @@
 # Lesplan G2.4: Practicum: een moeilijk probleem aanpakken
 
+Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart.
+
 | | |
 | --- | --- |
 | **Code** | G2.4 |

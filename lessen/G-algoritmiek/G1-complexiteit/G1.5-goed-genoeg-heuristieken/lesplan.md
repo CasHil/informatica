@@ -1,5 +1,7 @@
 # Lesplan G1.5: Goed genoeg: heuristieken
 
+Als alles proberen jaren duurt, wat doe je dan wel? De klas zoekt met de hand een korte ronde langs negen steden en merkt dat iedereen onbewust een regel volgt: steeds naar de dichtstbijzijnde, of geen lijnen laten kruisen. Zulke regels heten heuristieken. De leerlingen voeren er een uit, rekenen uit hoeveel procent langer hun route is dan de beste en maken hem daarna korter.
+
 | | |
 | --- | --- |
 | **Code** | G1.5 |

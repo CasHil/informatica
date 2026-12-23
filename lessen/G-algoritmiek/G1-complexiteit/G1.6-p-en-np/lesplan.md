@@ -1,5 +1,7 @@
 # Lesplan G1.6: P en NP, makkelijk te controleren, moeilijk te vinden
 
+Vind in deze twaalf getallen een groepje dat samen precies 267 is. Na drie minuten heeft bijna niemand het. Dan geeft Daan zijn antwoord, en iedereen ziet binnen een halve minuut dat het klopt. Controleren is makkelijk, vinden niet. Met dat verschil leren je vwo-leerlingen wat P en NP betekenen, en waarom de vraag of die twee gelijk zijn nog steeds openstaat.
+
 | | |
 | --- | --- |
 | **Code** | G1.6 |

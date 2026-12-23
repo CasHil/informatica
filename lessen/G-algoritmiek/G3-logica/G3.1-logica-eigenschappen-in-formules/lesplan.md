@@ -1,5 +1,7 @@
 # Lesplan G3.1: Logica, eigenschappen van een programma in formules
 
+"De deur gaat open bij een geldige pas en lesuur of alarm." De pas is ongeldig en het alarm gaat af. Open of dicht? De klas is verdeeld, want je kunt de zin op twee manieren lezen. In deze les schrijven de leerlingen zulke eisen op als formule, zodat er nog maar één lezing overblijft. Met een waarheidstabel zoeken ze het geval waarin een programma de eis breekt, en daar maken ze een test van.
+
 | | |
 | --- | --- |
 | **Code** | G3.1 |

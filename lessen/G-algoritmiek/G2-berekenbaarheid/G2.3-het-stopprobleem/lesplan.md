@@ -1,5 +1,7 @@
 # Lesplan G2.3: Het stopprobleem: wat geen computer kan
 
+Is het getal even, deel dan door twee. Is het oneven, doe keer drie plus één. Stop bij 1. Met 6 ben je na acht stappen klaar, met 27 pas na 111. Stopt dit altijd? Niemand weet het. Kun je dan een programma schrijven dat zulke vragen voor je beantwoordt? De leerlingen volgen het bewijs dat zo'n programma niet kan bestaan, en vertellen het in eigen woorden na.
+
 | | |
 | --- | --- |
 | **Code** | G2.3 |

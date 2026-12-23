@@ -1,5 +1,7 @@
 # Lesplan G2.5: Eindopdracht: is dit probleem haalbaar?
 
+Drie mensen vragen je leerlingen om raad. Yara wil iets wat makkelijk kan, Sam iets wat veel te lang duurt en Noor iets wat geen enkele computer kan. Maar wie is wie? De klas oefent eerst met vijf andere situaties. Daarna schrijft elke leerling drie korte adviezen, met getallen uit de eigen metingen en een eerlijke zin over wat nog onzeker is.
+
 | | |
 | --- | --- |
 | **Code** | G2.5 |

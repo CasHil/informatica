@@ -1,5 +1,7 @@
 # Lesplan G1.3: Het handelsreizigersprobleem
 
+Vijf steden op de kaart, en jij wilt de kortste ronde. Dat lukt nog wel met een potlood. Dan telt de klas hoeveel rondes er eigenlijk zijn, en wat er gebeurt als er steden bij komen. Bij vijftien steden is de computer 44 seconden bezig, bij twintig bijna twee jaar. De leerlingen begrijpen daarna waarom het handelsreizigersprobleem al zo lang beroemd is.
+
 | | |
 | --- | --- |
 | **Code** | G1.3 |
