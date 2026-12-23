@@ -1,5 +1,7 @@
 # Lesplan H1.4: Dubbele gegevens voorkomen: normaliseren
 
+4H krijgt een nieuwe mentor, en in de lijst van de bieb moet je dat op zes plekken veranderen. Vergeet er één en de lijst spreekt zichzelf tegen. De leerlingen onderzoeken nog twee van zulke problemen en knippen de lijst daarna in stukken, tot elk feit op één plek staat. Ze gebruiken er een simpele test bij: hoort deze kolom echt bij dit ding?
+
 | | |
 | --- | --- |
 | **Code** | H1.4 |

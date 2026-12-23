@@ -1,5 +1,7 @@
 # Lesplan H2.1: Niet alles is een tabel: documenten en grafen
 
+Schrijf drie boeken op, elk op een eigen kaartje. Zet ze daarna samen in één tabel. Op de kaartjes blijft niets leeg, in de tabel wel vijf vakjes: een tweede auteur die er niet is, een bestandsgrootte van een papieren boek. De leerlingen ontdekken zo dat een tabel niet altijd de beste vorm is. Ze schrijven gegevens op als document en als graaf en kiezen wat bij een vraag past.
+
 | | |
 | --- | --- |
 | **Code** | H2.1 |

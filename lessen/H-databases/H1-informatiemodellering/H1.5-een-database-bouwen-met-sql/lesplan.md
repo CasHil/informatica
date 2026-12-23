@@ -1,5 +1,7 @@
 # Lesplan H1.5: Een database bouwen met SQL
 
+Je hebt een lege computer en een paar tabellen op papier. Wat zeg je als eerste? De leerlingen schrijven hun stappen in gewone woorden op en zien dat die bijna SQL zijn. Eerst maak je een tabel, dan pas zet je er iets in. Daarna bouwen ze de database van de bieb zelf na en leren ze foutmeldingen lezen, want die komen er zeker.
+
 | | |
 | --- | --- |
 | **Code** | H1.5 |

@@ -1,5 +1,7 @@
 # Lesplan H2.4: Eindopdracht: model, database en verantwoording
 
+Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één uitleg veel beter, en zoekt uit waarom: hij noemt een eis, een voordeel, een nadeel en een keuze. Met die vier delen beginnen de leerlingen aan hun eindopdracht. Ze kiezen een eigen situatie, maken een model en een database en verantwoorden wat ze gekozen hebben.
+
 | | |
 | --- | --- |
 | **Code** | H2.4 |

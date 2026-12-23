@@ -1,5 +1,7 @@
 # Lesplan H2.2: Welk paradigma past bij welke toepassing?
 
+Schrijfster Eva Lind trouwt en verandert haar naam. In een tabel pas je dat op één plek aan, in losse documenten bij elk boek opnieuw. Maar wil je de hele pagina van één boek laten zien, dan is het document juist handiger. Geen enkele vorm wint altijd. De leerlingen tellen, vergelijken en kiezen met drie vragen welke vorm bij een toepassing past, met redenen erbij.
+
 | | |
 | --- | --- |
 | **Code** | H2.2 |
