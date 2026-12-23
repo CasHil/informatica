@@ -1,5 +1,7 @@
 # Lesplan C1.1: Gegevens, informatie en waarvoor je ze verwerkt
 
+Dezelfde acht rijen gegevens, vier mensen die ermee werken. Tweetallen bedenken bij iedereen een werkwoord: wat doet deze persoon ermee? De rijen veranderen niet, het doel wel. Zo zien de leerlingen het verschil tussen losse gegevens en informatie. Aan het eind herkennen ze vier doelen: bewaren, terugvinden, samenvatten en besturen, ook in apps die ze zelf gebruiken, zoals een muziekapp.
+
 | | |
 | --- | --- |
 | **Code** | C1.1 |

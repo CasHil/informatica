@@ -1,5 +1,7 @@
 # Lesplan C4.1: Tellen met twee cijfers
 
+Vier kaarten met 1, 2, 4 en 8 stippen liggen open of dicht. Welke getallen kun je ermee maken? Tweetallen vinden ze allemaal, van 0 tot en met 15, en merken dat het voor elk getal maar op één manier kan. Pas daarna hoor je het woord binair. Aan het eind zetten de leerlingen getallen tot 255 om en weten ze hoeveel getallen er in n bits passen.
+
 | | |
 | --- | --- |
 | **Code** | C4.1 |

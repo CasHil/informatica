@@ -1,5 +1,7 @@
 # Lesplan C3.1: Dezelfde gegevens, andere vorm
 
+In welke klas zit Daan? Van vier leerlingen staan de gegevens in vier verschillende vormen, en in twee daarvan is het antwoord niet te vinden. De klas ontdekt zo dat elke vorm iets anders bewaart. De leerlingen schrijven gegevens in meer dan één vorm op, zeggen wat er onderweg verdwijnt en voorspellen wat een lus doet die een lijst met kaarten omzet in een dictionary.
+
 | | |
 | --- | --- |
 | **Code** | C3.1 |

@@ -1,5 +1,7 @@
 # Lesplan C4.4: Beeld, pixels en kleur
 
+Op het werkblad staat één lange rij van 64 bits. Tweetallen kleuren de enen zwart in rijen van acht, en er verschijnt een gezichtje. Met rijen van zeven blijft er niets van over. Een plaatje is dus een rij getallen plus een breedte. Daarna rekenen de leerlingen uit hoeveel tinten en kleuren er mogelijk zijn en hoeveel bytes een foto of een vol scherm nodig heeft.
+
 | | |
 | --- | --- |
 | **Code** | C4.4 |

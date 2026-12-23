@@ -1,5 +1,7 @@
 # Lesplan C5.2: Vragen stellen met SELECT en WHERE
 
+In een tabel lichten een paar vakjes geel op. Dat is het antwoord, maar wat was de vraag? Tweetallen schrijven hem op en merken dat elke vraag twee dingen kiest: kolommen en rijen. Precies dat zeg je in SQL met `SELECT` en `WHERE`. Daarna vertalen de leerlingen gewone vragen in zoekopdrachten, voorspellen ze het resultaat en controleren ze dat in een echte schooldatabase.
+
 | | |
 | --- | --- |
 | **Code** | C5.2 |

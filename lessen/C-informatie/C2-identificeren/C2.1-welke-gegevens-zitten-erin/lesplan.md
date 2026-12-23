@@ -1,5 +1,7 @@
 # Lesplan C2.1: Welke gegevens zitten er in deze situatie?
 
+Noor leent om kwart over acht fiets 14 van school. Bij wie hoort dat tijdstip: bij Noor of bij de fiets? De klas twijfelt en ontdekt dat het bij geen van beide hoort. Het lenen zelf is ook een ding, met eigen gegevens. Daarna halen de leerlingen uit andere verhalen de personen, voorwerpen en gebeurtenissen, en kiezen ze welke gegevens je voor een bepaald doel nodig hebt.
+
 | | |
 | --- | --- |
 | **Code** | C2.1 |
