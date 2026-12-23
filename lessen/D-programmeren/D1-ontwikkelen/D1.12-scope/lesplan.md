@@ -1,5 +1,7 @@
 # Lesplan D1.12: Wat een functie wel en niet kan zien (scope)
 
+Drie korte programma's, drie voorspellingen, drie keer mis. Een functie rekent iets uit en toch kent Python de uitkomst buiten de functie niet. In één zin schrijven tweetallen op wat ze gemeen hebben: wat in de functie gebeurt, blijft in de functie. Daarna tekenen de leerlingen welke vakjes bij welke aanroep horen en herstellen ze zulke fouten met een parameter en `return`.
+
 | | |
 | --- | --- |
 | **Code** | D1.12 |

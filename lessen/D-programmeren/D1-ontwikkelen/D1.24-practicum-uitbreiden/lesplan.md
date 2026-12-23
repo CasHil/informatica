@@ -1,5 +1,7 @@
 # Lesplan D1.24: Practicum eigen programma, uitbreiden en opknappen
 
+De nieuwe uitbreiding werkt, dus klaar? In het voorbeeld blijkt een test die vorige les nog slaagde ineens te mislukken. Daarom doen de leerlingen na elke verandering alle tests opnieuw. Ze breiden hun eigen programma uit, laten een ander tweetal het proberen en krijgen meldingen terug waar ze iets mee kunnen. Daarna knappen ze de code op zonder iets aan de werking te veranderen.
+
 | | |
 | --- | --- |
 | **Code** | D1.24 |

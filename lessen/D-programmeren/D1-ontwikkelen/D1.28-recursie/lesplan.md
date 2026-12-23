@@ -1,5 +1,7 @@
 # Lesplan D1.28: Recursie: een functie die zichzelf aanroept
 
+Hoeveel blokjes heeft een trap van hoogte 4? De eerste leerling vraagt het aan een buur, die moet een kleinere trap uitrekenen en vraagt het weer door. Pas bij hoogte 1 weet iemand het antwoord, en dan komen de getallen terug. Dat is recursie. De leerlingen spelen zo'n functie na op papier, wijzen aan waar hij stopt en bespreken wanneer een gewone lus handiger is.
+
 | | |
 | --- | --- |
 | **Code** | D1.28 |

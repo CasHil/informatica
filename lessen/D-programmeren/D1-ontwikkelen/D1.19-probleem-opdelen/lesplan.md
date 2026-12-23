@@ -1,5 +1,7 @@
 # Lesplan D1.19: Een groot probleem opdelen
 
+"Bouw een quiz." Waar begin je? Tweetallen schrijven hoogstens vier klussen op en ontdekken dat er nog een te grote tussen zit. Zo leren ze een groot programma opdelen in stukken die je los kunt bouwen en testen. Voor elke functie maken de leerlingen een kaartje: wat gaat erin en wat komt eruit? Ze beginnen met het hoofdprogramma, alsof alle functies al bestaan.
+
 | | |
 | --- | --- |
 | **Code** | D1.19 |

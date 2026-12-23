@@ -1,5 +1,7 @@
 # Lesplan D1.9: Practicum, lussen en keuzes in één spel
 
+De computer heeft een getal in gedachten en je klas raadt het, hoger of lager. Daarna bouwen de leerlingen dat spel zelf na. Eerst schrijven ze op wat het moet kunnen, dan werken ze het in drie fasen uit en testen ze elke fase. Alles van de afgelopen lessen komt samen: invoer, keuzes en een lus. Aan het eind heeft iedereen een werkend spel, sommigen met een eigen uitbreiding.
+
 | | |
 | --- | --- |
 | **Code** | D1.9 |

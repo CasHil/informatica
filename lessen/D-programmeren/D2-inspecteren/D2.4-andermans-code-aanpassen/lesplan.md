@@ -1,5 +1,7 @@
 # Lesplan D2.4: Andermans code aanpassen
 
+Zwembad De Plons wil dat kinderen onder de 4 gratis naar binnen mogen. De twee nieuwe regels heb je al, maar waar zet je ze? Op twee van de drie plekken gaat het fout, en alleen de tests laten dat zien. Daarna krijgen de leerlingen het hele kassaprogramma. Ze zoeken uit wat elke functie doet, voeren een nieuwe wens in en controleren of al het oude nog werkt.
+
 | | |
 | --- | --- |
 | **Code** | D2.4 |

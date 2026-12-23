@@ -1,5 +1,7 @@
 # Lesplan D2.6: Elkaars code beoordelen
 
+"Je code is rommelig." Wat moet Sem daarmee? De klas vergelijkt drie opmerkingen en ontdekt wanneer de maker er iets aan heeft: je zegt waar het zit, wat je merkte en wat je voorstelt. Daarna beoordelen tweetallen elkaars practicumprogramma op drie punten: werkt het, is het leesbaar en is het getest? Met de tips die ze terugkrijgen, beslissen ze zelf wat ze overnemen.
+
 | | |
 | --- | --- |
 | **Code** | D2.6 |

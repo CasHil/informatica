@@ -1,5 +1,7 @@
 # Lesplan D2.1: Code lezen, voorspel de uitvoer
 
+Twintig seconden om te zeggen wat een programma print. De meesten schrijven 9, want het lijkt op iets wat ze kennen. Regel voor regel nagespeeld komt er 10 uit. Code lezen gaat dus anders dan een tekst lezen. De leerlingen krijgen een vaste aanpak voor onbekende code: eerst kijken waar het begint, dan met een tabel naspelen en ten slotte in één zin zeggen wat de functie doet.
+
 | | |
 | --- | --- |
 | **Code** | D2.1 |

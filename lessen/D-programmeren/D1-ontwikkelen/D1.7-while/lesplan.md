@@ -1,5 +1,7 @@
 # Lesplan D1.7: Herhalen met while
 
+De raket moet aftellen vanaf 100. Wie wil daar 101 regels voor typen? Niemand, dus de klas zoekt in het programma wat er steeds terugkomt en vat dat samen in één zin die begint met "Herhaal". Zo ontstaat de `while`-lus. De leerlingen voeren hem met de hand uit, schrijven er zelf een die optelt of aftelt en ontdekken wat er misgaat als de lus nooit stopt.
+
 | | |
 | --- | --- |
 | **Code** | D1.7 |

@@ -1,5 +1,7 @@
 # Lesplan D1.22: Practicum eigen programma, idee, eisen en ontwerp
 
+Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwen. Welke drie kies je eerst? Zo leert de klas wat de kern van een programma is. Daarna bedenken tweetallen hun eigen programma. Ze schrijven eisen op die je kunt testen, maken een ontwerp met functiekaarten en verdelen het werk. De computer blijft nog dicht: volgende les gaan ze bouwen.
+
 | | |
 | --- | --- |
 | **Code** | D1.22 |

@@ -1,5 +1,7 @@
 # Lesplan D2.3: Testen, testgevallen en randen
 
+Een functie krijgt drie tests en alle drie kloppen. Is de functie goed? De meesten zeggen ja, tot de klas zelf cijfers mag proberen en er toch een fout in blijkt te zitten, precies op de grens tussen voldoende en onvoldoende. De leerlingen kiezen daarna gewone gevallen, randgevallen en ongeldige invoer. Ze maken een testtabel en laten de computer nakijken met `assert`.
+
 | | |
 | --- | --- |
 | **Code** | D2.3 |

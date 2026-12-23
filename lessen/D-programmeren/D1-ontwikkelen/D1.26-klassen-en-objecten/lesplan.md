@@ -1,5 +1,7 @@
 # Lesplan D1.26: Klassen en objecten
 
+Drie spelers in een spel, elk in een eigen dictionary, en bij Yara zit een tikfout. Python stopt pas veel later, op een regel waar niets mis mee is. Tweetallen bedenken een functie die elke speler op dezelfde manier maakt, en daarmee zijn ze al bijna bij een klasse. Ze maken objecten, schrijven methoden en leren zeggen welk object er met `self` bedoeld wordt.
+
 | | |
 | --- | --- |
 | **Code** | D1.26 |

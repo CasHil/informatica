@@ -1,5 +1,7 @@
 # Lesplan D2.2: Debuggen, soorten fouten en een aanpak
 
+Drie keer hetzelfde programma, drie keer kapot. De ene versie start niet, de andere stopt halverwege en de derde loopt gewoon door, met een verkeerde uitkomst. Welke is het gevaarlijkst? De leerlingen herkennen drie soorten fouten en lezen een foutmelding van onder naar boven. Voor de lastigste soort, de denkfout zonder melding, leren ze een aanpak in vijf stappen.
+
 | | |
 | --- | --- |
 | **Code** | D2.2 |

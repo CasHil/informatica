@@ -1,5 +1,7 @@
 # Lesplan D1.10: Functies, een stuk code een naam geven
 
+Een band wil één regel van het refrein veranderen, maar dat refrein staat drie keer in het programma. Hoe lost een liedboekje dat op? Daar staat het refrein er maar één keer in. Zo komen de leerlingen op het idee van een functie: een stuk code met een naam. Ze schrijven er zelf een, volgen in welke volgorde Python de regels uitvoert en veranderen iets op één plek in plaats van op drie.
+
 | | |
 | --- | --- |
 | **Code** | D1.10 |

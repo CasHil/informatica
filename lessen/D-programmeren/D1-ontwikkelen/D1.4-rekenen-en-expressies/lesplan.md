@@ -1,5 +1,7 @@
 # Lesplan D1.4: Rekenen en expressies
 
+Een filmmarathon duurt 200 minuten. Hoeveel uur is dat? Uit het hoofd zegt iedereen 3 uur en 20 minuten, maar Python zegt 3.33. Wat je in je hoofd deed, blijken twee aparte sommen te zijn, met de tekens `//` en `%`. Daarna rekenen de leerlingen expressies uit in de volgorde van Python en zetten ze haakjes waar het nodig is, bijvoorbeeld bij een gemiddelde.
+
 | | |
 | --- | --- |
 | **Code** | D1.4 |

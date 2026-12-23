@@ -1,5 +1,7 @@
 # Lesplan D1.20: Leesbare code, namen, commentaar, opbouw
 
+Twee programma's doen precies hetzelfde. Bij het ene heeft de klas na een minuut nog geen idee waar het voor is, bij het andere na tien seconden wel. Alleen de namen, het commentaar en de opbouw verschillen. De computer maakt dat niets uit, een mens wel. De leerlingen knappen een onleesbaar programma op zonder dat de uitvoer verandert.
+
 | | |
 | --- | --- |
 | **Code** | D1.20 |

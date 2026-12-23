@@ -1,5 +1,7 @@
 # Lesplan D1.15: Tekst als rij tekens
 
+Galgje met de klas: iemand raadt de a, en die staat op drie plekken in banaan. Hoeveel vakjes moet de computer daarvoor bekijken? Alle zes, want een woord is voor Python een rij tekens. Alles wat de leerlingen met lijsten konden, proberen ze nu op tekst uit. Eén ding lukt niet, een letter veranderen, en dus leren ze een nieuwe tekst op te bouwen.
+
 | | |
 | --- | --- |
 | **Code** | D1.15 |

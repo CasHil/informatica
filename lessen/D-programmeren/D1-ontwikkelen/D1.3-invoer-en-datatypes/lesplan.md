@@ -1,5 +1,7 @@
 # Lesplan D1.3: Invoer en datatypes
 
+Je typt je leeftijd in, het programma telt die bij zichzelf op en 15 wordt geen 30 maar 1515. Hoe kan dat? De klas vindt de aanhalingstekens die om de 15 staan: wat je intypt is voor Python altijd tekst. De leerlingen leren tekst en getallen uit elkaar houden en zetten het ene om in het andere, zodat een programma met de invoer kan rekenen.
+
 | | |
 | --- | --- |
 | **Code** | D1.3 |
