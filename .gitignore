@@ -3,3 +3,4 @@ dist/
 .slidev/
 shots/
 .site-slides.md
+__pycache__/
