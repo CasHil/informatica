@@ -5,11 +5,9 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
 
-// status.py and herkomst.py find the repo from their own location, so each test copies them
-// into a small fake repo and runs them there.
 const SCRIPTS = join(import.meta.dirname, '..', 'scripts')
 
-function repo(les: string) {
+function tempRepoWithCopiedScripts(les: string) {
   const root = mkdtempSync(join(tmpdir(), 'inf-'))
   mkdirSync(join(root, 'scripts'))
   for (const f of ['status.py', 'herkomst.py']) cpSync(join(SCRIPTS, f), join(root, 'scripts', f))
@@ -22,7 +20,7 @@ const py = (root: string, script: string, ...args: string[]) =>
   execFileSync('python3', [join(root, 'scripts', script), ...args], { encoding: 'utf8' })
 
 test('status.py: linkt alleen gebouwde lessen en laat de rest staan', () => {
-  const { root, map } = repo('# Les\n')
+  const { root, map } = tempRepoWithCopiedScripts('# Les\n')
   writeFileSync(join(map, 'slides.md'), '---\n---\n')
   writeFileSync(join(root, 'curriculum.md'), '| B1.3 | Binair zoeken | B1 | hv |\n| B1.4 | Sorteren | B1 | hv |\n')
   try {
@@ -35,7 +33,7 @@ test('status.py: linkt alleen gebouwde lessen en laat de rest staan', () => {
 })
 
 test('herkomst.py: zet gebouwd en nagekeken, en past alleen aan wat is meegegeven', () => {
-  const { root, map } = repo('| **Duur** | 50 minuten |\n| **Gemaakt door** | gebouwd: A; nagekeken: B |\n')
+  const { root, map } = tempRepoWithCopiedScripts('| **Duur** | 50 minuten |\n| **Gemaakt door** | gebouwd: A; nagekeken: B |\n')
   try {
     assert.match(py(root, 'herkomst.py'), /^B1\.3\s+gebouwd: A; nagekeken: B$/m)
     py(root, 'herkomst.py', 'B1.3', '--nagekeken', 'C')
@@ -44,7 +42,7 @@ test('herkomst.py: zet gebouwd en nagekeken, en past alleen aan wat is meegegeve
 })
 
 test('herkomst.py: voegt de rij toe na Duur, met "nog niet" als er niemand nakeek', () => {
-  const { root, map } = repo('| **Duur** | 50 minuten |\n| **Vorige les** | x |\n')
+  const { root, map } = tempRepoWithCopiedScripts('| **Duur** | 50 minuten |\n| **Vorige les** | x |\n')
   try {
     py(root, 'herkomst.py', 'B1.3', '--gebouwd', 'A')
     assert.equal(readFileSync(join(map, 'lesplan.md'), 'utf8'),
