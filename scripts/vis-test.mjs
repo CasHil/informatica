@@ -13,7 +13,7 @@
 import { createServer } from 'node:http'
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
-import { dirname, extname, join, resolve } from 'node:path'
+import { dirname, extname, join, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
@@ -64,10 +64,11 @@ const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const srv = createServer((q, r) => {
   let p = join(site, decodeURIComponent(q.url.split(/[?#]/)[0]))
   if (existsSync(p) && statSync(p).isDirectory()) p = join(p, 'index.html')
-  if (!existsSync(p)) { r.writeHead(404); return r.end() }
+  if (!p.startsWith(join(site, sep)) || !existsSync(p)) { r.writeHead(404); return r.end() }
   r.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream' })
   r.end(readFileSync(p))
-}).listen(0)
+})
+await new Promise((klaar) => srv.listen(0, '127.0.0.1', klaar))
 const port = srv.address().port
 const chromium = await kiesChromium(require)
 const browser = await chromium.launch()
