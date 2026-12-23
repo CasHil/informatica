@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "sha": "112dec75c8a78bf2ec5b3a33db26514422c8cbd9",
+  "baseSha": "09b3e4234a8ce5a60ec898d79dc0ea0023907f73",
+  "preview": "https://pr-37.informatica-3jf.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "Logica has a havo route",
+      "path": "/les/G3.1/",
+      "options": {},
+      "steps": [
+        "Then see \"eerst tabellen invullen, dan een tegenvoorbeeld zoeken\""
+      ],
+      "before": {
+        "clip": "1-before.gif",
+        "held": false,
+        "error": "Expected to see \"eerst tabellen invullen, dan een tegenvoorbeeld zoeken\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.gif",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "title": "Theme H counts twelve lessons for havo and vwo",
+      "path": "/domein/h/",
+      "options": {},
+      "steps": [
+        "Then see \"12 lessen, havo en vwo\""
+      ],
+      "before": {
+        "clip": "2-before.gif",
+        "held": false,
+        "error": "Expected to see \"12 lessen, havo en vwo\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "2-after.gif",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/les/B1.1/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/les/B1.1/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/les/B1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/lesmodel/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/lesmodel/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/lesmodel/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/bronnen/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/bronnen/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/bronnen/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
