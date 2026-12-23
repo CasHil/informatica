@@ -1,0 +1,10 @@
+/.github/ @CasHil
+/lint/ @CasHil
+/AGENTS.md @CasHil
+/.allow-comments @CasHil
+/.gitleaks.toml @CasHil
+/.gitmodules @CasHil
+/.node-version @CasHil
+/package.json @CasHil
+/scripts/check_lessen.py @CasHil
+/scripts/publiceer.mjs @CasHil
