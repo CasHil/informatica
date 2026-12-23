@@ -5,8 +5,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
 
-// Run a snippet against scripts/nakijken.py (module `m`) and return its stdout as JSON.
-const nakijken = (code: string): unknown => {
+const runInNakijken = (code: string): unknown => {
   const py = `import importlib.util, json
 s = importlib.util.spec_from_file_location("nakijken", "scripts/nakijken.py")
 m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
@@ -24,7 +23,7 @@ test('een nakijken-notitie telt, een gewone zin of een citaat niet', () => {
     'schrijf "nakijken:" voor elke claim',
     'schrijf ‘nakijken:’ voor elke claim',
   ]
-  const uit = nakijken(`print(json.dumps([bool(m.NOTE.search(z)) for z in ${JSON.stringify(zinnen)}]))`)
+  const uit = runInNakijken(`print(json.dumps([bool(m.NOTE.search(z)) for z in ${JSON.stringify(zinnen)}]))`)
   assert.deepEqual(uit, [true, false, false, false, false])
 })
 
@@ -35,7 +34,7 @@ test('de oefening Q4.2 en een domeinfilter bepalen welke lessen meetellen', () =
       mkdirSync(join(map, 'lessen', les), { recursive: true })
       writeFileSync(join(map, 'lessen', les, 'lesplan.md'), 'regel\nnakijken: claim\n')
     }
-    const uit = nakijken(`import pathlib
+    const uit = runInNakijken(`import pathlib
 m.ROOT = pathlib.Path(${JSON.stringify(map)})
 print(json.dumps([[n["id"] for n in m.notes()], [n["id"] for n in m.notes("B")]]))`)
     assert.deepEqual(uit, [
