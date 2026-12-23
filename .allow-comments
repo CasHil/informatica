@@ -1,0 +1,5 @@
+# Programs students read, with comments that explain them
+lessen/**/*.py
+lessen/**/*.sql
+# The header says how a deck uses the component
+addon/components/*.vue

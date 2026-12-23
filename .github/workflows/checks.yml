@@ -40,6 +40,9 @@ jobs:
         if: github.event_name == 'pull_request'
         run: python3 lint/no_new_js.py "origin/${{ github.base_ref }}" HEAD
 
+      - name: No new code comments
+        uses: CasHil/cashil.dev/.github/actions/no-new-comments@f1614b460f72eb8b3cef95b6b3c5ab41de133c58 # main
+
       # Actions by commit, tools by version. A line that should follow the newest
       # release says "# latest on purpose: <reason>".
       - name: Everything installed has a fixed version
