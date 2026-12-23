@@ -1,5 +1,7 @@
 # Lesplan R1.2: Van verschijnsel naar regels
 
+Een kop thee wordt om de vijf minuten gemeten. Hoe warm is hij na een half uur? Steeds vijf graden eraf klopt net niet, want de thee koelt steeds langzamer af. De leerlingen zoeken in de tabel wat er wel gelijk blijft, en vinden een regel. Daarmee kunnen ze elk kopje voorspellen. Na deze les weten ze hoe je van metingen naar een model komt en rekenen ze dat na in Python.
+
 | | |
 | --- | --- |
 | **Code** | R1.2 |

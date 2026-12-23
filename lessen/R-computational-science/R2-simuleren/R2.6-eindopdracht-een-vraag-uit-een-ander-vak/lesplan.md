@@ -1,5 +1,7 @@
 # Lesplan R2.6: Eindopdracht: een vraag uit een ander vak
 
+"Wat gebeurt er met de konijnen als het eiland kleiner wordt?" Mooie vraag, maar een model kan er nog niets mee. Wat meet je, en waarmee vergelijk je? De klas maakt hem stap voor stap scherper. Daarna doen de leerlingen hetzelfde met hun eigen vraag uit een ander vak. Ze voeren een eerlijke proef uit met hun model en geven een antwoord, met de getallen en de voorwaarden erbij.
+
 | | |
 | --- | --- |
 | **Code** | R2.6 |

@@ -1,5 +1,7 @@
 # Lesplan R2.4: Proeven doen met een simulatie
 
+Sam en Noor doen dezelfde proef met hetzelfde programma. Sam vindt 27,6 zieken, Noor 1,2. Wie heeft een fout gemaakt? Niemand: ze herhaalden het gewoon te weinig. De klas ziet de uitkomsten naar elkaar toe kruipen als je vaker draait. De leerlingen zetten daarna een eerlijke proef op over vaccineren, veranderen één ding tegelijk en schrijven op wat je wel en niet mag concluderen.
+
 | | |
 | --- | --- |
 | **Code** | R2.4 |

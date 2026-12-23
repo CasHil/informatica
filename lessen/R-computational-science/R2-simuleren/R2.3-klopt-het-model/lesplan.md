@@ -1,5 +1,7 @@
 # Lesplan R2.3: Klopt het model? Vergelijken met metingen
 
+Twee modellen van dezelfde kop thee, en metingen die er een beetje tussendoor lopen. Welk model past beter? Op het oog is de klas verdeeld. De leerlingen zoeken een manier om dat in één getal te vangen, en ontdekken dat gewoon optellen niet werkt, omdat plus en min elkaar opheffen. Daarna stellen ze zelf een model bij en testen ze het op metingen die het nog niet kende.
+
 | | |
 | --- | --- |
 | **Code** | R2.3 |

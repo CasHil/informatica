@@ -1,5 +1,7 @@
 # Lesplan R1.4: Toeval in een model
 
+Sam fietst langs vijf stoplichten. Hoe lang staat hij stil? Iedereen gooit met een dobbelsteen en krijgt een andere rit. Niemand kan de volgende voorspellen. Maar zet je duizend ritten naast elkaar, dan verschijnt er een vaste vorm. De leerlingen leren een kans in Python op te schrijven, snappen waarom je een model met toeval vaak herhaalt en zorgen dat een ander precies dezelfde uitkomst krijgt.
+
 | | |
 | --- | --- |
 | **Code** | R1.4 |

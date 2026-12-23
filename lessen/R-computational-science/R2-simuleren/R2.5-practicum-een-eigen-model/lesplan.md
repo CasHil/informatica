@@ -1,5 +1,7 @@
 # Lesplan R2.5: Practicum: een eigen model
 
+Drie programma's berekenen hoe hard een parachutist valt voordat zijn scherm opengaat. De uitkomsten: 294, 55 en 3 meter per seconde. Welke kan kloppen? De klas gebruikt gezond verstand, en precies dat moeten de leerlingen nu ook bij hun eigen werk doen. Ze kiezen een verschijnsel, schrijven hun model eerst op een kaart en bouwen het in kleine stappen, met een berekening op papier ernaast.
+
 | | |
 | --- | --- |
 | **Code** | R2.5 |
