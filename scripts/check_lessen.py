@@ -11,12 +11,15 @@ A lesson is a folder that contains slides.md. For each lesson it checks:
   2. lesplan.md has the fixed headings from lesmodel.md, in order, and a header table
      with Code, Eindtermen, Niveau, Duur and Gemaakt door;
   3. the lesson code is listed in curriculum.md, and every eindterm named in the
-     lesplan header (A1, B1, G2, ...) appears in curriculum.md;
+     lesplan header (A1, B1, G2, ...) is in eindtermen.json, which has SLO's own text;
   4. slides.md points at the theme and addon with paths that exist, every slide has
      speaker notes, and a slide that uses <Keuze> sets `clicks:`;
   5. relative Markdown links in the lesson's .md files point at existing files;
   6. verkennen.json (optional; the /vis/ pages of the site) is a list of entries with a
-     component that exists, a unique slug, a titel, an intro and opdrachten.
+     component that exists, a unique slug, a titel, an intro and opdrachten;
+  7. lesplan.md opens with an introduction, and each domain folder has a domein.md with an
+     introduction, "Voor je begint" and a text per unit. scripts/intro-basis.json lists the
+     ones still to be written: it only gets shorter, and a new lesson never goes on it.
 """
 
 import json
@@ -44,6 +47,7 @@ HEADINGS = [
 HEADER_ROWS = ["Code", "Eindtermen", "Niveau", "Duur", "Gemaakt door"]
 CODE_RE = re.compile(r"^([A-Z]{1,2}\d?\.\d+)-[a-z0-9-]+$")
 LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
+EINDTERMEN = json.loads((ROOT / "eindtermen.json").read_text(encoding="utf-8"))["eindtermen"]
 EINDTERM_RE = re.compile(r"\b([A-R]\d{1,2})\b")
 
 
@@ -130,8 +134,8 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
         if (header_value(text, "Code") or code) != code:
             bad("lesplan.md: de code in de koptabel is anders dan de mapnaam")
         for term in EINDTERM_RE.findall(header_value(text, "Eindtermen") or ""):
-            if not re.search(rf"\*\*{term}\b", curriculum):
-                bad(f"lesplan.md noemt eindterm {term}, die staat niet in curriculum.md")
+            if term not in EINDTERMEN:
+                bad(f"lesplan.md noemt eindterm {term}, die staat niet in eindtermen.json")
 
     slides = folder / "slides.md"
     if slides.is_file():
@@ -341,6 +345,66 @@ def check_verkennen(folder: Path, bad):
                 bad(f"verkennen.json: item {i}: instelling '{k}' is geen propnaam")
 
 
+INTRO_WOORDEN = (30, 90)
+INTRO_BASIS = ROOT / "scripts" / "intro-basis.json"
+
+
+def intro_fout(intro: str):
+    """What is wrong with an introduction, or None."""
+    woorden = len(intro.split())
+    laag, hoog = INTRO_WOORDEN
+    if not laag <= woorden <= hoog:
+        return f"de inleiding heeft {woorden} woorden, dat moeten er {laag} tot {hoog} zijn"
+    if re.search(r"^\s*([-*|#]|\d+\.)", intro, re.M):
+        return "de inleiding is lopende tekst, zonder lijst, tabel of kop"
+    if m := INTERN_RE.search(re.sub(r"\]\([^)]*\)", "]", intro)):
+        return f"interne verwijzing '{m.group(0)}' in de inleiding"
+    return None
+
+
+def lesplan_intro(tekst: str) -> str:
+    m = re.search(r"\A# [^\n]*\n(.*?)(?=^\||^## )", tekst, re.S | re.M)
+    return m.group(1).strip() if m else ""
+
+
+def domein_fouten(map_: Path) -> list:
+    pad = map_ / "domein.md"
+    if not pad.is_file():
+        return ["domein.md ontbreekt"]
+    voor, *delen = re.split(r"^## ", pad.read_text(encoding="utf-8"), flags=re.M)
+    koppen = {d.split("\n")[0].strip() for d in delen if d.partition("\n")[2].strip()}
+    nodig = {"Voor je begint"} | {u.name.split("-")[0] for u in map_.iterdir() if u.is_dir()}
+    fouten = [f"domein.md mist '## {k}' met tekst" for k in sorted(nodig - koppen)]
+    fout = intro_fout(re.sub(r"\A# [^\n]*\n", "", voor).strip())
+    return fouten + ([f"domein.md: {fout}"] if fout else [])
+
+
+def check_intros(lessons: list, basis: dict, domeinen: list) -> list:
+    """Every lesson and domain has its own introduction, except the ones still on the list."""
+    problems, begin = [], {}
+
+    def meld(soort, naam, waar, fouten):
+        if naam not in basis[soort]:
+            problems.extend(f"{waar}: {f}" for f in fouten)
+        elif not fouten:
+            problems.append(f"{waar}: heeft een inleiding, haal '{naam}' uit scripts/intro-basis.json")
+
+    for folder in lessons:
+        pad = folder / "lesplan.md"
+        intro = lesplan_intro(pad.read_text(encoding="utf-8")) if pad.is_file() else ""
+        fout = intro_fout(intro)
+        meld("lessen", folder.name.split("-")[0], folder.name, [f"lesplan.md: {fout} (tussen de titel en de tabel)"] if fout else [])
+        eerste = " ".join(intro.lower().split()[:4])
+        if intro and eerste in begin:
+            problems.append(f"{folder.name}: de inleiding begint net als die van {begin[eerste]} ('{eerste} …')")
+        begin.setdefault(eerste, folder.name)
+    for map_ in domeinen:
+        meld("domeinen", map_.name, map_.name, domein_fouten(map_))
+    bekend = {f.name.split("-")[0] for f in lessons} | {d.name for d in domeinen}
+    problems += [f"scripts/intro-basis.json: '{n}' bestaat niet" for n in basis["lessen"] + basis["domeinen"] if n not in bekend]
+    return problems
+
+
 def main():
     curriculum_path = ROOT / "curriculum.md"
     curriculum = curriculum_path.read_text(encoding="utf-8")
@@ -348,8 +412,10 @@ def main():
     lessons = sorted(p.parent for p in LESSEN.rglob("slides.md") if "node_modules" not in p.parts)
     for folder in lessons:
         check_lesson(folder, curriculum, problems)
+    domeinen = sorted(d for d in LESSEN.iterdir() if d.is_dir())
+    problems += check_intros(lessons, json.loads(INTRO_BASIS.read_text(encoding="utf-8")), domeinen)
     # Links in the project's own docs.
-    for md in [curriculum_path, ROOT / "lesmodel.md", ROOT / "zo-werken-de-lessen.md", ROOT / "README.md"]:
+    for md in [*LESSEN.glob("*/domein.md"), curriculum_path, ROOT / "lesmodel.md", ROOT / "zo-werken-de-lessen.md", ROOT / "README.md"]:
         if not md.is_file():
             continue
         for lineno, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):

@@ -102,6 +102,8 @@ main { padding-bottom: 48px; }
 .paneel .pad { margin: 0 0 12px; font-size: 16px; color: var(--muted); }
 .paneel .pad a { display: inline-block; padding: 3px 0; color: var(--muted); }
 .paneel .feiten { margin: 12px 0 0; font-size: 16px; color: var(--muted); }
+.paneel .lead p { margin: 0; }
+.paneel .lead p + p { margin-top: 12px; }
 .code { font-variant-numeric: tabular-nums; }
 .paneel h1 .code { color: var(--muted); margin-right: 0.2em; }
 /* De opening van de home: links de belofte, de zin over wat er is en het zoekveld; rechts
@@ -300,6 +302,26 @@ main { padding-bottom: 48px; }
 .feitenkaart dt { font-size: 14px; font-weight: 700; color: var(--muted); }
 .feitenkaart dd { margin: 2px 0 0; font-size: 17px; line-height: 1.45; color: var(--body); }
 @media (min-width: 720px) { .feitenkaart { grid-template-columns: 1fr 1fr; } .feitenkaart div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+@media (min-width: 720px) { .feitenkaart .breed { grid-column: 1 / -1; } }
+.feitenkaart ul { margin: 4px 0 0; padding-left: 1.1em; }
+.feitenkaart .termen-les { padding: 0; list-style: none; }
+.termen-les li + li { margin-top: 8px; }
+.termen-les a { font-weight: 600; }
+.termen-les span { display: block; }
+
+/* A domain page: what to arrange first, and the eindtermen in SLO's own words. */
+.vooraf ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 20px 48px; }
+.vooraf li strong:first-child { display: block; }
+@media (min-width: 720px) { .vooraf ul { grid-template-columns: 1fr 1fr; } }
+.eindtermen { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+.eindtermen > li { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.eindtermen > li > div { max-width: 38em; }
+.eindtermen h3 { margin: 2px 0 4px; }
+.eindtermen p { margin: 0 0 4px; }
+.eindtermen ul { margin: 0 0 4px; padding-left: 1.2em; list-style: disc; }
+.unit-intro { max-width: 38em; margin-bottom: 20px; }
+.unit-intro p { margin: 0; }
 
 .lesplan-tekst { counter-reset: deel; }
 .lp-deel { counter-increment: deel; margin-top: 56px; scroll-margin-top: 24px; }

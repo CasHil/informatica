@@ -1,5 +1,7 @@
 # Lesplan B1.3: Binair zoeken
 
+Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken.
+
 | | |
 | --- | --- |
 | **Code** | B1.3 |

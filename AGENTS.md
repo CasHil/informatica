@@ -21,6 +21,10 @@ A complete, ready-to-teach Dutch computer science (informatica) curriculum for h
 | --- | --- |
 | `curriculum.md`, `lesmodel.md` | Map and lesson model |
 | `lessen/<domein>/<unit>/<code>-<naam>/` | One lesson: `slides.md`, `lesplan.md`, `werkblad.md`, `antwoorden.md`, `verkennen.json` (its visualisation pages, see Public site), optional `components/` |
+| `lessen/<domein>/domein.md` | The opening of a domain page: introduction, "Voor je begint" (what a teacher arranges first) and a text per unit |
+| `eindtermen.json` | Every eindterm in SLO's own words with the SLO page it comes from. Never paraphrase here; what a lesson does with an eindterm goes in its lesson plan header, between brackets |
+| `scripts/eindtermen.ts` | Turns the lesson plan header into lists: eindtermen with a link to SLO, prior knowledge with a link to each lesson |
+| `scripts/intro-basis.json` | Lessons and domains whose introduction still has to be written. `check_lessen.py` fails when a lesson that isn't listed has none; the list only gets shorter |
 | `addon/` | Slidev addon shared by all decks: `<Keuze>` (mini-whiteboard multiple choice), `<Timer>`, `<CodeSpoor>` (run a program step by step: current line, memory boxes, output), `<GeheugenSpoor>` (the same for programs with functions: a bookmark on the calling line and a temporary frame of boxes per call), `<Voorspel>` (predict-then-reveal rows), `<LijstSpoor>` (code next to a list or text as a row of indexed boxes), `<ObjectSpoor>` (code next to objects with their attributes), `<Route>` (the milestones of a multi-lesson practicum), `<Vangnet>` (code next to tests that turn green or red), lesson CSS. Usage is in each file's header comment |
 | `scripts/les.mjs` | Run, build or export one lesson with the single shared Slidev install |
 | `scripts/kiek.mjs` | Screenshot every slide of a lesson and report browser errors, Vue warnings and overflow |
@@ -84,7 +88,7 @@ The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev
 
 ## Rules
 
-- Facts that change (eindtermen, exam rules, laws such as the AVG) come from official sources (examenblad.nl, slo.nl, rijksoverheid.nl), with source and date in `curriculum.md` or the lesson plan.
+- Facts that change (eindtermen, exam rules, laws such as the AVG) come from official sources (examenblad.nl, slo.nl, rijksoverheid.nl), with source and date in `eindtermen.json`, `curriculum.md` or the lesson plan.
 - No real student names or data in examples.
 - Python: the course assumes Python 3.11 or newer; error messages on slides and in answers are the 3.11+ wording. A lesson that shows an error message says in its lesson plan (Materiaal) what differs on older versions.
 - CI: `checks.yml` (lessons, lint ratchet, tests, secrets) on every PR, `mutation.yml` (mutation testing) once a week, and `proof.yml` builds the site for the PR proof. The repo is public, so minutes are free.
