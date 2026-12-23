@@ -1,5 +1,7 @@
 # Lesplan M1.2: Sensoren, van de wereld naar een getal
 
+Een lichtsensor geeft de hele dag getallen. Onder welk getal moet de nachtlamp aan? Iedereen schrijft iets anders op, en dan zie je wat elke keuze doet. Kies je te hoog, dan gaat de lamp midden op de dag aan door één wolk. Een getal beslist dus niets, dat doe jij. De leerlingen kiezen een drempel, zetten hem in een programma en rekenen een ruwe meting om naar procenten.
+
 | | |
 | --- | --- |
 | **Code** | M1.2 |

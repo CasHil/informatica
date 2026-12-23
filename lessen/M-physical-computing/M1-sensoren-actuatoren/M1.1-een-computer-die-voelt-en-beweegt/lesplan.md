@@ -1,5 +1,7 @@
 # Lesplan M1.1: Een computer die voelt en beweegt
 
+Een schuifdeur gaat open als jij eraan komt. Wat merkt die deur, en wat doet hij? De leerlingen stellen die twee vragen ook bij een rookmelder en een thermostaat, en vinden overal hetzelfde: merken, beslissen, doen, en opnieuw. Daarna krijgen ze een kleine computer die dat ook kan. Aan het eind schrijven ze een programma dat een knop leest en de lampjes laat reageren.
+
 | | |
 | --- | --- |
 | **Code** | M1.1 |

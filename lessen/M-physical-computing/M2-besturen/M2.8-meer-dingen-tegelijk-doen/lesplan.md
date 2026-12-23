@@ -1,5 +1,7 @@
 # Lesplan M2.8: Meer dingen tegelijk doen
 
+Eén leerling is de processor en voert een kaart uit, met zijn ogen dicht zodra er slapen staat. De klas steekt af en toe een hand op. Hoeveel handen heeft hij gezien? Veel te weinig. Je vwo-leerlingen zoeken uit hoe je een lamp laat knipperen zonder een knop te missen. Ze geven elke taak een eigen klok en knippen een lange taak in stukjes.
+
 | | |
 | --- | --- |
 | **Code** | M2.8 |

@@ -1,5 +1,7 @@
 # Lesplan M2.4: Practicum, het proces modelleren en de opstelling bouwen
 
+"De kamer moet lekker warm zijn." Twee thermostaten doen hun best, en de klas wordt het niet eens over welke beter is. Met zo'n wens kun je ook niets testen. De leerlingen leren er een eis van te maken met een getal, een grens en een moment. Dan begint hun eigen project: ze kiezen een proces, tekenen hoe de besturing moet werken en meten hun sensor na.
+
 | | |
 | --- | --- |
 | **Code** | M2.4 |

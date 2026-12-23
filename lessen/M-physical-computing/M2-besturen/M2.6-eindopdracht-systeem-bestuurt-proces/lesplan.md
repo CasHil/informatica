@@ -1,5 +1,7 @@
 # Lesplan M2.6: Eindopdracht, een systeem dat een proces bestuurt
 
+Dezelfde slagboom werkt op dag één perfect en laat op dag twee een auto te lang wachten. Is hij dan goed? De klas ontdekt waarom één geslaagde dag niets bewijst. In deze les laten de tweetallen hun eigen besturing los op andere dagen, met een storing erbij. Ze verbeteren één ding, laten hun systeem zien aan de klas en schrijven eerlijk op wat er nog niet lukt.
+
 | | |
 | --- | --- |
 | **Code** | M2.6 |

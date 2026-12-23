@@ -1,5 +1,7 @@
 # Lesplan M2.5: Practicum, de besturing programmeren en testen
 
+Het is 20,2 graden. Moet de verwarming nu aan of uit? Dat hangt ervan af wat hij net deed. Een programma dat alleen naar de meting kijkt, kan dat niet weten. De leerlingen bouwen daarom het geheugen in dat ze in hun diagram al getekend hebben. Daarna testen ze hun besturing met een gewoon geval, een grensgeval en iets wat niet kan, en zoeken ze één voor één de fouten eruit.
+
 | | |
 | --- | --- |
 | **Code** | M2.5 |

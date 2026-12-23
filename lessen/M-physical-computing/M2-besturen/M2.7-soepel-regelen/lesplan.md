@@ -1,5 +1,7 @@
 # Lesplan M2.7: Soepel regelen
 
+De klas is de verwarming. Elke drie minuten kiezen jullie samen hoe hard hij brandt, en in de eerste ronde schiet de temperatuur er flink overheen. In de tweede ronde gaat het beter. Welke regel gebruikten jullie? Vol aan als het koud is, zachter als je in de buurt komt. Je vwo-leerlingen maken daar een formule van en ontdekken waarom de kamer dan toch net geen 20 graden wordt.
+
 | | |
 | --- | --- |
 | **Code** | M2.7 |

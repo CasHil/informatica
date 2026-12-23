@@ -1,5 +1,7 @@
 # Lesplan M1.4: Meten is niet weten: ruis en ijken
 
+De sensor ligt stil en de temperatuur verandert niet. Toch geeft elke meting een ander getal. Kapot? Nee, zo zijn sensoren. De klas ziet de metingen binnenkomen en bedenkt zelf wat je beste schatting is. Daarna berekenen de leerlingen hoeveel de metingen schommelen, wat middelen oplevert en wat het kost. Ook maken ze van kale getallen echte graden.
+
 | | |
 | --- | --- |
 | **Code** | M1.4 |

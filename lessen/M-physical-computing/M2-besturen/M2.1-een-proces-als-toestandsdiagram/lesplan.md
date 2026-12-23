@@ -1,5 +1,7 @@
 # Lesplan M2.1: Een proces als toestandsdiagram
 
+Je drukt op de knop bij een voetgangerslicht. De ene keer springt het licht op oranje, de andere keer gebeurt er niets, terwijl de lichten er precies hetzelfde uitzien. Het systeem onthoudt dus iets wat jij niet ziet. De leerlingen tekenen alle toestanden met pijlen ertussen en voorspellen waar je uitkomt. Daarna zetten ze hun tekening stap voor stap om in een programma.
+
 | | |
 | --- | --- |
 | **Code** | M2.1 |
