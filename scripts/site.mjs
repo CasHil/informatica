@@ -23,11 +23,14 @@ import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
 import { THEMA } from './paden.mjs'
 import { KOP, PORTFOLIO } from './kop.mjs'
+import { eindtermenLijst, eindtermenVanLes, introVanLesplan, leesDomein, linkLessen, voorkennisLijst } from './eindtermen.ts'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
 const MarkdownIt = require('markdown-it')
 const config = JSON.parse(readFileSync(join(root, 'site.json'), 'utf8'))
+// The eindtermen in SLO's own words, each with the page they come from.
+const slo = JSON.parse(readFileSync(join(root, 'eindtermen.json'), 'utf8'))
 const uit = join(root, 'dist', 'site')
 const cachePad = join(root, 'dist', 'site-cache.json')
 const theme = THEMA
@@ -111,6 +114,9 @@ function leesCurriculum() {
     d.letter = d.rijen[0]?.code.match(/^[A-Z]+/)[0] ?? '?'
     d.slug = d.letter.toLowerCase()
     d.intro = d.intro.join('\n').trim()
+    // lessen/<domein>/domein.md: the written introduction, what to arrange first, a line per unit.
+    d.bestand = d.rijen.length ? join(perCode.get(d.rijen[0].code).map, '..', '..', 'domein.md') : ''
+    d.start = existsSync(d.bestand) ? leesDomein(readFileSync(d.bestand, 'utf8')) : null
   }
   return domeinen.filter((d) => d.rijen.length)
 }
@@ -321,7 +327,12 @@ function feitenKaart(html) {
   return html.replace(/<div class="tabel"[^>]*><table>\s*<thead>\s*<tr>\s*<th><\/th>\s*<th><\/th>\s*<\/tr>\s*<\/thead>([\s\S]*?)<\/table><\/div>/, (_, body) => {
     const weg = new Set(['Code', 'Gemaakt door', 'Domein', 'Duur'])
     const items = rijen(body).filter(([k]) => k && !weg.has(zonderTags(k)))
-      .map(([k, v]) => `<div><dt>${zonderTags(k)}</dt><dd>${v}</dd></div>`).join('')
+      .map(([k, v]) => {
+        const naam = zonderTags(k)
+        if (naam === 'Eindtermen') return `<div class="breed"><dt>Eindtermen bij SLO</dt><dd>${eindtermenLijst(v, slo.eindtermen)}</dd></div>`
+        const waarde = linkLessen(naam === 'Voorkennis' ? voorkennisLijst(v) : v, (c) => info.has(c))
+        return `<div${naam === 'Voorkennis' || naam === 'Niveau' ? ' class="breed"' : ''}><dt>${naam}</dt><dd>${waarde}</dd></div>`
+      }).join('')
     return `<dl class="feitenkaart">${items}</dl>`
   })
 }
@@ -343,6 +354,9 @@ const chipsMoment = (html) => html.replace(/<p><strong>(Slides? [^<,]+?)(?:, (\d
 function secties(html, klasse) {
   const delen = html.split(/(?=<h2>)/)
   const voor = delen[0].startsWith('<h2>') ? '' : delen.shift()
+  // A teacher gathers the material before the lesson, so it comes right after the goals.
+  const materiaal = delen.findIndex((d) => d.startsWith('<h2>Materiaal</h2>'))
+  if (materiaal > 1) delen.splice(1, 0, ...delen.splice(materiaal, 1))
   const gebruikt = new Set()
   const lijst = []
   const body = delen.map((d) => {
@@ -388,13 +402,16 @@ function lesPaginas(les) {
   const heeftWerkblad = delen.some(([s]) => s === 'werkblad')
   const vis = visPerLes.get(code) ?? []
   if (heeftWerkblad) pdfs.push(code)
+  // The introduction of the lesson plan opens the page, above the tabs.
+  const intro = introVanLesplan(readFileSync(join(map, 'lesplan.md'), 'utf8'))
+  const lead = intro ? `<div class="lead">${render(intro, join(map, 'lesplan.md'), code)}</div>\n` : ''
 
   const titelVan = (label) => `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`
   // Every page of a lesson holds all its parts; the tab bar switches between them in place, so
   // the pill can slide as on cashil.dev. Without JavaScript the tabs are plain links.
   const opmaak = { lesplan: lesplanHtml, werkblad: werkbladHtml }
   const delenHtml = delen.map(([sleutel, , bestand]) => {
-    const tekst = readFileSync(join(map, bestand), 'utf8')
+    const tekst = readFileSync(join(map, bestand), 'utf8').replace(intro, '')
     const n = telNakijken(tekst, code)
     const melding = n && config.nakijken === 'markeer'
       ? `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>` : ''
@@ -417,7 +434,7 @@ ${bestanden}`]
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
 <p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
-<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+${lead}<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
 ${vis.length ? `<div class="zelf"><p>Zelf proberen</p><ul>${vis.map((v) => `<li><a href="${visPad(v)}">${esc(v.titel)}</a></li>`).join('')}</ul></div>` : ''}
 </section>
 <nav class="tabs" aria-label="Onderdelen van de les" style="--count:${delen.length};--at:${hier}"><div class="tabs-rij">${tabs}</div><div class="pil" aria-hidden="true"><div class="pil-labels">${labels}</div></div></nav>
@@ -474,6 +491,25 @@ const ZOEK_LES = `(() => {
   vorm.addEventListener('submit', (e) => { e.preventDefault(); if (eerste) location.href = '/les/' + eerste.c + '/' })
   if (veld.value) zoek()
 })()`
+
+// The eindtermen of a domain. The lesson codes UX belong to domain P of the examenprogramma, the
+// eindproject (P) to domain A, and the start lessons name their own.
+function eindtermenVanDomein(d) {
+  if (d.slug === 's') return [...new Set(d.rijen.flatMap((r) => eindtermenVanLes(readFileSync(join(perCode.get(r.code).map, 'lesplan.md'), 'utf8').match(/^\| \*\*Eindtermen\*\* \| (.*) \|$/m)[1]).map((e) => e.code)))]
+  const letter = { UX: 'P', P: 'A' }[d.letter] ?? d.letter
+  return Object.keys(slo.eindtermen).filter((c) => c[0] === letter)
+}
+
+function domeinStart(d) {
+  const vooraf = d.start?.delen.get('Voor je begint')
+  const termen = eindtermenVanDomein(d).map((c) => {
+    const t = slo.eindtermen[c]
+    return `<li><span class="letter">${c}</span><div><h3>${esc(t.naam)}</h3>${md.render(t.tekst, { stapel: [] })}<p><a href="${t.url}" rel="noopener">${c} bij SLO</a></p></div></li>`
+  }).join('')
+  return `${vooraf ? `<section class="blok vooraf"><h2>Voor je begint</h2>${linkLessen(render(vooraf, d.bestand), (c) => info.has(c))}</section>\n` : ''}<section class="blok"><h2>Eindtermen</h2>
+<p class="onder">Letterlijk uit de <a href="${slo.bron}" rel="noopener">handreiking schoolexamen van SLO</a>, geraadpleegd op ${esc(slo.geraadpleegd)}.</p>
+<ul class="eindtermen">${termen}</ul></section>`
+}
 
 function voorpagina() {
   // Casper wants the domains alphabetical by letter (8 December 2026), not in teaching order,
@@ -545,14 +581,16 @@ function voorpagina() {
       if (!units.length || units.at(-1).code !== u.code) units.push({ ...u, rijen: [] })
       units.at(-1).rijen.push(r)
     }
-    const intro = d.intro ? `<div class="tekst intro">${render(d.intro, join(root, 'curriculum.md'))}</div>` : ''
+    const intro = d.intro && !d.start ? `<div class="tekst intro">${render(d.intro, join(root, 'curriculum.md'))}</div>` : ''
     const inhoud = `<section class="paneel">
 <p class="pad"><a href="/">Alle domeinen</a></p>
 <h1><span class="code">${esc(d.letter)}</span> ${esc(d.naam)}</h1>
 <p class="feiten">${d.groep === 'kern' ? 'Kernprogramma' : `Keuzethema, groep ${d.groep.slice(-1)}`}, ${aantallen(d.rijen)}</p>
+${d.start ? `<div class="lead">${render(d.start.intro, d.bestand)}</div>` : ''}
 </section>
 ${intro}
-${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2><ul class="lijst">${u.rijen.map(lesRij).join('')}</ul></section>`).join('\n')}`
+${domeinStart(d)}
+${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>${d.start?.delen.has(u.code) ? `<div class="unit-intro">${render(d.start.delen.get(u.code), d.bestand)}</div>` : ''}<ul class="lijst">${u.rijen.map(lesRij).join('')}</ul></section>`).join('\n')}`
     schrijf(`/domein/${d.slug}/`, pagina({ titel: `${d.letter} ${d.naam} | ${config.titel}`, beschrijving: `Lessen informatica, domein ${d.letter} ${d.naam}: ${aantallen(d.rijen)}.`, klasse: 'domein', inhoud }))
   }
 

@@ -7,7 +7,7 @@ Een les waarvan de titel een link is, is gebouwd. Lessen zonder link moeten nog 
 ## Bronnen
 
 - Examenprogramma informatica havo/vwo, examenblad.nl (examenjaar 2026), geraadpleegd op 6 december 2026: <https://www.examenblad.nl/2026/vwo/vakken/exacte-vakken/informatica-vwo>
-- SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd op 6 december 2026: <https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>
+- SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd op 6 december 2026: <https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>. De letterlijke tekst van elke eindterm staat met de link naar SLO in [eindtermen.json](eindtermen.json), geraadpleegd op 23 december 2026.
 - Voorbeeldmodules voor de keuzethema's: <https://ieni.github.io/inf2019/>
 
 De cursus volgt sinds 12 december 2026 de handreiking als bron van waarheid. Verwijderde onderwerpen: stapel en wachtrij, grafen, hashtabel, tekencodering (ASCII/Unicode) en foutdetectie (pariteit).
@@ -60,7 +60,7 @@ Programmeren staat vooraan omdat B, C5 en de meeste keuzethema's erop bouwen.
 
 ### D: Programmeren (havo 31 lessen, vwo 34)
 
-Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperatieve taal, met abstractie, zo gestructureerd dat anderen ze kunnen begrijpen en beoordelen) en **D2 Inspecteren en aanpassen** (structuur en werking van gegeven componenten uitleggen en ze aanpassen na evaluatie of veranderde eisen). Taal: Python.
+Taal: Python.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
@@ -101,8 +101,6 @@ Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperati
 
 ### B: Grondslagen (havo 21 lessen, vwo 24)
 
-Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritme, standaardalgoritmen herkennen en gebruiken, correctheid en efficiëntie onderzoeken), **B2 Datastructuren** (abstracte datastructuren vergelijken op elegantie en efficiëntie), **B3 Automaten** (eindige automaten gebruiken om algoritmen te karakteriseren), **B4 Grammatica's** (grammatica's gebruiken om talen te beschrijven).
-
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | B1.1 | [Wat is een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.1-wat-is-een-algoritme/lesplan.md) | B1 | hv |
@@ -132,8 +130,6 @@ Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritm
 
 ### C: Informatie (16 lessen)
 
-Eindtermen: **C1 Doelstellingen** (doelen van informatie- en gegevensverwerking onderscheiden), **C2 Identificeren** (informatie en gegevens herkennen in contexten), **C3 Representeren** (gegevens representeren in een geschikte datastructuur en representaties vergelijken), **C4 Standaardrepresentaties** (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren), **C5 Gestructureerde data** (een informatiebehoefte vertalen in een zoekopdracht).
-
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | C1.1 | [Gegevens, informatie en waarvoor je ze verwerkt](lessen/C-informatie/C1-doelstellingen/C1.1-gegevens-informatie-en-doelen/lesplan.md) | C1 | hv |
@@ -155,8 +151,6 @@ Eindtermen: **C1 Doelstellingen** (doelen van informatie- en gegevensverwerking 
 
 ### E: Architectuur (12 lessen)
 
-Eindtermen: **E1 Decompositie** (structuur en werking van digitale artefacten uitleggen met de lagen fysiek, logisch en toepassing, hun componenten en de interactie daartussen) en **E2 Security** (enkele bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen).
-
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | E1.1 | [Een computer in lagen](lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen/lesplan.md) | E1 | hv |
@@ -174,8 +168,6 @@ Eindtermen: **E1 Decompositie** (structuur en werking van digitale artefacten ui
 
 ### F: Interactie (10 lessen)
 
-Eindtermen: **F1 Usability** (gebruikersinterfaces evalueren met heuristieken en vuistregels van goed ontwerp toepassen), **F2 Maatschappelijke aspecten** (de invloed op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen), **F3 Privacy** (redeneren over de gevolgen voor persoonlijke vrijheid), **F4 Security** (bedreigingen en socio-technische maatregelen benoemen en relateren aan sociale en menselijke factoren).
-
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | F1.1 | [Goed en slecht ontwerp herkennen](lessen/F-interactie/F1-usability/F1.1-goed-en-slecht-ontwerp/lesplan.md) | F1 | hv |
@@ -191,7 +183,7 @@ Eindtermen: **F1 Usability** (gebruikersinterfaces evalueren met heuristieken en
 
 ### P: Eindproject kern (12 lessen)
 
-Hier komen de vaardigheden van domein A samen: **A1** ontwerpen en ontwikkelen, **A2** informatica als perspectief, **A3** samenwerken en interdisciplinariteit, **A4** ethisch handelen, **A5** informatica-instrumentarium, **A6** werken in contexten.
+Hier komen de vaardigheden van domein A samen, in een product voor een echte gebruiker.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
@@ -216,8 +208,6 @@ Elk thema heeft 10 lessen voor havo en vwo en 2 verdiepende lessen voor vwo (les
 
 #### G: Algoritmiek, berekenbaarheid en logica
 
-Eindtermen: **G1 Complexiteit van algoritmen** (havo: complexiteit van gegeven algoritmen vergelijken en klassieke moeilijke problemen herkennen; vwo: het verschil tussen exponentiële en polynomiale complexiteit uitleggen), **G2 Berekenbaarheid** (berekeningen op verschillende abstractieniveaus karakteriseren, klassieke onberekenbare problemen herkennen), **G3 Logica** (eigenschappen van digitale artefacten uitdrukken in logische formules).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | G1.1 | [Hoe hard groeit het werk?](lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk/lesplan.md) | hv |
@@ -234,8 +224,6 @@ Eindtermen: **G1 Complexiteit van algoritmen** (havo: complexiteit van gegeven a
 | G3.1 | [Logica: eigenschappen van een programma in formules](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | v |
 
 #### H: Databases
-
-Eindtermen: **H1 Informatiemodellering** (een informatiemodel opstellen voor een eenvoudige praktische situatie en daarmee een database definiëren), **H2 Databaseparadigma's** (naast het relationele paradigma minstens één ander paradigma beschrijven en afwegen), **H3 Linked data** (data uit verschillende bronnen met elkaar in verband brengen).
 
 | Code | Les | Niveau |
 | --- | --- | --- |
@@ -254,8 +242,6 @@ Eindtermen: **H1 Informatiemodellering** (een informatiemodel opstellen voor een
 
 #### I: Cognitive computing
 
-Eindtermen: **I1 Intelligent gedrag** (de processen beschrijven die nodig zijn voor intelligent gedrag en hoe informatica die gebruikt), **I2 Kenmerken** (de kenmerken van cognitive-computingsystemen uitleggen, het verschil met traditionele artefacten, en beoordelen of een probleem zich ervoor leent), **I3 Toepassen** (een eenvoudige toepassing realiseren).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | I1.1 | [Wat noemen we intelligent?](lessen/I-cognitive-computing/I1-intelligentie/I1.1-wat-noemen-we-intelligent/lesplan.md) | hv |
@@ -272,8 +258,6 @@ Eindtermen: **I1 Intelligent gedrag** (de processen beschrijven die nodig zijn v
 | I3.3 | [Onder de motorkap: gradiënten volgen](lessen/I-cognitive-computing/I3-toepassen/I3.3-gradienten-volgen/lesplan.md) | v |
 
 #### J: Programmeerparadigma's
-
-Eindtermen: **J1 Alternatief paradigma** (van minstens één extra paradigma de kenmerken beschrijven en er programma's in ontwikkelen en evalueren), **J2 Keuze van een paradigma** (voor een probleem een afweging maken tussen paradigma's).
 
 | Code | Les | Niveau |
 | --- | --- | --- |
@@ -292,8 +276,6 @@ Eindtermen: **J1 Alternatief paradigma** (van minstens één extra paradigma de 
 
 #### K: Computerarchitectuur
 
-Eindtermen: **K1 Booleaanse algebra** (rekenen met formules), **K2 Digitale schakelingen** (eenvoudige schakelingen op bitniveau construeren), **K3 Machinetaal** (een eenvoudig programma in machinetaal schrijven aan de hand van een instructieset), **K4 Variatie in computerarchitectuur** (variatie verklaren uit technologische ontwikkelingen en toepassingsdomeinen).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | K1.1 | [Waar of onwaar: rekenen met AND, OR en NOT](lessen/K-computerarchitectuur/K1-logica/K1.1-waar-of-onwaar/lesplan.md) | hv |
@@ -310,8 +292,6 @@ Eindtermen: **K1 Booleaanse algebra** (rekenen met formules), **K2 Digitale scha
 | K4.3 | [Sneller dan één instructie tegelijk](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
 
 #### L: Netwerken
-
-Eindtermen: **L1 Netwerkcommunicatie** (beschrijven en analyseren hoe netwerkcomponenten communiceren, schalingseffecten herkennen), **L2 Internet** (de basisprincipes van het internet uitleggen en de gevolgen voor toepassingen en gebruikers), **L3 Distributie** (vormen van samenwerking en verdeling van functies en gegevens beschrijven), **L4 Netwerksecurity** (gevaren van inbreuk analyseren en maatregelen adviseren).
 
 | Code | Les | Niveau |
 | --- | --- | --- |
@@ -330,8 +310,6 @@ Eindtermen: **L1 Netwerkcommunicatie** (beschrijven en analyseren hoe netwerkcom
 
 #### M: Physical computing
 
-Eindtermen: **M1 Sensoren en actuatoren** (herkennen en functioneel beschrijven), **M2 Ontwikkeling** (fysieke systemen en processen modelleren met het oog op realtime besturing en daarmee een systeem bouwen dat ze bewaakt en bestuurt).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | M1.1 | [Een computer die voelt en beweegt](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt/lesplan.md) | hv |
@@ -348,8 +326,6 @@ Eindtermen: **M1 Sensoren en actuatoren** (herkennen en functioneel beschrijven)
 | M2.8 | [Meer dingen tegelijk doen](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
 
 #### N: Security
-
-Eindtermen: **N1 Risicoanalyse** (risico's, bedreigingen en kwetsbaarheden analyseren, technisch en menselijk), **N2 Maatregelen** (keuzes voor technische en organisatorische maatregelen verantwoorden).
 
 | Code | Les | Niveau |
 | --- | --- | --- |
@@ -370,8 +346,6 @@ Eindtermen: **N1 Risicoanalyse** (risico's, bedreigingen en kwetsbaarheden analy
 
 #### O: Usability
 
-Eindtermen: **O1 Gebruikersinterfaces** (de werking beschrijven en verklaren met cognitieve en biologische modellen), **O2 Gebruikersonderzoek** (interfaces evalueren via gebruikersonderzoek), **O3 Ontwerp** (elementen van een interface ontwerpen).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | O1.1 | [Hoe je ogen een scherm lezen](lessen/O-usability/O1-mens-en-interface/O1.1-hoe-je-ogen-een-scherm-lezen/lesplan.md) | hv |
@@ -391,8 +365,6 @@ Eindtermen: **O1 Gebruikersinterfaces** (de werking beschrijven en verklaren met
 
 De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 
-Eindtermen: **P1 Analyse** (de relatie uitleggen tussen ontwerpkeuzes en de verwachte cognitieve, gedragsmatige en affectieve effecten), **P2 Ontwerp** (gebruikersinteractie vormgeven, ontwerpbeslissingen verantwoorden en voor een eenvoudige toepassing implementeren).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | UX1.1 | [Wat voel je bij een app?](lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app/lesplan.md) | hv |
@@ -410,8 +382,6 @@ Eindtermen: **P1 Analyse** (de relatie uitleggen tussen ontwerpkeuzes en de verw
 
 #### Q: Maatschappelijke en individuele invloed van informatica
 
-Eindtermen: **Q1 Maatschappelijke invloed** (positieve en negatieve effecten verklaren en voorspellen), **Q2 Juridische aspecten** (analyseren), **Q3 Privacy** (effecten van technische, juridische en sociale maatregelen onderzoeken), **Q4 Cultuur** (redeneren over de invloed op culturele uitingen).
-
 | Code | Les | Niveau |
 | --- | --- | --- |
 | Q1.1 | [Elke techniek heeft winnaars en verliezers](lessen/Q-maatschappij/Q1-impact/Q1.1-winnaars-en-verliezers/lesplan.md) | hv |
@@ -428,8 +398,6 @@ Eindtermen: **Q1 Maatschappelijke invloed** (positieve en negatieve effecten ver
 | Q1.5 | [Een toekomstscenario onderbouwen](lessen/Q-maatschappij/Q1-impact/Q1.5-een-toekomstscenario-onderbouwen/lesplan.md) | v |
 
 #### R: Computational science
-
-Eindtermen: **R1 Modelleren** (aspecten van een andere wetenschap modelleren in computationele termen), **R2 Simuleren** (modellen en simulaties bouwen en gebruiken om verschijnselen in die wetenschap te onderzoeken).
 
 | Code | Les | Niveau |
 | --- | --- | --- |

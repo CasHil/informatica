@@ -54,7 +54,9 @@ Het lesplan heeft altijd deze koppen, in deze volgorde:
 
 Onder `## Zelfstandig werken` staat ook wat huiswerk is en hoe lang dat ongeveer duurt, en onder `## Lesverloop in één oogopslag` wat vervalt als de les uitloopt. De controlemomenten zijn genummerd; de sprekersnotities gebruiken dezelfde nummers.
 
-Bovenaan staat een tabel met code, domein, eindtermen, niveau, duur, vorige en volgende les en voorkennis. `scripts/check_lessen.py` controleert dit.
+**Inleiding.** Tussen de titel en de tabel staat een inleiding van 30 tot 90 woorden. Ze vertelt een collega die de les niet kent waar het om draait: wat de klas meemaakt, wat ze ontdekt en wat ze daarna kan. Begin met iets uit deze les (het spel, de vraag, het voorbeeld), niet met "In deze les". Geen slidenummers, geen eindtermen en geen huishoudelijke opmerkingen: die staan verderop. De exemplaren zijn B1.3 en, voor een heel domein, `lessen/B-grondslagen/domein.md`.
+
+Daaronder staat een tabel met code, domein, eindtermen, niveau, duur, vorige en volgende les en voorkennis. `scripts/check_lessen.py` controleert dit.
 
 ### Wat onder welke kop staat
 
@@ -208,7 +210,8 @@ Een les is klaar als alle punten kloppen.
 
 **Inhoud**
 
-- [ ] De eindtermen in het lesplan bestaan in `curriculum.md` en passen bij wat de les doet.
+- [ ] De eindtermen in het lesplan bestaan in `eindtermen.json` en passen bij wat de les doet.
+- [ ] De inleiding klopt met de les en is voor deze les geschreven: met een andere titel erboven zou ze niet meer passen.
 - [ ] Alles is vakinhoudelijk juist. Code is uitgevoerd, antwoorden zijn nagerekend.
 - [ ] Het verschil tussen havo en vwo is benoemd.
 - [ ] De les sluit aan op de vorige en de volgende les in `curriculum.md`.
