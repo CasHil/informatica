@@ -1,5 +1,7 @@
 # Lesplan D1.27: Objecten laten samenwerken
 
+Vier leerlingen staan voor de klas: drie spelers en een team. Wie weet hoeveel spelers er nog leven? Het team niet, dat moet het aan elke speler vragen. Zo werken objecten in een programma ook samen. Na het rollenspel schrijven de leerlingen het team in Python. Ze voorspellen ook wat er gebeurt als twee teams dezelfde Noor in hun lijst hebben.
+
 | | |
 | --- | --- |
 | **Code** | D1.27 |

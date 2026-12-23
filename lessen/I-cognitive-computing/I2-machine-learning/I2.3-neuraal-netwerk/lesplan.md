@@ -1,5 +1,7 @@
 # Lesplan I2.3: Een neuraal netwerk van binnen
 
+Een machine met drie knoppen kan leren wanneer hij ja of nee moet zeggen. Voor EN en OF vindt de klas de goede stand vrij snel. Voor XOR zoekt iedereen zich suf, en het lukt niemand. Dat ligt niet aan de klas: één neuron kan het niet. De leerlingen ontdekken waarom, en rekenen met de hand een netwerk van drie neuronen door dat het wel kan.
+
 | | |
 | --- | --- |
 | **Code** | I2.3 |

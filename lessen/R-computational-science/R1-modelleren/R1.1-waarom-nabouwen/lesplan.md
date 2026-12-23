@@ -1,5 +1,7 @@
 # Lesplan R1.1: Waarom zou je de werkelijkheid nabouwen?
 
+Er zwemmen 150 vissen in een vijver. Elk jaar komen er jonge bij en worden er veertig gevangen. Zijn er over acht jaar nog vissen? De klas stemt, en rekent het daarna jaar voor jaar uit. Eerst gaat het langzaam, dan ineens hard. Maar klopt dat ook in een echte vijver? De leerlingen ontdekken wat ze ongemerkt hebben aangenomen, en laten Python het rekenwerk overnemen om andere plannen te proberen.
+
 | | |
 | --- | --- |
 | **Code** | R1.1 |

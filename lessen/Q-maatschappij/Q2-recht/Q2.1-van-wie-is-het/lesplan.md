@@ -1,5 +1,7 @@
 # Lesplan Q2.1: Van wie is het? Auteursrecht en licenties
 
+Een foto van internet in je werkstuk, een filmpje met bekende muziek, een getekende stripheld: mag dat zonder te vragen? De klas stemt en is het lang niet overal over eens. Met drie vragen komt er duidelijkheid. De leerlingen leren wat auteursrecht is, wat je mag met een Creative Commons-licentie en hoe je de maker netjes noemt als je zijn werk gebruikt.
+
 | | |
 | --- | --- |
 | **Code** | Q2.1 |

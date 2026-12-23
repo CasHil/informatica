@@ -1,5 +1,7 @@
 # Lesplan D1.1: Je eerste programma: opdrachten in volgorde
 
+Vijf regels Python liggen door elkaar en niemand in de klas heeft ooit geprogrammeerd. Toch lukt het om ze op volgorde te leggen en te voorspellen wat er op het scherm komt. De computer blijkt precies te doen wat er staat, van boven naar beneden. Daarna schrijven de leerlingen hun eigen eerste programma en leren ze een foutmelding lezen: op welke regel zit de fout, en wat ontbreekt er?
+
 | | |
 | --- | --- |
 | **Code** | D1.1 |

@@ -1,5 +1,7 @@
 # Lesplan F4.2: Afspraken en gewoontes als beveiliging
 
+De fotoclub deelt één account met acht leden en krijgt drie strenge regels. Hoelang houdt iedereen zich daaraan? Na een week plakt het wachtwoord op een geeltje, want de omweg is korter dan de regel. Een veilige weg moet dus ook de makkelijkste zijn. De leerlingen koppelen afspraken aan techniek en schrijven zelf vijf afspraken waar de club zich wel aan zal houden.
+
 | | |
 | --- | --- |
 | **Code** | F4.2 |

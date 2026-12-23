@@ -1,5 +1,7 @@
 # Lesplan UX1.2: Denken, doen en voelen: drie soorten effect
 
+"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur." Wat gebeurt er in je hoofd als je dat leest? De leerlingen schrijven eerlijk drie dingen op en leggen ze in groepjes. Bijna altijd komen er dezelfde drie uit: wat je denkt, wat je doet en wat je voelt. Daarna beschrijven ze hoe het ene tot het andere leidt, en kiezen ze een ontwerp dat precies het goede effect heeft.
+
 | | |
 | --- | --- |
 | **Code** | UX1.2 |

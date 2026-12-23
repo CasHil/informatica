@@ -1,5 +1,7 @@
 # Lesplan C5.1: Tabellen en hun verbanden
 
+Sam verhuist naar Bunnik en de docent van wiskunde wisselt. In één grote cijferlijst moet je daarvoor veertien regels aanpassen, en als je er één vergeet klopt de lijst niet meer. Met drie tabellen zijn het er twee. De leerlingen ontdekken hoe een nummer in de ene tabel naar een rij in de andere wijst, en zoeken zo uit wie welk cijfer haalde, en voor welk vak.
+
 | | |
 | --- | --- |
 | **Code** | C5.1 |

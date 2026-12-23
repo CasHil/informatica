@@ -1,5 +1,7 @@
 # Lesplan Q2.3: Algoritmen die over mensen beslissen
 
+Het systeem zegt: extra controle. Meer krijgt een burger niet te horen. Je vwo-leerlingen mogen wel proberen en ontdekken na een hoop aanvragen dat ook de wijk meetelt. Hoe verdedig je je tegen zo'n besluit als je die regel niet kent? De leerlingen beoordelen een brief van de gemeente, zoeken uit of er echt een mens meekeek en zetten op een rij welke stappen iemand kan nemen.
+
 | | |
 | --- | --- |
 | **Code** | Q2.3 |

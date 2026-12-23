@@ -1,5 +1,7 @@
 # Lesplan C3.2: Representaties vergelijken
 
+Drie leerlingen gaan een dictionary in en er komen er maar twee uit. Waar is de eerste Sam gebleven? Regel voor regel ziet de klas hoe de tweede Sam hem overschrijft. Daarna voorspellen de leerlingen hoeveel kaarten een computer moet bekijken om iemand te vinden in een school, een stad en een heel land. Met drie vragen kiezen ze zelf welke vorm het beste past.
+
 | | |
 | --- | --- |
 | **Code** | C3.2 |

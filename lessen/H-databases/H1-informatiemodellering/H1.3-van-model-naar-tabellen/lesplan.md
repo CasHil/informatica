@@ -1,5 +1,7 @@
 # Lesplan H1.3: Van model naar tabellen
 
+Sam speelt in één team, dat past in een kolom. Maar Yara doet mee aan drie toernooien. Zet je die samen in één cel? Maak je drie kolommen? De leerlingen proberen het en lopen vast op volle cellen en lege kolommen. Dan vinden ze de oplossing: een tabel ertussen. Na deze les zetten ze een ER-diagram stap voor stap om in tabellen.
+
 | | |
 | --- | --- |
 | **Code** | H1.3 |

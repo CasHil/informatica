@@ -1,5 +1,7 @@
 # Lesplan N2.1: Geheimschrift met één sleutel
 
+Er zijn meer manieren om het alfabet te husselen dan een computer in miljoenen jaren kan proberen. Dat moet wel veilig zijn. Toch kraakt je klas zo'n briefje in een paar minuten, door de letters te tellen. De code verandert wel de letters, maar niet hoe vaak ze voorkomen. Daarna versleutelen de leerlingen met een sleutelwoord en beoordelen ze welke geheimschriften nog een patroon verraden.
+
 | | |
 | --- | --- |
 | **Code** | N2.1 |

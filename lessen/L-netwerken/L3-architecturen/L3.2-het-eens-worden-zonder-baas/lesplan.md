@@ -1,5 +1,7 @@
 # Lesplan L3.2: Het eens worden zonder baas
 
+Er is nog één kaart voor het concert, en Sam en Noor willen hem allebei. Vijf computers houden de lijst bij en geen daarvan is de baas. Als één ja genoeg is, krijgen ze allebei de kaart. Hoeveel ja's heb je dan wel nodig? Je vwo-leerlingen vinden de meerderheid zelf uit en kunnen laten zien waarom het daarmee nooit misgaat, en wat er gebeurt als er computers uitvallen.
+
 | | |
 | --- | --- |
 | **Code** | L3.2 |

@@ -1,5 +1,7 @@
 # Lesplan E1.8: Het web: client, server en HTTP
 
+Op het bord staat wat een server terugstuurde. Wat heeft de browser gevraagd? Tweetallen schrijven dat bericht zo kort mogelijk op en leggen het naast het echte verzoek: een paar regels gewone tekst. Daarna delen de leerlingen een webadres op, lezen ze codes zoals 200 en 404 en tellen ze hoeveel verzoeken er nodig zijn voor één pagina met plaatjes.
+
 | | |
 | --- | --- |
 | **Code** | E1.8 |

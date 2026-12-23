@@ -1,5 +1,7 @@
 # Lesplan P.10: Testen met echte gebruikers
 
+"Dit snapt iedereen," zegt Daan over zijn programma. Dan gaat Ria ermee aan de slag. Ze aarzelt, krijgt een foutmelding en zegt na afloop dat het prima ging. Je moet dus kijken in plaats van vragen. Elke groep laat twee mensen hardop denkend een taak doen en zegt zelf niets. Van wat ze zien maken de leerlingen problemen met een cijfer voor de ernst, en de ergste lossen ze op.
+
 | | |
 | --- | --- |
 | **Code** | P.10 |

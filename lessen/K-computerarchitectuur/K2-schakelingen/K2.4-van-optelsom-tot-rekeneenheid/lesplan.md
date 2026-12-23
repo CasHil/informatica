@@ -1,5 +1,7 @@
 # Lesplan K2.4: Van optelsom tot rekeneenheid
 
+Je hebt alleen een opteller. Hoe trek je daarmee 3 van 5 af? Tweetallen zoeken drie minuten en komen uit bij een oud idee: tel -3 erbij op. Meer dan een paar bits omdraaien en er één bij doen is het niet. De leerlingen zetten vier optellers naast elkaar en zien hoe één schakeling twee opdrachten uitvoert. Daarmee hebben ze het hart van een processor.
+
 | | |
 | --- | --- |
 | **Code** | K2.4 |

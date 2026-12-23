@@ -1,5 +1,7 @@
 # Lesplan G1.2: Algoritmen vergelijken op groei
 
+Selection sort en merge sort krijgen allebei één seconde. Hoeveel getallen halen ze? De klas schat, rekent en steekt bij elke proef een duim op of neer. De een blijft steken bij ongeveer 44 duizend, de ander sorteert er bijna 900 keer zoveel, op dezelfde computer. Aan het eind zetten de leerlingen zes soorten groei op volgorde en berekenen ze welk algoritme wanneer wint.
+
 | | |
 | --- | --- |
 | **Code** | G1.2 |

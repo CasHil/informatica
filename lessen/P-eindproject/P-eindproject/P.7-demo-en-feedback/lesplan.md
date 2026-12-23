@@ -1,5 +1,7 @@
 # Lesplan P.7: Tussentijdse demo en feedback
 
+De maker bedient zijn programma en alles gaat goed. Dan probeert Dewi van de kantine het zelf, en ze blijft een paar keer steken op dingen die de maker nooit zag. Daarom geven je leerlingen vandaag een demo waarin ze niets aanraken en niets uitleggen: de gebruiker doet het. Ze schrijven op waar het hapert en kiezen daarna met hun groep wat ze aanpakken en wat ze bewust laten liggen.
+
 | | |
 | --- | --- |
 | **Code** | P.7 |

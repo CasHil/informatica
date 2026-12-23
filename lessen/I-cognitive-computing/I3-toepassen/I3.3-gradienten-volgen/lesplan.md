@@ -1,5 +1,7 @@
 # Lesplan I3.3: Onder de motorkap, gradiënten volgen
 
+Je staat op een berg in de mist en voelt alleen de grond onder je voeten. Hoe vind je het laagste punt? De klas roept waar je moet meten en ontdekt dat de helling zegt welke kant je op moet. Precies zo zoekt een model de kleinste fout. Je vwo-leerlingen rekenen een paar stappen met de hand uit en wijzen daarna in de Python-code aan waar hetzelfde gebeurt.
+
 | | |
 | --- | --- |
 | **Code** | I3.3 |

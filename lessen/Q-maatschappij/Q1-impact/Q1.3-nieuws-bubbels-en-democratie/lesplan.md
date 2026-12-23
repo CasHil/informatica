@@ -1,5 +1,7 @@
 # Lesplan Q1.3: Nieuws, bubbels en democratie
 
+Een nepbericht gaat rond bij 36 mensen. Drie rondes later begint de correctie. Wie heeft na acht rondes het grootste publiek? De klas ziet het bericht zich verspreiden en de waarheid erachteraan hollen. De leerlingen ontdekken twee redenen waarom die achterblijft. Daarna onderzoeken ze wat techniek doet met het maken, verspreiden en controleren van nieuws, en wie er last heeft van een maatregel.
+
 | | |
 | --- | --- |
 | **Code** | Q1.3 |

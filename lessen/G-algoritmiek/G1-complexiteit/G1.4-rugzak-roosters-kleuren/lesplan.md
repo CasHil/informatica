@@ -1,5 +1,7 @@
 # Lesplan G1.4: Meer moeilijke problemen: rugzak, roosters, kleuren
 
+Tien kilo mag erin: neem je de tent mee, of liever drie kleine dingen? Tweetallen pakken een rugzak in voor zo veel mogelijk punten. Maar hoe weet je zeker dat het niet beter kan? De leerlingen merken dat nakijken heel snel gaat en zoeken juist niet. Dezelfde moeilijkheid vinden ze terug bij het kleuren van een graaf, en daarmee bij het maken van een rooster.
+
 | | |
 | --- | --- |
 | **Code** | G1.4 |

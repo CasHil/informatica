@@ -1,5 +1,7 @@
 # Lesplan UX2.2: De reis van een gebruiker
 
+Noor heeft een lekke band en wil een afspraak maken. Hoe voelt ze zich bij elke stap? Iedereen tekent een lijn van blij naar boos, en bijna alle lijnen zakken op dezelfde plek: een formulier dat naar het framenummer vraagt. Daar moet een ontwerper dus kijken. De leerlingen maken zo'n reis voor hun eigen gebruiker, zoeken het laagste punt en bedenken wat er beter kan.
+
 | | |
 | --- | --- |
 | **Code** | UX2.2 |

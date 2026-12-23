@@ -1,5 +1,7 @@
 # Lesplan K2.2: Optellen met poorten
 
+In een computer komt er bij 1 + 1 een 0 uit, met een 1 die je moet onthouden. De leerlingen schrijven de vier kleinste sommen onder elkaar en kijken per kolom. De linker kennen ze al: dat is AND. De rechter lijkt op OR, op één rij na. Met die twee poorten bouwen ze een schakeling die kan optellen, en daarna een die ook de onthouden 1 meeneemt.
+
 | | |
 | --- | --- |
 | **Code** | K2.2 |

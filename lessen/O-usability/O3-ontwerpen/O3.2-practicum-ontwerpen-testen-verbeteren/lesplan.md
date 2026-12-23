@@ -1,5 +1,7 @@
 # Lesplan O3.2: Practicum ontwerpen, testen, verbeteren
 
+Een kleine knop in de hoek, een menu met negen links en lichtgrijze tekst: welke van de drie gaat het eerst mis? De klas voorspelt en geeft er een reden bij. Dat doen de leerlingen nu ook bij hun eigen ontwerp. Ze maken een prototype, voorspellen wat er gebeurt, laten twee mensen het proberen en verbeteren het. Jij loopt rond en tekent vier stappen af.
+
 | | |
 | --- | --- |
 | **Code** | O3.2 |

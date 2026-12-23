@@ -1,5 +1,7 @@
 # Lesplan D1.14: Door een lijst lopen
 
+Acht kaarten gaan één voor één open en weer dicht. Op je wisbordje mag maar één getal staan, en toch weet je aan het eind welke kaart de hoogste was. Precies zo loopt een programma door een lijst. De leerlingen berekenen met één lus een totaal, een aantal en het grootste getal, en ontdekken wanneer je de index nodig hebt om de lijst zelf te veranderen.
+
 | | |
 | --- | --- |
 | **Code** | D1.14 |

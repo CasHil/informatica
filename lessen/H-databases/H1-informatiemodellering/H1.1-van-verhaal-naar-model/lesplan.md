@@ -1,5 +1,7 @@
 # Lesplan H1.1: Van verhaal naar model: entiteiten en verbanden
 
+Volleybalclub Smash wil een database. Maar wat moet daar eigenlijk in? De leerlingen halen uit een kort verhaal de dingen die de club bijhoudt en trekken lijnen van leden naar teams en van teams naar trainers. Dan tellen ze: hoeveel lijnen gaan er uit elk kaartje? Zo ontdekken ze het verschil tussen één-op-veel en veel-op-veel, en kunnen ze een verband in twee gewone zinnen opschrijven.
+
 | | |
 | --- | --- |
 | **Code** | H1.1 |

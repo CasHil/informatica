@@ -1,5 +1,7 @@
 # Lesplan H3.2: Bronnen combineren met SPARQL
 
+Welke leerlingen spelen bij een club in Utrecht, en hoe heten ze? Het antwoord staat verspreid over de gegevens van de clubs en die van de school. De klas zoekt het eerst met de hand en merkt dat elke stap het vorige antwoord gebruikt. Daarna schrijven de leerlingen dezelfde zoektocht op als feiten met een gat erin. Dat is SPARQL: één vraag aan alle bronnen tegelijk.
+
 | | |
 | --- | --- |
 | **Code** | H3.2 |

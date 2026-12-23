@@ -1,5 +1,7 @@
 # Lesplan B2.3: Bomen
 
+Teken alle plekken waar binair zoeken kan kijken, en er verschijnt een boom. Dat doen tweetallen eerst zelf op kladpapier, met zeven getallen. Daarna zoeken ze in die boom en voegen ze nieuwe getallen in door bij elke knoop links of rechts te gaan. Lastig wordt het als de getallen al op volgorde binnenkomen: dan groeit de boom scheef en is het voordeel weg.
+
 | | |
 | --- | --- |
 | **Code** | B2.3 |

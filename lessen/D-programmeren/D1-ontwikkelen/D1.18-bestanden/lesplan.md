@@ -1,5 +1,7 @@
 # Lesplan D1.18: Bestanden lezen en schrijven
 
+Sam schrijft in het gastenboek, het programma stopt en Noor start het opnieuw. Staat Sam er nog in? Nee, want alles in het geheugen is weg. De klas bedenkt wat een spel moet doen om je highscore wel te onthouden. Daarna lezen en schrijven de leerlingen tekstbestanden. Ze merken al snel wat het verschil is tussen opnieuw beginnen en erachter schrijven.
+
 | | |
 | --- | --- |
 | **Code** | D1.18 |

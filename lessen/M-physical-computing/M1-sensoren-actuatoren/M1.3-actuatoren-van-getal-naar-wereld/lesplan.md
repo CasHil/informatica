@@ -1,5 +1,7 @@
 # Lesplan M1.3: Actuatoren, van een getal naar de wereld
 
+Een schakelaar kent alleen aan en uit. Hoe laat je een lamp dan half zo fel branden? De klas verzint van alles, en één idee blijkt te werken: heel snel knipperen. Vertraagd zie je het gebeuren, op volle snelheid lijkt de lamp gewoon zachter. De leerlingen rekenen uit welk getal bij welke felheid hoort en laten daarna een sensor bepalen hoe fel de lamp brandt.
+
 | | |
 | --- | --- |
 | **Code** | M1.3 |

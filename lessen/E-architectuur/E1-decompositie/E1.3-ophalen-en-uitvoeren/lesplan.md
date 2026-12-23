@@ -1,5 +1,7 @@
 # Lesplan E1.3: Ophalen en uitvoeren: de processor stap voor stap
 
+De ene leerling is het geheugen, met een blad vol genummerde cellen. De ander is de processor en mag niet meekijken. Samen voeren ze een programma uit dat zelf ook in die cellen staat. Halverwege merken ze dat de processor moet onthouden waar hij gebleven is. Daarna noemen de leerlingen de drie stappen die een processor steeds herhaalt en voorspellen ze wat een sprong doet.
+
 | | |
 | --- | --- |
 | **Code** | E1.3 |

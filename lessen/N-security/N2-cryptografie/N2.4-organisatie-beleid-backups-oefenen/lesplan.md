@@ -1,5 +1,7 @@
 # Lesplan N2.4: Organisatie: beleid, back-ups en oefenen
 
+Een fotostudio heeft alle foto's op één laptop. De tas wordt gestolen, een virus slaat toe, er komt water binnen: welke van vier back-ups overleeft wat? De klas speelt de rampen na en merkt dat een cloudmap netjes elke fout meekopieert. De leerlingen verbeteren daarna een back-upplan, rekenen uit hoeveel werk je kwijtraakt en maken afspraken die ook werken als er paniek is.
+
 | | |
 | --- | --- |
 | **Code** | N2.4 |

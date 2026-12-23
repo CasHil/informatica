@@ -1,5 +1,7 @@
 # Lesplan H2.3: Practicum: een database voor een echte situatie
 
+Repaircafé De Schroef wil weten wie wat heeft gerepareerd. Je leerlingen bouwen in tweetallen de database, in drie stappen die jij aftekent. Eerst testen ze hun model op papier: kun je met een vinger van elke vraag naar het antwoord lopen? Een gat vind je zo in een minuut. Daarna maken ze de tabellen, vullen ze die en beantwoorden ze de vragen met SQL.
+
 | | |
 | --- | --- |
 | **Code** | H2.3 |

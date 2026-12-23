@@ -1,5 +1,7 @@
 # Lesplan M2.3: Op tijd reageren
 
+Ogen dicht, drie tellen slapen. Ondertussen houd jij even een groene kaart omhoog. Wie zag hem? Bijna niemand. Zo voelt de klas wat er gebeurt als een programma te lang wacht. Bij een slagboom rekenen de leerlingen uit hoe lang een auto in het slechtste geval moet wachten en of dat mag. Daarna schrijven ze code die op de klok kijkt en intussen wakker blijft.
+
 | | |
 | --- | --- |
 | **Code** | M2.3 |

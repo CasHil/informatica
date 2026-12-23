@@ -1,5 +1,7 @@
 # Lesplan Q1.5: Een toekomstscenario onderbouwen
 
+Zes jaar cijfers over een app op scholen: teken hoe het verdergaat tot 2036. De ene leerling trekt een rechte lijn, de andere schiet omhoog en een derde laat hem afvlakken. Allemaal met dezelfde gegevens. Je vwo-leerlingen ontdekken dat hun aanname de toekomst maakt. In plaats van één voorspelling beschrijven ze daarna vier mogelijke werelden, en ze zeggen waar hun verhaal het zwakst is.
+
 | | |
 | --- | --- |
 | **Code** | Q1.5 |

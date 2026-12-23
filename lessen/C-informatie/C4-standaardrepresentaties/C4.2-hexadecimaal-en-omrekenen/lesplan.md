@@ -1,5 +1,7 @@
 # Lesplan C4.2: Hexadecimaal en omrekenen
 
+Schrijf 24 nullen en enen over, binnen dertig seconden. Bijna iedereen maakt een fout. De leerlingen verzinnen daarom zelf een korter schrift en komen erachter waarom groepjes van vier zo handig zijn. Dat schrift bestaat al: hexadecimaal. Ze zetten bytes om naar twee tekens en terug, en zien aan het eind dat de kleurcode van een website gewoon drie bytes is.
+
 | | |
 | --- | --- |
 | **Code** | C4.2 |

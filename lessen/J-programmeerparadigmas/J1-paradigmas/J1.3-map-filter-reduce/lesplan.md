@@ -1,5 +1,7 @@
 # Lesplan J1.3: Functies als waarde, map, filter en reduce
 
+Drie functies die bijna hetzelfde zijn: alleen de rekenstap verschilt. Kun je daar één functie van maken? Tweetallen puzzelen tot ze zien dat je de rekenstap zelf kunt meegeven. Een functie is dus ook gewoon een waarde. Met dat idee lossen de leerlingen opdrachten over lijsten op met `map` en `filter`, vaak in één regel, en voorspellen ze wat `reduce` doet.
+
 | | |
 | --- | --- |
 | **Code** | J1.3 |

@@ -1,5 +1,7 @@
 # Lesplan M2.2: Meten, beslissen, bijsturen: de regelkring
 
+Hoe houd je een kamer op 20 graden? Een vast schema werkt prima, tot er een raam opengaat of het buiten kouder wordt. Een regeling die blijft meten, redt zich wel. De klas voorspelt en ziet het verschil in de grafiek. De leerlingen wijzen daarna in andere systemen aan wat er meet, wat beslist en wat bijstuurt, en verklaren waarom de temperatuur toch steeds wat schommelt.
+
 | | |
 | --- | --- |
 | **Code** | M2.2 |

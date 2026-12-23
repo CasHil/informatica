@@ -1,5 +1,7 @@
 # Lesplan UX2.5: Eindopdracht, een toepassing met verantwoording
 
+"Waarom is dat een klein linkje?" "Dat is netter." "Waarom?" Na drie keer vragen valt het ene antwoord stil, terwijl het andere uitkomt bij een gebruiker en een getal uit de test. De klas hoort zo wat een sterke verantwoording is. De leerlingen schrijven er nu een voor hun eigen toepassing. Ze leggen ook uit wat er anders ging dan verwacht en wat één tester niet kan bewijzen.
+
 | | |
 | --- | --- |
 | **Code** | UX2.5 |

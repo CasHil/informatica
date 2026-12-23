@@ -1,5 +1,7 @@
 # Lesplan J2.3: Eindopdracht, bouwen en de keuze verantwoorden
 
+"Ik koos functioneel, want het is sneller." Wat ontbreekt er aan die uitleg? De klas vergelijkt twee verantwoordingen van hetzelfde programma en vindt vijf dingen die een goede verantwoording heeft. Daarmee beginnen de leerlingen aan de eindopdracht. Ze kiezen een probleem, zoeken de aanpak die erbij past, maken een planning en bouwen een programma dat ze ook kunnen verdedigen.
+
 | | |
 | --- | --- |
 | **Code** | J2.3 |

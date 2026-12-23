@@ -1,5 +1,7 @@
 # Lesplan J1.1: Meer dan één manier van denken
 
+Leg een domme robot uit hoe hij de laagste prijs vindt. Dat kost een hele lijst stappen, en een ander tweetal loopt er vast op. Vraag het nu aan een slimme assistent. Eén zin is genoeg. De leerlingen ontdekken zo dat je een computer kunt vertellen hóé hij iets moet doen, of alleen wát je wilt hebben. Daarna schrijven ze hetzelfde programma op die twee manieren.
+
 | | |
 | --- | --- |
 | **Code** | J1.1 |

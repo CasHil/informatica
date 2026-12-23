@@ -1,5 +1,7 @@
 # Lesplan C5.6: Gegevens als bestand: CSV, JSON en XML
 
+Drie bestanden met precies dezelfde twee leerlingen, maar elk ziet er anders uit. Tweetallen schrijven er een paar cijfers bij en merken waar dat lastig wordt: in het ene bestand moet Sam twee keer voorkomen, in de andere past een lijst cijfers gewoon binnen Sam. Daarna lezen de leerlingen CSV en JSON in met Python en kiezen ze bij een situatie de vorm die het beste past.
+
 | | |
 | --- | --- |
 | **Code** | C5.6 |

@@ -1,5 +1,7 @@
 # Lesplan L2.1: Adressen en routes
 
+Een school met 600 apparaten wil allemaal eigen adressen, maar het begin dat ze kreeg biedt er maar 256. Neem je drie van die blokken, of schuif je de streep in het adres op? De klas zoekt het uit in de bits. Na deze les kiezen de leerlingen een netwerk van de goede grootte. Ook lezen ze in de tabel van een router waar een pakketje heen moet.
+
 | | |
 | --- | --- |
 | **Code** | L2.1 |

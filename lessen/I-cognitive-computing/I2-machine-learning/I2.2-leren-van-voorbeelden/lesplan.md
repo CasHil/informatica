@@ -1,5 +1,7 @@
 # Lesplan I2.2: Leren van voorbeelden, een lijn door punten
 
+Acht leerlingen, hun uren oefenen en hun cijfer: teken de lijn die er het best bij past. Bijna elk tweetal heeft een andere. Wie heeft gelijk? Als de klas uitvindt hoe je dat in een getal vangt, begrijpt ze ook wat leren voor een computer is: aan twee knoppen draaien tot de fout zo klein mogelijk is. Met de beste lijn voorspellen de leerlingen daarna een cijfer.
+
 | | |
 | --- | --- |
 | **Code** | I2.2 |

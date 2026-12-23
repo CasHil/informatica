@@ -1,5 +1,7 @@
 # Lesplan N1.1: Denken als een aanvaller
 
+Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt mee en de beheerder ziet wie er staat. Waar kan dat allemaal misgaan? Tweetallen schrijven zo veel mogelijk plekken op en missen er meestal een paar, vaak die waar mensen werken. Daarna kijken ze door de ogen van een dief, een buurman en een oud-medewerker. Zo leren ze een systeem onderzoeken zoals een aanvaller dat doet.
+
 | | |
 | --- | --- |
 | **Code** | N1.1 |

@@ -1,5 +1,7 @@
 # Lesplan D1.23: Practicum eigen programma, de kern bouwen en testen
 
+Finn typt zijn hele programma in één keer, Yara voert het na elke functie uit. Allebei maken ze dezelfde fout. Wie vindt hem het snelst? Met dat voorbeeld gaan tweetallen aan de slag met hun eigen programma. Eerst laten ze een geraamte draaien met proefgegevens, daarna maken ze steeds één functie af en testen ze die. Aan het eind werkt de kern.
+
 | | |
 | --- | --- |
 | **Code** | D1.23 |

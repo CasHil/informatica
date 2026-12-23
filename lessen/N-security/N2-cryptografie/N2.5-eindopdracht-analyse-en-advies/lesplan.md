@@ -1,5 +1,7 @@
 # Lesplan N2.5: Eindopdracht: analyse en advies voor een toepassing
 
+Fietsdeel verhuurt fietsen met een app, en de klas vindt zes zwakke plekken. Welke is het ergst? Niet de versleuteling, zoals veel leerlingen denken. Met die blik beginnen ze aan de eindopdracht. Ze onderzoeken een toepassing, geven elk risico een score en kiezen maatregelen voor techniek en voor mensen. Ze vertellen ook wat er daarna nog mis kan gaan.
+
 | | |
 | --- | --- |
 | **Code** | N2.5 |

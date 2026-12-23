@@ -1,5 +1,7 @@
 # Lesplan D2.5: Herschrijven, zelfde gedrag, betere code
 
+De kindergrens bij het zwembad gaat van 12 naar 13. Noor past twee regels aan, alle tests slagen en toch klopt de bon niet. Dezelfde vraag stond namelijk op drie plekken in de code. De leerlingen zetten hem in één functie, in kleine stappen en met alle tests na elke stap. Zo leren ze herschrijven: de code wordt beter en het programma doet nog precies hetzelfde.
+
 | | |
 | --- | --- |
 | **Code** | D2.5 |

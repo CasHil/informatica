@@ -1,5 +1,7 @@
 # Lesplan P.9: Bouwronde 4, afmaken en opruimen
 
+Dewi krijgt een map met acht bestanden. Welk moet ze starten? Je klas gokt, en alleen de maker weet het. Vandaag komen er geen nieuwe functies meer bij: de groepen ruimen hun code op, stap voor stap en met de tests als vangnet. Ze schrijven ook een uitleg bij hun programma en laten een andere groep proberen of het daarmee lukt.
+
 | | |
 | --- | --- |
 | **Code** | P.9 |

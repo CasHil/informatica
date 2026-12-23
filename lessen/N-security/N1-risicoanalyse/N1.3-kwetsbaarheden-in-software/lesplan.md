@@ -1,5 +1,7 @@
 # Lesplan N1.3: Kwetsbaarheden in software
 
+Bestel min drie broodjes in de kantine-app en je saldo gaat omhoog. Het programma doet precies wat er staat, alleen had de maker hier nooit aan gedacht. De leerlingen voorspellen wat vreemde invoer doet en schrikken van de uitkomst. Daarna schrijven ze zelf een controle die zulke invoer weigert, en leren ze waarom een programma tekst van een ander nooit als opdracht mag lezen.
+
 | | |
 | --- | --- |
 | **Code** | N1.3 |

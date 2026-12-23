@@ -1,5 +1,7 @@
 # Lesplan I2.7: Leren door belonen
 
+Drie automaten, en je weet niet welke het vaakst een munt geeft. De klas mag twaalf keer kiezen. Blijf je bij de automaat die net uitbetaalde, of probeer je een andere? Niemand vertelt je het goede antwoord, je krijgt alleen wel of geen munt. Zo leren je vwo-leerlingen wat leren door belonen is. Ze stellen met de hand een schatting bij en vinden dezelfde stap terug in de code.
+
 | | |
 | --- | --- |
 | **Code** | I2.7 |

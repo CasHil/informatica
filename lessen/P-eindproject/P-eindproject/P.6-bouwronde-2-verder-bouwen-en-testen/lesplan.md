@@ -1,5 +1,7 @@
 # Lesplan P.6: Bouwronde 2, verder bouwen en testen
 
+De kern werkt, zegt de groep. Maar hoeveel van de vier criteria hebben een test? Twee, en bij een van de andere gaat het mis zodra je het probeert. De leerlingen maken bij elk criterium van hun eigen eisen een test, herstellen wat rood wordt en draaien daarna alles opnieuw. Fouten krijgen een kaart op het bord met een naam erop, zodat er niets blijft liggen. Ondertussen bouwen ze verder.
+
 | | |
 | --- | --- |
 | **Code** | P.6 |

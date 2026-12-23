@@ -1,5 +1,7 @@
 # Lesplan J1.8: Logisch programmeren: feiten en regels
 
+Wie is de grootouder van Mees? Niemand heeft het opgeschreven, en toch weet de klas het binnen een minuut, uit losse feiten over ouders en kinderen. Kun je zo ook programmeren? In logische talen wel: je geeft feiten en regels, en de computer zoekt de antwoorden. Je vwo-leerlingen vinden ze eerst met de hand en volgen daarna een klein programma in Python dat hetzelfde doet.
+
 | | |
 | --- | --- |
 | **Code** | J1.8 |

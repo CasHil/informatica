@@ -1,5 +1,7 @@
 # Lesplan F1.1: Goed en slecht ontwerp herkennen
 
+Een leerling vult voor de klas een formulier in en krijgt alleen "Fout 17" te zien. Daarna raadt iedereen verkeerd wat drie knoppen doen, en staat de klas te trekken aan een deur die je moet duwen. Ligt dat aan hen? Als bijna iedereen dezelfde fout maakt, ligt het aan het ontwerp. De leerlingen leren een klacht zo opschrijven dat een ontwerper er iets mee kan.
+
 | | |
 | --- | --- |
 | **Code** | F1.1 |

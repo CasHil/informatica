@@ -1,5 +1,7 @@
 # Lesplan B3.3: Automaten die invoer herkennen
 
+Je hebt een geheime automaat die op elk woord met ja of nee antwoordt. De klas noemt woorden met de letters a en b en probeert de regel te raden. Het gaat niet om de lengte, maar om het aantal a's. Dan komt de tekening tevoorschijn en blijkt waar het antwoord vandaan komt: eindig je in een dubbele cirkel, dan is het ja. Daarna kiezen de leerlingen zelf waar die dubbele cirkel hoort.
+
 | | |
 | --- | --- |
 | **Code** | B3.3 |

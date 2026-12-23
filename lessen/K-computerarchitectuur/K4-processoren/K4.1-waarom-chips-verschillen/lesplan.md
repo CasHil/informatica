@@ -1,5 +1,7 @@
 # Lesplan K4.1: Van telefoon tot supercomputer: waarom chips verschillen
 
+Jij ontwerpt de chip: hoeveel kernen, hoe snel, en hij mag niet te heet worden. In drie rondes kiest de klas voor steeds een ander apparaat en andere taak. De winnaar van de eerste ronde valt later tegen. De leerlingen ontdekken dat er geen beste chip bestaat. Daarna kunnen ze uitleggen waarom chips al jaren meer kernen krijgen in plaats van een hogere snelheid.
+
 | | |
 | --- | --- |
 | **Code** | K4.1 |

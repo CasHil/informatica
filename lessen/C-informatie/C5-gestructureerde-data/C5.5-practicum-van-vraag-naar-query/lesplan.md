@@ -1,5 +1,7 @@
 # Lesplan C5.5: Practicum van vraag naar query
 
+Welke film is het populairst? Meet je kaartjes, omzet of sterren, dan wint er elke keer een andere film. Een vraag moet dus eerst precies zijn. In dit practicum gebruiken de leerlingen de database van een filmhuis: ze kiezen drie vragen, bouwen met vier vaste stappen een query en controleren hun antwoord op een tweede manier. Ze leveren hun werk in en jij beoordeelt het met de rubric.
+
 | | |
 | --- | --- |
 | **Code** | C5.5 |

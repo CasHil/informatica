@@ -1,5 +1,7 @@
 # Lesplan D1.8: Herhalen met for en range
 
+Wat zou `for i in range(5)` doen? De klas gokt en is verbaasd: het begint bij 0, de 5 komt er niet in voor en toch zijn het vijf getallen. Daarna leggen de leerlingen dit naast de lus uit de vorige les en strepen ze weg wat `range` nu zelf doet. Aan het eind bouwen ze een totaal op in een lus en kiezen ze per probleem tussen `for` en `while`.
+
 | | |
 | --- | --- |
 | **Code** | D1.8 |

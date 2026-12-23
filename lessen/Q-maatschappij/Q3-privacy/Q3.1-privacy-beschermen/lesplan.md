@@ -1,5 +1,7 @@
 # Lesplan Q3.1: Privacy beschermen: techniek, wet en gedrag
 
+Zwemclub De Brasem lekt een ledenlijst, gelukkig zonder namen. Geboortejaar, postcode en geslacht staan er wel in. In drie stappen vindt de klas Noor. Wat had de club kunnen doen, en wie had nog meer kunnen helpen? De leerlingen vergelijken maatregelen van techniek, wet en gedrag. Ze maken een lijst veiliger door hem minder precies te maken en zeggen bij elke maatregel wat er nog openblijft.
+
 | | |
 | --- | --- |
 | **Code** | Q3.1 |

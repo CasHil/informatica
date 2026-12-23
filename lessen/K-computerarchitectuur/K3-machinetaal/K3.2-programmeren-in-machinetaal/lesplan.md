@@ -1,5 +1,7 @@
 # Lesplan K3.2: Programmeren in machinetaal
 
+Verwissel de getallen in twee vakjes. Klinkt makkelijk, maar bij bijna elk tweetal staat er na afloop twee keer een 2. Waar is de 7 gebleven? De machine doet precies wat er staat en niet wat je bedoelde. De leerlingen leren eerst een plan te maken en dan pas opdrachten te schrijven. Ze bouwen kleine programma's in machinetaal en sporen er fouten in op.
+
 | | |
 | --- | --- |
 | **Code** | K3.2 |

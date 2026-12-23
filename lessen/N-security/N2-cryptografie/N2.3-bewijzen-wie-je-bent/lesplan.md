@@ -1,5 +1,7 @@
 # Lesplan N2.3: Bewijzen wie je bent
 
+"Geef Noor 5 euro", met een handtekening eronder. De buur krijgt het briefje en maakt er 50 van. Zo makkelijk gaat dat op papier. De klas zoekt een stempel die van het bericht zelf afhangt, zodat elke verandering opvalt. De leerlingen begrijpen daarna hoe een digitale handtekening werkt, hoe je weet van wie een slot is en hoe je inlogt zonder je geheim te versturen.
+
 | | |
 | --- | --- |
 | **Code** | N2.3 |

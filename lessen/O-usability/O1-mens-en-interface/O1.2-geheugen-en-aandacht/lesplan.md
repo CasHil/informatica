@@ -1,5 +1,7 @@
 # Lesplan O1.2: Geheugen en aandacht
 
+Je krijgt zeven seconden voor een rij van elf letters. Bijna niemand onthoudt ze. Dan een nieuwe rij van elf, en die lukt wel: USB, TV, DVD, GPS. De klas ontdekt dat je geen letters onthoudt maar brokken, en dat er maar een paar in je hoofd passen. Met dat inzicht maken de leerlingen een ontwerp beter, zodat de gebruiker minder hoeft te onthouden en minder wordt afgeleid.
+
 | | |
 | --- | --- |
 | **Code** | O1.2 |

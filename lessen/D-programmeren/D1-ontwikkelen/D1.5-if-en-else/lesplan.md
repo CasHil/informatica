@@ -1,5 +1,7 @@
 # Lesplan D1.5: Keuzes maken met if en else
 
+Jij bent het poortje van een achtbaan: wie mag erin vanaf 140 centimeter? Bij 150 en 120 is iedereen het eens, bij precies 140 niet. Een programma stelt net zo'n vraag en kiest dan een van twee wegen. De leerlingen voorspellen welke regels Python uitvoert en welke niet, en schrijven zelf een programma dat met `if` en `else` een keuze maakt.
+
 | | |
 | --- | --- |
 | **Code** | D1.5 |

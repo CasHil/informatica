@@ -1,5 +1,7 @@
 # Lesplan D1.11: Parameters en return
 
+Er gaat een getal in de machine en er komt een ander getal uit. Welke regel zit erin? Tweetallen bedenken zulke machines voor elkaar en ontdekken zo wat een functie met parameters en `return` doet. Daarna bouwen ze hun machines in Python. Lastig blijft het verschil tussen een waarde laten zien en een waarde teruggeven, dus daar neemt de les ruim de tijd voor.
+
 | | |
 | --- | --- |
 | **Code** | D1.11 |

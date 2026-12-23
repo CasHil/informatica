@@ -1,5 +1,7 @@
 # Lesplan I2.4: Trainen, testen en waarom het misgaat
 
+Noor trekt een lijn door de punten, Daan leert ze uit zijn hoofd. Daan maakt geen enkele fout, dus Daan wint. Of toch niet? Bij vier nieuwe leerlingen draait het om. De klas ontdekt zo waarom je een model test met voorbeelden die het nog niet kent. Aan het eind herkennen de leerlingen een model dat uit het hoofd heeft geleerd, en weten ze wat daartegen helpt.
+
 | | |
 | --- | --- |
 | **Code** | I2.4 |

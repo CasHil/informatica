@@ -1,5 +1,7 @@
 # Lesplan B1.8: Correctheid, klopt het altijd?
 
+"Dit programma sorteert elke lijst. Maak het maar kapot." De klas roept lijsten, jij typt ze in en het gaat steeds goed, tot iemand twee keer hetzelfde getal noemt. Zo zien de leerlingen dat duizend geslaagde tests nog niets bewijzen en dat één tegenvoorbeeld laat zien dat het fout is. Ze leren zes soorten lijsten die je altijd test, en beredeneren na elke ronde wat er zeker klopt.
+
 | | |
 | --- | --- |
 | **Code** | B1.8 |

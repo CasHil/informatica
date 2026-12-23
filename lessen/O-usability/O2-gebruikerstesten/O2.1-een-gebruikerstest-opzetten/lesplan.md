@@ -1,5 +1,7 @@
 # Lesplan O2.1: Een gebruikerstest opzetten
 
+"Tik op Houd vast." Zes van de zes testers slagen. "Je wilt dit boek volgende week ophalen, regel dat." Nu lukt het er nog maar twee. Dezelfde app, een andere vraag. De klas ontdekt zo hoe makkelijk je een test verpest door het antwoord weg te geven. De leerlingen schrijven eigen taken, spreken vooraf af wanneer iets gelukt is en kiezen wie ze vragen om te testen.
+
 | | |
 | --- | --- |
 | **Code** | O2.1 |

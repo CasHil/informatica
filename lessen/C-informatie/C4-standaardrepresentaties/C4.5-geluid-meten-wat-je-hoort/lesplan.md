@@ -1,5 +1,7 @@
 # Lesplan C4.5: Geluid, meten wat je hoort
 
+Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen.
+
 | | |
 | --- | --- |
 | **Code** | C4.5 |

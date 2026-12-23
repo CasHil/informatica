@@ -1,5 +1,7 @@
 # Lesplan C5.3: Sorteren, tellen en groeperen
 
+Hoeveel cijfers zijn er per vak? Met 24 rijen op papier bedenkt de klas zelf een aanpak: leg dezelfde vakken bij elkaar en tel elke stapel. Een database doet dat ook, met `GROUP BY`. De leerlingen sorteren, tellen en groeperen, en voorspellen steeds hoeveel rijen eruit komen. Ze merken ook dat een vak zonder cijfers niet in het resultaat staat.
+
 | | |
 | --- | --- |
 | **Code** | C5.3 |

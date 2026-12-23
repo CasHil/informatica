@@ -1,5 +1,7 @@
 # Lesplan H1.2: Een ER-diagram tekenen
 
+Drie leden heten Sam. Twee daarvan zijn in hetzelfde jaar geboren en wonen ook nog in dezelfde plaats. Hoe houd je die uit elkaar? De klas probeert steeds meer gegevens te combineren, tot blijkt dat alleen een eigen nummer altijd werkt. Met zo'n sleutel tekenen de leerlingen daarna een ER-diagram: één tekening van de hele club die iedereen hetzelfde leest.
+
 | | |
 | --- | --- |
 | **Code** | H1.2 |

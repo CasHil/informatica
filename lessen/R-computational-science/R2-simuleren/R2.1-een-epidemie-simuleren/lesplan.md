@@ -1,5 +1,7 @@
 # Lesplan R2.1: Een epidemie simuleren
 
+Eén zieke in een groep van honderd. Wat gebeurt er? De leerlingen schetsen hun verwachting en laten het model lopen: het aantal zieken stijgt, piekt en daalt vanzelf weer. Dan draai je hetzelfde nog eens, en er gebeurt bijna niets. Geen fout, maar toeval. De klas speelt een dag van de epidemie met de hand na en zoekt uit hoe vaak de ziekte al uitdooft voordat het echt begint.
+
 | | |
 | --- | --- |
 | **Code** | R2.1 |

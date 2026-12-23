@@ -1,5 +1,7 @@
 # Lesplan C4.6: Compressie, kleiner zonder verlies en met
 
+De ene leerling dicteert een plaatje van 24 bij 12 vakjes, de ander tekent het. Wie "elf wit, twee zwart, elf wit" zegt, is veel sneller klaar dan wie alle vakjes noemt. Dat is compressie. De leerlingen maken rijen pixels en een weerbericht korter zonder dat er iets kwijtraakt. Daarna zien ze wat er gebeurt als je wel iets weglaat, zoals bij een mp3.
+
 | | |
 | --- | --- |
 | **Code** | C4.6 |

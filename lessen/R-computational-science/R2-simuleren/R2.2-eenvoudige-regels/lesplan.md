@@ -1,5 +1,7 @@
 # Lesplan R2.2: Eenvoudige regels, ingewikkeld gedrag
 
+Drie regels, een rooster en vijf levende hokjes. Meer is het niet. De klas tekent de volgende stap, en nog een, en ineens is de figuur een vakje opgeschoven. Hij beweegt, terwijl er in de regels niets over bewegen staat. De leerlingen voeren een generatie met de hand uit, spelen met een programma dat hetzelfde doet en verwonderen zich over wat er uit zulke simpele regels kan komen.
+
 | | |
 | --- | --- |
 | **Code** | R2.2 |

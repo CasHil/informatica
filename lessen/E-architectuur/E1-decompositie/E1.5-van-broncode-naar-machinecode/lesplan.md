@@ -1,5 +1,7 @@
 # Lesplan E1.5: Van broncode naar machinecode
 
+Een programmeur, een vertaler en een processor, samen aan één tafel. In de eerste ronde vertalen ze een programma regel voor regel, in de tweede alles vooraf. Wanneer merk je dan dat er een haakje ontbreekt? En wie heeft meer werk als het programma twee keer draait? Na dit spel vergelijken de leerlingen een interpreter met een compiler en zien ze dat Python van allebei iets heeft.
+
 | | |
 | --- | --- |
 | **Code** | E1.5 |

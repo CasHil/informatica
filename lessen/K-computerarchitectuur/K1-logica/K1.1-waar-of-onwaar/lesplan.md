@@ -1,5 +1,7 @@
 # Lesplan K1.1: Waar of onwaar: rekenen met AND, OR en NOT
 
+Drie dozen met schakelaars en een lamp, en in elke doos zit een geheime regel. De klas roept welke stand je moet proberen en vult alle mogelijkheden in. Bij doos twee brandt de lamp ook als allebei de schakelaars aan staan. Gek? Zo ontdekken de leerlingen AND, OR en NOT. Daarna rekenen ze formules uit met enen en nullen en maken ze zelf een waarheidstabel.
+
 | | |
 | --- | --- |
 | **Code** | K1.1 |

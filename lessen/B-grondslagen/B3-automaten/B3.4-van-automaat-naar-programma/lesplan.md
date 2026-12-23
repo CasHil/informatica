@@ -1,5 +1,7 @@
 # Lesplan B3.4: Van automaat naar programma
 
+Kun je een automaat laten werken zonder tekening, met alleen zes regels tekst? Tweetallen proberen het en merken dat ze bij elke letter precies hetzelfde doen. Dat is het hele programma: een tabel met pijlen en een lus. De leerlingen schrijven een automaat op als dictionary in Python en voorspellen met de hand wat de functie met een woord doet, ook als er een pijl ontbreekt.
+
 | | |
 | --- | --- |
 | **Code** | B3.4 |

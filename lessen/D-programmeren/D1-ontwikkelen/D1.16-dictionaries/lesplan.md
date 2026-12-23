@@ -1,5 +1,7 @@
 # Lesplan D1.16: Dictionaries: opzoeken op naam
 
+Welk cijfer heeft Daan? De namen staan in de ene lijst en de cijfers in de andere. Dat gaat goed, tot Noor van school gaat en iemand haar cijfer vergeet weg te halen. Op papier zet bijna iedereen de naam en het cijfer dan maar naast elkaar, en dat is een dictionary. De leerlingen zoeken op naam, veranderen waarden en voorkomen een fout als een naam er niet in staat.
+
 | | |
 | --- | --- |
 | **Code** | D1.16 |

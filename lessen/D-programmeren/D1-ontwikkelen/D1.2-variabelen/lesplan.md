@@ -1,5 +1,7 @@
 # Lesplan D1.2: Variabelen: een naam voor een waarde
 
+Python bewaart a in b, en daarna verandert a. Verandert b dan mee? De klas stemt, overtuigt elkaar en stemt opnieuw. De meesten denken eerst van wel, en juist daardoor blijft het antwoord hangen: b kreeg alleen de waarde. De leerlingen houden met vakjes op papier bij wat elke variabele bevat en kiezen namen die zeggen wat erin zit.
+
 | | |
 | --- | --- |
 | **Code** | D1.2 |

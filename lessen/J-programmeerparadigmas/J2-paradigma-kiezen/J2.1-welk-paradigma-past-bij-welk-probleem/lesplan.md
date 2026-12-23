@@ -1,5 +1,7 @@
 # Lesplan J2.1: Welk paradigma past bij welk probleem?
 
+Vijftig vissen die groeien en eten, een recept met vaste stappen, een berg metingen: welke manier van programmeren past erbij? Tweetallen kiezen bij zes problemen en vergelijken daarna met de klas. Ze merken dat ze naar het probleem keken en niet naar wat ze het liefst doen. Met drie vragen en een paar criteria leren ze hun keuze uitleggen, met een nadeel erbij.
+
 | | |
 | --- | --- |
 | **Code** | J2.1 |

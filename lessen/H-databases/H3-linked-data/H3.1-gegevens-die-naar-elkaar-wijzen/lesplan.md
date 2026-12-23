@@ -1,5 +1,7 @@
 # Lesplan H3.1: Linked data: gegevens die naar elkaar wijzen
 
+De school heeft een leerling Sam, de sportclub een trainer Sam. De klas tekent alle feiten als punten en pijlen, en bijna iedereen maakt er één Sam van. Mag dat? Een naam blijkt geen bewijs. De leerlingen geven daarom elk ding een eigen adres, zodat gegevens uit verschillende bronnen veilig naar elkaar kunnen wijzen. Aan het eind schrijven ze feiten op in de taal Turtle.
+
 | | |
 | --- | --- |
 | **Code** | H3.1 |

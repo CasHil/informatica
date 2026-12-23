@@ -1,5 +1,7 @@
 # Lesplan R1.3: Stap voor stap in de tijd
 
+Laat een bal vallen. Na één seconde is hij 4,9 meter lager, maar wie het in één grote stap uitrekent, komt op nul. Met twee stappen gaat het al beter, met honderd bijna goed. De klas ziet het antwoord dichterbij kruipen. De leerlingen voorspellen wat een kleinere stap oplevert en wat hij kost, en rekenen een paar stappen na met plaats en snelheid tegelijk.
+
 | | |
 | --- | --- |
 | **Code** | R1.3 |

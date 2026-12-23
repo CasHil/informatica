@@ -1,5 +1,7 @@
 # Lesplan C4.3: Negatieve getallen en kommagetallen
 
+Een teller van acht lampjes staat op nul en telt er één af. Wat zie je dan? Allemaal enen, en dat blijkt de computer te gebruiken voor -1. De tweede verrassing komt uit Python: 0.1 + 0.2 is niet precies 0.3. De leerlingen lezen en schrijven negatieve getallen als byte, leggen uit waar dat kleine verschil vandaan komt en vergelijken kommagetallen op een veilige manier.
+
 | | |
 | --- | --- |
 | **Code** | C4.3 |

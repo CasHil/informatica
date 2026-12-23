@@ -1,5 +1,7 @@
 # Lesplan UX2.6: Effecten meten
 
+Versie A levert de meeste abonnees op, dus A wint. Dan bekijk je wat gebruikers ervan vinden, en B staat voor. Wat je meet, bepaalt wie er wint. Je vwo-leerlingen kiezen bij een effect een maat die erbij past en zeggen wat die niet laat zien. Met Python onderzoeken ze of een verschil toeval kan zijn, en ze nemen een besluit dat ze in drie zinnen kunnen verdedigen.
+
 | | |
 | --- | --- |
 | **Code** | UX2.6 |

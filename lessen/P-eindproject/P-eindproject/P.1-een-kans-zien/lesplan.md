@@ -1,5 +1,7 @@
 # Lesplan P.1: Een kans zien, voor wie maak je wat?
 
+"Maak een app voor mijn team," zegt Noor. Iedereen begint te tekenen, en niemand heeft haar iets gevraagd. Jij speelt Noor: wie vraagt wat ze wil, krijgt een kort antwoord. Wie vraagt wat er de laatste keer misging, krijgt een heel verhaal. Zo leert je klas interviewen. Daarna kiest elke groep een eigen gebruiker en schrijft in één zin op welk probleem ze gaat oplossen.
+
 | | |
 | --- | --- |
 | **Code** | P.1 |

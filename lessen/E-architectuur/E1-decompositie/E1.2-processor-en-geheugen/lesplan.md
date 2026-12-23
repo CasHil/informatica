@@ -1,5 +1,7 @@
 # Lesplan E1.2: Processor en geheugen
 
+Jij bewaart vier getallen in dichte kluisjes, je klas moet ze optellen. De leerlingen zijn de processor: ze hebben twee handen, in elke hand past één getal en ze mogen alleen iets vragen. Wie vaag vraagt, krijgt niets. Zo ontdekken ze waarom elk vakje in het geheugen een adres heeft. Daarna voeren ze opdrachten uit en voorspellen ze wat je kwijt bent als de stroom uitvalt.
+
 | | |
 | --- | --- |
 | **Code** | E1.2 |

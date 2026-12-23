@@ -1,5 +1,7 @@
 # Lesplan UX1.6: Ethiek van beïnvloeden
 
+Stel dat de maker hardop zegt wat hij met zijn ontwerp wil. Werkt het dan nog? Bij sommige ontwerpen wel, bij andere is de truc meteen voorbij. Je vwo-leerlingen ontdekken zo het verschil tussen overtuigen en manipuleren. Ze beoordelen ontwerpen met drie vragen, bouwen er een om tot iets eerlijks en denken na over de lastigste vraag: wie bepaalt wat goed voor jou is?
+
 | | |
 | --- | --- |
 | **Code** | UX1.6 |

@@ -1,5 +1,7 @@
 # Lesplan B3.1: Toestanden en overgangen
 
+Munt, duw, duw, munt: je leest een rij voor en de klas moet weten of het draaihek aan het eind open of dicht is. De eerste keer schrijven de leerlingen van alles op. De tweede keer mag er maar één woord op het wisbordje staan, en dat blijkt genoeg. Dat ene woord heet de toestand. Ook van een lamp en een kluis zoeken ze uit wat het apparaat moet onthouden.
+
 | | |
 | --- | --- |
 | **Code** | B3.1 |

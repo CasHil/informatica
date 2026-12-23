@@ -1,5 +1,7 @@
 # Lesplan Q4.2: Eindopdracht: een onderbouwd standpunt
 
+"In de pauze mag je op school niet gamen." Twee leerlingen schrijven een standpunt, en de klas vindt er één duidelijk sterker. Waarom eigenlijk? Samen vinden jullie de vijf delen waar een goed betoog uit bestaat, ook een tegenargument met een antwoord erop. Daarna schrijven de leerlingen aan hun eigen standpunt. Ze gebruiken feiten die een lezer kan nakijken en verbeteren hun werk met het beoordelingsmodel.
+
 | | |
 | --- | --- |
 | **Code** | Q4.2 |

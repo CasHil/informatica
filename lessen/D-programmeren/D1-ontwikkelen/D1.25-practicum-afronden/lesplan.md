@@ -1,5 +1,7 @@
 # Lesplan D1.25: Practicum eigen programma, afronden, presenteren en terugkijken
 
+Alle tests slagen, maar bij het eerste echte gebruik gaat er toch iets mis. Wanneer is een programma dan af? Als je bij elke eis laat zien welke test hem bewijst, of eerlijk opschrijft wat nog niet werkt. Tweetallen maken die balans op, leveren hun programma in en laten het in twee minuten aan anderen zien. Tot slot kijken ze terug: wat doe je een volgende keer anders?
+
 | | |
 | --- | --- |
 | **Code** | D1.25 |

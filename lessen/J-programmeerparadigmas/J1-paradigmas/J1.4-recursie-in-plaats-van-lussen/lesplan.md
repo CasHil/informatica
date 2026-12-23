@@ -1,5 +1,7 @@
 # Lesplan J1.4: Recursie in plaats van lussen
 
+Vier leerlingen op een rij, elk met een getal, en niemand mag iets doorkrassen. Hoe tel je dan op? Elke leerling vraagt aan zijn buur wat de som van de rest is, tot de vraag bij een lege stoel komt. Dan komen de antwoorden één voor één terug. Dat is recursie. De leerlingen spelen zo'n functie met de hand na, vullen de twee delen in en vergelijken hem met een lus.
+
 | | |
 | --- | --- |
 | **Code** | J1.4 |

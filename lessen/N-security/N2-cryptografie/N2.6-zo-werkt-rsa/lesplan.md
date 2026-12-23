@@ -1,5 +1,7 @@
 # Lesplan N2.6: Zo werkt RSA
 
+De halve klas vermenigvuldigt twee priemgetallen, de andere helft moet uit zo'n uitkomst de twee getallen terugvinden. De eersten zijn na een halve minuut klaar, de rest zit nog te puzzelen. Op dat verschil steunt RSA. Je vwo-leerlingen maken met kleine getallen zelf een sleutelpaar, versleutelen een letter en krijgen hem weer terug. Ook leggen ze uit waarom een aanvaller vastloopt.
+
 | | |
 | --- | --- |
 | **Code** | N2.6 |

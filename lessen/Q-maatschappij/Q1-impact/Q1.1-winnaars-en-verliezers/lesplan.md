@@ -1,5 +1,7 @@
 # Lesplan Q1.1: Elke techniek heeft winnaars en verliezers
 
+Tien automobilisten staan elke ochtend in de file. Eén van hen krijgt een app die de snelste route zoekt, en is er in een kwartier. Dan krijgt de volgende hem ook, en de volgende. De klas ziet wat dat doet met de reistijd, en met de rustige woonstraat waar niemand om een app vroeg. De leerlingen zoeken daarna bij een andere techniek wie er wint, wie er verliest en hoe dat komt.
+
 | | |
 | --- | --- |
 | **Code** | Q1.1 |

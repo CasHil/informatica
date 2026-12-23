@@ -1,5 +1,7 @@
 # Lesplan L1.4: Wat gebeurt er als het druk wordt?
 
+Drie afzenders sturen elk een pakketje, maar de router geeft er maar twee tegelijk door. De klas houdt de rij bij. Eerst lijkt er niets aan de hand, dan valt er steeds iets weg. En als iedereen dat opnieuw stuurt? Dan wordt het alleen maar drukker. De leerlingen rekenen een volle rij door en leren hoe computers op het internet elkaar de ruimte geven.
+
 | | |
 | --- | --- |
 | **Code** | L1.4 |

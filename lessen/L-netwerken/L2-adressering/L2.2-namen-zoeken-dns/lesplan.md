@@ -1,5 +1,7 @@
 # Lesplan L2.2: Namen zoeken: DNS
 
+Vier loketten, en geen enkel loket heeft het hele telefoonboek. Zoek het adres van www.fietsclub.example. De klas bedenkt de route en merkt dat je de naam van rechts naar links leest: elk loket wijst het volgende aan. Zo werkt DNS. De leerlingen volgen daarna een echte zoektocht, zien waarom de tweede keer sneller gaat en waarom een verhuisde site soms nog even op het oude adres staat.
+
 | | |
 | --- | --- |
 | **Code** | L2.2 |

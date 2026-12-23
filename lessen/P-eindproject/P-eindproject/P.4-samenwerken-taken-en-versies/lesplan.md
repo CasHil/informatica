@@ -1,5 +1,7 @@
 # Lesplan P.4: Samenwerken, taken, planning en versiebeheer
 
+Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? Alleen het werk van Daan. Een map vol kopieën met "nieuw" en "def" in de naam helpt ook niet echt. De leerlingen leren daarom versies vastleggen, met een zin erbij die zegt wat er nu werkt, en halen een fout er weer uit. Daarna verdeelt elke groep het werk op een takenbord.
+
 | | |
 | --- | --- |
 | **Code** | P.4 |

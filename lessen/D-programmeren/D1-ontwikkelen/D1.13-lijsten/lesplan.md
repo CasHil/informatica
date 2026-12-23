@@ -1,5 +1,7 @@
 # Lesplan D1.13: Lijsten, veel waarden onder één naam
 
+Vijf cijfers in vijf variabelen: om er één op te zoeken heb je een hele rij keuzes nodig. En bij dertig leerlingen? De klas bedenkt zelf hoe je "het cijfer met dit nummer" zou willen typen, en Python blijkt dat bijna zo te kunnen. Alleen begint een lijst bij 0. De leerlingen vragen elementen op, veranderen ze, voegen er een toe en weten wat er misgaat als het nummer te groot is.
+
 | | |
 | --- | --- |
 | **Code** | D1.13 |

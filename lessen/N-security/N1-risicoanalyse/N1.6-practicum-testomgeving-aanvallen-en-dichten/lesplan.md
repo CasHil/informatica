@@ -1,5 +1,7 @@
 # Lesplan N1.6: Practicum: een testomgeving aanvallen en dichten
 
+Alle tests slagen. Is de kluis dan veilig? Je vwo-leerlingen bouwen een eigen inlogprogramma en vallen het daarna zelf aan. Een lus probeert elke pincode, en de foutmelding verraadt ook nog welke namen bestaan. Ze dichten beide gaten en bewijzen met dezelfde aanval dat het nu niet meer lukt. Eerst spreek je met de klas af dat iedereen alleen op zijn eigen programma oefent.
+
 | | |
 | --- | --- |
 | **Code** | N1.6 |

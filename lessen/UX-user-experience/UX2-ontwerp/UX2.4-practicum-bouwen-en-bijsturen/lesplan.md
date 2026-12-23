@@ -1,5 +1,7 @@
 # Lesplan UX2.4: Practicum, bouwen en bijsturen
 
+De maker is er in drie tikken doorheen. Hoeveel heeft iemand nodig die de app nooit heeft gezien? Veel meer, en elke tik te veel wijst een probleem aan. De leerlingen bouwen hun prototype af, laten een ander het proberen en zwijgen, hoe moeilijk dat ook is. Daarna kiezen ze één ding om te veranderen, voorspellen hoeveel tikken dat scheelt en testen opnieuw.
+
 | | |
 | --- | --- |
 | **Code** | UX2.4 |

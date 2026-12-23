@@ -1,5 +1,7 @@
 # Lesplan C5.4: Tabellen combineren met JOIN
 
+Wie haalde deze vier onvoldoendes, en voor welk vak? In de cijfertabel staan alleen nummers, dus tweetallen zoeken met hun vinger de goede rij in twee andere tabellen. Precies dat zoeken laat je met `JOIN` aan de database over. De leerlingen koppelen twee en drie tabellen, voorspellen welke rijen overblijven en leggen uit waarom Fenna, die nog geen cijfers heeft, verdwijnt.
+
 | | |
 | --- | --- |
 | **Code** | C5.4 |

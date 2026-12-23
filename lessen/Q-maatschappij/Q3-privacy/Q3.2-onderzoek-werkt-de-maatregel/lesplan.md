@@ -1,5 +1,7 @@
 # Lesplan Q3.2: Onderzoek: werkt deze maatregel?
 
+De halve klas krijgt een kaartje waarop locatie delen al aan staat, de andere helft een kaartje waarop het uit staat. Wat doen ze? Pas daarna hoort de klas dat ze zelf het onderzoek was. Is het verschil echt, of gewoon toeval? De leerlingen schudden de kaartjes opnieuw om dat uit te zoeken. Daarna zetten ze zelf een onderzoek op en schrijven ze een conclusie die niet te veel beweert.
+
 | | |
 | --- | --- |
 | **Code** | Q3.2 |

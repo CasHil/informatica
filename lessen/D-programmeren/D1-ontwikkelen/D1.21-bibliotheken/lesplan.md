@@ -1,5 +1,7 @@
 # Lesplan D1.21: Bibliotheken gebruiken
 
+Een willekeurige naam kiezen, een wortel trekken of een lijst schudden: moet je dat allemaal zelf programmeren? Met een kaart van acht kant-en-klare functies zoeken tweetallen zelf de goede regel code. Ze leren wat `import` doet en hoe je in documentatie opzoekt wat een functie krijgt en teruggeeft. Dat laatste is nodig, want sommige functies geven niets terug.
+
 | | |
 | --- | --- |
 | **Code** | D1.21 |

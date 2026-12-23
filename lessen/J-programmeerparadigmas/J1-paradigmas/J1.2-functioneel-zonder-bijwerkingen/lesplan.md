@@ -1,5 +1,7 @@
 # Lesplan J1.2: Functioneel, functies zonder bijwerkingen
 
+Je geeft een lijst met punten aan een functie en krijgt een nieuwe lijst terug. Maar je oude lijst is ook veranderd! Bijna niemand voorspelt dat. Stap voor stap ziet de klas waarom: twee namen, één lijst. De leerlingen leren zo wat een bijwerking is. Ze herkennen functies die er geen hebben, en herschrijven een functie zodat jouw lijst blijft zoals hij was.
+
 | | |
 | --- | --- |
 | **Code** | J1.2 |

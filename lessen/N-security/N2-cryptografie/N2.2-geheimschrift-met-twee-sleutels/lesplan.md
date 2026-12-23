@@ -1,5 +1,7 @@
 # Lesplan N2.2: Geheimschrift met twee sleutels
 
+Zes vrienden willen elkaar geheime berichten sturen, en elk tweetal heeft een eigen sleutel nodig. Hoeveel zijn dat er? Vijftien, en met een hele school loopt het compleet uit de hand. Met een open slot en een eigen sleutel per persoon is het probleem weg. De leerlingen ontdekken met een wedstrijd waarom zo'n slot openbaar mag zijn, en kiezen wat in welke situatie past.
+
 | | |
 | --- | --- |
 | **Code** | N2.2 |

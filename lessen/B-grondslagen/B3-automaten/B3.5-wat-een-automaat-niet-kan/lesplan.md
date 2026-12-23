@@ -1,5 +1,7 @@
 # Lesplan B3.5: Wat een eindige automaat niet kan
 
+Tweetallen tekenen een automaat die ab en aabb goedkeurt. Bij aaabbb loopt hij vast. Een grotere automaat helpt maar even, want er is altijd een woord dat nog langer is. Waarom dat zo is, beredeneren de leerlingen met het duivenhokargument: meer woorden dan toestanden, dus twee ervan komen in dezelfde toestand uit. Daarna kunnen ze van een taal zeggen of een automaat hem ooit kan herkennen.
+
 | | |
 | --- | --- |
 | **Code** | B3.5 |

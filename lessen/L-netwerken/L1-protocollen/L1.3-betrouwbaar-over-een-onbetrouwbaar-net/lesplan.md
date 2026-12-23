@@ -1,5 +1,7 @@
 # Lesplan L1.3: Betrouwbaar over een onbetrouwbaar net
 
+Een woord van zes letters, op zes strookjes, door de handen van een leerling die er af en toe eentje laat verdwijnen. In de eerste ronde mag alleen de zender iets sturen, en hij weet niet wat er aankwam. In de tweede ronde mag de ontvanger antwoorden. De groepjes vinden zelf uit wat je dan afspreekt. Daarna kiezen ze wanneer zekerheid belangrijk is en wanneer snelheid.
+
 | | |
 | --- | --- |
 | **Code** | L1.3 |

@@ -1,5 +1,7 @@
 # Lesplan H1.6: Regels bewaken: sleutels en beperkingen
 
+Een lid zonder naam, een uitlening van iemand die niet bestaat: de database van vorige les vindt het allemaal prima. De klas voorspelt bij vijf rijen of ze worden toegelaten, en schrikt van wat erdoor komt. Daarna geven de leerlingen de database regels mee. Ze bouwen hem opnieuw op en bewijzen met foute rijen dat hij nu nee zegt.
+
 | | |
 | --- | --- |
 | **Code** | H1.6 |

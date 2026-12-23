@@ -1,5 +1,7 @@
 # Lesplan G2.2: Een Turingmachine programmeren
 
+"Lees." "Een één." "Schrijf een nul, ga naar links." De ene leerling geeft opdrachten met zijn rug naar het papier, de ander wijst en schrijft. Samen moeten ze bij een binair getal één optellen. Wat moest je daarvoor onthouden? Dat worden de toestanden van je machine. Daarna maken de leerlingen zelf een regeltabel en testen ze die ook met een getal waar het misgaat.
+
 | | |
 | --- | --- |
 | **Code** | G2.2 |

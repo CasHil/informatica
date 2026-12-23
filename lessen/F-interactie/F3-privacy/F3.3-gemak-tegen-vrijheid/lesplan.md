@@ -1,5 +1,7 @@
 # Lesplan F3.3: Gemak tegen vrijheid, een dilemma
 
+Een school wil een deur die je gezicht herkent. Handig, maar het systeem kan steeds meer, en bij elke stap kiest iedereen: doe ik nog mee? De een stopt bij stap twee, de ander doet alles mee, en allebei hebben ze goede redenen. Dat is een dilemma. De leerlingen zoeken uit wie er belang bij heeft, bedenken voorwaarden en onderbouwen hun keuze, ook tegen het beste argument van de ander.
+
 | | |
 | --- | --- |
 | **Code** | F3.3 |
