@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "sha": "7295516deed4661c91d55acc6a3da580b5ecc74c",
+  "baseSha": "2c6857e183686f57a7fb2e8da1c49be9854e00cb",
+  "preview": "https://pr-53.informatica-3jf.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "Domain O says what the class will do and what to arrange",
+      "path": "/domein/o/",
+      "options": {},
+      "steps": [
+        "Then see \"Waarom vind je de ene knop meteen en zoek je je naar de andere suf?\"",
+        "Then see \"Voor je begint\""
+      ],
+      "before": {
+        "clip": "1-before.gif",
+        "held": false,
+        "error": "Expected to see \"Waarom vind je de ene knop meteen en zoek je je naar de andere suf?\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.gif",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "title": "Lesson O2.2 opens with an introduction",
+      "path": "/les/O2.2/",
+      "options": {},
+      "steps": [
+        "Then see \"De hele klas kijkt naar dezelfde test van Yara, met een klok erbij.\""
+      ],
+      "before": {
+        "clip": "2-before.gif",
+        "held": false,
+        "error": "Expected to see \"De hele klas kijkt naar dezelfde test van Yara, met een klok erbij.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "2-after.gif",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/les/B1.1/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/les/B1.1/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/les/B1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/lesmodel/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/lesmodel/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/lesmodel/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/bronnen/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/bronnen/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "path": "/bronnen/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
