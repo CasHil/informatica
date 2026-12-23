@@ -6,10 +6,10 @@
 | **Domein** | G Algoritmiek, berekenbaarheid en logica (keuzethema), subdomein G2 Berekenbaarheid (met G1 Complexiteit als stof) |
 | **Eindtermen** | G1 (complexiteit van algoritmen: havo klassieke moeilijke problemen herkennen en omgaan met onhaalbare groei, vwo het verschil tussen exponentieel en polynomiaal uitleggen), G2 (berekeningen karakteriseren op verschillende abstractieniveaus; klassieke onberekenbare problemen herkennen) |
 | **Niveau** | havo en vwo, met eigen eisen per onderdeel in het beoordelingsmodel |
-| **Duur** | 50 minuten; eindopdracht. De les sluit thema G voor het schoolexamen af, samen met het practicum G2.4 |
+| **Duur** | 50 minuten; eindopdracht. De les sluit G1 en G2 voor het schoolexamen af, samen met het practicum G2.4 |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | G2.4 Practicum: een moeilijk probleem aanpakken |
-| **Volgende les** | geen les meer in thema G voor het schoolexamen (vwo volgt G1.6 en G3.1 apart) |
+| **Volgende les** | G3.1 Logica: eigenschappen van een programma in formules (staat los van G1 en G2) |
 | **Voorkennis** | het stopprobleem (G2.3); de Turingmachine en de abstractieniveaus Python, machinetaal en Turingmachine (G2.1, G2.2); haalbaar als "binnen de tijd die je wilt wachten", 10⁹ stappen per seconde, polynomiaal en exponentieel (G1.1, G1.2); alle routes en het aantal routes (G1.3); rugzak, kleuren, kandidaat en nakijken (G1.4); de gulzige regel en de kwaliteit in procenten (G1.5); de meetkaart, de factor en de grens van een minuut (G2.4) |
 
 **De eindopdracht in het kort.** Elke leerling schrijft een advies aan drie mensen: Yara (haalbaar), Sam (te traag) en Noor (onmogelijk). Bij Sam gebruikt de leerling de eigen meetkaart uit G2.4. Het advies telt samen met het practicum voor het cijfer van thema G; het beoordelingsmodel staat onder Zelfstandig werken, een korte versie op het werkblad.
@@ -300,7 +300,7 @@ Dezelfde afspraken als bij het eigen programma, korter.
 
 Het briefje telt niet mee voor het cijfer. Wie bij vraag 1 "te traag" schrijft, krijgt bij het gesprek over casus 3 een extra vraag. Neem de adviezen en de meetkaarten in: ze horen bij het cijfer.
 
-**Slide 14, 1 minuut.** Thema G is af: "Wat kan, wat kan niet, wat kost het?" Vwo volgt G1.6 en G3.1 later apart.
+**Slide 14, 1 minuut.** G1 en G2 zijn af: "Wat kan, wat kan niet, wat kost het?" G3.1 (logica) volgt nog en staat los hiervan.
 
 ## Differentiatie havo/vwo
 

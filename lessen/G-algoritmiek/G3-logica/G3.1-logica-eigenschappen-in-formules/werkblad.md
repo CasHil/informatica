@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Opdracht 1 doe je samen met de klas. Daarna werk je zelf. Basisroute: opdracht 2 en 3. Verdiepingsroute: opdracht 3 en 4. Klaar? Basis gaat verder met opdracht 4, verdieping met opdracht 5.
+Opdracht 1 doe je samen met de klas. Daarna werk je zelf. Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4. Klaar? Havo gaat verder met opdracht 4, vwo met opdracht 5.
 
 > **Zo lees je een formule.** **W** betekent waar, **O** onwaar. De tekens zijn ¬ (niet), ∧ (en), ∨ (of) en → (als, dan). Eerst komt ¬, dan ∧, dan ∨ en dan →; twijfel je, zet dan haakjes.
 
@@ -22,7 +22,7 @@ Schrijf bij elke zin de formule.
 
 Vast? Schrijf eerst op welke stellingen in de zin staan en geef ze een letter. Zoek dan het woord tussen de stellingen: en, of of als-dan.
 
-## Opdracht 2: waarheidstabellen invullen (5 minuten)
+## Opdracht 2: waarheidstabellen invullen (havo, 5 minuten)
 
 **a.** Vul de tabel in.
 
@@ -71,7 +71,7 @@ De eis is r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d bedoelen 
 
 **g.** Leg uit waarom het goed is dat je hier alle gevallen kunt nalopen.
 
-## Opdracht 4: twee wetten met tabellen (5 minuten)
+## Opdracht 4: twee wetten met tabellen (vwo, 5 minuten)
 
 **a.** Vul de tabel in.
 
@@ -97,7 +97,7 @@ De eis is r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d bedoelen 
 
 **e.** "Als het regent, is de straat nat" is p → q. Beschrijf een situatie waarin die zin klopt, maar de omgekeerde zin ("Als de straat nat is, regent het") niet.
 
-## Opdracht 5: twee eisen die elkaar tegenspreken
+## Opdracht 5: twee eisen die elkaar tegenspreken (vwo)
 
 Een lift moet aan twee eisen voldoen. Eis 1: o → ¬r (overbelast, dan niet rijden). Eis 2: k → r (knop ingedrukt, dan rijden).
 

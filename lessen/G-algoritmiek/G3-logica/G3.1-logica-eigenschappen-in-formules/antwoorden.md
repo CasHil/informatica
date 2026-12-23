@@ -10,7 +10,7 @@
 
 Veelgemaakte fouten: bij c is d → r fout (dat zegt dat de lift altijd rijdt als de deur dicht is). Bij a is ¬(k ∧ o) fout (de ontkenning gaat over de hele combinatie).
 
-## Opdracht 2
+## Opdracht 2 (havo)
 
 **a.**
 
@@ -46,7 +46,7 @@ De eis is alleen onwaar als de lift overbelast is en toch rijdt.
 
 **e en f.** Voorspelling: één tegenvoorbeeld (zie b en c). Eerste keer: `Tegenvoorbeeld: False False True`. Na de verbetering: geen uitvoer. **g.** Met drie ja-nee-invoeren zijn er maar 2³ = 8 gevallen. Dan kun je alle gevallen nalopen en niet alleen een paar tests doen; bij gewone getallen kan dat niet. (Het bestand `lift.py` bevat de eerste versie.)
 
-## Opdracht 4
+## Opdracht 4 (vwo)
 
 **a.**
 
@@ -70,7 +70,7 @@ De eis is alleen onwaar als de lift overbelast is en toch rijdt.
 
 **e.** De straat is nat zonder regen: een schoonmaakwagen of een sproeier heeft de straat nat gemaakt. De straat is nat (q waar), het regent niet (p onwaar): p → q klopt, q → p niet. Dat is rij 3.
 
-## Opdracht 5
+## Opdracht 5 (vwo)
 
 **a.**
 

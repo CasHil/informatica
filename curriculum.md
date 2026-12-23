@@ -17,7 +17,7 @@ Wat daaruit volgt:
 - Informatica heeft **geen centraal examen**. Het hele vak wordt afgesloten met het schoolexamen. Er is daarom geen syllabus van het CvTE; het examenprogramma en de SLO-handreiking zijn de norm.
 - **Kernprogramma** (verplicht voor iedereen): domein A Vaardigheden en de domeinen B tot en met F.
 - **Keuzethema's**: domeinen G tot en met R. **Havo** doet er twee: één uit G tot en met N en één uit O tot en met R. **Vwo** doet er vier, met minstens één uit elke groep.
-- **Havo en vwo** hebben bijna dezelfde eindtermen. De verschillen: vwo doet twee keuzethema's meer, A4 vraagt van vwo dat ze het eigen handelen kritisch analyseren aan de hand van ethische dilemma's, A6 voegt wetenschappelijke contexten toe, en bij G1 is de vwo-eindterm zwaarder (exponentieel tegenover polynomiaal). In de handreiking staan G3 Logica en H3 Linked data cursief; deze kaart behandelt ze als vwo-stof. **[open: per keuzedomein in de pdf van het examenprogramma nalopen welke subdomeinen alleen voor vwo gelden; de pdf was vanuit deze sessie niet letterlijk te lezen]**
+- **Havo en vwo** hebben bijna dezelfde eindtermen. Het [examenprogramma](https://wetten.overheid.nl/BWBR0022061/2026-10-01#Bijlage1) (bijlage 1, geraadpleegd op 23 december 2026) zet "in het havo-programma" of "in het vwo-programma" bij elk verschil. Dat zijn er vijf: vwo doet twee keuzethema's meer; bij Onderzoeken voert havo een onderzoek uit volgens instructies en werkt vwo de onderzoeksvraag zelf uit; A4 vraagt van vwo dat ze het eigen handelen kritisch analyseren aan de hand van ethische dilemma's; A6 voegt voor vwo wetenschappelijke contexten toe; en bij G1 is de vwo-eindterm zwaarder (exponentieel tegenover polynomiaal). Geen enkel subdomein is alleen voor vwo, ook G3 Logica en H3 Linked data niet. Lessen met niveau v zijn een eigen verdieping.
 - De eindtermen zijn globaal geformuleerd. De indeling in lessen hieronder is een eigen uitwerking, geen voorschrift.
 
 ## Uren
@@ -26,8 +26,8 @@ Wat daaruit volgt:
 | --- | --- | --- |
 | Studielast van het vak | 320 SLU | 440 SLU |
 | Kernprogramma in deze kaart | 104 lessen | 110 lessen |
-| Keuzethema's in deze kaart | 2 × 10 lessen | 4 × 12 lessen |
-| Totaal aantal lessen voor één leerling | 124 | 158 |
+| Keuzethema's in deze kaart | 20 tot 22 lessen | 4 × 12 lessen |
+| Totaal aantal lessen voor één leerling | 124 tot 126 | 158 |
 
 De studielast is contacttijd plus zelfstudie. 124 lessen van 50 minuten is ongeveer 103 klokuren; de rest van de 320 SLU is huiswerk, practicum en het eindproject buiten de les. Voor vwo is 158 lessen ongeveer 132 klokuren van de 440. **[open: aantal contacturen per week en per leerjaar verschilt per school; de kaart gaat uit van 2 à 3 lessen per week]**
 
@@ -202,7 +202,7 @@ Hier komen de vaardigheden van domein A samen, in een product voor een echte geb
 
 ## Keuzethema's
 
-Elk thema heeft 10 lessen voor havo en vwo en 2 verdiepende lessen voor vwo (les 11 en 12). Les 9 en 10 zijn steeds een practicum of een kleine eindopdracht waarmee het thema voor het schoolexamen kan worden afgesloten.
+Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende voor vwo (les 11 en 12). Thema G heeft 11 lessen voor havo en thema H 12, omdat G3 en H3 ook bij het havo-programma horen. Les 9 en 10 zijn steeds een practicum of een kleine eindopdracht waarmee het thema voor het schoolexamen kan worden afgesloten.
 
 ### Groep 1: G tot en met N
 
@@ -221,7 +221,7 @@ Elk thema heeft 10 lessen voor havo en vwo en 2 verdiepende lessen voor vwo (les
 | G2.4 | [Practicum: een moeilijk probleem aanpakken](lessen/G-algoritmiek/G2-berekenbaarheid/G2.4-practicum-moeilijk-probleem/lesplan.md) | hv |
 | G2.5 | [Eindopdracht: is dit probleem haalbaar?](lessen/G-algoritmiek/G2-berekenbaarheid/G2.5-eindopdracht-haalbaar/lesplan.md) | hv |
 | G1.6 | [P en NP: makkelijk te controleren, moeilijk te vinden](lessen/G-algoritmiek/G1-complexiteit/G1.6-p-en-np/lesplan.md) | v |
-| G3.1 | [Logica: eigenschappen van een programma in formules](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | v |
+| G3.1 | [Logica: eigenschappen van een programma in formules](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | hv |
 
 #### H: Databases
 
@@ -237,8 +237,8 @@ Elk thema heeft 10 lessen voor havo en vwo en 2 verdiepende lessen voor vwo (les
 | H2.2 | [Welk paradigma past bij welke toepassing?](lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij/lesplan.md) | hv |
 | H2.3 | [Practicum: een database voor een echte situatie](lessen/H-databases/H2-paradigmas/H2.3-practicum-database-voor-echte-situatie/lesplan.md) | hv |
 | H2.4 | [Eindopdracht: model, database en verantwoording](lessen/H-databases/H2-paradigmas/H2.4-eindopdracht-model-database-verantwoording/lesplan.md) | hv |
-| H3.1 | [Linked data: gegevens die naar elkaar wijzen](lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen/lesplan.md) | v |
-| H3.2 | [Bronnen combineren met SPARQL](lessen/H-databases/H3-linked-data/H3.2-bronnen-combineren-met-sparql/lesplan.md) | v |
+| H3.1 | [Linked data: gegevens die naar elkaar wijzen](lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen/lesplan.md) | hv |
+| H3.2 | [Bronnen combineren met SPARQL](lessen/H-databases/H3-linked-data/H3.2-bronnen-combineren-met-sparql/lesplan.md) | hv |
 
 #### I: Cognitive computing
 

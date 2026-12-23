@@ -10,7 +10,7 @@
 
 **b.** Vijf knopen: leerling7, "Daan", klas4b, leerling9, "Yara". klas4b staat één keer, met twee pijlen die erop uitkomen. Wie klas4b twee keer tekent, krijgt zes knopen: dat is fout, want hetzelfde adres is hetzelfde ding.
 
-## Opdracht 2
+## Opdracht 2 (havo)
 
 **a.** leerling5 en leerling31.
 
@@ -40,7 +40,7 @@ Veelgemaakte fouten: de punt vergeten, aanhalingstekens om een ding zetten (`"ex
 
 **c.** Allebei hetzelfde adres gebruiken (`ex:utrecht`), of een extra feit toevoegen dat zegt dat ze hetzelfde zijn.
 
-## Opdracht 5
+## Opdracht 5 (vwo)
 
 **a.** 
 ```turtle
@@ -58,7 +58,9 @@ De puntkomma betekent: zelfde onderwerp, nieuw predicaat en object. Alleen de la
 
 **a.** `leerling12` en `leerling7`, elk op een eigen regel.
 
-**b.** 
+**b.** `if feit[1] == "woontIn" and feit[2] == "houten":` Uitvoer: `leerling31`.
+
+**c.** (vwo)
 ```python
 for feit in triples:
     if feit[1] == "woontIn" and feit[2] == "utrecht":
@@ -68,7 +70,7 @@ for feit in triples:
 ```
 Uitvoer: `Sam` en `Daan`. De binnenste lus zoekt bij hetzelfde onderwerp de triple met predicaat `naam`.
 
-**c.** 
+**d.** (vwo)
 ```python
 dingen = []
 for feit in triples:
