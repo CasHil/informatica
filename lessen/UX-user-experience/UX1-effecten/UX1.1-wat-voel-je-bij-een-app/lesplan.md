@@ -1,5 +1,7 @@
 # Lesplan UX1.1: Wat voel je bij een app?
 
+Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven.
+
 | | |
 | --- | --- |
 | **Code** | UX1.1 |

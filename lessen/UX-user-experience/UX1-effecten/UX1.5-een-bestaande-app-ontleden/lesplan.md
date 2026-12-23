@@ -1,5 +1,7 @@
 # Lesplan UX1.5: Een bestaande app ontleden
 
+Hoeveel keuzes heeft de ontwerper van dit scherm gemaakt? De leerlingen tellen er een paar, en jij laat er acht zien. Twee daarvan staan er niet eens: er is geen klok, en er komt nooit een einde aan de filmpjes. Ook weglaten is dus een keuze. De klas haalt daarna een app uit elkaar, voorspelt wat elke keuze doet en vraagt zich af voor wie dat eigenlijk goed is.
+
 | | |
 | --- | --- |
 | **Code** | UX1.5 |

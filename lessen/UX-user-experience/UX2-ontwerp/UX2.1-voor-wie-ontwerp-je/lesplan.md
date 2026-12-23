@@ -1,5 +1,7 @@
 # Lesplan UX2.1: Voor wie ontwerp je? Persona's en scenario's
 
+Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft.
+
 | | |
 | --- | --- |
 | **Code** | UX2.1 |

@@ -1,5 +1,7 @@
 # Lesplan UX1.3: Gewoontes bouwen: haken en beloningen
 
+Twee apps geven sterren als je tikt. Bij de ene weet je precies wanneer, bij de andere niet. Dan stoppen de sterren. Bij welke app tik je het langst door? De klas voelt zelf waarom onzekerheid zo lastig los te laten is. De leerlingen halen een app waar je steeds naar terugkeert uit elkaar in vier delen, en ontwerpen dan iets wat helpt bij een gewoonte die de gebruiker zelf wil.
+
 | | |
 | --- | --- |
 | **Code** | UX1.3 |

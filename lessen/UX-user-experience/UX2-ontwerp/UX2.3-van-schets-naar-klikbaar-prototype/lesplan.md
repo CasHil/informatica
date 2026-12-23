@@ -1,5 +1,7 @@
 # Lesplan UX2.3: Van schets naar klikbaar prototype
 
+De klas zegt waar je moet tikken. Afspraak maken, woensdag, bevestigen. En dan gebeurt er niets. Wat is hier stuk? De leerlingen ontdekken dat een knop alleen werkt als hij de naam van een bestaand scherm noemt. Met dat idee maken ze van hun schets een prototype waar je echt op kunt klikken. Ze controleren ook of geen enkele knop doodloopt en elk scherm te bereiken is.
+
 | | |
 | --- | --- |
 | **Code** | UX2.3 |

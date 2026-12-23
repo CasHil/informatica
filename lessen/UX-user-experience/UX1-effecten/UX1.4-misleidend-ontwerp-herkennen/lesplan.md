@@ -1,5 +1,7 @@
 # Lesplan UX1.4: Misleidend ontwerp herkennen
 
+Aanmelden bij Sportvos kost drie schermen. Opzeggen acht. De klas klikt mee en komt een grote knop voor pauzeren tegen, een piepklein linkje en een zin die op je schuldgevoel werkt. Dat is geen slordigheid. De leerlingen leren drie soorten misleiding herkennen en ontdekken waar eerlijk overtuigen ophoudt, met vragen die ze ook op hun eigen telefoon kunnen gebruiken.
+
 | | |
 | --- | --- |
 | **Code** | UX1.4 |
