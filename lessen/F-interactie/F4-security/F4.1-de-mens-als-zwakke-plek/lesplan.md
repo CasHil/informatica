@@ -1,5 +1,7 @@
 # Lesplan F4.1: De mens als zwakke plek (social engineering)
 
+Zes berichten: echt of nep? De klas stemt en laat zich ook een keer foppen door een echt bericht. Een link bewijst dus niets. Wat de neppe berichten wel gemeen hebben, is dat ze je haast geven, bang maken of iets beloven. De leerlingen herkennen die trucs, leren drie vaste stappen om te reageren en bespreken waarom iemand die erin trapt dat vaak liever verzwijgt.
+
 | | |
 | --- | --- |
 | **Code** | F4.1 |

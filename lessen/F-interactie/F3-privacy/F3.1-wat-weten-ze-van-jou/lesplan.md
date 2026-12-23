@@ -1,5 +1,7 @@
 # Lesplan F3.1: Wat weten ze van jou?
 
+Daans rooster is geen geheim. Zijn plekken, zijn aankopen en wat andere gegevens komen er één voor één bij, en elke keer geeft de klas een cijfer: hoe privé is dit? Dat cijfer stijgt, terwijl er nooit iets echt gevoeligs bij kwam. De leerlingen trekken zelf conclusies over iemand, zeggen hoe zeker die zijn en zien waarom een bestand zonder namen toch over een persoon kan gaan.
+
 | | |
 | --- | --- |
 | **Code** | F3.1 |

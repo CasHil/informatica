@@ -1,5 +1,7 @@
 # Lesplan F2.2: Aandacht, algoritmen en sociale media
 
+Je kiest twee onderwerpen en de feed doet de rest. Na acht rondes gaat nog maar een kwart van de berichten over jouw keuze, want ophef houdt je langer vast. Zet je het doel anders, dan verandert de hele feed. De leerlingen ontdekken waarom een gratis app op kijktijd stuurt. Ze onderzoeken wat er over filterbubbels te bewijzen is en verdedigen een eigen standpunt.
+
 | | |
 | --- | --- |
 | **Code** | F2.2 |

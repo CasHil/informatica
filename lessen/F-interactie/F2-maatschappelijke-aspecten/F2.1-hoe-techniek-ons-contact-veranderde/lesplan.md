@@ -1,5 +1,7 @@
 # Lesplan F2.1: Hoe techniek ons contact veranderde
 
+Brief, telegram, telefoon, sms, chat, videobellen: wat kwam wanneer? Tweetallen leggen de kaarten op volgorde en daarna nog drie keer opnieuw, op snelheid, bereik en hoelang een bericht bewaard blijft. Dan blijkt dat contact na de telefoon niet meer sneller werd, maar wel anders. De leerlingen scheiden wat techniek kan van wat mensen ervan maken, en proberen dat uit op e-mail.
+
 | | |
 | --- | --- |
 | **Code** | F2.1 |

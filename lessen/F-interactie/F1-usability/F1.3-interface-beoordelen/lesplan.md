@@ -1,5 +1,7 @@
 # Lesplan F1.3: Een interface beoordelen en verbeteren
 
+Bestel een tosti met Pauzehap, de nog niet voltooide app van een schoolkantine. Dat valt tegen. Iedereen zoekt eerst in stilte naar problemen, en niemand vindt ze alle acht. Samen lukt het wel. Daarna beoordelen de leerlingen hoe erg elk probleem is en schetsen ze een verbetering die het echt oplost. Zo leren ze een app beoordelen met meer dan alleen hun smaak.
+
 | | |
 | --- | --- |
 | **Code** | F1.3 |

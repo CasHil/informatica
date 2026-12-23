@@ -1,5 +1,7 @@
 # Lesplan F3.2: Jouw rechten: de AVG
 
+Een sportclub heeft je mailadres verkeerd en een bedrijf weet meer over je dan je wilt. Wat zou je willen eisen? De klas schrijft het in eigen woorden op en ontdekt dat bijna al die wensen al in de wet staan, de AVG. De leerlingen kiezen het recht dat bij een situatie past, beoordelen of toestemming geldig is en schrijven een verzoek om hun gegevens in te zien.
+
 | | |
 | --- | --- |
 | **Code** | F3.2 |
