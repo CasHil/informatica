@@ -1,5 +1,7 @@
 # Lesplan Q1.2: Werk, economie en automatisering
 
+Noor werkt 36 uur in een supermarkt, en er komen zelfscankassa's. Is ze haar baan kwijt? De leerlingen halen haar week uit elkaar en zien dat een baan uit veel verschillende taken bestaat. Sommige neemt een machine over, andere niet. Ze berekenen welk deel verdwijnt en bedenken wat er met die uren gebeurt. Ook snappen ze waarom kranten zulke verschillende cijfers noemen.
+
 | | |
 | --- | --- |
 | **Code** | Q1.2 |

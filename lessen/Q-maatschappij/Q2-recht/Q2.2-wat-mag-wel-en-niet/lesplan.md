@@ -1,5 +1,7 @@
 # Lesplan Q2.2: Wat mag wel en niet, computercriminaliteit en aansprakelijkheid
 
+Daan loopt even weg en zijn laptop staat nog aan. Sam kijkt mee, of leest zijn berichten, of wil hem juist helpen. In welke versie is Sam strafbaar? De leerlingen beslissen vier keer en ontdekken dat het draait om toestemming en opzet. Daarna zoeken ze uit wanneer je schade moet betalen, ook als je het niet expres deed, en wat je doet als je een gat in een systeem vindt.
+
 | | |
 | --- | --- |
 | **Code** | Q2.2 |

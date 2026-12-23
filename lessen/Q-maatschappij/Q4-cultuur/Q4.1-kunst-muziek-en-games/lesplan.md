@@ -1,5 +1,7 @@
 # Lesplan Q4.1: Kunst, muziek en games in een digitale wereld
 
+Acht nummers, allemaal even goed, en veertig luisteraars. Zien ze niet wat anderen kiezen, dan blijven de nummers dicht bij elkaar. Zien ze dat wel, dan loopt er één ver vooruit, en elke keer een ander. Kwaliteit is dus niet het hele verhaal. De leerlingen zoeken uit waar techniek invloed heeft op muziek, kunst en games, en kiezen een stelling voor hun eindopdracht.
+
 | | |
 | --- | --- |
 | **Code** | Q4.1 |

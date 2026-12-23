@@ -1,5 +1,7 @@
 # Lesplan Q1.4: Voorspellen, wat doet deze techniek over tien jaar?
 
+De auto werd betaalbaar. Bedenk een gevolg, en dan een gevolg van dat gevolg. Het eerste weet iedereen wel, het tweede verrast de klas. Daarna gaat het over nu: wat als bussen zonder chauffeur rijden? De leerlingen maken een keten van gevolgen, zeggen erbij hoe zeker ze zijn en bedenken waaraan je over een paar jaar kunt zien of ze gelijk hadden.
+
 | | |
 | --- | --- |
 | **Code** | Q1.4 |

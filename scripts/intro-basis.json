@@ -1,4 +1,4 @@
 {
- "lessen": ["Q1.1", "Q1.2", "Q1.3", "Q1.4", "Q1.5", "Q2.1", "Q2.2", "Q2.3", "Q3.1", "Q3.2", "Q4.1", "Q4.2", "R1.1", "R1.2", "R1.3", "R1.4", "R1.5", "R2.1", "R2.2", "R2.3", "R2.4", "R2.5", "R2.6", "R2.7", "UX1.1", "UX1.2", "UX1.3", "UX1.4", "UX1.5", "UX1.6", "UX2.1", "UX2.2", "UX2.3", "UX2.4", "UX2.5", "UX2.6"],
- "domeinen": ["Q-maatschappij", "R-computational-science", "UX-user-experience"]
+ "lessen": ["R1.1", "R1.2", "R1.3", "R1.4", "R1.5", "R2.1", "R2.2", "R2.3", "R2.4", "R2.5", "R2.6", "R2.7", "UX1.1", "UX1.2", "UX1.3", "UX1.4", "UX1.5", "UX1.6", "UX2.1", "UX2.2", "UX2.3", "UX2.4", "UX2.5", "UX2.6"],
+ "domeinen": ["R-computational-science", "UX-user-experience"]
 }
