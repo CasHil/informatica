@@ -1,5 +1,7 @@
 # Lesplan I3.2: Eindopdracht, een toepassing bouwen en beoordelen
 
+"Ons model haalt 98 procent." Klinkt goed, tot je leest dat het alleen op de eigen tekeningen is getest. De klas vergelijkt twee verslagen en ontdekt wat een eerlijk verslag nodig heeft. Daarna kiezen de leerlingen een probleem voor hun eindopdracht en maken ze een planning. Ze bouwen een toepassing met een eigen model en vertellen ook wat het niet kan.
+
 | | |
 | --- | --- |
 | **Code** | I3.2 |

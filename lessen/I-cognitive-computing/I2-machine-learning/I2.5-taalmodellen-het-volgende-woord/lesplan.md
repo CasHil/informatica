@@ -1,5 +1,7 @@
 # Lesplan I2.5: Taalmodellen, het volgende woord voorspellen
 
+"Ik ga vanavond naar de …" Iedereen vult een woord in, en veel leerlingen schrijven hetzelfde. Een taalmodel doet dat ook: het telt wat er vaak volgt. De klas maakt zo'n telling van een kort verhaaltje over een kat en een hond, en bouwt er woord voor woord een nieuwe zin mee. Die klinkt goed en is toch niet waar. De leerlingen kunnen daarna uitleggen hoe dat komt.
+
 | | |
 | --- | --- |
 | **Code** | I2.5 |

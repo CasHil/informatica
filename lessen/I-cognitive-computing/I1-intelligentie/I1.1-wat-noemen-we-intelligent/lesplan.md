@@ -1,5 +1,7 @@
 # Lesplan I1.1: Wat noemen we intelligent?
 
+P en Q geven antwoord op dezelfde vragen, en een van de twee is een programma. Maar wie? De klas stemt en leest daarna verder. Bij een vraag die niemand heeft voorzien, valt P door de mand: het zijn vier vaste regels. Zo vinden de leerlingen een goede test voor intelligent gedrag. Aan het eind herkennen ze het verschil tussen vaste regels en kunstmatige intelligentie.
+
 | | |
 | --- | --- |
 | **Code** | I1.1 |

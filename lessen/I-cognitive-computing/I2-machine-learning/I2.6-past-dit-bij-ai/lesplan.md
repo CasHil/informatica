@@ -1,5 +1,7 @@
 # Lesplan I2.6: Past dit probleem bij AI? Vooroordelen en grenzen
 
+Regels, een model of een mens: wie laat je dit doen? De klas kiest bij zes problemen, en bij een paar worden de leerlingen het niet eens. Uit dat gesprek komen drie vragen die je vooraf kunt stellen. Daarna onderzoeken ze een model dat oude besluiten nadoet, met het vooroordeel erbij. Ze ontdekken waarom een kolom weghalen dat niet altijd oplost.
+
 | | |
 | --- | --- |
 | **Code** | I2.6 |

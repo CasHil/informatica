@@ -1,5 +1,7 @@
 # Lesplan I1.2: Waarnemen, leren, redeneren, handelen
 
+Een zelfrijdende auto ziet een fietser. Wat moet er dan allemaal gebeuren voordat hij remt? De leerlingen schrijven zo veel mogelijk stappen op en verdelen die samen over vier vakken: waarnemen, leren, redeneren en handelen. Eén vak blijft bijna leeg, want hoe weet die auto eigenlijk wat een fietser is? Daarna herkennen ze de vier processen in andere systemen.
+
 | | |
 | --- | --- |
 | **Code** | I1.2 |

@@ -1,5 +1,7 @@
 # Lesplan I2.1: Regels schrijven of laten leren
 
+Schrijf één regel die spam herkent. "Gratis", roept de halve klas. Dan komen er zes nieuwe berichten, en de regel van bijna iedereen laat iets door of houdt een gewoon bericht tegen. Kan een programma het zelf leren? De leerlingen tellen in tien voorbeelden welke woorden bij spam horen en geven elk woord een score. Daarna beoordelen ze berichten zoals de computer dat doet.
+
 | | |
 | --- | --- |
 | **Code** | I2.1 |

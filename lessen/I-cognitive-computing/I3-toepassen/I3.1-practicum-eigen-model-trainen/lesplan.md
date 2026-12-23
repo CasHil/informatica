@@ -1,5 +1,7 @@
 # Lesplan I3.1: Practicum, een eigen model trainen
 
+Welke vakjes van een raster verraden dat iemand een T tekende, en geen L? De leerlingen kleuren hun voorspelling in en zien daarna wat een model zelf ontdekt. Dan bouwen ze het na, met hun eigen tekeningen als voorbeelden. Het werkt prachtig, tot het de tekeningen van een ander tweetal krijgt. Aan het eind verklaren ze een fout van hun model met de getallen in het raster.
+
 | | |
 | --- | --- |
 | **Code** | I3.1 |
