@@ -1,4 +1,7 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+const REPO = join(import.meta.dirname, '..')
 import { after, test } from 'node:test'
 import { maakProefsite } from './proefsite.ts'
 
@@ -49,6 +52,16 @@ test('domein: intro, voorbereiding met links, eindtermen van SLO en lessen per u
   assert.deepEqual(alle(site.pagina('/domein/s/'), /<li><span class="letter">(\w+)<\/span>/g), ['A2'])
   assert.deepEqual(alle(site.pagina('/domein/ux/'), /<li><span class="letter">(\w)\d<\/span>/g).filter((l) => l !== 'P'), [])
   heeft(site.pagina('/domein/ux/'), 'P1 bij SLO')
+})
+
+test('domein: elke eindterm staat met naam, tekst en link zoals SLO hem schrijft, met bron en datum', () => {
+  const slo = JSON.parse(readFileSync(join(REPO, 'eindtermen.json'), 'utf8'))
+  const b1 = slo.eindtermen.B1
+  const b = site.pagina('/domein/b/')
+  heeft(b, `<h3>${b1.naam}</h3>`, `<p><a href="${b1.url}" rel="noopener">B1 bij SLO</a></p>`, `<a href="${slo.bron}" rel="noopener">handreiking schoolexamen van SLO</a>, geraadpleegd op ${slo.geraadpleegd}.`)
+  assert.ok(b.includes(b1.tekst.slice(0, 40)), 'de tekst van de eindterm staat op de pagina')
+  assert.ok(b.indexOf('<h2>Voor je begint</h2>') < b.indexOf('<h2>Eindtermen</h2>'), 'voorbereiding komt voor de eindtermen')
+  assert.equal(b.split('<h2>Eindtermen</h2>').length, 2)
 })
 
 test('les: kop, knoppen, visualisaties en buren', () => {
