@@ -34,13 +34,12 @@ function mutate(target, ranges) {
     commandRunner: { command: 'node --test "test/**/*.test.{mjs,ts,mts}"' },
     mutate: ranges,
     ignorePatterns: ['/dist', '/shots', '/slidev-brand/theme/node_modules'],
-    tsconfigFile: 'none',
     thresholds: { high: 100, low: 100, break: 100 },
     reporters: ['clear-text'],
     clearTextReporter: { reportTests: false, reportMutants: true, reportScoreTable: false },
     tempDirName: '.stryker-tmp',
     cleanTempDir: 'always',
-    concurrency: 4,
+    concurrency: 2,
   }))
   console.log(`${target}: mutating ${ranges.join(', ')}`)
   return spawnSync(join(here, 'node_modules/.bin/stryker'), ['run', config], { cwd: join(repo, target), stdio: 'inherit' }).status
