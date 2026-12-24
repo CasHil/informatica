@@ -347,7 +347,7 @@ const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.
 //   letter badge.
 const cellen = (rij) => [...rij.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map((m) => m[1].trim())
 const rijen = (tabel) => [...tabel.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((m) => cellen(m[1]))
-const zonderTags = (h) => h.replace(/<[^>]+>/g, '')
+const zonderTags = (h) => [...h.matchAll(/(?:^|>)([^<]*)/g)].map((m) => m[1]).join('')
 
 function feitenKaart(html) {
   return html.replace(/<div class="tabel"[^>]*><table>\s*<thead>\s*<tr>\s*<th><\/th>\s*<th><\/th>\s*<\/tr>\s*<\/thead>([\s\S]*?)<\/table><\/div>/, (_, body) => {
@@ -391,7 +391,7 @@ function secties(html, klasse) {
     while (gebruikt.has(id)) id += '-2'
     gebruikt.add(id)
     lijst.push([id, titel])
-    return `<section class="${klasse}" id="${id}" aria-labelledby="${id}-kop">${d.replace('<h2>', `<h2 id="${id}-kop">`)}</section>`
+    return `<section class="${klasse}" id="${esc(id)}" aria-labelledby="${esc(id)}-kop">${d.replace('<h2>', `<h2 id="${esc(id)}-kop">`)}</section>`
   }).join('\n')
   return { voor, body, lijst }
 }

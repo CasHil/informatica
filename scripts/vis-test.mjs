@@ -61,10 +61,14 @@ for (const v of paginas) {
 }
 
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff' }
+function bestandVan(pad) {
+  if (!pad.startsWith(join(site, sep))) return null
+  const bestand = existsSync(pad) && statSync(pad).isDirectory() ? join(pad, 'index.html') : pad
+  return existsSync(bestand) ? bestand : null
+}
 const srv = createServer((q, r) => {
-  let p = join(site, decodeURIComponent(q.url.split(/[?#]/)[0]))
-  if (existsSync(p) && statSync(p).isDirectory()) p = join(p, 'index.html')
-  if (!p.startsWith(join(site, sep)) || !existsSync(p)) { r.writeHead(404); return r.end() }
+  const p = bestandVan(join(site, decodeURIComponent(q.url.split(/[?#]/)[0])))
+  if (!p) { r.writeHead(404); return r.end() }
   r.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream' })
   r.end(readFileSync(p))
 })

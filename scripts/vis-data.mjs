@@ -105,7 +105,7 @@ function componentenVan(les) {
 
 function leesDia(dia, map) {
   const script = [...dia.tekst.matchAll(/<script setup[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).join('\n')
-  const tekst = dia.tekst.replace(/<!--[\s\S]*?-->/g, '').replace(/<script[\s\S]*?<\/script>/g, '')
+  const tekst = dia.tekst.replace(/<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script\s*>/gi, ' ')
   return {
     script,
     tekst,

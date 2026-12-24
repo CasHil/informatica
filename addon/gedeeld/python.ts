@@ -8,7 +8,9 @@ export const coderegels = (code: string) => code.replace(/\n$/, '').split('\n')
 
 export function kleurPython(regel: string, klas: string) {
   const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  const [, voor, commentaar] = /^((?:"[^"]*"|'[^']*'|[^#])*)(#.*)?$/.exec(veilig) ?? ['', veilig]
+  const hekje = [...veilig.matchAll(/"[^"]*"|'[^']*'|#/g)].find(([deel]) => deel === '#')?.index ?? veilig.length
+  const voor = veilig.slice(0, hekje)
+  const commentaar = veilig.slice(hekje)
   const gekleurd = voor.split(/("[^"]*"|'[^']*')/)
     .map((deel, i) => (i % 2 ? `<span class="${klas}-tekst">${deel}</span>` : vet(deel))).join('')
   return commentaar ? `${gekleurd}<span class="${klas}-commentaar">${commentaar}</span>` : gekleurd
