@@ -10,6 +10,7 @@
   "devDependencies": {
     "@stryker-mutator/core": "10.1.1",
     "jscpd": "5.4.3",
+    "markdown-it": "14.3.3",
     "oxlint": "1.98.0",
     "pixelmatch": "7.2.0",
     "playwright-core": "1.65.0",
