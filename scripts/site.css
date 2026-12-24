@@ -64,32 +64,40 @@ small { font-size: 16px; }
   .kop-breed { display: none !important; }
   .paneel { padding-top: 16px; }
 }
-/* Telefoon met JavaScript (Casper, 20 december 2026, op al zijn sites): de navigatie zit achter
-   een knop met het woord Menu. Open duwt hij de pagina omlaag: een link per rij, met lijntjes,
-   en het deel waar je bent vet met een zonnebloemgeel streepje. */
 .menu-knop { display: none; }
 @media (max-width: 639px) {
-  .kop-js .menu-knop { display: inline-flex; align-items: center; gap: 10px; min-width: 48px; min-height: 48px; margin-right: -12px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--indigo); font: 700 17px/1 var(--sans); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color 150ms var(--zacht); }
-  .kop-js { align-content: flex-start; min-height: 0; padding-bottom: 12px; }
+  .kop-js { position: relative; z-index: 5; align-content: center; min-height: 72px; padding-top: 0; }
+  .kop-js.open { position: sticky; top: 0; background: var(--cream); }
+  .kop-js .menu-knop { display: inline-flex; align-items: center; gap: 10px; min-width: 48px; min-height: 48px; margin-right: -12px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--indigo); font: 700 17px/1 var(--sans); cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .kop-js .menu-knop:focus-visible { outline: 3px solid var(--sunflower); outline-offset: 2px; }
-  .menu-icoon { position: relative; width: 20px; height: 14px; }
-  .menu-icoon span { position: absolute; left: 0; width: 20px; height: 2px; border-radius: 1px; background: currentColor; transition: transform 200ms var(--curve), opacity 200ms var(--curve); }
+  .menu-icoon { position: relative; width: 20px; height: 10px; }
+  .menu-icoon span { position: absolute; left: 0; width: 20px; height: 2px; border-radius: 1px; background: currentColor; }
   .menu-icoon span:nth-child(1) { top: 0; }
-  .menu-icoon span:nth-child(2) { top: 6px; }
-  .menu-icoon span:nth-child(3) { top: 12px; }
-  .kop-js.open .menu-icoon span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
-  .kop-js.open .menu-icoon span:nth-child(2) { opacity: 0; }
-  .kop-js.open .menu-icoon span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
-  .kop-js .kop-nav { display: none; }
-  .kop-js.open .kop-nav { display: flex; flex-direction: column; align-items: stretch; gap: 0; width: 100%; margin: 4px 0 4px; border-top: 1px solid var(--rule); animation: menu-open 200ms var(--curve); }
-  .kop-js .kop-nav a, .kop-js .kop-nav a:last-child { min-height: 56px; margin: 0; padding: 0 0 0 16px; border-bottom: 1px solid var(--rule); border-radius: 0; font-size: 18px; position: relative; }
-  .kop-js .kop-nav a[aria-current] { background: transparent; font-weight: 800; color: var(--indigo); }
-  .kop-js .kop-nav a[aria-current]::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 4px; border-radius: 2px; background: var(--sunflower); }
+  .menu-icoon span:nth-child(2) { top: 8px; }
+  .kop-js.open .menu-icoon span:nth-child(1) { transform: translateY(4px) rotate(45deg); }
+  .kop-js.open .menu-icoon span:nth-child(2) { transform: translateY(-4px) rotate(-45deg); }
+  .kop-js .kop-nav { position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: stretch; gap: 0; width: auto; height: calc(100dvh - 100%); margin: 0; padding: 20px 20px max(20px, env(safe-area-inset-bottom)); overflow-x: clip; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; background: var(--cream); }
+  .kop-js:not(.open) .kop-nav { visibility: hidden; clip-path: inset(0 0 100%); }
+  .kop-js.open .kop-nav { clip-path: inset(0); }
+  .kop-js .kop-nav a, .kop-js .kop-nav a[aria-current] { min-height: clamp(56px, 9dvh, 76px); margin: 0 -20px; padding: 0 20px; border-radius: 0; background: none; color: var(--indigo); font: 800 clamp(32px, 10.5vw, 44px)/1 var(--display); letter-spacing: -0.02em; overflow-y: clip; }
+  .kop-js .menu-naam { position: relative; z-index: 0; display: flex; align-items: center; min-height: 56px; margin-left: -20px; padding: 0 24px 0 20px; }
+  .kop-js .menu-naam::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 0 999px 999px 0; background: var(--sunflower); transform: translateX(-101%); }
+  .kop-js [aria-current] .menu-naam::before { transform: none; }
 }
-@media (max-width: 639px) and (hover: hover) { .kop-js .menu-knop:hover, .kop-js .kop-nav a:hover { background: var(--track); } }
-/* Op de smalste telefoons past "havo en vwo" niet meer naast de knop. */
+@media (max-width: 639px) and (prefers-reduced-motion: no-preference) {
+  .menu-icoon span { transition: transform 360ms var(--curve); }
+  .kop-js.open .kop-nav { transition: clip-path 480ms var(--curve); }
+  .kop-js:not(.open) .kop-nav { transition: clip-path 360ms var(--curve), visibility 0s 360ms; }
+  .kop-js .menu-naam::before { transition: transform 360ms var(--curve); }
+  .kop-js.open .menu-naam { animation: menu-op 440ms var(--curve) backwards; }
+  .kop-js.open a:nth-child(2) .menu-naam { animation-delay: 35ms; }
+  .kop-js.open a:nth-child(3) .menu-naam { animation-delay: 70ms; }
+  .kop-js.open [aria-current]:not([data-getikt]) .menu-naam::before { animation: menu-tab 480ms var(--curve) 220ms backwards; }
+}
+@media (max-width: 639px) and (hover: hover) { .kop-js .menu-knop:hover { background: var(--track); } }
 @media (max-width: 359px) { .kop-js .merk-sub { display: none; } }
-@keyframes menu-open { from { opacity: 0; transform: translateY(-4px); } }
+@keyframes menu-op { from { transform: translateY(100%); } }
+@keyframes menu-tab { from { transform: translateX(-101%); } }
 main { padding-bottom: 48px; }
 .voet { border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px; font-size: 16px; color: var(--muted); }
 .voet a { color: var(--muted); }
@@ -193,6 +201,7 @@ main { padding-bottom: 48px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  .kop-nav, .kop-nav *, .kop-nav *::before { transition: none !important; }
 }
 
 /* A worksheet prints as a clean A4 page: no site header, panel, tabs or footer. */

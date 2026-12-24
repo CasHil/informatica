@@ -18,11 +18,11 @@ test('de knop zegt Menu en open Sluiten', () => {
   assert.ok(MENU.includes(`open?'${MENU_OPEN}':'${MENU_DICHT}'`))
 })
 
-test('het menuscript staat direct na de kop en sluit met Escape en na een link', () => {
+test('het menuscript staat direct na de kop en sluit met Escape', () => {
   assert.ok(KOP.endsWith(`</header>\n<script>${MENU}</script>`))
   assert.ok(MENU.includes("e.key==='Escape'"))
   assert.ok(MENU.includes('knop.focus()'))
-  assert.ok(MENU.includes("e.target.closest('a')"))
+  assert.ok(MENU.includes("addEventListener('pageshow'"))
   assert.ok(MENU.includes("kop.classList.add('kop-js')"))
 })
 
