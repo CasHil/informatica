@@ -1,5 +1,5 @@
 // The site header in a real browser: on a phone (390px) the navigation sits behind a Menu
-// button that opens a panel under the header; on a desktop the links stay in a row; at
+// button that opens a menu over the whole screen; on a desktop the links stay in a row; at
 // 320px nothing scrolls sideways; without JavaScript the links stay visible.
 // The page is the header from scripts/kop.mjs with scripts/site.css. Set MENU_URL to run the
 // same checks against a built page instead (for example the main branch's site).
@@ -17,18 +17,18 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PAT
 after(() => browser.close())
 
 async function open(width, { javaScriptEnabled = true } = {}) {
-  const page = await browser.newPage({ viewport: { width, height: 800 }, javaScriptEnabled })
+  const page = await browser.newPage({ viewport: { width, height: 800 }, javaScriptEnabled, reducedMotion: 'reduce' })
   if (process.env.MENU_URL) await page.goto(process.env.MENU_URL)
   else {
     const { KOP } = await import('../../scripts/kop.mjs')
-    await page.setContent(`<!doctype html><html lang="nl"><head><meta name="viewport" content="width=device-width, initial-scale=1"><style>${css}</style></head><body>${KOP}<main><h1>Binair zoeken</h1></main></body></html>`)
+    await page.setContent(`<!doctype html><html lang="nl"><head><meta name="viewport" content="width=device-width, initial-scale=1"><style>${css}</style></head><body>${KOP.replace('data-kop href="/"', 'data-kop href="/" aria-current="page"')}<main><h1>Binair zoeken</h1></main></body></html>`)
   }
   return page
 }
 
 const nav = (page) => page.locator('header nav[aria-label="Site"]')
 const button = (page) => page.getByRole('button', { name: /^(Menu|Sluiten)$/ })
-const visibleLinks = (page) => nav(page).locator('a').evaluateAll((links) => links.filter((a) => a.getBoundingClientRect().height > 0).map((a) => a.getAttribute('href')))
+const visibleLinks = (page) => nav(page).locator('a').evaluateAll((links) => links.filter((a) => a.checkVisibility({ visibilityProperty: true })).map((a) => a.getAttribute('href')))
 
 test('phone: the links are hidden behind a visible Menu button', async () => {
   const page = await open(390)
@@ -52,10 +52,10 @@ test('phone: the button opens the site\'s own parts, without Portfolio, in rows 
     assert.ok(height >= 48, `"${name}" is ${height}px high, at least 48 expected`)
     assert.ok(size >= 18, `"${name}" is ${size}px text, at least 18 expected`)
   }
-  const [header, buttonBox, main] = await Promise.all([page.locator('header').boundingBox(), button(page).boundingBox(), page.locator('main').boundingBox()])
-  assert.ok(main.y >= header.y + header.height, 'the panel pushes the page down instead of covering it')
-  const firstLink = await nav(page).locator('a').first().boundingBox()
-  assert.ok(firstLink.y >= buttonBox.y + buttonBox.height, 'the panel opens under the button')
+  const [buttonBox, panel, tab] = await Promise.all([button(page).boundingBox(), nav(page).boundingBox(), nav(page).locator('[aria-current] .menu-naam').boundingBox()])
+  assert.ok(panel.y >= buttonBox.y + buttonBox.height, 'the menu opens under the button')
+  assert.equal(Math.round(panel.y + panel.height), 800, 'the menu fills the screen')
+  assert.equal(tab.x, 0, 'the tab of the current part starts at the edge of the screen')
   await page.close()
 })
 
@@ -72,12 +72,17 @@ test('phone: Tab goes from the button into the links; Escape closes and focuses 
   await page.close()
 })
 
-test('phone: following a link closes the menu', async () => {
+test('phone: a tap on a part moves the tab there; coming back closes the menu and puts the tab back', async () => {
   const page = await open(390)
+  const current = () => nav(page).locator('[aria-current]').evaluateAll((links) => links.map((a) => a.getAttribute('href')))
   await button(page).click()
-  await nav(page).locator('a[href="/lesmodel/"]').evaluate((a) => a.addEventListener('click', (e) => e.preventDefault()))
-  await nav(page).locator('a[href="/lesmodel/"]').click()
+  const lesmodel = nav(page).locator('a[href="/lesmodel/"]')
+  await lesmodel.evaluate((a) => a.addEventListener('click', (e) => e.preventDefault()))
+  await lesmodel.click()
+  assert.deepEqual(await current(), ['/lesmodel/'])
+  await page.evaluate(() => dispatchEvent(new PageTransitionEvent('pageshow')))
   assert.equal(await button(page).getAttribute('aria-expanded'), 'false')
+  assert.deepEqual(await current(), ['/'])
   await page.close()
 })
 
