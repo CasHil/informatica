@@ -1,9 +1,3 @@
-// The site header in a real browser: on a phone (390px) the navigation sits behind a Menu
-// button that opens a menu over the whole screen; on a desktop the links stay in a row; at
-// 320px nothing scrolls sideways; without JavaScript the links stay visible.
-// The page is the header from scripts/kop.mjs with scripts/site.css. Set MENU_URL to run the
-// same checks against a built page instead (for example the main branch's site).
-// Chromium: CHROMIUM_PATH, or Playwright's own.
 import { test, after } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
