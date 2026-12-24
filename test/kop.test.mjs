@@ -1,3 +1,4 @@
+import { runInNewContext } from 'node:vm'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { KOP, MENU, MENU_DICHT, MENU_OPEN, PORTFOLIO } from '../scripts/kop.mjs'
@@ -26,7 +27,7 @@ test('het menuscript staat direct na de kop en sluit met Escape', () => {
   assert.ok(MENU.includes("kop.classList.add('kop-js')"))
 })
 
-test('alle delen van de site staan in de kop; het portfolio alleen vanaf 640px, niet in het telefoonmenu', () => {
+test('alle delen van de site staan in de kop; het portfolio alleen vanaf 800px, niet in het telefoonmenu', () => {
   assert.equal(PORTFOLIO, 'https://cashil.dev/?lang=nl')
   for (const href of ['/', '/visualisaties/', '/lesmodel/']) assert.ok(KOP.includes(`<a data-kop href="${href}">`), href)
   assert.ok(KOP.includes(`<a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio<span class="extern" aria-hidden="true">↗</span></a>`))
@@ -36,4 +37,22 @@ test('op een telefoon toont geen regel het portfolio weer in het menu', async ()
   const { readFile } = await import('node:fs/promises')
   const css = await readFile(new URL('../scripts/site.css', import.meta.url), 'utf8')
   assert.deepEqual(css.match(/[^\n]*\.kop-breed[^\n]*/g), ['  .kop-breed { display: none !important; }'])
+})
+
+test('de volgende pagina laat het tabblad alleen glijden als de kop in beeld is', () => {
+  const luisteraars = {}
+  const kop = { bottom: 58, getBoundingClientRect: () => ({ bottom: kop.bottom }), querySelector: () => knop, querySelectorAll: () => [], classList: { add() {}, toggle() {}, contains: () => false }, addEventListener() {} }
+  const knop = { querySelector: () => ({}), setAttribute() {}, addEventListener() {} }
+  runInNewContext(MENU, { document: { currentScript: { previousElementSibling: kop } }, addEventListener: (naam, doe) => { luisteraars[naam] = doe } })
+  for (const naam of ['pageswap', 'pagereveal']) {
+    let gestopt = 0
+    const viewTransition = { skipTransition: () => { gestopt += 1 } }
+    kop.bottom = 58
+    luisteraars[naam]({ viewTransition })
+    assert.equal(gestopt, 0, naam)
+    kop.bottom = 0
+    luisteraars[naam]({ viewTransition })
+    assert.equal(gestopt, 1, naam)
+    luisteraars[naam]({ viewTransition: null })
+  }
 })

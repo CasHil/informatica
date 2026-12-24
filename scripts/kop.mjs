@@ -12,8 +12,9 @@ knop.addEventListener('click',()=>zet(!kop.classList.contains('open')))
 const namen=[...kop.querySelectorAll('.kop-nav a:has(.menu-naam)')]
 const hier=()=>namen.find((a)=>a.hasAttribute('aria-current'));let start
 const wijs=(deel)=>{for(const a of namen){a.toggleAttribute('data-getikt',a===deel&&a!==start);a.removeAttribute('aria-current')}deel?.setAttribute('aria-current','page')}
-kop.querySelector('.kop-nav').addEventListener('click',(e)=>{const a=e.target.closest('a:has(.menu-naam)');if(!a||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;start??=hier()??null;wijs(a)})
+kop.querySelector('.kop-nav').addEventListener('click',(e)=>{const a=e.target.closest('a:has(.menu-naam)');if(!kop.classList.contains('open')||!a||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;start??=hier()??null;wijs(a)})
 kop.addEventListener('focusout',(e)=>{if(e.relatedTarget&&!kop.contains(e.relatedTarget))zet(false)})
+for(const wissel of ['pageswap','pagereveal'])addEventListener(wissel,(e)=>{if(kop.getBoundingClientRect().bottom<=0)e.viewTransition?.skipTransition()})
 addEventListener('pageshow',()=>{zet(false);if(start!==undefined)wijs(start)})
 addEventListener('keydown',(e)=>{if(e.key==='Escape'&&kop.classList.contains('open')){zet(false);knop.focus()}})
 })()`

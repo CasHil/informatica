@@ -51,9 +51,7 @@ small { font-size: 16px; }
 .kop-nav { display: flex; align-items: center; gap: 4px; }
 .kop-nav a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: var(--body); font-weight: 600; font-size: 16px; text-decoration: none; white-space: nowrap; transition: color 150ms var(--zacht), background-color 150ms var(--zacht); }
 .kop-nav a:hover { color: var(--indigo); background: var(--track); }
-/* Het deel waar je bent is een zonnebloemgele pil, zoals op cashil.dev. */
 .kop-nav a[aria-current] { background: var(--sunflower); color: var(--indigo); }
-.kop-nav a:last-child { margin-right: -14px; }
 .kop-nav .extern { font-size: 0.85em; color: var(--muted); }
 /* Telefoon: Portfolio staat niet in de navigatie (een eigen route, Casper 20 december 2026),
    alleen in de voet. Zonder JavaScript krijgt de navigatie een eigen rij onder de naam. */
@@ -61,10 +59,40 @@ small { font-size: 16px; }
   .kop { flex-wrap: wrap; padding-top: 12px; row-gap: 4px; }
   .merk { font-size: 20px; }
   .kop-nav { width: 100%; margin-left: -14px; }
-  .kop-breed { display: none !important; }
   .paneel { padding-top: 16px; }
 }
 .menu-knop { display: none; }
+@media (max-width: 799px) {
+  .kop-breed { display: none !important; }
+}
+@media (min-width: 640px) {
+  .kop-nav { align-self: flex-start; gap: 0; }
+  .kop-nav a:has(.menu-naam), .kop-nav a:has(.menu-naam):hover { position: relative; min-height: 58px; padding: 16px 18px 2px; overflow: clip; border-radius: 0 0 20px 20px; background: none; color: var(--indigo); font: 800 18px/1 var(--display); letter-spacing: -0.01em; }
+  .kop-nav a:has(.menu-naam)::before { content: ""; position: absolute; inset: 0 0 auto; height: 7px; border-radius: 0 0 7px 7px; background: var(--sunflower); transform: translateY(-101%); }
+  .kop-nav a:has(.menu-naam):hover::before { transform: none; }
+  .kop-nav a[aria-current]:has(.menu-naam) { background: var(--sunflower); color: var(--indigo); view-transition-name: menu-hier; }
+  .kop-nav a:has(.menu-naam):focus-visible { outline: 3px solid var(--indigo); outline-offset: -6px; }
+  .kop-nav a:first-child .menu-naam { view-transition-name: menu-een; }
+  .kop-nav a:nth-child(2) .menu-naam { view-transition-name: menu-twee; }
+  .kop-nav a:nth-child(3) .menu-naam { view-transition-name: menu-drie; }
+  .kop-nav a:last-child { position: relative; margin-left: 32px; padding: 16px 0 2px; min-height: 58px; border-radius: 0; }
+  .kop-nav a:last-child, .kop-nav a:last-child:hover { background: none; }
+  .kop-nav a:last-child::before { content: ""; position: absolute; left: -16px; top: 27px; height: 20px; border-left: 1px solid var(--rule); }
+}
+@media (min-width: 640px) and (max-width: 799px) {
+  .kop-nav { margin-right: -12px; }
+  .kop-nav a:has(.menu-naam), .kop-nav a:has(.menu-naam):hover { padding-inline: 12px; }
+}
+@media (min-width: 640px) and (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .kop-nav a:has(.menu-naam)::before { transition: transform 260ms var(--curve); }
+  .kop-nav .extern { transition: transform 260ms var(--curve); }
+  .kop-nav a:hover .extern { transform: translate(2px, -2px); }
+  ::view-transition-group(*) { animation-duration: 360ms; animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1); }
+  ::view-transition-group(menu-een), ::view-transition-group(menu-twee), ::view-transition-group(menu-drie) { z-index: 1; }
+  ::view-transition-old(root), ::view-transition-old(menu-hier) { display: none; }
+  ::view-transition-new(root), ::view-transition-new(menu-hier) { height: 100%; animation: none; }
+}
 @media (max-width: 639px) {
   .kop-js { position: relative; z-index: 5; align-content: center; min-height: 72px; padding-top: 0; }
   .kop-js.open { position: sticky; top: 0; background: var(--cream); }
