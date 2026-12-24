@@ -277,7 +277,7 @@ Ik tel af: bij 0:42 zeg ik dat de laatste twee minuten voor het logboek zijn. Wa
 
 # Lever je werk in
 
-<Planning :nu="3" />
+<PlanningQ4 :nu="3" />
 
 <!--
 INLEVEREN (0:45 tot 0:47). De leerlingen laten werkblad, logboek en eventuele extra bladen zien en nemen ze weer mee: ze maken het thuis af. Mijlpaal 3: eerste versie klaar, ik teken af als elk van de vijf delen er in ieder geval met een zin staat. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ik controleer in de rij of mijlpaal 1 en 2 getekend zijn; wat niet getekend is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.

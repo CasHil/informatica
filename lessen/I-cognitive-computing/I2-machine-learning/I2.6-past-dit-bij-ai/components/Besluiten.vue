@@ -21,7 +21,7 @@ const alle: Rij[] = [
   ...groep('B', true, [1, 0, 1, 0, 0, 0]),
   ...groep('B', false, [0, 0, 1, 0, 0, 0]),
 ]
-const dooreen = alle.map((r, i) => ({ r, k: (i * 11) % 24 })).sort((a, b) => a.k - b.k).map(x => x.r)
+const dooreen = alle.map((r, i) => ({ r, k: (i * 11) % 24 })).toSorted((a, b) => a.k - b.k).map(x => x.r)
 
 const { $clicks } = useSlideContext()
 const stand = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))

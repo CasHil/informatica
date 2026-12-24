@@ -9,11 +9,10 @@
  * ruim 10 000 keer de leeftijd van het heelal van 13,8 miljard jaar).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(6, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 6)
 const NS = [5, 10, 15, 20, 25, 30]
 const DAG = 86400
 const JAAR = 31_557_600

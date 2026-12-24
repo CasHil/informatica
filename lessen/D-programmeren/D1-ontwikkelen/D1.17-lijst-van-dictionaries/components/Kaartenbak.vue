@@ -34,7 +34,8 @@
  * - `uit`: tekst die in deze stap op het scherm komt. `zeg`: wat de docent hardop zegt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useLaatste } from '../../../../../addon/gedeeld/stap'
 
 type Kaart = Record<string, string>
 interface Stap {
@@ -58,17 +59,10 @@ const props = withDefaults(defineProps<{
   kaal?: boolean
 }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length - 1))
+const stap = useStap(props, () => props.stappen.length - 1)
 const nu = computed(() => props.stappen[stap.value])
 
-function laatste<K extends keyof Stap>(veld: K): Stap[K] | undefined {
-  for (let i = stap.value; i >= 0; i--) {
-    if (props.stappen[i][veld] !== undefined) return props.stappen[i][veld]
-  }
-  return undefined
-}
+const laatste = useLaatste(props, stap)
 const code = computed(() => (laatste('code') ?? '').split('\n'))
 const hoogste = computed(() => Math.max(...props.stappen.map(s => (s.code ?? '').split('\n').length)))
 const kaarten = computed(() => laatste('kaarten') ?? [])

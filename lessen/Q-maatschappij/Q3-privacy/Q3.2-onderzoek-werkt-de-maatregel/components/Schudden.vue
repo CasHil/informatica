@@ -1,5 +1,6 @@
 <script lang="ts">
 import { reactive } from 'vue'
+import { toevalUit } from '../../../../../addon/gedeeld/toeval'
 /** Gedeelde stand: de getallen van de klas blijven staan als je van slide wisselt. */
 export const gedeeld = reactive({ nA: 14, jaA: 12, nB: 14, jaB: 5, aantal: 0 })
 </script>
@@ -29,21 +30,9 @@ const pB = computed(() => gedeeld.jaB / gedeeld.nB)
 const verschil = computed(() => Math.abs(pA.value - pB.value))
 const pct = (x: number) => Math.round(x * 100)
 
-// Vaste reeks willekeurige getallen (mulberry32), afhankelijk van de ingevoerde getallen.
-function reeks(seed: number) {
-  let a = seed >>> 0
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0
-    let t = a
-    t = Math.imul(t ^ (t >>> 15), t | 1)
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
-
 const schudden = computed(() => {
   const { nA: a, jaA: ja, nB: b, jaB: jb, aantal } = gedeeld
-  const rnd = reeks(a * 1000003 + ja * 10007 + b * 101 + jb + 7)
+  const rnd = toevalUit(a * 1000003 + ja * 10007 + b * 101 + jb + 7)
   const pot: number[] = [...Array(ja + jb).fill(1), ...Array(a + b - ja - jb).fill(0)]
   const bak = new Array(10).fill(0)
   let even = 0

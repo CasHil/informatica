@@ -51,7 +51,7 @@ function y(w: number) { return T + (1 - w / yMax.value) * (H - T - bodem) }
 function pad(r: number[]) { return r.map((w, i) => `${i === 0 ? 'M' : 'L'}${x(i).toFixed(1)},${y(w).toFixed(1)}`).join(' ') }
 const bandPad = computed(() => {
   const boven = rijHoog.value.map((w, i) => `${i === 0 ? 'M' : 'L'}${x(i).toFixed(1)},${y(w).toFixed(1)}`).join(' ')
-  const onder = [...rijLaag.value].map((w, i) => `L${x(i).toFixed(1)},${y(w).toFixed(1)}`).reverse().join(' ')
+  const onder = [...rijLaag.value].map((w, i) => `L${x(i).toFixed(1)},${y(w).toFixed(1)}`).toReversed().join(' ')
   return `${boven} ${onder} Z`
 })
 const eind = (r: number[]) => Math.round(r[props.stappen])

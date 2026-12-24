@@ -16,7 +16,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
-import AutomaatTekening from './AutomaatTekening.vue'
+import AutomaatTekening from '../../../../../addon/components/AutomaatTekening.vue'
 
 interface Toestand { naam: string; x: number; y: number; eind?: boolean }
 interface Overgang { van: string; naar: string; symbolen: string; buig?: number; lus?: 'boven' | 'onder' }

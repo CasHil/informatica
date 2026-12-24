@@ -18,7 +18,8 @@
  * onderdeel schrijft dat getal ook in het attribuut `data-klikken`.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { coderegels, kleurPython } from '../../../../../addon/gedeeld/python'
+import { useBeeld } from '../../../../../addon/gedeeld/stap'
 
 type Op = '>=' | '>' | '<=' | '<' | '==' | '!='
 interface Poort { op?: Op; grens?: number; uit: string; regel?: number; uitRegel?: number; anders?: boolean }
@@ -104,12 +105,9 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
-const beeld = computed(() => beelden.value[stap.value])
+const { beeld } = useBeeld(props, beelden)
 
-const codeRegels = computed(() => (props.code ?? '').replace(/\n$/, '').split('\n'))
+const codeRegels = computed(() => coderegels(props.code ?? ''))
 const overgeslagen = computed(() => {
   const b = beeld.value
   const uit: number[] = []
@@ -121,12 +119,7 @@ const overgeslagen = computed(() => {
 })
 const scherm = computed(() => beeld.value.bakjes.map(i => props.poorten[i].uit))
 
-const WOORDEN = /\b(if|else|elif|and|or|not|True|False)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  return veilig.split(/("[^"]*")/).map((d, i) =>
-    i % 2 ? `<span class="so-tekst">${d}</span>` : d.replace(WOORDEN, '<b>$1</b>')).join('')
-}
+const kleur = (regel: string) => kleurPython(regel, 'so')
 
 const y = (i: number) => 82 + i * 72
 const yEinde = computed(() => y(props.poorten.length) - 22)
@@ -167,7 +160,7 @@ function rij(i: number) {
           <span class="so-bron" v-html="kleur(r) || '&nbsp;'" />
         </div>
       </div>
-      <div class="so-scherm">
+      <div class="so-scherm les-scherm">
         <div v-for="(u, i) in scherm" :key="i" class="so-uit">{{ u }}</div>
         <div v-if="!scherm.length" class="so-uit">&nbsp;</div>
       </div>
@@ -231,12 +224,8 @@ function rij(i: number) {
 .so-tekst { color: var(--c-moss); }
 .so-regel.is-nu .so-tekst { color: var(--c-forest); }
 .so-scherm {
-  font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.45;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 8px 14px;
   min-height: 68px;
 }

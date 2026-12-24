@@ -11,11 +11,12 @@
  *   <Ontleedkaart :begin="2" />   (clicks: 4)
  *   <Ontleedkaart leeg />
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { useBreedte } from '../../../../../addon/gedeeld/podium'
 
 // Narrow stage (phone): telefoon, netwerk and server become blocks under each other.
-const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const breedte = useBreedte()
 const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ at?: number; begin?: number; leeg?: boolean }>(), { at: 1, begin: 0 })
 const { $clicks } = useSlideContext()

@@ -9,11 +9,10 @@
  *   <SoortenFouten />       clicks: 4
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(4, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 4)
 
 // The logic-error program: the answer is computed here, not typed.
 const c1 = 6

@@ -1,26 +1,15 @@
 <script lang="ts">
 import { reactive } from 'vue'
+import { toevalUit } from '../../../../../addon/gedeeld/toeval'
 /** Gedeelde stand: de keuze blijft staan als je van slide wisselt. */
 export const stand = reactive({ zicht: false, werelden: 1 })
 
 export const NUMMERS = 8
 export const LUISTERAARS = 40
 
-/** Vaste reeks willekeurige getallen (mulberry32). */
-export function reeks(seed: number) {
-  let a = seed >>> 0
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0
-    let t = a
-    t = Math.imul(t ^ (t >>> 15), t | 1)
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
-
 /** Eén wereld: 40 luisteraars kiezen na elkaar uit 8 even goede nummers. */
 export function wereld(nr: number, zicht: boolean): number[] {
-  const rnd = reeks(nr * 7919 + (zicht ? 99 : 6))
+  const rnd = toevalUit(nr * 7919 + (zicht ? 99 : 6))
   const telling = new Array(NUMMERS).fill(0)
   for (let l = 0; l < LUISTERAARS; l++) {
     const gewicht = telling.map((n) => 1 + (zicht ? n : 0))

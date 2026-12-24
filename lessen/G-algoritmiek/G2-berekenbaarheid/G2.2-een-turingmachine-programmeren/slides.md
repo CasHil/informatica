@@ -247,7 +247,7 @@ layout: default
 const start = ['even 0 0 → even', 'even 1 1 → oneven']
 </script>
 
-<Turingmachine modus="zelf" bewerkbaar band="1101" begin="even" :regels="start" :venster="11" />
+<Turingmachine modus="zelf" bewerkbaar band="1101" begin="even" :regels="start" :venster="11" :invoer-regels="4" />
 
 <!--
 BEGELEIDE INOEFENING (0:24 tot 0:30). Werkblad opdracht 2. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.

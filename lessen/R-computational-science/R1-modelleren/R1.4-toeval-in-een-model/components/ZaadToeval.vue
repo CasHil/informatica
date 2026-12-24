@@ -11,29 +11,18 @@
  *   Props: zaden (het zaad van rit 1, 2 en 3)
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { toevalUit } from '../../../../../addon/gedeeld/toeval'
 
 const props = withDefaults(defineProps<{ zaden?: number[]; at?: number }>(), { zaden: () => [7, 7, 12], at: 1 })
-const { $clicks } = useSlideContext()
 const STAPPEN = 4
-const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, () => STAPPEN)
 
-/** Een kleine generator (mulberry32): zelfde zaad, zelfde getallen. */
-function generator(zaad: number) {
-  let a = zaad >>> 0
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0
-    let t = a
-    t = Math.imul(t ^ (t >>> 15), t | 1)
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
 const LICHTEN = 5
 // always three rides: fewer seeds repeat the last one, more are ignored
 const drieZaden = computed(() => [0, 1, 2].map((i) => props.zaden[Math.min(i, props.zaden.length - 1)] ?? 7))
 const ritten = computed(() => drieZaden.value.map((zaad, i) => {
-  const r = generator(zaad)
+  const r = toevalUit(zaad)
   const getallen = Array.from({ length: LICHTEN }, () => r())
   const rood = getallen.map((g) => g < 1 / 3)
   return { nr: i + 1, zaad, getallen, rood, wacht: rood.filter(Boolean).length }

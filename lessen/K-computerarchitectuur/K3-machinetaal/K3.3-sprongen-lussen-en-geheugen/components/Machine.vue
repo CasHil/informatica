@@ -17,8 +17,8 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
-import { CELLEN, leesbaar, sporen, vertaal } from './motor'
-import type { Toestand } from './motor'
+import { CELLEN, motorMetSpring0 as motor, type Toestand } from '../../../../../addon/gedeeld/motor'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   programma?: 'product' | 'gat' | 'bug' | 'som'
@@ -47,9 +47,9 @@ const PROGRAMMAS: Record<string, { code: string[]; data: Record<number, number>;
 
 const { $clicks } = useSlideContext()
 const def = computed(() => PROGRAMMAS[props.programma])
-const code = computed(() => vertaal(def.value.code).code)
+const code = computed(() => motor.vertaal(def.value.code).code)
 const lengte = computed(() => code.value.length)
-const alle = computed(() => sporen(code.value, def.value.data))
+const alle = computed(() => motor.sporen(code.value, def.value.data))
 const lijst = computed<Toestand[]>(() => {
   if (props.modus !== 'ronde') return alle.value
   const uit: Toestand[] = []
@@ -61,7 +61,7 @@ const lijst = computed<Toestand[]>(() => {
   })
   return uit
 })
-const klik = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
+const klik = useStap(props)
 const nu = computed(() => props.modus === 'kaal' ? alle.value[0] : lijst.value[Math.min(klik.value, lijst.value.length - 1)])
 
 const zichtbaar = computed(() => {
@@ -74,7 +74,7 @@ const verborgen = (i: number) => props.verberg.includes(i) && !zichtbaar.value.h
 function delen(i: number): { groot: string; klein: string } {
   if (verborgen(i)) return { groot: '', klein: '' }
   const w = nu.value.cellen[i]
-  const t = i < lengte.value ? leesbaar(w) : ''
+  const t = i < lengte.value ? motor.leesbaar(w) : ''
   if (props.toon === 'code' || !t) return { groot: String(w), klein: '' }
   if (props.toon === 'beide') return { groot: String(w), klein: t }
   const [naam, ...rest] = t.split(' ')
@@ -84,7 +84,7 @@ const zone = (i: number) => (i < lengte.value ? 'is-programma' : i >= 12 && i <=
 </script>
 
 <template>
-  <div class="km">
+  <div class="km is-spring">
     <div v-if="modus !== 'kaal'" class="km-proc">
       <div class="km-blok" :class="{ 'is-nieuw': nu.nieuw === 'teller' }"><i>teller</i><span>{{ nu.teller }}</span></div>
       <div class="km-blok km-breed"><i>instructie</i><span class="km-ir">{{ nu.getal !== null ? nu.getal + '  ' + nu.instr : '' }}</span></div>
@@ -120,15 +120,12 @@ const zone = (i: number) => (i < lengte.value ? 'is-programma' : i >= 12 && i <=
   </div>
 </template>
 
+<style src="../../../../../addon/styles/oefenmachine.css"></style>
+
 <style>
-.km { width: 880px; margin-top: 4px; }
-.km-proc { display: flex; gap: 14px; align-items: center; background: var(--c-forest); border-radius: var(--r-sm); padding: 8px 14px; }
-.km-blok { display: flex; align-items: center; gap: 8px; color: var(--c-cream); }
-.km-blok i { font-style: normal; font-weight: 700; font-size: 18px; color: var(--c-sage); }
+.km.is-spring { --ir: 230px; }
 .km-blok span { min-width: 52px; height: 42px; display: flex; align-items: center; justify-content: center; background: var(--c-cream); color: var(--c-ink); border-radius: var(--r-sm); font-size: 24px; font-weight: 700; padding: 0 8px; transition: background-color 0.3s ease; white-space: pre; }
 .km-blok.is-nieuw span { background: var(--c-sunflower); }
-.km-breed { flex: 1; }
-.km-breed span.km-ir { min-width: 230px; font-family: var(--f-mono); justify-content: flex-start; font-size: 22px; }
 .km-rij { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px 6px; margin-top: 10px; }
 .km-rij.is-zonder { margin-top: 0; }
 .km-kolom { display: flex; flex-direction: column; align-items: center; }
@@ -144,7 +141,6 @@ const zone = (i: number) => (i < lengte.value ? 'is-programma' : i >= 12 && i <=
 .km-cel.is-teller:not(.is-van) { box-shadow: 0 0 0 3px var(--c-moss); }
 .km-adres { font-size: 16px; font-weight: 700; color: var(--c-moss); margin-top: 2px; }
 .km-naam { font-size: 15px; color: var(--c-moss); min-height: 18px; margin-bottom: 2px; }
-.slidev-layout p.km-tekst { font-size: 24px; margin-top: 2px; min-height: 1.5em; }
 .slidev-layout p.km-tekst.is-fout { font-weight: 700; color: var(--c-forest); }
 .km-chip { display: inline-block; width: 22px; height: 22px; border-radius: 4px; vertical-align: middle; margin: 0 6px 0 18px; }
 .km-chip.is-programma { background: var(--c-forest); }
@@ -152,10 +148,6 @@ const zone = (i: number) => (i < lengte.value ? 'is-programma' : i >= 12 && i <=
 .km-chip.is-gegevens { background: var(--c-sage); }
 .km-legenda { margin-top: 2px; }
 @container dia (max-width: 700px) {
-  .km { width: 100%; }
-  .km-proc { flex-wrap: wrap; gap: 8px 14px; }
-  .km-breed { flex: 1 1 100%; }
-  .km-breed span.km-ir { flex: 1; min-width: 0; }
   .km-rij { grid-template-columns: repeat(5, 1fr); gap: 4px; }
   .km-cel small { font-size: 16px; }
   .km-naam { font-size: 16px; }

@@ -1,3 +1,5 @@
+import { vind } from '../../../../../addon/gedeeld/vind'
+
 /**
  * De kostentabel van B2.4: stappen per bewerking bij n = 10 000 elementen. null = kan niet.
  * Geteld met de telregels van B2.1 en B2.3: voorin invoegen in een rij is n opschuiven en 1 neerzetten,
@@ -39,7 +41,7 @@ export function totalen(s: Scenario): (number | null)[] {
   return structuren.map((_, i) => {
     let som = 0
     for (const m of s.mix) {
-      const k = bewerkingen.find(b => b.id === m.bew)!.kosten[i]
+      const k = vind(bewerkingen, b => b.id === m.bew).kosten[i]
       if (k === null) return null
       som += k * m.aantal
     }

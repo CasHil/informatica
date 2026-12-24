@@ -9,7 +9,8 @@
  * Zet `clicks:` op de slide gelijk aan het aantal rondes in `rondes` (standaard 10).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { CIJFERS, tekenvlak, UREN } from '../../../../../addon/gedeeld/leerlingen'
 
 /** [ronde, proef a, proef b, proef fout, gehouden?, a daarna, b daarna, beste fout daarna] */
 type Ronde = [number, number, number, number, boolean, number, number, number]
@@ -20,8 +21,8 @@ const props = withDefaults(defineProps<{
   rondes?: Ronde[]
   at?: number
 }>(), {
-  uren: () => [1, 2, 3, 4, 5, 6, 7, 8],
-  cijfers: () => [3.5, 4.5, 4.0, 6.0, 6.5, 6.0, 8.0, 8.5],
+  uren: () => UREN,
+  cijfers: () => CIJFERS,
   rondes: () => [
     [1, -0.073, 0.208, 314.99, false, 0, 0, 299.0],
     [2, 0.053, -0.147, 287.57, true, 0.053, -0.147, 287.57],
@@ -37,8 +38,7 @@ const props = withDefaults(defineProps<{
   at: 1,
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.rondes.length))
+const stap = useStap(props, () => props.rondes.length)
 const nu = computed(() => (stap.value ? props.rondes[stap.value - 1] : null))
 const huidig = computed(() => ({
   a: nu.value ? nu.value[5] : 0,
@@ -66,14 +66,7 @@ const gedachte = computed(() => {
   return `Ronde ${r[0]}: de proef geeft ${f}, niet kleiner dan ${nl(r[7], 2)}. Weggooien: de oude stand blijft.`
 })
 
-const W = 440
-const H = 290
-const L = 36
-const R = 10
-const T = 10
-const B = 34
-const px = (x: number) => L + (x / 9) * (W - L - R)
-const py = (y: number) => H - B - (y / 10) * (H - T - B)
+const { W, H, L, R, px, py } = tekenvlak(440, 290)
 const klem = (y: number) => Math.min(10, Math.max(0, y))
 </script>
 

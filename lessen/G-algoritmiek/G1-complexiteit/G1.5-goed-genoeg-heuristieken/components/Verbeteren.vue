@@ -17,7 +17,7 @@ const k = computed(() => Math.min(6, Math.max(0, ($clicks.value ?? 0) - props.at
 const ronde = computed(() => Math.floor(k.value / 2))   // welke route staat er
 const toonKruis = computed(() => k.value % 2 === 1)      // alleen de kruising laten zien
 
-const sleutel = (a: string, b: string) => [a, b].sort().join('')
+const sleutel = (a: string, b: string) => [a, b].toSorted().join('')
 function randen(route: string[]): string[] {
   return route.map((s, i) => sleutel(s, route[(i + 1) % route.length]))
 }

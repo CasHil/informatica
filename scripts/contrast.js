@@ -61,7 +61,7 @@
     }
     if (beeld) continue
     let bg = [255, 255, 255, 1]
-    for (const l of lagen.reverse()) bg = over(l, bg)
+    for (const l of lagen.toReversed()) bg = over(l, bg)
     const kleur = over(fg, bg)
     const rr = ratio(kleur, bg)
     let schaal = 1

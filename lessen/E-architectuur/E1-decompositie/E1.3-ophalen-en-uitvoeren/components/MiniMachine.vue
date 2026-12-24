@@ -14,7 +14,7 @@
  *  - namen: toont bij A en de teller een korte uitleg (voor de slide waar de namen komen)
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 type Cel = string | number | null
 const props = withDefaults(defineProps<{
@@ -84,9 +84,8 @@ function rekenUit(start: Cel[]): Toestand[] {
   return uit
 }
 
-const { $clicks } = useSlideContext()
 const toestanden = computed(() => rekenUit(PROGRAMMAS[props.programma]))
-const n = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), toestanden.value.length - 1))
+const n = useStap(props, () => toestanden.value.length - 1)
 const nu = computed(() => props.modus === 'kaal'
   ? { ...toestanden.value[0], tekst: '' }
   : toestanden.value[n.value])
@@ -128,7 +127,7 @@ const kaart = [
     </div>
     <div class="mm-rij">
       <div v-for="(w, i) in nu.mem" :key="i" class="mm-kolom">
-        <div class="mm-cel" :class="[soort(i), { 'is-cel': nu.cel === i, 'is-gevuld': nu.nieuw === 'cel' && nu.cel === i }]">{{ w ?? '' }}</div>
+        <div class="mm-cel les-vak" :class="[soort(i), { 'is-cel': nu.cel === i, 'is-gevuld': nu.nieuw === 'cel' && nu.cel === i }]">{{ w ?? '' }}</div>
         <div class="mm-adres">{{ i }}</div>
       </div>
     </div>
@@ -152,7 +151,7 @@ const kaart = [
 .mm-fases b.is-nu { background: var(--c-sunflower); color: var(--c-ink); outline: none; }
 .mm-rij { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 44px; }
 .mm-kolom { display: flex; flex-direction: column; align-items: center; }
-.mm-cel { box-sizing: border-box; width: 100%; height: 50px; display: flex; align-items: center; justify-content: center; background: var(--c-sage); border-radius: var(--r-sm); font-size: 22px; font-weight: 700; color: var(--c-ink); font-family: var(--f-mono); transition: background-color 0.3s ease; }
+.mm-cel { box-sizing: border-box; width: 100%; height: 50px; font-size: 22px; font-weight: 700; font-family: var(--f-mono); transition: background-color 0.3s ease; }
 .mm-cel.is-opdracht { background: var(--c-forest); color: var(--c-cream); }
 .mm-cel.is-cel { box-shadow: 0 0 0 4px var(--c-sunflower); }
 .mm-cel.is-gevuld { background: var(--c-sunflower); color: var(--c-ink); }

@@ -48,7 +48,7 @@ const plek = (i: number) => (stap.value >= 1 ? i : door[i])
 // Narrow stage (phone): one row per medium, the three properties as columns.
 const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const smal = computed(() => breedte.value <= 700)
-const geordend = computed(() => middelen.map((m, i) => ({ m, p: plek(i) })).sort((a, b) => a.p - b.p).map((x) => x.m))
+const geordend = computed(() => middelen.map((m, i) => ({ m, p: plek(i) })).toSorted((a, b) => a.p - b.p).map((x) => x.m))
 </script>
 
 <template>

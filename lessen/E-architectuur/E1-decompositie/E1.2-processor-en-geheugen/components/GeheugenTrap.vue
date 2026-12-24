@@ -9,12 +9,11 @@
  *   <GeheugenTrap />        zet `clicks: 7` op de slide
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
 const STAPPEN = 7
-const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, () => STAPPEN)
 
 /** Toegangstijd in nanoseconden (1 ns is een miljardste seconde). */
 const TREDEN = [

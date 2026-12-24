@@ -7,14 +7,11 @@
  * "Kantel zelf": sleep het bord scheef en lees af wat de bewegingssensor meet, net als
  * accelerometer.get_x(), get_y() en get_z() in Python (in milli-g; plat op tafel is z = -1024).
  */
-import { computed, onBeforeUnmount, onMounted, ref, inject, watch, type Ref } from 'vue'
+import { computed, ref, inject, watch, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
-// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
-const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
-let klokTijd = 0
-let klokVorige = performance.now()
-const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
+import { useKlok, useToneel } from '../../../../../addon/gedeeld/drieD'
+const klok = useKlok()
 
 const { $clicks } = useSlideContext()
 const s = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
@@ -50,12 +47,6 @@ const HOOG = ref(maatHoog())
 const doek = ref<HTMLDivElement>()
 const labels = ref(ONDERDELEN.map(() => ({ x: 0, y: 0, zicht: 0 })))
 
-let renderer: THREE.WebGLRenderer | undefined
-let frame = 0
-let io: IntersectionObserver | undefined
-let zichtbaar = true
-const opruimen: (() => void)[] = []
-
 function textuur(teken: (g: CanvasRenderingContext2D, b: number, h: number) => void, b = 256, h = 256) {
   const c = document.createElement('canvas')
   c.width = b; c.height = h
@@ -66,17 +57,9 @@ function textuur(teken: (g: CanvasRenderingContext2D, b: number, h: number) => v
   return t
 }
 
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+useToneel(doek, ({ renderer, scene, stil, opruimen }) => {
   renderer.setSize(BREED.value, HOOG.value)
-  renderer.outputColorSpace = THREE.SRGBColorSpace
-  el.appendChild(renderer.domElement)
 
-  const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(30, BREED.value / HOOG.value, 0.1, 100)
   camera.position.set(0, 0.6, 11)
   camera.lookAt(0, 0, 0)
@@ -180,7 +163,7 @@ onMounted(() => {
   // ---------- tilt by dragging, pinch to zoom ----------
   const pasMaatAan = () => {
     BREED.value = maatBreed(); HOOG.value = maatHoog()
-    renderer!.setSize(BREED.value, HOOG.value)
+    renderer.setSize(BREED.value, HOOG.value)
     camera.aspect = BREED.value / HOOG.value
     camera.updateProjectionMatrix()
   }
@@ -199,7 +182,7 @@ onMounted(() => {
   const onDown = (e: PointerEvent) => {
     if (!kantel.value) return
     vingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
-    renderer!.domElement.setPointerCapture(e.pointerId)
+    renderer.domElement.setPointerCapture(e.pointerId)
     if (vingers.size === 1) { sleept = true; vorige = { x: e.clientX, y: e.clientY } }
     else if (vingers.size === 2) { sleept = false; pinchAfstand = afstand() }
   }
@@ -213,7 +196,7 @@ onMounted(() => {
       return
     }
     if (!sleept) return
-    const r = renderer!.domElement.getBoundingClientRect()
+    const r = renderer.domElement.getBoundingClientRect()
     const f = BREED.value / r.width
     kantelDoel.x = Math.max(-Math.PI, Math.min(0, kantelDoel.x + (e.clientY - vorige.y) * f * 0.01))
     kantelDoel.y = Math.max(-1.2, Math.min(1.2, kantelDoel.y + (e.clientX - vorige.x) * f * 0.01))
@@ -248,9 +231,7 @@ onMounted(() => {
   const start = klok()
   let vorigeGroep: string | null = null
   let groepStart = 0
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!zichtbaar) return
+  const teken = () => {
     const t = (klok() - start) / 1000
     // Story mode: face front, or turn to the back when the highlighted parts sit there.
     // A group with parts on both sides shows the front first and then swaps every 4 seconds.
@@ -293,28 +274,12 @@ onMounted(() => {
       const zicht = !kantel.value && o.groep === groep && (o.achter ? !voorZichtbaar : voorZichtbaar)
       labels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value, zicht: zicht ? 1 : 0 }
     })
-    renderer!.render(scene, camera)
+    renderer.render(scene, camera)
   }
-  loop()
-  io = new IntersectionObserver(([e]) => { zichtbaar = e.isIntersecting })
-  io.observe(el)
   opruimen.push(() => {
     pijl.dispose()
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => { (x as THREE.MeshBasicMaterial).map?.dispose(); x.dispose() })
-    })
   })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  opruimen.forEach((f) => f())
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

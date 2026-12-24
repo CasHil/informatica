@@ -23,7 +23,7 @@ const lijst = [
 ]
 const { $clicks } = useSlideContext()
 const k = computed(() => Math.max(0, $clicks.value ?? 0))
-const gesorteerd = [...lijst].sort((a, b) => b.ernst - a.ernst || b.testers - a.testers)
+const gesorteerd = lijst.toSorted((a, b) => b.ernst - a.ernst || b.testers - a.testers)
 const volgorde = computed(() => (k.value >= 1 ? gesorteerd : lijst))
 const plek = (id: string) => volgorde.value.findIndex((r) => r.id === id)
 let som = 0

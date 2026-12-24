@@ -136,7 +136,7 @@ const stappen = [
 ]
 </script>
 
-<Mijlpalen :nu="0" :stappen="stappen" />
+<MijlpalenRij :nu="0" :stappen="stappen" />
 
 <!--
 DE PLANNING (0:12 tot 0:13). Er zijn vier mijlpalen. Alleen mijlpaal 1 teken ik in de les af, want zonder model geen database. De andere drie doen de leerlingen thuis: ze plakken het bewijs (de uitvoer van bouw.py) in hun werkblad en ik controleer het bij het inleveren.
@@ -251,7 +251,7 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 # Stap 1 en 2: kies en teken
 
-<Mijlpalen :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
+<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Kies een situatie, teken het model
 - Eerste twee minuten zonder hulp
@@ -271,7 +271,7 @@ Wie afgetekend is, begint met stap 3 (het model omzetten in tabellen op papier, 
 
 # Stap 3 en 4: begin met de database
 
-<Mijlpalen :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
+<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Schrijf tabellen.sql met regels
 - Typ nieuw, dan @tabellen.sql

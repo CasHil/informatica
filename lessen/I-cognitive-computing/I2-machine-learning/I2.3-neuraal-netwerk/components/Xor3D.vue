@@ -13,19 +13,14 @@
  *  3  het vlak x1 + x2 − 2·h − 0,5 = 0 scheidt alle vier goed
  * Met de schuifjes zet je zelf de gewichten en de bias; de tabel telt hoeveel er goed zijn.
  */
-import { computed, onBeforeUnmount, onMounted, reactive, ref, watch, inject, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed, reactive, ref, watch, inject, type Ref } from 'vue'
 import * as THREE from 'three'
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
-const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
-let klokTijd = 0
-let klokVorige = performance.now()
-const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useKlok, useToneel } from '../../../../../addon/gedeeld/drieD'
+const klok = useKlok()
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 3)
 
 const PUNTEN: [number, number][] = [[0, 0], [0, 1], [1, 0], [1, 1]]
 const doelVan = ([a, b]: [number, number]) => (a + b === 1 ? 1 : 0)
@@ -84,36 +79,19 @@ const ASSEN = [
 ]
 const asLabels = ref(ASSEN.map(() => ({ x: 0, y: 0 })))
 
-let renderer: THREE.WebGLRenderer | undefined
-let controls: OrbitControls | undefined
-let frame = 0
-let io: IntersectionObserver | undefined
-let zichtbaar = true
-const opruimen: (() => void)[] = []
-
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   renderer.setSize(BREED.value, HOOG.value)
-  renderer.outputColorSpace = THREE.SRGBColorSpace
   renderer.localClippingEnabled = true
-  el.appendChild(renderer.domElement)
 
-  const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(34, BREED.value / HOOG.value, 0.1, 100)
   camera.position.set(3.6, 3.9, 7.6)
   watch([BREED, HOOG], () => {
-    renderer?.setSize(BREED.value, HOOG.value)
+    renderer.setSize(BREED.value, HOOG.value)
     camera.aspect = BREED.value / HOOG.value
     camera.updateProjectionMatrix()
   })
-  controls = new OrbitControls(camera, renderer.domElement)
+  const controls = draaibaar(camera)
   controls.target.set(0.15, -0.25, 0)
-  controls.enableDamping = !stil
-  controls.enablePan = false
   controls.minDistance = 4
   controls.maxDistance = 16
   controls.update()
@@ -174,10 +152,8 @@ onMounted(() => {
   let t0 = klok()
   watch(stap, () => { t0 = klok() })
 
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!zichtbaar) return
-    controls!.update()
+  const teken = () => {
+    controls.update()
     // Step 1: the straight separation turns between four tries.
     if (!eigen.value && stap.value === 1 && !stil) {
       const t = (klok() - t0) / 1600
@@ -226,29 +202,12 @@ onMounted(() => {
       wereld(a.p[0], a.p[1], a.p[2], v).project(camera)
       asLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
     })
-    renderer!.render(scene, camera)
+    renderer.render(scene, camera)
   }
-  loop()
-  io = new IntersectionObserver(([e]) => { zichtbaar = e.isIntersecting })
-  io.observe(el)
   opruimen.push(() => {
     pijlen.forEach((p) => p.dispose())
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => x.dispose())
-    })
   })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  opruimen.forEach((f) => f())
-  controls?.dispose()
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

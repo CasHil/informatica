@@ -115,7 +115,7 @@ clicks: 1
 # Een waarheidstabel laat alle gevallen zien
 
 <div style="display: flex; gap: 80px; align-items: center">
-<FormuleTabel :vars="['A', 'B']" :kolommen="[{ kop: 'A AND B', expr: 'A AND B' }]" />
+<Waarheidstabel :vars="['A', 'B']" :kolommen="[{ kop: 'A AND B', expr: 'A AND B' }]" />
 <div style="font-size: 26px; max-width: 420px">
 
 1 betekent aan, of waar. 0 betekent uit, of onwaar.
@@ -141,7 +141,7 @@ clicks: 1
 # OR: minstens één keer 1
 
 <div style="display: flex; gap: 80px; align-items: center">
-<FormuleTabel :vars="['A', 'B']" :kolommen="[{ kop: 'A OR B', expr: 'A OR B' }]" />
+<Waarheidstabel :vars="['A', 'B']" :kolommen="[{ kop: 'A OR B', expr: 'A OR B' }]" />
 <div style="font-size: 26px; max-width: 420px">
 
 Doos 2 is een **OR**: 1 als A of B 1 is. Ook als ze allebei 1 zijn.
@@ -163,7 +163,7 @@ clicks: 1
 # NOT draait de waarde om
 
 <div style="display: flex; gap: 80px; align-items: center">
-<FormuleTabel :vars="['A']" :kolommen="[{ kop: 'NOT A', expr: 'NOT A' }]" />
+<Waarheidstabel :vars="['A']" :kolommen="[{ kop: 'NOT A', expr: 'NOT A' }]" />
 <div style="font-size: 26px; max-width: 420px">
 
 Doos 3 is een **NOT**: 1 wordt 0 en 0 wordt 1. Hij heeft maar één invoer.
@@ -202,7 +202,7 @@ clicks: 3
 
 A = 1 en B = 0. Voorrang: haakjes, NOT, AND, OR.
 
-<Regels :regels="[
+<LogicaRegels :regels="[
   { tekst: 'A AND NOT B', zeg: 'de formule' },
   { tekst: '1 AND NOT 0', zeg: 'vul A = 1 en B = 0 in' },
   { tekst: '1 AND 1', zeg: 'NOT 0 is 1, dat gaat eerst' },
@@ -228,7 +228,7 @@ clicks: 3
 
 A = 0 en B = 1
 
-<Regels :regels="[
+<LogicaRegels :regels="[
   { tekst: 'NOT (A OR B)', zeg: 'de formule met haakjes' },
   { tekst: 'NOT (0 OR 1)', zeg: 'vul A = 0 en B = 1 in' },
   { tekst: 'NOT 1', zeg: 'eerst het haakje: 0 OR 1 is 1' },
@@ -263,7 +263,7 @@ clicks: 2
 
 # Een kolom per tussenstap
 
-<FormuleTabel :vars="['A', 'B']" :kolommen="[{ kop: 'NOT B', expr: 'NOT B' }, { kop: 'A AND NOT B', expr: 'A AND NOT B' }]" />
+<Waarheidstabel :vars="['A', 'B']" :kolommen="[{ kop: 'NOT B', expr: 'NOT B' }, { kop: 'A AND NOT B', expr: 'A AND NOT B' }]" />
 
 <!--
 VOORDOEN (0:25 tot 0:29). Doel 3. Eerst staan de vier rijen er, dan twee kolommen. Per kolom één klik, maar eerst laat ik de klas voorspellen: "Wat komt er in de kolom NOT B?"

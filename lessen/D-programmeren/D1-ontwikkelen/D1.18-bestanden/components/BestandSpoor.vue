@@ -36,7 +36,7 @@
  * - `zeg`: de gedachte die de docent hardop uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 interface Stap {
   regel?: number
@@ -63,9 +63,7 @@ const props = withDefaults(defineProps<{
   zonderUitvoer?: boolean
 }>(), { at: 1, bestandsnaam: 'gasten.txt' })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
+const stap = useStap(props, () => props.stappen.length)
 const gedaan = computed(() => props.stappen.slice(0, stap.value))
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 
@@ -141,7 +139,7 @@ const uitvoer = computed(() => {
     <div class="bs-onder">
       <div v-if="!zonderUitvoer" class="bs-blok is-uitvoer">
         <div class="bs-kop">Uitvoer</div>
-        <div class="bs-scherm" :style="{ minHeight: `${schermRegels * 25 + 16}px` }">
+        <div class="bs-scherm les-scherm" :style="{ minHeight: `${schermRegels * 25 + 16}px` }">
           <div v-for="(u, i) in uitvoer" :key="i" class="bs-uit" :class="{ 'is-nieuw': u.nieuw, 'is-streep': u.streep }">{{ u.tekst }}<span v-if="u.invoer" class="bs-invoer">{{ u.tekst ? ' ' : '' }}{{ u.invoer }}</span>{{ u.tekst || u.invoer ? '' : ' ' }}</div>
           <div v-if="!uitvoer.length" class="bs-uit">&nbsp;</div>
         </div>
@@ -170,7 +168,7 @@ const uitvoer = computed(() => {
             :class="{ 'is-aan': geheugen[n] !== undefined, 'is-nieuw': netVeranderd.includes(n) }"
           >
             <span class="bs-naam">{{ n }}</span>
-            <span class="bs-waarde">{{ geheugen[n] ?? '' }}</span>
+            <span class="bs-waarde les-vak">{{ geheugen[n] ?? '' }}</span>
           </div>
           <div class="bs-weg">leeg</div>
         </div>
@@ -204,12 +202,8 @@ const uitvoer = computed(() => {
 .bs-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
 .bs-kop { font-size: 16px; font-weight: 700; color: var(--c-moss); margin-bottom: 4px; }
 .bs-scherm {
-  font-family: var(--f-mono);
   font-size: 19px;
   line-height: 25px;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 8px 14px;
   min-height: 40px;
   white-space: pre-wrap;
@@ -263,12 +257,6 @@ const uitvoer = computed(() => {
   min-width: 56px;
   height: 38px;
   padding: 0 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  color: var(--c-ink);
-  border-radius: var(--r-sm);
   white-space: pre;
   transition: background-color 0.35s ease;
 }

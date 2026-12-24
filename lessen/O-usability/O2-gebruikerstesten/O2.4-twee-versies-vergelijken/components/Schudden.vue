@@ -12,6 +12,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { toevalUit } from '../../../../../addon/gedeeld/toeval'
 
 const props = withDefaults(defineProps<{
   n?: number
@@ -20,21 +21,12 @@ const props = withDefaults(defineProps<{
   start?: number
 }>(), { n: 20, gelukt_a: 12, gelukt_b: 16, start: 0 })
 
-function mulberry32(a: number) {
-  return () => {
-    a |= 0; a = (a + 0x6D2B79F5) | 0
-    let t = Math.imul(a ^ (a >>> 15), 1 | a)
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
-
 const totaal = computed(() => props.gelukt_a + props.gelukt_b)
 const gevonden = computed(() => props.gelukt_b - props.gelukt_a)
 
 // Duizend schudrondes. De eerste drie bewaren we helemaal om te tekenen.
 const rondes = computed(() => {
-  const rnd = mulberry32(8)
+  const rnd = toevalUit(8)
   const pot: number[] = Array.from({ length: 2 * props.n }, (_, i) => (i < totaal.value ? 1 : 0))
   const uit: { pot: number[]; verschil: number }[] = []
   for (let r = 0; r < 1000; r++) {
@@ -97,30 +89,19 @@ const toon = (d: number) => (d > 0 ? '+' : d < 0 ? '−' : '') + Math.abs(d)
 <template>
   <div class="sch">
     <div class="sch-links">
-      <template v-if="stap === 0">
-        <p class="sch-kop">Wat we vonden</p>
-        <div class="sch-rij"><span class="sch-naam">A</span>
-          <span class="sch-stippen"><i v-for="(x, k) in rijA" :key="k" :class="{ 'is-vol': x }" /></span>
-          <b class="sch-tel">{{ som(rijA) }}</b></div>
-        <div class="sch-rij"><span class="sch-naam">B</span>
-          <span class="sch-stippen"><i v-for="(x, k) in rijB" :key="k" :class="{ 'is-vol': x }" /></span>
-          <b class="sch-tel">{{ som(rijB) }}</b></div>
-        <p class="sch-verschil">B min A: <b>{{ toon(gevonden) }}</b></p>
+      <template v-if="stap === 0 || (stap >= 2 && stap < 5)">
+        <p class="sch-kop">{{ stap === 0 ? 'Wat we vonden' : `Schudronde ${huidig + 1}` }}</p>
+        <div v-for="[naam, rij] in [['A', rijA], ['B', rijB]] as const" :key="naam" class="sch-rij">
+          <span class="sch-naam">{{ naam }}</span>
+          <span class="sch-stippen"><i v-for="(x, k) in rij" :key="k" :class="{ 'is-vol': x }" /></span>
+          <b class="sch-tel">{{ som(rij) }}</b>
+        </div>
+        <p class="sch-verschil">B min A: <b>{{ toon(som(rijB) - som(rijA)) }}</b></p>
       </template>
       <template v-else-if="stap === 1">
         <p class="sch-kop">De pot: {{ totaal }} gelukt, {{ 2 * n - totaal }} mislukt</p>
         <span class="sch-stippen sch-pot"><i v-for="(x, k) in pot" :key="k" :class="{ 'is-vol': x }" /></span>
         <p class="sch-verschil">Alsof A en B niet verschillen.</p>
-      </template>
-      <template v-else-if="stap < 5">
-        <p class="sch-kop">Schudronde {{ huidig + 1 }}</p>
-        <div class="sch-rij"><span class="sch-naam">A</span>
-          <span class="sch-stippen"><i v-for="(x, k) in rijA" :key="k" :class="{ 'is-vol': x }" /></span>
-          <b class="sch-tel">{{ som(rijA) }}</b></div>
-        <div class="sch-rij"><span class="sch-naam">B</span>
-          <span class="sch-stippen"><i v-for="(x, k) in rijB" :key="k" :class="{ 'is-vol': x }" /></span>
-          <b class="sch-tel">{{ som(rijB) }}</b></div>
-        <p class="sch-verschil">B min A: <b>{{ toon(som(rijB) - som(rijA)) }}</b></p>
       </template>
       <template v-else>
         <p class="sch-kop">{{ aantal }} schudrondes</p>

@@ -6,6 +6,7 @@
  * Het doel staat in elke ronde op een andere plek (vaste volgorde per ronde).
  */
 import { computed, ref } from 'vue'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 type Soort = 'kleur' | 'vorm' | 'beide'
 const soort = ref<Soort>('kleur')
@@ -18,7 +19,7 @@ const soorten: { id: Soort; naam: string; opdracht: string }[] = [
   { id: 'vorm', naam: 'Vorm', opdracht: 'Zoek het vierkant' },
   { id: 'beide', naam: 'Kleur en vorm', opdracht: 'Zoek het gele rondje' },
 ]
-const opdracht = computed(() => soorten.find(s => s.id === soort.value)!.opdracht)
+const opdracht = computed(() => vind(soorten, s => s.id === soort.value).opdracht)
 
 // Kleine vaste generator, zodat een ronde steeds hetzelfde laat zien.
 function maakGenerator(zaad: number) {

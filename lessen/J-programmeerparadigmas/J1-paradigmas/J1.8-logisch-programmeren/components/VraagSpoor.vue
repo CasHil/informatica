@@ -14,6 +14,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { feittekst as tekst, STAMBOOM } from './stamboom'
 
 type Antwoord = Record<string, string>
 
@@ -23,16 +24,7 @@ const props = withDefaults(defineProps<{
   doelen: string[][]
   perFeit?: boolean
   at?: number
-}>(), { at: 1, feiten: () => [
-    ['ouder', 'sam', 'noor'],
-    ['ouder', 'sam', 'yara'],
-    ['ouder', 'noor', 'daan'],
-    ['ouder', 'noor', 'fenna'],
-    ['ouder', 'yara', 'mees'],
-    ['vrouw', 'noor'],
-    ['vrouw', 'yara'],
-    ['vrouw', 'fenna'],
-  ] })
+}>(), { at: 1, feiten: () => STAMBOOM })
 
 const { $clicks } = useSlideContext()
 
@@ -56,8 +48,6 @@ function past(patroon: string[], feit: string[], antwoord: Antwoord): Antwoord |
   }
   return nieuw
 }
-
-const tekst = (rij: string[]) => `${rij[0]}(${rij.slice(1).join(', ')})`
 
 interface Rij { feit: string[]; nieuw: Antwoord | null; wijzigingen: string }
 interface Ronde { n: number; antwoord: Antwoord; rijen: Rij[] }

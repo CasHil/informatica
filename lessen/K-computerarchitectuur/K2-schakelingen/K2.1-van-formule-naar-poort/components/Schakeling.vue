@@ -19,6 +19,7 @@
 import { computed, inject, reactive, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { BREED, HOOG, ingangY, rondje, uitX, vorm, waarde, type Soort } from './poort'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 type Poort = { id: string; soort: Soort; in: string[] }
 const props = withDefaults(defineProps<{
@@ -41,7 +42,7 @@ const waarden = computed(() => {
   const w: Record<string, number> = { ...stand }
   const doe = (p: Poort): number => {
     if (p.id in w) return w[p.id]
-    const v = p.in.map(i => (i in w ? w[i] : doe(props.poorten.find(q => q.id === i)!)))
+    const v = p.in.map(i => (i in w ? w[i] : doe(vind(props.poorten, q => q.id === i))))
     return (w[p.id] = waarde(p.soort, v))
   }
   props.poorten.forEach(doe)
@@ -54,7 +55,7 @@ const laag = computed(() => {
   ids.value.forEach(i => (l[i] = 0))
   const doe = (p: Poort): number => {
     if (p.id in l) return l[p.id]
-    return (l[p.id] = 1 + Math.max(...p.in.map(i => (i in l ? l[i] : doe(props.poorten.find(q => q.id === i)!)))))
+    return (l[p.id] = 1 + Math.max(...p.in.map(i => (i in l ? l[i] : doe(vind(props.poorten, q => q.id === i))))))
   }
   props.poorten.forEach(doe)
   return l
@@ -67,13 +68,13 @@ const yPos = computed(() => {
   ids.value.forEach((i, j) => (y[i] = 40 + (j * (H.value - 80)) / Math.max(1, n - 1)))
   const doe = (p: Poort): number => {
     if (p.id in y) return y[p.id]
-    const ys = p.in.map(i => (i in y ? y[i] : doe(props.poorten.find(q => q.id === i)!)))
+    const ys = p.in.map(i => (i in y ? y[i] : doe(vind(props.poorten, q => q.id === i))))
     return (y[p.id] = ys.reduce((a, b) => a + b, 0) / ys.length)
   }
   props.poorten.forEach(doe)
   // Poorten in dezelfde laag mogen elkaar niet raken.
   for (let l = 1; l <= maxLaag.value; l++) {
-    const rij = props.poorten.filter(p => laag.value[p.id] === l).sort((a, b) => y[a.id] - y[b.id])
+    const rij = props.poorten.filter(p => laag.value[p.id] === l).toSorted((a, b) => y[a.id] - y[b.id])
     for (let i = 1; i < rij.length; i++) {
       if (y[rij[i].id] - y[rij[i - 1].id] < 70) y[rij[i].id] = y[rij[i - 1].id] + 70
     }

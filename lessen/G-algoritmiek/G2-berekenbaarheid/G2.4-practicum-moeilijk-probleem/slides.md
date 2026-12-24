@@ -228,7 +228,7 @@ Stap 1 kost zes minuten, stap 2 vier, stap 3 zes, stap 4 vier. Wie op 0:35 nog b
 
 # Drie mijlpalen, drie handtekeningen
 
-<Mijlpalen :nu="1" />
+<MijlpalenG2 :nu="1" />
 
 <Timer :minuten="20" />
 

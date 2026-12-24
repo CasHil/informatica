@@ -18,7 +18,8 @@
  * Telregel (B2.1): een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap.
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 interface Markering { knopen: number[]; tekst: string }
 interface Beeld {
@@ -155,8 +156,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), beelden.value.length - 1))
+const stap = useStap({ at: 1 }, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 
 // Smal scherm: de boom krijgt de breedte van het scherm en de knopen worden smaller (op 960 breed: de oude maten).
@@ -171,7 +171,7 @@ const posities = computed(() => boom.value.alle.map(k => ({
   x: (k.idx + 0.5) * (BREEDTE.value / n.value),
   y: k.diepte * niveau.value + 2,
 })))
-const pos = (w: number) => posities.value.find(p => p.k.w === w)!
+const pos = (w: number) => vind(posities.value, p => p.k.w === w)
 const kanten = computed(() => {
   const uit: { sleutel: string; x1: number; y1: number; x2: number; y2: number }[] = []
   for (const p of posities.value) {

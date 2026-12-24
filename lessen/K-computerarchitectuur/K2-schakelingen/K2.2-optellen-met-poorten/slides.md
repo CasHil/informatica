@@ -131,7 +131,7 @@ clicks: 3
 
 # De halve opteller: twee poorten naast elkaar
 
-<Schakeling
+<Poortschakeling
   :ingangen="['A', 'B']"
   :reeks="[[0, 0], [0, 1], [1, 0], [1, 1]]"
   :poorten="[
@@ -203,7 +203,7 @@ clicks: 5
 
 # Twee halve optellers en een OR
 
-<Schakeling
+<Poortschakeling
   :ingangen="['A', 'B', 'Oin']"
   :reeks="[[1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 0, 1]]"
   :vanaf="2"

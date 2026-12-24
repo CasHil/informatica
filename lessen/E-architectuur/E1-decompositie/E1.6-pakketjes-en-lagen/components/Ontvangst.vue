@@ -4,12 +4,10 @@
  * 0 aangekomen, 1 op nummer gelegd, 2 het gat gezien, 3 opnieuw gevraagd, 4 stuk 3 is er, 5 de zin gelezen.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 5` op de slide.
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 5))
+const stap = useStap(props, 5)
 
 const stukken: Record<number, string> = { 1: 'Yara, kom vanavond', 2: 'om zeven uur', 3: 'eten bij mij', 4: 'ik kook pasta' }
 const aangekomen = [4, 2, 1]

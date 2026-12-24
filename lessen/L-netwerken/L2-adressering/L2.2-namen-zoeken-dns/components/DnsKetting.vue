@@ -8,8 +8,10 @@
  *   <DnsKetting scenario="antwoord" />      dezelfde naam nog eens: antwoord uit het geheugen, 2 berichten
  *   <DnsKetting scenario="verwijzing" />    andere naam, zelfde domein: 4 berichten
  */
-import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed } from 'vue'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { usePodium } from '../../../../../addon/gedeeld/podium'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{
   scenario?: 'vol' | 'antwoord' | 'verwijzing'
@@ -18,9 +20,7 @@ const props = withDefaults(defineProps<{
 
 // Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium,
 // blijven de letters op ware grootte en staan de kopjes om en om op twee regels.
-const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
-const smal = computed(() => breedte.value < 700)
-const W = computed(() => (smal.value ? breedte.value - 40 : 848))
+const { breedte, smal, W } = usePodium()
 const kolommen = computed(() => {
   const x = smal.value ? [35, 120, 205, 290, 368].map(v => (v * W.value) / 435) : [75, 255, 435, 615, 775]
   return [
@@ -31,7 +31,7 @@ const kolommen = computed(() => {
     { id: 'dom', naam: 'domeinserver', x: x[4] },
   ]
 })
-const kolom = (id: string) => kolommen.value.find(k => k.id === id)!
+const kolom = (id: string) => vind(kolommen.value, k => k.id === id)
 const kop = (k: { id: string; naam: string }) => (k.id === 'jij' ? vrager.value : k.naam)
 const koptop = (i: number) => (smal.value && i % 2 === 1 ? 40 : 4)
 const kopbreed = (k: { id: string; naam: string }) => (smal.value ? kop(k).length * 9 + 18 : 116)
@@ -69,8 +69,7 @@ const alle = computed<Bericht[]>(() => {
   ]
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), alle.value.length))
+const stap = useStap(props, () => alle.value.length)
 const rij = computed(() => (smal.value ? 34 : 28))
 const top = computed(() => (smal.value ? 104 : 62))
 const hoogte = computed(() => top.value + alle.value.length * rij.value + 10)

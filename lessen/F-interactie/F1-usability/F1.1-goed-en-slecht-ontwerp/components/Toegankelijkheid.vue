@@ -46,7 +46,7 @@ const lum = (c: string) => {
   const [r, g, b] = hex(c).map((v) => { const s = v / 255; return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4 })
   return 0.2126 * r + 0.7152 * g + 0.0722 * b
 }
-const verhouding = (a: string, b: string) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x); return (hi + 0.05) / (lo + 0.05) }
+const verhouding = (a: string, b: string) => { const [hi, lo] = [lum(a), lum(b)].toSorted((x, y) => y - x); return (hi + 0.05) / (lo + 0.05) }
 const afstand = (a: string, b: string) => { const x = hex(a), y = hex(b); return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]) }
 const nl1 = (v: number) => v.toFixed(1).replace('.', ',')
 

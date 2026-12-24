@@ -1,0 +1,49 @@
+/* Bouwstenen die meer onderdelen delen. Met :where() wint de eigen stijl van een onderdeel altijd. */
+:where(.les-vak) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--c-sage);
+  color: var(--c-ink);
+  border-radius: var(--r-sm);
+}
+:where(.les-scherm) {
+  font-family: var(--f-mono);
+  background: var(--c-forest);
+  color: var(--c-cream);
+  border-radius: var(--r-sm);
+}
+:where(.les-geeft) {
+  margin-left: 0.8em;
+  padding: 0 0.45em;
+  background: var(--c-sunflower);
+  color: var(--c-ink);
+  font-weight: 700;
+  border-radius: var(--r-sm);
+  line-height: 1.3;
+}
+:where(.les-wijzer) {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 18px;
+  font-weight: 700;
+  opacity: 0;
+}
+:where(.les-omlijnd) {
+  border-radius: var(--r-sm);
+  box-shadow: inset 0 0 0 2px var(--c-sage);
+  color: var(--c-moss);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.slidev-layout p.les-zeg {
+  grid-column: 1 / -1;
+  line-height: 1.3;
+  min-height: 2.6em;
+  margin: 0;
+  max-width: none;
+}

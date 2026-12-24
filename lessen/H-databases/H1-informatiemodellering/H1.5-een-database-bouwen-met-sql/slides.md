@@ -67,7 +67,7 @@ clicks: 3
 # Wat staat er na elke regel in de database?
 
 <script setup lang="ts">
-import { ontdek } from './sql'
+import { ontdek } from './sql.json'
 </script>
 
 <SqlSpoor :stappen="ontdek" />
@@ -206,7 +206,7 @@ clicks: 4
 # De computer zegt wat er mis is
 
 <script setup lang="ts">
-import { fouten } from './sql'
+import { fouten } from './sql.json'
 </script>
 
 <SqlSpoor :stappen="fouten" />
@@ -241,7 +241,7 @@ clicks: 4
 # Ik doe voor: de tabel boeken
 
 <script setup lang="ts">
-import { voordoen } from './sql'
+import { voordoen } from './sql.json'
 </script>
 
 <SqlSpoor :stappen="voordoen" />
@@ -262,7 +262,7 @@ clicks: 2
 # Komt de uitleenlijst terug?
 
 <script setup lang="ts">
-import { check } from './sql'
+import { check } from './sql.json'
 </script>
 
 <SqlSpoor :stappen="check" een />

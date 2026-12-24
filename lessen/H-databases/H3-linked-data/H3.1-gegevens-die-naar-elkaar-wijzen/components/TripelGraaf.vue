@@ -17,6 +17,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 type Tr = [string, string, string, number?]
 
@@ -79,8 +80,8 @@ function rand(van: [number, number, number], naar: [number, number, number]) {
   return [x1 + dx * t, y1 + dy * t]
 }
 const kanten = computed(() => getoond.value.map((t, i) => {
-  const a = knopen.value.find(k => k.id === t[0])!
-  const b = knopen.value.find(k => k.id === t[2])!
+  const a = vind(knopen.value, k => k.id === t[0])
+  const b = vind(knopen.value, k => k.id === t[2])
   const [x1, y1] = rand([a.x, a.y, a.w], [b.x, b.y, b.w])
   const [x2, y2] = rand([b.x, b.y, b.w], [a.x, a.y, a.w])
   return {

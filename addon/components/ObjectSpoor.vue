@@ -30,7 +30,8 @@
  * Prop `nummers`: geef elke kaart een nummer (nodig zodra een object een ander object vasthoudt).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { kleurPython, toonPython as tekst, type Waarde as PythonWaarde } from '../gedeeld/python'
+import { uitvoerregels, useSpoor } from '../gedeeld/spoor'
 
 type Verwijzing = { naar: string }
 type Waarde = string | number | boolean | Verwijzing | Verwijzing[]
@@ -39,7 +40,7 @@ interface Stap {
   maak?: { id: string; klasse: string } | { id: string; klasse: string }[]
   zet?: Record<string, Record<string, Waarde>>
   hang?: Record<string, string | null>
-  vars?: Record<string, string | number | boolean | null>
+  vars?: Record<string, PythonWaarde>
   wacht?: number[]
   geeft?: string
   uit?: string
@@ -57,11 +58,7 @@ const props = withDefaults(defineProps<{
   klein?: boolean
 }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
-const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
-const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
+const { regels, huidig, gedaan } = useSpoor(props)
 const lijst = <T,>(x: T | T[] | undefined): T[] => (x === undefined ? [] : Array.isArray(x) ? x : [x])
 
 /** Speel alle stappen tot en met de huidige na. */
@@ -71,7 +68,7 @@ const toestand = computed(() => {
   const vars: Record<string, string | number | boolean> = {}
   let varsNieuw: string[] = []
   let kaartjesNieuw: string[] = []
-  props.stappen.slice(0, stap.value).forEach((s) => {
+  gedaan.value.forEach((s) => {
     kaarten.forEach((k) => { k.nieuw = []; k.vers = false })
     varsNieuw = []
     kaartjesNieuw = []
@@ -95,14 +92,7 @@ const toestand = computed(() => {
 })
 
 const heeftVars = computed(() => props.stappen.some(s => s.vars))
-const uitvoer = computed(() => {
-  const uit: { tekst: string; nieuw: boolean }[] = []
-  props.stappen.slice(0, stap.value).forEach((s, i) => {
-    if (s.uit !== undefined)
-      for (const t of String(s.uit).split('\n')) uit.push({ tekst: t, nieuw: i === stap.value - 1 })
-  })
-  return uit
-})
+const uitvoer = computed(() => uitvoerregels(gedaan.value))
 
 const isSelf = (naam: string) => naam.startsWith('self')
 const toonNaam = (naam: string) => naam.replace(/\d+$/, '')
@@ -113,28 +103,7 @@ function kaartjesVan(id: string) {
 }
 const nrVan = (id: string) => toestand.value.kaarten.find(k => k.id === id)?.nr ?? '?'
 const isVerwijzing = (w: Waarde): w is Verwijzing => typeof w === 'object' && !Array.isArray(w)
-function tekst(w: Waarde) {
-  if (w === true) return 'True'
-  if (w === false) return 'False'
-  return String(w)
-}
-
-const WOORDEN = /\b(class|def|return|if|elif|else|while|for|in|not|and|or|True|False|None|import|from|pass)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  const delen = veilig.split(/("[^"]*"|'[^']*')/)
-  let uit = ''
-  for (let i = 0; i < delen.length; i++) {
-    if (i % 2) { uit += `<span class="os-tekst">${delen[i]}</span>`; continue }
-    const hek = delen[i].indexOf('#')
-    if (hek >= 0) {
-      uit += delen[i].slice(0, hek).replace(WOORDEN, '<b>$1</b>')
-      return `${uit}<span class="os-commentaar">${delen[i].slice(hek)}${delen.slice(i + 1).join('')}</span>`
-    }
-    uit += delen[i].replace(WOORDEN, '<b>$1</b>')
-  }
-  return uit
-}
+const kleur = (regel: string) => kleurPython(regel, 'os')
 </script>
 
 <template>
@@ -148,7 +117,7 @@ function kleur(regel: string) {
       >
         <span class="os-nr">{{ huidig?.wacht?.includes(i + 1) ? '↩' : i + 1 }}</span>
         <span class="os-bron" v-html="kleur(r) || '&nbsp;'" />
-        <span v-if="huidig?.regel === i + 1 && huidig?.geeft !== undefined" class="os-geeft">{{ huidig.geeft }}</span>
+        <span v-if="huidig?.regel === i + 1 && huidig?.geeft !== undefined" class="os-geeft les-geeft">{{ huidig.geeft }}</span>
       </div>
     </div>
     <div class="os-rechts">
@@ -209,20 +178,20 @@ function kleur(regel: string) {
             :class="{ 'is-nieuw': toestand.varsNieuw.includes(String(n)) }"
           >
             <span class="os-vaknaam">{{ n }}</span>
-            <span class="os-vakwaarde">{{ tekst(w) }}</span>
+            <span class="os-vakwaarde les-vak">{{ tekst(w) }}</span>
           </div>
         </div>
       </div>
       <div class="os-blok">
         <div class="os-kop">Uitvoer</div>
-        <div class="os-scherm">
+        <div class="os-scherm les-scherm">
           <div v-for="(u, i) in uitvoer" :key="i" class="os-uit" :class="{ 'is-nieuw': u.nieuw }">{{ u.tekst || '&nbsp;' }}</div>
           <div v-if="!uitvoer.length" class="os-uit">&nbsp;</div>
         </div>
       </div>
       </div>
     </div>
-    <p class="os-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
+    <p class="os-zeg les-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
   </div>
 </template>
 
@@ -265,15 +234,6 @@ function kleur(regel: string) {
 .os-bron b { font-weight: 700; color: var(--c-forest); }
 .os-tekst { color: var(--c-moss); }
 .os-commentaar { color: var(--c-moss); }
-.os-geeft {
-  margin-left: 0.8em;
-  padding: 0 0.45em;
-  background: var(--c-sunflower);
-  color: var(--c-ink);
-  font-weight: 700;
-  border-radius: var(--r-sm);
-  line-height: 1.3;
-}
 .os-rechts { display: flex; flex-direction: column; gap: 8px; }
 .os-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); margin-bottom: 3px; }
 .os-kaarten { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; min-height: 124px; align-items: start; }
@@ -350,35 +310,20 @@ function kleur(regel: string) {
   min-width: 52px;
   height: 28px;
   padding: 0 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  color: var(--c-ink);
-  border-radius: var(--r-sm);
   white-space: pre;
   transition: background-color 0.35s ease;
 }
 .os-vak.is-nieuw .os-vakwaarde { background: var(--c-sunflower); }
 .os-scherm {
-  font-family: var(--f-mono);
   font-size: 17px;
   line-height: 1.4;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 6px 12px;
   min-height: 36px;
   white-space: pre-wrap;
 }
 .os-uit.is-nieuw { font-weight: 700; }
 .slidev-layout p.os-zeg {
-  grid-column: 1 / -1;
   font-size: 20px;
-  line-height: 1.3;
-  min-height: 2.6em;
-  margin: 0;
-  max-width: none;
 }
 .os-onder { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px 12px; }
 .os-onder.is-twee { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }

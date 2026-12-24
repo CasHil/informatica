@@ -28,11 +28,12 @@
  * - `zeg`: de gedachte die de docent hardop uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { kleurPython, toonPython as toon, type Waarde } from '../gedeeld/python'
+import { useGeheugen, useSpoor } from '../gedeeld/spoor'
 
 interface Stap {
   regel?: number
-  vars?: Record<string, string | number | boolean | null>
+  vars?: Record<string, Waarde>
   uit?: string
   in?: string
   zeg?: string
@@ -48,33 +49,16 @@ const props = withDefaults(defineProps<{
   zonderUitvoer?: boolean
 }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
+const { stap, regels, huidig, gedaan } = useSpoor(props)
 
-const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
 /** Langste coderegel: bepaalt (met de breedte van het paneel) hoe groot de code mag zijn. */
 const langste = computed(() => Math.max(1, ...regels.value.map((r) => r.length)))
-const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 
-/** Alle variabelen die ooit voorkomen, in volgorde van eerste gebruik: vakjes verspringen niet. */
-const namen = computed(() => {
-  const uit: string[] = []
-  for (const s of props.stappen) {
-    for (const n of Object.keys(s.vars ?? {})) if (!uit.includes(n)) uit.push(n)
-  }
-  return uit
-})
-const geheugen = computed(() => {
-  const nu: Record<string, string | number | boolean | null> = {}
-  for (const s of props.stappen.slice(0, stap.value)) Object.assign(nu, s.vars ?? {})
-  return nu
-})
-const netVeranderd = computed(() => Object.keys(huidig.value?.vars ?? {}))
+const { namen, geheugen, netVeranderd } = useGeheugen(props, gedaan)
 
 const uitvoer = computed(() => {
   const uit: { tekst: string; invoer: string; nieuw: boolean }[] = []
-  props.stappen.slice(0, stap.value).forEach((s, i) => {
+  gedaan.value.forEach((s, i) => {
     const nieuw = i === stap.value - 1
     if (s.uit !== undefined) for (const t of String(s.uit).split('\n')) uit.push({ tekst: t, invoer: '', nieuw })
     if (s.in !== undefined) {
@@ -86,31 +70,7 @@ const uitvoer = computed(() => {
   return uit
 })
 
-const WOORDEN = /\b(def|return|if|elif|else|while|for|in|not|and|or|True|False|None|import|from|break|continue|class|pass)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  // Splits in tekst tussen aanhalingstekens en de rest; een # telt alleen buiten tekst.
-  const delen = veilig.split(/("[^"]*"|'[^']*')/)
-  let uit = ''
-  for (let i = 0; i < delen.length; i++) {
-    if (i % 2) {
-      uit += `<span class="cs-tekst">${delen[i]}</span>`
-      continue
-    }
-    const hek = delen[i].indexOf('#')
-    if (hek >= 0) {
-      uit += delen[i].slice(0, hek).replace(WOORDEN, '<b>$1</b>')
-      return `${uit}<span class="cs-commentaar">${delen[i].slice(hek)}${delen.slice(i + 1).join('')}</span>`
-    }
-    uit += delen[i].replace(WOORDEN, '<b>$1</b>')
-  }
-  return uit
-}
-function toon(w: string | number | boolean | null | undefined) {
-  if (w === true) return 'True'
-  if (w === false) return 'False'
-  return String(w)
-}
+const kleur = (regel: string) => kleurPython(regel, 'cs')
 </script>
 
 <template>
@@ -140,13 +100,13 @@ function toon(w: string | number | boolean | null | undefined) {
             }"
           >
             <span class="cs-naam">{{ n }}</span>
-            <span class="cs-waarde">{{ geheugen[n] === undefined || geheugen[n] === null ? '' : toon(geheugen[n]) }}</span>
+            <span class="cs-waarde les-vak">{{ geheugen[n] === undefined || geheugen[n] === null ? '' : toon(geheugen[n]) }}</span>
           </div>
         </div>
       </div>
       <div v-if="!zonderUitvoer" class="cs-blok">
         <div class="cs-kop">Uitvoer</div>
-        <div class="cs-scherm">
+        <div class="cs-scherm les-scherm">
           <div
             v-for="(u, i) in uitvoer"
             :key="i"
@@ -157,7 +117,7 @@ function toon(w: string | number | boolean | null | undefined) {
         </div>
       </div>
     </div>
-    <p class="cs-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
+    <p class="cs-zeg les-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
   </div>
 </template>
 
@@ -231,23 +191,13 @@ function toon(w: string | number | boolean | null | undefined) {
   min-width: 64px;
   height: 42px;
   padding: 0 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  color: var(--c-ink);
-  border-radius: var(--r-sm);
   white-space: pre;
   transition: background-color 0.35s ease;
 }
 .cs-vak.is-nieuw .cs-waarde { background: var(--c-sunflower); }
 .cs-scherm {
-  font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.45;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 10px 14px;
   min-height: 46px;
   white-space: pre-wrap;
@@ -255,12 +205,7 @@ function toon(w: string | number | boolean | null | undefined) {
 .cs-invoer { color: var(--c-sunflower); }
 .cs-uit.is-nieuw { font-weight: 700; }
 .slidev-layout p.cs-zeg {
-  grid-column: 1 / -1;
   font-size: 22px;
-  line-height: 1.3;
-  min-height: 2.6em;
-  margin: 0;
-  max-width: none;
 }
 .cs.is-smal { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
 .cs.is-smal .cs-code { --paneel: calc((100cqw - 32px) * 0.565); }

@@ -21,7 +21,8 @@
  * - `regels`: welke coderegels bij welke stap horen (vanaf 1).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { coderegels, kleurPython } from '../../../../../addon/gedeeld/python'
+import { useBeeld } from '../../../../../addon/gedeeld/stap'
 
 type Op = '>=' | '>' | '<=' | '<' | '==' | '!='
 interface Regels { invoer?: number[]; vraag?: number[]; waar?: number[]; onwaar?: number[]; na?: number[] }
@@ -110,12 +111,9 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
-const beeld = computed(() => beelden.value[stap.value])
+const { beeld } = useBeeld(props, beelden)
 
-const codeRegels = computed(() => (props.code ?? '').replace(/\n$/, '').split('\n'))
+const codeRegels = computed(() => coderegels(props.code ?? ''))
 /** Regels van het blok dat in deze ronde niet draait. */
 const overgeslagen = computed(() => {
   const b = beeld.value
@@ -124,12 +122,7 @@ const overgeslagen = computed(() => {
   return b.uitkomst ? (r.onwaar ?? []) : (r.waar ?? [])
 })
 
-const WOORDEN = /\b(if|else|elif|and|or|not|True|False)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  return veilig.split(/("[^"]*")/).map((d, i) =>
-    i % 2 ? `<span class="ts-tekst">${d}</span>` : d.replace(WOORDEN, '<b>$1</b>')).join('')
-}
+const kleur = (regel: string) => kleurPython(regel, 'ts')
 
 const PLEK: Record<Plek, [number, number]> = {
   weg: [210, 24], start: [210, 24], vraag: [210, 66], waar: [26, 190], onwaar: [394, 190], na: [112, 296],

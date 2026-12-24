@@ -9,12 +9,11 @@
  *   <LagenReis />            zet `clicks: 13` op de slide
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
 const STAPPEN = 13
-const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, () => STAPPEN)
 
 type Laag = 'toe' | 'tra' | 'int' | 'ver'
 const LAGEN: { id: Laag; naam: string; klus: string }[] = [

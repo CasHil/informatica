@@ -1,6 +1,6 @@
 [
   {
-    "component": "Schakeling",
+    "component": "Poortschakeling",
     "dia": 4,
     "slug": "flipflop",
     "titel": "De flipflop als geheugen",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "component": "Schakeling",
+    "component": "Poortschakeling",
     "dia": 7,
     "slug": "flipflop-uitproberen",
     "titel": "Een flipflop uitproberen",
@@ -83,7 +83,7 @@
     ]
   },
   {
-    "component": "Schakeling",
+    "component": "Poortschakeling",
     "dia": 11,
     "slug": "hoe-een-flipflop-vasthoudt",
     "titel": "Hoe een flipflop vasthoudt",

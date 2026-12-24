@@ -9,11 +9,10 @@
  *   <Eindbalans />        zet `clicks: 3` op de slide
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 3))
+const stap = useStap(props, 3)
 
 const eisen = [
   { nr: 'K1', tekst: 'voegt een spul toe', bewijs: 'test 4' },

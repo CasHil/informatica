@@ -5,26 +5,18 @@
 //   node scripts/kiek.mjs B1.3 8:0,3,8    -> only these slide:click states (other PNGs are kept)
 // Look at every PNG afterwards: a deck that builds can still look wrong.
 import { spawn } from 'node:child_process'
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs'
+import { mkdirSync, readFileSync, rmSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { createServer } from 'node:net'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { vindLes } from './paden.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
 const [doel, ...wens] = process.argv.slice(2)
 
-function vind(dir, code) {
-  for (const naam of readdirSync(dir)) {
-    const pad = join(dir, naam)
-    if (!statSync(pad).isDirectory()) continue
-    if (naam.startsWith(`${code}-`) && existsSync(join(pad, 'slides.md'))) return pad
-    const dieper = vind(pad, code)
-    if (dieper) return dieper
-  }
-}
-const map = doel && vind(join(root, 'lessen'), doel)
+const map = doel && vindLes(doel)
 if (!map) {
   console.error('gebruik: node scripts/kiek.mjs <lescode> [slide:klik,klik ...]')
   process.exit(1)

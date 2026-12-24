@@ -47,7 +47,7 @@ const lijnen = computed(() => {
   })
   // Zachte en gele lijnen onder de donkere.
   const volgorde: Record<string, number> = { oud: 0, stip: 0, kruis: 1, nieuw: 1, vast: 2 }
-  return uit.sort((a, b) => volgorde[a.soort] - volgorde[b.soort])
+  return uit.toSorted((a, b) => volgorde[a.soort] - volgorde[b.soort])
 })
 </script>
 

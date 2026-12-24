@@ -9,19 +9,15 @@
  * 3 Je typt: processor en werkgeheugen praten over de bus. 4 De stroom valt uit: het
  * werkgeheugen is leeg, de opslag niet. Het beeld hangt alleen af van het kliknummer.
  */
-import { computed, onBeforeUnmount, onMounted, ref, watch, inject, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed, ref, watch } from 'vue'
 import * as THREE from 'three'
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
-const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
-let klokTijd = 0
-let klokVorige = performance.now()
-const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useKlok, useToneel } from '../../../../../addon/gedeeld/drieD'
+import { OPSLAG as opslag, WERKGEHEUGEN } from './geheugenverhaal'
+const klok = useKlok()
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const n = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 4))
+const n = useStap(props, 4)
 
 const tekst = computed(() => [
   'Alles staat in de opslag. Het werkgeheugen is leeg.',
@@ -30,13 +26,7 @@ const tekst = computed(() => [
   'Je typt een nieuwe alinea. De processor en het werkgeheugen praten de hele tijd.',
   'De stroom valt uit. Het werkgeheugen is leeg, de opslag heeft alles nog.',
 ][n.value])
-const opslag = ['Word', 'verslag (oude versie)']
-const werk = computed(() => {
-  if (n.value === 0 || n.value === 4) return []
-  const w = ['Word (kopie)']
-  if (n.value >= 2) w.push(n.value >= 3 ? 'verslag met nieuwe alinea' : 'verslag (kopie)')
-  return w
-})
+const werk = computed(() => WERKGEHEUGEN[n.value])
 
 type Deel = 'processor' | 'werkgeheugen' | 'opslag'
 const UITLEG: Record<Deel, { naam: string; tekst: string; stroom: string }> = {
@@ -77,43 +67,21 @@ const KLEUR = {
   ink: 0x1f1d52, zon: 0xf2b705, metaal: 0xc9d3c4,
 }
 
-let renderer: THREE.WebGLRenderer | undefined
-let controls: OrbitControls | undefined
-let frame = 0
-let zichtbaar = true
-let io: IntersectionObserver | undefined
-const opruimen: (() => void)[] = []
-
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try {
-    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
-  } catch {
-    el.dataset.geenWebgl = '1'
-    return
-  }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
   const meet0 = () => { const w = Math.round(el.clientWidth) || BREED; const h = Math.round(el.clientHeight) || HOOG; return [w, h] }
   ;[W, H] = meet0()
   renderer.setSize(W, H)
   renderer.shadowMap.enabled = true
   renderer.shadowMap.type = THREE.PCFShadowMap
-  renderer.outputColorSpace = THREE.SRGBColorSpace
-  el.appendChild(renderer.domElement)
 
-  const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100)
   camera.position.set(7.9, 10.6, 12.4)
-  controls = new OrbitControls(camera, renderer.domElement)
+  const controls = draaibaar(camera)
   controls.target.set(0.2, 0, 0.6)
-  controls.enableDamping = !stil
   controls.dampingFactor = 0.08
   controls.minDistance = 7
   controls.maxDistance = 24
   controls.maxPolarAngle = Math.PI * 0.47
-  controls.enablePan = false
   controls.update()
   // Keep the same horizontal view on a narrow canvas: widen the vertical field of view.
   const pasAan = () => {
@@ -127,7 +95,7 @@ onMounted(() => {
     const [w, h] = meet0()
     if (w === W && h === H) return
     W = w; H = h
-    renderer!.setSize(W, H)
+    renderer.setSize(W, H)
     pasAan()
   })
   ro.observe(el)
@@ -303,7 +271,7 @@ onMounted(() => {
   const ray = new THREE.Raycaster()
   const muis = new THREE.Vector2()
   const raak = (e: PointerEvent): Deel | null => {
-    const r = renderer!.domElement.getBoundingClientRect()
+    const r = renderer.domElement.getBoundingClientRect()
     muis.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1)
     ray.setFromCamera(muis, camera)
     for (const hit of ray.intersectObjects(delen.map(([, o]) => o), true)) {
@@ -319,14 +287,14 @@ onMounted(() => {
     const d = raak(e)
     if (d) kies(d)
   }
-  const onMove = (e: PointerEvent) => { renderer!.domElement.style.cursor = raak(e) ? 'pointer' : 'grab' }
+  const onMove = (e: PointerEvent) => { renderer.domElement.style.cursor = raak(e) ? 'pointer' : 'grab' }
   renderer.domElement.addEventListener('pointerdown', onDown)
   renderer.domElement.addEventListener('pointerup', onUp)
   renderer.domElement.addEventListener('pointermove', onMove)
   opruimen.push(() => {
-    renderer?.domElement.removeEventListener('pointerdown', onDown)
-    renderer?.domElement.removeEventListener('pointerup', onUp)
-    renderer?.domElement.removeEventListener('pointermove', onMove)
+    renderer.domElement.removeEventListener('pointerdown', onDown)
+    renderer.domElement.removeEventListener('pointerup', onUp)
+    renderer.domElement.removeEventListener('pointermove', onMove)
   })
 
   // ---------- data packets ----------
@@ -358,11 +326,9 @@ onMounted(() => {
   // ---------- loop ----------
   const begin = klok()
   const v = new THREE.Vector3()
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!zichtbaar) return
+  const teken = () => {
     const t = (klok() - begin) / 1000
-    controls!.update()
+    controls.update()
     gloed += (doelGloed - gloed) * (stil ? 1 : 0.06)
     chipsRam.forEach((m, i) => { m.emissiveIntensity = i < Math.round(gloed) ? 0.55 : 0 })
     const stap = n.value
@@ -378,29 +344,9 @@ onMounted(() => {
       v.copy(ankers[d]).project(camera)
       labels.value[d] = { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, zicht: v.z < 1 }
     }
-    renderer!.render(scene, camera)
+    renderer.render(scene, camera)
   }
-  loop()
-  io = new IntersectionObserver(([e]) => { zichtbaar = e.isIntersecting })
-  io.observe(el)
-
-  opruimen.push(() => {
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => { (x as THREE.MeshStandardMaterial).map?.dispose(); x.dispose() })
-    })
-  })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  opruimen.forEach((f) => f())
-  controls?.dispose()
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

@@ -29,7 +29,7 @@ export function gulzig(begin = 'A', lijst: Stad[] = steden): { route: string[]; 
     const van = lijst.find(s => s.id === route[route.length - 1]) as Stad
     const opties = over
       .map(id => ({ id, d: afstand(van, lijst.find(s => s.id === id) as Stad) }))
-      .sort((a, b) => a.d - b.d)
+      .toSorted((a, b) => a.d - b.d)
     const naar = opties[0].id
     keuzes.push({ van: van.id, naar, opties })
     route.push(naar)

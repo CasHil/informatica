@@ -9,28 +9,18 @@
  * Zet `clicks:` op de slide gelijk aan het aantal groepen in `markeer`.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { feittekst as tekst, STAMBOOM } from './stamboom'
 
 const props = withDefaults(defineProps<{
   /** Standaard: de stamboom van de les (acht feiten). */
   feiten?: string[][]
   markeer?: number[][]
   at?: number
-}>(), { markeer: () => [], at: 1, feiten: () => [
-    ['ouder', 'sam', 'noor'],
-    ['ouder', 'sam', 'yara'],
-    ['ouder', 'noor', 'daan'],
-    ['ouder', 'noor', 'fenna'],
-    ['ouder', 'yara', 'mees'],
-    ['vrouw', 'noor'],
-    ['vrouw', 'yara'],
-    ['vrouw', 'fenna'],
-  ] })
+}>(), { markeer: () => [], at: 1, feiten: () => STAMBOOM })
 
-const { $clicks } = useSlideContext()
-const k = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.markeer.length))
+const k = useStap(props, () => props.markeer.length)
 const lichtOp = computed(() => (k.value > 0 ? props.markeer[k.value - 1] : []))
-const tekst = (rij: string[]) => `${rij[0]}(${rij.slice(1).join(', ')})`
 </script>
 
 <template>

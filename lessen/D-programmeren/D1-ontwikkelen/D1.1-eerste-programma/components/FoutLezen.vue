@@ -7,12 +7,10 @@
  *
  * <FoutLezen />
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 3))
+const stap = useStap(props, 3)
 
 const code = ['print("Klop klop.")', 'print("Wie is daar?)', 'print("Boe.")']
 /** De melding in stukken; een stuk met `stap` licht op bij die klik. */

@@ -19,7 +19,8 @@
  * - `uit`: tekst die op het scherm komt. `zeg`: de gedachte die de docent uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { kleurPython } from '../../../../../addon/gedeeld/python'
+import { useSpoor } from '../../../../../addon/gedeeld/spoor'
 
 interface Stap {
   regel?: number
@@ -38,31 +39,19 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
-const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
-const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
+const { regels, huidig, gedaan } = useSpoor(props)
 
 /** De tabel na alle stappen tot en met de huidige. */
 const tabel = computed(() => {
   const t: Record<string, string | number>[] = props.rijen.map(() => ({}))
-  for (const s of props.stappen.slice(0, stap.value)) {
+  for (const s of gedaan.value) {
     if (s.rij !== undefined && s.cel) Object.assign(t[s.rij], s.cel)
   }
   return t
 })
-const uitvoer = computed(() =>
-  props.stappen.slice(0, stap.value).filter(s => s.uit !== undefined).map(s => String(s.uit)))
+const uitvoer = computed(() => gedaan.value.filter(s => s.uit !== undefined).map(s => String(s.uit)))
 
-const WOORDEN = /\b(def|return|if|elif|else|while|for|in|not|and|or|True|False|None)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  return veilig
-    .split(/("[^"]*")/)
-    .map((deel, i) => (i % 2 ? `<span class="st-tekst">${deel}</span>` : deel.replace(WOORDEN, '<b>$1</b>')))
-    .join('')
-}
+const kleur = (regel: string) => kleurPython(regel, 'st')
 </script>
 
 <template>

@@ -5,15 +5,14 @@
  * Het is een voorspelling uit het model, geen meting met een oogvolger.
  * Zet `clicks: 6` op de slide.
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import Webwinkel from './Webwinkel.vue'
+import { usePodium } from '../../../../../addon/gedeeld/podium'
 
 const { $clicks } = useSlideContext()
 const k = computed(() => Math.min(6, $clicks.value ?? 0))
-const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
-const smal = computed(() => stageB.value < 700)
-const W = computed(() => (smal.value ? Math.max(300, stageB.value - 40) : 800))
+const { smal, W } = usePodium(800, 300)
 
 // Positions follow the layout of Webwinkel (narrow layout under 700px stage width).
 const punten = computed(() => smal.value

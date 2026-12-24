@@ -5,11 +5,10 @@
  * De rest blijft staan. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 2` op de slide.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(2, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 2)
 
 const lagen = computed(() => [
   { naam: 'Toepassing', ding: stap.value >= 2 ? 'andere browser, HTTP' : 'browser, HTTP', nieuw: stap.value === 2 },

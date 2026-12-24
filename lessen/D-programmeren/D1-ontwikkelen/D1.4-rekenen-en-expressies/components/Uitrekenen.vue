@@ -19,7 +19,7 @@
  * sommen op de slides en het werkblad van D1.4.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   expressie: string
@@ -151,9 +151,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 /** Alle regels die ooit komen: de hoogte verspringt niet. */
 const alle = computed(() => beelden.value[beelden.value.length - 1].regels)

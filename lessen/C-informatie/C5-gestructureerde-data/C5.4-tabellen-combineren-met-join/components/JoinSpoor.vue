@@ -8,6 +8,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const { $clicks } = useSlideContext()
 const k = computed(() => Math.min(4, Math.max(0, $clicks.value ?? 0)))
@@ -23,8 +24,8 @@ const leerlingen = [
 ]
 const vakken = [[1, 'Wiskunde'], [2, 'Engels'], [3, 'Informatica'], [4, 'Biologie']]
 
-const naam = (id: number) => leerlingen.find(l => l[0] === id)![1]
-const vaknaam = (id: number) => vakken.find(v => v[0] === id)![1]
+const naam = (id: number) => vind(leerlingen, l => l[0] === id)[1]
+const vaknaam = (id: number) => vind(vakken, v => v[0] === id)[1]
 const actief = computed(() => (k.value ? cijfers[k.value - 1] : null))
 const resultaat = computed(() => cijfers.slice(0, k.value).map(c => ({
   voornaam: naam(c.leerling), vak: vaknaam(c.vak), cijfer: c.cijfer,

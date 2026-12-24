@@ -13,6 +13,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 interface Knoop { id: string; naam: string; x: number; y: number; mens?: boolean }
 interface Punt { bij: string | [string, string]; tekst: string; label?: string }
@@ -37,7 +38,7 @@ const W = computed(() => (smal.value ? breedte.value - 40 : 840))
 const B = computed(() => (smal.value ? 98 : 150))
 const H = computed(() => (smal.value ? 40 : 50))
 const kn = computed(() => props.knopen.map((k) => ({ ...k, x: smal.value ? Math.max(B.value / 2 + 2, (k.x * W.value) / 840) : k.x })))
-const knoop = (id: string) => kn.value.find((k) => k.id === id)!
+const knoop = (id: string) => vind(kn.value, (k) => k.id === id)
 
 const plaatsen = computed(() =>
   props.punten.map((p) => {

@@ -6,11 +6,10 @@
  * Zet `clicks: 5` op de slide.
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(5, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 5)
 
 const B = 520
 const H = 270

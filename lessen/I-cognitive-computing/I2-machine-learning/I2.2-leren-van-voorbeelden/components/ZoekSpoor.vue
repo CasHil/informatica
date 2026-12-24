@@ -6,19 +6,18 @@
  * acht keer een nieuwe a, daarna het eindresultaat).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { CIJFERS, tekenvlak, UREN } from '../../../../../addon/gedeeld/leerlingen'
 
 const props = withDefaults(defineProps<{
   uren?: number[]
   cijfers?: number[]
   at?: number
 }>(), {
-  uren: () => [1, 2, 3, 4, 5, 6, 7, 8],
-  cijfers: () => [3.5, 4.5, 4.0, 6.0, 6.5, 6.0, 8.0, 8.5],
+  uren: () => UREN,
+  cijfers: () => CIJFERS,
   at: 1,
 })
-
-const { $clicks } = useSlideContext()
 
 function fout(a: number, b: number) {
   let totaal = 0
@@ -47,7 +46,7 @@ const standen = computed<Stand[]>(() => {
 
 const MAX = 9
 /** Stap 0: alleen de eerste lijn (a = 0, b = 0). Stap 1 tot 8: na a = 0 ... 0,7. Stap 9: na alle 1281. */
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), MAX))
+const stap = useStap(props, () => MAX)
 const huidig = computed(() => {
   if (stap.value === 0) return { a: 0, b: 0, f: fout(0, 0), geprobeerd: 1 }
   if (stap.value === MAX) return standen.value[standen.value.length - 1]
@@ -70,14 +69,7 @@ const gedachte = computed(() => {
   return `Alle b voor a = ${nl(a)} geprobeerd. De beste lijn tot nu toe: b = ${nl(huidig.value.b)}.`
 })
 
-const W = 440
-const H = 300
-const L = 36
-const R = 10
-const T = 10
-const B = 34
-const px = (x: number) => L + (x / 9) * (W - L - R)
-const py = (y: number) => H - B - (y / 10) * (H - T - B)
+const { W, H, L, R, B, px, py } = tekenvlak(440)
 const clipId = 'zs-clip-' + Math.random().toString(36).slice(2)
 </script>
 

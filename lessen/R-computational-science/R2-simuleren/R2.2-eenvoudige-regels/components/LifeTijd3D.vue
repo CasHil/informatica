@@ -8,19 +8,13 @@
  * Klikken (zet `clicks: 3` op de slide): knipper, zweefvliegtuig, blok, R-pentomino.
  * Daarna kun je zelf cellen aan- en uitzetten in het kleine rooster en de stapel opnieuw laten groeien.
  */
-import { computed, onBeforeUnmount, onMounted, ref, watch, inject, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed, ref, watch } from 'vue'
 import * as THREE from 'three'
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
-const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
-let klokTijd = 0
-let klokVorige = performance.now()
-const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useKlok, useToneel } from '../../../../../addon/gedeeld/drieD'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 3)
 
 const N = 14
 const G = 30
@@ -61,6 +55,7 @@ const generaties = computed(() => {
   return gs
 })
 const zichtbaar = ref(0) // number of layers shown (grows over time)
+const klok = useKlok()
 let groeiStart = klok()
 watch(generaties, () => { groeiStart = klok(); zichtbaar.value = 1 }, { immediate: true })
 const bovenste = computed(() => generaties.value[Math.max(0, Math.min(G, zichtbaar.value) - 1)])
@@ -88,34 +83,16 @@ const doek = ref<HTMLDivElement>()
 const L = 0.28 // layer height
 const tijdLabels = ref([{ x: 0, y: 0, t: 'generatie 0' }, { x: 0, y: 0, t: 'nu' }])
 
-let renderer: THREE.WebGLRenderer | undefined
-let controls: OrbitControls | undefined
-let frame = 0
-let io: IntersectionObserver | undefined
-let ro: ResizeObserver | undefined
-let inBeeld = true
-const opruimen: (() => void)[] = []
-
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
   // The canvas follows the size of its box: 520 x 400 in the deck, the width of the stage on a phone.
   let bw = BREED
   let bh = HOOG
   renderer.setSize(bw, bh)
-  renderer.outputColorSpace = THREE.SRGBColorSpace
-  el.appendChild(renderer.domElement)
 
-  const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(36, bw / bh, 0.1, 200)
   camera.position.set(14.5, 13, 17)
-  controls = new OrbitControls(camera, renderer.domElement)
+  const controls = draaibaar(camera)
   controls.target.set(0, 3.6, 0)
-  controls.enableDamping = !stil
-  controls.enablePan = false
   controls.minDistance = 8
   controls.maxDistance = 45
   controls.update()
@@ -168,10 +145,8 @@ onMounted(() => {
     if (blok.instanceColor) blok.instanceColor.needsUpdate = true
   }
 
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!inBeeld) return
-    controls!.update()
+  const teken = () => {
+    controls.update()
     const doel = stil ? G : Math.min(G, 1 + Math.floor((klok() - groeiStart) / 220))
     if (doel !== zichtbaar.value) zichtbaar.value = doel
     if (doel !== getekend || bron !== generaties.value) {
@@ -183,43 +158,26 @@ onMounted(() => {
     tijdLabels.value[0] = { x: (v.x * 0.5 + 0.5) * bw, y: (-v.y * 0.5 + 0.5) * bh, t: 'generatie 0' }
     v.set(-N / 2 - 0.6, (doel - 0.5) * L, -N / 2).project(camera)
     tijdLabels.value[1] = { x: (v.x * 0.5 + 0.5) * bw, y: (-v.y * 0.5 + 0.5) * bh, t: `generatie ${doel - 1}` }
-    renderer!.render(scene, camera)
+    renderer.render(scene, camera)
   }
-  loop()
   const pas = () => {
     const w = el.clientWidth || BREED
     const h = el.clientHeight || HOOG
     if (w === bw && h === bh) return
     bw = w
     bh = h
-    renderer!.setSize(w, h)
+    renderer.setSize(w, h)
     camera.aspect = w / h
     camera.updateProjectionMatrix()
   }
-  ro = new ResizeObserver(pas)
+  const ro = new ResizeObserver(pas)
   ro.observe(el)
-  io = new IntersectionObserver(([e]) => { inBeeld = e.isIntersecting })
-  io.observe(el)
+  opruimen.push(() => ro.disconnect())
   opruimen.push(() => {
     tijdAs.dispose()
     blok.dispose()
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => x.dispose())
-    })
   })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  ro?.disconnect()
-  opruimen.forEach((f) => f())
-  controls?.dispose()
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

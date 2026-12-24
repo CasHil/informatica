@@ -30,7 +30,7 @@ const codes = (process.argv[2] ?? '').split(',').map((s) => s.trim()).filter(Boo
 if (!codes.length) { console.error('gebruik: node scripts/vis-test.mjs B1.3,D1.5'); process.exit(2) }
 
 const lessen = []
-const loop = (d) => { for (const n of readdirSync(d).sort()) { const p = join(d, n); if (n !== 'node_modules' && statSync(p).isDirectory()) { if (existsSync(join(p, 'slides.md'))) lessen.push({ code: n.split('-')[0], map: p }); else loop(p) } } }
+const loop = (d) => { for (const n of readdirSync(d).toSorted()) { const p = join(d, n); if (n !== 'node_modules' && statSync(p).isDirectory()) { if (existsSync(join(p, 'slides.md'))) lessen.push({ code: n.split('-')[0], map: p }); else loop(p) } } }
 loop(join(root, 'lessen'))
 const paginas = []
 for (const c of codes) {
@@ -168,7 +168,7 @@ async function telefoon(v, naam) {
     await pg2.goto(`http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
     await pg2.waitForTimeout(400)
     // step 0, the --kiek steps, and the last step
-    const stappen = v.stappen ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].sort((x, y) => x - y) : [0]
+    const stappen = v.stappen ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].toSorted((x, y) => x - y) : [0]
     let nu = 0
     for (const s of stappen) {
       if (s > nu) { for (let i = nu; i < s; i++) await pg2.keyboard.press('ArrowRight'); nu = s; await pg2.waitForTimeout(500) }

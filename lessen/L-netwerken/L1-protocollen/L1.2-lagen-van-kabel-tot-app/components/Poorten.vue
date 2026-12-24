@@ -5,12 +5,10 @@
  * Klik 2: een pakketje naar poort 25 (mailprogramma). Klik 3: het antwoord gaat terug naar poort 50312
  * (de browser van Sam). Het beeld hangt alleen af van het kliknummer. Zet `clicks: 3` op de slide.
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 3)
 
 const regel = [
   'Welk programma krijgt welk stuk?',

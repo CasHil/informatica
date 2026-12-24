@@ -12,7 +12,7 @@
  * Alleen voor deze les: de zes woorden, het scenario en de zinnen zijn vast.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ protocol?: 'start' | 'bevestiging' }>(), { protocol: 'bevestiging' })
 
@@ -75,13 +75,13 @@ const beelden = computed<Beeld[]>(() => {
   for (let i = 0; i < rondes.length; i++) {
     const r = rondes[i]
     open = open.filter(nr => !bevestigd.includes(nr) && !wacht.includes(nr))
-    bevestigd = [...bevestigd, ...wacht].sort((a, b) => a - b)
+    bevestigd = [...bevestigd, ...wacht].toSorted((a, b) => a - b)
     wacht = []
     const heen = open.map(nr => ({ nr, kwijt: r.kwijtHeen.includes(nr) }))
     verstuurd += heen.length
     uit.push({ ronde: i + 1, heen, terug: [], binnen, bevestigd, verstuurd, zeg: zegZender[i] })
     if (heen.length === 0) break
-    binnen = [...new Set([...binnen, ...heen.filter(s => !s.kwijt).map(s => s.nr)])].sort((a, b) => a - b)
+    binnen = [...new Set([...binnen, ...heen.filter(s => !s.kwijt).map(s => s.nr)])].toSorted((a, b) => a - b)
     const terug = heen.filter(s => !s.kwijt).map(s => ({ nr: s.nr, kwijt: r.kwijtTerug.includes(s.nr) }))
     verstuurd += terug.length
     wacht = terug.filter(s => !s.kwijt).map(s => s.nr)
@@ -90,8 +90,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), beelden.value.length - 1))
+const stap = useStap({ at: 1 }, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const compleet = computed(() => beeld.value.binnen.length === woorden.length)
 </script>

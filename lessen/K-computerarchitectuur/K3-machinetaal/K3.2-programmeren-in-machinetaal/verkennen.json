@@ -44,7 +44,7 @@
     ]
   },
   {
-    "component": "Machine",
+    "component": "InstructieMachine",
     "dia": 7,
     "slug": "wisselen-met-tijdelijke-cel",
     "titel": "Wisselen met een tijdelijke cel",
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "component": "Machine",
+    "component": "InstructieMachine",
     "dia": 10,
     "slug": "tel-met-en-zonder-hekje",
     "titel": "TEL met en zonder hekje",
@@ -124,7 +124,7 @@
     ]
   },
   {
-    "component": "Machine",
+    "component": "InstructieMachine",
     "dia": 13,
     "slug": "het-vergeten-hekje",
     "titel": "Het vergeten hekje",

@@ -46,7 +46,7 @@ const commits = [
   { id: 'c3d5', tekst: 'Bonuspunt per cijfer', vanaf: 4 },
   { id: 'd4c6', tekst: 'Terugdraaien: Bonuspunt per cijfer', vanaf: 6 },
 ]
-const zichtbaar = computed(() => commits.filter(c => stand.value >= c.vanaf).reverse())
+const zichtbaar = computed(() => commits.filter(c => stand.value >= c.vanaf).toReversed())
 const vastgelegd = computed(() => [false, true, false, true, true, true, true][stand.value])
 const kapot = computed(() => stand.value === 4 || stand.value === 5)
 const toonDiff = computed(() => stand.value === 5)

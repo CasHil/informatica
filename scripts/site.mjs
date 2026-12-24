@@ -62,7 +62,7 @@ const esc = (s) => String(s)
 // ---------- lessons and the curriculum map ----------
 
 function vindLessen(dir, lijst = []) {
-  for (const naam of readdirSync(dir).sort()) {
+  for (const naam of readdirSync(dir).toSorted()) {
     const pad = join(dir, naam)
     if (naam === 'node_modules' || !statSync(pad).isDirectory()) continue
     if (existsSync(join(pad, 'slides.md'))) lijst.push({ code: naam.split('-')[0], map: pad })
@@ -515,7 +515,7 @@ function voorpagina() {
   // Casper wants the domains alphabetical by letter (8 December 2026), not in teaching order,
   // except Start (S), which stays first.
   const eerst = (d) => (d.letter === 'S' && d.groep === 'kern' ? 0 : 1)
-  const groep = (g) => domeinen.filter((d) => d.groep === g).sort((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
+  const groep = (g) => domeinen.filter((d) => d.groep === g).toSorted((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
   const kern = groep('kern')
   const g1 = groep('keuze1')
   const g2 = groep('keuze2')
@@ -651,7 +651,7 @@ function stijl() {
 // ---------- decks ----------
 
 function hashMap(dir, h) {
-  for (const naam of readdirSync(dir).sort()) {
+  for (const naam of readdirSync(dir).toSorted()) {
     if (naam === 'node_modules' || naam === '.slidev' || naam === '.site-slides.md' || naam === 'dist') continue
     const pad = join(dir, naam)
     if (statSync(pad).isDirectory()) hashMap(pad, h)
@@ -885,7 +885,7 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.ker
   // within the core programme and each group of electives. Each domain folds open.
   const eerst = (d) => (d.letter === 'S' && d.groep === 'kern' ? 0 : 1)
   const metVis = (d) => d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length)
-  const groep = (g) => domeinen.filter((d) => d.groep === g && metVis(d).length).sort((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
+  const groep = (g) => domeinen.filter((d) => d.groep === g && metVis(d).length).toSorted((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
   const item = (v, metCode) => `<li data-zoek="${esc(`${v.titel} ${v.code} ${info.get(v.code).titel}`.toLowerCase())}"><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}${metCode ? ` <span class="code">${esc(v.code)}</span>` : ''}</span></a></li>`
   const domeinBlok = (d) => {
     const cs = metVis(d)

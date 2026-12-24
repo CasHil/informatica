@@ -20,7 +20,7 @@
  * - `uit`: een regel uitvoer die erbij komt. `zeg`: de gedachte die de docent hardop uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 type Waarde = string | number | boolean
 interface Stap {
@@ -39,9 +39,7 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { binnen: () => [], at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
+const stap = useStap(props, () => props.stappen.length)
 const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 

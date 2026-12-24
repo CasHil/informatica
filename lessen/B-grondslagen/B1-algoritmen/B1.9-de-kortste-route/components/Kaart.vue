@@ -106,7 +106,7 @@ const staten = computed<Staat[]>(() => {
     uit.push({ vast: [], d: {}, via: {}, huidig: start, actief: [], route: null, pad: [...pad], zeg: 'Je staat op A. Neem steeds de kortste weg naar een nieuwe kruising.' })
     while (pad[pad.length - 1] !== eind) {
       const nu = pad[pad.length - 1]
-      const opties = buren(nu).filter(([b]) => !pad.includes(b)).sort((x, y) => x[1] - y[1])
+      const opties = buren(nu).filter(([b]) => !pad.includes(b)).toSorted((x, y) => x[1] - y[1])
       const [b, w] = opties[0]
       pad.push(b)
       totaal += w
@@ -118,7 +118,7 @@ const staten = computed<Staat[]>(() => {
     // Dijkstra op de achtergrond voor de echt kortste route
     const rest = [...namen.value]
     while (rest.length) {
-      const kand = rest.filter(k => d[k] !== undefined).sort((x, y) => d[x] - d[y])
+      const kand = rest.filter(k => d[k] !== undefined).toSorted((x, y) => d[x] - d[y])
       const u = kand[0]
       rest.splice(rest.indexOf(u), 1)
       vast.push(u)
@@ -157,7 +157,7 @@ const staten = computed<Staat[]>(() => {
       }
     }
     if (actief.length) uit.push({ ...kopie(), huidig: u, actief, route: null, pad: null, zeg: `Vanaf ${u}: ${regels.join(' ')}` })
-    const kand = namen.value.filter(k => d[k] !== undefined && !vast.includes(k)).sort((x, y) => d[x] - d[y])
+    const kand = namen.value.filter(k => d[k] !== undefined && !vast.includes(k)).toSorted((x, y) => d[x] - d[y])
     if (!kand.length) break
     u = kand[0]
     vast.push(u)

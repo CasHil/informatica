@@ -17,6 +17,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 type Kl = 'nieuw' | 'kijk' | 'bezocht' | undefined
 interface RijEl { id: string; w: string; slot: number; kl?: Kl; wacht?: number }
@@ -103,13 +104,13 @@ const beelden = computed<Beeld[]>(() => {
     b.gedachte = 'We zoeken het vijfde element: vakje 4.'
     uit.push(b)
     volgende((x) => {
-      x.rij.find(e => e.id === 'Lars')!.kl = 'kijk'
+      vind(x.rij, e => e.id === 'Lars').kl = 'kijk'
       x.rijStappen = 1
     }, 'Rij: spring naar vakje 4. Daar staat Lars. Eén stap.')
     NAMEN.forEach((naam, k) => {
       volgende((x) => {
         x.knopen.forEach((n) => { if (n.kl === 'kijk') n.kl = 'bezocht' })
-        x.knopen.find(n => n.id === naam)!.kl = 'kijk'
+        vind(x.knopen, n => n.id === naam).kl = 'kijk'
         x.ketenStappen = k + 1
       }, k === 0
         ? 'Keten: begin bij de kop. Sam. Stap 1.'
@@ -123,7 +124,7 @@ const beelden = computed<Beeld[]>(() => {
     uit.push(b)
     volgende((x) => {
       for (const naam of ['Daan', 'Eva', 'Lars']) {
-        const e = x.rij.find(r => r.id === naam)!
+        const e = vind(x.rij, r => r.id === naam)
         e.slot += 1
         e.wacht = (NAMEN.indexOf('Lars') - NAMEN.indexOf(naam)) * 110
       }
@@ -134,12 +135,12 @@ const beelden = computed<Beeld[]>(() => {
       x.rijStappen = 4
     }, 'Mila gaat in vakje 2. Samen vier stappen.')
     volgende((x) => {
-      x.knopen.find(n => n.id === 'Sam')!.kl = 'kijk'
+      vind(x.knopen, n => n.id === 'Sam').kl = 'kijk'
       x.ketenStappen = 1
     }, 'Keten: eerst zoeken. Ik begin bij de kop: Sam. Stap 1.')
     volgende((x) => {
-      x.knopen.find(n => n.id === 'Sam')!.kl = 'bezocht'
-      x.knopen.find(n => n.id === 'Noor')!.kl = 'kijk'
+      vind(x.knopen, n => n.id === 'Sam').kl = 'bezocht'
+      vind(x.knopen, n => n.id === 'Noor').kl = 'kijk'
       x.ketenStappen = 2
     }, 'Noor. Hier moet Mila achter. Stap 2.')
     volgende((x) => {
@@ -147,7 +148,7 @@ const beelden = computed<Beeld[]>(() => {
       x.ketenStappen = 3
     }, 'Eerst een nieuwe knoop voor Mila. Haar wijzer wijst naar Daan. Stap 3.')
     volgende((x) => {
-      x.knopen.find(n => n.id === 'Noor')!.naar = 'Mila'
+      vind(x.knopen, n => n.id === 'Noor').naar = 'Mila'
       x.ketenStappen = 4
     }, 'Dan wijst Noor naar Mila. Niemand is verschoven. Stap 4.')
   }
@@ -155,11 +156,11 @@ const beelden = computed<Beeld[]>(() => {
     b.gedachte = 'Een keten van vijf namen.'
     uit.push(b)
     volgende((x) => {
-      x.knopen.find(n => n.id === 'Noor')!.kl = 'kijk'
+      vind(x.knopen, n => n.id === 'Noor').kl = 'kijk'
       x.etiket = { x: 2 * SW.value + 8, y: 96, tekst: 'een knoop: een naam en een wijzer' }
     }, 'Elk blokje is een knoop.')
     volgende((x) => {
-      x.knopen.find(n => n.id === 'Noor')!.kl = undefined
+      vind(x.knopen, n => n.id === 'Noor').kl = undefined
       x.wijzerMark = 'Noor'
       x.etiket = { x: 2 * SW.value + 8, y: 96, tekst: 'een wijzer: wijst naar de volgende knoop' }
     }, 'In elke knoop zit een wijzer.')

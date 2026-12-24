@@ -1,6 +1,6 @@
 [
   {
-    "component": "Schakeling",
+    "component": "Poortschakeling",
     "dia": 8,
     "slug": "halve-opteller",
     "titel": "De halve opteller",
@@ -52,7 +52,7 @@
     }
   },
   {
-    "component": "Schakeling",
+    "component": "Poortschakeling",
     "dia": 11,
     "slug": "volledige-opteller",
     "titel": "De volledige opteller",
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "component": "Schakeling",
+    "component": "Poortschakeling",
     "dia": 11,
     "slug": "volledige-opteller-uitproberen",
     "titel": "Volledige opteller uitproberen",

@@ -7,7 +7,7 @@
  * voor de standaardlijst van 5 getallen is dat 9. Zet `clicks: 9` op de slide.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ lijst?: number[]; at?: number }>(), {
   lijst: () => [7, 2, 9, 4, 1],
@@ -55,9 +55,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const n = computed(() => props.lijst.length)
 const voorop = computed(() => beeld.value.getallen.slice(0, beeld.value.voor).join(', '))

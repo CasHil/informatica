@@ -8,14 +8,13 @@
  * Met klikken (zet `clicks: 4` op de slide) springt het punt naar rood, geel (rood + groen),
  * wit en zwart, net als in Menglicht. Daarna kun je zelf verder schuiven.
  */
-import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed, reactive, ref, watch } from 'vue'
 import * as THREE from 'three'
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useToneel } from '../../../../../addon/gedeeld/drieD'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(4, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 4)
 
 const STAPPEN: { rgb: [number, number, number]; tekst: string }[] = [
   { rgb: [242, 183, 5], tekst: 'Schuif aan rood, groen en blauw. Waar in de kubus komt je kleur terecht?' },
@@ -48,31 +47,16 @@ const assen = ref([{ x: 0, y: 0 }, { x: 0, y: 0 }, { x: 0, y: 0 }])
 const labelBreed = HOEKEN.map((h) => h.naam.length * 9 + 12)
 const labelEls = ref<HTMLElement[]>([])
 
-let renderer: THREE.WebGLRenderer | undefined
-let controls: OrbitControls | undefined
-let frame = 0
-let io: IntersectionObserver | undefined
-let zichtbaar = true
-const opruimen: (() => void)[] = []
-
 // RGB (0..255) to a point in the cube: red along x, green along y (up), blue along z.
 const S = 3
 const plek = (r: number, g: number, b: number, v = new THREE.Vector3()) => v.set((r / 255 - 0.5) * S, (g / 255 - 0.5) * S, (b / 255 - 0.5) * S)
 
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
   // On /vis/ the canvas can be narrower than 520px; in the deck this stays 520 x 400.
   BREED = el.clientWidth || BREED
   HOOG = el.clientHeight || HOOG
   renderer.setSize(BREED, HOOG)
-  renderer.outputColorSpace = THREE.SRGBColorSpace
-  el.appendChild(renderer.domElement)
 
-  const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(32, BREED / HOOG, 0.1, 100)
   const pasaan = () => {
     const b = el.clientWidth
@@ -80,7 +64,7 @@ onMounted(() => {
     if (!b || !h || (b === BREED && h === HOOG)) return
     BREED = b
     HOOG = h
-    renderer!.setSize(BREED, HOOG)
+    renderer.setSize(BREED, HOOG)
     camera.aspect = BREED / HOOG
     camera.updateProjectionMatrix()
   }
@@ -88,9 +72,7 @@ onMounted(() => {
   ro.observe(el)
   opruimen.push(() => ro.disconnect())
   camera.position.set(8.1, 3.9, 5.0)
-  controls = new OrbitControls(camera, renderer.domElement)
-  controls.enableDamping = !stil
-  controls.enablePan = false
+  const controls = draaibaar(camera)
   controls.minDistance = 5
   controls.maxDistance = 16
   controls.update()
@@ -146,10 +128,8 @@ onMounted(() => {
   const nu = new THREE.Vector3()
   plek(kleur.r, kleur.g, kleur.b, nu)
   const v = new THREE.Vector3()
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!zichtbaar) return
-    controls!.update()
+  const teken = () => {
+    controls.update()
     plek(kleur.r, kleur.g, kleur.b, doelPlek)
     nu.lerp(doelPlek, stil ? 1 : 0.18)
     punt.position.copy(nu)
@@ -194,30 +174,13 @@ onMounted(() => {
     }
     labels.value = vakken.map((a) => ({ x: a.x, y: a.y, z: a.z }))
     assen.value = as.map((a) => ({ x: Math.min(BREED - 14, Math.max(14, a.x)), y: Math.min(HOOG - 14, Math.max(14, a.y)) }))
-    renderer!.render(scene, camera)
+    renderer.render(scene, camera)
   }
   requestAnimationFrame(() => labelEls.value.forEach((l, i) => { if (l?.offsetWidth) labelBreed[i] = l.offsetWidth }))
-  loop()
-  io = new IntersectionObserver(([e]) => { zichtbaar = e.isIntersecting })
-  io.observe(el)
   opruimen.push(() => {
     pijlen.forEach((p) => p.dispose())
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => x.dispose())
-    })
   })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  opruimen.forEach((f) => f())
-  controls?.dispose()
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

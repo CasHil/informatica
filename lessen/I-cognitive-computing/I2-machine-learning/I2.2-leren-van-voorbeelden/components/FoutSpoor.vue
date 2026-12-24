@@ -7,7 +7,8 @@
  * Zet `clicks:` op de slide gelijk aan het aantal punten + 2 (standaard 10).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { CIJFERS, tekenvlak, UREN } from '../../../../../addon/gedeeld/leerlingen'
 
 const props = withDefaults(defineProps<{
   uren?: number[]
@@ -16,16 +17,15 @@ const props = withDefaults(defineProps<{
   b?: number
   at?: number
 }>(), {
-  uren: () => [1, 2, 3, 4, 5, 6, 7, 8],
-  cijfers: () => [3.5, 4.5, 4.0, 6.0, 6.5, 6.0, 8.0, 8.5],
+  uren: () => UREN,
+  cijfers: () => CIJFERS,
   a: 0.5,
   b: 3,
   at: 1,
 })
 
-const { $clicks } = useSlideContext()
 const n = computed(() => props.uren.length)
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), n.value + 2))
+const stap = useStap(props, () => n.value + 2)
 /** Aantal punten waarvan de rij al zichtbaar is. */
 const zichtbaar = computed(() => Math.max(0, stap.value - 1))
 
@@ -53,14 +53,7 @@ const gedachte = computed(() => {
 })
 
 // Tekenvlak.
-const W = 420
-const H = 300
-const L = 36
-const R = 10
-const T = 10
-const B = 34
-const px = (x: number) => L + (x / 9) * (W - L - R)
-const py = (y: number) => H - B - (y / 10) * (H - T - B)
+const { W, H, L, R, px, py } = tekenvlak(420)
 </script>
 
 <template>

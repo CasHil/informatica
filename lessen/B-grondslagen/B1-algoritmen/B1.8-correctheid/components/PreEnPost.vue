@@ -87,7 +87,7 @@ function bouw(titel: string, lijst: number[], doel: number): Kant {
 }
 
 const kanten = computed<Kant[]>(() => [
-  bouw('De voorwaarde klopt', [...props.lijst].sort((a, b) => a - b), props.doel),
+  bouw('De voorwaarde klopt', props.lijst.toSorted((a, b) => a - b), props.doel),
   bouw('De voorwaarde klopt niet', [...props.lijst], props.doel),
 ])
 

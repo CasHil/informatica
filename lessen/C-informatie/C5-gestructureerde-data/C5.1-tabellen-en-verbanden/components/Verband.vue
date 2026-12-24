@@ -12,7 +12,7 @@
  * - `zeg`: een zin onder de tabellen.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStand } from '../../../../../addon/gedeeld/stap'
 
 type Cel = string | number
 interface Tabel { naam: string; kolommen: string[]; rijen: Cel[][] }
@@ -26,11 +26,7 @@ const props = withDefaults(defineProps<{
   stappen?: Stap[]
 }>(), { stappen: () => [{}] })
 
-const { $clicks } = useSlideContext()
-const stap = computed<Stap>(() => {
-  const i = Math.min(Math.max(0, $clicks.value ?? 0), props.stappen.length - 1)
-  return props.stappen[i] ?? {}
-})
+const stap = useStand(props)
 
 const cijferRijen = computed(() => props.cijfers.rijen.filter(r => !props.zie || props.zie.includes(r[0] as number)))
 const gekozen = computed(() => props.cijfers.rijen.find(r => r[0] === stap.value.cijfer))

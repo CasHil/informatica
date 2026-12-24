@@ -12,12 +12,10 @@
  * toestand ook de regels `begin = ...` en `eind = [...]` erbij (één klik extra).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
-import AutomaatTekening from './AutomaatTekening.vue'
+import AutomaatTekening from '../../../../../addon/components/AutomaatTekening.vue'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import type { Toestand, Overgang, Automaat } from '../../../../../addon/gedeeld/automaten'
 
-interface Toestand { naam: string; x: number; y: number; eind?: boolean }
-interface Overgang { van: string; naar: string; symbolen: string; buig?: number; lus?: 'boven' | 'onder' }
-interface Automaat { begin: string; toestanden: Toestand[]; overgangen: Overgang[]; breed?: number; hoog?: number }
 
 const props = withDefaults(defineProps<{
   automaat: Automaat
@@ -27,9 +25,8 @@ const props = withDefaults(defineProps<{
   eind?: string[]
 }>(), { at: 1, rest: false, eind: () => [] })
 
-const { $clicks } = useSlideContext()
 const aantal = computed(() => props.automaat.toestanden.length)
-const k = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), aantal.value + (props.rest ? 1 : 0)))
+const k = useStap(props, () => aantal.value + (props.rest ? 1 : 0))
 const namen = computed(() => props.automaat.toestanden.map(t => t.naam))
 const huidig = computed(() => (k.value > 0 && k.value <= aantal.value ? namen.value[k.value - 1] : null))
 const actief = computed(() => props.automaat.overgangen

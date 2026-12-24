@@ -61,7 +61,7 @@ Ik klik één keer per punt. Daarna ga ik meteen door naar het programma uit E1.
 
 # Dit programma ken je van de machine met A en teller
 
-<Machine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" />
+<InstructieMachine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" />
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Het programma uit het spel van E1.3: 7 plus 5 min 3, het antwoord in cel 11 en op het scherm (TOON uit E1.5).
@@ -72,7 +72,7 @@ ONTDEKKEN (0:03 tot 0:04). Het programma uit het spel van E1.3: 7 plus 5 min 3, 
 
 # Zo ziet de processor het
 
-<Machine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" />
+<InstructieMachine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" />
 
 Opdracht 1: wat betekent elk getal?
 
@@ -90,7 +90,7 @@ clicks: 1
 
 # Zo staat het er in woorden onder
 
-<Machine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" :onthul="1" />
+<InstructieMachine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" :onthul="1" />
 
 <!--
 ONTDEKKEN (0:11). Ik bespreek opdracht 1. Eerst vraag ik een leerling te zeggen welk deel van het getal wat betekent (eerste cijfer: welke instructie; laatste twee cijfers: de cel). Dan klik ik: de woorden komen onder de getallen.
@@ -181,7 +181,7 @@ clicks: 3
 
 # Tien instructies, tien getallen
 
-<Kaart />
+<InstructieKaart />
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: de hele lijst. Dit is de instructieset van onze machine.
@@ -214,7 +214,7 @@ clicks: 6
 
 # Voer dit programma uit, getal voor getal
 
-<Machine :programma="[609, 804, 701, 410, 910, 0]" toon="beide" />
+<InstructieMachine :programma="[609, 804, 701, 410, 910, 0]" toon="beide" />
 
 <!--
 VOORDOEN, hardop denken (0:19 tot 0:26). Eén klik per instructie. De klas kijkt eerst naar de getallen, ik zeg hardop wat ik doe. Voor elke klik vraag ik: "Welke instructie is dit, en wat gebeurt er?"
@@ -253,7 +253,7 @@ clicks: 6
 
 # Er is geen maal-instructie. Hoe maak je 3 keer x?
 
-<Machine :programma="['LAAD 10', 'TEL 10', 'TEL 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 10: 4 }" />
+<InstructieMachine :programma="['LAAD 10', 'TEL 10', 'TEL 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 10: 4 }" />
 
 <!--
 UITLEG stap 3 (0:26 tot 0:30). Eén nieuw idee: wat niet op de kaart staat, bouw je uit wat er wel op staat.

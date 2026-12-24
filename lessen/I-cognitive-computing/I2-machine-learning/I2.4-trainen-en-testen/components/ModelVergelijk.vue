@@ -7,7 +7,8 @@
  * 1 Noors lijn, 2 Daans onthouder, 3 vier nieuwe leerlingen, 4 hun voorspellingen, 5 de fouten.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { CIJFERS, tekenvlak, UREN } from '../../../../../addon/gedeeld/leerlingen'
 
 const props = withDefaults(defineProps<{
   uren?: number[]
@@ -18,8 +19,8 @@ const props = withDefaults(defineProps<{
   b?: number
   at?: number
 }>(), {
-  uren: () => [1, 2, 3, 4, 5, 6, 7, 8],
-  cijfers: () => [3.5, 4.5, 4.0, 6.0, 6.5, 6.0, 8.0, 8.5],
+  uren: () => UREN,
+  cijfers: () => CIJFERS,
   nieuwUren: () => [1.8, 3.4, 4.6, 6.4],
   nieuwCijfers: () => [3.0, 6.0, 6.5, 6.5],
   a: 0.7,
@@ -27,8 +28,7 @@ const props = withDefaults(defineProps<{
   at: 1,
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 5))
+const stap = useStap(props, 5)
 
 const lijn = (x: number) => props.a * x + props.b
 function onthoud(x: number) {
@@ -58,14 +58,7 @@ const trap = computed(() => {
   return d.join(' ')
 })
 
-const W = 460
-const H = 300
-const L = 36
-const R = 10
-const T = 10
-const B = 34
-const px = (x: number) => L + (x / 9) * (W - L - R)
-const py = (y: number) => H - B - (y / 10) * (H - T - B)
+const { W, H, L, R, px, py } = tekenvlak(460)
 </script>
 
 <template>

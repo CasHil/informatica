@@ -40,7 +40,7 @@ function test() {
     return
   }
   melding.value = ''
-  const verwacht = [...lijst].sort((a, b) => a - b)
+  const verwacht = lijst.toSorted((a, b) => a - b)
   const gekregen = doos(lijst)
   const klopt = verwacht.join() === gekregen.join()
   rijen.value = [{ lijst, verwacht, gekregen, klopt }, ...rijen.value].slice(0, 7)

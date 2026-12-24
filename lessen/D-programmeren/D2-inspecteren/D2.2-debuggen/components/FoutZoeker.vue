@@ -22,7 +22,7 @@
  * - `verwacht` en `gekregen`: de uitkomst van het hele programma.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 interface Sonde { na: number; code: string; verwacht: string; uit?: string }
 interface Stap {
@@ -45,9 +45,7 @@ const props = withDefaults(defineProps<{
 
 const FASEN = ['Naspelen', 'Inperken', 'Vermoeden', 'Herstellen', 'Opnieuw testen']
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
+const stap = useStap(props, () => props.stappen.length)
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 
 interface Regel { nr?: number; tekst: string; sonde?: Sonde; schoon: boolean; verdacht: boolean; nieuw: boolean }
@@ -80,6 +78,7 @@ const goed = computed(() => huidig.value?.gekregen !== undefined && huidig.value
       <li
         v-for="(f, i) in FASEN"
         :key="f"
+        class="les-omlijnd"
         :class="{ 'is-nu': huidig?.fase === i, 'is-klaar': huidig && huidig.fase > i }"
       ><b>{{ i + 1 }}</b> {{ f }}</li>
     </ol>
@@ -139,10 +138,6 @@ const goed = computed(() => huidig.value?.gekregen !== undefined && huidig.value
   margin: 0;
   padding: 3px 12px;
   font-size: 18px;
-  border-radius: var(--r-sm);
-  box-shadow: inset 0 0 0 2px var(--c-sage);
-  color: var(--c-moss);
-  transition: background-color 0.3s ease, color 0.3s ease;
 }
 .slidev-layout ol.fz-fasen > li::marker { content: none; }
 .slidev-layout ol.fz-fasen > li.is-klaar { background: var(--c-sage); color: var(--c-forest); }

@@ -12,7 +12,8 @@
  * Het aantal stappen is 2 + het aantal keer dat de kassa een munt bekijkt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useBeeld } from '../../../../../addon/gedeeld/stap'
+import { muntnaam, MUNTEN, wissel, type Zet } from './wisselgeld'
 
 const props = withDefaults(defineProps<{
   bedrag?: number
@@ -22,7 +23,7 @@ const props = withDefaults(defineProps<{
   stil?: boolean
 }>(), {
   bedrag: 140,
-  munten: () => [200, 100, 50, 20, 10, 5],
+  munten: () => MUNTEN,
   at: 1,
   stil: false,
 })
@@ -34,52 +35,20 @@ const plan = [
   'Past hij niet? Neem de volgende munt.',
 ]
 
-interface Beeld {
-  regel: number | null
-  rest: number
-  munt: number | null
-  gegeven: number[]
-  gedachte: string
+const REGEL = { begin: null, grootste: 1, geef: 3, volgende: 4, klaar: 2 }
+
+function gedachte({ soort, rest, munt, gegeven, bekeken }: Zet) {
+  if (soort === 'begin') return `Ik moet ${rest} cent teruggeven.`
+  if (soort === 'grootste') return `Ik neem de grootste munt: ${bekeken}.`
+  if (soort === 'geef') return `Nog ${rest + gegeven[gegeven.length - 1]} terug. Past ${bekeken}? Ja: ik geef hem. Nog ${rest} terug.`
+  if (soort === 'volgende') return `Nog ${rest} terug. Past ${bekeken}? Nee: ik neem ${munt === null ? 'een volgende munt, maar die is er niet' : muntnaam(props.munten[munt])}.`
+  if (rest === 0) return `Er hoeft niets meer terug: klaar. Uitvoer: ${gegeven.join(', ')}.`
+  return `Er moet nog ${rest} terug, maar er is geen munt meer over.`
 }
 
-function naam(m: number) {
-  return m >= 100 ? `${m / 100} euro` : `${m} cent`
-}
+const beelden = computed(() => wissel(props.bedrag, props.munten).map((z) => ({ ...z, regel: REGEL[z.soort], gedachte: gedachte(z) })))
 
-const beelden = computed<Beeld[]>(() => {
-  const m = props.munten
-  let rest = props.bedrag
-  let i = 0
-  const gegeven: number[] = []
-  const uit: Beeld[] = [{ regel: null, rest, munt: null, gegeven: [], gedachte: `Ik moet ${rest} cent teruggeven.` }]
-  uit.push({ regel: 1, rest, munt: 0, gegeven: [], gedachte: `Ik neem de grootste munt: ${naam(m[0])}.` })
-  let veilig = 0
-  while (rest > 0 && i < m.length && veilig++ < 60) {
-    if (m[i] <= rest) {
-      gegeven.push(m[i])
-      rest -= m[i]
-      uit.push({ regel: 3, rest, munt: i, gegeven: [...gegeven],
-        gedachte: `Nog ${rest + m[i]} terug. Past ${naam(m[i])}? Ja: ik geef hem. Nog ${rest} terug.` })
-    }
-    else {
-      const was = i
-      i++
-      uit.push({ regel: 4, rest, munt: i < m.length ? i : null, gegeven: [...gegeven],
-        gedachte: `Nog ${rest} terug. Past ${naam(m[was])}? Nee: ik neem ${i < m.length ? naam(m[i]) : 'een volgende munt, maar die is er niet'}.` })
-    }
-  }
-  uit.push({ regel: 2, rest, munt: null, gegeven: [...gegeven],
-    gedachte: rest === 0
-      ? `Er hoeft niets meer terug: klaar. Uitvoer: ${gegeven.join(', ')}.`
-      : `Er moet nog ${rest} terug, maar er is geen munt meer over.` })
-  return uit
-})
-
-const { $clicks } = useSlideContext()
-const stap = computed(() => props.stil
-  ? 0
-  : Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
-const beeld = computed(() => beelden.value[stap.value])
+const { stap, beeld } = useBeeld(props, beelden)
 /** Munten links van de munt in de hand zijn al afgevallen: te groot. */
 const voorbij = computed(() => {
   for (let s = stap.value; s >= 0; s--) {

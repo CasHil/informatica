@@ -14,12 +14,10 @@
  * Zie `stappen.length - 1`; de tekst bij de slide zegt hoeveel dat is.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
-import AutomaatTekening from './AutomaatTekening.vue'
+import AutomaatTekening from '../../../../../addon/components/AutomaatTekening.vue'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import type { Toestand, Overgang, Automaat } from '../../../../../addon/gedeeld/automaten'
 
-interface Toestand { naam: string; x: number; y: number; eind?: boolean }
-interface Overgang { van: string; naar: string; symbolen: string; buig?: number; lus?: 'boven' | 'onder' }
-interface Automaat { begin: string; toestanden: Toestand[]; overgangen: Overgang[]; breed?: number; hoog?: number }
 interface Stap {
   regel: number
   toestand: string | null
@@ -79,8 +77,7 @@ const stappen = computed<Stap[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const nu = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), stappen.value.length - 1))
+const nu = useStap(props, () => stappen.value.length - 1)
 const s = computed(() => stappen.value[nu.value])
 const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
 </script>
