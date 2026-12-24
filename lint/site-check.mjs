@@ -98,9 +98,9 @@ async function checkDeck(tab, deck) {
   const problems = []
   for (let n = 1; n < 300; n++) {
     await retryOnce(() => tab.goto(`${deck}#/${n}?clicks=999`, { waitUntil: 'load' }), `loading ${new URL(deck).pathname}#/${n}`)
-    const result = await tab.waitForSelector(`.slidev-page-${n}`, { timeout: 4000 }).then(() => tab.waitForTimeout(400)).then(() => tab.evaluate(measureSlide, n), () => null)
-    if (result === null) return problems
+    const result = await tab.waitForSelector(`.slidev-page-${n}`, { timeout: n === 1 ? 10_000 : 4000 }).then(() => tab.waitForTimeout(400)).then(() => tab.evaluate(measureSlide, n), () => null)
     const slide = `${new URL(deck).pathname}#/${n}`
+    if (result === null) return n === 1 ? [`${slide}: the deck shows no slide`] : problems
     for (const { over, text } of result.filter((r) => r.over > (known[slide] ?? 0))) problems.push(`${slide}: "${text}" sticks out ${over} px${known[slide] ? ` (known: ${known[slide]} px)` : ''}`)
   }
   return problems
@@ -143,7 +143,7 @@ const report = [
   ...overflow.map((o) => `slide overflow: ${o}`),
 ]
 if (report.length) {
-  console.error(`Site check failed (${report.length}):\n${report.join('\n')}\nFIX: correct or remove the link; shorten or resize what sticks out of the slide.`)
+  console.error(`Site check failed (${report.length}):\n${report.join('\n')}\nFIX: correct or remove the link; shorten or resize what sticks out of the slide; open a deck that shows nothing and read its console.`)
   process.exit(1)
 }
 console.log(`Site check: ${pages.length} pages, ${external.size} external links${offline ? ' (not checked)' : ''}, decks under ${deckPrefix ?? '(none)'}: no dead links, no slide overflow.`)
