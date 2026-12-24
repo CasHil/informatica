@@ -21,3 +21,5 @@ addEventListener('keydown',(e)=>{if(e.key==='Escape'&&kop.classList.contains('op
 
 export const KOP = `<header class="kop"><a class="merk" href="/">Informatica<span class="merk-sub">havo en vwo</span></a><button class="menu-knop" type="button" aria-expanded="false" aria-controls="kop-nav"><span class="menu-label">${MENU_DICHT}</span><span class="menu-icoon" aria-hidden="true"><span></span><span></span></span></button><nav class="kop-nav" id="kop-nav" aria-label="Site"><a data-kop href="/"><span class="menu-naam">Lessen</span></a><a data-kop href="/visualisaties/"><span class="menu-naam">Zelf proberen</span></a><a data-kop href="/lesmodel/"><span class="menu-naam">Lesmodel</span></a><a class="kop-breed" href="${PORTFOLIO}" hreflang="nl">Portfolio<span class="extern" aria-hidden="true">↗</span></a></nav></header>
 <script>${MENU}</script>`
+
+export const kopDeel = (pad) => ['/visualisaties/', '/lesmodel/'].find((d) => pad.startsWith(d)) ?? (pad === '/' || pad.startsWith('/les/') || pad.startsWith('/domein/') ? '/' : '')

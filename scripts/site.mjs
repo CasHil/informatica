@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
 import { THEMA } from './paden.mjs'
-import { KOP, PORTFOLIO } from './kop.mjs'
+import { KOP, PORTFOLIO, kopDeel } from './kop.mjs'
 import { eindtermenLijst, eindtermenVanLes, introVanLesplan, leesDomein, linkLessen, voorkennisLijst } from './eindtermen.ts'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -289,9 +289,6 @@ ${inhoud}
 `
 }
 
-// Elke pagina laat in de kop zien bij welk deel hij hoort (NN/g: "waar ben ik?"): lessen en
-// domeinen onder Lessen, de visualisaties onder Zelf proberen.
-const kopDeel = (pad) => ['/visualisaties/', '/lesmodel/'].find((d) => pad.startsWith(d)) ?? (pad === '/' || pad.startsWith('/les/') || pad.startsWith('/domein/') ? '/' : '')
 function schrijf(sitePad, html) {
   const deel = kopDeel(sitePad)
   html = html.replace(/<a data-kop href="([^"]+)">/g, (_, href) => `<a href="${href}"${href === deel ? ' aria-current="page"' : ''}>`)

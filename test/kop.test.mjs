@@ -1,7 +1,7 @@
 import { runInNewContext } from 'node:vm'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { KOP, MENU, MENU_DICHT, MENU_OPEN, PORTFOLIO } from '../scripts/kop.mjs'
+import { KOP, MENU, MENU_DICHT, MENU_OPEN, PORTFOLIO, kopDeel } from '../scripts/kop.mjs'
 
 // The behaviour in a browser (390px, desktop, 320px, without JavaScript) is tested in
 // lint/test/phone-menu.test.mjs; these tests pin the markup that behaviour relies on.
@@ -55,4 +55,11 @@ test('de volgende pagina laat het tabblad alleen glijden als de kop in beeld is'
     assert.equal(gestopt, 1, naam)
     luisteraars[naam]({ viewTransition: null })
   }
+})
+
+test('de kop markeert bij elke pagina het deel waar hij bij hoort', () => {
+  for (const pad of ['/', '/les/B1.3/', '/les/B1.3/werkblad/', '/domein/B/']) assert.equal(kopDeel(pad), '/', pad)
+  for (const pad of ['/visualisaties/', '/visualisaties/B1.3/']) assert.equal(kopDeel(pad), '/visualisaties/', pad)
+  for (const pad of ['/lesmodel/', '/lesmodel/norm/']) assert.equal(kopDeel(pad), '/lesmodel/', pad)
+  for (const pad of ['/bronnen/', '/dia/B1.3/', '/vis/']) assert.equal(kopDeel(pad), '', pad)
 })
