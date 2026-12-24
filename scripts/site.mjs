@@ -343,13 +343,13 @@ function tijdlijn(html) {
     const kol = (naam) => kop.findIndex((k) => new RegExp(naam, 'i').test(zonderTags(k)))
     const [fase, slide, docent, leerling] = [kol('^fase'), kol('^slide'), kol('docent'), kol('leerling')]
     if (fase < 0 || docent < 0) return heel
-    const items = rest.map((r) => `<li><span class="tijd">${r[0]}</span><div class="stap"><p class="fase">${r[fase]}${slide >= 0 && r[slide] ? ` <span class="chip">${/[,–-]|en/.test(r[slide]) ? 'slides' : 'slide'} ${r[slide]}</span>` : ''}</p><p><span class="wie">Docent</span> ${r[docent]}</p>${leerling >= 0 ? `<p><span class="wie">Leerling</span> ${r[leerling]}</p>` : ''}</div></li>`).join('')
+    const items = rest.map((r) => `<li><span class="tijd">${r[0]}</span><div class="stap"><p class="fase">${r[fase]}${slide >= 0 && r[slide] ? ` <span class="chip">${/\d\D+\d/.test(r[slide]) ? 'slides' : 'slide'} ${r[slide]}</span>` : ''}</p><p><span class="wie">Docent</span> ${r[docent]}</p>${leerling >= 0 ? `<p><span class="wie">Leerling</span> ${r[leerling]}</p>` : ''}</div></li>`).join('')
     return `<ol class="tijdlijn">${items}</ol><p class="waarom"><a href="/lesmodel/">Waarom deze volgorde?</a></p>`
   })
 }
 
 const chipsMoment = (html) => html.replace(/<p><strong>(Slides? [^<,]+?)(?:, (\d+(?:[,.]\d+)?) minuten?)?\.<\/strong>\s*/g,
-  (_, slide, min) => `<p class="moment"><span class="chip">${slide}</span>${min ? `<span class="chip zacht">${min} min</span>` : ''} `)
+  (_, slide, min) => `<p class="moment"><span class="chip">${slide.replace(/^Slide (?=\d+(?:,| en| tot) )/, 'Slides ')}</span>${min ? `<span class="chip zacht">${min} min</span>` : ''} `)
 
 function secties(html, klasse) {
   const delen = html.split(/(?=<h2>)/)

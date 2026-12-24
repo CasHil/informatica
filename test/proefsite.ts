@@ -51,13 +51,15 @@ const LES_B11 = `
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Start | 2 | Vraagt iets | Schrijft iets |
-| 0:04 | Ontdekken | 3 tot en met 5 | Kijkt toe | Raadt |
+| 0:04 | Ontdekken | 3 tot 5 | Kijkt toe | Raadt |
 
 ## Uitleg
 
 **Slide 8, 6 minuten.** Leg uit.
 
 **Slides 9 en 10.** Leg meer uit.
+
+**Slide 11 tot en met 13, 4 minuten.** Oefen samen.
 
 ## Uitleg
 
