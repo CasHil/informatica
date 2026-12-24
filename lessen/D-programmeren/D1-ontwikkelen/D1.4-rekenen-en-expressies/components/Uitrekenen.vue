@@ -32,8 +32,8 @@ const props = withDefaults(defineProps<{
 interface Tok {
   soort: 'getal' | 'teken' | 'open' | 'dicht' | 'naam'
   tekst: string
-  waarde?: number
-  komma?: boolean
+  waarde: number
+  komma: boolean
   /** Dit stuk is nu aan de beurt. */
   nu?: boolean
   /** Dit stuk is net uitgerekend. */
@@ -41,6 +41,9 @@ interface Tok {
 }
 interface Beeld { regels: Tok[][]; zeg: string; vak: boolean }
 
+function los(soort: Tok['soort'], tekst: string): Tok {
+  return { soort, tekst, waarde: Number.NaN, komma: false }
+}
 function getal(waarde: number, komma: boolean): Tok {
   const tekst = komma && Number.isInteger(waarde) ? waarde.toFixed(1) : String(waarde)
   return { soort: 'getal', tekst, waarde, komma }
@@ -52,17 +55,17 @@ function lees(bron: string): Tok[] {
   while ((m = re.exec(bron))) {
     const t = m[1]
     if (/^\d/.test(t)) uit.push({ soort: 'getal', tekst: t, waarde: Number(t), komma: t.includes('.') })
-    else if (t === '(') uit.push({ soort: 'open', tekst: t })
-    else if (t === ')') uit.push({ soort: 'dicht', tekst: t })
-    else if (/^[A-Za-z_]/.test(t)) uit.push({ soort: 'naam', tekst: t })
-    else uit.push({ soort: 'teken', tekst: t })
+    else if (t === '(') uit.push(los('open', t))
+    else if (t === ')') uit.push(los('dicht', t))
+    else if (/^[A-Za-z_]/.test(t)) uit.push(los('naam', t))
+    else uit.push(los('teken', t))
   }
   return uit
 }
 function reken(a: Tok, teken: string, b: Tok): Tok {
-  const x = a.waarde!
-  const y = b.waarde!
-  const komma = !!a.komma || !!b.komma
+  const x = a.waarde
+  const y = b.waarde
+  const komma = a.komma || b.komma
   switch (teken) {
     case '+': return getal(x + y, komma)
     case '-': return getal(x - y, komma)
@@ -74,6 +77,48 @@ function reken(a: Tok, teken: string, b: Tok): Tok {
   }
 }
 const schoon = (r: Tok[]) => r.map(t => ({ ...t, nu: false, nieuw: false }))
+
+interface Som { k: number; haakjes: boolean; aantal: number; machten: number; keerEnPlus: boolean }
+
+function volgendeSom(regel: Tok[]): Som | null {
+  const dicht = regel.findIndex(t => t.soort === 'dicht')
+  const haakjes = dicht >= 0
+  const van = haakjes ? regel.slice(0, dicht).findLastIndex(t => t.soort === 'open') + 1 : 0
+  const stuk = regel.slice(van, haakjes ? dicht : undefined)
+  const plekken = (tekens: string[]) => stuk.flatMap((t, i) => (t.soort === 'teken' && tekens.includes(t.tekst) ? [van + i] : []))
+  const macht = plekken(['**'])
+  const keer = plekken(['*', '/', '//', '%'])
+  const plus = plekken(['+', '-'])
+  const k = [...macht.slice(-1), ...keer, ...plus][0]
+  if (k === undefined) return null
+  return { k, haakjes, aantal: macht.length + keer.length + plus.length, machten: macht.length, keerEnPlus: keer.length > 0 && plus.length > 0 }
+}
+
+function zegWaarom({ haakjes, aantal, machten, keerEnPlus }: Som) {
+  if (haakjes) {
+    const eerst = 'Eerst wat tussen haakjes staat.'
+    if (aantal === 1) return eerst
+    if (machten) return `${eerst} Daarbinnen eerst de macht.`
+    return `${eerst} ${keerEnPlus ? 'Daarbinnen eerst keer en delen.' : 'Daarbinnen van links naar rechts.'}`
+  }
+  if (aantal === 1) return 'Nog één som over.'
+  if (machten === aantal) return 'Machten achter elkaar: van rechts naar links.'
+  if (machten) return 'Een macht gaat voor de andere tekens.'
+  return keerEnPlus ? 'Keer en delen gaan voor plus en min.' : 'Even sterk: van links naar rechts.'
+}
+
+function voerUit(regel: Tok[], k: number) {
+  const [links, teken, rechts] = regel.slice(k - 1, k + 2)
+  const waarde = { ...reken(links, teken.tekst, rechts), nieuw: true }
+  let a = k - 1
+  let b = k + 2
+  while (regel[a - 1]?.soort === 'open' && regel[b]?.soort === 'dicht') { a--; b++ }
+  const som = `${links.tekst} ${teken.tekst} ${rechts.tekst} = ${waarde.tekst}.`
+  return {
+    rest: [...schoon(regel.slice(0, a)), waarde, ...schoon(regel.slice(b))],
+    zeg: teken.tekst === '/' ? `${som} Delen met / geeft altijd een kommagetal.` : som,
+  }
+}
 
 const beelden = computed<Beeld[]>(() => {
   let nu = lees(props.expressie)
@@ -96,52 +141,16 @@ const beelden = computed<Beeld[]>(() => {
     toon('Op de plek van de naam staat nu de waarde.')
   }
 
-  for (let rem = 0; rem < 40; rem++) {
-    // Het stuk waarin gerekend wordt: de eerste haakjes zonder haakjes erin, anders alles.
-    let van = 0
-    let tot = nu.length
-    let haakjes = false
-    for (let i = 0; i < nu.length; i++) {
-      if (nu[i].soort === 'open') van = i + 1
-      if (nu[i].soort === 'dicht') { tot = i; haakjes = true; break }
-    }
-    if (!haakjes) van = 0
-    const tekens: number[] = []
-    for (let i = van; i < tot; i++) if (nu[i].soort === 'teken') tekens.push(i)
-    if (!tekens.length) break
-    const macht = tekens.filter(i => nu[i].tekst === '**')
-    const keer = tekens.filter(i => ['*', '/', '//', '%'].includes(nu[i].tekst))
-    const plus = tekens.filter(i => ['+', '-'].includes(nu[i].tekst))
-    const k = macht.length ? macht[macht.length - 1] : keer.length ? keer[0] : plus[0]
-    const teken = nu[k].tekst
-
-    let regel = ''
-    if (haakjes) regel = 'Eerst wat tussen haakjes staat.'
-    else if (tekens.length === 1) regel = 'Nog één som over.'
-    else if (macht.length === tekens.length) regel = 'Machten achter elkaar: van rechts naar links.'
-    else if (macht.length) regel = 'Een macht gaat voor de andere tekens.'
-    else if (keer.length && plus.length) regel = 'Keer en delen gaan voor plus en min.'
-    else if (tekens.length > 1) regel = 'Even sterk: van links naar rechts.'
-    else regel = 'Nog één som over.'
-    if (haakjes && tekens.length > 1) {
-      if (macht.length) regel += ' Daarbinnen eerst de macht.'
-      else if (keer.length && plus.length) regel += ' Daarbinnen eerst keer en delen.'
-      else regel += ' Daarbinnen van links naar rechts.'
-    }
-
+  for (let som = volgendeSom(nu); som; som = volgendeSom(nu)) {
+    const { k } = som
     regels[regels.length - 1] = nu.map((t, i) => ({ ...t, nieuw: false, nu: i >= k - 1 && i <= k + 1 }))
-    toon(regel)
+    toon(zegWaarom(som))
 
-    const waarde = { ...reken(nu[k - 1], teken, nu[k + 1]), nieuw: true }
-    const som = `${nu[k - 1].tekst} ${teken} ${nu[k + 1].tekst} = ${waarde.tekst}`
     regels[regels.length - 1] = schoon(nu)
-    let a = k - 1
-    let b = k + 2
-    // Staat de uitkomst alleen tussen haakjes, dan vallen de haakjes weg.
-    while (nu[a - 1]?.soort === 'open' && nu[b]?.soort === 'dicht') { a--; b++ }
-    nu = [...schoon(nu.slice(0, a)), waarde, ...schoon(nu.slice(b))]
+    const klaar = voerUit(nu, k)
+    nu = klaar.rest
     regels.push(nu)
-    toon(teken === '/' ? `${som}. Delen met / geeft altijd een kommagetal.` : `${som}.`)
+    toon(klaar.zeg)
   }
 
   if (props.doel) {

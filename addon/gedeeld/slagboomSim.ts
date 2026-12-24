@@ -14,49 +14,64 @@ export interface Uitslag {
   autos: Auto[]
 }
 
-export function simuleer(ronde: number, aankomst: number[], einde: number): Uitslag {
-  const stap = 10
-  let nu = 0
-  let hoek = 0
-  let bevel = 0
-  let doorrijdend = 0
-  const wachtrij: Auto[] = []
-  const komt = [...aankomst]
-  const autos: Auto[] = aankomst.map(a => ({ aankomst: a, weg: null, klaar: null }))
-  const nog = [...autos]
-  let rijdt: Auto | null = null
-  const kijkt: number[] = []
-  const lijn: [number, number][] = [[0, 0]]
+const STAP = 10
+const OPEN = 90
+const GRADEN_PER_STAP = 45 * STAP / 1000
+const DOORRIJDEN = 3000
 
-  const kijk = () => {
-    kijkt.push(nu)
-    bevel = wachtrij.length > 0 || doorrijdend > 0 ? 1 : 0
+const naarDoel = (hoek: number, doel: number) =>
+  hoek < doel ? Math.min(doel, hoek + GRADEN_PER_STAP) : Math.max(doel, hoek - GRADEN_PER_STAP)
+
+class Rij {
+  autos: Auto[]
+  wachtrij: Auto[] = []
+  rijdt: Auto | null = null
+  resterend = 0
+  #volgende = 0
+
+  constructor(autos: Auto[]) {
+    this.autos = autos
   }
-  kijk()
-  while (nu < einde) {
-    nu += stap
-    const doel = bevel ? 90 : 0
-    const beweeg = 45 * stap / 1000
-    if (hoek < doel) hoek = Math.min(doel, hoek + beweeg)
-    else if (hoek > doel) hoek = Math.max(doel, hoek - beweeg)
-    while (komt.length && komt[0] <= nu) {
-      komt.shift()
-      wachtrij.push(nog.shift()!)
+
+  get bezet() {
+    return this.wachtrij.length > 0 || this.resterend > 0
+  }
+
+  laatAankomen(nu: number) {
+    while (this.#volgende < this.autos.length && this.autos[this.#volgende].aankomst <= nu) {
+      this.wachtrij.push(this.autos[this.#volgende++])
     }
-    if (doorrijdend > 0) {
-      if (hoek < 90) {
-        doorrijdend = 0
-      } else {
-        doorrijdend -= stap
-        if (doorrijdend <= 0 && rijdt) rijdt.klaar = nu
-      }
-    } else if (wachtrij.length && hoek >= 90) {
-      rijdt = wachtrij.shift()!
-      rijdt.weg = nu
-      doorrijdend = 3000
+  }
+
+  rijdDoor(nu: number, hoek: number) {
+    if (this.resterend > 0) {
+      this.resterend = hoek < OPEN ? 0 : this.resterend - STAP
+      if (hoek >= OPEN && this.resterend <= 0 && this.rijdt) this.rijdt.klaar = nu
+      return
     }
+    const eerste = hoek >= OPEN ? this.wachtrij.shift() : undefined
+    if (!eerste) return
+    eerste.weg = nu
+    this.rijdt = eerste
+    this.resterend = DOORRIJDEN
+  }
+}
+
+export function simuleer(ronde: number, aankomst: number[], einde: number): Uitslag {
+  const rij = new Rij(aankomst.map(a => ({ aankomst: a, weg: null, klaar: null })))
+  const kijkt = [0]
+  const lijn: [number, number][] = [[0, 0]]
+  let hoek = 0
+  let open = rij.bezet
+  for (let nu = STAP; nu < einde + STAP; nu += STAP) {
+    hoek = naarDoel(hoek, open ? OPEN : 0)
+    rij.laatAankomen(nu)
+    rij.rijdDoor(nu, hoek)
     if (nu % 50 === 0) lijn.push([nu, hoek])
-    if (nu % ronde === 0) kijk()
+    if (nu % ronde === 0) {
+      kijkt.push(nu)
+      open = rij.bezet
+    }
   }
-  return { kijkt, hoek: lijn, autos }
+  return { kijkt, hoek: lijn, autos: rij.autos }
 }

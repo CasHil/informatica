@@ -57,17 +57,12 @@ const uitslag = computed(() => {
   const h = houdt[modus.value]
   const last = [0, 0, 0, 0, 0, 0]
   const mist = [0, 0, 0, 0, 0, 0]
-  for (let i = 0; i < 6; i++) {
-    if (uit.value.includes(i)) continue
-    for (const f of FOTOS) {
-      if (h[i].includes(f)) continue
-      let best = -1
-      for (let j = 0; j < 6; j++) {
-        if (uit.value.includes(j) || !h[j].includes(f)) continue
-        if (best < 0 || last[j] < last[best]) best = j
-      }
-      if (best < 0) mist[i]++
-      else last[best]++
+  const werkt = [0, 1, 2, 3, 4, 5].filter(i => !uit.value.includes(i))
+  for (const i of werkt) {
+    for (const f of FOTOS.filter(foto => !h[i].includes(foto))) {
+      const [minstDruk] = werkt.filter(j => h[j].includes(f)).toSorted((a, b) => last[a] - last[b])
+      if (minstDruk === undefined) mist[i]++
+      else last[minstDruk]++
     }
   }
   return { last, mist }

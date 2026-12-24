@@ -11,6 +11,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { volgende } from './life'
 
 const props = withDefaults(defineProps<{
   rijen?: number
@@ -32,28 +33,9 @@ const props = withDefaults(defineProps<{
 const { $clicks } = useSlideContext()
 const klik = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.gens.length - 1))
 
-function volgende(l: Set<number>): Set<number> {
-  const R = props.rijen
-  const K = props.kolommen
-  const uit = new Set<number>()
-  for (let r = 0; r < R; r++) {
-    for (let k = 0; k < K; k++) {
-      let n = 0
-      for (let dr = -1; dr <= 1; dr++) {
-        for (let dk = -1; dk <= 1; dk++) {
-          if ((dr || dk) && r + dr >= 0 && r + dr < R && k + dk >= 0 && k + dk < K && l.has((r + dr) * K + k + dk)) n++
-        }
-      }
-      const leeft = l.has(r * K + k)
-      if ((leeft && (n === 2 || n === 3)) || (!leeft && n === 3)) uit.add(r * K + k)
-    }
-  }
-  return uit
-}
-
 const toestand = (g: number) => {
   let l = new Set<number>(props.start.map(([r, k]) => r * props.kolommen + k))
-  for (let i = 0; i < g; i++) l = volgende(l)
+  for (let i = 0; i < g; i++) l = volgende(l, props)
   return l
 }
 const nu = computed(() => toestand(props.gens[klik.value]))

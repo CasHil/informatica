@@ -103,8 +103,7 @@ const bit = (b: boolean) => (b ? '1' : '0')
 .ft-legenda { display: flex; flex-wrap: wrap; gap: 6px 26px; font-size: 20px; color: var(--c-ink); margin-bottom: 6px; }
 .ft-legenda b { color: var(--c-forest); margin-right: 6px; }
 @container dia (max-width: 700px) {
-  .ft-wrap { max-width: 100%; }
-  .ft th, .ft td { padding: 4px 9px; }
+  .ft-wrap { --ft-rand: 9px; max-width: 100%; }
   .ft th { white-space: normal; }
 }
 </style>

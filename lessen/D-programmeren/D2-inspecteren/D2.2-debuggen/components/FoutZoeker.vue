@@ -50,23 +50,14 @@ const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : unde
 
 interface Regel { nr?: number; tekst: string; sonde?: Sonde; schoon: boolean; verdacht: boolean; nieuw: boolean }
 const regels = computed(() => {
-  const h = huidig.value
-  const uit: Regel[] = []
-  props.code.replace(/\n$/, '').split('\n').forEach((tekst, i) => {
+  const { vervang = {}, sondes = [], schoon = 0, verdacht } = huidig.value ?? {}
+  return props.code.replace(/\n$/, '').split('\n').flatMap((tekst, i): Regel[] => {
     const nr = i + 1
-    const nieuw = h?.vervang?.[nr] !== undefined
-    uit.push({
-      nr,
-      tekst: h?.vervang?.[nr] ?? tekst,
-      schoon: nr <= (h?.schoon ?? 0),
-      verdacht: h?.verdacht === nr,
-      nieuw,
-    })
-    for (const s of h?.sondes ?? []) {
-      if (s.na === nr) uit.push({ tekst: s.code, sonde: s, schoon: false, verdacht: false, nieuw: false })
-    }
+    return [
+      { nr, tekst: vervang[nr] ?? tekst, schoon: nr <= schoon, verdacht: verdacht === nr, nieuw: vervang[nr] !== undefined },
+      ...sondes.filter(s => s.na === nr).map(s => ({ tekst: s.code, sonde: s, schoon: false, verdacht: false, nieuw: false })),
+    ]
   })
-  return uit
 })
 function klopt(s: Sonde) { return s.uit !== undefined && s.uit === s.verwacht }
 const goed = computed(() => huidig.value?.gekregen !== undefined && huidig.value.gekregen === huidig.value.verwacht)

@@ -27,9 +27,8 @@ function donker(x: number, y: number) {
   return r > 0.2 && r < 0.29 && dy > 0.1 && Math.abs(dx) < 0.22
 }
 function teken() {
-  const c = canvas.value
-  if (!c) return
-  const g = c.getContext('2d')!
+  const g = canvas.value?.getContext('2d')
+  if (!g) return
   const k = n.value
   g.clearRect(0, 0, S, S)
   g.fillStyle = '#FBF7EC'

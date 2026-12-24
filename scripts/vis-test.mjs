@@ -12,7 +12,7 @@
 // Several runs can go at once: each uses its own folder.
 import { createServer } from 'node:http'
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
-import { createRequire } from 'node:module'
+import { createRequire, stripTypeScriptTypes } from 'node:module'
 import { dirname, extname, join, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
@@ -52,8 +52,8 @@ const site = join(run, 'site')
 const shots = join(root, 'dist', 'vis-test', 'shots')
 mkdirSync(shots, { recursive: true })
 const bundel = await bouwVis(paginas, join(site, 'visualisaties'), join(run, 'bron'))
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>')
 for (const v of paginas) {
-  const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>')
   const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map(esc) }
   const p = join(site, 'visualisaties', v.code, v.slug)
   mkdirSync(p, { recursive: true })
@@ -72,184 +72,165 @@ await new Promise((klaar) => srv.listen(0, '127.0.0.1', klaar))
 const port = srv.address().port
 const chromium = await kiesChromium(require)
 const browser = await chromium.launch()
-const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
+const hier = dirname(fileURLToPath(import.meta.url))
+const CONTRAST = readFileSync(join(hier, 'contrast.js'), 'utf8')
+const METING = stripTypeScriptTypes(readFileSync(join(hier, 'vis-meting.ts'), 'utf8'))
 const contrastFouten = async (pg, waar) => (await pg.evaluate(CONTRAST)).map((c) => `contrast ${c.ratio}:1, nodig ${c.nodig}:1 (${waar}): "${c.tekst}" ${c.fg} op ${c.bg}, ${c.px}px, in ${c.doel}`)
-// Text that overlaps other text, or is cut off by a box that clips it, and where the controls are
-// (they must not move between steps: a moving button is a missed click).
-const LAYOUT = () => {
-  const d = document.querySelector('.vk-dia'); if (!d) return { botsing: [], af: [], y: 0 }
-  const vakken = []
-  const w = document.createTreeWalker(d, NodeFilter.SHOW_TEXT)
-  for (let n = w.nextNode(); n; n = w.nextNode()) {
-    const t = n.textContent.trim(); if (!t) continue
-    const el = n.parentElement; if (!el || el.closest('[data-bewust-slecht], .vk-meetplek')) continue
-    const st = getComputedStyle(el); if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) < 0.15) continue
-    let zicht = true
-    for (let e = el; e && e !== d; e = e.parentElement) { const s2 = getComputedStyle(e); if (Number(s2.opacity) < 0.15 || s2.visibility === 'hidden' || s2.display === 'none') { zicht = false; break } }
-    if (!zicht) continue
-    const r = document.createRange(); r.selectNodeContents(n)
-    // the glyphs, not the line box: big digits have tall line boxes that overlap without the ink touching
-    for (const q of r.getClientRects()) if (q.width > 2 && q.height > 2) { const k = q.height * 0.2; vakken.push({ t: t.slice(0, 24), el, b: { left: q.left, right: q.right, top: q.top + k, bottom: q.bottom - k, width: q.width, height: q.height - 2 * k } }) }
-  }
-  const botsing = []
-  for (let i = 0; i < vakken.length; i++) for (let j = i + 1; j < vakken.length; j++) {
-    const a = vakken[i], c = vakken[j]
-    if (a.el === c.el) continue
-    // the same text on the same spot is a deliberate copy (a blurred layer, a ghost of a moving value)
-    if (a.t === c.t && Math.abs(a.b.left - c.b.left) < 3 && Math.abs(a.b.top - c.b.top) < 3) continue
-    const ox = Math.min(a.b.right, c.b.right) - Math.max(a.b.left, c.b.left)
-    const oy = Math.min(a.b.bottom, c.b.bottom) - Math.max(a.b.top, c.b.top)
-    if (ox <= 0 || oy <= 0) continue
-    const klein = Math.min(a.b.width * a.b.height, c.b.width * c.b.height)
-    if (ox * oy > 0.25 * klein) botsing.push(`"${a.t}" over "${c.t}"`)
-  }
-  const af = []
-  for (const v of vakken) {
-    for (let e = v.el.parentElement; e && e !== d.parentElement; e = e.parentElement) {
-      const s2 = getComputedStyle(e)
-      if (!/hidden|clip/.test(s2.overflow) || /auto|scroll/.test(s2.overflowX)) continue
-      const r = e.getBoundingClientRect()
-      const buiten = Math.max(r.left - v.b.left, v.b.right - r.right, r.top - v.b.top, v.b.bottom - r.bottom)
-      if (buiten > Math.min(v.b.height, v.b.width) * 0.3) { af.push(`"${v.t}"`); break }
-    }
-  }
-  const bal = document.querySelector('.vk-bediening')
-  return { botsing: [...new Set(botsing)].slice(0, 4), af: [...new Set(af)].slice(0, 4), y: bal ? Math.round(bal.getBoundingClientRect().top + scrollY) : 0 }
-}
 const layoutFouten = (m, waar) => [
   ...(m.botsing.length ? [`tekst over tekst (${waar}): ${m.botsing.join(', ')}`] : []),
-  ...(m.af.length ? [`tekst afgesneden (${waar}): ${m.af.join(', ')}`] : []),
+  ...(m.afgesneden.length ? [`tekst afgesneden (${waar}): ${m.afgesneden.join(', ')}`] : []),
 ]
-let problemen = 0
-// On a phone: what sticks out of a narrow stage, the scale, and the smallest text.
+const meetIndeling = (pg) => pg.evaluate(() => window.visMeting.indeling())
+const adresVan = (v) => `http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`
+
+async function open(pg, v) {
+  await pg.addInitScript({ content: METING })
+  await pg.goto(adresVan(v), { waitUntil: 'networkidle' })
+  await pg.waitForTimeout(400)
+}
+
+async function druk(pg, keer) {
+  for (let i = 0; i < keer; i++) await pg.keyboard.press('ArrowRight')
+}
+
 const TELEFOON = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }
-const MIN_SCHAAL = 0.7, MIN_PX = 11
-const telefoonMeet = () => pg2.evaluate(([MIN_PX]) => {
-  const d = document.querySelector('.vk-dia'); if (!d) return null
-  const schaal = Number(d.dataset.schaal), breed = Number(d.dataset.breed)
-  const pagina = document.documentElement.scrollWidth - innerWidth
-  // smallest rendered text
-  let klein = null
-  for (const el of d.querySelectorAll('*')) {
-    if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue
-    if (el.closest('[data-bewust-slecht]')) continue // a bad design shown on purpose
-    const r = el.getBoundingClientRect(); if (!r.width || !r.height) continue
-    const st = getComputedStyle(el); if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) === 0) continue
-    let px = parseFloat(st.fontSize) * schaal
-    if (el instanceof SVGElement && el.getScreenCTM) { const m = el.getScreenCTM(); px = parseFloat(st.fontSize) * Math.hypot(m.a, m.b) }
-    if (px < MIN_PX && (!klein || px < klein.px)) klein = { px: +px.toFixed(1), tekst: el.textContent.trim().slice(0, 30), cls: `${el.tagName.toLowerCase()}.${String(el.className.baseVal ?? el.className).split(' ')[0]}` }
-  }
-  // what makes the stage wide: set it to 475px and list the outermost elements that stick out
-  const nu = d.style.width; d.style.width = '475px'
-  const dr = d.getBoundingClientRect(), grens = dr.left + (475 - 20) * schaal
-  const uit = []
-  const inSchuif = (el) => { for (let e = el.parentElement; e && e !== d; e = e.parentElement) if (/auto|scroll|hidden/.test(getComputedStyle(e).overflowX)) return true; return false }
-  for (const el of d.querySelectorAll('*')) {
-    const r = el.getBoundingClientRect()
-    if (r.width && r.right > grens + 1 && !inSchuif(el) && !(el.parentElement && el.parentElement !== d && el.parentElement.getBoundingClientRect().right > grens + 1)) uit.push(`${el.tagName.toLowerCase()}.${String(el.className.baseVal ?? el.className).split(' ')[0]} (${Math.round((r.right - dr.left) / schaal)}px)`)
-  }
-  d.style.width = nu
-  // touch targets: what you can click or tap must be 24 by 24px or more on the screen (WCAG 2.5.8)
-  const tik = []
-  for (const el of d.querySelectorAll('button, a[href], input, select, textarea, summary, [role=button], [role=slider], [tabindex]:not([tabindex="-1"])')) {
-    const r = el.getBoundingClientRect(); if (!r.width || !r.height || el.disabled || el.closest('[data-bewust-slecht]')) continue
-    // a tab stop that only makes a scroll panel reachable by keyboard is not something you tap
-    if (el.matches('[tabindex]:not(button, a, input, select, textarea, summary, [role])') && getComputedStyle(el).cursor !== 'pointer') continue
-    if (r.width < 24 || r.height < 24) tik.push(`${el.tagName.toLowerCase()}.${String(el.className.baseVal ?? el.className).split(' ')[0]} ${Math.round(r.width)}×${Math.round(r.height)}`)
-  }
-  return { schaal, breed, pagina, klein, uit: [...new Set(uit)].slice(0, 4), tik: [...new Set(tik)].slice(0, 4) }
-}, [MIN_PX])
-let pg2
+const MIN_SCHAAL = 0.7
+const MIN_PX = 11
+
+const telefoonFouten = (m) => [
+  m.pagina > 1 && `de pagina schuift ${m.pagina}px opzij`,
+  m.schaal < MIN_SCHAAL && `dia moet ${m.breed}px breed, schaal ${m.schaal.toFixed(2)} (nodig ${MIN_SCHAAL}, dus hoogstens ~475px). Steekt uit bij 475px: ${m.uit.join(', ') || '?'}`,
+  m.tik.length > 0 && `tikdoel kleiner dan 24×24px: ${m.tik.join(', ')}`,
+  m.klein && `tekst ${m.klein.px}px (minstens ${MIN_PX}px): "${m.klein.tekst}" in ${m.klein.cls}`,
+].filter(Boolean)
+
+const telefoonStappen = (v) => (v.stappen
+  ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].toSorted((x, y) => x - y)
+  : [0])
+
 async function telefoon(v, naam) {
   const ctx = await browser.newContext(TELEFOON)
-  pg2 = await ctx.newPage()
+  const pg = await ctx.newPage()
   const uit = []
   try {
-    await pg2.goto(`http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
-    await pg2.waitForTimeout(400)
-    // step 0, the --kiek steps, and the last step
-    const stappen = v.stappen ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].toSorted((x, y) => x - y) : [0]
+    await open(pg, v)
     let nu = 0
-    for (const s of stappen) {
-      if (s > nu) { for (let i = nu; i < s; i++) await pg2.keyboard.press('ArrowRight'); nu = s; await pg2.waitForTimeout(500) }
-      const m = await telefoonMeet(); if (!m) continue
-      if (m.pagina > 1) uit.push(`telefoon (stap ${s}): de pagina schuift ${m.pagina}px opzij`)
-      if (m.schaal < MIN_SCHAAL) uit.push(`telefoon (stap ${s}): dia moet ${m.breed}px breed, schaal ${m.schaal.toFixed(2)} (nodig ${MIN_SCHAAL}, dus hoogstens ~475px). Steekt uit bij 475px: ${m.uit.join(', ') || '?'}`)
-      if (m.tik.length) uit.push(`telefoon (stap ${s}): tikdoel kleiner dan 24×24px: ${m.tik.join(', ')}`)
-      if (m.klein) uit.push(`telefoon (stap ${s}): tekst ${m.klein.px}px (minstens ${MIN_PX}px): "${m.klein.tekst}" in ${m.klein.cls}`)
-      await pg2.screenshot({ path: join(shots, `${naam}_telefoon_${s}.png`), fullPage: true })
+    for (const s of telefoonStappen(v)) {
+      if (s > nu) {
+        await druk(pg, s - nu)
+        nu = s
+        await pg.waitForTimeout(500)
+      }
+      const m = await pg.evaluate((minPx) => window.visMeting.telefoon(minPx), MIN_PX)
+      if (!m) continue
+      uit.push(...telefoonFouten(m).map((fout) => `telefoon (stap ${s}): ${fout}`))
+      await pg.screenshot({ path: join(shots, `${naam}_telefoon_${s}.png`), fullPage: true })
     }
   } finally { await ctx.close() }
   return [...new Set(uit)]
 }
-for (const v of paginas) {
-  // --stil: prefers-reduced-motion, so animations jump to their end state (handy for 3D screenshots).
-  const pg = await browser.newPage({ viewport: { width: 1100, height: 900 }, reducedMotion: process.argv.includes('--stil') ? 'reduce' : 'no-preference' })
+
+const meetBeeld = (pg) => pg.evaluate(() => {
+  const d = document.querySelector('.vk-dia')
+  if (!d) return { hoogte: 0, isLeeg: true, isTeBreed: false }
+  return {
+    hoogte: d.offsetHeight,
+    isLeeg: !d.offsetHeight || (d.innerText.trim().length < 2 && !d.querySelector('svg, canvas, img')),
+    isTeBreed: [...d.querySelectorAll('*')].some((e) => e.scrollWidth > 980 && getComputedStyle(e).overflowX === 'visible'),
+  }
+})
+
+const wachtOpAnimaties = (pg) => pg.evaluate(() => {
+  const eindig = document.getAnimations().filter((a) => a.effect?.getTiming?.().iterations !== Infinity)
+  return Promise.race([Promise.allSettled(eindig.map((a) => a.finished)), new Promise((r) => setTimeout(r, 3000))])
+})
+
+async function toetsBegin(pg, naam) {
+  const beeld = await meetBeeld(pg)
+  const uit = []
+  if (beeld.isLeeg) uit.push('leeg beeld bij stap 0')
+  if (beeld.isTeBreed) uit.push('iets steekt rechts buiten de dia (breder dan 960px)')
+  uit.push(...await contrastFouten(pg, 'stap 0'), ...layoutFouten(await meetIndeling(pg), 'stap 0'))
+  await pg.screenshot({ path: join(shots, `${naam}_0.png`), fullPage: true })
+  return uit
+}
+
+async function toetsStappen(pg, v, naam) {
+  const y0 = (await meetIndeling(pg)).y
+  const uit = []
+  const sprongen = []
+  for (let i = 1; i <= v.stappen; i++) {
+    await druk(pg, 1)
+    await pg.waitForTimeout(100)
+    await wachtOpAnimaties(pg)
+    await pg.waitForTimeout(150)
+    const m = await meetIndeling(pg)
+    if (Math.abs(m.y - y0) > 2) sprongen.push(`${i}: ${m.y - y0 > 0 ? '+' : ''}${m.y - y0}px`)
+    uit.push(...layoutFouten(m, `stap ${i}`))
+    if (kiek.includes(i)) await pg.screenshot({ path: join(shots, `${naam}_s${i}.png`), fullPage: true })
+  }
+  if (sprongen.length) uit.push(`bediening verspringt (stap ${sprongen.slice(0, 4).join(', ')})`)
+  await pg.waitForTimeout(500)
+  if ((await meetBeeld(pg)).isLeeg) uit.push(`leeg beeld bij stap ${v.stappen}`)
+  uit.push(...await contrastFouten(pg, `stap ${v.stappen}`))
+  await pg.screenshot({ path: join(shots, `${naam}_eind.png`), fullPage: true })
+  return uit
+}
+
+const kleineWijziging = (w) => (/^-?\d+(\.\d+)?$/.test(w.trim()) ? String(Number(w) + 1) : w.split(',').slice(0, -1).join(',') || w)
+
+async function toetsInstellingen(pg, v, naam) {
+  const velden = await pg.$$('.vk-veld input[type=number], .vk-veld input[type=text]')
+  if (!velden.length) return []
+  for (const veld of velden) {
+    await veld.fill(kleineWijziging(await veld.inputValue()))
+    await veld.press('Enter')
+    await pg.waitForTimeout(200)
+  }
+  if (v.stappen) await druk(pg, v.stappenMax ?? v.stappen)
+  await pg.waitForTimeout(300)
+  const uit = []
+  if (!(await meetBeeld(pg)).hoogte) uit.push('leeg beeld na het veranderen van de instellingen')
+  const ongeldig = await pg.$$eval('.vk-veld [aria-invalid=true]', (e) => e.length)
+  if (ongeldig) uit.push(`${ongeldig} instelling(en) weigeren een kleine wijziging (min/max te krap?)`)
+  await pg.screenshot({ path: join(shots, `${naam}_zelf.png`), fullPage: true })
+  return uit
+}
+
+function onderschriftFouten(v) {
+  const nodig = (v.stappen ?? 0) + 1
+  if (!v.onderschriften || v.onderschriften.length === nodig) return []
+  return [`onderschriften: ${v.onderschriften.length} teksten, maar er zijn ${nodig} stappen (stap 0 telt mee)`]
+}
+
+async function toetsPagina(v) {
+  const stil = process.argv.includes('--stil')
+  const pg = await browser.newPage({ viewport: { width: 1100, height: 900 }, reducedMotion: stil ? 'reduce' : 'no-preference' })
   const fouten = []
   pg.on('console', (m) => { if (['error', 'warning'].includes(m.type())) fouten.push(m.text().slice(0, 300)) })
   pg.on('pageerror', (e) => fouten.push(`pageerror: ${e.message.slice(0, 300)}`))
   const naam = `${v.code}_${v.slug}`
-  const opmerkingen = []
-  if (v.onderschriften && v.onderschriften.length !== (v.stappen ?? 0) + 1) opmerkingen.push(`onderschriften: ${v.onderschriften.length} teksten, maar er zijn ${(v.stappen ?? 0) + 1} stappen (stap 0 telt mee)`)
+  const opmerkingen = onderschriftFouten(v)
   try {
-    await pg.goto(`http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
-    await pg.waitForTimeout(400)
-    const meet = () => pg.evaluate(() => { const d = document.querySelector('.vk-dia'); const r = d?.getBoundingClientRect(); const tekst = (d?.innerText ?? '').trim(); const svg = d?.querySelectorAll('svg, canvas, img').length ?? 0; const brede = [...(d?.querySelectorAll('*') ?? [])].some((e) => e.scrollWidth > 980 && getComputedStyle(e).overflowX === 'visible'); return { h: r ? d.offsetHeight : 0, tekst: tekst.length, svg, brede } })
-    const begin = await meet()
-    if (!begin.h || (begin.tekst < 2 && !begin.svg)) opmerkingen.push('leeg beeld bij stap 0')
-    if (begin.brede) opmerkingen.push('iets steekt rechts buiten de dia (breder dan 960px)')
-    opmerkingen.push(...await contrastFouten(pg, 'stap 0'))
-    opmerkingen.push(...layoutFouten(await pg.evaluate(LAYOUT), 'stap 0'))
-    await pg.screenshot({ path: join(shots, `${naam}_0.png`), fullPage: true })
-    if (v.stappen) {
-      const y0 = (await pg.evaluate(LAYOUT)).y
-      const sprongen = []
-      for (let i = 1; i <= v.stappen; i++) {
-        await pg.keyboard.press('ArrowRight')
-        await pg.waitForTimeout(100)
-        // let the step's animations finish first: cards flying past each other are not a bug
-        await pg.evaluate(() => Promise.race([Promise.allSettled(document.getAnimations().filter((a) => a.effect?.getTiming?.().iterations !== Infinity).map((a) => a.finished)), new Promise((r) => setTimeout(r, 3000))]))
-        await pg.waitForTimeout(150)
-        const m = await pg.evaluate(LAYOUT)
-        if (Math.abs(m.y - y0) > 2) sprongen.push(`${i}: ${m.y - y0 > 0 ? '+' : ''}${m.y - y0}px`)
-        opmerkingen.push(...layoutFouten(m, `stap ${i}`))
-        if (kiek.includes(i)) { await pg.screenshot({ path: join(shots, `${naam}_s${i}.png`), fullPage: true }) }
-      }
-      if (sprongen.length) opmerkingen.push(`bediening verspringt (stap ${sprongen.slice(0, 4).join(', ')})`)
-      await pg.waitForTimeout(500)
-      const eind = await meet()
-      if (!eind.h || (eind.tekst < 2 && !eind.svg)) opmerkingen.push(`leeg beeld bij stap ${v.stappen}`)
-      opmerkingen.push(...await contrastFouten(pg, `stap ${v.stappen}`))
-      await pg.screenshot({ path: join(shots, `${naam}_eind.png`), fullPage: true })
-    }
-    // Change each setting once: numbers +1 (or to min), lists drop their last value.
-    const velden = await pg.$$('.vk-veld input[type=number], .vk-veld input[type=text]')
-    for (const veld of velden) {
-      const w = await veld.inputValue()
-      const nieuw = /^-?\d+(\.\d+)?$/.test(w.trim()) ? String(Number(w) + 1) : w.split(',').slice(0, -1).join(',') || w
-      await veld.fill(nieuw)
-      await veld.press('Enter')
-      await pg.waitForTimeout(200)
-    }
-    if (velden.length) {
-      if (v.stappen) for (let i = 0; i < (v.stappenMax ?? v.stappen); i++) await pg.keyboard.press('ArrowRight')
-      await pg.waitForTimeout(300)
-      const na = await meet()
-      if (!na.h) opmerkingen.push('leeg beeld na het veranderen van de instellingen')
-      const ongeldig = await pg.$$eval('.vk-veld [aria-invalid=true]', (e) => e.length)
-      if (ongeldig) opmerkingen.push(`${ongeldig} instelling(en) weigeren een kleine wijziging (min/max te krap?)`)
-      await pg.screenshot({ path: join(shots, `${naam}_zelf.png`), fullPage: true })
-    }
+    await open(pg, v)
+    opmerkingen.push(...await toetsBegin(pg, naam))
+    if (v.stappen) opmerkingen.push(...await toetsStappen(pg, v, naam))
+    opmerkingen.push(...await toetsInstellingen(pg, v, naam))
   } catch (e) {
     opmerkingen.push(`kon niet laden: ${e.message}`)
   }
   if (!process.argv.includes('--geen-telefoon')) {
     try { opmerkingen.push(...await telefoon(v, naam)) } catch (e) { opmerkingen.push(`telefoon: kon niet laden: ${e.message}`) }
   }
-  const alles = [...new Set(opmerkingen), ...fouten.filter((f) => !/favicon|Download the Vue Devtools|GL Driver Message|GPU stall/.test(f))]
+  await pg.close()
+  return [...new Set(opmerkingen), ...fouten.filter((f) => !/favicon|Download the Vue Devtools|GL Driver Message|GPU stall/.test(f))]
+}
+
+let problemen = 0
+for (const v of paginas) {
+  const alles = await toetsPagina(v)
   if (alles.length) problemen += 1
   console.log(`${alles.length ? 'FOUT' : 'ok  '} ${v.id}${alles.length ? `\n      ${alles.join('\n      ')}` : ''}`)
-  await pg.close()
 }
 await browser.close()
 srv.close()

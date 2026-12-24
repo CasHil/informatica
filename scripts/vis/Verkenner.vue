@@ -35,10 +35,11 @@ provide(Symbol.for('vis-snelheid'), snelheid)
 const tekstSnelheid = (s: number) => (s === 0.25 ? '¼×' : s === 0.5 ? '½×' : `${s}×`)
 const snelheidKeuze = computed({ get: () => String(snelheid.value), set: (v: string) => { snelheid.value = Number(v) } })
 function zetTempo(el: Element | null | undefined) {
-  for (const a of (el as any)?.getAnimations?.({ subtree: true }) ?? []) a.playbackRate = snelheid.value
+  for (const a of el?.getAnimations?.({ subtree: true }) ?? []) a.playbackRate = snelheid.value
 }
 function opAnimatie(e: Event) {
-  for (const a of (e.target as any)?.getAnimations?.() ?? []) a.playbackRate = snelheid.value
+  if (!(e.target instanceof Element)) return
+  for (const a of e.target.getAnimations?.() ?? []) a.playbackRate = snelheid.value
 }
 
 // ---------- settings ----------
@@ -46,9 +47,10 @@ const basis = (k: number) => (props.attrs ? props.attrs(k) : {})
 function standaard(naam: string): unknown {
   const uitDia = basis(0)[naam]
   if (uitDia !== undefined) return uitDia
-  const p = (props.comp as any).props?.[naam]
+  const { props: opties } = props.comp as { props?: Record<string, { type?: unknown; default?: unknown } | null> }
+  const p = opties?.[naam]
   const d = p && typeof p === 'object' ? p.default : undefined
-  return typeof d === 'function' && !(p.type === Function) ? d() : d
+  return typeof d === 'function' && p?.type !== Function ? d() : d
 }
 const instellingen = Object.entries(props.data.instellingen ?? {})
 const soort = (w: unknown) => (Array.isArray(w) ? 'lijst' : typeof w === 'boolean' ? 'aan' : typeof w === 'number' ? 'getal' : 'tekst')
@@ -63,29 +65,38 @@ const eigen = reactive<Record<string, unknown>>({})
 const sleutel = ref(0)
 const veranderd = computed(() => Object.keys(eigen).length > 0)
 
-function zet(v: (typeof velden)[number]) {
+type Veld = (typeof velden)[number]
+type Uitkomst = { waarde: unknown } | { fout: string }
+
+function leesGetal(ruw: string, { min, max }: Instelling): Uitkomst {
+  const w = Number(ruw.replace(',', '.'))
+  if (!Number.isFinite(w)) return { fout: 'Vul een getal in.' }
+  if (min !== undefined && w < min) return { fout: `Kies minstens ${min}.` }
+  if (max !== undefined && w > max) return { fout: `Kies hoogstens ${max}.` }
+  return { waarde: w }
+}
+const splits = (ruw: string, scheiding: RegExp) => ruw.split(scheiding).map((s) => s.trim()).filter(Boolean)
+function leesLijst(ruw: string, { i, getallen }: Veld): Uitkomst {
+  const waarde = getallen
+    ? splits(ruw, /[,;]\s*|\s+(?=\S)/).map((s) => Number(s.replace(',', '.')))
+    : splits(ruw, /\s*[,;\n]\s*/)
+  if (waarde.some((x) => typeof x === 'number' && !Number.isFinite(x))) return { fout: 'Gebruik alleen getallen, gescheiden door komma\'s.' }
+  if (!waarde.length) return { fout: 'De lijst mag niet leeg zijn.' }
+  if (i.max !== undefined && waarde.length > i.max) return { fout: `Hoogstens ${i.max} waarden.` }
+  return { waarde }
+}
+function lees(v: Veld): Uitkomst {
   const ruw = invoer[v.naam]
-  let w: unknown = ruw
+  if (v.soort === 'getal') return leesGetal(String(ruw), v.i)
+  if (v.soort === 'lijst') return leesLijst(String(ruw), v)
+  if (v.soort === 'keuze') return { waarde: v.i.opties?.find((x) => String(x) === String(ruw)) }
+  return { waarde: ruw }
+}
+function zet(v: Veld) {
   delete fouten[v.naam]
-  if (v.soort === 'getal') {
-    w = Number(String(ruw).replace(',', '.'))
-    if (!Number.isFinite(w as number)) { fouten[v.naam] = 'Vul een getal in.'; return }
-    if (v.i.min !== undefined && (w as number) < v.i.min) { fouten[v.naam] = `Kies minstens ${v.i.min}.`; return }
-    if (v.i.max !== undefined && (w as number) > v.i.max) { fouten[v.naam] = `Kies hoogstens ${v.i.max}.`; return }
-  } else if (v.soort === 'lijst') {
-    // Numbers may be separated by spaces too; words only by commas, so 'draai rechts' stays one item.
-    const delen = String(ruw).split(v.getallen ? /[,;]\s*|\s+(?=\S)/ : /\s*[,;\n]\s*/).map((s) => s.trim()).filter(Boolean)
-    if (v.getallen) {
-      w = delen.map((s) => Number(s.replace(',', '.')))
-      if ((w as number[]).some((x) => !Number.isFinite(x))) { fouten[v.naam] = 'Gebruik alleen getallen, gescheiden door komma\'s.'; return }
-    } else w = delen
-    if (!(w as unknown[]).length) { fouten[v.naam] = 'De lijst mag niet leeg zijn.'; return }
-    if (v.i.max !== undefined && (w as unknown[]).length > v.i.max) { fouten[v.naam] = `Hoogstens ${v.i.max} waarden.`; return }
-  } else if (v.soort === 'keuze') {
-    const o = v.i.opties!.find((x) => String(x) === String(ruw))
-    w = o
-  }
-  eigen[v.naam] = w
+  const uitkomst = lees(v)
+  if ('fout' in uitkomst) { fouten[v.naam] = uitkomst.fout; return }
+  eigen[v.naam] = uitkomst.waarde
   sleutel.value += 1
   klik.value = 0
 }
@@ -145,34 +156,40 @@ let vorigeA = 0
 let ondergrens = 0 // the widest the content needed so far at this screen width: the stage doesn't jump back between steps
 // How wide the content really is: overflowing children show up in scrollWidth (layout px, unscaled).
 const nodig = (el: HTMLElement) => el.scrollWidth
+function zetBreed(A: number) {
+  smal.value = false
+  breed.value = BREED
+  schaal.value = Math.min(1.25, A / BREED)
+}
+async function zetSmal(A: number, stil: boolean) {
+  smal.value = true
+  const doel = Math.max(MINBREED, Math.min(BREED, Math.round(A / LEESBAAR)))
+  if (stil) { meten.value = true; await nextTick() }
+  const proef = Math.max(doel, ondergrens)
+  if (breed.value !== proef) { breed.value = proef; await nextTick() }
+  if (!dia.value) return
+  ondergrens = Math.min(BREED, Math.max(ondergrens, doel, nodig(dia.value)))
+  breed.value = ondergrens
+  schaal.value = A / ondergrens
+  if (stil) { await nextTick(); requestAnimationFrame(() => { meten.value = false }) }
+}
 // Measure the content's width. `stil`: on load and when the screen width changes, transitions are
 // switched off while measuring (otherwise elements are measured halfway, at their wide desktop
 // positions). After a step the measurement waits until the animations are done instead, so a
 // step still animates.
 async function meet(stil = false) {
-  if (!podium.value || !dia.value) return
-  const A = podium.value.clientWidth
-  if (!A) return
-  if (A !== vorigeA) { vorigeA = A; ondergrens = 0; stil = true }
-  if (A >= BREED * LEESBAAR) {
-    smal.value = false
-    breed.value = BREED
-    schaal.value = Math.min(1.25, A / BREED)
-  } else {
-    smal.value = true
-    const doel = Math.max(MINBREED, Math.min(BREED, Math.round(A / LEESBAAR)))
-    if (stil) { meten.value = true; await nextTick() }
-    // components that compute their layout from the stage width (vis-breedte) see the narrow width first
-    const proef = Math.max(doel, ondergrens)
-    if (breed.value !== proef) { breed.value = proef; await nextTick() }
-    if (!dia.value) return
-    ondergrens = Math.min(BREED, Math.max(ondergrens, doel, nodig(dia.value)))
-    breed.value = ondergrens
-    schaal.value = A / ondergrens
-    if (stil) { await nextTick(); requestAnimationFrame(() => { meten.value = false }) }
-  }
+  const A = podium.value?.clientWidth
+  if (!A || !dia.value) return
+  const isNieuweBreedte = A !== vorigeA
+  if (isNieuweBreedte) { vorigeA = A; ondergrens = 0 }
+  if (A >= BREED * LEESBAAR) zetBreed(A)
+  else await zetSmal(A, stil || isNieuweBreedte)
+  naMeting()
+}
+function naMeting() {
+  if (!dia.value) return
   zetHoogte()
-  if (dia.value) bereikbaar(dia.value)
+  bereikbaar(dia.value)
   if (breed.value !== gemetenBreed || sleutel.value !== gemetenSleutel) meetStappen()
 }
 // ---------- a stage that doesn't jump ----------
@@ -243,8 +260,8 @@ const plan = () => { cancelAnimationFrame(gepland); gepland = requestAnimationFr
 let wacht = 0
 async function naRust() {
   const mijn = ++wacht
-  const lopend = (dia.value as any)?.getAnimations?.({ subtree: true }) ?? []
-  await Promise.race([Promise.allSettled(lopend.map((a: Animation) => a.finished)), new Promise((r) => setTimeout(r, 3000))])
+  const lopend = dia.value?.getAnimations?.({ subtree: true }) ?? []
+  await Promise.race([Promise.allSettled(lopend.map((a) => a.finished)), new Promise((r) => setTimeout(r, 3000))])
   if (mijn === wacht) { await meet(false); volgNu() }
 }
 // After a step: a panel that scrolls sideways shows the current item (.is-nu or aria-current),

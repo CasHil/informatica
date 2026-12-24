@@ -12,7 +12,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
-import { toevalUit } from '../../../../../addon/gedeeld/toeval'
+import { toevalUit, schud } from '../../../../../addon/gedeeld/toeval'
 
 const props = withDefaults(defineProps<{
   n?: number
@@ -24,19 +24,17 @@ const props = withDefaults(defineProps<{
 const totaal = computed(() => props.gelukt_a + props.gelukt_b)
 const gevonden = computed(() => props.gelukt_b - props.gelukt_a)
 
+const telOp = (getallen: number[]) => getallen.reduce((s, x) => s + x, 0)
+
 // Duizend schudrondes. De eerste drie bewaren we helemaal om te tekenen.
 const rondes = computed(() => {
   const rnd = toevalUit(8)
   const pot: number[] = Array.from({ length: 2 * props.n }, (_, i) => (i < totaal.value ? 1 : 0))
   const uit: { pot: number[]; verschil: number }[] = []
   for (let r = 0; r < 1000; r++) {
-    for (let i = pot.length - 1; i > 0; i--) {
-      const j = Math.floor(rnd() * (i + 1))
-      ;[pot[i], pot[j]] = [pot[j], pot[i]]
-    }
-    let a = 0
-    let b = 0
-    for (let i = 0; i < pot.length; i++) (i < props.n ? (a += pot[i]) : (b += pot[i]))
+    schud(pot, rnd)
+    const a = telOp(pot.slice(0, props.n))
+    const b = telOp(pot.slice(props.n))
     uit.push({ pot: r < 3 ? pot.slice() : [], verschil: b - a })
   }
   return uit

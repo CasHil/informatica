@@ -1,6 +1,6 @@
 <script lang="ts">
 import { reactive } from 'vue'
-import { toevalUit } from '../../../../../addon/gedeeld/toeval'
+import { toevalUit, schud } from '../../../../../addon/gedeeld/toeval'
 /** Gedeelde stand: de getallen van de klas blijven staan als je van slide wisselt. */
 export const gedeeld = reactive({ nA: 14, jaA: 12, nB: 14, jaB: 5, aantal: 0 })
 </script>
@@ -34,14 +34,11 @@ const schudden = computed(() => {
   const { nA: a, jaA: ja, nB: b, jaB: jb, aantal } = gedeeld
   const rnd = toevalUit(a * 1000003 + ja * 10007 + b * 101 + jb + 7)
   const pot: number[] = [...Array(ja + jb).fill(1), ...Array(a + b - ja - jb).fill(0)]
-  const bak = new Array(10).fill(0)
+  const bak = Array.from({ length: 10 }, () => 0)
   let even = 0
   let laatste: number[] = []
   for (let i = 0; i < aantal; i++) {
-    for (let j = pot.length - 1; j > 0; j--) {
-      const r = Math.floor(rnd() * (j + 1));
-      [pot[j], pot[r]] = [pot[r], pot[j]]
-    }
+    schud(pot, rnd)
     let sA = 0
     for (let j = 0; j < a; j++) sA += pot[j]
     const sB = ja + jb - sA

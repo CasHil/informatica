@@ -69,9 +69,8 @@ const vlakH = computed(() => (smal.value ? stapel.value.hoogte : props.hoogte))
 const kaders = computed(() => props.entiteiten
   .filter(e => (e.vanaf ?? 0) <= klik.value)
   .map((e) => {
-    const toonAttr = (e.attrVanaf ?? 0) <= klik.value && !!e.attributen?.length
-    const n = toonAttr ? e.attributen!.length : 0
-    return { ...e, ...(smal.value ? stapel.value.m[e.id] : {}), toonAttr, w: props.kaderBreedte, h: KOP + (n ? n * RIJ + 10 : 0), aan: e.licht !== undefined && klik.value <= e.licht }
+    const n = (e.attrVanaf ?? 0) <= klik.value ? e.attributen?.length ?? 0 : 0
+    return { ...e, ...(smal.value ? stapel.value.m[e.id] : {}), toonAttr: n > 0, w: props.kaderBreedte, h: KOP + (n ? n * RIJ + 10 : 0), aan: e.licht !== undefined && klik.value <= e.licht }
   }))
 
 const kaderBij = (id: string) => kaders.value.find(k => k.id === id)
@@ -82,41 +81,62 @@ function rand(k: { w: number; h: number }, dx: number, dy: number) {
   return Math.min(tx, ty)
 }
 
-const lijnen = computed(() => props.verbanden.flatMap((v) => {
-  const a = kaderBij(v.van)
-  const b = kaderBij(v.naar)
-  if (!a || !b || (v.vanaf ?? 0) > klik.value || (v.tot !== undefined && klik.value > v.tot)) return []
-  const ca = { x: a.x + a.w / 2, y: a.y + a.h / 2 }
-  const cb = { x: b.x + b.w / 2, y: b.y + b.h / 2 }
+interface Punt { x: number; y: number }
+type Kader = (typeof kaders.value)[number]
+
+const opKlik = (vanaf = 0) => vanaf <= klik.value
+const midden = (k: Kader): Punt => ({ x: k.x + k.w / 2, y: k.y + k.h / 2 })
+
+/** De lijn van rand tot rand op de verbinding tussen de middens. */
+function tussenRanden(a: Kader, b: Kader): [Punt, Punt] {
+  const ca = midden(a)
+  const cb = midden(b)
   const dx = cb.x - ca.x
   const dy = cb.y - ca.y
-  const p1 = { x: ca.x + dx * rand(a, dx, dy), y: ca.y + dy * rand(a, dx, dy) }
-  const p2 = { x: cb.x - dx * rand(b, dx, dy), y: cb.y - dy * rand(b, dx, dy) }
+  return [
+    { x: ca.x + dx * rand(a, dx, dy), y: ca.y + dy * rand(a, dx, dy) },
+    { x: cb.x - dx * rand(b, dx, dy), y: cb.y - dy * rand(b, dx, dy) },
+  ]
+}
+
+/** Een kraaienpoot (N) of een streepje (1) bij punt p; w wijst van het kader af. */
+function voet(p: Punt, w: Punt, graad: string) {
+  const pn = { x: -w.y, y: w.x }
+  const f = { x: p.x + w.x * 16, y: p.y + w.y * 16 }
+  return graad === 'N'
+    ? `M${f.x},${f.y} L${p.x + pn.x * 9},${p.y + pn.y * 9} M${f.x},${f.y} L${p.x},${p.y} M${f.x},${f.y} L${p.x - pn.x * 9},${p.y - pn.y * 9}`
+    : `M${p.x + w.x * 12 + pn.x * 9},${p.y + w.y * 12 + pn.y * 9} L${p.x + w.x * 12 - pn.x * 9},${p.y + w.y * 12 - pn.y * 9}`
+}
+
+interface Einde { p: Punt; w: Punt; graad: string }
+function eindes(v: Verband, p1: Punt, p2: Punt, u: Punt): Einde[] {
+  return [
+    { p: p1, w: u, graad: v.vanGraad ?? '', vanaf: v.vanGraadVanaf },
+    { p: p2, w: { x: -u.x, y: -u.y }, graad: v.naarGraad ?? '', vanaf: v.naarGraadVanaf },
+  ].filter(e => e.graad && opKlik(e.vanaf ?? v.graadVanaf))
+}
+
+function tekenLijn(v: Verband, a: Kader, b: Kader) {
+  const [p1, p2] = tussenRanden(a, b)
   const len = Math.hypot(p2.x - p1.x, p2.y - p1.y) || 1
   const u = { x: (p2.x - p1.x) / len, y: (p2.y - p1.y) / len }
   const n = { x: -u.y, y: u.x }
-  const toonVan = (v.vanGraadVanaf ?? v.graadVanaf ?? 0) <= klik.value
-  const toonNaar = (v.naarGraadVanaf ?? v.graadVanaf ?? 0) <= klik.value
-  const toonNaam = !!v.naam && (v.naamVanaf ?? 0) <= klik.value
-  const dingen = (p: { x: number; y: number }, w: { x: number; y: number }, graad: string | undefined, toonGraad: boolean) => {
-    if (!toonGraad || !graad) return { tekst: null as null | { x: number; y: number; t: string }, pad: '' }
-    if (props.notatie === 'kraaienpoot') {
-      const pn = { x: -w.y, y: w.x }
-      const f = { x: p.x + w.x * 16, y: p.y + w.y * 16 }
-      const pad = graad === 'N'
-        ? `M${f.x},${f.y} L${p.x + pn.x * 9},${p.y + pn.y * 9} M${f.x},${f.y} L${p.x},${p.y} M${f.x},${f.y} L${p.x - pn.x * 9},${p.y - pn.y * 9}`
-        : `M${p.x + w.x * 12 + pn.x * 9},${p.y + w.y * 12 + pn.y * 9} L${p.x + w.x * 12 - pn.x * 9},${p.y + w.y * 12 - pn.y * 9}`
-      return { tekst: null, pad }
-    }
-    return { tekst: { x: p.x + w.x * 20 + n.x * 15, y: p.y + w.y * 20 + n.y * 15, t: graad }, pad: '' }
+  const zichtbaar = eindes(v, p1, p2, u)
+  const poten = props.notatie === 'kraaienpoot'
+  return {
+    p1, p2, naam: opKlik(v.naamVanaf) ? v.naam ?? '' : '', mid: { x: (p1.x + p2.x) / 2, y: (p1.y + p2.y) / 2 },
+    pad: poten ? zichtbaar.map(({ p, w, graad }) => voet(p, w, graad)).join(' ') : '',
+    teksten: poten ? [] : zichtbaar.map(({ p, w, graad }) => ({ x: p.x + w.x * 20 + n.x * 15, y: p.y + w.y * 20 + n.y * 15, t: graad })),
   }
-  const e1 = dingen(p1, u, v.vanGraad, toonVan)
-  const e2 = dingen(p2, { x: -u.x, y: -u.y }, v.naarGraad, toonNaar)
-  return [{
-    p1, p2, naam: toonNaam ? v.naam : '', mid: { x: (p1.x + p2.x) / 2, y: (p1.y + p2.y) / 2 },
-    pad: e1.pad + ' ' + e2.pad, teksten: [e1.tekst, e2.tekst].filter(Boolean) as { x: number; y: number; t: string }[],
-  }]
-}))
+}
+
+const lijnen = computed(() => props.verbanden
+  .filter(v => opKlik(v.vanaf) && klik.value <= (v.tot ?? Infinity))
+  .flatMap((v) => {
+    const a = kaderBij(v.van)
+    const b = kaderBij(v.naar)
+    return a && b ? [tekenLijn(v, a, b)] : []
+  }))
 
 const zin = computed(() => props.zeg.length ? props.zeg[Math.min(klik.value, props.zeg.length - 1)] : '')
 </script>

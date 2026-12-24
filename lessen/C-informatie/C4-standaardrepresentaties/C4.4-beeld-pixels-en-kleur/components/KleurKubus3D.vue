@@ -11,7 +11,7 @@
 import { computed, reactive, ref, watch } from 'vue'
 import * as THREE from 'three'
 import { useStap } from '../../../../../addon/gedeeld/stap'
-import { useToneel } from '../../../../../addon/gedeeld/drieD'
+import { useToneel, opDoek } from '../../../../../addon/gedeeld/drieD'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const stap = useStap(props, 4)
@@ -51,8 +51,111 @@ const labelEls = ref<HTMLElement[]>([])
 const S = 3
 const plek = (r: number, g: number, b: number, v = new THREE.Vector3()) => v.set((r / 255 - 0.5) * S, (g / 255 - 0.5) * S, (b / 255 - 0.5) * S)
 
+type Vak = { x: number; y: number; b: number; h: number }
+
+function bouwKubus(scene: THREE.Scene) {
+  const geo = new THREE.BoxGeometry(S, S, S, 24, 24, 24)
+  const pos = geo.getAttribute('position')
+  const kleuren = new Float32Array(pos.count * 3)
+  const c = new THREE.Color()
+  for (let i = 0; i < pos.count; i++) {
+    c.setRGB(pos.getX(i) / S + 0.5, pos.getY(i) / S + 0.5, pos.getZ(i) / S + 0.5, THREE.SRGBColorSpace)
+    kleuren.set([c.r, c.g, c.b], i * 3)
+  }
+  geo.setAttribute('color', new THREE.BufferAttribute(kleuren, 3))
+  const kubusMat = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.32, depthWrite: false, side: THREE.DoubleSide })
+  const kubus = new THREE.Mesh(geo, kubusMat)
+  scene.add(kubus)
+  const randen = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.45 }))
+  scene.add(randen)
+}
+
+function bouwHoeken(scene: THREE.Scene) {
+  for (const h of HOEKEN) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 14), new THREE.MeshBasicMaterial({ color: new THREE.Color().setRGB(h.rgb[0] / 255, h.rgb[1] / 255, h.rgb[2] / 255, THREE.SRGBColorSpace) }))
+    plek(...h.rgb, m.position)
+    scene.add(m)
+    const rand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 14), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
+    rand.position.copy(m.position)
+    scene.add(rand)
+  }
+  const grijs = new THREE.Line(new THREE.BufferGeometry().setFromPoints([plek(0, 0, 0), plek(255, 255, 255)]), new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.12, gapSize: 0.08, transparent: true, opacity: 0.6 }))
+  grijs.computeLineDistances()
+  scene.add(grijs)
+}
+
+function bouwAssen(scene: THREE.Scene) {
+  const nul = plek(0, 0, 0)
+  return [new THREE.Vector3(1, 0, 0), new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1)].map((d, i) => {
+    const p = new THREE.ArrowHelper(d, nul, S + 0.55, [0xd62828, 0x1f9d3a, 0x2350d8][i], 0.22, 0.13)
+    scene.add(p)
+    return p
+  })
+}
+
+function bouwPunt(scene: THREE.Scene) {
+  const punt = new THREE.Mesh(new THREE.SphereGeometry(0.16, 32, 20), new THREE.MeshBasicMaterial({ color: 0xffffff }))
+  const puntRand = new THREE.Mesh(new THREE.SphereGeometry(0.19, 32, 20), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
+  scene.add(punt, puntRand)
+  const hulpGeo = new THREE.BufferGeometry()
+  hulpGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(18), 3))
+  const hulp = new THREE.LineSegments(hulpGeo, new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.08, gapSize: 0.06 }))
+  scene.add(hulp)
+  return (nu: THREE.Vector3) => {
+    punt.position.copy(nu)
+    puntRand.position.copy(nu)
+    punt.material.color.setRGB(kleur.r / 255, kleur.g / 255, kleur.b / 255, THREE.SRGBColorSpace)
+    const p = hulpGeo.getAttribute('position')
+    const h = S / 2
+    p.setXYZ(0, nu.x, nu.y, nu.z); p.setXYZ(1, nu.x, -h, -h)
+    p.setXYZ(2, nu.x, nu.y, nu.z); p.setXYZ(3, -h, nu.y, -h)
+    p.setXYZ(4, nu.x, nu.y, nu.z); p.setXYZ(5, -h, -h, nu.z)
+    p.needsUpdate = true
+    hulp.computeLineDistances()
+  }
+}
+
+const asEind = [plek(255, 0, 0).add(new THREE.Vector3(0.75, 0, 0)), plek(0, 255, 0).add(new THREE.Vector3(0, 0.75, 0)), plek(0, 0, 255).add(new THREE.Vector3(0, 0, 0.75))]
+
+const klem = (waarde: number, rand: number, eind: number) => Math.min(eind - rand, Math.max(rand, waarde))
+
+function duwWeg(label: Vak, ander: Vak, anderSchuift: boolean) {
+  const ox = (label.b + ander.b) / 2 + 4 - Math.abs(label.x - ander.x)
+  const oy = (label.h + ander.h) / 2 + 2 - Math.abs(label.y - ander.y)
+  if (ox <= 0 || oy <= 0) return
+  const as = oy < ox ? 'y' : 'x'
+  const s = (label[as] < ander[as] ? -1 : 1) * Math.min(ox, oy)
+  label[as] += anderSchuift ? s / 2 : s
+  if (anderSchuift) ander[as] -= s / 2
+}
+
+function schuifUitElkaar(namen: Vak[], vast: Vak[]) {
+  for (let ronde = 0; ronde < 6; ronde++) {
+    namen.forEach((n, i) => {
+      for (const ander of namen.slice(i + 1)) duwWeg(n, ander, true)
+      for (const ander of vast) duwWeg(n, ander, false)
+      n.x = klem(n.x, n.b / 2 + 4, BREED)
+      n.y = klem(n.y, n.h / 2 + 4, HOOG)
+    })
+  }
+}
+
+function zetLabels(camera: THREE.Camera) {
+  const scherm = (p: THREE.Vector3) => opDoek(p, camera, BREED, HOOG)
+  const midden = scherm(new THREE.Vector3(0, 0, 0))
+  const as = asEind.map(scherm)
+  const vakken = HOEKEN.map((hk, i) => {
+    const p = scherm(plek(...hk.rgb))
+    const dx = p.x - midden.x, dy = p.y - midden.y, d = Math.hypot(dx, dy) || 1
+    const b = labelBreed[i], h = 22
+    return { x: p.x + (dx / d) * (16 + b / 2 * Math.abs(dx / d)), y: p.y + (dy / d) * (16 + h / 2 * Math.abs(dy / d)), b, h, z: p.z }
+  })
+  schuifUitElkaar(vakken, as.map(({ x, y }) => ({ x, y, b: 22, h: 26 })))
+  labels.value = vakken.map(({ x, y, z }) => ({ x, y, z }))
+  assen.value = as.map(({ x, y }) => ({ x: klem(x, 14, BREED), y: klem(y, 14, HOOG) }))
+}
+
 useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
-  // On /vis/ the canvas can be narrower than 520px; in the deck this stays 520 x 400.
   BREED = el.clientWidth || BREED
   HOOG = el.clientHeight || HOOG
   renderer.setSize(BREED, HOOG)
@@ -77,103 +180,19 @@ useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
   controls.maxDistance = 16
   controls.update()
 
-  // The cube: its surface coloured by position, so every face shows a slice of colour space.
-  const geo = new THREE.BoxGeometry(S, S, S, 24, 24, 24)
-  const pos = geo.getAttribute('position')
-  const kleuren = new Float32Array(pos.count * 3)
-  const c = new THREE.Color()
-  for (let i = 0; i < pos.count; i++) {
-    c.setRGB(pos.getX(i) / S + 0.5, pos.getY(i) / S + 0.5, pos.getZ(i) / S + 0.5, THREE.SRGBColorSpace)
-    kleuren.set([c.r, c.g, c.b], i * 3)
-  }
-  geo.setAttribute('color', new THREE.BufferAttribute(kleuren, 3))
-  const kubusMat = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.32, depthWrite: false, side: THREE.DoubleSide })
-  const kubus = new THREE.Mesh(geo, kubusMat)
-  scene.add(kubus)
-  const randen = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.45 }))
-  scene.add(randen)
-
-  // Corner dots in their own colour.
-  for (const h of HOEKEN) {
-    const m = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 14), new THREE.MeshBasicMaterial({ color: new THREE.Color().setRGB(h.rgb[0] / 255, h.rgb[1] / 255, h.rgb[2] / 255, THREE.SRGBColorSpace) }))
-    plek(...h.rgb, m.position)
-    scene.add(m)
-    const rand = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 14), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
-    rand.position.copy(m.position)
-    scene.add(rand)
-  }
-  // Grey diagonal from black to white.
-  const grijs = new THREE.Line(new THREE.BufferGeometry().setFromPoints([plek(0, 0, 0), plek(255, 255, 255)]), new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.12, gapSize: 0.08, transparent: true, opacity: 0.6 }))
-  grijs.computeLineDistances()
-  scene.add(grijs)
-  // Axes from black: thick red, green and blue arrows.
-  const nul = plek(0, 0, 0)
-  const pijlen = [new THREE.Vector3(1, 0, 0), new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1)].map((d, i) => {
-    const p = new THREE.ArrowHelper(d, nul, S + 0.55, [0xd62828, 0x1f9d3a, 0x2350d8][i], 0.22, 0.13)
-    scene.add(p)
-    return p
-  })
-  const asEind = [plek(255, 0, 0).add(new THREE.Vector3(0.75, 0, 0)), plek(0, 255, 0).add(new THREE.Vector3(0, 0.75, 0)), plek(0, 0, 255).add(new THREE.Vector3(0, 0, 0.75))]
-
-  // The colour point, with dashed lines down to each axis so you can read off the three values.
-  const punt = new THREE.Mesh(new THREE.SphereGeometry(0.16, 32, 20), new THREE.MeshBasicMaterial({ color: 0xffffff }))
-  const puntRand = new THREE.Mesh(new THREE.SphereGeometry(0.19, 32, 20), new THREE.MeshBasicMaterial({ color: 0x1f1d52, side: THREE.BackSide }))
-  scene.add(punt, puntRand)
-  const hulpGeo = new THREE.BufferGeometry()
-  hulpGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(18), 3))
-  const hulp = new THREE.LineSegments(hulpGeo, new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.08, gapSize: 0.06 }))
-  scene.add(hulp)
+  bouwKubus(scene)
+  bouwHoeken(scene)
+  const pijlen = bouwAssen(scene)
+  const zetPunt = bouwPunt(scene)
 
   const doelPlek = new THREE.Vector3()
-  const nu = new THREE.Vector3()
-  plek(kleur.r, kleur.g, kleur.b, nu)
-  const v = new THREE.Vector3()
+  const nu = plek(kleur.r, kleur.g, kleur.b)
   const teken = () => {
     controls.update()
     plek(kleur.r, kleur.g, kleur.b, doelPlek)
     nu.lerp(doelPlek, stil ? 1 : 0.18)
-    punt.position.copy(nu)
-    puntRand.position.copy(nu)
-    ;(punt.material as THREE.MeshBasicMaterial).color.setRGB(kleur.r / 255, kleur.g / 255, kleur.b / 255, THREE.SRGBColorSpace)
-    // From the point straight to the red, green and blue axis lines.
-    const a = hulpGeo.getAttribute('position') as THREE.BufferAttribute
-    const h = S / 2
-    a.setXYZ(0, nu.x, nu.y, nu.z); a.setXYZ(1, nu.x, -h, -h)
-    a.setXYZ(2, nu.x, nu.y, nu.z); a.setXYZ(3, -h, nu.y, -h)
-    a.setXYZ(4, nu.x, nu.y, nu.z); a.setXYZ(5, -h, -h, nu.z)
-    a.needsUpdate = true
-    hulp.computeLineDistances()
-    // Labels: each corner name sits just outside the cube (pushed away from the cube's centre on
-    // screen), then overlapping names and axis letters are nudged apart and kept inside the canvas.
-    const scherm = (p: THREE.Vector3) => { v.copy(p).project(camera); return { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, z: v.z } }
-    const midden = scherm(new THREE.Vector3(0, 0, 0))
-    const as = asEind.map(scherm)
-    const vakken = HOEKEN.map((hk, i) => {
-      const p = scherm(plek(...hk.rgb, new THREE.Vector3()))
-      const dx = p.x - midden.x, dy = p.y - midden.y, d = Math.hypot(dx, dy) || 1
-      const b = labelBreed[i], hgt = 22
-      // centre of the label, 16px beyond the dot along the line from the centre
-      return { x: p.x + (dx / d) * (16 + b / 2 * Math.abs(dx / d)), y: p.y + (dy / d) * (16 + hgt / 2 * Math.abs(dy / d)), b, h: hgt, z: p.z }
-    })
-    const vast = as.map((a) => ({ x: a.x, y: a.y, b: 22, h: 26 }))
-    for (let ronde = 0; ronde < 6; ronde++) {
-      for (let i = 0; i < vakken.length; i++) {
-        const a = vakken[i]
-        for (const o of [...vakken.slice(i + 1), ...vast]) {
-          const ox = (a.b + o.b) / 2 + 4 - Math.abs(a.x - o.x)
-          const oy = (a.h + o.h) / 2 + 2 - Math.abs(a.y - o.y)
-          if (ox <= 0 || oy <= 0) continue
-          // push apart along the axis that needs the smaller move
-          const isVast = !vakken.includes(o as any)
-          if (oy < ox) { const s = (a.y < o.y ? -1 : 1) * oy; a.y += isVast ? s : s / 2; if (!isVast) (o as any).y -= s / 2 }
-          else { const s = (a.x < o.x ? -1 : 1) * ox; a.x += isVast ? s : s / 2; if (!isVast) (o as any).x -= s / 2 }
-        }
-        a.x = Math.min(BREED - a.b / 2 - 4, Math.max(a.b / 2 + 4, a.x))
-        a.y = Math.min(HOOG - a.h / 2 - 4, Math.max(a.h / 2 + 4, a.y))
-      }
-    }
-    labels.value = vakken.map((a) => ({ x: a.x, y: a.y, z: a.z }))
-    assen.value = as.map((a) => ({ x: Math.min(BREED - 14, Math.max(14, a.x)), y: Math.min(HOOG - 14, Math.max(14, a.y)) }))
+    zetPunt(nu)
+    zetLabels(camera)
     renderer.render(scene, camera)
   }
   requestAnimationFrame(() => labelEls.value.forEach((l, i) => { if (l?.offsetWidth) labelBreed[i] = l.offsetWidth }))

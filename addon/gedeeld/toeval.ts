@@ -8,3 +8,11 @@ export function toevalUit(zaad: number) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296
   }
 }
+
+export function schud<T>(lijst: T[], toeval: () => number): T[] {
+  for (let i = lijst.length - 1; i > 0; i--) {
+    const j = Math.floor(toeval() * (i + 1))
+    ;[lijst[i], lijst[j]] = [lijst[j], lijst[i]]
+  }
+  return lijst
+}

@@ -24,16 +24,13 @@ export function na(patronen: Patroon[], k: number) {
   let bind: Binding[] = [{}]
   let gebruikt: string[][] = []
   for (let i = 0; i < k; i++) {
-    const nieuw: Binding[] = []
-    const gezien = new Set<string[]>()
-    for (const b of bind) {
-      for (const t of DATA) {
-        const n = pas(patronen[i], t, b)
-        if (n) { nieuw.push(n); gezien.add(t) }
-      }
-    }
+    const raak = bind.flatMap(b => DATA.flatMap((triple) => {
+      const nieuw = pas(patronen[i], triple, b)
+      return nieuw ? [{ triple, nieuw }] : []
+    }))
+    const gezien = new Set(raak.map(r => r.triple))
     gebruikt = DATA.filter(t => gezien.has(t))
-    bind = nieuw
+    bind = raak.map(r => r.nieuw)
   }
   return { bind, gebruikt }
 }

@@ -16,7 +16,7 @@
 import { computed, reactive, ref, watch, inject, type Ref } from 'vue'
 import * as THREE from 'three'
 import { useStap } from '../../../../../addon/gedeeld/stap'
-import { useKlok, useToneel } from '../../../../../addon/gedeeld/drieD'
+import { useKlok, useToneel, opDoek } from '../../../../../addon/gedeeld/drieD'
 const klok = useKlok()
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -79,6 +79,93 @@ const ASSEN = [
 ]
 const asLabels = ref(ASSEN.map(() => ({ x: 0, y: 0 })))
 
+function bouwDecor(scene: THREE.Scene) {
+  const vloer = new THREE.Mesh(new THREE.PlaneGeometry(S * 1.5, S * 1.5), new THREE.MeshStandardMaterial({ color: 0xebe3cf, roughness: 1, side: THREE.DoubleSide }))
+  vloer.rotation.x = -Math.PI / 2
+  vloer.position.y = -0.5 * S - 0.2
+  scene.add(vloer)
+  const raster = new THREE.GridHelper(S * 1.5, 6, 0x9a9178, 0xc9c0a8)
+  raster.position.y = -0.5 * S - 0.198
+  scene.add(raster)
+  const kubus = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.08, gapSize: 0.07, transparent: true, opacity: 0.35 }))
+  kubus.computeLineDistances()
+  scene.add(kubus)
+  const nul = wereld(0, 0, 0)
+  return [wereld(1.35, 0, 0), wereld(0, 0, 1.35), wereld(0, 1.3, 0)].map((eind, i) => {
+    const d = eind.clone().sub(nul)
+    const p = new THREE.ArrowHelper(d.clone().normalize(), nul, d.length(), i === 2 ? 0x4a4880 : 0x1f1d52, 0.16, 0.1)
+    scene.add(p)
+    return p
+  })
+}
+
+function bouwBollen(scene: THREE.Scene) {
+  return PUNTEN.map((p) => {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.17, 32, 20), new THREE.MeshStandardMaterial({ color: doelVan(p) ? 0xf2b705 : 0x1f1d52, roughness: 0.4 }))
+    const fout = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.035, 10, 40), new THREE.MeshBasicMaterial({ color: 0xd62828 }))
+    const stok = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), new THREE.LineDashedMaterial({ color: 0x4a4880, dashSize: 0.07, gapSize: 0.05 }))
+    scene.add(m, fout, stok)
+    return { m, fout, stok, h: 0 }
+  })
+}
+type Bol = ReturnType<typeof bouwBollen>[number]
+
+function bouwVlak(scene: THREE.Scene) {
+  const h2 = S / 2 + 0.001
+  const klem = [
+    new THREE.Plane(new THREE.Vector3(1, 0, 0), h2), new THREE.Plane(new THREE.Vector3(-1, 0, 0), h2),
+    new THREE.Plane(new THREE.Vector3(0, 1, 0), h2 + 0.0), new THREE.Plane(new THREE.Vector3(0, -1, 0), h2),
+    new THREE.Plane(new THREE.Vector3(0, 0, 1), h2), new THREE.Plane(new THREE.Vector3(0, 0, -1), h2),
+  ]
+  const vlakMat = new THREE.MeshStandardMaterial({ color: 0x4a4880, transparent: true, opacity: 0.42, side: THREE.DoubleSide, depthWrite: false, clippingPlanes: klem, roughness: 0.6 })
+  const vlak = new THREE.Mesh(new THREE.PlaneGeometry(S * 4, S * 4), vlakMat)
+  scene.add(vlak)
+  const randMat = new THREE.LineBasicMaterial({ color: 0x1f1d52, clippingPlanes: klem })
+  const vlakRand = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(S * 4, S * 4, 16, 16)), randMat)
+  vlak.add(vlakRand)
+  return vlak
+}
+
+const toonOordeel = () => stap.value >= 1 || eigen.value
+
+function draaiLijn(sinds: number) {
+  const t = sinds / 1600
+  const i = Math.floor(t) % LIJNEN.length
+  const f = Math.min(1, (t % 1) * 2.2)
+  const a = LIJNEN[i]
+  const b = LIJNEN[(i + 1) % LIJNEN.length]
+  const e = f < 0.55 ? 0 : (f - 0.55) / 0.45
+  g.w1 = a.w1 + (b.w1 - a.w1) * e; g.w2 = a.w2 + (b.w2 - a.w2) * e; g.b = a.b + (b.b - a.b) * e; g.wh = 0
+}
+
+const VOORKANT = new THREE.Vector3(0, 0, 1)
+function zetVlak(vlak: THREE.Mesh, nu: Gewichten) {
+  const n = new THREE.Vector3(nu.w1, nu.wh, -nu.w2)
+  const len = n.length()
+  vlak.visible = len >= 1e-3 && toonOordeel()
+  if (len < 1e-3) return
+  n.divideScalar(len)
+  const midden = nu.w1 * 0.5 + nu.w2 * 0.5 + nu.wh * 0.5 + nu.b
+  vlak.position.copy(n).multiplyScalar((-midden / len) * S)
+  vlak.quaternion.setFromUnitVectors(VOORKANT, n)
+}
+
+function zetBol(b: Bol, i: number, camera: THREE.Camera, tempo: number) {
+  const [x1, x2] = PUNTEN[i]
+  b.h += (hVan(PUNTEN[i]) - b.h) * tempo
+  const plek = wereld(x1, b.h, x2, b.m.position)
+  b.fout.position.copy(plek)
+  b.fout.quaternion.copy(camera.quaternion)
+  b.fout.visible = toonOordeel() && !rijen.value[i].goed
+  const voet = wereld(x1, 0, x2)
+  const at = b.stok.geometry.getAttribute('position')
+  at.setXYZ(0, voet.x, voet.y, voet.z)
+  at.setXYZ(1, plek.x, plek.y, plek.z)
+  at.needsUpdate = true
+  b.stok.computeLineDistances()
+  b.stok.visible = b.h > 0.02
+}
+
 useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   renderer.setSize(BREED.value, HOOG.value)
   renderer.localClippingEnabled = true
@@ -100,108 +187,28 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   zon.position.set(3, 6, 4)
   scene.add(zon)
 
-  // Floor square (h = 0) with a light grid, and the outline of the unit cube.
-  const vloer = new THREE.Mesh(new THREE.PlaneGeometry(S * 1.5, S * 1.5), new THREE.MeshStandardMaterial({ color: 0xebe3cf, roughness: 1, side: THREE.DoubleSide }))
-  vloer.rotation.x = -Math.PI / 2
-  vloer.position.y = -0.5 * S - 0.2
-  scene.add(vloer)
-  const raster = new THREE.GridHelper(S * 1.5, 6, 0x9a9178, 0xc9c0a8)
-  raster.position.y = -0.5 * S - 0.198
-  scene.add(raster)
-  const kubus = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(S, S, S)), new THREE.LineDashedMaterial({ color: 0x1f1d52, dashSize: 0.08, gapSize: 0.07, transparent: true, opacity: 0.35 }))
-  kubus.computeLineDistances()
-  scene.add(kubus)
-  const nul = wereld(0, 0, 0)
-  const pijlen = [wereld(1.35, 0, 0), wereld(0, 0, 1.35), wereld(0, 1.3, 0)].map((eind, i) => {
-    const d = eind.clone().sub(nul)
-    const p = new THREE.ArrowHelper(d.clone().normalize(), nul, d.length(), i === 2 ? 0x4a4880 : 0x1f1d52, 0.16, 0.1)
-    scene.add(p)
-    return p
-  })
+  const pijlen = bouwDecor(scene)
   const hAs = pijlen[2]
-
-  // The four points: yellow = XOR 1, dark = XOR 0. A red ring when the neuron gets it wrong.
-  const bollen = PUNTEN.map((p) => {
-    const m = new THREE.Mesh(new THREE.SphereGeometry(0.17, 32, 20), new THREE.MeshStandardMaterial({ color: doelVan(p) ? 0xf2b705 : 0x1f1d52, roughness: 0.4 }))
-    const fout = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.035, 10, 40), new THREE.MeshBasicMaterial({ color: 0xd62828 }))
-    const stok = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), new THREE.LineDashedMaterial({ color: 0x4a4880, dashSize: 0.07, gapSize: 0.05 }))
-    scene.add(m, fout, stok)
-    return { m, fout, stok, h: 0 }
-  })
-
-  // The separating plane w1·x1 + w2·x2 + wh·h + b = 0, clipped to the cube.
-  const h2 = S / 2 + 0.001
-  const klem = [
-    new THREE.Plane(new THREE.Vector3(1, 0, 0), h2), new THREE.Plane(new THREE.Vector3(-1, 0, 0), h2),
-    new THREE.Plane(new THREE.Vector3(0, 1, 0), h2 + 0.0), new THREE.Plane(new THREE.Vector3(0, -1, 0), h2),
-    new THREE.Plane(new THREE.Vector3(0, 0, 1), h2), new THREE.Plane(new THREE.Vector3(0, 0, -1), h2),
-  ]
-  const vlakMat = new THREE.MeshStandardMaterial({ color: 0x4a4880, transparent: true, opacity: 0.42, side: THREE.DoubleSide, depthWrite: false, clippingPlanes: klem, roughness: 0.6 })
-  const vlak = new THREE.Mesh(new THREE.PlaneGeometry(S * 4, S * 4), vlakMat)
-  scene.add(vlak)
-  const randMat = new THREE.LineBasicMaterial({ color: 0x1f1d52, clippingPlanes: klem })
-  const vlakRand = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(S * 4, S * 4, 16, 16)), randMat)
-  vlak.add(vlakRand)
-
-  // Weights in world terms: world = ((x1 − .5)S, (h − .5)S, −(x2 − .5)S).
+  const bollen = bouwBollen(scene)
+  const vlak = bouwVlak(scene)
   const nu = { ...g }
-  const n = new THREE.Vector3()
-  const q = new THREE.Quaternion()
-  const z = new THREE.Vector3(0, 0, 1)
-  const v = new THREE.Vector3()
   let t0 = klok()
   watch(stap, () => { t0 = klok() })
 
+  const plekOp = (p: THREE.Vector3) => {
+    const { x, y } = opDoek(p, camera, BREED.value, HOOG.value)
+    return { x, y }
+  }
   const teken = () => {
     controls.update()
-    // Step 1: the straight separation turns between four tries.
-    if (!eigen.value && stap.value === 1 && !stil) {
-      const t = (klok() - t0) / 1600
-      const i = Math.floor(t) % LIJNEN.length
-      const f = Math.min(1, (t % 1) * 2.2)
-      const a = LIJNEN[i]
-      const b = LIJNEN[(i + 1) % LIJNEN.length]
-      const e = f < 0.55 ? 0 : (f - 0.55) / 0.45
-      g.w1 = a.w1 + (b.w1 - a.w1) * e; g.w2 = a.w2 + (b.w2 - a.w2) * e; g.b = a.b + (b.b - a.b) * e; g.wh = 0
-    }
+    if (!eigen.value && stap.value === 1 && !stil) draaiLijn(klok() - t0)
     const k = stil ? 1 : 0.15
     nu.w1 += (g.w1 - nu.w1) * k; nu.w2 += (g.w2 - nu.w2) * k; nu.wh += (g.wh - nu.wh) * k; nu.b += (g.b - nu.b) * k
-    // Plane: w1·x1 + w2·x2 + wh·h + b = 0 → normal in world (w1, wh, −w2) / S, through a point on it.
-    n.set(nu.w1, nu.wh, -nu.w2)
-    const len = n.length()
-    if (len < 1e-3) vlak.visible = false
-    else {
-      vlak.visible = stap.value >= 1 || eigen.value
-      n.divideScalar(len)
-      // Signed value at the cube centre (x1 = x2 = h = 0,5), turned into a world distance.
-      const midden = nu.w1 * 0.5 + nu.w2 * 0.5 + nu.wh * 0.5 + nu.b
-      const d = (-midden / len) * S
-      vlak.position.copy(n).multiplyScalar(d)
-      q.setFromUnitVectors(z, n)
-      vlak.quaternion.copy(q)
-    }
-    bollen.forEach((b, i) => {
-      const doelH = hVan(PUNTEN[i])
-      b.h += (doelH - b.h) * (stil ? 1 : 0.08)
-      wereld(PUNTEN[i][0], b.h, PUNTEN[i][1], b.m.position)
-      b.fout.position.copy(b.m.position)
-      b.fout.quaternion.copy(camera.quaternion)
-      b.fout.visible = (stap.value >= 1 || eigen.value) && !rijen.value[i].goed
-      const at = b.stok.geometry.getAttribute('position') as THREE.BufferAttribute
-      wereld(PUNTEN[i][0], 0, PUNTEN[i][1], v)
-      at.setXYZ(0, v.x, v.y, v.z)
-      at.setXYZ(1, b.m.position.x, b.m.position.y, b.m.position.z)
-      at.needsUpdate = true
-      b.stok.computeLineDistances()
-      b.stok.visible = b.h > 0.02
-      v.copy(b.m.position).project(camera)
-      puntLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
-    })
+    zetVlak(vlak, nu)
+    bollen.forEach((b, i) => zetBol(b, i, camera, stil ? 1 : 0.08))
     hAs.visible = metH.value
-    ASSEN.forEach((a, i) => {
-      wereld(a.p[0], a.p[1], a.p[2], v).project(camera)
-      asLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
-    })
+    puntLabels.value = bollen.map((b) => plekOp(b.m.position))
+    asLabels.value = ASSEN.map((a) => plekOp(wereld(...a.p)))
     renderer.render(scene, camera)
   }
   opruimen.push(() => {

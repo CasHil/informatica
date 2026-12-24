@@ -39,7 +39,8 @@ const herhaal = computed(() => {
   const gezien = new Map<number, number>()
   for (let i = 0; i < rijen.value.length; i++) {
     const r = rijen.value[i].nieuwRest
-    if (gezien.has(r)) return { van: gezien.get(r)! + 1, lengte: i - gezien.get(r)! }
+    const eerder = gezien.get(r)
+    if (eerder !== undefined) return { van: eerder + 1, lengte: i - eerder }
     gezien.set(r, i)
   }
   return { van: 0, lengte: 0 }
@@ -60,7 +61,8 @@ const exact = computed(() => cijfers.value.slice(0, LEN.value + 8))
 const groepen = (s: string) => s.replace(/(.{4})/g, '$1 ').trim()
 const afwijkend = computed(() => Array.from(opgeslagen.value).map((c, i) => c !== exact.value[i]))
 const eerstAfwijking = computed(() => afwijkend.value.indexOf(true))
-const opgeslagenDecimaal = computed(() => kom((0.1).toFixed(25)))
+const CIJFERS_ACHTER_KOMMA = 25
+const opgeslagenDecimaal = computed(() => kom((0.1).toFixed(CIJFERS_ACHTER_KOMMA)))
 const som = computed(() => kom(String(0.1 + 0.2)))
 const gelijk = computed(() => 0.1 + 0.2 === 0.3)
 

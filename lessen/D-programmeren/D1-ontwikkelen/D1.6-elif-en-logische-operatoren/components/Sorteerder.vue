@@ -63,47 +63,51 @@ interface Beeld {
   zeg: string
 }
 
-const beelden = computed<Beeld[]>(() => {
+type Uitkomst = Beeld['uitkomst']
+
+const regelsVan = ({ regel = 0, uitRegel = 0 }: Poort) => [regel, uitRegel]
+
+const telRegels = (n: number) => `${n} ${n === 1 ? 'regel' : 'regels'}`
+
+function naVraag(i: number, v: number, goed: boolean, eerder: number[]): Partial<Beeld> {
   const P = props.poorten
-  const leeg = () => P.map(() => undefined as boolean | undefined)
-  const uit: Beeld[] = [{ waarde: null, plek: 'weg', inBak: false, uitkomst: leeg(), bakjes: [], stop: -1, nu: [],
-    zeg: 'Eerst voorspellen: waar komt de munt terecht?' }]
-  for (const v of props.waarden) {
-    const uitkomst = leeg()
-    const bakjes: number[] = []
-    const beeld = (b: Partial<Beeld>): Beeld => ({ waarde: v, plek: 'top', inBak: false, uitkomst: [...uitkomst],
-      bakjes: [...bakjes], stop: -1, nu: [], zeg: '', ...b })
-    uit.push(beeld({ nu: [props.invoerRegel], zeg: `Ik typ ${v}. In het vakje ${props.variabele} zit nu ${v}.` }))
-    uit.push(beeld({ plek: 0, nu: [P[0].regel ?? 0], zeg: `De eerste vraag: is ${som(P[0], v)}?` }))
-    for (let i = 0; i < P.length; i++) {
-      const goed = test(P[i], v)
-      uitkomst[i] = goed
-      const was = `${som(P[i], v)} is ${goed ? 'True' : 'False'}.`
-      if (goed) bakjes.push(i)
-      if (goed && props.soort === 'elif') {
-        uit.push(beeld({ plek: i, inBak: true, stop: i, nu: [P[i].uitRegel ?? 0],
-          zeg: `${was} Dit blok draait. De rest slaat Python over.` }))
-        break
-      }
-      const j = i + 1
-      if (j < P.length && P[j].anders) {
-        bakjes.push(j)
-        uit.push(beeld({ plek: j, inBak: true, stop: j, nu: [P[j].regel ?? 0, P[j].uitRegel ?? 0],
-          zeg: `${was} Geen vraag was True: het blok onder else draait.` }))
-        break
-      }
-      if (j < P.length) {
-        uit.push(beeld({ plek: j, nu: [P[j].regel ?? 0],
-          zeg: `${was}${goed ? ' Dit blok draait.' : ''} De volgende vraag: is ${som(P[j], v)}?` }))
-        continue
-      }
-      const n = bakjes.length
-      uit.push(beeld({ plek: 'einde',
-        zeg: `${was}${goed ? ' Dit blok draait.' : ''} Einde. Op het scherm: ${n} ${n === 1 ? 'regel' : 'regels'}.` }))
-    }
+  const was = `${som(P[i], v)} is ${goed ? 'True' : 'False'}.`
+  const bakjes = goed ? [...eerder, i] : eerder
+  if (goed && props.soort === 'elif') {
+    return { plek: i, inBak: true, bakjes, stop: i, nu: regelsVan(P[i]).slice(1), zeg: `${was} Dit blok draait. De rest slaat Python over.` }
+  }
+  const j = i + 1
+  const volgende = P[j]
+  if (volgende?.anders) {
+    return { plek: j, inBak: true, bakjes: [...bakjes, j], stop: j, nu: regelsVan(volgende),
+      zeg: `${was} Geen vraag was True: het blok onder else draait.` }
+  }
+  const draait = goed ? ' Dit blok draait.' : ''
+  if (volgende) return { plek: j, bakjes, nu: regelsVan(volgende).slice(0, 1), zeg: `${was}${draait} De volgende vraag: is ${som(volgende, v)}?` }
+  return { plek: 'einde', bakjes, zeg: `${was}${draait} Einde. Op het scherm: ${telRegels(bakjes.length)}.` }
+}
+
+function ronde(v: number): Beeld[] {
+  const P = props.poorten
+  let uitkomst: Uitkomst = P.map(() => undefined)
+  const beeld = (b: Partial<Beeld>): Beeld => ({ waarde: v, plek: 'top', inBak: false, uitkomst, bakjes: [], stop: -1, nu: [], zeg: '', ...b })
+  const uit = [
+    beeld({ nu: [props.invoerRegel], zeg: `Ik typ ${v}. In het vakje ${props.variabele} zit nu ${v}.` }),
+    beeld({ plek: 0, nu: [P[0].regel ?? 0], zeg: `De eerste vraag: is ${som(P[0], v)}?` }),
+  ]
+  for (let i = 0; i < P.length && uit[uit.length - 1].stop < 0; i++) {
+    const goed = test(P[i], v)
+    uitkomst = uitkomst.with(i, goed)
+    uit.push(beeld(naVraag(i, v, goed, uit[uit.length - 1].bakjes)))
   }
   return uit
-})
+}
+
+const beelden = computed<Beeld[]>(() => [
+  { waarde: null, plek: 'weg', inBak: false, uitkomst: props.poorten.map(() => undefined), bakjes: [], stop: -1, nu: [],
+    zeg: 'Eerst voorspellen: waar komt de munt terecht?' },
+  ...props.waarden.flatMap(ronde),
+])
 
 const { beeld } = useBeeld(props, beelden)
 

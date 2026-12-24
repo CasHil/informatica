@@ -1,4 +1,3 @@
-/* Bouwstenen die meer onderdelen delen. Met :where() wint de eigen stijl van een onderdeel altijd. */
 :where(.les-vak) {
   display: flex;
   align-items: center;

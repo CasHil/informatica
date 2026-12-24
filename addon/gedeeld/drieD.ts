@@ -92,3 +92,8 @@ export function useToneel(doek: Ref<HTMLDivElement | undefined>, bouw: (toneel: 
 
   onBeforeUnmount(() => opruimen.forEach((f) => f()))
 }
+
+export function opDoek(punt: THREE.Vector3, camera: THREE.Camera, breed: number, hoog: number) {
+  const v = punt.clone().project(camera)
+  return { x: (v.x * 0.5 + 0.5) * breed, y: (-v.y * 0.5 + 0.5) * hoog, z: v.z }
+}

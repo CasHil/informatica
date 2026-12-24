@@ -40,13 +40,10 @@ const regels = computed(() => {
   return { kop, regels: uit }
 })
 const aanwijzingen = computed(() => {
-  const lijst: { i: number; hint: string; hefboom?: string }[] = []
-  const r = regels.value
-  if (r.kop && r.kop.i >= 0) lijst.push({ i: r.kop.i, hint: r.kop.hint!, hefboom: r.kop.hefboom })
-  for (const regel of r.regels) {
-    for (const d of regel.delen) if (d.i >= 0) lijst.push({ i: d.i, hint: d.hint!, hefboom: d.hefboom })
-  }
-  return lijst.toSorted((a, b) => a.i - b.i)
+  const { kop, regels: rest } = regels.value
+  return [kop ?? [], rest.flatMap(r => r.delen)].flat()
+    .flatMap(({ i, hint, hefboom }) => (hint ? [{ i, hint, hefboom }] : []))
+    .toSorted((a, b) => a.i - b.i)
 })
 const aantal = computed(() => aanwijzingen.value.length)
 

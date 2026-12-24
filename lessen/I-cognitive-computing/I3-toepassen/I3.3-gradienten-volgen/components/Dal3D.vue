@@ -14,7 +14,7 @@
 import { computed, reactive, ref, watch, inject, type Ref } from 'vue'
 import * as THREE from 'three'
 import { useStap } from '../../../../../addon/gedeeld/stap'
-import { useTempo, useToneel } from '../../../../../addon/gedeeld/drieD'
+import { useTempo, useToneel, opDoek } from '../../../../../addon/gedeeld/drieD'
 const tempo = useTempo()
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -122,29 +122,7 @@ const ASLABELS = [
 const labels = ref(ASLABELS.map(() => ({ x: 0, y: 0 })))
 const minLabel = ref({ x: 0, y: 0 })
 
-useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
-  renderer.setSize(BREED.value, HOOG.value)
-
-  const camera = new THREE.PerspectiveCamera(34, BREED.value / HOOG.value, 0.1, 100)
-  camera.position.set(6.6, 9.4, 12.2)
-  watch([BREED, HOOG], () => {
-    renderer.setSize(BREED.value, HOOG.value)
-    camera.aspect = BREED.value / HOOG.value
-    camera.updateProjectionMatrix()
-  })
-  const controls = draaibaar(camera)
-  controls.target.set(0, 0.4, 0.3)
-  controls.minDistance = 6
-  controls.maxDistance = 22
-  controls.maxPolarAngle = Math.PI * 0.49
-  controls.update()
-
-  scene.add(new THREE.HemisphereLight(0xfffdf6, 0x8a7f66, 1.6))
-  const zon = new THREE.DirectionalLight(0xffffff, 1.6)
-  zon.position.set(4, 9, 6)
-  scene.add(zon)
-
-  // The surface, coloured from deep green (low error) to sunflower and cream (high).
+function bouwLand(scene: THREE.Scene) {
   const N = 140
   const geo = new THREE.PlaneGeometry(W, D, N, N)
   geo.rotateX(-Math.PI / 2)
@@ -169,24 +147,24 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   geo.computeVertexNormals()
   const land = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85, side: THREE.DoubleSide }))
   scene.add(land)
+  return land
+}
 
-  // Grid lines that follow the surface, so you can read a and b off it.
+function bouwRaster(scene: THREE.Scene) {
   const rasterMat = new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.22 })
-  const lijnOver = (punten: [number, number][], mat: THREE.Material, extra = 0.012) => {
-    const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(punten.map(([a, b]) => new THREE.Vector3(wx(a), wy(fout(a, b)) + extra, wz(b)))), mat)
-    scene.add(l)
-    return l
+  const lijnOver = (punten: [number, number][]) => {
+    scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(punten.map(([a, b]) => new THREE.Vector3(wx(a), wy(fout(a, b)) + 0.012, wz(b)))), rasterMat))
   }
-  for (let a = 0; a <= 1.5 + 1e-9; a += 0.25) lijnOver(Array.from({ length: 81 }, (_, i) => [a, B0 + (i / 80) * (B1 - B0)]), rasterMat)
-  for (let b = -1; b <= 6 + 1e-9; b += 1) lijnOver(Array.from({ length: 81 }, (_, i) => [A0 + (i / 80) * (A1 - A0), b]), rasterMat)
-  // Floor frame and the vertical axis.
+  for (let a = 0; a <= 1.5 + 1e-9; a += 0.25) lijnOver(Array.from({ length: 81 }, (_, i) => [a, B0 + (i / 80) * (B1 - B0)]))
+  for (let b = -1; b <= 6 + 1e-9; b += 1) lijnOver(Array.from({ length: 81 }, (_, i) => [A0 + (i / 80) * (A1 - A0), b]))
   const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.35 }))
   scene.add(vloer)
   const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x1f1d52, 0.2, 0.12)
   scene.add(foutAs)
+  return foutAs
+}
 
-  // The slice b = 2,7: the curve from the lesson.
-  const sneeMat = new THREE.LineBasicMaterial({ color: 0xf2b705 })
+function bouwSnee(scene: THREE.Scene) {
   const snee = new THREE.Mesh(
     new THREE.TubeGeometry(new THREE.CatmullRomCurve3(Array.from({ length: 81 }, (_, i) => {
       const a = A0 + (i / 80) * (A1 - A0)
@@ -195,18 +173,22 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
     new THREE.MeshBasicMaterial({ color: 0xf2b705 }),
   )
   scene.add(snee)
-  sneeMat.dispose()
+  return snee
+}
 
-  // The lowest point.
-  const minPlek = new THREE.Vector3(wx(MIN_A), wy(fout(MIN_A, MIN_B)), wz(MIN_B))
+const minPlek = new THREE.Vector3(wx(MIN_A), wy(fout(MIN_A, MIN_B)), wz(MIN_B))
+function bouwVlag(scene: THREE.Scene) {
   const vlag = new THREE.Mesh(new THREE.RingGeometry(0.16, 0.24, 32), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }))
   vlag.rotation.x = -Math.PI / 2
   vlag.position.copy(minPlek).add(new THREE.Vector3(0, 0.03, 0))
   scene.add(vlag)
+  return vlag
+}
 
-  // The ball and its trail.
-  const bol = new THREE.Mesh(new THREE.SphereGeometry(0.17, 32, 20), new THREE.MeshStandardMaterial({ color: 0xd62828, roughness: 0.35, metalness: 0.1, emissive: 0x5a0d0d }))
-  scene.add(bol)
+const klem = (v: number, laagste: number, hoogste: number) => Math.max(laagste, Math.min(hoogste, v))
+const opLand = ([a, b]: [number, number]) => new THREE.Vector3(wx(klem(a, A0, A1)), wy(fout(a, b)) + 0.05, wz(klem(b, B0, B1)))
+
+function bouwSpoor(scene: THREE.Scene) {
   const MAXP = 2100
   const spoorGeo = new THREE.BufferGeometry()
   spoorGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(MAXP * 3), 3))
@@ -215,15 +197,24 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x1f1d52 }), 60)
   scene.add(stippen)
   let getekend: [number, number][] | null = null
-  const zetSpoor = (p: [number, number][]) => {
-    const at = spoorGeo.getAttribute('position') as THREE.BufferAttribute
-    p.slice(0, MAXP).forEach(([a, b], i) => at.setXYZ(i, wx(Math.max(A0, Math.min(A1, a))), wy(fout(a, b)) + 0.05, wz(Math.max(B0, Math.min(B1, b)))))
+  const zetLijn = (p: [number, number][]) => {
+    const at = spoorGeo.getAttribute('position')
+    p.slice(0, MAXP).forEach((punt, i) => at.setXYZ(i, ...opLand(punt).toArray()))
     at.needsUpdate = true
     getekend = p
   }
   const m4 = new THREE.Matrix4()
+  return (p: [number, number][], tot: number) => {
+    if (p !== getekend) zetLijn(p)
+    spoorGeo.setDrawRange(0, tot + 1)
+    const metStippen = p.length <= 60 ? p.slice(0, tot + 1) : []
+    stippen.count = metStippen.length
+    metStippen.forEach((punt, s) => stippen.setMatrixAt(s, m4.makeTranslation(opLand(punt))))
+    stippen.instanceMatrix.needsUpdate = true
+  }
+}
 
-  // Click (without dragging) on the surface to put the ball there.
+function volgKlik(renderer: THREE.WebGLRenderer, camera: THREE.Camera, land: THREE.Mesh) {
   const ray = new THREE.Raycaster()
   let neer: { x: number; y: number } | null = null
   const onDown = (e: PointerEvent) => { neer = { x: e.clientX, y: e.clientY } }
@@ -240,44 +231,67 @@ useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
   }
   renderer.domElement.addEventListener('pointerdown', onDown)
   renderer.domElement.addEventListener('pointerup', onUp)
-  opruimen.push(() => {
+  return () => {
     renderer.domElement.removeEventListener('pointerdown', onDown)
     renderer.domElement.removeEventListener('pointerup', onUp)
-  })
+  }
+}
 
-  const v = new THREE.Vector3()
+function plekVanBol(p: [number, number][]): [number, number] {
+  const i = Math.min(Math.floor(plekNu.value), p.length - 1)
+  const j = Math.min(i + 1, p.length - 1)
+  const t = plekNu.value - i
+  return [p[i][0] + (p[j][0] - p[i][0]) * t, p[i][1] + (p[j][1] - p[i][1]) * t]
+}
+
+useToneel(doek, ({ renderer, scene, stil, opruimen, draaibaar }) => {
+  renderer.setSize(BREED.value, HOOG.value)
+
+  const camera = new THREE.PerspectiveCamera(34, BREED.value / HOOG.value, 0.1, 100)
+  camera.position.set(6.6, 9.4, 12.2)
+  watch([BREED, HOOG], () => {
+    renderer.setSize(BREED.value, HOOG.value)
+    camera.aspect = BREED.value / HOOG.value
+    camera.updateProjectionMatrix()
+  })
+  const controls = draaibaar(camera)
+  controls.target.set(0, 0.4, 0.3)
+  controls.minDistance = 6
+  controls.maxDistance = 22
+  controls.maxPolarAngle = Math.PI * 0.49
+  controls.update()
+
+  scene.add(new THREE.HemisphereLight(0xfffdf6, 0x8a7f66, 1.6))
+  const zon = new THREE.DirectionalLight(0xffffff, 1.6)
+  zon.position.set(4, 9, 6)
+  scene.add(zon)
+
+  const land = bouwLand(scene)
+  const foutAs = bouwRaster(scene)
+  const snee = bouwSnee(scene)
+  const vlag = bouwVlag(scene)
+  const bol = new THREE.Mesh(new THREE.SphereGeometry(0.17, 32, 20), new THREE.MeshStandardMaterial({ color: 0xd62828, roughness: 0.35, metalness: 0.1, emissive: 0x5a0d0d }))
+  scene.add(bol)
+  const zetSpoor = bouwSpoor(scene)
+  opruimen.push(volgKlik(renderer, camera, land))
+
+  const plekOp = (p: THREE.Vector3) => {
+    const { x, y } = opDoek(p, camera, BREED.value, HOOG.value)
+    return { x, y }
+  }
   const teken = () => {
     controls.update()
     const p = route.value
-    if (p !== getekend) zetSpoor(p)
     const eind = p.length - 1
     if (plekNu.value < eind) plekNu.value = stil ? eind : Math.min(eind, plekNu.value + snelheid * tempo.value)
-    // Smooth the ball between two steps.
-    const i = Math.min(Math.floor(plekNu.value), eind)
-    const j = Math.min(i + 1, eind)
-    const t = plekNu.value - i
-    const a = p[i][0] + (p[j][0] - p[i][0]) * t
-    const b = p[i][1] + (p[j][1] - p[i][1]) * t
+    zetSpoor(p, Math.min(Math.floor(plekNu.value), eind))
+    const [a, b] = plekVanBol(p)
     bol.visible = binnen(a, b) && fout(a, b) < FMAX
     bol.position.set(wx(a), wy(fout(a, b)) + 0.17, wz(b))
-    spoorGeo.setDrawRange(0, i + 1)
-    // Dots on each step when there are few (so you see the jumps).
-    const nStip = p.length <= 60 ? i + 1 : 0
-    stippen.count = nStip
-    for (let s = 0; s < nStip; s++) {
-      const [sa, sb] = p[s]
-      m4.makeTranslation(wx(Math.max(A0, Math.min(A1, sa))), wy(fout(sa, sb)) + 0.05, wz(Math.max(B0, Math.min(B1, sb))))
-      stippen.setMatrixAt(s, m4)
-    }
-    stippen.instanceMatrix.needsUpdate = true
     snee.visible = toonSnee.value
     vlag.visible = toonMin.value
-    ASLABELS.forEach((l, n) => {
-      v.set(l.p[0], l.p[1], l.p[2]).project(camera)
-      labels.value[n] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
-    })
-    v.copy(minPlek).project(camera)
-    minLabel.value = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
+    labels.value = ASLABELS.map((l) => plekOp(new THREE.Vector3(...l.p)))
+    minLabel.value = plekOp(minPlek)
     renderer.render(scene, camera)
   }
   opruimen.push(() => {

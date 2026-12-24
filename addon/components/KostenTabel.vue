@@ -17,9 +17,8 @@ const props = withDefaults(defineProps<{
   kolommen: string[]
   rijen: { taak: string; waarden: string[] }[]
   at?: number
-  /** Breedte van elke kolom met getallen, in px. */
-  breed?: number
-}>(), { at: 1, breed: 190 })
+  kolombreedte?: string
+}>(), { at: 1, kolombreedte: '190px' })
 
 const stap = useStap(props)
 const k = computed(() => props.kolommen.length)
@@ -28,7 +27,7 @@ function nu(r: number, c: number) { return stap.value === r * k.value + c + 1 }
 </script>
 
 <template>
-  <div class="kt" :style="{ gridTemplateColumns: `minmax(0, 1fr) repeat(${k}, minmax(0, ${breed}px))` }">
+  <div class="kt" :style="{ gridTemplateColumns: `minmax(0, 1fr) repeat(${k}, ${kolombreedte})` }">
     <div class="kt-kop" />
     <div v-for="c in kolommen" :key="c" class="kt-kop">{{ c }}</div>
     <template v-for="(r, i) in rijen" :key="i">

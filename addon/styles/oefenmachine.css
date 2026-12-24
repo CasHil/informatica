@@ -1,4 +1,3 @@
-/* De processor van de oefenmachine (K3): gedeeld door InstructieMachine en de Machine van K3.3. */
 .km { --ir: 170px; width: 880px; margin-top: 4px; }
 .km-proc { display: flex; gap: 14px; align-items: center; background: var(--c-forest); border-radius: var(--r-sm); padding: 8px 14px; }
 .km-blok { display: flex; align-items: center; gap: 8px; color: var(--c-cream); }

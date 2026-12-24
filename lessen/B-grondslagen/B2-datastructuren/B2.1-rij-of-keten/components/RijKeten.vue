@@ -71,109 +71,108 @@ function basis(gedachte: string): Beeld {
   }
 }
 
-const beelden = computed<Beeld[]>(() => {
-  const uit: Beeld[] = []
-  let b = basis('')
-  const volgende = (f: (x: Beeld) => void, gedachte: string) => {
-    b = kopie(b)
-    f(b)
-    b.gedachte = gedachte
-    uit.push(b)
-  }
-  if (props.taak === 'voorin') {
-    b.gedachte = 'Yara moet vooraan in de rij.'
-    uit.push(b)
-    volgende((x) => {
+type Zet = [doe: (x: Beeld) => void, gedachte: string]
+interface Verhaal { begin: string; zetten: Zet[] }
+
+function stapInKeten(naam: string, k: number): Zet {
+  let gedachte = `${naam}. Stap ${k + 1}. Volg de wijzer naar de volgende knoop.`
+  if (k === 0) gedachte = 'Keten: begin bij de kop. Sam. Stap 1.'
+  if (k === NAMEN.length - 1) gedachte = 'Lars. Pas bij stap 5 ben je er.'
+  return [(x) => {
+    for (const n of x.knopen) if (n.kl === 'kijk') n.kl = 'bezocht'
+    vind(x.knopen, n => n.id === naam).kl = 'kijk'
+    x.ketenStappen = k + 1
+  }, gedachte]
+}
+
+const VERHALEN: Record<typeof props.taak, () => Verhaal> = {
+  voorin: () => ({ begin: 'Yara moet vooraan in de rij.', zetten: [
+    [(x) => {
       x.rij.forEach((e, i) => { e.slot = i + 1; e.wacht = (NAMEN.length - 1 - i) * 110 })
       x.rijStappen = 5
-    }, 'Rij: eerst schuift iedereen één vakje op. Vijf stappen.')
-    volgende((x) => {
+    }, 'Rij: eerst schuift iedereen één vakje op. Vijf stappen.'],
+    [(x) => {
       x.rij.push({ id: 'Yara', w: 'Yara', slot: 0, kl: 'nieuw' })
       x.rijStappen = 6
-    }, 'Dan gaat Yara in vakje 0. Samen zes stappen.')
-    volgende((x) => {
+    }, 'Dan gaat Yara in vakje 0. Samen zes stappen.'],
+    [(x) => {
       x.knopen.push({ id: 'Yara', w: 'Yara', x: 8, y: 92, naar: 'Sam', kl: 'nieuw' })
       x.ketenStappen = 1
-    }, 'Keten: maak een nieuwe knoop. Zijn wijzer wijst naar Sam. Eén stap.')
-    volgende((x) => {
+    }, 'Keten: maak een nieuwe knoop. Zijn wijzer wijst naar Sam. Eén stap.'],
+    [(x) => {
       x.kop = 'Yara'
       x.ketenStappen = 2
-    }, 'De kop wijst nu naar Yara. Niemand is verschoven. Twee stappen.')
-  }
-  else if (props.taak === 'opvragen') {
-    b.gedachte = 'We zoeken het vijfde element: vakje 4.'
-    uit.push(b)
-    volgende((x) => {
+    }, 'De kop wijst nu naar Yara. Niemand is verschoven. Twee stappen.'],
+  ] }),
+  opvragen: () => ({ begin: 'We zoeken het vijfde element: vakje 4.', zetten: [
+    [(x) => {
       vind(x.rij, e => e.id === 'Lars').kl = 'kijk'
       x.rijStappen = 1
-    }, 'Rij: spring naar vakje 4. Daar staat Lars. Eén stap.')
-    NAMEN.forEach((naam, k) => {
-      volgende((x) => {
-        x.knopen.forEach((n) => { if (n.kl === 'kijk') n.kl = 'bezocht' })
-        vind(x.knopen, n => n.id === naam).kl = 'kijk'
-        x.ketenStappen = k + 1
-      }, k === 0
-        ? 'Keten: begin bij de kop. Sam. Stap 1.'
-        : k === NAMEN.length - 1
-          ? 'Lars. Pas bij stap 5 ben je er.'
-          : `${naam}. Stap ${k + 1}. Volg de wijzer naar de volgende knoop.`)
-    })
-  }
-  else if (props.taak === 'midden') {
-    b.gedachte = 'Mila moet na Noor komen.'
-    uit.push(b)
-    volgende((x) => {
+    }, 'Rij: spring naar vakje 4. Daar staat Lars. Eén stap.'],
+    ...NAMEN.map(stapInKeten),
+  ] }),
+  midden: () => ({ begin: 'Mila moet na Noor komen.', zetten: [
+    [(x) => {
       for (const naam of ['Daan', 'Eva', 'Lars']) {
         const e = vind(x.rij, r => r.id === naam)
         e.slot += 1
         e.wacht = (NAMEN.indexOf('Lars') - NAMEN.indexOf(naam)) * 110
       }
       x.rijStappen = 3
-    }, 'Rij: Lars, Eva en Daan schuiven op. Drie stappen.')
-    volgende((x) => {
+    }, 'Rij: Lars, Eva en Daan schuiven op. Drie stappen.'],
+    [(x) => {
       x.rij.push({ id: 'Mila', w: 'Mila', slot: 2, kl: 'nieuw' })
       x.rijStappen = 4
-    }, 'Mila gaat in vakje 2. Samen vier stappen.')
-    volgende((x) => {
+    }, 'Mila gaat in vakje 2. Samen vier stappen.'],
+    [(x) => {
       vind(x.knopen, n => n.id === 'Sam').kl = 'kijk'
       x.ketenStappen = 1
-    }, 'Keten: eerst zoeken. Ik begin bij de kop: Sam. Stap 1.')
-    volgende((x) => {
+    }, 'Keten: eerst zoeken. Ik begin bij de kop: Sam. Stap 1.'],
+    [(x) => {
       vind(x.knopen, n => n.id === 'Sam').kl = 'bezocht'
       vind(x.knopen, n => n.id === 'Noor').kl = 'kijk'
       x.ketenStappen = 2
-    }, 'Noor. Hier moet Mila achter. Stap 2.')
-    volgende((x) => {
+    }, 'Noor. Hier moet Mila achter. Stap 2.'],
+    [(x) => {
       x.knopen.push({ id: 'Mila', w: 'Mila', x: 2 * SW.value + 8 + MX.value, y: 96, naar: 'Daan', kl: 'nieuw' })
       x.ketenStappen = 3
-    }, 'Eerst een nieuwe knoop voor Mila. Haar wijzer wijst naar Daan. Stap 3.')
-    volgende((x) => {
+    }, 'Eerst een nieuwe knoop voor Mila. Haar wijzer wijst naar Daan. Stap 3.'],
+    [(x) => {
       vind(x.knopen, n => n.id === 'Noor').naar = 'Mila'
       x.ketenStappen = 4
-    }, 'Dan wijst Noor naar Mila. Niemand is verschoven. Stap 4.')
-  }
-  else {
-    b.gedachte = 'Een keten van vijf namen.'
-    uit.push(b)
-    volgende((x) => {
+    }, 'Dan wijst Noor naar Mila. Niemand is verschoven. Stap 4.'],
+  ] }),
+  namen: () => ({ begin: 'Een keten van vijf namen.', zetten: [
+    [(x) => {
       vind(x.knopen, n => n.id === 'Noor').kl = 'kijk'
       x.etiket = { x: 2 * SW.value + 8, y: 96, tekst: 'een knoop: een naam en een wijzer' }
-    }, 'Elk blokje is een knoop.')
-    volgende((x) => {
+    }, 'Elk blokje is een knoop.'],
+    [(x) => {
       vind(x.knopen, n => n.id === 'Noor').kl = undefined
       x.wijzerMark = 'Noor'
       x.etiket = { x: 2 * SW.value + 8, y: 96, tekst: 'een wijzer: wijst naar de volgende knoop' }
-    }, 'In elke knoop zit een wijzer.')
-    volgende((x) => {
+    }, 'In elke knoop zit een wijzer.'],
+    [(x) => {
       x.wijzerMark = undefined
       x.kopMark = true
       x.etiket = { x: 8, y: 96, tekst: 'de kop: wijst naar de eerste knoop' }
-    }, 'De kop is de enige plek die je kent.')
-    volgende((x) => {
+    }, 'De kop is de enige plek die je kent.'],
+    [(x) => {
       x.kopMark = false
       x.wijzerMark = 'Lars'
       x.etiket = { x: 4 * SW.value - 100, y: 96, tekst: 'een kruis: er is geen volgende knoop' }
-    }, 'De laatste knoop wijst nergens heen.')
+    }, 'De laatste knoop wijst nergens heen.'],
+  ] }),
+}
+
+const beelden = computed<Beeld[]>(() => {
+  const { begin, zetten } = VERHALEN[props.taak]()
+  const uit = [basis(begin)]
+  for (const [doe, gedachte] of zetten) {
+    const b = kopie(uit[uit.length - 1])
+    doe(b)
+    b.gedachte = gedachte
+    uit.push(b)
   }
   return uit
 })
@@ -190,14 +189,15 @@ function knoop(id: string | null) {
   return beeld.value.knopen.find(n => n.id === id)
 }
 
+function eind(sx: number, sy: number, t: Knoop) {
+  if (t.x >= sx + 8) return { x2: t.x, y2: t.y + NH / 2 }
+  if (t.y + NH / 2 > sy) return { x2: t.x + NW.value / 2, y2: t.y }
+  return { x2: t.x + NW.value / 2, y2: t.y + NH }
+}
+
 /** De pijlen: van de wijzer van elke knoop naar de volgende knoop, en van de kop naar de eerste. */
 const pijlen = computed(() => {
   const uit: { sleutel: string; x1: number; y1: number; x2: number; y2: number }[] = []
-  const eind = (sx: number, sy: number, t: Knoop) => {
-    if (t.x >= sx + 8) return { x2: t.x, y2: t.y + NH / 2 }
-    if (t.y + NH / 2 > sy) return { x2: t.x + NW.value / 2, y2: t.y }
-    return { x2: t.x + NW.value / 2, y2: t.y + NH }
-  }
   for (const n of beeld.value.knopen) {
     const t = knoop(n.naar)
     if (!t) continue

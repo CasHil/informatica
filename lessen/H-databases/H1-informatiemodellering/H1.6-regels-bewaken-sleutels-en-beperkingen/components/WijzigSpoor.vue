@@ -50,8 +50,9 @@ const opdrachten: { sql: string[]; doe: (db: Db) => Gevolg }[] = [
 
 // De toestand voor en na de opdracht van deze stap, door alle opdrachten tot dan toe uit te voeren.
 const voor = computed(() => opdrachten.slice(0, Math.max(0, stap.value - 1)).reduce((db, o) => o.doe(db).db, begin))
-const gevolg = computed<Gevolg | null>(() => (stap.value ? opdrachten[stap.value - 1].doe(voor.value) : null))
-const na = computed(() => gevolg.value?.db ?? voor.value)
+const NIETS = { raakt: { leden: [], uitl: [] }, blokkeert: [], aantal: 0 }
+const gevolg = computed<Gevolg>(() => (stap.value ? opdrachten[stap.value - 1].doe(voor.value) : { ...NIETS, db: voor.value }))
+const na = computed(() => gevolg.value.db)
 
 const ledenRijen = computed(() => voor.value.leden.map(l => ({
   l: na.value.leden.find(x => x.id === l.id) ?? l,
@@ -67,11 +68,11 @@ const zin = computed(() => {
   const g = gevolg.value
   switch (stap.value) {
     case 0: return 'Twee tabellen: leden, en uitleningen met een lid_id dat naar leden verwijst. Elke stap voert één opdracht uit. UPDATE verandert gegevens die er al zijn, DELETE gooit rijen weg.'
-    case 1: return `UPDATE verandert een waarde in bestaande rijen. SET zegt wat er verandert, WHERE zegt in welke rijen. Alleen lid 2 voldoet: ${noor.value} heet nu ${nu.value}. ${g!.aantal} rij gewijzigd. Zonder WHERE zou elk lid die naam krijgen.`
-    case 2: return `DELETE FROM gooit de rijen weg die bij WHERE passen. Uitlening 4 is weg: ${g!.aantal} rij verwijderd. Niets wees naar deze uitlening, dus de database vindt het goed.`
-    case 3: return `Je wilt lid 2 weggooien, maar uitlening ${g!.blokkeert.join(' en ')} wijst naar dat lid. De database weigert (${g!.fout}): anders bleven er uitleningen over van een lid dat niet meer bestaat. Er is niets veranderd.`
-    case 4: return `Eerst weggooien wat naar lid 2 wijst. Uitlening ${g!.raakt.uitl.join(' en ')} gaan weg: ${g!.aantal} rijen verwijderd. Nu wijst er niets meer naar lid 2.`
-    default: return `Dezelfde DELETE als twee stappen terug, nu zonder uitleningen die naar lid 2 wijzen. Het lukt: ${g!.aantal} rij verwijderd. Eerst weg wat wijst, dan pas waar naar gewezen wordt.`
+    case 1: return `UPDATE verandert een waarde in bestaande rijen. SET zegt wat er verandert, WHERE zegt in welke rijen. Alleen lid 2 voldoet: ${noor.value} heet nu ${nu.value}. ${g.aantal} rij gewijzigd. Zonder WHERE zou elk lid die naam krijgen.`
+    case 2: return `DELETE FROM gooit de rijen weg die bij WHERE passen. Uitlening 4 is weg: ${g.aantal} rij verwijderd. Niets wees naar deze uitlening, dus de database vindt het goed.`
+    case 3: return `Je wilt lid 2 weggooien, maar uitlening ${g.blokkeert.join(' en ')} wijst naar dat lid. De database weigert (${g.fout}): anders bleven er uitleningen over van een lid dat niet meer bestaat. Er is niets veranderd.`
+    case 4: return `Eerst weggooien wat naar lid 2 wijst. Uitlening ${g.raakt.uitl.join(' en ')} gaan weg: ${g.aantal} rijen verwijderd. Nu wijst er niets meer naar lid 2.`
+    default: return `Dezelfde DELETE als twee stappen terug, nu zonder uitleningen die naar lid 2 wijzen. Het lukt: ${g.aantal} rij verwijderd. Eerst weg wat wijst, dan pas waar naar gewezen wordt.`
   }
 })
 </script>
@@ -79,9 +80,9 @@ const zin = computed(() => {
 <template>
   <div class="ws">
     <div class="ws-boven">
-      <pre class="ws-sql" :class="{ 'is-fout': gevolg?.fout }">{{ sql.join('\n') }}</pre>
-      <div v-if="gevolg?.fout" class="ws-melding is-fout">Fout: {{ gevolg.fout }}</div>
-      <div v-else-if="gevolg" class="ws-melding">Gelukt: {{ gevolg.aantal }} {{ gevolg.aantal === 1 ? 'rij' : 'rijen' }} geraakt.</div>
+      <pre class="ws-sql" :class="{ 'is-fout': gevolg.fout }">{{ sql.join('\n') }}</pre>
+      <div v-if="gevolg.fout" class="ws-melding is-fout">Fout: {{ gevolg.fout }}</div>
+      <div v-else-if="stap" class="ws-melding">Gelukt: {{ gevolg.aantal }} {{ gevolg.aantal === 1 ? 'rij' : 'rijen' }} geraakt.</div>
       <div v-else class="ws-melding">&nbsp;</div>
     </div>
     <div class="ws-tabellen">
@@ -91,7 +92,7 @@ const zin = computed(() => {
           <thead><tr><th>lid_id</th><th>naam</th></tr></thead>
           <tbody>
             <tr v-for="r in ledenRijen" :key="r.l.id"
-              :class="{ 'is-weg': r.weg, 'is-nieuw': gevolg && !gevolg.fout && !r.weg && gevolg.raakt.leden.includes(r.l.id), 'is-geweigerd': gevolg?.fout && gevolg.raakt.leden.includes(r.l.id) }">
+              :class="{ 'is-weg': r.weg, 'is-nieuw': !gevolg.fout && !r.weg && gevolg.raakt.leden.includes(r.l.id), 'is-geweigerd': gevolg.fout && gevolg.raakt.leden.includes(r.l.id) }">
               <td>{{ r.l.id }}</td><td>{{ r.l.naam }}</td>
             </tr>
           </tbody>
@@ -102,7 +103,7 @@ const zin = computed(() => {
         <table>
           <thead><tr><th>uitlening_id</th><th>lid_id</th><th>boek</th></tr></thead>
           <tbody>
-            <tr v-for="r in uitlRijen" :key="r.u.id" :class="{ 'is-weg': r.weg, 'is-blokkeert': gevolg?.blokkeert.includes(r.u.id) }">
+            <tr v-for="r in uitlRijen" :key="r.u.id" :class="{ 'is-weg': r.weg, 'is-blokkeert': gevolg.blokkeert.includes(r.u.id) }">
               <td>{{ r.u.id }}</td><td>{{ r.u.lid }}</td><td>{{ r.u.boek }}</td>
             </tr>
           </tbody>

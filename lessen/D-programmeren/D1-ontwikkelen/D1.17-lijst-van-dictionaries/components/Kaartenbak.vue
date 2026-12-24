@@ -79,16 +79,17 @@ const uitvoer = computed(() => {
 function delen(r: string, i: number) {
   const m = nu.value.markeer
   const actief = code.value.length === 1 || nu.value.regel === i + 1
-  const p = m && actief ? r.indexOf(m) : -1
-  if (p < 0) return [r, '', '']
-  return [r.slice(0, p), m!, r.slice(p + m!.length)]
+  if (!m || !actief || !r.includes(m)) return [r, '', '']
+  const p = r.indexOf(m)
+  return [r.slice(0, p), m, r.slice(p + m.length)]
 }
 function plek(i: number) {
   return `${((i + 0.5) / kolommen.value) * 100}%`
 }
 const wijzerPlek = computed(() => {
   for (let i = stap.value; i >= 0; i--) {
-    if (props.stappen[i].wijzer !== undefined && props.stappen[i].kaart !== undefined) return props.stappen[i].kaart!
+    const { wijzer, kaart } = props.stappen[i]
+    if (wijzer !== undefined && kaart !== undefined) return kaart
   }
   return 0
 })

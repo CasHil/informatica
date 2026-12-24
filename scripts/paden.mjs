@@ -1,6 +1,6 @@
 // Waar de scripts het thema, de lint-scripts en de werkmap vinden.
 import { spawnSync } from 'node:child_process'
-import { existsSync, readdirSync } from 'node:fs'
+import { readdirSync } from 'node:fs'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 

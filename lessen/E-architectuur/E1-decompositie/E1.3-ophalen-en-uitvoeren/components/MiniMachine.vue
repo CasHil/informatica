@@ -42,44 +42,52 @@ interface Toestand {
   tekst: string
 }
 
+const UITLEG: Record<string, (adres: number) => string> = {
+  LAAD: adres => `LAAD ${adres}: zet de inhoud van cel ${adres} in A.`,
+  TEL: adres => `TEL ${adres}: tel de inhoud van cel ${adres} bij A op.`,
+  AFTREK: adres => `AFTREK ${adres}: trek de inhoud van cel ${adres} van A af.`,
+  BEWAAR: adres => `BEWAAR ${adres}: zet A in cel ${adres}.`,
+  SPRING: adres => `SPRING ${adres}: de teller wordt ${adres}.`,
+  STOP: () => 'STOP: de machine houdt op.',
+}
+
+interface Gevolg { a?: number; pc?: number; mem?: Cel[]; nieuw: Toestand['nieuw']; tekst: string }
+
+const naarA = (waarde: number): Gevolg => ({ a: waarde, nieuw: 'a', tekst: `Uitvoeren: A wordt ${waarde}.` })
+
+function voerUit(naam: string, adres: number, a: number, mem: Cel[]): Gevolg {
+  switch (naam) {
+    case 'LAAD': return naarA(Number(mem[adres]))
+    case 'TEL': return naarA(a + Number(mem[adres]))
+    case 'AFTREK': return naarA(a - Number(mem[adres]))
+    case 'BEWAAR': return { mem: mem.with(adres, a), nieuw: 'cel', tekst: `Uitvoeren: cel ${adres} wordt ${a}.` }
+    case 'SPRING': return { pc: adres, nieuw: 'pc', tekst: `Uitvoeren: de teller wordt ${adres}.` }
+    default: return { nieuw: null, tekst: 'Uitvoeren: klaar, de machine staat stil.' }
+  }
+}
+
 function rekenUit(start: Cel[]): Toestand[] {
-  let mem = [...start]
+  let mem = start
   let pc = 0
-  let a: number | null = 0
+  let a = 0
   let ir = ''
-  const uit: Toestand[] = [{
-    fase: 'rust', pc, ir, a, mem: [...mem], cel: null, nieuw: null,
-    tekst: 'Het programma staat in het geheugen. De teller staat op 0.',
-  }]
-  for (let ronde = 0; ronde < 20; ronde++) {
+  const uit: Toestand[] = []
+  const zet = (t: Pick<Toestand, 'fase' | 'cel' | 'nieuw' | 'tekst'>) => uit.push({ ...t, pc, ir, a, mem })
+  zet({ fase: 'rust', cel: null, nieuw: null, tekst: 'Het programma staat in het geheugen. De teller staat op 0.' })
+  for (let ronde = 0; ronde < 20 && ir !== 'STOP'; ronde++) {
     const oud = pc
     ir = String(mem[oud])
     pc = oud + 1
-    uit.push({ fase: 'ophalen', pc, ir, a, mem: [...mem], cel: oud, nieuw: 'ir',
-      tekst: `Ophalen: lees cel ${oud}. Zet de teller op ${pc}.` })
+    zet({ fase: 'ophalen', cel: oud, nieuw: 'ir', tekst: `Ophalen: lees cel ${oud}. Zet de teller op ${pc}.` })
     const [naam, n] = ir.split(' ')
-    const adres = n === undefined ? null : Number(n)
-    const uitleg: Record<string, string> = {
-      LAAD: `LAAD ${adres}: zet de inhoud van cel ${adres} in A.`,
-      TEL: `TEL ${adres}: tel de inhoud van cel ${adres} bij A op.`,
-      AFTREK: `AFTREK ${adres}: trek de inhoud van cel ${adres} van A af.`,
-      BEWAAR: `BEWAAR ${adres}: zet A in cel ${adres}.`,
-      SPRING: `SPRING ${adres}: de teller wordt ${adres}.`,
-      STOP: 'STOP: de machine houdt op.',
-    }
-    uit.push({ fase: 'decoderen', pc, ir, a, mem: [...mem], cel: naam === 'SPRING' || naam === 'STOP' ? null : adres,
-      nieuw: null, tekst: `Decoderen: ${uitleg[naam]}` })
-    let nieuw: Toestand['nieuw'] = null
-    let tekst = ''
-    let cel: number | null = adres
-    if (naam === 'LAAD') { a = mem[adres!] as number; nieuw = 'a'; tekst = `Uitvoeren: A wordt ${a}.` }
-    else if (naam === 'TEL') { a = (a ?? 0) + (mem[adres!] as number); nieuw = 'a'; tekst = `Uitvoeren: A wordt ${a}.` }
-    else if (naam === 'AFTREK') { a = (a ?? 0) - (mem[adres!] as number); nieuw = 'a'; tekst = `Uitvoeren: A wordt ${a}.` }
-    else if (naam === 'BEWAAR') { mem[adres!] = a; nieuw = 'cel'; tekst = `Uitvoeren: cel ${adres} wordt ${a}.` }
-    else if (naam === 'SPRING') { pc = adres!; nieuw = 'pc'; cel = null; tekst = `Uitvoeren: de teller wordt ${pc}.` }
-    else { cel = null; tekst = 'Uitvoeren: klaar, de machine staat stil.' }
-    uit.push({ fase: 'uitvoeren', pc, ir, a, mem: [...mem], cel, nieuw, tekst })
-    if (naam === 'STOP') break
+    const adres = Number(n)
+    const cel = naam === 'SPRING' || naam === 'STOP' ? null : adres
+    zet({ fase: 'decoderen', cel, nieuw: null, tekst: `Decoderen: ${UITLEG[naam](adres)}` })
+    const gevolg = voerUit(naam, adres, a, mem)
+    a = gevolg.a ?? a
+    pc = gevolg.pc ?? pc
+    mem = gevolg.mem ?? mem
+    zet({ fase: 'uitvoeren', cel, nieuw: gevolg.nieuw, tekst: gevolg.tekst })
   }
   return uit
 }

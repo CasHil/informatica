@@ -61,6 +61,16 @@ const props = withDefaults(defineProps<{
 const { regels, huidig, gedaan } = useSpoor(props)
 const lijst = <T,>(x: T | T[] | undefined): T[] => (x === undefined ? [] : Array.isArray(x) ? x : [x])
 
+/** Zet elke wijziging in `doel` (null haalt de naam weg) en geeft de namen terug die een waarde kregen. */
+function werkBij<T>(doel: Record<string, T>, wijzigingen: Record<string, T | null> = {}): string[] {
+  const gezet: string[] = []
+  for (const [naam, waarde] of Object.entries(wijzigingen)) {
+    if (waarde === null) delete doel[naam]
+    else { doel[naam] = waarde; gezet.push(naam) }
+  }
+  return gezet
+}
+
 /** Speel alle stappen tot en met de huidige na. */
 const toestand = computed(() => {
   const kaarten: Kaart[] = []
@@ -70,23 +80,14 @@ const toestand = computed(() => {
   let kaartjesNieuw: string[] = []
   gedaan.value.forEach((s) => {
     kaarten.forEach((k) => { k.nieuw = []; k.vers = false })
-    varsNieuw = []
-    kaartjesNieuw = []
     for (const m of lijst(s.maak))
       kaarten.push({ id: m.id, klasse: m.klasse, nr: kaarten.length + 1, attrs: {}, nieuw: [], vers: true })
     for (const [id, attrs] of Object.entries(s.zet ?? {})) {
       const k = kaarten.find(x => x.id === id)
-      if (!k) continue
-      for (const [n, w] of Object.entries(attrs)) { k.attrs[n] = w; k.nieuw.push(n) }
+      if (k) k.nieuw.push(...werkBij(k.attrs, attrs))
     }
-    for (const [naam, id] of Object.entries(s.hang ?? {})) {
-      if (id === null) delete kaartjes[naam]
-      else { kaartjes[naam] = id; kaartjesNieuw.push(naam) }
-    }
-    for (const [n, w] of Object.entries(s.vars ?? {})) {
-      if (w === null) delete vars[n]
-      else { vars[n] = w; varsNieuw.push(n) }
-    }
+    kaartjesNieuw = werkBij(kaartjes, s.hang)
+    varsNieuw = werkBij(vars, s.vars)
   })
   return { kaarten, kaartjes, vars, varsNieuw, kaartjesNieuw }
 })

@@ -23,44 +23,49 @@ if (!map) {
 }
 const code = basename(map).split('-')[0]
 
-// Count slides and read each slide's `clicks:` the way Slidev splits the file.
+const isSchot = (regel) => regel?.trim() === '---'
+const isFrontmatter = (blok) => blok.length > 0 && blok.every((b) => /^[\w-]+:|^\s+/.test(b))
+
+function leesTot(lines, vanaf, stop) {
+  let j = vanaf
+  while (j < lines.length && !stop(lines[j])) j++
+  return { blok: lines.slice(vanaf, j), einde: j }
+}
+
+function frontmatterNa(lines, vanaf) {
+  const { blok, einde } = leesTot(lines, vanaf, (l) => ['---', ''].includes(l.trim()))
+  return isSchot(lines[einde]) && isFrontmatter(blok) ? { front: blok, verder: einde + 1 } : { front: [], verder: vanaf }
+}
+
+function aantalKlikken(front, body) {
+  const eigen = front.join('\n').match(/^clicks:\s*(\d+)/m)
+  if (eigen) return Number(eigen[1])
+  const tekst = body.join('\n')
+  const stappen = tekst.match(/```\w+\s*\{([^}]*\|[^}]*)\}/)
+  return stappen ? stappen[1].split('|').length - 1 : (tekst.match(/v-click/g) ?? []).length
+}
+
 function slides(text) {
   const lines = text.split('\n')
+  const kop = isSchot(lines[0]) ? leesTot(lines, 1, isSchot) : { blok: [], einde: -1 }
   const out = []
-  let i = 0
-  let fence = false
-  let front = []
-  if (lines[0]?.trim() === '---') {
-    i = 1
-    while (i < lines.length && lines[i].trim() !== '---') front.push(lines[i++])
-    i++
-  }
+  let front = kop.blok
   let body = []
-  const push = () => {
-    const m = front.join('\n').match(/^clicks:\s*(\d+)/m)
-    const code = body.join('\n').match(/```\w+\s*\{([^}]*\|[^}]*)\}/)
-    const vclicks = (body.join('\n').match(/v-click/g) ?? []).length
-    out.push({ clicks: m ? Number(m[1]) : code ? code[1].split('|').length - 1 : vclicks })
-  }
-  for (; i < lines.length; i++) {
-    const line = lines[i]
+  let fence = false
+  for (let i = kop.einde + 1; i < lines.length;) {
+    const line = lines[i++]
     if (line.trimStart().startsWith('```')) fence = !fence
-    if (!fence && line.trim() === '---') {
-      push()
-      front = []
-      body = []
-      let j = i + 1
-      const blok = []
-      while (j < lines.length && !['---', ''].includes(lines[j].trim())) blok.push(lines[j++])
-      if (lines[j]?.trim() === '---' && blok.length && blok.every(b => /^[\w-]+:|^\s+/.test(b))) {
-        front = blok
-        i = j
-      }
+    if (fence || !isSchot(line)) {
+      body.push(line)
       continue
     }
-    body.push(line)
+    out.push({ clicks: aantalKlikken(front, body) })
+    const volgende = frontmatterNa(lines, i)
+    front = volgende.front
+    body = []
+    i = volgende.verder
   }
-  push()
+  out.push({ clicks: aantalKlikken(front, body) })
   return out
 }
 
@@ -154,7 +159,7 @@ for (const regel of log.split('\n')) {
 console.log(`${lijst.length} slides, ${staten.length} schermafbeeldingen in ${out}`)
 if (fouten.length) {
   console.log(`${fouten.length} probleem/problemen:`)
-  for (const f of [...new Set(fouten)]) console.log(`  ${f}`)
+  for (const f of new Set(fouten)) console.log(`  ${f}`)
   process.exit(1)
 }
 console.log('geen fouten in browser of server')

@@ -45,7 +45,7 @@ const vb = computed(() => VOORBEELDEN[gekozen.value])
 const rijen = computed(() => {
   const n = vb.value.invoer.length
   return Array.from({ length: 2 ** n }, (_, r) => {
-    const v = Array.from({ length: n }, (_, i) => (r >> (n - 1 - i)) & 1)
+    const v = vb.value.invoer.map((_naam, i) => (r >> (n - 1 - i)) & 1)
     return { v, u: vb.value.formules.map((f) => f.f(v)) }
   })
 })

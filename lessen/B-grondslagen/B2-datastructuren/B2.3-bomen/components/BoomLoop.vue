@@ -17,18 +17,19 @@ const props = withDefaults(defineProps<{ invoeg?: number[]; at?: number }>(), {
 const { $clicks } = useSlideContext()
 
 interface Knoop { w: number; l: Knoop | null; r: Knoop | null; diep: number; pos: number }
-const boom = computed(() => {
-  let wortel: Knoop | null = null
-  for (const w of new Set(props.invoeg)) {
-    const nieuw: Knoop = { w, l: null, r: null, diep: 0, pos: 0 }
-    if (!wortel) { wortel = nieuw; continue }
-    let k = wortel
-    for (;;) {
-      if (w < k.w) { if (k.l) k = k.l; else { k.l = nieuw; break } }
-      else if (k.r) k = k.r
-      else { k.r = nieuw; break }
-    }
+function voegIn(wortel: Knoop, nieuw: Knoop) {
+  let k = wortel
+  for (;;) {
+    const kant = nieuw.w < k.w ? 'l' : 'r'
+    const verder = k[kant]
+    if (!verder) { k[kant] = nieuw; return }
+    k = verder
   }
+}
+
+const boom = computed(() => {
+  const [wortel, ...rest] = [...new Set(props.invoeg)].map((w): Knoop => ({ w, l: null, r: null, diep: 0, pos: 0 }))
+  for (const k of rest) voegIn(wortel, k)
   const alle: Knoop[] = []
   const loop = (k: Knoop | null, d: number) => {
     if (!k) return
@@ -39,7 +40,7 @@ const boom = computed(() => {
     loop(k.r, d + 1)
   }
   loop(wortel, 0)
-  return { wortel: wortel as Knoop, alle }
+  return { wortel, alle }
 })
 
 interface Stap { knoop: number; bezocht: number[]; wacht: number[]; tekst: string }

@@ -11,6 +11,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
@@ -46,22 +47,24 @@ const soorten = computed(() => [
 }))
 
 const nl = new Intl.NumberFormat('nl-NL', { maximumSignificantDigits: 2 })
+const g = (x: number) => nl.format(x).replace(/\./g, '')
+const geteld = (x: number, ev: string, mv: string) => (Math.round(x) === 1 ? `1 ${ev}` : `${g(x)} ${mv}`)
+const TIJDEN: { onder: number; zeg: (s: number) => string }[] = [
+  { onder: 1e-6, zeg: s => geteld(s * 1e9, 'nanoseconde', 'nanoseconden') },
+  { onder: 1e-3, zeg: s => geteld(s * 1e6, 'microseconde', 'microseconden') },
+  { onder: 1, zeg: s => geteld(s * 1e3, 'milliseconde', 'milliseconden') },
+  { onder: 120, zeg: s => `${g(s)} seconden` },
+  { onder: 7200, zeg: s => `${g(s / 60)} minuten` },
+  { onder: 2 * DAG, zeg: s => `${g(s / 3600)} uur` },
+  { onder: 2 * JAAR, zeg: s => `${g(s / DAG)} dagen` },
+  { onder: 1e4 * JAAR, zeg: s => `${g(s / JAAR)} jaar` },
+  { onder: 1e6 * JAAR, zeg: s => `${g(s / JAAR / 1e3)} duizend jaar` },
+  { onder: 1e9 * JAAR, zeg: s => `${g(s / JAAR / 1e6)} miljoen jaar` },
+  { onder: 1e12 * JAAR, zeg: s => `${g(s / JAAR / 1e9)} miljard jaar` },
+  { onder: Infinity, zeg: s => `${g(s / JAAR / 13.8e9)} keer de leeftijd van het heelal` },
+]
 function tijd(s: number): string {
-  const g = (x: number) => nl.format(x).replace(/\./g, '')
-  const een = (x: number, ev: string, mv: string) => (Math.round(x) === 1 ? `1 ${ev}` : `${g(x)} ${mv}`)
-  if (s < 1e-6) return een(s * 1e9, 'nanoseconde', 'nanoseconden')
-  if (s < 1e-3) return een(s * 1e6, 'microseconde', 'microseconden')
-  if (s < 1) return een(s * 1e3, 'milliseconde', 'milliseconden')
-  if (s < 120) return `${g(s)} seconden`
-  if (s < 7200) return `${g(s / 60)} minuten`
-  if (s < 2 * DAG) return `${g(s / 3600)} uur`
-  if (s < 2 * JAAR) return `${g(s / DAG)} dagen`
-  const j = s / JAAR
-  if (j < 1e4) return `${g(j)} jaar`
-  if (j < 1e6) return `${g(j / 1e3)} duizend jaar`
-  if (j < 1e9) return `${g(j / 1e6)} miljoen jaar`
-  if (j < 1e12) return `${g(j / 1e9)} miljard jaar`
-  return `${g(j / 13.8e9)} keer de leeftijd van het heelal`
+  return vind(TIJDEN, t => s < t.onder).zeg(s)
 }
 </script>
 

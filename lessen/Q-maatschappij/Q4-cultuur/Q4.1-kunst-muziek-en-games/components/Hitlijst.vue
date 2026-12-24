@@ -10,7 +10,7 @@ export const LUISTERAARS = 40
 /** Eén wereld: 40 luisteraars kiezen na elkaar uit 8 even goede nummers. */
 export function wereld(nr: number, zicht: boolean): number[] {
   const rnd = toevalUit(nr * 7919 + (zicht ? 99 : 6))
-  const telling = new Array(NUMMERS).fill(0)
+  const telling = Array.from({ length: NUMMERS }, () => 0)
   for (let l = 0; l < LUISTERAARS; l++) {
     const gewicht = telling.map((n) => 1 + (zicht ? n : 0))
     const totaal = gewicht.reduce((a, b) => a + b, 0)

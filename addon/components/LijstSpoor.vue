@@ -84,15 +84,18 @@ function inhoud(tot: number) {
 const rijen = computed(() => inhoud(stap.value))
 const vorige = computed(() => inhoud(Math.max(0, stap.value - 1)))
 
+function isNet(naam: string, i: number) {
+  if (huidig.value?.rijen?.[naam] === undefined) return false
+  const was = vorige.value[naam] ?? []
+  return i >= was.length || was[i] !== rijen.value[naam][i]
+}
 function vakKlasse(naam: string, i: number) {
   const nu = rijen.value[naam]
   const bestaat = nu !== undefined && i < nu.length
   const wijst = huidig.value?.wijs?.[naam] === i
-  const net = huidig.value?.rijen?.[naam] !== undefined
-  const was = vorige.value[naam]
   return {
     'is-aan': bestaat,
-    'is-nieuw': bestaat && net && (was === undefined || i >= was.length || was[i] !== nu[i]),
+    'is-nieuw': bestaat && isNet(naam, i),
     'is-wijs': wijst && bestaat,
     'is-spook': wijst && nu !== undefined && !bestaat,
   }

@@ -29,33 +29,32 @@ interface Ronde { laag: number; hoog: number; midden: number | null; zeg: string
 interface Kant {
   titel: string
   lijst: number[]
-  voorwaarde: { goed: boolean; tekst: string }
+  voorwaarde: Oordeel
   rondes: Ronde[]
   uitkomst: number
-  garantie: { goed: boolean; tekst: string }
+  garantie: Oordeel
 }
 
-function bouw(titel: string, lijst: number[], doel: number): Kant {
-  // De voorwaarde: elk getal is minstens zo groot als het getal ervoor.
-  let fout = -1
-  for (let i = 1; i < lijst.length; i++) if (lijst[i] < lijst[i - 1]) { fout = i; break }
-  const voorwaarde = fout < 0
+interface Oordeel { goed: boolean; tekst: string }
+
+function controleerVoorwaarde(lijst: number[]): Oordeel {
+  const fout = lijst.findIndex((w, i) => i > 0 && w < lijst[i - 1])
+  return fout < 0
     ? { goed: true, tekst: 'De lijst is gesorteerd: elk getal is minstens zo groot als het getal ervoor.' }
     : { goed: false, tekst: `De lijst is niet gesorteerd: ${lijst[fout]} staat achter ${lijst[fout - 1]}.` }
+}
 
-  // Binair zoeken, ronde voor ronde (precies de code van de les).
+function zoekBinair(lijst: number[], doel: number): { rondes: Ronde[]; uitkomst: number } {
   const rondes: Ronde[] = []
   let laag = 0
   let hoog = lijst.length - 1
-  let uitkomst = -1
   while (laag <= hoog) {
     const midden = Math.floor((laag + hoog) / 2)
     const w = lijst[midden]
     const kop = `Ronde ${rondes.length + 1}: laag ${laag}, hoog ${hoog}, midden ${midden}. Op plek ${midden} staat ${w}`
     if (w === doel) {
       rondes.push({ laag, hoog, midden, zeg: `${kop}. Dat is ${doel}: gevonden.` })
-      uitkomst = midden
-      break
+      return { rondes, uitkomst: midden }
     }
     if (w < doel) {
       rondes.push({ laag, hoog, midden, zeg: `${kop}. ${w} is kleiner dan ${doel}, dus zoek rechts: laag wordt ${midden + 1}.` })
@@ -66,24 +65,25 @@ function bouw(titel: string, lijst: number[], doel: number): Kant {
       hoog = midden - 1
     }
   }
-  if (uitkomst < 0) {
-    rondes.push({ laag, hoog, midden: null, zeg: `Laag (${laag}) is groter dan hoog (${hoog}): er is niets meer over. Het programma geeft −1 terug.` })
-  }
+  rondes.push({ laag, hoog, midden: null, zeg: `Laag (${laag}) is groter dan hoog (${hoog}): er is niets meer over. Het programma geeft −1 terug.` })
+  return { rondes, uitkomst: -1 }
+}
 
-  // De garantie, als test: de uitkomst is de plek van het doel, of −1 als het doel er niet in staat.
-  const plek = lijst.indexOf(doel)
-  let garantie
+function controleerGarantie(lijst: number[], doel: number, uitkomst: number): Oordeel {
   if (uitkomst >= 0) {
-    garantie = lijst[uitkomst] === doel
+    return lijst[uitkomst] === doel
       ? { goed: true, tekst: `Klopt: op plek ${uitkomst} staat ${doel}.` }
       : { goed: false, tekst: `Klopt niet: op plek ${uitkomst} staat ${lijst[uitkomst]}.` }
   }
-  else {
-    garantie = plek < 0
-      ? { goed: true, tekst: `Klopt: ${doel} staat niet in de lijst, dus −1 is het goede antwoord.` }
-      : { goed: false, tekst: `Klopt niet: ${doel} staat wel in de lijst, op plek ${plek}. Het antwoord had ${plek} moeten zijn.` }
-  }
-  return { titel, lijst, voorwaarde, rondes, uitkomst, garantie }
+  const plek = lijst.indexOf(doel)
+  return plek < 0
+    ? { goed: true, tekst: `Klopt: ${doel} staat niet in de lijst, dus −1 is het goede antwoord.` }
+    : { goed: false, tekst: `Klopt niet: ${doel} staat wel in de lijst, op plek ${plek}. Het antwoord had ${plek} moeten zijn.` }
+}
+
+function bouw(titel: string, lijst: number[], doel: number): Kant {
+  const { rondes, uitkomst } = zoekBinair(lijst, doel)
+  return { titel, lijst, voorwaarde: controleerVoorwaarde(lijst), rondes, uitkomst, garantie: controleerGarantie(lijst, doel, uitkomst) }
 }
 
 const kanten = computed<Kant[]>(() => [

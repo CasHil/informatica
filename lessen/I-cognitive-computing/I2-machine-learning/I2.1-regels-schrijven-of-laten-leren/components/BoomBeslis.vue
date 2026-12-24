@@ -30,14 +30,13 @@ type Kenmerk = 'zon' | 'warm' | 'wind'
 const VRAGEN: Record<Kenmerk, string> = { zon: 'Schijnt de zon?', warm: 'Is het warm?', wind: 'Waait het?' }
 const NIEUW: Dag = { nr: 0, zon: true, warm: false, wind: true, strand: false }
 
-interface Knoop { dagen: Dag[]; diepte: number; vraag?: Kenmerk; ja?: Knoop; nee?: Knoop; x: number }
+interface Splitsing { vraag: Kenmerk; ja: Knoop; nee: Knoop }
+interface Knoop { dagen: Dag[]; diepte: number; x: number; splitsing?: Splitsing }
 const aantalJa = (d: Dag[]) => d.filter((x) => x.strand).length
 const gini = (d: Dag[]) => { if (!d.length) return 0; const p = aantalJa(d) / d.length; return 1 - p * p - (1 - p) * (1 - p) }
 const gemengd = (d: Dag[]) => aantalJa(d) > 0 && aantalJa(d) < d.length
 
-function bouw(dagen: Dag[], diepte: number): Knoop {
-  const k: Knoop = { dagen, diepte, x: 0 }
-  if (!gemengd(dagen)) return k
+function besteVraag(dagen: Dag[]): Kenmerk | null {
   let beste: Kenmerk | null = null
   let besteScore = Infinity
   for (const v of Object.keys(VRAGEN) as Kenmerk[]) {
@@ -47,11 +46,14 @@ function bouw(dagen: Dag[], diepte: number): Knoop {
     const score = (ja.length * gini(ja) + nee.length * gini(nee)) / dagen.length
     if (score < besteScore - 1e-9) { besteScore = score; beste = v }
   }
-  if (!beste) return k
-  k.vraag = beste
-  k.ja = bouw(dagen.filter((d) => d[beste!]), diepte + 1)
-  k.nee = bouw(dagen.filter((d) => !d[beste!]), diepte + 1)
-  return k
+  return beste
+}
+function bouw(dagen: Dag[], diepte: number): Knoop {
+  const vraag = gemengd(dagen) ? besteVraag(dagen) : null
+  if (!vraag) return { dagen, diepte, x: 0 }
+  const ja = bouw(dagen.filter((d) => d[vraag]), diepte + 1)
+  const nee = bouw(dagen.filter((d) => !d[vraag]), diepte + 1)
+  return { dagen, diepte, x: 0, splitsing: { vraag, ja, nee } }
 }
 const boom = bouw(DAGEN, 0)
 
@@ -60,9 +62,10 @@ const knopen: Knoop[] = []
 let blad = 0
 function plaats(k: Knoop): void {
   knopen.push(k)
-  if (!k.vraag) { k.x = blad++; return }
-  plaats(k.ja!); plaats(k.nee!)
-  k.x = (k.ja!.x + k.nee!.x) / 2
+  if (!k.splitsing) { k.x = blad++; return }
+  const { ja, nee } = k.splitsing
+  plaats(ja); plaats(nee)
+  k.x = (ja.x + nee.x) / 2
 }
 plaats(boom)
 const bladeren = blad
@@ -73,8 +76,11 @@ const HOOGTE = (maxDiepte + 1) * RIJ - 30
 
 // The path of the new day.
 const pad: Knoop[] = []
-for (let k: Knoop = boom; ; k = NIEUW[k.vraag!] ? k.ja! : k.nee!) { pad.push(k); if (!k.vraag) break }
-const ANTWOORD = (k: Knoop) => (aantalJa(k.dagen) > 0 ? 'Naar het strand' : 'Thuisblijven')
+for (let k: Knoop | undefined = boom; k;) {
+  pad.push(k)
+  k = k.splitsing && (NIEUW[k.splitsing.vraag] ? k.splitsing.ja : k.splitsing.nee)
+}
+const antwoord = (d: Dag[]) => (aantalJa(d) > 0 ? 'Naar het strand' : 'Thuisblijven')
 
 const STAPPEN = maxDiepte + pad.length
 const stap = computed(() => Math.min(STAPPEN, Math.max(0, $clicks.value ?? 0)))
@@ -87,22 +93,27 @@ const lijst = (d: Dag[]) => d.map((x) => x.nr).join(', ')
 const telling = (k: Knoop) => `${k.dagen.length} dagen: ${aantalJa(k.dagen)} strand, ${k.dagen.length - aantalJa(k.dagen)} thuis`
 const jaNee = (b: boolean) => (b ? 'ja' : 'nee')
 
+function zegSplitsing({ vraag, ja, nee }: Splitsing, diepte: number) {
+  return diepte === 0
+    ? `De computer probeert elke vraag en kiest degene die de dagen het schoonst splitst: **${VRAGEN[vraag]}** Bij ja zijn het de dagen ${lijst(ja.dagen)} (${aantalJa(ja.dagen)} van ${ja.dagen.length} naar het strand), bij nee de dagen ${lijst(nee.dagen)}${aantalJa(nee.dagen) === 0 ? ': dan ging Sam nooit' : ''}.`
+    : `Dezelfde truc in de groep die nog gemengd is: **${VRAGEN[vraag]}** Bij ja de dagen ${lijst(ja.dagen)}, bij nee de dagen ${lijst(nee.dagen)}. Nu zit in elke groep maar één soort dag, dus de boom is klaar.`
+}
+function zegPad({ dagen, splitsing }: Knoop, n: number) {
+  if (!splitsing) return `Warm is ${jaNee(NIEUW.warm)}, dus de tak nee. Een blad: **${antwoord(dagen)}**. De boom voorspelt dat Sam ${aantalJa(dagen) > 0 ? 'naar het strand gaat' : 'thuisblijft'}, omdat dat bij alle ${dagen.length} dagen in dit blad zo was.`
+  const vraag = VRAGEN[splitsing.vraag]
+  return n === 1
+    ? `Een nieuwe dag: zon ${jaNee(NIEUW.zon)}, warm ${jaNee(NIEUW.warm)}, wind ${jaNee(NIEUW.wind)}. Hij begint bovenaan bij de eerste vraag: **${vraag}**`
+    : `Zon is ${jaNee(NIEUW.zon)}, dus de tak ja. Volgende vraag: **${vraag}** De vraag naar de wind komt nergens voor: die splitste de dagen niet beter.`
+}
+
 const tekst = computed(() => {
   const s = stap.value
   if (s === 0) return `Tien dagen uit het logboek van Sam: het weer, en of hij toen naar het strand ging (${aantalJa(DAGEN)} keer) of thuisbleef (${DAGEN.length - aantalJa(DAGEN)} keer). De computer zoekt een boom van vragen waarmee hij van een nieuwe dag kan raden wat Sam doet.`
   if (s <= maxDiepte) {
-    return knopen.filter((k) => k.vraag && k.diepte === s - 1).map((k) => {
-      const ja = k.ja!, nee = k.nee!
-      return k.diepte === 0
-        ? `De computer probeert elke vraag en kiest degene die de dagen het schoonst splitst: **${VRAGEN[k.vraag!]}** Bij ja zijn het de dagen ${lijst(ja.dagen)} (${aantalJa(ja.dagen)} van ${ja.dagen.length} naar het strand), bij nee de dagen ${lijst(nee.dagen)}${aantalJa(nee.dagen) === 0 ? ': dan ging Sam nooit' : ''}.`
-        : `Dezelfde truc in de groep die nog gemengd is: **${VRAGEN[k.vraag!]}** Bij ja de dagen ${lijst(ja.dagen)}, bij nee de dagen ${lijst(nee.dagen)}. Nu zit in elke groep maar één soort dag, dus de boom is klaar.`
-    }).join(' ')
+    return knopen.flatMap(({ splitsing, diepte }) => (splitsing && diepte === s - 1 ? [zegSplitsing(splitsing, diepte)] : [])).join(' ')
   }
   const n = s - maxDiepte
-  const k = pad[n - 1]
-  if (n === 1) return `Een nieuwe dag: zon ${jaNee(NIEUW.zon)}, warm ${jaNee(NIEUW.warm)}, wind ${jaNee(NIEUW.wind)}. Hij begint bovenaan bij de eerste vraag: **${VRAGEN[k.vraag!]}**`
-  if (k.vraag) return `Zon is ${jaNee(NIEUW.zon)}, dus de tak ja. Volgende vraag: **${VRAGEN[k.vraag]}** De vraag naar de wind komt nergens voor: die splitste de dagen niet beter.`
-  return `Warm is ${jaNee(NIEUW.warm)}, dus de tak nee. Een blad: **${ANTWOORD(k)}**. De boom voorspelt dat Sam ${aantalJa(k.dagen) > 0 ? 'naar het strand gaat' : 'thuisblijft'}, omdat dat bij alle ${k.dagen.length} dagen in dit blad zo was.`
+  return zegPad(pad[n - 1], n)
 })
 const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 </script>
@@ -126,9 +137,9 @@ const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
       <div class="bb-boom" :style="{ height: `${HOOGTE}px` }">
         <svg class="bb-lijnen" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           <template v-for="(k, ki) in knopen" :key="ki">
-            <template v-if="k.vraag && zichtbaar(k.ja!)">
+            <template v-if="k.splitsing && zichtbaar(k.splitsing.ja)">
               <line
-                v-for="(kind, i) in [k.ja!, k.nee!]" :key="i"
+                v-for="(kind, i) in [k.splitsing.ja, k.splitsing.nee]" :key="i"
                 :x1="xPct(k)" :y1="((k.diepte * RIJ + 74) / HOOGTE) * 100"
                 :x2="xPct(kind)" :y2="((kind.diepte * RIJ) / HOOGTE) * 100"
                 :class="{ 'is-pad': opPad(kind) }" vector-effect="non-scaling-stroke"
@@ -139,15 +150,15 @@ const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
         <template v-for="(k, ki) in knopen" :key="ki">
           <div
             v-if="zichtbaar(k)" class="bb-knoop"
-            :class="{ 'is-blad': !k.vraag, 'is-strand': !k.vraag && aantalJa(k.dagen) > 0, 'is-pad': opPad(k) }"
+            :class="{ 'is-blad': !k.splitsing, 'is-strand': !k.splitsing && aantalJa(k.dagen) > 0, 'is-pad': opPad(k) }"
             :style="{ left: `${xPct(k)}%`, top: `${k.diepte * RIJ}px` }"
           >
-            <template v-if="k.vraag"><b>{{ VRAGEN[k.vraag] }}</b><span>{{ telling(k) }}</span></template>
-            <template v-else><b>{{ ANTWOORD(k) }}</b><span>dag {{ lijst(k.dagen) }}</span></template>
+            <template v-if="k.splitsing"><b>{{ VRAGEN[k.splitsing.vraag] }}</b><span>{{ telling(k) }}</span></template>
+            <template v-else><b>{{ antwoord(k.dagen) }}</b><span>dag {{ lijst(k.dagen) }}</span></template>
           </div>
-          <template v-if="k.vraag && zichtbaar(k.ja!)">
-            <span class="bb-tak" :style="{ left: `${(xPct(k) + xPct(k.ja!)) / 2}%`, top: `${k.diepte * RIJ + 82}px` }">ja</span>
-            <span class="bb-tak" :style="{ left: `${(xPct(k) + xPct(k.nee!)) / 2}%`, top: `${k.diepte * RIJ + 82}px` }">nee</span>
+          <template v-if="k.splitsing && zichtbaar(k.splitsing.ja)">
+            <span class="bb-tak" :style="{ left: `${(xPct(k) + xPct(k.splitsing.ja)) / 2}%`, top: `${k.diepte * RIJ + 82}px` }">ja</span>
+            <span class="bb-tak" :style="{ left: `${(xPct(k) + xPct(k.splitsing.nee)) / 2}%`, top: `${k.diepte * RIJ + 82}px` }">nee</span>
           </template>
         </template>
       </div>

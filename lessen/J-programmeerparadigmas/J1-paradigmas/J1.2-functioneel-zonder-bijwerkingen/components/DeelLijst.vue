@@ -43,24 +43,22 @@ const stap = useStap(props, () => props.stappen.length)
 const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 
+function werkBij<T>(doel: Record<string, T>, wijzigingen: Record<string, T | null> = {}) {
+  for (const [k, v] of Object.entries(wijzigingen)) {
+    if (v === null) delete doel[k]
+    else doel[k] = v
+  }
+}
+
 function stand(tot: number) {
   const rijen: Record<string, Waarde[]> = {}
   const tags: Record<string, string> = {}
   const vars: Record<string, Waarde> = {}
   const uit: string[] = []
   for (const s of props.stappen.slice(0, tot)) {
-    for (const [k, v] of Object.entries(s.rijen ?? {})) {
-      if (v === null) delete rijen[k]
-      else rijen[k] = v
-    }
-    for (const [k, v] of Object.entries(s.tags ?? {})) {
-      if (v === null) delete tags[k]
-      else tags[k] = v
-    }
-    for (const [k, v] of Object.entries(s.vars ?? {})) {
-      if (v === null) delete vars[k]
-      else vars[k] = v
-    }
+    werkBij(rijen, s.rijen)
+    werkBij(tags, s.tags)
+    werkBij(vars, s.vars)
     if (s.uit !== undefined) uit.push(s.uit)
   }
   return { rijen, tags, vars, uit }

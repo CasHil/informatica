@@ -44,6 +44,17 @@ const props = withDefaults(defineProps<{
 
 interface Knoop { w: number; links: Knoop | null; rechts: Knoop | null; diepte: number; idx: number }
 
+function voegIn(wortel: Knoop, k: Knoop) {
+  let h = wortel
+  for (;;) {
+    k.diepte += 1
+    const kant = k.w < h.w ? 'links' : 'rechts'
+    const verder = h[kant]
+    if (!verder) { h[kant] = k; return }
+    h = verder
+  }
+}
+
 /** Bouw de boom door de getallen in volgorde in te voegen. Gelijke getallen gaan naar rechts. */
 function bouw(vol: number[]) {
   let wortel: Knoop | null = null
@@ -52,12 +63,7 @@ function bouw(vol: number[]) {
     const k: Knoop = { w, links: null, rechts: null, diepte: 0, idx: 0 }
     alle.push(k)
     if (!wortel) { wortel = k; continue }
-    let h = wortel
-    for (;;) {
-      k.diepte += 1
-      if (w < h.w) { if (!h.links) { h.links = k; break } h = h.links }
-      else { if (!h.rechts) { h.rechts = k; break } h = h.rechts }
-    }
+    voegIn(wortel, k)
   }
   let teller = 0
   const loop = (k: Knoop | null) => {
@@ -102,10 +108,13 @@ function zinVoorPad(doel: number, pad: number[], gevonden: number | null, voeg: 
   return delen.join(' ')
 }
 
+function leeg(tekst: string, zicht: number[]): Beeld {
+  return { zicht, pad: [], nieuw: [], gevonden: null, tekst, stappen: null, totaal: null }
+}
+
 const beelden = computed<Beeld[]>(() => {
   const uit: Beeld[] = []
   const alle = new Set(props.waarden)
-  const leeg = (tekst: string, zicht: number[]): Beeld => ({ zicht, pad: [], nieuw: [], gevonden: null, tekst, stappen: null, totaal: null })
   const zoekScenes = () => {
     for (const d of props.zoek) {
       const r = route(d, alle)

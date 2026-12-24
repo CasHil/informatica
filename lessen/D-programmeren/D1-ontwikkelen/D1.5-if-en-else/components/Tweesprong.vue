@@ -68,48 +68,55 @@ interface Beeld {
 }
 
 const zonderCode = computed(() => !props.code)
-const beelden = computed<Beeld[]>(() => {
-  const uit: Beeld[] = [{
+type Ronde = Pick<Beeld, 'waarde'> & { goed: boolean; som: string; antwoord: string }
+
+function vraagBeelden({ waarde, som }: Ronde): Beeld[] {
+  const basis = { waarde, uitkomst: null, uitvoer: [], nieuw: 0 }
+  const eenheid = props.eenheid ? ` ${props.eenheid}` : ''
+  return [
+    { ...basis, plek: 'start', nu: props.regels.invoer ?? [],
+      zeg: zonderCode.value ? `Een bezoeker van ${waarde}${eenheid}.` : `Ik typ ${waarde}. In het vakje ${props.variabele} zit nu ${waarde}.` },
+    { ...basis, plek: 'vraag', nu: props.regels.vraag ?? [],
+      zeg: zonderCode.value ? `De vraag: ${(props.vraag ?? som).replace(/\?$/, '')}?` : `De vraag: is ${som}?` },
+  ]
+}
+
+function wegBeelden({ waarde, goed, som, antwoord }: Ronde): Beeld[] {
+  const plek = goed ? 'waar' : 'onwaar'
+  const blok = goed ? props.waar : props.onwaar
+  if (blok === undefined) {
+    return props.na === undefined
+      ? [{ plek, waarde, uitkomst: goed, nu: [], uitvoer: [], nieuw: 0, zeg: `${som} is ${antwoord}. Het blok wordt overgeslagen.` }]
+      : []
+  }
+  const uitvoer = blok.split('\n')
+  const zeg = zonderCode.value
+    ? `${antwoord[0].toUpperCase()}${antwoord.slice(1)}. De bezoeker gaat naar ${goed ? 'links' : 'rechts'}.`
+    : `${som} is ${antwoord}. Het ${goed ? 'ingesprongen blok' : 'blok onder else'} draait.`
+  return [{ plek, waarde, uitkomst: goed, nu: props.regels[plek] ?? [], uitvoer, nieuw: uitvoer.length, zeg }]
+}
+
+function naBeelden({ waarde, goed, som, antwoord }: Ronde, eerder: string[]): Beeld[] {
+  if (props.na === undefined) return []
+  const sloegOver = !goed && props.onwaar === undefined
+  return [{ plek: 'na', waarde, uitkomst: goed, nu: props.regels.na ?? [], uitvoer: [...eerder, props.na], nieuw: 1,
+    zeg: sloegOver
+      ? `${som} is ${antwoord}. Python slaat het blok over.`
+      : 'De wegen komen weer samen. Deze regel draait altijd.' }]
+}
+
+const beelden = computed<Beeld[]>(() => [
+  {
     plek: 'weg', waarde: null, uitkomst: null, nu: [], uitvoer: [], nieuw: 0,
     zeg: zonderCode.value ? 'Eerst voorspellen: welke weg neemt de bezoeker?' : 'Eerst voorspellen: welke regels draaien er?',
-  }]
-  const r = props.regels
-  let scherm: string[] = []
-  const e = props.eenheid ? ` ${props.eenheid}` : ''
-  for (const v of props.waarden) {
-    const goed = test(v)
-    scherm = []
-    const som = `${v} ${props.op} ${props.grens}`
-    const antwoord = goed ? props.ja : props.nee
-    uit.push({ plek: 'start', waarde: v, uitkomst: null, nu: r.invoer ?? [], uitvoer: [...scherm], nieuw: 0,
-      zeg: zonderCode.value ? `Een bezoeker van ${v}${e}.` : `Ik typ ${v}. In het vakje ${props.variabele} zit nu ${v}.` })
-    uit.push({ plek: 'vraag', waarde: v, uitkomst: null, nu: r.vraag ?? [], uitvoer: [...scherm], nieuw: 0,
-      zeg: zonderCode.value ? `De vraag: ${(props.vraag ?? som).replace(/\?$/, '')}?` : `De vraag: is ${som}?` })
-    if (goed) {
-      scherm.push(...props.waar.split('\n'))
-      uit.push({ plek: 'waar', waarde: v, uitkomst: true, nu: r.waar ?? [], uitvoer: [...scherm], nieuw: props.waar.split('\n').length,
-        zeg: zonderCode.value ? `${antwoord[0].toUpperCase()}${antwoord.slice(1)}. De bezoeker gaat naar links.` : `${som} is ${antwoord}. Het ingesprongen blok draait.` })
-    }
-    else if (props.onwaar !== undefined) {
-      scherm.push(...props.onwaar.split('\n'))
-      uit.push({ plek: 'onwaar', waarde: v, uitkomst: false, nu: r.onwaar ?? [], uitvoer: [...scherm], nieuw: props.onwaar.split('\n').length,
-        zeg: zonderCode.value ? `${antwoord[0].toUpperCase()}${antwoord.slice(1)}. De bezoeker gaat naar rechts.` : `${som} is ${antwoord}. Het blok onder else draait.` })
-    }
-    else if (props.na === undefined) {
-      uit.push({ plek: 'onwaar', waarde: v, uitkomst: false, nu: [], uitvoer: [...scherm], nieuw: 0,
-        zeg: `${som} is ${antwoord}. Het blok wordt overgeslagen.` })
-    }
-    if (props.na !== undefined) {
-      const sloegOver = !goed && props.onwaar === undefined
-      scherm.push(props.na)
-      uit.push({ plek: 'na', waarde: v, uitkomst: goed, nu: r.na ?? [], uitvoer: [...scherm], nieuw: 1,
-        zeg: sloegOver
-          ? `${som} is ${antwoord}. Python slaat het blok over.`
-          : 'De wegen komen weer samen. Deze regel draait altijd.' })
-    }
-  }
-  return uit
-})
+  },
+  ...props.waarden.flatMap((waarde) => {
+    const goed = test(waarde)
+    const ronde = { waarde, goed, som: `${waarde} ${props.op} ${props.grens}`, antwoord: goed ? props.ja : props.nee }
+    const gelopen = wegBeelden(ronde)
+    return [...vraagBeelden(ronde), ...gelopen, ...naBeelden(ronde, gelopen[0]?.uitvoer ?? [])]
+  }),
+])
 
 const { beeld } = useBeeld(props, beelden)
 

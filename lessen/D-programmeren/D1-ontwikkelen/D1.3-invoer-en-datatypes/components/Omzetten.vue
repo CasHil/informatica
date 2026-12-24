@@ -19,7 +19,8 @@ const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(2, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 
 type Soort = 'str' | 'int' | 'float'
-interface Waarde { soort: Soort; tekst: string; getal?: number }
+type Waarde = { soort: 'str'; tekst: string } | { soort: 'int' | 'float'; tekst: string; getal: number }
+type Uitkomst = { ok: true; w: Waarde } | { ok: false; fout: string }
 const begin = computed<Waarde>(() => {
   const w = props.waarde.trim()
   if (w.startsWith('"')) return { soort: 'str', tekst: w.slice(1, -1) }
@@ -29,45 +30,52 @@ const begin = computed<Waarde>(() => {
 const toon = (w: Waarde) => (w.soort === 'str' ? `"${w.tekst}"` : w.tekst)
 const kommaVorm = (x: number) => (Number.isInteger(x) ? x.toFixed(1) : String(x))
 
-const uitkomst = computed<{ ok: true; w: Waarde } | { ok: false; fout: string }>(() => {
-  const b = begin.value
-  const f = props.functie
-  if (f === 'str') return { ok: true, w: { soort: 'str', tekst: b.tekst } }
-  if (f === 'int') {
-    if (b.soort === 'str') {
-      if (/^\s*[+-]?\d+\s*$/.test(b.tekst)) return { ok: true, w: { soort: 'int', tekst: String(Number(b.tekst)), getal: Number(b.tekst) } }
-      return { ok: false, fout: `ValueError: invalid literal for int() with base 10: '${b.tekst}'` }
-    }
-    const x = Math.trunc(b.getal!)
-    return { ok: true, w: { soort: 'int', tekst: String(x), getal: x } }
+function naarInt(b: Waarde): Uitkomst {
+  if (b.soort === 'str' && !/^\s*[+-]?\d+\s*$/.test(b.tekst)) {
+    return { ok: false, fout: `ValueError: invalid literal for int() with base 10: '${b.tekst}'` }
   }
-  if (b.soort === 'str') {
-    if (/^\s*[+-]?(\d+\.?\d*|\.\d+)\s*$/.test(b.tekst)) { const x = Number(b.tekst); return { ok: true, w: { soort: 'float', tekst: kommaVorm(x), getal: x } } }
+  const x = b.soort === 'str' ? Number(b.tekst) : Math.trunc(b.getal)
+  return { ok: true, w: { soort: 'int', tekst: String(x), getal: x } }
+}
+function naarFloat(b: Waarde): Uitkomst {
+  if (b.soort === 'str' && !/^\s*[+-]?(\d+\.?\d*|\.\d+)\s*$/.test(b.tekst)) {
     return { ok: false, fout: `ValueError: could not convert string to float: '${b.tekst}'` }
   }
-  return { ok: true, w: { soort: 'float', tekst: kommaVorm(b.getal!), getal: b.getal } }
+  const x = b.soort === 'str' ? Number(b.tekst) : b.getal
+  return { ok: true, w: { soort: 'float', tekst: kommaVorm(x), getal: x } }
+}
+const uitkomst = computed<Uitkomst>(() => {
+  if (props.functie === 'str') return { ok: true, w: { soort: 'str', tekst: begin.value.tekst } }
+  return props.functie === 'int' ? naarInt(begin.value) : naarFloat(begin.value)
 })
 const aanroep = computed(() => `${props.functie}(${props.waarde})`)
 const NAAM: Record<Soort, string> = { str: 'tekst (str)', int: 'geheel getal (int)', float: 'kommagetal (float)' }
 
+const soortNaam = computed(() => ({ str: 'tekst', int: 'geheel getal' })[props.functie] ?? 'kommagetal')
+const verbogen = computed(() => (props.functie === 'int' ? 'hele getal' : 'kommagetal'))
+
+function zegBegin(b: Waarde) {
+  return b.soort === 'str'
+    ? `De waarde ${toon(b)} staat tussen aanhalingstekens, dus Python ziet het als **tekst**, ook als er cijfers in staan. Met tekst kun je niet rekenen.`
+    : `De waarde ${toon(b)} is een **${b.soort === 'int' ? 'geheel getal' : 'kommagetal'}**: Python ziet het als een getal.`
+}
+function zegFout(b: Waarde) {
+  if (b.tekst === '') return 'Het lukt niet: een lege tekst bevat geen getal. Python stopt het programma met een **ValueError**.'
+  const komma = props.functie === 'int' && /^\s*[+-]?\d*\.\d+\s*$/.test(b.tekst)
+  return `Het lukt niet: "${b.tekst}" ${komma ? 'heeft cijfers achter de punt, en int() accepteert alleen hele getallen in tekst. Gebruik float() als het een kommagetal is' : 'is geen getal'}. Python stopt het programma met een **ValueError**.`
+}
+function zegGelukt(b: Waarde, w: Waarde) {
+  if (props.functie === 'str') return `Het resultaat is de tekst ${toon(w)}. Bij \`str()\` gaat het altijd goed: elke waarde kun je als tekst opschrijven.`
+  if (props.functie === 'int' && b.soort === 'float') return `Het resultaat is het hele getal ${w.tekst}. Let op: \`int()\` rondt niet af, maar laat het stuk achter de punt gewoon weg.`
+  if (b.soort === 'str') return `Het lukt: de tekst ${toon(b)} wordt het ${verbogen.value} ${w.tekst}. Nu kun je ermee rekenen.`
+  return `Het resultaat is het ${verbogen.value} ${w.tekst}.`
+}
 const tekst = computed(() => {
   const b = begin.value
   const u = uitkomst.value
-  if (stap.value === 0) {
-    return b.soort === 'str'
-      ? `De waarde ${toon(b)} staat tussen aanhalingstekens, dus Python ziet het als **tekst**, ook als er cijfers in staan. Met tekst kun je niet rekenen.`
-      : `De waarde ${toon(b)} is een **${b.soort === 'int' ? 'geheel getal' : 'kommagetal'}**: Python ziet het als een getal.`
-  }
-  if (stap.value === 1) return `\`${aanroep.value}\` vraagt Python om de waarde om te zetten naar het type ${props.functie === 'str' ? 'tekst' : props.functie === 'int' ? 'geheel getal' : 'kommagetal'}. Python kijkt of dat kan.`
-  if (!u.ok) {
-    return b.tekst === ''
-      ? `Het lukt niet: een lege tekst bevat geen getal. Python stopt het programma met een **ValueError**.`
-      : `Het lukt niet: "${b.tekst}" ${props.functie === 'int' && /^\s*[+-]?\d*\.\d+\s*$/.test(b.tekst) ? 'heeft cijfers achter de punt, en int() accepteert alleen hele getallen in tekst. Gebruik float() als het een kommagetal is' : 'is geen getal'}. Python stopt het programma met een **ValueError**.`
-  }
-  if (props.functie === 'str') return `Het resultaat is de tekst ${toon(u.w)}. Bij \`str()\` gaat het altijd goed: elke waarde kun je als tekst opschrijven.`
-  if (props.functie === 'int' && b.soort === 'float') return `Het resultaat is het hele getal ${u.w.tekst}. Let op: \`int()\` rondt niet af, maar laat het stuk achter de punt gewoon weg.`
-  if (b.soort === 'str') return `Het lukt: de tekst ${toon(b)} wordt het ${props.functie === 'int' ? 'hele getal' : 'kommagetal'} ${u.w.tekst}. Nu kun je ermee rekenen.`
-  return `Het resultaat is het ${props.functie === 'int' ? 'hele getal' : 'kommagetal'} ${u.w.tekst}.`
+  if (stap.value === 0) return zegBegin(b)
+  if (stap.value === 1) return `\`${aanroep.value}\` vraagt Python om de waarde om te zetten naar het type ${soortNaam.value}. Python kijkt of dat kan.`
+  return u.ok ? zegGelukt(b, u.w) : zegFout(b)
 })
 const delen = computed(() => tekst.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter(Boolean).map((t) => (
   t.startsWith('`') ? { k: 'c', t: t.slice(1, -1) } : t.startsWith('**') ? { k: 'b', t: t.slice(2, -2) } : { k: 't', t })))

@@ -1,1 +1,6 @@
 .slidev-layout .kt-taak { font-size: 28px; }
+@container dia (max-width: 700px) {
+  .slidev-layout .kt { column-gap: 20px; row-gap: 16px; margin-top: 24px; }
+  .slidev-layout .kt-kop { font-size: 24px; }
+  .slidev-layout .kt-cel b { font-size: 30px; }
+}

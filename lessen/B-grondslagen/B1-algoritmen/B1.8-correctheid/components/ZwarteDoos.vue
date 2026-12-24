@@ -19,7 +19,7 @@ const melding = ref('')
 
 /** Het verstopte programma. */
 function doos(lijst: number[]): number[] {
-  const uitkomst = new Array(lijst.length).fill(0)
+  const uitkomst = Array.from({ length: lijst.length }, () => 0)
   for (const getal of lijst) {
     let plek = 0
     for (const ander of lijst) if (ander < getal) plek++

@@ -34,17 +34,10 @@ function past(patroon: string[], feit: string[], antwoord: Antwoord): Antwoord |
   if (patroon.length !== feit.length) return null
   const nieuw: Antwoord = { ...antwoord }
   for (let i = 0; i < patroon.length; i++) {
-    if (isVariabele(patroon[i])) {
-      if (patroon[i] in nieuw) {
-        if (nieuw[patroon[i]] !== feit[i]) return null
-      }
-      else {
-        nieuw[patroon[i]] = feit[i]
-      }
-    }
-    else if (patroon[i] !== feit[i]) {
-      return null
-    }
+    const vrij = isVariabele(patroon[i])
+    const verwacht = vrij ? nieuw[patroon[i]] ?? feit[i] : patroon[i]
+    if (verwacht !== feit[i]) return null
+    if (vrij) nieuw[patroon[i]] = feit[i]
   }
   return nieuw
 }

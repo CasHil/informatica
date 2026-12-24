@@ -93,32 +93,35 @@ function ev(type: string, a: number[]): number {
   return 0
 }
 
+/** Rekent elke poort een keer uit en geeft terug of er iets veranderde. */
+function werkPoortenBij(w: Record<string, number>) {
+  let veranderd = false
+  for (const p of props.poorten) {
+    const nieuw = ev(p.type, p.in.map(n => w[n] ?? 0))
+    if (nieuw !== w[p.id]) { w[p.id] = nieuw; veranderd = true }
+  }
+  return veranderd
+}
+
 /** Speel de reeks af; een flipflop onthoudt de uitkomst van de vorige rij. */
 const waarden = computed<Record<string, number>>(() => {
-  if (props.gebeurtenissen) return speelTikken()
+  if (props.gebeurtenissen) return speelTikken(props.gebeurtenissen.slice(0, stap.value + 1))
   const rijen = (props.reeks ?? []).slice(0, stap.value + 1)
   rijen.push(...ingrepen.value)
   const w: Record<string, number> = {}
   for (const p of props.poorten) w[p.id] = 0
   for (const rij of rijen) {
     props.ingangen.forEach((n, i) => { w[n] = rij[i] })
-    for (let ronde = 0; ronde < 12; ronde++) {
-      let veranderd = false
-      for (const p of props.poorten) {
-        const nieuw = ev(p.type, p.in.map(n => w[n] ?? 0))
-        if (nieuw !== w[p.id]) { w[p.id] = nieuw; veranderd = true }
-      }
-      if (!veranderd) break
-    }
+    for (let ronde = 0; ronde < 12 && werkPoortenBij(w); ronde++);
   }
   return w
 })
 
 const bronNummer = (naam: string) => [...props.ingangen, ...props.poorten.map(p => p.id)].indexOf(naam)
-function speelTikken(): Record<string, number> {
+function speelTikken(gebeurtenissen: (number[] | 0)[]): Record<string, number> {
   let w: Record<string, number> = {}
   for (const p of props.poorten) w[p.id] = props.begin?.[p.id] ?? 0
-  for (const e of props.gebeurtenissen!.slice(0, stap.value + 1)) {
+  for (const e of gebeurtenissen) {
     if (Array.isArray(e)) props.ingangen.forEach((n, i) => { w[n] = e[i] })
     else {
       const nieuw: Record<string, number> = { ...w }

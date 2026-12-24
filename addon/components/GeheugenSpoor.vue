@@ -81,14 +81,13 @@ const toestand = computed(() => {
 
 /** Alle namen die het hoofdprogramma ooit krijgt: de vakjes verspringen niet. */
 const hoofdNamen = computed(() => {
-  const uit: string[] = []
   let diep = 0
-  for (const s of props.stappen) {
+  const namen = props.stappen.flatMap((s) => {
     if (s.terug) diep--
     if (s.roep) diep++
-    if (diep === 0) for (const n of Object.keys(s.vars ?? {})) if (!uit.includes(n)) uit.push(n)
-  }
-  return uit
+    return diep === 0 ? Object.keys(s.vars ?? {}) : []
+  })
+  return [...new Set(namen)]
 })
 const alleKent = computed(() => props.stappen.filter(s => s.kent).map(s => s.kent as string))
 const bladwijzers = computed(() => toestand.value.kaders.map(k => k.bladwijzer))

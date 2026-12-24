@@ -41,9 +41,7 @@ const optimum = computed(() => {
 })
 
 function wissel(i: number) {
-  const nieuw = [...erin.value]
-  nieuw[i] = !nieuw[i]
-  erin.value = nieuw
+  erin.value = erin.value.with(i, !erin.value[i])
   toonBeste.value = false
   geprobeerd.value++
   if (gewicht.value <= props.maximum && waarde.value > beste.value) beste.value = waarde.value
