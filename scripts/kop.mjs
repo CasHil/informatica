@@ -1,5 +1,6 @@
 // Casper's portfolio, in Dutch (cashil.dev reads ?lang=nl).
 export const PORTFOLIO = 'https://cashil.dev/?lang=nl'
+export const PRIVACY = 'https://cashil.dev/privacy?lang=nl'
 
 export const MENU_DICHT = 'Menu'
 export const MENU_OPEN = 'Sluiten'
