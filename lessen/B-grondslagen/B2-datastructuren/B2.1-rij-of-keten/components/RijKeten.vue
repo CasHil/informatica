@@ -195,6 +195,11 @@ function eind(sx: number, sy: number, t: Knoop) {
   return { x2: t.x + NW.value / 2, y2: t.y + NH }
 }
 
+function pijlVanKop(k: Knoop) {
+  if (k.x <= 70) return { x1: smal.value ? 32 : 38, y1: 30, x2: k.x + NW.value / 2, y2: k.y }
+  return { x1: smal.value ? 56 : 68, y1: 15, x2: k.x, y2: k.y + NH / 2 }
+}
+
 /** De pijlen: van de wijzer van elke knoop naar de volgende knoop, en van de kop naar de eerste. */
 const pijlen = computed(() => {
   const uit: { sleutel: string; x1: number; y1: number; x2: number; y2: number }[] = []
@@ -206,10 +211,7 @@ const pijlen = computed(() => {
     uit.push({ sleutel: `${n.id}-${n.naar}`, x1: sx, y1: sy, ...eind(sx, sy, t) })
   }
   const k = knoop(beeld.value.kop)
-  if (k) {
-    if (k.x <= 70) uit.push({ sleutel: `kop-${k.id}`, x1: smal.value ? 32 : 38, y1: 30, x2: k.x + NW.value / 2, y2: k.y })
-    else uit.push({ sleutel: `kop-${k.id}`, x1: smal.value ? 56 : 68, y1: 15, x2: k.x, y2: k.y + NH / 2 })
-  }
+  if (k) uit.push({ sleutel: `kop-${k.id}`, ...pijlVanKop(k) })
   return uit
 })
 </script>

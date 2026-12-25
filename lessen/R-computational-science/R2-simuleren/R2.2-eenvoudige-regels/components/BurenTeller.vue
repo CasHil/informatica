@@ -65,18 +65,20 @@ const vakjes = computed(() => {
   return uit
 })
 
+function reden(leeft: boolean, n: number) {
+  if (!leeft) return n === 3 ? 'precies 3 buren: wordt levend' : 'geen 3 buren: blijft dood'
+  if (n < 2) return 'te weinig buren: dood'
+  return n > 3 ? 'te veel buren: dood' : '2 of 3 is goed: blijft leven'
+}
+
 const tekst = computed(() => {
   if (klaar.value) return 'Alle cellen tegelijk: dit is de nieuwe generatie.'
   if (!kijk.value) return 'Dit is generatie 0. Bij een paar cellen zie je wat er gebeurt.'
   const [r, k] = kijk.value
   const n = buren(r, k)
   const leeft = levend.value.has(r * props.kolommen + k)
-  const uitkomst = wordt(r, k)
   const soort = leeft ? 'Levend' : 'Dood'
-  let reden: string
-  if (leeft) reden = n < 2 ? 'te weinig buren: dood' : n > 3 ? 'te veel buren: dood' : `2 of 3 is goed: blijft leven`
-  else reden = n === 3 ? 'precies 3 buren: wordt levend' : `geen 3 buren: blijft dood`
-  return `${soort}, ${n} levende ${n === 1 ? 'buur' : 'buren'}: ${reden}.`
+  return `${soort}, ${n} levende ${n === 1 ? 'buur' : 'buren'}: ${reden(leeft, n)}.`
 })
 </script>
 

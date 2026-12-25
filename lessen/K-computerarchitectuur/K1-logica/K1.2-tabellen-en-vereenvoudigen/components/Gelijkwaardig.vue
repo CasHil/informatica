@@ -58,20 +58,17 @@ const gelijk = computed(() => rijen.value.every((r) => r.u.every((x) => x === r.
 const allesEen = computed(() => rijen.value.every((r) => r.u.every((x) => x === 1)))
 const allesNul = computed(() => rijen.value.every((r) => r.u.every((x) => x === 0)))
 
-const tekst = computed(() => {
-  const s = stap.value
-  if (s === 0) {
-    if (vb.value.formules.length === 2) return 'Links staan alle standen van A en B. Rechts staan twee formules. Voor elke stand reken je beide formules uit. Zijn de twee kolommen op elke rij gelijk?'
-    return `Links staan alle standen van ${vb.value.invoer.join(' en ')}. Rechts staat één formule. Voor elke stand reken je hem uit en kijk je wat er in de kolom komt.`
-  }
-  if (!eind.value) {
-    const r = rijen.value[s - 1]
-    const stand = vb.value.invoer.map((n, i) => `${n} = ${r.v[i]}`).join(' en ')
-    if (r.u.length === 2) {
-      return `Bij ${stand} geeft de eerste formule ${r.u[0]} en de tweede ${r.u[1]}. ${r.u[0] === r.u[1] ? 'Gelijk.' : 'Niet gelijk.'}`
-    }
-    return `Bij ${stand} geeft de formule ${r.u[0]}.`
-  }
+const uitlegBijStap = (n: number) => {
+  const { invoer, formules } = vb.value
+  if (n === 0 && formules.length === 2) return 'Links staan alle standen van A en B. Rechts staan twee formules. Voor elke stand reken je beide formules uit. Zijn de twee kolommen op elke rij gelijk?'
+  if (n === 0) return `Links staan alle standen van ${invoer.join(' en ')}. Rechts staat één formule. Voor elke stand reken je hem uit en kijk je wat er in de kolom komt.`
+  const { v, u } = rijen.value[n - 1]
+  const stand = invoer.map((naam, i) => `${naam} = ${v[i]}`).join(' en ')
+  if (u.length === 1) return `Bij ${stand} geeft de formule ${u[0]}.`
+  return `Bij ${stand} geeft de eerste formule ${u[0]} en de tweede ${u[1]}. ${u[0] === u[1] ? 'Gelijk.' : 'Niet gelijk.'}`
+}
+
+const besluit = () => {
   if (vb.value.formules.length === 2) {
     return gelijk.value
       ? 'Op elke rij zijn de twee uitkomsten gelijk. De formules zien er verschillend uit, maar doen hetzelfde: ze zijn gelijk. Dit is de wet van De Morgan.'
@@ -80,7 +77,9 @@ const tekst = computed(() => {
   if (allesEen.value) return 'Op elke rij is de uitkomst 1, wat A ook is. Zo\'n formule heet een tautologie: hij is altijd waar.'
   if (allesNul.value) return 'Op elke rij is de uitkomst 0, wat A ook is. Zo\'n formule heet een contradictie: hij is nooit waar.'
   return ''
-})
+}
+
+const tekst = computed(() => (eind.value ? besluit() : uitlegBijStap(stap.value)))
 </script>
 
 <template>

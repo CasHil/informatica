@@ -43,17 +43,20 @@ const huidig = computed(() => (stap.value >= 1 && stap.value <= 8 ? stap.value -
 const bin2 = (n: number) => n.toString(2)
 const ord = (k: number) => (k === 0 ? 'rechtse kolom' : `${k + 1}e kolom van rechts`)
 
+const ONDER_DE_STREEP = [
+  'Onder de streep komt een 0.',
+  'Onder de streep komt een 1.',
+  'Twee is 10 in binair: onder de streep komt een 0 en de 1 gaat als overdracht naar links.',
+  'Drie is 11 in binair: onder de streep komt een 1 en een 1 gaat als overdracht naar links.',
+]
+
 const tekst = computed(() => {
   const s = stap.value
   if (s === 0) return `Je telt ${A.value} en ${B.value} op, als bytes van acht bits. Je begint rechts, net als bij optellen met pen en papier: kolom voor kolom, en een overdracht gaat naar de kolom links ervan.`
   if (s <= 8) {
     const k = kolommen.value[s - 1]
     const som = `${k.x} + ${k.y}${k.in ? ' + 1 (overdracht)' : ''} = ${k.som}`
-    const wat = k.som === 0 ? 'Onder de streep komt een 0.'
-      : k.som === 1 ? 'Onder de streep komt een 1.'
-      : k.som === 2 ? `Twee is 10 in binair: onder de streep komt een 0 en de 1 gaat als overdracht naar links.`
-      : `Drie is 11 in binair: onder de streep komt een 1 en een 1 gaat als overdracht naar links.`
-    return `${ord(s - 1)[0].toUpperCase() + ord(s - 1).slice(1)}: ${som}. ${wat}`
+    return `${ord(s - 1)[0].toUpperCase() + ord(s - 1).slice(1)}: ${som}. ${ONDER_DE_STREEP[k.som]}`
   }
   if (overloop.value) {
     return `De laatste kolom geeft nog een overdracht, maar een byte heeft maar acht plekken. Die 1 valt weg (overloop). Het antwoord is ${bin2(antwoord.value).padStart(8, '0')}, dus ${antwoord.value} in plaats van ${totaal.value}.`

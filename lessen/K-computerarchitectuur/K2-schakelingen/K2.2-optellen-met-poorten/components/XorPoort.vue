@@ -32,20 +32,20 @@ const w = computed(() => {
 })
 const kleur = (v: number | undefined) => (v === undefined ? 'draad' : v ? 'draad aan' : 'draad nul')
 
+function uitlegBij(a: number, b: number) {
+  const stand = `A = ${a} en B = ${b}.`
+  if (a && b) return `${stand} De OR geeft 1, maar de AND geeft ook 1 en de NOT draait dat om naar 0. De laatste AND krijgt 1 en 0, dus de uitkomst is 0. Hier verschilt XOR van OR.`
+  if (!a && !b) return `${stand} De OR geeft 0, de AND geeft 0 en de NOT maakt daar 1 van. De laatste AND krijgt 0 en 1, dus de uitkomst is 0.`
+  return `${stand} De OR geeft 1, de AND geeft 0 en de NOT maakt daar 1 van. De laatste AND krijgt twee keer 1, dus de uitkomst is 1.`
+}
+
 const tekst = computed(() => {
   const s = stap.value
   if (s === 0) return 'OR en XOR lijken op elkaar. Beide geven 1 als er een 1 binnenkomt, en bij 0 en 0 geven ze allebei 0. Kijk goed naar de vier rijen van beide tabellen.'
   if (s === 1) return 'Het verschil zit in de laatste rij. Bij 1 en 1 geeft OR een 1, maar XOR een 0. XOR betekent "het een of het ander, maar niet allebei": 1 als de ingangen verschillen.'
   if (s === 2) return 'XOR is te bouwen met poorten die je al kent. De OR vindt "minstens één 1". De AND met NOT erachter (een NAND) is alleen 0 bij 1 en 1. De laatste AND laat alleen een 1 door als beide kloppen.'
   if (s <= 6 && w.value) {
-    const v = w.value
-    const stand = `A = ${v.a} en B = ${v.b}`
-    const s2 = v.a === 1 && v.b === 1
-      ? `De OR geeft 1, maar de AND geeft ook 1 en de NOT draait dat om naar 0. De laatste AND krijgt 1 en 0, dus de uitkomst is 0. Hier verschilt XOR van OR.`
-      : v.a === 0 && v.b === 0
-        ? `De OR geeft 0, de AND geeft 0 en de NOT maakt daar 1 van. De laatste AND krijgt 0 en 1, dus de uitkomst is 0.`
-        : `De OR geeft 1, de AND geeft 0 en de NOT maakt daar 1 van. De laatste AND krijgt twee keer 1, dus de uitkomst is 1.`
-    return `${stand}. ${s2}`
+    return uitlegBij(w.value.a, w.value.b)
   }
   return 'De schakeling geeft precies de kolom van XOR: 0, 1, 1, 0. Met alleen AND, OR en NOT heb je dus XOR gebouwd.'
 })

@@ -12,20 +12,13 @@ const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 
 const stap = useStap(props)
 
-const N = 12
 /** Wie bezit welk vakje (0-based) bij welke stap. */
-const eigenaar = computed<(string | null)[]>(() => {
-  const v: (string | null)[] = Array(N).fill(null)
-  if (stap.value >= 1) {
-    for (let i = 0; i < 3; i++) v[i] = 'Muziek'
-    for (let i = 3; i < 6; i++) v[i] = 'Chat'
-  }
-  if (stap.value >= 2) {
-    if (stap.value < 4) for (let i = 6; i < 9; i++) v[i] = 'Spel'
-    for (let i = 9; i < 12; i++) v[i] = 'Tekst'
-  }
-  return v
-})
+const eigenaar = computed<(string | null)[]>(() => [
+  stap.value >= 1 ? 'Muziek' : null,
+  stap.value >= 1 ? 'Chat' : null,
+  stap.value >= 2 && stap.value < 4 ? 'Spel' : null,
+  stap.value >= 2 ? 'Tekst' : null,
+].flatMap(e => [e, e, e]))
 const kleur = (e: string | null) => (e === 'Muziek' ? 'is-a' : e === 'Chat' ? 'is-b' : e === 'Spel' ? 'is-c' : e === 'Tekst' ? 'is-d' : 'is-vrij')
 const tekst = computed(() => [
   'Het geheugen is een rij vakjes. Nog niemand heeft er een.',

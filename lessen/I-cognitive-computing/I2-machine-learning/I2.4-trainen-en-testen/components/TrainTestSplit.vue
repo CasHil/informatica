@@ -44,11 +44,16 @@ function stelOp(punten: Punt[], n: number): Stelsel {
   return { A, b }
 }
 
+function grootsteRij(A: number[][], c: number) {
+  let m = c
+  for (let r = c + 1; r < A.length; r++) if (Math.abs(A[r][c]) > Math.abs(A[m][c])) m = r
+  return m
+}
+
 function veeg({ A, b }: Stelsel) {
   const n = b.length
   for (let c = 0; c < n; c++) {
-    let m = c
-    for (let r = c + 1; r < n; r++) if (Math.abs(A[r][c]) > Math.abs(A[m][c])) m = r
+    const m = grootsteRij(A, c)
     ;[A[c], A[m]] = [A[m], A[c]]; [b[c], b[m]] = [b[m], b[c]]
     for (let r = c + 1; r < n; r++) {
       const q = A[r][c] / A[c][c]

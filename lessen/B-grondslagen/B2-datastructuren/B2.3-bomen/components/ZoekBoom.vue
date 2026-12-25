@@ -92,17 +92,17 @@ function route(doel: number, zichtbaar: Set<number>) {
   }
   return { pad, gevonden }
 }
-function zinVoorPad(doel: number, pad: number[], gevonden: number | null, voeg: boolean) {
-  const langs = pad.filter(w => w !== doel || !gevonden)
+function vergelijkingen(doel: number, langs: number[]) {
   const rechts = langs.map(w => doel > w)
-  let delen: string[]
   if (langs.length >= 4 && rechts.every(r => r === rechts[0])) {
     const lijst = `${langs.slice(0, -1).join(', ')} en ${langs[langs.length - 1]}`
-    delen = [`${doel} ${rechts[0] ? '>' : '<'} ${lijst}: steeds ${rechts[0] ? 'rechts' : 'links'}.`]
+    return [`${doel} ${rechts[0] ? '>' : '<'} ${lijst}: steeds ${rechts[0] ? 'rechts' : 'links'}.`]
   }
-  else {
-    delen = langs.map(w => `${doel} ${doel < w ? '<' : '>'} ${w}: ${doel < w ? 'links' : 'rechts'}.`)
-  }
+  return langs.map(w => `${doel} ${doel < w ? '<' : '>'} ${w}: ${doel < w ? 'links' : 'rechts'}.`)
+}
+function zinVoorPad(doel: number, pad: number[], gevonden: number | null, voeg: boolean) {
+  const langs = pad.filter(w => w !== doel || !gevonden)
+  const delen = vergelijkingen(doel, langs)
   if (gevonden !== null) delen.push(`${doel} = ${doel}: gevonden.`)
   else delen.push(voeg ? 'Daar is nog niets: hier komt een nieuwe knoop.' : 'Daar is niets meer: niet gevonden.')
   return delen.join(' ')

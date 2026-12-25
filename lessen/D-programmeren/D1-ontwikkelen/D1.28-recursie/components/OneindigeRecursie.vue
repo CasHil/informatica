@@ -23,9 +23,8 @@ const code = computed(() => metBasis.value
   : ['def aftellen(n):', '    print(n)', '    aftellen(n - 1)', '', 'aftellen(3)'])
 // Which line is busy at this step (1-based).
 const regelNu = computed(() => {
-  const s = stap.value
-  if (metBasis.value) return s === 0 ? 7 : s <= 3 ? 5 : s === 4 ? 2 : s === 5 ? 3 : 5
-  return s === 0 ? 5 : s <= 6 ? 3 : 3
+  if (metBasis.value) return [7, 5, 5, 5, 2, 3][stap.value] ?? 5
+  return stap.value === 0 ? 5 : 3
 })
 
 // Frames on the stack (first call at the bottom) and the output so far.

@@ -44,10 +44,31 @@ interface Beeld {
   gedachte: string
 }
 
-function plekVanKleinste(waarden: number[], vanaf: number) {
-  let kleinste = vanaf
-  for (let i = vanaf + 1; i < waarden.length; i++) if (waarden[i] < waarden[kleinste]) kleinste = i
-  return kleinste
+type Waarde = (plek: number) => number
+type Zet = (b: Partial<Beeld> & { gedachte: string; grens: number }) => void
+
+function zoekPerKaart(r: number, n: number, v: Waarde, zet: Zet) {
+  let k = r
+  zet({ grens: r, ronde: r + 1, kleinste: r,
+    gedachte: `Ronde ${r + 1}. De kleinste tot nu toe: de eerste kaart van het ongesorteerde deel, ${v(r)}.` })
+  for (let i = r + 1; i < n; i++) {
+    const kleiner = v(i) < v(k)
+    const was = v(k)
+    k = kleiner ? i : k
+    zet({ grens: r, ronde: r + 1, kijk: i, kleinste: k,
+      gedachte: kleiner
+        ? `Plek ${i}: ${v(i)}. Kleiner dan ${was}? Ja. Nu is ${v(i)} de kleinste tot nu toe.`
+        : `Plek ${i}: ${v(i)}. Kleiner dan ${was}? Nee.` })
+  }
+  return k
+}
+
+function zoekInEenKeer(r: number, n: number, v: Waarde, zet: Zet) {
+  let k = r
+  for (let i = r + 1; i < n; i++) if (v(i) < v(k)) k = i
+  zet({ grens: r, ronde: r + 1, kleinste: k,
+    gedachte: `Ronde ${r + 1}. De kleinste van plek ${r} tot het eind is ${v(k)}, op plek ${k}.` })
+  return k
 }
 
 const beelden = computed<Beeld[]>(() => {
@@ -56,41 +77,22 @@ const beelden = computed<Beeld[]>(() => {
   const volgorde = w.map((_, i) => i)
   const v = (plek: number) => w[volgorde[plek]]
   const uit: Beeld[] = []
-  const zet = (b: Partial<Beeld> & { gedachte: string; grens: number }) =>
+  const zet: Zet = b =>
     uit.push({ volgorde: [...volgorde], kijk: null, kleinste: null, wissel: null, ronde: null, ...b })
 
   zet({ grens: 0, gedachte: `${n} kaarten door elkaar. Links komt het gesorteerde deel.` })
   for (let r = 0; r < n - 1; r++) {
-    let k = r
-    if (r < props.detail) {
-      zet({ grens: r, ronde: r + 1, kleinste: r,
-        gedachte: `Ronde ${r + 1}. De kleinste tot nu toe: de eerste kaart van het ongesorteerde deel, ${v(r)}.` })
-      for (let i = r + 1; i < n; i++) {
-        const kleiner = v(i) < v(k)
-        const was = v(k)
-        k = kleiner ? i : k
-        zet({ grens: r, ronde: r + 1, kijk: i, kleinste: k,
-          gedachte: kleiner
-            ? `Plek ${i}: ${v(i)}. Kleiner dan ${was}? Ja. Nu is ${v(i)} de kleinste tot nu toe.`
-            : `Plek ${i}: ${v(i)}. Kleiner dan ${was}? Nee.` })
-      }
-    }
-    else {
-      k = plekVanKleinste(volgorde.map(kaart => w[kaart]), r)
-      zet({ grens: r, ronde: r + 1, kleinste: k,
-        gedachte: `Ronde ${r + 1}. De kleinste van plek ${r} tot het eind is ${v(k)}, op plek ${k}.` })
-    }
-    if (k !== r) {
-      const klein = v(k)
-      const groot = v(r);
-      [volgorde[r], volgorde[k]] = [volgorde[k], volgorde[r]]
-      zet({ grens: r + 1, ronde: r + 1, wissel: [r, k],
-        gedachte: `Wissel plek ${r} en plek ${k}: ${klein} gaat naar voren, ${groot} naar plek ${k}. Plek ${r} is klaar.` })
-    }
-    else {
+    const k = r < props.detail ? zoekPerKaart(r, n, v, zet) : zoekInEenKeer(r, n, v, zet)
+    if (k === r) {
       zet({ grens: r + 1, ronde: r + 1,
         gedachte: `${v(r)} ligt al op plek ${r}. Geen wissel nodig. Plek ${r} is klaar.` })
+      continue
     }
+    const klein = v(k)
+    const groot = v(r);
+    [volgorde[r], volgorde[k]] = [volgorde[k], volgorde[r]]
+    zet({ grens: r + 1, ronde: r + 1, wissel: [r, k],
+      gedachte: `Wissel plek ${r} en plek ${k}: ${klein} gaat naar voren, ${groot} naar plek ${k}. Plek ${r} is klaar.` })
   }
   zet({ grens: n, gedachte: `Nog één kaart over: dat is vanzelf de grootste. Klaar na ${n - 1} rondes.` })
   return uit

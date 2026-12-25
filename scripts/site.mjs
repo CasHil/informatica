@@ -101,6 +101,7 @@ function domeinUitKop(kop, groep) {
 }
 
 function voegRegelToe(domein, regel) {
+  if (!domein) return
   const cellen = regel.split('|').slice(1, -1).map((c) => c.trim())
   if (cellen.length >= 3 && perCode.has(cellen[0])) {
     domein.rijen.push({ code: cellen[0], titel: cellen[1].replace(/^\[(.*)\]\(.*\)$/, '$1'), niveau: cellen.at(-1) })
@@ -114,7 +115,7 @@ function leesDomeinen(tekst) {
   for (const regel of tekst.split('\n')) {
     const [, diepte, kop] = regel.match(/^(#{2,4}) (.*)$/) ?? []
     if (!diepte) {
-      if (domein) voegRegelToe(domein, regel)
+      voegRegelToe(domein, regel)
       continue
     }
     const nieuweGroep = groepNa(diepte, kop, groep)
@@ -414,6 +415,16 @@ const werkbladPdf = (code) => `/les/${code}/werkblad-${code}.pdf`
 
 const GEEN_DOWNLOAD = new Set(['verkennen.json', 'style.css'])
 
+function nakijkMelding(n) {
+  if (!n || config.nakijken !== 'markeer') return ''
+  return `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>`
+}
+
+function bestandenLijst(code, bestanden) {
+  if (!bestanden.length) return ''
+  return `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${bestanden.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>`
+}
+
 function lesPaginas(les) {
   const { code, map } = les
   const i = info.get(code)
@@ -440,11 +451,8 @@ function lesPaginas(les) {
   const opmaak = { lesplan: lesplanHtml, werkblad: werkbladHtml }
   const delenHtml = delen.map(([sleutel, , bestand]) => {
     const tekst = readFileSync(join(map, bestand), 'utf8').replace(intro, '')
-    const n = telNakijken(tekst, code)
-    const melding = n && config.nakijken === 'markeer'
-      ? `<p class="melding">Op deze pagina ${n === 1 ? 'staat één bewering' : `staan ${n} beweringen`} die nog niet met een bron ${n === 1 ? 'is' : 'zijn'} gecontroleerd. Ze zijn <span class="nakijken">gemarkeerd</span>.</p>` : ''
-    const bestanden = sleutel === 'lesplan' && extra.length
-      ? `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${extra.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>` : ''
+    const melding = nakijkMelding(telNakijken(tekst, code))
+    const bestanden = sleutel === 'lesplan' ? bestandenLijst(code, extra) : ''
     const rtti = sleutel === 'antwoorden' && /\((R|T1|T2|I)\)/.test(tekst)
       ? '<p class="melding">Achter elke opdracht staat het niveau (RTTI): <b>R</b> reproductie, <b>T1</b> toepassen zoals geoefend, <b>T2</b> toepassen in een nieuwe situatie, <b>I</b> inzicht.</p>' : ''
     return [sleutel, `${melding}${rtti}
@@ -961,23 +969,26 @@ async function visPaginas() {
 // Every internal href and src in the generated pages must point at a file in dist/site.
 function controleerLinks() {
   const fout = []
-  const pagina_s = []
-  const loop = (dir) => {
-    for (const n of readdirSync(dir)) {
-      const p = join(dir, n)
-      if (statSync(p).isDirectory()) { if (!(dir === join(uit, 'dia'))) loop(p) } else if (n.endsWith('.html')) pagina_s.push(p)
-    }
-  }
-  loop(uit)
-  for (const p of pagina_s) {
-    const html = readFileSync(p, 'utf8')
-    for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
-      const pad = join(uit, ...url.split('/').filter(Boolean).map(decodeURI))
-      const ok = url.endsWith('/') ? existsSync(join(pad, 'index.html')) || (zonderDia && url.startsWith('/dia/')) : existsSync(pad) || (zonderPdf && url.endsWith('.pdf'))
-      if (!ok) fout.push(`${posixPad(relative(uit, p))} -> ${url}`)
+  for (const p of htmlPaginas(uit)) {
+    for (const [, url] of readFileSync(p, 'utf8').matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
+      if (!bestaatDoel(url)) fout.push(`${posixPad(relative(uit, p))} -> ${url}`)
     }
   }
   return fout
+}
+
+function htmlPaginas(map) {
+  return readdirSync(map).flatMap((n) => {
+    const p = join(map, n)
+    if (statSync(p).isDirectory()) return map === join(uit, 'dia') ? [] : htmlPaginas(p)
+    return n.endsWith('.html') ? [p] : []
+  })
+}
+
+function bestaatDoel(url) {
+  const pad = join(uit, ...url.split('/').filter(Boolean).map(decodeURI))
+  if (url.endsWith('/')) return existsSync(join(pad, 'index.html')) || (zonderDia && url.startsWith('/dia/'))
+  return existsSync(pad) || (zonderPdf && url.endsWith('.pdf'))
 }
 
 // ---------- main ----------
