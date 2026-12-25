@@ -28,9 +28,9 @@
  * Eigenschap `vak`: de breedte van één vakje in px (standaard 54).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { kleurPython, toonPython, type Waarde } from '../gedeeld/python'
+import { useGeheugen, useSpoor } from '../gedeeld/spoor'
 
-type Waarde = string | number | boolean | null
 type Rij = Waarde[] | string
 interface Stap {
   regel?: number
@@ -52,11 +52,7 @@ const props = withDefaults(defineProps<{
   zonderUitvoer?: boolean
 }>(), { at: 1, vak: 54 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
-const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
-const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
+const { stap, regels, huidig, gedaan } = useSpoor(props)
 
 function cellen(r: Rij): Waarde[] {
   return typeof r === 'string' ? r.split('') : r
@@ -88,37 +84,28 @@ function inhoud(tot: number) {
 const rijen = computed(() => inhoud(stap.value))
 const vorige = computed(() => inhoud(Math.max(0, stap.value - 1)))
 
+function isNet(naam: string, i: number) {
+  if (huidig.value?.rijen?.[naam] === undefined) return false
+  const was = vorige.value[naam] ?? []
+  return i >= was.length || was[i] !== rijen.value[naam][i]
+}
 function vakKlasse(naam: string, i: number) {
   const nu = rijen.value[naam]
   const bestaat = nu !== undefined && i < nu.length
   const wijst = huidig.value?.wijs?.[naam] === i
-  const net = huidig.value?.rijen?.[naam] !== undefined
-  const was = vorige.value[naam]
   return {
     'is-aan': bestaat,
-    'is-nieuw': bestaat && net && (was === undefined || i >= was.length || was[i] !== nu[i]),
+    'is-nieuw': bestaat && isNet(naam, i),
     'is-wijs': wijst && bestaat,
     'is-spook': wijst && nu !== undefined && !bestaat,
   }
 }
 
-const varNamen = computed(() => {
-  const uit: string[] = []
-  for (const s of props.stappen) {
-    for (const n of Object.keys(s.vars ?? {})) if (!uit.includes(n)) uit.push(n)
-  }
-  return uit
-})
-const geheugen = computed(() => {
-  const nu: Record<string, Waarde> = {}
-  for (const s of props.stappen.slice(0, stap.value)) Object.assign(nu, s.vars ?? {})
-  return nu
-})
-const netVeranderd = computed(() => Object.keys(huidig.value?.vars ?? {}))
+const { namen: varNamen, geheugen, netVeranderd } = useGeheugen(props, gedaan)
 
 const uitvoer = computed(() => {
   const uit: { tekst: string; nieuw: boolean; fout: boolean }[] = []
-  props.stappen.slice(0, stap.value).forEach((s, i) => {
+  gedaan.value.forEach((s, i) => {
     const nieuw = i === stap.value - 1
     if (s.uit !== undefined) for (const t of String(s.uit).split('\n')) uit.push({ tekst: t, nieuw, fout: false })
     if (s.fout !== undefined) for (const t of String(s.fout).split('\n')) uit.push({ tekst: t, nieuw, fout: true })
@@ -126,31 +113,8 @@ const uitvoer = computed(() => {
   return uit
 })
 
-const WOORDEN = /\b(def|return|if|elif|else|while|for|in|not|and|or|True|False|None|import|from|break|continue|class|pass)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  const delen = veilig.split(/("[^"]*"|'[^']*')/)
-  let uit = ''
-  for (let i = 0; i < delen.length; i++) {
-    if (i % 2) {
-      uit += `<span class="ls-tekst">${delen[i]}</span>`
-      continue
-    }
-    const hek = delen[i].indexOf('#')
-    if (hek >= 0) {
-      uit += delen[i].slice(0, hek).replace(WOORDEN, '<b>$1</b>')
-      return `${uit}<span class="ls-commentaar">${delen[i].slice(hek)}${delen.slice(i + 1).join('')}</span>`
-    }
-    uit += delen[i].replace(WOORDEN, '<b>$1</b>')
-  }
-  return uit
-}
-function toon(w: Waarde | undefined) {
-  if (w === true) return 'True'
-  if (w === false) return 'False'
-  if (w === undefined || w === null) return ''
-  return String(w)
-}
+const kleur = (regel: string) => kleurPython(regel, 'ls')
+const toon = (w: Waarde | undefined) => toonPython(w ?? '')
 </script>
 
 <template>
@@ -183,7 +147,7 @@ function toon(w: Waarde | undefined) {
               class="ls-vak"
               :class="vakKlasse(r.naam, i - 1)"
             >
-              <span class="ls-waarde">{{ toon(rijen[r.naam]?.[i - 1]) }}</span>
+              <span class="ls-waarde les-vak">{{ toon(rijen[r.naam]?.[i - 1]) }}</span>
               <span class="ls-index">{{ i - 1 }}</span>
             </div>
             <span v-if="rijen[r.naam] !== undefined && rijen[r.naam].length === 0" class="ls-leeg">leeg</span>
@@ -200,13 +164,13 @@ function toon(w: Waarde | undefined) {
             }"
           >
             <span class="ls-naam">{{ n }}</span>
-            <span class="ls-varwaarde">{{ toon(geheugen[n]) }}</span>
+            <span class="ls-varwaarde les-vak">{{ toon(geheugen[n]) }}</span>
           </div>
         </div>
       </div>
       <div v-if="!zonderUitvoer" class="ls-blok">
         <div class="ls-kop">Uitvoer</div>
-        <div class="ls-scherm">
+        <div class="ls-scherm les-scherm">
           <div
             v-for="(u, i) in uitvoer"
             :key="i"
@@ -217,7 +181,7 @@ function toon(w: Waarde | undefined) {
         </div>
       </div>
     </div>
-    <p class="ls-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
+    <p class="ls-zeg les-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
   </div>
 </template>
 
@@ -299,12 +263,6 @@ function toon(w: Waarde | undefined) {
   font-weight: 700;
   width: 100%;
   height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  color: var(--c-ink);
-  border-radius: var(--r-sm);
   white-space: pre;
   box-sizing: border-box;
   transition: background-color 0.35s ease, color 0.35s ease;
@@ -354,24 +312,14 @@ function toon(w: Waarde | undefined) {
   min-width: 56px;
   height: 38px;
   padding: 0 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  color: var(--c-ink);
-  border-radius: var(--r-sm);
   white-space: pre;
   box-sizing: border-box;
   transition: background-color 0.35s ease;
 }
 .ls-var.is-nieuw .ls-varwaarde { background: var(--c-sunflower); }
 .ls-scherm {
-  font-family: var(--f-mono);
   font-size: 17px;
   line-height: 1.4;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 8px 12px;
   min-height: 40px;
   white-space: pre-wrap;
@@ -379,12 +327,7 @@ function toon(w: Waarde | undefined) {
 .ls-uit.is-nieuw { font-weight: 700; }
 .ls-uit.is-fout { color: var(--c-sunflower); }
 .slidev-layout p.ls-zeg {
-  grid-column: 1 / -1;
   font-size: 22px;
-  line-height: 1.3;
-  min-height: 2.6em;
-  margin: 0;
-  max-width: none;
 }
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */

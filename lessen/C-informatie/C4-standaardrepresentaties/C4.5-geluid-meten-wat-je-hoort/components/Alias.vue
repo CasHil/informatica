@@ -9,11 +9,10 @@
  *   <Alias />
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(4, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 4)
 const tarieven = [32, 20, 12, 10]
 const golven = [8, 8, 4, 2]
 const toon = (t: number) => Math.sin(2 * Math.PI * 8 * t + 0.5)

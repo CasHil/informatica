@@ -9,8 +9,7 @@
  * Een regel mag een commentaar hebben na een puntkomma. Zelfde regels als machine.py.
  */
 import { computed, ref } from 'vue'
-import { CELLEN, leesbaar, nieuw, stap, vertaal } from './motor'
-import type { Toestand } from './motor'
+import { CELLEN, motor, nieuw, type Toestand } from '../../../../../addon/gedeeld/motor'
 
 const props = withDefaults(defineProps<{ programma?: string; data?: string }>(), { programma: '', data: '' })
 
@@ -30,16 +29,16 @@ function parseData(t: string): Record<number, number> {
 }
 
 function laad() {
-  const { code, fout } = vertaal(tekst.value.split('\n'))
+  const { code, fout } = motor.vertaal(tekst.value.split('\n'))
   melding.value = fout
   lengte.value = code.length
   s.value = nieuw(code, parseData(dataTekst.value))
 }
 function eenStap() {
-  if (!s.value.gestopt && !s.value.fout) s.value = stap(s.value)
+  if (!s.value.gestopt && !s.value.fout) s.value = motor.stap(s.value)
 }
 function draai() {
-  for (let i = 0; i < 500 && !s.value.gestopt && !s.value.fout; i++) s.value = stap(s.value)
+  for (let i = 0; i < 500 && !s.value.gestopt && !s.value.fout; i++) s.value = motor.stap(s.value)
   if (!s.value.gestopt && !s.value.fout) s.value = { ...s.value, fout: 'Na 500 stappen nog niet gestopt: zit er een lus in?' }
 }
 laad()
@@ -47,7 +46,7 @@ laad()
 const bericht = computed(() => melding.value || s.value.fout || s.value.tekst)
 function cel(i: number) {
   const w = s.value.cellen[i]
-  return { groot: String(w), klein: i < lengte.value ? leesbaar(w) : '' }
+  return { groot: String(w), klein: i < lengte.value ? motor.leesbaar(w) : '' }
 }
 </script>
 

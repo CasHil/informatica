@@ -6,11 +6,11 @@
  * Stap 3: je typt een nieuwe alinea, nog niet opgeslagen. Stap 4: de stroom valt uit.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { OPSLAG as opslag, WERKGEHEUGEN } from './geheugenverhaal'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const n = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 4))
+const n = useStap(props, 4)
 
 const tekst = computed(() => [
   'Alles staat in de opslag. Het werkgeheugen is leeg.',
@@ -20,13 +20,7 @@ const tekst = computed(() => [
   'De stroom valt uit. Het werkgeheugen is leeg.',
 ][n.value])
 
-const opslag = ['Word', 'verslag (oude versie)']
-const werk = computed(() => {
-  if (n.value === 0 || n.value === 4) return []
-  const w = ['Word (kopie)']
-  if (n.value >= 2) w.push(n.value >= 3 ? 'verslag met nieuwe alinea' : 'verslag (kopie)')
-  return w
-})
+const werk = computed(() => WERKGEHEUGEN[n.value])
 </script>
 
 <template>

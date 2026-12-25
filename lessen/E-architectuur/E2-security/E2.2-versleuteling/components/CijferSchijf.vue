@@ -26,7 +26,7 @@ function ontsleutel(t: string, k: number) {
 const uitkomst = computed(() => ontsleutel(props.tekst, sleutel.value))
 const onder = computed(() => [...ALFABET].map((_, i) => ALFABET[(i - sleutel.value + 26) % 26]))
 const lijst = computed(() => Array.from({ length: 25 }, (_, i) => ({ k: i + 1, t: ontsleutel(props.tekst, i + 1) })))
-const gebruikt = computed(() => new Set([...props.tekst]))
+const gebruikt = computed(() => new Set(props.tekst))
 function stap(d: number) {
   sleutel.value = (sleutel.value + d + 26) % 26
 }

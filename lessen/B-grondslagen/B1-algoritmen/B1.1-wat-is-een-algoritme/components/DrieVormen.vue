@@ -12,7 +12,8 @@
  * Het aantal stappen is 2 + het aantal keer dat de kassa een munt bekijkt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { muntnaam, MUNTEN, wissel, type Zet } from './wisselgeld'
 
 const props = withDefaults(defineProps<{
   bedrag?: number
@@ -20,7 +21,7 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), {
   bedrag: 60,
-  munten: () => [200, 100, 50, 20, 10, 5],
+  munten: () => MUNTEN,
   at: 1,
 })
 
@@ -44,56 +45,20 @@ const pseudo = [
   { stap: 5, tekst: 'uitvoer: de gegeven munten', niveau: 0 },
 ]
 
-interface Beeld { stap: number; rest: number; munt: number | null; gegeven: number[]; zeg: string }
+const STAP = { begin: 0, grootste: 1, geef: 3, volgende: 4, klaar: 2 }
 
-function naam(m: number) {
-  return m >= 100 ? `${m / 100} euro` : `${m} cent`
+function zin({ soort, rest, munt, gegeven, bekeken }: Zet) {
+  if (soort === 'begin') return `Invoer: ${rest} cent. Links het stappenplan, in het midden de pseudocode, rechts de flowchart. Het is drie keer hetzelfde algoritme.`
+  if (soort === 'grootste') return `Stap 1: de grootste munt, ${bekeken}. In de pseudocode is dat \`i ← 0\` (index 0 van de lijst), in de flowchart de eerste rechthoek.`
+  if (soort === 'geef') return `Nog ${rest + gegeven[gegeven.length - 1]} terug. Past ${bekeken}? Ja: geef hem en trek hem af. Nog ${rest} terug.`
+  if (soort === 'volgende') return `Nog ${rest} terug. Past ${bekeken}? Nee: neem de volgende munt${munt === null ? ', maar die is er niet' : `, ${muntnaam(props.munten[munt])}`}.`
+  if (rest === 0) return `Er hoeft niets meer terug: de vraag "bedrag > 0?" is nu nee. Het algoritme stopt. Uitvoer: ${gegeven.join(', ')}.`
+  return `Er moet nog ${rest} terug, maar er is geen munt meer over.`
 }
 
-const beelden = computed<Beeld[]>(() => {
-  const m = props.munten
-  let rest = props.bedrag
-  let i = 0
-  const gegeven: number[] = []
-  const uit: Beeld[] = [{
-    stap: 0, rest, munt: null, gegeven: [],
-    zeg: `Invoer: ${rest} cent. Links het stappenplan, in het midden de pseudocode, rechts de flowchart. Het is drie keer hetzelfde algoritme.`,
-  }]
-  uit.push({
-    stap: 1, rest, munt: 0, gegeven: [],
-    zeg: `Stap 1: de grootste munt, ${naam(m[0])}. In de pseudocode is dat \`i ← 0\` (index 0 van de lijst), in de flowchart de eerste rechthoek.`,
-  })
-  let veilig = 0
-  while (rest > 0 && i < m.length && veilig++ < 60) {
-    if (m[i] <= rest) {
-      gegeven.push(m[i])
-      const was = rest
-      rest -= m[i]
-      uit.push({
-        stap: 3, rest, munt: i, gegeven: [...gegeven],
-        zeg: `Nog ${was} terug. Past ${naam(m[i])}? Ja: geef hem en trek hem af. Nog ${rest} terug.`,
-      })
-    }
-    else {
-      const was = i
-      i++
-      uit.push({
-        stap: 4, rest, munt: i < m.length ? i : null, gegeven: [...gegeven],
-        zeg: `Nog ${rest} terug. Past ${naam(m[was])}? Nee: neem de volgende munt${i < m.length ? `, ${naam(m[i])}` : ', maar die is er niet'}.`,
-      })
-    }
-  }
-  uit.push({
-    stap: 2, rest, munt: null, gegeven: [...gegeven],
-    zeg: rest === 0
-      ? `Er hoeft niets meer terug: de vraag "bedrag > 0?" is nu nee. Het algoritme stopt. Uitvoer: ${gegeven.join(', ')}.`
-      : `Er moet nog ${rest} terug, maar er is geen munt meer over.`,
-  })
-  return uit
-})
+const beelden = computed(() => wissel(props.bedrag, props.munten).map((z) => ({ stap: STAP[z.soort], zeg: zin(z) })))
 
-const { $clicks } = useSlideContext()
-const nr = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const nr = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[nr.value])
 const laatste = computed(() => nr.value === beelden.value.length - 1)
 

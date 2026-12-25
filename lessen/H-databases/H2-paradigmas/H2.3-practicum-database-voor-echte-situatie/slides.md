@@ -126,7 +126,7 @@ const stappen = [
 ]
 </script>
 
-<Mijlpalen :nu="0" :stappen="stappen" />
+<MijlpalenRij :nu="0" :stappen="stappen" />
 
 <!--
 DE ROUTE (0:10 tot 0:11). Er zijn drie mijlpalen. De leerlingen werken met een partner: de typer typt, de meelezer leest het model voor en bedenkt de test. Ze wisselen bij elke mijlpaal.
@@ -211,7 +211,7 @@ Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 
 # Mijlpaal 1: teken het model op papier
 
-<Mijlpalen :nu="1" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
+<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
 - Teken het model, loop de vragen na
 - Eerste twee minuten: geen hulp
@@ -248,7 +248,7 @@ De computers gaan aan en de typers wisselen van plek.
 
 # Mijlpaal 2: laat de database draaien
 
-<Mijlpalen :nu="2" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
+<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
 - Schrijf tabellen.sql met regels
 - Typ nieuw, dan @tabellen.sql
@@ -268,7 +268,7 @@ Wie na 11 minuten niet draait, gaat tijdens deel 3 samen met mij verder. Mijlpaa
 
 # Mijlpaal 3: bewijs dat het werkt
 
-<Mijlpalen :nu="3" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
+<MijlpalenRij :nu="3" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
 - Probeer drie foute rijen
 - Lees elke melding hardop

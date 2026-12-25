@@ -41,7 +41,7 @@ clicks: 5
 # Welke rijen accepteert de database?
 
 <script setup lang="ts">
-import { ontdek } from './sql'
+import { ontdek } from './components/sql.json'
 </script>
 
 <SqlSpoor :stappen="ontdek" een uitkomsten />
@@ -113,7 +113,7 @@ clicks: 3
 # NOT NULL: deze kolom mag niet leeg zijn
 
 <script setup lang="ts">
-import { nietleeg } from './sql'
+import { nietleeg } from './components/sql.json'
 </script>
 
 <SqlSpoor :stappen="nietleeg" />
@@ -153,7 +153,7 @@ clicks: 3
 SQLite controleert dit na `PRAGMA foreign_keys = ON`. `bouw.py` doet dat voor je.
 
 <script setup lang="ts">
-import { verwijzing } from './sql'
+import { verwijzing } from './components/sql.json'
 </script>
 
 <SqlSpoor :stappen="verwijzing" />
@@ -191,7 +191,7 @@ clicks: 4
 # Eerst de klas, dan het lid
 
 <script setup lang="ts">
-import { volgorde } from './sql'
+import { volgorde } from './components/sql.json'
 </script>
 
 <SqlSpoor :stappen="volgorde" />
@@ -229,7 +229,7 @@ clicks: 4
 # Ik doe voor: leden met regels
 
 <script setup lang="ts">
-import { voordoen } from './sql'
+import { voordoen } from './components/sql.json'
 </script>
 
 <SqlSpoor :stappen="voordoen" />

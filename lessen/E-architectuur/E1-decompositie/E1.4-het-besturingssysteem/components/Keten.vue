@@ -4,13 +4,11 @@
  * Eén klik per denkstap; onder het plaatje staat de gedachte van de docent. Het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 5` op de slide.
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 5))
+const stap = useStap(props, 5)
 
 const lagen = [
   { naam: 'Toepassingslaag', wie: 'Foto-app' },

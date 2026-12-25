@@ -10,6 +10,7 @@ import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import Kaart from './Kaart.vue'
 import { gulzig, lengte, afstand, steden } from './data'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
@@ -21,8 +22,8 @@ const keuze = computed(() => (k.value >= 1 && k.value <= 8 ? g.keuzes[k.value - 
 const tot = computed(() => {
   let t = 0
   for (let i = 0; i < gedaan.value.length - 1; i++) {
-    const a = steden.find(s => s.id === gedaan.value[i])!
-    const b = steden.find(s => s.id === gedaan.value[i + 1])!
+    const a = vind(steden, s => s.id === gedaan.value[i])
+    const b = vind(steden, s => s.id === gedaan.value[i + 1])
     t += afstand(a, b)
   }
   if (dicht.value) t = lengte(g.route)

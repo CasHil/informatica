@@ -26,7 +26,7 @@ function plaatsen(punten: number[]): number[] {
   const ruw = punten.map((p) => (p / som) * PLAATSEN)
   const vol = ruw.map(Math.floor)
   const rest = PLAATSEN - vol.reduce((a, b) => a + b, 0)
-  ruw.map((r, i) => [r - vol[i], i]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).slice(0, rest).forEach(([, i]) => vol[i]++)
+  ruw.map((r, i) => [r - vol[i], i]).toSorted((a, b) => b[0] - a[0] || a[1] - b[1]).slice(0, rest).forEach(([, i]) => vol[i]++)
   return vol
 }
 /** Per ronde: de punten, de plaatsen in de feed en de klikken van de kijker. */
@@ -48,7 +48,7 @@ const berichten = computed(() => {
   const lijst: { onderwerp: number; geklikt: boolean }[] = []
   const gezien = ONDERWERPEN.map(() => 0)
   // Biggest topic first, as a feed would rank it.
-  const volgorde = ONDERWERPEN.map((_, i) => i).sort((a, b) => nu.value.plaatsen[b] - nu.value.plaatsen[a] || a - b)
+  const volgorde = ONDERWERPEN.map((_, i) => i).toSorted((a, b) => nu.value.plaatsen[b] - nu.value.plaatsen[a] || a - b)
   for (const i of volgorde) for (let k = 0; k < nu.value.plaatsen[i]; k++) lijst.push({ onderwerp: i, geklikt: gezien[i]++ < nu.value.klikken[i] })
   return lijst
 })

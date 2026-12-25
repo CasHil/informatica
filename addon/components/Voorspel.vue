@@ -6,8 +6,7 @@
  *
  *   <Voorspel :rijen="[{ code: '7 / 2', uit: '3.5', bij: 'gewoon delen' }]" />
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   rijen: { code: string; uit: string; bij?: string }[]
@@ -16,8 +15,7 @@ const props = withDefaults(defineProps<{
   breed?: number
 }>(), { at: 1, breed: 150 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
+const stap = useStap(props)
 </script>
 
 <template>

@@ -7,14 +7,11 @@
  * "Kantel zelf": sleep het bord scheef en lees af wat de bewegingssensor meet, net als
  * accelerometer.get_x(), get_y() en get_z() in Python (in milli-g; plat op tafel is z = -1024).
  */
-import { computed, onBeforeUnmount, onMounted, ref, inject, watch, type Ref } from 'vue'
+import { computed, ref, inject, watch, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
-// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
-const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
-let klokTijd = 0
-let klokVorige = performance.now()
-const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
+import { useKlok, useToneel, opDoek } from '../../../../../addon/gedeeld/drieD'
+const klok = useKlok()
 
 const { $clicks } = useSlideContext()
 const s = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
@@ -50,50 +47,31 @@ const HOOG = ref(maatHoog())
 const doek = ref<HTMLDivElement>()
 const labels = ref(ONDERDELEN.map(() => ({ x: 0, y: 0, zicht: 0 })))
 
-let renderer: THREE.WebGLRenderer | undefined
-let frame = 0
-let io: IntersectionObserver | undefined
-let zichtbaar = true
-const opruimen: (() => void)[] = []
-
-function textuur(teken: (g: CanvasRenderingContext2D, b: number, h: number) => void, b = 256, h = 256) {
+function textuur(teken: (g: CanvasRenderingContext2D) => void, b = 256, h = 256) {
   const c = document.createElement('canvas')
   c.width = b; c.height = h
-  teken(c.getContext('2d')!, b, h)
+  const g = c.getContext('2d')
+  if (!g) throw new Error('Deze browser kan geen tekst op een vlak tekenen')
+  teken(g)
   const t = new THREE.CanvasTexture(c)
   t.colorSpace = THREE.SRGBColorSpace
   t.anisotropy = 4
   return t
 }
 
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  renderer.setSize(BREED.value, HOOG.value)
-  renderer.outputColorSpace = THREE.SRGBColorSpace
-  el.appendChild(renderer.domElement)
+const mat = (kleur: number, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color: kleur, roughness: 0.55, metalness: 0.1, ...extra })
+const plaats = <T extends THREE.Object3D>(o: T, x: number, y: number, z: number) => { o.position.set(x, y, z); return o }
+const klem = (v: number, laagste: number, hoogste: number) => Math.max(laagste, Math.min(hoogste, v))
+const HART = ['01010', '11111', '11111', '01110', '00100']
 
-  const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(30, BREED.value / HOOG.value, 0.1, 100)
-  camera.position.set(0, 0.6, 11)
-  camera.lookAt(0, 0, 0)
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x4a4880, 1.3))
-  const zon = new THREE.DirectionalLight(0xffffff, 1.8)
-  zon.position.set(3, 5, 8)
-  scene.add(zon)
-  const achterLicht = new THREE.DirectionalLight(0xffffff, 1.0)
-  achterLicht.position.set(-3, 3, -8)
-  scene.add(achterLicht)
+function letters(woord: string, font: string, b = 256, h = 256) {
+  return textuur((g) => {
+    g.fillStyle = '#FBF7EC'; g.font = `${font} Figtree, system-ui`; g.textAlign = 'center'; g.textBaseline = 'middle'
+    g.fillText(woord, b / 2, h / 2)
+  }, b, h)
+}
 
-  const mat = (kleur: number, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color: kleur, roughness: 0.55, metalness: 0.1, ...extra })
-  const bord = new THREE.Group()
-  scene.add(bord)
-  const plaats = <T extends THREE.Object3D>(o: T, x: number, y: number, z: number) => { o.position.set(x, y, z); return o }
-
-  // PCB: a rounded rectangle, 5 x 4, with the edge connector along the bottom.
+function bouwPrint(bord: THREE.Group) {
   const vorm = new THREE.Shape()
   const W = 2.5, H = 2.0, R = 0.35
   vorm.moveTo(-W + R, -H); vorm.lineTo(W - R, -H); vorm.quadraticCurveTo(W, -H, W, -H + R)
@@ -105,9 +83,9 @@ onMounted(() => {
   const pcbGeo = new THREE.ExtrudeGeometry(vorm, { depth: 0.12, bevelEnabled: false })
   pcbGeo.translate(0, 0, -0.06)
   bord.add(new THREE.Mesh(pcbGeo, mat(0x1f1d52, { roughness: 0.6 })))
+}
 
-  // Gold edge connector: three big pads (0, 1, 2), 3V and GND, plus the fine strips between.
-  const goud = mat(0xf2b705, { metalness: 0.85, roughness: 0.3 })
+function bouwPinnen(bord: THREE.Group, goud: THREE.MeshStandardMaterial) {
   const pinMats: THREE.MeshStandardMaterial[] = []
   for (const [x, naam] of [[-2.0, '0'], [-1.0, '1'], [0, '2'], [1.0, '3V'], [2.0, 'GND']] as [number, string][]) {
     for (const kant of [1, -1]) {
@@ -118,7 +96,7 @@ onMounted(() => {
       if (kant < 0) ring.rotation.y = Math.PI
       bord.add(ring)
     }
-    const label = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.24), new THREE.MeshBasicMaterial({ map: textuur((g, b, h) => { g.fillStyle = '#FBF7EC'; g.font = '800 150px Figtree, system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(naam, b / 2, h / 2) }, 256, 128), transparent: true }))
+    const label = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.24), new THREE.MeshBasicMaterial({ map: letters(naam, '800 150px', 256, 128), transparent: true }))
     label.position.set(x, -1.12, 0.065)
     bord.add(label)
   }
@@ -127,18 +105,22 @@ onMounted(() => {
     if ([-2.0, -1.0, 0, 1.0, 2.0].some((p) => Math.abs(p - x) < 0.38)) continue
     for (const kant of [1, -1]) bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.42, 0.01), goud), x, -1.78, kant * 0.065))
   }
+  return pinMats
+}
 
-  // Front: 5 x 5 LEDs, buttons A and B, the touch logo.
+function bouwLampjes(bord: THREE.Group) {
   const ledMats: THREE.MeshStandardMaterial[] = []
-  const hart = ['01010', '11111', '11111', '01110', '00100']
   for (let r = 0; r < 5; r++) for (let k = 0; k < 5; k++) {
-    const m = new THREE.MeshStandardMaterial({ color: 0x5a2a1a, emissive: 0xff5a1f, emissiveIntensity: hart[r][k] === '1' ? 1.6 : 0, roughness: 0.4 })
+    const m = new THREE.MeshStandardMaterial({ color: 0x5a2a1a, emissive: 0xff5a1f, emissiveIntensity: HART[r][k] === '1' ? 1.6 : 0, roughness: 0.4 })
     ledMats.push(m)
     const led = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.2, 0.06), m)
-    led.position.set(-0.84 + k * 0.42, 2.1 - 0.42 * r - 0.0, 0.09)
-    led.position.y = 1.67 - r * 0.42
+    led.position.set(-0.84 + k * 0.42, 1.67 - r * 0.42, 0.09)
     bord.add(led)
   }
+  return ledMats
+}
+
+function bouwKnoppen(bord: THREE.Group) {
   const knopMats: THREE.MeshStandardMaterial[] = []
   for (const [x, letter] of [[-2.05, 'A'], [2.05, 'B']] as [number, string][]) {
     bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.62, 0.16), mat(0x2a2f2b)), x, 0.35, 0.1))
@@ -148,16 +130,21 @@ onMounted(() => {
     kap.rotation.x = Math.PI / 2
     kap.position.set(x, 0.35, 0.22)
     bord.add(kap)
-    const l = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 0.35), new THREE.MeshBasicMaterial({ map: textuur((g, b, h) => { g.fillStyle = '#FBF7EC'; g.font = '900 200px Figtree, system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(letter, b / 2, h / 2) }), transparent: true }))
+    const l = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 0.35), new THREE.MeshBasicMaterial({ map: letters(letter, '900 200px'), transparent: true }))
     l.position.set(x, 0.9, 0.065)
     bord.add(l)
   }
+  return knopMats
+}
+
+function bouwLogo(bord: THREE.Group, goud: THREE.Material) {
   const logo = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.045, 12, 32), goud)
   logo.scale.set(1.6, 1, 1)
   logo.position.set(0, 1.86 + 0.06, 0.07)
   bord.add(logo)
+}
 
-  // Back: processor, motion sensor, speaker, USB.
+function bouwAchterkant(bord: THREE.Group) {
   const chip = (b: number, h: number, kleur: number) => new THREE.Mesh(new THREE.BoxGeometry(b, h, 0.08), mat(kleur, { roughness: 0.4 }))
   const cpuMat = mat(0x23282a, { roughness: 0.4, emissive: 0xf2b705, emissiveIntensity: 0 })
   bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.75, 0.08), cpuMat), 0.55, 0.45, -0.1))
@@ -171,53 +158,70 @@ onMounted(() => {
   bord.add(plaats(chip(0.6, 0.3, 0xc9d3c4), 0, 1.85, -0.1))
   bord.add(plaats(chip(0.5, 0.3, 0xfbf7ec), -1.6, 1.5, -0.1))
   for (let i = 0; i < 6; i++) bord.add(plaats(chip(0.14, 0.08, 0x4a4880), -0.4 + i * 0.22, -0.65, -0.1))
+  return { cpuMat, bewMat, spMat }
+}
 
-  // Gravity arrow in tilt mode (world space, always straight down).
-  const pijl = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(3.6, 1.2, 0), 1.6, 0x4a4880, 0.35, 0.22)
-  pijl.visible = false
-  scene.add(pijl)
+type Materialen = Record<'pinMats' | 'ledMats' | 'knopMats', THREE.MeshStandardMaterial[]> & Record<'cpuMat' | 'bewMat' | 'spMat', THREE.MeshStandardMaterial>
 
-  // ---------- tilt by dragging, pinch to zoom ----------
-  const pasMaatAan = () => {
-    BREED.value = maatBreed(); HOOG.value = maatHoog()
-    renderer!.setSize(BREED.value, HOOG.value)
-    camera.aspect = BREED.value / HOOG.value
-    camera.updateProjectionMatrix()
-  }
-  const stopMaat = watch(stageBreedte, pasMaatAan)
-  opruimen.push(stopMaat)
+function laatGloeien(m: Materialen, t: number) {
+  const groep = kantel.value ? null : groepNu.value
+  const gloed = 0.6 + 0.25 * Math.sin(t * 4)
+  const sensor = groep === 'sensor' ? gloed : 0
+  const pin = groep === 'pin' ? gloed : 0
+  for (const los of m.knopMats) { los.emissive.setHex(0xf2b705); los.emissiveIntensity = sensor }
+  for (const los of m.pinMats) { los.emissive.setHex(0xf2b705); los.emissiveIntensity = pin }
+  m.cpuMat.emissiveIntensity = sensor
+  m.bewMat.emissiveIntensity = kantel.value ? gloed : sensor
+  m.spMat.emissiveIntensity = groep === 'actuator' ? gloed : 0
+  const lamp = groep === 'actuator' ? 2.2 + Math.sin(t * 4) * 0.6 : 1.6
+  m.ledMats.forEach((los, i) => { los.emissiveIntensity = HART[Math.floor(i / 5)][i % 5] === '1' ? lamp : 0 })
+}
+
+function zetLabels(q: THREE.Quaternion, camera: THREE.Camera) {
+  const achterNaarVoren = new THREE.Vector3(0, 0, 1).applyQuaternion(q).z <= 0
+  const groep = kantel.value ? null : groepNu.value
+  labels.value = ONDERDELEN.map((o) => {
+    const { x, y } = opDoek(new THREE.Vector3(...o.plek).applyQuaternion(q), camera, BREED.value, HOOG.value)
+    return { x, y, zicht: o.groep === groep && o.achter === achterNaarVoren ? 1 : 0 }
+  })
+}
+
+function kijktAchter(groep: Groep | null, sinds: number) {
+  const inGroep = ONDERDELEN.filter((o) => o.groep === groep)
+  const beurtAchter = Math.floor(sinds / 4) % 2 === 1
+  return inGroep.some((o) => o.achter) && (beurtAchter || inGroep.every((o) => o.achter))
+}
+
+function volgKantelen(el3: HTMLCanvasElement) {
   const vingers = new Map<number, { x: number; y: number }>()
   let pinchAfstand = 0
-  let zoom = 1
   let sleept = false
   let vorige = { x: 0, y: 0 }
-  const kantelDoel = new THREE.Euler(-Math.PI / 2, 0, 0) // starts lying flat on the table, face up
-  const camKantel = new THREE.Vector3(0, 7.5, 7.5)
-  const camKantelZoom = new THREE.Vector3()
-  const camVerhaal = new THREE.Vector3(0, 0.6, 11)
+  const kijk = { kantel: new THREE.Euler(-Math.PI / 2, 0, 0), zoom: 1 }
   const afstand = () => { const [a, b] = [...vingers.values()]; return Math.hypot(a.x - b.x, a.y - b.y) }
   const onDown = (e: PointerEvent) => {
     if (!kantel.value) return
     vingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
-    renderer!.domElement.setPointerCapture(e.pointerId)
+    el3.setPointerCapture(e.pointerId)
     if (vingers.size === 1) { sleept = true; vorige = { x: e.clientX, y: e.clientY } }
     else if (vingers.size === 2) { sleept = false; pinchAfstand = afstand() }
+  }
+  const knijp = () => {
+    const d = afstand()
+    if (pinchAfstand > 0 && d > 0) kijk.zoom = klem(kijk.zoom * (pinchAfstand / d), 0.6, 1.5)
+    pinchAfstand = d
+  }
+  const sleep = (e: PointerEvent) => {
+    const f = BREED.value / el3.getBoundingClientRect().width
+    kijk.kantel.x = klem(kijk.kantel.x + (e.clientY - vorige.y) * f * 0.01, -Math.PI, 0)
+    kijk.kantel.y = klem(kijk.kantel.y + (e.clientX - vorige.x) * f * 0.01, -1.2, 1.2)
+    vorige = { x: e.clientX, y: e.clientY }
   }
   const onMove = (e: PointerEvent) => {
     if (!vingers.has(e.pointerId)) return
     vingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
-    if (vingers.size >= 2) {
-      const d = afstand()
-      if (pinchAfstand > 0 && d > 0) zoom = Math.max(0.6, Math.min(1.5, zoom * (pinchAfstand / d)))
-      pinchAfstand = d
-      return
-    }
-    if (!sleept) return
-    const r = renderer!.domElement.getBoundingClientRect()
-    const f = BREED.value / r.width
-    kantelDoel.x = Math.max(-Math.PI, Math.min(0, kantelDoel.x + (e.clientY - vorige.y) * f * 0.01))
-    kantelDoel.y = Math.max(-1.2, Math.min(1.2, kantelDoel.y + (e.clientX - vorige.x) * f * 0.01))
-    vorige = { x: e.clientX, y: e.clientY }
+    if (vingers.size >= 2) knijp()
+    else if (sleept) sleep(e)
   }
   const onUp = (e: PointerEvent) => {
     vingers.delete(e.pointerId)
@@ -225,96 +229,92 @@ onMounted(() => {
     else sleept = false
     pinchAfstand = 0
   }
-  const onWiel = (e: WheelEvent) => { if (!kantel.value) return; e.preventDefault(); zoom = Math.max(0.6, Math.min(1.5, zoom * (1 + Math.sign(e.deltaY) * 0.08))) }
-  const el3 = renderer.domElement
+  const onWiel = (e: WheelEvent) => { if (!kantel.value) return; e.preventDefault(); kijk.zoom = klem(kijk.zoom * (1 + Math.sign(e.deltaY) * 0.08), 0.6, 1.5) }
   el3.addEventListener('pointerdown', onDown)
   el3.addEventListener('pointermove', onMove)
   el3.addEventListener('pointerup', onUp)
   el3.addEventListener('pointercancel', onUp)
   el3.addEventListener('wheel', onWiel, { passive: false })
-  opruimen.push(() => {
+  const stop = () => {
     el3.removeEventListener('pointerdown', onDown)
     el3.removeEventListener('pointermove', onMove)
     el3.removeEventListener('pointerup', onUp)
     el3.removeEventListener('pointercancel', onUp)
     el3.removeEventListener('wheel', onWiel)
-  })
+  }
+  return { kijk, stop }
+}
+
+function zetLicht(scene: THREE.Scene) {
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x4a4880, 1.3))
+  const zon = new THREE.DirectionalLight(0xffffff, 1.8)
+  zon.position.set(3, 5, 8)
+  scene.add(zon)
+  const achterLicht = new THREE.DirectionalLight(0xffffff, 1.0)
+  achterLicht.position.set(-3, 3, -8)
+  scene.add(achterLicht)
+}
+
+useToneel(doek, ({ renderer, scene, stil, opruimen }) => {
+  renderer.setSize(BREED.value, HOOG.value)
+
+  const camera = new THREE.PerspectiveCamera(30, BREED.value / HOOG.value, 0.1, 100)
+  camera.position.set(0, 0.6, 11)
+  camera.lookAt(0, 0, 0)
+  zetLicht(scene)
+
+  const bord = new THREE.Group()
+  scene.add(bord)
+  bouwPrint(bord)
+  const goud = mat(0xf2b705, { metalness: 0.85, roughness: 0.3 })
+  const pinMats = bouwPinnen(bord, goud)
+  const ledMats = bouwLampjes(bord)
+  const knopMats = bouwKnoppen(bord)
+  bouwLogo(bord, goud)
+  const materialen = { pinMats, ledMats, knopMats, ...bouwAchterkant(bord) }
+  const pijl = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(3.6, 1.2, 0), 1.6, 0x4a4880, 0.35, 0.22)
+  pijl.visible = false
+  scene.add(pijl)
+  const pasMaatAan = () => {
+    BREED.value = maatBreed(); HOOG.value = maatHoog()
+    renderer.setSize(BREED.value, HOOG.value)
+    camera.aspect = BREED.value / HOOG.value
+    camera.updateProjectionMatrix()
+  }
+  opruimen.push(watch(stageBreedte, pasMaatAan))
+  const { kijk, stop } = volgKantelen(renderer.domElement)
+  opruimen.push(stop)
 
   const q = new THREE.Quaternion()
   const qDoel = new THREE.Quaternion()
   const g = new THREE.Vector3()
-  const v = new THREE.Vector3()
-  const n = new THREE.Vector3()
+  const camDoel = new THREE.Vector3()
   const start = klok()
-  let vorigeGroep: string | null = null
+  let vorigeGroep: Groep | null = null
   let groepStart = 0
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!zichtbaar) return
+  const teken = () => {
     const t = (klok() - start) / 1000
-    // Story mode: face front, or turn to the back when the highlighted parts sit there.
-    // A group with parts on both sides shows the front first and then swaps every 4 seconds.
     const groep = groepNu.value
     if (groep !== vorigeGroep) { vorigeGroep = groep; groepStart = t }
-    const inGroep = ONDERDELEN.filter((o) => o.groep === groep)
-    const beurtAchter = Math.floor((t - groepStart) / 4) % 2 === 1
-    const achter = !kantel.value && inGroep.some((o) => o.achter) && (inGroep.every((o) => o.achter) || beurtAchter)
-    if (kantel.value) {
-      qDoel.setFromEuler(kantelDoel)
-    } else {
-      const draai = achter ? Math.PI * 0.78 : 0
-      qDoel.setFromEuler(new THREE.Euler(-0.18, draai, 0))
-    }
+    const draai = kijktAchter(groep, t - groepStart) ? Math.PI * 0.78 : 0
+    qDoel.setFromEuler(kantel.value ? kijk.kantel : new THREE.Euler(-0.18, draai, 0))
     q.slerp(qDoel, stil ? 1 : 0.12)
     bord.quaternion.copy(q)
     pijl.visible = kantel.value
-    // Gravity in the board's own axes (x to the right, y towards the logo, z out of the front),
-    // in milli-g. That matches the micro:bit: flat face up z = -1024, logo up y = -1024.
     g.set(0, -1, 0).applyQuaternion(q.clone().invert())
     meet.value = { x: Math.round(g.x * 1024), y: Math.round(g.y * 1024), z: Math.round(g.z * 1024) }
-    camera.position.lerp(kantel.value ? camKantelZoom.copy(camKantel).multiplyScalar(zoom) : camVerhaal, stil ? 1 : 0.08)
+    if (kantel.value) camDoel.set(0, 7.5, 7.5).multiplyScalar(kijk.zoom)
+    else camDoel.set(0, 0.6, 11)
+    camera.position.lerp(camDoel, stil ? 1 : 0.08)
     camera.lookAt(0, 0, 0)
-    // Highlights.
-    const gloei = (aan: boolean) => (aan ? 0.6 + 0.25 * Math.sin(t * 4) : 0)
-    knopMats.forEach((m) => { m.emissive.setHex(0xf2b705); m.emissiveIntensity = gloei(groep === 'sensor' && !kantel.value) })
-    cpuMat.emissiveIntensity = gloei(groep === 'sensor' && !kantel.value)
-    bewMat.emissiveIntensity = gloei((groep === 'sensor' && !kantel.value) || kantel.value)
-    spMat.emissiveIntensity = gloei(groep === 'actuator' && !kantel.value)
-    pinMats.forEach((m) => { m.emissive.setHex(0xf2b705); m.emissiveIntensity = gloei(groep === 'pin' && !kantel.value) })
-    ledMats.forEach((m, i) => {
-      const r = Math.floor(i / 5), k = i % 5
-      m.emissiveIntensity = hart[r][k] === '1' ? (groep === 'actuator' && !kantel.value ? 2.2 + Math.sin(t * 4) * 0.6 : 1.6) : 0
-    })
-    // Labels for the parts of the current group that face the camera.
-    n.set(0, 0, 1).applyQuaternion(q)
-    const voorZichtbaar = n.z > 0
-    ONDERDELEN.forEach((o, i) => {
-      v.set(...o.plek).applyQuaternion(q).project(camera)
-      const zicht = !kantel.value && o.groep === groep && (o.achter ? !voorZichtbaar : voorZichtbaar)
-      labels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value, zicht: zicht ? 1 : 0 }
-    })
-    renderer!.render(scene, camera)
+    laatGloeien(materialen, t)
+    zetLabels(q, camera)
+    renderer.render(scene, camera)
   }
-  loop()
-  io = new IntersectionObserver(([e]) => { zichtbaar = e.isIntersecting })
-  io.observe(el)
   opruimen.push(() => {
     pijl.dispose()
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => { (x as THREE.MeshBasicMaterial).map?.dispose(); x.dispose() })
-    })
   })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  opruimen.forEach((f) => f())
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

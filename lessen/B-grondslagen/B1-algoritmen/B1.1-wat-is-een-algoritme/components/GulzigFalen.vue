@@ -19,7 +19,7 @@ const { $clicks } = useSlideContext()
 
 /** De gulzige keuze: steeds de grootste munt die nog past. */
 const gulzig = computed(() => {
-  const groot = [...props.munten].sort((a, b) => b - a)
+  const groot = props.munten.toSorted((a, b) => b - a)
   const uit: number[] = []
   let rest = props.bedrag
   while (rest > 0) {
@@ -45,7 +45,7 @@ const beste = computed(() => {
   }
   const uit: number[] = []
   for (let b = props.bedrag; b > 0 && min[b] !== Infinity; b -= laatste[b]) uit.push(laatste[b])
-  return uit.sort((a, b) => b - a)
+  return uit.toSorted((a, b) => b - a)
 })
 
 const g = computed(() => gulzig.value.length)

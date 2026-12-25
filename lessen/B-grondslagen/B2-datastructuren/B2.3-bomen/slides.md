@@ -279,7 +279,7 @@ clicks: 6
 
 # Het ergste geval bij 1023 getallen: hoeveel stappen?
 
-<KostenTabel :breed="190" :kolommen="['Lijst', 'Boom in balans', 'Boom scheef']" :rijen="[
+<KostenTabel kolombreedte="minmax(0, 190px)" :kolommen="['Lijst', 'Boom in balans', 'Boom scheef']" :rijen="[
   { taak: 'zoeken', waarden: ['10', '10', '1023'] },
   { taak: 'invoegen', waarden: ['1034', '11', '1024'] },
 ]" />

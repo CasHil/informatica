@@ -22,7 +22,7 @@ const plekken = [
 ]
 const lijst = computed(() => {
   const l = plekken.map((p, i) => ({ ...p, score: p.kans * p.gevolg, stap: i + 1 }))
-  return klik.value === 7 ? [...l].sort((a, b) => b.score - a.score || a.nr - b.nr) : l
+  return klik.value === 7 ? l.toSorted((a, b) => b.score - a.score || a.nr - b.nr) : l
 })
 const klasse = (s: number) => (s >= 6 ? 'hoog' : s >= 3 ? 'midden' : 'laag')
 </script>

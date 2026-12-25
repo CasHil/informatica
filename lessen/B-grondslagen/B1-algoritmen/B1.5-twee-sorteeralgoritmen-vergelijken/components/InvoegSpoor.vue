@@ -11,7 +11,7 @@
  * 5 3 8 1 6 zijn dat er 12: één voor "eerste kaart", vier rondes, zeven vergelijkingen.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   rij?: number[]
@@ -76,9 +76,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const hoogste = computed(() => Math.max(...props.rij))
 const n = computed(() => props.rij.length)

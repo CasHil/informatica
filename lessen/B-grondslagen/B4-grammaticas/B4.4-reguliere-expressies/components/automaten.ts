@@ -1,15 +1,12 @@
 // Automaten van deze les, als gegevens voor <AutomaatTekening> en <AutomaatSpoor>.
+import { opEenRij } from '../../../../../addon/gedeeld/automaten'
 
 // a+b+ : eerst één of meer a's, dan één of meer b's. De automaat van de ophaalvraag.
 export const aPlusBPlus = {
   begin: 'q0',
   breed: 848,
   hoog: 215,
-  toestanden: [
-    { naam: 'q0', x: 150, y: 115 },
-    { naam: 'q1', x: 424, y: 115 },
-    { naam: 'q2', x: 698, y: 115, eind: true },
-  ],
+  toestanden: opEenRij(115, [150, 424, 698], ['q2']),
   overgangen: [
     { van: 'q0', naar: 'q1', symbolen: 'a' },
     { van: 'q1', naar: 'q1', symbolen: 'a' },
@@ -23,12 +20,7 @@ export const baPlus = {
   begin: 'q0',
   breed: 848,
   hoog: 215,
-  toestanden: [
-    { naam: 'q0', x: 110, y: 115 },
-    { naam: 'q1', x: 310, y: 115 },
-    { naam: 'q2', x: 510, y: 115, eind: true },
-    { naam: 'q3', x: 710, y: 115, eind: true },
-  ],
+  toestanden: opEenRij(115, [110, 310, 510, 710], ['q2', 'q3']),
   overgangen: [
     { van: 'q0', naar: 'q1', symbolen: 'b' },
     { van: 'q1', naar: 'q2', symbolen: 'a' },
@@ -42,27 +34,21 @@ export const aVraag = {
   begin: 'q0',
   breed: 270,
   hoog: 150,
-  toestanden: [
-    { naam: 'q0', x: 95, y: 100, eind: true },
-    { naam: 'q1', x: 205, y: 100, eind: true },
-  ],
+  toestanden: opEenRij(100, [95, 205], ['q0', 'q1']),
   overgangen: [{ van: 'q0', naar: 'q1', symbolen: 'a' }],
 }
 export const aSter = {
   begin: 'q0',
   breed: 270,
   hoog: 150,
-  toestanden: [{ naam: 'q0', x: 135, y: 100, eind: true }],
+  toestanden: opEenRij(100, [135], ['q0']),
   overgangen: [{ van: 'q0', naar: 'q0', symbolen: 'a' }],
 }
 export const aPlus = {
   begin: 'q0',
   breed: 270,
   hoog: 150,
-  toestanden: [
-    { naam: 'q0', x: 95, y: 100 },
-    { naam: 'q1', x: 205, y: 100, eind: true },
-  ],
+  toestanden: opEenRij(100, [95, 205], ['q1']),
   overgangen: [
     { van: 'q0', naar: 'q1', symbolen: 'a' },
     { van: 'q1', naar: 'q1', symbolen: 'a' },

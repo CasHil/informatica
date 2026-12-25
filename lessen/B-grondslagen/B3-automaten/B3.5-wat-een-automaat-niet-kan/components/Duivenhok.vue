@@ -11,8 +11,9 @@
  * `toewijzing[i]` is de toestand (vanaf 0) waarin a^i eindigt; lengte k + 1, en minstens
  * twee gelijke getallen. Zet `clicks:` op k + 2.
  */
-import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed } from 'vue'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { usePodium } from '../../../../../addon/gedeeld/podium'
 
 const props = withDefaults(defineProps<{
   k?: number
@@ -20,8 +21,7 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { k: 3, toewijzing: () => [0, 1, 2, 1], at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.k + 2))
+const stap = useStap(props, () => props.k + 2)
 const geplaatst = computed(() => Math.min(stap.value, props.k + 1))
 const onthul = computed(() => stap.value >= props.k + 2)
 
@@ -36,9 +36,7 @@ const paar = computed(() => {
 })
 
 // Smal scherm: de tekening is zo breed als het scherm (schaal 1), met smallere chips en ring dichterbij (op 960 breed: de oude maten).
-const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
-const smal = computed(() => stageBreedte.value < 700)
-const W = computed(() => (smal.value ? stageBreedte.value - 40 : 848))
+const { smal, W } = usePodium()
 const chipX = computed(() => (smal.value ? 0 : 40))
 const chipB = computed(() => (smal.value ? 130 : 186))
 const ringX = computed(() => (smal.value ? 215 : 580))

@@ -20,9 +20,11 @@ export const uitX = (s: Soort) => (s === 'NOT' ? 60 : s === 'NAND' ? 62 : 56)
 /** y van de ingangen, relatief aan de bovenkant. */
 export const ingangY = (s: Soort, n: number) => (s === 'NOT' ? [28] : n === 2 ? [14, 42] : [28])
 
-export function waarde(s: Soort, v: number[]): number {
-  if (s === 'AND') return v[0] && v[1] ? 1 : 0
-  if (s === 'NAND') return v[0] && v[1] ? 0 : 1
-  if (s === 'OR') return v[0] || v[1] ? 1 : 0
-  return v[0] ? 0 : 1
+const REGEL: Record<Soort, (v: number[]) => unknown> = {
+  AND: ([a, b]) => a && b,
+  NAND: ([a, b]) => !(a && b),
+  OR: ([a, b]) => a || b,
+  NOT: ([a]) => !a,
 }
+
+export const waarde = (s: Soort, v: number[]) => (REGEL[s](v) ? 1 : 0)

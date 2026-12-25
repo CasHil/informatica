@@ -7,11 +7,10 @@
  *   <Pixelbytes />
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(5, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 5)
 const voorbeelden = [
   { naam: 'rood', rgb: [255, 0, 0] },
   { naam: 'geel', rgb: [255, 255, 0] },

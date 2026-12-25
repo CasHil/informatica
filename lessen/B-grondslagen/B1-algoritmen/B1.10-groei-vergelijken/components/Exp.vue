@@ -8,12 +8,10 @@
  * 2⁵⁰ = 1,13 · 10¹⁵ (1,13 · 10⁶ s = 13 dagen); 2⁶⁰ = 1,15 · 10¹⁸ (1,15 · 10⁹ s = 36,5 jaar);
  * 2¹⁰⁰ = 1,27 · 10³⁰ (1,27 · 10²¹ s = 4,0 · 10¹³ jaar, ongeveer 2900 keer 13,8 miljard jaar).
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(6, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 6)
 
 const rijen = [
   { n: '30', stappen: '1,1 · 10⁹', tijd: '1,1 seconde' },

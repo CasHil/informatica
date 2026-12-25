@@ -8,12 +8,11 @@
  *   <Modelblad />        zet `clicks: 4` op de slide
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
 const smal = computed(() => stageB.value < 700)
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), 4))
+const stap = useStap({ at: 1 }, 4)
 const zeg = computed(() => [
   'Een koelkastdeur. De sensor ziet of hij open is. Staat hij 60 s open, dan klinkt binnen 1 s het alarm.',
   'Eerst de toestanden: waar kan het systeem zijn? Dicht, open, alarm.',

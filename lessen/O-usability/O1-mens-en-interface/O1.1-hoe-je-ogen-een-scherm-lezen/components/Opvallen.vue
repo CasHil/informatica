@@ -6,6 +6,7 @@
  * Het doel staat in elke ronde op een andere plek (vaste volgorde per ronde).
  */
 import { computed, ref } from 'vue'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 type Soort = 'kleur' | 'vorm' | 'beide'
 const soort = ref<Soort>('kleur')
@@ -18,7 +19,7 @@ const soorten: { id: Soort; naam: string; opdracht: string }[] = [
   { id: 'vorm', naam: 'Vorm', opdracht: 'Zoek het vierkant' },
   { id: 'beide', naam: 'Kleur en vorm', opdracht: 'Zoek het gele rondje' },
 ]
-const opdracht = computed(() => soorten.find(s => s.id === soort.value)!.opdracht)
+const opdracht = computed(() => vind(soorten, s => s.id === soort.value).opdracht)
 
 // Kleine vaste generator, zodat een ronde steeds hetzelfde laat zien.
 function maakGenerator(zaad: number) {
@@ -32,13 +33,25 @@ function maakGenerator(zaad: number) {
 const W = 800
 const H = 330
 
+interface Uiterlijk { vorm: 'rond' | 'vierkant'; geel: boolean }
+const ZAAD: Record<Soort, number> = { kleur: 1, vorm: 2, beide: 3 }
+const DOEL: Record<Soort, Uiterlijk> = {
+  kleur: { vorm: 'rond', geel: true },
+  vorm: { vorm: 'vierkant', geel: false },
+  beide: { vorm: 'rond', geel: true },
+}
+function stoorder(rnd: () => number): Uiterlijk {
+  const geel = soort.value === 'beide' && rnd() < 0.5
+  return { vorm: geel ? 'vierkant' : 'rond', geel }
+}
+
 const items = computed(() => {
   const kolommen = veel.value ? 12 : 5
   const rijen = veel.value ? 6 : 3
   const celB = W / kolommen
   const celH = H / rijen
   const maat = veel.value ? 22 : 34
-  const rnd = maakGenerator(ronde.value * 7919 + (soort.value === 'kleur' ? 1 : soort.value === 'vorm' ? 2 : 3) + (veel.value ? 50 : 0))
+  const rnd = maakGenerator(ronde.value * 7919 + ZAAD[soort.value] + (veel.value ? 50 : 0))
   const n = kolommen * rijen
   const doel = Math.floor(rnd() * n)
   const lijst = []
@@ -47,18 +60,7 @@ const items = computed(() => {
     const rij = Math.floor(i / kolommen)
     const x = kol * celB + celB / 2 + (rnd() - 0.5) * (celB - maat - 6)
     const y = rij * celH + celH / 2 + (rnd() - 0.5) * (celH - maat - 6)
-    let vorm: 'rond' | 'vierkant' = 'rond'
-    let geel = false
-    if (soort.value === 'kleur') {
-      geel = i === doel
-    } else if (soort.value === 'vorm') {
-      vorm = i === doel ? 'vierkant' : 'rond'
-    } else {
-      // Doel: geel rondje. Storende elementen: gele vierkanten en donkerblauwe rondjes.
-      if (i === doel) { geel = true; vorm = 'rond' }
-      else if (rnd() < 0.5) { geel = true; vorm = 'vierkant' }
-      else { geel = false; vorm = 'rond' }
-    }
+    const { vorm, geel } = i === doel ? DOEL[soort.value] : stoorder(rnd)
     lijst.push({ i, x, y, vorm, geel, doel: i === doel })
   }
   return { lijst, maat }

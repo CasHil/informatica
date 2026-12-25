@@ -55,7 +55,7 @@ clicks: 5
 
 Q is de bit die de schakeling bewaart. S en R zijn twee schakelaars.
 
-<Schakeling
+<Poortschakeling
   :ingangen="['S', 'R']"
   :reeks="[[0, 1], [0, 0], [1, 0], [0, 0], [0, 1], [0, 0]]"
   :poorten="[
@@ -125,7 +125,7 @@ layout: default
 
 NOR is een OR met een NOT erachter: 1 alleen als beide ingangen 0 zijn.
 
-<Schakeling
+<Poortschakeling
   :ingangen="['S', 'R']"
   :reeks="[[0, 1], [0, 0]]"
   :vanaf="-1"
@@ -208,7 +208,7 @@ clicks: 5
 
 # Zo loopt de waarde rond: stap voor stap
 
-<Schakeling
+<Poortschakeling
   :ingangen="['S', 'R']"
   :gebeurtenissen="[[0, 0], [1, 0], 0, 0, [0, 0], 0]"
   :begin="{ n1: 0, n2: 1 }"

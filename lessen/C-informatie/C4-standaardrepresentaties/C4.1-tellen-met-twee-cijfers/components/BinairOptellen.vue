@@ -23,8 +23,8 @@ const bits = (n: number) => Array.from({ length: 8 }, (_, i) => (n >> (7 - i)) &
 interface Kolom { x: number; y: number; som: number; bit: number; uit: number; in: number }
 // Kolom k = 0 is de rechtse kolom.
 const kolommen = computed<Kolom[]>(() => {
-  const ba = bits(A.value).reverse()
-  const bb = bits(B.value).reverse()
+  const ba = bits(A.value).toReversed()
+  const bb = bits(B.value).toReversed()
   const uit: Kolom[] = []
   let over = 0
   for (let k = 0; k < 8; k++) {

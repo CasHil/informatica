@@ -9,11 +9,10 @@
  * Rondreis A B C D E A: 11 + 4 + 13 + 3 + 12 = 43. Bij 20 steden: 20 optellingen, 19! / 2 = 60 822 550 204 416 000 rondreizen.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(6, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 6)
 
 const namen = ['A', 'B', 'C', 'D', 'E']
 const punten = namen.map((_, i) => {

@@ -11,11 +11,10 @@
  *   klik 4: Daan heeft nu index 1, en daar staat in cijfers 8.0
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 4))
+const stap = useStap(props, 4)
 
 const namenVol = ['Sam', 'Noor', 'Daan', 'Yara']
 const cijfers = ['6.5', '8.0', '5.5', '7.0']

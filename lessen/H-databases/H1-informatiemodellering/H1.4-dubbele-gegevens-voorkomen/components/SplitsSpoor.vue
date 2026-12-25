@@ -25,7 +25,7 @@
  * Met `groot` krijgen tabellen met weinig rijen grotere letters.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStand } from '../../../../../addon/gedeeld/stap'
 
 type Cel = string | number
 interface Tabel { naam: string; kolommen: string[]; rijen: Cel[][] }
@@ -54,11 +54,7 @@ const props = withDefaults(defineProps<{
   groot?: boolean
 }>(), { stappen: () => [{}], groot: false })
 
-const { $clicks } = useSlideContext()
-const stap = computed<Stap>(() => {
-  const i = Math.min(Math.max(0, $clicks.value ?? 0), props.stappen.length - 1)
-  return props.stappen[i] ?? {}
-})
+const stap = useStand(props)
 
 const isGetal = (v: Cel) => typeof v === 'number' || /^-?\d+(\.\d+)?$/.test(String(v))
 const celAan = (r: number, k: string) =>
@@ -68,7 +64,7 @@ const gedimd = (k: string) => !!stap.value.vet && !stap.value.vet.includes(k)
 
 const stapels = computed(() => {
   const t = stap.value.tabellen ?? []
-  const plekken = [...new Set(t.map(x => x.plek))].sort((a, b) => a - b)
+  const plekken = [...new Set(t.map(x => x.plek))].toSorted((a, b) => a - b)
   return plekken.map(p => t.filter(x => x.plek === p))
 })
 </script>

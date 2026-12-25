@@ -71,7 +71,7 @@ const tekst = computed(() => {
     case 1: return `Eerst knipt het de tekst in tokens: stukjes uit een vaste lijst. Veel woorden zijn één token (het puntje · staat voor de spatie ervoor), een lang woord gaat in stukjes: „${LANG}” wordt ${langTokens.value.map((t) => `„${t.trim()}”`).join(' + ')}, ${langTokens.value.length} tokens. Het model werkt met tokens, niet met woorden.`
     case 2: return `Daarna krijgt elk token een nummer uit de lijst. Zo wordt „${ZIN}” de rij ${tokens.value.map((t) => id(t)).join(', ')}. Het model rekent alleen met deze getallen.`
     default: {
-      const top = [...kansen.value].sort((a, b) => b.kans - a.kans)[0]
+      const top = kansen.value.toSorted((a, b) => b.kans - a.kans)[0]
       const T = temperatuur.value
       const stijl = T < 0.5 ? `Bij zo’n lage temperatuur kiest het model bijna altijd het meest waarschijnlijke woord.` : T > 1.3 ? `Bij zo’n hoge temperatuur liggen de kansen dichter bij elkaar: ook gekke woorden komen vaker voor.` : `Op de middelste stand blijft het meest waarschijnlijke woord favoriet, maar de rest heeft een kans.`
       return `Nu geeft het model elk mogelijk volgend woord een score en rekent die om naar een kans. Bij temperatuur ${nl1(T)} heeft „${top.woord}” ${pct(top.kans)}. ${stijl} Schuif aan de temperatuur en trek een woord.`

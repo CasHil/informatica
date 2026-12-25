@@ -10,13 +10,14 @@
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { bewerkingen, scenarios, structuren, totalen, winnaar, fmt } from './kosten'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{ scenario: number; rekenen?: boolean; at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
 const s = computed(() => scenarios[props.scenario])
 const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 const regels = computed(() => s.value.mix.map(m => ({
-  ...m, b: bewerkingen.find(b => b.id === m.bew)!,
+  ...m, b: vind(bewerkingen, b => b.id === m.bew),
 })))
 const tot = computed(() => totalen(s.value))
 const win = computed(() => winnaar(tot.value))

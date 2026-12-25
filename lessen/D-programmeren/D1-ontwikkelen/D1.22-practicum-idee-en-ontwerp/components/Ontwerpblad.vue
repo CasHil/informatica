@@ -7,12 +7,10 @@
  *
  *   <Ontwerpblad />        zet `clicks: 4` op de slide
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 4))
+const stap = useStap(props, 4)
 const kaarten = [
   { naam: 'vraag_spul', erin: 'niets', eruit: 'één spul' },
   { naam: 'toon_lijst', erin: 'de lijst', eruit: 'niets: laat zien' },

@@ -21,7 +21,7 @@ const zinnen = [
 const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
 const smal = computed(() => stageB.value < 700)
 const RIJ = computed(() => (smal.value ? 160 : 80)) // narrow: every row is a card of two lines
-const volgorde = [...zinnen].sort((a, b) => b.sterkte - a.sterkte).map((z) => z.l)
+const volgorde = zinnen.toSorted((a, b) => b.sterkte - a.sterkte).map((z) => z.l)
 const plek = (l: string) => (klik.value >= 1 ? volgorde.indexOf(l) : zinnen.findIndex((z) => z.l === l))
 </script>
 

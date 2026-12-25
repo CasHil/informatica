@@ -10,7 +10,7 @@
  * Aantal klikken: 2n + 1 als n <= k, anders k + 1.
  */
 import { computed } from 'vue'
-import AutomaatSpoor from './AutomaatSpoor.vue'
+import AutomaatSpoor from '../../../../../addon/components/AutomaatSpoor.vue'
 
 const props = withDefaults(defineProps<{ k: number; n: number; at?: number }>(), { at: 1 })
 

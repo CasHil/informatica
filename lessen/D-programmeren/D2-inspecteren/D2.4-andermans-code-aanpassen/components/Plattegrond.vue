@@ -19,7 +19,7 @@
  *   regelnummer dat geel wordt. Een regel die begint met `>` is een invoegplek.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 interface Kaart { naam: string; erin: string; eruit: string; roept: string }
 interface Paneel { kop: string; regels: string[]; wijs?: number }
@@ -32,9 +32,7 @@ const props = withDefaults(defineProps<{
   alles?: boolean
 }>(), { at: 1, alles: false })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
+const stap = useStap(props, () => props.stappen.length)
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
 const toon = computed(() => (props.alles ? props.kaarten.length : huidig.value?.toon ?? 0))
 const regels = computed(() => (huidig.value?.paneel?.regels ?? []).map((ruw) => {

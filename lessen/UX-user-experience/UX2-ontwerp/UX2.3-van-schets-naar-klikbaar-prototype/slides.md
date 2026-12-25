@@ -261,7 +261,7 @@ Na de les sorteer ik de briefjes op vraag 2. Noemen meer dan een kwart iets ande
 
 # Dit is de route naar de eindopdracht
 
-<Planning :nu="2" />
+<PlanningUX2 :nu="2" />
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Mijlpaal 2 (schermenlijst klopt) is vandaag. Volgende les is het practicum UX2.4: je bouwt versie 1 af (mijlpaal 3), een ander tweetal test je prototype (mijlpaal 4) en je maakt versie 2 (mijlpaal 5). Dan de eindopdracht UX2.5 met mijlpaal 6 en het cijfer.

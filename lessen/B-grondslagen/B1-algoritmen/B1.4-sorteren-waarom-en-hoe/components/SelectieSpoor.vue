@@ -16,7 +16,7 @@
  * r het rondenummer vanaf 0 en n het aantal kaarten. Voor 6 kaarten en detail 1: 16.
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useBeeld } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   lijst?: number[]
@@ -44,6 +44,12 @@ interface Beeld {
   gedachte: string
 }
 
+function plekVanKleinste(waarden: number[], vanaf: number) {
+  let kleinste = vanaf
+  for (let i = vanaf + 1; i < waarden.length; i++) if (waarden[i] < waarden[kleinste]) kleinste = i
+  return kleinste
+}
+
 const beelden = computed<Beeld[]>(() => {
   const w = props.lijst
   const n = w.length
@@ -62,7 +68,7 @@ const beelden = computed<Beeld[]>(() => {
       for (let i = r + 1; i < n; i++) {
         const kleiner = v(i) < v(k)
         const was = v(k)
-        if (kleiner) k = i
+        k = kleiner ? i : k
         zet({ grens: r, ronde: r + 1, kijk: i, kleinste: k,
           gedachte: kleiner
             ? `Plek ${i}: ${v(i)}. Kleiner dan ${was}? Ja. Nu is ${v(i)} de kleinste tot nu toe.`
@@ -70,7 +76,7 @@ const beelden = computed<Beeld[]>(() => {
       }
     }
     else {
-      for (let i = r + 1; i < n; i++) if (v(i) < v(k)) k = i
+      k = plekVanKleinste(volgorde.map(kaart => w[kaart]), r)
       zet({ grens: r, ronde: r + 1, kleinste: k,
         gedachte: `Ronde ${r + 1}. De kleinste van plek ${r} tot het eind is ${v(k)}, op plek ${k}.` })
     }
@@ -90,11 +96,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => props.stil
-  ? 0
-  : Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
-const beeld = computed(() => beelden.value[stap.value])
+const { stap, beeld } = useBeeld(props, beelden)
 
 const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 // Smal scherm: de kaarten krimpen zodat de hele rij past (op 960 breed: de oude maten).

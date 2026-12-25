@@ -17,21 +17,24 @@ const k = computed(() => Math.min(6, Math.max(0, ($clicks.value ?? 0) - props.at
 const ronde = computed(() => Math.floor(k.value / 2))   // welke route staat er
 const toonKruis = computed(() => k.value % 2 === 1)      // alleen de kruising laten zien
 
-const sleutel = (a: string, b: string) => [a, b].sort().join('')
+const sleutel = (a: string, b: string) => [a, b].toSorted().join('')
+function kantenVan(route: string[]) {
+  return route.map((s, i): [string, string] => [s, route[(i + 1) % route.length]])
+}
 function randen(route: string[]): string[] {
-  return route.map((s, i) => sleutel(s, route[(i + 1) % route.length]))
+  return kantenVan(route).map(([a, b]) => sleutel(a, b))
 }
 const route = computed(() => verbeterReeks[ronde.value].route)
 const vorige = computed(() => (ronde.value > 0 ? verbeterReeks[ronde.value - 1].route : null))
 const nieuweKanten = computed<[string, string][]>(() => {
   if (!vorige.value || toonKruis.value) return []
   const oud = new Set(randen(vorige.value))
-  return route.value.map((s, i) => [s, route.value[(i + 1) % route.value.length]] as [string, string]).filter(([a, b]) => !oud.has(sleutel(a, b)))
+  return kantenVan(route.value).filter(([a, b]) => !oud.has(sleutel(a, b)))
 })
 const weggehaald = computed<[string, string][]>(() => {
   if (!vorige.value || toonKruis.value) return []
   const nu = new Set(randen(route.value))
-  return vorige.value.map((s, i) => [s, vorige.value![(i + 1) % vorige.value!.length]] as [string, string]).filter(([a, b]) => !nu.has(sleutel(a, b)))
+  return kantenVan(vorige.value).filter(([a, b]) => !nu.has(sleutel(a, b)))
 })
 const lijnen = computed(() => {
   const l: { route?: string[]; kanten?: [string, string][]; soort: 'vast' | 'oud' | 'kruis' | 'nieuw' }[] = [{ route: route.value, soort: 'vast' }]

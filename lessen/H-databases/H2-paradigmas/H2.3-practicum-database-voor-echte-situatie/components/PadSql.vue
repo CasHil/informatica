@@ -24,7 +24,7 @@ const klik = computed(() => $clicks.value ?? 0)
 const nu = computed(() => Math.min(klik.value, props.regels.length))
 // De regels komen in de volgorde van het denken; `plek` zegt waar ze in de SQL staan (SELECT staat bovenaan).
 const zichtbaar = computed(() =>
-  props.regels.map((r, i) => ({ ...r, i, plek: r.plek ?? i })).slice(0, nu.value).sort((a, b) => a.plek - b.plek))
+  props.regels.map((r, i) => ({ ...r, i, plek: r.plek ?? i })).slice(0, nu.value).toSorted((a, b) => a.plek - b.plek))
 const actief = computed(() => (nu.value > 0 ? props.regels[nu.value - 1].actief : []))
 const zeg = computed(() => (nu.value > 0 ? props.regels[nu.value - 1].zeg : 'Dit is het pad van de vraag.'))
 const toonUit = computed(() => !!props.uit && klik.value > props.regels.length)

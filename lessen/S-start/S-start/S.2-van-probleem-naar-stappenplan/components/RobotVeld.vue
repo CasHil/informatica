@@ -28,20 +28,18 @@ export function vakNaam(s: { kolom: number; rij: number }) {
 /** Alle standen: voor de eerste opdracht, en na elke opdracht. Na een botsing verandert er niets meer. */
 export function loop(start: Stand, opdrachten: string[], breedte = 5, hoogte = 5): Stand[] {
   const uit: Stand[] = [start]
-  let s = start
-  for (const o of opdrachten) {
-    if (s.botsing) { uit.push(s); continue }
-    if (o === 'draai links') s = { ...s, richting: (s.richting + 3) % 4, hoek: s.hoek - 90 }
-    else if (o === 'draai rechts') s = { ...s, richting: (s.richting + 1) % 4, hoek: s.hoek + 90 }
-    else {
-      const kolom = s.kolom + [0, 1, 0, -1][s.richting]
-      const rij = s.rij + [1, 0, -1, 0][s.richting]
-      if (kolom < 0 || rij < 0 || kolom >= breedte || rij >= hoogte) s = { ...s, botsing: true }
-      else s = { ...s, kolom, rij }
-    }
-    uit.push(s)
-  }
+  for (const opdracht of opdrachten) uit.push(voerUit(uit[uit.length - 1], opdracht, breedte, hoogte))
   return uit
+}
+
+function voerUit(s: Stand, opdracht: string, breedte: number, hoogte: number): Stand {
+  if (s.botsing) return s
+  if (opdracht === 'draai links') return { ...s, richting: (s.richting + 3) % 4, hoek: s.hoek - 90 }
+  if (opdracht === 'draai rechts') return { ...s, richting: (s.richting + 1) % 4, hoek: s.hoek + 90 }
+  const kolom = s.kolom + [0, 1, 0, -1][s.richting]
+  const rij = s.rij + [1, 0, -1, 0][s.richting]
+  const eraf = kolom < 0 || rij < 0 || kolom >= breedte || rij >= hoogte
+  return eraf ? { ...s, botsing: true } : { ...s, kolom, rij }
 }
 </script>
 

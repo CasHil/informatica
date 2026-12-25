@@ -9,6 +9,7 @@
 import { computed, ref } from 'vue'
 import Kaart from './Kaart.vue'
 import { steden, lengte, besteRoute } from './data'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const route = ref<string[]>([])
 const toon = ref<'' | 'beste'>('')
@@ -22,8 +23,8 @@ const nu = computed(() => {
   if (klaar.value) return lengte(route.value)
   let t = 0
   for (let i = 0; i < route.value.length - 1; i++) {
-    const a = steden.find(s => s.id === route.value[i])!
-    const b = steden.find(s => s.id === route.value[i + 1])!
+    const a = vind(steden, s => s.id === route.value[i])
+    const b = vind(steden, s => s.id === route.value[i + 1])
     t += Math.hypot(a.x - b.x, a.y - b.y)
   }
   return t

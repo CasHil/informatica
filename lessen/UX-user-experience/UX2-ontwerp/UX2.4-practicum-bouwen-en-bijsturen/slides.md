@@ -161,7 +161,7 @@ Valt het tegen, dan herhalen we slide 8 klik 1 en 2 samen: bij één wijziging l
 
 # Zo loopt vandaag
 
-<Planning :nu="3" />
+<PlanningUX2 :nu="3" />
 
 <!--
 PLANNING (0:15 tot 0:16). Drie mijlpalen vandaag, op de route: mijlpaal 3 (versie 1 loopt), mijlpaal 4 (test gedaan) en mijlpaal 5 (versie 2 klaar). Ik loop rond en teken af; ik haal niet iedereen. Wie niet is afgetekend, laat het zien aan het begin van UX2.5, en schrijft intussen door.
@@ -265,7 +265,7 @@ Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Noemen
 
 # Volgende les: de eindopdracht
 
-<Planning :nu="4" />
+<PlanningUX2 :nu="4" />
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Volgende les is UX2.5: de eindopdracht, met een verantwoording die je zelf schrijft. Je levert dan je dossier in (reis, schermenlijst, versie 1 en 2, testnotitie) en je schrijft per ontwerpkeuze: wat, voor wie, welk effect en welk bewijs. Dat is mijlpaal 6, en daar hoort een cijfer bij.

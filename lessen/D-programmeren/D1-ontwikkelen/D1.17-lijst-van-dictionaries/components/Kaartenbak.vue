@@ -34,7 +34,8 @@
  * - `uit`: tekst die in deze stap op het scherm komt. `zeg`: wat de docent hardop zegt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useLaatste } from '../../../../../addon/gedeeld/stap'
 
 type Kaart = Record<string, string>
 interface Stap {
@@ -58,17 +59,10 @@ const props = withDefaults(defineProps<{
   kaal?: boolean
 }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length - 1))
+const stap = useStap(props, () => props.stappen.length - 1)
 const nu = computed(() => props.stappen[stap.value])
 
-function laatste<K extends keyof Stap>(veld: K): Stap[K] | undefined {
-  for (let i = stap.value; i >= 0; i--) {
-    if (props.stappen[i][veld] !== undefined) return props.stappen[i][veld]
-  }
-  return undefined
-}
+const laatste = useLaatste(props, stap)
 const code = computed(() => (laatste('code') ?? '').split('\n'))
 const hoogste = computed(() => Math.max(...props.stappen.map(s => (s.code ?? '').split('\n').length)))
 const kaarten = computed(() => laatste('kaarten') ?? [])
@@ -85,16 +79,17 @@ const uitvoer = computed(() => {
 function delen(r: string, i: number) {
   const m = nu.value.markeer
   const actief = code.value.length === 1 || nu.value.regel === i + 1
-  const p = m && actief ? r.indexOf(m) : -1
-  if (p < 0) return [r, '', '']
-  return [r.slice(0, p), m!, r.slice(p + m!.length)]
+  if (!m || !actief || !r.includes(m)) return [r, '', '']
+  const p = r.indexOf(m)
+  return [r.slice(0, p), m, r.slice(p + m.length)]
 }
 function plek(i: number) {
   return `${((i + 0.5) / kolommen.value) * 100}%`
 }
 const wijzerPlek = computed(() => {
   for (let i = stap.value; i >= 0; i--) {
-    if (props.stappen[i].wijzer !== undefined && props.stappen[i].kaart !== undefined) return props.stappen[i].kaart!
+    const { wijzer, kaart } = props.stappen[i]
+    if (wijzer !== undefined && kaart !== undefined) return kaart
   }
   return 0
 })

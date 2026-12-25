@@ -100,7 +100,7 @@
     "kern": "NOT draait een bit om: 0 wordt 1 en 1 wordt 0. Het heeft maar één ingang."
   },
   {
-    "component": "Regels",
+    "component": "LogicaRegels",
     "dia": 11,
     "slug": "voorrang-van-not-and-or",
     "titel": "Voorrang van NOT, AND en OR",
@@ -136,7 +136,7 @@
     "kern": "Vul eerst de waarden in. Reken daarna NOT, dan AND, dan OR uit, één stap per regel."
   },
   {
-    "component": "Regels",
+    "component": "LogicaRegels",
     "dia": 12,
     "slug": "haakjes-in-een-formule",
     "titel": "Haakjes in een formule",
@@ -172,7 +172,7 @@
     "kern": "Reken eerst uit wat tussen de haakjes staat. Een NOT vóór een haakje geldt voor de uitkomst van het hele haakje."
   },
   {
-    "component": "FormuleTabel",
+    "component": "Waarheidstabel",
     "dia": 14,
     "slug": "waarheidstabel-opbouwen",
     "titel": "Een waarheidstabel opbouwen",

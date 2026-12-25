@@ -10,7 +10,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
-import { simuleer } from './slagboomSim'
+import { simuleer } from '../../../../../addon/gedeeld/slagboomSim'
 
 const { $clicks } = useSlideContext()
 const rondes = [3000, 3000, 1000, 250]

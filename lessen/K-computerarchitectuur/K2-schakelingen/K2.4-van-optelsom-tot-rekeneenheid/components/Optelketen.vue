@@ -24,8 +24,8 @@ const { $clicks } = useSlideContext()
 const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 const basis = computed(() => (props.aftrekken ? 1 : 0))
 
-const bitsA = computed(() => [...props.a].reverse().map(Number)) // index 0 = rechts
-const bitsB = computed(() => [...props.b].reverse().map(Number))
+const bitsA = computed(() => [...props.a].toReversed().map(Number)) // index 0 = rechts
+const bitsB = computed(() => [...props.b].toReversed().map(Number))
 const bitsB2 = computed(() => bitsB.value.map(x => (props.aftrekken ? 1 - x : x)))
 const oin0 = computed(() => (props.aftrekken ? 1 : 0))
 
@@ -63,7 +63,7 @@ const regel = computed(() => {
   const A = waarde(bitsA.value)
   const B = waarde(bitsB.value)
   if (s === 0) return `A = ${props.a} (${A}), B = ${props.b} (${B})`
-  if (props.aftrekken && s === 1) return `B omgedraaid: ${[...bitsB2.value].reverse().join('')}. De overdracht van de eerste kolom is 1.`
+  if (props.aftrekken && s === 1) return `B omgedraaid: ${bitsB2.value.toReversed().join('')}. De overdracht van de eerste kolom is 1.`
   const k = Math.min(3, s - basis.value - 1)
   const c = kol.value[k]
   const t = `kolom ${k + 1}: ${bitsA.value[k]} + ${bitsB2.value[k]} + ${c.cin} = ${c.cout}${c.som}, dus som ${c.som} en overdracht ${c.cout}.`
@@ -71,7 +71,7 @@ const regel = computed(() => {
   const rest = c.cout === 1
     ? (props.aftrekken ? ' De overdracht uit de laatste kolom valt weg.' : ' De uitkomst past niet in vier bits: overloop.')
     : ''
-  return `Uitkomst ${[...kol.value].reverse().map(x => x.som).join('')} (${uitkomst.value}).${rest}`
+  return `Uitkomst ${kol.value.toReversed().map(x => x.som).join('')} (${uitkomst.value}).${rest}`
 })
 </script>
 

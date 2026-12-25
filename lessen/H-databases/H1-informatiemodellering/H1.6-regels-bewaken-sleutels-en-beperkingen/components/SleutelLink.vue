@@ -8,6 +8,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(5, Math.max(0, $clicks.value ?? 0)))
@@ -59,7 +60,7 @@ const zin = computed(() => {
       return `Uitlening 1, 2 en 3 wijzen naar een lid dat bestaat. Uitlening ${uitleningen[0][0]} en ${uitleningen[2][0]} wijzen allebei naar ${naam(0)}: meerdere uitleningen mogen naar hetzelfde lid wijzen, want ${naam(0)} mag meer boeken lenen. Uitlening ${uitleningen[1][0]} wijst naar ${naam(1)}.`
     }
     default: {
-      const kapotte = uitleningen.find(u => lidIndex(u[1]) < 0)!
+      const kapotte = vind(uitleningen, u => lidIndex(u[1]) < 0)
       return `Uitlening ${kapotte[0]} heeft lid_id ${kapotte[1]}, maar zo'n lid bestaat niet. De lijn komt nergens uit. Heb je de vreemde sleutel met REFERENCES aan de database verteld, dan weigert de database zo'n rij.`
     }
   }

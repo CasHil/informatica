@@ -111,10 +111,10 @@ const zeg = computed(() => {
   }
   const kant = d.value > 0 ? 'kleiner' : 'groter'
   if (n === 0) return `De start (${s.value}) is niet ${kant} dan de stop (${e.value}). Er komt geen enkel getal uit.`
-  const volgende = getallen.value[n - 1] + d.value
+  const daarna = getallen.value[n - 1] + d.value
   const hoeveel = n === 1 ? '1 getal' : `${n} getallen`
-  if (volgende === e.value) return `Het volgende getal is ${volgende}: dat is de stop, en die doet niet mee. Klaar: ${hoeveel}.`
-  return `Het volgende getal is ${volgende}. Dat is niet ${kant} dan de stop (${e.value}). Klaar: ${hoeveel}.`
+  if (daarna === e.value) return `Het volgende getal is ${daarna}: dat is de stop, en die doet niet mee. Klaar: ${hoeveel}.`
+  return `Het volgende getal is ${daarna}. Dat is niet ${kant} dan de stop (${e.value}). Klaar: ${hoeveel}.`
 })
 
 // Knoppen in de vrije stand.

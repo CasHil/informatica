@@ -11,7 +11,7 @@
  * Voor de standaardrijen zijn dat er 8.
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   links?: number[]
@@ -67,9 +67,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const totaal = computed(() => props.links.length + props.rechts.length)
 const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))

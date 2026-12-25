@@ -18,7 +18,8 @@
  * onderdeel schrijft dat getal ook in het attribuut `data-klikken`.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { coderegels, kleurPython } from '../../../../../addon/gedeeld/python'
+import { useBeeld } from '../../../../../addon/gedeeld/stap'
 
 type Op = '>=' | '>' | '<=' | '<' | '==' | '!='
 interface Poort { op?: Op; grens?: number; uit: string; regel?: number; uitRegel?: number; anders?: boolean }
@@ -62,54 +63,55 @@ interface Beeld {
   zeg: string
 }
 
-const beelden = computed<Beeld[]>(() => {
+type Uitkomst = Beeld['uitkomst']
+
+const regelsVan = ({ regel = 0, uitRegel = 0 }: Poort) => [regel, uitRegel]
+
+const telRegels = (n: number) => `${n} ${n === 1 ? 'regel' : 'regels'}`
+
+function naVraag(i: number, v: number, goed: boolean, eerder: number[]): Partial<Beeld> {
   const P = props.poorten
-  const leeg = () => P.map(() => undefined as boolean | undefined)
-  const uit: Beeld[] = [{ waarde: null, plek: 'weg', inBak: false, uitkomst: leeg(), bakjes: [], stop: -1, nu: [],
-    zeg: 'Eerst voorspellen: waar komt de munt terecht?' }]
-  for (const v of props.waarden) {
-    const uitkomst = leeg()
-    const bakjes: number[] = []
-    const beeld = (b: Partial<Beeld>): Beeld => ({ waarde: v, plek: 'top', inBak: false, uitkomst: [...uitkomst],
-      bakjes: [...bakjes], stop: -1, nu: [], zeg: '', ...b })
-    uit.push(beeld({ nu: [props.invoerRegel], zeg: `Ik typ ${v}. In het vakje ${props.variabele} zit nu ${v}.` }))
-    uit.push(beeld({ plek: 0, nu: [P[0].regel ?? 0], zeg: `De eerste vraag: is ${som(P[0], v)}?` }))
-    for (let i = 0; i < P.length; i++) {
-      const goed = test(P[i], v)
-      uitkomst[i] = goed
-      const was = `${som(P[i], v)} is ${goed ? 'True' : 'False'}.`
-      if (goed) bakjes.push(i)
-      if (goed && props.soort === 'elif') {
-        uit.push(beeld({ plek: i, inBak: true, stop: i, nu: [P[i].uitRegel ?? 0],
-          zeg: `${was} Dit blok draait. De rest slaat Python over.` }))
-        break
-      }
-      const j = i + 1
-      if (j < P.length && P[j].anders) {
-        bakjes.push(j)
-        uit.push(beeld({ plek: j, inBak: true, stop: j, nu: [P[j].regel ?? 0, P[j].uitRegel ?? 0],
-          zeg: `${was} Geen vraag was True: het blok onder else draait.` }))
-        break
-      }
-      if (j < P.length) {
-        uit.push(beeld({ plek: j, nu: [P[j].regel ?? 0],
-          zeg: `${was}${goed ? ' Dit blok draait.' : ''} De volgende vraag: is ${som(P[j], v)}?` }))
-        continue
-      }
-      const n = bakjes.length
-      uit.push(beeld({ plek: 'einde',
-        zeg: `${was}${goed ? ' Dit blok draait.' : ''} Einde. Op het scherm: ${n} ${n === 1 ? 'regel' : 'regels'}.` }))
-    }
+  const was = `${som(P[i], v)} is ${goed ? 'True' : 'False'}.`
+  const bakjes = goed ? [...eerder, i] : eerder
+  if (goed && props.soort === 'elif') {
+    return { plek: i, inBak: true, bakjes, stop: i, nu: regelsVan(P[i]).slice(1), zeg: `${was} Dit blok draait. De rest slaat Python over.` }
+  }
+  const j = i + 1
+  const volgende = P[j]
+  if (volgende?.anders) {
+    return { plek: j, inBak: true, bakjes: [...bakjes, j], stop: j, nu: regelsVan(volgende),
+      zeg: `${was} Geen vraag was True: het blok onder else draait.` }
+  }
+  const draait = goed ? ' Dit blok draait.' : ''
+  if (volgende) return { plek: j, bakjes, nu: regelsVan(volgende).slice(0, 1), zeg: `${was}${draait} De volgende vraag: is ${som(volgende, v)}?` }
+  return { plek: 'einde', bakjes, zeg: `${was}${draait} Einde. Op het scherm: ${telRegels(bakjes.length)}.` }
+}
+
+function ronde(v: number): Beeld[] {
+  const P = props.poorten
+  let uitkomst: Uitkomst = P.map(() => undefined)
+  const beeld = (b: Partial<Beeld>): Beeld => ({ waarde: v, plek: 'top', inBak: false, uitkomst, bakjes: [], stop: -1, nu: [], zeg: '', ...b })
+  const uit = [
+    beeld({ nu: [props.invoerRegel], zeg: `Ik typ ${v}. In het vakje ${props.variabele} zit nu ${v}.` }),
+    beeld({ plek: 0, nu: [P[0].regel ?? 0], zeg: `De eerste vraag: is ${som(P[0], v)}?` }),
+  ]
+  for (let i = 0; i < P.length && uit[uit.length - 1].stop < 0; i++) {
+    const goed = test(P[i], v)
+    uitkomst = uitkomst.with(i, goed)
+    uit.push(beeld(naVraag(i, v, goed, uit[uit.length - 1].bakjes)))
   }
   return uit
-})
+}
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
-const beeld = computed(() => beelden.value[stap.value])
+const beelden = computed<Beeld[]>(() => [
+  { waarde: null, plek: 'weg', inBak: false, uitkomst: props.poorten.map(() => undefined), bakjes: [], stop: -1, nu: [],
+    zeg: 'Eerst voorspellen: waar komt de munt terecht?' },
+  ...props.waarden.flatMap(ronde),
+])
 
-const codeRegels = computed(() => (props.code ?? '').replace(/\n$/, '').split('\n'))
+const { beeld } = useBeeld(props, beelden)
+
+const codeRegels = computed(() => coderegels(props.code ?? ''))
 const overgeslagen = computed(() => {
   const b = beeld.value
   const uit: number[] = []
@@ -121,12 +123,7 @@ const overgeslagen = computed(() => {
 })
 const scherm = computed(() => beeld.value.bakjes.map(i => props.poorten[i].uit))
 
-const WOORDEN = /\b(if|else|elif|and|or|not|True|False)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  return veilig.split(/("[^"]*")/).map((d, i) =>
-    i % 2 ? `<span class="so-tekst">${d}</span>` : d.replace(WOORDEN, '<b>$1</b>')).join('')
-}
+const kleur = (regel: string) => kleurPython(regel, 'so')
 
 const y = (i: number) => 82 + i * 72
 const yEinde = computed(() => y(props.poorten.length) - 22)
@@ -167,7 +164,7 @@ function rij(i: number) {
           <span class="so-bron" v-html="kleur(r) || '&nbsp;'" />
         </div>
       </div>
-      <div class="so-scherm">
+      <div class="so-scherm les-scherm">
         <div v-for="(u, i) in scherm" :key="i" class="so-uit">{{ u }}</div>
         <div v-if="!scherm.length" class="so-uit">&nbsp;</div>
       </div>
@@ -231,12 +228,8 @@ function rij(i: number) {
 .so-tekst { color: var(--c-moss); }
 .so-regel.is-nu .so-tekst { color: var(--c-forest); }
 .so-scherm {
-  font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.45;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 8px 14px;
   min-height: 68px;
 }

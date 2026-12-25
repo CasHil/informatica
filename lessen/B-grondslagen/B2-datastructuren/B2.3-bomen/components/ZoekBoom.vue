@@ -18,7 +18,8 @@
  * Telregel (B2.1): een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap.
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 interface Markering { knopen: number[]; tekst: string }
 interface Beeld {
@@ -43,6 +44,17 @@ const props = withDefaults(defineProps<{
 
 interface Knoop { w: number; links: Knoop | null; rechts: Knoop | null; diepte: number; idx: number }
 
+function voegIn(wortel: Knoop, k: Knoop) {
+  let h = wortel
+  for (;;) {
+    k.diepte += 1
+    const kant = k.w < h.w ? 'links' : 'rechts'
+    const verder = h[kant]
+    if (!verder) { h[kant] = k; return }
+    h = verder
+  }
+}
+
 /** Bouw de boom door de getallen in volgorde in te voegen. Gelijke getallen gaan naar rechts. */
 function bouw(vol: number[]) {
   let wortel: Knoop | null = null
@@ -51,12 +63,7 @@ function bouw(vol: number[]) {
     const k: Knoop = { w, links: null, rechts: null, diepte: 0, idx: 0 }
     alle.push(k)
     if (!wortel) { wortel = k; continue }
-    let h = wortel
-    for (;;) {
-      k.diepte += 1
-      if (w < h.w) { if (!h.links) { h.links = k; break } h = h.links }
-      else { if (!h.rechts) { h.rechts = k; break } h = h.rechts }
-    }
+    voegIn(wortel, k)
   }
   let teller = 0
   const loop = (k: Knoop | null) => {
@@ -101,10 +108,13 @@ function zinVoorPad(doel: number, pad: number[], gevonden: number | null, voeg: 
   return delen.join(' ')
 }
 
+function leeg(tekst: string, zicht: number[]): Beeld {
+  return { zicht, pad: [], nieuw: [], gevonden: null, tekst, stappen: null, totaal: null }
+}
+
 const beelden = computed<Beeld[]>(() => {
   const uit: Beeld[] = []
   const alle = new Set(props.waarden)
-  const leeg = (tekst: string, zicht: number[]): Beeld => ({ zicht, pad: [], nieuw: [], gevonden: null, tekst, stappen: null, totaal: null })
   const zoekScenes = () => {
     for (const d of props.zoek) {
       const r = route(d, alle)
@@ -155,8 +165,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), beelden.value.length - 1))
+const stap = useStap({ at: 1 }, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 
 // Smal scherm: de boom krijgt de breedte van het scherm en de knopen worden smaller (op 960 breed: de oude maten).
@@ -171,7 +180,7 @@ const posities = computed(() => boom.value.alle.map(k => ({
   x: (k.idx + 0.5) * (BREEDTE.value / n.value),
   y: k.diepte * niveau.value + 2,
 })))
-const pos = (w: number) => posities.value.find(p => p.k.w === w)!
+const pos = (w: number) => vind(posities.value, p => p.k.w === w)
 const kanten = computed(() => {
   const uit: { sleutel: string; x1: number; y1: number; x2: number; y2: number }[] = []
   for (const p of posities.value) {

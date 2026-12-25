@@ -57,36 +57,32 @@ const teken = (n: number) => (n < 0 ? `−${Math.abs(n)}` : String(n))
 const S = 280
 const sx = (v: number) => 20 + ((v + 0.5) / 2) * (S - 40)
 const sy = (v: number) => S - 20 - ((v + 0.5) / 2) * (S - 40)
+const inVierkant = (v: number) => v >= -0.5 - 1e-9 && v <= 1.5 + 1e-9
+const zelfdePunt = (p: [number, number], q: [number, number]) => Math.abs(p[0] - q[0]) < 1e-6 && Math.abs(p[1] - q[1]) < 1e-6
 /** Punten van de lijn w1·x1 + w2·x2 + b = 0 binnen het vierkant. */
 const lijn = computed(() => {
-  const pts: [number, number][] = []
-  const lo = -0.5
-  const hi = 1.5
   const A = w1.value
   const B = w2.value
   const C = b.value
-  if (A === 0 && B === 0) return null
-  // Snijpunten met de vier randen.
-  const kandidaten: [number, number][] = []
-  if (B !== 0) {
-    for (const x of [lo, hi]) { const y = -(A * x + C) / B; if (y >= lo - 1e-9 && y <= hi + 1e-9) kandidaten.push([x, y]) }
-  }
-  if (A !== 0) {
-    for (const y of [lo, hi]) { const x = -(B * y + C) / A; if (x >= lo - 1e-9 && x <= hi + 1e-9) kandidaten.push([x, y]) }
-  }
-  for (const k of kandidaten) if (!pts.some(p => Math.abs(p[0] - k[0]) < 1e-6 && Math.abs(p[1] - k[1]) < 1e-6)) pts.push(k)
+  const randen = [-0.5, 1.5]
+  const snijpunten: [number, number][] = [
+    ...(B === 0 ? [] : randen.map((x): [number, number] => [x, -(A * x + C) / B])),
+    ...(A === 0 ? [] : randen.map((y): [number, number] => [-(B * y + C) / A, y])),
+  ]
+  const pts: [number, number][] = []
+  for (const k of snijpunten.filter(p => p.every(inVierkant))) if (!pts.some(p => zelfdePunt(p, k))) pts.push(k)
   return pts.length >= 2 ? pts : null
 })
+const somVan = (p: [number, number]) => w1.value * p[0] + w2.value * p[1] + b.value
 const gebied = computed(() => {
   // Het deel van het vierkant waar de uitvoer 1 is, als veelhoek (afknippen van het vierkant).
   const hoeken: [number, number][] = [[-0.5, -0.5], [1.5, -0.5], [1.5, 1.5], [-0.5, 1.5]]
-  const f = (p: [number, number]) => w1.value * p[0] + w2.value * p[1] + b.value
   const uit: [number, number][] = []
   for (let i = 0; i < 4; i++) {
     const p = hoeken[i]
     const q = hoeken[(i + 1) % 4]
-    const fp = f(p)
-    const fq = f(q)
+    const fp = somVan(p)
+    const fq = somVan(q)
     if (fp > 0) uit.push(p)
     if ((fp > 0) !== (fq > 0)) {
       const t = fp / (fp - fq)

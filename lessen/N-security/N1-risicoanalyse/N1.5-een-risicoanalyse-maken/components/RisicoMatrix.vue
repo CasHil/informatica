@@ -42,7 +42,7 @@ const CH = computed(() => (smal.value ? 76 : 90))
 const RIJ = 54
 
 const volgorde = computed(() =>
-  [...props.zorgen].sort((a, b) => b.kans * b.gevolg - a.kans * a.gevolg || a.letter.localeCompare(b.letter)),
+  props.zorgen.toSorted((a, b) => b.kans * b.gevolg - a.kans * a.gevolg || a.letter.localeCompare(b.letter)),
 )
 function rij(z: Zorg) {
   const i = fase.value >= 4 ? volgorde.value.findIndex((v) => v.letter === z.letter) : props.zorgen.indexOf(z)

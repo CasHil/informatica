@@ -10,6 +10,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 
@@ -54,7 +55,7 @@ const dictTekst = computed(() => {
 
 /** Wat `leerling[1]` en `leerling["klas"]` opleveren, uitgerekend uit de velden. */
 const opIndex = computed(() => py(velden.value[1].waarde))
-const opNaam = computed(() => py(velden.value.find((v) => v.naam === 'klas')!.waarde))
+const opNaam = computed(() => py(vind(velden.value, (v) => v.naam === 'klas').waarde))
 
 const toonNamen = computed(() => stap.value >= 1)
 const toonTypen = computed(() => stap.value >= 2)

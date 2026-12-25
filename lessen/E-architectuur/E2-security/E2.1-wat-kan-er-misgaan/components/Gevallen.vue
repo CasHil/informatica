@@ -9,11 +9,12 @@
  * `begin` is het stadium bij klik 0; de slide krijgt `clicks:` gelijk aan het aantal
  * stadia dat nog volgt. Slide A: begin 0, clicks 2. Slide B: begin 2, clicks 3.
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { useBreedte } from '../../../../../addon/gedeeld/podium'
 
 // Narrow stage (phone): the three groups become rows, the three layers columns.
-const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const breedte = useBreedte()
 const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ begin?: number }>(), { begin: 0 })
 

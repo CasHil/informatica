@@ -81,7 +81,7 @@ const panelen = [
   { id: 'xml', titel: 'XML', noot: ['4 keer', 'Eén lijst in Sam'] },
 ]
 
-const regels = (id: string) => (k.value === 3 ? (genest as any)[id] : (vlak as any)[id]) as Regel[]
+const regels = (id: string): Regel[] => (k.value === 3 ? genest : vlak)[id as keyof typeof vlak]
 const stuk = (s: Stuk) => (typeof s === 'string' ? { t: s, s: '' } : { t: s[0], s: s[1] })
 const aan = (sleutel: string) =>
   (k.value === 1 && sleutel === 'waarde') || (k.value === 2 && sleutel === 'naam') ||

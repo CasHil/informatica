@@ -8,12 +8,13 @@
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { berichten, hefbomen } from './berichten'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const { $clicks } = useSlideContext()
 const klik = computed(() => $clicks.value ?? 0)
 const rijen = computed(() => berichten.filter(b => b.nr <= 6))
 function heeft(nr: number, h: string) {
-  const b = berichten.find(x => x.nr === nr)!
+  const b = vind(berichten, x => x.nr === nr)
   const alle = [b.kop, ...b.regels.flatMap(r => r.delen)]
   return alle.some(d => d?.hefboom === h)
 }

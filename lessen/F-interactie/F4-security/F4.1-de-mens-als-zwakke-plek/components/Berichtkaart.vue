@@ -16,6 +16,7 @@
 import { computed, ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { berichten } from './berichten'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{
   nr: number
@@ -25,7 +26,7 @@ const props = withDefaults(defineProps<{
 }>(), { modus: 'oordeel', namen: false, at: 1 })
 
 const { $clicks } = useSlideContext()
-const bericht = computed(() => berichten.find(b => b.nr === props.nr)!)
+const bericht = computed(() => vind(berichten, b => b.nr === props.nr))
 
 // Elk stukje met een hint krijgt een volgnummer, in leesvolgorde.
 const regels = computed(() => {
@@ -39,13 +40,10 @@ const regels = computed(() => {
   return { kop, regels: uit }
 })
 const aanwijzingen = computed(() => {
-  const lijst: { i: number; hint: string; hefboom?: string }[] = []
-  const r = regels.value
-  if (r.kop && r.kop.i >= 0) lijst.push({ i: r.kop.i, hint: r.kop.hint!, hefboom: r.kop.hefboom })
-  for (const regel of r.regels) {
-    for (const d of regel.delen) if (d.i >= 0) lijst.push({ i: d.i, hint: d.hint!, hefboom: d.hefboom })
-  }
-  return lijst.sort((a, b) => a.i - b.i)
+  const { kop, regels: rest } = regels.value
+  return [kop ?? [], rest.flatMap(r => r.delen)].flat()
+    .flatMap(({ i, hint, hefboom }) => (hint ? [{ i, hint, hefboom }] : []))
+    .toSorted((a, b) => a.i - b.i)
 })
 const aantal = computed(() => aanwijzingen.value.length)
 
