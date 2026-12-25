@@ -23,7 +23,7 @@ import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
 import { kiesChromium } from './chromium.mjs'
 import { THEMA } from './paden.mjs'
-import { KOP, PORTFOLIO, kopDeel } from './kop.mjs'
+import { KOP, PORTFOLIO, PRIVACY, kopDeel } from './kop.mjs'
 import { eindtermenLijst, eindtermenVanLes, introVanLesplan, leesDomein, linkLessen, voorkennisLijst } from './eindtermen.ts'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -309,7 +309,7 @@ ${KOP}
 ${inhoud}
 </main>
 <footer class="voet">
-<p>Lessen van <a href="${PORTFOLIO}" hreflang="nl">Casper Hildebrand</a>. ${licentieZin}</p>
+<p>Lessen van <a href="${PORTFOLIO}" hreflang="nl">Casper Hildebrand</a>. ${licentieZin} <a href="${PRIVACY}" hreflang="nl">Privacy</a>.</p>
 </footer>
 </body>
 </html>
