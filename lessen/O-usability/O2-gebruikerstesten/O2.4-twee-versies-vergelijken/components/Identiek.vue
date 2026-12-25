@@ -7,20 +7,13 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { toevalUit } from '../../../../../addon/gedeeld/toeval'
 
 const N = 10
 const KANS = 2 / 3
 const RONDES = [1, 2, 3, 10, 100, 1000]
 
-function mulberry32(a: number) {
-  return () => {
-    a |= 0; a = (a + 0x6D2B79F5) | 0
-    let t = Math.imul(a ^ (a >>> 15), 1 | a)
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
-const rnd = mulberry32(99)
+const rnd = toevalUit(99)
 const alle: { a: number; b: number }[] = []
 for (let i = 0; i < 1000; i++) {
   let a = 0

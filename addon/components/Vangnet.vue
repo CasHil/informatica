@@ -20,7 +20,7 @@
  * - `maat`: lettergrootte van de code in px. `kolommen`: de verdeling code en tests.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../gedeeld/stap'
 
 interface Test { t: string; s?: 'goed' | 'fout' | 'open'; kreeg?: string }
 interface Stand { code: string; tests: Test[]; zeg?: string; start?: number }
@@ -37,9 +37,7 @@ const props = withDefaults(defineProps<{
 // the code column is never narrower than its longest line (otherwise the end of a line is cut off)
 const codeKolom = computed(() => props.kolommen.replace(/^minmax\(0,/, 'minmax(min-content,'))
 
-const { $clicks } = useSlideContext()
-const nr = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.standen.length - 1))
+const nr = useStap(props, () => props.standen.length - 1)
 const stand = computed(() => props.standen[nr.value])
 
 const regels = computed(() => {
@@ -82,7 +80,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
         <span class="vn-wat">{{ t.t }}<span v-if="t.s === 'fout' && t.kreeg" class="vn-kreeg">gekregen: {{ t.kreeg }}</span></span>
       </div>
     </div>
-    <p class="vn-zeg">{{ stand.zeg ?? '&nbsp;' }}</p>
+    <p class="vn-zeg les-zeg">{{ stand.zeg ?? '&nbsp;' }}</p>
   </div>
 </template>
 
@@ -145,12 +143,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
 .vn-wat { display: flex; flex-direction: column; white-space: pre; }
 .vn-kreeg { font-family: var(--f-sans); font-size: 15px; }
 .slidev-layout p.vn-zeg {
-  grid-column: 1 / -1;
   font-size: 21px;
-  line-height: 1.3;
-  min-height: 2.6em;
-  margin: 0;
-  max-width: none;
 }
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */

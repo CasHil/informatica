@@ -26,17 +26,26 @@ for (let i = 0; i < N; i++) {
 }
 for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [ALLE[i], ALLE[j]] = [ALLE[j], ALLE[i]] }
 
-/** Least squares polynomial of the given degree (tiny ridge term keeps few points solvable). */
-function pas(punten: Punt[], graad: number): number[] {
-  const n = graad + 1
-  const A = Array.from({ length: n }, () => Array(n).fill(0))
-  const b = Array(n).fill(0)
+type Stelsel = { A: number[][]; b: number[] }
+const nullen = (n: number) => Array.from({ length: n }, () => 0)
+
+function stelOp(punten: Punt[], n: number): Stelsel {
+  const A = Array.from({ length: n }, () => nullen(n))
+  const b = nullen(n)
   for (const p of punten) {
     const t = p.x / 5 - 1
     const f = Array.from({ length: n }, (_, k) => t ** k)
-    for (let i = 0; i < n; i++) { b[i] += f[i] * p.y; for (let j = 0; j < n; j++) A[i][j] += f[i] * f[j] }
+    f.forEach((fi, i) => {
+      b[i] += fi * p.y
+      f.forEach((fj, j) => { A[i][j] += fi * fj })
+    })
   }
   for (let i = 0; i < n; i++) A[i][i] += 1e-4
+  return { A, b }
+}
+
+function veeg({ A, b }: Stelsel) {
+  const n = b.length
   for (let c = 0; c < n; c++) {
     let m = c
     for (let r = c + 1; r < n; r++) if (Math.abs(A[r][c]) > Math.abs(A[m][c])) m = r
@@ -47,7 +56,13 @@ function pas(punten: Punt[], graad: number): number[] {
       b[r] -= q * b[c]
     }
   }
-  const w = Array(n).fill(0)
+}
+
+function pas(punten: Punt[], graad: number): number[] {
+  const n = graad + 1
+  const { A, b } = stelOp(punten, n)
+  veeg({ A, b })
+  const w = nullen(n)
   for (let i = n - 1; i >= 0; i--) {
     let s = b[i]
     for (let k = i + 1; k < n; k++) s -= A[i][k] * w[k]

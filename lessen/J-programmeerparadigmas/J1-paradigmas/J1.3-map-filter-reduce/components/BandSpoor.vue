@@ -19,7 +19,7 @@ import { useSlideContext } from '@slidev/client'
 const props = withDefaults(defineProps<{
   soort: 'map' | 'filter' | 'reduce'
   naam: string
-  fn: (...a: any[]) => any
+  fn: (...a: number[]) => number | boolean
   items: number[]
   start?: number
   at?: number
@@ -36,11 +36,11 @@ function py(v: unknown) {
 }
 
 const rondes = computed(() => {
-  const uit: { aanroep: string; uitkomst: any; stand?: number }[] = []
+  const uit: { aanroep: string; uitkomst: number | boolean; stand?: number }[] = []
   let stand = props.start
   for (const x of props.items) {
     if (props.soort === 'reduce') {
-      const nieuw = props.fn(stand, x)
+      const nieuw = Number(props.fn(stand, x))
       uit.push({ aanroep: `${props.naam}(${stand}, ${x})`, uitkomst: nieuw, stand: nieuw })
       stand = nieuw
     }

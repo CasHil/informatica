@@ -1,77 +1,167 @@
-// WCAG AA text contrast, evaluated in the page (page.evaluate(readFileSync(this file))). For every
-// visible element with its own text: the text colour (with opacity) against what is really painted
-// behind it (HTML backgrounds and SVG shape fills, via elementsFromPoint), at the rendered font size.
-// Large text (24px, or 18.66px bold) needs 3:1, other text 4.5:1. Disabled controls are exempt, and so is anything inside [data-bewust-slecht]: a bad design that a
-// usability lesson shows on purpose.
-// Text over a photo, a canvas or a blended layer (mix-blend-mode) is skipped. Returns the failures. Used by vis-test.mjs and kiek.mjs.
-(() => {
-  const parse = (c) => { const m = c && c.match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number); return [p[0], p[1], p[2], p.length > 3 ? p[3] : 1] }
-  const over = (top, bot) => { const a = top[3]; return [top[0] * a + bot[0] * (1 - a), top[1] * a + bot[1] * (1 - a), top[2] * a + bot[2] * (1 - a), 1] }
-  const lum = (c) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4 }; return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]) }
-  const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05) }
-  const hex = (c) => '#' + c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')
-  const opac = (el) => { let o = 1; for (let e = el; e && e.nodeType === 1; e = e.parentElement) o *= Number(getComputedStyle(e).opacity); return o }
-  const zichtbaar = (el) => { for (let e = el; e && e.nodeType === 1; e = e.parentElement) { const s = getComputedStyle(e); if (s.display === 'none' || s.visibility === 'hidden') return false } return true }
-  const sel = (el) => { const d = []; for (let e = el; e && e.nodeType === 1 && d.length < 4; e = e.parentElement) d.unshift(e.tagName.toLowerCase() + (e.classList.length ? '.' + [...e.classList].slice(0, 2).join('.') : '')); return d.join(' > ') }
-  const comp = (el) => { for (let e = el; e; e = e.parentElement) { const c = e.getAttribute && (e.getAttribute('data-v-comp') || null); if (c) return c } return null }
-  const s0 = (el) => { const st = getComputedStyle(el); return st.clip === 'rect(0px, 0px, 0px, 0px)' || st.clipPath === 'inset(50%)' || el.closest('.sr-only, .slidev-icon-btn, .slidev-nav, #slidev-goto-dialog') }
-  // elementsFromPoint skips elements with pointer-events: none, but they are still painted: switch it off while measuring.
-  const pe = document.createElement('style'); pe.textContent = '* { pointer-events: auto !important }'; document.head.appendChild(pe)
-  const uit = []
-  const SHAPES = new Set(['rect', 'circle', 'ellipse', 'path', 'polygon'])
-  const els = [...document.querySelectorAll('body *')].filter((el) => [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim().length > 0) && !['SCRIPT', 'STYLE', 'TITLE', 'OPTION', 'NOSCRIPT'].includes(el.tagName))
-  for (const el of els) {
-    if (!zichtbaar(el)) continue
-    if (el.closest('[disabled], [aria-disabled="true"], .slidev-nav, nav.slidev-nav')) continue
-    if (el.closest('[data-bewust-slecht]')) continue // a bad design shown on purpose (usability lessons)
-    const r = el.getBoundingClientRect(); if (r.width < 2 || r.height < 2 || s0(el) || r.bottom < 0 || r.right < 0 || r.top > innerHeight || r.left > innerWidth) continue
-    const s = getComputedStyle(el)
-    const isSvg = el instanceof SVGElement
-    let fg = parse(isSvg ? (s.fill && s.fill.startsWith('rgb') ? s.fill : s.color) : s.color); if (!fg) continue
-    const o = opac(el) * (isSvg ? Number(s.fillOpacity || 1) : 1)
-    fg = [fg[0], fg[1], fg[2], fg[3] * o]
-    if (fg[3] < 0.05) continue
-    // what is painted behind the text, from top to bottom
-    // the first line box: an inline element that wraps has a bounding box whose middle can fall between its lines
-    const r1 = el.getClientRects()[0] ?? r
-    const x = Math.min(innerWidth - 1, Math.max(0, r1.left + Math.min(r1.width / 2, 12))), y = Math.min(innerHeight - 1, Math.max(0, r1.top + r1.height / 2))
-    const stapel = document.elementsFromPoint(x, y)
-    const lagen = []
-    let i = stapel.indexOf(el); if (i < 0) i = 0
-    let beeld = false
-    for (const e of stapel.slice(i)) {
-      if (e !== el && el.contains(e)) continue
-      const es = getComputedStyle(e)
-      if (es.mixBlendMode && es.mixBlendMode !== 'normal') { beeld = true; break } // blended colours can't be computed here: skip
-      if (es.backgroundImage && es.backgroundImage !== 'none' && !(e instanceof SVGElement)) { if (!/gradient/.test(es.backgroundImage)) beeld = true }
-      let c = null
-      if (e instanceof SVGElement) { if (SHAPES.has(e.tagName) && es.fill.startsWith('rgb')) c = parse(es.fill); if (c) c[3] *= Number(es.fillOpacity || 1) * opac(e) }
-      else if (e.tagName === 'IMG' || e.tagName === 'CANVAS' || e.tagName === 'VIDEO') { beeld = true; break }
-      else {
-        // a ::before or ::after with a background (a marker, a highlight) paints just above the element's own background
-        for (const ps of ['::after', '::before']) {
-          const p = getComputedStyle(e, ps)
-          const breed = parseFloat(p.width), hoog = parseFloat(p.height), er = e.getBoundingClientRect()
-          if (p.content && p.content !== 'none' && p.display !== 'none' && breed >= er.width * 0.6 / ((er.width / (e.offsetWidth || er.width)) || 1) && hoog >= 8) { const pc = parse(p.backgroundColor); if (pc && pc[3] > 0) { pc[3] *= opac(e) * Number(p.opacity); lagen.push(pc) } }
-        }
-        if (lagen.length && lagen[lagen.length - 1][3] >= 0.999) break
-        c = parse(es.backgroundColor); if (c) c[3] *= opac(e)
-      }
-      if (c && c[3] > 0) { lagen.push(c); if (c[3] >= 0.999) break }
-    }
-    if (beeld) continue
-    let bg = [255, 255, 255, 1]
-    for (const l of lagen.reverse()) bg = over(l, bg)
-    const kleur = over(fg, bg)
-    const rr = ratio(kleur, bg)
-    let schaal = 1
-    if (isSvg && el.getScreenCTM) { const m = el.getScreenCTM(); if (m) schaal = Math.hypot(m.a, m.b) } else if (el.offsetHeight) schaal = r.height / el.offsetHeight
-    const px = parseFloat(s.fontSize) * schaal
-    const vet = Number(s.fontWeight) >= 700
-    const groot = px >= 24 || (vet && px >= 18.66)
-    const nodig = groot ? 3 : 4.5
-    if (rr + 0.005 < nodig) uit.push({ tekst: el.textContent.trim().slice(0, 60), doel: sel(el), fg: hex(kleur), fgEigen: s.color, opacity: +o.toFixed(2), bg: hex(bg), ratio: +rr.toFixed(2), nodig, px: +px.toFixed(1) })
+// WCAG AA text contrast (https://www.w3.org/TR/WCAG21/#contrast-minimum), evaluated in the page
+// (page.evaluate(readFileSync(this file))). Returns the texts that fail. Used by vis-test.mjs and kiek.mjs.
+'use strict'
+
+const NOOIT_TEKST = new Set(['SCRIPT', 'STYLE', 'TITLE', 'OPTION', 'NOSCRIPT'])
+const GEEN_EIS = '[disabled], [aria-disabled="true"], .slidev-nav, [data-bewust-slecht]'
+const BUITEN_BEELD = '.sr-only, .slidev-icon-btn, .slidev-nav, #slidev-goto-dialog'
+const SVG_VLAKKEN = new Set(['rect', 'circle', 'ellipse', 'path', 'polygon'])
+const FOTO_ACHTIG = new Set(['IMG', 'CANVAS', 'VIDEO'])
+const WIT = [255, 255, 255, 1]
+
+function leesKleur(css) {
+  const m = css?.match(/rgba?\(([^)]+)\)/)
+  if (!m) return null
+  const [rood, groen, blauw, dekking = 1] = m[1].split(/[ ,/]+/).filter(Boolean).map(Number)
+  return [rood, groen, blauw, dekking]
+}
+
+function metDekking(kleur, factor) {
+  return kleur && [kleur[0], kleur[1], kleur[2], kleur[3] * factor]
+}
+
+const isDicht = (kleur) => !!kleur && kleur[3] >= 0.999
+const isZichtbaar = (kleur) => !!kleur && kleur[3] > 0
+
+function mengOver(boven, onder) {
+  const a = boven[3]
+  return [...[0, 1, 2].map((k) => boven[k] * a + onder[k] * (1 - a)), 1]
+}
+
+function lineair(kanaal) {
+  const v = kanaal / 255
+  return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4
+}
+
+const helderheid = (c) => 0.2126 * lineair(c[0]) + 0.7152 * lineair(c[1]) + 0.0722 * lineair(c[2])
+
+function verhouding(a, b) {
+  const x = helderheid(a)
+  const y = helderheid(b)
+  return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05)
+}
+
+const alsHex = (c) => '#' + c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')
+
+function metOuders(el) {
+  const rij = []
+  for (let e = el; e?.nodeType === 1; e = e.parentElement) rij.push(e)
+  return rij
+}
+
+const dekkingVan = (el) => metOuders(el).reduce((o, e) => o * Number(getComputedStyle(e).opacity), 1)
+
+function isVerborgen(el) {
+  return metOuders(el).some((e) => {
+    const s = getComputedStyle(e)
+    return s.display === 'none' || s.visibility === 'hidden'
+  })
+}
+
+const naamVan = (el) => [el.tagName.toLowerCase(), ...[...el.classList].slice(0, 2)].join('.')
+const padNaar = (el) => metOuders(el).slice(0, 4).toReversed().map(naamVan).join(' > ')
+
+function heeftEigenTekst(el) {
+  return !NOOIT_TEKST.has(el.tagName) && [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim().length > 0)
+}
+
+function isAlleenVoorSchermlezer(el) {
+  const st = getComputedStyle(el)
+  return st.clip === 'rect(0px, 0px, 0px, 0px)' || st.clipPath === 'inset(50%)' || !!el.closest(BUITEN_BEELD)
+}
+
+function valtInBeeld(r) {
+  return r.width >= 2 && r.height >= 2 && r.bottom >= 0 && r.right >= 0 && r.top <= innerHeight && r.left <= innerWidth
+}
+
+const teToetsen = (el) => heeftEigenTekst(el) && !isVerborgen(el) && !el.closest(GEEN_EIS)
+  && valtInBeeld(el.getBoundingClientRect()) && !isAlleenVoorSchermlezer(el)
+
+function tekstKleur(el) {
+  const s = getComputedStyle(el)
+  if (!(el instanceof SVGElement)) return metDekking(leesKleur(s.color), dekkingVan(el))
+  return metDekking(leesKleur(s.fill?.startsWith('rgb') ? s.fill : s.color), dekkingVan(el) * Number(s.fillOpacity || 1))
+}
+
+function markeerLaag(e, pseudo) {
+  const p = getComputedStyle(e, pseudo)
+  if (!p.content || p.content === 'none' || p.display === 'none') return null
+  const breed = e.getBoundingClientRect().width
+  const schaal = breed / (e.offsetWidth || breed) || 1
+  if (!(parseFloat(p.width) >= breed * 0.6 / schaal && parseFloat(p.height) >= 8)) return null
+  const kleur = leesKleur(p.backgroundColor)
+  return isZichtbaar(kleur) ? metDekking(kleur, dekkingVan(e) * Number(p.opacity)) : null
+}
+
+function lagenVan(e, s) {
+  if (e instanceof SVGElement) {
+    const vlak = SVG_VLAKKEN.has(e.tagName) && s.fill.startsWith('rgb') ? leesKleur(s.fill) : null
+    return [metDekking(vlak, Number(s.fillOpacity || 1) * dekkingVan(e))].filter(isZichtbaar)
   }
-  pe.remove()
+  const markering = ['::after', '::before'].map((pseudo) => markeerLaag(e, pseudo)).filter(Boolean)
+  if (isDicht(markering.at(-1))) return markering
+  return [...markering, ...[metDekking(leesKleur(s.backgroundColor), dekkingVan(e))].filter(isZichtbaar)]
+}
+
+function isOnmeetbaar(e, s) {
+  if (s.mixBlendMode && s.mixBlendMode !== 'normal') return true
+  if (e instanceof SVGElement) return false
+  return FOTO_ACHTIG.has(e.tagName) || (!!s.backgroundImage && s.backgroundImage !== 'none' && !s.backgroundImage.includes('gradient'))
+}
+
+const binnen = (x, max) => Math.min(max - 1, Math.max(0, x))
+
+function gestapeldBij(el) {
+  const eersteRegel = el.getClientRects()[0] ?? el.getBoundingClientRect()
+  const x = binnen(eersteRegel.left + Math.min(eersteRegel.width / 2, 12), innerWidth)
+  const y = binnen(eersteRegel.top + eersteRegel.height / 2, innerHeight)
+  const stapel = document.elementsFromPoint(x, y)
+  return stapel.slice(Math.max(0, stapel.indexOf(el))).filter((e) => e === el || !el.contains(e))
+}
+
+function achtergrondVan(el) {
+  const lagen = []
+  for (const e of gestapeldBij(el)) {
+    const s = getComputedStyle(e)
+    if (isOnmeetbaar(e, s)) return null
+    lagen.push(...lagenVan(e, s))
+    if (isDicht(lagen.at(-1))) break
+  }
+  return lagen.toReversed().reduce((onder, laag) => mengOver(laag, onder), WIT)
+}
+
+function schaalVan(el) {
+  if (el instanceof SVGElement && el.getScreenCTM) {
+    const m = el.getScreenCTM()
+    return m ? Math.hypot(m.a, m.b) : 1
+  }
+  return el.offsetHeight ? el.getBoundingClientRect().height / el.offsetHeight : 1
+}
+
+function toets(el) {
+  const eigen = tekstKleur(el)
+  if (!eigen || eigen[3] < 0.05) return []
+  const bg = achtergrondVan(el)
+  if (!bg) return []
+  const s = getComputedStyle(el)
+  const kleur = mengOver(eigen, bg)
+  const ratio = verhouding(kleur, bg)
+  const px = parseFloat(s.fontSize) * schaalVan(el)
+  const isGroot = px >= 24 || (Number(s.fontWeight) >= 700 && px >= 18.66)
+  const nodig = isGroot ? 3 : 4.5
+  if (ratio + 0.005 >= nodig) return []
+  return [{ tekst: el.textContent.trim().slice(0, 60), doel: padNaar(el), fg: alsHex(kleur), bg: alsHex(bg), ratio: +ratio.toFixed(2), nodig, px: +px.toFixed(1) }]
+}
+
+// elementsFromPoint skips elements with pointer-events: none, but they are painted.
+// https://developer.mozilla.org/en-US/docs/Web/API/Document/elementsFromPoint
+function metAllesAanwijsbaar(meet) {
+  const stijl = document.createElement('style')
+  stijl.textContent = '* { pointer-events: auto !important }'
+  document.head.append(stijl)
+  const uit = meet()
+  stijl.remove()
   return uit
-})()
+}
+
+metAllesAanwijsbaar(() => [...document.querySelectorAll('body *')].filter(teToetsen).flatMap(toets))

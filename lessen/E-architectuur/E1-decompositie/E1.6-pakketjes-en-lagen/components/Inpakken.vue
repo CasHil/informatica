@@ -4,12 +4,10 @@
  * 1 toepassing (de zin), 2 transport (genummerde stukken), 3 internet (Aan en Van), 4 verbinding (naar de volgende buur).
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 4))
+const stap = useStap(props, 4)
 
 const lagen = [
   { naam: 'Toepassing', klus: 'De app maakt het bericht', rand: 'Je chat-app: "om zeven uur"' },

@@ -14,7 +14,7 @@
  * - stap.zeg: eigen tekst onder de kaartjes (anders komt de telling automatisch).
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStand } from '../../../../../addon/gedeeld/stap'
 
 interface Kant { titel: string; items: string[] }
 interface Stap { lijnen?: boolean; licht?: { kant: 'links' | 'rechts'; index: number }; zeg?: string }
@@ -26,11 +26,7 @@ const props = withDefaults(defineProps<{
   stappen?: Stap[]
 }>(), { stappen: () => [{ lijnen: true }] })
 
-const { $clicks } = useSlideContext()
-const stap = computed<Stap>(() => {
-  const i = Math.min(Math.max(0, $clicks.value ?? 0), props.stappen.length - 1)
-  return props.stappen[i] ?? {}
-})
+const stap = useStand(props)
 
 const H = 30
 const GAP = 5

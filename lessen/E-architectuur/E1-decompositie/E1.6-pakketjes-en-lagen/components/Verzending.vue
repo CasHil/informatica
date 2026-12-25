@@ -59,7 +59,7 @@ const aangekomen = computed(() => {
     const s = stand(p)
     if (s && s.aangekomen) lijst.push({ nr: p.nr, tijd: p.start + p.weg.length - 1 })
   }
-  return lijst.sort((a, b) => a.tijd - b.tijd).map((x) => x.nr)
+  return lijst.toSorted((a, b) => a.tijd - b.tijd).map((x) => x.nr)
 })
 const stukken: Record<number, string> = { 1: 'Yara, kom vanavond', 2: 'om zeven uur', 3: 'eten bij mij', 4: 'ik kook pasta' }
 const melding = computed(() => {

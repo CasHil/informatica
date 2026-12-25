@@ -58,7 +58,7 @@ const bekend = computed(() => {
 const telling = computed(() => {
   const t: Record<string, number> = {}
   for (const l of props.cijfer) if (l !== ' ') t[l] = (t[l] ?? 0) + 1
-  return Object.entries(t).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 8)
+  return Object.entries(t).toSorted((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 8)
 })
 const hoogste = computed(() => telling.value[0][1])
 const woorden = computed(() => props.cijfer.split(' '))

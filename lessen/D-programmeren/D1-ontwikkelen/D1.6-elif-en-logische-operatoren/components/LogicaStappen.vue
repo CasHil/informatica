@@ -69,24 +69,32 @@ const isW = (b: Boom): b is Extract<Boom, { t: 'waarde' }> => b.t === 'waarde'
 const W = (b: boolean) => (b ? 'True' : 'False')
 
 // Reduce the leftmost node whose children are all values. Returns the new tree and a sentence.
-function reduceer(b: Boom): { boom: Boom; tekst: string } | null {
+type Regel = { boom: Boom; tekst: string }
+type Niet = Extract<Boom, { t: 'not' }>
+type EnOf = Extract<Boom, { t: 'and' | 'or' }>
+
+function reduceerNiet(b: Niet): Regel | null {
+  if (isW(b.k)) {
+    const w = !b.k.w
+    return { boom: { t: 'waarde', w, nieuw: true }, tekst: `\`not ${W(b.k.w)}\` is \`${W(w)}\`: not draait de waarde om. Dit gaat eerst, vóór and en or.` }
+  }
+  const r = reduceer(b.k)
+  return r && { boom: { ...b, k: r.boom }, tekst: r.tekst }
+}
+const UITLEG = {
+  and: { waar: 'allebei True, dus True', onwaar: 'er is een False bij, dus False', reden: 'and gaat vóór or.' },
+  or: { waar: 'er is een True bij, dus True', onwaar: 'allebei False, dus False', reden: 'or komt als laatste.' },
+}
+function rekenEnOf(b: EnOf, l: boolean, r: boolean): Regel {
+  const w = b.t === 'and' ? l && r : l || r
+  const uitleg = UITLEG[b.t]
+  const reden = b.h ? 'Wat tussen haakjes staat, gaat eerst.' : uitleg.reden
+  return { boom: { t: 'waarde', w, nieuw: true }, tekst: `\`${W(l)} ${b.t} ${W(r)}\`: ${w ? uitleg.waar : uitleg.onwaar}. ${reden}` }
+}
+function reduceer(b: Boom): Regel | null {
   if (b.t === 'naam' || b.t === 'waarde') return null
-  if (b.t === 'not') {
-    if (isW(b.k)) {
-      const w = !b.k.w
-      return { boom: { t: 'waarde', w, nieuw: true }, tekst: `\`not ${W(b.k.w)}\` is \`${W(w)}\`: not draait de waarde om. Dit gaat eerst, vóór and en or.` }
-    }
-    const r = reduceer(b.k)
-    return r && { boom: { ...b, k: r.boom }, tekst: r.tekst }
-  }
-  if (isW(b.l) && isW(b.r)) {
-    const w = b.t === 'and' ? b.l.w && b.r.w : b.l.w || b.r.w
-    const reden = b.h ? 'Wat tussen haakjes staat, gaat eerst.' : b.t === 'and' ? 'and gaat vóór or.' : 'or komt als laatste.'
-    const uitleg = b.t === 'and'
-      ? (w ? 'allebei True, dus True' : 'er is een False bij, dus False')
-      : (w ? 'er is een True bij, dus True' : 'allebei False, dus False')
-    return { boom: { t: 'waarde', w, nieuw: true }, tekst: `\`${W(b.l.w)} ${b.t} ${W(b.r.w)}\`: ${uitleg}. ${reden}` }
-  }
+  if (b.t === 'not') return reduceerNiet(b)
+  if (isW(b.l) && isW(b.r)) return rekenEnOf(b, b.l.w, b.r.w)
   const l = reduceer(b.l)
   if (l) return { boom: { ...b, l: l.boom }, tekst: l.tekst }
   const r = reduceer(b.r)

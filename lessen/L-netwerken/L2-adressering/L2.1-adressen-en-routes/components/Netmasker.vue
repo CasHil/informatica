@@ -40,7 +40,7 @@ const en = (x: number[] | null) => (x ? x.map((d, g) => d & maskerDelen.value[g]
 const netA = computed(() => en(A.value))
 const netB = computed(() => en(B.value))
 const punt = (x: number[] | null) => (x ? x.join('.') : '?')
-const gelijk = computed(() => !!netA.value && !!netB.value && netA.value.every((d, g) => d === netB.value![g]))
+const gelijk = computed(() => !!netA.value && !!netB.value && punt(netA.value) === punt(netB.value))
 const aantal = computed(() => (2 ** (32 - lengte.value)).toLocaleString('nl-NL'))
 
 interface Rij { naam: string; delen: number[] | null; soort: 'adres' | 'masker' | 'uitkomst'; fout?: string }

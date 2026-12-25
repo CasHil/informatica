@@ -1,6 +1,6 @@
 [
   {
-    "component": "Kaart",
+    "component": "InstructieKaart",
     "dia": 11,
     "slug": "de-instructiekaart",
     "titel": "De instructiekaart",
@@ -42,7 +42,7 @@
     "kern": "Elke instructie is een getal: het eerste cijfer zegt welke instructie het is, de rest welke cel of welk getal. Met deze tien instructies bouw je elk programma van deze machine."
   },
   {
-    "component": "Machine",
+    "component": "InstructieMachine",
     "dia": 5,
     "slug": "instructies-als-getallen",
     "titel": "Instructies als getallen",
@@ -93,7 +93,7 @@
     ]
   },
   {
-    "component": "Machine",
+    "component": "InstructieMachine",
     "dia": 13,
     "slug": "programma-van-getallen-uitvoeren",
     "titel": "Een programma van getallen uitvoeren",
@@ -141,7 +141,7 @@
     ]
   },
   {
-    "component": "Machine",
+    "component": "InstructieMachine",
     "dia": 15,
     "slug": "vermenigvuldigen-zonder-maal",
     "titel": "Vermenigvuldigen zonder MAAL",

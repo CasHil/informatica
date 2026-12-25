@@ -22,7 +22,7 @@ const stap = computed(() => $clicks.value ?? 0)
 const woorden = computed(() => props.bericht.split(' '))
 const n = computed(() => woorden.value.length)
 const tweede = computed(() => !!props.scores2 && stap.value >= n.value + 4)
-const gebruikt = computed(() => (tweede.value ? props.scores2! : props.scores))
+const gebruikt = computed(() => (tweede.value && props.scores2) || props.scores)
 const toon = (i: number) => tweede.value || stap.value > i
 const som = computed(() => woorden.value.reduce((t, w) => t + (gebruikt.value[w] ?? 0), 0))
 const toonSom = computed(() => tweede.value || stap.value > n.value)

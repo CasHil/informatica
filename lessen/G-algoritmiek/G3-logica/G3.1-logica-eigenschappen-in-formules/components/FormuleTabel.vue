@@ -98,13 +98,8 @@ const wo = (b: boolean) => (b ? 'W' : 'O')
   </table>
 </template>
 
+<style src="../../../../../addon/styles/waarheidstabel.css"></style>
+
 <style>
-.ft { border-collapse: collapse; margin-top: 8px; font-size: 24px; }
-.ft th, .ft td { padding: 4px 18px; text-align: center; border-bottom: 2px solid var(--c-sage); font-variant-numeric: tabular-nums; }
-.ft th { font-size: 22px; color: var(--c-moss); border-bottom: 3px solid var(--c-forest); }
-.ft td { font-weight: 700; color: var(--c-forest); }
-.ft td.is-o { color: var(--c-moss); font-weight: 400; }
-.ft th.is-laatste, .ft td.is-laatste { border-right: 3px solid var(--c-forest); }
-.ft tr.is-mark td { background: var(--c-sunflower); color: var(--c-ink); }
-.ft td.ft-uit { transition: background-color 0.3s ease; }
+.ft { --ft-rand: 18px; }
 </style>

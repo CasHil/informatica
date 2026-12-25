@@ -6,12 +6,11 @@
  */
 import { computed, onBeforeUnmount, ref, inject, type Ref } from 'vue'
 import Webwinkel from './Webwinkel.vue'
+import { usePodium } from '../../../../../addon/gedeeld/podium'
 // Speed of the explorer on /vis/ pages (always 1 in the deck).
 const snelheid = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
 
-const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
-const smal = computed(() => stageB.value < 700)
-const W = computed(() => (smal.value ? Math.max(300, stageB.value - 40) : 800))
+const { smal, W } = usePodium(800, 300)
 
 const x = ref(520)
 const y = ref(240)

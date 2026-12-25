@@ -6,12 +6,10 @@
  *
  *   <Hextabel />
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(2, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 2)
 const SYMBOLEN = '0123456789ABCDEF'
 // Vier kolommen van vier getallen, van boven naar beneden: 0 tot 3, 4 tot 7, enzovoort.
 const cellen = Array.from({ length: 16 }, (_, i) => {

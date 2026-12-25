@@ -21,56 +21,94 @@ export interface Loop {
 
 class Klaar extends Error {}
 
-export function loop(v: Variant): Loop {
-  let nu = 0
-  let pixel = 0
-  const lamp: number[] = []
-  const blokken: Blok[] = []
-  const metingBezig: [number, number][] = []
-  const stops: number[] = []
+class Machine {
+  nu = 0
+  pixel = 0
+  lamp: number[] = []
+  blokken: Blok[] = []
+  metingBezig: [number, number][] = []
+  stops: number[] = []
 
-  const sleep = (ms: number, soort: Blok['soort'] | null = null) => {
-    const van = nu
-    nu += ms
-    if (soort) blokken.push({ van, tot: Math.min(nu, EINDE), soort })
-    if (nu >= EINDE) throw new Klaar()
+  slaap(ms: number, soort: Blok['soort'] | null = null) {
+    const van = this.nu
+    this.nu += ms
+    if (soort) this.blokken.push({ van, tot: Math.min(this.nu, EINDE), soort })
+    if (this.nu >= EINDE) throw new Klaar()
   }
-  const pixelZet = (w: number) => { if (w !== pixel) { pixel = w; lamp.push(nu) } }
-  const leesSensor = () => sleep(METING_DUUR, 'meting')
-  const ingedrukt = () => DRUKKEN.some(([b, e]) => b <= nu && nu < e)
-  const noodstop = () => { if (ingedrukt()) stops.push(nu) }
 
+  zetPixel(waarde: number) {
+    if (waarde === this.pixel) return
+    this.pixel = waarde
+    this.lamp.push(this.nu)
+  }
+
+  leesSensor() {
+    this.slaap(METING_DUUR, 'meting')
+  }
+
+  noodstop() {
+    if (DRUKKEN.some(([b, e]) => b <= this.nu && this.nu < e)) this.stops.push(this.nu)
+  }
+}
+
+function slapend(m: Machine) {
+  for (;;) {
+    m.zetPixel(9); m.slaap(500, 'slaap')
+    m.zetPixel(0); m.slaap(500, 'slaap')
+    m.noodstop()
+  }
+}
+
+function kijkend(m: Machine, meet: (t: number) => void) {
+  let laatste = 0
+  let aan = false
+  for (;;) {
+    const t = m.nu
+    if (t - laatste >= 500) { aan = !aan; m.zetPixel(aan ? 9 : 0); laatste = t }
+    meet(t)
+    m.noodstop()
+    m.slaap(10)
+  }
+}
+
+function meetStilstaand(m: Machine, opwarmen: number) {
+  let laatste = 0
+  return (t: number) => {
+    if (t - laatste < 2000) return
+    if (opwarmen) m.slaap(opwarmen, 'wacht')
+    m.leesSensor()
+    laatste = t
+  }
+}
+
+function meetMetToestand(m: Machine) {
+  let laatste = 0
+  let start: number | null = null
+  return (t: number) => {
+    if (start === null && t - laatste >= 2000) start = t
+    if (start === null || t - start < 750) return
+    m.leesSensor()
+    m.metingBezig.push([start, m.nu])
+    laatste = start
+    start = null
+  }
+}
+
+const PROGRAMMAS: Record<Variant, (m: Machine) => void> = {
+  1: slapend,
+  2: m => kijkend(m, meetStilstaand(m, 0)),
+  3: m => kijkend(m, meetStilstaand(m, 750)),
+  4: m => kijkend(m, meetMetToestand(m)),
+}
+
+export function loop(v: Variant): Loop {
+  const m = new Machine()
   try {
-    if (v === 1) {
-      for (;;) {
-        pixelZet(9); sleep(500, 'slaap')
-        pixelZet(0); sleep(500, 'slaap')
-        noodstop()
-      }
-    } else {
-      let laatsteK = 0, laatsteM = 0, aan = false
-      let start = 0, bezig = false
-      for (;;) {
-        const t = nu
-        if (t - laatsteK >= 500) { aan = !aan; pixelZet(aan ? 9 : 0); laatsteK = t }
-        if (v === 2) {
-          if (t - laatsteM >= 2000) { leesSensor(); laatsteM = t }
-        } else if (v === 3) {
-          if (t - laatsteM >= 2000) { sleep(750, 'wacht'); leesSensor(); laatsteM = t }
-        } else {
-          if (!bezig && t - laatsteM >= 2000) { start = t; bezig = true }
-          if (bezig && t - start >= 750) {
-            leesSensor(); bezig = false; laatsteM = start
-            metingBezig.push([start, nu])
-          }
-        }
-        noodstop()
-        sleep(10)
-      }
-    }
+    PROGRAMMAS[v](m)
   } catch (e) {
     if (!(e instanceof Klaar)) throw e
   }
+  const { lamp, blokken, metingBezig, stops } = m
   const reacties = DRUKKEN.map(([begin, eind]) => {
     const g = stops.find((t) => begin <= t && t < eind)
     return { begin, eind, gezien: g ?? null, na: g === undefined ? null : g - begin }

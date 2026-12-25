@@ -88,27 +88,30 @@ function stopAlles() {
   speelt.value = null
   if (ctx) { ctx.close().catch(() => {}); ctx = null }
 }
+function speelNoot(geluid: AudioContext, i: number, v: number) {
+  const n = NOTEN[i]
+  const t0 = geluid.currentTime + 0.05 + start[i] / v
+  const d = n.dur / v
+  const osc = geluid.createOscillator()
+  const g = geluid.createGain()
+  osc.frequency.value = n.hoogte
+  g.gain.setValueAtTime(0, t0)
+  g.gain.linearRampToValueAtTime(0.25, t0 + 0.02)
+  g.gain.setValueAtTime(0.25, t0 + d - 0.05)
+  g.gain.linearRampToValueAtTime(0, t0 + d)
+  osc.connect(g).connect(geluid.destination)
+  osc.start(t0)
+  osc.stop(t0 + d + 0.02)
+  timers.push(setTimeout(() => { speelt.value = i }, (0.05 + start[i] / v) * 1000))
+}
 function luister() {
   stopAlles()
   try {
-    const AC = window.AudioContext ?? (window as any).webkitAudioContext
-    ctx = new AC()
+    const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
+    const geluid = new AC()
+    ctx = geluid
     const v = Math.max(0.25, snelheid.value || 1)
-    NOTEN.forEach((n, i) => {
-      const t0 = ctx!.currentTime + 0.05 + start[i] / v
-      const d = n.dur / v
-      const osc = ctx!.createOscillator()
-      const g = ctx!.createGain()
-      osc.frequency.value = n.hoogte
-      g.gain.setValueAtTime(0, t0)
-      g.gain.linearRampToValueAtTime(0.25, t0 + 0.02)
-      g.gain.setValueAtTime(0.25, t0 + d - 0.05)
-      g.gain.linearRampToValueAtTime(0, t0 + d)
-      osc.connect(g).connect(ctx!.destination)
-      osc.start(t0)
-      osc.stop(t0 + d + 0.02)
-      timers.push(setTimeout(() => { speelt.value = i }, (0.05 + start[i] / v) * 1000))
-    })
+    NOTEN.forEach((_, i) => speelNoot(geluid, i, v))
     timers.push(setTimeout(stopAlles, (0.1 + totaal / v) * 1000))
   } catch {
     speelt.value = null

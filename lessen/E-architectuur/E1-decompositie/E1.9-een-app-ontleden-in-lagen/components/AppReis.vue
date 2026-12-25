@@ -8,14 +8,13 @@
  *   <AppReis />
  */
 import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 // Narrow stage (phone): the three columns become three blocks under each other.
 const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(10, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 10)
 
 // kolom: t = telefoon, m = midden, s = server; rij: 0 toepassing, 1 logisch, 2 fysiek
 interface Doos { id: string; kol: 't' | 'm' | 's'; rij: number; naam: string; plek: number; van: number }

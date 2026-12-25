@@ -6,7 +6,7 @@
  * Zet `clicks:` op de slide gelijk aan het aantal prijzen + 1 (standaard 7).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   prijzen?: number[]
@@ -16,9 +16,8 @@ const props = withDefaults(defineProps<{
   at: 1,
 })
 
-const { $clicks } = useSlideContext()
 const n = computed(() => props.prijzen.length)
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), n.value + 1))
+const stap = useStap(props, () => n.value + 1)
 
 /** Per stap: wat er in het vakje staat en wat de robot zegt. */
 const beelden = computed(() => {
@@ -53,7 +52,7 @@ const klaar = computed(() => stap.value > n.value)
       <div
         v-for="(p, i) in prijzen"
         :key="i"
-        class="tm-prijs"
+        class="tm-prijs les-vak"
         :class="{ 'is-nu': i === huidig && !klaar, 'is-klaar': i < huidig }"
       >
         {{ p }}
@@ -84,14 +83,8 @@ const klaar = computed(() => stap.value > n.value)
 .tm-rij { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; max-width: 560px; }
 .tm-prijs {
   height: 52px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  border-radius: var(--r-sm);
   font-size: 24px;
   font-weight: 700;
-  color: var(--c-ink);
   font-variant-numeric: tabular-nums;
   transition: background-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
 }

@@ -8,7 +8,7 @@
  * <Keten :rijen="[{ kop: 'Ontwerpkeuze', tekst: '…' }, { kop: 'Effect', tekst: '…' }]" :vooraf="1" />
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   rijen: { kop: string, tekst: string }[]
@@ -16,8 +16,8 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { vooraf: 0, at: 1 })
 
-const { $clicks } = useSlideContext()
-const zichtbaar = computed(() => props.vooraf + Math.max(0, ($clicks.value ?? 0) - props.at + 1))
+const stap = useStap(props)
+const zichtbaar = computed(() => props.vooraf + stap.value)
 </script>
 
 <template>

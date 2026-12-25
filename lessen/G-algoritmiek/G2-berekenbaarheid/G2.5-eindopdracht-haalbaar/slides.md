@@ -195,7 +195,7 @@ Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je part
 
 # Schrijf je advies: 25 minuten
 
-<Mijlpalen :nu="2" />
+<MijlpalenG2 :nu="2" />
 
 <Timer :minuten="25" />
 

@@ -1,6 +1,6 @@
 [
   {
-    "component": "FormuleTabel",
+    "component": "Waarheidstabel",
     "dia": 4,
     "slug": "gelijke-formules-herkennen",
     "titel": "Gelijke formules herkennen",
@@ -45,7 +45,7 @@
     "kern": "Twee formules zijn gelijk als hun laatste kolom in elke rij hetzelfde is. Hoe ze eruitzien, maakt niet uit."
   },
   {
-    "component": "FormuleTabel",
+    "component": "Waarheidstabel",
     "dia": 8,
     "slug": "tabel-met-drie-ingangen",
     "titel": "Waarheidstabel met drie ingangen",
@@ -88,7 +88,7 @@
     "kern": "Elke extra ingang verdubbelt het aantal rijen. Met een kolom per tussenstap blijft ook een grote tabel overzichtelijk."
   },
   {
-    "component": "Regels",
+    "component": "LogicaRegels",
     "dia": 11,
     "slug": "wet-van-de-morgan",
     "titel": "De wet van De Morgan",

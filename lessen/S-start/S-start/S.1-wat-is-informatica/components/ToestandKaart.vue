@@ -7,8 +7,9 @@
  *   <ToestandKaart />            de kaart groeit vanaf het begin (voordoen): clicks: 5
  *   <ToestandKaart volledig />   de hele kaart, daarna de twee kortste routes: clicks: 3
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { usePodium } from '../../../../../addon/gedeeld/podium'
 
 const props = withDefaults(defineProps<{ volledig?: boolean; at?: number }>(), { volledig: false, at: 1 })
 
@@ -76,9 +77,7 @@ const beeld = computed(() =>
   beelden.value[Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1)])
 
 // Smal scherm: de kaart staat rechtop (de kolommen worden rijen, drie banen naast elkaar), op 960 breed zoals altijd.
-const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
-const smal = computed(() => stageBreedte.value < 700)
-const W = computed(() => (smal.value ? stageBreedte.value - 40 : 848))
+const { smal, W } = usePodium()
 const B = computed(() => (smal.value ? 124 : 96))
 const H = computed(() => (smal.value ? 42 : 50))
 const pasX = 107

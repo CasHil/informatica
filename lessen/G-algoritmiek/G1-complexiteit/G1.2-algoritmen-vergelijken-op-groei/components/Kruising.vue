@@ -8,11 +8,10 @@
  * n = 10 000: 10^7 tegen 10^8 (X); n = 10^6: 10^9 tegen 10^12 (X).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(5, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 5)
 const NS = [10, 100, 1000, 10_000, 1_000_000]
 const nl = new Intl.NumberFormat('nl-NL')
 const sp = (x: number) => nl.format(x).replace(/\./g, ' ')

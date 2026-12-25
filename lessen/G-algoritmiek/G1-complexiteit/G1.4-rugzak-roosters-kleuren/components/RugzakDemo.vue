@@ -8,23 +8,13 @@
  *   <RugzakDemo />                 (standaardspullen, 10 kg)
  */
 import { computed, ref } from 'vue'
-
-interface Ding { naam: string; kg: number; punten: number }
+import { SPULLEN, type Ding } from '../../../../../addon/gedeeld/rugzak'
 
 const props = withDefaults(defineProps<{
   spullen?: Ding[]
   maximum?: number
 }>(), {
-  spullen: () => [
-    { naam: 'tent', kg: 4, punten: 9 },
-    { naam: 'slaapzak', kg: 3, punten: 7 },
-    { naam: 'kookset', kg: 2, punten: 5 },
-    { naam: 'eten', kg: 3, punten: 8 },
-    { naam: 'waterfles', kg: 2, punten: 6 },
-    { naam: 'regenjas', kg: 1, punten: 4 },
-    { naam: 'camera', kg: 1, punten: 5 },
-    { naam: 'boek', kg: 2, punten: 3 },
-  ],
+  spullen: () => SPULLEN,
   maximum: 10,
 })
 
@@ -51,9 +41,7 @@ const optimum = computed(() => {
 })
 
 function wissel(i: number) {
-  const nieuw = [...erin.value]
-  nieuw[i] = !nieuw[i]
-  erin.value = nieuw
+  erin.value = erin.value.with(i, !erin.value[i])
   toonBeste.value = false
   geprobeerd.value++
   if (gewicht.value <= props.maximum && waarde.value > beste.value) beste.value = waarde.value

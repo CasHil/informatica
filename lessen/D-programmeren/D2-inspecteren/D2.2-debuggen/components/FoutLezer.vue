@@ -15,7 +15,8 @@
  * Zet `clicks:` op de slide gelijk aan het aantal stappen.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { coderegels } from '../../../../../addon/gedeeld/python'
+import { useSpoor } from '../../../../../addon/gedeeld/spoor'
 
 interface Stap { meld?: number[]; code?: number[]; zeg?: string }
 
@@ -26,12 +27,8 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
-const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
-const codeRegels = computed(() => props.code.replace(/\n$/, '').split('\n'))
-const meldRegels = computed(() => props.melding.replace(/\n$/, '').split('\n'))
+const { regels: codeRegels, huidig } = useSpoor(props)
+const meldRegels = computed(() => coderegels(props.melding))
 </script>
 
 <template>

@@ -10,6 +10,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{
   bits?: string
@@ -29,10 +30,10 @@ const RIJ = 78
 const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const BREED = Math.min(560, Math.max(340, stageBreedte.value - 40))
 const knopen = computed<Knoop[]>(() => {
-  const paden = Object.values(props.codes).sort()
+  const paden = Object.values(props.codes).toSorted()
   const alle = new Set<string>([''])
   for (const p of paden) for (let i = 1; i <= p.length; i++) alle.add(p.slice(0, i))
-  const bladen = Object.entries(props.codes).sort((a, b) => (a[1] < b[1] ? -1 : 1))
+  const bladen = Object.entries(props.codes).toSorted((a, b) => (a[1] < b[1] ? -1 : 1))
   const xBlad: Record<string, number> = {}
   bladen.forEach(([, p], i) => { xBlad[p] = 70 + (i * (BREED - 140)) / Math.max(1, bladen.length - 1) })
   const naam = Object.fromEntries(bladen.map(([s, p]) => [p, s]))
@@ -43,7 +44,7 @@ const knopen = computed<Knoop[]>(() => {
   }
   return [...alle].map(pad => ({ pad, blad: naam[pad], x: xVan(pad), y: 36 + pad.length * RIJ }))
 })
-const op = (pad: string) => knopen.value.find(k => k.pad === pad)!
+const op = (pad: string) => vind(knopen.value, k => k.pad === pad)
 const kanten = computed(() => knopen.value.filter(k => k.pad !== '').map(k => {
   const van = op(k.pad.slice(0, -1))
   return { van, naar: k, bit: k.pad.slice(-1), pad: k.pad }

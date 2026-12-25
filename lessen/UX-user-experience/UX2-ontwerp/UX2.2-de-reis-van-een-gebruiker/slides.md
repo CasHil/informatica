@@ -264,7 +264,7 @@ Na de les sorteer ik de briefjes op vraag 3. Noemen meer dan een kwart alleen "m
 
 # Dit is de route naar de eindopdracht
 
-<Planning :nu="1" />
+<PlanningUX2 :nu="1" />
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Vandaag is mijlpaal 1 begonnen: de reis met dalpunt en ontwerpidee. Volgende les, UX2.3: van schets naar klikbaar prototype, met mijlpaal 2. Daarna het practicum UX2.4 (mijlpaal 3 tot en met 5) en de eindopdracht UX2.5 (mijlpaal 6, met cijfer).

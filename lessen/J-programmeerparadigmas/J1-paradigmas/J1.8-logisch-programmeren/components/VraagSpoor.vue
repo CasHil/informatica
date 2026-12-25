@@ -14,6 +14,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { feittekst as tekst, STAMBOOM } from './stamboom'
 
 type Antwoord = Record<string, string>
 
@@ -23,16 +24,7 @@ const props = withDefaults(defineProps<{
   doelen: string[][]
   perFeit?: boolean
   at?: number
-}>(), { at: 1, feiten: () => [
-    ['ouder', 'sam', 'noor'],
-    ['ouder', 'sam', 'yara'],
-    ['ouder', 'noor', 'daan'],
-    ['ouder', 'noor', 'fenna'],
-    ['ouder', 'yara', 'mees'],
-    ['vrouw', 'noor'],
-    ['vrouw', 'yara'],
-    ['vrouw', 'fenna'],
-  ] })
+}>(), { at: 1, feiten: () => STAMBOOM })
 
 const { $clicks } = useSlideContext()
 
@@ -42,22 +34,13 @@ function past(patroon: string[], feit: string[], antwoord: Antwoord): Antwoord |
   if (patroon.length !== feit.length) return null
   const nieuw: Antwoord = { ...antwoord }
   for (let i = 0; i < patroon.length; i++) {
-    if (isVariabele(patroon[i])) {
-      if (patroon[i] in nieuw) {
-        if (nieuw[patroon[i]] !== feit[i]) return null
-      }
-      else {
-        nieuw[patroon[i]] = feit[i]
-      }
-    }
-    else if (patroon[i] !== feit[i]) {
-      return null
-    }
+    const vrij = isVariabele(patroon[i])
+    const verwacht = vrij ? nieuw[patroon[i]] ?? feit[i] : patroon[i]
+    if (verwacht !== feit[i]) return null
+    if (vrij) nieuw[patroon[i]] = feit[i]
   }
   return nieuw
 }
-
-const tekst = (rij: string[]) => `${rij[0]}(${rij.slice(1).join(', ')})`
 
 interface Rij { feit: string[]; nieuw: Antwoord | null; wijzigingen: string }
 interface Ronde { n: number; antwoord: Antwoord; rijen: Rij[] }

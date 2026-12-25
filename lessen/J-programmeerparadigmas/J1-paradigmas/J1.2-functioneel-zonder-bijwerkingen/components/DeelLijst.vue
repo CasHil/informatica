@@ -20,7 +20,7 @@
  * - `uit`: een regel uitvoer die erbij komt. `zeg`: de gedachte die de docent hardop uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 type Waarde = string | number | boolean
 interface Stap {
@@ -39,11 +39,16 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { binnen: () => [], at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
+const stap = useStap(props, () => props.stappen.length)
 const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
 const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
+
+function werkBij<T>(doel: Record<string, T>, wijzigingen: Record<string, T | null> = {}) {
+  for (const [k, v] of Object.entries(wijzigingen)) {
+    if (v === null) delete doel[k]
+    else doel[k] = v
+  }
+}
 
 function stand(tot: number) {
   const rijen: Record<string, Waarde[]> = {}
@@ -51,18 +56,9 @@ function stand(tot: number) {
   const vars: Record<string, Waarde> = {}
   const uit: string[] = []
   for (const s of props.stappen.slice(0, tot)) {
-    for (const [k, v] of Object.entries(s.rijen ?? {})) {
-      if (v === null) delete rijen[k]
-      else rijen[k] = v
-    }
-    for (const [k, v] of Object.entries(s.tags ?? {})) {
-      if (v === null) delete tags[k]
-      else tags[k] = v
-    }
-    for (const [k, v] of Object.entries(s.vars ?? {})) {
-      if (v === null) delete vars[k]
-      else vars[k] = v
-    }
+    werkBij(rijen, s.rijen)
+    werkBij(tags, s.tags)
+    werkBij(vars, s.vars)
     if (s.uit !== undefined) uit.push(s.uit)
   }
   return { rijen, tags, vars, uit }

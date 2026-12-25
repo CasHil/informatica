@@ -54,7 +54,7 @@ clicks: 6
 
 # Wie heeft dezelfde laatste kolom?
 
-<FormuleTabel :vars="['A', 'B']" :legenda="true" :kolommen="[
+<Waarheidstabel :vars="['A', 'B']" :legenda="true" :kolommen="[
   { kop: 'a', expr: 'NOT (A AND B)', naam: 'NOT (A AND B)' },
   { kop: 'b', expr: 'NOT A AND NOT B', naam: 'NOT A AND NOT B' },
   { kop: 'c', expr: 'A AND (A OR B)', naam: 'A AND (A OR B)' },
@@ -124,7 +124,7 @@ clicks: 4
 
 # Drie schakelaars, hoeveel rijen?
 
-<FormuleTabel :vars="['A', 'B', 'C']" :start="1" :kolommen="[
+<Waarheidstabel :vars="['A', 'B', 'C']" :start="1" :kolommen="[
   { kop: 'A AND B', expr: 'A AND B' },
   { kop: 'NOT C', expr: 'NOT C' },
   { kop: '(A AND B) OR NOT C', expr: '(A AND B) OR NOT C' },
@@ -183,7 +183,7 @@ clicks: 3
 
 # Schrijf om, regel voor regel
 
-<Regels :regels="[
+<LogicaRegels :regels="[
   { tekst: 'NOT (A AND NOT B)', zeg: 'de formule' },
   { tekst: 'NOT A OR NOT NOT B', zeg: 'De Morgan: NOT naar binnen, AND wordt OR' },
   { tekst: 'NOT A OR B', zeg: 'NOT NOT B is B' },
@@ -221,7 +221,7 @@ clicks: 3
 
 # Een regel bewijs je met een tabel
 
-<FormuleTabel :vars="['A', 'B']" :kolommen="[
+<Waarheidstabel :vars="['A', 'B']" :kolommen="[
   { kop: 'A OR B', expr: 'A OR B' },
   { kop: 'A AND (A OR B)', expr: 'A AND (A OR B)' },
   { kop: 'A', expr: 'A' },

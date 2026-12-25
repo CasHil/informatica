@@ -8,17 +8,13 @@ defineProps<{ tekst: string }>()
 </script>
 
 <template>
-  <div class="scherm">{{ tekst }}</div>
+  <div class="scherm les-scherm">{{ tekst }}</div>
 </template>
 
 <style>
 .scherm {
-  font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.45;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 14px 16px;
   white-space: pre-wrap;
 }

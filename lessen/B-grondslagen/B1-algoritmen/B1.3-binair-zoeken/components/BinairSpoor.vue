@@ -8,7 +8,7 @@
  * voor de standaardrij en doel 37 zijn dat er 8.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   lijst?: number[]
@@ -71,9 +71,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const vergelijkingen = computed(() =>
   beelden.value.slice(0, stap.value + 1).filter(b => b.midden !== null).length)
@@ -98,7 +96,7 @@ function plek(i: number | null) {
 <template>
   <div class="spoor">
     <div class="spoor-boven">
-      <div class="spoor-wijzer is-midden" :class="{ 'is-aan': beeld.midden !== null }" :style="{ left: plek(beeld.midden ?? vorigMidden) }">
+      <div class="spoor-wijzer les-wijzer is-midden" :class="{ 'is-aan': beeld.midden !== null }" :style="{ left: plek(beeld.midden ?? vorigMidden) }">
         midden<span class="spoor-pijl" />
       </div>
     </div>
@@ -113,15 +111,15 @@ function plek(i: number | null) {
           'is-gevonden': beeld.gevonden && beeld.midden === i,
         }"
       >
-        <span class="spoor-waarde">{{ w }}</span>
+        <span class="spoor-waarde les-vak">{{ w }}</span>
         <span class="spoor-index">{{ i }}</span>
       </div>
     </div>
     <div class="spoor-wijzers">
-      <div class="spoor-wijzer" :class="{ 'is-aan': beeld.laag !== null }" :style="{ left: plek(beeld.laag) }">
+      <div class="spoor-wijzer les-wijzer" :class="{ 'is-aan': beeld.laag !== null }" :style="{ left: plek(beeld.laag) }">
         <span class="spoor-pijl" />{{ samen ? 'laag = hoog' : 'laag' }}
       </div>
-      <div class="spoor-wijzer" :class="{ 'is-aan': beeld.hoog !== null && !samen }" :style="{ left: plek(beeld.hoog) }">
+      <div class="spoor-wijzer les-wijzer" :class="{ 'is-aan': beeld.hoog !== null && !samen }" :style="{ left: plek(beeld.hoog) }">
         <span class="spoor-pijl" />hoog
       </div>
     </div>
@@ -144,14 +142,8 @@ function plek(i: number | null) {
 .spoor-waarde {
   width: 100%;
   height: 54px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  border-radius: var(--r-sm);
   font-size: 22px;
   font-weight: 700;
-  color: var(--c-ink);
   font-variant-numeric: tabular-nums;
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
@@ -179,17 +171,7 @@ function plek(i: number | null) {
 }
 .spoor-boven { height: 44px; margin: 0 0 8px; }
 .spoor-wijzer {
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  white-space: nowrap;
-  font-size: 18px;
-  font-weight: 700;
   color: var(--c-moss);
-  opacity: 0;
   transition: left 0.5s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease;
 }
 .spoor-wijzer.is-aan { opacity: 1; }

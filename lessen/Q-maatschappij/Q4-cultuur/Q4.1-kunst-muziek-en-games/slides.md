@@ -271,7 +271,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2c klassikaal en kort ik het 
 
 # Zo loopt de eindopdracht
 
-<Planning :nu="1" />
+<PlanningQ4 :nu="1" />
 
 <!--
 UITLEG eindopdracht (0:36 tot 0:37). Deze slide staat stil. Q4.2 is de eindopdracht van thema Q: een onderbouwd standpunt, een brief van ongeveer een kantje. Vandaag mijlpaal 1: een stelling, de invalshoeken en de kernvraag. Thuis mijlpaal 2: per invalshoek een feit met bron en jaar. In Q4.2 schrijft ieder zijn standpunt (mijlpaal 3 en 4). Ik teken mijlpaal 1 af terwijl jullie werken; mijlpaal 2 controleer ik aan het begin van Q4.2. Het beoordelingsmodel (rubric) krijgen jullie bij Q4.2.

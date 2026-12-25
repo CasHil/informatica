@@ -78,8 +78,8 @@ test('lesplan: feiten, inhoud met materiaal na de leerdoelen, tijdlijn en slidel
   const inhoud = ['leerdoelen', 'materiaal', 'lesverloop-in-een-oogopslag', 'uitleg', 'uitleg-2', 'begrippen']
   assert.deepEqual(alle(plan, /<li><a href="#([^"]+)">/g), inhoud)
   assert.deepEqual(alle(plan, /<section class="lp-deel" id="([^"]+)"/g), inhoud)
-  heeft(plan, '<span class="tijd">0:00</span><div class="stap"><p class="fase">Start <span class="chip">slide 2</span></p><p><span class="wie">Docent</span> Vraagt iets</p><p><span class="wie">Leerling</span> Schrijft iets</p>', '<span class="chip">slides 3 tot en met 5</span>')
-  heeft(plan, '<span class="chip">Slide 8</span><span class="chip zacht">6 min</span> Leg uit.', '<span class="chip">Slides 9 en 10</span> Leg meer uit.', '<div class="tabel" tabindex="0"')
+  heeft(plan, '<span class="tijd">0:00</span><div class="stap"><p class="fase">Start <span class="chip">slide 2</span></p><p><span class="wie">Docent</span> Vraagt iets</p><p><span class="wie">Leerling</span> Schrijft iets</p>', '<span class="chip">slides 3 tot 5</span>')
+  heeft(plan, '<span class="chip">Slide 8</span><span class="chip zacht">6 min</span> Leg uit.', '<span class="chip">Slides 9 en 10</span> Leg meer uit.', '<span class="chip">Slides 11 tot en met 13</span><span class="chip zacht">4 min</span> Oefen samen.', '<div class="tabel" tabindex="0"')
 })
 
 test('lesplan: links gaan naar de site, en wat niet op de site staat blijft als tekst staan', () => {

@@ -9,20 +9,13 @@
  *   <Bemonster />
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { echt, golf, H, W, x, y } from './golf'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 3)
 const stapGrootte = [0, 4, 2, 1]
 const naam = ['', 'A', 'B', 'C']
-const golf = (t: number) => 4 * Math.sin((2 * Math.PI * t) / 8 + 0.6)
-
-const W = 600
-const H = 300
-const x = (t: number) => 20 + (t / 16) * (W - 40)
-const y = (v: number) => H / 2 - (v / 4) * (H / 2 - 24)
-const echt = Array.from({ length: 161 }, (_, i) => `${x(i / 10).toFixed(1)},${y(golf(i / 10)).toFixed(1)}`).join(' ')
 const metingen = computed(() => {
   const s = stapGrootte[stap.value]
   if (!s) return []

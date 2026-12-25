@@ -34,23 +34,23 @@ const totaal = computed(() => net.value.reduce((s, l) => s + l.length, 0))
 const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), totaal.value))
 
 interface Knoop { laag: number; nr: number; naam: string; som: number; uit: number; volgnr: number; w: number[]; b: number; x: number[] }
+function naamVan(laag: number, nr: number) {
+  if (net.value.length === 1) return 'neuron'
+  return laag === net.value.length - 1 ? 'uit' : `h${nr + 1}`
+}
 /** Alle neuronen, in de volgorde waarin ze worden uitgerekend. */
 const knopen = computed<Knoop[]>(() => {
   const uit: Knoop[] = []
   let waarden = props.invoer.slice()
-  let volgnr = 0
-  net.value.forEach((laag, li) => {
-    const nieuw: number[] = []
-    laag.forEach((n, ni) => {
-      const som = n.w.reduce((s, w, i) => s + w * waarden[i], 0) + n.b
-      const u = som > 0 ? 1 : 0
-      const laatste = li === net.value.length - 1
-      const naam = net.value.length === 1 ? 'neuron' : laatste ? 'uit' : `h${ni + 1}`
-      uit.push({ laag: li, nr: ni, naam, som, uit: u, volgnr: ++volgnr, w: n.w, b: n.b, x: waarden.slice() })
-      nieuw.push(u)
+  for (const [laag, neuronen] of net.value.entries()) {
+    const invoer = waarden
+    const deze = neuronen.map(({ w, b }, nr) => {
+      const som = w.reduce((s, gewicht, i) => s + gewicht * invoer[i], 0) + b
+      return { laag, nr, naam: naamVan(laag, nr), som, uit: som > 0 ? 1 : 0, volgnr: uit.length + nr + 1, w, b, x: invoer }
     })
-    waarden = nieuw
-  })
+    uit.push(...deze)
+    waarden = deze.map(k => k.uit)
+  }
   return uit
 })
 

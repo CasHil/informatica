@@ -28,7 +28,7 @@ function helderheid(hex: string) {
   return 0.2126 * lineair(r) + 0.7152 * lineair(g) + 0.0722 * lineair(b)
 }
 function verhouding(a: string, b: string) {
-  const [x, y] = [helderheid(a), helderheid(b)].sort((p, q) => q - p)
+  const [x, y] = [helderheid(a), helderheid(b)].toSorted((p, q) => q - p)
   return (x + 0.05) / (y + 0.05)
 }
 const nl = (v: number) => v.toFixed(2).replace('.', ',')

@@ -41,18 +41,18 @@ const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at
 const index = computed(() => (stap.value === 0 ? -1 : Math.floor((stap.value - 1) / 3)))
 const fase = computed(() => (stap.value === 0 ? 0 : ((stap.value - 1) % 3) + 1))
 const doel = computed(() => (index.value >= 0 ? props.doelen[index.value] : null))
+const passend = computed(() => {
+  const adres = doel.value
+  return adres === null ? [] : props.regels.filter(r => past(r, adres))
+})
 const winnaar = computed(() => {
-  if (doel.value === null) return -1
-  let best = -1
-  props.regels.forEach((r, i) => {
-    if (past(r, doel.value!) && (best === -1 || r.lengte > props.regels[best].lengte)) best = i
-  })
-  return best
+  const langste = Math.max(...passend.value.map(r => r.lengte))
+  return props.regels.findIndex(r => r.lengte === langste && passend.value.includes(r))
 })
 const zin = computed(() => {
   if (doel.value === null) return 'Dit is de tabel van een router. Elke regel heeft een begin met een lengte.'
   if (fase.value === 1) return `Een pakketje voor ${doel.value}. Welke regels passen?`
-  if (fase.value === 2) return `Passende regels: ${props.regels.filter(r => past(r, doel.value!)).map(r => '/' + r.lengte).join(', ')}. Welke is het langst?`
+  if (fase.value === 2) return `Passende regels: ${passend.value.map(r => '/' + r.lengte).join(', ')}. Welke is het langst?`
   const w = props.regels[winnaar.value]
   return `De langste is /${w.lengte}: het pakketje gaat naar ${w.naar}.`
 })

@@ -50,7 +50,7 @@ const grootste = computed(() => {
 })
 const schaal = computed(() => Math.max(...procenten.value.map(p => Math.abs(p)), 0.01))
 const volgorde = computed(() => {
-  const idx = [0, 1, 2].sort((a, b) => Math.abs(procenten.value[b]) - Math.abs(procenten.value[a]))
+  const idx = [0, 1, 2].toSorted((a, b) => Math.abs(procenten.value[b]) - Math.abs(procenten.value[a]))
   const rang: number[] = [0, 0, 0]
   idx.forEach((i, r) => { rang[i] = r + 1 })
   return rang

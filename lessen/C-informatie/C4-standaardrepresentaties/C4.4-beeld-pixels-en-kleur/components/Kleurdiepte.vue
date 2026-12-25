@@ -8,11 +8,10 @@
  *   <Kleurdiepte />
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(5, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 5)
 const bitsLijst = [1, 2, 3, 4, 8]
 const n = computed(() => (stap.value ? bitsLijst[stap.value - 1] : 0))
 const tinten = computed(() => (n.value ? 2 ** n.value : 0))

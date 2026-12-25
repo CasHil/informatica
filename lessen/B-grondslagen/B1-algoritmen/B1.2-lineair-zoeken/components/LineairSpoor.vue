@@ -10,7 +10,7 @@
  * doel er niet in zit (voor de standaardrij en doel 36: 7).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   lijst?: number[]
@@ -38,9 +38,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const vergelijkingen = computed(() => beelden.value.slice(1, stap.value + 1).filter(b => b.i !== null).length)
 /** Hoe ver de wijzer al is gekomen: alles daarvoor is bekeken. */
@@ -67,12 +65,12 @@ function plek(i: number) {
           'is-gevonden': beeld.gevonden && beeld.i === i,
         }"
       >
-        <span class="lin-waarde">{{ w }}</span>
+        <span class="lin-waarde les-vak">{{ w }}</span>
         <span class="lin-index">{{ i }}</span>
       </div>
     </div>
     <div class="lin-wijzers">
-      <div class="lin-wijzer" :class="{ 'is-aan': beeld.i !== null }" :style="{ left: plek(Math.max(verst, 0)) }">
+      <div class="lin-wijzer les-wijzer" :class="{ 'is-aan': beeld.i !== null }" :style="{ left: plek(Math.max(verst, 0)) }">
         <span class="lin-pijl" />i = {{ Math.max(verst, 0) }}
       </div>
     </div>
@@ -88,14 +86,8 @@ function plek(i: number) {
 .lin-waarde {
   width: 100%;
   height: 58px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  border-radius: var(--r-sm);
   font-size: 24px;
   font-weight: 700;
-  color: var(--c-ink);
   font-variant-numeric: tabular-nums;
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
@@ -105,17 +97,7 @@ function plek(i: number) {
 .lin-vak.is-gevonden .lin-waarde { background: var(--c-sunflower); transform: translateY(-4px); }
 .lin-wijzers { position: relative; height: 50px; margin-top: 2px; }
 .lin-wijzer {
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  white-space: nowrap;
-  font-size: 18px;
-  font-weight: 700;
   color: var(--c-forest);
-  opacity: 0;
   transition: left 0.45s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease;
 }
 .lin-wijzer.is-aan { opacity: 1; }

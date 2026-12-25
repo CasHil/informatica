@@ -35,16 +35,19 @@ const nu = computed(() => (k.value > 0 ? props.aanroepen[k.value - 1] : null))
 const bovenaan = computed(() => props.klassen.filter(c => !c.van))
 const onder = computed(() => props.klassen.filter(c => c.van))
 
+const klasse = (naam?: string) => props.klassen.find(x => x.naam === naam)
+
 // De zoekweg: van de klasse van het object omhoog tot de methode is gevonden.
 const weg = computed(() => {
   const uit: { naam: string; gevonden: boolean }[] = []
-  if (!nu.value) return uit
-  let c: Klasse | undefined = props.klassen.find(x => x.naam === nu.value!.klasse)
+  const aanroep = nu.value
+  if (!aanroep) return uit
+  let c = klasse(aanroep.klasse)
   while (c) {
-    const gevonden = c.methoden.includes(nu.value.methode)
+    const gevonden = c.methoden.includes(aanroep.methode)
     uit.push({ naam: c.naam, gevonden })
     if (gevonden) break
-    c = props.klassen.find(x => x.naam === c!.van)
+    c = klasse(c.van)
   }
   return uit
 })

@@ -11,8 +11,8 @@ import { computed, ref } from 'vue'
 
 const B = 24
 const H = 12
-const origineel: number[][] = Array.from({ length: H }, (_, r) =>
-  Array.from({ length: B }, (_, c) => {
+const origineel: number[][] = Array.from({ length: H }, (_rij, r) =>
+  Array.from({ length: B }, (_kolom, c) => {
     const lucht = 215 - 9 * r
     const ruis = ((r * 7 + c * 13 + r * c * 3) % 9) - 4
     const boom = c >= 15 && c <= 18 && r >= 4 ? 70 : null

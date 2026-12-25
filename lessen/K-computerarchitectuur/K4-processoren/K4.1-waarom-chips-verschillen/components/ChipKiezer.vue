@@ -46,7 +46,7 @@ const lijst = computed(() => {
     const w = vermogen(n, f)
     if (w <= apparaat.value.watt + 1e-9) alle.push({ n, f, t: tijd(n, f, taak.value.p), w })
   }
-  return alle.sort((a, b) => a.t - b.t).slice(0, 3)
+  return alle.toSorted((a, b) => a.t - b.t).slice(0, 3)
 })
 const fmt = (x: number) => (x >= 10 ? x.toFixed(0) : x >= 1 ? x.toFixed(1) : x.toFixed(2)).replace('.', ',')
 const breedteT = computed(() => `${Math.min(100, nu.value.t)}%`)

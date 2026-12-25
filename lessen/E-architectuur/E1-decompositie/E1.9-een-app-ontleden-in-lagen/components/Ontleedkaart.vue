@@ -11,11 +11,12 @@
  *   <Ontleedkaart :begin="2" />   (clicks: 4)
  *   <Ontleedkaart leeg />
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { useBreedte } from '../../../../../addon/gedeeld/podium'
 
 // Narrow stage (phone): telefoon, netwerk and server become blocks under each other.
-const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const breedte = useBreedte()
 const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ at?: number; begin?: number; leeg?: boolean }>(), { at: 1, begin: 0 })
 const { $clicks } = useSlideContext()
@@ -49,7 +50,7 @@ const kopStijl = (k: number) => (smal.value ? heel([1, 10, 14][k]) : { gridColum
 const labels = computed(() => (smal.value
   ? [...rijen.map((t, i) => ({ t, st: heel(2 + i * 3) })), ...rijen.map((t, i) => ({ t, st: heel(15 + i * 3) }))]
   : rijen.map((t, i) => ({ t, st: { gridRow: i * 2 + 2 } }))))
-const leeg = computed(() => (smal.value
+const legeVakken = computed(() => (smal.value
   ? [0, 1, 2].flatMap((i) => [{ k: 't', st: heel(3 + i * 3) }, { k: 's', st: heel(16 + i * 3) }])
   : [1, 2, 3].flatMap((i) => [{ k: 't', st: { gridRow: i * 2, gridColumn: 2 } }, { k: 's', st: { gridRow: i * 2, gridColumn: 4 } }])))
 /** Pijlen (vraag omlaag, antwoord omhoog): kolom 2 is de telefoon, kolom 4 de server. */
@@ -77,7 +78,7 @@ const zinnen = [
       <div class="ok-kop" :style="kopStijl(1)">Netwerk</div>
       <div class="ok-kop" :style="kopStijl(2)">Server</div>
       <div v-for="(r, i) in labels" :key="i" class="ok-rij" :style="r.st">{{ r.t }}</div>
-      <div v-for="(l, i) in leeg" :key="'l' + i" class="ok-leeg" :class="`ok-leeg-${l.k}`" :style="l.st" />
+      <div v-for="(l, i) in legeVakken" :key="'l' + i" class="ok-leeg" :class="`ok-leeg-${l.k}`" :style="l.st" />
       <div
         v-for="d in dozen" :key="d.kol + d.naam + d.rij + (d.helft ?? '')"
         class="ok-doos" :class="{ 'is-aan': stap >= d.vanaf, 'is-nu': stap === d.vanaf }"

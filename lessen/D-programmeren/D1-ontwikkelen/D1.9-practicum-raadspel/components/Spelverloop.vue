@@ -12,7 +12,7 @@
  * De laatste gok moet het geheime getal zijn.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   geheim?: number
@@ -59,9 +59,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const regels = computed(() =>
   props.gokken.slice(0, beeld.value.gokken).map((gok, i) => ({

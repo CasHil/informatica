@@ -41,7 +41,7 @@ Als brug zeg ik: "Vorige les las je instructies. Vandaag schrijf je er een progr
 
 # Cel 10 bevat 7, cel 11 bevat 2
 
-<Machine :programma="[]" :data="{ 10: 7, 11: 2 }" modus="kaal" />
+<InstructieMachine :programma="[]" :data="{ 10: 7, 11: 2 }" modus="kaal" />
 
 Schrijf een programma dat de twee getallen omwisselt.
 
@@ -98,7 +98,7 @@ clicks: 7
 
 # Bewaar wat je nog nodig hebt
 
-<Machine :programma="['LAAD 10', 'BEWAAR 12', 'LAAD 11', 'BEWAAR 10', 'LAAD 12', 'BEWAAR 11', 'STOP']" :data="{ 10: 7, 11: 2 }" />
+<InstructieMachine :programma="['LAAD 10', 'BEWAAR 12', 'LAAD 11', 'BEWAAR 10', 'LAAD 12', 'BEWAAR 11', 'STOP']" :data="{ 10: 7, 11: 2 }" />
 
 <!--
 UITLEG stap 1 (0:12 tot 0:17). Eén nieuw idee: de tijdelijke cel. Voor de eerste klik vraag ik: "Wat moet je eerst veiligstellen?" (de 7). Ik loop het programma regel voor regel na en noem de waarden van A en de cellen hardop.
@@ -165,7 +165,7 @@ clicks: 7
 
 # Uitvoeren met x is 5
 
-<Machine :programma="['LAAD 10', 'TEL 10', 'TEL 10', 'TEL #2', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 10: 5 }" />
+<InstructieMachine :programma="['LAAD 10', 'TEL 10', 'TEL 10', 'TEL #2', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 10: 5 }" />
 
 <!--
 VOORDOEN (0:21 tot 0:23). Ik test mijn programma met één getal waarvan ik het antwoord ken: 3 keer 5 plus 2 is 17.
@@ -213,7 +213,7 @@ clicks: 5
 
 # Het hekje ontbrak
 
-<Machine :programma="['LAAD 5', 'TEL 3', 'BEWAAR 10', 'TOON 10', 'STOP']" />
+<InstructieMachine :programma="['LAAD 5', 'TEL 3', 'BEWAAR 10', 'TOON 10', 'STOP']" />
 
 <!--
 UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: een fout vind je door uit te voeren wat er staat, niet wat je bedoelde. Eerst laat ik een leerling de fout zeggen, daarna klik ik.

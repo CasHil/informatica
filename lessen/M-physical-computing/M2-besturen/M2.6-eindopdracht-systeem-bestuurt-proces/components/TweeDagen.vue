@@ -10,7 +10,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
-import { simuleer } from './slagboomSim'
+import { simuleer } from '../../../../../addon/gedeeld/slagboomSim'
 
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), 3))

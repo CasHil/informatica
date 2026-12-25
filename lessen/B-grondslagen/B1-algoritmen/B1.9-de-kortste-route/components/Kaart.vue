@@ -94,78 +94,84 @@ function weg(via: Record<string, string>, tot: string): string[] {
   return uit
 }
 
-const staten = computed<Staat[]>(() => {
-  const { start, eind } = kaart.value
-  if (props.modus === 'leeg') {
-    return [{ vast: [], d: {}, via: {}, huidig: null, actief: [], route: null, pad: null, zeg: '' }]
+const LEEG: Staat = { vast: [], d: {}, via: {}, huidig: null, actief: [], route: null, pad: null, zeg: '' }
+
+function dichtstbij(d: Record<string, number>, vast: string[]): string | undefined {
+  return namen.value.filter(k => d[k] !== undefined && !vast.includes(k)).toSorted((x, y) => d[x] - d[y])[0]
+}
+
+function kortsteAfstanden(start: string) {
+  const d: Record<string, number> = { [start]: 0 }
+  const via: Record<string, string> = {}
+  const vast: string[] = []
+  for (let u = dichtstbij(d, vast); u !== undefined; u = dichtstbij(d, vast)) {
+    vast.push(u)
+    for (const [v, w] of buren(u)) {
+      const korter = d[v] === undefined || d[u] + w < d[v]
+      if (!vast.includes(v) && korter) { d[v] = d[u] + w; via[v] = u }
+    }
   }
+  return { d, via }
+}
+
+function gulzigeStaten(start: string, eind: string): Staat[] {
   const uit: Staat[] = []
-  if (props.modus === 'gulzig') {
-    const pad = [start]
-    let totaal = 0
-    uit.push({ vast: [], d: {}, via: {}, huidig: start, actief: [], route: null, pad: [...pad], zeg: 'Je staat op A. Neem steeds de kortste weg naar een nieuwe kruising.' })
-    while (pad[pad.length - 1] !== eind) {
-      const nu = pad[pad.length - 1]
-      const opties = buren(nu).filter(([b]) => !pad.includes(b)).sort((x, y) => x[1] - y[1])
-      const [b, w] = opties[0]
-      pad.push(b)
-      totaal += w
-      uit.push({ vast: [], d: {}, via: {}, huidig: b, actief: [], route: null, pad: [...pad], zeg: `${nu} naar ${b}: ${w}. Totaal tot nu toe: ${totaal}.` })
-    }
-    const d: Record<string, number> = { [start]: 0 }
-    const via: Record<string, string> = {}
-    const vast: string[] = []
-    // Dijkstra op de achtergrond voor de echt kortste route
-    const rest = [...namen.value]
-    while (rest.length) {
-      const kand = rest.filter(k => d[k] !== undefined).sort((x, y) => d[x] - d[y])
-      const u = kand[0]
-      rest.splice(rest.indexOf(u), 1)
-      vast.push(u)
-      for (const [v, w] of buren(u)) {
-        if (vast.includes(v)) continue
-        if (d[v] === undefined || d[u] + w < d[v]) { d[v] = d[u] + w; via[v] = u }
-      }
-    }
-    uit.push({ vast: [], d: {}, via: {}, huidig: null, actief: [], route: weg(via, eind), pad: [...pad], zeg: `Dit is ${totaal}. Maar er is een route van ${d[eind]}.` })
-    return uit
+  const pad = [start]
+  let totaal = 0
+  uit.push({ ...LEEG, huidig: start, pad: [...pad], zeg: 'Je staat op A. Neem steeds de kortste weg naar een nieuwe kruising.' })
+  while (pad[pad.length - 1] !== eind) {
+    const nu = pad[pad.length - 1]
+    const [b, w] = buren(nu).filter(([naam]) => !pad.includes(naam)).toSorted((x, y) => x[1] - y[1])[0]
+    pad.push(b)
+    totaal += w
+    uit.push({ ...LEEG, huidig: b, pad: [...pad], zeg: `${nu} naar ${b}: ${w}. Totaal tot nu toe: ${totaal}.` })
   }
-  // dijkstra
+  const { d, via } = kortsteAfstanden(start)
+  uit.push({ ...LEEG, route: weg(via, eind), pad: [...pad], zeg: `Dit is ${totaal}. Maar er is een route van ${d[eind]}.` })
+  return uit
+}
+
+function werkBurenBij(u: string, { vast, d, via }: Pick<Staat, 'vast' | 'd' | 'via'>) {
+  const regels: string[] = []
+  const actief: [string, string][] = []
+  for (const [v, w] of buren(u).filter(([naam]) => !vast.includes(naam))) {
+    const oud = d[v]
+    const nieuw = d[u] + w
+    const som = `${v}: ${d[u]} + ${w} = ${nieuw}`
+    actief.push([u, v])
+    if (oud === undefined) regels.push(`${som}.`)
+    else if (nieuw < oud) regels.push(`${som} is korter dan ${oud}. Verbeterd.`)
+    else regels.push(`${som} is niet korter dan ${oud}.`)
+    if (oud === undefined || nieuw < oud) { d[v] = nieuw; via[v] = u }
+  }
+  return { regels, actief }
+}
+
+function dijkstraStaten(start: string, eind: string): Staat[] {
+  const uit: Staat[] = []
   const d: Record<string, number> = { [start]: 0 }
   const via: Record<string, string> = {}
   const vast: string[] = [start]
   const kopie = (): Pick<Staat, 'vast' | 'd' | 'via'> => ({ vast: [...vast], d: { ...d }, via: { ...via } })
   uit.push({ ...kopie(), huidig: start, actief: [], route: null, pad: null, zeg: `Begin: ${start} is 0 ver. De rest is nog onbekend.` })
-  let u = start
-  for (;;) {
-    const regels: string[] = []
-    const actief: [string, string][] = []
-    for (const [v, w] of buren(u)) {
-      if (vast.includes(v)) continue
-      const nieuw = d[u] + w
-      actief.push([u, v])
-      if (d[v] === undefined) {
-        d[v] = nieuw; via[v] = u
-        regels.push(`${v}: ${d[u]} + ${w} = ${nieuw}.`)
-      }
-      else if (nieuw < d[v]) {
-        regels.push(`${v}: ${d[u]} + ${w} = ${nieuw} is korter dan ${d[v]}. Verbeterd.`)
-        d[v] = nieuw; via[v] = u
-      }
-      else {
-        regels.push(`${v}: ${d[u]} + ${w} = ${nieuw} is niet korter dan ${d[v]}.`)
-      }
-    }
+  let u: string | undefined = start
+  while (u !== undefined) {
+    const { regels, actief } = werkBurenBij(u, { vast, d, via })
     if (actief.length) uit.push({ ...kopie(), huidig: u, actief, route: null, pad: null, zeg: `Vanaf ${u}: ${regels.join(' ')}` })
-    const kand = namen.value.filter(k => d[k] !== undefined && !vast.includes(k)).sort((x, y) => d[x] - d[y])
-    if (!kand.length) break
-    u = kand[0]
+    u = dichtstbij(d, vast)
+    if (u === undefined) break
     vast.push(u)
     uit.push({ ...kopie(), huidig: u, actief: [[via[u], u]], route: null, pad: null, zeg: `${u} heeft de kleinste afstand (${d[u]}) van wat nog niet vastligt. ${u} ligt vast.` })
   }
   const r = weg(via, eind)
   uit.push({ ...kopie(), huidig: null, actief: [], route: r, pad: null, zeg: `Route: ${r.join(', ')}. Lengte ${d[eind]}.` })
   return uit
+}
+
+const staten = computed<Staat[]>(() => {
+  const { start, eind } = kaart.value
+  if (props.modus === 'leeg') return [LEEG]
+  return props.modus === 'gulzig' ? gulzigeStaten(start, eind) : dijkstraStaten(start, eind)
 })
 
 const { $clicks } = useSlideContext()

@@ -27,19 +27,16 @@ const deeltCorrectie = (u: number) => (7 * u + 4) % 10 < 4
 function loop(start: number, deelt: (u: number) => boolean, begin: number, rondes: number) {
   const gezien = new Map<number, number>([[start, begin]])
   for (let r = begin; r < begin + rondes; r++) {
-    for (const [u, ru] of [...gezien]) {
-      if (ru === r && (u === start || deelt(u))) {
-        for (const v of buren(u)) if (!gezien.has(v)) gezien.set(v, r + 1)
-      }
-    }
+    const delers = [...gezien.keys()].filter(u => gezien.get(u) === r && (u === start || deelt(u)))
+    for (const v of delers.flatMap(buren)) if (!gezien.has(v)) gezien.set(v, r + 1)
   }
   return gezien
 }
 const bericht = loop(0, deeltBericht, 0, 12)
 const correctie = loop(9, deeltCorrectie, 3, 12)
 
-const zienB = (i: number) => bericht.has(i) && bericht.get(i)! <= c.value
-const zienC = (i: number) => correctie.has(i) && correctie.get(i)! <= c.value
+const zienB = (i: number) => (bericht.get(i) ?? Infinity) <= c.value
+const zienC = (i: number) => (correctie.get(i) ?? Infinity) <= c.value
 const nB = computed(() => Array.from({ length: N }, (_, i) => i).filter(zienB).length)
 const nC = computed(() => Array.from({ length: N }, (_, i) => i).filter(zienC).length)
 

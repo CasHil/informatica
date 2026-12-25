@@ -14,6 +14,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
 const smal = computed(() => stageB.value < 700)
@@ -46,10 +47,10 @@ const problemen = [
 ].map((p) => ({ ...p, score: p.ernst * p.wie.length }))
 
 // Volgorde op score, bij gelijke score gaat de ernst voor (zoals in P.10).
-const volgorde = [...problemen].sort((a, b) => b.score - a.score || b.ernst - a.ernst).map((p) => p.l)
+const volgorde = problemen.toSorted((a, b) => b.score - a.score || b.ernst - a.ernst).map((p) => p.l)
 const plek = (l: string) => (toestand.value >= 4 ? volgorde.indexOf(l) : problemen.findIndex((p) => p.l === l))
 // De bovenste drie, plus elke ramp (ernst 4) die daar niet in staat.
-const aanpakken = (l: string) => volgorde.indexOf(l) < 3 || problemen.find((p) => p.l === l)!.ernst === 4
+const aanpakken = (l: string) => volgorde.indexOf(l) < 3 || vind(problemen, (p) => p.l === l).ernst === 4
 const RIJ = computed(() => (smal.value ? 86 : 46)) // narrow: every row is a card of two lines
 </script>
 

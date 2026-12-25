@@ -16,6 +16,7 @@
  */
 import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{ start?: number }>(), { start: 0 })
 const { $clicks } = useSlideContext()
@@ -57,7 +58,7 @@ const smalPlek = computed(() => {
   const m: Record<string, { l: number; t: number; w: number; kaart: number }> = {}
   let y = 0
   for (const id of VOLGORDE) {
-    const k = knopen.find(n => n.id === id)!
+    const k = vind(knopen, n => n.id === id)
     if (stand.value < k.vanaf) continue
     const l = id === 'quiz' ? 0 : id === 'een' ? 2 * IN : IN
     const kaart = k.functie === undefined || stand.value < 4 ? 0 : !k.functie ? 30 : stand.value >= 5 ? 84 : 32
@@ -81,7 +82,7 @@ const lijnen = computed(() =>
   zichtbaar.value
     .filter(k => k.ouder)
     .map((k) => {
-      const o = knopen.find(n => n.id === k.ouder)!
+      const o = vind(knopen, n => n.id === k.ouder)
       if (smal.value) {
         const po = smalPlek.value[o.id]; const pk = smalPlek.value[k.id]
         const x = po.l + 14, y = pk.t + H / 2

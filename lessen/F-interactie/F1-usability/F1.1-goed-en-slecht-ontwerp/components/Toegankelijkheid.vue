@@ -46,7 +46,7 @@ const lum = (c: string) => {
   const [r, g, b] = hex(c).map((v) => { const s = v / 255; return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4 })
   return 0.2126 * r + 0.7152 * g + 0.0722 * b
 }
-const verhouding = (a: string, b: string) => { const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x); return (hi + 0.05) / (lo + 0.05) }
+const verhouding = (a: string, b: string) => { const [hi, lo] = [lum(a), lum(b)].toSorted((x, y) => y - x); return (hi + 0.05) / (lo + 0.05) }
 const afstand = (a: string, b: string) => { const x = hex(a), y = hex(b); return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]) }
 const nl1 = (v: number) => v.toFixed(1).replace('.', ',')
 
@@ -70,40 +70,50 @@ watch([ontwerp, modus], () => { focus.value = -1 })
 
 const filter = computed(() => (MATRIX[modus.value] ? `url(#tg-${modus.value})` : modus.value === 'contrast' ? `contrast(${CONTRAST})` : 'none'))
 
-const tekst = computed(() => {
-  const o = ontwerp.value
-  const m = modus.value
-  if (m === 'normaal') {
-    return o === 'slecht'
-      ? 'Een gewoon scherm, zoals jij het ziet: groen is op tijd, rood is vertraagd, onderaan staat een klein grijs lettertje. Kies hierboven een andere manier van kijken en zie wat er van het scherm overblijft.'
-      : 'Hetzelfde scherm, maar nu staat bij elke trein ook een woord en een symbool, de tekst is donker en er is een duidelijke rand om wat je aanklikt. Kijk of dit ontwerp tegen alle manieren van kijken kan.'
-  }
-  if (m === 'rood' || m === 'groen' || m === 'blauw') {
-    const g = zie(GROEN, m), r = zie(ROOD, m)
-    const naam = { rood: 'roodblindheid', groen: 'groenblindheid', blauw: 'blauwblindheid' }[m]
-    const voor = Math.round(afstand(GROEN, ROOD)), na = Math.round(afstand(g, r))
-    const stuk = `Bij ${naam} wordt het groen van de eerste trein ${g} en het rood van de tweede ${r}. Het verschil tussen die twee kleuren (de afstand tussen hun RGB-waarden) is van ${voor} gegaan naar ${na}. `
-    if (o === 'goed') return stuk + 'Dat maakt hier niet uit: de woorden „op tijd” en „vertraagd” en de symbolen ✓ en ▲ zeggen het ook. Kleur is een extra, geen enige aanwijzing.'
-    if (m === 'blauw') return stuk + 'Blauwblindheid raakt vooral blauw en geel, dus rood en groen blijven goed uit elkaar te houden. Een ontwerp dat alleen op kleur steunt, laat toch een andere groep in de steek: kijk ook bij roodblind en groenblind.'
-    return stuk + 'Het verschil is flink gekrompen: de twee bolletjes lijken sterk op elkaar. Wie alleen op de kleur let, ziet bijna niet welke trein vertraagd is, en welke knop welke is.'
-  }
-  if (m === 'contrast') {
-    const kleur = KLEIN.value
-    const voor = verhouding(kleur, WIT)
-    const na = verhouding(zie(kleur, m), zie(WIT, m))
-    const slot = o === 'slecht'
-      ? ' Dit lettertje was al te zwak en verdwijnt nu bijna.'
-      : ' Dit lettertje was ruim genoeg, maar zakt hier onder de grens. Begin dus met veel contrast.'
-    return `Zo ziet iemand het scherm met weinig contrast, bijvoorbeeld in fel zonlicht. Het kleine lettertje had een contrastverhouding van ${nl1(voor)} : 1 en heeft er nu ${nl1(na)} : 1. Voor leesbare tekst is minstens 4,5 : 1 nodig.${slot}`
-  }
-  // keyboard
+function zegNormaal(slecht: boolean) {
+  return slecht
+    ? 'Een gewoon scherm, zoals jij het ziet: groen is op tijd, rood is vertraagd, onderaan staat een klein grijs lettertje. Kies hierboven een andere manier van kijken en zie wat er van het scherm overblijft.'
+    : 'Hetzelfde scherm, maar nu staat bij elke trein ook een woord en een symbool, de tekst is donker en er is een duidelijke rand om wat je aanklikt. Kijk of dit ontwerp tegen alle manieren van kijken kan.'
+}
+
+const BLINDHEID = { rood: 'roodblindheid', groen: 'groenblindheid', blauw: 'blauwblindheid' }
+function zegKleurenblind(m: keyof typeof BLINDHEID, slecht: boolean) {
+  const g = zie(GROEN, m), r = zie(ROOD, m)
+  const voor = Math.round(afstand(GROEN, ROOD)), na = Math.round(afstand(g, r))
+  const stuk = `Bij ${BLINDHEID[m]} wordt het groen van de eerste trein ${g} en het rood van de tweede ${r}. Het verschil tussen die twee kleuren (de afstand tussen hun RGB-waarden) is van ${voor} gegaan naar ${na}. `
+  if (!slecht) return stuk + 'Dat maakt hier niet uit: de woorden „op tijd” en „vertraagd” en de symbolen ✓ en ▲ zeggen het ook. Kleur is een extra, geen enige aanwijzing.'
+  if (m === 'blauw') return stuk + 'Blauwblindheid raakt vooral blauw en geel, dus rood en groen blijven goed uit elkaar te houden. Een ontwerp dat alleen op kleur steunt, laat toch een andere groep in de steek: kijk ook bij roodblind en groenblind.'
+  return stuk + 'Het verschil is flink gekrompen: de twee bolletjes lijken sterk op elkaar. Wie alleen op de kleur let, ziet bijna niet welke trein vertraagd is, en welke knop welke is.'
+}
+
+function zegContrast(slecht: boolean) {
+  const kleur = KLEIN.value
+  const voor = verhouding(kleur, WIT)
+  const na = verhouding(zie(kleur, 'contrast'), zie(WIT, 'contrast'))
+  const slot = slecht
+    ? ' Dit lettertje was al te zwak en verdwijnt nu bijna.'
+    : ' Dit lettertje was ruim genoeg, maar zakt hier onder de grens. Begin dus met veel contrast.'
+  return `Zo ziet iemand het scherm met weinig contrast, bijvoorbeeld in fel zonlicht. Het kleine lettertje had een contrastverhouding van ${nl1(voor)} : 1 en heeft er nu ${nl1(na)} : 1. Voor leesbare tekst is minstens 4,5 : 1 nodig.${slot}`
+}
+
+function zegToetsenbord(slecht: boolean) {
   const n = bereikbaar.value.length
   const huidig = focus.value >= 0 ? bereikbaar.value[focus.value] : null
-  const basis = o === 'slecht'
+  const basis = slecht
     ? `Zonder muis kun je alleen met Tab van onderdeel naar onderdeel. Hier zijn maar ${n} van de ${ONDERDELEN.value.length} onderdelen bereikbaar: „Annuleer” is niet met het toetsenbord te bedienen.`
     : `Zonder muis kom je met Tab langs alle ${n} onderdelen, in een logische volgorde, en je ziet steeds waar je bent.`
   if (!huidig) return `${basis} Druk een paar keer op „Druk op Tab”.`
-  return `${basis} Je zit nu op ${huidig.naam}, onderdeel ${focus.value + 1} van ${n}.${o === 'slecht' ? ' Je ziet dat nergens: er staat geen rand omheen, dus je weet niet waar je bent.' : ' De dikke rand laat zien waar je bent.'}`
+  return `${basis} Je zit nu op ${huidig.naam}, onderdeel ${focus.value + 1} van ${n}.${slecht ? ' Je ziet dat nergens: er staat geen rand omheen, dus je weet niet waar je bent.' : ' De dikke rand laat zien waar je bent.'}`
+}
+
+const tekst = computed(() => {
+  const slecht = ontwerp.value === 'slecht'
+  switch (modus.value) {
+    case 'normaal': return zegNormaal(slecht)
+    case 'contrast': return zegContrast(slecht)
+    case 'toets': return zegToetsenbord(slecht)
+    default: return zegKleurenblind(modus.value, slecht)
+  }
 })
 </script>
 

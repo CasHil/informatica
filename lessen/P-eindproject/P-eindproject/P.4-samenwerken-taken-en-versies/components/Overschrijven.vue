@@ -8,10 +8,9 @@
  *   <Overschrijven />        zet `clicks: 3` op de slide
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), 3))
+const stap = useStap({ at: 1 }, 3)
 
 const functies = ['voeg_toe', 'registreer', 'percentage']
 const mensen = [
@@ -40,7 +39,7 @@ const zinnen = [
     <div class="ov-mensen">
       <div v-for="(m, i) in mensen" :key="m.naam" class="ov-mens">
         <div class="ov-naam">{{ m.naam }}</div>
-        <div v-for="(f, r) in functies" :key="f" class="ov-rij" :class="'k-' + kopie(i)[r]">
+        <div v-for="(f, r) in functies" :key="f" class="ov-rij les-omlijnd" :class="'k-' + kopie(i)[r]">
           <span>{{ f }}</span>
         </div>
         <div class="ov-status" :class="{ 'is-klaar': stap > i }">{{ stap > i ? 'opgeslagen' : 'nog niet opgeslagen' }}</div>
@@ -49,7 +48,7 @@ const zinnen = [
     <div class="ov-pijl" aria-hidden="true">opslaan in dezelfde map &#8594;</div>
     <div class="ov-bestand">
       <div class="ov-naam">aanwezigheid.py</div>
-      <div v-for="(f, r) in functies" :key="f" class="ov-rij" :class="'k-' + bestand[r]">
+      <div v-for="(f, r) in functies" :key="f" class="ov-rij les-omlijnd" :class="'k-' + bestand[r]">
         <span>{{ f }}</span>
       </div>
       <div class="ov-status" :class="{ 'is-weg': kwijt.length > 0 }">
@@ -66,9 +65,7 @@ const zinnen = [
 .ov-naam { font-size: 20px; font-weight: 900; color: var(--c-forest); margin-bottom: 6px; }
 .ov-rij {
   font-family: var(--f-mono); font-size: 17px; font-weight: 700; line-height: 1;
-  padding: 14px 8px; margin-bottom: 8px; border-radius: var(--r-sm);
-  box-shadow: inset 0 0 0 2px var(--c-sage); color: var(--c-moss);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  padding: 14px 8px; margin-bottom: 8px;
 }
 .ov-rij.k-sam { background: var(--c-forest); color: var(--c-cream); box-shadow: none; }
 .ov-rij.k-lotte { background: var(--c-moss); color: var(--c-cream); box-shadow: none; }

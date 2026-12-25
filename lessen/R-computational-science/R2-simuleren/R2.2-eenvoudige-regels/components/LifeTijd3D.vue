@@ -8,19 +8,14 @@
  * Klikken (zet `clicks: 3` op de slide): knipper, zweefvliegtuig, blok, R-pentomino.
  * Daarna kun je zelf cellen aan- en uitzetten in het kleine rooster en de stapel opnieuw laten groeien.
  */
-import { computed, onBeforeUnmount, onMounted, ref, watch, inject, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed, ref, watch } from 'vue'
 import * as THREE from 'three'
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-// Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
-const tempo = inject<Ref<number>>(Symbol.for('vis-snelheid'), ref(1))
-let klokTijd = 0
-let klokVorige = performance.now()
-const klok = () => { const nu = performance.now(); klokTijd += (nu - klokVorige) * tempo.value; klokVorige = nu; return klokTijd }
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useKlok, useToneel, opDoek } from '../../../../../addon/gedeeld/drieD'
+import { volgende } from './life'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const stap = useStap(props, 3)
 
 const N = 14
 const G = 30
@@ -32,23 +27,6 @@ const PATRONEN: Patroon[] = [
   { naam: 'R-pentomino', cellen: [[5, 7], [5, 8], [6, 6], [6, 7], [7, 7]], tekst: 'Vijf cellen, en toch groeit er een chaos die alle kanten op gaat. Wat er gebeurt, weet je pas als je het uitrekent.' },
 ]
 
-function volgende(l: Set<number>): Set<number> {
-  const uit = new Set<number>()
-  for (let r = 0; r < N; r++) {
-    for (let k = 0; k < N; k++) {
-      let n = 0
-      for (let dr = -1; dr <= 1; dr++) {
-        for (let dk = -1; dk <= 1; dk++) {
-          if ((dr || dk) && r + dr >= 0 && r + dr < N && k + dk >= 0 && k + dk < N && l.has((r + dr) * N + k + dk)) n++
-        }
-      }
-      const leeft = l.has(r * N + k)
-      if ((leeft && (n === 2 || n === 3)) || (!leeft && n === 3)) uit.add(r * N + k)
-    }
-  }
-  return uit
-}
-
 const start = ref<Set<number>>(new Set())
 const eigen = ref(false)
 watch(stap, (s) => {
@@ -57,10 +35,11 @@ watch(stap, (s) => {
 }, { immediate: true })
 const generaties = computed(() => {
   const gs = [start.value]
-  for (let i = 1; i < G; i++) gs.push(volgende(gs[i - 1]))
+  for (let i = 1; i < G; i++) gs.push(volgende(gs[i - 1], { rijen: N, kolommen: N }))
   return gs
 })
 const zichtbaar = ref(0) // number of layers shown (grows over time)
+const klok = useKlok()
 let groeiStart = klok()
 watch(generaties, () => { groeiStart = klok(); zichtbaar.value = 1 }, { immediate: true })
 const bovenste = computed(() => generaties.value[Math.max(0, Math.min(G, zichtbaar.value) - 1)])
@@ -88,43 +67,7 @@ const doek = ref<HTMLDivElement>()
 const L = 0.28 // layer height
 const tijdLabels = ref([{ x: 0, y: 0, t: 'generatie 0' }, { x: 0, y: 0, t: 'nu' }])
 
-let renderer: THREE.WebGLRenderer | undefined
-let controls: OrbitControls | undefined
-let frame = 0
-let io: IntersectionObserver | undefined
-let ro: ResizeObserver | undefined
-let inBeeld = true
-const opruimen: (() => void)[] = []
-
-onMounted(() => {
-  const el = doek.value
-  if (!el) return
-  const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  // The canvas follows the size of its box: 520 x 400 in the deck, the width of the stage on a phone.
-  let bw = BREED
-  let bh = HOOG
-  renderer.setSize(bw, bh)
-  renderer.outputColorSpace = THREE.SRGBColorSpace
-  el.appendChild(renderer.domElement)
-
-  const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(36, bw / bh, 0.1, 200)
-  camera.position.set(14.5, 13, 17)
-  controls = new OrbitControls(camera, renderer.domElement)
-  controls.target.set(0, 3.6, 0)
-  controls.enableDamping = !stil
-  controls.enablePan = false
-  controls.minDistance = 8
-  controls.maxDistance = 45
-  controls.update()
-  scene.add(new THREE.HemisphereLight(0xfffdf6, 0x8a7f66, 1.5))
-  const zon = new THREE.DirectionalLight(0xffffff, 1.5)
-  zon.position.set(6, 14, 9)
-  scene.add(zon)
-
-  // Floor: the grid of N × N cells.
+function bouwVloer(scene: THREE.Scene) {
   const vloer = new THREE.Mesh(new THREE.PlaneGeometry(N, N), new THREE.MeshStandardMaterial({ color: 0xebe3cf, roughness: 1 }))
   vloer.rotation.x = -Math.PI / 2
   vloer.position.y = -0.02
@@ -133,7 +76,10 @@ onMounted(() => {
   scene.add(raster)
   const tijdAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-N / 2, 0, -N / 2), G * L + 1, 0x1f1d52, 0.3, 0.18)
   scene.add(tijdAs)
+  return tijdAs
+}
 
+function bouwStapel(scene: THREE.Scene) {
   const MAX = N * N * G
   const blok = new THREE.InstancedMesh(new THREE.BoxGeometry(0.92, L * 0.86, 0.92), new THREE.MeshStandardMaterial({ roughness: 0.6 }), MAX)
   blok.instanceMatrix.setUsage(THREE.DynamicDrawUsage)
@@ -143,11 +89,7 @@ onMounted(() => {
   const nu = new THREE.Color(0xf2b705)
   const c = new THREE.Color()
   const m4 = new THREE.Matrix4()
-  const v = new THREE.Vector3()
-  let getekend = -1
-  let bron: Set<number>[] | null = null
-
-  const bouw = (lagen: number) => {
+  const stapel = (lagen: number) => {
     const gs = generaties.value
     let i = 0
     for (let gnr = 0; gnr < lagen; gnr++) {
@@ -167,59 +109,65 @@ onMounted(() => {
     blok.instanceMatrix.needsUpdate = true
     if (blok.instanceColor) blok.instanceColor.needsUpdate = true
   }
+  return { blok, stapel }
+}
 
-  const loop = () => {
-    frame = requestAnimationFrame(loop)
-    if (!inBeeld) return
-    controls!.update()
+useToneel(doek, ({ el, renderer, scene, stil, opruimen, draaibaar }) => {
+  let bw = BREED
+  let bh = HOOG
+  renderer.setSize(bw, bh)
+
+  const camera = new THREE.PerspectiveCamera(36, bw / bh, 0.1, 200)
+  camera.position.set(14.5, 13, 17)
+  const controls = draaibaar(camera)
+  controls.target.set(0, 3.6, 0)
+  controls.minDistance = 8
+  controls.maxDistance = 45
+  controls.update()
+  scene.add(new THREE.HemisphereLight(0xfffdf6, 0x8a7f66, 1.5))
+  const zon = new THREE.DirectionalLight(0xffffff, 1.5)
+  zon.position.set(6, 14, 9)
+  scene.add(zon)
+
+  const tijdAs = bouwVloer(scene)
+  const { blok, stapel } = bouwStapel(scene)
+  let getekend = -1
+  let bron: Set<number>[] | null = null
+
+  const teken = () => {
+    controls.update()
     const doel = stil ? G : Math.min(G, 1 + Math.floor((klok() - groeiStart) / 220))
     if (doel !== zichtbaar.value) zichtbaar.value = doel
     if (doel !== getekend || bron !== generaties.value) {
-      bouw(doel)
+      stapel(doel)
       getekend = doel
       bron = generaties.value
     }
-    v.set(-N / 2 - 0.6, 0.1, -N / 2).project(camera)
-    tijdLabels.value[0] = { x: (v.x * 0.5 + 0.5) * bw, y: (-v.y * 0.5 + 0.5) * bh, t: 'generatie 0' }
-    v.set(-N / 2 - 0.6, (doel - 0.5) * L, -N / 2).project(camera)
-    tijdLabels.value[1] = { x: (v.x * 0.5 + 0.5) * bw, y: (-v.y * 0.5 + 0.5) * bh, t: `generatie ${doel - 1}` }
-    renderer!.render(scene, camera)
+    const label = (y: number, generatie: number) => {
+      const plek = opDoek(new THREE.Vector3(-N / 2 - 0.6, y, -N / 2), camera, bw, bh)
+      return { x: plek.x, y: plek.y, t: `generatie ${generatie}` }
+    }
+    tijdLabels.value = [label(0.1, 0), label((doel - 0.5) * L, doel - 1)]
+    renderer.render(scene, camera)
   }
-  loop()
   const pas = () => {
     const w = el.clientWidth || BREED
     const h = el.clientHeight || HOOG
     if (w === bw && h === bh) return
     bw = w
     bh = h
-    renderer!.setSize(w, h)
+    renderer.setSize(w, h)
     camera.aspect = w / h
     camera.updateProjectionMatrix()
   }
-  ro = new ResizeObserver(pas)
+  const ro = new ResizeObserver(pas)
   ro.observe(el)
-  io = new IntersectionObserver(([e]) => { inBeeld = e.isIntersecting })
-  io.observe(el)
+  opruimen.push(() => ro.disconnect())
   opruimen.push(() => {
     tijdAs.dispose()
     blok.dispose()
-    scene.traverse((o) => {
-      const m = o as THREE.Mesh
-      m.geometry?.dispose?.()
-      const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []
-      ms.forEach((x) => x.dispose())
-    })
   })
-})
-
-onBeforeUnmount(() => {
-  cancelAnimationFrame(frame)
-  io?.disconnect()
-  ro?.disconnect()
-  opruimen.forEach((f) => f())
-  controls?.dispose()
-  renderer?.dispose()
-  renderer?.domElement.remove()
+  return teken
 })
 </script>
 

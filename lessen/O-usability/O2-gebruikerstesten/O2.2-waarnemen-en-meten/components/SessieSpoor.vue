@@ -17,6 +17,7 @@
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 type Gebeurtenis = { t: number; tekst: string; soort: 'kaart' | 'start' | 'actie' | 'fout' | 'terug' | 'zegt' | 'stop' }
 
@@ -43,8 +44,8 @@ const tijd = computed(() => (start.value && stop.value ? stop.value.t - start.va
 
 const alle = computed(() => props.gebeurtenissen)
 function waarnemer(vanaf: 'kaart' | 'start', tellTerug: boolean) {
-  const b = alle.value.find((g) => g.soort === vanaf)!
-  const e = alle.value.find((g) => g.soort === 'stop')!
+  const b = vind(alle.value, (g) => g.soort === vanaf)
+  const e = vind(alle.value, (g) => g.soort === 'stop')
   const f = alle.value.filter((g) => g.soort === 'fout' || (tellTerug && g.soort === 'terug')).length
   const s = e.t - b.t
   return { tijd: s, gelukt: s <= props.grens, fouten: f }

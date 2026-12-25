@@ -27,9 +27,9 @@
  * - `uit`: tekst die op het scherm komt. `zeg`: de gedachte die de docent uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { kleurPython, toonPython as toon, type Waarde } from '../gedeeld/python'
+import { uitvoerregels, useSpoor } from '../gedeeld/spoor'
 
-type Waarde = string | number | boolean | null
 interface Stap {
   regel?: number
   roep?: string
@@ -54,11 +54,7 @@ const props = withDefaults(defineProps<{
   diepte?: number
 }>(), { at: 1, diepte: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length))
-const regels = computed(() => props.code.replace(/\n$/, '').split('\n'))
-const huidig = computed(() => (stap.value ? props.stappen[stap.value - 1] : undefined))
+const { regels, huidig, gedaan } = useSpoor(props)
 
 /** Speel alle stappen tot en met de huidige na. */
 const toestand = computed(() => {
@@ -67,7 +63,7 @@ const toestand = computed(() => {
   const kent: string[] = []
   let hoofdNieuw: string[] = []
   let vorigeRegel = 0
-  props.stappen.slice(0, stap.value).forEach((s) => {
+  gedaan.value.forEach((s) => {
     hoofdNieuw = []
     kaders.forEach(k => (k.nieuw = []))
     if (s.terug) kaders.pop()
@@ -85,48 +81,20 @@ const toestand = computed(() => {
 
 /** Alle namen die het hoofdprogramma ooit krijgt: de vakjes verspringen niet. */
 const hoofdNamen = computed(() => {
-  const uit: string[] = []
   let diep = 0
-  for (const s of props.stappen) {
+  const namen = props.stappen.flatMap((s) => {
     if (s.terug) diep--
     if (s.roep) diep++
-    if (diep === 0) for (const n of Object.keys(s.vars ?? {})) if (!uit.includes(n)) uit.push(n)
-  }
-  return uit
+    return diep === 0 ? Object.keys(s.vars ?? {}) : []
+  })
+  return [...new Set(namen)]
 })
 const alleKent = computed(() => props.stappen.filter(s => s.kent).map(s => s.kent as string))
 const bladwijzers = computed(() => toestand.value.kaders.map(k => k.bladwijzer))
 
-const uitvoer = computed(() => {
-  const uit: { tekst: string; nieuw: boolean }[] = []
-  props.stappen.slice(0, stap.value).forEach((s, i) => {
-    if (s.uit !== undefined)
-      for (const t of String(s.uit).split('\n')) uit.push({ tekst: t, nieuw: i === stap.value - 1 })
-  })
-  return uit
-})
+const uitvoer = computed(() => uitvoerregels(gedaan.value))
 
-const WOORDEN = /\b(def|return|if|elif|else|while|for|in|not|and|or|True|False|None|import|from|break|continue|global|pass)\b/g
-function kleur(regel: string) {
-  const veilig = regel.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  const delen = veilig.split(/("[^"]*"|'[^']*')/)
-  let uit = ''
-  for (let i = 0; i < delen.length; i++) {
-    if (i % 2) { uit += `<span class="gs-tekst">${delen[i]}</span>`; continue }
-    const hek = delen[i].indexOf('#')
-    if (hek >= 0) {
-      uit += delen[i].slice(0, hek).replace(WOORDEN, '<b>$1</b>')
-      return `${uit}<span class="gs-commentaar">${delen[i].slice(hek)}${delen.slice(i + 1).join('')}</span>`
-    }
-    uit += delen[i].replace(WOORDEN, '<b>$1</b>')
-  }
-  return uit
-}
-function toon(w: Waarde | undefined) {
-  if (w === true) return 'True'
-  if (w === false) return 'False'
-  return String(w)
-}
+const kleur = (regel: string) => kleurPython(regel, 'gs')
 const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 </script>
 
@@ -141,7 +109,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
       >
         <span class="gs-nr">{{ bladwijzers.includes(i + 1) ? '↩' : i + 1 }}</span>
         <span class="gs-bron" v-html="kleur(r) || '&nbsp;'" />
-        <span v-if="huidig?.regel === i + 1 && huidig?.geeft !== undefined" class="gs-geeft">{{ huidig.geeft }}</span>
+        <span v-if="huidig?.regel === i + 1 && huidig?.geeft !== undefined" class="gs-geeft les-geeft">{{ huidig.geeft }}</span>
       </div>
     </div>
     <div class="gs-rechts">
@@ -167,7 +135,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
               :class="{ 'is-aan': bestaat(toestand.hoofd[n]), 'is-nieuw': toestand.hoofdNieuw.includes(n) }"
             >
               <span class="gs-naam">{{ n }}</span>
-              <span class="gs-waarde">{{ bestaat(toestand.hoofd[n]) ? toon(toestand.hoofd[n]) : '' }}</span>
+              <span class="gs-waarde les-vak">{{ bestaat(toestand.hoofd[n]) ? toon(toestand.hoofd[n]) : '' }}</span>
             </div>
           </div>
         </div>
@@ -178,7 +146,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
               <template v-for="(w, n) in k.vars" :key="n">
                 <div v-if="bestaat(w)" class="gs-vak is-aan" :class="{ 'is-nieuw': k.nieuw.includes(String(n)) }">
                   <span class="gs-naam">{{ n }}</span>
-                  <span class="gs-waarde">{{ toon(w) }}</span>
+                  <span class="gs-waarde les-vak">{{ toon(w) }}</span>
                 </div>
               </template>
             </div>
@@ -187,13 +155,13 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
       </template>
       <div class="gs-blok">
         <div class="gs-kop">Uitvoer</div>
-        <div class="gs-scherm">
+        <div class="gs-scherm les-scherm">
           <div v-for="(u, i) in uitvoer" :key="i" class="gs-uit" :class="{ 'is-nieuw': u.nieuw }">{{ u.tekst || '&nbsp;' }}</div>
           <div v-if="!uitvoer.length" class="gs-uit">&nbsp;</div>
         </div>
       </div>
     </div>
-    <p class="gs-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
+    <p class="gs-zeg les-zeg">{{ huidig?.zeg ?? '&nbsp;' }}</p>
   </div>
 </template>
 
@@ -236,15 +204,6 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 .gs-bron b { font-weight: 700; color: var(--c-forest); }
 .gs-tekst { color: var(--c-moss); }
 .gs-commentaar { color: var(--c-moss); }
-.gs-geeft {
-  margin-left: 0.8em;
-  padding: 0 0.45em;
-  background: var(--c-sunflower);
-  color: var(--c-ink);
-  font-weight: 700;
-  border-radius: var(--r-sm);
-  line-height: 1.3;
-}
 .gs-rechts { display: flex; flex-direction: column; gap: 8px; }
 .gs-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); margin-bottom: 3px; }
 .gs-vakjes { display: flex; flex-wrap: wrap; gap: 6px 12px; min-height: 60px; }
@@ -265,12 +224,6 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   min-width: 60px;
   height: 36px;
   padding: 0 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--c-sage);
-  color: var(--c-ink);
-  border-radius: var(--r-sm);
   white-space: pre;
   transition: background-color 0.35s ease;
 }
@@ -298,24 +251,15 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 .gs-kentnaam.is-aan { opacity: 1; }
 .gs-kentnaam.is-nieuw { background: var(--c-sunflower); }
 .gs-scherm {
-  font-family: var(--f-mono);
   font-size: 17px;
   line-height: 1.4;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 8px 12px;
   min-height: 40px;
   white-space: pre-wrap;
 }
 .gs-uit.is-nieuw { font-weight: 700; }
 .slidev-layout p.gs-zeg {
-  grid-column: 1 / -1;
   font-size: 21px;
-  line-height: 1.3;
-  min-height: 2.6em;
-  margin: 0;
-  max-width: none;
 }
 .gs.is-smal { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
 

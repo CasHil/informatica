@@ -8,12 +8,10 @@
  * Rekenwerk: A = 5n, B = n², C = n³, D = 2^n. Verdubbelen: A x 2, B x 4, C x 8, D x 1024 en daarna x 1 048 576.
  * Eén erbij: A 55 / 50 = 1,1; B 121 / 100 = 1,21; C 1331 / 1000 = 1,331; D x 2.
  */
-import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 3)
 
 const nl = new Intl.NumberFormat('nl-NL')
 const f = (g: number) => nl.format(g).replace(/\./g, ' ')

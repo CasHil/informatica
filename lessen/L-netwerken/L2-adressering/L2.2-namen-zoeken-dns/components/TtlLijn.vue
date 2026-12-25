@@ -6,20 +6,18 @@
  *
  *   <TtlLijn />
  */
-import { computed, inject, ref, type Ref } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { computed } from 'vue'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { usePodium } from '../../../../../addon/gedeeld/podium'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 
 // Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium.
-const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
-const smal = computed(() => breedte.value < 700)
-const W = computed(() => (smal.value ? breedte.value - 40 : 848))
+const { breedte, smal, W } = usePodium()
 const L = computed(() => (smal.value ? 26 : 40))
 const B = computed(() => (smal.value ? W.value - 52 : 780))
 const min = (t: number) => L.value + (t / 70) * B.value   // t = minuten na 10:00
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 5))
+const stap = useStap(props, 5)
 const zinnen = [
   'Een resolver zoekt het adres van www.fietsclub.example op. Hij onthoudt het.',
   'Om 10:00 leert hij 203.0.113.50 en onthoudt het een uur: de TTL is 3600 seconden.',

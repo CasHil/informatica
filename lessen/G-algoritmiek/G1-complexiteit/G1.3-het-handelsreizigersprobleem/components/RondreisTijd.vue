@@ -9,11 +9,11 @@
  * ruim 10 000 keer de leeftijd van het heelal van 13,8 miljard jaar).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { vind } from '../../../../../addon/gedeeld/vind'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
-const { $clicks } = useSlideContext()
-const klik = computed(() => Math.min(6, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
+const klik = useStap(props, 6)
 const NS = [5, 10, 15, 20, 25, 30]
 const DAG = 86400
 const JAAR = 31_557_600
@@ -30,20 +30,20 @@ function routes(n: number): string {
   const e = Math.floor(Math.log10(r))
   return `${(r / 10 ** e).toFixed(1).replace('.', ',')} · 10${sup(e)}`
 }
-function tijd(s: number): string {
-  if (s < 1e-6) return `${g(s * 1e9)} nanoseconden`
-  if (s < 1e-3) return `${g(s * 1e6)} microseconden`
-  if (s < 1) return `${g(s * 1e3)} milliseconden`
-  if (s < 120) return `${g(s)} seconden`
-  if (s < 7200) return `${g(s / 60)} minuten`
-  if (s < 2 * DAG) return `${g(s / 3600)} uur`
-  if (s < 2 * JAAR) return `${g(s / DAG)} dagen`
-  const j = s / JAAR
-  if (j < 1e6) return `${g(j)} jaar`
-  if (j < 1e9) return `${g(j / 1e6)} miljoen jaar`
-  if (j < 1e12) return `${g(j / 1e9)} miljard jaar`
-  return `${nl.format(Math.round(j / 13.8e9 / 100) * 100).replace(/\./g, ' ')} keer de leeftijd van het heelal`
-}
+const TIJDEN: { onder: number; zeg: (s: number) => string }[] = [
+  { onder: 1e-6, zeg: s => `${g(s * 1e9)} nanoseconden` },
+  { onder: 1e-3, zeg: s => `${g(s * 1e6)} microseconden` },
+  { onder: 1, zeg: s => `${g(s * 1e3)} milliseconden` },
+  { onder: 120, zeg: s => `${g(s)} seconden` },
+  { onder: 7200, zeg: s => `${g(s / 60)} minuten` },
+  { onder: 2 * DAG, zeg: s => `${g(s / 3600)} uur` },
+  { onder: 2 * JAAR, zeg: s => `${g(s / DAG)} dagen` },
+  { onder: 1e6 * JAAR, zeg: s => `${g(s / JAAR)} jaar` },
+  { onder: 1e9 * JAAR, zeg: s => `${g(s / JAAR / 1e6)} miljoen jaar` },
+  { onder: 1e12 * JAAR, zeg: s => `${g(s / JAAR / 1e9)} miljard jaar` },
+  { onder: Infinity, zeg: s => `${nl.format(Math.round(s / JAAR / 13.8e9 / 100) * 100).replace(/\./g, ' ')} keer de leeftijd van het heelal` },
+]
+const tijd = (s: number) => vind(TIJDEN, t => s < t.onder).zeg(s)
 const rijen = computed(() => NS.map((n, i) => {
   const s = fac(n - 1) / 2 / 1e9
   return { n, aantal: routes(n), tijd: tijd(s), lang: s > DAG, zicht: klik.value > i, nu: klik.value === i + 1 }

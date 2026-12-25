@@ -26,7 +26,7 @@
  * - `slot`: eigen zinnen voor de stappen na het teruggeven (één per extra regel van `programma`).
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
 
 const props = withDefaults(defineProps<{
   naam: string
@@ -84,8 +84,7 @@ const beelden = computed<Beeld[]>(() => {
   return uit
 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
+const stap = useStap(props, () => beelden.value.length - 1)
 const beeld = computed(() => beelden.value[stap.value])
 const binnen = computed(() => ['erin', 'drukt', 'reken'].includes(beeld.value.fase))
 const klaar = computed(() => stap.value === beelden.value.length - 1)
@@ -132,7 +131,7 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
         </div>
       </div>
       <div class="fm-kop fm-kop-scherm">Uitvoer</div>
-      <div class="fm-scherm">
+      <div class="fm-scherm les-scherm">
         <div v-for="(u, i) in scherm" :key="i">{{ u }}</div>
         <div v-if="!scherm.length">&nbsp;</div>
       </div>
@@ -208,12 +207,8 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
 @keyframes fm-terug { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
 .fm-stuk.is-waarde, .fm-stuk.is-aanroep { display: inline-block; line-height: 1.3; }
 .fm-scherm {
-  font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.45;
-  background: var(--c-forest);
-  color: var(--c-cream);
-  border-radius: var(--r-sm);
   padding: 8px 14px;
   min-height: 44px;
   white-space: pre-wrap;

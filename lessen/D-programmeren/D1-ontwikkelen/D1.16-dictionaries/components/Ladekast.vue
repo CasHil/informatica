@@ -29,7 +29,8 @@
  * - `zeg`: de gedachte die de docent hardop uitspreekt.
  */
 import { computed } from 'vue'
-import { useSlideContext } from '@slidev/client'
+import { useStap } from '../../../../../addon/gedeeld/stap'
+import { useLaatste } from '../../../../../addon/gedeeld/stap'
 
 interface Stap {
   code?: string
@@ -51,18 +52,11 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { naam: 'cijfers', at: 1 })
 
-const { $clicks } = useSlideContext()
-const stap = computed(() =>
-  Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.stappen.length - 1))
+const stap = useStap(props, () => props.stappen.length - 1)
 const nu = computed(() => props.stappen[stap.value])
 const tot = computed(() => props.stappen.slice(0, stap.value + 1))
 
-function laatste<K extends keyof Stap>(veld: K): Stap[K] | undefined {
-  for (let i = stap.value; i >= 0; i--) {
-    if (props.stappen[i][veld] !== undefined) return props.stappen[i][veld]
-  }
-  return undefined
-}
+const laatste = useLaatste(props, stap)
 const code = computed(() => (laatste('code') ?? '').split('\n'))
 const paren = computed(() => laatste('paren') ?? [])
 /** Het grootste aantal laatjes dat ooit voorkomt (plus één voor het vraagteken): de breedte verspringt niet. */
