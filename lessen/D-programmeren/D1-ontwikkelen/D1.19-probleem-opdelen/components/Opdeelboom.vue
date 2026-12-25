@@ -54,14 +54,20 @@ const zichtbaar = computed(() => knopen.filter(k => stand.value >= k.vanaf))
 const BREED = computed(() => Math.max(300, breedte.value - 90))
 const IN = 36
 const VOLGORDE = ['quiz', 'alle', 'een', 'oordeel', 'toon']
+const INSPRING: Record<string, number> = { quiz: 0, een: 2 }
+function kaartHoogte(k: Knoop) {
+  if (k.functie === undefined || stand.value < 4) return 0
+  if (!k.functie) return 30
+  return stand.value >= 5 ? 84 : 32
+}
 const smalPlek = computed(() => {
   const m: Record<string, { l: number; t: number; w: number; kaart: number }> = {}
   let y = 0
   for (const id of VOLGORDE) {
     const k = vind(knopen, n => n.id === id)
     if (stand.value < k.vanaf) continue
-    const l = id === 'quiz' ? 0 : id === 'een' ? 2 * IN : IN
-    const kaart = k.functie === undefined || stand.value < 4 ? 0 : !k.functie ? 30 : stand.value >= 5 ? 84 : 32
+    const l = (INSPRING[id] ?? 1) * IN
+    const kaart = kaartHoogte(k)
     m[id] = { l, t: y, w: BREED.value - l, kaart }
     y += H + kaart + 16
   }

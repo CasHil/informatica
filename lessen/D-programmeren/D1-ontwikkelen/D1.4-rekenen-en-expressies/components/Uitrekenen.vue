@@ -94,13 +94,16 @@ function volgendeSom(regel: Tok[]): Som | null {
   return { k, haakjes, aantal: macht.length + keer.length + plus.length, machten: macht.length, keerEnPlus: keer.length > 0 && plus.length > 0 }
 }
 
-function zegWaarom({ haakjes, aantal, machten, keerEnPlus }: Som) {
-  if (haakjes) {
-    const eerst = 'Eerst wat tussen haakjes staat.'
-    if (aantal === 1) return eerst
-    if (machten) return `${eerst} Daarbinnen eerst de macht.`
-    return `${eerst} ${keerEnPlus ? 'Daarbinnen eerst keer en delen.' : 'Daarbinnen van links naar rechts.'}`
-  }
+function zegBinnenHaakjes({ aantal, machten, keerEnPlus }: Som) {
+  const eerst = 'Eerst wat tussen haakjes staat.'
+  if (aantal === 1) return eerst
+  if (machten) return `${eerst} Daarbinnen eerst de macht.`
+  return `${eerst} ${keerEnPlus ? 'Daarbinnen eerst keer en delen.' : 'Daarbinnen van links naar rechts.'}`
+}
+
+function zegWaarom(som: Som) {
+  const { haakjes, aantal, machten, keerEnPlus } = som
+  if (haakjes) return zegBinnenHaakjes(som)
   if (aantal === 1) return 'Nog één som over.'
   if (machten === aantal) return 'Machten achter elkaar: van rechts naar links.'
   if (machten) return 'Een macht gaat voor de andere tekens.'

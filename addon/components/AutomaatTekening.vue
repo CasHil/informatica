@@ -66,18 +66,19 @@ function naar(a: { x: number; y: number }, b: { x: number; y: number }, afstand:
   return { x: a.x + (dx / l) * afstand, y: a.y + (dy / l) * afstand }
 }
 
+function lus(a: { x: number; y: number }, w: 1 | -1) {
+  const top = a.y + w * (R + 56)
+  const s = { x: a.x - 0.574 * R, y: a.y + w * 0.819 * R }
+  const e = { x: a.x + 0.574 * (R + 3), y: a.y + w * 0.819 * (R + 3) }
+  return { d: `M${s.x},${s.y} C${a.x - 46},${top} ${a.x + 46},${top} ${e.x},${e.y}`, lx: a.x, ly: top }
+}
+
 const pijlen = computed(() => props.overgangen.map((o, i) => {
   const a = plek.value[o.van]
   const b = plek.value[o.naar]
   if (!a || !b) return { d: '', lx: 0, ly: 0, tekst: o.symbolen.split(',').join(', '), i }
   const tekst = o.symbolen.split(',').map(s => s.trim()).join(', ')
-  if (o.van === o.naar) {
-    const w = o.lus === 'onder' ? 1 : -1
-    const s = { x: a.x - 0.574 * R, y: a.y + w * 0.819 * R }
-    const e = { x: a.x + 0.574 * (R + 3), y: a.y + w * 0.819 * (R + 3) }
-    const d = `M${s.x},${s.y} C${a.x - 46},${a.y + w * (R + 56)} ${a.x + 46},${a.y + w * (R + 56)} ${e.x},${e.y}`
-    return { d, lx: a.x, ly: a.y + w * (R + 56), tekst, i }
-  }
+  if (o.van === o.naar) return { ...lus(a, o.lus === 'onder' ? 1 : -1), tekst, i }
   const dx = b.x - a.x
   const dy = b.y - a.y
   const l = Math.hypot(dx, dy)
@@ -91,7 +92,7 @@ const pijlen = computed(() => props.overgangen.map((o, i) => {
   const e = naar(b, { x: cx, y: cy }, R + 3)
   const mx = 0.25 * s.x + 0.5 * cx + 0.25 * e.x
   const my = 0.25 * s.y + 0.5 * cy + 0.25 * e.y
-  const zijde = buig > 0 ? 1 : buig < 0 ? -1 : (ny <= 0 ? 1 : -1)
+  const zijde = Math.sign(buig) || (ny <= 0 ? 1 : -1)
   return {
     d: `M${s.x},${s.y} Q${cx},${cy} ${e.x},${e.y}`,
     lx: mx + zijde * nx * 20,

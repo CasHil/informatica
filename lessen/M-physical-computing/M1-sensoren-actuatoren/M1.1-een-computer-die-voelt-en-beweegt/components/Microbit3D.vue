@@ -85,6 +85,14 @@ function bouwPrint(bord: THREE.Group) {
   bord.add(new THREE.Mesh(pcbGeo, mat(0x1f1d52, { roughness: 0.6 })))
 }
 
+function bouwRandcontacten(bord: THREE.Group, goud: THREE.MeshStandardMaterial) {
+  for (let i = 0; i < 18; i++) {
+    const x = -2.3 + i * 0.27
+    if ([-2.0, -1.0, 0, 1.0, 2.0].some((p) => Math.abs(p - x) < 0.38)) continue
+    for (const kant of [1, -1]) bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.42, 0.01), goud), x, -1.78, kant * 0.065))
+  }
+}
+
 function bouwPinnen(bord: THREE.Group, goud: THREE.MeshStandardMaterial) {
   const pinMats: THREE.MeshStandardMaterial[] = []
   for (const [x, naam] of [[-2.0, '0'], [-1.0, '1'], [0, '2'], [1.0, '3V'], [2.0, 'GND']] as [number, string][]) {
@@ -100,11 +108,7 @@ function bouwPinnen(bord: THREE.Group, goud: THREE.MeshStandardMaterial) {
     label.position.set(x, -1.12, 0.065)
     bord.add(label)
   }
-  for (let i = 0; i < 18; i++) {
-    const x = -2.3 + i * 0.27
-    if ([-2.0, -1.0, 0, 1.0, 2.0].some((p) => Math.abs(p - x) < 0.38)) continue
-    for (const kant of [1, -1]) bord.add(plaats(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.42, 0.01), goud), x, -1.78, kant * 0.065))
-  }
+  bouwRandcontacten(bord, goud)
   return pinMats
 }
 

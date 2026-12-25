@@ -35,13 +35,32 @@ interface Beeld {
   gedachte: string
 }
 
+type Snap = (b: Omit<Beeld, 'kaarten' | 'vergelijkingen' | 'wissels'>) => void
+
+function voegIn(i: number, kaarten: Kaart[], telling: { vergelijkingen: number; wissels: number }, snap: Snap) {
+  for (let j = i; j > 0; j--) {
+    const links = kaarten[j - 1].waarde
+    const ik = kaarten[j].waarde
+    telling.vergelijkingen++
+    if (links <= ik) {
+      snap({ gesorteerdTot: i, hand: null, buur: null,
+        gedachte: `Is ${links} groter dan ${ik}? Nee: de ${ik} ligt goed. Ronde klaar.` })
+      return
+    }
+    [kaarten[j - 1], kaarten[j]] = [kaarten[j], kaarten[j - 1]]
+    telling.wissels++
+    const gedachte = `Is ${links} groter dan ${ik}? Ja: wissel.`
+    snap(j === 1
+      ? { gesorteerdTot: i, hand: null, buur: null, gedachte: `${gedachte} Hij staat nu vooraan: ronde klaar.` }
+      : { gesorteerdTot: i - 1, hand: j - 1, buur: j, gedachte })
+  }
+}
+
 const beelden = computed<Beeld[]>(() => {
   const kaarten: Kaart[] = props.rij.map((waarde, id) => ({ id, waarde }))
   const uit: Beeld[] = []
-  let v = 0
-  let w = 0
-  const snap = (b: Omit<Beeld, 'kaarten' | 'vergelijkingen' | 'wissels'>) =>
-    uit.push({ ...b, kaarten: kaarten.map(k => ({ ...k })), vergelijkingen: v, wissels: w })
+  const telling = { vergelijkingen: 0, wissels: 0 }
+  const snap: Snap = b => uit.push({ ...b, kaarten: kaarten.map(k => ({ ...k })), ...telling })
 
   snap({ gesorteerdTot: -1, hand: null, buur: null,
     gedachte: `Ik sorteer ${props.rij.join(' ')}. Ik begin links.` })
@@ -50,27 +69,7 @@ const beelden = computed<Beeld[]>(() => {
   for (let i = 1; i < kaarten.length; i++) {
     snap({ gesorteerdTot: i - 1, hand: i, buur: null,
       gedachte: `Ronde ${i}. Ik pak de volgende kaart: de ${kaarten[i].waarde}.` })
-    let j = i
-    while (j > 0) {
-      const links = kaarten[j - 1].waarde
-      const ik = kaarten[j].waarde
-      v++
-      if (links > ik) {
-        const hulp = kaarten[j - 1]
-        kaarten[j - 1] = kaarten[j]
-        kaarten[j] = hulp
-        w++
-        j--
-        const vooraan = j === 0 ? ' Hij staat nu vooraan: ronde klaar.' : ''
-        snap({ gesorteerdTot: j === 0 ? i : i - 1, hand: j === 0 ? null : j, buur: j === 0 ? null : j + 1,
-          gedachte: `Is ${links} groter dan ${ik}? Ja: wissel.${vooraan}` })
-      }
-      else {
-        snap({ gesorteerdTot: i, hand: null, buur: null,
-          gedachte: `Is ${links} groter dan ${ik}? Nee: de ${ik} ligt goed. Ronde klaar.` })
-        break
-      }
-    }
+    voegIn(i, kaarten, telling, snap)
   }
   uit[uit.length - 1].gedachte += ' Alles is gesorteerd.'
   return uit

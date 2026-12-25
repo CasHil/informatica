@@ -78,6 +78,12 @@ export function nieuw(code: number[], data: Record<number, number> = {}): Toesta
   return { teller: 0, a: 0, cellen, uitvoer: [], gestopt: false, instr: '', getal: null, van: null, nieuw: null, cel: null, tekst: 'Het programma staat in het geheugen. De teller staat op 0.', fout: '' }
 }
 
+function getalVan(regel: string | number, vertaalRegel: (regel: string) => string | number) {
+  if (typeof regel === 'number') return regel
+  const tekst = regel.split(';')[0].trim()
+  return tekst ? vertaalRegel(tekst) : null
+}
+
 function maakMotor(instructies: Instructie[]) {
   const vind = (w: number) => (w > 0 && w <= GRENS ? instructies.find((x) => x.code === Math.floor(w / 100)) : undefined)
 
@@ -104,9 +110,8 @@ function maakMotor(instructies: Instructie[]) {
   function vertaal(regels: (string | number)[]): { code: number[]; fout: string } {
     const code: number[] = []
     for (const [i, r] of regels.entries()) {
-      const tekst = typeof r === 'number' ? '' : r.split(';')[0].trim()
-      if (typeof r !== 'number' && !tekst) continue
-      const w = typeof r === 'number' ? r : vertaalRegel(tekst)
+      const w = getalVan(r, vertaalRegel)
+      if (w === null) continue
       if (typeof w === 'string') return { code, fout: `Regel ${i + 1}: ${w}` }
       code.push(w)
     }

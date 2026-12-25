@@ -27,14 +27,10 @@ const nl = new Intl.NumberFormat('nl-NL')
 function groot(x: number): string {
   if (x < 1e7) return nl.format(x)
   const namen: [number, string][] = [[1e21, 'triljard'], [1e18, 'triljoen'], [1e15, 'biljard'], [1e12, 'biljoen'], [1e9, 'miljard'], [1e6, 'miljoen']]
-  for (const [g, naam] of namen) {
-    if (x >= g) {
-      const v = x / g
-      const t = v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(0) : v.toFixed(1)
-      return `${t.replace('.', ',')} ${naam}`
-    }
-  }
-  return nl.format(x)
+  const schaal = namen.find(([g]) => x >= g)
+  if (!schaal) return nl.format(x)
+  const v = x / schaal[0]
+  return `${v.toFixed(v >= 10 ? 0 : 1).replace('.', ',')} ${schaal[1]}`
 }
 function tijd(s: number): string {
   if (s < 0.001) return 'bijna niets'

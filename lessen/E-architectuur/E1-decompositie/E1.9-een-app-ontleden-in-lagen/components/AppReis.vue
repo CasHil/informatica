@@ -64,13 +64,15 @@ function gehad(id: string) {
 }
 // Een rij met twee dozen deelt de kolom: de eerste links, de tweede rechts.
 const tweeInRij = new Set(['t-touch', 't-wifi', 's-app', 's-db', 's-net', 's-schijf'])
+const RIJ_SMAL: Record<string, number> = { t: 3, s: 12 }
+const KOLOM: Record<string, number> = { t: 2, m: 3, s: 4 }
+function plekSmal(d: Doos) {
+  const rij = d.kol === 'm' ? 9 : RIJ_SMAL[d.kol] + d.rij * 2
+  return { gridRow: rij, gridColumn: tweeInRij.has(d.id) ? d.plek + 1 : '1 / 3' }
+}
 function plekStijl(d: Doos) {
-  if (smal.value) {
-    const rij = d.kol === 'm' ? 9 : (d.kol === 't' ? 3 : 12) + d.rij * 2
-    return { gridRow: rij, gridColumn: tweeInRij.has(d.id) ? d.plek + 1 : '1 / 3' }
-  }
-  const kolom = d.kol === 't' ? 2 : d.kol === 'm' ? 3 : 4
-  const basis: Record<string, string | number> = { gridRow: d.rij + 2, gridColumn: kolom }
+  if (smal.value) return plekSmal(d)
+  const basis: Record<string, string | number> = { gridRow: d.rij + 2, gridColumn: KOLOM[d.kol] }
   if (tweeInRij.has(d.id)) {
     basis.width = 'calc(50% - 4px)'
     basis.justifySelf = d.plek === 0 ? 'start' : 'end'
