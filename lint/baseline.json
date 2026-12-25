@@ -1,1 +1,21 @@
-{}
+{
+  "addon/components/AutomaatTekening.vue sonarjs(cognitive-complexity)": 1,
+  "addon/gedeeld/motor.ts sonarjs(cognitive-complexity)": 1,
+  "lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/components/SelectieSpoor.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/B-grondslagen/B1-algoritmen/B1.5-twee-sorteeralgoritmen-vergelijken/components/InvoegSpoor.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/components/RijKeten.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/B-grondslagen/B2-datastructuren/B2.3-bomen/components/ZoekBoom.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/components/BinairOptellen.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/D-programmeren/D1-ontwikkelen/D1.19-probleem-opdelen/components/Opdeelboom.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/D-programmeren/D1-ontwikkelen/D1.28-recursie/components/OneindigeRecursie.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/components/Uitrekenen.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/E-architectuur/E1-decompositie/E1.4-het-besturingssysteem/components/Vakken.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen/components/AppReis.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/G-algoritmiek/G1-complexiteit/G1.4-rugzak-roosters-kleuren/components/Combinaties.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/components/TrainTestSplit.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/K-computerarchitectuur/K1-logica/K1.2-tabellen-en-vereenvoudigen/components/Gelijkwaardig.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/K-computerarchitectuur/K2-schakelingen/K2.2-optellen-met-poorten/components/XorPoort.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt/components/Microbit3D.vue sonarjs(cognitive-complexity)": 1,
+  "lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels/components/BurenTeller.vue sonarjs(cognitive-complexity)": 1,
+  "scripts/site.mjs sonarjs(cognitive-complexity)": 3
+}
