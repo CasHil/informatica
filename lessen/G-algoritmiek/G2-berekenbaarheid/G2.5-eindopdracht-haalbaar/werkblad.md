@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________  Spoor van mijn meetkaart: A rondreis / B rugzak
 
+**Dit leer je.** Je geeft advies: kan een computer dit, hoe lang duurt het, en wat weet je niet?
+
 Je schrijft een advies aan drie mensen: Yara, Sam en Noor. Schrijf je antwoorden op dit werkblad; je levert het aan het eind in. Je meetkaart van het practicum heb je erbij, en een rekenmachine mag. Je schrijft je **eigen** advies, ook als je het practicum samen deed.
 
 | Mijlpaal | Wat | Wie tekent | Handtekening |
@@ -183,3 +185,15 @@ Je cijfer voor thema G komt uit het practicum (je meetkaart, samen met je partne
 | Uitleggen | je legt uit waar een getal vandaan komt | 10 |
 
 Niveau 3 haal je door verder te denken dan de vraag: een gevolg, een verband of een eerlijke beperking.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Casus 1, hint 1.** Vul voor n het aantal scores in: n × n, gedeeld door 2.
+- **Casus 1, hint 2.** Seconden zijn het aantal paren gedeeld door 10⁹.
+- **Casus 2, hint 1.** Kijk op je meetkaart bij regel 1: welke n en welke tijd heb je gemeten?
+- **Casus 2, hint 2.** Bereken eerst hoeveel keer zoveel werk het is. Vermenigvuldig dat met je tijd.
+- **Casus 2, hint 3.** Seconden naar jaren: deel door 31 500 000.
+- **Casus 3, hint 1.** Welk probleem uit de les over `dwars` lijkt op de vraag van Noor?
+- **Casus 3, hint 2.** Bij c: wat kun je doen als je niet oneindig wilt wachten?

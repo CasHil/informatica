@@ -115,7 +115,7 @@ Leerling B heeft dezelfde meetkaart ingeleverd, maar casus 3 klopte niet (geen r
 - **Wie de eigen getallen niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 op niveau 0, dan volgt eerst het gesprek hieronder. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 3, 4 en 5.
 - **Geen meetkaart, of niet af:** de reserve-meetkaart (zie hieronder) mag worden gebruikt voor casus 2, maar dan krijgt onderdeel 4 hoogstens niveau 2, en onderdeel 1 en 2 krijgen het niveau dat uit het werkblad van G2.4 blijkt (zonder werkblad: 0). Een inhaalmoment bij G2.4 kan dat herstellen: de leerling meet alsnog en laat de meetkaart aftekenen.
 - **Een partner valt uit** (ziek): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet het advies op een later moment en krijgt voor onderdeel 1 en 2 het niveau van het eigen werkblad en de kaart.
-- **Niet op tijd ingeleverd:** beoordeeld wordt wat er om 0:44 is. Voor te laat inleveren zonder geldige reden gelden de regels van de school.
+- **Niet op tijd ingeleverd:** beoordeeld wordt wat er uiterlijk de volgende schooldag ligt. Voor te laat inleveren zonder geldige reden gelden de regels van de school.
 - **Wie alleen werkte,** wordt met hetzelfde model beoordeeld.
 
 ## Individueel beoordelen

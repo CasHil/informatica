@@ -9,7 +9,7 @@ layout: cover
 
 # Is dit probleem haalbaar?
 
-Eindopdracht thema G
+Drie mensen willen je advies. Wie moet je teleurstellen?
 
 <!--
 Les G2.5, de eindopdracht van G1 en G2. Vorige les: het practicum (G2.4). Volgende les: logica (G3.1), die losstaat van G1 en G2.
@@ -76,9 +76,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Indelen: een probleem met één reden
-- Uitrekenen: of het haalbaar is
-- Schrijven: een eerlijk advies
+- Een probleem indelen en zeggen waarom
+- Uitrekenen of een probleem haalbaar is
+- Een eerlijk advies schrijven
 
 </Stagger>
 
@@ -157,15 +157,15 @@ Heeft minder dan 80% het goed, dan doe ik slide 6 klik 4 nog een keer en vraag i
 
 # Drie vragen aan jou
 
-1. Yara: past het?
-2. Sam: wat kost het?
-3. Noor: kan het?
+1. Yara: kan de computer dit snel?
+2. Sam: hoe lang duurt het?
+3. Noor: kan het wel?
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Havo: alles zonder (vwo). Vwo: ook (vwo).
 
-Eerste twee minuten: geen hulp. Vast? Eerst je buur, dan ik. Klaar? Loop de inleverlijst na.
+Eerste twee minuten: geen hulp. Vast? Eerst je buur.
 
-</div>
+Klaar? Loop de inleverlijst na. Thuis: wat niet af is, vwo ook 2g en 2h.
 
 <!--
 OPZET (0:17 tot 0:19). Ik begin pas als controle 1, 2 en 3 goed gingen.
@@ -211,12 +211,12 @@ Ik loop eerst langs leerlingen zonder meetkaart (reserve-meetkaart uit het lespl
 
 # Exit-ticket
 
-1. Een app die van elk programma zegt of het stopt. Welke soort?
-2. n = 30 duurt 3 uur, elke n erbij dubbel. Hoe lang bij n = 33?
-3. Schrijf de slotzin van een advies
+1. Een app zegt van elk programma of het stopt. Haalbaar, te traag of onmogelijk?
+2. n = 30 duurt 3 uur. Elke n erbij verdubbelt de tijd. En n = 33?
+3. Schrijf de slotzin van een eerlijk advies
 
 <!--
-AFSLUITING (0:45 tot 0:49). Leerlingen schrijven het na het advies op een briefje met hun naam erop en leveren het in bij de deur. Bij vraag 1 dicteer ik de volle vraag: "Een app moet van elk programma zeggen of het stopt. Haalbaar, te traag of onmogelijk?" Die vraag gaat over doel 1 (onmogelijk). De volle vraag voor 2: "Bij n = 30 duurt het 3 uur en elke stap erbij is twee keer zoveel. Hoe lang bij n = 33?". Vraag 2 over doel 2 (3 × 2 × 2 × 2 = 24 uur: drie stappen, factor 8). Vraag 3 over doel 3: een slotzin die zegt wat je niet zeker weet.
+AFSLUITING (0:45 tot 0:49). Leerlingen schrijven het na het advies op een briefje met hun naam erop en leveren het in bij de deur. Bij vraag 1 lees ik de volle vraag voor: "Een app moet van elk programma zeggen of het stopt. Haalbaar, te traag of onmogelijk?" Die vraag gaat over doel 1 (onmogelijk). De volle vraag voor 2: "Bij n = 30 duurt het 3 uur en elke stap erbij is twee keer zoveel. Hoe lang bij n = 33?". Vraag 2 over doel 2 (3 × 2 × 2 × 2 = 24 uur: drie stappen, factor 8). Vraag 3 over doel 3: een slotzin die zegt wat je niet zeker weet.
 Na de les noteer ik per vraag het percentage goed en fout. Ik neem de adviezen in. Ik neem de meetkaarten ook in: ze horen bij het cijfer.
 -->
 

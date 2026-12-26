@@ -20,6 +20,8 @@ Drie mensen vragen je leerlingen om raad. Yara wil iets wat makkelijk kan, Sam i
 
 **Nieuwe woorden.** **Advies**: vier zinnen met de soort, de cijfers, het advies en wat je niet zeker weet. **Haalbaar**, **te traag** en **onmogelijk** als de drie soorten antwoord op "kan dat?"; onmogelijk betekent hier **onberekenbaar**. De rest kennen ze uit G1, G2.3 en G2.4.
 
+Deel het werkblad uit bij slide 10: het kader met de drie soorten verklapt wat de klas op slide 3 ontdekt.
+
 Niet in deze les: nieuwe stof. Alles is eerder geleerd, op werkbladvraag 3f na: dat onberekenbaar niet van de programmeertaal afhangt (een extra vraag voor niveau 3).
 
 ## Leerdoelen
@@ -77,20 +79,11 @@ Geef intussen wie bij het exit-ticket van G2.4 vraag 1 fout had een briefje: "Ee
 
 Vraag daarna: "Wat is het verschil tussen B en C?" Bij B kan het in principe wel, bij C nooit.
 
-**Slide 4, 1 minuut.** De namen: haalbaar, te traag, onmogelijk (onberekenbaar). Haalbaar is: binnen de tijd die je wilt wachten. In G2.4 kozen we daarvoor een minuut; bij een andere taak ligt die grens anders. G2.3 liet zien dat onmogelijk niet afhangt van de snelheid van de computer.
+**Slide 4, 1 minuut.** De namen: haalbaar, te traag, onmogelijk (onberekenbaar). Haalbaar is: binnen de tijd die je wilt wachten. In G2.4, het practicum, kozen we daarvoor een minuut; bij een andere taak ligt die grens anders. G2.3 liet zien dat onmogelijk niet afhangt van de snelheid van de computer.
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 4 minuten.** Een advies voor Daan, die een toetsrooster met 40 vakken wil. Zeg per klik eerst de vraag, dan de zin.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat voor probleem is dit? Vakken met dezelfde leerlingen mogen niet tegelijk: het kleurprobleem uit G1.4. Alles proberen is te traag." |
-| 2 | "Wat kost het? Vijf tijdstippen, veertig vakken: 5⁴⁰, ongeveer 9 × 10²⁷ roosters. Bij 10⁹ per seconde ongeveer 3 × 10¹¹ jaar." |
-| 3 | "Wat adviseer ik? Een gulzige regel: elk vak het eerste tijdstip dat nog vrij is." |
-| 4 | "Wat weet ik niet? Ik heb niet gemeten hoe goed die regel is. Dat schrijf ik op, want Daan beslist erop." |
-
-Zeg erbij: bij een onmogelijk probleem adviseer je in zin 3 wat wél kan.
+**Slide 6, 4 minuten.** Een advies voor Daan, die een toetsrooster met 40 vakken wil. Zeg per klik eerst de vraag, dan de zin. De zinnen staan in de notities. Zeg erbij: bij een onmogelijk probleem adviseer je in zin 3 wat wél kan.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -133,7 +126,7 @@ Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een 
 
 **Mijlpaal 4.** Teken af bij casus 2, met één vraag per leerling: "Hoe kom je aan dit getal?", "Wat gebeurt er als je computer twee keer zo snel is?", "Waarom de gulzige regel en niet alles proberen?" of "Waar komt dit percentage vandaan?" Noteer het niveau (0 tot 3) op de lijst voor de regelvragen (onder Zelfstandig werken). Geef verder alleen opmerkingen over de aanpak, geen cijfer.
 
-**Huiswerk.** Wie om 0:44 niet klaar was, maakt het advies af. Vwo maakt ook 2g en 2h (ongeveer 5 minuten). Inleveren de volgende schooldag; wat niet binnenkomt, krijgt bij die onderdelen niveau 0.
+**Huiswerk.** Wie om 0:44 niet klaar was, maakt het advies af (hoogstens 15 minuten, geen computer nodig). Vwo maakt ook 2g en 2h (ongeveer 5 minuten). Inleveren de volgende schooldag; wat niet binnenkomt, krijgt bij die onderdelen niveau 0.
 
 ### Uitkomsten van de casussen
 
@@ -272,7 +265,7 @@ Eén regel per leerling, in te vullen bij mijlpaal 4 en bij het inleveren.
 
 ### De reserve-meetkaart
 
-Voor wie de eigen meetkaart mist. De kaart bevat het getallen; de leerling mag ze gebruiken voor casus 2.
+Voor wie de eigen meetkaart mist. De kaart bevat de getallen; de leerling mag ze gebruiken voor casus 2.
 
 **Spoor A (rondreis).** Regel 1: n = 10, tijd 1,7 s. Regel 2: de factor van 10 naar 11 steden is 10, van 11 naar 12 is 11, enzovoort (n voor de stap van n naar n + 1). Regel 3: grens van een minuut: 11 steden. Regel 4: 12 steden ongeveer 3 minuten. Regel 5: 16%, 3%, 23% (9 steden, zaad 2, 6 en 7). Regel 6: gemiddeld 14%, slechtste 23%. Regel 7: goed genoeg voor bezorgen. Regel 8: alleen 9 steden en drie kaarten gemeten.
 
@@ -286,7 +279,7 @@ Dezelfde afspraken als bij het eigen programma, korter.
 2. Je advies is je eigen tekst. Een getal uit je meetkaart noem je als zodanig; een zin van iemand anders neem je niet over.
 3. Je moet elk getal en elke keuze in je advies kunnen uitleggen. Wat je niet kunt uitleggen, telt niet mee.
 
-**Wat de opzet al voorkomt.** De getallen verschillen per computer en per spoor: een advies met precies het getallen valt op. De zin over wat niet zeker is, moet over de eigen meting gaan; algemene zinnen ("misschien is het anders") zijn niveau 1. En mijlpaal 4 is een vraag in de les.
+**Wat de opzet al voorkomt.** De getallen verschillen per computer en per spoor: een advies met precies deze getallen valt op. De zin over wat niet zeker is, moet over de eigen meting gaan; algemene zinnen ("misschien is het anders") zijn niveau 1. En mijlpaal 4 is een vraag in de les.
 
 **Signalen (reden voor een vraag, geen bewijs).** Het advies gebruikt woorden en bewijzen die in de lessen niet voorkwamen; de getallen kloppen niet met de meetkaart; de zin "niet zeker" is algemeen en geen enkele keer over de eigen kaart; twee adviezen zijn gelijk tot de komma.
 
