@@ -1,0 +1,1645 @@
+{
+  "version": 3,
+  "sha": "004d8c5cbcad5f33ea79be1a1ce1f31294d92841",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-125.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.25 opens with what the student learns",
+      "path": "/les/D1.25/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je controleert of je programma af is, levert het in en laat het zien.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je controleert of je programma af is, levert het in en laat het zien.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Afronden en laten zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 4: inleveren, demo en terugblik"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer mag je zeggen: mijn programma is af?"
+        }
+      ],
+      "path": "/dia/D1.25/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Afronden en laten zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 4: inleveren, demo en terugblik"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer mag je zeggen: mijn programma is af?"
+        }
+      ],
+      "path": "/dia/D1.25/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Afronden en laten zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 4: inleveren, demo en terugblik"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer mag je zeggen: mijn programma is af?"
+        }
+      ],
+      "path": "/dia/D1.25/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Afronden en laten zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 4: inleveren, demo en terugblik"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer mag je zeggen: mijn programma is af?"
+        }
+      ],
+      "path": "/dia/D1.25/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.24/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.24/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.24/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.24/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.24/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.24/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.25: Practicum eigen programma, afronden en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.25: Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Individueel beoordelen in een tweetal, met de lijst voor de regelvragen"
+        },
+        {
+          "kind": "added",
+          "text": "Individueel beoordelen in een tweetal, met de lijst voor de regelvraag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 2: C (R). Slide 7: B (T2). Slide 10: D (T1). De betekenis van de foute antwoorden staat in het lesplan."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 2: C (R). Slide 7: B (T2). Slide 10: D (T1). De betekenis van de foute antwoorden staat in de notities bij de slides."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun je alles testen? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "(I) Het aantal is het aantal menukeuzes (zonder stoppen) drie keer met zichzelf vermenigvuldigd. Bij de uitleenlijst met t, l, p en a: 4 × 4 × 4 = 64. Met elke andere invoer erbij zijn het er eindeloos veel, dus alles testen kan niet. Sterke rijtjes beginnen met een keuze die iets verandert en eindigen met een keuze die dat leest, zoals a, l, p of t, a, p."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 De eigen code uitleggen D1, A3 15 alleen de regelvragen bij mijlpaal 3 en 4, reflectievraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "7 De eigen code uitleggen D1, A3 15 alleen de regelvraag, reflectievraag 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Onderdeel 7 bepaal ik zo: het gemiddelde van de twee regelvragen (mijlpaal 3 en 4), naar beneden afgerond. Reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt: klopt de uitleg daar met de code, dan rond ik naar boven af."
+        },
+        {
+          "kind": "added",
+          "text": "Onderdeel 7 is het gemiddelde van de regelvraag en reflectievraag 2. Bij een half geeft de regelvraag de doorslag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie de eigen code niet kan uitleggen, krijgt nog geen cijfer. Staat onderdeel 7 na twee regelvragen op niveau 0, dan volgt eerst het gesprek dat hieronder staat. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 2, 3 en 5. Dat is de afspraak van les 1."
+        },
+        {
+          "kind": "added",
+          "text": "Wie de eigen code niet kan uitleggen, krijgt nog geen cijfer. Staat onderdeel 7 op niveau 0, ook na een tweede kans, dan volgt eerst het gesprek dat hieronder staat. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 2, 3 en 5. Dat is de afspraak van les 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een partner valt uit (ziek, of afwezig bij de demo): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvragen en het reflectieformulier op een later moment. Het product telt voor beiden, als uit het logboek en de regelvragen blijkt dat beiden eraan gewerkt hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Een partner valt uit (ziek, of afwezig bij de demo): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvraag en het reflectieformulier op een later moment. Het product telt voor beiden, als uit het logboek en de regelvraag blijkt dat beiden eraan gewerkt hebben."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De regelvragen bij mijlpaal 3 en 4: elke leerling krijgt zijn eigen vraag, bij mijlpaal 3 over een functie die de ander typte. De soorten vragen en de niveaus staan in de antwoorden van D1.23."
+        },
+        {
+          "kind": "added",
+          "text": "De regelvraag in D1.23 tot en met D1.25: elke leerling krijgt zijn eigen vraag, over een functie die de ander typte. De soorten vragen en de niveaus staan in de antwoorden van D1.23."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De lijst voor de regelvragen"
+        },
+        {
+          "kind": "added",
+          "text": "De lijst voor de regelvraag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Tweetal Mijlpaal 1 Mijlpaal 2 Mijlpaal 3 Regelvraag 1 (0 tot 3) Mijlpaal 4 Regelvraag 2 (0 tot 3) Meldingen testronde (0 tot 3) Mijlpaal 5 Gesprek nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Tweetal Mijlpaal 1 Mijlpaal 2 Mijlpaal 3 Mijlpaal 4 Regelvraag (0 tot 3) Meldingen testronde (0 tot 3) Mijlpaal 5 Gesprek nodig?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wanneer. Bij onderdeel 7 op niveau 0 na twee regelvragen, bij een of meer signalen, of bij twee logboeken die elkaar tegenspreken. Ik voer het ook met een paar leerlingen bij wie niets aan de hand is. Zo is het geen beschuldiging, maar een gewoon onderdeel van het practicum."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer. Bij onderdeel 7 op niveau 0, ook na een tweede kans, bij een of meer signalen, of bij twee logboeken die elkaar tegenspreken. Ik voer het ook met een paar leerlingen bij wie niets aan de hand is. Zo is het geen beschuldiging, maar een gewoon onderdeel van het practicum."
+        }
+      ],
+      "path": "/les/D1.25/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.25: Practicum eigen programma, afronden en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.25: Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Individueel beoordelen in een tweetal, met de lijst voor de regelvragen"
+        },
+        {
+          "kind": "added",
+          "text": "Individueel beoordelen in een tweetal, met de lijst voor de regelvraag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 2: C (R). Slide 7: B (T2). Slide 10: D (T1). De betekenis van de foute antwoorden staat in het lesplan."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 2: C (R). Slide 7: B (T2). Slide 10: D (T1). De betekenis van de foute antwoorden staat in de notities bij de slides."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun je alles testen? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "(I) Het aantal is het aantal menukeuzes (zonder stoppen) drie keer met zichzelf vermenigvuldigd. Bij de uitleenlijst met t, l, p en a: 4 × 4 × 4 = 64. Met elke andere invoer erbij zijn het er eindeloos veel, dus alles testen kan niet. Sterke rijtjes beginnen met een keuze die iets verandert en eindigen met een keuze die dat leest, zoals a, l, p of t, a, p."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 De eigen code uitleggen D1, A3 15 alleen de regelvragen bij mijlpaal 3 en 4, reflectievraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "7 De eigen code uitleggen D1, A3 15 alleen de regelvraag, reflectievraag 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Onderdeel 7 bepaal ik zo: het gemiddelde van de twee regelvragen (mijlpaal 3 en 4), naar beneden afgerond. Reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt: klopt de uitleg daar met de code, dan rond ik naar boven af."
+        },
+        {
+          "kind": "added",
+          "text": "Onderdeel 7 is het gemiddelde van de regelvraag en reflectievraag 2. Bij een half geeft de regelvraag de doorslag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie de eigen code niet kan uitleggen, krijgt nog geen cijfer. Staat onderdeel 7 na twee regelvragen op niveau 0, dan volgt eerst het gesprek dat hieronder staat. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 2, 3 en 5. Dat is de afspraak van les 1."
+        },
+        {
+          "kind": "added",
+          "text": "Wie de eigen code niet kan uitleggen, krijgt nog geen cijfer. Staat onderdeel 7 op niveau 0, ook na een tweede kans, dan volgt eerst het gesprek dat hieronder staat. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 2, 3 en 5. Dat is de afspraak van les 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een partner valt uit (ziek, of afwezig bij de demo): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvragen en het reflectieformulier op een later moment. Het product telt voor beiden, als uit het logboek en de regelvragen blijkt dat beiden eraan gewerkt hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Een partner valt uit (ziek, of afwezig bij de demo): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvraag en het reflectieformulier op een later moment. Het product telt voor beiden, als uit het logboek en de regelvraag blijkt dat beiden eraan gewerkt hebben."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De regelvragen bij mijlpaal 3 en 4: elke leerling krijgt zijn eigen vraag, bij mijlpaal 3 over een functie die de ander typte. De soorten vragen en de niveaus staan in de antwoorden van D1.23."
+        },
+        {
+          "kind": "added",
+          "text": "De regelvraag in D1.23 tot en met D1.25: elke leerling krijgt zijn eigen vraag, over een functie die de ander typte. De soorten vragen en de niveaus staan in de antwoorden van D1.23."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De lijst voor de regelvragen"
+        },
+        {
+          "kind": "added",
+          "text": "De lijst voor de regelvraag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Tweetal Mijlpaal 1 Mijlpaal 2 Mijlpaal 3 Regelvraag 1 (0 tot 3) Mijlpaal 4 Regelvraag 2 (0 tot 3) Meldingen testronde (0 tot 3) Mijlpaal 5 Gesprek nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Tweetal Mijlpaal 1 Mijlpaal 2 Mijlpaal 3 Mijlpaal 4 Regelvraag (0 tot 3) Meldingen testronde (0 tot 3) Mijlpaal 5 Gesprek nodig?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wanneer. Bij onderdeel 7 op niveau 0 na twee regelvragen, bij een of meer signalen, of bij twee logboeken die elkaar tegenspreken. Ik voer het ook met een paar leerlingen bij wie niets aan de hand is. Zo is het geen beschuldiging, maar een gewoon onderdeel van het practicum."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer. Bij onderdeel 7 op niveau 0, ook na een tweede kans, bij een of meer signalen, of bij twee logboeken die elkaar tegenspreken. Ik voer het ook met een paar leerlingen bij wie niets aan de hand is. Zo is het geen beschuldiging, maar een gewoon onderdeel van het practicum."
+        }
+      ],
+      "path": "/les/D1.25/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.24 Practicum eigen programma: uitbreiden en opknappen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.24 Eigen programma 3: uitbreiden en opknappen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's."
+        },
+        {
+          "kind": "added",
+          "text": "Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's. Houd je één tweetal over, maak dan twee groepen van twee. Houd je er twee over, dan vormen die samen een groep."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, je lijst voor de regelvragen."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje en een stift. Naamstokjes en je lijst voor de regelvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Tekent mijlpaal 4 af, stelt regelvragen"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Stelt de laatste regelvragen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 1: het scherm zegt 2. \"Noor heeft er nog maar één.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag: \"Alle tests waren goed. Hoe kan dit?\" Een leerling legt uit. Klik 2: geen test vinkte eerst af en telde daarna."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 3: \"Ik heb twee eerlijke keuzes. Met tijd herstel ik het, schrijf ik de test erbij en doe ik alle tests opnieuw. Zonder tijd schrijf ik het op als bekend gebrek. Laten staan en hopen dat niemand afvinkt, doe ik niet.\""
+        },
+        {
+          "kind": "added",
+          "text": "Klik 1 tot en met 3. De zinnen per klik staan in de notities. Vraag na klik 1: \"Alle tests waren goed. Hoe kan dit?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 7 Vijf minuten vóór het inleveren vind je een fout. Wat nu? B (opschrijven als bekend gebrek) 1 Slide 3, klik 3: de twee eerlijke keuzes"
+        },
+        {
+          "kind": "added",
+          "text": "2 7 Twee minuten vóór het inleveren vind je een fout. Wat nu? B (opschrijven als bekend gebrek) 1 Slide 3, klik 3: de twee eerlijke keuzes"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, \"staat 1\": vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelt, zag dat tel_spullen niets weet van afvinken."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, A (snel herstellen): herstellen én alle tests haal je niet in vijf minuten. C (de eis schrappen): dan klopt de balans niet meer met de afspraak. D (niets zeggen): telt zwaarder als je het bij het nakijken vindt."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A (de code voorlezen): de kijker weet nog niet wat het programma doet. B en C horen later in de demo."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4: \"leuk gedaan\" is geen top, \"kan beter\" geen tip. Een goede tip is een melding zoals in D1.24."
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 4 inhalen. Teken tijdens het afronden mijlpaal 4 af bij wie hem nog mist, met een regelvraag aan beide leerlingen. Bevraag ook wie op je lijst nog een regelvraag mist of op niveau 0 staat."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een fout antwoord betekent, staat in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "De laatste regelvragen. Stel ze aan wie op je lijst nog leeg is of op 0 staat, vóór 0:22. Lukt dat niet, dan telt reflectievraag 2 als regelvraag. Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 11, 15 minuten: de demoronde. Elke groep zit om één computer, of loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 11, 15 minuten: de demoronde. De groep loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een regelvraag of een gesprek krijgt. De niveaus staan in het beoordelingsmodel."
+        },
+        {
+          "kind": "added",
+          "text": "Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een gesprek krijgt. De niveaus staan in het beoordelingsmodel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: de demo oefenen met een klok. Niet meer aan het programma werken."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de demo oefenen met een klok. Niet meer aan het programma werken. Daarna: de extra opdracht op het werkblad."
+        }
+      ],
+      "path": "/les/D1.25/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.24 Practicum eigen programma: uitbreiden en opknappen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.24 Eigen programma 3: uitbreiden en opknappen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's."
+        },
+        {
+          "kind": "added",
+          "text": "Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's. Houd je één tweetal over, maak dan twee groepen van twee. Houd je er twee over, dan vormen die samen een groep."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, je lijst voor de regelvragen."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje en een stift. Naamstokjes en je lijst voor de regelvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Tekent mijlpaal 4 af, stelt regelvragen"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Stelt de laatste regelvragen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 1: het scherm zegt 2. \"Noor heeft er nog maar één.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag: \"Alle tests waren goed. Hoe kan dit?\" Een leerling legt uit. Klik 2: geen test vinkte eerst af en telde daarna."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 3: \"Ik heb twee eerlijke keuzes. Met tijd herstel ik het, schrijf ik de test erbij en doe ik alle tests opnieuw. Zonder tijd schrijf ik het op als bekend gebrek. Laten staan en hopen dat niemand afvinkt, doe ik niet.\""
+        },
+        {
+          "kind": "added",
+          "text": "Klik 1 tot en met 3. De zinnen per klik staan in de notities. Vraag na klik 1: \"Alle tests waren goed. Hoe kan dit?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 7 Vijf minuten vóór het inleveren vind je een fout. Wat nu? B (opschrijven als bekend gebrek) 1 Slide 3, klik 3: de twee eerlijke keuzes"
+        },
+        {
+          "kind": "added",
+          "text": "2 7 Twee minuten vóór het inleveren vind je een fout. Wat nu? B (opschrijven als bekend gebrek) 1 Slide 3, klik 3: de twee eerlijke keuzes"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, \"staat 1\": vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelt, zag dat tel_spullen niets weet van afvinken."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, A (snel herstellen): herstellen én alle tests haal je niet in vijf minuten. C (de eis schrappen): dan klopt de balans niet meer met de afspraak. D (niets zeggen): telt zwaarder als je het bij het nakijken vindt."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A (de code voorlezen): de kijker weet nog niet wat het programma doet. B en C horen later in de demo."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4: \"leuk gedaan\" is geen top, \"kan beter\" geen tip. Een goede tip is een melding zoals in D1.24."
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 4 inhalen. Teken tijdens het afronden mijlpaal 4 af bij wie hem nog mist, met een regelvraag aan beide leerlingen. Bevraag ook wie op je lijst nog een regelvraag mist of op niveau 0 staat."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een fout antwoord betekent, staat in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "De laatste regelvragen. Stel ze aan wie op je lijst nog leeg is of op 0 staat, vóór 0:22. Lukt dat niet, dan telt reflectievraag 2 als regelvraag. Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 11, 15 minuten: de demoronde. Elke groep zit om één computer, of loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 11, 15 minuten: de demoronde. De groep loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een regelvraag of een gesprek krijgt. De niveaus staan in het beoordelingsmodel."
+        },
+        {
+          "kind": "added",
+          "text": "Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een gesprek krijgt. De niveaus staan in het beoordelingsmodel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: de demo oefenen met een klok. Niet meer aan het programma werken."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de demo oefenen met een klok. Niet meer aan het programma werken. Daarna: de extra opdracht op het werkblad."
+        }
+      ],
+      "path": "/les/D1.25/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.25: Practicum eigen programma, afronden, demo en terugblik"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.25: Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je controleert of je programma af is, levert het in en laat het zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ik deed: ............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ik ga doen, en wat ik verwacht te zien: ............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun je alles testen? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Tel hoeveel verschillende rijtjes van drie menukeuzes jouw programma heeft. Kun je ze allemaal testen? Kies de drie rijtjes waarin je de meeste kans op een fout ziet, en zeg waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Aantal: ............ Mijn drie rijtjes: ............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 1. Kijk op werkblad D1.24, stap 4. Welke test hoort bij deze eis?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 1. Kies eerst iets wat de gegevens verandert. Kijk daarna met een andere keuze of het klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 1. Heb je tijd voor de reparatie én voor alle tests opnieuw?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 5, hint 1. Begin bij onderdeel 2. Welke drie dingen ga je typen?"
+        }
+      ],
+      "path": "/les/D1.25/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.25: Practicum eigen programma, afronden, demo en terugblik"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.25: Eigen programma 4: afronden en presenteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je controleert of je programma af is, levert het in en laat het zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ik deed: ............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ik ga doen, en wat ik verwacht te zien: ............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun je alles testen? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Tel hoeveel verschillende rijtjes van drie menukeuzes jouw programma heeft. Kun je ze allemaal testen? Kies de drie rijtjes waarin je de meeste kans op een fout ziet, en zeg waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Aantal: ............ Mijn drie rijtjes: ............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 1. Kijk op werkblad D1.24, stap 4. Welke test hoort bij deze eis?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 1. Kies eerst iets wat de gegevens verandert. Kijk daarna met een andere keuze of het klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 1. Heb je tijd voor de reparatie én voor alle tests opnieuw?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 5, hint 1. Begin bij onderdeel 2. Welke drie dingen ga je typen?"
+        }
+      ],
+      "path": "/les/D1.25/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "(T2)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja, bijvoorbeeld met daan.rugzak = noor.rugzak. Nu hangen er twee namen aan dezelfde lijst. Er wordt niets gekopieerd, dus daan.toon() laat ook het touw en de lamp zien. Een goed antwoord noemt de regel en zegt dat er maar één lijst is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.26/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "(T2)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja, bijvoorbeeld met daan.rugzak = noor.rugzak. Nu hangen er twee namen aan dezelfde lijst. Er wordt niets gekopieerd, dus daan.toon() laat ook het touw en de lamp zien. Een goed antwoord noemt de regel en zegt dat er maar één lijst is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren"
+        }
+      ],
+      "path": "/les/D1.26/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
