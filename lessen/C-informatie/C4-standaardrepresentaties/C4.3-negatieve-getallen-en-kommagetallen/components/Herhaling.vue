@@ -20,7 +20,7 @@ const zeg = computed(() => [
   'Bij 1/10 in bits herhaalt 0011 zich ook steeds.',
   'Met meer bits kom je dichterbij, maar nooit precies.',
   'Een computer bewaart een vast aantal bits.',
-  'Dus de computer kapt af. 0,1 wordt net iets anders.',
+  'Dus hij rondt af, en 0,1 wordt een net iets andere waarde.',
 ][stap.value])
 </script>
 

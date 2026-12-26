@@ -6,11 +6,13 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: lees en schrijf een byte
 
-> **Zo werkt een byte met min-teken.** De plekken zijn **-128**, 64, 32, 16, 8, 4, 2 en 1. Staat er vooraan een 1, dan telt -128 mee. Een negatief getal schrijf je in drie stappen:
+> **Zo werkt een byte met min-teken.** Dezelfde byte kun je op twee manieren lezen: 11111111 is gewoon 255 en met min-teken -1. Met min-teken zijn de plekken zijn **-128**, 64, 32, 16, 8, 4, 2 en 1. Staat er vooraan een 1, dan telt -128 mee. Een negatief getal schrijf je in drie stappen:
 >
 > 1. Schrijf het getal zonder min-teken als byte.
 > 2. Draai alle bits om.
 > 3. Tel er 1 bij.
+
+**Er 1 bij tellen.** Begin rechts. Is de laatste bit 0? Maak er 1 van, klaar. Is hij 1? Maak er 0 van en ga één plek naar links, tot je een 0 tegenkomt. Die wordt 1. Voorbeeld: 11010111 + 1 = 11011000.
 
 **a.** Welk getal is 11111110? ..............
 
@@ -33,14 +35,17 @@ Naam: ............................................  Klas: ..............
 3. 11111111: ..............
 4. 11100111: ..............
 
-**b.** Schrijf elk getal als byte. Soms heb je niet elke kolom nodig.
+**b.** Schrijf elk getal als byte.
 
 | getal | zonder min-teken | omgedraaid | plus 1 |
 | --- | --- | --- | --- |
 | -1 | | | |
 | -9 | | | |
 | -100 | | | |
-| 100 | | | |
+
+Schrijf ook 100 als byte. Let op: 100 heeft geen min-teken.
+
+100 = ........................
 
 **c.** Schrijf het kleinste en het grootste getal op dat in één byte met min-teken past. Geef ook de bits.
 
@@ -118,7 +123,7 @@ print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 
 ## Opdracht 6: waarom werkt het? (vwo)
 
-**a.** Tel 00000101 (5) en 11111011 (-5) onder elkaar op. Schrijf op wat er met de negende bit gebeurt.
+**a.** Tel 00000101 (5) en 11111011 (-5) onder elkaar op. Schrijf op wat er met de negende bit gebeurt. Tel op van rechts naar links. 1 + 1 is 10: schrijf 0 op en onthoud 1.
 
 ..................................................................
 
@@ -171,7 +176,7 @@ print(1.1 + 2.2)
 print(0.5 * 3)
 ```
 
-**c.** Schrijf een functie `bijna_gelijk(a, b)` die `True` teruggeeft als het verschil tussen a en b kleiner is dan 0.000001. Test hem met `0.1 + 0.2` en `0.3`.
+**c.** (vwo) Schrijf een functie `bijna_gelijk(a, b)` die `True` teruggeeft als het verschil tussen a en b kleiner is dan 0.000001. Test hem met `0.1 + 0.2` en `0.3`.
 
 **d.** (extra) Bestaat er een optelsom waarbij de volgorde de uitkomst verandert? Draai deze regel en leg uit wat je ziet.
 

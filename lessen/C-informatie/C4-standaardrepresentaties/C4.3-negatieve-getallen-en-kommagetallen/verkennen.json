@@ -272,9 +272,9 @@
       },
       {
         "vraag": "Een computer bewaart een vast aantal bits. Wat gebeurt er dan met 0,1?",
-        "antwoord": "Hij kapt af. Daardoor is wat er staat net iets anders dan 0,1. Daarom geeft `0.1 + 0.2` in Python niet precies 0,3."
+        "antwoord": "Hij rondt af. Daardoor is wat er staat net iets anders dan 0,1. Daarom geeft `0.1 + 0.2` in Python niet precies 0,3."
       }
     ],
-    "kern": "Sommige breuken houden in bits nooit op, ook al zijn ze in decimalen kort, zoals 1/10. Een computer kapt ze af, en dan is de waarde net iets anders."
+    "kern": "Sommige breuken houden in bits nooit op, ook al zijn ze in decimalen kort, zoals 1/10. Een computer rondt ze af, en dan is de waarde net iets anders."
   }
 ]

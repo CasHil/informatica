@@ -71,7 +71,7 @@ Ging vraag 2 van het exit-ticket van C4.2 (hexadecimaal) slecht, zet dan eerst s
 | 1 | 6 | Lezen: de eerste plek telt -128 | Schrijven |
 | 2 | 8 | Schrijven: zonder min-teken, omdraaien, 1 erbij | Waarom het werkt (vwo) |
 | 3 | 10 | Een byte loopt van -128 tot en met 127; daarna klapt hij om | Andere manieren |
-| 4 | 14 en 15 | 1/10 is in bits eindeloos; de computer kapt af | De indeling van een `float` |
+| 4 | 14 en 15 | 1/10 is in bits eindeloos; de computer rondt af | De indeling van een `float` |
 | 5 | 17 | Rond af voor je vergelijkt; reken geld in centen | `abs()` (vwo, werkblad), `decimal` |
 
 **Slides 3 en 4, 5 minuten.** Zeg tot klik 5 niets over -128 of een min-teken.
@@ -89,7 +89,7 @@ Helpende vragen: "Wat staat er na 11111110?" en "Wat moet 11111111 plus 1 geven?
 
 1. Slide 12: iedereen schrijft op wat `print(0.1 + 0.2)` en `print(0.1 + 0.2 == 0.3)` geven. Klik dan. Zeg: "In code schrijf je een punt, in de uitleg een komma."
 2. Slide 13: bedien de kaarten in het venster dat de klas ziet. De klas maakt 0,75 en 0,625; dat lukt precies.
-3. Werkblad opdracht 3, twee minuten in tweetallen: "Kom zo dicht mogelijk bij 0,3. Lukt het precies?" Klik daarna **Zo dichtbij mogelijk**: 0,30078125.
+3. Werkblad opdracht 3b, twee minuten in tweetallen (vraag c en d daarna mondeling): "Kom zo dicht mogelijk bij 0,3. Lukt het precies?" Klik daarna **Zo dichtbij mogelijk**: 0,30078125.
 
 Zeg tot het eind van slide 13 niet waarom. Helpende vraag: "Wat als er nog meer kaarten bij komen?" Dichterbij, maar nooit precies.
 
@@ -97,26 +97,9 @@ Zeg tot het eind van slide 13 niet waarom. Helpende vraag: "Wat als er nog meer 
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 3 minuten.** 11111101 lezen, één klik per bit. Zeg bij elke bit dezelfde zin: "Is er een 1? Dan telt de plek mee."
+**Slide 6, 3 minuten.** 11111101 lezen, één klik per bit. Zeg bij elke bit dezelfde zin: "Is er een 1? Dan telt de plek mee." De zinnen per klik staan in de notities. Vanaf klik 4 zegt de klas de zin mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De eerste plek is niet plus 128, maar min 128. Er staat een 1, dus ik begin op min 128." |
-| 2 | "Een 1 bij 64. Min 128 plus 64 is min 64." |
-| 3 tot 6 | "Een 1 bij 32: min 32. Bij 16: min 16. Bij 8: min 8. Bij 4: min 4." |
-| 7 | "Een 0 bij 2: telt niet mee. Nog steeds min 4." |
-| 8 | "Een 1 bij 1: min 3. Dus 11111101 is -3, zoals op de teller." |
-
-Vanaf klik 4 zegt de klas de zin mee.
-
-**Slide 8, 4 minuten.** -5 schrijven, één klik per stap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik wil -5. Eerst schrijf ik 5 als byte: 00000101." |
-| 1 | "Nu draai ik elke bit om: een 0 wordt een 1 en een 1 wordt een 0. Dat is 11111010." |
-| 2 | "Dan tel ik er 1 bij: 11111011. Dat is -5." |
-| 3 | "Ik controleer altijd: min 128 plus 64 plus 32 plus 16 plus 8 plus 2 plus 1 is min 5. Het klopt." |
+**Slide 8, 4 minuten.** -5 schrijven, één klik per stap. De zinnen per klik staan in de notities, ook het optellen met onthouden na klik 2.
 
 Zeg erbij dat dit een recept is; het waarom is voor vwo (opdracht 6). Laat wel 5 + (-5) zien: de negende bit valt weg en er blijft 00000000 over.
 
@@ -155,7 +138,7 @@ Wat een fout antwoord betekent:
 
 De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk.
 
-Huiswerk, ongeveer 20 minuten (vwo 25): havo 5b, 5d, 5e en 7; vwo 5d, 5e, 6c, 6d en 7. Ook wat in de les niet af kwam, hoort erbij. Opdracht 7 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 7b, schrijft 7c op papier en doet 7a en 7d later op school.
+Huiswerk, ongeveer 20 minuten (vwo 25): havo 5b, 5d, 5e en 7; vwo 5d, 5e, 6c, 6d en 7. Ook wat in de les niet af kwam, hoort erbij. Opdracht 7 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 7b, schrijft als vwo 7c op papier en doet 7a en 7d later op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -165,7 +148,7 @@ Huiswerk, ongeveer 20 minuten (vwo 25): havo 5b, 5d, 5e en 7; vwo 5d, 5e, 6c, 6d
 | 4 | Wanneer past een getal precies? | in de les | overslaan |
 | 5 | Veilig vergelijken, geld in centen | 5a in de les, rest huiswerk | 5a tot en met 5c in de les, rest huiswerk |
 | 6 | Waarom het recept werkt, 16 en 32 bits, 0,1 in bits | overslaan | 6a en 6b in de les, rest huiswerk |
-| 7 | Python: `format`, `bijna_gelijk` | huiswerk | huiswerk |
+| 7 | Python: `format`, `bijna_gelijk` | huiswerk, zonder c | huiswerk |
 
 Wie bij moment 4, 5 of 6 fout zat, begint met jou aan opdracht 2a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat?" (opdracht 2: teruglezen) of "Wat is je volgende stap?" (opdracht 4 en 5). Wat je veel ziet: het min-teken vergeten, en omdraaien zonder de 1 erbij.
 
@@ -175,7 +158,7 @@ Wie bij moment 4, 5 of 6 fout zat, begint met jou aan opdracht 2a. Loop daarna e
 
 1. Zet 11110110 om naar een getal. (doel 1, antwoord -10)
 2. Schrijf -9 als byte. (doel 1, antwoord 11110111)
-3. Waarom is 0.1 + 0.2 niet precies 0.3? (doel 2: 0,1 is in bits eindeloos, de computer kapt af)
+3. Waarom is 0.1 + 0.2 niet precies 0.3? (doel 2: 0,1 is in bits eindeloos, de computer rondt af)
 4. Hoe vergelijk je kommagetallen veilig? (doel 3: eerst afronden met `round()`)
 
 Na de les: vraag 1 goed … %. Vraag 2: 11110111 … %, 11110110 … %, anders … %. Vraag 3 goed … %. Vraag 4 `round()` … %, `==` … %. Heeft minder dan 80% vraag 3 goed, teken dan in C4.4 een minuut 1/3 in decimalen naast 0,1 in bits.
