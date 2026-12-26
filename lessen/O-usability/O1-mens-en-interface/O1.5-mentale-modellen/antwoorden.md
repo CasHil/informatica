@@ -53,7 +53,13 @@ Eigen voorbeeld. Goede voorbeelden: een tweede druk op een knop die niets extra 
 
 **a.** Eigen antwoord. Veelvoorkomend: "Hoger, dan gaat het sneller" (kraanmodel). Dat is het mentale model dat de klas in de les ook had.
 
-**b.** Bij een gewone aan-uit-thermostaat klopt het niet: de kamer warmt niet sneller op. Bij sommige slimme thermostaten of modulerende ketels kan een hogere instelling wel een hoger vermogen geven. Uitzoeken: de handleiding van de thermostaat lezen, of de temperatuur bij twee instellingen meten en vergelijken. Het punt: het model hoeft niet voor elk apparaat fout te zijn.
+**b.** Bij een gewone aan-uit-thermostaat klopt het niet: de kamer warmt niet sneller op. Een modulerende ketel kan harder of zachter stoken, daar kan het anders gaan. Uitzoeken: de handleiding van de thermostaat lezen, of de temperatuur bij twee instellingen meten en vergelijken. Het punt: het model hoeft niet voor elk apparaat fout te zijn.
+
+## Opdracht 6 (extra)
+
+**a.** Ja. Bijvoorbeeld: je denkt dat een appje meteen bij de ander is zodra je op Verzenden tikt. Met internet klopt je voorspelling bijna altijd.
+
+**b.** Zonder bereik blijft het bericht op je telefoon staan, terwijl jij denkt dat de ander het al heeft. Een goed voorbeeld noemt de ene situatie waarin model en werkelijkheid verschillen.
 
 ## Exit-ticket
 

@@ -61,8 +61,8 @@ const eindT = START + TEMPO * 4.5
 </template>
 
 <style>
-.th { display: grid; grid-template-columns: 640px 1fr; gap: var(--s-gap); align-items: start; margin-top: 0; }
-.th-svg { width: 640px; height: 324px; }
+.th { display: grid; grid-template-columns: 540px 1fr; gap: var(--s-gap); align-items: start; margin-top: 0; }
+.th-svg { width: 540px; height: 273px; }
 .th-as { stroke: var(--c-forest); stroke-width: 3; }
 .th-doel { stroke: var(--c-sage); stroke-width: 2; stroke-dasharray: 6 6; }
 .th-tekst { font-size: 17px; fill: var(--c-moss); font-family: var(--f-sans); }

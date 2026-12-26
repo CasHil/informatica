@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt uit waarom iemand een apparaat verkeerd begrijpt en wat het scherm kan doen.
+
 > **Drie modellen.** Een **mentaal model** is het plaatje in je hoofd van hoe iets werkt. Het **ontwerpmodel** is hoe het echt werkt. **De interface** is wat je ziet en kunt doen. Een fout ontstaat vaak waar het mentale model en het ontwerpmodel botsen.
 
 ## Opdracht 1: de drie dozen invullen
@@ -44,9 +46,15 @@ Volgens het kraanmodel warmt de kamer sneller op als je de thermostaat hoger zet
 
 **a.** Noem twee apparaten waarbij "meer is sneller of sterker" wel klopt.
 
+...............................................................................................
+
 **b.** Waarom lijkt het kraanmodel voor de thermostaat dan logisch? Schrijf het op in één zin.
 
+...............................................................................................
+
 **c.** Noem twee dingen die een ontwerper op of bij een thermostaat kan zetten, zodat niemand het kraanmodel krijgt.
+
+...............................................................................................
 
 ## Opdracht 4: de thermostaat in Python (verdieping)
 
@@ -96,11 +104,19 @@ for instelling in (20, 25, 30):
 
 **b.** In `kwartieren_aan_uit` wordt `instelling` nergens gebruikt. Wat zegt dat over het aan-uit-model?
 
+...............................................................................................
+
 **c.** In de les zag je een grafiek waarin de kamer bij instelling 20 en bij instelling 30 even snel warm wordt. Bij welk model past die grafiek? Leg het uit met je tabel.
+
+...............................................................................................
 
 **d.** In `kwartieren_kraan` staat `/ 10`. Je verandert dat in `/ 5`. Voorspel wat er gebeurt met de kolom van het kraanmodel.
 
+...............................................................................................
+
 **e.** Verander `/ 10` in `/ 5` en draai het programma. Klopt je voorspelling?
+
+...............................................................................................
 
 ## Opdracht 5: vraag het iemand thuis
 
@@ -108,4 +124,32 @@ Vraag een huisgenoot of vriend: "De kamer is koud. Je wilt hem zo snel mogelijk 
 
 **a.** Wat zei die persoon? Welk mentaal model past daarbij?
 
+...............................................................................................
+
 **b.** Klopt dat model voor de thermostaat bij jou thuis? Weet je het niet, hoe kun je het uitzoeken?
+
+...............................................................................................
+
+## Opdracht 6: fout en toch handig? (extra)
+
+**a.** Kan een mentaal model fout zijn en toch bijna altijd werken? Bedenk een voorbeeld dat niet in de les zat.
+
+...............................................................................................
+
+**b.** Wanneer gaat het bij jouw voorbeeld toch mis?
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Stel je de gebruiker voor vlak na de laatste tik. Wat denkt hij dat er nu gebeurd is?
+- **Opdracht 1, hint 2.** Vergelijk jouw zin met het ontwerpmodel hierboven. Wat moet de gebruiker dus op het scherm zien?
+- **Opdracht 2, hint 1.** Denk aan een knop of app waarbij je dacht: hè, waarom doet hij dat niet?
+- **Opdracht 3, hint 1.** Denk aan dingen in huis of in een auto die je meer of minder kunt zetten.
+- **Opdracht 3, hint 2.** Bij c: wat zou je willen zien op het moment dat je aan de knop draait?
+- **Opdracht 4, hint 1.** Zoek in elke functie de regel die de kamer warmer maakt.
+- **Opdracht 4, hint 2.** Bij d: reken voor instelling 20 de eerste stap van `erbij` uit, eerst met 10 en dan met 5.
+- **Opdracht 5, hint 1.** Schrijf de reden van die persoon letterlijk op. Waar lijkt die vergelijking op?
+- **Opdracht 6, hint 1.** Denk aan iets wat je elke dag gebruikt zonder te weten hoe het van binnen werkt.

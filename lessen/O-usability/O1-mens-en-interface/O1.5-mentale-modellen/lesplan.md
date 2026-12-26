@@ -84,15 +84,7 @@ De grafiek is vereenvoudigd: de ketel zet 4 graden per uur erbij, zonder warmtev
 
 **Slide 14, 4 minuten.** Sam sleept een bestand naar een USB-stick. Gebruik de drie dozen van slide 11: eerst het ontwerpmodel, dan wat de interface laat zien, dan wat Sam denkt, dan de botsing.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Eerst het ontwerpmodel: slepen binnen één schijf verplaatst, naar een andere schijf kopieert." |
-| 1 | "Wat ziet Sam? Het icoon gaat mee met de muis, en er staat klein het woord Kopiëren. Heel klein. Daar kan het misgaan." |
-| 2 | "Wat denkt Sam? Slepen is verplaatsen. Tussen twee mappen klopt dat ook. Haar model klopt bijna altijd, dus ze twijfelt niet." |
-| 3 | "De botsing: het bestand staat nog op de laptop. Ze denkt: het is mislukt. Het ligt niet aan Sam: ontwerpmodel en mentaal model botsen." |
-| 4 | "Mijn verbetering: de interface vertelt het ontwerpmodel. Tijdens het slepen: Kopiëren naar stick. Daarna: het origineel staat nog op je laptop." |
-
-Wat er precies op het scherm verschijnt, verschilt per systeem en versie. Controleer het vooraf op het systeem van de school.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -100,14 +92,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Welke waarneming laat zien dat het model fout is? | C (snelheid bij 30 en 20 meten) | 1 | Slide 9: "Welk model voorspelt dit niet?" |
+| 1 | 10 | Helpt harder drukken op de afstandsbediening? Welke proef? | B (hard en zacht, en meten) | 1 | Slide 9: "Welk model voorspelt dit niet?" |
 | 2 | 12 | Vier balkjes, maar geen pagina laadt. Waarom? | A (het balkje meet het signaal naar de router) | 2 | Wifi in drie dozen op het bord |
-| 3 | 15 | Welke aanpassing helpt Sam het meest? | B (laten zien dat het een kopie is) | 3 | Slide 14, klik 4: "Wat staat er nu anders op het scherm?" |
+| 3 | 15 | Mo wist een app, het abonnement loopt door. Wat helpt? | B (dat melden bij het wissen) | 3 | Slide 14, klik 4: "Wat staat er nu anders op het scherm?" |
 | 4 | 16 | Daan drukt vijf keer op de liftknop. Wat denkt hij, en wat verbetert de knop? | Mentaal model plus een verbetering aan de knop | 2 en 3 | De knop van het voetgangerslicht op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A of B: beide modellen voorspellen die waarneming. D: een mening meet niets.
+- Moment 1, A of C: die proef vergelijkt hard niet met zacht. D: een mening meet niets.
 - Moment 2, D: dat is het foute mentale model zelf. B of C: de leerling zoekt de oorzaak buiten het model.
 - Moment 3, C: niemand leest een handleiding voor een sleepactie. A of D: een andere vorm, dezelfde botsing.
 - Moment 4: goed is een mentaal model in één zin ("vaker drukken is dringender") en een verbetering aan wat de knop laat zien (de knop licht op, "de lift komt eraan"). Fout: "Daan moet het beter weten" en "een grotere knop". Loopt iemand vast, help dan met een vraag ("Wat denkt Daan dat er gebeurt na elke extra druk?"). Lees twee zinnen voor zonder naam.
@@ -116,7 +108,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 12 minuten.** Begin pas als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 klopte. Zo niet, doe opdracht 1a dan eerst samen op het bord.
 
-De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdiepingsroute opdracht 1c, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. De leerlingen nemen het werkblad mee voor het huiswerk en leveren het de volgende les in. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4 (ongeveer 15 minuten, computer met Python nodig).
+De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdiepingsroute opdracht 1c, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. De leerlingen nemen het werkblad mee voor het huiswerk en leveren het de volgende les in. Onderaan het werkblad staan hints per opdracht. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4 (ongeveer 15 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 4 op school.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
@@ -126,6 +118,7 @@ De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdieping
 | 3 | Waarom het kraanmodel logisch lijkt | overslaan | in de les |
 | 4 | De thermostaat in Python | overslaan | thuis |
 | 5 | Vraag het iemand thuis | thuis | extra |
+| 6 | Fout en toch handig? | extra | extra |
 
 Wie bij moment 2, 3 of 4 fout had, doet opdracht 1a eerst met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1) of "Hoe controleer je dat?" (opdracht 2 en 3).
 
@@ -147,7 +140,7 @@ Deze les is alleen voor vwo. Een havoleerling die de les wil volgen, doet de bas
 
 - **Basisroute:** twee voorbeelden in drie dozen (opdracht 1a en 1b), een eigen voorbeeld (opdracht 2) en thuis opdracht 5.
 - **Verdiepingsroute:** één voorbeeld (1c), een eigen voorbeeld, opdracht 3 en thuis opdracht 4 in Python.
-- **Sneller klaar:** opdracht 5.
+- **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** vul bij opdracht 1a samen het mentale model in; laat slide 11 op het scherm staan.
 
 ## Misconcepties
@@ -164,10 +157,10 @@ Deze les is alleen voor vwo. Een havoleerling die de les wil volgen, doet de bas
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - `thermostaat.py` voor opdracht 4. Het staat ook op het werkblad; zet het op de elektronische leeromgeving, dan hoeft niemand het over te typen.
 - Er zijn geen echte merken gebruikt (Schilfer, ParkeerPlus, Fotobrij).
-- Feiten die per systeem verschillen: slepen naar een andere schijf kopieert (Windows en macOS; controleer het systeem van de school), een wifibalkje meet het signaal naar de router, en bij de meeste liften telt een tweede druk niet mee (KONE, *Top 6 elevator myths debunked*, https://www.kone.com/en/stories/top-6-elevator-myths-debunked.aspx).
-- Moderne modulerende ketels en sommige slimme thermostaten regelen het vermogen wel naar het verschil tussen instelling en kamer. Daar voorspelt het kraanmodel iets (Milieu Centraal, https://milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/klokthermostaat-en-radiatorkranen/).
+- Feiten die per systeem verschillen: slepen naar een andere schijf kopieert ([Apple](https://support.apple.com/guide/mac-help/organize-files-with-folders-mh26885/mac), [Dell over Windows](https://www.dell.com/support/kbdoc/en-us/000147309/move-and-copy-files-using-drag-and-drop-in-microsoft-windows)), een wifibalkje meet het signaal naar de router, en één druk op de liftknop is genoeg ([KONE](https://www.kone.com/global/en/newsroom/stories/top-6-elevator-myths-debunked.html)). Geraadpleegd 26 december 2026.
+- Een modulerende ketel stookt harder of zachter naar de vraag om warmte. Daar kan het anders gaan dan in de les (Milieu Centraal, https://milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/klokthermostaat-en-radiatorkranen/).
 - Bronnen (geraadpleegd 8 december 2026): Norman, *The Design of Everyday Things* (herziene uitgave 2013), jnd.org; Kempton (1986), "Two theories of home heat control", *Cognitive Science* 10(1), 75–90, https://doi.org/10.1207/s15516709cog1001_3, voor het kraanmodel en het aan-uit-model.
