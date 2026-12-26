@@ -35,7 +35,9 @@ Een graad is hier een maat voor een hoek, gezien vanuit je oog.
 
 ...............................................................................................
 
-**c.** Je merkt niet dat de rest wazig is. Leg uit waarom niet. Gebruik de woorden *sprong* en *fixatie* (een fixatie is een moment dat je oog stilstaat).
+Je ogen springen steeds. Je brein plakt de scherpe stukjes aan elkaar tot één beeld.
+
+**c.** Leg nu uit waarom je niet merkt dat de rest wazig is. Gebruik de woorden *sprong* en *fixatie* (een fixatie is een moment dat je oog stilstaat).
 
 ...............................................................................................
 
