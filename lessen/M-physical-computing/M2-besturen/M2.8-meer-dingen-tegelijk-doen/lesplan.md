@@ -5,7 +5,7 @@ Eén leerling is de processor en voert een kaart uit, met zijn ogen dicht zodra 
 | | |
 | --- | --- |
 | **Code** | M2.8 |
-| **Domein** | M Physical computing, subdomein M2 Ontwikkeling |
+| **Domein** | M Physical computing, subdomein M2 Besturen |
 | **Eindtermen** | M2 (fysieke systemen en processen modelleren met het oog op realtime besturing en daarmee een systeem bouwen dat ze bewaakt en bestuurt) |
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
