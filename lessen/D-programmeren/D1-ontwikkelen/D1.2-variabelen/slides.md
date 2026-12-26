@@ -9,7 +9,7 @@ layout: cover
 
 # Variabelen
 
-Een naam voor een waarde
+Hoe onthoudt een programma iets?
 
 <!--
 Les D1.2. Vorige les: je eerste programma (D1.1). Volgende les: invoer en datatypes (D1.3).
@@ -122,9 +122,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bijhouden: waarde per regel in een tabel
-- Uitleggen: wat = doet, in één zin
-- Kiezen: een naam die mag en past
+- Per regel bijhouden wat elke waarde is
+- Uitleggen wat het teken = doet
+- Een goede naam voor een variabele kiezen
 
 </Stagger>
 
@@ -341,7 +341,7 @@ munten = 0
 print(munten, levens, bonus)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Uitvoer: `0 3 5`
 
@@ -365,11 +365,8 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3a klassikaal op het bord voo
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 3a. Klaar? Begin aan opdracht 6.
-
-</div>
+Lastig? Begin met 3a. Klaar? Opdracht 6.
+Thuis havo: 4b en 6. Thuis vwo: 4a, 4b en 6.
 
 <Timer :minuten="9" />
 

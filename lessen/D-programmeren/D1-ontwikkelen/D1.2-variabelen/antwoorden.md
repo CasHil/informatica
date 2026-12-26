@@ -174,6 +174,14 @@ Sam doet aan voetbal
 
 **e.** (I) Voorbeeld van een goed antwoord: de naam staat nu op één plek. Wil ik een andere persoon, dan verander ik één regel in plaats van drie, en kan ik er niet één vergeten.
 
+## Opdracht 7
+
+**a.** (T2) Na regel 3: `a` 11, `b` 8. Na regel 4: `a` 11, `b` 3. Na regel 5: `a` 8, `b` 3. Op het scherm komt `8 3`.
+
+**b.** (I) Ja, met hele getallen. In `a` staat eerst de som. Som min de oude `b` is de oude `a`. Som min de nieuwe `b` is de oude `b`.
+
+**c.** (I) `a = a + b` plakt tot `"SamNoor"`. Bij `b = a - b` stopt Python met een `TypeError`: van tekst kun je niets aftrekken.
+
 ## Exit-ticket
 
 1. (T1, doel 1) `9 2`. Wie `9 9` schrijft, denkt dat `y` aan `x` vastzit. Wie `2 2` schrijft, denkt dat de eerste waarde blijft.

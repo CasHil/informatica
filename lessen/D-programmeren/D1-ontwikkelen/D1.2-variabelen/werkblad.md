@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat een programma iets onthouden en volgt wat er bewaard blijft.
+
 ## Opdracht 1: wat komt er op het scherm?
 
 Werk alleen, zonder computer. Schrijf bij elk programma op wat er volgens jou op het scherm komt. Gokken mag.
@@ -37,6 +39,8 @@ print(b)
 Mijn voorspelling: ..................  Het was: ..................
 
 **d.** Leg in één zin uit waarom het antwoord bij c geen 7 is.
+
+.....................................................................
 
 ## Opdracht 2: houd samen de vakjes bij
 
@@ -131,6 +135,8 @@ print("Ik woon in", stad)
 ```
 
 **d.** Leg uit wat het verschil is tussen regel 2 en regel 3.
+
+.....................................................................
 
 ## Opdracht 4: kies goede namen
 
@@ -232,3 +238,40 @@ print(naam, "doet aan", sport)
 **d.** Zet na regel 4 de regel `leeftijd = leeftijd + 1`. Wat verandert er in de uitvoer? Voorspel het eerst en voer het daarna uit.
 
 **e.** Waarom is dit programma handiger met variabelen dan met de naam drie keer los in de tekst? Leg het uit in één zin.
+
+## Opdracht 7: wisselen zonder extra variabele (extra)
+
+In opdracht 5 mocht je alleen `naam = naam` schrijven. Nu mag je ook `+` en `-` (min) gebruiken.
+
+```python
+a = 3
+b = 8
+a = a + b
+b = a - b
+a = a - b
+print(a, b)
+```
+
+**a.** Schrijf na elke regel de waarden van `a` en `b` op. Wat komt er op het scherm?
+
+**b.** Lukt dit met elk paar getallen? Leg uit.
+
+**c.** Zet `a = "Sam"` en `b = "Noor"`. Voorspel wat er gebeurt en probeer het.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Teken voor elke naam een vakje. Wat zit er na elke regel in?
+- **Opdracht 2, hint 1.** Kijk bij elke regel eerst rechts van de `=`.
+- **Opdracht 2, hint 2.** Na regel 3 zit er 5 in `munten`. Wat krijgt `bonus` dan?
+- **Opdracht 3, hint 1.** Alleen de naam links van `=` verandert.
+- **Opdracht 3, hint 2.** Staan er aanhalingstekens om een woord? Dan is het gewoon tekst.
+- **Opdracht 4, hint 1.** Kijk naar het eerste teken, naar spaties en naar streepjes.
+- **Opdracht 4, hint 2.** Vergelijk bij c de twee namen letter voor letter.
+- **Opdracht 5, hint 1.** Teken de vakjes. Wanneer is de 3 nergens meer te vinden?
+- **Opdracht 5, hint 2.** Begin bij c met `hulp = a`.
+- **Opdracht 6, hint 1.** Werkt het niet? Lees het regelnummer in de melding.
+- **Opdracht 6, hint 2.** Bij c: kies een naam, zet er `=` achter en dan een waarde.
+- **Opdracht 7, hint 1.** Reken rechts altijd met de waarden van dit moment.
+- **Opdracht 7, hint 2.** Na `a = a + b` zit er 11 in `a`. `b` is nog 8.
