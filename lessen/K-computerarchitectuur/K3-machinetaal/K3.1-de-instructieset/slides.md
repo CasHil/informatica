@@ -12,7 +12,7 @@ layout: cover
 Wat kan een processor eigenlijk?
 
 <!--
-Les K3.1. Vorige les: K2.4 (van optelsom tot rekeneenheid). Volgende les: K3.2 (programmeren in machinetaal).
+Les K3.1. Vorige les: K2.4 (de rekeneenheid, hoe een processor rekent). Volgende les: K3.2 (programmeren in machinetaal).
 Klaarleggen: wisbordjes en stiften, werkblad K3.1 (één per leerling, met de instructiekaart op de achterkant), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 5.
 Woorden uit eerdere lessen: accumulator A, teller, cel, ophalen, decoderen, uitvoeren (E1.3); LAAD #w en TOON (E1.5).
 -->
