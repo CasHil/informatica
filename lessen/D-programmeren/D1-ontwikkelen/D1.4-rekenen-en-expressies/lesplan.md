@@ -125,7 +125,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 4, 5a en 5b. Opdracht 2 en 4 zijn op papier, opdracht 3 en 5b op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7 of 5e. Huiswerk: havo maakt 4 af en doet 6, vwo doet 5c, 5d en 6 (allebei ongeveer een kwartier). Wie thuis geen Python heeft, schrijft de programma's op papier en rekent de uitvoer met de hand na.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 4, 5a en 5b. Opdracht 2 en 4 zijn op papier, opdracht 3 en 5b op de computer. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7 of 5e. Huiswerk: havo maakt 4 af en doet 6, vwo doet 5c, 5d en 6 (allebei ongeveer een kwartier). Krijgt vwo 5b niet af, dan maken ze die thuis af. Wie thuis geen Python heeft, schrijft de programma's op papier en rekent de uitvoer met de hand na.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |

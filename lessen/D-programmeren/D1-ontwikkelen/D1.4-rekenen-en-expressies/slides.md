@@ -316,11 +316,11 @@ Heeft minder dan 80% het goed, doe dan 1d samen op het bord en laat daarna pas z
 - Havo: 2, 3 en 4
 - Vwo: 4, 5a en 5b
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7 of 5e. Thuis havo: 4 afmaken en 6. Thuis vwo: 5c, 5d en 6.
+Klaar? Opdracht 7 of 5e. Thuis havo: 4 afmaken en 6. Thuis vwo: 5b afmaken, 5c, 5d en 6.
 
 </div>
 
@@ -328,11 +328,11 @@ Klaar? Opdracht 7 of 5e. Thuis havo: 4 afmaken en 6. Thuis vwo: 5c, 5d en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 5e).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 5e).
 Na de eerste twee minuten ga ik naar wie controle 4 of 6 fout had: samen doen we opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 en 5b zijn op de computer.
 Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
-Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5c en 5d. Opdracht 6 is voor iedereen. Opdracht 7 en 5e zijn extra.
+Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5c en 5d, en 5b als dat niet af is. Opdracht 6 is voor iedereen. Opdracht 7 en 5e zijn extra.
 -->
 
 ---
