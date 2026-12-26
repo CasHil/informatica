@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Afronden en laten zien
+# Eigen programma 4: afronden en presenteren
 
-Practicum in vier lessen. Les 4: inleveren, demo en terugblik
+Wanneer mag je zeggen: mijn programma is af?
 
 <!--
 VOORAF. Les D1.25, de laatste van vier practicumlessen. Vorige les: uitbreiden en opknappen (D1.24). Hierna: vwo D1.26 klassen en objecten, havo D2.1 code lezen.
@@ -49,7 +49,7 @@ ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. D
 "Voordat ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
 Klik 1: er staat 2. Het moet 1 zijn.
 Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Klik 2: geen test deed afvinken en daarna tellen. Eis K3 is niet gehaald.
-Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg."
+Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg. Laten staan en hopen dat niemand afvinkt, doe ik niet."
 -->
 
 ---
@@ -74,14 +74,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Eindbalans maken: bij elke eis de test
-- Demonstreren: voor wie, proef, één functie
-- Terugkijken: noem een moment en wat verandert
+- Laten zien of elke eis werkt
+- Je programma in twee minuten demonstreren
+- Zeggen wat je volgende keer anders doet
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het reflectieformulier op terug.
+DOELEN (0:07 tot 0:07.30). Per doel zeg ik hoe je het laat zien: een eindbalans met bij elke eis de test, een demo met een proef en één functie, en een moment met wat je anders doet. Bij het reflectieformulier kom ik erop terug.
 Waarom dit ertoe doet: een programma is pas af als een ander kan zien wat het doet en erop kan vertrouwen. En de werkwijze van deze vier lessen gebruik je weer bij elk volgend programma.
 -->
 
@@ -121,6 +121,8 @@ Minder dan 80% goed: slide 3 terug, klik 3.
 - Inleveren als de timer afloopt
 - Vast? Eerst een ander tweetal, dan ik
 - Klaar? Oefen je demo met de klok
+
+Thuis: geen huiswerk.
 
 <Timer :minuten="12" />
 
@@ -205,7 +207,7 @@ TERUGKIJKEN, het EXIT-TICKET (0:42 tot 0:48). Vraag 1 en 4 horen bij doel 1 en 3
 3) Wat deed jij, wat deed je partner.
 4) Noem het moment in deze vier lessen waar je dat hebt geleerd. "Beter plannen" is geen antwoord; "toen de test van Noor ineens 0 gaf" wel.
 Onderaan teken je de verklaring: dit is ons eigen werk, en ik kan elke regel uitleggen.
-Geen huiswerk. Wie niet klaar is, levert het formulier morgen in.
+Geen huiswerk. Wie niet klaar is, levert het formulier de volgende schooldag in.
 -->
 
 ---

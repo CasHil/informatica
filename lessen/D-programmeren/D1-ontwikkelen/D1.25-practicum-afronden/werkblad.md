@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je controleert of je programma af is, levert het in en laat het zien.
+
 Vandaag lever je in. Leg je werkbladen van D1.22, D1.23 en D1.24 ernaast. Bouw niets nieuws meer: je levert in wat werkt.
 
 ## Stap 1: de eindbalans
@@ -103,6 +105,12 @@ Schrijf bij elke vraag twee of drie zinnen.
 
 .......................................................................................
 
+## Extra (extra): kun je alles testen?
+
+Tel hoeveel verschillende rijtjes van drie menukeuzes jouw programma heeft. Kun je ze allemaal testen? Kies de drie rijtjes waarin je de meeste kans op een fout ziet, en zeg waarom.
+
+Aantal: ............ Mijn drie rijtjes: ............................................................
+
 ## Logboek les 4 (ieder voor zich)
 
 Wat heb ik vandaag gedaan? ............................................................................
@@ -118,3 +126,12 @@ Dit programma hebben wij zelf gemaakt. Wat we van anderen of van een AI-hulp heb
 Handtekening: ............................................  Datum: ..............
 
 Lever dit werkblad in, samen met je werkbladen van D1.22, D1.23 en D1.24.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Kijk op werkblad D1.24, stap 4. Welke test hoort bij deze eis?
+- **Stap 2, hint 1.** Kies eerst iets wat de gegevens verandert. Kijk daarna met een andere keuze of het klopt.
+- **Stap 3, hint 1.** Heb je tijd voor de reparatie én voor alle tests opnieuw?
+- **Stap 5, hint 1.** Begin bij onderdeel 2. Welke drie dingen ga je typen?

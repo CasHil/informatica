@@ -19,7 +19,7 @@ De opzet van het practicum en de weging van de acht onderdelen (70% samen, 30% a
 **Voor de les.**
 
 1. Zet de inleverplek klaar (de elektronische leeromgeving of een gedeelde map) en spreek af welke bestanden erin moeten: het eindprogramma, de kopieën per les en eventueel het tekstbestand.
-2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's.
+2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's. Houd je er een of twee over, maak dan ook een of twee groepen van twee.
 3. Zet het eindprogramma van de uitleenlijst klaar in de editor, voor slide 9.
 
 ## Leerdoelen
@@ -82,10 +82,8 @@ Vandaag komt er niets nieuws in de programma's: herstellen mag alleen wat de ein
 
 1. "Dit is mijn uitleenlijst na les 3. Bij elke eis staat de test die hem bewijst. Alles is goed. Is hij af?" Laat de vraag even hangen.
 2. "Ik gebruik hem één keer echt. Noor brengt mijn rekenmachine terug: `a`, `1`. Hoeveel heeft Noor nog? `p`, `Noor`. Schrijf op wat er moet staan, en wat jij denkt dat er staat." Wisbordje, alleen, één minuut.
-3. Klik 1: het scherm zegt 2. "Noor heeft er nog maar één."
-4. Vraag: "Alle tests waren goed. Hoe kan dit?" Een leerling legt uit. Klik 2: geen test vinkte eerst af en telde daarna.
-5. Klik 3: "Ik heb twee eerlijke keuzes. Met tijd herstel ik het, schrijf ik de test erbij en doe ik alle tests opnieuw. Zonder tijd schrijf ik het op als bekend gebrek. Laten staan en hopen dat niemand afvinkt, doe ik niet."
-6. Slide 4: dit lijstje heet de eindbalans.
+3. Klik 1 tot en met 3. De zinnen per klik staan in de notities. Vraag na klik 1: "Alle tests waren goed. Hoe kan dit?"
+4. Slide 4: dit lijstje heet de eindbalans.
 
 Helpende vragen: "Welke twee eisen raken elkaar hier?" (K3 en U2) en "Welke test had dit gevonden?" (`a`, `1`, `p`, `Noor`, verwacht 1).
 
@@ -128,7 +126,7 @@ Wat een fout antwoord betekent:
 
 **Mijlpaal 5: ingeleverd en gedemonstreerd.** Om 0:22 is het programma ingeleverd; in de demo laat je zien wat je inleverde. Zet mijlpaal 5 op je lijst als het programma binnen is en je het tweetal bij de demoronde bezig zag.
 
-**Slide 11, 15 minuten: de demoronde.** Elke groep zit om één computer, of loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:
+**Slide 11, 15 minuten: de demoronde.** De groep loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:
 
 1. 2 minuten demo. Beide leerlingen doen iets: de een laat het programma zien, de ander legt de functie uit.
 2. 1 minuut: de kijkers stellen één vraag.
@@ -212,5 +210,5 @@ Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijke
 - Een computer met Python per tweetal; alle werkbladen van D1.22 tot en met D1.24.
 - De inleverplek en de groepsindeling voor de demoronde.
 - Het eindprogramma van de uitleenlijst in de editor, voor slide 9.
-- Wisbordjes en stiften, naamstokjes, je lijst voor de regelvragen.
+- Per leerling een wisbordje en een stift. Naamstokjes en je lijst voor de regelvragen.
 - In je demo noem je de `ValueError` bij een letter waar een nummer moet: `ValueError: invalid literal for int() with base 10: 'x'`, in elke versie van Python 3 gelijk.

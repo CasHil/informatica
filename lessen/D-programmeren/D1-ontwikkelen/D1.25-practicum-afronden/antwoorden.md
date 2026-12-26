@@ -119,6 +119,10 @@ noor heeft 1 spullen van mij
 - **Slide 3 (T2):** er moet 1 staan; er staat 2.
 - **Slide 11, tops en tips.** Een goede top: "Jullie proef liet meteen zien dat de kassa een onbekend product weigert." Een goede tip: "Bij het gemiddelde zag ik 6.333333333333333; ik had één cijfer achter de komma verwacht." Niet bruikbaar: "leuk gedaan", "kan beter", "meer functies".
 
+## Extra
+
+(I) Het aantal is het aantal menukeuzes (zonder stoppen) drie keer met zichzelf vermenigvuldigd. Bij de uitleenlijst met `t`, `l`, `p` en `a`: 4 × 4 × 4 = 64. Met elke andere invoer erbij zijn het er eindeloos veel, dus alles testen kan niet. Sterke rijtjes beginnen met een keuze die iets verandert en eindigen met een keuze die dat leest, zoals `a`, `l`, `p` of `t`, `a`, `p`.
+
 ## Het beoordelingsmodel
 
 Het practicum levert één cijfer per leerling op. Hoe zwaar dat cijfer meetelt, staat in het PTA van de school en niet hier.

@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "is-het-programma-af",
     "titel": "Een programma afronden",
-    "intro": "Alle tests zijn goed. Is het programma dan af? Klik op **Volgende** en kijk wat er gebeurt als je het één keer echt gebruikt.",
+    "intro": "Alle tests zijn goed. Is het programma dan af? Je ziet de eisen, met bij elke eis een test. Klik op **Start** en gebruik het programma één keer echt.",
     "begrippen": [
       {
         "term": "Eis",
