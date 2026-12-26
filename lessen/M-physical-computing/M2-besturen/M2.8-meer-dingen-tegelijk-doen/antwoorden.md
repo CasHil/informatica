@@ -20,7 +20,7 @@ Rij a tot en met e: (T1).
 Veelgemaakte fouten:
 
 - Bij c `500` als verschil: de leerling vergeet dat `laatste_knipper` bij b is bijgewerkt.
-- Bij d `laatste_knipper` blijft 500: bijwerken vergeten (zelfde fout als moment 1 antwoord B).
+- Bij d `laatste_knipper` blijft 500: bijwerken vergeten (zelfde fout als moment 1 antwoord C).
 - Bij f twee wissels: de leerling denkt dat het programma de gemiste wissel inhaalt. Het programma kijkt alleen naar het verschil met de laatste keer.
 
 ## Opdracht 2

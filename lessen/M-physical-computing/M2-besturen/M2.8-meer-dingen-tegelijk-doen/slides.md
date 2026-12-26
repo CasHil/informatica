@@ -307,8 +307,10 @@ Mondeling erachteraan: "Is `sleep(750)` een toestand?" Goed: nee, `meting_bezig 
 
 # Eerst samen, daarna zelf
 
-- Basis nu: 1f–2c en 3a. Thuis: 2d–2f, 3b–3d.
-- Verdieping nu: 1f–2c en 4. Thuis: 2d–2f, 4, 5.
+Vragen over 1340, variabelen, één seconde en taak A goed? Doe de verdieping. Anders de basis.
+
+- Basis maakt nu 1f, 1g, 2a–2c, 3a. Thuis 2d–2f, 3b–3d.
+- Verdieping maakt nu 1f, 1g, 2a–2c, 4. Thuis 2d–2f, 4, 5.
 - Eerst twee minuten alleen. Vast? Lees een hint.
 - Klaar? Maak opdracht 6.
 
@@ -316,6 +318,7 @@ Mondeling erachteraan: "Is `sleep(750)` een toestand?" Goed: nee, `meting_bezig 
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:36) en ZELFSTANDIG WERKEN (0:36 tot 0:46).
+De route: had je moment 1 tot en met 4 (slide 9, 10, 12 en 16) goed, dan doe je de verdieping. Anders doe je de basis.
 Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij dit programma hoort?" en "Wat is je volgende stap?".
 Eerst opdracht 1: de spoortabel van de lamp. Ik doe rij a (nu 490, laatste 0: nee), we doen rij b samen (nu 500), rij c tot en met e doen ze zelf. Na rij d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en houdt het omhoog.
