@@ -12,7 +12,7 @@ layout: cover
 Hoe zet een getal in de wereld iets aan?
 
 <!--
-Les M1.3. Vorige les: M1.2 Sensoren, van de wereld naar een getal. Volgende les: M1.4 Meten is niet weten.
+Les M1.3. Vorige les: M1.2 Sensoren, van de wereld naar een getal. Volgende les: M1.4 Meetfouten, ruis en ijken.
 Klaarleggen: micro:bits met USB-kabels (of de simulatie met sim_microbit.py en start.py uit M1.1), werkblad M1.3, wisbordjes, exit-tickets. Wie een ledje met weerstand op pin1 heeft, mag hem aansluiten; het hoeft niet.
 -->
 
@@ -327,7 +327,7 @@ layout: end
 
 # Mag je een sensorgetal geloven?
 
-Volgende les: meten is niet weten
+Volgende les: meetfouten
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M1.4. We hebben tot nu toe gedaan alsof elke meting precies klopt. Maar een sensor schommelt, en dat verandert hoe je een drempel kiest.
