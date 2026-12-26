@@ -81,6 +81,8 @@ uitleningen = [
 
 (T2) Eigen antwoord. Controleer dat de vier vormen kloppen, dat de twee lijsten dezelfde volgorde hebben en dat de tabel klopt: twee lijsten en een dictionary bewaren één gegeven niet, een lijst van dictionaries en een tekstbestand bewaren alles.
 
+**c.** (I) Ja, met een derde lijst, zoals `klassen`, in dezelfde volgorde. Haal je uit maar één lijst iets weg, dan schuift de rest op. Namen, klassen en cijfers horen dan bij de verkeerde leerling, en je krijgt geen foutmelding. In een kaart blijft alles bij elkaar.
+
 ## Exit-ticket
 
 1. (R) Doel 2. De klas, of elk ander gegeven dan naam en cijfer. Veelgemaakte fout: "de namen" of "de cijfers".

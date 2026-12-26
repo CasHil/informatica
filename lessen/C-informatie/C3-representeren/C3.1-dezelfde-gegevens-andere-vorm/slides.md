@@ -7,12 +7,12 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren.
 layout: cover
 ---
 
-# Dezelfde gegevens, andere vorm
+# Dezelfde gegevens op verschillende manieren opschrijven
 
-Gegevens representeren
+Dezelfde gegevens, andere vorm. Maakt dat uit?
 
 <!--
-Les C3.1. Vorige les: C2.1 Gegevens herkennen in een situatie Volgende les: C3.2 De beste vorm voor je gegevens kiezen.
+Les C3.1. Vorige les: C2.1 Gegevens herkennen in een situatie. Volgende les: C3.2 De beste vorm voor je gegevens kiezen.
 Klaarleggen: wisbordjes en stiften, werkblad C3.1 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
 Een computer is bij de les niet nodig. Voor wie wil proberen: Python met een leeg Python-bestand.
 -->
@@ -56,7 +56,7 @@ Zeg: "Vandaag zie je wat een vorm kost. Volgende les kies je er een."
 clicks: 3
 ---
 
-# Vier vormen voor dezelfde vier leerlingen
+# Vier vormen, vier leerlingen. Doe opdracht 1a.
 
 <VormenKaart />
 
@@ -90,9 +90,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: dezelfde gegevens in twee vormen
-- Benoemen: wat een vorm niet bewaart
-- Voorspellen: wat er na de lus staat
+- Gegevens in twee vormen opschrijven
+- Zeggen wat een vorm niet bewaart
+- Voorspellen wat er na de lus staat
 
 </Stagger>
 
@@ -188,7 +188,7 @@ clicks: 1
 
 # Je hebt alleen de dictionary met naam en cijfer
 
-Kun je er de lijst met klassen weer van maken?
+Kun je daaruit de klassen weer terughalen?
 
 <Keuze :opties="['Ja, met een lus', 'Ja, met len()', 'Alleen voor Sam', 'Nee, de klassen staan er niet in']" :goed="3" />
 
@@ -243,7 +243,9 @@ Vraag voor de laatste klik: "Wat staat er nu in cijfers?" Dat is de voorspelling
 clicks: 1
 ---
 
-# Wat staat er in klassen?
+# Wat staat er na de lus in klassen?
+
+`leerlingen` heeft nu alle vier de kaarten.
 
 ```python
 klassen = []
@@ -270,7 +272,7 @@ clicks: 1
 `Nachtvuur, Daan Bos, 2019`  
 `Maanbrug, Noor Smit, 2015`
 
-<p>Je bewaart alleen titel en jaar, als dictionary.</p>
+<p>Je bewaart alleen titel en jaar. Welke vraag kun je niet meer beantwoorden? Schrijf er één op.</p>
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -291,23 +293,23 @@ Controle: de dictionary is {"Zomerwind": 2011, "Nachtvuur": 2019, "Maanbrug": 20
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Havo: 3 en 4. Thuis: afmaken
+- Vwo: 3, 5a, 5b, 5c
+- Thuis vwo: 4 en 5d
+- Eerst 2 minuten alleen. Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
-Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Iedereen werkt op papier; typen kan thuis. Vwo maakt opdracht 4 thuis.
+Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5a tot en met 5c ongeveer 6 minuten. Iedereen werkt op papier; typen kan thuis. Vwo maakt opdracht 4 en 5d thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 1. Wat bewaart een lijst met alleen namen en cijfers niet?
 2. Schrijf Sam (4B, 7,5) als kaart en als dictionary van naam naar cijfer.
