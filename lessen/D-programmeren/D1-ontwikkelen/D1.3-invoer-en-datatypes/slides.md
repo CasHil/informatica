@@ -354,6 +354,8 @@ y = y + 1
 print(x, y)
 ```
 
+Klaar? Havo: opdracht 2. Vwo: voorspel 5a.
+
 <div v-click>
 
 Opdracht 1c: schrijf op je wisbordje wat dit programma print.

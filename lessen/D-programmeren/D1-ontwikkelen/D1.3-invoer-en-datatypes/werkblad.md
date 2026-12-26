@@ -14,9 +14,11 @@ Deze tabel heb je bij alle opdrachten nodig.
 
 `input()` geeft altijd tekst terug, ook als de gebruiker cijfers typt.
 
+Reken je met een `float`, dan is de uitkomst ook een `float`: `1.5 + 1` is `2.5`.
+
 ## Opdracht 1: wat zit er in de vakjes?
 
-Bij alle drie de programma's typt de gebruiker **8**. Vul in wat er na elke regel in de vakjes zit. Schrijf tekst met aanhalingstekens (`"8"`) en een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg.
+Bij alle drie de programma's typt de gebruiker **8**. Vul in wat er na elke regel in de vakjes zit. Schrijf tekst met aanhalingstekens (`"8"`) en een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg. Een variabele is een vakje met een naam. Bij `x = ...` rekent Python eerst de rechterkant uit. De uitkomst gaat in vakje `x`.
 
 **a.** Dit programma doen we samen.
 

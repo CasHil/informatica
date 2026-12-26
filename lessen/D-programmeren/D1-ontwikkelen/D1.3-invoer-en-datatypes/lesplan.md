@@ -20,7 +20,9 @@ Aan het eind van de les kan de leerling:
 
 1. met `input()` een vraag aan de gebruiker **schrijven** en het antwoord in een variabele bewaren (toepassen). Je laat het zien in een regel die om invoer vraagt en het antwoord bewaart.
 2. van een waarde het type noemen (`str`, `int` of `float`) en **voorspellen** wat `+` doet met twee teksten, twee getallen of een tekst en een getal (toepassen). Je laat het zien door het type te noemen en de uitvoer op te schrijven.
-3. tekst **omzetten** in een getal met `int()` of `float()`, en een getal in tekst met `str()` (toepassen). Je laat het zien door de omzetting op de goede plek in een programma te zetten.
+3. tekst **omzetten** in een getal met `int()` of `float()` (toepassen). Je laat het zien door de omzetting op de goede plek in een programma te zetten.
+
+`str()` laat je zien; oefenen is extra (opdracht 7).
 
 De doelen komen pas op slide 6, na het programma dat verdubbelt: de klas ziet eerst zelf dat de computer `"15"` en `15` verschillend behandelt.
 
@@ -47,6 +49,8 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12 tot 14: 6 minu
 > **Loopt de les uit?** Zeg op slide 15 alleen: "Voor een kommagetal gebruik je `float()`." `str()` komt dan in opdracht 7. Kort het zelfstandig werken in; wat niet af is, wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
+
+Laat iedereen bij binnenkomst inloggen. Daarna gaat het scherm dicht of uit, tot slide 18. Lukt inloggen niet, dan werkt die leerling met de buur achter één computer. Leg de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
 
 **Slide 2, 3 minuten.** Wat print `a = 5`, `b = a`, `a = a + 1`, `print(a, b)`? Iedereen houdt het wisbordje tegelijk omhoog.
 
@@ -125,7 +129,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je 1c klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, de rest op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk (ongeveer een kwartier): de laatste opdracht van je route en opdracht 6. Wie thuis geen computer heeft, schrijft de programma's op papier en rekent ze na.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, de rest op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk (ongeveer een kwartier): de laatste opdracht van je route en opdracht 6. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -148,7 +152,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Wie moment 5 of 6 fout had, sc
 
 Na de les: vraag 1 goed … %, `str` maar `24` … %, `int` … %, anders … %. Vraag 2 goed … %, `int()` vergeten … %. Heeft minder dan 80% vraag 1 goed, vraag dan bij de ophaalvraag van D1.4 bij elk antwoord welk type in het vakje zit.
 
-**Slide 20, 1 minuut.** Vooruitblik: je programma kan nu getallen vragen, maar alleen optellen. Hoeveel uur is 200 minuten?
+**Slide 20, terwijl je de briefjes ophaalt.** Vooruitblik: je programma kan nu getallen vragen, maar alleen optellen. Hoeveel uur is 200 minuten?
 
 ## Differentiatie havo/vwo
 
@@ -175,5 +179,5 @@ Na de les: vraag 1 goed … %, `str` maar `24` … %, `int` … %, anders … %.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per leerling een wisbordje, stift en exit-briefje.
+- Per leerling een wisbordje, stift en exit-briefje. Naamstokjes.
 - Een computer met Python per leerling voor opdracht 3 tot en met 7.
