@@ -1,4 +1,4 @@
-# Antwoorden M2.5: Practicum, de besturing programmeren en testen
+# Antwoorden M2.5: Eindopdracht besturing 2: programmeren en testen
 
 Alle uitkomsten komen uit de drie uitwerkingen hieronder met `sim_microbit.py` en `scenarios.py` uit M2.4 (gedraaid op 13 december 2026). Dezelfde invoer geeft steeds dezelfde uitkomst.
 
@@ -96,16 +96,24 @@ Slagboom (S2, langste wachttijd in ms):
 
 Ronde 2000 haalt scenario 0 en valt in scenario 1: een enkele run bewijst niets. Dat is het randgeval uit M2.3 en daarom bestaat scenario 1.
 
+**Stap 4, extra.** (I) Bij de kamer wel: in scenario 0 gaat K1 fout bij ronde 6000 (2,8 s buiten) en is hij goed bij ronde 8000 (1,8 s). Het hangt ervan af waar de blik net valt. Bij een ander proces is "niet gevonden" ook goed, als het tweetal de geprobeerde waarden laat zien.
+
 ## Een ingevulde testtabel (kamer)
 
 | nr | soort | wat je verandert of kiest | verwachting | uitkomst | goed? |
 | --- | --- | --- | --- | --- | --- |
 | 1 | gewoon | SCENARIO = 0, ronde 1000 | K1 en K2 goed | K1 0,0; K2 21 | ja |
 | 2 | gewoon | SCENARIO = 0, ronde 3000 | nog steeds goed | K1 0,0; K2 17 | ja |
-| 3 | rand | ronde 5000, de grens uit M2.4 | K3 goed, K1 net goed | K1 0,0; K2 15 | ja |
+| 3 | rand | ronde 5000, de grens uit M2.4 | K1 net goed | K1 0,0; K2 15 | ja |
 | 4 | rand | ronde 6000 | K1 valt waarschijnlijk | K1 2,8 | ja, de eis valt zoals verwacht |
 | 5 | ongeldig | SCENARIO = 2 | K3 goed (verwarming gaat uit) | K3 0,0 | ja |
 | 6 | ongeldig | de `fout`-tak uitzetten | K3 valt, de verwarming blijft aan | K3 150,0 | ja, de eis valt zoals verwacht |
+
+Bij de slagboom ziet de ongeldige test er zo uit:
+
+| soort | wat je verandert of kiest | verwachting | uitkomst | wat het betekent |
+| --- | --- | --- | --- | --- |
+| ongeldig | `auto = 0` | de boom blijft dicht | S3 fout: 3 auto's wachten nog | de besturing merkt de storing niet |
 
 Een test waarvan de uitkomst afwijkt van de verwachting, is een **gevonden fout**, geen mislukte test. Eis: de verwachting staat er vóór de uitkomst.
 
@@ -124,7 +132,7 @@ Een test waarvan de uitkomst afwijkt van de verwachting, is een **gevonden fout*
 
 **Mijlpaal 3: de besturing draait.** Een buurtweetal tekent af als: `SCENARIO = 0` draait zonder foutmelding; alle eisen die de toets noemt zijn goed; elke pijl van het diagram is terug te vinden als `if` of `elif` (de tabel van stap 1b). De toets is hier de scheidsrechter.
 
-**Mijlpaal 4: de proefronde is getest.** Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; `SCENARIO = 2` gedraaid; elke leerling heeft een regelvraag beantwoord.
+**Mijlpaal 4: de proefronde is getest.** Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; `SCENARIO = 2` gedraaid; per tweetal is één regelvraag beantwoord (de andere leerling volgt in M2.6).
 
 ### De regelvragen
 
@@ -144,9 +152,9 @@ Niveaus voor de regelvraag (0 tot 3): 0 kan het niet; 1 leest voor; 2 legt uit w
 | Moment | Slide | Goed | Fout betekent |
 | --- | --- | --- | --- |
 | Ophaalvraag | 2 | A (21,5) | B: vermenigvuldigd; C: omrekening vergeten; D: de factor zelf |
-| 1 | 8 | C (open) | B: niet gerekend of start niet afgetrokken; A: "if not deur" verkeerd gelezen; D: verwart met de kamer |
+| 1 | 8 | C (open) | B: niet gerekend of start niet afgetrokken; A: "if deur == 0" verkeerd gelezen; D: verwart met de kamer |
 | 2 | 8 | Nee | Ja: sensorwaarde en variabele `toestand` door elkaar gehaald |
-| 3 | 10 | B (precies 3000 ms) | A, D: gewoon geval; C: ongeldig geval |
+| 3 | 10 | B (precies 12 s aan) | A, D: niet op de grens; C: ongeldig geval |
 | 4 | 12 | D (je weet niet welke aanpassing hielp) | A: snelheid als winst; B, C: de fout buiten de eigen aanpassing gezocht |
 
 ## Het exit-ticket

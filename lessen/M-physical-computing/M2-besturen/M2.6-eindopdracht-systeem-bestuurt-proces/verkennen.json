@@ -3,7 +3,7 @@
     "component": "TweeDagen",
     "slug": "een-robuuste-besturing",
     "titel": "Een robuuste besturing",
-    "intro": "Een slagboom gaat open voor elke auto, en een auto mag hoogstens 3,5 seconde wachten. De boom heeft 2000 ms nodig om open te gaan, en het programma kijkt na elke sleep van 2000 ms of er een auto staat. Links zie je een oefendag met drie auto's, rechts een andere dag met vijf. Ga met **Volgende** door de stappen.",
+    "intro": "Haalt deze slagboom de deadline ook op een andere dag? De boom opent in 2000 ms en het programma slaapt steeds 2000 ms. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Deadline",

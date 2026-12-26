@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.5 Practicum: de besturing programmeren en testen"
+title: "M2.5 Eindopdracht besturing 2: programmeren en testen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# De besturing programmeren
+# Eindopdracht besturing 2
 
-Practicum in drie lessen. Les 2: programmeren en testen
+Je programma draait. Maar doet het ook wat moet?
 
 <!--
 Les M2.5, de tweede van drie practicumlessen. Vorige les: eisen, model en opstelling (M2.4). Volgende les: afronden en laten zien (M2.6).
@@ -50,7 +50,7 @@ clicks: 8
 ONTDEKKEN (0:03 tot 0:09). Bedien deze slide in het venster dat de klas ziet. De klas voorspelt eerst, dan klik ik.
 De klas kent het diagram van de kamer uit M2.4: aan onder 19,5 graden, uit boven 20,5. Zeven metingen na elkaar. Links een besturing die alleen naar de meting kijkt (aan onder 20), rechts een besturing die het diagram volgt.
 Klik 1 en 2: meting 19,4 en 19,8. Links: aan, aan. Rechts: aan, aan. Geen verschil.
-Voor klik 3 vraag ik: "Meting 3 is 20,2. Staat de verwarming aan of uit? Wisbordje A of B." Links is het uit (20,2 is niet onder 20). Rechts blijft hij aan: hij is pas uit boven 20,5. Dan klik ik (klik 3) en laat ik zien dat de twee kolommen nu verschillen: dat is al een eerste verrassing.
+Voor klik 3 vraag ik: "Meting 3 is 20,2. Staat de verwarming aan of uit? Schrijf 'aan' of 'uit' op je wisbordje." Links is het uit (20,2 is niet onder 20). Rechts blijft hij aan: hij is pas uit boven 20,5. Dan klik ik (klik 3) en laat ik zien dat de twee kolommen nu verschillen: dat is al een eerste verrassing.
 Klik 4 tot en met 7: 20,6 (uit), 20,2 (uit, rechts nog steeds uit), 19,8 (links aan, rechts nog uit) en 19,4 (aan). Voor klik 6 vraag ik opnieuw: "19,8: aan of uit?" Eerder was het aan, nu uit.
 Klik 8: de rijen met een verschil zijn geel. "Dezelfde meting, twee antwoorden. Wat weet de besturing rechts wat die links niet weet?" Antwoord: wat er in de vorige metingen gebeurde.
 Ik zeg waarop de klas let: de gele rijen. Een leerling verklaart in eigen woorden waarom dezelfde meting twee antwoorden geeft.
@@ -77,9 +77,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: elke pijl wordt een regel
-- Testen: zes tests, verwachting vooraf
-- Inperken: één ding veranderen, getal vergelijken
+- Je toestandsdiagram omzetten naar een programma
+- Je besturing testen met een verwachting vooraf
+- Een fout inperken, één verandering per keer
 
 </Stagger>
 
@@ -96,7 +96,7 @@ Waarom dit ertoe doet: een besturing die vaak schakelt of te laat reageert is sl
 <Practicumroute :nu="2" />
 
 <!--
-DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 3 en 4. Mijlpaal 3: de besturing draait en haalt de eisen van de oefenronde. Een buurtweetal tekent af. Mijlpaal 4: de proefronde is getest, de tabel is ingevuld, en ik stel jullie allebei een vraag over een regel. Als mijlpaal 4 vandaag niet af komt, doen we hem aan het begin van M2.6.
+DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 3 en 4. Mijlpaal 3: de besturing draait en haalt de eisen van de oefenronde. Een buurtweetal tekent af. Mijlpaal 4: de proefronde is getest, de tabel is ingevuld, en ik stel elk tweetal één vraag over een regel. De ander krijgt zijn vraag in de volgende les. Als mijlpaal 4 vandaag niet af komt, doen we hem aan het begin van M2.6.
 Mijlpaal 2 uit M2.4 die nog openstaat: ik kom langs terwijl jullie het geraamte invullen.
 -->
 
@@ -110,7 +110,7 @@ clicks: 13
 const code = `toestand = "dicht"
 while True:
     deur = pin0.read_digital()
-    if not deur:
+    if deur == 0:
         toestand = "dicht"
     elif toestand == "dicht":
         toestand = "open"
@@ -157,15 +157,15 @@ Let op: regel 3 en regel 11 gelden in elke ronde; de rondes ertussen sla ik over
 clicks: 1
 ---
 
-# De toestand is open, start is 500, de tijd is 3000
+# Wat is de toestand na deze ronde?
 
-De deur is nog open. Wat is de toestand na deze ronde?
+Het alarm gaat na 3000 ms. De toestand is open, start is 500 en de tijd is 3000. De deur is open.
 
 <Keuze :opties="['dicht', 'alarm', 'open', 'fout']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:17 tot 0:19). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: 3000 min 500 is 2500, minder dan 3000. De eerste voorwaarde (deur dicht) geldt niet, de tweede (toestand dicht) ook niet, de derde (3000 ms voorbij) nog niet. De toestand blijft open.
-Wie B kiest, vergelijkt 3000 met 3000 zonder start af te trekken. Wie A kiest, leest "if not deur" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
+Wie B kiest, vergelijkt 3000 met 3000 zonder start af te trekken. Wie A kiest, leest "if deur == 0" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, klik 7 en 8, en doe ik deze ronde op het bord.
 CONTROLE 2 (mondeling op wisbordjes, doel 1): "De thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee?" Goed: nee. 19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit.
 -->
@@ -195,13 +195,15 @@ Elke eis uit M2.4 krijgt zo'n rij in de testtabel van het werkblad. De verwachti
 clicks: 1
 ---
 
-# Welke test is een randgeval bij een alarm na 3000 ms?
+# Welke test is een randgeval?
 
-<Keuze :opties="['De deur 1 s open', 'De deur precies 3000 ms open', 'De kabel van de sensor zit los', 'De deur 10 s open']" :goed="1" />
+De pomp mag hoogstens 12 s aan.
+
+<Keuze :opties="['4 s aan', 'precies 12 s aan', 'de kabel van de sensor zit los', '30 s aan']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:22 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Goed is B: precies op de grens.
-Wie A of D kiest, noemt een gewoon geval. Wie C kiest, noemt een ongeldig geval: een storing.
+Wie A of D kiest, noemt een geval dat niet op de grens zit. Wie C kiest, noemt een ongeldig geval: een storing.
 Vervolgvraag: "Wat is het randgeval voor jullie proces?" Kamer: ronde 5000 of 6000 (K1 valt dan); plantenbak: ronde 6000 (pompbeurt van 12 s); slagboom: ronde 1500 of 2000 (deadline).
 Heeft minder dan 80% het goed, dan vraag ik bij elke optie: "Waar zit dit tegenover de grens?"
 -->
@@ -223,7 +225,7 @@ UITLEG stap 3 (0:23 tot 0:26). Eén idee: bij een fout in de toets verander je �
 Stand 0: de toets zegt FOUT bij K2: 115 keer schakelen (het rapport staat onder de samenvatting). Waar zit het zoekgebied? In de twee getallen die bepalen wanneer de verwarming wisselt: ONDER en BOVEN. Dat is inperken (D2.2).
 Voor klik 1 zeg ik: "Ik verander alleen BOVEN naar 20,5. Wat verwachten jullie? Beter of slechter?" Klik: 57. Beter. Ik zeg waarop de klas let: het getal bij K2. Een leerling verklaart waarom één verandering tegelijk laat zien wat die deed.
 Voor klik 2 zeg ik: "Nu ook ONDER." Klik: 21. Goed.
-Ik zeg: "Als ik beide tegelijk had veranderd, wist ik niet dat BOVEN al 58 keer schakelen bespaarde en ONDER de rest. Ik zou niet weten wat ik moet onthouden voor het volgende proces."
+Na controle 4 zeg ik: "BOVEN bespaarde 58 keer schakelen en ONDER de rest. Dat weet ik alleen omdat ik ze los veranderde."
 De getallen komen uit scenarios.py, scenario 0 van de kamer.
 -->
 
@@ -247,18 +249,18 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog een keer zien en vraag i
 
 # Programmeer en test nu zelf
 
-- Wat: stap 1, 2 en 3
-- Hoe: tweetal, eerste twee minuten zonder hulp
-- Vast? Eerst het buurtweetal, dan ik
-- Klaar? Logboek, vwo ook stap 4
+- Maak in je tweetal stap 1, 2 en 3.
+- Thuis maak je af. Vwo ook stap 4.
+- Eerst twee minuten zelf. Daarna een hint.
+- Klaar? Vul je logboek in.
 
 <Timer :minuten="19" />
 
 <!--
 PRACTICUM (0:27 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Zo niet, dan doe ik eerst één voorbeeld klassikaal.
-Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek; vwo doet ook stap 4, de ronde onderzoeken).
+Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan het buurtweetal, dan ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek; vwo doet ook stap 4, de ronde onderzoeken).
 Ik loop rond met vragen over de aanpak: "Van welke toestand vertrekt deze pijl, en wat moet de sensor dan zien?" en "Hoe controleer je dat?".
-Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; zie lesplan).
+Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik teken af terwijl ik rondloop, vanaf 0:35, met één regelvraag per tweetal over een regel die de ander typte; de andere leerling krijgt zijn vraag in M2.6; zie lesplan).
 Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario 0; om 0:40 begint elk tweetal aan de testtabel; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
 
@@ -267,8 +269,8 @@ Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario
 # Wat neem je mee uit deze les?
 
 1. Welke regel code hoort bij een pijl uit jullie diagram?
-2. Schrijf één test op: soort, invoer, verwachting, uitkomst
-3. Wat veranderde je, en wat deed dat?
+2. Schrijf één test op. Wat verwachtte je, wat kwam eruit?
+3. Wat veranderde je, en wat deed dat met de toets?
 4. Wat is nog onduidelijk?
 
 <!--
@@ -283,7 +285,7 @@ layout: end
 
 # Volgende les: de toets en de demo
 
-Eindopdracht afronden
+Je maakt de eindopdracht af
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M2.6. In de volgende les draait jullie besturing op een andere dag en met een storing (de toets). Daarna verbeteren jullie wat fout is en laten jullie het zien. Neem het werkblad, het programma en de testtabel mee.
