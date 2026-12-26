@@ -12,7 +12,7 @@ layout: cover
 Eén feit, één plek
 
 <!--
-Les H1.4. Vorige les: H1.3 (van model naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
+Les H1.4. Vorige les: H1.3 (van ER-diagram naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.4 (één per leerling, met de uitleenlijst erop) en exit-tickets. Alles gaat op papier, dus er zijn vandaag geen computers nodig.
 -->
 
