@@ -132,6 +132,7 @@ CONTROLE 2 (0:15 tot 0:16.30). Wisbordjes, tegelijk omhoog.
 Goed is C: ik zet drie spullen in de lijst en verwacht drie regels met 1, 2 en 3.
 Wie A of B kiest, schrijft een wens. Daar bedenk je geen invoer met een verwachte uitkomst bij.
 Wie D kiest, zegt hoe de code eruitziet. Een eis zegt wat de gebruiker merkt.
+Wie klaar is, maakt van A een eis die je wel kunt testen.
 Minder dan 80% goed: bij elke optie samen de vraag "Welke invoer geef ik, en wat moet ik dan zien?"
 -->
 
@@ -157,13 +158,13 @@ Minder dan 80% goed: terug naar slide 3, bij elke wens de vraag "Wat kun je met 
 - Werkblad stap 1 en 2, in je tweetal
 - Eerste twee minuten: geen hulp
 - Vast? Eerst een ander tweetal, dan ik
-- Klaar? Schrijf bij elke eis een test
+- Klaar? Per eis een test. Vwo: ook een randgeval
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:30). Werkblad stap 1 en 2. Nog niemand typt.
-Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken af) en klaar (bij elke eis een test).
+Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken af) en klaar (bij elke eis een test; vwo ook een randgeval).
 Ik loop langs elk tweetal, een halve minuut per tafel. Mijn vraag: "Kunnen jullie deze kern in één les bouwen?" Bij twijfel schuif ik een eis door naar de uitbreidingen. Paraaf bij "idee en kern".
 Om 0:22 heeft elk tweetal een idee. Wie twijfelt, krijgt van mij het idee dat het dichtst bij hun gesprek ligt.
 Eigen idee: alleen tekst (input en print), een kern van drie eisen, gegevens in een lijst of dictionary. Anders kiezen uit het menu.

@@ -20,16 +20,16 @@ Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwe
 | --- | --- | --- | --- |
 | D1.22 | Idee, eisen en ontwerp | 1: het ontwerp is goedgekeurd | jij |
 | D1.23 | De kern bouwen en testen | 2: het geraamte draait | een buurtweetal |
-| | | 3: de kern werkt en is getest | jij, met een regelvraag aan elke leerling |
-| D1.24 | Uitbreiden en opknappen | 4: één uitbreiding werkt, alle tests zijn opnieuw gedaan | jij, met een regelvraag aan elke leerling |
+| | | 3: de kern werkt en is getest | een buurtweetal |
+| D1.24 | Uitbreiden en opknappen | 4: één uitbreiding werkt, alle tests zijn opnieuw gedaan | een buurtweetal |
 | D1.25 | Afronden, presenteren en terugkijken | 5: ingeleverd en gedemonstreerd | jij |
 
 **Voor de les.**
 
 1. Deel de tweetallen in, op ongeveer gelijk tempo, en hang de lijst bij de deur. Bij een oneven aantal werkt één leerling alleen, met dezelfde eisen. Geen drietallen: de derde kijkt dan toe.
-2. Beslis of de leerlingen een AI-hulp mogen gebruiken (helemaal niet, of alleen voor uitleg zonder code over te nemen). De weging staat op het werkblad; meer over de beoordeling en het gesprek staat in het lesplan van D1.25.
+2. Beslis of de leerlingen een AI-hulp mogen gebruiken (helemaal niet, of alleen voor uitleg zonder code over te nemen). Mijn advies voor een eerste programma: niet gebruiken. Meer hierover staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md), onder "Eigen werk, plagiaat en AI-hulp".
 
-Zeventig procent van het cijfer is voor het tweetal samen. Dertig procent is individueel: twee regelvragen bij mijlpaal 3 en 4 (één over code die de ander typte), het logboek en de demo. Wie zijn code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
+Zeventig procent van het cijfer is voor het tweetal samen. Dertig procent is individueel: één regelvraag, de uitleg van een functie van je partner, het logboek en de demo. De regelvraag stel je ergens in D1.23 tot en met D1.25. Wie zijn code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
 
 ## Leerdoelen
 
@@ -203,7 +203,7 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma). Stap 1 tot en met 6 vult een tweetal samen in op één werkblad met twee namen; de ander maakt er een foto van. Zo gaat het alle vier de lessen. Logboek, meldingen, tops en tips en het terugkijken schrijft ieder op zijn eigen blad.
 - De lijst met tweetallen bij de deur.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes en een pen om af te tekenen.
 - Geen computers. De kaart van `random` en `math` uit D1.21 mag erbij.

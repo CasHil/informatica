@@ -10,7 +10,7 @@ Naam: ............................................  Klas: ..............  Partne
 
 Je bouwt in vier lessen met z'n tweeën een eigen programma in Python. Het programma werkt met tekst: `input` en `print`. Alleen werken kan als je dat met je docent afspreekt; de eisen blijven dan hetzelfde.
 
-| Les | Wat je doet | Mijlpaal: een punt waar je docent controleert |
+| Les | Wat je doet | Mijlpaal: een punt waar iemand controleert |
 | --- | --- | --- |
 | 1 (vandaag) | Idee, eisen en ontwerp | 1: het ontwerp is goedgekeurd |
 | 2 | De kern bouwen en testen | 2: het geraamte draait (je hoofdprogramma met voorlopige versies). 3: de kern werkt |
@@ -50,7 +50,7 @@ Welk idee je ook kiest, je programma voldoet aan deze eisen.
 
 1. Hulp vragen om iets te **begrijpen** mag altijd: aan je docent, een klasgenoot, de documentatie. Of je daarvoor ook een AI-hulp mag gebruiken, hoor je van je docent.
 2. Code van iemand anders of van een AI-hulp neem je **niet** over. Vind je ergens een kort stukje dat je wilt gebruiken (hoogstens vijf regels), dan zet je in je logboek waar het vandaan komt.
-3. Je moet **elke regel** van je programma kunnen uitleggen, ook de regels die je partner typte. Bij mijlpaal 3 en 4 stelt je docent jou een vraag over een regel. Wat je niet kunt uitleggen, telt niet mee.
+3. Je moet **elke regel** van je programma kunnen uitleggen, ook de regels die je partner typte. Tijdens het bouwen stelt je docent jou een vraag over een regel van je partner. Wat je niet kunt uitleggen, telt niet mee.
 
 ## Het menu
 
@@ -66,7 +66,11 @@ Kies één idee of bedenk zelf iets. De uitleenlijst uit de les mag je niet kiez
 | 6 | **Tekstavontuur.** De speler kiest zijn weg door een verhaal. | drie plekken, op elke plek een keuze, een rugzak met voorwerpen, winnen of verliezen | levens of punten, toeval, meer plekken, de afloop bewaren |
 | 7 | **Eigen idee.** | drie eisen, in één les te bouwen | |
 
+Vwo: bij idee 5 en 6 heb je niet vanzelf een lijst van dictionaries. Bedenk er een, bijvoorbeeld de spelers met hun punten, of de plekken in je verhaal.
+
 Een eigen idee wordt goedgekeurd als je drie keer ja zegt. Werkt het met alleen tekst? Is de kern in één les te bouwen? Heb je een lijst of een dictionary nodig?
+
+> **Wie schrijft wat?** Stap 1 tot en met 6 vul je samen in, op één werkblad met twee namen. De ander maakt er een foto van. Dat doe je alle vier de lessen zo. Logboek, meldingen, tops en tips en het terugkijken schrijft ieder op zijn eigen werkblad.
 
 ## Stap 1: ons idee
 
@@ -131,10 +135,11 @@ Teken de boom: bovenaan je programma, daaronder de deeltaken. Elke deeltaak begi
 
 ## Stap 5: de functiekaarten
 
-Laat een functie alleen iets zien en komt er niets uit, schrijf dan bij "eruit": niets, laat zien.
+Zet een functie alleen iets op het scherm en geeft hij niets terug? Schrijf dan bij "eruit": niets, laat zien.
 
 | naam van de functie | erin (parameters) | eruit (return) | bij welke eis? | wie typt hem? |
 | --- | --- | --- | --- | --- |
+| voorbeeld: `tel_spullen` | de lijst, een naam | een getal | K3 | Noor |
 | | | | | |
 | | | | | |
 | | | | | |
