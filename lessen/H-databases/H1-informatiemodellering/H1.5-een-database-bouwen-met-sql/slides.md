@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodel
 layout: cover
 ---
 
-# Van papier naar database
+# Een database bouwen met SQL
 
-Een database bouwen met SQL
+Je model staat op papier. Wat zeg je tegen de computer?
 
 <!--
 Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (regels bewaken: sleutels en beperkingen).
@@ -51,10 +51,10 @@ Daarna zeg ik: "In C5 stonden de tabellen er al. Vandaag bouwen jullie ze zelf, 
 | 2 | Noor | 4V |
 | 3 | Daan | 4H |
 
-Schrijf op wat de computer moet doen om deze tabel te maken.
+Wat moet de computer doen om deze tabel te maken? Schrijf op een blaadje, één stap per regel.
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 1, in tweetallen, twee minuten schrijven. De computer weet niets: geen tabel, geen kolommen.
+ONTDEKKEN (0:03 tot 0:07). In tweetallen, twee minuten schrijven op een blaadje. Het werkblad deel ik pas na slide 5 uit, want daar staat de SQL al op. De computer weet niets: geen tabel, geen kolommen.
 Ik zeg: "Jullie schrijven stappen op, in gewone woorden. Eén regel per stap. Wat moet de computer eerst weten?"
 Ik loop rond en noem nog niets over CREATE of INSERT. Vragen die helpen: "Weet de computer al dat er een tabel leden is?" "Weet hij dat naam tekst is en lid_id een getal?"
 Ik laat twee tweetallen voorlezen. Bijna altijd staat er: eerst de tabel met zijn kolommen, dan de rijen. Noemt iemand "kolomtypes", dan noteer ik dat.
@@ -101,9 +101,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een CREATE TABLE die werkt
-- Toevoegen: rijen, en de foutmelding lezen
-- Controleren: komen alle tien rijen terug?
+- Een tabel maken met CREATE TABLE
+- Rijen toevoegen en foutmeldingen lezen
+- Controleren dat alle tien rijen terugkomen
 
 </Stagger>
 
@@ -187,7 +187,7 @@ clicks: 1
 
 # Welke INSERT klopt voor boeken?
 
-boeken(boek_id, titel, schrijver)
+De tabel is boeken(boek_id, titel, schrijver).
 
 <Keuze :opties="['INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, De Gouden Kaart, Mila Vos);', 'INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\', \'Mila Vos\');', 'INSERT INTO boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\');', 'INSERT boeken (boek_id, titel, schrijver) VALUES (1, \'De Gouden Kaart\', \'Mila Vos\');']" :goed="1" />
 
@@ -223,7 +223,7 @@ Ik zeg erbij dat je de melding altijd van voren naar achteren leest: welke tabel
 clicks: 1
 ---
 
-# Welke fout meldt: no such table: boeken?
+# Wat betekent no such table: boeken?
 
 <Keuze :opties="['Een kolom heet anders', 'Je gaf te weinig waarden', 'Een waarde mist aanhalingstekens', 'De tabel boeken bestaat nog niet, of heet anders']" :goed="3" />
 
@@ -271,9 +271,9 @@ import { check } from './components/sql.json'
 UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: de controle uit H1.4, nu met SQL. Je koppelt vier tabellen met JOIN en kijkt of de oorspronkelijke lijst terugkomt.
 Verbinding: dezelfde controle als in H1.4, nu met SQL, en dezelfde JOIN als in C5.4.
 Klik 0: leeg (de database met vier tabellen staat er, niet getoond). "In H1.4 vroegen jullie: kan ik bestelling 3 nog helemaal teruglezen? Nu doen we dat voor alle 10 uitleningen tegelijk."
-Klik 1: de query. De leerlingen schrijven hem niet zelf: het is een keten van JOINs zoals in C5.4, met één JOIN erbij. Ik lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
+Klik 1: de zoekopdracht. De leerlingen schrijven hem niet zelf: het is een keten van JOINs zoals in C5.4, met één JOIN erbij. Ik lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
 Klik 2: de uitkomst. "Tien rijen. Vergelijk met de lijst van H1.4: elke rij klopt." Ik wijs op Tim Ouwens bij nr 4 en op de mentor: Jansen, De Wit.
-Zelf zo'n query met vier tabellen bedenken hoort er niet bij (de query staat op het werkblad).
+Zelf zo'n zoekopdracht met vier tabellen bedenken hoort er niet bij (hij staat op het werkblad).
 -->
 
 ---
@@ -284,14 +284,14 @@ clicks: 1
 
 Wat is waarschijnlijk mis?
 
-<Keuze :opties="['Er staat een rij te veel in leden', 'Een uitlening wijst naar een lid of boek dat niet bestaat', 'De query is te lang', 'SQLite laat altijd één rij weg']" :goed="1" />
+<Keuze :opties="['Er staat een rij te veel in leden', 'Een uitlening wijst naar een lid of boek dat niet bestaat', 'De zoekopdracht is te lang', 'SQLite laat altijd één rij weg']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes. Daarna klik ik.
 Goed: B. Een JOIN houdt alleen rijen over die een partner hebben (C5.4). Een uitlening met lid_id 9 verdwijnt, als er geen lid 9 is. Dat zie je dus pas als je telt.
 Wie A kiest: een rij te veel in leden zou het aantal niet verkleinen. Wie C kiest, denkt dat de lengte iets doet. Wie D gelooft in toeval.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en lezen we de JOIN-regel: "alleen rijen met een partner."
-Daarna zeg ik: "Vandaag controleren we dit met de query. In H1.6 zorgen we dat de database zo'n rij niet eens accepteert."
+Daarna zeg ik: "Vandaag controleren we dit met de zoekopdracht. In H1.6 zorgen we dat de database zo'n rij niet eens accepteert."
 -->
 
 ---
@@ -302,6 +302,8 @@ Daarna zeg ik: "Vandaag controleren we dit met de query. In H1.6 zorgen we dat d
 2. Wij: `CREATE TABLE klassen` en twee rijen
 3. Jij: `CREATE TABLE leden`, twee rijen
 4. Typ `@leden_rest.sql` en dan `tabellen`
+
+Dit is opdracht 2 en 3 op je werkblad.
 
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen, met een foute opdracht die ze herstellen) en 3 (leden, alleen). Computers aan.
@@ -319,13 +321,11 @@ Is minder dan 80% van de leerlingen na 3 minuten bij regel 4? Dan laat ik regel 
 - Havo: 4 en 5a tot en met 5d
 - Vwo: 4, 5a tot en met 5d en 6a
 - Eerste twee minuten zonder hulp
-- Vast? Lees de melding, dan je buur, dan ik
+- Vast? Lees de melding, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Opdracht 7.
 
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Thuis havo: 5e tot en met 5g en 7a. Thuis vwo: 5e tot en met 5g, 6b, 6c en 7.
 
 <Timer :minuten="9" />
 
@@ -343,7 +343,7 @@ Huiswerk: havo opdracht 5e tot en met 5g en 7a, vwo opdracht 5e tot en met 5g, 6
 # Wat neem je mee uit deze les?
 
 1. Schrijf de opdracht die `concerten(concert, datum)` maakt
-2. Voeg de rij Zomerfestival, 2026-07-04 toe
+2. Schrijf de opdracht die de rij Zomerfestival, 2026-07-04 toevoegt
 3. Wat snap je nog niet helemaal?
 
 <!--
@@ -360,7 +360,7 @@ layout: end
 
 # Wat als de database een foute rij weigert?
 
-Volgende les: sleutels en beperkingen
+Volgende les: sleutels en regels
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.6. Vandaag accepteerde de database elke rij die de opdracht goed schreef, ook een uitlening van lid 9, dat niet bestaat. Volgende les leren jullie de database regels mee te geven, zodat hij zo'n rij weigert.

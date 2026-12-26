@@ -2,9 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zet tabellen van papier in een database op de computer en controleert of alles klopt.
+
 Je bouwt de database van de schoolbieb uit de vorige les: vier tabellen. Je docent deelt `bouw.py` en drie bestanden uit: `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`. Zet ze in één map en start `bouw.py` (bijvoorbeeld in Thonny).
 
-Achter `sql>` typ je een opdracht, met een puntkomma aan het eind. Verder kun je typen:
+Achter `sql>` typ je een SQL-opdracht, met een puntkomma aan het eind. Verder kun je typen:
 
 | je typt | wat het doet |
 | --- | --- |
@@ -12,27 +14,15 @@ Achter `sql>` typ je een opdracht, met een puntkomma aan het eind. Verder kun je
 | `@leden_rest.sql` | voert alle opdrachten in dat bestand uit |
 | `nieuw` | gooit de hele database weg, zodat je opnieuw kunt beginnen |
 
-## Opdracht 1: wat moet een lege computer weten?
+## Opdracht 1: welke SQL-opdracht hoort bij jouw stap?
 
-De computer weet nog niets. Schrijf in gewone woorden op wat hij moet doen om deze tabel te maken. Schrijf één stap per regel.
-
-| lid_id | naam | klas |
-| --- | --- | --- |
-| 1 | Sam | 4H |
-| 2 | Noor | 4V |
-| 3 | Daan | 4H |
-
-.........................................................................................................
-
-.........................................................................................................
-
-.........................................................................................................
+Aan het begin van de les schreef je stappen op een blaadje. Zet bij elke stap op je blaadje `CREATE TABLE` of `INSERT INTO`.
 
 ## Opdracht 2: maak samen de tabel klassen
 
 De tabel `klassen` heeft de kolommen `klas` (tekst, de sleutel) en `mentor` (tekst).
 
-**a.** Vul aan:
+**a.** Vul aan en typ de opdracht in:
 
 ```sql
 CREATE TABLE klassen (klas ........ PRIMARY KEY, mentor ........);
@@ -44,7 +34,11 @@ CREATE TABLE klassen (klas ........ PRIMARY KEY, mentor ........);
 INSERT INTO klassen VALUES ('4H', Jansen);
 ```
 
-Voorspel eerst wat de computer meldt. Typ de opdracht daarna. Schrijf de opdracht op die wel werkt.
+Voorspel eerst wat de computer meldt.
+
+Voorspelling: ...........................................................................................
+
+Typ de opdracht. Schrijf daarna de opdracht op die wel werkt.
 
 .........................................................................................................
 
@@ -74,7 +68,7 @@ De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (te
 
 .........................................................................................................
 
-**b.** Schrijf de opdrachten voor de rijen 1 en 2. Voeg daarna de rijen 3 tot en met 5 toe met `@leden_rest.sql`.
+**b.** Schrijf de opdrachten voor de rijen 1 en 2 en typ ze. Voeg daarna de rijen 3 tot en met 5 toe met `@leden_rest.sql`.
 
 .........................................................................................................
 
@@ -92,7 +86,7 @@ De tabel `boeken` heeft de kolommen `boek_id` (heel getal, de sleutel), `titel` 
 
 .........................................................................................................
 
-**b.** Schrijf de opdrachten voor de rijen (1, De Gouden Kaart, Mila Vos) en (2, Nachtvlucht, Joris Kok). Voeg daarna de rest toe met `@boeken_rest.sql`.
+**b.** Schrijf de opdrachten voor de rijen (1, De Gouden Kaart, Mila Vos) en (2, Nachtvlucht, Joris Kok) en typ ze. Voeg daarna de rest toe met `@boeken_rest.sql`.
 
 .........................................................................................................
 
@@ -112,7 +106,7 @@ De tabel `boeken` heeft de kolommen `boek_id` (heel getal, de sleutel), `titel` 
 
 klassen: ........  leden: ........  boeken: ........  uitleningen: ........
 
-**c.** Deze query zet de vier tabellen weer aan elkaar. Typ hem over.
+**c.** Deze zoekopdracht zet de vier tabellen weer aan elkaar. Typ hem over.
 
 ```sql
 SELECT uitleningen.uitleen_id, leden.naam, leden.klas, klassen.mentor,
@@ -128,7 +122,7 @@ Hoeveel rijen komen eruit? ........ Wat staat er bij uitlening 4?
 
 naam: ........................  titel: ........................  schrijver: ........................
 
-**d.** Vergelijk de uitkomst met de uitleenlijst uit de vorige les. Is er iets verloren gegaan?
+**d.** De uitleenlijst uit de vorige les had 10 uitleningen. Is er bij het splitsen iets verloren gegaan? Leg uit hoe je dat ziet.
 
 .........................................................................................................
 
@@ -136,9 +130,9 @@ naam: ........................  titel: ........................  schrijver: ....
 
 .........................................................................................................
 
-**f.** Hoeveel rijen telt `uitleningen` nu? En hoeveel rijen geeft de query van c nu?
+**f.** Hoeveel rijen telt `uitleningen` nu? En hoeveel rijen geeft de zoekopdracht van c nu?
 
-`uitleningen`: ........  de query: ........
+`uitleningen`: ........  de zoekopdracht: ........
 
 **g.** Leg het verschil uit.
 
@@ -148,7 +142,7 @@ naam: ........................  titel: ........................  schrijver: ....
 
 Mevrouw Bakker wordt de nieuwe mentor van 4H. In de vorige les moest je dat in zes rijen van de uitleenlijst aanpassen.
 
-**a.** `UPDATE` past bestaande rijen aan. Typ `UPDATE klassen SET mentor = 'Bakker' WHERE klas = '4H';` en daarna de query van opdracht 5c. Bij hoeveel uitleningen staat nu Bakker? En hoeveel rijen heb je zelf veranderd?
+**a.** `UPDATE` past bestaande rijen aan. Typ `UPDATE klassen SET mentor = 'Bakker' WHERE klas = '4H';` en daarna de zoekopdracht van opdracht 5c. Bij hoeveel uitleningen staat nu Bakker? En hoeveel rijen heb je zelf veranderd?
 
 Uitleningen met Bakker: ........  Zelf veranderd: ........
 
@@ -188,8 +182,33 @@ In de vorige les maakte je deze tabellen: `kaartjes(kaart, bezoeker, concert)`, 
 
 .........................................................................................................
 
-**b.** (vwo) Schrijf een query die per kaartje het nummer, de bezoeker, het adres, het concert en de datum toont.
+**b.** (vwo) Schrijf een zoekopdracht die per kaartje het nummer, de bezoeker, het adres, het concert en de datum toont.
 
 .........................................................................................................
 
 .........................................................................................................
+
+**c.** (extra) Bestaat er een geval waarin deze zoekopdracht méér rijen geeft dan er kaartjes zijn? Bedenk hoe, en probeer het uit.
+
+```sql
+SELECT * FROM kaartjes JOIN concerten ON kaartjes.concert = concerten.concert;
+```
+
+.........................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 2, hint 1.** Kijk bij a in de tekst boven de vraag. Wat voor soort waarde is `klas`?
+- **Opdracht 2, hint 2.** Vergelijk bij b `'4H'` met `Jansen`. Wat staat er om het ene wel en om het andere niet?
+- **Opdracht 3, hint 1.** Kijk naar je opdracht voor `klassen`. Welke delen veranderen voor `leden`?
+- **Opdracht 3, hint 2.** De eerste regel begint zo: `CREATE TABLE leden (lid_id INTEGER PRIMARY KEY,`.
+- **Opdracht 4, hint 1.** Tel hoeveel kolommen `boeken` heeft. Zoveel waarden heeft elke rij.
+- **Opdracht 4, hint 2.** Zie je `no such column`? Kijk dan of elke tekst tussen enkele aanhalingstekens staat.
+- **Opdracht 5, hint 1.** Werkt `@uitleningen_rijen.sql` niet? Kijk of `tabellen` de tabel `uitleningen` toont.
+- **Opdracht 5, hint 2.** Bij g: kijk naar lid 9. Staat die in `leden`?
+- **Opdracht 6, hint 1.** Kijk in de tabel `klassen`: in hoeveel rijen staat de mentor van 4H?
+- **Opdracht 7, hint 1.** Begin met `concerten`. Welke kolom is voor elk concert anders?
+- **Opdracht 7, hint 2.** Bij b: kijk naar de zoekopdracht van 5c. Je hebt nu twee keer `JOIN` nodig.
+- **Opdracht 7, hint 3.** Bij c: wat gebeurt er als één concert twee keer in `concerten` staat?

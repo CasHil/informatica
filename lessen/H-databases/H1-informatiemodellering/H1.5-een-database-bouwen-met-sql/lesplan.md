@@ -26,7 +26,7 @@ Aan het eind van deze les kan de leerling:
 
 1. met `CREATE TABLE` een tabel **schrijven**, met voor elke kolom een naam en een type (`INTEGER`, `TEXT`, `REAL`) en een primaire sleutel (toepassen). Je laat het zien door de opdracht te typen die `concerten(concert, datum)` maakt;
 2. met `INSERT INTO` rijen **toevoegen** (tekst tussen enkele aanhalingstekens), en bij een foutmelding van SQLite zeggen wat er misgaat en het herstellen (toepassen). Je laat het zien door de opdracht te typen die de rij Zomerfestival toevoegt, en bij een foutmelding de oorzaak op te schrijven;
-3. met een `SELECT` met `JOIN` **controleren** dat de gebouwde database dezelfde gegevens geeft als de lijst waaruit je kwam (analyseren). Je laat het zien door het aantal rijen van de query te vergelijken met de lijst en te zeggen waar een ontbrekende rij blijft.
+3. met een `SELECT` met `JOIN` **controleren** dat de gebouwde database dezelfde gegevens geeft als de lijst waaruit je kwam (analyseren). Je laat het zien door het aantal rijen van de zoekopdracht te vergelijken met de lijst en te zeggen waar een ontbrekende rij blijft.
 
 De doelen komen op slide 6, na de ontdekking.
 
@@ -35,7 +35,7 @@ De doelen komen op slide 6, na de ontdekking.
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `ON` | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot en met 5 | "Wat moet een lege computer horen?", dan de SQL | Opdracht 1, voorspelt |
+| 0:03 | Ontdekken | 3 tot en met 5 | "Wat moet een lege computer horen?", dan de SQL | Schrijft stappen, voorspelt |
 | 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:11 | Uitleg: `CREATE TABLE` | 7 en 8 | Kolommen en types, controle 1 | Schrijft een letter op |
 | 0:15 | Uitleg: `INSERT INTO` | 9 en 10 | Kolommen en waarden, controle 2 | Schrijft een letter op |
@@ -67,9 +67,9 @@ Vraag daarna mondeling: "Wat is een primaire sleutel?" (een kolom die voor elke 
 | 1 | 7 | `CREATE TABLE` met kolommen en types | `REFERENCES`, `NOT NULL` (H1.6) |
 | 2 | 9 | `INSERT INTO` met kolommen en waarden | `UPDATE` (alleen vwo-opdracht 6) |
 | 3 | 11 | Een foutmelding zegt wat er mis is | Foutafhandeling in Python |
-| 4 | 14 | Met `JOIN` controleren dat de lijst terugkomt | Zelf zo'n query schrijven |
+| 4 | 14 | Met `JOIN` controleren dat de lijst terugkomt | Zelf zo'n zoekopdracht schrijven |
 
-**Slide 3, 4 minuten: werkblad opdracht 1, in tweetallen.** "De computer weet niets. Schrijf op wat hij moet doen om deze tabel te maken." Zeg niets over `CREATE` of `INSERT`. Helpende vragen: "Weet de computer al dat er een tabel `leden` is?" en "Weet hij dat `naam` tekst is?" Laat twee tweetallen voorlezen.
+**Slide 3, 4 minuten: in tweetallen, op een blaadje.** "De computer weet niets. Schrijf op wat hij moet doen om deze tabel te maken." Zeg niets over `CREATE` of `INSERT`. Helpende vragen: "Weet de computer al dat er een tabel `leden` is?" en "Weet hij dat `naam` tekst is?" Laat twee tweetallen voorlezen.
 
 **Slide 4, 3 minuten.** Laat eerst voorspellen: "Wat staat er rechts na de eerste regel?" Klik 1: de tabel bestaat, met kolommen en types, maar zonder rijen. Klik 2 en 3: twee rijen. Een leerling legt uit waarom de tabel na klik 1 leeg is.
 
@@ -81,18 +81,13 @@ Vraag daarna mondeling: "Wat is een primaire sleutel?" (een kolom die voor elke 
 
 **Slide 11, 2 minuten.** Laat bij elke klik voorspellen: "Gaat dit goed? Wat meldt de computer?" Klik 1: `no such table: leden`. Klik 3: `2 values for 3 columns`. Zeg: "Lees de melding: welke tabel, welke kolom?"
 
-**Slide 14, 2 minuten.** De controle uit H1.4 ("kan ik bestelling 3 nog teruglezen?"), nu met SQL voor alle tien de uitleningen. Klik 1: lees de query voor: "van uitleningen, via `lid_id` naar leden, via klas naar klassen, via `boek_id` naar boeken." Klik 2: tien rijen, gelijk aan de lijst van H1.4.
+**Slide 14, 2 minuten.** De controle uit H1.4 ("kan ik bestelling 3 nog teruglezen?"), nu met SQL voor alle tien de uitleningen. Klik 1: lees de zoekopdracht voor: "van uitleningen, via `lid_id` naar leden, via klas naar klassen, via `boek_id` naar boeken." Klik 2: tien rijen, gelijk aan de lijst van H1.4.
 
 ## Voordoen (hardop denken)
 
 **Slide 13, 4 minuten.** De tabel `boeken`, één klik per denkstap. Haakt iemand af, lees dan de kolommen voor van `boeken(boek_id, titel, schrijver)` uit H1.4.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de structuur. `boek_id`: een heel getal en de sleutel. `titel`: tekst. `schrijver`: tekst. Komma's ertussen, puntkomma aan het eind." |
-| 2 | "Nu een rij. Drie kolommen, dus drie waarden. 1 zonder aanhalingstekens, de titel en de schrijver met." |
-| 3 | "Nog een rij. Ik tel weer: drie kolommen, drie waarden." |
-| 4 | "Nu controleer ik: `SELECT * FROM boeken`. Twee rijen, zoals ik wilde. Ik controleer na elke tabel." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -105,7 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 10 | Welke `INSERT` klopt voor `boeken`? | B | 2 | Slide 9: "drie kolommen, dus drie waarden" |
 | 2b | 10 | Mondeling: welke is een SQL-opdracht en welke een zoekopdracht: `INSERT INTO leden ...` en `SELECT * FROM leden;`? | `INSERT` is een SQL-opdracht, `SELECT` een zoekopdracht | 2 | Zeg: "Een SQL-opdracht zet iets in de database, een zoekopdracht vraagt er iets uit" |
 | 3 | 12 | Wat betekent `no such table: boeken`? | D | 2 | Slide 11, klik 1 en 3: "table" of "columns"? |
-| 4 | 15 | De query geeft 9 rijen in plaats van 10. Wat is mis? | B | 3 | Slide 14: een JOIN houdt alleen rijen met een partner |
+| 4 | 15 | De zoekopdracht geeft 9 rijen in plaats van 10. Wat is mis? | B | 3 | Slide 14: een JOIN houdt alleen rijen met een partner |
 
 Wat een fout antwoord betekent:
 
@@ -115,7 +110,7 @@ Wat een fout antwoord betekent:
 - Moment 3: A leest "table" niet (een kolom geeft `no such column`). B haalt er de andere melding bij. C vergeet dat tekst zonder aanhalingstekens als kolomnaam gelezen wordt.
 - Moment 4: A zou het aantal niet kleiner maken. C en D zijn gokken: vraag welke kolommen de `ON`-regels koppelen.
 
-**Slide 16, 8 minuten: werkblad opdracht 2 en 3.**
+**Slide 16, 8 minuten: werkblad opdracht 2 en 3.** Laat ze eerst in een halve minuut opdracht 1 invullen.
 
 1. Iedereen start `bouw.py` (2 minuten). Wie al een `bieb.db` heeft, typt `nieuw`.
 2. Samen (3 minuten): typ `klassen` op het scherm en zeg mee; de klas typt mee. Doe dan de foute `INSERT` van opdracht 2b: de klas voorspelt de melding op een wisbordje, jij typt hem, de klas herstelt hem. Daarna de rijen en `tabellen`.
@@ -140,7 +135,7 @@ Is na 3 minuten minder dan 80% klaar, maak dan opdracht 3 samen af en kort het z
 | 6b en 6c | `UPDATE` zonder `WHERE`, het type | niet | thuis | |
 | 7 | De ticketsite bouwen | thuis | thuis, met 7b | |
 
-**Huiswerk.** Havo: opdracht 5e tot en met 5g en 7a, ongeveer 20 minuten. Vwo: opdracht 5e tot en met 5g, 6b, 6c en 7, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de opdrachten op papier.
+**Huiswerk.** Havo: opdracht 5e tot en met 5g en 7a, ongeveer 20 minuten. Vwo: opdracht 5e tot en met 5g, 6b, 6c en 7, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de opdrachten op papier en voorspelt de uitkomst.
 
 Wie bij een controlemoment fout had, maakt eerst met jou opdracht 4. Vraag tijdens het rondlopen: "Hoe controleer je dat de tabel klopt?"
 
@@ -160,7 +155,7 @@ Doel 3 controleer je bij moment 4 en opdracht 5. Na de les: vraag 1 goed … %, 
 
 - **Havo:** de tabellen bouwen en controleren (opdracht 4 en 5). Geen `UPDATE`.
 - **Vwo:** opdracht 6: met `UPDATE` staat de mentor nu in één rij (in H1.4 in zes), `WHERE` doet ertoe, en een type dwingt in SQLite weinig af.
-- **Sneller klaar:** opdracht 7, en voor vwo de query van 7b.
+- **Sneller klaar:** opdracht 7, en voor vwo de zoekopdracht van 7b.
 - **Meer steun nodig:** alleen opdracht 4, met slide 13 erbij; de rest wordt huiswerk.
 
 ## Misconcepties
@@ -179,7 +174,8 @@ Doel 3 controleer je bij moment 4 en opdracht 5. Na de les: vraag 1 goed … %, 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas na slide 5 uit: de SQL erop verklapt de ontdekking.
+- Per tweetal een kladblaadje voor slide 3.
 - Slide 4, 11, 13 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De tabellen en meldingen erin komen uit echt uitgevoerde SQL.
 - Per leerling één map met `bouw.py`, `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`, en Python 3.8 of nieuwer (bijvoorbeeld Thonny). De database blijft bewaard in `bieb.db`; `nieuw` begint opnieuw. Test `bouw.py` vooraf op één schoolcomputer: het moet "Typ SQL" tonen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

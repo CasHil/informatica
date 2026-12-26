@@ -18,7 +18,7 @@
         "uitleg": "Het soort waarde dat in een kolom mag staan. INTEGER is een heel getal, TEXT is tekst."
       }
     ],
-    "intro": "Links staan de SQL-opdrachten, de nieuwste gemarkeerd. Rechts zie je de tabel zoals die er na die opdracht uitziet. Klik op **Volgende** om de opdrachten één voor één uit te voeren.",
+    "intro": "Wat verandert er in de tabel na elke opdracht? Links staan de SQL-opdrachten, rechts de tabel. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Een lege database. Links komen de opdrachten, rechts de tabellen die ze maken.",
       "CREATE TABLE maakt de tabel boeken met drie kolommen: boek_id (een heel getal en de sleutel), titel en schrijver (tekst). De kop is gemarkeerd, want de tabel is net gemaakt. Er staan nog geen rijen in.",
@@ -61,7 +61,7 @@
         "uitleg": "Eén soort gegeven in een tabel, zoals de naam of de klas."
       }
     ],
-    "intro": "Kan een SQL-opdracht niet, dan voert de database hem niet uit en krijg je een foutmelding. Die zegt wat er mis is. Klik op **Volgende** en lees bij elke fout wat de database zegt.",
+    "intro": "Wat zegt de database als iets niet kan? Je ziet SQL-opdrachten en tabellen. Klik op **Start** en lees elke foutmelding.",
     "onderschriften": [
       "De database heeft een tabel klassen met twee rijen. De tabel leden bestaat nog niet.",
       "Je probeert een lid in de tabel leden te zetten, maar die tabel bestaat niet. De database zegt: no such table: leden (die tabel bestaat niet). Er verandert niets.",
@@ -104,7 +104,7 @@
         "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit."
       }
     ],
-    "intro": "Een schoolbieb heeft vier tabellen: uitleningen, leden, klassen en boeken. Met JOIN zet je ze weer aan elkaar. Klik op **Volgende** om eerst de opdracht en dan de uitkomst te zien.",
+    "intro": "Komt de hele lijst terug uit vier tabellen? Met JOIN zet je ze aan elkaar. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Een schoolbieb met vier tabellen: uitleningen, leden, klassen en boeken. Ze verwijzen met nummers en namen naar elkaar. Je wilt de uitleningen met alle gegevens weer bij elkaar zien.",
       "Dit is de opdracht. SELECT noemt de kolommen die je wilt zien. FROM uitleningen is de eerste tabel. Elke JOIN ... ON voegt een tabel toe: rijen horen bij elkaar waar de twee kolommen na ON dezelfde waarde hebben. ORDER BY zet de rijen op uitleen_id.",
