@@ -2,20 +2,20 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.9 Bouwronde 4: afmaken en opruimen"
+title: "P.9 Eindproject 9: afmaken en opruimen"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---
 
-# Afmaken en opruimen
+# Eindproject 9: afmaken en opruimen
 
-Eindproject, les 9: bouwronde 4
+Het werkt bij jou. Werkt het ook bij Dewi?
 
 <!--
-VOORAF. Les P.9. Vorige les: bouwronde 3 (P.8). Volgende les: testen met echte gebruikers (P.10).
+VOORAF. Les P.9. Vorige les: feedback verwerken (P.8). Volgende les: testen met echte gebruikers (P.10).
 Klaarleggen: werkblad P.9 (één per leerling), het plan en bouwlogboek van elke groep uit P.8, wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
 Elke groep heeft een computer met het product. Het voorbeeld is de voorraadhulp voor Dewi uit P.7 en P.8.
-Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:42), net als bij de demo's in P.7.
+Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:40), dezelfde paren als in P.7.
 -->
 
 ---
@@ -82,9 +82,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Benoemen: wat na bevriezen nog mag
-- Opruimen: per stap alle tests noteren
-- Schrijven: een README die een ander test
+- Zeggen wat na het bevriezen nog mag
+- Code opruimen, met tests na elke stap
+- Een README schrijven en laten testen
 
 </Stagger>
 
@@ -101,7 +101,7 @@ Koppeling aan de beoordeling: de opgeruimde code, de README en de bevroren lijst
 - Bevriezen: geen nieuwe functies meer
 - Wel: fouten herstellen
 - Wel: opruimen en de README
-- Niet af? Bekend gebrek
+- Niet af? Noem het een bekend gebrek
 
 <!--
 UITLEG stap 1 (0:06 tot 0:07). Eén idee: bevriezen, dat is afspreken wat er niet meer bij komt. Wat er niet bij komt: geen nieuwe regels over versiebeheer.
@@ -129,7 +129,7 @@ Heeft minder dan 80% het goed, laat dan slide 7 nog eens zien, de eerste twee re
 clicks: 4
 ---
 
-# Eén stap, dan alle tests. Faalt er één? Draai terug
+# Eén stap, dan alle tests
 
 <script setup>
 const g = [{ t: 'bestel() == ["melk"]', s: 'goed' }, { t: 'verkoop("cola", 26) meldt cola', s: 'goed' }, { t: 'bestel() == ["melk", "cola"]', s: 'goed' }]
@@ -211,7 +211,7 @@ def bestel():
 ]
 </script>
 
-<Vangnet :standen="standenO" :maat="12" kolommen="minmax(0, 1.4fr) minmax(0, 1fr)" />
+<Vangnet :standen="standenO" :maat="14" kolommen="minmax(0, 1.4fr) minmax(0, 1fr)" />
 
 <!--
 VOORDOEN, hardop denken (0:08 tot 0:11). Eén idee: opruimen is herschrijven (D2.5) en dezelfde vijf vragen (D1.20). Wat er niet bij komt: geen nieuwe soorten opruimen.
@@ -248,6 +248,8 @@ Heeft minder dan 80% het goed, laat dan slide 9 nog eens zien, klik 2 en 3.
 - Hoe doe je de hoofdtaak?
 - Wat kan het nog niet?
 
+README: een tekstbestand met uitleg voor de gebruiker.
+
 <!--
 UITLEG stap 3 (0:12 tot 0:13). Eén idee: een README schrijf je voor iemand die jouw product niet kent. Wat er niet bij komt: geen uitleg van de code (dat is voor vwo een apart stuk), geen mooie opmaak.
 "Vier vragen, in deze volgorde. Wat is het, voor wie: één of twee zinnen. Hoe start je het: de exacte regel die je typt. Hoe doe je de hoofdtaak: de opdrachtkaart van P.7, met de stappen. Wat kan het niet: de bekende gebreken uit P.8, met wat Dewi dan doet."
@@ -266,7 +268,7 @@ Voor Dewi van de kantine. Toont wat je moet bestellen.
 Typ in de map: python voorraadhulp.py
 
 ## Een levering invoeren
-Kies 2, typ de naam (kleine letters) en het aantal.
+Kies 2, typ de naam en het aantal.
 
 ## Wat het nog niet kan
 Zoeken in de lijst. Blader dan met kiezen 1.
@@ -298,11 +300,11 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 11: ik zeg de vier vra
 
 ---
 
-# Staand overleg, dan bevriezen
+# Stand-up, dan bevriezen
 
 1. Wat is af? Wat staat nog open?
-2. Vergelijk schatting en werkelijke tijd
-3. Open en niet blokkerend: bekend gebrek
+2. Opdracht 1: schatting tegen werkelijke tijd
+3. Opdracht 2: de bevroren lijst
 4. Hand omhoog: aftekenen
 
 <Timer :minuten="7" />
@@ -321,8 +323,10 @@ Ik hoor vaak: "nog één kleine functie". Dan zeg ik: "Staat het op de lijst? Da
 
 1. Eerst alle tests groen
 2. Eén opruimstap, dan alle tests
-3. Vijf vragen over namen en commentaar
-4. Oude bestanden weg
+3. Loop de vijf vragen langs
+4. Oude bestanden in de map oud
+
+Opdracht 3. Vwo ook 3c.
 
 <Timer :minuten="12" />
 
@@ -330,7 +334,7 @@ Ik hoor vaak: "nog één kleine functie". Dan zeg ik: "Staat het op de lijst? Da
 ZELFSTANDIG WERKEN (0:22 tot 0:34). Werkblad opdracht 3. De computers staan aan.
 Eerst: staan de tests op groen? Zo niet, eerst de fout of de test herstellen; anders loopt de rest van de les niet.
 Dan opruimen met de vijf vragen van D1.20 op het werkblad: één stap, dan alle tests. Vwo ook: dubbele code naar een functie (D2.5), met tests vooraf.
-Bestanden: één programma, één bestand voor de tests, een map "oud" als je iets wilt bewaren. De rest weg of in oud.
+Bestanden: alle bestanden die het programma nodig heeft, één testbestand, een README, eventueel een map "oud". Na het verplaatsen starten ze het programma nog een keer.
 Ik loop rond en vraag: "Wat was je laatste stap, en wat zeiden de tests?"
 Wie nog geen regelvraag kreeg (P.8 of P.9), krijgt er een over een regel uit de eigen code.
 Om 0:30 zeg ik: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
@@ -345,12 +349,14 @@ Om 0:30 zeg ik: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 3. Een andere groep test hem
 4. Hand omhoog: aftekenen
 
+Opdracht 4 en 5. Thuis: verwerken en afmaken.
+
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Werkblad opdracht 4 en 5.
-Tot 0:42 schrijven de groepen. Om 0:42: de groepen wisselen. Een lid van een andere groep leest alleen de README en probeert het product te starten en de hoofdtaak te doen. De makers zwijgen en schrijven op wat niet lukt, zoals in P.7. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
-Om 0:45 moet elke groep een lijst hebben met wat niet lukte, en een besluit: herstellen (in de README of in het product, als het een blokkerende fout is) of een bekend gebrek.
+Tot 0:40 schrijven de groepen. Om 0:40 gaat één lid van elke groep naar de koppelgroep (dezelfde paren als in P.7) en leest daar alleen de README. Die probeert het product te starten en de hoofdtaak te doen. De rest blijft, zwijgt en schrijft op wat niet lukt. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
+Om 0:45 moet elke groep een lijst hebben met wat niet lukte, en een besluit: herstellen (in de README of in het product, als het een blokkerende fout is) of een bekend gebrek. Wat je om 0:45 nog niet zag, bekijk je na de les in de gedeelde versie.
 Ik teken af (mijlpaal 9b): zie het lesplan.
 -->
 
@@ -368,7 +374,7 @@ EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per vraag het percentage goed e
 1) Wel: fouten herstellen (zeker de blokkerende), opruimen, README. Niet: nieuwe functies. Een idee gaat op de lijst voor later. Doel 1.
 2) De laatste stap terugdraaien: de test heeft gelijk, het gedrag mocht niet veranderen. Doel 2.
 3) Wat is het en voor wie, hoe start je het, hoe doe je de hoofdtaak, wat kan het niet. Doel 3.
-4) Namen en een moment: de echte gebruiker, of een klasgenoot. Testers regelen kost één of twee dagen (zie P.10).
+4) Namen en een moment: de echte gebruiker, of een klasgenoot. Testers regelen kost één of twee dagen.
 Huiswerk: opruimen en de README afmaken. Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten: ook dubbele code in functies en een stuk voor ontwikkelaars in de README.
 -->
 

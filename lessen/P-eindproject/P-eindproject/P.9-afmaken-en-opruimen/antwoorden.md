@@ -1,4 +1,4 @@
-# Antwoorden P.9: Bouwronde 4, afmaken en opruimen
+# Antwoorden P.9: Eindproject 9: afmaken en opruimen
 
 Het voorbeeld: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de beheerder van de schoolkantine.
 
@@ -57,7 +57,7 @@ Voor Dewi van de kantine. Toont wat je moet bestellen.
 Typ in de map: python voorraadhulp.py
 
 ## Een levering invoeren
-Kies 2, typ de naam (kleine letters) en het aantal.
+Kies 2, typ de naam en het aantal.
 
 ## Wat het nog niet kan
 Zoeken in de lijst. Blader dan met kiezen 1.
@@ -74,9 +74,13 @@ Voer de tests uit met: python test_voorraadhulp.py
 Wijzig je iets? Eerst alle tests, daarna pas vastleggen.
 ```
 
-## Opdracht 5, 6 en 7
+## Opdracht 5 en 6
 
 Eigen antwoord. Bij opdracht 5 heeft elk punt een besluit; het product herstel je alleen als de fout de hoofdtaak blokkeert. Bij opdracht 6 staan er namen en een moment.
+
+## Opdracht 7 (extra)
+
+(I) Eigen antwoord. Voorbeeld bij de voorraadhulp: verander in `is_bijna_op` de `<` in `<=`. Alle drie de tests blijven groen, want geen enkel aantal is precies 5. De nieuwe test: verkoop 25 cola, zodat er 5 over zijn; `bestel()` moet dan `["melk"]` blijven. Goed is elke verandering die het gedrag echt verandert, met een test die daarna faalt.
 
 ## Controlemomenten
 
@@ -97,7 +101,7 @@ Steekproef op mijlpaal 8: de eisenlijst en de functiekaarten kloppen met wat geb
 ## Mijlpaal 9b: het product af
 
 1. Alle tests slagen; laat er één uitvoeren die jij aanwijst.
-2. De map bevat één programma, één bestand met tests, de README en eventueel `oud`.
+2. De map bevat alle bestanden die het programma nodig heeft, één testbestand, een README, eventueel een map `oud`.
 3. De groep heeft het lijstje van de testende groep, met een besluit per punt.
 4. Een regelvraag over de code van elk lid. Niveau 0: weet het niet. Niveau 1: leest de regel voor. Niveau 2: legt uit wat de regel doet en waarom hij daar staat. Niveau 3: zegt ook wat er gebeurt als je hem weglaat of verandert, of waarom hij bij het opruimen veranderde.
 

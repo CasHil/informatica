@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.10 Testen met echte gebruikers"
+title: "P.10 Eindproject 10: testen met echte gebruikers"
 info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
 ---
 
-# Test met echte gebruikers
+# Eindproject 10: testen met echte gebruikers
 
-Kijken wat een ander doet met jouw product
+Wat doet een ander met jouw product?
 
 <!--
-Les P.10. Vorige les: P.9 Bouwronde 4. Volgende les: P.11 Presenteren en opleveren.
+Les P.10. Vorige les: P.9 Afmaken en opruimen. Volgende les: P.11 Eindproject 11: presenteren en opleveren.
 Klaarleggen: wisbordjes en stiften, werkblad P.10 (één per leerling, drie per groep op papier voor de notulist), exit-tickets, de groepslijst met per groep wie de testers zijn. De testers zijn er of komen straks; zie het lesplan voor plan B.
 De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Deze les levert het testrapport.
 -->
@@ -21,9 +21,7 @@ De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Deze 
 clicks: 1
 ---
 
-# Welk probleem krijgt een 4 op de schaal?
-
-Schrijf de letter op je wisbordje.
+# Welk probleem krijgt ernst 4, de zwaarste?
 
 <Keuze :opties="['Het lettertype wisselt per scherm', 'Elke leerling wacht acht seconden', 'Eén tik wist je account, zonder terug', 'Terug heet ergens Vorige']" :goed="2" />
 
@@ -39,9 +37,9 @@ Brug: "Vandaag zoeken jullie problemen niet zelf, maar bij een ander. Dan weten 
 
 # Daan zegt: dit snapt iedereen
 
-Ria, een moeder uit de doelgroep, probeert Kluslijst. Hoeveel problemen komt zij tegen?
+Daan maakte Kluslijst, een programma voor klussen thuis. Ria, een moeder, probeert het.
 
-Schrijf een getal. Noteer straks elk moment dat Ria vastloopt.
+Hoeveel problemen komt ze tegen? Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Daan en Yara hebben Kluslijst gemaakt, een Python-programma voor een gezin: klussen per dag op een lijst, afvinken, bekijken.
@@ -88,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: zwijgen en alleen waarnemingen noteren
-- Uitwerken: een probleem met regel en ernst
-- Kiezen: eerst op ernst, binnen de tijd
+- Een test doen en daarbij zwijgen
+- Van wat je zag een probleem maken
+- Kiezen welke problemen je eerst oplost
 
 </Stagger>
 
@@ -114,6 +112,8 @@ clicks: 3
 3. Zwijg en schrijf op wat je ziet
 
 </Stagger>
+
+Wat je zo opschrijft, heet een waarneming.
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de opzet van de test. Bij elke regel een voorbeeld uit Kluslijst.
@@ -193,9 +193,9 @@ Wie A of B kiest, telt alleen hoe vaak. Dan ga ik terug naar de slide Notitie: "
 
 ---
 
-# Jullie: maak er twee tot een probleem
+# Maak van twee notities een probleem
 
-Werkblad opdracht 2. Notitie A en B, elk in drie delen met vuistregel en ernst.
+Opdracht 2. Notitie A samen, notitie B alleen.
 
 <Timer :minuten="3" />
 
@@ -214,18 +214,20 @@ Ik ga pas verder als controle 2 en 3 goed gingen. Wie onder de balk zit, doet no
 - Notulist: schrijft op wat hij ziet
 - Maker: zet het product klaar, zwijgt
 
+Maak met je groep opdracht 3a, b en c.
+
 <!--
 OVERGANG (0:24 tot 0:26). Werkblad opdracht 3a tot en met c. Eerst taak 2 kiezen: taak 1 is de hoofdtaak van de opdrachtkaart uit P.7, taak 2 een andere moet-eis uit P.2, in één zin zonder de naam van een knop. Een groep van vier heeft een tweede notulist die de tijd bewaakt.
-De tester krijgt een taak op papier (werkblad). De gespreksleider zegt: "Denk hardop. Ik help niet. Ik heb niets aan het goede antwoord, ik wil zien wat jij doet."
+De tester krijgt een taak op papier (werkblad). De gespreksleider zegt: "Denk hardop. Ik help niet. Er is geen goed of fout, ik wil zien wat jij doet."
 De groep vraagt de tester om toestemming, schrijft geen naam op (tester 1, tester 2) en filmt niet zonder toestemming. Een tester onder de 16 doet alleen mee als er toestemming van thuis is.
-Het product staat klaar, de tester zit achter het scherm of de maker houdt het bij een gesprek. Wie niet rolvast is, wisselt bij tester 2.
+Het product staat klaar, de tester zit achter het scherm. Wie niet rolvast is, wisselt bij tester 2.
 -->
 
 ---
 
 # Twee tests, vijf minuten per tester
 
-- Wat: opdracht 3, twee tests
+- Wat: opdracht 3d en 3e
 - Hoe: in je groep, vaste rollen
 - Hulp: eerst je groep, dan ik
 - Klaar: waarnemingen nalopen
@@ -233,7 +235,7 @@ Het product staat klaar, de tester zit achter het scherm of de maker houdt het b
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM, DE TEST (0:26 tot 0:38). Ik zeg de zes punten: wat (opdracht 3, en daarna opdracht 4), hoe (in de groep met de rollen, de eerste twee minuten help ik niet), hoe lang (de timer), hulp (groepslid, dan ik), het werk (notulistbladen en rapport naar mij, de rest is huiswerk) en klaar (opdracht 5 voor vwo, of de derde test inplannen). Werkblad opdracht 3. Ik start de timer. Tester 1: vijf minuten. Wisselen: één minuut. Tester 2: vijf minuten. Daarna één minuut de waarnemingen nalopen.
+PRACTICUM, DE TEST (0:26 tot 0:38). Ik zeg de zes punten: wat (opdracht 3, en daarna opdracht 4), hoe (in de groep met de rollen, de eerste twee minuten help ik niet), hoe lang (de timer), hulp (groepslid, dan ik), het werk (de bladen blijven bij de groep, de rest is huiswerk) en klaar (opdracht 5 voor vwo, of de derde test inplannen). Werkblad opdracht 3. Ik start de timer. Tester 1: vijf minuten. Wisselen: één minuut. Tester 2: vijf minuten. Daarna één minuut de waarnemingen nalopen.
 Per tester twee taken: taak 1 uit de opdrachtkaart van P.7, taak 2 uit de eisenlijst (P.2). Na de taken twee vragen: "Wat was het lastigste?" "Wat zou je missen?"
 Ik loop langs de groepen: zwijgt de gespreksleider? Staan er waarnemingen of oordelen op het blad? Is de tester een echte gebruiker?
 Een groep zonder tester: plan B uit het lesplan (een klasgenoot uit een andere groep die de doelgroep zo goed mogelijk benadert; dat zeg je in het rapport).
@@ -244,7 +246,7 @@ Een derde test is huiswerk.
 clicks: 2
 ---
 
-# Los eerst de ernstigste op
+# Welke problemen los je op?
 
 <Sorteer />
 
@@ -281,15 +283,17 @@ Wie D kiest, vindt één tester te weinig. Zeg: "Met drie testers vind je ongeve
 
 - Zet alle problemen op één lijst
 - Geef elk een ernst en een tijd
-- Kies wat past, de rest wacht
-- Klaar? Opdracht 5 of derde test
+- Kies wat in 25 minuten past
+- De rest is een bekend gebrek
+
+Opdracht 4. Thuis: oplossen en afmaken. Vwo ook 5.
 
 <Timer :minuten="5" />
 
 <!--
-PRACTICUM, ORDENEN (0:41 tot 0:46). Begin pas als controle 4 goed ging. Hulp: eerst een groepslid, dan ik; het rapport gaat aan het eind naar mij. Ik vraag "Hoe controleer je dat de ernst klopt?".
+PRACTICUM, ORDENEN (0:41 tot 0:46). Begin pas als controle 4 goed ging. Hulp: eerst een groepslid, dan ik; het rapport blijft bij de groep. Ik vraag "Hoe controleer je dat de ernst klopt?".
 De groep maakt één lijst van beide testers, werkblad opdracht 4. Elk probleem: drie delen, regel, ernst, aantal testers, minuten. Het oplossen zelf is huiswerk.
-Stap voor stap: twee minuten de problemen uitwerken, twee minuten sorteren en de tijd schatten, één minuut kiezen binnen 25 minuten werk; de rest wordt bekend gebrek.
+Stap voor stap: twee minuten waarin ieder één waarneming uitwerkt, de ergste eerst (de rest thuis), twee minuten sorteren en de tijd schatten, één minuut kiezen binnen 25 minuten werk; de rest wordt bekend gebrek.
 Als vwo-leerlingen klaar zijn, gaan ze verder met opdracht 5.
 -->
 
@@ -298,13 +302,13 @@ Als vwo-leerlingen klaar zijn, gaan ze verder met opdracht 5.
 # Wat neem je mee uit deze les?
 
 1. Wat doe je als de tester vastloopt?
-2. Maak van "Ria typt 7 en het programma stopt" een probleem
-3. Welk probleem los je eerst op, en waarom?
+2. Maak van "Ria typt donderdag bij Dag en het programma stopt" een probleem
+3. Eén tester zag ernst 3, twee zagen ernst 2. Wat eerst, waarom?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Na de les noteer ik per antwoord het percentage. Iedereen werkt alleen, op een briefje met naam, en levert het in bij de deur.
-Vraag 1 (doel 1): niets uitleggen, vragen wat hij denkt, opschrijven wat hij doet. Vraag 2 (doel 2): drie delen, regel 5 of 9, ernst 3 (programma stopt, lijst weg). Vraag 3 (doel 3): de groep kiest op ernst, dan op aantal testers, binnen de tijd; wie antwoordt "het eerste dat ik zag" is er nog niet.
-De groepen leveren ook het testrapport in (werkblad opdracht 4, één per groep, met de notulistbladen van opdracht 3).
+Vraag 1 (doel 1): niets uitleggen, vragen wat hij denkt, opschrijven wat hij doet. Vraag 2 (doel 2): drie delen, regel 2, 5 of 9, ernst 3 (programma stopt, lijst weg). Vraag 3 (doel 3): ernst 3, want de ernst gaat voor het aantal testers; wie "ernst 2, want twee testers" zegt, is er nog niet.
+De bladen blijven bij de groep. Ik krijg het testrapport bij P.11, als bestand in de repository, met foto's van de notulistbladen.
 Hebben minder dan 80% vraag 2 goed, dan begin ik P.11 met één voorbeeld van een waarneming die een probleem wordt.
 -->
 
