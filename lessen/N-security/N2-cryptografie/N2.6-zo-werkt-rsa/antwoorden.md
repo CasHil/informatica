@@ -76,13 +76,13 @@ Uitvoer: **43** (7 × 43 = 301, 5 × 60 = 300, rest 1).
 
 **e.** (T1) De meting hangt af van de computer: ongeveer **0,4 seconde** (0,2 tot 1 seconde is goed).
 
-**f.** (I) Schatting voor priemgetallen van 20 cijfers: dat zijn 12 cijfers meer. Elke twee cijfers erbij is honderd keer zoveel werk, dus zes keer honderd keer zoveel: 10 tot de macht 12 keer zoveel. Dat is ongeveer 4 maal 10 tot de macht 11 seconden, rond de **12 000 jaar**. Goed is: tienduizenden jaren of "veel langer dan een mensenleven". Een leerling die 10 seconden of 100 seconden zegt, denkt nog lineair: terug naar slide 5.
+**f.** (I) Schatting voor priemgetallen van 20 cijfers: dat zijn 12 cijfers meer. Elke twee cijfers per priemgetal erbij is honderd keer zoveel werk, dus zes keer honderd keer zoveel: 10 tot de macht 12 keer zoveel. Dat is ongeveer 4 maal 10 tot de macht 11 seconden, rond de **12 000 jaar**. Goed is: tienduizenden jaren of "veel langer dan een mensenleven". Een leerling die 10 seconden of 100 seconden zegt, denkt nog lineair: terug naar slide 5.
 
 ## Opdracht 5: Lees een bericht zonder d (verdieping)
 
-**a.** (T2) De tabel koppelt 17 aan H, 1 aan A, 23 aan L, 20 aan O, enzovoort.
+**a.** (T2) De tabel koppelt 1 aan A, 26 aan P, 15 aan E, 23 aan L, enzovoort.
 
-**b.** (T2) `HALLO`.
+**b.** (T2) `APPEL`.
 
 **c.** (I) De aanvaller heeft het slot ook: hij versleutelt alle mogelijke berichten (26 letters) en legt ze naast het onderschepte bericht. Dat werkt zolang er weinig mogelijke berichten zijn.
 

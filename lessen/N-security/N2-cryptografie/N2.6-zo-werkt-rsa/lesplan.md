@@ -55,7 +55,7 @@ Het langste stuk uitleg is stap 2 op slide 9: 5 minuten, met een voorspelling bi
 
 Tijdsom: 2 + 2 + 3 + 5 + 1 + 4 + 2 + 5 + 2 + 5 + 2 + 5 + 8 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities).
 
-> **Loopt de les uit?** Laat de tweede en derde rij van slide 7 vallen (reken alleen de H) en ook de laatste klik van slide 5. Kort het zelfstandig werken in tot 6 minuten; alles na opdracht 2b is dan huiswerk. Het exit-ticket en slide 16 blijven altijd.
+> **Loopt de les uit?** Laat de tweede en derde rij van slide 7 vallen (reken alleen de H) en ook de laatste klik van slide 5; zeg dan de naam RSA en stel moment 2b na klik 3. Kort het zelfstandig werken in tot 6 minuten; alles na opdracht 2b is dan huiswerk. Het exit-ticket en slide 16 blijven altijd.
 
 ## Voorkennis activeren
 
@@ -178,7 +178,7 @@ Loop eerst langs wie bij moment 5 of 6 twijfelde; die leerlingen doen de eerste 
 
 Noteer na de les per vraag het percentage: vraag 2 ook 64 (rest vergeten), vraag 3 ook phi als 65. Is vraag 3 onder 80%, doe dan opdracht 1c opnieuw in de eerstvolgende vwo-les. Is vraag 1 onder 80%, zet dan slide 12 nog eens op het scherm.
 
-**Slide 16, 1 minuut.** Zeg dat dit speelgoed is, en noem het restrisico in de taal van N1.5. Een te kleine n is de kwetsbaarheid, een aanvaller die ontbindt de bedreiging, het gevolg is groot, en elke twee cijfers erbij maken het honderd keer zoveel werk. Een echte n van 2048 bit heeft 617 cijfers, en echte RSA versleutelt een korte sessiesleutel in plaats van letters (opdracht 5, E2.2).
+**Slide 16, 1 minuut.** Zeg dat dit speelgoed is, en noem het restrisico in de taal van N1.5. Een te kleine n is de kwetsbaarheid, een aanvaller die ontbindt de bedreiging, het gevolg is groot, en elke twee cijfers per priemgetal erbij maken het honderd keer zoveel werk. Een echte n van 2048 bit heeft 617 cijfers, en echte RSA versleutelt een korte sessiesleutel in plaats van letters (opdracht 5, E2.2).
 
 ## Differentiatie havo/vwo
 

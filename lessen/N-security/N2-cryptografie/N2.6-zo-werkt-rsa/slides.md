@@ -345,6 +345,6 @@ layout: statement
 
 <!--
 AFSLUITING (0:49 tot 0:50). Wat wij deden is speelgoed: bij n = 55 is ontbinden in één seconde gedaan. Een echte n van 2048 bit heeft 617 cijfers.
-Bovendien versleutelt echte RSA niet letter voor letter (dat is met 26 letters en de open sleutel te kraken door alle letters te versleutelen en te vergelijken, werkblad opdracht 5). RSA versleutelt meestal een korte sessiesleutel; daarna doet een snel geheimschrift het werk (E2.2, HTTPS).
+Bovendien versleutelt echte RSA niet letter voor letter (dat is met 26 letters en de open sleutel te kraken door alle letters te versleutelen en te vergelijken, werkblad opdracht 5). RSA versleutelt hooguit een korte sleutel; daarna doet een snel geheimschrift het werk. HTTPS stuurde de sessiesleutel vroeger zo op. Nu spreken browser en server hem af met Diffie-Hellman (E2.2), en zet RSA vooral handtekeningen (N2.3).
 Opdracht 6 (omgekeerd gebruiken: met d tekenen, met e controleren) is de handtekening in getallen, die N2.3 als doosje liet zien: als huiswerk voor wie wil. In de taal van N1.5: een te kleine n is de kwetsbaarheid en wie kan ontbinden is de bedreiging. Het gevolg is groot, en de kans wordt snel kleiner naarmate n groter is.
 -->

@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 > **Regels voor dit werkblad**
 >
-> A is 1, B is 2, tot en met Z is 26. Het slot is `pow(m, e, n)`. De sleutel is `pow(c, d, n)`. Hierin is m het getal van je letter en c het versleutelde getal. Je mag een rekenmachine gebruiken.
+> A is 1, B is 2, tot en met Z is 26. Het slot is `pow(m, e, n)`. De sleutel is `pow(c, d, n)`. `pow(m, e, n)` is hetzelfde als `m ** e % n`. Hierin is m het getal van je letter en c het versleutelde getal. Je mag een rekenmachine gebruiken.
 
 ## Opdracht 1: Maak een sleutel
 
@@ -31,7 +31,7 @@ n = ........  phi = ........  d = ........
 
 **d.** Neem n = 33, e = 3 en d = 7. Versleutel m = 5 (de E). c = ........
 
-**e.** Ontsleutel het getal dat je bij d kreeg met een rekenmachine of met `pow` in Python. Welk getal krijg je? ........
+**e.** Ontsleutel het getal dat je bij d kreeg. Gebruik `pow` in Python. Welk getal krijg je? ........
 
 ## Opdracht 2: Voer het programma uit
 
@@ -134,11 +134,11 @@ d = ........
 
 **e.** Meet hoe lang `ontbind` doet over n = 10000019 * 10000079. Zet `import time` bovenaan, `start = time.perf_counter()` vóór de aanroep en `print(time.perf_counter() - start)` erna.
 
-**f.** Schat hoe lang het zou duren bij priemgetallen van 20 cijfers. Elke twee cijfers erbij maakt het ongeveer honderd keer zoveel werk.
+**f.** Schat hoe lang het zou duren bij priemgetallen van 20 cijfers. Elke twee cijfers per priemgetal erbij maakt het ongeveer honderd keer zoveel werk.
 
 ## Opdracht 5: Lees een bericht zonder d (verdieping)
 
-Je onderschept `[17, 1, 23, 23, 20]` met n = 55 en e = 3. Je kent d niet, maar je kent de open sleutel. Je kunt alle 26 letters zelf versleutelen.
+Je onderschept `[1, 26, 26, 15, 23]` met n = 55 en e = 3. Je kent d niet, maar je kent de open sleutel. Je kunt alle 26 letters zelf versleutelen.
 
 **a.** Maak een tabel in Python:
 
