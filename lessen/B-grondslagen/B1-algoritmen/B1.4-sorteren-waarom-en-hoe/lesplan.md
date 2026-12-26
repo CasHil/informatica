@@ -82,25 +82,13 @@ Heeft een tweetal een andere aanpak (opschuiven, buren ruilen), zeg dan: "Mooi, 
 
 **Slides 10 en 11, 4 minuten.** Loop de code regel voor regel na met de rij van slide 6 en `start` 0, en noem de waarden hardop: "`plek_kleinste` is 0. `lijst[1]` is 29, kleiner dan 35, dus `plek_kleinste` wordt 1." Het antwoord komt uit op 4, net als op slide 6.
 
-| Slide | Regels | Wat je zegt |
-| --- | --- | --- |
-| 10 | 2 | "De kleinste tot nu toe is de eerste van het deel. We onthouden de plek, want we moeten weten waar hij ligt." |
-| 10 | 3 | "De rest van het deel, met `range` uit D1.8." |
-| 10 | 4 en 5 | "Kleiner dan wat ik heb? Dan onthoud ik deze plek. Het kaartspel van D1.14." |
-| 11 | 2 | "Eén ronde per plek, behalve de laatste." |
-| 11 | 3 | "Zoek de kleinste in het ongesorteerde deel." |
-| 11 | 4 tot en met 6 | "De wisselpuzzel uit D1.2, met een hulpvakje." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "`sorteer` geeft niets terug. Hij verandert de lijst zelf, net als `shuffle`." Vraagt iemand wat er gebeurt als de kleinste al vooraan ligt: dan wisselt de code de kaart met zichzelf, en er verandert niets.
 
 **Slide 13, 3 minuten.** Een lijst van 1000 getallen. Laat per regel eerst voorspellen.
 
-| Klik | Regel | Uitkomst | Wat je zegt |
-| --- | --- | --- | --- |
-| 1 | 1 keer lineair zoeken | 1000 | "Met pech: alle 1000." |
-| 2 | sorteren, alleen ronde 1 | 999 | "Dat is al evenveel als één keer zoeken, en er komen nog 998 rondes. Zoek je één keer, dan sorteer je niet." |
-| 3 | 1000 keer lineair zoeken | 1 000 000 | "Duizend keer 1000." |
-| 4 | 1000 keer binair zoeken | 10 000 | "Plus één keer sorteren, ongeveer een half miljoen. Samen ruim een half miljoen tegen een miljoen." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt na klik 2 uit waarom ronde 1 al evenveel kost als één keer lineair zoeken. Hoe je alle vergelijkingen van sorteren telt, komt in B1.5.
 
@@ -114,15 +102,7 @@ Een leerling legt na klik 2 uit waarom ronde 1 al evenveel kost als één keer l
 2. "Wat is daar de kleinste?"
 3. "Met welke plek wissel ik?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ronde 1. Het ongesorteerde deel is alles. De kleinste zie ik niet in één keer, dus ik doe wat de computer doet. De kleinste tot nu toe is 35, op plek 0." |
-| 2 tot 6 | "29 is kleiner: 29, plek 1. 42 niet. 18 wel: plek 3. 7 wel: plek 4. 13 niet. De kleinste is 7, op plek 4." |
-| 7 | "Ik wissel met plek 0. 7 gaat naar voren, 35 naar plek 4. Plek 0 is klaar en verandert nooit meer." |
-| 8 en 9 | "Ronde 2 begint op plek 1. De kleinste is 13, op plek 5. Wissel met plek 1." |
-| 10 tot 13 | "Ronde 3: 18 naar plek 2. Ronde 4: 29 naar plek 3." |
-| 14 en 15 | "Ronde 5: de kleinste van 35 en 42 is 35. Die ligt al goed, dus geen wissel." |
-| 16 | "De laatste kaart is vanzelf de grootste. Zes kaarten, vijf rondes." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 8 zegt de klas de kleinste voordat je klikt. Na klik 16 legt een leerling uit waarom de laatste kaart vanzelf goed ligt: daarom zijn het n − 1 rondes.
 
@@ -168,9 +148,11 @@ De slide noemt de route: havo maakt opdracht 2a en 5, vwo opdracht 3 en 6. De ee
 | 4 | synthese | De functies typen en testen | extra | huiswerk (computer) |
 | 5 | verdieping | Loont sorteren? Vier situaties | in de les | huiswerk |
 | 6 | verdieping | Wat na elke ronde waar blijft; hoogstens n − 1 wissels | niet | in de les |
-| 7 | synthese | Namen sorteren, van groot naar klein | extra | extra |
+| 7 | synthese | Namen sorteren; kan het met minder wissels? | extra | extra |
 
-Huiswerk: havo opdracht 2b, 2c en 3 (ongeveer 12 minuten), vwo opdracht 2b, 2c, 4 en 5 (ongeveer 20 minuten). Wie bij moment 3 of 5 fout had, maakt eerst met jou opdracht 1 af. Let op twee fouten: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. Vraag dan: "Tel je kaarten: zijn het er nog zes?"
+Huiswerk: havo opdracht 2b, 2c en 3 (ongeveer 12 minuten), vwo opdracht 2b, 2c, 4 en 5 (ongeveer 20 minuten). Zonder computer thuis: vul bij 4 alleen de kolom "verwacht" in.
+
+Wie bij moment 3 of 5 fout had, maakt eerst met jou opdracht 1 af. Let op twee fouten: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. Vraag dan: "Tel je kaarten: zijn het er nog zes?"
 
 ## Afsluiting (exit-ticket)
 
@@ -208,6 +190,6 @@ Doel 3 zag je bij moment 4. Na de les: vraag 1 goed … %, `1 6 4 7 3` … %, `1
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal acht kaartjes: 61, 18, 4, 37, 12, 29, 85 en 50. Ze staan onderaan het werkblad; knip ze vooraf uit, want knippen in de les kost te veel tijd.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Geen computers in de les. Opdracht 4 (vwo) is huiswerk op de computer, met Python (bijvoorbeeld Thonny).
 - Unplugged, als alternatief voor het kaartjesspel: [Sorteren met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/sorteren-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 25 minuten). Haal de bestanden van hun site.

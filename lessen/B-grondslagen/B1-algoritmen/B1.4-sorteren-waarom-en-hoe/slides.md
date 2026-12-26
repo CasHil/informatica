@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Wie sorteert de lijst?
+# Sorteren
 
-Sorteren: waarom en hoe
+Wie zet de lijst op volgorde, en wat kost dat?
 
 <!--
 VOORAF. Les B1.4. Vorige les: binair zoeken (B1.3). Volgende les: twee sorteeralgoritmen vergelijken (B1.5).
@@ -23,7 +23,7 @@ clicks: 1
 
 # 1000 gesorteerde getallen. Hoeveel vergelijkingen hoogstens?
 
-Met binair zoeken. Schrijf de letter op je wisbordje.
+Met binair zoeken.
 
 <Keuze :opties="['10', '500', '1000', '20']" :goed="0" />
 
@@ -41,6 +41,7 @@ Mondeling: "En als diezelfde 1000 getallen door elkaar staan?" Binair kan niet, 
 # Sorteer met zo weinig mogelijk wissels
 
 - Leg de kaartjes op plek 0 tot en met 7
+- Sorteer van klein naar groot
 - Je mag alleen twee kaartjes wisselen
 - Je buur turft elke wissel
 
@@ -75,9 +76,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: loont sorteren? Geef een reden
-- Uitvoeren: schrijf de rij na elke ronde
-- Aanwijzen: de regels die wisselen
+- Zeggen of sorteren loont, met een reden
+- Een rij sorteren, ronde voor ronde
+- De regels aanwijzen die kaarten wisselen
 
 </Stagger>
 
@@ -99,6 +100,14 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:19). Ronde 1 per vergelijki
 Bij elke ronde drie vragen: "Waar begint het ongesorteerde deel?" "Wat is daar de kleinste?" "Met welke plek wissel ik?"
 Klik 1 tot 6: het kaartspel van D1.14, met het wisbordje rechts. "Dat zie ik niet in één keer, dus ik doe wat de computer doet."
 Klik 7: wissel met plek 0. "Plek 0 is klaar: die kaart verhuist nooit meer."
+Mijn zinnen per klik:
+1: "Ronde 1. Het ongesorteerde deel is alles. De kleinste zie ik niet in één keer, dus ik doe wat de computer doet. De kleinste tot nu toe is 35, op plek 0."
+2 tot en met 6: "29 is kleiner: 29, plek 1. 42 niet. 18 wel: plek 3. 7 wel: plek 4. 13 niet. De kleinste is 7, op plek 4."
+7: "Ik wissel met plek 0. 7 gaat naar voren, 35 naar plek 4. Plek 0 is klaar en verandert nooit meer."
+8 en 9: "Ronde 2 begint op plek 1. De kleinste is 13, op plek 5. Wissel met plek 1."
+10 tot en met 13: "Ronde 3: 18 naar plek 2. Ronde 4: 29 naar plek 3."
+14 en 15: "Ronde 5: de kleinste van 35 en 42 is 35. Die ligt al goed, dus geen wissel."
+16: "De laatste kaart is vanzelf de grootste. Zes kaarten, vijf rondes."
 Vanaf klik 8 zegt de klas de kleinste voordat ik klik. Waarop de klas let: de grenslijn en het wisbordje. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt.
 Klik 15: 35 ligt al goed, geen wissel. Klik 16: de laatste kaart ligt vanzelf goed. Zes kaarten, vijf rondes.
 Loopt de les uit, dan doe ik ronde 2 tot 5 sneller en zegt de klas alleen de kleinste.
@@ -149,7 +158,7 @@ Opdracht 1. Per ronde: de kleinste, de wissel, de nieuwe rij.
 
 `41  16  33  8  27  12`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf de rij na ronde 3 op je wisbordje.
 
@@ -290,11 +299,9 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien: re
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Klaar? Maak opdracht 7.
 
-</div>
+Thuis havo: 2b, 2c en 3. Thuis vwo: 2b, 2c, 4 en 5.
 
 <Timer :minuten="7" />
 
@@ -308,7 +315,7 @@ Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaat
 
 ---
 
-# Laat zien wat je meeneemt
+# Laat zien wat je nu kunt
 
 1. Sorteer `6 4 1 7 3`. Wat is de rij na ronde 1 en 2?
 2. Waarom sorteert een zoekapp zijn lijst één keer?

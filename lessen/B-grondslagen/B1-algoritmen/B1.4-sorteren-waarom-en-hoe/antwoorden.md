@@ -108,7 +108,7 @@ Bij b: 200 000 halveren tot 1 gaat 18 keer (2¹⁷ = 131 072 is kleiner dan 200 
 
 **a.** (T2) `["Daan", "Noor", "Sam", "Yara"]`. Python kan teksten vergelijken met `<`: in alfabetische volgorde, teken voor teken. Let op: hoofdletters komen voor kleine letters, dus `"yara"` zou achter `"Yara"` en ook achter `"Sam"` komen.
 
-**b.** (T2) In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het om ook de naam aan te passen (`plek_van_grootste`).
+**b.** (I) Sorteren door selectie doet drie wissels: `1 3 2 2`, `1 2 3 2`, `1 2 2 3`. Het kan met twee: wissel eerst plek 1 met plek 3 (`2 2 1 3`) en dan plek 0 met plek 2 (`1 2 2 3`). Door de twee gelijke getallen kiest het algoritme in ronde 2 niet de slimste 2: het neemt de eerste die het tegenkomt.
 
 ## Exit-ticket
 
