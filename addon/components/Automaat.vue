@@ -36,9 +36,11 @@
  *   ]"
  *   invoer="munt duw duw" :lees="1" />
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed, inject, ref, type Ref, useId } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { vind } from '../gedeeld/vind'
+
+const kopId = `aut-kop-${useId()}`
 
 interface Toestand {
   id: string
@@ -210,18 +212,18 @@ function opnieuw() { eigen.value = [] }
   <div class="aut">
     <svg class="aut-svg" :class="{ 'is-weg': !plaatje }" :viewBox="`0 0 ${breedte} ${hoogte}`" :style="{ aspectRatio: `${breedte} / ${hoogte}`, '--aut-naam': tekstPx(22) + 'px', '--aut-lang': tekstPx(18) + 'px', '--aut-label': tekstPx(22) + 'px' }">
       <defs>
-        <marker id="aut-kop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <marker :id="kopId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M 0 0 L 10 5 L 0 10 z" class="aut-kop" />
         </marker>
       </defs>
 
       <g v-for="t in toestanden" :key="'b' + t.id">
-        <path v-if="t.begin" :d="beginPijl(t)" class="aut-pijl" :class="{ 'is-weg': !zichtbaar(t.beginStap ?? t.stap) }" marker-end="url(#aut-kop)" />
+        <path v-if="t.begin" :d="beginPijl(t)" class="aut-pijl" :class="{ 'is-weg': !zichtbaar(t.beginStap ?? t.stap) }" :marker-end="`url(#${kopId})`" />
       </g>
 
       <g v-for="p in pijlen" :key="'p' + p.i" class="aut-groep" :class="{ 'is-weg': !zichtbaar(p.stap) }">
         <path v-if="nu.pijl === p.i && leest" :d="p.d" class="aut-gloed" />
-        <path :d="p.d" class="aut-pijl" :class="{ 'is-aan': nu.pijl === p.i && leest }" marker-end="url(#aut-kop)" />
+        <path :d="p.d" class="aut-pijl" :class="{ 'is-aan': nu.pijl === p.i && leest }" :marker-end="`url(#${kopId})`" />
         <text :x="p.lx" :y="p.ly" class="aut-label" :class="{ 'is-weg': !labelsAan }" text-anchor="middle" dominant-baseline="central">{{ p.label }}</text>
       </g>
 

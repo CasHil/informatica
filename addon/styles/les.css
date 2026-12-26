@@ -100,3 +100,8 @@
 
 /* Slidev's line numbers are light grey (about 2:1 on the code background); muted passes AA. */
 .slidev-code-line-numbers .slidev-code code .line::before { color: #5F5D84 !important; opacity: 1 !important; }
+
+.slidev-layout .slidev-code-wrapper + p,
+.slidev-layout pre + p {
+  margin-top: 16px;
+}

@@ -4,7 +4,7 @@ Waarom vind je de ene knop meteen en zoek je je naar de andere suf? In dit keuze
 
 ## Voor je begint
 
-- **Tijd** 12 lessen voor vwo en 10 voor havo, dat O1.5 en O2.4 overslaat. Met drie lessen per week is dat ongeveer vier weken.
+- **Tijd** 12 lessen voor vwo en 10 voor havo, dat O1.5 en O2.4 overslaat. Met drie lessen per week is dat ongeveer vier weken. Vwo doet O2.4 en O1.5 na O3.3, in die volgorde.
 - **Plek in het jaar** De tweede helft van leerjaar 5, of leerjaar 6 op het vwo. Doe dit thema na F1.
 - **Voorkennis** Leerlingen kennen de tien vuistregels voor een goed scherm en hebben zelf een interface beoordeeld (F1). Ze hebben al eens iemand hun werk laten proberen (P.10).
 - **Klaarleggen** Voor elke les het werkblad op papier, wisbordjes met stiften en briefjes voor het exit-ticket. Voor O1.3 print je de tikbladen op ware grootte, voor O3.1 en O3.2 leg je extra papier en stiften klaar.
