@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Klopt het altijd?
+# Klopt een algoritme altijd?
 
-Correctheid
+Correctheid: zeker weten dat het goed gaat
 
 <!--
 Les B1.8. Vorige les: efficiëntie, stappen tellen (B1.7). Volgende les: de kortste route (B1.9).
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Gratis bezorging vanaf 25 euro. Welk paar test de rand?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['10 en 50', '24 en 25', '25 en 26', '0 en 100']" :goed="1" />
 
@@ -44,7 +42,7 @@ clicks: 1
 
 # Ik heb een sorteerprogramma gebouwd. Maak het kapot.
 
-Jij kiest de lijst. Hij sorteert.
+Jij kiest de lijst. Het programma sorteert hem.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg niets over hoe het programma werkt. Het is een zwarte doos.
@@ -54,7 +52,9 @@ Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
 
 ---
 
-# Welke lijst laat het programma falen?
+# Bij welke lijst gaat het fout?
+
+Noem een lijst. Zeg ook wat eruit moet komen.
 
 <ZwarteDoos />
 
@@ -72,6 +72,8 @@ clicks: 3
 ---
 
 # Kun je alle lijsten testen?
+
+Hoeveel lijsten van 5 getallen zijn er? Gok.
 
 <AlleLijsten />
 
@@ -92,9 +94,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vinden en noemen: tegenvoorbeeld, pre- en postconditie
-- Uitleggen: wat geslaagde tests niet bewijzen
-- Bepalen: wat na ronde k vooraan staat
+- Foute lijsten vinden, voorwaarden vooraf noemen
+- Uitleggen wat geslaagde tests niet bewijzen
+- Zeggen wat na ronde k vooraan staat
 
 </Stagger>
 
@@ -142,6 +144,7 @@ VOORDOEN, hardop denken (0:10 tot 0:13). Ik loop de code regel voor regel na en 
 Eerst de uitleg van het programma in één zin: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik".
 Nieuw: [0] * len(lijst) maakt een lijst met evenveel nullen (zeg het één keer). Verder is alles bekend.
 Ik denk hardop, in drie vragen die ik elke keer stel: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
+Klik 1: "Het tegenvoorbeeld heeft twee keer de 3." Klik 2: "Eerst drie nullen." Klik 11: "Een 3 is weg en er staat een 0 bij."
 Klik 3 en 4: "Eerste getal 3. Hoeveel zijn kleiner? Alleen de 1. Plek 1." Klik 5: de 3 gaat naar plek 1. Klik 6 en 7: de 1 gaat naar plek 0.
 Klik 8 tot 10: "Weer een 3. Weer plek 1. Maar die plek is al bezet. De tweede 3 komt eroverheen." Klik 11: de uitvoer.
 Ik zeg erbij: bij verschillende getallen heeft elk getal een eigen aantal kleinere getallen, dus een eigen plek. Daarom leek het zo lang te kloppen.
@@ -154,8 +157,6 @@ clicks: 1
 ---
 
 # Het programma slaagt voor 1000 lijsten. Wat weet je?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Het klopt voor elke lijst', 'Er zit geen fout meer in', 'Het klopt voor deze 1000 lijsten', 'Het is bewezen']" :goed="2" />
 
@@ -175,7 +176,7 @@ clicks: 6
 
 # Zes soorten lijsten test je altijd
 
-Wat geeft `plaats_sorteer` terug? Zeg het voordat je klikt.
+Dit is `plaats_sorteer`, het programma van daarnet. Wat geeft het terug?
 
 <Voorspel :rijen="[
   { code: '[]', uit: '[]', bij: 'leeg' },
@@ -206,7 +207,9 @@ clicks: 1
 class: code-compact
 ---
 
-# Welke lijst ontmaskert deze functie?
+# Bij welke lijst gaat deze functie fout?
+
+De functie moet het grootste getal geven.
 
 ```python
 def grootste_getal(lijst):
@@ -255,9 +258,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Begin: nul kleinste vooraan. Dat klopt.
-- Ronde: de kleinste van de rest erbij.
-- Einde: het laatste getal is het grootste.
+- Aan het begin klopt het: niets vooraan.
+- Elke ronde komt de volgende kleinste erbij.
+- Het laatste getal is dan het grootste.
 
 </Stagger>
 
@@ -275,7 +278,7 @@ clicks: 1
 
 # Wat staat na ronde 3 vooraan?
 
-Selection sort op `9 4 7 1 6 3`. Schrijf de letter op je wisbordje.
+Selection sort op `9 4 7 1 6 3`.
 
 <Keuze :opties="['9 4 7', '1 4 7', '1 3 7', '1 3 4']" :goed="3" />
 
@@ -294,7 +297,7 @@ class: code-compact
 
 # In welke ronde klopt de zin niet meer?
 
-Een foute versie van selection sort op 5 3 4 1 2.
+Foute selection sort. De zin: de k kleinste staan vooraan.
 
 ```text
 begin     5 3 4 1 2
@@ -340,7 +343,7 @@ CONTROLE 5b (wisbordje): "Is 'het programma stopt' de postconditie van binair zo
 clicks: 6
 ---
 
-# Samen: ontmasker drie versies
+# Samen: vind de drie foute versies
 
 <script setup>
 const T = (t, s, kreeg) => ({ t, s, kreeg })
@@ -387,14 +390,14 @@ Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(li
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a, 4a en 4b
-- Vwo: opdracht 2b, 2c, 3b, 5a, 5b, 5c
+- Havo: opdracht 2, 3a, 4a, 4b
+- Vwo: opdracht 2b–2d, 3b, 5a–5c
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6a tot en met 6c.
+Klaar? Maak 6a–6c. Thuis havo: 3b, 4c, 4d, 6, 7a–7d. Thuis vwo: 3a, 4, 5d, 6, 7.
 
 </div>
 
@@ -411,10 +414,10 @@ Huiswerk havo: opdracht 3b, 4c, 4d, 6 en 7a tot en met 7d (ongeveer 30 minuten).
 
 # Laat zien wat je meeneemt
 
-1. Een functie slaagt voor 50 tests. Is hij goed?
+1. Een functie slaagt voor 50 tests. Weet je zeker dat hij klopt?
 2. Noem drie soorten lijsten die je altijd test
 3. Selection sort op 8 3 6 1. Wat staat na ronde 2 vooraan?
-4. Binair zoeken: wat is de preconditie, en wat als hij niet klopt?
+4. Binair zoeken: wat is de preconditie? En wat als die niet klopt?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
@@ -427,7 +430,7 @@ Ik noteer per antwoord het percentage. Ik sorteer de briefjes na de les op vraag
 layout: end
 ---
 
-# Kiest hij altijd de kortste weg?
+# Kiest een routeplanner altijd de kortste weg?
 
 Volgende les: de kortste route
 

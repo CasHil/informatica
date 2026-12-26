@@ -3,7 +3,7 @@
     "component": "ZwarteDoos",
     "slug": "testen-met-een-zwarte-doos",
     "titel": "Testen met een zwarte doos",
-    "intro": "Deze zwarte doos is een sorteerprogramma met een verstopte fout: je ziet alleen wat erin gaat en wat eruit komt. Typ een lijst van hoogstens 8 getallen van 1 tot en met 99 (bijvoorbeeld `5 2 8 1`) en klik op **Test deze lijst**. Zoek een lijst waarbij het misgaat.",
+    "intro": "Bij welke lijst sorteert dit programma fout? Typ hoogstens 8 getallen van 1 tot en met 99, bijvoorbeeld `5 2 8 1`. Klik op **Test deze lijst**.",
     "begrippen": [
       {
         "term": "Test",
@@ -34,7 +34,7 @@
     "component": "AlleLijsten",
     "slug": "waarom-je-niet-alles-kunt-testen",
     "titel": "Waarom je niet alles kunt testen",
-    "intro": "Hoeveel lijsten met getallen van 1 tot en met 10 bestaan er, en hoe lang duurt het om ze allemaal te testen? Jij doet 1 test per seconde, een computer 1 miljoen. Ga met **Volgende** door de rijen.",
+    "intro": "Kun je alle lijsten testen? De getallen lopen van 1 tot en met 10. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Biljoen",
@@ -68,7 +68,7 @@
     "dia": 7,
     "slug": "een-fout-in-een-sorteerprogramma",
     "titel": "Een fout in een sorteerprogramma",
-    "intro": "Dit programma zet elk getal op de plek die past bij het aantal kleinere getallen. Het loopt hier stap voor stap met `[3, 1, 3]`, een tegenvoorbeeld: een invoer waarbij het een fout antwoord geeft. Ga met **Volgende** door het programma en let op de lijst `uitkomst`.",
+    "intro": "Waarom sorteert dit programma `[3, 1, 3]` fout? Let op de lijst `uitkomst`. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Lijst en index",
@@ -103,7 +103,7 @@
     "component": "RondeSpoor",
     "slug": "invariant-bij-selection-sort",
     "titel": "Invariant bij selection sort",
-    "intro": "Selection sort zoekt elke ronde de kleinste van de rest (die licht op) en wisselt hem naar voren. Onder de rij staat wat er gebeurt en welke zin dan waar is. Ga met **Volgende** door de stappen.",
+    "intro": "Wat weet je zeker na elke ronde van selection sort? De kleinste van de rest licht op en gaat naar voren. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -146,7 +146,7 @@
     "component": "Vangnet",
     "slug": "tests-die-fouten-vangen",
     "titel": "Tests die fouten vangen",
-    "intro": "`is_gesorteerd(lijst)` moet `True` geven als de getallen van klein naar groot staan, en anders `False`. Van de vier versies zijn er drie fout. Bedenk bij elke versie welke test hem vangt, en klik dan op **Volgende**.",
+    "intro": "Welke test vangt welke foute versie? `is_gesorteerd` geeft `True` als de getallen van klein naar groot staan. Bedenk een test en klik op **Start**.",
     "begrippen": [
       {
         "term": "Test",
@@ -410,7 +410,7 @@
         "uitleg": "Het stuk van de lijst waarin het gezochte getal nog kan staan loopt van plek `laag` tot plek `hoog`. `midden` is de plek in het midden daarvan. De plekken zijn genummerd vanaf 0."
       }
     ],
-    "intro": "Binair zoeken zoekt hetzelfde getal in dezelfde zeven getallen: links op volgorde, rechts door elkaar. Eerst wordt de **preconditie** gecontroleerd (de voorwaarde vooraf), dan volgen de rondes, en aan het eind de **postconditie** (de garantie achteraf). Ga met **Volgende** door de stappen en vergelijk de twee kanten.",
+    "intro": "Werkt binair zoeken ook als de lijst door elkaar staat? Links staan de getallen op volgorde, rechts niet. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 6,
     "stappenMax": 7,
     "instellingen": {

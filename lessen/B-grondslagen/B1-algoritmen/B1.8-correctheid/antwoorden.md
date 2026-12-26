@@ -163,6 +163,8 @@ Met de gegeven lijst en doel 27 slagen beide (de uitkomst is 4). Ook goed: de po
 
 **i.** (T1) (1) Als het stopt, is het antwoord goed (de zin blijft waar). (2) Het stopt altijd (het aantal indexen wordt elke ronde kleiner). De versie van g voldoet niet aan (2).
 
+**j.** (I) Ja, met dubbele getallen: `[1, 2, 1]` is niet gesorteerd, maar 1 en 2 worden allebei gevonden. Met allemaal verschillende getallen kan het niet: elk getal vinden lukt dan alleen als de lijst gesorteerd is.
+
 ## Exit-ticket
 
 1. (R, doel 2) Niet zeker. Je weet alleen dat het klopt voor die 50 lijsten. Eén tegenvoorbeeld is genoeg om te zeggen dat het fout is. Veelgemaakte fout: "ja, bijna zeker" of "ja, want 50 is veel" (veel tests tellen als bewijs).

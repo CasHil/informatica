@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt fouten in programma's en legt uit wanneer je zeker weet dat ze kloppen.
+
 > **Tegenvoorbeeld en randlijsten.** Een tegenvoorbeeld is één invoer waarbij een programma een verkeerde uitvoer geeft. Eén tegenvoorbeeld bewijst dat het fout is; geslaagde tests bewijzen niet dat het goed is. Test daarom altijd de zes soorten randlijsten: leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk.
 
 ## Opdracht 1: maak een testtabel
@@ -53,13 +55,23 @@ def is_gesorteerd(lijst):
     return True
 ```
 
-**a.** Welke rij van je tabel vangt versie A? Wat doet A fout?
+Een rij vangt een versie als die versie daarbij iets anders geeft dan jij verwacht.
 
-**b.** Welke rij vangt versie C? Wat doet C fout?
+**a.** Schrijf op welke rij van je tabel versie A vangt, en wat A fout doet.
 
-**c.** Welke rij vangt versie D? Wat doet D fout?
+............................................................................
 
-**d.** Versie B slaagt voor alle zes rijen. Weet je nu zeker dat B altijd klopt? Leg uit waarom.
+**b.** Doe hetzelfde voor versie C.
+
+............................................................................
+
+**c.** Doe hetzelfde voor versie D.
+
+............................................................................
+
+**d.** Versie B slaagt voor alle zes rijen. Leg uit of je nu zeker weet dat B altijd klopt.
+
+............................................................................
 
 ## Opdracht 2: zoek een tegenvoorbeeld
 
@@ -76,6 +88,8 @@ def kleinste_getal(lijst):
     return kleinste
 ```
 
+Invoer: .................... Verwacht: .................... Geeft: ....................
+
 **b.** Eis: geef de index van het kleinste getal van een lijst met minstens één getal. Zijn er meer kleinste getallen, dan de eerste index.
 
 ```python
@@ -86,6 +100,8 @@ def plek_kleinste(lijst):
             plek = i
     return plek
 ```
+
+Invoer: .................... Verwacht: .................... Geeft: ....................
 
 **c.** Eis: tel hoeveel getallen in de lijst groter zijn dan `grens`.
 
@@ -98,7 +114,11 @@ def aantal_groter(lijst, grens):
     return aantal
 ```
 
-**d.** Stel: je probeert bij c vier randlijsten en vindt geen tegenvoorbeeld. Weet je dan zeker dat de functie klopt? Leg uit waarom.
+Invoer: .................... Verwacht: .................... Geeft: ....................
+
+**d.** Stel: je probeert bij c vier randlijsten en vindt geen tegenvoorbeeld. Leg uit of je dan zeker weet dat de functie klopt.
+
+............................................................................
 
 ## Opdracht 3: de zin bij selection sort
 
@@ -115,11 +135,13 @@ def aantal_groter(lijst, grens):
 | 4 | | | |
 | 5 | | | |
 
-**b.** Leg uit waarom de zin waar blijft. Havo: vul de zinnen in. Vwo: schrijf het in drie eigen zinnen.
+**b.** Leg uit waarom de zin waar blijft. Havo: vul de zinnen in. Vwo: schrijf hieronder drie eigen zinnen.
 
 1. Vóór ronde 1 staan er ........ getallen vooraan. Dat klopt, want ........
 2. Stel dat de zin klopt na ronde k. In ronde k + 1 zoek je de ........ van de rest. Alles vooraan is ........ dan alles in de rest. Dus dit getal komt direct ........ de getallen die al vooraan staan.
 3. Na de laatste ronde staan er ........ getallen vooraan. Het laatste getal is dan het ........ . En het stopt, want er zijn maar ........ rondes.
+
+............................................................................
 
 ## Opdracht 4: vind de ronde waarin het misgaat
 
@@ -148,9 +170,15 @@ def sorteer_fout(lijst):
 
 **b.** In welke ronde klopt de zin voor het eerst niet meer? Welke twee getallen staan er dan vooraan, en welke hadden er moeten staan?
 
+............................................................................
+
 **c.** Voer `sorteer_fout` uit op `1 2 3` en op `2 1`. Welke van de twee gaat fout?
 
+............................................................................
+
 **d.** Leg uit waarom het bij `2 1` toch goed gaat.
+
+............................................................................
 
 ## Opdracht 5: een andere zin bij insertion sort (vwo)
 
@@ -168,13 +196,25 @@ Insertion sort: in ronde k pak je het getal op index k en schuif je het naar lin
 
 **b.** Klopt de zin "na ronde k staan de k kleinste vooraan" bij insertion sort? Geef een tegenvoorbeeld uit je tabel.
 
+............................................................................
+
 **c.** Schrijf een zin op die bij insertion sort wel na elke ronde waar blijft.
+
+............................................................................
 
 **d.** Leg uit waarom jouw zin na elke ronde waar blijft, en wat hij zegt na de laatste ronde.
 
+............................................................................
+
+............................................................................
+
 **e.** (extra) Het wisselgeld-algoritme uit de eerste les over algoritmen kiest steeds de grootste munt die past. Met munten van 4, 3 en 1 cent: bij welk bedrag onder de 10 cent geeft het niet het kleinste aantal munten?
 
-**f.** (extra) Het bestand `munten.py` test het algoritme voor alle bedragen tot en met 1000 cent, met de euromunten 200, 100, 50, 20, 10, 5, 2 en 1. Voer het uit. Is de uitkomst een bewijs dat het algoritme altijd klopt?
+............................................................................
+
+**f.** (extra) Het bestand `munten.py` test het algoritme voor alle bedragen tot en met 1000 cent, met de euromunten 200, 100, 50, 20, 10, 5, 2 en 1. Voer het uit. Leg uit of de uitkomst bewijst dat het algoritme altijd klopt.
+
+............................................................................
 
 ## Opdracht 6: repareer de zwarte doos
 
@@ -194,11 +234,13 @@ def plaats_sorteer(lijst):
 
 **a.** Wat geeft `plaats_sorteer([4, 4, 7])` terug? Schrijf je voorspelling op. Voer de functie daarna uit en vergelijk.
 
+............................................................................
+
 **b.** Schrijf drie `assert`-regels die bij dit programma falen: één met `[3, 1, 3]`, één met een eigen lijst met dubbele getallen en één met een lijst waarin alle getallen gelijk zijn.
 
 **c.** Repareer de functie. Tel bij elk getal ook de gelijke getallen die eerder in de lijst staan: gebruik `for i in range(len(lijst))` en `for j in range(len(lijst))`, en tel ook mee als `lijst[j] == lijst[i]` en `j < i`.
 
-**d.** Test je reparatie met dit programma. Het maakt 10 000 korte lijsten (0 tot en met 6 getallen van 1 tot en met 5) en vergelijkt jouw uitkomst met `sorted(lijst)`, een gesorteerde kopie. Wat print het?
+**d.** Test je reparatie met dit programma. Het maakt 10 000 korte lijsten (0 tot en met 6 getallen van 1 tot en met 5) en vergelijkt jouw uitkomst met `sorted(lijst)`, een gesorteerde kopie. Schrijf op wat het print.
 
 ```python
 import random
@@ -214,7 +256,9 @@ for test in range(10000):
 print("aantal fouten:", fouten)
 ```
 
-**e.** Is dit een bewijs dat je reparatie klopt? Leg uit waarom.
+**e.** Leg uit of dit bewijst dat je reparatie klopt.
+
+............................................................................
 
 ## Opdracht 7: voorwaarde vooraf, garantie achteraf
 
@@ -246,20 +290,62 @@ def binair_zoeken(lijst, doel):
 | `grootste_getal(lijst)`: de lijst heeft minstens één getal | | |
 | `grootste_getal(lijst)`: de uitkomst staat in de lijst en geen getal in de lijst is groter | | |
 
-**b.** Een goede versie van `grootste_getal` begint met `grootste = lijst[0]`. Wat gebeurt er bij `grootste_getal([])`?
+**b.** Een goede versie van `grootste_getal` begint met `grootste = lijst[0]`. Schrijf op wat er gebeurt bij `grootste_getal([])`.
+
+............................................................................
 
 **c.** Welke preconditie wordt dan geschonden? Wie maakt de fout: de functie, of wie hem aanroept?
 
+............................................................................
+
 **d.** Je roept `binair_zoeken(lijst, doel)` aan met `lijst = [4, 9, 13, 21, 27, 35, 42]` en `doel = 27`. Schrijf twee `assert`-regels: één die vóór de aanroep de preconditie controleert, en één die erna de postconditie controleert. De regels moeten voor elk doel werken, dus zet de uitkomst 4 er niet in. `sorted(lijst)` geeft een gesorteerde kopie.
 
-**e.** (vwo) Neem nu `lijst = [35, 9, 21, 42, 4, 27, 13]`, die niet gesorteerd is. Zoek elk van de zeven getallen op met `binair_zoeken`. Bij welke getallen geeft het toch het goede antwoord?
+............................................................................
 
-**f.** (vwo) Wat zegt een geslaagde test op een lijst die de preconditie schendt?
+............................................................................
+
+**e.** (vwo) Neem nu `lijst = [35, 9, 21, 42, 4, 27, 13]`, die niet gesorteerd is. Zoek elk van de zeven getallen op met `binair_zoeken`. Schrijf op bij welke getallen het toch het goede antwoord geeft.
+
+............................................................................
+
+**f.** (vwo) Leg uit wat een geslaagde test zegt als de lijst niet aan de preconditie voldoet.
+
+............................................................................
 
 Bij binair zoeken blijft altijd waar: *als het doel in de lijst staat, staat het op een index van `laag` tot en met `hoog`*.
 
-**g.** (vwo) Een klasgenoot schrijft `laag = midden` in plaats van `laag = midden + 1`. Zoek met die versie 99 in `[2, 5, 8, 12, 16, 23, 38, 45, 46, 56, 72, 81, 90, 95, 99]`. Wat gaat er mis?
+**g.** (vwo) Een klasgenoot schrijft `laag = midden` in plaats van `laag = midden + 1`. Zoek met die versie 99 in `[2, 5, 8, 12, 16, 23, 38, 45, 46, 56, 72, 81, 90, 95, 99]`. Schrijf op wat er misgaat.
+
+............................................................................
 
 **h.** (vwo) Bij de goede versie wordt het aantal indexen van `laag` tot en met `hoog` elke ronde kleiner. Leg uit waarom. Waarom geldt dat niet bij de versie van g?
 
+............................................................................
+
 **i.** (vwo) Een algoritme is correct als twee dingen waar zijn. Welke twee? Welke van de twee is niet waar bij de versie van g?
+
+............................................................................
+
+**j.** (extra) Bestaat er een lijst die niet gesorteerd is, waarop `binair_zoeken` toch elk getal uit de lijst vindt? Geef een voorbeeld, of leg uit waarom het niet kan.
+
+............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk per versie welke getallen echt vergeleken worden.
+- **Opdracht 1, hint 2.** Bij A: schrijf voor een lijst van drie getallen op welke waarden `i` krijgt.
+- **Opdracht 2, hint 1.** Kijk naar de startwaarde en naar de grenzen van `range`.
+- **Opdracht 2, hint 2.** Bij a: probeer eens een lijst met heel grote getallen.
+- **Opdracht 3, hint 1.** Zoek eerst het kleinste getal van de rest. Wissel het daarna naar voren.
+- **Opdracht 3, hint 2.** In ronde 1 wisselen de 2 en de 8 van plek.
+- **Opdracht 4, hint 1.** Let op de 0: waar begint het zoeken elke ronde?
+- **Opdracht 4, hint 2.** In ronde 1 is de kleinste de 1. Die wisselt met de 5.
+- **Opdracht 5, hint 1.** Kijk na elke ronde alleen naar de getallen die al een beurt hadden.
+- **Opdracht 5, hint 2.** Bij c: vergelijk de eerste getallen na ronde k met de eerste getallen van de beginrij.
+- **Opdracht 6, hint 1.** Speel de functie na met `[4, 4, 7]`. Welke `plek` krijgt elke 4?
+- **Opdracht 6, hint 2.** Bij c: de eerste regel van de buitenste lus blijft `plek = 0`.
+- **Opdracht 7, hint 1.** Vraag bij elke zin: gaat het over wat erin gaat, of over wat eruit komt?
+- **Opdracht 7, hint 2.** Bij g: houd `laag`, `hoog` en `midden` bij in een tabel.
+- **Opdracht 7, hint 3.** Bij j: denk aan de soorten randlijsten.
