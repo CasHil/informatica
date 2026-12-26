@@ -23,8 +23,6 @@ clicks: 1
 
 # Wat kan random.randint(1, 6) geven?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Alleen 1 tot en met 5', 'Alle getallen van 1 tot en met 6', 'Ook 0 en 7', 'Altijd hetzelfde getal']" :goed="1" />
 
 <!--
@@ -55,12 +53,12 @@ clicks: 1
 
 # Sam fietst langs vijf stoplichten
 
-Rood bij 1 of 2 op de dobbelsteen. Rood is één minuut wachten. Hoeveel minuten wacht Sam?
+Rood bij 1 of 2 op de dobbelsteen. Rood is één minuut wachten. Gok: hoeveel minuten wacht Sam?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Eerst voorspelt iedereen: ze schrijven één getal op het wisbordje (minuten wachten) en laten het nog niet zien.
 Dan rijdt iedereen één rit: vijf keer gooien, waarbij 1 of 2 rood is. De leerlingen tellen de rode lichten: dat is hun uitkomst.
-Wie geen dobbelsteen heeft, gebruikt de rij cijfers op het werkblad en begint bij het eigen nummer. Ik zeg nog niets over gemiddelden.
+Wie geen dobbelsteen heeft, krijgt nu al het werkblad, dubbelgevouwen: alleen de rij cijfers is te zien. Die leerling begint bij het eigen nummer. Ik zeg nog niets over gemiddelden.
 Ik vraag: "Wie zat er met zijn voorspelling goed?" Meestal niemand, of toeval.
 -->
 
@@ -179,13 +177,13 @@ Ik benoem: de getallen onder een derde liggen in het rode stuk. Eén derde van d
 clicks: 1
 ---
 
-# Welke regel geeft 25% kans?
+# Welke regel geeft 40% kans?
 
-<Keuze :opties="['random.random() < 25', 'random.random() > 0.25', 'random.random() == 0.25', 'random.random() < 0.25']" :goed="3" />
+<Keuze :opties="['random.random() < 40', 'random.random() > 0.4', 'random.random() == 0.4', 'random.random() < 0.4']" :goed="3" />
 
 <!--
 CONTROLE 1 (0:24 tot 0:25). Doel 1. Alle wisbordjes gaan tegelijk omhoog, daarna klik ik.
-Goed: D. Wie A kiest, gebruikt 25 in plaats van 0,25: random() geeft nooit iets boven 1, dus altijd waar. Wie B kiest, draait het teken om: dat is 75% kans. Wie C kiest, vergeet dat bijna nooit precies 0,25 voorkomt: 0%.
+Goed: D. Wie A kiest, gebruikt 40 in plaats van 0,4: random() geeft nooit iets boven 1, dus altijd waar. Wie B kiest, draait het teken om: dat is 60% kans. Wie C kiest, vergeet dat bijna nooit precies 0,4 voorkomt: 0%.
 Heeft minder dan 80% het goed, dan haal ik de balk van de vorige slide erbij en leggen we samen B uit: welk stuk van de balk is dat?
 -->
 
@@ -237,16 +235,16 @@ Dat doe ik nog niet: hoe zeker het gemiddelde is (spreiding).
 clicks: 1
 ---
 
-# Het gemiddelde van 1000 ritten wordt ongeveer…
+# Nu 9 lichten. Welk gemiddelde verwacht je?
 
-Er zijn vijf lichten en de kans op rood is 1/3.
+De kans op rood is 1/3. De computer rijdt 1000 ritten.
 
-<Keuze :opties="['1,7', '3,3', '5', 'Precies 2']" :goed="0" />
+<Keuze :opties="['Ongeveer 3', 'Ongeveer 1,7', '9', 'Precies 4']" :goed="0" />
 
 <!--
 CONTROLE 4 (0:30 tot 0:31). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
-Goed: A. 5 lichten maal een derde is ongeveer 1,7. Wie B kiest, rekent 10 lichten. Wie C kiest, denkt dat elk licht rood is. Wie D kiest, verwacht een rond getal bij toeval: het gemiddelde zit er dichtbij, maar is bijna nooit precies 2.
-Heeft minder dan 80% het goed, dan ga ik terug naar de balk op slide 10: een derde van de vijf lichten.
+Goed: A. 9 lichten maal een derde is ongeveer 3. Wie B kiest, neemt de uitkomst van vijf lichten over. Wie C kiest, denkt dat elk licht rood is. Wie D kiest, verwacht bij toeval een precies getal.
+Heeft minder dan 80% het goed, dan ga ik terug naar de balk op slide 10: een derde van de lichten is rood.
 -->
 
 ---
@@ -258,10 +256,10 @@ clicks: 4
 Elke rij: de wachttijden van vier ritten, in minuten.
 
 <Voorspel :rijen="[
-  { code: 'rit 1, zonder seed', uit: '0 1 3 1' },
-  { code: 'rit 2, zonder seed', uit: '2 1 2 2' },
-  { code: 'rit 1, seed(7)', uit: '3 2 3 1' },
-  { code: 'rit 2, seed(7)', uit: '3 2 3 1' },
+  { code: 'start 1, zonder seed', uit: '0 1 3 1' },
+  { code: 'start 2, zonder seed', uit: '2 1 2 2' },
+  { code: 'start 1, seed(7)', uit: '3 2 3 1' },
+  { code: 'start 2, seed(7)', uit: '3 2 3 1' },
 ]" :breed="360" />
 
 <!--
@@ -275,39 +273,34 @@ Dat doe ik nog niet: hoe de formule werkt.
 clicks: 1
 ---
 
-# random.seed(5) staat bovenaan. Je draait het twee keer.
+# Je houdt seed(5) en verandert KANS_ROOD. Wat blijft?
 
-Wat klopt?
+Je draait het programma voor en na de verandering.
 
-<Keuze :opties="['Twee keer andere uitkomsten', 'Alleen de eerste keer toeval', 'Twee keer dezelfde uitkomsten', 'Nu is er geen toeval meer']" :goed="2" />
+<Keuze :opties="['Niets blijft gelijk', 'Het gemiddelde', 'De getallen van random', 'Het aantal rode lichten']" :goed="2" />
 
 <!--
 CONTROLE 5 (0:34 tot 0:35). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
-Goed: C. Wie A kiest, denkt dat toeval altijd verandert. Dan ga ik terug naar slide 15. Wie D kiest, verwart herhaalbaar met voorspelbaar: de uitkomsten blijven niet te voorspellen zonder te draaien; ze zijn alleen herhaalbaar.
+Goed: C. De seed legt de getallen vast, niet wat je ermee doet. Wie A kiest, denkt dat toeval altijd verandert. Dan ga ik terug naar slide 15. Wie B of D kiest, denkt dat de seed de uitkomst vastlegt. Maar met een andere grens worden andere lichten rood.
 Ik maak de brug naar het zelfstandig werken: "Straks draai je het programma met verschillende seeds."
 -->
 
 ---
 
-# Draai nu zelf het model
+# Nu jij: draai zelf het model
 
-- Iedereen: opdracht 1 en 2
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Iedereen: opdracht 1 en 2 (2 samen)
+- Twee minuten alleen. Vast? Hint, buur, docent
 - Klaar? Havo 3, vwo 4, dan 5
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Opdracht 2 doe je met z'n tweeën: de bestuurder typt, de navigator denkt mee.
-
-</div>
+Thuis havo: 3. Thuis vwo: 4.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 en 5 goed gingen; anders doe ik eerst heel opdracht 1 klassikaal.
 Eerst doen we licht 1 en 2 van opdracht 1a samen op het wisbordje, met hulpvragen ("Wat is de grens voor rood?", "Is 0,52 kleiner dan 0,3?"). Daarna werken ze zelf verder.
-Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
 Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1.
 De computer starten kost een minuut of twee. Opdracht 1 is op papier en kan meteen. Opdracht 2 heeft Python nodig.
 Opdracht 1 en 2 passen in de tijd (4 plus 6 minuten, met 2 minuten opstarten erbij; de timer staat op 11). Opdracht 3 (havo, 6 minuten) en 4 (vwo, 8 minuten) zijn voor wie klaar is of huiswerk.
