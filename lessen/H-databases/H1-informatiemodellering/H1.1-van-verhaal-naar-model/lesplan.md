@@ -69,7 +69,7 @@ Vraag daarna, uit C2.1 (gegevens over dingen): "Noem één gegeven van een leerl
 | 2 | 12 | Eén-op-veel: stel de vraag aan allebei de kanten |
 | 3 | 14 | Veel-op-veel: aan beide kanten veel |
 
-**Slide 4, 3 minuten.** De klas leest het verhaal van Smash op het werkblad en schrijft op een wisbordje welke dingen de club bijhoudt. Laat een of twee lijsten voorlezen, klik dan: lid, team, trainer, toernooi. Noemt iemand "inschrijving", zeg dan dat die later terugkomt. Noemt iemand "zaal" of "dag", vraag dan: "Bewaart de club gegevens van de dag?"
+**Slide 4, 3 minuten.** De klas leest het verhaal van Smash op het werkblad en schrijft op een wisbordje welke dingen de club bijhoudt. Laat een of twee lijsten voorlezen. Schrijf dan op het bord: lid, team, trainer, toernooi. Noemt iemand "inschrijving", zeg dan dat die later terugkomt. Noemt iemand "zaal" of "dag", vraag dan: "Bewaart de club gegevens van de dag?"
 
 **Slide 5, 3 minuten.** Werkblad opdracht 1a en 1b: lijnen trekken en tellen. Loop rond en zeg niets over één-op-veel.
 
@@ -77,7 +77,7 @@ Vraag daarna, uit C2.1 (gegevens over dingen): "Noem één gegeven van een leerl
 
 **Slide 7, 1 minuut.** Lid en toernooi. Vraag eerst: "Wat verandert er?" Klik 2 (Yara: 3), klik 3 (Voorjaarscup: 4), klik 4 (Fenna: 0), klik 5: "Tel aan allebei de kanten: één of veel?" Een leerling zegt het in eigen woorden.
 
-**Slide 9 en 10, 3 minuten.** Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of "Joris" een entiteit of een attribuut is (controle 5).
+**Slide 9 en 10, 3 minuten.** Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of "Joris" een entiteit of een attribuut is. Geen van beide: Joris is één trainer.
 
 ## Voordoen (hardop denken)
 
@@ -98,14 +98,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 15 | Een docent heeft meer klassen, een klas heeft meer docenten | D (veel-op-veel) | 2 | Slide 7: Yara en de Voorjaarscup hebben allebei meer lijnen |
 | 4 | 16 | Een film draait meer keren, een vertoning is van één film | A (één film, veel vertoningen) | 2 | Rij c van opdracht 2 samen op het bord |
 | 5 | 11 | Mondeling: is geboortejaar een attribuut van lid, ja of nee? En Sam? | Ja, en nee (Sam is één lid) | 1 | Slide 10: "Is dit één gegeven over het lid?" |
-
-Foute antwoorden:
-
-- Controle 1: A, B en D zijn gegevens van een lid of team.
-- Controle 2: C draait de kanten om (laat opdracht 1b zien: Joris heeft twee lijnen). A vergeet dat een team maar één trainer heeft.
-- Controle 3: A of B kijkt maar één kant op.
-- Controle 4: B of C kijkt niet welke kant "veel" is. D ziet een vertoning niet als ding.
-- Controle 5: ja bij Sam betekent dat de leerling een exemplaar voor een gegeven aanziet, of een attribuut voor een entiteit.
 
 **Slide 16, 5 minuten: werkblad opdracht 2.** Rij a doe je voor, rij b doet de klas met jou, rij c doet iedereen eerst alleen op het wisbordje (controle 4) en daarna op het werkblad. Laat een leerling de twee zinnen van rij c voorlezen: dat is doel 3.
 
@@ -168,5 +160,6 @@ Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), dubbelzijdig, één per leerling. Deel het uit bij slide 4.
 - Per leerling een wisbordje met stift, een potlood en een briefje met de drie exit-vragen.
+- Naamstokjes om beurten te geven.
 - Er zijn geen computers nodig.
-- Slide 6, 7, 9 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- Slide 6, 7, 10, 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

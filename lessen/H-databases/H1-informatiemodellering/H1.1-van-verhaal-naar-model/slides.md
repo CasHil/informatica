@@ -176,7 +176,7 @@ clicks: 2
 
 <!--
 UITLEG stap 1b (0:15 tot 0:17). Eén nieuw idee: attribuut. Klik 1: bij Lid. Ik vraag de klas: "Welk gegeven van een lid staat in het verhaal?" Klik 2: de rest.
-Nieuw geval: "Noem een attribuut van trainer dat niet in het verhaal staat." Dan: "Is Joris een entiteit of een attribuut?"
+Nieuw geval: "Noem een attribuut van trainer dat niet in het verhaal staat." Dan: "Is Joris een entiteit of een attribuut?" Geen van beide: Joris is één trainer.
 "Sam is geen attribuut van Lid. Sam is één lid, met als naam Sam."
 Welk attribuut een sleutel is, komt pas in H1.2.
 -->
@@ -276,6 +276,7 @@ CONTROLE 3 (0:26 tot 0:28), doel 2. De klas gebruikt de wisbordjes.
 Goed: D. Beide kanten veel.
 Wie A of B kiest, kijkt maar één kant op. Ik vraag: "En vanaf de andere kant?" Wie C kiest, denkt dat het nooit meer dan één is.
 Heeft minder dan 80% het goed, dan laat ik slide 7 erbij zien: Yara en de Voorjaarscup hebben allebei meer dan één lijn.
+Wie klaar is: verzin één nieuwe regel waardoor lid en team ook veel-op-veel wordt.
 -->
 
 ---
