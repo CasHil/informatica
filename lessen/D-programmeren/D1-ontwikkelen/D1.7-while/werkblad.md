@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je laat de computer iets herhalen zolang dat nodig is, zonder het steeds over te typen.
 
-> **Zo werkt een while-lus.** Een lus herhaalt een blok. Elke keer dat het blok draait, heet een ronde. De computer stelt de vraag van de voorwaarde vóór elke ronde, ook vóór de eerste. Na het blok springt hij terug naar de vraag. Een lus die telt, heet een tellus. Die heeft een start, een voorwaarde en een stap.
+> **Zo werkt een while-lus.** Een lus herhaalt een blok. Elke keer dat het blok draait, heet een ronde. De computer stelt de vraag van de voorwaarde vóór elke ronde, ook vóór de eerste. Na het blok springt hij terug naar de vraag. Alleen daar kan de lus stoppen. Verandert het antwoord halverwege het blok, dan maakt de computer het blok eerst af. Een lus die telt, heet een tellus. Die heeft een start, een voorwaarde en een stap.
 
 ```python
 teller = 3              # start
@@ -94,7 +94,7 @@ print("Start!")
 
 ## Opdracht 4: zoek de fout in de lus
 
-Voer deze programma's niet uit. Vul bij elk programma de drie stippellijnen in.
+Voer deze programma's niet uit. Beantwoord bij elk programma drie vragen: wat komt er op het scherm, wat is er mis en hoe herstel je het?
 
 **a.** De schrijver wil 1 tot en met 5 printen.
 
@@ -189,6 +189,8 @@ print("Welkom!")
 
 **c.** Laat het programma tellen hoe vaak je een wachtwoord hebt ingetypt. Aan het eind print het bijvoorbeeld: `Welkom! Je had 3 pogingen nodig.`
 
+Test met `open`, `abc` en `sesam`: er moet 3 uitkomen. Klopt het niet? Kijk bij welk getal je begint te tellen.
+
 ## Opdracht 6: wanneer is je spaargeld verdubbeld? (vwo)
 
 Je zet 1000 euro op een spaarrekening. Elk jaar komt er 3% rente bij. Dat reken je uit met `saldo = saldo * 1.03`.
@@ -201,7 +203,7 @@ Je zet 1000 euro op een spaarrekening. Elk jaar komt er 3% rente bij. Dat reken 
 
 **d.** De bank verlaagt de rente naar 0%. Wat doet je programma dan? Leg het uit zonder het te proberen.
 
-**e.** Waarom kun je bij deze opdracht niet vooraf zeggen hoeveel rondes de lus maakt? Schrijf één of twee zinnen.
+**e.** Bij opdracht 3c zie je aan de code hoeveel rondes de lus maakt. Waarom zie je dat hier niet? Kun je het met machten toch uitrekenen?
 
 ## Opdracht 7: de rij van 3n + 1 (extra)
 
@@ -229,7 +231,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Speel de computer voor twee of drie rondes. Wat verandert er?
 - **Opdracht 4, hint 2.** Kijk per programma naar drie dingen: de stap, de richting van de stap en de voorwaarde.
 - **Opdracht 5, hint 1.** Wat moet er in het vakje zitten voordat de vraag voor het eerst wordt gesteld?
-- **Opdracht 5, hint 2.** Bij c: maak vóór de lus een vakje `pogingen`. Hoe vaak is er dan al gevraagd?
+- **Opdracht 5, hint 2.** Is `Sesam` dezelfde tekst als `sesam`? Kijk naar de hoofdletter.
+- **Opdracht 5, hint 3.** Bij c: maak vóór de lus een vakje `pogingen`. Hoe vaak is er dan al gevraagd?
 - **Opdracht 6, hint 1.** Kijk naar opdracht 1. Welk vakje telt daar de rondes?
 - **Opdracht 6, hint 2.** Begin met `saldo = 1000` en `jaren = 0`. Zolang wat waar is, ga je door?
 - **Opdracht 7, hint 1.** In de lus staat een `if`. Welke vraag stel je over het getal?

@@ -111,9 +111,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: de lus met de hand volgen
-- Schrijven: een lus die telt, met drie onderdelen
-- Verklaren: waarom een lus nooit stopt
+- Je volgt een lus met de hand
+- Je schrijft een lus die telt
+- Je legt uit waarom een lus doorgaat
 
 </Stagger>
 
@@ -154,8 +154,9 @@ const stappenA = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:17). Eén nieuw idee: na het blok springt de computer terug naar de vraag.
-Ik speel de computer. Eén klik per stap, de zinnen staan in het lesplan.
+Ik speel de computer. Eén klik per stap. De zinnen staan op de slide.
 Voor klik 5: "Het blok is klaar. Naar welke regel ga ik nu?" De klas let op naar welke regel de markering springt. Een leerling verklaart waarom. Iedereen houdt het regelnummer met de vingers omhoog. Veel leerlingen zeggen 5. Dan klikken: de gemarkeerde regel springt omhoog. Dat is de lus.
+Na klik 5: "Schrijf op: hoe vaak stelt de computer de vraag, en hoe vaak draait het blok? Bij klik 12 kijken we na."
 Bij elke terugkeer dezelfde drie zinnen: "Ik ben terug bij de vraag. Wat zit er nu in het vakje? Is het nog waar?" Vanaf klik 8 zegt de klas mee.
 Klik 10: teller is 0, maar de lus stopt pas als de vraag opnieuw gesteld is.
 Klik 12: de vraag is één keer vaker gesteld dan het blok is uitgevoerd.
@@ -323,8 +324,8 @@ CONTROLE 7, wisbordje: "Staat in een spoortabel alleen wat er op het scherm komt
 Ronde 1 vul ik op het bord in, de klas zegt voor. Ronde 2 in tweetallen. Ronde 3 en verder alleen.
 Ik zeg weer de drie zinnen: "Ik ben bij de vraag. Wat zit er in saldo? Is het nog waar?"
 Dan klikken, CONTROLE 8 op het wisbordje: wat print het programma? Goed: 4 (saldo wordt 65, 80, 95, 110).
-Wie 3 schrijft, stopt bij 95 of telt de laatste ronde niet. Wie 5 schrijft, telt de vraag die nee oplevert mee. Wie 110 schrijft, geeft het saldo.
-Verschil met de tellus: hier weet je vooraf niet hoeveel rondes het worden. De lus stopt als er iets gebeurt.
+Wie 3 schrijft, stopt bij 95, of stopt zodra saldo 110 is en slaat regel 5 over. Vraag: "Saldo is 110. Is de computer al terug bij de vraag?" Nee: eerst komt er nog 1 bij weken. Wie 5 schrijft, telt de vraag die nee oplevert mee. Wie 110 schrijft, geeft het saldo.
+Verschil met de tellus: hier zie je het aantal rondes niet in de code staan. De lus stopt als er iets gebeurt.
 Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik het zelfstandig werken in.
 -->
 
@@ -332,21 +333,23 @@ Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik h
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2 en 3a tot 3c. Vwo: 3 en 5
+- Havo: 2 en 3a tot 3c. Vwo: 3c, 3d en 5
 - De eerste twee minuten werk je alleen
 - Vast? Lees een hint, dan je buur
 - Klaar? Opdracht 7
+
+Thuis havo: 3d, 4a tot en met 4d en 5. Thuis vwo: 4 en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 en 8 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 6 of 8 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Na de eerste twee minuten ga ik naar wie bij controle 6 of 8 fout zat. Samen doen we opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de stap staat niet ingesprongen (oneindige lus), de dubbele punt ontbreekt.
 Wie in een oneindige lus zit: eerst zelf laten stoppen. Dan: "Welke regel moet het antwoord op de vraag veranderen? Wordt die regel uitgevoerd?"
-Huiswerk, ongeveer 20 minuten. Havo: 3d, 4a tot en met 4d, en 5. Vwo: 4, 5c en 6.
+Huiswerk, ongeveer 20 minuten. Havo: 3d, 4a tot en met 4d, en 5. Vwo: 4 en 6, en 5c als dat nog niet af is.
 -->
 
 ---
@@ -360,7 +363,7 @@ class: cols-2-slide
 
 1. Wat print het programma hiernaast?
 2. Schrijf een lus: 10, 20, 30, 40, 50
-3. Daan vergeet de stap. Wat gebeurt er? Wat doet hij dan?
+3. Daan vergeet de stap. Wat gebeurt er? Wat moet hij dan doen?
 4. Wat snap je nog niet?
 
 </div>
