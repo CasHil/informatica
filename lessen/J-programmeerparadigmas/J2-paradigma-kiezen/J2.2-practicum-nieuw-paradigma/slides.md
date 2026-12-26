@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J2.2 Practicum: een programma in een nieuw paradigma"
+title: "J2.2 Practicum: een programma omzetten naar een ander paradigma"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J2 Keuze van een paradigma.
 layout: cover
 ---
 
-# Een programma in een nieuw paradigma
+# Een programma omzetten naar een ander paradigma
 
-Practicum: omzetten met een vangnet
+Kun je code ombouwen zonder iets stuk te maken?
 
 <!--
 Les J2.2, een practicumles. Vorige les: J2.1 Welk paradigma past bij welk probleem? Volgende les: J2.3 Eindopdracht.
-Klaarleggen: computers (of eigen laptops) met Python, het bestand startcode.py op het netwerk of een stick, werkblad J2.2 (één per leerling, met het vangnet erop), wisbordjes en stiften, exit-tickets, de lijst met paraaf-kolommen per leerling.
+Klaarleggen: computers (of eigen laptops) met Python, het bestand startcode.py op het netwerk of een stick, werkblad J2.2 (één per leerling, uitdelen bij slide 6), wisbordjes en stiften, exit-tickets, de lijst met paraaf-kolommen per leerling.
 Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw; er is minder uitleg en meer werken.
 -->
 
@@ -63,6 +63,8 @@ Yara 5.5 onvoldoende
 </div>
 </div>
 
+Het origineel heeft de regel `gemiddelde >= 5.5`. Wat ging er bij het omzetten mis?
+
 <div v-click>
 
 Wat is er veranderd?
@@ -77,7 +79,7 @@ Yara heeft precies 5,5.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Twee keer de uitvoer van hetzelfde programma, voor en na het omzetten. De klas zegt het verschil.
-Vóór klik 1 werken tweetallen één minuut aan de vraag: "Welke regel in de code kan dit hebben veroorzaakt?" Ze schrijven één regel op. Ik verwacht: >= werd >.
+Vóór klik 1 werken tweetallen één minuut aan de vraag: "Wat ging er bij het omzetten mis?" Ze schrijven de nieuwe regel op. Ik verwacht: >= werd >.
 Klik 1: "Wat is er veranderd?" Antwoord: Yara is nu onvoldoende en staat niet meer in de lijst. Klik 2: Yara heeft een gemiddelde van precies 5,5. Alleen de grens liet het verschil zien.
 Ik vraag: "Wie had dit gemerkt?" Alleen wie Yara had meegenomen in zijn vangnet. De andere drie leerlingen laten niets zien.
 Ik zeg waarop de klas let: welke regel van de uitvoer verschilt. Een leerling verklaart, gekozen met een naamstokje, welke regel van de code dat kan veroorzaken.
@@ -90,6 +92,8 @@ build: words
 ---
 
 # Eerst het <Marker>vangnet</Marker>, dan omzetten
+
+Het vangnet is de uitvoer van het oude programma.
 
 <!--
 ONTDEKKEN (0:07). De ontdekking in één zin: de uitvoer van het oude programma, met de grensgevallen erin, is je vangnet. Jouw omzetting klopt pas als de uitvoer gelijk blijft.
@@ -104,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: de uitvoer blijft gelijk
-- Aanwijzen: noem één regel en wat die laat zien
-- Vergelijken: een criterium en een nadeel
+- De uitvoer gelijk houden bij het omzetten
+- Het paradigma in je code aanwijzen
+- Oud en nieuw vergelijken, ook nadelen
 
 </Stagger>
 
@@ -117,25 +121,26 @@ Waarom dit ertoe doet: in de eindopdracht (J2.3) kies je zelf een paradigma voor
 
 ---
 
-# Vier mijlpalen in één les
+# Vier mijlpalen, de laatste thuis
 
 <Mijlpalen :nu="1" />
 
 <!--
-ROUTE (0:09 tot 0:11). Ik leg het in één minuut uit en wijs de vier kaarten aan. Iedereen werkt individueel; naast elkaar zitten en hardop meedenken mag.
+ROUTE (0:09 tot 0:11). Nu deel ik het werkblad uit, niet eerder: daarop staat al waarom Yara telt. Ik leg het in één minuut uit en wijs de vier kaarten aan. Iedereen werkt individueel; naast elkaar zitten en hardop meedenken mag.
 Je kiest één route: functioneel (functies zonder bijwerkingen, map en filter) of objectgeoriënteerd (klasse Leerling met methoden). Havo kiest één route. Vwo kiest een route en zet ook rapport om (zie het werkblad).
-Aftekenen: bij mijlpaal 1 en 3 zet ik een paraaf op het werkblad. Bij mijlpaal 2 stel ik één vraag: "Wijs aan waar het paradigma zit." Mijlpaal 4 is huiswerk en komt de volgende keer in je eindopdracht terug.
+Aftekenen: mijlpaal 1 tekent je buur af. Mijlpaal 3 tekent de buur af: die vergelijkt de uitvoer regel voor regel met het vangnet. Bij mijlpaal 2 stel ik één vraag: "Wijs aan waar het paradigma zit." Mijlpaal 4 is huiswerk en komt de volgende keer in je eindopdracht terug.
 Wie mijlpaal 3 niet haalt, mag J2.3 starten, maar heeft dan een gesprek met mij nodig voor het plan (zie J2.3).
 Het vangnet staat op het werkblad: zes regels uitvoer.
+Zet nu je computer aan en open startcode.py. Daarna gaan de handen van het toetsenbord.
 -->
 
 ---
 clicks: 1
 ---
 
-# Welke leerling vangt een fout bij de grens?
+# Welke leerling laat een fout bij de grens zien?
 
-Sam 6,2 · Noor 5,0 · Daan 8,3 · Yara 5,5
+Sam 6,2 · Noor 5,0 · Daan 8,3 · Yara 5,5. Voldoende vanaf 5,5.
 
 <Keuze :opties="['Sam', 'Noor', 'Daan', 'Yara']" :goed="3" />
 
@@ -187,7 +192,7 @@ clicks: 1
 <Keuze :opties="['self. voor cijfers', 'Een return', 'Het woord class', 'Een def']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:18 tot 0:20). Doel 1 en 2. Wisbordjes. Daarna begint het werken; ik teken mijlpaal 1 af.
+CONTROLE 2 (0:18 tot 0:20). Doel 1 en 2. Wisbordjes. Daarna begint het werken.
 Goed: A. In de methode is cijfers geen naam; het attribuut heet self.cijfers.
 Wie B kiest: de return stond er. Wie C of D kiest: class en def stonden er ook.
 Wie A niet kiest, kijkt niet goed naar welke naam in de methode bestaat. Ik vraag: "Waar komt cijfers vandaan in is_voldoende?" Uit het object: self.
@@ -199,22 +204,20 @@ Functionele route: dezelfde vraag, maar dan over filter(is_voldoende, ...): zond
 # Deel 1: kies je route en begin
 
 - Stap 1 tot en met 3, alleen
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
 - Klaar? Ga door met deel 2
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik teken mijlpaal 1 en 2 af.
-
-</div>
+Je buur tekent mijlpaal 1 af, ik mijlpaal 2.
 
 <Timer :minuten="10" />
 
 <!--
-PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. Eerst doen we twee minuten de eerste stap samen (wij doen): op wisbordjes, functioneel de nieuwe gemiddelde met sum en len, objectgeoriënteerd de __init__ van Leerling. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?"
-Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, daarna twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 1 en 2 af; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1, 2 of 3 onder de 80% zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?" De computers moeten opstarten: ik reken 3 minuten voor opstarten, openen en vergelijken met het vangnet.
-Mijlpaal 1: ik loop langs en teken af: je route staat en de uitvoer van startcode.py klopt met het vangnet. Wie een afwijking heeft (ik zie vaak 5.5 of 5,5), kijkt eerst of hij de data goed heeft overgetypt.
+PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3.
+0:20 tot 0:22: iedereen draait startcode.py, vergelijkt met het vangnet en omcirkelt een route. De buur tekent mijlpaal 1 af. 0:22 tot 0:24: samen de eerste stap van stap 3, op wisbordjes. 0:24 tot 0:30: alleen, de eerste twee minuten zonder hulp.
+Bij het samen doen: functioneel de nieuwe gemiddelde met sum en len, objectgeoriënteerd de __init__ van Leerling. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, daarna twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (je buur tekent mijlpaal 1 af, ik mijlpaal 2; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1 of 2 onder de 80% zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?"
+Mijlpaal 1: de buur tekent af als de route er staat en de uitvoer van startcode.py klopt met het vangnet. Wie een afwijking heeft (ik zie vaak 5.5 of 5,5), kijkt eerst of hij de data goed heeft overgetypt.
 Mijlpaal 2 begint in dit deel: het eerste stuk omzetten. Functioneel: namen_voldoende met filter en map. Objectgeoriënteerd: de klasse Leerling met is_voldoende.
 Ik begin bij wie bij controle 1 of 2 twijfelde.
 Wie vastloopt, draait de laatste stap terug. Zie controle 3.
@@ -241,16 +244,18 @@ Hierna: terug naar het werk. Mijlpaal 2: ik teken af met de vraag "Wijs aan waar
 
 # Deel 2: omzetten tot de uitvoer klopt
 
-1. Zet de rest van `namen_voldoende` en `beste` om
-2. Vwo: ook `rapport`
+1. Stap 4: maak `namen_voldoende` en `beste` af
+2. Vwo: ook stap 5, `rapport`
 3. Klaar? Stap 6: de vergelijking
+
+Thuis havo: 6. Thuis vwo: 6 en 7.
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM DEEL 2 (0:32 tot 0:46). 14 minuten. Werkblad stap 4 en 5, daarna stap 6.
-Mijlpaal 2: tijdens dit deel teken ik af met de regelvraag "Wijs aan waar het paradigma zit." Een goed antwoord wijst een functie zonder bijwerking aan (functioneel) of een klasse met attribuut en methode (objectgeoriënteerd).
-Mijlpaal 3: de uitvoer is gelijk. Havo: de eerste twee regels van het vangnet. Vwo: alle zes. Ik teken af met een paraaf.
+Mijlpaal 2: ik teken af van 0:26 tot 0:44, met de regelvraag "Wijs aan waar het paradigma zit." Een goed antwoord wijst een functie zonder bijwerking aan (functioneel) of een klasse met attribuut en methode (objectgeoriënteerd).
+Mijlpaal 3: de uitvoer is gelijk. Havo: de eerste twee regels van het vangnet. Vwo: alle zes. Mijlpaal 3 tekent de buur af: die vergelijkt de uitvoer regel voor regel met het vangnet.
 Om 0:44 zeg ik: "Leg je handen neer. Wat is er af? Schrijf het op je werkblad bij Logboek." Mijlpaal 4, de vergelijking, is huiswerk.
 Wat ik veel zie: een omzetting waarvan de uitvoer klopt, maar het oude programma staat er nog bij. Dan vraag ik: "Welk deel gebruik je nu echt?"
 -->
@@ -260,8 +265,8 @@ Wat ik veel zie: een omzetting waarvan de uitvoer klopt, maar het oude programma
 # Exit-ticket
 
 1. Wat bleef gelijk, wat veranderde?
-2. Wijs aan waar het paradigma zit.
-3. Eén criterium: beter of slechter?
+2. Noem een regel die het paradigma laat zien.
+3. Kies één criterium. Is je nieuwe versie daarop beter, slechter of gelijk? Waarom?
 
 <!--
 AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.

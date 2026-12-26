@@ -269,8 +269,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | J1.6 | [Overerving en polymorfie](lessen/J-programmeerparadigmas/J1-paradigmas/J1.6-overerving-en-polymorfie/lesplan.md) | hv |
 | J1.7 | [Eén probleem, drie paradigma's](lessen/J-programmeerparadigmas/J1-paradigmas/J1.7-een-probleem-drie-paradigmas/lesplan.md) | hv |
 | J2.1 | [Welk paradigma past bij welk probleem?](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.1-welk-paradigma-past-bij-welk-probleem/lesplan.md) | hv |
-| J2.2 | [Practicum: een programma in een nieuw paradigma](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.2-practicum-nieuw-paradigma/lesplan.md) | hv |
-| J2.3 | [Eindopdracht: bouwen en de keuze verantwoorden](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.3-eindopdracht-bouwen-en-verantwoorden/lesplan.md) | hv |
+| J2.2 | [Practicum: een programma omzetten naar een ander paradigma](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.2-practicum-nieuw-paradigma/lesplan.md) | hv |
+| J2.3 | [Eindopdracht: een programma bouwen en je paradigma verantwoorden](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.3-eindopdracht-bouwen-en-verantwoorden/lesplan.md) | hv |
 | J1.8 | [Logisch programmeren: feiten en regels](lessen/J-programmeerparadigmas/J1-paradigmas/J1.8-logisch-programmeren/lesplan.md) | v |
 | J1.9 | [Hogere-ordefuncties en luie evaluatie](lessen/J-programmeerparadigmas/J1-paradigmas/J1.9-hogere-ordefuncties-en-luie-evaluatie/lesplan.md) | v |
 
