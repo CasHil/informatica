@@ -6,13 +6,13 @@ Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering
 
 - Slide 2 (voorkennis): B, nee, ND verbiedt aanpassen.
 - Slide 7 (controle 1): C, dat hij binnendringt zonder toestemming.
-- Slide 10 (controle 2): B, Daan kan moeten betalen, ook zonder opzet.
+- Slide 10 (controle 2): B, Sam kan moeten betalen, ook zonder opzet.
 - Slide 13 (controle 3): D, melden bij de club en niets kopiëren.
 - Slide 14 (controle 4): zie opdracht 1.
 
 ## De vier versies (slide 4)
 
-- Versie 1: niet binnengedrongen (alleen meekijken). Geen computervredebreuk. Wel onaardig; privacy is een ander onderwerp (F3).
+- Versie 1: niet binnengedrongen (alleen kijken naar het open scherm). Geen computervredebreuk. Wel onaardig; privacy is een ander onderwerp (F3).
 - Versie 2: binnengedrongen zonder toestemming. Strafbaar (opzettelijk, wederrechtelijk).
 - Versie 3: binnengedrongen zonder toestemming, geen schade, maar de goede bedoeling haalt de toestemming niet weg. Het blijft binnendringen. In de praktijk kijken het Openbaar Ministerie en de rechter naar de omstandigheden, maar een garantie is er niet.
 - Versie 4: binnengedrongen en gegevens gewist. Strafbaar (binnendringen en gegevens wissen, dat is een eigen feit, artikel 350a) en de schade moet vergoed worden. Bron: Wetboek van Strafrecht, art. 350a.

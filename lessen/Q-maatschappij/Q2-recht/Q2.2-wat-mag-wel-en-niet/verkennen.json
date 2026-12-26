@@ -17,7 +17,7 @@
     "stappen": 7,
     "onderschriften": [
       "Er is nog niets te zien. Hier komen vier versies van dezelfde situatie met Sam en Daans laptop.",
-      "Versie 1: Sam kijkt mee over Daans schouder, de laptop staat open.",
+      "Versie 1: Sam kijkt naar het open scherm en raakt niets aan.",
       "Versie 2: Sam raadt Daans wachtwoord en leest zijn chats.",
       "Versie 3: Sam raadt het wachtwoord, ziet een gat in de beveiliging en vertelt dat meteen aan Daan.",
       "Versie 4: Sam raadt het wachtwoord en wist Daans huiswerk.",
@@ -27,7 +27,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "In versie 1 kijkt Sam mee over Daans schouder. Is dat binnendringen?",
+        "vraag": "In versie 1 kijkt Sam alleen naar het open scherm. Is dat binnendringen?",
         "antwoord": "Nee. De laptop staat open en Sam doet niets op de computer, dus er is niet binnengedrongen."
       },
       {

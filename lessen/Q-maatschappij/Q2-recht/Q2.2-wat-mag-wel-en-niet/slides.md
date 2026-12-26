@@ -72,7 +72,7 @@ build: words
 
 # Binnendringen zonder toestemming heet <Marker>computervredebreuk</Marker>
 
-Als je het met opzet doet: je bedoelt het.
+Dat geldt als je het met opzet doet, dus expres.
 
 <!--
 UITLEG stap 1 (0:12). Het woord krijgt een naam. Het staat in artikel 138ab van het Wetboek van Strafrecht: wie opzettelijk en wederrechtelijk (dus zonder toestemming) binnendringt in een geautomatiseerd werk, begaat computervredebreuk. Bron: Wetboek van Strafrecht, wetten.overheid.nl; de tekst van lid 1 is bevestigd via de pagina van het OM (om.nl). Let op: het artikel noemt ook hoe je binnendringt (een beveiliging doorbreken, een technische ingreep, een valse sleutel); de les zegt dat vereenvoudigd. Bij een vraag "geldt een open laptop?" zeg ik: dat hangt van de omstandigheden af.
@@ -127,7 +127,7 @@ layout: statement
 
 # Wie schade veroorzaakt, moet soms betalen
 
-Dat heet aansprakelijkheid. Het kan ook zonder opzet.
+Dat heet aansprakelijkheid. Daar is geen opzet voor nodig.
 
 <!--
 UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: aansprakelijkheid. Strafrecht gaat over straf door de staat en vraagt opzet voor computervredebreuk. Aansprakelijkheid gaat over schade vergoeden aan de ander, en kan ook zonder opzet.
@@ -139,7 +139,7 @@ Strafrecht en aansprakelijkheid zijn twee sporen. Iets kan onder allebei vallen,
 clicks: 4
 ---
 
-# Vier vragen: moet Daan betalen?
+# Daan bouwde de webwinkel van een bakker
 
 <style>
 .aansprakelijk { width: 100%; }
@@ -148,7 +148,7 @@ clicks: 4
 
 <table class="aansprakelijk">
 <tbody>
-<tr v-click><td>Wat ging er mis?</td><td>Zijn webwinkel verloor bestellingen</td></tr>
+<tr v-click><td>Wat ging er mis?</td><td>Door een fout verdwenen bestellingen</td></tr>
 <tr v-click><td>Is het hem te verwijten?</td><td>Hij testte niet en meldde niets</td></tr>
 <tr v-click><td>Is er schade?</td><td>De bakker liep een weekend omzet mis</td></tr>
 <tr v-click><td>Komt de schade hierdoor?</td><td>Ja, door de fout in de code</td></tr>
@@ -169,9 +169,9 @@ Koppeling met D2: tests (vangnet) hadden dit kunnen voorkomen. De wet stelt vijf
 clicks: 1
 ---
 
-# Daans webwinkel verliest bestellingen door een fout. Wat klopt?
+# Sams app wist per ongeluk foto's van klanten. Wat klopt?
 
-<Keuze :opties="['Dat is altijd strafbaar', 'Daan kan moeten betalen, ook zonder opzet', 'Alleen strafbare zaken kosten geld', 'Niemand betaalt, het was een foutje']" :goed="1" />
+<Keuze :opties="['Dat is altijd strafbaar', 'Sam kan moeten betalen, ook zonder opzet', 'Alleen strafbare zaken kosten geld', 'Niemand betaalt, het was een foutje']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:22 tot 0:24). Doel 2. Alle bordjes gaan tegelijk omhoog.
@@ -179,7 +179,7 @@ Goed: B. Er is schade, de fout is te verwijten en de schade komt ervan. Opzet is
 Wie A kiest, verwart strafrecht met aansprakelijkheid. Het strafrecht vraagt hier om opzet.
 Wie C kiest, vergeet dat schade betalen ook buiten het strafrecht kan.
 Wie D kiest, denkt dat een foutje nooit tot betalen leidt. Dan kijken we naar de vier vragen.
-Mondeling erachteraan: "Daan betaalt de bakker voor de verloren bestellingen. Is dat een straf van de staat? Ja of nee?" Goed: nee, het is schade vergoeden aan de ander. Wie ja zegt, denkt dat betalen een straf is.
+Mondeling erachteraan: "Sam betaalt de klanten voor de gewiste foto's. Is dat een straf van de staat? Ja of nee?" Goed: nee, het is schade vergoeden aan de ander. Wie ja zegt, denkt dat betalen een straf is.
 Heeft minder dan 80% het goed, dan doe ik de vier vragen op de vorige slide opnieuw en vraag ik: "Wat als er geen schade was?"
 -->
 
@@ -203,7 +203,7 @@ clicks: 4
 
 # Zo meld je een gevonden gat
 
-Een gat is een zwakke plek in de beveiliging. Zie je die per toeval? Zelf zoeken zonder toestemming mag niet.
+Een gat is een zwakke plek in de beveiliging. Zonder toestemming mag je er niet zelf naar zoeken. Zie je er per toeval een?
 
 1. <span v-click>Stop en kijk niet verder</span>
 2. <span v-click>Kopieer of verander niets</span>
@@ -244,11 +244,11 @@ clicks: 1
 
 Opdracht 1 op het werkblad: drie situaties.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Eerst met je buur. Schrijf per situatie: strafbaar, betalen, allebei of geen van beide. Schrijf in één zin waarom.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Ik doe (Sam en Daan, de webwinkel), wij doen (opdracht 1), jij doet (zo meteen).
@@ -269,11 +269,7 @@ Ik zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand 
 - Werk eerst twee minuten zonder hulp.
 - Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Havo: 4, 5 en 7. Vwo: 7. Thuis: 6.
-
-</div>
+Klaar? Havo maakt 4, 5 en 7, vwo maakt 7. Thuis maak je opdracht 6.
 
 <Timer :minuten="11" />
 

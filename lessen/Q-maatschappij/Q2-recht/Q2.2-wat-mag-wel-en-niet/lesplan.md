@@ -1,6 +1,6 @@
 # Lesplan Q2.2: Computercriminaliteit en aansprakelijkheid
 
-Daan loopt even weg en zijn laptop staat nog aan. Sam kijkt mee, of leest zijn berichten, of wil hem juist helpen. In welke versie is Sam strafbaar? De leerlingen beslissen vier keer en ontdekken dat het draait om toestemming en opzet. Daarna zoeken ze uit wanneer je schade moet betalen, ook als je het niet expres deed, en wat je doet als je een gat in een systeem vindt.
+Daan loopt even weg en zijn laptop staat nog aan. Sam kijkt naar het scherm, leest zijn berichten of wil hem juist helpen. In welke versie is Sam strafbaar? De leerlingen beslissen vier keer en ontdekken dat het draait om toestemming en opzet. Daarna zoeken ze uit wanneer je schade moet betalen, ook als je het niet expres deed, en wat je doet als je een gat in een systeem vindt.
 
 | | |
 | --- | --- |
@@ -14,7 +14,7 @@ Daan loopt even weg en zijn laptop staat nog aan. Sam kijkt mee, of leest zijn b
 | **Volgende les** | Q3.1 Privacy beschermen met techniek, wet en gedrag |
 | **Voorkennis** | toestemming als grens en een licentie als toestemming met voorwaarden, met ND (geen aanpassingen) als ophaalvraag ([Q2.1](../Q2.1-van-wie-is-het/lesplan.md)); tests als vangnet bij het wijzigen van code ([D2.3](../../../D-programmeren/D2-inspecteren/D2.3-testen/lesplan.md), alleen als één zin bij slide 9) |
 
-**Voor de les.** Leerlingen kennen het woord computervredebreuk nog niet: N1 en L4 noemen het alleen voor de docent. Deze les gaat over wat je doet als je per toeval iets ziet, nooit over zelf zoeken naar gaten. Het is uitleg van hoofdregels, geen juridisch advies. Q3.1 komt terug op de meldplicht bij een datalek (opdracht 2c).
+**Voor de les.** Leerlingen kennen het woord computervredebreuk nog niet: de lessen over risico's (N1) en netwerkbeveiliging (L4) noemen het alleen voor de docent. Deze les gaat over wat je doet als je per toeval iets ziet, nooit over zelf zoeken naar gaten. Het is uitleg van hoofdregels, geen juridisch advies. Q3.1 komt terug op de meldplicht bij een datalek (opdracht 2c).
 
 ## Leerdoelen
 
@@ -30,7 +30,7 @@ De doelen komen op slide 6, nadat de klas zelf heeft ontdekt dat toestemming en 
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over Q2.1, mondelinge vraag over E2.1 | Schrijft een letter op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over Q2.1, mondelinge vraag over aanvallen (E2.1) | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Eén handeling in vier versies | Schrijft strafbaar ja of nee, vergelijkt |
 | 0:12 | Naam en leerdoelen | 5 en 6 | Noemt computervredebreuk en de doelen | Luistert |
 | 0:13 | Uitleg en controle 1 | 7 | Wisbordvraag over toestemming | Schrijft een letter op |
@@ -42,7 +42,7 @@ De doelen komen op slide 6, nadat de klas zelf heeft ontdekt dat toestemming en 
 
 Het langste stuk uitleg achter elkaar is slide 8 en 9 samen: 6 minuten, daarna volgt controle 2.
 
-> **Loopt de les uit?** Doe op slide 12 alleen klik 3 en 4. Laat bij het zelfstandig werken alleen opdracht 2 maken. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Klik slide 12 vlot door en vraag niet eerst waarom. Laat bij het zelfstandig werken alleen opdracht 2 maken. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -102,8 +102,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Sam raadt een wachtwoord en leest chats: wat maakt het strafbaar? | C (binnendringen zonder toestemming) | 1 | Slide 4, klik 5: versie 2 en 3 nog eens |
 | 1b | 7 | Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? (ja of nee) | Nee | 1 | Zeg: er is niet binnengedrongen, en melden is geen opzet; slide 4, klik 5 |
-| 2 | 10 | Daans webwinkel verliest bestellingen: wat is waar? | B (kan moeten betalen, ook zonder opzet) | 2 | Vier vragen opnieuw: "En als er geen schade was?" |
-| 2b | 10 | Daan betaalt de bakker voor de verloren bestellingen. Is dat een straf van de staat? (ja of nee) | Nee | 2 | Herhaal: twee sporen, straf van de staat of schade vergoeden aan de ander |
+| 2 | 10 | Sams app wist per ongeluk foto's: wat klopt? | B (kan moeten betalen, ook zonder opzet) | 2 | Vier vragen opnieuw: "En als er geen schade was?" |
+| 2b | 10 | Sam betaalt de klanten voor de gewiste foto's. Is dat een straf van de staat? (ja of nee) | Nee | 2 | Herhaal: twee sporen, straf van de staat of schade vergoeden aan de ander |
 | 3 | 13 | Je ziet een gat in de clubsite: wat doe je? | D (melden, niets kopiëren) | 3 | De vier stappen: "Wat gaat er mis als je dit overslaat?" |
 | 4 | 14 | Opdracht 1: drie situaties | a geen van beide, b allebei, c betalen | 1, 2, 3 | Maak opdracht 1 samen af op het bord |
 

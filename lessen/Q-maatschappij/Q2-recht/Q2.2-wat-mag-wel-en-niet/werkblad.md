@@ -52,14 +52,20 @@ Sam is 15. Hij raadt het wachtwoord van Daan en wist zijn huiswerk.
 
 - Vanaf 12 jaar geldt het jeugdstrafrecht (de strafregels voor jongeren).
 - Vanaf 14 jaar moet je zelf de schade betalen die je maakt.
-- Ben je 14 of 15, dan moeten je ouders ook betalen, tenzij hun niets te verwijten valt.
+- Ben je 14 of 15, dan moeten je ouders ook betalen, behalve als zij er niets aan konden doen.
 - Vanaf 16 jaar betaal je alleen zelf.
 
 **a.** Kan Sam gestraft worden?
 
+..........................................................................................
+
 **b.** Wie moet de schade betalen?
 
+..........................................................................................
+
 **c.** Wat verandert er als Sam 17 is?
+
+..........................................................................................
 
 ## Opdracht 5: is het eerlijk? (vwo)
 
@@ -67,19 +73,31 @@ Je bent strafbaar als je zonder toestemming binnendringt, ook als je niets stukm
 
 **a.** Geef één argument waarom dat eerlijk is.
 
+..........................................................................................
+
 **b.** Geef één argument waarom dat oneerlijk kan zijn.
 
-**c.** Wat vind jij? Noem ook het sterkste argument van de andere kant.
+..........................................................................................
+
+**c.** Schrijf wat jij vindt. Noem ook het sterkste argument van de andere kant.
+
+..........................................................................................
 
 ## Opdracht 6: lees de regels van een meldpagina
 
 Deze opdracht maak je thuis, op de computer. Zoek een Nederlandse organisatie, zoals een gemeente of een bedrijf, met een pagina om een zwakke plek te melden. Zoek op "kwetsbaarheid (zwakke plek) melden" of "responsible disclosure".
 
-**a.** Welke organisatie heb je gevonden?
+**a.** Schrijf op welke organisatie je vond.
 
-**b.** Wat moet je doen als je een gat meldt, en wat mag je niet doen?
+..........................................................................................
 
-**c.** Krijg je een reactie? Binnen hoeveel tijd?
+**b.** Schrijf op wat je moet doen als je een gat meldt, en wat niet mag.
+
+..........................................................................................
+
+**c.** Schrijf op of je een reactie krijgt, en binnen hoeveel tijd.
+
+..........................................................................................
 
 Meld zelf geen gat. Je leest alleen de regels.
 
@@ -87,7 +105,11 @@ Meld zelf geen gat. Je leest alleen de regels.
 
 **a.** Daan mag zijn testserver aanvallen (opdracht 2d). Bedenk hoe hij met die toestemming toch strafbaar kan worden. Schrijf twee zinnen.
 
+..........................................................................................
+
 **b.** Bedenk een situatie met schade waarin niemand hoeft te betalen. Schrijf op bij welke van de vier vragen het antwoord "nee" is.
+
+..........................................................................................
 
 ## Hints
 
