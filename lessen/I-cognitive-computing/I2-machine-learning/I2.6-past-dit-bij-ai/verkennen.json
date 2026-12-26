@@ -3,7 +3,7 @@
     "component": "Besluiten",
     "slug": "vooroordeel-in-gegevens",
     "titel": "Vooroordeel in gegevens",
-    "intro": "Hier zie je 24 leerlingen die vroeger wel of niet mee mochten doen aan een talentprogramma. Elk blokje toont de wijk (A of B) en het gemiddelde cijfer; geel betekent toegelaten. Klik op **Volgende** om de leerlingen anders te groeperen en kijk waar de gele blokjes zitten.",
+    "intro": "Wie mocht vroeger meedoen aan het talentprogramma? Elk blokje is een leerling met wijk en cijfer; geel mocht meedoen. Klik op **Start** en kijk waar de gele blokjes zitten.",
     "begrippen": [
       {
         "term": "Vooroordeel",
@@ -44,8 +44,8 @@
     "component": "Keuzerij",
     "dia": 4,
     "slug": "regels-voorbeelden-of-een-mens",
-    "titel": "Regels, voorbeelden of een mens",
-    "intro": "Een probleem kun je laten oplossen met **regels** die iemand opschrijft, met **voorbeelden** waarvan een computer leert, of door een **mens**. Kies bij elk van de zes problemen eerst zelf wat past. Klik dan op **Volgende** voor het antwoord en de reden.",
+    "titel": "Regels, een model of een mens",
+    "intro": "Wie lost dit op: regels, een model of een mens? Je ziet zes problemen. Kies eerst zelf en klik dan op **Start** voor het antwoord en de reden.",
     "begrippen": [
       {
         "term": "Machine learning",
@@ -62,7 +62,7 @@
         "antwoord": "Een fout mag niet. Regels geven altijd dezelfde uitkomst, leren van voorbeelden geeft soms een fout."
       },
       {
-        "vraag": "Waarom is ‘Spam uit je mail halen’ iets voor voorbeelden?",
+        "vraag": "Waarom is ‘Spam uit je mail halen’ iets voor een model?",
         "antwoord": "Je kunt niet precies opschrijven wat spam is, maar er zijn veel voorbeelden. En een mailtje dat per ongeluk bij de spam komt, is niet erg."
       },
       {
@@ -74,6 +74,6 @@
         "antwoord": "Kun je de regel opschrijven, zijn er veel goede voorbeelden, en wat kost een fout? Is de regel bekend, kies dan regels. Kan dat niet, zijn er veel goede voorbeelden en is een fout niet erg, dan een model dat van voorbeelden leert. Zijn de gevolgen groot, dan beslist een mens."
       }
     ],
-    "kern": "Kies regels als je de regel kunt opschrijven, en voorbeelden als dat niet kan en een fout niet erg is. Zijn de gevolgen groot, laat dan een mens beslissen."
+    "kern": "Kies regels als je de regel kunt opschrijven, en een model als dat niet kan en een fout niet erg is. Zijn de gevolgen groot, laat dan een mens beslissen."
   }
 ]
