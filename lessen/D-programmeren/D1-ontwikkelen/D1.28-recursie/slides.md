@@ -9,7 +9,7 @@ layout: cover
 
 # Recursie
 
-Een functie die zichzelf aanroept
+Kun je hoogte 100 weten door één buur te vragen?
 
 <!--
 VOORAF. Les D1.28, alleen vwo. Vorige les: objecten laten samenwerken (D1.27). Volgende les: code lezen (D2.1), weer met havo samen.
@@ -112,6 +112,8 @@ layout: statement
 
 # Los het op met een <Marker>kleinere versie</Marker> van hetzelfde probleem
 
+Dat heet recursie.
+
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking van de klas in één zin. Je lost hoogte 10 op door hoogte 9 te vragen, en die vraagt hoogte 8. Ergens moet iemand het antwoord gewoon weten.
 Nu krijgt het een naam: recursie. Een functie die voor zijn antwoord zichzelf aanroept, met een kleinere invoer.
@@ -125,9 +127,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Naspelen: een recursieve functie, met kaders
-- Aanwijzen: basisgeval en recursieve stap
-- Kiezen: lus of recursie, en waarom
+- Een recursieve functie naspelen met kaders
+- Basisgeval en recursieve stap aanwijzen
+- Kiezen tussen lus en recursie, met reden
 
 </Stagger>
 
@@ -176,10 +178,10 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:19). Eén nieuw idee: een functie mag zichzelf aanroepen. Elke aanroep krijgt een eigen kader met een eigen n, en wacht bij zijn bladwijzer.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?" Waar de klas op let: welk kader ligt bovenop en wat is n daar? Bij elk kader zeg ik welke leerling uit het spel het is. Na klik 11 verklaart een leerling waarom de antwoorden van boven naar beneden terugkomen.
+Ik speel de computer, één klik per denkstap, en lees elke zin onder de code hardop voor. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?" Waar de klas op let: welk kader ligt bovenop en wat is n daar? Bij elk kader zeg ik welke leerling uit het spel het is. Na klik 11 verklaart een leerling waarom de antwoorden van boven naar beneden terugkomen.
 Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. De n van 3 is niet weg: hij ligt eronder.
-Na klik 6: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.
-Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is n daar?" De klas rekent mee.
+Na klik 6 zeg ik: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.
+Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is n daar?" De klas rekent mee. Na klik 11 zeg ik: "De vragen gingen omhoog op de stapel, de antwoorden kwamen van boven naar beneden terug."
 Het gele vakje naast de regel is wat het kader teruggeeft.
 -->
 
@@ -381,12 +383,12 @@ Minder dan 80% goed: de tabel van 2d samen afmaken op het bord, zelfstandig werk
 
 - Basisroute: 3a tot en met 3c, dan 4a, 4b, 4d
 - Verdieping: 4b tot en met 4d, dan 6a tot en met 6c
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Twee minuten alleen, dan je buur, dan ik
+- Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7.
+Thuis basis: 3d, 3e, 4c en 5a tot en met 5d. Thuis verdieping: 6c af, 5a, 5e tot en met 5g, 6d tot en met 6f.
 
 </div>
 
@@ -399,12 +401,12 @@ Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 3a. Daarna l
 Opdracht 3, 4, 6a en 6b zijn op papier, 6c is op de computer. De verdiepingsroute slaat 4a over (dat is de vorige slide met het basisgeval weg) en maakt 6c thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: bij 3b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 4 het basisgeval wel vinden maar niet nagaan of de stap er komt.
 Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 3: "Welk kader print als eerste?"
-Huiswerk: basisroute 3d, 3e, 4c en 5a tot en met 5d (ongeveer 25 minuten), verdiepingsroute 6c afmaken, 5a, 5e tot en met 5g, 6d tot en met 6f en opdracht 7 (ongeveer 45 minuten).
+Huiswerk: basisroute 3d, 3e, 4c en 5a tot en met 5d (ongeveer 25 minuten), verdiepingsroute 6c afmaken, 5a, 5e tot en met 5g, 6d tot en met 6f (ongeveer 25 minuten). Opdracht 7 is extra.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 <div class="cols-2">
 <div>

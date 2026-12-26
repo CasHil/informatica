@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert een nieuwe manier om iets te herhalen, zonder lus.
+
 ## Opdracht 1: tel de blokjes van een trap
 
 Werk met je buur, op papier. Een trap van hoogte 4 ziet er zo uit. De eerste kolom is 1 blokje hoog, de tweede 2, enzovoort.
@@ -268,7 +270,7 @@ Test: `som_alles(doos)` moet 21 geven, `som_alles([1, 2, 3])` moet 6 geven en `s
 
 **f.** Schrijf een functie `diepte(doos)` die teruggeeft hoeveel lagen diep de dozen gaan. `diepte([1, 2])` is 1, `diepte(doos)` is 3.
 
-## Opdracht 7: tel de aanroepen van Fibonacci (verdiepingsroute)
+## Opdracht 7: tel de aanroepen van Fibonacci (extra)
 
 De rij van Fibonacci begint met 1 en 1. Elk volgend getal is de som van de twee ervoor: 1, 1, 2, 3, 5, 8, ...
 
@@ -306,3 +308,22 @@ def fib(n):
 **h.** Wat zegt dit over de keuze tussen een lus en recursie?
 
 ............................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat is er bij hoogte 10 nieuw, vergeleken met hoogte 9?
+- **Opdracht 1, hint 2.** Bij c: tel voor hoogte 4 de laatste kolom en de rest van de trap apart.
+- **Opdracht 2, hint 1.** Leg de code van `faculteit` naast die van `blokjes`. Wat is hetzelfde?
+- **Opdracht 2, hint 2.** Bij d: de tweede rij begint met `faculteit(3)`. Vul eerst alle vragen in, van boven naar beneden.
+- **Opdracht 3, hint 1.** Teken voor elke aanroep een kader. Wat doet dat kader als eerste: printen of aanroepen?
+- **Opdracht 3, hint 2.** Bij b: `tellen(3)` roept eerst `tellen(2)` aan. De `print(3)` moet dus wachten.
+- **Opdracht 4, hint 1.** Schrijf de waarden van `n` op die na elkaar komen. Waar stopt het?
+- **Opdracht 4, hint 2.** Bij b: begin met 5 en trek er steeds 2 af. Kom je op 0?
+- **Opdracht 5, hint 1.** Kijk naar `blokjes`. Wat wordt jouw basisgeval, en wat jouw stap?
+- **Opdracht 5, hint 2.** Begin met `if n == 0:` en daaronder `return 1`.
+- **Opdracht 6, hint 1.** Wat doe je als `ding` een getal is? En wie kan een kleinere doos optellen?
+- **Opdracht 6, hint 2.** Begin met `totaal = 0` en `for ding in doos:`, en daarbinnen een `if` met `type(ding) == list`.
+- **Opdracht 7, hint 1.** Zet onder `fib(5)` eerst `fib(4)` en `fib(3)`. Wat roept elk daarvan aan?
+- **Opdracht 7, hint 2.** Bij f: onthoud steeds alleen de laatste twee getallen van de rij.

@@ -49,7 +49,7 @@ Het langste stuk uitleg achter elkaar is 7 minuten: het voordoen op slide 8, met
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Een ophaalvraag uit D1.12: Python is op regel 2. Hoeveel kaders liggen er op de stapel? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Een ophaalvraag uit D1.12 (functies die functies aanroepen): Python is op regel 2. Hoeveel kaders liggen er op de stapel? Iedereen houdt het wisbordje tegelijk omhoog.
 
 ```python
 def kwadraat(x):
@@ -69,7 +69,7 @@ print(plus_kwadraat(1, 3))
 Vraag daarna mondeling:
 
 1. "Welk kader verdwijnt het eerst?" Het bovenste. "Wat doet `plus_kwadraat` intussen?" Wachten bij zijn bladwijzer. Dat wachten is vandaag het hele idee.
-2. Uit B1.3: "Een gesorteerde lijst heeft 100 getallen. Hoeveel vergelijkingen kost binair zoeken hoogstens?" Zeven. Zeg erbij dat bij elke vergelijking een kleinere versie van hetzelfde probleem overblijft.
+2. Uit B1.3 (binair zoeken): "Een gesorteerde lijst heeft 100 getallen. Hoeveel vergelijkingen kost binair zoeken hoogstens?" Zeven. Zeg erbij dat bij elke vergelijking een kleinere versie van hetzelfde probleem overblijft.
 
 Spreek terwijl de klas schrijft kort de leerlingen die bij het exit-ticket van D1.27 op vraag 3 het antwoord 350 gaven, met de tekening van slide 10 daar.
 
@@ -106,21 +106,7 @@ Noem bij elke regel hardop in welk kader je bent, wat n daar is en wat het kader
 
 **Slide 8, 7 minuten: `blokjes(3)`.** Vraag bij elk kader: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "def: ik onthoud de naam blokjes. Dat hij op regel 4 ook staat, mag: ik voer het blok nu nog niet uit." |
-| 2 | 6 | "Een aanroep: bladwijzer, een kader, n is 3. Dit is de eerste leerling in de rij." |
-| 3 | 2 | "Is n gelijk aan 1? Nee." |
-| 4 | 4 | "3 plus blokjes(2). Dit kader weet het niet en vraagt het. Een nieuw kader bovenop: n is 2. Het kader met n is 3 ligt eronder en wacht." |
-| 5 | 2 | "Dezelfde functie, een ander kader: n is 2. Is n gelijk aan 1? Nee." |
-| 6 | 4 | "2 plus blokjes(1). Een derde kader: n is 1. Drie kaders, drie vakjes n." |
-| 7 | 2 | "Is n gelijk aan 1? Ja." |
-| 8 | 3 | "Dit kader hoeft niemand iets te vragen: het geeft 1 terug. De leerling met het vel 1." |
-| 9 | 4 | Vraag eerst: "Naar welk kader ga ik terug? Wat is n daar?" Dan: "Op de plek van blokjes(1) staat nu 1. 2 plus 1 is 3." |
-| 10 | 4 | "Terug in het kader waar n 3 is. 3 plus 3 is 6." |
-| 11 | 6 | "Het laatste kader verdwijnt. Op de plek van de aanroep staat 6. Dat print ik." |
-
-Zeg na klik 6: "Dit zijn de leerlingen die stonden te wachten. Elk kader onthoudt zijn eigen n." Na klik 11: "De vragen gingen omhoog op de stapel, de antwoorden kwamen van boven naar beneden terug."
+De zinnen per klik staan in de notities.
 
 **Slide 10, 2 minuten.** Klik 1, regel 2 en 3: "Hier roept de functie zichzelf niet aan. Dit is het basisgeval." Klik 2, regel 4: "Hier wel, met n - 1: de recursieve stap. Elke stap komt dichter bij het basisgeval."
 
@@ -171,9 +157,9 @@ Wat een fout antwoord betekent:
 | 5e tot en met 5g | De grens van de stapel opzoeken | overslaan | huiswerk |
 | 6a tot en met 6c | Lijsten in lijsten optellen | overslaan | in de les (5 min), 6c thuis af |
 | 6d tot en met 6f | Waarom een lus niet volstaat; de diepte | overslaan | huiswerk |
-| 7 | Fibonacci: aanroepen tellen | extra | huiswerk |
+| 7 | Fibonacci: aanroepen tellen | extra | extra |
 
-Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 45 minuten, deels op de computer. Wat van de eigen route in de les niet af is, komt erbij.
+Huiswerk: beide routes ongeveer 25 minuten, deels op de computer. Wie thuis geen computer heeft, schrijft de code op papier en test hem op school. Wat van de eigen route in de les niet af is, komt erbij.
 
 Wie bij moment 2 of 4 twijfelde, werkt de eerste minuten met jou aan opdracht 3a. Vraag bij opdracht 3 "Welk kader print als eerste?", bij opdracht 4 en 6 "Hoe controleer je dat?", en steeds: "Teken de stapel. Welk kader is als eerste klaar?"
 
@@ -201,7 +187,7 @@ Sorteer de briefjes na de les op vraag 1. Wie `b + 1` of `b` schrijft, ziet nog 
 Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Recursie hoort voor havo niet bij de stof. De vooruitblik in D1.12 (opdracht 5d) was ook alleen voor vwo.
 
 - **Basisroute:** recursieve functies naspelen met aandacht voor de volgorde (opdracht 3), kapotte functies herstellen (opdracht 4) en thuis één recursieve functie schrijven en vergelijken met een lus (5a tot en met 5d). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat opdracht 3 en 4a over en werkt het geval uit waar recursie echt nodig is: lijsten in lijsten (opdracht 6). Thuis zoeken ze de grens van de stapel op (5e tot en met 5g) en tellen ze de aanroepen van Fibonacci (opdracht 7), de aanloop naar efficiëntie in B1.7.
+- **Verdiepingsroute:** slaat opdracht 3 en 4a over en werkt het geval uit waar recursie echt nodig is: lijsten in lijsten (opdracht 6). Thuis zoeken ze de grens van de stapel op (5e tot en met 5g). Als extra tellen ze de aanroepen van Fibonacci (opdracht 7), de aanloop naar efficiëntie in B1.7.
 - **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** de leerling gebruikt bij elke functie de tabel van opdracht 2d: per aanroep een rij, eerst de vragen naar beneden, dan de antwoorden naar boven. Of hij speelt het spel na met briefjes op tafel.
 
@@ -221,9 +207,9 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
 - Vier vellen A4 met de getallen 4, 3, 2 en 1 voor het spel.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5, 6c tot en met 6f en 7d tot en met 7f. Opdracht 1 tot en met 4, 6a, 6b en 7a tot en met 7c zijn op papier.
-- Slide 3, 5 en 8 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
+- Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 5, 6c tot en met 6f en 7d tot en met 7f. Opdracht 1 tot en met 4, 6a, 6b en 7a tot en met 7c zijn op papier.
+- Slide 5 en 8 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De melding op slide 11 (`RecursionError: maximum recursion depth exceeded`) is die van Python 3.11 en nieuwer (nagelopen met 3.11 tot en met 3.13 en met 3.15). Tot en met 3.10 staat er soms nog iets achter, zoals ` in comparison`, en is de grootste n bij opdracht 5f 998 in plaats van 999. In Thonny kan de grens iets lager uitvallen.
