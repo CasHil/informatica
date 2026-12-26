@@ -3,7 +3,7 @@
     "component": "Verdeel",
     "slug": "hele-keren-en-rest",
     "titel": "Hele keren en rest",
-    "intro": "De balk is 200 minuten lang. Klik op **Volgende**: bij elke stap gaat er een heel uur van 60 minuten af, tot er geen heel uur meer in past. Bij 'Probeer zelf' vul je andere getallen in.",
+    "intro": "Hoe vaak past 60 minuten in 200? De balk is 200 minuten lang. Klik op **Start** en kijk wat er afgaat.",
     "begrippen": [
       {
         "term": "Rest",
@@ -48,7 +48,7 @@
     "dia": 8,
     "slug": "delen-in-python",
     "titel": "Delen in Python",
-    "intro": "Python kent drie manieren om te delen: `/`, `//` en `%`. Bedenk bij elke deling eerst wat Python teruggeeft. Klik dan op **Volgende**.",
+    "intro": "Wat geeft Python terug als je deelt? Je ziet vier delingen. Bedenk elke uitkomst en klik op **Start**.",
     "begrippen": [
       {
         "term": "Kommagetal",
@@ -87,7 +87,7 @@
     "dia": 10,
     "slug": "volgorde-van-rekenen",
     "titel": "Volgorde van rekenen",
-    "intro": "Bij een som met meer rekentekens kijkt Python eerst welk stuk aan de beurt is. Klik op **Volgende**: dat stuk licht op, en daarna komt de som eronder met de uitkomst op die plek. Bij 'Probeer zelf' kies je een andere som.",
+    "intro": "Rekent Python van links naar rechts? Het stuk dat aan de beurt is, licht op. Voorspel de uitkomst en klik op **Start**.",
     "begrippen": [
       {
         "term": "Expressie",
@@ -133,14 +133,14 @@
         "antwoord": "Python rekent van links naar rechts: `10 - 2 = 8`, dan `8 - 3 = 5`."
       }
     ],
-    "kern": "Python rekent eerst wat tussen haakjes staat, dan machten, dan keer en delen, dan plus en min. Even sterke tekens gaan van links naar rechts."
+    "kern": "Python rekent eerst wat tussen haakjes staat, dan machten, dan keer en delen, dan plus en min. Keer en delen onderling, en plus en min onderling, gaan van links naar rechts."
   },
   {
     "component": "Uitrekenen",
     "dia": 15,
     "slug": "een-som-in-een-variabele",
     "titel": "Een som in een variabele",
-    "intro": "In het vakje `minuten` zit 200. Python rekent `minuten // 60` eerst uit tot één waarde, en bewaart die dan in `uren`. Klik op **Volgende** en kijk wanneer het vakje `uren` verandert.",
+    "intro": "Wanneer verandert het vakje `uren`? In het vakje `minuten` zit 200. Klik op **Start** en let op `uren`.",
     "begrippen": [
       {
         "term": "Variabele",

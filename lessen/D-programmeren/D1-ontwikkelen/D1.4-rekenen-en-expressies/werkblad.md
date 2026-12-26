@@ -1,6 +1,8 @@
-# Werkblad D1.4: Rekenen en expressies
+# Werkblad D1.4: Rekenen in Python
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je laat Python rekenen en voorspelt zelf wat eruit komt.
 
 Een stuk code dat Python uitrekent tot één waarde, heet een *expressie*. `7 + 2` is een expressie. Deze tabel heb je bij alle opdrachten nodig.
 
@@ -14,7 +16,9 @@ Een stuk code dat Python uitrekent tot één waarde, heet een *expressie*. `7 + 
 | `%` | wat blijft over (de rest) | `7 % 2` | `1` |
 | `**` | tot de macht | `7 ** 2` | `49` |
 
-> **Zo rekent Python.** Eerst haakjes `( )`, dan machten `**`, dan keer en delen `*` `/` `//` `%`, dan plus en min `+` `-`. Zijn twee tekens even sterk, dan van links naar rechts.
+`int` is een heel getal, zoals `3`. `float` is een kommagetal, met een punt, zoals `3.5` of `3.0`.
+
+> **Zo rekent Python.** Eerst haakjes `( )`, dan machten `**`, dan keer en delen `*` `/` `//` `%`, dan plus en min `+` `-`. Keer en delen zijn onderling even sterk, plus en min ook: die gaan van links naar rechts.
 
 ## Opdracht 1: reken uit zoals Python
 
@@ -91,9 +95,9 @@ print(minuten, "minuten is", uren, "uur en", rest, "minuten")
 | 120 | | |
 | 135 | | |
 
-**c.** Verander `//` in `/` en test met 200. Wat komt er nu op het scherm?
+**c.** Verander `//` in `/` en test met 200. Schrijf op wat er nu op het scherm komt.
 
-**d.** Leg uit waarom je hier `//` nodig hebt.
+**d.** Leg in één zin uit waarom je hier `//` nodig hebt.
 
 ## Opdracht 4: zet haakjes
 
@@ -113,7 +117,7 @@ print(40 + 20 / 2)
 
 **b.** Wat komt er op het scherm?
 
-**c.** Waarom is dat niet wat Sam moet betalen?
+**c.** Leg in één zin uit waarom Sam dat niet hoeft te betalen.
 
 **d.** Schrijf de regel zoals hij moet zijn. Wat komt er dan op het scherm?
 
@@ -210,3 +214,23 @@ saldo = saldo - 10
 **c.** In het vakje `x` zit 4. Wat zit erin na `x *= 2 + 3`: 11 of 20? Kies eerst, en test het daarna.
 
 **d.** Leg de uitkomst van c uit met de zin "een expressie wordt eerst één waarde".
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welk teken is het sterkst? Kijk in het kader bovenaan.
+- **Opdracht 1, hint 2.** Bij a gaat keer voor min. Schrijf eronder `20 - ` met daarachter de uitkomst van `4 * 3`.
+- **Opdracht 2, hint 1.** Zoek het teken op in de tabel bovenaan. Wat doet het?
+- **Opdracht 2, hint 2.** Let bij het type op `/`. Wat voor getal geeft dat teken altijd?
+- **Opdracht 3, hint 1.** Hoeveel minuten zitten er in een uur? Welk teken zegt hoe vaak dat past?
+- **Opdracht 3, hint 2.** De eerste regel begint zo: `uren = minuten //`
+- **Opdracht 4, hint 1.** Haakjes gaan altijd voor. Welk stuk wil je eerst laten uitrekenen?
+- **Opdracht 4, hint 2.** Zet haakjes om twee getallen naast elkaar en reken uit. Klopt het niet? Schuif ze op.
+- **Opdracht 5, hint 1.** Bij a: in rij 3 en 4 gebruik je de uitkomst van rij 2.
+- **Opdracht 5, hint 2.** Bij b: de eerste stap is `uren = seconden // 3600`.
+- **Opdracht 5, hint 3.** Bij e: begin met de grootste munt. 2 euro is 200 cent.
+- **Opdracht 6, hint 1.** Bij a: dit lijkt op opdracht 3. Hoeveel punten heeft één pizza?
+- **Opdracht 6, hint 2.** Bij b: welk teken in `a + b + c / 3` is het sterkst?
+- **Opdracht 7, hint 1.** Reken steeds verder met het getal dat nu in `score` zit.
+- **Opdracht 7, hint 2.** Bij c: wat staat er rechts van `*=`? Daar maakt Python eerst één waarde van.
