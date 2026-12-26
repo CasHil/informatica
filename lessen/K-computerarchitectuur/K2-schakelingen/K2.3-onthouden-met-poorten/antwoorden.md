@@ -108,6 +108,8 @@ Veelgemaakte fout bij d: 10 × 2 = 20 of 10² = 100.
 
 **c.** (I) Een flipflop van twee poorten heeft per bit meerdere transistors en draden. Bij 32 miljard bits kost dat te veel ruimte en stroom. Het werkgeheugen gebruikt een kleinere cel: een condensator die steeds ververst wordt. Registers en cache gebruiken wel flipflops, omdat die sneller zijn. Dit laatste: nakijken.
 
+**d.** (I) Nee. Begin je de eerste uitgang op 1, dan geeft de tweede 0, de derde 1, en die maakt de eerste 0. Dat klopt niet met de 1 van het begin, en bij 0 gaat het net zo. De kring blijft dus omslaan. Met twee NOT-poorten klopt het wel: 1 en 0 blijft 1 en 0. Zo'n kring kan een bit bewaren.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Q = 1. Stap 1 zet Q op 1 en stap 2 houdt het vast. Veelgemaakte fout: 0, "want 0 en 0 is uit".

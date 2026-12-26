@@ -85,14 +85,7 @@ Helpende vragen: "Wat is er anders aan het derde moment?" en "Wat gebeurde er da
 
 **Slide 11, 6 minuten.** Een tik is één ronde waarin alle poorten tegelijk hun uitvoer bijwerken. Q komt uit de bovenste poort, niet Q uit de onderste. Laat voor klik 2, 3 en 5 voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Q is 0, niet Q is 1, S en R zijn 0. Bovenste NOR: er gaat een 1 in, dus 0. Onderste NOR: twee nullen, dus 1. Het klopt." |
-| 1 | "Ik zet S op 1. De poorten hebben nog niet gerekend." |
-| 2 | "Tik 1. Onderste NOR: S is 1, dus 0. De bovenste ziet nog de oude niet Q, dus Q blijft 0." |
-| 3 | "Tik 2. Bovenste NOR: R is 0 en niet Q is nu 0. Twee nullen, dus Q wordt 1." |
-| 4 | "Nu zet ik S weer op 0. Wat gebeurt er?" |
-| 5 | "Tik 3. Onderste NOR: Q is 1, dus niet Q blijft 0. Dan blijft Q ook 1. Elke poort houdt de ander vast." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -120,7 +113,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
-1. Jij doet 1a voor: "Q begint op 0. S = 1: instellen, Q wordt 1. Dan 0 en 0: vasthouden, Q blijft 1."
+1. Deel het werkblad uit. Ik doe 1a voor: "Q begint op 0. S = 1: instellen, Q wordt 1. Dan 0 en 0: vasthouden, Q blijft 1."
 2. Samen 1b: "Wat is het commando? En wat was Q?"
 3. Iedereen doet 1c alleen. Daarna moment 7: het getal 37 op het wisbordje.
 
@@ -140,7 +133,7 @@ De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 5 en 
 | 6 | synthese | Eén schrijflijn met twee extra AND-poorten | extra | in de les |
 | 7 | verdieping | Hoe groot is een geheugen? | huiswerk | extra |
 
-Huiswerk: havo ongeveer 10 minuten (opdracht 7 en wat niet af is), vwo ongeveer 8 minuten (3b, 3d en 7). Alles kan op papier.
+Huiswerk: havo ongeveer 15 minuten (opdracht 7 en wat niet af is), vwo ongeveer 8 minuten (3b, 3d en 7). Alles kan op papier.
 
 Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 3a. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 3) of "Hoe controleer je dat?" (opdracht 2 en 4).
 
@@ -177,7 +170,7 @@ Na de les: vraag 1: 1 … %, 0 … %. Vraag 2: goed … %, "er zit een geheugen 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15, niet eerder: het kader verklapt de commando's.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 7 is interactief. Klik op S en R in het venster dat de klas ziet, niet in de presentatorweergave.
 - Een SR-latch van twee NOR-poorten is een standaardschakeling; S = R = 1 is de verboden stand. Werkgeheugen (DRAM) bewaart een bit in een condensator die steeds ververst wordt (University of Texas at Austin, CS350c, DRAM Notes, https://www.cs.utexas.edu/~hunt/class/2016-spring/cs350c/lectures/DRAMNotes.pdf, geraadpleegd 8 december 2026). Dat registers en cache flipflops gebruiken: nakijken in een boek over computerarchitectuur.
