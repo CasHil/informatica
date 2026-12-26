@@ -70,7 +70,7 @@ const melding = computed(() => {
 }
 .rdemo-links { width: 470px; flex: none; }
 .rdemo-knoppen { display: flex; gap: 10px; align-items: center; }
-.rdemo-knoppen .les-knop { font-family: var(--f-mono); font-size: 20px; }
+.rdemo-knoppen .les-knop { font-family: var(--f-mono); font-size: 18px; white-space: nowrap; padding-inline: 14px; }
 .rdemo-knoppen.is-onder .les-knop { font-family: var(--f-sans); font-size: 18px; }
 .rdemo-tel { margin: 0 0 0 auto; }
 .slidev-layout ol.rdemo-lijst {

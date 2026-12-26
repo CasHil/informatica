@@ -55,7 +55,7 @@ Programmeren staat vooraan omdat B, C5 en de meeste keuzethema's erop bouwen.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| S.1 | [Wat is informatica? Een probleem oplossen zonder computer](lessen/S-start/S-start/S.1-wat-is-informatica/lesplan.md) | A2 | hv |
+| S.1 | [Wat is informatica?](lessen/S-start/S-start/S.1-wat-is-informatica/lesplan.md) | A2 | hv |
 | S.2 | [Van probleem naar stappenplan](lessen/S-start/S-start/S.2-van-probleem-naar-stappenplan/lesplan.md) | A2, B1 | hv |
 
 ### D: Programmeren (havo 31 lessen, vwo 34)
