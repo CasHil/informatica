@@ -219,7 +219,7 @@ De regel "nooit onder 0" staat nu op één plek. Iedereen die `raak` aanroept, h
 
 ## Opdracht 7
 
-(T2)
+**a.** (T2)
 
 ```python
 class Speler:
@@ -251,6 +251,8 @@ Daan heeft 0 voorwerpen:
 ```
 
 Elke speler krijgt in `__init__` een eigen lege lijst. Daarom blijft de rugzak van Daan leeg.
+
+**b.** (I) Ja, bijvoorbeeld met `daan.rugzak = noor.rugzak`. Nu hangen er twee namen aan dezelfde lijst. Er wordt niets gekopieerd, dus `daan.toon()` laat ook het touw en de lamp zien. Een goed antwoord noemt de regel en zegt dat er maar één lijst is.
 
 ## Exit-ticket
 

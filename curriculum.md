@@ -88,7 +88,7 @@ Taal: Python.
 | D1.22 | [Practicum eigen programma: idee, eisen en ontwerp](lessen/D-programmeren/D1-ontwikkelen/D1.22-practicum-idee-en-ontwerp/lesplan.md) | D1, A1, A3 | hv |
 | D1.23 | [Practicum eigen programma: de kern bouwen en testen](lessen/D-programmeren/D1-ontwikkelen/D1.23-practicum-kern-bouwen/lesplan.md) | D1, A1, A3 | hv |
 | D1.24 | [Practicum eigen programma: uitbreiden en opknappen](lessen/D-programmeren/D1-ontwikkelen/D1.24-practicum-uitbreiden/lesplan.md) | D1, A1, A3 | hv |
-| D1.25 | [Practicum eigen programma: afronden, presenteren en terugkijken](lessen/D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/lesplan.md) | D1, A1, A3 | hv |
+| D1.25 | [Eigen programma 4: afronden en presenteren](lessen/D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/lesplan.md) | D1, A1, A3 | hv |
 | D1.26 | [Klassen en objecten](lessen/D-programmeren/D1-ontwikkelen/D1.26-klassen-en-objecten/lesplan.md) | D1 | v |
 | D1.27 | [Objecten laten samenwerken](lessen/D-programmeren/D1-ontwikkelen/D1.27-objecten-laten-samenwerken/lesplan.md) | D1 | v |
 | D1.28 | [Recursie: een functie die zichzelf aanroept](lessen/D-programmeren/D1-ontwikkelen/D1.28-recursie/lesplan.md) | D1, B1 | v |

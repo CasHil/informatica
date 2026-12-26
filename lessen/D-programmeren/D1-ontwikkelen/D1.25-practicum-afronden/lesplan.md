@@ -1,4 +1,4 @@
-# Lesplan D1.25: Practicum eigen programma, afronden, presenteren en terugkijken
+# Lesplan D1.25: Eigen programma 4: afronden en presenteren
 
 Alle tests slagen, maar bij het eerste echte gebruik gaat er toch iets mis. Wanneer is een programma dan af? Als je bij elke eis laat zien welke test hem bewijst, of eerlijk opschrijft wat nog niet werkt. Tweetallen maken die balans op, leveren hun programma in en laten het in twee minuten aan anderen zien. Tot slot kijken ze terug: wat doe je een volgende keer anders?
 
@@ -10,8 +10,8 @@ Alle tests slagen, maar bij het eerste echte gebruik gaat er toch iets mis. Wann
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 4 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.24 Practicum eigen programma: uitbreiden en opknappen |
-| **Volgende les** | Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen: voorspel de uitvoer |
+| **Vorige les** | D1.24 Eigen programma 3: uitbreiden en opknappen |
+| **Volgende les** | Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen en de uitvoer voorspellen |
 | **Voorkennis** | het eigen programma met kern, uitbreiding en tests (D1.23, D1.24); de eigen eisenlijst (D1.22); alle tests opnieuw na een verandering, en een melding in drie delen (D1.24); de functiekaart: naam, erin, eruit (D1.19) |
 
 De opzet van het practicum en de weging van de acht onderdelen (70% samen, 30% alleen) staan in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md) en op het werkblad van D1.22. Geef elk onderdeel niveau 0 tot en met 3; kan een leerling de eigen code niet uitleggen, houd dan eerst een kort gesprek van vijf minuten over de code.
@@ -19,7 +19,7 @@ De opzet van het practicum en de weging van de acht onderdelen (70% samen, 30% a
 **Voor de les.**
 
 1. Zet de inleverplek klaar (de elektronische leeromgeving of een gedeelde map) en spreek af welke bestanden erin moeten: het eindprogramma, de kopieën per les en eventueel het tekstbestand.
-2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's.
+2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's. Houd je één tweetal over, maak dan twee groepen van twee. Houd je er twee over, dan vormen die samen een groep.
 3. Zet het eindprogramma van de uitleenlijst klaar in de editor, voor slide 9.
 
 ## Leerdoelen
@@ -42,7 +42,7 @@ Dit is een practicumles: er komt geen nieuwe Python bij. De uitleg is in twee st
 | 0:03 | Ontdekken | 3 en 4 | Gebruikt de uitleenlijst één keer echt | Schrijft op wat er moet staan en wat er staat |
 | 0:07 | Leerdoelen en route | 5 en 6 | Noemt de doelen, wijst les 4 aan | Luistert |
 | 0:08 | Controle van begrip | 7 | Wisbordvraag over een late fout | Schrijft een letter op |
-| 0:10 | Practicum: afronden | 8 | Tekent mijlpaal 4 af, stelt regelvragen | Werkblad stap 1 tot en met 5, levert in |
+| 0:10 | Practicum: afronden | 8 | Stelt de laatste regelvragen | Werkblad stap 1 tot en met 5, levert in |
 | 0:22 | Voordoen | 9 | Geeft zelf een demo van anderhalve minuut | Benoemt de vier onderdelen |
 | 0:25 | Controle van begrip | 10 | Wisbordvraag over het begin van een demo | Schrijft een letter op |
 | 0:27 | Demoronde | 11 | Bewaakt de tijd, kijkt bij elke groep | Geeft een demo, schrijft tops en tips |
@@ -82,10 +82,8 @@ Vandaag komt er niets nieuws in de programma's: herstellen mag alleen wat de ein
 
 1. "Dit is mijn uitleenlijst na les 3. Bij elke eis staat de test die hem bewijst. Alles is goed. Is hij af?" Laat de vraag even hangen.
 2. "Ik gebruik hem één keer echt. Noor brengt mijn rekenmachine terug: `a`, `1`. Hoeveel heeft Noor nog? `p`, `Noor`. Schrijf op wat er moet staan, en wat jij denkt dat er staat." Wisbordje, alleen, één minuut.
-3. Klik 1: het scherm zegt 2. "Noor heeft er nog maar één."
-4. Vraag: "Alle tests waren goed. Hoe kan dit?" Een leerling legt uit. Klik 2: geen test vinkte eerst af en telde daarna.
-5. Klik 3: "Ik heb twee eerlijke keuzes. Met tijd herstel ik het, schrijf ik de test erbij en doe ik alle tests opnieuw. Zonder tijd schrijf ik het op als bekend gebrek. Laten staan en hopen dat niemand afvinkt, doe ik niet."
-6. Slide 4: dit lijstje heet de eindbalans.
+3. Klik 1 tot en met 3. De zinnen per klik staan in de notities. Vraag na klik 1: "Alle tests waren goed. Hoe kan dit?"
+4. Slide 4: dit lijstje heet de eindbalans.
 
 Helpende vragen: "Welke twee eisen raken elkaar hier?" (K3 en U2) en "Welke test had dit gevonden?" (`a`, `1`, `p`, `Noor`, verwacht 1).
 
@@ -113,22 +111,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 en 3 pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Wat moet er staan, en wat denk je dat er staat? | Moet: 1. Staat: 2 | 1 | Niets: klik 1 geeft het antwoord |
-| 2 | 7 | Vijf minuten vóór het inleveren vind je een fout. Wat nu? | B (opschrijven als bekend gebrek) | 1 | Slide 3, klik 3: de twee eerlijke keuzes |
+| 2 | 7 | Twee minuten vóór het inleveren vind je een fout. Wat nu? | B (opschrijven als bekend gebrek) | 1 | Slide 3, klik 3: de twee eerlijke keuzes |
 | 3 | 10 | Waarmee begin je je demo? | D (voor wie het is en wat het kan) | 2 | De vier onderdelen van slide 9 nog eens |
 | 4 | 11 | Bij elke demo: één top en één tip op je werkblad | Over het programma of de uitleg | 2 | Lees na ronde 1 een goede tip voor |
 
-Wat een fout antwoord betekent:
+Wat een fout antwoord betekent, staat in de notities.
 
-- Moment 1, "staat 1": vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelt, zag dat `tel_spullen` niets weet van afvinken.
-- Moment 2, A (snel herstellen): herstellen én alle tests haal je niet in vijf minuten. C (de eis schrappen): dan klopt de balans niet meer met de afspraak. D (niets zeggen): telt zwaarder als je het bij het nakijken vindt.
-- Moment 3, A (de code voorlezen): de kijker weet nog niet wat het programma doet. B en C horen later in de demo.
-- Moment 4: "leuk gedaan" is geen top, "kan beter" geen tip. Een goede tip is een melding zoals in D1.24.
-
-**Mijlpaal 4 inhalen.** Teken tijdens het afronden mijlpaal 4 af bij wie hem nog mist, met een regelvraag aan beide leerlingen. Bevraag ook wie op je lijst nog een regelvraag mist of op niveau 0 staat.
+**De laatste regelvragen.** Stel ze aan wie op je lijst nog leeg is of op 0 staat, vóór 0:22. Lukt dat niet, dan telt reflectievraag 2 als regelvraag. Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen.
 
 **Mijlpaal 5: ingeleverd en gedemonstreerd.** Om 0:22 is het programma ingeleverd; in de demo laat je zien wat je inleverde. Zet mijlpaal 5 op je lijst als het programma binnen is en je het tweetal bij de demoronde bezig zag.
 
-**Slide 11, 15 minuten: de demoronde.** Elke groep zit om één computer, of loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:
+**Slide 11, 15 minuten: de demoronde.** De groep loopt per ronde naar de computer van de makers. Drie rondes van vijf minuten:
 
 1. 2 minuten demo. Beide leerlingen doen iets: de een laat het programma zien, de ander legt de functie uit.
 2. 1 minuut: de kijkers stellen één vraag.
@@ -183,7 +176,7 @@ Lees na de les:
 - vraag 3: geven beide partners hetzelfde beeld?
 - vraag 4: staat er een echt moment ("toen de test van Noor ineens 0 gaf") en geen algemene zin ("beter plannen")?
 
-Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een regelvraag of een gesprek krijgt. De niveaus staan in het beoordelingsmodel.
+Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een gesprek krijgt. De niveaus staan in het beoordelingsmodel.
 
 **Slide 13, 2 minuten.** De leerlingen leveren per tweetal alle werkbladen in, D1.22 tot en met D1.25. Sluit af: "Vier lessen geleden hadden jullie een idee. Nu is er een programma dat werkt, met tests die het bewijzen. Kern, tests, één ding tegelijk: zo doe je het bij elk volgend programma weer."
 
@@ -191,7 +184,7 @@ Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijke
 
 - **Havo:** de eindbalans voor de kern en één uitbreiding; in de demo een proef met een gewoon geval; de functie uitleggen met de functiekaart erbij.
 - **Vwo:** de eindbalans voor de kern en twee uitbreidingen, bij elk bekend gebrek hoe je het zou oplossen; in de demo een proef met een randgeval; bij de functie ook waarom hij zo is opgedeeld. Bij reflectievraag 4 verwacht je een verband met de werkwijze ("omdat ik de tests niet had opgeschreven, wist ik niet wat er stuk was").
-- **Sneller klaar:** de demo oefenen met een klok. Niet meer aan het programma werken.
+- **Sneller klaar:** de demo oefenen met een klok. Niet meer aan het programma werken. Daarna: de extra opdracht op het werkblad.
 - **Meer steun nodig:** wie de uitbreiding niet af heeft, levert de kopie van les 2 of 3 in die werkt en demonstreert die.
 
 ## Misconcepties
@@ -212,5 +205,5 @@ Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijke
 - Een computer met Python per tweetal; alle werkbladen van D1.22 tot en met D1.24.
 - De inleverplek en de groepsindeling voor de demoronde.
 - Het eindprogramma van de uitleenlijst in de editor, voor slide 9.
-- Wisbordjes en stiften, naamstokjes, je lijst voor de regelvragen.
+- Per leerling een wisbordje en een stift. Naamstokjes en je lijst voor de regelvragen.
 - In je demo noem je de `ValueError` bij een letter waar een nummer moet: `ValueError: invalid literal for int() with base 10: 'x'`, in elke versie van Python 3 gelijk.
