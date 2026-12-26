@@ -1,4 +1,4 @@
-# Antwoorden C4.6: Compressie
+# Antwoorden C4.6: Compressie: bestanden kleiner maken
 
 Alle getallen en de code zijn met Python nagerekend.
 
@@ -61,7 +61,7 @@ Veelgemaakte fout: de kleur van het eerste getal vergeten. Controleer altijd of 
 | Muziek die je streamt | met verlies mag | je oor hoort het weggelaten deel niet |
 | Rekenblad met cijfers | alleen zonder verlies | een ander cijfer is een andere uitkomst |
 | Röntgenfoto voor een arts | alleen zonder verlies (of heel voorzichtig) | een klein detail kan belangrijk zijn; beide kanten zijn te verdedigen, het gaat om de redenering |
-| Logo met drie kleuren | alleen zonder verlies | grote vlakken: run-length werkt goed en de randen blijven scherp |
+| Logo met drie kleuren | liefst zonder verlies | een klein verschil valt op in grote vlakken; met een goede reden mag het andere antwoord ook |
 
 **b.** (T2) 1 411 200 × 60 / 8 = 10 584 000 bytes, ongeveer **10,6 megabyte**.
 
@@ -108,7 +108,7 @@ def terug(lijst):
     return rij
 ```
 
-## Opdracht 7 (vwo)
+## Opdracht 7 (vwo, havo extra)
 
 **a.** (T1) 2 tot de macht 3 = **8** bitrijen van 3 bits. Korter: 1 (de lege rij) + 2 + 4 = **7**.
 
