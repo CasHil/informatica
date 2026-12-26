@@ -66,7 +66,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 6 minuten, en
 
 Vraag daarna mondeling: "Binair zoeken heeft bij 1000 getallen hoogstens 10 vergelijkingen. Hoeveel bij 2000?" Elf. Wie 20 zegt, denkt lineair; daar zet je vandaag exponentieel tegenover.
 
-**Slide 3, 1 minuut.** Het overzicht van het thema. Zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste."
+**Slide 3, 1 minuut.** Het overzicht van de eerste zes lessen. Zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste."
 
 ## Uitleg in kleine stappen
 

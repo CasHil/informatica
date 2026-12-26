@@ -36,7 +36,7 @@ Tweede vraag, mondeling, uit B1.3: "Binair zoeken heeft bij 1000 elementen hoogs
 
 ---
 
-# Zes lessen, één vraag: wanneer is werk te veel?
+# Eerst zes lessen: wanneer is werk te veel?
 
 - Les 1: hoe hard het werk groeit
 - Les 2: algoritmen vergelijken op groei
@@ -44,7 +44,7 @@ Tweede vraag, mondeling, uit B1.3: "Binair zoeken heeft bij 1000 elementen hoogs
 - Les 5 en 6: goed genoeg, en P en NP (vwo)
 
 <!--
-OVERZICHT (0:02 tot 0:03). Eerste les van het thema, dus eerst de lijn van het geheel.
+OVERZICHT (0:02 tot 0:03). Eerste les van het thema, dus eerst de lijn van de eerste zes lessen.
 Ik zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste. Eén vraag loopt erdoorheen: groeit het werk rustig of ontploft het?"
 Vandaag is dat de groei zelf. Ik kondig niets aan dat niet in de lessen van dit thema staat.
 -->
@@ -320,7 +320,7 @@ Ik loop eerst langs wie bij controle 4 of 5 twijfelde: die werkt eerst met mij a
 3. n = 100 000 en 10⁹ stappen per seconde. Is n² haalbaar? En 2ⁿ?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1 (exponentieel, n = 10: 1024), vraag 2 is doel 2, vraag 3 is doel 3 (n² wel: 10 seconden; 2ⁿ niet: al bij n = 60 is het 37 jaar).
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1 (exponentieel, n = 10: 1024), vraag 2 is doel 2, vraag 3 is doel 3 (n² wel: 10 seconden; 2ⁿ niet: al bij n = 60 is het 37 jaar).
 Na de les sorteer ik op vraag 2. Wie "heel snel" of "heel groot" schrijft, heeft de naam nog niet gekoppeld aan "n staat in de macht". Die leerlingen krijgen aan het begin van G1.2 de ophaalvraag over het verschil.
 -->
 

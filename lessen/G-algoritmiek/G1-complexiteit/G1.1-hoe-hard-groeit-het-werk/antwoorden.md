@@ -40,8 +40,8 @@ Veelgemaakte fouten:
 | --- | --- | --- | --- | --- |
 | n² | 1 000 000 | 10¹² | 1000 s, ongeveer 17 minuten | ja |
 | n³ | 100 000 | 10¹⁵ | 10⁶ s, ongeveer 11,6 dagen | nee |
-| 2ⁿ | 40 | 1 099 511 627 776 (ongeveer 1,1 · 10¹²) | ongeveer 1100 s, ongeveer 18 minuten | ja |
-| 2ⁿ | 50 | 1 125 899 906 842 624 (ongeveer 1,13 · 10¹⁵) | ongeveer 1,13 · 10⁶ s, ongeveer 13 dagen | nee |
+| 2ⁿ | 45 | 35 184 372 088 832 (ongeveer 3,5 · 10¹³) | ongeveer 35 200 s, ongeveer 9,8 uur | ja |
+| 2ⁿ | 48 | 281 474 976 710 656 (ongeveer 2,8 · 10¹⁴) | ongeveer 281 000 s, ongeveer 3,3 dagen | nee |
 
 Bij n³ is n kleiner dan bij n², maar het is toch onhaalbaar. Ook een polynomiaal algoritme kan onhaalbaar worden, alleen bij een veel grotere n. Bespreek dat kort klassikaal.
 
