@@ -236,6 +236,8 @@ while antwoord != "goed":
 
 **c.** (I) De functie beslist alleen. Wat er op het scherm komt, bepaalt het programma dat de functie aanroept. Voor een Engelse versie hoef je alleen de regel met `print` aan te passen, de functie blijft gelijk. Zo kun je de functie ook gebruiken in een programma dat helemaal niets print, bijvoorbeeld een dat zelf raadt.
 
+**d.** (I) Steeds het middelste getal van wat nog kan. Elke poging valt ongeveer de helft af, dus na hoogstens 7 pogingen is het geraden.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Een goed antwoord:

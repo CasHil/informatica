@@ -51,7 +51,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, waa
 - D (3 keer): de definitie telt mee als uitvoering. Herhaal: definiëren is onthouden, aanroepen is uitvoeren.
 - B (1 keer): een functie werkt volgens de leerling maar één keer.
 
-Vraag daarna mondeling, uit S.2: "`herhaal 3 keer: vooruit, draai links`. Hoeveel opdrachten voert de robot uit?" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: "`groet()` zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?" Laat de vraag hangen tot slide 7.
+Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): "`herhaal 3 keer: vooruit, draai links`. Hoeveel opdrachten voert de robot uit?" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: "`groet()` zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?" Laat de vraag hangen tot slide 7.
 
 ## Uitleg in kleine stappen
 
@@ -81,15 +81,7 @@ Zeg bij alle code de waarden hardop: wat er in het vakje zit en wat er terugkomt
 
 **Slide 7, 3 minuten.** De functie `groet(naam)` met twee aanroepen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "`def`: ik onthoud de naam `groet`. Tussen de haakjes staat `naam`: een vakje van de functie. Het is nog leeg." |
-| 2 | "Een aanroep. Tussen de haakjes staat `"Sam"`. Die waarde neem ik mee naar de functie." |
-| 3 | "Ik spring naar de functie en stop Sam in het vakje `naam`." |
-| 4 | "`print("Hoi", naam)`. In het vakje zit Sam: Hoi Sam." |
-| 5 | "De functie is klaar en het vakje is weer weg. Volgende regel: weer een aanroep, nu met `"Noor"`." |
-| 6 | "Een nieuw vakje `naam`, nu met Noor erin." |
-| 7 | "Dezelfde regel als net, maar met iets anders in het vakje: Hoi Noor." |
+De zinnen per klik staan in de notities.
 
 Vraag voor klik 3: "Waar blijft die Sam?" en voor klik 7: "Wat komt er nu op het scherm?" Geef na klik 4 de twee woorden: "De parameter is het vakje, het argument is wat erin gaat."
 
@@ -99,14 +91,7 @@ Vraag voor klik 3: "Waar blijft die Sam?" en voor klik 7: "Wat komt er nu op het
 2. "Wat rekent de functie uit?"
 3. "Wat komt er terug, en waar komt dat te staan?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik kan `dubbel(4) + 1` nog niet uitrekenen: er staat een aanroep in. Eerst doet de functie haar werk." |
-| 2 | "Wat gaat erin? De 4, in het vakje `x`." |
-| 3 | "Wat rekent de functie uit? `return x * 2`, en `x` is 4. Dus 4 keer 2." |
-| 4 | "Dat is 8. Achter `return` staat nu één waarde." |
-| 5 | "Wat komt er terug? De 8, precies op de plek van de aanroep. Er stond `dubbel(4)`, nu staat er 8." |
-| 6 | "Nu is het een gewone som: 8 plus 1 is 9. De functie zelf heeft niets geprint; de 9 komt van de `print` in het programma." |
+De zinnen per klik staan in de notities.
 
 Zeg de kernzin bij klik 5 en na klik 6: "De aanroep wordt vervangen door de waarde die terugkomt."
 
@@ -114,13 +99,7 @@ Zeg de kernzin bij klik 5 en na klik 6: "De aanroep wordt vervangen door de waar
 
 **Slide 14, 3 minuten.** De klas heeft op slide 13 voorspeld. Nu de machine met een functie die print en niets teruggeeft.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Rechts van de `=` staat `groet("Sam")`. Eerst de functie." |
-| 2 | "Wat gaat erin? Sam, in het vakje `naam`." |
-| 3 | "De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma." |
-| 4 | "Wat komt er terug? Kijk naar de pijl: niets. Er staat geen `return`, dus zet Python `None` op de plek van de aanroep. `None` betekent niets." |
-| 5 | "In `resultaat` zit dus `None`, en dat laat de laatste regel zien." |
+De zinnen per klik staan in de notities.
 
 Sluit af met: "`print` is voor de mens die naar het scherm kijkt. `return` is voor het programma, dat met de waarde verder wil."
 
@@ -172,7 +151,7 @@ De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eer
 | 6 | verdieping | Raad de machine, en een fout met `print` | huiswerk | huiswerk |
 | 7 | synthese | "Hoger of lager" uit D1.9 als functie | extra | extra |
 
-Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3d, 3e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij.
+Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3d, 3e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Zonder computer thuis schrijft de leerling opdracht 3d op papier en test hem de volgende les.
 
 Wie bij moment 5 of 6 fout had, begint met jou aan opdracht 3a. Loop daarna eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 6 "Wat is je volgende stap?". Veel gezien:
 
@@ -217,8 +196,8 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md). Per leerling een [werkblad](werkblad.md), een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes, één per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 7. Opdracht 1, 2, 5 en 6 zijn op papier.
 - De `TypeError`-meldingen bij opdracht 1, 2e en 6b zijn in alle versies van Python 3 gelijk. Op de slides staat geen foutmelding.
 - Slide 3, 4, 9, 11 en 14 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
