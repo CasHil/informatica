@@ -12,7 +12,7 @@ layout: cover
 Een slimme routeapp. Is iedereen daar blij mee?
 
 <!--
-Les Q1.1, de eerste les van keuzethema Q. Vorige les: geen (Q start hier; de kern is af, F2 en F3 zijn de directe voorkennis). Volgende les: Q1.2 (werk, economie en automatisering).
+Les Q1.1, de eerste les van keuzethema Q. Vorige les: geen (Q start hier; de kern is af, F2 en F3 zijn de directe voorkennis). Volgende les: Q1.2 (automatisering, wat gebeurt er met ons werk?).
 Klaarleggen: wisbordjes en stiften, werkblad Q1.1 (één per leerling), exit-tickets.
 Geen computer nodig.
 -->
