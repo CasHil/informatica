@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M1.2 Sensoren: van de wereld naar een getal"
+title: "M1.2 Sensoren: meten met een computer"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
 ---
 
-# Van de wereld naar een getal
+# Sensoren: meten met een computer
 
-Sensoren
+Hoe donker is donker genoeg voor een lamp?
 
 <!--
-Les M1.2. Vorige les: M1.1 Een computer die voelt en beweegt. Volgende les: M1.3 Actuatoren.
+Les M1.2. Vorige les: M1.1 Physical computing: een computer die voelt en beweegt. Volgende les: M1.3 Actuatoren.
 Klaarleggen: micro:bits en USB-kabels (of de simulatie met sim_microbit.py en start.py uit M1.1), werkblad M1.2, wisbordjes, exit-tickets.
 -->
 
@@ -46,6 +46,8 @@ Vervolgvraag mondeling: "Een knop geeft ja of nee. Wat geeft een lichtsensor aan
 # Onder welk getal gaat de lamp aan?
 
 <DrempelDag />
+
+Schrijf één getal op. 0 is donker, 255 is fel.
 
 <!--
 ONTDEKKEN (0:04 tot 0:07). Een lichtsensor in een kamer geeft elk uur een getal, 0 is donker en 255 is fel. Hier zie je één dag.
@@ -88,9 +90,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: digitaal of analoog, met bereik
-- Voorspellen: lamp aan of uit
-- Omrekenen: sensorwaarde naar procent
+- Bij een sensor digitaal of analoog bepalen
+- Voorspellen of de lamp aan is
+- Een sensorwaarde omrekenen naar procenten
 
 </Stagger>
 
@@ -167,10 +169,10 @@ clicks: 4
 <b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 of 1</b>
 <span v-after style="font-size: 24px; padding-left: 16px">digitaal</span>
 <code style="font-size: 23px; font-weight: 700; background: none; padding: 0">display.read_light_level()</code>
-<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 tot 255</b>
+<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 t/m 255</b>
 <span v-after style="font-size: 24px; padding-left: 16px">analoog</span>
 <code style="font-size: 23px; font-weight: 700; background: none; padding: 0">pin0.read_analog()</code>
-<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 tot 1023</b>
+<b v-click style="font-size: 26px; background: var(--c-sage); border-radius: 6px; padding: 6px 14px; text-align: center">0 t/m 1023</b>
 <span v-after style="font-size: 24px; padding-left: 16px">analoog</span>
 </div>
 
@@ -282,7 +284,7 @@ class: cols-2-slide
 
 **Jij doet**
 
-Werkblad, opdracht 1: meet jouw licht en kies een drempel.
+Werkblad, opdracht 1: meet jouw licht en kies een drempel. Vast? Lees een hint onderaan.
 
 Schrijf op je wisbordje wat jouw sensor in het donker geeft.
 
@@ -290,7 +292,7 @@ Schrijf op je wisbordje wat jouw sensor in het donker geeft.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36). Ik doe: ik laat zien waar print(licht) staat en open de uitvoer (micro:bit: seriële console in de editor; simulatie: gewoon in de uitvoer). Bron: Micro:bit Educational Foundation, Python Editor user guide.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36). Ik doe: ik laat zien waar print(licht) staat en open de uitvoer (micro:bit: na "Send to micro:bit" klik ik op "Show serial"; simulatie: gewoon in de uitvoer). Bron: micro:bit support, Python Editor serial console.
 Wij doen: één tweetal laat zijn getal zien met en zonder hand. Samen kiezen we een drempel ertussen; ik vraag: "Welk getal ligt ertussen, en wanneer wil je dat de lamp aangaat?"
 Jij doet: iedereen meet, past DREMPEL aan, test opnieuw en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken houden ze het bordje omhoog. In de simulatie speelt de dag uit opdracht 1 af: dan schrijft iedereen het laagste getal uit de uitvoer op (2).
 Goed: een getal dicht bij 0 (in de simulatie: het getal dat de uitvoer geeft). Wie een getal boven de 150 heeft, houdt de hand niet voor de lampjes of de sensor werkt niet. Daarna kiezen ze een drempel en lopen we langs hun keuze.
@@ -301,23 +303,19 @@ Ik ga pas verder als ongeveer 80% een bruikbaar getal heeft.
 
 # Werk nu zelf verder
 
-- Iedereen: opdracht 2 tot en met 5
-- Thuis: havo opdracht 6, vwo opdracht 7
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Maak opdracht 2 tot en met 5
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+- Nog vast? Vraag je buur, dan mij
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Begin aan opdracht 6 of 7. Ik kijk mee.
-
-</div>
+Thuis: 4c, en havo 6 of vwo 7. Klaar? Begin daaraan.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
-Tijdsindeling: opdracht 2 (de dag met een drempel, papier) 3 minuten; opdracht 3 (digitaal of analoog) 1 minuut; opdracht 4 (omrekenen) 3 minuten; opdracht 5 (lamp_aan en het randgeval) 3 minuten. Opdracht 6 (havo, graden) en 7 (vwo, stapgrootte) zijn huiswerk.
-Ik zeg: opdracht 2 tot en met 5, alleen; de eerste twee minuten zonder hulp; vast, eerst je buur, dan ik; wat niet af is doe je thuis; klaar, dan begin je aan 6 of 7.
+Tijdsindeling: opdracht 2 (de dag met een drempel, papier) 3 minuten; opdracht 3 (digitaal of analoog) 1 minuut; opdracht 4a en 4b (omrekenen) 3 minuten, 4c is huiswerk; opdracht 5 (lamp_aan en het randgeval) 3 minuten. Opdracht 6 (havo, graden) en 7 (vwo, stapgrootte) zijn huiswerk.
+Ik zeg: opdracht 2 tot en met 5, alleen; de eerste twee minuten zonder hulp; vast, eerst een hint onderaan het blad, dan je buur, dan ik; thuis 4c, havo opdracht 6, vwo opdracht 7, en wat niet af is; klaar, dan begin je daar alvast aan.
 Wie bij controle 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
@@ -328,11 +326,11 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat
 
 1. Welk bereik heeft `pin0.read_analog()`?
 2. DREMPEL is 60 en de sensor geeft 59. Lamp aan of uit? Waarom?
-3. De sensor geeft 1023. Hoeveel procent is dat?
+3. De sensor geeft 341. Hoeveel procent is dat?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 (doel 1) 0 tot en met 1023, analoog. 2 (doel 2) aan: 59 < 60 is waar. 3 (doel 3) 100 procent: 1023 * 100 / 1023.
+Antwoorden: 1 (doel 1) 0 tot en met 1023, analoog. 2 (doel 2) aan: 59 < 60 is waar. 3 (doel 3) 33 procent: 341 * 100 / 1023 = 33,3.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begint M1.3 met één herhaling van < en <=. Is het bij vraag 3 minder dan 80%, dan begint M1.3 met één omrekenvoorbeeld.
 -->
 

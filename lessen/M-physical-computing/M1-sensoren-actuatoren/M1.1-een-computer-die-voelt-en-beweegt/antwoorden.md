@@ -1,4 +1,4 @@
-# Antwoorden M1.1: Een computer die voelt en beweegt
+# Antwoorden M1.1: Physical computing: een computer die voelt en beweegt
 
 ## Opdracht 1
 
@@ -14,6 +14,8 @@
 Bij A en B tegelijk wint de eerste voorwaarde die waar is, dus A. De `elif` wordt overgeslagen.
 
 **b.** (T1) In de simulatie met de standaardregels van `start.py` (A in van 500 tot 900 ms en van 1500 tot 1900 ms, B in van 1500 tot 2500 ms): leeg bij 0 ms, blij bij 500, leeg bij 900, blij bij 1500, verdrietig bij 1900, leeg bij 2500.
+
+**c.** (T1) Bij knop A verschijnt het blije gezicht. In de simulatie staat er dan `display: HAPPY`.
 
 Veelgemaakte fouten bij het overtypen:
 
@@ -61,7 +63,7 @@ while True:
 
 In de simulatie met de standaardregels: leeg bij 0 ms, YES bij 500, leeg bij 900, YES bij 1500 (A en B allebei in), NO bij 1900, leeg bij 2500.
 
-**b.** (T2) Eigen antwoord. Controleer dat `x` en `y` van 0 tot en met 4 gaan en de helderheid van 0 tot en met 9. Anders volgt een foutmelding (in de simulatie `ValueError`; op de micro:bit kan de melding anders luiden: nakijken). Een blij gezicht staat bijvoorbeeld op `(1,1)`, `(3,1)`, `(0,3)`, `(1,4)`, `(2,4)`, `(3,4)` en `(4,3)`.
+**b.** (T2) Eigen antwoord. Controleer dat `x` en `y` van 0 tot en met 4 gaan en de helderheid van 0 tot en met 9. Anders volgt een foutmelding (`ValueError`, in de simulatie en op de micro:bit). Een blij gezicht staat bijvoorbeeld op `(1,1)`, `(3,1)`, `(0,3)`, `(1,4)`, `(2,4)`, `(3,4)` en `(4,3)`.
 
 ## Opdracht 4 (havo)
 
@@ -96,5 +98,25 @@ Nagelopen in de simulatie met alleen `button_a.script([(500, 900)])`: bij `is_pr
 ## Exit-ticket
 
 1. (T1, doel 1) Sensor: een lichtsensor. Actuator: de lamp. Veelgemaakte fouten: "het donker" als sensor (dat is wat de sensor merkt), "de computer" voor alles, of sensor en actuator omgedraaid.
-2. (R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. Veelgemaakte fouten: twee sensoren noemen, de pinnen of "de micro:bit zelf" noemen, of de luidspreker op een v1.
+2. (R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. De lampjes van het display zijn als sensor ook goed: die meten het licht. Veelgemaakte fouten: twee sensoren noemen, de pinnen of "de micro:bit zelf" noemen, of de luidspreker op een v1.
 3. (T1, doel 3) `if button_b.is_pressed():`. Veelgemaakte fouten: de haakjes of de dubbele punt vergeten, of `if button_b:` zonder `is_pressed()`.
+
+## Opdracht 7 (extra)
+
+**a.** (I)
+
+```python
+aan = False
+while True:
+    if button_a.was_pressed():
+        aan = not aan
+        if aan:
+            display.show(Image.HAPPY)
+        else:
+            display.clear()
+    sleep(100)
+```
+
+Met de standaardregels van `start.py` gaat het gezicht aan bij 500 ms en uit bij 1500 ms.
+
+**b.** (I) `was_pressed()` werkt: elke druk telt één keer. Met `is_pressed()` draait het programma `aan` om bij elke ronde waarin de knop nog ingedrukt is. Het gezicht gaat dan om de tiende seconde aan en uit.

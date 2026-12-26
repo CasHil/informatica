@@ -1,4 +1,4 @@
-# Lesplan M1.1: Een computer die voelt en beweegt
+# Lesplan M1.1: Physical computing: een computer die voelt en beweegt
 
 Een schuifdeur gaat open als jij eraan komt. Wat merkt die deur, en wat doet hij? De leerlingen stellen die twee vragen ook bij een rookmelder en een thermostaat, en vinden overal hetzelfde: merken, beslissen, doen, en opnieuw. Daarna krijgen ze een kleine computer die dat ook kan. Aan het eind schrijven ze een programma dat een knop leest en de lampjes laat reageren.
 
@@ -11,7 +11,7 @@ Een schuifdeur gaat open als jij eraan komt. Wat merkt die deur, en wat doet hij
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen: dit is de eerste les van keuzethema M (de kern is klaar) |
-| **Volgende les** | M1.2 Sensoren: van de wereld naar een getal |
+| **Volgende les** | M1.2 Sensoren: meten met een computer |
 | **Voorkennis** | `while True` (D1.7); `if`, `elif` en `else` (D1.5, D1.6); een functie aanroepen met een punt, zoals `lijst.append(...)` (D1.13); `import` (D1.21); een programma met de hand volgen (D1.7) |
 
 Deze les legt alleen de begrippen en de opstelling vast. Getallen uit een sensor komen in M1.2, een actuator aansturen in M1.3, ruis en ijken in M1.4. M1.2 en M1.3 gebruiken de keten, de drie namen, `start.py` en de simulatie uit deze les.
@@ -85,17 +85,7 @@ Helpende vragen: "Wat moet de deur weten voordat hij opengaat?" en "Wat gebeurt 
 
 **Slide 13, 5 minuten.** Het knopprogramma, één klik per denkstap. Noem steeds dezelfde drie woorden: sensor, besluit, actuator. Kan een leerling de volgende regel niet voorspellen, ga dan een klik terug en laat iemand de regel in eigen woorden zeggen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit is het hele programma. Ik zoek de sensor, het besluit en de actuator." |
-| 1 | "Eerst zeg ik dat ik de micro:bit-dingen wil gebruiken: knoppen, lampjes en `sleep`." |
-| 2 | "`while True`: de micro:bit moet blijven kijken. Net als de pijl terug bij de deur." |
-| 3 | "`button_a.is_pressed()` is de sensor. Het antwoord is ja of nee. Met `if` maak ik er een besluit van." |
-| 4 | "Is hij ingedrukt, dan toon ik een blij gezicht. Dat is de actuator." |
-| 5 | "Anders maak ik het display leeg. Ook de actuator, met een andere uitvoer." |
-| 6 | "`sleep(100)`: een tiende seconde rust. Sneller kijken is niet nodig." |
-
-Zeg bij klik 1 in één zin dat `from microbit import *` betekent: "neem alle namen uit de micro:bit-bibliotheek mee".
+De zinnen per klik staan in de notities.
 
 **Slide 14, 1 minuut.** Bedien de simulatie in het venster dat de klas ziet. Vraag eerst: "Wat zie ik als ik A indruk? En als ik loslaat?" Druk dan, en laat een leerling uitleggen waarom het display leeg wordt (de `else`).
 
@@ -126,16 +116,18 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
-1. Jij doet het voor: open de editor. Op de micro:bit: python.microbit.org, verbinden, "Send to micro:bit" (nakijken). In de simulatie: Thonny met `start.py` en `sim_microbit.py` in dezelfde map.
+1. Jij doet het voor: open de editor. Op de micro:bit: ga naar python.microbit.org, klik op "Send to micro:bit" en volg de stappen op het scherm (bron hieronder bij de opstelling). In de simulatie: Thonny met `start.py` en `sim_microbit.py` in dezelfde map.
 2. Samen met de klas vul je de eerste twee rijen van de tabel in (1a). Vraag bij aarzeling: "Welke voorwaarde bekijkt de computer als eerste?" Eén tweetal doet stap 3 en 4 van de editor hardop voor; de klas leest mee.
-3. Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na vijf minuten wisselen ze.
+3. Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na twee minuten wisselen ze.
 4. Moment 6: loop langs en tel hoeveel tweetallen een werkend programma hebben.
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten.
+**Slide 17, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten. Opdracht 4 (havo) en 5 (vwo) worden dan huiswerk.
 
-Iedereen maakt opdracht 2 en 3; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, maakt opdracht 3b. Opdracht 6 is huiswerk, samen met wat niet af is.
+Iedereen maakt opdracht 2 en 3a; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, maakt 3b en daarna opdracht 7.
+
+Huiswerk, ongeveer 15 minuten: havo opdracht 6, vwo opdracht 4 en 6, plus wat niet af is. Wie thuis geen computer heeft, schrijft het programma op papier.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -146,6 +138,7 @@ Iedereen maakt opdracht 2 en 3; daarna havo opdracht 4 en vwo opdracht 5. Opdrac
 | 4 | verdieping | Drie apparaten: sensor, besluit, actuator | 3 | in de les | huiswerk |
 | 5 | verdieping | `is_pressed` en `was_pressed` | 3 | overslaan | in de les |
 | 6 | synthese | Zelf een slim apparaat bedenken | 15 | huiswerk | huiswerk |
+| 7 | synthese | Eén knop als lichtschakelaar (extra) | extra | wie klaar is | wie klaar is |
 
 Lukt het een tweetal na 3 minuten nog niet om de micro:bit te laten draaien, laat het dan in de simulatie werken. Ga eerst naar de tweetallen die bij moment 6 aarzelden; zij beginnen met jou aan opdracht 2. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
@@ -165,7 +158,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 - **Havo:** opdracht 4 in de les, opdracht 5 overslaan. Het besluit mag in gewone woorden.
 - **Vwo:** opdracht 5 in de les: `is_pressed()` (nu ingedrukt?) tegenover `was_pressed()` (sinds de vorige keer?). Het besluit schrijft vwo als Python-voorwaarde.
-- **Sneller klaar:** opdracht 3b, een eigen gezicht met `set_pixel`.
+- **Sneller klaar:** opdracht 3b (eigen gezicht met `set_pixel`), dan opdracht 7 (onthouden of het licht aan is).
 - **Meer steun nodig:** opdracht 1 met slide 13 ernaast; open de editor de eerste keer samen.
 
 ## Misconcepties
@@ -185,7 +178,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 16.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Eén micro:bit met USB-kabel per tweetal. Test vooraf een kwartier met een echte micro:bit en de editor van de school.
 - [start.py](materiaal/start.py) en [sim_microbit.py](materiaal/sim_microbit.py) op het gedeelde station, zodat elk tweetal ook zonder micro:bit kan werken (zie hieronder).
@@ -213,7 +206,7 @@ De simulatie heeft dezelfde namen als de echte micro:bit, zodat elke les ook zon
        # Alleen in de simulatie: hier stel je de wereld in.
    ```
 
-   Dezelfde namen als op de micro:bit: `sleep(ms)`, `running_time()`, `button_a` en `button_b` (`is_pressed()`, `was_pressed()`, `get_presses()`), `display` (`show`, `scroll`, `clear`, `set_pixel`, `get_pixel`, `read_light_level`), `Image` (`HEART`, `HAPPY`, `SAD`, `YES`, `NO`), `temperature()`, `accelerometer` (`get_x`, `get_y`, `get_z`), `pin0`, `pin1`, `pin2` (`read_analog`, `read_digital`, `write_analog`, `write_digital`, `set_analog_period`) en `music.pitch`.
+   Dezelfde namen als op de micro:bit: `sleep(ms)`, `running_time()`, `button_a` en `button_b` (`is_pressed()`, `was_pressed()`, `get_presses()`), `display` (`show`, `scroll`, `clear`, `set_pixel`, `get_pixel`, `read_light_level`), `Image` (`HEART`, `HAPPY`, `SAD`, `YES`, `NO`), `temperature()`, `accelerometer` (`get_x`, `get_y`, `get_z`), `pin0`, `pin1`, `pin2` (`read_analog`, `read_digital`, `write_analog`, `write_digital`, `set_analog_period`) en `music.pitch`. Namen en bereiken staan zo in de documentatie (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/, geraadpleegd 26 december 2026).
 
    Anders dan op de echte micro:bit:
    - De tijd is nagebootst: `sleep(100)` wacht niet echt, de klok loopt 100 ms door. Elke run is daardoor gelijk.
