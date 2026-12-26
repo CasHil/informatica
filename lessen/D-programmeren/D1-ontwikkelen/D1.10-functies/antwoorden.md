@@ -1,4 +1,4 @@
-# Antwoorden D1.10: Functies
+# Antwoorden D1.10: Functies: een stuk code een naam geven
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat er in oudere versies anders is, staat in het lesplan onder Materiaal.
 
@@ -59,7 +59,7 @@ Veelgemaakte fouten:
 
 **b.** (T2) `NameError: name 'groet' is not defined`. Python leest van boven naar beneden en kent de naam op regel 1 nog niet. Verbetering: de definitie boven de aanroep zetten.
 
-**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`.
+**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`. "Een foutmelding, want het blok is niet ingesprongen" is genoeg.
 
 **d.** (T2) Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
 
@@ -154,6 +154,30 @@ Einde
 - er zijn minstens drie aanroepen.
 
 **b.** (T1) Eén regel in de functie aanpassen is genoeg: alle refreinen veranderen mee.
+
+**c.** (I) Het kan met acht aanroepregels, door steeds te verdubbelen:
+
+```python
+def een():
+    print("Hoi")
+
+def twee():
+    een()
+    een()
+
+def vier():
+    twee()
+    twee()
+
+def acht():
+    vier()
+    vier()
+
+acht()
+acht()
+```
+
+Minder lukt niet: met zeven aanroepregels kom je hoogstens tot 12 keer. Eén functie met vier keer `een()` erin, die je vier keer aanroept (4 keer 4), kost ook acht regels.
 
 ## Exit-ticket
 

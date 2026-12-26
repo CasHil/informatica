@@ -3,7 +3,7 @@
     "component": "Lied",
     "slug": "waarom-functies",
     "titel": "Waarom functies",
-    "intro": "Een lied met drie coupletten, elk gevolgd door hetzelfde refrein. Klik op **Volgende** en kijk wat er gebeurt als je het refrein wilt veranderen. Aan het eind zie je hetzelfde lied met een functie.",
+    "intro": "Hoe verander je drie refreinen in één keer? Je ziet een lied als programma. Klik op **Start** en let op de gekleurde regels.",
     "begrippen": [
       {
         "term": "Functie",
@@ -43,7 +43,7 @@
     "dia": 9,
     "slug": "een-functie-aanroepen",
     "titel": "Een functie aanroepen",
-    "intro": "`def` maakt een functie bekend, maar voert hem nog niet uit. Klik op **Volgende** en volg de bladwijzer: die laat zien naar welke regel de computer na het blok teruggaat.",
+    "intro": "Waar gaat de computer heen na een aanroep? Klik op **Start**. Volg de bladwijzer door het programma.",
     "begrippen": [
       {
         "term": "Aanroep",

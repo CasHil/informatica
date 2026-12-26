@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Een stuk code een naam geven
+# Functies
 
-Functies
+Drie keer hetzelfde refrein typen. Moet dat echt?
 
 <!--
 VOORAF. Les D1.10. Vorige les: practicum raad het getal (D1.9). Volgende les: parameters en return (D1.11).
@@ -65,7 +65,7 @@ clicks: 2
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst een leerling het antwoord laten zeggen, dan klikken.
 Klik 1: de regel staat op drie plekken. "Wat gebeurt er als ik er één vergeet?" Dan zingt de band twee verschillende refreinen. Zo ontstaan fouten.
-"Kan een for-lus dit oplossen?" Nee: tussen de refreinen staat steeds een ander couplet. De herhaling zit verspreid.
+"Kan een for-lus dit oplossen?" Een gewone lus niet: tussen de refreinen staat steeds een ander couplet. Zegt iemand: met een if per couplet? Klopt, dat werkt. Vraag dan: "Is het lied nu makkelijker te lezen? En als het refrein ook een keer vooraf moet?"
 Klik 2: drie keer precies hetzelfde blok. "Hoe lost een liedboekje dit op?" Laat een leerling het zeggen: het refrein staat er één keer, daarna staat er alleen nog het woord Refrein.
 -->
 
@@ -90,8 +90,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een functie definiëren en aanroepen
-- Voorspellen: volgorde en uitvoer van de regels
+- Zelf een functie schrijven en aanroepen
+- De volgorde en de uitvoer voorspellen
 - Uitleggen waarom een functie beter is
 
 </Stagger>
@@ -189,7 +189,19 @@ const stappenB = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:21). Eén nieuw idee: de naam met haakjes is een aanroep. Python springt naar het blok, voert het uit en komt terug op de plek waar hij was.
-Ik speel de computer. Eén klik per denkstap, de zinnen staan in het lesplan. Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?"
+Ik speel de computer, één klik per denkstap:
+Klik 1: "def: ik onthoud de naam refrein en het blok. Ik voer niets uit."
+Klik 2: "De eerste regel tegen de kantlijn: Couplet 1."
+Klik 3: "Een naam met haakjes: een aanroep. Ken ik refrein? Ja. Ik leg een bladwijzer bij regel 6 en spring naar de functie."
+Klik 4: "Ik ben in de functie: La la la. Bij regel 6 ligt de bladwijzer nog."
+Klik 5: "De tweede regel van het blok. Daarna is het blok op."
+Klik 6: "Terug naar de bladwijzer. Regel 6 is af, de bladwijzer mag weg."
+Klik 7: "Verder met de regel na de aanroep: Couplet 2."
+Klik 8: "Een aanroep. Bladwijzer bij regel 8, en springen."
+Klik 9: "Dezelfde regels als net, voor de tweede keer."
+Klik 10: "Het blok is weer klaar."
+Klik 11: "Terug naar de bladwijzer, die nu bij regel 8 ligt. Het programma is klaar."
+Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?"
 De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
 Vanaf klik 8 noemt de klas de regelnummers voordat ik klik. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok klaar, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
@@ -244,7 +256,7 @@ def groet():
 CONTROLE 5 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog.
 Goed is C: NameError: name 'groet' is not defined. Python leest van boven naar beneden. Op regel 1 heeft hij de def nog niet gezien, dus hij kent de naam nog niet.
 Geen nieuw idee, wel een gevolg van stap 1: eerst onthouden, dan pas gebruiken. Net als bij een variabele.
-Wie A kiest, denkt dat Python eerst het hele programma doorleest. Afspraak voor nu: de def-blokken staan bovenaan, het hoofdprogramma eronder.
+Wie A kiest, denkt dat Python eerst het hele programma doorleest. Wie B kiest, verwacht geen foutmelding. Afspraak voor nu: de def-blokken staan bovenaan, het hoofdprogramma eronder.
 -->
 
 ---
@@ -270,7 +282,7 @@ clicks: 1
 
 # Samen: speel de computer op het werkblad
 
-Opdracht 2. Schrijf de regelnummers op in de volgorde waarin ze draaien.
+Opdracht 2. Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
 
@@ -280,7 +292,7 @@ Opdracht 2c: schrijf de uitvoer op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:34). Op papier.
-2a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2.
+2a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2. Na regel 2 zeg ik: "Terug naar regel 5. Die staat al in het rijtje, dus ik schrijf hem niet nog een keer op."
 2b in tweetallen (wij doen): 1, 5, 8, 2, 3, 9, 10, 6.
 2c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 2c. Goed: tak tik tik tak.
 Wie "tik tak tik tik tak" schrijft, voert de def-blokken uit bij het lezen. Wie "tak tik tak" schrijft, vergeet dat de lus de aanroep twee keer doet.
@@ -291,21 +303,22 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3 en 4. Vwo: 3, 4 en 6
+- Havo: 3 en 4a-c. Vwo: 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
+
+Thuis havo: 5 en 7. Thuis vwo: 3, 7 en de rest van 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 6 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 6 fout had, werkt eerst met mij aan opdracht 2b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 4 is op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Eerst de volgorde: van 0:34 tot 0:36 werkt iedereen alleen en kijk ik rond. Van 0:36 tot 0:41 zit ik aan één tafel met wie controle 6 fout had (opdracht 2b) en wie in D1.9 fase 2 niet haalde (de spoortabel van thuis). Van 0:41 tot 0:46 teken ik af wie nog op het bord staat, met één vraag per leerling. Wie niet aan de beurt komt, levert wel in; die vraag stel ik in D1.11.
+Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 4 is op de computer.
 Dit gaat vaak mis: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.
-In deze tijd teken ik ook de programma's uit D1.9 af die nog open staan.
-Huiswerk: havo maakt opdracht 5 en 7, vwo maakt opdracht 6d, 6e en 7, samen ongeveer 20 minuten.
+Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 3, 7 en de rest van 6 (ongeveer 25 minuten).
 -->
 
 ---
