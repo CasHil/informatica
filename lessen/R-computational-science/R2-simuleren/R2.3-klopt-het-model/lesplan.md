@@ -39,8 +39,8 @@ De doelen komen pas op slide 5: de klas merkt eerst zelf dat je met je ogen niet
 | 0:20 | Controle van begrip | 10 | Wisbordvraag: rekenen (controle 3) | Schrijft een letter op |
 | 0:22 | Uitleg: afstellen | 11 en 12 | Probeert factoren, controle 4, toont de zoeklus | Voorspelt, schrijft op |
 | 0:26 | Uitleg: toetsen | 13 en 14 | Stelt af op eerste metingen, toetst op rest, controle 5 | Zegt welk getal hij vertrouwt, schrijft op |
-| 0:29 | Uitleg: een ander glas | 15 | Dezelfde factor bij een glas | Voorspelt of het past |
-| 0:31 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet: opdracht 1 | Werkblad opdracht 1, controle 6 |
+| 0:29 | Uitleg: een glas | 15 | Dezelfde factor bij een glas | Voorspelt of het past |
+| 0:31 | Begeleide inoefening | 16 | Deelt werkblad uit; samen opdracht 1 | Werkblad opdracht 1, controle 6 |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -96,15 +96,7 @@ Zeg dan: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat de
 
 **Slide 9, 5 minuten.** De gemiddelde afwijking van factor 0,03 in code, met het model afgerond op hele graden. Zeg bij elke ronde dezelfde zin: "Eerst het verschil van dit punt, dan `abs`, dan erbij."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 en 2 | "Wat het model zegt en wat we maten, op dezelfde minuten. Plek 0 hoort bij plek 0." |
-| 3 | "Ik begin met totaal 0, net als bij het optellen van een lijst." |
-| 4 en 5 | "Punt 0: 72 min 72 is 0. `abs` van 0 is 0, het totaal blijft 0." |
-| 6 en 7 | "Punt 1: 58 min 60 is min 2. `abs` maakt er 2 van. Totaal 2." |
-| 8 en 9 | "Punt 2: 48 min 51 is min 3. `abs`: 3. Totaal 5." |
-| 10 en 11 | "Punt 3: 41 min 43,5 is min 2,5. `abs`: 2,5. Totaal 7,5." |
-| 12 | "Delen door 4: 1,875. Gemiddeld zit dit model 1,9 graden ernaast." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 6 zegt de klas het verschil voordat je klikt. Haakt iemand af, zet dan de twee lijsten naast elkaar op het bord.
 
@@ -142,7 +134,7 @@ Vraag tot slot: "Welk model past beter?" Factor 0,025.
 
 **Slide 17, 9 minuten.** Begin pas als controle 5 en 6 goed gingen; maak anders eerst opdracht 1 samen af.
 
-Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen.
+Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -191,8 +183,8 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 16: het kader verklapt hoe je de getallen samenvat.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Voor opdracht 5 en 7 (thuis): een computer met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
 - De metingen zijn niet echt gemeten, maar voor deze les met een programma gemaakt: een afkoelende kop thee met een kleine extra afwijking, afgerond op een halve graad. Het glas koelt in dat programma sneller af. Wil je echte metingen, laat leerlingen dan thuis opdracht 7b doen.
 - Het model is de afkoelwet van Newton in stapjes van één minuut. De grafieken op slide 3, 4, 11, 13 en 15 rekenen met hetzelfde model.

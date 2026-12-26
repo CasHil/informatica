@@ -82,6 +82,8 @@ Uitvoer: `0.027 0.57`.
 - **a.** (T2) 0,039, met een gemiddelde afwijking van 0,28 graden (0,040 geeft 0,37).
 - **b.** (T2) Eigen antwoord. Een factor tussen 0,02 en 0,04 is realistisch voor thee in een mok. Een afwijking van meer dan 3 graden na afstellen wijst meestal op een invoerfout: een meting in de verkeerde volgorde, of een kamer die niet 20 graden is.
 
+- **c.** (I) Nee. Elke meting apart vraagt een iets andere factor. Minuut 5 (80,0 graden) past bij een factor van 0,0304, minuut 60 (33,5 graden) bij 0,0271. Eén factor kan niet allebei zijn. De metingen schommelen ook en zijn afgerond op een halve graad. Een goed antwoord noemt twee metingen die een andere factor vragen.
+
 ## De controlemomenten
 
 - **Slide 2 (ophaalvraag):** B (87,9). **Slide 6 (moment 1):** −3. **Slide 8 (moment 2):** C. **Slide 10 (moment 3):** A, want (2 + 1 + 1 + 4 + 2) : 5 = 2. **Slide 11 (moment 4):** nee. **Slide 14 (moment 5):** D. **Moment 6 (slide 16):** 2,2.
