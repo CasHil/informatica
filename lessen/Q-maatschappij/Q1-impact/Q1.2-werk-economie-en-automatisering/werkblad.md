@@ -87,7 +87,7 @@ Hieronder staan zes beroepen als voorbeeld. Per beroep staat welk deel van de ur
 | 50% | | |
 | 70% | | |
 
-**b.** Reken het gemiddelde uit: tel de zes percentages op en deel door 6. Ongeveer ......%
+**b.** Reken het gemiddelde uit. Tel de zes getallen uit de kolom "Deel van de uren" op en deel door 6. Ongeveer ......%
 
 **c.** Een krant schrijft: "Een derde van de beroepen verdwijnt." Welke drempel gebruikt de krant waarschijnlijk? Wat zou je de krant vragen?
 

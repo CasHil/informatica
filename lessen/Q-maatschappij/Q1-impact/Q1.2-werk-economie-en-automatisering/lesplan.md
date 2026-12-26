@@ -91,30 +91,32 @@ Slotzin: "Dezelfde gegevens, vier antwoorden. Geen van de vier is fout: ze beant
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Kok, 40 uur, 12 uur snijden. Een machine neemt 10 uur over. Welk deel? | C (25%) | 1 | Slide 9 opnieuw met andere getallen: 6 van 30 uur is 20% |
+| 1 | 10 | Kok, 30 uur, 10 uur snijden. Een machine neemt 6 uur over. Welk deel? | C (20%) | 1 | Slide 9 opnieuw met andere getallen: 12 van 40 uur is 30% |
 | 1b | 10 | Een collega helpt Noor met schappen vullen. Is dat automatisering? (ja of nee) | Nee | 1 | Vraag: "Doet een machine of programma het werk?" |
 | 1c | 10 | De kassa neemt 10 van de 12 scanuren over. Is het deel van de uren dan 10 van 12? (ja of nee) | Nee | 1 | Zeg: onderaan staan alle 36 uren van de baan, niet de 12 van één taak |
 | 2 | 12 | Noor zet 10 uur lang online bestellingen klaar. Welke uitkomst? | A (andere taken) | 2 | Slide 11 opnieuw, bij elke rij een zin over Noor |
 | 3 | 15 | "De helft van de banen verdwijnt." Wat vraag je eerst? | D (wat telt als verdwijnen?) | 3 | Slide 14, klik 1 tot en met 3: "Wat telde hier als in gevaar?" |
 | 3b | 15 | De drempel is 50%. Een beroep waarvan 40% van de uren kan, is in gevaar. Klopt dat? (ja of nee) | Nee | 3 | Vraag: "Is 40% minstens 50%?" De drempel is een ondergrens |
-| 4 | 16 | Welk deel van de uren neemt de uitleenpaal over? | 22% | 1 | Opdracht 2 nog eens klassikaal; maak het zelfstandig werken korter |
+| 4 | 16 | Welk deel van de uren neemt de uitleenpaal over? | 22% | 1 | Een tuinman werkt 40 uur, een robot neemt 10 uur maaien over (25%); maak het zelfstandig werken korter |
 
 Wat een fout antwoord betekent:
 
 - Moment 1b, ja: de leerling ziet elke hulp als automatisering. Moment 1c, ja: hij deelt door de uren van één taak in plaats van de hele baan.
-- Moment 1, A (10%): schrijft het aantal uren als procent. B (30%): rekent 12 van 40, de hele taak in plaats van wat de machine overneemt. D (83%): rekent 10 van 12. Vraag: "Welk getal staat bovenaan, welk onderaan?"
+- Moment 1, A (6%): schrijft het aantal uren als procent. B (33%): rekent 10 van 30, de hele taak in plaats van wat de machine overneemt. D (80%): rekent het deel dat overblijft. Vraag: "Welk getal staat bovenaan, welk onderaan?"
 - Moment 2, B: ziet alleen wat de kassa overneemt. C: verwart meer werk met groei van de winkel. D: denkt dat een baan niet kan veranderen zonder te verdwijnen.
 - Moment 3b, ja: de leerling ziet de drempel als een bovengrens.
 - Moment 3, A of B: een vraag naar de bron of de tijd; nuttig, maar de eerste vraag gaat over hoe er geteld is. C: vraagt wie het leest, niet wat het betekent.
 - Moment 4, 28%: gebruikt het getal van Noor. 10: uren in plaats van procenten. 78%: neemt de rest in plaats van het overgenomen deel.
 
-**Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor met de drie stappen uit het kader: 10 min 2 is 8 uur. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4).
+**Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor: 10 min 2 is 8 uur. Reken het percentage niet voor, dat is 2c. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4).
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2c klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
+**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de tuinman van moment 4. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
