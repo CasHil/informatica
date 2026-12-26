@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt zelf een geheimschrift met twee sleutels, alleen door te rekenen.
+
 > **Regels voor dit werkblad**
 >
 > A is 1, B is 2, tot en met Z is 26. Het slot is `pow(m, e, n)`. De sleutel is `pow(c, d, n)`. Hierin is m het getal van je letter en c het versleutelde getal. Je mag een rekenmachine gebruiken.
@@ -16,10 +18,10 @@ n = ........  phi = ........
 
 **b.** Neem e = 3. Vul de tabel in tot de rest 1 is. Bij d = 1 is 3 × d gelijk aan 3, met rest 3.
 
-| d | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 × d | | | | | | | |
-| rest na delen door 20 | | | | | | | |
+| d | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3 × d | | | | | | | | | |
+| rest na delen door 20 | | | | | | | | | |
 
 d = ........
 
@@ -27,9 +29,9 @@ d = ........
 
 n = ........  phi = ........  d = ........
 
-**d.** Neem n = 33, e = 3 en d = 7. Versleutel m = 5 (de E).
+**d.** Neem n = 33, e = 3 en d = 7. Versleutel m = 5 (de E). c = ........
 
-**e.** Ontsleutel het getal dat je bij d kreeg met een rekenmachine of met `pow` in Python. Welk getal krijg je?
+**e.** Ontsleutel het getal dat je bij d kreeg met een rekenmachine of met `pow` in Python. Welk getal krijg je? ........
 
 ## Opdracht 2: Voer het programma uit
 
@@ -81,11 +83,11 @@ for m in range(n):
 print(fouten)
 ```
 
-Welk getal laat de test zien?
+Welk getal laat de test zien? ........
 
-**e.** Verander d in 26 en voer de test opnieuw uit. Welk getal laat hij nu zien?
+**e.** Verander d in 26 en voer de test opnieuw uit. Welk getal laat hij nu zien? ........
 
-**f.** Welke d werkt zeker? Denk aan `e * d % phi`.
+**f.** Welke d werkt zeker? Schrijf de regel op waaraan d moet voldoen: ........................
 
 **g.** Voer `print(versleutel("HALLO"))` uit. Wat valt je op bij de twee L's?
 
@@ -114,7 +116,7 @@ Ontbinden is een getal schrijven als product van priemgetallen. Daan heeft het o
 ```python
 def ontbind(n):
     for p in range(2, n):
-        if ........:  # p is een deler van n als n % p gelijk is aan 0
+        if ........:
             return p, n // p
 ```
 
@@ -160,6 +162,8 @@ Draai het om: Sam versleutelt een getal met zijn private sleutel d. Iedereen met
 
 **b.** Waarom kan alleen Sam s maken, terwijl iedereen het kan controleren?
 
+**c.** Kan Eve zonder d toch een paar m en s maken dat bij de controle klopt? Bedenk hoe, en probeer het. Leg uit waarom Sam daarom niet het bericht zelf ondertekent, maar de hash.
+
 ## Exit-ticket
 
 1. Waarom mag iedereen n en e kennen?
@@ -167,3 +171,23 @@ Draai het om: Sam versleutelt een getal met zijn private sleutel d. Iedereen met
 2. n = 33, e = 3. Versleutel m = 4.
 
 3. p = 5, q = 13, e = 5. Is d = 29 goed? Laat zien hoe je het weet.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Schrijf bij elke stap de regel uit de inleiding over, met jouw getallen erin.
+- **Opdracht 1, hint 2.** Bij b en c: welke rest wil je overhouden?
+- **Opdracht 1, hint 3.** Bij d: reken eerst `5 ** 3` uit en haal er daarna steeds 33 af.
+- **Opdracht 2, hint 1.** Bij a en b: wat is het nummer van de H in het alfabet, en van de I?
+- **Opdracht 2, hint 2.** Bij c: zet `print(ontsleutel([31, 20, 15, 11]))` onder je programma.
+- **Opdracht 2, hint 3.** Bij h: kijk terug naar het briefje dat je kon kraken door letters te tellen.
+- **Opdracht 3, hint 1.** Bij c: de lus telt d omhoog zolang de rest nog niet goed is.
+- **Opdracht 3, hint 2.** Bij d: reken `5 * d % 60` uit voor een paar waarden van d. Wat valt op?
+- **Opdracht 4, hint 1.** Bij a: wanneer is p een deler van n? Denk aan `%`.
+- **Opdracht 4, hint 2.** Bij c: gebruik de lus van opdracht 3, met jouw phi.
+- **Opdracht 4, hint 3.** Bij f: tel hoeveel keer je er twee cijfers bij doet van 8 naar 20 cijfers.
+- **Opdracht 5, hint 1.** Bij c: welke dingen weet de aanvaller, en wat kan hij daarmee zelf uitrekenen?
+- **Opdracht 5, hint 2.** Bij d: hoe groot wordt de tabel als je niet per letter versleutelt?
+- **Opdracht 6, hint 1.** Bij b: welk getal heb je nodig om s te maken, en wie heeft dat?
+- **Opdracht 6, hint 2.** Bij c: begin eens niet met m, maar kies eerst s.

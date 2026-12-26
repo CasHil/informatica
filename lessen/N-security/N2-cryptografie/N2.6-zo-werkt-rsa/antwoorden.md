@@ -8,10 +8,10 @@ Alle getallen zijn met Python nagerekend (Python 3.13; elke versie vanaf 3.8 gee
 
 **b.** (T1)
 
-| d | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 × d | 3 | 6 | 9 | 12 | 15 | 18 | 21 |
-| rest bij 20 | 3 | 6 | 9 | 12 | 15 | 18 | 1 |
+| d | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3 × d | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 |
+| rest bij 20 | 3 | 6 | 9 | 12 | 15 | 18 | 1 | 4 | 7 |
 
 d = **7**.
 
@@ -93,6 +93,8 @@ Uitvoer: **43** (7 × 43 = 301, 5 × 60 = 300, rest 1).
 **a.** (T1) `pow(8, 27, 55)` is **2**. `pow(2, 3, 55)` is **8**. Je krijgt de oorspronkelijke 8 terug.
 
 **b.** (I) Alleen wie d kent, kan s berekenen waarvoor `pow(s, e, n)` weer m geeft. Iedereen heeft e en n, dus iedereen kan controleren. Dat is een handtekening: iedereen ziet dat het van Sam komt. Dit klopt alleen als d echt geheim is. Bij N2.3 wordt de hash van het bericht zo ondertekend, niet het bericht zelf.
+
+**c.** (I) Ja. Kies eerst s en reken dan `m = pow(s, 3, 55)`. Met s = 7 is m = 13: de controle klopt, zonder d. Eve kan niet kiezen welk bericht er uitkomt. Daarom ondertekent Sam de hash: Eve zou dan een bericht moeten vinden waarvan de hash precies m is, en dat lukt niet.
 
 ## Exit-ticket
 

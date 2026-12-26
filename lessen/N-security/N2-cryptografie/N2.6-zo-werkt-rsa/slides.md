@@ -7,13 +7,14 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen. All
 layout: cover
 ---
 
-# Zo werkt RSA
+# Hoe RSA-versleuteling werkt
 
-Een slot dat iedereen mag kopiëren
+Iedereen mag jouw slot hebben. Waarom kraakt niemand het?
 
 <!--
 Les N2.6, alleen vwo. Vorige les in het thema: N2.5 (eindopdracht). Havo slaat deze les over.
-Ik leg klaar: wisbordjes en stiften, werkblad N2.6 (één per leerling; het beginprogramma moet digitaal te kopiëren zijn), exit-tickets, een computer met Python 3.11 of nieuwer voor de leerlingen en voor mij.
+Ik leg klaar: per leerling een wisbordje, een stift, het werkblad N2.6, een briefje voor het exit-ticket en een computer met Python 3.11 of nieuwer. Zelf heb ik ook een computer.
+Het werkblad deel ik pas uit op slide 13. Eerder verklapt het de ontdekking. Het beginprogramma moet digitaal te kopiëren zijn.
 Tijden in de notities zijn de tijden uit het lesplan; ze tellen op tot 50 minuten.
 -->
 
@@ -58,8 +59,10 @@ Heeft minder dan 80% het goed, dan teken ik een klok van 12 en loop ik 37 uur do
 
 # Twee opdrachten, twee minuten
 
-- Kant A: reken uit 53 × 47.
-- Kant B: 2491 is het product van twee priemgetallen. Welke?
+- Kant A: reken 53 × 47 uit.
+- Kant B: 2491 is twee priemgetallen keer elkaar. Welke?
+- Een priemgetal deel je alleen door 1 en zichzelf.
+- Klaar? Steek je hand op.
 
 <Timer :minuten="2" />
 
@@ -75,7 +78,7 @@ Ik vraag: "Wat viel op?" Ik verwacht: vooruit is snel, terug is traag.
 clicks: 4
 ---
 
-# Vooruit is snel, terug is traag
+# Hoeveel pogingen kost ontbinden?
 
 <EenRichting />
 
@@ -93,11 +96,11 @@ CONTROLE 2b (mondeling, wisbordje ja of nee): "Is 47 × 53 = 2491 uitrekenen ook
 
 ---
 
-# Na deze les kun je …
+# Na deze les kun je dit
 
-- Uitleggen: waarom een open slot veilig is
+- Uitleggen waarom een open slot veilig is
 - Versleutelen en ontsleutelen met de functie pow
-- Uitrekenen: de private sleutel d
+- De private sleutel d uitrekenen
 
 Zo zie je dat het slot van HTTPS rekenwerk is, geen magie.
 
@@ -113,7 +116,7 @@ clicks: 3
 
 # Versleutelen is rekenen met de rest
 
-Je letter is m (A is 1). Het versleutelde getal is c = m ** e % n, met n = 55 (een klok met 55 plekken) en e = 3.
+Je letter is m (A is 1). Het versleutelde getal is c = m ** e % n, met n = 55 (een klok met 55 plekken) en e = 3. Schrijf elke uitkomst eerst zelf op.
 
 <Voorspel :breed="260" :rijen="[
   { code: '8 ** 3 % 55', uit: '17', bij: 'de letter H wordt 17' },
@@ -170,12 +173,20 @@ const stappenO = [
 ]
 </script>
 
-# Met d komt de letter terug
+# Hoe krijgt Sam de letter terug?
 
 <CodeSpoor :code="codeO" :stappen="stappenO" />
 
 <!--
-UITLEG stap 2 en VOORDOEN, hardop denken (0:19 tot 0:24). Eén nieuw idee: dezelfde soort som, met een ander getal d, draait het slot terug. Eén klik per stap, de zinnen staan in het lesplan.
+UITLEG stap 2 en VOORDOEN, hardop denken (0:19 tot 0:24). Eén nieuw idee: dezelfde soort som, met een ander getal d, draait het slot terug. Eén klik per stap.
+Per klik zeg ik:
+Klik 1: "Eerst n. 55. Dat is de klok. Iedereen mag n weten."
+Klik 2: "Dan e. 3. Samen met n is dat het open slot. Ook openbaar."
+Klik 3: "En d. 27. Dit is de sleutel. Alleen Sam kent die. Waar hij vandaan komt, zien we zo."
+Klik 4: "Noor wil de H sturen. H is de achtste letter, dus m is 8."
+Klik 5: "Noor doet het slot dicht: 8 tot de derde is 512, rest bij 55 is 17. In Python: pow(8, 3, 55). De 17 gaat over het internet."
+Klik 6: "Sam doet het open: 17 tot de 27, rest bij 55. Wat komt eruit? Ik vraag het eerst aan jullie." Daarna klik ik: 8.
+Klik 7: "De 17 was onderweg te zien, de 8 niet. Wie alleen het slot heeft, kan van 17 niet terug naar 8."
 Ik loop de code regel voor regel na en zeg de waarden hardop. De klas let bij klik 6 op de waarde van terug ten opzichte van m; een leerling verklaart waarom ze gelijk zijn. Haken leerlingen af, dan ga ik terug naar de klok van slide 3 en reken één voorbeeld met de hand.
 Voordat ik klik 6 doe, vraag ik: "Wat denken jullie dat er uitkomt?" Het antwoord is 8. Dan vraag ik waarom het niet gewoon een ander getal kan zijn. Dat is het wonder van RSA: d is zo gekozen. Hoe, zien we over een minuut.
 Na klik 6: "Waarom 17 tot de 27 niet gewoon met ** doen?" 17 tot de 27 heeft 34 cijfers. Bij echte getallen zijn dat er duizenden. pow neemt de rest onderweg, dus de getallen blijven klein.
@@ -187,7 +198,7 @@ Nieuw geval om af te sluiten: "Noor stuurde de G en kreeg 13. Sam ontsleutelt de
 clicks: 1
 ---
 
-# Welke twee getallen hangen aan het slot?
+# Welke twee getallen vormen het open slot?
 
 Alles wat iedereen mag kennen.
 
@@ -232,7 +243,15 @@ const stappenD = [
 <CodeSpoor :code="codeD" :stappen="stappenD" />
 
 <!--
-UITLEG stap 3 en VOORDOEN, hardop denken (0:26 tot 0:31). Eén nieuw idee: d hangt aan phi, en phi hangt aan p en q. Eén klik per stap, de zinnen staan in het lesplan.
+UITLEG stap 3 en VOORDOEN, hardop denken (0:26 tot 0:31). Eén nieuw idee: d hangt aan phi, en phi hangt aan p en q. Eén klik per stap. Per klik zeg ik:
+Klik 1: "Sam kiest een priemgetal. 5."
+Klik 2: "En een tweede. 11. Die twee houdt hij voor zich."
+Klik 3: "De klok is het product: 5 maal 11 is 55."
+Klik 4: "Nu phi. 4 maal 10 is 40. Hier heb je p en q voor nodig."
+Klik 5: "Dan e. 3. Ik kies hem zelf, maar hij mag geen deler gemeen hebben met 40."
+Klik 6: "Nu zoek ik d. Ik begin bij 1."
+Klik 7: "De lus probeert 1, 2, 3, tot e maal d, rest bij 40, gelijk is aan 1. Bij 27: 3 maal 27 is 81, en 81 min 2 maal 40 is 1. Stop."
+Klik 8: "Dat is de d van de vorige slide. Wie phi niet kent, kan hem niet zo vinden."
 Ik zeg bij klik 4: "Phi is (p min 1) maal (q min 1). Zonder p en q kun je phi niet uitrekenen. En zonder phi vind je d niet." Dat is waar het slot op rust.
 Ik zeg bij klik 7: de lus zoekt het getal waarbij e maal d, rest bij phi, gelijk is aan 1. Waarom dat d werkt, is wiskunde (de stelling van Euler). Wij controleren het alleen met Python.
 Python heeft ook pow(e, -1, phi) dat meteen d geeft. Dat is een uitbreiding voor de verdiepingsroute.
@@ -248,7 +267,7 @@ clicks: 1
 
 Hij ziet n, e en het versleutelde getal.
 
-<Keuze :opties="['p en q', 'n', 'e', 'c']" :goed="0" />
+<Keuze :opties="['p en q', 'n', 'e', 'het versleutelde getal c']" :goed="0" />
 
 <!--
 CONTROLE 5 (0:31 tot 0:33). De klas schrijft, de bordjes gaan op mijn teken omhoog, dan klik ik.
@@ -280,16 +299,16 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1b nog eens klassikaal. Daarn
 
 ---
 
-# Aan het werk: kies je route
+# Nu jij, kies je route
 
-- Basis: opdracht 1c, 2a, 2b
-- Verdieping: opdracht 2a, 4a tot en met 4c
-- De eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Basis doet 1c, 2a, 2b.
+- Verdieping doet 2a, 4a-4c.
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 3, 5 of 6. Ik kijk mee.
+Thuis basis: 1d, 1e, 2c-2h, 3, 4a-4d. Verdieping: 1d, 1e, 2b, 2d-2h, 4d-4f, 5. Klaar? Opdracht 6.
 
 </div>
 
@@ -297,7 +316,7 @@ Klaar? Opdracht 3, 5 of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Ging het niet goed, dan doe ik eerst opdracht 1b klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 1c alleen, opdracht 2 en 4 in een tweetal met bestuurder en navigator die ik heb samengesteld; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 5 of 6).
+Ik zeg de zes punten: wat (de route), hoe (opdracht 1c alleen, opdracht 2 en 4 in een tweetal met bestuurder en navigator die ik heb samengesteld; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik vraag onderweg "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Basis in de les: 1c (2 minuten), 2a en 2b (5 minuten met opstarten). Verdieping: 2a (3 minuten, het programma draaien) en 4a tot en met 4c (ontbinden en d uitrekenen, 5 minuten). De rest is huiswerk.
 Ik loop eerst langs wie bij controle 5 of 6 twijfelde. Waar nodig sluit ik af met: "Wat is p, wat is q, wat is phi?"
