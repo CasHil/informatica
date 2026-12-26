@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonder
 layout: cover
 ---
 
-# Waarnemen en meten
+# Een gebruikerstest afnemen
 
-Van wat je ziet naar een getal
+Hoe lang deed Yara er eigenlijk over?
 
 <!--
 Les O2.2. Vorige les: O2.1 Een gebruikerstest opzetten. Volgende les: O2.3 Van testresultaten naar verbeterpunten.
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opstellen: drie meetregels voor een taak
-- Kiezen: welke meting bij je vraag past
-- Uitrekenen: een SUS-score uit tien antwoorden
+- Drie meetregels opstellen voor een taak
+- Kiezen welke meting bij je vraag past
+- Een SUS-score uitrekenen uit tien antwoorden
 
 </Stagger>
 
@@ -109,11 +109,11 @@ clicks: 4
   ['Fout', 'Een tik op een knop die niet naar het doel leidt. Terug telt niet.', '2 keer'],
 ]" />
 
-<div v-click="4" class="les-bijschrift" style="font-size: 26px; color: var(--c-forest); font-weight: 700">
+<p v-click="4">
 
-Dan is Yara's tijd 115 seconden. Gelukt, met 2 fouten.
+**Dan is Yara's tijd 115 seconden. Gelukt, met 2 fouten.**
 
-</div>
+</p>
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de meetregel. Bij elke klik hoort één rij; vóór elke klik vraag ik: "Wat zou jij afspreken?"
@@ -186,11 +186,11 @@ clicks: 4
 <SusRekenaar />
 
 <!--
-UITLEG stap 3 (0:19 tot 0:23). Eén nieuw idee: tien stellingen, antwoord 1 (helemaal oneens) tot 5 (helemaal eens), en een vaste rekenregel. Het is de System Usability Scale, John Brooke, 1996 (nakijken). De stellingen op de slide zijn een eigen verkorte vertaling.
+UITLEG stap 3 (0:19 tot 0:23). Eén nieuw idee: tien stellingen, antwoord 1 (helemaal oneens) tot 5 (helemaal eens), en een vaste rekenregel. Het is de System Usability Scale, bedacht door John Brooke (gepubliceerd in 1996). De stellingen op de slide zijn een eigen verkorte vertaling.
 Eerst voorspellen: "Wat denk je dat deze tester van de app vindt?" Dan klik ik. De klas let op de cursieve stellingen: die draaien om. Na klik 2 verklaart een leerling waarom.
 Klik 1: oneven stellingen (positief): punten = antwoord min 1. Klik 2: even stellingen (negatief, cursief): punten = 5 min antwoord. Waarom omdraaien? Een tester die overal 5 invult, krijgt dan geen hoge score. Zo werkt het niet als een tester steeds maar ja zegt.
 Klik 3: tel de punten bij elkaar: 29. Klik 4: maal 2,5, zodat het bereik 0 tot 100 is: 72,5.
-Ter vergelijking: een score rond 68 geldt in de literatuur als gemiddeld. Bron: Jeff Sauro, Measuring Usability with the System Usability Scale (SUS), measuringu.com/sus, geraadpleegd 2026-12-08. Eén tester zegt weinig, dus ik rapporteer het gemiddelde van de testers.
+Ter vergelijking: een score rond 68 geldt in de literatuur als gemiddeld. Bron: Jeff Sauro (2013), measuringu.com/?p=170, geraadpleegd 2026-12-26. Eén tester zegt weinig, dus ik rapporteer het gemiddelde van de testers.
 Nog niet in deze stap: waarom 2,5; de spreiding.
 -->
 
@@ -259,21 +259,21 @@ Vraag door: "Maar Terug zegt toch iets? Waar zet je dat?" (in een opmerking op h
 clicks: 2
 ---
 
-# Jij doet: schrijf de drie regels
+# Jij doet: schrijf drie meetregels
 
 Taak: een nieuwe pas aanvragen.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Schrijf op je wisbordje: wanneer start de klok, wanneer stop je, wat telt als fout.
 
-</div>
+</v-click>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Start: kaart neergelegd. Stop: scherm toont dat de pas is aangevraagd. Fout: een tik op een knop die niet naar het doel leidt.
 
-</div>
+</v-click>
 
 <!--
 CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik 2: het voorbeeld.
@@ -285,19 +285,20 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twe
 
 # Vul nu zelf de telbladen in
 
-- Opdracht 2 en 3; vwo ook 4
-- De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 5: Python
+- Havo: opdracht 2 en 3. Thuis 4.
+- Vwo: opdracht 2, 3, 4. Thuis 5.
+- Eerst twee minuten alleen. Dan buur, docent.
+- Vast? Lees een hint. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee regels klassikaal.
-Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk de telbladen mee na; opdracht 4 en 5 zijn huiswerk) en klaar (opdracht 5 of een derde tester).
+Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk de telbladen mee na; havo maakt opdracht 4 thuis, vwo opdracht 5) en klaar (opdracht 6).
+Achteraan op het werkblad staan hints per opdracht. Wie vastzit, leest er één tegelijk.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat je start en stop uit de regel haalt?".
 Havo: opdracht 2 (5 min), 3 (6 min). Vwo: 2 (4 min), 3 (4 min), 4 (3 min). Opstarten en lezen: 1 minuut.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (Python, computer nodig) is huiswerk; opdracht 4 is voor havo huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (Python) is huiswerk voor vwo; zonder computer schrijf je de functie op papier.
 -->
 
 ---

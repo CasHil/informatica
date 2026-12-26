@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "afspreken-wat-je-meet",
     "titel": "Afspreken wat je meet",
-    "intro": "Yara test een bibliotheek-app: het boek volgende week ophalen, gelukt binnen 2 minuten. Bij elke stap komt er een gebeurtenis bij en loopt de klok mee. Bedenk wanneer jij de klok start en stopt en hoeveel fouten je telt, en ga met **Volgende** door de stappen.",
+    "intro": "Wanneer start je de klok, en wat noem je een fout? Yara zoekt in een bibliotheek-app een boek en moet binnen 2 minuten klaar zijn. Klik op **Start**, daarna op **Volgende**, en tel mee.",
     "begrippen": [
       {
         "term": "Waarnemer",
@@ -66,7 +66,7 @@
     "dia": 12,
     "slug": "een-telblad-invullen",
     "titel": "Een telblad invullen",
-    "intro": "Daan vraagt een nieuwe pas aan, gelukt binnen 90 seconden. Rechts staat het telblad, met de regels: start bij het neerleggen van de kaart, stop als het scherm toont dat het gelukt is, en een fout is een foute keuze. Ga met **Volgende** door de stappen.",
+    "intro": "Haalt Daan zijn taak binnen 90 seconden? De klok start bij het neerleggen van de kaart en stopt als het scherm toont dat het gelukt is. Klik op **Start**, daarna op **Volgende**: rechts vult het telblad zich.",
     "begrippen": [
       {
         "term": "Waarnemer",

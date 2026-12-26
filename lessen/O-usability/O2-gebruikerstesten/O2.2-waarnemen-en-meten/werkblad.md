@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je kijkt hoe iemand een app gebruikt en maakt daar getallen van.
+
 ## Opdracht 1: schrijf drie meetregels
 
 Taak: een nieuwe pas aanvragen in de app Leesplein. Schrijf voor elke regel een afspraak op die een tweede waarnemer precies zo kan toepassen.
@@ -45,7 +47,7 @@ Mees vraagt een nieuwe pas aan. De taak staat op een kaartje, de taakkaart. De t
 | Gelukt binnen 90 seconden? | |
 | Fouten | |
 
-**b.** Om 1:10 zegt Mees: "Ik weet niet of ik moet betalen." Telt dat als fout? Leg uit waarom.
+**b.** Om 1:10 zegt Mees: "Ik weet niet of ik moet betalen." Schrijf op of dat als fout telt, en waarom.
 
 ...............................................................................................
 
@@ -79,7 +81,7 @@ Noor en Daan beantwoordden de SUS-vragenlijst (System Usability Scale): tien ste
 
 **c.** Wat is het gemiddelde van de twee scores? ........
 
-**d.** Daans score is veel lager dan die van Noor. Is het gemiddelde dan genoeg voor je verslag? Leg uit.
+**d.** Daans score is veel lager dan die van Noor. Schrijf op of het gemiddelde dan genoeg is voor je verslag, en waarom.
 
 ...............................................................................................
 
@@ -95,11 +97,11 @@ Vijf testers deden een taak. Hun tijden in seconden: 62, 70, 75, 80 en 240. De t
 
 ...............................................................................................
 
-**d.** Welke getallen zet je in je verslag? Leg uit waarom het gemiddelde alleen niet genoeg is.
+**d.** Schrijf op welke getallen je in je verslag zet, en waarom het gemiddelde alleen niet genoeg is.
 
 ...............................................................................................
 
-**e.** Wat zoek je op bij de tester met 240 seconden?
+**e.** Schrijf op wat je nakijkt op het telblad van de tester met 240 seconden.
 
 ...............................................................................................
 
@@ -111,8 +113,6 @@ Maak deze functie af. Ze krijgt een lijst met tien antwoorden en geeft de SUS-sc
 def sus(antwoorden):
     totaal = 0
     for plek in range(len(antwoorden)):
-        # plek 0 is stelling 1 (oneven): antwoord min 1
-        # plek 1 is stelling 2 (even): 5 min antwoord
         pass
     return totaal * 2.5
 ```
@@ -122,3 +122,35 @@ def sus(antwoorden):
 **b.** Draai en test je functie met de antwoorden van Noor en Daan uit opdracht 3. Krijg je dezelfde scores?
 
 **c.** Schrijf een functie `gemiddelde_sus(lijst_met_testers)`. Die krijgt een lijst met de antwoorden van meerdere testers en geeft de gemiddelde score terug. Tip: `sum(scores)` telt de getallen in een lijst op.
+
+## Opdracht 6: overal hetzelfde cijfer (extra)
+
+Sam vult de vragenlijst snel in. Hij kiest bij alle tien stellingen hetzelfde cijfer.
+
+**a.** Zoek uit welke SUS-scores Sam kan krijgen.
+
+...............................................................................................
+
+**b.** Leg uit waarom dat zo uitkomt.
+
+...............................................................................................
+
+**c.** Een andere tester heeft dezelfde score als Sam. Bedenk hoe je aan de antwoorden ziet wie goed heeft gelezen.
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Stel je twee waarnemers voor. Wat kunnen ze allebei zien gebeuren?
+- **Opdracht 2, hint 1.** Zoek in de tabel eerst de regel waar de meetregel voor de start bij past.
+- **Opdracht 2, hint 2.** Reken beide tijden om naar seconden voordat je ze van elkaar aftrekt.
+- **Opdracht 2, hint 3.** Vraag bij elke tik: brengt deze tik Mees dichter bij een nieuwe pas?
+- **Opdracht 3, hint 1.** Kijk bij elke rij eerst of het nummer van de stelling even of oneven is.
+- **Opdracht 3, hint 2.** Bij stelling 1 reken je het antwoord van Noor min 1. Schrijf dat in de kolom ernaast.
+- **Opdracht 4, hint 1.** Vergelijk het gemiddelde met de vijf losse tijden. Wat valt je op?
+- **Opdracht 5, hint 1.** De eerste stelling staat op plek 0. Schrijf onder elke plek het stellingnummer.
+- **Opdracht 5, hint 2.** Zet in de lus een `if` die naar de rest van `plek % 2` kijkt.
+- **Opdracht 6, hint 1.** Reken eerst uit wat Sam krijgt als hij overal 5 kiest.
+- **Opdracht 6, hint 2.** Tel de punten van de oneven en de even stellingen apart.

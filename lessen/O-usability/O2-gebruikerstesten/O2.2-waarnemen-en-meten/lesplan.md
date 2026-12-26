@@ -135,6 +135,9 @@ Wat een fout antwoord betekent:
 | 3 | De SUS-score van Noor en Daan | in de les | in de les |
 | 4 | Gemiddelde en mediaan bij een uitschieter | huiswerk | in de les |
 | 5 | De SUS-score in Python | extra | huiswerk |
+| 6 | Overal hetzelfde cijfer (extra, denkvraag) | klaar? | klaar? |
+
+Huiswerk is ongeveer 10 minuten. Zonder computer schrijft vwo de functie van opdracht 5 op papier. Achteraan op het werkblad staan hints.
 
 Wie bij moment 4 of 5 fout had, begint opdracht 2 met jou. Kijk bij opdracht 2 of de start op het neerleggen staat, de stop op het scherm en of Terug niet meetelt. Vraag: "Hoe weet je dat je start en stop uit de regel haalt?"
 
@@ -154,7 +157,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 - **Havo:** meetregels, een telblad en de SUS-score van twee testers. Opdracht 4 is huiswerk.
 - **Vwo:** ook opdracht 4 in de les (één trage tester trekt het gemiddelde omhoog) en opdracht 5 in Python als huiswerk.
-- **Sneller klaar:** opdracht 5, of de SUS-score van een derde tester met eigen antwoorden.
+- **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** de meetregels en de rekenregel staan in een kader op het werkblad. Doe bij opdracht 2 de eerste vier regels samen.
 
 ## Misconcepties
@@ -173,9 +176,10 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Deel het werkblad pas uit bij slide 14: het kader bij opdracht 2 verklapt de meetregels.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vwo: een computer met Python voor opdracht 5 (thuis).
 - Bronnen (geraadpleegd 8 december 2026):
   - ISO 9241-11:2018, *Ergonomics of human-system interaction, Part 11: Usability: Definitions and concepts*, https://www.iso.org/standard/63500.html: effectiviteit (taak gelukt, fouten), efficiëntie (tijd) en tevredenheid.
   - John Brooke (1996), "SUS: A 'Quick and Dirty' Usability Scale", in *Usability Evaluation in Industry*, Taylor & Francis, 189–194. De stellingen op slide 10 en het werkblad zijn een eigen verkorte Nederlandse versie, geen erkende vertaling.
-  - Een score rond 68 is gemiddeld: Jeff Sauro, "Measuring Usability with the System Usability Scale (SUS)", https://measuringu.com/sus/, en Sauro en Lewis (2016), *Quantifying the User Experience*, 2e druk.
+  - Een score rond 68 is gemiddeld en geen percentage: Jeff Sauro (2013), MeasuringU, https://measuringu.com/?p=170 (geraadpleegd 26 december 2026).

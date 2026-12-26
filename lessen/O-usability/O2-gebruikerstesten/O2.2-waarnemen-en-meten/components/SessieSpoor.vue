@@ -70,6 +70,7 @@ const toonTwee = computed(() => props.modus === 'ontdek' && stap.value > n.value
     <div class="ss-rechts">
       <p class="ss-klok">{{ fmt(nu) }}</p>
       <p class="les-bijschrift">{{ naam }}, tijd sinds de taakkaart. Grens: {{ grens }} s</p>
+      <p v-if="modus === 'ontdek' && !toonTwee" class="ss-vraag">Schrijf op: wanneer start en stop jij de klok? Hoeveel fouten tel je?</p>
       <table v-if="modus === 'telblad'" class="ss-telblad">
         <tbody>
           <tr><th>Start</th><td>{{ start ? fmt(start.t) : '' }}</td></tr>
@@ -100,7 +101,8 @@ const toonTwee = computed(() => props.modus === 'ontdek' && stap.value > n.value
 .slidev-layout ol.ss-lijst > li.is-nu { opacity: 1; font-weight: 700; }
 .ss-lijst b { color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .ss-lijst .soort-fout span { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-sunflower); text-decoration-thickness: 3px; }
-.ss-klein { font-size: 16px; margin-top: 6px; }
+.ss-klein { font-size: 18px; margin-top: 6px; }
+.ss-vraag { font-size: 22px; font-weight: 700; margin-top: 16px; }
 .ss-klok { font-size: 64px; font-weight: 900; line-height: 1; color: var(--c-forest); margin: 0; font-variant-numeric: tabular-nums; }
 .slidev-layout table.ss-telblad, .slidev-layout table.ss-twee { font-size: 20px; margin-top: 8px; }
 .ss-telblad th, .ss-twee th { font-weight: 700; white-space: nowrap; }

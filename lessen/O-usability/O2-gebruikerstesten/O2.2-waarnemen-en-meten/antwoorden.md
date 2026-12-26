@@ -101,6 +101,14 @@ Veelgemaakte fout: `plek % 2 == 1` voor de oneven stellingen. Plek 0 is stelling
 
 **c.** (T2) `gemiddelde_sus` hierboven. Met Noor en Daan geeft hij `58.75`.
 
+## Opdracht 6
+
+**a.** (T2) Altijd 50, welk cijfer Sam ook kiest.
+
+**b.** (I) Noem het cijfer x. De vijf oneven stellingen geven samen 5 × (x min 1) punten. De vijf even stellingen geven samen 5 × (5 min x) punten. Samen is dat altijd 20 punten, en 20 × 2,5 = 50.
+
+**c.** (I) Een goed antwoord kijkt naar de losse antwoorden. Wie goed leest, is het met een positieve en een negatieve stelling zelden even sterk eens. Sam heeft tien keer hetzelfde cijfer. Iemand die overal 3 kiest, kan wel echt neutraal zijn: vraag dan door.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Anders vinden twee waarnemers een ander getal voor dezelfde sessie. Veelgemaakte fout: "dan is het eerlijker", zonder de twee waarnemers.
