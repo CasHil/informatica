@@ -300,7 +300,7 @@ layout: end
 
 # Moet je alles zelf schrijven?
 
-Volgende les: bibliotheken gebruiken
+Volgende les: bibliotheken, code van anderen gebruiken
 
 <!--
 AFSLUITING (0:50, terwijl ik de briefjes ophaal). Vooruitblik op D1.21. Je kunt nu een programma opdelen en leesbaar opschrijven. Maar sommige functies heeft iemand anders al voor je gemaakt.
