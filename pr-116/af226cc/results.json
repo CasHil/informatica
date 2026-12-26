@@ -1,0 +1,2005 @@
+{
+  "version": 3,
+  "sha": "af226ccc8c3d706cb7b48966eb6c8e2bc8070c5f",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-116.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of R1.3 opens with what the student learns",
+      "path": "/les/R1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je laat de computer een val in kleine stappen uitrekenen en controleert het antwoord.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je laat de computer een val in kleine stappen uitrekenen en controleert het antwoord.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe groot is een stap?"
+        },
+        {
+          "kind": "removed",
+          "text": "Een vallende bal"
+        },
+        {
+          "kind": "added",
+          "text": "Een model laten lopen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe ver valt een bal in één seconde?"
+        }
+      ],
+      "path": "/dia/R1.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe groot is een stap?"
+        },
+        {
+          "kind": "removed",
+          "text": "Een vallende bal"
+        },
+        {
+          "kind": "added",
+          "text": "Een model laten lopen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe ver valt een bal in één seconde?"
+        }
+      ],
+      "path": "/dia/R1.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe groot is een stap?"
+        },
+        {
+          "kind": "removed",
+          "text": "Een vallende bal"
+        },
+        {
+          "kind": "added",
+          "text": "Een model laten lopen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe ver valt een bal in één seconde?"
+        }
+      ],
+      "path": "/dia/R1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe groot is een stap?"
+        },
+        {
+          "kind": "removed",
+          "text": "Een vallende bal"
+        },
+        {
+          "kind": "added",
+          "text": "Een model laten lopen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe ver valt een bal in één seconde?"
+        }
+      ],
+      "path": "/dia/R1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/domein/r/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/domein/r/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden R1.3: Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R1.3: Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Meer dan 4900 stappen (4,9 : 4900 = 0,001)."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Er komt steeds 4,9 uit. 4,9 : 0,001 = 4900 stappen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de tijdstap."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de tijdstap."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Na 5 seconden heeft de computer 20 − 4 · dt meter gerekend, dus altijd minder dan 20. Hij doet daarom nog een stap en print meer dan 5."
+        }
+      ],
+      "path": "/les/R1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden R1.3: Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R1.3: Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Meer dan 4900 stappen (4,9 : 4900 = 0,001)."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Er komt steeds 4,9 uit. 4,9 : 0,001 = 4900 stappen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de tijdstap."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de tijdstap."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Na 5 seconden heeft de computer 20 − 4 · dt meter gerekend, dus altijd minder dan 20. Hij doet daarom nog een stap en print meer dan 5."
+        }
+      ],
+      "path": "/les/R1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 3: daar begint opdracht 1a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 72 min Laat rij voor rij voorspellen: 10, 100, 1000 stappen. Zeg: \"Dit is de verdubbelproef van B1.7, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk.\" Vraag op het wisbordje: \"Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?\" (controle 2)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 72 min Laat rij voor rij voorspellen: 1, 10, 100 stappen. Zeg: \"Dit is de verdubbelproef van B1.7, waar je n verdubbelde en de stappen telde, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk.\" Vraag op het wisbordje: \"Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?\" (controle 2)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"De zwaartekracht, 9,8. Een instelling.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"Twee stappen in 1 seconde. Ook een instelling.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"De tijdstap is 1 gedeeld door 2: een halve seconde. Zo past hij altijd bij het aantal stappen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Toestand 1: de plaats. De bal is nog niet gevallen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"Toestand 2: de snelheid. Die is 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 6 \"Ronde 1 van 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 7 \"Eerst de plaats, met de snelheid van het begin van de stap: 0 keer 0,5 is 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 8 \"Dan de nieuwe snelheid: 0 plus 9,8 keer 0,5 is 4,9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 6 \"Ronde 2 van 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 7 \"De plaats, met de snelheid van het begin van deze ronde: 4,9 keer 0,5 is 2,45.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 8 \"Dan de nieuwe snelheid: 4,9 plus 4,9 is 9,8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 9 \"Gevallen na 1 seconde: 2,45 meter. Dat zagen we ook in de demo.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag bij klik 7: \"Welke snelheid gebruik ik, de oude of de nieuwe?\" De oude. Vraag na klik 5 op het wisbordje: \"Is g een toestand van dit model, ja of nee?\" (controle 4). Haakt iemand af, laat dan de tabel van slide 3 zien en ga een klik terug."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag bij klik 7: \"Welke snelheid gebruik ik, de oude of de nieuwe?\" De oude. Vraag na klik 5 op het wisbordje: \"Is g een toestand van dit model, ja of nee?\" (controle 4). Haakt iemand af, laat dan de tabel van opdracht 1a zien en ga een klik terug."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 8 Tijdstap 100 keer kleiner: hoeveel stappen? A (100 keer zoveel) 1 Slide 7: leg 10 en 100 stappen naast elkaar"
+        },
+        {
+          "kind": "added",
+          "text": "3 8 Tijdstap 100 keer kleiner: wat doet het aantal stappen? A (100 keer zoveel) 1 Slide 7: leg 10 en 100 stappen naast elkaar"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 10 Na ronde 2: plaats en snelheid? B (2,45 en 9,8) 2 Slide 9, klik 6 tot 11, met twee vakjes hardop"
+        },
+        {
+          "kind": "added",
+          "text": "5 10 g = 10, 2 stappen: plaats en snelheid na ronde 2? B (2,5 en 10) 2 Slide 9, klik 6 tot 11, met twee vakjes hardop"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, A (0 en 4,9): de waarden na ronde 1. C (4,9 en 9,8): de plaats met de nieuwe snelheid gerekend. D (2,45 en 4,9): de snelheid van ronde 1."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5, A (0 en 5): de waarden na ronde 1. C (7,5 en 10): de plaats met de nieuwe snelheid gerekend. D (2,5 en 5): de snelheid van ronde 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Klaar? Havo opdracht 4, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Klaar? Havo 4c en 4d, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Waar komt de fout vandaan? extra a, c, d in de les, b thuis"
+        },
+        {
+          "kind": "added",
+          "text": "4 Waar komt de fout vandaan? c en d extra a, c, d in de les, b thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 35 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, maakt opdracht 5 op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo 4c en 4d, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer."
+        }
+      ],
+      "path": "/les/R1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 3: daar begint opdracht 1a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 72 min Laat rij voor rij voorspellen: 10, 100, 1000 stappen. Zeg: \"Dit is de verdubbelproef van B1.7, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk.\" Vraag op het wisbordje: \"Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?\" (controle 2)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 72 min Laat rij voor rij voorspellen: 1, 10, 100 stappen. Zeg: \"Dit is de verdubbelproef van B1.7, waar je n verdubbelde en de stappen telde, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk.\" Vraag op het wisbordje: \"Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?\" (controle 2)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"De zwaartekracht, 9,8. Een instelling.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"Twee stappen in 1 seconde. Ook een instelling.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"De tijdstap is 1 gedeeld door 2: een halve seconde. Zo past hij altijd bij het aantal stappen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Toestand 1: de plaats. De bal is nog niet gevallen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"Toestand 2: de snelheid. Die is 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 6 \"Ronde 1 van 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 7 \"Eerst de plaats, met de snelheid van het begin van de stap: 0 keer 0,5 is 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 8 \"Dan de nieuwe snelheid: 0 plus 9,8 keer 0,5 is 4,9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 6 \"Ronde 2 van 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 7 \"De plaats, met de snelheid van het begin van deze ronde: 4,9 keer 0,5 is 2,45.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 8 \"Dan de nieuwe snelheid: 4,9 plus 4,9 is 9,8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 9 \"Gevallen na 1 seconde: 2,45 meter. Dat zagen we ook in de demo.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag bij klik 7: \"Welke snelheid gebruik ik, de oude of de nieuwe?\" De oude. Vraag na klik 5 op het wisbordje: \"Is g een toestand van dit model, ja of nee?\" (controle 4). Haakt iemand af, laat dan de tabel van slide 3 zien en ga een klik terug."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag bij klik 7: \"Welke snelheid gebruik ik, de oude of de nieuwe?\" De oude. Vraag na klik 5 op het wisbordje: \"Is g een toestand van dit model, ja of nee?\" (controle 4). Haakt iemand af, laat dan de tabel van opdracht 1a zien en ga een klik terug."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 8 Tijdstap 100 keer kleiner: hoeveel stappen? A (100 keer zoveel) 1 Slide 7: leg 10 en 100 stappen naast elkaar"
+        },
+        {
+          "kind": "added",
+          "text": "3 8 Tijdstap 100 keer kleiner: wat doet het aantal stappen? A (100 keer zoveel) 1 Slide 7: leg 10 en 100 stappen naast elkaar"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 10 Na ronde 2: plaats en snelheid? B (2,45 en 9,8) 2 Slide 9, klik 6 tot 11, met twee vakjes hardop"
+        },
+        {
+          "kind": "added",
+          "text": "5 10 g = 10, 2 stappen: plaats en snelheid na ronde 2? B (2,5 en 10) 2 Slide 9, klik 6 tot 11, met twee vakjes hardop"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, A (0 en 4,9): de waarden na ronde 1. C (4,9 en 9,8): de plaats met de nieuwe snelheid gerekend. D (2,45 en 4,9): de snelheid van ronde 1."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5, A (0 en 5): de waarden na ronde 1. C (7,5 en 10): de plaats met de nieuwe snelheid gerekend. D (2,5 en 5): de snelheid van ronde 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Klaar? Havo opdracht 4, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Klaar? Havo 4c en 4d, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Waar komt de fout vandaan? extra a, c, d in de les, b thuis"
+        },
+        {
+          "kind": "added",
+          "text": "4 Waar komt de fout vandaan? c en d extra a, c, d in de les, b thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 35 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, maakt opdracht 5 op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo 4c en 4d, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer."
+        }
+      ],
+      "path": "/les/R1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad R1.3: Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad R1.3: Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat de computer een val in kleine stappen uitrekenen en controleert het antwoord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tijdstap: ........ seconde"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Fout: ........ meter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Neem dt = 1. Vul de tabel in tot de plaats 20 of meer is."
+        },
+        {
+          "kind": "removed",
+          "text": "stap plaats snelheid"
+        },
+        {
+          "kind": "removed",
+          "text": "1"
+        },
+        {
+          "kind": "removed",
+          "text": "2"
+        },
+        {
+          "kind": "removed",
+          "text": "3"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print het programma bij dt = 1?"
+        },
+        {
+          "kind": "added",
+          "text": "Neem dt = 1. Vul de tabel in tot de plaats 20 of meer is. Je hebt niet alle regels nodig."
+        },
+        {
+          "kind": "added",
+          "text": "stap plaats snelheid"
+        },
+        {
+          "kind": "added",
+          "text": "1"
+        },
+        {
+          "kind": "added",
+          "text": "2"
+        },
+        {
+          "kind": "added",
+          "text": "3"
+        },
+        {
+          "kind": "added",
+          "text": "4"
+        },
+        {
+          "kind": "added",
+          "text": "5"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat het programma print bij dt = 1: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print het programma bij dt = 0.5?"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat het programma print bij dt = 0.5: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tijdstap: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Let op: 20 stappen is twee keer zoveel als 10."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel stappen heb je minstens nodig voor een fout kleiner dan 0,001 meter?"
+        },
+        {
+          "kind": "added",
+          "text": "Reken bij 10, 20 en 100 stappen uit: stappen × fout. Wat valt je op? Hoeveel stappen heb je dus nodig voor een fout van 0,001 meter?"
+        },
+        {
+          "kind": "added",
+          "text": "Dit valt op: ............................ Aantal stappen: ................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 4: waar komt de fout vandaan? (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "Tijd: ................ seconde"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4: waar komt de fout vandaan? (4a en 4b: vwo)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3: ........................ Stap k + 1: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Fout: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Gemiddelde: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Gemiddelde: ........ Dit valt op: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Probeer stappen = 10000000 (tien miljoen). Wat merk je?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom heeft het geen zin om nog meer stappen te nemen?"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer stappen = 10000000 (tien miljoen). Schrijf op wat je merkt."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom nog meer stappen geen zin heeft."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe lang duurt de val van 20 meter op de maan in het echt, denk je?"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schat hoe lang de val van 20 meter op de maan in het echt duurt: ........ seconde"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een dt waarbij het programma precies die tijd print? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Met welke snelheid begint de stap?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij 0,5 seconde en stap 1 reken je eerst 0 + 0 × 0,5. Reken daarna de snelheid uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk na elke regel van je tabel: is de plaats al 20 of meer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij dt = 1 en stap 1 reken je 0 + 0 × 1 voor de plaats. Doe daarna de snelheid."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Vergelijk 10 stappen met 100 stappen. Wat gebeurt er met de fout?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Hoe vaak gaat 10 in 20? Kijk wat dat met de fout doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Met welke snelheid begint stap 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Schrijf bij b de eerste vier stappen onder elkaar. Wat staat in elke regel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Verander alleen de regel met stappen =."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Bij b: maak dt nog kleiner. Waar gaan de uitkomsten naartoe?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Kijk bij je drie uitkomsten aan welke kant van je schatting ze liggen."
+        }
+      ],
+      "path": "/les/R1.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad R1.3: Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad R1.3: Een model laten lopen: stap voor stap in de tijd"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat de computer een val in kleine stappen uitrekenen en controleert het antwoord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tijdstap: ........ seconde"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Fout: ........ meter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Neem dt = 1. Vul de tabel in tot de plaats 20 of meer is."
+        },
+        {
+          "kind": "removed",
+          "text": "stap plaats snelheid"
+        },
+        {
+          "kind": "removed",
+          "text": "1"
+        },
+        {
+          "kind": "removed",
+          "text": "2"
+        },
+        {
+          "kind": "removed",
+          "text": "3"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print het programma bij dt = 1?"
+        },
+        {
+          "kind": "added",
+          "text": "Neem dt = 1. Vul de tabel in tot de plaats 20 of meer is. Je hebt niet alle regels nodig."
+        },
+        {
+          "kind": "added",
+          "text": "stap plaats snelheid"
+        },
+        {
+          "kind": "added",
+          "text": "1"
+        },
+        {
+          "kind": "added",
+          "text": "2"
+        },
+        {
+          "kind": "added",
+          "text": "3"
+        },
+        {
+          "kind": "added",
+          "text": "4"
+        },
+        {
+          "kind": "added",
+          "text": "5"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat het programma print bij dt = 1: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print het programma bij dt = 0.5?"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat het programma print bij dt = 0.5: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tijdstap: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Let op: 20 stappen is twee keer zoveel als 10."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel stappen heb je minstens nodig voor een fout kleiner dan 0,001 meter?"
+        },
+        {
+          "kind": "added",
+          "text": "Reken bij 10, 20 en 100 stappen uit: stappen × fout. Wat valt je op? Hoeveel stappen heb je dus nodig voor een fout van 0,001 meter?"
+        },
+        {
+          "kind": "added",
+          "text": "Dit valt op: ............................ Aantal stappen: ................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 4: waar komt de fout vandaan? (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "Tijd: ................ seconde"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4: waar komt de fout vandaan? (4a en 4b: vwo)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3: ........................ Stap k + 1: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Fout: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Gemiddelde: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Gemiddelde: ........ Dit valt op: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Probeer stappen = 10000000 (tien miljoen). Wat merk je?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom heeft het geen zin om nog meer stappen te nemen?"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer stappen = 10000000 (tien miljoen). Schrijf op wat je merkt."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom nog meer stappen geen zin heeft."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe lang duurt de val van 20 meter op de maan in het echt, denk je?"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schat hoe lang de val van 20 meter op de maan in het echt duurt: ........ seconde"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een dt waarbij het programma precies die tijd print? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Met welke snelheid begint de stap?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij 0,5 seconde en stap 1 reken je eerst 0 + 0 × 0,5. Reken daarna de snelheid uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk na elke regel van je tabel: is de plaats al 20 of meer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij dt = 1 en stap 1 reken je 0 + 0 × 1 voor de plaats. Doe daarna de snelheid."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Vergelijk 10 stappen met 100 stappen. Wat gebeurt er met de fout?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Hoe vaak gaat 10 in 20? Kijk wat dat met de fout doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Met welke snelheid begint stap 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Schrijf bij b de eerste vier stappen onder elkaar. Wat staat in elke regel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Verander alleen de regel met stappen =."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Bij b: maak dt nog kleiner. Waar gaan de uitkomsten naartoe?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Kijk bij je drie uitkomsten aan welke kant van je schatting ze liggen."
+        }
+      ],
+      "path": "/les/R1.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Bij 10 haltes is de kans 0,5¹⁰ ≈ 0,001. Bij 20 haltes is die 0,75²⁰ ≈ 0,003, ongeveer drie keer zo groot. Het gemiddelde is bij beide bussen 5."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Bij 10 haltes is de kans 0,5¹⁰ ≈ 0,001. Bij 20 haltes is die 0,75²⁰ ≈ 0,003, ongeveer drie keer zo groot. Het gemiddelde is bij beide bussen 5."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.3 Stap voor stap in de tijd"
+        },
+        {
+          "kind": "added",
+          "text": "R1.3 Een model laten lopen: stap voor stap in de tijd"
+        }
+      ],
+      "path": "/les/R1.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
