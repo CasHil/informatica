@@ -50,7 +50,7 @@ with open("boodschappen.txt", encoding="utf-8") as bestand:
 
 ............................................
 
-**b.** Daarna draait dit programma. Schrijf op wat er nu in het bestand staat, regel voor regel.
+**b.** Daarna draait dit programma. Schrijf op wat er nu in het bestand staat, regel voor regel. Je hoeft niet alle regels te gebruiken.
 
 ```python
 with open("boodschappen.txt", "a", encoding="utf-8") as bestand:
@@ -68,7 +68,11 @@ with open("boodschappen.txt", "a", encoding="utf-8") as bestand:
 
 ............................................
 
-**c.** Daarna draait dit programma. Schrijf op wat er nu in het bestand staat.
+............................................
+
+............................................
+
+**c.** Daarna draait dit programma. Schrijf op wat er nu in het bestand staat. Je hoeft niet alle regels te gebruiken.
 
 ```python
 producten = []
@@ -80,6 +84,16 @@ with open("boodschappen.txt", "w", encoding="utf-8") as bestand:
     bestand.write(producten[0] + "\n")
     bestand.write(producten[4] + "\n")
 ```
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
 
 ............................................
 

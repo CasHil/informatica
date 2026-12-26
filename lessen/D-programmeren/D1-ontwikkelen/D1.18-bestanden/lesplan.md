@@ -12,7 +12,7 @@ Sam schrijft in het gastenboek, het programma stopt en Noor start het opnieuw. S
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.17 Een lijst van dictionaries |
 | **Volgende les** | D1.19 Een groot programma opdelen in functies |
-| **Voorkennis** | een lijst maken, `append`, `len`, een element opvragen met zijn index (D1.13); met `for` door een lijst lopen (D1.14); een tekst is een rij tekens met een lengte, een tekst kun je niet veranderen, en een methode van tekst (`lower()`, `upper()`) geeft een nieuwe tekst terug (D1.15); `in` als vraag met True of False als antwoord (D1.16, alleen in opdracht 3c); teksten aan elkaar plakken met `+`, `int()` en `str()` (D1.3); een blok is ingesprongen en begint na een dubbele punt (D1.5); variabelen als vakjes in het geheugen (D1.2); het kader van een functie verdwijnt als de functie klaar is (D1.12); een lijst van dictionaries (D1.17, alleen in opdracht 6) |
+| **Voorkennis** | een lijst maken, `append`, `len`, een element opvragen met zijn index (D1.13); met `for` door een lijst lopen (D1.14); een tekst is een rij tekens met een lengte, een tekst kun je niet veranderen, en een methode van tekst (`lower()`, `upper()`) geeft een nieuwe tekst terug (D1.15); `in` als vraag met True of False als antwoord (D1.16, alleen in opdracht 3d); teksten aan elkaar plakken met `+`, `int()` en `str()` (D1.3); een blok is ingesprongen en begint na een dubbele punt (D1.5); variabelen als vakjes in het geheugen (D1.2); het kader van een functie verdwijnt als de functie klaar is (D1.12); een lijst van dictionaries (D1.17, alleen in opdracht 6) |
 
 ## Leerdoelen
 
