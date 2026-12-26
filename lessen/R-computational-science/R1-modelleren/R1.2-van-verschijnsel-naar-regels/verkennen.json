@@ -3,7 +3,7 @@
     "component": "Afkoeling",
     "slug": "afkoeling-van-thee",
     "titel": "Afkoeling van thee",
-    "intro": "Metingen van een kopje thee dat afkoelt, elke 5 minuten, in een kamer van 20 graden. Met **Volgende** komt er steeds een kolom bij in de tabel. We zoeken een regel waarmee je de afkoeling kunt uitrekenen.",
+    "intro": "Hoe koelt een kopje thee eigenlijk af? Je ziet metingen in een kamer van 20 graden. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Verschil met de kamer",
@@ -57,7 +57,7 @@
     "component": "ModelLijn",
     "slug": "de-juiste-factor-kiezen",
     "titel": "De juiste factor kiezen",
-    "intro": "De punten zijn metingen van een kopje thee in een kamer van 20 graden. De gele lijn is wat het model uitrekent met de **factor** die je kiest. Zoek de factor waarbij de lijn door de punten gaat.",
+    "intro": "Welke factor past bij deze thee? De punten zijn metingen, de gele lijn is het model. Kies een **factor**.",
     "begrippen": [
       {
         "term": "Factor",

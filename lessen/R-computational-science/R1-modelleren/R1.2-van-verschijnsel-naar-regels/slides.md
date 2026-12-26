@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Mod
 layout: cover
 ---
 
-# Van meting naar regel
+# Een model maken
 
-Een kopje thee koelt af
+Hoe warm is je thee over een half uur?
 
 <!--
 Les R1.2. Vorige les: R1.1 Modellen en simulaties: de werkelijkheid nabouwen Volgende les: R1.3 Een model laten lopen: stap voor stap in de tijd.
@@ -39,7 +39,7 @@ Tweede vraag mondeling, uit D1.8, aan een leerling die ik met een naamstokje kie
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | graden | 80 | 74 | 69 | 64 | 59 | 55 | ? |
 
-De kamer is 20 graden.
+De kamer is 20 graden. Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Een kopje thee, elke 5 minuten gemeten met een thermometer.
@@ -53,6 +53,8 @@ clicks: 4
 ---
 
 # Waar zit het patroon?
+
+Welke kolommen lijken op elkaar?
 
 <Afkoeling />
 
@@ -217,6 +219,7 @@ const stappen = [
 <!--
 UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op de slide hardop. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de tabel van slide 4 weer zien en ga ik een klik terug.
 Bij klik 1 tot 3: de toestand en de twee instellingen, drie vakjes. Bij klik 4: de lus, stap 1. Bij klik 5: de modelregel, dezelfde zin als net. Bij klik 6: de uitvoer, 5 minuten en 74 graden.
+Per klik zeg ik: "De toestand begint op 80 graden." "De kamer is 20 graden, een instelling." "De factor is 0,1, uit de tabel." "Stap 1 van 6, elke stap is 5 minuten." "80 min 0,1 keer 60 is 74." "Laat zien: 5 minuten, 74 graden." "Dezelfde regel, nu vanaf 74: 68,6." "Zo door tot stap 6: 52 graden."
 Bij klik 7: tweede stap, 68,6 in het geheugen. Bij klik 8: de rest in één keer. Het geheugen toont 51.89: Python bewaart meer cijfers.
 Dan ga ik terug naar slide 3 en vraag ik: "Wie had 52 voorspeld?" De meting is 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
 Dat doe ik nog niet: de stapgrootte veranderen (R1.3), het afrondverschil van kommagetallen uitleggen (C4.3: 0.1 is niet precies in bits; round() ruimt de uitvoer op).
@@ -265,13 +268,14 @@ clicks: 3
 Begin 70 graden, kamer 20 graden. Gemeten: 70, 60, 52, 46, 41.
 
 <Voorspel :rijen="[
-  { code: 'van 70 naar 60', uit: '0,20', bij: '10 : 50, ik doe' },
-  { code: 'van 60 naar 52', uit: '0,20', bij: '8 : 40, wij doen' },
-  { code: 'van 52 naar 46', uit: '0,19', bij: '6 : 32, jij doet' },
+  { code: 'van 70 naar 60', uit: '0,20', bij: 'ik doe' },
+  { code: 'van 60 naar 52', uit: '0,20', bij: 'wij doen' },
+  { code: 'van 52 naar 46', uit: '0,19', bij: 'jij doet' },
 ]" :breed="300" />
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Doel 1. Werkblad opdracht 1: de tabel invullen.
+Nu deel ik het werkblad uit, niet eerder: bovenaan staat hoe je de factor vindt.
 Ik doe: stap 1. "70 naar 60: daling 10. Verschil met de kamer vóór de stap: 70 min 20 is 50. 10 gedeeld door 50 is 0,20." Dan klik ik (klik 1).
 Wij doen: stap 2 in tweetallen. 60 naar 52: daling 8, verschil 40, dat is 0,20. Bij klik 2.
 Jij doet: stap 3 alleen. 52 naar 46: daling 6, verschil 32. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (6 : 32 = 0,1875, afgerond 0,19). Bij klik 3. Alles tussen 0,18 en 0,20 is goed.
@@ -282,24 +286,20 @@ Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal met de tabelkolommen
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2a tot 2d en 3a tot 3c
-- Vwo: opdracht 2
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 1 afmaken, 2a-d, 3a-c
+- Vwo: 1 afmaken en opdracht 2
+- Twee minuten alleen. Vast? Hint, buur, docent
+- Klaar? Havo 4, vwo 3
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Maak eerst opdracht 1 af. Klaar? Havo: opdracht 4. Vwo: opdracht 3. Thuis: havo 3d en 5, vwo 3, 4 en 5.
-
-</div>
+Thuis havo: 3d en 5. Thuis vwo: 3, 4 en 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 6 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 3).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 3).
 Wie bij controle 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo opdracht 3 en 4.
 Opdracht 6 (zelf meten) duurt een halfuur en is extra voor thuis.
 -->
@@ -308,7 +308,7 @@ Opdracht 6 (zelf meten) duurt een halfuur en is extra voor thuis.
 
 # Wat neem je mee uit deze les?
 
-1. Daling 3, verschil 30. Wat is de factor?
+1. De daling is 3, het verschil 30. Factor?
 2. Noem de toestand en de modelregel van de thee
 3. Wat doet `temp = temp - 0.2 * (temp - 20)` bij temp = 50?
 4. Wat snap je nog niet helemaal?
