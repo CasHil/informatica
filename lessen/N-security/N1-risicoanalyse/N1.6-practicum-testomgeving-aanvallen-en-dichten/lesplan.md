@@ -206,12 +206,12 @@ Zeg per fase:
 | 3 | Twee metingen met de probes (M2) | in de les | in de les | 7 min |
 | 4 | Dichten en hertest (M3) | in de les | in de les | 12 min (7 + 2 + 3, met de wisbordvraag) |
 | 5 | Een melding schrijven (M4) | 5a in de les, 5b thuis | 5a in de les, 5b thuis | 4 min in de les |
-| 6 | Het derde gat: pins als hash met zout | extra | begin in de les, rest thuis | 4 min in de les, 12 min thuis |
+| 6 | Het derde gat: pins als hash met zout | extra | thuis, of in de les voor wie 5a af heeft | 16 min |
 | 7 | De afweging opschrijven | thuis | thuis | 10 min |
 
 Wie bij controle 3 of M1 onder de 80% zat, begint met jou aan opdracht 1. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat verwacht je voordat je draait?" bij opdracht 3, "Hoe weet je dat het dicht is?" bij opdracht 4.
 
-**Huiswerk.** Basis ongeveer 16 minuten (5b en 7), verdieping ongeveer 28 minuten (5b, de rest van 6, en 7). De kluis en de meldingen worden een dag na de les ingeleverd. Zonder computer thuis maakt de leerling 5b, 6c, 6d en 7 op papier.
+**Huiswerk.** Basis ongeveer 16 minuten (5b en 7), verdieping ongeveer 32 minuten (5b, 7, en 6 als die niet in de les af is). De kluis en de meldingen worden een dag na de les ingeleverd. Zonder computer thuis maakt de leerling 5b, 6c, 6d en 7 op papier.
 
 **Beoordeling.** Of het practicum meetelt voor het schoolexamen, beslist de sectie in het PTA. Wie buiten de spelregels werkt (een echt account, een andere computer, een netwerkmodule), krijgt eerst een gesprek en nog geen cijfer. Zegt een leerling alleen dat hij het bij school wil proberen, dan is dat een gesprek en geen overtreding, zolang er niets is gedaan. Twee leerlingen met identieke bestanden leggen elk een regel van `inloggen` uit; wie dat niet kan, krijgt eerst een gesprek.
 

@@ -43,7 +43,7 @@ Overgang: "Vandaag zoek je zelf een kwetsbaarheid, in je eigen programma. In N1.
 # Vandaag oefen je alleen op jezelf
 
 - Alleen je eigen programma
-- Niet op school, niet op echte sites
+- Niet op systemen van school, niet op echte sites
 - Elders een zwakke plek? Melden
 - Geen netwerk, geen echte pins
 
@@ -51,7 +51,7 @@ Binnendringen zonder toestemming heet computervredebreuk en is strafbaar, ook al
 
 <!--
 SPELREGELS (0:03 tot 0:05). Dit zijn de regels van de les. Ik lees ze voor en zeg waarom, kort.
-Alleen je eigen programma: het programma dat je zo zelf schrijft, op je eigen computer. Niet op school en niet op echte sites: ook niet "even kijken", ook niet "ik meld het daarna".
+Alleen je eigen programma: het programma dat je zo zelf schrijft, op je eigen computer. Niet op systemen van school en niet op echte sites: ook niet "even kijken", ook niet "ik meld het daarna".
 Elders een zwakke plek gezien? Melden bij de eigenaar, bij een docent of bij de ICT-beheerder. Niet proberen of het echt zo is.
 Geen netwerk, geen echte pins: het programma maakt geen verbinding; alle namen en pins bedenken ze zelf.
 De wet: artikel 138ab van het Wetboek van Strafrecht, computervredebreuk. Ik noem geen strafmaat; het gaat erom dat "zonder toestemming" voldoende is. Bron: Wetboek van Strafrecht, art. 138ab lid 1 (wetten.overheid.nl).
@@ -202,6 +202,7 @@ VOORDOEN, hardop denken (0:20 tot 0:23). Drie vragen die een aanvaller aan elk p
 Klik 1: "Wat zegt de melding aan iemand die niet is ingelogd? Hij zegt 'onbekende gebruiker' of 'verkeerde pin'. Dat zijn twee verschillende antwoorden. Wat leer ik daarvan?" (Welke namen bestaan.)
 Klik 2: "Hoe vaak mag ik proberen? Ik zoek een teller. Ik zie geen teller. Dus: zo vaak als ik wil."
 Klik 3: "Wat staat hier leesbaar? De pins zelf, in de code. Als iemand dit bestand ziet, ziet hij alle pins." Dit is het derde gat: alleen voor de verdiepingsroute.
+Vóór klik 1 krijgt iedereen een minuut om de drie antwoorden bij opdracht 2 zelf op te schrijven. Dan pas klik ik.
 Ik zeg: dit zijn drie vragen die je bij elk programma stelt, ook bij je eigen werk. Op het werkblad staan ze bij opdracht 2.
 Ik let op: de regelnummers (3 tot 8) kloppen met de code die de leerlingen zelf schrijven als ze dezelfde volgorde aanhouden.
 -->
