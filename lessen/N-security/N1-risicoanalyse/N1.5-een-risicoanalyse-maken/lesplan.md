@@ -87,7 +87,7 @@ Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 11, wa
 
 Laat een leerling na klik 4 uitleggen waarom een grote kans met een klein gevolg iets anders is dan een kleine kans met een groot gevolg. Helpt het niet, vraag dan: "Wat is het verschil tussen C en F?" Zeg tot slide 6 niet "risico" of "kans maal gevolg".
 
-**Slide 9, 2 minuten.** De klas voorspelt elke rij. Laat iemand uitleggen waarom rij 3 en 4 hetzelfde getal geven en toch verschillen.
+**Slide 9, 2 minuten.** De klas voorspelt elke rij. Laat iemand uitleggen waarom rij 3 en 4 hetzelfde getal geven en toch verschillen. Daarna vullen de tweetallen in opdracht 1a Risico en Klasse in.
 
 ## Voordoen (hardop denken)
 
@@ -136,9 +136,9 @@ Wat de foute antwoorden betekenen:
 Op de slide staat:
 
 - Wat: havo opdracht 3a, 3b, 4a (A tot en met C) en 4b; vwo opdracht 3a, 3b, 5a en 5b. Lastig? Begin met 3a.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 6 of 3c.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan de docent.
+- Klaar: opdracht 3c. Zonder computer thuis maakt de leerling 6a en 6b met de hand.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1 of 2: rek
 
 - **Havo:** scoren met de schaal van 1 tot 3 (opdracht 1 tot en met 3), de vier keuzes (opdracht 4) en alles op volgorde (3c). Geen percentages of euro's.
 - **Vwo:** ook kans per jaar en schade in euro's (opdracht 5). In 5c en 5d zien ze de grens van het model: kans maal gevolg ziet niet of de club de schade kan dragen.
-- **Sneller klaar:** opdracht 6 of 3c.
+- **Sneller klaar:** opdracht 3c; thuis opdracht 6g.
 - **Meer steun nodig:** opdracht 2a en 2b nog een keer, met "hoe vaak?" en "hoe erg?" op het bord; eerst de kans, dan het gevolg.
 
 ## Misconcepties
@@ -190,8 +190,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1 of 2: rek
 ## Materiaal
 
 - De [dia's](slides.md).
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4, na het stemmen. De hints staan achteraan.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - De matrix op slide 5 dient doel 2, de schaal op slide 8 en de voorspelrijen op slide 9 doel 1, de vier keuzes op slide 13 doel 3. Slide 5, 8, 11 en 13 kun je terugklikken.
 - Python 3 voor opdracht 6 (thuis).
-- De ankers van de schaal (minder dan, ongeveer, vaker dan eens per jaar) zijn een afspraak voor een kleine club. Echte normen voor risicoanalyse komen niet aan bod; zoek ze na als je ze wilt noemen.
+- De ankers van de schaal (minder dan, ongeveer, vaker dan eens per jaar) zijn een afspraak voor een kleine club. Echte normen voor risicoanalyse komen niet aan bod.

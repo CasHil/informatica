@@ -143,6 +143,8 @@ Uitvoer: `['A', 'B', 'E']`.
 
 **f.** (T2) Eigen werk; de volgorde moet kloppen met de cijfers die de leerling opgaf.
 
+**g.** (I) Met cijfers van 1 tot 3 draait de volgorde nooit echt om. Sommige zorgen krijgen wel ineens hetzelfde getal: kans 1 en gevolg 3 geeft met plus 4, net als kans 2 en gevolg 2, terwijl maal 3 en 4 geeft. Met cijfers van 1 tot 5 draait het wel om: kans 1 en gevolg 5 is 5 maal en 6 plus, kans 2 en gevolg 3 is 6 maal en 5 plus.
+
 ## Exit-ticket
 
 1. (T1) 2 maal 3 is 6: hoog. (Doel 1.) Veelgemaakte fouten: 5 (opgeteld), 8 (2 tot de macht 3) en 9 (het hoogste getal van de schaal in het kwadraat).

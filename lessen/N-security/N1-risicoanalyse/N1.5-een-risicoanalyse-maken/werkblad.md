@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je kiest welk probleem je eerst aanpakt en legt uit waarom.
+
 Zwemclub De Dolfijn heeft 120 leden (veel kinderen), een penningmeester, zes trainers en een jaarbudget van 10.000 euro. Een zorg is iets wat mis kan gaan.
 
 > **Zo geef je een zorg een score.** Geef elke zorg twee cijfers: kans (hoe vaak?) en gevolg (hoe erg?).
@@ -11,8 +13,6 @@ Zwemclub De Dolfijn heeft 120 leden (veel kinderen), een penningmeester, zes tra
 > | 1 | zelden: minder dan eens per jaar | klein: vervelend, snel hersteld |
 > | 2 | soms: ongeveer eens per jaar | middel: dagen werk of wat geld |
 > | 3 | vaak: meer dan eens per jaar | groot: gegevens van kinderen of veel geld |
->
-> **Risico = kans maal gevolg.** 6 of meer is **hoog**, 3 of 4 is **midden**, 1 of 2 is **laag**.
 
 ## Opdracht 1: geef de zes zorgen een score
 
@@ -25,7 +25,7 @@ Doe dit samen met je buur.
 - **E.** Een nepbericht "van de bond" vraagt de zes trainers om hun inloggegevens van de trainersapp (roosters en telefoonnummers van trainers).
 - **F.** Het wifi-wachtwoord van de kantine hangt al vijf jaar op een briefje. De wifi is gescheiden van het ledensysteem.
 
-**a.** Vul de tabel in. Schrijf bij elke zorg een korte reden voor je kans en je gevolg.
+**a.** Vul eerst alleen Kans, Gevolg en Reden in. Risico en Klasse komen later.
 
 | Zorg | Kans (1 tot 3) | Gevolg (1 tot 3) | Risico (kans maal gevolg) | Klasse | Reden |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,8 @@ Doe dit samen met je buur.
 | | **kans 1** | **kans 2** | **kans 3** |
 
 **c.** Welke twee zorgen pak je nu als eerste aan? Waren dat ook de twee die je aan het begin van de les koos? Leg uit.
+
+> **Het risico uitrekenen.** **Risico = kans maal gevolg.** 6 of meer is **hoog**, 3 of 4 is **midden**, 1 of 2 is **laag**.
 
 ## Opdracht 2: geef een score, samen met de klas
 
@@ -119,6 +121,8 @@ Bedrijven rekenen vaak met de kans per jaar en de schade in euro's. De **verwach
 
 ## Opdracht 6: risico's in Python (computer)
 
+Heb je thuis geen computer, reken **a** en **b** dan met de hand uit.
+
 ```python
 zorgen = [
     {"letter": "A", "kans": 3, "gevolg": 3},
@@ -156,3 +160,26 @@ for zorg in zorgen:
 **e.** Maak een nieuwe lijst `hoog` met alleen de letters van de zorgen met klasse hoog (gebruik `append`). Print de lijst.
 
 **f.** (extra) Voeg zorgen H, I en J uit opdracht 3 toe, met jouw cijfers. Klopt de volgorde met je lijst bij opdracht 3c?
+
+**g.** (extra) Stel dat je kans plus gevolg rekent in plaats van kans maal gevolg. Draait de volgorde van twee zorgen dan ooit om? Onderzoek het voor cijfers van 1 tot 3 en van 1 tot 5. ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Stel per zorg eerst alleen de vraag: hoe vaak?
+- **Opdracht 1, hint 2.** Vraag daarna: wie krijgt schade, en hoe snel is het hersteld?
+- **Opdracht 1, hint 3.** Bij b: kijk eerst welke kolom bij de kans hoort, dan welke rij.
+- **Opdracht 2, hint 1.** Zoek in de cijfertabel de regel die bij de zorg past, eerst bij kans.
+- **Opdracht 2, hint 2.** Bij c: wat kan iemand met dat account openen?
+- **Opdracht 3, hint 1.** Lees de cijfertabel van boven naar beneden en stop bij wat past.
+- **Opdracht 3, hint 2.** Bij c: zet eerst de letters met het hoogste getal op een rij.
+- **Opdracht 4, hint 1.** Vraag per zorg: kun je de kans of de schade kleiner maken?
+- **Opdracht 4, hint 2.** Wat kost die maatregel, vergeleken met de schade?
+- **Opdracht 4, hint 3.** Bij c: wat ben je na een diefstal kwijt, ook als de lijst versleuteld is?
+- **Opdracht 5, hint 1.** Vermenigvuldig per rij de kans met de schade.
+- **Opdracht 5, hint 2.** Bij b: reken eerst de nieuwe verwachte schade uit. Vergeet de kosten niet.
+- **Opdracht 5, hint 3.** Bij c: wat gebeurt er met de club in het jaar dat het wel brandt?
+- **Opdracht 6, hint 1.** Reken per zorg eerst `risico` uit en kijk daarna wat `klasse` ervan maakt.
+- **Opdracht 6, hint 2.** Bij d en e: wat moet je onthouden terwijl de lus loopt?
+- **Opdracht 6, hint 3.** Bij g: zet voor een paar combinaties beide uitkomsten naast elkaar.

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---
 
-# Wat eerst?
+# Een risicoanalyse maken
 
-Een risicoanalyse maken
+Geld voor twee oplossingen. Welk probleem eerst?
 
 <!--
 Les N1.5. Vorige les: N1.4 (kwetsbaarheden in mensen). Volgende les: N2.1 (geheimschrift met één sleutel).
@@ -22,7 +22,7 @@ clicks: 1
 
 # 20 mensen, elk 5% kans. Kans op minstens één misser?
 
-Ongeveer. Schrijf de letter op je wisbordje.
+Schat.
 
 <Keuze :opties="['5%', '20%', '64%', '100%']" :goed="2" />
 
@@ -36,7 +36,7 @@ Overgang: "Dat was de kans. Vandaag zetten we hem naast iets anders, en kiezen w
 
 ---
 
-# Je mag twee zorgen oplossen. Welke twee?
+# Je mag er twee oplossen. Schrijf twee letters.
 
 <RisicoMatrix :vast="0" />
 
@@ -51,7 +51,7 @@ Ik laat het bord met de stemmen staan voor slide 5.
 
 # Hoe vaak, en hoe erg? Geef elke zorg twee cijfers
 
-Kans: 1 zelden, 2 soms, 3 vaak. Gevolg: 1 klein, 2 middel, 3 groot.
+Opdracht 1a: alleen Kans, Gevolg en Reden.<br>Kans: 1 zelden, 2 soms, 3 vaak. Gevolg: 1 klein, 2 middel, 3 groot.
 
 <Timer :minuten="4" />
 
@@ -65,7 +65,7 @@ Ik leg nog niet uit wat de cijfers betekenen of dat je ze vermenigvuldigt. Ze do
 clicks: 4
 ---
 
-# Zet de zes zorgen in het raster
+# Waar komt elke zorg terecht?
 
 <RisicoMatrix />
 
@@ -100,9 +100,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Scoren: kans, gevolg en risico uitrekenen
-- Rangschikken: zorgen op volgorde, met reden
-- Kiezen: wat je met een risico doet
+- Kans, gevolg en risico uitrekenen
+- Zorgen op volgorde zetten, met reden
+- Kiezen wat je met een risico doet
 
 </Stagger>
 
@@ -117,7 +117,7 @@ Doel 1 controleer ik op slide 10, doel 2 op slide 12 en 15, doel 3 op slide 14 e
 clicks: 2
 ---
 
-# Kans en gevolg krijgen elk een cijfer van 1 tot 3
+# Kans en gevolg krijgen elk 1, 2 of 3
 
 <Schaal />
 
@@ -176,7 +176,7 @@ Heeft minder dan 80% het goed, dan laat ik de matrix van slide 5 zien bij klik 3
 clicks: 5
 ---
 
-# Zo geef je een risico een score en een reden
+# Zorg E: welke score, en waarom?
 
 <Denkstappen geval="Zorg E: een nepbericht 'van de bond' vraagt de zes trainers om hun inloggegevens van de trainersapp." :stappen="[
   { vraag: 'Het risico in een zin', antwoord: 'Als iemand een trainer misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.' },
@@ -230,7 +230,7 @@ Nog niet in deze les: welke maatregelen precies (dat is N2).
 clicks: 1
 ---
 
-# Iemand wijzigt het wedstrijdschema (risico 2). Wat past?
+# Iemand wijzigt het wedstrijdschema (risico 2). Wat doe je?
 
 <Keuze :opties="['Verkleinen met een dure beveiliging', 'Accepteren en in de gaten houden', 'Overdragen met een verzekering', 'Vermijden: de site opheffen']" :goed="1" />
 
@@ -263,16 +263,16 @@ Ik ga alleen verder als controle 5 goed ging.
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: 3a, 3b, 4a (A tot en met C), 4b
-- Vwo: 3a, 3b, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak 3a, 3b, 4a (A-C), 4b.
+- Vwo: maak 3a, 3b, 5a en 5b.
+- De eerste twee minuten werk je alleen.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 3a. Klaar? Opdracht 6.
+Lastig? Begin met 3a. Klaar? Maak 3c.<br>Thuis havo: 3c, 4a (D-F), 4c en 6. Thuis vwo: 3c, 4a, 4b, 5c, 5d en 6.
 
 </div>
 
@@ -280,14 +280,14 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3c; opdracht 6 vraagt een computer).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 5 min opdracht 3, 5 min opdracht 4a (zorg A tot en met C) en 4b. Vwo: 1 min opstarten, 4 min opdracht 3a en 3b, 6 min opdracht 5.
 -->
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
 1. Kans 2, gevolg 3: welk risico, welke klasse?
 2. Zet A, B en C in de volgorde van aanpakken
@@ -308,7 +308,7 @@ layout: end
 
 # Hoe maak je een risico kleiner?
 
-Volgende les: geheimschrift met één sleutel
+Volgende les: versleutelen met één sleutel
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op N2.1. Een van de risico's op de lijst van een club is dat iemand meeleest. Versleuteling is een maatregel daarvoor. De volgende les kijkt hoe goed je met één sleutel kunt versleutelen, en wanneer dat misgaat.
