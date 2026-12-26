@@ -176,7 +176,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 3.** Bij c: begin met een rij die al goed ligt.
 - **Opdracht 7, hint 1.** Bij a: hoe zet jij namen op volgorde?
 - **Opdracht 7, hint 2.** Bij b: neem twee gelijke getallen en één getal dat anders is.
-- **Opdracht 7, hint 3.** Zet het grootste getal vooraan. Tel dan de wissels van het algoritme.
+- **Opdracht 7, hint 3.** Probeer alle volgorden die je met die drie getallen kunt maken.
 
 <div style="page-break-before: always"></div>
 

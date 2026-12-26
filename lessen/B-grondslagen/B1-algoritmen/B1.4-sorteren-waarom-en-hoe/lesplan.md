@@ -74,7 +74,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 1. Elk tweetal legt de acht kaartjes in de volgorde van de slide op plek 0 tot en met 7. Regels: alleen twee kaartjes wisselen, de buur turft. Doel: van klein naar groot, met zo weinig mogelijk wissels.
 2. Vier minuten spelen. Wie klaar is, begint opnieuw en probeert het met minder. Helpende vragen: "Welk kaartje hoort op plek 0? Hoe weet je dat zeker?"
-3. Nabespreken: "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7: elke wissel zet hier één kaartje goed, en het laatste ligt vanzelf goed. Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
+3. Nabespreken: "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7. Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
 4. Twee tweetallen vertellen hun aanpak. Vraag door: "Hoe vond je de kleinste?" "Ik zag het." "Een computer ziet het niet in één keer. Hoe moet hij het doen?" Het kaartspel van D1.14: de kleinste tot nu toe.
 5. Slide 4: de zin van de klas. Geef dan de naam: sorteren door selectie, of selection sort.
 

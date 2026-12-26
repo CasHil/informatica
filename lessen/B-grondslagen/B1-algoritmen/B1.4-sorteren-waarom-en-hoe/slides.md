@@ -51,7 +51,7 @@ Mondeling: "En als diezelfde 1000 getallen door elkaar staan?" Binair kan niet, 
 ONTDEKKEN (0:03 tot 0:11). Tweetallen, setje van acht kaartjes, in deze volgorde op de plekken bovenaan het werkblad. Van klein naar groot.
 Vier minuten spelen. Wie klaar is: terug naar deze beginvolgorde en nog een keer, met minder wissels.
 Ik zeg niets over de aanpak. Hulpvragen: "Welk kaartje hoort op plek 0? Hoe weet je dat zeker?" "Is er een wissel waarna een kaartje meteen goed ligt?"
-Nabespreken (3 minuten): "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7: elke wissel zet hier één kaartje goed, en het laatste ligt vanzelf goed.
+Nabespreken (3 minuten): "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7.
 Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
 Twee tweetallen vertellen hun aanpak. Ik luister naar: de kleinste zoeken en op plek 0 zetten, dan de kleinste van de rest op plek 1.
 "Hoe vond je de kleinste?" "Ik zag het." "Een computer ziet het niet in één keer. Hoe moet hij het doen?" Het kaartspel van D1.14: de kleinste tot nu toe.
@@ -299,7 +299,7 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien: re
 - Havo: opdracht 2a en 5
 - Vwo: opdracht 3a, 3b en 6
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 7.
 
@@ -309,7 +309,7 @@ Thuis havo: 2b, 2c en 3. Thuis vwo: 2b, 2c, 3c, 4 en 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 3 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 5 een fout had, werkt eerst met mij aan opdracht 1.
 Alles op papier. Huiswerk havo: 2b, 2c en 3. Huiswerk vwo: 2b, 2c, 3c, 4 (computer) en 5.
 Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"

@@ -14,8 +14,6 @@ Beginvolgorde 61, 18, 4, 37, 12, 29, 85, 50. Het kan met **7 wissels**, en niet 
 | 6 | 50 (plek 7) | 5 en 7 | 4 12 18 29 37 50 85 61 |
 | 7 | 61 (plek 7) | 6 en 7 | 4 12 18 29 37 50 61 85 |
 
-Voor de docent: in deze beginvolgorde zet elke wissel precies één kaartje goed (de kaartjes vormen één cyclus van acht). Daarom is 7 het minimum.
-
 Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
 
 ## Opdracht 1
