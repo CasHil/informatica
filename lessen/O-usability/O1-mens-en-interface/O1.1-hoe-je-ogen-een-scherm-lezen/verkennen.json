@@ -3,7 +3,7 @@
     "component": "Opvallen",
     "slug": "opvallen-op-een-scherm",
     "titel": "Opvallen op een scherm",
-    "intro": "Bovenaan staat wat je zoekt tussen de donkerblauwe rondjes en vierkantjes. Zoek eerst zelf en klik dan op **Toon**. Met **Nieuwe ronde** krijg je een nieuw bord.",
+    "intro": "Wanneer zie je iets meteen, en wanneer zoek je? Bovenaan staat wat je zoekt. Zoek het en klik op **Toon**.",
     "begrippen": [
       {
         "term": "Kenmerk",
@@ -38,7 +38,7 @@
     "component": "Blikvenster",
     "slug": "het-scherpe-plekje-van-je-oog",
     "titel": "Het scherpe plekje van je oog",
-    "intro": "Alleen binnen de cirkel zie je scherp: zo groot is het scherpe plekje van je oog. Beweeg je muis over de pagina, of klik op **Speel blik af** om te zien hoe een blik beweegt.",
+    "intro": "Hoeveel van een scherm zie je tegelijk scherp? Alleen binnen de cirkel is het beeld scherp. Beweeg je muis of klik op **Speel blik af**.",
     "begrippen": [
       {
         "term": "Fixatie",
@@ -65,7 +65,7 @@
     "component": "Scanpad",
     "slug": "waar-je-eerst-kijkt",
     "titel": "Waar je eerst kijkt",
-    "intro": "Bij elke stap komt er een stip bij: waar de blik waarschijnlijk naartoe gaat. Onder de pagina staat de reden. Voorspel eerst zelf en klik dan op **Volgende**.",
+    "intro": "Waar kijkt iemand het eerst? Elke stap zet een stip op de pagina. Voorspel en klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Oogvolger",
@@ -74,7 +74,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst waar je het eerst kijkt. Klik daarna op **Volgende**.",
+        "vraag": "Voorspel eerst waar je het eerst kijkt. Klik daarna op **Start**.",
         "antwoord": "Stip 1 staat op de knop. Geel komt verder nergens op de pagina voor, dus de knop valt op."
       },
       {
@@ -92,7 +92,7 @@
     "component": "Groeperen",
     "slug": "nabijheid-en-gelijkheid",
     "titel": "Nabijheid en gelijkheid",
-    "intro": "Je ziet 24 stippen. Bij elke stap verandert alleen de afstand of de kleur, niet de stippen zelf. Voorspel wat je gaat zien en klik dan op **Volgende**.",
+    "intro": "Wanneer horen stippen bij elkaar? Je ziet 24 stippen. Voorspel wat verandert en klik op **Start**.",
     "begrippen": [
       {
         "term": "Nabijheid",
@@ -105,7 +105,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op **Volgende**.",
+        "vraag": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op **Start**.",
         "antwoord": "Zonder verschil in afstand zie je geen groepen. Bij stap 1 staan de stippen in een rij dicht bij elkaar en is er veel ruimte tussen de rijen, dus je ziet 4 rijen."
       },
       {
@@ -123,7 +123,7 @@
     "component": "Label",
     "slug": "labels-bij-velden",
     "titel": "Labels bij velden",
-    "intro": "Een label is de tekst die zegt wat je in een veld moet invullen. Bij welk veld hoort het label **Huisnummer**? Kijk eerst goed en klik dan op **Volgende**.",
+    "intro": "Bij welk veld hoort het label **Huisnummer**? Kijk naar het formulier. Klik daarna op **Start**.",
     "onderschriften": [
       "De velden staan op gelijke afstanden onder elkaar. Het label Huisnummer staat even ver van het veld erboven als van het veld eronder.",
       "Alleen de afstanden zijn veranderd: elk label staat nu vlak boven zijn eigen veld, en tussen de twee paren is meer ruimte. De tekst en de velden zijn hetzelfde gebleven."
@@ -134,7 +134,7 @@
         "antwoord": "Je weet het niet zeker: het label staat even ver van het veld erboven als van het veld eronder."
       },
       {
-        "vraag": "Klik op **Volgende**. Wat is er veranderd, en wat niet?",
+        "vraag": "Klik op **Start**. Wat is er veranderd, en wat niet?",
         "antwoord": "Alleen de afstand. Elk label staat nu vlak boven zijn eigen veld en er is meer ruimte tussen de twee paren. De tekst en de velden zijn precies hetzelfde."
       }
     ],
@@ -144,7 +144,7 @@
     "component": "Webwinkel",
     "slug": "visuele-hierarchie",
     "titel": "Visuele hiërarchie",
-    "intro": "Op deze productpagina is alles even groot, even grijs en even ver uit elkaar. Bedenk drie veranderingen die de pagina beter maken. Klik dan op **Volgende**.",
+    "intro": "Welke drie veranderingen maken deze pagina duidelijk? Bedenk ze eerst. Klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Visuele hiërarchie",
@@ -157,7 +157,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Schrijf op wat je zou veranderen. Klik daarna op **Volgende**. Welke veranderingen zie je?",
+        "vraag": "Schrijf op wat je zou veranderen. Klik daarna op **Start**. Welke veranderingen zie je?",
         "antwoord": "De knop is groot en geel, de titel groter en dikgedrukt, en de prijs staat dicht bij de titel. Het lettertje onderaan is klein en grijs, want het is minder belangrijk."
       },
       {

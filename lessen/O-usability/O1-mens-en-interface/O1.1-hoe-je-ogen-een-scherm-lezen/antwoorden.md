@@ -67,6 +67,8 @@ Opdracht 2 rekent met 2 cm (26 keer), deze opdracht met 2,09 cm (bijna 25 keer).
 
 Eigen antwoord. Goed is een voorspelling met bij elk nummer een kenmerk (kleur, grootte, beweging, afstand) en een eerlijke vergelijking met wat de buur nog wist. Het model voorspelt wat meestal opvalt. Wijkt de buur af, dan komt dat vaak door wat die zocht.
 
+**d.** Ja. Het verschil kan te klein zijn, zoals een knop die maar een beetje groter is. Ook goed: op een scherm waar alles van elkaar verschilt, valt geen enkel element op.
+
 ## Exit-ticket
 
 1. Doel 1. Alleen het scherpe plekje van je oog (ongeveer 2 graden) ziet scherp. Daarom springt je blik steeds naar een nieuwe plek en staat daar even stil. Veelgemaakte antwoorden: "je ogen glijden over het scherm" en "je ziet het hele scherm scherp, maar traag".

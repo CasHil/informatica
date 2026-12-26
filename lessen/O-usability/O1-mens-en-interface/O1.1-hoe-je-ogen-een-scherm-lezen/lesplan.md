@@ -96,15 +96,7 @@ Tel hardop de seconden en zet per ronde de tijd op het bord. Ronde 1 tot en met 
 
 **Slide 15, 4 minuten.** Een productpagina van een fietswinkel. Zeg eerst: "Dit is een voorspelling uit het model, geen meting." Eén klik per fixatie. Gebruik steeds dezelfde drie vragen: "Wat is anders?", "Waar is het scherp?" en "Wat hoort bij elkaar?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wat valt volgens jullie het eerst op: de titel, de foto of de knop?" Laat de klas met handen stemmen. |
-| 1 | "Wat is anders dan de rest? De knop is de enige gele vlek. Daar is mijn eerste fixatie." |
-| 2 | "Dan het grootste: de titel. Grootte valt op." |
-| 3 | "Wat staat vlak bij de titel? De prijs. Die hoort erbij, dus ik lees hem mee." |
-| 4 | "Dan het grote vlak links: de foto." |
-| 5 | "Terug naar rechts. De levering staat vlak boven de knop, dus die hoort bij de knop." |
-| 6 | "Waar kijkt niemand naar? Het menu en de retourregel: ze vallen niet op. Is dat erg? Ja, als de retour een reden is om te kopen." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -115,7 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 2 | Een knop lijkt niet op een knop: welke vraag? | A | voorkennis | Bespreek een voorbeeld uit F1.1 |
 | 2 | 7 | Welke zoektaak blijft snel met honderd elementen? | C (geel rondje tussen donkerblauwe) | 2 | Terug naar ronde 5 van het spel |
 | 3 | 10 | Wat doet je oog bij een regel tekst? | B (springt, staat stil) | 1 | Herhaal **Speel blik af** en de duimtest |
-| 4 | 13 | Een label staat tussen twee velden. Wat doe je? | D (dichter bij eigen veld) | 3 | Terug naar de stippen, klik 1 en 2 |
+| 4 | 13 | Een prijs staat tussen twee producten. Wat doe je? | D (dichter bij eigen product) | 3 | Terug naar de stippen, klik 1 en 2 |
 | 5 | 14 | Iemand meet waar één leerling op een webshop keek. Is die meting een model? | Nee (één meting, geen vereenvoudigd plaatje) | 1 en 2 | Herhaal de definitie op slide 14 en vergelijk met het oogmodel |
 | 6 | 16 | Drie veranderingen voor de pagina | Kleur of grootte, én afstand | 2 en 3 | Doe klassikaal een tweede pagina op het bord |
 
@@ -125,7 +117,7 @@ Wat een fout antwoord betekent:
 - Moment 2, B: de leerling denkt dat elk verschil opvalt. Een spiegelbeeld moet je zoeken.
 - Moment 3, A: de leerling voelt de blik als glijden. Het brein maakt er één beeld van.
 - Moment 3, D: de leerling denkt dat de hele regel scherp is. Doe de duimtest opnieuw.
-- Moment 4, A of B: de leerling denkt dat het label moet opvallen. Opvallen is iets anders dan bij elkaar horen.
+- Moment 4, A of B: de leerling denkt dat de prijs moet opvallen. Opvallen is iets anders dan bij elkaar horen.
 - Moment 5, Ja: de leerling verwart een losse meting (de werkelijkheid zelf) met een model waarmee je voorspelt.
 - Moment 6, alleen "kleuren toevoegen": vraag welk ene element de kleur krijgt.
 
@@ -135,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 9 minuten.** Begin pas als moment 3 tot en met 6 goed gingen. Zo niet, doe opdracht 2 dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Wat niet af is, en opdracht 1, maken ze thuis (samen ongeveer 15 minuten).
+De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Havo en vwo maken thuis opdracht 1 en wat niet af is (samen ongeveer 15 minuten).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -183,7 +175,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een liniaal per leerling. Vwo: een rekenmachine voor opdracht 3.
 - Slide 4 (zoekspel) en slide 9 (blikdemo) zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Er zijn geen echte merken gebruikt (Fietsdorp, Sportclub Noord).

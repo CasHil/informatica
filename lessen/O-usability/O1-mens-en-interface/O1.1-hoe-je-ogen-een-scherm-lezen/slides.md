@@ -9,7 +9,7 @@ layout: cover
 
 # Hoe je ogen een scherm lezen
 
-Mens en interface
+Waarom zie je de ene knop meteen en de andere niet?
 
 <!--
 Les O1.1, de eerste les van keuzethema O Usability. Vorige les: F1.3 (kern), of een andere les in het keuzegedeelte. Volgende les: O1.2 Geheugen en aandacht van de gebruiker.
@@ -85,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom je blik springt, in twee zinnen
-- Voorspellen wat opvalt: zoeken of direct
-- Een pagina verbeteren met afstand en kleur
+- Uitleggen waarom je blik steeds springt
+- Voorspellen wat je meteen ziet
+- Een pagina beter maken met afstand en kleur
 
 </Stagger>
 
@@ -193,15 +193,15 @@ Verbinding: koppel aan F1.1, het formulier dat niet duidelijk was. In F1 zagen w
 clicks: 1
 ---
 
-# Een label staat tussen twee velden. Wat doe je?
+# Een prijs staat tussen twee producten. Wat doe je?
 
-<Keuze :opties="['Het label groter maken', 'Een kleur aan het label geven', 'De velden kleiner maken', 'Het label dichter bij zijn eigen veld zetten']" :goed="3" />
+<Keuze :opties="['De prijs groter maken', 'De prijs een kleur geven', 'De foto\'s kleiner maken', 'De prijs dichter bij zijn eigen product zetten']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:29, doel 3). Wisbordjes omhoog, en dan pas klik ik.
 Goed: D. Afstand bepaalt de groep.
-Wie A of B kiest, denkt dat een label opvallen moet. Dat helpt niet bij het groeperen: terug naar de stippen, klik 1 en 2.
-Wie C kiest: grootte van de velden maakt de afstand tot het label niet kleiner.
+Wie A of B kiest, denkt dat de prijs moet opvallen. Dat helpt niet bij het groeperen: terug naar de stippen, klik 1 en 2.
+Wie C kiest: kleinere foto's zetten de prijs niet dichter bij het goede product.
 -->
 
 ---
@@ -264,22 +264,18 @@ Wie alleen "kleuren toevoegen" schrijft: "Als alles kleur heeft, valt niets op."
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 4 en 5
-- Vwo: opdracht 2, 3, 4 en 6
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo maakt nu opdracht 2, 4 en 5.
+- Vwo maakt nu opdracht 2, 3, 4 en 6.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Wat niet af is, maak je thuis.
-
-</div>
+Thuis havo en vwo: opdracht 1 en wat niet af is. Klaar? Opdracht 7.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 tot en met 6 goed gingen.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo en vwo beginnen allebei met opdracht 2 (de duim). Havo daarna 4 (formulier) en 5 (aanmeldscherm). Vwo daarna 3 (rekenen met de hoek), 4 en 6.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 6 fout had, werkt eerst met mij aan opdracht 2. Wie controle 2 lastig vond, begint met opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 1 en wat niet af is, zijn huiswerk. Opdracht 7 is extra.
