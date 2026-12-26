@@ -98,5 +98,5 @@ De eenheid (cm) en het meetmiddel (liniaal) horen bij de meting. Zonder eenheid 
 ## Exit-ticket
 
 1. (R) Doel 1. De uitlening, met bijvoorbeeld de uitleendatum of de inleverdatum. Veelgemaakte fout: de lener of het boek als gebeurtenis noemen.
-2. (T1) Doel 2. Het boek. Veelgemaakte fout: de uitlening (maar het boek was ook gescheurd bij de vorige lener).
+2. (T1) Doel 2. Het boek. Veelgemaakte fout: de uitlening (maar als die voorbij is, is de kaft nog steeds gescheurd).
 3. (T2) Doel 3. De tijd waarop de step terugkwam. Veelgemaakte fout: een gegeven dat al in de tekst staat, zoals 15:00 of de naam. Vraag dan: "Staat het in de tekst?"

@@ -134,14 +134,12 @@ Kies een hobby, een club of een app die je goed kent.
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Een gegeven is één feit, zoals een naam, een tijd of een nummer. Lees elke zin nog een keer.
-- **Opdracht 1, hint 2.** Neem 8:15. Zegt die tijd iets over Noor zelf, of alleen over deze ene keer lenen?
 - **Opdracht 2, hint 1.** Zoek eerst wie er iets doet, welk voorwerp er is en wat er gebeurt.
-- **Opdracht 2, hint 2.** Voor welk doel kijk je? Je wilt alleen weten welke zaal wanneer vol is.
+- **Opdracht 2, hint 2.** Bij c: lees het doel nog eens. Naar welke gegevens op je kaarten vraagt het?
 - **Opdracht 3, hint 1.** Er is meer dan één gebeurtenis of persoon. Wie doet er iets, en wat gebeurt er op dinsdag?
 - **Opdracht 3, hint 2.** Daan is een lid: dat is één kaart. Wat gebeurt er op dinsdag, en wat doet Daan daar?
 - **Opdracht 4, hint 1.** Wat moet er gebeurd zijn, zodat je weet dat iemand betaald heeft?
-- **Opdracht 4, hint 2.** Betalen is een gebeurtenis. Vraag jezelf af: wie, wanneer, hoeveel en waarvoor?
-- **Opdracht 5, hint 1.** Wat doet Noor elke ochtend? Dat is ook een ding.
+- **Opdracht 4, hint 2.** Bij b: kijk naar de kaart Reservering van opdracht 2. Wat voor gegevens staan daarop?
+- **Opdracht 5, hint 1.** Bij a: kijk ook naar wat er gebeurt, niet alleen naar wie en wat.
 - **Opdracht 5, hint 2.** Bij c: kun je met één meting zien dat een plant groeit?
-- **Opdracht 6, hint 1.** Bij d: denk aan iets wat nu geldt, maar vroeger anders kon zijn, zoals een prijs.
+- **Opdracht 6, hint 1.** Bij d: denk aan iets wat nu geldt, maar later anders kan zijn.

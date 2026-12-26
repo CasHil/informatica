@@ -98,7 +98,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, A of B: de leerling zet elk gegeven bij de persoon of het voorwerp. Vraag: "Is Sam 18:30?"
 - Moment 1, D: de pizzeria is er ook zonder reservering.
-- Moment 2, ja: de leerling zet gegevens van verschillende dingen op één kaart. Vraag: "Als iemand anders het boek morgen leent, wat blijft dan hetzelfde?"
+- Moment 2, ja: de leerling zet gegevens van verschillende dingen op één kaart. Vraag: "Als de uitlening voorbij is, wat klopt dan nog voor het boek?"
 - Moment 3, A of C: een gegeven van de gebeurtenis staat bij het voorwerp. Moment 3, D: een gegeven van de persoon staat bij het boek.
 - Moment 4, B of C: de leerling kijkt naar de tekst, niet naar het doel. Moment 4, D: half goed; de klas hoort bij de lener.
 
@@ -125,7 +125,7 @@ Huiswerk havo: wat niet af is van 3 en 4. Huiswerk vwo: 3c, 3d, 4 en 5d, ongevee
 
 **Slide 16, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij? (doel 1)
+1. Welke gebeurtenis zie je bij het lenen van een boek? Noem één gegeven dat erbij hoort. (doel 1)
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening? (doel 2, antwoord: boek)
 3. Yara huurt om 14:00 een step. Ze moet hem om 15:00 terugbrengen. Je wilt weten wie te laat is. Welk gegeven mist nog? (doel 3, antwoord: de tijd waarop de step terugkwam)
 

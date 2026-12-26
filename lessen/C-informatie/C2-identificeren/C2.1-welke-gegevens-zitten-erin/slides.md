@@ -12,7 +12,7 @@ layout: cover
 Welke gegevens zitten er in een verhaal?
 
 <!--
-Les C2.1. Vorige les: C1.1 Gegevens, informatie en doelen. Volgende les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven.
+Les C2.1. Vorige les: C1.1 Gegevens en informatie: wat is het verschil? Volgende les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven.
 Klaarleggen: wisbordjes en stiften, werkblad C2.1 (één per leerling, dubbelzijdig), exit-tickets.
 Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
 Geen computer nodig.
