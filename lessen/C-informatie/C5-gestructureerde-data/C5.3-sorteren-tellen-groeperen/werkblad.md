@@ -222,7 +222,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Zoek eerst de rijen van `WHERE`. Zet ze daarna pas op volgorde.
 - **Opdracht 2, hint 2.** Bij a begin je met `SELECT woonplaats, COUNT(*) AS aantal`.
 - **Opdracht 3, hint 1.** Stel drie vragen: welke rijen, per welke kolom een groep, wat wil je zien?
-- **Opdracht 3, hint 2.** Bij c en d staat "per". Die kolom zet je na `GROUP BY`.
+- **Opdracht 3, hint 2.** Bij c staat "elke", bij d "per". De kolom die daarna komt, zet je na `GROUP BY`.
 - **Opdracht 4, hint 1.** Kijk bij b naar de volgorde van de delen in het kader bovenaan.
 - **Opdracht 5, hint 1.** Wat staat er na "per" of "elke"? Daarop groepeer je.
 - **Opdracht 5, hint 2.** Bij a kies je eerst de onvoldoendes met `WHERE`. Daarna komt `GROUP BY`.

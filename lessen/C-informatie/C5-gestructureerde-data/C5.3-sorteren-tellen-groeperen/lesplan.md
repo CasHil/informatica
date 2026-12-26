@@ -46,7 +46,7 @@ Woorden: **ORDER BY**, **ASC** en **DESC** (oplopend en aflopend), **COUNT(\*)**
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten. Stap 1 tot en met 3 duren samen 13 minuten, met drie controlemomenten ertussen.
 
-> **Loopt de les uit?** Vraag controle 2 (slide 10) mondeling. Sla klik 5 op slide 13 over: `WHERE` kent de klas al. Kort het zelfstandig werken in tot 7 minuten: alleen 3 en 4a. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Vraag controle 2 (slide 10) mondeling. Sla klik 5 op slide 13 over: `WHERE` kent de klas al. Kort het zelfstandig werken in tot 7 minuten: alleen havo 3 en 4a, vwo 3c, 3d, 4b en 4c. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
