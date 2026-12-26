@@ -1,0 +1,196 @@
+{
+  "version": 3,
+  "sha": "adfa2668bf09e6914fa36689f52ea14801db038a",
+  "baseSha": "0e267fe0c96cd0a521e2bba584e3b342baa25a7d",
+  "preview": "https://pr-236.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "a list that only the build check reads.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/les/B1.1/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/les/B1.1/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/les/B1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/lesmodel/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/lesmodel/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/lesmodel/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
