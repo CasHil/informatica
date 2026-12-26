@@ -1,0 +1,2197 @@
+{
+  "version": 3,
+  "sha": "55f9c845293f4034be05ef0f0ec523801c4e1153",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-106.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of C5.1 opens with what the student learns",
+      "path": "/les/C5.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je bewaart gegevens in tabellen en zoekt er zelf in op.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je bewaart gegevens in tabellen en zoekt er zelf in op.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tabellen en hun verbanden"
+        }
+      ],
+      "path": "/dia/C5.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tabellen en hun verbanden"
+        }
+      ],
+      "path": "/dia/C5.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tabellen en hun verbanden"
+        }
+      ],
+      "path": "/dia/C5.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tabellen en hun verbanden"
+        }
+      ],
+      "path": "/dia/C5.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C4.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C4.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C4.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C4.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C4.6/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C4.6/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden C5.1: Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden C5.1: Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) In uitleningen staat alleen een boek_id. Je weet niet welk van de drie exemplaren is uitgeleend. Oplossing: een tabel exemplaren met exemplaar_id en boek_id. Een uitlening wijst dan naar een exemplaar_id in plaats van een boek_id."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) leerling_id, vak_id en datum samen: elke combinatie komt in deze tabel één keer voor. leerling_id en vak_id samen is niet genoeg, want Sam heeft twee cijfers voor Wiskunde. Het gaat mis als een leerling op één dag twee cijfers voor hetzelfde vak krijgt, bijvoorbeeld een toets en een herkansing."
+        }
+      ],
+      "path": "/les/C5.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden C5.1: Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden C5.1: Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) In uitleningen staat alleen een boek_id. Je weet niet welk van de drie exemplaren is uitgeleend. Oplossing: een tabel exemplaren met exemplaar_id en boek_id. Een uitlening wijst dan naar een exemplaar_id in plaats van een boek_id."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) leerling_id, vak_id en datum samen: elke combinatie komt in deze tabel één keer voor. leerling_id en vak_id samen is niet genoeg, want Sam heeft twee cijfers voor Wiskunde. Het gaat mis als een leerling op één dag twee cijfers voor hetzelfde vak krijgt, bijvoorbeeld een toets en een herkansing."
+        }
+      ],
+      "path": "/les/C5.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie (andere lessenreeks); in dit domein bouwt de les voort op C3.2 Representaties vergelijken"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken (andere lessenreeks); in dit domein bouwt de les voort op C3.2 De beste vorm voor je gegevens kiezen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C5.2 Vragen stellen met SELECT en WHERE"
+        },
+        {
+          "kind": "added",
+          "text": "C5.2 SQL: gegevens opzoeken met SELECT en WHERE"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "lijst van dictionaries, index en sleutel, for over een lijst (D1.13, D1.14, D1.16, D1.17)"
+        },
+        {
+          "kind": "removed",
+          "text": "gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2)"
+        },
+        {
+          "kind": "added",
+          "text": "lijst van dictionaries, index en sleutel, for over een lijst (D1.13, D1.14, D1.16, D1.17: lijsten en dictionaries)"
+        },
+        {
+          "kind": "added",
+          "text": "gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2: representaties)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket. In de les is geen computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Print opdracht 1 op een eigen blad, dan verklappen de drie tabellen niets."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift en een briefje voor het exit-ticket. In de les is geen computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 4 tot 79 min Zeg tot slide 9 niets over \"tabel\", \"sleutel\" of \"verwijzing\"."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4: deel het werkblad uit. Werkblad opdracht 1a in tweetallen: \"Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slides 4 tot 79 min Zeg tot slide 9 niets over \"primaire sleutel\" of \"verwijzing\". Het woord tabel mag."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4: deel alleen het blad met opdracht 1 uit. Werkblad opdracht 1a in tweetallen: \"Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op slide 9 zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Op slide 9 deel je de rest van het werkblad uit. Daar zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 3, 4a tot en met 4c, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 (computer nodig). Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 (computer nodig, behalve 6d)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 10 minuten, zonder computer: havo 4d, vwo 5c. Ook wat in de les niet af kwam, hoort erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Zelf opzoeken in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3 Zelf opzoeken in de les b en c in de les, a vervalt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Wat gaat er mis? overslaan a en b in de les, c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 Wat gaat er mis? overslaan a en b in de les, c huiswerk, d extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 voor."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 (sleutels en regels in een database) voor."
+        }
+      ],
+      "path": "/les/C5.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie (andere lessenreeks); in dit domein bouwt de les voort op C3.2 Representaties vergelijken"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken (andere lessenreeks); in dit domein bouwt de les voort op C3.2 De beste vorm voor je gegevens kiezen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C5.2 Vragen stellen met SELECT en WHERE"
+        },
+        {
+          "kind": "added",
+          "text": "C5.2 SQL: gegevens opzoeken met SELECT en WHERE"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "lijst van dictionaries, index en sleutel, for over een lijst (D1.13, D1.14, D1.16, D1.17)"
+        },
+        {
+          "kind": "removed",
+          "text": "gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2)"
+        },
+        {
+          "kind": "added",
+          "text": "lijst van dictionaries, index en sleutel, for over een lijst (D1.13, D1.14, D1.16, D1.17: lijsten en dictionaries)"
+        },
+        {
+          "kind": "added",
+          "text": "gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2: representaties)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket. In de les is geen computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Print opdracht 1 op een eigen blad, dan verklappen de drie tabellen niets."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift en een briefje voor het exit-ticket. In de les is geen computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 4 tot 79 min Zeg tot slide 9 niets over \"tabel\", \"sleutel\" of \"verwijzing\"."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4: deel het werkblad uit. Werkblad opdracht 1a in tweetallen: \"Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slides 4 tot 79 min Zeg tot slide 9 niets over \"primaire sleutel\" of \"verwijzing\". Het woord tabel mag."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4: deel alleen het blad met opdracht 1 uit. Werkblad opdracht 1a in tweetallen: \"Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op slide 9 zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Op slide 9 deel je de rest van het werkblad uit. Daar zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 3, 4a tot en met 4c, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 (computer nodig). Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 (computer nodig, behalve 6d)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 10 minuten, zonder computer: havo 4d, vwo 5c. Ook wat in de les niet af kwam, hoort erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Zelf opzoeken in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3 Zelf opzoeken in de les b en c in de les, a vervalt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Wat gaat er mis? overslaan a en b in de les, c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 Wat gaat er mis? overslaan a en b in de les, c huiswerk, d extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 voor."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 (sleutels en regels in een database) voor."
+        }
+      ],
+      "path": "/les/C5.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad C5.1: Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad C5.1: Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij de opdrachten gebruik je deze drie tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bewaart gegevens in tabellen en zoekt er zelf in op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1: één grote lijst"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is dezelfde school, maar nu staat alles in één lijst. Elke regel is één cijfer, met de naam en woonplaats van de leerling en het vak met de docent."
+        },
+        {
+          "kind": "added",
+          "text": "nr voornaam woonplaats vak docent cijfer"
+        },
+        {
+          "kind": "added",
+          "text": "1 Sam Zeist Wiskunde Smit 6.5"
+        },
+        {
+          "kind": "added",
+          "text": "2 Sam Zeist Engels Bakker 7.0"
+        },
+        {
+          "kind": "added",
+          "text": "3 Sam Zeist Informatica Visser 8.0"
+        },
+        {
+          "kind": "added",
+          "text": "4 Noor Utrecht Wiskunde Smit 8.5"
+        },
+        {
+          "kind": "added",
+          "text": "5 Noor Utrecht Engels Bakker 9.0"
+        },
+        {
+          "kind": "added",
+          "text": "6 Noor Utrecht Informatica Visser 7.5"
+        },
+        {
+          "kind": "added",
+          "text": "7 Daan Utrecht Wiskunde Smit 4.5"
+        },
+        {
+          "kind": "added",
+          "text": "8 Daan Utrecht Engels Bakker 6.0"
+        },
+        {
+          "kind": "added",
+          "text": "9 Daan Utrecht Informatica Visser 7.0"
+        },
+        {
+          "kind": "added",
+          "text": "10 Yara Bunnik Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "added",
+          "text": "11 Yara Bunnik Informatica Visser 9.5"
+        },
+        {
+          "kind": "added",
+          "text": "12 Milan Zeist Wiskunde Smit 5.0"
+        },
+        {
+          "kind": "added",
+          "text": "13 Milan Zeist Engels Bakker 5.5"
+        },
+        {
+          "kind": "added",
+          "text": "14 Milan Zeist Informatica Visser 6.5"
+        },
+        {
+          "kind": "added",
+          "text": "15 Lotte Utrecht Wiskunde Smit 9.0"
+        },
+        {
+          "kind": "added",
+          "text": "16 Lotte Utrecht Engels Bakker 8.0"
+        },
+        {
+          "kind": "added",
+          "text": "17 Ravi Bunnik Engels Bakker 4.0"
+        },
+        {
+          "kind": "added",
+          "text": "18 Ravi Bunnik Informatica Visser 6.0"
+        },
+        {
+          "kind": "added",
+          "text": "19 Sam Zeist Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "added",
+          "text": "20 Daan Utrecht Wiskunde Smit 6.0"
+        },
+        {
+          "kind": "added",
+          "text": "21 Milan Zeist Wiskunde Smit 5.5"
+        },
+        {
+          "kind": "added",
+          "text": "22 Lotte Utrecht Wiskunde Smit 8.0"
+        },
+        {
+          "kind": "added",
+          "text": "23 Noor Utrecht Informatica Visser 8.5"
+        },
+        {
+          "kind": "added",
+          "text": "24 Ravi Bunnik Informatica Visser 5.0"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Sam verhuist naar Bunnik. Bij welke regels moet je de woonplaats aanpassen? Schrijf de nummers op."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Smit stopt. De nieuwe docent wiskunde heet De Vries. Bij hoeveel regels pas je de docent aan? .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Je vergeet bij het aanpassen één regel van Sam. Waarom is dat een probleem?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "De drie tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "Bij de opdrachten hierna gebruik je deze drie tabellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 1: één grote lijst"
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is dezelfde school, maar nu staat alles in één lijst. Elke regel is één cijfer, met de naam en woonplaats van de leerling en het vak met de docent."
+        },
+        {
+          "kind": "removed",
+          "text": "nr voornaam woonplaats vak docent cijfer"
+        },
+        {
+          "kind": "removed",
+          "text": "1 Sam Zeist Wiskunde Smit 6.5"
+        },
+        {
+          "kind": "removed",
+          "text": "2 Sam Zeist Engels Bakker 7.0"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Sam Zeist Informatica Visser 8.0"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Noor Utrecht Wiskunde Smit 8.5"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Noor Utrecht Engels Bakker 9.0"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Noor Utrecht Informatica Visser 7.5"
+        },
+        {
+          "kind": "removed",
+          "text": "7 Daan Utrecht Wiskunde Smit 4.5"
+        },
+        {
+          "kind": "removed",
+          "text": "8 Daan Utrecht Engels Bakker 6.0"
+        },
+        {
+          "kind": "removed",
+          "text": "9 Daan Utrecht Informatica Visser 7.0"
+        },
+        {
+          "kind": "removed",
+          "text": "10 Yara Bunnik Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "removed",
+          "text": "11 Yara Bunnik Informatica Visser 9.5"
+        },
+        {
+          "kind": "removed",
+          "text": "12 Milan Zeist Wiskunde Smit 5.0"
+        },
+        {
+          "kind": "removed",
+          "text": "13 Milan Zeist Engels Bakker 5.5"
+        },
+        {
+          "kind": "removed",
+          "text": "14 Milan Zeist Informatica Visser 6.5"
+        },
+        {
+          "kind": "removed",
+          "text": "15 Lotte Utrecht Wiskunde Smit 9.0"
+        },
+        {
+          "kind": "removed",
+          "text": "16 Lotte Utrecht Engels Bakker 8.0"
+        },
+        {
+          "kind": "removed",
+          "text": "17 Ravi Bunnik Engels Bakker 4.0"
+        },
+        {
+          "kind": "removed",
+          "text": "18 Ravi Bunnik Informatica Visser 6.0"
+        },
+        {
+          "kind": "removed",
+          "text": "19 Sam Zeist Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "removed",
+          "text": "20 Daan Utrecht Wiskunde Smit 6.0"
+        },
+        {
+          "kind": "removed",
+          "text": "21 Milan Zeist Wiskunde Smit 5.5"
+        },
+        {
+          "kind": "removed",
+          "text": "22 Lotte Utrecht Wiskunde Smit 8.0"
+        },
+        {
+          "kind": "removed",
+          "text": "23 Noor Utrecht Informatica Visser 8.5"
+        },
+        {
+          "kind": "removed",
+          "text": "24 Ravi Bunnik Informatica Visser 5.0"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Sam verhuist naar Bunnik. Bij welke regels moet je de woonplaats aanpassen? Schrijf de nummers op."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Smit stopt. De nieuwe docent wiskunde heet De Vries. Bij hoeveel regels pas je de docent aan?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je vergeet bij het aanpassen één regel van Sam. Waarom is dat een probleem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij in de tabellen bovenaan."
+        },
+        {
+          "kind": "removed",
+          "text": "Zo zoek je een verwijzing op. Pak het nummer. Zoek het op in de eerste kolom van de andere tabel. Lees die rij."
+        },
+        {
+          "kind": "added",
+          "text": "In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij in de drie tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "Zo zoek je een verwijzing op. Pak het nummer. Zoek het op in de kolom met de primaire sleutel van de andere tabel. Hier is dat de eerste kolom. Lees die rij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noor heeft leerling_id 2. Welke cijfer_id's horen bij Noor?"
+        },
+        {
+          "kind": "added",
+          "text": "Noor heeft leerling_id 2. Welke cijfer_id's horen bij Noor? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt het. Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt het. Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding. Begin bijvoorbeeld met boeken: boek_id, titel, schrijver."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "jouw ontwerp: .............. grote lijst: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) De bibliotheek koopt drie exemplaren van hetzelfde boek. Wat past er niet meer in jouw ontwerp? Hoe los je het op?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print dit programma? Voorspel eerst en voer het daarna uit."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf eerst op wat dit programma print. Voer het daarna uit."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Stel dat de kolom cijfer_id niet bestaat. Welke andere kolommen samen wijzen dan precies één rij aan? Bestaat er een geval waarin ook dat misgaat? Dit kan zonder computer."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk eerst alleen in de kolom voornaam. Lees tot en met de laatste regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: in welke kolom zie je of een regel bij wiskunde hoort?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zoek eerst de rij van het cijfer in de tabel cijfers. Welke twee nummers staan daar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij cijfer 11 is leerling_id 4. Zoek 4 op in de tabel leerlingen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Doe dezelfde stappen als bij opdracht 2: nummer pakken, sleutel zoeken, rij lezen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: loop de kolom leerling_id van cijfers af en zoek elke 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Over welke drie soorten dingen wil de bibliotheek iets bewaren?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Kijk bij c naar de uitlening. Met welke nummers wijs je het lid en het boek aan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. In welke tabel staat de woonplaats van een lid? Hoe vaak staat het lid daarin?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: probeer bij die uitlening het lid op te zoeken. Wat vind je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Elke regel van de lijst is een dictionary. Gebruik de sleutel \"leerling_id\"."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: zoek twee rijen met dezelfde leerling en hetzelfde vak. Waarin verschillen ze?"
+        }
+      ],
+      "path": "/les/C5.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad C5.1: Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad C5.1: Databases: tabellen en hun verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij de opdrachten gebruik je deze drie tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bewaart gegevens in tabellen en zoekt er zelf in op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1: één grote lijst"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is dezelfde school, maar nu staat alles in één lijst. Elke regel is één cijfer, met de naam en woonplaats van de leerling en het vak met de docent."
+        },
+        {
+          "kind": "added",
+          "text": "nr voornaam woonplaats vak docent cijfer"
+        },
+        {
+          "kind": "added",
+          "text": "1 Sam Zeist Wiskunde Smit 6.5"
+        },
+        {
+          "kind": "added",
+          "text": "2 Sam Zeist Engels Bakker 7.0"
+        },
+        {
+          "kind": "added",
+          "text": "3 Sam Zeist Informatica Visser 8.0"
+        },
+        {
+          "kind": "added",
+          "text": "4 Noor Utrecht Wiskunde Smit 8.5"
+        },
+        {
+          "kind": "added",
+          "text": "5 Noor Utrecht Engels Bakker 9.0"
+        },
+        {
+          "kind": "added",
+          "text": "6 Noor Utrecht Informatica Visser 7.5"
+        },
+        {
+          "kind": "added",
+          "text": "7 Daan Utrecht Wiskunde Smit 4.5"
+        },
+        {
+          "kind": "added",
+          "text": "8 Daan Utrecht Engels Bakker 6.0"
+        },
+        {
+          "kind": "added",
+          "text": "9 Daan Utrecht Informatica Visser 7.0"
+        },
+        {
+          "kind": "added",
+          "text": "10 Yara Bunnik Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "added",
+          "text": "11 Yara Bunnik Informatica Visser 9.5"
+        },
+        {
+          "kind": "added",
+          "text": "12 Milan Zeist Wiskunde Smit 5.0"
+        },
+        {
+          "kind": "added",
+          "text": "13 Milan Zeist Engels Bakker 5.5"
+        },
+        {
+          "kind": "added",
+          "text": "14 Milan Zeist Informatica Visser 6.5"
+        },
+        {
+          "kind": "added",
+          "text": "15 Lotte Utrecht Wiskunde Smit 9.0"
+        },
+        {
+          "kind": "added",
+          "text": "16 Lotte Utrecht Engels Bakker 8.0"
+        },
+        {
+          "kind": "added",
+          "text": "17 Ravi Bunnik Engels Bakker 4.0"
+        },
+        {
+          "kind": "added",
+          "text": "18 Ravi Bunnik Informatica Visser 6.0"
+        },
+        {
+          "kind": "added",
+          "text": "19 Sam Zeist Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "added",
+          "text": "20 Daan Utrecht Wiskunde Smit 6.0"
+        },
+        {
+          "kind": "added",
+          "text": "21 Milan Zeist Wiskunde Smit 5.5"
+        },
+        {
+          "kind": "added",
+          "text": "22 Lotte Utrecht Wiskunde Smit 8.0"
+        },
+        {
+          "kind": "added",
+          "text": "23 Noor Utrecht Informatica Visser 8.5"
+        },
+        {
+          "kind": "added",
+          "text": "24 Ravi Bunnik Informatica Visser 5.0"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Sam verhuist naar Bunnik. Bij welke regels moet je de woonplaats aanpassen? Schrijf de nummers op."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Smit stopt. De nieuwe docent wiskunde heet De Vries. Bij hoeveel regels pas je de docent aan? .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Je vergeet bij het aanpassen één regel van Sam. Waarom is dat een probleem?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "De drie tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "Bij de opdrachten hierna gebruik je deze drie tabellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 1: één grote lijst"
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is dezelfde school, maar nu staat alles in één lijst. Elke regel is één cijfer, met de naam en woonplaats van de leerling en het vak met de docent."
+        },
+        {
+          "kind": "removed",
+          "text": "nr voornaam woonplaats vak docent cijfer"
+        },
+        {
+          "kind": "removed",
+          "text": "1 Sam Zeist Wiskunde Smit 6.5"
+        },
+        {
+          "kind": "removed",
+          "text": "2 Sam Zeist Engels Bakker 7.0"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Sam Zeist Informatica Visser 8.0"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Noor Utrecht Wiskunde Smit 8.5"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Noor Utrecht Engels Bakker 9.0"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Noor Utrecht Informatica Visser 7.5"
+        },
+        {
+          "kind": "removed",
+          "text": "7 Daan Utrecht Wiskunde Smit 4.5"
+        },
+        {
+          "kind": "removed",
+          "text": "8 Daan Utrecht Engels Bakker 6.0"
+        },
+        {
+          "kind": "removed",
+          "text": "9 Daan Utrecht Informatica Visser 7.0"
+        },
+        {
+          "kind": "removed",
+          "text": "10 Yara Bunnik Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "removed",
+          "text": "11 Yara Bunnik Informatica Visser 9.5"
+        },
+        {
+          "kind": "removed",
+          "text": "12 Milan Zeist Wiskunde Smit 5.0"
+        },
+        {
+          "kind": "removed",
+          "text": "13 Milan Zeist Engels Bakker 5.5"
+        },
+        {
+          "kind": "removed",
+          "text": "14 Milan Zeist Informatica Visser 6.5"
+        },
+        {
+          "kind": "removed",
+          "text": "15 Lotte Utrecht Wiskunde Smit 9.0"
+        },
+        {
+          "kind": "removed",
+          "text": "16 Lotte Utrecht Engels Bakker 8.0"
+        },
+        {
+          "kind": "removed",
+          "text": "17 Ravi Bunnik Engels Bakker 4.0"
+        },
+        {
+          "kind": "removed",
+          "text": "18 Ravi Bunnik Informatica Visser 6.0"
+        },
+        {
+          "kind": "removed",
+          "text": "19 Sam Zeist Wiskunde Smit 7.5"
+        },
+        {
+          "kind": "removed",
+          "text": "20 Daan Utrecht Wiskunde Smit 6.0"
+        },
+        {
+          "kind": "removed",
+          "text": "21 Milan Zeist Wiskunde Smit 5.5"
+        },
+        {
+          "kind": "removed",
+          "text": "22 Lotte Utrecht Wiskunde Smit 8.0"
+        },
+        {
+          "kind": "removed",
+          "text": "23 Noor Utrecht Informatica Visser 8.5"
+        },
+        {
+          "kind": "removed",
+          "text": "24 Ravi Bunnik Informatica Visser 5.0"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Sam verhuist naar Bunnik. Bij welke regels moet je de woonplaats aanpassen? Schrijf de nummers op."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Smit stopt. De nieuwe docent wiskunde heet De Vries. Bij hoeveel regels pas je de docent aan?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je vergeet bij het aanpassen één regel van Sam. Waarom is dat een probleem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij in de tabellen bovenaan."
+        },
+        {
+          "kind": "removed",
+          "text": "Zo zoek je een verwijzing op. Pak het nummer. Zoek het op in de eerste kolom van de andere tabel. Lees die rij."
+        },
+        {
+          "kind": "added",
+          "text": "In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij in de drie tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "Zo zoek je een verwijzing op. Pak het nummer. Zoek het op in de kolom met de primaire sleutel van de andere tabel. Hier is dat de eerste kolom. Lees die rij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noor heeft leerling_id 2. Welke cijfer_id's horen bij Noor?"
+        },
+        {
+          "kind": "added",
+          "text": "Noor heeft leerling_id 2. Welke cijfer_id's horen bij Noor? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt het. Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt het. Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding. Begin bijvoorbeeld met boeken: boek_id, titel, schrijver."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "jouw ontwerp: .............. grote lijst: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) De bibliotheek koopt drie exemplaren van hetzelfde boek. Wat past er niet meer in jouw ontwerp? Hoe los je het op?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print dit programma? Voorspel eerst en voer het daarna uit."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf eerst op wat dit programma print. Voer het daarna uit."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Stel dat de kolom cijfer_id niet bestaat. Welke andere kolommen samen wijzen dan precies één rij aan? Bestaat er een geval waarin ook dat misgaat? Dit kan zonder computer."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk eerst alleen in de kolom voornaam. Lees tot en met de laatste regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: in welke kolom zie je of een regel bij wiskunde hoort?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zoek eerst de rij van het cijfer in de tabel cijfers. Welke twee nummers staan daar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij cijfer 11 is leerling_id 4. Zoek 4 op in de tabel leerlingen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Doe dezelfde stappen als bij opdracht 2: nummer pakken, sleutel zoeken, rij lezen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: loop de kolom leerling_id van cijfers af en zoek elke 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Over welke drie soorten dingen wil de bibliotheek iets bewaren?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Kijk bij c naar de uitlening. Met welke nummers wijs je het lid en het boek aan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. In welke tabel staat de woonplaats van een lid? Hoe vaak staat het lid daarin?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: probeer bij die uitlening het lid op te zoeken. Wat vind je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Elke regel van de lijst is een dictionary. Gebruik de sleutel \"leerling_id\"."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: zoek twee rijen met dezelfde leerling en hetzelfde vak. Waarin verschillen ze?"
+        }
+      ],
+      "path": "/les/C5.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C5.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en hun verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden"
+        }
+      ],
+      "path": "/les/C5.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
