@@ -152,7 +152,7 @@ Heeft minder dan 80% het goed, dan lees ik de vier onderdelen op slide 6 nog een
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: zeven onderdelen, samen 100 punten, elk met niveau 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht.
 Ik lees de zeven onderdelen op het werkblad in vier groepen. De afweging en de werking tellen het zwaarst (20 elk): er is geen goede verantwoording voor een programma dat niet werkt, en er is geen goed programma zonder dat je kunt zeggen waarom.
-Het cijfer is 1 + 9 × punten : 100. Alles op niveau 2 is een 7,0. Het beoordelingsmodel met de niveaus heb ik in het lesplan, en op het werkblad staat het in korte vorm.
+Het cijfer is 1 + 9 × punten : 100. Alles op niveau 2 is een 7,0. Op het werkblad wijs ik de tabellen aan: wat je voor niveau 2 laat zien, en daaronder niveau 1 en 3.
 Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school.
 Het gesprek (5 minuten, met twee regelvragen) hoort bij onderdeel 7: ik vraag je uit te leggen wat je hebt gebouwd. Thuiswerk blijft van jou: hulp om iets te begrijpen mag, code van een ander overnemen niet.
 -->
@@ -204,7 +204,7 @@ clicks: 5
 
 <div v-click>
 
-**Uren:** 1 kern en tests, 1 tweede versie, 1 tekst.
+**Uren (havo):** 1¾ kern en tests, ½ tweede versie, ¾ tekst en controle.
 
 </div>
 
@@ -214,7 +214,7 @@ Klik 1: "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwe
 Klik 2: "Dan de drie vragen. Blijven er dingen bestaan die veranderen? Ja: elk lid heeft een aanwezigheid die groeit. Gaan gegevens door een reeks bewerkingen? Nee, niet vooral. Vaste volgorde van stappen? Nee. Eén keer ja."
 Klik 3: "Dus objectgeoriënteerd, en ik zeg erbij waarom: elk lid heeft een toestand."
 Klik 4: "Wat kost het? Meer regels vooraf. En wat is het alternatief? Imperatief, met een lijst van dictionaries; voor tien leden kan dat ook, maar de regels over aanwezigheid staan dan verspreid. Ik schrijf beide op, want zonder nadeel heb ik hoogstens niveau 1."
-Klik 5: "Dan de uren. Ik heb drie uur. Eerste uur de kern met tests. Tweede uur de tweede versie. Derde uur de verantwoording en de controle. Ik zet erbij wanneer ik de kern aan jou laat zien: dat is mijlpaal 2."
+Klik 5: "Dan de uren. Ik heb drie uur. De kern met tests kost het meest: een uur en drie kwartier. De tweede versie is één functie: een half uur. Drie kwartier voor de tekst en de controle." Vwo rekent met 2 uur, drie kwartier en vijf kwartier.
 Ik geef geen volledige oplossing van het sportclub-probleem.
 -->
 
@@ -224,11 +224,11 @@ clicks: 1
 
 # Je hebt drie uur thuis. Welk plan past?
 
-<Keuze :opties="['Alles in het laatste uur', 'Eerst alle code, dan pas testen', 'De verantwoording na de inleverdatum', 'Uur 1 kern, uur 2 tweede versie, uur 3 tekst']" :goed="3" />
+<Keuze :opties="['Alles in het laatste uur', 'Eerst alle code, dan pas testen', 'De verantwoording na de inleverdatum', 'Eerst kern met tests, dan tweede versie, dan tekst']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:28 tot 0:30). Doel 3. Wisbordjes.
-Goed: D. Elke fase krijgt een eigen uur, en je test als je bouwt.
+Goed: D. Elke fase krijgt tijd, en de kern de meeste. Je test als je bouwt.
 Wie A kiest, plant geen marge: bij een fout is er geen tijd. Wie B kiest, test te laat (D2.5). Wie C kiest, vergeet de inleverdatum.
 Heeft minder dan 80% het goed, dan doe ik nog één keer de plankolom van het voorbeeld en vullen we de uren van het planblad samen met de klas in.
 Daarna naar het werkblad: het planblad.
@@ -277,11 +277,11 @@ Ik loop eerst langs wie bij een controle twijfelde.
 # Exit-ticket
 
 1. Schrijf je plan in drie zinnen
-2. Welke mijlpaal lever je wanneer in?
+2. Welke twee onderdelen tellen het zwaarst?
 
 <!--
 AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.
-Vraag 1 (doel 1 en 3): probleem, drie vragen, keuze, uren in drie zinnen. Vraag 2: de data van mijlpaal 2 en 3 (zie de inleverdata op het werkblad).
+Vraag 1 (doel 1 en 3): probleem, drie vragen, keuze, uren in drie zinnen. Vraag 2: de afweging en het programma werkt (doel 2). Ik noem daarna de data van mijlpaal 2 en 3.
 Mijlpaal 2: de kern draait en de tests staan, digitaal ingeleverd op de afgesproken datum; ik geef binnen drie werkdagen één opmerking. Mijlpaal 3: alles ingeleverd. Mijlpaal 4: ik plan het gesprek (5 minuten) en zeg wanneer.
 Laatste woord: je mag hulp vragen om iets te begrijpen; je code en je verantwoording zijn van jou. Mocht je vastlopen: mail me met je test en wat je al hebt geprobeerd, voor de tweede inleverdatum.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan bespreek ik de plannen apart met die leerlingen, voor mijlpaal 2.

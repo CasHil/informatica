@@ -11,7 +11,7 @@ Je kiest een probleem, bouwt een programma en legt uit waarom je dat paradigma k
 1. **De kern**: het programma, in het paradigma dat bij je probleem past.
 2. **Een tweede versie** in een ander paradigma: havo van één functie of methode, vwo van de kern. Minstens één van de twee versies is functioneel of objectgeoriënteerd.
 3. **De verantwoording**: havo één pagina, vwo anderhalve pagina. Zie "De verantwoording" verderop.
-4. **De tests**: in een eigen bestand of onder aan je programma, met de uitkomsten erbij. Een randgeval is een test op de grens, zoals een lege lijst.
+4. **De tests**: in een eigen bestand of onder aan je programma, met de uitkomsten erbij. Een randgeval is een test op de grens, zoals een lege lijst. Bijvoorbeeld: `assert gemiddelde([4, 6]) == 5`.
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ Paraaf mijlpaal 1: ......................
 
 ## De verantwoording
 
-Schrijf in deze volgorde, in je eigen woorden.
+Schrijf in deze volgorde, in je eigen woorden. De keuzekaarten van J2.1 zijn een voorbeeld van de vorm. Je criteria en je nadeel komen uit jouw eigen code: noem steeds de functie of methode waar je het ziet.
 
 1. **Het probleem.** Wat moet het programma doen? Welke van de drie vragen was ja, en waarom?
 2. **Mijn keuze.** Ik kies ...  omdat ...
@@ -168,13 +168,25 @@ Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en
 | --- | --- | --- | --- |
 | 1 | Probleem en keuze | 15 | De drie vragen zijn toegepast op jouw probleem en je keuze volgt daaruit |
 | 2 | De afweging in je verantwoording | 20 | Twee criteria met een reden, een echt nadeel en een alternatief |
-| 3 | Het programma werkt | 20 | Alle kerneisen werken in de gewone gevallen en de basiseisen zijn gehaald |
+| 3 | Het programma werkt | 20 | Alle kerneisen werken in de gewone gevallen en je haalt het minimum uit de tabel bovenaan |
 | 4 | Het paradigma echt gebruikt | 15 | Je wijst het kenmerk van het paradigma in je code aan |
 | 5 | Tests | 10 | Havo zes tests met één randgeval, vwo acht met twee; uitgevoerd, met de uitkomst erbij |
 | 6 | Vergelijking met de tweede versie | 10 | Dezelfde uitkomst en een verschil dat in de code te zien is; vwo ook de wijzigingstest |
 | 7 | Uitleg van je werk in een gesprek | 10 | Je legt in eigen woorden uit wat een regel doet en waarom hij er staat |
 
-In de tabel staat wat je voor niveau 2 laat zien. Een verantwoording zonder nadeel of alternatief haalt bij onderdeel 2 hoogstens niveau 1.
+In de tabel hierboven staat wat je voor niveau 2 laat zien. Een verantwoording zonder nadeel of alternatief haalt bij onderdeel 2 hoogstens niveau 1.
+
+Wat je voor niveau 1 en 3 laat zien, staat hieronder.
+
+| Onderdeel | 1 Begin | 3 Sterk (alles van niveau 2, en) |
+| --- | --- | --- |
+| 1 Probleem en keuze | Je beschrijft het probleem en de drie vragen, maar je keuze volgt er niet uit | Je zegt waar twee vragen ja krijgen of je twijfelt, en wat dat voor je keuze betekent |
+| 2 De afweging | Eén criterium met reden, of geen nadeel of alternatief | Je werkt uit wat het alternatief kost of oplevert. Vwo: je noemt ook wanneer je anders kiest |
+| 3 Het programma werkt | Niet alle kerneisen werken, of je haalt het minimum niet | Randgevallen en foute invoer gaan ook goed |
+| 4 Het paradigma echt gebruikt | Het lijkt op het paradigma, maar je gebruikt het kenmerk niet | Overal in je programma, en je noemt het kenmerk bij de naam |
+| 5 Tests | Alleen gewone gevallen, of niet alle tests uitgevoerd | De tests draaien ook op je tweede versie, en bij een fout zeg je waar je zoekt |
+| 6 Vergelijking | Je tweede versie werkt niet of geeft een andere uitkomst | Je vergelijkt met cijfers (regels, tests, tijd) en je conclusie klopt daarmee |
+| 7 Uitleg in het gesprek | Je zegt wat er staat, maar niet waarvoor | Je voorspelt wat er gebeurt als een regel of de invoer verandert |
 
 Cijfer = 1 + 9 × (punten : 100). Hoe zwaar het cijfer meetelt, staat in het PTA van je school.
 
@@ -206,4 +218,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Programma, hint 1.** Begin met de gegevens en eis 1. Test die voordat je aan eis 2 begint.
 - **Programma, hint 2.** Schrijf één functie of klasse, roep hem aan en print de uitkomst. Vergelijk met wat jij verwacht.
 - **Verantwoording, hint 1.** Weet je geen nadeel? Vraag je af wat iemand zegt die anders zou kiezen.
-- **Klaar met alles, hint 1.** Denk aan een eis met nieuwe soorten dingen, of met een nieuwe bewerking op alle gegevens.
+- **Klaar met alles, hint 1.** Welke eis zou je eerste versie op veel plekken raken?

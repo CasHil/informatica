@@ -76,7 +76,7 @@ Zeg erbij: "Beide programma's werken even goed. Het verschil zit alleen in de ve
 
 **Slides 6 en 7, 3 minuten.** Deel nu het werkblad uit. Vier dingen: de kern, een tweede versie, een verantwoording en tests. De regel: minstens één versie is functioneel of objectgeoriënteerd. Imperatief kan het best passen, als de tweede versie dat niet is. Bij de vijf problemen: het paradigma volgt uit de drie vragen; bij C en E zijn er twee verdedigbaar. Een eigen idee mag, na jouw goedkeuring.
 
-**Slide 9, 3 minuten.** Zeven onderdelen, samen 100 punten, elk op niveau 0 tot en met 3; niveau 2 is wat je van iedereen verwacht. Zeg: "Alles op niveau 2 is een 7,0." De afweging en de werking tellen het zwaarst. Noem ook het gesprek (onderdeel 7) en de regels over eigen werk; zeg of een AI-hulp mag.
+**Slide 9, 3 minuten.** Zeven onderdelen, samen 100 punten, elk op niveau 0 tot en met 3; niveau 2 is wat je van iedereen verwacht. Zeg: "Alles op niveau 2 is een 7,0." Wijs op het werkblad ook de tabel met niveau 1 en 3 aan. De afweging en de werking tellen het zwaarst. Noem ook het gesprek (onderdeel 7) en de regels over eigen werk; zeg of een AI-hulp mag.
 
 ### Het beoordelingsmodel
 
@@ -129,7 +129,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 9 minuten.** Begin pas als moment 3 en 4 goed gingen en mijlpaal 1 is afgetekend. Iedereen zet de gegevens in een programma, schrijft de eerste functie of klasse en één test. De eerste twee minuten werkt iedereen zonder hulp (dat is ook de tijd voor het opstarten); daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Wie klaar is, schrijft een tweede test. Wat niet af is, is huiswerk.
+**Slide 14, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Wie nog geen paraaf heeft, begint wel; teken de rest af tijdens het zelfstandig werken. Iedereen zet de gegevens in een programma, schrijft de eerste functie of klasse en één test. De eerste twee minuten werkt iedereen zonder hulp (dat is ook de tijd voor het opstarten); daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Wie klaar is, schrijft een tweede test. Wat niet af is, is huiswerk.
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou het planblad af. Vraag tijdens het rondlopen: "Hoe controleer je dat je eerste functie klopt?"
 
@@ -145,7 +145,7 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou het planblad af. Vraag tijde
 
 Wie thuis geen computer heeft, werkt op school; spreek bij mijlpaal 1 af wanneer.
 
-**Mijlpalen.** De school bepaalt de data; zet ze op het werkblad en noem ze bij het exit-ticket.
+**Mijlpalen.** De school bepaalt de data; zet ze op het werkblad en noem ze bij de afsluiting.
 
 | Mijlpaal | Wat je ziet | Wanneer |
 | --- | --- | --- |
@@ -166,7 +166,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 **Slide 15, 4 minuten.** Twee vragen op een briefje, met naam, inleveren bij de deur:
 
 1. Schrijf je plan in drie zinnen: probleem en drie vragen, keuze met reden, uren. (doel 1 en 3)
-2. Welke mijlpaal lever je wanneer in? (doel 2)
+2. Welke twee onderdelen tellen het zwaarst? (doel 2; goed: de afweging en het programma werkt)
 
 Na de les: vraag 1 met een plan dat klopt … %, keuze zonder reden … %, uren die niet optellen … %. Is minder dan 80% goed, bespreek die plannen dan apart vóór mijlpaal 2. Dit is de laatste les van het thema.
 
