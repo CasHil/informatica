@@ -4,8 +4,30 @@
   "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
   "preview": "https://pr-94.informatica-3ym.pages.dev",
   "problems": [],
-  "none": "only the text and drawings of the lessons change, not how the site works.",
-  "criteria": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of H1.1 opens with what the student learns",
+      "path": "/les/H1.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt in een verhaal wat je moet bewaren en hoe dat bij elkaar hoort.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt in een verhaal wat je moet bewaren en hoe dat bij elkaar hoort.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
   "pages": [
     {
       "spots": [
