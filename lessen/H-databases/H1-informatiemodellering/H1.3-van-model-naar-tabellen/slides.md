@@ -12,7 +12,7 @@ layout: cover
 Een database kent alleen tabellen
 
 <!--
-Les H1.3. Vorige les: H1.2 (een ER-diagram tekenen). Volgende les: H1.4 (dubbele gegevens voorkomen: normaliseren).
+Les H1.3. Vorige les: H1.2 (ER-diagram, je database tekenen). Volgende les: H1.4 (normaliseren, dubbele gegevens voorkomen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.3 (één per leerling), potloden en liniaal en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 -->
 
