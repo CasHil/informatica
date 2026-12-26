@@ -73,6 +73,14 @@ Een antwoord is goed als het bij elk apparaat de grens noemt, het werk benoemt (
 
 **d.** (T2) Een goed antwoord noemt: de grens (batterij van maanden of jaren, klein, goedkoop: energie telt het zwaarst), het werk (af en toe een kort berichtje, niet te verdelen), de keuze (één kern, lage klok, kleine instructieset, weinig geheugen), en liefst één afweging (bijvoorbeeld: een hogere klok kost veel meer energie). Een antwoord met "zo snel mogelijk" voor een fietsslot is niet goed.
 
+## Opdracht 7
+
+**a.** (I) Eén kern op 4 GHz: altijd 25. Vier kernen op 2 GHz: 50 × ((1 − p) + p : 4) = 50 − 37,5 × p. Gelijk aan 25 geeft p = 2/3 (ongeveer 0,67).
+
+**b.** (T2) Vier kernen op 2 GHz: 8 W. Eén kern op 4 GHz: 16 W. Even snel, maar de vier kernen gebruiken de helft. Die keuze is dan beter.
+
+**c.** (I) Nee. De tijd is 100 × ((1 − p) + p : 4). Zelfs bij p = 1 is dat 25, dus alleen even snel.
+
 ## Controlevragen en exit-ticket
 
 | Moment | Goed antwoord |

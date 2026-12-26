@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "kernen-en-kloksnelheid",
     "titel": "Kernen en kloksnelheid",
-    "intro": "Ontwerp een chip: kies een apparaat, een taak, het aantal kernen en de kloksnelheid. Rechts zie je hoe lang de taak duurt (één kern op 1 GHz doet er 100 over) en hoeveel vermogen de chip gebruikt. Met **Toon de beste drie** zie je welk ontwerp wint.",
+    "intro": "Welke chip is het snelst zonder te veel vermogen? Kies een apparaat, taak, kernen en kloksnelheid. **Toon de beste drie** laat de winnaars zien.",
     "opdrachten": [
       {
         "vraag": "Kies **telefoon** met de taak **goed te verdelen**. Probeer 16 kernen op 1 GHz en daarna 2 kernen op 2 GHz. Welke is sneller?",
@@ -48,7 +48,7 @@
     "dia": 11,
     "slug": "wet-van-moore",
     "titel": "De wet van Moore",
-    "intro": "Een chip bestaat uit piepkleine schakelaars: **transistors**. De wet van Moore zegt dat er ongeveer elke twee jaar twee keer zoveel op een chip passen. Klik op **Volgende** om acht chips van 1971 tot 2022 toe te voegen; de streep op een balk laat zien waar hij zou eindigen bij precies elke twee jaar verdubbelen.",
+    "intro": "Hoeveel transistors passen er nu op een chip? Transistors zijn piepkleine schakelaars. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel keer zoveel transistors heeft de chip van 2022 als die van 1971? Klik daarna door tot het einde.",

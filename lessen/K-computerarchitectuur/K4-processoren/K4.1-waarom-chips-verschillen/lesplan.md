@@ -53,7 +53,7 @@ Het langste stuk uitleg achter elkaar is slide 11 tot en met 13: 6 minuten, met 
 - C: verwart `BEWAAR` met rekenen.
 - D: gebruikt een instructie die niet bestaat.
 
-Heeft minder dan 80% het goed, laat slide 15 van K3.1 nog eens zien. Vraag daarna mondeling: "Waarom draait een programma voor een telefoon niet zomaar op een pc?" Machinecode hoort bij één soort processor (E1.5).
+Heeft minder dan 80% het goed, laat slide 15 van K3.1 nog eens zien. Vraag daarna mondeling: "Waarom draait een programma voor een telefoon niet zomaar op een pc?" Machinecode hoort bij één soort processor (E1.5, over machinecode).
 
 **Slide 3, 1 minuut.** Het overzicht: vandaag waarom chips verschillen, daarna de eindopdracht K4.2, en voor vwo K4.3. Zeg nog niet wat de chipkiezer laat zien.
 
@@ -94,11 +94,7 @@ Helpende vragen: "Waarom wint hier de langzame chip?", "Wat doen de andere kerne
 
 **Slide 9, 4 minuten.** Een slimme deurbel, de drie vragen, één klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de grens. Een deurbel hangt aan een batterij die maanden mee moet. Energie telt het zwaarst, en een hoge klok kost veel energie." |
-| 2 | "Dan het werk: een foto maken en versturen. Meestal één ding tegelijk. Extra kernen helpen niet; ze kosten alleen energie." |
-| 3 | "Dus kies ik één of twee kernen, een lage klok en een kleine instructieset. Dat is een afweging, geen formule." |
+De zinnen per klik staan in de notities.
 
 Vraag daarna: "Wat kies je anders bij een videodeurbel die live beeld verwerkt?" Meer kernen of een speciale chip voor beeld: dat werk is wel te verdelen.
 
@@ -108,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Thermometer die jaren op een knoopcel werkt: wat telt het zwaarst? | C (energie) | 1 | Slide 9, klik 1: eerst de grens |
+| 1 | 10 | Thermometer die jaren op een klein batterijtje werkt: wat telt het zwaarst? | C (energie) | 1 | Slide 9, klik 1: eerst de grens |
 | 2 | 14 | Alles gaat na elkaar en je verdubbelt de kernen. Wat gebeurt er? | D (bijna niets) | 1 en 2 | Ronde 3: 25 tegen 45,6 |
 | 2b | 14 | Zijn acht kernen hetzelfde als één kern met een acht keer zo hoge klok? (ja of nee) | Nee, acht kernen zijn acht processors naast elkaar | 1 en 2 | Slide 12: een hogere klok maakt één kern sneller en kost veel energie; slide 13: kernen werken naast elkaar |
 | 3 | 16 | Chip B heeft `MAAL`, chip A niet. Welke zin klopt? | A (korter, ingewikkelder chip) | 3 | De klokslagen op het bord: 6 tegen 5, en 6 tegen 7 |
@@ -132,7 +128,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 11 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders maak je eerst opdracht 2 samen af. Alles kan op papier; een rekenmachine mag.
 
-De route staat op de slide: havo maakt opdracht 2, 3a en 3b, vwo opdracht 3a, 3b, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+Havo maakt opdracht 2, 3a en 3b, vwo opdracht 3a, 3b, 4 en 5. De eerste twee minuten werkt iedereen alleen, daarna eerst de buur, dan jij. Wie klaar is, maakt opdracht 6 en daarna 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -142,8 +138,9 @@ De route staat op de slide: havo maakt opdracht 2, 3a en 3b, vwo opdracht 3a, 3b
 | 4 | verdieping | Waarom 64 kernen niet 64 keer zo snel zijn | extra | in de les |
 | 5 | verdieping | `MAAL` en klokslagen | extra | in de les |
 | 6 | synthese | Moore narekenen, een chip voor een fietsslot | huiswerk | huiswerk |
+| 7 | synthese | Wanneer zijn meer kernen even snel als een hoge klok? | extra | extra |
 
-Huiswerk: opdracht 3c en 6, plus wat niet af is (samen 15 tot 20 minuten). Wie bij controle 3 of 4 fout had, doet eerst met jou opdracht 2. Vraag tijdens het rondlopen: "Welke van de drie vragen gebruik je nu?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk: havo opdracht 3c en 6, vwo 2, 3c en 6, plus wat niet af is (samen 15 tot 20 minuten). Een computer is niet nodig. Wie bij controle 3 of 4 fout had, doet eerst met jou opdracht 2. Vraag tijdens het rondlopen: "Welke van de drie vragen gebruik je nu?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -162,7 +159,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 - **Havo:** kiezen en verklaren met de drie vragen, het verband tussen Moore, warmte en kernen, en een extra instructie als voorbeeld. Rij A van opdracht 3 is voorgedaan.
 - **Vwo:** daarbovenop rekenen met het model (opdracht 3), de grens van Amdahl (4: hoogstens 1 : (1 − p) keer zo snel) en de klokslagen van `MAAL` (5). Daarmee kan de leerling in K4.2 de verantwoording met getallen onderbouwen.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 6 en daarna 7.
 - **Meer steun nodig:** opdracht 3 met ook rij B voorgerekend, of alleen de drie vragen bij de vier apparaten.
 
 ## Misconcepties
@@ -177,7 +174,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de feitenkaart op de achterkant.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de feitenkaart op de achterkant. Deel het uit bij slide 4; dan doen ze alleen opdracht 1.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - Slide 5 (de chipkiezer) bedien je zelf, in het venster dat de klas ziet.
 - **Feiten en bronnen (nakijken).** Getallen en jaartallen zijn afgerond:

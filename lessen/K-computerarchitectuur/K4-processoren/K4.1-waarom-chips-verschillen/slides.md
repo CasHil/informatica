@@ -9,7 +9,7 @@ layout: cover
 
 # Waarom verschillen chips?
 
-Van telefoon tot supercomputer
+Is de snelste chip ook de beste?
 
 <!--
 Les K4.1. Vorige les: K3.2 (programmeren in machinetaal). Volgende les: K4.2 (eindopdracht).
@@ -41,7 +41,7 @@ Als brug zeg ik: "Een chipontwerper kan MAAL wel toevoegen. Wat kost dat? En waa
 # Zo hangen de lessen over chips samen
 
 - Vandaag: waarom chips verschillen
-- Volgende les: zelf bouwen en verantwoorden
+- Volgende les: zelf iets bouwen en uitleggen
 - Vwo extra: sneller dan één instructie
 - Steeds dezelfde vraag: wat kost het?
 
@@ -54,7 +54,7 @@ De rode draad: elke keuze voor een chip kost iets anders. Daar beginnen we vanda
 
 # Jij ontwerpt de chip
 
-Een kern is een processor op de chip. Kies kernen en kloksnelheid. Het apparaat bepaalt hoeveel vermogen de chip mag gebruiken.
+Een kern is een processor op de chip. Jij kiest kernen en kloksnelheid. Vermogen is energie per seconde, en elk apparaat heeft een maximum. Schrijf eerst je keuze op: opdracht 1.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik lees de regels hardop voor. "Een kern is een processor op de chip. Een chip met vier kernen kan vier dingen tegelijk doen. De kloksnelheid is hoeveel slagen per seconde een kern doet: 2 GHz is twee miljard slagen per seconde. Een instructie kost één of meer slagen. Jij kiest hoeveel kernen en hoe snel. Maar elke chip wordt warm, en een horloge kan veel minder warmte kwijt dan een server. Het apparaat zegt hoeveel vermogen de chip mag gebruiken."
@@ -95,9 +95,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een chip met de drie vragen
-- Uitleggen: waarom kernen, in twee zinnen
-- Vergelijken: voor- en nadeel van MAAL
+- Een chip kiezen voor een apparaat
+- Uitleggen waarom chips meer kernen kregen
+- Een voordeel en nadeel van MAAL noemen
 
 </Stagger>
 
@@ -157,7 +157,7 @@ Ik vraag de klas: "Wat zou ik anders kiezen bij een videodeurbel die live beeld 
 clicks: 1
 ---
 
-# Thermometer op een knoopcel. Wat telt het zwaarst?
+# Thermometer op een klein batterijtje. Wat telt het zwaarst?
 
 <Keuze :opties="['Kloksnelheid', 'Aantal kernen', 'Energiegebruik', 'Geheugengrootte']" :goed="2" />
 
@@ -172,7 +172,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 9, klik 1 nog eens zien: de gre
 clicks: 8
 ---
 
-# Elke twee jaar twee keer zoveel transistors
+# Elke twee jaar dubbel: hoeveel in 2022?
 
 <Moore />
 
@@ -187,7 +187,9 @@ Nog niet: hoe transistors kleiner worden, en of de wet nu afloopt (dat is een mo
 clicks: 4
 ---
 
-# Dubbele klok vraagt acht keer zoveel vermogen
+# Wat kost een dubbele klok?
+
+Hoeveel keer zoveel vermogen vraagt 2 GHz? Schrijf een getal.
 
 <div class="warmte">
 <div class="w-rij" :class="{ 'is-aan': $clicks >= 1 }"><span>1 GHz</span><div class="w-baan"><div class="w-vul" style="width: 1.6%"></div></div><b>1</b></div>
@@ -226,7 +228,7 @@ Maar zoals ronde 2 liet zien: een kern helpt alleen als er werk is om te verdele
 clicks: 1
 ---
 
-# Alles na elkaar, maar dubbel zoveel kernen: wat gebeurt er?
+# Alles na elkaar, dubbel zoveel kernen: wat gebeurt er?
 
 <Keuze :opties="['Twee keer zo snel', 'Half zo snel', 'Het programma crasht', 'Bijna niets']" :goed="3" />
 
@@ -242,7 +244,7 @@ Heeft minder dan 80% het goed, dan doe ik ronde 3 van de ontdekking opnieuw in d
 clicks: 3
 ---
 
-# Eén instructie of vier?
+# Vier keer TEL of één keer MAAL?
 
 <div class="vgl">
 <div>
@@ -325,19 +327,15 @@ Heeft minder dan 80% het goed, dan loop ik de drie vragen van slide 8 hardop doo
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? 6, dan 7. Thuis havo: 3c en 6. Thuis vwo: 2, 3c en 6.
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6, daarna 7).
 Wie bij controle 3 of 4 een fout had, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 en 3 "Welke van de drie vragen gebruik je nu?" en bij 4 en 5 "Hoe controleer je dat?".
 Richttijd, opstarten meegeteld: havo opdracht 2 (de rest van de tabel, 4 minuten) en 3a en 3b (rekenen met het model, rij A staat erbij, 6 minuten). Vwo: opdracht 3a en 3b (4 minuten), 4 (4 minuten) en 5 (3 minuten). Opdracht 3c en wat niet af is, wordt huiswerk. Alles op papier; rekenmachine mag.
-Huiswerk: opdracht 3c, wat niet af is, plus opdracht 6 (samen ongeveer 15 minuten).
+Huiswerk: havo opdracht 3c en 6, vwo 2, 3c en 6, plus wat niet af is (samen 15 tot 20 minuten).
 -->
 
 ---
@@ -345,8 +343,8 @@ Huiswerk: opdracht 3c, wat niet af is, plus opdracht 6 (samen ongeveer 15 minute
 # Wat neem je mee uit deze les?
 
 1. Waarom meer kernen in plaats van meer GHz?
-2. Noem taken voor veel kernen en één kern
-3. Voor- en nadeel van een chip met `MAAL`
+2. Noem een taak voor veel kernen en één voor één kern
+3. Noem een voordeel en een nadeel van `MAAL`
 4. Wat snap je nog niet helemaal?
 
 <!--
