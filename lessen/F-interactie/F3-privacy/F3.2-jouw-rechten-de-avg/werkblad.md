@@ -24,7 +24,7 @@ Een **persoonsgegeven** zegt iets over een herkenbare persoon.
 
 **a.** Zet bij elk gegeven een P (persoonsgegeven) of een N (niet).
 
-**b.** Zet een sterretje bij elk gegeven dat extra gevoelig is (extra beschermd, zoals gezondheid).
+**b.** Zet een sterretje bij elk gegeven dat extra gevoelig is (extra beschermd, zoals gezondheid, geloof of een gezichtsscan).
 
 | gegeven | P of N | * |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Noor (19) kocht bij Webwinkel Zonnebloem BV een kniebrace. Daarna kreeg ze recla
 
 ...........................................................................................
 
-**b.** Schrijf wat Noor vraagt. Noem de kopie en minstens drie van de vier vragen.
+**b.** Schrijf wat Noor vraagt. Noem de kopie en minstens twee van de vier vragen.
 
 ...........................................................................................
 
@@ -109,15 +109,15 @@ Kies een app of site die je gebruikt en zoek de privacyverklaring. Schrijf de an
 
 **d.** Vond je de verklaring duidelijk? Schrijf op waarom wel of niet.
 
-**e.** (extra) Een bedrijf wist niets, maar zegt: "Uw gegevens zijn nu anoniem." Mag dat? Wanneer is het echt anoniem?
+**e.** (extra) Je vraagt een bedrijf om je gegevens te wissen. Het antwoordt: "We bewaren ze, maar ze zijn nu anoniem." Mag dat? Wanneer is het echt anoniem?
 
 ## Hints
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Wat wil je dat het bedrijf doet: laten zien, veranderen, weghalen, meegeven of stoppen?
+- **Opdracht 1, hint 1.** Stel dat het over jou gaat. Wat zou je het bedrijf willen zien doen?
 - **Opdracht 2, hint 1.** Vraag bij elke regel: kan ik hiermee één persoon aanwijzen?
-- **Opdracht 3, hint 1.** Heb je iets besteld, moet het bedrijf iets, of heb je zelf ja gezegd?
+- **Opdracht 3, hint 1.** Vraag bij elke regel: waarom mag het bedrijf dit? Vergelijk met het kader.
 - **Opdracht 4, hint 1.** Wat moet het bedrijf weten om Noors gegevens te vinden?
 - **Opdracht 4, hint 2.** Bij b begin je zo: "Ik wil een kopie van ... en ik wil weten ..."
 - **Opdracht 5, hint 1.** Kijk bij elk gegeven: is er een wet die bewaren verplicht?

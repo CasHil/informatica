@@ -224,6 +224,7 @@ clicks: 4
 <!--
 UITLEG stap 4 (0:23 tot 0:25). Eén nieuw idee: de vorm van het verzoek.
 Klik 1: een privacyverklaring op de site vertelt waar je moet zijn (vaak een e-mail van de privacyfunctionaris of een formulier).
+Vóór klik 2, voor wie snel is: "Je mailt alleen: wat hebt u van mij? Wat stuurt een slim bedrijf terug?"
 Klik 2: wat je vraagt volgt uit artikel 15: een kopie, waarvoor ze het gebruiken, met wie ze het delen, hoe lang ze het bewaren, waar het vandaan komt.
 Klik 3: ze mogen controleren of jij echt bent wie je zegt, zodat niet iemand anders jouw gegevens opvraagt. Een organisatie mag niet standaard om een kopie van je identiteitsbewijs vragen, maar moet eerst op een minder ingrijpende manier controleren (bijvoorbeeld via je account of e-mailadres). Pas als er redelijke twijfel blijft en een kopie echt nodig is, adviseert de AP om BSN en pasfoto af te schermen en doel en datum erop te zetten (bijvoorbeeld via de KopieID-app). Bron: Autoriteit Persoonsgegevens, Kopie van uw ID-bewijs: wat kunt u doen?
 Klik 4: een maand na ontvangst, en bij een ingewikkeld verzoek of veel verzoeken mag het bedrijf verlengen met nog twee maanden, als het dat binnen die eerste maand meldt (artikel 12 lid 3). De eerste kopie is gratis (artikel 15 lid 3).
@@ -319,13 +320,13 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 4b klassikaal.
 - Eerst twee minuten alleen, zonder hulp
 - Vast? Lees een hint, dan je buur
 
-Klaar? Begin aan opdracht 6. Thuis havo: 6. Thuis vwo: 5c en 6.
+Klaar? Maak 6e. Thuis havo: 6a-6d. Thuis vwo: 5c, 6a-6d.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 5 en 6 goed gingen. Anders eerst opdracht 4b klassikaal en het zelfstandig werken inkorten.
-Ik zeg de zes punten: wat (eerst 4c tot en met 4e, dan de route; vwo doet bij opdracht 2 alleen de sterretjes en daarna 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; opdracht 6 is huiswerk, computer of telefoon nodig) en klaar (begin alvast aan opdracht 6).
+Ik zeg de zes punten: wat (eerst 4c tot en met 4e, dan de route; vwo doet bij opdracht 2 alleen de sterretjes en daarna 5a en 5b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; 6a tot en met 6d is huiswerk, computer of telefoon nodig) en klaar (maak 6e, dat kan zonder telefoon).
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 4b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 

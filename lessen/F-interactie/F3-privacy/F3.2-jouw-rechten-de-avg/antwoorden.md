@@ -14,7 +14,7 @@ Bron: Verordening (EU) 2016/679 (AVG), art. 9, 12, 15–17, 20–21, 77 en 79; A
 | 4 | Ik wil het meenemen | Dataportabiliteit (art. 20) |
 | 5 | Ik wil dat ze ophouden | Bezwaar (art. 21) |
 
-Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5: tegen reclame (direct marketing) moet het bedrijf een bezwaar altijd honoreren; bij andere verwerking weegt het bedrijf nog af (art. 21). nakijken.
+Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5: tegen reclame (direct marketing) moet het bedrijf een bezwaar altijd honoreren; bij andere verwerking weegt het bedrijf nog af (art. 21).
 
 ## Opdracht 2
 
@@ -31,7 +31,7 @@ Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: 
 | Een ziektemelding van Sam bij school | P | * (gezondheid) |
 | De vingerafdruk waarmee Noor haar kluisje opent | P | * (biometrisch) |
 
-Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar persoon. Een zoekgeschiedenis is een persoonsgegeven zodra je de persoon erachter kunt vinden (zie F3.1: een nummer zonder naam kan toch herleidbaar zijn). Gezondheid is een bijzondere categorie (art. 9). Biometrische gegevens, gebruikt om iemand uniek te herkennen, ook (art. 9, lid 1). nakijken.
+Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar persoon. Een zoekgeschiedenis is een persoonsgegeven zodra je de persoon erachter kunt vinden (zie F3.1: een nummer zonder naam kan toch herleidbaar zijn). Gezondheid is een bijzondere categorie (art. 9). Biometrische gegevens, gebruikt om iemand uniek te herkennen, ook (art. 9, lid 1).
 
 ## Opdracht 3
 
@@ -47,7 +47,7 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **a.** (T1) Bijvoorbeeld: "Onderwerp: verzoek om inzage (artikel 15 AVG). Ik ben Noor. Mijn account is noor@example.org."
 
-**b.** (T2) Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens drie van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat staat niet op het werkblad.
+**b.** (T2) Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens twee van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat staat niet op het werkblad.
 
 **c.** (T1) Ze mailt vanaf haar account (`noor@example.org`). Een organisatie mag niet standaard om een kopie van een identiteitsbewijs vragen, maar moet eerst op een minder ingrijpende manier controleren. Pas als er redelijke twijfel blijft en een kopie echt nodig is, stuurt Noor een kopie met BSN en pasfoto afgeschermd en met doel en datum erop (bijvoorbeeld via de KopieID-app). Bron: Autoriteit Persoonsgegevens, Kopie van uw ID-bewijs: wat kunt u doen?
 

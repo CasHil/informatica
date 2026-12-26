@@ -131,7 +131,8 @@ Iedereen maakt eerst 4c tot en met 4e af, daarna havo opdracht 2 en 3, vwo opdra
 | 3 | Welke grondslag? | in de les | overslaan |
 | 4 | Een inzageverzoek voor Noor | a en b samen, c tot en met e alleen | a en b samen, c tot en met e alleen |
 | 5 | Wissen en bewaren (vwo) | extra | a en b in de les, c huiswerk |
-| 6 | Kijk bij een echte app | huiswerk, 10 minuten | huiswerk, 10 minuten |
+| 6 | Kijk bij een echte app | a tot en met d huiswerk, 10 minuten | a tot en met d huiswerk, 10 minuten |
+| 6e | Echt anoniem? (extra) | wie klaar is | wie klaar is |
 
 Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 4b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 4) of "Hoe controleer je dat?" (opdracht 2, 3 en 5).
 
@@ -152,7 +153,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 
 - **Havo:** rechten en grondslagen toepassen op herkenbare voorbeelden (opdracht 2 en 3). De brief (opdracht 4) is de kern.
 - **Vwo:** opdracht 5 laat zien dat een recht grenzen heeft: vergetelheid botst met een wettelijke bewaarplicht. Dat bereidt het afwegen in F3.3 voor.
-- **Sneller klaar:** begin alvast aan opdracht 6. Echt snel: 6e (extra).
+- **Sneller klaar:** 6e (extra).
 - **Meer steun nodig:** doe opdracht 4b klassikaal; de vragen staan in het kader op het werkblad.
 
 ## Misconcepties
@@ -172,14 +173,14 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. In de les is geen computer nodig.
-- Huiswerk (opdracht 6) vraagt een telefoon of computer. Zonder: print een privacyverklaring mee, of laat het op school doen.
+- Huiswerk (opdracht 6a tot en met 6d) vraagt een telefoon of computer. Zonder: print een privacyverklaring mee, of laat het op school doen.
 - Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Gebruikte artikelen van de AVG (Verordening (EU) 2016/679, sinds 25 mei 2018): art. 4 (persoonsgegeven), 6 (grondslagen), 7 en 8 (toestemming, kinderen), 9 (bijzondere categorieën), 12 (termijn), 15 tot 17, 20 en 21 (de rechten), 77 (klacht bij de toezichthouder). Verder de Uitvoeringswet AVG (art. 5) en autoriteitpersoonsgegevens.nl.
-- **nakijken** voor je het zegt:
-  - de leeftijd voor toestemming in Nederland (16, UAVG art. 5; AVG art. 8 laat 13 tot 16 toe), en dat je vanaf 12 jaar toestemming zelf mag intrekken;
-  - de termijn van een maand en de verlenging met twee maanden (art. 12 lid 3);
-  - de voorbeeldbrief van de AP en het advies om BSN en pasfoto af te schermen;
-  - de fiscale bewaartermijn van zeven jaar voor facturen;
-  - de boetes (art. 83: tot 20 miljoen euro of 4% van de wereldwijde jaaromzet);
-  - dat dataportabiliteit alleen geldt voor gegevens die jij zelf gaf, op basis van toestemming of een overeenkomst;
-  - dat een bedrijf bezwaar tegen reclame altijd moet honoreren.
+- Bronnen (nagekeken op 26 december 2026):
+  - Toestemming: vanaf 12 jaar zelf intrekken sinds 1 september 2026 ([Stb. 2026, 196](https://zoek.officielebekendmakingen.nl/stb-2026-196.odt), [NJB](https://www.njb.nl/wetgeving/staatsbladen/verzamelwet-gegevensbescherming/)).
+  - Termijn van een maand, twee maanden verlengen: [AVG art. 12 lid 3](https://gdpr.algolia.com/gdpr-article-12).
+  - Pasfoto en BSN afschermen: [Rijksoverheid](https://www.rijksoverheid.nl/vraag-en-antwoord/identiteitsfraude/ben-ik-verplicht-om-een-kopie-van-mijn-identiteitsbewijs-te-geven-aan-een-bedrijf).
+  - Zeven jaar bewaren: [AWR art. 52 lid 4](https://wetten-overheid.nl/wet/BWBR0002320/artikel/52).
+  - Boetes: [AVG art. 83 lid 5](https://gdpr-info.eu/art-83-gdpr/).
+  - Meenemen geldt voor gegevens die jij gaf, met toestemming of een overeenkomst: [AVG art. 20 lid 1](https://gdpr-info.eu/art-20-gdpr/).
+  - Bezwaar tegen reclame moet een bedrijf altijd volgen: [AVG art. 21 lid 2 en 3](https://gdpr-info.eu/art-21-gdpr/).
