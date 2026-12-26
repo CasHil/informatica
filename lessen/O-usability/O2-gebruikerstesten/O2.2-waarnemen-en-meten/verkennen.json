@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "afspreken-wat-je-meet",
     "titel": "Afspreken wat je meet",
-    "intro": "Wanneer start je de klok, en wat noem je een fout? Yara zoekt in een bibliotheek-app een boek en moet binnen 2 minuten klaar zijn. Klik op **Start**, daarna op **Volgende**, en tel mee.",
+    "intro": "Wanneer start je de klok, en wat noem je een fout? Iris zoekt in een bibliotheek-app een boek en moet binnen 2 minuten klaar zijn. Klik op **Start**, daarna op **Volgende**, en tel mee.",
     "begrippen": [
       {
         "term": "Waarnemer",
@@ -20,18 +20,18 @@
       }
     ],
     "onderschriften": [
-      "Yara gaat een taak doen met de app. Straks verschijnt bij elke stap een gebeurtenis, met de tijd. Let op wanneer jij de klok zou starten en wat jij een fout zou noemen.",
-      "0:00: Yara krijgt de taakkaart en leest hem. De klok loopt vanaf hier mee, maar is dit al het begin van de taak?",
-      "0:10: Yara legt de kaart neer en zegt: oké. Nu begint ze echt. Hier zou je ook kunnen starten, tien seconden later.",
-      "0:22: Yara zoekt het boek en opent de pagina. Dit is goed op weg naar het doel.",
-      "0:37: Yara tikt op Leen af. Dat is niet wat de taak vraagt: een foute keuze.",
-      "0:44: Yara tikt op Terug. Ze herstelt de fout. Telt dit als fout? Dat hangt af van de regel die je koos.",
-      "0:52: Yara tikt op Mijn boeken. Weer een foute keuze.",
-      "1:03: Yara tikt weer op Terug.",
-      "1:15: Yara zegt hardop: Dit snap ik niet. Dat is geen tik, maar wel nuttige informatie voor je verslag.",
-      "1:24: Yara tikt op Houd vast. Dit is de goede knop.",
-      "1:37: Yara kiest de datum volgende week.",
-      "1:58: Yara tikt op Bevestig. Het scherm laat nog niet zien dat het gelukt is.",
+      "Iris gaat een taak doen met de app. Straks verschijnt bij elke stap een gebeurtenis, met de tijd. Let op wanneer jij de klok zou starten en wat jij een fout zou noemen.",
+      "0:00: Iris krijgt de taakkaart en leest hem. De klok loopt vanaf hier mee, maar is dit al het begin van de taak?",
+      "0:10: Iris legt de kaart neer en zegt: oké. Nu begint ze echt. Hier zou je ook kunnen starten, tien seconden later.",
+      "0:22: Iris zoekt het boek en opent de pagina. Dit is goed op weg naar het doel.",
+      "0:37: Iris tikt op Leen af. Dat is niet wat de taak vraagt: een foute keuze.",
+      "0:44: Iris tikt op Terug. Ze herstelt de fout. Telt dit als fout? Dat hangt af van de regel die je koos.",
+      "0:52: Iris tikt op Mijn boeken. Weer een foute keuze.",
+      "1:03: Iris tikt weer op Terug.",
+      "1:15: Iris zegt hardop: Dit snap ik niet. Dat is geen tik, maar wel nuttige informatie voor je verslag.",
+      "1:24: Iris tikt op Houd vast. Dit is de goede knop.",
+      "1:37: Iris kiest de datum volgende week.",
+      "1:58: Iris tikt op Bevestig. Het scherm laat nog niet zien dat het gelukt is.",
       "2:05: het scherm toont Gelukt. Hier stopt de klok, want nu is het doel bereikt.",
       "Twee waarnemers met elk hun eigen regel. A start bij het uitreiken van de kaart en telt Terug ook als fout: 125 s, niet gelukt (grens 120 s), 4 fouten. B start bij het neerleggen en telt alleen foute keuzes: 115 s, gelukt, 2 fouten. Dezelfde sessie, verschillende uitkomst."
     ],
@@ -47,7 +47,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Kijk naar de gebeurtenissen. Schrijf op wanneer jij de klok zou starten en hoeveel fouten Yara maakt. Ga dan naar de laatste stap.",
+        "vraag": "Kijk naar de gebeurtenissen. Schrijf op wanneer jij de klok zou starten en hoeveel fouten Iris maakt. Ga dan naar de laatste stap.",
         "antwoord": "Waarnemer A start bij het uitreiken van de kaart (0:00) en telt ook Terug als fout: 125 seconden, niet gelukt, 4 fouten. Waarnemer B start bij het neerleggen van de kaart (0:10) en telt alleen foute keuzes: 115 seconden, gelukt, 2 fouten."
       },
       {

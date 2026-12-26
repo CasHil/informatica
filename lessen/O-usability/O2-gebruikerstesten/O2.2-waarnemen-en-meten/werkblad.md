@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: schrijf drie meetregels
 
-Taak: een nieuwe pas aanvragen in de app Leesplein. Schrijf voor elke regel een afspraak op die een tweede waarnemer precies zo kan toepassen.
+Taak: zoek een bepaald boek in de kast van de mediatheek. De titel staat op een briefje. Schrijf voor elke regel een afspraak op die een tweede waarnemer precies zo kan toepassen.
 
 | Regel | Jouw afspraak |
 | --- | --- |
@@ -101,7 +101,7 @@ Vijf testers deden een taak. Hun tijden in seconden: 62, 70, 75, 80 en 240. De t
 
 ...............................................................................................
 
-**e.** Schrijf op wat je nakijkt op het telblad van de tester met 240 seconden.
+**e.** Wat kijk je na in je aantekeningen over de tester met 240 seconden?
 
 ...............................................................................................
 

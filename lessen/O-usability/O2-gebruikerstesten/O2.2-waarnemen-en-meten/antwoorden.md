@@ -6,9 +6,9 @@
 
 | Regel | Afspraak |
 | --- | --- |
-| Start | de tester legt de taakkaart neer |
-| Stop | het scherm toont "Pas aangevraagd" |
-| Fout | een tik op een knop die niet naar het doel leidt; Terug telt niet |
+| Start | de tester legt het briefje met de titel neer |
+| Stop | hij heeft het goede boek in zijn hand |
+| Fout | hij pakt een verkeerd boek uit de kast |
 
 Veelgemaakte fouten: "start als de tester begint" (dat zie je niet), "stop als de tester klaar is" (wat is klaar?) en "fout is als de tester het niet snapt" (een oordeel).
 
@@ -70,7 +70,7 @@ Veelgemaakte fouten: de even stellingen niet omdraaien (dan krijgt Daan een veel
 
 **d.** (I) "4 van de 5 binnen 120 seconden", de mediaan (75 seconden) en de langste tijd (240 seconden). Het gemiddelde van 105,4 seconden lijkt dicht bij de grens, maar bijna iedereen zat er ruim onder: één tester trekt het omhoog.
 
-**e.** (I) De waarnemingen op het telblad van die tester: wat gebeurde er? Waarschijnlijk liep hij tegen een probleem aan dat de anderen niet tegenkwamen.
+**e.** (I) De waarnemingen in je aantekeningen over die tester: wat gebeurde er? Waarschijnlijk liep hij tegen een probleem aan dat de anderen niet tegenkwamen.
 
 Veelgemaakte fout: de vijfde tester wegstrepen als "uitschieter".
 

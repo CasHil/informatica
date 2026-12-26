@@ -27,7 +27,7 @@ const props = withDefaults(defineProps<{
   /** Grens in seconden voor "gelukt". */
   grens?: number
   naam?: string
-}>(), { modus: 'ontdek', grens: 120, naam: 'Yara' })
+}>(), { modus: 'ontdek', grens: 120, naam: 'Iris' })
 
 const { $clicks } = useSlideContext()
 const n = computed(() => props.gebeurtenissen.length)
