@@ -38,7 +38,7 @@ class Rekening:
         return True
 ```
 
-> **Klasse en object.** Een **klasse** is de mal, een **object** is één ding dat met de mal is gemaakt, zoals `sam = Rekening("Sam", 100)`. `__init__` vult een nieuw object met zijn gegevens. In een methode is `self` het object dat voor de punt staat: bij `sam.storten(30)` is `self` het object `sam`.
+> **Klasse en object.** Een **klasse** is de mal (een vorm, zoals een koekjesvorm), een **object** is één ding dat met de mal is gemaakt, zoals `sam = Rekening("Sam", 100)`. `__init__` vult een nieuw object met zijn gegevens. In een methode is `self` het object dat voor de punt staat: bij `sam.storten(30)` is `self` het object `sam`.
 
 ## Opdracht 1: voorspel, pas aan en schrijf de klasse Boek
 
@@ -213,13 +213,13 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Wat is het saldo na `storten(5)`? Schrijf dat eerst op.
 - **Opdracht 1, hint 2.** Bij c en d: kijk hoe `__init__` en `opnemen` van `Rekening` zijn geschreven.
 - **Opdracht 2, hint 1.** Kijk per regel eerst wie er voor de punt staat.
-- **Opdracht 2, hint 2.** `sam.storten(50)` verandert alleen Sam: 100 + 50. Noor houdt 20.
+- **Opdracht 2, hint 2.** Begin met `sam.storten(50)`. Wiens saldo verandert, en wat wordt het?
 - **Opdracht 3, hint 1.** Waar staat het saldo van een object: in een los vakje of op de kaart?
-- **Opdracht 3, hint 2.** Bij c: probeer een bedrag dat precies even groot is als het saldo.
+- **Opdracht 3, hint 2.** Bij c: vergelijk de regel met de `if` in `opnemen` bovenaan het blad. Wat is anders?
 - **Opdracht 4, hint 1.** Teken een kaart van Sam en streep na elke aanroep het saldo door.
 - **Opdracht 5, hint 1.** Van welke kaart gaat geld af, en op welke komt het erbij?
-- **Opdracht 5, hint 2.** Begin met `if self.opnemen(bedrag):`.
+- **Opdracht 5, hint 2.** Welke methode van `self` vertelt je of het bedrag eraf kan?
 - **Opdracht 6, hint 1.** Kijk naar `__init__` van `Rekening`. Welke waarde krijgt `instelling` meteen?
-- **Opdracht 6, hint 2.** `warmer` kijkt eerst: is `self.instelling` kleiner dan 25?
+- **Opdracht 6, hint 2.** `warmer` lijkt op `opnemen`: eerst een `if`, dan pas veranderen. Welke grens hoort erbij?
 - **Opdracht 7, hint 1.** Op welke regel is een storting of opname zeker gelukt?
-- **Opdracht 7, hint 2.** Bij b: wat gebeurt er met een bedrag dat kleiner is dan 0?
+- **Opdracht 7, hint 2.** Bij b: probeer als bedrag eens iets wat geen echte klant zou doen.

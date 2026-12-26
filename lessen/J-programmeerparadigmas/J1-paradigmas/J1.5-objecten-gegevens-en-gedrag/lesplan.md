@@ -79,7 +79,7 @@ Streep -30 door en zet het saldo van Noor weer op 20. Ronde 2: je mag alleen iet
 
 **Slide 11, 3 minuten.** Laat eerst voorspellen wat regel 13 en 14 printen. "`noor.opnemen(50)`: self is de kaart van Noor. Is 50 groter dan 20? Ja, dus `return False`, en er verandert niets." "`noor.opnemen(15)`: 15 is niet groter dan 20, dus het saldo wordt 5 en het object zegt True." Het programma buiten de klasse weet niet hoe `opnemen` beslist; het vraagt het alleen.
 
-**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: gegevens en methode zitten samen in één klasse. Klik 2: je vraagt het object iets, en het object beheert zijn eigen gegevens. Vraag dan: "Waar zie je beide kenmerken in de klasse `Boek` van opdracht 1?" Goed: `titel` en `uitgeleend` zijn de gegevens, `uitlenen` is het gedrag, en ze zitten in één klasse.
+**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: gegevens en methode zitten samen in één klasse. Klik 2: je vraagt het object iets, en het object beheert zijn eigen gegevens.
 
 Zeg er eerlijk bij dat Python dit niet afdwingt: `noor.saldo = -30` kun je gewoon typen; het is een afspraak. Koppel het aan J1.2: `opnemen` verandert de kaart, dus het heeft een bijwerking.
 
@@ -103,6 +103,7 @@ Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en la
 - Ik doe 1c: "De titel komt van buiten, dus `self.titel = titel`. Een nieuw boek is niet uitgeleend: `self.uitgeleend = False`."
 - Wij doen 1d in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - Jij doet 1e: voorspel op het wisbordje wat `print(b.uitlenen(), b.uitlenen())` geeft.
+- Vraag na 1e: "Waar zie je beide kenmerken in de klasse `Boek`?" Goed: `titel` en `uitgeleend` zijn de gegevens, `uitlenen` is het gedrag, en ze zitten in één klasse.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -158,7 +159,7 @@ Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. 
 
 Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één extra kaartenopgave op het bord. Geef wie `self` of de controle vergat het briefje terug met de vraag: "Welke kaart is self? Wat moet er gebeuren als de helderheid al 0 is?"
 
-**Slide 17, 1 minuut.** Vooruitblik: wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen?
+**Slide 17, terwijl de briefjes worden ingeleverd.** Vooruitblik: wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen?
 
 ## Differentiatie havo/vwo
 

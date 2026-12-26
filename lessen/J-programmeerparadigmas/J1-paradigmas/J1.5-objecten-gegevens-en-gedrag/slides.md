@@ -143,7 +143,7 @@ clicks: 1
 <script setup>
 const opties = [
   '<code>Rekening("Yara", 50)</code>',
-  '<code>Rekening(self, "Yara", 50)</code>',
+  '<code>Rekening(self,<br>"Yara", 50)</code>',
   '<code>__init__("Yara", 50)</code>',
   '<code>{"eigenaar": "Yara", "saldo": 50}</code>',
 ]
@@ -330,7 +330,6 @@ Klik 1: kenmerk één. Het saldo (gegeven) en opnemen (gedrag) zitten samen in d
 Klik 2: kenmerk twee. Je zegt niet hoe het saldo verandert; je vraagt het object iets en het object beheert zijn eigen gegevens.
 Ik zeg eerlijk: Python dwingt dat niet af. Je kunt noor.saldo = -30 gewoon typen. In Python is "gebruik de methoden" een afspraak. Andere talen kunnen het afdwingen.
 Ik vergelijk het met J1.2: opnemen verandert de kaart, dat is een bijwerking. Een object is de plek waar toestand en de functies die haar veranderen bij elkaar blijven.
-Ik vraag: "Waar zie je beide kenmerken in de klasse Boek van opdracht 1?" Een leerling wijst titel en uitgeleend aan als de gegevens en uitlenen als het gedrag, samen in één klasse.
 Beide kenmerken komen terug in het exit-ticket (doel 3).
 -->
 
@@ -366,6 +365,7 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Eerst d
 Na het voorspellen op het wisbordje klik ik: True False. De eerste keer lukt het, de tweede keer niet: het boek onthoudt zijn eigen toestand.
 Wie False False schrijft, ziet niet dat uitgeleend na de eerste keer True is. Wie True True schrijft, ziet de if niet. Wie "True" schrijft, leest alleen de eerste aanroep.
 Heeft minder dan 80% het goed, maak dan 1d samen af op het bord en kort het zelfstandig werken in.
+Na 1e vraag ik: "Waar zie je beide kenmerken in de klasse Boek?" Een leerling wijst titel en uitgeleend aan als de gegevens en uitlenen als het gedrag, samen in één klasse.
 -->
 
 ---
@@ -399,12 +399,13 @@ class: code-compact
 class Lamp:
     def __init__(self):
         self.helderheid = 5
-
     def helderder(self):
         self.helderheid = self.helderheid + 1
+a = Lamp(); b = Lamp()
+a.helderder()
 ```
 
-1. Na `a.helderder()`: hoe helder zijn lamp `a` en `b`?
+1. Hoe helder zijn lamp `a` en lamp `b` nu?
 2. Schrijf de methode `dimmen`: de helderheid gaat 1 omlaag, nooit onder 0.
 3. Noem twee kenmerken van objectgeoriënteerd programmeren.
 4. Wat snap je nog niet?
@@ -424,5 +425,5 @@ layout: end
 Volgende les: overerving, klassen die van elkaar afstammen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op J1.6. Vandaag één klasse Rekening. Wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen? Dat is het onderwerp van de volgende les.
+AFSLUITING (0:49, terwijl de briefjes worden ingeleverd). Vooruitblik op J1.6. Vandaag één klasse Rekening. Wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen? Dat is het onderwerp van de volgende les.
 -->
