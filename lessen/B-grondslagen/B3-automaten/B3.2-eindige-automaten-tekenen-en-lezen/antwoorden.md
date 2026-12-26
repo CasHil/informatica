@@ -93,6 +93,8 @@ Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon k
 
 **c.** (I) Als tabel en tekening kloppen, eindigen beide lezers in dezelfde toestand.
 
+**d.** (I) Nee. Met twee soorten invoer zijn er 2 keer 2 keer 2 keer 2 is 16 rijen van vier, en er zijn maar drie toestanden. Verschillende rijen eindigen dus in dezelfde toestand. De machine onthoudt alleen zijn toestand, niet hoe hij daar kwam.
+
 ## Exit-ticket
 
 1. (T2) Doel 1. Twee cirkels, uit (met beginpijl) en aan. Pijl uit naar aan met knop, pijl aan naar uit met knop, lus bij uit met tik, lus bij aan met tik.

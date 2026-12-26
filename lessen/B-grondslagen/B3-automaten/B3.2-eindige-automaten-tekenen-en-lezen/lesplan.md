@@ -19,7 +19,7 @@ Hoe teken je een draaihek zo dat iemand anders meteen snapt hoe het werkt? Tweet
 Aan het eind van de les kan de leerling:
 
 1. een overgangstabel **omzetten** in een tekening met cirkels, pijlen met labels en een beginpijl (toepassen). Je laat het zien door de lamp uit de tabel te tekenen.
-2. met de vinger een rij invoer **volgen** over een tekening en de eindtoestand **noemen** (toepassen). Je laat het zien door na elke invoer de toestand te zeggen.
+2. met de vinger een rij invoer **volgen** over een tekening en de toestand na de invoer **noemen** (toepassen). Je laat het zien door na elke invoer de toestand te zeggen.
 3. in een tekening **aanwijzen** welke overgang ontbreekt of dubbel is (toepassen). Je laat het zien door per toestand de symbolen op de pijlen te tellen.
 
 Waarom het ertoe doet: een tekening zie je in één blik, een tabel moet je lezen. Wie eerst tekent, ziet een ontbrekende pijl voordat de fout in een apparaat zit. De doelen komen op slide 6, na de ontdekking van de tekening.
@@ -29,7 +29,7 @@ Waarom het ertoe doet: een tekening zie je in één blik, een tabel moet je leze
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over het hek (moment 1) | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot 5 | Laat het hek tekenen zonder voorbeeld, toont wat de tekeningen gemeen hebben, dan de beginpijl | Tekent in tweetallen, vergelijkt |
+| 0:03 | Ontdekken | 3 tot 5 | Laat het hek tekenen, bespreekt de tekeningen en de beginpijl | Tekent in tweetallen, vergelijkt |
 | 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:11 | Voordoen tekenen en controle 2 | 7, 8 | Tekent de kluis uit de tabel; wisbordvraag | Zegt vanaf klik 3 de pijl mee |
 | 0:18 | Voordoen lezen en controle 3 | 9, 10 | Volgt B A A B met de vinger; wisbordvraag | Zegt de toestand mee |
@@ -49,7 +49,7 @@ Het langste stuk uitleg achter elkaar is het tekenen op slide 7: 6 minuten, waar
 - Goed: A (dicht). Dicht, dicht, open, open, dicht.
 - B (open) vergeet de laatste duw.
 - Vraag erbij: "In welke toestand begin je? Wat is de invoer?" Zo komen de woorden toestand en invoer terug.
-- Mondeling, uit B1.9: "Hoe heten de punten en de lijnen van een graaf?" Knopen en kanten. Wacht drie seconden en kies een leerling met een naamstokje.
+- Mondeling, uit B1.9 (de les over grafen): "Hoe heten de punten en de lijnen van een graaf?" Knopen en kanten. Wacht drie seconden en kies een leerling met een naamstokje.
 
 ## Uitleg in kleine stappen
 
@@ -71,25 +71,11 @@ Het langste stuk uitleg achter elkaar is het tekenen op slide 7: 6 minuten, waar
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 6 minuten: tekenen.** De kluis uit B3.1 (code A gevolgd door B). Zeg bij elke klik welke rij van de tabel bij welke pijlen hoort.
+**Slide 7, 6 minuten: tekenen.** Teken de kluis uit B3.1 (code A gevolgd door B). Zeg bij elke klik welke rij van de tabel bij welke pijlen hoort.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Drie rijen, dus drie cirkels. De kluis begint in leeg: daar komt de pijl van nergens." |
-| 2 | "Rij leeg. Bij A naar half: een pijl van leeg naar half met A. Bij B blijft hij leeg: een lus met B." |
-| 3 | "Rij half. Bij A blijft hij half: een lus. Bij B naar open: een pijl van half naar open." |
-| 4 | "Rij open. A en B geven allebei open: één lus met A, B." |
+**Slide 9, 4 minuten: lezen.** Volg B A A B, begin in leeg. Zeg dat je alleen naar pijlen uit je eigen cirkel kijkt. Vanaf klik 3 zegt de klas de toestand voordat je klikt. Een leerling verklaart waarom een lus geen stap terug is.
 
-**Slide 9, 4 minuten: lezen.** Invoer B A A B, begin in leeg. Zeg bij elke klik: "Waar staat mijn vinger? Wat is het volgende symbool? Welke pijl uit deze cirkel heeft dat label?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Vinger op leeg. B. De pijl met B gaat terug naar leeg." |
-| 2 | "Op leeg. A. De pijl met A gaat naar half." |
-| 3 | "Op half. A. Een lus: ik blijf op half." |
-| 4 | "Op half. B. De pijl met B gaat naar open. De invoer is op: ik ben in open." |
-
-Zeg erbij dat je alleen kijkt naar pijlen uit je eigen cirkel. Vanaf klik 3 zegt de klas de toestand voordat je klikt; een leerling verklaart waarom een lus geen stap terug is.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -125,7 +111,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders de lamp klassikaal af. Geen computer nodig.
+**Slide 15, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders de lamp klassikaal af. Geen computer nodig. Wie klaar is, maakt opdracht 5 en 6.
 
 Op de slide staat:
 
@@ -133,6 +119,7 @@ Op de slide staat:
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
 - Lastig? Maak opdracht 1 af. Klaar? Opdracht 5 en 6.
+- Thuis vwo: 2 en 5.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -143,7 +130,7 @@ Op de slide staat:
 | 5 | Overgangen tellen | extra | huiswerk |
 | 6 | Een eigen apparaat tekenen | extra | extra |
 
-Huiswerk: vwo ongeveer 10 minuten (opdracht 2 en 5). Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: vwo ongeveer 10 minuten (opdracht 2 en 5), havo geen. Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -177,7 +164,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met de figuren, één per leerling.
-- Wisbordjes en stiften of kladpapier, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md) met de figuren. Deel het pas uit bij slide 14: bovenaan staat hoe je tekent.
+- Per leerling: een wisbordje met stift (of kladpapier) en een briefje voor het exit-ticket.
 - De automaat op de slides werkt met klikken; hij komt ook terug in B3.1 en B3.3.
 - Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten): geldige en ongeldige reeksen beoordelen, voor doel 2, als B3.1 hem nog niet gebruikte. Haal de PowerPoint en het werkblad van de site.
