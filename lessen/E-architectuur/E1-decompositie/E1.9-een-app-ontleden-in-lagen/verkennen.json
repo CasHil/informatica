@@ -3,10 +3,10 @@
     "component": "AppReis",
     "slug": "van-tik-naar-server-en-terug",
     "titel": "Van tik naar server en terug",
-    "intro": "Je tikt op **Morgen** in een rooster-app. De vraag reist door de lagen van de telefoon, over het netwerk naar een server, en het antwoord komt dezelfde weg terug. Klik op **Volgende**: de onderdelen die aan de beurt zijn, kleuren geel.",
+    "intro": "Wat gebeurt er allemaal na één tik op je rooster? Je ziet een telefoon, het netwerk en een server. Klik op **Start**, dan op **Volgende**, en kijk wat geel wordt.",
     "opdrachten": [
       {
-        "vraag": "Welk onderdeel merkt je tik als eerste? Voorspel het en klik daarna twee keer op **Volgende**.",
+        "vraag": "Welk onderdeel merkt je tik als eerste? Voorspel het, klik daarna op **Start** en dan op **Volgende**.",
         "antwoord": "Het scherm met touch merkt de tik op (stap 1). Het besturingssysteem geeft de tik door aan de app (stap 2)."
       },
       {
@@ -47,7 +47,7 @@
     "dia": 7,
     "slug": "een-app-in-lagen-ontleden",
     "titel": "Een app in lagen ontleden",
-    "intro": "Een app is meer dan wat je op het scherm ziet: er zit ook een server achter. Dit is de ontleedkaart van een rooster-app, met drie lagen op de telefoon, drie op de server en het netwerk ertussen. Klik op **Volgende**: eerst komen de onderdelen, daarna hoe ze met elkaar praten.",
+    "intro": "Welke onderdelen werken samen als je je rooster opent? Je ziet drie lagen op de telefoon en drie op de server. Klik op **Start**: eerst komen de onderdelen, daarna hoe ze praten.",
     "props": {
       "begin": 0
     },

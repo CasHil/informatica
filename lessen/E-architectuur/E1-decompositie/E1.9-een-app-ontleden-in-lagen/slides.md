@@ -9,7 +9,7 @@ layout: cover
 
 # Een app ontleden
 
-Alles uit de vorige lessen in één app
+Wat gebeurt er als je op je rooster tikt?
 
 <!--
 Les E1.9, de laatste les van E1. Vorige les: het web, client, server en HTTP (E1.8). Volgende les: wat kan er misgaan (E2.1).
@@ -39,7 +39,7 @@ Was bij vraag 2 van het exit-ticket van E1.8 minder dan 80% goed, dan vraag ik m
 
 # Zet de reis van één tik in volgorde
 
-Je tikt op Morgen in de rooster-app. Je werkt in tweetallen met tien kaartjes van de docent. Leg ze in de volgorde waarin het gebeurt.
+Je tikt op Morgen in de rooster-app. Leg met je buur de tien kaartjes op volgorde. Schrijf de letters op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Per tweetal één set kaartjes, door elkaar, met letters A tot en met J. Ze schrijven de volgorde van letters op een briefje.
@@ -82,9 +82,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Indelen: onderdelen van een app per laag
-- Uitleggen: de reis van een tik
-- Bepalen: in welke laag de storing zit
+- Onderdelen van een app per laag indelen
+- De reis van een tik uitleggen
+- Bepalen in welke laag een storing zit
 
 </Stagger>
 
@@ -128,7 +128,7 @@ Heeft minder dan 80% het goed, dan speel ik slide 7, klik 2, nog eens af. De kla
 clicks: 4
 ---
 
-# Lagen praten alleen met hun buren
+# Wie praat met wie?
 
 <Ontleedkaart :begin="2" />
 
@@ -159,10 +159,12 @@ clicks: 3
 
 # Zoek de laag door te kijken wat nog werkt
 
+Voorspel per regel: welke laag is het?
+
 <Voorspel :breed="440" :rijen="[
-  { code: 'Alleen de app crasht', uit: 'app', bij: 'toepassingslaag: de rest werkt nog' },
-  { code: 'Scherm gebarsten', uit: 'fysiek', bij: 'fysieke laag: je kunt het aanraken' },
-  { code: 'Update: geen wifi meer', uit: 'logisch', bij: 'logische laag: eerst ging het goed' },
+  { code: 'Alleen de app crasht', uit: 'app', bij: 'toepassingslaag: rest werkt' },
+  { code: 'Scherm gebarsten', uit: 'fysiek', bij: 'je kunt het aanraken' },
+  { code: 'Update: geen wifi meer', uit: 'logisch', bij: 'eerst ging het goed' },
 ]" />
 
 <!--
@@ -195,7 +197,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: alle 
 Noor stuurt Sam het bericht Hoi. Werkblad opdracht 1.
 
 - 1a: de toepassingslaag, ik doe het voor
-- 1b: de andere twee lagen, in tweetallen
+- 1b: logische en fysieke laag, samen
 - 1c: de server, alleen
 
 <!--
@@ -224,16 +226,10 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1c klassikaal en noem ik het
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3 en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 3e of 6.
-
-</div>
+- Havo: 2, 3, 4. Vwo: 2, 3, 5ab
+- Twee minuten alleen. Vast? Buur, dan ik
+- Klaar? Opdracht 3e of 6
+- Thuis havo: 6. Vwo: 5cd, 6
 
 <Timer :minuten="12" />
 

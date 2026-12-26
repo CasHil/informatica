@@ -9,7 +9,7 @@ Alle namen en adressen zijn voorbeelden.
 | A | Besturingssysteem van de telefoon | Het zoekt het adres bij DNS en maakt pakketjes. |
 | B | Netwerkkaart en besturingssysteem van de server | Ze ontvangen de pakketjes en zetten ze weer in elkaar. |
 | C | Besturingssysteem van de telefoon | Het geeft de tik door aan de rooster-app. |
-| D | Internet (routers) | Routers geven de pakketjes hop voor hop door. |
+| D | Internet (routers) | Routers geven de pakketjes van router naar router door. |
 | E | Het antwoord | 200 met het rooster reist dezelfde weg terug naar de telefoon. |
 | F | Touchscreen | Het scherm voelt je tik op Morgen. |
 | G | Rooster-app en scherm | Ze laten het rooster zien. |
