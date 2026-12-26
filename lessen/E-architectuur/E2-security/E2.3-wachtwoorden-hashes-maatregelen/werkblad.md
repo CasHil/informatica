@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ontdekt hoe een site je wachtwoord controleert en wat je tegen gevaren doet.
+
 Gebruik nooit een echt wachtwoord, niet op dit blad en niet in je programma.
 
 De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste 12.
@@ -15,11 +17,17 @@ De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste
 | Daan | `9ed1515819de` |
 | Yara | `9871e0edd0ca` |
 
-**a.** Wat kun je uit deze tabel halen, en wat niet?
+**a.** Schrijf op wat je uit de tabel kunt halen, en wat niet.
+
+.................................................................................................
 
 **b.** Welke twee gebruikers hebben dezelfde code? Wat betekent dat?
 
+.................................................................................................
+
 **c.** Het wachtwoord staat er niet in. Hoe kan de site dan toch controleren of Sam het goede wachtwoord typt?
+
+.................................................................................................
 
 ## Opdracht 1: welke maatregel, welke laag?
 
@@ -47,7 +55,9 @@ In de database staat voor Noor de hash `c7052310ddf1`. Drie keer probeert iemand
 
 **a.** Vul de tabel in.
 
-**b.** De site gebruikt nu zout. Noor (zout `w9Pn`) en Yara (zout `k3Rv`) kozen allebei het wachtwoord welkom. Hun opgeslagen hashes zijn `5c8486d531b1` en `d6632eb667c5`. Zie je aan de hashes dat ze hetzelfde wachtwoord hebben? Waarom (niet)?
+**b.** De site gebruikt nu zout. Noor (zout `w9Pn`) en Yara (zout `k3Rv`) kozen allebei het wachtwoord welkom. Hun opgeslagen hashes zijn `5c8486d531b1` en `d6632eb667c5`. Zie je aan de hashes dat ze hetzelfde wachtwoord hebben? Leg uit.
+
+.................................................................................................
 
 ## Opdracht 3: hoe lang duurt raden?
 
@@ -61,15 +71,23 @@ Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoor
 | 12 kleine letters (26^12) | | |
 | 8 tekens uit 94 soorten (94^8) | | |
 
-**a.** Vul de tabel in. Havo: de eerste drie rijen en de laatste. Vwo: alle rijen. Reken seconden om naar uren of dagen als dat handiger is.
+**a.** Vul de tabel in. Havo: de eerste drie rijen en de laatste. Vwo: alle rijen, begin met 6 en 10 letters. Reken seconden om naar uren of dagen als dat handiger is.
 
 **b.** Hoeveel keer zoveel mogelijkheden krijg je als er één kleine letter bij komt?
 
+.................................................................................................
+
 **c.** Je hebt 8 kleine letters. Wat helpt meer: vier kleine letters erbij, of 8 tekens uit alle 94 soorten? Vergelijk hoeveel keer zoveel mogelijkheden het oplevert.
+
+.................................................................................................
 
 **d. (vwo)** Een echte site gebruikt een trage hashfunctie: een aanvaller haalt maar 10 000 hashes per seconde. Hoe lang duurt het nu om alle wachtwoorden van 8 kleine letters te proberen? Hoeveel keer zo lang is dat?
 
+.................................................................................................
+
 **e.** Waarom gelden deze tijden alleen voor een willekeurig gekozen wachtwoord? Schrijf het op in één zin.
+
+.................................................................................................
 
 ## Opdracht 4: zes bedreigingen, zes maatregelen
 
@@ -88,7 +106,11 @@ Dit zijn de zes bedreigingen uit opdracht 5 van het werkblad van E2.1.
 
 **b.** Bij welke bedreiging heb je twee maatregelen in twee lagen nodig? Leg uit waarom één maatregel niet genoeg is.
 
+.................................................................................................
+
 **c. (vwo)** Een tweede stap bij het inloggen maakt een site veiliger. Welke eigenschap kan er voor een gebruiker juist onder lijden? Geef een voorbeeld.
+
+.................................................................................................
 
 ## Opdracht 5: een hash in Python
 
@@ -156,6 +178,29 @@ Een virus komt binnen via een onbekende usb-stick op een schoolcomputer.
 
 .................................................................................................
 
+**c.** Een site blokkeert je account na drie foute pogingen. Welk nieuw gevaar ontstaat daardoor? En helpt de blokkade als de database al gestolen is?
+
+.................................................................................................
+
 ## Wat snap je nog niet?
 
 Schrijf één vraag op voor het begin van de volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Kijk naar de lengte van de codes en zoek codes die vaker voorkomen.
+- **Opdracht 0, hint 2.** Bij c: wat kan de site doen met wat Sam nu typt?
+- **Opdracht 1, hint 1.** Vraag eerst: waar zit de zwakke plek? Daarna: wat maakt die dicht?
+- **Opdracht 1, hint 2.** Bij een virus zijn twee dingen nodig: voorkomen en herstellen.
+- **Opdracht 2, hint 1.** Vergelijk elke hash teken voor teken met `c7052310ddf1`.
+- **Opdracht 3, hint 1.** Aantal mogelijkheden gedeeld door pogingen per seconde geeft seconden.
+- **Opdracht 3, hint 2.** Voor 6 letters: reken eerst 26^6 uit en deel door 10 000 000 000.
+- **Opdracht 3, hint 3.** Bij c: hoeveel keer zoveel is 26^4? Vergelijk dat met 94^8 gedeeld door 26^8.
+- **Opdracht 4, hint 1.** Zoek bij elke rij eerst wat er kapot gaat of uitlekt.
+- **Opdracht 4, hint 2.** Bij c: wat als je je telefoon kwijt bent?
+- **Opdracht 5, hint 1.** Bij a: bedenk dat een hoofdletter een ander teken is.
+- **Opdracht 5, hint 2.** Bij f: maak een lus over `woorden` en gebruik `vingerafdruk(woord)[:12]`.
+- **Opdracht 6, hint 1.** Kijk bij elke maatregel wanneer hij werkt: ervoor, tijdens of erna.
+- **Opdracht 6, hint 2.** Bij c: wat als iemand expres drie keer fout typt met jouw naam?

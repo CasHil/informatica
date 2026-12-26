@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---
 
-# Een gelekte database
+# Wachtwoorden veilig opslaan en andere beveiliging
 
-Wachtwoorden, hashes en meer
+Wat kan een dief met een gelekte database?
 
 <!--
 Les E2.3. Vorige les: E2.2 (versleuteling). Dit is de laatste les van E2.
@@ -37,7 +37,6 @@ Overgang: "Onderweg is het veilig. Maar wat gebeurt er met je wachtwoord als het
 
 ---
 layout: statement
-build: lines
 ---
 
 # Een webshop is gehackt
@@ -69,7 +68,7 @@ Ik zeg het woord hash nog niet.
 clicks: 5
 ---
 
-# Wat komt er uit de machine?
+# Gok: wat komt er uit de machine?
 
 <div class="vs-ruim"><Voorspel :breed="330" :rijen="[
   { code: 'pizza', uit: '9ed1515819de', bij: '' },
@@ -98,9 +97,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een hash, in twee zinnen
-- Voorspellen: hoe lang raden duurt, uitgerekend
-- Noemen: bij een bedreiging maatregel en laag
+- Uitleggen hoe een site je wachtwoord controleert
+- Uitrekenen hoe lang wachtwoorden raden duurt
+- Bij een gevaar maatregel en laag noemen
 
 </Stagger>
 
@@ -215,6 +214,8 @@ clicks: 1
 
 # Noor en Yara kiezen allebei welkom. De site gebruikt zout.
 
+Wat staat er in de database?
+
 <Keuze :opties="['Twee dezelfde hashes', 'Twee verschillende hashes', 'Geen hashes', 'Twee dezelfde zouten']" :goed="1" />
 
 <!--
@@ -242,7 +243,7 @@ clicks: 4
 .vs-ruim2 :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 250px 1fr; }
 </style>
 
-<div class="les-bijschrift">Aanname: 10 miljard pogingen per seconde, tegen een hash zonder zout.</div>
+<div class="les-bijschrift">Gok elke regel eerst. Aanname: 10 miljard pogingen per seconde, hash zonder zout.</div>
 
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je kunt uitrekenen hoe lang raden duurt. De klas voorspelt eerst: "Een computer probeert alle wachtwoorden van deze soort. Hoe lang duurt het?" Per rij schrijft iedereen een gok op een briefje, daarna klik ik.
@@ -274,7 +275,7 @@ Heeft minder dan 80% het goed, dan doe ik nog een voorbeeld op het bord: 9 klein
 clicks: 2
 ---
 
-# Vier maatregelen en hun laag
+# Op welke laag werkt elke maatregel?
 
 <Maatregelen />
 
@@ -335,7 +336,7 @@ clicks: 4
 - Risicoanalyse: hoe groot is de kans, hoe groot de schade?
 - Pak eerst de grootste risico's aan
 - Wachtwoorddiscipline: elk account een eigen wachtwoord
-- Klik niet zomaar op links of usb-sticks
+- Open niet zomaar links of onbekende usb-sticks
 
 </Stagger>
 
@@ -352,7 +353,7 @@ class: cols-2-slide
 
 # Samen: welke maatregel hoort bij welke laag?
 
-Pak opdracht 5 van het werkblad van E2.1 erbij. Noem maatregel en laag.
+Werkblad opdracht 1: noem maatregel en laag. Je ideeën uit E2.1 helpen.
 
 <div class="cols-2">
 <div>
@@ -386,10 +387,10 @@ Heeft minder dan 80% het goed, dan doe ik nog een geval op het bord, bijvoorbeel
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo en vwo: opdracht 3 en 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 3abc, 4. Vwo: 3abcd, 4ab
+- Twee minuten alleen. Vast? Buur, dan ik
 - Klaar? Opdracht 2 (havo) of 5
+- Thuis havo: 2, 3e, 5. Vwo: 3e, 4c, 5
 
 <Timer :minuten="8" />
 
@@ -406,14 +407,14 @@ Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3e. Havo ook opdracht 2,
 # Wat neem je mee uit deze les?
 
 1. Waarom bewaart een site een hash en niet het wachtwoord? Hoe controleert hij je login?
-2. Je wachtwoord krijgt één letter erbij. Hoeveel keer meer pogingen?
+2. Er komt één kleine letter bij. Hoeveel keer zoveel pogingen?
 3. De harde schijf van de server brandt af. Maatregel en laag?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat; de site hasht wat je typt en vergelijkt met de hash in de database (doel 1). 2 26 keer zoveel (doel 2). 3 een back-up op een andere plek, fysieke laag (doel 3).
-Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan begin ik de volgende les over beveiliging met één minuut lagen en maatregelen.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan begin ik de volgende les (F1.1) met één minuut lagen en maatregelen.
 -->
 
 ---

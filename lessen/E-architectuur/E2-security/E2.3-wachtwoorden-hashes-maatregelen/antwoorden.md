@@ -101,7 +101,9 @@ Uitvoer: `gevonden: welkom` (`c7052310ddf1`). `9871e0edd0ca` is `tulp7x`; dat st
 
 **a.** (T1) Virusscanner geeft alarm: detectie. Back-up terugzetten: correctie. Computer van het netwerk halen: repressie. Geen onbekende usb-sticks meer gebruiken: preventie. Veelgemaakte fout: de back-up als preventie noemen; hij werkt pas nadat het misging.
 
-**b.** (I) Een risicoanalyse kijkt naar kans en schade. Verlies van alle gegevens (bijvoorbeeld door een schijfcrash) komt vaak voor en doet veel pijn, dus een back-up levert veel op voor weinig geld. Een dure beveiliging tegen een kleine kans levert minder op.
+**b.** (I) Een risicoanalyse kijkt naar kans en schade. Verlies van alle gegevens (bijvoorbeeld door een schijfcrash) kan elke school overkomen en doet veel pijn, dus een back-up levert veel op voor weinig geld. Een dure beveiliging tegen een kleine kans levert minder op.
+
+**c.** (I) Het nieuwe gevaar: iemand typt expres drie keer een fout wachtwoord met jouw naam en sluit je buiten. Dat raakt de beschikbaarheid. Tegen een gestolen database helpt de blokkade niet: de aanvaller raadt dan op zijn eigen computer en de site telt niets. Daar helpen een lang wachtwoord, zout en een trage hash. Een goed antwoord noemt ook dat een korte wachttijd milder is dan een blijvende blokkade.
 
 ## Exit-ticket
 
