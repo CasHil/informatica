@@ -37,7 +37,7 @@ De doelen komen op slide 7, nadat de klas zelf drie manieren heeft gevonden om i
 | 0:16 | Voordoen, controle 2 en 3 | 10 tot en met 12 | Maakt de lijst grover, telt k hardop | Schrijft vóór elke klik een getal |
 | 0:27 | Uitleg en controle 4 | 13 tot en met 15 | Het gat van techniek, wet en gedrag | Kiest het gat |
 | 0:33 | Begeleide inoefening, controle 5 | 16 | De fietsapp Trapper | Opdracht 1 |
-| 0:39 | Zelfstandig werken | 17 | Loopt rond | Havo 2 en 3, vwo 2a, 3 en 4 |
+| 0:39 | Zelfstandig werken | 17 | Loopt rond | Havo 2 en 3, vwo 2a en 4 |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 7 minuten, met vóór elke klik een getal op het wisbordje.
@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 11 | Wat is k in dit stukje van zes rijen? | A (1) | 2 | Tel samen op het bord: groepen van 2, 3 en 1 |
 | 3 | 12 | Wat kost grover maken? | C (minder vragen te beantwoorden) | 2 | Slide 10: de doorgestreepte vragen |
 | 4 | 15 | Regel: bewaar niets te lang. Wanneer helpt hij niet? | D (club houdt oude lijsten, niemand controleert) | 3 | Slide 14, klik 2: "En als de club zich er niet aan houdt?" |
-| 5 | 16 | De fietsclub spreekt af geen route naar een huis te delen: het gat? | A (werkt alleen als iedereen meedoet) | 3 | Maak opdracht 1c klassikaal |
+| 5 | 16 | Trapper wist ritten na 30 dagen vanzelf: het gat? | A (binnen 30 dagen kan een rit nog lekken) | 3 | Vraag: "Wat kan er in die 30 dagen nog gebeuren?" |
 
 Wat een fout antwoord betekent:
 
@@ -105,13 +105,14 @@ Wat een fout antwoord betekent:
 - Moment 2, B: kijkt alleen naar de eerste rijen. C of D: telt de middelste of grootste groep. Zeg: "Zoek de rij die het meest alleen staat."
 - Moment 3, A: ziet de ruil niet. B of D: haalt er iets bij wat niet gebeurt.
 - Moment 4, A: verwart een gat met moeilijke taal. B: versleutelen lost te lang bewaren niet op. C: verwart het gat met het recht op inzage.
-- Moment 5, B of C: leest de maatregel verkeerd. D: denkt dat een afspraak een wet is.
+- Moment 5, B: noemt wat de maatregel juist tegenhoudt. C: denkt aan een afspraak. D: leest de maatregel verkeerd.
 
 **Slide 16, 6 minuten: werkblad opdracht 1.**
 
-1. Doe 1a voor op het bord, met de drie vragen: technisch; houdt tegen dat oude ritten jaren blijven liggen; gat: in die 30 dagen kan er nog iets lekken.
-2. Tweetallen maken 1b; bespreek het klassikaal.
-3. Iedereen maakt 1c alleen. Klik daarna pas, want de keuzes geven het antwoord (controle 5).
+1. Doe 1a voor op het bord tot en met "Houdt tegen": technisch; houdt tegen dat oude ritten jaren blijven liggen. Zeg het gat niet.
+2. Klik: controle 5 vraagt het gat van 1a. Laat iedereen het daarna invullen.
+3. Tweetallen maken 1b; bespreek het klassikaal.
+4. Iedereen maakt 1c alleen.
 
 ## Zelfstandig werken
 
@@ -121,14 +122,14 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- | --- |
 | 2a tot en met c | k tellen bij drie versimpelingen | in de les | alleen 2a | havo 5, vwo 1 minuut |
 | 2d | Wat de club niet meer kan vragen | huiswerk | overslaan | 2 minuten |
-| 3 | Drie maatregelen voor Studiehulp | begin in de les | in de les | havo 2, vwo 3 minuten |
-| 4 | Een groep waarin iedereen hetzelfde heeft | extra | in de les | 3 minuten |
+| 3 | Drie maatregelen voor Studiehulp | begin in de les | huiswerk, of als je klaar bent | 3 minuten |
+| 4 | Een groep waarin iedereen hetzelfde heeft | extra | in de les | 4 minuten |
 | 5 | Drie maatregelen in een echte app | huiswerk | huiswerk, met gat | 10 minuten |
 | 6 | Twee berichten die samen lekken (synthese) | extra | extra | wie tijd over heeft |
 
 Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 1c of 2a. Hebben drie of meer leerlingen 2a fout, tel dan één groep samen op het bord. Vraag bij het rondlopen: "Hoe controleer je dat?"
 
-Huiswerk is wat niet af is, plus opdracht 5; havo ook 2d. Samen ongeveer 15 minuten. Opdracht 5 kan op een telefoon.
+Huiswerk havo: de rest van opdracht 3, 2d en opdracht 5. Huiswerk vwo: opdracht 3 en 5. Samen ongeveer 15 minuten. Opdracht 5 kan op een telefoon.
 
 ## Afsluiting (exit-ticket)
 
@@ -147,7 +148,7 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 - **Havo:** de drie soorten herkennen, k tellen in een tabel van acht, per maatregel het gat noemen (opdracht 1 tot en met 3).
 - **Vwo:** opdracht 4: een groep van drie waarin iedereen hetzelfde heeft, lekt toch. Bij opdracht 5 noemt vwo ook het gat.
-- **Sneller klaar:** havo 2d, opdracht 4 en 6; vwo opdracht 6.
+- **Sneller klaar:** havo 2d, opdracht 4 en 6; vwo opdracht 3 en 6.
 - **Meer steun nodig:** opdracht 1c met zinsbeginnen: "Dit is … want …", "Het houdt … tegen", "Het gat is …".
 
 ## Misconcepties

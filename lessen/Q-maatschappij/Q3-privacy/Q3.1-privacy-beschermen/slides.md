@@ -150,7 +150,7 @@ clicks: 3
 </style>
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Eerst vraag ik: "Bij klik 1 staat bij 'wie voert het uit' ..." en een leerling vult dat aan.
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Vraag: "Stel, het systeem maakt de lijst zelf grover. Wie voert de maatregel dan uit?"
 Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. Uitzondering: geen melding als het lek waarschijnlijk geen risico geeft. Bron: Verordening (EU) 2016/679 (AVG), art. 33 lid 1; Autoriteit Persoonsgegevens. Over de boete zeg ik hier alleen het woord; ik noem bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 14). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
 Wat er niet bij komt: de volledige lijst van wetten, en maatregelen die twee soorten mengen (een afspraak die door techniek wordt afgedwongen: zeg "dat is een mengvorm" en ga door).
 Let op de term: in de eindterm staat "technische, juridische en sociale maatregelen"; ik gebruik die woorden naast "techniek, wet en gedrag".
@@ -306,20 +306,20 @@ Trapper bewaart je fietsritten. Opdracht 1: a samen, b met je buur, c alleen.
 
 <v-click at="1">
 
-De fietsclub spreekt af: deel geen route naar een huis. Wat is het gat?
+Trapper wist ritten na 30 dagen vanzelf. Wat is het gat?
 
-<Keuze :opties="['Het werkt alleen als iedereen meedoet', 'De ritten worden nooit gewist', 'Niemand mag meer fietsen', 'Het is een wet']" :goed="0" :at="2" />
+<Keuze :opties="['Binnen 30 dagen kan een rit nog lekken', 'Oude ritten blijven jaren liggen', 'Het werkt alleen als iedereen meedoet', 'Niemand mag meer fietsen']" :goed="0" :at="2" />
 
 </v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:39), doel 3. Ik doe, wij doen, jij doet met de maatregelen van Trapper (werkblad opdracht 1).
-Ik doe 1a voor met de drie vragen: "Welke soort? Wie voert het uit? Wat houdt het tegen en wat is het gat?" Maatregel 1: automatisch wissen na 30 dagen. Soort: technisch (het systeem wist). Houdt tegen: dat een oude rit nog jaren ergens ligt. Gat: in die 30 dagen kan er nog steeds iets lekken.
+Ik doe 1a voor tot en met "Houdt tegen": "Welke soort? Wie voert het uit? Wat houdt het tegen?" Maatregel 1: automatisch wissen na 30 dagen. Soort: technisch (het systeem wist). Houdt tegen: dat een oude rit nog jaren ergens ligt. Het gat zeg ik niet: dat is controle 5.
+Controle 5 komt meteen daarna. Klik 1: de vraag met de keuzes. Klik 2: het antwoord, pas als alle bordjes omhoog zijn geweest.
+Goed is A. Wie B kiest, noemt wat de maatregel juist tegenhoudt. Wie C kiest, denkt aan een afspraak: hier wist het systeem zelf. Wie D kiest, leest de maatregel verkeerd.
+Heeft minder dan 80% het goed, dan vraag ik: "Wat kan er in die 30 dagen nog gebeuren?" en wordt het zelfstandig werken korter.
 Wij doen 1b in tweetallen en bespreken het klassikaal na: "Een regel verplicht Trapper een lek binnen 72 uur te melden." Soort: juridisch. Gat: melden voorkomt het lek niet, en het werkt alleen als Trapper het lek merkt en zich aan de regel houdt.
 Jij doet 1c alleen: "De leden van de fietsclub spreken af geen routes naar iemands huis te delen." Soort: sociaal. Gat: werkt alleen als iedereen zich eraan houdt.
-Controle 5 komt na 1c: de Keuze met het gat van maatregel c. Ik klik pas als iedereen 1c heeft ingevuld. Klik 1: de vraag met de keuzes; klik 2: het antwoord.
-Goed is A. Wie B of C kiest, leest de maatregel verkeerd. Wie D kiest, denkt dat een afspraak een wet is.
-Heeft minder dan 80% het goed, dan doe ik opdracht 1c eerst klassikaal en wordt het zelfstandig werken korter.
 -->
 
 ---
@@ -327,18 +327,18 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c eerst klassikaal en wordt 
 # Werk nu zelf verder op het werkblad
 
 - Havo: maak opdracht 2 en 3.
-- Vwo: maak opdracht 2a, 3 en 4.
+- Vwo: maak opdracht 2a en 4.
 - Werk eerst twee minuten zonder hulp.
 - Vast? Lees een hint, vraag je buur.
 
-Klaar? Havo maakt 2d, 4 en 6, vwo maakt 6. Thuis: wat niet af is en opdracht 5. Havo ook 2d.
+Klaar? Havo: 2d en 4. Vwo: opdracht 3. Thuis havo: rest, 2d en 5. Thuis vwo: 3 en 5.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en werken ze korter zelfstandig.
-Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut), 3 (3 minuten) en 4 (3 minuten; de rest thuis). Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (havo 2d, 4 en 6, vwo 6).
+Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut) en 4 (4 minuten). Wie klaar is, begint aan 3; vwo maakt die anders thuis. Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten. Opdracht 6 is extra.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (havo 2d en 4, vwo 3).
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Ze hebben alleen een werkblad en een pen nodig.
 -->
 
