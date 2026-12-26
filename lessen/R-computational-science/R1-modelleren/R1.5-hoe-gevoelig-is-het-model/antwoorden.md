@@ -101,6 +101,20 @@ for stap in range(1, 31):
         break
 ```
 
+Zonder `break` kan het ook:
+
+```python
+x = 0.5
+y = 0.5001
+eerste = 0
+for stap in range(1, 31):
+    x = 3.9 * x * (1 - x)
+    y = 3.9 * y * (1 - y)
+    if abs(x - y) > 0.01 and eerste == 0:
+        eerste = stap
+print(eerste)
+```
+
 **c.** (I) Een verschil van 0,0001 groeit uit tot een groot verschil: na 22 stappen is het meer dan 0,01, rond stap 30 lijken x en y niet meer op elkaar. Een weermodel dat zo gevoelig is, kan maar een beperkte tijd vooruit. Met een betere thermometer kom je iets verder, maar ook een heel kleine meetfout wordt uiteindelijk groot.
 
 ## Opdracht 7

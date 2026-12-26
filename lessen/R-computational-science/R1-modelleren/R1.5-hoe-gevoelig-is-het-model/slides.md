@@ -131,7 +131,7 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-UITLEG stap 1, VOORDOEN (hardop denken) en CONTROLE 1 (0:12 tot 0:17). Eén nieuw idee: het recept voor één meting. Eén klik per stap. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 weer zien en ga ik een klik terug.
+UITLEG stap 1, VOORDOEN (hardop denken) en CONTROLE 1 (0:12 tot 0:15). Eén nieuw idee: het recept voor één meting. Eén klik per stap. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 weer zien en ga ik een klik terug.
 Bij klik 1 zeg ik: "Eerst draai ik het model met de gemeten waarden. Dat is mijn basis: 656."
 Bij klik 4 zeg ik: "Afgerond: 18,2. Groei 10% hoger geeft 18,2% meer algen."
 Bij klik 2 zeg ik: "Ik verander maar één getal. Als ik er twee verander, weet ik niet meer wat welk effect deed."
@@ -143,7 +143,7 @@ Na klik 4 laat ik zien dat dit dezelfde 18,2 is als net in de grafiek. Wisbordvr
 clicks: 1
 ---
 
-# Groei gaat van 200 naar 230. Hoeveel procent is dat?
+# De uitkomst gaat van 200 naar 230. Hoeveel procent hoger?
 
 <Keuze :opties="['15%', '30%', '30', '115%']" :goed="0" />
 
@@ -171,7 +171,7 @@ Het min-teken laat je weg: het gaat om de grootte.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: rangschikken en gebruiken. De gevoeligste instelling staat bovenaan: die meet je het nauwkeurigst, want een kleine fout daar telt het zwaarst.
-Een negatief percentage (instelling lager, uitkomst lager) is even gevoelig als een positief: groei 10% lager geeft 19,9% minder. Dat doen we op het werkblad.
+Een negatief percentage (instelling lager, uitkomst lager) is even gevoelig als een positief: groei 10% lager geeft 19,9% minder. Een daling zie je straks bij opdracht 1c.
 Ik vraag: "En de laatste? Waarom hoef je start niet zo nauwkeurig te meten?" Antwoord: een fout daar telt veel minder.
 -->
 
@@ -179,15 +179,15 @@ Ik vraag: "En de laatste? Waarom hoef je start niet zo nauwkeurig te meten?" Ant
 clicks: 1
 ---
 
-# Je mag één getal nauwkeuriger meten. Welke?
+# Een kraam: wat meet je het eerst nauwkeuriger?
 
-Ander model, elk getal 10% hoger: **a** +2%, **b** −9%, **c** +6%.
+Elk getal is een keer 10% hoger gezet.
 
-<Keuze :opties="['a', 'b', 'c', 'maakt niet uit']" :goed="1" />
+<Keuze :opties="['prijs: winst +6%', 'klanten: winst +8%', 'huur: winst −12%', 'maakt niet uit']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:18 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: B, want 9 is het grootst. Het min-teken zegt alleen de richting.
-Wie C kiest, zoekt het grootste getal mét zijn teken. Wie A kiest, neemt de eerste. Wie D denkt dat elke fout even zwaar telt: dan ga ik terug naar de grafiek van slide 4.
+CONTROLE 3 (0:18 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: C, want 12 is het grootst. Het min-teken zegt alleen de richting.
+Wie B kiest, vergeet dat het min-teken niet telt voor de volgorde. Wie A kiest, neemt de eerste. Wie D denkt dat elke fout even zwaar telt: dan ga ik terug naar de grafiek van slide 4.
 Ik zeg erbij: in de vijver geldt de volgorde voor dag 12. Dat de dag ertoe doet, ontdekken we nu.
 -->
 
@@ -273,7 +273,8 @@ Opdracht 1 op het werkblad: gebruikers per week, met telkens één instelling 10
 | vertrek +10% | 2974 | ? |
 
 <!--
-BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 6. Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
+BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 6. Nu deel ik het werkblad uit, niet eerder: opdracht 2 verklapt de ontdekking.
+Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
 Na 1c schrijft de klas op het wisbordje: het percentage van vertrek (min 7,3) en de rangorde (groei, start, vertrek). Dit is CONTROLE 6 voor doel 1 en 2.
 Wie het verschil deelt door de nieuwe uitkomst (2974) gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, is goed voor de rangorde, maar niet voor de richting.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfstandig werken in.
@@ -303,7 +304,7 @@ Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 
 # Wat neem je mee uit deze les?
 
-1. Groei gaat van 50 naar 56. Hoeveel procent?
+1. De uitkomst gaat van 50 naar 56. Hoeveel procent hoger?
 2. Welke telt op dag 30 het zwaarst: start, groei of maximum?
 3. Na 12 dagen: 399 algen bij groei 0,4 en 870 bij groei 0,6. De groei ligt ertussen. Wat schrijf je op?
 

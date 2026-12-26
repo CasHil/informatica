@@ -60,7 +60,7 @@ Daarna mondeling: "Is `0.1 + 0.2 == 0.3` in Python waar?" Nee, kommagetallen zij
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | Niet elke instelling telt even zwaar: 10% erbij geeft verschillende veranderingen | De naam, code |
-| 1 | 7 | Gevoeligheid meten: één instelling 10% veranderen, opnieuw draaien, verschil in procenten | Een instelling lager maken (werkblad) |
+| 1 | 7 | Gevoeligheid meten: één instelling 10% veranderen, opnieuw draaien, verschil in procenten | Een daling (opdracht 1c) |
 | 2 | 9 | Op volgorde van invloed zetten; de grootte telt, niet het min-teken | Een formule voor gevoeligheid |
 | 3 | 11 en 12 | De volgorde hangt af van het moment: dag 12 is anders dan dag 30 | |
 | 4 | 14 | Een onzekere instelling geeft een bereik: draai het model twee keer | Statistiek |
@@ -97,8 +97,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Gewone waarden geven 400, 10% hogere groei geeft 460. Is 460 de basis, ja of nee? | Nee | 1 | Zeg: de basis is altijd de uitkomst met de onveranderde waarden (400) |
-| 2 | 8 | Groei van 200 naar 230: hoeveel procent? | A (15%) | 1 | Voorbeeld op het bord: van 100 naar 120 |
-| 3 | 10 | Ander model: a +2%, b −9%, c +6%. Welke meet je nauwkeuriger? | B (b) | 2 | Terug naar slide 9: de grootte telt |
+| 2 | 8 | Uitkomst van 200 naar 230: hoeveel procent hoger? | A (15%) | 1 | Voorbeeld op het bord: van 100 naar 120 |
+| 3 | 10 | Kraam: prijs +6%, klanten +8%, huur −12%. Wat meet je het eerst nauwkeuriger? | C (huur) | 2 | Terug naar slide 9: de grootte telt |
 | 4 | 13 | Voorspelling voor dag 60: wat meet je goed? | C (maximum) | 2 | Zet dag 5 en dag 30 naast elkaar |
 | 5 | 15 | Maximum 900 tot 1100: bereik op dag 30? | D (900 tot 1100) | 3 | Slide 14, terug tot klik 3 |
 | 6 | 16 | Opdracht 1c: percentage van vertrek, en de volgorde | −7,3%; groei, start, vertrek | 1 en 2 | Doe opdracht 1c samen |
@@ -107,7 +107,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, ja: de leerling verwart de basis met de nieuwe uitkomst na het veranderen van een instelling.
 - Moment 2, B (30%): niet door de basis gedeeld. C (30): het verschil in plaats van een percentage. D (115%): nieuw gedeeld door oud.
-- Moment 3, A (a): neemt de eerste. C (c): vergelijkt met het min-teken erbij. D: denkt dat elke fout even zwaar telt.
+- Moment 3, A (prijs): neemt de eerste. B (klanten): vergelijkt met het min-teken erbij. D: denkt dat elke fout even zwaar telt.
 - Moment 4, B (groei): neemt het antwoord van dag 12 over. D: alles even zwaar.
 - Moment 5, A (0 tot 1100): een bereik dat niets zegt. B (precies 1000): geen bereik. C (656 tot 1000): rekent met dag 12.
 - Moment 6: wie deelt door 2974 gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, heeft de volgorde goed maar de richting niet.
@@ -144,7 +144,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2 "Hoe cont
 
 **Slide 18, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
-1. Groei gaat van 50 naar 56. Hoeveel procent is dat? (doel 1, antwoord 12%)
+1. De uitkomst gaat van 50 naar 56. Hoeveel procent hoger? (doel 1, antwoord 12%)
 2. Welke instelling is op dag 30 het gevoeligst? (doel 2, antwoord maximum)
 3. Na 12 dagen: 399 algen bij groei 0,4 en 870 bij groei 0,6. De groei ligt ertussen. Wat schrijf je op? (doel 3, antwoord "tussen 399 en 870 algen na 12 dagen")
 

@@ -84,6 +84,8 @@ print("maximum", gevoeligheid(basis, simuleer(10, 0.5, 1100, dagen)))
 
 Gebruik `simuleer` uit opdracht 2. Schrijf elk antwoord op als "tussen … en …".
 
+Zo print je het aantal algen: `print(simuleer(10, 0.4, 1000, 12))`.
+
 **a.** De groei ligt tussen 0,4 en 0,6. Hoeveel algen zijn er na 12 dagen?
 
 Tussen ........ en ........
