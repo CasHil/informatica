@@ -325,8 +325,8 @@ layout: end
 
 # Levert het eerlijke ontwerp ook iets op?
 
-Volgende les: voor wie ontwerp je? Later: effecten meten
+Volgende les: voor wie ontwerp je? Later: meten wat je ontwerp doet
 
 <!--
-AFSLUITING (0:50). Vooruitblik. Het eerlijke Fitrun heeft misschien minder abonnees. Hoe meet je wat een ontwerp echt oplevert? Daar gaat UX2.6 (Effecten meten, ook voor vwo) over. UX2.6 begint met het Fitrun-voorbeeld van vandaag. De volgende les in de rij is UX2.1 voor hv; het meten staat in UX2.6.
+AFSLUITING (0:50). Vooruitblik. Het eerlijke Fitrun heeft misschien minder abonnees. Hoe meet je wat een ontwerp echt oplevert? Daar gaat UX2.6 (Meten wat je ontwerp doet, ook voor vwo) over. UX2.6 begint met het Fitrun-voorbeeld van vandaag. De volgende les in de rij is UX2.1 voor hv; het meten staat in UX2.6.
 -->
