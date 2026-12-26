@@ -1,0 +1,2139 @@
+{
+  "version": 3,
+  "sha": "b73177195b29bde8df98ec41a3e934e626b7e645",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-95.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lesson change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Het volgende woord"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe een chatbot schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Weet hij eigenlijk wat hij zegt?"
+        }
+      ],
+      "path": "/dia/I2.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Het volgende woord"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe een chatbot schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Weet hij eigenlijk wat hij zegt?"
+        }
+      ],
+      "path": "/dia/I2.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Het volgende woord"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe een chatbot schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Weet hij eigenlijk wat hij zegt?"
+        }
+      ],
+      "path": "/dia/I2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Het volgende woord"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe een chatbot schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "added",
+          "text": "Weet hij eigenlijk wat hij zegt?"
+        }
+      ],
+      "path": "/dia/I2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden I2.5: Taalmodellen, het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden I2.5: Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) de kat zit op de kat zit op de kat. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de. En weer opnieuw.)"
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) De zin herhaalt zich en houdt nooit op."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) \"het brood .\" Na het volgen brood en kind allebei 2 keer; brood komt eerst in het alfabet, en na brood komt een punt. Wie \"kind\" kiest, heeft de afspraak niet gevolgd."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) hond eet het brood . (Na hond volgen eet, slaapt en zit elk 1 keer; eet komt eerst in het alfabet. Na eet: het. Na het: brood en kind elk 2 keer, dus brood.)"
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) slaapt op de kat zit op de kat zit op. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de.)"
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Na brood komt een punt. Na op komt weer de, en dan begint het rondje opnieuw."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Bijvoorbeeld \"de kat zit op de kat zit op de mat .\""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Oneindig veel. Na \"op de\" mag het model weer \"kat\" kiezen en hetzelfde rondje maken. Elk extra rondje geeft een nieuwe, langere zin die op een punt kan eindigen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Elk rondje vermenigvuldigt de kans met 4/14 × 2/4 × 1 × 1 = 1/7. De zin kan dus altijd, maar wordt steeds onwaarschijnlijker."
+        }
+      ],
+      "path": "/les/I2.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden I2.5: Taalmodellen, het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden I2.5: Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) de kat zit op de kat zit op de kat. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de. En weer opnieuw.)"
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) De zin herhaalt zich en houdt nooit op."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) \"het brood .\" Na het volgen brood en kind allebei 2 keer; brood komt eerst in het alfabet, en na brood komt een punt. Wie \"kind\" kiest, heeft de afspraak niet gevolgd."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) hond eet het brood . (Na hond volgen eet, slaapt en zit elk 1 keer; eet komt eerst in het alfabet. Na eet: het. Na het: brood en kind elk 2 keer, dus brood.)"
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) slaapt op de kat zit op de kat zit op. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de.)"
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Na brood komt een punt. Na op komt weer de, en dan begint het rondje opnieuw."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Bijvoorbeeld \"de kat zit op de kat zit op de mat .\""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Oneindig veel. Na \"op de\" mag het model weer \"kat\" kiezen en hetzelfde rondje maken. Elk extra rondje geeft een nieuwe, langere zin die op een punt kan eindigen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Elk rondje vermenigvuldigt de kans met 4/14 × 2/4 × 1 × 1 = 1/7. De zin kan dus altijd, maar wordt steeds onwaarschijnlijker."
+        }
+      ],
+      "path": "/les/I2.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.4 Trainen, testen en waarom het misgaat"
+        },
+        {
+          "kind": "added",
+          "text": "I2.4 Een AI-model trainen en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.6 begint met de briefjes van het exit-ticket: slide 17 hier en slide 2 daar horen bij elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "In I2.6 (wanneer gebruik je AI) kom je op het exit-ticket terug."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking."
+        },
+        {
+          "kind": "added",
+          "text": "Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Claude Shannon, \"A Mathematical Theory of Communication\" (1948): bouwde Engelse tekst door woordparen te tellen. Nakijken: de bladzijde en het voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Claude Shannon, \"A Mathematical Theory of Communication\" (1948): maakte Engelse tekst waarin elk woord volgt op het vorige, door in een boek te zoeken wat daar na dat woord stond (artikel, sectie 3)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Brown en anderen, \"Language Models are Few-Shot Learners\" (2020): GPT-3 met 175 miljard gewichten, getraind op ongeveer 300 miljard tokens. Nakijken: de getallen in het artikel, en wat je in 2026 over nieuwere modellen kunt zeggen."
+        },
+        {
+          "kind": "removed",
+          "text": "Ji en anderen, \"Survey of Hallucination in Natural Language Generation\" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt. Nakijken."
+        },
+        {
+          "kind": "removed",
+          "text": "Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Nederlandse woorden vallen vaak in meer tokens uiteen dan Engelse. Nakijken: dit hangt van het model af."
+        },
+        {
+          "kind": "removed",
+          "text": "Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca). Nakijken: de feiten. Noem geen namen van de advocaten."
+        },
+        {
+          "kind": "added",
+          "text": "Brown en anderen, \"Language Models are Few-Shot Learners\" (2020): GPT-3 met 175 miljard gewichten, getraind op 300 miljard tokens (artikel)."
+        },
+        {
+          "kind": "added",
+          "text": "Ji en anderen, \"Survey of Hallucination in Natural Language Generation\" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt (artikel)."
+        },
+        {
+          "kind": "added",
+          "text": "Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Tekst in een andere taal dan Engels kost meestal meer tokens (OpenAI)."
+        },
+        {
+          "kind": "added",
+          "text": "Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca, CNBC). Noem geen namen van de advocaten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: op slide 11 wijst een leerling bij elke regel code de stap in de tabel aan. Op slide 6 koppel je de tabel aan de woorden van I2.4."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 95 min Bouw \"de kat slaapt op de mat\". Die zin staat niet in de tekst. Laat bij elke klik eerst voorspellen welke woorden kunnen volgen."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik begin met 'de'. Wat kan er volgen? Kat, bank, hond, mat, vis. Kat kwam het vaakst: 4 van de 14. Moet ik altijd kat kiezen?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit 2 keer, eet 1 keer, slaapt 1 keer. Ik kies slaapt. Niet het vaakste, maar het kan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Na slaapt kwam altijd op: 2 van de 2. Geen keuze.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Na op kwam altijd de: 6 van de 6.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De, weer. De tabel is dezelfde als aan het begin. Het model weet niet meer dat er 'kat slaapt op' stond. Ik kies mat.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Na mat komt altijd een punt: de zin is af.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Deze zin stond niet in de tekst. Ik heb hem gebouwd. De kans erop is 3 van 196, ongeveer 1,5 procent.\""
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: op slide 11 wijst een leerling bij elke regel code de stap in de tabel aan. Op slide 6 koppel je de tabel aan de woorden van I2.4 (trainen en testen)."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 95 min Bouw \"de kat slaapt op de mat\". Die zin staat niet in de tekst. Laat bij elke klik eerst voorspellen welke woorden kunnen volgen. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 4 is huiswerk (computer nodig, ongeveer 15 minuten); wat verder niet af is, ook."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 of 7."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 4, vwo opdracht 4 en 6, ongeveer 15 tot 25 minuten; wat niet af is ook. Zonder computer thuis: alleen voorspellen, het programma draait op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 synthese Hoeveel zinnen kan het model maken? extra extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 174 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 173 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6, en thuis opdracht 4f met een eigen tekst."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 6 of 7, en thuis opdracht 4f met een eigen tekst."
+        }
+      ],
+      "path": "/les/I2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.4 Trainen, testen en waarom het misgaat"
+        },
+        {
+          "kind": "added",
+          "text": "I2.4 Een AI-model trainen en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.6 begint met de briefjes van het exit-ticket: slide 17 hier en slide 2 daar horen bij elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "In I2.6 (wanneer gebruik je AI) kom je op het exit-ticket terug."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking."
+        },
+        {
+          "kind": "added",
+          "text": "Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Claude Shannon, \"A Mathematical Theory of Communication\" (1948): bouwde Engelse tekst door woordparen te tellen. Nakijken: de bladzijde en het voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Claude Shannon, \"A Mathematical Theory of Communication\" (1948): maakte Engelse tekst waarin elk woord volgt op het vorige, door in een boek te zoeken wat daar na dat woord stond (artikel, sectie 3)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Brown en anderen, \"Language Models are Few-Shot Learners\" (2020): GPT-3 met 175 miljard gewichten, getraind op ongeveer 300 miljard tokens. Nakijken: de getallen in het artikel, en wat je in 2026 over nieuwere modellen kunt zeggen."
+        },
+        {
+          "kind": "removed",
+          "text": "Ji en anderen, \"Survey of Hallucination in Natural Language Generation\" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt. Nakijken."
+        },
+        {
+          "kind": "removed",
+          "text": "Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Nederlandse woorden vallen vaak in meer tokens uiteen dan Engelse. Nakijken: dit hangt van het model af."
+        },
+        {
+          "kind": "removed",
+          "text": "Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca). Nakijken: de feiten. Noem geen namen van de advocaten."
+        },
+        {
+          "kind": "added",
+          "text": "Brown en anderen, \"Language Models are Few-Shot Learners\" (2020): GPT-3 met 175 miljard gewichten, getraind op 300 miljard tokens (artikel)."
+        },
+        {
+          "kind": "added",
+          "text": "Ji en anderen, \"Survey of Hallucination in Natural Language Generation\" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt (artikel)."
+        },
+        {
+          "kind": "added",
+          "text": "Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Tekst in een andere taal dan Engels kost meestal meer tokens (OpenAI)."
+        },
+        {
+          "kind": "added",
+          "text": "Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca, CNBC). Noem geen namen van de advocaten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: op slide 11 wijst een leerling bij elke regel code de stap in de tabel aan. Op slide 6 koppel je de tabel aan de woorden van I2.4."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 95 min Bouw \"de kat slaapt op de mat\". Die zin staat niet in de tekst. Laat bij elke klik eerst voorspellen welke woorden kunnen volgen."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik begin met 'de'. Wat kan er volgen? Kat, bank, hond, mat, vis. Kat kwam het vaakst: 4 van de 14. Moet ik altijd kat kiezen?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit 2 keer, eet 1 keer, slaapt 1 keer. Ik kies slaapt. Niet het vaakste, maar het kan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Na slaapt kwam altijd op: 2 van de 2. Geen keuze.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Na op kwam altijd de: 6 van de 6.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De, weer. De tabel is dezelfde als aan het begin. Het model weet niet meer dat er 'kat slaapt op' stond. Ik kies mat.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Na mat komt altijd een punt: de zin is af.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Deze zin stond niet in de tekst. Ik heb hem gebouwd. De kans erop is 3 van 196, ongeveer 1,5 procent.\""
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: op slide 11 wijst een leerling bij elke regel code de stap in de tabel aan. Op slide 6 koppel je de tabel aan de woorden van I2.4 (trainen en testen)."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 95 min Bouw \"de kat slaapt op de mat\". Die zin staat niet in de tekst. Laat bij elke klik eerst voorspellen welke woorden kunnen volgen. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 4 is huiswerk (computer nodig, ongeveer 15 minuten); wat verder niet af is, ook."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 of 7."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 4, vwo opdracht 4 en 6, ongeveer 15 tot 25 minuten; wat niet af is ook. Zonder computer thuis: alleen voorspellen, het programma draait op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 synthese Hoeveel zinnen kan het model maken? extra extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 174 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 173 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6, en thuis opdracht 4f met een eigen tekst."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 6 of 7, en thuis opdracht 4f met een eigen tekst."
+        }
+      ],
+      "path": "/les/I2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad I2.5: Taalmodellen, het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad I2.5: Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je ontdekt hoe een chatbot aan zijn zinnen komt en waarom hij soms onzin schrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Deze zin staat niet in de tekst. Kan het model hem toch maken? Leg uit."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Reken ook de kans uit op de hond eet het brood . Is die groter of kleiner dan bij a?"
+        },
+        {
+          "kind": "added",
+          "text": "De zin van vraag a staat niet in de tekst. Kan het model hem toch maken? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Reken ook de kans uit op de hond eet het brood . Schrijf op of die groter of kleiner is dan bij a."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Begin bij de. Schrijf de eerste tien woorden op die het model kiest."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat valt je op aan de zin?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Begin nu bij het. Welke zin maakt het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Begin bij hond. Schrijf de zin op die het model maakt."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Begin nu bij slaapt. Schrijf tien woorden op."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "De ene zin stopt, de andere niet. Hoe komt dat?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geeft wat_volgt(woorden, \"kind\") terug? Schrijf eerst je voorspelling op. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geeft wat_volgt(woorden, \"mat\") terug? Wat betekent dat voor de zin?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel wat wat_volgt(woorden, \"kind\") teruggeeft. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Voorspelling: ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zoek uit wat wat_volgt(woorden, \"mat\") teruggeeft. Schrijf op wat dat voor de zin betekent."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke van je drie zinnen staan niet in de tekst?"
+        },
+        {
+          "kind": "added",
+          "text": "........................................"
+        },
+        {
+          "kind": "added",
+          "text": "........................................"
+        },
+        {
+          "kind": "added",
+          "text": "........................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Zet een kruisje bij je zinnen die niet in de tekst staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak maakt het programma een goede zin?"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Draai tien keer en tel de goede zinnen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Het model bouwt \"de kat eet de …\". Welke woorden kunnen volgen als het alleen naar \"de\" kijkt? En als het naar \"eet de\" kijkt?"
+        },
+        {
+          "kind": "added",
+          "text": "Uit de vorige les. Een model overfit als het te precies op de trainingsdata past. Dan is het slecht op nieuwe voorbeelden."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Het model bouwt \"de kat eet de …\". Schrijf op welke woorden kunnen volgen als het alleen naar \"de\" kijkt. Schrijf dan op welke als het naar \"eet de\" kijkt."
+        },
+        {
+          "kind": "added",
+          "text": "Alleen \"de\": ........................ \"eet de\": ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke van de twee zinnen vindt het model waarschijnlijker? Is dat de zin die klopt?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "In de tekst staan 20 verschillende paren van twee woorden waarop nog een woord volgt. Bij 16 daarvan volgt altijd hetzelfde woord. Wat gebeurt er met twee woorden als context? Gebruik het woord overfitten."
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat heb je nodig om met twee woorden als context toch nieuwe, goede zinnen te bouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke zin het model waarschijnlijker vindt. Is dat de zin die klopt?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "In de tekst staan 20 verschillende paren woorden waarop nog een woord volgt. Bij 16 paren volgt altijd hetzelfde woord. Leg uit wat er gebeurt met twee woorden als context. Gebruik het woord overfitten."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat je nodig hebt om met twee woorden toch nieuwe, goede zinnen te bouwen."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: hoeveel zinnen kan het model maken? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik weer het model dat naar één woord kijkt."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een zin van minstens tien woorden die het model kan maken, met de vooraan en een punt aan het eind."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende zinnen kan het model maken die met de beginnen en op een punt eindigen? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Elk rondje \"kat zit op de\" maakt de zin vier woorden langer. Hoeveel keer zo klein wordt de kans op de zin bij elk extra rondje?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek elke zin met dat woord. Welk woord staat er direct achter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. \"eet\" staat in drie zinnen. Tel per woord erachter hoe vaak je het ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Schrijf eerst de stappen op: na het komt kind, na kind komt eet, enzovoort."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Na het komt 2 van de 4 keer kind. Vul dat in bij de eerste stap."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk bij elk woord alleen in de tabel van dat woord. Welk woord volgde het vaakst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Na hond komen eet, slaapt en zit even vaak voor. Welk woord komt eerst in het alfabet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek in de tekst elke keer dat \"kind\" staat. Wat staat erachter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Zoek in de tekst elke plek waar \"eet de\" staat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Vraag d: als er maar één keuze is, waar komt de zin dan vandaan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Denk aan de zin die het model bouwde en die nergens stond."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Kijk nog eens naar je antwoord bij opdracht 3. Moet je daar altijd kat kiezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Na \"op de\" mag je weer kat kiezen, of iets anders. Hoe vaak mag dat?"
+        }
+      ],
+      "path": "/les/I2.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad I2.5: Taalmodellen, het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad I2.5: Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je ontdekt hoe een chatbot aan zijn zinnen komt en waarom hij soms onzin schrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Deze zin staat niet in de tekst. Kan het model hem toch maken? Leg uit."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Reken ook de kans uit op de hond eet het brood . Is die groter of kleiner dan bij a?"
+        },
+        {
+          "kind": "added",
+          "text": "De zin van vraag a staat niet in de tekst. Kan het model hem toch maken? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Reken ook de kans uit op de hond eet het brood . Schrijf op of die groter of kleiner is dan bij a."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Begin bij de. Schrijf de eerste tien woorden op die het model kiest."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat valt je op aan de zin?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Begin nu bij het. Welke zin maakt het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Begin bij hond. Schrijf de zin op die het model maakt."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Begin nu bij slaapt. Schrijf tien woorden op."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "De ene zin stopt, de andere niet. Hoe komt dat?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geeft wat_volgt(woorden, \"kind\") terug? Schrijf eerst je voorspelling op. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geeft wat_volgt(woorden, \"mat\") terug? Wat betekent dat voor de zin?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel wat wat_volgt(woorden, \"kind\") teruggeeft. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Voorspelling: ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zoek uit wat wat_volgt(woorden, \"mat\") teruggeeft. Schrijf op wat dat voor de zin betekent."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke van je drie zinnen staan niet in de tekst?"
+        },
+        {
+          "kind": "added",
+          "text": "........................................"
+        },
+        {
+          "kind": "added",
+          "text": "........................................"
+        },
+        {
+          "kind": "added",
+          "text": "........................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Zet een kruisje bij je zinnen die niet in de tekst staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak maakt het programma een goede zin?"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Draai tien keer en tel de goede zinnen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Het model bouwt \"de kat eet de …\". Welke woorden kunnen volgen als het alleen naar \"de\" kijkt? En als het naar \"eet de\" kijkt?"
+        },
+        {
+          "kind": "added",
+          "text": "Uit de vorige les. Een model overfit als het te precies op de trainingsdata past. Dan is het slecht op nieuwe voorbeelden."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Het model bouwt \"de kat eet de …\". Schrijf op welke woorden kunnen volgen als het alleen naar \"de\" kijkt. Schrijf dan op welke als het naar \"eet de\" kijkt."
+        },
+        {
+          "kind": "added",
+          "text": "Alleen \"de\": ........................ \"eet de\": ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke van de twee zinnen vindt het model waarschijnlijker? Is dat de zin die klopt?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "In de tekst staan 20 verschillende paren van twee woorden waarop nog een woord volgt. Bij 16 daarvan volgt altijd hetzelfde woord. Wat gebeurt er met twee woorden als context? Gebruik het woord overfitten."
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat heb je nodig om met twee woorden als context toch nieuwe, goede zinnen te bouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke zin het model waarschijnlijker vindt. Is dat de zin die klopt?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "In de tekst staan 20 verschillende paren woorden waarop nog een woord volgt. Bij 16 paren volgt altijd hetzelfde woord. Leg uit wat er gebeurt met twee woorden als context. Gebruik het woord overfitten."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat je nodig hebt om met twee woorden toch nieuwe, goede zinnen te bouwen."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: hoeveel zinnen kan het model maken? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik weer het model dat naar één woord kijkt."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een zin van minstens tien woorden die het model kan maken, met de vooraan en een punt aan het eind."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende zinnen kan het model maken die met de beginnen en op een punt eindigen? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Elk rondje \"kat zit op de\" maakt de zin vier woorden langer. Hoeveel keer zo klein wordt de kans op de zin bij elk extra rondje?"
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek elke zin met dat woord. Welk woord staat er direct achter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. \"eet\" staat in drie zinnen. Tel per woord erachter hoe vaak je het ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Schrijf eerst de stappen op: na het komt kind, na kind komt eet, enzovoort."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Na het komt 2 van de 4 keer kind. Vul dat in bij de eerste stap."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk bij elk woord alleen in de tabel van dat woord. Welk woord volgde het vaakst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Na hond komen eet, slaapt en zit even vaak voor. Welk woord komt eerst in het alfabet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek in de tekst elke keer dat \"kind\" staat. Wat staat erachter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Zoek in de tekst elke plek waar \"eet de\" staat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Vraag d: als er maar één keuze is, waar komt de zin dan vandaan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Denk aan de zin die het model bouwde en die nergens stond."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Kijk nog eens naar je antwoord bij opdracht 3. Moet je daar altijd kat kiezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Na \"op de\" mag je weer kat kiezen, of iets anders. Hoe vaak mag dat?"
+        }
+      ],
+      "path": "/les/I2.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        }
+      ],
+      "path": "/les/I2.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
