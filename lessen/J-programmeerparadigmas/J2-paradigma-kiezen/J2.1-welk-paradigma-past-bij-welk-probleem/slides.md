@@ -60,7 +60,7 @@ clicks: 6
 
 <!--
 ONTDEKKEN (0:03 tot 0:12). Eerst kiezen, dan kijken. Klik 0: de zes problemen liggen op de stapel.
-Stap 1 (0:03 tot 0:06). Ik deel nu het werkblad uit. In tweetallen, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. De tweetallen overleggen niet met andere tweetallen.
+Stap 1 (0:03 tot 0:06). Ik deel nu het werkblad uit. In tweetallen, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. De tweetallen overleggen niet met andere tweetallen. Laat het blad onder opdracht 1 omvouwen.
 Stap 2 (0:06 tot 0:11). Per klik legt de kaart zich in zijn kolom. Vóór elke klik vraag ik: "Wie zei imperatief? Functioneel? Objectgeoriënteerd?" Handen. Dan klik ik en lees ik de reden.
 Bij kaart 4 en 5 verschillen de meningen: dat is goed. Ik vraag: "Wat zou jij nodig hebben om hierover te beslissen?"
 De klas voorspelt de kolom en let op de kolom waar de kaart in valt en op de reden eronder. Bij een twijfelgeval verklaart een leerling, gekozen met een naamstokje, waarom de kaart daar ligt.

@@ -113,6 +113,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Begin met het probleem in één zin. Stel dan de drie vragen.
 - **Opdracht 3, hint 2.** Bij a: verandert er iets aan het rooster, of controleer je het alleen? Bij b: wat verandert er aan een stoel?
 - **Opdracht 4, hint 1.** Splits het verhaal: wat onthoudt een sensor, en wat gebeurt er elk uur met de metingen?
-- **Opdracht 4, hint 2.** Het onthouden hoort bij een klasse `Sensor`. Welk paradigma past bij het omrekenen?
+- **Opdracht 4, hint 2.** Welk van je twee antwoorden bij a hoort bij de sensor, en welk bij het uur?
 - **Opdracht 5, hint 1.** Vraag je bij elke zin af: zegt deze zin iets over wat het programma moet doen?
 - **Opdracht 5, hint 2.** Bij b: denk aan een kleine klus die morgen af moet, en aan wie de code moet lezen.
