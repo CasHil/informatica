@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Tellen in één regel
+# Herhalen met for en range
 
-Herhalen met for en range
+Tellen met een lus: kan dat korter?
 
 <!--
 VOORAF. Les D1.8. Vorige les: herhalen met while (D1.7). Volgende les: practicum, lussen en keuzes in één spel (D1.9).
@@ -43,7 +43,7 @@ Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 stond bij het vierkan
 clicks: 1
 ---
 
-# Wat denk je dat dit programma print?
+# Gok en schrijf op: wat print dit programma?
 
 ```python
 for i in range(5):
@@ -97,7 +97,7 @@ for i in range(5):
 </div>
 </div>
 
-Beide programma's printen 0 tot en met 4.
+Beide programma's printen 0 tot en met 4. Overleg met je buur.
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Links de tellus van vorige les, rechts het nieuwe programma. De uitvoer is gelijk.
@@ -358,14 +358,14 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werk
 
 - Havo: 2, 3 en 4a. Vwo: 3, 4 en 6a
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 4e of 7
+- Vast? Lees een hint, dan je buur
+- Klaar? Opdracht 4e, 7 of 8
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4e of 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4e, 7 of 8).
 Wie bij controle 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 4a zijn op papier. Opdracht 3 en 4b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: range(1, 10) voor 1 tot en met 10, de dubbele punt vergeten, en totaal = 0 in het blok zetten.

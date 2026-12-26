@@ -176,6 +176,33 @@ De laatste rij is `10 20 30 40 50 60 70 80 90 100`. De kolommen staan niet netje
 
 **d.** (T2) 10 keer 10 is 100 keer.
 
+## Opdracht 8
+
+**a.** (T2) Als `i` 0, 1, 2, 3, 4 is, wil je 5, 4, 3, 2, 1. Dat is steeds `5 - i`.
+
+```python
+for i in range(5):
+    print(5 - i)
+```
+
+**b.** (T2)
+
+```python
+for i in range(5):
+    print(10 - 2 * i)
+```
+
+**c.** (I) Ja. Onthoud het vorige getal in een vakje en verdubbel dat elke ronde.
+
+```python
+x = 1
+for i in range(6):
+    print(x)
+    x = x * 2
+```
+
+Wie `2 ** i` kent, mag dat ook gebruiken.
+
 ## Slides
 
 - Slide 2: A (0 1 2).
