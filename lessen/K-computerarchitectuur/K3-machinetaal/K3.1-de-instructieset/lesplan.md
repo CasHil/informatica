@@ -86,15 +86,7 @@ Helpende vragen: "Wat hebben 108 en 209 gemeen?", "Wat is anders aan 310 en 411?
 
 **Slide 13, 7 minuten.** Het programma 609, 804, 701, 410, 910, 0. Eén klik per instructie. Stel bij elke klik dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "In het geheugen staan 609, 804, 701, 410, 910 en 0. De teller en A zijn 0." |
-| 1 | "Teller 0: 609. Opcode 6, dat is `LAAD #`. Operand 9. A wordt 9." |
-| 2 | "Teller 1: 804. Opcode 8, `AFTREK #`. 9 min 4 is 5." |
-| 3 | "Teller 2: 701. Opcode 7, `TEL #`. A wordt 6." |
-| 4 | "Teller 3: 410. Opcode 4, `BEWAAR`. Operand 10 is een cel. Alleen hier verandert het geheugen: cel 10 wordt 6." |
-| 5 | "Teller 4: 910. Opcode 9, `TOON`. Cel 10 komt op het scherm: 6." |
-| 6 | "Teller 5: 0. Dat is `STOP`." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas de opcode en de operand. Haakt iemand af, ga dan terug naar de kaart op slide 11 en doe die ene instructie op het bord. Sluit af met moment 5 op het wisbordje (operand).
 
@@ -126,7 +118,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 4 minuten: werkblad opdracht 2a tot en met d.**
 
-1. Jij doet a voor: "Hekje, dus opcode 6. Operand 12. Dat is 612."
+1. Ik doe a voor: "Hekje, dus opcode 6. Operand 12. Dat is 612."
 2. Samen b (905): vraag "Wat is het eerste cijfer, en wat zeggen de laatste twee?" De klas zegt opcode en operand.
 3. Iedereen doet c en d alleen op het wisbordje. Klik daarna de antwoorden.
 
@@ -181,6 +173,6 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 12 … %, 9 of 3 …
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de instructiekaart op de achterkant).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de instructiekaart op de achterkant). Deel het uit bij slide 5, niet eerder.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Echte instructiesets hebben veel meer instructies, andere codes en meestal bytes in plaats van decimale getallen.

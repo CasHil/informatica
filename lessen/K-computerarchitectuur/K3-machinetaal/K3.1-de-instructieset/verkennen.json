@@ -4,7 +4,7 @@
     "dia": 11,
     "slug": "de-instructiekaart",
     "titel": "De instructiekaart",
-    "intro": "Deze oefenmachine kent tien instructies. Elke instructie is een getal van drie cijfers: het eerste cijfer zegt welke instructie het is, de laatste twee zijn een celnummer (`nn`) of het getal zelf (`ww`). Klik op **Volgende** om de kaart op te bouwen.",
+    "intro": "Wat betekent een instructie van drie cijfers? Je ziet de kaart met alle instructies van deze machine. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Cel",
@@ -46,7 +46,7 @@
     "dia": 5,
     "slug": "instructies-als-getallen",
     "titel": "Instructies als getallen",
-    "intro": "In het geheugen staan alleen getallen, ook de instructies van het programma. De donkere cellen 0 tot en met 5 zijn het programma, de lichte cellen bevatten gegevens. Kies bij de instelling of je de instructies ziet als tekst, als getal (code) of allebei.",
+    "intro": "Hoe ziet de processor een programma? De donkere cellen zijn het programma, de lichte cellen bevatten getallen. Kies bij de instelling: tekst, code of beide.",
     "instellingen": {
       "toon": {
         "label": "Hoe zie je de instructies?",
@@ -97,7 +97,7 @@
     "dia": 13,
     "slug": "programma-van-getallen-uitvoeren",
     "titel": "Een programma van getallen uitvoeren",
-    "intro": "Hier staat het programma 609, 804, 701, 410, 910, 0, met de instructie onder elk getal. Elke klik op **Volgende** voert één instructie uit: de instructie waar de **teller** naar wijst. Een cel met een gele rand is net gelezen of veranderd.",
+    "intro": "Wat komt er op het scherm? Je ziet het programma 609, 804, 701, 410, 910, 0. Klik op **Start** en daarna op **Volgende**: één instructie per klik.",
     "opdrachten": [
       {
         "vraag": "Voorspel wat er op het scherm komt. Klik daarna door tot `TOON 10`.",
@@ -145,7 +145,7 @@
     "dia": 15,
     "slug": "vermenigvuldigen-zonder-maal",
     "titel": "Vermenigvuldigen zonder MAAL",
-    "intro": "De machine kan niet vermenigvuldigen. Toch maak je 3 keer x: laad x één keer in A en tel er twee keer x bij op. Cel 10 bevat x = 4; elke klik op **Volgende** voert één instructie uit.",
+    "intro": "Hoe maak je 3 keer x zonder te vermenigvuldigen? Cel 10 bevat x = 4. Klik op **Start** en daarna op **Volgende**: één instructie per klik.",
     "opdrachten": [
       {
         "vraag": "Voorspel de uitkomst voordat je klikt. Hoeveel keer staat `TEL 10` in het programma?",
