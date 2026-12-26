@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.6 Past dit bij AI?"
+title: "I2.6 Wanneer gebruik je AI, en wanneer niet?"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
 
-# Past dit bij AI?
+# Wanneer gebruik je AI?
 
-Wanneer kies je een model, en wanneer niet
+Soms is AI juist een slecht idee
 
 <!--
-Les I2.6. Vorige les: taalmodellen (I2.5). Volgende les: practicum een eigen model trainen (I3.1).
+Les I2.6. Vorige les: hoe een chatbot tekst schrijft (I2.5). Volgende les: practicum een eigen model trainen (I3.1).
 Klaarleggen: wisbordjes en stiften, werkblad I2.6 (één per leerling), exit-tickets.
 -->
 
@@ -35,9 +35,9 @@ Brugzin: "Zo'n model is goed in sommige taken en slecht in andere. Vandaag leer 
 layout: statement
 ---
 
-# Wie moet dit doen: regels, een model, of een mens?
+# Regels, een model of een mens?
 
-A regels, B voorbeelden, C een mens
+A regels, B een model, C een mens
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik leg de drie antwoorden uit: A iemand schrijft regels op, B een model leert uit voorbeelden (de trainingsdata uit I2.4), C een mens beslist, eventueel met hulp.
@@ -48,19 +48,19 @@ Op de volgende slide staan zes problemen. Bij elk probleem schrijft de klas een 
 clicks: 6
 ---
 
-# Zes problemen, één letter per probleem
+# Zes problemen: welke letter kies je?
 
 <Keuzerij :breed="330" :rijen="[
   { vraag: 'De btw op een kassabon uitrekenen', uit: 'regels', bij: 'de formule is bekend' },
-  { vraag: 'Op een foto een kat herkennen', uit: 'voorbeelden', bij: 'niemand kan de regel opschrijven' },
-  { vraag: 'Spam uit je mail halen', uit: 'voorbeelden', bij: 'een foutje is niet erg' },
+  { vraag: 'Op een foto een kat herkennen', uit: 'model', bij: 'niemand kan de regel opschrijven' },
+  { vraag: 'Spam uit je mail halen', uit: 'model', bij: 'een foutje is niet erg' },
   { vraag: 'Het geld van een betaling overmaken', uit: 'regels', bij: 'een fout mag niet' },
-  { vraag: 'Zinnen vertalen', uit: 'voorbeelden', bij: 'veel voorbeelden, geen vaste regels' },
+  { vraag: 'Zinnen vertalen', uit: 'model', bij: 'veel voorbeelden, geen vaste regels' },
   { vraag: 'Kiezen wie een studieplek krijgt', uit: 'mens', bij: 'grote gevolgen voor mensen' },
 ]" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:10). Per rij schrijft eerst iedereen een letter op het wisbordje (A regels, B voorbeelden, C mens) en houdt die tegelijk omhoog. Dan klik ik.
+ONTDEKKEN (0:04 tot 0:10). Per rij schrijft eerst iedereen een letter op het wisbordje (A regels, B model, C mens) en houdt die tegelijk omhoog. Dan klik ik.
 Bij onenigheid vraag ik twee leerlingen met een andere letter om hun reden. Bij rij 3 en 6 hoeft de klas het niet eens te worden.
 Na de zesde klik vraag ik: "Bij welke wist je het meteen, en waar twijfelde je?" En: "Wat moet je weten om te kiezen?"
 Ik schrijf drie vragen op het bord die de klas noemt: kun je de regel opschrijven? zijn er veel goede voorbeelden? wat kost een verkeerde uitkomst?
@@ -72,6 +72,8 @@ build: words
 ---
 
 # Stel drie vragen voordat je <Marker>AI</Marker> kiest
+
+Kun je de regel opschrijven? Zijn er goede voorbeelden? Wat kost een verkeerde uitkomst?
 
 <!--
 ONTDEKKEN afgerond (0:10). De drie vragen van het bord krijgen nu hun plek: 1 Kun je de regel opschrijven? 2 Zijn er veel goede voorbeelden? 3 Wat kost een verkeerde uitkomst?
@@ -86,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: regels, model of mens, met reden
-- Uitleggen: waarom een kolom weglaten niet helpt
-- Uitleggen: waarom een mens moet nakijken
+- Beoordelen of regels, model of mens past
+- Uitleggen waarom een kolom weghalen niet helpt
+- Uitleggen waarom een mens moet nakijken
 
 </Stagger>
 
@@ -106,7 +108,7 @@ clicks: 4
 <Keuzerij :breed="330" :rijen="[
   { vraag: 'Kun je de regel opschrijven?', uit: 'nee, geen duidelijke regel' },
   { vraag: 'Zijn er goede voorbeelden?', uit: 'ja, maar zijn ze eerlijk?' },
-  { vraag: 'Wat kost een verkeerde uitkomst?', uit: 'groot: geen hulp' },
+  { vraag: 'Wat kost een verkeerde uitkomst?', uit: 'veel: iemand mist hulp' },
   { vraag: 'Conclusie', uit: 'model helpt, mens beslist' },
 ]" />
 
@@ -135,13 +137,15 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, rij 1 en 4: kun je 
 clicks: 3
 ---
 
-# Welke kolom bepaalt of je wordt toegelaten?
+# Wie mocht vroeger meedoen?
+
+Elk blokje is een leerling: wijk en cijfer. Geel mocht meedoen.
 
 <Besluiten />
 
 <!--
 UITLEG stap 2 (0:18 tot 0:23). 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en geel betekent toegelaten.
-Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit waarom een 9 in wijk B minder kans heeft dan een 5 in wijk A. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
+Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit wat er misgaat tussen wijk A en wijk B. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6).
 Ik zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Verwijzing naar I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
 CONTROLE 2 (wisbordje): "Een rekenfout in de code maakt prijzen te hoog. Is dat een vooroordeel in de data, ja of nee?" (Antwoord: nee, dat is een programmeerfout; een vooroordeel komt uit een scheef patroon in eerdere besluiten.)
 Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.
@@ -153,7 +157,7 @@ clicks: 1
 
 # Je haalt de kolom "wijk" weg. Is het probleem weg?
 
-<Keuze :opties="['Ja, dan ziet het model de wijk niet', 'Nee, een andere kolom verraadt de wijk', 'Nee, het model werkt dan niet meer', 'Alleen bij hoge cijfers']" :goed="1" />
+<Keuze :opties="['Ja, dan ziet het model de wijk niet', 'Nee, aan de kolom club zie je bijna altijd de wijk', 'Nee, het model werkt dan niet meer', 'Alleen bij hoge cijfers']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:25). Iedereen antwoordt op het wisbordje. Goed: B. In de tabel hebben 20 van de 24 leerlingen een club die past bij hun wijk (A: bijna allemaal ja, B: bijna allemaal nee). Wie in een club zit, is vaker toegelaten: 9 van 12 tegen 3 van 12, precies als bij de wijk.
@@ -166,13 +170,13 @@ Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denk
 # Hoe groter het risico, hoe strenger de regels
 
 - Onaanvaardbaar: verboden, zoals een sociale score
-- Hoog risico: school, werk, lening
+- Hoog risico: school, werk, lening. Een mens houdt toezicht
 - Beperkt risico: melden dat het AI is
 - Minimaal risico: spamfilter, spelletjes
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). De Europese AI-verordening (Verordening (EU) 2024/1689) deelt AI-systemen in vier klassen in. Hoe groter de gevolgen voor mensen, hoe meer eisen: bij hoog risico onder andere toezicht van een mens, goede data en uitleg achteraf.
-Ik controleer de datums en voorbeelden (zie Materiaal in het lesplan). Dit is dezelfde vraag als vraag 3 van de drie vragen, nu in wetgeving.
+Dit is dezelfde vraag als vraag 3 van de drie vragen, nu in wetgeving.
 Ik vraag: "Waar zou de extra begeleiding van slide 7 vallen?" Hoog risico (onderwijs).
 -->
 
@@ -190,7 +194,7 @@ Het helpt bij besluiten over toeslagen.
 CONTROLE 4 (0:28 tot 0:30). Iedereen antwoordt op het wisbordje. Goed: D. Ik vraag erbij: "Wie zijn de overige 5%?"
 Wie A kiest, vergeet wie er geraakt wordt. Wie B kiest, wil iets wat niet bestaat. Wie C kiest, laat niemand verantwoordelijk.
 Ik wijs erop dat ook 95% op de testdata (I2.4) niets bewijst over eerlijkheid. Testdata uit dezelfde oude besluiten meet alleen of het model die besluiten goed nabootst, ook de oneerlijke.
-Een voorbeeld voor de klas, kort en zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij kinderopvangtoeslag nationaliteit onrechtmatig gebruikte. Ik controleer de formulering van tevoren. Het punt voor de les: de gevolgen waren groot, en de uitkomst was moeilijk na te kijken en te herstellen.
+Een voorbeeld voor de klas, kort en zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij kinderopvangtoeslag nationaliteit onrechtmatig gebruikte. Het punt voor de les: de gevolgen waren groot, en de uitkomst was moeilijk na te kijken en te herstellen.
 Een mens die meebeslist helpt alleen als die mens echt kan nakijken, herstellen en tijd heeft.
 -->
 
@@ -200,48 +204,52 @@ clicks: 1
 
 # Samen: past AI bij deze bibliotheek?
 
-Een bibliotheek wil boeken op genre sorteren aan de hand van de samenvatting.
+Een bibliotheek wil boeken op genre sorteren met de samenvatting.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Regel: nee, geen vaste regel. Voorbeelden: ja, veel. Verkeerde uitkomst: klein. Dus een model, en een mens kijkt een deel van de uitkomsten na.
+Regel: nee. Voorbeelden: veel. Gevolgen: klein. Dus een model, een mens kijkt mee.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe: casus van slide 7. Wij doen: casus 1a hierboven samen op wisbordjes; ik help met een vraag ("Kun je de regel precies opschrijven?"), niet met het antwoord.
-Jij doet: casus 1b alleen (werkblad). Daarna op het wisbordje A, B of C: "regels, model of mens".
-Dan klik ik voor het antwoord op 1a. Heeft minder dan 80% het goed op het wisbordje, dan doen we casus 1b samen.
+Dan klik ik voor het antwoord op 1a.
+Jij doet: casus 1b alleen (werkblad). Daarna op het wisbordje A, B of C: "regels, model of mens". Heeft minder dan 80% het goed op het wisbordje, dan doen we casus 1b samen.
 -->
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
 - Iedereen: 1c, 1d, 1e en 2. Vwo ook 2f.
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6. Ik kijk mee.
+- Klaar? Opdracht 6.
+
+Thuis havo: 4 en 5. Thuis vwo: 3, 4 en 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 5 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 6).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1 en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk voor vwo, extra voor havo.
+Ik zeg de zes punten: wat (de route; havo maakt thuis 4 en 5, vwo 3, 4 en 5, samen ongeveer 20 minuten), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 6).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1 en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk voor vwo, extra voor havo. Wie thuis geen computer heeft, schrijft bij 3 alleen de voorspellingen op en draait het programma op school.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Noem de drie vragen voor AI.
+1. Welke drie vragen stel je voordat je AI kiest?
 2. Waarom blijft een model oneerlijk als je de kolom weghaalt?
-3. Waarom moet een mens nakijken kunnen?
+3. Waarom moet een mens een uitkomst kunnen nakijken?
 4. Wat snap je nog niet helemaal?
 
+Schrijf je antwoorden met je naam op een briefje.
+
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 regel opschrijven, voorbeelden, wat een verkeerde uitkomst kost. 2 De besluiten van vroeger waren al oneerlijk en een andere kolom verraadt de groep. 3 Bij grote gevolgen moet je een fout kunnen zien en herstellen.
 Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan begin ik I3.1 met een mondelinge vraag over de kolom die je weghaalt.
 -->
@@ -252,8 +260,8 @@ layout: end
 
 # Nu train je zelf een model
 
-Volgende les: een eigen model trainen
+Volgende les: neem je laptop met Python mee
 
 <!--
-AFSLUITING (0:49). Vooruitblik op I3.1: een practicum waarin je een model van binnen ziet leren op je eigen voorbeelden. De leerlingen nemen hun laptop mee, met Python. Ik deel de map materiaal van I3.1 (leer.py, voorbeelden.txt, test_voorbeeld.txt) nu uit of zet die online, zodat de leerlingen de map voor de les op hun laptop hebben.
+AFSLUITING (0:49). Vooruitblik op I3.1: een practicum waarin je een model van binnen ziet leren op je eigen voorbeelden. De leerlingen nemen hun laptop mee, met Python. Ik deel twee bestanden uit de map materiaal van I3.1 uit: leer.py en voorbeelden.txt. Niet test_voorbeeld.txt (de reserve). Vwo krijgt ook materiaal/besluiten.py van deze les, voor opdracht 3.
 -->

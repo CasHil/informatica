@@ -52,7 +52,10 @@ const aantal = (rijen: Rij[]) => rijen.filter(r => r.toe).length
 <style>
 .bs { display: flex; flex-wrap: wrap; gap: 22px 40px; margin-top: 12px; }
 .bs-groep { flex: 0 0 auto; }
+.bs-3 { gap: 22px 28px; }
 .bs-3 .bs-groep { width: 400px; }
+.bs-3 .bs-blok { width: 56px; }
+.slidev-layout .bs-3 p.bs-naam { font-size: 19px; max-width: none; }
 .slidev-layout p.bs-naam { font-size: 22px; margin: 0 0 6px; }
 .bs-blokken { display: flex; flex-wrap: wrap; gap: 6px; max-width: 800px; }
 .bs-groep:only-child .bs-blokken { max-width: 760px; }
