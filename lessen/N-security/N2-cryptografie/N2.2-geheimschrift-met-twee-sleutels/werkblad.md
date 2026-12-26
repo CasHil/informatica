@@ -2,14 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Woorden van vandaag**
->
-> | Woord | Wat het betekent |
-> | --- | --- |
-> | gedeelde sleutel | één sleutel die twee mensen allebei hebben; hij versleutelt en ontsleutelt (ook wel symmetrisch) |
-> | sleutelpaar | een open slot (publieke sleutel) en een eigen sleutel (private sleutel); samen horen ze bij één persoon (ook wel asymmetrisch) |
-> | valdeur | een bewerking die heen makkelijk is en terug heel moeilijk, behalve voor wie het geheim kent |
-> | hybride | eerst een sleutelpaar om een sleutel af te spreken, daarna die gedeelde sleutel voor alle gegevens |
+**Dit leer je.** Je zoekt uit hoeveel sleutels mensen nodig hebben voor geheime berichten.
 
 > **De vier vragen bij elke keuze**
 >
@@ -20,7 +13,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: Kies een sleutel voor twee situaties
 
-**a.** Twee vriendinnen zien elkaar elke dag op school en delen één map met foto's. Wat kiezen ze: gedeelde sleutel, sleutelpaar of hybride? Schrijf de keuze, een reden en een grens op.
+**a.** Twee vriendinnen zien elkaar elke dag op school en delen één map met foto's. Wat kiezen ze: gedeelde sleutel, sleutelpaar of hybride? Schrijf de keuze, een reden en een grens op. De drie woorden staan uitgelegd bij opdracht 4.
 
 Keuze: ............................  Reden: ...............................................................
 
@@ -112,6 +105,15 @@ Uitkomsten ronde 1: ............................  Uitkomsten ronde 2: ..........
 
 **e.** Vul in met: makkelijk, heel veel werk, valdeur. "Naam naar nummer" is de kant die ........................ is. "Nummer naar naam" is ............................. voor wie de tweede lijst niet heeft. De tweede lijst is de ............................, het geheim van de eigenaar.
 
+> **Woorden van vandaag**
+>
+> | Woord | Wat het betekent |
+> | --- | --- |
+> | gedeelde sleutel | één sleutel die twee mensen allebei hebben; hij versleutelt en ontsleutelt (ook wel symmetrisch) |
+> | sleutelpaar | een open slot (publieke sleutel) en een eigen sleutel (private sleutel); samen horen ze bij één persoon (ook wel asymmetrisch) |
+> | valdeur | een bewerking die heen makkelijk is en terug heel moeilijk, behalve voor wie het geheim kent |
+> | hybride | eerst een sleutelpaar om een sleutel af te spreken, daarna die gedeelde sleutel voor alle gegevens |
+
 ## Opdracht 4: Kies en verantwoord
 
 Kies bij elke situatie: gedeelde sleutel, sleutelpaar of hybride. Gebruik de vier vragen. Schrijf bij elke keuze een reden met een getal of een feit, en een grens. Op vwo noem je bij elke keuze ook een getal.
@@ -183,3 +185,26 @@ print(naam_bij_nummer(393))
 2. Waarom mag een open slot openbaar zijn?
 3. Je stuurt een groot bestand naar een webwinkel die je niet kent. Welke keuze, en waarom?
 4. Wat snap je nog niet helemaal?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Loop de vier vragen één voor één langs.
+- **Opdracht 1, hint 2.** Bij b: met hoeveel anderen moet één persoon een sleutel afspreken?
+- **Opdracht 1, hint 3.** Bij b: reken eerst `660 × 659` uit. Wat heb je nu dubbel geteld?
+- **Opdracht 2, hint 1.** Bij a en b: teken mensen als punten en sleutels als lijnen. Zet er steeds één punt bij.
+- **Opdracht 2, hint 2.** Bij c: reken voor de eerste rij `12 × 11` uit en ga dan verder.
+- **Opdracht 2, hint 3.** Bij e: wat gebeurt er met het aantal anderen voor één persoon?
+- **Opdracht 3, hint 1.** Op welke volgorde staat de lijst? Bij welke zoekvraag heb je daar iets aan?
+- **Opdracht 3, hint 2.** Bij c: verdubbel steeds, 1, 2, 4, 8, tot je boven 40 komt. Tel hoe vaak je verdubbelt.
+- **Opdracht 3, hint 3.** Bij d: doe hetzelfde tot je boven een miljoen komt. Een rekenmachine helpt.
+- **Opdracht 4, hint 1.** Kunnen deze mensen vooraf samen iets afspreken?
+- **Opdracht 4, hint 2.** Gaat het om weinig of om heel veel gegevens?
+- **Opdracht 4, hint 3.** Schrijf eerst bij elke situatie het antwoord op vraag 1, 2 en 3.
+- **Opdracht 5, hint 1.** Bij b: `//` deelt en laat de rest weg.
+- **Opdracht 5, hint 2.** Bij d: begin met `for n in range(2, 11):`.
+- **Opdracht 5, hint 3.** Bij e: zolang wat waar is, moet er nog een mens bij?
+- **Opdracht 6, hint 1.** Bij a: in welke volgorde loopt de `for`-lus de namen langs?
+- **Opdracht 6, hint 2.** Bij c: wat komt tussen de blokhaken van `omgekeerd`, en wat staat rechts van `=`?
+- **Opdracht 6, hint 3.** Bij e: hoe groot zou zo'n lijst voor een echt slot moeten zijn?

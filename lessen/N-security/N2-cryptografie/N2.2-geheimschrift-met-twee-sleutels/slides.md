@@ -7,13 +7,14 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
 ---
 
-# Twee sleutels
+# Versleutelen met twee sleutels
 
-Waarom een sleutelpaar bestaat, en wanneer je het kiest
+Iedereen wil geheime berichten sturen. Hoeveel sleutels kost dat?
 
 <!--
 Les N2.2. Vorige les: N2.1 (één sleutel). Volgende les: N2.3 (bewijzen wie je bent).
-Ik leg klaar: wisbordjes en stiften, werkblad N2.2 (één per leerling, met de rekenwedstrijdkaarten), exit-tickets.
+Ik leg klaar: per leerling een wisbordje, een stift, het werkblad N2.2 en een briefje voor het exit-ticket.
+Het werkblad deel ik pas uit op slide 9. Eerder verklapt het de ontdekking.
 -->
 
 ---
@@ -88,9 +89,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: sleutels voor 20 en 660 mensen
-- Uitleggen: waarom een slot openbaar mag zijn
-- Verantwoorden: keuze, reden met getal, grens
+- Uitrekenen hoeveel sleutels mensen nodig hebben
+- Uitleggen waarom een slot openbaar mag zijn
+- Een keuze verantwoorden met reden en grens
 
 </Stagger>
 
@@ -106,7 +107,7 @@ clicks: 4
 
 # Elk tweetal telt één keer
 
-Iedereen heeft n − 1 gesprekspartners. Elk tweetal zit er dan twee keer in.
+Bij 6 mensen praat iedereen met 5 anderen. Zo tel je elk tweetal dubbel.
 
 <Voorspel :rijen="[
   { code: '4 mensen', uit: '6', bij: '4 × 3 : 2' },
@@ -143,14 +144,15 @@ Heeft minder dan 80% het goed, dan tel ik de lijnen in de rij van 6 mensen nog e
 
 # Wedstrijd: wie is als eerste klaar?
 
-- Je hebt een lijst: 40 namen, met kluisnummer
-- A zoekt het nummer bij een naam
-- B zoekt de naam bij een nummer
+- Pak opdracht 3: 40 namen met kluisnummers.
+- A zoekt het nummer bij een naam.
+- B zoekt de naam bij een nummer.
+- Klaar? Steek je hand op.
 
 <Timer :minuten="3" />
 
 <!--
-UITLEG stap 2 (0:15 tot 0:18). Doel 2. Eén nieuw idee volgt: heen makkelijk, terug veel werk. De klas ontdekt het eerst zelf, met de lijst op het werkblad (opdracht 3, 40 namen met een kluisnummer, gesorteerd op naam).
+UITLEG stap 2 (0:15 tot 0:18). Doel 2. Eén nieuw idee volgt: heen makkelijk, terug veel werk. De klas ontdekt het eerst zelf. Nu deel ik het werkblad uit, met de lijst (opdracht 3, 40 namen met een kluisnummer, gesorteerd op naam).
 Ronde 1: A zoekt het kluisnummer van Mees (318), B zoekt de naam bij nummer 258 (Yara). Ronde 2, na het wisselen: B zoekt het nummer van Pien (304), A zoekt de naam bij nummer 393 (Wout). Ik zeg: "Steek je hand op als je klaar bent." Ik schrijf de tijden niet op, maar kijk wie als eerste klaar is.
 Ik verwacht dat de naam opzoeken snel gaat (halveren, B1.3) en het nummer terugzoeken langzaam (alles doorlopen, B1.2). Ik tel hardop mee hoeveel regels ze doorliepen.
 Ik vraag: "Waarom is de ene kant makkelijk en de andere moeilijk? Hoe zou je de andere kant ook snel kunnen krijgen?" (Een tweede lijst, op nummer gesorteerd.) Dat antwoord laat ik nog even staan.
@@ -196,7 +198,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 10 nog eens zien, klik 3 en kli
 clicks: 3
 ---
 
-# Een sleutelpaar is traag, dus gebruik je het zuinig
+# Een sleutelpaar is traag. Wat nu?
 
 <Hybride />
 
@@ -278,7 +280,7 @@ clicks: 1
 
 # Wij kiezen: twee vriendinnen delen foto's
 
-Ze zien elkaar elke dag en delen één map. Wat past?
+Ze zien elkaar elke dag en delen één map. Overleg met je buur: welke sleutel past?
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -298,7 +300,7 @@ clicks: 1
 
 # Jij kiest: een school met 660 mensen
 
-Iedereen mag iedereen een bericht sturen. Schrijf je keuze met een reden en een getal.
+Iedereen mag iedereen een bericht sturen. Schrijf op je wisbordje: keuze, reden en getal.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -315,16 +317,16 @@ Heeft minder dan 80% het goed, dan doe ik samen met de klas nog een scenario, bi
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij, op het werkblad
 
-- Havo: 2, 3b, 3c, 4a
-- Vwo: 2a, 2c, 2d, 2e, 3b, 3c, 4a
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo doet 2a-2c, 3b, 3c, 4a.
+- Vwo doet 2a, 2c-2e, 3b, 3c, 4a.
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2a. Klaar? Opdracht 6.
+Thuis: 3d, 3e, 4b en 5. Klaar? Opdracht 6.
 
 </div>
 
@@ -332,7 +334,7 @@ Lastig? Begin met 2a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een scenario samen en werkt de klas korter zelfstandig.
 De eerste minuut gaat op aan opstarten (werkblad en rekenmachine pakken). Havo: 2a tot en met 2c (3 minuten), 3b en 3c (3 minuten), 4a (3 minuten). Vwo: 2a en 2c (2 minuten), 2d en 2e (2 minuten), 3b en 3c (2 minuten), 4a (3 minuten), alleen situatie i en iii.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
