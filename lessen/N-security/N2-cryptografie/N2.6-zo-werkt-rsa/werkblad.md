@@ -178,11 +178,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Schrijf bij elke stap de regel uit de inleiding over, met jouw getallen erin.
 - **Opdracht 1, hint 2.** Bij b en c: welke rest wil je overhouden?
-- **Opdracht 1, hint 3.** Bij d: reken eerst `5 ** 3` uit en haal er daarna steeds 33 af.
+- **Opdracht 1, hint 3.** Bij d: wat doet het slot uit het kader met jouw m? Werk eerst de macht uit, dan de rest.
 - **Opdracht 2, hint 1.** Bij a en b: wat is het nummer van de H in het alfabet, en van de I?
-- **Opdracht 2, hint 2.** Bij c: zet `print(ontsleutel([31, 20, 15, 11]))` onder je programma.
+- **Opdracht 2, hint 2.** Bij c: welke functie uit het programma draait het slot terug, en wat geef je haar mee?
 - **Opdracht 2, hint 3.** Bij h: kijk terug naar het briefje dat je kon kraken door letters te tellen.
-- **Opdracht 3, hint 1.** Bij c: de lus telt d omhoog zolang de rest nog niet goed is.
+- **Opdracht 3, hint 1.** Bij c: wanneer moet je lus stoppen, en wat verandert er elke ronde?
 - **Opdracht 3, hint 2.** Bij d: reken `5 * d % 60` uit voor een paar waarden van d. Wat valt op?
 - **Opdracht 4, hint 1.** Bij a: wanneer is p een deler van n? Denk aan `%`.
 - **Opdracht 4, hint 2.** Bij c: gebruik de lus van opdracht 3, met jouw phi.

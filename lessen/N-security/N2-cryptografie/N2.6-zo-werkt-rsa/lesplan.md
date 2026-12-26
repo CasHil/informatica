@@ -164,7 +164,7 @@ In de les: basis 2 + 3 + 2 = 7 minuten plus 1 minuut ruimte; verdieping 3 + 5 = 
 
 **Huiswerk:** basis ongeveer 25 minuten (1d/1e, 2c–2h, 3, 4a–4d: 3 + 2 + 3 + 2 + 8 + 5 + 2). Verdieping ongeveer 26 minuten (1d/1e, 2b, 2d–2h, 4d, 4e/4f en 5: 3 + 2 + 3 + 2 + 2 + 6 + 8). Opdracht 6 is extra (10 minuten).
 
-**Uitkomsten.** 1c: n = 69, phi = 44, d = 15. 1d en 1e: 26 en weer 5. 2a: `[17, 14]`. 2b: ronde 2 is m = 9, `pow` geeft 14. 2c: ZOEK. 2d: 0 fouten; 2e (d = 26): 51 fouten. 3: n = 77, phi = 60, d = 43, de T wordt 48. 4: 11 en 13, phi = 120, d = 103, het bericht is ZOEK; de meting is ongeveer 0,4 seconde. 5: HALLO. 6a: 2 en daarna weer 8.
+**Uitkomsten.** 1c: n = 69, phi = 44, d = 15. 1d en 1e: 26 en weer 5. 2a: `[17, 14]`. 2b: ronde 2 is m = 9, `pow` geeft 14. 2c: ZOEK. 2d: 0 fouten; 2e (d = 26): 51 fouten. 3: n = 77, phi = 60, d = 43, de T wordt 48. 4: 11 en 13, phi = 120, d = 103, het bericht is ZOEK; de meting is ongeveer 0,4 seconde. 5: APPEL. 6a: 2 en daarna weer 8.
 
 Loop eerst langs wie bij moment 5 of 6 twijfelde; die leerlingen doen de eerste minuten 1c met jou. Vraag bij opdracht 1 en 2 "Hoe controleer je dat?" en bij opdracht 4 "Wat is je volgende stap?". Let op wie phi en n verwart en wie `ord(letter) - 64` niet snapt; `ord()` en `chr()` staan uitgelegd op het werkblad.
 
