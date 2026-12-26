@@ -184,5 +184,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Met welke snelheid begint stap 3?
 - **Opdracht 4, hint 2.** Schrijf bij b de eerste vier stappen onder elkaar. Wat staat in elke regel?
 - **Opdracht 5, hint 1.** Verander alleen de regel met `stappen =`.
-- **Opdracht 6, hint 1.** Voor 1 seconde valt de bal op de maan 0,8 meter. Na 2 seconden is het vier keer zoveel.
+- **Opdracht 6, hint 1.** Bij b: maak `dt` nog kleiner. Waar gaan de uitkomsten naartoe?
 - **Opdracht 6, hint 2.** Kijk bij je drie uitkomsten aan welke kant van je schatting ze liggen.
