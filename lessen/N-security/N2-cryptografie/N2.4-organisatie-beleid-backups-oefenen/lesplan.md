@@ -82,16 +82,7 @@ Koppel op slide 11 klik 3 minste rechten aan de keuze "verkleinen" uit N1.5, en 
 
 **Slide 9, 4 minuten (dataverlies).** Laat bij klik 1 voorspellen hoeveel uur werk er weg is. Daarna per klik: back-up om 02:00, storing om 16:00, 14 uur dataverlies, 4 uur herstel, en met een back-up elk uur hoogstens 1 uur verlies. Zeg: "Een back-up die je nooit hebt teruggezet, is een hoop. Daarom doe je een herstelproef."
 
-**Slide 13, 3 minuten (Webwinkel Bloem).** De winkel is open van 08:00 tot 22:00, verkoopt 12 bestellingen per uur van ongeveer 30 euro en maakt nu één back-up per nacht. Zeg per klik:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat mag ik kwijt? In het slechtste geval valt het uit vlak voor sluiting. Dan ben ik 14 uur open geweest sinds de back-up: 14 keer 12 is 168 bestellingen. Keer 30 euro: 5040 euro." |
-| 2 | "Hoe lang mag het stil? Elk uur stil is 12 bestellingen, 360 euro. Twee uur is 720 euro. Dat is mijn grens voor de hersteltijd." |
-| 3 | "Wat kost het? Elk uur een back-up kost 50 euro per maand extra, dat is 600 euro per jaar." |
-| 4 | "Keuze: elk uur een back-up. Dan is het slechtste geval 1 uur, 360 euro; dat scheelt 4680 euro per storing. Ook een kopie elders en offline. De grens: zonder herstelproef weet ik niet of het herstel 2 uur kost." |
-
-Sluit af met: "Wat mag ik kwijt, hoe lang mag het stil, wat kost het, wat is de grens. Die vier vragen gebruiken jullie zo zelf."
+**Slide 13, 3 minuten (Webwinkel Bloem).** De winkel is open van 08:00 tot 22:00, verkoopt 12 bestellingen per uur van ongeveer 30 euro en maakt nu één back-up per nacht. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -123,9 +114,9 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: havo opdracht 2, 3, 4a en 4b; vwo opdracht 2 (met 2d en 2e) en 3 (met 3c tot en met 3e). Thuis: 2c, 4d en 5.
+- Wat: havo 2a, 2b, 3a, 3b en 4a tot en met 4c; vwo 2a, 2b, 2d, 2e en 3. Thuis: 2c, 4d en 5; vwo ook 4a tot en met 4c.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten (havo / vwo) |
@@ -181,8 +172,8 @@ Tel na de les per vraag hoeveel procent goed is. Is dat bij een vraag minder dan
 ## Materiaal
 
 - De [dia's](slides.md). De animatie op slide 4 dient doel 1, die op slide 9 doel 2 en die op slide 11 doel 3; je kunt ze terugklikken.
-- Het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes, stiften, briefjes voor het exit-ticket en een rekenmachine.
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 14; eerder verklapt het de ontdekking.
+- Per leerling een wisbordje, een stift, een briefje voor het exit-ticket en een rekenmachine.
 - Python voor opdracht 5 (thuis); in de les is geen computer nodig.
 - De organisaties, namen en bedragen bestaan niet echt en zijn nagerekend met Python 3; de 50 euro per maand op slide 13 is een rekenvoorbeeld. De rampen zijn denkoefeningen op papier; niets wordt aangevallen of uitgeprobeerd.
 - De 3-2-1-regel is een bekende vuistregel met varianten, zoals een extra kopie die offline of onveranderbaar is (bron: CISA #StopRansomware, https://www.cisa.gov/stopransomware; NCSC, Back-ups, ncsc.nl/onderwerpen/back-ups; Peter Krogh (2005), The DAM Book; geraadpleegd 2026-12-08). Of een clouddienst oude versies bewaart, verschilt per dienst.

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt uit hoe een bedrijf zich voorbereidt op het moment dat het misgaat.
+
 Je probeert niets uit op een echt systeem.
 
 > **Woorden van vandaag**
@@ -184,3 +186,24 @@ Fotostudio Lente heeft 150 euro per jaar. De top drie risico's (risico is kans m
 2. Back-up om 22:00, storing om 03:00. Het herstel duurt 3 uur en elk uur stil kost 100 euro. Wat is het dataverlies, en wat kost het stilliggen?
 3. Noem een organisatorische maatregel en wat hij doet wat techniek niet doet.
 4. Wat snap je nog niet helemaal?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij a: wat verspreidt zich nu nog, en hoe stop je dat?
+- **Opdracht 1, hint 2.** Bij b: wat kan er veranderd zijn sinds het draaiboek is geschreven?
+- **Opdracht 2, hint 1.** Vraag per vakje: staat de kopie op een andere plek dan de server?
+- **Opdracht 2, hint 2.** Vraag ook: verandert de kopie mee als iemand wist of versleutelt?
+- **Opdracht 2, hint 3.** Bij d: loop de vier regels één voor één langs en tel bij Z mee.
+- **Opdracht 3, hint 1.** Zoek eerst het moment van de laatste back-up vóór de storing.
+- **Opdracht 3, hint 2.** Bij de vrijdag: tel eerst tot zaterdag 00:00 en dan verder.
+- **Opdracht 3, hint 3.** Bij c: tel alleen de uren dat de winkel open is.
+- **Opdracht 4, hint 1.** Vraag bij elk vakje: kan deze persoon zijn werk zonder deze map doen?
+- **Opdracht 4, hint 2.** Bij b: tel de kruisjes in de rij van de baliemedewerker.
+- **Opdracht 4, hint 3.** Bij d: begin met "De eigenaar ...". Wat doet die, en vóór wanneer?
+- **Opdracht 5, hint 1.** Bij a: reken eerst `storing_uur - backup_uur` uit.
+- **Opdracht 5, hint 2.** Bij b: wat gebeurt er met de klok na 23:00?
+- **Opdracht 5, hint 3.** Bij d: `for storing in range(24):` loopt alle uren langs.
+- **Opdracht 6, hint 1.** Schrijf per risico op welke maatregelen erbij passen.
+- **Opdracht 6, hint 2.** Tel de kosten op. Welk risico blijft over als het geld op is?

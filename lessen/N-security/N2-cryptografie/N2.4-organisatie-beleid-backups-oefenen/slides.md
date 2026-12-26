@@ -7,13 +7,14 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
 ---
 
-# Als het misgaat
+# Beveiliging organiseren
 
-Beleid, back-ups en oefenen
+Je laptop wordt gestolen. Ben je dan ook alles kwijt?
 
 <!--
 Les N2.4. Vorige les: N2.3 (bewijzen wie je bent). Volgende les: N2.5 (eindopdracht).
-Ik leg klaar: wisbordjes en stiften, werkblad N2.4 (één per leerling), exit-tickets.
+Ik leg klaar: per leerling een wisbordje, een stift, het werkblad N2.4 en een briefje voor het exit-ticket.
+Het werkblad deel ik pas uit op slide 14. Eerder verklapt het de ontdekking.
 -->
 
 ---
@@ -83,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: overleeft deze opzet elke ramp?
-- Uitrekenen: dataverlies in uren, schade in euro
-- Kiezen: een maatregel en wat hij toevoegt
+- Beoordelen welke rampen een back-up overleeft
+- Dataverlies en schade van een storing uitrekenen
+- Een maatregel kiezen en het nut uitleggen
 
 </Stagger>
 
@@ -189,7 +190,7 @@ Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: back-
 clicks: 4
 ---
 
-# Wie mag wat? Alleen wat je nodig hebt
+# Wie mag wat?
 
 <Rechten />
 
@@ -267,7 +268,7 @@ clicks: 2
 
 # Zaterdag 08:00: alle bestanden zijn onleesbaar
 
-Wat doe je? Zet de handelingen in de goede volgorde.
+Wat doe je? Zet met je buur de letters in de goede volgorde.
 
 <div v-click class="les-stap">
 
@@ -319,16 +320,16 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een brandoefenin
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij, op het werkblad
 
-- Havo: opdracht 2a, 2b, 3a, 3b en 4a tot en met 4c
-- Vwo: opdracht 2a, 2b, 2d, 2e en 3a tot en met 3e
-- De eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo doet 2a, 2b, 3a, 3b, 4a-4c.
+- Vwo doet 2a, 2b, 2d, 2e, 3.
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Huiswerk: 2c, 4d en 5; vwo ook 4a tot en met 4c. Klaar? Opdracht 6.
+Thuis: 2c, 4d, 5; vwo ook 4a-4c, rest van 3. Klaar? 6.
 
 </div>
 
@@ -336,7 +337,7 @@ Huiswerk: 2c, 4d en 5; vwo ook 4a tot en met 4c. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ging het niet goed, dan doe ik eerst een voorbeeld samen en kort ik het zelfstandig werken in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 De eerste minuut gaat op aan opstarten. Havo: opdracht 2a en 2b (3 minuten), 3a en 3b (3 minuten), 4a en 4b (3 minuten). Vwo: 2a en 2b (3 minuten), 2d en 2e (2 minuten), 3a en 3b (2 minuten), het begin van 3c tot en met 3e (2 minuten); 4a en 4b thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie klaar is, doet opdracht 6. Geen computer nodig in de les.
@@ -350,7 +351,7 @@ Back-up 22:00. Storing 03:00. Herstel 3 uur, 100 euro per uur.
 
 1. Waarom is synchroniseren geen back-up?
 2. Wat is het dataverlies? Wat kost het stilliggen?
-3. Noem een organisatorische maatregel en zijn nut
+3. Noem een organisatorische maatregel. Wat voegt die toe?
 4. Wat snap je nog niet?
 
 <!--
