@@ -68,6 +68,8 @@
 
 **d.** (I) Een voorspelling is een kans, geen feit. Is hij fout, dan krijgt de klant reclame die niet past, of een winkel past de prijs of het aanbod aan op een gok. Voorbeeld: de tent was een cadeau, en ze krijgt wekenlang reclame die niet bij haar past.
 
+**e.** (I) Ja. Bijvoorbeeld: ze liet de tent als cadeau bij iemand anders bezorgen. Goed is elk gegeven met een reden waarom kamperen dan minder waarschijnlijk is.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Een profiel is wat je afleidt uit gegevens die je bij elkaar zet. Voorbeeld: "Daan is vrijdagavond niet thuis". Fout: "een profiel is een los gegeven" (zoals "Daan zit in 4 havo").

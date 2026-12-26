@@ -96,7 +96,7 @@ const namen = ['Rooster', 'Plekken', 'Aankopen']
 .dl-kaart { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; }
 .dl-titel { font-weight: 900; font-size: 22px; color: var(--c-forest); margin-bottom: 4px; }
 .dl-rij { display: flex; justify-content: space-between; gap: 10px; font-size: 18px; padding: 2px 0; border-top: 1px solid var(--c-sage); animation: dl-in 0.3s ease both; }
-.dl-rij.is-gedimd, .dl-rij.is-gedimd .dl-k { color: #5F5D84; text-decoration: line-through; }
+.dl-rij.is-gedimd, .dl-rij.is-gedimd .dl-k { color: #5F5D84; }
 .dl-k { color: var(--c-moss); }
 .dl-w { font-weight: 700; text-align: right; }
 .dl-af { margin-top: 8px; }
