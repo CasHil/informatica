@@ -1,4 +1,4 @@
-# Lesplan D1.21: Bibliotheken gebruiken
+# Lesplan D1.21: Bibliotheken: code van anderen gebruiken
 
 Een willekeurige naam kiezen, een wortel trekken of een lijst schudden: moet je dat allemaal zelf programmeren? Met een kaart van acht kant-en-klare functies zoeken tweetallen zelf de goede regel code. Ze leren wat `import` doet en hoe je in documentatie opzoekt wat een functie krijgt en teruggeeft. Dat laatste is nodig, want sommige functies geven niets terug.
 
@@ -10,8 +10,8 @@ Een willekeurige naam kiezen, een wortel trekken of een lijst schudden: moet je 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.20 Leesbare code: namen, commentaar, opbouw |
-| **Volgende les** | D1.22 Practicum: een eigen programma in vier lessen (les 1) |
+| **Vorige les** | D1.20 Leesbare code schrijven |
+| **Volgende les** | D1.22 Eigen programma 1: idee, eisen en ontwerp (les 1) |
 | **Voorkennis** | functies van Python zelf gebruiken (`print`, `input`, `int`, `range`; D1.1 tot en met D1.8); `NameError` (D1.2); `random.randint` als gegeven regel in het raadspel (D1.9); `range(1, 6)` stopt vóór de 6 (D1.8); `return`, een uitkomst opvangen, `None` (D1.11, D1.12); de functiekaart: naam, erin, eruit (D1.19); de vaste opbouw: constanten, functies, hoofdprogramma (D1.20); een lijst maken en printen, `len()`, en `append`, dat de lijst zelf verandert en niets teruggeeft (D1.13) |
 
 **Aansluiting.** De punt kennen de leerlingen van `scores.append(12)` (D1.13) en `regel.strip()` (D1.18): eerst waar je moet zijn, dan wat je daar pakt. `random.shuffle` werkt als `append`: de fout `rij = rij.append(3)` uit D1.13 komt hier terug als `namen = random.shuffle(namen)`. Zeg "functie", niet "methode" (D1.15). Dictionaries komen alleen voor in de extra opdracht 7.

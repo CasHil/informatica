@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.2 Variabelen"
+title: "D1.2 Variabelen: waarden onthouden"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---

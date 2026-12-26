@@ -1,4 +1,4 @@
-# Lesplan D1.24: Practicum eigen programma, uitbreiden en opknappen
+# Lesplan D1.24: Eigen programma 3: uitbreiden en opknappen
 
 De nieuwe uitbreiding werkt, dus klaar? In het voorbeeld blijkt een test die vorige les nog slaagde ineens te mislukken. Daarom doen de leerlingen na elke verandering alle tests opnieuw. Ze breiden hun eigen programma uit, laten een ander tweetal het proberen en krijgen meldingen terug waar ze iets mee kunnen. Daarna knappen ze de code op zonder iets aan de werking te veranderen.
 
@@ -10,8 +10,8 @@ De nieuwe uitbreiding werkt, dus klaar? In het voorbeeld blijkt een test die vor
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 3 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.23 Practicum eigen programma: de kern bouwen en testen |
-| **Volgende les** | D1.25 Practicum eigen programma: afronden, presenteren en terugkijken |
+| **Vorige les** | D1.23 Eigen programma 2: de kern bouwen en testen |
+| **Volgende les** | D1.25 Eigen programma 4: afronden en presenteren |
 | **Voorkennis** | de eigen kern met tests (D1.23); de eigen lijst met uitbreidingen (D1.22); tests vooraf opschrijven, randgeval, zoekgebied (D1.23); de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); `.lower()` geeft een nieuwe tekst terug (D1.15, D1.16) |
 
 De opzet van het practicum (mijlpalen, tweetallen, beoordeling) staat in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md).

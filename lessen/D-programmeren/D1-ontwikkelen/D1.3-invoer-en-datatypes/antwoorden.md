@@ -1,4 +1,4 @@
-# Antwoorden D1.3: Invoer en datatypes
+# Antwoorden D1.3: Invoer van de gebruiker en datatypes
 
 Alle code is uitgevoerd met Python 3.15. De foutmeldingen zijn letterlijk overgenomen; in een oudere versie van Python kan de tekst iets afwijken.
 

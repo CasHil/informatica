@@ -1,4 +1,4 @@
-# Werkblad D1.24: Practicum eigen programma, uitbreiden en opknappen
+# Werkblad D1.24: Eigen programma 3: uitbreiden en opknappen
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

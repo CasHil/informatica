@@ -1,4 +1,4 @@
-# Lesplan D1.3: Invoer en datatypes
+# Lesplan D1.3: Invoer van de gebruiker en datatypes
 
 Je typt je leeftijd in, het programma telt die bij zichzelf op en 15 wordt geen 30 maar 1515. Hoe kan dat? De klas vindt de aanhalingstekens die om de 15 staan: wat je intypt is voor Python altijd tekst. De leerlingen leren tekst en getallen uit elkaar houden en zetten het ene om in het andere, zodat een programma met de invoer kan rekenen.
 
@@ -10,8 +10,8 @@ Je typt je leeftijd in, het programma telt die bij zichzelf op en 15 wordt geen 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.2 Variabelen: een naam voor een waarde |
-| **Volgende les** | D1.4 Rekenen en expressies |
+| **Vorige les** | D1.2 Variabelen: waarden onthouden |
+| **Volgende les** | D1.4 Rekenen in Python |
 | **Voorkennis** | `print()` met tekst en meerdere argumenten, opdrachten lopen van boven naar beneden, een foutmelding lezen (D1.1); een variabele als vakje met een naam, toekenning, `b = a` kopieert de waarde, `x = x + 1` (D1.2) |
 
 ## Leerdoelen

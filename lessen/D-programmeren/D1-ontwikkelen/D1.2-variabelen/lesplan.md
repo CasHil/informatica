@@ -1,4 +1,4 @@
-# Lesplan D1.2: Variabelen: een naam voor een waarde
+# Lesplan D1.2: Variabelen: waarden onthouden
 
 Python bewaart a in b, en daarna verandert a. Verandert b dan mee? De klas stemt, overtuigt elkaar en stemt opnieuw. De meesten denken eerst van wel, en juist daardoor blijft het antwoord hangen: b kreeg alleen de waarde. De leerlingen houden met vakjes op papier bij wat elke variabele bevat en kiezen namen die zeggen wat erin zit.
 
@@ -10,8 +10,8 @@ Python bewaart a in b, en daarna verandert a. Verandert b dan mee? De klas stemt
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.1 Je eerste programma: opdrachten in volgorde |
-| **Volgende les** | D1.3 Invoer en datatypes |
+| **Vorige les** | D1.1 Je eerste programma in Python |
+| **Volgende les** | D1.3 Invoer van de gebruiker en datatypes |
 | **Voorkennis** | een programma loopt van boven naar beneden, `print` met tekst tussen aanhalingstekens en met een komma tussen stukken tekst, commentaar met `#`, een foutmelding lezen (regelnummer, laatste regel) en de startroutine in de editor (alles D1.1) |
 
 ## Leerdoelen

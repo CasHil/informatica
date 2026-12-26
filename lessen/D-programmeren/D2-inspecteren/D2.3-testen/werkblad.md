@@ -1,4 +1,4 @@
-# Werkblad D2.3: Testen
+# Werkblad D2.3: Je programma testen
 
 Naam: ............................................  Klas: ..............
 

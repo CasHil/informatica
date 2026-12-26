@@ -1,4 +1,4 @@
-# Antwoorden D1.9: Practicum raad het getal
+# Antwoorden D1.9: Practicum: een raadspel programmeren
 
 Per fase staat hier een werkende oplossing, de uitvoer van een testspel, de vraag bij het aftekenen en de fouten die veel voorkomen. Onderaan staat het beoordelingsmodel.
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.28 Recursie"
+title: "D1.28 Recursie: een functie die zichzelf aanroept"
 info: Informatica vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---

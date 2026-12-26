@@ -1,4 +1,4 @@
-# Lesplan D1.10: Functies, een stuk code een naam geven
+# Lesplan D1.10: Functies: een stuk code een naam geven
 
 Een band wil één regel van het refrein veranderen, maar dat refrein staat drie keer in het programma. Hoe lost een liedboekje dat op? Daar staat het refrein er maar één keer in. Zo komen de leerlingen op het idee van een functie: een stuk code met een naam. Ze schrijven er zelf een, volgen in welke volgorde Python de regels uitvoert en veranderen iets op één plek in plaats van op drie.
 
@@ -10,8 +10,8 @@ Een band wil één regel van het refrein veranderen, maar dat refrein staat drie
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.9 Practicum: lussen en keuzes in één spel |
-| **Volgende les** | D1.11 Parameters en return |
+| **Vorige les** | D1.9 Practicum: een raadspel programmeren |
+| **Volgende les** | D1.11 Functies met parameters en return |
 | **Voorkennis** | `print()` en opdrachten in volgorde (D1.1); variabelen (D1.2); inspringen bepaalt wat bij een blok hoort, bij `if` (D1.5), `while` (D1.7) en `for` met `range()` (D1.8). De leerlingen gebruiken al functies van Python (`print`, `input`, `int`, `range`) zonder te weten hoe je er zelf een maakt |
 
 ## Leerdoelen

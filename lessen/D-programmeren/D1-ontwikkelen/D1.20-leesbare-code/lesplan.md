@@ -1,4 +1,4 @@
-# Lesplan D1.20: Leesbare code, namen, commentaar, opbouw
+# Lesplan D1.20: Leesbare code schrijven
 
 Twee programma's doen precies hetzelfde. Bij het ene heeft de klas na een minuut nog geen idee waar het voor is, bij het andere na tien seconden wel. Alleen de namen, het commentaar en de opbouw verschillen. De computer maakt dat niets uit, een mens wel. De leerlingen knappen een onleesbaar programma op zonder dat de uitvoer verandert.
 
@@ -10,8 +10,8 @@ Twee programma's doen precies hetzelfde. Bij het ene heeft de klas na een minuut
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.19 Een groot probleem opdelen |
-| **Volgende les** | D1.21 Bibliotheken gebruiken |
+| **Vorige les** | D1.19 Een groot programma opdelen in functies |
+| **Volgende les** | D1.21 Bibliotheken: code van anderen gebruiken |
 | **Voorkennis** | commentaar met `#` (D1.1); variabelen als vakjes, regels voor namen en `NameError` (D1.2); `if` (D1.5); functies, parameters en `return` (D1.10, D1.11); een functie leest liever geen vakjes van het hoofdprogramma (D1.12); de functiekaart en het hoofdprogramma (D1.19); een lijst (D1.13) en er met `for` doorheen lopen en tellen (D1.14); de lijst in het meervoud, de lusvariabele in het enkelvoud (D1.17); alleen in opdracht 5: een lijst van dictionaries (D1.17) |
 
 **Aansluiting.** Er komt geen nieuwe Python bij. Opdracht 1 is het telrecept van D1.14; de regel "lijst in het meervoud, lusvariabele in het enkelvoud" uit D1.17 wordt nu een vaste regel. Een teller `i` in `for i in range(len(lijst))` (D1.14) blijft goed. Opdracht 2 heeft één regel met `round`, dat D1.4 niet behandelde; de leerling hoeft die alleen te lezen.

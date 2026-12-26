@@ -1,4 +1,4 @@
-# Lesplan D2.5: Herschrijven, zelfde gedrag, betere code
+# Lesplan D2.5: Code herschrijven zonder dat het gedrag verandert
 
 De kindergrens bij het zwembad gaat van 12 naar 13. Noor past twee regels aan, alle tests slagen en toch klopt de bon niet. Dezelfde vraag stond namelijk op drie plekken in de code. De leerlingen zetten hem in één functie, in kleine stappen en met alle tests na elke stap. Zo leren ze herschrijven: de code wordt beter en het programma doet nog precies hetzelfde.
 
@@ -10,7 +10,7 @@ De kindergrens bij het zwembad gaat van 12 naar 13. Noor past twee regels aan, a
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.4 Andermans code aanpassen |
+| **Vorige les** | D2.4 De code van iemand anders aanpassen |
 | **Volgende les** | D2.6 Elkaars code beoordelen |
 | **Voorkennis** | opknappen zonder dat de uitvoer verandert: namen, constanten, commentaar, volgorde (D1.20); een functie die `True` of `False` teruggeeft (D1.19); een vergelijking geeft zelf `True` of `False` (D1.5); testgevallen en `assert` (D2.3); verkennen, de plek zoeken, de tests als vangnet, een test alleen aanpassen als de wens de eis verandert (D2.4); het zoekgebied (D1.23); het zwembadprogramma van Sam (D2.4) |
 

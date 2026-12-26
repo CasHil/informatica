@@ -1,4 +1,4 @@
-# Lesplan D1.6: Meer keuzes: elif, and, or, not
+# Lesplan D1.6: Meer keuzes met elif, and, or en not
 
 Een kind van 8 koopt een bioscoopkaartje en krijgt twee prijzen te zien. Bij 15 en 30 gaat het goed, dus waar zit de fout? De klas volgt de leeftijd langs alle vragen en ziet dat Python na het eerste ja gewoon doorvraagt. Met `elif` stopt dat. Daarna schrijven de leerlingen regels met `and` en `or`, zoals wie er korting krijgt of de zaal in mag.
 

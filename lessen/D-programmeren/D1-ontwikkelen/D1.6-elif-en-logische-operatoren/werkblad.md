@@ -1,4 +1,4 @@
-# Werkblad D1.6: Meer keuzes: elif, and, or, not
+# Werkblad D1.6: Meer keuzes met elif, and, or en not
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Antwoorden D1.13: Lijsten, veel waarden onder één naam
+# Antwoorden D1.13: Lijsten: veel waarden in één variabele
 
 Alle programma's zijn uitgevoerd met Python 3.15. De foutmeldingen zijn die van Python 3.11 en nieuwer.
 

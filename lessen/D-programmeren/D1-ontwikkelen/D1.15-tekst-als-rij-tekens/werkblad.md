@@ -1,4 +1,4 @@
-# Werkblad D1.15: Tekst als rij tekens
+# Werkblad D1.15: Tekst doorlopen, teken voor teken
 
 Naam: ............................................  Klas: ..............
 

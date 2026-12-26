@@ -1,4 +1,4 @@
-# Antwoorden D1.12: Wat een functie wel en niet kan zien
+# Antwoorden D1.12: Scope: welke variabelen een functie kan zien
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De tekst van een foutmelding kan per versie iets verschillen; dat staat erbij waar het speelt.
 

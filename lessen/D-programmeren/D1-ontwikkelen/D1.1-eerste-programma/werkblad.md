@@ -1,4 +1,4 @@
-# Werkblad D1.1: Je eerste programma
+# Werkblad D1.1: Je eerste programma in Python
 
 Naam: ............................................  Klas: ..............
 

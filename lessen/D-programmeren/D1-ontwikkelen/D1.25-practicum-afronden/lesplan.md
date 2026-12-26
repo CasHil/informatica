@@ -1,4 +1,4 @@
-# Lesplan D1.25: Practicum eigen programma, afronden, presenteren en terugkijken
+# Lesplan D1.25: Eigen programma 4: afronden en presenteren
 
 Alle tests slagen, maar bij het eerste echte gebruik gaat er toch iets mis. Wanneer is een programma dan af? Als je bij elke eis laat zien welke test hem bewijst, of eerlijk opschrijft wat nog niet werkt. Tweetallen maken die balans op, leveren hun programma in en laten het in twee minuten aan anderen zien. Tot slot kijken ze terug: wat doe je een volgende keer anders?
 
@@ -10,8 +10,8 @@ Alle tests slagen, maar bij het eerste echte gebruik gaat er toch iets mis. Wann
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 4 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.24 Practicum eigen programma: uitbreiden en opknappen |
-| **Volgende les** | Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen: voorspel de uitvoer |
+| **Vorige les** | D1.24 Eigen programma 3: uitbreiden en opknappen |
+| **Volgende les** | Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen en de uitvoer voorspellen |
 | **Voorkennis** | het eigen programma met kern, uitbreiding en tests (D1.23, D1.24); de eigen eisenlijst (D1.22); alle tests opnieuw na een verandering, en een melding in drie delen (D1.24); de functiekaart: naam, erin, eruit (D1.19) |
 
 De opzet van het practicum en de weging van de acht onderdelen (70% samen, 30% alleen) staan in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md) en op het werkblad van D1.22. Geef elk onderdeel niveau 0 tot en met 3; kan een leerling de eigen code niet uitleggen, houd dan eerst een kort gesprek van vijf minuten over de code.

@@ -1,4 +1,4 @@
-# Werkblad D1.2: Variabelen
+# Werkblad D1.2: Variabelen: waarden onthouden
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan D1.13: Lijsten, veel waarden onder één naam
+# Lesplan D1.13: Lijsten: veel waarden in één variabele
 
 Vijf cijfers in vijf variabelen: om er één op te zoeken heb je een hele rij keuzes nodig. En bij dertig leerlingen? De klas bedenkt zelf hoe je "het cijfer met dit nummer" zou willen typen, en Python blijkt dat bijna zo te kunnen. Alleen begint een lijst bij 0. De leerlingen vragen elementen op, veranderen ze, voegen er een toe en weten wat er misgaat als het nummer te groot is.
 
@@ -10,7 +10,7 @@ Vijf cijfers in vijf variabelen: om er één op te zoeken heb je een hele rij ke
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.12 Wat een functie wel en niet kan zien (scope) |
+| **Vorige les** | D1.12 Scope: welke variabelen een functie kan zien |
 | **Volgende les** | D1.14 Door een lijst lopen |
 | **Voorkennis** | variabelen als vakjes, eerst rechts uitrekenen en dan links bewaren, `x = x + 1` (D1.2); `input()` en `int()` (D1.3); `if`, `elif`, `else` (D1.5, D1.6); `for` met `range()`, en dat `range(5)` de getallen 0 tot en met 4 levert (D1.8); `random.randint` als gegeven regel (D1.9, alleen in opdracht 7); een foutmelding lezen (D1.1). Voor vwo, opdracht 6: een kopie maakt geen draadje tussen vakjes (D1.2) en een functie heeft een eigen kader (D1.12) |
 

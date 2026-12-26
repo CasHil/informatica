@@ -1,4 +1,4 @@
-# Werkblad D2.5: Herschrijven
+# Werkblad D2.5: Code herschrijven zonder dat het gedrag verandert
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Antwoorden D1.21: Bibliotheken gebruiken
+# Antwoorden D1.21: Bibliotheken: code van anderen gebruiken
 
 Alle code is uitgevoerd met Python 3.11, 3.12 en 3.13. Bij programma's met toeval staat één mogelijke uitvoer, en erbij wat altijd moet kloppen.
 

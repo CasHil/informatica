@@ -1,4 +1,4 @@
-# Werkblad D1.22: Practicum eigen programma, het ontwerp
+# Werkblad D1.22: Eigen programma 1: idee, eisen en ontwerp
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

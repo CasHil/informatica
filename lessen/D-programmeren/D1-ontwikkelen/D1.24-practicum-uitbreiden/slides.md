@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.24 Practicum eigen programma: uitbreiden en opknappen"
+title: "D1.24 Eigen programma 3: uitbreiden en opknappen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---

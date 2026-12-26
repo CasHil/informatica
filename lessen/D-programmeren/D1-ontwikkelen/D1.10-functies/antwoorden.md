@@ -1,4 +1,4 @@
-# Antwoorden D1.10: Functies
+# Antwoorden D1.10: Functies: een stuk code een naam geven
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat er in oudere versies anders is, staat in het lesplan onder Materiaal.
 

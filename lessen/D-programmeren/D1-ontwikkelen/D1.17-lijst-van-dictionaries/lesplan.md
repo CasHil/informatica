@@ -1,4 +1,4 @@
-# Lesplan D1.17: Structuren in elkaar: een lijst van dictionaries
+# Lesplan D1.17: Een lijst van dictionaries
 
 Van vier leerlingen heb je een kaart met naam, klas en cijfer. Hoe zet je die stapel in Python? De klas kent de twee onderdelen al, de lijst en de dictionary, en hoeft ze alleen nog te combineren. Zo zitten berichten, producten en afspeellijsten in elkaar. De leerlingen zoeken gegevens op, lopen met een lus langs alle kaarten en voegen er zelf een toe.
 

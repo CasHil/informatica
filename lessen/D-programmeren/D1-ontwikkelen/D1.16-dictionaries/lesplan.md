@@ -10,8 +10,8 @@ Welk cijfer heeft Daan? De namen staan in de ene lijst en de cijfers in de ander
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.15 Tekst als rij tekens |
-| **Volgende les** | D1.17 Structuren in elkaar: een lijst van dictionaries |
+| **Vorige les** | D1.15 Tekst doorlopen, teken voor teken |
+| **Volgende les** | D1.17 Een lijst van dictionaries |
 | **Voorkennis** | een lijst maken, een element opvragen en veranderen met zijn index, de index begint bij 0, `append`, `len`, de `IndexError` (D1.13); met `for` door een lijst lopen (D1.14); variabelen als vakjes, eerst rechts uitrekenen en dan bewaren (D1.2); `input()` en `int()` (D1.3); `if` en `else` (D1.5); een foutmelding lezen: de laatste regel zegt wat er mis is (D1.1) |
 
 ## Leerdoelen

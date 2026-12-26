@@ -1,4 +1,4 @@
-# Werkblad D1.25: Practicum eigen programma, afronden, demo en terugblik
+# Werkblad D1.25: Eigen programma 4: afronden en presenteren
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

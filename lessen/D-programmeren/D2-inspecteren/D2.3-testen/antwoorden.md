@@ -1,4 +1,4 @@
-# Antwoorden D2.3: Testen
+# Antwoorden D2.3: Je programma testen
 
 Alle programma's zijn uitgevoerd met Python 3.11 en 3.13.
 

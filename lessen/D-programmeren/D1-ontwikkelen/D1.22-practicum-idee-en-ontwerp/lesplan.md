@@ -1,4 +1,4 @@
-# Lesplan D1.22: Practicum eigen programma, idee, eisen en ontwerp
+# Lesplan D1.22: Eigen programma 1: idee, eisen en ontwerp
 
 Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwen. Welke drie kies je eerst? Zo leert de klas wat de kern van een programma is. Daarna bedenken tweetallen hun eigen programma. Ze schrijven eisen op die je kunt testen, maken een ontwerp met functiekaarten en verdelen het werk. De computer blijft nog dicht: volgende les gaan ze bouwen.
 
@@ -10,8 +10,8 @@ Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwe
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 1 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.21 Bibliotheken gebruiken |
-| **Volgende les** | D1.23 Practicum eigen programma: de kern bouwen en testen |
+| **Vorige les** | D1.21 Bibliotheken: code van anderen gebruiken |
+| **Volgende les** | D1.23 Eigen programma 2: de kern bouwen en testen |
 | **Voorkennis** | eisen opschrijven voordat er code is, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); functies, parameters en `return` (D1.10 tot en met D1.12); lijsten en lussen over een lijst (D1.13, D1.14); dictionaries en een lijst van dictionaries (D1.16, D1.17); tekstbestanden (D1.18); opdelen in deeltaken, de functiekaart, eerst het hoofdprogramma met voorlopige versies (D1.19); de vijf vragen voor leesbare code (D1.20); `random` en `math` met de kaart (D1.21) |
 
 **Het practicum.** De leerlingen bouwen in vier lessen in tweetallen een eigen programma en leveren het in voor een cijfer. Ze kiezen uit een menu van zes ideeën of komen met een eigen idee dat jij goedkeurt.

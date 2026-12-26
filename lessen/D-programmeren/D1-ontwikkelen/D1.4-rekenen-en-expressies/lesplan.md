@@ -1,4 +1,4 @@
-# Lesplan D1.4: Rekenen en expressies
+# Lesplan D1.4: Rekenen in Python
 
 Een filmmarathon duurt 200 minuten. Hoeveel uur is dat? Uit het hoofd zegt iedereen 3 uur en 20 minuten, maar Python zegt 3.33. Wat je in je hoofd deed, blijken twee aparte sommen te zijn, met de tekens `//` en `%`. Daarna rekenen de leerlingen expressies uit in de volgorde van Python en zetten ze haakjes waar het nodig is, bijvoorbeeld bij een gemiddelde.
 
@@ -10,7 +10,7 @@ Een filmmarathon duurt 200 minuten. Hoeveel uur is dat? Uit het hoofd zegt ieder
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.3 Invoer en datatypes |
+| **Vorige les** | D1.3 Invoer van de gebruiker en datatypes |
 | **Volgende les** | D1.5 Keuzes maken met if en else |
 | **Voorkennis** | variabelen als vakjes, `x = x + 1` met "eerst rechts uitrekenen" (D1.2); `input()` geeft tekst, de types `str`, `int` en `float`, omzetten met `int()` en `float()`, `+` telt getallen op (D1.3); de rekenvolgorde uit de wiskundeles (onderbouw) |
 

@@ -1,4 +1,4 @@
-# Antwoorden D2.4: Andermans code aanpassen
+# Antwoorden D2.4: De code van iemand anders aanpassen
 
 Alle programma's zijn uitgevoerd met Python 3.13 op 2026-12-06. De uitvoer is in elke versie van Python 3 gelijk; alleen de foutmelding bij opdracht 2e heeft in Python 3.10 en ouder geen regel met dakjes.
 

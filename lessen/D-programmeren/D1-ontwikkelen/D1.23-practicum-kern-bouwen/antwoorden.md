@@ -1,4 +1,4 @@
-# Antwoorden D1.23: Practicum eigen programma, de kern
+# Antwoorden D1.23: Eigen programma 2: de kern bouwen en testen
 
 Elk tweetal bouwt een ander programma. Hier staat wat ik nodig heb om te begeleiden en af te tekenen: het geraamte en de kern van de uitleenlijst, de criteria voor mijlpaal 2 en 3, de regelvragen, veelgemaakte fouten, en bij elk idee uit het menu een kern als voorbeeld. Het beoordelingsmodel staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
 

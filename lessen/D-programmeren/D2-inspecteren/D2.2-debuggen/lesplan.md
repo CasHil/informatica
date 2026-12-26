@@ -1,4 +1,4 @@
-# Lesplan D2.2: Debuggen, soorten fouten en een aanpak
+# Lesplan D2.2: Debuggen: fouten in code vinden
 
 Drie keer hetzelfde programma, drie keer kapot. De ene versie start niet, de andere stopt halverwege en de derde loopt gewoon door, met een verkeerde uitkomst. Welke is het gevaarlijkst? De leerlingen herkennen drie soorten fouten en lezen een foutmelding van onder naar boven. Voor de lastigste soort, de denkfout zonder melding, leren ze een aanpak in vijf stappen.
 
@@ -10,8 +10,8 @@ Drie keer hetzelfde programma, drie keer kapot. De ene versie start niet, de and
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.1 Code lezen: voorspel de uitvoer |
-| **Volgende les** | D2.3 Testen: testgevallen en randen |
+| **Vorige les** | D2.1 Code lezen en de uitvoer voorspellen |
+| **Volgende les** | D2.3 Je programma testen |
 | **Voorkennis** | een foutmelding lezen: regelnummer, pijltje, laatste regel (D1.1); `NameError` (D1.2), `TypeError` en `input()` geeft tekst (D1.3), `IndexError` (D1.13), `KeyError` (D1.16); een test met invoer en verwachte uitkomst (D1.9, D1.19); het zoekgebied (D1.23); functies die elkaar aanroepen en de bladwijzer bij de aanroep (D1.10, D1.11); het hoger-of-lagerspel (D1.9); eerst kijken, dan sporen, dan benoemen (D2.1) |
 
 ## Leerdoelen

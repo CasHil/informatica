@@ -1,4 +1,4 @@
-# Antwoorden D1.19: Een groot probleem opdelen
+# Antwoorden D1.19: Een groot programma opdelen in functies
 
 Alle code is uitgevoerd met Python 3.11 of nieuwer. Bij opdelen bestaat niet één goed antwoord: de uitwerkingen hieronder zijn voorbeelden. Let bij het nakijken op de punten die erbij staan.
 

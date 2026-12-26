@@ -1,4 +1,4 @@
-# Antwoorden D1.6: Meer keuzes: elif, and, or, not
+# Antwoorden D1.6: Meer keuzes met elif, and, or en not
 
 Alle programma's zijn uitgevoerd met Python 3.15.
 

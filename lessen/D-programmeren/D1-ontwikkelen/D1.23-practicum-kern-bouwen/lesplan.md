@@ -1,4 +1,4 @@
-# Lesplan D1.23: Practicum eigen programma, de kern bouwen en testen
+# Lesplan D1.23: Eigen programma 2: de kern bouwen en testen
 
 Finn typt zijn hele programma in één keer, Yara voert het na elke functie uit. Allebei maken ze dezelfde fout. Wie vindt hem het snelst? Met dat voorbeeld gaan tweetallen aan de slag met hun eigen programma. Eerst laten ze een geraamte draaien met proefgegevens, daarna maken ze steeds één functie af en testen ze die. Aan het eind werkt de kern.
 
@@ -10,8 +10,8 @@ Finn typt zijn hele programma in één keer, Yara voert het na elke functie uit.
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 2 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.22 Practicum eigen programma: idee, eisen en ontwerp |
-| **Volgende les** | D1.24 Practicum eigen programma: uitbreiden en opknappen |
+| **Vorige les** | D1.22 Eigen programma 1: idee, eisen en ontwerp |
+| **Volgende les** | D1.24 Eigen programma 3: uitbreiden en opknappen |
 | **Voorkennis** | het eigen ontwerp uit D1.22: kern-eisen met tests, de gegevens, functiekaarten, de planning; eerst het hoofdprogramma, voor elke functie een voorlopige versie, één functie afmaken en los testen (D1.19); `print` tegenover `return`, en `None` (D1.11); een test heeft een invoer en een verwachte uitkomst (D1.9); een lijst van dictionaries doorlopen (D1.17) |
 
 De opzet van het practicum (mijlpalen, tweetallen, beoordeling) staat in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md). Jouw voorbeeld is alle vier de lessen de uitleenlijst.

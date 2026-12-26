@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D2.2 Debuggen"
+title: "D2.2 Debuggen: fouten in code vinden"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Werkblad D1.19: Een groot probleem opdelen
+# Werkblad D1.19: Een groot programma opdelen in functies
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Werkblad D1.13: Lijsten, veel waarden onder één naam
+# Werkblad D1.13: Lijsten: veel waarden in één variabele
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Werkblad D2.1: Code lezen
+# Werkblad D2.1: Code lezen en de uitvoer voorspellen
 
 Naam: ............................................  Klas: ..............
 

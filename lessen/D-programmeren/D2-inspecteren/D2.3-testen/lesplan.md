@@ -1,4 +1,4 @@
-# Lesplan D2.3: Testen, testgevallen en randen
+# Lesplan D2.3: Je programma testen
 
 Een functie krijgt drie tests en alle drie kloppen. Is de functie goed? De meesten zeggen ja, tot de klas zelf cijfers mag proberen en er toch een fout in blijkt te zitten, precies op de grens tussen voldoende en onvoldoende. De leerlingen kiezen daarna gewone gevallen, randgevallen en ongeldige invoer. Ze maken een testtabel en laten de computer nakijken met `assert`.
 
@@ -10,8 +10,8 @@ Een functie krijgt drie tests en alle drie kloppen. Is de functie goed? De meest
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.2 Debuggen: soorten fouten en een aanpak |
-| **Volgende les** | D2.4 Andermans code aanpassen |
+| **Vorige les** | D2.2 Debuggen: fouten in code vinden |
+| **Volgende les** | D2.4 De code van iemand anders aanpassen |
 | **Voorkennis** | een test met een invoer en een verwachte uitkomst, voor elke tak één (D1.9); een functie los testen (D1.19); een gewoon geval en een randgeval, vóór het uitvoeren opgeschreven (D1.23); na een verandering alle tests opnieuw doen (D1.24); `==`, `>` en `>=` geven `True` of `False` (D1.5); `//` (D1.4); de drie soorten fouten, verwacht en gekregen (D2.2); sporen (D2.1) |
 
 ## Leerdoelen

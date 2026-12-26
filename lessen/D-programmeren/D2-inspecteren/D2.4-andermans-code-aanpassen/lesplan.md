@@ -1,4 +1,4 @@
-# Lesplan D2.4: Andermans code aanpassen
+# Lesplan D2.4: De code van iemand anders aanpassen
 
 Zwembad De Plons wil dat kinderen onder de 4 gratis naar binnen mogen. De twee nieuwe regels heb je al, maar waar zet je ze? Op twee van de drie plekken gaat het fout, en alleen de tests laten dat zien. Daarna krijgen de leerlingen het hele kassaprogramma. Ze zoeken uit wat elke functie doet, voeren een nieuwe wens in en controleren of al het oude nog werkt.
 
@@ -10,8 +10,8 @@ Zwembad De Plons wil dat kinderen onder de 4 gratis naar binnen mogen. De twee n
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.3 Testen: testgevallen en randen |
-| **Volgende les** | D2.5 Herschrijven: zelfde gedrag, betere code |
+| **Vorige les** | D2.3 Je programma testen |
+| **Volgende les** | D2.5 Code herschrijven zonder dat het gedrag verandert |
 | **Voorkennis** | eerst kijken, dan sporen, dan benoemen (D2.1); de functiekaart (D1.19); `print` tegenover `return` (D1.11); een uitbreiding in vier stappen: kopie, eis en test, bouwen, alle tests (D1.24); testgevallen en `assert` (D2.3); verwacht en gekregen (D2.2); `if` zonder `else` (D1.5); een lijst van dictionaries doorlopen (D1.17) |
 
 ## Leerdoelen

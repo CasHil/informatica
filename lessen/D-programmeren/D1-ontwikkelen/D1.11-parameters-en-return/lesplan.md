@@ -1,4 +1,4 @@
-# Lesplan D1.11: Parameters en return
+# Lesplan D1.11: Functies met parameters en return
 
 Er gaat een getal in de machine en er komt een ander getal uit. Welke regel zit erin? Tweetallen bedenken zulke machines voor elkaar en ontdekken zo wat een functie met parameters en `return` doet. Daarna bouwen ze hun machines in Python. Lastig blijft het verschil tussen een waarde laten zien en een waarde teruggeven, dus daar neemt de les ruim de tijd voor.
 
@@ -11,7 +11,7 @@ Er gaat een getal in de machine en er komt een ander getal uit. Welke regel zit 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.10 Functies: een stuk code een naam geven |
-| **Volgende les** | D1.12 Wat een functie wel en niet kan zien (scope) |
+| **Volgende les** | D1.12 Scope: welke variabelen een functie kan zien |
 | **Voorkennis** | een functie definiëren met `def` en aanroepen, definitie tegenover aanroep (D1.10); variabelen als vakjes (D1.2); een expressie wordt eerst één waarde, rekenvolgorde en haakjes (D1.4); `if`, `elif`, `else` (D1.5, D1.6, alleen in opdracht 4 en 7); het spel "raad het getal" (D1.9, alleen in opdracht 7); het functiebegrip uit de wiskundeles (bij elke invoer één uitkomst) |
 
 ## Leerdoelen

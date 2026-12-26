@@ -1,4 +1,4 @@
-# Werkblad D1.12: Wat een functie wel en niet kan zien
+# Werkblad D1.12: Scope: welke variabelen een functie kan zien
 
 Naam: ............................................  Klas: ..............
 

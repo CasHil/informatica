@@ -1,4 +1,4 @@
-# Lesplan D1.19: Een groot probleem opdelen
+# Lesplan D1.19: Een groot programma opdelen in functies
 
 "Bouw een quiz." Waar begin je? Tweetallen schrijven hoogstens vier klussen op en ontdekken dat er nog een te grote tussen zit. Zo leren ze een groot programma opdelen in stukken die je los kunt bouwen en testen. Voor elke functie maken de leerlingen een kaartje: wat gaat erin en wat komt eruit? Ze beginnen met het hoofdprogramma, alsof alle functies al bestaan.
 
@@ -11,7 +11,7 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.18 Bestanden lezen en schrijven |
-| **Volgende les** | D1.20 Leesbare code: namen, commentaar, opbouw |
+| **Volgende les** | D1.20 Leesbare code schrijven |
 | **Voorkennis** | functies definiëren en aanroepen (D1.10); parameters, argumenten, `return`, `print` tegenover `return` en `None` (D1.11); een functie krijgt zijn gegevens via parameters en geeft zijn uitkomst terug, die je bij de aanroep opvangt (D1.12); eisen, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); `NameError` (D1.2). een lijst maken en `len()` (D1.13); met `for cijfer in cijfers:` door een lijst lopen, een totaal uitrekenen en tellen met een `if` in de lus (D1.14). Alleen in het voorbeeld op de slides en in de extra opdrachten: een lijst van dictionaries (D1.16, D1.17) en een tekst als rij tekens (D1.15) |
 
 **Aansluiting op D1.13 tot en met D1.18.** Er komt in deze les geen nieuwe Python bij; alles wat de leerling typt, is in die lessen geoefend. De lus in `gemiddelde` en het tellen in `tel_onvoldoendes` (opdracht 2) zijn het recept van D1.14: één keer langs alle elementen, met een vakje dat vóór de lus klaarstaat. In D1.14 hebben de leerlingen het gemiddelde en de onvoldoendes al eens uitgerekend (vwo ook als functie `gemiddelde`, opdracht 5 van dat werkblad). Dat is de bedoeling: de code is bekend, zodat de aandacht naar de werkwijze gaat. Het voorbeeld op de slides en opdracht 6 gebruiken een lijst van dictionaries met `vraag["tekst"]`, zoals in D1.17; daar heet één dictionary in de lijst een kaart en loopt de lus met `for vraag in vragen:` over de lijst. Opdracht 4e en 4f (extra) gebruiken `len()` op een tekst en een lus over de tekens (D1.15). Het woord `in` voor "zit dit teken in deze tekst" stond in D1.15 alleen in een extra opdracht; daarom staat het in 4f als tip uitgeschreven. Bestanden (D1.18) komen niet voor.

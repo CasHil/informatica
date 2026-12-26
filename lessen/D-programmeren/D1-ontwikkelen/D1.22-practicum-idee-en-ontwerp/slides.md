@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
+title: "D1.22 Eigen programma 1: idee, eisen en ontwerp"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---

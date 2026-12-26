@@ -1,4 +1,4 @@
-# Antwoorden D1.24: Practicum eigen programma, uitbreiden en opknappen
+# Antwoorden D1.24: Eigen programma 3: uitbreiden en opknappen
 
 Elk tweetal bouwt een andere uitbreiding. Hier staat wat ik nodig heb om te begeleiden en af te tekenen: de uitleenlijst met de uitbreidingen en de testuitvoer, de criteria voor mijlpaal 4, voorbeelden van meldingen, een voorbeeld van opknappen en de antwoorden op het exit-ticket. Het beoordelingsmodel staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
 

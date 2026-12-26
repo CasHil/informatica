@@ -1,4 +1,4 @@
-# Antwoorden D1.20: Leesbare code
+# Antwoorden D1.20: Leesbare code schrijven
 
 Alle code is uitgevoerd met Python 3.13. Bij namen bestaat niet één goed antwoord. Een naam is goed als je zonder de rest van de code kunt zeggen wat erin zit of wat de functie doet.
 

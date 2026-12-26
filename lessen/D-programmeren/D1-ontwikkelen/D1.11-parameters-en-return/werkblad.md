@@ -1,4 +1,4 @@
-# Werkblad D1.11: Parameters en return
+# Werkblad D1.11: Functies met parameters en return
 
 Naam: ............................................  Klas: ..............
 

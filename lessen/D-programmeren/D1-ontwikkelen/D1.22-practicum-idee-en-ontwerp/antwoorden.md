@@ -1,4 +1,4 @@
-# Antwoorden D1.22: Practicum eigen programma, het ontwerp
+# Antwoorden D1.22: Eigen programma 1: idee, eisen en ontwerp
 
 Bij een eigen programma bestaat er niet één goed antwoord. Hier staat wat ik nodig heb om een ontwerp te beoordelen: het ingevulde ontwerp van de uitleenlijst, de criteria voor mijlpaal 1, per idee uit het menu een voorbeeld, en de antwoorden op het exit-ticket. Het beoordelingsmodel van het hele practicum staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
 

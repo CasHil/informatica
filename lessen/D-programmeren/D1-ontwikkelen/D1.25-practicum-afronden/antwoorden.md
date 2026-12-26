@@ -1,4 +1,4 @@
-# Antwoorden D1.25: Practicum eigen programma, afronden en beoordelen
+# Antwoorden D1.25: Eigen programma 4: afronden en presenteren
 
 Deze antwoorden horen bij de laatste les van het practicum en bij het nakijken. Ze bevatten:
 

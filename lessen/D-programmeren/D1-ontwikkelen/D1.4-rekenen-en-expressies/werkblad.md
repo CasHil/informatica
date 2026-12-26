@@ -1,4 +1,4 @@
-# Werkblad D1.4: Rekenen en expressies
+# Werkblad D1.4: Rekenen in Python
 
 Naam: ............................................  Klas: ..............
 

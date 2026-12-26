@@ -11,7 +11,7 @@ Wat zou `for i in range(5)` doen? De klas gokt en is verbaasd: het begint bij 0,
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.7 Herhalen met while |
-| **Volgende les** | D1.9 Practicum: lussen en keuzes in één spel |
+| **Volgende les** | D1.9 Practicum: een raadspel programmeren |
 | **Voorkennis** | de tellus met `while`: start, voorwaarde en stap, een spoortabel invullen, een lus die stopt als er iets gebeurt (D1.7); `x = x + 1` met "eerst rechts uitrekenen" (D1.2); `input()` en `int()` (D1.3); `%` (D1.4); `if`, `elif`, `else` (D1.5, D1.6) |
 
 ## Leerdoelen

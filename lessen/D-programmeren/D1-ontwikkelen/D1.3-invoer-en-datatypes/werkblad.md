@@ -1,4 +1,4 @@
-# Werkblad D1.3: Invoer en datatypes
+# Werkblad D1.3: Invoer van de gebruiker en datatypes
 
 Naam: ............................................  Klas: ..............
 

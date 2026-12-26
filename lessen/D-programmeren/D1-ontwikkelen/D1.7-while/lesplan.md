@@ -10,7 +10,7 @@ De raket moet aftellen vanaf 100. Wie wil daar 101 regels voor typen? Niemand, d
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.6 Meer keuzes: elif, and, or, not |
+| **Vorige les** | D1.6 Meer keuzes met elif, and, or en not |
 | **Volgende les** | D1.8 Herhalen met for en range |
 | **Voorkennis** | een stappenplan met `herhaal ... keer:` en een ingesprongen blok (S.2); variabelen als vakjes en `x = x + 1` met "eerst rechts uitrekenen" (D1.2); `input()` en `int()` (D1.3); rekenen (D1.4); vergelijkingen, `if` met een ingesprongen blok (D1.5); `elif`, `and`, `or` (D1.6; `not` staat daar alleen op het werkblad en is in deze les niet nodig) |
 

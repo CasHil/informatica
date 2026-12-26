@@ -1,4 +1,4 @@
-# Werkblad D1.28: Recursie
+# Werkblad D1.28: Recursie: een functie die zichzelf aanroept
 
 Naam: ............................................  Klas: ..............
 

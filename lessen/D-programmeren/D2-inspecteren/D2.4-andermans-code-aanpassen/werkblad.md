@@ -1,4 +1,4 @@
-# Werkblad D2.4: Andermans code aanpassen
+# Werkblad D2.4: De code van iemand anders aanpassen
 
 Naam: ............................................  Klas: ..............
 

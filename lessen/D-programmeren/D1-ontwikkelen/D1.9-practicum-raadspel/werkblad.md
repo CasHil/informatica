@@ -1,4 +1,4 @@
-# Werkblad D1.9: Practicum raad het getal
+# Werkblad D1.9: Practicum: een raadspel programmeren
 
 Naam: ............................................  Klas: ..............
 

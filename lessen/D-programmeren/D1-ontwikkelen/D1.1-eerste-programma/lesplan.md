@@ -1,4 +1,4 @@
-# Lesplan D1.1: Je eerste programma: opdrachten in volgorde
+# Lesplan D1.1: Je eerste programma in Python
 
 Vijf regels Python liggen door elkaar en niemand in de klas heeft ooit geprogrammeerd. Toch lukt het om ze op volgorde te leggen en te voorspellen wat er op het scherm komt. De computer blijkt precies te doen wat er staat, van boven naar beneden. Daarna schrijven de leerlingen hun eigen eerste programma en leren ze een foutmelding lezen: op welke regel zit de fout, en wat ontbreekt er?
 
@@ -11,7 +11,7 @@ Vijf regels Python liggen door elkaar en niemand in de klas heeft ooit geprogram
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | S.2 Van probleem naar stappenplan |
-| **Volgende les** | D1.2 Variabelen: een naam voor een waarde |
+| **Volgende les** | D1.2 Variabelen: waarden onthouden |
 | **Voorkennis** | een stappenplan is een rij exacte opdrachten in een vaste volgorde, en een robot voert precies uit wat er staat (S.2). De leerlingen hebben nog nooit geprogrammeerd. |
 
 ## Leerdoelen

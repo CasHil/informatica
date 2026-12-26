@@ -1,4 +1,4 @@
-# Lesplan D2.1: Code lezen, voorspel de uitvoer
+# Lesplan D2.1: Code lezen en de uitvoer voorspellen
 
 Twintig seconden om te zeggen wat een programma print. De meesten schrijven 9, want het lijkt op iets wat ze kennen. Regel voor regel nagespeeld komt er 10 uit. Code lezen gaat dus anders dan een tekst lezen. De leerlingen krijgen een vaste aanpak voor onbekende code: eerst kijken waar het begint, dan met een tabel naspelen en ten slotte in één zin zeggen wat de functie doet.
 
@@ -10,8 +10,8 @@ Twintig seconden om te zeggen wat een programma print. De meesten schrijven 9, w
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.25 Practicum eigen programma: afronden, presenteren en terugkijken (vwo heeft daarna D1.26 tot en met D1.28 gehad) |
-| **Volgende les** | D2.2 Debuggen: soorten fouten en een aanpak |
+| **Vorige les** | D1.25 Eigen programma 4: afronden en presenteren (vwo heeft daarna D1.26 tot en met D1.28 gehad) |
+| **Volgende les** | D2.2 Debuggen: fouten in code vinden |
 | **Voorkennis** | de spoortabel met per ronde één regel (D1.7, D1.14); een totaal en een onthoudvakje in een lus (D1.8, D1.14); `if` en `else` (D1.5); `def` wordt opgeslagen en pas bij de aanroep uitgevoerd (D1.10); parameters en `return` (D1.11); de functiekaart: naam, erin, eruit (D1.19); namen die zeggen wat iets is, en het hoofdprogramma onderaan (D1.20). In het werkblad ook: `while` (D1.7), een tekst als rij tekens (D1.15), een lijst van dictionaries (D1.17) |
 
 ## Leerdoelen

@@ -1,4 +1,4 @@
-# Werkblad D1.20: Leesbare code
+# Werkblad D1.20: Leesbare code schrijven
 
 Naam: ............................................  Klas: ..............
 

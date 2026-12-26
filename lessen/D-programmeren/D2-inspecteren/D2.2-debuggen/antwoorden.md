@@ -1,4 +1,4 @@
-# Antwoorden D2.2: Fouten zoeken
+# Antwoorden D2.2: Debuggen: fouten in code vinden
 
 Alle programma's zijn uitgevoerd met Python 3.11, 3.12 en 3.13. De foutmeldingen zijn die van deze versies. In de meldingen met meerdere blokken zijn de regels met streepjes en dakjes weggelaten: die verschillen per versie (zie het lesplan, Materiaal).
 

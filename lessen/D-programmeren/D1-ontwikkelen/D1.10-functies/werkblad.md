@@ -1,4 +1,4 @@
-# Werkblad D1.10: Functies
+# Werkblad D1.10: Functies: een stuk code een naam geven
 
 Naam: ............................................  Klas: ..............
 

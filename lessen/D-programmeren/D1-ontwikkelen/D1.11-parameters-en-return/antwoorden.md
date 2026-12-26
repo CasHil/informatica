@@ -1,4 +1,4 @@
-# Antwoorden D1.11: Parameters en return
+# Antwoorden D1.11: Functies met parameters en return
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn in oudere versies van Python 3 gelijk.
 

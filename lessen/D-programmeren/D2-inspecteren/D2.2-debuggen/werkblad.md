@@ -1,4 +1,4 @@
-# Werkblad D2.2: Fouten zoeken
+# Werkblad D2.2: Debuggen: fouten in code vinden
 
 Naam: ............................................  Klas: ..............
 

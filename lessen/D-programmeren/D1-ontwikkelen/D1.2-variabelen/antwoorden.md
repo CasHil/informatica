@@ -1,4 +1,4 @@
-# Antwoorden D1.2: Variabelen
+# Antwoorden D1.2: Variabelen: waarden onthouden
 
 Alle programma's zijn uitgevoerd met Python 3.15. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat oudere versies anders doen, staat in het lesplan onder Materiaal. In een foutmelding staat bij `File` het volledige pad van het bestand van de leerling; hier staat alleen de bestandsnaam.
 

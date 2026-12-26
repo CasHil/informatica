@@ -1,4 +1,4 @@
-# Werkblad D1.23: Practicum eigen programma, de kern
+# Werkblad D1.23: Eigen programma 2: de kern bouwen en testen
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

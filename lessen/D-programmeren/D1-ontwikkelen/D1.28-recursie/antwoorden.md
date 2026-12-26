@@ -1,4 +1,4 @@
-# Antwoorden D1.28: Recursie
+# Antwoorden D1.28: Recursie: een functie die zichzelf aanroept
 
 Alle code is uitgevoerd met Python 3.13 en opnieuw met 3.15. De foutmelding is die van Python 3.11 en nieuwer; wat op oudere versies anders kan zijn, staat in het lesplan bij Materiaal.
 

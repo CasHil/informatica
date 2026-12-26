@@ -1,4 +1,4 @@
-# Antwoorden D2.1: Code lezen
+# Antwoorden D2.1: Code lezen en de uitvoer voorspellen
 
 Alle programma's zijn uitgevoerd met Python 3.11, 3.13 en 3.15.
 

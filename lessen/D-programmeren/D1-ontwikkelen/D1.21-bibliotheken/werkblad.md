@@ -1,4 +1,4 @@
-# Werkblad D1.21: Bibliotheken gebruiken
+# Werkblad D1.21: Bibliotheken: code van anderen gebruiken
 
 Naam: ............................................  Klas: ..............
 
