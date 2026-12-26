@@ -26,6 +26,7 @@ const plek = (l: string) => (klik.value >= 1 ? volgorde.indexOf(l) : zinnen.find
 </script>
 
 <template>
+  <p v-if="klik === 0" class="bw-vraag">Schrijf de vier letters op, van sterkst naar zwakst.</p>
   <div class="bw" :style="{ height: zinnen.length * RIJ + 'px' }">
     <div v-for="z in zinnen" :key="z.l" class="bw-rij" :style="{ top: plek(z.l) * RIJ + 'px', height: RIJ - 10 + 'px' }">
       <b class="bw-l">{{ z.l }}</b>
@@ -37,6 +38,7 @@ const plek = (l: string) => (klik.value >= 1 ? volgorde.indexOf(l) : zinnen.find
 </template>
 
 <style>
+.slidev-layout p.bw-vraag { font-size: 22px; font-weight: 700; margin: 0; }
 .bw { position: relative; width: 846px; margin-top: 6px; }
 .bw-rij { position: absolute; left: 0; right: 0; display: grid; grid-template-columns: 34px 1fr 230px; gap: 14px; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 0 12px 0 8px; transition: top 0.7s ease; }
 .bw-l { color: var(--c-forest); font-size: 26px; text-align: center; }
