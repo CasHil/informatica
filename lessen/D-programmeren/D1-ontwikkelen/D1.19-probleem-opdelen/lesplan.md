@@ -1,4 +1,4 @@
-# Lesplan D1.19: Een groot probleem opdelen
+# Lesplan D1.19: Een groot programma opdelen in functies
 
 "Bouw een quiz." Waar begin je? Tweetallen schrijven hoogstens vier klussen op en ontdekken dat er nog een te grote tussen zit. Zo leren ze een groot programma opdelen in stukken die je los kunt bouwen en testen. Voor elke functie maken de leerlingen een kaartje: wat gaat erin en wat komt eruit? Ze beginnen met het hoofdprogramma, alsof alle functies al bestaan.
 
@@ -11,10 +11,10 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.18 Bestanden lezen en schrijven |
-| **Volgende les** | D1.20 Leesbare code: namen, commentaar, opbouw |
-| **Voorkennis** | functies definiëren en aanroepen (D1.10); parameters, argumenten, `return`, `print` tegenover `return` en `None` (D1.11); een functie krijgt zijn gegevens via parameters en geeft zijn uitkomst terug, die je bij de aanroep opvangt (D1.12); eisen, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); `NameError` (D1.2). een lijst maken en `len()` (D1.13); met `for cijfer in cijfers:` door een lijst lopen, een totaal uitrekenen en tellen met een `if` in de lus (D1.14). Alleen in het voorbeeld op de slides en in de extra opdrachten: een lijst van dictionaries (D1.16, D1.17) en een tekst als rij tekens (D1.15) |
+| **Volgende les** | D1.20 Leesbare code schrijven |
+| **Voorkennis** | functies definiëren en aanroepen (D1.10); parameters, argumenten, `return`, `print` tegenover `return` en `None` (D1.11); een functie krijgt zijn gegevens via parameters en geeft zijn uitkomst terug, die je bij de aanroep opvangt (D1.12); eisen, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); `NameError` (D1.2); een lijst maken en `len()` (D1.13); met `for cijfer in cijfers:` door een lijst lopen, een totaal uitrekenen en tellen met een `if` in de lus (D1.14). Alleen in het voorbeeld op de slides en in de extra opdrachten: een lijst van dictionaries (D1.16, D1.17) en een tekst als rij tekens (D1.15) |
 
-**Aansluiting op D1.13 tot en met D1.18.** Er komt in deze les geen nieuwe Python bij; alles wat de leerling typt, is in die lessen geoefend. De lus in `gemiddelde` en het tellen in `tel_onvoldoendes` (opdracht 2) zijn het recept van D1.14: één keer langs alle elementen, met een vakje dat vóór de lus klaarstaat. In D1.14 hebben de leerlingen het gemiddelde en de onvoldoendes al eens uitgerekend (vwo ook als functie `gemiddelde`, opdracht 5 van dat werkblad). Dat is de bedoeling: de code is bekend, zodat de aandacht naar de werkwijze gaat. Het voorbeeld op de slides en opdracht 6 gebruiken een lijst van dictionaries met `vraag["tekst"]`, zoals in D1.17; daar heet één dictionary in de lijst een kaart en loopt de lus met `for vraag in vragen:` over de lijst. Opdracht 4e en 4f (extra) gebruiken `len()` op een tekst en een lus over de tekens (D1.15). Het woord `in` voor "zit dit teken in deze tekst" stond in D1.15 alleen in een extra opdracht; daarom staat het in 4f als tip uitgeschreven. Bestanden (D1.18) komen niet voor.
+**Aansluiting op eerdere lessen.** Er komt geen nieuwe Python bij. De lussen in opdracht 2 kennen de leerlingen uit D1.14 (door een lijst lopen), de lijst met dictionaries op de slides uit D1.17. Voor opdracht 4f staat `in` bij een tekst als tip op het werkblad.
 
 ## Leerdoelen
 
@@ -23,8 +23,6 @@ Aan het eind van de les kan de leerling:
 1. een probleem **opdelen** in drie of vier deeltaken, en een deeltaak die nog te groot is verder opdelen (analyseren). Je laat het zien door voor een nieuw probleem de deeltaken op te schrijven, elk met een werkwoord.
 2. bij een deeltaak een functiekaart **maken**: de naam, wat erin gaat (parameters) en wat eruit komt (`return`) (toepassen). Je laat het zien door die drie dingen op te schrijven.
 3. **uitleggen** waarom je van boven naar beneden bouwt: eerst het hoofdprogramma, dan voorlopige versies, dan één functie tegelijk afmaken en los testen (begrijpen). Je laat het zien door op te schrijven waarom een functie eerst een voorlopige versie krijgt.
-
-De doelen komen op slide 6, nadat de klas de quiz zelf heeft opgedeeld. Het woord deeltaak valt pas daarna. Vanaf D1.22 bouwen de leerlingen vier lessen lang een eigen programma; daar hebben ze dit nodig.
 
 ## Lesverloop in één oogopslag
 
@@ -39,12 +37,12 @@ De doelen komen op slide 6, nadat de klas de quiz zelf heeft opgedeeld. Het woor
 | 0:23 | Voordoen: één functie | 11 | Maakt één functie af en test hem los | Zegt wat nog voorlopig is |
 | 0:27 | Controle 4 | 12 | Wisbordvraag | Schrijft een letter op |
 | 0:28 | Begeleide inoefening | 13 | Doet de eerste deeltaak voor, laat dan los | Werkblad opdracht 1 |
-| 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, op de computer |
+| 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 5 minuten (slide 9), met een voorspelling erin.
 
-> **Loopt de les uit?** Sla op slide 11 klik 3 over (`stel_vraag` los testen). Is dat niet genoeg, dan wordt opdracht 2c huiswerk. Sla controle 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik op slide 11 klik 3 (`stel_vraag` los testen) zonder uitleg door. Is dat niet genoeg, dan maakt havo opdracht 2c thuis. Sla controle 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -85,29 +83,17 @@ Noem bij het hoofdprogramma de waarden hardop ("score is nu 0"). Kan een leerlin
 
 **Slide 7, 3 minuten: van deeltaak naar functiekaart.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Elke deeltaak wordt een functie, met een werkwoord in de naam. 'Toon de uitslag' is twee keer `print`. Zo klein, dat laat ik in het hoofdprogramma." |
-| 2 | "Bij elke functie vraag ik: wat heeft hij nodig, en wat levert hij op? Bij `stel_vraag` gaat er één vraag in, en komt er `True` of `False` uit." |
+De zinnen per klik staan in de notities.
 
-Geef dan de vuistregel: "Een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je 'en' nodig om te zeggen wat hij doet, deel hem dan verder op." Zeg erbij: "Een functie mag een andere functie gebruiken, net zoals hij `print` gebruikt."
+Geef dan de vuistregel: "Een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je het woord 'en' nodig, kijk dan of je hem verder kunt opdelen." Zeg erbij: "Een functie mag een andere functie gebruiken, net zoals hij `print` gebruikt."
 
 **Slide 9, 5 minuten: eerst het hoofdprogramma.** Zeg vooraf: "Ik begin niet bij de moeilijkste functie. Ik begin bovenaan."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Voor elke deeltaak uit de boom schrijf ik één regel. Uit 'stel alle vragen' komt de score; die bewaar ik. In 'bepaal het oordeel' gaan de score en het aantal vragen. Ik doe alsof de functies al bestaan." |
-| 1 | Vraag eerst: "Wat gebeurt er als ik dit nu uitvoer?" Klik. "Een `NameError`: Python kent `speel_quiz` nog niet." |
-| 2 | "Elke functie krijgt een voorlopige versie: de goede naam, de goede parameters, en iets van de goede soort terug. Uit `speel_quiz` komt een getal: 0. Uit `geef_oordeel` een tekst: 'nog niet af'. Het programma draait. Vanaf nu werkt het altijd." |
+De zinnen per klik staan in de notities. Vraag vóór klik 1: "Wat gebeurt er als ik dit nu uitvoer?"
 
 **Slide 11, 4 minuten: één functie tegelijk.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin met `geef_oordeel`, want die kan ik los testen. Drie van de drie moet 'Alles goed!' zijn, twee van de drie 'Voldoende', nul 'Nog even oefenen'. Klopt." |
-| 2 | "Nu het hele programma weer. De score is nog 0, maar het oordeel is echt." |
-| 3 | "Dan `stel_vraag`. Met het goede antwoord komt er `True` uit, met een fout antwoord `False`." |
-| 4 | Vraag eerst: "Wat is er nog voorlopig?" Klik. "`speel_quiz` telt de punten met `stel_vraag`. Nu is alles echt: twee goed, één fout, 'Voldoende'." |
+De zinnen per klik staan in de notities. Vraag vóór klik 4: "Wat is er nog voorlopig?"
 
 Slotzin: "Gaat er iets mis, dan zoek je in de functie die je het laatst hebt veranderd."
 
@@ -119,17 +105,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 5 | Is "maak een variabele score" een goede deeltaak, ja of nee? | Nee | 1 | Zet "maak een variabele score" naast "bepaal het oordeel": een deeltaak is een klus, geen regel code |
 | 2 | 8 | Wat gaat er in `geef_oordeel`? | A (de score en het aantal vragen) | 2 | Lees samen de kaart op slide 7 |
-| 3 | 10 | Welke voorlopige versie van `geef_oordeel` klopt? | A (`return "nog niet af"`) | 3 | Typ versie B in en voer uit: de klas ziet `None` |
+| 3 | 10 | Welke voorlopige versie van `geef_oordeel` klopt? | A (`return "nog niet af"`) | 3 | Voer versie B uit (code in de notities): de klas ziet `None` |
 | 4 | 12 | Het geraamte draait. Wat doe je nu? | B (één functie afmaken en los testen) | 3 | Slide 11, klik 1 en 2 opnieuw |
 | 5 | 13 | Werkblad 1: de drie deeltaken, en de regel die `gemiddelde` aanroept | drie deeltaken met een werkwoord; `gem = gemiddelde(cijfers)` | 1, 2 en 3 | Doe 1c samen op het bord |
-
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling denkt dat een deeltaak één regel code is in plaats van een herkenbare klus.
-- Moment 2, B (de lijst met vragen): geeft de functie meer dan hij nodig heeft. C: haalt `geef_oordeel` en `stel_vraag` door elkaar. D (niets): denkt dat de functie zelf bij `score` kan; gegevens gaan erin via de parameters.
-- Moment 3, B: `print` en `return` door elkaar; de functie geeft `None` terug. C: een kale `return` geeft ook `None`. D: na `def` moet een ingesprongen blok komen.
-- Moment 4, A: bouwt weer alles in één keer, en weet bij een fout niet waar die zit. C: zonder voorlopige versies komt de `NameError` terug.
-- Moment 5, "maak het rapport" is het hele probleem, geen deeltaak. "Reken uit en print" zijn twee dingen: laat de leerling het woord "en" aanwijzen. `gemiddelde(cijfers)` zonder toekenning gooit de uitkomst weg.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
@@ -139,21 +117,23 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 12 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en wordt 2c huiswerk.
+**Slide 14, 12 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en maakt havo 2c thuis.
 
-De slide zegt het al: havo maakt opdracht 2, vwo opdracht 2 en dan 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+Havo maakt opdracht 2, vwo opdracht 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Het cijferrapport opdelen (op papier) | samen | samen |
-| 2 | vastzetting | Het rapport bouwen: geraamte, dan één functie tegelijk | in de les | in de les |
+| 2 | vastzetting | Het rapport bouwen: geraamte, dan één functie tegelijk | in de les | huiswerk |
 | 3 | verdieping | `is_over` toevoegen en testen | huiswerk | huiswerk |
 | 4a tot 4d | verdieping | Een wachtwoordtest opdelen (op papier) | extra | in de les |
 | 4e en 4f | synthese | De wachtwoordtest bouwen | extra | extra |
 | 5 | verdieping | Wat maakt een deeltaak goed? | overslaan | huiswerk |
-| 6 | synthese | De quiz uit de les bouwen | extra | extra |
+| 6 | synthese | De quiz bouwen en foute vragen herhalen | extra | extra |
 
-Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk havo is opdracht 3, ongeveer 20 minuten; vwo 2, 3 en 5, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code van 2 en 3 op papier. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a.
 
 Vraag tijdens het rondlopen "Wanneer heb je voor het laatst uitgevoerd?" en "Hoe controleer je dat?" (opdracht 2), of "Wat is je volgende stap?" (opdracht 4). Let op:
 
@@ -172,12 +152,12 @@ Vraag tijdens het rondlopen "Wanneer heb je voor het laatst uitgevoerd?" en "Hoe
 
 Na de les: vraag 1 goed … %. Vraag 2: erin en eruit goed … %, `print` bij eruit … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, let dan bij de ophaalvraag van D1.20 extra op die leerlingen; die vraag gaat over de functiekaart.
 
-**Slide 16.** Vooruitblik: je programma is netjes opgedeeld. Maar snapt iemand anders wat erin staat?
+**Slide 16.** Terwijl je de briefjes ophaalt. Vooruitblik: je programma is netjes opgedeeld. Maar snapt iemand anders wat erin staat?
 
 ## Differentiatie havo/vwo
 
 - **Havo:** een opdeling in één laag die samen is gemaakt, daarna zelf bouwen en testen in de vaste volgorde (opdracht 2 en 3).
-- **Vwo:** bouwt hetzelfde sneller en deelt daarna zelf een probleem op in twee lagen (opdracht 4). Thuis beoordeelt vwo opdelingen en tests (opdracht 5).
+- **Vwo:** deelt in de les zelf een probleem op in twee lagen (opdracht 4). Thuis bouwt vwo het rapport (2 en 3) en beoordeelt opdelingen en tests (5).
 - **Sneller klaar:** opdracht 6, de quiz met eigen vragen.
 - **Meer steun nodig:** leg bij opdracht 2 de kaarten van 1b naast het toetsenbord en laat bij elke functie hardop zeggen wat erin gaat en wat eruit komt. Wie vastloopt op de lus in `gemiddelde`, krijgt de eerste twee regels.
 
@@ -196,8 +176,9 @@ Na de les: vraag 1 goed … %. Vraag 2: erin en eruit goed … %, `print` bij er
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften (bij het ontdekken één per tweetal), naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 13. Bovenaan staat hoe je opdeelt.
+- Een wisbordje en stift per tweetal bij het ontdekken, daarna per leerling; naamstokjes.
+- Eén briefje per leerling voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 2, 3 en 6. Opdracht 1, 4a tot 4d en 5 zijn op papier.
 - De `NameError` op slide 9 is in elke versie van Python 3 gelijk. De `IndentationError` bij controle 3 (D) heet vanaf 3.11 `expected an indented block after function definition on line 1`, in oudere versies `expected an indented block`.
 - Op slide 9 en 11 staat `vragen = [...]`. De volledige lijst staat op het werkblad bij opdracht 6.
