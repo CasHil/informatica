@@ -7,12 +7,14 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Een bak vol kaarten
+# Een lijst van dictionaries
 
-Een lijst van dictionaries
+Hoe past een bak vol kaarten in een programma?
 
 <!--
 VOORAF. Les D1.17. Vorige les: dictionaries (D1.16). Volgende les: bestanden lezen en schrijven (D1.18).
+Zet nummers.py en leerlingen.py klaar waar leerlingen hun werk ophalen.
+Deel het werkblad bij slide 3 uit. Laat de klas het pas na slide 5 omdraaien: op bladzijde 2 staat het antwoord op 1d.
 Klaarleggen: wisbordjes en stiften, werkblad D1.17 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 Bij veel fouten op vraag 1 van het exit-ticket van D1.16: bij de ophaalvraag de laatjes van vorige les op het bord tekenen.
 -->
@@ -51,7 +53,7 @@ Tweede vraag, mondeling, uit S.2: "De robot voert herhaal 3 keer: vooruit, draai
   { naam: 'Yara', klas: '4B', cijfer: '7.0' },
 ] }]" />
 
-Werkblad opdracht 1. In tweetallen, drie minuten.
+Doe werkblad opdracht 1 in tweetallen. Je hebt drie minuten.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). De kaarten staan ook bovenaan het werkblad. Tweetallen maken opdracht 1a, 1b en 1c met de hand en schrijven bij 1d hun idee op.
@@ -59,6 +61,7 @@ a) Het cijfer op de derde kaart. b) De namen van iedereen in 4B. c) Het gemiddel
 Ik zeg niets over Python. Ik loop rond en luister hoe ze zoeken.
 Na drie minuten bespreek ik alleen het hoe: "Wat deed je bij a, in welke volgorde?" Eerst de derde kaart pakken, dan op die kaart het cijfer lezen. "En bij b?" Elke kaart langs, kijken naar de klas, de naam opschrijven als het klopt.
 Antwoorden: a) 5.5. b) Noor en Yara. c) 6.75 (27 gedeeld door 4).
+Wie klaar is: "Je hebt 1000 kaarten en ziet er steeds maar één. Hoe vind je het hoogste cijfer van 4A? Wat moet je onthouden?"
 Vraag d laat ik twee tweetallen voorlezen: hoe bewaar je één kaart in Python, en hoe de hele stapel? Ik reageer nog niet.
 -->
 
@@ -66,7 +69,7 @@ Vraag d laat ik twee tweetallen voorlezen: hoe bewaar je één kaart in Python, 
 clicks: 2
 ---
 
-# Welke structuren ken je hiervoor?
+# Hoe bewaar je deze kaarten in Python?
 
 <div v-click="1">
 
@@ -119,9 +122,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opzoeken: de uitkomst van index en sleutel
-- Lopen: opschrijven wat de lus print
-- Veranderen en toevoegen: de twee regels schrijven
+- Een waarde op een kaart opzoeken
+- Met een lus alle kaarten langsgaan
+- Een kaart veranderen of toevoegen
 
 </Stagger>
 
@@ -160,8 +163,8 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: twee 
 Dit is vraag a van het ontdekken: het cijfer op de derde kaart. Hier eerst met de tweede kaart.
 Klik 0: iedereen schrijft een voorspelling op het wisbordje. Dit is een voorspelling, geen controle. De klas let op welke kaart en welke sleutel er in de expressie staan. Na klik 3 verklaart een leerling in eigen woorden hoe het antwoord ontstaat.
 Bij elke opzoeking stel ik hardop twee vragen: "Welke kaart?" "Welke sleutel?"
-Klik 1: leerlingen[1] is een hele dictionary. Als ik die zou printen, kreeg ik de hele kaart van Noor.
-Klik 2 en 3: op die ene kaart zoek ik op zoals vorige les.
+Klik 1: "Ik lees van links naar rechts." leerlingen[1] is een hele dictionary. Als ik die zou printen, kreeg ik de hele kaart van Noor.
+Klik 2: "Op die kaart zoek ik de sleutel cijfer." Klik 3: "Daar staat 8.0. Eerst de kaart, dan de sleutel."
 Klik 4: de klas zegt de twee antwoorden voordat ik klik. Klik 5: Yara.
 Vraag: "Hoe vraag je het cijfer op de derde kaart op?" leerlingen[2]["cijfer"]. De derde kaart staat op index 2.
 CONTROLE 2 (wisbordje): "Is leerlingen[1] een losse waarde of een hele kaart?" Goed: een hele kaart (zonder tweede paar haken krijg je de hele dictionary).
@@ -231,7 +234,7 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:19 tot 0:24). Eén nieuw idee: als j
 Dit is vraag b van het ontdekken: de namen van iedereen in 4B. De lus over een lijst met een if erin kennen ze uit D1.14 (tellen).
 Voor klik 1 voorspelt de klas wat de lus op het scherm zet. Ze let op wat er per ronde in leerling zit. Na klik 11 verklaart een leerling waarom er twee namen staan.
 Ik speel de computer. Bij elke ronde dezelfde twee zinnen: "Welke kaart heb ik nu?" "Wat staat er op deze kaart bij klas?"
-Klik 1: de wijzer leerling staat boven de kaart. Er is geen index nodig: de lus geeft de kaart zelf.
+Klik 1: "leerling is nu de kaart van Sam. Ik heb geen index nodig." Klik 2: "Bij klas staat 4A. Dat is geen 4B, dus ik sla het blok over." Klik 3 tot 5: "Noor zit in 4B, dus ik print van deze kaart de naam."
 Vanaf klik 6 zegt de klas mee. Klik 7 tot en met 10 gaan vlot.
 Klik 11: for stelt geen vraag. De kaarten zijn op, dus de lus is klaar.
 Let op de naam: leerlingen (meervoud) is de lijst, leerling (enkelvoud) is één kaart. Die gewoonte neem ik over in alle voorbeelden.
@@ -313,8 +316,8 @@ const stappenV = [
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:26 tot 0:29). Eén nieuw idee: veranderen en toevoegen werken zoals de leerlingen het al kennen, alleen op de goede laag. Een waarde veranderen doe je op één kaart (D1.16). Een kaart toevoegen doe je aan de lijst (append, D1.13).
 Klik 0: de klas voorspelt en let op welke kaart er verandert. Klik 1 en 2: weer "Welke kaart?" en "Welke sleutel?". Alleen de kaart van Daan verandert. Een leerling verklaart waarom de andere kaarten blijven staan.
-Klik 3: eerst de kaart maken. Ik benadruk: dezelfde drie sleutels, precies zo gespeld. Anders vindt de lus van net deze kaart niet.
-Klik 4: append is van de lijst, niet van de dictionary. Klik 5: len telt kaarten, niet gegevens.
+Klik 3: "Tess komt erbij. Ik maak eerst een losse kaart." Ik benadruk: dezelfde drie sleutels, precies zo gespeld. Anders vindt de lus van net deze kaart niet.
+Klik 4: "append zet de kaart achteraan de lijst, op index 4." append is van de lijst, niet van de dictionary. Klik 5: "len telt de kaarten: vijf. Niet vijftien gegevens."
 Vraag: "Wat is leerlingen[4]["naam"]?" Tess.
 Een kaart weghalen en sorteren komen hier nog niet aan bod.
 -->
@@ -363,14 +366,14 @@ for leerling in leerlingen:
 print(totaal / len(leerlingen))
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Opdracht 2c: schrijf de uitvoer op je wisbordje.
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die bovenaan het werkblad staat (vier kaarten, Daan heeft 5.5).
+BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die op bladzijde 2 van het werkblad staat (vier kaarten, Daan heeft 5.5).
 2a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
 2b: de lus met cijfer >= 7, in tweetallen (wij doen). Uitvoer: Noor 4B en Yara 4B.
 2c is het programma op deze slide: alleen (jij doet). Dit is vraag 1c van het ontdekken. Dan klikken en op het wisbordje: de uitvoer.
@@ -384,25 +387,22 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met een spoortab
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3, dan 4a en 4b
-- Vwo: opdracht 4a en 4b, dan 5a en 5b
+- Vwo: opdracht 4b en 6, dan 5a
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 7. Thuis havo: 4c tot en met 4f. Thuis vwo: 4c tot en met 4f en 5b tot en met 5e.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 5 en 7 goed gingen.
-Opdracht 3 en 5a zijn op papier. Opdracht 4 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 3 en 5a zijn op papier. Opdracht 4 en 6 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 5 of 7 fout had, werkt eerst met mij aan opdracht 3a of 4a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk havo, ongeveer 20 minuten: 4c tot en met 4f. Huiswerk vwo, ongeveer 30 minuten: 4d tot en met 4f, 5c tot en met 5e, en 6.
+Huiswerk havo, ongeveer 20 minuten: 4c tot en met 4f. Huiswerk vwo, ongeveer 30 minuten: 4c tot en met 4f en 5b tot en met 5e.
+Wat van de route niet af is, komt bij het huiswerk.
 -->
 
 ---
@@ -431,10 +431,10 @@ Na de les noteer ik per antwoord het percentage. Wie dieren["naam"] in de lus sc
 layout: end
 ---
 
-# Je sluit het programma af. Waar blijven je gegevens?
+# Waar blijven je gegevens na het stoppen?
 
 Volgende les: bestanden
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.18. De kaart van Tess die je net toevoegde, is weg zodra het programma stopt. Volgende les: gegevens bewaren in een bestand.
+AFSLUITING (0:49), terwijl je de briefjes ophaalt. Vooruitblik op D1.18. De kaart van Tess die je net toevoegde, is weg zodra het programma stopt. Volgende les: gegevens bewaren in een bestand.
 -->

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt.
+
 Van vier leerlingen is een kaart gemaakt.
 
 | | kaart 1 | kaart 2 | kaart 3 | kaart 4 |
@@ -16,11 +18,25 @@ Gebruik de kaarten hierboven. Let op hoe je zoekt: wat doe je eerst, wat daarna?
 
 **a.** Welk cijfer staat er op de derde kaart?
 
+..............................................................................
+
 **b.** Wie zitten er in 4B?
+
+..............................................................................
 
 **c.** Wat is het gemiddelde cijfer van de vier leerlingen?
 
+..............................................................................
+
 **d.** Je wilt de kaarten in Python bewaren. Welke structuur past bij één kaart? En welke bij de hele stapel?
+
+..............................................................................
+
+<div style="page-break-before: always"></div>
+
+## Opdracht 2: lezen, lopen en rekenen
+
+Gebruik de lijst `leerlingen` hieronder, met de vier kaarten van het begin (Daan heeft 5.5).
 
 > **Zo zet je de kaarten in Python.** De stapel is een lijst, en elke kaart is een dictionary. Je zoekt eerst de kaart en dan de sleutel: `leerlingen[1]` is de hele kaart van Noor, en `leerlingen[1]["cijfer"]` is 8.0.
 
@@ -41,10 +57,6 @@ nieuw = {"naam": "Tess", "klas": "4A", "cijfer": 7.5}
 leerlingen.append(nieuw)               # een kaart toevoegen aan de lijst
 ```
 
-## Opdracht 2: lezen, lopen en rekenen
-
-Gebruik de lijst `leerlingen` hierboven, met de vier kaarten van het begin (Daan heeft 5.5).
-
 **a.** Vul de tabel in.
 
 | expressie | welke kaart? | welke sleutel? | waarde |
@@ -61,6 +73,8 @@ for leerling in leerlingen:
         print(leerling["naam"], leerling["klas"])
 ```
 
+Uitvoer: ..............................
+
 **c.** Wat zet dit programma op het scherm?
 
 ```python
@@ -69,6 +83,8 @@ for leerling in leerlingen:
     totaal = totaal + leerling["cijfer"]
 print(totaal / len(leerlingen))
 ```
+
+Uitvoer: ..............
 
 ## Opdracht 3: een afspeellijst lezen (havo)
 
@@ -107,6 +123,8 @@ for nummer in nummers:
         print(nummer["titel"])
 ```
 
+Uitvoer: ..............................
+
 **d.** Een klasgenoot wil de titel van het eerste nummer printen en schrijft `print(nummers["titel"])`. Python geeft deze foutmelding:
 
 ```text
@@ -114,6 +132,8 @@ TypeError: list indices must be integers or slices, not str
 ```
 
 Dat betekent: tussen de haken van een lijst hoort een heel getal, geen tekst. Schrijf de regel goed op.
+
+..............................................................................
 
 ## Opdracht 4: de afspeellijst in Python
 
@@ -136,7 +156,7 @@ Pas de lus nu aan, zodat hij van elk nummer de titel én de artiest print, bijvo
 
 **e.** Print de titel van het langste nummer. Begin met `langste = nummers[0]` en onthoud in `langste` steeds de hele kaart van het langste nummer tot nu toe.
 
-**f.** "Stil water" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Welke uitkomst van d verandert daardoor?
+**f.** "Stil water" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Zet hem boven je lus van d en voer opnieuw uit. Wat staat er nu op het scherm?
 
 ## Opdracht 5: een lijst in een dictionary (vwo)
 
@@ -202,3 +222,26 @@ Schrijf een functie `zoek(leerlingen, naam)` die de kaart teruggeeft van de leer
 Gebruik de functie in een programma dat om een naam vraagt en het cijfer van die leerling print, of `Die leerling ken ik niet`.
 
 In D1.16 vond je een cijfer in één stap met `cijfers["Daan"]`. Hier heb je een lus nodig. Wat is het voordeel van een lijst van dictionaries, en wat het nadeel?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek eerst de goede kaart. Kijk daarna pas naar de regel die je nodig hebt.
+- **Opdracht 1, hint 2.** Bij c: tel de vier cijfers op. Door hoeveel kaarten deel je?
+- **Opdracht 2, hint 1.** Stel bij elke expressie twee vragen: welke kaart, en welke sleutel?
+- **Opdracht 2, hint 2.** De eerste kaart heeft index 0.
+- **Opdracht 2, hint 3.** Bij b en c: ga de kaarten één voor één langs en schrijf per ronde op wat er gebeurt.
+- **Opdracht 3, hint 1.** De nummering begint bij 0. Welk nummer is dan `nummers[1]`?
+- **Opdracht 3, hint 2.** Bij d: een lijst wil eerst een index, pas daarna een sleutel.
+- **Opdracht 4, hint 1.** Bij a en b: wat is `nummer` in elke ronde?
+- **Opdracht 4, hint 2.** Bij c: maak eerst een dictionary met dezelfde drie sleutels. Gebruik `int()` voor de seconden.
+- **Opdracht 4, hint 3.** Bij d: zet vóór de lus `totaal = 0`. Bij e: vergelijk `nummer["seconden"]` met `langste["seconden"]`.
+- **Opdracht 5, hint 1.** Lees van links naar rechts. Wat krijg je na de eerste haken: een getal, een tekst of een lijst?
+- **Opdracht 5, hint 2.** Bij b: de functie krijgt alleen de lijst `leerling["cijfers"]`.
+- **Opdracht 5, hint 3.** Bij d: zoek eerst de kaart van Daan, dan zijn lijst. Gebruik daarna `append`.
+- **Opdracht 6, hint 1.** Bij a en b: schrijf je eerste idee op, ook als je twijfelt. Daarna zie je of het klopt.
+- **Opdracht 6, hint 2.** Bij c: teken de lusvariabele als een naamkaartje met een lijntje, zoals in D1.13. Waar wijst het lijntje naartoe na de regel met de `=`?
+- **Opdracht 7, hint 1.** Welke lus kijkt op elke kaart naar de naam?
+- **Opdracht 7, hint 2.** Begin met `for leerling in leerlingen:` en vergelijk `leerling["naam"]` met `naam`.
+- **Opdracht 7, hint 3.** `return None` staat na de lus, niet erin.
