@@ -353,6 +353,7 @@ Hou je bordje omhoog. Ik loop langs.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 1 en 2. Werkblad opdracht 1. Een webshop die niet echt bestaat.
 Ik doe: korting(40, 25) is 30.0, werkt. Ik stel mijn drie vragen: invoer komt binnen bij prijs en percentage; de code neemt aan dat het percentage tussen 0 en 100 ligt; als dat niet klopt, wordt de prijs negatief (korting(40, 150) is -20.0) of hoger dan het origineel (korting(40, -50) is 60.0).
 Wij doen: de controle erbij, en de klas zegt wat ik moet schrijven: if percentage < 0 or percentage > 100: return "ongeldig".
+Laat het werkblad omgedraaid liggen tot na klik 1.
 Jij doet: op het wisbordje één andere invoer die ook breekt (de prijs negatief, of een tekst in plaats van een getal) en de controle ervoor (2 minuten).
 Dan klik ik: de bordjes gaan omhoog, ik loop langs en kies twee goede en één fout.
 Goed: een negatieve prijs (korting(-40, 25) geeft -30.0), tekst als prijs (TypeError). Fout: "een groot getal" zonder te zeggen wat er breekt.

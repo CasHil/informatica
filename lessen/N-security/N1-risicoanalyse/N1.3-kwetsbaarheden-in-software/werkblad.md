@@ -181,7 +181,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Probeer per veld: niets, heel veel en een ander soort waarde.
 - **Opdracht 2, hint 2.** Welke tekens horen niet in dit veld?
 - **Opdracht 3, hint 1.** Kijk per invoer eerst naar de lengte. Loop daarna de tekens één voor één na.
-- **Opdracht 3, hint 2.** Bij b: zoek in de naam het eerste teken dat niet in `TOEGESTAAN` staat.
+- **Opdracht 3, hint 2.** Bij b: welke tekens maken van deze naam een opdracht? Laat de controle die door?
 - **Opdracht 3, hint 3.** Bij d: bedenk echte namen van mensen die je kent.
 - **Opdracht 4, hint 1.** Bij b: op hoeveel plekken in de functie staat de grens?
 - **Opdracht 4, hint 2.** Bij c: een test begint met `assert bestel_veilig(2) ==`. Wat verwacht je?
@@ -189,7 +189,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Wie heeft de app in handen, en wie de server?
 - **Opdracht 5, hint 2.** Bij b en c: hoeveel tekens moet je bij elke manier zelf bedenken?
 - **Opdracht 6, hint 1.** Zoek in je programma elke plek met `input`.
-- **Opdracht 6, hint 2.** Bij d: wat doet een functie met de invoer als ze die niet gebruikt?
+- **Opdracht 6, hint 2.** Bij d: wat neemt jouw voorbeeld aan over de invoer?
 
 ## Exit-ticket (knip af en lever in)
 

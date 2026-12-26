@@ -122,7 +122,7 @@ Wat de foute antwoorden zeggen:
 
 - Ik doe: `korting(40, 25)` geeft 30.0, dat werkt. Dan de drie vragen: invoer komt binnen bij prijs en percentage; de code neemt aan dat het percentage tussen 0 en 100 ligt; anders wordt de prijs negatief (`korting(40, 150)` is -20.0) of hoger (`korting(40, -50)` is 60.0).
 - Wij doen: de controle erbij; de klas zegt voor: `if percentage < 0 or percentage > 100: return "ongeldig"`.
-- Jij doet: moment 5, op het wisbordje. Goed is bijvoorbeeld een negatieve prijs (`korting(-40, 25)` is -30.0) of een tekst als prijs (TypeError), met de controle ervoor.
+- Jij doet: moment 5, op het wisbordje. Laat het werkblad omgedraaid liggen tot na klik 1. Goed is bijvoorbeeld een negatieve prijs (`korting(-40, 25)` is -30.0) of een tekst als prijs (TypeError), met de controle ervoor.
 
 ## Zelfstandig werken
 
