@@ -356,7 +356,7 @@ layout: end
 
 # Hoe vraag je dit aan de computer?
 
-Volgende les: vragen stellen met SELECT en WHERE
+Volgende les: SQL, gegevens opzoeken met SELECT en WHERE
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik: nu je weet hoe de gegevens erin staan, leer je ze met een korte zin op te vragen. Dat is SQL: C5.2.
