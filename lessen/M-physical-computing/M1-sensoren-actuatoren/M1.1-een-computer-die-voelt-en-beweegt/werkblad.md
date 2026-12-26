@@ -101,7 +101,7 @@ while True:
     sleep(1000)
 ```
 
-In de simulatie: vervang in `start.py` de twee regels met `button_a.script` door deze ene regel: `button_a.script([(500, 900)])`. Op de micro:bit: druk één keer kort op A, vlak na de start.
+In de simulatie: vervang in `start.py` de regel met `button_a.script` door deze regel: `button_a.script([(500, 900)])`. Op de micro:bit: druk één keer kort op A, vlak na de start.
 
 **a.** Wat staat er na 4 seconden op het display? Leg uit waarom.
 

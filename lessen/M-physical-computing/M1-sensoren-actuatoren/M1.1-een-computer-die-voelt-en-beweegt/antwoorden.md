@@ -98,7 +98,7 @@ Nagelopen in de simulatie met alleen `button_a.script([(500, 900)])`: bij `is_pr
 ## Exit-ticket
 
 1. (T1, doel 1) Sensor: een lichtsensor. Actuator: de lamp. Veelgemaakte fouten: "het donker" als sensor (dat is wat de sensor merkt), "de computer" voor alles, of sensor en actuator omgedraaid.
-2. (R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. Veelgemaakte fouten: twee sensoren noemen, de pinnen of "de micro:bit zelf" noemen, of de luidspreker op een v1.
+2. (R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. De lampjes van het display zijn als sensor ook goed: die meten het licht. Veelgemaakte fouten: twee sensoren noemen, de pinnen of "de micro:bit zelf" noemen, of de luidspreker op een v1.
 3. (T1, doel 3) `if button_b.is_pressed():`. Veelgemaakte fouten: de haakjes of de dubbele punt vergeten, of `if button_b:` zonder `is_pressed()`.
 
 ## Opdracht 7 (extra)

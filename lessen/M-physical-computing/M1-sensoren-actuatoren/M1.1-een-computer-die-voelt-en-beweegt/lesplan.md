@@ -118,12 +118,12 @@ Wat een fout antwoord betekent:
 
 1. Jij doet het voor: open de editor. Op de micro:bit: ga naar python.microbit.org, klik op "Send to micro:bit" en volg de stappen op het scherm (bron hieronder bij de opstelling). In de simulatie: Thonny met `start.py` en `sim_microbit.py` in dezelfde map.
 2. Samen met de klas vul je de eerste twee rijen van de tabel in (1a). Vraag bij aarzeling: "Welke voorwaarde bekijkt de computer als eerste?" Eén tweetal doet stap 3 en 4 van de editor hardop voor; de klas leest mee.
-3. Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na vijf minuten wisselen ze.
+3. Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na twee minuten wisselen ze.
 4. Moment 6: loop langs en tel hoeveel tweetallen een werkend programma hebben.
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten.
+**Slide 17, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten. Opdracht 4 (havo) en 5 (vwo) worden dan huiswerk.
 
 Iedereen maakt opdracht 2 en 3a; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, maakt 3b en daarna opdracht 7.
 

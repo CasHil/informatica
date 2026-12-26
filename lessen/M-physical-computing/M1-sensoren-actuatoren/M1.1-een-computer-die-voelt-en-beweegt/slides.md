@@ -188,7 +188,7 @@ clicks: 1
 
 # Je wilt een ventilator laten draaien. Wat heb je nodig?
 
-<Keuze :opties="['Alleen de micro:bit', 'Ventilator op de pinnen, via een driverbordje', 'Een knop erbij', 'Niets, hij draait vanzelf']" :goed="1" />
+<Keuze :opties="['Alleen de micro:bit', 'Ventilator op de pinnen, via een driverbordje (een tussenbordje dat de motor stroom geeft)', 'Een knop erbij', 'Niets, hij draait vanzelf']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:20 tot 0:22). Doel 2.
@@ -322,7 +322,7 @@ Klaar? Maak 3b en 7. Thuis havo: 6. Thuis vwo: 4 en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 6 goed ging.
-Tijdsindeling: opdracht 2 (onderzoeken en herstellen zonder else) 3 minuten; opdracht 3 (programma aanpassen, hardware of simulatie) 5 minuten; opdracht 4 (havo, keten tekenen) 3 minuten of opdracht 5 (vwo) 3 minuten. Opdracht 6 is huiswerk.
+Tijdsindeling: opdracht 2 (onderzoeken en herstellen zonder else) 3 minuten; opdracht 3 (programma aanpassen, hardware of simulatie) 5 minuten; opdracht 4 (havo, tabel invullen) 3 minuten of opdracht 5 (vwo) 3 minuten. Opdracht 6 is huiswerk.
 Ik zeg de zes punten: wat (opdracht 2 en 3a, daarna havo 4 of vwo 5), hoe (opdracht 2a alleen op papier, opdracht 2b en 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; thuis havo opdracht 6, vwo 4 en 6, en wat niet af is) en klaar (opdracht 3b, een eigen gezicht, daarna opdracht 7).
 Wie bij controle 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de tweetallen die bij controle 6 aarzelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
