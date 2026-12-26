@@ -320,7 +320,7 @@ layout: end
 
 # Regels of leren?
 
-Volgende les: regels schrijven of laten leren
+Volgende les: zelf regels schrijven of een computer laten leren
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op I2.1: leren was een van de vier. Hoe laat je een systeem iets leren, en waarom schrijf je dat niet gewoon als regels?
