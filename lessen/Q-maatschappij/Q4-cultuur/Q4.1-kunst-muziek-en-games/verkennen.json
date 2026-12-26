@@ -13,7 +13,7 @@
         "uitleg": "Wat zomaar gebeurt, zonder reden. Hier: welk nummer in het begin toevallig een paar luisteraars meer heeft."
       }
     ],
-    "intro": "Acht nummers zijn even goed, en veertig luisteraars kiezen na elkaar één nummer. Kies **Zonder te zien wat anderen kiezen** of **Met zicht op de tellers**, en kijk welk nummer wint. Met **Nog een wereld** begin je opnieuw.",
+    "intro": "Wint bij even goede nummers steeds hetzelfde nummer? Veertig luisteraars kiezen uit acht nummers. Kies met of zonder zicht en klik op **Nog een wereld**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel van de 40 luisteraars kiest het populairste nummer als niemand ziet wat anderen kiezen? Kijk daarna.",
@@ -44,7 +44,7 @@
         "uitleg": "Een reeks stappen die terugkeert naar het begin, zodat het effect zichzelf versterkt."
       }
     ],
-    "intro": "Een hitlijst zet de nummers met de meeste luisteraars bovenaan. Boven zie je wat er gebeurt met een nummer dat gezien wordt, onder met een nummer dat niet gezien wordt. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Waarom blijft een populair nummer zo vaak bovenaan? Je ziet in stappen wat er met een nummer gebeurt. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 4,
     "onderschriften": [
       "Het begin van de bovenste lus: een nummer krijgt luisteraars.",
