@@ -4,7 +4,7 @@
     "dia": 8,
     "slug": "sensor-microcontroller-actuator",
     "titel": "Sensor, microcontroller, actuator",
-    "intro": "Een thermostaat in vier blokken: de wereld, wat hij merkt, wat hij beslist en wat hij doet. Klik op **Volgende** en voorspel eerst wat er in het volgende blok komt. Aan het eind staan de namen onder de blokken.",
+    "intro": "Wat moet een thermostaat allemaal kunnen? Je ziet hem in vier blokken. Klik op **Start** en voorspel eerst wat er in het volgende blok komt. Aan het eind staan de namen onder de blokken.",
     "begrippen": [
       {
         "term": "Sensor en actuator",
@@ -47,7 +47,7 @@
     "component": "Microbit3D",
     "slug": "de-microbit",
     "titel": "De microbit",
-    "intro": "De micro:bit is een kleine computer met sensoren en actuatoren aan twee kanten. Ga met **Volgende** langs de sensoren, de actuatoren en de pinnen; het bordje draait af en toe om. Klik daarna op **Kantel zelf** en sleep om het bordje te kantelen.",
+    "intro": "Wat kan een micro:bit allemaal merken en doen? Je ziet het bordje van voor en achter. Klik op **Start** en daarna op **Kantel zelf**.",
     "begrippen": [
       {
         "term": "Sensor en actuator",
@@ -74,7 +74,7 @@
       },
       {
         "vraag": "Klik op **Kantel zelf**. Wat meet `get_z()` als de micro:bit plat op tafel ligt, met de lampjes naar boven?",
-        "antwoord": "Ongeveer −1024: de zwaartekracht trekt de hele zwaartekracht langs de z-as. `get_x()` en `get_y()` zijn dan ongeveer 0."
+        "antwoord": "Ongeveer −1024: de zwaartekracht werkt dan helemaal langs de z-as. `get_x()` en `get_y()` zijn dan ongeveer 0."
       },
       {
         "vraag": "Kantel de micro:bit tot hij rechtop staat. Wat gebeurt er met z, en met y?",
@@ -91,7 +91,7 @@
     "component": "MicrobitSim",
     "slug": "een-knop-en-een-display",
     "titel": "Een knop en een display",
-    "intro": "Een micro:bit met dit programma: is knop A ingedrukt, dan een blij gezicht, anders een leeg display. Links staat knop **A**, in het midden het display, rechts wat het programma doet. Klik op **A** en kijk naar de lampjes.",
+    "intro": "Wat gebeurt er als je knop A weer loslaat? Links staat knop **A**, in het midden het display. Klik op **A** en kijk naar de lampjes.",
     "begrippen": [
       {
         "term": "Invoer en uitvoer",
