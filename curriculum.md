@@ -138,7 +138,7 @@ Taal: Python.
 | C3.2 | [Representaties vergelijken](lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken/lesplan.md) | C3, B2 | hv |
 | C4.1 | [Tellen met twee cijfers](lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md) | C4 | hv |
 | C4.2 | [Hexadecimaal en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
-| C4.3 | [Negatieve getallen en kommagetallen](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
+| C4.3 | [Negatieve getallen en kommagetallen in de computer](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
 | C4.4 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
 | C4.5 | [Hoe een computer geluid opslaat](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
 | C4.6 | [Compressie: bestanden kleiner maken](lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie/lesplan.md) | C4 | hv |
