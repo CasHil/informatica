@@ -12,7 +12,7 @@ layout: cover
 Wat is er sinds de brief echt anders?
 
 <!--
-Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (aandacht, algoritmen en sociale media).
+Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (hoe sociale media je aandacht vasthouden).
 Klaarleggen: per tweetal één kaartenset (de kaarten van het werkblad, geknipt), wisbordjes en stiften, werkblad F2.1 (één per leerling), exit-tickets.
 -->
 
