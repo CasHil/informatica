@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q4 Cultuur.
 layout: cover
 ---
 
-# Zeg wat je vindt, en laat zien waarom
+# Eindopdracht: een standpunt onderbouwen
 
-Eindopdracht: een onderbouwd standpunt
+Zeg wat je vindt, en laat zien waarom
 
 <!--
 Les Q4.2, de laatste van thema Q. Vorige les: Q4.1 (kunst, muziek en games; stelling kiezen, mijlpaal 1). Hierna: geen vaste volgende les in het thema.
@@ -42,7 +42,7 @@ layout: statement
 
 # Welk standpunt overtuigt jou meer?
 
-De stelling: "In de pauze mag je op school niet gamen." Op de volgende slide staan twee standpunten, A en B.
+De stelling: "In de pauze mag je op school niet gamen." Straks zie je twee standpunten. Kies er één.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg alleen: "Dit is de stelling: in de pauze mag je op school niet gamen. Twee standpunten, A en B. Welke overtuigt jou meer, en waarom?" Op de volgende slide staan ze. Ik zeg nog niets over onderdelen.
@@ -212,17 +212,17 @@ Klik 1: eigen werk. Klik 2: logboek. Klik 3: gesprek. Daarna vraag ik: "Wat note
 
 # Schrijf deel 1 tot en met 3
 
-- Opdracht 1a tot en met c
-- Havo: drie argumenten, vwo: vier
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Maak opdracht 1a tot en met c.
+- Havo schrijft drie argumenten, vwo vier.
+- Werk eerst twee minuten zonder hulp.
+- Vast? Lees een hint, vraag je buur.
 
 Klaar? Loop de rubric door.
 
 <Timer :minuten="11" />
 
 <!--
-SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1a tot en met c (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
+SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1a tot en met c (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst een hint onderaan het blad, dan je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
 De leerlingen werken alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4, en gebruikt dat feit later.
 Havo: standpunt, drie argumenten (elk bewering, reden, feit), tegenargument met weerwoord. Vwo: vier argumenten en een uitgewerkt tegenargument met weerwoord.
 Eerst twee minuten samen (wij doen): bij de stelling over gamen schrijft de klas op het wisbordje een tweede argument bij invalshoek recht: de bewering met een "want", dan een feit dat een ander kan nakijken. Wie twijfelt, krijgt een vraag: "Wat weet je nu al?" Daarna werkt iedereen alleen.
@@ -251,9 +251,9 @@ Daarna de collegiale check.
 
 # Lees een ander standpunt
 
-<Timer :minuten="4" />
-
 Opdracht 2. Zoek bij je buur een feit met bron, een tegenargument en een weerwoord. Schrijf dan twee tips: wat is sterk, wat mist nog?
+
+<Timer :minuten="4" />
 
 <!--
 COLLEGIALE CHECK (0:32 tot 0:36). Werkblad opdracht 2. Tweetallen wisselen de werkbladen. Elke lezer zoekt: een feit met bron en jaar, een tegenargument, een weerwoord. Dan geeft hij twee tips: één wat al sterk is, één wat nog mist (geen bron, geen jaar, een tegenargument zonder weerwoord). Dit geeft geen punten; de lezer tekent niets af.
@@ -264,7 +264,7 @@ Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 
 # Schrijf deel 4 en 5, en het logboek
 
-Opdracht 3: voorwaarde en conclusie. Opdracht 4: je logboek.
+Maak opdracht 3 en 4. Klaar? Maak opdracht 5. Wat niet af is, maak je thuis af.
 
 <Timer :minuten="9" />
 
@@ -275,12 +275,12 @@ Ik tel af: bij 0:42 zeg ik dat de laatste twee minuten voor het logboek zijn. Wa
 
 ---
 
-# Lever je werk in
+# Laat zien hoever je bent
 
 <PlanningQ4 :nu="3" />
 
 <!--
-INLEVEREN (0:45 tot 0:47). De leerlingen laten werkblad, logboek en eventuele extra bladen zien en nemen ze weer mee: ze maken het thuis af. Mijlpaal 3: eerste versie klaar, ik teken af als elk van de vijf delen er in ieder geval met een zin staat. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ik controleer in de rij of mijlpaal 1 en 2 getekend zijn; wat niet getekend is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.
+INLEVEREN (0:45 tot 0:47). De leerlingen nemen werkblad, logboek en extra bladen weer mee: ze maken het thuis af. Mijlpaal 3: eerste versie klaar. Ieder wijst bij zijn buur de vijf delen aan. Ik teken af waar ik bij kom; de rest teken ik af bij de definitieve versie. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ik controleer in de rij of mijlpaal 1 en 2 getekend zijn; wat niet getekend is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.
 Wie wil, kan thuis de rubric nogmaals doorlopen.
 -->
 
@@ -289,7 +289,7 @@ Wie wil, kan thuis de rubric nogmaals doorlopen.
 # Exit-ticket
 
 1. Noem de vijf delen van een standpunt
-2. Maak een feit van: "Veel jongeren gamen te veel"
+2. Herschrijf zo dat je het kunt nakijken: "Veel jongeren gamen te veel"
 3. Wat doe je met een tegenargument?
 4. Wat neem je mee uit thema Q?
 

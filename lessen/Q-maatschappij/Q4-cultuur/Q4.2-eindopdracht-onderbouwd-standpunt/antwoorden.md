@@ -13,9 +13,11 @@ Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (
 
 ## Niveau per opdracht
 
-Opdracht 1a (standpunt en kernvraag): T1. 1b (argumenten): T2. 1c (tegenargument en weerwoord): T2. Opdracht 2 (het standpunt van je buur lezen): T1. Opdracht 3a en 3b (voorwaarde of maatregel): T2. 3c (conclusie met zekerheid): I. Opdracht 4 (logboek): geen niveau.
+Opdracht 1a (standpunt en kernvraag): T1. 1b (argumenten): T2. 1c (tegenargument en weerwoord): T2. Opdracht 2 (het standpunt van je buur lezen): T1. Opdracht 3a en 3b (voorwaarde of maatregel): T2. 3c (conclusie met zekerheid): I. Opdracht 4 (logboek): geen niveau. Opdracht 5: I.
 
 Opdracht 1 tot en met 3 hebben geen vast antwoord: het uitgewerkte standpunt hieronder laat zien hoe een sterk antwoord eruitziet. Bij opdracht 2 is een goede tip concreet ("bij argument 2 staat geen jaar"), niet "mooi".
+
+Opdracht 5: ja. Een goed antwoord noemt een feit dat klopt en zegt wat het niet laat zien. Voorbeeld: bij "apps verzamelen te veel" is "de AVG geldt sinds 25 mei 2018" waar en na te kijken. Het zegt alleen dat er een regel is, niet of apps zich eraan houden.
 
 ## Bij de slide met A en B (slide 4)
 
@@ -83,7 +85,7 @@ Wat een vwo-versie meer heeft: een vierde argument (privacy: welk gegeven de sch
 
 **Mijlpaal 2** (ongeveer 30 seconden per leerling, tijdens schrijven 1): staat er per invalshoek een feit met een bron (wat, waar) en een jaar? Is wat onzeker is gemarkeerd als "nakijken:"? Bestaat elke bron echt? Een vraag: "Waar vond je dit en kan een ander het ook vinden?"
 
-**Mijlpaal 3** (bij het inleveren): staan alle vijf delen erin met minstens één zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Een leerling die niet af is, schrijft thuis door; zijn mijlpaal 3 wordt dan bij het inleveren aangevuld.
+**Mijlpaal 3** (aan het eind van de les, door de buur of door jou): staan alle vijf delen erin met minstens één zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Een leerling die niet af is, schrijft thuis door; zijn mijlpaal 3 teken je dan bij de definitieve versie af.
 
 ## Eigen werk en AI-hulp
 
@@ -112,7 +114,7 @@ Beslissing: kan de leerling 1 en 2 goed uitleggen, dan is het zijn werk. Lukt da
 ## Antwoorden bij het exit-ticket
 
 1. (R) Doel 1. De vijf delen: standpunt (met kernvraag), argumenten (per invalshoek), tegenargument met weerwoord, voorwaarde of maatregel, conclusie met zekerheid. Veelgemaakte fouten: vorm in plaats van delen ("inleiding, kern, slot"), of een deel vergeten, meestal het tegenargument.
-2. (T2) Doel 2. Een feit kan een lezer nakijken: wat, met een bron en een jaar (vaak met een getal, maar dat hoeft niet), bijvoorbeeld: "In 2023 gamede 80 procent van de jongeren wekelijks (bron: nakijken: een onderzoek uit 2023)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het gaat om de vorm, niet om het getal. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
+2. (T2) Doel 2. Een feit kan een lezer nakijken: wat, met een bron en een jaar (vaak met een getal, maar dat hoeft niet), bijvoorbeeld: "In 2024 speelde … procent van de jongeren elke week een game (bron: nakijken: een onderzoek uit 2024)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het gaat om de vorm, niet om het getal. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
 3. (T1) Doel 3. Een tegenargument noem je eerlijk, je antwoordt met een reden of een feit, of je geeft toe wat klopt en zegt wat je daarom aanpast. Veelgemaakte fout: het tegenargument weglaten of niet beantwoorden.
 4. Open: geen goed of fout. Noteer voor je eigen lesplan wat vaak terugkomt.
 

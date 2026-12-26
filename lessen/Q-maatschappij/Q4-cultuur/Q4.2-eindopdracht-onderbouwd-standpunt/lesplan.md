@@ -49,10 +49,10 @@ De niveaus per onderdeel staan achterop het werkblad; niveau 0 betekent dat het 
 | --- | --- | --- |
 | Q4.1, laatste 10 minuten | Stelling, voor of tegen, invalshoeken, kernvraag, één bewering | 1 |
 | Thuis na Q4.1 (havo 20, vwo 25 minuten) | Per invalshoek een feit met bron en jaar | 2, afgetekend tijdens schrijven 1 |
-| Q4.2, 0:20 tot 0:45 | Alle vijf de delen met minstens een zin, en het logboek | 3, afgetekend bij het inleveren |
+| Q4.2, 0:20 tot 0:45 | Alle vijf de delen met minstens een zin, en het logboek | 3, buur controleert op slide 16 |
 | Thuis na Q4.2 (havo 20, vwo 30 minuten) | Afmaken, nakijken met de rubric, inleveren | 4, het cijfer |
 
-In 11 minuten schrijftijd haal je ongeveer twaalf leerlingen. Teken de rest af in de pauze of de volgende les, vóór het cijfer.
+Met dertig leerlingen haal je in 11 minuten niet iedereen. Teken af wat lukt, de rest bij de definitieve versie, vóór het cijfer.
 
 ## Leerdoelen
 
@@ -78,7 +78,7 @@ De doelen komen op slide 5, nadat de klas zelf heeft gevonden waarom standpunt B
 | 0:31 | Controle 3 | 13 | Welk niveau? | Schrijft een letter op |
 | 0:32 | Collegiale check | 14 | Loopt rond | Opdracht 2 |
 | 0:36 | Zelfstandig werken 2 | 15 | Tekent af, stelt vragen | Opdracht 3 en 4 |
-| 0:45 | Inleveren | 16 | Tekent mijlpaal 3 af | Levert het werkblad in |
+| 0:45 | Stand van zaken | 16 | Kijkt steekproefsgewijs mee voor mijlpaal 3 | Wijst bij zijn buur de vijf delen aan |
 | 0:47 | Afsluiting | 17 en 18 | Exit-ticket | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is slide 6 en 7: 6 minuten, en vanaf klik 2 op slide 7 zegt de klas mee.
@@ -116,13 +116,9 @@ Vraag daarna, met een naamstokje: "Wat is het verschil tussen een bedoeld effect
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 3 minuten.** Eén argument uit B. Vanaf klik 2 zegt de klas de volgende zin.
+**Slide 7, 3 minuten.** Eén argument uit B, één klik per stap. Vanaf klik 2 zegt de klas de volgende zin.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat beweer ik? Een verbod treft leerlingen die thuis geen computer hebben. Dat gaat over wie verliest: invalshoek maatschappij." |
-| 2 | "Waarom? Zij spelen alleen in de pauze met vrienden. Dus een verbod haalt hun enige speeltijd weg. Zonder 'want' is het een mening." |
-| 3 | "Welk feit kan een ander nakijken? Op het Berkenlaan College is dat 1 op 5 spelers, volgens een enquête uit 2025. Zo schrijf jij het op, met je eigen bron: wat, waar, welk jaar. Weet je het niet zeker, zet dan 'nakijken:' erachter." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -147,13 +143,13 @@ Wat een fout antwoord betekent:
 **Slide 12, 11 minuten: opdracht 1.** Begin pas als controle 1 en 2 goed gingen; laat anders eerst de vijf delen zien met een eigen voorbeeld op het bord.
 
 1. Doe twee minuten samen, bij de stelling over gamen in de pauze (slide 3): de klas schrijft op een wisbordje een tweede argument bij invalshoek recht, eerst de bewering met een reden ("…, want …"), dan een feit dat een ander kan nakijken. Help met een vraag: "Wat weet je nu al?"
-2. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik." Loop intussen rond, teken mijlpaal 2 af en stel één vraag per leerling: "Welk feit hoort bij dit argument, en uit welk jaar is het?" Begin bij wie mijlpaal 1 laat had. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4.
+2. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint, vraag je buur, dan mij." Loop intussen rond, teken mijlpaal 2 af en stel één vraag per leerling: "Welk feit hoort bij dit argument, en uit welk jaar is het?" Begin bij wie mijlpaal 1 laat had. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4.
 
 **Slide 14, 4 minuten: opdracht 2.** Tweetallen wisselen hun werkblad. Een tip als "mooi" is geen tip: vraag "Wat mist er precies?"
 
 **Slide 15, 9 minuten: opdracht 3 en 4.** Zeg bij 0:42: "De laatste twee minuten zijn voor het logboek."
 
-**Slide 16, 2 minuten.** Leerlingen laten hun werkblad zien. Teken mijlpaal 3 af als alle vijf de delen er met minstens een zin staan en geef het werkblad meteen terug: ze maken het thuis af en leveren het op de inleverdag in. Noem die dag.
+**Slide 16, 2 minuten.** Ieder wijst bij zijn buur de vijf delen aan. Kijk zelf bij wie twijfelt. De leerlingen nemen het werkblad mee en leveren het op de inleverdag in. Noem die dag.
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -161,13 +157,14 @@ Wat een fout antwoord betekent:
 | 2 | Het standpunt van je buur lezen | ja | ja | 4 minuten |
 | 3 | Voorwaarde en conclusie | 3a en 3c | ook 3b en "wat wil ik nog weten" | 7 minuten |
 | 4 | Logboek | ja | ja | 2 minuten |
+| 5 | Waar, en toch geen bewijs (synthese) | extra | extra | wie tijd over heeft |
 
 Wat niet af is, maakt de leerling thuis af: ongeveer 20 minuten (havo) of 30 minuten (vwo).
 
 ### Mijlpalen aftekenen
 
 - **Mijlpaal 2** (ongeveer 30 seconden per leerling, tijdens het schrijven): staat er per invalshoek een feit met bron en jaar? Staat wat onzeker is als "nakijken:" erbij? Bestaat elke bron echt? Vraag: "Waar vond je dit, en kan een ander het ook vinden?"
-- **Mijlpaal 3** (bij het inleveren): staan alle vijf de delen erin met minstens een zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Wie niet af is, schrijft thuis door en vult mijlpaal 3 bij het inleveren aan.
+- **Mijlpaal 3** (buur op slide 16, jij later): staan alle vijf de delen erin met minstens een zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Wie niet af is, schrijft thuis door. Teken mijlpaal 3 bij de definitieve versie af.
 
 ### Eigen werk en AI-hulp
 
@@ -192,7 +189,7 @@ Kan de leerling vraag 1 en 2 goed uitleggen, dan is het eigen werk. Lukt dat nie
 **Slide 17, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Noem de vijf delen van een standpunt. (doel 1; fout: "inleiding, kern, slot", of het tegenargument vergeten)
-2. Maak een feit van: "Veel jongeren gamen te veel." (doel 2; een zin die een lezer kan nakijken, met een bron en een jaar; "nakijken:" mag)
+2. Herschrijf zo dat je het kunt nakijken: "Veel jongeren gamen te veel." (doel 2; een zin die een lezer kan nakijken, met een bron en een jaar; "nakijken:" mag)
 3. Wat doe je met een tegenargument? (doel 3; noemen en erop antwoorden met een reden, of toegeven wat klopt)
 4. Wat neem je mee uit thema Q?
 
@@ -204,7 +201,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 - **Havo:** drie argumenten uit drie invalshoeken, een tegenargument met weerwoord, een maatregel met soort en gat, en een conclusie met zekerheid. Ongeveer 300 tot 400 woorden.
 - **Vwo:** vier argumenten uit vier invalshoeken, een feit bij het weerwoord, een onderzoeksplan bij de maatregel (opdracht 3b) en in de conclusie wat hij nog wil weten. Ongeveer 450 tot 550 woorden.
-- **Sneller klaar:** loop de rubric door en stuur één onderdeel een niveau omhoog. Havo: schrijf een tweede tegenargument.
+- **Sneller klaar:** opdracht 5. Daarna de rubric: stuur één onderdeel een niveau omhoog. Havo: schrijf een tweede tegenargument.
 - **Meer steun nodig:** laat standpunt B (slide 4) en het argument van slide 7 nog eens zien, en wijs de zinsbeginnen op het werkblad aan.
 
 ## Misconcepties
@@ -221,7 +218,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de rubric achterop.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de rubric achterop. Deel het werkblad pas uit bij slide 10: het kader bovenaan verklapt de vijf delen.
 - Het werkblad van Q4.1 van elke leerling (mijlpaal 1 en 2).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst om af te tekenen. Geen computers.
 - Slide 4 (twee standpunten naast elkaar, dient doel 2), slide 10 (de rubric) en slide 16 (de planning van de eindopdracht) bedien je met klikken. Slide 4 bedien je in het venster dat de klas ziet.

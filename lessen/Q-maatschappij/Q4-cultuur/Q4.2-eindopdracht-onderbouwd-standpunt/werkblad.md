@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je schrijft wat je van een stelling vindt, met redenen en feiten die kloppen.
+
 > **Een standpunt heeft vijf delen.** Elk deel beantwoordt één vraag. 1 **Standpunt:** wat vind je, en welke vraag beantwoord je? 2 **Argumenten:** wat is je bewering, je reden en je feit? 3 **Tegenargument:** wat zegt de ander, en wat antwoord je? 4 **Voorwaarde:** wat maakt het probleem kleiner, en wat is het gat? 5 **Conclusie:** hoe zeker ben je, en wat weet je niet? Een feit kan een ander nakijken: wat, waar, welk jaar. Weet je het niet zeker, schrijf dan "nakijken:" erachter en zoek het op.
 
 ## Opdracht 1: schrijf je standpunt, argumenten en tegenargument
@@ -104,6 +106,14 @@ Vwo: dit zou ik nog willen weten: ..............................................
 
 Het standpunt en de zinnen zijn van jou. Hulp zet je in het logboek. Kun je een zin niet uitleggen, dan volgt eerst een gesprek en krijg je voor dat onderdeel nog geen cijfer.
 
+## Opdracht 5: waar, en toch geen bewijs (extra)
+
+Bestaat er een feit dat klopt, met bron en jaar, en je bewering toch niet steunt? Bedenk een voorbeeld bij jouw stelling. Leg uit waarom het feit je niet helpt.
+
+..........................................................................................
+
+..........................................................................................
+
 ## Mijlpalen
 
 | Mijlpaal | Wat | Af (handtekening docent) |
@@ -132,3 +142,16 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 0 betekent dat het on
 Lengte: havo ongeveer 300 tot 400 woorden, vwo ongeveer 450 tot 550.
 
 Mijn eigen schatting vóór het inleveren (niveau per onderdeel): ......  ......  ......  ......  ......  ......  ......
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij a: zeg eerst alleen of je voor of tegen bent.
+- **Opdracht 1, hint 2.** Bij b: schrijf eerst de bewering. Vraag je dan af: waarom denk ik dat?
+- **Opdracht 1, hint 3.** Bij c: wat zegt iemand die het niet met je eens is?
+- **Opdracht 2, hint 1.** Leg je vinger bij elk feit. Staan er een bron en een jaar?
+- **Opdracht 3, hint 1.** Bij a: denk aan iets wat de school, de wet of de leerlingen kunnen doen.
+- **Opdracht 3, hint 2.** Bij c: welk feit van jezelf weet je het minst zeker?
+- **Opdracht 4, hint 1.** Loop je antwoorden langs. Bij welke zin had je hulp?
+- **Opdracht 5, hint 1.** Zoek een feit over hetzelfde onderwerp. Zegt het ook iets over je "want"?
