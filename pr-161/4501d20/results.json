@@ -1,0 +1,1373 @@
+{
+  "version": 3,
+  "sha": "4501d20194b4685c533e51bb4d6498930dc67dec",
+  "baseSha": "f86437311ce2e0ae34ecef32e975efb916b7437a",
+  "preview": "https://pr-161.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of B1.8 opens with what the student learns",
+      "path": "/les/B1.8/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt fouten in programma's en legt uit wanneer je zeker weet dat ze kloppen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt fouten in programma's en legt uit wanneer je zeker weet dat ze kloppen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Klopt het altijd?"
+        },
+        {
+          "kind": "removed",
+          "text": "Correctheid"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Correctheid: zeker weten dat het goed gaat"
+        }
+      ],
+      "path": "/dia/B1.8/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Klopt het altijd?"
+        },
+        {
+          "kind": "removed",
+          "text": "Correctheid"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Correctheid: zeker weten dat het goed gaat"
+        }
+      ],
+      "path": "/dia/B1.8/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Klopt het altijd?"
+        },
+        {
+          "kind": "removed",
+          "text": "Correctheid"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Correctheid: zeker weten dat het goed gaat"
+        }
+      ],
+      "path": "/dia/B1.8/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Klopt het altijd?"
+        },
+        {
+          "kind": "removed",
+          "text": "Correctheid"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Correctheid: zeker weten dat het goed gaat"
+        }
+      ],
+      "path": "/dia/B1.8/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "Tupels en records"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "Tupels en records"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        }
+      ],
+      "path": "/les/B1.7/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        }
+      ],
+      "path": "/les/B1.7/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        }
+      ],
+      "path": "/les/B1.7/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        }
+      ],
+      "path": "/les/B1.7/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        }
+      ],
+      "path": "/les/B1.7/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        }
+      ],
+      "path": "/les/B1.7/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.8: Correctheid, klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.8: Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0 5 3 4 1 2"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 3 4 5 2"
+        },
+        {
+          "kind": "removed",
+          "text": "2 3 1 4 5 2"
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 4 1 5 2"
+        },
+        {
+          "kind": "removed",
+          "text": "4 3 4 5 1 2"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindresultaat: 3 4 5 1 2, niet gesorteerd."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 3 1; het hadden 1 2 moeten zijn."
+        },
+        {
+          "kind": "added",
+          "text": "0 3 5 2 1 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 1 5 2 3 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 5 1 2 3 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 2 1 3 4"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 2 3 1 4"
+        },
+        {
+          "kind": "added",
+          "text": "Eindresultaat: 5 2 3 1 4, niet gesorteerd."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 5 1; het hadden 1 2 moeten zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Ja, altijd in ronde 2. Na ronde 1 staat de kleinste vooraan. Ronde 2 vindt in de hele lijst weer die kleinste, op index 0, en wisselt hem met index 1. De kleinste schuift een plek naar rechts, dus vooraan staat niet meer het kleinste getal."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "j. (I) Ja, met dubbele getallen: [1, 2, 1] is niet gesorteerd, maar 1 en 2 worden allebei gevonden. Met allemaal verschillende getallen kan het niet: elk getal vinden lukt dan alleen als de lijst gesorteerd is."
+        }
+      ],
+      "path": "/les/B1.8/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.8: Correctheid, klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.8: Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0 5 3 4 1 2"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 3 4 5 2"
+        },
+        {
+          "kind": "removed",
+          "text": "2 3 1 4 5 2"
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 4 1 5 2"
+        },
+        {
+          "kind": "removed",
+          "text": "4 3 4 5 1 2"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindresultaat: 3 4 5 1 2, niet gesorteerd."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 3 1; het hadden 1 2 moeten zijn."
+        },
+        {
+          "kind": "added",
+          "text": "0 3 5 2 1 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 1 5 2 3 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 5 1 2 3 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 2 1 3 4"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 2 3 1 4"
+        },
+        {
+          "kind": "added",
+          "text": "Eindresultaat: 5 2 3 1 4, niet gesorteerd."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 5 1; het hadden 1 2 moeten zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Ja, altijd in ronde 2. Na ronde 1 staat de kleinste vooraan. Ronde 2 vindt in de hele lijst weer die kleinste, op index 0, en wisselt hem met index 1. De kleinste schuift een plek naar rechts, dus vooraan staat niet meer het kleinste getal."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "j. (I) Ja, met dubbele getallen: [1, 2, 1] is niet gesorteerd, maar 1 en 2 worden allebei gevonden. Met allemaal verschillende getallen kan het niet: elk getal vinden lukt dan alleen als de lijst gesorteerd is."
+        }
+      ],
+      "path": "/les/B1.8/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.9 De kortste route: een algoritme op een graaf"
+        },
+        {
+          "kind": "added",
+          "text": "B1.9 De kortste route vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.1 beloofde een bewijs voor het wisselgeld-algoritme met euromunten. Dat is te zwaar: vwo test in opdracht 5f alle bedragen tot 1000 cent. Zeg erbij dat dat nog geen bewijs is."
+        },
+        {
+          "kind": "added",
+          "text": "De eerste les over algoritmen (B1.1) beloofde een bewijs voor het wisselgeld-algoritme met euromunten. Dat is te zwaar: vwo test in opdracht 5f alle bedragen tot 1000 cent. Zeg erbij dat dat nog geen bewijs is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Welke lijst ontmaskert grootste_getal?"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Bij welke lijst gaat grootste_getal fout?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het tegenvoorbeeld heeft twee keer de 3. Dat hadden we niet geprobeerd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eerst drie nullen: [0] * 3 geeft [0, 0, 0].\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 5 \"Eerste getal: 3. Alleen de 1 is kleiner, dus de 3 gaat naar plek 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 en 7 \"Tweede getal: 1. Niemand is kleiner, dus plek 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 en 9 \"Derde getal: weer 3. Weer is alleen de 1 kleiner. Weer plek 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Maar plek 1 is al bezet. De tweede 3 gaat eroverheen, en plek 2 blijft leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"Een 3 is weg en er staat een 0 bij.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 12, steeds met de vraag \"Klopt de zin nog?\":"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vóór ronde 1 staat er niets vooraan. Nul kleinste vooraan: dat klopt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Stel dat de zin klopt na ronde k. Ik zoek de kleinste van de rest. Alles vooraan is kleiner of gelijk, dus hij hoort er direct achter.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Na de laatste ronde staan er n − 1 kleinste vooraan. Het laatste getal is het grootste. En het stopt na n − 1 rondes.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 12: stel steeds de vraag \"Klopt de zin nog?\". De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Slaagt voor 1000 lijsten. Wat weet je? C (het klopt voor deze 1000) 2 Slide 5: een druppel in de zee"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Slaagt voor 1000 lijsten. Wat weet je? C (het klopt voor deze 1000) 2 Slide 5: je test maar een heel klein deel"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 10 Welke lijst ontmaskert grootste_getal (start op 0)? B ([-4, -2, -9]) 1 Speel [-4, -2, -9] samen na"
+        },
+        {
+          "kind": "added",
+          "text": "2 10 Bij welke lijst gaat grootste_getal fout (start op 0)? B ([-4, -2, -9]) 1 Speel [-4, -2, -9] samen na"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier. Wie klaar is, maakt opdracht 6a tot en met 6c."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier; je kijkt mee. Wie klaar is, maakt opdracht 6a tot en met 6c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 De zin bij selection sort a in de les, b thuis a thuis, b in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4 De foute versie: in welke ronde gaat het mis? a en b in de les, c en d thuis thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3 De zin bij selection sort a in de les, b thuis b in de les, a overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "4 De foute versie: in welke ronde gaat het mis? a en b in de les, c en d thuis thuis, met e"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 Preconditie en postconditie; klopt het en stopt het? a tot en met d thuis thuis"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 50 minuten (opdracht 6 met de computer). Stel de vraag van 2d in de laatste halve minuut klassikaal."
+        },
+        {
+          "kind": "added",
+          "text": "7 Preconditie en postconditie; klopt het en stopt het? a tot en met d thuis thuis, j extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 45 minuten (opdracht 6 met de computer; zonder computer thuis 6a tot en met 6c op papier, 6d op school). Stel de vraag van 2d in de laatste halve minuut klassikaal."
+        }
+      ],
+      "path": "/les/B1.8/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.9 De kortste route: een algoritme op een graaf"
+        },
+        {
+          "kind": "added",
+          "text": "B1.9 De kortste route vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.1 beloofde een bewijs voor het wisselgeld-algoritme met euromunten. Dat is te zwaar: vwo test in opdracht 5f alle bedragen tot 1000 cent. Zeg erbij dat dat nog geen bewijs is."
+        },
+        {
+          "kind": "added",
+          "text": "De eerste les over algoritmen (B1.1) beloofde een bewijs voor het wisselgeld-algoritme met euromunten. Dat is te zwaar: vwo test in opdracht 5f alle bedragen tot 1000 cent. Zeg erbij dat dat nog geen bewijs is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Welke lijst ontmaskert grootste_getal?"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Bij welke lijst gaat grootste_getal fout?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het tegenvoorbeeld heeft twee keer de 3. Dat hadden we niet geprobeerd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eerst drie nullen: [0] * 3 geeft [0, 0, 0].\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 5 \"Eerste getal: 3. Alleen de 1 is kleiner, dus de 3 gaat naar plek 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 en 7 \"Tweede getal: 1. Niemand is kleiner, dus plek 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 en 9 \"Derde getal: weer 3. Weer is alleen de 1 kleiner. Weer plek 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Maar plek 1 is al bezet. De tweede 3 gaat eroverheen, en plek 2 blijft leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"Een 3 is weg en er staat een 0 bij.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 12, steeds met de vraag \"Klopt de zin nog?\":"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vóór ronde 1 staat er niets vooraan. Nul kleinste vooraan: dat klopt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Stel dat de zin klopt na ronde k. Ik zoek de kleinste van de rest. Alles vooraan is kleiner of gelijk, dus hij hoort er direct achter.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Na de laatste ronde staan er n − 1 kleinste vooraan. Het laatste getal is het grootste. En het stopt na n − 1 rondes.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 12: stel steeds de vraag \"Klopt de zin nog?\". De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Slaagt voor 1000 lijsten. Wat weet je? C (het klopt voor deze 1000) 2 Slide 5: een druppel in de zee"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Slaagt voor 1000 lijsten. Wat weet je? C (het klopt voor deze 1000) 2 Slide 5: je test maar een heel klein deel"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 10 Welke lijst ontmaskert grootste_getal (start op 0)? B ([-4, -2, -9]) 1 Speel [-4, -2, -9] samen na"
+        },
+        {
+          "kind": "added",
+          "text": "2 10 Bij welke lijst gaat grootste_getal fout (start op 0)? B ([-4, -2, -9]) 1 Speel [-4, -2, -9] samen na"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier. Wie klaar is, maakt opdracht 6a tot en met 6c."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier; je kijkt mee. Wie klaar is, maakt opdracht 6a tot en met 6c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 De zin bij selection sort a in de les, b thuis a thuis, b in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4 De foute versie: in welke ronde gaat het mis? a en b in de les, c en d thuis thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3 De zin bij selection sort a in de les, b thuis b in de les, a overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "4 De foute versie: in welke ronde gaat het mis? a en b in de les, c en d thuis thuis, met e"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 Preconditie en postconditie; klopt het en stopt het? a tot en met d thuis thuis"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 50 minuten (opdracht 6 met de computer). Stel de vraag van 2d in de laatste halve minuut klassikaal."
+        },
+        {
+          "kind": "added",
+          "text": "7 Preconditie en postconditie; klopt het en stopt het? a tot en met d thuis thuis, j extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 45 minuten (opdracht 6 met de computer; zonder computer thuis 6a tot en met 6c op papier, 6d op school). Stel de vraag van 2d in de laatste halve minuut klassikaal."
+        }
+      ],
+      "path": "/les/B1.8/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
