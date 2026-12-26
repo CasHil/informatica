@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je schrijft in Python regels waarmee een bericht heel aankomt, en je test ze.
+
 Je docent deelt `kanaal.py` en `protocol.py` uit; zet ze in dezelfde map. In `protocol.py` staan `test` en `test_alles` al klaar. Daarin schrijf je twee functies: `zender` en `ontvanger`. `staat` is een dictionary waarin de zender en de ontvanger bijhouden wat ze weten. Het kanaal raakt onderweg pakketjes en bevestigingen kwijt. Een test draait twintig keer met ander geluk en laat drie getallen zien:
 
 - **goed aangekomen**: in hoeveel van de twintig keer stond het hele bericht er aan het eind goed;
@@ -150,7 +152,7 @@ ValueError: list.remove(x): x not in list
 
 ## Opdracht 4: bouw een time-out in (verdieping)
 
-Op "ver weg" doet alles er een ronde langer over: een pakketje is een ronde onderweg, en de bevestiging daarna twee rondes. Jouw zender stuurt elke ronde opnieuw wat nog open staat, ook als de bevestiging al onderweg is.
+Op "ver weg" doet alles er een ronde langer over. Jouw zender stuurt elke ronde opnieuw wat nog open staat, ook als de bevestiging al onderweg is.
 
 **a.** Hoeveel berichten verstuurt jouw protocol gemiddeld op "ver weg"? ........
 
@@ -211,3 +213,19 @@ Draai `test(zender, ontvanger, "mijn")`. Kies de getallen zo dat je protocol zon
 ........................................................................................
 
 ........................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij a: kijk in de ontvanger waar het woord wordt bewaard.
+- **Opdracht 1, hint 2.** Bij c: kijk in de tabel met kanalen. Waar moet de zender vaker hetzelfde sturen?
+- **Opdracht 2, hint 1.** Zet de `if` met `break` binnen de `for`, met evenveel inspringen als `uit.append`.
+- **Opdracht 2, hint 2.** Bij d: kijk per venster naar twee dingen: hoe snel en hoe duur.
+- **Opdracht 3, hint 1.** Vergelijk "rustig" met de andere kanalen. Wat gebeurt daar niet?
+- **Opdracht 3, hint 2.** Bij c: bij een goed protocol verschillen de rondes per kanaal.
+- **Opdracht 3, hint 3.** Bij e: lees de foutmelding. Kan een nummer twee keer bevestigd worden?
+- **Opdracht 4, hint 1.** De regel met `continue` slaat een nummer over. Zet hem vóór `uit.append`.
+- **Opdracht 4, hint 2.** Bij d: volg één pakketje dat in ronde 1 vertrekt. In welke ronde hoort de zender iets?
+- **Opdracht 5, hint 1.** Vergelijk per kanaal met de tabel van opdracht 1d.
+- **Opdracht 5, hint 2.** Bij c: begin met veel verlies en kijk wat er bij verstuurd gebeurt.

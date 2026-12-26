@@ -81,17 +81,7 @@ Helpende vragen: "Wat doet de ontvanger als hij hetzelfde strookje twee keer kri
 
 **Slide 10, 4 minuten, 9 klikken.** Vraag vooraf: "Wat ziet de zender als er in ronde 2 niets terugkomt?" Laat de klas bij elke klik voorspellen wat open blijft.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ronde 1. Alles is open, dus de zender stuurt alle zes." |
-| 2 | "Binnen zijn 0, 2, 3 en 5. De ontvanger bevestigt ze alle vier. De bevestiging van 3 raakt kwijt." |
-| 3 | "Ronde 2. Open blijven 1, 3 en 4, en alleen die gaan opnieuw. Dat 3 al binnen was, weet de zender niet." |
-| 4 | "4 raakt kwijt. De ontvanger had 3 al, maar bevestigt toch. Nu komt die bevestiging aan." |
-| 5 | "Ronde 3. Alleen 4 staat open. De zender stuurt één pakketje." |
-| 6 | "4 is binnen en het bericht is compleet. Maar de bevestiging raakt kwijt, dus de zender weet het niet." |
-| 7 | "Ronde 4. Voor 4 kwam niets terug. De zender weet niet wat er kwijt is en stuurt 4 nog eens." |
-| 8 | "De ontvanger krijgt 4 voor de tweede keer en bevestigt gewoon opnieuw: zijn eerste bevestiging was misschien kwijt." |
-| 9 | "Ronde 5. Niets staat meer open, nu zegt de zender klaar. Negentien berichten voor zes woorden." |
+De zinnen per klik staan in de notities.
 
 Vat na klik 9 samen: de ontvanger bevestigt alles wat binnenkomt, de zender stuurt alleen wat nog niet bevestigd is.
 
@@ -105,7 +95,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Geen bevestiging voor pakketje 3: wat doet de zender? | C | voorkennis | L1.3 slide 8 herhalen |
 | 2 | 8 | Wat ontbreekt in het startprotocol? | B (bevestigen en opnieuw sturen) | 3 | Slide 7 klik 2: wat weet de zender? |
-| 3 | 11 | Pakketje 4 komt voor de tweede keer. Wat doet de ontvanger? | D (opnieuw bevestigen) | 1 | Slide 10, klik 6 tot 8 opnieuw |
+| 3 | 11 | Pakketje 4 komt dubbel. Wat doet de ontvanger? | D (opnieuw bevestigen) | 1 | Slide 10, klik 6 tot 8 opnieuw |
 | 4 | 14 | Hoeveel van de 20 komen goed aan op wisselvallig? | 20 van 20 | 1 | Kijk of de ontvanger een `return` heeft |
 | 5 | 15 | Twee protocollen op "druk": welke kies je? | A (Q: even snel, zuiniger) | 2 | Vergelijk eerst goed aangekomen, dan het aantal berichten |
 | 6a | 16 | Venster 3: mag de zender in één ronde vier pakketjes sturen? (ja of nee) | Nee | 1 | Zeg: venster is het grootste aantal pakketjes per ronde, hier drie |
@@ -129,7 +119,7 @@ Wat foute antwoorden betekenen:
 - Voor de timer start (1 minuut): zeg "Het aantal pakketjes per ronde heet het venster" en stel controle 6a en 6b.
 - Wat: basis opdracht 2 en 3; verdieping opdracht 2 en 4. Klaar: opdracht 5.
 - Hoe: in vaste tweetallen. De bestuurder typt, de navigator denkt mee; ze wisselen elke vijf minuten.
-- Hulp: eerst je buur, dan de docent. De eerste twee minuten loop je alleen rond.
+- Hulp: eerst een hint achter op het werkblad, dan de buur, dan de docent. De eerste twee minuten loop je alleen rond.
 - Mijlpalen die je aftekent: **M1** wisselvallig 20 van 20, **M2** druk 20 van 20 met minder dan 40 berichten, **M3** ver weg 20 van 20 met minder dan 40 berichten.
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
@@ -140,7 +130,7 @@ Wat foute antwoorden betekenen:
 | 4 | Time-out op "ver weg" (M3) | huiswerk | in de les | 10, thuis 12 |
 | 5 | Eén instelling op alle kanalen, eigen kanaal | extra | huiswerk | 10 |
 
-Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** basis opdracht 4 (12 minuten); verdieping de rest van 4, opdracht 3 en 5 (20 minuten).
+Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** basis opdracht 4 (12 minuten); verdieping de rest van 4, opdracht 3 en 5 (20 minuten). Wie thuis geen computer heeft, doet opdracht 3 op papier en de rest op school.
 
 **Beoordeling, alleen als het practicum meetelt.** Op protocol.py en het werkblad:
 
@@ -183,9 +173,9 @@ Noteer na de les per vraag het percentage goed. Antwoorden als "het kanaal is sl
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Het blad verklapt de bevestiging: deel het uit bij slide 9.
 - In `materiaal/`: [kanaal.py](materiaal/kanaal.py) (de nabootsing, niet aanpassen) en [protocol.py](materiaal/protocol.py) (het beginbestand). Zet ze per leerling in dezelfde map. Python 3.11 of nieuwer, in elke editor.
-- Per tweetal: een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes. Wisbordjes en briefjes voor het exit-ticket.
+- Per tweetal: een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes. Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - De kanalen: **rustig** (niets kwijt), **wisselvallig** (30% van de pakketjes en bevestigingen kwijt), **druk** (20% kwijt, hoogstens vier pakketjes per ronde), **ver weg** (20% kwijt, en alles doet er een ronde langer over).
 - Een test gebruikt vaste dobbelzaden 1 tot en met 20, dus hetzelfde protocol geeft dezelfde getallen. Een andere goede oplossing mag een paar tienden afwijken.
 - Het model is sterk vereenvoudigd: vaste rondes, vast verlies, geen echte tijd. TCP doet hetzelfde, maar met een venster dat groeit en krimpt.
