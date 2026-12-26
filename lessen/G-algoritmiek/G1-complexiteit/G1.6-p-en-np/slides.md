@@ -92,11 +92,11 @@ clicks: 1
 
 Een computer test een miljard groepen per seconde.
 
-<Keuze :opties="['1 seconde', '18 minuten', '13 dagen', '36 jaar']" :goed="3" />
+<Keuze :opties="['1 seconde', '18 minuten', '13 dagen', '37 jaar']" :goed="3" />
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De klas houdt de wisbordjes tegelijk omhoog.
-2^60 = 1,15 miljoen biljoen groepen, gedeeld door een miljard per seconde: 1,15 miljard seconden, ongeveer 36,5 jaar.
+2^60 = 1,15 miljoen biljoen groepen, gedeeld door een miljard per seconde: 1,15 miljard seconden, ongeveer 37 jaar.
 Ter vergelijking: 30 getallen is één seconde, 40 getallen 18 minuten, 50 getallen 13 dagen. Tien getallen erbij maakt het duizend keer zoveel.
 Wie B of C kiest, stopt bij 40 of 50 getallen.
 De aanname van een miljard per seconde is ruim: Python haalt er ongeveer een miljoenste van.

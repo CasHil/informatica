@@ -71,7 +71,7 @@ Schrijf 2³⁰ ≈ 1 miljard op het bord; je hebt het zo nodig. Vraag daarna mon
 1. Slide 3, 3 minuten: tweetallen zoeken op papier een groep met som 267 uit 57, 90, 31, 96, 49, 72, 39, 85, 64, 78, 95, 70. Elk getal één keer. Er is precies één groep: 31, 49, 39, 78 en 70.
 2. Slide 4, 2 minuten: iedereen rekent Daans groep na. Vraag: "Hoe lang deed je erover? Moest je nadenken?" Zet het verschil op het bord: zoeken drie minuten en meestal mislukt, controleren een halve minuut. Zeg: "In G1.4 zeiden we kandidaat en nakijken. Vandaag zeggen we voorstel en controleren."
 3. Slide 5, 2 minuten: vraag eerst: "Elk getal zit er wel of niet in. Hoeveel groepen zijn er bij 12 getallen?" Klik dan: 4096, bij 20 getallen ruim een miljoen, bij 30 ruim een miljard. Links staat dat controleren steeds n stappen kost.
-4. Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 36 jaar). B of C: de leerling stopt bij 40 of 50 getallen.
+4. Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 37 jaar). B of C: de leerling stopt bij 40 of 50 getallen.
 5. Slide 7, 1 minuut: de ontdekking in één zin. Een leerling zegt hem in eigen woorden.
 
 **Verbinding:** op slide 9 laat je zien dat de lus dezelfde controle is als het natellen op slide 4. Op slide 11 zeg je dat de problemen van G1.3 en G1.4 in NP staan.
@@ -168,7 +168,7 @@ Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, N
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| 60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) | Slide 6: kiest "18 minuten" of "13 dagen" | Slide 6: de klas voorspelt eerst | Slide 6: 2⁶⁰ groepen, ongeveer 36 jaar; tien getallen erbij is 1000 keer zoveel | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
+| 60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) | Slide 6: kiest "18 minuten" of "13 dagen" | Slide 6: de klas voorspelt eerst | Slide 6: 2⁶⁰ groepen, ongeveer 37 jaar; tien getallen erbij is 1000 keer zoveel | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
 
 ## Materiaal
 
