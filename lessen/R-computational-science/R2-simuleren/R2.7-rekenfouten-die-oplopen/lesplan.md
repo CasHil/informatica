@@ -70,7 +70,7 @@ Tweede vraag, mondeling: "Hoe vaak draait `for stap in range(10)`?" Tien keer, m
 
 **Slide 4, 6 minuten.** Laat eerst schatten: "Na een miljoen keer 0,1 optellen: hoe ver zit je naast 100000?" Laat bij elke rij een leerling de afwijking schatten en klik dan. Wijs op de exponenten: −16, −14, −12, −10, −8, −6. Zeg nog niets over de oorzaak; na de laatste rij beschrijft een leerling het patroon.
 
-**Slide 5, 30 seconden.** De klas zegt de ontdekking: "Tien keer zoveel stappen, honderd keer zoveel fout." Zeg erbij dat het een ruwe regel is: bij deze som ligt de factor tussen 70 en 180.
+**Slide 5, 30 seconden.** De klas zegt de ontdekking: "In deze som geven tien keer zoveel stappen ongeveer honderd keer zoveel fout." Zeg erbij dat het een ruwe regel is: de factor ligt tussen 70 en 180.
 
 **Slide 7, 3 minuten.** Laat bij elke klik eerst het getal voorspellen.
 

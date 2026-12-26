@@ -258,6 +258,10 @@ clicks: 1
 
 <Keuze :opties="['while t < grens: t = t + dt', 'for stap in range(round(grens / dt))', 'for stap in range(int(grens / dt))', 'while t != grens: t = t + dt']" :goed="1" />
 
+<style>
+.slidev-layout ol.keuze { grid-template-columns: 1fr; }
+</style>
+
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Goed: B.
 Wie A kiest, draait een ronde te veel bij 0.8 (controle 2). Wie C kiest, vergeet dat int afkapt: bij 0.3 geeft dat 2 in plaats van 3. Wie D kiest, krijgt een lus die niet stopt: bij 1.0 wordt t nooit precies 1.0 (werkblad opdracht 3d).
