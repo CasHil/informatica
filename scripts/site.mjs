@@ -24,6 +24,8 @@ import { bouwVis } from './vis-bouw.mjs'
 import { kiesChromium } from './chromium.mjs'
 import { THEMA } from './paden.mjs'
 import { KOP, PORTFOLIO, PRIVACY, kopDeel } from './kop.mjs'
+import { leesToetsen } from './toets/bank.ts'
+import { bouwToetsen, toetsLijst, toetsPaden } from './toets/paginas.ts'
 import { eindtermenLijst, eindtermenVanLes, introVanLesplan, leesDomein, linkLessen, voorkennisLijst } from './eindtermen.ts'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -155,6 +157,10 @@ const visPerLes = new Map(opSite.map((l) => [l.code, visVan(l, join(root, 'addon
 const visAlle = volgorde.flatMap((c) => visPerLes.get(c) ?? [])
 const visPad = (v) => `/visualisaties/${v.code}/${v.slug}/`
 const niveauTekst = (n) => ({ hv: 'havo en vwo', h: 'havo', v: 'vwo' })[n] ?? n
+const toetsMap = join(root, 'toetsen')
+const niveausVanLes = new Map([...info].map(([code, i]) => [code, [i.niveau.split(' ')[0].includes('h') && 'havo', i.niveau.split(' ')[0].includes('v') && 'vwo'].filter(Boolean)]))
+const toetsdomeinen = leesToetsen(toetsMap, domeinen.map((d) => ({ ...d, units: Object.fromEntries(d.rijen.map((r) => [info.get(r.code).unit.code, info.get(r.code).unit.naam])) })), niveausVanLes)
+
 const telNiveau = (rijen, letter) => rijen.filter((r) => r.niveau.split(' ')[0].includes(letter)).length
 
 // ---------- `nakijken:` notes ----------
@@ -572,7 +578,7 @@ function voorpagina() {
 <p class="lead">${volgorde.length} lessen van 50 minuten voor havo en vwo, elk met dia's, een lesplan, een werkblad${config.antwoorden ? ' en de antwoorden' : ''}. ${esc(config.held.lead)}</p>
 <form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><span class="zoek-veld"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="les-zoek" type="search" placeholder="Onderwerp of code" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></span></form>
 </div>
-<div class="ingangen"><p class="ingangen-kop">Of begin hier</p><a class="ingang" href="/les/${volgorde[0]}/"><span class="ingang-titel">De eerste les</span><span class="ingang-tekst">${esc(volgorde[0])} ${esc(info.get(volgorde[0]).titel)}</span><span class="ingang-pijl" aria-hidden="true"></span></a>${visAlle.length ? `<a class="ingang" href="/visualisaties/"><span class="ingang-titel">Zelf proberen</span><span class="ingang-tekst">${visAlle.length} visualisaties om mee te spelen</span><span class="ingang-pijl" aria-hidden="true"></span></a>` : ''}<a class="ingang" href="/lesmodel/"><span class="ingang-titel">Zo werken de lessen</span><span class="ingang-tekst">Het lesmodel en waarom het werkt</span><span class="ingang-pijl" aria-hidden="true"></span></a></div>
+<div class="ingangen"><p class="ingangen-kop">Of begin hier</p><a class="ingang" href="/les/${volgorde[0]}/"><span class="ingang-titel">De eerste les</span><span class="ingang-tekst">${esc(volgorde[0])} ${esc(info.get(volgorde[0]).titel)}</span><span class="ingang-pijl" aria-hidden="true"></span></a>${visAlle.length ? `<a class="ingang" href="/visualisaties/"><span class="ingang-titel">Zelf proberen</span><span class="ingang-tekst">${visAlle.length} visualisaties om mee te spelen</span><span class="ingang-pijl" aria-hidden="true"></span></a>` : ''}${toetsdomeinen.length ? '<a class="ingang" href="/toetsen/"><span class="ingang-titel">Toetsen</span><span class="ingang-tekst">Oefentoetsen, of stel er zelf een samen</span><span class="ingang-pijl" aria-hidden="true"></span></a>' : ''}<a class="ingang" href="/lesmodel/"><span class="ingang-titel">Zo werken de lessen</span><span class="ingang-tekst">Het lesmodel en waarom het werkt</span><span class="ingang-pijl" aria-hidden="true"></span></a></div>
 </section>
 <section id="zoek-uit" class="blok" hidden><h2>Gevonden</h2><p id="les-tel" class="onder" aria-live="polite"></p><ul class="lijst"></ul></section>
 <div id="domeinen" class="domeinen-blok">
@@ -617,7 +623,8 @@ ${d.start ? `<div class="lead">${render(d.start.intro, d.bestand)}</div>` : ''}
 </section>
 ${intro}
 ${domeinStart(d)}
-${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>${d.start?.delen.has(u.code) ? `<div class="unit-intro">${render(d.start.delen.get(u.code), d.bestand)}</div>` : ''}<ul class="lijst">${u.rijen.map(lesRij).join('')}</ul></section>`).join('\n')}`
+${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>${d.start?.delen.has(u.code) ? `<div class="unit-intro">${render(d.start.delen.get(u.code), d.bestand)}</div>` : ''}<ul class="lijst">${u.rijen.map(lesRij).join('')}</ul></section>`).join('\n')}
+${toetsLijst(toetsdomeinen.find((t) => t.slug === d.slug), 'Toetsen')}`
   schrijf(`/domein/${d.slug}/`, pagina({ titel: `${d.letter} ${d.naam} | ${config.titel}`, beschrijving: `Lessen informatica, domein ${d.letter} ${d.naam}: ${aantallen(d.rijen)}.`, klasse: 'domein', inhoud }))
 }
 
@@ -674,7 +681,7 @@ function stijl() {
   writeFileSync(join(uit, '_redirects'), '/vis /visualisaties/ 301\n/vis/* /visualisaties/:splat 301\n/lesmodel/norm/ /lesmodel/ 301\n')
   writeFileSync(join(uit, '_headers'), `/dia/*/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`)
   writeFileSync(join(uit, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.domein}/sitemap.xml\n`)
-  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
+  const urls = ['/', '/lesmodel/', '/bronnen/', ...toetsPaden(toetsdomeinen), ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
   writeFileSync(join(uit, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${config.domein}${u}</loc></url>`).join('\n')}\n</urlset>\n`)
 }
 
@@ -1002,6 +1009,7 @@ voorpagina()
 for (const d of domeinen) domeinPagina(d)
 lesmodelPagina()
 bronnenPagina()
+bouwToetsen(toetsMap, toetsdomeinen, { uit, titel: config.titel, render: (tekst) => render(tekst, join(toetsMap, 'B.md')), pagina, schrijf })
 nietGevondenPagina()
 for (const les of opSite) lesPaginas(les)
 if (visAlle.length) await visPaginas()

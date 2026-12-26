@@ -1,0 +1,73 @@
+.toets { --r: #b9b4dc; --t1: #8079b8; --t2: #4b458c; --i: #1f1d52; }
+.s-R { background: var(--r); }
+.s-T1 { background: var(--t1); }
+.s-T2 { background: var(--t2); }
+.s-I { background: var(--i); }
+.rtti-balk { display: flex; gap: 2px; height: 28px; margin: 12px 0 8px; border-radius: 6px; overflow: hidden; }
+.rtti-balk span { flex: 0 1 0; min-width: 0; }
+.rtti-uitleg { list-style: none; margin: 0; padding: 0; }
+.rtti-uitleg li { display: flex; align-items: center; gap: 10px; min-height: 56px; border-bottom: 1px solid var(--rule); }
+.stip { flex: none; width: 14px; height: 14px; border-radius: 4px; }
+.rtti-deel, .soort-deel { margin-left: auto; color: var(--indigo); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.stappen { display: flex; gap: 6px; }
+.stappen button { width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: 8px; background: transparent; color: var(--indigo); font: 700 20px/1 var(--sans); cursor: pointer; }
+.stappen button:hover { background: var(--track); }
+.toets button:disabled { color: var(--muted); cursor: default; background: transparent; border-style: dashed; }
+.toets :is(button, select, summary, input):focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; }
+.toetsvragen { list-style: none; margin: 0; padding: 0; }
+.toetsvraag { padding: 24px 0; border-bottom: 1px solid var(--rule); }
+.vraag-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.vraag-kop :is(h2, h3) { margin: 0; font-size: 22px; }
+.vraag-kop span { color: var(--muted); font-weight: 600; }
+.vraag-tekst { max-width: 720px; }
+.vraag-tekst ul { padding: 0; list-style: none; }
+#toets-titel { hyphens: none; }
+.verdeling .onder { margin-top: 16px; }
+.toetsvraag :is(.vraag-tekst, .model) { overflow-x: auto; }
+.toetsvraag table { border-collapse: collapse; margin: 12px 0; }
+.toetsvraag :is(th, td) { padding: 4px 12px; border: 1px solid var(--rule); text-align: left; }
+.figuur { display: block; max-width: 100%; height: auto; }
+.model summary { width: fit-content; padding: 8px 0; color: var(--indigo); font-weight: 700; cursor: pointer; }
+.vraag-regel { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+.vraag-regel .soort { min-width: 34px; padding: 2px 8px; border-radius: 4px; color: var(--wit); text-align: center; font-size: 16px; }
+.vraag-regel .s-R { color: var(--indigo); }
+.tekstknop { min-height: 44px; padding: 0; border: 0; background: none; color: var(--indigo); font: 600 17px/1 var(--sans); text-decoration: underline; text-decoration-color: var(--sunflower); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: pointer; }
+.toets .tekstknop:disabled { text-decoration: none; }
+.wens { display: flex; flex-wrap: wrap; gap: 16px 28px; margin: 8px 0 32px; }
+.wens > label { display: grid; gap: 4px; color: var(--indigo); font-weight: 700; }
+.wens select { min-height: 48px; padding: 0 12px; border: 1px solid var(--muted); border-radius: 8px; background: var(--wit); color: var(--indigo); font: 400 18px/1 var(--sans); }
+.wens fieldset { margin: 0; padding: 0; border: 0; }
+.wens legend { padding: 0; color: var(--indigo); font-weight: 700; }
+#units { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.unit { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; }
+.unit input { width: 22px; height: 22px; accent-color: var(--indigo); }
+#matrijs { border-collapse: collapse; }
+#matrijs :is(th, td) { padding: 6px 14px; border-bottom: 1px solid var(--rule); text-align: right; font-variant-numeric: tabular-nums; }
+#matrijs tr > :first-child { text-align: left; }
+.verdeling summary { width: fit-content; padding: 8px 0; color: var(--indigo); font-weight: 700; cursor: pointer; }
+.maker-acties { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+.maker-acties button { font-family: var(--sans); cursor: pointer; }
+.maker-acties .knop:not(.rand) { border: 0; }
+.maker-acties .rand { background: transparent; }
+.naamregel, #druk-feiten { display: none; }
+@media (max-width: 639px) {
+  #soorten li { flex-wrap: wrap; padding: 8px 0; }
+  #soorten .soort-naam { flex: 1 1 80%; }
+  #soorten .soort-deel { margin-left: 24px; }
+  #soorten .stappen { margin-left: auto; }
+}
+@media print {
+  .toets :is(.kop, .menu-knop, .voet, .pad, .wens, .verdeling, .maker-acties, .vraag-regel, .acties, .herhaal) { display: none; }
+  .maker .paneel { display: none; }
+  .toets main { max-width: none; padding: 0; }
+  .toets { background: none; color: #000; font-size: 11.5pt; }
+  .naamregel, #druk-feiten { display: block; }
+  .toetsvraag { padding: 10pt 0; break-inside: avoid; }
+  .toets details.model:not([open]) { display: none; }
+  .toets pre { background: none; color: #000; border: 1px solid #999; }
+  .maker[data-druk="model"] .vraag-regel { display: flex; }
+  .maker .vraag-regel > :not(.soort) { display: none; }
+  .toets .soort { padding: 0; background: none; color: #000; text-align: left; }
+  .maker[data-druk="model"] :is(.vraag-tekst, .naamregel) { display: none; }
+  .model summary { display: none; }
+}
