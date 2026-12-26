@@ -79,7 +79,7 @@ Zeg bij stap 1 één zin over `encoding="utf-8"`: "Dit zet je er altijd bij, dan
 5. Slide 4: "Een spel onthoudt je highscore, ook als je telefoon uit is geweest. Hoe?" Tweetallen, één minuut: wat doet het spel vóór het stopt, en wat bij de start? Vraag wie "opslaan" schrijft: "Waar dan?" Klik.
 6. Slide 5: het geheugen is tijdelijk, een bestand blijft.
 
-**Verbinding:** op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je `strip()` naast `lower()` uit D1.15 (tekst als rij tekens): een methode die een nieuwe tekst teruggeeft.
+**Verbinding:** op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je `strip()` naast `lower()` uit D1.15 (tekst doorlopen, teken voor teken): een methode die een nieuwe tekst teruggeeft.
 
 ## Voordoen (hardop denken)
 
