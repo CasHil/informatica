@@ -1,4 +1,4 @@
-# Lesplan R2.4: Proeven doen met een simulatie
+# Lesplan R2.4: Experimenteren met een simulatie
 
 Sam en Noor doen dezelfde proef met hetzelfde programma. Sam vindt 27,6 zieken, Noor 1,2. Wie heeft een fout gemaakt? Niemand: ze herhaalden het gewoon te weinig. De klas ziet de uitkomsten naar elkaar toe kruipen als je vaker draait. De leerlingen zetten daarna een eerlijke proef op over vaccineren, veranderen één ding tegelijk en schrijven op wat je wel en niet mag concluderen.
 
@@ -11,8 +11,8 @@ Sam en Noor doen dezelfde proef met hetzelfde programma. Sam vindt 27,6 zieken, 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | R2.3 Klopt het model? Vergelijken met metingen |
-| **Volgende les** | R2.5 Practicum: een eigen model |
-| **Voorkennis** | het epidemiemodel met de toestanden V, B en H, een run en "op gang komen" (R2.1); een model met toeval vaak herhalen, het gemiddelde en `random.seed` (R1.4); het woord instelling (R1.1); lijsten, `sum`, `min`, `len` en een lus die resultaten verzamelt (D1.8, D1.13, D1.14); functies met parameters en `return` (D1.10, D1.11) |
+| **Volgende les** | R2.5 Practicum: je eigen model bouwen |
+| **Voorkennis** | het epidemiemodel met de toestanden V, B en H, een run en "op gang komen" (R2.1); een model met toeval vaak herhalen, het gemiddelde en `random.seed` (R1.4); het woord instelling (R1.1); lijsten, `len` en een lus met een totaal die resultaten verzamelt (D1.8, D1.13, D1.14); functies met parameters en `return` (D1.10, D1.11) |
 
 **Het bestand.** `epidemie.py` is het model van R2.1 met dezelfde uitkomsten bij dezelfde seed, plus drie dingen: de instellingen zijn argumenten van `dag` en `een_run`, er is een instelling `gevaccineerd` (mensen die als H beginnen), en er is een functie `proef`. Leerlingen lezen de code van `proef` niet. Wat je in deze les leert, gebruiken ze in R2.6: hoeveel runs, wat je meldt, één instelling tegelijk en wat je mag concluderen.
 
@@ -34,14 +34,14 @@ De doelen komen pas op slide 5: de klas ziet eerst dat twee proeven van vijf run
 | 0:03 | Ontdekken | 3 en 4 | Twee proeven van 5 runs, daarna 5, 100 en 500 runs | Kiest wie een fout maakte, voorspelt |
 | 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:11 | Uitleg: meer dan het gemiddelde | 6 en 7 | De verdeling van 100 runs, de functie `proef`, controle 1 | Voorspelt het gemiddelde, schrijft op |
-| 0:14 | Controle van begrip | 8 | Wisbordvraag: wat schrijf je op? (controle 2) | Schrijft een letter op |
+| 0:14 | Controle van begrip | 8 | Wisbordvraag: hoe ging één run? (controle 2) | Schrijft een letter op |
 | 0:15 | Uitleg: één ding tegelijk | 9 | Twee dingen tegelijk veranderd | Zegt dat je niet weet waardoor |
 | 0:17 | Controle van begrip | 10 | Welke twee proeven vergelijk je? (controle 3) | Schrijft een letter op |
 | 0:19 | Voordoen | 11 | Maakt hardop het plan van een proef | Zegt mee |
 | 0:24 | De uitkomsten | 12 | Onthult de uitkomsten rij voor rij | Voorspelt elk getal |
 | 0:27 | Uitleg: de conclusie | 13 | De drie delen van een conclusie | Maakt samen de zin |
 | 0:29 | Controle van begrip | 14 | Welke conclusie mag je trekken? (controle 4) | Schrijft een letter op |
-| 0:30 | Begeleide inoefening | 15 | Ik doe, wij doen, jij doet: opdracht 1 (controle 5) | Schrijft een conclusie op het wisbordje |
+| 0:30 | Begeleide inoefening | 15 | Deelt werkblad uit, opdracht 1 (controle 5) | Schrijft een conclusie op het wisbordje |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelde | Werkblad opdracht 2 op de computer |
 | 0:46 | Afsluiting | 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is het voordoen met de uitkomsten op slide
 - B: ziet toeval als een fout. Vraag: "Hoe vaak gooi je een zes met een dobbelsteen?"
 - D: denkt dat het model altijd hetzelfde geeft.
 
-Daarna mondeling: "`resultaten = [10, 20, 60]`. Wat print `sum(resultaten) / len(resultaten)`?" 30.0. Wie 90 zegt, vergeet te delen; wie 20 zegt, pakt het middelste getal. Je hebt het gemiddelde straks nodig bij `proef`.
+Daarna mondeling: "`resultaten = [10, 20, 60]`, `totaal = 0`, dan `for r in resultaten: totaal = totaal + r`, dan `print(totaal / len(resultaten))`. Wat komt er op het scherm?" 30.0. Wie 90 zegt, vergeet te delen; wie 20 zegt, pakt het middelste getal. Je hebt het gemiddelde straks nodig bij `proef`.
 
 Zeg dan: "Dus je draait vaker. Maar hoe vaak? En wat doe je met al die runs?"
 
@@ -84,19 +84,13 @@ Zeg dan: "Dus je draait vaker. Maar hoe vaak? En wat doe je met al die runs?"
 
 **Slide 9, 2 minuten.** P en Q verschillen in twee instellingen. Klik: "Komt dat door het vaccin of door minder contacten?" "Dat weet je niet. Een eerlijke proef verandert één instelling en houdt de rest gelijk."
 
-**Slide 13, 2 minuten.** Bouw met de klas de zin op, één deel per klik: "In dit model daalt het gemiddeld aantal mensen dat ziek is geweest van 69,7 naar 5,6 als het aantal gevaccineerden van 0 naar 60 gaat (100 runs per instelling, 4 contacten per dag, kans 0,15, herstel 0,2)." Zeg erbij: "Of het in het echt zo is, weet je pas als je met metingen vergelijkt, zoals in R2.3."
+**Slide 13, 2 minuten.** Bouw met de klas de zin op, één deel per klik: "In dit model daalt het gemiddelde aantal mensen dat ziek is geweest van 69,7 naar 5,6 als het aantal gevaccineerden van 0 naar 60 gaat (100 runs per instelling, 4 contacten per dag, kans 0,15, herstel 0,2)." Zeg erbij: "Of het in het echt zo is, weet je pas als je met metingen vergelijkt, zoals in R2.3."
 
 ## Voordoen (hardop denken)
 
 **Slide 11, 5 minuten.** Het plan van een proef, één klik per regel. Dezelfde vijf regels gebruiken de leerlingen in R2.6.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de vraag, precies: hoeveel gevaccineerden voorkomen dat een epidemie op gang komt?" |
-| 2 | "Wat verander ik? Alleen het aantal gevaccineerden: 0, 20, 40, 60 en 80." |
-| 3 | "Wat blijft gelijk? Al het andere. Verander ik daar ook iets, dan weet ik niet waardoor het komt." |
-| 4 | "Wat meet ik? Het gemiddelde aantal ziek geweest en in hoeveel runs het op gang kwam." |
-| 5 | "Hoe vaak? Honderd runs per instelling. Met vijf was het te onrustig." |
+De zinnen per klik staan in de notities.
 
 Sluit af met: "Dit is mijn plan. Pas als het klopt, draai ik het programma."
 
@@ -109,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Je draait `een_run(0)` één keer en krijgt 92 zieken. Is dat een proef, ja of nee? | Nee | 1 | Zeg: één keer draaien is een run; een proef is een reeks runs (`proef(0, 100)`) |
-| 2 | 8 | Je hebt 100 runs. Wat schrijf je op? | B | 1 | Slide 6: welk getal laat de twee groepen zien? |
+| 2 | 8 | 100 runs: gemiddeld 50, kleinste 1, grootste 99, 50 keer op gang. Hoe ging één run meestal? | B (bijna niemand of bijna iedereen) | 1 | Slide 6: welk getal laat de twee groepen zien? |
 | 3 | 10 | Welke twee proeven laten het effect van vaccineren zien? | A (P en Q) | 2 | Tabel op het bord, omcirkel wat verschilt |
 | 4 | 14 | Welke conclusie mag je trekken? | C | 3 | Slide 13: leg elke optie langs de drie delen |
 | 5 | 15 | Eén zin als conclusie bij de tabel met de kans | Zin met de drie delen | 3 | Opdracht 1c samen |
@@ -117,7 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, ja: de leerling verwart één run met een hele proef van veel runs.
-- Moment 2, A: verbergt de twee groepen. C: laat zien wat maximaal kan, niet wat meestal gebeurt. D: doet wat Sam deed.
+- Moment 2, A: kijkt alleen naar het gemiddelde; daarom schrijf je alle vier de getallen op. C: neemt de grootste uitkomst voor wat altijd gebeurt. D: ziet niet dat de helft op gang kwam en de helft niet.
 - Moment 3, B (P en R): die verschillen ook in contacten. C of D: verschillen in twee of meer instellingen.
 - Moment 4, A: te sterk, in 21 runs kwam het wel op gang. B: springt van model naar echt. D: een regel uit vijf punten.
 - Moment 5: ontbreekt "in dit model", vraag dan: "Over welke wereld praat je?" Ontbreken de voorwaarden: "Hoe vaak draaiden we, en wat bleef gelijk?"
@@ -132,16 +126,17 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen; doe anders eerst opdracht 1c samen.
 
-Iedereen maakt opdracht 2, vwo ook opdracht 3. Wie klaar is, begint aan opdracht 4 of 5. De eerste twee minuten werkt iedereen alleen.
+Iedereen maakt opdracht 2. Vwo maakt ook 3b, terwijl de computer opstart; 3a en 3c maakt vwo thuis. Wie klaar is, begint aan opdracht 4 of 5. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Een proef beoordelen | samen | samen |
 | 2 | Een proef met de contacten (computer) | in de les | in de les |
-| 3 | Waarom de kleinste uitkomst 1 is | extra | in de les |
+| 3 | Waarom de kleinste uitkomst 1 is | extra | 3b in de les, 3a en 3c thuis |
 | 4 | Hoeveel runs zijn genoeg? | huiswerk | huiswerk |
 | 5 | Een onderzoeksvraag met 400 runs | huiswerk | huiswerk |
 | 6 | Een regel zoeken (het basisgetal) | niet | huiswerk |
+| 7 | Wanneer is één run genoeg? | extra | extra |
 
 Huiswerk: havo ongeveer 25 minuten, vwo ongeveer 35 minuten. Wie niet kan draaien, maakt opdracht 2b en 2c met deze uitkomsten (contacten: gemiddelde / kleinste / grootste / op gang) en draait thuis: 1: 3,2 / 1 / 31 / 8; 2: 22,2 / 1 / 83 / 45; 3: 52,4 / 1 / 96 / 62; 4: 69,7 / 1 / 100 / 74; 5: 81,8 / 1 / 100 / 84.
 
@@ -151,7 +146,7 @@ Werk de eerste minuten met wie bij moment 4 of 5 fout zat aan opdracht 2a. Vraag
 
 **Slide 17, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
-1. Vijf runs geven 2,0. "Dus het werkt." Wat zeg je? (doel 1, antwoord te weinig runs: draai er ongeveer honderd en meld gemiddelde, kleinste en grootste uitkomst)
+1. Een proef van vijf runs geeft 2,0. Is dat genoeg? Leg uit. (doel 1, antwoord te weinig runs: draai er ongeveer honderd en meld gemiddelde, kleinste en grootste uitkomst)
 2. Je test de contacten. Wat houd je gelijk? (doel 2, antwoord alle andere instellingen en het aantal runs)
 3. Schrijf een conclusie: 20 gevaccineerd geeft gemiddeld 45,2 ziek geweest, 60 geeft 5,6 (100 runs). (doel 3, antwoord een zin met de drie delen)
 
@@ -162,8 +157,8 @@ Vooruitblik: "Volgende les bouw je een eigen model van iets uit een ander vak. D
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 2 in de les, opdracht 4 en 5 thuis. Het basisgetal komt niet voor.
-- **Vwo:** opdracht 3 in de les en opdracht 6 thuis: een vuistregel uit de epidemiologie vergelijken met de eigen uitkomst. Een vwo-conclusie noemt ook welke aanname van het model de uitkomst kan beïnvloeden.
-- **Sneller klaar:** opdracht 3, of dezelfde proef met de kans in plaats van de contacten.
+- **Vwo:** opdracht 3b in de les, 3a, 3c en 6 thuis: een vuistregel uit de epidemiologie vergelijken met de eigen uitkomst. Een vwo-conclusie noemt ook welke aanname van het model de uitkomst kan beïnvloeden.
+- **Sneller klaar:** opdracht 4 of 5, of dezelfde proef met de kans in plaats van de contacten.
 - **Meer steun nodig:** opdracht 1 nog eens samen; bij opdracht 2 alleen 1, 3 en 5 contacten.
 
 ## Misconcepties
@@ -182,7 +177,8 @@ Vooruitblik: "Volgende les bouw je een eigen model van iets uit een ander vak. D
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Het bestand `epidemie.py` in deze map, op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) vanaf 0:36. Een proef van 500 runs duurt minder dan een seconde.
+- Deel het werkblad pas uit op slide 15: het verklapt wat de klas eerst zelf ontdekt.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Het bestand `epidemie.py` in deze map, op de leeromgeving. Een computer per leerling met Python 3.11 of nieuwer (bijvoorbeeld Thonny) vanaf 0:36. Een proef van 500 runs duurt minder dan een seconde.
 - De getallen op de dia's komen uit dit programma: slide 3 en 4 uit `proef(40, n, seed=z)`, slide 6 uit `random.seed(3)` en honderd keer `een_run(0)`, slide 7, 9, 12 en 15 uit `proef(...)` met `seed=1`. Verander je `epidemie.py`, dan kunnen die getallen afwijken.
 - Het model is een sterke vereenvoudiging: geen leeftijden of groepen, en iedereen ontmoet iedereen even vaak. De getallen zeggen niets over echte ziektes.

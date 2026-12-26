@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R2.4 Proeven doen met een simulatie"
+title: "R2.4 Experimenteren met een simulatie"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
 ---
 
-# Proeven doen met een simulatie
+# Experimenteren met een simulatie
 
-Hoe doe je een eerlijke proef met toeval?
+Wanneer mag je een simulatie geloven?
 
 <!--
-Les R2.4. Vorige les: R2.3 Klopt het model? Volgende les: R2.5 Practicum: een eigen model.
+Les R2.4. Vorige les: R2.3 Klopt het model? Volgende les: R2.5 Practicum: je eigen model bouwen.
 Ik leg klaar: wisbordjes en stiften, werkblad R2.4 (één per leerling), briefjes voor het exit-ticket, het bestand epidemie.py voor de leerlingen (in de leeromgeving van de school).
 Het model is het epidemiemodel van R2.1 (V, B en H, vier contacten per dag, kans 0,15, herstel 0,2), met één instelling erbij: het aantal gevaccineerden. Wie R2.1 niet gedaan heeft, krijgt het model als gegeven: voor de proeven hoeven ze de code niet te lezen.
 -->
@@ -30,7 +30,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit R1.4 en R2.1: één run met toeval zegt 
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: bij R2.1 kwamen sommige runs niet op gang, bijvoorbeeld als de eerste zieke herstelde voordat hij iemand besmette.
 Wie A kiest, trekt een conclusie uit één run. Wie B kiest, ziet toeval als een fout. Wie D kiest, denkt dat het model altijd hetzelfde geeft.
-Mondeling, uit D1.13, een traceervraag: resultaten = [10, 20, 60], dan print(sum(resultaten) / len(resultaten)). "Wat komt er op het scherm?" 30.0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 90 zegt, vergeet te delen; wie 20 zegt, pakt het middelste getal.
+Mondeling, uit D1.13, een traceervraag: resultaten = [10, 20, 60], totaal = 0, dan for r in resultaten: totaal = totaal + r, dan print(totaal / len(resultaten)). "Wat komt er op het scherm?" 30.0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 90 zegt, vergeet te delen; wie 20 zegt, pakt het middelste getal.
 Vorige les (R2.3) had het model geen toeval: elke run gaf hetzelfde en je kon de uitkomst met metingen vergelijken. Nu is er wel toeval.
 Brug: "Dus je draait vaker. Maar hoe vaak? En wat doe je met al die runs? Dat gaat deze les over."
 -->
@@ -41,12 +41,11 @@ clicks: 1
 
 # Sam en Noor doen dezelfde proef van 5 runs
 
-Een proef is een aantal runs; de uitkomst is hun gemiddelde.
+40 van de 100 zijn gevaccineerd. Een proef: 5 runs, dan het gemiddelde.
 
-<div style="display: flex; gap: 60px; align-items: flex-end; margin: 14px 0 10px">
-<div><div class="les-bijschrift" style="margin: 0">Sam: 40 van de 100 gevaccineerd</div><div style="font-size: 110px; font-weight: 900; line-height: 1">27,6</div><div class="les-bijschrift" style="margin: 0">gemiddeld ziek geweest</div></div>
-<div><div class="les-bijschrift" style="margin: 0">Noor: precies dezelfde instellingen</div><div style="font-size: 110px; font-weight: 900; line-height: 1">1,2</div><div class="les-bijschrift" style="margin: 0">gemiddeld ziek geweest</div></div>
-</div>
+| | Sam | Noor |
+| --- | --- | --- |
+| gemiddeld ziek geweest | **27,6** | **1,2** |
 
 Wie heeft een fout gemaakt?
 
@@ -84,7 +83,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Samenvatten wat je meldt na honderd runs
+- Honderd runs in een paar getallen samenvatten
 - Een eerlijke proef met één verschil opzetten
 - Een conclusie met drie delen schrijven
 
@@ -118,7 +117,7 @@ Deze reeks is een_run(0), honderd keer, met random.seed(3). In R2.1 heette dat "
 # Eén functie doet de hele proef
 
 ```python
-gemiddelde, kleinste, grootste, op_gang = proef(0, 100)
+gemiddelde, kleinste, grootste, op_gang = proef(0, 100, seed=1)
 ```
 
 `69.65  1  100  74`
@@ -138,13 +137,15 @@ We kijken niet in de code van proef en een_run: de leerlingen kennen een_run uit
 clicks: 1
 ---
 
-# Je hebt 100 runs. Wat schrijf je op?
+# Hoe ging één run meestal?
 
-<Keuze :opties="['Alleen het gemiddelde', 'Gemiddelde, kleinste, grootste en hoe vaak op gang', 'Alleen de grootste uitkomst', 'De uitkomst van run 1']" :goed="1" />
+100 runs: gemiddeld 50, kleinste 1, grootste 99, 50 keer op gang.
+
+<Keuze :opties="['Ongeveer 50 zieken', 'Bijna niemand of bijna iedereen', 'Altijd 99 zieken', 'Dat zie je niet aan deze getallen']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:14 tot 0:15). Alle wisbordjes gaan tegelijk omhoog. Goed is B.
-Wie A kiest, verbergt de twee groepen: dan ga ik terug naar slide 6. Wie C kiest, laat zien wat maximaal kan gebeuren, niet wat meestal gebeurt. Wie D kiest, doet wat Sam deed.
+Wie A kiest, kijkt alleen naar het gemiddelde. Daarom schrijf je alle vier de getallen op. Wie C kiest, neemt de grootste uitkomst voor wat altijd gebeurt. Wie D kiest, ziet niet dat de helft op gang kwam en de helft niet.
 Heeft minder dan 80% het goed, dan laat ik slide 6 nog eens zien met de vraag "welk getal laat zien dat er twee groepen zijn?"
 -->
 
@@ -215,7 +216,7 @@ Daarna: "Dit blad is mijn plan. Pas als het klopt, draai ik het programma."
 clicks: 5
 ---
 
-# Wat verwacht je? Gevaccineerd en gemiddeld ziek geweest
+# Hoeveel zieken verwacht je bij meer gevaccineerden?
 
 <Voorspel :breed="70" :rijen="[
   { code: '0', uit: '69,7', bij: 'op gang in 74 van 100 runs' },
@@ -227,7 +228,7 @@ clicks: 5
 
 <!--
 UITLEG stap 3, voorbereiding (0:24 tot 0:27). Dit is de uitkomst van het plan van de vorige slide, 100 runs per rij (seed 1). Elke klik onthult één rij; vóór elke klik zegt of schrijft de klas een getal.
-Bij rij 3 (40) vraag ik: "Is het de helft van 0?" Nee: het daalt sneller dan lineair. Bij rij 4 (60) vraag ik: "Wat zegt 21 van 100?" In één op de vijf runs komt het nog op gang. Bij rij 5: bijna nooit.
+Bij rij 3 (40) vraag ik: "Is 19,3 de helft van 69,7?" Nee: het daalt sneller dan lineair. Bij rij 4 (60) vraag ik: "Wat zegt 21 van 100?" In één op de vijf runs komt het nog op gang. Bij rij 5: bijna nooit.
 De klas let op hoe snel het getal daalt; een leerling verklaart waarom het sneller daalt dan de helft.
 De klas ziet zelf dat het tussen 60 en 80 omslaat. Ik zeg nog niet wat dat betekent.
 -->
@@ -248,7 +249,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:27 tot 0:29). Eén nieuw idee: wat je mag concluderen. Ik bouw de zin op met de klas, per klik een deel:
-"In dit model daalt het gemiddeld aantal mensen dat ziek is geweest van 69,7 naar 5,6 als het aantal gevaccineerden van 0 naar 60 gaat (100 runs per instelling, 4 contacten per dag, kans 0,15, herstel 0,2)."
+"In dit model daalt het gemiddelde aantal mensen dat ziek is geweest van 69,7 naar 5,6 als het aantal gevaccineerden van 0 naar 60 gaat (100 runs per instelling, 4 contacten per dag, kans 0,15, herstel 0,2)."
 Wat niet mag: "vaccineren werkt altijd", "bewezen" of "in het echt". Het model heeft aannames: iedereen ontmoet iedereen even vaak, iedereen is even vatbaar. Of het model klopt met echte epidemieën, zie je pas als je het vergelijkt met metingen, zoals vorige les met de thee (R2.3).
 -->
 
@@ -272,6 +273,8 @@ clicks: 1
 
 # Samen: wat leert deze proef over de kans?
 
+Pak je werkblad, opdracht 1.
+
 | kans | 0,05 | 0,10 | 0,15 | 0,20 | 0,30 |
 | --- | --- | --- | --- | --- | --- |
 | gemiddeld ziek geweest | 6,8 | 47,1 | 69,7 | 83,3 | 95,8 |
@@ -279,12 +282,12 @@ clicks: 1
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-In dit model groeit het gemiddeld aantal ziek geweest van 6,8 naar 95,8 als de kans van 0,05 naar 0,30 gaat (100 runs, niemand gevaccineerd, 4 contacten, herstel 0,2).
+In dit model stijgt het gemiddelde aantal mensen dat ziek is geweest van 6,8 naar 95,8 als de kans van 0,05 naar 0,30 gaat (100 runs, niemand gevaccineerd, 4 contacten, herstel 0,2).
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Werkblad opdracht 1. Ik doe: is dit een eerlijke proef? (1a: alleen de kans verandert; de rest gelijk, 100 runs.) Wij doen: een conclusie met de drie delen op het bord. Jij doet: de conclusie voor de kleinste en de grootste kans, zelf op je wisbordje.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik deel nu pas het werkblad uit: het verklapt de ontdekkingen. Opdracht 1. Ik doe: is dit een eerlijke proef? (1a: alleen de kans verandert; de rest gelijk, 100 runs.) Wij doen: een conclusie met de drie delen op het bord. Jij doet: de conclusie voor de kleinste en de grootste kans, zelf op je wisbordje.
 CONTROLE 5: iedereen schrijft één zin op het wisbordje en houdt het bordje tegelijk omhoog. Ik loop langs en controleer drie dingen: "in dit model", getallen, voorwaarden. Na klik 1 laat ik de zin zien die ik zelf zou schrijven.
 Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel mensen ziek zijn geweest, niet hoe erg), geen getallen, geen voorwaarden. Heeft minder dan 80% het goed, dan doen we opdracht 1c samen.
 -->
@@ -293,26 +296,28 @@ Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel 
 
 # Doe nu zelf een proef met de contacten
 
-- Iedereen: opdracht 2, vwo ook opdracht 3
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Iedereen: opdracht 2
+- Vwo: 3b terwijl de computer opstart
+- Twee minuten alleen. Vast? Hint, buur
 - Klaar? Opdracht 4 of 5
+
+Thuis: 4 en 5, vwo ook 3a, 3c en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c samen en pas daarna de computer. Ze openen epidemie.py en typen de proef van opdracht 2 onderaan.
-Ik zeg de zes punten: wat (opdracht 2, vwo ook opdracht 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5).
+Ik zeg de zes punten: wat (opdracht 2, vwo ook 3b terwijl de computer opstart), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5).
 Wie bij controle 4 of 5 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat dit een eerlijke proef is?" of "Wat is je volgende stap?".
 Tijd: ongeveer 3 minuten opstarten (bestand openen, draaien), 2 minuten proef draaien, 2 minuten tabel, 3 minuten conclusie. Wie geen computer heeft, werkt opdracht 1 en 2a tot en met 2c op papier met de uitkomsten uit het lesplan en begint thuis met de computer.
-Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huiswerk, voor vwo ook opdracht 6.
+Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huiswerk, voor vwo ook 3a, 3c en 6.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Een proef van vijf runs geeft 2,0. Is dat genoeg?
+1. Een proef van vijf runs geeft 2,0. Is dat genoeg? Leg uit.
 2. Je test de contacten. Wat houd je gelijk?
 3. Schrijf een conclusie bij de getallen hieronder.
 

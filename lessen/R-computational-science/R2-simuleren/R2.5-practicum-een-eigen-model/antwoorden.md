@@ -1,4 +1,4 @@
-# Antwoorden R2.5: Practicum: een eigen model
+# Antwoorden R2.5: Practicum: je eigen model bouwen
 
 Alle getallen zijn nagerekend met Python 3.15 (`random.seed(1)` bij model A). De code gebruikt alleen de standaardbibliotheek. De code van de leerling mag anders zijn. Bij dezelfde instellingen en dezelfde volgorde van rekenen en printen geeft die dezelfde getallen (bij model A alleen met dezelfde seed en dezelfde manier van loten).
 
@@ -81,6 +81,8 @@ for jaar in range(1, 21):
 
 Uitvoer: 29,8; 44,3; 65,4; 96,0; 139,3; ... jaar 13: 904,7 (eerste jaar boven 900); jaar 20: 999,1. Bij groei 2,5 springt het aantal heen en weer (1223, 541, 1162, ...) en gaat het over de plaats heen: dat is geen fout van het programma, maar zo werkt dit model bij een grote groei. Kiest een vwo-leerling zo'n groei, dan beschrijft die dit gedrag in het verslag.
 
+Met de getallen van het werkblad (begin 10, groei 0,3, plaats 400): 12,9; 16,7; 21,5; jaar 20: 357,8; jaar 40: 400,0. Het controlefeit is dan: het aantal stopt bij 400.
+
 ### C. Valschermspringer
 
 | onderdeel | antwoord |
@@ -105,6 +107,8 @@ for seconde in range(1, 61):
 
 Uitvoer: 9,8; 19,3; 27,9; na 8 s 50,9 (92% van 55,3); na 30 s 55,3; na 60 s 55,3. Vwo-test: tijdstap 0,1 s (`snelheid = snelheid + (g - c * snelheid * snelheid) * 0.1`, 300 stappen voor 30 s) geeft ook 55,3: de eindwaarde hangt niet van de tijdstap af. Toelichting bij slide 3: zonder luchtweerstand (c = 0) is de snelheid na 30 s 294 m/s; met c = 0,05 blijft het ongeveer 14 m/s.
 
+Met de tijdstap van het werkblad (0,5 seconde): 4,9; 9,8; 14,5; na 30 seconden (60 stappen) 55,3.
+
 ### D. Sparen en bijstorten
 
 | onderdeel | antwoord |
@@ -127,6 +131,8 @@ for jaar in range(1, 11):
 ```
 
 Uitvoer: 1120,00; 1242,40; 1367,25; ...; jaar 10: 2313,97. Dat is gelijk aan de formule. Vraagvoorbeeld: na hoeveel jaar is het saldo 3000? Na 15 jaar.
+
+Controlefeit met inleg 0: 1000 × 1,02^10 = 1218,99.
 
 ### E. Een medicijn in het bloed
 
@@ -186,6 +192,8 @@ Met `if jaar % 5 == 0:` en `print(jaar, round(aantal, 1), '#' * round(aantal / 1
 ```
 
 Een tweede controlefeit voor model B: zolang het aantal klein is, groeit het elk jaar met ongeveer de helft (20, 29,8, 44,3).
+
+**c.** (I) Voorbeelden: B met groei 2,5 springt heen en weer en gaat boven de plaats uit. C met c = 0,8 en tijdstap 0,5 blijft heen en weer springen, soms zelfs onder nul (4,9; 0,2; 5,1; −0,3), en komt niet bij de wortel van g gedeeld door c (3,5 m/s). D met rente 0: de formule met inleg deelt door nul en werkt niet meer. Zonder inleg klopt het controlefeit nog. Goed als de leerling één instelling noemt, laat zien wat er gebeurt en zegt of het model of het controlefeit niet meer klopt.
 
 ## Criteria mijlpaal 1 en 2
 

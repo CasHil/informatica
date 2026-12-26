@@ -1,4 +1,4 @@
-# Lesplan R2.5: Practicum: een eigen model
+# Lesplan R2.5: Practicum: je eigen model bouwen
 
 Drie programma's berekenen hoe hard een parachutist valt voordat zijn scherm opengaat. De uitkomsten: 294, 55 en 3 meter per seconde. Welke kan kloppen? De klas gebruikt gezond verstand, en precies dat moeten de leerlingen nu ook bij hun eigen werk doen. Ze kiezen een verschijnsel, schrijven hun model eerst op een kaart en bouwen het in kleine stappen, met een berekening op papier ernaast.
 
@@ -10,8 +10,8 @@ Drie programma's berekenen hoe hard een parachutist valt voordat zijn scherm ope
 | **Niveau** | havo en vwo, met een eigen route bij de eisen |
 | **Duur** | 50 minuten (practicum, eerste van twee lessen van de eindopdracht) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R2.4 Proeven doen met een simulatie |
-| **Volgende les** | R2.6 Eindopdracht: een vraag uit een ander vak |
+| **Vorige les** | R2.4 Experimenteren met een simulatie |
+| **Volgende les** | R2.6 Eindopdracht: een vraag beantwoorden met je model |
 | **Voorkennis** | model, aanname en instelling (R1.1); toestand en modelregel (R1.2); de tijdstap en een model in een lus (R1.3); een model met toeval en een seed (R1.4); een run en een model naast metingen leggen (R2.1, R2.3); een eerlijke proef en een conclusie in drie delen (R2.4); `for` met `range` (D1.8) |
 
 **Wat deze les is.** Een practicum in twee delen: eerst de modelkaart en de handrekening op papier (opdracht 1 tot en met 3), dan het programma op de computer (opdracht 4). De klas ontdekt eerst dat je zonder controlefeit niet weet of een programma klopt. Het model afmaken (mijlpaal 2) is huiswerk; R2.6 begint met het aftekenen daarvan.
@@ -83,12 +83,7 @@ Bleek in het exit-ticket van R2.4 dat "in dit model" vaak ontbrak? Geef dan nu �
 
 **Slide 6, 5 minuten.** Het valschermmodel, drie stappen. Reken elke stap eerst hardop met de hand en vergelijk dan met het getal in het vakje. Bij klik 4 en 6 rekent de klas mee op het wisbordje. Help wie twijfelt met een vraag: "Wat weet je nu al?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 3 | "Eerst de toestand, dan de twee instellingen. Dat is de kaart." |
-| 4 | "De luchtweerstand is nul, want ik val nog niet. Dus 9,8." |
-| 6 | "0,0032 keer 9,8 keer 9,8 is ongeveer 0,31. 9,8 min 0,31 is 9,49. Erbij: 19,29." |
-| 8 en 9 | "Elke seconde wint hij minder, want de luchtweerstand groeit. Dit moet naar 55 gaan." |
+De zinnen per klik staan in de notities.
 
 Sluit af met: "Twee stappen op papier, dan het programma. Verschillen ze, dan zoek ik eerst waarom." Haakt iemand af, doe dan één stap nog eens op het bord in drie delen: oude snelheid, luchtweerstand, nieuwe snelheid. De getallen: 9,8, 19,3 en 27,9.
 
@@ -114,13 +109,13 @@ Wat een fout antwoord betekent:
 - Moment 3b, ja: de leerling verwart toestand en instelling.
 - Moment 4, A: laat een fout zitten die later groter wordt. B: gooit de controle weg. D: past het programma aan tot het klopt.
 
-**Mijlpaal 1, tijdens deel 1.** Teken af als de toestand één getal is dat per stap verandert, de instellingen namen en getallen hebben, het controlefeit iets is wat je zonder het model weet, en de handrekening van twee stappen klopt. Ontbreekt er iets, geef dan één opmerking en kom terug.
+**Mijlpaal 1.** Teken mijlpaal 1 af tijdens deel 1 en deel 2. Niemand wacht op jou: wie klaar is, gaat door met 4a. Dertig leerlingen zijn vijftien tweetallen. Reken op een minuut per tweetal; samen heb je 21 minuten. Teken af als de toestand één getal is dat per stap verandert, de instellingen namen en getallen hebben, het controlefeit iets is wat je zonder het model weet, en de handrekening van twee stappen klopt. Ontbreekt er iets, geef dan één opmerking en kom terug.
 
 ## Zelfstandig werken
 
-**Slide 13, 10 minuten: opdracht 1 tot en met 3, op papier.** Model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. De typer schrijft de kaart, de meelezer rekent mee; bij de handrekening wisselen ze. Wie klaar is, zet alvast de computer aan.
+**Slide 13, 10 minuten: opdracht 1 tot en met 3, op papier.** Model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. De typer schrijft de kaart, de meelezer rekent mee; bij de handrekening wisselen ze. Vast? Eerst een hint achter op het werkblad, dan de partner, dan jij. Wie klaar is, steekt de hand op en gaat door met 4a.
 
-**Slide 15, 11 minuten: opdracht 4a en 4b, op de computer.** Opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na 4b. Zie je een lus van honderd stappen zonder eerst één stap, zeg dan: "Laat de lus eerst drie keer draaien. Klopt dat met je handrekening?" Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
+**Slide 15, 11 minuten: opdracht 4a en 4b, op de computer.** Opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na 4b. Zie je een lus van honderd stappen zonder eerst één stap, zeg dan: "Laat de lus eerst drie keer draaien. Klopt dat met je handrekening?" Voor het einde stuurt de typer het bestand naar de partner. Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
 
 De volgorde is eerst voorspellen met de hand (opdracht 3), dan de code draaien en vergelijken (4a), dan het skelet aanvullen en de lus laten draaien (4b), dan de uitvoer aanpassen (4c) en naast het controlefeit leggen (4d). De eerste twee minuten van elk deel werkt het tweetal zonder hulp. Begin bij wie bij controle 2 of 3 fout zat; geef die het makkelijkste model, D (sparen). Vraag bij de handrekening "Hoe controleer je dat?" en bij het programma "Wat is je volgende stap?".
 
@@ -131,6 +126,8 @@ De volgorde is eerst voorspellen met de hand (opdracht 3), dan de code draaien e
 | 3 | Twee stappen met de hand | in de les | in de les |
 | 4 | Het programma | a en b in de les, c en d thuis | a en b in de les, c en d thuis |
 | 5 | Staafjes en een tweede controlefeit | extra | extra |
+
+Kiest een tweetal B of C, dan rekent het met de getallen van het werkblad, niet met die van de slides. Anders is de kaart overgeschreven.
 
 **Huiswerk:** opdracht 4c en 4d, zodat mijlpaal 2 af is. Havo ongeveer 30 minuten, vwo ongeveer 35. Wie thuis geen computer heeft, schrijft de code op papier en rekent vijf stappen met de hand.
 
@@ -170,7 +167,7 @@ Vooruitblik (laatste minuut): "Aan het begin van de volgende les laat je zien da
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (bewaren tot en met R2.6).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. Computers vanaf 0:35, met een Python-editor zoals Thonny. Alleen de standaardbibliotheek is nodig.
-- Bepaal vóór de les de inleverdatum van het verslag, bijvoorbeeld vijf schooldagen na R2.6. Je noemt hem bij slide 9 en de leerlingen schrijven hem op het werkblad.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (bewaren tot en met R2.6). Deel het pas uit bij slide 13: het verklapt wat een controlefeit is.
+- Per leerling een wisbordje, een stift en een briefje; voor jou een pen om af te tekenen. Een computer per tweetal vanaf 0:35, met een Python-editor zoals Thonny. Alleen de standaardbibliotheek is nodig.
+- Bepaal vóór de les de inleverdatum van het verslag, bijvoorbeeld vijf schooldagen na R2.6. Je noemt hem bij slide 9; bij slide 13 schrijven de leerlingen hem op het werkblad.
 - Een springer zonder open scherm haalt ongeveer 55 m/s, zo'n 200 km/u (The Physics Factbook, "Speed of a Skydiver (Terminal Velocity)", https://hypertextbook.com/facts/1998/JianHuang.shtml, geraadpleegd 2026-12-08). De modelwaarden g = 9,8 en c = 0,0032 zijn gekozen, niet gemeten. Model E is een vereenvoudiging en geen medisch advies.
