@@ -12,8 +12,8 @@ layout: cover
 In 2+3*4 staan geen haakjes. Wat gaat eerst?
 
 <!--
-Les B4.2. Vorige les: B4.1 Een taal met regels. Volgende les: B4.3 Een grammatica opschrijven: syntaxdiagram en BNF.
-Klaarleggen: wisbordjes en stiften, werkblad B4.2 (één per leerling), exit-tickets, kladpapier voor het tekenen van bomen (slide 4), een computer met Python voor slide 13.
+Les B4.2. Vorige les: B4.1 Wat is een grammatica? Volgende les: B4.3 Een grammatica opschrijven: syntaxdiagram en BNF.
+Klaarleggen: wisbordjes en stiften, werkblad B4.2 (één per leerling, pas uitdelen bij slide 15), exit-tickets, kladpapier voor het tekenen van bomen (slide 4), een computer met Python voor slide 13.
 -->
 
 ---
@@ -215,6 +215,7 @@ clicks: 8
 />
 
 <!--
+Vóór klik 1: "Stel, je vervangt steeds het meest rechtse hoofdletterwoord. Krijg je dan een andere boom?" Na klik 8: nee, de stappen staan in een andere volgorde, de boom is dezelfde.
 UITLEG stap 2 (0:20 tot 0:25). Eén nieuw idee: elke regeltoepassing hangt kinderen onder één knoop. Klik per stap; de gele knoop is de plek die net is vervangen.
 Per klik zeg ik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM krijgt drie kinderen: TERM, plus, SOM. Klik 3: de 2 is een blad: daar valt niets meer te vervangen. Klik 5: TERM krijgt drie kinderen, het sterretje is een blad.
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
@@ -222,7 +223,6 @@ Voor elke klik voorspelt de klas welke knoop opengaat. Ze letten op wat er onder
 Verbinding: dezelfde acht stappen als op slide 8, nu als boom (van afleiding naar boom).
 Dan de vraag: "Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
 Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad (een terminal). Nieuw ten opzichte van B2.3: een knoop heeft hier drie kinderen, en hun volgorde is de volgorde van het woord.
-Vóór klik 1: "Stel, je vervangt steeds het meest rechtse hoofdletterwoord. Krijg je dan een andere boom?" Na klik 8: nee, de stappen staan in een andere volgorde, de boom is dezelfde.
 -->
 
 ---
@@ -285,7 +285,7 @@ Expression(
 ```
 
 <!--
-UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Ik voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), voor dit woord is de vorm dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
+UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Ik voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), maar voor dit woord is de vorm dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
 Ik lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
 Typ ik 2+*3, dan krijg ik een SyntaxError: Python kan geen boom maken.
 De klas voorspelt eerst of de boom op die van slide 10 lijkt en let op welk stuk dieper hangt. Een leerling verklaart waarom 3 maal 4 rechts hangt.
@@ -326,7 +326,7 @@ Werkblad opdracht 1. Wat wordt eerst uitgerekend? Schrijf het op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:33 tot 0:38), doel 1 en 2. Werkblad opdracht 1. Ik doe de eerste drie stappen op het bord (de eerste drie regels van de afleiding staan al op het werkblad), de tweetallen maken de afleiding af (wij doen), daarna tekent iedereen de boom alleen (jij doet).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:33 tot 0:38), doel 1 en 2. Deel nu het werkblad uit, opdracht 1. Ik doe de eerste drie stappen op het bord (de eerste drie regels van de afleiding staan al op het werkblad), de tweetallen maken de afleiding af (wij doen), daarna tekent iedereen de boom alleen (jij doet).
 Controle: wisbordje met wat eerst rekent. Daarna klik ik het antwoord. Wie 4 + 2 of 2 + 4 schrijft, haalt twee getallen bij elkaar die in de boom geen buren zijn. Wie 18 antwoordt (3 * (2 + 4)), rekent 2 + 4 eerst: terug naar de boom.
 Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdracht 2).
 -->
@@ -338,7 +338,7 @@ Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdrach
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 2, 3 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -351,7 +351,7 @@ Thuis: wat niet af is. Vwo ook 5c.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst klassikaal het kortere woord 5*6 op het bord.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7).
 Wie bij controle 4 fout had, doet eerst met mij 5*6 op het bord. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 en 7 zijn extra (7 heeft een computer nodig).
 -->
 
@@ -374,7 +374,7 @@ layout: end
 
 # Dezelfde regels, een ander plaatje
 
-Volgende les: syntaxdiagrammen en BNF
+Volgende les: een grammatica opschrijven
 
 <!--
 AFSLUITING (0:49). Vooruitblik op B4.3: regels kun je ook tekenen als een route en op een andere manier opschrijven. En we kijken naar de echte regels van Python.
