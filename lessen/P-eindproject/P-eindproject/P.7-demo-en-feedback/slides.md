@@ -12,7 +12,7 @@ layout: cover
 Werkt je programma ook als jij niets zegt?
 
 <!--
-VOORAF. Les P.7. Vorige les: bouwronde 2 (P.6). Volgende les: bouwronde 3, feedback verwerken (P.8).
+VOORAF. Les P.7. Vorige les: verder bouwen en testen (P.6). Volgende les: feedback verwerken (P.8).
 Klaarleggen: de koppeling van de groepen in paren (en wie in ronde 1 en ronde 2 laat zien), de opdrachtkaart van elke groep (werkblad opdracht 1, huiswerk van P.6), werkblad P.7 (één per leerling), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met wie de echte gebruiker van elke groep is en of die er is.
 Ik zet de tafels klaar: per paar groepen één computer met het programma van de groep die laat zien, de kijkers erachter of ernaast.
 Het voorbeeldprogramma in deze les is de voorraadhulp van de kantine (gebruiker: Dewi, de kantinebeheerder).
