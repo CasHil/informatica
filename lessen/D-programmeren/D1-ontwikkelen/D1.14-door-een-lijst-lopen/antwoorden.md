@@ -259,7 +259,7 @@ De uitvoer is elke keer anders. Het aantal zessen ligt meestal tussen de 10 en d
 
 **d.** (I) Tot en met de een na laatste index: `range(len(worpen) - 1)`.
 
-**e.** (I) Bij de laatste index bestaat `worpen[i + 1]` niet. Is de laatste worp een 6, dan krijg je een `IndexError`. Is de laatste worp geen 6, dan slaat Python bij `and` de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren. Drie zessen achter elkaar tellen in dit programma als twee paren.
+**e.** (I) Bij de laatste index bestaat `worpen[i + 1]` niet. Is de laatste worp een 6, dan krijg je een `IndexError`. Is de laatste worp geen 6, dan slaat Python bij `and` de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren.
 
 ## Exit-ticket
 

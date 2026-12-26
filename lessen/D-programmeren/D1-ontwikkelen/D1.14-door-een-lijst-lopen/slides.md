@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Elk element één keer langs
+# Door een lijst lopen
 
-Door een lijst lopen
+Hoeveel moet je onthouden om het grootste getal te vinden?
 
 <!--
 VOORAF. Les D1.14. Vorige les: lijsten (D1.13). Volgende les: tekst als rij tekens (D1.15).
@@ -46,7 +46,7 @@ clicks: 9
 
 # Wat is het grootste getal?
 
-Je ziet één kaart tegelijk. Op je wisbordje staat steeds één getal.
+Je ziet één kaart tegelijk. Op je wisbordje mag maar één getal staan.
 
 <Kaarten :getallen="[4, 9, 2, 7, 12, 5, 11, 3]" :markeer="[4]" uitkomst="Het grootste getal is 12." />
 
@@ -64,7 +64,7 @@ clicks: 9
 
 # Hoeveel kaarten zijn hoger dan 5?
 
-Dezelfde regel: één getal op je wisbordje.
+Weer mag er maar één getal op je wisbordje.
 
 <Kaarten :getallen="[3, 8, 6, 2, 9, 5, 7, 1]" :markeer="[1, 2, 4, 6]" uitkomst="Vier kaarten zijn hoger dan 5." />
 
@@ -96,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: een for-lus met de hand
-- Bepalen: totaal, aantal of grootste
-- Kiezen: de lus die de lijst verandert
+- Een for-lus met de hand volgen
+- Een totaal, aantal of grootste bepalen
+- De juiste lus kiezen om te veranderen
 
 </Stagger>
 
@@ -136,7 +136,8 @@ const stappenF = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: for kan over een lijst lopen. De lusvariabele krijgt elke ronde het volgende element, van voor naar achter.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Bij elke ronde dezelfde twee vragen: "Welk element is aan de beurt?" "Wat zit er nu in cijfer?"
+Ik speel de computer, één klik per denkstap.
+Klik 1: "Een lijst met drie elementen." Klik 2: "for cijfer in cijfers: voor elk cijfer in de lijst cijfers. Het eerste is aan de beurt. Ik stop 7 in het vakje cijfer." Klik 3: "Het blok: in cijfer zit 7. Die print ik." Klik 4: "Terug naar boven. cijfer wordt 4. In de lijst staat de 7 nog." Klik 5: "Het blok, nu met 4." Klik 6 en 7: "Het derde element: 9. Het blok, met 9." Klik 8: "Er is geen element meer, dus de lus is klaar. Ik hoef nergens te zeggen hoe lang de lijst is." Klik 9: "Verder onder het blok." Bij elke ronde dezelfde twee vragen: "Welk element is aan de beurt?" "Wat zit er nu in cijfer?"
 Voor klik 2: "Wat komt er in het vakje cijfer?" Voor klik 4 zegt de klas het hardop. Voor klik 8: "En nu?"
 De klas let op wat er in cijfer zit; een leerling verklaart waarom het vakje elke ronde verandert. De link met D1.8 (verbinding): bij for i in range(3) kreeg i de getallen van range. Nu krijgt cijfer de elementen van de lijst. In cijfer zit het element zelf, niet de index.
 De namen: de lijst heet cijfers (meervoud), de lusvariabele cijfer (enkelvoud). Dat is een gewoonte die de code leesbaar maakt; Python vindt elke naam goed.
@@ -253,7 +254,8 @@ const stappenG = [
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:23 tot 0:26). Eén nieuw idee: het vakje onthoudt het grootste tot nu toe, en verandert alleen als het nieuwe element groter is. Dit is de eerste ronde van het kaartspel.
-Per element één klik: de for en de if samen. Bij elk element dezelfde vraag, de klas zegt mee: "Groter dan wat ik heb?"
+Per element één klik: de for en de if samen.
+Klik 1: "De eerste vier kaarten van het spel." Klik 2: "Wat schreef je bij de eerste kaart op? Die kaart zelf. Dus grootste begint met het eerste element: 4." Klik 3: "getal is 4. Groter dan wat ik heb? Nee." Klik 4: "getal is 9. Groter? Ja: grootste wordt 9." Klik 5 en 6: "2 is niet groter. 12 wel: grootste wordt 12." Klik 7: "De elementen zijn op. Op mijn bordje staat het grootste van de hele lijst." Bij elk element dezelfde vraag, de klas zegt mee: "Groter dan wat ik heb?"
 Voor klik 2: "Wat schreef jij op je bordje bij de eerste kaart?" Die kaart zelf. Daarom begint grootste met getallen[0].
 Na klik 7: "Waarom begin ik niet met grootste = 0?" Bij een lijst met alleen negatieve getallen (temperaturen onder nul) is 0 groter dan alles, en dan print het programma 0, een getal dat niet eens in de lijst staat.
 De eerste ronde vergelijkt het eerste element met zichzelf. Dat is één vergelijking te veel en het kan geen kwaad.
@@ -291,7 +293,7 @@ for getal in rij:
     getal = getal + 1
 print(rij)`
 const stappenN = [
-  { regel: 1, rijen: { rij: [7, 4] }, zeg: 'Ik wil elk element 1 hoger maken.' },
+  { regel: 1, rijen: { rij: [7, 4] }, zeg: 'Ik wil elk element 1 hoger maken. Schrijf op: wat print regel 4?' },
   { regel: 2, vars: { getal: 7 }, wijs: { rij: 0 }, zeg: 'Het eerste element. In het vakje getal komt 7: de waarde, een kopie.' },
   { regel: 3, vars: { getal: 8 }, zeg: 'getal wordt 8. Kijk naar de lijst: daar staat nog steeds 7.' },
   { regel: 2, vars: { getal: 4 }, wijs: { rij: 1 }, zeg: 'Het volgende element: getal wordt 4. De 8 is weg.' },
@@ -307,6 +309,7 @@ const stappenN = [
 <!--
 UITLEG stap 4 (0:28 tot 0:30). Eerst voorspellen, hardop: "Wat print regel 4?" De meesten zeggen [8, 5]. De klas let op het losse vakje en de lijst; een leerling verklaart daarna waarom de lijst niet verandert.
 Dan klikken. Bij klik 3 gaat het om het beeld: het losse vakje getal wordt 8, het vakje in de lijst blijft 7.
+Klik 2: "In het vakje getal komt 7: een kopie." Klik 3: "getal wordt 8. In de lijst staat nog steeds 7." Klik 6: "De lijst is niet veranderd."
 De lusvariabele is een eigen vakje. Er gaat een waarde in, er loopt geen draadje terug naar de lijst. Dat is hetzelfde als de parameter x in D1.12: daar bleef score ook 10.
 "Hoe verander je een vakje van de lijst wel?" Met de naam van de lijst en de index: rij[0] = ... Dan moet de lus dus indexen leveren. Volgende slide.
 -->
@@ -335,6 +338,7 @@ const stappenW = [
 
 <!--
 UITLEG stap 4, vervolg (0:30 tot 0:31). Eén nieuw idee: range(len(rij)) levert alle indexen van de lijst. Met de index kun je bij het vakje zelf, om het te lezen en om het te veranderen.
+Klik 1: "De lengte is 2. range(2) levert 0 en 1: precies de indexen." Klik 2 en 3: "i is een index. Daarmee kan ik bij het vakje zelf." Klik 5: "Nu is de lijst veranderd."
 Beide stukken zijn bekend: range uit D1.8, len uit D1.13. Nieuw is de combinatie. range(2) levert 0 en 1, en dat zijn de indexen van een lijst met twee elementen. Daarom komt tellen vanaf 0 zo goed uit.
 De regel om te kiezen: heb je alleen de elementen nodig, dan for getal in rij. Heb je de index nodig, om te veranderen of om de plek te weten, dan for i in range(len(rij)).
 -->
@@ -367,9 +371,9 @@ clicks: 1
 
 # Samen: vul de spoortabel in
 
-Werkblad opdracht 1. Per ronde één regel in de tabel.
+Pak werkblad opdracht 1. Vul per ronde één regel in.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
+<div v-click>
 
 Opdracht 1c: schrijf de kolom snelste op je wisbordje.
 
@@ -392,6 +396,8 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 7
+
+Thuis havo: 3d, 4a tot en met 4d en 6. Thuis vwo: 4d, 4e, 5 en 6.
 
 <Timer :minuten="8" />
 
