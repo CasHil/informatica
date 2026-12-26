@@ -236,7 +236,7 @@ Mijlpaal 1: ik teken af als drie dingen klaar zijn: de schets, de gegevens met d
 # Deel 2: maatregelen en wat er overblijft
 
 - Bij je hoogste risico's: techniek en organisatie
-- Schrijf de grens en het restrisico
+- Schrijf de grens en per risico het restrisico
 - Kies verkleinen of accepteren
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -261,7 +261,7 @@ Tijdbewaking: bij 0:34 zeg ik "Je moet nu twee maatregelen hebben" en bij 0:38 "
 
 - Elk risico heeft reden, score en soort
 - Elke maatregel heeft een grens
-- Je restrisico noemt wat blijft
+- Bij elk risico staat wat er overblijft
 - Je kunt elke keuze uitleggen
 
 <Timer :minuten="5" />
@@ -286,7 +286,7 @@ EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met n
 2. Doel 2 (kiezen): een technische en een organisatorische maatregel die aan dat risico gekoppeld zijn.
 3. Doel 3 (beoordelen): een restrisico met een nieuwe score, en verkleinen of accepteren met een reden.
 4. Planning: wat blijft voor thuis (in minuten). Ik gebruik het om de planning te bewaken.
-Na de les noteer ik per antwoord het percentage. Is bij vraag 1, 2 of 3 minder dan 80% goed, dan begin ik M3 en M4 met een voorbeeld op het bord van wat daar misging.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 1, 2 of 3 minder dan 80% goed, dan stuur ik de klas voor M3 een voorbeeld van wat daar misging.
 -->
 
 ---

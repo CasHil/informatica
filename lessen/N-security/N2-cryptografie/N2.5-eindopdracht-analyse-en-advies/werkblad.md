@@ -128,7 +128,7 @@ Kies minstens twee soorten techniek uit het advies en leg uit waarom (havo: éé
 | | | | |
 | | | | |
 
-Restrisico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg en score (laag, midden of hoog)?
+Restrisico per risico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg en score (laag, midden of hoog)?
 
 ............................................................................................................
 
