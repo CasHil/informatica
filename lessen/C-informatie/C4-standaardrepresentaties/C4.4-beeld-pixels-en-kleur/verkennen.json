@@ -20,7 +20,7 @@
       "Dezelfde 64 bits, nu in rijen van 7. Dat zijn 10 rijen, met op de laatste rij maar één bit. Het plaatje loopt scheef en klopt niet meer.",
       "Dezelfde 64 bits in rijen van 9: 8 rijen, met op de laatste rij weer maar één bit. Het plaatje is op een andere manier scheef."
     ],
-    "intro": "Hier staat een rij van 64 bits van een zwart-witplaatje: een 1 is donker, een 0 is licht. Klik op **Volgende**: de bits komen in rijen van 8, en daarna in andere breedtes.",
+    "intro": "Zit er een plaatje in deze 64 bits? Een 1 is donker, een 0 is licht. Klik op **Start**: de bits komen in rijen van 8, en daarna in andere breedtes.",
     "opdrachten": [
       {
         "vraag": "Klik naar het plaatje met breedte 8. Wat zie je?",
@@ -59,7 +59,7 @@
       "4 bits per pixel: 16 tinten. De bol gaat al vrij zacht over in de schaduw.",
       "8 bits per pixel: 256 tinten. Het verloop is vloeiend, je ziet geen ringen meer."
     ],
-    "intro": "Een bol wordt van linksboven belicht. Klik op **Volgende**: de bol wordt opgeslagen met steeds meer bits per pixel, en rechts staat hoeveel tinten dat zijn.",
+    "intro": "Wat verandert er als een pixel meer bits krijgt? Je ziet een bol die van linksboven wordt belicht. Klik op **Start**: rechts staat hoeveel tinten het zijn.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel tinten geven 2 bits? En 3 bits? Controleer het met de stappen.",
@@ -101,10 +101,10 @@
       "Blauw licht erbij. Groen en blauw geven samen cyaan, rood en blauw geven magenta, en waar alle drie overlappen is het wit.",
       "De namen van de mengkleuren: geel, cyaan, magenta en in het midden wit. Waar geen enkele lamp schijnt, is het zwart."
     ],
-    "intro": "Drie lampen schijnen rood, groen en blauw licht op een donkere ondergrond. Klik op **Volgende**: er komt steeds een lamp bij. Kijk wat er gebeurt waar het licht overlapt.",
+    "intro": "Welke kleur krijg je als je gekleurd licht mengt? Drie lampen schijnen op een donkere ondergrond. Klik op **Start**: er komt steeds een lamp bij.",
     "opdrachten": [
       {
-        "vraag": "Voorspel: welke kleur krijg je waar rood en groen licht overlappen? Klik daarna op **Volgende**.",
+        "vraag": "Voorspel: welke kleur krijg je waar rood en groen licht overlappen? Klik daarna op **Start**.",
         "antwoord": "Geel. Bij licht tel je kleuren op, dat is dus niet hetzelfde als verf mengen."
       },
       {
@@ -141,7 +141,7 @@
         "uitleg": "Dezelfde drie bytes als zes tekens met een `#` ervoor, zoals `#FF0000` voor rood. Twee tekens per kleur."
       }
     ],
-    "intro": "Elke kleur is drie getallen van 0 tot en met 255: **rood**, **groen** en **blauw**. Op drie assen vormen ze een kubus, en elke kleur is een punt erin. Schuif aan de schuifjes, of sleep om de kubus te draaien.",
+    "intro": "Hoe maak je elke kleur met drie getallen? De getallen zijn **rood**, **groen** en **blauw**, van 0 tot en met 255. Schuif aan de schuifjes of sleep de kubus rond.",
     "opdrachten": [
       {
         "vraag": "Hoeveel bytes kost één kleur, en hoeveel verschillende kleuren passen er in de kubus?",
@@ -157,7 +157,7 @@
       },
       {
         "vraag": "Geel is 255, 255, 0. Wat moet je veranderen om naar wit te gaan, en waar zie je dat in de kubus?",
-        "antwoord": "Blauw van 0 naar 255. Blauw van 0 naar 255. Het punt schuift evenwijdig aan de blauwe as, van de gele hoek naar de witte hoek."
+        "antwoord": "Blauw van 0 naar 255. Het punt schuift evenwijdig aan de blauwe as, van de gele hoek naar de witte hoek."
       }
     ],
     "kern": "Een kleur is drie bytes: rood, groen en blauw. Zwart is 0, 0, 0, wit is 255, 255, 255, en drie gelijke getallen geven grijs."
@@ -184,7 +184,7 @@
       "Grijs: 128, 128 en 128. Alle drie gelijk, dus een grijstint.",
       "Hoeveel kleuren zijn er in totaal? Elke byte heeft 256 waarden, dus 256 × 256 × 256 = 16 777 216 kleuren."
     ],
-    "intro": "Elke pixel krijgt zijn kleur uit drie getallen: hoeveel rood, groen en blauw licht hij geeft. Elk getal is een byte, van 0 tot en met 255. Klik op **Volgende** om vier kleuren met hun bytes te zien.",
+    "intro": "Hoe onthoudt een computer de kleur van één pixel? Je ziet drie getallen: rood, groen en blauw. Klik op **Start** om vier kleuren te zien.",
     "opdrachten": [
       {
         "vraag": "Kijk naar rood en geel. Welke getallen horen erbij?",
@@ -226,7 +226,7 @@
       "32 × 32 pixels: 1024 pixels. De lijnen zijn al een stuk gladder.",
       "64 × 64 pixels: 4096 pixels. Het gezichtje is scherp. Het blijft wel zwart-wit: meer pixels geeft niet meer kleuren."
     ],
-    "intro": "Hier staat steeds hetzelfde gezichtje, opgebouwd uit meer pixels. Klik op **Volgende**: het aantal pixels per rij en per kolom gaat omhoog.",
+    "intro": "Hoeveel pixels heb je nodig voor een scherp gezichtje? Hetzelfde gezichtje krijgt steeds meer pixels. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Begin bij 4 × 4. Hoeveel pixels zijn dat? Herken je het gezichtje?",
@@ -292,7 +292,7 @@
         ]
       }
     },
-    "intro": "Zonder compressie is een plaatje het aantal pixels keer het aantal bytes per pixel. Klik op **Volgende** en volg de som voor een scherm van 1920 × 1080. Daarna kun je de getallen veranderen.",
+    "intro": "Hoeveel bytes kost één volledig scherm? Je ziet een scherm van 1920 × 1080. Klik op **Start** en volg de som; daarna kun je de getallen veranderen.",
     "opdrachten": [
       {
         "vraag": "Reken het standaardvoorbeeld door. Hoeveel pixels heeft 1920 × 1080, en hoeveel bytes is het plaatje?",
@@ -344,7 +344,7 @@
         ]
       }
     },
-    "intro": "Links staat een tekening als vector: een beschrijving van vormen die de computer zelf tekent. Rechts staat dezelfde tekening als bitmap: een raster van pixels. Zoom in met **Volgende** of de schuifbalk en kijk naar de rand van de cirkel.",
+    "intro": "Wat blijft scherp als je ver inzoomt? Links staat een tekening uit vormen, rechts uit pixels. Klik op **Start** of schuif, en kijk naar de rand van de cirkel.",
     "opdrachten": [
       {
         "vraag": "Zoom in tot ×16. Welke kant blijft scherp en welke wordt blokkerig? Waarom?",
