@@ -12,9 +12,9 @@ Fietsdeel verhuurt fietsen met een app, en de klas vindt zes zwakke plekken. Wel
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | N2.4 Beveiliging organiseren: beleid, back-ups en oefenen |
 | **Volgende les** | geen in het havo-vwo-pad van dit thema; vwo kan daarna N2.6 (RSA) en N1.6 (testomgeving) los doen |
-| **Voorkennis** | risico = kans maal gevolg op een schaal van 1 tot 3, klassen laag, midden en hoog, en de vier manieren om met een risico om te gaan (N1.5); mens, techniek en organisatie als kwetsbaarheid (N1.4); versleuteling met een gedeelde sleutel, een sleutelpaar en hybride (N2.2); hash met zout en tweede stap (E2.3); handtekening, certificaat, passkey met uitdaging en antwoord (N2.3); 3-2-1, minste rechten, beleid en draaiboek (N2.4) |
+| **Voorkennis** | risico = kans maal gevolg op een schaal van 1 tot 3, klassen laag, midden en hoog, en de vier manieren om met een risico om te gaan (N1.5); mens (N1.4), techniek (N1.3) en organisatie (N2.4) als plek van een zwakke plek; versleuteling met een gedeelde sleutel, een sleutelpaar en hybride (N2.2); hash met zout en tweede stap (E2.3); handtekening, certificaat, passkey met uitdaging en antwoord (N2.3); 3-2-1, minste rechten, beleid en draaiboek (N2.4) |
 
-**Aansluiting.** Dit is de eindopdracht van het thema; alle woorden zijn bekend. Uit N1.1 komen activum, kwetsbaarheid en bedreiging, uit N1.4 de drie soorten (mens, techniek, organisatie). N1.5 levert de methode: kans en gevolg van 1 tot 3, risico is kans maal gevolg, de klassen en de vier keuzes.
+**Aansluiting.** Dit is de eindopdracht van het thema; alle woorden zijn bekend. Uit N1.1 komen activum, kwetsbaarheid en bedreiging, de drie soorten komen uit N1.4 (mens), N1.3 (techniek) en N2.4 (organisatie). N1.5 levert de methode: kans en gevolg van 1 tot 3, risico is kans maal gevolg, de klassen en de vier keuzes.
 
 N2.1 tot en met N2.4 leveren de maatregelen en de vier vragen. Eén woord is nieuw: restrisico. Het komt op slide 9 en wordt meteen gecontroleerd (controle 3).
 
@@ -60,7 +60,7 @@ Het langste stuk uitleg achter elkaar is 6 minuten: slide 7 tot en met 9 (route,
 
 - Goed: B, kans 3 en gevolg 2 geeft 6; de andere geven 2, 2 en 3. D kijkt alleen naar het gevolg, A of C naar één getal.
 - Minder dan 80% goed: reken twee voorbeelden voor op het bord. Dit is het gereedschap van de hele opdracht.
-- Vraag met een naamstokje: "Welke drie soorten kwetsbaarheid zijn er?" (mens, techniek, organisatie, N1.4). Die heb je nodig bij de kolom "Soort".
+- Vraag met een naamstokje: "Waar kan een zwakke plek zitten?" (in techniek: N1.3, bij mensen: N1.4, in de organisatie als een afspraak of oefening ontbreekt: N2.4). Die heb je nodig bij de kolom "Soort".
 
 ## Uitleg in kleine stappen
 
@@ -92,7 +92,7 @@ Iedereen antwoordt tegelijk; wacht minstens drie seconden. Ga pas verder bij ong
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Welk risico pak je eerst aan? | B (kans 3, gevolg 2) | voorkennis | Twee voorbeelden op het bord |
-| 2 | 10 | Welk antwoord scoort het hoogst bij maatregelen? | C (tweede stap voor beheerders en minste rechten, met grens) | 2 | De rubric openslaan: maatregelen, niveau 1 tegenover niveau 3 |
+| 2 | 10 | Welk antwoord krijgt de meeste punten voor maatregelen? | C (tweede stap voor beheerders en minste rechten, met grens) | 2 | De tabel op het werkblad erbij pakken, rij 3 en 4 |
 | 2b | 10 | Een passkey kost 50 euro per maand. Is dat de grens van de passkey? (wisbord ja/nee) | Nee: de grens is de aanval die nog doorkomt, zoals een kwijtgeraakte telefoon | 2 | Vraag: "Welke aanval komt er nog doorheen?" Kosten zijn een nadeel |
 | 3 | 11 | Welke zin is een goed restrisico? | D (een nepsite die ook de code vraagt: nu kans 2, gevolg 2) | 3 | Slide 9, klik 4: wat blijft er, met een nieuwe score en de keuze accepteren |
 | 4 | 12 | Na stap 1 en 2: schrijf op het bordje je eerste risico in vier delen (schrijf en toon) | plek, wat gebeurt er, soort, score die klopt met kans maal gevolg | 1 | Twee voorbeelden (plek 2 en 3 van Fietsdeel) en nog een bordje |
@@ -110,21 +110,23 @@ Jij deed de rij van Fietsdeel voor, controle 4 is het eerste eigen risico, en da
 
 | Mijlpaal | Wanneer | Wat je ziet | Wat je vraagt |
 | --- | --- | --- | --- |
-| M1 Toepassing en risico's | 0:29 | Een schets, de gegevens met de belangrijkste eigenschap, drie risico's met plek, soort, kans, gevolg met een korte reden, en score | "Waarom heeft dit risico deze score?" of "Welke soort is dit?" |
+| M1 Toepassing en risico's | 0:29 | Een schets, de gegevens met de belangrijkste eigenschap, twee risico's met plek, soort, kans, gevolg met een korte reden, en score | "Waarom heeft dit risico deze score?" of "Welke soort is dit?" |
 | M2 Maatregelen met grens | 0:40 | Minstens drie maatregelen met grens voor het hoogste risico en het tweede, minstens één technisch en één organisatorisch; restrisico begonnen | "Wat blijft er over bij deze maatregel?" of "Waarom deze en niet een andere?" |
 | M3 Ingeleverd | uiterlijk de afgesproken datum (stel hem aan het begin van de les vast) | Het complete advies op de afgesproken plek | Controle op de lijst |
 | M4 Uitleg | een moment dat jij kiest, twee minuten per leerling | Een rij van het eigen advies, uitleg met de vier vragen | Zie het beoordelingsmodel (regelvragen) |
 
-Loopt een leerling achter bij M1, zeg dan: "Eerst een schets en twee risico's, maatregelen komen daarna." Wie achterloopt bij M2, schrijft eerst drie maatregelrijen en maakt de rest thuis.
+Teken af tijdens het rondlopen: M1 vanaf 0:24, M2 vanaf 0:33. Kom je niet bij iedereen, controleer de rest dan op het ingeleverde werk. Dat kost de leerling geen punten. M4: reken op 60 minuten voor 30 leerlingen. Plan de gesprekken in een les waarin de klas zelfstandig werkt.
+
+Loopt een leerling achter bij M1, zeg dan: "Eerst een schets en één risico, maatregelen komen daarna." Wie achterloopt bij M2, schrijft eerst drie maatregelrijen en maakt de rest thuis.
 
 ## Zelfstandig werken
 
-**Slide 12 tot en met 14, 26 minuten.** Het advies is individueel, maar overleggen mag. Begin pas als controle 2, 3 en 4 goed gingen; zo niet, doe eerst een rij samen. Geen computer; papier is genoeg.
+**Slide 12 tot en met 14, 26 minuten.** Het advies is individueel, maar overleggen mag. Begin pas als controle 2 en 3 goed gingen; zo niet, doe eerst een rij samen. Geen computer; papier is genoeg.
 
 Op slide 12 staat:
 
-- Wat: in deel 1 een scenario, de schets en drie risico's; in deel 2 maatregelen met grens en het restrisico.
-- Hoe: alleen of met overleg. De eerste twee minuten loop je alleen rond.
+- Wat: in deel 1 een scenario, de schets en twee risico's; in deel 2 maatregelen met grens en het restrisico.
+- Hoe: alleen of met overleg. De eerste twee minuten werken zij zonder hulp en loop jij rond.
 - Hoe lang: tien minuten voor deel 1 en elf voor deel 2, met de timer.
 - Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: de controlelijst van stap 6, de uitleg van één rij, en daarna stap 7 (extra).
@@ -133,7 +135,7 @@ Op slide 12 staat:
 | --- | --- | --- |
 | 1 | Je werk plannen | 1 minuut |
 | 2 | Scenario kiezen, schets en gegevens | 3 minuten |
-| 3 | Drie risico's voor M1, ongeveer anderhalve minuut per rij; de rest thuis (havo vier, vwo vijf) | 4 minuten, na controle 4 |
+| 3 | Twee risico's voor M1, ongeveer anderhalve minuut per rij; de rest thuis (havo vier, vwo vijf) | 4 minuten, na controle 4 |
 | 4 | Drie maatregelen met grens voor M2, ongeveer drie minuten per rij | 9 minuten |
 | 5 | Techniek kiezen en het restrisico beginnen | 2 minuten, daarna thuis |
 | 6 | Controlelijst, logboek en uitleg voorbereiden | 5 minuten, thuis afmaken |
@@ -183,7 +185,7 @@ Een goed gesprek: de leerling noemt de vier vragen, legt de grens uit met een vo
 3. Wat blijft er over, met een nieuwe score? Verklein je nog of accepteer je het, en waarom? (doel 3)
 4. Hoeveel minuten denk je thuis nog nodig te hebben, en wat moet je nog doen?
 
-Tel na de les per vraag hoeveel procent goed is en noteer bij vraag 4 wie achterloopt. Is minder dan 80% goed bij vraag 1, 2 of 3, begin M3 en M4 dan met een voorbeeld van wat daar misging.
+Tel na de les per vraag hoeveel procent goed is en noteer bij vraag 4 wie achterloopt. Is minder dan 80% goed bij vraag 1, 2 of 3, stuur de klas dan voor M3 een voorbeeld van wat daar misging.
 
 **Slide 16, 1 minuut.** Noem de plek en de datum van M3 en zeg dat het gesprek volgt op een moment dat jij kiest. Het thema is hiermee af; vwo kan N2.6 (RSA) en N1.6 (testomgeving) los doen.
 
