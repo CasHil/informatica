@@ -12,7 +12,7 @@ layout: cover
 Een boek heeft twee auteurs. Waar laat je die?
 
 <!--
-Les H2.1. Vorige les: H1.6 Regels bewaken (sleutels en beperkingen). Volgende les: H2.2 Welke soort database past bij welke toepassing?
+Les H2.1. Vorige les: H1.6 Sleutels en regels, fouten in een database tegenhouden. Volgende les: H2.2 Welke soort database past bij welke toepassing?
 Ik leg klaar: wisbordjes en stiften, kladpapier of kaartjes (drie per tweetal), werkblad H2.1 (één per leerling) en exit-tickets.
 Voor opdracht 5 (huiswerk) staan boeken.json en leesclub.py in deze map. Ik zet ze klaar in de leeromgeving.
 -->
