@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url'
 import { visVan } from './vis-data.mjs'
 import { bouwVis } from './vis-bouw.mjs'
 import { kiesChromium } from './chromium.mjs'
+import { MIN_PX, kleineWijziging, layoutFouten, onderschriftFouten, telefoonFouten, telefoonStappen } from './vis-test-regels.ts'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
@@ -80,10 +81,6 @@ const hier = dirname(fileURLToPath(import.meta.url))
 const CONTRAST = readFileSync(join(hier, 'contrast.js'), 'utf8')
 const METING = stripTypeScriptTypes(readFileSync(join(hier, 'vis-meting.ts'), 'utf8'))
 const contrastFouten = async (pg, waar) => (await pg.evaluate(CONTRAST)).map((c) => `contrast ${c.ratio}:1, nodig ${c.nodig}:1 (${waar}): "${c.tekst}" ${c.fg} op ${c.bg}, ${c.px}px, in ${c.doel}`)
-const layoutFouten = (m, waar) => [
-  ...(m.botsing.length ? [`tekst over tekst (${waar}): ${m.botsing.join(', ')}`] : []),
-  ...(m.afgesneden.length ? [`tekst afgesneden (${waar}): ${m.afgesneden.join(', ')}`] : []),
-]
 const meetIndeling = (pg) => pg.evaluate(() => window.visMeting.indeling())
 const adresVan = (v) => `http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`
 
@@ -98,20 +95,6 @@ async function druk(pg, keer) {
 }
 
 const TELEFOON = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }
-const MIN_SCHAAL = 0.7
-const MIN_PX = 11
-
-const telefoonFouten = (m) => [
-  m.pagina > 1 && `de pagina schuift ${m.pagina}px opzij`,
-  m.schaal < MIN_SCHAAL && `dia moet ${m.breed}px breed, schaal ${m.schaal.toFixed(2)} (nodig ${MIN_SCHAAL}, dus hoogstens ~475px). Steekt uit bij 475px: ${m.uit.join(', ') || '?'}`,
-  m.tik.length > 0 && `tikdoel kleiner dan 24×24px: ${m.tik.join(', ')}`,
-  m.klein && `tekst ${m.klein.px}px (minstens ${MIN_PX}px): "${m.klein.tekst}" in ${m.klein.cls}`,
-].filter(Boolean)
-
-const telefoonStappen = (v) => (v.stappen
-  ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].toSorted((x, y) => x - y)
-  : [0])
-
 async function telefoon(v, naam) {
   const ctx = await browser.newContext(TELEFOON)
   const pg = await ctx.newPage()
@@ -119,7 +102,7 @@ async function telefoon(v, naam) {
   try {
     await open(pg, v)
     let nu = 0
-    for (const s of telefoonStappen(v)) {
+    for (const s of telefoonStappen(v, kiek)) {
       if (s > nu) {
         await druk(pg, s - nu)
         nu = s
@@ -181,8 +164,6 @@ async function toetsStappen(pg, v, naam) {
   return uit
 }
 
-const kleineWijziging = (w) => (/^-?\d+(\.\d+)?$/.test(w.trim()) ? String(Number(w) + 1) : w.split(',').slice(0, -1).join(',') || w)
-
 async function toetsInstellingen(pg, v, naam) {
   const velden = await pg.$$('.vk-veld input[type=number], .vk-veld input[type=text]')
   if (!velden.length) return []
@@ -199,12 +180,6 @@ async function toetsInstellingen(pg, v, naam) {
   if (ongeldig) uit.push(`${ongeldig} instelling(en) weigeren een kleine wijziging (min/max te krap?)`)
   await pg.screenshot({ path: join(shots, `${naam}_zelf.png`), fullPage: true })
   return uit
-}
-
-function onderschriftFouten(v) {
-  const nodig = (v.stappen ?? 0) + 1
-  if (!v.onderschriften || v.onderschriften.length === nodig) return []
-  return [`onderschriften: ${v.onderschriften.length} teksten, maar er zijn ${nodig} stappen (stap 0 telt mee)`]
 }
 
 async function toetsPagina(v) {
