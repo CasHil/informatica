@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R1.5 Hoe gevoelig is het model?"
+title: "R1.5 Hoe gevoelig is een model?"
 info: Informatica vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
 ---
 
-# Hoe gevoelig is het model?
+# Hoe gevoelig is een model?
 
-Welke getallen in een model tellen echt mee
+Welke meetfout doet het meeste kwaad?
 
 <!--
 Les R1.5 (alleen vwo). Vorige les in het thema: R1.4 (toeval in een model). Daarna volgt het thema met de simulaties van R2.
@@ -50,9 +50,9 @@ def simuleer(start, groei, maximum, dagen):
     return n
 ```
 
-Hier is `n` het aantal algen. Hoe voller de vijver, hoe minder groei.
+`n` is het aantal algen. Hoe voller, hoe minder groei.
 
-`simuleer(10, 0.5, 1000, 12)` geeft 656,05. Stel dat één meting **10% te hoog** is. Welke fout verandert het antwoord het meest?
+`simuleer(10, 0.5, 1000, 12)` geeft 656,05. Eén meting is **10% te hoog**. Welke fout telt het zwaarst?
 
 **A** start 11, **B** groei 0,55, **C** maximum 1100
 
@@ -131,7 +131,9 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-UITLEG stap 1, VOORDOEN (hardop denken) en CONTROLE 1 (0:12 tot 0:17). Eén nieuw idee: het recept voor één meting. Eén klik per stap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 weer zien en ga ik een klik terug.
+UITLEG stap 1, VOORDOEN (hardop denken) en CONTROLE 1 (0:12 tot 0:15). Eén nieuw idee: het recept voor één meting. Eén klik per stap. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 weer zien en ga ik een klik terug.
+Bij klik 1 zeg ik: "Eerst draai ik het model met de gemeten waarden. Dat is mijn basis: 656."
+Bij klik 4 zeg ik: "Afgerond: 18,2. Groei 10% hoger geeft 18,2% meer algen."
 Bij klik 2 zeg ik: "Ik verander maar één getal. Als ik er twee verander, weet ik niet meer wat welk effect deed."
 Bij klik 3 zeg ik: "Ik deel door de basis, niet door de nieuwe uitkomst. Het gaat om hoeveel het verandert ten opzichte van waar ik begon."
 Na klik 4 laat ik zien dat dit dezelfde 18,2 is als net in de grafiek. Wisbordvraag (controle 1, doel 1): "Een model geeft met de gewone waarden 400, en met 10% hogere groei 460. Is 460 de basis, ja of nee?" Goed is nee: 400 is de basis, 460 is de uitkomst na de verandering.
@@ -141,7 +143,7 @@ Na klik 4 laat ik zien dat dit dezelfde 18,2 is als net in de grafiek. Wisbordvr
 clicks: 1
 ---
 
-# Groei gaat van 200 naar 230. Hoeveel procent is dat?
+# De uitkomst gaat van 200 naar 230. Hoeveel procent hoger?
 
 <Keuze :opties="['15%', '30%', '30', '115%']" :goed="0" />
 
@@ -169,7 +171,7 @@ Het min-teken laat je weg: het gaat om de grootte.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: rangschikken en gebruiken. De gevoeligste instelling staat bovenaan: die meet je het nauwkeurigst, want een kleine fout daar telt het zwaarst.
-Een negatief percentage (instelling lager, uitkomst lager) is even gevoelig als een positief: groei 10% lager geeft 19,9% minder. Dat doen we op het werkblad.
+Een negatief percentage (instelling lager, uitkomst lager) is even gevoelig als een positief: groei 10% lager geeft 19,9% minder. Een daling zie je straks bij opdracht 1c.
 Ik vraag: "En de laatste? Waarom hoef je start niet zo nauwkeurig te meten?" Antwoord: een fout daar telt veel minder.
 -->
 
@@ -177,23 +179,23 @@ Ik vraag: "En de laatste? Waarom hoef je start niet zo nauwkeurig te meten?" Ant
 clicks: 1
 ---
 
-# Je mag één getal nauwkeuriger meten. Welke?
+# Een kraam: wat meet je het eerst nauwkeuriger?
 
-Je wilt het aantal algen na 12 dagen voorspellen.
+Elk getal is om de beurt 10% hoger gezet.
 
-<Keuze :opties="['start', 'groei', 'maximum', 'maakt niet uit']" :goed="1" />
+<Keuze :opties="['prijs: winst +6%', 'klanten: winst +8%', 'huur: winst −12%', 'maakt niet uit']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:18 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: B, groei, want die is op dag 12 het gevoeligst.
-Wie A kiest, denkt dat het beginstuk het meest telt, omdat het eerst komt. Wie C kiest, zoekt het "grootste" getal. Wie D denkt dat elke fout even zwaar telt: dan ga ik terug naar de grafiek van slide 4.
-Ik zeg erbij: dit geldt voor dag 12. Dat de dag ertoe doet, ontdekken we nu.
+CONTROLE 3 (0:18 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: C, want 12 is het grootst. Het min-teken zegt alleen de richting.
+Wie B kiest, vergeet dat het min-teken niet telt voor de volgorde. Wie A kiest, neemt de eerste. Wie D denkt dat elke fout even zwaar telt: dan ga ik terug naar de grafiek van slide 4.
+Ik zeg erbij: in de vijver geldt de volgorde voor dag 12. Dat de dag ertoe doet, ontdekken we nu.
 -->
 
 ---
 
 # En als je na 30 dagen kijkt?
 
-Welke instelling is dan het gevoeligst? Zeg het hardop tegen je buurman of buurvrouw.
+Welke instelling is dan het gevoeligst? Zeg je gok tegen je buur.
 
 <!--
 UITLEG stap 3 (0:20 tot 0:21). Eerst voorspelt de klas, dan kijken we. Geen wisbordje: twee of drie leerlingen noemen hun gok met de reden.
@@ -271,7 +273,8 @@ Opdracht 1 op het werkblad: gebruikers per week, met telkens één instelling 10
 | vertrek +10% | 2974 | ? |
 
 <!--
-BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 6. Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
+BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 6. Nu deel ik het werkblad uit, niet eerder: opdracht 2 verklapt de ontdekking.
+Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
 Na 1c schrijft de klas op het wisbordje: het percentage van vertrek (min 7,3) en de rangorde (groei, start, vertrek). Dit is CONTROLE 6 voor doel 1 en 2.
 Wie het verschil deelt door de nieuwe uitkomst (2974) gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, is goed voor de rangorde, maar niet voor de richting.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfstandig werken in.
@@ -279,24 +282,20 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfs
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 2, 4 en 5
-- De eerste twee minuten vraag je nog geen hulp
-- Vast? Eerst je buur, dan ik
+- Basis: 2 en 3. Verdieping: 2, 4, 5
+- Opdracht 2 samen, de rest alleen
+- Twee minuten zonder hulp. Vast? Hint, buur
+- Klaar? Opdracht 6, dan 7
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Opdracht 2 doe je met z'n tweeën. Klaar? Opdracht 6.
-
-</div>
+Thuis basis: 6. Thuis verdieping: 5 afmaken en 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de rest alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, het opstarten van de computer telt mee), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de rest alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, het opstarten van de computer telt mee), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 -->
@@ -305,8 +304,8 @@ Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 
 # Wat neem je mee uit deze les?
 
-1. Groei gaat van 50 naar 56. Hoeveel procent?
-2. Gevoeligst op dag 30: start, groei of maximum?
+1. De uitkomst gaat van 50 naar 56. Hoeveel procent hoger?
+2. Welke telt op dag 30 het zwaarst: start, groei of maximum?
 3. Na 12 dagen: 399 algen bij groei 0,4 en 870 bij groei 0,6. De groei ligt ertussen. Wat schrijf je op?
 
 <!--

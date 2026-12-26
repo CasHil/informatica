@@ -1,4 +1,4 @@
-# Antwoorden R2.6: Eindopdracht: een vraag uit een ander vak
+# Antwoorden R2.6: Eindopdracht: een vraag beantwoorden met je model
 
 Alle getallen zijn nagerekend met Python 3.15, met de modellen uit de antwoorden van R2.5 (model A met `random.seed(s)` voor s van 1 tot 20; de rest heeft geen toeval).
 
@@ -48,6 +48,10 @@ Opmerkingen bij de tabel:
 - **C:** met g = 3,7 (andere planeet, zelfde c) komt het model op 34,0 m/s, met g = 24,8 op 88,0 m/s. Een echte springer heeft op een andere planeet ook een andere luchtweerstand: een model dat dit negeert is een vereenvoudiging, geen waarheid.
 - **D:** het model heeft geen toeval, dus één run is genoeg. Wie toch herhaalt en ziet dat er steeds hetzelfde uitkomt, mag dat bij "herhaling" opschrijven.
 - **E:** het model is geen medisch advies. Het dal (het laagste uitvoerpunt in het laatste interval) is bij interval 8 gelijk aan 44,1 mg.
+
+## Opdracht 7 (extra)
+
+(I) Het antwoord hangt van het model af. Goed: de leerling voorspelt, probeert een waarde ver buiten de tabel en zegt of de conclusie nog klopt. Voorbeelden: bij model B met groei 2,5 en plaats 1000 springt het aantal heen en weer en gaat het boven de plaats uit. Bij model D met inleg 0 en rente 0 haalt het saldo nooit 3000.
 
 ## Een conclusie op de drie niveaus (model B)
 

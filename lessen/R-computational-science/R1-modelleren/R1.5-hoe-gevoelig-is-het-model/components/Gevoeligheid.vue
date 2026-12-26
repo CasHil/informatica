@@ -161,7 +161,7 @@ const stijlen = ['gev-alt-a', 'gev-alt-b', 'gev-alt-c']
 .gev-rechts { display: flex; flex-direction: column; gap: 14px; }
 .gev-rij {
   display: grid;
-  grid-template-columns: 26px 150px 1fr 74px;
+  grid-template-columns: 26px 180px 1fr 74px;
   align-items: center;
   column-gap: 8px;
 }

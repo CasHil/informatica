@@ -1,4 +1,4 @@
-# Antwoorden R1.5: Hoe gevoelig is het model?
+# Antwoorden R1.5: Hoe gevoelig is een model?
 
 Alle getallen zijn nagerekend met Python 3.13.
 
@@ -101,7 +101,27 @@ for stap in range(1, 31):
         break
 ```
 
+Zonder `break` kan het ook:
+
+```python
+x = 0.5
+y = 0.5001
+eerste = 0
+for stap in range(1, 31):
+    x = 3.9 * x * (1 - x)
+    y = 3.9 * y * (1 - y)
+    if abs(x - y) > 0.01 and eerste == 0:
+        eerste = stap
+print(eerste)
+```
+
 **c.** (I) Een verschil van 0,0001 groeit uit tot een groot verschil: na 22 stappen is het meer dan 0,01, rond stap 30 lijken x en y niet meer op elkaar. Een weermodel dat zo gevoelig is, kan maar een beperkte tijd vooruit. Met een betere thermometer kom je iets verder, maar ook een heel kleine meetfout wordt uiteindelijk groot.
+
+## Opdracht 7
+
+**a.** (T2) Kleiner: x en y komen allebei uit op 0,6 en het verschil verdwijnt.
+
+**b.** (I) Bij 3.6, 3.7, 3.8 of 3.9 wordt het verschil groter dan 0,01. Bij 2.5 of 3.2 niet. Of je ver vooruit kunt voorspellen, hangt af van het model: bij het ene verdwijnt een meetfout, bij het andere groeit hij.
 
 ## Exit-ticket
 
