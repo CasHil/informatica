@@ -86,23 +86,13 @@ Ging het mis, reken dan 2, 4, 8, 16 op het bord. Vraag daarna: "Welk probleem ui
 
 **Slide 7, 3 minuten: nakijken.** Eén klik per denkstap. De lijsten `gewichten` en `waarden` zijn de kolommen van slide 3.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Een rugzak is een lijst van nullen en enen. Een 1 betekent: dit voorwerp neem ik mee." |
-| 1 | "Ik loop één keer langs alle voorwerpen. Neem ik het mee? Dan tel ik de kilo's en de punten erbij. Acht voorwerpen, acht stappen." |
-| 2 | "Dan één vraag: is het te zwaar? Ja: min 1. Nee: de punten." |
+De zinnen per klik staan in de notities.
 
-Zeg de waarden van `gewicht` en `waarde` na elk voorwerp hardop. Zeg daarna: "Nakijken is snel, ook bij 1000 voorwerpen. De beste vinden is het probleem." Stel meteen moment 1 op het wisbordje: "Is '30 punten' een kandidaat van het rugzakprobleem, ja of nee?" (Nee: de keuze van voorwerpen is de kandidaat, 30 is de waarde.)
+Stel na de klikken moment 1 op het wisbordje: "Is '30 punten' een kandidaat van het rugzakprobleem, ja of nee?" (Nee: de keuze van voorwerpen is de kandidaat, 30 is de waarde.)
 
 **Slide 10, 5 minuten: kleuren.** Laat de klas eerst twee minuten werkblad opdracht 1a doen in tweetallen. Stel bij elke knoop dezelfde twee vragen: "Welke buren hebben al een kleur? Welke kleur is nog over?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin bij D: vier buren, de lastigste knoop. D krijgt 1." |
-| 2 | "A is buur van D, dus geen 1. A krijgt 2." |
-| 3 tot 6 | "B ligt naast D en A: alleen 3 is over." Zo verder voor E, F en G. |
-| 7 | "C ligt alleen naast A. Kleur 1 of 3 mag; ik kies 1." |
-| 8 | "H ligt naast A en C. Alleen 3. Klaar: nul botsingen." |
+De zinnen per klik staan in de notities.
 
 Vraag daarna opdracht 1b: "Kan het met twee kleuren?" Nee: A, B en D zijn elkaars buur. Opdracht 1c (figuur 2) hoort bij controle 4 op slide 11.
 
@@ -124,7 +114,7 @@ Wat een fout antwoord betekent:
 - Moment 1, Ja: de leerling verwart een kandidaat (de gekozen voorwerpen) met de uitkomst of waarde ervan.
 - Moment 2, A, C of D: een rekenfout of een vergeten voorwerp.
 - Moment 3, A: 2 · 20. B: 20 · 20. C: 2³⁰ onthouden.
-- Moment 4, D ("dat zie je pas na alles proberen"): de leerling denkt dat nakijken even moeilijk is als vinden. Dat is de kern van de les.
+- Moment 4, D ("eerst alles proberen"): de leerling denkt dat nakijken even moeilijk is als vinden. Dat is de kern van de les.
 - Moment 5, A: ziet "verdelen" en denkt aan een rugzak. Vraag: "Is er een gewicht of een waarde?"
 - Moment 6, situatie 2 niet G: verwart "veel gegevens" met moeilijk. Vraag: "Hoe zoek je in een gesorteerde lijst?"
 
@@ -144,8 +134,9 @@ Wat een fout antwoord betekent:
 | 4e | 25 knopen in minuten | klaar of huiswerk | klaar of huiswerk |
 | 5 | Waarom 2ⁿ, en helpt een vaste factor? | extra | in de les |
 | 6 | Python: de tijd meten | huiswerk | huiswerk |
+| 7 | Kleuren met twee kleuren (synthese) | extra | extra |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 4, 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Wie bij moment 4, 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -182,7 +173,7 @@ Na de les: vraag 1 goed … %, vraag 2: 59 049 … %, 30 … %, 100 … %, vraag
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met [figuur 1](figuur-1.svg) en [figuur 2](figuur-2.svg) (één per leerling).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met [figuur 1](figuur-1.svg) en [figuur 2](figuur-2.svg) (één per leerling). Deel het uit bij slide 10, na de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rugzak.py`](rugzak.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait in een paar seconden in elke Python 3-omgeving.
 - Slide 4 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

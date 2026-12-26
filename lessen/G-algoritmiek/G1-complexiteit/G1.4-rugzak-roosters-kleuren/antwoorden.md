@@ -77,6 +77,10 @@ Veelgemaakte fouten: 2 · 50 = 100 of 50² = 2500 in plaats van 2⁵⁰.
 2. (T1) 3¹⁰ = 59 049 (doel 2). Veelgemaakte antwoorden: 30 (10 × 3) en 100 (10²): keer drie met plus drie of een macht verward.
 3. (T2) Kleuren: de kinderen zijn knopen, een ruzie is een kant, de teams zijn kleuren (doel 3). Veelgemaakte antwoorden: rugzak ("verdelen over"), of geen van beide.
 
+## Opdracht 7 (extra)
+
+(I) Geef een knoop kleur 1, al zijn buren kleur 2, hun buren weer kleur 1, en zo verder. Een knoop die al een kleur heeft, controleer je alleen. Botsen twee buren, dan kan het niet: je had nergens iets te kiezen. Hangt de graaf niet aan elkaar, begin dan opnieuw in een los deel. Je bekijkt elke knoop en elke kant maar een paar keer, dus het werk groeit lineair met hun aantal. Met twee kleuren is dit dus geen moeilijk probleem, met drie kleuren kent niemand zo'n snelle methode.
+
 ## Controlemomenten (slides)
 
 - Moment 1 (slide 7): Nee, de lijst voorwerpen is de kandidaat en 30 is de waarde.

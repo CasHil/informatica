@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je kijkt na of een oplossing mag en telt hoeveel oplossingen er kunnen zijn.
+
 Je mag bij alle opdrachten een rekenmachine gebruiken.
 
 > **Afspraak.** Een computer kijkt 10⁹ kandidaten per seconde na. Een **kandidaat** is een mogelijke oplossing, goed of niet: een rugzak, een kleuring of een rooster.
@@ -14,11 +16,11 @@ Werk samen met je buur. Twee knopen met een lijn (kant) ertussen krijgen een and
 
 **a.** Geef elke knoop van figuur 1 een kleur, zonder botsingen. Schrijf het cijfer bij de letter.
 
-**b.** Kan het ook met twee kleuren? Welke drie knopen laten zien waarom niet?
+**b.** Kan het ook met twee kleuren? Schrijf de drie knopen op die laten zien waarom niet: ........
 
 ![Figuur 2: A2 betekent dat knoop A kleur 2 heeft](figuur-2.svg)
 
-**c.** In figuur 2 botsen twee knopen. Verander de kleur van één knoop, zodat er geen botsing meer is. Welke knoop krijgt welke kleur?
+**c.** In figuur 2 botsen twee knopen. Verander de kleur van één knoop, zodat er geen botsing meer is. Schrijf op: knoop ........ krijgt kleur ........
 
 ## Opdracht 2: rugzak, kleuren of geen van beide?
 
@@ -46,7 +48,7 @@ De rugzak mag hoogstens 10 kilo wegen.
 
 **b.** Je neemt de tent, het eten, de waterfles en het boek mee. Past dat?
 
-**c.** Je kijkt één rugzak na door elk voorwerp te bekijken: dat telt als één stap. Hoeveel stappen kost het als er 8 voorwerpen zijn? En bij 1000 voorwerpen?
+**c.** Je kijkt een rugzak na. Elk voorwerp bekijken is één stap. Hoeveel stappen zijn het bij 8 voorwerpen, en bij 1000?
 
 **d.** Hoe groeit het werk van nakijken met het aantal voorwerpen n?
 
@@ -58,7 +60,7 @@ Een rooster voor zes toetsen: wi (wiskunde), na (natuurkunde), sk (scheikunde), 
 
 **e.** Klopt dit rooster? Zo nee: wie heeft een probleem?
 
-**f.** Stel dat je bij elke leerling al zijn toetsen opzoekt in het rooster. Hoe vaak zoek je dan in totaal een toets op?
+**f.** Je controleert het rooster per leerling en zoekt elke toets van die leerling op. Hoe vaak zoek je in totaal een toets op?
 
 ## Opdracht 4: hoeveel kandidaten?
 
@@ -103,3 +105,26 @@ Je docent geeft je het bestand `rugzak.py`. Open het in je programmeeromgeving. 
 **c.** Hoeveel keer zoveel tijd kosten twee voorwerpen erbij, ongeveer? Klopt dat met je voorspelling?
 
 **d.** Schat hoe lang het programma over 24 voorwerpen doet. Draai het niet: reken het uit.
+
+## Opdracht 7: en met twee kleuren? (extra)
+
+Neem een grote graaf met duizend knopen. Je hebt nu maar twee kleuren. Bedenk een methode die snel zegt of het kan, zonder alles te proberen. Hoeveel werk kost jouw methode ongeveer?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke knoop heeft de meeste buren? Begin daar.
+- **Opdracht 1, hint 2.** Geef D kleur 1. Geef daarna A, een buur van D, een andere kleur.
+- **Opdracht 2, hint 1.** Is er een maximum en een opbrengst? Of zijn er dingen die niet samen mogen?
+- **Opdracht 2, hint 2.** Ken je al een snelle manier uit een eerdere les? Dan is het G.
+- **Opdracht 3, hint 1.** Tel bij a en b eerst alleen de kilo's op.
+- **Opdracht 3, hint 2.** Bij e: zoek per leerling de tijdsloten van zijn toetsen op. Staat er een tijdslot dubbel?
+- **Opdracht 4, hint 1.** Elk voorwerp erbij verdubbelt het aantal rugzakken.
+- **Opdracht 4, hint 2.** Bij d: deel door 10⁹ voor seconden, en daarna door 86 400 voor dagen.
+- **Opdracht 5, hint 1.** Hoeveel keuzes heb je voor het eerste voorwerp? En voor het tweede?
+- **Opdracht 5, hint 2.** Bij b: als A vastligt, hoeveel knopen mag je nog kiezen?
+- **Opdracht 6, hint 1.** Bij c: deel de tijd bij 18 voorwerpen door die bij 16.
+- **Opdracht 6, hint 2.** Bij d: van 18 naar 24 is drie keer twee erbij.
+- **Opdracht 7, hint 1.** Geef één knoop kleur 1. Welke kleur moeten zijn buren dan krijgen?
+- **Opdracht 7, hint 2.** Kleur daarna de buren van die buren. Wat merk je als het niet kan?
