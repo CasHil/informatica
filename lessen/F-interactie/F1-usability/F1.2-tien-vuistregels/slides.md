@@ -29,7 +29,7 @@ Denk aan de drie vragen van vorige les.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.1. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is A: je ziet niet wat je kunt doen. Wie B kiest, verwart het met "niets gebeurt na een tik". Wie C kiest, denkt aan een fout na een actie; hier is nog niets gedaan.
-Vervolgvraag: "Wat waren de drie voorbeelden van vorige les?" (formulier, pictogrammen, deur). Tweede vraag mondeling, uit E2.3: "Waarom bewaart een site een hash met zout en niet je wachtwoord zelf?" (bij een lek zijn de wachtwoorden niet direct te lezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
+Vervolgvraag: "Wat waren de drie voorbeelden van vorige les?" (formulier, pictogrammen, deur). Tweede vraag mondeling, uit E2.3 (sla hem over als de klas domein E nog niet had): "Waarom bewaart een site een hash met zout en niet je wachtwoord zelf?" (bij een lek zijn de wachtwoorden niet direct te lezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
 Brug: "Drie vragen is een ruwe sortering. Vandaag sorteren jullie zelf, en daarna vergelijken we met een onderzoeker."
 -->
 
@@ -104,7 +104,7 @@ clicks: 4
 <Tien groep="deur" />
 
 <!--
-VOORDOEN, hardop denken (0:13 tot 0:16). Per regel twee kliks: eerst het probleem (de klas schrijft nog niets), dan de naam van de regel.
+VOORDOEN, hardop denken (0:13 tot 0:16). Dit zijn probleem D en G. Per regel twee kliks: eerst het probleem (de klas schrijft nog niets), dan de naam van de regel.
 Klik 1: "Het handvat is een staaf. In de echte wereld pak je een staaf en trek je. Maar deze deur moet je duwen. Het probleem zit niet bij mij: de vorm zegt iets anders dan wat de deur doet. Welk soort probleem is dat? Het ontwerp spreekt niet de taal van de gebruiker."
 Klik 2: regel 2, Spreek de taal van de gebruiker. "Taal is hier niet alleen woorden. Het zijn ook vormen en gewoontes uit de echte wereld."
 Klik 3: "Er staat wel een bordje 'duwen'. Maar het is klein en tussen vier stickers. Wat belangrijk is, verdwijnt tussen wat onbelangrijk is. Dit is een ander soort probleem dan het handvat: niet 'het zegt iets verkeerds', maar 'er staat te veel'."
@@ -136,7 +136,7 @@ clicks: 8
 <Tien groep="formulier" />
 
 <!--
-BEGELEIDE INOEFENING (0:17 tot 0:22). Dit doen we samen. Bij de eerste klik van elke regel (het probleem) schrijft iedereen het nummer van de regel op het wisbordje, de tweetallen overleggen 10 seconden, daarna op mijn teken omhoog. Twijfelt een tweetal, dan vraag ik: "Gaat dit over wat je ziet, wat er gebeurt of wat je moet onthouden?" Dan klik ik: nummer en naam.
+BEGELEIDE INOEFENING (0:17 tot 0:22). Dit zijn probleem A, F, I en E. Dit doen we samen. Bij de eerste klik van elke regel (het probleem) schrijft iedereen het nummer van de regel op het wisbordje, de tweetallen overleggen 10 seconden, daarna op mijn teken omhoog. Twijfelt een tweetal, dan vraag ik: "Gaat dit over wat je ziet, wat er gebeurt of wat je moet onthouden?" Dan klik ik: nummer en naam.
 Probleem 1 (drie seconden niets): regel 1. Probleem 2 (Wissen wist alles): regel 3. Probleem 3 (elke datum mag): regel 5. Probleem 4 ("Fout 17"): regel 9.
 Het verschil tussen 5 en 9: 5 gaat over de fout voorkomen, 9 over wat je zegt als hij toch gemaakt is. Ik vraag: "Welke van de twee had het formulier moeten doen? Allebei."
 Verwarren veel leerlingen 3 en 5, dan zeg ik: bij 3 kun je terug na een fout, bij 5 komt de fout niet eens voor.
@@ -165,10 +165,11 @@ clicks: 8
 <Tien groep="pictogrammen" />
 
 <!--
-BEGELEIDE INOEFENING, jij doet (0:23 tot 0:28). Nu zonder mijn hulp bij de eerste klik: iedereen schrijft het nummer op het wisbordje voordat ik klik, tweetallen overleggen niet.
+BEGELEIDE INOEFENING, jij doet (0:23 tot 0:28). Dit zijn probleem B, H, J en C. Nu zonder mijn hulp bij de eerste klik: iedereen schrijft het nummer op het wisbordje voordat ik klik, tweetallen overleggen niet.
 Probleem 1 (twee gelijke kruisjes): regel 4. Probleem 2 (zes pictogrammen zonder naam): regel 6. Probleem 3 (vier tikken, elke keer): regel 7. Probleem 4 (pdf van 212 pagina's): regel 10.
 Bij regel 6 gaat het om onthouden. Wie 1 of 8 kiest, kijkt naar wat er op het scherm staat in plaats van wat de gebruiker moet onthouden.
 Regel 7 is voor experts: een beginner heeft geen last van vier tikken. Experts wel, elke dag.
+Voor wie snel is, vraag ik bij elk probleem: "Welke tweede regel kun je ook verdedigen?"
 -->
 
 ---
@@ -212,7 +213,9 @@ Een vuistregel is een regel die in de meeste gevallen klopt. Een wet klopt altij
 clicks: 1
 ---
 
-# Hulp bij elk veld maakt alles druk. Welke regels botsen?
+# Bij elk invulvak staat uitleg
+
+Het scherm wordt vol. Welke regels botsen?
 
 <Keuze :opties="['Voorkom fouten en Help bij fouten', 'Houd het eenvoudig en Geef hulp waar het nodig is', 'Laat zien wat er gebeurt en Doe overal hetzelfde', 'Spreek de taal van de gebruiker en Laat herkennen, niet onthouden']" :goed="1" />
 
@@ -228,7 +231,7 @@ Ik vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieu
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
+- Vwo: opdracht 3d, 3e, 3f en 5
 - Vast? Kaart, dan je buur, dan ik
 - Thuis havo: 5 en 6. Thuis vwo: 4 en 6.
 
@@ -239,7 +242,7 @@ ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed g
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
 Wie klaar is, begint aan het huiswerk. Daarna mag opdracht 7.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de 80% bleef, werkt eerst met mij aan probleem a en b van opdracht 3. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
-Havo: opdracht 3 met reden (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3, alleen het nummer (6 minuten), en opdracht 5 (6 minuten). Huiswerk: opdracht 6 voor iedereen, havo ook opdracht 5 en vwo ook opdracht 4.
+Havo: opdracht 3 met reden (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3d, 3e en 3f, alleen het nummer (4 minuten), en opdracht 5 (8 minuten). Huiswerk: opdracht 6 voor iedereen, havo ook opdracht 5 en vwo ook opdracht 4.
 -->
 
 ---

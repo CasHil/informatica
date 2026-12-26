@@ -98,7 +98,7 @@ Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag mi
 | 2 | 8 | Wasmachine met een knop "Prog 7": welke regel? | B (taal van de gebruiker) | 1 | Een trein-app die vraagt naar je "origin station" |
 | 3 | 10 | Je kunt "min 1 broodje" bestellen: welke regel? | C (voorkom fouten) | 1 | Een datumveld dat 31 februari toelaat |
 | 4 | 12 | De terugknop zit steeds ergens anders: welke regel? | A (doe overal hetzelfde) | 1 | Een formulier waar Verzenden steeds ergens anders staat |
-| 5 | 15 | Hulp bij elk veld maakt alles druk: welke regels botsen? | B (8 en 10) | 3 | "Wat kies je, en waarom?" |
+| 5 | 15 | Bij elk invulvak staat uitleg: welke regels botsen? | B (8 en 10) | 3 | "Wat kies je, en waarom?" |
 
 De goede regels in de rondes: ronde 2 is 1, 3, 5 en 9; ronde 3 is 4, 6, 7 en 10.
 
@@ -116,13 +116,13 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 13 minuten.** Begin pas als moment 2, 3 en 4 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal. Er is geen computer nodig.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3d, 3e, 3f en 5. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke problemen lijken op elkaar? | samen (slide 3) | samen (slide 3) |
 | 2 | Welke regel kiest de klas? | tijdens de rondes | tijdens de rondes |
-| 3 | Zes nieuwe problemen | in de les, met reden | in de les, alleen het nummer |
+| 3 | Zes nieuwe problemen | in de les, met reden | d, e en f, alleen het nummer |
 | 4 | Bedenk een fout die je kunt voorkomen | in de les | huiswerk |
 | 5 | Als twee regels botsen | huiswerk | in de les |
 | 6 | Zoek drie problemen in je omgeving | huiswerk | huiswerk |
@@ -145,7 +145,7 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 ## Differentiatie havo/vwo
 
 - **Havo:** zes problemen met regelnummer en reden (opdracht 3), een eigen voorbeeld bij regel 5 (opdracht 4).
-- **Vwo:** alleen het nummer bij opdracht 3, zodat er tijd is voor opdracht 5: bij botsende regels kiezen en dat uitleggen. Dat is de aanloop naar het afwegen van ernst in F1.3.
+- **Vwo:** alleen 3d, 3e en 3f, en alleen het nummer, zodat er tijd is voor opdracht 5: bij botsende regels kiezen en dat uitleggen. Dat is de aanloop naar het afwegen van ernst in F1.3.
 - **Sneller klaar:** opdracht 4c of 6 alvast beginnen, daarna opdracht 7.
 - **Meer steun nodig:** vraag per probleem eerst "Gaat dit over wat je ziet, wat er gebeurt of wat je moet onthouden?"
 
@@ -163,7 +163,7 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Druk de vuistregelkaart op een los blad en deel hem uit na slide 4, want de voorbeelden erop verklappen opdracht 1.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Druk de vuistregelkaart op een los blad en deel hem uit na slide 4, want de regels erop verklappen opdracht 1.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Leerlingen hebben geen computer nodig.
 - Voor jou: een computer met beamer voor de dia's.
 - De voorbeelden op slide 3, 7, 9, 11 en 13 bevatten geen echte merken of schermafbeeldingen van echte producten.
