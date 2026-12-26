@@ -1,4 +1,4 @@
-export const zonderTags = (html: string) => html.replace(/<[^>]*>/g, '')
+export const zonderTags = (html: string) => [...html.matchAll(/(?:^|>)([^<]*)/g)].map((m) => m[1]).join('')
 
 export const ditLeerJe = (werkblad: string) => werkblad.match(/^\*\*Dit leer je\.\*\* (.+)$/m)?.[1] ?? ''
 

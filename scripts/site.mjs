@@ -24,7 +24,7 @@ import { bouwVis } from './vis-bouw.mjs'
 import { kiesChromium } from './chromium.mjs'
 import { THEMA } from './paden.mjs'
 import { KOP, PORTFOLIO, PRIVACY, kopDeel } from './kop.mjs'
-import { ditLeerJe, hintsBijOpdrachten, koppelInhoud, koppelTijdlijn, metFeiten, stapelTabellen, splitsVraag, vouwDeel } from './lesopbouw.ts'
+import { ditLeerJe, hintsBijOpdrachten, koppelInhoud, koppelTijdlijn, metFeiten, stapelTabellen, splitsVraag, vouwDeel, zonderTags } from './lesopbouw.ts'
 import { leesToetsen } from './toets/bank.ts'
 import { bouwToetsen, toetsLijst, toetsPaden } from './toets/paginas.ts'
 import { eindtermenLijst, eindtermenVanLes, introVanLesplan, leesDomein, linkLessen, voorkennisLijst } from './eindtermen.ts'
@@ -367,7 +367,6 @@ const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.
 //   letter badge.
 const cellen = (rij) => [...rij.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map((m) => m[1].trim())
 const rijen = (tabel) => [...tabel.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((m) => cellen(m[1]))
-const zonderTags = (h) => [...h.matchAll(/(?:^|>)([^<]*)/g)].map((m) => m[1]).join('')
 
 function feitenKaart(html) {
   return html.replace(/<div class="tabel"[^>]*><table>\s*<thead>\s*<tr>\s*<th><\/th>\s*<th><\/th>\s*<\/tr>\s*<\/thead>([\s\S]*?)<\/table><\/div>/, (_, body) => {
