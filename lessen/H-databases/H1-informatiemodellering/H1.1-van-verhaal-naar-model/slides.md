@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H1.1 Van verhaal naar model"
+title: "H1.1 Een database ontwerpen: entiteiten en verbanden"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
 ---
 
-# Eerst het plan, dan de tabellen
+# Een database ontwerpen
 
-Van verhaal naar model
+Eerst het plan, dan de tabellen
 
 <!--
-Les H1.1, de eerste les van thema H Databases. Er is geen vaste vorige les, want dit is een keuzethema en de kern eindigt bij C5.4. De volgende les is H1.2 (een ER-diagram tekenen).
+Les H1.1, de eerste les van thema H Databases. Er is geen vaste vorige les, want dit is een keuzethema en de kern eindigt bij C5.4. De volgende les is H1.2 (ER-diagram, je database tekenen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.1 (één per leerling, dubbelzijdig), potloden en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 -->
 
@@ -131,9 +131,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: entiteiten en attributen in een verhaal
-- Bepalen: het verband met twee vragen
-- Opschrijven: het verband in twee zinnen
+- Entiteiten en attributen aanwijzen in een verhaal
+- Een verband bepalen met twee vragen
+- Dat verband in twee zinnen opschrijven
 
 </Stagger>
 
@@ -172,11 +172,11 @@ clicks: 2
   { id: 'team', naam: 'Team', attributen: ['naam', 'trainingsdag', 'zaal'], attrVanaf: 2, x: 213, y: 10 },
   { id: 'trainer', naam: 'Trainer', attributen: ['naam', 'diploma'], attrVanaf: 2, x: 426, y: 10 },
   { id: 'toernooi', naam: 'Toernooi', attributen: ['naam', 'datum', 'plaats'], attrVanaf: 2, x: 640, y: 10 },
-]" :hoogte="170" :zeg="['', 'Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid.', 'Een attribuut is één gegeven over een entiteit, zoals het geboortejaar van een lid.']" />
+]" :hoogte="170" :zeg="['', 'Zoals het geboortejaar van een lid.', 'Zoals het geboortejaar van een lid.']" />
 
 <!--
 UITLEG stap 1b (0:15 tot 0:17). Eén nieuw idee: attribuut. Klik 1: bij Lid. Ik vraag de klas: "Welk gegeven van een lid staat in het verhaal?" Klik 2: de rest.
-Nieuw geval: "Noem een attribuut van trainer dat niet in het verhaal staat." Dan: "Is Joris een entiteit of een attribuut?"
+Nieuw geval: "Noem een attribuut van trainer dat niet in het verhaal staat." Dan: "Is Joris een entiteit of een attribuut?" Geen van beide: Joris is één trainer.
 "Sam is geen attribuut van Lid. Sam is één lid, met als naam Sam."
 Welk attribuut een sleutel is, komt pas in H1.2.
 -->
@@ -276,6 +276,7 @@ CONTROLE 3 (0:26 tot 0:28), doel 2. De klas gebruikt de wisbordjes.
 Goed: D. Beide kanten veel.
 Wie A of B kiest, kijkt maar één kant op. Ik vraag: "En vanaf de andere kant?" Wie C kiest, denkt dat het nooit meer dan één is.
 Heeft minder dan 80% het goed, dan laat ik slide 7 erbij zien: Yara en de Voorjaarscup hebben allebei meer dan één lijn.
+Wie klaar is: verzin één nieuwe regel waardoor lid en team ook veel-op-veel wordt.
 -->
 
 ---
@@ -285,6 +286,8 @@ clicks: 1
 # Welk verband hebben film en vertoning?
 
 Een film draait meerdere keren. Een vertoning is van één film.
+
+Eerst samen rij a en b van opdracht 2.
 
 <Keuze :opties="['Één film, veel vertoningen', 'Één vertoning, veel films', 'Veel-op-veel', 'Geen verband: een vertoning is geen entiteit']" :goed="0" />
 
@@ -302,25 +305,27 @@ Heeft minder dan 80% het goed, dan doen we rij c samen op het bord, met de twee 
 # Nu jij: werk alleen verder
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
-- Werk alleen, eerst twee minuten zonder hulp
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6
+- Klaar? Opdracht 7
+
+Thuis havo: 6. Thuis vwo: 4 en 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Opdracht 3 telt 8 minuten (1 lezen, 3 entiteiten en attributen, 4 verbanden), opdracht 4 of 5 daarna 4 minuten. Geen computer nodig.
-Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan rij c van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk.
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan rij c van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: havo opdracht 6, vwo opdracht 4 en 6.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Webwinkel: twee entiteiten, twee attributen
-2. Klant en product: welk verband, in twee zinnen?
+1. Webwinkel: noem twee entiteiten en twee attributen
+2. Klant en product: welk verband? Twee zinnen.
 3. Wat snap je nog niet helemaal?
 
 Je krijgt de vragen op een briefje.
@@ -337,7 +342,7 @@ layout: end
 
 # Waar bewaar je dat de inschrijving betaald is?
 
-Volgende les: een ER-diagram tekenen
+Volgende les: ER-diagram, je database tekenen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. Het verhaal zei dat de club bijhoudt of een inschrijving betaald is. Dat hoort niet bij het lid en niet bij het toernooi, maar bij allebei samen.

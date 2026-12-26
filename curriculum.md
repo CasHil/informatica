@@ -227,8 +227,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| H1.1 | [Van verhaal naar model: entiteiten en verbanden](lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model/lesplan.md) | hv |
-| H1.2 | [Een ER-diagram tekenen](lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen/lesplan.md) | hv |
+| H1.1 | [Een database ontwerpen: entiteiten en verbanden](lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model/lesplan.md) | hv |
+| H1.2 | [ER-diagram: je database tekenen](lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen/lesplan.md) | hv |
 | H1.3 | [Van model naar tabellen](lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen/lesplan.md) | hv |
 | H1.4 | [Dubbele gegevens voorkomen: normaliseren](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
 | H1.5 | [Een database bouwen met SQL](lessen/H-databases/H1-informatiemodellering/H1.5-een-database-bouwen-met-sql/lesplan.md) | hv |

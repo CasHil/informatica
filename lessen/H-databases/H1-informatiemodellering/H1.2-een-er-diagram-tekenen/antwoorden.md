@@ -1,8 +1,8 @@
-# Antwoorden H1.2: Een ER-diagram tekenen
+# Antwoorden H1.2: ER-diagram: je database tekenen
 
 ## Opdracht 1
 
-**a.** Nee. Sam komt drie keer voor (rij 1, 3 en 4).
+**a.** Sam komt drie keer voor (rij 1, 3 en 4).
 
 **b.** Rij 1 en 4 (Sam, 2009).
 
@@ -65,6 +65,12 @@ Een andere sleutelnaam (lidnummer, id) is goed, als er een sleutel staat die uni
 ## Opdracht 6
 
 Eigen antwoord. Controleer vier dingen: elk kader heeft een sleutel, de namen zijn enkelvoud, elke lijn heeft een werkwoord en twee getallen, en de twee zinnen kloppen met de getallen.
+
+## Opdracht 7 (extra)
+
+**a.** (T2) Eén kader Lid (lid_id, naam, geboortejaar) met een lijn van Lid naar Lid, bijvoorbeeld "is maatje van". Aan de kant van het maatje staat 1, aan de kant van de nieuwe leden N. Zinnen: een nieuw lid heeft één maatje. Een maatje helpt veel nieuwe leden.
+
+**b.** (I) Ja, de tekening verbiedt dat niet: beide uiteinden van de lijn wijzen naar Lid. Je moet er een aparte regel bij afspreken: je maatje is altijd een ander lid.
 
 ## Controlemomenten in de les
 
