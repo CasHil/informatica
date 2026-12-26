@@ -12,7 +12,7 @@ layout: cover
 Geld voor twee oplossingen. Welk probleem eerst?
 
 <!--
-Les N1.5. Vorige les: N1.4 (kwetsbaarheden in mensen). Volgende les: N2.1 (geheimschrift met één sleutel).
+Les N1.5. Vorige les: N1.4 (kwetsbare mensen, phishing en andere trucs). Volgende les: N2.1 (versleutelen met één sleutel).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.5 (één per leerling), exit-tickets, rekenmachines (opdracht 5, vwo).
 -->
 
