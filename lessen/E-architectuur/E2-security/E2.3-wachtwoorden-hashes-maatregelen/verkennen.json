@@ -3,7 +3,7 @@
     "component": "Inloggen",
     "slug": "wachtwoorden-en-hashes",
     "titel": "Wachtwoorden en hashes",
-    "intro": "Een goede site bewaart niet je wachtwoord, maar een **hash** ervan: een soort vingerafdruk. Hier logt Sam in; je ziet de browser, de server en de database. Klik op **Volgende** en kijk hoe de server toch controleert of Sam het goede wachtwoord typt.",
+    "intro": "Hoe weet een site dat je wachtwoord klopt? Sam logt in, en je ziet de browser, server en database. Klik op **Start**, dan op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Wat bewaart de site, als hij het wachtwoord niet bewaart? Voorspel het en kijk dan naar de database.",
@@ -38,7 +38,7 @@
     "component": "Zout",
     "slug": "zout-bij-wachtwoorden",
     "titel": "Zout bij wachtwoorden",
-    "intro": "Dezelfde tekst geeft altijd dezelfde hash, dus twee gebruikers met hetzelfde wachtwoord hebben ook dezelfde hash. Daar helpt **zout** tegen: een stukje tekst per gebruiker dat meedoet in de hash. Sam en Daan kozen hetzelfde wachtwoord; klik op **Volgende** en kijk wat het zout verandert.",
+    "intro": "Kunnen gelijke wachtwoorden er in de database anders uitzien? Sam en Daan kozen hetzelfde wachtwoord. Klik op **Start**, dan op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Wat verraadt de gelijke hash bij het begin?",
@@ -69,10 +69,10 @@
     "component": "Maatregelen",
     "slug": "beveiligingsmaatregelen-per-laag",
     "titel": "Beveiligingsmaatregelen per laag",
-    "intro": "Tegen elke bedreiging bestaat een maatregel, en elke maatregel werkt op één laag. Bedenk eerst zelf op welke laag elk van de vier maatregelen werkt. Klik daarna op **Volgende**: de maatregelen gaan naar hun laag, en daarna zie je waartegen ze helpen.",
+    "intro": "Op welke laag werkt elke maatregel? Je ziet vier maatregelen. Bedenk eerst zelf de laag en klik dan op **Start**.",
     "opdrachten": [
       {
-        "vraag": "Op welke laag hoort elke maatregel? Voorspel het en klik dan op **Volgende**.",
+        "vraag": "Op welke laag hoort elke maatregel? Voorspel het en klik dan op **Start**.",
         "antwoord": "Toepassingslaag: tweede stap bij het inloggen, en updates voor een app. Logische laag: firewall, en updates voor het besturingssysteem. Fysieke laag: back-up."
       },
       {
@@ -113,7 +113,7 @@
     "component": "Lawine",
     "slug": "het-lawine-effect-van-een-hash",
     "titel": "Het lawine-effect van een hash",
-    "intro": "Een **hash** is een vaste vingerafdruk van een tekst. Verander je één teken, dan verandert ongeveer de helft van de hash: het **lawine-effect**. Typ zelf twee teksten of kies een voorbeeld, en kijk hoeveel er verschilt.",
+    "intro": "Wat gebeurt er met een hash bij één andere letter? Typ twee teksten of kies een voorbeeld, en kijk hoeveel er verschilt.",
     "begrippen": [
       {
         "term": "SHA-256",
@@ -152,7 +152,7 @@
     "component": "Gokken",
     "slug": "wachtwoordsterkte",
     "titel": "Wachtwoordsterkte",
-    "intro": "Een aanvaller kan een wachtwoord raden door alles te proberen. Stel de lengte, de soorten tekens en de snelheid in. Kijk wanneer een wachtwoord van zwak naar sterk gaat.",
+    "intro": "Hoe lang duurt het om een wachtwoord te raden? Kies lengte, soorten tekens en snelheid, en kijk wat de tijd doet.",
     "begrippen": [
       {
         "term": "Brute force",
@@ -192,7 +192,7 @@
     "slug": "vier-soorten-maatregelen",
     "stappen": 4,
     "titel": "Vier soorten maatregelen",
-    "intro": "Een virus komt via een onbekende usb-stick op een schoolcomputer; de rode lijn is de schade. Er zijn vier soorten maatregelen: **preventie**, **detectie**, **repressie** en **correctie**. Klik op **Volgende** en kijk wanneer elke soort aan het werk gaat.",
+    "intro": "Wanneer kun je iets doen tegen een virus? De rode lijn is de schade. Klik op **Start**, dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Virus",

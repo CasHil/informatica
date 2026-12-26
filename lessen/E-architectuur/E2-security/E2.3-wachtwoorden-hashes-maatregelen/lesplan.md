@@ -1,4 +1,4 @@
-# Lesplan E2.3: Wachtwoorden, hashes en andere technische maatregelen
+# Lesplan E2.3: Wachtwoorden veilig opslaan en andere beveiliging
 
 Een webshop is gehackt en de lijst met klanten staat online. De wachtwoorden zijn niet te lezen, maar Sam en Daan hebben wel dezelfde code. Wat weet je dan? De klas onderzoekt de machine die zulke codes maakt en snapt waarom een site geen wachtwoorden bewaart. Daarna rekenen de leerlingen uit waarom een lang wachtwoord sterker is, en kiezen ze een maatregel bij een bedreiging.
 
@@ -10,18 +10,18 @@ Een webshop is gehackt en de lijst met klanten staat online. De wachtwoorden zij
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E2.2 Versleuteling |
+| **Vorige les** | E2.2 Versleuteling: berichten geheimhouden |
 | **Volgende les** | geen in E2 (daarna F1.1; de mens als schakel komt in F4) |
 | **Voorkennis** | de drie eigenschappen en de drie lagen met de bedreigingen uit E2.1; het open slot (publieke sleutel) uit E2.2; een bibliotheek importeren (D1.21), functie met `return` (D1.11), `if` en `else` (D1.5), machtsverheffen met `**` (D1.4) |
 
-De regel uit E2.1 en E2.2 blijft: een maatregel krijgt de laag van de zwakke plek die hij dichtmaakt. HTTPS en een firewall: logische laag. Updates: de laag van de fout. Hash met zout en een tweede stap: toepassingslaag. Een versleutelde usb-stick: fysieke laag. Een back-up is de uitzondering: hij dicht niets maar laat je herstellen, en krijgt de laag van de kopie (fysiek). Zeg die uitzondering hardop. Social engineering en gewoontes komen in F4.
+De regel uit E2.1 (bedreigingen) en E2.2 (versleuteling) blijft: een maatregel krijgt de laag van de zwakke plek die hij dichtmaakt. HTTPS en een firewall: logische laag. Updates: de laag van de fout. Hash met zout en een tweede stap: toepassingslaag. Een versleutelde usb-stick: fysieke laag. Een back-up is de uitzondering: hij dicht niets maar laat je herstellen, en krijgt de laag van de kopie (fysiek). Zeg die uitzondering hardop. Social engineering en gewoontes komen in F4.
 
 ## Leerdoelen
 
 Aan het eind van de les kan de leerling:
 
 1. **uitleggen** waarom een site een hash met zout bewaart en niet het wachtwoord, en hoe de site daarmee je login controleert (begrijpen). Je laat het zien door dat in twee zinnen op te schrijven.
-2. voor een willekeurig wachtwoord van gegeven lengte en soort tekens **voorspellen** hoe lang proberen duurt, en zeggen waarom lengte zwaarder weegt dan ingewikkeld (toepassen). Je laat het zien door het aantal mogelijkheden en de tijd uit te rekenen.
+2. voor een willekeurig wachtwoord van gegeven lengte en soort tekens **voorspellen** hoe lang proberen duurt, en zeggen waarom lengte zo zwaar weegt (toepassen). Je laat het zien door het aantal mogelijkheden en de tijd uit te rekenen.
 3. bij een bedreiging uit E2.1 een technische maatregel **noemen** (hash met zout, tweede stap, updates, firewall, back-up of versleuteling) en zeggen in welke laag die werkt (toepassen). Je laat het zien door bij een nieuw geval maatregel en laag op te schrijven.
 
 De doelen komen pas op slide 6: de klas ziet eerst zelf dat er geen wachtwoord in de database staat.
@@ -70,28 +70,20 @@ Vraag daarna: "Wat geeft `5 ** 3` in Python?" (125). Zegt iemand 15, schrijf dan
 **Slides 3 tot 5, 7 minuten.**
 
 1. Slide 3: "Iemand heeft de database van een webshop gekopieerd en online gezet. Dit is een stukje ervan."
-2. Slide 4, 3 minuten (opdracht 0): tweetallen bekijken de tabel. "Wat kun je eruit halen, en wat niet?" Klik 1: Sam en Daan hebben dezelfde code. Klik 2: hoe controleert de site dan je login?
+2. Slide 4, 3 minuten (opdracht 0, op kladpapier): tweetallen bekijken de tabel. "Wat kun je eruit halen, en wat niet?" Klik 1: Sam en Daan hebben dezelfde code. Klik 2: hoe controleert de site dan je login?
 3. Slide 5, 3 minuten: de klas voorspelt per rij wat er uit de machine komt; klik dan. Dezelfde invoer geeft dezelfde uitvoer, één hoofdletter geeft iets heel anders. Laat een leerling uitleggen waarom terugrekenen niet kan.
 
 Zeg tot slide 7 het woord hash niet. Helpende vragen: "Kun je aan de code zien wat het wachtwoord was?" en "Zie je dat twee wachtwoorden op elkaar lijken?"
 
 **Slide 11, 3 minuten.** Zout is een eigen stukje tekst per gebruiker. Zeg bij klik 3: "Het zout staat gewoon in de database. Het hoeft niet geheim te zijn; het maakt elke hash anders."
 
-**Slide 13, 3 minuten.** De klas voorspelt elke rij. Reken hardop voor: "26 letters, 8 plekken: 26 tot de macht 8, ongeveer 2,1 maal tien tot de elfde. Gedeeld door tien miljard per seconde: ongeveer 21 seconden." Zeg daarna: "Elke letter erbij maakt het 26 keer zoveel. Lengte wint van ingewikkeld. Maar dit geldt alleen voor willekeurige wachtwoorden."
+**Slide 13, 3 minuten.** De klas voorspelt elke rij. Reken hardop voor: "26 letters, 8 plekken: 26 tot de macht 8, ongeveer 2,1 maal tien tot de elfde. Gedeeld door tien miljard per seconde: ongeveer 21 seconden." Zeg daarna: "Elke letter erbij maakt het 26 keer zoveel. Met genoeg extra letters wint lengte: 12 kleine letters is sterker dan 8 tekens van alle soorten, 10 nog niet. Maar dit geldt alleen voor willekeurige wachtwoorden."
 
 **Slides 17 en 18, 3 minuten.** Slide 17 volgt één virus via een usb-stick: preventie vooraf (updates, geen onbekende sticks), detectie (virusscanner), repressie (computer van het netwerk) en correctie (back-up terugzetten). De lijn laat de schade oplopen en weer verdwijnen. Slide 18: een risicoanalyse weegt kans en schade; pak het grootste risico eerst. Wachtwoorddiscipline: een eigen, lang wachtwoord per account dat je niet deelt. Vraag: "Wat is erger: 10% kans op een kapotte printer, of 1% kans dat alle cijfers weg zijn?"
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 3 minuten.** Vraag eerst: "Wat bewaart de site, als hij het wachtwoord niet bewaart?" Klik dan:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "In de database staat alleen de hash van Sams wachtwoord." |
-| 1 | "Sam typt zijn wachtwoord. Het gaat via HTTPS naar de server, zoals vorige les." |
-| 2 | "De server stopt wat Sam typte in dezelfde machine en maakt er een hash van." |
-| 3 | "Ik leg de twee hashes naast elkaar. Gelijk? Dan typte Sam hetzelfde als toen hij zijn wachtwoord koos. De server hoeft het wachtwoord nergens te lezen." |
-| 4 | "Typt iemand Pizza met een hoofdletter? Andere hash, geweigerd." |
+**Slide 8, 3 minuten.** Vraag eerst: "Wat bewaart de site, als hij het wachtwoord niet bewaart?" Klik dan per denkstap; de zinnen staan in de notities.
 
 **Slide 9, 1 minuut.** Dezelfde machine in Python, één klik per regel. Noem de waarden hardop: `t` is `b'pizza'`, `uit` begint met `9ed1515819de`. `.encode()` en `.hexdigest()` leg je niet uit. Haakt iemand af, ga dan terug naar slide 8.
 
@@ -104,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Welke sleutel gebruikt Noor om Sam iets te sturen? | C (publieke sleutel van Sam) | voorkennis | Teken het hangslot uit E2.2 |
-| 2 | 10 | Sam krijgt zijn wachtwoord per mail. Wat zegt dat? | A (de site bewaart het wachtwoord zelf) | 1 | Slide 8, klik 3: "Waar haalt de server het wachtwoord vandaan?" |
+| 2 | 10 | Sam is zijn wachtwoord vergeten en de site mailt het. Wat zegt dat? | A (de site bewaart het wachtwoord zelf) | 1 | Slide 8, klik 3: "Waar haalt de server het wachtwoord vandaan?" |
 | 2b | 10 | Kun je een hash terugrekenen naar het wachtwoord? (ja of nee) | Nee | 1 | Slide 7: versleutelen kan terug, een hash niet |
 | 3 | 12 | Twee keer welkom, met zout. Wat staat er? | B (twee verschillende hashes) | 1 | Slide 11 opnieuw |
 | 3b | 12 | Is zout een tweede wachtwoord dat je moet onthouden? (ja of nee) | Nee | 1 | Slide 11, klik 3: het zout staat gewoon in de database |
@@ -135,7 +127,7 @@ Vraag daarna (opdracht 1b): "Welk idee uit je huiswerk past bij een van deze maa
 
 **Slide 20, 8 minuten.** Begin pas als moment 6 goed ging.
 
-De slide zegt het al: havo en vwo maken opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Een rekenmachine mag; een computer is niet nodig.
+De slide zegt het al: havo en vwo maken opdracht 3 en 4a. De eerste twee minuten werkt iedereen alleen. Een rekenmachine mag; een computer is niet nodig.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -143,11 +135,11 @@ De slide zegt het al: havo en vwo maken opdracht 3 en 4. De eerste twee minuten 
 | 1 | Welke maatregel, welke laag? | samen | samen |
 | 2 | Inloggen met een hash | huiswerk | overslaan |
 | 3 | Hoe lang duurt raden? | a tot en met c in de les, e huiswerk | a tot en met d in de les, e huiswerk |
-| 4 | Zes bedreigingen, zes maatregelen | in de les | a en b in de les, c huiswerk |
+| 4 | Nog drie bedreigingen | a in de les, b huiswerk | a in de les, b en c huiswerk |
 | 5 | Een hash in Python (f extra) | huiswerk | huiswerk, ook e |
-| 6 | Vier soorten maatregelen | extra | extra |
+| 6 | Vier soorten maatregelen en een slot op je account | extra | extra |
 
-Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2 of de eerste rijen van 3a. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 4) of "Hoe controleer je dat?" (opdracht 3). Het huiswerk kost havo ongeveer 18 minuten en vwo ongeveer 25 minuten; opdracht 5 vraagt een computer.
+Moment 5 of 6 fout: samen opdracht 1a nog een keer, eerst het virus, dan het water. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 4) of "Hoe controleer je dat?" (opdracht 3). Het huiswerk kost havo ongeveer 20 minuten en vwo ongeveer 28 minuten; opdracht 5 vraagt een computer.
 
 ## Afsluiting (exit-ticket)
 
@@ -164,7 +156,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 ## Differentiatie havo/vwo
 
-- **Havo:** een login met hashes narekenen (opdracht 2), raadtijden uitrekenen (opdracht 3a tot en met 3c) en bedreigingen koppelen aan maatregel, laag en eigenschap (opdracht 4). Zout blijft een idee.
+- **Havo:** een login met hashes narekenen (opdracht 2), raadtijden uitrekenen (opdracht 3a tot en met 3c) en drie bedreigingen koppelen aan maatregel, laag en eigenschap (opdracht 4). Zout blijft een idee.
 - **Vwo:** rekenen met een trage hash (3d: 242 dagen in plaats van 21 seconden), veiligheid tegenover beschikbaarheid (4c) en zelf meten hoeveel hashes de eigen computer haalt (5e).
 - **Sneller klaar:** opdracht 5f (een lijst met woorden afzoeken) of opdracht 6.
 - **Meer steun nodig:** opdracht 2, de hashes naast elkaar leggen.
@@ -187,8 +179,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine.
+- De [dia's](slides.md), en het [werkblad](werkblad.md): één per leerling. Opdracht 0 doen de tweetallen vanaf slide 4, op kladpapier. Deel het werkblad pas uit bij slide 19.
+- Per leerling een wisbordje, een stift, een rekenmachine en een briefje voor het exit-ticket.
 - Opdracht 5 vraagt een computer met Python (thuis).
 - Slide 4, 8, 11, 15 en 17 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Alle hashes zijn berekend met Python (`hashlib.sha256`); het blad toont de eerste 12 tekens. Er zijn geen echte gegevens gebruikt.

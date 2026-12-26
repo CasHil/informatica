@@ -1,6 +1,8 @@
-# Werkblad E2.2: Versleuteling
+# Werkblad E2.2: Versleuteling: berichten geheimhouden
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je maakt berichten onleesbaar voor anderen en ontdekt wat het slotje in je browser doet.
 
 Het alfabet, met onder elke letter de plek (A is plek 0):
 
@@ -16,6 +18,8 @@ Het alfabet, met onder elke letter de plek (A is plek 0):
 
 Mijn woord: ........................  Versleuteld: ........................
 
+Het woord van mijn buur: ........................
+
 **b.** De juf onderschept dit briefje. Niemand weet de sleutel. Wat staat er?
 
 `DL LALU WPGGH IPQ ZHT`
@@ -23,6 +27,8 @@ Mijn woord: ........................  Versleuteld: ........................
 Welke sleutel was het? ........  Wat staat er? ................................
 
 **c.** Hoe heb je het gevonden? Schrijf je aanpak op in één zin.
+
+.................................................................................................
 
 ## Opdracht 1: versleutel en ontsleutel
 
@@ -48,7 +54,11 @@ Aantal plekken van de ene naar de andere: ........
 
 **b.** Ontsleutel het briefje. Welke sleutel was het?
 
-**c.** De verstuurder laat de spaties weg. Wordt het kraken dan moeilijker? Leg uit in één zin.
+Sleutel: ........  Bericht: ................................................
+
+**c.** Stel, de verstuurder laat de spaties weg. Wordt het kraken dan moeilijker? Leg uit in één zin.
+
+.................................................................................................
 
 **d. (extra)** Versleutel een zin van hoogstens 12 letters met een sleutel naar keuze. Laat je buur hem kraken. Hoeveel pogingen had je buur nodig?
 
@@ -65,9 +75,19 @@ Je logt op open wifi in op een site, met het wachtwoord `zomer`. Iemand luistert
 
 **b.** In welke laag gebeurt het versleutelen en ontsleutelen? En in welke laag zit de meeluisteraar?
 
+.................................................................................................
+
 **c.** Tegen welke bedreiging uit de vorige les helpt HTTPS: afluisteren, diefstal of verlies, overbelasting of misbruik van een fout? Welke eigenschap beschermt het?
 
-**d.** Een laptop is gestolen. De schijf is versleuteld en de dief heeft de sleutel niet. Welke eigenschap blijft in stand? En welke is voor de eigenaar wel geraakt?
+.................................................................................................
+
+**d.** Een laptop is gestolen. De schijf is versleuteld en de dief heeft de sleutel niet. Welke eigenschap blijft beschermd? En welke is voor de eigenaar wel geraakt?
+
+.................................................................................................
+
+**e.** Bo zegt: "Er staat een slotje, dus deze winkel is te vertrouwen." Wat klopt daar niet aan?
+
+.................................................................................................
 
 ## Opdracht 4: een sleutel afspreken met getallen (vwo)
 
@@ -77,7 +97,9 @@ Daan en Yara spreken openlijk af: p = 23 en g = 5. Daan kiest het geheime getal 
 
 **a.** Daan rekent A = 5^8 mod 23 en stuurt A naar Yara. Yara rekent B = 5^5 mod 23 en stuurt B naar Daan. Bereken A en B.
 
-**b.** Daan rekent B^8 mod 23, Yara rekent A^5 mod 23. Bereken allebei. Wat valt je op?
+A = ............  B = ............
+
+**b.** Daan rekent B^8 mod 23, Yara rekent A^5 mod 23. Bereken allebei. Waarom komen ze op hetzelfde uit?
 
 **c.** Een meeluisteraar ziet p, g, A en B, maar niet 8 of 5. Reken 5^1, 5^2, … mod 23 uit tot je A tegenkomt. Hoeveel pogingen heb je nodig om het geheim van Daan te vinden?
 
@@ -124,6 +146,30 @@ Een computer probeert 1 biljoen (10^12) sleutels per seconde.
 
 **b.** Een sleutel krijgt één bit erbij. Hoeveel keer zoveel tijd kost het dan om alle sleutels te proberen?
 
+**c.** Schuif nu elke letter een eigen aantal plekken op, door toeval gekozen. Iemand probeert alle mogelijke reeksen. Kan hij zo het bericht vinden? Leg uit. Bedenk ook waarom niet iedereen dit gebruikt.
+
 ## Wat snap je nog niet?
 
 Schrijf één vraag op voor het begin van de volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Welke letter komt in het briefje vaak voor?
+- **Opdracht 0, hint 2.** In het Nederlands komt de E het vaakst voor. Welke letter in het briefje zou dat kunnen zijn?
+- **Opdracht 1, hint 1.** Ga je versleutelen of ontsleutelen? Kies of je vooruit of terug schuift.
+- **Opdracht 1, hint 2.** Neem de plek van de letter uit de tabel en tel de sleutel erbij of eraf.
+- **Opdracht 2, hint 1.** Tel eerst hoe vaak elke letter in het briefje staat.
+- **Opdracht 2, hint 2.** Tel in het alfabet van E tot de letter die je het vaakst zag.
+- **Opdracht 3, hint 1.** Kijk per rij wat iemand kan lezen die een pakketje onderschept. Wat doet de S erbij?
+- **Opdracht 3, hint 2.** Bij b: wie zet het bericht om in onleesbare tekens? En waar zit de meeluisteraar?
+- **Opdracht 3, hint 3.** Bij e: tussen wie beschermt HTTPS je bericht? Wat zegt dat over de winkel zelf?
+- **Opdracht 4, hint 1.** Reken niet alles in één keer. Gebruik de tip in het kader.
+- **Opdracht 4, hint 2.** Bij a: 5^4 is rest 4. Kwadrateer dat voor 5^8.
+- **Opdracht 4, hint 3.** Bij b: A is zelf een macht van 5. Schrijf A^5 eens zo op.
+- **Opdracht 5, hint 1.** Bij b: welke kant schuif je op als je ontsleutelt?
+- **Opdracht 5, hint 2.** Bij c: `range(1, 26)` geeft de getallen 1 tot en met 25.
+- **Opdracht 5, hint 3.** Bij c: begin met `for sleutel in range(1, 26):` en roep in de lus `ontsleutel` aan.
+- **Opdracht 6, hint 1.** Bij b: vergelijk 2^3 met 2^4.
+- **Opdracht 6, hint 2.** Bij c: versleuteld staat er `QXT`. Welke woorden van drie letters kunnen dat zijn geweest?

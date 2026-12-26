@@ -163,8 +163,8 @@ Taal: Python.
 | E1.8 | [Het web: client, server en HTTP](lessen/E-architectuur/E1-decompositie/E1.8-het-web-client-server-http/lesplan.md) | E1 | hv |
 | E1.9 | [Een app ontleden: alle lagen samen](lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen/lesplan.md) | E1, A2 | hv |
 | E2.1 | [Digitale bedreigingen: wat kan er misgaan?](lessen/E-architectuur/E2-security/E2.1-wat-kan-er-misgaan/lesplan.md) | E2 | hv |
-| E2.2 | [Versleuteling](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
-| E2.3 | [Wachtwoorden, hashes en andere technische maatregelen](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
+| E2.2 | [Versleuteling: berichten geheimhouden](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
+| E2.3 | [Wachtwoorden veilig opslaan en andere beveiliging](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
 
 ### F: Interactie (10 lessen)
 
