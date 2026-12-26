@@ -3,7 +3,7 @@
     "component": "BackupRamp",
     "slug": "back-up-tegen-rampen",
     "titel": "Back-ups en rampen",
-    "intro": "Hier zie je vier opzetten (manieren) waarop een fotostudio de foto's bewaart. Met elke klik op **Volgende** komt er een ramp bij, en per opzet zie je of de foto's blijven of weg zijn. Voorspel eerst, klik dan.",
+    "intro": "Welke manier van bewaren overleeft de meeste rampen? Je ziet vier opzetten van een fotostudio. Voorspel eerst en klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: overleeft opzet 3 (een cloudmap die alles automatisch bijwerkt) alle rampen? Klik door tot het einde.",
@@ -50,7 +50,7 @@
     "component": "Tijdlijn",
     "slug": "dataverlies-en-hersteltijd",
     "titel": "Dataverlies en hersteltijd",
-    "intro": "Hier zie je een dag van 00:00 tot 24:00. Elke nacht om 02:00 wordt er een back-up gemaakt en om 16:00 valt het systeem uit. Klik op **Volgende** en kijk hoeveel werk je kwijt bent en hoe lang alles stilligt.",
+    "intro": "Hoeveel werk ben je kwijt na een storing? Elke nacht om 02:00 is er een back-up. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Stap 2: hoeveel werk ben je kwijt?",
@@ -96,7 +96,7 @@
     "component": "Rechten",
     "slug": "minste-rechten",
     "titel": "Minste rechten",
-    "intro": "Een studio heeft drie accounts en zes mappen; een 'ja' betekent dat die persoon bij die map mag. Klik op **Volgende**: eerst mag iedereen alles en wordt het account van de stagiair gehackt. Daarna worden de rechten aangepast en volgt er een beleid.",
+    "intro": "Wat ziet een aanvaller met één gehackt account? Een 'ja' betekent dat die persoon bij de map mag. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Stap 1: het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?",

@@ -1,4 +1,4 @@
-# Antwoorden N2.5: Eindopdracht, analyse en advies voor een toepassing
+# Antwoorden N2.5: Eindopdracht: beveiligingsadvies voor een echte toepassing
 
 Inhoud:
 
@@ -47,6 +47,16 @@ De volgorde is 9, 6, 6, 6, 4, 3: de mensen en de organisatie staan bovenaan, de 
 **Cryptokeuze.** Hybride versleuteling voor het verkeer tussen de app en de server: de snelle gedeelde sleutel voor de gegevens, het sleutelpaar om hem veilig af te spreken (N2.2). Een certificaat bij de naam van de server, zodat de app het echte adres herkent (N2.3). Een handtekening op de opdracht aan het slot, zodat een ander hem niet kan maken (N2.3). Waarom niet een gedeelde sleutel alleen: de app en de server moeten hem dan eerst veilig uitwisselen, en de server moet voor elke gebruiker een aparte geheime sleutel bewaren: bij n gebruikers n sleutels (n(n−1)/2 uit N2.2 geldt als iedereen met iedereen praat).
 
 **Restrisico en afweging.** Na deze maatregelen blijven over: de telefoon die kwijtraakt, een beheerder met te veel rechten voor even, en een back-up die in de praktijk toch niet snel terug te zetten is. De hoogste score wordt 4 (de nepmail), dus Fietsdeel verkleint en accepteert dit restrisico: het kost 50 euro per maand voor de passkey en de training, plus een extra handeling per inlog. Keuze uit de vier van N1.5: bij alle zes verkleint Fietsdeel eerst; wat overblijft is laag of midden. Plek 3 (4, midden) en plek 6 (3, midden) accepteert Fietsdeel met een reden. Overdragen past bij de betaalgegevens: die laat Fietsdeel bij de betaaldienst, zodat Fietsdeel ze niet zelf hoeft te beveiligen. Afweging: Fietsdeel kiest eerst plek 1 en plek 4, want dat zijn de risico's waarbij een enkele fout alle ritten of alle diensten raakt. Plek 6 accepteert het bedrijf met een reden: de kans is laag en de maatregel (niets zelf bedenken) kost niets.
+
+**Voorbeelden bij de scenario's** (twee risico's per scenario; kans × gevolg). Andere goede antwoorden zijn welkom.
+
+- **A:** telefoon met notities kwijt (mens, 2 × 3 = 6); server valt uit zonder back-up (organisatie, 2 × 3 = 6).
+- **B:** vrijwilliger houdt toegang (organisatie, 3 × 2 = 6); nepmail aan de beheerder (mens, 2 × 3 = 6).
+- **C:** medewerkers delen één account (mens, 3 × 2 = 6); bestelsite ligt plat in de pauze (techniek, 2 × 2 = 4).
+- **D:** oud-vrijwilligers kunnen nog in de map (organisatie, 3 × 3 = 9); link van de map wordt doorgestuurd (mens, 2 × 3 = 6).
+- **E:** kaartcode gekopieerd (techniek, 3 × 2 = 6); scanapp valt uit bij de poort (techniek, 2 × 3 = 6).
+
+**Stap 7 (extra).** (I) Een goed antwoord noemt één aanval of fout, zegt waarom beide maatregelen haar niet tegenhouden, geeft een score en past het advies aan. Voorbeeld bij Fietsdeel: een dief pakt de ontgrendelde telefoon van een beheerder. De passkey werkt dan gewoon, en minste rechten laat toe wat die beheerder mag. Kans 1, gevolg 3: score 3. Aanpassing: schermvergrendeling verplicht en het account meteen kunnen blokkeren. "Er is geen" is alleen goed met een uitleg per maatregel.
 
 ## Het beoordelingsmodel en het gesprek
 

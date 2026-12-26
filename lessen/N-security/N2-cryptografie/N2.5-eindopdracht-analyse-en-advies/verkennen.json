@@ -3,7 +3,7 @@
     "component": "FietsdeelNet",
     "slug": "zwakke-plekken-beoordelen",
     "titel": "Zwakke plekken beoordelen",
-    "intro": "Fietsdeel is een app voor deelfietsen, met een telefoon, een server, een beheerportaal en een back-up. Met elke klik op **Volgende** komt er een zwakke plek bij, met de soort, kans maal gevolg en de score. Bij de laatste klik staat de lijst van hoog naar laag.",
+    "intro": "Waar zit het grootste risico van een app voor deelfietsen? Je ziet telefoon, server, beheerportaal en back-up. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Voorspel bij elke plek eerst de score, klik dan en vergelijk. Welke plek krijgt de hoogste score?",
