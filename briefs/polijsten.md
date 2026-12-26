@@ -53,6 +53,7 @@ Lees elke les vier keer en schrijf bij elke lezing op waar die lezer een vraag h
 - Een code als D1.6 zegt een docent niets. Zet er bij de eerste keer bij wat daar gebeurde.
 - **Zinnen per klik staan op één plek: de notities van de slide.** Staat er in het lesplan een tabel met wat je per klik zegt, zet dan wat in de notities ontbreekt daar neer en vervang de tabel door: `De zinnen per klik staan in de notities.` Vaste vragen aan de klas en wat je bij een fout antwoord doet, blijven in het lesplan. Notities verwijzen nooit naar een tabel in het lesplan.
 - **De tijden kloppen.** De fasen passen samen in de lesduur, elke route past in de tijd voor zelfstandig werken, en bij "Loopt de les uit?" staat wat vervalt en waarom dat kan.
+- Bij het materiaal staat wanneer je het werkblad uitdeelt. Verklapt het blad iets van de ontdekking, dan is dat erna.
 - Is er huiswerk met de computer, dan staat er wat een leerling zonder computer thuis doet.
 - De kopteksten en de tabelkolommen blijven zoals ze zijn.
 
