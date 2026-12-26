@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensor
 layout: cover
 ---
 
-# Meten is niet weten
+# Meetfouten: ruis en ijken
 
-Ruis en ijken
+Mag je een sensor op zijn woord geloven?
 
 <!--
 Les M1.4. Vorige les: actuatoren (M1.3). Volgende les: een proces als toestandsdiagram (M2.1).
@@ -64,6 +64,8 @@ clicks: 6
 
 <RuisMeter />
 
+Na zes metingen schrijf je je schatting op.
+
 <!--
 ONTDEKKEN (0:06 tot 0:11). Eén klik is twee nieuwe metingen. Dit is een echte sensorwaarde (ruw, 0 tot 1023) van een sensor die stil ligt.
 De klas let op hoe de stippen verschillen. Een leerling verklaart waarom de metingen verschillen terwijl de sensor stil ligt.
@@ -94,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: de spreiding van een rij
-- Uitleggen: minder ruis, meer tijd
-- Omrekenen: ruw naar graden met ijkpunten
+- De spreiding van metingen berekenen
+- Uitleggen wat middelen oplevert en kost
+- Een ruwe waarde omrekenen naar graden
 
 </Stagger>
 
@@ -332,22 +334,18 @@ Heeft minder dan 80% 252 goed, dan doe ik eerst nog een voorbeeld samen op het b
 
 # Werk nu zelf verder op het werkblad
 
-- Iedereen: opdracht 2 en 3
+- Maak opdracht 2 en 3 alleen
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 4
+- Vast? Hint, dan buur, dan ik
+- Thuis havo: 4, 5. Vwo: 4, 6, 7
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Werk alleen. Ik kijk mee.
-
-</div>
+Klaar? Begin aan opdracht 4.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg: opdracht 2 en 3, alleen; de eerste twee minuten zonder hulp; vast, eerst je buur, dan ik; thuis havo opdracht 4 en 5, vwo 4, 6 en 7; klaar, dan begin je aan opdracht 4.
+Ik zeg: opdracht 2 en 3, alleen; de eerste twee minuten zonder hulp; vast, eerst een hint onderaan het blad, dan je buur, dan ik; ik kijk mee; thuis havo opdracht 4 en 5, vwo 4, 6 en 7; klaar, dan begin je aan opdracht 4.
 Wie bij controle 4 of 5 onder de 80% zat, begint met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Hoe weet je welk middel past?".
 Opdracht 2 (5 minuten) en 3 (3 minuten) kunnen op papier. Opdracht 4 en 5 (Python met meten.py en ijken.py) zijn huiswerk, of in de les voor wie al klaar is en een computer heeft.
