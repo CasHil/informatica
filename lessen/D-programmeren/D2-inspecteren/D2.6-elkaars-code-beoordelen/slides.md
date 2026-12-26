@@ -9,7 +9,7 @@ layout: cover
 
 # Elkaars code beoordelen
 
-Feedback waar de maker iets mee kan
+"Ziet er goed uit!" Heb je daar iets aan?
 
 <!--
 VOORAF. Les D2.6, de laatste les van domein D. Vorige les: herschrijven (D2.5). Volgende les: C1.1.
@@ -23,7 +23,7 @@ clicks: 1
 
 # Welke melding helpt de makers het best?
 
-Denk aan de testronde in het practicum. Schrijf de letter op je wisbordje.
+Denk aan de testronde in het practicum.
 
 <Keuze :opties="['Je programma doet het niet', 'Ik typte p en Noor. Ik verwachtte 2. Ik kreeg 0.', 'Regel 8 is fout', 'Het werkt bijna goed']" :goed="1" />
 
@@ -144,9 +144,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: bij welk criterium hoort dit?
-- Schrijven: tip met waar, merkte, voorstel
-- Verwerken: besluit kiezen, dan stap voor stap
+- Bepalen bij welk criterium een opmerking hoort
+- Een tip schrijven met drie delen
+- Per tip kiezen wat je ermee doet
 
 </Stagger>
 
@@ -164,9 +164,9 @@ clicks: 3
 <table>
 <thead><tr><th>criterium</th><th>waar kijk je?</th><th>ken je uit</th></tr></thead>
 <tbody>
-<tr v-click="1"><td><b>werkt</b></td><td>je gebruikt het, ook met een rand</td><td>D1.24, D2.3</td></tr>
-<tr v-click="2"><td><b>leesbaar</b></td><td>je leest de code</td><td>D1.20, D2.5</td></tr>
-<tr v-click="3"><td><b>getest</b></td><td>je leest de tests</td><td>D2.3</td></tr>
+<tr v-click="1"><td><b>werkt</b></td><td>je gebruikt het, ook met een rand</td><td>practicum, testen</td></tr>
+<tr v-click="2"><td><b>leesbaar</b></td><td>je leest de code</td><td>leesbare code, herschrijven</td></tr>
+<tr v-click="3"><td><b>getest</b></td><td>je leest de tests</td><td>testen</td></tr>
 </tbody>
 </table>
 
@@ -333,7 +333,7 @@ clicks: 1
 
 Schrijf hem op je wisbordje, met de drie delen: waar, wat je merkte, voorstel.
 
-<div v-click class="les-bijschrift" style="font-size: 22px; color: var(--c-ink); max-width: 760px">
+<div v-click>
 
 Regel 16: er is alleen een test voor `weken`. Ik weet niet of `kan` bij precies 10 weken `True` geeft. Voeg `assert kan(100, 10) == True` en `assert kan(101, 10) == False` toe?
 
@@ -352,16 +352,20 @@ Heeft minder dan 80% het goed, dan schrijf ik drie bordjes over op het bord en w
 
 # Beoordeel het programma van een ander tweetal
 
-- Beoordeel een ander tweetal; vwo ook opbouw
-- Samen; eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-- Formulier blijft liggen. Klaar? Opdracht 6
+- Per criterium een tip, en een top
+- Vwo: ook een tip over de opbouw
+- Samen; eerste twee minuten zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Formulier blijft liggen. Klaar? Opdracht 6.
+
+Thuis havo: 4, één tip. Thuis vwo: 4, twee tips, en 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN deel 1 (0:31 tot 0:41). Werkblad opdracht 2. Begin pas als controle 4 goed ging. Anders eerst één goede tip bij getest op het bord, de klas wijst de drie delen aan.
-Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (buur, dan ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
+Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
 Wie bij controle 4 onder de balk bleef, schrijft eerst met mij één tip bij getest uit.
 Tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort (de lijst bij de deur). De eindbalans van D1.25 ligt naast elke computer.
 Werkt: gebruik twee eisen van de eindbalans, een rand en iets ongeldigs. Leesbaar: de vijf vragen, en is er iets dubbel? Getest: de tests in de code en op de eindbalans. Laatste twee minuten: opschrijven en nalezen.
@@ -401,7 +405,7 @@ def gem(l):
 1. Maak bruikbaar: "Je namen zijn slecht."
 2. "Bij een lege lijst stopt het met een ZeroDivisionError." Welk criterium?
 3. Je neemt die opmerking over. Wat doe je, in volgorde?
-4. Welke D2-vaardigheid vond je het lastigst? Wat helpt?
+4. Wat vond je het lastigst van deze lessenreeks? Wat helpt?
 
 <style>
 .slidev-layout pre.shiki { font-size: 17px !important; }
@@ -422,7 +426,7 @@ Ik sorteer de briefjes op vraag 1. Zonder regel of voorstel: briefje terug met "
 layout: end
 ---
 
-# Domein D is klaar
+# Dit waren de lessen programmeren
 
 Volgende les: wat is informatie eigenlijk?
 

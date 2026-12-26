@@ -2,21 +2,7 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-Je beoordeelt code op drie **criteria**: punten waarop je let.
-
-| criterium | de vraag | waar kijk je? |
-| --- | --- | --- |
-| **werkt** | Doet het wat de eisen zeggen, ook bij een rand en bij ongeldige invoer? | Je gebruikt het programma, met de eisen en de eindbalans ernaast (uit het practicum en de les over testen) |
-| **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code: de vijf vragen voor leesbare code (werkblad D1.20), en wat je bij herschrijven leerde |
-| **getest** | Staan er tests? Welke soorten: gewoon, rand, ongeldig? | Je leest de tests in de code en op de eindbalans (zie de les over testen) |
-
-> **Zo schrijf je een opmerking.** Een bruikbare opmerking heeft drie delen:
->
-> 1. **Waar**: de regel of de functie.
-> 2. **Wat ik merkte**: als gebruiker (wat ik deed, wat ik verwachtte, wat er gebeurde), als lezer of als tester.
-> 3. **Voorstel**: wat zou helpen? Bij een **top**: wat de makers moeten houden.
->
-> Schrijf over de code, niet over de makers: "De naam `s` zegt niet wat erin zit", niet "je bent slordig".
+**Dit leer je.** Je bekijkt code van een ander en zegt wat goed is en wat beter kan.
 
 ## Het programma van Sem
 
@@ -60,6 +46,22 @@ A: ............  B: ............  C: ............
 
 ## Opdracht 1: beoordeel samen het programma van Sem
 
+Je beoordeelt code op drie **criteria**: punten waarop je let.
+
+| criterium | de vraag | waar kijk je? |
+| --- | --- | --- |
+| **werkt** | Doet het wat de eisen zeggen, ook bij een rand en bij ongeldige invoer? | Je gebruikt het programma, met de eisen en de eindbalans ernaast (uit het practicum en de les over testen) |
+| **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code: namen, constanten, commentaar, opbouw en dezelfde uitvoer |
+| **getest** | Staan er tests? Welke soorten: gewoon, rand, ongeldig? | Je leest de tests in de code en op de eindbalans (zie de les over testen) |
+
+> **Zo schrijf je een opmerking.** Een bruikbare opmerking heeft drie delen:
+>
+> 1. **Waar**: de regel of de functie.
+> 2. **Wat ik merkte**: als gebruiker (wat ik deed, wat ik verwachtte, wat er gebeurde), als lezer of als tester.
+> 3. **Voorstel**: wat zou helpen? Bij een **top**: wat de makers moeten houden.
+>
+> Schrijf over de code, niet over de makers: "De naam `s` zegt niet wat erin zit", niet "je bent slordig".
+
 **a.** Schrijf een top bij leesbaar: wat is goed, en wat moet Sem houden? Je docent doet dit voor.
 
 ............................................................................................
@@ -83,7 +85,7 @@ Op de lijst bij de deur staat welk programma jullie samen beoordelen. Schuif doo
 | wat | tijd |
 | --- | --- |
 | Werkt: gebruik het programma met twee eisen van de eindbalans, een rand en iets ongeldigs | 3 minuten |
-| Leesbaar: loop de vijf vragen voor leesbare code na (werkblad D1.20). Staat er iets dubbel? | 3 minuten |
+| Leesbaar: kijk naar namen, constanten, commentaar en opbouw. Staat er iets dubbel? | 3 minuten |
 | Getest: lees de tests in de code en op de eindbalans | 2 minuten |
 | Opschrijven en nalezen: heeft elke tip de drie delen? Staat er minstens één top? Gaat elke zin over de code? | 2 minuten |
 
@@ -140,16 +142,36 @@ Schrijf de beoordelaars een bericht van twee zinnen: welke opmerking hielp julli
 
 ............................................................................................
 
-## Opdracht 6: kijk terug op D2 (extra)
+## Opdracht 6: controleer een tip die is overgenomen (extra)
 
-Schrijf bij elke les van D2 één ding dat je bij je eigen programma hebt gedaan of nu anders zou doen.
+Sem neemt een tip over. Bij `per_week` 0 of lager geeft `weken` nu -1. De test op regel 16 slaagt nog.
 
-| les | wat ik ermee doe |
-| --- | --- |
-| D2.1 code lezen | |
-| D2.2 debuggen | |
-| D2.3 testen | |
-| D2.4 andermans code aanpassen | |
-| D2.5 herschrijven | |
-| D2.6 beoordelen | |
+**a.** Voorspel wat `kan(50, 0)` nu geeft. Klopt dat volgens jou? ............................................................
 
+**b.** Schrijf een `assert` die hierop controleert.
+
+............................................................................................
+
+**c.** Verander `kan` zo dat jouw test slaagt.
+
+............................................................................................
+
+............................................................................................
+
+**d.** Schrijf hierover een tip aan Sem, met de drie delen.
+
+............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij b: lees alleen regel 11. Weet je nu wat `kan` controleert?
+- **Opdracht 1, hint 2.** Bij c: welke functie test regel 16, en welke niet?
+- **Opdracht 1, hint 3.** Bij c: reken uit bij welk bedrag je met 10 euro per week precies 10 weken spaart.
+- **Opdracht 2, hint 1.** Gaat alles goed? Typ dan eens tekst waar een getal hoort.
+- **Opdracht 2, hint 2.** Begin je zin met: "Op regel … merkte ik dat …".
+- **Opdracht 3, hint 1.** Vraag bij elke tip: wordt ons programma hier beter van?
+- **Opdracht 4, hint 1.** Begin met de kleinste tip. Voer eerst alle tests uit.
+- **Opdracht 6, hint 1.** Wat geeft `weken(50, 0)` nu? Vergelijk dat getal op regel 12 met 10.
+- **Opdracht 6, hint 2.** Is het getal uit `weken` kleiner dan 0, dan moet `kan` `False` geven.

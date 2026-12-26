@@ -69,6 +69,26 @@ Wat leerlingen vaak vinden bij werkt: tekst waar een getal hoort (een `ValueErro
 
 (T2) Een voorbeeld: "Jullie tip bij regel 8 hielp het meest: we wisten niet dat een lege naam het programma liet stoppen. Met jullie invoer konden we de fout meteen naspelen."
 
+## Opdracht 6
+
+**a.** (I) `True`: `weken(50, 0)` geeft -1, en -1 is kleiner dan of gelijk aan 10. Dat klopt niet, want met 0 euro per week haal je het doel nooit.
+
+**b.** (T2) `assert kan(50, 0) == False`
+
+**c.** (T2) Bijvoorbeeld:
+
+```python
+def kan(doel, per_week):
+    aantal = weken(doel, per_week)
+    if aantal >= 0 and aantal <= 10:
+        return True
+    return False
+```
+
+Ook goed: bovenaan `kan` een `if per_week <= 0:` met `return False`.
+
+**d.** (I) Bijvoorbeeld: "Regel 12: ik riep `kan(50, 0)` aan en verwachtte `False`, maar kreeg `True`. Misschien eerst kijken of `weken` -1 geeft?"
+
 ## Exit-ticket
 
 ```python
