@@ -138,7 +138,7 @@ Huiswerk: havo opdracht 4 en 5, vwo opdracht 4, 6 en 7 (ongeveer 30 minuten, com
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Een stille sensor geeft 201, 205, 203, 207. Wat is de spreiding, en waarom verschillen de getallen? (doel 1; 6, door ruis)
+1. Een stille sensor geeft 398, 405, 401, 396. Wat is de spreiding, en waarom verschillen de getallen? (doel 1; 9, door ruis)
 2. Je meet 8 keer, met 10 ms ertussen. Hoe lang duurt dat, en wat win je? (doel 2; ongeveer 80 ms, minder ruis)
 3. Ruw 204. 0 graden is 140, 40 graden is 268. Hoeveel graden? (doel 3; 20)
 

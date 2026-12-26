@@ -80,7 +80,7 @@ layout: statement
 build: words
 ---
 
-# Elke meting wijkt af: dat heet <Marker>ruis</Marker>
+# Elke meting schommelt een beetje: dat heet <Marker>ruis</Marker>
 
 <!--
 ONTDEKKEN, de naam (0:11 tot 0:12). De ontdekking staat er al: een enkele meting is een gok, veel metingen samen geven een betere schatting.
@@ -194,7 +194,7 @@ const stappen = [
 
 <!--
 VOORDOEN (0:19 tot 0:23). Eén klik per denkstap. Dit is de spoortabel uit D1.7, nu met een sensor erin. Ik lees de gedachte voor, met mijn eigen woorden, loop de code regel voor regel na en noem de waarden van totaal hardop. Haakt iemand af, dan ga ik een klik terug.
-Eerste vier metingen van de vorige slide: 204, 207, 202, 205. Bij elke ronde zeg ik dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
+De eerste vier metingen van slide 4: 204, 207, 202, 205. Bij elke ronde zeg ik dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
 Bij klik 10: "Het totaal gedeeld door het aantal metingen. Dat 4 staat op twee plaatsen: in de lus en bij het delen. Wat als ik 16 wil? Dan moet ik beide veranderen." Dat is wat de functie meet_gemiddeld(aantal) in het werkblad oplost.
 Op een echte micro:bit staat tussen de metingen een sleep(10): de sensor heeft even tijd nodig. Dat zie je in de volgende vraag.
 -->
@@ -356,13 +356,13 @@ Ik laat leerlingen de computer pas opstarten als ze klaar zijn met opdracht 2 en
 
 # Wat neem je mee uit deze les?
 
-1. Een stille sensor geeft 201, 205, 203, 207. Spreiding? Waarom verschillen ze?
+1. Een stille sensor geeft 398, 405, 401, 396. Spreiding? Waarom verschillen ze?
 2. Je meet 8 keer, met 10 ms ertussen. Hoe lang duurt dat, en wat win je?
 3. Ruw 204. 0 graden is 140, 40 graden is 268. Hoeveel graden?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 Spreiding 6 (207 min 201), want ruis: elke meting wijkt een beetje af (doel 1). 2 Ongeveer 80 ms (8 keer 10), je wint minder ruis (doel 2). 3 (204 min 140) is 64, keer 40 gedeeld door 128 is 20 graden (doel 3).
+Antwoorden: 1 Spreiding 9 (405 min 396), want ruis: elke meting schommelt een beetje (doel 1). 2 Ongeveer 80 ms (8 keer 10), je wint minder ruis (doel 2). 3 (204 min 140) is 64, keer 40 gedeeld door 128 is 20 graden (doel 3).
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan pak ik omrekenen in M2.2 uitgebreider op: die les opent met een ijkopgave. Is het bij vraag 1 of 2 minder dan 80%, dan begin ik de volgende les met één opgave over spreiding en de tijd van 8 metingen.
 -->
 

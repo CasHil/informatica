@@ -48,9 +48,9 @@ ruwe waarde bij 0 graden: ........  ruwe waarde bij 40 graden: ........
 
 > **Twee soorten fout.** Bij **ruis** schommelt de meting; daartegen helpt **middelen**. Bij een **afwijking** zit de meting steeds te hoog of te laag; daartegen helpt **ijken**.
 
-Vul de tabel in. Kies bij soort fout: ruis, afwijking, allebei of geen. Kies bij middel: middelen, ijken, allebei of geen.
+Vul de tabel in. Kies bij soort fout: ruis, afwijking, allebei of geen. Kies bij "wat helpt?": middelen, ijken, allebei of geen.
 
-| situatie | soort fout | middel |
+| situatie | soort fout | wat helpt? |
 | --- | --- | --- |
 | **a.** Een thermometer geeft heel rustig steeds 2 graden te weinig aan. | | |
 | **b.** Een lichtsensor in een kamer waar het licht niet verandert, geeft 312, 318, 309, 315, 311, 316. | | |
@@ -142,6 +142,10 @@ Een andere sensor is bij drie temperaturen geijkt:
 ......................................................
 
 **d.** Je ijkpunt bij 0 graden is een beetje te hoog. Wat gebeurt er dan met alle omgerekende temperaturen? Is dat ruis of een afwijking?
+
+......................................................
+
+**e.** Een andere sensor geeft 200 bij 10 graden en 400 bij 50 graden. Hoeveel graden is 300?
 
 ......................................................
 
