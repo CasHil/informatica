@@ -10,9 +10,9 @@ Je krijgt van de docent twee bestanden: `leer.py` (het model, waarin een stuk on
 
 ## De mijlpalen
 
-Laat elke mijlpaal aftekenen door de docent. Zonder paraaf (handtekening) ga je niet verder.
+Laat mijlpaal 1 en 2 aftekenen door een ander tweetal. Mijlpaal 3 tekent de docent af. Wacht niet op een paraaf (handtekening): werk door.
 
-| Mijlpaal | Wat de docent ziet | Paraaf |
+| Mijlpaal | Wat je laat zien | Paraaf |
 | --- | --- | --- |
 | 1 Data klaar | minstens 6 voorbeelden van elke letter, waarvan minstens 4 per letter van jou; `leer.py` leest het bestand zonder foutmelding | |
 | 2 Het model leert | je hebt `voorspel` zelf geschreven; de score op de trainingsdata is 100% (of je legt uit waarom niet) | |
@@ -79,7 +79,7 @@ Vraag mijlpaal 1 en 2 aan.
 | Score op de testdata (tekeningen van het andere tweetal) | |
 | Welke tekeningen gaan fout? Teken er één na. | |
 
-**Stap 7 (3 minuten).** Kies één fout. Geen fout? Voeg aan `test.txt` lastige tekeningen toe, bijvoorbeeld een L met de stam in de middelste kolom, tot het model zich vergist. Kijk naar de gewichten die het programma bovenaan laat zien.
+**Stap 7 (3 minuten).** Kies één fout. Geen fout? Voeg aan `test.txt` lastige tekeningen toe, bijvoorbeeld een L waarvan de rechte streep in de middelste kolom staat, tot het model zich vergist. Kijk naar de gewichten die het programma bovenaan laat zien.
 
 1. Door welk vakje of welke vakjes ging het model de fout in? Schrijf rij en kolom op.
 2. Is dit vakje positief (trekt naar T) of negatief (trekt naar L)? Past dat bij de fout?
@@ -103,6 +103,8 @@ Schrijf in één zin op wat er veranderde en wat niet.
 .....................................................................................................
 
 ## Een verwarringstabel (vwo)
+
+Dit is huiswerk.
 
 Een score van 90% zegt niet welke fouten het model maakt. Schrijf in `leer.py` een functie `verwarring(gewichten, bias, voorbeelden, letters)` die deze tabel telt en print:
 
@@ -146,15 +148,7 @@ Vul na stap 2, 4, 6 en 8 één regel in. Dit logboek lever je in bij de eindopdr
 
 ## Reflectieformulier
 
-Vul dit alleen in, aan het eind van de les.
-
-1. Wat staat er in `voorbeelden.txt`, en waarom moeten er voorbeelden van beide letters in staan?
-
-2. Vergelijk je score op je eigen tekeningen met die op de tekeningen van het andere tweetal. Wat zegt dat over het model?
-
-3. Kies een fout die het model maakte. Welk vakje of welke vakjes verklaren die?
-
-4. Noem één ding dat je de volgende keer anders doet.
+Dit krijg je op een los blad. Ieder vult er zelf een in.
 
 ## Hints
 

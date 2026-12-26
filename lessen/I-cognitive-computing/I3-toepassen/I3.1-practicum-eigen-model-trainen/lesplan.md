@@ -28,7 +28,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen op slide 7, na de ontdekking. Doel 1 toets je met mijlpaal 1 en 2, doel 2 met controle 2 en reflectievraag 2, doel 3 met mijlpaal 3 en reflectievraag 3.
 
-Dit is een practicumles: 12 minuten instructie, 24 minuten werken en 3 minuten controle daartussen. Het model is één neuron op een raster van 5 bij 5. Het traint in minder dan een seconde, zonder extra bibliotheken.
+Dit is een practicumles: 17 minuten instructie, 24 minuten werken en 3 minuten controle daartussen. Het model is één neuron op een raster van 5 bij 5. Het traint in minder dan een seconde, zonder extra bibliotheken.
 
 ## Lesverloop in één oogopslag
 
@@ -38,11 +38,11 @@ Dit is een practicumles: 12 minuten instructie, 24 minuten werken en 3 minuten c
 | 0:03 | Ontdekken | 4 en 5 | Laat T en L zien, laat het model leren | Kleurt de vakjes die voor T pleiten, vergelijkt |
 | 0:09 | Naam, doelen, route | 6 tot 8 | Noemt het gewicht, de doelen en de vier mijlpalen | Luistert |
 | 0:12 | Voordoen | 9 en 10 | Rekent één stap van het leren voor, wisbordvraag | Rekent mee, schrijft een letter op |
-| 0:17 | Practicum, deel 1 | 11 | Loopt rond, tekent mijlpaal 1 en 2 af | Werkblad stap 1 tot en met 4 |
+| 0:17 | Practicum, deel 1 | 11 | Loopt rond; tweetallen tekenen 1 en 2 af | Werkblad stap 1 tot en met 4 |
 | 0:29 | Controle van begrip | 12 | Wisbordvraag over trainingsdata en testdata | Schrijft een letter op |
 | 0:32 | Practicum, deel 2 | 13 | Loopt rond, tekent mijlpaal 3 af | Werkblad stap 5 tot en met 8 |
 | 0:44 | Afsluiting | 14 | Reflectieformulier | Vult het formulier alleen in |
-| 0:48 | Vooruitblik | 15 | Verzamelt de werkbladen | Bewaart de bestanden |
+| 0:48 | Vooruitblik | 15 | Verzamelt de reflectieformulieren | Bewaart werkblad en bestanden |
 
 Het langste stuk uitleg achter elkaar is slide 6 tot en met 9: ongeveer 7 minuten, met daarna de wisbordvraag van slide 10.
 
@@ -101,7 +101,7 @@ Doe daarna één nieuw geval samen op wisbordjes voordat het practicum begint: h
 
 - Controle 2, A: de leerling leest alleen de eerste score. B: de leerling zoekt de fout in de code. D: kan kloppen, maar laat eerst zien welke tekeningen fout gaan.
 
-**Aftekenen.** Loop één keer rond, in de volgorde waarin de handen omhoog gaan. Zet een paraaf op de mijlpalenlijst van het werkblad.
+**Aftekenen.** Mijlpaal 1 en 2 tekent een ander tweetal af. Mijlpaal 3 teken jij af, met een paraaf op het werkblad: ongeveer 45 seconden per tweetal. Niemand wacht op een paraaf.
 
 | Mijlpaal | Wat je wilt zien | Rond |
 | --- | --- | --- |
@@ -110,7 +110,7 @@ Doe daarna één nieuw geval samen op wisbordjes voordat het practicum begint: h
 | 3 Getest | `test.txt` komt van een ander tweetal; het tweetal toont de score en verklaart één fout | 0:42 |
 | 4 Afgesloten | Reflectieformulier ingevuld | 0:48 |
 
-Kom je niet rond, laat dan tweetallen elkaar aftekenen voor mijlpaal 1 en 2 en teken alleen mijlpaal 3 zelf af. Zit een tweetal vast bij `voorspel`, vraag dan: "Wat moet er bij `som` voor vakje 0? En voor vakje 1? Welke lus doet dat 25 keer?"
+Zit een tweetal vast bij `voorspel`, vraag dan: "Wat moet er bij `som` voor vakje 0? En voor vakje 1? Welke lus doet dat 25 keer?"
 
 ## Zelfstandig werken
 
@@ -120,8 +120,8 @@ Kom je niet rond, laat dan tweetallen elkaar aftekenen voor mijlpaal 1 en 2 en t
 2. Hoe: in tweetallen; de bestuurder typt, de navigator denkt mee. De eerste twee minuten zonder hulp.
 3. Hoe lang: twaalf minuten per deel, met de timer.
 4. Hulp: eerst het andere tweetal, dan jij.
-5. Het werk: jij tekent de mijlpalen af. Wat niet af komt, is huiswerk.
-6. Klaar: vraag de paraaf en begin aan het volgende deel.
+5. Het werk: een ander tweetal tekent mijlpaal 1 en 2 af, jij mijlpaal 3. Wat niet af komt, is huiswerk.
+6. Klaar: vraag een paraaf en ga door met het volgende deel.
 
 Stel de tweetallen zelf samen: een vlotte programmeur naast iemand die het nog spannend vindt. Laat ze wisselen bij het begin van deel 2 en nog eens bij stap 7.
 
@@ -135,7 +135,7 @@ Stel de tweetallen zelf samen: een vlotte programmeur naast iemand die het nog s
 | Stap 6 | vastzetting | Score op de testdata noteren | ja | ja |
 | Stap 7 | verdieping | Eén fout verklaren met de gewichten (mijlpaal 3) | ja | ja |
 | Stap 8 | verdieping | Eén verbetering proberen en meten | als er tijd is | ja |
-| Verwarringstabel | synthese | Functie `verwarring` schrijven | nee | ja |
+| Verwarringstabel | synthese | Functie `verwarring` schrijven | nee | huiswerk |
 | Twee andere letters | verdieping | Zelfde practicum met bijvoorbeeld O en X | extra | extra |
 | Fop je model | synthese | Een T maken die het model voor een L aanziet | extra | extra |
 
@@ -148,11 +148,11 @@ Wat je vaak ziet:
 - 100% op beide: "Probeer een T die een rij lager staat. Wat doet het model?"
 - Een tweetal dat de gewichten niet leest: "Welk vakje heeft het hoogste gewicht? Past dat bij jullie tekeningen?"
 
-**Huiswerk.** Wie mijlpaal 3 niet haalde, maakt stap 5 tot en met 7 af (ongeveer 15 minuten). Wie thuis geen computer heeft, maakt dit af aan het begin van I3.2. Iedereen bewaart `voorbeelden.txt`, `test.txt`, `leer.py` en het werkblad voor I3.2.
+**Huiswerk.** Wie mijlpaal 3 niet haalde, maakt stap 5 tot en met 7 af (ongeveer 15 minuten). Vwo maakt ook de verwarringstabel. Wie thuis geen computer heeft, maakt dit af aan het begin van I3.2. Iedereen bewaart `voorbeelden.txt`, `test.txt`, `leer.py` en het werkblad voor I3.2.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 14, 4 minuten.** Het reflectieformulier staat onderaan het werkblad. Iedereen vult het alleen in en levert het in bij de deur.
+**Slide 14, 4 minuten.** Deel het [reflectieformulier](reflectieformulier.txt) uit, één per leerling. Iedereen vult het alleen in en levert het in bij de deur. Het werkblad met het logboek houden ze voor I3.2.
 
 1. Wat staat er in `voorbeelden.txt`, en waarom staan er voorbeelden van beide letters in? (doel 1)
 2. Je score was 100% op je eigen tekeningen en lager op die van een ander tweetal. Wat zegt dat over het model? (doel 2)
@@ -166,7 +166,7 @@ Sorteer de formulieren na de les op vraag 2. Heeft minder dan 80% die goed, begi
 ## Differentiatie havo/vwo
 
 - **Havo:** stap 1 tot en met 7 in de les; stap 8 als er tijd is.
-- **Vwo:** ook stap 8, en daarna de verwarringstabel: een functie van ongeveer acht regels die telt hoeveel T's een L werden en andersom.
+- **Vwo:** ook stap 8, en thuis de verwarringstabel: een functie van ongeveer acht regels die telt hoeveel T's een L werden en andersom.
 - **Extra (beide):** twee andere letters kiezen en uitleggen waarom de score hoger of lager uitvalt.
 - **Meer steun:** geef `voorspel` met de lus er al in, zodat alleen de regel in de lus ontbreekt. Een tweetal dat de data niet af krijgt, start met de zes voorbeelden uit `voorbeelden.txt`.
 
@@ -186,7 +186,8 @@ Sorteer de formulieren na de les op vraag 2. Heeft minder dan 80% die goed, begi
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (stappen, mijlpalenlijst, logboek, reflectieformulier en verwarringstabel), één per tweetal. Deel het uit bij slide 11: eerder verklapt het de ontdekking.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (stappen, mijlpalenlijst, logboek en verwarringstabel), één per tweetal. Deel het uit bij slide 11: eerder verklapt het de ontdekking.
+- Het [reflectieformulier](reflectieformulier.txt), los afgedrukt, één per leerling.
 - Bestanden bij deze les: [`leer.py`](materiaal/leer.py) (met een gat in `voorspel`), `voorbeelden.txt` (zes startvoorbeelden) en `test_voorbeeld.txt` (twaalf tekeningen als reservetest). Geef de leerlingen `leer.py` en `voorbeelden.txt`; houd `test_voorbeeld.txt` achter als reserve.
 - Een computer met Python 3.11 of nieuwer per tweetal, met Thonny of een andere editor. Er zijn geen extra bibliotheken nodig.
 - Eén wisbordje en stift per leerling, per leerling een blaadje met een leeg raster van 5 bij 5 (slide 4), en je eigen mijlpalenlijst.
