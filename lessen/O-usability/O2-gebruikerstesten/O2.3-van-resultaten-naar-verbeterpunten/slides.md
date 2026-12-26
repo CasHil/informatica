@@ -109,7 +109,7 @@ clicks: 2
 
 <!--
 UITLEG STAP 1 (0:12 tot 0:15). Eén nieuw idee: je ordent notities tot problemen, en zet ze in een matrix. Dit is ook het voordoen, hardop denken.
-Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klik ik. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de notities zijn de opmerkingen van het telblad uit O2.2.
+Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klik ik. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de twaalf notities zijn zulke opmerkingen als op het telblad van O2.2, nu van een andere app.
 Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem: de knop staat onder aan de pagina en je ziet hem pas na scrollen. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 beschrijven samen één probleem: je krijgt geen teken dat het gelukt is."
 Klik 2: "Nu tel ik per rij hoeveel van de vijf testers het kregen. Reserveerknop: vier van vijf. De klok: drie van vijf. Een kleur die Noor lelijk vindt: één van vijf. Ik schrijf 'vier van vijf' en geen percentage: 80 procent klinkt stelliger dan vijf testers rechtvaardigen."
 Wat er niet bij komt: ernst en volgorde komen op slide 9.
@@ -191,7 +191,6 @@ clicks: 1
 CONTROLE 3 (0:22 tot 0:23). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is D. Wie A kiest, vertrouwt op het aantal testers en vergeet wat het probleem doet. Wie B kiest, wil bewijs voor wat al ernstig is: de test kost tijd, de ramp niet. Wie C kiest, zet een ramp bij de problemen die je mag laten liggen. Ik vraag dan: "Wat verlies je als iemand het tegenkomt?"
 Valt het tegen, dan laat ik slide 11 nog een keer zien en vraag ik: "Wie is de gebruiker die dit overkomt?"
-Is er zo weinig tijd dat ook de ramp niet past, dan wordt het een bekend gebrek en schrijf je dat eerlijk op (zie P.9, D1.25).
 -->
 
 ---
@@ -273,16 +272,16 @@ Ik loop eerst langs de leerlingen die bij controle 1 en 4 twijfelden.
 
 # Exit-ticket
 
-Z: de zoekbalk mist "Oplader" met hoofdletter. Sam, Noor en Yara hadden dit, Daan en Mo niet. Ernst 2.
+Probleem Z: de zoekbalk vindt Oplader niet met een hoofdletter. Sam, Noor en Yara liepen er tegenaan, Daan en Mo niet. Ernst 2.
 
 1. Teken de rij van Z in de matrix
 2. Wat is de score van Z?
-3. Probleem Y: ernst 4, één tester. Aanpakken?
+3. Scores: V 9, W 8, X 6 (ernst 2), Y 4 (ernst 4). Tijd voor twee. Welke pak je aan?
 4. Schrijf een verbeterpunt voor Z in drie delen
 
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam. Ik lees Z voor en zeg erbij dat Sam, Noor en Yara het opnieuw typten.
-Vraag 1 toetst doel 1 (drie stippen, 3 van 5), vraag 2 en 3 doel 2 (score 6, ja meenemen), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
+Vraag 1 toetst doel 1 (drie stippen, 3 van 5), vraag 2 en 3 doel 2 (score 6; V en W, en Y erbij omdat het een ramp is), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
 Na de les noteer ik per vraag het percentage goed en fout. Schrijft meer dan een kwart alleen een wens, dan schrijf ik aan het begin van O3.1, vóór de ophaalvraag, één minuut samen met de klas het verbeterpunt voor Z op het bord.
 -->
 

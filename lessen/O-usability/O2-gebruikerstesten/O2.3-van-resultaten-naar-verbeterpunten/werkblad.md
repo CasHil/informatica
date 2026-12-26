@@ -65,9 +65,11 @@ Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een d
 
 ## Opdracht 3: zet de problemen op volgorde
 
-> **Zo bepaal je de volgorde.** Score = ernst × aantal testers. De hoogste score pak je als eerste aan. Bij een gelijke score gaat de hoogste ernst voor. Een probleem met ernst 4 (een ramp) pak je altijd aan, ook als het maar één tester overkwam.
+> **Zo bepaal je de volgorde.** Score = ernst × aantal testers. De hoogste score pak je als eerste aan. Bij een gelijke score gaat de hoogste ernst voor. Een probleem met ernst 4 (een ramp) komt er altijd bij, bovenop het aantal dat je koos, ook als het maar één tester overkwam.
 
-**a. (vwo)** Bepaal zelf de ernst van elk probleem uit je matrix, van 1 (kleine ergernis) tot 4 (ramp). Gebruik de drie vragen: hoe vaak, hoe erg, te omzeilen? Schrijf bij elk cijfer een korte reden.
+**a. (vwo)** Bepaal zelf de ernst van elk probleem uit je matrix, van 1 (kleine ergernis) tot 4 (ramp). Gebruik de drie vragen: hoe vaak gebeurt het, hoe erg is het, en kan de gebruiker eromheen werken? Schrijf bij elk cijfer een korte reden.
+
+Ernst: 1 = het hindert niet. 2 = het hindert, maar de taak lukt. 3 = de taak mislukt of kost veel moeite. 4 = ramp: iets is weg en komt niet terug.
 
 | Letter | Ernst | Reden |
 | --- | --- | --- |

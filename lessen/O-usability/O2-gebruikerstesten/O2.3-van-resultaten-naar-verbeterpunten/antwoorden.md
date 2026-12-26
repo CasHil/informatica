@@ -95,7 +95,7 @@ Wat telt: een getal bij het bewijs, een verandering die je kunt tekenen (kleur, 
 
 1. (T1) Doel 1. Drie stippen: onder Sam, Noor en Yara; twee lege vakjes (Daan, Mo). "3 van 5." Veelgemaakte fouten: een stip bij alle vijf of bij Daan en Mo (de testers zonder probleem).
 2. (T1) Doel 2. Score: 2 × 3 = **6**. Veelgemaakte fouten: 5 (optellen), 3 (alleen het aantal testers), 23 (de cijfers achter elkaar).
-3. (T1) Doel 2. **Ja.** Ernst 4 gaat mee, ook bij één tester: een ramp laat je niet liggen. Een leerling die "nee" schrijft omdat score 4 laag is, ziet de score als wet.
+3. (T1) Doel 2. **V en W, en Y erbij.** V en W hebben de hoogste scores. Y is een ramp (ernst 4) en komt er altijd bij. Een leerling die alleen V en W schrijft, ziet de score als wet.
 4. (T2) Doel 3. Voorbeeld: Bewijs: 3 van 5 testers typten "Oplader" met een hoofdletter en vonden niets; ze tikten het opnieuw in. Verandering: het zoekveld maakt geen verschil tussen hoofdletters en kleine letters. Controle: volgende test, taak 1: 5 van 5 vinden de oplader bij de eerste zoekopdracht, ook met een hoofdletter. Veelgemaakte fouten: een wens ("maak de zoekbalk beter"), een controle zonder getal ("kijken of het werkt"), bewijs zonder aantal.
 5. Vrije vraag; sorteer op vraag 4 (zie het lesplan).
 

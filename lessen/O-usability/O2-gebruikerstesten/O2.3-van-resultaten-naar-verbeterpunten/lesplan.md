@@ -14,7 +14,7 @@ Vijf testers, twaalf notities, en je mag er maar drie als eerste aanpakken. Elk 
 | **Volgende les** | O3.1 Schetsen en prototypes maken (vwo: O2.4 Twee ontwerpen vergelijken komt later in het thema) |
 | **Voorkennis** | de ernstschaal 1 tot 4 met de drie vragen hoe vaak, hoe erg, te omzeilen (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), tester, taak, hardop denken, waarneming, bekend gebrek en "eerst op ernst, dan op het aantal testers" (P.10) |
 
-De twaalf notities van Leenbox zijn de opmerkingen van het telblad uit O2.2. O3.1 gaat verder met de verbeterpunten voor Leenbox uit opdracht 6 (de klok krijgt het woord "Verleng"; controle 5 van 5 binnen 20 seconden): verander die antwoorden niet zonder O3.1 mee te nemen. Opdracht 5 is de aanloop naar O2.4 (vwo). De leerlingen hebben geen computer nodig.
+De twaalf notities zijn zulke opmerkingen als op het telblad van O2.2, nu van een andere app. O3.1 gaat verder met de verbeterpunten voor Leenbox uit opdracht 6 (de klok krijgt het woord "Verleng"; controle 5 van 5 binnen 20 seconden): verander die antwoorden niet zonder O3.1 mee te nemen. Opdracht 5 is de aanloop naar O2.4 (vwo). De leerlingen hebben geen computer nodig.
 
 ## Leerdoelen
 
@@ -81,33 +81,21 @@ Laat bij slide 7, 9 en 11 eerst voorspellen. Na de klik legt een leerling uit wa
 
 **Slide 7, 3 minuten.** Voorspel: "Hoeveel problemen zitten in deze twaalf notities?" (zes)
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik leg notities met dezelfde oorzaak bij elkaar. Notitie 1 tot en met 4 zoeken allemaal de knop: die staat onder aan de pagina en je ziet hem pas na scrollen. Dat is één probleem. Zo maak ik zes rijen. Elke stip is een tester." |
-| 2 | "Nu tel ik per rij. Reserveerknop: vier van vijf. De klok: drie van vijf. Ik schrijf 'vier van vijf', geen percentage: bij vijf testers zegt tachtig procent te veel." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 3 minuten.** Voorspel vóór klik 2: "Welk probleem staat straks bovenaan?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Bij elk probleem zet ik de ernst, met de drie vragen. Reserveerknop: Daan gaf op, dus drie. Afzeggen zonder vraag: weg en niet terug, vier. De kleur is smaak: één." |
-| 2 | "Score is ernst keer testers. Reserveerknop: drie keer vier is twaalf. De klok: negen. Het tabblad: één keer vijf is vijf. Afzeggen en reserveren hebben allebei vier; bij gelijke score gaat de ernst voor." |
+De zinnen per klik staan in de notities.
 
 Zeg erna: "De score helpt je bij het gesprek, maar is geen wet."
 
 **Slide 11, 2 minuten.** Voorspel: "We hebben tijd voor drie. Welke drie?" (A, B en F)
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Bovenaan staan A, B en F. Nu controleer ik: zit er een ramp in de rest? Afzeggen zonder vraag, ernst vier. Eén tester, maar die is zijn reservering kwijt. Een ramp laat ik niet liggen, dus E gaat erbij. C valt af." |
+De zinnen per klik staan in de notities.
 
 **Slide 13, 3 minuten.** Vraag eerst: "Wat is er vaag aan deze zin?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst het probleem met bewijs: vier van vijf zochten lang naar Reserveer en Daan gaf op. Wat ik zag, met aantallen." |
-| 2 | "Dan de verandering: de knop blijft onder in beeld, ook als je scrolt. Iets wat ik kan tekenen, niet 'duidelijker'." |
-| 3 | "Dan de controle: dezelfde taak, nieuwe testers. Vinden vijf van vijf de knop binnen tien seconden?" |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -160,7 +148,7 @@ Wie bij moment 1 tot en met 5 fout had, begint opdracht 3 met jou. Vraag tijdens
 
 1. Teken de rij van Z in de matrix. (doel 1; stippen bij Sam, Noor en Yara)
 2. Wat is de score van Z? (doel 2; 6)
-3. Y heeft ernst 4 en één tester. Pak je Y aan? (doel 2; ja)
+3. Scores: V 9, W 8, X 6 (ernst 2), Y 4 (ernst 4). Tijd voor twee. Welke pak je aan? (doel 2; V en W, en Y erbij: ramp)
 4. Schrijf een verbeterpunt voor Z in drie delen. (doel 3)
 
 Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent goed is. Schrijft meer dan een kwart bij vraag 4 alleen een wens, schrijf dan aan het begin van O3.1 samen het verbeterpunt voor Z op het bord.
