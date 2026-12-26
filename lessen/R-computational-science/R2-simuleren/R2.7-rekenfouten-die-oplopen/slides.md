@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R2.7 Rekenfouten die oplopen"
+title: "R2.7 Afrondingsfouten die oplopen"
 info: Informatica vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
 ---
 
-# Rekenfouten die oplopen
+# Afrondingsfouten die oplopen
 
-Wanneer een kleine afronding groot wordt
+Tien keer 0,1. Dat is toch gewoon 1?
 
 <!--
 Les R2.7 (alleen vwo). Bouwt voort op C4.3 (kommagetallen, afronden) en op de tijdstap uit R1.3 en de simulaties van R2.
@@ -87,7 +87,7 @@ layout: statement
 build: words
 ---
 
-# Tien keer zoveel stappen, <Marker>honderd keer</Marker> zoveel fout
+# In deze som: tien keer zoveel stappen, ongeveer <Marker>honderd keer</Marker> zoveel fout
 
 <!--
 ONTDEKKEN (0:11). De ontdekking in één zin, net door de klas gevonden. Het is een ruwe regel: in deze som was de factor bij tien keer meer stappen steeds tussen 70 en 180.
@@ -119,14 +119,14 @@ clicks: 4
 
 # Elke stap rekent verder met de afgeronde som
 
-<div style="font-size: 28px; line-height: 2">
+<Stagger :at="1">
 
-<div v-click>som na 1 stap: <code>0.1</code></div>
-<div v-click>som na 3 stappen: <code>0.30000000000000004</code></div>
-<div v-click>som na 8 stappen: <code>0.7999999999999999</code></div>
-<div v-click>som na 10 stappen: <code>0.9999999999999999</code></div>
+- na 1 stap is de som `0.1`
+- na 3 stappen: `0.30000000000000004`
+- na 8 stappen: `0.7999999999999999`
+- na 10 stappen: `0.9999999999999999`
 
-</div>
+</Stagger>
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: de fout van een vorige stap wordt het begin van de volgende. Eén klik per rij; voordat ik klik, laat ik het getal voorspellen.
@@ -157,6 +157,8 @@ clicks: 1
 
 # Hoe vaak draait deze lus?
 
+Schrijf één getal op.
+
 ```python
 t = 0.0
 stappen = 0
@@ -166,11 +168,7 @@ while t < 1.0:
 print(stappen)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Antwoord: 11 keer. De tijdlijn op de volgende slide laat zien waarom.
-
-</div>
+<p v-click>Antwoord: 11 keer.</p>
 
 <!--
 UITLEG stap 2 (0:16 tot 0:17). Eerst voorspelt de klas: iedereen schrijft het aantal stappen op het wisbordje. Ik verwacht 10 als antwoord. Ik tel de antwoorden. Dan pas klik ik.
@@ -210,7 +208,7 @@ while t < 0.8:
 <!--
 CONTROLE 2 (0:20 tot 0:21). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed is C, 9. Bij stap 8 is t 0.7999999999999999: kleiner dan 0,8, dus nog een ronde.
 Wie B kiest, rekent zoals op papier. Wie A telt tot 0,7. Wie D kiest, past het antwoord van 1,0 toe op 0,8.
-Ik vraag door: "Waarom is het bij 0.5 niet fout?" Stap 5 geeft precies 0.5. Soms klopt het, soms niet: je kunt er niet op bouwen.
+Ik vraag door: "Gaat het dan altijd fout?" Dat zoeken ze straks zelf uit bij opdracht 1c.
 Mondeling erachteraan: "Is één ronde van de lus hetzelfde als één seconde simulatietijd? Ja of nee?" Goed: nee, een ronde is één keer het blok; bij tijdstap 0,1 is dat een tiende seconde. Wie ja zegt, verwart rondes met seconden.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, klik 8.
 -->
@@ -256,9 +254,13 @@ Eén ding blijft: t zelf is niet perfect (0.30000000000000004 bij stap 3). Maar 
 clicks: 1
 ---
 
-# Welke lus telt bij elke grens goed?
+# Welke lus doet altijd het juiste aantal ronden?
 
 <Keuze :opties="['while t < grens: t = t + dt', 'for stap in range(round(grens / dt))', 'for stap in range(int(grens / dt))', 'while t != grens: t = t + dt']" :goed="1" />
+
+<style>
+.slidev-layout ol.keuze { grid-template-columns: 1fr; }
+</style>
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Goed: B.
@@ -270,7 +272,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en noem ik de drie 
 
 # Samen: loop de tijdstappen na
 
-Opdracht 1 op het werkblad. Hoe vaak draait `while t < grens` met tijdstap 0,1?
+Pak je werkblad, opdracht 1. Hoe vaak draait `while t < grens` met tijdstap 0,1?
 
 | grens | wat je verwacht | wat de lus doet |
 | --- | --- | --- |
@@ -279,7 +281,7 @@ Opdracht 1 op het werkblad. Hoe vaak draait `while t < grens` met tijdstap 0,1?
 | 0,5 | 5 | ? |
 
 <!--
-BEGELEIDE INOEFENING (0:25 tot 0:30) en CONTROLE 4. Opdracht 1. Op het werkblad staat de tabel met t na elke stap. 1a (grens 0,8: 9 ronden) doe ik voor, de klas zegt het mee. 1b (grens 0,9: 10 ronden) in tweetallen; wie twijfelt, krijgt een vraag: "Wat weet je nu al van ronde 8 en 9?" 1c (grens 0,5: 5 ronden, klopt wel) alleen.
+BEGELEIDE INOEFENING (0:25 tot 0:30) en CONTROLE 4. Ik deel nu pas het werkblad uit: het verklapt wat de klas eerst zelf zag. Opdracht 1. Op het werkblad staat de tabel met t na elke stap. 1a (grens 0,8: 9 ronden) doe ik voor, de klas zegt het mee. 1b (grens 0,9: 10 ronden) in tweetallen; wie twijfelt, krijgt een vraag: "Wat weet je nu al van ronde 8 en 9?" 1c (grens 0,5: 5 ronden, klopt wel) alleen.
 Na 1c schrijft de klas het aantal ronden bij 0,5 op het wisbordje. Wie 6 schrijft, past de regel "altijd een te veel" toe. Dat klopt niet: soms is de som net goed.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfstandig werken in.
 -->
@@ -289,20 +291,14 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfs
 # Werk nu zelf verder op het werkblad
 
 - Iedereen: opdracht 2 en 3
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Twee minuten alleen. Vast? Hint, buur
 - Klaar? Opdracht 5 (extra)
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Thuis: opdracht 4 en 6.
-
-</div>
+- Thuis: opdracht 4 en 6
 
 <Timer :minuten="16" />
 
 <!--
-ZELFSTANDIG WERKEN (0:30 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (opdracht 2 en 3; opdracht 4 en 6 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer; opstarten van de computer duurt 2 minuten), hulp (buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 5, extra).
+ZELFSTANDIG WERKEN (0:30 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (opdracht 2 en 3; opdracht 4 en 6 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer; opstarten van de computer duurt 2 minuten), hulp (eerst een hint achter op het blad, dan de buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 5 of 7, extra).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
@@ -311,12 +307,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe
 # Wat neem je mee uit deze les?
 
 1. Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent.
-2. Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer?
+2. `while t < 1.1` met tijdstap 0,1 draait 12 keer. Hoe kan dat?
 3. Herschrijf die lus met een stapteller.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
-Antwoorden: 1) abs(som - 100000.0). Doel 1. 2) De som rondt elke stap af en na 8 stappen is t 0.7999999999999999, kleiner dan 0,8: een ronde extra. Doel 2. 3) for stap in range(round(0.8 / 0.1)): met t = (stap + 1) * 0.1. Doel 3.
+Antwoorden: 1) abs(som - 100000.0). Doel 1. 2) Na 11 ronden is t 1.0999999999999999, kleiner dan 1,1. Dus komt er een ronde bij. Doel 2. 3) for stap in range(round(1.1 / 0.1)): met t = (stap + 1) * 0.1. Doel 3.
 Ik sorteer de briefjes na de les op vraag 2 en noteer het percentage per antwoord.
 -->
 

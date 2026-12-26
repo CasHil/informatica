@@ -1,12 +1,12 @@
-# Antwoorden R2.7: Rekenfouten die oplopen
+# Antwoorden R2.7: Afrondingsfouten die oplopen
 
 Alle uitkomsten zijn nagerekend met Python 3.15.
 
 ## Exit-ticket
 
 1. (T1) Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent. Doel 1. Goed: `abs(som - 100000.0)`. Veelgemaakte fouten: `som - 100000.0` zonder `abs` (kan negatief zijn), of `som == 100000.0` (een vergelijking, geen afwijking).
-2. (T2) Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer? Doel 2. Goed: de som wordt elke ronde afgerond, en na 8 ronden is `t` 0.7999999999999999, kleiner dan 0,8. Veelgemaakte fouten: "kommagetallen zijn onnauwkeurig" (het oplopen ontbreekt), of "acht keer, want 0,8 gedeeld door 0,1" (rekent op papier).
-3. (T2) Herschrijf die lus met een stapteller. Doel 3. Goed: `for stap in range(round(0.8 / 0.1))` met `t = (stap + 1) * 0.1`. Veelgemaakte fouten: `int` in plaats van `round` (kapt af), of `while t != 0.8` (de lus stopt dan niet).
+2. (T2) `while t < 1.1` met tijdstap 0,1 draait 12 keer. Hoe kan dat? Doel 2. Goed: na 11 ronden is `t` 1.0999999999999999, kleiner dan 1,1. Dus komt er een ronde bij. Veelgemaakte fouten: "kommagetallen zijn onnauwkeurig" (het oplopen ontbreekt), of "elf keer, want 1,1 gedeeld door 0,1" (rekent op papier).
+3. (T2) Herschrijf die lus met een stapteller. Doel 3. Goed: `for stap in range(round(1.1 / 0.1))` met `t = (stap + 1) * 0.1`. Veelgemaakte fouten: `int` in plaats van `round` (kapt af), of `while t != 1.1` (de lus stopt dan niet).
 
 ## Opdracht 1
 
@@ -97,3 +97,18 @@ Uitvoer:
 **c.** (T1) Nee: bij dt = 0,01 is `t` na de lus 1.0000000000000007.
 
 **d.** (I) Groter: 7e-16, tegen 1,1e-16 na 10 stappen van 0,1. Toch klopt het aantal ronden, want `t` komt net boven 1.0 uit in plaats van eronder. Meer stappen maken de fout groter, maar of je een ronde te veel krijgt, hangt af van de kant waar de fout op valt.
+
+## Opdracht 7 (extra)
+
+(I) Van 1 tot en met 30 gaat het fout bij n = 6, 7, 10, 13, 14, 15, 19, 22, 23, 24, 26, 27, 28, 29 en 30. Een simpele regel is er niet. Een goed antwoord zegt dat het afhangt van de kant waar de opgetelde afrondfout uitkomt: net onder 1.0 geeft een ronde te veel.
+
+```python
+for n in range(1, 31):
+    t = 0.0
+    ronden = 0
+    while t < 1.0:
+        t = t + 1 / n
+        ronden = ronden + 1
+    if ronden != n:
+        print(n, ronden)
+```
