@@ -9,10 +9,11 @@ layout: cover
 
 # Klopt het model?
 
-Een model vergelijken met metingen
+Twee modellen, dezelfde thee: welk geloof je?
 
 <!--
-Les R2.3. Vorige les: R2.2 Eenvoudige regels, ingewikkeld gedrag. Volgende les: R2.4 Proeven doen met een simulatie.
+Les R2.3. Vorige les: R2.2 Eenvoudige regels, ingewikkeld gedrag. Volgende les: R2.4 Experimenteren met een simulatie.
+Het werkblad deel ik pas uit op slide 16.
 Ik leg klaar: wisbordjes en stiften, werkblad R2.3 (één per leerling), briefjes voor het exit-ticket.
 -->
 
@@ -75,7 +76,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Bij klik 1: het streepje tussen model A en elke meting, met het verschil erbij (model min meting). Bij klik 2: hetzelfde voor model B.
-Na klik 2 vraag ik de tweetallen, 30 seconden lang: "Je hebt nu twaalf getallen per model. Hoe maak je er één getal van, zodat je kunt kiezen?" Twee of drie tweetallen delen hun idee (optellen, gemiddelde). Het idee "optellen met plus en min" komt zeker: dat laat ik even liggen.
+Na klik 2 vraag ik de tweetallen, 30 seconden lang: "Je hebt nu dertien getallen per model. Hoe maak je er één getal van, zodat je kunt kiezen?" Twee of drie tweetallen delen hun idee (optellen, gemiddelde). Het idee "optellen met plus en min" komt zeker: dat laat ik even liggen.
 Ik noteer niet wat goed is. Bij klik 3 zie je de uitkomst van één manier: B wint, met 5,1 tegen 6,1. Met het oog was dat niet te zien. Dat is de ontdekking: je hebt een getal nodig.
 -->
 
@@ -106,7 +107,7 @@ Doel 1 controleer ik bij CONTROLE 1, 2, 3 en 6, doel 2 bij CONTROLE 4, opdracht 
 
 Model A, minuut 20.
 
-<div style="font-size: 60px; font-weight: 900; margin: 28px 0; font-variant-numeric: tabular-nums">66,7 − 60,0 = <span style="background: var(--c-sunflower); padding: 0 12px; border-radius: 6px">+6,7</span></div>
+## 66,7 − 60,0 = <Marker>+6,7</Marker>
 
 Bij plus zit het model te hoog, bij min te laag.
 
@@ -123,7 +124,7 @@ Het teken zegt de richting. Dat komt zo meteen nog van pas.
 
 Zonder plus of min. Tel op. Deel door het aantal.
 
-<div style="font-size: 52px; font-weight: 900; margin: 28px 0">abs(−3) geeft 3</div>
+## abs(−3) geeft 3
 
 `abs` haalt het teken weg.
 
@@ -181,9 +182,16 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:20). Eén klik per denkstap; de teksten staan in het lesplan. Het model is hier afgerond op hele graden, zodat de sommen kloppen op papier. Het is model factor = 0,03.
+VOORDOEN, hardop denken (0:15 tot 0:20). Eén klik per denkstap. Ik zeg:
+Klik 1 en 2: "Wat het model zegt en wat we maten, op dezelfde minuten. Index 0 hoort bij index 0."
+Klik 3: "Ik begin met totaal 0, net als bij het optellen van een lijst."
+Klik 4 en 5: "Index 0: 72 min 72 is 0. abs van 0 is 0, het totaal blijft 0."
+Klik 6 en 7: "Index 1: 58 min 60 is min 2. abs maakt er 2 van. Totaal 2."
+Klik 8 en 9: "Index 2: 48 min 51 is min 3. abs: 3. Totaal 5."
+Klik 10 en 11: "Index 3: 41 min 43,5 is min 2,5. abs: 2,5. Totaal 7,5."
+Klik 12: "Delen door 4: 1,875. Gemiddeld zit dit model 1,9 graden ernaast."
+Vanaf klik 6 zegt de klas het verschil voordat ik klik. Het model is hier afgerond op hele graden, zodat de sommen kloppen op papier. Het is model factor = 0,03.
 Bij elke ronde zeg ik dezelfde zin: "Eerst het verschil van dit punt, dan abs, dan erbij."
-Bij klik 12 (print): 1,875. Ik zeg erbij: "Gemiddeld zit dit model 1,9 graden ernaast."
 Ik benoem expliciet: dit is dezelfde lus met een totaal die de leerlingen kennen uit D1.8, en `i` is de index in beide lijsten (D1.14): "model[i] en meting[i] horen bij elkaar". Zie ik bij de voorspelling vanaf klik 6 dat veel leerlingen de index verkeerd lezen, dan leg ik kort uit dat de eerste index 0 is.
 -->
 
@@ -245,10 +253,10 @@ print(beste_factor, round(beste_afwijking, 2))
 
 `0.027 0.57`
 
-De lus probeert 0.011, 0.012 tot en met 0.059. De functie `gemiddelde_afwijking` staat op je werkblad.
+De lus probeert 0,011 tot en met 0,059.
 
 <!--
-UITLEG stap 3, vervolg (0:24 tot 0:26). Geen nieuw idee, wel een vertaling: de handeling van de vorige slide in een lus. gemiddelde_afwijking(factor) is de functie van het voordoen, nu met de factor als invoer (zie het werkblad, opdracht 5).
+UITLEG stap 3, vervolg (0:24 tot 0:26). Geen nieuw idee, wel een vertaling: de handeling van de vorige slide in een lus. gemiddelde_afwijking(factor) is de functie van het voordoen, nu met de factor als invoer (die staat bij opdracht 5 van het werkblad, dat ik op slide 16 uitdeel).
 Ik vraag: "Welke regel onthoudt de beste tot nu toe?" De if. Ik wijs op het patroon: "kleinste zoeken" met een lus en een bijhouder, bekend uit D1.14.
 Loopt de les uit, dan sla ik deze slide over en is opdracht 5 op het werkblad huiswerk.
 -->
@@ -291,7 +299,7 @@ Heeft minder dan 80% het goed, dan speel ik de vorige slide nog eens af en vraag
 clicks: 2
 ---
 
-# Dezelfde factor, een ander glas
+# Dezelfde factor, nu in een glas
 
 <Afkoeling :stappen="[
   { glas: true, punten: 'alle' },
@@ -310,7 +318,9 @@ Bij klik 2: met factor = 0,039 past het weer (0,3). De formule blijft gelden, ma
 clicks: 1
 ---
 
-# Samen: welk model past beter, 0,025 of 0,030?
+# Samen: past 0,025 of 0,030 beter?
+
+Pak je werkblad, opdracht 1.
 
 | minuut | meting | factor = 0,025 | factor = 0,030 |
 | --- | --- | --- | --- |
@@ -327,7 +337,7 @@ Gemiddelde afwijking: 0,025 geeft 1,9. 0,030 geeft 2,2.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:37). Werkblad opdracht 1. Ik doe: afwijking van minuut 10 bij factor = 0,025 (74,3 min 72,0 is +2,3). Wij doen: de rest van factor = 0,025 en het gemiddelde, de klas zegt het mee. Jij doet: factor = 0,030, alleen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:37). Ik deel nu pas het werkblad uit: het kader legt uit wat de klas eerst zelf moest bedenken. Opdracht 1. Ik doe: afwijking van minuut 10 bij factor = 0,025 (74,3 min 72,0 is +2,3). Wij doen: de rest van factor = 0,025 en het gemiddelde, de klas zegt het mee. Jij doet: factor = 0,030, alleen.
 Na het werken schrijft iedereen de gemiddelde afwijking van factor = 0,030 op één decimaal op het wisbordje. Daarna klik ik: 2,2 (11,2 gedeeld door 5). 0,025 geeft 1,9 (9,4 gedeeld door 5).
 Wie −2,2 schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen. Heeft minder dan 80% het goed, dan doen we opdracht 1 nog een keer samen, met factor = 0,030 op het bord.
 -->
@@ -336,18 +346,18 @@ Wie −2,2 schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen.
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 2 en 3, vwo ook 4a
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 4 of 7a
+- Nu: opdracht 2 en 3
+- Twee minuten alleen. Vast? Hint, buur
+- Klaar? Havo 4, vwo 6
+- Thuis: 4 en 5, vwo ook 6
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Anders maak ik eerst opdracht 1 samen af en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 7a).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 6).
 Wie bij controle 5 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Havo: opdracht 2 en 3 (samen ongeveer 8 minuten). Vwo: opdracht 2, 3 en 4a (ongeveer 9 minuten). Opdracht 5 (computer) en 6 zijn huiswerk.
+Iedereen: opdracht 2 en 3 (samen ongeveer 8 minuten). Wie klaar is: havo opdracht 4, vwo opdracht 6. Alles op papier. Huiswerk: opdracht 4 en 5 als die niet af zijn, vwo ook 6.
 Ik loop eerst langs wie bij controle 3 of 6 twijfelde.
 -->
 
@@ -355,15 +365,13 @@ Ik loop eerst langs wie bij controle 3 of 6 twijfelde.
 
 # Wat neem je mee uit deze les?
 
-1. Afwijkingen 1, −3, 2, 0. Gemiddelde afwijking?
-2. Gemiddelde afwijking 1,7, 2,0 en 5,1. Welke factor probeer je nu?
+1. Afwijkingen 1, −3, 2, 0. Wat is de gemiddelde afwijking?
+2. Soep: factor 0,010 geeft afwijking 3,2, factor 0,015 geeft 0,9 en 0,020 geeft 1,6. Welke factor probeer je nu?
 3. Waarom toets je ook op nieuwe metingen?
-
-Bij vraag 2: de factoren 0,025, 0,030 en 0,035 geven die gemiddelde afwijkingen.
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in. Alleen schrijven.
-Vraag 1 (doel 1): 6 gedeeld door 4 is 1,5. Vraag 2 (doel 2): factor = 0,025 geeft 1,7, 0,030 geeft 2,0, 0,035 geeft 5,1. Probeer een waarde tussen 0,025 en 0,030. Goed is ook: "kleiner dan 0,030 maar groter dan 0,020".
+Vraag 1 (doel 1): 6 gedeeld door 4 is 1,5. Vraag 2 (doel 2): tussen 0,015 en 0,020, bijvoorbeeld 0,017. Goed is ook: tussen 0,010 en 0,020.
 Vraag 3 (doel 3): omdat het model al klopt voor de metingen waarmee je afstelde; of omdat de situatie anders kan zijn.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan begin ik R2.4 met één extra rekenvoorbeeld met plus, min en abs. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van R2.4 de laatste klik van slide 13 nog eens zien. Vooruitblik (0:49 tot 0:50): vandaag kwam er steeds dezelfde uitkomst uit. Volgende les zit er toeval in het model, dus een run geeft elke keer iets anders.
 -->

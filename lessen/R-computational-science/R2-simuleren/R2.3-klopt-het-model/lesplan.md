@@ -11,7 +11,7 @@ Twee modellen van dezelfde kop thee, en metingen die er een beetje tussendoor lo
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | R2.2 Eenvoudige regels, ingewikkeld gedrag |
-| **Volgende les** | R2.4 Proeven doen met een simulatie |
+| **Volgende les** | R2.4 Experimenteren met een simulatie |
 | **Voorkennis** | de woorden toestand, modelregel, instelling en factor, en `temp = temp - factor * (temp - kamer)` (R1.2); een model dat per stap een toestand verandert, in een lus (R1.2, R1.3); rekenen met expressies (D1.4); een lus met een totaal en `for i in range(...)` (D1.8); lijsten en indexen, en `for i in range(len(lijst))` (D1.13, D1.14); functies met een parameter en `return` (D1.10, D1.11) |
 
 **Woorden.** De afkoelregel en de woorden *instelling* en *factor* komen uit R1.2. Daar was de tijdstap 5 minuten en de factor ongeveer 0,1; hier is de tijdstap 1 minuut en de factor ongeveer 0,03. Nieuw zijn `abs` en de woorden *afwijking*, *gemiddelde afwijking*, *afstellen* en *toetsen*. Zeg "instelling", niet "parameter" (zoals R1.1).
@@ -39,8 +39,8 @@ De doelen komen pas op slide 5: de klas merkt eerst zelf dat je met je ogen niet
 | 0:20 | Controle van begrip | 10 | Wisbordvraag: rekenen (controle 3) | Schrijft een letter op |
 | 0:22 | Uitleg: afstellen | 11 en 12 | Probeert factoren, controle 4, toont de zoeklus | Voorspelt, schrijft op |
 | 0:26 | Uitleg: toetsen | 13 en 14 | Stelt af op eerste metingen, toetst op rest, controle 5 | Zegt welk getal hij vertrouwt, schrijft op |
-| 0:29 | Uitleg: een ander glas | 15 | Dezelfde factor bij een glas | Voorspelt of het past |
-| 0:31 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet: opdracht 1 | Werkblad opdracht 1, controle 6 |
+| 0:29 | Uitleg: een glas | 15 | Dezelfde factor bij een glas | Voorspelt of het past |
+| 0:31 | Begeleide inoefening | 16 | Deelt werkblad uit; samen opdracht 1 | Werkblad opdracht 1, controle 6 |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -75,7 +75,7 @@ Zeg dan: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat de
 
 1. Slide 3: "Dit zijn metingen van een kop thee, elke vijf minuten. Hier is model A, en hier model B. Welk model past beter?" Iedereen schrijft A of B op het wisbordje. Tel hardop en vraag per kamp "Waarom?".
 2. Slide 4, klik 1 en 2: de afwijking van model A en van model B bij elke meting.
-3. "Je hebt nu twaalf getallen per model. Hoe maak je daar één getal van?" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; "optellen" laat je even liggen.
+3. "Je hebt nu dertien getallen per model. Hoe maak je daar één getal van?" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; "optellen" laat je even liggen.
 4. Klik 3: de gemiddelde afwijking. A 6,1, B 5,1. "B past beter. Kon je dat zien?" Nee: je hebt een getal nodig.
 
 **Slide 6 en 7, 3 minuten.** Vraag op slide 6: "Wat is de afwijking van B op minuut 20?" 54,3 min 60,0 is −5,7. Vraag daarna op het wisbordje: "Bij een nieuw meetpunt geeft het model 45 graden en is de meting 48 graden. Wat is de afwijking?" (controle 1). Zeg op slide 7: "`abs` haalt het teken weg. Zo meteen zie je waarom."
@@ -96,15 +96,7 @@ Zeg dan: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat de
 
 **Slide 9, 5 minuten.** De gemiddelde afwijking van factor 0,03 in code, met het model afgerond op hele graden. Zeg bij elke ronde dezelfde zin: "Eerst het verschil van dit punt, dan `abs`, dan erbij."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 en 2 | "Wat het model zegt en wat we maten, op dezelfde minuten. Plek 0 hoort bij plek 0." |
-| 3 | "Ik begin met totaal 0, net als bij het optellen van een lijst." |
-| 4 en 5 | "Punt 0: 72 min 72 is 0. `abs` van 0 is 0, het totaal blijft 0." |
-| 6 en 7 | "Punt 1: 58 min 60 is min 2. `abs` maakt er 2 van. Totaal 2." |
-| 8 en 9 | "Punt 2: 48 min 51 is min 3. `abs`: 3. Totaal 5." |
-| 10 en 11 | "Punt 3: 41 min 43,5 is min 2,5. `abs`: 2,5. Totaal 7,5." |
-| 12 | "Delen door 4: 1,875. Gemiddeld zit dit model 1,9 graden ernaast." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 6 zegt de klas het verschil voordat je klikt. Haakt iemand af, zet dan de twee lijsten naast elkaar op het bord.
 
@@ -142,19 +134,19 @@ Vraag tot slot: "Welk model past beter?" Factor 0,025.
 
 **Slide 17, 9 minuten.** Begin pas als controle 5 en 6 goed gingen; maak anders eerst opdracht 1 samen af.
 
-Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen.
+Iedereen maakt opdracht 2 en 3. Wie klaar is: havo opdracht 4, vwo opdracht 6. Alles kan op papier. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Twee modellen vergelijken | samen | samen |
 | 2 | Een factor kiezen uit een tabel | in de les | in de les |
 | 3 | Toetsen op nieuwe metingen | in de les | in de les |
-| 4 | Het glas | huiswerk | 4a in de les, 4b en 4c huiswerk |
+| 4 | De thermosbeker | klaar of huiswerk | huiswerk |
 | 5 | Python (computer) | huiswerk | huiswerk |
-| 6 | Kwadraten | niet | huiswerk |
+| 6 | Kwadraten | niet | klaar of huiswerk |
 | 7 | Zelf de beste factor zoeken | extra | extra |
 
-Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier.
+Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 40 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier.
 
 Loop eerst langs wie bij controle 3 of 6 twijfelde en doe met hen opdracht 2a. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij opdracht 4 "Wat is je volgende stap?".
 
@@ -163,18 +155,18 @@ Loop eerst langs wie bij controle 3 of 6 twijfelde en doe met hen opdracht 2a. V
 **Slide 18, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
 1. Afwijkingen 1, −3, 2, 0. Wat is de gemiddelde afwijking? (doel 1, antwoord 1,5)
-2. Factor 0,025 geeft 1,7, factor 0,030 geeft 2,0 en factor 0,035 geeft 5,1. Wat probeer je nu? (doel 2, antwoord een waarde tussen 0,025 en 0,030)
+2. Soep: factor 0,010 geeft afwijking 3,2, factor 0,015 geeft 0,9 en 0,020 geeft 1,6. Welke factor probeer je nu? (doel 2, antwoord tussen 0,015 en 0,020; ook goed: tussen 0,010 en 0,020)
 3. Waarom toets je ook op nieuwe metingen? (doel 3, antwoord op de metingen van het afstellen past een model altijd; nieuwe metingen laten zien of het klopt)
 
-Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,025 en 0,030 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en `abs`. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien.
+Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,010 en 0,020 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en `abs`. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien.
 
 Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit er toeval in, en geeft elke run iets anders. Hoe doe je dan een proef?"
 
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 2 en 3 in de les; opdracht 4 en 5 thuis. Het getal dat telt is de gemiddelde afwijking.
-- **Vwo:** opdracht 4a in de les. Aan het teken van de afwijkingen zie je wat het model mist. Opdracht 6: waarom je soms kwadraten gebruikt.
-- **Sneller klaar:** opdracht 7a, de beste factor voor het glas zoeken.
+- **Vwo:** opdracht 6 als ze klaar zijn: waarom je soms kwadraten gebruikt. Opdracht 4 thuis: aan het teken van de afwijkingen zie je wat het model mist.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 6. Thuis met een computer: opdracht 7a.
 - **Meer steun nodig:** doe opdracht 1 nog eens, met factor 0,020 en 0,035. Modelwaarden op minuut 10, 20, 30, 40 en 50: bij 0,020: 77,2 · 66,7 · 58,2 · 51,2 · 45,5 (gemiddelde afwijking 6,8); bij 0,035: 69,0 · 54,3 · 44,0 · 36,8 · 31,8 (gemiddelde afwijking 5,8).
 
 ## Misconcepties
@@ -191,8 +183,8 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 16: het kader verklapt hoe je de getallen samenvat.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Voor opdracht 5 en 7 (thuis): een computer met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
 - De metingen zijn niet echt gemeten, maar voor deze les met een programma gemaakt: een afkoelende kop thee met een kleine extra afwijking, afgerond op een halve graad. Het glas koelt in dat programma sneller af. Wil je echte metingen, laat leerlingen dan thuis opdracht 7b doen.
 - Het model is de afkoelwet van Newton in stapjes van één minuut. De grafieken op slide 3, 4, 11, 13 en 15 rekenen met hetzelfde model.
