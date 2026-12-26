@@ -1,0 +1,1373 @@
+{
+  "version": 3,
+  "sha": "3fc5cf7124983a5c2b1529d4b99a29a2bdc8afef",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-124.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.21 opens with what the student learns",
+      "path": "/les/D1.21/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je gebruikt kant-en-klare code van anderen en zoekt op wat die doet.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je gebruikt kant-en-klare code van anderen en zoekt op wat die doet.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bibliotheken gebruiken"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een ander al voor je schreef"
+        },
+        {
+          "kind": "added",
+          "text": "Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Moet je echt alles zelf schrijven?"
+        }
+      ],
+      "path": "/dia/D1.21/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bibliotheken gebruiken"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een ander al voor je schreef"
+        },
+        {
+          "kind": "added",
+          "text": "Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Moet je echt alles zelf schrijven?"
+        }
+      ],
+      "path": "/dia/D1.21/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bibliotheken gebruiken"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een ander al voor je schreef"
+        },
+        {
+          "kind": "added",
+          "text": "Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Moet je echt alles zelf schrijven?"
+        }
+      ],
+      "path": "/dia/D1.21/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bibliotheken gebruiken"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een ander al voor je schreef"
+        },
+        {
+          "kind": "added",
+          "text": "Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Moet je echt alles zelf schrijven?"
+        }
+      ],
+      "path": "/dia/D1.21/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eigen programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Jij mag kiezen wat je maakt. Wat moet het kunnen?"
+        }
+      ],
+      "path": "/dia/D1.22/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eigen programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Jij mag kiezen wat je maakt. Wat moet het kunnen?"
+        }
+      ],
+      "path": "/dia/D1.22/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eigen programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Jij mag kiezen wat je maakt. Wat moet het kunnen?"
+        }
+      ],
+      "path": "/dia/D1.22/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eigen programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in vier lessen. Les 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 1: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Jij mag kiezen wat je maakt. Wat moet het kunnen?"
+        }
+      ],
+      "path": "/dia/D1.22/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum eigen programma: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 1: idee, eisen en ontwerp"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum eigen programma: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "Eigen programma 1: idee, eisen en ontwerp"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        }
+      ],
+      "path": "/les/D1.20/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        }
+      ],
+      "path": "/les/D1.20/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        }
+      ],
+      "path": "/les/D1.20/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        }
+      ],
+      "path": "/les/D1.20/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        }
+      ],
+      "path": "/les/D1.20/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        }
+      ],
+      "path": "/les/D1.20/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.21: Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.21: Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Naam: gooi. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het aantal ogen)."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) Naam: gooi. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het getal dat boven ligt)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "# Gooit één dobbelsteen en geeft het aantal ogen terug."
+        },
+        {
+          "kind": "added",
+          "text": "# Gooit één dobbelsteen en geeft het getal terug dat boven ligt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) De lijst moet minstens drie vragen hebben, anders valt er niets te kiezen. Manier 1: schud de lijst en geef alleen de eerste twee vragen aan de quiz:"
+        },
+        {
+          "kind": "added",
+          "text": "random.shuffle(vragen)"
+        },
+        {
+          "kind": "added",
+          "text": "twee_vragen = [vragen[0], vragen[1]]"
+        },
+        {
+          "kind": "added",
+          "text": "score = speel_quiz(twee_vragen)"
+        },
+        {
+          "kind": "added",
+          "text": "oordeel = geef_oordeel(score, len(twee_vragen))"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Score:\", score, \"van\", len(twee_vragen))"
+        },
+        {
+          "kind": "added",
+          "text": "print(oordeel)"
+        },
+        {
+          "kind": "added",
+          "text": "Elke vraag staat precies één keer in de geschudde lijst. Plek 0 en plek 1 zijn dus altijd twee verschillende vragen. Twee keer random.choice(vragen) kan wel twee keer dezelfde vraag geven. Manier 2: kies met random.choice, en kies de tweede opnieuw zolang hij gelijk is aan de eerste. Beide manieren zijn goed. Manier 1 is korter en heeft geen lus nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "D1.22 Eigen programma 1: idee, eisen en ontwerp"
+        }
+      ],
+      "path": "/les/D1.21/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.21: Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.21: Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Naam: gooi. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het aantal ogen)."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) Naam: gooi. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het getal dat boven ligt)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "# Gooit één dobbelsteen en geeft het aantal ogen terug."
+        },
+        {
+          "kind": "added",
+          "text": "# Gooit één dobbelsteen en geeft het getal terug dat boven ligt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) De lijst moet minstens drie vragen hebben, anders valt er niets te kiezen. Manier 1: schud de lijst en geef alleen de eerste twee vragen aan de quiz:"
+        },
+        {
+          "kind": "added",
+          "text": "random.shuffle(vragen)"
+        },
+        {
+          "kind": "added",
+          "text": "twee_vragen = [vragen[0], vragen[1]]"
+        },
+        {
+          "kind": "added",
+          "text": "score = speel_quiz(twee_vragen)"
+        },
+        {
+          "kind": "added",
+          "text": "oordeel = geef_oordeel(score, len(twee_vragen))"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Score:\", score, \"van\", len(twee_vragen))"
+        },
+        {
+          "kind": "added",
+          "text": "print(oordeel)"
+        },
+        {
+          "kind": "added",
+          "text": "Elke vraag staat precies één keer in de geschudde lijst. Plek 0 en plek 1 zijn dus altijd twee verschillende vragen. Twee keer random.choice(vragen) kan wel twee keer dezelfde vraag geven. Manier 2: kies met random.choice, en kies de tweede opnieuw zolang hij gelijk is aan de eerste. Beide manieren zijn goed. Manier 1 is korter en heeft geen lus nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "D1.22 Eigen programma 1: idee, eisen en ontwerp"
+        }
+      ],
+      "path": "/les/D1.21/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.20 Leesbare code: namen, commentaar, opbouw"
+        },
+        {
+          "kind": "added",
+          "text": "D1.20 Leesbare code schrijven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.22 Practicum: een eigen programma in vier lessen (les 1)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.22 Eigen programma 1: idee, eisen en ontwerp (les 1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen op slide 6, nadat de leerlingen zelf drie onbekende functies hebben gebruikt. In het practicum (D1.22 tot en met D1.25) hebben ze een dobbelsteen, een willekeurige vraag of een wortel nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad (één per leerling, met de kaart van random en math)."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad (één per leerling, met de kaart van random en math). Het kader over de bibliotheek staat op bladzijde 2. Deel het uit bij slide 3 en laat de klas het pas omdraaien bij slide 13."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 4 minuten: werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 5 minuten (4 minuten werken): werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Python kent altijd print, input en len. Ik heb import random weggelaten. Wat gebeurt er op regel 3?\" De klas voorspelt."
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Een NameError. De bibliotheek staat wel in de kast, maar ligt niet op tafel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"import random: pak de bibliotheek uit de kast en leg hem op tafel. Die regel staat helemaal bovenaan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"random: ga naar de bibliotheek. De punt: daarin. randint: pak deze functie. Die punt ken je van scores.append(12).\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De functie geeft een getal terug, deze keer 4. Ik vang het op in worp.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Er komt 4 op het scherm. Een volgende keer kan het een ander getal zijn. Dat is geen fout.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik pak random uit de kast.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Een vakje namen met Sam, Noor, Daan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Vraag eerst: \"Er staat geen = op regel 4. Wat gebeurt er met namen?\" Klik. \"Het vakje verandert toch. shuffle schudt de lijst op de plek zelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik print de lijst: een nieuwe volgorde.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling ziet het verschil niet tussen ingebouwde functies van Python en functies uit een bibliotheek."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, A (sqrt(16)): denkt dat import alle functies los op tafel legt. C: ziet math als functie. D: volgorde omgedraaid."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B (1 tot en met 5): past de regel van range toe; dit is de fout die de vraag moet vangen. A of C: denkt dat tellen bij 0 begint."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A (de geschudde namen): behandelt shuffle als choice. C: denkt dat er niets gebeurt. D: Python geeft geen fout, en daarom is deze fout lastig te vinden."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5: choice(namen) vergeet de bibliotheek; zonder winnaar = gaat de uitkomst verloren; random.randint(namen) is de kaart niet gelezen; random.choice zonder haakjes roept niets aan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk is voor havo ongeveer 25 minuten, voor vwo ongeveer 30 minuten; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a."
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo is 4c, 4d en 5, ongeveer 25 minuten; vwo 5 en 6d tot 6f, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt de vragen van 5 en 6 die zonder kunnen en doet de rest in een tussenuur. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 Terwijl je de briefjes ophaalt. Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "D1.22 Eigen programma 1: idee, eisen en ontwerp"
+        }
+      ],
+      "path": "/les/D1.21/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.21 Bibliotheken gebruiken"
+        },
+        {
+          "kind": "added",
+          "text": "D1.21 Bibliotheken: code van anderen gebruiken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.20 Leesbare code: namen, commentaar, opbouw"
+        },
+        {
+          "kind": "added",
+          "text": "D1.20 Leesbare code schrijven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.22 Practicum: een eigen programma in vier lessen (les 1)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.22 Eigen programma 1: idee, eisen en ontwerp (les 1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen op slide 6, nadat de leerlingen zelf drie onbekende functies hebben gebruikt. In het practicum (D1.22 tot en met D1.25) hebben ze een dobbelsteen, een willekeurige vraag of een wortel nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad (één per leerling, met de kaart van random en math)."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad (één per leerling, met de kaart van random en math). Het kader over de bibliotheek staat op bladzijde 2. Deel het uit bij slide 3 en laat de klas het pas omdraaien bij slide 13."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 4 minuten: werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 5 minuten (4 minuten werken): werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Python kent altijd print, input en len. Ik heb import random weggelaten. Wat gebeurt er op regel 3?\" De klas voorspelt."
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Een NameError. De bibliotheek staat wel in de kast, maar ligt niet op tafel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"import random: pak de bibliotheek uit de kast en leg hem op tafel. Die regel staat helemaal bovenaan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"random: ga naar de bibliotheek. De punt: daarin. randint: pak deze functie. Die punt ken je van scores.append(12).\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De functie geeft een getal terug, deze keer 4. Ik vang het op in worp.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Er komt 4 op het scherm. Een volgende keer kan het een ander getal zijn. Dat is geen fout.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik pak random uit de kast.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Een vakje namen met Sam, Noor, Daan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Vraag eerst: \"Er staat geen = op regel 4. Wat gebeurt er met namen?\" Klik. \"Het vakje verandert toch. shuffle schudt de lijst op de plek zelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik print de lijst: een nieuwe volgorde.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling ziet het verschil niet tussen ingebouwde functies van Python en functies uit een bibliotheek."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, A (sqrt(16)): denkt dat import alle functies los op tafel legt. C: ziet math als functie. D: volgorde omgedraaid."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B (1 tot en met 5): past de regel van range toe; dit is de fout die de vraag moet vangen. A of C: denkt dat tellen bij 0 begint."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A (de geschudde namen): behandelt shuffle als choice. C: denkt dat er niets gebeurt. D: Python geeft geen fout, en daarom is deze fout lastig te vinden."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5: choice(namen) vergeet de bibliotheek; zonder winnaar = gaat de uitkomst verloren; random.randint(namen) is de kaart niet gelezen; random.choice zonder haakjes roept niets aan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk is voor havo ongeveer 25 minuten, voor vwo ongeveer 30 minuten; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a."
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo is 4c, 4d en 5, ongeveer 25 minuten; vwo 5 en 6d tot 6f, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt de vragen van 5 en 6 die zonder kunnen en doet de rest in een tussenuur. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 Terwijl je de briefjes ophaalt. Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
+        },
+        {
+          "kind": "added",
+          "text": "D1.22 Eigen programma 1: idee, eisen en ontwerp"
+        }
+      ],
+      "path": "/les/D1.21/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
