@@ -110,13 +110,13 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 20 mensen, elk 5%: kans op minstens één misser? | C (64%) | voorkennis | De balken van N1.4 herhalen en 1 − 0,95^20 op het bord |
-| 2 | 10 | Kans 2, gevolg 3: hoeveel risico? | B (6) | 1 | Slide 5 klik 3 tonen en het getal in het vakje aanwijzen |
+| 2 | 10 | Kans 1, gevolg 2: hoeveel risico? | B (2) | 1 | Slide 5 klik 3 tonen en het getal in het vakje aanwijzen |
 | 2b | 10 | Is het risico kans plus gevolg, ja of nee? | Nee, kans maal gevolg | 1 | Slide 5 klik 3: kans 2 en gevolg 3 geven 6, niet 5 |
 | 3 | 12 | Welke reden past bij kans 3? | D (het gebeurt vaker dan eens per jaar) | 2 | De twee vragen op het bord: hoe vaak voor kans, hoe erg voor gevolg |
 | 3b | 12 | Een nepbericht kost veel geld als het lukt, maar komt één keer in tien jaar voor. Is dat kans 3? (ja of nee) | Nee, kans 1 | 2 | Vraag: "Gaat dit over hoe vaak of over hoe erg?" |
 | 3c | 12 | De maatregel kost 500 euro. Is dat het gevolg? (ja of nee) | Nee | 2 | Zeg: gevolg is hoe erg het is als het gebeurt; kosten horen bij de keuze |
-| 4 | 14 | Iemand wijzigt het wedstrijdschema (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en slide 5 naast elkaar |
-| 5 | 15 | Oud account van een vertrokken trainer: kans en gevolg? | C (kans 2, gevolg 3) | 1 en 2 | Opdracht 2b samen doen en nog één zorg op het bord |
+| 4 | 14 | De clubsite laadt soms een uur niet (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en slide 5 naast elkaar |
+| 5 | 15 | Oud account van een vertrokken trainer: kans en gevolg? | C (kans 2, gevolg 3) | 1 en 2 | Nieuw geval: "De sleutel van het clubhuis ligt onder de mat. Binnen staat de kassa." (kans 2, gevolg 2: 4, midden) |
 
 Wat de foute antwoorden betekenen:
 
@@ -153,14 +153,14 @@ Op de slide staat:
 
 Wie bij controle 4 of 5 onder de 80% zat, begint met jou aan opdracht 2b. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Welke vraag stel je jezelf eerst: hoe vaak of hoe erg?" of "Hoe controleer je dat?".
 
-**Huiswerk.** Havo: 3c, 4a (D tot en met F), 4c en 6, samen ongeveer 26 minuten. Vwo: 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 35 minuten. Weinig tijd: opdracht 6 alleen a tot en met c, en 5d mag weg.
+**Huiswerk.** Havo: 1b en 1c (3 minuten), 3c, 4a (D tot en met F), 4c en 6, samen ongeveer 29 minuten. Vwo: 1b en 1c, 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 38 minuten. Weinig tijd: opdracht 6 alleen a tot en met c, en 5d mag weg.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Kans 2, gevolg 3: welk risico, welke klasse? (doel 1; 6, hoog)
-2. A: kans 1, gevolg 3. B: kans 3, gevolg 2. C: kans 2, gevolg 1. Zet ze in de volgorde van aanpakken. (doel 2; B, A, C)
+2. X: kans 1, gevolg 3. Y: kans 3, gevolg 2. Z: kans 2, gevolg 1. Zet ze in de volgorde van aanpakken. (doel 2; Y, X, Z)
 3. Waarom accepteer je soms een risico? (doel 3; het risico is laag of de maatregel kost meer dan de schade)
 4. Wat snap je nog niet helemaal?
 

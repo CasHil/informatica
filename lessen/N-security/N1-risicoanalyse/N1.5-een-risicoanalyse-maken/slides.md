@@ -160,15 +160,15 @@ De klas let op rij 3 en 4: hetzelfde getal. Een leerling verklaart waarom het to
 clicks: 1
 ---
 
-# Kans 2, gevolg 3: hoeveel is het risico?
+# Kans 1, gevolg 2: hoeveel is het risico?
 
-<Keuze :opties="['5', '6', '8', '9']" :goed="1" />
+<Keuze :opties="['1', '2', '3', '12']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:19 tot 0:20). Doel 1. De bordjes gaan tegelijk omhoog.
-2 maal 3 is 6, hoog (B van de zwemclub, de laptop).
-Wie A kiest (5), telt op in plaats van vermenigvuldigen. Wie C kiest (8), maakt van 2 en 3 iets met 2 tot de macht 3: verwart machtsverheffen met maal. Wie D kiest (9), pakt het hoogste getal van de schaal en vermenigvuldigt het met zichzelf.
-CONTROLE 2b, doel 1, mondeling op het wisbordje: "Is het risico kans plus gevolg? Ja of nee." Goed: nee, kans maal gevolg. Wie ja zegt, telt op: ik laat kans 2 en gevolg 3 zien, dat is 6 en geen 5.
+Goed: B. 1 maal 2 is 2, laag.
+Wie A kiest (1), kijkt alleen naar de kans. Wie C kiest (3), telt op in plaats van vermenigvuldigen. Wie D kiest (12), zet de twee cijfers achter elkaar.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Is het risico kans plus gevolg? Ja of nee." Goed: nee, kans maal gevolg. Wie ja zegt, telt op: ik laat kans 1 en gevolg 2 zien, dat is 2 en geen 3.
 Heeft minder dan 80% het goed, dan laat ik de matrix van slide 5 zien bij klik 3 en wijs ik het getal in het vakje aan.
 -->
 
@@ -230,7 +230,7 @@ Nog niet in deze les: welke maatregelen precies (dat is N2).
 clicks: 1
 ---
 
-# Iemand wijzigt het wedstrijdschema (risico 2). Wat doe je?
+# De clubsite laadt soms een uur niet (risico 2). Wat doe je?
 
 <Keuze :opties="['Verkleinen met een dure beveiliging', 'Accepteren en in de gaten houden', 'Overdragen met een verzekering', 'Vermijden: de site opheffen']" :goed="1" />
 
@@ -272,7 +272,7 @@ Ik ga alleen verder als controle 5 goed ging.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 3a. Klaar? Maak 3c.<br>Thuis havo: 3c, 4a (D-F), 4c en 6. Thuis vwo: 3c, 4a, 4b, 5c, 5d en 6.
+Lastig? Begin met 3a. Klaar? Maak 3c.<br>Thuis havo: 1b, 1c, 3c, 4a (D-F), 4c en 6. Thuis vwo: 1b, 1c, 3c, 4a, 4b, 5c, 5d en 6.
 
 </div>
 
@@ -290,15 +290,15 @@ Opdracht 6 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 5 min opdr
 # Vul het exit-ticket in
 
 1. Kans 2, gevolg 3: welk risico, welke klasse?
-2. Zet A, B en C in de volgorde van aanpakken
+2. Zet X, Y en Z in de volgorde van aanpakken
 3. Waarom accepteer je soms een risico?
 4. Wat snap je nog niet helemaal?
 
-A: kans 1, gevolg 3. B: kans 3, gevolg 2. C: kans 2, gevolg 1.
+X: kans 1, gevolg 3. Y: kans 3, gevolg 2. Z: kans 2, gevolg 1.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
-Antwoorden: 1. 6, hoog. (doel 1) 2. B (6), dan A (3), dan C (2): eerst B aanpakken (doel 2). 3. Als het risico laag is, of de maatregel meer kost dan de schade; je kiest het bewust, met een reden, en schrijft het op (doel 3).
+Antwoorden: 1. 6, hoog. (doel 1) 2. Y (6), dan X (3), dan Z (2): eerst Y aanpakken (doel 2). 3. Als het risico laag is, of de maatregel meer kost dan de schade; je kiest het bewust, met een reden, en schrijft het op (doel 3).
 Ik sorteer de briefjes na de les op vraag 2 en 3. Bij veel fouten bij vraag 2 begin ik N2.1 met één voorbeeld van een matrix.
 -->
 

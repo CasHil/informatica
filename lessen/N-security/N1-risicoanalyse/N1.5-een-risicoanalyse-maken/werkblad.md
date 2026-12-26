@@ -27,7 +27,7 @@ Doe dit samen met je buur.
 
 **a.** Vul eerst alleen Kans, Gevolg en Reden in. Risico en Klasse komen later.
 
-| Zorg | Kans (1 tot 3) | Gevolg (1 tot 3) | Risico (kans maal gevolg) | Klasse | Reden |
+| Zorg | Kans (1 tot 3) | Gevolg (1 tot 3) | Risico | Klasse | Reden |
 | --- | --- | --- | --- | --- | --- |
 | A | | | | | |
 | B | | | | | |
@@ -46,8 +46,6 @@ Doe dit samen met je buur.
 
 **c.** Welke twee zorgen pak je nu als eerste aan? Waren dat ook de twee die je aan het begin van de les koos? Leg uit.
 
-> **Het risico uitrekenen.** **Risico = kans maal gevolg.** 6 of meer is **hoog**, 3 of 4 is **midden**, 1 of 2 is **laag**.
-
 ## Opdracht 2: geef een score, samen met de klas
 
 **a.** Zorg F: het wifi-wachtwoord op het briefje. Kans ........, gevolg ........, risico ........, klasse ........
@@ -57,6 +55,8 @@ Doe dit samen met je buur.
 **c.** Zorg G: het account van een trainer die vertrokken is, werkt nog. Het geeft toegang tot de ledenlijst met namen van kinderen. Kans ........, gevolg ........, risico ........, klasse ........
 
 Reden: ........................................................................
+
+> **Het risico uitrekenen.** **Risico = kans maal gevolg.** 6 of meer is **hoog**, 3 of 4 is **midden**, 1 of 2 is **laag**.
 
 ## Opdracht 3: geef drie nieuwe zorgen een score
 
@@ -78,7 +78,7 @@ Reden: ........................................................................
 
 ## Opdracht 4: wat doe je met een risico?
 
-Je hebt vier keuzes: **verkleinen** (een maatregel nemen), **vermijden** (stoppen met wat het risico geeft), **overdragen** (een verzekering of een dienst) of **accepteren** (bewust niets doen). Maatregelen uit eerdere lessen mag je gebruiken: hash, tweede stap, back-up, versleuteling, vierogenprincipe (een tweede persoon kijkt mee), stop-controleer-meld.
+Je hebt vier keuzes: **verkleinen** (een maatregel nemen), **vermijden** (stoppen met wat het risico geeft), **overdragen** (een verzekering of een dienst) of **accepteren** (bewust niets doen). Maatregelen uit eerdere lessen mag je gebruiken: hash (wachtwoord onleesbaar bewaren), tweede stap (ook een code bij het inloggen), back-up, versleuteling, vierogenprincipe (een tweede persoon kijkt mee), stop-controleer-meld.
 
 **a.** Kies bij elke zorg één van de vier keuzes, met een reden. Noem bij verkleinen ook de maatregel.
 
