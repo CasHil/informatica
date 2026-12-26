@@ -178,8 +178,8 @@ Taal: Python.
 | F3.1 | [Wat weten ze van jou?](lessen/F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md) | F3 | hv |
 | F3.2 | [Jouw privacyrechten: de AVG](lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md) | F3 | hv |
 | F3.3 | [Privacy of gemak: een dilemma](lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md) | F3, A4 | hv (vwo: ethische analyse) |
-| F4.1 | [De mens als zwakke plek: social engineering](lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek/lesplan.md) | F4 | hv |
-| F4.2 | [Afspraken en gewoontes als beveiliging](lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes/lesplan.md) | F4, E2 | hv |
+| F4.1 | [Social engineering: hoe oplichters mensen misleiden](lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek/lesplan.md) | F4 | hv |
+| F4.2 | [Veilig werken met afspraken en gewoontes](lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes/lesplan.md) | F4, E2 | hv |
 
 ### P: Eindproject kern (12 lessen)
 

@@ -108,7 +108,7 @@ export const berichten: Bericht[] = [
     regels: [
       { delen: [
         { t: 'Goedemiddag, u spreekt met ' },
-        { t: 'meneer De Vries van de beveiligingsafdeling van uw bank', hint: 'Een functie die ontzag geeft. Of het klopt, weet je niet.', hefboom: 'autoriteit' },
+        { t: 'meneer De Vries van de beveiligingsafdeling van uw bank', hint: 'Een belangrijke functie, dus je gelooft hem snel. Of het klopt, weet je niet.', hefboom: 'autoriteit' },
         { t: '.' },
       ] },
       { delen: [

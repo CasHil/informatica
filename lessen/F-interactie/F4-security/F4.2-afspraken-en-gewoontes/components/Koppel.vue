@@ -27,9 +27,9 @@ const paren = computed(() => stappen[props.stap - 1])
       </div>
       <div class="kp-pijl">{{ open > i ? '↔' : '?' }}</div>
       <div class="kp-kaart kp-techniek">
-        <span class="kp-label">{{ p.uitE2 ? 'Bekende maatregel' : 'Nieuwe maatregel' }}</span>
+        <span class="kp-label">{{ p.uitE2 ? 'Bekende techniek' : 'Nieuwe techniek' }}</span>
         <template v-if="open > i">{{ p.techniek }}</template>
-        <template v-else>Welke maatregel hoort hierbij?</template>
+        <template v-else>Welke techniek hoort hierbij?</template>
       </div>
       <p class="kp-zonder">
         <template v-if="open > i"><b>Zonder de afspraak:</b> {{ p.zonder }}</template>
