@@ -48,7 +48,7 @@ Een hoofdletter of een teken erbij geeft een totaal andere hash: de site hoeft n
 
 **b.** (T1) 26 keer zoveel.
 
-**c.** (T2) Vier letters erbij: 26^4 = 456 976 keer zoveel. Overstappen op 94 soorten bij 8 tekens: (94/26)^8, ongeveer 29 000 keer zoveel. Vier letters erbij helpt dus veel meer (ongeveer 16 keer zoveel winst). Lengte wint van ingewikkeld.
+**c.** (T2) Vier letters erbij: 26^4 = 456 976 keer zoveel. Overstappen op 94 soorten bij 8 tekens: (94/26)^8, ongeveer 29 000 keer zoveel. Vier letters erbij helpt dus veel meer (ongeveer 16 keer zoveel winst). Elke letter erbij telt 26 keer. Met genoeg extra letters wint lengte: 12 kleine letters is sterker dan 8 tekens van alle soorten, 10 nog niet. Vwo: vanaf 12 letters. Bij 11 letters zijn het er ongeveer 3,7 · 10^15, nog minder dan 6,1 · 10^15.
 
 **d.** (T2) 26^8 gedeeld door 10 000 is ongeveer 2,1 · 10^7 seconden, ongeveer 242 dagen. Dat is 10^6 (een miljoen) keer langzamer dan bij 10 miljard per seconde. Een trage hash is een maatregel op de hashfunctie zelf.
 
@@ -63,11 +63,8 @@ Veelgemaakte fouten: 26 en 94 verwisselen; lengte en aantal soorten optellen in 
 | Bedreiging | Maatregel | Laag | Eigenschap |
 | --- | --- | --- | --- |
 | Een verloren usb-stick met persoonlijke gegevens | versleutelen van de stick (E2.2) | fysieke laag | vertrouwelijkheid |
-| Meekijken op open wifi | versleutelen: HTTPS (E2.2) | logische laag | vertrouwelijkheid |
-| Een leerling verandert zijn eigen cijfer | een tweede stap bij het inloggen van de docent; in de app: alleen de docent mag cijfers wijzigen | toepassingslaag | integriteit |
-| Een webshop valt om bij te veel bezoekers | firewall (filtert nepverkeer), meer servers | logische laag | beschikbaarheid |
-| Een virus versleutelt alle bestanden | updates en back-up | logische laag (updates) en fysieke laag (back-up) | beschikbaarheid |
-| Water of brand in de serverruimte | back-up op een andere plek | fysieke laag | beschikbaarheid |
+| Een leerling raadt het wachtwoord van een docent en verandert zijn eigen cijfer | tweede stap bij het inloggen | toepassingslaag | integriteit |
+| Een webshop is onbereikbaar door nepverkeer van veel computers | firewall (bij een grote aanval zijn ook meer servers nodig) | logische laag | beschikbaarheid |
 
 **b.** (I) Het virus: updates dichten de fout waardoor het virus binnenkwam (voorkomen); een back-up zorgt dat je nog een kopie hebt als het toch gebeurt (herstellen). Elke maatregel doet een ander deel, in een andere laag.
 
@@ -107,7 +104,7 @@ Uitvoer: `gevonden: welkom` (`c7052310ddf1`). `9871e0edd0ca` is `tulp7x`; dat st
 
 ## Exit-ticket
 
-1. (R, doel 1) Een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat. De site maakt een hash van wat je typt en vergelijkt die met de hash in de database. Veelgemaakte fout: "de site versleutelt het wachtwoord" (versleutelen kan terug, een hash niet).
+1. (R, doel 1) Een hash is niet terug te rekenen, dus bij een lek kan niemand het wachtwoord lezen. De site maakt een hash van wat je typt en vergelijkt die met de hash in de database. Veelgemaakte fout: "de site versleutelt het wachtwoord" (versleutelen kan terug, een hash niet).
 2. (T1, doel 2) 26 keer zoveel (bij kleine letters). Accepteer ook: "elke letter erbij vermenigvuldigt het aantal met het aantal soorten tekens".
 3. (T2, doel 3) Een back-up op een andere plek, fysieke laag. Veelgemaakte fout: "updates" of "firewall": die helpen bij fouten en pakketjes, niet bij verbrande hardware.
 4. Eigen antwoord, zonder label.

@@ -31,7 +31,7 @@ De codes in de tabellen zijn 64 tekens lang. Op dit blad zie je steeds de eerste
 
 ## Opdracht 1: welke maatregel, welke laag?
 
-> **Zes maatregelen.** Versleutelen, hash met zout, tweede stap bij het inloggen, updates, firewall, back-up. De laag is de laag van de zwakke plek die de maatregel dichtmaakt. Bij een back-up is het de laag van de kopie. Een firewall blokkeert ongewenste pakketjes.
+> **Zes maatregelen.** Versleutelen, hash met zout, tweede stap bij het inloggen, updates, firewall, back-up. De laag is de laag van de zwakke plek die de maatregel dichtmaakt. Bij een back-up is het de laag van de kopie. Een firewall blokkeert ongewenste pakketjes. Bij updates is het de laag van de fout: in een app de toepassingslaag, in het besturingssysteem de logische laag.
 
 **a.** Vul bij elke bedreiging de maatregel en de laag in.
 
@@ -66,18 +66,20 @@ Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoor
 | soort | aantal mogelijkheden | tijd om ze allemaal te proberen |
 | --- | --- | --- |
 | 6 kleine letters (26^6) | | |
-| 8 kleine letters (26^8) | | |
+| 8 kleine letters (26^8) | ongeveer 2,1 · 10^11 | 21 seconden |
 | 10 kleine letters (26^10) | | |
-| 12 kleine letters (26^12) | | |
-| 8 tekens uit 94 soorten (94^8) | | |
+| 12 kleine letters (26^12) | ongeveer 9,5 · 10^16 | 110 dagen |
+| 8 tekens uit 94 soorten (94^8) | ongeveer 6,1 · 10^15 | 7 dagen |
 
-**a.** Vul de tabel in. Havo: de eerste drie rijen en de laatste. Vwo: alle rijen, begin met 6 en 10 letters. Reken seconden om naar uren of dagen als dat handiger is.
+**a.** Drie rijen ken je van het bord. Reken de rijen met 6 en 10 letters zelf uit. Reken seconden om naar uren als dat handiger is.
 
 **b.** Hoeveel keer zoveel mogelijkheden krijg je als er één kleine letter bij komt?
 
 .................................................................................................
 
-**c.** Je hebt 8 kleine letters. Wat helpt meer: vier kleine letters erbij, of 8 tekens uit alle 94 soorten? Vergelijk hoeveel keer zoveel mogelijkheden het oplevert.
+**c.** Je hebt een wachtwoord van 8 kleine letters. Wat helpt meer: het 12 kleine letters lang maken, of 8 tekens houden en kiezen uit alle 94 soorten? Hoeveel keer zoveel mogelijkheden levert elk op?
+
+Vwo: vanaf hoeveel kleine letters is een wachtwoord sterker dan 8 tekens uit 94 soorten?
 
 .................................................................................................
 
@@ -89,22 +91,19 @@ Een computer probeert 10 miljard (10^10) wachtwoorden per seconde. Het wachtwoor
 
 .................................................................................................
 
-## Opdracht 4: zes bedreigingen, zes maatregelen
+## Opdracht 4: nog drie bedreigingen
 
-Dit zijn de zes bedreigingen uit opdracht 5 van het werkblad van E2.1.
+Drie bedreigingen uit opdracht 5 van het werkblad van E2.1 deed je al bij opdracht 1. Dit zijn de andere drie.
 
 **a.** Vul de tabel in. Kies de maatregel uit het kader bij opdracht 1; je mag er twee noemen.
 
 | bedreiging | maatregel | laag | eigenschap die je beschermt |
 | --- | --- | --- | --- |
 | Een verloren usb-stick met persoonlijke gegevens | | | |
-| Meekijken op open wifi | | | |
-| Een leerling verandert zijn eigen cijfer | | | |
-| Een webshop valt om bij te veel bezoekers | | | |
-| Een virus versleutelt alle bestanden | | | |
-| Water of brand in de serverruimte | | | |
+| Een leerling raadt het wachtwoord van een docent en verandert zijn eigen cijfer | | | |
+| Een webshop is onbereikbaar door nepverkeer van veel computers | | | |
 
-**b.** Bij welke bedreiging heb je twee maatregelen in twee lagen nodig? Leg uit waarom één maatregel niet genoeg is.
+**b.** Kijk ook naar opdracht 1. Bij welke bedreiging heb je twee maatregelen in twee lagen nodig? Leg uit waarom één maatregel niet genoeg is.
 
 .................................................................................................
 
@@ -190,17 +189,18 @@ Schrijf één vraag op voor het begin van de volgende les.
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 0, hint 1.** Kijk naar de lengte van de codes en zoek codes die vaker voorkomen.
+- **Opdracht 0, hint 1.** Vergelijk de vier codes met elkaar: hoe lang zijn ze, en zijn ze allemaal anders?
 - **Opdracht 0, hint 2.** Bij c: wat kan de site doen met wat Sam nu typt?
 - **Opdracht 1, hint 1.** Vraag eerst: waar zit de zwakke plek? Daarna: wat maakt die dicht?
-- **Opdracht 1, hint 2.** Bij een virus zijn twee dingen nodig: voorkomen en herstellen.
+- **Opdracht 1, hint 2.** Bij het virus: kun je het voorkomen? En wat als het toch gebeurt?
 - **Opdracht 2, hint 1.** Vergelijk elke hash teken voor teken met `c7052310ddf1`.
 - **Opdracht 3, hint 1.** Aantal mogelijkheden gedeeld door pogingen per seconde geeft seconden.
 - **Opdracht 3, hint 2.** Voor 6 letters: reken eerst 26^6 uit en deel door 10 000 000 000.
-- **Opdracht 3, hint 3.** Bij c: hoeveel keer zoveel is 26^4? Vergelijk dat met 94^8 gedeeld door 26^8.
-- **Opdracht 4, hint 1.** Zoek bij elke rij eerst wat er kapot gaat of uitlekt.
-- **Opdracht 4, hint 2.** Bij c: wat als je je telefoon kwijt bent?
-- **Opdracht 5, hint 1.** Bij a: bedenk dat een hoofdletter een ander teken is.
+- **Opdracht 3, hint 3.** Bij c: reken bij beide keuzes het aantal mogelijkheden uit. Deel dat door het aantal van 8 kleine letters.
+- **Opdracht 3, hint 4.** Bij e: met welke wachtwoorden begint een aanvaller, denk je?
+- **Opdracht 4, hint 1.** Zoek bij elke rij eerst wat er precies misgaat.
+- **Opdracht 4, hint 2.** Bij c: wat heb je allemaal nodig om nog binnen te komen?
+- **Opdracht 5, hint 1.** Bij a: vergelijk wat je intypt teken voor teken met `pizza`.
 - **Opdracht 5, hint 2.** Bij f: maak een lus over `woorden` en gebruik `vingerafdruk(woord)[:12]`.
 - **Opdracht 6, hint 1.** Kijk bij elke maatregel wanneer hij werkt: ervoor, tijdens of erna.
-- **Opdracht 6, hint 2.** Bij c: wat als iemand expres drie keer fout typt met jouw naam?
+- **Opdracht 6, hint 2.** Bij c: wie mag er allemaal jouw naam intypen?
