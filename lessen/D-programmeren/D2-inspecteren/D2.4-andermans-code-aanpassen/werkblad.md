@@ -147,19 +147,21 @@ Open `zwembad.py` op de computer.
 
 **b.** Voer het programma uit voordat je iets verandert. Wat staat er bovenaan de uitvoer? ........................
 
-**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Bij welke test stopt het programma? Reken na welke andere tests ook nog niet kloppen. Is dat erg?
+**c.** Typ je vier tests van opdracht 1b als `assert` onder de tests van Sam (na regel 42). Voer uit. Bij welke test stopt het programma? De seniorenprijs is nog niet gebouwd. Welke van je vier tests kloppen daarom nog niet? Waarom is dat nu juist goed?
 
 ............................................................................................
 
 **d.** Zet de twee nieuwe regels op de plek van opdracht 1c. Voer alle tests uit. Staat er weer `Alle tests geslaagd`? ........
 
-**e.** Stel dat je de twee regels onderaan had gezet, na regel 10. Welke van je vier tests had dat gevangen? En welke test van Sam?
+**e.** Stel dat je de twee regels onderaan had gezet, na regel 10. Welke van je vier tests had dat gevangen? Had een test van Sam het ook gevangen?
 
 ............................................................................................
 
 **Geen computer?** Schrijf de functie `prijs` over, met de twee nieuwe regels op jouw plek. Spoor `prijs(70, True)` en `prijs(64, False)`: schrijf bij elke regel wat er in `bedrag` zit. Klopt het met verwacht?
 
 ## Opdracht 3: zet senior op de bon
+
+Heb je opdracht 4 al af, dan komt er ook een regel `Aantal kinderen` op de bon.
 
 Op de bon staat bij iedereen `kind` of `volwassene`. Het zwembad wil `senior` zien bij 65 jaar en ouder. De prijs is al goed (opdracht 2).
 
@@ -191,7 +193,7 @@ Zwembad De Plons
 
 **e.** Staat er nog steeds `Alle tests geslaagd`? ........
 
-**f.** Welk getal staat er na deze opdracht op twee plekken in het programma? ........
+**f.** Welk getal staat er door deze opdracht nu ook op twee plekken? ........
 
 ............................................................................................
 
@@ -219,21 +221,21 @@ Het zwembad wil onder de bon het aantal kinderen zien, zoals `Aantal kinderen: 2
 
 **e.** Voer alles uit. Welke tests heb je uitgevoerd? ........................
 
-## Opdracht 5: verschuif de kindergrens (vwo)
+## Opdracht 5: verlaag de kinderprijs (vwo)
 
-Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro. Je werkt in `zwembad.py`, zoals het op het werkblad staat.
+Het zwembad verandert de prijs: kinderen onder de 12 betalen nog maar 3 euro. Je werkt in `zwembad.py`, zoals het op het werkblad staat.
 
-**a.** Op welke regels staat de grens van 12? Noem ze allemaal.
+**a.** Welke regel verander je? ........
 
-............................................................................................
-
-**b.** Welke test van Sam klopt na deze wens niet meer? Schrijf hem op: ........................
-
-**c.** In de les leerde je dat je een oude test niet aanpast. Waarom mag je deze test wel veranderen?
+**b.** Welke tests van Sam kloppen na deze wens niet meer? Schrijf ze op zoals ze worden.
 
 ............................................................................................
 
-**d.** Daan bouwt de wens, maar vergeet één van de regels van 5a. Alle tests slagen. Welke regel vergat hij, en wat staat er dan op de bon bij een kind van 12?
+**c.** In de les leerde je dat je een oude test niet aanpast. Waarom mag je deze tests wel veranderen?
+
+............................................................................................
+
+**d.** Daan verandert alleen de regel van 5a en voert uit. Hoeveel foutmeldingen ziet hij? En wat weet hij dan over de andere tests?
 
 ............................................................................................
 
@@ -264,7 +266,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Er komt een derde woord bij. Begin met `elif persoon["leeftijd"] >= 65:`.
 - **Opdracht 4, hint 1.** Kijk naar `totaal`. Ook daar loop je alle personen langs.
 - **Opdracht 4, hint 2.** Begin vóór de lus met `aantal = 0`.
-- **Opdracht 5, hint 1.** Zoek het getal 12 in het hele programma, ook bij de tests.
-- **Opdracht 5, hint 2.** Welke van die regels controleert geen enkele test?
+- **Opdracht 5, hint 1.** Reken elke test van Sam opnieuw uit met de nieuwe prijs.
+- **Opdracht 5, hint 2.** Bij d: wat doet Python na de eerste test die niet klopt?
 - **Opdracht 6, hint 1.** Stel dat de maandagkorting als laatste komt. Wat betaalt een peuter dan?
 - **Opdracht 6, hint 2.** Zoek in het hele programma naar `prijs(`.

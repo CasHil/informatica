@@ -129,12 +129,14 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 10 minuten.** Begin pas als moment 4 goed ging; bouw anders opdracht 2 klassikaal op je scherm. De eerste twee minuten werkt iedereen alleen. Wie bij moment 4 fout zat, maakt opdracht 2 met jou, eerst zonder computer.
 
+Dit moet in de les af: opdracht 2.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 2 | De seniorenprijs bouwen: kopie, tests, twee regels, alle tests | in de les | in de les |
 | 3 | `senior` op de bon | 3a en 3b in de les, de rest huiswerk | huiswerk |
 | 4 | Een nieuwe functie `tel_kinderen` met tests | extra | 4a en 4b in de les, de rest huiswerk |
-| 5 | De kindergrens naar 13: alle plekken, en een test die terecht verandert | extra | huiswerk |
+| 5 | De kinderprijs naar 3 euro: één regel, en drie tests die terecht veranderen | extra | huiswerk |
 | 6 | Maandagkorting: een parameter erbij | extra | extra |
 
 Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 30 minuten, met een computer. Wie thuis geen Python heeft, schrijft de regels op papier en spoort de tests.
@@ -156,7 +158,7 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 ## Differentiatie havo/vwo
 
 - **Havo:** een wens bouwen in één functie, op een plek die samen gezocht is (opdracht 2), en daarna een wens in een functie die print: de test is de bon die je vooraf opschrijft (opdracht 3).
-- **Vwo:** bouwt daarna een nieuwe functie met eigen tests (opdracht 4), en zoekt thuis alle plekken waar één getal terugkomt (opdracht 5).
+- **Vwo:** bouwt daarna een nieuwe functie met eigen tests (opdracht 4), en past thuis tests aan die door een wens veranderen (opdracht 5).
 - **Sneller klaar:** opdracht 6, een parameter die door het hele programma doorwerkt.
 - **Meer steun nodig:** opdracht 2 zonder computer (de functie overschrijven en `prijs(70, True)` sporen), daarna alleen 3a en 3b.
 

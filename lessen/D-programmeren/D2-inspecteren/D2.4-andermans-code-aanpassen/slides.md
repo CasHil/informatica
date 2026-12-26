@@ -169,7 +169,7 @@ clicks: 3
 
 - Van elke functie de functiekaart invullen
 - De plek voor een wens aanwijzen
-- Veranderen en daarna alle tests uitvoeren
+- Iets veranderen, met tests vooraf en achteraf
 
 </Stagger>
 
@@ -208,6 +208,7 @@ const stappenV = [
 UITLEG stap 1 (0:11 tot 0:15). Eén nieuw idee: verkennen. Eerst uitvoeren, dan van elke functie de functiekaart. Je hoeft niet elke regel te snappen.
 Het hele programma staat op het werkblad, met regelnummers. Hardop: "Dit programma heb ik niet geschreven. Ik verander niets voor ik weet wat elk deel doet."
 Klik 1: uitvoeren. Klik 2: waar begint het (D2.1, eerst kijken). De def-regels worden alleen opgeslagen. Regel 29 (de lijst familie) draait als eerste, dan de tests van Sam (36 tot 43): daarom staat Alle tests geslaagd bovenaan. Regel 46 is het hoofdprogramma.
+Wie klaar is: "Bedenk een groep van vier personen die samen precies 13 euro betaalt." Bijvoorbeeld leeftijd 30, 8, 8 met pas en 2: 6 + 4 + 3 + 0.
 Vóór klik 3: "Vul op je werkblad de kaart van totaal en van prijs in. Erin, eruit. Eén minuut." Werkblad, onderdeel Verkennen.
 Klik 3, 4 en 5: de kaarten. De klas zegt voor wat erin gaat en eruit komt, daarna klik ik.
 Na klik 5: "Ik heb nog geen enkele regel gespoord. Ik weet nu wat elk deel doet, nog niet hoe. Dat is genoeg om de weg te vinden."
@@ -303,7 +304,7 @@ const standenT = [
   { start: 13, code: oud, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }], zeg: 'Eerst uitvoeren wat er al is. Twee tests voor totaal, allebei goed. Het werkte voordat ik begon.' },
   { start: 13, code: oud, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }, { t: 'totaal(vier) == 24', s: 'goed' }, { t: 'totaal(vijf) == 27', s: 'fout', kreeg: '30' }], zeg: 'De nieuwe tests komen uit de wens. Vijf volwassenen: 30 min 3 is 27. Klopt nog niet: de korting is nog niet gebouwd.' },
   { start: 13, code: nieuw, tests: [{ t: 'totaal([]) == 0' }, { t: 'totaal(familie) == 9' }, { t: 'totaal(vier) == 24' }, { t: 'totaal(vijf) == 27' }], zeg: 'Nu de verandering: twee regels, na de lus. Verder raak ik niets aan.' },
-  { start: 13, code: nieuw, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }, { t: 'totaal(vier) == 24', s: 'goed' }, { t: 'totaal(vijf) == 27', s: 'goed' }], zeg: 'Alle tests opnieuw, ook de oude. Vier keer goed. De wens werkt en ik heb niets stukgemaakt.' },
+  { start: 13, code: nieuw, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }, { t: 'totaal(vier) == 24', s: 'goed' }, { t: 'totaal(vijf) == 27', s: 'goed' }], zeg: 'Alle tests opnieuw, ook de oude. Vier keer goed. Wat getest is, werkt.' },
 ]
 </script>
 
@@ -318,6 +319,7 @@ Vóór klik 1: "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" De 
 Klik 1: vier en vijf zijn lijsten met vier en vijf volwassenen zonder pas. Vier keer 6 is 24. Vijf keer 6 is 30, min 3 is 27. Dat haal ik uit de wens, niet uit de code. De laatste klopt nog niet: ik weet nu dat mijn test een fout kan vinden.
 Klik 2: de verandering, op regel 17 en 18. "De naam som zou ik zelf anders kiezen. Maar dat is een andere klus: opknappen doe ik niet tegelijk."
 Klik 3: alle tests opnieuw.
+Vraag: "Alles groen. Wie vindt een groep waarbij de bon toch onzin is?" Vijf peuters: 0 min 3 is -3. De wens zegt daar niets over. Dat vraag je aan het zwembad, en dan komt er een test bij.
 Slotzin: "Zes stappen: verkennen, de plek zoeken, en dan de vier uit het practicum. Kopie, eis en test, bouwen, alle tests."
 Niet in deze les: versiebeheer. De kopie is een bestand met een nieuwe naam.
 -->
@@ -352,7 +354,7 @@ const basis = `def prijs(leeftijd, heeft_pas):
     if leeftijd < 4:
         bedrag = 0
     return bedrag`
-const lijstS = ['de vijf tests van Sam', 'prijs(70, False) == 5', 'prijs(64, False) == 6', 'prijs(65, False) == 5', 'prijs(70, True) == 4']
+const lijstS = ['de tests van regel 36 tot en met 40', 'prijs(70, False) == 5', 'prijs(64, False) == 6', 'prijs(65, False) == 5', 'prijs(70, True) == 4']
 const standenS = [
   { start: 3, code: basis, tests: [{ t: lijstS[0], s: 'goed' }], zeg: 'Wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro korting.' },
   {
@@ -426,7 +428,7 @@ Thuis havo: 3c tot en met 3f. Thuis vwo: 3, 5 en de rest van 4.
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
 Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk staat op de slide) en klaar (opdracht 6).
 Schermen omhoog: zwembad.py staat open. Eerst een kopie bewaren onder een nieuwe naam.
-Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2.
+Wie bij controle 4 een fout antwoord had, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij controle 4 "na regel 10" schreven.
 Mijn vaste vragen: "Heb je de tests uitgevoerd vóór je iets veranderde?" "Welke functie maakt dit getal?" "Wat doen de regels vóór en na jouw plek met bedrag?" "Welke tests voer je nu uit?"
 Huiswerk: havo opdracht 3c tot en met 3f. Vwo opdracht 3, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
