@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt van een tekening een app waarop een ander kan tikken.
+
 Je werkt in een tweetal, met het ontwerpidee uit je reis van de vorige les. Een prototype is een voorbeeld van een app waarop je kunt tikken.
 
 > **Zo werkt het bestand.** Elk blok `<section class="scherm" id="naam">` is één scherm; de naam staat achter `id=`. Elke knop is `<a class="knop" href="#naam">Tekst</a>`; de naam achter het hekje is het scherm waar de knop heen leidt. De twee namen moeten precies gelijk zijn: kleine letters, geen spaties.
@@ -85,11 +87,16 @@ Zet een vinkje als het klopt:
 | | | |
 | | | |
 | | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 **b.** Schrijf per scherm, behalve `start`, de knop op die ernaar wijst.
 
 | Scherm | Knop die ernaar wijst |
 | --- | --- |
+| | |
 | | |
 | | |
 | | |
@@ -117,9 +124,9 @@ Fout 2: ........................................................
 
 **b.** Hoe repareer je de twee fouten? ........................................................
 
-## Opdracht 7: laat een script je pad controleren (vwo)
+## Opdracht 7: laat een script je pad controleren (extra)
 
-Deze opdracht maak je thuis. De docent deelt `padcheck.py` uit. Het script leest een bestand en stelt dezelfde twee controlevragen. De regels met `re.` hoef je niet te begrijpen: ze zoeken de namen.
+Dit is huiswerk voor vwo. De docent deelt `padcheck.py` uit. Het script leest een bestand en stelt dezelfde twee controlevragen. De regels met `re.` hoef je niet te begrijpen: ze zoeken de namen.
 
 **a.** Open `padcheck.py` en lees het. Welke twee dingen haalt het uit het bestand? ........................
 
@@ -134,3 +141,21 @@ Een bestand heeft vier schermen: start wijst naar b, b wijst naar start, c wijst
 **e.** Is dat terecht? Leg uit welke fout het script niet vindt.
 
 ........................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij a in de eerste regel van het blok.
+- **Opdracht 1, hint 2.** Kijk bij b en c achter het hekje van de knop.
+- **Opdracht 2, hint 1.** Zie je geen verandering? Controleer of je hebt opgeslagen en ververst.
+- **Opdracht 2, hint 2.** Controleer of je het hele blok hebt gekopieerd, tot en met `</section>`.
+- **Opdracht 3, hint 1.** Wat ziet je persona als eerste? Teken dat kader.
+- **Opdracht 3, hint 2.** Loop je scenario na. Waar moet je persona iets kiezen of intikken?
+- **Opdracht 4, hint 1.** Voeg één scherm toe en tik het meteen aan.
+- **Opdracht 5, hint 1.** Bij a: zoek elke naam uit "Leidt naar" in je schermen.
+- **Opdracht 5, hint 2.** Bij b: zoek elke schermnaam in de kolom "Leidt naar".
+- **Opdracht 6, hint 1.** Vergelijk de kolom "Leidt naar" met de vijf schermen boven de tabel.
+- **Opdracht 6, hint 2.** Vergelijk ook andersom: ga de vijf schermen een voor een langs.
+- **Opdracht 7, hint 1.** Zoek in het script de twee regels met `findall`.
+- **Opdracht 7, hint 2.** Bij e: begin als tester op `start`. Waar kun je allemaal komen?

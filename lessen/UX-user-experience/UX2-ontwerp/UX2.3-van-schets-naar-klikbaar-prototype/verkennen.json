@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "een-klikbaar-prototype",
     "titel": "Een klikbaar prototype",
-    "intro": "Een klikbaar prototype is een voorbeeld van een app waarop je kunt tikken. Dit is Fietsklaar, een app om een afspraak bij een fietsenmaker te maken. Tik met **Volgende** het pad door en let op wat er bij de laatste tik gebeurt.",
+    "intro": "Kun je met deze app een afspraak maken? Dit is Fietsklaar, een voorbeeld-app voor een fietsenmaker. Klik op **Start** en daarna op **Volgende**, en let op elke tik.",
     "begrippen": [
       {
         "term": "Klikbaar prototype",
@@ -38,7 +38,7 @@
     "dia": 4,
     "slug": "een-knop-die-niets-doet",
     "titel": "Een knop die niets doet",
-    "intro": "Een knop wijst met de naam achter het hekje (#) naar een scherm. Hier zie je de code van de knop Bevestig en van het scherm waar hij heen moet. Voorspel wat er stuk is en ga dan met **Volgende** door de stappen.",
+    "intro": "Waarom doet de knop Bevestig niets? Je ziet de code van de knop en van het volgende scherm. Voorspel het, klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Naam achter het hekje",
@@ -68,7 +68,7 @@
     "dia": 9,
     "slug": "knoppen-koppelen-aan-schermen",
     "titel": "Knoppen koppelen aan schermen",
-    "intro": "Elke pijl tussen twee schermen is een knop met een naam. Links zie je het scherm Kies een tijd van Fietsklaar. Ga met **Volgende** door de stappen en kijk waar de knop Woensdag 16:00 heen gaat.",
+    "intro": "Hoe weet een knop welk scherm er komt? Links zie je het scherm Kies een tijd. Klik op **Start** en daarna op **Volgende**, en volg de knop Woensdag 16:00.",
     "begrippen": [
       {
         "term": "Naam achter het hekje",
@@ -101,7 +101,7 @@
     "component": "Padcontrole",
     "slug": "het-pad-controleren",
     "titel": "Het pad controleren",
-    "intro": "Een schermenlijst heeft per knop een rij: het scherm waar hij staat, en waar hij heen leidt. In de lijst van Fietsklaar zit een fout: zoek hem eerst zelf. Met **Volgende** doe je de twee controles en repareer je het prototype.",
+    "intro": "Zie jij de fout in deze lijst? Elke rij is een knop en het scherm waar hij heen gaat. Zoek zelf, klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Doodlopende knop",

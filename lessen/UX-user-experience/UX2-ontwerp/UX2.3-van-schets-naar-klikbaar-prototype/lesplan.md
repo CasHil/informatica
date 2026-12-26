@@ -81,29 +81,11 @@ Vraag daarna: "Wat was jullie meetteken?" Dat hebben ze nodig bij de test in UX2
 
 Lees de code regel voor regel en noem de namen hardop. Haakt een leerling af, ga dan terug naar slide 7, klik 1, en doe het opnieuw met het scherm gegevens.
 
-**Slide 7, 3 minuten.** Vraag eerst: "Welk stukje code is de naam van dit scherm?"
+**Slide 7, 3 minuten.** Vraag eerst: "Welk stukje code is de naam van dit scherm?" De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het blok begint met section en eindigt met /section. Achter id staat de naam: tijd. Daar wijst straks een knop naar." |
-| 2 | "De rest zijn teksten, tussen een > en een <. Die mag ik aanpassen. Alles daarbuiten laat ik staan." |
+**Slide 9, 4 minuten.** Vraag eerst: "Wat verandert er als ik achter het hekje klaar zet in plaats van gegevens?" De zinnen per klik staan in de notities.
 
-**Slide 9, 4 minuten.** Vraag eerst: "Wat verandert er als ik achter het hekje klaar zet in plaats van gegevens?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De knop Woensdag 16:00 moet naar het scherm met je gegevens. Dat heet gegevens. Achter het hekje zet ik gegevens, precies zo." |
-| 2 | "Het scherm hierachter heeft id gegevens. De twee namen zijn gelijk, dus de knop werkt." |
-| 3 | "Dit is de pijl tussen twee schermen. Op papier teken je hem, in het bestand is het een naam. Drie pijlen zijn drie hrefs." |
-
-**Slide 11, 3 minuten.** Vraag eerst: "Wat is er mis met deze lijst?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Elke knop is een rij: van welk scherm, welke knop, waar naartoe." |
-| 1 | "Vraag 1: bestaat het scherm waar de knop heen leidt? Bevestig leidt naar bevestigd, maar zo heet geen scherm. Een doodlopende knop." |
-| 2 | "Vraag 2: wijst er een knop naar elk scherm, behalve start? Naar klaar en mislukt wijst niets. Onbereikbaar: de tester ziet ze nooit." |
-| 3 | "Repareren: Bevestig leidt naar klaar, Donderdag leidt naar mislukt. Nu zijn beide vragen goed." |
+**Slide 11, 3 minuten.** Vraag eerst: "Wat is er mis met deze lijst?" De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -111,7 +93,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welk deel is de naam van het scherm? | B (`id="tijd"`) | 2 | Slide 7, klik 1, opnieuw met het scherm gegevens |
+| 1 | 8 | Wat is de naam van dit scherm? | B (`betaal`) | 2 | Slide 7, klik 1, opnieuw met het scherm gegevens |
 | 2 | 10 | `href="#betalen"`: welk scherm moet bestaan? | D (`id="betalen"`) | 2 | Slide 9, klik 1 en 2, samen opnieuw |
 | 3 | 12 | "betaald" bestaat, geen knop wijst ernaar. Wat is dit? | A (onbereikbaar scherm) | 3 | Zet slide 11, klik 1 en 2, naast elkaar |
 | 3b | 12 | Een knop leidt naar `tijd`, en dat scherm bestaat. Is dit een doodlopende knop? (ja of nee) | Nee | 3 | Zet slide 11, klik 1: bestaat het scherm waar de knop heen leidt? |
@@ -120,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (`class="scherm"`): ziet het woord scherm. C (`href`): kiest het volgende scherm. D (de titel): denkt dat de titel de naam is.
+- Moment 1, A (`scherm`): ziet het woord achter `class=`. C (`bon`): kiest het volgende scherm. D (de titel): denkt dat de titel de naam is.
 - Moment 2, A (`class`): kijkt naar het woord, niet naar de naam. B (de tekst): titels zijn geen naam. C: zet de knop op het scherm.
 - Moment 3, B: haalt doodlopend en onbereikbaar door elkaar. D: ziet een slechte uitkomst als een fout in het pad.
 - Moment 3b, ja: de leerling noemt elke knop doodlopend die niets doet voor hem. Vraag: "Bestaat dat scherm?"
@@ -147,9 +129,9 @@ Wat een fout antwoord betekent:
 | 6 | Fouten zoeken in de klimhal | thuis | thuis | 8 minuten |
 | 7 | Het script `padcheck.py` | extra | thuis | 12 minuten |
 
-Huiswerk: havo maakt opdracht 1 en 6 en bouwt het bestand uit tot vier schermen (ongeveer 17 minuten). Vwo maakt ook opdracht 7 en bouwt tot vijf schermen (ongeveer 27 minuten). Het bestand en de lijst gaan mee naar UX2.4.
+Huiswerk: havo maakt opdracht 1 en 6 en bouwt het bestand uit tot vier schermen (ongeveer 17 minuten). Vwo maakt ook opdracht 7 en bouwt tot vijf schermen (ongeveer 27 minuten). Het bestand en de lijst gaan mee naar UX2.4. Wie thuis geen computer heeft, doet de vragen op papier en bouwt in UX2.4 verder.
 
-**Mijlpaal 2:** alle knoppen leiden naar een bestaand scherm, naar elk scherm behalve `start` wijst een knop, en het bestand heeft minstens drie schermen (vwo: vier, met mislukt). Teken af op het werkblad.
+**Mijlpaal 2:** alle knoppen leiden naar een bestaand scherm, naar elk scherm behalve `start` wijst een knop, en het bestand heeft minstens drie schermen (vwo: vier, met mislukt). Teken af op het werkblad. Haal je niet alle tweetallen, teken dan de rest af aan het begin van UX2.4.
 
 ## Afsluiting (exit-ticket)
 
@@ -183,7 +165,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13; achteraan staan hints.
 - Het bestand [klikbaar.html](klikbaar.html) (Fietsklaar, vier schermen) en het script [padcheck.py](padcheck.py) (Python 3, geen extra pakketten), op de computers of op een gedeelde schijf. Test vooraf op een schoolcomputer of je het bestand met Kladblok of TextEdit kunt openen en opslaan.
 - Een computer per tweetal vanaf 0:25. Zonder computers: kaartjes (A6) en stiften.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
