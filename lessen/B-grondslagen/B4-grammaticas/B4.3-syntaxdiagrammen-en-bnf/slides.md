@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
 
-# Regels als route
+# Een grammatica opschrijven
 
-Syntaxdiagrammen en BNF
+Kun je regels ook tekenen als een route?
 
 <!--
 Les B4.3. Vorige les: B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen. Volgende les: B4.4 Reguliere expressies: tekst zoeken met een patroon.
@@ -41,6 +41,8 @@ Heeft bij de vorige les op het exit-ticket vraag 1 minder dan 80% het goed gedaa
   :schaal="1.7"
   :breed="640"
 />
+
+Schrijf twee woorden op die je zo kunt maken.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Het diagram is de Somtaal van B4.1, maar nu getekend. Ik leg nog niets uit.
@@ -98,7 +100,7 @@ clicks: 3
 
 - Een woord maken en de route aanwijzen
 - Een diagram omzetten naar BNF en terug
-- Beslissen of een Python-getal klopt
+- Beslissen of een getal in Python mag
 
 </Stagger>
 
@@ -184,7 +186,7 @@ Dit is dezelfde regel als in B4.1: PLEK → LETTER CIJFER CIJFER, en TEKEN → +
 clicks: 1
 ---
 
-# Een lus is een regel die zichzelf noemt
+# Zo schrijf je de lus in BNF
 
 <Syntaxdiagram
   :banen="[{ items: [{ t: 'cijfer', k: 'nt', vorm: 'plus', via: '+', viaK: 't' }] }]"
@@ -291,7 +293,7 @@ Minder dan 80% goed: op de vorige slide nog een keer de weg voor 000 en 007 lope
 clicks: 4
 ---
 
-# Welke woorden horen bij de minitaal?
+# Hoort het bij de minitaal: ja of nee?
 
 ```text
 <toekenning> ::= <naam> "=" <getal>
@@ -328,7 +330,8 @@ Minder dan 80% goed: opdracht 1 samen doen, per woord met de vinger op de regels
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
+Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.<br>
+Thuis havo: 3b, 4b en 5b. Vwo: 4b en 6c.
 
 </div>
 

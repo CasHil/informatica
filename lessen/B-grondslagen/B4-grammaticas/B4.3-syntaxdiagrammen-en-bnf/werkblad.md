@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leest regels die als route zijn getekend en schrijft ze ook in tekst op.
+
 > **Zo lees je diagrammen en BNF.**
 >
 > - Een **ovaal** is een terminal, een **rechthoek** een nonterminal. Op dit werkblad staat een ovaal als `( x )` en een rechthoek als `[ x ]`.
@@ -126,3 +128,26 @@ Verwachting: ..................  Uitkomst: ..................
 ..................................................................................
 
 **c.** Zoek op docs.python.org, bij "Lexical analysis" onder "Integer literals", de echte regel voor `decinteger`. Welk teken staat daarin dat in de regel van de les ontbreekt? ........
+
+**d.** Python staat `1_000` toe, maar niet `1__000` en niet `1000_`. Verander de regel voor `<getal>` van de minitaal zo dat hij hetzelfde doet.
+
+..................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Knip het woord in drie stukken: voor de `=`, de `=` en na de `=`.
+- **Opdracht 1, hint 2.** Begint het getal met een 0? Kijk dan wat de regel voor `<getal>` daarna nog toestaat.
+- **Opdracht 2, hint 1.** Volg het woord met je vinger. Waar kom je binnen?
+- **Opdracht 2, hint 2.** Na een komma is er maar één weg. Waar brengt die je?
+- **Opdracht 3, hint 1.** Staan de stukken achter elkaar in de regel, of staat er `|` tussen?
+- **Opdracht 3, hint 2.** Een `|` wordt twee wegen onder elkaar. Een `*` wordt een lus met een weg eromheen.
+- **Opdracht 4, hint 1.** Kijk bij het diagram: is er een lus, of zijn er twee wegen onder elkaar?
+- **Opdracht 4, hint 2.** Begin bij a met `<lijst> ::= <cijfer>`. Schrijf daarna op wat er nog meer mag komen.
+- **Opdracht 5, hint 1.** De eerste letter blijft zoals hij was. Wat mag daarna komen?
+- **Opdracht 5, hint 2.** Zet tussen de haakjes de twee soorten tekens met een `|` ertussen.
+- **Opdracht 6, hint 1.** Begint het woord met `(`? Zoek dan twee keer een `<expr>` met één `+` ertussen.
+- **Opdracht 6, hint 2.** Onderstreep eerst het binnenste stuk tussen haakjes. Is dat zelf een `<expr>`?
+- **Opdracht 7, hint 1.** Zoek bij d eerst wat er vóór elke `_` en erna moet staan.
+- **Opdracht 7, hint 2.** Na het eerste cijfer mag je steeds kiezen: een cijfer, of een `_` met een cijfer.

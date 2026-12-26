@@ -79,16 +79,11 @@ Daarna, mondeling:
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 4 minuten: van diagram naar BNF.**
+**Slide 9, 4 minuten: van diagram naar BNF.** Eerst links: één weg, dus alles in dezelfde volgorde. Na de klik rechts: twee wegen, dus `|`.
 
-| Moment | Wat je zegt |
-| --- | --- |
-| Links, het diagram | "Eén weg: eerst een letter, dan een cijfer, dan nog een cijfer. Ik schrijf het in dezelfde volgorde op." |
-| Links, de BNF | "Nonterminals zet ik tussen punthaken. ::= betekent 'bestaat uit'. Het is dezelfde regel als PLEK → LETTER CIJFER CIJFER." |
-| Klik, rechts het diagram | "Hier zijn twee wegen. Een woord kiest er één: plus of min." |
-| Klik, rechts de BNF | "Een terminal zet ik tussen aanhalingstekens. Twee wegen schrijf ik met een streepje: dat lees je als 'of'." |
+**Slide 10, 2 minuten: de lus als BNF.** In tekst bestaat geen lus, dus de regel noemt zichzelf. Klik: `<som> ::= <cijfer> | <cijfer> "+" <som>`.
 
-**Slide 10, 2 minuten: de lus als BNF.** "In tekst bestaat geen lus. De regel noemt zichzelf: een som is een cijfer, of een cijfer, een plus en weer een som." Klik: `<som> ::= <cijfer> | <cijfer> "+" <som>`.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -130,6 +125,7 @@ Op de slide staat:
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
 - Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
+- Thuis havo: 3b, 4b en 5b. Vwo: 4b en 6c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -141,7 +137,7 @@ Op de slide staat:
 | 6 | Haakjes | extra | in de les, 6 min. (a en b); c thuis |
 | 7 | Python zelf testen (computer) | extra | extra |
 
-Wie bij moment 4 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk, ongeveer 10 minuten: havo 3b, 4b en 5b; vwo 4b en 6c. Wie bij moment 4 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -177,8 +173,8 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 2 op een regel zon
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 15: bovenaan staat wat de klas eerst zelf ontdekt.
+- Een wisbordje en stift per leerling, en een briefje per leerling voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, om bij slide 13 `007`, `700` en `000` in te typen.
 - Bron: de regel voor `decinteger` is vereenvoudigd uit de Python Language Reference, "Lexical analysis", "Integer literals" (https://docs.python.org/3/reference/lexical_analysis.html#integer-literals, geraadpleegd 7 december 2026). De echte regel staat ook underscores toe en zet de nullen apart in `zerointeger`. De vereenvoudigde regel is met Python getoetst voor alle rijtjes cijfers tot lengte 4: geen verschillen.
 - De foutmelding bij `007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`) is die van Python 3.11 en nieuwer; in oudere versies kan de tekst afwijken.

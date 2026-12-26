@@ -80,6 +80,8 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 
 **c.** (T2) De underscore `_`. In de huidige documentatie staat `decinteger: nonzerodigit (["_"] digit)*`, met de nullen apart in `zerointeger: "0"+ (["_"] "0")*`. Een underscore tussen cijfers mag dus, zoals in 1_000. In Python 3.15 nagegaan: `1_000` en `0_0` zijn geldig.
 
+**d.** (I) `<getal> ::= "0" | <niet_nul> (<cijfer> | "_" <cijfer>)*`. Na elke `_` komt zo altijd een cijfer. Daarom kunnen er nooit twee achter elkaar staan en staat er nooit een aan het eind.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Je komt binnen bij `cijfer` (4), neemt de lus via de komma, `cijfer` (2), weer de lus via de komma, `cijfer` (9) en gaat naar buiten: 4,2,9.
