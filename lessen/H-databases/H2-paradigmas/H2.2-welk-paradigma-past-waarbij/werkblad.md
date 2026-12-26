@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert kiezen hoe je gegevens het best bewaart, en uitleggen waarom.
+
 Opdracht 6 doe je op de computer, de rest op papier.
 
 > **Drie vragen om een vorm te kiezen.**
@@ -129,4 +131,22 @@ Je docent deelt `afweging.py` uit. Start het. Het programma bewaart vijf boeken 
 
 ## Opdracht 7: kies vormen voor je eigen app (extra)
 
-Neem een app die jij gebruikt en verdeel hem in drie onderdelen. Kies per onderdeel een vorm met de drie vragen en schrijf een reden op. Vraag een klasgenoot of die het met je eens is.
+**a.** Neem een app die jij gebruikt en verdeel hem in drie onderdelen. Kies per onderdeel een vorm met de drie vragen en schrijf een reden op. Vraag een klasgenoot of die het met je eens is.
+
+**b.** Bestaat er een onderdeel waarbij de drie vragen elk iets anders zeggen? Bedenk er een. Schrijf op welke vraag voor jou het zwaarst telt en waarom.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk in de tekst boven de tabel. Heeft elk profiel dezelfde gegevens?
+- **Opdracht 2, hint 1.** Stel bij elk onderdeel de drie vragen uit het kader, één voor één.
+- **Opdracht 2, hint 2.** Bij de betalingen: hoe erg is het als een bedrag op twee plekken anders is?
+- **Opdracht 3, hint 1.** In hoeveel documenten van 4H staat de naam van de mentor?
+- **Opdracht 3, hint 2.** Bij d: wat staat er in een leerling als de mentor er niet meer in staat?
+- **Opdracht 4, hint 1.** Zoek in elke situatie wat het vaakst gebeurt. Kijk dan bij vraag 2 in het kader.
+- **Opdracht 5, hint 1.** Begin bij de tips van vrienden. Waar volg je lijnen?
+- **Opdracht 5, hint 2.** Bij b: wat gaat er slecht als de kaartverkoop in documenten staat?
+- **Opdracht 6, hint 1.** Bij d: een boek heeft twee auteurs en twee reviews. Welke paren kun je maken?
+- **Opdracht 6, hint 2.** Bij f: zoek eerst het boek. Welke nummers moet je daarna nog opzoeken?
+- **Opdracht 7, hint 1.** Bij b: denk aan iets dat per ding anders is, maar dat je ook vaak telt.

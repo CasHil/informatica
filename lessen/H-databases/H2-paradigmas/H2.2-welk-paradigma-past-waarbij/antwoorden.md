@@ -101,6 +101,12 @@ auteurs[1] = "Eva Dekker"
 
 **f.** **3 opzoekingen**: het boek, en daarna de namen van auteur 2 en 3 in `auteurs`. De kopie is weg, maar de koppeling is terug: dit lijkt op de tabellen.
 
+## Opdracht 7 (extra)
+
+**a.** Eigen antwoord. Elke keuze heeft een reden met de drie vragen.
+
+**b.** Ja, dat kan. Voorbeeld: producten in een winkel hebben eigen vakjes (document), je telt ze vaak per maand (tabel) en een verkeerde voorraad is ernstig (tabel). Een goed antwoord kiest een vraag die het zwaarst telt en zegt wat de keuze bij de andere vraag kost. Twee vormen naast elkaar is ook goed, met het nadeel erbij.
+
 ## Exit-ticket
 
 1. Doel 1. Sterk (één): alles over één ding ligt bij elkaar; elk ding mag eigen vakjes hebben. Zwak (één): een kopie moet je overal bijhouden (Eva Lind); tellen over alle documenten vraagt een lus. Een leerling die een sterk punt van de tabel opschrijft, heeft de vraag niet gelezen: vraag opnieuw. Veelgemaakte fouten: twee sterke punten opschrijven zonder zwak punt, of "het is flexibel" zonder uitleg.

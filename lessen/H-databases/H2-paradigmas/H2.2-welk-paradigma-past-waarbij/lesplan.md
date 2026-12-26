@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar zijn slide 14 en 15: 6 minuten, waarin de 
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Welke vorm past het eerst bij "wie kent wie via via"?
+**Slide 2, 3 minuten.** Welke vorm past het best bij "wie kent wie via via"?
 
 - Goed: B (graaf). De verbindingen zijn het gegeven en je volgt lijnen.
 - A (alle drie even goed): denkt dat het niet uitmaakt. Zeg: "Dat onderzoeken we vandaag."
@@ -89,12 +89,7 @@ Vraag daarna mondeling: "Wat is redundantie, en welk probleem geeft het?" (H1.4:
 
 **Slide 15, 4 minuten.** Een webwinkel met kleding (maat, kleur), boeken (schrijver) en lampen (watt). Elke productpagina toont alles van één product. Eén klik per gedachte:
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Vraag 1. Hebben alle producten dezelfde vakjes? Kleding heeft een maat, een boek een schrijver, een lamp een aantal watt. Nee. Een tabel krijgt dan veel lege vakjes." |
-| 2 | "Vraag 2. Wat gebeurt het vaakst? Bezoekers openen één productpagina, met alles erbij. Dat is één ding lezen." |
-| 3 | "Vraag 3. Hoe erg is een tegenspraak? Een verkeerde kleur op een pagina is vervelend, maar niet ernstig." |
-| 4 | "Dus: document. Twee redenen: elk product heeft eigen vakjes, en de pagina leest één ding." |
+De zinnen per klik staan in de notities.
 
 Doe daarna op het bord de betalingen van dezelfde winkel; de klas zegt elke vraag mee. "Vraag 1: ja, bedrag, datum en klant. Vraag 2: tellen en optellen. Vraag 3: een verkeerd bedrag is ernstig. Dus: tabel, met regels zoals in H1.6." Sluit af met: "Dezelfde winkel gebruikt dus twee vormen. Dat is gewoon."
 
@@ -104,10 +99,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | In 40 documenten staat Eva Lind, je past er 39 aan: wat is het gevolg? | C (één persoon heeft twee namen) | 1 en 2 | Slide 4 terug: wat gebeurt er als je er één mist? |
+| 1 | 9 | Je vergeet 1 van de 40 documenten met Eva Lind: wat is het gevolg? | C (één persoon heeft twee namen) | 1 en 2 | Slide 4 terug: wat gebeurt er als je er één mist? |
 | 1b | 9 | Mondeling: Eva Lind staat één keer in de tabel `auteurs`. Is dat een kopie, ja of nee? | Nee | 2 | Slide 4: in de tabel pas je één plek aan |
 | 1c | 9 | Mondeling: twee personen heten allebei Eva Lind. Is dat een tegenspraak, ja of nee? | Nee (een tegenspraak gaat over hetzelfde gegeven op twee plekken) | 2 | Slide 8: "Is dat dezelfde persoon?" |
-| 2 | 11 | Hoeveel van elk product per maand: welke vorm past het eerst? | A (tabel) | 1 | Slide 10 terug, de tabel voorlezen met de vraag erbij |
+| 2 | 11 | Een winkel telt verkopen per maand: welke vorm past het best? | A (tabel) | 1 | Slide 10 terug, de tabel voorlezen met de vraag erbij |
 | 3 | 13 | Waarom is "via via via" lastig in een tabel? | D (elke stap is een extra koppeling) | 1 | Slide 12 opnieuw: "Wat verandert er links?" |
 | 4 | 16 | Graaf, tabel of document bij drie situaties | G, T, D | 3 | Slide 14 terug, de drie vragen bij de foute situatie samen |
 | 4b | 16 | Mondeling: is Python een paradigma, ja of nee? En de graaf? | Nee, en ja | 1 | Slide 6: relationeel, document, graaf |
@@ -133,7 +128,7 @@ Wat een fout antwoord betekent:
 **Slide 18, 10 minuten.** Begin pas als controle 3, 4 en 5 goed gingen. Alles gaat op papier. Vertel:
 
 - Havo: opdracht 3 en 4. Vwo: opdracht 3a tot en met 3c en 5.
-- De eerste twee minuten werkt iedereen alleen. Hulp: eerst het kader met de drie vragen, dan je buur, dan de docent.
+- De eerste twee minuten werkt iedereen alleen. Hulp: een hint op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 7.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -186,7 +181,7 @@ Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 17: de drie vragen bovenaan verklappen de les.
 - Slide 4, 5 en 12 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Voor opdracht 6 (huiswerk): `afweging.py` uit deze map en Python 3.11 of nieuwer; `sqlite3` zit bij Python. De leerlingen voeren het alleen uit en veranderen `OUD` en `NIEUW`. Er komt geen foutmelding in voor, dus er is geen verschil per versie.

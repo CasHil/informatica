@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadig
 layout: cover
 ---
 
-# Welke vorm past waarbij?
+# Welke soort database past bij welke toepassing?
 
-Tabel, document of graaf
+Eva Lind trouwt. Welke database heeft nu een probleem?
 
 <!--
 Les H2.2. Vorige les: H2.1 Niet alles is een tabel (documenten en grafen). Volgende les: H2.3 Practicum: een database voor een echte situatie.
@@ -44,11 +44,7 @@ Ik zeg: "Vorige les leerden jullie twee nieuwe vormen. Vandaag: wanneer kies je 
 {"titel": "Sterrenkijken", "auteurs": ["Eva Lind"]}
 ```
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 26px">
-
-Op hoeveel plekken pas je de naam aan?
-
-</div>
+Werk met je buur. Op hoeveel plekken pas je de naam aan?
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Dit is de vraag die ik in H2.1 meegaf. De drie boeken van vorige les staan nu als documenten.
@@ -61,7 +57,7 @@ Dan de tweede vraag, nog zonder uitleg: "Stel dat dit 40 boeken zijn, en Eva sch
 clicks: 2
 ---
 
-# En als de auteurs een eigen tabel hebben?
+# Een eigen auteurstabel: hoeveel plekken?
 
 <Afwegen scenario="wijzig" />
 
@@ -79,7 +75,7 @@ Ik zeg nog niet dat de tabel dus beter is. Ik zeg: "Wacht. We doen nu de andere 
 clicks: 2
 ---
 
-# Nu andersom: de pagina van één boek
+# Eén boekpagina: hoeveel stukjes?
 
 <Afwegen scenario="lees" />
 
@@ -112,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: sterk en zwak punt per paradigma
-- Tellen: plekken bij een wijziging
-- Kiezen: een vorm met twee redenen
+- Sterke en zwakke punten van vormen noemen
+- Tellen op hoeveel plekken je aanpast
+- Een vorm kiezen met twee redenen
 
 </Stagger>
 
@@ -136,11 +132,7 @@ for boek in boeken:
             boek["auteurs"][i] = "Eva Dekker"
 ```
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 22px">
-
-Een lus langs alle documenten. Mis je er één, dan heeft één persoon twee namen: een tegenspraak.
-
-</div>
+Deze lus loopt langs alle documenten. Sla je er één over, dan heeft Eva twee namen: een tegenspraak.
 
 <!--
 UITLEG stap 2 (0:13 tot 0:15). Eén idee: een kopie in een document kost bij elke wijziging een lus langs alle documenten, en een vergeten kopie geeft een tegenspraak.
@@ -155,7 +147,7 @@ UPDATE komt er niet bij. In de tabel is het één cel. Hoe je dat in SQL schrijf
 clicks: 1
 ---
 
-# In 40 documenten staat Eva Lind. Je past er 39 aan.
+# Je vergeet 1 van de 40 documenten. En dan?
 
 <Keuze :opties="['Python geeft een foutmelding', 'De database herstelt het zelf', 'Eén persoon heeft twee namen', 'Alle 40 documenten zijn fout']" :goed="2" />
 
@@ -177,11 +169,7 @@ Controle 1b, mondeling: "Eva Lind staat één keer in de tabel auteurs. Is dat e
 | **Document** | 1 opzoeking | een lus langs alle documenten |
 | **Tabel** | 4 tabellen koppelen | 1 zoekopdracht |
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 22px">
-
-Beide kunnen alles. De vraag is welke vorm het best past.
-
-</div>
+Beide vormen kunnen dit. De vraag is welke het best past.
 
 <!--
 UITLEG stap 3 (0:16 tot 0:18). Eén idee: wat vaak gebeurt, bepaalt wat past. Bij elke vorm is het ene makkelijk te lezen en het andere moeilijk.
@@ -195,7 +183,7 @@ Indexen en snelheid komen er niet bij. Het gaat om de vorm, niet om de milliseco
 clicks: 1
 ---
 
-# Hoeveel van elk product per maand?
+# Een winkel telt verkopen per maand. Welke vorm?
 
 <Keuze :opties="['Tabel', 'Document', 'Graaf', 'Maakt niet uit']" :goed="0" />
 
@@ -209,7 +197,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en lees ik de tabel
 clicks: 3
 ---
 
-# Een route van 1, 2, 3 of 4 stappen
+# Wie bereikt Sam in 1 tot 4 stappen?
 
 <Stappen />
 
@@ -246,7 +234,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-1. Lijken alle dingen op elkaar?
+1. Hebben alle dingen dezelfde vakjes?
 2. Wat gebeurt het vaakst?
 3. Hoe erg is een tegenspraak?
 
@@ -254,7 +242,7 @@ clicks: 3
 
 <!--
 UITLEG stap 5 (0:23 tot 0:25). Eén idee: een vaste volgorde van vragen om te kiezen. Bij elke klik hoort één vraag.
-Klik 1: "Lijken alle dingen op elkaar? Hebben ze dezelfde vakjes? Ja: een tabel past. Nee, elk ding heeft eigen vakjes: een document past."
+Klik 1: "Hebben alle dingen dezelfde vakjes? Ja: een tabel past. Nee, elk ding heeft eigen vakjes: een document past."
 Klik 2: "Wat gebeurt het vaakst? Eén ding helemaal lezen: document. Veel dingen tellen en vergelijken: tabel. Lijnen volgen: graaf."
 Klik 3: "Hoe erg is een tegenspraak? Bij een naam is het vervelend. Bij een saldo of een betaling is het ernstig. Dan wil je regels die de database zelf afdwingt, zoals in H1.6. Dat past bij een tabel."
 Er is niet één goed antwoord. Het gaat om redenen. Veel apps gebruiken meer dan één vorm naast elkaar: een tabel voor betalingen en een document voor productpagina's. Dat zeg ik erbij als ik het voordoe.
@@ -264,7 +252,7 @@ Er is niet één goed antwoord. Het gaat om redenen. Veel apps gebruiken meer da
 clicks: 4
 ---
 
-# Voordoen: de webwinkel
+# Ik doe voor: wat past bij een webwinkel?
 
 <div class="h22-web">
 
@@ -298,6 +286,8 @@ clicks: 3
 ---
 
 # Welke vorm past het best?
+
+Schrijf bij elke situatie T (tabel), D (document) of G (graaf).
 
 <div class="h22-vorm">
 
@@ -333,6 +323,8 @@ Een fotoapp heeft **profielen**, **foto's met tags**, **wie wie volgt** en **abo
 
 Kies per onderdeel de vorm en schrijf twee redenen.
 
+Werkblad: opdracht 1 samen, opdracht 2 alleen.
+
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Werkblad opdracht 1 en 2.
 Wij doen (2 minuten): opdracht 1, het onderdeel "profielen". Ik zeg de drie vragen hardop. Profielen hebben eigen vakjes (een bio, een lijst talen) en je leest één profiel. Dus document. Iedereen schrijft het mee.
@@ -349,19 +341,17 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 samen met de klas voordat h
 - Havo: opdracht 3, dan 4
 - Vwo: opdracht 3a tot en met 3c, dan 5
 - Eerste twee minuten zonder hulp
-- Vast? De drie vragen, dan je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Opdracht 7.
 
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Thuis havo: 6a tot en met 6d. Thuis vwo: 3d, 3e en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de drie vragen in het kader, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3, 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je je reden?". Alles gaat op papier, dus een computer is niet nodig.
 Huiswerk: havo opdracht 6a tot en met 6d, vwo 3d, 3e en 6, met de computer (afweging.py).
 Het lesplan zegt per opdracht hoeveel minuten ik reken.
@@ -371,9 +361,9 @@ Het lesplan zegt per opdracht hoeveel minuten ik reken.
 
 # Wat neem je mee uit deze les?
 
-1. Document: één sterk, één zwak punt
-2. Bij welke app past een document?
-3. Naam wijzigen, 12 boeken: hoeveel plekken?
+1. Noem één sterk en één zwak punt van een document
+2. Bij welke app past een document? Waarom?
+3. Een naam staat in 12 boeken. Hoeveel plekken aanpassen?
 4. Wat snap je nog niet helemaal?
 
 Bij vraag 3: geef het getal voor documenten en voor tabellen.
