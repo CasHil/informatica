@@ -1,4 +1,4 @@
-# Lesplan B1.8: Correctheid, klopt het altijd?
+# Lesplan B1.8: Klopt een algoritme altijd?
 
 "Dit programma sorteert elke lijst. Maak het maar kapot." De klas roept lijsten, jij typt ze in en het gaat steeds goed, tot iemand twee keer hetzelfde getal noemt. Zo zien de leerlingen dat duizend geslaagde tests nog niets bewijzen en dat één tegenvoorbeeld laat zien dat het fout is. Ze leren zes soorten lijsten die je altijd test, en beredeneren na elke ronde wat er zeker klopt.
 
@@ -10,13 +10,13 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.7 Efficiëntie: stappen tellen |
-| **Volgende les** | B1.9 De kortste route: een algoritme op een graaf |
+| **Vorige les** | B1.7 Efficiëntie: hoeveel stappen kost een algoritme? |
+| **Volgende les** | B1.9 De kortste route vinden |
 | **Voorkennis** | testgevallen in drie soorten (gewoon, rand, ongeldig), een randgeval als paar aan weerszijden van de grens, verwacht komt uit de eis (D2.3); een programma naspelen met een spoortabel (D2.1, D2.2); lijsten, index, `len()` (D1.13); `for ... in lijst` en `range` (D1.8, D1.14); selection sort met rondes, `plek_van_kleinste` en wisselen (B1.4); de drie eisen aan een algoritme, vooral "voor elke invoer" en "stopt altijd" (B1.1) |
 
 Woorden in deze les: **correct** (voor elke geldige invoer de goede uitvoer, en het stopt), **tegenvoorbeeld** (één invoer waarbij het fout gaat), **randlijsten** (leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk), **invariant** (een zin die na elke ronde waar blijft), **preconditie** (voorwaarde vooraf) en **postconditie** (garantie achteraf). Nieuw in code: `[0] * len(lijst)` maakt een lijst met evenveel nullen, en `sorted()` geeft een gesorteerde kopie (alleen als controle, opdracht 6 en 7).
 
-B1.1 beloofde een bewijs voor het wisselgeld-algoritme met euromunten. Dat is te zwaar: vwo test in opdracht 5f alle bedragen tot 1000 cent. Zeg erbij dat dat nog geen bewijs is.
+De eerste les over algoritmen (B1.1) beloofde een bewijs voor het wisselgeld-algoritme met euromunten. Dat is te zwaar: vwo test in opdracht 5f alle bedragen tot 1000 cent. Zeg erbij dat dat nog geen bewijs is.
 
 ## Leerdoelen
 
@@ -38,7 +38,7 @@ De doelen komen op slide 6, na de zwarte doos: de klas merkt eerst zelf dat zes 
 | 0:10 | Voordoen | 7 | Speelt het tegenvoorbeeld [3, 1, 3] na | Zegt mee |
 | 0:13 | Controle van begrip | 8 | Wat weet je na 1000 tests? | Kiest een letter |
 | 0:14 | Uitleg: randlijsten | 9 | De zes soorten, eerst voorspellen | Zegt de uitvoer voor |
-| 0:16 | Controle van begrip | 10 | Welke lijst ontmaskert `grootste_getal`? | Kiest een letter |
+| 0:16 | Controle van begrip | 10 | Bij welke lijst gaat `grootste_getal` fout? | Kiest een letter |
 | 0:18 | Voordoen | 11 en 12 | Selection sort met de zin, dan de redenering | Voorspelt wat vooraan staat |
 | 0:24 | Controle van begrip | 13 en 14 | Twee wisbordvragen over de zin | Kiest een letter |
 | 0:27 | Uitleg: pre en post | 15 | Binair zoeken op een gesorteerde en een ongesorteerde lijst | Noemt de preconditie |
@@ -93,27 +93,13 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 7, 3 minuten.** Het programma zet elk getal op de plek "hoeveel getallen zijn kleiner dan ik". Stel jezelf steeds drie vragen: "Waar gaat dit getal heen?", "Is die plek al bezet?" en "Wat gebeurt er dan?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het tegenvoorbeeld heeft twee keer de 3. Dat hadden we niet geprobeerd." |
-| 2 | "Eerst drie nullen: `[0] * 3` geeft `[0, 0, 0]`." |
-| 3 tot 5 | "Eerste getal: 3. Alleen de 1 is kleiner, dus de 3 gaat naar plek 1." |
-| 6 en 7 | "Tweede getal: 1. Niemand is kleiner, dus plek 0." |
-| 8 en 9 | "Derde getal: weer 3. Weer is alleen de 1 kleiner. Weer plek 1." |
-| 10 | "Maar plek 1 is al bezet. De tweede 3 gaat eroverheen, en plek 2 blijft leeg." |
-| 11 | "Een 3 is weg en er staat een 0 bij." |
+De zinnen per klik staan in de notities.
 
 Haakt iemand af, zet dan een klik terug en laat een tweede leerling de laatste stap herhalen.
 
 **Slides 11 en 12, 6 minuten.** Slide 11: twee klikken per ronde, eerst de kleinste van de rest, dan de wissel. Vraag voor elke wissel: "Welke getallen staan er na deze ronde vooraan?" Bij klik 4 staat de 2 al goed; de zin blijft toch waar. Geef bij klik 9 de naam: **invariant**.
 
-Slide 12, steeds met de vraag "Klopt de zin nog?":
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Vóór ronde 1 staat er niets vooraan. Nul kleinste vooraan: dat klopt." |
-| 2 | "Stel dat de zin klopt na ronde k. Ik zoek de kleinste van de rest. Alles vooraan is kleiner of gelijk, dus hij hoort er direct achter." |
-| 3 | "Na de laatste ronde staan er n − 1 kleinste vooraan. Het laatste getal is het grootste. En het stopt na n − 1 rondes." |
+Slide 12: stel steeds de vraag "Klopt de zin nog?". De zinnen per klik staan in de notities.
 
 Sluit af: "Dit geldt voor elke lijst, ook met dubbele getallen. Het is geen test maar een redenering."
 
@@ -123,9 +109,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Slaagt voor 1000 lijsten. Wat weet je? | C (het klopt voor deze 1000) | 2 | Slide 5: een druppel in de zee |
+| 1 | 8 | Slaagt voor 1000 lijsten. Wat weet je? | C (het klopt voor deze 1000) | 2 | Slide 5: je test maar een heel klein deel |
 | 1b | 8 | `grootste_getal([4, 9, 2])` geeft 9, en dat klopt. Is [4, 9, 2] een tegenvoorbeeld? (ja of nee) | Nee | 1 | Herhaal: een tegenvoorbeeld is een invoer waarbij het fout gaat, niet waarbij het slaagt |
-| 2 | 10 | Welke lijst ontmaskert `grootste_getal` (start op 0)? | B ([-4, -2, -9]) | 1 | Speel [-4, -2, -9] samen na |
+| 2 | 10 | Bij welke lijst gaat `grootste_getal` fout (start op 0)? | B ([-4, -2, -9]) | 1 | Speel [-4, -2, -9] samen na |
 | 2b | 10 | Is een lijst van 1000 verschillende getallen een randlijst? (ja of nee) | Nee | 1 | Herhaal: een randlijst is een van de zes soorten, geen grote lijst |
 | 3 | 13 | 9 4 7 1 6 3: wat staat na ronde 3 vooraan? | D (1 3 4) | 3 | Slide 11, klik 6: vul de zin hardop in |
 | 4 | 14 | Foute versie op 5 3 4 1 2: in welke ronde gaat het mis? | C (ronde 2) | 3 | Vul ronde voor ronde de zin in |
@@ -158,18 +144,18 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 11 minuten.** Begin pas als moment 3 tot en met 6 goed gingen; anders doe je opdracht 3a klassikaal.
 
-De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier. Wie klaar is, maakt opdracht 6a tot en met 6c.
+De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier; je kijkt mee. Wie klaar is, maakt opdracht 6a tot en met 6c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 2 | Een tegenvoorbeeld zoeken bij drie functies | in de les | b tot en met d in de les |
-| 3 | De zin bij selection sort | a in de les, b thuis | a thuis, b in de les |
-| 4 | De foute versie: in welke ronde gaat het mis? | a en b in de les, c en d thuis | thuis |
+| 3 | De zin bij selection sort | a in de les, b thuis | b in de les, a overslaan |
+| 4 | De foute versie: in welke ronde gaat het mis? | a en b in de les, c en d thuis | thuis, met e |
 | 5 | Insertion sort heeft een andere zin; wisselgeld | overslaan | a tot en met c in de les, d thuis, e en f extra |
 | 6 | Python: repareer de zwarte doos en test hem | thuis | thuis |
-| 7 | Preconditie en postconditie; klopt het en stopt het? | a tot en met d thuis | thuis |
+| 7 | Preconditie en postconditie; klopt het en stopt het? | a tot en met d thuis | thuis, j extra |
 
-Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 50 minuten (opdracht 6 met de computer). Stel de vraag van 2d in de laatste halve minuut klassikaal.
+Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 45 minuten (opdracht 6 met de computer; zonder computer thuis 6a tot en met 6c op papier, 6d op school). Stel de vraag van 2d in de laatste halve minuut klassikaal.
 
 Wie bij moment 3 tot en met 6 fout had, begint met jou aan 2a (havo) of 2b (vwo). Loop eerst langs wie bij moment 3 of 4 een foute letter koos. Vraag "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3 en 4).
 
@@ -210,7 +196,7 @@ Na de les: vraag 1 niet zeker … %, vraag 2 drie goede soorten … %, vraag 3 g
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Computers met Python voor opdracht 6 (thuis) en [`munten.py`](munten.py) voor opdracht 5f (vwo, extra), klaargezet in de digitale leeromgeving.
 - Slide 4 is interactief: bedien hem in het venster dat de klas ziet. Ga je van de slide af, dan zijn de tests gewist. Getallen van 1 tot en met 99, hoogstens 8 per lijst.
 - Slide 16 toont bij versie D alleen `IndexError`. De volledige melding, `IndexError: list index out of range`, is in elke Python 3 gelijk.
