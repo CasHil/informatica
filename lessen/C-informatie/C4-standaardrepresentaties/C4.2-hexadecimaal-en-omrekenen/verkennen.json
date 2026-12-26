@@ -29,7 +29,7 @@
         ]
       }
     },
-    "intro": "Een lange rij nullen en enen is lastig te lezen en over te schrijven. Klik op **Volgende**: de bits worden groepjes van vier, elk groepje krijgt een waarde en daarna één teken.",
+    "intro": "Hoe schrijf je 24 bits veel korter op? Een lange rij nullen en enen is lastig over te schrijven. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Klik naar stap 2. Welk getal staat er bij elk groepje van de standaardrij?",
@@ -65,7 +65,7 @@
       "Bij 0 tot en met 9 komt het teken dat je al kent: 0 is `0`, 7 is `7`, 9 is `9`.",
       "Voor 10 tot en met 15 zijn er geen cijfers meer, dus komen er letters: A is 10, B is 11, C is 12, D is 13, E is 14 en F is 15."
     ],
-    "intro": "Hier staan alle zestien groepjes van vier bits met hun waarde. Klik op **Volgende**: eerst krijgen 0 tot en met 9 hun teken, daarna 10 tot en met 15.",
+    "intro": "Welk teken hoort bij vier bits? Je ziet alle zestien groepjes van vier bits. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welke tekens horen bij de getallen 0 tot en met 9? Wat valt op?",
@@ -114,7 +114,7 @@
         ]
       }
     },
-    "intro": "Je zet een byte om door hem in twee groepjes van vier bits te delen. Klik op **Volgende**: elke klik rekent één groepje uit en geeft het zijn teken.",
+    "intro": "Hoe maak je van acht bits twee tekens? Je ziet één byte. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Zet `10111100` om. Wat is het eerste groepje waard, en wat het tweede?",
@@ -168,7 +168,7 @@
         ]
       }
     },
-    "intro": "Bij twee hextekens telt het linkse teken zestien keer en het rechtse één keer. Klik op **Volgende** om `3F` stap voor stap uit te rekenen.",
+    "intro": "Welk gewoon getal is 3F? Je ziet twee hextekens. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Reken `3F` door. Wat is 3 keer 16, en welk getal is F?",
@@ -213,7 +213,7 @@
         "stap": 1
       }
     },
-    "intro": "Het linkse teken zegt hoe vaak 16 in het getal past, het rechtse wat er overblijft. Klik op **Volgende** om 200 om te zetten. Met **Het getal** kies je een ander getal.",
+    "intro": "Hoe schrijf je 200 in hex? Je rekent het linkse en het rechtse teken apart uit. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Zet 200 om. Wat is `200 // 16` en wat is `200 % 16`?",
@@ -252,7 +252,7 @@
         "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10 en F is 15."
       }
     ],
-    "intro": "Een kleurcode als `#1F1D52` is drie bytes: twee tekens rood, twee groen en twee blauw. Typ een code van zes tekens of klik op een kleur. Je ziet de kleur, de drie waarden en hun bits.",
+    "intro": "Hoeveel rood, groen en blauw zit in een kleur? Een kleurcode als `#1F1D52` is drie bytes. Typ een code van zes tekens of klik op een kleur.",
     "opdrachten": [
       {
         "vraag": "Klik op **donkerblauw** (`1F1D52`). Hoeveel rood, groen en blauw zit erin?",
