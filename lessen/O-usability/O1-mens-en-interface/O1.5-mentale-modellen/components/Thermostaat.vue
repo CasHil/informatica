@@ -54,7 +54,7 @@ const eindT = START + TEMPO * 4.5
     <div class="th-legenda">
       <p v-if="stap >= 2" class="th-rij"><span class="th-sw th-sw20" /> instelling 20</p>
       <p v-if="stap >= 3" class="th-rij"><span class="th-sw th-sw30" /> instelling 30</p>
-      <p v-if="stap >= 4" class="th-uit">Na 2 uur is de kamer bij allebei 20 graden: <b>even snel</b>. Bij 30 gaat de ketel door: na 4,5 uur is het {{ eindT }} graden.</p>
+      <p v-if="stap >= 4" class="th-uit">Na 2 uur is het bij allebei 20 graden: <b>even snel</b>. Bij 30 stookt de ketel door tot {{ eindT }}.</p>
       <p v-else class="th-uit">Kamer: 12 graden. Je wilt 20.</p>
     </div>
   </div>

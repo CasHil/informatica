@@ -76,9 +76,9 @@ De grafiek is vereenvoudigd: de ketel zet 4 graden per uur erbij, zonder warmtev
 
 **Slide 9, 4 minuten.** De tabel zet het kraanmodel naast het aan-uit-model, met drie waarnemingen. Stop na klik 1 en vraag: "Welke waarneming kan de twee modellen uit elkaar houden?" Slide 10 is moment 1.
 
-**Slide 11, 4 minuten.** De drie dozen met de thermostaat. Laat de klas bij elke klik zeggen welke twee dozen botsen. Klik 4, de nieuwe knop, bewaar je voor slide 13. Slide 12 is moment 2.
+**Slide 11, 4 minuten.** De drie dozen met de thermostaat. Laat de klas bij elke klik zeggen welke twee dozen botsen. Vraag vóór klik 4 wat er op de knop moet staan en klik dan. Slide 12 is moment 2.
 
-**Slide 13, 2 minuten.** Zeg: "De ontwerper kan de gebruiker niets uitleggen. Alleen de interface praat." Vraag: "Wat moet er op de nieuwe thermostaatknop staan?" Koppel het antwoord aan regel 1. Pas het toe op een tweede geval: "Een webwinkel heeft een knop Bestellen zonder melding erna. Wat moet het scherm laten zien?" (bijvoorbeeld "Bestelling ontvangen" met bestelnummer).
+**Slide 13, 2 minuten.** Zeg: "De ontwerper kan de gebruiker niets uitleggen. Alleen de interface praat." Vraag: "Wat liet de nieuwe thermostaatknop op slide 11 zien?" Koppel het antwoord aan regel 1. Pas het toe op een tweede geval: "Een webwinkel heeft een knop Bestellen zonder melding erna. Wat moet het scherm laten zien?" (bijvoorbeeld "Bestelling ontvangen" met bestelnummer).
 
 ## Voordoen (hardop denken)
 
@@ -127,7 +127,7 @@ Wie bij moment 2, 3 of 4 fout had, doet opdracht 1a eerst met jou. Vraag tijdens
 **Slide 18, 5 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is een mentaal model? Geef een voorbeeld. (doel 1)
-2. Noor stuurt alleen Ali een document met "iedereen met de link". Ook iemand anders leest het. Wat dacht zij, en wat is het ontwerpmodel? (doel 2)
+2. Noor kiest "iedereen met de link" en stuurt de link alleen aan Ali. Later leest ook Sara het. Wat dacht Noor, en hoe werkt het echt? (doel 2)
 3. Wat moet de interface laten zien om dat te verbeteren? (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Beschrijft een kwart of meer bij vraag 2 alleen gedrag in plaats van het plaatje in Noors hoofd, zet de drie dozen dan nog eens op het bord als je de briefjes teruggeeft.

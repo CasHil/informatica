@@ -52,7 +52,7 @@ clicks: 1
 
 # De kamer is 12 graden. Welke instelling is het snelst?
 
-Je wilt 20 graden, zo snel mogelijk. Een gewone thermostaat met een draaiknop.
+Je wilt 20 graden, zo snel mogelijk. Een gewone thermostaat met een draaiknop. Steek je hand op bij jouw letter.
 
 <Keuze :opties="['20 graden', '25 graden', '30 graden', 'Maakt voor de snelheid niet uit']" :goed="3" />
 
@@ -100,6 +100,8 @@ build: words
 
 # Je hoofd gebruikt een <Marker>mentaal model</Marker>
 
+Dat is het plaatje in je hoofd van hoe iets werkt.
+
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam. "Een mentaal model is het plaatje in je hoofd van hoe iets werkt. Je gebruikt het om te voorspellen wat het doet."
 Ik vraag: "Wat was jouw mentale model van de thermostaat?" Ik haal het woord "kraan" van het bord erbij en zeg één zin extra: een mentaal model is een cognitief model, het zit in het hoofd van de gebruiker (O1.1).
@@ -114,14 +116,14 @@ clicks: 3
 <Stagger :at="1">
 
 - Uitleggen wat een mentaal model is
-- In drie dozen aanwijzen waar het botst
+- Aanwijzen waar je idee niet klopt
 - Een beter scherm voorstellen
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, want de ontdekking was doel 1 in het klein.
-Per doel staan het werkwoord en het criterium op de slide. Waarom dit ertoe doet: gebruikers maken fouten die op het eerste gezicht dom lijken, maar logisch zijn voor hun model. Wie dat ziet, ontwerpt een scherm dat het model bijstuurt in plaats van de gebruiker de schuld te geven.
+Waarom dit ertoe doet: gebruikers maken fouten die op het eerste gezicht dom lijken, maar logisch zijn voor hun model. Wie dat ziet, ontwerpt een scherm dat het model bijstuurt in plaats van de gebruiker de schuld te geven.
 Nog niet in deze stap: de geschiedenis van het begrip, onderzoek met echte testers, en het verschil tussen een metafoor en een model.
 -->
 
@@ -179,7 +181,7 @@ Klik 0: "Links het ontwerpmodel: hoe het echt werkt. Dat weet de ontwerper."
 Klik 1: "In het midden de interface: wat de gebruiker ziet en kan doen. Dat is alles wat de gebruiker van het ontwerpmodel te zien krijgt."
 Klik 2: "Rechts het mentale model: wat de gebruiker denkt. De gebruiker bouwt het uit wat hij ziet, en uit wat hij van andere dingen kent: een kraan, een gaspedaal."
 Klik 3: "De fout zit hier: links en rechts verschillen. Dat is niet dom van de gebruiker. De knop lijkt een kraan."
-Klik 4 bewaar ik voor de volgende slide, maar de klas mag ook voorspellen: "Wat zou jij op de knop zetten?" Dan klik ik en toont de slide het antwoord. De klas let op wat er op het scherm verandert, en een leerling verklaart waarom dat het model bijstuurt.
+Vóór klik 4 vraag ik: "Wat zou jij op de knop zetten?" Dan klik ik en toont de slide de nieuwe knop. De klas let op wat er op het scherm verandert, en een leerling verklaart waarom dat het model bijstuurt.
 Nog niet in deze stap: wie de schuld heeft, de woorden "systeembeeld" en "gebruikersmodel" van Norman (die staan in Materiaal).
 -->
 
@@ -260,7 +262,7 @@ clicks: 1
 
 # Daan drukt vijf keer op de liftknop. Wat denkt hij?
 
-Schrijf ook één verbetering voor wat de knop laat zien.
+Schrijf op wat hij denkt, en wat de knop beter kan laten zien.
 
 <v-click>
 
@@ -301,8 +303,10 @@ Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de 
 # Wat neem je mee uit deze les?
 
 1. Wat is een mentaal model? Geef een voorbeeld.
-2. Noor stuurt alleen Ali een document met "iedereen met de link". Ook iemand anders leest het. Wat dacht zij, en wat is het ontwerpmodel?
-3. Wat laat de interface zien om dat te verbeteren?
+2. Noor kiest "iedereen met de link" en stuurt de link alleen aan Ali. Later leest ook Sara het. Wat dacht Noor, en hoe werkt het echt?
+3. Wat moet de interface laten zien om dat te verbeteren?
+
+Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Ze schrijven eerst 4 minuten. Het werkblad nemen ze mee naar huis.
