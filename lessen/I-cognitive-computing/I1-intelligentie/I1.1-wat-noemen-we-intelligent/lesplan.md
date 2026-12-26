@@ -99,11 +99,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Welk systeem laat het meeste intelligent gedrag zien? | C (schaakprogramma) | 1 | Slide 9 opnieuw: "voorzien of niet?" per rij |
+| 1 | 10 | Welk systeem laat het meeste intelligent gedrag zien? | C (app die een onbekende plant herkent) | 1 | Slide 9 opnieuw: "voorzien of niet?" per rij |
 | 2 | 13 | Lift: vaste regels of AI? | A (vaste regels) | 2 | Nog een voorbeeld: een sluisdeur op een timer |
 | 3 | 14 | Spraak-naar-tekst-app die leert van opnames: cognitive computing, ja of nee? | Ja | 3 | Loop de drie werkwoorden op slide 14 na |
 | 4 | 15 | Welke omschrijving past bij cognitive computing? | D | 3 | Slide 14 opnieuw, de drie werkwoorden hardop |
-| 5 | 16 | Systeem 3 van opdracht 1: V of A? | V | 2 | Doe systeem 4 klassikaal |
+| 5 | 16 | Systeem 3 van opdracht 1: V of A? | V | 2 | Neem een nieuw systeem: een app die een lied herkent dat jij neuriet |
 
 Wat een fout antwoord betekent:
 
@@ -115,7 +115,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
-1. Systeem 1 (verkeerslicht) doe jij voor op het bord, met de drie vragen.
+1. Systeem 1 (verkeerslicht) doe jij voor op het bord, met de drie vragen. Het doel zeg je hardop; de tabel begint bij vraag 2.
 2. Systeem 2 (stemassistent) doe je samen met de klas op wisbordjes. Help met een vraag ("Wat is hier nieuw?"), niet met het antwoord.
 3. Systeem 3 (webwinkel) alleen. Klik dan voor moment 5.
 4. Systeem 4 bespreek je klassikaal.

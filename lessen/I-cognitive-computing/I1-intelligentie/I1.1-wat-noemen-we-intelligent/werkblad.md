@@ -7,11 +7,11 @@ Naam: ............................................  Klas: ..............
 > **Drie vragen om een systeem te beoordelen.**
 > 1. Wat is het doel?
 > 2. Wat is nieuw? Wat doet het bij een situatie die niemand vooraf uitschreef?
-> 3. Wie voorzag dat? Kon een mens voor elk geval een regel schrijven? Zo ja, dan zijn het vaste regels. Zo nee, dan is het AI.
+> 3. Wie voorzag dat? Schreef een mens precies op wat het in dit geval moet doen? Zo ja, dan zijn het vaste regels. Zo nee, en gaat het goed met iets nieuws om? Dan noemen we het AI.
 
 ## Opdracht 1: vaste regels of AI?
 
-Vul de tabel in. Is er niets nieuws? Schrijf dan "niets".
+Vul de tabel in. Is er niets nieuws? Schrijf dan "niets" en zet een streep in de kolom erna.
 
 | Systeem | Wat is nieuw? | Doet het daar iets goeds mee? | Vaste regels (V) of AI (A)? |
 | --- | --- | --- | --- |
@@ -90,6 +90,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Vraag je bij elk systeem af: dekt één regel alle gevallen?
 - **Opdracht 3, hint 1.** Zoek bij elke stelling een voorbeeld waarbij hij niet klopt.
 - **Opdracht 3, hint 2.** Bij 1: een rekenmachine is heel snel. Wat doet hij bij iets nieuws?
+- **Opdracht 3, hint 3.** Bij 3: een app zag alleen foto's van witte honden. Wat doet hij bij een zwarte hond?
 - **Opdracht 4, hint 1.** Gebruik de drie vragen boven aan het blad. Wat is nieuw bij een schaakpartij?
 - **Opdracht 4, hint 2.** Bij c: wat verandert er in je hoofd als je weet hoe een goocheltruc werkt?
 - **Opdracht 5, hint 1.** Loop de regels van boven naar beneden langs. Welke regel past als eerste?

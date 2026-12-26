@@ -162,11 +162,11 @@ clicks: 1
 
 # Welk systeem laat het meeste intelligent gedrag zien?
 
-<Keuze :opties="['De rekenmachine', 'De automatische deur', 'Het schaakprogramma', 'De thermostaat']" :goed="2" />
+<Keuze :opties="['De koffieautomaat', 'De roltrap die start als er iemand aankomt', 'De app die een onbekende plant herkent', 'De parkeerautomaat']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:18 tot 0:20). Doel 1. Iedereen houdt het wisbordje tegelijk omhoog. Antwoord: C.
-Wie A, B of D kiest, kijkt naar "slim lijken" in plaats van naar de test. Ik vraag: "Wat gebeurt er bij iets nieuws?" Eén regel dekt alles, dus er is niets nieuws.
+Wie A, B of D kiest, kijkt naar "slim lijken" in plaats van naar de test. Ik vraag: "Wat gebeurt er bij iets nieuws?" Eén regel dekt alles bij A, B en D. Geen twee planten zien er hetzelfde uit, en toch vindt de app de naam.
 Heeft minder dan 80% het goed, dan laat ik slide 9 nog één keer zien, nu met "voorzien of niet?" als vraag bij elke rij.
 -->
 
@@ -296,10 +296,10 @@ Systeem 3, alleen: vaste regels of AI? Schrijf V of A op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:37). Ik deel nu het werkblad uit, niet eerder: bovenaan staat de test. Opdracht 1 heeft vier systemen en gebruikt de drie vragen uit de les.
-Systeem 1 (verkeerslicht op een timer) doe ik voor op het bord. Systeem 2 (stemassistent die nieuwe zinnen verstaat) doen we samen op wisbordjes; ik help met een vraag ("Wat is hier nieuw?"), niet met het antwoord. Systeem 3 (een webwinkel met een lijstje dat een medewerker schreef: wie een tent koopt, ziet een slaapzak) doet iedereen alleen.
+Systeem 1 (verkeerslicht op een timer) doe ik voor op het bord. Het doel zeg ik hardop; de tabel begint bij vraag 2. Systeem 2 (stemassistent die nieuwe zinnen verstaat) doen we samen op wisbordjes; ik help met een vraag ("Wat is hier nieuw?"), niet met het antwoord. Systeem 3 (een webwinkel met een lijstje dat een medewerker schreef: wie een tent koopt, ziet een slaapzak) doet iedereen alleen.
 Dan klik ik. Iedereen schrijft V (vaste regels) of A (AI) op het wisbordje. CONTROLE 5 (0:36): wie dit kan, mag door naar zelfstandig werken.
 Antwoord systeem 3: V. Ik zeg erbij: als het systeem zelf patronen zocht in wat klanten kochten, dan past het ook bij een nieuwe klant, en dan was het wel AI.
-Heeft minder dan 80% het goed, dan doe ik systeem 4 van opdracht 1 klassikaal voordat ik de klas loslaat.
+Heeft minder dan 80% het goed, dan neem ik een nieuw systeem: een app die een lied herkent dat jij neuriet. Die bespreken we klassikaal voordat ik de klas loslaat.
 -->
 
 ---

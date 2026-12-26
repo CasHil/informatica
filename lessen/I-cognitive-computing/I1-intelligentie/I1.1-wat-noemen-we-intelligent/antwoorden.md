@@ -6,7 +6,7 @@ Systeem 1 en 2 (T1), systeem 3 en 4 (T2).
 
 | Systeem | Wat is nieuw? | Doet het daar iets goeds mee? | Vaste regels (V) of AI (A)? |
 | --- | --- | --- | --- |
-| 1. Verkeerslicht | Niets: het wisselt altijd op dezelfde tijd | Er is niets nieuws om mee om te gaan | V |
+| 1. Verkeerslicht | Niets: het wisselt altijd op dezelfde tijd | Streep: er is niets nieuws om mee om te gaan | V |
 | 2. Stemassistent | Een zin die nog nooit is gezegd | Ja, hij begrijpt hem meestal toch | A |
 | 3. Webwinkel met lijstje van een medewerker | Een klant die iets anders koopt | Alleen als de medewerker het had opgeschreven | V |
 | 4. Vertaal-app | Een zin die nog nooit is vertaald | Ja, de vertaling is meestal bruikbaar | A |
