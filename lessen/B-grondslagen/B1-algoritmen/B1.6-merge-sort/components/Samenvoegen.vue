@@ -47,13 +47,13 @@ const beelden = computed<Beeld[]>(() => {
     v++
     if (L[i] <= R[j]) {
       uitkomst.push(L[i])
-      const tekst = `${L[i]} of ${R[j]}? ${L[i]} is kleiner: erachter in de uitkomst, i wordt ${i + 1}.`
+      const tekst = `${L[i]} of ${R[j]}? ${L[i]} is kleiner en gaat in de uitkomst. i wordt ${i + 1}.`
       i++
       uit.push({ i, j, uitkomst: [...uitkomst], net: 'l', vergelijkingen: v, gedachte: tekst })
     }
     else {
       uitkomst.push(R[j])
-      const tekst = `${L[i]} of ${R[j]}? ${R[j]} is kleiner: erachter in de uitkomst, j wordt ${j + 1}.`
+      const tekst = `${L[i]} of ${R[j]}? ${R[j]} is kleiner en gaat in de uitkomst. j wordt ${j + 1}.`
       j++
       uit.push({ i, j, uitkomst: [...uitkomst], net: 'r', vergelijkingen: v, gedachte: tekst })
     }

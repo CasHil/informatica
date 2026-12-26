@@ -151,6 +151,8 @@ Uitvoer: `1000 True`.
 
 Nagerekend: van 20 000 willekeurige rijen van 16 getallen had geen enkele meer dan 49 vergelijkingen nodig.
 
+**d.** (I) 12 kan, bijvoorbeeld met 1 2 3 4 5 6 7 8: 4 × 1 voor de paren, 2 × 2 voor de vieren en 4 voor de laatste. 11 kan niet: elke samenvoeging kost minstens zoveel vergelijkingen als het kortste rijtje lang is.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. 1 2 3 6 8 9, met **5** vergelijkingen (1 of 2, 6 of 2, 6 of 3, 6 of 9, 8 of 9; dan 9 erachter). Veelgemaakte antwoorden: 6 (de laatste kaart als vergelijking geteld) en 9 (alles met alles vergeleken, 3 × 3).
