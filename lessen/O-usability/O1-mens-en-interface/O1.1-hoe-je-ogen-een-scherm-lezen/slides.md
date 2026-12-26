@@ -9,11 +9,11 @@ layout: cover
 
 # Hoe je ogen een scherm lezen
 
-Mens en interface
+Waarom zie je de ene knop meteen en de andere niet?
 
 <!--
-Les O1.1, de eerste les van keuzethema O Usability. Vorige les: F1.3 (kern), of een andere les in het keuzegedeelte. Volgende les: O1.2 Geheugen en aandacht.
-Klaarleggen: wisbordjes en stiften, werkblad O1.1 (één per leerling), exit-tickets, een liniaal per leerling (opdracht 2).
+Les O1.1, de eerste les van keuzethema O Usability. Vorige les: F1.3 (kern), of een andere les in het keuzegedeelte. Volgende les: O1.2 Geheugen en aandacht van de gebruiker.
+Klaarleggen: wisbordjes en stiften, werkblad O1.1 (één per leerling), exit-tickets, een liniaal per leerling (opdracht 4).
 Ik zeg in één zin wat dit thema is: in F1 beoordeelde je interfaces met vuistregels. In thema O vragen we waarom die regels kloppen: wat doen oog en brein van de gebruiker?
 -->
 
@@ -40,7 +40,7 @@ Brug: "In F1 zeiden we wát er misgaat. Vandaag: waarom je ogen en brein dat ont
 
 # Thema O: wat doen oog en brein met een scherm?
 
-- Elke les een model van de gebruiker
+- Elke les voorspel je wat een gebruiker doet
 - Vandaag het oog
 - Dan geheugen en aandacht
 - Dan mikken, kiezen en ontwerpen voor iedereen
@@ -52,7 +52,7 @@ Ik noem alleen de volgorde, niet de inhoud. Ik zeg nog niets over opvallen: dat 
 
 ---
 
-# Zoek het afwijkende element
+# Zoek het en steek je hand op
 
 <Opvallen />
 
@@ -72,6 +72,8 @@ build: words
 
 # <Marker>Eén kenmerk</Marker> valt op, een combinatie niet
 
+Een kenmerk is bijvoorbeeld kleur, vorm of grootte.
+
 <!--
 ONTDEKKEN (0:11 tot 0:12). Een leerling zegt de vondst in eigen woorden; ik schrijf die op. Dan deze zin.
 Nieuw woord: opvallen. Kleur, vorm, grootte en beweging vallen op, ook tussen honderd andere elementen. Een combinatie van twee kenmerken moet je zoeken.
@@ -85,16 +87,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom je blik springt, in twee zinnen
-- Voorspellen wat opvalt: zoeken of direct
-- Een pagina verbeteren met afstand en kleur
+- Uitleggen waarom je blik steeds springt
+- Voorspellen wat je meteen ziet
+- Een pagina beter maken met afstand en kleur
 
 </Stagger>
 
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen pas na het spel: de klas heeft zelf gemerkt dat sommige dingen opvallen en andere niet.
 Waarom dit ertoe doet: een ontwerper kan niet kiezen wat een gebruiker ziet. Hij kan wel voorspellen waar de blik heen gaat, en dat verbeteren.
-Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug. Eerst opvallen (doel 2), dan het oog (doel 1), dan groeperen (doel 3). Doel 1 komt dus na doel 2 aan bod.
+Ik kom bij het exit-ticket op de drie doelen terug. Eerst opvallen (doel 2), dan het oog (doel 1), dan groeperen (doel 3). Doel 1 komt dus na doel 2 aan bod.
 -->
 
 ---
@@ -120,11 +122,11 @@ layout: statement
 
 # Hoe groot is jouw scherpe plekje?
 
-Steek je duim uit op armlengte. De breedte van je duim is ongeveer twee graden.
+Steek je arm uit en kijk strak naar je duim. Wat ernaast kun je nog goed lezen?
 
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: je ziet maar in een heel klein gebied scherp. Dat noemen we de fovea (het kuiltje in het netvlies, het vlies achterin je oog met lichtgevoelige cellen; één woord, mag je opschrijven).
-Ik doe het voor: duim uit, één oog dicht. Alleen wat achter je duim past, zie je echt scherp. De rest is wazig, ook al lijkt het niet zo.
+Ik doe het voor: duim uit, één oog dicht, ogen op de duim. Scherp is alleen een plekje ongeveer zo breed als je duim. De rest is wazig, ook al lijkt het niet zo.
 "Waarom merk je dat niet?" Omdat je ogen steeds springen en je brein de plaatjes plakt tot één beeld.
 Nog niet in deze stap: kegeltjes en staafjes. Dat is biologie die hier niet nodig is.
 -->
@@ -163,12 +165,13 @@ Vraag door: "Wat betekent dit voor een lange regel tekst?" (Het oog moet veel sp
 clicks: 3
 ---
 
-# Je brein groepeert wat dichtbij of gelijk is
+# Wanneer horen stippen bij elkaar?
 
 <Groeperen />
 
 <!--
 UITLEG stap 3 (0:23 tot 0:27). Eén nieuw idee: je brein groepeert wat dichtbij of gelijk is. De woorden nabijheid en gelijkheid staan in het bijschrift (Gestalt-psychologie; twee woorden, niet meer).
+Na klik 1 zeg ik het woord: je brein groepeert, het maakt groepen van losse dingen.
 Vóór elke klik laat ik de klas voorspellen: "Wat gebeurt er als ik de rijen dichter bij elkaar zet?" De klas let op wat er verandert: de stippen zelf niet, alleen afstand en kleur. Na elke klik verklaart een leerling (naamstokje) waarom de groepen veranderen.
 Klik 1: rijen. Klik 2: kolommen, zonder iets aan de stippen te veranderen. Klik 3: de afstand is weer gelijk, maar de kleur maakt de groepen.
 De stippen zelf zijn nooit veranderd, alleen de afstand en de kleur. Dat is de macht van een ontwerper.
@@ -179,7 +182,7 @@ Nog niet in deze stap: de andere Gestalt-wetten (omsluiting, continuïteit).
 clicks: 1
 ---
 
-# Bij welk veld hoort dit label?
+# Bij welk veld hoort Huisnummer?
 
 <Label />
 
@@ -193,15 +196,17 @@ Verbinding: koppel aan F1.1, het formulier dat niet duidelijk was. In F1 zagen w
 clicks: 1
 ---
 
-# Een label staat tussen twee velden. Wat doe je?
+# Een prijs staat tussen twee producten. Wat doe je?
 
-<Keuze :opties="['Het label groter maken', 'Een kleur aan het label geven', 'De velden kleiner maken', 'Het label dichter bij zijn eigen veld zetten']" :goed="3" />
+De bezoeker weet niet bij welk product de prijs hoort.
+
+<Keuze :opties="['De prijs groter maken', 'De prijs een kleur geven', 'De foto\'s kleiner maken', 'De prijs dichter bij zijn eigen product zetten']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:29, doel 3). Wisbordjes omhoog, en dan pas klik ik.
 Goed: D. Afstand bepaalt de groep.
-Wie A of B kiest, denkt dat een label opvallen moet. Dat helpt niet bij het groeperen: terug naar de stippen, klik 1 en 2.
-Wie C kiest: grootte van de velden maakt de afstand tot het label niet kleiner.
+Wie A of B kiest, denkt dat de prijs moet opvallen. Dat helpt niet bij het groeperen: terug naar de stippen, klik 1 en 2.
+Wie C kiest: kleinere foto's zetten de prijs niet dichter bij het goede product.
 -->
 
 ---
@@ -248,13 +253,14 @@ Zeg: "Mijn drie vragen: wat is anders (opvallen), waar is het scherp (blik), wat
 clicks: 1
 ---
 
-# Verbeter deze pagina met drie veranderingen
+# Verander drie dingen en zeg waarom ze helpen
 
 <Webwinkel :beter="$clicks >= 1" />
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:34 tot 0:37). Wij doen: de pagina is "slecht": alles even groot, even grijs en even ver uit elkaar.
 Schrijf in tweetallen op het wisbordje drie veranderingen, bijvoorbeeld "knop geel en groot", "titel groter", "prijs bij de titel". Loopt een tweetal vast, dan help ik met een vraag ("Wat moet de bezoeker als eerste zien?"). Op mijn teken tegelijk omhoog.
+De klas zag de goede pagina net op slide 15. Daarom telt vooral het waarom: welk kenmerk of welke afstand.
 Ik loop langs en kies twee bordjes die ik laat zien. Dan klik: de verbeterde pagina, met dezelfde elementen.
 Let op: goed als er een verandering in kleur of grootte bij zit én een verandering in afstand.
 Wie alleen "kleuren toevoegen" schrijft: "Als alles kleur heeft, valt niets op." Heeft minder dan 80% het goed, dan doe ik nog één pagina op het bord.
@@ -264,22 +270,18 @@ Wie alleen "kleuren toevoegen" schrijft: "Als alles kleur heeft, valt niets op."
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 4 en 5
-- Vwo: opdracht 2, 3, 4 en 6
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo maakt nu opdracht 2, 4 en 5.
+- Vwo maakt nu opdracht 2, 3, 4 en 6.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Wat niet af is, maak je thuis.
-
-</div>
+Thuis havo en vwo: opdracht 1 en wat niet af is. Klaar? Opdracht 7.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 tot en met 6 goed gingen.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo en vwo beginnen allebei met opdracht 2 (de duim). Havo daarna 4 (formulier) en 5 (aanmeldscherm). Vwo daarna 3 (rekenen met de hoek), 4 en 6.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 6 fout had, werkt eerst met mij aan opdracht 2. Wie controle 2 lastig vond, begint met opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 1 en wat niet af is, zijn huiswerk. Opdracht 7 is extra.
@@ -292,9 +294,9 @@ Opdracht 1 en wat niet af is, zijn huiswerk. Opdracht 7 is extra.
 1. Waarom zie je maar een klein stuk scherp, en waarom springt je blik?
 2. Vier grijze knoppen, één moet opvallen. Wat doe je?
 3. Waaraan zie je dat een label bij een veld hoort?
-4. Welk model is het oog, welk model opvallen?
+4. Welk soort model hoort bij het oog? En bij opvallen?
 
-Schrijf onderaan wat je nog niet helemaal snapt.
+Schrijf op een briefje met je naam. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
