@@ -149,4 +149,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 2.** Leg die momenten naast de tijd waarin A is ingedrukt.
 - **Opdracht 6, hint 1.** Denk aan iets thuis of op school dat je nu zelf aan of uit moet zetten.
 - **Opdracht 7, hint 1.** Het programma moet onthouden of het licht aan is. Waarin bewaar je dat?
-- **Opdracht 7, hint 2.** Maak vóór de lus `aan = False`. Met `aan = not aan` draai je het om.
+- **Opdracht 7, hint 2.** Maak vóór de lus `aan = False`. Wat moet er bij elke druk met `aan` gebeuren?
