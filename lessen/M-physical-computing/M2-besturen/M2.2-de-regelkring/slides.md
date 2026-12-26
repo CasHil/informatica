@@ -12,7 +12,7 @@ layout: cover
 Hoe blijft een kamer vanzelf op 20 graden?
 
 <!--
-Les M2.2. Vorige les: een proces als toestandsdiagram (M2.1). Volgende les: Op tijd reageren (M2.3).
+Les M2.2. Vorige les: een apparaat beschrijven met een toestandsdiagram (M2.1). Volgende les: Hoe snel moet een besturing reageren? (M2.3).
 Klaarleggen: wisbordjes en stiften, werkblad M2.2 (één per leerling), exit-tickets.
 Hardware is niet nodig: de kamer is nagebootst (zie lesplan, Materiaal).
 -->
@@ -295,7 +295,7 @@ layout: end
 
 # Hoe snel moet je reageren?
 
-Volgende les: op tijd reageren
+Volgende les: hoe snel moet een besturing reageren?
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M2.3. In de nagebootste kamer was een minuut meten genoeg. Maar bij een slagboom of een robot is een seconde te laat. Hoe zorg je dat een programma op tijd reageert?
