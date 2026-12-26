@@ -39,7 +39,7 @@ const schaal = 2.8
         <p v-if="k >= 1">D = {{ o.d }} mm, W = {{ o.w }} mm</p>
         <p v-if="k >= 2">D : W = {{ f(o.r, 1) }}</p>
         <p v-if="k >= 3">ID = log2({{ f(o.r + 1, 1) }}) = {{ f(o.id) }}</p>
-        <p v-if="k >= 4"><b>MT = {{ f(o.mt) }} s</b></p>
+        <p v-if="k >= 4"><b>tijd MT = {{ f(o.mt) }} s</b></p>
       </div>
     </div>
     <p class="bes-slot">{{ k >= 5 ? 'B kost ongeveer twee keer zoveel tijd als A.' : (k === 0 ? 'De muis staat links. Welke knop raakt hij sneller?' : ' ') }}</p>

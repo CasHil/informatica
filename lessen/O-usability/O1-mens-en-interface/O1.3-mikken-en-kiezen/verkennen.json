@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "de-wet-van-fitts",
     "titel": "De wet van Fitts",
-    "intro": "Het bolletje links is je muis, de gele balk het doel. Met de schuifjes verander je de afstand **D** en de breedte **W** van het doel, in mm. Eronder zie je hoe moeilijk het doel is en hoe lang het ongeveer duurt.",
+    "intro": "Wanneer raak je een doel snel? Het bolletje is je muis, de gele balk het doel. Schuif aan **D** en **W**.",
     "begrippen": [
       {
         "term": "D : W",
@@ -39,7 +39,7 @@
     "component": "Beslis",
     "slug": "twee-knoppen-vergelijken",
     "titel": "Twee knoppen vergelijken",
-    "intro": "Hier staan twee ontwerpen voor een knop **Opslaan**, A en B, op schaal. De muis staat links. Voorspel welke knop sneller te raken is, klik dan op **Volgende** en volg de berekening.",
+    "intro": "Welke van deze twee knoppen raak je sneller? De muis staat links. Voorspel en klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "D en W",
@@ -82,7 +82,7 @@
     "component": "Hick",
     "slug": "de-wet-van-hick",
     "titel": "De wet van Hick",
-    "intro": "Elke balk is de tijd om te kiezen uit het aantal opties eronder. Klik op **Volgende**: de nieuwe balk heeft steeds twee keer zoveel opties. Voorspel eerst hoe hoog hij wordt.",
+    "intro": "Duurt kiezen uit twee keer zoveel ook twee keer zo lang? Elke balk is een keuzetijd. Voorspel de hoogte en klik op **Start**.",
     "begrippen": [
       {
         "term": "Optie",
@@ -119,7 +119,7 @@
     "dia": 4,
     "slug": "tikproef-breedte-en-afstand",
     "titel": "Breedte en afstand van een doel",
-    "intro": "Bij een tikproef tik je tien seconden om en om op twee vlakken: breed (30 mm) of smal (5 mm), dichtbij (60 mm) of ver (180 mm). Klik op **Voorbeeld** voor de uitslagen van een klas, of vul per bord zelf het gemiddelde in.",
+    "intro": "Wat kost meer tijd: een smal doel of een ver doel? Bij een tikproef tik je tien seconden op twee vlakken. Klik op **Voorbeeld** of vul zelf getallen in.",
     "opdrachten": [
       {
         "vraag": "Klik op **Voorbeeld**. Welk bord geeft de meeste tikken en welk de minste?",

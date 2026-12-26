@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O1.3 Mikken en kiezen"
+title: "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
 ---
 
-# Mikken en kiezen
+# Snel de juiste knop raken
 
-De wetten van Fitts en Hick
+Waarom raak je de ene knop sneller dan de andere?
 
 <!--
-Les O1.3. Vorige les: O1.2 Geheugen en aandacht. Volgende les: O1.4 Ontwerpen voor iedereen.
+Les O1.3. Vorige les: O1.2 Geheugen en aandacht van de gebruiker. Volgende les: O1.4 Toegankelijk ontwerpen voor iedereen.
 Klaarleggen: wisbordjes en stiften, werkblad O1.3, tikbladen (print `tikbladen.svg` op 100%, één blad per tweetal, of laat tweetallen zelf vier borden tekenen met een liniaal), pennen, een klok of stopwatch, exit-tickets.
 Brug: O1.1 ging over wat je ziet, O1.2 over wat je onthoudt. Vandaag: hoe lang duurt het om iets te raken en hoe lang om te kiezen. Ook dat zijn modellen van de gebruiker.
 -->
@@ -40,12 +40,14 @@ Brug: "Vorige week: wat je moet onthouden. Vandaag: wat je moet raken en moet ki
 
 <Bladen />
 
+Schrijf eerst de volgorde op je tikblad, van snel naar traag.
+
 <!--
 ONTDEKKEN (0:03 tot 0:07). Vier borden met twee vlakken. Je tikt tien seconden om en om met je pen. Elke tik zet een stip in een vlak van dat bord.
-EERST VOORSPELLEN, op papier: schrijf de volgorde van snelst naar traagst op (bijvoorbeeld 1, 3, 2, 4). Niemand zegt het hardop.
+EERST VOORSPELLEN, op het tikblad: schrijf de volgorde van snelst naar traagst op (bijvoorbeeld 1, 3, 2, 4). Niemand zegt het hardop.
 Bord 1: breed en dichtbij. Bord 2: smal en dichtbij. Bord 3: breed en ver. Bord 4: smal en ver. De afmetingen staan op het blad (tikbladen.svg): breed is 30 mm, smal is 5 mm, dichtbij is 60 mm tussen de middens, ver is 180 mm.
-Daarna meten: ik zeg "start", na tien seconden "stop". In tweetallen: A tikt bord 1 en bord 4, B tikt bord 2 en bord 3; de ander telt steeds de stippen in de vlakken. Tien seconden per bord, dan tellen en noteren. Het tweetal wisselt de scores uit. Ik reken 4 minuten.
-De klas let op welke borden de meeste stippen geven. Wie naast het vlak tikt, telt niet mee. Elke score noteren ze op het werkblad (opdracht 1).
+Daarna meten: ik zeg "start", na tien seconden "stop". In tweetallen: A tikt bord 1 en bord 4, B tikt bord 2 en bord 3; de ander telt steeds de stippen in de vlakken. Tien seconden per bord, dan tellen en noteren. Het tweetal wisselt de scores uit. Ik reken 4 minuten. Vergelijk van één persoon steeds twee borden: 1 met 4, en 2 met 3. Voor de hele volgorde kijk je naar het gemiddelde van de klas.
+De klas let op welke borden de meeste stippen geven. Wie naast het vlak tikt, telt niet mee. Elke score noteren ze naast het bord op het tikblad. Het werkblad deel ik pas uit op slide 6.
 -->
 
 ---
@@ -81,16 +83,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het snelste doel voorspellen met afstand en breedte
-- Een ontwerp verbeteren en de rand uitleggen
-- Voorspellen hoe keuzetijd groeit per verdubbeling
+- Voorspellen welke knop je sneller raakt
+- Een knop beter plaatsen en dat uitleggen
+- Voorspellen hoe lang kiezen uit meer opties duurt
 
 </Stagger>
 
 <!--
 DOELEN (0:13). De doelen komen pas na de tikproef: de klas heeft zelf gemerkt wat afstand en grootte doen.
 Waarom dit ertoe doet: een knop die te klein of te ver is, kost elke gebruiker elke keer tijd, en een menu met te veel opties kost elke keer bedenktijd. Dat telt op.
-Per doel staan het werkwoord en het criterium op de slide. Het derde doel gaat over een cognitief model: kiezen. De eerste twee doelen gaan over bewegen.
+Het derde doel gaat over een cognitief model: kiezen. De eerste twee doelen gaan over bewegen.
 -->
 
 ---
@@ -123,12 +125,12 @@ CONTROLE 2 (0:17 tot 0:18, doel 1). Wisbordjes omhoog, en dan pas klik ik.
 Goed: A. X heeft D : W = 2, Y heeft D : W = 5. Vwo: ID 1,58 tegenover 2,58.
 Wie B kiest, kijkt alleen naar breedte: een grote knop is niet altijd sneller als hij ver weg staat.
 Wie C of D kiest, ziet geen verband tussen D : W en tijd. Dan ga ik terug naar de schuifjes en zet ik D en W op deze waarden.
-Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord (bijvoorbeeld 40 en 30 mm tegenover 150 en 12 mm).
+Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord (80 mm ver en 20 mm breed tegenover 100 mm ver en 50 mm breed: D : W is 4 en 2, de verre knop wint).
 -->
 
 ---
 
-# Een rand van het scherm is een groot doel
+# Wat doet de rand van het scherm?
 
 <Fitts met-rand />
 
@@ -167,7 +169,7 @@ clicks: 6
 UITLEG stap 3 (0:21 tot 0:24). Ik bedien de slide met klikken. Eerst voorspellen: "Bij twee opties is de balk zo hoog. Hoe hoog wordt hij bij vier?" Handen: dubbel, evenveel erbij, gelijk.
 De klas let op de hoogte van elke nieuwe balk ten opzichte van de vorige; een leerling (naamstokje) verklaart waarom 2 naar 4 en 32 naar 64 evenveel verschillen.
 Klik 1: twee opties, 0,35 s. Klik 2: vier opties, 0,50 s: dat is 0,15 erbij, niet het dubbele. Klik 3: acht, 0,65. Klik 4: zestien, 0,80. Klik 5: tweeëndertig, 0,95. Klik 6: vierenzestig, 1,10.
-Elke verdubbeling kost 0,15 s erbij. Dat past bij de formule a + b maal log2 van n, met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting (nakijken, bron hieronder).
+Elke verdubbeling kost 0,15 s erbij. Dat past bij de formule a + b maal log2 van n, met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting.
 Verbinding met B1.3: bij binair zoeken kostte elke verdubbeling van de lijst één vergelijking erbij. Log2(n) is het aantal ja-nee-vragen om uit n opties te kiezen.
 Let op: de wet geldt voor opties die je kent en die even waarschijnlijk zijn. Een lange onbekende lijst moet je afzoeken; dat kost meer.
 -->
@@ -226,17 +228,17 @@ clicks: 1
 
 # Welke "Opslaan" is sneller? Schrijf op waarom.
 
-Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis.
+Ontwerp 1: 10 mm breed, 120 mm van de muis. Ontwerp 2: 25 mm breed, 50 mm van de muis.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Ontwerp 2: D : W is 1,3 tegenover 12,5.
+Ontwerp 2 is sneller. D : W is daar 2, bij ontwerp 1 is het 12.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35, doelen 1 en 2). Wij doen: op het wisbordje schrijven leerlingen "1" of "2" en één zin met D : W. Loopt een tweetal vast, dan help ik met een vraag ("Wat is hier D en wat is W?"). Op mijn teken tegelijk omhoog.
-Antwoord: 2 (D : W = 40 : 30 = 1,3 en 150 : 12 = 12,5). Vwo: ID = log2(2,33) = 1,22 tegenover log2(13,5) = 3,75.
+Antwoord: 2 (D : W = 50 : 25 = 2 en 120 : 10 = 12). Vwo: ID = log2(3) = 1,58 tegenover log2(13) = 3,70.
 Wie "1" schrijft, kijkt naar de naam of de volgorde en niet naar D : W. Schrijft iemand "2" zonder reden, dan vraag ik om de verhouding.
 Daarna: "Hoe verbeter je Ontwerp 1?" Ik vraag een leerling: de knop breder maken, dichterbij zetten of allebei. Ik loop langs twee bordjes.
 Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord en gaan we daarna verder.
@@ -246,22 +248,18 @@ Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord en gaan we 
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 4 en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo maakt nu opdracht 2, 3 en 4.
+- Vwo maakt nu opdracht 2, 4 en 5.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Wat niet af is, maak je thuis.
-
-</div>
+Thuis havo: wat niet af is. Thuis vwo: 3 en wat niet af is. Klaar? Opdracht 6.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Ik noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo: opdracht 2, 3 en 4. Vwo: opdracht 2 met ID, 4 en 5.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Rekenmachine bij de hand. Huiswerk: wat niet af is, en voor vwo opdracht 3. Opdracht 6 is extra.
 -->
@@ -271,13 +269,15 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en m
 # Wat neem je mee uit deze les?
 
 1. Wat zegt de wet van Fitts?
-2. Een knop tegen de rand: waarom is hij makkelijk te raken?
-3. Menu gaat van 8 naar 16 opties: wat verandert er met de keuzetijd?
+2. Een knop zit 4 pixels onder de bovenrand. Raak je hem met de muis net zo makkelijk als een knop tegen de rand? Waarom?
+3. Kiezen uit 4 opties duurt 0,6 s, uit 8 opties 0,8 s. Hoe lang duurt kiezen uit 16?
 4. Wat snap je nog niet helemaal?
+
+Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 1): hoe verder en kleiner een doel is, hoe langer het duurt om het te raken (het gaat om D gedeeld door W). 2 (doel 2): de cursor stopt aan de rand, je kunt niet te ver schieten. 3 (doel 3): er komt een vast stukje bij (niet het dubbele).
+Antwoorden: 1 (doel 1): hoe verder en kleiner een doel is, hoe langer het duurt om het te raken (het gaat om D gedeeld door W). 2 (doel 2): nee, de cursor stopt pas aan de rand, dus je kunt nog te ver schieten. 3 (doel 3): 1,0 s. Wie 1,6 s schrijft, verdubbelt.
 Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met één extra voorbeeld van Hick op het bord.
 -->
 
