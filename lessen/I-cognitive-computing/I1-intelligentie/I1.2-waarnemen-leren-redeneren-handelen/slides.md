@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I1.2 Waarnemen, leren, redeneren, handelen"
+title: "I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I1 Intelligent gedrag.
 layout: cover
 ---
 
-# Vier processen
+# Wat AI doet
 
-Waarnemen, leren, redeneren, handelen
+Wat gebeurt er allemaal voordat een slimme auto remt?
 
 <!--
-Les I1.2. Vorige les: I1.1 Wat noemen we intelligent? Volgende les: I2.1 Regels schrijven of laten leren.
-Klaarleggen: wisbordjes en stiften, kladpapier, werkblad I1.2 (één per leerling), exit-tickets.
+Les I1.2. Vorige les: I1.1 Wanneer noem je een computer intelligent? Volgende les: I2.1 Zelf regels schrijven of een computer laten leren.
+Klaarleggen: wisbordjes en stiften, kladpapier, werkblad I1.2 (één per leerling, pas uitdelen bij slide 15), exit-tickets.
 -->
 
 ---
@@ -51,7 +51,7 @@ clicks: 5
 
 # Het systeem doet vier soorten werk
 
-<Kringloop :teksten="['Uit camera- en radarsignalen herkent het: een fietser.', 'Vooraf geleerd uit duizenden voorbeelden: zo ziet een fietser eruit.', 'Een fietser kan oversteken. Remmen is veiliger.', 'De rem gaat aan.']" terug="Kijk opnieuw: is de weg vrij?" />
+<Kringloop :teksten="['Uit camera- en radarsignalen herkent het: een fietser.', 'Vooraf geleerd uit duizenden voorbeelden: zo ziet een fietser eruit.', 'Een fietser kan oversteken. Remmen is veiliger.', 'De auto remt.']" terug="Kijk opnieuw: is de weg vrij?" />
 
 <!--
 ONTDEKKEN (0:08 tot 0:12). Eén klik per vak. Bij elke klik vraag ik: "Welke stappen van het bord horen hier?" Een leerling wijst aan, ik verplaats ze.
@@ -68,9 +68,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: de vier processen, met één zin
-- Aanwijzen: welk proces een voorbeeld is
-- Uitleggen: wat een fout bij waarnemen veroorzaakt
+- Elk van de vier processen kort uitleggen
+- Bij een voorbeeld het proces aanwijzen
+- Uitleggen wat een fout bij waarnemen doet
 
 </Stagger>
 
@@ -88,7 +88,7 @@ clicks: 1
 
 Een sensor (een meter, zoals in een thermometer) geeft een getal. Een camera geeft pixels.
 
-<div v-click style="font-size: 24px; margin-top: 18px">
+<div v-click>
 
 Thermostaat: sensor `1850` wordt `18.5` graden.
 
@@ -110,9 +110,9 @@ clicks: 1
 
 Wat het systeem weet, komt uit voorbeelden. Met meer ervaring gedraagt het zich anders.
 
-<div v-click style="font-size: 24px; margin-top: 18px">
+<div v-click>
 
-Thermostaat: de laatste vijf dagen was je gemiddeld om 42 minuten na vijf uur thuis.
+Thermostaat: de laatste vijf dagen kwam je gemiddeld 42 minuten na vijf uur thuis.
 
 </div>
 
@@ -143,11 +143,11 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en lees ik de zin "m
 clicks: 1
 ---
 
-# Redeneren leidt een besluit af uit wat je weet
+# Redeneren is een besluit nemen met wat je weet
 
-Je combineert waargenomen en geleerde gegevens, ook als je niet alles zeker weet.
+Het systeem combineert wat het ziet en wat het geleerd heeft. Soms weet het niet alles zeker.
 
-<div v-click style="font-size: 24px; margin-top: 18px">
+<div v-click>
 
 Thermostaat: het is koud en jij komt over 27 minuten. De ketel gaat aan.
 
@@ -155,6 +155,7 @@ Thermostaat: het is koud en jij komt over 27 minuten. De ketel gaat aan.
 
 <!--
 UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: redeneren combineert wat je ziet en wat je weet tot een besluit.
+De thermostaat van vorige les had één vaste regel. Deze leert hoe laat jij thuiskomt.
 Ik vraag vooraf: "Wat moet de thermostaat weten voordat hij de ketel aanzet?" Het is te koud én hij weet dat jij om 17:42 komt. Twee dingen samen.
 Opwarmen duurt 30 minuten, dus aan vanaf 17:12.
 Ik zeg: "In het echt is het vaak onzeker: een kans dat het een fietser is." Ik noem het alleen. Rekenen met kansen komt in I2.5.
@@ -167,9 +168,9 @@ clicks: 1
 
 # Handelen verandert iets in de wereld
 
-De ketel gaat aan. De rem gaat in. Een stem zegt iets.
+De ketel gaat aan. De auto remt. Een stem zegt iets.
 
-<div v-click style="font-size: 24px; margin-top: 18px">
+<div v-click>
 
 Daarna kijkt het systeem opnieuw. Zo ontstaat een lus.
 
@@ -186,7 +187,7 @@ Nieuw voorbeeld voor de klas: "De slagboom gaat omhoog. Welk proces is dat?" (Ha
 clicks: 1
 ---
 
-# Een navigatie-app vindt route 2 vijf minuten korter
+# Een navigatie-app berekent dat route 2 sneller is
 
 Welk proces is dat?
 
@@ -201,7 +202,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (de li
 
 ---
 
-# Vier stukjes code, vier processen
+# Drie processen in code
 
 ```python {all|1-2|4-5|7-10}{lines:true}
 def waarnemen(ruw):
@@ -217,7 +218,7 @@ def redeneren(temp, verwacht, nu):
 ```
 
 <!--
-VOORDOEN deel 1 (0:23 tot 0:26). De thermostaat in Python. Handelen is de printregel die straks volgt.
+VOORDOEN deel 1 (0:23 tot 0:26). De thermostaat in Python. Handelen staat er niet bij: dat is de ketel die echt aangaat.
 Bij elke klik komt één functie. Ik vraag: "Welk proces is dit?" De klas zegt het voordat ik het zeg.
 Regel 2: sensor 1850 wordt 18.5. Regel 5: het gemiddelde van de aankomsttijden, in minuten na 17:00. Regel 8: koud én het is bijna tijd? Dan "aan".
 De klas leest alleen en schrijft niet zelf: ze kennen functies uit D1.10 en D1.11.
@@ -246,14 +247,16 @@ Vanaf klik 2 laat ik de klas de som zelf zeggen voordat ik klik. Ik zeg waarop d
 clicks: 1
 ---
 
-# De sensor meet 10 graden te hoog. Wat gaat mis?
+# De thermostaat meet 10 graden te veel
+
+Wat gaat er mis?
 
 <Keuze :opties="['Niets, het systeem herstelt dat zelf', 'Alleen het waarnemen', 'Alleen het handelen', 'Alles erna, want elke stap bouwt op de vorige']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:30 tot 0:33). Doel 3. Iedereen antwoordt op het wisbordje. Antwoord: D.
 Een verkeerd getal bij waarnemen: de thermostaat denkt dat het 28,5 graden is. Redeneren geeft "uit", handelen laat de ketel uit. Het gedrag is fout, ook al klopt de rest.
-Wie B kiest, ziet de fout alleen op de plek waar hij ontstaat. Wie A kiest, denkt dat de lus fouten rechtzet. Dat gebeurt alleen als er iets verandert in wat het systeem waarneemt. Hier zet de ketel uit, dus de kamer blijft koud en de sensor blijft dezelfde fout geven.
+Wie B kiest, ziet de fout alleen op de plek waar hij ontstaat. Wie A kiest, denkt dat de lus fouten rechtzet. Dat gebeurt alleen als er iets verandert in wat het systeem waarneemt. Hier blijft de ketel uit, dus de kamer blijft koud en de sensor blijft dezelfde fout geven.
 Heeft minder dan 80% het goed, dan laat ik slide 13 nog één keer zien, klik 1 en 3, met 28,5 graden erin.
 -->
 
@@ -263,16 +266,16 @@ clicks: 1
 
 # Samen: opdracht 1 op het werkblad
 
-Een spamfilter in vier processen.
+Vul in wat een spamfilter bij elk proces doet.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Alleen: welk proces is "het bericht gaat naar de spammap"? Schrijf het op je wisbordje.
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:33 tot 0:38). Opdracht 1: het spamfilter, vier vakken invullen.
+BEGELEIDE INOEFENING (0:33 tot 0:38). Ik deel nu het werkblad uit, niet eerder: bovenaan staan de vier processen. Opdracht 1: het spamfilter, vier vakken invullen.
 Waarnemen doe ik voor op het bord (het lezen van de woorden). Leren doen we samen op wisbordjes; ik help met een vraag ("Wat verandert er als jij spamberichten aanwijst?"), niet met het antwoord. Redeneren doet iedereen alleen. Dan klik ik en vraag ik op het wisbordje: welk proces is "naar de spammap"? Antwoord: handelen.
 CONTROLE 5 (0:37): wie dit kan, mag door naar zelfstandig werken.
 Heeft minder dan 80% het goed, dan doe ik handelen van opdracht 1 klassikaal en vullen we de laatste vakken samen in voordat ik de klas loslaat.
@@ -283,23 +286,19 @@ Heeft minder dan 80% het goed, dan doe ik handelen van opdracht 1 klassikaal en 
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 4
-- De eerste twee minuten geen hulp
+- Vwo: opdracht 2, 4a en 4b
+- Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 5. Thuis havo: wat niet af is. Thuis vwo: 4c en 4d.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:45). Begin pas als controle 1 tot 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5).
 Wie bij controle 1 tot 5 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a tot en met 4c (3 min); 4d is huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
+Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (3 min); 4c en 4d zijn huiswerk. Alles op papier. Opdracht 5 is extra en vraagt een computer.
 -->
 
 ---
@@ -322,7 +321,7 @@ layout: end
 
 # Regels of leren?
 
-Volgende les: regels schrijven of laten leren
+Volgende les: zelf regels schrijven of een computer laten leren
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op I2.1: leren was een van de vier. Hoe laat je een systeem iets leren, en waarom schrijf je dat niet gewoon als regels?
