@@ -107,6 +107,8 @@ Uitvoer van merge sort in een proef (de getallen verschillen per keer een beetje
 
 **c.** (T2) De seconden van een klasgenoot zijn anders, maar de verhouding is ook ongeveer 4. Daarom tellen we stappen: die schommelen niet.
 
+**d.** (I) Selection sort niet: het doet bij elke lijst van n getallen n(n − 1)/2 vergelijkingen, ook als de lijst al gesorteerd is. Insertion sort wel: bij een gesorteerde lijst doet het er maar n − 1.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Lineair zoeken: 1000 en 2000. Binair zoeken: 10 en 11. Veelgemaakte fouten: bij binair zoeken 20 of 18 (× 2 gebruiken in plaats van + 1), en bij lineair zoeken 1000 en 1500 of 1001 en 1002 (geen × 2).

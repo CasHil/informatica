@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Hoe groeit het werk?
+# Efficiëntie: hoeveel stappen kost een algoritme?
 
-Efficiëntie: stappen tellen
+Hoe groeit het werk?
 
 <!--
 Les B1.7. Vorige les: merge sort (B1.6). Volgende les: correctheid (B1.8).
@@ -23,7 +23,7 @@ clicks: 1
 
 # Binair zoeken in 1000 getallen: hoogstens 10. En in 2000?
 
-Hoeveel vergelijkingen hoogstens? Schrijf de letter op je wisbordje.
+Hoeveel vergelijkingen zijn het hoogstens?
 
 <Keuze :opties="['11', '12', '20', '2000']" :goed="0" />
 
@@ -41,6 +41,8 @@ clicks: 3
 ---
 
 # Drie onbekende algoritmen. Wat staat er bij 160?
+
+Voorspel de drie getallen. Schrijf ze op.
 
 <Verdubbeltabel />
 
@@ -72,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Invullen: een verdubbeltabel afmaken
-- Uitleggen: noem de groei en geef een reden
-- Voorspellen: wie wint, door te verdubbelen
+- Een verdubbeltabel invullen
+- Uitleggen hoe het aantal stappen groeit
+- Voorspellen welk algoritme wint
 
 </Stagger>
 
@@ -90,7 +92,7 @@ Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er 
 
 Sam sorteert 1000 getallen met selection sort: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden.
 
-Wie heeft het snellere algoritme?
+Wie heeft het snellere algoritme? Bedenk ook waarom.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Mondeling, een paar leerlingen.
@@ -103,7 +105,7 @@ Loopt de les uit, dan sla ik deze slide over en zeg ik deze zin bij het raadsel.
 clicks: 4
 ---
 
-# Twee keer zo breed, twee keer zo hoog
+# Waarom is het vier keer zoveel werk?
 
 <Driehoek />
 
@@ -124,7 +126,7 @@ clicks: 1
 
 # Selection sort: 1000 getallen, ongeveer 500 000. En 2000?
 
-Ongeveer hoeveel vergelijkingen? Schrijf de letter op je wisbordje.
+Ongeveer hoeveel vergelijkingen zijn het met 2000 getallen?
 
 <Keuze :opties="['500 001', '1 000 000', '2 000 000', '4 000 000']" :goed="2" />
 
@@ -140,13 +142,13 @@ CONTROLE 1b (wisbordje): "Je telt de stappen van lineair zoeken bij één lijst 
 clicks: 4
 ---
 
-# Bij grote n wint de langzaamst groeiende lijn
+# Wat doen de lijnen als n groot wordt?
 
 <Groeigrafiek />
 
 <!--
 UITLEG stap 3 (0:23 tot 0:28). Beide assen lopen tot 1000 en staan vast. Voordat ik klik: "Waar gaat deze lijn heen? Wijs maar aan."
-Klik 1, binair zoeken: zo plat dat je hem bijna niet ziet.
+Klik 1: "Binair zoeken: bij 1000 getallen 10 vergelijkingen. Zo plat dat je hem bijna niet ziet."
 Klik 2, lineair zoeken: een rechte lijn, bij 1000 getallen 1000.
 Klik 3, selection sort: eerst voorspellen. Bij 45 getallen 990 vergelijkingen, bij 46 al 1035: uit beeld.
 Klik 4: bij n = 1000 zou de grafiek 500 keer zo hoog moeten zijn.
@@ -160,7 +162,7 @@ clicks: 1
 
 # X doet 50, 100, 200, 400 stappen. Hoe groeit X?
 
-Bij n = 10, 20, 40 en 80. Schrijf de letter op je wisbordje.
+Dat zijn de stappen bij n = 10, 20, 40 en 80.
 
 <Keuze :opties="['zoals binair zoeken', 'lineair', 'kwadratisch', 'dat kun je niet zeggen']" :goed="1" />
 
@@ -209,7 +211,7 @@ clicks: 1
 
 K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwadratisch.
 
-<Keuze :opties="['K', 'L', 'even veel', 'hangt af van de computer']" :goed="0" />
+<Keuze :opties="['K', 'L', 'evenveel', 'hangt af van de computer']" :goed="0" />
 
 <!--
 CONTROLE 4 (0:36 tot 0:38), doel 3. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
@@ -222,14 +224,14 @@ Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
+- Havo: opdracht 2, 3a–3d, 4a, 4b
 - Vwo: opdracht 2, 4 en 5
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 7.
+Klaar? Maak opdracht 7. Thuis havo: 3e, 3f en 6a. Thuis vwo: 3 en 6.
 
 </div>
 
@@ -247,7 +249,7 @@ Huiswerk havo: opdracht 3e, 3f en 6a (ongeveer 20 minuten). Vwo: opdracht 3 en 6
 
 # Laat zien wat je meeneemt
 
-1. Lineair zoeken in 500 getallen: 500 stappen, binair zoeken: 9. En bij 1000 en bij 2000?
+1. Bij 500 getallen doet lineair zoeken 500 stappen en binair zoeken 9. Hoeveel doen ze bij 1000 en bij 2000?
 2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Hoe heet die groei, en waarom?
 3. K doet 300 stappen bij n = 10 en groeit lineair. L doet er 20 en groeit kwadratisch. Wie wint bij n = 320?
 
