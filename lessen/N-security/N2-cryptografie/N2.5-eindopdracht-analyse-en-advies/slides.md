@@ -12,7 +12,7 @@ layout: cover
 Jij bent de adviseur. Wat pak je als eerste aan?
 
 <!--
-Les N2.5, de eindopdracht die het thema Security afsluit. Vorige les: N2.4 (organisatie). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
+Les N2.5, de eindopdracht die het thema Security afsluit. Vorige les: N2.4 (beveiliging organiseren). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
 Ik leg klaar: per leerling het werkblad N2.5 (met de scenario's), een wisbordje, een stift en een briefje voor het exit-ticket. Voor mezelf een lijst voor aftekenen en de regelvragen.
 Het werkblad deel ik pas uit op slide 7. Eerder verklapt het de ontdekking.
 -->
