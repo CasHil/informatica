@@ -46,7 +46,7 @@ Onze proefgegevens: ............................................................
 
 Voer je programma uit en probeer elke keuze.
 
-**Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af. Het zet een kruisje bij wat klopt.
+**Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af. Het zet een kruisje bij wat klopt. Is nog geen ander tweetal zover, dan tekent je docent af.
 
 | | Klopt |
 | --- | --- |
@@ -62,8 +62,8 @@ Begin met een functie die je los kunt testen. Test steeds een gewoon geval en ee
 
 1. Schrijf de tests in de tabel: wat roep je aan of wat typ je, en wat verwacht je? Voorbeeld: `tel_spullen(spullen, "Noor")`, gewoon, verwacht 2.
 2. Vervang de voorlopige versie door de echte code.
-3. Test de functie los. Geeft de functie iets terug, zet dan tijdelijk een regel onder je proefgegevens, zoals `print(tel_spullen(spullen, "Noor"))`. Laat de functie alleen iets zien, roep hem dan daar aan.
-4. Vul de uitkomst in. Klopt het niet: de fout zit in deze functie.
+3. Test de functie los. Geeft de functie iets terug, zet dan tijdelijk een regel onder je proefgegevens, zoals `print(tel_spullen(spullen, "Noor"))`. Zet de functie alleen iets op het scherm? Roep hem dan aan onder je proefgegevens, bijvoorbeeld `toon_lijst(spullen)`.
+4. Vul de uitkomst in. Klopt het niet? Kijk eerst of je verwachting klopt met je proefgegevens. Zoek daarna in deze functie.
 5. Voer het hele programma uit. Haal de testregels weg. Bewaar.
 
 | functie | getypt door | test: aanroep, of wat ik typ | gewoon of rand | verwacht | uitkomst |
@@ -81,7 +81,7 @@ Havo: bij minstens één functie een randgeval. Vwo: bij minstens twee functies 
 
 > **Loop je vast?** De fout zit in wat nieuw is sinds het programma voor het laatst werkte: dat is je **zoekgebied**.
 >
-> - Lees de laatste regel van de foutmelding, en het regelnummer erboven.
+> - Lees de laatste regel van de foutmelding, en het regelnummer erboven. Daar liep Python vast. De fout zelf kan in de nieuwe code zitten, die iets verkeerds doorgaf.
 > - Zet de nieuwe functie terug op zijn voorlopige versie. Werkt het dan weer? Dan zit de fout in die functie.
 > - Speel de computer: maak een spoortabel met je proefgegevens.
 
@@ -96,9 +96,9 @@ Neem de kern-eisen en de tests over van stap 2 van je werkblad van D1.22. Voer z
 | K3 | | | |
 | K4 | | | |
 
-**Mijlpaal 3: de kern werkt.** Steek je hand op. Je docent laat twee tests uitvoeren en stelt jullie allebei een vraag over een regel, misschien een regel die je partner typte.
+**Mijlpaal 3: de kern werkt.** Een buurtweetal kiest twee tests, laat ze uitvoeren en tekent af. Je docent stelt jullie in deze lessen allebei één keer een vraag over een regel die je partner typte.
 
-Afgetekend: ............
+Afgetekend door: ............................................
 
 ## Extra (extra): een fout die je tests missen
 

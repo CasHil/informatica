@@ -75,12 +75,12 @@ Waarom dit ertoe doet: je eigen programma is groter dan alles wat je tot nu toe 
 
 ---
 
-# Vandaag: mijlpaal 2 en 3
+# Vandaag: mijlpaal 2, en op weg naar 3
 
 <Route :nu="2" />
 
 <!--
-DE ROUTE (0:07.30 tot 0:08). Les 2. Mijlpaal 2: het geraamte draait. Een buurtweetal tekent af. Mijlpaal 3: de kern werkt. Die teken ik af, en ik stel jullie allebei een vraag over een regel.
+DE ROUTE (0:07.30 tot 0:08). Les 2. Mijlpaal 2: het geraamte draait. Een buurtweetal tekent af. Mijlpaal 3: de kern werkt. Ook die tekent een buurtweetal af. In deze lessen stel ik jullie allebei één keer een vraag over een regel die je partner typte.
 Wie mijlpaal 1 nog niet heeft: ik kom zo langs terwijl je het geraamte typt.
 -->
 
@@ -98,13 +98,11 @@ spullen = [
 ```
 
 <!--
-VOORDOEN, hardop denken (0:08 tot 0:09.30). Uitleg stap 1. Eerst in de editor: mijn geraamte, het hoofdprogramma met het menu en drie voorlopige versies. Uitvoeren, l en p kiezen. "Het draait. Het doet nog niets nuttigs."
+VOORDOEN, hardop denken (0:08 tot 0:10). Uitleg stap 1. Eerst in de editor: mijn geraamte, het hoofdprogramma met het menu en drie voorlopige versies. Uitvoeren en l kiezen. "Het draait. Het doet nog niets nuttigs." Daarna de vraag van CONTROLE 2.
 Dan de slide. "Voor toon_lijst heb ik spullen in de lijst nodig. Moet ik die bij elke test opnieuw intypen? Daar heb ik geen zin in. Ik zet een vaste lijst in mijn programma: proefgegevens."
 "Ik kies ze slim. Noor heeft twee spullen, Daan één, en Sam staat er niet in. Dan kan ik drie dingen testen zonder iets te typen."
 De proefgegevens staan in het hoofdprogramma, boven het menu.
-Ik vraag een leerling: "Welke proefgegevens zijn handig bij een cijferoverzicht?" (bijvoorbeeld een voldoende en een onvoldoende).
-CONTROLE 2 (wisbordje): "Zijn in een geraamte alle functies al af, ja of nee?" Goed: nee, ze hebben voorlopige versies zodat het programma wel al draait.
-CONTROLE 3 (wisbordje): "Zijn proefgegevens voor de gebruiker of voor het testen?" Goed: voor het testen (vaste gegevens in je code zodat je niet steeds hoeft te typen).
+CONTROLE 2 (wisbordje), voordat ik p en Noor typ: "In mijn proefgegevens heeft Noor twee spullen. Wat zegt mijn geraamte: 2, 0 of een foutmelding?" Goed is 0: het geraamte draait, maar tel_spullen is nog een voorlopige versie. Wie 2 schrijft, denkt dat de functie al af is.
 -->
 
 ---
@@ -116,7 +114,7 @@ clicks: 4
 <FunctieTest />
 
 <!--
-VOORDOEN, hardop denken (0:09.30 tot 0:14). Uitleg stap 2. Ik heb tel_spullen getypt.
+VOORDOEN, hardop denken (0:10 tot 0:14). Uitleg stap 2. Ik heb tel_spullen getypt.
 Stand 0: "Voer ik nu het hele programma uit en kijk ik of het goed voelt? Nee. Eerst opschrijven wat ik verwacht."
 Klik 1: "Een gewoon geval: Noor heeft er twee. Dan de randen. Iemand die niets heeft: Sam. Wat verwacht ik?" Klas: 0. "En een lege lijst: ook 0. Zo'n test op de rand heet een randgeval."
 Klik 2: "Nu pas uitvoeren, met drie regels print onder mijn proefgegevens. Noor: 1, fout. Sam: 0. Lege lijst: None, ook fout."
@@ -134,7 +132,7 @@ clicks: 1
 <Keuze :opties="['<code>gemiddelde([6, 8])</code>', '<code>gemiddelde([7, 7, 7])</code>', '<code>gemiddelde([])</code>', '<code>gemiddelde([5, 9])</code>']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:14 tot 0:15.30). Wisbordjes, tegelijk omhoog. De functie gemiddelde(cijfers) geeft het gemiddelde van een lijst cijfers.
+CONTROLE 3 (0:14 tot 0:15.30). Wisbordjes, tegelijk omhoog. De functie gemiddelde(cijfers) geeft het gemiddelde van een lijst cijfers.
 Goed is C: de lege lijst zit op de rand van wat kan.
 Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn alle drie gewone gevallen.
 Vervolgvraag: "Wat gebeurt er bij gemiddelde([])?" Delen door 0: een ZeroDivisionError. Dat wil je weten voordat je gebruiker het ontdekt.
@@ -150,10 +148,10 @@ clicks: 1
 <Keuze :opties="['In de vierde functie', 'In het hoofdprogramma', 'In de eerste functie', 'Van boven naar beneden']" :goed="0" />
 
 <!--
-CONTROLE 5 (0:15.30 tot 0:17). Wisbordjes, tegelijk omhoog. Drie functies waren af en getest. De vierde is net getypt.
+CONTROLE 4 (0:15.30 tot 0:17). Wisbordjes, tegelijk omhoog. Drie functies waren af en getest. De vierde is net getypt.
 Goed is A: dat is het zoekgebied.
 Wie B kiest, zoekt waar hij de fout ziet. Wie C kiest, zoekt waar het programma begint. Wie D kiest, doet wat Finn deed.
-Vervolgvraag: "En als het daar niet zit?" Dan in de regel die de vierde functie aanroept.
+Vervolgvraag, iedereen schrijft: "Na functie vier geeft Python een foutmelding bij een regel in de eerste functie. Waar zoek je nu het eerst?" Nog steeds bij wat nieuw is: functie vier kan iets verkeerds doorgeven, en de eerste loopt daar dan op vast.
 Minder dan 80% goed: slide 3 terug, klik 2.
 -->
 
@@ -186,7 +184,7 @@ clicks: 1
 <Keuze :opties="['De moeilijkste', 'Een die je los kunt testen', 'De langste', 'Het maakt niet uit']" :goed="1" />
 
 <!--
-CONTROLE 6 (0:30 tot 0:32). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:30 tot 0:32). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
 Goed is B: zoals geef_oordeel in D1.19. Je weet meteen of hij werkt, en vaak heeft een andere functie hem nodig.
 Wie A kiest, zit lang zonder iets wat werkt. Wie C of D kiest: de volgorde maakt uit.
 Vervolgvraag: "Wat schrijf je op voordat je uitvoert?" De tests: een gewoon geval en een randgeval.
@@ -200,7 +198,7 @@ Minder dan 80% goed: D1.19 ophalen. geef_oordeel kon je testen met getallen waar
 - Werkblad stap 4 en 5
 - Na elke functie wissel je
 - Vast? Eerst een ander tweetal, dan ik
-- Klaar? Hand omhoog: ik teken af
+- Klaar? Een buurtweetal tekent af
 
 Thuis: de kern afmaken en stap 5 invullen.
 
@@ -208,8 +206,8 @@ Thuis: de kern afmaken en stap 5 invullen.
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 4 en 5: eerst de tests opschrijven, één functie afmaken, los testen, dan het hele programma. Na elke functie wisselen typer en meelezer.
-Ik zeg de zes punten opnieuw: wat, hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 3 af) en klaar (hand omhoog; wie wacht, schrijft de eis en de test van de eerste uitbreiding).
-Mijlpaal 3: ik kijk naar de tests op het werkblad, laat er twee uitvoeren, en stel elk van de twee een regelvraag over een functie die de ander typte (bijvoorbeeld: "Wat doet deze regel?", "Waar komt deze waarde vandaan?" of "Wat gebeurt er op de rand?").
+Ik zeg de zes punten opnieuw: wat, hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (een buurtweetal tekent mijlpaal 3 af; is er nog geen ander tweetal klaar, dan ik) en klaar (aftekenen; daarna de eis en de test van de eerste uitbreiding).
+Ondertussen stel ik de regelvragen, twee minuten per tweetal: elke leerling krijgt er één over een functie die de ander typte (bijvoorbeeld: "Wat doet deze regel?", "Waar komt deze waarde vandaan?" of "Wat gebeurt er op de rand?").
 Veel gezien: testen door het menu door te klikken. "Welke uitkomst had je vooraf opgeschreven?"
 Een fout na veel nieuwe regels: "Wanneer werkte het voor het laatst? Wat kwam er sindsdien bij?"
 Ik geef geen code. Ik wijs naar de functiekaart of naar de test.

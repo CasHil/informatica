@@ -39,12 +39,12 @@ Dit is een practicumles: er komt geen nieuwe Python bij. De instructie duurt 17 
 | 0:14 | Controle van begrip | 8 en 9 | Twee wisbordvragen | Schrijft een letter op |
 | 0:17 | Practicum, deel 1 | 10 | Tekent resterende ontwerpen af, loopt rond | Werkblad stap 1 tot en met 3 |
 | 0:30 | Controle van begrip | 11 | Wisbordvraag over de volgorde | Handen van het toetsenbord |
-| 0:32 | Practicum, deel 2 | 12 | Tekent mijlpaal 3 af met een regelvraag | Werkblad stap 4 en 5 |
+| 0:32 | Practicum, deel 2 | 12 | Stelt regelvragen; buurtweetal tekent mijlpaal 3 af | Werkblad stap 4 en 5 |
 | 0:46 | Afsluiting | 13 en 14 | Exit-ticket, vooruitblik | Bewaart, stuurt door, vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 6 minuten (slide 6 en 7), met voorspellingen bij klik 1 en 3 van slide 7.
 
-> **Loopt de les uit?** Noem de proefgegevens (slide 6) in één zin tijdens slide 7. Is dat niet genoeg, sla dan controle 5 (slide 9) over: het zoekgebied komt terug in het exit-ticket. Sla controle 6, het bewaren om 0:44 en het exit-ticket nooit over. Kort het practicum niet in.
+> **Loopt de les uit?** Noem de proefgegevens (slide 6) in één zin tijdens slide 7. Is dat niet genoeg, sla dan controle 4 (slide 9) over: het zoekgebied komt terug in het exit-ticket. Sla controle 5, het bewaren om 0:44 en het exit-ticket nooit over. Kort het practicum niet in.
 
 ## Voorkennis activeren
 
@@ -85,9 +85,9 @@ Helpende vragen: "Kan de fout bij Yara in `toon_lijst` zitten?" en "Wat moet Fin
 
 ## Voordoen (hardop denken)
 
-**Slide 6, anderhalve minuut: proefgegevens.** Laat eerst in de editor je geraamte zien: het menu en drie voorlopige versies. Voer het uit en kies `l` en `p`. "Het draait. Het doet nog niets nuttigs." Dan de slide: "Moet ik bij elke test alle spullen opnieuw intypen? Nee: ik zet een vaste lijst in mijn programma. Noor heeft twee spullen, Daan één, en Sam staat er niet in. Zo kan ik drie dingen testen zonder iets te typen." Vraag een leerling: "Welke proefgegevens zijn handig bij een cijferoverzicht?" (bijvoorbeeld een voldoende en een onvoldoende). Controleer daarna met twee korte wisbordvragen (moment 2 en 3).
+**Slide 6, 2 minuten: proefgegevens.** Laat eerst in de editor je geraamte zien: het menu en drie voorlopige versies. Voer het uit en kies `l`. "Het draait. Het doet nog niets nuttigs." Dan de slide: "Moet ik bij elke test alle spullen opnieuw intypen? Nee: ik zet een vaste lijst in mijn programma. Noor heeft twee spullen, Daan één, en Sam staat er niet in. Zo kan ik drie dingen testen zonder iets te typen." Stel daarna de wisbordvraag (moment 2).
 
-**Slide 7, 4,5 minuten: één functie afmaken.** Zeg de waarden hardop ("de lus pakt het eerste spul, de teller is 1, en dan staat er `return`"). Haakt een tweetal af, ga dan een klik terug en loop één test met de hand na.
+**Slide 7, 4 minuten: één functie afmaken.** Zeg de waarden hardop ("de lus pakt het eerste spul, de teller is 1, en dan staat er `return`"). Haakt een tweetal af, ga dan een klik terug en loop één test met de hand na.
 
 De zinnen per klik staan in de notities.
 
@@ -95,42 +95,36 @@ Slotzin: "Eerst de tests opschrijven, dan uitvoeren. Dat doe je vandaag bij elke
 
 ## Begeleide inoefening en controle van begrip
 
-Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 6 pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
+Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 5 pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Hoeveel regels moet Finn nalezen, en Yara? | 31 en 6 | 3 | Niets: dit is het begin |
-| 2 | 6 | Zijn in een geraamte alle functies al af, ja of nee? | Nee | 1 | Wijs de voorlopige versies in de editor aan: het draait, maar doet nog niets nuttigs |
-| 3 | 6 | Zijn proefgegevens voor de gebruiker of voor het testen? | Testen | 1 | Laat op slide 6 zien dat de vaste lijst alleen dient om snel te testen |
-| 4 | 8 | Welke test is een randgeval voor `gemiddelde(cijfers)`? | C (`gemiddelde([])`) | 2 | Slide 7, klik 1: "Wat is de gekste lijst?" |
-| 5 | 9 | Na functie vier klopt de uitvoer niet. Waar zoek je? | A (in de vierde functie) | 3 | Slide 3, klik 2 |
-| 6 | 11 | Welke functie maak je als eerste af? | B (een die je los kunt testen) | 2 | D1.19: `geef_oordeel` kon los getest worden |
+| 2 | 6 | Noor heeft twee spullen. Wat zegt het geraamte: 2, 0 of een foutmelding? | 0 | 1 | Wijs de voorlopige versie van `tel_spullen` in de editor aan |
+| 3 | 8 | Welke test is een randgeval voor `gemiddelde(cijfers)`? | C (`gemiddelde([])`) | 2 | Slide 7, klik 1: "Wat is de gekste lijst?" |
+| 4 | 9 | Na functie vier klopt de uitvoer niet. Waar zoek je? | A (in de vierde functie) | 3 | Slide 3, klik 2 |
+| 5 | 11 | Welke functie maak je als eerste af? | B (een die je los kunt testen) | 2 | D1.19: `geef_oordeel` kon los getest worden |
 
 Wat een fout antwoord betekent:
 
-- Moment 2, Ja: de leerling denkt dat een geraamte al het complete programma is.
-- Moment 3, gebruiker: de leerling denkt dat proefgegevens invoer van de gebruiker zijn of vals spelen.
-- Moment 4, A, B of D: ziet een randgeval als "een andere invoer"; het zijn allemaal gewone lijsten. Vraag: "Wat gebeurt er bij `gemiddelde([])`?" Delen door 0: een `ZeroDivisionError`.
-- Moment 5, B (hoofdprogramma) of C (eerste functie): zoekt waar de fout zichtbaar is of waar het programma begint, niet waar iets veranderd is. D (van boven naar beneden): dat is Finn.
-- Moment 6, A (de moeilijkste): zit dan lang zonder iets wat werkt. C of D: de volgorde maakt wel uit.
+- Moment 2, 2: de leerling denkt dat de functie al af is. Een foutmelding: denkt dat een geraamte nog niet kan draaien.
+- Moment 3, A, B of D: ziet een randgeval als "een andere invoer"; het zijn allemaal gewone lijsten. Vraag: "Wat gebeurt er bij `gemiddelde([])`?" Delen door 0: een `ZeroDivisionError`.
+- Moment 4, B (hoofdprogramma) of C (eerste functie): zoekt waar de fout zichtbaar is of waar het programma begint, niet waar iets veranderd is. D (van boven naar beneden): dat is Finn.
+- Moment 5, A (de moeilijkste): zit dan lang zonder iets wat werkt. C of D: de volgorde maakt wel uit.
 
-**Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af met de drie punten op het werkblad. Jij gebruikt die minuten voor:
+**Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af met de drie punten op het werkblad. Is er nog geen ander tweetal klaar, dan teken jij af. Jij gebruikt die minuten voor:
 
 - de ontwerpen die in D1.22 nog niet waren goedgekeurd;
 - de tweetallen van wie de exit-tickets van D1.22 niet overeenkwamen;
 - wie daar bij "eruit" `print` schreef. Vraag: "Wat geeft je voorlopige versie terug?"
 
-**Mijlpaal 3: de kern werkt.** Het tweetal steekt de hand op.
+**Mijlpaal 3: de kern werkt.** Een buurtweetal tekent af: bij elke kern-eis staat een test met uitkomst, en twee tests die zij kiezen, kloppen (vwo: één is een randgeval). Is er nog geen ander tweetal klaar, dan teken jij af. Is de kern pas thuis af, dan tekent het buurtweetal af aan het begin van D1.24.
 
-1. Kijk of bij elke kern-eis een test met uitkomst op het werkblad staat.
-2. Laat twee tests uitvoeren die jij aanwijst; bij vwo is één daarvan een randgeval.
-3. Stel elke leerling een regelvraag over een regel die de ánder typte (bijvoorbeeld: "Wat doet deze regel?", "Waar komt deze waarde vandaan?" of "Wat gebeurt er bij een lege lijst?"). Noteer de score (0 tot en met 3) op je lijst; die telt voor "je eigen code uitleggen".
-
-Wie mijlpaal 3 vandaag niet haalt, laat hem aftekenen in D1.24, practicum deel 1.
+**De regelvraag.** Jij loopt ondertussen langs de tweetallen, twee minuten per tweetal. Stel elke leerling één vraag over een regel die de ander typte. Noteer het niveau: 0 geen antwoord, 1 zegt wat er staat, 2 legt uit waarvoor, 3 voorspelt ook wat er gebeurt als de regel verandert. Bij 0 laat de leerling het zich uitleggen door zijn partner en kom je later terug. Je hebt drie lessen: ongeveer vijf tweetallen in D1.23, acht in D1.24 en de rest in D1.25, vóór het inleveren.
 
 ## Zelfstandig werken
 
-**Slide 10 en 12, samen 27 minuten**, met de wisbordvraag van slide 11 ertussen. Begin pas als moment 4 goed ging. De eerste twee minuten van elk deel werkt iedereen zonder hulp. Typer en meelezer wisselen na elke functie.
+**Slide 10 en 12, samen 27 minuten**, met de wisbordvraag van slide 11 ertussen. Begin pas als moment 3 goed ging. De eerste twee minuten van elk deel werkt iedereen zonder hulp. Typer en meelezer wisselen na elke functie.
 
 | Stap op het werkblad | Inhoud | Tijd | Deel |
 | --- | --- | --- | --- |
@@ -140,7 +134,7 @@ Wie mijlpaal 3 vandaag niet haalt, laat hem aftekenen in D1.24, practicum deel 1
 | 4 | Per functie: tests opschrijven, afmaken, los testen | 5 tot 7 minuten per functie | 2 |
 | 5 | Alle tests van de kern-eisen, mijlpaal 3 | 4 minuten | 2 of thuis |
 
-In deel 2 komen meestal twee functies af; de derde en de laatste tests zijn huiswerk. Wie bij moment 4 fout had, begint met jou aan stap 2. Wie mijlpaal 3 heeft, schrijft de eis en de test van de eerste uitbreiding.
+In deel 2 komen meestal twee functies af; de derde en de laatste tests zijn huiswerk. Wie bij moment 3 fout had, begint met jou aan stap 2. Wie mijlpaal 3 heeft, schrijft de eis en de test van de eerste uitbreiding.
 
 Houd de tijd in de gaten:
 
@@ -169,7 +163,7 @@ Geef geen code. Wijs naar de functiekaart of naar de test.
 3. Je programma werkte. Je typt een nieuwe functie en nu klopt de uitvoer niet. Waar zoek je het eerst, en waarom? (doel 3)
 4. Welke functies zijn af en getest? Waar liep je vast?
 
-Na de les: vraag 1 goed … %, `print` of de verkeerde soort … %. Vraag 2 met randgeval en verwachting … %. Vraag 3 "de nieuwe functie" … %. Bezoek in D1.24 eerst de tweetallen die bij vraag 4 nog geen functie af hebben. Wie bij vraag 2 twee gewone gevallen opschreef, krijgt bij mijlpaal 3 de vraag: "Wat doet deze functie met een lege lijst?" Heeft minder dan 80% vraag 3 goed, begin D1.24 dan met de vraag "Wanneer werkte het voor het laatst, en wat kwam er sindsdien bij?"
+Na de les: vraag 1 goed … %, `print` of de verkeerde soort … %. Vraag 2 met randgeval en verwachting … %. Vraag 3 "de nieuwe functie" … %. Bezoek in D1.24 eerst de tweetallen die bij vraag 4 nog geen functie af hebben. Wie bij vraag 2 twee gewone gevallen opschreef, krijgt als regelvraag: "Wat doet deze functie met een lege lijst?" Heeft minder dan 80% vraag 3 goed, begin D1.24 dan met de vraag "Wanneer werkte het voor het laatst, en wat kwam er sindsdien bij?"
 
 **Slide 14.** Vooruitblik: de kern werkt, volgende les komt er iets bij. En iets nieuws kan iets ouds breken.
 
@@ -192,13 +186,13 @@ Na de les: vraag 1 goed … %, `print` of de verkeerde soort … %. Vraag 2 met 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Testen is kijken of het goed voelt | Klikt het menu door zonder verwachting | Slide 7, klik 0 | "Welke uitkomst had je opgeschreven?" | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), samenvatting |
-| Werkt het gewone geval, dan werkt het | Moment 4, A, B of D | Slide 7, klik 1 | Slide 7, klik 2: het randgeval vond een tweede fout | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 3 (lack of systematic testing) |
+| Werkt het gewone geval, dan werkt het | Moment 3, A, B of D | Slide 7, klik 1 | Slide 7, klik 2: het randgeval vond een tweede fout | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 3 (lack of systematic testing) |
 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze hebben ook dat van D1.22 bij zich).
 - Een computer met Python per tweetal (bijvoorbeeld Thonny). Regel vooraf hoe leerlingen een bestand naar elkaar sturen.
-- Het geraamte van de uitleenlijst klaar in de editor op het grote scherm, voor slide 6.
+- Het geraamte van de uitleenlijst klaar in de editor op het grote scherm, voor slide 6. De code staat in de antwoorden, onder "Het geraamte".
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Naamstokjes en je lijst voor de regelvragen (score 0 tot en met 3 per leerling).
 - De `NameError` en de `ZeroDivisionError` zijn in elke versie van Python 3 gelijk.

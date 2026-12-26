@@ -1,6 +1,6 @@
 # Antwoorden D1.23: Eigen programma 2: de kern bouwen en testen
 
-Elk tweetal bouwt een ander programma. Hier staat wat ik nodig heb om te begeleiden en af te tekenen: het geraamte en de kern van de uitleenlijst, de criteria voor mijlpaal 2 en 3, de regelvragen, veelgemaakte fouten, en bij elk idee uit het menu een kern als voorbeeld. Het beoordelingsmodel staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
+Elk tweetal bouwt een ander programma. Hier staat wat ik nodig heb om te begeleiden en af te tekenen: het geraamte en de kern van de uitleenlijst, de criteria voor mijlpaal 2 en 3, de regelvraag, veelgemaakte fouten, en bij elk idee uit het menu een kern als voorbeeld. Het beoordelingsmodel staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
 
 Alle code is uitgevoerd met Python 3.13. Er zit niets in wat de leerlingen niet hebben gehad. Een programma dat er anders uitziet maar aan de eigen eisen voldoet en de tests doorstaat, is goed.
 
@@ -121,7 +121,7 @@ Wat de tests ook laten zien: `Sam heeft 1 spullen` is geen goed Nederlands, en `
 
 ## Mijlpaal 2: het geraamte draait
 
-Een buurtweetal tekent af op het werkblad. De drie punten:
+Een buurtweetal tekent af op het werkblad; is er nog geen ander tweetal klaar, dan ik. De drie punten:
 
 1. Het programma start zonder foutmelding.
 2. Elke functie van de functiekaarten bestaat, met de goede parameters.
@@ -131,18 +131,17 @@ Ik controleer steekproefsgewijs. Wat een buurtweetal vaak doorlaat: een voorlopi
 
 ## Mijlpaal 3: de kern werkt
 
-Ik teken af als alle vier kloppen:
+Een buurtweetal tekent af. Is er nog geen ander tweetal klaar, dan doe ik het. Dit moet kloppen:
 
 1. Bij elke kern-eis staat op het werkblad een test met de uitkomst (stap 5).
 2. Bij elke functie staat minstens één test in de tabel van stap 4; havo heeft bij minstens één functie een randgeval, vwo bij minstens twee.
-3. De twee tests die ik aanwijs, geven wat het tweetal verwachtte.
-4. Beide leerlingen beantwoorden hun regelvraag op niveau 1 of hoger (zie hieronder).
+3. De twee tests die het buurtweetal kiest, geven wat het tweetal verwachtte.
 
-Voldoet het programma nog niet aan alle basiseisen (het aantal functies, het bestand of de bibliotheek), dan is dat geen reden om niet af te tekenen: dat mag er bij de uitbreidingen bij komen. Ik zeg het wel.
+Voldoet het programma nog niet aan alle basiseisen (het aantal functies, het bestand of de bibliotheek), dan is dat geen reden om niet af te tekenen: dat mag er bij de uitbreidingen bij komen. Zie ik het, dan zeg ik het wel.
 
-## De regelvragen
+## De regelvraag
 
-Bij mijlpaal 3 en mijlpaal 4 stel ik elke leerling één vraag over het eigen programma. Ik wijs een regel aan in een functie die de ander heeft getypt (het werkblad zegt wie wat typte). Eén vraag, hoogstens een minuut.
+In het hele practicum stel ik elke leerling één vraag over het eigen programma, ergens in D1.23 tot en met D1.25. Ik wijs een regel aan in een functie die de ander heeft getypt (het werkblad zegt wie wat typte). Eén vraag, hoogstens een minuut.
 
 | Soort vraag | Voorbeeld bij de uitleenlijst | Wat ik wil horen |
 | --- | --- | --- |
@@ -161,7 +160,7 @@ Ik noteer per leerling een niveau op mijn lijst:
 | 2 | Legt in eigen woorden uit wat de regel doet en waarom hij er staat |
 | 3 | Kan ook voorspellen wat er gebeurt als de regel verandert of de invoer op de rand zit |
 
-Bij niveau 0 teken ik de mijlpaal voor dit tweetal nog niet af. De leerling laat zich de functie door de partner uitleggen en komt terug. Dat is geen straf: het is de afspraak van D1.22 dat je elke regel kunt uitleggen. Gebeurt het bij mijlpaal 4 opnieuw, dan volgt het gesprek dat in de antwoorden van D1.25 staat.
+Bij niveau 0 laat de leerling zich de functie door de partner uitleggen, en ik kom later terug. Dat is geen straf: het is de afspraak van D1.22 dat je elke regel kunt uitleggen. Is het dan weer niveau 0, dan volgt het gesprek dat in de antwoorden van D1.25 staat.
 
 ## Veelgemaakte fouten bij het bouwen
 
