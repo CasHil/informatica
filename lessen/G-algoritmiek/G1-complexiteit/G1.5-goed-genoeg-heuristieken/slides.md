@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica,
 layout: cover
 ---
 
-# Goed genoeg
+# Heuristieken: snel een oplossing die goed genoeg is
 
-Heuristieken: snel een goede oplossing
+Alles proberen duurt jaren. Wat doe je dan?
 
 <!--
 Les G1.5. Vorige les: meer moeilijke problemen (G1.4). Volgende les: P en NP voor vwo (G1.6), anders wat is rekenen (G2.1).
@@ -39,7 +39,7 @@ Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen.
 
 # Vind een korte ronde langs negen steden
 
-Begin en eindig in A. Bezoek elke stad één keer. Je hebt twee minuten.
+Begin en eindig in A. Bezoek elke stad één keer. Schrijf je route en de lengte op bij opdracht 1. Je hebt twee minuten.
 
 <Kaart :breedte="430" />
 
@@ -73,9 +73,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: de gulzige regel, stap voor stap
-- Uitrekenen: hoeveel procent langer of korter
-- Uitleggen: wat een ruil doet, wanneer stoppen
+- Stap voor stap een vaste regel volgen
+- Uitrekenen hoe goed je uitkomst is
+- Uitleggen hoe je een route korter maakt
 
 </Stagger>
 
@@ -96,7 +96,7 @@ clicks: 9
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:11 tot 0:16). Eén nieuw idee: neem steeds de beste keuze van dit moment en ga nooit terug. Bij elke klik vraag ik de klas: "Welke stad kies ik?" Pas daarna klik ik.
-Ik denk hardop en zeg bij elke klik dezelfde twee zinnen: "Welke steden heb ik nog niet? Welke ligt het dichtst bij waar ik nu sta?"
+Voor klik 1 staat de kaart er zonder route. Ik denk hardop en zeg bij elke klik dezelfde twee zinnen: "Welke steden heb ik nog niet? Welke ligt het dichtst bij waar ik nu sta?"
 Klik 1: "Ik sta in A. Dichtstbij is C, 1,0. Ik ga naar C." Klik 2: "Vanuit C: B is 4,0, D is 4,1. B is net het dichtst. A tel ik niet mee: die had ik al." Klik 3: B naar F, 2,2. Klik 4: F naar I, 3,0 (B is dichterbij, maar die had ik al). Klik 5: I naar H, 3,2.
 Klik 6: H naar D, 1,0. Klik 7: "Nu zit ik in D. Nog twee steden: G (7,3) en E (7,6). Dat is een lange stap, maar de regel zegt: de kleinste." Klik 8: G naar E, 1,0. Klik 9: "Alles bezocht. Terug naar A: 5,7." Totaal 28,3.
 Dan de naam: "Een regel die steeds het beste van nu kiest, heet een gulzige regel. Een regel die snel een goede oplossing geeft, zonder garantie dat hij de beste is, heet een heuristiek." Ik zeg erbij dat de beste ronde 21,8 was.
@@ -128,6 +128,8 @@ clicks: 3
 ---
 
 # De regel als programma
+
+Wat doet elke regel? Zeg het in gewone woorden.
 
 ```python {all|2-3|4-8|9}{lines:true}
 def dichtstbij(huidige, bezocht):
@@ -194,8 +196,6 @@ clicks: 1
 
 # Gulzig: 28,3. Beste: 21,8. Hoeveel procent langer?
 
-Hint: deel het verschil door de beste.
-
 <Keuze :opties="['6,5 %', '77 %', '130 %', '30 %']" :goed="3" />
 
 <!--
@@ -215,6 +215,7 @@ clicks: 6
 
 <!--
 UITLEG stap 4 en VOORDOEN (0:25 tot 0:30). Eén nieuw idee: een route die zichzelf kruist, kan altijd korter. Twee klikken per ronde: eerst de kruising, dan de ruil. De klas voorspelt eerst: "Welke twee kanten kruisen?" De klas let op de lengte voor en na de ruil; een leerling verklaart waarom de route korter wordt.
+Voor klik 1: "Dit is de gulzige route, 28,3. Welke lijnen kruisen?"
 Klik 1: "Ik zoek kruisingen. C–B en D–G kruisen elkaar. Als twee kanten kruisen, kan ik ze ruilen en wordt het korter." Klik 2: "Ik haal die twee kanten weg en maak twee nieuwe. Het stuk ertussen loop ik nu omgekeerd. Nieuwe lengte: 24,3."
 Klik 3: "Nog een kruising: C–D en E–A." Klik 4: "Nu 22,7." Klik 5: "C–E en G–B kruisen." Klik 6: "Nu 21,8 en geen kruising meer. Ik stop."
 Ik zeg erbij: "Dit was de beste route. Dat is geluk. Een route zonder kruisingen hoeft niet de beste te zijn." Ik noem de naam: dit is verbeteren door kleine ruilen. Waarom werkt het? Een rechte lijn is de kortste weg: wie kruist, loopt een omweg.
@@ -245,7 +246,7 @@ clicks: 8
 <GulzigRugzak regel="punten" />
 
 <!--
-BEGELEIDE INOEFENING, ik doe (0:31 tot 0:32). Het idee werkt ook buiten routes: de rugzak van G1.4 (10 kilo). Regel: neem steeds het voorwerp met de meeste punten, als het nog past.
+BEGELEIDE INOEFENING, ik doe (0:31 tot 0:32). Deel nu het blad met opdracht 2 en verder uit. Het idee werkt ook buiten routes: de rugzak van G1.4 (10 kilo). Regel: neem steeds het voorwerp met de meeste punten, als het nog past.
 Ik denk hardop: "Tent, 9 punten, 4 kilo: past. Eten, 8 punten, samen 7: past. Slaapzak, 7 punten, samen 10: past precies. Daarna past niets meer." Klik door; bij elk voorwerp zeg ik "past het nog?"
 Totaal: 24 punten. De beste rugzak heeft 30. Ik zeg: "24 van 30 is 80%. Dat is slechter dan we hoopten."
 -->
@@ -254,7 +255,7 @@ Totaal: 24 punten. De beste rugzak heeft 30. Ik zeg: "24 van 30 is 80%. Dat is s
 clicks: 8
 ---
 
-# Gulzig bij de rugzak: meeste punten per kilo
+# Samen: punten per kilo, opdracht 2
 
 <GulzigRugzak regel="perkilo" />
 
@@ -283,16 +284,13 @@ Heeft minder dan 80% het goed, dan doen we opdracht 2d samen voor het zelfstandi
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 4, 5 en 6
-- Eerste twee minuten: geen hulp
+- Havo: opdracht 3a–c, 4a en 5a–d
+- Vwo: opdracht 4, 5 en 6a–d
+- Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Twijfel je? Begin met opdracht 3. Klaar? Maak opdracht 7b.
-
-</div>
+Klaar? Maak opdracht 7b.
+Thuis havo: 3d, 3e, 4b, 5e, 5f en 7. Thuis vwo: 6e en 7.
 
 <Timer :minuten="10" />
 
@@ -305,6 +303,8 @@ Wie bij controle 2, 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Daarna
 ---
 
 # Wat heb je in deze les geleerd?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 1. Je staat in H. Nog niet bezocht: B 4,5, D 1,0, F 3,6. Waar gaat de gulzige regel heen?
 2. Gulzig geeft 24, het beste is 30. Hoeveel procent van het beste?
@@ -322,7 +322,7 @@ layout: end
 
 # Is alles uit te rekenen?
 
-Volgende les: wat is rekenen
+Binnenkort: wat is rekenen?
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. We hebben gezien dat sommige problemen te veel werk zijn en dat je dan genoegen neemt met goed genoeg. Hoeveel werk het ook is, in principe kun je alle problemen die we zagen uitrekenen. Is dat altijd zo? Dat is een andere vraag, en daar gaat het volgende deel van het thema over. Ik beloof niets over de uitkomst.

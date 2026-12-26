@@ -89,6 +89,8 @@ Uitvoer: A 28.3, B 21.8, C 21.8, D 21.8, E 22.7, F 21.8, G 21.8, H 30.5, I 21.8.
 
 **d.** Maak de gulzige route vanaf elke stad en neem de kortste. Dat is n keer zoveel werk: bij 20 steden 20 × 380 = 7600 afstanden, nog steeds weinig. Het blijft een heuristiek: een garantie krijg je er niet mee.
 
+**e.** (extra) Er zijn meer oplossingen. Bijvoorbeeld `"E": [4, 4]`. De beste ronde is dan 22,0. De gulzige rondes zijn dan 25,7 tot 30,1: ook de kortste, vanaf H, is ongeveer 17% te lang. Controleer een andere oplossing door het programma te draaien: elke beginstad moet langer zijn dan de beste.
+
 ## Exit-ticket
 
 1. Naar D, op 1,0 (doel 1). Wie B of F kiest, kijkt niet naar de kleinste afstand.

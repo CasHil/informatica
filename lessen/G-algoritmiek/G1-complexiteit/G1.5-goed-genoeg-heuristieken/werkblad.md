@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________
 
+**Dit leer je.** Je vindt snel een goede oplossing, ook als alles proberen te lang duurt.
+
 Bij opdracht 1, 3 en 5 gebruik je de kaart en de afstandstabel. Een rekenmachine mag.
 
 ![De kaart met negen steden](kaart.svg)
@@ -47,56 +49,56 @@ De rugzak uit de vorige les mag hoogstens 10 kilo wegen.
 
 **a.** Vul de laatste kolom in: punten gedeeld door kilo, op twee decimalen.
 
-**b.** Neem steeds het voorwerp met de meeste punten per kilo, zolang het nog past. Welke voorwerpen neem je mee?
+**b.** Neem steeds het voorwerp met de meeste punten per kilo dat nog past. Schrijf de voorwerpen op: ........................................
 
-**c.** Hoeveel kilo en hoeveel punten heeft je rugzak?
+**c.** Tel je rugzak op: ........ kilo en ........ punten.
 
 > **Zo reken je uit hoe goed een uitkomst is.** Bij de rugzak zijn meer punten beter: uitkomst ÷ beste = hoeveel procent **van** het beste. Bij een ronde is korter beter: (uitkomst − beste) ÷ beste = hoeveel procent **langer** dan het beste.
 
-**d.** De beste rugzak heeft 30 punten. Hoeveel procent van het beste heb jij?
+**d.** De beste rugzak heeft 30 punten. Reken uit hoeveel procent van het beste jij hebt: ........
 
 ## Opdracht 3: de gulzige regel vanaf E
 
 Een regel die steeds de beste stap van dit moment kiest, heet een **gulzige regel**.
 
-**a.** Begin in E en ga steeds naar de dichtstbijzijnde stad waar je nog niet was. Schrijf de route op.
+**a.** Begin in E en ga steeds naar de dichtstbijzijnde stad waar je nog niet was. Schrijf de route op: E, ......................................, E
 
-**b.** Hoe lang is de ronde, met de terugweg naar E?
+**b.** Tel de lengte op, met de terugweg naar E: ........
 
-**c.** De beste ronde is 21,8. Hoeveel procent langer is jouw ronde?
+**c.** De beste ronde is 21,8. Reken uit hoeveel procent langer jouw ronde is: ........
 
 Een klasgenoot begint in H en komt uit op de route H, D, A, C, B, F, I, E, G, en terug naar H.
 
-**d.** Hoe lang is die ronde?
+**d.** Tel de lengte van die ronde op: ........
 
-**e.** Hoeveel procent langer is die ronde dan de beste?
+**e.** Reken uit hoeveel procent langer die ronde is dan de beste: ........
 
 ## Opdracht 4: van het beste of langer dan het beste?
 
-**a.** Vul de laatste kolom in.
+**a.** Vul de laatste kolom in. Schrijf een percentage met “van het beste” of “langer”.
 
 | Probleem | Regel | Uitkomst | Beste | Procent van het beste of procent langer? |
 | --- | --- | --- | --- | --- |
 | rugzak | meeste punten eerst | 24 punten | 30 punten | |
 | negen steden | gulzig vanaf A | 28,3 | 21,8 | |
 
-**b.** Bij 20 steden kan niemand alle rondes proberen. Je weet de beste dus niet. Hoe kun je dan toch iets zeggen over hoe goed je route is?
+**b.** Bij 20 steden kan niemand alle rondes proberen. Je weet de beste dus niet. Hoe kun je dan toch zeggen hoe goed je route is? Schrijf een of twee zinnen.
 
 ## Opdracht 5: kruisingen weghalen
 
 Teken de route van je klasgenoot uit opdracht 3 (H, D, A, C, B, F, I, E, G) op de kaart.
 
-**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Voorbeeld: kruisen in A, B, C, D, E, F de kanten B–C en E–F, dan keer je C, D, E om en krijg je A, B, E, D, C, F. Schrijf de nieuwe route op.
+**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Voorbeeld: kruisen in A, B, C, D, E, F de kanten B–C en E–F, dan keer je C, D, E om en krijg je A, B, E, D, C, F. Schrijf de nieuwe route op: ........................................
 
-**b.** Hoe lang is de nieuwe route?
+**b.** Tel de lengte van de nieuwe route op: ........
 
-**c.** In de nieuwe route kruisen E–I en F–B. Haal ook die kruising weg. Schrijf de route en de lengte op.
+**c.** In de nieuwe route kruisen E–I en F–B. Haal ook die kruising weg. Schrijf de route en de lengte op: ........................................
 
-**d.** Kruisen er nu nog kanten?
+**d.** Kijk of er nu nog kanten kruisen. Schrijf ja of nee: ........
 
-**e.** Hoeveel procent langer dan de beste (21,8) is deze route?
+**e.** Reken uit hoeveel procent langer dan de beste (21,8) deze route is: ........
 
-**f.** Wat zegt dit over een route zonder kruisingen?
+**f.** Schrijf in één zin wat dit zegt over een route zonder kruisingen.
 
 ## Opdracht 6: wanneer gaat gulzig mis? (vwo)
 
@@ -122,4 +124,24 @@ Je docent geeft je het bestand `rondes.py`. Open het in je programmeeromgeving. 
 
 **c.** Bij hoeveel beginsteden is de gulzige ronde even kort als de beste?
 
-**d.** Hoe kun je dit idee gebruiken bij 20 steden, zonder alle rondes te proberen?
+**d.** Leg uit hoe je dit idee gebruikt bij 20 steden, zonder alle rondes te proberen.
+
+**e.** (extra) Kun je één stad zo verplaatsen dat de gulzige regel vanaf élke stad te lang uitkomt? Verander de coördinaten in het programma. Schrijf de stad en haar nieuwe plek op.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek in de tabel de rij van de stad waar je bent. Ga naar de kolom van de volgende stad.
+- **Opdracht 1, hint 2.** Begin je som zo: A naar je eerste stad. Tel daarna elke stap erbij.
+- **Opdracht 2, hint 1.** Zet eerst een nummer bij elk voorwerp: 1 voor de meeste punten per kilo.
+- **Opdracht 2, hint 2.** De camera gaat als eerste. Hoeveel kilo is er dan nog over?
+- **Opdracht 3, hint 1.** Kijk in de rij van E. Welke stad heeft het kleinste getal?
+- **Opdracht 3, hint 2.** De eerste stap is E naar G. Streep E en G weg en kijk in de rij van G.
+- **Opdracht 4, hint 1.** Lees het kader bij opdracht 2. Zijn bij dit probleem meer of minder beter?
+- **Opdracht 5, hint 1.** Zoek in je route de twee kanten die kruisen. Welke steden liggen ertussen?
+- **Opdracht 5, hint 2.** Schrijf eerst H, D, A, C gewoon over. Welk stuk keer je daarna om?
+- **Opdracht 6, hint 1.** Reken eerst voor X, Y en Z de punten per kilo uit.
+- **Opdracht 6, hint 2.** Bij d en e deel je het aantal stappen door 10⁹. Dan heb je seconden.
+- **Opdracht 7, hint 1.** Kijk hoe regel 66 en 67 de route vanaf A maken en printen.
+- **Opdracht 7, hint 2.** Zet in je lus `route = gulzige_route(begin)`. Print daarna `begin` en de lengte.

@@ -9,7 +9,7 @@
         "uitleg": "Een route die langs alle steden gaat, elke stad één keer, en weer terugkomt bij de eerste stad. Hoe korter, hoe beter."
       }
     ],
-    "intro": "Een ronde gaat langs alle negen steden en komt terug bij het begin. Klik de steden aan in de volgorde van je ronde; boven de kaart zie je hoe lang hij is. Met **Toon de beste** zie je de kortste van alle 20 160 rondes.",
+    "intro": "Hoe kort kun jij de ronde maken? Klik de steden aan in jouw volgorde; boven de kaart zie je de lengte. Met **Toon de beste** zie je de kortste van alle 20 160 rondes.",
     "opdrachten": [
       {
         "vraag": "Maak drie verschillende rondes. Wat is je kortste lengte?",
@@ -40,7 +40,7 @@
         "uitleg": "Een route die langs alle steden gaat, elke stad één keer, en weer terugkomt bij het begin."
       }
     ],
-    "intro": "De gulzige regel: ga steeds naar de dichtstbijzijnde stad waar je nog niet was. Rechts staan de afstanden waaruit je kiest; de bovenste is de gekozen stad. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Kom je ver met steeds de dichtstbijzijnde stad? Rechts zie je de afstanden, de bovenste stad wint. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 9,
     "onderschriften": [
       "Je begint in stad A. De route is nog leeg, de lengte is 0.",
@@ -88,7 +88,7 @@
         "uitleg": "De ronde die je krijgt als je steeds naar de dichtstbijzijnde stad gaat die je nog niet had."
       }
     ],
-    "intro": "Elke staaf laat zien hoeveel van de 20 160 rondes ongeveer zo lang zijn: links de korte, rechts de lange. Klik op **Volgende** en zie waar de beste ronde, de gulzige ronde en het gemiddelde liggen.",
+    "intro": "Hoe goed is de gulzige ronde eigenlijk? Elke staaf telt de rondes die ongeveer zo lang zijn. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 3,
     "opdrachten": [
       {
@@ -120,7 +120,7 @@
         "uitleg": "Het stuk van de ronde tussen twee kruisende wegen andersom lopen. Dan verdwijnt de kruising en wordt de ronde korter."
       }
     ],
-    "intro": "Je begint met de gulzige ronde. Klik op **Volgende**: eerst zie je twee wegen die kruisen (dik en geel), dan de ronde zonder die kruising. Het getal rechts is de lengte.",
+    "intro": "Hoe maak je een ronde met kruisingen korter? Je ziet de gulzige ronde en haar lengte. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 6,
     "opdrachten": [
       {
@@ -153,7 +153,7 @@
         "uitleg": "Een regel die steeds kiest wat op dat moment het beste lijkt, zonder vooruit te denken. Dat is snel, maar niet altijd het beste."
       }
     ],
-    "intro": "Een rugzak van 10 kg en acht voorwerpen. De regel: neem steeds het voorwerp met de meeste punten, als het nog past. Klik op **Volgende** voor het volgende voorwerp.",
+    "intro": "Krijg je de beste rugzak met de meeste punten eerst? De rugzak kan 10 kg dragen. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 8,
     "onderschriften": [
       "De rugzak is leeg. Het voorwerp met de meeste punten komt eerst. Rechts staan het gewicht (van 10 kg) en de punten.",
@@ -197,7 +197,7 @@
         "uitleg": "Het aantal punten gedeeld door het gewicht: wat een voorwerp oplevert voor elke kilo."
       }
     ],
-    "intro": "Dezelfde rugzak van 10 kg, met een andere regel: neem steeds het voorwerp met de meeste punten per kilo, als het nog past. Klik op **Volgende** voor het volgende voorwerp.",
+    "intro": "Gaat het beter met punten per kilo? De rugzak en de voorwerpen zijn dezelfde. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 8,
     "onderschriften": [
       "De rugzak is leeg. De voorwerpen komen op volgorde van punten per kilo, het hoogste eerst.",
