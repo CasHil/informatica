@@ -38,7 +38,7 @@ def regel(temperatuur):
 
 | systeem | sensor | doel | actuator | proces |
 | --- | --- | --- | --- | --- |
-| de cruisecontrol van een auto | | | | |
+| de cruisecontrol van een auto (houdt de auto vanzelf op dezelfde snelheid) | | | | |
 | een lamp die het licht in een lokaal op één waarde houdt, ook als de zon schijnt | | | | |
 | een koelkast | | | | |
 

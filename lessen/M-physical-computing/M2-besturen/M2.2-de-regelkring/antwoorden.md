@@ -92,5 +92,5 @@ verwarming aan of uit gezet: 7 keer
 - Moment 1: B (de thermometer). Moment 2: Nee. Moment 3: 1, 1, 0, 0. Moment 4: C. Moment 5: D. Moment 6: B (1, koelen aan).
 - Exit-ticket:
   1. (R) Doel 1. Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer. Veelgemaakte fout: de onderdelen noemen zonder de terugkoppeling.
-  2. (T1) Doel 2. `regel(19.9)` is 1, `regel(20.0)` is 0. Veelgemaakte fout: bij 20,0 het antwoord 1 (`<` gelezen als "kleiner dan of gelijk aan").
+  2. (T1) Doel 2. `regel(18.0)` is 0, `regel(17.5)` is 1. Veelgemaakte fout: bij 18,0 het antwoord 1 (`<` gelezen als "kleiner dan of gelijk aan").
   3. (T2) Doel 3. De verwarming reageert traag: na het uitzetten warmt de kamer nog door, na het aanzetten koelt hij nog even af. Daarom schommelt de temperatuur om het doel. Veelgemaakte fout: "de regelaar maakt een fout" of "de temperatuur blijft precies op 20".

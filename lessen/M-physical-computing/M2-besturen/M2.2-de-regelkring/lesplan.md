@@ -5,7 +5,7 @@ Hoe houd je een kamer op 20 graden? Een vast schema werkt prima, tot er een raam
 | | |
 | --- | --- |
 | **Code** | M2.2 |
-| **Domein** | M Physical computing, subdomein M2 Ontwikkeling |
+| **Domein** | M Physical computing, subdomein M2 Besturen |
 | **Eindtermen** | M2 (fysieke systemen en processen modelleren met het oog op realtime besturing en daarmee een systeem bouwen dat ze bewaakt en bestuurt), M1 (sensor en actuator functioneel beschrijven als onderdelen van een kring) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
@@ -144,7 +144,7 @@ Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3b
 **Slide 15, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling? (doel 1; sensor, regelaar, actuator en de terugkoppeling)
-2. `DOEL` is 20. Wat geven `regel(19.9)` en `regel(20.0)`? (doel 2; 1 en 0)
+2. `DOEL` is 18. Wat geven `regel(18.0)` en `regel(17.5)`? (doel 2; 0 en 1)
 3. Waarom schommelt de temperatuur bij aan/uit regelen? (doel 3; de verwarming reageert traag)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 3 onder de 80%, laat dan aan het begin van M2.3 slide 10 van deze les nog eens zien. Is vraag 2 onder de 80%, laat dan `regel(20.1)` en `regel(19.99)` op het bord invullen.

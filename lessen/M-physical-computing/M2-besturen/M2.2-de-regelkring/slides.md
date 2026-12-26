@@ -3,7 +3,7 @@ theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "M2.2 De regelkring: meten, beslissen en bijsturen"
-info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
@@ -238,9 +238,9 @@ clicks: 1
 DOEL = 5
 
 def regel(temperatuur):
-    if temperatuur > DOEL:
-        return 1      # 1 = koelen
-    return 0
+    if temperatuur ... DOEL:
+        return ...      # koelen
+    return ...
 ```
 
 <Keuze :opties="['0, koelen uit', '1, koelen aan', '5', '7,2']" :goed="1" />
@@ -280,12 +280,12 @@ Thuis maakt havo opdracht 4, en vwo 3b, 3c, 4 en 5. Wie klaar is en een computer
 # Wat neem je mee uit deze les?
 
 1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling?
-2. DOEL is 20. Wat geven regel(19.9) en regel(20.0)?
+2. DOEL is 18. Wat geven regel(18.0) en regel(17.5)?
 3. Waarom schommelt de temperatuur bij aan/uit regelen?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer (doel 1). 2 regel(19.9) is 1 (aan), regel(20.0) is 0 (uit) (doel 2). 3 De verwarming reageert traag: de regelaar zet hem uit bij 20, maar de kamer warmt nog door, en andersom (doel 3).
+Antwoorden: 1 Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer (doel 1). 2 regel(18.0) is 0 (uit), regel(17.5) is 1 (aan) (doel 2). 3 De verwarming reageert traag: de regelaar zet hem uit bij 20, maar de kamer warmt nog door, en andersom (doel 3).
 Ik sorteer de briefjes na de les op vraag 3.
 -->
 
