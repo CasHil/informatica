@@ -21,7 +21,7 @@ Tel tien keer 0,1 bij elkaar op. Is dat 1? Volgens de computer niet helemaal. He
 Aan het eind van de les kan de leerling:
 
 1. de afwijking van een herhaalde optelling **berekenen** met `abs(som - verwacht)` (toepassen). Je ziet het aan die regel in het exit-ticket.
-2. **uitleggen** waarom `while t < grens` met een kommastap soms een ronde te veel draait (begrijpen). Je ziet het aan de uitleg waarom `while t < 0.8` negen keer draait.
+2. **uitleggen** waarom `while t < grens` met een kommastap soms een ronde te veel draait (begrijpen). Je ziet het aan de uitleg waarom `while t < 1.1` twaalf keer draait.
 3. een tijdlus **herschrijven** met een stapteller, `round(duur / dt)` en `for stap in range(...)`, zodat de fout niet oploopt (toepassen). Je ziet het aan de herschreven lus in het exit-ticket.
 
 De doelen komen op slide 6, nadat de klas zelf heeft gezien dat de fout veel sneller groeit dan het aantal stappen.
@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 8 | Een simulatie geeft 4,41 m en de meting is 4,9 m. Is dat de afwijking van vandaag? (ja of nee) | Nee | 1 | Zeg: vandaag meet je het verschil tussen een som en het getal dat het moet zijn |
 | 2 | 11 | Hoe vaak draait `while t < 0.8` met tijdstap 0,1? | C (9) | 2 | Terug naar slide 10, klik 8 |
 | 2b | 11 | Is één ronde van de lus hetzelfde als één seconde simulatietijd? (ja of nee) | Nee | 2 | Zeg: een ronde is één keer het blok; bij dt = 0,1 is dat een tiende seconde |
-| 3 | 14 | Welke lus telt bij elke grens goed? | B (`range(round(grens / dt))`) | 3 | Terug naar slide 13, noem de drie fouten |
+| 3 | 14 | Welke lus doet altijd het juiste aantal ronden? | B (`range(round(grens / dt))`) | 3 | Terug naar slide 13, noem de drie fouten |
 | 4 | 15 | Opdracht 1c: hoeveel ronden bij grens 0,5? | 5 | 2 | Opdracht 1c samen doen |
 
 Wat een fout antwoord betekent:
@@ -136,8 +136,8 @@ Begin bij wie bij controle 3 of 4 fout zat, met opdracht 1c en de tabel van `t` 
 **Slide 17, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
 1. Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent. (doel 1; goed: `abs(som - 100000.0)`)
-2. Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer? (doel 2; goed: de som wordt elke ronde afgerond, en na 8 ronden is `t` 0.7999999999999999, kleiner dan 0,8)
-3. Herschrijf die lus met een stapteller. (doel 3; goed: `for stap in range(round(0.8 / 0.1))` met `t = (stap + 1) * 0.1`)
+2. `while t < 1.1` met tijdstap 0,1 draait 12 keer. Hoe kan dat? (doel 2; goed: na 11 ronden is `t` 1.0999999999999999, kleiner dan 1,1, dus komt er een ronde bij)
+3. Herschrijf die lus met een stapteller. (doel 3; goed: `for stap in range(round(1.1 / 0.1))` met `t = (stap + 1) * 0.1`)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie alleen "kommagetallen zijn onnauwkeurig" schrijft, mist het oplopen. Heeft minder dan 80% vraag 2 goed, begin dan de volgende les met die leerlingen met de vraag hoeveel stappen er waren.
 

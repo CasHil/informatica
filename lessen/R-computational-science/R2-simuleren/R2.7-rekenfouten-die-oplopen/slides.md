@@ -87,7 +87,7 @@ layout: statement
 build: words
 ---
 
-# Tien keer zoveel stappen, <Marker>honderd keer</Marker> zoveel fout
+# In deze som: tien keer zoveel stappen, ongeveer <Marker>honderd keer</Marker> zoveel fout
 
 <!--
 ONTDEKKEN (0:11). De ontdekking in één zin, net door de klas gevonden. Het is een ruwe regel: in deze som was de factor bij tien keer meer stappen steeds tussen 70 en 180.
@@ -254,7 +254,7 @@ Eén ding blijft: t zelf is niet perfect (0.30000000000000004 bij stap 3). Maar 
 clicks: 1
 ---
 
-# Welke lus telt bij elke grens goed?
+# Welke lus doet altijd het juiste aantal ronden?
 
 <Keuze :opties="['while t < grens: t = t + dt', 'for stap in range(round(grens / dt))', 'for stap in range(int(grens / dt))', 'while t != grens: t = t + dt']" :goed="1" />
 
@@ -303,12 +303,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe
 # Wat neem je mee uit deze les?
 
 1. Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent.
-2. Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer?
+2. `while t < 1.1` met tijdstap 0,1 draait 12 keer. Hoe kan dat?
 3. Herschrijf die lus met een stapteller.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
-Antwoorden: 1) abs(som - 100000.0). Doel 1. 2) De som rondt elke stap af en na 8 stappen is t 0.7999999999999999, kleiner dan 0,8: een ronde extra. Doel 2. 3) for stap in range(round(0.8 / 0.1)): met t = (stap + 1) * 0.1. Doel 3.
+Antwoorden: 1) abs(som - 100000.0). Doel 1. 2) Na 11 ronden is t 1.0999999999999999, kleiner dan 1,1. Dus komt er een ronde bij. Doel 2. 3) for stap in range(round(1.1 / 0.1)): met t = (stap + 1) * 0.1. Doel 3.
 Ik sorteer de briefjes na de les op vraag 2 en noteer het percentage per antwoord.
 -->
 

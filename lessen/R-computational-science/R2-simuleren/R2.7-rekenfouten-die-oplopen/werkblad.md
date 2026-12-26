@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je zoekt uit of de computer goed rekent als je hem heel vaak laat optellen.
 
-> **De afwijking meten.** `abs(x)` geeft x zonder min-teken: `abs(-3)` is 3. Met `abs(som - 100.0)` meet je hoe ver `som` naast 100.0 zit, aan welke kant ook. Dat verschil heet de afwijking.
+> **De afwijking meten.** `abs(x)` geeft x zonder min-teken: `abs(-3)` is 3. Met `abs(som - 100.0)` meet je hoe ver `som` naast 100.0 zit, aan welke kant ook. Dat verschil, zonder plus of min, heet hier de afwijking.
 
 ## Opdracht 1: tel de ronden van een lus
 
@@ -70,7 +70,7 @@ for i in range(1, 21):
         print(grens, ronden, "verwacht", i)
 ```
 
-a. Voorspel welke grenzen worden geprint. Draai het programma en schrijf de uitvoer op.
+a. Voorspel welke grenzen worden geprint (`!=` betekent: is niet gelijk aan). Draai het programma en schrijf de uitvoer op.
 
 ..........................................
 
@@ -90,7 +90,7 @@ c. Leg uit waarom het aantal stappen nu bij elke grens klopt.
 
 ..........................................
 
-d. Wat gebeurt er met `while t != 1.0:` in plaats van `while t < 1.0:`? Leg het uit met de tabel van opdracht 1 (`!=` betekent: is niet gelijk aan). Draai het alleen met een noodrem, zodat de lus stopt na 20 ronden: `while t != 1.0 and ronden < 20:`. Tel `ronden` mee, zoals in het programma hierboven.
+d. Wat gebeurt er met `while t != 1.0:` in plaats van `while t < 1.0:`? Leg het uit met de tabel van opdracht 1. Draai het alleen met een noodrem, zodat de lus stopt na 20 ronden: `while t != 1.0 and ronden < 20:`. Tel `ronden` mee, zoals in het programma hierboven.
 
 ..........................................
 
@@ -197,12 +197,12 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Bij b: verander steeds twee getallen, die in `range` en die in de laatste regel.
 - **Opdracht 2, hint 2.** Bij c: deel de afwijking bij 10 000 door die bij 100.
 - **Opdracht 3, hint 1.** Bij a: kijk in de tabel van opdracht 1 naar de getallen met veel cijfers.
-- **Opdracht 3, hint 2.** Bij c: wat geeft `0.3 / 0.1`? En wat doet `round` daarmee?
+- **Opdracht 3, hint 2.** Bij c: print `0.3 / 0.1` met en zonder `round`. Vergelijk de twee.
 - **Opdracht 3, hint 3.** Bij d: zoek 1.0 in de tabel van opdracht 1.
 - **Opdracht 4, hint 1.** Bij b: de regel met `tijd` en de regel met `while` heb je niet meer nodig.
 - **Opdracht 4, hint 2.** Bij d: trek de twee afstanden af. Deel het verschil door de afstand van b.
 - **Opdracht 5, hint 1.** Bij a: voeg de regels één voor één toe en kijk welke regel wat print.
-- **Opdracht 5, hint 2.** Bij e: hoeveel kaarten blijven er over voor het eentje?
+- **Opdracht 5, hint 2.** Bij e: hoeveel kaarten heb je al nodig voor het grote getal alleen?
 - **Opdracht 6, hint 1.** Bij a: vergelijk in elke regel de twee getallen achter `dt`.
-- **Opdracht 6, hint 2.** Bij b: kun je 0,5 en 0,25 maken met losse kaarten?
+- **Opdracht 6, hint 2.** Bij b: maak 0,5, 0,25 en 0,1 met kaarten. Wat gaat bij de laatste anders?
 - **Opdracht 7, hint 1.** Zet de lus van opdracht 6 in een `for n in range(1, 31):` en print alleen de foute n.

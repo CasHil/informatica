@@ -5,8 +5,8 @@ Alle uitkomsten zijn nagerekend met Python 3.15.
 ## Exit-ticket
 
 1. (T1) Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent. Doel 1. Goed: `abs(som - 100000.0)`. Veelgemaakte fouten: `som - 100000.0` zonder `abs` (kan negatief zijn), of `som == 100000.0` (een vergelijking, geen afwijking).
-2. (T2) Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer? Doel 2. Goed: de som wordt elke ronde afgerond, en na 8 ronden is `t` 0.7999999999999999, kleiner dan 0,8. Veelgemaakte fouten: "kommagetallen zijn onnauwkeurig" (het oplopen ontbreekt), of "acht keer, want 0,8 gedeeld door 0,1" (rekent op papier).
-3. (T2) Herschrijf die lus met een stapteller. Doel 3. Goed: `for stap in range(round(0.8 / 0.1))` met `t = (stap + 1) * 0.1`. Veelgemaakte fouten: `int` in plaats van `round` (kapt af), of `while t != 0.8` (de lus stopt dan niet).
+2. (T2) `while t < 1.1` met tijdstap 0,1 draait 12 keer. Hoe kan dat? Doel 2. Goed: na 11 ronden is `t` 1.0999999999999999, kleiner dan 1,1. Dus komt er een ronde bij. Veelgemaakte fouten: "kommagetallen zijn onnauwkeurig" (het oplopen ontbreekt), of "elf keer, want 1,1 gedeeld door 0,1" (rekent op papier).
+3. (T2) Herschrijf die lus met een stapteller. Doel 3. Goed: `for stap in range(round(1.1 / 0.1))` met `t = (stap + 1) * 0.1`. Veelgemaakte fouten: `int` in plaats van `round` (kapt af), of `while t != 1.1` (de lus stopt dan niet).
 
 ## Opdracht 1
 
