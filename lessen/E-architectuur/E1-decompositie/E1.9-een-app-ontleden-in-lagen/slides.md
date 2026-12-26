@@ -12,7 +12,7 @@ layout: cover
 Wat gebeurt er als je op je rooster tikt?
 
 <!--
-Les E1.9, de laatste les van E1. Vorige les: het web, client, server en HTTP (E1.8). Volgende les: wat kan er misgaan (E2.1).
+Les E1.9, de laatste les van E1. Vorige les: hoe een website op je scherm komt (E1.8). Volgende les: wat kan er misgaan (E2.1).
 Klaarleggen: de tien kaartjes (één set per tweetal, vooraf geknipt en door elkaar), werkblad E1.9, wisbordjes, briefjes voor het exit-ticket.
 -->
 
