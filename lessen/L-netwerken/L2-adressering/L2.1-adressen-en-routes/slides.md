@@ -308,7 +308,7 @@ layout: end
 
 # Hoe komt een naam aan een adres?
 
-Volgende les: namen zoeken met DNS
+Volgende les: DNS, van een naam naar een IP-adres
 
 <!--
 AFSLUITING (0:49). Vooruitblik op L2.2. Niemand typt 203.0.113.80 in. Je typt een naam. Hoe weet je telefoon welk adres erbij hoort, als er niet één telefoonboek is?
