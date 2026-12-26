@@ -109,7 +109,9 @@ getallen = [1, 2, 3, 4, 5, 6]
 print(som(kwadrateer(alleen_even(getallen))))   # 56
 ```
 
-Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 36]`, `som` geeft 56. De functies werken van binnen naar buiten: wat je het laatst schrijft, werkt het eerst. Omdat alle drie zuiver zijn, kun je elke functie apart testen en ze zonder verrassingen aan elkaar koppelen.
+**a.** (T2) Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 36]`, `som` geeft 56. De functies werken van binnen naar buiten: wat je het laatst schrijft, werkt het eerst. Omdat alle drie zuiver zijn, kun je elke functie apart testen en ze zonder verrassingen aan elkaar koppelen.
+
+**b.** (I) Nee, de uitkomst blijft 56. `alleen_even(kwadrateer(getallen))` geeft ook `[4, 16, 36]`. Het geldt voor alle gehele getallen: het kwadraat van een even getal is even, en dat van een oneven getal is oneven. Omwisselen mag dus hier, maar niet bij elke twee functies.
 
 ## Exit-ticket
 

@@ -85,16 +85,9 @@ Lieten de briefjes van J1.1 zien dat veel leerlingen een paradigma voor een taal
 
 **Slide 12, 5 minuten.** `met_extra` geeft een nieuwe lijst terug in plaats van de oude te veranderen. Eén klik per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "`a` is de lijst `[1, 2]`. Eén naamkaartje, één rij vakjes." |
-| 2 | "Ik roep `met_extra` aan. `lijst` hangt aan dezelfde rij, en `getal` is 3. Nu zijn er twee namen aan één rij." |
-| 3 | "`lijst + [getal]` maakt een nieuwe rij met 1, 2, 3. De oude rij blijft zoals hij was. `nieuwe` hangt aan de nieuwe rij." |
-| 4 | "`return nieuwe`: de functie is klaar en de kaartjes van de functie verdwijnen. `b` hangt aan de nieuwe rij, `a` nog aan de oude." |
-| 5 | "`print(a)`: `[1, 2]`. Niets veranderd." |
-| 6 | "`print(b)`: `[1, 2, 3]`. De uitkomst is nieuw." |
+De zinnen per klik staan in de notities.
 
-Kan de klas niet zeggen aan welke rij `a` hangt, zet de klik dan terug en laat een leerling die rij aanwijzen. Slotzin: "Een zuivere functie maakt nieuwe waarden en verandert er geen."
+Slotzin: "Een zuivere functie maakt nieuwe waarden en verandert er geen."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -170,7 +163,7 @@ Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zu
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 16: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 3.
+- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 3. Wie thuis geen computer heeft, schrijft de code op papier.
 - Slide 4 en 12 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
