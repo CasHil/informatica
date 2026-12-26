@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Het eerste en de rest.** Met `lijst[0]` pak je het eerste getal van een lijst. Met `lijst[1:]` pak je de rest: alles na het eerste, als nieuwe lijst. De oude lijst blijft zoals hij was. `[4][1:]` is `[]`, de lege lijst.
-
-> **Kaders.** Elke aanroep van een functie krijgt een eigen **kader**: een stukje geheugen met eigen vakjes, zoals een eigen `lijst`. Roept een functie zichzelf aan, dan komt er een nieuw kader bovenop. Het oude kader wacht tot het antwoord terugkomt.
+**Dit leer je.** Je leert een nieuwe manier om iets te herhalen, zonder lus.
 
 ## Ontdekken: tel de rij op zonder iets door te krassen
 
@@ -27,6 +25,10 @@ Vier leerlingen staan op een rij: Sam heeft het kaartje 3, Noor 1, Daan 4 en Yar
 **d.** Stel dat de lege stoel 5 zegt in plaats van 0. Wat zegt Sam dan?
 
 **e.** Waarom moet de som van niemand 0 zijn?
+
+> **Het eerste en de rest.** Met `lijst[0]` pak je het eerste getal van een lijst. Met `lijst[1:]` pak je de rest: alles na het eerste, als nieuwe lijst. De oude lijst blijft zoals hij was. `[4][1:]` is `[]`, de lege lijst.
+
+> **Kaders.** Elke aanroep van een functie krijgt een eigen **kader**: een stukje geheugen met eigen vakjes, zoals een eigen `lijst`. Roept een functie zichzelf aan, dan komt er een nieuw kader bovenop. Het oude kader wacht tot het antwoord terugkomt.
 
 ## Opdracht 1: maak aantal(lijst) af
 
@@ -172,8 +174,33 @@ Welk vakje van de lus zit in `som_acc` als parameter in de aanroep?
 
 Schrijf `maximum(lijst)`: het grootste getal van een lijst die niet leeg is, zonder lus en zonder `max` over de hele lijst. Tip: het basisgeval is een lijst met één getal. In de stap mag je `max(a, b)` van twee getallen gebruiken.
 
+**a.** Schrijf de functie en test haar met `maximum([4, 9, 2])`.
+
+**b.** Iemand neemt als basisgeval de lege lijst, met `return 0`. Bestaat er een lijst waarbij dat een fout antwoord geeft? Schrijf een voorbeeld op.
+
+**c.** Je kunt de lijst ook in twee helften delen. Het grootste getal is dan de grootste van twee antwoorden. Bij acht getallen is `lijst[:4]` de eerste helft en `lijst[4:]` de tweede. Hoeveel kaders liggen er bij acht getallen hoogstens tegelijk op de stapel? En bij jouw functie van a?
+
 ## Controleer jezelf
 
 - Kan ik bij een recursieve functie aanwijzen wat het basisgeval is en wat de stap?
 - Kan ik uitleggen wat er mis gaat als het basisgeval ontbreekt, en wat als de lijst niet kleiner wordt?
 - Kan ik van een lus met een totaal zeggen wat het basisgeval wordt?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de rij `aantal([])` in de tabel. Hoeveel elementen tel je daar?
+- **Opdracht 1, hint 2.** Stel dat de buur de rest al heeft geteld. Wat tel jij er zelf bij?
+- **Opdracht 2, hint 1.** Welke rij in de tabel weet zijn antwoord zonder iets te vragen?
+- **Opdracht 2, hint 2.** Begin onderaan: `som([])` geeft 0. Dus `som([1])` geeft 1 + 0.
+- **Opdracht 3, hint 1.** Schrijf de aanroepen onder elkaar. Wordt de lijst steeds kleiner?
+- **Opdracht 3, hint 2.** Kom je bij de lege lijst uit? Kijk wat de functie daar doet.
+- **Opdracht 4, hint 1.** Kijk naar `som`. Wat moet anders als je gaat vermenigvuldigen?
+- **Opdracht 4, hint 2.** Bij b geeft een lege lijst een lege lijst terug: `return []`.
+- **Opdracht 5, hint 1.** Stel dat de rest al is omgekeerd. Waar komt het eerste teken?
+- **Opdracht 5, hint 2.** Voor `"ab"` heb je eerst `"b"` nodig en daarna `"a"`.
+- **Opdracht 6, hint 1.** Schrijf per aanroep op wat er in `lijst` en in `totaal` staat.
+- **Opdracht 6, hint 2.** De tweede aanroep is `som_acc([1, 4], 3)`.
+- **Opdracht 7, hint 1.** Wat is het grootste getal van een lijst met alleen 5?
+- **Opdracht 7, hint 2.** Vergelijk in de stap `lijst[0]` met het grootste getal van de rest.

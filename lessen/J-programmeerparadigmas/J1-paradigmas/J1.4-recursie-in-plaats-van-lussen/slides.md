@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Al
 layout: cover
 ---
 
-# Herhalen zonder lus
+# Recursie in plaats van lussen
 
-Recursie
+Kun je herhalen zonder lus?
 
 <!--
 Les J1.4. Vorige les: J1.3 Functies als waarde (map, filter, reduce). Volgende les: J1.5 Objectgeoriënteerd.
@@ -40,7 +40,6 @@ Tweede ophaalvraag mondeling, uit het dagelijks leven: "Je legt borden op een st
 
 ---
 layout: statement
-build: lines
 ---
 
 # Tel de rij op. Niemand mag iets doorkrassen.
@@ -92,9 +91,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Naspelen: kaders tekenen, uitkomst voorspellen
-- Invullen: basisgeval en stap, fouten benoemen
-- Vergelijken: lus en recursie, wat verandert
+- Recursie naspelen door kaders te tekenen
+- Zo'n functie afmaken en fouten vinden
+- Zeggen wat anders is dan bij een lus
 
 </Stagger>
 
@@ -166,10 +165,12 @@ const stappen = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:22). Eén nieuw idee: een functie mag zichzelf aanroepen, en elke aanroep krijgt een eigen kader met een eigen lijst.
-Ik speel de computer. Bij elke klik hoort één denkstap, en de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de waarden van lijst hardop. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
-Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. De lijst [3, 1] is niet weg: hij ligt eronder.
-Na klik 6: drie kaders, drie vakjes lijst. Dat zijn Sam, Noor en de lege stoel.
-Vóór klik 9 en 10 vraag ik: "Naar welk kader ga ik terug? Wat is lijst daar?" De klas rekent mee.
+Ik speel de computer. Bij elke klik hoort één denkstap: ik lees de zin onder de code hardop voor. Ik loop de code regel voor regel na en noem de waarden van lijst hardop. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
+Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. Ik vraag: "Weet dit kader het antwoord al?" Nee. De lijst [3, 1] is niet weg: hij ligt eronder.
+Na klik 6: drie kaders, drie vakjes lijst, drie waarden. "Dat zijn de leerlingen die stonden te wachten: Sam, Noor en de lege stoel."
+Vóór klik 9 en 10 vraag ik: "Naar welk kader ga ik terug? Wat is lijst daar?" De klas rekent mee. Bij klik 9 zeg ik: "Op de plek van som([]) staat 0." Bij klik 10: "Op de plek van som([1]) staat 1."
+Na klik 11: "De vragen gingen de stapel op, de antwoorden kwamen terug. Veranderde er een vakje? Nee."
+Kan de klas niet zeggen in welk kader ik ben, dan zet ik de klik terug en laat ik een leerling het kader aanwijzen.
 De klas let op de stapel kaders, en een leerling verklaart waarom het kader met [3, 1] blijft liggen. Ik wijs erop wat er niet gebeurt: in geen enkel kader verandert een vakje. Elk kader krijgt zijn lijst één keer en geeft één keer iets terug.
 -->
 
@@ -376,11 +377,7 @@ Heeft minder dan 80% het goed, maak dan de tabel van opdracht 1c samen af op het
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Huiswerk basisroute: 2b, 3c en 4a. Verdiepingsroute: 4, 5 en 6. Klaar? Begin aan je huiswerk.
-
-</div>
+Thuis basisroute: 2b, 3c en 4a. Verdiepingsroute: 4, 5 en 6. Klaar? Begin aan je huiswerk.
 
 <Timer :minuten="7" />
 

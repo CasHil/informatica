@@ -82,7 +82,7 @@ Valt de ophaalvraag tegen, speel de lus dan op het bord na met een vakje `totaal
 
 Dan de nieuwe regel: niets doorkrassen, geen tussentotaal, en iedereen mag alleen zijn buur rechts iets vragen. Vraag de eerste leerling: "Wat is de som van de hele rij?" Tweetallen bedenken wat iedereen zegt (werkblad Ontdekken a en b); daarna spreken de vier leerlingen het uit. Komt niemand op het idee, vraag dan: "Wat kan Sam zelf weten? Wat moet hij aan Noor vragen?"
 
-**Slide 4, 3 minuten.** Dezelfde rij in beeld. Laat de klas per klik het getal zeggen en vraag wie als eerste het antwoord weet: de lege stoel. Vraag bij klik 5: "Waarom zegt de lege stoel niet 1?"
+**Slide 4, 3 minuten.** Dezelfde rij in beeld. Laat de klas per klik het getal zeggen en vraag wie als eerste het antwoord weet: de lege stoel. Vraag bij klik 5: "Waarom zegt de lege stoel niet 1?" Bespreek mondeling Ontdekken c, d en e van het werkblad.
 
 **Slide 5, 1 minuut.** De ontdekking in één zin, en de naam: recursie. Zeg tot hier de woorden recursie en basisgeval niet. Vraag vwo-leerlingen die dit uit D1.28 kennen om niets te verklappen.
 
@@ -96,21 +96,7 @@ Dan de nieuwe regel: niets doorkrassen, geen tussentotaal, en iedereen mag allee
 
 **Slide 8, 6 minuten.** Speel de computer bij `som([3, 1])`, één klik per denkstap. Stel bij elk kader twee vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?"
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "def: ik onthoud de naam som. Dat regel 4 die naam gebruikt, mag: ik voer het blok nog niet uit." |
-| 2 | 6 | "Een aanroep: bladwijzer bij regel 6, een kader, `lijst` is [3, 1]. Dit is Sam." |
-| 3 | 2 | "Is `lijst` leeg? Nee. Regel 3 sla ik over." |
-| 4 | 4 | "3 plus som van de rest, [1]. Weet dit kader het antwoord? Nee. Bladwijzer bij regel 4 en een nieuw kader bovenop. Het kader met [3, 1] wacht eronder." |
-| 5 | 2 | "Dezelfde functie, een ander kader: `lijst` is [1]. Leeg? Nee." |
-| 6 | 4 | "1 plus som van de rest. Een derde kader: `lijst` is []. Drie kaders, drie vakjes `lijst`, drie waarden." |
-| 7 | 2 | "Is `lijst` leeg? Ja." |
-| 8 | 3 | "Dit kader hoeft niemand iets te vragen: het geeft 0 terug. Dit is de lege stoel." |
-| 9 | 4 | "Naar welk kader ga ik terug? Het bovenste kader verdwijnt. Op de plek van som([]) staat 0. 1 plus 0 is 1." |
-| 10 | 4 | "Terug in het kader met [3, 1]. Op de plek van som([1]) staat 1. 3 plus 1 is 4." |
-| 11 | 6 | "Het laatste kader verdwijnt. Op de plek van de aanroep staat 4. Dat print ik." |
-
-Zeg na klik 6: "Dit zijn de leerlingen die stonden te wachten." Zeg na klik 11: "De vragen gingen de stapel op, de antwoorden kwamen terug. Veranderde er een vakje? Nee." Kan de klas niet zeggen in welk kader je bent, zet de klik dan terug en laat een leerling het kader aanwijzen.
+De zinnen per klik staan in de notities. Kan de klas niet zeggen in welk kader je bent, zet de klik dan terug.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -143,7 +129,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 3. Hoe lang: zeven minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
 5. Het werk: jij kijkt mee. Huiswerk is voor de basisroute 2b, 3c en 4a, voor de verdiepingsroute 4, 5 en 6.
-6. Klaar: opdracht 7.
+6. Klaar: begin aan je huiswerk; opdracht 7 is extra.
 
 Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
 
@@ -160,7 +146,7 @@ Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
 | 6 | verdieping | De uitkomst als parameter meegeven | niet | huiswerk |
 | 7 | synthese | `maximum` zonder `max` over de hele lijst | extra | extra |
 
-Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten, op de computer. Wat je vaak ziet: de tabel van onder naar boven invullen, bij 3b niet zien dat `[1:]` ontbreekt, bij 3c de uitkomst niet narekenen. Vraag dan: "Teken de kaders. Welk kader is als eerste klaar?"
+Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten, op de computer. Wie thuis geen computer heeft, schrijft de functies op papier en test ze later op school. Wat je vaak ziet: de tabel van onder naar boven invullen, bij 3b niet zien dat `[1:]` ontbreekt, bij 3c de uitkomst niet narekenen. Vraag dan: "Teken de kaders. Welk kader is als eerste klaar?"
 
 ## Afsluiting (exit-ticket)
 
@@ -198,8 +184,8 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één rec
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, niet eerder. Tot slide 5 doen ze alleen Ontdekken.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Vier kaartjes met 3, 1, 4 en 2, een stoel en bordruimte voor het spel op slide 3.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4 tot en met 7. Ontdekken en opdracht 1 tot en met 3 zijn op papier.
 - De foutmeldingen op slide 11 en 12 zijn die van Python 3.11 en nieuwer. Tot en met 3.10 staat er achter `RecursionError` soms nog iets als ` in comparison`. De grens is standaard 1000 kaders; in Thonny kan hij iets lager zijn.

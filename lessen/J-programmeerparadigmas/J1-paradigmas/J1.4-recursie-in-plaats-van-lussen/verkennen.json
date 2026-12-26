@@ -13,7 +13,7 @@
         "uitleg": "Het antwoord als je getallen bij elkaar optelt. De som van 3, 1 en 4 is 8."
       }
     ],
-    "intro": "Vier leerlingen staan in een rij, elk met een getal, en achter de rij staat een lege stoel. Iedereen kent alleen zijn eigen getal en vraagt zijn buur: wat is de som van de rest? Klik op **Volgende** om de vragen naar rechts te sturen en de antwoorden terug te zien komen.",
+    "intro": "Wie in de rij weet als eerste zijn antwoord? Je ziet vier leerlingen met elk een getal, en een lege stoel. Klik op **Start**, daarna op **Volgende**, en volg de vragen.",
     "onderschriften": [
       "Vier leerlingen met de getallen 3, 1, 4 en 2, en een lege stoel. Je wilt de som van alle getallen weten. Iedereen kent alleen zijn eigen getal en praat alleen met zijn buur rechts.",
       "Sam heeft het getal 3 en vraagt aan Noor: wat is de som van de rest? Sam kan pas antwoorden als Noor antwoordt, dus Sam wacht.",
@@ -143,7 +143,7 @@
         "uitleg": "Een merkteken op de regel waar een functie is aangeroepen. Als de functie klaar is, gaat het programma daar verder."
       }
     ],
-    "intro": "Als een functie zichzelf aanroept, krijgt elke aanroep een eigen kader met eigen vakjes, en de kaders komen op elkaar te liggen. Links staat de functie `som` met de regel die nu draait, rechts het geheugen. Klik op **Volgende** en let op de stapel kaders.",
+    "intro": "Hoeveel kaders liggen er tegelijk op elkaar? Links draait de functie `som`, rechts zie je het geheugen. Klik op **Start** en let op de stapel.",
     "opdrachten": [
       {
         "vraag": "Klik tot de functie voor de tweede keer wordt aangeroepen. Wat is er veranderd in het geheugen?",
@@ -182,7 +182,7 @@
         "uitleg": "Het kleinste geval, waarvan je het antwoord al weet, zoals de lege lijst. Daar stopt de recursie."
       }
     ],
-    "intro": "De som van een lijst kun je met een lus en met recursie uitrekenen. Links staat de versie met een lus, rechts de recursieve versie. Klik op **Volgende**: de regels die bij elkaar horen, lichten tegelijk geel op, met één zin eronder.",
+    "intro": "Welk deel van de lus zie je terug in recursie? Links staat een lus, rechts recursie. Klik op **Start** en kijk welke regels samen geel worden.",
     "opdrachten": [
       {
         "vraag": "Welke regel in de lus hoort bij het basisgeval van de recursie (regel 2 en 3 rechts)?",
