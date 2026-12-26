@@ -3,7 +3,7 @@
     "component": "Stroken",
     "slug": "opdrachten-in-volgorde",
     "titel": "Opdrachten in volgorde",
-    "intro": "Links staan vijf `print`-opdrachten door elkaar. Klik ze aan in de volgorde die jij wilt: de eerste komt bovenaan het programma. Klik op **Voer uit** en kijk wat er op het scherm komt.",
+    "intro": "Wat doet de computer met jouw volgorde? Klik de opdrachten aan, de eerste komt bovenaan. Klik dan op **Voer uit**.",
     "begrippen": [
       {
         "term": "print",
@@ -35,7 +35,7 @@
     "dia": 10,
     "slug": "print-met-een-komma",
     "titel": "print met een komma",
-    "intro": "Links staat een programma van drie regels, rechts wat er op het scherm komt. Klik op **Volgende**: de computer voert dan één regel uit. Let op de uitvoer en de zin eronder.",
+    "intro": "Wat verandert een komma op het scherm? Links staat het programma. Klik op **Start** en kijk naar de uitvoer.",
     "begrippen": [
       {
         "term": "Uitvoer",
@@ -48,7 +48,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Wat zet regel 1, `print(\"Ik ben\", \"Sam\")`, op het scherm? Voorspel het en klik dan op **Volgende**.",
+        "vraag": "Wat zet regel 1, `print(\"Ik ben\", \"Sam\")`, op het scherm? Voorspel het en klik dan op **Start**.",
         "antwoord": "`Ik ben Sam`: één regel, met een spatie tussen de twee stukken. De komma en de aanhalingstekens staan er niet."
       },
       {
@@ -66,7 +66,7 @@
     "component": "FoutLezen",
     "slug": "een-foutmelding-lezen",
     "titel": "Een foutmelding lezen",
-    "intro": "In regel 2 ontbreekt een aanhalingsteken. Rechts staat de foutmelding die Python dan geeft. Klik op **Volgende**: bij elke stap licht een ander stuk van de melding op.",
+    "intro": "Wat vertelt een foutmelding je? Je ziet een programma met een fout. Klik op **Start** en volg de gele stukken.",
     "begrippen": [
       {
         "term": "Aanhalingstekens",
@@ -84,7 +84,7 @@
       },
       {
         "vraag": "Regel 1, `print(\"Klop klop.\")`, is in orde. Komt `Klop klop.` op het scherm?",
-        "antwoord": "Nee, het scherm blijft leeg. Python ziet de fout al voordat hij iets uitvoert, dus ook regel 1 draait niet."
+        "antwoord": "Nee, het scherm blijft leeg. Python ziet de fout al voordat hij iets uitvoert, dus ook regel 1 wordt niet uitgevoerd."
       },
       {
         "vraag": "Wat doet het pijltje `^` in de melding?",
@@ -98,7 +98,7 @@
     "dia": 15,
     "slug": "commentaar",
     "titel": "Commentaar met een hekje",
-    "intro": "Met een hekje (`#`) schrijf je commentaar: de computer slaat alles vanaf het hekje tot het eind van de regel over. Klik op **Volgende** en let op welke regels iets op het scherm zetten.",
+    "intro": "Welke regels zetten iets op het scherm? Let op het hekje (`#`). Klik op **Start**.",
     "begrippen": [
       {
         "term": "Commentaar",

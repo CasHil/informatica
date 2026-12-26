@@ -1,4 +1,4 @@
-# Lesplan O1.3: Mikken en kiezen: de wetten van Fitts en Hick
+# Lesplan O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick
 
 Tien seconden zo snel mogelijk heen en weer tikken met je pen, op vier verschillende borden. Welk bord gaat het snelst? Tweetallen voorspellen het eerst en meten het dan. Ver weg en smal blijkt dubbel lastig. De leerlingen gebruiken dat om knoppen op een betere plek te zetten en voorspellen ook hoeveel tijd het kost als je iemand meer keuzes geeft.
 
@@ -10,8 +10,8 @@ Tien seconden zo snel mogelijk heen en weer tikken met je pen, op vier verschill
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O1.2 Geheugen en aandacht |
-| **Volgende les** | O1.4 Ontwerpen voor iedereen |
+| **Vorige les** | O1.2 Geheugen en aandacht van de gebruiker |
+| **Volgende les** | O1.4 Toegankelijk ontwerpen voor iedereen |
 | **Voorkennis** | model, biologisch en cognitief model (O1.1); werkgeheugen en brokken (O1.2); "elke verdubbeling is één halvering erbij" bij binair zoeken (B1.3; vwo kent daar ook log2); regel 5 van de vuistregels, foutpreventie (F1.2) |
 
 Er is geen computer nodig. Havo vergelijkt met de verhouding D : W, vwo rekent ook met de logaritme.
@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 
 1. met de wet van Fitts **voorspellen** welk van twee doelen sneller te raken is (toepassen). Havo rekent met D : W, vwo ook met ID = log2(D/W + 1). Je laat het zien door van twee doelen D : W uit te rekenen en het snelste aan te wijzen.
 2. een ontwerp **verbeteren** door afstand en grootte van een doel aan te passen en de rand van het scherm te gebruiken (toepassen). Je laat het zien door op te schrijven wat je verandert en waarom een doel aan de rand makkelijk te raken is.
-3. met de wet van Hick **voorspellen** hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien voor 8 naar 16 opties.
+3. met de wet van Hick **voorspellen** hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien door de tijd na een verdubbeling te voorspellen.
 
 De doelen komen pas op slide 6, na de tikproef: de klas meet eerst zelf dat ver en klein tijd kost. Fitts is een model van bewegen (biologisch), Hick een model van kiezen (cognitief).
 
@@ -69,8 +69,8 @@ Vraag daarna mondeling: "Bij binair zoeken wordt de lijst twee keer zo lang. Hoe
 
 **Slides 3 en 4, 9 minuten.** Vier borden met twee vlakken: breed (30 mm) of smal (5 mm), dichtbij (60 mm tussen de middens) of ver (180 mm). Ze staan op `tikbladen.svg`.
 
-1. De klas zet op papier de borden op volgorde, van snel naar traag. Niemand zegt het hardop.
-2. Tweetallen tikken tien seconden om en om, een stip per tik. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt "start" en "stop".
+1. De klas zet op het tikblad de borden op volgorde, van snel naar traag. Niemand zegt het hardop.
+2. Tweetallen tikken tien seconden om en om, een stip per tik. Scores schrijven ze op het tikblad. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt "start" en "stop".
 3. Vul op slide 4 de gemiddelden van de klas in. Geen tijd? Klik op **Voorbeeld**.
 
 Vraag: "Klopt je voorspelling? Wat kost meer: smaller of verder?" Een leerling legt uit waarom het ene bord trager is. Noem pas op slide 5 de wet.
@@ -85,16 +85,7 @@ Vraag: "Klopt je voorspelling? Wat kost meer: smaller of verder?" Een leerling l
 
 **Slide 14, 5 minuten.** Twee ontwerpen van de knop "Opslaan". A: D = 60 mm, W = 40 mm. B: D = 150 mm, W = 15 mm. Eén klik per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De muis staat links. Welke knop raak je sneller? Handen omhoog." |
-| 1 | "Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15." |
-| 2 | "D gedeeld door W. A is 1,5, B is 10. B is veel moeilijker." |
-| 3 | "Voor de moeilijkheid tel ik er 1 bij op en neem ik log2. A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46." |
-| 4 | "De voorbeeldtijd is 0,1 plus 0,12 keer de moeilijkheid. A is 0,26 seconde, B is 0,52." |
-| 5 | "B kost twee keer zoveel tijd. Bij elke klik, voor elke gebruiker." |
-
-Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: "Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken."
+Vraag vóór klik 1: "Welke knop raak je sneller? Handen omhoog." De zinnen per klik staan in de notities. Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: "Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -106,7 +97,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | X (20 mm ver, 10 mm breed) of Y (200 mm ver, 40 mm breed)? | A (X is sneller) | 1 | Zet de schuifjes op deze waarden |
 | 3 | 10 | Waarom is een knop in de hoek makkelijk te raken? | B (de cursor stopt) | 2 | Terug naar **Doel aan de rand** |
 | 4 | 13 | Twee keer zoveel opties: wat gebeurt er met de keuzetijd? | D (vast stukje erbij) | 3 | Terug naar de balken: 2 naar 4 en 32 naar 64 |
-| 5 | 15 | Welke "Opslaan" is sneller, en waarom? | 2, met D : W (1,3 tegen 12,5) | 1 en 2 | Nog een paar op het bord |
+| 5 | 15 | Welke "Opslaan" is sneller, en waarom? | 2, met D : W (2 tegen 12) | 1 en 2 | Nog een paar op het bord |
 
 Wat een fout antwoord betekent:
 
@@ -115,13 +106,13 @@ Wat een fout antwoord betekent:
 - Moment 4, A: de leerling denkt dat twee keer zoveel opties twee keer zoveel tijd kosten.
 - Moment 5, 1: de leerling kijkt naar de volgorde of de naam, niet naar D : W.
 
-**Slide 15, 4 minuten.** Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Tweetallen schrijven "1" of "2" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag ("Wat is hier D en wat is W?"). Goed: 2 (vwo: ID 1,22 tegen 3,75). Vraag daarna: "Hoe verbeter je ontwerp 1?"
+**Slide 15, 4 minuten.** Ontwerp 1: 10 mm breed, 120 mm van de muis. Ontwerp 2: 25 mm breed, 50 mm van de muis. Tweetallen schrijven "1" of "2" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag ("Wat is hier D en wat is W?"). Goed: 2, want D : W is 2 tegen 12 (vwo: ID 1,58 tegen 3,70). Vraag daarna: "Hoe verbeter je ontwerp 1?"
 
 ## Zelfstandig werken
 
 **Slide 16, 11 minuten.** Begin pas als moment 2 tot en met 5 goed gingen. Zo niet, doe opdracht 2a dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, maken ze thuis; vwo maakt ook opdracht 3 thuis (ongeveer 15 minuten).
+De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maakt havo wat niet af is, en vwo opdracht 3 en wat niet af is (ongeveer 15 minuten).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -139,8 +130,8 @@ Wie bij moment 2 tot en met 5 fout had, doet opdracht 2a eerst met jou. Vraag ti
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat zegt de wet van Fitts? (doel 1)
-2. Waarom is een knop tegen de rand makkelijk te raken? (doel 2)
-3. Een menu gaat van 8 naar 16 opties. Wat verandert er aan de keuzetijd? (doel 3)
+2. Een knop zit 4 pixels onder de bovenrand. Raak je hem met de muis net zo makkelijk als een knop tegen de rand? Waarom? (doel 2)
+3. Kiezen uit 4 opties duurt 0,6 s, uit 8 opties 0,8 s. Hoe lang duurt kiezen uit 16? (doel 3)
 4. Wat snap je nog niet helemaal?
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 3 goed, begin O1.4 dan met één voorbeeld van Hick op het bord.
@@ -168,7 +159,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 6: het kader verklapt de ontdekking. Opdracht 1 vullen ze in met hun tikblad.
 - [Tikbladen](tikbladen.svg): vier borden op A4 liggend, één per tweetal. Print op 100%, niet "passend maken". Zonder printer tekenen tweetallen de borden met een liniaal (reken dan een minuut extra).
 - Wisbordjes en stiften, pennen, een klok of stopwatch, rekenmachines en briefjes voor het exit-ticket.
 - Slide 4, 7 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

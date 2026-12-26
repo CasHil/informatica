@@ -1,4 +1,4 @@
-# Lesplan H1.3: Van model naar tabellen
+# Lesplan H1.3: Van ER-diagram naar tabellen
 
 Sam speelt in één team, dat past in een kolom. Maar Yara doet mee aan drie toernooien. Zet je die samen in één cel? Maak je drie kolommen? De leerlingen proberen het en lopen vast op volle cellen en lege kolommen. Dan vinden ze de oplossing: een tabel ertussen. Na deze les zetten ze een ER-diagram stap voor stap om in tabellen.
 
@@ -10,13 +10,13 @@ Sam speelt in één team, dat past in een kolom. Maar Yara doet mee aan drie toe
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H1.2 Een ER-diagram tekenen |
-| **Volgende les** | H1.4 Dubbele gegevens voorkomen: normaliseren |
+| **Vorige les** | H1.2 ER-diagram: je database tekenen |
+| **Volgende les** | H1.4 Normaliseren: dubbele gegevens voorkomen |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); het ER-diagram met sleutels en de getallen 1 en N (H1.2); één-op-veel en veel-op-veel (H1.1). De les is op papier |
 
 **De kern van de les.** Een database kent geen kaders en lijnen, alleen tabellen. De klas probeert eerst zelf vast te leggen dat Yara aan drie toernooien meedoet, en loopt vast; daarna leert ze de regel. Een kader wordt een tabel, bij één-op-veel komt de verwijzing aan de N-kant, en veel-op-veel wordt een tussentabel. Zo krijgt "betaald" uit H1.1 een plek.
 
-**Nieuwe woorden.** **Tussentabel**: een tabel waarin elke rij één combinatie van twee dingen is, met verwijzingen naar beide en de gegevens van de combinatie. **Tabel**, **kolom**, **rij**, **primaire sleutel** en **verwijzing** kennen ze uit C5.1. Tabelnamen staan in het meervoud (zoals in C5 en H1.4 tot en met H1.6); een kader blijft enkelvoud. Schoolboeken zeggen soms "vreemde sleutel" of "koppeltabel": kijk na welke woorden jouw boek gebruikt.
+**Nieuwe woorden.** **Tussentabel**: een tabel waarin elke rij één combinatie van twee dingen is, met verwijzingen naar beide en de gegevens van de combinatie. **Tabel**, **kolom**, **rij**, **primaire sleutel** en **verwijzing** kennen ze uit C5.1. Tabelnamen staan in het meervoud (zoals in C5 en H1.4 tot en met H1.6); een kader blijft enkelvoud. Schoolboeken zeggen soms "vreemde sleutel" voor verwijzing en "koppeltabel" voor tussentabel.
 
 Niet in deze les: SQL (H1.5) en regels tegen dubbele rijen (vwo-opdracht 5 is een denkvraag).
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg is het voordoen op slide 9: 5 minuten, en bij elke pogin
 - Goed: B (twee leden kunnen dezelfde naam hebben).
 - A en C kijken naar de tekening in plaats van naar uniek zijn. D draait het om: een goede sleutel verandert nooit.
 
-Vraag daarna, uit C5.4: "Je combineert `cijfers` en `leerlingen` met JOIN. Welke kolom staat in allebei?" (`leerling_id`). Dat heb je nodig bij slide 9. Zeg dan: "Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan."
+Vraag daarna, uit C5.4 (tabellen combineren met JOIN): "Je combineert `cijfers` en `leerlingen` met JOIN. Welke kolom staat in allebei?" (`leerling_id`). Dat heb je nodig bij slide 9. Zeg dan: "Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan."
 
 ## Uitleg in kleine stappen
 
@@ -80,12 +80,7 @@ Vraag daarna, uit C5.4: "Je combineert `cijfers` en `leerlingen` met JOIN. Welke
 
 **Slide 9, 5 minuten.** Lid en Team. Vraag bij elke stap: "Past dit in één cel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Lid N, Team 1: een lid speelt in één team. Komt de verwijzing bij Lid of bij Team? Ik probeer het." |
-| 1 | "Eerst maak ik van elk kader een tabel." |
-| 2 | "Eerste poging: bij Team. Dames 1 heeft drie leden; dat past niet in één cel." |
-| 3 | "Tweede poging: bij Lid. Elk lid heeft één team, dus één `team_id`. Dat past. Dit is een verwijzing, net als `leerling_id` in C5.1." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna de regel en laat de klas hem opschrijven: de verwijzing komt in de tabel aan de N-kant.
 
@@ -101,14 +96,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 15 | De Leeshoek: welke tabellen? | A (met afdeling_id in boeken en de tabel uitleningen) | 2 en 3 | Opdracht 2 klassikaal afmaken met de regel |
 | 5 | 10 | Mondeling: is `toernooi_id` in `toernooien` een primaire sleutel, ja of nee? En `trainer_id` in `teams`? | Ja, en nee (dat is een verwijzing) | 1 | Vraag: "Wijst deze kolom naar een andere tabel?" Slide 9 nog eens |
 
-Foute antwoorden:
-
-- Controle 1: A vergeet de sleutel, B attributen. D zet er al een verwijzing in.
-- Controle 2: A zet de verwijzing aan de 1-kant, C bewaart het twee keer, D maakt een tussentabel.
-- Controle 3: A en B zetten een kolom bij één kant, C is de eerste poging van slide 4.
-- Controle 4: B zet de verwijzing aan de 1-kant, C mist de tussentabel, D zet alleen de kaders om.
-- Controle 5: ja bij `trainer_id` in `teams` betekent dat de leerling sleutel en verwijzing door elkaar haalt.
-
 **Slide 14, 3 minuten: werkblad opdracht 2.** De Leeshoek uit H1.2. De klas zegt per lijn het verband; jij klikt. Afdeling en Boek: de N staat bij Boek, dus `boeken` krijgt `afdeling_id`. Boek en Lid: veel-op-veel, dus de tussentabel `uitleningen` met `boek_id`, `lid_id` en "geleend op".
 
 **Slide 15, 2 minuten.** Iedereen kiest eerst alleen op het wisbordje (controle 4) en maakt daarna opdracht 2 af.
@@ -120,7 +107,9 @@ Foute antwoorden:
 - Wat: havo opdracht 3 en 4, vwo opdracht 3 en 5a tot en met 5c.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: opdracht 6.
+- Klaar: opdracht 7.
+
+Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -129,6 +118,7 @@ Foute antwoorden:
 | 5a tot en met 5c | Sleutels in de tussentabel | niet | in de les | 3 |
 | 5d | Alle tabellen van Smash | niet | thuis | 10 |
 | 6 | Een eigen situatie in tabellen | thuis | thuis | 20 |
+| 7 | Extra: teams tegen elkaar | als je klaar bent | als je klaar bent | 5 |
 
 Begin bij wie bij controle 3 of 4 twijfelde: werk de eerste minuten samen aan opdracht 2. Kijk bij opdracht 3 of elke tabel een primaire sleutel heeft, de verwijzing aan de N-kant staat en de tussentabel twee verwijzingen en de datum heeft.
 
@@ -150,7 +140,7 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 
 - **Havo:** de regel toepassen op een diagram met een één-op-veel- en een veel-op-veel-lijn, en tabellen terug lezen (opdracht 3 en 4).
 - **Vwo:** nadenken over de sleutel van de tussentabel en over een tussentabel zonder eigen gegevens (opdracht 5); het volledige Smash-schema thuis.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de tabellen met sleutels, en bij elke lijn "Waar staat de N?" in de kantlijn.
 
 ## Misconcepties
@@ -168,6 +158,8 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
+- Per leerling een wisbordje met stift, een potlood en een briefje met de exit-vragen.
+- Naamstokjes om beurten te geven.
+- Er zijn geen computers nodig.
 - Slide 4, 7, 9, 10, 11, 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

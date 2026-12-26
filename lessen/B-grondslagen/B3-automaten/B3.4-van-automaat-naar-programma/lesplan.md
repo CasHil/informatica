@@ -1,4 +1,4 @@
-# Lesplan B3.4: Van automaat naar programma
+# Lesplan B3.4: Een automaat programmeren in Python
 
 Kun je een automaat laten werken zonder tekening, met alleen zes regels tekst? Tweetallen proberen het en merken dat ze bij elke letter precies hetzelfde doen. Dat is het hele programma: een tabel met pijlen en een lus. De leerlingen schrijven een automaat op als dictionary in Python en voorspellen met de hand wat de functie met een woord doet, ook als er een pijl ontbreekt.
 
@@ -10,7 +10,7 @@ Kun je een automaat laten werken zonder tekening, met alleen zes regels tekst? T
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.3 Automaten die invoer herkennen |
+| **Vorige les** | B3.3 Automaten die invoer goedkeuren of afkeuren |
 | **Volgende les** | B3.5 Wat een eindige automaat niet kan (alleen vwo); havo gaat verder met B4.1 |
 | **Voorkennis** | een eindige automaat lezen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); een dictionary met `in` en `KeyError` (D1.16); een dictionary in een dictionary (D1.17); `for symbool in woord` (D1.15); functies met `return` (D1.10, D1.11); de spoortabel (D1.7) |
 
@@ -29,7 +29,7 @@ Aan het eind van de les kan de leerling:
 
 Waarom het ertoe doet: pas als je een automaat als gegevens en een lus opschrijft, kan een computer er een wachtwoord of postcode mee controleren. De lus blijft voor elke automaat hetzelfde; alleen de tabel verandert. De doelen komen op slide 6, nadat de klas zelf een woord met alleen regels heeft uitgewerkt.
 
-Vaste woorden: **toestand**, **overgang**, **begintoestand**, **eindtoestand**, **accepteren**, **afwijzen**, **overgangstabel**, **spoortabel** en **laatje** (D1.16: op het laatje staat de sleutel, erin zit de waarde).
+Vaste woorden: **toestand**, **overgang**, **begintoestand**, **eindtoestand**, **accepteren**, **afwijzen**, **overgangstabel**, **spoortabel** en **laatje** (uit D1.16, de les over dictionaries: op het laatje staat de sleutel, erin zit de waarde).
 
 ## Lesverloop in één oogopslag
 
@@ -63,6 +63,8 @@ Daarna, mondeling:
 - Leg uit waarom de toestanden nu q0, q1 en q2 heten. "Welke naam had q1 in de vorige les gekregen?" Bijvoorbeeld: a gezien.
 - `d = {"a": 1, "b": 2}`. "Wat geeft `d["b"]`?" Twee. Wie "b" zegt, geeft de sleutel in plaats van de waarde: haal D1.16 kort terug.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -84,38 +86,11 @@ Daarna, mondeling:
 
 **Slide 7, 4 minuten: van pijlen naar een dictionary.** Laat de klas steeds de regel voorspellen voordat je klikt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Uit q0 vertrekken twee pijlen: met a naar q1, met b terug naar q0. Dat worden twee paren in het laatje q0." |
-| 2 | "Uit q1: met a blijf ik in q1, met b naar q2. Wie zegt de regel voor?" |
-| 3 | "Uit q2: met a naar q1, met b naar q0. Drie laatjes met elk twee paren: de zes regels van slide 3." |
-| 4 | "Nog niet in de tabel: waar ik begin, en welke toestanden een ring hebben. `eind` is een lijst, want er kunnen meer eindtoestanden zijn." |
-| 5 | "Ik lees van links naar rechts: eerst het laatje q1, daarin de sleutel b. Daar zit q2." |
+**Slide 9, 6 minuten: de functie met het woord aab.** Zeg bij elk symbool dezelfde drie zinnen. De lus beslist niets, hij houdt alleen bij waar je bent. Haakt iemand af, wijs dan de cirkel aan die oplicht en begin de ronde opnieuw.
 
-**Slide 9, 6 minuten: de functie met het woord aab.** Zeg bij elk symbool dezelfde drie zinnen:
+**Slide 11, 3 minuten: geen pijl.** Een automaat die alleen ab accepteert, met het woord ba. Laat eerst voorspellen: "Wat gebeurt er met een b in q0?" Spreek af: vastzitten betekent vanaf nu afgewezen.
 
-1. "De lus pakt het volgende symbool." (regel 3)
-2. "Is er een pijl voor dit symbool in deze toestand?" (regel 4)
-3. "Zoek de nieuwe toestand op en bewaar die in hetzelfde vakje." (regel 6)
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Regel 2: ik begin in de begintoestand. `toestand` wordt q0." |
-| 2 | "Regel 3: de lus pakt het eerste symbool, een a." |
-| 3 | "Regel 4: staat a in het laatje q0? Ja, dus ik ga door." |
-| 4 | "Regel 6: q0 met a geeft q1. In de tekening licht dezelfde pijl op." |
-| 5 tot 7 | "Weer een a. q1 heeft een pijl voor a: ik blijf in q1." (de klas zegt mee) |
-| 8 tot 10 | "Een b. q1 heeft een pijl voor b: naar q2." |
-| 11 | "Regel 7: het woord is op. q2 staat in `eind`, dus de functie geeft True." |
-
-Zeg erbij: de lus beslist niets, hij houdt alleen bij waar je bent. Pas de laatste regel zegt ja of nee. Haakt iemand af, wijs dan de cirkel aan die oplicht en begin de ronde opnieuw.
-
-**Slide 11, 3 minuten: geen pijl.** Een automaat die alleen ab accepteert, met het woord ba. Laat eerst voorspellen: "Wat gebeurt er met een b in q0?"
-
-1. "Ik begin in q0. De lus pakt de b."
-2. "Regel 4: staat b in het laatje q0? Nee, er staat alleen a in."
-3. "`return False`: de functie stopt meteen. Zonder die regel gaf `tabel["q0"]["b"]` een KeyError, zoals in D1.16."
-4. "Vanaf nu spreken we af: vastzitten betekent afgewezen. Een toestand fout zoals in B3.3 doet hetzelfde, maar kost meer laatjes."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -158,10 +133,10 @@ Op de slide staat:
 
 - Havo: opdracht 2 en 3. Vwo: opdracht 2, 3 en 5.
 - Opdracht 3 maak je met z'n tweeën.
-- Vast? Eerst je buur, dan ik.
-- Klaar? Maak opdracht 6. Opdracht 4 is huiswerk.
+- Vast? Hint, dan je buur, dan ik.
+- Klaar? Begin aan opdracht 4, daarna 6. Thuis havo en vwo: opdracht 4.
 
-Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een en denkt de ander mee; wissel na 3b. Stel de tweetallen zelf samen en zet de computers vooraf aan.
+Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een en denkt de ander mee; wissel na 3b. Stel de tweetallen zelf samen en zet de computers vooraf aan. Wie klaar is, begint aan opdracht 4 en doet daarna 6.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -172,7 +147,7 @@ Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een
 | 5 | Van tabel naar tekening; 100 b's | extra | in de les, 3 min. |
 | 6 | Eén functie voor elke automaat | extra | extra |
 
-Huiswerk: opdracht 4, ongeveer 10 minuten, en wat van opdracht 3 niet af is. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: opdracht 4, ongeveer 10 minuten, en wat van opdracht 3 niet af is. Wie thuis geen Python heeft, maakt 4a en 4e op papier; 4b tot en met 4d vervallen. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -205,6 +180,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer voor opdracht 3, 4 en 6, bijvoorbeeld met Thonny. De `KeyError` in opdracht 4 heeft vanaf 3.11 een regel met `~` en `^` die aanwijst waar het misgaat; oudere versies laten die weg.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md). Deel het pas uit bij slide 13: bovenaan staat de functie.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
+- Per tweetal een computer met Python 3.11 of nieuwer voor opdracht 3, 4 en 6, bijvoorbeeld met Thonny. De `KeyError` in opdracht 4 heeft vanaf 3.11 een regel met `~` en `^` die aanwijst waar het misgaat; oudere versies laten die weg.

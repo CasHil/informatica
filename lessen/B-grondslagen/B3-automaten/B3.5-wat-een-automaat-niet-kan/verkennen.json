@@ -19,7 +19,7 @@
         "uitleg": "De automaat zit vast als er bij de volgende letter geen pijl is. Het woord wordt dan afgewezen."
       }
     ],
-    "intro": "Deze automaat herkent woorden als **aabb** en **aaabbb**: eerst een aantal a's, dan evenveel b's. Hij telt de a's en telt daarna de b's terug: **q1** betekent \"ik heb 1 a gezien\", **r1** \"ik moet nog 1 b zien\". Hij kan tellen tot een grens **k**, hier 2. Ga met **Volgende** door het woord **aaabbb**.",
+    "intro": "Tot welke lengte houdt deze automaat het vol? Hij telt de a's (**q**) en telt ze met de b's terug (**r**). Klik op **Start** en daarna op **Volgende**.",
     "instellingen": {
       "k": {
         "label": "Tot hoeveel kan hij tellen (k)",
@@ -74,7 +74,7 @@
         "uitleg": "Stop je 4 duiven in 3 hokken, dan zitten er in minstens één hok twee duiven. Hier zijn de voorvoegsels de duiven en de toestanden de hokken."
       }
     ],
-    "intro": "Stel dat een automaat met **3 toestanden** alle woorden ab, aabb, aaabbb, … herkent. Lees alleen de a's: de voorvoegsels **het lege woord**, **a**, **aa** en **aaa**. Dat zijn vier voorvoegsels bij drie toestanden. Ga met **Volgende** door de voorvoegsels.",
+    "intro": "Kunnen drie toestanden vier rijtjes a's uit elkaar houden? Je ziet de rijtjes links en de toestanden rechts. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Een automaat met 3 toestanden (q0, q1, q2) zou alle woorden ab, aabb, aaabbb, … (eerst a's, dan evenveel b's) moeten herkennen. We geven hem alleen a's: vier voorvoegsels, die elk ergens eindigen.",
       "Het lege woord eindigt in de begintoestand, q0.",

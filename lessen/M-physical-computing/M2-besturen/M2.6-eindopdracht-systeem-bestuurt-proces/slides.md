@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+title: "M2.6 Eindopdracht besturing 3: toets en demo"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# De eindopdracht afronden
+# Eindopdracht besturing 3
 
-Practicum in drie lessen. Les 3: de toets en de demo
+Vorige keer werkte het. Werkt het vandaag ook?
 
 <!--
-Les M2.6, de laatste van drie practicumlessen en de afsluiting van keuzethema M. Vorige les: de besturing programmeren en testen (M2.5). Er is geen volgende les in dit thema.
+Les M2.6, de laatste van drie practicumlessen en de afsluiting van keuzethema M. Vorige les: de besturing programmeren en testen (M2.5). Volgende les: havo geen; vwo M2.7 Soepel regelen.
 Klaarleggen: werkblad M2.6 (één per leerling) en de werkbladen van M2.4 en M2.5 (ze hebben ze bij zich), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen (mijlpaal 4 en 5), de niveaus van de beoordeling uit het lesplan.
 Per tweetal één computer met Python 3.11 of nieuwer, met sim_microbit.py, scenarios.py en draai_scenarios.py (map materiaal van deze les) naast hun programma.
 Beslis vooraf wat er met de demoronde gebeurt: tweetal tegenover tweetal (dit lesplan) of voor de klas, en wanneer het dossier wordt ingeleverd.
@@ -74,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Testen: scenario 0, 1 en 2 draaien
-- Verbeteren: één verandering, eerlijk opschrijven
-- Laten zien: voorspellen, draaien, vergelijken
+- Je besturing testen op drie scenario's
+- Eén fout verbeteren en eerlijk opschrijven
+- Je besturing laten zien met een voorspelling
 
 </Stagger>
 
@@ -93,8 +93,8 @@ Waarom dit ertoe doet: een besturing die op één dag werkt, zegt weinig. Een be
 <Practicumroute :nu="3" />
 
 <!--
-DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 5 en 6. Mijlpaal 4 uit M2.5 staat nog open bij elk tweetal dat niet klaar is: ik loop langs terwijl jullie de toets draaien en stel jullie een regelvraag.
-Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken af. Mijlpaal 6: ingeleverd en gedemonstreerd: de demoronde in de les, het dossier bij mij.
+DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 5 en 6. Terwijl jullie de toets draaien, loop ik langs. Per tweetal stel ik één regelvraag, aan wie er in M2.5 nog geen kreeg.
+Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken af uit het dossier. Mijlpaal 6: ingeleverd en gedemonstreerd: de demoronde in de les, het dossier bij mij.
 -->
 
 ---
@@ -110,7 +110,7 @@ Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken
 | Testen en de storing | 15 |
 
 <!--
-DE BEOORDELING (0:11 tot 0:12). Het product telt voor beiden gelijk. Dit staat sinds M2.4 op het werkblad; de niveaus (0 tot 3) staan op het werkblad van vandaag. Niveau 2 is wat ik van iedereen verwacht.
+DE BEOORDELING (0:11 tot 0:12). Het product telt voor beiden gelijk. Dit staat sinds M2.4 op het werkblad. Op het werkblad van vandaag staat wat niveau 2 is; alle niveaus staan in het lesplan. Niveau 2 verwacht ik van iedereen.
 Vandaag wordt vooral het onderdeel "Testen en de storing" zichtbaar: de eindbalans. Een eerlijke balans met een bekend gebrek telt meer dan een balans waarin alles goed is zonder bewijs.
 -->
 
@@ -125,7 +125,7 @@ Vandaag wordt vooral het onderdeel "Testen en de storing" zichtbaar: de eindbala
 | Demo en terugblik | 5 |
 
 <!--
-DE BEOORDELING (0:12 tot 0:13). Samenwerken: het logboek en de planning van elke les. Uitleggen: de regelvraag van M2.5 en die van vandaag, en reflectievraag 2. Demo en terugblik: de proef in de demoronde en het formulier.
+DE BEOORDELING (0:12 tot 0:13). Samenwerken: het logboek en de planning van elke les. Uitleggen: je regelvraag van M2.5 of van vandaag, en reflectievraag 2. Demo en terugblik: de proef in de demoronde en het formulier.
 Eigen werk: de drie regels van M2.4 gelden nog. Wie niet kan uitleggen wat hij inlevert, krijgt eerst een gesprek en nog geen cijfer. Mijn keuze over AI-hulp heb ik in M2.4 genoemd; ik herhaal haar hier.
 -->
 
@@ -194,19 +194,19 @@ Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: 
 
 # Toets, verbeter en bereid nu je demo voor
 
-- Wat: stap 1 tot en met 4
-- Hoe: tweetal, eerste twee minuten zonder hulp
-- Vast? Eerst het buurtweetal, dan ik
-- Klaar? Logboek, daarna tweede proef
+- Maak in je tweetal stap 1 tot en met 4.
+- Thuis: het formulier. Vwo ook stap 5 en M2.5 stap 4.
+- Eerst twee minuten zelf. Daarna een hint.
+- Klaar? Vul je logboek in.
 
 <Timer :minuten="17" />
 
 <!--
 PRACTICUM (0:19 tot 0:36). Begin pas als controle 1 tot en met 3 goed gingen.
 Eerst doen we één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Ik vraag: "Welke kolom vul je nu in, en waarom met een getal?" Bij stap 1 voorspelt elk tweetal eerst welk scenario hun besturing niet haalt.
-Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
+Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan het buurtweetal, dan ik), het werk (mijlpaal 5 teken ik af uit het dossier, wat niet af is, is huiswerk) en klaar (het logboek, daarna een tweede proef).
 Ik vraag naar de aanpak: "Hoe weet je dat deze verandering de fout verhielp?" en "Hoe controleer je dat dit getal klopt?".
-Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Dan mijlpaal 5 per tweetal: de toets is gedaan, één fout is verbeterd, de eindbalans is ingevuld.
+Ik loop langs. Per tweetal stel ik één regelvraag, aan de leerling die in M2.5 nog geen vraag kreeg.
 Tijdcontrole: om 0:25 heeft elk tweetal de toets gedraaid; om 0:31 is de eindbalans bezig; om 0:34 zeg ik: "Bedenk je proef en zeg de voorspelling hardop aan je partner."
 -->
 
@@ -217,13 +217,13 @@ Tijdcontrole: om 0:25 heeft elk tweetal de toets gedraaid; om 0:31 is de eindbal
 - Zeg je voorspelling
 - Draai de wereld
 - Vergelijk met de toets
-- De ander geeft een top en een tip
+- De ander schrijft top, tip, briefje
 
 <Timer :minuten="4" />
 
 <!--
 DEMORONDE (0:36 tot 0:46). Twee tweetallen samen. Eerst tweetal A laat zijn proef zien (vier minuten), dan tweetal B (vier minuten), twee minuten om te wisselen en de tops en tips op te schrijven.
-Ik loop rond en luister mee. Per demo let ik op: een voorspelling vooraf, een proef die klopt of een goede verklaring als hij niet klopt, en beide partners aan het woord. Voor onderdeel 8 geldt: een voorspelling met een getal vooraf, draaien en vergelijken, en beide partners aan het woord.
+Ik loop rond en luister mee. Wie luistert, schrijft op een briefje: de voorspelling, de uitkomst van de toets en wie er aan het woord was. Ik haal de briefjes op. Daarmee en met het reflectieformulier beoordeel ik onderdeel 8. Zelf luister ik bij twee of drie tweetallen mee.
 Een goede top: "Jullie proef liet meteen zien dat de boom bij dicht op elkaar volgende auto's niet te vroeg sluit." Een goede tip: "Bij de storing duurde het even voordat de verwarming uitging; ik had een kortere ronde verwacht." Niet bruikbaar: "leuk gedaan", "kan beter".
 -->
 
@@ -239,7 +239,7 @@ Een goede top: "Jullie proef liet meteen zien dat de boom bij dicht op elkaar vo
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden alleen op een briefje met naam erop, ook als ze in een tweetal werkt, en levert het in bij de deur.
 Antwoorden. 1: één verandering met de eis die viel en het getal erna (doel 2). 2: omdat de omstandigheden op een andere dag anders kunnen zijn: de eis kan dan toch vallen (doel 1). 3: een voorspelling met wat de toets zei (doel 3).
-Na de les noteer ik per vraag het percentage goed en fout. Er is geen volgende les; ik gebruik het bij het beoordelen van het dossier.
+Na de les noteer ik per vraag het percentage goed en fout. Ik gebruik het bij het beoordelen van het dossier. Vwo gaat hierna door met M2.7 Soepel regelen.
 Wat nog moet: het dossier (de werkbladen M2.4 tot en met M2.6 en het programma) en het reflectieformulier. Het formulier is ongeveer 15 minuten huiswerk. De deadline zeg ik hardop en schrijf ik op het bord.
 -->
 
@@ -252,6 +252,6 @@ layout: end
 Lever je dossier in
 
 <!--
-AFSLUITING (0:49). Dit was de laatste les van keuzethema M. Wat jullie gemaakt hebben: een besturing die een proces bestuurt, een toets die laat zien of hij het doet, en een eerlijke balans. Dat is wat de eindterm M2 vraagt.
+AFSLUITING (0:49). Dit was de laatste les van het practicum. Vwo gaat door met M2.7 Soepel regelen. Wat jullie gemaakt hebben: een besturing die een proces bestuurt, een toets die laat zien of hij het doet, en een eerlijke balans. Dat is wat de eindterm M2 vraagt.
 Inleveren: de werkbladen van M2.4, M2.5 en M2.6, het programma en het reflectieformulier, voor de deadline die ik noem.
 -->

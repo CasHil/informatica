@@ -1,4 +1,4 @@
-# Lesplan UX2.4: Practicum, bouwen en bijsturen
+# Lesplan UX2.4: Practicum: je app bouwen en bijsturen
 
 De maker is er in drie tikken doorheen. Hoeveel heeft iemand nodig die de app nooit heeft gezien? Veel meer, en elke tik te veel wijst een probleem aan. De leerlingen bouwen hun prototype af, laten een ander het proberen en zwijgen, hoe moeilijk dat ook is. Daarna kiezen ze één ding om te veranderen, voorspellen hoeveel tikken dat scheelt en testen opnieuw.
 
@@ -11,10 +11,10 @@ De maker is er in drie tikken doorheen. Hoeveel heeft iemand nodig die de app no
 | **Duur** | 50 minuten; practicumles, de voorlaatste van het thema |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX2.3 Van schets naar klikbaar prototype |
-| **Volgende les** | UX2.5 Eindopdracht: een toepassing met verantwoording |
+| **Volgende les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden |
 | **Voorkennis** | het klikbare bestand met schermen, namen en knoppen, de schermenlijst en de twee controlevragen (UX2.3); de reis met dalpunt, ontwerpidee, effect en meetteken (UX2.2); persona en scenario (UX2.1); denken, doen en voelen als effect (UX1.2) |
 
-**Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.
+**Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Oneven aantal? Drie tweetallen testen in een kring. Kies vooraf ook de regel voor AI-hulp: de twee keuzes staan in [het lesplan van UX2.5](../UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md), onder "Eigen werk en AI-hulp". Noem je keuze aan het begin van blok A, vóór de tweetallen gaan bouwen. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.
 
 **Afwijkende tijdsverdeling.** Dit is een practicumles. De ontdekking en de uitleg duren 15 minuten, daarna werken de tweetallen 28 minuten in drie blokken: bouwen (11), testen (9) en bijsturen (8). Het voordoen en de drie wisbordvragen vervangen de begeleide inoefening; het aftekenen is de controle tijdens het werk.
 
@@ -87,25 +87,9 @@ Vraag daarna: "Wat was jullie meetteken in UX2.2?" Stel met een naamstokje een t
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 3 minuten.** Vraag eerst: "Wat zou jij opschrijven?"
+**Slide 6, 3 minuten.** Vraag eerst: "Wat zou jij opschrijven?" De zinnen per klik staan in de notities. Zeg erbij: "Eén tester is geen bewijs, wel een eerste signaal."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Taak: maak een afspraak voor woensdag. Niet: tik op Afspraak maken. Dan zeg ik het antwoord al." |
-| 1 | "Ik tel de tikken en weet hoeveel er nodig waren. Zes, drie nodig. Het verschil is mijn meetteken." |
-| 2 | "Waar zocht hij? Ik schrijf op wat ik zie: hij tikte op Andere tijd kiezen. Geen oordeel." |
-| 3 | "Wat zei hij? Vraagt hij wat hij moet doen, dan antwoord ik niet. Ik schrijf op wat hij vroeg." |
-| 4 | "Achteraf vraag ik: hoe voelde dit, van 1 tot 5? Dat vergelijk ik met het cijfer uit de reis." |
-
-Zeg erbij: "Eén tester is geen bewijs, wel een eerste signaal."
-
-**Slide 8, 2 minuten.** Vraag eerst: "Wat verandert er als ik hier een link van maak?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het grootste probleem zit bij Andere tijd kiezen. Mijn ene wijziging: een klein tekstlinkje in plaats van een knop. Ik bewaar versie 1 en verander alleen de kopie." |
-| 2 | "Mijn verwachting: 3 tikken. Ik schrijf het op vóór de test, anders zeg ik achteraf dat ik het al wist." |
-| 3 | "De uitslag: 4 tikken. De tik op de titel is gebleven. Geen mislukking: het eerste probleem is weg en ik heb het volgende gevonden." |
+**Slide 8, 2 minuten.** Vraag eerst: "Wat verandert er als ik hier een link van maak?" De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -114,9 +98,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | De tester vraagt: waar moet ik tikken? | B (zwijgen en opschrijven) | 1 | Slide 6, klik 3: zijn vraag is een waarneming |
+| 1b | 7 | "Een tik op Afspraak maken die nodig was: is dat een extra tik?" (ja of nee) | Nee (hij was nodig) | 1 | Vraag: "Kon de tester de taak doen zonder die tik?" |
 | 2 | 9 | Twee wijzigingen, 4 tikken (was 6). Wat weet je? | D (niet welke hielp) | 3 | Slide 8, klik 1 en 2: één wijziging, één verschil |
 | 2b | 9 | "Het wordt beter": is dat een verwachting? (ja of nee) | Nee (er staat geen getal in) | 3 | Slide 8, klik 2: wat kan de test tegenspreken? |
-| 3 | 12 | Welke taak geef je de tester? | C (Maak een afspraak voor woensdag) | 1 | Herschrijf klassikaal de taak van een tweetal |
+| 3 | 12 | Bibliotheek-app: welke taak geef je de tester? | C (Je boek moet morgen terug en is nog niet uit. Regel dat) | 1 | Herschrijf klassikaal de taak van een tweetal |
 
 **Wij doen.** Controle 2 is de opgave die de klas samen doet voordat de tweetallen zelf bijsturen. Help met een vraag, niet met het antwoord: "Wat weet je nu al over welke wijziging hielp?"
 
@@ -150,7 +135,7 @@ Begin pas met blok A als controle 1 en 2 goed gingen; doe anders eerst slide 8 n
 | 6 Tweede tester | thuis | nee | ja, ongeveer 18 minuten |
 | 7 Versie 2 testen | extra | wie klaar is | wie klaar is |
 
-Huiswerk havo: versie 2 en het logboek afmaken, ongeveer 10 minuten. Vwo: daarbij opdracht 6, samen ongeveer 20 minuten.
+Huiswerk havo: versie 2 en het logboek afmaken, ongeveer 10 minuten. Vwo: daarbij opdracht 6, samen ongeveer 20 minuten. Wie thuis geen computer heeft, schrijft de wijziging op en bouwt `v2` op school.
 
 ### Wat je aftekent
 
@@ -193,7 +178,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, vraag 4 g
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Deel het uit bij slide 11; achteraan staan hints.
 - Een computer per tweetal, de bestanden uit UX2.3 (`klikbaar.html`, `padcheck.py`) en een stick, gedeelde map of schoolcloud om ze te bewaren.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst met mijlpalen en de indeling in groepen van vier.
 - Slide 3, 6 en 8 zijn animaties: elke klik is één stap. Slide 10 en 16 tonen de route van UX2.2 tot en met UX2.5.

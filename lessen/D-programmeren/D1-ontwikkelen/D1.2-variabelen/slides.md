@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.2 Variabelen"
+title: "D1.2 Variabelen: waarden onthouden"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
 # Variabelen
 
-Een naam voor een waarde
+Hoe onthoudt een programma iets?
 
 <!--
-Les D1.2. Vorige les: je eerste programma (D1.1). Volgende les: invoer en datatypes (D1.3).
+Les D1.2. Vorige les: je eerste programma (D1.1). Volgende les: invoer van de gebruiker en datatypes (D1.3).
 Klaarleggen: wisbordjes en stiften, werkblad D1.2 (één per leerling), briefjes voor het exit-ticket.
 Computers blijven dicht tot het zelfstandig werken (slide 16).
 -->
@@ -100,6 +100,7 @@ Ik zeg waar de klas op let: wat b is nadat a is veranderd.
 Eén minuut in tweetallen: "Overtuig je buur." Daarna nog een keer stemmen. Dan pas klikken.
 Goed: A. De meeste klassen kiezen eerst B: ze denken dat b aan a vastzit. Dat is precies de fout die ik wil zien voordat ik iets uitleg.
 Vraag na de klik: "b is 5 gebleven, terwijl a 7 werd. Wat heeft b dus gekregen op regel 2?" Een leerling verklaart het verschil met de stemming.
+Iedereen schrijft nu 1d op.
 -->
 
 ---
@@ -122,9 +123,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bijhouden: waarde per regel in een tabel
-- Uitleggen: wat = doet, in één zin
-- Kiezen: een naam die mag en past
+- Per regel bijhouden wat elke waarde is
+- Uitleggen wat het teken = doet
+- Een goede naam voor een variabele kiezen
 
 </Stagger>
 
@@ -220,6 +221,7 @@ B: de leerling denkt nog dat tweede meeverandert met eerste. Terug naar slide 9,
 C: de leerling denkt dat de eerste waarde blijft. Terug naar slide 8, klik 3.
 D: de volgorde in print omgedraaid, of gegokt.
 Heeft minder dan 80% het goed, dan teken ik twee vakjes op het bord en een leerling vult ze regel voor regel in.
+Pas na de klik, voor wie het goed had: "Zet één regel vlak voor de print, zodat er Noor Noor komt. En welke regel geeft Sam Sam?" (tweede = eerste, en eerste = tweede) Intussen help ik wie fout zat.
 -->
 
 ---
@@ -300,7 +302,7 @@ aantal_levens = 3
 </div>
 </div>
 
-Een naam bestaat uit letters, cijfers en het streepje `_`. Geen spaties, en niet beginnen met een cijfer.
+Een naam bestaat uit letters, cijfers en het lage streepje `_`. Geen spaties, en niet beginnen met een cijfer.
 
 <!--
 UITLEG stap 4 (0:25 tot 0:27). Eén nieuw idee: je kiest de naam zelf, binnen een paar regels.
@@ -341,7 +343,7 @@ munten = 0
 print(munten, levens, bonus)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Uitvoer: `0 3 5`
 
@@ -363,19 +365,16 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3a klassikaal op het bord voo
 - Havo: 3 en 4a
 - Vwo: 3b tot 3d, 4c, 4d en 5a tot 5d
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 3a. Klaar? Begin aan opdracht 6.
-
-</div>
+Lastig? Begin met 3a. Klaar? Vwo eerst 5e, dan 6.
+Thuis havo: 4b en 6. Thuis vwo: 4a, 4b en 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:43). Begin pas als controle 7 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Opdracht 3 en 4 zijn op papier. Wie wil controleren, typt het programma daarna over en voert het uit (startroutine uit D1.1).
 Ik loop eerst langs de leerlingen die bij controle 3 of 7 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen. Wie onder de balk zat, werkt eerst met mij aan opdracht 3a. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 6 (eigen programma op de computer) is huiswerk voor wie er in de les niet aan toekomt.
@@ -416,7 +415,7 @@ print(x, y)
 <div>
 
 1. Wat komt er op het scherm?
-2. Wat doet `teller = teller + 1`? Leg uit in één zin.
+2. Wat doet<br>`teller = teller + 1`? Leg uit in één zin.
 3. Verzin een goede naam voor het aantal doelpunten.
 
 </div>
@@ -434,7 +433,7 @@ layout: end
 
 # Wie stopt de waarde in het vakje?
 
-Volgende les: invoer en datatypes
+Volgende les: invoer van de gebruiker en datatypes
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Vandaag stond elke waarde in de code. Volgende les mag de gebruiker iets intypen, en zien we dat tekst en getallen verschillende soorten waarden zijn.

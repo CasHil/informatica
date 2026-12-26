@@ -1,4 +1,4 @@
-# Lesplan B3.3: Automaten die invoer herkennen
+# Lesplan B3.3: Automaten die invoer goedkeuren of afkeuren
 
 Je hebt een geheime automaat die op elk woord met ja of nee antwoordt. De klas noemt woorden met de letters a en b en probeert de regel te raden. Het gaat niet om de lengte, maar om het aantal a's. Dan komt de tekening tevoorschijn en blijkt waar het antwoord vandaan komt: eindig je in een dubbele cirkel, dan is het ja. Daarna kiezen de leerlingen zelf waar die dubbele cirkel hoort.
 
@@ -10,8 +10,8 @@ Je hebt een geheime automaat die op elk woord met ja of nee antwoordt. De klas n
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.2 Eindige automaten tekenen en lezen |
-| **Volgende les** | B3.4 Van automaat naar programma |
+| **Vorige les** | B3.2 Een automaat tekenen en lezen |
+| **Volgende les** | B3.4 Een automaat programmeren in Python |
 | **Voorkennis** | toestand, invoer en overgangstabel (B3.1); tekenen en lezen van een automaat, begintoestand, lus en "per toestand per symbool precies één pijl" (B3.2) |
 
 ## Leerdoelen
@@ -55,7 +55,9 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7 en 8: 5 minuten
 Daarna twee vragen, mondeling:
 
 - "Wat gebeurt er als een overgang ontbreekt?" De automaat zit vast. Straks moet een automaat elk woord tot het eind kunnen lezen.
-- "Wat is `7 % 2`?" (D1.4) Eén, de rest. "Even of oneven" is straks het geheugen van de automaat.
+- "Wat is `7 % 2`?" (uit D1.4, rekenen met de rest) Eén, de rest. "Even of oneven" is straks het geheugen van de automaat.
+
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
 
 ## Uitleg in kleine stappen
 
@@ -82,14 +84,7 @@ Daarna twee vragen, mondeling:
 
 **Slides 7 en 8, 5 minuten.** Zeg bij elk symbool: "Waar staat mijn vinger? Wat is het volgende symbool? Welke pijl heeft dat label?" Zeg aan het eind: "Het woord is op. In welke toestand sta ik? Is dat een eindtoestand?"
 
-| Klik | Wat je zegt (baab) |
-| --- | --- |
-| 1 | "Vinger op even. B. De lus met b: ik blijf op even." |
-| 2 | "A. Naar oneven." |
-| 3 | "A. Terug naar even." |
-| 4 | "B. Lus, even. Het woord is op. Ik sta in even, en dat is een eindtoestand: de automaat accepteert het woord." |
-
-Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Aan het eind: "Het woord is op. Ik sta in oneven. Dat is geen eindtoestand: de automaat wijst het woord af." Zeg erbij dat je tussendoor in even was, en dat dat niet telt.
+Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Zeg erbij dat je tussendoor in even was, en dat dat niet telt. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -101,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 9 | Je komt tijdens het woord langs een eindtoestand, maar eindigt in een andere toestand. Accepteert hij het woord? (ja of nee) | Nee | 1 | Herhaal: alleen waar je eindigt telt, niet waar je langskomt |
 | 2 | 11 | Ring om oneven: welke woorden accepteert hij? | C (een oneven aantal a's) | 2 | Terug naar slide 10, vijf woorden samen |
 | 2b | 11 | Ring om oneven. Accepteert hij het lege woord? (ja of nee) | Nee | 2 | Herhaal: bij het lege woord blijf je in de begintoestand, en die heeft hier geen ring |
-| 3 | 13 | Precies één a: welke toestand krijgt de ring? | B (een) | 3 | Opdracht 1e klassikaal, dan opnieuw |
+| 3 | 13 | Precies één a: welke toestand krijgt de ring? | B (een) | 3 | Doe samen de eerste twee rijen van opdracht 4a, met de vinger op de tekening |
 | 3b | 13 | Is een toestand een eindtoestand omdat je er tijdens het woord langs komt? (ja of nee) | Nee | 3 | Herhaal: een eindtoestand heeft een ring, en alleen het eind van het woord telt |
 
 Wat een fout antwoord betekent:
@@ -121,14 +116,16 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 11 minuten.** Begin pas als moment 2 en 3 goed gingen; doe anders eerst opdracht 1e klassikaal. Geen computer nodig.
+**Slide 14, 11 minuten.** Begin pas als moment 2 en 3 goed gingen; doe anders eerst samen de eerste twee rijen van opdracht 4a. Geen computer nodig.
+
+Wie klaar is, maakt opdracht 6.
 
 Op de slide staat:
 
 - Havo: opdracht 2, 3 en 4. Vwo: opdracht 3 en 5.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
-- Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 6.
+- Vast? Hint, dan je buur, dan ik.
+- Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -139,7 +136,7 @@ Op de slide staat:
 | 5 | Een automaat ontwerpen: begint met a | extra | in de les, 6 min. |
 | 6 | Zelf een regel en automaat bedenken | extra | extra |
 
-Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4). Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4), havo geen. Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -147,7 +144,7 @@ Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4). Wie bij moment 2 of 3 onder 
 
 1. Accepteert hij abbaab? (doel 1; ja)
 2. Welke woorden accepteert hij? (doel 2; woorden met twee b's direct na elkaar)
-3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)
+3. Een andere automaat heeft de toestanden uit, zacht en fel. Hij zegt ja als de lamp brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)
 
 Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak "eindigt op bb" voorkomt. Is vraag 3 onder de 80%, begin de volgende les dan met een regel op het bord waarbij de klas de ringen zet. Is vraag 1 onder de 80%, volg dan samen nog een woord met de vinger.
 
@@ -172,6 +169,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met de figuren, één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md) met de figuren. Deel het pas uit bij slide 12: bovenaan staat wat een eindtoestand is.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
 - Slide 3 bedien je zelf met de knoppen a en b, in het venster dat de klas ziet, niet in de presentatorweergave.

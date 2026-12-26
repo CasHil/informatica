@@ -1,4 +1,4 @@
-# Antwoorden B1.9: De kortste route
+# Antwoorden B1.9: De kortste route vinden
 
 ## Opdracht 1
 
@@ -6,9 +6,9 @@
 
 | ronde | vastgezet | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | A (0) | 5 (A) | × | 2 (A) | × | × |
-| 2 | D (2) | **4 (D)** | × | 2 (A) | 6 (D) | × |
-| 3 | B (4) | 4 (D) | 13 (B) | 2 (A) | 6 (D) | × |
+| 1 | A (0) | 5 (A) | · | 2 (A) | · | · |
+| 2 | D (2) | **4 (D)** | · | 2 (A) | 6 (D) | · |
+| 3 | B (4) | 4 (D) | 13 (B) | 2 (A) | 6 (D) | · |
 | 4 | E (6) | 4 (D) | 13 (B), 15 is niet korter | 2 (A) | 6 (D) | 9 (E) |
 | 5 | F (9) | 4 (D) | **11 (F)** | 2 (A) | 6 (D) | 9 (E) |
 | 6 | C (11) | 4 (D) | 11 (F) | 2 (A) | 6 (D) | 9 (E) |
@@ -25,10 +25,10 @@ Controle: A 0, D 2, B 4, E 6, F 9, C 11.
 
 | ronde | vastgezet | B | C | D | E | F | G |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | A (0) | 9 (A) | 3 (A) | × | × | × | × |
-| 2 | C (3) | **4 (C)** | 3 (A) | × | 5 (C) | × | × |
-| 3 | B (4) | 4 (C) | 3 (A) | 13 (B) | 5 (C) | × | × |
-| 4 | E (5) | 4 (C) | 3 (A) | **8 (E)** | 5 (C) | × | 9 (E) |
+| 1 | A (0) | 9 (A) | 3 (A) | · | · | · | · |
+| 2 | C (3) | **4 (C)** | 3 (A) | · | 5 (C) | · | · |
+| 3 | B (4) | 4 (C) | 3 (A) | 13 (B) | 5 (C) | · | · |
+| 4 | E (5) | 4 (C) | 3 (A) | **8 (E)** | 5 (C) | · | 9 (E) |
 | 5 | D (8) | 4 (C) | 3 (A) | 8 (E) | 5 (C) | 12 (D) | 9 (E) |
 | 6 | G (9) | 4 (C) | 3 (A) | 8 (E) | 5 (C) | 12 (D), 16 is niet korter | 9 (E) |
 | 7 | F (12) | 4 (C) | 3 (A) | 8 (E) | 5 (C) | 12 (D) | 9 (E) |
@@ -78,6 +78,8 @@ Elke ruit erbij maakt het aantal twee keer zo groot: 2ⁿ.
 **b.** (T2) Ja. 10 is korter dan 11, dus de kortste route van A naar F is nu direct: `['A', 'F']` met afstand 10. De afstanden van B tot en met E blijven gelijk.
 
 **c.** (T2) Zet de kanten in de dictionary: `"A": {"B": 9, "C": 3}`, `"B": {"A": 9, "C": 1, "D": 9}`, `"C": {"A": 3, "B": 1, "E": 2}`, `"D": {"B": 9, "E": 3, "F": 4}`, `"E": {"C": 2, "D": 3, "G": 4}`, `"F": {"D": 4, "G": 7}`, `"G": {"E": 4, "F": 7}`. Uitvoer voor F: route `['A', 'C', 'E', 'D', 'F']` en 12.
+
+**d.** (I) Nee. De route wordt A, C, E, F: 16 + 14 + 12 = 42. De oude route A, B, C, E, F heeft vier kanten en wordt 11 + 40 = 51. Elke kant telt er 10 bij, dus een route met minder kanten wint.
 
 ## Exit-ticket
 

@@ -1,4 +1,4 @@
-# Antwoorden D1.19: Een groot probleem opdelen
+# Antwoorden D1.19: Een groot programma opdelen in functies
 
 Alle code is uitgevoerd met Python 3.11 of nieuwer. Bij opdelen bestaat niet één goed antwoord: de uitwerkingen hieronder zijn voorbeelden. Let bij het nakijken op de punten die erbij staan.
 
@@ -221,13 +221,13 @@ Tests: `bepaal_sterkte("kaas")` geeft `zwak`, `bepaal_sterkte("kaas4")` geeft `m
 - Je kunt hem niet los testen met getallen waarvan je de uitkomst weet: je moet elke keer cijfers intypen en op het scherm kijken.
 - Het gemiddelde komt niet terug als waarde. `is_over` kan er niets mee, en je kunt de functie niet gebruiken voor cijfers die uit een lijst of een bestand komen.
 
-**b.** (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie altijd `True` teruggeeft. (Een opvallende tekst zoals "nog niet af" helpt bij `is_over` niet: in een `if` telt een niet-lege tekst als waar, dus het programma zegt gewoon "Over".), of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie voorlopig is.
+**b.** (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven. Een test met de verwachte uitkomst `False` mislukt zolang de functie altijd `True` teruggeeft. Een opvallende tekst zoals "nog niet af" helpt bij `is_over` niet: in een `if` telt een niet-lege tekst als waar, dus het programma zegt gewoon "Over".
 
 **c.** (I) `is_over(5.9, 0)` en `is_over(7.5, 3)`: met `or` geven die allebei `True`, terwijl `False` verwacht is. Een test waarbij beide voorwaarden waar zijn, ziet het verschil tussen `and` en `or` niet. Bespreek: kies tests die verschillende gevallen raken: alles goed, alleen het ene fout, alleen het andere fout, en de grens (precies 6).
 
 ## Opdracht 6
 
-(T2) De voorlopige versies:
+**a.** (T2) De voorlopige versies:
 
 ```python
 def stel_vraag(vraag):
@@ -280,6 +280,25 @@ Met de antwoorden `8`, `def` en `4` print het programma `Score: 2 van 3` en `Vol
 Losse tests van `geef_oordeel`: `geef_oordeel(3, 3)` geeft `Alles goed!`, `geef_oordeel(2, 3)` geeft `Voldoende`, `geef_oordeel(1, 3)` en `geef_oordeel(0, 3)` geven `Nog even oefenen`.
 
 Let op: het antwoord moet precies gelijk zijn. `Def` of `8 ` (met een spatie) telt als fout. Dat mag hier.
+
+**b.** (I) Alleen `speel_quiz` verandert:
+
+```python
+def speel_quiz(vragen):
+    score = 0
+    fout = []
+    for vraag in vragen:
+        if stel_vraag(vraag):
+            score = score + 1
+        else:
+            fout.append(vraag)
+    for vraag in fout:
+        if stel_vraag(vraag):
+            score = score + 1
+    return score
+```
+
+`stel_vraag` stelt nog steeds één vraag en zegt of het goed was. `geef_oordeel` krijgt nog steeds de score en het aantal. De functiekaart van `speel_quiz` blijft ook gelijk. Een leerling die de tweede ronde niet meetelt in de score, heeft ook een goed antwoord.
 
 ## Exit-ticket
 

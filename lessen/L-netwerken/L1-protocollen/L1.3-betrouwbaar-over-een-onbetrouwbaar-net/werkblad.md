@@ -1,6 +1,8 @@
-# Werkblad L1.3: Betrouwbaar over een onbetrouwbaar net
+# Werkblad L1.3: Wat als een pakketje zoekraakt?
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je zorgt dat een heel woord aankomt, ook als onderweg iets zoekraakt.
 
 ## Ontdekken: speel het kanaalspel
 
@@ -58,18 +60,21 @@ Een zender stuurt een woord in vier stukken. Een time-out is de tijd die de zend
 
 ## Opdracht 2: Speel een overdracht met dobbelstenen (havo)
 
-Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de 15 worpen, in volgorde:
+Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de worpen, in volgorde:
 
-`3  1  6  5  2  |  4  6  4  |  5  1  |  6  |  4  |  2  |  5  |  3`
+`3  1  6  5  2  4  6  4  5  1  6  4  2  5  3`
 
-**a.** Vul de tabel in. Ronde 1 is al half ingevuld.
+In elke ronde stuurt de zender alle stukken die nog niet bevestigd zijn. Daarna bevestigt de ontvanger elk stuk dat aankwam.
+
+**a.** Vul de tabel in. Het begin van ronde 1 staat er al. Je hebt niet alle regels nodig.
 
 | ronde | zender stuurt | worpen | kwijt | ontvanger bevestigt | worpen | kwijt |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | stuk 1, 2, 3, 4, 5 | 3, 1, 6, 5, 2 | | | 4, 6, 4 | |
+| 1 | stuk 1, 2, 3, 4, 5 | 3, 1, 6, 5, 2 | | | | |
 | 2 | | | | | | |
 | 3 | | | | | | |
 | 4 | | | | | | |
+| 5 | | | | | | |
 
 **b.** Hoeveel rondes zijn er nodig? ........
 
@@ -85,12 +90,12 @@ TCP bevestigt elk stuk en stuurt opnieuw bij verlies. UDP stuurt en vergeet.
 
 | toepassing | TCP of UDP | reden |
 | --- | --- | --- |
-| een bestand downloaden | | |
-| videobellen | | |
-| een e-mail versturen | | |
-| een online spel | | |
+| een werkstuk inleveren | | |
+| live meekijken met een wedstrijd | | |
+| een betaling doen | | |
+| een walkietalkie-app | | |
 
-**b.** Leg uit waarom TCP voor een online spel niet altijd handig is.
+**b.** Leg uit waarom TCP voor live meekijken niet altijd handig is.
 
 ..................................................................
 
@@ -168,3 +173,36 @@ def stuur_woord(kans, stukken):
 ..................................................................
 
 **j.** (vwo) Bereken hetzelfde bij kans 0,5. ........
+
+## Opdracht 6: Weet de ontvanger het wel zeker? (extra)
+
+De ontvanger stuurt een bevestiging. Die kan zoekraken. De ontvanger wil zeker weten dat de zender hem heeft gekregen.
+
+**a.** Bedenk een afspraak waarmee de ontvanger dat te weten komt.
+
+..................................................................
+
+**b.** Bekijk je laatste bericht. Wat weet de afzender ervan als dat bericht zoekraakt?
+
+..................................................................
+
+**c.** Bestaat er een afspraak waarbij allebei het helemaal zeker weten? Leg uit.
+
+..................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij stap 5 en 6. Welke stukken had de ontvanger daarvoor al?
+- **Opdracht 1, hint 2.** Bij c: tel eerst de stukken van stap 1, en daarna wat later opnieuw ging.
+- **Opdracht 1, hint 3.** Bij d: tel elk stuk dat de ontvanger bevestigt, ook in stap 6.
+- **Opdracht 2, hint 1.** Streep elke worp door die je gebruikt hebt. Zo weet je waar je bent.
+- **Opdracht 2, hint 2.** Na de vijf stukken komt de 4. Die hoort bij de bevestiging van het eerste stuk dat aankwam.
+- **Opdracht 3, hint 1.** Vraag bij elke toepassing: wat is erger, een gat of even wachten?
+- **Opdracht 4, hint 1.** Speel de zender: je wacht en er komt niets. Wat doe je?
+- **Opdracht 4, hint 2.** Bij f: de ontvanger krijgt twee keer de letter A. Is dat dezelfde?
+- **Opdracht 5, hint 1.** Kijk wanneer `bevestigd` waar is. Wat moet daarvoor gelukt zijn?
+- **Opdracht 5, hint 2.** Bij f: tel in een lus de uitkomsten bij elkaar op. Deel daarna.
+- **Opdracht 6, hint 1.** Kijk na jouw afspraak wie er nog iets niet zeker weet.
+- **Opdracht 6, hint 2.** Kijk steeds naar het allerlaatste bericht van je afspraak.

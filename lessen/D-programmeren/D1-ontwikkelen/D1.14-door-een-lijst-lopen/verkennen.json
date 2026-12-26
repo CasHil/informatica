@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "het-grootste-getal-zoeken",
     "titel": "Het grootste getal zoeken",
-    "intro": "Hier liggen acht kaarten dicht. Met **Volgende** gaat de volgende kaart open en de vorige weer dicht. Zoek zo het grootste getal en bedenk bij elke kaart wat je onthoudt.",
+    "intro": "Hoeveel moet je onthouden om het grootste getal te vinden? Er liggen acht kaarten dicht. Klik op **Start** en kijk steeds naar de open kaart.",
     "onderschriften": [
       "Acht kaarten liggen dicht. Je weet nog niets. Straks zie je steeds één kaart.",
       "Kaart 1 is 4. Dit is het enige getal dat je kent, dus het grootste tot nu toe is 4.",
@@ -38,7 +38,7 @@
     "dia": 4,
     "slug": "tellen-wat-aan-een-eis-voldoet",
     "titel": "Tellen wat aan een eis voldoet",
-    "intro": "Weer acht dichte kaarten. Met **Volgende** gaat steeds de volgende open en de vorige dicht. Tel hoeveel kaarten hoger zijn dan 5.",
+    "intro": "Hoeveel kaarten zijn hoger dan 5? Er liggen acht kaarten dicht. Klik op **Start** en tel mee.",
     "onderschriften": [
       "Acht kaarten liggen dicht. Je telt hoeveel kaarten hoger zijn dan 5. Je begint met de teller op 0, want je hebt nog niets geteld.",
       "Kaart 1 is 3. Niet hoger dan 5, dus de teller blijft 0.",
@@ -72,7 +72,7 @@
     "dia": 7,
     "slug": "for-lus-over-een-lijst",
     "titel": "De for-lus over een lijst",
-    "intro": "Met een `for`-lus voert Python hetzelfde blok uit voor elk element van een lijst, van voor naar achter. Klik op **Volgende** en kijk wat `cijfer` bij elke ronde krijgt.",
+    "intro": "Wat krijgt `cijfer` in elke ronde van de lus? Rechts zie je de lijst. Klik op **Start** en volg de regels.",
     "begrippen": [
       {
         "term": "Lijst",
@@ -108,7 +108,7 @@
     "dia": 9,
     "slug": "tellen-met-een-lus",
     "titel": "Tellen met een lus en een if",
-    "intro": "Dit programma telt hoeveel cijfers 6 of hoger zijn. Klik op **Volgende** en kijk wat er met het vakje `aantal` gebeurt.",
+    "intro": "Hoeveel cijfers zijn een 6 of hoger? Dit programma telt ze. Klik op **Start** en kijk naar het vakje `aantal`.",
     "begrippen": [
       {
         "term": "If",
@@ -228,7 +228,7 @@
     "dia": 11,
     "slug": "het-grootste-element-vinden",
     "titel": "Het grootste element vinden",
-    "intro": "Dit programma zoekt het grootste getal van een lijst. Klik op **Volgende** en kijk bij welke getallen het vakje `grootste` verandert.",
+    "intro": "Wanneer verandert het vakje `grootste`? Dit programma zoekt het grootste getal. Klik op **Start** en volg de getallen.",
     "begrippen": [
       {
         "term": "Lijst",
@@ -329,7 +329,7 @@
     "dia": 13,
     "slug": "lusvariabele-is-een-kopie",
     "titel": "De lusvariabele is een kopie",
-    "intro": "Dit programma probeert elk getal in de lijst 1 hoger te maken. Voorspel eerst wat `print(rij)` laat zien. Klik dan op **Volgende**.",
+    "intro": "Wordt de lijst door deze lus veranderd? Voorspel eerst wat `print(rij)` laat zien. Klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Kopie",
@@ -357,7 +357,7 @@
     "dia": 14,
     "slug": "een-lijst-veranderen-met-de-index",
     "titel": "Een lijst veranderen met de index",
-    "intro": "Om een element echt te veranderen, gebruik je de index: met `range(len(rij))` loopt de lus over alle indexen. Klik op **Volgende** en kijk wat er nu met de lijst gebeurt.",
+    "intro": "Hoe verander je een lijst met een lus? Deze lus gebruikt de index `i`. Klik op **Start** en kijk naar de lijst.",
     "begrippen": [
       {
         "term": "len en range",

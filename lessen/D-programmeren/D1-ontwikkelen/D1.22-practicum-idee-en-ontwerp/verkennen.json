@@ -3,7 +3,7 @@
     "component": "Zeef",
     "slug": "kern-en-uitbreidingen",
     "titel": "Kern en uitbreidingen",
-    "intro": "Hier staan zeven wensen voor een programma dat bijhoudt wie welke spullen van je heeft geleend. Je hebt één les om te bouwen. Kies eerst zelf de drie wensen die je als eerste maakt en klik dan op **Volgende**.",
+    "intro": "Welke drie wensen bouw je als eerste? Dit zijn zeven wensen voor een programma over uitgeleende spullen. Kies er zelf drie en klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Kern",
@@ -16,7 +16,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Welke drie wensen horen bij de kern? Kies eerst zelf en klik dan op **Volgende**.",
+        "vraag": "Welke drie wensen horen bij de kern? Kies eerst zelf en klik dan op **Start**.",
         "antwoord": "A (een spul toevoegen), B (alle spullen tonen) en D (tellen per persoon). Daarmee kun je al bijhouden wie wat heeft en daar iets over zeggen."
       },
       {

@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.1 Tabellen en hun verbanden"
+title: "C5.1 Databases: tabellen en hun verbanden"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---
 
-# Waar bewaar je alle cijfers?
+# Databases: tabellen en hun verbanden
 
-Tabellen en hun verbanden
+Waar bewaar je alle cijfers?
 
 <!--
-Les C5.1. Vorige les in dit domein: C3.2 (representaties vergelijken). Volgende les: C5.2 (SELECT en WHERE).
-Klaarleggen: wisbordjes en stiften, werkblad C5.1 (één per leerling, met de drie tabellen en de platte lijst op papier), exit-tickets.
+Les C5.1. Vorige les in dit domein: C3.2 De beste vorm voor je gegevens kiezen. Volgende les: C5.2 (SELECT en WHERE).
+Klaarleggen: wisbordjes en stiften, werkblad C5.1 (één per leerling, opdracht 1 op een eigen blad), exit-tickets.
 -->
 
 ---
@@ -44,13 +44,13 @@ Zeg erna: "Zo'n lijst is vandaag ons onderwerp. Ze heet ook wel een tabel."
 
 ---
 
-# Na deze unit kun je vragen stellen aan een database
+# Na deze unit stel je vragen aan databases
 Een database is een verzameling tabellen met gegevens.
 
-- C5.1: lezen hoe gegevens in tabellen staan
-- C5.2: een vraag stellen met SELECT en WHERE
-- C5.3: sorteren, tellen en groeperen
-- C5.4 tot en met C5.6: combineren, oefenen, uitwisselen
+- Vandaag: lezen wat in tabellen staat
+- Les 2: vragen met SELECT en WHERE
+- Les 3: sorteren, tellen en groeperen
+- Daarna: combineren, oefenen en uitwisselen
 
 <!--
 OVERZICHT (0:03 tot 0:04). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
@@ -60,7 +60,6 @@ Loop de vier punten langs: eerst lezen (vandaag), dan vragen stellen (C5.2 en C5
 
 ---
 layout: statement
-build: lines
 ---
 
 # Sam verhuist naar Bunnik
@@ -69,7 +68,7 @@ Hoeveel regels pas je aan in de lijst op je werkblad?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1: de platte lijst van alle 24 cijfers, met naam, woonplaats, vak, docent en cijfer op elke regel.
-Deel het werkblad uit. In tweetallen, 3 minuten: turf de regels met Sam (opdracht 1a). Antwoord opschrijven, nog niets zeggen.
+Deel alleen het blad met opdracht 1 uit. In tweetallen, 3 minuten: turf de regels met Sam (opdracht 1a). Antwoord opschrijven, nog niets zeggen.
 Ik zeg nog niets over tabellen of sleutels. Loop rond: wie telt er 3? (cijfer 19 uit november staat onderaan.)
 -->
 
@@ -117,7 +116,7 @@ ONTDEKKEN (0:11 tot 0:12). Drie lijsten in plaats van één: leerlingen, vakken 
 Sam verhuizen: 1 plek. Smit vervangen: 1 plek. Samen 2 in plaats van 14.
 Voorspel eerst in tweetallen, 1 minuut: "Hoe weet je nu welk cijfer bij wie hoort? Er staat geen naam meer in de cijferlijst." Laat ze het nummer zelf vinden.
 De klas let op de plek waar Sam en Wiskunde nu staan en op de kolommen met nummers. Een leerling verklaart waarom twee aanpassingen genoeg zijn.
-In de cijferlijst staat maar een stukje (8 van de 24 cijfers); de hele tabel staat op het werkblad.
+In de cijferlijst staat maar een stukje (8 van de 24 cijfers); de hele tabel krijgen ze straks op het werkblad.
 -->
 
 ---
@@ -140,9 +139,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: rij, kolom en primaire sleutel
-- Uitleggen: waarom aparte tabellen, in één zin
-- Opzoeken: wie en welk vak erbij hoort
+- Rij, kolom en primaire sleutel aanwijzen
+- Uitleggen waarom je aparte tabellen gebruikt
+- Opzoeken wie en welk vak erbij hoort
 
 </Stagger>
 
@@ -176,6 +175,7 @@ const stappen = [
 <TabelSpoor :tabel="klein" :code="true" :stappen="stappen" />
 
 <!--
+Deel nu de rest van het werkblad uit, met de drie tabellen.
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: de woorden rij en kolom, op iets wat ze al kennen uit D1.17.
 Klik 1: "Welke dictionary is dit? Index 1. In de tabel: de rij van Noor." Klik 2: "Welke sleutel? voornaam. In de tabel: de kolom." Klik 3: de cel, het snijpunt: precies wat leerlingen[1]["voornaam"] in Python doet.
 Een tabel is dus geen nieuw ding: het is een lijst van dictionaries, op papier netjes onder elkaar gezet. Je ziet maar een stukje van de tabel (3 rijen, 3 kolommen).
@@ -319,17 +319,19 @@ Heeft minder dan 80% het goed, doe dan eerst nog één cijfer samen (cijfer 6) v
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3, 4a tot en met 4c
-- Vwo: opdracht 3, 4a tot en met 4c, 5a, 5b
-- Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik. Klaar: opdracht 6
+- Vwo: 3b, 3c, 4a tot en met 4c, 5a, 5b
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
+
+Thuis havo: 4d. Thuis vwo: 5c. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
-De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
+De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
-Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3, 4a tot en met 4c en 5a, 5b (7 minuten).
+Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: 3b, 3c, 4a tot en met 4c en 5a, 5b.
 Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een computer nodig.
 -->
 
@@ -340,9 +342,10 @@ Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een c
 1. Wat is de primaire sleutel van vakken?
 2. Sam verhuist. Welke tabel pas je aan, en hoeveel rijen?
 3. Een cijfer heeft leerling_id 4 en vak_id 3. Wie en welk vak?
+4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. vak_id (doel 1). 2. leerlingen, één rij; in de platte lijst waren het er 4 (doel 2). 3. Yara en Informatica (doel 3).
 Na de les sorteer ik de briefjes op vraag 3 en noteer ik het percentage goed per vraag. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van C5.2 de klas eerst nog een cijfer opzoeken met de drie stappen.
 -->
@@ -353,7 +356,7 @@ layout: end
 
 # Hoe vraag je dit aan de computer?
 
-Volgende les: SELECT en WHERE
+Volgende les: SQL, gegevens opzoeken met SELECT en WHERE
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik: nu je weet hoe de gegevens erin staan, leer je ze met een korte zin op te vragen. Dat is SQL: C5.2.

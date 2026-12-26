@@ -10,17 +10,17 @@ Drie spelers in een spel, elk in een eigen dictionary, en bij Yara zit een tikfo
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.25 Practicum eigen programma: afronden, presenteren en terugkijken |
+| **Vorige les** | D1.25 Eigen programma 4: afronden en presenteren |
 | **Volgende les** | D1.27 Objecten laten samenwerken |
-| **Voorkennis** | een dictionary per ding, met sleutels als eigenschappen, en een waarde veranderen met een toekenning (D1.16, D1.17); `KeyError` (D1.16); functies met parameters en `return` (D1.11); het kader met tijdelijke vakjes van een functie en de bladwijzer bij de aanroep (D1.12); het naamkaartje: twee namen kunnen aan hetzelfde ding hangen, en een functie kan via zijn parameter de inhoud van een lijst of dictionary veranderen (vwo-opdracht 5 van D1.13 en D1.14, opdracht 6 van D1.17); het woord methode en de punt (`scores.append(12)`, `naam.lower()`; D1.13, D1.15) |
+| **Voorkennis** | een dictionary per ding, met sleutels als eigenschappen, en een waarde veranderen met een toekenning (D1.16, D1.17); `KeyError` (D1.16); functies met parameters en `return` (D1.11); het kader met tijdelijke vakjes van een functie en de bladwijzer bij de aanroep (D1.12); het naamkaartje: twee namen kunnen aan hetzelfde ding hangen, en een functie kan via zijn parameter de inhoud van een lijst of dictionary veranderen (vwo-opdracht 6 van D1.13, vwo-opdracht 5 van D1.14, opdracht 6 van D1.17); het woord methode en de punt (`scores.append(12)`, `naam.lower()`; D1.13, D1.15) |
 
 ## Leerdoelen
 
 Aan het eind van de les kan de leerling:
 
-1. van een gegeven klasse objecten **maken** (`noor = Speler("Noor")`) en een attribuut lezen met een punt (`noor.levens`) (toepassen). Je laat het zien door de regel te schrijven die een speler met een gegeven naam maakt (controlemoment 1 en exit-ticket vraag 1).
-2. een methode **schrijven** en bij een aanroep zeggen welk object `self` is (toepassen; bij `noor.raak()` is dat het object van `noor`). Je laat het zien door een methode te schrijven en bij een aanroep `self` aan te wijzen (controlemoment 2, opdracht 2a en 2b en exit-ticket vraag 2).
-3. **voorspellen** wat een programma met twee of meer objecten van dezelfde klasse print: elk object heeft zijn eigen attributen (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 3 en 4 en exit-ticket vraag 3).
+1. van een gegeven klasse objecten **maken** (`noor = Speler("Noor")`) en een attribuut lezen met een punt (`noor.levens`) (toepassen). Je laat het zien door de regel te schrijven die een speler met een gegeven naam maakt (controlemoment 1 en 2 en exit-ticket vraag 1).
+2. een methode **schrijven** en bij een aanroep zeggen welk object `self` is (toepassen; bij `noor.raak()` is dat het object van `noor`). Je laat het zien door een methode te schrijven en bij een aanroep `self` aan te wijzen (controlemoment 3, opdracht 2a en 2b en exit-ticket vraag 2).
+3. **voorspellen** wat een programma met twee of meer objecten van dezelfde klasse print: elk object heeft zijn eigen attributen (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 4 en 5 en exit-ticket vraag 3).
 
 De doelen komen op slide 6, nadat de leerlingen zelf een maker hebben geschreven en hebben gezien dat alle functies dezelfde eerste parameter hebben.
 
@@ -45,11 +45,11 @@ Vaste woorden: een **klasse** is de mal ("mal" is het beeld, "klasse" de vakterm
 
 Het langste stuk uitleg achter elkaar is 7 minuten: slide 7 en 8 samen, met bij elke klik een vraag aan de klas.
 
-> **Loopt de les uit?** Klik op slide 7 klik 3 en 4 door met "dit komt zo". Is dat niet genoeg, geef dan `genees` (2b) kant-en-klaar op het bord. Daarna kort je het zelfstandig werken in tot zeven minuten; 4b en 6a tot en met 6d worden dan huiswerk. Sla slide 10 en 11, controle 4 en het exit-ticket nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
+> **Loopt de les uit?** Klik op slide 7 klik 3 en 4 door met "dit komt zo". Is dat niet genoeg, geef dan `genees` (2b) kant-en-klaar op het bord. Daarna kort je het zelfstandig werken in tot zeven minuten; wat niet af is, wordt huiswerk. Sla slide 10 en 11, controle 4 en het exit-ticket nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Een ophaalvraag uit D1.17: wat zet dit programma op het scherm? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Een ophaalvraag uit D1.17 (rekenen met een lijst van dictionaries): wat zet dit programma op het scherm? Iedereen houdt het wisbordje tegelijk omhoog.
 
 ```python
 def raak(speler):
@@ -61,14 +61,14 @@ print(noor["levens"])
 ```
 
 - Goed: B (2). De parameter `speler` is een tweede naamkaartje aan de dictionary van `noor`.
-- A (3): denkt dat de functie een kopie krijgt. Een toekenning aan een sleutel op de kaart verandert buiten wel iets (opdracht 5 van D1.13, opdracht 6 van D1.17).
+- A (3): denkt dat de functie een kopie krijgt. Een toekenning aan een sleutel op de kaart verandert buiten wel iets (opdracht 6 van D1.13, opdracht 6 van D1.17).
 - C (1): telt twee keer af.
 - D (een foutmelding): denkt dat een functie de dictionary van het hoofdprogramma niet kan gebruiken.
 
 Vraag daarna mondeling:
 
 1. "Bij welk ding hoort de functie `raak`?" Bij een speler. "Waar zie je dat aan?" Aan de parameter. Dat antwoord heb je bij het ontdekken nodig.
-2. Uit C5.1: "Een tabel met leerlingen is een lijst van dictionaries. Wat is dan een rij, en wat is een kolom?" Een rij is één ding, een kolom één eigenschap. Een object blijkt straks zo'n rij te zijn.
+2. Uit C5.1 (gegevens in tabellen): "Een tabel met leerlingen is een lijst van dictionaries. Wat is dan een rij, en wat is een kolom?" Een rij is één ding, een kolom één eigenschap. Een object blijkt straks zo'n rij te zijn.
 
 Minder dan 80% goed: teken de kaart van Noor op het bord met twee naamkaartjes, `noor` en `speler`, en loop regel 2 na. Zonder dit beeld is `self` straks niet te volgen.
 
@@ -102,41 +102,11 @@ Noem bij elke regel de waarden hardop: de naam, het aantal levens en aan welke k
 
 **Slide 7, 3 minuten: twee keer hetzelfde programma.** Vraag voor elke klik: "Welke regels rechts horen hierbij?"
 
-| Klik | Wat oplicht | Wat je zegt |
-| --- | --- | --- |
-| 0 | | "Links jullie programma, rechts hetzelfde programma als klasse. Niets nieuws, alleen anders opgeschreven." |
-| 1 | `def maak_speler` en `__init__` | "Jullie maker heet hier `__init__`. Vooraan staat een extra parameter: self, de kaart die gevuld wordt." |
-| 2 | de dictionary en de twee regels `self.` | "Links krijgt de kaart sleutels, rechts attributen: self, een punt, de naam." |
-| 3 | `def raak(speler)` en `def raak(self)` | "raak staat nu ingesprongen in de klasse. De parameter speler heet daar self." |
-| 4 | de drie regels onderaan | "Maken: de naam van de klasse met haakjes. Aanroepen: eerst de speler, dan een punt, zoals bij append." |
+**Slide 8, 4 minuten: een object maken.** Vraag bij elke regel: "Aan welke kaart hangt self?" Zeg na klik 6: "`__init__` geeft niets terug. Python maakt de kaart en geeft hem zelf af."
 
-**Slide 8, 4 minuten: een object maken.** Vraag bij elke regel: "Aan welke kaart hangt self?"
+**Slide 10, 4 minuten: een methode aanroepen.** Vraag bij elke aanroep: "Wie staat er voor de punt?" Vraag na klik 7: "Ik typ `daan.raak()`. Aan welke kaart hangt self dan?" En: "Wat gebeurt er bij `raak(noor)`?" Een `NameError`: de naam `raak` bestaat alleen in de klasse.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "class: Python onthoudt de mal Speler. Er is nog geen enkele speler." |
-| 2 | 6 | "Speler met haakjes. Python maakt eerst een nieuwe, lege kaart." |
-| 3 | 2 | "Python roept zelf __init__ aan. self hangt aan de nieuwe kaart, naam krijgt Noor. Eén waarde, twee parameters: self vult Python in." |
-| 4 | 3 | "self.naam: op de kaart van self komt een attribuut naam." |
-| 5 | 4 | "Elke speler begint met 3 levens. Een speler zonder levens maken kan niet meer." |
-| 6 | 6 | "__init__ is klaar. self en naam verdwijnen. De kaart blijft en krijgt het naamkaartje noor." |
-| 7 | 7 | Vraag eerst: "Wat komt er nu bij?" Dan: "Dezelfde mal, een tweede kaart met eigen waarden." |
-| 8 | 8 | "Een attribuut lezen: het object, een punt, de naam. Daan, 3." |
-
-Zeg na klik 6: "`__init__` geeft niets terug. Python maakt de kaart en geeft hem zelf af."
-
-**Slide 10, 4 minuten: een methode aanroepen.** Vraag bij elke aanroep: "Wie staat er voor de punt?"
-
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "De mal van net, met raak erbij. Een functie in een klasse heet een methode." |
-| 2 en 3 | 9 en 10 | "Dit ken je: twee kaarten, noor en daan." |
-| 4 | 6 | "noor.raak(). Voor de punt staat noor. Aan die kaart hangt self. De haakjes zijn leeg, en toch krijgt raak iets mee." |
-| 5 | 7 | "De levens op de kaart van self: 3 min 1 is 2. De kaart van daan blijft zoals hij was." |
-| 6 | 11 | "De methode is klaar. self verdwijnt, de kaart houdt zijn nieuwe waarde." |
-| 7 | 12 | "Eén mal, twee kaarten, elk met eigen waarden." |
-
-Vraag daarna: "Ik typ `daan.raak()`. Aan welke kaart hangt self dan?" En: "Wat gebeurt er bij `raak(noor)`?" Een `NameError`: de naam `raak` bestaat alleen in de klasse.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -158,13 +128,7 @@ Na moment 4 zeg je de regel: "Elke keer dat je de klasse aanroept, komt er een n
 2. 2b in tweetallen: `genees(self, aantal)`. Help met een vraag ("Welke parameter staat altijd vooraan? Van welke speler zijn de levens?"), niet met het antwoord. Eén tweetal leest voor. Wijs aan: self vooraan, de eigen parameter erachter, en bij `noor.genees(5)` geef je alleen de 5 mee.
 3. 2c alleen, daarna de eerste regel van de uitvoer op het wisbordje (moment 5).
 
-Wat een fout antwoord betekent:
-
-- Moment 1: haalt mal (`class Speler`) en kaart (`noor`) door elkaar.
-- Moment 2: B telt de parameters van `__init__` (self vult Python zelf in); C roept de maker zelf aan (je roept de klasse aan); D ziet een object nog als dictionary.
-- Moment 3: A haalt mal en kaart door elkaar; B leest de aanroep niet ("Wie staat er voor de punt?"); D denkt dat lege haakjes betekenen dat er niets meegaat.
-- Moment 4: A denkt dat dezelfde waarde hetzelfde object betekent; B denkt dat een naam maar één keer mag; C haalt een attribuut lezen en een methode zonder `return` door elkaar.
-- Moment 5: `6 3` vergeet dat `daan.raak()` een andere kaart raakt; `5 2` leest `genees` als toekenning; `4 2` is de 5 kwijt.
+Wat een fout antwoord betekent, staat in de notities.
 
 ## Zelfstandig werken
 
@@ -173,17 +137,17 @@ Wat een fout antwoord betekent:
 | Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
 | --- | --- | --- | --- | --- |
 | 3 | vastzetting | De klasse `Huisdier` lezen, op papier | in de les (5 min) | overslaan |
-| 4a | vastzetting | `Rekening` uitvoeren en de fout in `stort` herstellen | in de les (5 min) | in de les |
-| 4b | verdieping | `neem_op`: opnemen met een regel | huiswerk | in de les (samen met 4a 7 min) |
+| 4a | vastzetting | `Rekening` uitvoeren en de fout in `stort` herstellen | in de les (5 min) | huiswerk |
+| 4b | verdieping | `neem_op`: opnemen met een regel | huiswerk | huiswerk |
 | 4c en 4d | verdieping | Een tweede rekening en `overzicht` | huiswerk | huiswerk |
 | 5 | synthese | Een klasse `Nummer` en een lijst met objecten | huiswerk | huiswerk |
-| 6a tot en met 6d | verdieping | Een methode bewaakt een regel | overslaan | in de les (3 min) |
-| 6e tot en met 6i | verdieping | Een tikfout in een attribuut, en `__str__` | overslaan | huiswerk |
-| 7 | synthese | Een speler met een rugzak | extra | extra |
+| 6a tot en met 6g | verdieping | Een methode bewaakt een regel; een tikfout in een attribuut | overslaan | in de les (10 min) |
+| 6h en 6i | verdieping | `__str__` | overslaan | huiswerk |
+| 7 | synthese | Een speler met een rugzak, en een gedeelde rugzak | extra | extra |
 
-Huiswerk: basisroute ongeveer 30 minuten, verdiepingsroute ongeveer 35 minuten, op de computer. Wat van de eigen route in de les niet af is, komt erbij. Opdracht 5 heeft iedereen nodig: D1.27 begint bij een lijst met objecten.
+Huiswerk: basisroute ongeveer 30 minuten, verdiepingsroute ongeveer 35 minuten, op de computer. Wat van de eigen route in de les niet af is, komt erbij. Opdracht 5 heeft iedereen nodig: D1.27 begint bij een lijst met objecten. Wie thuis geen computer heeft, schrijft de code op papier en test hem vóór D1.27 op school.
 
-Wie bij moment 3 of 5 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij 4b en 6 "Hoe controleer je dat?".
+Wie bij moment 3 of 5 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij opdracht 6 "Hoe controleer je dat?".
 
 Wat je vaak ziet:
 
@@ -210,8 +174,8 @@ Sorteer de briefjes na de les op vraag 2. Wie `trucs = trucs + 1` schrijft, of "
 Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Een havoleerling die het wil, volgt de basisroute.
 
 - **Basisroute:** een klasse lezen (opdracht 3), een kleine klasse schrijven (opdracht 4) en thuis een dictionary uit D1.17 ombouwen tot een klasse (opdracht 5). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat opdracht 3 over en onderzoekt waar een klasse wel en niet tegen beschermt (opdracht 6). Een methode kan een regel bewaken, maar een tikfout in een attribuut maakt stil een nieuw attribuut, net als bij een dictionary.
-- **Sneller klaar:** opdracht 7, een speler met een lijst als attribuut. Dat is de aanloop naar D1.27.
+- **Verdiepingsroute:** slaat opdracht 3 over, begint bij opdracht 6 en onderzoekt waar een klasse wel en niet tegen beschermt (opdracht 6). Een methode kan een regel bewaken, maar een tikfout in een attribuut maakt stil een nieuw attribuut, net als bij een dictionary.
+- **Sneller klaar:** opdracht 7, een speler met een lijst als attribuut. Bij 7b delen twee spelers één lijst; dat is de aanloop naar D1.27.
 - **Meer steun nodig:** de leerling legt bij elke aanroep een geel plakbriefje "self" op de goede kaart, en tekent de kaarten zelf zoals op het werkblad.
 
 ## Misconcepties
@@ -233,7 +197,7 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, een paar gele plakbriefjes met "self" erop.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1 tot en met 3 zijn op papier.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes en één geel plakbriefje "self" per tweetal.
+- Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1 tot en met 3 zijn op papier.
 - De `KeyError: 'levens'` op slide 4 is in elke versie van Python 3 gelijk. De andere meldingen zijn die van Python 3.11 en nieuwer. Tot en met 3.9 ontbreekt de naam van de klasse (`__init__() missing …` in plaats van `Huisdier.__init__() missing …`).

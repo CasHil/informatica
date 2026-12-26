@@ -14,7 +14,7 @@
         "uitleg": "Een extra tabel waarin elke rij één combinatie van twee dingen is, bijvoorbeeld één inschrijving van één lid voor één toernooi."
       }
     ],
-    "intro": "In elke cel van een tabel hoort één waarde. Maar wat doe je als een lid aan meerdere toernooien meedoet, en je ook wilt bijhouden of elke inschrijving is betaald? Je ziet drie pogingen om dit op te lossen; de gele cellen laten zien wat er misgaat.",
+    "intro": "Waar zet je de drie toernooien van Yara? Je ziet tabellen van een volleybalclub. Klik op **Start** en kijk waar het misgaat.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: waar zet je de toernooien van een lid? Klik door naar de eerste poging, een kolom `toernooi_id` bij de leden. Wat gaat er mis?",
@@ -50,7 +50,7 @@
         "uitleg": "Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt."
       }
     ],
-    "intro": "Om te laten zien welke rijen bij elkaar horen, zet je in de ene tabel het nummer van een rij uit de andere tabel: een verwijzing. Elk lid speelt in één team, en een team heeft veel leden. Je ziet twee pogingen om te kiezen in welke tabel de verwijzing komt.",
+    "intro": "In welke tabel zet je het team van een lid? Je ziet Lid en Team, met daaronder tabellen. Klik op **Start** en volg de pogingen.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: komt de verwijzing in de tabel van de leden of in de tabel van de teams? Klik daarna door.",
@@ -90,7 +90,7 @@
         "uitleg": "Staat in een ER-diagram voor veel: meer dan één."
       }
     ],
-    "intro": "Een veel-op-veel-verband kun je niet met één kolom opslaan: in een cel past maar één waarde. De oplossing is een extra kader tussen de twee. Je ziet hoe de lijn tussen Lid en Toernooi wordt vervangen.",
+    "intro": "Hoe zet je een veel-op-veel-verband in tabellen? Je ziet Lid en Toernooi met één lijn. Klik op **Start** en kijk wat ertussen komt.",
     "opdrachten": [
       {
         "vraag": "Welk nieuw kader komt er, en welk gegeven staat erin?",
@@ -122,7 +122,7 @@
         "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo wijst lid_id 1 naar het lid met lid_id 1."
       }
     ],
-    "intro": "Een lid kan aan meerdere toernooien meedoen en een toernooi heeft meerdere leden. Dat los je op met een tussentabel. Bovenaan staan de leden en de toernooien, daaronder de tussentabel inschrijvingen, die je rij voor rij leest.",
+    "intro": "Waar zie je wie aan welk toernooi meedoet? Je ziet leden, toernooien en inschrijvingen. Klik op **Start** en lees de rijen mee.",
     "opdrachten": [
       {
         "vraag": "Welke twee kolommen van inschrijvingen verwijzen naar een andere tabel?",
@@ -166,7 +166,7 @@
         "uitleg": "Staat in een ER-diagram voor veel: meer dan één."
       }
     ],
-    "intro": "Elke lijn in een ER-diagram wordt in de database iets anders. Je ziet een kleine bibliotheek met drie kaders: Afdeling, Boek en Lid. Bij elke lijn zie je wat er in de tabellen moet komen.",
+    "intro": "Wat wordt elke lijn in de database? Je ziet drie kaders: Afdeling, Boek en Lid. Klik op **Start** en ga de lijnen langs.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: welke lijn is één-op-veel en welke veel-op-veel? Klik daarna door.",

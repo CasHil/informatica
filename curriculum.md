@@ -64,38 +64,38 @@ Taal: Python.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| D1.1 | [Je eerste programma: opdrachten in volgorde](lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma/lesplan.md) | D1, A5 | hv |
-| D1.2 | [Variabelen: een naam voor een waarde](lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md) | D1 | hv |
+| D1.1 | [Je eerste programma in Python](lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma/lesplan.md) | D1, A5 | hv |
+| D1.2 | [Variabelen: waarden onthouden](lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md) | D1 | hv |
 | D1.3 | [Invoer en datatypes](lessen/D-programmeren/D1-ontwikkelen/D1.3-invoer-en-datatypes/lesplan.md) | D1 | hv |
 | D1.4 | [Rekenen en expressies](lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/lesplan.md) | D1 | hv |
 | D1.5 | [Keuzes maken met if en else](lessen/D-programmeren/D1-ontwikkelen/D1.5-if-en-else/lesplan.md) | D1 | hv |
-| D1.6 | [Meer keuzes: elif, and, or, not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
+| D1.6 | [Meer keuzes met elif, and, or en not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
 | D1.7 | [Herhalen met while](lessen/D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md) | D1 | hv |
 | D1.8 | [Herhalen met for en range](lessen/D-programmeren/D1-ontwikkelen/D1.8-for-en-range/lesplan.md) | D1 | hv |
-| D1.9 | [Practicum: lussen en keuzes in één spel](lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel/lesplan.md) | D1, A1 | hv |
+| D1.9 | [Practicum: een raadspel programmeren](lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel/lesplan.md) | D1, A1 | hv |
 | D1.10 | [Functies: een stuk code een naam geven](lessen/D-programmeren/D1-ontwikkelen/D1.10-functies/lesplan.md) | D1 | hv |
 | D1.11 | [Parameters en return](lessen/D-programmeren/D1-ontwikkelen/D1.11-parameters-en-return/lesplan.md) | D1 | hv |
 | D1.12 | [Wat een functie wel en niet kan zien (scope)](lessen/D-programmeren/D1-ontwikkelen/D1.12-scope/lesplan.md) | D1 | hv |
-| D1.13 | [Lijsten: veel waarden onder één naam](lessen/D-programmeren/D1-ontwikkelen/D1.13-lijsten/lesplan.md) | D1, B2, C3 | hv |
+| D1.13 | [Lijsten: veel waarden in één variabele](lessen/D-programmeren/D1-ontwikkelen/D1.13-lijsten/lesplan.md) | D1, B2, C3 | hv |
 | D1.14 | [Door een lijst lopen](lessen/D-programmeren/D1-ontwikkelen/D1.14-door-een-lijst-lopen/lesplan.md) | D1 | hv |
 | D1.15 | [Tekst als rij tekens](lessen/D-programmeren/D1-ontwikkelen/D1.15-tekst-als-rij-tekens/lesplan.md) | D1, C3 | hv |
 | D1.16 | [Dictionaries: opzoeken op naam](lessen/D-programmeren/D1-ontwikkelen/D1.16-dictionaries/lesplan.md) | D1, B2, C3 | hv |
-| D1.17 | [Structuren in elkaar: een lijst van dictionaries](lessen/D-programmeren/D1-ontwikkelen/D1.17-lijst-van-dictionaries/lesplan.md) | D1, C3 | hv |
+| D1.17 | [Een lijst van dictionaries](lessen/D-programmeren/D1-ontwikkelen/D1.17-lijst-van-dictionaries/lesplan.md) | D1, C3 | hv |
 | D1.18 | [Bestanden lezen en schrijven](lessen/D-programmeren/D1-ontwikkelen/D1.18-bestanden/lesplan.md) | D1 | hv |
-| D1.19 | [Een groot probleem opdelen](lessen/D-programmeren/D1-ontwikkelen/D1.19-probleem-opdelen/lesplan.md) | D1, A1 | hv |
+| D1.19 | [Een groot programma opdelen in functies](lessen/D-programmeren/D1-ontwikkelen/D1.19-probleem-opdelen/lesplan.md) | D1, A1 | hv |
 | D1.20 | [Leesbare code: namen, commentaar, opbouw](lessen/D-programmeren/D1-ontwikkelen/D1.20-leesbare-code/lesplan.md) | D1 | hv |
-| D1.21 | [Bibliotheken gebruiken](lessen/D-programmeren/D1-ontwikkelen/D1.21-bibliotheken/lesplan.md) | D1, A5 | hv |
-| D1.22 | [Practicum eigen programma: idee, eisen en ontwerp](lessen/D-programmeren/D1-ontwikkelen/D1.22-practicum-idee-en-ontwerp/lesplan.md) | D1, A1, A3 | hv |
+| D1.21 | [Bibliotheken: code van anderen gebruiken](lessen/D-programmeren/D1-ontwikkelen/D1.21-bibliotheken/lesplan.md) | D1, A5 | hv |
+| D1.22 | [Eigen programma 1: idee, eisen en ontwerp](lessen/D-programmeren/D1-ontwikkelen/D1.22-practicum-idee-en-ontwerp/lesplan.md) | D1, A1, A3 | hv |
 | D1.23 | [Practicum eigen programma: de kern bouwen en testen](lessen/D-programmeren/D1-ontwikkelen/D1.23-practicum-kern-bouwen/lesplan.md) | D1, A1, A3 | hv |
 | D1.24 | [Practicum eigen programma: uitbreiden en opknappen](lessen/D-programmeren/D1-ontwikkelen/D1.24-practicum-uitbreiden/lesplan.md) | D1, A1, A3 | hv |
-| D1.25 | [Practicum eigen programma: afronden, presenteren en terugkijken](lessen/D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/lesplan.md) | D1, A1, A3 | hv |
+| D1.25 | [Eigen programma 4: afronden en presenteren](lessen/D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/lesplan.md) | D1, A1, A3 | hv |
 | D1.26 | [Klassen en objecten](lessen/D-programmeren/D1-ontwikkelen/D1.26-klassen-en-objecten/lesplan.md) | D1 | v |
 | D1.27 | [Objecten laten samenwerken](lessen/D-programmeren/D1-ontwikkelen/D1.27-objecten-laten-samenwerken/lesplan.md) | D1 | v |
 | D1.28 | [Recursie: een functie die zichzelf aanroept](lessen/D-programmeren/D1-ontwikkelen/D1.28-recursie/lesplan.md) | D1, B1 | v |
 | D2.1 | [Code lezen: voorspel de uitvoer](lessen/D-programmeren/D2-inspecteren/D2.1-code-lezen/lesplan.md) | D2 | hv |
 | D2.2 | [Debuggen: soorten fouten en een aanpak](lessen/D-programmeren/D2-inspecteren/D2.2-debuggen/lesplan.md) | D2 | hv |
-| D2.3 | [Testen: testgevallen en randen](lessen/D-programmeren/D2-inspecteren/D2.3-testen/lesplan.md) | D2 | hv |
-| D2.4 | [Andermans code aanpassen](lessen/D-programmeren/D2-inspecteren/D2.4-andermans-code-aanpassen/lesplan.md) | D2 | hv |
+| D2.3 | [Je programma testen](lessen/D-programmeren/D2-inspecteren/D2.3-testen/lesplan.md) | D2 | hv |
+| D2.4 | [De code van iemand anders aanpassen](lessen/D-programmeren/D2-inspecteren/D2.4-andermans-code-aanpassen/lesplan.md) | D2 | hv |
 | D2.5 | [Herschrijven: zelfde gedrag, betere code](lessen/D-programmeren/D2-inspecteren/D2.5-herschrijven/lesplan.md) | D2 | hv |
 | D2.6 | [Elkaars code beoordelen](lessen/D-programmeren/D2-inspecteren/D2.6-elkaars-code-beoordelen/lesplan.md) | D2, A3 | hv |
 
@@ -105,13 +105,13 @@ Taal: Python.
 | --- | --- | --- | --- |
 | B1.1 | [Wat is een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.1-wat-is-een-algoritme/lesplan.md) | B1 | hv |
 | B1.2 | [Lineair zoeken: van voor naar achter](lessen/B-grondslagen/B1-algoritmen/B1.2-lineair-zoeken/lesplan.md) | B1 | hv |
-| B1.3 | [Binair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
-| B1.4 | [Sorteren: waarom en hoe](lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/lesplan.md) | B1 | hv |
+| B1.3 | [Binair zoeken: snel zoeken in een gesorteerde lijst](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
+| B1.4 | [Sorteren: een lijst op volgorde zetten](lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/lesplan.md) | B1 | hv |
 | B1.5 | [Twee sorteeralgoritmen vergelijken](lessen/B-grondslagen/B1-algoritmen/B1.5-twee-sorteeralgoritmen-vergelijken/lesplan.md) | B1 | hv |
 | B1.6 | [Verdeel en heers: merge sort](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
-| B1.7 | [Efficiëntie: stappen tellen](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
+| B1.7 | [Efficiëntie: hoeveel stappen kost een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
 | B1.8 | [Correctheid: klopt het altijd?](lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid/lesplan.md) | B1 | hv |
-| B1.9 | [De kortste route: een algoritme op een graaf](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
+| B1.9 | [De kortste route vinden](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
 | B1.10 | [Groei vergelijken: van lineair tot exponentieel](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
 | B2.1 | [Rij of keten: array en gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
 | B2.2 | [Tupels en records](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |
@@ -119,11 +119,11 @@ Taal: Python.
 | B2.4 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.4-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
 | B3.1 | [Toestanden: wat een machine onthoudt](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
 | B3.2 | [Een automaat tekenen en lezen](lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen/lesplan.md) | B3 | hv |
-| B3.3 | [Automaten die invoer herkennen](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
-| B3.4 | [Van automaat naar programma](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
+| B3.3 | [Automaten die invoer goedkeuren of afkeuren](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
+| B3.4 | [Een automaat programmeren in Python](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
 | B3.5 | [Wat een eindige automaat niet kan](lessen/B-grondslagen/B3-automaten/B3.5-wat-een-automaat-niet-kan/lesplan.md) | B3 | v |
-| B4.1 | [Een taal met regels: wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
-| B4.2 | [Afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |
+| B4.1 | [Wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
+| B4.2 | [Woorden maken met een grammatica: afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |
 | B4.3 | [Syntaxdiagrammen en BNF](lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf/lesplan.md) | B4 | hv |
 | B4.4 | [Reguliere expressies](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
 | B4.5 | [Grammatica en automaat: twee kanten van één taal](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
@@ -140,9 +140,9 @@ Taal: Python.
 | C4.2 | [Hexadecimaal en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
 | C4.3 | [Negatieve getallen en kommagetallen](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
 | C4.4 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
-| C4.5 | [Geluid: meten wat je hoort](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
+| C4.5 | [Hoe een computer geluid opslaat](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
 | C4.6 | [Compressie: bestanden kleiner maken](lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie/lesplan.md) | C4 | hv |
-| C5.1 | [Tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
+| C5.1 | [Databases: tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
 | C5.2 | [Vragen stellen met SELECT en WHERE](lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where/lesplan.md) | C5 | hv |
 | C5.3 | [Sorteren, tellen en groeperen](lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen/lesplan.md) | C5 | hv |
 | C5.4 | [Tabellen combineren met JOIN](lessen/C-informatie/C5-gestructureerde-data/C5.4-tabellen-combineren-met-join/lesplan.md) | C5 | hv |
@@ -163,8 +163,8 @@ Taal: Python.
 | E1.8 | [Het web: client, server en HTTP](lessen/E-architectuur/E1-decompositie/E1.8-het-web-client-server-http/lesplan.md) | E1 | hv |
 | E1.9 | [Een app ontleden: alle lagen samen](lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen/lesplan.md) | E1, A2 | hv |
 | E2.1 | [Digitale bedreigingen: wat kan er misgaan?](lessen/E-architectuur/E2-security/E2.1-wat-kan-er-misgaan/lesplan.md) | E2 | hv |
-| E2.2 | [Versleuteling](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
-| E2.3 | [Wachtwoorden, hashes en andere technische maatregelen](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
+| E2.2 | [Versleuteling: berichten geheimhouden](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
+| E2.3 | [Wachtwoorden veilig opslaan en andere beveiliging](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
 
 ### F: Interactie (10 lessen)
 
@@ -197,8 +197,8 @@ Hier komen de vaardigheden van domein A samen, in een product voor een echte geb
 | P.8 | [Bouwronde 3: verwerken wat de demo opleverde](lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.9 | [Eindproject 9: afmaken en opruimen](lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.10 | [Eindproject 10: testen met echte gebruikers](lessen/P-eindproject/P-eindproject/P.10-testen-met-echte-gebruikers/lesplan.md) | A1, F1 | hv |
-| P.11 | [Presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
-| P.12 | [Terugkijken: wat heb je gemaakt en wat doet het met mensen?](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
+| P.11 | [Eindproject 11: presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
+| P.12 | [Eindproject 12: terugkijken op je project](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
 
 ## Keuzethema's
 
@@ -229,8 +229,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | --- | --- | --- |
 | H1.1 | [Een database ontwerpen: entiteiten en verbanden](lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model/lesplan.md) | hv |
 | H1.2 | [ER-diagram: je database tekenen](lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen/lesplan.md) | hv |
-| H1.3 | [Van model naar tabellen](lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen/lesplan.md) | hv |
-| H1.4 | [Dubbele gegevens voorkomen: normaliseren](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
+| H1.3 | [Van ER-diagram naar tabellen](lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen/lesplan.md) | hv |
+| H1.4 | [Normaliseren: dubbele gegevens voorkomen](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
 | H1.5 | [Een database bouwen met SQL](lessen/H-databases/H1-informatiemodellering/H1.5-een-database-bouwen-met-sql/lesplan.md) | hv |
 | H1.6 | [Regels bewaken: sleutels en beperkingen](lessen/H-databases/H1-informatiemodellering/H1.6-regels-bewaken-sleutels-en-beperkingen/lesplan.md) | hv |
 | H2.1 | [Niet alles is een tabel: documenten en grafen](lessen/H-databases/H2-paradigmas/H2.1-niet-alles-is-een-tabel/lesplan.md) | hv |
@@ -251,7 +251,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | I2.3 | [Een neuraal netwerk van binnen](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
 | I2.4 | [Trainen, testen en waarom het misgaat](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
 | I2.5 | [Hoe een chatbot tekst schrijft](lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord/lesplan.md) | hv |
-| I2.6 | [Past dit probleem bij AI? Vooroordelen en grenzen](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
+| I2.6 | [Wanneer gebruik je AI, en wanneer niet?](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
 | I3.1 | [Practicum: een eigen model trainen](lessen/I-cognitive-computing/I3-toepassen/I3.1-practicum-eigen-model-trainen/lesplan.md) | hv |
 | I3.2 | [Eindopdracht: een toepassing bouwen en beoordelen](lessen/I-cognitive-computing/I3-toepassen/I3.2-eindopdracht-toepassing-bouwen-en-beoordelen/lesplan.md) | hv |
 | I2.7 | [Leren door belonen](lessen/I-cognitive-computing/I2-machine-learning/I2.7-leren-door-belonen/lesplan.md) | v |
@@ -297,7 +297,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | --- | --- | --- |
 | L1.1 | [Protocollen: afspraken tussen computers](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
 | L1.2 | [Netwerklagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
-| L1.3 | [Betrouwbaar over een onbetrouwbaar net](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
+| L1.3 | [Wat als een pakketje zoekraakt?](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
 | L1.4 | [Wat gebeurt er als het druk wordt?](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
 | L2.1 | [Adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
 | L2.2 | [Namen zoeken: DNS](lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns/lesplan.md) | hv |
@@ -320,8 +320,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | M2.2 | [Meten, beslissen, bijsturen: de regelkring](lessen/M-physical-computing/M2-besturen/M2.2-de-regelkring/lesplan.md) | hv |
 | M2.3 | [Hoe snel moet een besturing reageren?](lessen/M-physical-computing/M2-besturen/M2.3-op-tijd-reageren/lesplan.md) | hv |
 | M2.4 | [Eindopdracht besturing 1: model en opstelling](lessen/M-physical-computing/M2-besturen/M2.4-model-en-opstelling/lesplan.md) | hv |
-| M2.5 | [Practicum: de besturing programmeren en testen](lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen/lesplan.md) | hv |
-| M2.6 | [Eindopdracht: een systeem dat een proces bestuurt](lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces/lesplan.md) | hv |
+| M2.5 | [Eindopdracht besturing 2: programmeren en testen](lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen/lesplan.md) | hv |
+| M2.6 | [Eindopdracht besturing 3: toets en demo](lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces/lesplan.md) | hv |
 | M2.7 | [Soepel regelen](lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen/lesplan.md) | v |
 | M2.8 | [Meer dingen tegelijk doen](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
 
@@ -350,7 +350,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | --- | --- | --- |
 | O1.1 | [Hoe je ogen een scherm lezen](lessen/O-usability/O1-mens-en-interface/O1.1-hoe-je-ogen-een-scherm-lezen/lesplan.md) | hv |
 | O1.2 | [Geheugen en aandacht van de gebruiker](lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht/lesplan.md) | hv |
-| O1.3 | [Mikken en kiezen: de wetten van Fitts en Hick](lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen/lesplan.md) | hv |
+| O1.3 | [Snel de juiste knop raken: de wetten van Fitts en Hick](lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen/lesplan.md) | hv |
 | O1.4 | [Ontwerpen voor iedereen](lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen/lesplan.md) | hv |
 | O2.1 | [Een gebruikerstest opzetten](lessen/O-usability/O2-gebruikerstesten/O2.1-een-gebruikerstest-opzetten/lesplan.md) | hv |
 | O2.2 | [Waarnemen en meten](lessen/O-usability/O2-gebruikerstesten/O2.2-waarnemen-en-meten/lesplan.md) | hv |
@@ -375,8 +375,8 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | UX2.1 | [Voor wie ontwerp je? Persona's en scenario's](lessen/UX-user-experience/UX2-ontwerp/UX2.1-voor-wie-ontwerp-je/lesplan.md) | hv |
 | UX2.2 | [De reis van een gebruiker in kaart brengen](lessen/UX-user-experience/UX2-ontwerp/UX2.2-de-reis-van-een-gebruiker/lesplan.md) | hv |
 | UX2.3 | [Van schets naar klikbaar prototype](lessen/UX-user-experience/UX2-ontwerp/UX2.3-van-schets-naar-klikbaar-prototype/lesplan.md) | hv |
-| UX2.4 | [Practicum: bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |
-| UX2.5 | [Eindopdracht: een toepassing met verantwoording](lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md) | hv |
+| UX2.4 | [Practicum: je app bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |
+| UX2.5 | [Eindopdracht: je app en je keuzes verantwoorden](lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md) | hv |
 | UX1.6 | [Ethiek van beïnvloeden](lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden/lesplan.md) | v |
 | UX2.6 | [Effecten meten](lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten/lesplan.md) | v |
 
@@ -403,7 +403,7 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | --- | --- | --- |
 | R1.1 | [Modellen en simulaties: de werkelijkheid nabouwen](lessen/R-computational-science/R1-modelleren/R1.1-waarom-nabouwen/lesplan.md) | hv |
 | R1.2 | [Een model maken: van metingen naar regels](lessen/R-computational-science/R1-modelleren/R1.2-van-verschijnsel-naar-regels/lesplan.md) | hv |
-| R1.3 | [Stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
+| R1.3 | [Een model laten lopen: stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
 | R1.4 | [Toeval in een model](lessen/R-computational-science/R1-modelleren/R1.4-toeval-in-een-model/lesplan.md) | hv |
 | R2.1 | [Een epidemie simuleren](lessen/R-computational-science/R2-simuleren/R2.1-een-epidemie-simuleren/lesplan.md) | hv |
 | R2.2 | [Eenvoudige regels, ingewikkeld gedrag](lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels/lesplan.md) | hv |

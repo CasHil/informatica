@@ -1,4 +1,4 @@
-# Antwoorden R1.3: Stap voor stap in de tijd
+# Antwoorden R1.3: Een model laten lopen: stap voor stap in de tijd
 
 Alle getallen en uitvoer zijn nagerekend met Python 3.13.
 
@@ -63,7 +63,7 @@ Veelgemaakte fout: de plaats met de nieuwe snelheid uitrekenen (9,8 meter bij ti
 
 Twee keer zoveel stappen geeft de helft van de fout. De fout is 4,9 gedeeld door het aantal stappen.
 
-**b.** (T2) Meer dan 4900 stappen (4,9 : 4900 = 0,001).
+**b.** (T2) Er komt steeds 4,9 uit. 4,9 : 0,001 = 4900 stappen.
 
 **c.** (T2) Ongeveer 0,005 seconde. Een fout van 0,001 meter is voor een vallende bal ruim goed genoeg.
 
@@ -97,13 +97,15 @@ Twee keer zoveel stappen geeft de helft van de fout. De fout is 4,9 gedeeld door
 
 ## Opdracht 6
 
-(T2)
+**a.** (T2)
 
 | `dt` | 1 | 0.1 | 0.01 |
 | --- | --- | --- | --- |
 | **het programma print** | `6` | `5.1000000000000005` | `5.01` |
 
-In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de tijdstap.
+**b.** (T2) In het echt 5 seconde (20 = 0,8 · t²). De fout is ongeveer even groot als de tijdstap.
+
+**c.** (I) Nee. Na 5 seconden heeft de computer 20 − 4 · `dt` meter gerekend, dus altijd minder dan 20. Hij doet daarom nog een stap en print meer dan 5.
 
 ## Exit-ticket
 

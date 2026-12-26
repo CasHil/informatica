@@ -10,7 +10,7 @@ Wie is de grootouder van Mees? Niemand heeft het opgeschreven, en toch weet de k
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.7 Eén probleem, drie paradigma's |
+| **Vorige les** | J1.7 Eén programma in drie paradigma's |
 | **Volgende les** | J1.9 Hogere-ordefuncties en luie evaluatie |
 | **Voorkennis** | een lijst met lijstjes erin lezen: `ouders[1][0]` van links naar rechts (D1.13, D1.17); een dictionary met sleutels en waarden, `in` en een waarde veranderen (D1.16); `for` met `range` en door een lijst lopen (D1.8, D1.14); functies met parameters en `return`, en `None` als er niets terugkomt (D1.10, D1.11); `.upper()` op een tekst (D1.15); recursie met een basisgeval en een recursieve stap (D1.28) |
 
@@ -81,37 +81,21 @@ Helpende vragen: "Waar zit de schakel?" en "Werkt jouw regel ook voor Noor en Da
 
 **Slide 10, 2 minuten.** De feiten zijn een lijst met lijstjes, net als `ouders` op slide 2. Een patroon is zo'n lijstje met een hoofdletter op de plek van het gat. `is_variabele` kijkt of de eerste letter een hoofdletter is.
 
-**Slide 13, 3 minuten.** `zoek` is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: "Dit is slide 8 in code." Draai daarna `logica.py`: de twee regels onderaan geven de antwoorden van slide 6 en 8. Voeg `["ouder", "mees", "lars"]` toe en vraag opnieuw: de regel blijft gelijk.
+**Slide 13, 2 minuten.** `zoek` is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: "Dit is slide 8 in code." Draai daarna `logica.py`: de twee regels onderaan geven de antwoorden van slide 6 en 8. Is er tijd over, voeg dan `["ouder", "mees", "lars"]` toe en vraag opnieuw: de regel blijft gelijk.
 
-**Slide 15, 1 minuut.** "Jij schrijft op wat waar is. De motor zoekt hoe." Vraag: "Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?" Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies.
+**Slide 15, 1 minuut.** "Jij schrijft op wat waar is. De motor zoekt hoe." Vraag: "Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?" Stel de twee vragen alleen in woorden; de klas schrijft ze zelf op het werkblad. Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies.
 
 ## Voordoen (hardop denken)
 
 **Slide 8, 4 minuten.** De vraag `ouder(X, Y), ouder(Y, Z)`. Laat eerst voorspellen hoeveel antwoorden er komen (drie). Eén klik per ronde.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Twee doelen achter elkaar. Y staat in allebei. Dat is de schakel van net: Yara." |
-| 1 | "Eerste doel: ouder(X, Y). Alle vijf de ouder-feiten passen. De vrouw-feiten doen niet mee." |
-| 2 | "X is sam, Y is noor. Het tweede doel wordt dus ouder(noor, Z). Daan en Fenna: twee antwoorden." |
-| 3 | "Y is yara. Tweede doel: ouder(yara, Z). Mees: één antwoord." |
-| 4 | "Y is daan. ouder(daan, Z): niemand. Geen antwoord." |
-| 5 | "Y is fenna: niemand." |
-| 6 | "Y is mees: niemand. Drie antwoorden. De regel is de twee vragen samen." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Een variabele is hier geen vakje dat verandert, zoals in Python. Het is een gat dat in één antwoord overal dezelfde waarde heeft."
 
 **Slide 11, 3 minuten.** `past(["ouder", "sam", "X"], ["ouder", "sam", "noor"], {})`, één klik per stukje code. Zeg bij `past` steeds het patroon, het feit en het antwoord tot nu toe.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een patroon van drie woorden past niet op een feit van twee woorden. Dan meteen None." |
-| 2 | "Ik maak een kopie van het antwoord. Zo blijft het oude antwoord heel als dit feit niet past." |
-| 3 | "Ik loop woord voor woord door het patroon: ouder, dan sam, dan X." |
-| 4 | "Een variabele zonder waarde, zoals X? Dan krijgt hij het woord van het feit: X is noor." |
-| 5 | "Een variabele vervang ik door zijn waarde. Bij ouder en sam gebeurt niets." |
-| 6 | "Is het woord gelijk aan het woord in het feit? Zo niet, dan past het niet." |
-| 7 | "Alle woorden gehad zonder fout: geef het nieuwe antwoord terug, X is noor." |
+De zinnen per klik staan in de notities.
 
 Kan een leerling niet zeggen welk woord op de plek van het gat staat, ga dan terug naar slide 6 en laat de leerling bij één feit het gat aanwijzen.
 
@@ -126,7 +110,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 9 | Welke vraag vindt de dochters van Noor? | D | 2 | Teken de schakel K op het bord, dan slide 8 klik 2 |
 | 2b | 9 | Heeft Y in één antwoord twee verschillende waarden? (ja of nee) | Nee, in één antwoord overal dezelfde waarde | 2 | Slide 8, klik 2 en 3: elk antwoord is een eigen ronde |
 | 3 | 12 | Wat geeft deze aanroep van `past` terug? | A (`{"X": "noor"}`) | 3 | Slide 11 vanaf klik 4 |
-| 4 | 14 | Hoeveel antwoorden geeft `vraag([["vrouw", "X"]])`? | C (3) | 3 | Slide 6, tel hoe vaak "past" staat |
+| 4 | 14 | Hoeveel antwoorden geeft `vraag([["vrouw", "X"]])`? | C (3) | 3 | Laat op slide 3 de feiten met `vrouw` aanwijzen en tellen: drie |
 | 5 | 16 | Hoeveel antwoorden geeft `ouder(X, Y), vrouw(Y)`? | 3 | 1 en 2 | Maak 1c samen, doel voor doel |
 
 Wat een fout antwoord betekent:
@@ -160,7 +144,7 @@ Wat een fout antwoord betekent:
 | 5 | verdieping | De lusversie naast de motor | huiswerk | huiswerk |
 | 6 | synthese | Voorouders met recursie; `[{}]` en `[]` | extra | extra |
 
-Huiswerk: basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 4c, 5).
+Huiswerk: basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 4c, 5). Wie thuis geen computer heeft, schrijft de code op papier en test later op school.
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou 2a. Vaste vragen tijdens het rondlopen: "Welk gat staat in beide doelen?", "Welk woord staat nu op de plek van het gat?" en bij 3a: "Wat had je voorspeld?"
 
@@ -199,8 +183,8 @@ Na de les: vraag 2 goed … %, `ouder(X, Y), ouder(Z, daan)` … %, anders … %
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3. Tot slide 5 doen ze alleen Ontdekken.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - [logica.py](logica.py): de motor (ongeveer 50 regels, alleen Python). Zet het bij de leerlingen klaar en open het in je eigen editor voor slide 13.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3 tot en met 6; mag ook thuis. Opdracht 4c noemt een `KeyError`; die melding is op alle versies gelijk.
 - Slide 3, 4, 6 en 8 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Het spoor op slide 6 en 8 volgt hetzelfde zoekalgoritme als `logica.py`.

@@ -1,4 +1,4 @@
-# Antwoorden D1.22: Practicum eigen programma, het ontwerp
+# Antwoorden D1.22: Eigen programma 1: idee, eisen en ontwerp
 
 Bij een eigen programma bestaat er niet één goed antwoord. Hier staat wat ik nodig heb om een ontwerp te beoordelen: het ingevulde ontwerp van de uitleenlijst, de criteria voor mijlpaal 1, per idee uit het menu een voorbeeld, en de antwoorden op het exit-ticket. Het beoordelingsmodel van het hele practicum staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
 
@@ -104,8 +104,12 @@ Voor havo is alleen schrijven naar een bestand genoeg; dat is D1.18. Een lijst v
 
 ## De controlemomenten
 
-- **Slide 2:** B (R). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T2). De betekenis van de foute antwoorden staat in het lesplan.
+- **Slide 2:** B (R). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T2). De betekenis van de foute antwoorden staat in de notities bij de slides.
 - **Slide 3:** A, B en D. Een ander derde element is goed als het klein is en al iets doet (bijvoorbeeld E). C als eerste keuze is niet goed: zonder toevoegen valt er niets te bewaren.
+
+## Stap 7 (extra)
+
+(I) Goed is een invoer met de functie die hem moet opvangen, bijvoorbeeld: een cijfer `zeven` in woorden, bij `vraag_cijfer`. Of: het gemiddelde van een lege lijst, bij `gemiddelde`. Niet alles kan de klas al opvangen; dat opschrijven is ook goed.
 
 ## Exit-ticket
 

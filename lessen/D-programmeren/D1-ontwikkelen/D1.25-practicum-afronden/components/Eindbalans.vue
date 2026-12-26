@@ -32,7 +32,7 @@ const zinnen = [
   'Alles goed. Dan gebruik ik het één keer echt: Noor brengt de rekenmachine terug. Wat moet er staan?',
   'Er staat 2. Noor heeft er nog maar één van mij.',
   'Elke test was goed. Maar geen test deed afvinken en daarna tellen.',
-  'Tijd over: herstellen, een test erbij, alle tests opnieuw. Geen tijd: melden als bekend gebrek.',
+  'Heb je tijd? Herstel, test erbij, alle tests opnieuw. Geen tijd? Meld het.',
 ]
 </script>
 

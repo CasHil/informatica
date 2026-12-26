@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "tikken-tellen",
     "titel": "Tikken tellen",
-    "intro": "Dit zijn de vier schermen van Fietsklaar, een app om een afspraak bij een fietsenmaker te maken. De maker heeft 3 tikken nodig; voorspel hoeveel een nieuwe tester nodig heeft. Klik dan op **Volgende**: donker is een nodige tik, geel een extra tik.",
+    "intro": "Hoeveel tikken heeft iemand nodig die de app niet kent? De maker van Fietsklaar doet het in 3. Voorspel, klik op **Start** en daarna op **Volgende**: geel is extra.",
     "begrippen": [
       {
         "term": "Extra tik",
@@ -12,7 +12,7 @@
       }
     ],
     "onderschriften": [
-      "De vier schermen: start, tijd, gegevens en klaar. Jij als maker hebt maar 3 tikken nodig. Hoeveel heeft een nieuwe tester nodig?",
+      "De vier schermen: start, tijd, gegevens en klaar. De maker heeft maar 3 tikken nodig. Hoeveel heeft een nieuwe tester nodig?",
       "Tik 1 is op Afspraak maken (nodig). Tik 2 is op de titel van Kies een tijd: dat doet niets, dus een extra tik.",
       "Tik 3 is op Woensdag 16:00 (nodig). Tik 4 is op Wat is er stuk? op Andere tijd kiezen: de tester gaat terug, een extra tik.",
       "Tik 5 is weer Woensdag 16:00, een extra tik. Tik 6 is Bevestig (nodig). Nieuwe tester: 6 tikken, 3 nodig. De extra tikken zitten bij Kies een tijd en Wat is er stuk?."
@@ -38,7 +38,7 @@
     "dia": 8,
     "slug": "een-ding-tegelijk-veranderen",
     "titel": "Een ding tegelijk veranderen",
-    "intro": "Versie 1 van Fietsklaar kostte een nieuwe tester 6 tikken. Je verandert één ding en schrijft vooraf op wat je verwacht. Ga met **Volgende** door de stappen en kijk of je verwachting klopt.",
+    "intro": "Komt de verwachting uit als je één ding verandert? Versie 1 kostte een nieuwe tester 6 tikken. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Verwachting",

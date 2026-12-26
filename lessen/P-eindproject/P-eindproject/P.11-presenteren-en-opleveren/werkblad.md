@@ -1,8 +1,10 @@
-# Werkblad P.11: Presenteren en opleveren
+# Werkblad P.11: Eindproject 11: presenteren en opleveren
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 
 Product van de groep: ......................................................
+
+**Dit leer je.** Je vertelt in twee minuten wat je maakte en zorgt dat een ander verder kan.
 
 ## Opdracht 1: luister als Ria
 
@@ -78,7 +80,7 @@ Vul voor elke pitch die je ziet een kaart in. Geef per criterium 0 (niet te zien
 | 1 Gebruiker en probleem zijn duidelijk | |
 | 2 De proef werkt en laat de taak zien | |
 | 3 Er is bewijs, en de gebreken zijn genoemd | |
-| 4 Iedereen spreekt en beantwoordt vragen | |
+| 4 Beide vertellers spreken en beantwoorden vragen | |
 
 Top (wat zag je, bij welk criterium?): ..................................................................
 
@@ -91,7 +93,7 @@ Tip (wat had je anders gedaan?): ...............................................
 | 1 Gebruiker en probleem zijn duidelijk | |
 | 2 De proef werkt en laat de taak zien | |
 | 3 Er is bewijs, en de gebreken zijn genoemd | |
-| 4 Iedereen spreekt en beantwoordt vragen | |
+| 4 Beide vertellers spreken en beantwoorden vragen | |
 
 Top (wat zag je, bij welk criterium?): ..................................................................
 
@@ -112,8 +114,32 @@ Kies twee bekende gebreken uit jullie testrapport. Schrijf bij elk op wat je zou
 | | | |
 | | | |
 
+## Opdracht 6: kan een pitch waar zijn en toch misleiden? (extra)
+
+**a.** Schrijf een zin over jullie product die helemaal waar is, maar Ria of jullie gebruiker een te mooi beeld geeft.
+
+....................................................................................................
+
+**b.** Herschrijf de zin zodat de gebruiker goed kan beslissen. Wat moest erbij?
+
+....................................................................................................
+
 ## Huiswerk (ongeveer 15 minuten)
 
 1. Werk de README bij en vul het opleverdossier aan. Verdeel het werk in de groep.
 2. Geef of stuur de oplevering aan de echte gebruiker, met de kaart voor de gebruiker. Neem het antwoord mee naar de volgende les (terugkijken). Komt er geen antwoord, neem dan mee wat de testers bij de gebruikerstest zeiden.
 3. Vwo: maak opdracht 5.
+
+Geen computer thuis? Doe dit op school, vóór de volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat wil Ria als eerste weten voor ze een programma gebruikt?
+- **Opdracht 2, hint 1.** Begin deel 1 met de naam van je gebruiker, niet met ‘wij’.
+- **Opdracht 2, hint 2.** Haal deel 3 uit jullie testrapport: hoeveel testers, en wat ging goed?
+- **Opdracht 3, hint 1.** Stel je voor dat jij de volgende maker bent. Waarmee begin je?
+- **Opdracht 4, hint 1.** Kijk per criterium: heb je het gezien of gehoord? Zo niet, dan is het 0.
+- **Opdracht 5, hint 1.** Kies het gebrek waar de gebruiker het meeste last van heeft.
+- **Opdracht 6, hint 1.** Kijk naar een zin met een getal. Wie waren die testers, en welke taak deden ze?

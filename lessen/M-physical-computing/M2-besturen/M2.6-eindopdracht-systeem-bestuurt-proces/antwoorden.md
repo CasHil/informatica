@@ -1,4 +1,4 @@
-# Antwoorden M2.6: Eindopdracht, een systeem dat een proces bestuurt
+# Antwoorden M2.6: Eindopdracht besturing 3: toets en demo
 
 Hier staat alles wat je nodig hebt om de eindopdracht te beoordelen. Alle uitkomsten komen uit `draai_scenarios.py` met de uitwerkingen van M2.5 (gedraaid op 13 december 2026).
 
@@ -41,6 +41,8 @@ Wat leerlingen met een ander programma vaak zien, gedraaid:
 Die laatste kolom is wat "eerlijk" betekent: ook als alle eisen gehaald zijn, kan de leerling zeggen wat het systeem niet doet.
 
 **Als het proces een eis echt niet haalt.** Voorbeeld: een leerling kiest voor de kamer een eigen scenario met `buiten=0`. Dan is de verwarming te zwak om 20 graden te houden (bij 20 graden verliest de kamer meer warmte dan de verwarming levert). K1 kan dan niet gehaald worden, wat de ronde ook is. Dat is een goed gebrek om op te schrijven: de eis en het proces passen niet bij elkaar. Een leerling die dat zegt, begrijpt het model.
+
+**Stap 5, extra.** (I) Ja. Voorbeeld: een kamer met `buiten=4`. De verwarming is dan te zwak: de kamer komt niet boven 18,8 graden. K1 gaat fout, welke `RONDE`, `ONDER` of `BOVEN` je ook kiest. Het programma bepaalt alleen wanneer de verwarming aan staat, niet hoe sterk ze is. Elk ander voorbeeld met zo'n uitleg is goed.
 
 ## Niveau per opdracht (RTTI)
 
@@ -85,7 +87,7 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 | 4 | Realtime: de ronde | M2 | 10 | samen | de som op werkblad M2.4, `RONDE` in het programma, de testtabel |
 | 5 | Testen en de storing | M2, A1 | 15 | samen | testtabel van M2.5, de toets op scenario 1 en 2, de eindbalans |
 | 6 | Samenwerken en proces | A3 | 10 | alleen | de logboeken, het mijlpalenoverzicht, de tops en tips |
-| 7 | De eigen besturing uitleggen | M2, A3 | 15 | alleen | de regelvragen bij mijlpaal 4 en 5, reflectievraag 2 |
+| 7 | De eigen besturing uitleggen | M2, A3 | 15 | alleen | de regelvraag van M2.5 of M2.6, reflectievraag 2 |
 | 8 | Demo en terugblik | A1, A3 | 5 | alleen | de demoronde, het reflectieformulier |
 | | **Totaal** | | **100** | 70 samen, 30 alleen | |
 
@@ -104,7 +106,7 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de verwachting bij onderdeel 4 en 5. Havo: één ronde bepaald en de som uitgelegd; het ronde-onderzoek is geen eis. Vwo: een ronde-onderzoek met drie waarden, en bij onderdeel 5 een eigen scenario (werkblad, stap 5) om op niveau 3 uit te komen. Een havoleerling die die extra's doet, mag niveau 3 halen.
 
-**Onderdeel 7** bepaal je zo: het gemiddelde van de regelvragen bij mijlpaal 4 en 5. Komt dat op een half uit, dan bepaalt reflectievraag 2 of je naar boven of naar beneden afrondt.
+**Onderdeel 7:** de regelvraag van M2.5 of M2.6 en reflectievraag 2, samen gemiddeld. Geef ook reflectievraag 2 een niveau van 0 tot en met 3. Een half niveau mag.
 
 ### Het cijfer berekenen
 
@@ -129,16 +131,16 @@ De grens voor een 5,5 ligt bij 50 punten.
 
 ### Voorwaarden
 
-- **Wie de eigen besturing niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 na twee regelvragen op niveau 0, dan volgt eerst het gesprek hieronder. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 3, 4 en 5.
+- **Wie de eigen besturing niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 na de regelvraag en reflectievraag 2 op niveau 0, dan volgt eerst het gesprek hieronder. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 3, 4 en 5.
 - **Niet op tijd ingeleverd:** de laatste versie die er wel is (M2.5 of M2.6) wordt beoordeeld. Voor te laat inleveren zonder geldige reden gelden de regels van de school.
-- **Een partner valt uit:** de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvragen en het reflectieformulier later. Het product telt voor beiden, als uit het logboek en de regelvragen blijkt dat beiden eraan gewerkt hebben.
+- **Een partner valt uit:** de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvraag en het reflectieformulier later. Het product telt voor beiden, als uit het logboek en de regelvragen blijkt dat beiden eraan gewerkt hebben.
 - **Wie alleen werkte,** wordt met hetzelfde model beoordeeld. Bij onderdeel 6 vervalt "wat de partner deed"; het mijlpalenoverzicht en de tops en tips blijven.
 
 ## Individueel beoordelen in een tweetal
 
 Het risico van werken in tweetallen is dat één leerling het werk doet en de ander het cijfer krijgt. De opzet vangt dat op vier plekken op:
 
-1. **De regelvragen** bij mijlpaal 4 (M2.5) en mijlpaal 5 (vandaag): elke leerling krijgt een eigen vraag, de ene over een regel die de ander typte.
+1. **De regelvraag**, in M2.5 of vandaag: elke leerling krijgt een eigen vraag. In M2.5 gaat die over een regel die de ander typte.
 2. **Het logboek**: elke les schrijft elke leerling op wat die zelf deed en wat de partner deed. Twee logboeken die elkaar tegenspreken zijn een reden voor een vraag.
 3. **De exit-tickets** van M2.4 tot en met M2.6: individueel, over de eigen besturing.
 4. **Het reflectieformulier**, vraag 2 en 3: de uitleg van een regel van de partner, en ieders beeld van de samenwerking.
@@ -147,15 +149,15 @@ Het risico van werken in tweetallen is dat één leerling het werk doet en de an
 
 Eén regel per leerling. Vul hem in tijdens het aftekenen.
 
-| Leerling | Tweetal | Mijlpaal 1 | Mijlpaal 2 | Mijlpaal 3 | Mijlpaal 4 | Regelvraag 1 (0 tot 3) | Mijlpaal 5 | Regelvraag 2 (0 tot 3) | Mijlpaal 6 | Gesprek nodig? |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | | | | |
+| Leerling | Tweetal | Mijlpaal 1 | Mijlpaal 2 | Mijlpaal 3 | Mijlpaal 4 | Regelvraag (0 tot 3) | Mijlpaal 5 | Mijlpaal 6 | Gesprek nodig? |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | | | | |
 
 Voorbeelden van regelvragen voor vandaag, per soort (zie ook M2.5): rondleiding ("Laat de storing zien en wijs de regels aan die hem opvangen"), een regel ("Waarom staat de test op `fout` bovenaan?"), wat-als ("Wat gebeurt er met K1 als de ronde 6000 wordt? Voorspel, dan draaien"), een kleine verandering ("Laat de verwarming ook uitgaan boven 25 graden"; "Laat de pomp nooit langer dan 8 s achter elkaar draaien").
 
 ## De demoronde, het logboek en het reflectieformulier
 
-**De demoronde.** Twee tweetallen samen; elk laat in vier minuten een proef zien. Loop rond, luister mee en geef per leerling een niveau voor onderdeel 8:
+**De demoronde.** Twee tweetallen samen; elk laat in vier minuten een proef zien. Wie luistert, schrijft op een briefje de voorspelling, de uitkomst van de toets en wie er aan het woord was. Beoordeel onderdeel 8 met dat briefje en het reflectieformulier. Luister zelf bij twee of drie tweetallen mee. Let op:
 
 - Een voorspelling vooraf, met een getal: anders niveau 1.
 - Draaien en vergelijken met de toets; klopt het niet, dan een verklaring: niveau 2.
@@ -176,7 +178,7 @@ Voorbeelden van regelvragen voor vandaag, per soort (zie ook M2.5): rondleiding 
 
 ## Eigen werk, plagiaat en AI-hulp
 
-De regels voor de leerlingen staan sinds M2.4 op het werkblad: hulp vragen om iets te begrijpen mag, code van een ander of een AI-hulp neem je niet over, en je kunt elke regel uitleggen. De volledige uitwerking (keuze vooraf over AI-hulp, signalen, het mondelinge gesprek en wat de opzet al voorkomt) staat in de [antwoorden van D1.25](../../../D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/antwoorden.md#eigen-werk-plagiaat-en-ai-hulp). Voor dit practicum gelden dezelfde keuzes; de regels van de school gaan voor.
+De regels voor de leerlingen staan sinds M2.4 op het werkblad: hulp vragen om iets te begrijpen mag, code van een ander of een AI-hulp neem je niet over, en je kunt elke regel uitleggen. Wat je in M2.4 over AI-hulp hebt afgesproken, geldt ook hier.
 
 Signalen die bij dit practicum passen (elk is een reden voor een vraag, geen bewijs):
 

@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.6 Meer keuzes: elif, and, or, not"
+title: "D1.6 Meer keuzes met elif, and, or en not"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Meer dan twee wegen
+# Meer keuzes met elif, and, or en not
 
-elif, and en or
+Meer dan twee wegen: hoe kiest Python?
 
 <!--
 VOORAF. Les D1.6. Vorige les: keuzes maken met if en else (D1.5). Volgende les: herhalen met while (D1.7).
@@ -118,9 +118,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: welk blok draait, met één reden
-- Bepalen: de uitkomst van and en or
-- Schrijven: een voorwaarde met and of or
+- Voorspellen welk blok draait, en waarom
+- De uitkomst van and en or bepalen
+- Een voorwaarde met and of or schrijven
 
 </Stagger>
 
@@ -155,7 +155,18 @@ const poorten = [
 <!--
 UITLEG stap 1 en VOORDOEN (0:10 tot 0:14). Eén nieuw idee: if, elif en else vormen samen één keten. Python stelt de vragen van boven naar beneden en stopt bij de eerste die True is. Er draait altijd precies één blok.
 Ik wijs eerst aan wat er veranderd is: de tweede if is elif geworden, de derde is else geworden. elif heeft een eigen voorwaarde, else niet.
-Klik 1 tot en met 3: de munt 8. Klik 4 tot en met 7: de munt 15. Klik 8 tot en met 11: de munt 30. De hardop-denkzinnen staan in het lesplan.
+Bij elke munt stel ik twee vragen: "Wat is de volgende vraag?" en "True of False? Bij True stop ik, bij False ga ik door." Vanaf klik 5 zegt de klas ze mee.
+Klik 1: "Ik typ 8. In het vakje leeftijd zit 8."
+Klik 2: "Wat is de eerste vraag? Is 8 kleiner dan 12?"
+Klik 3: "True. Ik stop: '5 euro'. De rest van de keten stelt Python niet eens."
+Klik 4: "Opnieuw, nu typ ik 15."
+Klik 5: "Is 15 kleiner dan 12?"
+Klik 6: "False, dus ik ga door. Is 15 kleiner dan 18?"
+Klik 7: "True: '8 euro'. Hier kom ik alleen als de eerste vraag False was."
+Klik 8: "Nu 30."
+Klik 9: "Is 30 kleiner dan 12?"
+Klik 10: "False, door. Is 30 kleiner dan 18?"
+Klik 11: "Weer False, en er zijn geen vragen meer. Dan draait het blok onder else: '12 euro'."
 Voor de laatste klik van elke munt voorspelt de klas: in welk bakje? De klas let op welke vragen nog gesteld worden na de eerste True. Een leerling verklaart waarom de munt 15 niet in het eerste bakje komt.
 Bij 15: de vraag "is 15 < 18" wordt alleen gesteld omdat de eerste vraag False was. In het tweede bakje komt dus alleen wie 12 of ouder is. Dat hoef je niet op te schrijven: de keten regelt het.
 -->
@@ -190,7 +201,7 @@ Heeft minder dan 80% het goed, dan teken ik de keten als muntsorteerder op het b
 clicks: 3
 ---
 
-# Wat betaalt een kind van 8 nu?
+# Schrijf op: wat betaalt een kind van 8 nu?
 
 <script setup>
 const code = `leeftijd = int(input("Leeftijd? "))
@@ -225,7 +236,7 @@ clicks: 5
 
 # Wie mag de zaal in?
 
-Je mag naar binnen als je 16 of ouder bent en een kaartje hebt.
+Je mag naar binnen als je 16 of ouder bent en een kaartje hebt. Schrijf per rij ja of nee op.
 
 <script setup>
 const code = 'leeftijd >= 16 and kaartje == "ja"'
@@ -248,7 +259,7 @@ clicks: 5
 
 # Wie krijgt er korting?
 
-Je krijgt korting met een schoolpas of met een kortingsbon.
+Je krijgt korting met een schoolpas of met een kortingsbon. Schrijf per rij ja of nee op.
 
 <script setup>
 const code = 'pas == "ja" or bon == "ja"'
@@ -268,7 +279,7 @@ Wie bij rij 1 nee schrijft, leest "of" als "het een of het ander, niet allebei".
 clicks: 4
 ---
 
-# Links en rechts staat een hele vergelijking
+# Links en rechts van and staat een hele vergelijking
 
 <script setup>
 const code = `leeftijd = int(input("Leeftijd? "))
@@ -293,7 +304,7 @@ const stappen = [
 </style>
 
 <!--
-VOORDOEN (0:25 tot 0:28). De regel van de zaal als programma. Eén klik per denkstap, de zinnen staan in het lesplan.
+VOORDOEN (0:25 tot 0:28). De regel van de zaal als programma. Eén klik per denkstap, de zinnen staan op de slide.
 Bij klik 3 reken ik in drie stappen: eerst links, dan rechts, dan pas and. Ik schrijf op het bord: True and False, daaronder False.
 De voorwaarde is één expressie. Python rekent hem uit tot één waarde, True of False, net als een som in D1.4. Daarna pas kiest de if.
 Let op de valkuil: je schrijft niet leeftijd >= 16 and "ja". Aan beide kanten moet een hele vergelijking staan.
@@ -338,7 +349,7 @@ else:
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 1d, zaterdag en 19: schrijf de uitvoer op je wisbordje.
+Zoek 1d op je werkblad. Wat komt er bij zaterdag en 19? Schrijf het op je wisbordje.
 
 </div>
 
@@ -356,22 +367,28 @@ Heeft minder dan 80% het goed, dan doen we 1d samen op het bord. Pas daarna werk
 
 # Nu jij: werk verder op het werkblad
 
+- Eerste twee minuten alleen: maak 1d af
 - Havo: opdracht 2 en 3. Vwo: 3 en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 4, daarna 6
+- Vast? Lees een hint, dan je buur
+- Klaar? Opdracht 4, daarna 6 en 8
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Thuis havo: 3c, 3d, 4 en 5. Thuis vwo: 4, 6 en 7.
+
+</div>
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 6 en 7 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6).
-Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Wie bij controle 6 of 7 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6 en 8).
+Opdracht 3, 4a, 6 en 8 zijn op de computer. Bij opdracht 3 repareren ze het kaartjesprogramma met elif.
+Na de eerste twee minuten ga ik naar wie controle 6 of 7 fout had: samen doen we opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: elif laten inspringen, een voorwaarde achter else zetten, en bij and of or maar aan één kant een vergelijking schrijven.
 Iedereen vult eerst de laatste twee rijen van opdracht 1d in.
 Huiswerk havo: 3c en 3d afmaken, opdracht 4 en 5, ongeveer 25 minuten. Huiswerk vwo: opdracht 4, 6 en 7, ongeveer 30 minuten.
-not (opdracht 5) en een if in een if (opdracht 6) staan met uitleg op het werkblad. De antwoorden van opdracht 5 zet ik aan het begin van D1.7 op het bord.
+not (opdracht 5) en een if in een if (opdracht 6) staan met uitleg op het werkblad. Bij binnenkomst van D1.7 liggen de antwoorden van opdracht 5 klaar; de leerlingen kijken zelf na.
 -->
 
 ---
@@ -419,5 +436,5 @@ layout: end
 Volgende les: herhalen met while
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.7. Je programma kan nu kiezen, maar loopt nog steeds één keer van boven naar beneden. Een spel vraagt net zo lang door tot je het goed hebt. Daarvoor moet een programma een stuk kunnen herhalen.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.7. Je programma kan nu kiezen, maar loopt nog steeds één keer van boven naar beneden. Een spel vraagt net zo lang door tot je het goed hebt. Daarvoor moet een programma een stuk kunnen herhalen.
 -->

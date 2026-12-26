@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+title: "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---
 
-# Een gelekte database
+# Wachtwoorden veilig opslaan en andere beveiliging
 
-Wachtwoorden, hashes en meer
+Wat kan een dief met een gelekte database?
 
 <!--
 Les E2.3. Vorige les: E2.2 (versleuteling). Dit is de laatste les van E2.
-Klaarleggen: wisbordjes en stiften, werkblad E2.3 (één per leerling, met opdracht 0), exit-tickets, rekenmachine. Leerlingen pakken hun huiswerk van E2.1 (opdracht 5, eigen ideeën tegen zes bedreigingen) erbij.
+Klaarleggen: wisbordjes en stiften, kladpapier per tweetal, werkblad E2.3 (één per leerling, uitdelen bij slide 19), exit-tickets, rekenmachine. Leerlingen pakken hun huiswerk van E2.1 (opdracht 5, eigen ideeën tegen zes bedreigingen) erbij.
 -->
 
 ---
@@ -37,7 +37,6 @@ Overgang: "Onderweg is het veilig. Maar wat gebeurt er met je wachtwoord als het
 
 ---
 layout: statement
-build: lines
 ---
 
 # Een webshop is gehackt
@@ -62,6 +61,7 @@ ONTDEKKEN (0:04 tot 0:07). Ik bedien de slide met klikken. Eerst laat ik de tabe
 Verwacht: je kunt geen wachtwoord lezen; de codes zijn even lang; twee gebruikers hebben dezelfde code.
 Klik 1: Sam en Daan lichten op. Ik vraag: "Wat zegt dat over hun wachtwoord?" (hetzelfde). Dan vraag ik: "En wat kun je niet zien?" (wat het wachtwoord is).
 Klik 2: de vraag. "Als er niet staat wat het wachtwoord is, hoe weet de site dan dat jij het goede intypt?" Ik laat twee gokken komen en ga dan naar de volgende slide.
+De tweetallen doen opdracht 0 vanaf deze slide, op kladpapier. Het werkblad deel ik pas uit bij slide 19.
 Ik zeg het woord hash nog niet.
 -->
 
@@ -69,7 +69,7 @@ Ik zeg het woord hash nog niet.
 clicks: 5
 ---
 
-# Wat komt er uit de machine?
+# Gok: wat komt er uit de machine?
 
 <div class="vs-ruim"><Voorspel :breed="330" :rijen="[
   { code: 'pizza', uit: '9ed1515819de', bij: '' },
@@ -98,9 +98,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een hash, in twee zinnen
-- Voorspellen: hoe lang raden duurt, uitgerekend
-- Noemen: bij een bedreiging maatregel en laag
+- Uitleggen hoe een site je wachtwoord controleert
+- Uitrekenen hoe lang wachtwoorden raden duurt
+- Bij een gevaar maatregel en laag noemen
 
 </Stagger>
 
@@ -142,7 +142,7 @@ Klik 1: "Sam typt zijn wachtwoord in. Het gaat via HTTPS naar de server (E2.2)."
 Klik 2: "De server doet met wat Sam typte dezelfde machine: hij maakt er een hash van."
 Klik 3: "Ik leg de twee hashes naast elkaar. Gelijk? Dan heeft Sam hetzelfde getypt als toen hij zijn wachtwoord koos. De server hoeft het wachtwoord nergens te lezen."
 Klik 4: "Typt iemand Pizza met een hoofdletter? Andere hash, geweigerd."
-Ik zeg: de site bewaart dus de vingerafdruk, niet het wachtwoord. Als de database lekt, ligt er geen wachtwoord op straat.
+Ik zeg: de site bewaart dus de vingerafdruk, niet het wachtwoord. Als de database lekt, kan niemand de wachtwoorden lezen. Raden kan nog wel; daarover straks meer.
 De klas let erop welke twee hashes naast elkaar liggen. Een leerling verklaart waarom Sam binnenkomt zonder dat de site zijn wachtwoord kent.
 -->
 
@@ -178,7 +178,7 @@ Op het werkblad (opdracht 5, thuis of op een computer) typen ze dit zelf over.
 clicks: 1
 ---
 
-# Sam krijgt zijn wachtwoord per mail
+# Sam is zijn wachtwoord vergeten. De site mailt het hem.
 
 Wat zegt dat over de site?
 
@@ -191,6 +191,7 @@ Wie B kiest, gelooft dat een hash terug te rekenen is: dan ga ik terug naar slid
 Wie C kiest, denkt dat een hash een soort versleuteling is die je kunt ontsleutelen. Versleutelen (E2.2) kan terug, een hash niet.
 Wie D kiest, haalt zout erbij, dat komt pas op de volgende slide.
 Heeft minder dan 80% het goed, dan speel ik slide 8, klik 3, nog eens af en vraag ik: "Waar zou de server het wachtwoord vandaan halen om het te mailen?"
+Controlevraag, duim omhoog of omlaag (moment 2b): "Kun je een hash terugrekenen?" (nee)
 -->
 
 ---
@@ -215,6 +216,8 @@ clicks: 1
 
 # Noor en Yara kiezen allebei welkom. De site gebruikt zout.
 
+Wat staat er in de database?
+
 <Keuze :opties="['Twee dezelfde hashes', 'Twee verschillende hashes', 'Geen hashes', 'Twee dezelfde zouten']" :goed="1" />
 
 <!--
@@ -223,6 +226,7 @@ Goed: B. Elke gebruiker heeft een eigen zout, dus de hash van zout plus welkom v
 Wie A kiest, bedoelt de situatie zonder zout (slide 4). Wie D kiest, ziet niet dat het zout juist per gebruiker verschilt.
 Wie C kiest, denkt dat zout de hash vervangt.
 Heeft minder dan 80% het goed, dan speel ik de Zout-slide opnieuw af, van klik 0 tot klik 2, en vraag ik steeds: "Wat verandert er in de hash?"
+Controlevraag, duim omhoog of omlaag (moment 3b): "Is zout een tweede wachtwoord dat je moet onthouden?" (nee)
 -->
 
 ---
@@ -242,13 +246,13 @@ clicks: 4
 .vs-ruim2 :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 250px 1fr; }
 </style>
 
-<div class="les-bijschrift">Aanname: 10 miljard pogingen per seconde, tegen een hash zonder zout.</div>
+<div class="les-bijschrift">Gok elke regel eerst. Aanname: 10 miljard pogingen per seconde, hash zonder zout.</div>
 
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je kunt uitrekenen hoe lang raden duurt. De klas voorspelt eerst: "Een computer probeert alle wachtwoorden van deze soort. Hoe lang duurt het?" Per rij schrijft iedereen een gok op een briefje, daarna klik ik.
 Ik reken per rij voor op het bord: 26^8 = 208 827 064 576, gedeeld door 10^10 per seconde is 21 seconden. 94^8 is ongeveer 6,1 · 10^15: 609 569 seconden is ongeveer 7 dagen. 26^12 is ongeveer 9,5 · 10^16: 110 dagen. 26^16 is ongeveer 4,4 · 10^22: ongeveer 138 000 jaar.
 De klas voorspelt elke rij en let erop met hoeveel keer zoveel de tijd groeit. Een leerling verklaart waarom.
-Wat valt op: elke letter erbij maakt het 26 keer zoveel. Lengte wint van ingewikkeld. Net als in E2.2: de sleutelruimte is de bescherming.
+Wat valt op: elke letter erbij maakt het 26 keer zoveel. Met genoeg extra letters wint lengte: 12 kleine letters is sterker dan 8 tekens van alle soorten, 10 nog niet. Net als in E2.2: de sleutelruimte is de bescherming.
 Ik zeg eerlijk dat dit alleen klopt als je het wachtwoord willekeurig kiest. Een woord uit een woordenboek of een naam staat op een lijst en is veel sneller te raden. Hoe je een wachtwoord kiest en bewaart, is een gewoonte, geen techniek (F4).
 Vwo: echte sites gebruiken een trage hashfunctie, zodat 10 miljard pogingen per seconde niet haalbaar zijn. Dat staat op het werkblad (opdracht 3d).
 Loopt de les uit, dan klik ik sneller door de rijen en laat ik de rest over aan opdracht 3 op het werkblad.
@@ -274,7 +278,7 @@ Heeft minder dan 80% het goed, dan doe ik nog een voorbeeld op het bord: 9 klein
 clicks: 2
 ---
 
-# Vier maatregelen en hun laag
+# Op welke laag werkt elke maatregel?
 
 <Maatregelen />
 
@@ -307,6 +311,7 @@ Wie A kiest, denkt dat een back-up de fout wegneemt: het is een kopie, geen repa
 Wie D kiest, bedoelt dat de inlog beter moet: iemand die ingelogd is, ziet door de fout toch andermans cijfers.
 Daarna vraag ik: "In welke laag zit de zwakke plek?" (toepassingslaag).
 Heeft minder dan 80% het goed, dan doe ik slide 15, klik 2, nog eens en lees ik steeds "tegen ..." hardop.
+Controlevraag, duim omhoog of omlaag (moment 5b): "Is 'deel nooit je wachtwoord' een technische maatregel?" (nee)
 -->
 
 ---
@@ -319,7 +324,7 @@ clicks: 4
 
 <!--
 UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: maatregelen zijn van vier soorten, naar het moment waarop ze werken. Ik laat het zien met één incident: een virus op een schoolcomputer, via een onbekende usb-stick.
-Klik 0: "Het virus komt binnen. De rode lijn is de schade." Klik 1: preventie, vooraf: updates installeren, geen onbekende usb-sticks gebruiken. Het doel is dat het niet gebeurt. Klik 2: detectie: de virusscanner slaat alarm. Detectie merkt het op, maar repareert niets. Klik 3: repressie: de computer van het netwerk halen. De schade loopt niet verder op. Klik 4: correctie: een back-up terugzetten. Nu is de schade weg.
+Klik 0: "Het virus komt binnen. De rode lijn is de schade." Klik 1: preventie, vooraf: updates installeren, geen onbekende usb-sticks gebruiken. Het doel is dat het niet gebeurt. Klik 2: detectie: de virusscanner slaat alarm. Detectie merkt het op, maar repareert niets. Vóór klik 3: "Het alarm gaat af. Wat doe je als eerste? Iedereen schrijft één ding op." Klik 3: repressie: de computer van het netwerk halen. De schade loopt niet verder op. Klik 4: correctie: een back-up terugzetten. Nu is de schade weg.
 Vraag per klik (naamstokje): "Welke soort is dit, en waarom nu?" Koppel terug: updates en de tweede stap van de vorige slide zijn preventie; de back-up is correctie (de uitzondering van daarnet: hij dicht geen zwakke plek maar laat je herstellen); een firewall is meestal preventie, maar een firewall die alarm slaat is detectie.
 Nog niet: inbraakdetectiesystemen, incidentenplannen, wie het wanneer doet.
 -->
@@ -335,14 +340,15 @@ clicks: 4
 - Risicoanalyse: hoe groot is de kans, hoe groot de schade?
 - Pak eerst de grootste risico's aan
 - Wachtwoorddiscipline: elk account een eigen wachtwoord
-- Klik niet zomaar op links of usb-sticks
+- Open niet zomaar links of onbekende usb-sticks
 
 </Stagger>
 
 <!--
-UITLEG stap 6 (0:34 tot 0:35). Eén minuut. Twee vakwoorden. Klik 1: een risicoanalyse zet bij elke bedreiging twee getallen of woorden: hoe groot is de kans en hoe groot is de schade. Een hoge kans met kleine schade (een spamfilter dat soms faalt) is minder erg dan een kleine kans met grote schade (water in de serverruimte). Zo kies je welke maatregel het eerst nodig is.
+UITLEG stap 6 (0:34 tot 0:35). Eén minuut. Twee vakwoorden. Klik 1: een risicoanalyse zet bij elke bedreiging twee getallen of woorden: hoe groot is de kans en hoe groot is de schade. Een hoge kans met kleine schade (een spamfilter dat soms faalt) kan minder erg zijn dan een kleine kans met grote schade (water in de serverruimte). Zo kies je welke maatregel het eerst nodig is.
 Klik 2: pak eerst wat het grootste risico geeft. Klik 3: wachtwoorddiscipline: de afspraak dat iedereen zijn wachtwoorden goed beheert: een eigen en lang wachtwoord per account, dat je niet deelt en niet opschrijft waar iemand het ziet. Dat is preventie door gedrag. Klik 4: ook de mens is een zwakke plek: een phishingmail (E2.1) of een onbekende usb-stick werkt alleen als iemand erop klikt of hem insteekt.
 Vraag: "Welke is erger: kans 10% op een kapotte printer, of kans 1% op het verlies van alle cijfers?" Laat het ze beredeneren; er is geen goed antwoord, het gaat om afwegen.
+Weinig tijd? Lees de vier regels voor en stel alleen de vraag over de printer en de cijfers.
 -->
 
 ---
@@ -352,7 +358,7 @@ class: cols-2-slide
 
 # Samen: welke maatregel hoort bij welke laag?
 
-Pak opdracht 5 van het werkblad van E2.1 erbij. Noem maatregel en laag.
+Werkblad opdracht 1: noem maatregel en laag. Je ideeën uit E2.1 helpen.
 
 <div class="cols-2">
 <div>
@@ -380,25 +386,26 @@ Wij doen: "Een virus versleutelt alle bestanden." De klas zegt het antwoord en i
 Jij doet (CONTROLE 6): "Water in de serverruimte." De leerlingen schrijven twee woorden op het wisbordje, maatregel en laag, en houden het tegelijk omhoog. Antwoord: back-up op een andere plek, fysieke laag.
 Wie "updates" schrijft: updates repareren fouten, ze halen geen water uit de serverruimte. Wie "firewall" schrijft: pakketjes zijn hier niet het probleem.
 Heeft minder dan 80% het goed, dan doe ik nog een geval op het bord, bijvoorbeeld een gestolen laptop zonder schijfversleuteling (versleutelen, fysieke laag), voordat de klas zelfstandig gaat werken.
+Mondelinge controlevraag: "Is een update een voorbeeld van een back-up?" (nee, een update dicht een fout, een back-up is een kopie)
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo en vwo: opdracht 3 en 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 3abc, 4a. Vwo: 3abcd, 4a
+- Twee minuten alleen. Vast? Buur, dan ik
 - Klaar? Opdracht 2 (havo) of 5
+- Thuis havo: 2, 3e, 4b, 5. Vwo: 3e, 4bc, 5
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 goed ging.
 Ik zeg wat er op de slide staat: de eerste twee minuten werkt iedereen alleen, een rekenmachine mag. Ik wijs de timer aan.
-Havo: opdracht 3a tot en met 3c (4 minuten) en 4 (3 minuten). Vwo: opdracht 3a tot en met 3d (4 minuten) en 4a en 4b (3 minuten).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?". Geen computer nodig in de les.
-Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3e. Havo ook opdracht 2, vwo ook 4c en 5e.
+Havo: opdracht 3a tot en met 3c (4 minuten) en 4a (3 minuten). Vwo: opdracht 3a tot en met 3d (4 minuten) en 4a (3 minuten).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Moment 5 of 6 fout: samen opdracht 1a nog een keer, eerst het virus, dan het water. Daarna vraag ik bij opdracht 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?". Geen computer nodig in de les.
+Huiswerk: opdracht 5 (computer, ongeveer 15 minuten), 3e en 4b. Havo ook opdracht 2, vwo ook 4c en 5e.
 -->
 
 ---
@@ -406,14 +413,14 @@ Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3e. Havo ook opdracht 2,
 # Wat neem je mee uit deze les?
 
 1. Waarom bewaart een site een hash en niet het wachtwoord? Hoe controleert hij je login?
-2. Je wachtwoord krijgt één letter erbij. Hoeveel keer meer pogingen?
+2. Er komt één kleine letter bij. Hoeveel keer zoveel pogingen?
 3. De harde schijf van de server brandt af. Maatregel en laag?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat; de site hasht wat je typt en vergelijkt met de hash in de database (doel 1). 2 26 keer zoveel (doel 2). 3 een back-up op een andere plek, fysieke laag (doel 3).
-Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan begin ik de volgende les over beveiliging met één minuut lagen en maatregelen.
+Antwoorden: 1 een hash is niet terug te rekenen, dus bij een lek kan niemand het wachtwoord lezen; de site hasht wat je typt en vergelijkt met de hash in de database (doel 1). 2 26 keer zoveel (doel 2). 3 een back-up op een andere plek, fysieke laag (doel 3).
+Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan begin ik de volgende les (F1.1) met één minuut lagen en maatregelen.
 -->
 
 ---

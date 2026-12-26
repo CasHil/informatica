@@ -3,7 +3,7 @@
     "component": "ZoekDemo",
     "slug": "zoeken-in-een-gesorteerde-rij",
     "titel": "Zoeken in een gesorteerde rij",
-    "intro": "Hier liggen 31 dichte vakjes. Achter elk vakje staat een getal, van klein naar groot. Zoek het getal bovenaan door vakjes open te klikken. Hoe weinig vakjes heb je nodig?",
+    "intro": "Hoe weinig vakjes heb je nodig? Achter 31 vakjes staan getallen, van klein naar groot. Klik vakjes open tot je het getal bovenaan vindt.",
     "begrippen": [
       {
         "term": "Gesorteerd",
@@ -30,7 +30,7 @@
     "component": "BinairSpoor",
     "slug": "binair-zoeken",
     "titel": "Binair zoeken",
-    "intro": "Binair zoeken vindt een getal in een gesorteerde rij door steeds in het midden te kijken. De wijzers **laag** en **hoog** laten zien welk stuk nog over is; de rest wordt grijs. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe vind je een getal zonder alles te bekijken? De wijzers **laag** en **hoog** laten zien welk stuk nog over is. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Index",
@@ -75,7 +75,7 @@
       },
       {
         "vraag": "Maak de rij ongesorteerd: 19, 3, 28, 14, 7, 23, 11, en zoek 19. Wat gaat er mis?",
-        "antwoord": "Het programma zegt dat 19 er niet in zit, terwijl het op index 0 staat. Binair zoeken gooit een helft weg waarin het getal wél kan staan. Het werkt alleen als de rij gesorteerd is."
+        "antwoord": "Het programma zegt dat 19 er niet in zit, terwijl het op index 0 staat. Binair zoeken slaat dan een helft over waarin het getal wél kan staan. Het werkt alleen als de rij gesorteerd is."
       }
     ],
     "kern": "Binair zoeken houdt twee grenzen bij, laag en hoog. Elke vergelijking met het midden schuift één grens op, zodat de helft afvalt. Zijn laag en hoog elkaar voorbij, dan staat het getal er niet in."
@@ -84,7 +84,7 @@
     "component": "Halveren",
     "slug": "halveren-tot-er-een-over-is",
     "titel": "Halveren tot er één over is",
-    "intro": "Bij binair zoeken valt na elke vergelijking de helft af. Elke balk is wat er dan nog over is. Het aantal balken is het aantal vergelijkingen in het ergste geval. Kies een lengte en tel de balken.",
+    "intro": "Hoe vaak kun je een lange rij halveren? Elke balk is wat er na een vergelijking nog over is. Kies een lengte en tel de balken.",
     "begrippen": [
       {
         "term": "Het ergste geval",

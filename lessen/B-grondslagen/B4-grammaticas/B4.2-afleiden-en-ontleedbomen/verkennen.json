@@ -23,17 +23,17 @@
       }
     ],
     "onderschriften": [
-      "We leiden het woord `2 + 3 * 4` af. Je begint met alleen het startsymbool **SOM**: links één rij, rechts één knoop. Bij elke klik wordt er één regel toegepast op het eerste hoofdletterwoord van links. De gele knoop is de plek die net is vervangen.",
+      "We leiden het woord `2 + 3 * 4` af. Je begint met alleen het startsymbool **SOM**: links één rij, rechts één knoop. Bij elke klik wordt er één regel toegepast op het meest linkse hoofdletterwoord. De gele knoop is de plek die net is vervangen.",
       "De regel `SOM → TERM + SOM`: SOM krijgt drie kinderen, TERM, `+` en SOM. In de rij staat nu `TERM + SOM`. Het woord zal dus een term zijn, een plus, en nog een som.",
       "De regel `TERM → CIJFER`: de eerste TERM krijgt één kind, CIJFER. Voor de 2 is geen sterretje nodig.",
       "De regel `CIJFER → 2`: dit CIJFER wordt het blad `2`. Een terminal heeft geen kinderen, dus hier valt niets meer te vervangen.",
       "De regel `SOM → TERM`: de SOM achter het plusteken krijgt één kind, TERM. Na de plus komt dus geen tweede plus meer.",
-      "De regel `TERM → CIJFER * TERM`: deze TERM krijgt drie kinderen, CIJFER, `*` en TERM. Zo komt het sterretje vast te staan, in één TERM samen met wat erbij hoort.",
+      "De regel `TERM → CIJFER * TERM`: deze TERM krijgt drie kinderen, CIJFER, `*` en TERM. Het sterretje en de getallen ernaast horen nu bij dezelfde TERM.",
       "De regel `CIJFER → 3`: het CIJFER voor het sterretje wordt een 3. In de rij staat nu `2 + 3 * TERM`.",
       "De regel `TERM → CIJFER`: de laatste TERM krijgt als kind CIJFER, want na `3 *` komt nog maar één cijfer.",
       "De regel `CIJFER → 4`: het laatste CIJFER wordt een 4. Er is geen nonterminal meer. Lees de bladeren van links naar rechts: `2 + 3 * 4`. De 3 en de 4 hangen onder dezelfde TERM, dus die term reken je uit voordat je de 2 erbij optelt."
     ],
-    "intro": "Links staat de afleiding van `2 + 3 * 4`: wat er na elke stap staat. Rechts groeit dezelfde afleiding als **ontleedboom**. Klik op **Volgende**. De gele knoop is het symbool dat net is vervangen.",
+    "intro": "Welk stuk van `2 + 3 * 4` reken je eerst uit? Links staan de stappen, rechts groeit een **ontleedboom**. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welk woord staat er na de laatste stap onderaan de afleiding?",
@@ -56,6 +56,6 @@
         "antwoord": "De afleiding schrijft elke stap op, in de volgorde waarin je de regels toepast. De boom laat zien welk deel bij welk deel hoort."
       }
     ],
-    "kern": "Een ontleedboom laat zien hoe een woord uit de regels is opgebouwd. Wat dieper in de boom hangt, hoort het nauwst bij elkaar en reken je eerst uit."
+    "kern": "Een ontleedboom laat zien hoe een woord uit de regels is opgebouwd. Wat onder een symbool hangt, moet klaar zijn voordat je met dat symbool verder kunt."
   }
 ]

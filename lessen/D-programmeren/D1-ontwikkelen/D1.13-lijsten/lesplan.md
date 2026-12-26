@@ -1,4 +1,4 @@
-# Lesplan D1.13: Lijsten, veel waarden onder één naam
+# Lesplan D1.13: Lijsten: veel waarden in één variabele
 
 Vijf cijfers in vijf variabelen: om er één op te zoeken heb je een hele rij keuzes nodig. En bij dertig leerlingen? De klas bedenkt zelf hoe je "het cijfer met dit nummer" zou willen typen, en Python blijkt dat bijna zo te kunnen. Alleen begint een lijst bij 0. De leerlingen vragen elementen op, veranderen ze, voegen er een toe en weten wat er misgaat als het nummer te groot is.
 
@@ -10,7 +10,7 @@ Vijf cijfers in vijf variabelen: om er één op te zoeken heb je een hele rij ke
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.12 Wat een functie wel en niet kan zien (scope) |
+| **Vorige les** | D1.12 Scope: welke variabelen een functie kan zien |
 | **Volgende les** | D1.14 Door een lijst lopen |
 | **Voorkennis** | variabelen als vakjes, eerst rechts uitrekenen en dan links bewaren, `x = x + 1` (D1.2); `input()` en `int()` (D1.3); `if`, `elif`, `else` (D1.5, D1.6); `for` met `range()`, en dat `range(5)` de getallen 0 tot en met 4 levert (D1.8); `random.randint` als gegeven regel (D1.9, alleen in opdracht 7); een foutmelding lezen (D1.1). Voor vwo, opdracht 6: een kopie maakt geen draadje tussen vakjes (D1.2) en een functie heeft een eigen kader (D1.12) |
 
@@ -61,7 +61,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7 of 9: 4 minuten
 - A (1 2 3 4 5): telt vanaf 1. Onthoud wie dat zijn; zij tellen straks ook de index vanaf 1.
 - C: de stop doet mee. D: `range(5)` gelezen als het getal 5.
 
-Vraag daarna mondeling, uit S.2: "Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?" Een letter en een nummer samen. Zeg: "In D1.8 zei ik: computers tellen vanaf 0, bij lijsten komt dat goed uit. Vandaag zie je waarom."
+Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): "Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?" Een letter en een nummer samen. Zeg: "In D1.8 zei ik: computers tellen vanaf 0, bij lijsten komt dat goed uit. Vandaag zie je waarom."
 
 ## Uitleg in kleine stappen
 
@@ -90,25 +90,13 @@ Stel bij elke regel met rechte haken twee vragen hardop: "Hoeveel stappen opzij?
 
 **Slide 7, 4 minuten.** Rechts één naam met een rij vakjes, en onder elk vakje de index.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "Rechte haken: een lijst. Eén naam, `cijfers`, en een rij van vijf vakjes. Onder elk vakje zet ik hoeveel stappen het van het begin af ligt." |
-| 2 | 2 | "`cijfers[0]`: nul stappen opzij, ik blijf bij het begin. Daar zit 7. Daarom begint de index bij 0." |
-| 3 | 3 | "`cijfers[3]`: drie stappen opzij. Daar zit 6. Let op: dat is het vierde element." |
-| 4 | 4 | "Een gewoon vakje `plek`, met 1 erin." |
-| 5 | 5 | "Tussen de haken staat een som. Die reken ik eerst uit: 1 plus 1 is 2. Twee stappen opzij: 8. De index mag een variabele of een som zijn. Dat wilden jullie net." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas het element voor. Wijs na klik 5 de indexen aan: "0, 1, 2, 3, 4. Waar zagen we die getallen net?" Bij `range(5)`.
 
 **Slide 9, 4 minuten.** Dezelfde lijst.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "Dezelfde lijst: vijf vakjes." |
-| 2 | 2 | "`len` is het Engelse length. De computer telt de vakjes: 5." |
-| 3 | 3 | "De index van het laatste vakje is niet 5. De indexen lopen van 0 tot en met 4: altijd één minder dan de lengte." |
-| 4 | 4 | "Vier stappen opzij: het laatste vakje, met 9. Dit werkt bij elke lijst." |
-| 5 | 5 | "`cijfers[5]`: vijf stappen opzij, en daar is geen vakje. Python stopt met `IndexError: list index out of range`. Kijk dan naar twee dingen: hoe lang is de lijst, en welke index vroeg ik?" |
+De zinnen per klik staan in de notities.
 
 Laat de klas voor klik 5 hardop voorspellen. Wie "9" zegt, telt vanaf 1.
 
@@ -138,14 +126,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 13 | `rij = [4, 8]`, dan `append(3)` en `rij[0] = 10` | A ([10, 8, 3]) | 1 en 3 | Teken de lijst op het bord en werk die regel voor regel bij |
 | 4 | 14 | Werkblad 2c: de lijst die geprint wordt | [6, 2, 3, 3] | 1, 2 en 3 | 2c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, A (hond): telt vanaf 1. Dit moet deze vraag vangen. D: de 2 gelezen als een aantal.
-- Moment 1b, ja: de leerling ziet de nummers in de namen als een lijst. Moment 1c, ja: de leerling haalt de lijst en een element door elkaar.
-- Moment 2, B (8): de lengte gebruikt als laatste index. C (9): één erbij in plaats van eraf.
-- Moment 3, B ([4, 8, 3]): de toekenning overgeslagen. C: een toekenning voegt volgens de leerling een vakje toe. D: `append` zet het element vooraan.
-- Moment 4, `[6, 2, 3, 4]`: het vakje van `append` al meegeteld; de lengte wordt eerst bepaald. `[1, 2, 3, 3]`: regel 3 overgeslagen. `[4, 2, 3, 3]`: bij `rij[2]` het element met index 1 gepakt.
-
 **Slide 14, 6 minuten: werkblad opdracht 2.** De leerlingen schrijven na elke regel op hoe de lijst eruitziet.
 
 1. 2a teken jij op het bord, met de indexen eronder; de klas zegt voor.
@@ -156,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 4 goed ging. Anders doe je 2c samen op het bord, maakt iedereen opdracht 3 en wordt opdracht 4 huiswerk.
 
-De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer.
+De slide geeft de route: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 4a tot en met 4c en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -164,15 +144,17 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eer
 | 2 | vastzetting | De lijst na elke regel tekenen | samen | samen |
 | 3 | vastzetting | Voorspellen: index, `len`, de laatste, een `IndexError` | in de les | overslaan |
 | 4a tot c | vastzetting | Een boodschappenlijst met `append` in een lus; het eerste en laatste element | in de les | in de les |
-| 4d | verdieping | De gebruiker kiest zelf het aantal | huiswerk als het niet af is | huiswerk als het niet af is |
+| 4d | verdieping | De gebruiker kiest zelf het aantal | huiswerk | huiswerk |
 | 5a tot d | verdieping | Nummer 1 is index 0: de fout herstellen en een onmogelijk nummer afvangen | huiswerk | huiswerk |
 | 5e tot g | verdieping | Waarom nummer 0 geen fout geeft | overslaan | huiswerk |
-| 6a tot f | verdieping | Twee namen, één lijst | overslaan | in de les |
-| 6g en h | verdieping | Een functie verandert een lijst | overslaan | huiswerk |
-| 7a tot g | synthese | Turven met een lijst: zestig worpen | huiswerk | huiswerk |
-| 7h en i | verdieping | Een dobbelsteen met acht kanten | overslaan | huiswerk |
+| 6a tot f | verdieping | Twee namen, één lijst | overslaan | in de les, e en f thuis als het niet af is |
+| 6g en h | verdieping | Een functie verandert een lijst | overslaan | in de les, anders huiswerk |
+| 7a tot g | synthese | Turven met een lijst: zestig worpen | huiswerk | extra |
+| 7h en i | verdieping | Een dobbelsteen met acht kanten | overslaan | extra |
 
-Huiswerk havo: opdracht 5a tot en met 5d en 7a tot en met 7g, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 5, 6g, 6h en 7, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij.
+Dit moet in de les af. Havo: opdracht 3 en 4a. Vwo: opdracht 4a tot en met 4c en 6a tot en met 6d.
+
+Huiswerk havo: opdracht 4d, 5a tot en met 5d en 7a tot en met 7g, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 4d, 5 en de rest van 6, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
 
 Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3. Loop daarna eerst langs wie twijfelde. Veel gezien bij opdracht 4:
 
@@ -195,7 +177,7 @@ Na de les: vraag 1 b … %, a … %. Vraag 2 11 … %, 12 … %. Vraag 3 goed �
 ## Differentiatie havo/vwo
 
 - **Havo:** een lijst maken, lezen, veranderen en laten groeien, en de `IndexError` herkennen (opdracht 3 en 4).
-- **Vwo:** slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?) en 7h en 7i.
+- **Vwo:** slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?). Opdracht 7 is extra.
 - **Sneller klaar:** opdracht 7, turven met een lijst.
 - **Meer steun nodig:** schrijf bij opdracht 3 eerst de indexen boven de lijst, zoals in het kader bij opdracht 2. Teken bij opdracht 4 de lijst na elke ronde op papier.
 
@@ -218,8 +200,8 @@ Na de les: vraag 1 b … %, a … %. Vraag 2 11 … %, 12 … %. Vraag 3 goed �
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md). Per leerling een [werkblad](werkblad.md), een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes, één per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2 en 3 zijn op papier.
 - `IndexError: list index out of range` (slide 9) is in elke versie van Python 3 gelijk. Vanaf Python 3.11 staat er boven de melding een regel met `~` en `^` onder de code; de slide toont alleen de laatste regel. Een toekenning buiten de lijst geeft `IndexError: list assignment index out of range` (als iemand het vraagt bij slide 12).
 - Slide 7, 9, 11 en 12 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.

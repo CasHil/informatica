@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.3 Betrouwbaar over een onbetrouwbaar net"
+title: "L1.3 Wat als een pakketje zoekraakt?"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
 
-# Betrouwbaar over een onbetrouwbaar net
+# Wat als een pakketje zoekraakt?
 
-Wat als een pakketje zoekraakt?
+Het net verliest dingen. Toch komt je foto heel aan.
 
 <!--
-Les L1.3. Vorige les: L1.2 Lagen: van kabel tot app. Volgende les: L1.4 Wat gebeurt er als het druk wordt?
-Klaarleggen: wisbordjes en stiften, werkblad L1.3 (één per leerling, "Ontdekken" bovenaan), strookjes papier (ongeveer 15 per groepje), per groepje van drie één kanaalkaart (zie lesplan, Materiaal), exit-tickets.
+Les L1.3. Vorige les: L1.2 Netwerklagen: van kabel tot app. Volgende les: L1.4 Drukte op het netwerk
+Klaarleggen: wisbordjes en stiften, werkblad L1.3 (één per leerling, "Ontdekken" bovenaan), strookjes papier (ongeveer 30 per groepje), per groepje van drie één kanaalkaart (zie lesplan, Materiaal), exit-tickets.
 -->
 
 ---
@@ -22,7 +22,7 @@ clicks: 1
 
 # Een router stuurt een pakketje door. Welke kop is nieuw?
 
-Dit ging over de reis van het pakketje (vorige les). Schrijf de letter op je wisbordje.
+Denk terug aan de reis van het pakketje.
 
 <Keuze :opties="['Verbinding', 'Internet', 'Transport', 'Toepassing']" :goed="0" />
 
@@ -43,7 +43,8 @@ layout: statement
 Drie spelers: zender, kanaal en ontvanger. Het kanaal raakt soms iets kwijt.
 
 <!--
-ONTDEKKEN (0:04 tot 0:14). Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Ze zitten in een rij, K in het midden. Z en O zien elkaar niet en praten niet: ze kunnen alleen strookjes doorgeven via K.
+ONTDEKKEN (0:04 tot 0:15). Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O).
+Z en O zitten met hun rug naar elkaar, K zit ernaast en geeft de strookjes door. Z en O praten niet. Blijft er een tweetal over, dan is O ook K. Blijft er één leerling over, dan leest die in een groepje de kanaalkaart voor.
 Ik deel per groepje een kanaalkaart uit (voor K) en geef Z het woord van ronde 1 (op een briefje). Dat woord heeft zes letters. De groepjes hebben verschillende woorden.
 Op het werkblad staat bovenaan "Ontdekken" met een tabel voor de ontvanger en ruimte voor ronde 2.
 -->
@@ -52,12 +53,12 @@ Op het werkblad staat bovenaan "Ontdekken" met een tabel voor de ontvanger en ru
 layout: default
 ---
 
-# Ronde 1: alleen de zender praat
+# Ronde 1: alleen de zender stuurt
 
-- Zender: strookje met nummer en letter
-- Kanaal: leest elke keer het volgende getal
-- Bij 1 of 2 kwijt, anders door
-- De ontvanger schrijft op wat binnenkomt
+- Zender: op elk strookje nummer en letter
+- Kanaal: lees het volgende getal op je kaart
+- Bij 1 of 2 hou je het strookje
+- Ontvanger: schrijf op wat aankomt
 
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Z schrijft zes strookjes (bijvoorbeeld "3 N") en geeft ze één voor één aan K. K leest per strookje het volgende getal van de kanaalkaart, in volgorde. Bij 1 of 2 legt K het strookje opzij (kwijt), anders geeft hij het aan O. O schrijft het op in de tabel op het werkblad bij het nummer van het strookje.
@@ -72,7 +73,7 @@ layout: default
 
 # Ronde 2: de ontvanger mag terugsturen
 
-- Nieuw woord, dezelfde kanaalkaart: ga verder
+- Nieuw woord, het kanaal leest gewoon door
 - Spreek 30 seconden af wat jullie doen
 - Terugsturen gaat ook via het kanaal
 - Klaar zodra de ontvanger het woord heeft
@@ -107,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat zender en ontvanger doen
-- Tellen: hoeveel stukken de zender verstuurt
-- Kiezen: TCP of UDP, met een reden
+- Uitleggen hoe een kwijt stuk toch aankomt
+- Tellen hoeveel stukken de zender verstuurt
+- Kiezen tussen zekerheid en snelheid, met reden
 
 </Stagger>
 
@@ -135,7 +136,7 @@ Klik 2: stuk 2 raakt kwijt. De ontvanger heeft vijf stukken en een gat.
 Klik 3: de ontvanger bevestigt de vijf stukken die hij heeft. Het gat blijft een gat.
 Klik 4: bij stuk 2 komt niets. De zender wacht een tijdje: dat is de time-out. Daarna stuurt hij alleen stuk 2 opnieuw.
 Klik 5: stuk 2 komt aan, de ontvanger bevestigt, het woord is compleet. Zeven stukken verstuurd, zes nodig.
-Wat hier nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.4).
+Wat hier nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.5).
 -->
 
 ---
@@ -255,7 +256,7 @@ clicks: 4
   { code: 'bestand downloaden', uit: 'TCP', bij: 'alles moet kloppen' },
   { code: 'videobellen', uit: 'UDP', bij: 'oud beeld is nutteloos' },
   { code: 'e-mail versturen', uit: 'TCP', bij: 'geen woord mag kwijt' },
-  { code: 'online spel', uit: 'UDP', bij: 'nu telt, niet gisteren' },
+  { code: 'online spel', uit: 'UDP', bij: 'alleen nu telt' },
 ]" />
 
 <!--
@@ -268,28 +269,24 @@ Heeft minder dan 80% het goed, dan doe ik nog één rij op het bord: "een foto v
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 1, 2, 3
-- Vwo: 1, 3, 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 1, 2 en 3
+- Vwo: opdracht 1, 3 en 4
+- Eerst twee minuten alleen
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5 (computer). Ik kijk mee.
-
-</div>
+Klaar? Doe 5a tot en met 5c. Thuis havo: 4 en 5a tot en met 5g. Thuis vwo: 5.
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
 Eerst doen we opdracht 1a samen: "Welk stuk kwam twee keer aan?" Ik help met vragen: "Wat weet je al? Welke stukken stuurde de zender twee keer?"
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5a tot en met 5c, op papier).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
 Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Huiswerk: opdracht 5 (computer) voor allebei; havo doet a tot en met g, vwo alles.
+Huiswerk: havo opdracht 4 en 5a tot en met 5g, vwo opdracht 5. Zonder computer doe je 5a tot en met 5c op papier en de rest op school. Opdracht 6 is extra, voor wie meer wil.
 -->
 
 ---
@@ -298,12 +295,12 @@ Huiswerk: opdracht 5 (computer) voor allebei; havo doet a tot en met g, vwo alle
 
 1. Wat doet de zender zonder bevestiging?
 2. Zes stukken: stuk 2 en de bevestiging van stuk 4 raken zoek. Hoeveel stukken verstuurt de zender?
-3. Noem een toepassing die UDP gebruikt. Waarom?
+3. Een app toont elke seconde de bus. TCP of UDP?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 Hij wacht (time-out) en stuurt het stuk opnieuw. 2 Zes plus stuk 2 en stuk 4 opnieuw is 8. 3 Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt is niets meer waard, wachten is erger dan een gat.
+Antwoorden: 1 Hij wacht (time-out) en stuurt het stuk opnieuw. 2 Zes plus stuk 2 en stuk 4 opnieuw is 8. 3 UDP: de volgende plek van de bus komt al, dus opnieuw sturen heeft geen zin. Vraag erbij: waarom?
 Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per vraag het percentage goed. Wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee: de zender weet niet dat dat stuk wel aankwam. Heeft minder dan 80% vraag 2 goed, dan begin ik L1.4 met één extra telopgave.
 -->
 
@@ -316,5 +313,5 @@ layout: end
 Volgende les: drukte
 
 <!--
-AFSLUITING (0:49). Vooruitblik op L1.4, Wat gebeurt er als het druk wordt? Als er veel kwijtraken omdat het net vol zit, helpt opnieuw sturen niet altijd. Wat kan een zender dan doen?
+AFSLUITING (0:49). Vooruitblik op L1.4, Drukte op het netwerk. Als er veel kwijtraken omdat het net vol zit, helpt opnieuw sturen niet altijd. Wat kan een zender dan doen?
 -->

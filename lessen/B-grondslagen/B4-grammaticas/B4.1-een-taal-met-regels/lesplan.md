@@ -1,4 +1,4 @@
-# Lesplan B4.1: Een taal met regels, wat is een grammatica?
+# Lesplan B4.1: Wat is een grammatica?
 
 Waarom is 2+9 wel een woord in de Somtaal en 34 niet? De klas zoekt de regel achter een lijst voorbeelden en ziet dan een machine die met maar twee regels al die woorden maakt. Zo'n stel regels heet een grammatica. De leerlingen maken er zelf woorden mee, tot en met een code voor een fietsenstalling, en veranderen een regel zodat er precies de gevraagde woorden bij komen.
 
@@ -10,8 +10,8 @@ Waarom is 2+9 wel een woord in de Somtaal en 34 niet? De klas zoekt de regel ach
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.4 Van automaat naar programma (vwo: daarna B3.5 Wat een eindige automaat niet kan) |
-| **Volgende les** | B4.2 Afleiden en ontleedbomen |
+| **Vorige les** | B3.4 Een automaat programmeren in Python (vwo: daarna B3.5 Wat een eindige automaat niet kan) |
+| **Volgende les** | B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen |
 | **Voorkennis** | een SyntaxError is een fout in de vorm van de code (D1.1, D2.2); een string is een rij tekens (D1.15); een eindige automaat accepteert of wijst een rij tekens af (B3.1 tot en met B3.3) |
 
 Havo komt van B3.4, vwo van B3.5. Op slide 6 leg je één verband met B3: "Een automaat beslist of een woord bij een taal hoort, een grammatica maakt de woorden." Verder leunt de les niet op B3; het verband werk je uit in B4.5.
@@ -26,7 +26,7 @@ Aan het eind van de les kan de leerling:
 
 Waarom het ertoe doet: Python, een rekenmachine en een formulier dat "geen geldig e-mailadres" meldt, beslissen met zulke regels wat mag. Wie de regels kan lezen, snapt waarom een SyntaxError komt. De doelen komen op slide 7, nadat de klas met de regelmachine heeft gewerkt.
 
-Op de slides heet een nonterminal ook "hoofdletterwoord", als hulp. De vaste term blijft nonterminal.
+Op de slides heet een nonterminal ook "hoofdletterwoord", als hulp. De vaste term blijft nonterminal. In de Stallingtaal zijn de hoofdletters A, B en C terminals.
 
 ## Lesverloop in één oogopslag
 
@@ -62,6 +62,8 @@ Daarna, mondeling:
 
 **Slide 3.** Een halve minuut: het overzicht van de unit. Vandaag het eerste punt.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -93,13 +95,7 @@ Daarna, mondeling:
 
 **Slide 11, 5 minuten.** Je maakt het woord `3+4`. Zeg elke ronde dezelfde drie zinnen: "Welk hoofdletterwoord staat het meest links? Welke regel past daarbij? Staat er nog een hoofdletterwoord?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin bij SOM, het startsymbool: daar begint elk woord. Is dit al een woord? Nee, er staat een nonterminal." |
-| 1 | "Ik wil een plus, dus ik kies SOM → CIJFER + SOM. SOM gaat weg, de rechterkant komt ervoor in de plaats." |
-| 2 | "Het meest linkse hoofdletterwoord is CIJFER. Ik wil 3: CIJFER → 3." |
-| 3 | "Er staat nog een SOM. Ik wil geen plus meer, dus SOM → CIJFER." |
-| 4 | "Nog één CIJFER: ik kies 4. Alleen terminals: 3+4 is een woord van de Somtaal." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas de volgende regel voordat je klikt. Zeg dat je steeds het meest linkse hoofdletterwoord pakt; een andere volgorde mag ook, dat komt in B4.2.
 
@@ -130,7 +126,7 @@ Wat een fout antwoord betekent:
 **Slides 15 en 16, 7 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: A07 op het bord (opdracht 1a).
-2. Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: "Wat weet je nu al?" of "Welk hoofdletterwoord staat het meest links?"
+2. Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: "Wat weet je nu al?" of "Welke nonterminal staat het meest links?"
 3. Alleen: een woord en een bijna-woord op het wisbordje (opdracht 1c en 1d, moment 4). Daarna slide 16, moment 5.
 
 ## Zelfstandig werken
@@ -141,8 +137,9 @@ Op de slide staat:
 
 - Havo: opdracht 3, 4 en 5. Vwo: opdracht 3, 4 en 6.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
-- Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
+- Vast? Hint, dan je buur, dan ik.
+- Lastig? Begin met opdracht 2. Klaar? Opdracht 7.
+- Thuis havo: 4c, 5b en 5c. Vwo: 4c, 5 en 6c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -154,7 +151,9 @@ Op de slide staat:
 | 6 | Een grammatica bedenken | extra | in de les, 4 min. |
 | 7 | Python zelf testen (computer) | extra | extra |
 
-Huiswerk: havo de rest van opdracht 4 en 5, ongeveer 10 minuten; vwo de rest van opdracht 6 en opdracht 5, ongeveer 15 minuten. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk: havo opdracht 4c, 5b en 5c, ongeveer 10 minuten; vwo opdracht 4c, 5 en 6c, ongeveer 15 minuten. Wie klaar is, maakt opdracht 7. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+
+Vast bij 6b? "Je hebt ab en je wilt aabb. Waar komt de nieuwe a, en waar de nieuwe b?" Vast bij 6c? "Hoeveel a's en hoeveel b's komen er bij elke regel bij?"
 
 ## Afsluiting (exit-ticket)
 
@@ -190,8 +189,9 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op afleidingen d
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md). Deel het pas uit bij slide 15: bovenaan staat wat de regels betekenen.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, voor slide 17.
 - Slide 5 is interactief: bedien de regelmachine in het venster dat de klas ziet, niet in de presentatorweergave.
-- De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?`; oudere versies zeggen alleen `cannot assign to literal`. Bij `007` kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: voorloopnullen mogen niet.
+- De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?`; oudere versies zeggen alleen `cannot assign to literal`. Bij `007` kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: na een 0 vooraan mogen alleen nullen komen.

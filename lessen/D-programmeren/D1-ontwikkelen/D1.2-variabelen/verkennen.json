@@ -4,7 +4,7 @@
     "dia": 8,
     "slug": "variabelen",
     "titel": "Variabelen",
-    "intro": "Een variabele is een vakje met een naam, waarin de computer een waarde bewaart. Klik op **Volgende**: de computer voert dan één regel uit. Kijk wat er in het vakje `score` gebeurt.",
+    "intro": "Hoeveel waarden bewaart één variabele? Je ziet een programma en zijn geheugen. Klik op **Start** en volg `score`.",
     "begrippen": [
       {
         "term": "Uitvoer",
@@ -36,7 +36,7 @@
     "dia": 9,
     "slug": "een-waarde-kopieren",
     "titel": "Een waarde kopiëren",
-    "intro": "Met `b = a` krijgt `b` de waarde van `a`. De twee blijven aparte vakjes. Klik op **Volgende** en kijk wat er met `b` gebeurt als `a` daarna verandert.",
+    "intro": "Verandert `b` mee als `a` verandert? Je ziet beide vakjes. Klik op **Start** en volg ze.",
     "begrippen": [
       {
         "term": "Variabele",
@@ -64,7 +64,7 @@
     "dia": 11,
     "slug": "een-variabele-ophogen",
     "titel": "Een variabele ophogen",
-    "intro": "In `punten = punten + 1` staat links en rechts dezelfde naam. Het teken `=` betekent hier: reken eerst rechts uit en bewaar de uitkomst in het vakje links. Klik op **Volgende** en kijk wat er in `punten` gebeurt.",
+    "intro": "Kan `punten = punten + 1` kloppen? Je ziet het vakje `punten`. Klik op **Start** en kijk wat erin komt.",
     "begrippen": [
       {
         "term": "Variabele",
@@ -91,7 +91,7 @@
     "component": "Wissel",
     "slug": "waarden-omwisselen",
     "titel": "Waarden omwisselen",
-    "intro": "`a` is 3 en `b` is 8. Zorg dat `a` 8 wordt en `b` 3, met hoogstens vier regels van de vorm `naam = naam`. Rechts zie je na elke regel wat er in de vakjes zit.",
+    "intro": "Kun je de waarden van `a` en `b` omwisselen? Klik op hoogstens vier regels. Rechts zie je wat er in de vakjes zit.",
     "opdrachten": [
       {
         "vraag": "Probeer eerst `a = b`. Wat zit er daarna in `a` en in `b`? Waar is de 3 gebleven?",

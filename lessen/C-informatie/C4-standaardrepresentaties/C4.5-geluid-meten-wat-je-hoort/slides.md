@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.5 Geluid: meten wat je hoort"
+title: "C4.5 Hoe een computer geluid opslaat"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---
 
-# Geluid is een rij metingen
+# Hoe een computer geluid opslaat
 
-Samples en bitdiepte
+Hoe maak je van een liedje een rij getallen?
 
 <!--
 Les C4.5. Vorige les: beeld, pixels en kleur (C4.4). Volgende les: compressie (C4.6); die komt in deze les niet voor.
@@ -21,9 +21,9 @@ Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 6, dat is huiswe
 clicks: 1
 ---
 
-# Hoeveel bytes is 20 × 10 pixels met 3 bytes?
+# Hoeveel bytes is dit plaatje?
 
-Elke pixel heeft 3 bytes. Schrijf de letter op je wisbordje.
+20 × 10 pixels, met 3 bytes per pixel.
 
 <Keuze :opties="['60', '200', '600', '30']" :goed="2" />
 
@@ -36,11 +36,11 @@ Vervolgvraag mondeling: "Vorige les zetten we een plaatje in getallen. Wat kun j
 
 ---
 
-# Beschrijf een golf met getallen
+# Teken een golf na uit getallen
 
-- Drie lijsten met metingen: A, B en C
-- Teken elke lijst als punten met lijnen
-- Welke lijst geeft de golf het beste weer?
+- Pak opdracht 1 op je werkblad
+- Teken de lijsten A, B en C
+- Welke tekening lijkt het meest op een golf?
 
 <Timer :minuten="6" />
 
@@ -55,13 +55,13 @@ Na zes minuten, ook als niet iedereen klaar is, naar de volgende slide.
 clicks: 3
 ---
 
-# Meer metingen geven een betere golf
+# Wat doen meer metingen met de lijn?
 
 <Bemonster />
 
 <!--
 ONTDEKKEN (0:09 tot 0:12). Ik bedien de slide met klikken. Voor elke klik voorspelt de klas hoe de lijn eruit komt te zien.
-Klik 0: de echte golf (de lichte lijn blijft staan). Klik 1: lijst A, elke 4 stappen, 5 metingen: een zigzag, de golf is weg. Klik 2: lijst B, elke 2 stappen, 9 metingen: je ziet een golf, maar met hoeken. Klik 3: lijst C, elke stap, 17 metingen: bijna de echte golf.
+Klik 0: de echte golf (de lichte lijn blijft staan). Klik 1: lijst A, elke 4 stappen, 5 metingen: een zigzag, de vorm van de golf is weg. Je telt nog wel twee golven. Klik 2: lijst B, elke 2 stappen, 9 metingen: je ziet een golf, maar met hoeken. Klik 3: lijst C, elke stap, 17 metingen: bijna de echte golf.
 Waarop de klas let: waar de lijn de golf mist. Na klik 3 verklaart een leerling waarom A de golf niet teruggeeft.
 Conclusie die de klas zelf zegt: hoe vaker je meet, hoe beter de lijn de golf volgt. En: tussen twee metingen weet je niets. Om de vorm van de golf goed te zien heb je al snel vier of meer metingen per golf nodig. Het minimum waarbij de toonhoogte nog klopt, komt op slide 13.
 Let op: de hoogtes zijn afgerond op hele getallen. Dat is een tweede keuze, en die komt straks (bitdiepte).
@@ -85,7 +85,7 @@ layout: statement
 build: words
 ---
 
-# Metingen per seconde heet <Marker>samplefrequentie</Marker>
+# Samples per seconde heet <Marker>samplefrequentie</Marker>
 
 44 100 Hz is 44 100 samples per seconde
 
@@ -102,9 +102,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: samplefrequentie en bitdiepte
-- Uitrekenen: de bytes van geluid
-- Bepalen: is de samplefrequentie genoeg?
+- Samplefrequentie en bitdiepte uitleggen
+- De grootte van geluid uitrekenen
+- Bepalen of je vaak genoeg meet
 
 </Stagger>
 
@@ -121,7 +121,7 @@ clicks: 1
 
 # Hoeveel samples zijn er in 3 seconden?
 
-Geluid met 100 samples per seconde. Schrijf de letter op je wisbordje.
+Een opname heeft 100 samples per seconde.
 
 <Keuze :opties="['103', '300', '33', '3 000']" :goed="1" />
 
@@ -135,7 +135,7 @@ Minder dan 80% goed: terug naar slide 6 en samen rekenen: 1 seconde is 100, 2 se
 clicks: 4
 ---
 
-# Wat verandert er met meer bits per meting?
+# Bitdiepte: het aantal bits per meting
 
 <Bitdiepte />
 
@@ -153,7 +153,7 @@ clicks: 1
 
 # Je zet de bitdiepte van 8 naar 16 bits
 
-Wat verandert er? Schrijf de letter op je wisbordje.
+Wat verandert er dan?
 
 <Keuze :opties="['Elke meting is fijner afgerond', 'Er zijn twee keer zoveel metingen per seconde', 'Het geluid wordt luider', 'Het geluid duurt langer']" :goed="0" />
 
@@ -205,6 +205,12 @@ clicks: 4
 
 <Alias />
 
+<div v-click="4">
+
+Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was.
+
+</div>
+
 <!--
 UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: meet je te weinig, dan klopt het geluid niet meer. Hier is een toon van 8 hertz (8 golven per seconde). Voor elke klik voorspelt de klas hoeveel golven je in de lijn ziet.
 Klik 1: 32 samples per seconde: 4 per golf, de toon klopt. Klik 2: 20 samples per seconde: de golven zijn onregelmatig maar je ziet er nog 8. Klik 3: 12 samples per seconde: er lijken maar 4 golven. Klik 4: 10 samples per seconde: er lijken 2 golven. Een trager geluid dat er niet was.
@@ -219,7 +225,7 @@ clicks: 1
 
 # Welke samplefrequentie is te weinig?
 
-Een toon van 1 000 Hz. Schrijf de letter op je wisbordje.
+Je neemt een toon van 1 000 Hz op.
 
 <Keuze :opties="['44 100 Hz', '8 000 Hz', '1 500 Hz', '100 000 Hz']" :goed="2" />
 
@@ -249,7 +255,7 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:32). Werkblad opdracht 2.
 2a (ik doe): "8 000 samples per seconde, 1 byte, 1 kanaal, 60 seconden. Alles keer elkaar: 8 000 keer 1 keer 1 keer 60 is 480 000 bytes." 2b (wij doen, in tweetallen): 44 100 keer 2 keer 1 keer 10 is 882 000 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 22 050 keer 1 keer 2 keer 5 is 220 500 bytes.
 Wie 110 250 schrijft, vergeet het tweede kanaal. Wie 44 100 schrijft, vergeet de seconden. Wie 441 000 schrijft, rekent met 2 bytes in plaats van 1.
-Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo, 2 seconden: 44 100 bytes) en het zelfstandig werken beperken tot opdracht 2d, 3a en 4a.
+Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo, 2 seconden: 44 100 bytes) en het zelfstandig werken beperken tot opdracht 2d, 3a en 4a (vwo 3b, 3c en 4b).
 -->
 
 ---
@@ -274,22 +280,20 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 2d, 3a, 4a, 4b, 5a
-- Vwo: 2e, 3a tot en met 3c, 4b, 4d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vwo: 3b, 3c, 4d, 5b tot en met 5d
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Thuis havo: 3d, 4e, 5b, 5e, 5f, 6. Thuis vwo: 2e, 4b, 4c, 4e, 5e, 5f, 6.
 
-Klaar? Ga verder met opdracht 5, of maak opdracht 7.
-
-</div>
+Klaar? Opdracht 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, en opdracht 6, is huiswerk) en klaar (verder met opdracht 5, of opdracht 7).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (begin aan het huiswerk, of maak opdracht 7).
+Controle 4 fout: werk eerst met mij aan 5a (vwo 5b). Controle 5 fout: 4a (vwo 4b).
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en 44 100 verkeerd opschrijven.
 Opdracht 6 (Python) is huiswerk. Computer opstarten kost te veel van deze tien minuten.
 -->

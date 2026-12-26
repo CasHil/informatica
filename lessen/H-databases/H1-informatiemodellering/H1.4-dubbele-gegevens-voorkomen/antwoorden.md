@@ -1,4 +1,4 @@
-# Antwoorden H1.4: Dubbele gegevens voorkomen
+# Antwoorden H1.4: Normaliseren: dubbele gegevens voorkomen
 
 ## Opdracht 1
 
@@ -144,6 +144,12 @@ Wie `deelnemer` en `activiteit` samen als sleutel kiest, heeft het ook goed: dat
 **b.** Je moet `aantal_geleend` bij elke nieuwe uitlening bijwerken. Vergeet je dat één keer, dan zegt het getal bij het lid iets anders dan het aantal rijen in `uitleningen`. Het aantal staat dan dubbel. (Grote systemen bewaren zo'n getal soms toch, om het snel te hebben. Dan kiest iemand daar bewust voor en zorgt hij dat het bijgewerkt wordt.)
 
 **c.** `SELECT lid_id, COUNT(*) FROM uitleningen GROUP BY lid_id;` Met de tien uitleningen uit opdracht 1 (Sam = 1, Noor = 2, Daan = 3, Yara = 4, Ravi = 5) geeft dat (1, 3), (2, 2), (3, 2), (4, 2) en (5, 1).
+
+## Opdracht 8 (extra)
+
+**a.** (I) Nee. Bezoek 4 is van Sam op 2026-10-01. Sam heeft twee dieren, Bobbel en Pip, dus je weet niet welke kwam. In de lijst stond het wel: Pip. Bij het knippen is de koppeling tussen bezoek en dier verloren gegaan.
+
+**b.** (I) Lees na het knippen elke rij van de oude lijst terug uit de nieuwe tabellen. Elke verwijzing moet precies één rij aanwijzen: `bezoeken` moet dus naar `dier` verwijzen, niet naar `eigenaar`.
 
 ## Exit-ticket
 

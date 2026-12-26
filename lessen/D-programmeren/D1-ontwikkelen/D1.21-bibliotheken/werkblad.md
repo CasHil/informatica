@@ -1,6 +1,8 @@
-# Werkblad D1.21: Bibliotheken gebruiken
+# Werkblad D1.21: Bibliotheken: code van anderen gebruiken
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je gebruikt kant-en-klare code van anderen en zoekt op wat die doet.
 
 Bij alle opdrachten gebruik je deze kaart. Bewaar hem: je mag hem bij het practicum gebruiken.
 
@@ -49,15 +51,19 @@ Schrijf bij elke wens de regel code die hem vervult. Zoek de functie op de kaart
 
 ............................................................
 
-**e.** Wat hebben de regels van a, b en c gemeen?
+**e.** Schrijf op wat de regels van a, b en c gemeen hebben.
 
-> **Zo gebruik je een bibliotheek.** Zet bovenaan `import random`: elke bibliotheek heeft zijn eigen `import`. Een functie roep je aan met bibliotheek, punt, functie: `random.randint(1, 6)`. Kijk op de kaart bij "eruit". Geeft de functie iets terug, vang het dan op in een vakje. Geeft hij niets terug, dan verandert hij iets.
+............................................................
+
+<div style="page-break-before: always"></div>
+
+> **Zo gebruik je een bibliotheek.** Zet bovenaan `import random`: elke bibliotheek heeft zijn eigen `import`. Een functie roep je aan met bibliotheek, punt, functie: `random.randint(1, 13)`. Kijk op de kaart bij "eruit". Geeft de functie iets terug, vang het dan op in een vakje. Geeft hij niets terug, dan verandert hij iets.
 
 ```python
 import random
 
-worp = random.randint(1, 6)    # geeft een getal terug: opvangen
-print(worp)
+kaart = random.randint(1, 13)  # geeft een getal terug: opvangen
+print(kaart)
 
 namen = ["Sam", "Noor", "Daan"]
 random.shuffle(namen)          # geeft niets terug: schudt de lijst zelf
@@ -86,13 +92,17 @@ print(namen)
 
 ............................................................
 
-**d.** Welke functie op de kaart geeft niets terug? Wat doet hij dan wel?
+**d.** Schrijf op welke functie op de kaart niets teruggeeft, en wat hij dan wel doet.
+
+............................................................
 
 ## Opdracht 3: de loting
 
 Doe dit op de computer. Noem je bestand `loting.py`, en nooit `random.py` of `math.py`.
 
-**a.** Voorspel eerst wat dit programma kan printen. Typ het daarna over en voer het drie keer uit. Wat valt je op?
+**a.** Voorspel eerst wat dit programma kan printen. Typ het daarna over, voer het drie keer uit en schrijf op wat je opvalt.
+
+............................................................
 
 ```python
 import random
@@ -106,7 +116,11 @@ print("Aan de beurt:", winnaar)
 
 **c.** Laat het programma daarna de lijst schudden en de hele volgorde printen: `Volgorde: ...`
 
-**d.** Je kunt bij dit programma niet één verwachte uitvoer opschrijven. Noem bij elke regel van de uitvoer één ding dat altijd moet kloppen.
+**d.** Je kunt bij dit programma niet één verwachte uitvoer opschrijven. Noem bij elke regel van de uitvoer één ding dat altijd moet kloppen. Voorbeeld: achter `Aan de beurt:` staat altijd een van de vier namen. Doe hetzelfde voor de andere twee regels.
+
+............................................................
+
+............................................................
 
 ## Opdracht 4: vier kapotte programma's (havo)
 
@@ -146,7 +160,7 @@ Foutmelding: ............................................................
 
 Reparatie: ............................................................
 
-**d.** Dit programma geeft geen foutmelding. Wat is er dan mis?
+**d.** Dit programma geeft geen foutmelding. Schrijf op wat er dan mis is.
 
 ```python
 import random
@@ -154,6 +168,8 @@ kaarten = ["aas", "heer", "vrouw"]
 kaarten = random.shuffle(kaarten)
 print(kaarten)
 ```
+
+............................................................
 
 ## Opdracht 5: dubbel gooien
 
@@ -165,14 +181,14 @@ Een dobbelspel gooit steeds twee dobbelstenen, tot ze gelijk zijn. Dan zegt het 
 | --- | --- | --- |
 | `gooi` | | |
 
-**b.** Typ dit geraamte over en voer het uit. `gooi` is nog een voorlopige versie. Wat komt er op het scherm?
+**b.** Typ dit geraamte over en voer het uit. `gooi` is nog een voorlopige versie. Schrijf op wat er op het scherm komt: ......................
 
 ```python
 import random
 
 ZIJDEN = 6
 
-# Gooit één dobbelsteen en geeft het aantal ogen terug.
+# Gooit één dobbelsteen en geeft het getal terug dat boven ligt.
 def gooi():
     return 3
 
@@ -187,15 +203,19 @@ while eerste != tweede:
 print("Dubbel na", worpen, "keer gooien")
 ```
 
-**c.** Waarom is 3 hier een handige voorlopige uitkomst?
+**c.** Leg uit waarom 3 hier een handige voorlopige uitkomst is.
 
-**d.** Maak `gooi` af met een functie van de kaart en de constante `ZIJDEN`. Voer het programma drie keer uit. Na hoeveel keer gooien was het dubbel?
+............................................................
 
-**e.** Uit welke vier delen bestaat dit programma, van boven naar beneden? Denk aan de vaste opbouw uit D1.20, met de `import` erbij.
+**d.** Maak `gooi` af met een functie van de kaart en de constante `ZIJDEN`. Voer het programma drie keer uit. Schrijf op na hoeveel keer gooien het dubbel was: ......................
 
-**f.** Je wilt spelen met dobbelstenen met twintig vlakken. Hoeveel regels moet je veranderen?
+**e.** Schrijf de vier delen van dit programma op, van boven naar beneden. Denk aan de vaste opbouw uit D1.20, met de `import` erbij.
 
-**g.** Duurt het spel met twintig vlakken langer of korter? Voorspel eerst en probeer het daarna.
+............................................................
+
+**f.** Je wilt spelen met dobbelstenen met twintig vlakken. Schrijf op hoeveel regels je moet veranderen: ......................
+
+**g.** Duurt het spel met twintig vlakken langer of korter? Voorspel eerst en probeer het daarna: ......................
 
 ## Opdracht 6: buiten de kaart (vwo)
 
@@ -216,7 +236,7 @@ verschil = eind - start
 print(verschil.days)
 ```
 
-**a.** Typ het programma over en voer het uit. Hoeveel dagen zitten er tussen 11 januari 2027 en 17 juli 2027?
+**a.** Typ het programma over en voer het uit. Schrijf op hoeveel dagen er tussen 11 januari 2027 en 17 juli 2027 zitten: ......................
 
 **b.** Pas het programma aan: hoeveel dagen is het van vandaag tot je volgende verjaardag?
 
@@ -230,11 +250,19 @@ worp = randint(1, 6)
 
 Noem een voordeel en een nadeel van deze manier, vergeleken met `import random`.
 
+............................................................
+
 **d.** Een klasgenoot slaat het programma van opdracht 3 op als `random.py`. Python zegt dan dat `random` geen `choice` heeft. Leg uit hoe dat kan. Tip: waar zoekt Python eerst als er `import random` staat?
+
+............................................................
 
 **e.** Voer dit programma uit: `import random` en daaronder `help(random.choice)`. Wat mag je volgens de eerste zin die Python laat zien niet aan `random.choice` geven? Het is Engels: *non-empty* betekent niet leeg.
 
-**f.** Probeer `random.choice([])`. Wat is de laatste regel van de foutmelding?
+............................................................
+
+**f.** Probeer `random.choice([])`. Schrijf de laatste regel van de foutmelding op.
+
+............................................................
 
 ## Opdracht 7: de quiz met geschudde vragen (extra)
 
@@ -243,3 +271,24 @@ Pak jouw quiz van D1.19 (opdracht 6 van dat werkblad).
 **a.** Zorg dat de vragen bij elke keer spelen in een andere volgorde komen. Je hebt twee regels nodig.
 
 **b.** Leg uit waarom je die twee regels juist daar zet.
+
+**c.** Laat het programma maar twee willekeurige vragen stellen, en nooit twee keer dezelfde. Bedenk twee manieren. Welke kies je, en waarom?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek op de kaart bij "eruit" en "erin" welke functie bij de wens past.
+- **Opdracht 1, hint 2.** Kijk naar het voorbeeld: wat staat er vóór de punt, en wat erachter?
+- **Opdracht 2, hint 1.** Lees op de kaart bij de functie de kolommen "erin" en "eruit".
+- **Opdracht 2, hint 2.** Bij c: de eerste regel begint met `import`.
+- **Opdracht 3, hint 1.** Krijg je een fout? Kijk hoe je bestand heet.
+- **Opdracht 3, hint 2.** Bij b: welke functie op de kaart geeft een heel getal tussen twee grenzen?
+- **Opdracht 4, hint 1.** Kijk in de foutmelding naar het woord tussen aanhalingstekens. Waar staat dat in je code?
+- **Opdracht 4, hint 2.** Bij d: zoek `shuffle` op de kaart. Wat staat er bij "eruit"?
+- **Opdracht 5, hint 1.** Kijk in de code naar de haakjes achter `gooi`. Wat gaat erin?
+- **Opdracht 5, hint 2.** Bij d: `gooi` geeft een heel getal van 1 tot en met `ZIJDEN` terug.
+- **Opdracht 6, hint 1.** Bij b: maak van je volgende verjaardag een datum met `datetime.date`.
+- **Opdracht 6, hint 2.** Bij d: kijk in de map van het programma. Welk bestand heet nu `random`?
+- **Opdracht 7, hint 1.** Waar in het programma moet de lijst al bestaan, en wanneer is schudden te laat?
+- **Opdracht 7, hint 2.** Bij c: welke functies op de kaart kiezen of mengen? Probeer met elk een manier.

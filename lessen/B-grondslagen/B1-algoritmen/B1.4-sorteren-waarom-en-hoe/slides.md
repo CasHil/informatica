@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.4 Sorteren: waarom en hoe"
+title: "B1.4 Sorteren: een lijst op volgorde zetten"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Wie sorteert de lijst?
+# Sorteren
 
-Sorteren: waarom en hoe
+Wie zet de lijst op volgorde, en wat kost dat?
 
 <!--
 VOORAF. Les B1.4. Vorige les: binair zoeken (B1.3). Volgende les: twee sorteeralgoritmen vergelijken (B1.5).
@@ -23,7 +23,7 @@ clicks: 1
 
 # 1000 gesorteerde getallen. Hoeveel vergelijkingen hoogstens?
 
-Met binair zoeken. Schrijf de letter op je wisbordje.
+Met binair zoeken.
 
 <Keuze :opties="['10', '500', '1000', '20']" :goed="0" />
 
@@ -41,6 +41,7 @@ Mondeling: "En als diezelfde 1000 getallen door elkaar staan?" Binair kan niet, 
 # Sorteer met zo weinig mogelijk wissels
 
 - Leg de kaartjes op plek 0 tot en met 7
+- Sorteer van klein naar groot
 - Je mag alleen twee kaartjes wisselen
 - Je buur turft elke wissel
 
@@ -50,7 +51,8 @@ Mondeling: "En als diezelfde 1000 getallen door elkaar staan?" Binair kan niet, 
 ONTDEKKEN (0:03 tot 0:11). Tweetallen, setje van acht kaartjes, in deze volgorde op de plekken bovenaan het werkblad. Van klein naar groot.
 Vier minuten spelen. Wie klaar is: terug naar deze beginvolgorde en nog een keer, met minder wissels.
 Ik zeg niets over de aanpak. Hulpvragen: "Welk kaartje hoort op plek 0? Hoe weet je dat zeker?" "Is er een wissel waarna een kaartje meteen goed ligt?"
-Nabespreken (3 minuten): "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7: elke wissel zet hier één kaartje goed, en het laatste ligt vanzelf goed.
+Nabespreken (3 minuten): "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7.
+Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
 Twee tweetallen vertellen hun aanpak. Ik luister naar: de kleinste zoeken en op plek 0 zetten, dan de kleinste van de rest op plek 1.
 "Hoe vond je de kleinste?" "Ik zag het." "Een computer ziet het niet in één keer. Hoe moet hij het doen?" Het kaartspel van D1.14: de kleinste tot nu toe.
 Een andere aanpak (opschuiven, buren ruilen)? "Mooi, die bewaren we. Volgende les vergelijken we twee manieren."
@@ -75,9 +77,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: loont sorteren? Geef een reden
-- Uitvoeren: schrijf de rij na elke ronde
-- Aanwijzen: de regels die wisselen
+- Zeggen of sorteren de moeite waard is
+- Een rij sorteren, ronde voor ronde
+- De regels aanwijzen die kaarten wisselen
 
 </Stagger>
 
@@ -99,6 +101,14 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:19). Ronde 1 per vergelijki
 Bij elke ronde drie vragen: "Waar begint het ongesorteerde deel?" "Wat is daar de kleinste?" "Met welke plek wissel ik?"
 Klik 1 tot 6: het kaartspel van D1.14, met het wisbordje rechts. "Dat zie ik niet in één keer, dus ik doe wat de computer doet."
 Klik 7: wissel met plek 0. "Plek 0 is klaar: die kaart verhuist nooit meer."
+Mijn zinnen per klik:
+1: "Ronde 1. Het ongesorteerde deel is alles. De kleinste zie ik niet in één keer, dus ik doe wat de computer doet. De kleinste tot nu toe is 35, op plek 0."
+2 tot en met 6: "29 is kleiner: 29, plek 1. 42 niet. 18 wel: plek 3. 7 wel: plek 4. 13 niet. De kleinste is 7, op plek 4."
+7: "Ik wissel met plek 0. 7 gaat naar voren, 35 naar plek 4. Plek 0 is klaar en verandert nooit meer."
+8 en 9: "Ronde 2 begint op plek 1. De kleinste is 13, op plek 5. Wissel met plek 1."
+10 tot en met 13: "Ronde 3: 18 naar plek 2. Ronde 4: 29 naar plek 3."
+14 en 15: "Ronde 5: de kleinste van 35 en 42 is 35. Die ligt al goed, dus geen wissel."
+16: "De laatste kaart is vanzelf de grootste. Zes kaarten, vijf rondes."
 Vanaf klik 8 zegt de klas de kleinste voordat ik klik. Waarop de klas let: de grenslijn en het wisbordje. Na klik 16 verklaart een leerling waarom de laatste kaart vanzelf goed ligt.
 Klik 15: 35 ligt al goed, geen wissel. Klik 16: de laatste kaart ligt vanzelf goed. Zes kaarten, vijf rondes.
 Loopt de les uit, dan doe ik ronde 2 tot 5 sneller en zegt de klas alleen de kleinste.
@@ -149,7 +159,7 @@ Opdracht 1. Per ronde: de kleinste, de wissel, de nieuwe rij.
 
 `41  16  33  8  27  12`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf de rij na ronde 3 op je wisbordje.
 
@@ -159,6 +169,7 @@ Schrijf de rij na ronde 3 op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Ronde 1 doe ik op het bord en de klas zegt wat ik moet invullen: 8 op plek 3, wissel met plek 0: 8 16 33 41 27 12.
 Ronde 2 in tweetallen: 12 op plek 5: 8 12 33 41 27 16. Ronde 3 tot en met 5 alleen.
 Klik: de rij na ronde 3. Goed: 8 12 16 41 27 33.
+Klaar? "Zet deze zes getallen zo neer dat sorteren door selectie precies 2 wissels doet." Bijvoorbeeld 12 8 16 27 41 33.
 Een ronde te weinig: 8 12 33 41 27 16. Doorgesorteerd in het hoofd: 8 12 16 27 33 41. Een kaart weg of dubbel: de leerling heeft overschreven in plaats van gewisseld.
 Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af en kort ik het zelfstandig werken in.
 -->
@@ -247,7 +258,7 @@ Een lijst van 1000 getallen. Hoeveel vergelijkingen hoogstens?
   { code: '1 keer lineair', uit: '1000', bij: 'zonder sorteren' },
   { code: 'sorteren, ronde 1', uit: '999', bij: 'en dan nog 998 rondes' },
   { code: '1000 keer lineair', uit: '1 000 000', bij: 'zonder sorteren' },
-  { code: '1000 keer binair', uit: '10 000', bij: 'na één keer sorteren' },
+  { code: '1000 keer binair', uit: '10 000', bij: 'plus 500 000 voor het sorteren' },
 ]" :breed="350" />
 
 <style>
@@ -261,7 +272,7 @@ Waarop de klas let: hoe het aantal per regel verandert. Na klik 2 verklaart een 
 Klik 1: één keer lineair zoeken in 1000 getallen door elkaar: hoogstens 1000.
 Klik 2: "Wat kost alleen ronde 1 van sorteren door selectie?" 999: de eerste kaart is de kleinste tot nu toe, de andere 999 vergelijk je ermee. "Dat is al net zoveel werk als één keer lineair zoeken. En dan komen er nog 998 rondes." Zoek je één keer: niet sorteren.
 Klik 3: duizend keer zoeken zonder sorteren: duizend keer 1000 is een miljoen.
-Klik 4: duizend keer binair zoeken: duizend keer 10 is 10 000. "Daar komt het sorteren bij, maar dat doe je één keer. Met sorteren door selectie is dat hier ongeveer een half miljoen vergelijkingen. Samen ruim een half miljoen tegen een miljoen, en bij elke extra zoekvraag wordt het verschil groter."
+Klik 4: duizend keer binair zoeken: duizend keer 10 is 10 000. "Daar komt het sorteren bij, maar dat doe je één keer. Met sorteren door selectie is dat hier ongeveer een half miljoen vergelijkingen. Samen ongeveer 510 000 tegen 1 000 000, en bij elke extra zoekvraag wordt het verschil groter."
 Hoe je de vergelijkingen van sorteren telt, komt volgende les.
 -->
 
@@ -269,9 +280,9 @@ Hoe je de vergelijkingen van sorteren telt, komt volgende les.
 clicks: 1
 ---
 
-# Wanneer loont het om eerst te sorteren?
+# Wanneer is eerst sorteren de moeite waard?
 
-<Keuze :opties="['Je zoekt één keer in 30 namen', 'Een webwinkel zoekt de hele dag in een miljoen producten', 'Je print tien getallen één keer', 'De lijst verandert na elke zoekvraag helemaal']" :goed="1" />
+<Keuze :opties="['Eén zoekvraag, 30 namen', 'Een webwinkel zoekt de hele dag producten', 'Je print 10 getallen', 'De lijst verandert na elke zoekvraag helemaal']" :goed="1" />
 
 <!--
 CONTROLE 5 (0:37 tot 0:39). Doel 1. Wisbordjes, tegelijk omhoog.
@@ -286,29 +297,27 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien: re
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2a en 5
-- Vwo: opdracht 3 en 6
+- Vwo: opdracht 3a, 3b en 6
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 7.
 
-</div>
+Thuis havo: 2b, 2c en 3. Thuis vwo: 2b, 2c, 3c, 4 en 5.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 3 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 5 een fout had, werkt eerst met mij aan opdracht 1.
-Alles op papier. Huiswerk havo: 2b, 2c en 3. Huiswerk vwo: 2b, 2c, 4 (computer) en 5.
+Alles op papier. Huiswerk havo: 2b, 2c en 3. Huiswerk vwo: 2b, 2c, 3c, 4 (computer) en 5.
 Ik loop eerst langs wie twijfelde. Dat zie ik vaak: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. "Tel je kaarten: zijn het er nog zes?"
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Laat zien wat je nu kunt
 
 1. Sorteer `6 4 1 7 3`. Wat is de rij na ronde 1 en 2?
 2. Waarom sorteert een zoekapp zijn lijst één keer?

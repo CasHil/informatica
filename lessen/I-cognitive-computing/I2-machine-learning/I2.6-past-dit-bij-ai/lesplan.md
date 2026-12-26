@@ -1,4 +1,4 @@
-# Lesplan I2.6: Past dit probleem bij AI? Vooroordelen en grenzen
+# Lesplan I2.6: Wanneer gebruik je AI, en wanneer niet?
 
 Regels, een model of een mens: wie laat je dit doen? De klas kiest bij zes problemen, en bij een paar worden de leerlingen het niet eens. Uit dat gesprek komen drie vragen die je vooraf kunt stellen. Daarna onderzoeken ze een model dat oude besluiten nadoet, met het vooroordeel erbij. Ze ontdekken waarom een kolom weghalen dat niet altijd oplost.
 
@@ -10,13 +10,13 @@ Regels, een model of een mens: wie laat je dit doen? De klas kiest bij zes probl
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.5 Taalmodellen: het volgende woord voorspellen |
-| **Volgende les** | I3.1 Practicum: een eigen model trainen |
+| **Vorige les** | I2.5 Hoe een chatbot tekst schrijft |
+| **Volgende les** | I3.1 Practicum: je eigen AI-model trainen |
 | **Voorkennis** | een taalmodel voorspelt wat past, niet wat waar is (I2.5); een model leert uit voorbeelden, regels schrijf je zelf (I2.1); wat een model is en dat het leert uit trainingsdata en getest wordt op testdata (I2.2, I2.4); lijsten van dictionaries (D1.17, alleen vwo-opdracht 3) |
 
 Woorden in deze les: **model**, **trainen**, **trainingsdata** en **testdata** zoals in I2.2 tot en met I2.4, en nieuw: **vooroordeel** en **proxy**. Omdat "fout" in I2.4 een getal is, heet de derde vraag hier "Wat kost een verkeerde uitkomst?": het gaat om de gevolgen voor mensen.
 
-I3.1 begint met vraag 2 van het exit-ticket en gebruikt de map `materiaal` die je op slide 16 uitdeelt.
+I3.1 (zelf een model trainen) gebruikt twee bestanden die je op slide 16 uitdeelt.
 
 ## Leerdoelen
 
@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is slide 9: 5 minuten, met een voorspellin
 - B: de leerling geeft het model een bedoeling.
 - D: de leerling ziet niet dat het model werkt zoals het gemaakt is.
 
-Vraag daarna mondeling: "In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?" (I1.2). Leren. Noemt iemand waarnemen, vraag dan: "Waar kwamen de voorbeelden vandaan?"
+Vraag daarna mondeling: "In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?" (de vier processen uit I1.2). Leren. Noemt iemand waarnemen, vraag dan: "Waar kwamen de voorbeelden vandaan?"
 
 ## Uitleg in kleine stappen
 
@@ -82,24 +82,17 @@ Helpende vragen: "Kan iemand de regel opschrijven?", "Hoe erg is één fout?" en
 1. Vraag vóór klik 1: "Als een model hiervan leert, waar kijkt het dan naar?"
 2. Klik 1, per wijk: A 9 van 12, B 3 van 12.
 3. Klik 2, per cijfer: 7 van 12 tegen 5 van 12.
-4. Klik 3, beide samen: met een 9 in wijk B (2 van 6) kom je minder vaak binnen dan met een 5 in wijk A (4 van 6).
+4. Klik 3, beide samen: met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6).
 
 Zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat, en dat zijn besluiten van mensen." Stel daarna moment 2 op het wisbordje: "Een rekenfout in de code waardoor prijzen te hoog zijn: is dat een vooroordeel in de data, ja of nee?" (Nee: dat is een programmeerfout, geen patroon in de trainingsdata.) Noem de kolom "club" alvast: die komt in de volgende vraag terug.
 
 **Slide 11, 3 minuten.** De Europese AI-verordening deelt AI-systemen in vier klassen in. Hoe groter de gevolgen, hoe meer eisen, zoals toezicht van een mens. Vraag: "Waar valt de extra begeleiding van slide 7?" Hoog risico (onderwijs).
 
-**Verbinding:** op slide 9 zeg je dat Daan in I2.4 het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5.
+**Verbinding:** op slide 9 zeg je dat Daan in I2.4 (trainen en testen) het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5.
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 4 minuten.** Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Kun je de regel opschrijven? Een cijfer onder de 5,5? Dan mis je de leerling die thuis iets heeft meegemaakt. Er is geen duidelijke regel." |
-| 2 | "Zijn er goede voorbeelden? We hebben oude lijsten. Maar waren dat goede keuzes, of gewoon de keuzes van toen? Dat is niet hetzelfde." |
-| 3 | "Wat kost een verkeerde uitkomst? Wie wordt overgeslagen, krijgt geen hulp. Dat is groot." |
-| 4 | "Een model kan helpen een lijst te maken, maar een mens beslist. Ik zeg dus ook wie het laatste woord heeft." |
+**Slide 7, 4 minuten.** Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -110,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Een app controleert of een getal priem is. Wat past? | A (regels) | 1 | Slide 4, probleem 1 en 4: kun je de regel opschrijven? |
 | 2 | 9 | Een rekenfout in code maakt prijzen te hoog: vooroordeel in de data, ja of nee? | Nee | 2 | Slide 9: een vooroordeel zit in eerdere besluiten, niet in een bug |
 | 3 | 10 | Je haalt de kolom "wijk" weg. Is het probleem weg? | B (nee, een andere kolom verraadt de wijk) | 2 | Werkblad opdracht 2c: de club geeft hetzelfde beeld |
-| 4 | 12 | Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? | D (een mens die nakijkt en herstelt) | 3 | Slide 11: wat staat bovenaan, en waarom? |
+| 4 | 12 | Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? | D (een mens die nakijkt en herstelt) | 3 | Slide 11, tweede regel: wie houdt toezicht, en waarom? |
 | 5 | 13 | Casus 1b: regels, model of mens? | A (regels) | 1 | Doe 1b samen |
 
 Wat een fout antwoord betekent:
@@ -133,12 +126,14 @@ Zeg bij moment 4 dat ook 95% op de testdata niets zegt over eerlijkheid: testdat
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Doe anders eerst klassikaal: bij moment 3 opdracht 2c, bij moment 4 casus 1c en 1d.
 
-De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 3 (vwo, computer), 4 en 5 zijn huiswerk.
+Iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+
+Huiswerk, ongeveer 20 minuten: havo 4 en 5, vwo 3, 4 en 5. Wie thuis geen computer heeft, schrijft bij 3 alleen de voorspellingen op en draait het programma op school.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Regels, een model of een mens? | a en b samen, c tot en met e in de les | a en b samen, c tot en met e in de les |
-| 2 | vastzetting | Wat leert het model van 24 besluiten? | a tot en met e in de les | a tot en met f in de les |
+| 2 | vastzetting | Wat leert het model van 24 besluiten? | c tot en met e in de les | c tot en met f in de les |
 | 3 | synthese | Tellen met Python (computer) | extra | huiswerk |
 | 4 | verdieping | Stellingen over AI | huiswerk | huiswerk |
 | 5 | vastzetting | Vier systemen in een risicoklasse | huiswerk | huiswerk |
@@ -148,7 +143,7 @@ Wie moment 3 fout had, maakt eerst met jou opdracht 2c; wie moment 4 fout had, c
 
 ## Afsluiting (exit-ticket)
 
-**Slide 15, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 15, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Noem de drie vragen waarmee je beoordeelt of AI past. (doel 1)
 2. Waarom blijft een model oneerlijk als je de kolom met de groep weghaalt? (doel 2: de besluiten van vroeger waren al oneerlijk, en een andere kolom verraadt de groep)
@@ -157,7 +152,7 @@ Wie moment 3 fout had, maakt eerst met jou opdracht 2c; wie moment 4 fout had, c
 
 Na de les: vraag 1, alle drie … %. Vraag 2: "een andere kolom verraadt de groep" of "besluiten van vroeger" … %, "het model discrimineert zelf" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin I3.1 dan met de mondelinge vraag: "Waarom blijft de oneerlijkheid als je de kolom weghaalt?"
 
-**Slide 16.** Vooruitblik: volgende les train je zelf een model. Deel de map `materiaal` van I3.1 uit of zet hem online, zodat iedereen hem op de laptop heeft.
+**Slide 16.** Vooruitblik: volgende les train je zelf een model. Deel twee bestanden uit de map `materiaal` van I3.1 uit: `leer.py` en `voorbeelden.txt`. Niet `test_voorbeeld.txt` (de reserve). Vwo krijgt ook `materiaal/besluiten.py` van deze les.
 
 ## Differentiatie havo/vwo
 
@@ -180,12 +175,12 @@ Na de les: vraag 1, alle drie … %. Vraag 2: "een andere kolom verraadt de groe
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Een computer met Python voor opdracht 3 (vwo, huiswerk), en de code van het werkblad als bestand `besluiten.py`. Deel het op slide 16 uit.
-- De map `materiaal` van I3.1, om op slide 16 uit te delen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13: eerder verklapt het de drie vragen.
+- Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket.
+- Een computer met Python voor opdracht 3 (vwo, huiswerk), en het bestand [`besluiten.py`](materiaal/besluiten.py). Deel het op slide 16 uit.
+- `leer.py` en `voorbeelden.txt` van I3.1, om op slide 16 uit te delen.
 - Bronnen (regels en voorbeelden veranderen):
-  - Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de meeste regels voor hoog risico vanaf 2 augustus 2026. Nakijken: de datums (eind 2025 lag er een voorstel om delen uit te stellen) en de stand in december 2026, op eur-lex.europa.eu en digital-strategy.ec.europa.eu.
-  - De vier klassen op slide 11 komen uit de uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden. Nakijken: of de voorbeelden nog kloppen.
-  - Jeffrey Dastin, Reuters (2018): een selectiemodel voor sollicitaties van een groot techbedrijf benadeelde vrouwen, omdat het leerde van eerdere aannames; het bedrijf stopte ermee. Nakijken: de feiten. Noem het in de les "een groot techbedrijf".
-  - Autoriteit Persoonsgegevens (2020): het gebruik van nationaliteit in een risicomodel bij de kinderopvangtoeslag was onrechtmatig en discriminerend. Parlementaire ondervragingscommissie, "Ongekend onrecht" (december 2020). Nakijken: de exacte formuleringen. Gebruik het alleen als voorbeeld van grote gevolgen die moeilijk na te kijken waren, zonder namen.
+  - Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de regels voor hoog risico, zoals onderwijs en werk, vanaf 2 december 2027 (uitgesteld in 2026). Bron: [Europese Commissie, AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai), geraadpleegd 26 december 2026.
+  - De vier klassen op slide 11 komen uit dezelfde uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden.
+  - [Jeffrey Dastin, Reuters (2018)](https://www.euronews.com/business/2018/10/10/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women): een model van een groot techbedrijf dat sollicitaties beoordeelde, benadeelde vrouwen. Het leerde van oude sollicitaties, vooral van mannen; het bedrijf stopte het project. Noem het in de les "een groot techbedrijf".
+  - Autoriteit Persoonsgegevens (2020): het gebruik van nationaliteit in een risicomodel bij de kinderopvangtoeslag was onrechtmatig en discriminerend. Zie [NOS, 17 juli 2020](https://nos.nl/artikel/2340965-toezichthouder-werkwijze-belastingdienst-discriminerend-en-onrechtmatig). Gebruik het alleen als voorbeeld van grote gevolgen die moeilijk na te kijken waren, zonder namen.

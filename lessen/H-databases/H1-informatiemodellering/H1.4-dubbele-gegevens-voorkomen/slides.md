@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H1.4 Dubbele gegevens voorkomen: normaliseren"
+title: "H1.4 Normaliseren: dubbele gegevens voorkomen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
 ---
 
-# Eén feit, één plek
+# Normaliseren: dubbele gegevens voorkomen
 
-Dubbele gegevens voorkomen
+Eén feit, één plek
 
 <!--
-Les H1.4. Vorige les: H1.3 (van model naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
+Les H1.4. Vorige les: H1.3 (van ER-diagram naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.4 (één per leerling, met de uitleenlijst erop) en exit-tickets. Alles gaat op papier, dus er zijn vandaag geen computers nodig.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # Sam verhuist. Hoeveel rijen pas je aan?
 
-In de schooldatabase die je kent. Sam staat in leerlingen en heeft vier cijfers.
+Denk aan de schooldatabase. Sam staat in leerlingen en heeft vier cijfers.
 
 <Keuze :opties="['4', '14', '1', '24']" :goed="2" />
 
@@ -44,6 +44,8 @@ import { lijst } from './bieb'
 </script>
 
 <SplitsSpoor :tabel="lijst" />
+
+Maak opdracht 1a tot en met 1c.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 1, in tweetallen, vier minuten. De bieb van school houdt de uitleningen bij in één lijst.
@@ -102,7 +104,7 @@ const stappen = [
 ONTDEKKEN (0:10 tot 0:12). De klas voorspelt eerst en kijkt daarna. Klik 0: "Knip de lijst in tabellen waarin niets dubbel staat. Welke kolommen blijven bij elkaar?" De tweetallen zetten op het werkblad dezelfde letter onder kolommen die bij elkaar horen (opdracht 1d), één minuut.
 De klas let op welke kolommen bij hetzelfde ding horen en op wat in elke tabel maar één keer staat.
 Klik 1: vier groepen: nr en datum (de uitlening zelf), lid, klas en mentor, boek en schrijver. "Klopt dit met jullie letters? Waar verschilt het?"
-Klik 2: de lijst is geknipt in vier tabellen. Elk lid, elke klas en elk boek staat één keer. Een leerling legt uit waarom klas en mentor samen een eigen tabel krijgen. Ik vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Een leerling zegt: dat staat er niet meer. Dus...
+Klik 2: de lijst is geknipt in vier tabellen. Elk lid, elke klas en elk boek staat één keer. Een leerling legt uit waarom klas en mentor samen een eigen tabel krijgen. Ik vraag: "Bij uitlening 4 staat Noor. Wat als er twee leden Noor heten?" Dan weet je niet welke Noor.
 Klik 3: een nummer wijst naar de rij. Dat kennen ze uit C5.1 (verwijzing en primaire sleutel) en H1.2 (een naam kan dubbel zijn, dus de sleutel is een nummer). Dit zijn de tabellen die H1.5 bouwt.
 De volgende slide geeft het kernidee een naam.
 -->
@@ -127,9 +129,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: de fout bij wijzigen, toevoegen, verwijderen
-- Bepalen: bij elke kolom het ding noemen
-- Splitsen: tabellen opschrijven, een rij teruglezen
+- Voorspellen wat er misgaat bij dubbele gegevens
+- Zeggen bij welk ding elke kolom hoort
+- Een lijst knippen in tabellen en teruglezen
 
 </Stagger>
 
@@ -225,7 +227,7 @@ Heeft minder dan 80% het goed, dan laat ik de tabel van slide 10 opnieuw zien en
 layout: default
 ---
 
-# Een kolom hoort bij het ding dat ze beschrijft
+# Bij welk ding hoort een kolom?
 
 1. Waar gaat één rij over?
 2. Test elke kolom: de ... van de ...
@@ -264,7 +266,7 @@ Heeft minder dan 80% het goed, dan testen we samen nog één kolom: "de mentor v
 clicks: 7
 ---
 
-# Ik doe voor: pizzabestellingen
+# Voorbeeld: pizzabestellingen
 
 <script setup lang="ts">
 import { pizza, pizzaTabellen } from './bieb'
@@ -285,6 +287,7 @@ const stappen = [
 
 <!--
 VOORDOEN (0:23 tot 0:28). Ik denk hardop, met één denkstap per klik. Ik zeg elke keer dezelfde test: "de ... van de bestelling".
+Voor klik 1: "Wie het al ziet, schrijft nu de drie tabellen op en kijkt straks na."
 Klik 1: "Waar gaat één rij over? Over één bestelling. De sleutel is bestel_id, die is voor elke rij anders."
 Klik 2: "De klant van de bestelling. Dat klinkt goed, dus klant blijft."
 Klik 3: "Het adres van de bestelling? Hmm. Het is het adres van de klant. En kijk: Noor staat drie keer met hetzelfde adres. Dit hoort niet in deze tabel."
@@ -292,14 +295,14 @@ Klik 4: "De pizza van de bestelling. Klinkt goed. Blijft."
 Klik 5: "De prijs van de bestelling? Nee, de prijs van de pizza. Margherita staat drie keer met 9. Hoort ook ergens anders."
 Klik 6: "Dus drie dingen: bestelling, klant, pizza. Elk een eigen tabel. De klant krijgt zijn adres, de pizza zijn prijs, en de bestelling houdt klant en pizza als verwijzing."
 Klik 7: "Nu controleer ik: kan ik bestelling 3 nog helemaal teruglezen? Noor, pizza Salami. Adres uit klanten: Kerkstraat 4. Prijs uit pizzas: 11. Niets verloren, niets dubbel."
-Bij klik 7 laat ik de klas de controle meezeggen. Ik gebruik hier geen nummers als sleutel voor klant en pizza en geen klanten met dezelfde naam. Vooraf zeg ik: "Hier is elke naam maar één keer te vinden. In het echt kies je een nummer, zoals in H1.2." De bieb krijgt het nummer op slide 5.
+Bij klik 7 laat ik de klas de controle meezeggen. Ik gebruik hier geen nummers als sleutel voor klant en pizza en geen klanten met dezelfde naam. Vooraf zeg ik: "In deze lijsten hebben twee verschillende mensen of dingen nooit dezelfde naam. In het echt kies je een nummer, zoals in H1.2." De bieb kreeg op slide 5 al nummers.
 -->
 
 ---
 clicks: 2
 ---
 
-# Wij doen: de sportclub
+# Samen: de sportclub
 
 <script setup lang="ts">
 import { sportclub, sportTabellen } from './bieb'
@@ -324,14 +327,14 @@ Ter controle lopen we inschrijving 5 samen na: welke inschrijving hoort bij welk
 clicks: 1
 ---
 
-# Jij doet: concertkaartjes
+# Concertkaartjes: welke tabellen?
 
-Een kaartje heeft: kaart, bezoeker, adres, concert, datum. Welke tabellen?
+Een kaartje heeft: kaart, bezoeker, adres, concert, datum.
 
 <Keuze :opties="['<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart, bezoeker, adres, concert)<br>concerten(concert, datum)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>bezoekers(bezoeker, adres, concert, datum)<br>kaartjes(kaart, bezoeker)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart, bezoeker, concert)<br>bezoekers(bezoeker, adres)<br>concerten(concert, datum)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart)<br>bezoekers(bezoeker, adres)<br>concerten(concert, datum)</span>']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:31 tot 0:34). Doel 3. Eerst denkt iedereen één minuut alleen na met de test ("het adres van het kaartje?"). Daarna gaan de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:31 tot 0:34). Doel 3. Eerst denkt iedereen alleen na met de test ("het adres van het kaartje?") en schrijft de tabellen op bij opdracht 2e. Daarna gaan de wisbordjes tegelijk omhoog.
 Goed: C. Het adres hoort bij de bezoeker, de datum bij het concert, en het kaartje wijst naar beide.
 A: het adres staat nog bij het kaartje: dubbel bij een bezoeker met meer kaartjes. B: de datum en het concert hangen aan de bezoeker.
 D: elke kolom heeft een plek, maar het kaartje wijst nergens meer naar, dus een kaart weet niet meer van wie hij is. Ik wijs op de controle: kan ik kaart 3 nog helemaal teruglezen?
@@ -341,28 +344,24 @@ Controle 4b, mondeling: "Ik haal de kolom mentor uit de uitleenlijst, zodat hij 
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk alleen verder
 
-- Havo: 3 en 4
-- Vwo: 3 en 6a tot en met 6c
-- Eerste twee minuten zonder hulp
+- Havo: 3. Vwo: 3 en 6a-c
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
+- Klaar? Havo: 4. Vwo: 8
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 3a tot en met 3c. Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Thuis havo: 4, 5 en 7. Thuis vwo: 4, 6d, 6e en 7.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 3 met de klas.
-Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (opdracht 5). Wat niet af is, is huiswerk.
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (havo opdracht 4, vwo opdracht 8). Wat niet af is, is huiswerk.
 Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan opdracht 3a tot en met 3c.
-Tijd: havo opdracht 3 in 7 minuten en opdracht 4 in 4. Vwo opdracht 3 in 5 en opdracht 6a tot en met 6c in 6. Ze werken op papier, zonder computer.
+Tijd: havo opdracht 3 in 11 minuten. Vwo opdracht 3 in 5 en opdracht 6a tot en met 6c in 6. Ze werken op papier, zonder computer.
 Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter hadden en vraag "Hoe controleer je dat je niets kwijt bent?" of "Wat is je volgende stap?".
-Huiswerk: havo opdracht 5 en 7, vwo opdracht 4, 6d, 6e en 7.
+Huiswerk: havo opdracht 4, 5 en 7, vwo opdracht 4, 6d, 6e en 7.
 -->
 
 ---
@@ -370,7 +369,7 @@ Huiswerk: havo opdracht 5 en 7, vwo opdracht 4, 6d, 6e en 7.
 # Wat neem je mee uit deze les?
 
 1. Noem twee fouten van dubbele gegevens
-2. Welke kolom hoort niet thuis? Waar zet je hem?
+2. Welke kolom hoort niet in `afspraken`? Waar dan wel?
 3. Wat snap je nog niet helemaal?
 
 `afspraken(afspraak, patiënt, tandarts, kamer)`

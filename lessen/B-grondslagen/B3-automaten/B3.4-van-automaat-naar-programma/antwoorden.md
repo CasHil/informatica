@@ -1,4 +1,4 @@
-# Antwoorden B3.4: Van automaat naar programma
+# Antwoorden B3.4: Een automaat programmeren in Python
 
 Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend.
 
@@ -107,6 +107,8 @@ if accepteert(tabel_even_a, "q0", ["q0"], woord):
 else:
     print("afgewezen")
 ```
+
+**c.** (I) De eindtoestand is dan niet bereikbaar: er loopt geen pijl naartoe vanaf de begintoestand. Voorbeeld: `tabel = {"q0": {"a": "q0", "b": "q0"}, "q1": {}}` met `begin = "q0"` en `eind = ["q1"]`. Elk woord blijft in q0 en wordt afgewezen.
 
 ## Exit-ticket
 

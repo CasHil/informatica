@@ -1,4 +1,4 @@
-# Antwoorden D2.3: Testen
+# Antwoorden D2.3: Je programma testen
 
 Alle programma's zijn uitgevoerd met Python 3.11 en 3.13.
 
@@ -65,7 +65,7 @@ Wie 19 en 1 kiest in plaats van 19.99 en 0.01, heeft het ook goed: het gaat om e
 
 **e.** (T2) Regel 4: `if bedrag > 20:` moet `if bedrag >= 20:` zijn. De eis zegt "20 euro of meer".
 
-**f.** (I) "Hij werkt." Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand.
+**f.** (I) Nee. Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand.
 
 ## Opdracht 3
 

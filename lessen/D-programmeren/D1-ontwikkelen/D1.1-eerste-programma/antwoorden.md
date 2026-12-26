@@ -1,4 +1,4 @@
-# Antwoorden D1.1: Je eerste programma
+# Antwoorden D1.1: Je eerste programma in Python
 
 Alle programma's zijn uitgevoerd met Python 3.15. De meldingen van `SyntaxError` zijn gelijk vanaf Python 3.10; wat oudere versies anders doen, staat in het lesplan onder Materiaal. Bij `File` staat in een echte melding het volledige pad van het bestand; hier staat alleen de bestandsnaam.
 

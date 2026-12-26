@@ -1,4 +1,4 @@
-# Lesplan M2.5: Practicum, de besturing programmeren en testen
+# Lesplan M2.5: Eindopdracht besturing 2: programmeren en testen
 
 Het is 20,2 graden. Moet de verwarming nu aan of uit? Dat hangt ervan af wat hij net deed. Een programma dat alleen naar de meting kijkt, kan dat niet weten. De leerlingen bouwen daarom het geheugen in dat ze in hun diagram al getekend hebben. Daarna testen ze hun besturing met een gewoon geval, een grensgeval en iets wat niet kan, en zoeken ze één voor één de fouten eruit.
 
@@ -10,8 +10,8 @@ Het is 20,2 graden. Moet de verwarming nu aan of uit? Dat hangt ervan af wat hij
 | **Niveau** | havo en vwo, met een eigen extra opdracht voor vwo |
 | **Duur** | 50 minuten; les 2 van een practicum van drie lessen (M2.4 tot en met M2.6) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.4 Practicum: het proces modelleren en de opstelling bouwen |
-| **Volgende les** | M2.6 Eindopdracht: een systeem dat een proces bestuurt |
+| **Vorige les** | M2.4 Eindopdracht besturing 1: model en opstelling |
+| **Volgende les** | M2.6 Eindopdracht besturing 3: toets en demo |
 | **Voorkennis** | het model van M2.4 (eisen, toestandsdiagram, regelkring, ronde, ijkfactor); de ronde en `running_time()` (M2.3); `if`, `elif`, `while` en variabelen (D1.5 tot en met D1.7); testen met een gewoon geval, een randgeval en een ongeldig geval (D2.3); een fout inperken (D2.2) |
 
 Vandaag wordt het diagram uit M2.4 een programma, en test elk tweetal het tegen de eisen in de nagebootste wereld. Na elke run meldt de simulatie per eis goed of fout. De klas draait scenario 0 (de oefenronde) en scenario 2 (de storing); scenario 1 (een andere dag) komt in M2.6. De tweetallen, de rollen en de regels over eigen werk blijven zoals in M2.4.
@@ -20,7 +20,7 @@ Vandaag wordt het diagram uit M2.4 een programma, en test elk tweetal het tegen 
 | --- | --- | --- |
 | M2.4 | 1: het model is goedgekeurd. 2: de opstelling meet goed | jij |
 | M2.5 | 3: de besturing haalt de eisen van de oefenronde | buurtweetal |
-| | 4: de proefronde is getest | jij, met een regelvraag aan elke leerling |
+| | 4: de proefronde is getest | jij, met één regelvraag per tweetal |
 | M2.6 | 5: de toets gedaan en verbeterd. 6: ingeleverd en gedemonstreerd | jij |
 
 Wat in M2.4 niet af kwam (mijlpaal 2), teken je af terwijl het tweetal het sjabloon invult. Schreven twee partners bij het exit-ticket van M2.4 iets anders op, begin dan bij dat tweetal. Wie bij M2.3 de regel met `running_time()` miste, laat je op slide 7 bij klik 5 en 8 de regel uitleggen.
@@ -92,21 +92,7 @@ Helpende vraag: "Wat gebeurt er als je het geheugen weghaalt?" De verwarming sch
 
 **Slide 7, 6 minuten.** Het diagram van de koelkastdeur uit M2.4 (dicht, open, alarm) wordt code. Zeg eerst de regel: "Elke bol is een waarde van `toestand`. Elke pijl is een `if` of `elif`. De actie staat onderaan, vóór de sleep." De klas zegt vóór elke klik de volgende stap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het geheugen begint in dicht." |
-| 2 | "Eerste ronde: de sensor zegt dat de deur open is." |
-| 3 | "Is de deur dicht? Nee. Dan: toestand dicht én deur open. Dat is de pijl van dicht naar open." |
-| 4 | "De toestand wordt open." |
-| 5 | "Ik onthoud wanneer de deur openging, met `running_time()` uit M2.3." |
-| 6 | "Actie van open: het alarm blijft uit." |
-| 7 | "Een paar rondes later, op 3500 ms. De deur is nog open." |
-| 8 | "3500 min 500 is 3000. Dat is genoeg: de pijl van open naar alarm." |
-| 9 | "De toestand wordt alarm." |
-| 10 | "Actie van alarm: de zoemer aan." |
-| 11 | "Later gaat de deur dicht." |
-| 12 | "De eerste voorwaarde: de deur is dicht, dus naar dicht, uit welke toestand ook." |
-| 13 | "Actie van dicht: de zoemer uit." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Ik test met 3000 ms. In een echt programma zet je dat getal bovenaan als constante." Haakt een leerling af, ga dan terug naar het diagram en laat zeggen welke pijl bij deze regel hoort.
 
@@ -118,12 +104,12 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Toestand open, start 500, tijd 3000, deur open. Toestand na deze ronde? | C (open) | 1 | Slide 7, klik 7 en 8, de ronde op het bord |
 | 2 | 8 | Mondeling: de thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee? | Nee | 1 | "19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit" |
-| 3 | 10 | Welke test is een randgeval bij een alarm na 3000 ms? | B (precies 3000 ms) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
+| 3 | 10 | De pomp mag hoogstens 12 s aan. Welke test is een randgeval? | B (precies 12 s aan) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
 | 4 | 12 | De toets zegt fout en je verandert twee dingen tegelijk. Wat is het probleem? | D (je weet niet wat hielp) | 3 | Slide 11 nog eens |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B: 3000 vergeleken met 3000 zonder `start` eraf te halen. A: `if not deur` verkeerd gelezen. D: verward met de kamer.
+- Moment 1, B: 3000 vergeleken met 3000 zonder `start` eraf te halen. A: `if deur == 0` verkeerd gelezen. D: verward met de kamer.
 - Moment 2, Ja: de leerling verwart de sensorwaarde met de variabele `toestand`.
 - Moment 3, A of D: een gewoon geval. C: een ongeldig geval.
 - Moment 4, A: snelheid gezien als winst. B of C: de fout buiten de eigen aanpassing gezocht.
@@ -134,7 +120,7 @@ Het practicum is de inoefening: jij deed de omzetting voor op slide 7, het teste
 
 **Slide 13, 19 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 15 minuten.
 
-De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl.
+De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -145,7 +131,7 @@ De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twe
 | 3 | verdieping | Eén fout inperken | 3 |
 | 4 (vwo) | verdieping | De ronde onderzoeken | huiswerk |
 
-Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Mijlpaal 4 teken jij af, een halve minuut per tweetal: minstens zes tests (alle soorten, verwachting vooraf), `SCENARIO = 2` gedraaid, en een regelvraag aan elke leerling over een regel die de ander typte:
+Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Teken mijlpaal 4 af terwijl je rondloopt, vanaf 0:35. Stel één regelvraag per tweetal, over een regel die de ander typte. De andere leerling krijgt zijn vraag in M2.6. Kom je niet aan een tweetal toe, kijk de testtabel dan na op het ingeleverde werk. Je kijkt naar minstens zes tests (alle soorten, verwachting vooraf) en of `SCENARIO = 2` is gedraaid. Voorbeelden van regelvragen:
 
 - **Rondleiding:** "Wijs de regel aan die hoort bij de pijl van aan naar uit."
 - **Een regel:** "Wat doet deze `elif`, en wat zit er dan in `toestand`?"
@@ -168,7 +154,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 - Tests zonder verwachting vooraf: "Wat verwachtte je, en waarom?"
 - Eén leerling typt alles: geef de ander de pen.
 
-Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in.
+Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in. Wie thuis geen computer heeft, schrijft de tests en verwachtingen op en draait ze aan het begin van M2.6.
 
 ## Afsluiting (exit-ticket)
 
@@ -206,6 +192,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) naast dat van M2.4.
+- Deel het werkblad uit bij slide 6, na de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
 - Bestanden bij deze les: `sjabloon_kamer.py`, `sjabloon_plantenbak.py` en `sjabloon_slagboom.py` voor de leerlingen; `oplossing_kamer.py`, `oplossing_plantenbak.py` en `oplossing_slagboom.py` voor jou. De leerlingen hebben ook `sim_microbit.py` en `scenarios.py` uit M2.4 nodig, in dezelfde map.
 - Eén computer per tweetal met Python 3.11 of nieuwer en een editor zoals Thonny.

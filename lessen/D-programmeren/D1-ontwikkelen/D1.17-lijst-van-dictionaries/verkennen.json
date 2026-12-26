@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "een-kaart-en-een-sleutel",
     "titel": "Een kaart en een sleutel",
-    "intro": "Hier staan vier kaarten in een lijst, met boven elke kaart de index. Elke kaart is een dictionary. Klik op **Volgende** en kijk hoe Python iets opzoekt: eerst de kaart, dan de sleutel.",
+    "intro": "Wat zoekt Python eerst: de kaart of de sleutel? Elke kaart heeft een index. Klik op **Start** en kijk mee.",
     "begrippen": [
       {
         "term": "Lijst van dictionaries",
@@ -40,7 +40,7 @@
     "dia": 9,
     "slug": "een-lus-over-een-lijst-van-dictionaries",
     "titel": "Een lus over een lijst van dictionaries",
-    "intro": "Dit programma print de namen van alle leerlingen uit 4B. In elke ronde is `leerling` één hele kaart. Klik op **Volgende** en kijk welke kaart aan de beurt is.",
+    "intro": "Wat is `leerling` in elke ronde van de lus? Dit programma zoekt de leerlingen uit 4B. Klik op **Start** en volg de kaarten.",
     "begrippen": [
       {
         "term": "Lijst van dictionaries",
@@ -174,7 +174,7 @@
     "dia": 11,
     "slug": "een-kaart-veranderen-en-toevoegen",
     "titel": "Een kaart veranderen of toevoegen",
-    "intro": "Daan krijgt een ander cijfer en Tess komt erbij. Klik op **Volgende** en kijk wat er met de kaarten gebeurt.",
+    "intro": "Hoe verander je een kaart, en hoe komt er een bij? Daan krijgt een ander cijfer en Tess komt erbij. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Lijst van dictionaries",
@@ -297,7 +297,7 @@
         }
       ]
     },
-    "intro": "Hier staat de voorraad van een winkel in een dictionary. Je ziet twee lussen: één over de sleutels, en één over sleutel en waarde samen. Klik op **Volgende** en let op `product` en `aantal`.",
+    "intro": "Krijg je in de lus de sleutel, de waarde of allebei? Hier zijn twee lussen over de voorraad. Klik op **Start** en let op `product`.",
     "begrippen": [
       {
         "term": "Sleutel en waarde",

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bepaalt of een automaat een regel aankan, en legt uit waarom.
+
 > **Woorden.** Een **voorvoegsel** is het begin van een woord: het lege woord, a, aa, aaa, … Een **staart** is wat je erachter zet. De taal a<sup>n</sup>b<sup>n</sup> bestaat uit n keer a gevolgd door n keer b: het lege woord, ab, aabb, aaabbb, …
 
 > **Zo werkt het duivenhokargument.** Stel dat een eindige automaat met 3 toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert, en niets anders.
@@ -75,7 +77,7 @@ Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3. De toestan
 
 ## Opdracht 4: schrijf het argument zelf op (verdieping)
 
-**a.** Vul in.
+**a.** Schrijf het argument eerst zelf op de achterkant, voor k toestanden. Kom je er niet uit, vul dan de zinnen hieronder in.
 
 Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert, en niets anders.
 
@@ -85,7 +87,7 @@ Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n
 4. Na a<sup>i</sup> en na a<sup>j</sup> staat de automaat in dezelfde ........ en leest hij dezelfde ........ Dus geeft hij ........ antwoord.
 5. Dat is een ........, dus de automaat bestaat niet.
 
-**b.** Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel a<sup>i</sup> leest? Leg uit waarom niet.
+**b.** Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel a<sup>i</sup> leest? Leg uit waarom niet. Tip: welk goed woord begint met a<sup>i</sup>?
 
 ..................................................................................
 
@@ -99,7 +101,7 @@ Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n
 
 ## Opdracht 5: haakjes tellen in Python
 
-Deze functie controleert of haakjes kloppen. Typ hem over.
+Deze functie controleert of haakjes kloppen. Typ hem over. Geen computer thuis? Doe a tot en met d op papier. Maak voor a een spoortabel.
 
 ```python
 def klopt(haakjes):
@@ -134,7 +136,7 @@ def klopt(haakjes):
 
 ## Opdracht 6: deelbaar door 3 (extra)
 
-Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1.
+Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Binair telt elk cijfer dubbel zo zwaar als het cijfer rechts ervan: 110 is 4 + 2 + 0 = 6. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1.
 
 **a.** Vul de tabel in.
 
@@ -153,3 +155,20 @@ Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor
 **d.** Dit lijkt op tellen, maar het kan met drie toestanden. Leg uit waarom je niet hoeft te onthouden hoe groot het getal is.
 
 ..................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Een voorvoegsel is een begin. Begin met het lege woord.
+- **Opdracht 1, hint 2.** Bij b: hoeveel `)` heeft `((` nodig om te kloppen?
+- **Opdracht 2, hint 1.** Wat moet de automaat onthouden? Kan dat getal steeds groter worden?
+- **Opdracht 2, hint 2.** Bij a: stel dat je al heel veel tekens hebt gelezen. Wat moet je dan nog weten?
+- **Opdracht 3, hint 1.** Volg aabb met je vinger. Wat weet je in elke toestand?
+- **Opdracht 3, hint 2.** Tel apart de q-toestanden en de r-toestanden. Doe dat voor n tot en met 3.
+- **Opdracht 4, hint 1.** Leg het kader bovenaan ernaast. Daar was k gelijk aan 3.
+- **Opdracht 4, hint 2.** Bij 1: tel a⁰ tot en met a³. Zijn dat er drie of vier?
+- **Opdracht 5, hint 1.** Houd `aantal` bij naast elk teken van de tekst.
+- **Opdracht 5, hint 2.** Bij `"())("`: aantal wordt 1, 0 en dan -1. Wat doet de functie dan?
+- **Opdracht 6, hint 1.** Neem r1 en cijfer 0. Reken uit: 2 × 1 + 0.
+- **Opdracht 6, hint 2.** Rij r0: cijfer 0 geeft r0, cijfer 1 geeft r1.

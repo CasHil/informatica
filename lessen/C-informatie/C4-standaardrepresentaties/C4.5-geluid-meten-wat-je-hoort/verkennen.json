@@ -23,7 +23,7 @@
       "Elke 2 tijdstappen één meting: 9 metingen. Nu zie je al een golf, maar met hoeken.",
       "Elke tijdstap één meting: 17 metingen. De lijn volgt de echte golf bijna precies."
     ],
-    "intro": "De lichte lijn is een geluidsgolf. Een computer meet de hoogte op losse momenten: de samples. Klik op **Volgende**: er komen steeds meer metingen, en de lijn erdoor laat zien wat de computer bewaart.",
+    "intro": "Wat bewaart een computer van een geluidsgolf? Hij meet de hoogte op losse momenten. Klik op **Start**: er komen steeds meer metingen.",
     "opdrachten": [
       {
         "vraag": "Klik één keer. Hoeveel metingen zijn het, en lijkt de lijn op de golf?",
@@ -65,7 +65,7 @@
       "3 bits per meting: 2 tot de macht 3 is 8 niveaus. De treden worden kleiner.",
       "4 bits per meting: 2 tot de macht 4 is 16 niveaus. De trap volgt de golf bijna."
     ],
-    "intro": "Elke meting moet in een aantal bits passen: de bitdiepte. De lichte lijn is de echte golf, de trap is wat de computer bewaart. Klik op **Volgende**: elke meting krijgt steeds een bit extra.",
+    "intro": "Wat verandert er als elke meting meer bits krijgt? De lichte lijn is de echte golf, de trap is wat de computer bewaart. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel niveaus zijn er bij 1, 2, 3 en 4 bits? Controleer het met de stappen.",
@@ -150,7 +150,7 @@
         "stap": 1
       }
     },
-    "intro": "Zonder compressie is geluid samples per seconde × bytes per sample × kanalen × seconden. Klik op **Volgende** en volg de som voor een minuut cd-geluid. Daarna kun je de getallen zelf veranderen.",
+    "intro": "Hoeveel bytes kost een minuut muziek van een cd? Je rekent met vier getallen. Klik op **Start** en volg de som; daarna kun je de getallen veranderen.",
     "opdrachten": [
       {
         "vraag": "Loop de vier stappen door met de standaardwaarden. Hoeveel bytes is één seconde, en hoeveel een hele minuut?",
@@ -196,7 +196,7 @@
       "12 samples per seconde: minder dan twee metingen per golf. De lijn lijkt maar 4 golven te hebben. Dat is een tragere toon die er niet was.",
       "10 samples per seconde: de lijn lijkt maar 2 golven te hebben. Weer een trager geluid dat er niet was."
     ],
-    "intro": "Hier zie je een toon van 8 trillingen per seconde: 8 golven. Klik op **Volgende**: de toon wordt steeds minder vaak gemeten. Telt de lijn door de metingen nog 8 golven?",
+    "intro": "Wat hoor je als je te weinig meet? Je ziet een toon met 8 golven. Klik op **Start**: de toon wordt steeds minder vaak gemeten.",
     "opdrachten": [
       {
         "vraag": "Klik naar 32 samples per seconde. Hoeveel golven zie je, en klopt het?",
@@ -237,7 +237,7 @@
       }
     ],
     "stappen": 4,
-    "intro": "Dezelfde vier noten staan hier als notenschrift en als opname. Klik op **Volgende** om te zien welke golf de noten maken en wat elke manier bewaart. Met **Luister** hoor je de noten.",
+    "intro": "Is notenschrift hetzelfde als een opname? Je ziet vier noten. Klik op **Start** en luister met **Luister**.",
     "opdrachten": [
       {
         "vraag": "Klik op **Luister** en kijk naar de noten. Wat staat er over elke noot in het notenschrift, en wat niet?",

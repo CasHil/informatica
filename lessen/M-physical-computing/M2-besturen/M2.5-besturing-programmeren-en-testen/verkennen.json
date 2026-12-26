@@ -3,7 +3,7 @@
     "component": "Geheugen",
     "slug": "een-toestand-als-geheugen",
     "titel": "Een toestand als geheugen",
-    "intro": "Zeven metingen van de kamertemperatuur na elkaar. Links gaat de verwarming aan onder 20 graden. Rechts onthoudt de besturing een toestand: aan onder 19,5 graden, uit boven 20,5 graden. Ga met **Volgende** meting voor meting door de tabel.",
+    "intro": "Kan dezelfde meting twee antwoorden geven? Je ziet zeven temperaturen en twee besturingen. Klik op **Start** en voorspel steeds.",
     "begrippen": [
       {
         "term": "Toestand",
@@ -12,7 +12,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: staat de verwarming bij meting 3 (20,2 graden) links aan of uit? En rechts? Ga daarna naar die stap.",
+        "vraag": "Voorspel eerst: staat de verwarming bij meting 3 (20,2 graden) links aan of uit? En rechts? Klik daarna op **Volgende** tot die meting.",
         "antwoord": "Links uit, want 20,2 is niet onder 20. Rechts blijft hij aan, want hij gaat pas uit boven 20,5."
       },
       {
@@ -20,7 +20,7 @@
         "antwoord": "Bij meting 2 staat hij aan, bij meting 6 uit. Dezelfde meting geeft rechts dus twee antwoorden. Links staat hij allebei de keren aan."
       },
       {
-        "vraag": "Ga naar de laatste stap. Welke rijen zijn geel, en wat betekent dat?",
+        "vraag": "Klik op **Volgende** tot het einde. Welke rijen zijn geel, en wat betekent dat?",
         "antwoord": "Meting 3 en meting 6. Daar geven de twee besturingen een ander antwoord."
       },
       {
@@ -35,7 +35,7 @@
     "dia": 7,
     "slug": "van-diagram-naar-programma",
     "titel": "Van diagram naar programma",
-    "intro": "Een koelkastdeur met een alarm. Staat de deur 3 seconden open, dan gaat het alarm af; gaat de deur dicht, dan is het weer stil. Links staat de code met de regel die nu draait, rechts de variabelen en de uitvoer. Ga met **Volgende** stap voor stap door een deur die open- en weer dichtgaat.",
+    "intro": "Hoe wordt een toestandsdiagram een programma? Je volgt een koelkastdeur met alarm na 3 seconden. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Toestandsdiagram",

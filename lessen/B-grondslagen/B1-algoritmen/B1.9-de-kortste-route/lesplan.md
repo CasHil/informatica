@@ -1,4 +1,4 @@
-# Lesplan B1.9: De kortste route, een algoritme op een graaf
+# Lesplan B1.9: De kortste route vinden
 
 Wat is de snelste fietsroute van A naar F? Wie bij elke kruising de kortste weg kiest, doet er 14 minuten over, terwijl het in 11 kan. De klas zoekt daarom uit van welke kruisingen je de kortste afstand al zeker weet, en vindt zo stap voor stap het algoritme van Dijkstra. Aan het eind voeren de leerlingen het zelf uit op een kaart met hoogstens zeven punten.
 
@@ -10,8 +10,8 @@ Wat is de snelste fietsroute van A naar F? Wie bij elke kruising de kortste weg 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.8 Correctheid: klopt het altijd? |
-| **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Deze les sluit leerjaar 4 af en B1.10 en B2 vallen in leerjaar 5 |
+| **Vorige les** | B1.8 Klopt een algoritme altijd? |
+| **Volgende les** | havo: B2.1 Array of gekoppelde lijst (B1.10 is alleen vwo); vwo: B1.10 Hoe snel groeit het aantal stappen? Deze les sluit leerjaar 4 af en B1.10 en B2 vallen in leerjaar 5 |
 | **Voorkennis** | een tegenvoorbeeld bewijst dat een algoritme fout is, en de zin die na elke ronde waar blijft (B1.8); een tabel stap voor stap bijhouden, spoortabel (D1.7, D2.1); vergelijken van twee getallen en optellen. Niets uit B2: de leerlingen hebben nog nooit een graaf gezien. Voor opdracht 6 (extra): dictionaries (D1.16) |
 
 Dit is de eerste keer dat de leerlingen een graaf zien. Leg de woorden uit op slide 8, in gewone taal: **knoop** (kruising of plaats), **kant** (weg tussen twee knopen), **buren**, **gewicht** (het getal bij een kant) en **afstand** (de kortste route vanaf het begin die je tot nu toe kent). Verder: **via** (de knoop waar je vandaan komt) en **vast** (de afstand is definitief). Noem de naam Dijkstra pas na de ontdekking.
@@ -77,25 +77,15 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 3. Slide 5: vraag voor elke "vast"-klik: "Van welke kruising weet je nu zeker hoe ver hij is?" Bij B (3): elke andere weg naar B begint met de kant naar C, en die is al 6.
 4. Slide 6: een leerling zegt de regel in eigen woorden. Zeg het verschil met slide 4: daar het dichtst bij waar je staat, hier het dichtst bij het begin. Noem dan de naam: Edsger Dijkstra, een Nederlandse informaticus.
 
-**Slides 13 en 14, 4 minuten.** "Waarom mag ik de dichtstbijzijnde vastzetten?" Een andere weg ernaartoe moet eerst langs een knoop die nog niet vastligt, en die is minstens zo ver. Zeg erbij dat dit alleen werkt als gewichten niet negatief zijn (vwo, opdracht 3). Daarna controle 4.
+**Slides 13 en 14, 4 minuten.** "Waarom mag ik de dichtstbijzijnde vastzetten?" Een andere weg ernaartoe moet eerst langs een knoop die nog niet vastligt, en die is minstens zo ver. Vraag: "Bij welk soort gewicht klopt deze redenering niet?" Geef geen antwoord: vwo zoekt het uit in opdracht 3. Daarna controle 4.
 
-**Verbinding:** op slide 4 en 13 komt B1.8 terug: het tegenvoorbeeld, en een zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
+**Verbinding:** op slide 4 en 13 komt de les over testen (B1.8) terug: het tegenvoorbeeld, en een zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
 
 ## Voordoen (hardop denken)
 
 **Slide 10, 7 minuten.** Een nieuwe kaart met de afstandstabel. Stel jezelf steeds drie vragen: "Wie ligt vast?", "Wat zijn de buren?" en "Is het via mij korter?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "A is het begin: afstand 0, vast. De rest is nog onbekend." |
-| 1 | "Buren van A: B is 0 + 3 = 3, C is 5, D is 7. Via A." |
-| 2 | "Wie ligt nu vast? De kleinste afstand van wat niet vastligt: B met 3." |
-| 3 | "Buren van B: E is 3 + 9 = 12." |
-| 4 | "De kleinste van de rest: C met 5. Vast." |
-| 5 | "Buren van C: D wordt 5 + 1 = 6, korter dan 7. Verbeterd, via C. E wordt 8, korter dan 12." |
-| 6 en 7 | "D met 6 ligt vast. F is 6 + 4 = 10." |
-| 8 en 9 | "E met 8 ligt vast. F via E is 13: niet korter, dus F blijft 10 via D." |
-| 10 en 11 | "F ligt vast. Van achter naar voren: F via D, D via C, C via A. Route A, C, D, F: 10." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt uit waarom D bij klik 5 verbetert. Zeg: "Een afstand kan nog verbeteren zolang de knoop niet vastligt." Ter vergelijking: steeds de kortste kant geeft hier 20.
 
@@ -145,7 +135,7 @@ De slide noemt de route en toont kaart 4. De eerste twee minuten werkt iedereen 
 | 5 | Alle routes proberen tegenover Dijkstra | overslaan | thuis |
 | 6 | Python: `kortste_route.py` | extra | extra |
 
-Zeven rondes in zes minuten is krap: wie 2a niet af heeft, maakt hem thuis af. Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
+2a kost ongeveer 6 minuten; 2b tot en met 2d (vwo: 2b en 3) begin je in de 2 minuten daarna. De rest is huiswerk. Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
 
 Wie bij moment 2, 3 of 5 fout had, begint met jou aan de eerste rondes van opdracht 2. Loop eerst langs wie bij moment 5 geen 9 had. Vraag "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3 en 4).
 
@@ -185,7 +175,7 @@ Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. W
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, potlood en gum (de tabel wordt doorgestreept).
+- Per leerling een wisbordje, een stift, een potlood, een gum (de tabel wordt doorgestreept) en een briefje voor het exit-ticket.
 - [`kortste_route.py`](kortste_route.py) voor opdracht 6 (extra), klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny.
 - Kaart 3 staat op slide 15, kaart 4 op slide 16, de kaart van het exit-ticket op slide 17. Het werkblad geeft kaart 3 en 4 ook als lijst van kanten.
 - Bron voor de naam Dijkstra: Edsger W. Dijkstra, "A note on two problems in connexion with graphs", Numerische Mathematik 1 (1959), bladzijde 269 tot 271, <https://link.springer.com/doi/10.1007/BF01386390>. Bedacht in 1956, gepubliceerd in 1959 (nagekeken op 6 december 2026).
