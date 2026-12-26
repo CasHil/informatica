@@ -69,8 +69,8 @@ Vraag daarna mondeling: "Bij binair zoeken wordt de lijst twee keer zo lang. Hoe
 
 **Slides 3 en 4, 9 minuten.** Vier borden met twee vlakken: breed (30 mm) of smal (5 mm), dichtbij (60 mm tussen de middens) of ver (180 mm). Ze staan op `tikbladen.svg`.
 
-1. De klas zet op papier de borden op volgorde, van snel naar traag. Niemand zegt het hardop.
-2. Tweetallen tikken tien seconden om en om, een stip per tik. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt "start" en "stop".
+1. De klas zet op het tikblad de borden op volgorde, van snel naar traag. Niemand zegt het hardop.
+2. Tweetallen tikken tien seconden om en om, een stip per tik. Scores schrijven ze op het tikblad. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt "start" en "stop".
 3. Vul op slide 4 de gemiddelden van de klas in. Geen tijd? Klik op **Voorbeeld**.
 
 Vraag: "Klopt je voorspelling? Wat kost meer: smaller of verder?" Een leerling legt uit waarom het ene bord trager is. Noem pas op slide 5 de wet.
@@ -131,7 +131,7 @@ Wie bij moment 2 tot en met 5 fout had, doet opdracht 2a eerst met jou. Vraag ti
 
 1. Wat zegt de wet van Fitts? (doel 1)
 2. Waarom is een knop tegen de rand makkelijk te raken? (doel 2)
-3. Een menu gaat van 8 naar 16 opties. Wat verandert er aan de keuzetijd? (doel 3)
+3. Een menu gaat van 8 naar 16 opties. Wat gebeurt er met de keuzetijd? (doel 3)
 4. Wat snap je nog niet helemaal?
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 3 goed, begin O1.4 dan met één voorbeeld van Hick op het bord.
@@ -159,7 +159,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, voor de tikproef.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 6: het kader verklapt de ontdekking. Opdracht 1 vullen ze in met hun tikblad.
 - [Tikbladen](tikbladen.svg): vier borden op A4 liggend, één per tweetal. Print op 100%, niet "passend maken". Zonder printer tekenen tweetallen de borden met een liniaal (reken dan een minuut extra).
 - Wisbordjes en stiften, pennen, een klok of stopwatch, rekenmachines en briefjes voor het exit-ticket.
 - Slide 4, 7 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

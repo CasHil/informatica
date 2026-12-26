@@ -8,7 +8,7 @@ Je hebt een rekenmachine en een liniaal nodig.
 
 ## Opdracht 1: de tikproef
 
-Op het tikblad (de docent deelt het uit) staan vier borden. Je tikt tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telt de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm.
+Op het tikblad staan vier borden. Je tikte tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telde de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm.
 
 | bord | breedte W | afstand D | D : W | mijn voorspelling (1 = snelst, 4 = traagst) | stippen in tien seconden | werkelijke plaats |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Op het tikblad (de docent deelt het uit) staan vier borden. Je tikt tien seconde
 | 3 breed, ver | 30 | 180 | | | | |
 | 4 smal, ver | 5 | 180 | | | | |
 
-**a.** Doe dit na de tikproef. Deel D door W en vul de kolom D : W in.
+**a.** Neem je voorspelling en je stippen over van het tikblad. Deel D door W en vul de kolom D : W in.
 
 **b.** Past D : W bij de volgorde van je stippen? Schrijf in één zin wat je ziet.
 
@@ -43,7 +43,9 @@ Op het tikblad (de docent deelt het uit) staan vier borden. Je tikt tien seconde
 
 **c.** "Sluiten" is 8 mm breed en staat 200 mm ver. Noem twee manieren om hem makkelijker te raken te maken. Schrijf bij elke manier wat er met D : W gebeurt.
 
-...............................................................................................
+1. .............................................................................................
+
+2. .............................................................................................
 
 ## Opdracht 3: een bestelformulier verbeteren
 
@@ -53,7 +55,7 @@ De knop "Bestellen" staat onderaan een formulier. Hij is 14 mm breed en staat 22
 
 ...............................................................................................
 
-**b.** Kies een nieuwe plek en breedte voor "Bestellen" (in mm). Bereken D : W opnieuw.
+**b.** Kies een nieuwe afstand D en breedte W voor "Bestellen" (in mm). Bereken D : W opnieuw.
 
 ...............................................................................................
 
@@ -61,7 +63,7 @@ De knop "Bestellen" staat onderaan een formulier. Hij is 14 mm breed en staat 22
 
 ...............................................................................................
 
-**d.** Een vuistregel voor interfaces gaat over het voorkomen van fouten. Waarom is het gevaarlijk dat "Bestellen" en "Annuleren" vlak naast elkaar staan en even groot zijn?
+**d.** "Bestellen" en "Annuleren" staan vlak naast elkaar en zijn even groot. Leg uit waarom dat gevaarlijk is.
 
 ...............................................................................................
 
@@ -88,9 +90,9 @@ De keuzetijd bij n opties is T = 0,2 + 0,15 × log2(n) seconden. Die getallen zi
 
 **c.** Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd.
 
-...............................................................................................
+A: ............ s    B: ............ s
 
-**d.** (vwo) Weet je waar je optie staat, dan wint ontwerp A. Wanneer wint ontwerp B toch? Denk aan opties die je nog niet kent.
+**d.** (vwo) Wanneer is ontwerp B toch sneller? Denk aan opties die je nog niet kent.
 
 ...............................................................................................
 
@@ -155,4 +157,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Reken eerst alle vier de waarden van ID en MT uit, met drie decimalen.
 - **Opdracht 5, hint 2.** Bij b: vul bord 1 en bord 4 in de twee formules in. Eerst b, dan a.
 - **Opdracht 6, hint 1.** Meet of schat met je liniaal op het scherm van je telefoon of laptop.
-- **Opdracht 6, hint 2.** Bij d: denk aan plekken op het scherm waar je niet voorbij kunt.
+- **Opdracht 6, hint 2.** Bij d: verplaats een knop in je hoofd naar allerlei plekken op het scherm. Is het overal even lastig?

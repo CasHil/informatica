@@ -40,12 +40,14 @@ Brug: "Vorige week: wat je moet onthouden. Vandaag: wat je moet raken en moet ki
 
 <Bladen />
 
+Schrijf eerst de volgorde op je tikblad, van snel naar traag.
+
 <!--
 ONTDEKKEN (0:03 tot 0:07). Vier borden met twee vlakken. Je tikt tien seconden om en om met je pen. Elke tik zet een stip in een vlak van dat bord.
-EERST VOORSPELLEN, op papier: schrijf de volgorde van snelst naar traagst op (bijvoorbeeld 1, 3, 2, 4). Niemand zegt het hardop.
+EERST VOORSPELLEN, op het tikblad: schrijf de volgorde van snelst naar traagst op (bijvoorbeeld 1, 3, 2, 4). Niemand zegt het hardop.
 Bord 1: breed en dichtbij. Bord 2: smal en dichtbij. Bord 3: breed en ver. Bord 4: smal en ver. De afmetingen staan op het blad (tikbladen.svg): breed is 30 mm, smal is 5 mm, dichtbij is 60 mm tussen de middens, ver is 180 mm.
 Daarna meten: ik zeg "start", na tien seconden "stop". In tweetallen: A tikt bord 1 en bord 4, B tikt bord 2 en bord 3; de ander telt steeds de stippen in de vlakken. Tien seconden per bord, dan tellen en noteren. Het tweetal wisselt de scores uit. Ik reken 4 minuten.
-De klas let op welke borden de meeste stippen geven. Wie naast het vlak tikt, telt niet mee. Elke score noteren ze op het werkblad (opdracht 1).
+De klas let op welke borden de meeste stippen geven. Wie naast het vlak tikt, telt niet mee. Elke score noteren ze naast het bord op het tikblad. Het werkblad deel ik pas uit op slide 6.
 -->
 
 ---
@@ -90,7 +92,7 @@ clicks: 3
 <!--
 DOELEN (0:13). De doelen komen pas na de tikproef: de klas heeft zelf gemerkt wat afstand en grootte doen.
 Waarom dit ertoe doet: een knop die te klein of te ver is, kost elke gebruiker elke keer tijd, en een menu met te veel opties kost elke keer bedenktijd. Dat telt op.
-Per doel staan het werkwoord en het criterium op de slide. Het derde doel gaat over een cognitief model: kiezen. De eerste twee doelen gaan over bewegen.
+Het derde doel gaat over een cognitief model: kiezen. De eerste twee doelen gaan over bewegen.
 -->
 
 ---
@@ -128,7 +130,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord (bijvoorbee
 
 ---
 
-# Een rand van het scherm is een groot doel
+# Wat doet de rand van het scherm?
 
 <Fitts met-rand />
 
@@ -268,8 +270,10 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en m
 
 1. Wat zegt de wet van Fitts?
 2. Een knop tegen de rand: waarom is hij makkelijk te raken?
-3. Menu gaat van 8 naar 16 opties: wat verandert er met de keuzetijd?
+3. Een menu gaat van 8 naar 16 opties. Wat gebeurt er met de keuzetijd?
 4. Wat snap je nog niet helemaal?
+
+Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
