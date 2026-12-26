@@ -9,7 +9,7 @@ layout: cover
 
 # Objecten laten samenwerken
 
-Een team van spelers
+Hoe weet een team wie er nog leeft?
 
 <!--
 VOORAF. Les D1.27, alleen vwo. Vorige les: klassen en objecten (D1.26). Volgende les: recursie (D1.28).
@@ -78,9 +78,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Lezen: een uitdrukking met meer punten
-- Schrijven: een methode die objecten langsloopt
-- Voorspellen: wat een gedeeld object doet
+- Een regel met meerdere punten lezen
+- Een methode schrijven die objecten langsloopt
+- Voorspellen wat een gedeeld object doet
 
 </Stagger>
 
@@ -126,7 +126,7 @@ const stappenA = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:18). Eén nieuw idee: een attribuut kan een lijst met andere objecten zijn. De lijst houdt de kaarten zelf vast, geen kopieën.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vraag: "Welke kaart houdt wie vast?"
+Ik speel de computer, één klik per denkstap, en lees elke zin onder de code hardop voor. Na klik 7 vraag ik: "Hoe vraag je de levens van de eerste speler op?" rood.spelers[0].levens. Vaste vraag: "Welke kaart houdt wie vast?"
 Klik 4: twee naamkaartjes aan kaart 1, noor en speler. Dat is het naamkaartje uit D1.13.
 Klik 5: in de lijst staat het nummer van de kaart. Zo teken ik "houdt vast".
 Waar de klas op let: welke kaart houdt wie vast? Na klik 7 verklaart een leerling in eigen woorden hoe ik de uitdrukking las.
@@ -197,7 +197,7 @@ const stappenB = [
 <ObjectSpoor :code="codeB" :stappen="stappenB" klein nummers />
 
 <!--
-UITLEG stap 2 en VOORDOEN, hardop denken (0:20 tot 0:26). Eén nieuw idee: een methode van het ene object roept een methode van een ander object aan. Dit is het rollenspel in Python.
+UITLEG stap 2 en VOORDOEN, hardop denken (0:20 tot 0:26). Eén nieuw idee: een methode van het ene object roept een methode van een ander object aan. Dit is het rollenspel in Python. Ik lees elke zin onder de code hardop voor.
 Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" Waar de klas op let: aan welke kaart hangt self, in welke methode?
 Klik 5 is de klik waar het om gaat: er hangen twee kaartjes self. Elke methode heeft zijn eigen self, in zijn eigen kader (D1.12). In aantal_levend is self het team, in leeft de speler.
 Voor klik 9: "Aan welke kaart hangt self in leeft nu?" Kaart 2. Na klik 11 verklaart een leerling waarom het team de speler vraagt en niet zelf de kaart leest.
@@ -261,7 +261,7 @@ const stappenC = [
 
 <!--
 UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: twee objecten kunnen hetzelfde object vasthouden. Het is dan gedeeld, niet gekopieerd.
-Eerst voorspellen, bij klik 0: "Wat printen regel 7 en 8?" Een paar leerlingen zeggen het hardop. Veel gehoord: 2 en 3.
+Ik lees na elke klik de zin onder de code voor. Eerst voorspellen, bij klik 0: "Wat printen regel 7 en 8?" Een paar leerlingen zeggen het hardop. Veel gehoord: 2 en 3.
 Waar de klas op let: hoeveel kaarten zijn er, en wie houdt ze vast? Na klik 7 verklaart een leerling waarom Rood en Blauw hetzelfde zien.
 Klik 4 is de klik waar het om gaat: twee lijsten met hetzelfde nummer erin. Eén kaart, drie plekken die hem vasthouden: het naamkaartje noor en twee lijsten.
 Dit is het naamkaartje uit D1.13 (q = p), nu met objecten.
@@ -301,8 +301,8 @@ clicks: 1
 
 Werkblad, opdracht 2.
 
-- 2a: `aantal_levend` wordt `totaal_levens`, samen op het bord
-- 2b: `aantal_levend` wordt `raak_iedereen`, met je buur
+- 2a: maak `totaal_levens`, samen op het bord
+- 2b: maak `raak_iedereen`, met je buur
 - 2c: voorspel de uitvoer, alleen
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -326,12 +326,12 @@ Minder dan 80% goed: 2c samen op het bord met vier kaarten, zelfstandig werken i
 
 - Basisroute: opdracht 3, dan 4a
 - Verdiepingsroute: 4a, dan 6a en 6b
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Twee minuten alleen, dan je buur, dan ik
+- Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7.
+Thuis basis: 4a tot en met 4d en 5a tot en met 5d. Thuis verdieping: 4b tot en met 4d, 5 en 6c tot en met 6g.
 
 </div>
 
@@ -344,7 +344,7 @@ Wie bij controle 3 of 4 twijfelde, werkt eerst met mij aan opdracht 3. Daarna lo
 Opdracht 3 en 6a en 6b zijn op papier, opdracht 4 is op de computer. De basisroute komt in de les tot een begin van 4a en maakt hem thuis af. De klasse Nummer hebben de leerlingen als huiswerk van D1.26 gemaakt (opdracht 5 daar); hij staat ook op het werkblad.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: nummers zonder self. ervoor, self.nummers.seconden in plaats van nummer.seconden (de lijst heeft geen seconden, één nummer wel), en de lijst buiten __init__ maken.
-Huiswerk: basisroute 4a afmaken, 4b tot en met 4d en 5a tot en met 5d (ongeveer 30 minuten), verdiepingsroute 4b tot en met 4d, opdracht 5, 6c tot en met 6g en opdracht 7 (ongeveer 45 minuten).
+Huiswerk: basisroute 4a afmaken, 4b tot en met 4d en 5a tot en met 5d (ongeveer 30 minuten), verdiepingsroute 4b tot en met 4d, opdracht 5 en 6c tot en met 6g (ongeveer 30 minuten). Opdracht 7 is extra.
 -->
 
 ---
@@ -353,7 +353,7 @@ Huiswerk: basisroute 4a afmaken, 4b tot en met 4d en 5a tot en met 5d (ongeveer 
 .slidev-layout .exit-code pre.shiki { font-size: 17px !important; }
 </style>
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 <div class="cols-2">
 <div class="exit-code">

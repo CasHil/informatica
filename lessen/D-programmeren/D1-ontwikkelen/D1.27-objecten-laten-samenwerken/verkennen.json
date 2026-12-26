@@ -4,7 +4,7 @@
     "dia": 6,
     "slug": "een-attribuut-dat-objecten-vasthoudt",
     "titel": "Een attribuut met objecten",
-    "intro": "Een team houdt een lijst met spelers vast. Klik op **Volgende** en kijk wat er in die lijst komt: een kopie van de speler, of de speler zelf.",
+    "intro": "Komt er in een team een kopie van de speler? Links staat de code, rechts de kaarten. Klik op **Start** en volg de lijst van het team.",
     "begrippen": [
       {
         "term": "Klasse en object",
@@ -153,7 +153,7 @@
     "dia": 8,
     "slug": "objecten-laten-samenwerken",
     "titel": "Objecten laten samenwerken",
-    "intro": "Een team telt hoeveel van zijn spelers nog leven, en vraagt dat aan elke speler zelf. Klik op **Volgende** en kijk aan welke kaart het kaartje `self` hangt.",
+    "intro": "Hoe weet een team wie er nog leeft? Het team telt zijn levende spelers. Klik op **Start** en volg het kaartje `self`.",
     "begrippen": [
       {
         "term": "Klasse en object",
@@ -348,7 +348,7 @@
     "dia": 10,
     "slug": "een-gedeeld-object",
     "titel": "Een gedeeld object",
-    "intro": "Twee teams houden allebei dezelfde speler vast: Noor. Voorspel wat het programma print en klik dan op **Volgende**.",
+    "intro": "Wat ziet team Blauw als Noor geraakt wordt? Noor zit in twee teams. Voorspel wat het programma print en klik op **Start**.",
     "begrippen": [
       {
         "term": "Klasse en object",

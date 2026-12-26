@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar is 6 minuten: slide 6 of slide 8, met bij 
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Een ophaalvraag uit D1.26: wat zet dit programma op het scherm? De klasse `Speler` staat op het werkblad. Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Een ophaalvraag uit D1.26 (klassen en objecten): wat zet dit programma op het scherm? De klasse `Speler` staat op het werkblad. Iedereen houdt het wisbordje tegelijk omhoog.
 
 ```python
 noor = Speler("Noor")
@@ -65,7 +65,7 @@ print(noor.leeft())
 Vraag daarna mondeling:
 
 1. Eerst aan wie bij het exit-ticket van D1.26 op vraag 2 vastliep: "Wat is self op het moment dat Python in raak is?" Het object van `noor`, het object voor de punt.
-2. Uit B1.2: "Een lijst heeft 500 namen. Hoeveel vergelijkingen kost lineair zoeken hoogstens?" 500. Het team loopt straks zijn spelers op dezelfde manier langs.
+2. Uit B1.2 (lineair zoeken): "Een lijst heeft 500 namen. Hoeveel vergelijkingen kost lineair zoeken hoogstens?" 500. Het team loopt straks zijn spelers op dezelfde manier langs.
 
 Deze les bouwt op D1.26 (`Speler`, "Wie staat er voor de punt?", het gele kaartje `self`), op het huiswerk van D1.26 (de klasse `Nummer`, opdracht 5 daar), op het naamkaartje uit D1.13 en D1.17, en op `leerlingen[1]["cijfer"]` uit D1.17.
 
@@ -78,7 +78,7 @@ Deze les bouwt op D1.26 (`Speler`, "Wie staat er voor de punt?", het gele kaartj
 | 2 | 8 | Een methode roept een methode van een ander object aan; elke methode heeft zijn eigen `self` | Objecten die elkaar over en weer aanroepen (opdracht 6) |
 | 3 | 10 | Twee plekken kunnen hetzelfde object vasthouden: gedeeld, niet gekopieerd | Een kopie maken (opdracht 5e) |
 
-Niet in deze les: overerving (J1.6), een object uit een lijst weghalen en objecten opslaan in een bestand.
+Niet in deze les: overerving (een klasse die op een andere klasse verder bouwt), een object uit een lijst weghalen en objecten opslaan in een bestand.
 
 **Slides 3 en 4, 8 minuten: het rollenspel.** Vier leerlingen komen voor de klas: drie spelers (Noor, Daan, Yara) en het team. De spelers staan naast elkaar, het team staat ervoor met de rug naar hun kaarten. De regels staan op slide 3.
 
@@ -101,46 +101,15 @@ Zeg tot slide 4 niets over attributen of lijsten. Helpende vragen: "Wie weet het
 
 Noem bij elke regel de waarden hardop: welke kaart de lijst vasthoudt, hoeveel levens een speler heeft en aan welke kaart `self` hangt. Haken leerlingen af, stel dan de vaste vraag aan een leerling met een naamstokje en ga één klik terug. Op slide 6, 8 en 10 heeft elke kaart een nummer; een lijst toont de nummers van de kaarten die hij vasthoudt.
 
-**Slide 6, 6 minuten: een team houdt spelers vast.** De vaste vraag: "Welke kaart houdt wie vast?"
-
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "Een tweede mal: Team. De klasse Speler van vorige les staat erboven." |
-| 2 | 9 en 10 | "Twee spelers. Elke kaart heeft nu een nummer: kaart 1 en kaart 2." |
-| 3 | 11 | "Team met haakjes: een nieuwe kaart, met een naam en een lege lijst spelers." |
-| 4 | 6 | "rood.voeg_toe(noor). rood staat voor de punt: dat is self. De parameter speler hangt aan kaart 1." |
-| 5 | 7 | "append zet er iets achteraan. Geen kopie van Noor: de lijst houdt kaart 1 zelf vast." |
-| 6 | 12 en 13 | "Hetzelfde voor daan. Er zijn nog steeds drie kaarten." |
-| 7 | 14 | Vraag eerst: "Wat komt er op het scherm?" Dan: "rood, punt spelers, index 1 is kaart 2, punt naam: Daan." |
-
-Vraag daarna: "Hoe vraag je de levens van de eerste speler van het team op?" `rood.spelers[0].levens`.
+**Slide 6, 6 minuten: een team houdt spelers vast.** De vaste vraag: "Welke kaart houdt wie vast?" Vraag na klik 7: "Hoe vraag je de levens van de eerste speler van het team op?" `rood.spelers[0].levens`.
 
 **Slide 8, 6 minuten: het team vraagt het aan elke speler.** Dit is het rollenspel in Python. Vraag bij elke aanroep: "Wie staat er voor de punt?"
-
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | | "Het team van net. Daan is intussen drie keer geraakt: 0 levens." |
-| 2 | 6 | "rood.aantal_levend(). Voor de punt staat rood: self is het team." |
-| 3 | 7 | "Een gewoon vakje om te tellen, zonder self: het hoort bij deze aanroep." |
-| 4 | 8 | "De lus pakt de eerste kaart uit de lijst: kaart 1." |
-| 5 | 2 | "speler.leeft(). Het team vraagt het aan de speler. Nu hangen er twee kaartjes self: het team in aantal_levend, kaart 1 in leeft." |
-| 6 | 3 | "3 is groter dan 0: True." |
-| 7 | 10 | "Het team telt er 1 bij. Het kaartje self van leeft is weg." |
-| 8 | 8 | "De volgende kaart: kaart 2." |
-| 9 | 3 | Vraag eerst: "Aan welke kaart hangt self in leeft nu?" Dan: "0 is niet groter dan 0: False." |
-| 10 | 11 | "De lijst is op. Het team geeft 1 terug." |
-| 11 | 13 | "Eén aanroep van buiten; het team heeft twee keer een speler iets gevraagd." |
 
 Vraag daarna: "En met dertig spelers?" Dertig keer `leeft`. En: "Waarom kijkt het team niet zelf of `speler.levens > 0`?" Omdat de speler weet wat leven betekent; verandert die regel, dan pas je alleen `Speler` aan.
 
 **Slide 10, 2 minuten: één speler in twee teams.** Laat de klas bij klik 0 hardop voorspellen wat regel 7 en 8 printen. Je hoort vaak 2 en 3.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 tot 3 | 1 tot 4 | "Eén speler, twee lege teams. Rood houdt kaart 1 vast." |
-| 4 | 5 | "Blauw houdt dezelfde kaart vast. Nergens staat nog een keer Speler met haakjes." |
-| 5 | 6 | "noor.raak(). Er verandert één kaart. Hoeveel plekken zien dat?" |
-| 6 en 7 | 7 en 8 | "Rood ziet 2, Blauw ook. Een gedeeld object verandert voor iedereen die het vasthoudt." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -182,9 +151,9 @@ Wat een fout antwoord betekent:
 | 5e en 5f | Delen of een los exemplaar | overslaan | huiswerk |
 | 6a en 6b | Een strijder met een wapen, op papier | overslaan | in de les (5 min) |
 | 6c tot en met 6g | Wie is `self`; een gedeeld wapen | overslaan | huiswerk |
-| 7 | Zelf een winkelwagen ontwerpen | extra | huiswerk |
+| 7 | Zelf een winkelwagen ontwerpen | extra | extra |
 
-Huiswerk: basisroute ongeveer 30 minuten, verdiepingsroute ongeveer 45 minuten, op de computer. Zet de klassen `Nummer` en `Afspeellijst` klaar als `afspeellijst.py`; anders kost overtypen drie minuten en wordt de rest van 4a huiswerk.
+Huiswerk: basisroute ongeveer 30 minuten, verdiepingsroute ongeveer 30 minuten, op de computer. Wie thuis geen computer heeft, schrijft de code op papier en test hem op school. Zet de klassen `Nummer` en `Afspeellijst` klaar als `afspeellijst.py`; anders kost overtypen drie minuten en wordt de rest van 4a huiswerk.
 
 Wie bij moment 3 of 4 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij 4b en 6 "Hoe controleer je dat?".
 
@@ -215,7 +184,7 @@ Noem bij het inleveren het vakwoord: "Een object opbouwen uit andere objecten he
 Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Een havoleerling die D1.26 vrijwillig volgde, kan meedoen met de basisroute.
 
 - **Basisroute:** twee samenwerkende klassen lezen (opdracht 3), een klasse schrijven die een lijst objecten langsloopt (opdracht 4) en thuis onderzoeken wat er met een gedeeld object gebeurt (5a tot en met 5d). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat opdracht 3 over. Een attribuut dat één ander object vasthoudt en objecten die elkaar over en weer aanroepen (opdracht 6), kiezen tussen delen en kopiëren (5e en 5f), en zelf twee klassen ontwerpen (opdracht 7).
+- **Verdiepingsroute:** slaat opdracht 3 over. Een attribuut dat één ander object vasthoudt en objecten die elkaar over en weer aanroepen (opdracht 6), kiezen tussen delen en kopiëren (5e en 5f), en als extra zelf twee klassen ontwerpen (opdracht 7).
 - **Sneller klaar:** opdracht 7, de winkelwagen.
 - **Meer steun nodig:** de leerling tekent de kaarten met een nummer in de hoek en legt bij elke punt in een uitdrukking de vinger op de kaart waar hij dan is.
 
@@ -236,10 +205,10 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
 - Vier rolkaarten op A4 (drie keer Speler, één keer Team, tekst hierboven bij Uitleg in kleine stappen) en een stift per speler.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5, 6c tot en met 6g en 7. Opdracht 1, 2, 3, 6a en 6b zijn op papier.
+- Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4, 5, 6c tot en met 6g en 7. Opdracht 1, 2, 3, 6a en 6b zijn op papier.
 - Een bestand `afspeellijst.py` met de klassen `Nummer` en `Afspeellijst` van opdracht 3, klaargezet voor opdracht 4.
 - Slide 6, 8 en 10 zijn animaties zoals in D1.26. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De meldingen in het werkblad zijn die van Python 3.11 en nieuwer; de laatste regel is in oudere versies van Python 3 gelijk.
