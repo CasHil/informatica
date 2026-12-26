@@ -255,7 +255,7 @@ Heeft minder dan 80% het goed, dan doen we ronde 4 en 5 samen op het bord.
 - Havo: opdracht 2, dan opdracht 3
 - Vwo: opdracht 3a, 3b, dan 4a–4c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Kaartjes mogen op tafel. Klaar? Maak opdracht 6.
 
@@ -265,7 +265,7 @@ Thuis: 5 en wat niet af is.
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 1 of 4 twijfelde.
 Huiswerk havo en vwo: opdracht 5 (ongeveer 15 minuten) en wat niet af is. Opdracht 6 is extra.

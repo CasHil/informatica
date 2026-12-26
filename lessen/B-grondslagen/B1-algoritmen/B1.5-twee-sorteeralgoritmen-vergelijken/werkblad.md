@@ -97,7 +97,7 @@ Dit was de tabel uit de les, voor 8 getallen (v = vergelijkingen, w = wissels):
 | omgekeerd | | | | |
 | door elkaar | | | | |
 
-**b.** Voer het programma uit en schrijf de echte getallen onder je voorspelling. Geen computer? Stop na a. Welke voorspelling klopte niet?
+**b.** Voer het programma uit en schrijf de echte getallen onder je voorspelling. Welke voorspelling klopte niet? Geen computer? Stop dan na a.
 
 **c.** Voer het programma nog een keer uit. Welke getallen veranderen? Leg uit waarom juist die.
 
@@ -115,7 +115,7 @@ Een rij van 100 getallen staat bijna goed: alleen 50 en 51 zijn verwisseld.
 
 ............................................................
 
-**b.** Voeg in `maak_rij` een soort `"bijna"` toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling? Geen computer? Schrijf op welke twee regels je toevoegt.
+**b.** Voeg in `maak_rij` een soort `"bijna"` toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling? Geen computer? Schrijf op welke regels je toevoegt en welke regel je verandert.
 
 ............................................................
 
@@ -140,4 +140,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Welke rij van 8 lijkt op welke rij van 100?
 - **Opdracht 5, hint 2.** Selection sort doet altijd evenveel vergelijkingen. Is dat meer dan 100?
 - **Opdracht 6, hint 1.** Hoeveel kaarten staan er niet op hun plek?
-- **Opdracht 6, hint 2.** Loop bij c de rij met de hand na met insertion sort. Kies twee kaarten ver uit elkaar.
+- **Opdracht 6, hint 2.** Bij c: tel per kaart hoeveel wissels hij nodig heeft. Wanneer zijn dat er veel?

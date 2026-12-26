@@ -167,7 +167,7 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "even snel" … %. Heeft minder dan 80% vraag 3 goed, stel dan in B1.6 bij de ophaalvraag de extra vraag "En als de rij al gesorteerd is?".
 
-**Slide 16.** "Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Volgende les: verdeel en heers."
+**Slide 16.** "Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Volgende les: merge sort."
 
 ## Differentiatie havo/vwo
 
