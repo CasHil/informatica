@@ -9,7 +9,7 @@ layout: cover
 
 # Programmeren in machinetaal
 
-Van plan naar instructies
+Kun jij twee getallen omwisselen?
 
 <!--
 Les K3.2. Vorige les: K3.1 (de instructieset). Volgende les: K4.1 (waarom chips verschillen).
@@ -43,16 +43,16 @@ Als brug zeg ik: "Vorige les las je instructies. Vandaag schrijf je er een progr
 
 <InstructieMachine :programma="[]" :data="{ 10: 7, 11: 2 }" modus="kaal" />
 
-Schrijf een programma dat de twee getallen omwisselt.
+Schrijf met je buur een programma dat ze omwisselt. Schrijf het op een blaadje en voer het met de hand uit.
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 1. Tweetallen, kaart erbij, op papier, ongeveer vier minuten. Het programma begint in cel 0 en eindigt met STOP. Na afloop moet in cel 10 een 2 staan en in cel 11 een 7.
+ONTDEKKEN (0:03 tot 0:07). Dit is werkblad opdracht 1, maar op een kladblaadje: het werkblad deel ik pas op slide 6 uit. Elk tweetal krijgt wel de instructiekaart. Ongeveer vier minuten. Het programma begint in cel 0 en eindigt met STOP. Na afloop moet in cel 10 een 2 staan en in cel 11 een 7.
 Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. De meeste tweetallen schrijven LAAD 11, BEWAAR 10, LAAD 10, BEWAAR 11, STOP. Ik vraag aan wie klaar is: "Heb je het uitgevoerd, met de hand, regel voor regel?"
 -->
 
 ---
 
-# Draai jullie programma
+# Wat staat straks in cel 10 en 11?
 
 <Speeltuin programma="LAAD 11&#10;BEWAAR 10&#10;LAAD 10&#10;BEWAAR 11&#10;STOP" data="10=7, 11=2" />
 
@@ -81,14 +81,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: eerst plan, dan instructies
-- Gebruiken: tijdelijke cel om te wisselen
-- Opsporen: de fout in een programma
+- Eerst plannen, dan een programma schrijven
+- Een getal bewaren in een tijdelijke cel
+- De fout in een programma vinden
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Waarom dit ertoe doet: een programma in machinetaal kent geen variabelen met namen. Je moet zelf bijhouden wat waar staat. Wie dat plan niet maakt, overschrijft zijn eigen gegevens, zoals net.
+DOELEN (0:11 tot 0:12). Nu deel ik het werkblad uit. Opdracht 1 hoeven ze niet over te schrijven. Waarom dit ertoe doet: een programma in machinetaal kent geen variabelen met namen. Je moet zelf bijhouden wat waar staat. Wie dat plan niet maakt, overschrijft zijn eigen gegevens, zoals net.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 5 en 7, doel 2 bij CONTROLE 1, 2 en 3, doel 3 bij CONTROLE 6. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -163,7 +163,7 @@ CONTROLE 4 (wisbordje): "Is een lijst instructies al een geheugenplan, ja of nee
 clicks: 7
 ---
 
-# Uitvoeren met x is 5
+# Test het programma met x is 5
 
 <InstructieMachine :programma="['LAAD 10', 'TEL 10', 'TEL 10', 'TEL #2', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 10: 5 }" />
 
@@ -192,13 +192,13 @@ Heeft minder dan 80% het goed, dan voert de klas het programma stap voor stap ui
 clicks: 1
 ---
 
-# Wat laat dit programma zien?
+# Wat komt er op het scherm?
+
+Dit programma moest 5 + 3 uitrekenen.
 
 `LAAD 5`, `TEL 3`, `BEWAAR 10`, `TOON 10`, `STOP`
 
 <Keuze :opties="['8', '5', '3', '910']" :goed="3" />
-
-Het idee: 5 + 3 uitrekenen.
 
 <!--
 CONTROLE 6 (0:23 tot 0:25). Doel 3. Het programma is LAAD 5, TEL 3, BEWAAR 10, TOON 10, STOP en staat in cel 0 tot 4. Eerst laat ik de klas voorspellen op de wisbordjes, tegelijk omhoog; daarna klik ik. Dan volgt de volgende slide, waarop de machine laat zien wat er gebeurt.
@@ -230,15 +230,11 @@ clicks: 1
 
 # Plan en schrijf: 4 per kaartje, 3 per popcorn
 
-<div style="font-size: 26px; line-height: 1.5">
+Cel 10: aantal kaartjes. Cel 11: aantal porties popcorn. Het totaal komt in cel 12 en op het scherm.
 
-Cel 10: aantal kaartjes. Cel 11: aantal porties popcorn.
+Maak opdracht 2. Hoeveel instructies zijn het, STOP meegeteld?
 
-Het totaal komt in cel 12 en op het scherm.
-
-</div>
-
-<div v-click style="font-size: 26px; margin-top: 12px; color: var(--c-moss)">Hoeveel instructies zijn het, STOP meegeteld? Tien.</div>
+<p v-click>Tien instructies.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 7 (0:27 tot 0:33). Werkblad opdracht 2. Ik doe de plannen voor (twee minuten): formule 4k + 3p; woorden: laad k, tel k drie keer erbij (4k), tel p drie keer erbij (3p), bewaar, toon, stop.
@@ -248,7 +244,7 @@ Goed: 10 (LAAD, drie keer TEL 10, drie keer TEL 11, BEWAAR 12, TOON 12, STOP). W
 
 ---
 
-# Laat de machine het controleren
+# Wat komt er straks op het scherm?
 
 <Speeltuin programma="LAAD 10&#10;TEL 10&#10;TEL 10&#10;TEL 10&#10;TEL 11&#10;TEL 11&#10;TEL 11&#10;BEWAAR 12&#10;TOON 12&#10;STOP" data="10=2, 11=3" />
 
@@ -262,16 +258,12 @@ Het programma van een tweetal met een fout uitvoeren leert meer dan altijd het g
 
 # Werk nu zelf verder
 
-- Havo: 3a, 3b, 4 en 5
-- Vwo: 3, 4 en 7
+- Havo: 3a, 3b, 4, 5. Klaar? 7.
+- Vwo: 3, 4, 7. Klaar? 5.
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Havo opdracht 7. Huiswerk: 6. Ik kijk mee.
-
-</div>
+Thuis havo: 6. Thuis vwo: 5 en 6.
 
 <Timer :minuten="12" />
 
@@ -287,7 +279,7 @@ Opdracht 6 is huiswerk: machine.py draaien (15 minuten met opstarten). Havo: wat
 # Wat neem je mee uit deze les?
 
 1. Wissel cel 10 en 11 om. Welke cel gebruik je extra?
-2. Maak 3 × x + 5 (x in cel 10, uitkomst in cel 11)
+2. Schrijf een programma voor 3 × x + 5 (x in cel 10, uitkomst in cel 11)
 3. LAAD 5, TEL 4, BEWAAR 10, TOON 10, STOP. Het moest 5 + 4 worden. Wat is er mis?
 4. Wat snap je nog niet helemaal?
 

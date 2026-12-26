@@ -2,9 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je schrijft zelf kleine programma's in machinetaal en zoekt de fouten erin.
+
 De machine heeft twintig cellen (0 tot en met 19). Een programma begint in cel 0 en eindigt met `STOP`. Cel 10 en verder gebruik je voor getallen. De instructiekaart staat op de achterkant.
 
 ## Opdracht 1: wissel twee getallen om
+
+Heb je dit al op een kladblaadje gedaan? Ga dan door met opdracht 2.
 
 Werk samen met je buur. Cel 10 bevat 7 en cel 11 bevat 2. Na afloop moet de 2 in cel 10 staan en de 7 in cel 11.
 
@@ -83,7 +87,11 @@ Bij elk programma staat wat het moest doen. Voer het met de hand uit en vul de t
 
 `LAAD 10`, `TEL 11`, `BEWAAR 12`, `TOON 12`
 
-Er staat geen `STOP`, en toch werkt het. Waarom? En wat gebeurt er als cel 4 vooraf het getal 7 bevat?
+Er staat geen `STOP`, en toch werkt het. Leg uit waarom.
+
+.................................................................................................
+
+Schrijf op wat er gebeurt als cel 4 vooraf het getal 7 bevat.
 
 .................................................................................................
 
@@ -113,7 +121,9 @@ cel 10: ..........   cel 11: ..........   cel 12: ..........   cel 13: .........
 
 Een vuistregel: Fahrenheit is ongeveer 2 × Celsius + 30. Celsius staat in cel 10. De uitkomst komt in cel 11 en op het scherm.
 
-**a.** Schrijf het programma.
+**a.** Schrijf het programma, met de instructies achter elkaar.
+
+.................................................................................................
 
 .................................................................................................
 
@@ -121,7 +131,7 @@ Een vuistregel: Fahrenheit is ongeveer 2 × Celsius + 30. Celsius staat in cel 1
 
 ## Opdracht 6: de machine in Python
 
-Hiervoor heb je een computer met Python nodig. Je docent geeft je het bestand `machine.py`; zet het in dezelfde map als je programma. Een programma schrijf je als tekst tussen drie aanhalingstekens; de beginwaarden van de cellen geef je als woordenboek (celnummer: getal).
+Hiervoor heb je een computer met Python nodig. Je docent geeft je het bestand `machine.py`; zet het in dezelfde map als je programma. Maak daar een nieuw Python-bestand en typ het voorbeeld hieronder over. Een programma schrijf je als tekst tussen drie aanhalingstekens; de beginwaarden van de cellen geef je als woordenboek (celnummer: getal).
 
 ```python
 from machine import draai
@@ -156,7 +166,7 @@ draai(wissel, {10: 7, 11: 2}, spoor=True)
 
 .................................................................................................
 
-## Opdracht 7: wissel zonder tijdelijke cel (vwo)
+## Opdracht 7: wissel zonder tijdelijke cel (extra)
 
 Je kunt twee getallen ook omwisselen met alleen optellen en aftrekken. Cel 10 bevat a en cel 11 bevat b.
 
@@ -175,6 +185,10 @@ Je kunt twee getallen ook omwisselen met alleen optellen en aftrekken. Cel 10 be
 | met tijdelijke cel | | |
 | zonder tijdelijke cel | | |
 
+**d.** Bestaat er een geval waarin je programma van b mislukt, terwijl het wisselprogramma met een tijdelijke cel wel werkt? Geef twee getallen en leg uit.
+
+.................................................................................................
+
 ## De instructiekaart
 
 | getal | instructie | wat gebeurt er |
@@ -191,3 +205,23 @@ Je kunt twee getallen ook omwisselen met alleen optellen en aftrekken. Cel 10 be
 | 9nn | `TOON n` | de inhoud van cel n komt op het scherm |
 
 nn is een celnummer en ww een getal, allebei met twee cijfers. Een lege cel bevat 0, en dat is `STOP`.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Speel je programma na. Wat staat er na elke regel in cel 10 en cel 11?
+- **Opdracht 1, hint 2.** Zoek de regel waarna een getal nergens meer staat. Kijk naar de lege cellen.
+- **Opdracht 2, hint 1.** Er is geen instructie voor keer. Hoe maak je 4 keer k met optellen?
+- **Opdracht 2, hint 2.** Begin met `LAAD 10`. Dan zit k één keer in A.
+- **Opdracht 3, hint 1.** Schrijf na elke instructie op wat er in A staat. Een lege cel bevat 0.
+- **Opdracht 3, hint 2.** Kijk bij a naar het hekje, bij b naar de celnummers.
+- **Opdracht 4, hint 1.** Welk getal ben je als eerste kwijt als je cel 10 overschrijft?
+- **Opdracht 4, hint 2.** Begin met `LAAD 10` en `BEWAAR 13`.
+- **Opdracht 5, hint 1.** Hoe maak je 2 keer iets? En is 30 een celnummer of een getal?
+- **Opdracht 5, hint 2.** Begin met `LAAD 10` en `TEL 10`.
+- **Opdracht 6, hint 1.** Lees de tabel van boven naar beneden. Kijk in de laatste kolom.
+- **Opdracht 6, hint 2.** Kijk bij d waar de teller heen gaat na de laatste instructie.
+- **Opdracht 7, hint 1.** Cel 10 bevat nu de som. Wat krijg je als je daar b van aftrekt?
+- **Opdracht 7, hint 2.** Ga verder met `AFTREK 11` en `BEWAAR 11`. Welk getal staat nu in cel 11?
+- **Opdracht 7, hint 3.** Kijk bij d hoe groot een getal in A hoogstens mag zijn. Probeer grote getallen.

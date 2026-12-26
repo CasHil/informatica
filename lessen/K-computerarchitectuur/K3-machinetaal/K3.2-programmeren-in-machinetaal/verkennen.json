@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "twee-getallen-wisselen",
     "titel": "Twee getallen wisselen",
-    "intro": "Cel 10 en 11 bevatten 7 en 2; na afloop moet er 2 en 7 staan. Links staat een programma dat dat probeert. Druk op **Draai**, of op **Stap** voor één instructie tegelijk; pas je het programma aan, druk dan eerst op **Laad**.",
+    "intro": "Lukt het om 7 en 2 van cel te wisselen? Links staat een programma. Druk op **Draai**, of op **Stap** voor één instructie; na een wijziging eerst op **Laad**.",
     "props": {
       "programma": "LAAD 11\nBEWAAR 10\nLAAD 10\nBEWAAR 11\nSTOP",
       "data": "10=7, 11=2"
@@ -48,7 +48,7 @@
     "dia": 7,
     "slug": "wisselen-met-tijdelijke-cel",
     "titel": "Wisselen met een tijdelijke cel",
-    "intro": "Dit programma bewaart de 7 eerst in cel 12 en wisselt daarna de getallen in cel 10 en 11. Elke klik op **Volgende** voert één instructie uit.",
+    "intro": "Waar blijft de 7 tijdens het wisselen? Dit programma wisselt cel 10 en 11. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel de cellen 10, 11 en 12 na afloop. Klik daarna door.",
@@ -88,7 +88,7 @@
     "dia": 10,
     "slug": "tel-met-en-zonder-hekje",
     "titel": "TEL met en zonder hekje",
-    "intro": "Met een hekje (#) is het getal achter de instructie het getal zelf, geen celnummer. Cel 10 bevat x = 5. Elke klik op **Volgende** voert één instructie uit; let op A.",
+    "intro": "Wat komt er op het scherm als x 5 is? Cel 10 bevat x. Klik op **Start** en let op A.",
     "opdrachten": [
       {
         "vraag": "Voorspel wat er op het scherm komt. Klik daarna door.",
@@ -128,7 +128,7 @@
     "dia": 13,
     "slug": "het-vergeten-hekje",
     "titel": "Het vergeten hekje",
-    "intro": "Dit programma moet 5 + 3 uitrekenen, maar de hekjes ontbreken: `LAAD 5` haalt de inhoud van cel 5, niet het getal 5. Klik op **Volgende** en kijk wat er echt op het scherm komt.",
+    "intro": "Komt er echt 8 uit dit programma? Het moest 5 + 3 uitrekenen. Klik op **Start** en let op A.",
     "opdrachten": [
       {
         "vraag": "Voorspel wat er op het scherm komt voordat je klikt.",
@@ -168,7 +168,7 @@
     "dia": 15,
     "slug": "programmeren-in-machinetaal",
     "titel": "Programmeren in machinetaal",
-    "intro": "Hier schrijf en test je zelf een programma. Dit programma telt het getal in cel 10 vier keer op en het getal in cel 11 drie keer, en toont de som. Pas het programma of de beginwaarden aan, druk op **Laad** en daarna op **Stap** of **Draai**.",
+    "intro": "Wat komt er uit dit programma? Links staan het programma en de beginwaarden. Pas ze aan, druk op **Laad** en daarna op **Draai**.",
     "props": {
       "programma": "LAAD 10\nTEL 10\nTEL 10\nTEL 10\nTEL 11\nTEL 11\nTEL 11\nBEWAAR 12\nTOON 12\nSTOP",
       "data": "10=2, 11=3"

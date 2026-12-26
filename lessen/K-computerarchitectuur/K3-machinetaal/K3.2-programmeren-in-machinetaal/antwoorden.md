@@ -129,6 +129,8 @@ draai(totaal, {10: 2, 11: 3})   # scherm: 17
 
 Eén cel minder kost twee instructies meer. Wat zwaarder weegt, hangt van de situatie af.
 
+**d.** (I) Ja, bij grote getallen. In A en in een cel past hoogstens 9999. Met a = 6000 en b = 5000 wordt A 11000 en meldt de machine "A wordt 11000: te groot (hoogstens 9999)". Met een tijdelijke cel wordt er niet gerekend, dus dat werkt wel. Goed is elk paar waarvan de som groter is dan 9999.
+
 ## Controlevragen en exit-ticket
 
 | Moment | Goed antwoord |
