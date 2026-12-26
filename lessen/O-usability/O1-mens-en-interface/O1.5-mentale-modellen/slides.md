@@ -287,12 +287,14 @@ Heeft minder dan 80% het goed, dan doe ik nog een voorbeeld op het bord (de knop
 - Werk eerst twee minuten alleen.
 - Vast? Lees een hint, vraag je buur.
 
-Thuis basis: 5. Thuis verdieping: 4. Ook wat niet af is. Klaar? Opdracht 6.
+Thuis basis: 5. Thuis verdieping: 4. Ook wat niet af is.
+
+Klaar? Basis: opdracht 3. Verdieping: een tweede voorbeeld bij 2, dan 6.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 2 en 3 goed gingen en ongeveer 80% van de zinnen bij controle 4 goed was.
 Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik. Het werkblad gaat mee naar huis: wat niet af is, is huiswerk. Ik haal het de volgende les op.
 Geen computer nodig. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden. Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping (opdracht 4 met thermostaat.py, computer nodig).
@@ -304,7 +306,7 @@ Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de 
 
 1. Wat is een mentaal model? Geef een voorbeeld.
 2. Noor kiest "iedereen met de link" en stuurt de link alleen aan Ali. Later leest ook Sara het. Wat dacht Noor, en hoe werkt het echt?
-3. Wat moet de interface laten zien om dat te verbeteren?
+3. Wat moet het scherm laten zien, zodat Noor dit niet meer denkt?
 
 Schrijf op een briefje met je naam.
 

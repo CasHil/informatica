@@ -106,9 +106,9 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 2 en 3 goed gingen en minstens de helft van de zinnen bij moment 4 klopte. Zo niet, doe opdracht 1a dan eerst samen op het bord.
+**Slide 17, 12 minuten.** Begin pas als moment 2 en 3 goed gingen en ongeveer 80% van de zinnen bij moment 4 goed was. Zo niet, doe opdracht 1a dan eerst samen op het bord.
 
-De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdiepingsroute opdracht 1c, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. De leerlingen nemen het werkblad mee voor het huiswerk en leveren het de volgende les in. Onderaan het werkblad staan hints per opdracht. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4 (ongeveer 15 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 4 op school.
+De slide noemt de route: de basisroute maakt opdracht 1a, 1b en 2, de verdiepingsroute opdracht 1c, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie klaar is: de basisroute maakt opdracht 3, de verdieping een tweede voorbeeld bij opdracht 2 en dan opdracht 6. De leerlingen nemen het werkblad mee voor het huiswerk en leveren het de volgende les in. Onderaan het werkblad staan hints per opdracht. Huiswerk: basis opdracht 5 (ongeveer 10 minuten), verdieping opdracht 4 (ongeveer 15 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 4 op school.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
@@ -128,7 +128,7 @@ Wie bij moment 2, 3 of 4 fout had, doet opdracht 1a eerst met jou. Vraag tijdens
 
 1. Wat is een mentaal model? Geef een voorbeeld. (doel 1)
 2. Noor kiest "iedereen met de link" en stuurt de link alleen aan Ali. Later leest ook Sara het. Wat dacht Noor, en hoe werkt het echt? (doel 2)
-3. Wat moet de interface laten zien om dat te verbeteren? (doel 3)
+3. Wat moet het scherm laten zien, zodat Noor dit niet meer denkt? (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Beschrijft een kwart of meer bij vraag 2 alleen gedrag in plaats van het plaatje in Noors hoofd, zet de drie dozen dan nog eens op het bord als je de briefjes teruggeeft.
 
@@ -140,7 +140,7 @@ Deze les is alleen voor vwo. Een havoleerling die de les wil volgen, doet de bas
 
 - **Basisroute:** twee voorbeelden in drie dozen (opdracht 1a en 1b), een eigen voorbeeld (opdracht 2) en thuis opdracht 5.
 - **Verdiepingsroute:** één voorbeeld (1c), een eigen voorbeeld, opdracht 3 en thuis opdracht 4 in Python.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** basis opdracht 3; verdieping een tweede voorbeeld bij opdracht 2, dan opdracht 6.
 - **Meer steun nodig:** vul bij opdracht 1a samen het mentale model in; laat slide 11 op het scherm staan.
 
 ## Misconcepties
