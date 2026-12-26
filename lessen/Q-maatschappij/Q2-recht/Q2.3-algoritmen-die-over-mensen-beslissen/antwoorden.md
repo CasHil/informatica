@@ -10,6 +10,7 @@ De regel: score = 10 per verhuizing + 20 bij wisselend inkomen + 25 in wijk Zuid
 | 2 verhuizingen, wisselend, Zuid, geen fout | 65 | controle |
 | 0 verhuizingen, vast, Zuid, geen fout | 25 | geen controle |
 | 1 verhuizing, vast, Noord, geen fout | 10 | geen controle |
+| 2 verhuizingen, wisselend, Noord, fout | 55 | controle |
 | 3 verhuizingen, wisselend, Noord, fout | 65 | controle |
 
 ## Opdracht 1
@@ -20,7 +21,7 @@ De regel: score = 10 per verhuizing + 20 bij wisselend inkomen + 25 in wijk Zuid
 
 **c.** (T1) Nee. De medewerker leest het dossier, spreekt de aanvrager en wijkt echt af. Dat is betekenisvolle menselijke tussenkomst.
 
-**d.** (I) In beslissende mate: de bank volgt de score vrijwel altijd. Dan telt de score zelf als besluit, want het is in de praktijk wat bepaalt of iemand een lening krijgt. Het Hof van Justitie van de EU oordeelde in 2023 (zaak C-634/21) dat het opstellen van zo'n score zelf een geautomatiseerd besluit kan zijn. Nakijken: de formulering, zie lesplan.
+**d.** (I) In beslissende mate: de bank volgt de score vrijwel altijd. Dan telt de score zelf als besluit, want het is in de praktijk wat bepaalt of iemand een lening krijgt. Het Hof van Justitie van de EU oordeelde in 2023 (zaak C-634/21) dat het opstellen van zo'n score zelf een geautomatiseerd besluit kan zijn.
 
 Veelgemaakte fout: "Er tekent iemand, dus nee." Het gaat erom of die mens kan afwijken en dat doet, niet of hij tekent.
 
@@ -86,7 +87,9 @@ Ook goed: een eis dat het systeem een deel van de controles willekeurig verdeelt
 
 ## Opdracht 6
 
-(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar). Nakijken: of het register het gekozen algoritme nog vermeldt.
+(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar).
+
+**d.** (I) Ja. Een brief kan netjes uitleggen dat de wijk 25 punten telt en hoe je bezwaar maakt. De regel blijft dan oneerlijk, want de wijk zegt niets over wat iemand zelf doet. Uitleg maakt een besluit controleerbaar, niet vanzelf eerlijk.
 
 ## Exit-ticket
 

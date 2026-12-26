@@ -61,6 +61,14 @@ De exponentiële waarde 113778 is onmogelijk: er zijn maar 1000 scholen.
 
 **c.** (T2) Met `[0.7, 0.6, 0.8, 0.9]`: 0,7 · 0,6 · 0,8 · 0,9 = 0,3024, de uitvoer is `30`.
 
+## Opdracht 6 (extra)
+
+**a.** (T2) 88%. 0,87 vijf keer met zichzelf vermenigvuldigd is ongeveer 0,498, net te weinig. Met 0,88 is het ongeveer 0,528.
+
+**b.** (I) Nee. Je vermenigvuldigt met een getal van hoogstens 1, dus de kans wordt nooit groter. Alleen bij een schakel van 100% blijft hij gelijk.
+
+**c.** (I) 30% + 30% = 60%. Het einde komt er als het ene óf het andere verhaal gebeurt. Vermenigvuldigen doe je alleen als alles na elkaar moet gebeuren.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Elke lijn is een aanname (evenveel erbij, evenveel keer zoveel, een grens); dezelfde gegevens passen bij meer dan één lijn. Veelgemaakte fout: "de gegevens zijn te weinig" in plaats van de aanname noemen.

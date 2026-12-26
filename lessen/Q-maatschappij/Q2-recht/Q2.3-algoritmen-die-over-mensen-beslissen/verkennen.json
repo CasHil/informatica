@@ -17,7 +17,7 @@
         "uitleg": "Geld van de overheid dat helpt bij het betalen van de huur van een kamer, als je daar recht op hebt."
       }
     ],
-    "intro": "Gemeente Dorpsveld laat een systeem kiezen welke aanvragen voor kamerhuursubsidie extra gecontroleerd worden. Vul een aanvraag in en klik op **Beoordeel deze aanvraag**. Als **Burger** zie je alleen de uitkomst, als **Onderzoeker** ook de score; met **Toon de regel** zie je hoe de score berekend wordt.",
+    "intro": "Wat telt mee als het systeem jou uitkiest? Vul een aanvraag in en klik op **Beoordeel deze aanvraag**. Als **Onderzoeker** zie je ook de score.",
     "opdrachten": [
       {
         "vraag": "Speel eerst als **Burger** en probeer een paar aanvragen. Welke kenmerken tellen volgens jou mee? Zet daarna **Onderzoeker** aan en kijk of je gelijk had.",
@@ -43,7 +43,7 @@
     "dia": 7,
     "slug": "uitsluitend-geautomatiseerd-besluit",
     "titel": "Uitsluitend geautomatiseerd besluit",
-    "intro": "Drie besluitlijnen: steeds rekent een systeem een score uit en volgt een besluit, soms met een mens ertussen. Beslis bij elke lijn of het besluit uitsluitend geautomatiseerd is. Klik daarna op **Volgende**.",
+    "intro": "Wanneer beslist een mens echt mee? Je ziet drie lijnen van aanvraag tot besluit. Voorspel per lijn ja of nee en klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Score",
