@@ -1,4 +1,4 @@
-# Lesplan UX1.1: Wat voel je bij een app?
+# Lesplan UX1.1: User experience: wat voel je bij een app?
 
 Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven.
 
@@ -11,7 +11,7 @@ Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedere
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen: keuzethema's komen na de hele kern. De leerlingen kennen F1 (usability) en F2 (maatschappelijke aspecten) |
-| **Volgende les** | UX1.2 Denken, doen en voelen: drie soorten effect |
+| **Volgende les** | UX1.2 Drie effecten van een app: denken, doen en voelen |
 | **Voorkennis** | de drie vragen van een gebruiker en dat een fout van veel gebruikers meestal een ontwerpfout is (F1.1); een effect dat je kunt toetsen is anders dan een mening (F2.2) |
 
 Dit is de eerste les van het thema. De eindtermen heten P1 en P2 in het examenprogramma; de lescodes beginnen met UX, omdat P al het eindproject is. Er is geen computer nodig.

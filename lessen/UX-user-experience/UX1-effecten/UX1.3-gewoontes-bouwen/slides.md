@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX1.3 Gewoontes bouwen: haken en beloningen"
+title: "UX1.3 Hoe apps gewoontes bouwen"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---

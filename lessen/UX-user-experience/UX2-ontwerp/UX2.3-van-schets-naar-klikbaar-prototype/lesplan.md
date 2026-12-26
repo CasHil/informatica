@@ -10,8 +10,8 @@ De klas zegt waar je moet tikken. Afspraak maken, woensdag, bevestigen. En dan g
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX2.2 De reis van een gebruiker |
-| **Volgende les** | UX2.4 Practicum: bouwen en bijsturen |
+| **Vorige les** | UX2.2 De reis van een gebruiker in kaart brengen |
+| **Volgende les** | UX2.4 Practicum: je app bouwen en bijsturen |
 | **Voorkennis** | de reis met dalpunt, oorzaak en ontwerpidee met effect en meetteken (UX2.2); persona en scenario (UX2.1); een tekstbestand bewaren en openen, en een bestand met code lezen (D1.18, D2.1) |
 
 **Voor de les.** Elk tweetal heeft uit UX2.2 een reis met dalpunt, oorzaak en ontwerpidee met effect en meetteken (mijlpaal 1). Het voorbeeld is het idee van Noor uit UX2.2 (afspraak zonder account), uitgewerkt als de app Fietsklaar in `klikbaar.html`. Wie O3.2 had, kent een bestand van dezelfde opzet en bouwt sneller.

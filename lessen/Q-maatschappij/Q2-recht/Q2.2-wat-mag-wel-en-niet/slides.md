@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
+title: "Q2.2 Computercriminaliteit en aansprakelijkheid"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
 layout: cover
 ---

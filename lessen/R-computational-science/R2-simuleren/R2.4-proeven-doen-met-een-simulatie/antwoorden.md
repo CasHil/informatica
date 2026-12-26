@@ -1,4 +1,4 @@
-# Antwoorden R2.4: Proeven doen met een simulatie
+# Antwoorden R2.4: Experimenteren met een simulatie
 
 Alle getallen komen uit `epidemie.py`, nagerekend met Python 3.15. Een proef met `seed=1` geeft bij elke leerling precies dezelfde getallen, mits `epidemie.py` ongewijzigd is. Zonder `seed` krijgt elke leerling andere getallen; de antwoorden zeggen dan waar ze ongeveer moeten liggen.
 

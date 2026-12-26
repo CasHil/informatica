@@ -1,4 +1,4 @@
-# Werkblad Q2.2: Wat mag wel en niet
+# Werkblad Q2.2: Computercriminaliteit en aansprakelijkheid
 
 Naam: ............................................  Klas: ..............
 

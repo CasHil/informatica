@@ -12,7 +12,7 @@ layout: cover
 Een model vergelijken met metingen
 
 <!--
-Les R2.3. Vorige les: R2.2 Eenvoudige regels, ingewikkeld gedrag. Volgende les: R2.4 Proeven doen met een simulatie.
+Les R2.3. Vorige les: R2.2 Eenvoudige regels, ingewikkeld gedrag. Volgende les: R2.4 Experimenteren met een simulatie.
 Ik leg klaar: wisbordjes en stiften, werkblad R2.3 (één per leerling), briefjes voor het exit-ticket.
 -->
 

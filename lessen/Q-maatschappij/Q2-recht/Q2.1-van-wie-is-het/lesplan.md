@@ -1,4 +1,4 @@
-# Lesplan Q2.1: Van wie is het? Auteursrecht en licenties
+# Lesplan Q2.1: Auteursrecht en licenties: van wie is het?
 
 Een foto van internet in je werkstuk, een filmpje met bekende muziek, een getekende stripheld: mag dat zonder te vragen? De klas stemt en is het lang niet overal over eens. Met drie vragen komt er duidelijkheid. De leerlingen leren wat auteursrecht is, wat je mag met een Creative Commons-licentie en hoe je de maker netjes noemt als je zijn werk gebruikt.
 
@@ -10,8 +10,8 @@ Een foto van internet in je werkstuk, een filmpje met bekende muziek, een geteke
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.4 Voorspellen: wat doet deze techniek over tien jaar? (vwo: daarna Q1.5; die les eindigt met dezelfde vraag, van wie is wat je maakt) |
-| **Volgende les** | Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid |
+| **Vorige les** | Q1.4 De gevolgen van techniek voorspellen (vwo: daarna Q1.5; die les eindigt met dezelfde vraag, van wie is wat je maakt) |
+| **Volgende les** | Q2.2 Computercriminaliteit en aansprakelijkheid |
 | **Voorkennis** | een organisatie heeft een reden (grondslag) nodig voor persoonsgegevens, zoals een overeenkomst, een wet of toestemming ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)). Programmeren (Python, D1) is niet nodig; het programma-voorbeeld gaat over wat je met andermans code mag |
 
 **Voor de les.** Deze les staat op zichzelf; uit F3 komt alleen het woord toestemming. Computervredebreuk komt pas in Q2.2. De les is op papier, zonder computer; opdracht 5 (huiswerk) vraagt internet. Dit is uitleg van de hoofdregels, geen juridisch advies. voorbeeld.example is geen echte site.

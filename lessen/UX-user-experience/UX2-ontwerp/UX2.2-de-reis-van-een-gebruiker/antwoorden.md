@@ -1,4 +1,4 @@
-# Antwoorden UX2.2: De reis van een gebruiker
+# Antwoorden UX2.2: De reis van een gebruiker in kaart brengen
 
 Hier staan de uitwerkingen van alle opdrachten en de vragen bij de slides, met veelgemaakte fouten. De cijfers van de gevoelslijn zijn een oordeel; er is geen enkel juist cijfer, maar de volgorde (waar zakt het het diepst) moet te verdedigen zijn met de rij Denkt.
 

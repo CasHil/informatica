@@ -1,4 +1,4 @@
-# Antwoorden Q1.3: Nieuws, bubbels en democratie
+# Antwoorden Q1.3: Nieuws, filterbubbels en democratie
 
 De tellers komen uit het model van de simulatie en zijn nagerekend met een script. Het bericht begint bij persoon 0, de correctie drie rondes later bij persoon 9; 8 van de 10 mensen delen het bericht door, 4 van de 10 de correctie.
 

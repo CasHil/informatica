@@ -1,4 +1,4 @@
-# Werkblad Q2.1: Van wie is het?
+# Werkblad Q2.1: Auteursrecht en licenties: van wie is het?
 
 Naam: ............................................  Klas: ..............
 

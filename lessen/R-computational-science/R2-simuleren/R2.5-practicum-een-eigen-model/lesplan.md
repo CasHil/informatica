@@ -1,4 +1,4 @@
-# Lesplan R2.5: Practicum: een eigen model
+# Lesplan R2.5: Practicum: je eigen model bouwen
 
 Drie programma's berekenen hoe hard een parachutist valt voordat zijn scherm opengaat. De uitkomsten: 294, 55 en 3 meter per seconde. Welke kan kloppen? De klas gebruikt gezond verstand, en precies dat moeten de leerlingen nu ook bij hun eigen werk doen. Ze kiezen een verschijnsel, schrijven hun model eerst op een kaart en bouwen het in kleine stappen, met een berekening op papier ernaast.
 
@@ -10,8 +10,8 @@ Drie programma's berekenen hoe hard een parachutist valt voordat zijn scherm ope
 | **Niveau** | havo en vwo, met een eigen route bij de eisen |
 | **Duur** | 50 minuten (practicum, eerste van twee lessen van de eindopdracht) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R2.4 Proeven doen met een simulatie |
-| **Volgende les** | R2.6 Eindopdracht: een vraag uit een ander vak |
+| **Vorige les** | R2.4 Experimenteren met een simulatie |
+| **Volgende les** | R2.6 Eindopdracht: een vraag beantwoorden met je model |
 | **Voorkennis** | model, aanname en instelling (R1.1); toestand en modelregel (R1.2); de tijdstap en een model in een lus (R1.3); een model met toeval en een seed (R1.4); een run en een model naast metingen leggen (R2.1, R2.3); een eerlijke proef en een conclusie in drie delen (R2.4); `for` met `range` (D1.8) |
 
 **Wat deze les is.** Een practicum in twee delen: eerst de modelkaart en de handrekening op papier (opdracht 1 tot en met 3), dan het programma op de computer (opdracht 4). De klas ontdekt eerst dat je zonder controlefeit niet weet of een programma klopt. Het model afmaken (mijlpaal 2) is huiswerk; R2.6 begint met het aftekenen daarvan.

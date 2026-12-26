@@ -1,4 +1,4 @@
-# Antwoorden Q2.1: Van wie is het?
+# Antwoorden Q2.1: Auteursrecht en licenties: van wie is het?
 
 Dit is uitleg van hoofdregels, geen juridisch advies.
 

@@ -1,4 +1,4 @@
-# Lesplan R2.4: Proeven doen met een simulatie
+# Lesplan R2.4: Experimenteren met een simulatie
 
 Sam en Noor doen dezelfde proef met hetzelfde programma. Sam vindt 27,6 zieken, Noor 1,2. Wie heeft een fout gemaakt? Niemand: ze herhaalden het gewoon te weinig. De klas ziet de uitkomsten naar elkaar toe kruipen als je vaker draait. De leerlingen zetten daarna een eerlijke proef op over vaccineren, veranderen één ding tegelijk en schrijven op wat je wel en niet mag concluderen.
 
@@ -11,7 +11,7 @@ Sam en Noor doen dezelfde proef met hetzelfde programma. Sam vindt 27,6 zieken, 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | R2.3 Klopt het model? Vergelijken met metingen |
-| **Volgende les** | R2.5 Practicum: een eigen model |
+| **Volgende les** | R2.5 Practicum: je eigen model bouwen |
 | **Voorkennis** | het epidemiemodel met de toestanden V, B en H, een run en "op gang komen" (R2.1); een model met toeval vaak herhalen, het gemiddelde en `random.seed` (R1.4); het woord instelling (R1.1); lijsten, `sum`, `min`, `len` en een lus die resultaten verzamelt (D1.8, D1.13, D1.14); functies met parameters en `return` (D1.10, D1.11) |
 
 **Het bestand.** `epidemie.py` is het model van R2.1 met dezelfde uitkomsten bij dezelfde seed, plus drie dingen: de instellingen zijn argumenten van `dag` en `een_run`, er is een instelling `gevaccineerd` (mensen die als H beginnen), en er is een functie `proef`. Leerlingen lezen de code van `proef` niet. Wat je in deze les leert, gebruiken ze in R2.6: hoeveel runs, wat je meldt, één instelling tegelijk en wat je mag concluderen.

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R1.2 Van verschijnsel naar regels"
+title: "R1.2 Een model maken: van metingen naar regels"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Een kopje thee koelt af
 
 <!--
-Les R1.2. Vorige les: R1.1 Waarom zou je de werkelijkheid nabouwen? Volgende les: R1.3 Stap voor stap in de tijd.
+Les R1.2. Vorige les: R1.1 Modellen en simulaties: de werkelijkheid nabouwen Volgende les: R1.3 Een model laten lopen: stap voor stap in de tijd.
 Ik leg klaar: wisbordjes en stiften, werkblad R1.2 (één per leerling), exit-tickets, rekenmachine of telefoon-rekenmachine.
 -->
 

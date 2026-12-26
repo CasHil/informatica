@@ -1,4 +1,4 @@
-# Werkblad R1.3: Stap voor stap in de tijd
+# Werkblad R1.3: Een model laten lopen: stap voor stap in de tijd
 
 Naam: ............................................  Klas: ..............
 

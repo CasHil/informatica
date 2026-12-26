@@ -1,4 +1,4 @@
-# Lesplan UX2.1: Voor wie ontwerp je? Persona's en scenario's
+# Lesplan UX2.1: Persona's en scenario's: voor wie ontwerp je?
 
 Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft.
 
@@ -11,7 +11,7 @@ Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX1.5 Een bestaande app ontleden |
-| **Volgende les** | UX2.2 De reis van een gebruiker |
+| **Volgende les** | UX2.2 De reis van een gebruiker in kaart brengen |
 | **Voorkennis** | de klacht in drie delen: wat deed ik, wat verwachtte ik, wat gebeurde er (F1.3); een ontwerpkeuze ontleden met keuze, effect en voor wie (UX1.5) |
 
 Dit is de eerste les van UX2. UX1.5 eindigde met de vraag voor wie je ontwerpt; slide 6 pakt die op. Er is geen computer nodig.

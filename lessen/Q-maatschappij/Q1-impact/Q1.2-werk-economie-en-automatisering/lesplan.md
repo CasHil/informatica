@@ -1,4 +1,4 @@
-# Lesplan Q1.2: Werk, economie en automatisering
+# Lesplan Q1.2: Automatisering: wat gebeurt er met ons werk?
 
 Noor werkt 36 uur in een supermarkt, en er komen zelfscankassa's. Is ze haar baan kwijt? De leerlingen halen haar week uit elkaar en zien dat een baan uit veel verschillende taken bestaat. Sommige neemt een machine over, andere niet. Ze berekenen welk deel verdwijnt en bedenken wat er met die uren gebeurt. Ook snappen ze waarom kranten zulke verschillende cijfers noemen.
 
@@ -10,8 +10,8 @@ Noor werkt 36 uur in een supermarkt, en er komen zelfscankassa's. Is ze haar baa
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.1 Elke techniek heeft winnaars en verliezers |
-| **Volgende les** | Q1.3 Nieuws, bubbels en democratie |
+| **Vorige les** | Q1.1 Wie wint en wie verliest bij nieuwe techniek? |
+| **Volgende les** | Q1.3 Nieuws, filterbubbels en democratie |
 | **Voorkennis** | winnaar en verliezer (ook onder niet-gebruikers) en neveneffect uit [Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md); wat de techniek kan tegenover wat mensen ervan maken ([F2.1](../../../F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md)); procenten en delen uit de onderbouw |
 
 **Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 en op kan en vinden uit F2.1. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod.

@@ -1,4 +1,4 @@
-# Lesplan Q3.1: Privacy beschermen: techniek, wet en gedrag
+# Lesplan Q3.1: Privacy beschermen met techniek, wet en gedrag
 
 Zwemclub De Brasem lekt een ledenlijst, gelukkig zonder namen. Geboortejaar, postcode en geslacht staan er wel in. In drie stappen vindt de klas Noor. Wat had de club kunnen doen, en wie had nog meer kunnen helpen? De leerlingen vergelijken maatregelen van techniek, wet en gedrag. Ze maken een lijst veiliger door hem minder precies te maken en zeggen bij elke maatregel wat er nog openblijft.
 
@@ -10,8 +10,8 @@ Zwemclub De Brasem lekt een ledenlijst, gelukkig zonder namen. Geboortejaar, pos
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid |
-| **Volgende les** | Q3.2 Onderzoek: werkt deze maatregel? |
+| **Vorige les** | Q2.2 Computercriminaliteit en aansprakelijkheid |
+| **Volgende les** | Q3.2 Onderzoeken of een privacymaatregel werkt |
 | **Voorkennis** | een profiel en "een lijst zonder naam kan toch herleidbaar zijn" ([F3.1](../../../F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md)); de AVG als wet voor persoonsgegevens en de Autoriteit Persoonsgegevens als toezichthouder ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)); wat je wint en wat het kost afwegen ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)). Een datalek en de meldplicht staan niet in F3; de les geeft ze als gegeven |
 
 **Voor de les.** Uit F3.1 kent de klas herleiden zonder naam, uit F3.2 de AVG en de Autoriteit Persoonsgegevens, uit F3.3 het afwegen van wat je wint en wat het kost. Het datalek en de meldplicht zijn nieuw voor wie alleen F3 had; wie Q2.2 had, kent ze uit opdracht 2c. Hashing, versleuteling als techniek, pseudonimiseren en de vaktermen k-anonimiteit en l-diversiteit blijven weg (noem ze alleen als een leerling ernaar vraagt). De les is op papier, zonder computer.

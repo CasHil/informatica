@@ -1,4 +1,4 @@
-# Antwoorden UX1.2: Denken, doen en voelen
+# Antwoorden UX1.2: Drie effecten van een app: denken, doen en voelen
 
 ## Opdracht 1
 

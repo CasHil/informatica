@@ -1,4 +1,4 @@
-# Werkblad Q1.3: Nieuws, bubbels en democratie
+# Werkblad Q1.3: Nieuws, filterbubbels en democratie
 
 Naam: ............................................  Klas: ..............
 

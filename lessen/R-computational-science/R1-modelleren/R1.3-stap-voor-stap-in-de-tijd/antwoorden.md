@@ -1,4 +1,4 @@
-# Antwoorden R1.3: Stap voor stap in de tijd
+# Antwoorden R1.3: Een model laten lopen: stap voor stap in de tijd
 
 Alle getallen en uitvoer zijn nagerekend met Python 3.13.
 

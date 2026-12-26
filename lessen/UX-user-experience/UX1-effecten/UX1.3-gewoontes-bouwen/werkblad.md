@@ -1,4 +1,4 @@
-# Werkblad UX1.3: Gewoontes bouwen: haken en beloningen
+# Werkblad UX1.3: Hoe apps gewoontes bouwen
 
 Naam: ............................................  Klas: ..............
 

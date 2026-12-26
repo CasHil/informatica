@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX2.6 Effecten meten"
+title: "UX2.6 Meten wat je ontwerp doet"
 info: Informatica vwo, keuzethema User experience, subdomein UX2 Ontwerp.
 layout: cover
 ---

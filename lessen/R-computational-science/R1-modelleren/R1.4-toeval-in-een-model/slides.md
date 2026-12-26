@@ -12,7 +12,7 @@ layout: cover
 Wat doe je met wat je niet kunt voorspellen?
 
 <!--
-Les R1.4. Vorige les: R1.3 Stap voor stap in de tijd. Volgende les: R2.1 Een epidemie simuleren.
+Les R1.4. Vorige les: R1.3 Een model laten lopen: stap voor stap in de tijd. Volgende les: R2.1 Een epidemie simuleren.
 Ik leg klaar: een dobbelsteen per leerling of per tweetal (of de dobbelsteenapp op een telefoon; noodoplossing: de rij cijfers op het werkblad), wisbordjes en stiften, werkblad R1.4, exit-tickets.
 Op het bord: een lege tabel met de kolommen 0, 1, 2, 3, 4, 5 minuten.
 -->

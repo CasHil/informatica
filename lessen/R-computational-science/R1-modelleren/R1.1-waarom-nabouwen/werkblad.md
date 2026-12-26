@@ -1,4 +1,4 @@
-# Werkblad R1.1: Een vijver nabouwen
+# Werkblad R1.1: Modellen en simulaties: de werkelijkheid nabouwen
 
 Naam: ............................................  Klas: ..............
 

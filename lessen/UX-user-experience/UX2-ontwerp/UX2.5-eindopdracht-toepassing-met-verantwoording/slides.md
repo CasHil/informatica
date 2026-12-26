@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX2.5 Eindopdracht: een toepassing met verantwoording"
+title: "UX2.5 Eindopdracht: je app en je keuzes verantwoorden"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
 ---

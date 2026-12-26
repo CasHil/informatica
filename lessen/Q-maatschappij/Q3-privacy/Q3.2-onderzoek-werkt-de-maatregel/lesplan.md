@@ -1,4 +1,4 @@
-# Lesplan Q3.2: Onderzoek: werkt deze maatregel?
+# Lesplan Q3.2: Onderzoeken of een privacymaatregel werkt
 
 De halve klas krijgt een kaartje waarop locatie delen al aan staat, de andere helft een kaartje waarop het uit staat. Wat doen ze? Pas daarna hoort de klas dat ze zelf het onderzoek was. Is het verschil echt, of gewoon toeval? De leerlingen schudden de kaartjes opnieuw om dat uit te zoeken. Daarna zetten ze zelf een onderzoek op en schrijven ze een conclusie die niet te veel beweert.
 
@@ -10,7 +10,7 @@ De halve klas krijgt een kaartje waarop locatie delen al aan staat, de andere he
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q3.1 Privacy beschermen: techniek, wet en gedrag |
+| **Vorige les** | Q3.1 Privacy beschermen met techniek, wet en gedrag |
 | **Volgende les** | Q4.1 Kunst, muziek en games in een digitale wereld |
 | **Voorkennis** | maatregel, de drie soorten (technisch, juridisch, sociaal), het gat en de kleinste groep k ([Q3.1](../Q3.1-privacy-beschermen/lesplan.md)); een dictionary als teller en `.get`, `.values()`, `min` (D1.14, D1.16); een lijst van dictionaries (D1.17); de schudtest uit [O2.4](../../../O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken/lesplan.md) is een gewone bonus, geen voorwaarde |
 

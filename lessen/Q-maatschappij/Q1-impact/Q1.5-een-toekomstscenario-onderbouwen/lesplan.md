@@ -10,8 +10,8 @@ Zes jaar cijfers over een app op scholen: teken hoe het verdergaat tot 2036. De 
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.4 Voorspellen: wat doet deze techniek over tien jaar? |
-| **Volgende les** | Q2.1 Van wie is het? Auteursrecht en licenties (hv-les; havo en vwo volgen die samen) |
+| **Vorige les** | Q1.4 De gevolgen van techniek voorspellen |
+| **Volgende les** | Q2.1 Auteursrecht en licenties: van wie is het? (hv-les; havo en vwo volgen die samen) |
 | **Voorkennis** | een keten van gevolgen, de labels zeker, waarschijnlijk en mogelijk, de aanname achter een gevolg en een signaal met getal, plek en moment ([Q1.4](../Q1.4-voorspellen-over-tien-jaar/lesplan.md)); winnaars en verliezers van een techniek ([Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md)); procenten vermenigvuldigen (wiskunde, onderbouw) |
 
 **Voor de les.** Deze les is alleen voor vwo; havo slaat hem over. Hij gebruikt uit Q1.4 de keten, de labels, de aanname en het signaal, en uit Q1.1 winnaar, verliezer en schakel. Nieuw zijn drie dingen: dezelfde gegevens passen bij meer dan één toekomst, een scenario komt uit twee onzekerheden, en de kans op een verhaal is het product van de schakels. De leerlingen moeten procenten kunnen vermenigvuldigen; kansrekening is niet nodig. De app, de scholen en alle getallen zijn voorbeelden. De les is op papier; alleen opdracht 5 (huiswerk) vraagt een computer.

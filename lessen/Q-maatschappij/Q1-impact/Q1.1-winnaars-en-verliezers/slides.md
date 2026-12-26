@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q1.1 Elke techniek heeft winnaars en verliezers"
+title: "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
 layout: cover
 ---

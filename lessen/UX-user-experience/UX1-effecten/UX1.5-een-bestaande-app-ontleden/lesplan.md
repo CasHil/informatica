@@ -11,7 +11,7 @@ Hoeveel keuzes heeft de ontwerper van dit scherm gemaakt? De leerlingen tellen e
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX1.4 Misleidend ontwerp herkennen |
-| **Volgende les** | UX2.1 Voor wie ontwerp je? Persona's en scenario's (alleen vwo daarna ook UX1.6, na UX2.5) |
+| **Volgende les** | UX2.1 Persona's en scenario's: voor wie ontwerp je? (alleen vwo daarna ook UX1.6, na UX2.5) |
 | **Voorkennis** | de drie soorten misleidend ontwerp moeite, druk en verstopt (UX1.4); ontwerpkeuze, effect en "ik verwacht dat" (UX1.1); denken, doen en voelen als drie soorten effect (UX1.2); de reeks als investering van een haak (UX1.3); het verdienmodel van aandacht (F2.2) |
 
 Je gaat ervan uit dat UX1.1 tot en met UX1.4 zijn gegeven. Deze les sluit UX1 af voor havo en is de brug naar zelf ontwerpen in UX2. Er is geen computer nodig.

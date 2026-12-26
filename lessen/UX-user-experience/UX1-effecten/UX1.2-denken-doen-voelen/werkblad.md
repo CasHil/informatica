@@ -1,4 +1,4 @@
-# Werkblad UX1.2: Denken, doen en voelen
+# Werkblad UX1.2: Drie effecten van een app: denken, doen en voelen
 
 Naam: ............................................  Klas: ..............
 

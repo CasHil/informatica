@@ -1,4 +1,4 @@
-# Lesplan UX1.3: Gewoontes bouwen: haken en beloningen
+# Lesplan UX1.3: Hoe apps gewoontes bouwen
 
 Twee apps geven sterren als je tikt. Bij de ene weet je precies wanneer, bij de andere niet. Dan stoppen de sterren. Bij welke app tik je het langst door? De klas voelt zelf waarom onzekerheid zo lastig los te laten is. De leerlingen halen een app waar je steeds naar terugkeert uit elkaar in vier delen, en ontwerpen dan iets wat helpt bij een gewoonte die de gebruiker zelf wil.
 
@@ -10,7 +10,7 @@ Twee apps geven sterren als je tikt. Bij de ene weet je precies wanneer, bij de 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX1.2 Denken, doen en voelen: drie soorten effect |
+| **Vorige les** | UX1.2 Drie effecten van een app: denken, doen en voelen |
 | **Volgende les** | UX1.4 Misleidend ontwerp herkennen |
 | **Voorkennis** | de drie soorten effect (cognitief, gedragsmatig, affectief) en de camera-toets (UX1.2); ontwerpkeuze, effect en verwacht effect (UX1.1); de lus van een aanbevelingssysteem: tonen, meten, meer van wat scoort (F2.2) |
 

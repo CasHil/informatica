@@ -10,8 +10,8 @@ Het systeem zegt: extra controle. Meer krijgt een burger niet te horen. Je vwo-l
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid |
-| **Volgende les** | Q3.1 Privacy beschermen: techniek, wet en gedrag (hv-les; havo en vwo volgen die samen) |
+| **Vorige les** | Q2.2 Computercriminaliteit en aansprakelijkheid |
+| **Volgende les** | Q3.1 Privacy beschermen met techniek, wet en gedrag (hv-les; havo en vwo volgen die samen) |
 | **Voorkennis** | een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy), bij grote gevolgen moet een mens kunnen nakijken en herstellen, de risicoklassen van de AI-verordening ([I2.6](../../../I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md)); de rechten uit de AVG, vooral inzage, bezwaar en de Autoriteit Persoonsgegevens ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)) |
 
 **Voor de les.** Alleen vwo. Uit I2.6 kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds "de vier briefvragen". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies.

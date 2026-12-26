@@ -10,7 +10,7 @@ Sam fietst langs vijf stoplichten. Hoe lang staat hij stil? Iedereen gooit met e
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R1.3 Stap voor stap in de tijd |
+| **Vorige les** | R1.3 Een model laten lopen: stap voor stap in de tijd |
 | **Volgende les** | R2.1 Een epidemie simuleren |
 | **Voorkennis** | `random.randint` en `import random` (D1.9, D1.21), `for` met `range` en een totaal opbouwen (D1.8), functies met `return` (D1.10, D1.11), constanten bovenaan het programma (D1.20); model, aanname, simulatie en instelling (R1.1); toestand en modelregel (R1.2); een lus die een toestand stap voor stap bijwerkt (R1.3) |
 

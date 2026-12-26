@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+title: "Q1.4 De gevolgen van techniek voorspellen"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q1 Maatschappelijke invloed.
 layout: cover
 ---

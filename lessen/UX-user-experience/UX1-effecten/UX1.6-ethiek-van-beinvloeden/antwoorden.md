@@ -1,4 +1,4 @@
-# Antwoorden UX1.6: Ethiek van beïnvloeden
+# Antwoorden UX1.6: Mag je gebruikers beïnvloeden?
 
 De toetsen en het oordeel zijn een hulpmiddel om te redeneren, geen rekenregel. Bij elk antwoord telt de reden meer dan het kruisje. Een leerling die een toets anders beoordeelt met een goede reden, heeft het goed.
 

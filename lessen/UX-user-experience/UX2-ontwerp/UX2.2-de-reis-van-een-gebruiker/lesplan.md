@@ -1,4 +1,4 @@
-# Lesplan UX2.2: De reis van een gebruiker
+# Lesplan UX2.2: De reis van een gebruiker in kaart brengen
 
 Noor heeft een lekke band en wil een afspraak maken. Hoe voelt ze zich bij elke stap? Iedereen tekent een lijn van blij naar boos, en bijna alle lijnen zakken op dezelfde plek: een formulier dat naar het framenummer vraagt. Daar moet een ontwerper dus kijken. De leerlingen maken zo'n reis voor hun eigen gebruiker, zoeken het laagste punt en bedenken wat er beter kan.
 
@@ -10,7 +10,7 @@ Noor heeft een lekke band en wil een afspraak maken. Hoe voelt ze zich bij elke 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX2.1 Voor wie ontwerp je? Persona's en scenario's |
+| **Vorige les** | UX2.1 Persona's en scenario's: voor wie ontwerp je? |
 | **Volgende les** | UX2.3 Van schets naar klikbaar prototype |
 | **Voorkennis** | persona en scenario (UX2.1); denken, doen en voelen als drie soorten effect (UX1.2); een probleem in een interface noemen en bewijzen (F1.1, F1.3) |
 

@@ -1,4 +1,4 @@
-# Werkblad Q1.1: Winnaars en verliezers
+# Werkblad Q1.1: Wie wint en wie verliest bij nieuwe techniek?
 
 Naam: ............................................  Klas: ..............
 

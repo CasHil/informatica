@@ -1,4 +1,4 @@
-# Antwoorden R2.5: Practicum: een eigen model
+# Antwoorden R2.5: Practicum: je eigen model bouwen
 
 Alle getallen zijn nagerekend met Python 3.15 (`random.seed(1)` bij model A). De code gebruikt alleen de standaardbibliotheek. De code van de leerling mag anders zijn. Bij dezelfde instellingen en dezelfde volgorde van rekenen en printen geeft die dezelfde getallen (bij model A alleen met dezelfde seed en dezelfde manier van loten).
 

@@ -1,4 +1,4 @@
-# Antwoorden R1.5: Hoe gevoelig is het model?
+# Antwoorden R1.5: Hoe gevoelig is een model?
 
 Alle getallen zijn nagerekend met Python 3.13.
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX1.6 Ethiek van beïnvloeden"
+title: "UX1.6 Mag je gebruikers beïnvloeden?"
 info: Informatica vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---

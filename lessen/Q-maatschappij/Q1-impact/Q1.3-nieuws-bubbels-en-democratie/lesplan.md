@@ -1,4 +1,4 @@
-# Lesplan Q1.3: Nieuws, bubbels en democratie
+# Lesplan Q1.3: Nieuws, filterbubbels en democratie
 
 Een nepbericht gaat rond bij 36 mensen. Drie rondes later begint de correctie. Wie heeft na acht rondes het grootste publiek? De klas ziet het bericht zich verspreiden en de waarheid erachteraan hollen. De leerlingen ontdekken twee redenen waarom die achterblijft. Daarna onderzoeken ze wat techniek doet met het maken, verspreiden en controleren van nieuws, en wie er last heeft van een maatregel.
 
@@ -10,8 +10,8 @@ Een nepbericht gaat rond bij 36 mensen. Drie rondes later begint de correctie. W
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.2 Werk, economie en automatisering |
-| **Volgende les** | Q1.4 Voorspellen: wat doet deze techniek over tien jaar? |
+| **Vorige les** | Q1.2 Automatisering: wat gebeurt er met ons werk? |
+| **Volgende les** | Q1.4 De gevolgen van techniek voorspellen |
 | **Voorkennis** | filterbubbel als claim, de feed als lus ([F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)); een dilemma met winnaars en verliezers ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)); winnaar, verliezer, bedoeld effect, neveneffect en keten ([Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md)) |
 
 **Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De les bouwt op F2.2 (een filterbubbel is een claim, geen feit), op winnaars en verliezers (F3.3, Q1.1) en op kan en vinden (F2.1). De filterbubbel komt niet opnieuw aan bod: de les kijkt naar wat het model laat zien, een bericht tegenover een correctie, en wat dat betekent voor een democratie.

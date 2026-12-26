@@ -1,4 +1,4 @@
-# Werkblad UX2.1: Voor wie ontwerp je?
+# Werkblad UX2.1: Persona's en scenario's: voor wie ontwerp je?
 
 Namen van het tweetal: ............................................  Klas: ..............
 

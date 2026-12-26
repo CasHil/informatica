@@ -1,4 +1,4 @@
-# Antwoorden R1.2: Van meting naar regel
+# Antwoorden R1.2: Een model maken: van metingen naar regels
 
 Alle getallen en uitvoer zijn nagerekend met Python 3.13.
 

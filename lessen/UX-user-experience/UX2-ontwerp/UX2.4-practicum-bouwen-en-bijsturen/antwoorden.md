@@ -1,4 +1,4 @@
-# Antwoorden UX2.4: Practicum, bouwen en bijsturen
+# Antwoorden UX2.4: Practicum: je app bouwen en bijsturen
 
 Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mijlpaal 3, 4 en 5 met veelgemaakte fouten, de antwoorden op de controlevragen en het exit-ticket.
 

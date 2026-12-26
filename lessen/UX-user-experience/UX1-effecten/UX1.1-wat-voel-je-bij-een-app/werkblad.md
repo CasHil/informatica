@@ -1,4 +1,4 @@
-# Werkblad UX1.1: Wat voel je bij een app?
+# Werkblad UX1.1: User experience: wat voel je bij een app?
 
 Naam: ............................................  Klas: ..............
 

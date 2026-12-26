@@ -1,4 +1,4 @@
-# Werkblad R2.3: Klopt het model?
+# Werkblad R2.3: Klopt het model? Vergelijken met metingen
 
 Naam: ............................................  Klas: ..............
 

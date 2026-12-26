@@ -1,4 +1,4 @@
-# Werkblad UX2.6: Effecten meten
+# Werkblad UX2.6: Meten wat je ontwerp doet
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan Q1.1: Elke techniek heeft winnaars en verliezers
+# Lesplan Q1.1: Wie wint en wie verliest bij nieuwe techniek?
 
 Tien automobilisten staan elke ochtend in de file. Eén van hen krijgt een app die de snelste route zoekt, en is er in een kwartier. Dan krijgt de volgende hem ook, en de volgende. De klas ziet wat dat doet met de reistijd, en met de rustige woonstraat waar niemand om een app vroeg. De leerlingen zoeken daarna bij een andere techniek wie er wint, wie er verliest en hoe dat komt.
 
@@ -11,7 +11,7 @@ Tien automobilisten staan elke ochtend in de file. Eén van hen krijgt een app d
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen: dit is de eerste les van keuzethema Q (de kern is klaar; F2 en F3 zijn de directe voorkennis) |
-| **Volgende les** | Q1.2 Werk, economie en automatisering |
+| **Volgende les** | Q1.2 Automatisering: wat gebeurt er met ons werk? |
 | **Voorkennis** | belanghebbende en waarde in een dilemma ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)); wat de techniek kan tegenover wat mensen ervan vinden of maken ([F2.1](../../../F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md), [F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)) |
 
 **Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben F2 en F3 gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die Q1.2 tot en met Q1.4 gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4.

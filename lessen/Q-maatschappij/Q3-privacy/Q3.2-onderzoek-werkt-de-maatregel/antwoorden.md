@@ -1,4 +1,4 @@
-# Antwoorden Q3.2: Onderzoek: werkt deze maatregel?
+# Antwoorden Q3.2: Onderzoeken of een privacymaatregel werkt
 
 Bronnen: AVG (Verordening (EU) 2016/679) art. 25 en 33, autoriteitpersoonsgegevens.nl, Johnson en Goldstein (2003). Geraadpleegd 2026-12-07: eur-lex.europa.eu/eli/reg/2016/679/oj, Johnson en Goldstein, Science 302(5649), pp. 1338–1339, en de Rapportages datalekken van de Autoriteit Persoonsgegevens.
 

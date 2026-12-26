@@ -1,4 +1,4 @@
-# Antwoorden UX1.3: Gewoontes bouwen: haken en beloningen
+# Antwoorden UX1.3: Hoe apps gewoontes bouwen
 
 ## Opdracht 1
 

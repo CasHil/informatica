@@ -1,4 +1,4 @@
-# Antwoorden UX2.6: Effecten meten
+# Antwoorden UX2.6: Meten wat je ontwerp doet
 
 Een uitvoer van de schudtest wijkt iets af (1000 rondes: ongeveer 0,01 tot 0,02 naar boven of beneden, bij kansen rond 0,011 ongeveer 0,007). Een uitvoer binnen 0,03 van het antwoord is goed; de conclusie moet hetzelfde zijn. De exacte kansen zijn berekend met alle indelingen (opdracht 2 en 3a) of met de hypergeometrische verdeling (3b en 3c) en gecontroleerd met een run van 100.000 rondes.
 

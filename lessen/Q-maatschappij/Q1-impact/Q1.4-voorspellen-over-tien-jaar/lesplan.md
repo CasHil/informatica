@@ -1,4 +1,4 @@
-# Lesplan Q1.4: Voorspellen, wat doet deze techniek over tien jaar?
+# Lesplan Q1.4: De gevolgen van techniek voorspellen
 
 De auto werd betaalbaar. Bedenk een gevolg, en dan een gevolg van dat gevolg. Het eerste weet iedereen wel, het tweede verrast de klas. Daarna gaat het over nu: wat als bussen zonder chauffeur rijden? De leerlingen maken een keten van gevolgen, zeggen erbij hoe zeker ze zijn en bedenken waaraan je over een paar jaar kunt zien of ze gelijk hadden.
 
@@ -10,8 +10,8 @@ De auto werd betaalbaar. Bedenk een gevolg, en dan een gevolg van dat gevolg. He
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.3 Nieuws, bubbels en democratie |
-| **Volgende les** | Q1.5 Een toekomstscenario onderbouwen (alleen vwo); havo gaat door met Q2.1 Van wie is het? Auteursrecht en licenties |
+| **Vorige les** | Q1.3 Nieuws, filterbubbels en democratie |
+| **Volgende les** | Q1.5 Een toekomstscenario onderbouwen (alleen vwo); havo gaat door met Q2.1 Auteursrecht en licenties: van wie is het? |
 | **Voorkennis** | de keten van oorzaak, gevolg en vervolggevolg met "dus", bedoeld effect en neveneffect, winnaar en verliezer ([Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md)); een uitspraak die je kunt toetsen ([F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)) |
 
 **Voor de les.** In Q1.1 verklaarde de klas een effect dat er al was, met een keten van "dus". Vandaag gaat dezelfde keten vooruit: dat heet voorspellen. Omdat de afloop onzeker is, krijgt elke schakel een label, een aanname en een signaal. Q1.5 (vwo) bouwt daarop verder. De auto is een bekend voorbeeld uit de geschiedenis; de andere technieken zijn voorbeelden. De les is op papier, zonder computer.

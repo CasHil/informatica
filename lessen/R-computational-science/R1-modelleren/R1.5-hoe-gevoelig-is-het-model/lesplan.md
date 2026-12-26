@@ -1,4 +1,4 @@
-# Lesplan R1.5: Hoe gevoelig is het model?
+# Lesplan R1.5: Hoe gevoelig is een model?
 
 Een vijver groeit dicht met algen, en je weet drie getallen niet zo precies: het begin, de groei en het maximum. Welk getal kun je het best nog een keer nameten? Je vwo-leerlingen voorspellen het, maken elk getal tien procent groter en zien dat de ene fout veel harder doorwerkt dan de andere. Aan het eind geven ze een antwoord met een eerlijke marge.
 

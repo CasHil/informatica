@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R2.5 Practicum: een eigen model"
+title: "R2.5 Practicum: je eigen model bouwen"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Practicum: bouw een model van een verschijnsel uit een ander vak
 
 <!--
-Les R2.5, de eerste van twee lessen van de eindopdracht van thema R (R2.5 en R2.6). Vorige les: R2.4 Proeven doen met een simulatie. Volgende les: R2.6 Eindopdracht.
+Les R2.5, de eerste van twee lessen van de eindopdracht van thema R (R2.5 en R2.6). Vorige les: R2.4 Experimenteren met een simulatie. Volgende les: R2.6 Eindopdracht.
 Ik leg klaar: werkblad R2.5 (één per leerling; ze bewaren het tot en met R2.6), wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. De lijst met tweetallen hangt bij de deur.
 Computers: vanaf ongeveer 0:35 (practicum deel 2). In deel 1 werken de tweetallen op papier.
 -->

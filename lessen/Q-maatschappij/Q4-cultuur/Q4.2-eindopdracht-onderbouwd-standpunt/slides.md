@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q4.2 Eindopdracht: een onderbouwd standpunt"
+title: "Q4.2 Eindopdracht: een standpunt onderbouwen"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q4 Cultuur.
 layout: cover
 ---

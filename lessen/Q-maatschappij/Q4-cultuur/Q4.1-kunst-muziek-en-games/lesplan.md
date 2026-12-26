@@ -10,8 +10,8 @@ Acht nummers, allemaal even goed, en veertig luisteraars. Zien ze niet wat ander
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q3.2 Onderzoek: werkt deze maatregel? |
-| **Volgende les** | Q4.2 Eindopdracht: een onderbouwd standpunt |
+| **Vorige les** | Q3.2 Onderzoeken of een privacymaatregel werkt |
+| **Volgende les** | Q4.2 Eindopdracht: een standpunt onderbouwen |
 | **Voorkennis** | een feed stuurt op kijktijd, en de lus tussen doel, gedrag en wat je ziet ([F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)); een model of voorbeeld bewijst niet hoe het echt gaat en "wat bewijst dit niet?" ([Q3.2](../../Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md)) |
 
 **Voor de les.** Uit F2.2 kent de klas feed, lus en kijktijd; uit Q1.1 winnaar en verliezer; uit Q3.2 dat een model laat zien wat kan gebeuren, maar niets bewijst. Auteursrecht (Q2.1) komt alleen in één opmerking bij slide 14 voor. Geen echte merken, artiesten of spellen. Deze les start de eindopdracht: aan het eind kiest iedereen een stelling en teken je mijlpaal 1 af. Q4.2 controleert mijlpaal 2 in de eerste minuten.

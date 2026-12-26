@@ -1,4 +1,4 @@
-# Werkblad UX2.2: De reis van een gebruiker
+# Werkblad UX2.2: De reis van een gebruiker in kaart brengen
 
 Naam: ............................................  Klas: ..............
 

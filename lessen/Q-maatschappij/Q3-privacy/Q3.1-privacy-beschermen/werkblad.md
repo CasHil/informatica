@@ -1,4 +1,4 @@
-# Werkblad Q3.1: Privacy beschermen: techniek, wet en gedrag
+# Werkblad Q3.1: Privacy beschermen met techniek, wet en gedrag
 
 Naam: ............................................  Klas: ..............
 

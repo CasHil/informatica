@@ -1,4 +1,4 @@
-# Antwoorden R2.6: Eindopdracht: een vraag uit een ander vak
+# Antwoorden R2.6: Eindopdracht: een vraag beantwoorden met je model
 
 Alle getallen zijn nagerekend met Python 3.15, met de modellen uit de antwoorden van R2.5 (model A met `random.seed(s)` voor s van 1 tot 20; de rest heeft geen toeval).
 

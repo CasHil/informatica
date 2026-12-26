@@ -1,4 +1,4 @@
-# Lesplan UX2.5: Eindopdracht, een toepassing met verantwoording
+# Lesplan UX2.5: Eindopdracht: je app en je keuzes verantwoorden
 
 "Waarom is dat een klein linkje?" "Dat is netter." "Waarom?" Na drie keer vragen valt het ene antwoord stil, terwijl het andere uitkomt bij een gebruiker en een getal uit de test. De klas hoort zo wat een sterke verantwoording is. De leerlingen schrijven er nu een voor hun eigen toepassing. Ze leggen ook uit wat er anders ging dan verwacht en wat één tester niet kan bewijzen.
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met eigen aantallen (havo: drie verantwoorde keuzes, vwo: vier) |
 | **Duur** | 50 minuten; de laatste les van thema UX, met huiswerk voor de les |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX2.4 Practicum: bouwen en bijsturen |
+| **Vorige les** | UX2.4 Practicum: je app bouwen en bijsturen |
 | **Volgende les** | geen vaste volgende les in het thema; de vwo-lessen UX1.6 en UX2.6 staan apart en zijn niet nodig voor deze opdracht |
 | **Voorkennis** | het dossier uit UX2.2 tot en met UX2.4 (reis met dalpunt, ontwerpidee en meetteken; schermenlijst; versie 1 en 2 van het bestand; testnotitie; verwachting als getal); denken, doen en voelen als effect (UX1.2); persona en scenario (UX2.1) |
 

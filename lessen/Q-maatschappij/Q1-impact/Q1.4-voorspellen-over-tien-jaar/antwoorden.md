@@ -1,4 +1,4 @@
-# Antwoorden Q1.4: Voorspellen
+# Antwoorden Q1.4: De gevolgen van techniek voorspellen
 
 De antwoorden bij open vragen zijn voorbeelden. Kijk naar de vorm: staan er een eerste gevolg en een vervolggevolg, past het label bij de redenering, en heeft het signaal een getal of gebeurtenis, een plek en een moment?
 

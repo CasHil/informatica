@@ -1,4 +1,4 @@
-# Lesplan R2.7: Rekenfouten die oplopen
+# Lesplan R2.7: Afrondingsfouten die oplopen
 
 Tel tien keer 0,1 bij elkaar op. Is dat 1? Volgens de computer niet helemaal. Het scheelt bijna niets, tot je het een miljoen keer doet. Je vwo-leerlingen schatten hoe snel zo'n foutje groeit en zien dat een lus er zelfs een ronde te veel door kan draaien. Daarna herschrijven ze hun code zo dat de fout zich niet meer opstapelt.
 

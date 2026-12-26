@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX1.2 Denken, doen en voelen"
+title: "UX1.2 Drie effecten van een app: denken, doen en voelen"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---

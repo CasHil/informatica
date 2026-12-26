@@ -1,4 +1,4 @@
-# Werkblad Q4.2: Eindopdracht: een onderbouwd standpunt
+# Werkblad Q4.2: Eindopdracht: een standpunt onderbouwen
 
 Naam: ............................................  Klas: ..............
 

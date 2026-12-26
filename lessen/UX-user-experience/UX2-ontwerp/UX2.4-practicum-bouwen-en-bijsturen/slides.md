@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX2.4 Practicum: bouwen en bijsturen"
+title: "UX2.4 Practicum: je app bouwen en bijsturen"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
 ---

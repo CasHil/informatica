@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R1.3 Stap voor stap in de tijd"
+title: "R1.3 Een model laten lopen: stap voor stap in de tijd"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Een vallende bal
 
 <!--
-Les R1.3. Vorige les: R1.2 Van verschijnsel naar regels. Volgende les: R1.4 Toeval in een model.
+Les R1.3. Vorige les: R1.2 Een model maken: van metingen naar regels. Volgende les: R1.4 Toeval in een model.
 Ik leg klaar: wisbordjes en stiften, werkblad R1.3 (één per leerling), exit-tickets, rekenmachine.
 -->
 

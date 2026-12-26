@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+title: "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX2 Ontwerp.
 layout: cover
 ---

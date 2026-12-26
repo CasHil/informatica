@@ -1,4 +1,4 @@
-# Antwoorden R2.7: Rekenfouten die oplopen
+# Antwoorden R2.7: Afrondingsfouten die oplopen
 
 Alle uitkomsten zijn nagerekend met Python 3.15.
 

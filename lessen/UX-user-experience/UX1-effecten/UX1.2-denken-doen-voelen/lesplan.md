@@ -1,4 +1,4 @@
-# Lesplan UX1.2: Denken, doen en voelen: drie soorten effect
+# Lesplan UX1.2: Drie effecten van een app: denken, doen en voelen
 
 "Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur." Wat gebeurt er in je hoofd als je dat leest? De leerlingen schrijven eerlijk drie dingen op en leggen ze in groepjes. Bijna altijd komen er dezelfde drie uit: wat je denkt, wat je doet en wat je voelt. Daarna beschrijven ze hoe het ene tot het andere leidt, en kiezen ze een ontwerp dat precies het goede effect heeft.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX1.1 Wat voel je bij een app? |
-| **Volgende les** | UX1.3 Gewoontes bouwen: haken en beloningen |
+| **Vorige les** | UX1.1 User experience: wat voel je bij een app? |
+| **Volgende les** | UX1.3 Hoe apps gewoontes bouwen |
 | **Voorkennis** | ontwerpkeuze, effect en verwacht effect (UX1.1); een effect is een gevoel of reactie en geen oordeel (UX1.1) |
 
 Je gaat ervan uit dat UX1.1 is gegeven. De leerlingen kennen ontwerpkeuze, effect en verwacht effect, en het verschil tussen bruikbaarheid en gebruikerservaring. Er is geen computer nodig.

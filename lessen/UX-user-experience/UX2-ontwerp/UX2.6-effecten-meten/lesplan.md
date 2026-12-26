@@ -1,4 +1,4 @@
-# Lesplan UX2.6: Effecten meten
+# Lesplan UX2.6: Meten wat je ontwerp doet
 
 Versie A levert de meeste abonnees op, dus A wint. Dan bekijk je wat gebruikers ervan vinden, en B staat voor. Wat je meet, bepaalt wie er wint. Je vwo-leerlingen kiezen bij een effect een maat die erbij past en zeggen wat die niet laat zien. Met Python onderzoeken ze of een verschil toeval kan zijn, en ze nemen een besluit dat ze in drie zinnen kunnen verdedigen.
 
@@ -10,7 +10,7 @@ Versie A levert de meeste abonnees op, dus A wint. Dan bekijk je wat gebruikers 
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX2.5 Eindopdracht: een toepassing met verantwoording (hv-les; deze les hangt er niet van af) |
+| **Vorige les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden (hv-les; deze les hangt er niet van af) |
 | **Volgende les** | geen: dit is de laatste les van het thema User experience |
 | **Voorkennis** | de schudtest, de toevalskans en "aangetoond of niet aangetoond" (O2.4); `random.shuffle` verandert de lijst zelf (D1.21); de drie soorten effect denken, doen en voelen (UX1.2); het Fitrun-voorbeeld (UX1.6) |
 

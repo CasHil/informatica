@@ -10,7 +10,7 @@ Aanmelden bij Sportvos kost drie schermen. Opzeggen acht. De klas klikt mee en k
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX1.3 Gewoontes bouwen: haken en beloningen |
+| **Vorige les** | UX1.3 Hoe apps gewoontes bouwen |
 | **Volgende les** | UX1.5 Een bestaande app ontleden |
 | **Voorkennis** | het verdienmodel van aandacht (F2.2), de vuistregels en "regel 3: laat de gebruiker de baas zijn" (F1.2), de drie soorten effect denken, doen en voelen (UX1.2); ontwerpkeuze en verwacht effect (UX1.1); de haak met de investering (UX1.3) |
 

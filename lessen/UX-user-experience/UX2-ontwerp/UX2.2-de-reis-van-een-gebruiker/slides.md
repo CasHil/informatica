@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX2.2 De reis van een gebruiker"
+title: "UX2.2 De reis van een gebruiker in kaart brengen"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
 ---

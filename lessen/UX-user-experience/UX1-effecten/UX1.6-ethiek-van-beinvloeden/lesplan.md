@@ -1,4 +1,4 @@
-# Lesplan UX1.6: Ethiek van beïnvloeden
+# Lesplan UX1.6: Mag je gebruikers beïnvloeden?
 
 Stel dat de maker hardop zegt wat hij met zijn ontwerp wil. Werkt het dan nog? Bij sommige ontwerpen wel, bij andere is de truc meteen voorbij. Je vwo-leerlingen ontdekken zo het verschil tussen overtuigen en manipuleren. Ze beoordelen ontwerpen met drie vragen, bouwen er een om tot iets eerlijks en denken na over de lastigste vraag: wie bepaalt wat goed voor jou is?
 
@@ -11,7 +11,7 @@ Stel dat de maker hardop zegt wat hij met zijn ontwerp wil. Werkt het dan nog? B
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX1.5 Een bestaande app ontleden |
-| **Volgende les** | UX2.1 Voor wie ontwerp je? (hv-les; havo en vwo volgen die samen). Het vervolg van de vooruitblik, het meten van wat een ontwerp oplevert, is UX2.6 |
+| **Volgende les** | UX2.1 Persona's en scenario's: voor wie ontwerp je? (hv-les; havo en vwo volgen die samen). Het vervolg van de vooruitblik, het meten van wat een ontwerp oplevert, is UX2.6 |
 | **Voorkennis** | misleidend ontwerp en de drie vragen om het te herkennen (UX1.4); de drie vragen uit F3.3 (nodig, minder ingrijpend, nee zeggen zonder nadeel), de ethische lenzen uit F3.3 (gevolgen, plichten en rechten, deugden), de drie soorten effect denken, doen en voelen (UX1.2) |
 
 Je gaat ervan uit dat UX1.1 tot en met UX1.5 zijn gegeven. Uit F3.3 kennen de leerlingen de vraag "kan ik nee zeggen zonder nadeel?" en de lenzen gevolgen, plichten en rechten, en deugden. Er is geen computer nodig.

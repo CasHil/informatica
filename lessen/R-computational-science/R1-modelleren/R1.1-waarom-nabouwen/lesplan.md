@@ -1,4 +1,4 @@
-# Lesplan R1.1: Waarom zou je de werkelijkheid nabouwen?
+# Lesplan R1.1: Modellen en simulaties: de werkelijkheid nabouwen
 
 Er zwemmen 150 vissen in een vijver. Elk jaar komen er jonge bij en worden er veertig gevangen. Zijn er over acht jaar nog vissen? De klas stemt, en rekent het daarna jaar voor jaar uit. Eerst gaat het langzaam, dan ineens hard. Maar klopt dat ook in een echte vijver? De leerlingen ontdekken wat ze ongemerkt hebben aangenomen, en laten Python het rekenwerk overnemen om andere plannen te proberen.
 
@@ -11,7 +11,7 @@ Er zwemmen 150 vissen in een vijver. Elk jaar komen er jonge bij en worden er ve
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen (eerste les van thema R; het thema bouwt op de kern, vooral D1) |
-| **Volgende les** | R1.2 Van verschijnsel naar regels |
+| **Volgende les** | R1.2 Een model maken: van metingen naar regels |
 | **Voorkennis** | een variabele bijwerken uit zijn eigen oude waarde, `x = x + 1` (D1.2); `for` met `range` (D1.8); `while` met `and` (D1.6, D1.7); de spoortabel (D1.7); kommagetallen en `round()` (D1.3, C4.3); `print` met twee waarden (D1.1) |
 
 **Termen voor heel thema R.** Deze les zet vier woorden vast: **model**, **aanname**, **simulatie** en **instelling**. Een instelling is een getal dat je kiest en dat in het model niet vanzelf verandert (groei, vangst, het beginaantal). Zeg niet "parameter": dat woord betekent sinds D1.11 iets anders. *Toestand* en *modelregel* komen in R1.2, *tijdstap* in R1.3, toeval in R1.4.

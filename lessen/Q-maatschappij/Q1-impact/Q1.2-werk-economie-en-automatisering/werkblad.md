@@ -1,4 +1,4 @@
-# Werkblad Q1.2: Werk en automatisering
+# Werkblad Q1.2: Automatisering: wat gebeurt er met ons werk?
 
 Naam: ............................................  Klas: ..............
 

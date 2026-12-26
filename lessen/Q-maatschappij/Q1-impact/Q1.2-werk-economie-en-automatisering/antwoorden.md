@@ -1,4 +1,4 @@
-# Antwoorden Q1.2: Werk en automatisering
+# Antwoorden Q1.2: Automatisering: wat gebeurt er met ons werk?
 
 Alle getallen zijn voorbeeldgetallen en nagerekend.
 

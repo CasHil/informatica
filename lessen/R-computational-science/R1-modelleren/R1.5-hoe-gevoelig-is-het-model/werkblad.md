@@ -1,4 +1,4 @@
-# Werkblad R1.5: Hoe gevoelig is het model?
+# Werkblad R1.5: Hoe gevoelig is een model?
 
 Naam: ............................................  Klas: ..............
 

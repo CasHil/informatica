@@ -1,4 +1,4 @@
-# Antwoorden UX2.1: Voor wie ontwerp je?
+# Antwoorden UX2.1: Persona's en scenario's: voor wie ontwerp je?
 
 Bij persona's en scenario's zijn er meer goede antwoorden. Kijk of de onderdelen er zijn, of de persona één persoon is (geen groep, niet de leerling zelf) en of het scenario één taak beschrijft met een aanleiding en een hindernis.
 

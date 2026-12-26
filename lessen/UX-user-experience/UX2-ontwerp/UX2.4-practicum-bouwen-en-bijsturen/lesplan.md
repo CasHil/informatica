@@ -1,4 +1,4 @@
-# Lesplan UX2.4: Practicum, bouwen en bijsturen
+# Lesplan UX2.4: Practicum: je app bouwen en bijsturen
 
 De maker is er in drie tikken doorheen. Hoeveel heeft iemand nodig die de app nooit heeft gezien? Veel meer, en elke tik te veel wijst een probleem aan. De leerlingen bouwen hun prototype af, laten een ander het proberen en zwijgen, hoe moeilijk dat ook is. Daarna kiezen ze één ding om te veranderen, voorspellen hoeveel tikken dat scheelt en testen opnieuw.
 
@@ -11,7 +11,7 @@ De maker is er in drie tikken doorheen. Hoeveel heeft iemand nodig die de app no
 | **Duur** | 50 minuten; practicumles, de voorlaatste van het thema |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX2.3 Van schets naar klikbaar prototype |
-| **Volgende les** | UX2.5 Eindopdracht: een toepassing met verantwoording |
+| **Volgende les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden |
 | **Voorkennis** | het klikbare bestand met schermen, namen en knoppen, de schermenlijst en de twee controlevragen (UX2.3); de reis met dalpunt, ontwerpidee, effect en meetteken (UX2.2); persona en scenario (UX2.1); denken, doen en voelen als effect (UX1.2) |
 
 **Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.

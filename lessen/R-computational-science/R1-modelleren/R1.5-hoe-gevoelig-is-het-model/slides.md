@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R1.5 Hoe gevoelig is het model?"
+title: "R1.5 Hoe gevoelig is een model?"
 info: Informatica vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
 ---

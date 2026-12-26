@@ -1,4 +1,4 @@
-# Antwoorden UX2.5: Eindopdracht, een toepassing met verantwoording
+# Antwoorden UX2.5: Eindopdracht: je app en je keuzes verantwoorden
 
 Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), hoe het cijfer wordt berekend, een uitgewerkte verantwoording als voorbeeld, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek, en de antwoorden op de controlevragen en het exit-ticket.
 

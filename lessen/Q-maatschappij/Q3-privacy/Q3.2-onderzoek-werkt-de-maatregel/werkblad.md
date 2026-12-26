@@ -1,4 +1,4 @@
-# Werkblad Q3.2: Onderzoek: werkt deze maatregel?
+# Werkblad Q3.2: Onderzoeken of een privacymaatregel werkt
 
 Naam: ............................................  Klas: ..............
 

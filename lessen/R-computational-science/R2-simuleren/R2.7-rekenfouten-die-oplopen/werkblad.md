@@ -1,4 +1,4 @@
-# Werkblad R2.7: Rekenfouten die oplopen
+# Werkblad R2.7: Afrondingsfouten die oplopen
 
 Naam: ............................................  Klas: ..............
 

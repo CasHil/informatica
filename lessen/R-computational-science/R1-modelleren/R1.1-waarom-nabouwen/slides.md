@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+title: "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Modellen en simulaties
 
 <!--
-Les R1.1, de eerste les van keuzethema R. Vorige les: lussen en lijsten uit D1 (geen vorige R-les). Volgende les: R1.2 Van verschijnsel naar regels.
+Les R1.1, de eerste les van keuzethema R. Vorige les: lussen en lijsten uit D1 (geen vorige R-les). Volgende les: R1.2 Een model maken: van metingen naar regels.
 Ik leg klaar: wisbordjes en stiften, werkblad R1.1 (één per leerling), exit-tickets, computers voor opdracht 5 en 6 (mag thuis).
 -->
 

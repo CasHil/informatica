@@ -1,4 +1,4 @@
-# Lesplan R2.6: Eindopdracht: een vraag uit een ander vak
+# Lesplan R2.6: Eindopdracht: een vraag beantwoorden met je model
 
 "Wat gebeurt er met de konijnen als het eiland kleiner wordt?" Mooie vraag, maar een model kan er nog niets mee. Wat meet je, en waarmee vergelijk je? De klas maakt hem stap voor stap scherper. Daarna doen de leerlingen hetzelfde met hun eigen vraag uit een ander vak. Ze voeren een eerlijke proef uit met hun model en geven een antwoord, met de getallen en de voorwaarden erbij.
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij de eisen |
 | **Duur** | 50 minuten (tweede en laatste les van de eindopdracht, laatste les van het thema) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R2.5 Practicum: een eigen model |
+| **Vorige les** | R2.5 Practicum: je eigen model bouwen |
 | **Volgende les** | geen: dit is de laatste les van thema R; daarna verslag en gesprek (buiten de les) |
 | **Voorkennis** | de modelkaart, de handrekening, het controlefeit en een model dat draait (mijlpaal 2) (R2.5); een eerlijke proef, het plan van vijf regels, herhalen bij toeval en een conclusie in drie delen (R2.4); een model naast metingen leggen (R2.3); aanname en instelling (R1.1); toestand en modelregel (R1.2); de tijdstap (R1.3) |
 

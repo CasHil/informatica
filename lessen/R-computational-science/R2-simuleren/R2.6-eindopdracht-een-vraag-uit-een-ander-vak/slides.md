@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R2.6 Eindopdracht: een vraag uit een ander vak"
+title: "R2.6 Eindopdracht: een vraag beantwoorden met je model"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Eindopdracht: van modelkaart naar conclusie
 
 <!--
-Les R2.6, de tweede en laatste les van de eindopdracht van thema R en de laatste les van het thema. Vorige les: R2.5 Practicum: een eigen model. Daarna volgt het verslag (huiswerk) en het gesprek.
+Les R2.6, de tweede en laatste les van de eindopdracht van thema R en de laatste les van het thema. Vorige les: R2.5 Practicum: je eigen model bouwen. Daarna volgt het verslag (huiswerk) en het gesprek.
 Ik leg klaar: het werkblad van R2.5 én van R2.6 (leerlingen bewaren ze), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met tweetallen, een pen om af te tekenen. Computers staan vanaf het begin aan.
 Invullen vóór de les: de inleverdatum van het verslag en de dagen van de gesprekken (slide 11).
 -->

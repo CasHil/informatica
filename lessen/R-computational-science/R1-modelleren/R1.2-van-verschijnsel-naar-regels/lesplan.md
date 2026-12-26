@@ -1,4 +1,4 @@
-# Lesplan R1.2: Van verschijnsel naar regels
+# Lesplan R1.2: Een model maken: van metingen naar regels
 
 Een kop thee wordt om de vijf minuten gemeten. Hoe warm is hij na een half uur? Steeds vijf graden eraf klopt net niet, want de thee koelt steeds langzamer af. De leerlingen zoeken in de tabel wat er wel gelijk blijft, en vinden een regel. Daarmee kunnen ze elk kopje voorspellen. Na deze les weten ze hoe je van metingen naar een model komt en rekenen ze dat na in Python.
 
@@ -10,8 +10,8 @@ Een kop thee wordt om de vijf minuten gemeten. Hoe warm is hij na een half uur? 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R1.1 Waarom zou je de werkelijkheid nabouwen? |
-| **Volgende les** | R1.3 Stap voor stap in de tijd |
+| **Vorige les** | R1.1 Modellen en simulaties: de werkelijkheid nabouwen |
+| **Volgende les** | R1.3 Een model laten lopen: stap voor stap in de tijd |
 | **Voorkennis** | model, aanname, simulatie en instelling (R1.1); de vijverlus met `while` en de spoortabel (R1.1, D1.7); `for` met `range` (D1.8); rekenen met haakjes en kommagetallen (D1.4); `round()` en het afrondverschil van kommagetallen (C4.3). Voor het huiswerk: een lijst en een index (D1.13) |
 
 **Nieuwe woorden.** **Toestand** (het getal dat verandert) en **modelregel** (hoe de toestand in één stap van oud naar nieuw gaat). R1.3 en R2.3 bouwen hierop voort, met dezelfde thee en de regel `temp = temp - factor * (temp - kamer)`. Niet in deze les: de grootte van de stap (R1.3), meer toestanden tegelijk (R1.3) en toeval (R1.4).

@@ -1,4 +1,4 @@
-# Lesplan Q2.2: Wat mag wel en niet, computercriminaliteit en aansprakelijkheid
+# Lesplan Q2.2: Computercriminaliteit en aansprakelijkheid
 
 Daan loopt even weg en zijn laptop staat nog aan. Sam kijkt mee, of leest zijn berichten, of wil hem juist helpen. In welke versie is Sam strafbaar? De leerlingen beslissen vier keer en ontdekken dat het draait om toestemming en opzet. Daarna zoeken ze uit wanneer je schade moet betalen, ook als je het niet expres deed, en wat je doet als je een gat in een systeem vindt.
 
@@ -10,8 +10,8 @@ Daan loopt even weg en zijn laptop staat nog aan. Sam kijkt mee, of leest zijn b
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q2.1 Van wie is het? Auteursrecht en licenties |
-| **Volgende les** | Q3.1 Privacy beschermen: techniek, wet en gedrag |
+| **Vorige les** | Q2.1 Auteursrecht en licenties: van wie is het? |
+| **Volgende les** | Q3.1 Privacy beschermen met techniek, wet en gedrag |
 | **Voorkennis** | toestemming als grens en een licentie als toestemming met voorwaarden, met ND (geen aanpassingen) als ophaalvraag ([Q2.1](../Q2.1-van-wie-is-het/lesplan.md)); tests als vangnet bij het wijzigen van code ([D2.3](../../../D-programmeren/D2-inspecteren/D2.3-testen/lesplan.md), alleen als één zin bij slide 9) |
 
 **Voor de les.** Leerlingen kennen het woord computervredebreuk nog niet: N1 en L4 noemen het alleen voor de docent. Deze les gaat over wat je doet als je per toeval iets ziet, nooit over zelf zoeken naar gaten. Het is uitleg van hoofdregels, geen juridisch advies. Q3.1 komt terug op de meldplicht bij een datalek (opdracht 2c).

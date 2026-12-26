@@ -1,4 +1,4 @@
-# Antwoorden Q2.2: Wat mag wel en niet
+# Antwoorden Q2.2: Computercriminaliteit en aansprakelijkheid
 
 Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering: toestemming, opzet, schade.
 

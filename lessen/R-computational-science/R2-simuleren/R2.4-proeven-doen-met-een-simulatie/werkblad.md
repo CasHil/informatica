@@ -1,4 +1,4 @@
-# Werkblad R2.4: Proeven doen met een simulatie
+# Werkblad R2.4: Experimenteren met een simulatie
 
 Naam: ............................................  Klas: ..............
 

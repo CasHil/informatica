@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+title: "Q3.1 Privacy beschermen met techniek, wet en gedrag"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
 layout: cover
 ---

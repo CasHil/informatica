@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q3.2 Onderzoek: werkt deze maatregel?"
+title: "Q3.2 Onderzoeken of een privacymaatregel werkt"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
 layout: cover
 ---

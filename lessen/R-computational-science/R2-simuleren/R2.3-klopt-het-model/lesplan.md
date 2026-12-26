@@ -11,7 +11,7 @@ Twee modellen van dezelfde kop thee, en metingen die er een beetje tussendoor lo
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | R2.2 Eenvoudige regels, ingewikkeld gedrag |
-| **Volgende les** | R2.4 Proeven doen met een simulatie |
+| **Volgende les** | R2.4 Experimenteren met een simulatie |
 | **Voorkennis** | de woorden toestand, modelregel, instelling en factor, en `temp = temp - factor * (temp - kamer)` (R1.2); een model dat per stap een toestand verandert, in een lus (R1.2, R1.3); rekenen met expressies (D1.4); een lus met een totaal en `for i in range(...)` (D1.8); lijsten en indexen, en `for i in range(len(lijst))` (D1.13, D1.14); functies met een parameter en `return` (D1.10, D1.11) |
 
 **Woorden.** De afkoelregel en de woorden *instelling* en *factor* komen uit R1.2. Daar was de tijdstap 5 minuten en de factor ongeveer 0,1; hier is de tijdstap 1 minuut en de factor ongeveer 0,03. Nieuw zijn `abs` en de woorden *afwijking*, *gemiddelde afwijking*, *afstellen* en *toetsen*. Zeg "instelling", niet "parameter" (zoals R1.1).

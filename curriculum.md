@@ -367,33 +367,33 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| UX1.1 | [Wat voel je bij een app?](lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app/lesplan.md) | hv |
-| UX1.2 | [Denken, doen en voelen: drie soorten effect](lessen/UX-user-experience/UX1-effecten/UX1.2-denken-doen-voelen/lesplan.md) | hv |
-| UX1.3 | [Gewoontes bouwen: haken en beloningen](lessen/UX-user-experience/UX1-effecten/UX1.3-gewoontes-bouwen/lesplan.md) | hv |
+| UX1.1 | [User experience: wat voel je bij een app?](lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app/lesplan.md) | hv |
+| UX1.2 | [Drie effecten van een app: denken, doen en voelen](lessen/UX-user-experience/UX1-effecten/UX1.2-denken-doen-voelen/lesplan.md) | hv |
+| UX1.3 | [Hoe apps gewoontes bouwen](lessen/UX-user-experience/UX1-effecten/UX1.3-gewoontes-bouwen/lesplan.md) | hv |
 | UX1.4 | [Misleidend ontwerp herkennen](lessen/UX-user-experience/UX1-effecten/UX1.4-misleidend-ontwerp-herkennen/lesplan.md) | hv |
 | UX1.5 | [Een bestaande app ontleden](lessen/UX-user-experience/UX1-effecten/UX1.5-een-bestaande-app-ontleden/lesplan.md) | hv |
-| UX2.1 | [Voor wie ontwerp je? Persona's en scenario's](lessen/UX-user-experience/UX2-ontwerp/UX2.1-voor-wie-ontwerp-je/lesplan.md) | hv |
-| UX2.2 | [De reis van een gebruiker](lessen/UX-user-experience/UX2-ontwerp/UX2.2-de-reis-van-een-gebruiker/lesplan.md) | hv |
+| UX2.1 | [Persona's en scenario's: voor wie ontwerp je?](lessen/UX-user-experience/UX2-ontwerp/UX2.1-voor-wie-ontwerp-je/lesplan.md) | hv |
+| UX2.2 | [De reis van een gebruiker in kaart brengen](lessen/UX-user-experience/UX2-ontwerp/UX2.2-de-reis-van-een-gebruiker/lesplan.md) | hv |
 | UX2.3 | [Van schets naar klikbaar prototype](lessen/UX-user-experience/UX2-ontwerp/UX2.3-van-schets-naar-klikbaar-prototype/lesplan.md) | hv |
-| UX2.4 | [Practicum: bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |
-| UX2.5 | [Eindopdracht: een toepassing met verantwoording](lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md) | hv |
-| UX1.6 | [Ethiek van beïnvloeden](lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden/lesplan.md) | v |
-| UX2.6 | [Effecten meten](lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten/lesplan.md) | v |
+| UX2.4 | [Practicum: je app bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |
+| UX2.5 | [Eindopdracht: je app en je keuzes verantwoorden](lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md) | hv |
+| UX1.6 | [Mag je gebruikers beïnvloeden?](lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden/lesplan.md) | v |
+| UX2.6 | [Meten wat je ontwerp doet](lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten/lesplan.md) | v |
 
 #### Q: Maatschappelijke en individuele invloed van informatica
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| Q1.1 | [Elke techniek heeft winnaars en verliezers](lessen/Q-maatschappij/Q1-impact/Q1.1-winnaars-en-verliezers/lesplan.md) | hv |
-| Q1.2 | [Werk, economie en automatisering](lessen/Q-maatschappij/Q1-impact/Q1.2-werk-economie-en-automatisering/lesplan.md) | hv |
-| Q1.3 | [Nieuws, bubbels en democratie](lessen/Q-maatschappij/Q1-impact/Q1.3-nieuws-bubbels-en-democratie/lesplan.md) | hv |
-| Q1.4 | [Voorspellen: wat doet deze techniek over tien jaar?](lessen/Q-maatschappij/Q1-impact/Q1.4-voorspellen-over-tien-jaar/lesplan.md) | hv |
-| Q2.1 | [Van wie is het? Auteursrecht en licenties](lessen/Q-maatschappij/Q2-recht/Q2.1-van-wie-is-het/lesplan.md) | hv |
-| Q2.2 | [Wat mag wel en niet: computercriminaliteit en aansprakelijkheid](lessen/Q-maatschappij/Q2-recht/Q2.2-wat-mag-wel-en-niet/lesplan.md) | hv |
-| Q3.1 | [Privacy beschermen: techniek, wet en gedrag](lessen/Q-maatschappij/Q3-privacy/Q3.1-privacy-beschermen/lesplan.md) | hv |
-| Q3.2 | [Onderzoek: werkt deze maatregel?](lessen/Q-maatschappij/Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md) | hv |
+| Q1.1 | [Wie wint en wie verliest bij nieuwe techniek?](lessen/Q-maatschappij/Q1-impact/Q1.1-winnaars-en-verliezers/lesplan.md) | hv |
+| Q1.2 | [Automatisering: wat gebeurt er met ons werk?](lessen/Q-maatschappij/Q1-impact/Q1.2-werk-economie-en-automatisering/lesplan.md) | hv |
+| Q1.3 | [Nieuws, filterbubbels en democratie](lessen/Q-maatschappij/Q1-impact/Q1.3-nieuws-bubbels-en-democratie/lesplan.md) | hv |
+| Q1.4 | [De gevolgen van techniek voorspellen](lessen/Q-maatschappij/Q1-impact/Q1.4-voorspellen-over-tien-jaar/lesplan.md) | hv |
+| Q2.1 | [Auteursrecht en licenties: van wie is het?](lessen/Q-maatschappij/Q2-recht/Q2.1-van-wie-is-het/lesplan.md) | hv |
+| Q2.2 | [Computercriminaliteit en aansprakelijkheid](lessen/Q-maatschappij/Q2-recht/Q2.2-wat-mag-wel-en-niet/lesplan.md) | hv |
+| Q3.1 | [Privacy beschermen met techniek, wet en gedrag](lessen/Q-maatschappij/Q3-privacy/Q3.1-privacy-beschermen/lesplan.md) | hv |
+| Q3.2 | [Onderzoeken of een privacymaatregel werkt](lessen/Q-maatschappij/Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md) | hv |
 | Q4.1 | [Kunst, muziek en games in een digitale wereld](lessen/Q-maatschappij/Q4-cultuur/Q4.1-kunst-muziek-en-games/lesplan.md) | hv |
-| Q4.2 | [Eindopdracht: een onderbouwd standpunt](lessen/Q-maatschappij/Q4-cultuur/Q4.2-eindopdracht-onderbouwd-standpunt/lesplan.md) | hv |
+| Q4.2 | [Eindopdracht: een standpunt onderbouwen](lessen/Q-maatschappij/Q4-cultuur/Q4.2-eindopdracht-onderbouwd-standpunt/lesplan.md) | hv |
 | Q2.3 | [Algoritmen die over mensen beslissen](lessen/Q-maatschappij/Q2-recht/Q2.3-algoritmen-die-over-mensen-beslissen/lesplan.md) | v |
 | Q1.5 | [Een toekomstscenario onderbouwen](lessen/Q-maatschappij/Q1-impact/Q1.5-een-toekomstscenario-onderbouwen/lesplan.md) | v |
 
@@ -401,18 +401,18 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| R1.1 | [Waarom zou je de werkelijkheid nabouwen?](lessen/R-computational-science/R1-modelleren/R1.1-waarom-nabouwen/lesplan.md) | hv |
-| R1.2 | [Van verschijnsel naar regels](lessen/R-computational-science/R1-modelleren/R1.2-van-verschijnsel-naar-regels/lesplan.md) | hv |
-| R1.3 | [Stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
+| R1.1 | [Modellen en simulaties: de werkelijkheid nabouwen](lessen/R-computational-science/R1-modelleren/R1.1-waarom-nabouwen/lesplan.md) | hv |
+| R1.2 | [Een model maken: van metingen naar regels](lessen/R-computational-science/R1-modelleren/R1.2-van-verschijnsel-naar-regels/lesplan.md) | hv |
+| R1.3 | [Een model laten lopen: stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
 | R1.4 | [Toeval in een model](lessen/R-computational-science/R1-modelleren/R1.4-toeval-in-een-model/lesplan.md) | hv |
 | R2.1 | [Een epidemie simuleren](lessen/R-computational-science/R2-simuleren/R2.1-een-epidemie-simuleren/lesplan.md) | hv |
 | R2.2 | [Eenvoudige regels, ingewikkeld gedrag](lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels/lesplan.md) | hv |
 | R2.3 | [Klopt het model? Vergelijken met metingen](lessen/R-computational-science/R2-simuleren/R2.3-klopt-het-model/lesplan.md) | hv |
-| R2.4 | [Proeven doen met een simulatie](lessen/R-computational-science/R2-simuleren/R2.4-proeven-doen-met-een-simulatie/lesplan.md) | hv |
-| R2.5 | [Practicum: een eigen model](lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model/lesplan.md) | hv |
-| R2.6 | [Eindopdracht: een vraag uit een ander vak beantwoorden](lessen/R-computational-science/R2-simuleren/R2.6-eindopdracht-een-vraag-uit-een-ander-vak/lesplan.md) | hv |
-| R1.5 | [Hoe gevoelig is het model?](lessen/R-computational-science/R1-modelleren/R1.5-hoe-gevoelig-is-het-model/lesplan.md) | v |
-| R2.7 | [Rekenfouten die oplopen](lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen/lesplan.md) | v |
+| R2.4 | [Experimenteren met een simulatie](lessen/R-computational-science/R2-simuleren/R2.4-proeven-doen-met-een-simulatie/lesplan.md) | hv |
+| R2.5 | [Practicum: je eigen model bouwen](lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model/lesplan.md) | hv |
+| R2.6 | [Eindopdracht: een vraag beantwoorden met je model](lessen/R-computational-science/R2-simuleren/R2.6-eindopdracht-een-vraag-uit-een-ander-vak/lesplan.md) | hv |
+| R1.5 | [Hoe gevoelig is een model?](lessen/R-computational-science/R1-modelleren/R1.5-hoe-gevoelig-is-het-model/lesplan.md) | v |
+| R2.7 | [Afrondingsfouten die oplopen](lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen/lesplan.md) | v |
 
 ## Bouwvolgorde
 

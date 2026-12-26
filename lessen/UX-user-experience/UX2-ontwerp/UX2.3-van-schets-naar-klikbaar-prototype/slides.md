@@ -12,7 +12,7 @@ layout: cover
 Een app die je kunt aantikken
 
 <!--
-Les UX2.3. Vorige les: UX2.2 De reis van een gebruiker. Volgende les: UX2.4 Practicum: bouwen en bijsturen.
+Les UX2.3. Vorige les: UX2.2 De reis van een gebruiker in kaart brengen. Volgende les: UX2.4 Practicum: je app bouwen en bijsturen.
 Klaarleggen: werkblad UX2.3 (één per leerling), de bestanden klikbaar.html en padcheck.py op de computers of op een gedeelde schijf (zie Materiaal), wisbordjes, briefjes voor het exit-ticket. Zonder computers: papieren route in het lesplan.
 Test vooraf of klikbaar.html opent in de browser van school en of Kladblok of TextEdit het bestand kan bewerken.
 -->

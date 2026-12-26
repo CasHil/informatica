@@ -1,4 +1,4 @@
-# Werkblad R1.2: Van meting naar regel
+# Werkblad R1.2: Een model maken: van metingen naar regels
 
 Naam: ............................................  Klas: ..............
 

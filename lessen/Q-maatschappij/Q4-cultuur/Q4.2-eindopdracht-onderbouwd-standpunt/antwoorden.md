@@ -1,4 +1,4 @@
-# Antwoorden Q4.2: Eindopdracht: een onderbouwd standpunt
+# Antwoorden Q4.2: Eindopdracht: een standpunt onderbouwen
 
 Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (bron: Verordening (EU) 2016/679, art. 99 lid 2; zie ook F3.2). Het Berkenlaan College en de enquête van 2025 in het voorbeeld dienen om het schrijven te oefenen; ze bewijzen niets over gamen.
 

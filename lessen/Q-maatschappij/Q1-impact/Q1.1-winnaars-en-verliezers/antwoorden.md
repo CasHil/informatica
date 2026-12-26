@@ -1,4 +1,4 @@
-# Antwoorden Q1.1: Winnaars en verliezers
+# Antwoorden Q1.1: Wie wint en wie verliest bij nieuwe techniek?
 
 Alle getallen komen uit een eenvoudig model (hoofdweg = 10 + 2 × auto's op de hoofdweg, woonstraat = 12 + auto's in de woonstraat) en zijn nagerekend.
 

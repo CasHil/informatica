@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q2.1 Van wie is het? Auteursrecht en licenties"
+title: "Q2.1 Auteursrecht en licenties: van wie is het?"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed van informatica, subdomein Q2 Juridische aspecten.
 layout: cover
 ---

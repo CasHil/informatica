@@ -1,4 +1,4 @@
-# Werkblad UX1.6: Ethiek van beïnvloeden
+# Werkblad UX1.6: Mag je gebruikers beïnvloeden?
 
 Naam: ............................................  Klas: ..............
 

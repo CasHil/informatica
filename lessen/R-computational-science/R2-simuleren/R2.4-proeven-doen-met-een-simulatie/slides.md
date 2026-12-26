@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R2.4 Proeven doen met een simulatie"
+title: "R2.4 Experimenteren met een simulatie"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Hoe doe je een eerlijke proef met toeval?
 
 <!--
-Les R2.4. Vorige les: R2.3 Klopt het model? Volgende les: R2.5 Practicum: een eigen model.
+Les R2.4. Vorige les: R2.3 Klopt het model? Volgende les: R2.5 Practicum: je eigen model bouwen.
 Ik leg klaar: wisbordjes en stiften, werkblad R2.4 (één per leerling), briefjes voor het exit-ticket, het bestand epidemie.py voor de leerlingen (in de leeromgeving van de school).
 Het model is het epidemiemodel van R2.1 (V, B en H, vier contacten per dag, kans 0,15, herstel 0,2), met één instelling erbij: het aantal gevaccineerden. Wie R2.1 niet gedaan heeft, krijgt het model als gegeven: voor de proeven hoeven ze de code niet te lezen.
 -->

@@ -1,4 +1,4 @@
-# Lesplan R1.3: Stap voor stap in de tijd
+# Lesplan R1.3: Een model laten lopen: stap voor stap in de tijd
 
 Laat een bal vallen. Na één seconde is hij 4,9 meter lager, maar wie het in één grote stap uitrekent, komt op nul. Met twee stappen gaat het al beter, met honderd bijna goed. De klas ziet het antwoord dichterbij kruipen. De leerlingen voorspellen wat een kleinere stap oplevert en wat hij kost, en rekenen een paar stappen na met plaats en snelheid tegelijk.
 
@@ -10,7 +10,7 @@ Laat een bal vallen. Na één seconde is hij 4,9 meter lager, maar wie het in é
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R1.2 Van verschijnsel naar regels |
+| **Vorige les** | R1.2 Een model maken: van metingen naar regels |
 | **Volgende les** | R1.4 Toeval in een model |
 | **Voorkennis** | de modelregel `temp = temp - factor * (temp - kamer)` en de woorden toestand en modelregel (R1.2); model, aanname, simulatie en instelling (R1.1); `for` met `range` (D1.8); `while` (D1.7); kommagetallen, `round()` en het afrondverschil (C4.3); een verdubbelproef en het tellen van stappen (B1.7) |
 

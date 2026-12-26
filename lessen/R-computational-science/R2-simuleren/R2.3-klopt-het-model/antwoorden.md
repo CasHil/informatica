@@ -1,4 +1,4 @@
-# Antwoorden R2.3: Klopt het model?
+# Antwoorden R2.3: Klopt het model? Vergelijken met metingen
 
 Alle getallen zijn nagerekend met Python 3.15 (model in stapjes van één minuut, begin 90 graden, kamer 20 graden). Afrondingen: afwijkingen op één decimaal, gemiddelden op één of twee decimalen.
 
