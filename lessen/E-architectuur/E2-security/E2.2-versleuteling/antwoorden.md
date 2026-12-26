@@ -82,6 +82,8 @@ Bij sleutel 9 staat WE ZETTEN DE PRESENTATIE EEN DAG EERDER. De leerling ziet 25
 
 **b.** (T2) Twee keer zoveel: één bit erbij verdubbelt het aantal sleutels. De 10^12 per seconde is een rekenvoorbeeld; echte snelheden verschillen per computer.
 
+**c.** (I) Nee. Elke reeks verschuivingen levert een andere tekst op, ook elk ander woord of elke andere zin van dezelfde lengte. Je kunt niet zien welke de echte is. Het lastige: de reeks is net zo lang als het bericht, je mag hem maar één keer gebruiken en je moet hem eerst veilig bij de ander krijgen. Dat is het sleutelprobleem weer. In het Engels heet dit de one-time pad.
+
 ## Exit-ticket
 
 1. (R, doel 1) Een computer probeert alle 25 sleutels in een fractie van een seconde. Veelgemaakte antwoorden: "de methode is bekend" (de methode mag bekend zijn, het gaat om het aantal sleutels) en "je kunt de letters tellen" (dat is een andere manier om te kraken, geen reden dat 25 te weinig is).

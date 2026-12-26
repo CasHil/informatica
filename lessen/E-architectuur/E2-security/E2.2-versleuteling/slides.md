@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---
 
-# Geheim bericht
+# Versleuteling
 
-Versleuteling
+Kun jij een geheim briefje kraken?
 
 <!--
 Les E2.2. Vorige les: E2.1 (bedreigingen). Volgende les: E2.3 (wachtwoorden, hashes en andere maatregelen).
@@ -34,12 +34,11 @@ Ophaalvraag uit een eerdere unit (D1.4): "Wat geeft 29 % 26 in Python?" (3, de r
 
 ---
 layout: statement
-build: lines
 ---
 
 # Een geheimschrift in één regel
 
-Schuif elke letter 3 plekken op. A wordt D.
+Schuif elke letter 3 plekken op: A wordt D. Doe opdracht 0a.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad opdracht 0a. Iedereen kiest een woord van hoogstens zes letters (geen echte namen of wachtwoorden), schrijft het versleuteld op een briefje en ruilt met de buur. Die ontsleutelt het.
@@ -49,12 +48,13 @@ Ik zeg nog niets over sleutels. Twee dingen zijn goed om te horen: "ik moest 3 t
 
 ---
 layout: statement
-build: lines
 ---
 
 # De juf onderschept dit briefje
 
 DL LALU WPGGH IPQ ZHT
+
+Wat staat er? Kraak het met je buur.
 
 <!--
 ONTDEKKEN (0:06 tot 0:10). Werkblad opdracht 0b. Dezelfde methode, maar niemand weet hoeveel plekken. De leerlingen zijn de juf.
@@ -99,9 +99,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Versleutelen, en uitleggen waarom 25 weinig is
-- Uitleggen: het sleutelprobleem en het open slot
-- Aanwijzen: wat de meeluisteraar bij HTTPS ziet
+- Een Caesar-code gebruiken en zijn zwakte uitleggen
+- Uitleggen hoe een open slot helpt
+- Zeggen wat een meeluisteraar bij HTTPS ziet
 
 </Stagger>
 
@@ -144,7 +144,7 @@ clicks: 3
 .vs-ruim :deep(.vs-rij) { grid-template-columns: var(--vs-breed) 36px 220px 1fr; }
 </style>
 
-<div class="les-bijschrift">Aanname: 1 biljoen sleutels per seconde. 2^56 betekent 2 tot de macht 56. Hoe lang duurt het om ze allemaal te proberen?</div>
+<div class="les-bijschrift">Gok eerst de tijd. De computer probeert 1 biljoen sleutels per seconde. 2^56 is 2 tot de macht 56.</div>
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe langer proberen duurt. De klas voorspelt eerst: "Hoe lang duurt het om alle sleutels te proberen?" Iedereen schrijft de gok op een briefje. Daarna klik ik.
@@ -159,7 +159,6 @@ Is er weinig tijd, dan laat ik deze slide vervallen. Het werkblad bevat de reken
 
 ---
 layout: statement
-build: lines
 ---
 
 # Hoe spreek je een sleutel af zonder elkaar te zien?
@@ -190,7 +189,7 @@ Wie D kiest, bedoelt: het is opgelost, en dat klopt, maar met een idee dat we no
 clicks: 4
 ---
 
-# Een open slot mag iedereen hebben
+# Hoe stuurt Noor Sam iets geheims?
 
 <Hangslot />
 
@@ -207,7 +206,6 @@ Nog niet: hoe zo'n slot in een computer werkt (twee getallen die bij elkaar hore
 
 ---
 layout: statement
-build: lines
 ---
 
 # Open slot: publieke sleutel. Sams sleutel: private sleutel
@@ -268,7 +266,7 @@ clicks: 1
 CONTROLE 5 (0:32 tot 0:33). Doel 3. Iedereen houdt het bordje tegelijk omhoog.
 Goed: D. Dat er pakketjes naar een server gaan, kan niet verborgen worden; de inhoud wel (dus niet het wachtwoord en niet de pagina).
 Wie A kiest, denkt dat het wachtwoord nog zichtbaar is. Wie C kiest, denkt dat de inhoud nog zichtbaar is.
-Wie B kiest, denkt dat de naam van de pagina zichtbaar is. Meer of minder: dat hangt af van de uitvoering. Hier is "dat je met een server praat" het eerlijke antwoord.
+Wie B kiest, denkt dat de pagina zichtbaar is. Welke pagina je opent, is versleuteld. De naam van de site kan hij vaak wel zien.
 Daarna vraag ik: "Welke eigenschap beschermt versleuteling?" (vertrouwelijkheid). "In welke laag zit het gevaar dat het tegenhoudt?" (logische laag, afluisteren).
 Heeft minder dan 80% het goed, dan ga ik op slide 15 terug naar klik 4 en zet ik klik 0 naast klik 4.
 -->
@@ -293,7 +291,7 @@ Werkblad opdracht 1. Sleutel 5, 3 en 4.
 </div>
 <div v-click>
 
-**Jij doet.** Ontsleutel `OSQ REEV HI OERXMRI` met sleutel 4.
+**Jij doet.** Ontsleutel `OSQ REEV HI OERXMRI` met sleutel 4. Schrijf de eerste twee woorden op je wisbordje.
 
 </div>
 
@@ -308,10 +306,10 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 4a en 4b
-- Vast? Eerst je buur, dan ik
+- Havo: 2 en 3abc. Vwo: 4ab
+- Twee minuten alleen. Vast? Buur, dan ik
 - Klaar? Opdracht 2d of 6
+- Thuis havo: 3d, 5. Vwo: 3, 4cd, 5
 
 <Timer :minuten="8" />
 

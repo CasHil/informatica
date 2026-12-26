@@ -80,26 +80,13 @@ Helpende vragen: "Wat moest de juf weten?" (het getal, niet de methode) en "Hoev
 
 **Slide 13, 1 minuut.** Het open slot heet de publieke sleutel, Sams sleutel de private sleutel. Andersom werkt het ook: onderteken je met de private sleutel, dan kan iedereen met de publieke controleren dat jij het was. Dat is de digitale handtekening, en dat is onloochenbaarheid uit E2.1.
 
-**Slide 15, 3 minuten.** Vraag bij klik 0: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord). Zeg per klik:
-
-1. "De server geeft zijn open slot."
-2. "De browser bedenkt een sessiesleutel, doet die in een kistje met het slot en stuurt het."
-3. "De server opent het kistje. Nu hebben ze allebei dezelfde sleutel."
-4. "Vanaf nu gaat alles versleuteld. Een sessiesleutel is veel sneller dan het slot."
-
-Zeg dat het slotje in de adresbalk HTTPS betekent. Laat een leerling uitleggen waarom na klik 4 niets leesbaar is.
+**Slide 15, 3 minuten.** Vraag bij klik 0: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord). De zinnen per klik staan in de notities. Laat een leerling uitleggen waarom na klik 4 niets leesbaar is.
 
 ## Voordoen (hardop denken)
 
 **Slide 12, 5 minuten.** Vraag eerst: "Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?" Laat 30 seconden denken. Klik dan per denkstap:
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Sam heeft een slot en een sleutel. De sleutel blijft bij hem, altijd." |
-| 1 | "Sam stuurt het open slot naar Noor. De meeluisteraar ziet het ook. Wat kan hij ermee? Niets: een open slot kan alleen dicht." |
-| 2 | "Noor doet haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer openmaken." |
-| 3 | "Het kistje reist. De meeluisteraar ziet het, maar hij heeft Sams sleutel niet." |
-| 4 | "Sam gebruikt zijn sleutel. Alleen Sam kan het openmaken." |
+De zinnen per klik staan in de notities.
 
 Laat daarna een leerling uitleggen waarom het open slot de meeluisteraar niets oplevert.
 
@@ -152,11 +139,11 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 4a en 4b. Een rek
 | 3 | HTTP en HTTPS | a tot en met c in de les, d huiswerk | huiswerk |
 | 4 | Een sleutel afspreken met getallen | overslaan | a en b in de les, c en d huiswerk |
 | 5 | De Caesar-code in Python: voorspellen, aanpassen, zelf schrijven | huiswerk | huiswerk |
-| 6 | Hoeveel sleutels? | extra | extra |
+| 6 | Hoeveel sleutels, en een code die niet te kraken is | extra | extra |
 
 Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 4) of "Hoe controleer je dat?" (opdracht 3). Huiswerk kost havo ongeveer 18 minuten en vwo ongeveer 30 minuten; opdracht 5 vraagt een computer.
 
-**Slide 19, vwo, 2 minuten.** Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. Zeg: "Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen." Bij p = 23 kan dat wel: opdracht 4c.
+**Slide 19, vwo, 2 minuten.** Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. Zeg: "Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen." Bij p = 23 kan dat wel: opdracht 4c.
 
 ## Afsluiting (exit-ticket)
 
@@ -195,8 +182,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %, eigenscha
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine voor vwo.
+- De [dia's](slides.md), en het [werkblad](werkblad.md): één per leerling.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Vwo ook een rekenmachine.
 - Opdracht 5 vraagt een computer met Python (thuis).
 - Slide 5, 12, 15 en 19 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Feiten bij slide 9: DES gebruikt een sleutel van 56 bit en is in 1998 met speciale hardware in enkele dagen gekraakt. AES gebruikt sleutels van 128, 192 of 256 bit. Bronnen: NIST (2001), FIPS 197, https://csrc.nist.gov/pubs/fips/197/final; NIST, FIPS 46-3 (DES); EFF (juli 1998), EFF DES Cracker (eff.org). Geraadpleegd 8 december 2026. De 1 biljoen sleutels per seconde is een rekenvoorbeeld, geen meting.
