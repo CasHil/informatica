@@ -312,5 +312,5 @@ layout: end
 Volgende les: drukte
 
 <!--
-AFSLUITING (0:49). Vooruitblik op L1.4, Wat gebeurt er als het druk wordt? Als er veel kwijtraken omdat het net vol zit, helpt opnieuw sturen niet altijd. Wat kan een zender dan doen?
+AFSLUITING (0:49). Vooruitblik op L1.4, Drukte op het netwerk. Als er veel kwijtraken omdat het net vol zit, helpt opnieuw sturen niet altijd. Wat kan een zender dan doen?
 -->
