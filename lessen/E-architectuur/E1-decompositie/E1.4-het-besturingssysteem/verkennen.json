@@ -3,10 +3,10 @@
     "component": "Beurten",
     "slug": "beurten-van-de-processor",
     "titel": "Beurten van de processor",
-    "intro": "Een processor kan maar één ding tegelijk doen. Toch lijken muziek, chat en een spel tegelijk te draaien, omdat het **besturingssysteem** de processor in korte beurten verdeelt. Elke rij is een programma; klik op **Volgende** voor de volgende beurt.",
+    "intro": "Draaien muziek, chat en een spel echt tegelijk? Elke rij is een programma. Klik op **Start** en kijk wie de processor krijgt.",
     "opdrachten": [
       {
-        "vraag": "Wat is de volgorde van de eerste drie beurten? Voorspel het eerst en klik dan drie keer op **Volgende**.",
+        "vraag": "Wat is de volgorde van de eerste drie beurten? Voorspel het eerst en klik dan drie keer verder.",
         "antwoord": "Muziek, Chat, Spel. Het besturingssysteem geeft om de beurt iedereen die nog werk heeft één beurt."
       },
       {
@@ -42,7 +42,7 @@
     "component": "Vakken",
     "slug": "eigen-geheugen-per-programma",
     "titel": "Eigen geheugen per programma",
-    "intro": "Alle programma's gebruiken hetzelfde **werkgeheugen**, hier een rij van twaalf vakjes. Het **besturingssysteem** geeft elk programma eigen vakjes. Klik op **Volgende** en kijk wat er gebeurt als een programma in de vakjes van een ander schrijft.",
+    "intro": "Mag een programma in het geheugen van een ander schrijven? Je ziet twaalf vakjes werkgeheugen. Klik op **Start** en volg wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Welke vakjes zijn van Chat?",
@@ -77,10 +77,10 @@
     "component": "Keten",
     "slug": "app-en-besturingssysteem",
     "titel": "App en besturingssysteem",
-    "intro": "Je slaat een foto op. Je ziet drie lagen: de foto-app, het **besturingssysteem** en de opslag. De laag die iets zegt, kleurt geel; klik op **Volgende**.",
+    "intro": "Mag een app zelf een foto op de opslag zetten? Je ziet drie lagen onder elkaar. Klik op **Start** en kijk welke laag geel kleurt.",
     "opdrachten": [
       {
-        "vraag": "Mag de foto-app zelf bij de opslag? Voorspel het eerst en klik dan op **Volgende**.",
+        "vraag": "Mag de foto-app zelf bij de opslag? Voorspel het eerst en klik dan op **Start**.",
         "antwoord": "Nee. De app vraagt het besturingssysteem: 'Opslaan: foto.jpg'."
       },
       {
@@ -113,7 +113,7 @@
     "slug": "dbms-tussen-app-en-gegevens",
     "stappen": 5,
     "titel": "Het DBMS tussen app en gegevens",
-    "intro": "Een webshop bewaart zijn producten in een **database**. De app zoekt niet zelf in de bestanden: dat doet het **DBMS** (database management system). Klik op **Volgende** en volg de vraag omlaag en het antwoord omhoog.",
+    "intro": "Wie zoekt de gegevens van een webshop op? Een app vraagt naar een product in een database. Klik op **Start** en volg de vraag.",
     "begrippen": [
       {
         "term": "Database",

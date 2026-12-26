@@ -1,4 +1,4 @@
-# Lesplan E1.4: Het besturingssysteem
+# Lesplan E1.4: Wat doet het besturingssysteem?
 
 Muziek, Chat, Spel en Tekst willen allemaal tegelijk iets op het bord laten schrijven, en er is maar één stift. Het wordt een chaos. In de tweede ronde komt er een beheerder bij: die geeft beurten, wijst eigen vakjes toe en stopt een programma dat bij een ander naar binnen wil. Precies dat doet een besturingssysteem. Aan het eind kennen de leerlingen zijn vier taken en weten ze in welke laag het werkt.
 
@@ -10,8 +10,8 @@ Muziek, Chat, Spel en Tekst willen allemaal tegelijk iets op het bord laten schr
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.3 Ophalen en uitvoeren: de processor stap voor stap |
-| **Volgende les** | E1.5 Van broncode naar machinecode |
+| **Vorige les** | E1.3 Hoe een processor je programma uitvoert |
+| **Volgende les** | E1.5 Van Python-code naar machinecode |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), processor en geheugen (E1.2), ophalen, decoderen en uitvoeren van één instructie tegelijk (E1.3) |
 
 E1.3 eindigde met de vraag wie het delen van processor en geheugen regelt; daar begint deze les. Het pad door de lagen kent de klas al van Opslaan in E1.1; nieuw is waarom een app niet zelf bij de opslag mag. De woorden proces en scheduler gebruik je in de les niet; "proces" staat alleen in opdracht 4 en 6, met uitleg.
@@ -85,13 +85,7 @@ Zeg tot slide 6 niets over beurten of geheugenbeheer. Help met: "Waarom mocht Mu
 
 **Slide 12, 5 minuten.** Wat gebeurt er als je in een foto-app op Opslaan drukt? Laat voor klik 1 voorspellen: mag de app zelf bij de opslag? (duim omhoog of omlaag). Vraag bij elke klik: "Welke laag is aan de beurt?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De foto-app wil foto.jpg bewaren. Dat is de toepassingslaag. Maar de app mag niet zelf bij de opslag, dus hij vraagt het besturingssysteem." |
-| 2 | "Het besturingssysteem zit in de logische laag. Het controleert eerst: mag dit programma schrijven, is er plek, in welke map moet het?" |
-| 3 | "Pas als alles klopt, geeft het de opslag de opdracht: schrijf dit op blok 120. De opslag is de fysieke laag." |
-| 4 | "De opslag meldt: klaar. Het besturingssysteem onthoudt waar de foto staat." |
-| 5 | "Het besturingssysteem meldt aan de app: gelukt. Jij ziet Opgeslagen." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 5: "Waarom mag de app dat niet zelf?" Twee redenen: dan moet elke app elke soort opslag kennen, en apps zouden elkaars bestanden kunnen overschrijven, zoals Spel in ronde 2.
 
@@ -128,17 +122,17 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen.
+**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Havo: ongeveer 2, 4 en 3 minuten. Vwo: opdracht 2 ongeveer 3 en opdracht 5 ongeveer 6.
 
-De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 (havo) of 7.
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2 en 5, waarvan d en e thuis mogen (wie een controlevraag miste: ook opdracht 3). De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 (havo) of 7. Huiswerk is opdracht 4, voor vwo ook de rest van 5 en opdracht 6, samen ongeveer 15 minuten. Wie thuis geen computer heeft, doet ze op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke taak is dit? | samen, 5 en 6 in de les | samen |
 | 2 | Wie heeft de processor? | in de les | in de les |
-| 3 | Een liedje door de lagen | in de les | in de les |
+| 3 | Een liedje door de lagen | in de les | overslaan |
 | 4 | Kijk in Taakbeheer | huiswerk | huiswerk |
-| 5 | Hoe lang duurt een beurt? | extra | in de les |
+| 5 | Hoe lang duurt een beurt? | extra | in de les, d en e mogen thuis |
 | 6 | Jouw programma is een proces (Python) | extra | huiswerk |
 | 7 | Het DBMS | extra | extra |
 
@@ -176,8 +170,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling; deel het pas uit bij slide 17.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Een bord met een raster van 12 genummerde vakjes (3 rijen van 4) en een stift voor de processor.
 - Spelkaartjes, afgedrukt of met de hand geschreven:
 
