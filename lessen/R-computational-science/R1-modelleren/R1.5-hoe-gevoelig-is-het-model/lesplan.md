@@ -86,12 +86,7 @@ Helpende vragen: "Waarom is de uitkomst bij start niet ook 10% hoger?" en "Wat v
 
 **Slide 7, 5 minuten.** Eén klik per stap. Zeg de waarden hardop (656, 775, 18,2).
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst draai ik het model met de gemeten waarden. Dat is mijn basis: 656." |
-| 2 | "Nu maak ik alleen de groei 10% hoger: 0,55. De rest laat ik precies zo, anders weet ik niet wat welk effect deed." |
-| 3 | "Hoeveel meer is het? Het verschil delen door de basis, keer 100. Door de basis, want ik vergelijk met waar ik begon." |
-| 4 | "Afgerond op één decimaal: 18,2. Groei 10% hoger geeft 18,2% meer algen." |
+De zinnen per klik staan in de notities.
 
 Laat de klas daarna de drie stappen zelf zeggen: verander één ding, draai opnieuw, deel het verschil door de basis. Vraag op het wisbordje: "Een model geeft met de gewone waarden 400, en met 10% hogere groei 460. Is 460 de basis, ja of nee?" (controle 1). Haakt iemand af, laat dan de balk van slide 4 zien en ga een klik terug.
 
@@ -103,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Gewone waarden geven 400, 10% hogere groei geeft 460. Is 460 de basis, ja of nee? | Nee | 1 | Zeg: de basis is altijd de uitkomst met de onveranderde waarden (400) |
 | 2 | 8 | Groei van 200 naar 230: hoeveel procent? | A (15%) | 1 | Voorbeeld op het bord: van 100 naar 120 |
-| 3 | 10 | Eén instelling nauwkeuriger meten voor dag 12? | B (groei) | 2 | Terug naar slide 4, klik 4 |
+| 3 | 10 | Ander model: a +2%, b −9%, c +6%. Welke meet je nauwkeuriger? | B (b) | 2 | Terug naar slide 9: de grootte telt |
 | 4 | 13 | Voorspelling voor dag 60: wat meet je goed? | C (maximum) | 2 | Zet dag 5 en dag 30 naast elkaar |
 | 5 | 15 | Maximum 900 tot 1100: bereik op dag 30? | D (900 tot 1100) | 3 | Slide 14, terug tot klik 3 |
 | 6 | 16 | Opdracht 1c: percentage van vertrek, en de volgorde | −7,3%; groei, start, vertrek | 1 en 2 | Doe opdracht 1c samen |
@@ -112,7 +107,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, ja: de leerling verwart de basis met de nieuwe uitkomst na het veranderen van een instelling.
 - Moment 2, B (30%): niet door de basis gedeeld. C (30): het verschil in plaats van een percentage. D (115%): nieuw gedeeld door oud.
-- Moment 3, A (start): denkt dat het begin het meest telt omdat het eerst komt. C (maximum): kiest het grootste getal. D: denkt dat elke fout even zwaar telt.
+- Moment 3, A (a): neemt de eerste. C (c): vergelijkt met het min-teken erbij. D: denkt dat elke fout even zwaar telt.
 - Moment 4, B (groei): neemt het antwoord van dag 12 over. D: alles even zwaar.
 - Moment 5, A (0 tot 1100): een bereik dat niets zegt. B (precies 1000): geen bereik. C (656 tot 1000): rekent met dag 12.
 - Moment 6: wie deelt door 2974 gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, heeft de volgorde goed maar de richting niet.
@@ -139,8 +134,9 @@ De slide geeft de route: basis maakt opdracht 2 en 3, verdieping opdracht 2, 4 e
 | 4 | 1%, 10% en 50% hoger | extra | in de les |
 | 5 | Twee instellingen tegelijk | niet | begin in de les, rest thuis |
 | 6 | Een kleine fout die groot wordt | huiswerk (15 min) | huiswerk (15 min) |
+| 7 | Blijft klein ook klein? | extra | extra |
 
-Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 25 minuten. De computer opstarten telt mee in de tijd.
+Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 25 minuten. Wie thuis geen computer heeft, maakt opdracht 6 op school. Vastgelopen? Achter op het werkblad staan hints. De computer opstarten telt mee in de tijd.
 
 Loop eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 
@@ -180,7 +176,7 @@ Deze les is alleen voor vwo. Binnen vwo zijn er twee routes:
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 16, na de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 2 tot en met 6.
 - Het algenmodel en het app-model zijn bedoeld om mee te rekenen; het zijn geen metingen.
