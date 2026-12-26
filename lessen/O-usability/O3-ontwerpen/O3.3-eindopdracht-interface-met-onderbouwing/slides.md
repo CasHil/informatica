@@ -261,5 +261,5 @@ Uitslag bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Gegeven voor vraag 1: de uitslag was 2 van 2 testers vonden Boek zonder te zoeken. Vraag 1 toetst doel 1 (een onderbouwing in drie zinnen: de keuze, het model in eigen woorden, de verwachting met uitslag). Vraag 2 toetst doel 2 (de verwachting klopt niet: wat zegt dat over model of ontwerp, wat verander je). Vraag 3 toetst doel 3 (geen percentage, geen andere gebruikers, alleen deze twee personen; een volgende test met meer testers of een meting). Vraag 4 is een reflectie op het hele thema O.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan neem ik in de gesprekken voor het cijfer eerst de uitgewerkte onderbouwing door. Dit is de laatste les van thema O: wat leerlingen bij vraag 4 meenemen, noteer ik voor mezelf.
-Vooruitblik: dit thema is klaar. De vwo-lessen O2.4 (twee versies vergelijken) en O1.5 (mentale modellen) staan apart; wie ze niet krijgt, mist niets voor de eindopdracht.
+Vooruitblik: dit thema is klaar. De vwo-lessen O2.4 (twee ontwerpen vergelijken) en O1.5 (mentale modellen) staan apart; wie ze niet krijgt, mist niets voor de eindopdracht.
 -->
