@@ -386,7 +386,7 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | --- | --- | --- |
 | Q1.1 | [Elke techniek heeft winnaars en verliezers](lessen/Q-maatschappij/Q1-impact/Q1.1-winnaars-en-verliezers/lesplan.md) | hv |
 | Q1.2 | [Werk, economie en automatisering](lessen/Q-maatschappij/Q1-impact/Q1.2-werk-economie-en-automatisering/lesplan.md) | hv |
-| Q1.3 | [Nieuws, bubbels en democratie](lessen/Q-maatschappij/Q1-impact/Q1.3-nieuws-bubbels-en-democratie/lesplan.md) | hv |
+| Q1.3 | [Nieuws, filterbubbels en democratie](lessen/Q-maatschappij/Q1-impact/Q1.3-nieuws-bubbels-en-democratie/lesplan.md) | hv |
 | Q1.4 | [Voorspellen: wat doet deze techniek over tien jaar?](lessen/Q-maatschappij/Q1-impact/Q1.4-voorspellen-over-tien-jaar/lesplan.md) | hv |
 | Q2.1 | [Van wie is het? Auteursrecht en licenties](lessen/Q-maatschappij/Q2-recht/Q2.1-van-wie-is-het/lesplan.md) | hv |
 | Q2.2 | [Wat mag wel en niet: computercriminaliteit en aansprakelijkheid](lessen/Q-maatschappij/Q2-recht/Q2.2-wat-mag-wel-en-niet/lesplan.md) | hv |
