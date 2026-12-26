@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je schrijft een programma zo op dat een ander het snel snapt.
+
 > **De vijf vragen voor leesbare code.**
 >
 > 1. Kan ik bij elke naam zeggen wat het is, zonder de rest te lezen? Een variabele zegt wat erin zit; een functie begint met een werkwoord.
@@ -56,11 +58,27 @@ Dit programma telt hoeveel mensen 18 jaar of ouder zijn. Het print `3`.
 
 Nieuwe naam: ............................................
 
-**c.** Welk getal in dit programma heeft een betekenis? Schrijf de regel op die er een constante van maakt.
+**c.** Zoek het getal met een betekenis. Schrijf de regel op die er een constante van maakt.
 
 ............................................................
 
 **d.** Schrijf het hele programma opnieuw op, met je nieuwe namen en in de vaste opbouw. Zet boven de functie één zin commentaar.
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
 
 **e.** Wat moet je programma printen?  ..............
 
@@ -77,9 +95,15 @@ Nieuwe naam: ............................................
 | 5 | `# hier begint de lus`<br>`for cijfer in cijfers:` | | |
 | 6 | `# de kassa kent geen halve centen`<br>`bedrag = round(bedrag, 2)` | | |
 
-**b.** Bij nummer 2 kan het ook zonder commentaar. Hoe?
+**b.** Nummer 2 kan ook zonder commentaar. Schrijf de regels code op die dat doen.
+
+............................................................................
+
+............................................................................
 
 **c.** Leg uit waarom fout commentaar erger is dan geen commentaar.
+
+............................................................................
 
 ## Opdracht 3: de fietsverhuur
 
@@ -116,7 +140,9 @@ print(h(7, False))
 
 **d.** Zet boven de functie één zin commentaar die zegt wat de functie doet. Zet bij de helm één regel commentaar die zegt wat je niet aan de code ziet.
 
-**e.** De dagprijs wordt 10 euro. Hoeveel regels moet je veranderen? En wat print het programma dan? Voorspel eerst en voer daarna uit.
+**e.** De dagprijs wordt 10 euro. Schrijf eerst op hoeveel regels je moet veranderen en wat het programma dan print. Voer daarna uit.
+
+............................................................................
 
 ## Opdracht 4: de randen van leesbaar (vwo)
 
@@ -128,15 +154,25 @@ def bereken_huur(dagen, met_helm):
     totaal = dagen * DAGPRIJS
 ```
 
-**a.** Maak van het commentaar boven je functie uit opdracht 3 een docstring. Zet onderaan `help(bereken_huur)` en voer uit. Wat laat Python zien?
+**a.** Maak van het commentaar boven je functie uit opdracht 3 een docstring. Zet onderaan `help(bereken_huur)` en voer uit. Schrijf op wat Python laat zien.
 
-**b.** Wat is dus het verschil tussen een docstring en commentaar achter een `#`?
+............................................................................
+
+**b.** Schrijf op wat het verschil is tussen een docstring en commentaar achter een `#`.
+
+............................................................................
 
 **c.** In `k` zit `True` of `False`. Welke naam is het best: `helm`, `met_helm` of `helm_ja_nee`? Lees `if ...:` hardop met elke naam en leg je keuze uit.
 
-**d.** Iemand schrijft `totaal = dagen * DAGPRIJS` en zet tien regels later het gemiddelde per dag in hetzelfde vakje `totaal`. Wat is erger: een naam van één letter, of een naam die niet klopt? Leg uit.
+............................................................................
 
-**e.** Zet onder je constanten de regel `DAGPRIJS = 12` en voer uit. Geeft Python een foutmelding? Wat betekenen de hoofdletters dus wel, en wat niet?
+**d.** Iemand schrijft `totaal = dagen * DAGPRIJS` en zet tien regels later het gemiddelde per dag in hetzelfde vakje `totaal`. Leg uit wat erger is: een naam van één letter of een naam die niet klopt.
+
+............................................................................
+
+**e.** Zet onder je constanten de regel `DAGPRIJS = 12` en voer uit. Schrijf op of Python een foutmelding geeft, en wat de hoofdletters dus wel en niet doen.
+
+............................................................................
 
 ## Opdracht 5: knap de quiz op
 
@@ -175,14 +211,39 @@ print(c(p, len(q)))
 | `q` | | |
 | `p` | | |
 
-**b.** Welk getal heeft een betekenis? Schrijf de regel met de constante op.
+**b.** Zoek het getal met een betekenis. Schrijf de regel met de constante op.
+
+............................................................................
 
 **c.** Schrijf boven elke functie één zin commentaar die zegt wat de functie doet.
 
-**d.** Schrijf het hele programma opnieuw, op papier of op de computer. Loop daarna de vijf vragen na.
+............................................................................
 
-## Opdracht 6: je eigen cijferrapport (extra)
+............................................................................
 
-**a.** Open je cijferrapport van D1.19. Er staan drie getallen met een betekenis in. Welke?
+**d.** Schrijf het hele programma opnieuw, op een los blaadje of op de computer. Loop daarna de vijf vragen na.
 
-**b.** Knap het programma op met de vijf vragen. Voer na elke verandering uit.
+## Opdracht 6: netjes en toch fout (extra)
+
+**a.** Schrijf een functie die de vragen 1 tot en met 4 haalt, maar een lezer toch op het verkeerde been zet. Laat een klasgenoot voorspellen wat eruit komt en voer dan uit.
+
+**b.** Bedenk een zesde vraag voor het lijstje bovenaan die zo'n fout wel vindt.
+
+............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk waar elk vakje zijn waarde krijgt. Wat zit erin?
+- **Opdracht 1, hint 2.** `p` is een lijst met getallen die met 18 worden vergeleken. Wat stellen die getallen voor?
+- **Opdracht 2, hint 1.** Lees eerst alleen de code. Weet je door het commentaar daarna iets nieuws?
+- **Opdracht 2, hint 2.** Reken bij elk getal na of het commentaar klopt met de code.
+- **Opdracht 3, hint 1.** Zoek elk getal en elke letter terug in de tekst boven de code.
+- **Opdracht 3, hint 2.** De 9 is de prijs van een dag. Een goede naam is `DAGPRIJS`.
+- **Opdracht 4, hint 1.** Bij a: de docstring komt op de eerste regel onder `def`, ingesprongen.
+- **Opdracht 4, hint 2.** Bij c: welke naam klinkt na `if` als een gewone zin?
+- **Opdracht 5, hint 1.** Begin bij de onderste vier regels. Wat gaat er in `a`, en wat komt eruit?
+- **Opdracht 5, hint 2.** `x` is één vraag uit de lijst `v`. Hoe heten ze dan?
+- **Opdracht 6, hint 1.** Kan een functienaam iets anders beloven dan de functie doet?
+- **Opdracht 6, hint 2.** Begin met `def bereken_prijs_met_korting(prijs):`. Wat kun je teruggeven dat niet klopt?

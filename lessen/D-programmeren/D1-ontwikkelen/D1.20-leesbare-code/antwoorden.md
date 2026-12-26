@@ -230,9 +230,21 @@ Let op: de teksten `"tekst"` en `"antwoord"` tussen de rechte haken zijn geen na
 
 ## Opdracht 6
 
-**a.** (T2) De drie getallen met een betekenis in het cijferrapport: 5.5 (de grens voor een onvoldoende), 6 (het gemiddelde dat je nodig hebt) en 2 (het aantal onvoldoendes dat mag). Bijvoorbeeld `ONVOLDOENDE_ONDER = 5.5`, `GEMIDDELDE_VOOR_OVER = 6` en `MAX_ONVOLDOENDES = 2`.
+**a.** (I) Eén mogelijke functie:
 
-**b.** (T2) Het programma moet daarna nog steeds `Gemiddelde: 6.2`, `Onvoldoendes: 2` en `Over` printen.
+```python
+KORTING = 0.2
+
+# Geeft de prijs na korting terug, in euro's.
+def bereken_prijs_met_korting(prijs):
+    return prijs * KORTING
+
+print(bereken_prijs_met_korting(10))
+```
+
+Een lezer verwacht `8.0`, maar er komt `2.0` uit: de functie geeft de korting terug, niet de prijs na korting. Goed is elke functie waarbij namen en commentaar iets beloven wat de code niet doet.
+
+**b.** (I) Bijvoorbeeld: "Doet de code wat de naam en het commentaar beloven? Test met een invoer waarvan je de uitkomst al weet." Vraag 5 vergelijkt alleen met de oude uitvoer, en die kan zelf al fout zijn.
 
 ## Controlemomenten in de les
 
