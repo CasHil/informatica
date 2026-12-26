@@ -123,16 +123,18 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 9 minuten.** Begin pas als moment 4 goed ging; doe anders eerst opdracht 2a en de eerste twee rijen van 2b klassikaal. De eerste twee minuten werkt iedereen alleen. Eerst verwacht invullen, dan pas uitvoeren.
 
+Dit moet in de les af. Havo: 2a tot en met 2e. Vwo: 4a tot en met 4c.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 2 | Verzendkosten: testtabel, de fout vinden en herstellen | in de les | in de les |
+| 2 | Verzendkosten: testtabel, de fout vinden en herstellen | in de les | 2a tot en met 2e huiswerk |
 | 3a | Voorspellen wat vier asserts doen | in de les | huiswerk |
 | 3b tot en met 3d | De asserts uitvoeren en aanvullen | huiswerk | huiswerk |
-| 4 | Randen bij een lijst, en een gat in de eis | extra | 4a tot en met 4c in de les, rest thuis |
+| 4 | Randen bij een lijst, en een gat in de eis | extra | 4a tot en met 4d in de les, rest thuis |
 | 5 | Tekst die geen getal is | extra | huiswerk |
 | 6 | Een test die liegt, en tests voor je eigen functie | extra | extra |
 
-Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 25 minuten, met een computer. Wie thuis geen computer heeft, volgt de code met de hand en schrijft op wat er zou verschijnen.
+Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 30 minuten, met een computer. Wie thuis geen computer heeft, volgt de code met de hand en schrijft op wat er zou verschijnen.
 
 Loop eerst langs wie bij moment 4 aan één kant van de grens bleef. Vraag: "Waar slaat de uitkomst om?", "Welke waarde ligt er net naast?" en "Heb je verwacht ingevuld voordat je de code las?"
 
@@ -151,7 +153,7 @@ Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het pa
 ## Differentiatie havo/vwo
 
 - **Havo:** testgevallen kiezen bij een eis met getallen, de testtabel invullen en asserts lezen (opdracht 2 en 3a). Zelf asserts schrijven gebeurt thuis (3b tot en met 3d).
-- **Vwo:** kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 5: invoer die geen getal is.
+- **Vwo:** kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 2 en opdracht 5: invoer die geen getal is.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** opdracht 1 nog een keer met de getallenlijn erbij; bij opdracht 2 eerst alleen 2a en 2b.
 

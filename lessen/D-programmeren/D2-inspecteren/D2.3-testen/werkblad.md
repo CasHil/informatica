@@ -33,7 +33,7 @@ De eis voor de functie `oordeel(cijfer)`:
 
 > **Zo kies je testgevallen.** Een **testgeval** is één invoer met de uitkomst die je verwacht. Je kiest drie soorten:
 >
-> - **gewoon**: een waarde midden in een stuk;
+> - **gewoon**: een waarde midden in een stuk van de getallenlijn;
 > - **rand**: een waarde op een grens, en de waarde er vlak naast aan de andere kant;
 > - **ongeldig**: een waarde die volgens de eis niet mag.
 >
@@ -65,7 +65,7 @@ De getallenlijn helpt. De functie rekent met halve punten, dus naast 5,5 ligt 5.
 
 **b.** Welke rij vangt de fout van versie C? Rij ........
 
-**c.** Twee van je randwaarden zijn ook ongeldige invoer. Welke twee? ........ en ........
+**c.** Bij de grens 1 en bij de grens 10 is één van je twee waarden ook ongeldig. Welke waarden zijn dat? ........ en ........
 
 ## Opdracht 2: test de verzendkosten
 

@@ -71,6 +71,7 @@ Als het stokt: "Jullie testen steeds cijfers waar je zeker van bent. Waar zou de
 Iemand noemt 5,5. Klik: verwacht voldoende, gekregen onvoldoende. De fout zit precies op de grens (de schrijver typte > waar >= moest).
 Dan "Toon de grenzen": de lijn bestaat uit vier stukken. "Waar zou jij nog meer testen?" Laat 1, 10 en 0 noemen, maar test ze nog niet: dat komt op slide 13.
 De klas let op welke cijfers de fout vinden: midden in een stuk of op de grens.
+Iedereen schrijft eerst stil één test op. Noemt iemand meteen 5,5: "Bewaar hem." Laat eerst drie gewone tests slagen.
 Voor ik doorga verklaart een leerling in eigen woorden waar je fouten vindt.
 -->
 
@@ -111,7 +112,7 @@ Waarom dit ertoe doet: een programma dat bij jouw ene voorbeeld werkt, is nog ni
 
 | Soort | Wat is het? | Bij oordeel |
 | --- | --- | --- |
-| Gewoon | een waarde midden in een stuk | 7 en 3 |
+| Gewoon | een waarde midden in een stuk van de getallenlijn | 7 en 3 |
 | Rand | op een grens, en er vlak naast | 5,5 en 5 |
 | Ongeldig | een waarde die niet mag | 0 en 11 |
 
@@ -242,6 +243,7 @@ Vóór klik 1: "Regel 11 en 12 kloppen volgens mijn tabel. Wat gebeurt er bij re
 Dit is een melding van de soort uitvoeringsfout (D2.2), maar ik heb hem zelf besteld.
 Klik 2: "Ik herstel de functie en voer opnieuw uit. Nu komen alle drie de regels voorbij en zie ik alleen mijn eigen print." Zonder die print zie je bij succes helemaal niets.
 Het voordeel boven de tabel: deze tests bewaar ik, en na elke verandering voer ik ze in één keer opnieuw uit. In het practicum (D1.24) deed je na een uitbreiding alle tests met de hand opnieuw; dit is hetzelfde, maar de computer doet het.
+Vraagt iemand naar de code: regel 6 is elif leeftijd > 65: en moet >= 65 zijn. De hele functie staat bij de antwoorden.
 Niet in deze les: een tekst achter de assert, testbibliotheken zoals pytest, en tests in een apart bestand.
 -->
 
@@ -259,6 +261,8 @@ assert helft(8) == 4
 assert helft(7) == 3.5
 print("Klaar")
 ```
+
+`//` deelt en laat alles achter de komma weg.
 
 <Keuze :opties="['AssertionError op regel 5', 'Er komt alleen Klaar', 'True, False, Klaar', 'AssertionError op regel 4']" :goed="0" />
 
@@ -283,7 +287,7 @@ De eis is dezelfde als bij het ontdekken. Versie B en C hebben elk een andere fo
 Rij 1 (gewoon) vul ik op het bord in, de klas zegt voor (ik doe). Rij 2 en de twee randgevallen bij 5,5 in tweetallen (wij doen). De rest alleen (jij doet): de randen bij 10 en bij 1. De buitenste waarde van die paren is meteen een ongeldige invoer.
 CONTROLE 4 op het wisbordje: "Schrijf je randgevallen bij de bovenste grens op, elk met wat je verwacht." Goed: 10 met voldoende, en 10,5 (of 11) met ongeldig.
 Wie 9 en 10 schrijft, blijft aan één kant van de grens. Wie bij 10 ongeldig verwacht, leest "boven de 10" als "vanaf 10".
-Dan pas de demo: ik test de waarden die de klas noemt. De klas let op welke rij van de eigen tabel de fout vindt. Versie B: 10 geeft ongeldig. "Welke tabel had deze fout gevonden?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
+Dan pas de demo: ik test de waarden die de klas noemt. Na de eerste fout vraag ik: "Je vindt één fout. Ben je klaar?" Nee: voer ook de rest van je tabel uit. De klas let op welke rij van de eigen tabel de fout vindt. Versie B: 10 geeft ongeldig. "Welke tabel had deze fout gevonden?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
 Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aan en wijzen we samen bij elke grens het paar aan voordat ik de versies test.
 -->
 
@@ -292,22 +296,22 @@ Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aa
 # Nu jij: kies zelf je testgevallen
 
 - Havo: opdracht 2, dan 3a
-- Vwo: opdracht 2, dan 4a t/m 4c
+- Vwo: 4a tot en met 4d
 - Eerste twee minuten: geen hulp
 - Vast? Lees een hint, dan je buur
 
 Eerst verwacht invullen. Klaar? Opdracht 6.
 
-Thuis havo: 3b, 3c en 3d. Thuis vwo: 3, 5 en de rest van 4.
+Thuis havo: 3b, 3c en 3d. Thuis vwo: 2a tot en met 2e, 3b, 3c, 5 en de rest van 4.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2a en de eerste twee rijen van 2b samen.
-Ik zeg de zes punten: wat (de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route; wie bij controle 4 een fout antwoord had, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 aan één kant van de grens bleven.
 Mijn vaste vragen over de taak: "Waar slaat de uitkomst om?" "Welke waarde ligt er net naast?" "Heb je verwacht ingevuld voor je de code las?" Over de aanpak: "Hoe weet je dat je de grens goed hebt gekozen?"
-Huiswerk: havo opdracht 3b, 3c en 3d; vwo opdracht 3, opdracht 5 en 4d tot en met 4f. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 3b, 3c en 3d; vwo opdracht 2a tot en met 2e, 3b, 3c, 5 en de rest van 4. Klaar? Opdracht 6.
 -->
 
 ---
