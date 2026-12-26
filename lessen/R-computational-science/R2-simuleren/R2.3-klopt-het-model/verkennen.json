@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "gemiddelde-afwijking",
     "titel": "Gemiddelde afwijking",
-    "intro": "Een kop thee van 90 graden koelt af in een kamer van 20 graden. De punten zijn metingen, de lijnen twee modellen met een andere factor: A (donker) en B (geel). Klik op **Volgende** om te zien hoe ver elk model ernaast zit.",
+    "intro": "Welk model past beter bij de metingen? De punten zijn metingen van thee, de lijnen zijn model A (donker) en B (geel). Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Factor",
@@ -42,7 +42,7 @@
     "dia": 11,
     "slug": "de-beste-factor-zoeken",
     "titel": "De beste factor zoeken",
-    "intro": "De punten zijn metingen van een kop thee die afkoelt. Klik op **Volgende** om steeds een andere factor te proberen. Onder de grafiek staat de **gemiddelde afwijking**: hoeveel graden het model gemiddeld naast de metingen zit.",
+    "intro": "Welke factor past het best bij de thee? Klik op **Start** en daarna op **Volgende**. Onder de grafiek staat hoeveel graden het model gemiddeld ernaast zit.",
     "begrippen": [
       {
         "term": "Factor",
@@ -82,7 +82,7 @@
     "dia": 13,
     "slug": "afstellen-en-toetsen",
     "titel": "Afstellen en toetsen",
-    "intro": "Een model past altijd goed op de metingen waarmee je het hebt afgesteld. Daarom stel je de factor af op de eerste metingen en toets je hem op de rest. Klik op **Volgende**; donkere punten tellen mee, lichte niet.",
+    "intro": "Past een model ook bij metingen die het niet kent? Klik op **Start** en daarna op **Volgende**. Donkere punten tellen mee, lichte niet.",
     "begrippen": [
       {
         "term": "Afstellen",
@@ -119,7 +119,7 @@
     "dia": 15,
     "slug": "een-factor-voor-een-ander-glas",
     "titel": "Een factor voor een ander glas",
-    "intro": "Dezelfde thee, nu in een glas. Klik op **Volgende**: eerst zie je factor 0,028, die bij een mok paste, daarna een tweede factor.",
+    "intro": "Past de factor van de mok ook bij een glas? Klik op **Start** en daarna op **Volgende**. Je ziet dezelfde thee, nu in een glas.",
     "begrippen": [
       {
         "term": "Factor",
@@ -151,7 +151,7 @@
     "component": "CodeSpoor",
     "slug": "afwijking-uitrekenen-in-python",
     "titel": "Afwijking uitrekenen in Python",
-    "intro": "De computer rekent de gemiddelde afwijking uit met een lus: per meting het verschil, dat zonder plus of min bij het totaal komt, en aan het eind delen door het aantal. Hier zijn het vier metingen. Klik op **Volgende** om de computer regel voor regel te volgen.",
+    "intro": "Hoe rekent de computer de gemiddelde afwijking uit? Het programma gebruikt vier metingen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Lijst en index",
