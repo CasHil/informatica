@@ -1,4 +1,4 @@
-# Lesplan D2.3: Testen, testgevallen en randen
+# Lesplan D2.3: Je programma testen
 
 Een functie krijgt drie tests en alle drie kloppen. Is de functie goed? De meesten zeggen ja, tot de klas zelf cijfers mag proberen en er toch een fout in blijkt te zitten, precies op de grens tussen voldoende en onvoldoende. De leerlingen kiezen daarna gewone gevallen, randgevallen en ongeldige invoer. Ze maken een testtabel en laten de computer nakijken met `assert`.
 
@@ -10,8 +10,8 @@ Een functie krijgt drie tests en alle drie kloppen. Is de functie goed? De meest
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.2 Debuggen: soorten fouten en een aanpak |
-| **Volgende les** | D2.4 Andermans code aanpassen |
+| **Vorige les** | D2.2 Debuggen: fouten in code vinden |
+| **Volgende les** | D2.4 De code van iemand anders aanpassen |
 | **Voorkennis** | een test met een invoer en een verwachte uitkomst, voor elke tak één (D1.9); een functie los testen (D1.19); een gewoon geval en een randgeval, vóór het uitvoeren opgeschreven (D1.23); na een verandering alle tests opnieuw doen (D1.24); `==`, `>` en `>=` geven `True` of `False` (D1.5); `//` (D1.4); de drie soorten fouten, verwacht en gekregen (D2.2); sporen (D2.1) |
 
 ## Leerdoelen
@@ -76,7 +76,7 @@ Vraag daarna: "Hoe kom je er dan achter?" Je moet zelf weten wat eruit hoort te 
 
 **Slide 7, 2 minuten.** De drie soorten. Laat de klas bij `oordeel` de grenzen tellen en bij elke grens het paar noemen. Noem opdracht 5 voor tekst waar een getal hoort.
 
-**Verbinding:** een test is het naspelen uit D2.2, met een verwachte uitkomst. De `assert` op slide 11 is het opnieuw testen uit D1.24, maar dan door de computer.
+**Verbinding:** een test is het naspelen uit de les over debuggen (D2.2), met een verwachte uitkomst. De `assert` op slide 11 is het opnieuw testen uit het practicum (D1.24), maar dan door de computer.
 
 ## Voordoen (hardop denken)
 
@@ -84,25 +84,11 @@ Kan de klas een rij niet voorzeggen, ga dan een klik terug en laat een leerling 
 
 **Slide 9, 7 minuten.** De eis van `tarief(leeftijd)` in vier regels; de code staat er niet bij. Stel jezelf steeds dezelfde drie vragen: "Welke stukken zijn er?", "Waar liggen de grenzen?" en "Wat mag niet?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik lees de code niet. Ik lees de eis." |
-| 1 | "Drie groepen, dus drie gewone waarden: 8, 30 en 70. Ik verwacht kind, volwassene, senior." |
-| 2 | "Waar houdt kind op? Bij 11. Volwassene begint bij 12. Aan elke kant één." |
-| 3 | "De tweede grens: 64 is nog volwassene, 65 is senior." |
-| 4 | "Wat mag niet? Een leeftijd onder de 0: ongeldig." |
-| vóór 5 | "Verwacht is vol en ik heb nog niets uitgevoerd. Wie durft te zeggen dat alle negen kloppen?" |
-| 5 | "Acht kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand." |
-| na 5 | "Had ik verwacht pas na het uitvoeren ingevuld, dan had ik deze fout goedgekeurd." |
+De zinnen staan op de slide, de vragen vóór een klik in de notities.
 
 **Slide 11, 4 minuten.** Drie rijen van de tabel als code, onder de functie. De functie staat op regel 1 tot en met 9, dus de asserts beginnen bij regel 11.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "assert betekent: ik beweer dat dit waar is. Is het waar, dan gebeurt er niets. Geen nieuws is goed nieuws." |
-| vóór 1 | "Regel 11 en 12 kloppen. Wat gebeurt er bij regel 13?" |
-| 1 | "Niet waar: het programma stopt met een AssertionError op regel 13. De print komt niet meer." |
-| 2 | "Ik herstel de functie en voer opnieuw uit. Nu zie ik alleen mijn print. Deze tests bewaar ik." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -137,16 +123,18 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 9 minuten.** Begin pas als moment 4 goed ging; doe anders eerst opdracht 2a en de eerste twee rijen van 2b klassikaal. De eerste twee minuten werkt iedereen alleen. Eerst verwacht invullen, dan pas uitvoeren.
 
+Dit moet in de les af. Havo: 2a tot en met 2e. Vwo: 4a tot en met 4c.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 2 | Verzendkosten: testtabel, de fout vinden en herstellen | in de les | in de les |
+| 2 | Verzendkosten: testtabel, de fout vinden en herstellen | in de les | 2a tot en met 2e huiswerk |
 | 3a | Voorspellen wat vier asserts doen | in de les | huiswerk |
-| 3b tot en met 3d | De asserts uitvoeren en aanvullen | huiswerk | huiswerk |
-| 4 | Randen bij een lijst, en een gat in de eis | extra | 4a tot en met 4c in de les, rest thuis |
+| 3b tot en met 3d | De asserts uitvoeren en aanvullen | huiswerk | 3b en 3c huiswerk |
+| 4 | Randen bij een lijst, en een gat in de eis | extra | 4a tot en met 4d in de les, rest thuis |
 | 5 | Tekst die geen getal is | extra | huiswerk |
 | 6 | Een test die liegt, en tests voor je eigen functie | extra | extra |
 
-Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 25 minuten, met een computer. Opdracht 2 en 4 kunnen op papier: de leerling spoort de code om "gekregen" te vinden.
+Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 30 minuten, met een computer. Wie thuis geen computer heeft, volgt de code met de hand en schrijft op wat er zou verschijnen.
 
 Loop eerst langs wie bij moment 4 aan één kant van de grens bleef. Vraag: "Waar slaat de uitkomst om?", "Welke waarde ligt er net naast?" en "Heb je verwacht ingevuld voordat je de code las?"
 
@@ -158,14 +146,14 @@ Loop eerst langs wie bij moment 4 aan één kant van de grens bleef. Vraag: "Waa
 2. Wat verwacht je bij elk van de drie? (doel 2: `True`, `True`, `False`)
 3. Schrijf één randgeval op als assert. (doel 3: `assert mag_erin(120) == True`)
 
-Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het paar zit er nog niet in. Is minder dan 80% goed bij vraag 1, begin D2.4 met één eis waarbij de klas het paar op het wisbordje schrijft. Is minder dan 80% goed bij vraag 3, laat de klas daar eerst bij één rij voorspellen wat de `assert` doet.
+Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het paar zit er nog niet in. Is minder dan 80% goed bij vraag 1, begin de volgende les (D2.4) met één eis waarbij de klas het paar op het wisbordje schrijft. Is minder dan 80% goed bij vraag 3, laat de klas daar eerst bij één rij voorspellen wat de `assert` doet.
 
 **Slide 16, 1 minuut.** "Lezen, fouten zoeken en testen kun je nu alle drie. In D2.4 heb je ze samen nodig, bij code die iemand anders schreef."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** testgevallen kiezen bij een eis met getallen, de testtabel invullen en asserts lezen (opdracht 2 en 3a). Zelf asserts schrijven gebeurt thuis (3b tot en met 3d).
-- **Vwo:** kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 5: invoer die geen getal is.
+- **Vwo:** kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 2 en opdracht 5: invoer die geen getal is.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** opdracht 1 nog een keer met de getallenlijn erbij; bij opdracht 2 eerst alleen 2a en 2b.
 
@@ -188,8 +176,8 @@ Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het pa
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes.
 - Computers met Python 3 zijn handig bij opdracht 3 en 5, maar niet nodig in de les.
-- Slide 4 en 13 zijn interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist.
+- Slide 4 en 13 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist.
 - Slide 9 is een animatie. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De foutmelding op slide 11 en in opdracht 3 is die van Python 3.11 en nieuwer (nagelopen met 3.11 en 3.13 op 6 december 2026). Op 3.10 en ouder ontbreken de dakjes onder de assert. Een `AssertionError` heeft geen tekst achter de naam; dat hoort zo.

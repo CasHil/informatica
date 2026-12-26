@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D2.3 Testen"
+title: "D2.3 Je programma testen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
 ---
 
-# Testen
+# Je programma testen
 
-Testgevallen en randen
+Alle tests kloppen. Is je programma dan goed?
 
 <!--
-VOORAF. Les D2.3. Vorige les: debuggen (D2.2). Volgende les: andermans code aanpassen (D2.4).
+VOORAF. Les D2.3. Vorige les: debuggen (D2.2). Volgende les: de code van iemand anders aanpassen (D2.4).
 Lees vooraf de exit-tickets van D2.2, vraag 3: schreven veel leerlingen "de code doorlezen" of "het vragen", dan herhaal ik bij de ophaalvraag ook de eerste twee stappen (naspelen en inperken).
 Klaarleggen: wisbordjes en stiften, werkblad D2.3 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) zijn handig bij opdracht 3, maar de les kan op papier.
 Slide 4 en 13 zijn interactief: bedien ze in het venster dat de klas ziet.
@@ -31,7 +31,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.2: de drie soorten fouten.
 Iedereen schrijft een letter en houdt hem op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is C: het programma loopt tot het eind en doet iets anders dan je bedoelde.
 Wie A of B kiest, haalt de soorten door elkaar: die twee geven altijd een melding. Wie D kiest, gelooft een programma dat geen melding geeft.
-Dit blijft een uitlegvraag over soorten fouten. Daarachter een traceervraag, mondeling, uit D1.5 (een eerdere unit): ik schrijf leeftijd = 12 en if leeftijd < 12: print("kind") met else: print("volwassene") op het bord. "Wat print dit?" Antwoord: volwassene, want 12 is niet kleiner dan 12. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Daarna stel ik mondeling een traceervraag over if en else (D1.5). Ik schrijf leeftijd = 12 en if leeftijd < 12: print("kind") met else: print("volwassene") op het bord. "Wat print dit?" Antwoord: volwassene, want 12 is niet kleiner dan 12. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Vervolgvraag mondeling: "Hoe kom je er dan achter?" Antwoord dat ik zoek: je moet zelf weten wat eruit hoort te komen. Verwacht tegenover gekregen, de woorden van vorige les.
 Viel vraag 3 van het exit-ticket van D2.2 tegen, dan vraag ik door: "En wat doe je als verwacht en gekregen verschillen?" Naspelen met een kleine invoer, dan inperken met een print.
 Brug: "Vorige les wist je al dat er een fout was. Vandaag ga je hem zoeken voordat iemand anders hem vindt."
@@ -49,6 +49,8 @@ De eis: een cijfer van 5,5 of hoger is voldoende, lager is onvoldoende. Onder de
 | `oordeel(3)` | onvoldoende | onvoldoende |
 | `oordeel(9)` | voldoende | voldoende |
 
+Schrijf op je wisbordje: ja of nee.
+
 <!--
 ONTDEKKEN (0:03 tot 0:05). Een klasgenoot heeft de functie oordeel geschreven. De code zie je niet. Hij heeft drie tests uitgevoerd, en ze kloppen alle drie.
 Op het wisbordje: ja of nee. Is de functie goed? Tegelijk omhoog. Ik turf en zeg niet wat goed is. De meesten schrijven ja.
@@ -64,6 +66,7 @@ Op het wisbordje: ja of nee. Is de functie goed? Tegelijk omhoog. Ik turf en zeg
 <!--
 ONTDEKKEN (0:05 tot 0:10). Bedien deze slide in het venster dat de klas ziet. Versie A.
 "Er zit één fout in deze functie. Jullie mogen cijfers testen. Wie vindt hem in zo weinig mogelijk tests?" Werkblad, opdracht Ontdekken: de leerlingen schrijven elke test mee.
+Iedereen schrijft eerst stil één test op. Noemt iemand meteen 5,5: "Bewaar hem." Laat eerst drie gewone tests slagen.
 De klas roept een cijfer, ik vraag eerst "Wat verwacht je?" en klik dan. De eerste voorstellen zijn meestal 8, 2, 6: allemaal goed.
 Als het stokt: "Jullie testen steeds cijfers waar je zeker van bent. Waar zou de schrijver zich vergist kunnen hebben?"
 Iemand noemt 5,5. Klik: verwacht voldoende, gekregen onvoldoende. De fout zit precies op de grens (de schrijver typte > waar >= moest).
@@ -91,9 +94,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: gewoon, rand en ongeldig testgeval
-- Maken: testtabel met verwacht en gekregen
-- Opschrijven: een test met assert
+- Gewone gevallen, randen en ongeldige invoer kiezen
+- Een testtabel met verwacht en gekregen maken
+- Een test met assert opschrijven
 
 </Stagger>
 
@@ -109,7 +112,7 @@ Waarom dit ertoe doet: een programma dat bij jouw ene voorbeeld werkt, is nog ni
 
 | Soort | Wat is het? | Bij oordeel |
 | --- | --- | --- |
-| Gewoon | een waarde midden in een stuk | 7 en 3 |
+| Gewoon | een waarde midden in een stuk van de getallenlijn | 7 en 3 |
 | Rand | op een grens, en er vlak naast | 5,5 en 5 |
 | Ongeldig | een waarde die niet mag | 0 en 11 |
 
@@ -171,7 +174,7 @@ const stappenT = [
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:23). Eén nieuw idee: de kolom verwacht vul je in uit de eis, vóór je het programma uitvoert. De kolom gekregen komt van het programma. Een test is die twee naast elkaar.
 De functie heet tarief(leeftijd). De code staat er expres niet bij: ik test tegen de eis.
-Eén klik per denkstap, de zinnen staan onder de tabel en in het lesplan. Ik stel mezelf steeds dezelfde drie vragen: "Welke stukken zijn er?" "Waar liggen de grenzen?" "Wat mag niet?"
+Eén klik per denkstap, de zin staat onder de tabel. Bij klik 0 zeg ik: "Ik lees de code niet. Ik lees de eis." Ik stel mezelf steeds dezelfde drie vragen: "Welke stukken zijn er?" "Waar liggen de grenzen?" "Wat mag niet?"
 Vóór klik 2: "Welke twee leeftijden test ik bij de eerste grens?" De klas zegt het, dan klik ik.
 Vóór klik 5: "Wie durft te zeggen dat alle negen kloppen?" Dan klikken. De klas let op de rij bij 65; een leerling verklaart waarom die test de fout vindt.
 Ik loop de tabel regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling die rij uit de eis halen.
@@ -240,6 +243,7 @@ Vóór klik 1: "Regel 11 en 12 kloppen volgens mijn tabel. Wat gebeurt er bij re
 Dit is een melding van de soort uitvoeringsfout (D2.2), maar ik heb hem zelf besteld.
 Klik 2: "Ik herstel de functie en voer opnieuw uit. Nu komen alle drie de regels voorbij en zie ik alleen mijn eigen print." Zonder die print zie je bij succes helemaal niets.
 Het voordeel boven de tabel: deze tests bewaar ik, en na elke verandering voer ik ze in één keer opnieuw uit. In het practicum (D1.24) deed je na een uitbreiding alle tests met de hand opnieuw; dit is hetzelfde, maar de computer doet het.
+Vraagt iemand naar de code: regel 6 is elif leeftijd > 65: en moet >= 65 zijn. De hele functie staat bij de antwoorden.
 Niet in deze les: een tekst achter de assert, testbibliotheken zoals pytest, en tests in een apart bestand.
 -->
 
@@ -257,6 +261,8 @@ assert helft(8) == 4
 assert helft(7) == 3.5
 print("Klaar")
 ```
+
+`//` deelt en laat alles achter de komma weg.
 
 <Keuze :opties="['AssertionError op regel 5', 'Er komt alleen Klaar', 'True, False, Klaar', 'AssertionError op regel 4']" :goed="0" />
 
@@ -281,7 +287,7 @@ De eis is dezelfde als bij het ontdekken. Versie B en C hebben elk een andere fo
 Rij 1 (gewoon) vul ik op het bord in, de klas zegt voor (ik doe). Rij 2 en de twee randgevallen bij 5,5 in tweetallen (wij doen). De rest alleen (jij doet): de randen bij 10 en bij 1. De buitenste waarde van die paren is meteen een ongeldige invoer.
 CONTROLE 4 op het wisbordje: "Schrijf je randgevallen bij de bovenste grens op, elk met wat je verwacht." Goed: 10 met voldoende, en 10,5 (of 11) met ongeldig.
 Wie 9 en 10 schrijft, blijft aan één kant van de grens. Wie bij 10 ongeldig verwacht, leest "boven de 10" als "vanaf 10".
-Dan pas de demo: ik test de waarden die de klas noemt. De klas let op welke rij van de eigen tabel de fout vindt. Versie B: 10 geeft ongeldig. "Welke tabel had deze fout gevonden?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
+Dan pas de demo: ik test de waarden die de klas noemt. Na de eerste fout vraag ik: "Je vindt één fout. Ben je klaar?" Nee: voer ook de rest van je tabel uit. De klas let op welke rij van de eigen tabel de fout vindt. Versie B: 10 geeft ongeldig. "Welke tabel had deze fout gevonden?" Handen. Dan versie C: 0 en 0,5 geven onvoldoende. "En deze?"
 Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aan en wijzen we samen bij elke grens het paar aan voordat ik de versies test.
 -->
 
@@ -290,24 +296,22 @@ Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aa
 # Nu jij: kies zelf je testgevallen
 
 - Havo: opdracht 2, dan 3a
-- Vwo: opdracht 2, dan 4a t/m 4c
+- Vwo: 4a tot en met 4d
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Vast? Lees een hint, dan je buur
 
 Eerst verwacht invullen. Klaar? Opdracht 6.
 
-</div>
+Thuis havo: 3b, 3c en 3d. Thuis vwo: 2a tot en met 2e, 3a tot en met 3c, 5 en de rest van 4.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2a en de eerste twee rijen van 2b samen.
-Ik zeg de zes punten: wat (de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route; wie bij controle 4 een fout antwoord had, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 aan één kant van de grens bleven.
 Mijn vaste vragen over de taak: "Waar slaat de uitkomst om?" "Welke waarde ligt er net naast?" "Heb je verwacht ingevuld voor je de code las?" Over de aanpak: "Hoe weet je dat je de grens goed hebt gekozen?"
-Huiswerk: havo opdracht 3b en 3c, vwo opdracht 3, opdracht 5 en wat van opdracht 4 over is. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 3b, 3c en 3d; vwo opdracht 2a tot en met 2e, 3a tot en met 3c, 5 en de rest van 4. Klaar? Opdracht 6.
 -->
 
 ---
@@ -333,7 +337,7 @@ layout: end
 
 # Wat als de code niet van jou is?
 
-Volgende les: andermans code aanpassen
+Volgende les: de code van iemand anders aanpassen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op D2.4. Lezen, fouten zoeken en testen heb je nu alle drie. Volgende les heb je ze samen nodig: je verandert code die iemand anders schreef.

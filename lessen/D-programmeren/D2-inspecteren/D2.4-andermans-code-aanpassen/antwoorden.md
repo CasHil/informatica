@@ -1,4 +1,4 @@
-# Antwoorden D2.4: Andermans code aanpassen
+# Antwoorden D2.4: De code van iemand anders aanpassen
 
 Alle programma's zijn uitgevoerd met Python 3.13 op 2026-12-06. De uitvoer is in elke versie van Python 3 gelijk; alleen de foutmelding bij opdracht 2e heeft in Python 3.10 en ouder geen regel met dakjes.
 
@@ -243,13 +243,13 @@ Veelgemaakte fout: `tel_kinderen` laten printen in plaats van `return`. Dan kun 
 
 ## Opdracht 5
 
-**a.** (T2) Regel 5 (`if leeftijd < 12:` in `prijs`) en regel 22 (`if persoon["leeftijd"] < 12:` in `bon`). Wie opdracht 4 heeft gedaan: ook de regel in `tel_kinderen`. En als je het programma met de hand doorzoekt: de test op regel 38.
+**a.** (T1) Regel 6: `bedrag = 4` wordt `bedrag = 3`.
 
-**b.** (T2) `assert prijs(12, False) == 6`. Na de wens is iemand van 12 een kind en betaalt 4. De test moet worden `assert prijs(12, False) == 4`.
+**b.** (T2) Drie tests: `assert prijs(8, False) == 3` (regel 37), `assert prijs(8, True) == 2` (regel 39) en `assert totaal(familie) == 8` (regel 42).
 
-**c.** (I) Dat mag nu, omdat de wens de eis verandert: de test volgt de eis. In de les ging het om een test die niet meer klopte terwijl de eis hetzelfde bleef; dan heeft de test gelijk en zit de fout in je verandering. Een goed paar voor de nieuwe grens is 12 en 13: `assert prijs(13, False) == 6` erbij.
+**c.** (I) De wens verandert de eis, en de test volgt de eis. In de les ging het om een test die niet meer klopte terwijl de eis hetzelfde bleef. Dan heeft de test gelijk en zit de fout in je verandering.
 
-**d.** (I) Regel 22. Een kind van 12 betaalt dan 4 euro (regel 5 is wel veranderd), maar staat op de bon als `volwassene`. Geen test merkt het: `bon` heeft geen asserts. Als hij regel 5 vergeet, vangt de veranderde test van 5b het wel. Les voor D2.5: wat op twee plekken staat, vergeet je op één plek.
+**d.** (I) Eén, bij regel 37. Daar stopt het programma. De tests eronder zijn nog niet uitgevoerd, dus daarover weet hij nog niets.
 
 ## Opdracht 6
 

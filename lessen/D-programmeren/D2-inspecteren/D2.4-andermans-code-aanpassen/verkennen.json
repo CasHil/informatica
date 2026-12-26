@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "waar-zet-je-nieuwe-regels",
     "titel": "Waar zet je nieuwe regels",
-    "intro": "Dit is `prijs(leeftijd, heeft_pas)` van een zwembad: een volwassene betaalt 6 euro, een kind onder 12 jaar 4 euro, en een pas geeft 1 euro korting. De wens: kinderen onder 4 zijn gratis. Voorspel welke van de vijf tests mislukken en klik dan op **Volgende**.",
+    "intro": "Waar zet je de nieuwe regels? `prijs` rekent 6 euro, onder 12 jaar 4 euro, met pas 1 euro minder, en onder 4 moet gratis worden. Voorspel welke tests mislukken en klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Overschrijven",
@@ -151,7 +151,7 @@
     "dia": 9,
     "slug": "de-plek-van-een-wens-vinden",
     "titel": "De plek van een wens vinden",
-    "intro": "Dit is de plattegrond van een programma dat een bon voor een zwembad print: per functie wat erin gaat, wat eruit komt en welke functies hij aanroept. De wens: vanaf 5 personen 3 euro korting op het totaal. Klik op **Volgende** en kijk hoe je de plek vindt.",
+    "intro": "Waar in de code bouw je een nieuwe wens? Elke rij is een functie van de zwembadkassa: wat erin gaat, wat eruit komt en wie hij aanroept. De wens is 3 euro korting vanaf 5 personen: klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Functiekaart",
@@ -187,7 +187,7 @@
     "dia": 13,
     "slug": "een-wens-en-de-volgorde-van-regels",
     "titel": "Een wens en de volgorde van regels",
-    "intro": "In `prijs(leeftijd, heeft_pas)` zijn kinderen onder 4 al gratis. De nieuwe wens: wie 65 jaar of ouder is, betaalt 5 euro, en een pas geeft ook dan 1 euro korting. Klik op **Volgende** en kijk welke tests mislukken.",
+    "intro": "Waar passen de regels voor senioren? In `prijs` zijn kinderen onder 4 al gratis; nu betaalt 65 jaar en ouder 5 euro, met pas 1 euro minder. Klik op **Start**, daarna op **Volgende**, en kijk welke tests mislukken.",
     "begrippen": [
       {
         "term": "Vangnet",
