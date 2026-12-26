@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar duurt ongeveer 4 minuten (slide 11 of 13);
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Wat moest er buiten op elk pakketje staan? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 4 minuten.** Wat stond er op de buitenkant van elk pakketje? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: C (Aan, Van en het stuknummer).
 - B (de hele route): denkt dat de afzender de route kent. Zeg: "Dat gaan we zo controleren."
@@ -70,9 +70,9 @@ Vraag daarna mondeling: "Een byte heeft acht bits. Wat is het grootste getal dat
 
 **Slides 3 en 4, 8 minuten: het rollenspel.** Zeven leerlingen krijgen een van de [rolkaarten](kaarten.md): Sam, DNS, R1, R2, R3, R4 en de server. De rest schrijft op: "Wie wist de hele route, en waarom (niet)?"
 
-Zet de opstelling vóór de bel klaar: Sam vooraan links met DNS ernaast, dan R1, daarnaast R2 en R4 (boven en onder het pad), dan R3 en rechts de server.
+Zet de opstelling vóór de bel klaar: Sam vooraan links met DNS ernaast, dan R1, daarnaast R2 en R4 (boven en onder het pad), dan R3 en rechts de server. Vouw de kaart van Sam om, zodat hij alleen ronde 1 leest. Houd de kaart van DNS zelf; dat is het boek dat je na ronde 1 geeft.
 
-1. **Ronde 1, 3 minuten.** Vouw de kaart van Sam om, zodat hij alleen ronde 1 leest. Houd de kaart van DNS zelf; dat is het boek dat je na ronde 1 geeft. Sam krijgt het briefje "Stuur Hoi naar example.com" en schrijft Aan: example.com. R1 heeft alleen getallen in zijn tabel en loopt vast. Wacht tot de klas zegt wat er ontbreekt; zeg zelf niet "telefoonboek". Geef dan de DNS-speler het boek.
+1. **Ronde 1, 3 minuten.** Sam krijgt het briefje "Stuur Hoi naar example.com" en schrijft Aan: example.com. R1 heeft alleen getallen in zijn tabel en loopt vast. Wacht tot de klas zegt wat er ontbreekt; zeg zelf niet "telefoonboek". Geef dan de DNS-speler het boek.
 2. **Ronde 2, 3 minuten.** Sam vraagt het adres aan DNS en krijgt 203.0.113.80. R1, R2 en R3 lezen het begin (203.0.113), zoeken in hun tabel en geven door. De server krijgt de boodschap.
 3. **Ronde 3, 1 minuut.** R2 gaat zitten: uitgevallen. R1 neemt zijn reserveregel (R4). Het pakketje komt toch aan.
 4. **Nabespreking, 1 minuut.** De kijkers zeggen wie de hele route kende: niemand. Klik pas naar slide 4 als iemand dat zelf zegt.
@@ -93,16 +93,7 @@ Zeg één keer hardop dat 203.0.113.80 een voorbeeldadres is: het echte example.
 2. "Wat is het begin?"
 3. "Wat zegt mijn tabel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Sam typt example.com. Hij kent alleen de naam. Daar kan geen router iets mee." |
-| 1 | "Dus vraagt Sam eerst aan DNS: welk adres hoort bij example.com?" |
-| 2 | "DNS zoekt in zijn tabel en antwoordt: 203.0.113.80." |
-| 3 | "Aan 203.0.113.80, Van 192.0.2.10. Kijk naar het gele deel: 203.0.113. Daar kijken de routers naar." |
-| 4 | "R1 leest het begin: 203.0.113. Zijn tabel zegt: geef door aan R2. Wat daarna komt, weet R1 niet." |
-| 5 | "R2 doet hetzelfde: begin lezen, tabel zoeken, doorgeven aan R3. R2 weet niet wie Sam is." |
-| 6 | "R3 ziet 203.0.113. Dat is zijn eigen netwerk, dus hij bezorgt het." |
-| 7 | "Drie routers. Niemand kende de hele route, en toch komt het aan." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 5 zegt de klas de drie zinnen mee. Zeg duidelijk dat de laatste getallen (.80) de routers niet interesseren.
 
@@ -116,8 +107,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welk adres kan geen IPv4-adres zijn? | B (198.51.100.256) | 1 | Slide 6, klik 2; twee foute adressen op het bord |
 | 1b | 7 | Is school.example.nl een IPv4-adres? (ja of nee) | Nee | 1 | Herhaal: een adres is vier getallen met punten; een naam is geen adres |
-| 2 | 10 | Waarom is IPv6 nodig? | D (te weinig IPv4-adressen) | 1 | Laat de klas het sommetje van slide 8 navertellen |
-| 3 | 12 | Welk adres geeft DNS voor school.example.nl? | C (192.0.2.40) | 2 | Zoek samen: eerst de naam, dan het adres in die rij |
+| 2 | 10 | Waarom is IPv6 nodig? | D (te weinig adressen) | 1 | Laat de klas het sommetje van slide 8 navertellen |
+| 3 | 12 | Welk adres heeft school.example.nl? | C (192.0.2.40) | 2 | Zoek samen: eerst de naam, dan het adres in die rij |
 | 3b | 12 | Bezorgt DNS het pakketje bij de server? (ja of nee) | Nee | 2 | Herhaal: DNS geeft alleen een adres; de routers brengen het pakketje |
 | 4 | 14 | Pakketje voor 203.0.113.9 bij R2: waarheen? | A (R3) | 3 | Teken R2 met twee pijlen, onderstreep het begin |
 | 4b | 14 | Is de server een router? (ja of nee) | Nee | 3 | Herhaal: een router geeft door; de server is het eindpunt |
@@ -193,7 +184,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "nee, alleen de volg
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 16: het verklapt de uitkomst van het spel.
 - De [rolkaarten](kaarten.md): zeven kaarten afgedrukt, en drie lege pakketjes per ronde (briefjes met Aan, Van en Boodschap).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers alleen voor opdracht 6 (huiswerk). De functie geeft dezelfde uitvoer op Python 3.11 en nieuwer.

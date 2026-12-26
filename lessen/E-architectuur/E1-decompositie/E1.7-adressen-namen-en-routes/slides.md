@@ -12,9 +12,10 @@ layout: cover
 Hoe vindt een pakketje zijn weg?
 
 <!--
-Les E1.7. Vorige les: pakketjes en lagen (E1.6). Volgende les: het web (E1.8).
+Les E1.7. Vorige les: pakketjes en lagen (E1.6). Volgende les: hoe een website op je scherm komt (E1.8).
 Klaarleggen: de rolkaarten (zeven rollen, afgedrukt), briefjes voor de pakketjes, wisbordjes, werkblad E1.7, exit-tickets.
 Vóór de bel geef ik zeven leerlingen een rol en zet ik de opstelling in het lokaal klaar (zie lesplan, Uitleg in kleine stappen).
+De kaart van Sam vouw ik om, zodat hij alleen ronde 1 leest. De kaart van DNS houd ik zelf tot na ronde 1.
 -->
 
 ---
@@ -215,12 +216,12 @@ VOORDOEN, uitleg stap 4 (0:27 tot 0:31). Ik denk hardop, bij elke klik één sta
 Klik 0 (voor de eerste klik): "Sam kent alleen de naam. Dat is niet genoeg."
 Klik 1: "Dus vraagt hij het aan DNS." Klik 2: "DNS zoekt in het boek en antwoordt: 203.0.113.80."
 Klik 3: "Nu schrijft Sam Aan en Van op het pakketje. Het begin van het adres, 203.0.113, is geel: hierop letten de routers."
+Vóór klik 4, 5 en 6 wijst iedereen aan wie het pakketje nu krijgt.
 Klik 4: "R1 leest het begin van het adres. Staat het in de tabel? Ja, tweede regel: geef door aan R2."
 Klik 5: "R2 doet precies hetzelfde: begin lezen, tabel zoeken, doorgeven. Hij weet niet wie Sam is en niet waar de server staat."
 Klik 6: "R3 ziet 203.0.113: dat is zijn eigen netwerk, dus bezorgt hij het."
 Klik 7: "Drie routers. Niemand kende de hele route. Samen komt het toch aan."
 Let op: het gaat steeds om het begin van het adres, niet om de laatste getallen. In werkelijkheid verschilt de lengte van het begin; hier zijn het drie getallen.
-Vóór klik 4, 5 en 6 wijst iedereen aan wie het pakketje nu krijgt.
 -->
 
 ---
@@ -285,7 +286,7 @@ Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord. Pas daarna
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 2a en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Klaar? Opdracht 1d of 1e. Thuis: opdracht 6.
 
@@ -319,7 +320,7 @@ layout: end
 
 # Het pakketje is er. Wat vraagt de browser?
 
-Volgende les: het web
+Volgende les: hoe een website op je scherm komt
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.8: op de plek waar het pakketje aankomt, draait een server. Wat zegt een browser tegen die server, en wat antwoordt hij?

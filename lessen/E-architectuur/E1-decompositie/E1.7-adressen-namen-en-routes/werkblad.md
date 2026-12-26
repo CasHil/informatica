@@ -186,4 +186,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 2.** Bij b: wie kan Sam alleen doorverwijzen, en wie weet het echt?
 - **Opdracht 6, hint 1.** Wat moet voor elk stuk apart waar zijn? Denk aan een lus.
 - **Opdracht 6, hint 2.** Loop met `for deel in delen:` door de stukken. Kijk eerst of `deel.isdigit()` waar is.
-- **Opdracht 6, hint 3.** Bij d: probeer eens een nul vooraan in een getal.
+- **Opdracht 6, hint 3.** Bij d: wat controleert jouw functie niet? Kijk naar hoe je een getal kunt schrijven.
