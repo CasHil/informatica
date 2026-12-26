@@ -34,7 +34,7 @@ De doelen komen op slide 5, na de ontdekking: de klas heeft dan zelf gezien dat 
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over herschrijven | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Twee uitvoeren naast elkaar | Zoekt in tweetallen de oorzaak |
-| 0:08 | Leerdoelen en route | 5 en 6 | Noemt de doelen en de vier mijlpalen | Leest mee op het werkblad |
+| 0:08 | Leerdoelen en route | 5 en 6 | Noemt de doelen, deelt bij slide 6 het werkblad uit | Leest mee op het werkblad |
 | 0:11 | Controle 1 | 7 | Wisbordvraag over de grens | Schrijft een letter op |
 | 0:13 | Voordoen | 8 | Zet `is_voldoende` om, met het vangnet | Voorspelt wat misgaat |
 | 0:18 | Controle 2 | 9 | Wisbordvraag over `self` | Schrijft een letter op |
@@ -80,12 +80,7 @@ Helpende vragen: "Welke leerling kun je weglaten zonder dat je iets mist?" en "W
 
 **Slide 8, 5 minuten.** Je zet `is_voldoende` om naar een methode van `Leerling`, met rechts het vangnet. Doe de objectgeoriënteerde route voor; de functionele kent de klas uit J1.7. Eén klik per stand.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit is de oude functie. Ze kijkt naar `leerling['cijfers']`. Het vangnet is groen: mijn startpunt." |
-| 1 | "Eerst alleen een klasse met `__init__`. De oude functie blijft staan. Nog steeds groen: dit is de kleinste stap." |
-| 2 | Vraag eerst: "Wat zet ik tussen de haakjes? En wat in plaats van `leerling['cijfers']`?" Klik dan. "Alles rood. `NameError`: ik ben `self` vergeten. Het zoekgebied is één regel." |
-| 3 | "`self.cijfers`. Groen. Zo ga ik verder: daarna `gemiddelde`, dan een klasse `Klas`." |
+De zinnen per klik staan in de notities.
 
 Haakt een leerling af, ga dan terug naar de laatste groene stand en vraag wat daar verandert.
 
@@ -97,7 +92,7 @@ Bij de controlemomenten antwoordt iedereen tegelijk op een wisbordje. Ga pas ver
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Welke leerling vangt een fout bij de grens? | D (Yara) | 1 | Slide 3 nog eens: "Wie liet het verschil zien?" |
+| 1 | 7 | Welke leerling laat een fout bij de grens zien? | D (Yara) | 1 | Slide 3 nog eens: "Wie liet het verschil zien?" |
 | 2 | 9 | Wat ontbrak er in de methode? | A (`self.` voor `cijfers`) | 1 en 2 | "Waar komt `cijfers` vandaan in `is_voldoende`?" |
 | 3 | 11 | De uitvoer klopt niet meer. Wat doe je eerst? | C (de laatste stap bekijken) | 1 | Laat één afwijkende uitvoer zien; de klas wijst de laatste stap aan |
 
@@ -120,7 +115,7 @@ Bij mijlpaal 2 is goed: een functie zonder bijwerking met `map` of `filter`, of 
 
 ## Zelfstandig werken
 
-**Slides 10 en 12, 24 minuten** (10 en 14), met controle 3 ertussen. Begin pas als controle 1 en 2 goed gingen; doe anders eerst het voordoen opnieuw met de functionele route. De leerlingen werken alleen; hardop meedenken met de buur mag. Na het wij doen werkt iedereen twee minuten zonder hulp; daarna eerst de buur, dan jij.
+**Slides 10 en 12, 24 minuten** (10 en 14), met controle 3 ertussen. Begin pas als controle 1 en 2 goed gingen; doe anders eerst het voordoen opnieuw met de functionele route. De leerlingen werken alleen; hardop meedenken met de buur mag. Na het wij doen werkt iedereen twee minuten zonder hulp; daarna eerst een hint achter op het werkblad, dan de buur, dan jij.
 
 | Stap | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -131,7 +126,7 @@ Bij mijlpaal 2 is goed: een functie zonder bijwerking met `map` of `filter`, of 
 | 6 | synthese | De vergelijking in vier zinnen (mijlpaal 4) | huiswerk | huiswerk |
 | 7 | synthese | Een nieuwe eis in beide versies doorvoeren | extra | huiswerk |
 
-Deel 2 is krap: wat niet af is, wordt huiswerk, en mijlpaal 3 mag voor havo ook aan het begin van J2.3. Huiswerk: havo ongeveer 20 minuten (stap 6), vwo ongeveer 30 minuten (stap 5 afmaken, 6 en 7).
+Deel 2 is krap: wat niet af is, wordt huiswerk, en mijlpaal 3 mag voor havo ook aan het begin van J2.3. Huiswerk: havo ongeveer 20 minuten (stap 6), vwo ongeveer 30 minuten (stap 5 afmaken, 6 en 7). Zonder computer thuis schrijft een leerling de aanpassing op papier en test die de volgende les.
 
 Tijdbewaking:
 
@@ -179,7 +174,7 @@ Na de les: vraag 3 met reden … %, "beter" zonder reden … %. Is minder dan 80
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 6: eerder verklapt het de ontdekking over Yara.
 - `startcode.py` in deze map (46 regels). Zet het vooraf op de computers; de code staat ook op het werkblad.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny). Reken drie minuten voor opstarten.
 - Wisbordjes en stiften, de klassenlijst voor de parafen, briefjes voor het exit-ticket.
