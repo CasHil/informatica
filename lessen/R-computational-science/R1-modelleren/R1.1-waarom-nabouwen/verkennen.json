@@ -3,7 +3,7 @@
     "component": "VijverSpoor",
     "slug": "een-vijvermodel",
     "titel": "Een vijvermodel",
-    "intro": "Een vijver met 150 vissen. Elk jaar komt er 20% bij en worden er 40 gevangen. Klik op **Volgende** om het volgende jaar uit te rekenen.",
+    "intro": "Hoe lang houdt deze vijver het vol? Elk jaar komt er 20% bij en gaan er 40 af. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Model",
@@ -78,7 +78,7 @@
     "dia": 10,
     "slug": "een-model-in-python",
     "titel": "Een model in Python",
-    "intro": "Een Python-programma dat de vijver jaar na jaar uitrekent. Rechts zie je de variabelen en wat het programma print. Klik op **Volgende** om één stap uit te voeren.",
+    "intro": "Hoe rekent de computer al die jaren uit? Rechts zie je de variabelen en de uitvoer. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Variabele",
@@ -109,7 +109,7 @@
     "component": "VijverWatAls",
     "slug": "evenwicht-in-een-model",
     "titel": "Evenwicht in een model",
-    "intro": "De lijn is het aantal vissen in de komende 20 jaar, bij 20% groei per jaar. Kies de **vangst** en het aantal vissen waarmee je **begint**.",
+    "intro": "Bij welke vangst blijft de vijver even vol? De lijn toont 20 jaar, met 20% groei. Kies de **vangst** en het aantal waarmee je **begint**.",
     "begrippen": [
       {
         "term": "Evenwicht",

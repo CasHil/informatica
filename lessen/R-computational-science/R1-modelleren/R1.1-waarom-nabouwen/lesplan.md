@@ -93,21 +93,7 @@ Helpende vragen: "Waar begin je bij het volgende jaar?" en "Welke som is steeds 
 
 **Slide 10, 6 minuten.** Het vijverprogramma, één klik per regel. De klas zegt mee vanaf de tweede ronde.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "Ik maak een vakje vissen en zet er 150 in: het begin." |
-| 2 | 2 | "De groei is 0,2. Dat is 20%." |
-| 3 | 3 | "We vangen 40 per jaar." |
-| 4 | 4 | "Ik tel de jaren. Ik begin bij 0." |
-| 5 | 5 | "Zijn er nog vissen en is het nog geen jaar 20? Ja. Dan draait de lus." |
-| 6 | 6 | "De som van net: 150 plus 0,2 keer 150, min 40. Dat is 140. Het nieuwe getal komt uit het oude." |
-| 7 | 7 | "Een jaar verder." |
-| 8 | 8 | "Laat het jaar en het aantal zien, afgerond: 1 en 140." |
-| 9 | 5 | "Nog vissen? Ja. Terug naar boven." |
-| 10 | 6 | "Dezelfde regel. Nu begint hij bij 140: dat geeft 128." |
-| 11 | 7 | "Jaar 2." |
-| 12 | 8 | "Weer een regel in de uitvoer." |
-| 13 | 5 | "Zo gaat het door. Bij jaar 8 is vissen niet meer groter dan 0, en de lus stopt." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 12: "Welke regel is steeds hetzelfde, en welk getal steeds anders?" Regel 6, en vissen. Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.
 
@@ -148,7 +134,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 9 minuten.** Begin pas als moment 7 goed ging; doe anders eerst jaar 4 van opdracht 1 klassikaal. Alles in de les gaat op papier.
 
-De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten).
+De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten). Wie thuis geen computer heeft, rekent bij 5b en 5c drie jaren op papier.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -201,7 +187,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 17: bovenaan staat hoe je een jaar uitrekent.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis.
 - De getallen van de vijver en de kassa zijn bedoeld om mee te rekenen; het zijn geen metingen.

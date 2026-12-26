@@ -82,7 +82,9 @@ Veelgemaakte fout: 7, 10, 13 (de kassa vergeten).
 
 ## Opdracht 7
 
-(I) Eigen antwoord. Een goed antwoord noemt een vraag die in het echt te lang duurt, te duur of te gevaarlijk is om uit te proberen, een paar dingen die in het model zitten en minstens één ding dat je bewust weglaat.
+**a.** (I) Eigen antwoord. Een goed antwoord noemt een vraag die in het echt te lang duurt, te duur of te gevaarlijk is om uit te proberen, een paar dingen die in het model zitten en minstens één ding dat je bewust weglaat.
+
+**b.** (I) Eigen antwoord. Een goed antwoord noemt één weggelaten ding en hoe de uitkomst daardoor anders wordt. Voorbeeld bij de vijver: komt er een ziekte, dan kan een vijver die vol bleef toch leeg raken.
 
 ## Exit-ticket
 

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Mod
 layout: cover
 ---
 
-# Een vijver nabouwen
+# Modellen en simulaties
 
-Modellen en simulaties
+Hoe kijk je acht jaar vooruit?
 
 <!--
 Les R1.1, de eerste les van keuzethema R. Vorige les: lussen en lijsten uit D1 (geen vorige R-les). Volgende les: R1.2 Een model maken: van metingen naar regels.
@@ -63,6 +63,8 @@ Dan de overgang: "Eerst vandaag: kunnen we de toekomst van een vijver uitrekenen
 - Elk jaar groeit het aantal met 20%
 - Elk jaar vangen we er 40
 
+Schrijf ja of nee op je wisbordje.
+
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik lees de drie regels voor. Op het wisbordje schrijft iedereen ja of nee: zijn er over 8 jaar nog vissen? Op mijn teken gaan alle bordjes tegelijk omhoog. Ik tel de bordjes en zeg niets over wie gelijk heeft.
 Dan rekenen ze drie minuten in tweetallen jaar 1, 2 en 3 uit op papier. Ik loop rond; wie sneller is, rekent door.
@@ -92,6 +94,8 @@ clicks: 4
 ---
 
 # Wat nam je ongemerkt aan?
+
+Wat zat niet in onze som? Overleg samen.
 
 <Stagger :at="1">
 
@@ -204,7 +208,10 @@ const stappen = [
 <!--
 UITLEG stap 2: de simulatie (0:16 tot 0:22). Eén klik per denkstap. Ik zeg de zinnen op de slide hardop; de klas leest mee.
 Bij klik 1 tot 4: vier vakjes, het begin en de instellingen. Bij klik 5 tot 8: de eerste ronde. Ik zeg: "Regel 6 is dezelfde som als net op papier."
-Bij klik 9 tot 12: de tweede ronde. Ik vraag: "Welke regel is steeds hetzelfde, welk getal steeds anders?" Regel 6, en vissen.
+Klik 1: "Ik maak een vakje vissen en zet er 150 in." Klik 2: "De groei is 0,2, dat is 20%." Klik 3: "We vangen 40 per jaar." Klik 4: "Ik tel de jaren en begin bij 0."
+Klik 5: "Zijn er nog vissen en is het nog geen jaar 20? Ja." Klik 6: "150 plus 0,2 keer 150, min 40. Dat is 140." Klik 7: "Een jaar verder." Klik 8: "Laat jaar en aantal zien: 1 en 140."
+Klik 10: "Dezelfde regel, nu vanaf 140: dat geeft 128." Klik 13: "Bij jaar 8 is vissen niet meer groter dan 0. De lus stopt."
+Bij klik 9 tot 12: de tweede ronde, en de klas zegt mee. Ik vraag: "Welke regel is steeds hetzelfde, welk getal steeds anders?" Regel 6, en vissen.
 Bij klik 13: de rest in één keer. De computer rekent 8 jaar in een oogwenk. In Python staat in het geheugen 140.0 (een kommagetal, D1.3); round() maakt er in de uitvoer 140 van. De -15 is de som die doorloopt: de vijver is leeg. Het geheugen toont op de slide -14.99; Python zelf bewaart meer cijfers.
 Wat ik nog niet uitleg: waarom de lus bij 20 jaar stopt (veiligheid, zodat hij niet eindeloos draait) en hoe je er een grafiek van maakt.
 -->
@@ -287,10 +294,36 @@ clicks: 1
 
 # We vangen 30 per jaar. Welke regel verander je?
 
+<div class="regel-vraag">
+<div>
+
+```python {lines:true}
+vissen = 150
+groei = 0.2
+vangst = 40
+jaar = 0
+while vissen > 0 and jaar < 20:
+    vissen = vissen + groei * vissen - vangst
+    jaar = jaar + 1
+    print(jaar, round(vissen))
+```
+
+</div>
+<div>
+
 <Keuze :opties="['Regel 3', 'Regel 4', 'Regel 6', 'Regel 8']" :goed="0" />
 
+</div>
+</div>
+
+<style>
+.regel-vraag { display: grid; grid-template-columns: 600px 1fr; gap: 28px; align-items: start; }
+.regel-vraag .slidev-code { font-size: 17px !important; }
+.slidev-layout .regel-vraag ol.keuze { grid-template-columns: 1fr; margin-top: 8px; }
+</style>
+
 <!--
-CONTROLE 5 (0:25 tot 0:26). Doel 3. Alle wisbordjes gaan tegelijk omhoog. De klas heeft de regelnummers van de vorige slide nog in het hoofd.
+CONTROLE 5 (0:25 tot 0:26). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
 Goed is A: vangst = 30 staat in regel 3. De stap in regel 6 verandert niet, daar staat alleen de naam vangst.
 Wie C kiest, past het model aan in plaats van de instelling. Ik zeg: "Voor een andere vraag aan hetzelfde model verander je alleen de instelling."
 Wie B kiest, verwart de vangst met de jaarteller.
@@ -300,6 +333,8 @@ Heeft minder dan 80% het goed, dan laat ik slide 10 nog eens zien, klik 3 en kli
 ---
 
 # Hoeveel vangst houdt de vijver vol?
+
+Schrijf een getal op je wisbordje.
 
 <VijverWatAls />
 
@@ -350,6 +385,7 @@ vangst = 10
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:36). Doel 2. Werkblad opdracht 1: de spoortabel.
+Nu deel ik het werkblad uit, niet eerder: bovenaan staat hoe je een jaar uitrekent.
 Ik doe: jaar 1 op het bord. "200 plus 0,1 keer 200 is 20, dus 220, min 10 is 210." Dan klik ik (klik 1).
 Wij doen: jaar 2 eerst in tweetallen, daarna met de hele klas. 210 + 21 - 10 = 221. Dan klik ik (klik 2).
 Jij doet: jaar 3 alleen; iedereen schrijft het getal op het wisbordje en houdt het tegelijk omhoog. 221 + 22,1 - 10 = 233,1. Het programma print 233 (afgerond). Dan klik ik (klik 3).
@@ -359,24 +395,20 @@ Heeft minder dan 80% het goed, dan doen we jaar 3 nog eens samen, met de drie st
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2a, 2b en 3
-- Vwo: opdracht 2, 3 en 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 1 afmaken, 2a, 2b en 3
+- Vwo: 1 afmaken, 2, 3 en 4
+- Twee minuten alleen. Vast? Hint, buur, docent
+- Klaar? Opdracht 7
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Maak eerst opdracht 1 af. Klaar? Opdracht 7. Thuis: opdracht 5, vwo ook 6.
-
-</div>
+Thuis havo: 5. Thuis vwo: 5 en 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 7 voor ongeveer 80% goed ging; anders doe ik eerst jaar 4 van opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 7). Tegen vwo zeg ik: "Eerst 2 en 3. Opdracht 4 als je tijd over hebt."
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 7). Tegen vwo zeg ik: "Eerst 2 en 3. Opdracht 4 als je tijd over hebt."
 Wie bij controle 7 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Opdracht 2 (de kassa) is op papier; geen computer nodig.
 Huiswerk: opdracht 5 (typen, draaien, drie proeven; ongeveer 15 minuten). Vwo: ook opdracht 6, ongeveer 15 minuten extra.
 Wie klaar is, doet opdracht 7.
@@ -387,7 +419,7 @@ Wie klaar is, doet opdracht 7.
 # Wat neem je mee uit deze les?
 
 1. Wat is een model? Noem één aanname
-2. 100 vissen, groei 0,5, vangst 40: jaar 1?
+2. 100 vissen, groei 0,5, vangst 40. Hoeveel na jaar 1?
 3. Welke regel verander je voor groei 10%?
 4. Wat snap je nog niet helemaal?
 
