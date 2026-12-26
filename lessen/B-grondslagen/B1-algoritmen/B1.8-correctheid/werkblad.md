@@ -240,6 +240,8 @@ def plaats_sorteer(lijst):
 
 ............................................................................
 
+> **Weet je nog?** `assert som == 10` stopt het programma als `som` geen 10 is.
+
 **b.** Schrijf drie `assert`-regels die bij dit programma falen: één met `[3, 1, 3]`, één met een eigen lijst met dubbele getallen en één met een lijst waarin alle getallen gelijk zijn.
 
 **c.** Repareer de functie. Tel bij elk getal ook de gelijke getallen die eerder in de lijst staan: gebruik `for i in range(len(lijst))` en `for j in range(len(lijst))`, en tel ook mee als `lijst[j] == lijst[i]` en `j < i`.
@@ -302,7 +304,7 @@ def binair_zoeken(lijst, doel):
 
 ............................................................................
 
-> **Weet je nog?** `assert som == 10` stopt het programma als `som` geen 10 is. `doel in lijst` is `True` als `doel` in de lijst staat, `doel not in lijst` als het er niet in staat.
+> **Weet je nog?** `doel in lijst` is `True` als `doel` in de lijst staat, `doel not in lijst` als het er niet in staat.
 
 **d.** Je roept `binair_zoeken(lijst, doel)` aan met `lijst = [4, 9, 13, 21, 27, 35, 42]` en `doel = 27`. Schrijf twee `assert`-regels: één die vóór de aanroep de preconditie controleert, en één die erna de postconditie controleert. De regels moeten voor elk doel werken, dus zet de uitkomst 4 er niet in. `sorted(lijst)` geeft een gesorteerde kopie.
 
@@ -343,7 +345,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kijk per versie welke getallen echt vergeleken worden.
 - **Opdracht 1, hint 2.** Bij A: schrijf voor een lijst van drie getallen op welke waarden `i` krijgt.
 - **Opdracht 2, hint 1.** Kijk naar de startwaarde en naar de grenzen van `range`.
-- **Opdracht 2, hint 2.** Bij a: probeer eens een lijst met heel grote getallen.
+- **Opdracht 2, hint 2.** Bij a: met welke waarde begint `kleinste`? Bij welke lijst wordt die nooit vervangen?
 - **Opdracht 3, hint 1.** Zoek eerst het kleinste getal van de rest. Wissel het daarna naar voren.
 - **Opdracht 3, hint 2.** In ronde 1 wisselen de 2 en de 8 van plek.
 - **Opdracht 4, hint 1.** Let op de 0: waar begint het zoeken elke ronde?

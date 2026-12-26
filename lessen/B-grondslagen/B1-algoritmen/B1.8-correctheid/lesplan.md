@@ -38,7 +38,7 @@ De doelen komen op slide 6, na de zwarte doos: de klas merkt eerst zelf dat zes 
 | 0:10 | Voordoen | 7 | Speelt het tegenvoorbeeld [3, 1, 3] na | Zegt mee |
 | 0:13 | Controle van begrip | 8 | Wat weet je na 1000 tests? | Kiest een letter |
 | 0:14 | Uitleg: randlijsten | 9 | De zes soorten, eerst voorspellen | Zegt de uitvoer voor |
-| 0:16 | Controle van begrip | 10 | Welke lijst ontmaskert `grootste_getal`? | Kiest een letter |
+| 0:16 | Controle van begrip | 10 | Bij welke lijst gaat `grootste_getal` fout? | Kiest een letter |
 | 0:18 | Voordoen | 11 en 12 | Selection sort met de zin, dan de redenering | Voorspelt wat vooraan staat |
 | 0:24 | Controle van begrip | 13 en 14 | Twee wisbordvragen over de zin | Kiest een letter |
 | 0:27 | Uitleg: pre en post | 15 | Binair zoeken op een gesorteerde en een ongesorteerde lijst | Noemt de preconditie |
@@ -111,7 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Slaagt voor 1000 lijsten. Wat weet je? | C (het klopt voor deze 1000) | 2 | Slide 5: je test maar een heel klein deel |
 | 1b | 8 | `grootste_getal([4, 9, 2])` geeft 9, en dat klopt. Is [4, 9, 2] een tegenvoorbeeld? (ja of nee) | Nee | 1 | Herhaal: een tegenvoorbeeld is een invoer waarbij het fout gaat, niet waarbij het slaagt |
-| 2 | 10 | Welke lijst ontmaskert `grootste_getal` (start op 0)? | B ([-4, -2, -9]) | 1 | Speel [-4, -2, -9] samen na |
+| 2 | 10 | Bij welke lijst gaat `grootste_getal` fout (start op 0)? | B ([-4, -2, -9]) | 1 | Speel [-4, -2, -9] samen na |
 | 2b | 10 | Is een lijst van 1000 verschillende getallen een randlijst? (ja of nee) | Nee | 1 | Herhaal: een randlijst is een van de zes soorten, geen grote lijst |
 | 3 | 13 | 9 4 7 1 6 3: wat staat na ronde 3 vooraan? | D (1 3 4) | 3 | Slide 11, klik 6: vul de zin hardop in |
 | 4 | 14 | Foute versie op 5 3 4 1 2: in welke ronde gaat het mis? | C (ronde 2) | 3 | Vul ronde voor ronde de zin in |

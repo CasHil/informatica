@@ -94,7 +94,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Foute lijsten vinden, voorwaarden vooraf noemen
+- Lijsten vinden waarbij het fout gaat, voorwaarden vooraf noemen
 - Uitleggen wat geslaagde tests niet bewijzen
 - Zeggen wat na ronde k vooraan staat
 
@@ -395,7 +395,7 @@ Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(li
 - Havo: opdracht 2, 3a, 4a, 4b
 - Vwo: opdracht 2b–2d, 3b, 5a–5c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -407,7 +407,7 @@ Klaar? Maak 6a–6c. Thuis havo: 3b, 4c, 4d, 6, 7a–7d. Thuis vwo: 4, 5d, 6, 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4, 5 en 6 goed gingen. Alles gaat op papier; opdracht 6 voeren de leerlingen thuis op de computer uit.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6a tot en met 6c op papier).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6a tot en met 6c op papier).
 Wie bij controle 3, 4, 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 3b, 4c, 4d, 6 en 7a tot en met 7d (ongeveer 30 minuten). Vwo: opdracht 4, 5d, 6 en 7 (ongeveer 45 minuten); 5e en 5f zijn extra.
 -->
