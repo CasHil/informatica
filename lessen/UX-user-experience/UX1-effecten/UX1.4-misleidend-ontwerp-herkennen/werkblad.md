@@ -73,7 +73,7 @@ Beantwoord bij elk geval de drie grensvragen: klopt het, zie je alles op tijd, e
 
 ## Opdracht 4: Pas de wet toe (vwo)
 
-In de Digital Services Act (EU, 2022) staat in artikel 25 ongeveer dit (vrij samengevat; het geldt voor onlineplatforms en niet voor kleine bedrijven): een onlineplatform mag zijn schermen niet zo ontwerpen of inrichten dat het gebruikers misleidt of manipuleert, of hun mogelijkheid om vrij en goed geïnformeerd te kiezen sterk beperkt.
+In de Digital Services Act (EU, 2022) staat ongeveer dit (vrij samengevat; het geldt voor onlineplatforms en niet voor kleine bedrijven): een onlineplatform mag zijn schermen niet zo ontwerpen of inrichten dat het gebruikers misleidt of manipuleert, of hun mogelijkheid om vrij en goed geïnformeerd te kiezen sterk beperkt.
 
 **a.** Neem aan dat de apps A tot en met D onlineplatforms zijn. Kies welke schermen volgens jou onder deze tekst vallen. Geef per scherm een reden.
 
@@ -105,6 +105,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Kijk voor de soort waar de duw zit: in werk, in gevoel of in wat je ziet.
 - **Opdracht 2, hint 1.** Kijk eerst of het getal of de klok echt is.
 - **Opdracht 3, hint 1.** Tel eerst hoe makkelijk aanmelden was.
-- **Opdracht 3, hint 2.** Scherm 1 heeft een knop om op te zeggen. Hoe groot maak je die?
+- **Opdracht 3, hint 2.** Kijk naar je scherm 1 door de ogen van iemand die weg wil.
 - **Opdracht 4, hint 1.** Zoek in de tekst de woorden vrij en goed geïnformeerd.
 - **Opdracht 5, hint 1.** Kijk niet alleen naar wat er op het scherm staat. Wanneer zie je het?

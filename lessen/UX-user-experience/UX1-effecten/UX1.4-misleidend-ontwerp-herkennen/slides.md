@@ -251,14 +251,14 @@ Heeft minder dan 80% het goed, dan zet ik de drie grensvragen van slide 13 op he
 
 # Onlineplatforms mogen niet misleiden met hun schermen
 
-De Digital Services Act (EU, 2022), artikel 25. Een onlineplatform is een site of app zoals sociale media of een marktplaats. Kleine bedrijven vallen erbuiten.
+Dat staat in de Digital Services Act, een EU-wet uit 2022. Een onlineplatform is een site of app zoals sociale media of een marktplaats. Kleine bedrijven vallen erbuiten.
 
 <!--
 UITLEG, de regel erbij (0:30 tot 0:31). Ik zeg het in één zin, als feit en niet als antwoord op de vraag wat jij ervan vindt.
-Bron: Verordening (EU) 2022/2065, artikel 25. De wet geldt voor alle platforms sinds 17 februari 2024. In Nederland houden de ACM en de Autoriteit Persoonsgegevens toezicht. Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd (artikel 19).
+Bron: Verordening (EU) 2022/2065. De wet geldt voor alle platforms sinds 17 februari 2024. In Nederland houden de ACM en de Autoriteit Persoonsgegevens toezicht. Dit verbod geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd.
 Ik zeg erbij: de wet noemt geen volledige lijst met patronen. Daarom is de test van vandaag nuttig: die vraagt naar het effect op jouw keuze.
 Voor vwo komt dit terug in opdracht 4.
-Ik laat het meteen toepassen: "Een marktplaats met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25?" Iedereen schrijft ja of nee. Goed: nee, kleine bedrijven zijn uitgezonderd. De klok blijft misleidend, alleen deze wet geldt er niet voor. Antwoordt iemand ja, dan vraag ik: "Voor wie geldt artikel 25?"
+Ik laat het meteen toepassen: "Een marktplaats met twee medewerkers laat een klok terugspringen. Valt die onder dit verbod?" Iedereen schrijft ja of nee. Goed: nee, kleine bedrijven zijn uitgezonderd. De klok blijft misleidend, alleen deze wet geldt er niet voor. Antwoordt iemand ja, dan vraag ik: "Voor wie geldt dit verbod?"
 -->
 
 ---

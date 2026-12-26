@@ -45,7 +45,7 @@ Beoordeel a op: hoogstens drie schermen, opzeggen even makkelijk als aanmelden, 
 
 **b.** (I) Voordeel: de wet blijft van toepassing op nieuwe trucs, ook als ze nog geen naam hebben. Nadeel: het is minder duidelijk wat precies verboden is, en een bedrijf kan zeggen dat het zijn ontwerp niet bedoeld heeft om te misleiden.
 
-**c.** (I) Er is geen goed antwoord. Een goed antwoord kiest en onderbouwt: bij "het geheel" past dat de gebruiker de route ervaart, niet het losse aanbod. Bij "het aanbod" past dat een eerlijk aanbod zelf niet verboden kan zijn. Let op: lid 2 van artikel 25 zegt dat het niet geldt voor praktijken die al onder de richtlijn oneerlijke handelspraktijken of de AVG vallen; een leerling die dat zelf noemt, heeft meer gelezen dan gevraagd.
+**c.** (I) Er is geen goed antwoord. Een goed antwoord kiest en onderbouwt: bij "het geheel" past dat de gebruiker de route ervaart, niet het losse aanbod. Bij "het aanbod" past dat een eerlijk aanbod zelf niet verboden kan zijn. Let op: in de wet zelf staat dat dit verbod niet geldt voor praktijken die al onder de richtlijn oneerlijke handelspraktijken of de AVG vallen; een leerling die dat zelf noemt, heeft meer gelezen dan gevraagd.
 
 De wet geldt alleen voor onlineplatforms. Een gewone webshop is dat niet, en kleine bedrijven zijn uitgezonderd. Daarom staat in de opdracht dat de apps als platform gelden.
 

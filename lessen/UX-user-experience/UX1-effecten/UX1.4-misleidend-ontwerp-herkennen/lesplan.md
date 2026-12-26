@@ -42,10 +42,10 @@ Vaste woorden: **misleidend ontwerp** (in het Engels dark pattern), **de test**,
 | 0:10 | Uitleg: de test | 6 | Past ze toe op Sportvos | Zegt het antwoord |
 | 0:12 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:13 | Voordoen | 8 | Denkt hardop bij Reisbeer | Zegt de vragen mee |
-| 0:17 | Controle 1 | 9 | Wisbordvraag over Plaatje | Overlegt 10 seconden, schrijft |
+| 0:17 | Controle 1 | 9 | Wisbordvraag over de Leesclub | Overlegt 10 seconden, schrijft |
 | 0:19 | Uitleg: drie soorten, controle 2 en 3 | 10, 11, 12 | Koppelt elke soort aan een effect | Schrijft een letter |
 | 0:26 | Uitleg: de grens, controle 4 | 13, 14 | Eerlijk tegenover misleidend | Schrijft een letter |
-| 0:30 | De regel | 15 | Noemt artikel 25 met twee beperkingen | Luistert |
+| 0:30 | De regel | 15 | Noemt de Europese regel met twee beperkingen | Luistert |
 | 0:31 | Zelfstandig werken | 16 | Loopt rond | Werkblad |
 | 0:45 | Exit-ticket en vooruitblik | 17, 18 | Deelt briefjes uit | Vult het briefje in |
 
@@ -67,7 +67,7 @@ Vaste woorden: **misleidend ontwerp** (in het Engels dark pattern), **de test**,
 | 1 | 6 | Met de test toets je dat |
 | 2 | 10 | Drie soorten: moeite, druk en verstopt, elk met een effect |
 | 3 | 13 | De grens: klopt het, zie je alles op tijd, en is nee zeggen even makkelijk? |
-| 4 | 15 | Onlineplatforms mogen niet misleiden (Digital Services Act, artikel 25) |
+| 4 | 15 | Onlineplatforms mogen niet misleiden (Digital Services Act) |
 
 **Slide 3 tot en met 5, 7 minuten.** Zeg nog niet "misleidend".
 
@@ -78,9 +78,9 @@ Vaste woorden: **misleidend ontwerp** (in het Engels dark pattern), **de test**,
 
 **Slide 10, 3 minuten.** Koppel elke soort aan een effect uit UX1.2. Moeite werkt op wat je doet, druk op wat je voelt en verstopt op wat je denkt. Zeg erbij dat bij verstopt alles waar kan zijn.
 
-**Slide 13 en 15, 3 minuten.** Een echte deadline is informatie: het klopt en je kunt nee zeggen. Noem daarna artikel 25 als feit, met twee beperkingen: het gaat om onlineplatforms, en kleine bedrijven zijn uitgezonderd. De wet noemt geen volledige lijst met patronen; daarom is de test nuttig.
+**Slide 13 en 15, 3 minuten.** Een echte deadline is informatie: het klopt en je kunt nee zeggen. Noem daarna de regel uit de Digital Services Act als feit, met twee beperkingen: het gaat om onlineplatforms, en kleine bedrijven zijn uitgezonderd. De wet noemt geen volledige lijst met patronen; daarom is de test nuttig.
 
-Laat de klas de regel meteen toepassen op een wisbordje: "Een marktplaats met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25, ja of nee?" Goed: nee. Zeg erbij dat de klok wel misleidend blijft; alleen deze wet geldt er niet voor. Antwoordt iemand ja, vraag dan: "Voor wie geldt artikel 25?"
+Laat de klas de regel meteen toepassen op een wisbordje: "Een marktplaats met twee medewerkers laat een klok terugspringen. Valt die onder dit verbod, ja of nee?" Goed: nee. Zeg erbij dat de klok wel misleidend blijft; alleen deze wet geldt er niet voor. Antwoordt iemand ja, vraag dan: "Voor wie geldt dit verbod?"
 
 ## Voordoen (hardop denken)
 
@@ -125,7 +125,7 @@ Zeg dan:
 | 1 | Vier schermen testen (A samen) | in de les | in de les, ook de tweede soort bij D | 6 (vwo 5) |
 | 2 | Eerlijk of misleidend: E en F | in de les | in de les, ook G | 4 (vwo 5) |
 | 3 | Het opzeggen bij Sportvos eerlijk maken | beginnen, rest thuis | thuis | 3 (vwo 0) |
-| 4 | Artikel 25 toepassen | overslaan | beginnen, rest thuis | vwo 3 |
+| 4 | De wet toepassen | overslaan | beginnen, rest thuis | vwo 3 |
 | 5 | Een scherm op je telefoon, en een scherm dat de grens test | extra | extra | zelf |
 
 Huiswerk: havo maakt opdracht 3 af (5 minuten). Vwo maakt opdracht 3 (8 minuten) en 4 (5 minuten) af.
@@ -147,7 +147,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 ## Differentiatie havo/vwo
 
 - **Havo:** de test, de soort en de grens toepassen (opdracht 1 en 2), en een eerste herontwerp (opdracht 3).
-- **Vwo:** twee soorten in scherm D, een grensgeval in G (een eerlijk aanbod in een misleidende route) en artikel 25 toepassen (opdracht 4).
+- **Vwo:** twee soorten in scherm D, een grensgeval in G (een eerlijk aanbod in een misleidende route) en de wet toepassen (opdracht 4).
 - **Snel klaar:** opdracht 5.
 - **Meer steun:** doe opdracht 1A en 1B samen, met de test op het bord.
 
@@ -170,4 +170,4 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 - Huiswerk kan zonder telefoon. Alleen opdracht 5 gebruikt een telefoon.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. Vergelijkbare patronen komen in echte apps voor; noem in de les geen merken als voorbeeld van misleiding.
-- Bron voor slide 15: Verordening (EU) 2022/2065 (Digital Services Act), artikel 25. Lid 1 verbiedt onlineplatforms om hun schermen zo te ontwerpen dat ze gebruikers misleiden of manipuleren, of hun vrije en geïnformeerde keuze verstoren. Lid 2 sluit praktijken uit die al onder richtlijn 2005/29/EG of de AVG vallen ([EDPB, richtsnoeren 3/2025](https://www.edpb.europa.eu/system/files/2026-09/edpb_guidelines_202503_interplay-dsa-gdpr_v2_en.pdf)). Artikel 19 zondert micro- en kleine ondernemingen uit; de verordening geldt vanaf 17 februari 2024 ([ACM, leidraad](https://www.acm.nl/system/files/documents/guidelines-dsa-due-diligence-obligations-for-intermediary-services.pdf)). In Nederland houden de ACM en de Autoriteit Persoonsgegevens toezicht; de Uitvoeringswet geldt vanaf 4 februari 2025 ([Rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2025/02/03/nederlands-toezicht-van-start-op-digitale-diensten-die-onder-de-dsa-vallen)). Geraadpleegd 2026-12-26. Over Nederlandse regels voor abonnementen zeg je in de les niets.
+- Bron voor slide 15: Verordening (EU) 2022/2065 (Digital Services Act), overwegingen 57 en 67 ([Raad van de EU](https://data.consilium.europa.eu/doc/document/PE-30-2022-REV-1/nl/pdf)). Overweging 67: onlineplatforms mogen gebruikers niet misleiden met het ontwerp van hun schermen; een voorbeeld is opzeggen veel omslachtiger maken dan aanmelden. Overweging 57: de extra plichten gelden niet voor micro- en kleine ondernemingen. Wat al onder de regels over oneerlijke handelspraktijken of de AVG valt, hoort niet bij dit verbod ([EDPB, richtsnoeren 3/2025](https://www.edpb.europa.eu/system/files/2026-09/edpb_guidelines_202503_interplay-dsa-gdpr_v2_en.pdf)). De wet geldt voor alle platforms sinds 17 februari 2024 ([ACM, leidraad](https://www.acm.nl/system/files/documents/guidelines-dsa-due-diligence-obligations-for-intermediary-services.pdf)). In Nederland houden de ACM en de Autoriteit Persoonsgegevens toezicht; de Uitvoeringswet geldt vanaf 4 februari 2025 ([Rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2025/02/03/nederlands-toezicht-van-start-op-digitale-diensten-die-onder-de-dsa-vallen)). Geraadpleegd 2026-12-26. Over Nederlandse regels voor abonnementen zeg je in de les niets.
