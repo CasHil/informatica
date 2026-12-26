@@ -37,26 +37,27 @@ De doelen komen pas op slide 6: de klas telt eerst zelf de rondreizen en ziet de
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over het kruispunt | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 tot 5 | Kortste rondreis zoeken, rondreizen tellen, de tijd | Zoekt in tweetallen, voorspelt |
 | 0:13 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:14 | Uitleg: faculteit | 7 en 8 | n! op de ladder, wisbordvraag | Rekent, schrijft op |
-| 0:18 | Voordoen | 9 en 10 | Zeven steden: keuzes tellen, wisbordvraag | Volgt mee, rekent |
-| 0:24 | Uitleg: nakijken en vinden | 11 tot 13 | Nakijken is snel, vinden niet; wisbordvraag | Telt mee, kiest |
-| 0:30 | Begeleide inoefening | 14 | Werkblad opdracht 1 | Rekent mee |
-| 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
+| 0:14 | Uitleg: faculteit | 7 | n! op de ladder | Voorspelt |
+| 0:17 | Voordoen | 8 | Zeven steden: keuzes tellen | Volgt mee |
+| 0:20 | Controle 2 en 3 | 9 en 10 | Twee wisbordvragen | Schrijft op |
+| 0:22 | Uitleg: nakijken en vinden | 11 tot 13 | Nakijken is snel, vinden niet; wisbordvraag | Telt mee, kiest |
+| 0:28 | Begeleide inoefening | 14 | Werkblad opdracht 1 | Rekent mee |
+| 0:33 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 9, en slide 11 en 12 samen. De klas voorspelt bij elke klik.
+Het langste stuk uitleg achter elkaar is 5 minuten: het uitleggen op slide 7 en het voordoen op slide 8, en slide 11 en 12 samen. De klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Sla slide 12 over en zeg de zin bij controle 4. Klik op slide 5 alleen tot 20 steden en zeg de rest. Het zelfstandig werken wordt dan 8 minuten: opdracht 2a en 3a tot en met 3d. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 over en zeg de zin bij controle 4. Klik op slide 5 alleen tot 20 steden en zeg de rest. Het zelfstandig werken wordt dan 10 minuten: opdracht 2a en 3d, havo ook 3a tot en met 3c. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** "X doet 100 · n stappen, Y doet n². Bij welke n doen ze evenveel?" Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** "X doet 5 · n² stappen, Y doet 400 · n. Bij welke n doen ze evenveel?" Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed: A (n = 100).
-- B (n = 10): de leerling kijkt naar n = 10, waar Y 100 doet en X 1000.
-- C en D: een of twee nullen te veel.
+- Goed: A (n = 80).
+- B (n = 400): de leerling vergeet de 5.
+- C (n = 2000): 400 · 5 in plaats van 400 : 5. D: een nul te weinig.
 
-Onder de 80%: vul n = 10, 100 en 1000 in op het bord. Vraag daarna mondeling: "Neem je bij elke kruising de kortste weg, krijg je dan altijd de kortste route?" Nee (B1.9). Dat zie je terug op slide 3.
+Onder de 80%: vul n = 10, 80 en 100 in op het bord. Vraag daarna mondeling: "Neem je bij elke kruising de kortste weg, krijg je dan altijd de kortste route?" Nee (B1.9). Dat zie je terug op slide 3.
 
 ## Uitleg in kleine stappen
 
@@ -78,7 +79,7 @@ Helpende vragen: "Wat is hier anders dan bij 2ⁿ?" en "Waarom deel ik door 2?"
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 5 minuten.** Zeven steden, één klik per denkstap. De zinnen per klik staan in de notities.
+**Slide 8, 3 minuten.** Zeven steden, één klik per denkstap. De zinnen per klik staan in de notities.
 
 Sluit af met: "Ik controleer met een kleiner geval: bij vijf steden kwam ik op 12, en dat klopte met onze lijst."
 
@@ -89,7 +90,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 | Is A, C, B, E, D (zonder terug naar A) een rondreis langs vijf steden, ja of nee? | Nee | 1 | Wijs op de kaart: hoeveel wegen heb je gereden, en ben je weer bij het begin? |
-| 2 | 8 | Hoeveel rondreizen bij 7 steden? | B (360) | 1 | Terug naar slide 4: keuzes, product, delen |
+| 2 | 9 | Hoeveel rondreizen bij 10 steden? | B (9!/2) | 1 | Terug naar slide 4: keuzes, product, delen |
 | 3 | 10 | 18 steden (1,8 · 10¹⁴ rondreizen): een dag genoeg? | C (nee, ongeveer 2 dagen) | 2 | Eerst delen door 10⁹, dan door 86 400 |
 | 4 | 13 | Welke zin klopt? | D (nakijken snel, snelle methode om te vinden onbekend) | 3 | Slide 11 opnieuw: 20 tegen 6 · 10¹⁶ |
 | 5 | 14 | Opdracht 1c: 9 steden | 20 160 | 1 | Doe 1c samen met de keuzes 8, 7, …, 1 |
@@ -97,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, Ja: de leerling vergeet dat een rondreis ook terugkeert naar de startstad.
-- Moment 2, A: rekent 7 · 7. C: vergeet te delen door 2. D: neemt 7! in plaats van 6!, dus vergeet dat A vastligt.
+- Moment 2, A: neemt 10! in plaats van 9!, dus vergeet dat A vastligt. C: vergeet te delen door 2. D: rekent 10 · 10.
 - Moment 3, A of B: verwart 10¹⁴ met 10¹³ of rekent in minuten. D: onthoudt "20 steden is twee jaar".
 - Moment 4, A: verwart nakijken met alles proberen. B: onbekend is niet bewezen onmogelijk. C: denkt dat de computer het probleem is.
 - Moment 5: 40 320 (niet gedeeld), 362 880 (9! in plaats van 8!), 81 of 18.
@@ -110,18 +111,19 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Een rekenmachine mag; de faculteiten staan op het werkblad.
+**Slide 15, 13 minuten.** Begin pas als moment 4 en 5 goed gingen. Een rekenmachine mag; de faculteiten staan op het werkblad.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 2a | Past alles proberen in een dag? | in de les | in de les |
 | 2b | Tot hoeveel steden? | in de les | huiswerk |
-| 3a tot en met 3d | Rondreizen nakijken, zeker weten | in de les | in de les |
+| 3a tot en met 3c | Rondreizen nakijken | in de les | niet |
+| 3d | Zeker weten welke de kortste is | in de les | in de les |
 | 3e | Nakijken tegenover vinden bij 20 steden | huiswerk | huiswerk |
 | 4a | Een 1000 keer snellere computer | in de les | niet |
 | 4b en 4c | Waarom dat weinig helpt | klaar of huiswerk | niet |
-| 5a en 5b | Een slimmere methode: n² · 2ⁿ | niet | in de les |
-| 5c tot en met 5f | Nog steeds exponentieel; n! tegenover cⁿ | niet | klaar of huiswerk |
+| 5a tot en met 5c | Een slimmere methode: n² · 2ⁿ | niet | in de les |
+| 5d tot en met 5f | Nog steeds exponentieel; n! tegenover cⁿ | niet | klaar of huiswerk |
 | 6 | Python: alle rondreizen proberen | huiswerk | huiswerk |
 
 Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Vraag 6f is extra. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
@@ -130,8 +132,8 @@ Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen compute
 
 **Slide 16, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Hoeveel rondreizen zijn er bij 6 steden? (doel 1; 60)
-2. Past alles proberen binnen een dag bij 15 steden? En bij 25? (doel 2; ja, ongeveer 44 seconden; nee, ongeveer 9,8 miljoen jaar)
+1. Hoeveel rondreizen zijn er bij 11 steden? (doel 1; 1 814 400)
+2. Kan alles proberen binnen een dag bij 16 steden? En bij 19? Geef 15! ≈ 1,3 · 10¹² en 18! ≈ 6,4 · 10¹⁵. (doel 2; ja, 11 minuten; nee, 37 dagen)
 3. Een rondreis nakijken is snel, de beste vinden niet. Leg uit. (doel 3)
 
 Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschil tussen nakijken en vinden … %, alleen "moeilijk" … %. Wie alleen "moeilijk" schrijft, maakt thuis opdracht 3e opnieuw. Is minder dan 80% goed bij vraag 3, begin G1.4 dan met: "Wat kost nakijken van een rondreis, en wat kost alles proberen?"
@@ -142,7 +144,7 @@ Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschi
 
 - **Havo:** rondreizen tellen, haalbaar binnen een dag, nakijken tegenover vinden en wat een snellere computer oplevert (opdracht 2, 3 en 4).
 - **Vwo:** de slimmere methode die nog steeds exponentieel is (opdracht 5a tot en met 5d) en waarom n! elk cⁿ inhaalt (5e en 5f).
-- **Sneller klaar:** havo 4b, vwo 5c, of opdracht 6.
+- **Sneller klaar:** havo 4b, vwo 5d, of opdracht 6.
 - **Meer steun nodig:** laat bij opdracht 1 eerst de keuzes uitschrijven (5 · 4 · 3 · 2 · 1) en dan pas rekenen.
 
 ## Misconcepties
@@ -159,7 +161,7 @@ Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschi
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de afstanden voor slide 3). Deel het uit bij slide 3. De formule staat pas onder opdracht 0; laat de klas daar stoppen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de afstanden voor slide 3). Deel het uit bij slide 3. De formule staat pas bij opdracht 1; laat de klas na opdracht 0 stoppen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rondreis.py`](rondreis.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait zonder foutmelding in elke Python 3-versie. n = 11 duurt ongeveer tien seconden, n = 13 ongeveer twintig minuten.
 - Feiten: (n − 1)! / 2 geldt als de afstand heen en terug gelijk is. Held, M. en Karp, R.M. (1962), "A Dynamic Programming Approach to Sequencing Problems", J. SIAM 10(1), 196-210, doi:10.1137/0110015. De Concorde-oplosser loste een rondreis langs 85 900 steden op: W. Cook, https://math.uwaterloo.ca/tsp/pla85900/index.html. De leeftijd van het heelal komt van Planck Collaboration (2020), A&A 641, A6, arXiv:1807.06209. Alle drie geraadpleegd op 8 december 2026.

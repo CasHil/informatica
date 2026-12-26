@@ -26,16 +26,16 @@ Werk samen met je buur. Dit zijn de afstanden in kilometers:
 | A, ... , A | | A, ... , A | |
 | A, ... , A | | A, ... , A | |
 | A, ... , A | | A, ... , A | |
-| A, ... , A | | A, ... , A | |
-| A, ... , A | | A, ... , A | |
+
+Meer nodig? Schrijf verder op de achterkant.
 
 Kortste rondreis: ............................  lengte: ........
 
 **b.** Hoeveel rondreizen zijn er, denk je? ........
 
-> **Wat je nodig hebt.** Een **rondreis** gaat langs alle steden en weer terug naar de stad waar je begon. Bij n steden zijn er **(n − 1)! / 2** rondreizen. Hierin is n! (spreek uit: n faculteit) het product n · (n − 1) · … · 2 · 1. Een computer bekijkt 10⁹ rondreizen per seconde. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen.
-
 ## Opdracht 1: rondreizen tellen
+
+> **Wat je nodig hebt.** Een **rondreis** gaat langs alle steden en weer terug naar de stad waar je begon. Bij n steden zijn er **(n − 1)! / 2** rondreizen. Hierin is n! (spreek uit: n faculteit) het product n · (n − 1) · … · 2 · 1. Een computer bekijkt 10⁹ rondreizen per seconde. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen.
 
 Reken het aantal rondreizen uit met (n − 1)! / 2.
 
@@ -69,7 +69,7 @@ Gebruik de afstanden van opdracht 0.
 
 **c.** Bereken de lengte van A, C, B, E, D, A: ........
 
-**d.** Weet je nu zeker welke rondreis de kortste van alle is? Leg uit wat je daarvoor moet doen, en hoeveel optellingen dat kost.
+**d.** Weet je zeker welke rondreis de kortste van alle is? Leg uit wat je daarvoor moet doen, en hoeveel optellingen dat kost.
 
 **e.** Hoeveel optellingen kost het om één rondreis langs 20 steden na te kijken? En hoeveel rondreizen zijn er bij 20 steden?
 
@@ -131,7 +131,7 @@ Je docent geeft je het bestand `rondreis.py`. Open het in je programmeeromgeving
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 0, hint 1.** Kies eerst de eerste stad na A. Zet daarna de andere drie in elke volgorde.
-- **Opdracht 0, hint 2.** Probeer eerst alle rondreizen die met A, B beginnen. Dat zijn er zes.
+- **Opdracht 0, hint 2.** Probeer eerst alle rondreizen die met A, B beginnen.
 - **Opdracht 1, hint 1.** Welke stad ligt vast? Hoeveel keuzes heb je daarna?
 - **Opdracht 1, hint 2.** Bij a reken je eerst 5 · 4 · 3 · 2 · 1 uit.
 - **Opdracht 2, hint 1.** Bij 12 steden gebruik je 11!. Deel dat door 2.
@@ -143,4 +143,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Bij a met 10 steden reken je 10 · 10 · 2¹⁰ uit.
 - **Opdracht 5, hint 2.** Bij f: met welk getal vermenigvuldig je om van n! naar (n + 1)! te gaan?
 - **Opdracht 6, hint 1.** Bij a: het programma houdt stad 0 vast. Hoeveel volgordes hebben de andere negen?
-- **Opdracht 6, hint 2.** Bij e: van 10 naar 13 steden doe je 10 · 11 · 12 keer zoveel werk.
+- **Opdracht 6, hint 2.** Bij e: hoeveel keer zoveel werk is van 10 naar 11 steden? En daarna naar 12?

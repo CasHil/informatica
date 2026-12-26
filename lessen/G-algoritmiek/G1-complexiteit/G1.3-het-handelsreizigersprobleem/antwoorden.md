@@ -59,7 +59,7 @@ Veelgemaakte fouten:
 
 **c.** (T1) 9 + 4 + 13 + 3 + 3 = **32**.
 
-**d.** (I) Nee. A, C, B, E, D, A is de kortste van de drie, maar dat zegt niets over de andere. Zeker weten kan alleen door alle 12 rondreizen na te kijken: 12 keer 5 optellingen is 60 optellingen.
+**d.** (I) Nee. A, C, B, E, D, A is de kortste van a tot en met c, maar dat zegt niets over de andere. Zeker weten kan alleen door alle 12 rondreizen na te kijken: 12 keer 5 optellingen is 60 optellingen.
 
 **e.** (T1) Nakijken kost **20** optellingen. Er zijn 19! / 2 = **60 822 550 204 416 000** (6,1 · 10¹⁶) rondreizen. Nakijken is snel, vinden door alles te proberen niet.
 
@@ -118,15 +118,15 @@ Eén uitvoer (de tijden verschillen per computer):
 
 | Moment | Goed | Toelichting |
 | --- | --- | --- |
-| Ophaalvraag (slide 2) | A, n = 100 | 100 · n = n² |
+| Ophaalvraag (slide 2) | A, n = 80 | 5 · n² = 400 · n |
 | 1 (slide 4) | Nee | een rondreis gaat langs alle steden én terug naar het begin |
-| 2 (slide 8) | B, 360 | 6! / 2 |
+| 2 (slide 9) | B, 9!/2 | (10 − 1)! / 2 |
 | 3 (slide 10) | C, nee, ongeveer 2 dagen | 177 844 s = 2,06 dagen |
 | 4 (slide 13) | D | nakijken is snel, maar een snelle methode om te vinden is onbekend |
 | 5 (slide 14) | 60; 2520; 20 160 | werkblad opdracht 1 |
 
 ## Exit-ticket
 
-1. (T1) Doel 1. **60** (5! / 2). Veelgemaakte fouten: 120 (vergeet de deling door 2); 720 (6! in plaats van 5!); 36 (6²).
-2. (T1) Doel 2. 15 steden: 14! / 2 = 43 589 145 600 rondreizen, ongeveer 44 seconden: **ja**. 25 steden: 24! / 2 = 3,1 · 10²³ rondreizen, ongeveer 9,8 miljoen jaar: **nee**. Veelgemaakte fouten: "ja" bij 25 steden (de leerling rekent met 2ⁿ of onthoudt alleen 20 steden = twee jaar); "nee" bij 15 steden (de leerling gokt dat meer steden altijd te veel is); 15! in plaats van 14! gebruiken.
+1. (T1) Doel 1. **1 814 400** (10! / 2). Veelgemaakte fouten: 3 628 800 (vergeet de deling door 2); 19 958 400 (11! in plaats van 10!); 121 (11²).
+2. (T1) Doel 2. 16 steden: 15! / 2 ≈ 6,5 · 10¹¹ rondreizen, ongeveer 11 minuten: **ja**. 19 steden: 18! / 2 = 3,2 · 10¹⁵ rondreizen, ongeveer 37 dagen: **nee**. Veelgemaakte fouten: de deling door 2 vergeten; seconden aanzien voor uren; "ja" bij 19 steden (de leerling onthoudt dat pas 20 steden twee jaar duurt).
 3. (R) Doel 3. Een goed antwoord: een rondreis nakijken kost n optellingen (bij 20 steden maar 20), alle rondreizen langslopen kost (n − 1)! / 2 en niemand kent een snelle methode voor alle gevallen. "Moeilijk" is niet "onmogelijk" en ook niet "een snellere computer lost het op". Veelgemaakte fouten: alleen "het zijn er heel veel" (geen contrast met nakijken); "het kan niet" (moeilijk is niet bewezen onmogelijk); "een snellere computer lost het op".
