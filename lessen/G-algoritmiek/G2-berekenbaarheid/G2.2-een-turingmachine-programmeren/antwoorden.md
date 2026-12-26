@@ -134,6 +134,8 @@ Band 101 wordt 1010 in 4 stappen.
 
 **c.** Er is geen vast antwoord; het gaat om de redenering. Vastlopen is eerlijk: 0 min 1 bestaat niet bij natuurlijke getallen. Een regel `q1 _ _ → stop` zou stoppen met 1 op de band, en dat is fout. Wie ook ziet dat 1000 de uitkomst 0111 geeft (met een nul vooraan), heeft goed nagedacht.
 
+**d.** (extra) Ja. Verander `q0 _ _ ← q1` in `q0 _ _ ← q2`. Voeg `q2 0 0 ← q1` en `q2 1 1 ← q1` toe: q2 slaat het laatste cijfer over. De rest blijft. 1 wordt 11, 10 wordt 100 en 111 wordt 1001.
+
 ## Exit-ticket
 
 1. Fase 1: naar rechts lopen tot het lege vakje. Fase 2: een stap terug en de laatste 1 wissen. Regels van fase 1: `q0 1 1 → q0` en `q0 _ _ ← q1` (doel 1). Veelgemaakt: een plan zonder fasen, of alleen de regel voor 1.

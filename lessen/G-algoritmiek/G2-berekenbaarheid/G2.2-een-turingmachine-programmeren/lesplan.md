@@ -77,35 +77,19 @@ Vraag daarna: "Welke cijfers veranderden, en waarom?" De rechtse 1 werd 0 en gaf
 
 **Slide 7, 3 minuten.** Per klik komt er één regel bij. Vraag eerst: "Welke fase is dit? Welk symbool kan hier staan?" Klik dan.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Fase 1: naar rechts lopen. Ik ben in q0. Bij een 0 laat ik alles staan en loop ik door." |
-| 2 | "Een 1 laat ik ook staan. Ik blijf in q0, want ik loop nog." |
-| 3 | "Een leeg vakje: het getal is op. Ik ga één vakje naar links en wissel naar q1." |
-| 4 | "Fase 2: optellen. 1 plus 1 is 0, en er gaat één naar links. Ik schrijf 0 en blijf in q1: zo onthoud ik die ene." |
-| 5 | "Een 0 plus de overdracht is 1. Er gaat niets meer door. Ik schrijf 1 en stop." |
-| 6 | "Waren alle cijfers 1, dan leest q1 een leeg vakje. Ik schrijf daar een 1 en stop. Nu heeft elke toestand een regel voor 0, 1 en leeg: de tabel is compleet." |
+De zinnen per klik staan in de notities.
 
 Stel op slide 7 meteen moment 2 op het wisbordje: "Een tabel met symbolen 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is die tabel compleet, ja of nee?" (Nee: de regel voor leeg ontbreekt.)
 
 **Slide 9, 3 minuten.** Voer 1011 uit. Zeg voor elke klik: "Toestand …, de kop leest …, welke regel?" Een leerling wijst de rij aan, daarna klik je.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 4 | "q0 leest 1, 0, 1 en 1. Ik laat alles staan en loop door." |
-| 5 | "Een leeg vakje. Ik draai om en ga naar q1." |
-| 6 en 7 | "q1 leest een 1: ik schrijf 0 en ga naar links. Ik blijf in q1." |
-| 8 | "q1 leest een 0: ik schrijf 1 en stop. Er staat 1100, na acht stappen." |
+De zinnen per klik staan in de notities.
 
 Zet 8 stappen op het bord; vwo gebruikt het in opdracht 6. Haakt iemand af, ga dan één stap terug en laat de rij aanwijzen.
 
 **Slide 11, 2 minuten.** Dezelfde machine op 111. De klas wijst de regel aan.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 4 | "Drie keer q0 en een 1, dan een leeg vakje: ik draai om." |
-| 5 tot 7 | "Elke 1 wordt 0, en de overdracht blijft." |
-| 8 | "Nu leest q1 een leeg vakje links van het getal. Regel zes: schrijf 1. Er staat 1000. Bij 1011 gebruikte de machine regel zes nooit. Daarom test je ook de rand." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -117,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 7 | Een tabel voor 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is hij compleet, ja of nee? | Nee | 1 | Wijs alle zes regels op slide 7 aan: per toestand moet elk symbool erin |
 | 3 | 8 | In q1 leest de kop een 0. Wat gebeurt er? | B (schrijf 1, links, stop) | 2 | Dezelfde vraag voor "q0 leest 1"; een leerling wijst de rij aan |
 | 4 | 10 | 111 plus 1: wat staat er na afloop? | A (1000) | 2 | Voer 111 samen uit op het bord |
-| 5 | 12 | Welke invoer vindt de ontbrekende regel? | D (111) | 3 | Voer deze tabel met de hand uit op 111 tot hij vastloopt |
+| 5 | 12 | Bij welke invoer loopt deze machine vast? | D (111) | 3 | Voer deze tabel met de hand uit op 111 tot hij vastloopt |
 | 6 | 14 | Band 1001 in de even-oneven-machine: wat schrijft hij? | A (E) | 1 en 2 | Nog een keer met 111 (drie enen: N) |
 
 Wat een fout antwoord betekent:
@@ -149,7 +133,9 @@ De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 6 en 7. De 
 | 4 | Testen; een machine die nooit stopt | a tot en met e in de les, f huiswerk | a tot en met e in de les, f huiswerk |
 | 5 | Zelf een machine ontwerpen | a in de les, b tot en met d huiswerk | niet |
 | 6 | Hoeveel stappen: n + k + 2 | niet | a tot en met c in de les, d en e huiswerk |
-| 7 | Min één ontwerpen | niet | a in de les, b en c huiswerk |
+| 7 | Min één ontwerpen; d is (extra): plus twee | niet | a in de les, b en c huiswerk, d extra |
+
+Huiswerk is ongeveer 20 minuten en kan zonder computer.
 
 Wie bij moment 5 of 6 fout had, begint met jou aan opdracht 3 en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 4) of "In welke fase zit je nu?" (opdracht 5 en 7).
 
@@ -187,7 +173,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, een invoer zonder 0 … %. He
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met de bandstroken van opdracht 1 (één per leerling).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de bandstroken van opdracht 1 (één per leerling). Print opdracht 1 apart en deel die uit bij slide 3. Deel de rest uit bij slide 13: daar staat de tabel van plus één op.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 13 is interactief: bedien de simulator daar in het venster dat de klas ziet, niet in de presentatorweergave.
 - Voor wie thuis verder wil: `turing.py` uit [G2.1](../G2.1-wat-is-rekenen-turingmachine/turing.py).

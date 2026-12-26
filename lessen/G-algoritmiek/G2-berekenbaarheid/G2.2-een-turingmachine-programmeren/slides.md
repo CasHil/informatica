@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica,
 layout: cover
 ---
 
-# Een machine programmeren
+# Een Turingmachine programmeren
 
-De Turingmachine aan het werk
+Kun jij rekenen zonder te kijken?
 
 <!--
 Les G2.2. Vorige les: G2.1 De Turingmachine: wat is rekenen?. Volgende les: G2.3 Het stopprobleem.
@@ -40,12 +40,16 @@ clicks: 1
 
 # Maak van 1011 het getal 1100
 
-- Jij bent de kop en ziet de strook niet
-- Je partner is de band
+- Opdracht 1: jij bent de kop
+- Je buur is de band; jij kijkt niet
 - Jij zegt "lees", de band antwoordt
 - Daarna: schrijf dit, ga die kant op
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Ronde 2: wissel. Maak van 111 het getal 1000.</div>
+<v-click>
+
+Ronde 2: wissel. Maak van 111 het getal 1000.
+
+</v-click>
 
 <!--
 ONTDEKKEN (0:03 tot 0:09). De band legt een strook papier neer met de cijfers 1011 en lege vakjes links en rechts (opdracht 1 op het werkblad). De kop zit achter een boek of draait zich om en ziet de strook niet.
@@ -62,7 +66,13 @@ clicks: 1
 
 # Wat moest jij als kop onthouden?
 
-<div v-click style="font-size: 32px; margin-top: 28px">In welke <Marker>fase</Marker> je zat: naar rechts lopen, of optellen.</div>
+Schrijf het op in één zin.
+
+<v-click>
+
+In welke <Marker>fase</Marker> je zat: naar rechts lopen, of optellen.
+
+</v-click>
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). Eerst schrijft iedereen in één zin op een wisbordje wat ze moesten onthouden. Bordjes omhoog, ik lees er drie voor.
@@ -93,9 +103,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: een plan in een regeltabel
-- Uitvoeren: een spoortabel invullen
-- Testen: gewoon geval en randgeval kiezen
+- Een plan omzetten in een regeltabel
+- De machine stap voor stap volgen
+- Testen met gewoon geval en randgeval
 
 </Stagger>
 
@@ -129,7 +139,13 @@ const uitleg = [
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: per toestand en per symbool dat je kunt tegenkomen, één regel. Eén klik per regel.
 Eerst twintig seconden notatie, uit G2.1: een regel zegt "in deze toestand, bij dit symbool: schrijf dit, ga die kant op, ga naar die toestand". `_` is een leeg vakje. `stop` is de eindtoestand.
-Ik denk hardop per klik, zie het lesplan. Eerst vraag ik steeds: "Welke fase is dit? Welk symbool kan hier staan?" Dan klik ik.
+Ik denk hardop per klik. Eerst vraag ik steeds: "Welke fase is dit? Welk symbool kan hier staan?" Dan klik ik.
+Klik 1: "Fase 1: naar rechts lopen. Ik ben in q0. Bij een 0 laat ik alles staan en loop ik door."
+Klik 2: "Een 1 laat ik ook staan. Ik blijf in q0, want ik loop nog."
+Klik 3: "Een leeg vakje: het getal is op. Ik ga één vakje naar links en wissel naar q1."
+Klik 4: "Fase 2: optellen. 1 plus 1 is 0, en er gaat één naar links. Ik schrijf 0 en blijf in q1: zo onthoud ik die ene."
+Klik 5: "Een 0 plus de overdracht is 1. Er gaat niets meer door. Ik schrijf 1 en stop."
+Klik 6: "Waren alle cijfers 1, dan leest q1 een leeg vakje. Ik schrijf daar een 1 en stop."
 Ik wijs erop dat toestand q0 drie symbolen kan tegenkomen (0, 1, leeg), dus drie regels. Toestand q1 ook. Zes regels in totaal: dat is "de tabel is compleet".
 Wat ik nog niet laat zien: meerdere symbolen buiten 0, 1 en leeg, en een machine met meer dan twee toestanden.
 CONTROLE 2 (wisbordje, doel 1): "Een tabel voor 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is die tabel compleet, ja of nee?" Goed: nee, de regel voor een leeg vakje ontbreekt.
@@ -218,7 +234,7 @@ Ook 8 stappen, net als 1011. Dat is toeval: 1111 kost er tien.
 clicks: 1
 ---
 
-# Welke invoer vindt de ontbrekende regel?
+# Bij welke invoer loopt deze machine vast?
 
 <script setup>
 const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q1', 'q1 0 1 ← stop']
@@ -241,7 +257,7 @@ Heeft minder dan 80% het goed, dan voer ik deze tabel met de hand uit op 111 tot
 layout: default
 ---
 
-# Wij doen: even of oneven aantal enen?
+# Opdracht 2: even of oneven aantal enen?
 
 <script setup>
 const start = ['even 0 0 → even', 'even 1 1 → oneven']
@@ -250,7 +266,7 @@ const start = ['even 0 0 → even', 'even 1 1 → oneven']
 <Turingmachine modus="zelf" bewerkbaar band="1101" begin="even" :regels="start" :venster="11" :invoer-regels="4" />
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:30). Werkblad opdracht 2. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.
+BEGELEIDE INOEFENING (0:24 tot 0:30). Deel nu de rest van het werkblad uit. Werkblad opdracht 2. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.
 Taak: de machine telt de enen op de band. Is het aantal even, schrijf E achter de rij; is het oneven, schrijf N (van niet even). Beginnen in toestand even, kop op het eerste symbool.
 Toestanden hebben namen die zeggen wat ze onthouden: even en oneven. Ik zeg: "Net als bij de automaten in B3: de toestand onthoudt het enige wat nodig is."
 Ik heb twee regels getypt. Ik druk op Stap: op 1101 leest even een 1 (naar oneven), dan leest oneven de volgende 1 en daar is geen regel voor: de machine loopt vast na één stap. Dan vraag ik: "Waar loopt hij vast? Welke regel mist?"
@@ -290,16 +306,13 @@ Ik ga pas door als ongeveer 80% het goed heeft. Anders doe ik het nog een keer m
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 4, 6 en 7
-- Eerste twee minuten: geen hulp
+- Havo: opdracht 3, 4a–e en 5a
+- Vwo: opdracht 4a–e, 6a–c en 7a
+- Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Verzin zelf een machine en laat je buur hem testen.
-
-</div>
+Klaar? Verzin een machine; je buur test hem.
+Thuis havo: 4f en 5b–d. Thuis vwo: 3, 4f, 6d–e en 7b–c.
 
 <Timer :minuten="13" />
 
@@ -317,6 +330,8 @@ Ik loop eerst langs wie bij controle 5 en 6 twijfelde.
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 1. Een machine haalt de laatste 1 weg (1111 wordt 111). Noem twee fasen. Schrijf de regels van de eerste.
 2. Een tabel heeft alleen regels voor 1 en leeg. Welke invoer loopt vast?
