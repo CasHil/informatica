@@ -131,9 +131,8 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
-Goed: B. Het staat in geen enkel gegeven, het volgt uit "vrijdagavond ver weg" bij elkaar met de vorige weken.
+Goed: B. Het staat in geen enkel gegeven. Het volgt uit "vrijdagavond ver weg" en het concertkaartje samen.
 Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Ik vraag: "Staat dit ergens letterlijk?"
-Wie D kiest, wijst een los gegeven aan: het staat letterlijk in het rooster.
 Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
 Heeft minder dan 80% het goed, dan ga ik terug naar de gele regels op slide 5 (klik 3).
 -->
@@ -215,7 +214,8 @@ layout: statement
 Herleidbaar: je kunt uitzoeken bij wie het hoort. Anoniem: niemand kan dat.
 
 <!--
-UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
+UITLEG stap 3 (0:26 tot 0:28). Voor de uitleg, voor wie snel is: "Een lijst met anderhalf miljoen telefoons, zonder namen. Hoeveel plekken met een tijd heb je nodig om één persoon te vinden: 4, 40 of 400?" Goed: 4 (bron hieronder).
+Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
 Ik vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
 Achtergrond voor mijzelf, niet op de slide: een bekend onderzoek (De Montjoye e.a., 2013, Scientific Reports) vond dat vier plaatsen met tijdstip in een dataset van 1,5 miljoen telefoongebruikers bij ongeveer 95% één persoon aanwijzen. Bron: De Montjoye, Hidalgo, Verleysen & Blondel (2013), Unique in the Crowd: The privacy bounds of human mobility, Scientific Reports 3, 1376.
 Wat er nog niet bij komt: het woord "persoonsgegeven" en de wet (F3.2).

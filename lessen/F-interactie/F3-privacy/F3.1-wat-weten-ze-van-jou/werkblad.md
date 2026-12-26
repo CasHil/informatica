@@ -91,7 +91,7 @@ Een bedrijf bewaart de plekken van zes gebruikers. Er staan geen namen bij, alle
 
 Denk aan gisteren. Je hoeft dit niet in te leveren: het gaat over jezelf.
 
-**a.** Schrijf in je schrift vijf sporen op die je achterliet zonder iets te typen, zoals een pas, een app of een camera.
+**a.** Schrijf in je schrift vijf dingen op die gisteren iets over jou opsloegen zonder dat je iets typte, zoals een pas, een app of een camera. Dat zijn jouw sporen.
 
 **b.** Schrijf bij elk spoor wie het kan bewaren.
 
@@ -131,8 +131,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 2, hint 1.** Kijk hoe vaak iets gebeurt. Is het elke week of één keer?
 - **Opdracht 2, hint 2.** Vraag bij elke regel: kan het ook iets anders betekenen?
-- **Opdracht 3, hint 1.** Bedenk eerst wat deze ontvanger wil: verkopen, stelen of iemand aannemen.
+- **Opdracht 3, hint 1.** Bedenk eerst wat deze ontvanger zelf wil.
 - **Opdracht 4, hint 1.** Streep in de tabel de gebruikers weg die niet passen.
-- **Opdracht 4, hint 2.** Voor d: had je een naam nodig om Noor te vinden?
+- **Opdracht 4, hint 2.** Voor d: kijk hoe je bij c Noor vond. Wat had je daarvoor nodig?
 - **Opdracht 6, hint 1.** Bij a: past het gegeven in een kolom van een tabel?
-- **Opdracht 6, hint 2.** Bij e: denk aan iets waardoor de tent niet voor haarzelf lijkt.
+- **Opdracht 6, hint 2.** Bij e: welk nieuw gegeven zou jou aan de voorspelling laten twijfelen?

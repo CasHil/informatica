@@ -45,7 +45,7 @@ De doelen komen pas op slide 7: de klas merkt eerst zelf dat de cijfers stijgen 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, waarin de klas vanaf klik 3 meezegt.
 
-> **Loopt de les uit?** Sla slide 15 tot 17 over en doe die in F3.2. Of sla slide 13 en 14 over en doe die in F3.2 bij het begrip persoonsgegeven; opdracht 4 wordt dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 15 en 16 over en zeg bij slide 17: "Een tabel met vaste kolommen heet gestructureerd. Tekst, foto en geluid heten ongestructureerd." Van opdracht 6 maken ze dan alleen a. Sla slide 13 en 14 niet over: vraag 3 van het exit-ticket gaat erover. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
