@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "wanneer-ziet-het-programma-de-knop",
     "titel": "Wanneer ziet het programma de knop",
-    "intro": "Bovenaan zie je wanneer de noodstopknop wordt ingedrukt, daaronder de lamp en onderaan wat het programma doet, van 0 tot 7 seconden. Programma 1 zet de lamp een halve seconde aan, slaapt, zet hem uit, slaapt en kijkt dan pas naar de knop. Druk op **Volgende** en kijk welke drukken het ziet.",
+    "intro": "Ziet dit programma elke druk op de knop? Boven staat de knop, daaronder de lamp en het programma. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Slapen",
@@ -61,7 +61,7 @@
     "dia": 8,
     "slug": "elke-taak-met-een-eigen-klok",
     "titel": "Elke taak met een eigen klok",
-    "intro": "Dit programma laat een lamp om de 500 ms wisselen en let op een noodstopknop, zonder lang te slapen. Het kijkt steeds op de klok en onthoudt per taak wanneer die voor het laatst aan de beurt was. Druk op **Volgende** om ronde voor ronde mee te lopen.",
+    "intro": "Hoe knippert een lamp zonder dat je de knop mist? Het programma kijkt steeds op de klok. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Klok",
@@ -100,7 +100,7 @@
     "component": "MetingToestand",
     "slug": "een-trage-meting-als-toestand",
     "titel": "Een trage meting als toestand",
-    "intro": "Deze sensor heeft 750 ms nodig om te meten, en wachten maakt het programma blind. Daarom onthoudt het programma in welke toestand het zit: rust of bezig; de gele cirkel is de toestand van nu. Druk op **Volgende** en lees steeds de zin onder het diagram.",
+    "intro": "Hoe wacht je op een sensor zonder stil te staan? De gele cirkel is de toestand van nu. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Toestand",
@@ -132,7 +132,7 @@
     "slug": "polling-en-interrupt",
     "titel": "Polling en interrupt",
     "stappen": 4,
-    "intro": "Bij **polling** kijkt het programma steeds zelf of de knop is ingedrukt; bij een **interrupt** meldt de hardware de druk op het moment zelf. Klik op **Volgende** en vergelijk wat elke manier met drie knopdrukken doet. Met de instelling kies je hoe vaak het programma kijkt.",
+    "intro": "Welke drukken mist een programma dat af en toe kijkt? Vergelijk polling met een interrupt. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Polling",

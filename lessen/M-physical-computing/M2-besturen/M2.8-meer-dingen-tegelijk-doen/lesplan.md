@@ -141,21 +141,21 @@ Wat de foute antwoorden zeggen:
 - Wat: basis doet 1f, 1g, 2 en 3a; verdieping doet 1f, 1g, 2 en begint aan 4.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 10 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
+- Hulp: eerst een hint achteraan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6, of verder met 4 of 5.
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
 | 1f, 1g | Een ronde die te laat komt | in de les | in de les | 1 |
 | 2a tot en met 2c | Drie programma's draaien en de rapporten lezen | in de les | in de les | 6 (basis), 4 (verdieping) |
-| 2d tot en met 2f | Uitleggen wat de programma's verschilt, KNIPPER veranderen | in de les | huiswerk | 1 |
-| 3a | Een derde taak toevoegen: de drie stukjes code | in de les | huiswerk | 3 |
-| 3b tot en met 3d | Draaien en uitleggen | huiswerk | huiswerk | 5 |
+| 2d tot en met 2f | Uitleggen wat de programma's verschilt, KNIPPER veranderen | huiswerk | huiswerk | 4 |
+| 3a | Een derde taak toevoegen: de drie stukjes code | in de les | niet | 3 |
+| 3b tot en met 3d | Draaien en uitleggen | huiswerk | niet | 5 |
 | 4 (verdieping) | De trage sensor met een toestand | niet | 5 in de les, rest huiswerk | 15 |
 | 5 (verdieping) | De rondetijd en drift, op papier | niet | huiswerk | 8 |
 | 6 (extra) | De taken op de micro:bit | extra | extra | 15 |
 
-Huiswerk is voor basis ongeveer 10 minuten en voor verdieping ongeveer 25 minuten. Opdracht 2, 3 en 4 vragen een computer, opdracht 6 een micro:bit.
+Huiswerk is voor basis ongeveer 10 minuten en voor verdieping ongeveer 25 minuten. Opdracht 2, 3 en 4 vragen een computer, opdracht 6 een micro:bit. Wie thuis geen computer heeft, schrijft op wat hij verwacht en draait het later op school.
 
 Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij dit programma hoort?" of "Wat is je volgende stap?". Wie bij moment 1 of 2 twijfelde, werkt de eerste minuten met jou aan rij b en c van opdracht 1.
 
@@ -195,7 +195,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5, 11 en 14 hebben klikken; bedien ze in het venster dat de klas ziet.
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17: het noemt de tijden van de knop.
 - De rapporten (7000 ms) van opdracht 2, voor als er geen computers zijn en om na te kijken:
 
     | | taken_1_slaap | taken_2_klok | taken_3_trage_sensor |
