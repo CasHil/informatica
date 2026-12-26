@@ -58,9 +58,9 @@ Neem je tests over van het werkblad van D1.23 (stap 5) en zet de nieuwe test erb
 
 Ging er een oude test fout? Schrijf op welke, en wat de oorzaak was: ............................................................................
 
-**Mijlpaal 4: één uitbreiding werkt, alle tests zijn opnieuw gedaan.** Steek je hand op. Je docent laat twee tests uitvoeren en stelt jullie allebei een vraag over een regel.
+**Mijlpaal 4: één uitbreiding werkt, alle tests zijn opnieuw gedaan.** Een buurtweetal laat de nieuwe test en één oude test uitvoeren en tekent af.
 
-Afgetekend: ............
+Afgetekend door: ............................................
 
 ## Stap 5: test het programma van een ander tweetal
 
@@ -128,13 +128,27 @@ def lees():
     return rugzak
 ```
 
-**Een lijst van dictionaries** (vwo, D1.18 opdracht 6): zet de waarden van één dictionary op één regel, met een puntkomma ertussen. Bij het lezen knip je de regel weer in stukken met `split(";")`. Alles in een bestand is tekst: een getal schrijf je met `str()` en lees je terug met `int()` of `float()`.
+**Zo gebruik je ze.** Een functie doet pas iets als je hem aanroept. Zet `rugzak = lees()` bovenaan het hoofdprogramma, in plaats van je proefgegevens. Zet `bewaar(rugzak)` onderaan, voor als de gebruiker klaar is.
+
+**Een lijst van dictionaries:** zet de waarden van één dictionary op één regel, met een puntkomma ertussen. Alles in een bestand is tekst: een getal schrijf je met `str()`. Voor havo is schrijven genoeg.
 
 ```python
-with open("cijfers.txt", encoding="utf-8") as bestand:
-    for regel in bestand:
-        delen = regel.strip().split(";")       # "wiskunde;6.5" wordt ["wiskunde", "6.5"]
-        cijfers.append({"vak": delen[0], "cijfer": float(delen[1])})
+def bewaar(cijfers):
+    with open("cijfers.txt", "w", encoding="utf-8") as bestand:
+        for cijfer in cijfers:
+            bestand.write(cijfer["vak"] + ";" + str(cijfer["cijfer"]) + "\n")
+```
+
+**Teruglezen** (vwo, D1.18 opdracht 6): knip elke regel weer in stukken met `split(";")`. Zo wordt `"wiskunde;6.5"` de lijst `["wiskunde", "6.5"]`. Een getal lees je terug met `int()` of `float()`.
+
+```python
+def lees():
+    cijfers = []
+    with open("cijfers.txt", encoding="utf-8") as bestand:
+        for regel in bestand:
+            delen = regel.strip().split(";")
+            cijfers.append({"vak": delen[0], "cijfer": float(delen[1])})
+    return cijfers
 ```
 
 Let op: bestaat het bestand nog niet, dan geeft lezen een `FileNotFoundError`. Maak het bestand één keer zelf aan, of laat je programma eerst schrijven.
@@ -147,7 +161,8 @@ Wat ik typ: ............................................ Verwacht: ............ 
 
 ## Aan het eind van de les
 
-- Bewaar. Stuur het programma naar je partner.
+- Bewaar een kopie met `les3` in de naam. Werk thuis en volgende les verder in een nieuwe kopie met `eind` in de naam.
+- Stuur het programma naar je partner.
 - Vul op het planningsblad van D1.22 de regel van les 3 in.
 
 ## Logboek les 3 (ieder voor zich)

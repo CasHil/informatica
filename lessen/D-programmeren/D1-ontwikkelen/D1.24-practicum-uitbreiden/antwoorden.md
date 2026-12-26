@@ -147,7 +147,7 @@ Ik teken af als alle vier kloppen:
 1. Op het werkblad staan de eis en de test van de uitbreiding (stap 2).
 2. De kolom "opnieuw getest na U1" is ingevuld voor alle oude tests (stap 4).
 3. De nieuwe test en de oude test die ik aanwijs, geven wat het tweetal verwachtte.
-4. Beide leerlingen beantwoorden hun regelvraag over de nieuwe code op niveau 1 of hoger. De soorten vragen en de niveaus staan in de antwoorden van D1.23.
+Een buurtweetal tekent af: het laat de nieuwe test en één oude test uitvoeren. De regelvraag staat daar los van; de soorten vragen en de niveaus staan in de antwoorden van D1.23.
 
 Regelvragen die bij uitbreidingen goed werken:
 

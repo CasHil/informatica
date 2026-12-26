@@ -39,11 +39,11 @@ Dit is een practicumles: er komt geen nieuwe Python bij. De uitleg is in twee st
 | 0:07 | Leerdoelen en route | 5 en 6 | Noemt de doelen, wijst les 3 aan | Luistert |
 | 0:08 | Voordoen | 7 | Loopt de vier stappen van een uitbreiding langs | Zegt waarom elke stap nodig is |
 | 0:11 | Controle van begrip | 8 | Wisbordvraag | Schrijft een letter op |
-| 0:13 | Practicum, deel 1 | 9 | Tekent mijlpaal 3 af waar nodig, dan mijlpaal 4 | Werkblad stap 1 tot en met 4 |
+| 0:13 | Practicum, deel 1 | 9 | Stelt regelvragen; buurtweetallen tekenen mijlpaal 4 af | Werkblad stap 1 tot en met 4 |
 | 0:27 | Uitleg en controle | 10 | Legt een bruikbare melding uit, wisbordvraag | Handen van het toetsenbord |
 | 0:29 | Testronde | 11 | Bewaakt de tijd, luistert mee | Werkblad stap 5 |
 | 0:37 | Controle van begrip | 12 | Wisbordvraag over opknappen | Schrijft een letter op |
-| 0:39 | Practicum, deel 2 | 13 | Tekent mijlpaal 4 af met een regelvraag | Werkblad stap 6 en 7 |
+| 0:39 | Practicum, deel 2 | 13 | Gaat door met de regelvragen | Werkblad stap 6 en 7 |
 | 0:46 | Afsluiting | 14 en 15 | Exit-ticket, vooruitblik | Bewaart, stuurt door, vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 3 minuten (slide 7); daarna volgt controle 2.
@@ -112,17 +112,11 @@ Wat een fout antwoord betekent:
 - Moment 1, "geen" of alleen 5: denkt dat wat getest is, goed blijft; daar draait de les om. "2, 3 en 5" is sterk geredeneerd; zeg erbij dat je dat bij een groot programma niet altijd overziet.
 - Moment 2, B (meteen typen): dan is er niets om op terug te vallen. C en D: nuttig, maar niet eerst. Opknappen en uitbreiden door elkaar maakt een fout moeilijk te vinden.
 - Moment 3, A: de makers weten niet wat er getypt is. B: aardig, maar je kunt er niets mee. D: de tester raadt naar de oorzaak.
-- Moment 4, A en D: uitbreidingen. C: een fout herstellen verandert de uitvoer, en dat hoort zo. Alleen bij opknappen blijft de uitvoer gelijk.
+- Moment 4, A en D: uitbreidingen. C: een fout herstellen verandert de uitvoer, en dat hoort zo. Bij opknappen blijft alle uitvoer gelijk. Bij uitbreiden of herstellen verandert alleen wat je wilde veranderen.
 
-**Mijlpaal 3 inhalen.** Teken aan het begin van deel 1 mijlpaal 3 af bij wie hem nog niet heeft, in de volgorde van de exit-tickets van D1.23. Wie de kern nog niet af heeft, maakt die eerst af.
+**Regelvragen.** Begin bij de tweetallen die in D1.23 nog geen functie af hadden. Je doet er deze les ongeveer acht, twee minuten per tweetal; hoe je ze stelt, staat in het lesplan van D1.23. Wie mijlpaal 3 nog niet heeft, laat eerst een buurtweetal aftekenen.
 
-**Mijlpaal 4: één uitbreiding werkt.** Het tweetal steekt de hand op.
-
-1. Kijk naar de eis en de test van de uitbreiding, en naar de kolom "opnieuw getest" bij de oude tests.
-2. Laat de nieuwe test uitvoeren en één oude test die jij aanwijst.
-3. Stel elke leerling een regelvraag over de nieuwe code en noteer de score (0 tot en met 3).
-
-Wat je vandaag niet haalt, teken je af in D1.25.
+**Mijlpaal 4: één uitbreiding werkt.** Een buurtweetal laat de nieuwe test en één oude test uitvoeren en tekent af. Het kijkt ook of de kolom "opnieuw getest" is ingevuld. Is mijlpaal 4 vandaag niet af, dan tekent het buurtweetal af in D1.25.
 
 **Slide 11, 8 minuten: de testronde.** Wie alleen werkt, test ook alleen.
 
@@ -172,7 +166,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 3. Schrijf één melding op die je vandaag gaf: wat deed je, wat verwachtte je, wat gebeurde er? (doel 3)
 4. Wat moet er nog gebeuren voor je kunt inleveren?
 
-Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie delen … %. Heeft minder dan 80% vraag 3 goed, laat dan aan het begin van D1.25 een melding met drie delen zien. Spreek wie bij vraag 4 schrijft dat de kern nog niet werkt vóór D1.25 aan: dat tweetal levert de kern in, zonder uitbreiding, en besteedt het afronden aan de tests. Een melding met drie delen telt als niveau 2 voor "samenwerken".
+Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie delen … %. Heeft minder dan 80% vraag 3 goed, laat dan aan het begin van D1.25 een melding met drie delen zien. Spreek wie bij vraag 4 schrijft dat de kern nog niet werkt vóór D1.25 aan: dat tweetal levert de kern in, zonder uitbreiding, en besteedt het afronden aan de tests. Een melding met drie delen is niveau 2 in de kolom "Meldingen testronde". Voor samenwerken tellen ook het logboek en de planning mee.
 
 **Slide 15.** Vooruitblik: volgende les lever je in en laat je in twee minuten zien wat je programma kan.
 
