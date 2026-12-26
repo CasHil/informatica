@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: leg de kaartjes in een stapel
 
-Werk samen met je buur. Je krijgt twaalf kaartjes; ze staan ook achteraan dit werkblad.
+Werk samen met je buur. Je krijgt twaalf kaartjes.
 
 **a.** Leg de kaartjes in rijen. Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft.
 
@@ -57,7 +57,7 @@ Je tikt in de camera-app op de knop om een foto te maken. Dit zijn de stappen, d
 | a | De camerasensor (het lichtgevoelige onderdeel) legt het licht vast als getallen. |
 | b | De camera-app vraagt het besturingssysteem om een foto. |
 | c | Het besturingssysteem vraagt via het stuurprogramma de sensor om een foto. |
-| d | Je tikt op de knop. |
+| d | De camera-app merkt dat je op de knop tikt. |
 | e | De app laat de foto zien in je galerij. |
 | f | Het besturingssysteem geeft de foto door aan de app. |
 
@@ -84,7 +84,7 @@ Je tikt in de camera-app op de knop om een foto te maken. Dit zijn de stappen, d
 
 **b.** Er is een WhatsApp voor Android en een aparte voor iOS. Welke laag verschilt tussen die telefoons? En wat betekent dat voor de makers? Schrijf twee zinnen.
 
-**c.** Lagen hebben voordelen. Noem een nadeel in één zin.
+**c.** Lagen hebben ook een nadeel. Bedenk er een. Kijk nog eens hoeveel stappen het opslaan in Word kost.
 
 ## Opdracht 6: jouw eigen apparaat in lagen
 
@@ -106,10 +106,10 @@ Kies een apparaat: een slimme speaker, een fietscomputer, een smartwatch of iets
 
 | | | |
 | --- | --- | --- |
-| Processor | Windows | WhatsApp |
-| Scherm | Stuurprogramma printer | Minecraft |
-| Accu | Android | Camera-app |
-| Werkgeheugen | iOS | Thonny |
+| Processor | Minecraft | Android |
+| Thonny | Scherm | Stuurprogramma printer |
+| Windows | WhatsApp | Accu |
+| iOS | Werkgeheugen | Camera-app |
 
 ## Hints
 
@@ -121,7 +121,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Kun je het niet aanraken? Stuurt het een onderdeel aan, of werkt de klant er zelf mee?
 - **Opdracht 3, hint 1.** Wat is er na de verandering nieuw: een ding, of een programma?
 - **Opdracht 3, hint 2.** Spotify is een programma waar je zelf mee werkt. Kijk in het kader welke laag daarbij hoort.
-- **Opdracht 4, hint 1.** Wat gebeurt er als eerste? Kijk wat jij zelf doet.
+- **Opdracht 4, hint 1.** Wat gebeurt er als eerste? Kijk waar jouw tik binnenkomt.
 - **Opdracht 4, hint 2.** Na de tik vraagt de app iets. Aan wie? Let bij de laag op wie iets doet.
 - **Opdracht 5, hint 1.** Wie weet hoe de camera van jouw telefoon werkt?
 - **Opdracht 5, hint 2.** De app vraagt ‘maak een foto’. Bedenk wie die vraag voor elke camera vertaalt.

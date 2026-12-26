@@ -13,7 +13,7 @@ Wat zit er onder je app?
 
 <!--
 Les E1.1. Volgende les: E1.2 Processor en geheugen. Eerste les van het domein Architectuur.
-Klaarleggen: wisbordjes en stiften, per tweetal een set van twaalf kaartjes (achteraan het werkblad; geknipt), werkblad, exit-tickets.
+Klaarleggen: wisbordjes en stiften, per tweetal een set van twaalf kaartjes (de losse kaartjesbladzijde; geknipt), werkblad (pas uitdelen bij slide 6), exit-tickets.
 Dit is de les die de woorden vastlegt voor het hele domein: fysieke laag, logische laag, toepassingslaag.
 -->
 
@@ -82,6 +82,7 @@ Klik 1: de onderste rij, alles wat je kunt aanraken. Klik 2: de rij daarboven. K
 Vragen: "Waarom ligt Windows onder WhatsApp?" (WhatsApp heeft een besturingssysteem nodig om te draaien, andersom niet.) "Waarom ligt de processor onder Windows?" (Windows is een programma, een programma moet ergens draaien.)
 Als een tweetal twee rijen had: "Wat is het verschil tussen Windows en WhatsApp? Wat doet Windows voor WhatsApp?" Zo komen we bij de derde rij.
 Nog geen namen. Een leerling zegt in eigen woorden wat de drie rijen zijn.
+Zegt iemand dat de processor de accu nodig heeft? Goed gezien. Vraag: "Kun je ze allebei aanraken?" Dan mogen ze in dezelfde rij.
 -->
 
 ---
@@ -105,6 +106,7 @@ Stuurprogramma: een klein programma dat weet hoe één onderdeel bediend wordt (
 In het examenprogramma staan dezelfde drie lagen als fysiek, logisch en toepassingen. Wat erbij hoort: fysiek is werkgeheugen, processor, achtergrondgeheugen (opslag), rand- en netwerkapparaten en de verbindingen ertussen. Logisch is het besturingssysteem, de talen en compilers (E1.5), het DBMS en het netwerk (E1.4, E1.6). Toepassingen zijn toepassingsprogramma's, databases en webdiensten. Alleen noemen, uitleggen komt later.
 Ik zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
 Nog niet: wat een besturingssysteem precies doet (E1.4).
+Nu deel ik het werkblad uit. Niet eerder: de namen van de lagen staan erop.
 -->
 
 ---
@@ -142,6 +144,7 @@ Goed: C. De app is een programma waar jij mee werkt.
 Wie A kiest, denkt "de camera" en "de camera-app" is hetzelfde. Ik laat het verschil zien: de camera is het onderdeel (fysiek), de app is het programma dat de camera gebruikt.
 Wie B kiest, rekent alle software tot de logische laag. Ik vraag: "Werkt de camera-app direct met de camera, of via iets anders?" Straks zien we dat het via het besturingssysteem gaat.
 Heeft minder dan 80% het goed, dan doe ik nog twee voorbeelden op het bord (Spotify, de accu) voordat ik verderga.
+Meteen daarna, duim omhoog of omlaag: "Is Windows een voorbeeld van de fysieke laag?" (nee)
 -->
 
 ---
@@ -182,13 +185,14 @@ Wie C kiest, bedoelt de persoon. Jij zit boven de toepassingslaag en praat allee
 Wie D kiest, verwart het scherm met de chip. Het scherm is een fysiek onderdeel, geen software.
 Nieuw geval, op de wisbordjes: "Je speelt een liedje af in Spotify. Welke laag zit tussen Spotify en de luidspreker?" Goed: de logische laag.
 Heeft minder dan 80% het goed, dan speel ik de reis nog één keer af en noemt de klas bij elke klik hardop de laag.
+Meteen daarna, duim omhoog of omlaag: "Is WhatsApp een voorbeeld van de logische laag?" (nee)
 -->
 
 ---
 clicks: 3
 ---
 
-# Vervang één laag, de rest blijft werken
+# Vaak kun je één laag veranderen
 
 <Stagger :at="1">
 
@@ -199,11 +203,12 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: je kunt één laag vervangen zonder de rest aan te passen, omdat de lagen alleen met hun buren praten.
+UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: vaak kun je één laag veranderen zonder de rest aan te passen, omdat de lagen alleen met hun buren praten.
 Per klik zeg ik: "Wat verandert? Wat moet blijven werken?" Bij het nieuwe spel: alleen de toepassingslaag verandert; de telefoon zelf niet.
 Een vergelijking: je verwisselt je telefoonhoesje. De telefoon merkt het niet. Dat kan alleen omdat het hoesje en de telefoon een duidelijke afspraak hebben over de vorm.
 Zo kan één app op honderden verschillende telefoons draaien: de logische laag verbergt de verschillen. (Vwo, opdracht 5.)
 Nog niet: wat er misgaat als de nieuwe laag niet aansluit op de oude (versies, compatibiliteit).
+Vraagt iemand of dat altijd kan? Nee: een app voor Android werkt niet op iOS. Vwo zoekt dat uit in opdracht 5b.
 -->
 
 ---
@@ -257,6 +262,7 @@ Jij doet 5 en 6 alleen.
 CONTROLE 4, schrijven en tonen: "Nummer 5, welke laag?" Goed: logische laag. En daarna nummer 3: logische laag. Wie bij 3 fysiek schrijft, ziet "kaartlezer" en "stuurprogramma van de kaartlezer" als hetzelfde.
 Antwoorden: 1 fysiek, 2 toepassing, 3 logisch, 4 fysiek, 5 logisch, 6 fysiek.
 Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdracht 4 klassikaal (de reis van de foto, stap 1 tot 3). Vwo ziet slide 9 nog eens en de klas noemt bij elke klik de laag.
+Wie klaar is, zoekt één onderdeel dat je in twee lagen kunt verdedigen, met een reden.
 -->
 
 ---
@@ -264,7 +270,7 @@ Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdrac
 # Nu jij: werk alleen verder
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
+- Vwo: opdracht 5 en 3b
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
@@ -276,7 +282,7 @@ Thuis: opdracht 6 en wat niet af is. Klaar? Begin alvast.
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
 Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 4 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 3 ongeveer 4, opdracht 5 ongeveer 5.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 5 ongeveer 5, opdracht 3b ongeveer 1. Wie een controlevraag miste, begint met heel opdracht 3.
 Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 -->
 

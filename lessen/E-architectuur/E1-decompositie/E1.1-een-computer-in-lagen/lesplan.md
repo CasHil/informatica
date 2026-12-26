@@ -37,7 +37,7 @@ De doelen komen pas op slide 7: de klas vindt de lagen eerst zelf met de kaartje
 | 0:15 | Controle van begrip | 8 | Wisbordvraag over de camera-app | Schrijft een letter op |
 | 0:17 | Voordoen | 9 | Speelt Opslaan door de lagen | Voorspelt, noemt de laag |
 | 0:23 | Controle van begrip | 10 | Wisbordvraag | Schrijft een letter op |
-| 0:25 | Uitleg: één laag vervangen | 11 en 12 | Drie voorbeelden, wisbordvraag | Schrijft een letter op |
+| 0:25 | Uitleg: één laag veranderen | 11 en 12 | Drie voorbeelden, wisbordvraag | Schrijft een letter op |
 | 0:29 | Begeleide inoefening | 13 | Doet 1 en 2 voor, laat dan los | Werkblad opdracht 2 |
 | 0:35 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -66,11 +66,11 @@ Vraag daarna: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip
 | 0 | 4 en 5 | Wat onderaan ligt, heeft niets anders nodig | Namen |
 | 1 | 6 en 8 | Drie lagen: fysiek, logisch, toepassing | Wat het besturingssysteem precies doet (E1.4) |
 | 2 | 9 | Een vraag gaat omlaag, het antwoord omhoog; elke laag praat alleen met zijn buren | Hoe de chip bits schrijft |
-| 3 | 11 | Je kunt één laag vervangen en de rest blijft werken | Wat er misgaat als een laag niet past |
+| 3 | 11 | Vaak kun je één laag veranderen en blijft de rest werken | Wat er misgaat als een laag niet past |
 
 **Slides 4 en 5, 9 minuten.**
 
-1. Deel per tweetal de twaalf kaartjes uit (achteraan het werkblad) en zeg alleen de regel: "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken." Drie minuten.
+1. Deel per tweetal de twaalf kaartjes uit en zeg alleen de regel: "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken." Drie minuten.
 2. Loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?" Zeg nog niets over lagen, hardware of software.
 3. Twee tweetallen noemen hun stapel. Twee of vier rijen is allebei bruikbaar.
 4. Klik op slide 5 de rijen open, van onderaf. Vraag bij elke rij: "Waarom ligt dit onder dat?"
@@ -130,13 +130,13 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk, samen met wat niet af is. Reken op 10 tot 15 minuten. Deel 6c is extra.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 5 en 3b (wie een controlevraag miste: eerst heel opdracht 3). De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk, samen met wat niet af is. Reken op 10 tot 15 minuten. Deel 6c is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Kaartjes in een stapel | samen | samen |
 | 2 | Pinautomaat in lagen | samen | samen |
-| 3 | Welke laag verandert? | in de les | in de les |
+| 3 | Welke laag verandert? | in de les | alleen b |
 | 4 | De reis van een foto | in de les | overslaan |
 | 5 | Waarom lagen handig zijn | extra | in de les |
 | 6 | Een eigen apparaat in lagen | huiswerk | huiswerk |
@@ -178,7 +178,7 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 ## Materiaal
 
 - De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling.
-- Per tweetal twaalf kaartjes, geknipt uit het werkblad (reken op vijf minuten knippen).
+- Print de bladzijde met kaartjes apart, één per tweetal (reken op vijf minuten knippen). Deel het werkblad pas uit bij slide 6: de namen van de lagen staan erop.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
 - Op slide 5 en 9 klik je per stap; terugklikken werkt ook.
 - Bron voor de drie lagen: examenprogramma informatica havo/vwo, subdomein E1 (examenblad.nl, examenjaar 2026), en SLO, Handreiking schoolexamen informatica havo/vwo, subdomein E1, https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/ (geraadpleegd 8 december 2026).
