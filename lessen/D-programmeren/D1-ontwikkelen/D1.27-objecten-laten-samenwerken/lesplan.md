@@ -126,7 +126,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 **Slide 12, 5 minuten: opdracht 2.**
 
-1. 2a samen: pas `aantal_levend` op het bord aan tot `totaal_levens` en denk hardop. "Wie weet hoeveel levens een speler heeft? De speler. Ik loop `self.spelers` langs en tel `speler.levens` op."
+1. 2a samen: pas `aantal_levend` op het bord aan tot `totaal_levens` en denk hardop. "Wie weet hoeveel levens een speler heeft? De speler. Ik loop `self.spelers` langs en tel `speler.levens` op." Zeg erbij: "In het spel mocht het team niet lezen. In Python mag het wel. De afspraak: lezen mag met een punt. Bestaat er een methode voor, zoals `leeft`, dan gebruik je die. Veranderen doet het object zelf."
 2. 2b in tweetallen: pas `aantal_levend` aan tot `raak_iedereen`. Die roept van elke speler `raak` aan. Eén tweetal leest voor. Wijs aan: het team verandert de levens niet zelf.
 3. 2c alleen, daarna de drie getallen op het wisbordje.
 
@@ -140,7 +140,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 13, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wijs de basisroute aan wie bij moment 2 of 3 twijfelde; de rest kiest zelf.
+**Slide 13, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wijs de basisroute aan wie bij moment 3 of 4 twijfelde; de rest kiest zelf.
 
 | Opdracht | Inhoud | Basisroute | Verdiepingsroute |
 | --- | --- | --- | --- |
@@ -209,6 +209,6 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 - Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
 - Vier rolkaarten op A4 (drie keer Speler, één keer Team, tekst hierboven bij Uitleg in kleine stappen) en een stift per speler.
 - Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4, 5, 6c tot en met 6g en 7. Opdracht 1, 2, 3, 6a en 6b zijn op papier.
-- Een bestand `afspeellijst.py` met de klassen `Nummer` en `Afspeellijst` van opdracht 3, klaargezet voor opdracht 4.
+- Een bestand `afspeellijst.py` met regel 1 tot en met 24 van opdracht 3, dus met de drie nummers en `feest` erbij, klaargezet voor opdracht 4.
 - Slide 6, 8 en 10 zijn animaties zoals in D1.26. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De meldingen in het werkblad zijn die van Python 3.11 en nieuwer; de laatste regel is in oudere versies van Python 3 gelijk.

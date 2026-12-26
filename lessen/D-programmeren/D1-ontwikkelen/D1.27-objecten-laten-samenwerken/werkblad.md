@@ -26,6 +26,8 @@ Vier klasgenoten spelen elk een object: drie spelers en team Rood. Elke speler h
 
 ## De klassen Speler en Team
 
+> **Weet je nog (D1.26)?** Een klasse is de mal, een object is één ding uit die mal. Een attribuut is een eigenschap (`noor.levens`), een methode een functie in de klasse (`noor.raak()`). `self` is het object voor de punt. `__init__` vult een nieuw object.
+
 Bij de volgende opdrachten gebruik je de klasse `Speler` uit D1.26 en de klasse `Team`:
 
 ```python
@@ -181,7 +183,7 @@ Op de computer. Typ de klassen van opdracht 3 over, of open het bestand dat je d
 
 **a.** Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`; er moet `664` komen.
 
-**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Houd het langste nummer tot nu toe bij, zoals je in D1.14 het grootste getal bijhield. Test met:
+**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Houd het langste nummer tot nu toe bij, zoals je in D1.14 het grootste getal bijhield. Weet je het niet meer? Begin met het eerste nummer als langste. Is een volgend nummer langer, dan wordt dat het langste. Test met:
 
 ```python
 print(feest.langste().titel)

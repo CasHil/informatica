@@ -313,7 +313,7 @@ Schrijf de drie getallen van 2c op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe, wij doen, jij doet.
-2a pas ik op het bord aan, hardop, vanuit aantal_levend: "Wie weet hoeveel levens een speler heeft? De speler. Ik loop de lijst van het team langs en tel van elke speler de levens op. Lezen mag met een punt: speler.levens."
+2a pas ik op het bord aan, hardop, vanuit aantal_levend: "Wie weet hoeveel levens een speler heeft? De speler. Ik loop de lijst van het team langs en tel van elke speler de levens op. In het spel mocht het team niet lezen. In Python mag het wel: speler.levens. De afspraak: lezen mag met een punt. Bestaat er een methode voor, zoals leeft, dan gebruik je die. Veranderen doet het object zelf."
 2b in tweetallen: raak_iedereen roept van elke speler raak aan. Eén tweetal leest voor. Het team verandert de levens niet zelf: het vraagt het aan de speler.
 2c alleen. Dan klikken: de drie getallen op het wisbordje. Goed: 4 2 2.
 Wie 4 2 3 schrijft, denkt dat blauw.spelers[2] een kopie van daan is. Wie 5 2 3 schrijft, heeft die regel overgeslagen. Wie 4 3 2 schrijft, telt Yara met 0 levens nog mee.
@@ -376,7 +376,7 @@ class Kast:
 </div>
 <div>
 
-In `kast` zitten boek `a` (Duinpad, 200 pagina's) en boek `b` (Zeewind, 150).
+In `kast` zitten boek `a` (titel Duinpad, paginas 200) en boek `b` (titel Zeewind, paginas 150).
 
 1. Wat geeft `kast.boeken[1].titel`?
 2. Wat hoort op de puntjes?
