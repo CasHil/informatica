@@ -10,7 +10,7 @@ Versie A levert de meeste abonnees op, dus A wint. Dan bekijk je wat gebruikers 
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden (hv-les; deze les hangt er niet van af) |
+| **Vorige les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden (hv-les; deze les hangt er niet van af). In een gemengde klas komt UX1.6 tussen UX2.5 en deze les |
 | **Volgende les** | geen: dit is de laatste les van het thema User experience |
 | **Voorkennis** | de schudtest, de toevalskans en "aangetoond of niet aangetoond" (O2.4); `random.shuffle` verandert de lijst zelf (D1.21); de drie soorten effect denken, doen en voelen (UX1.2); het Fitrun-voorbeeld (UX1.6) |
 
@@ -72,8 +72,8 @@ Stel met een naamstokje een tweede vraag, uit D1.21: "Wat doet `random.shuffle(p
 
 1. Slide 3 (2 minuten): "Fitrun heeft 200 gebruikers per versie. Schrijf één ding op dat je zou meten." Zet drie of vier antwoorden op het bord.
 2. Slide 4 (6 minuten): klik per maat en laat na elke klik stemmen: A of B? Dag 8: A 124, B 82. Cijfer na 30 dagen: A 2,9, B 3,8. Dag 60: A 54, B 62.
-3. Vraag: "Waarom wint niet steeds dezelfde versie?" Vraagt iemand of het verschil op dag 60 groot genoeg is, zeg dan: "Dat zoeken we straks uit, met de schudtest."
-4. Slide 5 (1 minuut): "Wat je meet, bepaalt wie wint." Deel nu het werkblad uit; iedereen vult opdracht 1 in.
+3. Vraag: "Waarom wint niet steeds dezelfde versie?" Vraagt iemand of het verschil op dag 60 groot genoeg is, zeg dan: "Dat zoeken we straks uit, met de schudtest." Deel na klik 3 het werkblad uit; iedereen vult opdracht 1 in.
+4. Slide 5 (1 minuut): "Wat je meet, bepaalt wie wint."
 
 **Verbinding:** op slide 3 en 13 hangt Fitrun uit UX1.6 samen met de schudtest uit O2.4: het eerlijke ontwerp heeft misschien minder abonnees, en de test zegt of dat verschil toeval kan zijn.
 
@@ -131,9 +131,9 @@ Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is.
 
 **Slide 17, 4 minuten.** Briefje met naam, inleveren bij de deur:
 
-1. Welk effect, en welke maat past bij "snappen mensen de prijs op het bestelscherm?" (doel 1; denken, een vraag naar de prijs, goed of fout)
+1. Welke maat past bij "snappen mensen de prijs?" En wat zie je er niet mee? (doel 1; een vraag naar de prijs, goed of fout; niet of iemand het fijn vindt)
 2. De schudtest op de cijfers van twee versies geeft 0,31. Wat concludeer je? (doel 2; niet aangetoond, niet "gelijk")
-3. De hoofdmaat is aangetoond beter, de tegenmaat aangetoond slechter. Wat besluit je? (doel 3; niet zomaar invoeren, eerst wegen)
+3. Gebruikers komen vaker terug (aangetoond). Hun cijfer voor "ik slaap goed" daalt (aangetoond). Wat besluit je? (doel 3; niet zomaar invoeren, eerst wegen)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, "gelijk" … %, vraag 3 goed … %. Zegt een kwart of meer "gelijk" bij vraag 2, bespreek dan de volgende keer de vergelijking met de rechter van O2.4 (slide 13).
@@ -164,7 +164,7 @@ Deze les is alleen voor vwo; havo verantwoordt ontwerpkeuzes met de test van UX2
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5; achteraan staan hints.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 4, na klik 3. Achteraan staan hints.
 - `schudscores.py` (bij deze les) en `schudtest.py` (van les O2.4) in de digitale leeromgeving; overtypen kost ongeveer 4 minuten. Python 3.11 of nieuwer.
 - Een computer per leerling vanaf 0:34, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet.

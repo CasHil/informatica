@@ -60,9 +60,9 @@ Controleer: staat "niet aangetoond" waar het hoort (niet "gelijk"), is de tegenm
 
 ## Exit-ticket (slide 17)
 
-1. (T2) Doel 1. Effect denken. Maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout. De maat laat niet zien of iemand het ook fijn vindt. Veelgemaakt: een cijfer 1 tot 5 (dat meet voelen) of het aantal klikken (dat meet doen).
+1. (T2) Doel 1. Vraag: welke maat past bij "snappen mensen de prijs?" en wat zie je er niet mee? Effect denken. Maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout. De maat laat niet zien of iemand het ook fijn vindt. Veelgemaakt: een cijfer 1 tot 5 (dat meet voelen) of het aantal klikken (dat meet doen).
 2. (T1) Doel 2. Niet aangetoond dat er een verschil is: toeval geeft zo'n verschil in 31% van de rondes. Niet "gelijk", niet "bewezen". Veelgemaakt: "A en B zijn gelijk", "31% kans dat B beter is", "bewezen".
-3. (I) Doel 3. Niet zomaar invoeren: eerst wegen wat de tegenmaat kost. Een winst op de hoofdmaat die iets anders stukmaakt, is geen winst die je zonder nadenken pakt. Veelgemaakt: "invoeren, de hoofdmaat wint" of de tegenmaat weglaten.
+3. (I) Doel 3. Voorbeeld: "Niet zomaar invoeren. Gebruikers komen vaker terug, maar ze slapen slechter. Ik weeg eerst wat dat kost." Niet zomaar invoeren: eerst wegen wat de tegenmaat kost. Een winst op de hoofdmaat die iets anders stukmaakt, is geen winst die je zonder nadenken pakt. Veelgemaakt: "invoeren, de hoofdmaat wint" of de tegenmaat weglaten.
 4. Geen label. Vrij.
 
 ## Antwoorden op de controlevragen in de les

@@ -58,7 +58,7 @@ Stem na elke maat: A of B.
 <Maten />
 
 <!--
-ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het werkblad deel ik nog niet uit.
+ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het werkblad deel ik pas na klik 3 uit: iedereen vult dan opdracht 1 in.
 Klik 1: abonnees na dag 8. Ik vraag: "Welke versie kies je, A of B?" Iedereen zet het antwoord op het bordje en ik tel de handen. A heeft 124 abonnees, B 82: A wint ruim.
 Klik 2: het cijfer dat gebruikers na 30 dagen gaven (10 per versie): A 2,9, B 3,8. Opnieuw stemmen. Nu wint B.
 Klik 3: abonnees na dag 60: A 54, B 62. Opnieuw stemmen. De klas twijfelt: "Is dat verschil groot genoeg?" Ik zeg: "Dat weten we sinds O2.4: dat is een kwestie van toevalskans. Straks."
@@ -75,7 +75,7 @@ build: words
 Een maat is een getal dat je meet om iets te weten. Kies hem dus met zorg.
 
 <!--
-ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Nu deel ik het werkblad uit: iedereen vult opdracht 1 in. Een maat is een getal dat je meet om iets te weten over een effect. Het woord "maat" krijgt hier zijn betekenis; vanaf nu zeg ik "maat" en niet "meting" of "cijfer".
+ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een maat is een getal dat je meet om iets te weten over een effect. Het woord "maat" krijgt hier zijn betekenis; vanaf nu zeg ik "maat" en niet "meting" of "cijfer".
 -->
 
 ---
@@ -231,7 +231,7 @@ UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: je kiest vooraf een hoofdmaat (h
 Klik 1: abonnee na dag 8: A 124, B 82, toevalskans bijna 0: A is aangetoond beter op de snelle maat. De stille verlenging werkt op dag 8.
 Klik 2: hoofdmaat: abonnees na dag 60. A 54, B 62, toevalskans 0,22: niet aangetoond dat er een verschil is. De winst van A is weg.
 Klik 3: tegenmaat: het cijfer. A 2,9, B 3,8, toevalskans 0,011: B is aangetoond prettiger.
-Klik 4: besluit: B. Let op de zin: niet aangetoond is niet gelijk. B is op dag 60 niet aangetoond beter, en B is wel aangetoond prettiger. Het besluit steunt op de tegenmaat.
+Klik 4: besluit: B. Let op de zin: niet aangetoond is niet gelijk. B is op dag 60 niet aangetoond beter, en B is wel aangetoond prettiger. Het besluit steunt op de tegenmaat. Ik zeg: "De hoofdmaat wijst geen winnaar aan. Alleen B doet het beter op wat niet slechter mag worden. Daarom B."
 Wat er niet bij komt: hoe je kiest wat zwaarder weegt (dat is een ontwerpbesluit, geen rekensom).
 -->
 
@@ -307,13 +307,13 @@ Huiswerk basis: opdracht 5 en 6 (ongeveer 9 minuten). Huiswerk verdieping: opdra
 
 # Wat neem je mee uit deze les?
 
-1. Welke maat past bij "snappen mensen de prijs?"
+1. Welke maat past bij "snappen mensen de prijs?" En wat zie je er niet mee?
 2. De schudtest geeft 0.31. Wat concludeer je?
-3. Hoofdmaat beter, tegenmaat slechter. Wat besluit je?
+3. Gebruikers komen vaker terug (aangetoond). Hun cijfer voor "ik slaap goed" daalt (aangetoond). Wat besluit je?
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen: 1 Welk effect, en welke maat past bij: snappen mensen de prijs op het bestelscherm? (doel 1; antwoord: effect denken; maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout, en wat zegt de maat niet: of iemand het ook fijn vindt.) 2 De schudtest op de cijfers van twee versies geeft 0.31. Wat concludeer je? (doel 2; antwoord: niet aangetoond dat er een verschil is; toeval geeft zo'n verschil in 31% van de rondes; niet "gelijk".) 3 De hoofdmaat is aangetoond beter bij B, de tegenmaat is aangetoond slechter. Wat besluit je en waarom? (doel 3; antwoord: niet zomaar invoeren; weeg wat de tegenmaat kost; je kiest bewust.) 4 Wat snap je nog niet helemaal?
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Volledige vragen: 1 Welk effect, en welke maat past bij: snappen mensen de prijs op het bestelscherm? (doel 1; antwoord: effect denken; maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout, en wat zegt de maat niet: of iemand het ook fijn vindt.) 2 De schudtest op de cijfers van twee versies geeft 0.31. Wat concludeer je? (doel 2; antwoord: niet aangetoond dat er een verschil is; toeval geeft zo'n verschil in 31% van de rondes; niet "gelijk".) 3 Gebruikers komen vaker terug bij de nieuwe versie (hoofdmaat, aangetoond). Hun cijfer voor "ik slaap goed" daalt (tegenmaat, aangetoond). Wat besluit je en waarom? (doel 3; antwoord: niet zomaar invoeren; weeg wat de tegenmaat kost; je kiest bewust.) 4 Wat snap je nog niet helemaal?
 Na de les noteer ik per antwoord het percentage (goed … %, fout … %), vooral op vraag 2 (zit "gelijk" erbij?) en op vraag 3.
 -->
 

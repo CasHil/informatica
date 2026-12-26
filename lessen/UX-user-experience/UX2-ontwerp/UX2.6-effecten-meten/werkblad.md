@@ -102,6 +102,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Bij d: kijk in het bestand welk getal van welk getal wordt afgetrokken.
 - **Opdracht 4, hint 1.** Neem uit opdracht 3 de woorden "aangetoond" of "niet aangetoond" over.
 - **Opdracht 5, hint 1.** Bij a: als er niets verschilt, hoe vaak zit de toevalskans dan onder 5%?
-- **Opdracht 5, hint 2.** Bij c: stel dat je twintig keer dobbelt en alleen de beste worp laat zien.
+- **Opdracht 5, hint 2.** Bij c: vergelijk wat de lezer te horen krijgt met je antwoord bij a.
 - **Opdracht 6, hint 1.** Kies één knop of melding. Wat wil de maker dat je daar doet?
 - **Opdracht 6, hint 2.** Bij c: denk aan meldingen, vinkjes die al aanstaan en opzeggen.
