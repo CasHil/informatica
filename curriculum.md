@@ -176,8 +176,8 @@ Taal: Python.
 | F2.1 | [Hoe techniek ons contact veranderde](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md) | F2 | hv |
 | F2.2 | [Aandacht, algoritmen en sociale media](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md) | F2, A4 | hv |
 | F3.1 | [Wat weten ze van jou?](lessen/F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md) | F3 | hv |
-| F3.2 | [Jouw rechten: de AVG](lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md) | F3 | hv |
-| F3.3 | [Gemak tegen vrijheid: een dilemma](lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md) | F3, A4 | hv (vwo: ethische analyse) |
+| F3.2 | [Jouw privacyrechten: de AVG](lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md) | F3 | hv |
+| F3.3 | [Privacy of gemak: een dilemma](lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md) | F3, A4 | hv (vwo: ethische analyse) |
 | F4.1 | [De mens als zwakke plek: social engineering](lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek/lesplan.md) | F4 | hv |
 | F4.2 | [Afspraken en gewoontes als beveiliging](lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes/lesplan.md) | F4, E2 | hv |
 

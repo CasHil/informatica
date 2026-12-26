@@ -1,4 +1,4 @@
-# Lesplan F3.3: Gemak tegen vrijheid, een dilemma
+# Lesplan F3.3: Privacy of gemak: een dilemma
 
 Een school wil een deur die je gezicht herkent. Handig, maar het systeem kan steeds meer, en bij elke stap kiest iedereen: doe ik nog mee? De een stopt bij stap twee, de ander doet alles mee, en allebei hebben ze goede redenen. Dat is een dilemma. De leerlingen zoeken uit wie er belang bij heeft, bedenken voorwaarden en onderbouwen hun keuze, ook tegen het beste argument van de ander.
 
@@ -10,8 +10,8 @@ Een school wil een deur die je gezicht herkent. Handig, maar het systeem kan ste
 | **Niveau** | havo en vwo; vwo voegt een ethische analyse met drie lenzen toe |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F3.2 Jouw rechten: de AVG |
-| **Volgende les** | F4.1 De mens als zwakke plek: social engineering |
+| **Vorige les** | F3.2 Jouw privacyrechten: de AVG |
+| **Volgende les** | F4.1 Social engineering: hoe oplichters mensen misleiden |
 | **Voorkennis** | profiel en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)); persoonsgegeven, grondslag, toestemming en de rechten uit de AVG ([F3.2](../F3.2-jouw-rechten-de-avg/lesplan.md)) |
 
 F3.2 sloot af met de vraag "Mag de school je gezicht scannen?"; deze les werkt die vraag uit. De les is op papier, zonder computer.
@@ -32,7 +32,7 @@ De doelen komen pas op slide 6: de klas merkt eerst zelf dat klasgenoten bij dez
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over F3.2 | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot 5 | Vijf treden van een slimme deur | Schrijft per trede J of N (opdracht 1) |
+| 0:03 | Ontdekken | 3 tot 5 | Vijf stappen van een slimme deur | Schrijft per stap J of N (opdracht 1) |
 | 0:12 | Leerdoelen | 6 | Noemt de vier doelen | Luistert |
 | 0:13 | Uitleg: wie wil wat? | 7 en 8 | Belanghebbenden en waarden, wisbordvraag | Kiest de waarde |
 | 0:17 | Voordoen | 9 en 10 | Denkt hardop: voor en tegen; wisbordvraag | Zegt mee vanaf klik 3, kiest het argument |
@@ -71,7 +71,7 @@ Vraag daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook go
 **Slides 3 tot 5, 9 minuten.** Zeg tot slide 5 niets over belanghebbenden of waarden.
 
 1. Slide 3: "Het Lindehof wil een slimme deur. Bij elke stap schrijf je J of N bij opdracht 1a. Eerst schrijven, dan kijken."
-2. Slide 4: per klik komt er een trede bij. Iedereen houdt J of N omhoog, en jij zet per trede een staafje voor de N's op het bord. Ongeveer een minuut per trede.
+2. Slide 4: per klik komt er een stap bij. Iedereen houdt J of N omhoog, en jij zet per stap een staafje voor de N's op het bord. Ongeveer een minuut per stap.
 3. Geen discussie tot alle vijf er staan. Vraag dan: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, een andere grens. Hoe kan dat?"
 4. Slide 5: "Dit is een dilemma: twee goede dingen botsen." Het woord komt pas nu. Sluit af met een wisbordvraag (moment 1): "Is 'Welk artikel in de AVG gaat over inzage?' een dilemma, ja of nee?" (nee: daar is één goed antwoord op; bij een dilemma botsen twee goede dingen).
 
@@ -83,18 +83,13 @@ Helpende vraag: "Wat won de school hier? Wat leverde jij in?"
 
 **Slide 13, 1 minuut.** Geef bij elke lens één voorbeeld (de notities). Havo hoeft de lenzen alleen te herkennen.
 
-**Slide 15, 2 minuten.** Een beroepscode is geen wet: hij bindt wie hem onderschrijft. De drie regels staan in de notities, letterlijk uit de code.
+**Slide 15, 2 minuten.** Een beroepscode is geen wet: hij bindt wie hem onderschrijft. De drie regels staan in de notities: regel 5 letterlijk, regel 8 en 2 in eigen woorden.
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 4 minuten.** Dezelfde maatregel (trede 2, de gezichtsdeur), twee kanten. Gebruik steeds de drie zinnen: "Ik kies …", "Ik zeg …", "want …".
+**Slide 9, 4 minuten.** Dezelfde maatregel (stap 2, de gezichtsdeur), twee kanten. Gebruik steeds de drie zinnen: "Ik kies …", "Ik zeg …", "want …".
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik kies de school. Wat wil de school? Geen vreemden binnen. Haar waarde is veiligheid." |
-| 2 | "Ik zeg: de gezichtsdeur is goed, want vreemden komen er niet in. Dat is een argument: een bewering plus een reden." |
-| 3 | "Nu kies ik de leerling. Wat wil de leerling? Zijn gezicht niet in een bestand. Zijn waarde is privacy." |
-| 4 | "Ik zeg: de deur is slecht, want je gezicht is geen wachtwoord. Lekt het bestand, dan kun je je gezicht niet veranderen." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Ik heb nog niet gekozen. Elke belanghebbende heeft een argument. Pas daarna weeg ik."
 
@@ -136,7 +131,7 @@ Goede voorwaarden: alleen op het schoolterrein, alleen in schooltijd, de leerlin
 
 **Slide 18, 9 minuten.** Begin pas als moment 5 en 8 goed gingen. Zo niet, doe dan eerst opdracht 3c klassikaal en kort de tijd in.
 
-De slide zegt het al: iedereen maakt eerst opdracht 3 af, daarna havo opdracht 2 en 4, vwo opdracht 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
+Iedereen maakt eerst opdracht 3 af, daarna havo opdracht 2 en 4, vwo opdracht 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -167,7 +162,7 @@ Doel 4 toets je bij moment 7 en in opdracht 7. Na de les: per vraag goed … %. 
 
 - **Havo:** belanghebbenden, waarden, argumenten, voorwaarden en een eigen keuze met het sterkste tegenargument (opdracht 2 tot en met 4). De lenzen herkennen ze alleen (moment 6).
 - **Vwo:** opdracht 5 past de drie lenzen toe op één maatregel en laat zien dat de uitkomsten kunnen verschillen. In 5e analyseert de leerling het eigen handelen als bouwer (A4).
-- **Sneller klaar:** begin alvast aan opdracht 6.
+- **Sneller klaar:** begin alvast aan opdracht 6. Echt snel: 7d (extra).
 - **Meer steun nodig:** doe opdracht 3 klassikaal; de drie zinnen staan in het kader boven opdracht 2.
 
 ## Misconcepties
@@ -180,18 +175,18 @@ Doel 4 toets je bij moment 7 en in opdracht 7. Na de les: per vraag goed … %. 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een dilemma heeft één goed antwoord (één kant heeft gewoon gelijk) | "Wat is nu het juiste?" | Geef bij slide 4 geen oordeel | De klas stopt op verschillende treden; een keuze moet onderbouwd zijn | [Kuhn en Park (2005)](https://doi.org/10.1016/j.ijer.2006.05.003), p. 112 (absolutistisch niveau: "one of us is right and one is wrong") |
+| Een dilemma heeft één goed antwoord (één kant heeft gewoon gelijk) | "Wat is nu het juiste?" | Geef bij slide 4 geen oordeel | De klas stopt op verschillende stappen; een keuze moet onderbouwd zijn | [Kuhn en Park (2005)](https://doi.org/10.1016/j.ijer.2006.05.003), p. 112 (absolutistisch niveau: "one of us is right and one is wrong") |
 | Een mening is een argument | Moment 4, A of B | Zeg bij het voordoen steeds "want" | Vraag "Waarom?" tot er een reden staat | [Kuhn en Park (2005)](https://doi.org/10.1016/j.ijer.2006.05.003), p. 113 (multiplistisch niveau: "all opinions are equally right") |
 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een bord voor de staafjes. Er is geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Een bord voor de staafjes. Geen computer nodig.
 - Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De school (het Lindehof), het systeem en de personen bestaan niet echt; er staat geen echt incident in.
 - De drie lenzen zijn standaardbegrippen uit de ethiek. De namen van de stromingen (gevolgenethiek, plichtethiek, deugdethiek) staan alleen in de notities. Gebruik de termen van je eigen methode als die afwijken.
-- **nakijken** voor je het zegt (de les werkt ook zonder; het staat alleen in de notities):
-  - dat biometrische gegevens voor identificatie een bijzondere categorie zijn, met een verbod en uitzonderingen (AVG art. 9 lid 1 en 2), en wat UAVG art. 29 en de AP over gezichtsherkenning op scholen zeggen;
-  - dat de AI-verordening emoties afleiden op school verbiedt, behalve om medische of veiligheidsredenen (Verordening (EU) 2024/1689, art. 5 lid 1 onder f), sinds 2 februari 2025;
-  - dat dataminimalisatie (AVG art. 5 lid 1 onder c) de basis is voor "kan het minder ingrijpend?".
+- Achtergrond, niet nodig voor de les (nagekeken op 26 december 2026):
+  - Biometrische gegevens om iemand te herkennen zijn verboden, met uitzonderingen ([AVG art. 9](https://gdpr-text.com/nl/read/article-9)). Nederland staat ze toe als dat nodig is voor inloggen of beveiliging ([UAVG art. 29, uitleg van AKD](https://www.akd.eu/nl/insights/de-uavg-en-het-gebruik-van-biometrische-gegevens)).
+  - De AI-verordening verbiedt sinds 2 februari 2025 emoties afleiden op school, behalve om medische of veiligheidsredenen ([art. 5 lid 1 onder f](https://artificialintelligenceact.eu/article/5/)).
+  - "Kan het minder ingrijpend?" sluit aan bij dataminimalisatie ([AVG art. 5 lid 1 onder c](https://gdpr-text.com/nl/read/article-5)).
 - Beroepscode: Gedragscode VRI, Vereniging Register voor Informatici, versie 2021 (https://www.vri.nl/wp-content/uploads/2021/08/GedragscodeVRI-2021.pdf), geraadpleegd 12 december 2026. De SLO-handreiking noemt deze code als voorbeeld. In de les: gedragsregel 2 (gevolgen voor de samenleving), 5 (gegevens vertrouwelijk, alleen voor het doel waarvoor ze verstrekt zijn), 6 (handelen toetsbaar) en 8 (niet meewerken aan systemen die schaden). Zeg nooit uit het hoofd "de code verbiedt …".
