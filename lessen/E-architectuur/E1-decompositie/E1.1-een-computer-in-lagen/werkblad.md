@@ -115,8 +115,6 @@ Kies een apparaat: een slimme speaker, een fietscomputer, een smartwatch of iets
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Neem één app. Wat moet er al zijn voordat die kan starten?
-- **Opdracht 1, hint 2.** Leg eerst alles wat je kunt vastpakken onderaan.
 - **Opdracht 2, hint 1.** Vraag bij elk onderdeel: kan ik dit aanraken?
 - **Opdracht 2, hint 2.** Kun je het niet aanraken? Stuurt het een onderdeel aan, of werkt de klant er zelf mee?
 - **Opdracht 3, hint 1.** Wat is er na de verandering nieuw: een ding, of een programma?

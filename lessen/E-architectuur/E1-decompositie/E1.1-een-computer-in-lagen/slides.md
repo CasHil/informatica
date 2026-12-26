@@ -107,6 +107,7 @@ In het examenprogramma staan dezelfde drie lagen als fysiek, logisch en toepassi
 Ik zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
 Nog niet: wat een besturingssysteem precies doet (E1.4).
 Nu deel ik het werkblad uit. Niet eerder: de namen van de lagen staan erop.
+Vul nu 1b en 1c in; dat kost een minuut.
 -->
 
 ---
@@ -272,7 +273,7 @@ Wie klaar is, zoekt één onderdeel dat je in twee lagen kunt verdedigen, met ee
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 5 en 3b
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Thuis: opdracht 6 en wat niet af is. Klaar? Begin alvast.
 

@@ -44,7 +44,7 @@ De doelen komen pas op slide 7: de klas vindt de lagen eerst zelf met de kaartje
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en de klas noemt bij elke klik de laag.
 
-> **Loopt de les uit?** Laat op slide 11 alleen het spel en het werkgeheugen zien. Laat opdracht 4 (havo) of 5 (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 11 alleen het spel en het werkgeheugen zien. Laat opdracht 4 (havo) of 5c en 3b (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
