@@ -10,8 +10,8 @@ Tweetallen tekenen een automaat die ab en aabb goedkeurt. Bij aaabbb loopt hij v
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.4 Van automaat naar programma |
-| **Volgende les** | B4.1 Een taal met regels: wat is een grammatica? (havo gaat van B3.4 direct naar B4.1) |
+| **Vorige les** | B3.4 Een automaat programmeren in Python |
+| **Volgende les** | B4.1 Wat is een grammatica? (havo gaat van B3.4 direct naar B4.1) |
 | **Voorkennis** | een eindige automaat lezen en tekenen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); een ontbrekende pijl betekent afgewezen (B3.4); een variabele die groeit (D1.8, D1.14); `for teken in tekst` (D1.15) |
 
 De les bouwt op het idee uit B3.1: dezelfde toestand, dezelfde toekomst. Toestanden heten q0, q1, … zoals in B3.4; de toestanden waarin de telmachine b's terugtelt heten r0, r1, …. Het lege woord hoort bij a<sup>n</sup>b<sup>n</sup> (n = 0).
@@ -60,6 +60,8 @@ Daarna, mondeling:
 - "`n = 0` en dan drie keer `n = n + 1`. Wat is `n`?" Drie. Een variabele kan een getal vasthouden dat groeit; dat heb je op slide 14 nodig.
 - "Weet de automaat na 1001 a's hoeveel het er waren?" Nee. Schrijf op het bord: *de toestand is alles wat hij weet*.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -72,7 +74,7 @@ Daarna, mondeling:
 **Slides 3 tot 6, 9 minuten.**
 
 1. Slide 3, 4 minuten: "Maak een automaat voor ab en aabb. a, b, aab, abb en ba moeten niet." Tweetallen, kladpapier. Vraag bij het rondlopen per toestand: "Wat onthoudt deze toestand?" Een extra toestand fout is ook goed.
-2. Slide 4, 2 minuten: "Ik heb een woord dat jouw automaat niet kan: aaabbb." Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl.
+2. Slide 4, 2 minuten: zeg de regel: eerst a's, dan evenveel b's, dus ook aaabbb. Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl.
 3. Slide 5, 2 minuten: "Dan maak je hem groter." Met aaaabbbb zit ook die vast.
 4. Slide 6, 1 minuut: een leerling zegt de ontdekking in eigen woorden: er past altijd een woord met één a meer.
 
@@ -84,14 +86,7 @@ Daarna, mondeling:
 
 **Slide 10, 6 minuten.** Stel dat een automaat met drie toestanden alle woorden a<sup>n</sup>b<sup>n</sup> herkent. Laat de klas per klik voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik geef hem alleen a's: niets, a, aa, aaa. Vier voorvoegsels. Waar eindigt elk?" |
-| 1 | "Het lege woord: hij staat nog in q0." |
-| 2 | "Eén a: bijvoorbeeld q1." |
-| 3 | "Twee a's: q2. Tot nu toe allemaal verschillend." |
-| 4 | "Drie a's. Vier voorvoegsels, drie toestanden: één toestand is dubbel. Hier a en aaa, allebei q1." |
-| 5 | "Ik zet er een b achter. ab hoort erbij, aaab niet. Maar dezelfde toestand met dezelfde b geeft hetzelfde antwoord. Tegenspraak." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna de algemene vorm: met k toestanden neem je k + 1 voorvoegsels, dus twee delen er een, voor elke k. Bij een andere automaat is het misschien een ander paar, maar er is altijd een paar.
 
@@ -124,7 +119,7 @@ Wat een fout antwoord betekent:
 **Slides 15 en 16, 4 minuten: werkblad opdracht 1.** Het argument van slide 10 staat bovenaan het werkblad in een kader. Wijs de vier stappen aan.
 
 1. Samen: opdracht 1a, de vier voorvoegsels met alleen `(`. Vier voorvoegsels, drie toestanden, dus twee eindigen samen.
-2. Stel dat het `((` en `(((` zijn: welke staart? Op het wisbordje (moment 4).
+2. Stel dat het `((` en `(((` zijn: welke staart? Op het wisbordje (moment 4). Vraag daarna 1c mondeling: "Waarom kan zo'n automaat dus niet bestaan?"
 3. Alleen: opdracht 1d en 1e, het paar `(` en `(((`. Antwoord: de staart `)`.
 
 ## Zelfstandig werken
@@ -134,15 +129,17 @@ Wat een fout antwoord betekent:
 Op de slide staat:
 
 - Basis: opdracht 2 en 3. Verdieping: opdracht 2 en 4.
-- Vast? Eerst je buur, dan ik.
-- Thuis: opdracht 5.
+- Vast? Hint, dan je buur, dan ik.
+- Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5.
 - Klaar? Maak opdracht 6.
+
+Thuis: basis opdracht 1f en 5, verdieping opdracht 1f, 4d en 5. Wie thuis geen Python heeft, voorspelt 5a met een spoortabel en maakt 5b tot en met 5d op papier. Wie klaar is, maakt opdracht 6.
 
 Laat de leerling zelf een route kiezen; stuur wie bij moment 3 of 4 twijfelde naar de basis. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
-| 1 | Haakjes die kloppen (begeleid) | in de les | in de les |
+| 1 | Haakjes die kloppen (begeleid) | in de les; 1f thuis | in de les; 1f thuis |
 | 2 | Vijf talen: kan het, met een reden | in de les, 5 min. | in de les, 4 min. |
 | 3 | De telmachine | in de les, 5 min. | overslaan |
 | 4 | Het argument zelf opschrijven | extra | in de les, 7 min.; 4d thuis |
@@ -183,7 +180,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md). Deel het pas uit bij slide 15: bovenaan staat het bewijs van slide 10.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
+- Per tweetal kladpapier voor slide 3.
 - Bedien slide 4, 5 en 10 in het venster dat de klas ziet, niet in de presentatorweergave.
 - Thuis: Python 3.11 of nieuwer voor opdracht 5 en 6, bijvoorbeeld met Thonny.
