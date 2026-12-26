@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.7 Efficiëntie: stappen tellen"
+title: "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Hoe groeit het werk?
+# Efficiëntie: hoeveel stappen kost een algoritme?
 
-Efficiëntie: stappen tellen
+Hoe groeit het werk?
 
 <!--
-Les B1.7. Vorige les: merge sort (B1.6). Volgende les: correctheid (B1.8).
+Les B1.7. Vorige les: merge sort (B1.6). Volgende les: klopt een algoritme altijd? (B1.8).
 Klaarleggen: wisbordjes en stiften, werkblad B1.7 (één per leerling), exit-tickets, rekenmachines.
 Het bestand verdubbelproef.py staat klaar in de digitale leeromgeving (huiswerk).
 -->
@@ -23,7 +23,7 @@ clicks: 1
 
 # Binair zoeken in 1000 getallen: hoogstens 10. En in 2000?
 
-Hoeveel vergelijkingen hoogstens? Schrijf de letter op je wisbordje.
+Hoeveel vergelijkingen zijn het hoogstens?
 
 <Keuze :opties="['11', '12', '20', '2000']" :goed="0" />
 
@@ -41,6 +41,8 @@ clicks: 3
 ---
 
 # Drie onbekende algoritmen. Wat staat er bij 160?
+
+Voorspel de drie getallen. Schrijf ze op.
 
 <Verdubbeltabel />
 
@@ -72,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Invullen: een verdubbeltabel afmaken
-- Uitleggen: noem de groei en geef een reden
-- Voorspellen: wie wint, door te verdubbelen
+- Een verdubbeltabel invullen
+- Uitleggen hoe het aantal stappen groeit
+- Voorspellen welk algoritme wint
 
 </Stagger>
 
@@ -90,7 +92,7 @@ Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er 
 
 Sam sorteert 1000 getallen met selection sort: 2 seconden. Noor doet hetzelfde op haar oude laptop: 6 seconden.
 
-Wie heeft het snellere algoritme?
+Wie heeft het snellere algoritme? Bedenk ook waarom.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Mondeling, een paar leerlingen.
@@ -103,7 +105,7 @@ Loopt de les uit, dan sla ik deze slide over en zeg ik deze zin bij het raadsel.
 clicks: 4
 ---
 
-# Twee keer zo breed, twee keer zo hoog
+# Waarom is het vier keer zoveel werk?
 
 <Driehoek />
 
@@ -124,7 +126,7 @@ clicks: 1
 
 # Selection sort: 1000 getallen, ongeveer 500 000. En 2000?
 
-Ongeveer hoeveel vergelijkingen? Schrijf de letter op je wisbordje.
+Ongeveer hoeveel vergelijkingen zijn het met 2000 getallen?
 
 <Keuze :opties="['500 001', '1 000 000', '2 000 000', '4 000 000']" :goed="2" />
 
@@ -140,13 +142,13 @@ CONTROLE 1b (wisbordje): "Je telt de stappen van lineair zoeken bij één lijst 
 clicks: 4
 ---
 
-# Bij grote n wint de langzaamst groeiende lijn
+# Wat doen de lijnen als n groot wordt?
 
 <Groeigrafiek />
 
 <!--
 UITLEG stap 3 (0:23 tot 0:28). Beide assen lopen tot 1000 en staan vast. Voordat ik klik: "Waar gaat deze lijn heen? Wijs maar aan."
-Klik 1, binair zoeken: zo plat dat je hem bijna niet ziet.
+Klik 1: "Binair zoeken: bij 1000 getallen 10 vergelijkingen. Zo plat dat je hem bijna niet ziet."
 Klik 2, lineair zoeken: een rechte lijn, bij 1000 getallen 1000.
 Klik 3, selection sort: eerst voorspellen. Bij 45 getallen 990 vergelijkingen, bij 46 al 1035: uit beeld.
 Klik 4: bij n = 1000 zou de grafiek 500 keer zo hoog moeten zijn.
@@ -160,7 +162,7 @@ clicks: 1
 
 # X doet 50, 100, 200, 400 stappen. Hoe groeit X?
 
-Bij n = 10, 20, 40 en 80. Schrijf de letter op je wisbordje.
+Dat zijn de stappen bij n = 10, 20, 40 en 80.
 
 <Keuze :opties="['zoals binair zoeken', 'lineair', 'kwadratisch', 'dat kun je niet zeggen']" :goed="1" />
 
@@ -178,7 +180,7 @@ clicks: 1
 
 # Samen: maak de verdubbeltabel af
 
-Werkblad opdracht 1. Verdubbel steeds vanuit de eerste kolom.
+Werkblad opdracht 1. n wordt steeds twee keer zo groot. Wat gebeurt er met de stappen: + 1, × 2 of × 4?
 
 | n | 100 | 200 | 400 | 800 |
 | --- | --- | --- | --- | --- |
@@ -186,9 +188,9 @@ Werkblad opdracht 1. Verdubbel steeds vanuit de eerste kolom.
 | binair zoeken | 7 | | | |
 | insertion sort, ergste geval | 4950 | | | |
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? Schrijf het op je wisbordje.
+Hoeveel stappen doet insertion sort in het ergste geval bij n&nbsp;=&nbsp;800, ongeveer? Schrijf het op je wisbordje.
 
 </div>
 
@@ -196,6 +198,7 @@ Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? S
 BEGELEIDE INOEFENING en CONTROLE 3 en 3b (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
 Binair zoeken in tweetallen: 7, 8, 9, 10. Insertion sort alleen: 4950, dan steeds × 4.
 Iedereen schrijft het eerst op het wisbordje. Daarna klik ik. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
+Klaar? "Blijf verdubbelen. Bij welke n doet insertion sort in het ergste geval voor het eerst meer dan een miljard stappen?" Antwoord: 51 200.
 Wie rond 39 600 uitkomt, rekent × 2. Wie rond 4953 uitkomt, denkt aan binair zoeken.
 CONTROLE 3b (wisbordje): "Z doet 5, 10, 20 stappen bij n = 10, 20, 40. Groeit Z kwadratisch? Ja of nee." Goed: nee, kwadratisch is × 4 bij elke verdubbeling, en hier is het × 2.
 Heeft minder dan 80% het goed, maak dan de rij samen op het bord, met de pijlen × 4.
@@ -209,12 +212,12 @@ clicks: 1
 
 K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwadratisch.
 
-<Keuze :opties="['K', 'L', 'even veel', 'hangt af van de computer']" :goed="0" />
+<Keuze :opties="['K', 'L', 'evenveel', 'hangt af van de computer']" :goed="0" />
 
 <!--
 CONTROLE 4 (0:36 tot 0:38), doel 3. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
 Goed is A. K: 100, 200, 400, 800. L: 30, 120, 480, 1920. Bij n = 20 is L nog zuiniger, vanaf n = 40 niet meer.
-Wie B kiest, kijkt alleen naar het begin. Wie D kiest, gaat terug naar Sam en Noor.
+Wie B kiest, kijkt alleen naar het begin. Wie C kiest, heeft de rijen niet uitgerekend. Wie D kiest, denkt dat het van de computer afhangt: terug naar Sam en Noor op slide 6.
 Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 -->
 
@@ -222,32 +225,30 @@ Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 4 en 5
+- Havo: opdracht 2a, 2b, 3b–3d, 4a, 4b
+- Vwo: opdracht 3c–3f, dan 4
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 7.
 
-</div>
+Thuis havo: 2c, 3e, 3f en 6a. Thuis vwo: 2, 5 en 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag. Opdracht 7 (voor wie klaar is) vraagt een laptop met Python.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Havo maakt van opdracht 3 onderdeel a tot en met d; 3e en 3f zijn huiswerk.
-Huiswerk havo: opdracht 3e, 3f en 6a (ongeveer 20 minuten). Vwo: opdracht 3 en 6 (ongeveer 30 minuten).
+3a is een voorbeeld. Havo maakt 3b tot en met 3d; 3e en 3f zijn huiswerk.
+Huiswerk havo: opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten). Vwo: opdracht 2, 5 en 6 (ongeveer 33 minuten).
 -->
 
 ---
 
 # Laat zien wat je meeneemt
 
-1. Lineair zoeken in 500 getallen: 500 stappen, binair zoeken: 9. En bij 1000 en bij 2000?
+1. Bij 500 getallen doet lineair zoeken 500 stappen en binair zoeken 9. Hoeveel doen ze bij 1000 en bij 2000?
 2. Selection sort doet 4950 stappen bij n = 100. Ongeveer hoeveel bij 200? Hoe heet die groei, en waarom?
 3. K doet 300 stappen bij n = 10 en groeit lineair. L doet er 20 en groeit kwadratisch. Wie wint bij n = 320?
 
@@ -263,7 +264,7 @@ layout: end
 
 # Snel is mooi. Maar klopt het ook?
 
-Volgende les: correctheid
+Volgende les: klopt een algoritme altijd?
 
 <!--
 AFSLUITING (0:49). Eerst de vraag van B1.6 beantwoorden: "En bij een miljoen? Selection sort ruim 8 minuten, merge sort twee honderdste seconde." (opdracht 3)
