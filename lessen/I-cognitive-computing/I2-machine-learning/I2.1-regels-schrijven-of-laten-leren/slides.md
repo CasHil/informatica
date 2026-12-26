@@ -274,7 +274,7 @@ VOORDOEN deel 2 (0:27 tot 0:30). Ik zeg eerlijk dat het programma niet perfect i
 Klik 1 tot 4: ik, ben, nu, thuis: 0, -1, 3, 0. "Nu" is 3 omdat het vaak in spam stond.
 Klik 5: som is 2. Klik 6: groter dan 0, dus spam. Klik 7: maar dit is een gewoon bericht: fout.
 De klas let op het woord nu in de som. Ik vraag: "Wat ging mis?" Een leerling legt het uit. Het woord nu staat in de voorbeelden vooral in spam. Het programma kent alleen die tien voorbeelden.
-Klik 8: "Wat doen we? Niet een regel schrijven. Meer voorbeelden geven." Twee gewone berichten erbij (ik kom nu naar huis; bel me nu even): nu zakt van 3 naar 1 en ik en ben worden negatief. Som -1: geen spam, klopt nu.
+Klik 8: "Wat doen we? Niet een regel schrijven. Meer voorbeelden geven." Twee gewone berichten erbij (ik kom nu naar huis; bel me nu even): nu zakt van 3 naar 1 en ik wordt negatief. Som -1: geen spam, klopt nu.
 Ik zeg: "Hetzelfde programma, andere voorbeelden, ander gedrag. Niemand heeft een regel aangepast." Waarom het misgaat en hoe je dat meet, komt in I2.4. Hier merk ik alleen op: de kwaliteit hangt af van de voorbeelden.
 -->
 

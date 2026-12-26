@@ -61,7 +61,7 @@ Controle: gratis staat in voorbeeld 1 en 3 (+2). Pizza in 1, 3 (+2) en 4 (-1): 1
 
 **d.** (I) Vaak vergist het programma zich bij een gewoon bericht met een woord dat vooral in spam stond. Voeg dan gewone berichten met dat woord toe.
 
-**e.** (I) Ja. Het programma telt alleen scores op, dus de volgorde maakt niet uit. "je hebt gewonnen" (spam) en "hebt je gewonnen?" (een vriend vraagt naar je wedstrijd) krijgen met dezelfde woorden altijd dezelfde som. Een goed antwoord noemt twee berichten met dezelfde woorden en zegt dat de volgorde niet meetelt. Het vraagteken valt weg: hier tellen alleen de woorden.
+**e.** (I) Ja. Het programma telt alleen scores op, dus de volgorde maakt niet uit. "de koffie is gratis" (reclame) en "is de koffie gratis" (een vraag) krijgen allebei −5: dezelfde woorden, dezelfde som. Schrijf ze zonder vraagteken: split() laat een vraagteken aan het woord vastzitten. Een goed antwoord noemt twee berichten met dezelfde woorden en zegt dat de volgorde niet meetelt.
 
 ## Exit-ticket
 

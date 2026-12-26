@@ -75,7 +75,7 @@ Helpende vragen: "En als spammers een nieuw woord kiezen?" en "Wie moet je regel
 
 **Slide 8, 2 minuten.** Vraag links: "Wat hebben jullie net gedaan?" (een regel geschreven). Klik voor rechts. Pas het verschil daarna toe op een nieuw voorbeeld: "Een muziek-app beveelt nummers aan op basis van wat jij eerder luisterde. Regel of leren?" (Leren: het gebruikt eerdere voorbeelden.)
 
-**Slide 9, 4 minuten.** Zeg dat de score precies is wat de klas net zei: "Ik zie het vaak in spam." Laat bij elke klik voorspellen welke balken bewegen.
+**Slide 9, 5 minuten.** Zeg dat de score precies is wat de klas net zei: "Ik zie het vaak in spam." Laat bij elke klik voorspellen welke balken bewegen.
 
 **Slide 11, 2 minuten.** Loop de code regel voor regel na, met de waarden hardop. Bij "gratis prijs claim nu" met punt 1: "Regel 6: `scores.get("gratis", 0)` is 0, plus 1 is 1." Bij `beoordeel`: "Een onbekend woord geeft 0." Zeg in één zin dat `split()` een tekst in woorden knipt. Haakt iemand af, ga dan terug naar slide 9 en wijs aan wat `woord` is.
 

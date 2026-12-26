@@ -134,7 +134,7 @@ print(beoordeel("klik hier voor gratis muziek", scores))
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Zoek eerst in welke berichten het woord staat.
-- **Opdracht 1, hint 2.** `gratis` staat in bericht 1, 2 en 4. Tel +1, +1 en −1 op.
+- **Opdracht 1, hint 2.** Tel voor elk van die berichten het punt van het antwoord op: spam +1, geen spam −1.
 - **Opdracht 2, hint 1.** Doe één woord tegelijk. Loop alle vijf de berichten na.
 - **Opdracht 2, hint 2.** `pizza` staat in bericht 1, 3 en 4. Welk punt hoort bij elk?
 - **Opdracht 3, hint 1.** Denk aan slide 13. Ging daar alles goed?
