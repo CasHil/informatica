@@ -163,6 +163,7 @@ Goed: D. Eerst moet de opdracht er zijn (ophalen), dan begrijp je hem (decoderen
 Wie A of C kiest, zet uitvoeren of decoderen voor het ophalen. Ik vraag: "Wat is er om uit te voeren als je hem nog niet hebt opgehaald?"
 Wie B kiest, voert uit voordat hij de opdracht begrijpt. Ik vraag: "Wat doe je bij LAAD 8 als je niet weet wat LAAD betekent?"
 Heeft minder dan 80% het goed, dan doe ik de drie stappen nog één keer met de klas. Bij elke stap zegt een leerling wat hij deed in het spel.
+Meteen daarna, duim omhoog of omlaag: "Is het getal 7 in cel 8 een opdracht?" (nee)
 -->
 
 ---
@@ -187,13 +188,14 @@ Klik 10 tot 12 (BEWAAR 11): "Teller 3, cel 3: BEWAAR 11. Teller wordt 4. Nu schr
 Klik 13 tot 15 (STOP): "Teller 4, cel 4: STOP. Teller wordt 5. De machine houdt op."
 Ik zeg zelf twee keer hardop: "Ophalen: de teller zegt waar. Decoderen: wat moet ik doen? Uitvoeren: doen." Opdrachten en getallen staan allebei in het geheugen. De processor weet het verschil omdat de teller naar de opdrachten wijst.
 De klas let op de teller en op A. Na klik 15 verklaart een leerling (naamstokje) waarom de teller al bij het ophalen één verder gaat; een tweede leerling zegt het in eigen woorden na. Ik loop elke opdracht regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die opdracht nog eens in drie stappen met de klas.
+Vanaf klik 4 schrijft iedereen eerst op wat de teller en A na deze opdracht zijn. Daarna klik ik de drie stappen achter elkaar door.
 -->
 
 ---
 clicks: 1
 ---
 
-# AFTREK 10 staat in cel 2. Wat wordt de teller?
+# AFTREK 10 staat in cel 2. Wat wordt de teller?
 
 <Keuze :opties="['3', '2', '10', '12']" :goed="0" />
 
@@ -204,6 +206,7 @@ Wie B kiest, laat de teller staan op de cel van de opdracht. De teller gaat al b
 Wie C kiest, neemt het adres uit de opdracht (10) als teller. Het getal bij de opdracht zegt waar de gegevens staan, niet waar de volgende opdracht staat.
 Wie D kiest, neemt de waarde van A. A is een getal om mee te rekenen, de teller een celnummer.
 Heeft minder dan 80% het goed, dan speel ik klik 7 en 8 van slide 10 nog eens af. Bij de teller zegt de klas dan: "wijst naar de volgende opdracht".
+Meteen daarna, duim omhoog of omlaag: "Na LAAD 8 is A gelijk aan 7. Is cel 8 dan ook A?" (nee)
 -->
 
 ---
@@ -299,6 +302,7 @@ Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iederee
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6.
 Alles is op papier. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
+Wat niet af is, maak je thuis.
 -->
 
 ---
@@ -310,7 +314,7 @@ clicks: 0
 Schrijf op een briefje, met je naam erop.
 
 1. Noem de drie stappen en zeg wat de teller doet
-2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt in cel 6?
+2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt in cel 6?
 3. Wat doet SPRING 7 met de teller?
 4. Wat snap je nog niet helemaal?
 

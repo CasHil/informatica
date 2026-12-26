@@ -31,7 +31,7 @@ const TEKSTEN = [
   'De besturing van de processor haalt de volgende opdracht op uit het geheugen, via de bus. Ze bepaalt wat er daarna gebeurt.',
   'De rekeneenheid rekent met een getal dat ook uit het geheugen komt, via dezelfde bus. De uitkomst gaat langs dezelfde weg terug.',
   'Wat je typt (invoer) komt via de bus in het geheugen. Wat het scherm laat zien (uitvoer) wordt uit het geheugen gehaald.',
-  'Opdrachten en gegevens gebruiken samen één bus, dus ze moeten om beurten. De processor wacht dan op het geheugen. Dat knelpunt heet de Von Neumann-bottleneck.',
+  'Opdrachten en gegevens gaan om beurten over één bus. Daardoor wacht de processor soms: de Von Neumann-bottleneck.',
 ]
 const tekst = computed(() => TEKSTEN[stap.value])
 

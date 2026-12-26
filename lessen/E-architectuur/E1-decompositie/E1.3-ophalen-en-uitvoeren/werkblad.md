@@ -35,7 +35,7 @@ Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier
 
 ## Opdracht 2: een programma met een sprong
 
-> **Zo werkt het.** De **teller** is het nummer van de cel met de volgende opdracht; hij begint op 0. Een opdracht **ophalen** is: lees cel [teller] en tel daarna 1 bij de teller op. Dan **voer je uit** wat er staat.
+> **Zo werkt het.** De **teller** is het nummer van de cel met de volgende opdracht; hij begint op 0. Elke opdracht gaat in drie stappen. **Ophalen**: lees de cel die de teller aanwijst en tel 1 bij de teller op. **Decoderen**: begrijp wat er staat. **Uitvoeren**: doe het.
 
 | cel | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ cel 0: ..............  cel 1: ..............  cel 2: ..............  cel 3: ....
 
 .................................................................................................
 
-**c.** Wat voor opdracht ontbreekt om de machine toch te laten stoppen? Welk woord uit Python lijkt daarop?
+**c.** STOP staat in cel 4, maar de machine komt daar nooit. Wat voor opdracht heb je nodig om er soms wel te komen? Welk woord uit Python lijkt daarop?
 
 .................................................................................................
 
@@ -143,7 +143,7 @@ print(geheugen[11])
 
 ..............................................
 
-**b.** Typ het programma over en voer het uit (thuis geen computer? Doe b en d op school). Klopt de uitvoer met ronde 1 van opdracht 1?
+**b.** Typ het programma over en voer het uit (thuis geen Python? Doe a en c op papier, en b en d op school). Klopt de uitvoer met ronde 1 van opdracht 1?
 
 **c.** Verander de 7 in cel 8 in 10. Wat print het programma nu? Reken het eerst zelf uit.
 
