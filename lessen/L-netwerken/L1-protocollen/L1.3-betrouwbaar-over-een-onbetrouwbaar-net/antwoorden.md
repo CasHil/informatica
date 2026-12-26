@@ -22,7 +22,7 @@ Veelgemaakte fouten: bij c 5 antwoorden (stuk 2 niet meegeteld omdat het was aan
 
 ## Opdracht 2
 
-**a.** (T1)
+**a.** (T1) Regel 5 blijft leeg.
 
 | ronde | zender stuurt | worpen | kwijt | ontvanger bevestigt | worpen | kwijt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -99,6 +99,16 @@ def gemiddeld(kans, stukken, herhalingen):
 **j.** (vwo) (T2) 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24**. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
 
 Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij h het kwadraat vergeten (6 / 0,75 = 8).
+
+## Opdracht 6
+
+**a.** (T2) Bijvoorbeeld: de zender bevestigt de bevestiging.
+
+**b.** (I) Niets. De afzender van het laatste bericht weet niet of het is aangekomen.
+
+**c.** (I) Nee. Er is altijd een laatste bericht, en dat kan zoekraken. Een extra bevestiging schuift het probleem alleen op. Dit heet het probleem van de twee generaals, en het is bewezen onoplosbaar. Bron: Wikipedia, Two Generals' Problem (https://en.wikipedia.org/wiki/Two_Generals%27_Problem).
+
+Goed is elk antwoord dat zegt dat het laatste bericht nooit zeker is. In de praktijk stuurt de zender daarom gewoon opnieuw tot hij iets hoort, en gooit de ontvanger dubbele stukken weg.
 
 ## Exit-ticket
 

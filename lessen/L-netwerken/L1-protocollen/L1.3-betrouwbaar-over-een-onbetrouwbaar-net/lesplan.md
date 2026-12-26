@@ -72,7 +72,7 @@ Vraag daarna mondeling (E1.6): "Een pakketje heeft een stuknummer. Waarvoor is d
 1. Deel per groepje een kanaalkaart, strookjes papier en voor Z het woord van ronde 1 uit (zie Materiaal).
 2. Ronde 1, 3 minuten: Z schrijft zes strookjes met nummer en letter, zoals `3 N`, en geeft ze één voor één aan K. K kijkt per strookje naar het volgende getal op de kaart: bij 1 of 2 legt K het weg, anders geeft K het aan O. O vult de tabel op het werkblad in. Het woord is daarna bijna nooit compleet; dat is de bedoeling.
 3. Ronde 2, 5 minuten: nieuw woord, de kaart loopt door. Nu mag O strookjes terugsturen, ook via K en met hetzelfde risico. Z en O spreken eerst 30 seconden af, zonder dat K het hoort. Kijk wat ze terugsturen: een letter, een lijstje, "ontvangen" per nummer.
-4. Slide 6, 2 minuten: vraag "Wie had het hele woord in ronde 1? En in ronde 2?", "Wat stuurde de ontvanger terug?" en "Wat deed de zender als er niets terugkwam?" Zet dan op het bord: **bevestiging**, **time-out** (een tijd wachten) en **opnieuw sturen**. Vraag op het wisbordje: "De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?" Goed: nee (controle 1a).
+4. Slide 6, 3 minuten: vraag "Wie had het hele woord in ronde 1? En in ronde 2?", "Wat stuurde de ontvanger terug?" en "Wat deed de zender als er niets terugkwam?" Zet dan op het bord: **bevestiging**, **time-out** (een tijd wachten) en **opnieuw sturen**. Vraag op het wisbordje: "De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?" Goed: nee (controle 1a).
 
 Helpt het, vraag dan: "Hoe weet Z dat er iets kwijt is?" of "Hoe lang wacht je?" Bedenkt een groepje "stuur stuk 3 opnieuw" (zoals in E1.6), vraag dan: "Hoe weet O dat het laatste stuk mist? En als die vraag zelf zoekraakt?"
 
@@ -86,15 +86,7 @@ Helpt het, vraag dan: "Hoe weet Z dat er iets kwijt is?" of "Hoe lang wacht je?"
 
 **Slide 10, 5 minuten.** Dezelfde zes stukken (KANAAL), nu raakt ook een bevestiging zoek. Vraag vóór elke klik: "Wat gebeurt er nu?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De zender stuurt alle zes en wacht." |
-| 2 | "Stuk 2 raakt zoek, net als zonet." |
-| 3 | "De ontvanger bevestigt vijf stukken. Maar de bevestiging van stuk 5 raakt zoek. Dat stuk is wel aangekomen." |
-| 4 | "De zender mist twee bevestigingen, van stuk 2 en stuk 5. Wat ziet hij? Alleen stilte. Hij weet niet of het stuk kwijt is of de bevestiging." |
-| 5 | "Na de time-out stuurt hij beide opnieuw. Dat zijn er acht in totaal. Hij kan niet anders." |
-| 6 | "Stuk 2 is nieuw voor de ontvanger. Stuk 5 had hij al: het stuknummer laat dat zien, dus hij gooit het weg. Maar hij bevestigt het wel, anders blijft de zender stuk 5 opnieuw sturen." |
-| 7 | "Nu komen beide bevestigingen aan. Acht stukken verstuurd, zes nodig." |
+De zinnen per klik staan in de notities.
 
 Laat na klik 5 een leerling uitleggen waarom de zender beide stukken opnieuw stuurt.
 
@@ -130,7 +122,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 13 minuten.** Begin pas als controle 2 tot en met 4 goed gingen. Anders maak je eerst opdracht 1a tot en met 1c samen en kort je in tot 10 minuten. Alles in de les kan op papier; alleen opdracht 5 vraagt een computer met Python.
 
-De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 5.
+De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, doet 5a tot en met 5c op papier. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -139,8 +131,9 @@ De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 
 | 3 | verdieping | TCP of UDP kiezen | in de les (3 min) | in de les (3 min) |
 | 4 | verdieping | Redeneren over time-out, dubbele stukken en stuknummers | huiswerk | in de les (5 min) |
 | 5 | synthese | Python: verlies simuleren | huiswerk, a tot en met g | huiswerk, a tot en met j |
+| 6 | synthese | Kun je ooit zeker zijn? | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt `random`, `while` en een functie.
+Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt `random`, `while` en een functie. Wie thuis geen computer heeft, doet 5a tot en met 5c op papier en de rest op school.
 
 Wie bij controle 1, 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Zeg bij opdracht 2 per worp hardop: "1 of 2 is kwijt."
 
@@ -161,7 +154,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP 
 
 - **Havo:** het herstel volgen en tellen (opdracht 1 tot en met 3). Redeneren (4) en Python (5a tot en met 5g) zijn huiswerk.
 - **Vwo:** redeneren over het ontwerp: waarom een dubbel stuk toch bevestigd wordt en wat een te korte of te lange time-out doet (opdracht 4). In Python het verwachte aantal pogingen uitrekenen met 1 / (1 − kans)² (5h tot en met 5j); de formule staat op het werkblad.
-- **Sneller klaar:** opdracht 5.
+- **Sneller klaar:** opdracht 5a tot en met 5c, daarna 6.
 - **Meer steun nodig:** opdracht 1 samen, met de tijdlijn naast het blad.
 
 ## Misconcepties
@@ -178,8 +171,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; bovenaan het spel).
-- Wisbordjes en stiften, ongeveer 15 strookjes papier per groepje van drie, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print het deel "Ontdekken" op een los blad en deel dat uit bij slide 3. De rest verklapt de bevestiging en de time-out: deel die uit na slide 6.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per groepje van drie ongeveer 30 strookjes papier.
 - Per groepje één kanaalkaart. Kopieer en knip. De getallen worden van links naar rechts gebruikt; de eerste zes zijn voor ronde 1, de rest voor ronde 2. Bij 1 of 2 raakt het strookje kwijt.
   - Kaart A (KANAAL, daarna ROUTER): 3 1 1 5 3 4 | 4 5 3 2 6 2 3 4 1 2 5 4 1 1 1 6 4 4 1 5 6 6 4 3. In ronde 1 zijn strookje 2 en 3 kwijt (K _ _ A A L).
   - Kaart B (PAKKET, daarna ZENDER): 2 6 2 6 4 4 | 1 4 1 5 1 3 3 6 5 4 2 4 4 3 4 2 1 1 6 4 1 5 1 6. In ronde 1 zijn strookje 1 en 3 kwijt (_ A _ K E T).
