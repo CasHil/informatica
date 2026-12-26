@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.12 Wat een functie wel en niet kan zien"
+title: "D1.12 Scope: welke variabelen een functie kan zien"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Wat een functie wel en niet kan zien
+# Scope: welke variabelen een functie kan zien
 
-Eigen vakjes
+De functie rekent iets uit. Waar blijft het antwoord?
 
 <!--
 VOORAF. Les D1.12. Vorige les: parameters en return (D1.11). Volgende les: lijsten (D1.13).
@@ -46,6 +46,8 @@ clicks: 1
 ---
 
 # Twee keer leeftijd: wat komt er op het scherm?
+
+Werkblad, opdracht 1a tot en met 1c. Voorspel met je buur.
 
 <div class="cols-2">
 <div>
@@ -164,9 +166,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: uitvoer en de twee kaders tekenen
-- Herstellen: NameError met return en toekenning
-- Uitleggen: hoe een functie gegevens krijgt
+- De uitvoer voorspellen en de vakjes tekenen
+- Een NameError herstellen met return
+- Uitleggen hoe een functie gegevens krijgt
 
 </Stagger>
 
@@ -205,13 +207,22 @@ const stappenA = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: een functie krijgt bij de aanroep een eigen kader met vakjes, en dat kader verdwijnt als de functie klaar is.
-Dit is het eerste programma van het werkblad. Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan.
+Dit is het eerste programma van het werkblad. Ik speel de computer, één klik per denkstap:
+Klik 1: "`def`: ik onthoud de naam `feest`. Er komt nog geen vakje bij."
+Klik 2: "Ik ben in het hoofdprogramma. Ik maak daar een vakje `leeftijd` met 15."
+Klik 3: "Een aanroep: bladwijzer bij regel 6. De functie krijgt een eigen kader. De stippellijn betekent: tijdelijk."
+Klik 4: "Ik ben in het kader van `feest`. `leeftijd = 16` is een toekenning, dus ik maak een vakje hier, in dit kader. Het vakje van het hoofdprogramma is nog 15: er zijn nu twee vakjes `leeftijd`."
+Klik 5: "Welke `leeftijd` print ik? Ik kijk eerst in mijn eigen kader: 16."
+Klik 6: "Het blok is op. Terug naar de bladwijzer. Het kader verdwijnt met alles erin; de 16 is weg."
+Klik 7: "Ik ben weer in het hoofdprogramma: `leeftijd` is 15. Nooit veranderd."
 Bij elke regel stel ik dezelfde vraag: "In welk kader ben ik nu?" Voor klik 4: "Waar komt dit vakje?" Voor klik 6: "Wat gebeurt er met het kader?"
 De klas let op welk kader actief is. Een leerling verklaart na klik 7 waarom leeftijd buiten nog 15 is.
 Verbinding: de code links en de kaders rechts zijn twee weergaven van dezelfde toestand.
 Na klik 4 staan er twee vakjes met dezelfde naam op het scherm. Dat is het hele idee: twee vakjes, twee plekken.
 Na klik 6: daarom gaf het tweede programma een NameError. Het vakje totaal zat in een kader dat al weg was.
 Woorden: een vakje in het kader is lokaal, een vakje van het hoofdprogramma is globaal.
+Waar je een variabele kunt gebruiken, heet de scope. Dat is het woord uit de titel.
+Had je opdracht 1 helemaal goed? Zoek dan nu uit: hoe pas je programma c aan, zodat er 11 komt? Er mag geen print in de functie.
 -->
 
 ---
@@ -272,6 +283,15 @@ const stappenB = [
 <!--
 UITLEG stap 2 en VOORDOEN (0:19 tot 0:23). Eén nieuw idee: een parameter is ook een lokaal vakje. Er gaat een waarde in, geen vakje. De enige weg terug is return.
 Dit is het derde programma van het werkblad, nu gerepareerd: regel 3 is erbij gekomen, en op regel 6 staat score = ervoor.
+Klik 1: "`def`: ik onthoud de naam `verhoog`."
+Klik 2: "Hoofdprogramma: een vakje `score` met 10."
+Klik 3: "Een toekenning, dus eerst rechts. Daar staat een aanroep. In `score` zit 10; die waarde neem ik mee. Bladwijzer, nieuw kader."
+Klik 4: "De parameter `x` is een vakje in het kader. Wat gaat erin: het vakje `score`, of de 10? De 10. Net als bij `b = a` in D1.2."
+Klik 5: "`x` wordt 11, in het kader van `verhoog`. In `score` zit nog steeds 10."
+Klik 6: "`return x`: de 11 gaat mee terug."
+Klik 7: "Het kader verdwijnt. Alleen de 11 blijft over, op de plek van de aanroep."
+Klik 8: "Nu pas links van de `=`: de 11 gaat in `score`."
+Klik 9: "`score` is 11."
 Voor klik 4: "Wat gaat er de functie in: het vakje score, of de 10?" Voor klik 5: "Verandert score nu?" Voor klik 7: "Wat blijft er over als het kader weg is?"
 De klas voorspelt vooraf wat score wordt en let op de waarde die het kader in gaat en eruit komt. Een leerling verklaart waarom x en score niet gelijk blijven. Verbinding met D1.2: de waarde gaat erin, geen draadje, net als bij b = a.
 Na klik 9: "Zonder regel 3 en zonder score = was de 11 samen met het kader verdwenen. Dat zagen jullie net: de score bleef 10."
@@ -326,7 +346,7 @@ print(tel_op(10))
 <!--
 UITLEG stap 3 en CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Dit is een echte voorspelvraag: de regel van net zegt het niet.
 Goed is A. De functie zoekt bonus eerst in zijn eigen kader. Daar zit hij niet. Dan kijkt Python bij het hoofdprogramma, en daar zit hij wel.
-Wie D kiest, past de regel van net consequent toe: goed gedacht, maar kijken naar buiten mag. Andersom niet: het hoofdprogramma kan niet in een kader kijken, want dat is al weg.
+Wie B kiest, denkt dat een onbekende naam nul is. Wie D kiest, past de regel van net consequent toe: goed gedacht, maar kijken naar buiten mag. Andersom niet: het hoofdprogramma kan niet in een kader kijken, want dat is al weg.
 Het werkt dus. Is het ook verstandig? Dat komt op de volgende slide.
 -->
 
@@ -334,7 +354,7 @@ Het werkt dus. Is het ook verstandig? Dat komt op de volgende slide.
 clicks: 1
 ---
 
-# Een functie kan buiten lezen, maar niet veranderen
+# Buiten lezen kan, maar = maakt een eigen vakje
 
 <div class="cols-2">
 <div>
@@ -356,7 +376,7 @@ print(punten)
 0
 ```
 
-Een toekenning in een functie maakt altijd een eigen vakje.
+De regel punten = 10 maakt een nieuw vakje in het kader van scoor.
 
 </div>
 </div>
@@ -366,6 +386,7 @@ UITLEG stap 3 (0:27 tot 0:29). Eén nieuw idee: lezen van een globale variabele 
 Eerst voorspellen: "Wat print dit?" Hardop, dan klikken: 0. De klas let op het vakje dat bij de toekenning in de functie ontstaat; een leerling verklaart waarom punten 0 blijft. Dit is hetzelfde als het programma met leeftijd.
 Python heeft een woord om dit toch te doen: global. Dat gebruiken wij niet. Een functie die stiekem vakjes van het hoofdprogramma verandert, is niet te vertrouwen: je ziet aan de aanroep niet wat hij doet.
 Ook het kijken naar buiten van de vorige slide vermijd ik. Aan tel_op(10) zie je niet dat de uitkomst van bonus afhangt. Beter: tel_op(10, bonus).
+Vraagt iemand of dit altijd zo is: "Voor een regel naam = ... wel. Bij lijsten komt er volgende les iets bij."
 -->
 
 ---
@@ -375,9 +396,10 @@ Ook het kijken naar buiten van de vorige slide vermijd ik. Aan tel_op(10) zie je
 - Erin: via de parameters
 - Eruit: via return
 - Eigen vakjes verdwijnen na de aanroep
+- Aan de aanroep zie je dan wat de functie gebruikt
 
 <!--
-UITLEG, samenvatting (0:29 tot 0:30). De drie stappen in drie regels. Dit staat ook op het werkblad, in het kader bij opdracht 2.
+UITLEG, samenvatting (0:29 tot 0:30). De drie stappen, en waarom je zo werkt. Dit staat ook op het werkblad, in het kader bij opdracht 2.
 Dit is de reden dat functies zo bruikbaar zijn: je hoeft alleen te weten wat erin gaat en wat eruit komt. Welke vakjes de functie onderweg gebruikt, gaat de rest van het programma niet aan.
 -->
 
@@ -410,19 +432,21 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met kaders. Pas 
 
 - Havo: 3 en 4. Vwo: eerst bij het bord, dan 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
+
+Thuis havo: 5a-d en 7. Thuis vwo: 5 en de rest van 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 6), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 6), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 4 en 6.
 Opdracht 3 en 6 zijn op papier, opdracht 4 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis bij opdracht 4: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
-Huiswerk: opdracht 5 en 7, voor havo zonder 5e tot en met 5g (ongeveer 25 minuten), voor vwo helemaal (ongeveer 30 minuten).
+Huiswerk: opdracht 5 en 7, voor havo zonder 5e tot en met 5g (ongeveer 25 minuten). Vwo maakt opdracht 5 en de rest van 6 (ongeveer 25 minuten); 7 is voor vwo extra.
 -->
 
 ---
@@ -460,7 +484,7 @@ const stappenC = [
 <GeheugenSpoor :code="codeC" :stappen="stappenC" :diepte="2" />
 
 <!--
-ZELFSTANDIG WERKEN, instructie voor vwo (0:36 tot 0:39). Alleen voor de vwo-groep bij het bord, havo werkt door. De klok van de vorige slide houd ik zelf in de gaten.
+ZELFSTANDIG WERKEN, instructie voor vwo (0:36 tot 0:39). Alleen voor de vwo-groep bij het bord, havo werkt door. Schrijf eerst op het bord: havo 3 en 4, tot 0:46. De klok van de vorige slide houd ik zelf in de gaten.
 Eén nieuw idee: als een functie een andere functie aanroept, komt er een kader bovenop. De kaders vormen een stapel: wat er als laatste bij kwam, gaat er als eerste weer af.
 Klik 6 is de klik waar het om gaat: twee bladwijzers, twee kaders. Klik 7 en 8: twee vakjes x met een verschillende waarde.
 Voor klik 10: "Naar welke bladwijzer ga ik terug?" De laatste.
@@ -476,7 +500,7 @@ Vooruitblik: een functie mag ook zichzelf aanroepen. Dan krijg je een stapel kad
 <div>
 
 1. Wat print het programma hiernaast? Leg uit.
-2. In `bereken()` staat `totaal = 3 + 4`. Na de aanroep `bereken()` geeft `print(totaal)` een NameError. Hoe los je dat op?
+2. In `bereken()` staat<br>`totaal = 3 + 4`. Na de aanroep `bereken()` geeft `print(totaal)` een NameError. Hoe los je dat op?
 3. Hoe krijgt een functie zijn gegevens, en hoe komt de uitkomst terug?
 4. Wat snap je nog niet?
 
