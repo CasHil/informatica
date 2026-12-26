@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.1 Afspraken om te kunnen praten: protocollen"
+title: "L1.1 Protocollen: afspraken tussen computers"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
 
-# Afspraken om te kunnen praten
+# Protocollen: afspraken tussen computers
 
-Protocollen
+Snapt je buur een briefje zonder uitleg?
 
 <!--
-Les L1.1, de eerste les van keuzethema L Netwerken. Eerste les van het thema; de kern eindigt met E2.3. Volgende les: L1.2 Lagen: van kabel tot app.
+Les L1.1, de eerste les van keuzethema L Netwerken. Eerste les van het thema; de kern eindigt met E2.3. Volgende les: L1.2 Netwerklagen: van kabel tot app.
 Klaarleggen: wisbordjes en stiften, werkblad L1.1 (één per leerling, de kopieerpagina "Ontdekken" bovenaan), exit-tickets.
 Leerlingen hebben vandaag alleen pen en werkblad nodig. De computer is voor het huiswerk.
 -->
@@ -23,7 +23,7 @@ clicks: 1
 
 # Waarom begrijpt de server dit bericht?
 
-Je browser stuurt `GET /over.html HTTP/1.1`. Schrijf de letter op je wisbordje.
+Je browser stuurt `GET /over.html HTTP/1.1`.
 
 <Keuze :opties="['De server raadt wat je bedoelt', 'Het zijn computers van hetzelfde merk', 'Allebei volgen ze dezelfde afspraak over zo\'n bericht', 'De router vertaalt het bericht']" :goed="2" />
 
@@ -56,6 +56,7 @@ layout: statement
 # Schrijf deze reservering zo kort mogelijk op
 
 Noor, 3 april, 19:30 uur, 4 personen. Alleen cijfers en de naam.
+Schrijf op je werkblad, bij Ronde 1.
 
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Op het werkblad staat bovenaan "Ontdekken": een vak voor het briefje en een leeg formulier (naam, datum, tijd, aantal personen).
@@ -93,11 +94,11 @@ clicks: 1
 
 # Ronde 2: spreek eerst met de klas één vorm af
 
-- Welke gegevens, in welke volgorde?
+- Welke gegevens, en wat komt eerst?
 - Welk teken ertussen?
 - Dag of maand eerst?
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Nieuw briefje: Yara, 5 juni, 12:15 uur, 2 personen. Schrijf het volgens de afspraak.
 
@@ -132,9 +133,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: formaat en volgorde noemen
-- Controleren: de regel aanwijzen die niet klopt
-- Uitleggen: waarom standaarden apparaten laten samenwerken
+- Formaat en volgorde uitleggen met een voorbeeld
+- De regel aanwijzen die niet klopt
+- Uitleggen waarom verschillende apparaten kunnen praten
 
 </Stagger>
 
@@ -164,7 +165,7 @@ clicks: 6
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: ook de volgorde van de berichten is afgesproken. Denk aan een pannenkoekenhuis waar je via je telefoon bestelt met het bericht BESTEL.
 Vóór elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De gele naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik. De klas let op de gele naam en op wat afwijkt van de voorspelling. Na klik 2 verklaart een leerling waarom de klant niet meteen BESTEL kan sturen.
 Klik 1 tot en met 4: de klant begint met HOI en zijn naam, de server zegt OK, de klant bestelt twee jam, de server noemt de prijs. Klik 5 en 6: DAG en DAG.
-Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1.
+Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1. Verwacht: FOUT volgorde.
 Wat hier nog niet aan bod komt: wat er gebeurt als een bericht niet of dubbel aankomt (L1.3) en hoe het bericht zelf door het net gaat (L1.2).
 -->
 
@@ -194,7 +195,7 @@ Welk deel van de afspraak klopt niet?
 CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B. Het bericht zelf is volledig in orde (BESTEL, een cijfer, een soort): het formaat klopt. Maar het komt voor HOI: de volgorde klopt niet.
 Wie A kiest, kijkt alleen naar de vorm van het bericht en niet naar het moment. Wie C kiest, haalt de twee door elkaar. Wie D kiest, ziet de fout niet. Ik ga terug naar slide 9 (klik 3) en vraag: wanneer komt het bericht eigenlijk binnen?
-Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "HOI" met het cijfer 5 erachter in plaats van een naam. Is dat een formaatfout of een volgordefout? Daarna ga ik verder.
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "HOI Sam Jansen". Is dat een formaatfout of een volgordefout? Goed: een formaatfout, want een naam is één woord. Daarna ga ik verder.
 Wisbordvraag (controle 1b): "Is het protocol BESTEL een programma, ja of nee?" Goed is nee: een protocol is de afspraak, een programma volgt die afspraak.
 -->
 
@@ -212,7 +213,7 @@ class: cols-2-slide
 - Eén regel per bericht
 - HOI naam, BESTEL aantal soort, DAG
 - Opdracht in hoofdletters
-- Aantal: een cijfer van 1 tot en met 9
+- Aantal: 1 tot en met 9
 
 </div>
 <div>
@@ -267,15 +268,17 @@ clicks: 4
 
 # Geldig of fout? Schrijf het op
 
+De klant heeft al HOI gezegd.
+
 <Voorspel :breed="300" :rijen="[
   { code: 'BESTEL 3 spek', uit: 'geldig', bij: 'OK 9' },
-  { code: 'BESTEL 3', uit: 'fout', bij: 'soort mist' },
+  { code: 'BESTEL 3', uit: 'fout', bij: 'geen soort' },
   { code: 'bestel 2 kaas', uit: 'fout', bij: 'hoofdletters' },
   { code: 'BESTEL 9 kaas', uit: 'geldig', bij: 'OK 27' },
 ]" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Wij doen, doel 2. Aanname: het gesprek is net begonnen en HOI is gelukt.
+CONTROLE 2 (0:25 tot 0:27). Wij doen, doel 2. Op de dia staat dat de klant al HOI heeft gezegd.
 Vóór elke klik schrijft iedereen "geldig" of "fout" op het wisbordje en houdt het tegelijk omhoog. Daarna klik ik en noem ik de reden.
 Rij 1: geldig. Rij 2: soort mist, twee delen in plaats van drie. Rij 3: hoofdletters. Rij 4: geldig, 9 is nog toegestaan, prijs 27.
 Wie bij rij 4 "fout" schrijft, denkt dat 9 te veel is. Dan lees ik de regel "van 1 tot en met 9" nog eens voor. Wie bij rij 3 "geldig" schrijft, let niet op de hoofdletters. Dan ga ik terug naar de regel op slide 12.
@@ -310,9 +313,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de rechterkolom van slide 12
 clicks: 7
 ---
 
-# Echte protocollen lijken op BESTEL
-
-SMTP is het protocol waarmee je e-mail verstuurt.
+# SMTP verstuurt e-mail en lijkt op BESTEL
 
 <Gesprek :beurt="false" :berichten="[
   { van: 'server', tekst: '220 mail.example.org klaar' },
@@ -361,27 +362,23 @@ Wisbordvraag (controle 4b): "Een bedrijf houdt zijn protocol geheim. Is dat een 
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 1, 2, 3
+- Havo: opdracht 1, 2 en 3
 - Vwo: 1c tot en met 1e, 3, 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Eerst twee minuten alleen
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5 (computer). Ik kijk mee.
-
-</div>
+Klaar? Doe 5a op papier. Thuis havo: 4 en 5a tot en met 5d. Thuis vwo: 5 en 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen. Het BESTEL-protocol staat bovenaan het werkblad.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5a op papier).
 Opdracht 1: havo a tot en met e (3 minuten), vwo alleen c tot en met e (2 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (4 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
 Ik loop eerst langs leerlingen die bij controle 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten, computer; 5e alleen vwo) en opdracht 6 voor vwo (5 minuten, extra voor havo).
+Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten, computer; 5e alleen vwo) en opdracht 6 voor vwo (5 minuten). Opdracht 7 is extra, voor wie meer wil. Zonder computer doe je 5a op papier en de rest op school.
 -->
 
 ---
@@ -390,7 +387,7 @@ Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten,
 
 1. Wat spreekt een protocol af?
 2. Is BESTEL 12 appel geldig? Waarom?
-3. Waarom praat jouw telefoon met elke webserver?
+3. Waarom kan jouw telefoon met elke webserver praten?
 4. Wat snap je nog niet?
 
 <!--

@@ -1,6 +1,8 @@
-# Werkblad L1.2: Lagen, van kabel tot app
+# Werkblad L1.2: Netwerklagen: van kabel tot app
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je ziet wat er op een pakketje staat en wie dat onderweg leest.
 
 ## Ontdekken: wie leest welke regel?
 
@@ -167,3 +169,35 @@ Boeken tonen vaak een model met zeven lagen, het OSI-model: 1 fysiek, 2 datalink
 **b.** Leg uit waarom je het internet ook met vier lagen kunt beschrijven.
 
 .................................................................................................
+
+## Opdracht 7: Eén adres voor het hele huis (extra)
+
+Thuis hebben de telefoon en de laptop naar buiten toe vaak samen één adres. De server stuurt een antwoord naar dat adres. Het komt aan bij router-thuis.
+
+**a.** Bedenk hoe de router kan weten of het voor de telefoon of de laptop is. Welke kop heeft hij daarvoor nodig?
+
+.................................................................................................
+
+**b.** De telefoon en de laptop kiezen toevallig dezelfde poort, 50312. Bedenk een oplossing voor de router.
+
+.................................................................................................
+
+.................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Leg de tabel met de vier lagen naast het pakketje. Kijk in de derde kolom.
+- **Opdracht 1, hint 2.** Bij c: welk stukje van de reis begint nu, en bij welk apparaat?
+- **Opdracht 2, hint 1.** Teken de route als een rij van vijf apparaten. Een sprong is één streep ertussen.
+- **Opdracht 2, hint 2.** Kijk bij elke sprong: wie stuurt het, en wie krijgt het?
+- **Opdracht 3, hint 1.** Kijk naar de poorten boven vraag a en in de vraag zelf.
+- **Opdracht 4, hint 1.** Kijk in de tabel wat er in de kop verbinding staat en wat in de kop internet.
+- **Opdracht 4, hint 2.** Bij c: welke kop leest elke laag?
+- **Opdracht 5, hint 1.** Lees `inpakken` van onder naar boven. Welke dictionary zit om welke heen?
+- **Opdracht 5, hint 2.** Bij d: je maakt een nieuwe dictionary met drie sleutels, net als in `inpakken`.
+- **Opdracht 5, hint 3.** Bij f: neem twee namen na elkaar uit `route`. Wie maakt de eerste sprong al?
+- **Opdracht 6, hint 1.** Begin met de lagen die bij naam op elkaar lijken.
+- **Opdracht 7, hint 1.** Wat staat er verder op een pakketje, behalve het adres?
+- **Opdracht 7, hint 2.** Volg een pakketje naar de server en het antwoord terug. Op welke momenten heeft de router het in handen?
