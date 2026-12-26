@@ -40,7 +40,7 @@ const zinnen = [
   'De functie is getypt. Voer ik nu meteen het hele programma uit?',
   'Eerst de tests: een gewoon geval en twee randgevallen. Wat verwacht ik?',
   'Uitvoeren. Eén test klopt, twee niet.',
-  'De rest werkte al, dus de fout zit hier. None: de return wordt niet bereikt.',
+  'De fout zit hier. Bij return stopt de functie meteen: bij Noor al na één ronde. Bij de lege lijst wordt hij niet bereikt.',
   'De return staat nu onder de lus. Alle drie de tests opnieuw: goed.',
 ]
 </script>
