@@ -59,7 +59,7 @@ Vraag daarna mondeling:
 - "Welke regels horen bij de `if`?" Regel 3 en 4, want die springen in.
 - Uit S.2 (de les met de robot): "Je schreef `herhaal 4 keer:` voor het vierkant. Wat wist je daar vooraf?" Hoe vaak het blok moest draaien. Vandaag weet je dat niet vooraf, alleen wanneer het ophoudt.
 
-Ging vraag 3 van het exit-ticket van D1.6 (een voorwaarde met `or`) slecht, laat de klas dan na slide 5 de voorwaarde `teller > 0` zelf op het wisbordje schrijven. Leg de uitwerking van opdracht 5 van D1.6 (`not`) klaar bij binnenkomst.
+Ging vraag 3 van het exit-ticket van D1.6 (een voorwaarde met `or`) slecht? Zet dan `leeftijd < 12 or >= 65` op het bord en laat de klas die verbeteren. Laat de klas na slide 5 ook de voorwaarde `teller > 0` zelf op het wisbordje schrijven. Leg de uitwerking van opdracht 5 van D1.6 (`not`) klaar bij binnenkomst.
 
 ## Uitleg in kleine stappen
 
@@ -97,13 +97,13 @@ Sluit af met moment 4 op het wisbordje: "Is een lus die om een wachtwoord blijft
 2. "Wat zit er nu in het vakje?"
 3. "Is het nog waar?"
 
-De zinnen per klik staan in de notities.
+De zinnen staan op de slide.
 
 Vraag voor klik 5: "Naar welke regel ga ik nu?" Iedereen steekt het regelnummer met de vingers op; veel leerlingen zeggen 5. Vanaf klik 8 zegt de klas de drie zinnen mee. Haakt iemand af, ga dan terug naar klik 1 en laat een leerling de regel aanwijzen. Sluit af met moment 2 op het wisbordje: "Telt de laatste keer dat `teller > 0` niet waar is mee als ronde, ja of nee?" (nee).
 
 **Slide 11, 4 minuten.** Hetzelfde programma zonder de stap. Laat eerst op het wisbordje voorspellen wat er op het scherm komt.
 
-De zinnen per klik staan in de notities.
+De zinnen staan op de slide.
 
 Laat het daarna echt zien in de editor: het scherm loopt vol met drieën. Stop het programma met de stopknop (in Thonny de rode knop Stop) of met Ctrl + C. Zeg: "Je computer gaat hier niet kapot van. Je stopt hem, en je zoekt welke regel de voorwaarde had moeten veranderen."
 
@@ -181,7 +181,7 @@ Na de les: vraag 1 16 … %, 8 … %. Vraag 2 goed … %, stap vergeten … %. V
 ## Differentiatie havo/vwo
 
 - **Havo:** een spoortabel alleen invullen (opdracht 2) en tellussen schrijven (3a tot en met 3c) horen bij de basis. De lus met invoer (opdracht 5) is huiswerk.
-- **Vwo:** slaat opdracht 2, 3a en 3b over en maakt opdracht 5 in de les. In 4e stapt een lus net over de stopwaarde heen (`i != 10`), en opdracht 6 gaat over een lus waarvan je het aantal rondes niet vooraf weet.
+- **Vwo:** slaat opdracht 2, 3a en 3b over en maakt opdracht 5 in de les. In 4e stapt een lus net over de stopwaarde heen (`i != 10`), en opdracht 6 gaat over een lus waarbij je het aantal rondes niet in de code ziet staan.
 - **Sneller klaar:** opdracht 7, de rij van 3n + 1, met een `if` in de lus.
 - **Meer steun nodig:** bij opdracht 2 staat ronde 1 er al. Wie vastloopt bij 3c, zegt eerst in woorden: waar begin ik, tot wanneer ga ik door, wat verandert er?
 

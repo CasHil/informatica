@@ -113,7 +113,7 @@ clicks: 3
 
 - Je volgt een lus met de hand
 - Je schrijft een lus die telt
-- Je legt uit waarom een lus doorgaat
+- Je legt uit waarom een lus nooit stopt
 
 </Stagger>
 
@@ -265,7 +265,7 @@ const stappenB = [
 <!--
 UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: verandert er niets aan de voorwaarde, dan stopt de lus nooit.
 Eerst voorspellen op het wisbordje: "Wat komt er op het scherm?" Ik verwacht "3 en Start!", "een foutmelding" en soms "allemaal drieën".
-Dan klikken. Bij klik 4: "Wat zit er nu in het vakje? Wie heeft er iets aan veranderd?" Niemand.
+Dan klikken. Eén klik per stap. De zinnen staan op de slide. Bij klik 4: "Wat zit er nu in het vakje? Wie heeft er iets aan veranderd?" Niemand.
 De klas let op wat er in het vakje teller staat bij elke terugkeer naar de vraag. Een leerling verklaart waarom de lus nooit stopt.
 Na klik 7: "Hoe vaak moet ik nog klikken?" Dit heet een oneindige lus. Regel 4 wordt nooit bereikt.
 Dan echt laten zien in de editor: het scherm loopt vol. Stoppen met de stopknop van de editor (in Thonny de rode knop Stop) of met Ctrl + C in het venster met de uitvoer.
@@ -338,7 +338,7 @@ Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik h
 - Vast? Lees een hint, dan je buur
 - Klaar? Opdracht 7
 
-Thuis havo: 3d, 4a tot en met 4d en 5. Thuis vwo: 4 en 6.
+Thuis havo: 3d, 4a tot en met 4d en 5. Thuis vwo: 5 afmaken, 4 en 6.
 
 <Timer :minuten="10" />
 
@@ -346,7 +346,7 @@ Thuis havo: 3d, 4a tot en met 4d en 5. Thuis vwo: 4 en 6.
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 en 8 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Na de eerste twee minuten ga ik naar wie bij controle 6 of 8 fout zat. Samen doen we opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer.
 Veel gezien: de stap staat niet ingesprongen (oneindige lus), de dubbele punt ontbreekt.
 Wie in een oneindige lus zit: eerst zelf laten stoppen. Dan: "Welke regel moet het antwoord op de vraag veranderen? Wordt die regel uitgevoerd?"
 Huiswerk, ongeveer 20 minuten. Havo: 3d, 4a tot en met 4d, en 5. Vwo: 4 en 6, en 5c als dat nog niet af is.
@@ -396,5 +396,5 @@ layout: end
 Volgende les: for en range
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.8. Start, voorwaarde en stap staan nu op drie regels. Wie er één vergeet, heeft een oneindige lus. Volgende les past dat op één regel.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.8. Start, voorwaarde en stap staan nu op drie regels. Wie er één vergeet, heeft een oneindige lus. Volgende les past dat op één regel.
 -->

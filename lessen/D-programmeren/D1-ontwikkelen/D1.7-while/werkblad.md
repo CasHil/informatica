@@ -236,4 +236,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Kijk naar opdracht 1. Welk vakje telt daar de rondes?
 - **Opdracht 6, hint 2.** Begin met `saldo = 1000` en `jaren = 0`. Zolang wat waar is, ga je door?
 - **Opdracht 7, hint 1.** In de lus staat een `if`. Welke vraag stel je over het getal?
-- **Opdracht 7, hint 2.** Begin met `while n != 1:`. In het blok komt `if n % 2 == 0:`.
+- **Opdracht 7, hint 2.** Begin met `while n != 1:`.
