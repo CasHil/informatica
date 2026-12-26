@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leest de regels waarmee computers met elkaar praten en ziet welk bericht niet klopt.
+
 ## Ontdekken: schrijf een briefje
 
 Begin pas als je docent het zegt.
@@ -65,11 +67,20 @@ Je hebt dit protocol bij alle opdrachten nodig. Een klant bestelt pannenkoeken b
 | 5 | klant | |
 | 6 | server | |
 
-**c.** Daan bestelt eerst 4 kaas en daarna nog 1 spek. Schrijf het hele gesprek op, met elk bericht op een eigen regel.
+**c.** Daan bestelt eerst 4 kaas en daarna nog 1 spek. Schrijf het hele gesprek op, met elk bericht op een eigen regel. Je hebt niet alle regels nodig.
 
-.................................................................................................
-
-.................................................................................................
+| wie | bericht |
+| --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 **d.** Hoeveel berichten zijn het, de antwoorden van de server meegeteld? ........
 
@@ -135,6 +146,10 @@ Bericht 5 (klant): ........................  Bericht 6 (server): ...............
 Een slimme deurbel stuurt een melding naar je telefoon. Met je telefoon kun je de deur openen.
 
 **a.** Bedenk minstens drie berichten. Schrijf bij elk op hoe het eruitziet (het formaat).
+
+.................................................................................................
+
+.................................................................................................
 
 .................................................................................................
 
@@ -235,3 +250,37 @@ server  221 Tot ziens
 **f.** Leg uit waarom de mailserver van het ene bedrijf met de mailserver van een ander bedrijf kan praten.
 
 .................................................................................................
+
+## Opdracht 7: Als de mail zelf een punt heeft (extra)
+
+In opdracht 6 sluit een regel met alleen een punt de tekst af. Stel: in jouw mail staat ook een regel met alleen een punt.
+
+**a.** Schrijf op wat de server dan doet.
+
+.................................................................................................
+
+**b.** Bedenk een afspraak waardoor zo'n regel toch gewoon aankomt. Test je afspraak op een regel die met twee punten begint.
+
+.................................................................................................
+
+.................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar het voorbeeld van Sam. Wat verandert er bij een andere klant?
+- **Opdracht 1, hint 2.** De prijs reken je per bericht `BESTEL` uit. Kijk bij het formaat wat een pannenkoek kost.
+- **Opdracht 2, hint 1.** Tel de delen van het bericht. Kijk daarna naar de hoofdletters en het aantal.
+- **Opdracht 2, hint 2.** Neem `HOI Noor`: twee delen, opdracht in hoofdletters. Vergelijk dat met de regel voor `HOI`.
+- **Opdracht 3, hint 1.** Leg de regels van de volgorde naast het gesprek. Ga bericht voor bericht.
+- **Opdracht 3, hint 2.** Kijk alleen naar de klant. Vraag bij elk bericht: wat is hiervoor al gebeurd?
+- **Opdracht 4, hint 1.** Wat gebeurt er eerst bij de voordeur? En wat wil jij daarna kunnen doen?
+- **Opdracht 4, hint 2.** Begin met één bericht van de deurbel. Kies een woord in hoofdletters en wat erachter komt.
+- **Opdracht 5, hint 1.** Loop de `if`-regels van boven naar beneden af. Bij welke regel stopt de functie?
+- **Opdracht 5, hint 2.** Bij c: kijk hoe `DAG` is geschreven. Jouw nieuwe `if` lijkt daarop.
+- **Opdracht 5, hint 3.** Bij e: wat moet er in `gesprek` staan voordat `BESTEL` mag?
+- **Opdracht 6, hint 1.** Kijk wie de eerste regel stuurt. Kijk daarna waar elk antwoord van de server mee begint.
+- **Opdracht 6, hint 2.** Bij d: is de regel zelf goed geschreven? En komt hij op het goede moment?
+- **Opdracht 7, hint 1.** Aan welke regel ziet de server dat de tekst klaar is?
+- **Opdracht 7, hint 2.** Het mailprogramma mag de regel veranderen, als de server het weer kan terugdraaien.
