@@ -3,6 +3,8 @@
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
 
+**Dit leer je.** Je legt uit waarom jouw ontwerp werkt, en waar je twijfelt.
+
 Dit is de eindopdracht van thema UX. Je levert in: je dossier van de vorige lessen (reis, schermenlijst, testnotitie), de bestanden `v1` en `v2`, en dit werkblad. Het prototype en de test zijn van jullie samen. De verantwoording, de terugblik en het logboek schrijf je alleen.
 
 > **Zo verantwoord je één keuze.** Een verantwoording heeft vier delen. 1 **De keuze**, zo concreet dat je hem kunt tekenen. 2 **Voor wie en waar**: de persona, de stap in de reis en het gevoelscijfer. 3 **Het effect**: op denken, doen of voelen, hoe de keuze dat veroorzaakt, en een verwachting als getal. 4 **Bewijs en betekenis**: wat je test liet zien (ook als het niet klopte), wat dat zegt en wat je daarom verandert.
@@ -109,6 +111,14 @@ Dit doe je alleen.
 
 Het ontwerp, de notities en de zinnen zijn van jou en van jullie. Gebruik je hulp, noteer dat dan in het logboek. Kun je een keuze niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
 
+## Opdracht 5: zoek een zwakke verantwoording (extra)
+
+Kan een verantwoording alle vier delen hebben en toch niet overtuigen? Schrijf er een en leg uit wat er mis is.
+
+........................................................
+
+........................................................
+
 ## Mijlpalen
 
 | Mijlpaal | Wat | Afgetekend (docent) |
@@ -138,3 +148,15 @@ Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (ster
 Niveau 3 vraagt per onderdeel iets extra's, zoals een nieuwe test van v2 (onderdeel 4), een uitleg van wat een verwachting die niet klopte zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.
 
 **Onderdeel 5, Verantwoording van keuzes.** Niveau 0: geen verantwoording, of alleen meningen ("mooi", "fijn"). Niveau 1: een keuze met een algemene reden, zonder persona, getal of eigen test. Niveau 2: zie de tabel; een eerlijk "nog niet getoetst", met hoe je het zou toetsen, telt ook als bewijs. Niveau 3: als 2, en bij een verwachting die niet klopte staat wat dat zegt en wat je daarom veranderde.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin met een keuze die je kunt aanwijzen op een scherm van `v2`.
+- **Opdracht 1, hint 2.** Voor wie en waar: pak je reis erbij. Welke stap en welk cijfer?
+- **Opdracht 1, hint 3.** Het effect: maak de zin af "Doordat ik dit koos, gaat mijn persona ...".
+- **Opdracht 2, hint 1.** Kijk per keuze of je het getal en de uitslag kunt aanwijzen.
+- **Opdracht 3, hint 1.** Denk aan de mensen die jullie app niet hebben getest.
+- **Opdracht 4, hint 1.** Leg je testnotitie en `v2` ernaast. Wie deed wat?
+- **Opdracht 5, hint 1.** Controleer bij elk deel: kan een lezer nakijken of het klopt?

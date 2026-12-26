@@ -33,7 +33,7 @@
 
 De niveaus per onderdeel, de berekening, de vragen voor het gesprek en de regels voor AI-hulp staan onder Beoordelen, bij Zelfstandig werken. Het prototype is de implementatie van een eenvoudige toepassing (P2). Het PTA van de school bepaalt of dat genoeg is, en of het cijfer formatief of summatief is.
 
-**Aftekenen.** Teken tijdens het schrijven af wat van mijlpaal 3, 4 en 5 nog openstaat, en stel elke leerling één vraag (onderdeel 8). Je haalt ongeveer twaalf leerlingen; doe de rest in de pauze of de volgende les, vóór het cijfer. Mijlpaal 6 is het inleveren.
+**Aftekenen.** Teken tijdens het schrijven af wat van mijlpaal 3, 4 en 5 nog openstaat, en stel elke leerling één vraag (onderdeel 8). Met dertig leerlingen haal je er in de les ongeveer twaalf; doe de rest op een later moment, vóór het cijfer. Mijlpaal 6 is het inleveren.
 
 ## Leerdoelen
 
@@ -90,7 +90,7 @@ Vraag daarna: "Wat doe je met een verwachting die niet klopte?" (je schrijft op 
 2. Slide 3 (2 minuten): klik 1 tot en met 4. Dezelfde keuze met twee antwoorden. A stopt na twee keer bij "mooier"; B gaat door tot het bewijs uit de test. Vraag: "Welk antwoord kan een lezer nakijken?"
 3. Slide 4 (1 minuut): "Een verantwoording heeft drie schakels: effect, gebruiker en bewijs."
 
-**Slides 8 en 9, 3 minuten.** Slide 8: wat je inlevert. Zeg: "Het prototype en de test zijn van jullie samen. De verantwoording schrijf je alleen." Slide 9: de acht onderdelen, eerst samen, dan alleen. Noem je keuze over AI-hulp en zeg dat je iedereen twee korte vragen stelt.
+**Slides 8 en 9, 3 minuten.** Slide 8: wat je inlevert. Zeg: "Het prototype en de test zijn van jullie samen. De verantwoording schrijf je alleen." Slide 9: de acht onderdelen, eerst samen, dan alleen. Noem je keuze over AI-hulp en zeg dat je iedereen twee korte vragen stelt, de tweede later.
 
 **Verbinding:** elk deel op slide 6 komt uit een eerdere les: de reis (UX2.2), het effect (UX1.2) en de test (UX2.4).
 
@@ -98,12 +98,7 @@ Vraag daarna: "Wat doe je met een verwachting die niet klopte?" (je schrijft op 
 
 **Slide 6, 3 minuten.** Het voorbeeld van Noor uit UX2.4. Vanaf klik 1 zegt de klas het volgende deel.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De keuze, zo concreet dat je hem kunt tekenen: Andere tijd kiezen is een klein tekstlinkje. Niet: ik maakte het prettiger." |
-| 1 | "Voor wie en waar: Noor, scherm gegevens, gevoelscijfer 1. Dan weet de lezer waarom dit scherm ertoe doet." |
-| 2 | "Het effect: op doen, minder per ongeluk tikken. Ik zet er een getal bij dat de test kan weerleggen: 3 tikken." |
-| 3 | "Bewijs en betekenis. Mijn verwachting klopte niet: 4 in plaats van 3. Het eerste probleem is weg, de titel bleef. Dus die verander ik nu." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Bij niveau 3 staat precies zo'n zin: wat de uitslag zegt, en wat je daarom verandert."
 
@@ -145,6 +140,7 @@ Zeg dan: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, 
 | 2 | De verantwoording van een ander lezen | ja | ja | 4 minuten |
 | 3 | Terugblik | twee dingen, één ding anders | drie dingen, ook een volgende test | 3 minuten |
 | 4 | Logboek | ja | ja | 2 minuten |
+| 5 | Een zwakke verantwoording met vier delen (extra) | wie klaar is | wie klaar is | wat overblijft |
 
 Wat niet af is, maakt de leerling thuis af vóór de inleverdag: ongeveer 15 minuten (havo) of 20 minuten (vwo, met verantwoording 4).
 
@@ -170,7 +166,7 @@ Elk onderdeel krijgt een niveau van 0 (nog niet) tot en met 3 (sterk). Niveau 2 
 **De twee korte vragen.** Een minuut per vraag, per leerling apart, nooit waar de partner kan voorzeggen.
 
 1. Tijdens het schrijven: "Waarom is dit zo ontworpen? Voor wie, en welk effect verwacht je?" of "Laat zien hoe je in je bestand een scherm toevoegt."
-2. Bij het inleveren, over een keuze van de partner: "Waarom is dit zo ontworpen? Wat klopte er niet in de test?" Of voor niveau 3: "Wat verandert er bij een andere persona, bijvoorbeeld iemand van zeventig?"
+2. Na het inleveren, in een les of pauze, over een keuze van de partner: "Waarom is dit zo ontworpen? Wat klopte er niet in de test?" Of voor niveau 3: "Wat verandert er bij een andere persona, bijvoorbeeld iemand van zeventig?"
 
 Bij niveau 1 vraag je door: "Wat staat er in je werkblad bij verwachting?" Geef geen antwoord. Bij niveau 0 stel je de vraag opnieuw nadat de leerling het werkblad las.
 
@@ -194,7 +190,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is minder
 
 - **Havo:** drie verantwoordingen in vier delen, een terugblik met twee dingen die één tester niet kan zeggen en één ding dat je anders zou doen.
 - **Vwo:** vier verantwoordingen, de vierde met een neveneffect, en een terugblik met drie dingen en een volgende test (taak, aantal testers, wat je meet).
-- **Sneller klaar:** test versie 2 opnieuw met een nieuwe tester en verwerk de uitslag.
+- **Sneller klaar:** opdracht 5, of versie 2 opnieuw testen met een nieuwe tester.
 - **Meer steun nodig:** laat het voorbeeld in het kader van het werkblad zien en geef per deel een zinsbegin: "Ik koos …", "Dit speelt bij … in de stap …", "Ik verwachtte …, de test liet zien …", "Daarom verander ik …".
 
 ## Misconcepties
@@ -212,7 +208,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is minder
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de beoordeling achterop).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de beoordeling achterop). Deel het uit bij slide 8; achteraan staan hints.
 - De dossiers van UX2.2 tot en met UX2.4 en de bestanden `v1` en `v2` van elk tweetal, in de gedeelde map.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst om af te tekenen. Geen computers.
 - Slide 3, 6 en 9 zijn animaties: elke klik is één stap.

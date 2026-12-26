@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp
 layout: cover
 ---
 
-# Laat zien waarom het werkt
+# Je app en je keuzes verantwoorden
 
-Eindopdracht: een toepassing met verantwoording
+Waarom werkt jouw ontwerp?
 
 <!--
 Les UX2.5, de laatste van thema UX. Vorige les: UX2.4 Practicum. Hierna: geen vaste volgende les in het thema (UX1.6 en UX2.6 zijn vwo-lessen die los staan).
@@ -39,7 +39,7 @@ Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien (3, 4 en 5 
 clicks: 4
 ---
 
-# Welk antwoord op "waarom?" houdt stand?
+# Welk antwoord is sterker?
 
 <Waarom />
 
@@ -72,8 +72,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Verantwoorden met effect, gebruiker en bewijs
-- Uitleggen wat 4 tikken tegenover 3 zegt
-- Benoemen wat één tester niet bewijst
+- Uitleggen wat een foute verwachting zegt
+- Zeggen wat één tester niet bewijst
 
 </Stagger>
 
@@ -146,7 +146,7 @@ clicks: 1
 <!--
 BEOORDELING (0:13 tot 0:15). Ik klik één keer. Klik 0: wat jullie samen doen, 50 punten: persona en scenario (5), reis en dalpunt (10), prototype (20), test en bijsturen (15). Klik 1: wat je alleen doet, 50 punten: verantwoording van keuzes (20), effecten verklaren (15), terugblik en logboek (5), uitleg in gesprek (10).
 Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Het cijfer is 1 + 9 × (punten : 100). Alles op niveau 2 geeft een 7,0. De rubric staat achterop het werkblad.
-Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in het lesplan). Ik stel bij elke leerling twee korte vragen over een eigen keuze: één tijdens het schrijven en één bij het inleveren. Daaruit komt het onderdeel "Uitleg in gesprek".
+Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in het lesplan). Ik stel elke leerling twee korte vragen over een keuze: één tijdens het schrijven en één na het inleveren, in een later moment. Daaruit komt het onderdeel "Uitleg in gesprek".
 -->
 
 ---
@@ -154,9 +154,11 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 # Schrijf de verantwoording van twee keuzes
 
 - Opdracht 1: verantwoording 1 en 2
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Volgende keuze of de beoordeling
+- Alleen, eerste twee minuten zonder hulp
+- Vast? Hint, buur, dan ik
+- Klaar? Volgende keuze of opdracht 5
+
+Havo: drie keuzes. Vwo: vier.
 
 <Timer :minuten="13" />
 
@@ -166,7 +168,7 @@ Op het werkblad controleert elke leerling zelf: staat de keuze concreet, staat d
 Havo en vwo: elke keuze vier delen. Vwo: bij verantwoording 4 ook een neveneffect.
 Ik loop eerst langs de leerlingen die mijlpaal 3, 4 of 5 nog niet hebben.
 Eerst wij doen, 2 minuten: de keuze "Er is een scherm voor mislukt". Iedereen schrijft op een wisbordje voor wie en waar het speelt en het effect. Ik help met een vraag: "Wat weet je nu al over Noor?" Goed: Noor bij stap 3, gevoelscijfer 1; effect op denken en voelen.
-Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of de rubric). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
+Achteraan op het werkblad staan hints: lees er één tegelijk. Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of opdracht 5). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
 -->
 
 ---
@@ -189,7 +191,7 @@ clicks: 1
 
 # "Ik koos een grote knop, dat is beter voor gebruikers."
 
-Welk niveau bij Verantwoording?
+Welk niveau is dit? Kijk achterop je werkblad, bij onderdeel 5.
 
 <Keuze :opties="['Niveau 0', 'Niveau 1', 'Niveau 2', 'Niveau 3']" :goed="1" />
 
@@ -205,9 +207,9 @@ Daarna de collegiale check.
 
 # Lees een andere verantwoording
 
-<Timer :minuten="4" />
+Opdracht 2: zoek een gebruiker, een getal en een uitslag. Schrijf daarna op wat sterk is en wat mist.
 
-Opdracht 2. Zoek bij elke keuze een gebruiker, een getal en een uitslag. Schrijf dan twee tips.
+<Timer :minuten="4" />
 
 <!--
 COLLEGIALE CHECK (0:30 tot 0:34). Werkblad opdracht 2. Leerlingen wisselen hun werkblad met iemand uit een ander tweetal. Elke lezer geeft twee tips: één wat al sterk is, één wat nog mist (geen gebruiker, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
@@ -218,7 +220,7 @@ Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 
 # Schrijf de rest: terugblik en logboek
 
-Maak opdracht 1 af. Dan opdracht 3: wat zegt één tester niet? En opdracht 4: je logboek.
+Maak opdracht 1 af. Dan opdracht 3 en je logboek. Niet af? Dat is huiswerk.
 
 <Timer :minuten="10" />
 
@@ -246,9 +248,9 @@ INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stape
 
 # Exit-ticket
 
-1. Verantwoord: tekstlink in plaats van knop (Noor, gegevens, 3 tikken)
-2. Verwacht 3, gemeten 4. Wat zegt dat?
-3. Noem iets wat één tester niet bewijst
+1. Verantwoord Noors tekstlink in vier delen. Verwachting: 3 tikken.
+2. Je verwachtte 3 tikken en telde er 4. Wat zegt dat?
+3. Noem iets wat één tester niet bewijst.
 4. Wat neem je mee uit thema UX?
 
 <!--

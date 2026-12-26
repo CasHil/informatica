@@ -44,7 +44,7 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van elke 
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de aantallen: havo vijf schermen, drie keuzes, twee dingen die één tester niet kan zeggen; vwo zes schermen, een tweede tester, vier keuzes, drie dingen en een beschreven volgende test, en bij onderdeel 6 een neveneffect met wie er last van kan hebben.
 
-**Onderdeel 8** bepaal ik zo: het gemiddelde van de twee vragen (tijdens het schrijven en bij het inleveren), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Wat ik in de les niet haal, doe ik in een pauze of de eerstvolgende les, vóór het cijfer.
+**Onderdeel 8** bepaal ik zo: het gemiddelde van de twee vragen (tijdens het schrijven en later, na het inleveren), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Wat ik in de les niet haal, doe ik in een pauze of de eerstvolgende les, vóór het cijfer.
 
 **Onderdeel 7** kijkt naar wat er is, niet naar hoe mooi het is. Een leerling die de mijlpalen op tijd afrondt maar geen moment beschrijft waarop de uitslag het plan veranderde, zit op niveau 2.
 
@@ -122,7 +122,7 @@ Waarom deze keuzes: de verantwoording laat zien dat de leerling zijn eigen ontwe
 **De twee korte vragen (onderdeel 8).** Ongeveer één minuut per vraag, aan elke leerling apart, nooit in aanwezigheid van de partner als die kan voorzeggen.
 
 - Vraag 1 (tijdens het schrijven): "Waarom is dit zo ontworpen? Voor wie, en welk effect verwacht je?" of "Laat zien hoe je in je bestand een scherm toevoegt."
-- Vraag 2 (bij het inleveren): wijs een keuze van de partner aan. "Waarom is dit zo ontworpen? Wat klopte er niet in de test?" Of: "Wat zou er veranderen bij een andere persona, bijvoorbeeld iemand van zeventig?" (niveau 3).
+- Vraag 2 (na het inleveren, in een les of pauze): wijs een keuze van de partner aan. "Waarom is dit zo ontworpen? Wat klopte er niet in de test?" Of: "Wat zou er veranderen bij een andere persona, bijvoorbeeld iemand van zeventig?" (niveau 3).
 
 Bij niveau 1 vraag ik door: "Wat staat er in je werkblad bij verwachting?" en geef geen antwoord. Bij niveau 0 stel ik de vraag een tweede keer na het lezen van het werkblad.
 
@@ -131,7 +131,7 @@ Bij niveau 1 vraag ik door: "Wat staat er in je werkblad bij verwachting?" en ge
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Waarom verander je per versie één ding? | A (dan zie je welke wijziging het verschil maakte) |
-| Ontdekken | Welk antwoord op "waarom?" houdt stand | B (effect, gebruiker, bewijs) |
+| Ontdekken | Welk antwoord is sterker? | B (effect, gebruiker, bewijs) |
 | 1 | Wat hoort niet in je verantwoording? | D (dat je het zelf mooi vindt) |
 | 2 | Je verwachting klopte niet: wat schrijf je? | C (wat het zegt over mijn ontwerp en wat ik verander) |
 | 3 | "Een grote knop, beter voor gebruikers": welk niveau? | B (niveau 1) |
@@ -139,6 +139,8 @@ Bij niveau 1 vraag ik door: "Wat staat er in je werkblad bij verwachting?" en ge
 De goede letters zijn A, D, C en B: ze volgen elkaar niet op dezelfde letter.
 
 **Opdrachten op het werkblad.** Opdracht 1: verantwoording 1 tot en met 3 (T2), verantwoording 4 voor vwo (I). Opdracht 2, de collegiale check (T2). Opdracht 3, de terugblik (I). Opdracht 4, het logboek, krijgt geen label. Opdracht 1 tot en met 4 hebben geen vast antwoord: gebruik het uitgewerkte voorbeeld en de rubric hierboven.
+
+**Opdracht 5.** (I) Voorbeeld: "Ik koos een grote knop. Noor, stap 3, cijfer 1. Op doen: sneller tikken, 3 tikken. De test gaf 3 tikken." De vier delen staan er, maar versie 1 had ook al 3 tikken. De uitslag laat dus niet zien dat de keuze hielp. Goed is elk voorbeeld waarin een deel er staat maar niet klopt of niet bij de keuze past.
 
 **Exit-ticket (slide 16).** Gegeven bij vraag 1: persona Noor, scherm gegevens, verwachting 3 tikken.
 
