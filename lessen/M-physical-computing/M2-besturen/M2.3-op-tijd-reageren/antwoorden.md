@@ -70,6 +70,8 @@ Veelgemaakte fouten: de motortijd als sleep nemen (150 of 100), de motortijd ver
 
 **d.** (I) `is_pressed` voor iets wat lang duurt: de knop wordt vastgehouden, de auto blijft staan. `was_pressed` voor een korte gebeurtenis die je niet wilt missen: een druk, een tik.
 
+**e.** (I) Ja. Twee drukken binnen één ronde, bijvoorbeeld op 2100 en 2500 ms: bij de blik op 3000 ms geeft `was_pressed()` alleen `True`, dus je telt er één. `get_presses()` telt ze wel allebei (bron: BBC micro:bit MicroPython docs, Buttons, https://microbit-micropython.readthedocs.io/en/v2-docs/button.html, geraadpleegd 2026-12-26).
+
 ## Exit-ticket
 
 1. (T1) Doel 1. 800 + 1200 = **2000 ms**. Dat is minder dan 2500, dus de deadline wordt gehaald. Fout 1200: de sleep vergeten. Fout 800: de klep vergeten.

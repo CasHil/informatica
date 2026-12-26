@@ -91,15 +91,7 @@ Een leerling zegt in eigen woorden wat de ronde met de wachttijd doet. Dan slide
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 5 minuten.** Eén klik per denkstap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De auto mag hoogstens 3500 ms wachten. Dat is al mijn tijd." |
-| 1 | "Eerst wat ik niet kan veranderen. De boom heeft 2000 ms nodig om open te gaan. Die gaat er altijd af." |
-| 2 | "Wat overblijft, is voor de sleep: 3500 min 2000 is 1500 ms. De auto kan net na mijn blik aankomen. Dan wacht hij een hele sleep. Dat is het slechtste geval." |
-| 3 | "Ik probeer `sleep(1000)`. 1000 wachten en 2000 openen is 3000. Minder dan 3500, dus het past." |
-| 4 | "Ik probeer `sleep(2000)`. 2000 plus 2000 is 4000. Dat past niet. Ook als het een keer toevallig goed gaat: ik reken met het slechtste geval." |
+**Slide 8, 5 minuten.** Eén klik per denkstap. De zinnen per klik staan in de notities.
 
 Zeg daarna de regel hardop: "De slechtste reactietijd is de ronde plus de actuator, en die mag niet groter zijn dan de deadline. De ronde is de sleep plus de rekentijd, en die rekentijd is meestal klein." Noem het woord realtime één keer.
 
@@ -135,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je opdracht 1c en 1d eerst samen en werkt de klas 8 minuten aan opdracht 2 en 3a.
 
-Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm.
+Havo maakt opdracht 2a tot en met 2d, 3a, 4a en 4b, vwo 2a tot en met 2d, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. Achteraan het werkblad staan hints per opdracht. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -147,9 +139,9 @@ Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 la
 | 2e, 3b, 3c | verdieping | De sproeier; waarom lager dan de som; waarom niet `RONDE = 10` | 4 | huiswerk | huiswerk |
 | 4c, 4d | verdieping | Slechtste reactietijd van deze lus; meldingen tellen | 5 | huiswerk | huiswerk |
 | 5b tot en met 5d | verdieping | Twee manieren om de tijd bij te houden; waarom niet zo snel mogelijk | 6 | extra | huiswerk |
-| 6 | synthese | `is_pressed` en `was_pressed` | 6 | extra | huiswerk |
+| 6 | synthese | `is_pressed` en `was_pressed`; 6e is extra | 6 | extra | huiswerk |
 
-Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Vraag tijdens het rondlopen bij opdracht 2: "Hoe controleer je dat? Reken na met het slechtste geval." Bij opdracht 3a: "Wat is je volgende stap?"
+Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Wie thuis geen computer heeft, schrijft bij 4d en 6 alleen op wat hij verwacht. Vraag tijdens het rondlopen bij opdracht 2: "Hoe controleer je dat? Reken na met het slechtste geval." Bij opdracht 3a: "Wat is je volgende stap?"
 
 ## Afsluiting (exit-ticket)
 
@@ -185,7 +177,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 12: het kader verklapt de ontdekking.
 - Wisbordjes en stiften, een groene A4-kaart voor het spel, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer en een editor zoals Thonny, voor opdracht 3, 4d en 6. Zet `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` en `slagboom_les.py` op een gedeelde plek. Zonder computers kan opdracht 3 klassikaal.
 - Met een echte micro:bit (hoeft niet): `slagboom_les.py` werkt zonder aanpassing. Een LED met voorschakelweerstand tussen pin1 en GND is de boom, een drukknop tussen 3V en pin0 de auto (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07).
