@@ -45,7 +45,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat je naast de bits 
 
 Het langste stuk uitleg achter elkaar is slide 13 en 14: 6 minuten, met voorspellingen van de klas erin. Het tempo is hoog tussen slide 8 en 15.
 
-> **Loopt de les uit?** Sla slide 17 over (opdracht 7 wordt huiswerk). Nog te laat? Laat op slide 13 alleen klik 4 zien en stel moment 4. Kort het zelfstandig werken in tot 3a, 4a en 5a (vwo 3b en 4b). Sla moment 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 17 over (opdracht 7 wordt huiswerk). Nog te laat? Laat op slide 13 alleen klik 4 zien en stel moment 4. Kort het zelfstandig werken in tot 3a, 4a en 5a (vwo 3b, 4b en 5a). Sla moment 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -107,7 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | Welke kleur is (200, 200, 200)? | D (lichtgrijs) | 2 | Slide 11, klik 4: alle drie gelijk is grijs |
 | 4 | 13 | Krijg je door een hogere resolutie ook meer kleuren, ja of nee? | Nee | 2 | Wijs op slide 13 aan dat het gezichtje twee kleuren houdt |
 | 5 | 15 | Bytes van 100 bij 50 met 3 bytes per pixel? | B (15 000) | 3 | Reken samen 20 bij 10 uit |
-| 6 | 16 | Bytes van 20 bij 10 met 3 bytes per pixel? | 600 | 3 | Op het bord: 30 bij 10 (900); daarna alleen 3a, 4a en 5a (vwo 3b en 4b) |
+| 6 | 16 | Bytes van 20 bij 10 met 3 bytes per pixel? | 600 | 3 | Op het bord: 30 bij 10 (900); daarna alleen 3a, 4a en 5a (vwo 3b, 4b en 5a) |
 | 7 | 17 | Is een vakantiefoto meestal een vector, ja of nee? | Nee | 3 | Leg nog eens uit: vormen zijn vector, pixels zijn bitmap |
 
 Wat een fout antwoord betekent:
@@ -130,7 +130,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 18, 8 minuten.** Begin pas als moment 6 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a (vwo 3b en 4b).
+**Slide 18, 8 minuten.** Begin pas als moment 6 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a (vwo 3b, 4b en 5a).
 
 De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk.
 

@@ -108,7 +108,7 @@ Veelgemaakte fout: (255, 0, 255) als groen lezen. Het middelste getal is groen, 
 
 **c.** (I) 10 000 pixels × 4 bits = 40 000 bits = 5 000 bytes. Het palet is 16 × 3 = 48 bytes. Samen **5 048 bytes**, tegen 30 000 bytes met 24 bits per pixel: ongeveer 6 keer kleiner. Een palet werkt alleen als een plaatje weinig verschillende kleuren heeft.
 
-## Opdracht 7 (extra)
+## Opdracht 7
 
 **a.** (T2) De vector. De computer rekent de cirkel en de lijn voor elke grootte opnieuw uit. Een bitmap heeft een vast aantal pixels en wordt bij vergroten blokkerig.
 

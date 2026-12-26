@@ -185,7 +185,7 @@ Een ander plaatje van 100 bij 100 pixels gebruikt maar 16 kleuren. Je zet die 16
 
 ..................................................................
 
-## Opdracht 7: vector of bitmap? (extra)
+## Opdracht 7: vector of bitmap?
 
 Een sportclub heeft een logo: een cirkel met een lijn erdoor. Je kunt het opslaan als beschrijving van vormen (vector) of als raster van pixels (bitmap).
 
@@ -218,4 +218,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** 8 bits is 1 byte. Hoeveel bytes had elke pixel eerst?
 - **Opdracht 6, hint 2.** Bij c: reken de nummers en het palet apart uit en tel ze op.
 - **Opdracht 7, hint 1.** Kijk op een poster van dichtbij: wat gebeurt er met een vakje van een bitmap?
-- **Opdracht 7, hint 2.** Bij c: denk aan heel veel losse puntjes, elk met een eigen kleur.
+- **Opdracht 7, hint 2.** Bij c: wanneer moet je heel veel vormen beschrijven?

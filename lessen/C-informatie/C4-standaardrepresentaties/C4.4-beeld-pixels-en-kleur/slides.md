@@ -13,7 +13,7 @@ Welk plaatje zit er in een rij nullen en enen?
 
 <!--
 Les C4.4. Vorige les: negatieve getallen en kommagetallen (C4.3). Volgende les: geluid, meten wat je hoort (C4.5).
-Klaarleggen: wisbordjes en stiften, werkblad C4.4 (één per leerling) exit-tickets. Het raster om in te kleuren staat op het werkblad.
+Klaarleggen: wisbordjes en stiften, werkblad C4.4 (één per leerling), exit-tickets. Het raster om in te kleuren staat op het werkblad.
 -->
 
 ---
@@ -265,7 +265,7 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34). Werkblad opdracht 2.
 2a (ik doe): "Zwart-wit is één bit per pixel. 640 keer 480 is 307 200 pixels, dus 307 200 bits. Een byte is acht bits, dus gedeeld door 8: 38 400 bytes." 2b (wij doen, in tweetallen): 10 keer 10 is 100 pixels, keer 3 is 300 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
 Wie 60 schrijft, vergeet de bytes per pixel of deelt door 10. Wie 200 schrijft, vergeet de bytes per pixel. Wie 30 schrijft, telt 20 plus 10.
-Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a (vwo 3b en 4b).
+Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a (vwo 3b, 4b en 5a).
 Vwo klaar met 2c? Begin aan 6a.
 -->
 
