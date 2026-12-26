@@ -7,8 +7,11 @@
  *
  * Zet `clicks: 5` op de slide.
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed, inject, ref, type Ref, useId } from 'vue'
 import { useSlideContext } from '@slidev/client'
+
+const pijlSmalId = `dg-pijl-s-${useId()}`
+const pijlId = `dg-pijl-${useId()}`
 
 const { $clicks } = useSlideContext()
 const k = computed(() => $clicks.value ?? 0)
@@ -33,22 +36,22 @@ const RS = 72
   <div class="dg">
     <svg v-if="smal" viewBox="0 0 435 390" class="dg-svg">
       <defs>
-        <marker id="dg-pijl-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <marker :id="pijlSmalId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
           <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
         </marker>
       </defs>
       <g v-if="k >= 3" class="dg-pijlen">
-        <line x1="165" y1="105" x2="268" y2="105" marker-end="url(#dg-pijl-s)" />
+        <line x1="165" y1="105" x2="268" y2="105" :marker-end="`url(#${pijlSmalId})`" />
         <text x="217" y="92" class="dg-etiket">knop</text>
-        <line x1="345" y1="181" x2="345" y2="219" marker-end="url(#dg-pijl-s)" />
+        <line x1="345" y1="181" x2="345" y2="219" :marker-end="`url(#${pijlSmalId})`" />
         <text x="358" y="205" class="dg-etiket" style="text-anchor: start">na 2 s</text>
-        <line x1="268" y1="295" x2="165" y2="295" marker-end="url(#dg-pijl-s)" />
+        <line x1="268" y1="295" x2="165" y2="295" :marker-end="`url(#${pijlSmalId})`" />
         <text x="217" y="282" class="dg-etiket">na 5 s</text>
-        <line x1="90" y1="219" x2="90" y2="181" marker-end="url(#dg-pijl-s)" />
+        <line x1="90" y1="219" x2="90" y2="181" :marker-end="`url(#${pijlSmalId})`" />
         <text x="103" y="205" class="dg-etiket" style="text-anchor: start">na 4 s</text>
       </g>
       <g v-if="k >= 4" class="dg-pijlen">
-        <line x1="14" y1="30" x2="40" y2="52" marker-end="url(#dg-pijl-s)" />
+        <line x1="14" y1="30" x2="40" y2="52" :marker-end="`url(#${pijlSmalId})`" />
         <text x="6" y="22" class="dg-etiket" style="text-anchor: start">begin</text>
       </g>
       <g v-for="(t, i) in T" :key="t.naam" class="dg-toestand">
@@ -60,23 +63,23 @@ const RS = 72
     </svg>
     <svg v-else viewBox="0 0 800 330" class="dg-svg">
       <defs>
-        <marker id="dg-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <marker :id="pijlId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
           <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
         </marker>
       </defs>
       <!-- pijlen -->
       <g v-if="k >= 3" class="dg-pijlen">
-        <line x1="196" y1="90" x2="314" y2="90" marker-end="url(#dg-pijl)" />
+        <line x1="196" y1="90" x2="314" y2="90" :marker-end="`url(#${pijlId})`" />
         <text x="255" y="76" class="dg-etiket">knop</text>
-        <line x1="466" y1="90" x2="594" y2="90" marker-end="url(#dg-pijl)" />
+        <line x1="466" y1="90" x2="594" y2="90" :marker-end="`url(#${pijlId})`" />
         <text x="530" y="76" class="dg-etiket">na 2 s</text>
-        <path d="M 650 152 Q 600 240 466 250" marker-end="url(#dg-pijl)" />
+        <path d="M 650 152 Q 600 240 466 250" :marker-end="`url(#${pijlId})`" />
         <text x="612" y="228" class="dg-etiket">na 5 s</text>
-        <path d="M 314 250 Q 150 250 126 166" marker-end="url(#dg-pijl)" />
+        <path d="M 314 250 Q 150 250 126 166" :marker-end="`url(#${pijlId})`" />
         <text x="210" y="284" class="dg-etiket">na 4 s</text>
       </g>
       <g v-if="k >= 4" class="dg-pijlen">
-        <line x1="22" y1="34" x2="62" y2="58" marker-end="url(#dg-pijl)" />
+        <line x1="22" y1="34" x2="62" y2="58" :marker-end="`url(#${pijlId})`" />
         <text x="8" y="22" class="dg-etiket" style="text-anchor: start">begin</text>
       </g>
       <!-- toestanden -->
@@ -87,7 +90,7 @@ const RS = 72
         <text v-if="k >= 2" :x="t.x" :y="t.y + 33" class="dg-actie">{{ t.actie.split(' ')[1] }}</text>
       </g>
     </svg>
-    <p v-if="k >= 5" class="dg-tekst">Geen pijl voor de knop? Dan doet de knop niets en het systeem blijft waar het is.</p>
+    <p v-if="k >= 5" class="dg-tekst">Geen pijl voor de knop? Dan gebeurt er niets.</p>
   </div>
 </template>
 

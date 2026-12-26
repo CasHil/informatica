@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "vast-schema-of-bijsturen",
     "titel": "Vast schema of bijsturen",
-    "intro": "Een kamer begint op 15 graden en moet naar 20 (de stippellijn). Het vaste schema zet de verwarming 8 minuten vol aan en daarna op 30 procent. Het andere plan meet steeds en zet de verwarming aan als het kouder is dan 20. Ga met **Volgende** door de stappen en kijk waar elke lijn na een uur eindigt.",
+    "intro": "Hoe houd je een kamer op 20 graden? Eén plan volgt een vast schema, het andere meet. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Vast schema",
@@ -39,7 +39,7 @@
     "component": "Kring",
     "slug": "de-regelkring",
     "titel": "De regelkring",
-    "intro": "De regelkring van een kamer met verwarming. Een sensor meet, een regelaar beslist en een actuator stuurt bij. Ga met **Volgende** door de stappen en voorspel steeds welk onderdeel erbij komt.",
+    "intro": "Welke onderdelen houden een kamer op 20 graden? Klik op **Start** en voorspel steeds het volgende onderdeel.",
     "begrippen": [
       {
         "term": "Proces",
@@ -87,7 +87,7 @@
     "dia": 10,
     "slug": "een-aan-uit-regelaar",
     "titel": "Een aan/uit-regelaar",
-    "intro": "Een aan/uit-regelaar zet de verwarming aan als het kouder is dan 20 graden, en anders uit. De lijn is de temperatuur in een kamer die op 15 graden begint; de strook onderin laat zien wanneer de verwarming aan staat. Ga met **Volgende** door de stappen.",
+    "intro": "Blijft de kamer precies op 20 graden? Onderin zie je wanneer de verwarming aan staat. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Traag reageren",
