@@ -26,6 +26,8 @@ Ook goed, met 8 opdrachten: eerst `draai rechts`, drie keer `vooruit`, `draai li
 
 **d.** (T1) 7 opdrachten voor het kortste stappenplan; 8 is ook goed (eerst draaien, dan lopen).
 
+**e.** (I) Het kortste stappenplan heeft 7 opdrachten; wie er 8 had, kan er dus één weglaten. Minder dan 7 kan niet: je moet zes keer `vooruit` en minstens één keer draaien.
+
 Veelgemaakte fouten:
 
 - "3 vooruit" of "vooruit x3" schrijven. Die opdracht kent de robot niet. In opdracht 4 komt er een manier bij om dit korter te schrijven.

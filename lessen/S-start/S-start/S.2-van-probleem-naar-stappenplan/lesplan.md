@@ -47,7 +47,7 @@ Het langste stuk uitleg achter elkaar is slide 6 en 7: 6 minuten, en de klas zeg
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** "Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?" Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. "Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?" Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (hij volgt vaste stappen). Laat een leerling de stappen van S.1 noemen.
 - A of C: de leerling denkt dat een computer inzicht heeft.
@@ -67,12 +67,12 @@ Zeg daarna: "Iemand moet die stappen opschrijven. Vandaag ben jij dat."
 **Slides 3 en 4, 9 minuten.** Jij bent de robot: vriendelijk en dom. Je vult nooit iets in.
 
 1. Slide 3, 2 minuten: tweetallen schrijven in hoogstens zes zinnen hoe jij het huisje moet tekenen. Zeg niets over hoe precies het moet.
-2. Zet de projectie op zwart of ga met je rug naar het scherm staan: "De robot kent de tekening niet." Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (5 minuten). Bijvoorbeeld:
+2. Ga met je rug naar het scherm staan: "De robot kent de tekening niet." Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (3 minuten). De andere tweetallen verbeteren intussen hun eigen zinnen. Zo voer je uit:
    - "Teken een vierkant": een piepklein vierkant in een hoek.
    - "Zet er een dak op": "Wat is een dak?"
    - "Trek een lijn naar rechts": een lijn van een halve meter. "Je zei niet hoe lang."
    - "En nog een keer": "Wat nog een keer?"
-3. Een tweede tweetal verbetert eerst twee minuten zijn zinnen en leest dan voor. Het wordt beter, zelden goed.
+3. Een tweede tweetal leest zijn verbeterde zinnen voor (2 minuten). Het wordt beter, zelden goed.
 4. Slide 4, 2 minuten: "Wat moet er beter aan jullie zinnen? Eén woord." Haal uit hun woorden drie eisen: de robot moet de opdracht **kennen**, een opdracht kan maar op **één manier**, en de **volgorde** telt. Pas dan de zin van slide 4.
 
 **Slide 6, 2 minuten.** Tik in de demo elke knop één keer aan. "Vooruit: één vakje in de richting waarin hij kijkt. Draaien: een kwartslag op zijn plek." Laat de robot omlaag kijken en vraag: "Ik tik draai links. Waar kijkt hij heen?" (voor de klas naar rechts). Links en rechts zijn van de robot.
@@ -110,7 +110,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 5 | 11 | Hoeveel opdrachten heeft jouw stappenplan? | 7 (8 is ook goed) | 2 | Opdracht 2a samen |
 | 6 | 12 | Welke figuur loopt de robot? | een vierkant | 1 | De regels in groepjes van drie doorklikken |
 | 7 | 14 | herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten? | D (6) | 3 | De zes opdrachten uitschrijven, met een haak om elke ronde |
-| 7b | 14 | Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met `herhaal`? (ja of nee) | Nee | 3 | Laat slide 13 nog eens zien: één keer schrijven, met `herhaal ... keer` erboven |
+| 7b | 14 | Sam schrijft `herhaal 3 keer: vooruit`, en daaronder `herhaal 3 keer: draai links`. Doet de robot nog hetzelfde? (ja of nee) | Nee | 3 | Beide stappenplannen uitschrijven en naast elkaar leggen |
 
 Wat een fout antwoord betekent:
 
@@ -122,7 +122,7 @@ Wat een fout antwoord betekent:
 - Moment 4, links: kijkt vanuit zichzelf. Laat het werkblad een kwartslag draaien.
 - Moment 5, 6: de draai vergeten. 8 kan ook fout zijn: vier keer vooruit van rij 1 naar rij 4 geeft 8 opdrachten, maar de robot eindigt dan op D5. Kijk dus ook naar het eindvakje. 9 of meer: een stap te veel, of een omweg.
 - Moment 7, B (3): telt de rondes. A (2): leest de herhaling niet mee. C (5): telt op in plaats van te vermenigvuldigen.
-- Moment 7b, ja: verwart steeds opnieuw uitschrijven met een herhaling.
+- Moment 7b, ja: denkt dat elke opdracht zijn eigen herhaling krijgt.
 
 **Slide 11, 6 minuten: opdracht 1.** De robot moet van A1 naar D4.
 
@@ -135,15 +135,15 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 5 en 7 goed gingen. Zo niet, doe dan eerst opdracht 2a en 4a klassikaal en kort de tijd in.
 
-De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 2a, 4 en 5a. De eerste twee minuten werkt iedereen alleen. Wat niet af is, is huiswerk.
+De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 4a, 5a, 5c en 5d. De eerste twee minuten werkt iedereen alleen. Wat niet af is, is huiswerk.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Van A1 naar de vlag | samen (slide 11) | samen (slide 11) |
-| 2 | Een stappenplan uitvoeren | in de les | a in de les |
+| 2 | Een stappenplan uitvoeren | in de les | a, alleen wie moment 5 fout had |
 | 3 | Een fout opsporen (havo) | in de les | overslaan |
-| 4 | Korter schrijven met herhaal | a in de les, b en c huiswerk | in de les |
-| 5 | Waarom werkt het? (vwo) | overslaan | a in de les, b tot en met e huiswerk |
+| 4 | Korter schrijven met herhaal | a in de les, b en c huiswerk | a in de les, b en c huiswerk |
+| 5 | Waarom werkt het? (vwo) | overslaan | a, c en d in de les, b en e huiswerk |
 | 6 | Kom je altijd terug? (extra) | wie klaar is | wie klaar is |
 
 Wie bij moment 5 of 7 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3 en 4). Wie vastloopt, schuift een gum als robot over het raster.
@@ -173,7 +173,7 @@ Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in de eerste Pytho
 | --- | --- | --- | --- | --- |
 | Stappenplan | stappenplan | Opdrachten onder elkaar, in volgorde, die de robot allemaal kent | `vooruit`, `draai rechts`, `vooruit` | "Ga naar de vlag" |
 | Opdracht | opdracht | Eén regel van een stappenplan | `draai links` | "Ga naar rechts" |
-| Herhaling | herhaling | Een stuk dat je één keer opschrijft met `herhaal ... keer` erboven | `herhaal 4 keer:` met drie regels eronder | Dezelfde drie regels vier keer uitschrijven |
+| Herhaling | herhaling | Een stuk dat je één keer opschrijft met `herhaal ... keer` erboven | `herhaal 4 keer:` met drie regels eronder | Voor elke opdracht een eigen `herhaal` |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
@@ -183,6 +183,6 @@ Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in de eerste Pytho
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per leerling een wisbordje, stift en exit-briefje; per tweetal kladpapier; een bordstift voor jou.
+- Per leerling een wisbordje, stift en exit-briefje; per tweetal kladpapier; een bordstift voor jou. Naamstokjes.
 - Slide 6 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: zet de projectie op zwart of ga met je rug naar het scherm staan.
+- Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: ga met je rug naar het scherm staan.

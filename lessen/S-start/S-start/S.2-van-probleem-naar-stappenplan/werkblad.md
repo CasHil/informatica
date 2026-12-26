@@ -46,6 +46,8 @@ De robot staat op A1 en kijkt omhoog. De vlag staat op D4.
 
 **d.** Hoeveel opdrachten heeft jouw stappenplan? ........
 
+**e.** Klaar? Kan het met minder opdrachten? Leg uit.
+
 ## Opdracht 2: een stappenplan uitvoeren
 
 Gebruik dit raster om de robot te laten lopen.
@@ -133,7 +135,7 @@ vooruit
 
 ## Opdracht 4: korter schrijven met herhaal
 
-> **Herhaling.** Een stuk dat zich herhaalt, schrijf je één keer op, met `herhaal ... keer:` erboven. Wat bij de herhaling hoort, springt in. Dit voorbeeld laat de robot een vierkant lopen:
+> **Herhaling.** Een stuk dat zich herhaalt, schrijf je één keer op, met `herhaal ... keer:` erboven. De regels die herhaald worden, schrijf je iets naar rechts, onder `herhaal`. Dat heet inspringen. Een regel die niet inspringt, hoort niet bij de herhaling. Dit voorbeeld laat de robot een vierkant lopen:
 
 ```text
 herhaal 4 keer:

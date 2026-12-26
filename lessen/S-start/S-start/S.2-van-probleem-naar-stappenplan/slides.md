@@ -56,11 +56,11 @@ Ik ben de robot. Ik doe precies wat er staat.
 </style>
 
 <!--
-ONTDEKKEN (0:03 tot 0:10). Twee minuten schrijven op kladpapier. Daarna zet ik de projectie op zwart of ga ik met mijn rug naar het scherm staan: de robot kent de tekening niet.
+ONTDEKKEN (0:03 tot 0:10). Twee minuten schrijven op kladpapier. Daarna ga ik met mijn rug naar het scherm staan: de robot kent de tekening niet.
 Eén tweetal leest zin voor zin voor. Ik voer elke zin letterlijk uit op het bord, zo onhandig als de zin toelaat.
 "Teken een vierkant": ik teken een piepklein vierkant in de hoek. "Zet er een dak op": ik schrijf het woord dak erboven, of ik vraag "wat is een dak?"
 "Trek een lijn naar rechts": ik trek een lijn van een halve meter. "Nog een keer": ik vraag "wat nog een keer?"
-Tweede tweetal mag zijn zinnen eerst verbeteren en leest dan voor. Het wordt beter, maar nog niet goed.
+Een tweede tweetal heeft intussen zijn zinnen verbeterd en leest dan voor. Het wordt beter, maar nog niet goed.
 Ik lach mee, maar ik help niet: de robot vult nooit zelf iets in.
 -->
 
@@ -247,7 +247,7 @@ herhaal 3 keer:
 CONTROLE 7 en 7b (0:35 tot 0:37). Wisbordjes, tegelijk omhoog, dan klikken.
 D: 3 rondes van 2 opdrachten is 6.
 Wie A kiest, leest de herhaling niet mee. Wie B kiest, telt de rondes in plaats van de opdrachten. Wie C kiest, telt op in plaats van te vermenigvuldigen.
-CONTROLE 7b (wisbordje): "Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met herhaal? Ja of nee." Goed: nee, een herhaling schrijf je één keer op met 'herhaal ... keer' erboven.
+CONTROLE 7b (wisbordje): "Sam maakt er twee herhalingen van: herhaal 3 keer vooruit, en daaronder herhaal 3 keer draai links. Doet de robot nog hetzelfde? Ja of nee." Goed: nee. Nu loopt hij eerst drie vakjes rechtdoor en draait dan drie keer op zijn plek. Wat samen terugkomt, hoort onder één herhaal.
 Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er haken om per ronde.
 -->
 
@@ -256,18 +256,18 @@ Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er hake
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 3 en 4a
-- Vwo: opdracht 2a, 4 en 5a
+- Vwo: opdracht 4a, 5a, 5c en 5d
 - Hoe: alleen, eerste twee minuten zonder hulp
 - Hulp: eerst je buur, dan ik
 
-Klaar? Opdracht 6. Thuis havo: 4b en 4c. Thuis vwo: 5b tot en met 5e.
+Klaar? Opdracht 6. Thuis havo: 4b en 4c. Thuis vwo: 4b, 4c, 5b en 5e.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tip voor wie vastloopt: schuif met een gum als robot over het raster en zet een pijltje voor de kijkrichting.
-Wat niet af is, is huiswerk: havo 4b en 4c, vwo 5b tot en met 5e.
+Wat niet af is, is huiswerk: havo 4b en 4c, vwo 4b, 4c, 5b en 5e.
 -->
 
 ---
