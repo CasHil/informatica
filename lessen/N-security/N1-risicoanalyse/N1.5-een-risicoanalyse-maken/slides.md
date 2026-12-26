@@ -258,7 +258,7 @@ Wij doen (1 min): zorg D, het wedstrijdschema (de klas zegt kans, gevolg en risi
 Jij doet (2 min, CONTROLE 5): deze slide. Goed: C, kans 2 gevolg 3 (risico 6, hoog). Het account blijft meestal ongebruikt, maar iemand die het kent kan de ledenlijst met kinderen openen.
 Wie A of B kiest, onderschat het gevolg: kinderen. Wie D kiest, ziet een grote kans maar niet het gevolg.
 Ik accepteer scores die één stap afwijken, als er een reden bij staat (kans 3 mag, met reden: het account staat al jaren aan).
-Ik ga alleen verder als controle 5 goed ging.
+Ik ga alleen verder als controle 5 goed ging. Zo niet, dan geef ik een nieuw geval: de sleutel van het clubhuis ligt onder de mat en binnen staat de kassa (kans 2, gevolg 2: 4, midden).
 -->
 
 ---

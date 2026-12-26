@@ -120,7 +120,7 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 
 Wat de foute antwoorden betekenen:
 
-- Moment 2: A (5) telt op, C (8) rekent 2 tot de macht 3, D (9) neemt het hoogste cijfer in het kwadraat.
+- Moment 2: A (1) kijkt alleen naar de kans, C (3) telt op, D (12) zet de twee cijfers achter elkaar.
 - Moment 2b, ja: de leerling telt kans en gevolg op.
 - Moment 3b, ja: de leerling verwart kans met gevolg. Moment 3c, ja: de leerling noemt wat de maatregel kost het gevolg.
 - Moment 3: A hoort bij gevolg 3, B bij kans 1, C gaat over kosten; die komen pas bij de keuze van de maatregel.
