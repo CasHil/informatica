@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert een heel andere manier om een computer vragen te laten beantwoorden.
+
 Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sam is ouder van Noor. `vrouw(noor)` betekent: Noor is een vrouw.
 
 | nr | feit |
@@ -15,8 +17,6 @@ Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sa
 | 7 | `vrouw(yara)` |
 | 8 | `vrouw(fenna)` |
 
-> **Hoofdletter of kleine letter.** Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde.
-
 ## Ontdekken: wie is grootouder van Mees? (in tweetallen)
 
 **a.** Wie zijn de kinderen van Sam?
@@ -26,6 +26,8 @@ Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sa
 **c.** Wie is grootouder van Mees? Dat staat niet bij de feiten. Hoe weet je het toch?
 
 **d.** Schrijf je redenering op als een regel die voor iedereen werkt, niet alleen voor Mees. Begin zo: "X is grootouder van Z als ..."
+
+> **Hoofdletter of kleine letter.** Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde.
 
 ## Opdracht 1: vind alle antwoorden
 
@@ -103,3 +105,19 @@ def grootouders_van_lus(naam):
 **a.** Een voorouder is een ouder, of een ouder van een ouder, enzovoort. Schrijf een recursieve functie `voorouders(naam)` die met `vraag` alle voorouders in een lijst teruggeeft. Wat is het basisgeval?
 
 **b.** `vraag([["vrouw", "noor"]])` geeft `[{}]` en `vraag([["vrouw", "sam"]])` geeft `[]`. Leg uit wat die twee antwoorden betekenen.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Leg je vinger op feit 1. Passen de vaste woorden uit de vraag daarop?
+- **Opdracht 1, hint 2.** Bij b: zoek eerst alle K die een kind van Noor zijn. Kijk dan bij `vrouw`.
+- **Opdracht 2, hint 1.** Bij a: welke letter in de vraag moet een vaste naam worden?
+- **Opdracht 2, hint 2.** Bij b: je hebt twee patronen met dezelfde letter nodig.
+- **Opdracht 3, hint 1.** Doe eerst met je vinger wat de motor doet: elk feit, van boven naar beneden.
+- **Opdracht 3, hint 2.** Bij b: elk doel gaat één stap omlaag, van Sam naar A, naar B, naar C.
+- **Opdracht 3, hint 3.** Bij c: begin met `namen = []` en loop met `for` door `vraag(...)`.
+- **Opdracht 4, hint 1.** Vergelijk woord voor woord. Heeft de letter al een waarde?
+- **Opdracht 4, hint 2.** Bij c: begin met `if doelen[n][0] == "ongelijk":`.
+- **Opdracht 5, hint 1.** Welke plek in `feit` wordt met `naam` vergeleken?
+- **Opdracht 6, hint 1.** Vraag eerst de ouders van `naam`. Wat doe je daarna met elke ouder?

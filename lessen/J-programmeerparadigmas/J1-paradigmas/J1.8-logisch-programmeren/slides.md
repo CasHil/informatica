@@ -7,9 +7,9 @@ info: Informatica vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alterna
 layout: cover
 ---
 
-# Feiten en regels
+# Logisch programmeren
 
-Logisch programmeren
+Kan de computer weten wat je nooit opschreef?
 
 <!--
 VOORAF. Les J1.8, alleen vwo. Vorige les: J1.7 Eén programma in drie paradigma's. Volgende les: J1.9 Hogere-ordefuncties en luie evaluatie.
@@ -44,7 +44,7 @@ Vervolgvraag, mondeling, uit D1.13: "Wat is ouders[2]?" Ik wacht minstens drie s
 
 <FeitenKaarten />
 
-<div class="les-bijschrift">Werkblad, ontdekken a en b. In tweetallen.</div>
+<div class="les-bijschrift">Maak in tweetallen Ontdekken a en b op je werkblad.</div>
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad, opdracht Ontdekken a en b, in tweetallen, twee minuten.
@@ -61,7 +61,9 @@ clicks: 2
 
 <FeitenKaarten :markeer="[[1, 4]]" />
 
-<div v-click="2" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+<div class="les-bijschrift">Maak Ontdekken c en d op je werkblad.</div>
+
+<div v-click="2">
 
 X is grootouder van Z als X ouder is van Y en Y ouder is van Z.
 
@@ -84,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beantwoorden: alle antwoorden op een vraag
-- Opstellen: een regel uit twee vragen
-- Voorspellen: wat het Python-programma teruggeeft
+- Alle antwoorden op een vraag vinden
+- Zelf een regel voor een familie opschrijven
+- Voorspellen wat het Python-programma teruggeeft
 
 </Stagger>
 
@@ -322,7 +324,7 @@ Opdracht 1. Eerst ik, dan wij, dan jij.
 
 `ouder(X, Y), vrouw(Y)`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Hoeveel antwoorden? Schrijf het getal op je wisbordje.
 
@@ -346,11 +348,7 @@ Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, doel voor do
 - Alleen; eerste twee minuten geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik kijk mee. Klaar? Opdracht 6.
-
-</div>
+Thuis basis: 3b, 3c en 5. Verdieping: ook 4b en 4c. Klaar? Opdracht 6.
 
 <Timer :minuten="10" />
 
