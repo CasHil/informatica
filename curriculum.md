@@ -119,8 +119,8 @@ Taal: Python.
 | B2.4 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.4-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
 | B3.1 | [Toestanden en overgangen](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
 | B3.2 | [Eindige automaten tekenen en lezen](lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen/lesplan.md) | B3 | hv |
-| B3.3 | [Automaten die invoer herkennen](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
-| B3.4 | [Van automaat naar programma](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
+| B3.3 | [Automaten die invoer goedkeuren of afkeuren](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
+| B3.4 | [Een automaat programmeren in Python](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
 | B3.5 | [Wat een eindige automaat niet kan](lessen/B-grondslagen/B3-automaten/B3.5-wat-een-automaat-niet-kan/lesplan.md) | B3 | v |
 | B4.1 | [Een taal met regels: wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
 | B4.2 | [Afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |

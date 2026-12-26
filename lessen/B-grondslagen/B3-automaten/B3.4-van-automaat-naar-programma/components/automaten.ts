@@ -16,7 +16,7 @@ export const eindigtOpAb = {
     { van: 'q1', naar: 'q1', symbolen: 'a' },
     { van: 'q1', naar: 'q2', symbolen: 'b' },
     { van: 'q2', naar: 'q1', symbolen: 'a' },
-    { van: 'q2', naar: 'q0', symbolen: 'b', buig: -78 },
+    { van: 'q2', naar: 'q0', symbolen: 'b', buig: -100 },
   ],
 }
 

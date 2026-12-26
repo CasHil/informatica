@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B3.4 Van automaat naar programma"
+title: "B3.4 Een automaat programmeren in Python"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Van tekening naar programma
+# Een automaat programmeren in Python
 
-Een automaat in Python
+Kan een computer een tekening lezen?
 
 <!--
-Les B3.4. Vorige les: automaten die invoer herkennen (B3.3). Volgende les: B3.5 (alleen vwo), havo gaat verder met B4.1.
-Klaarleggen: wisbordjes en stiften, werkblad B3.4 (één per leerling), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
+Les B3.4. Vorige les: automaten die invoer goedkeuren of afkeuren (B3.3). Volgende les: B3.5 (alleen vwo), havo gaat verder met B4.1.
+Klaarleggen: wisbordjes en stiften, werkblad B3.4 (één per leerling, pas uitdelen bij slide 13), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
 -->
 
 ---
@@ -61,9 +61,9 @@ q2 + b → q0
 </div>
 <div>
 
-Is het woord **abaab** geaccepteerd?
+Is het woord **abaab** geaccepteerd? Werk het uit op papier, met je buur.
 
-Werk het uit op papier, samen met je buur.
+`q0 + a → q1` betekent: sta je in q0 en lees je een a, ga dan naar q1.
 
 </div>
 </div>
@@ -120,8 +120,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tabel, begin en eind opschrijven
-- Met een spoortabel True of False bepalen
+- Een automaat als Python-tabel opschrijven
+- Bepalen: geeft de functie True of False?
 - Voorspellen wat er zonder pijl gebeurt
 
 </Stagger>
@@ -144,13 +144,16 @@ import { eindigtOpAbKlein, tabelEindigtOpAb } from './components/automaten'
 
 <TabelCode :automaat="eindigtOpAbKlein" :tabel="tabelEindigtOpAb" :rest="true" :eind="['q2']" />
 
-<p v-click="5" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">tabel["q1"]["b"] geeft "q2": eerst het laatje q1, dan de pijl met b.</p>
+<p v-click="5">tabel["q1"]["b"] geeft "q2": eerst het laatje q1, dan de pijl met b.</p>
 
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: de overgangstabel als dictionary in een dictionary. Je kent het uit D1.16 en D1.17.
-Hardop denken bij elke klik (de zinnen staan in het lesplan); de klas voorspelt de regel voordat ik klik, ik zeg dat ze letten op de pijlen die uit één cirkel vertrekken, en een leerling verklaart waarom q0 twee paren heeft.
+Hardop denken bij elke klik; de klas voorspelt de regel voordat ik klik, ik zeg dat ze letten op de pijlen die uit één cirkel vertrekken, en een leerling verklaart waarom q0 twee paren heeft.
 Verbinding: bij elke klik zeg ik welke pijl bij welk paar in het laatje hoort (van tekening naar code). Klik 1: "q0 heeft twee pijlen, a naar q1 en b terug naar q0. Dat zijn twee paren in het laatje q0."
-Klik 2 en 3 hetzelfde. Klik 4: begin en eind zijn losse gegevens. Klik 5: lees tabel["q1"]["b"] van links naar rechts, zoals bij een lijst van dictionaries.
+Klik 2: "Uit q1: met a blijf ik in q1, met b naar q2. Wie zegt de regel voor?"
+Klik 3: "Uit q2: met a naar q1, met b naar q0. Drie laatjes met elk twee paren: de zes regels van slide 3."
+Klik 4: "Nog niet in de tabel: waar ik begin, en welke toestanden een ring hebben. eind is een lijst, want er kunnen meer eindtoestanden zijn."
+Klik 5: "Ik lees van links naar rechts: eerst het laatje q1, daarin de sleutel b. Daar zit q2."
 Daarna CONTROLE 1 op de volgende slide.
 -->
 
@@ -197,7 +200,9 @@ import { eindigtOpAbKlein, tabelEindigtOpAb } from './components/automaten'
 VOORDOEN, hardop denken (0:17 tot 0:23). Eén klik per stap; de vakjes rechts laten zien wat er in het geheugen zit. tabel, begin en eind staan al klaar (slide 7).
 Klik 0: "Aanroep: de functie krijgt het woord aab." Klik 1 (regel 2): "Ik begin in de begintoestand. Het vakje toestand wordt q0."
 Per symbool drie klikken, steeds dezelfde zinnen. Regel 3: "De lus pakt het volgende symbool." Regel 4: "Is er een pijl voor dit symbool in deze toestand?" Regel 6: "Zoek in de tabel de nieuwe toestand en bewaar die in hetzelfde vakje."
-Klik 2 tot 4 (eerste a): "q0 en a. Staat a in het laatje q0? Ja. De tabel zegt q1." Klik 5 tot 7 (tweede a): "q1 en a: de tabel zegt weer q1." Klik 8 tot 10 (b): "q1 en b: de tabel zegt q2."
+Klik 2 tot 4 (eerste a): "q0 en a. Staat a in het laatje q0? Ja. De tabel zegt q1."
+Vóór klik 5: "Stel, de laatste regel springt vier spaties verder in en staat in de lus. Wat geeft de functie dan voor aab?" False: hij stopt al na de eerste a.
+Klik 5 tot 7 (tweede a): "q1 en a: de tabel zegt weer q1." Klik 8 tot 10 (b): "q1 en b: de tabel zegt q2."
 Klik 11 (regel 7): "Het woord is op. Zit ik in een eindtoestand? q2 staat in eind: True." Ik benoem dat de lus niet zelf beslist: hij houdt alleen de toestand bij, de laatste regel beslist.
 Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de tekening, noem ik bij de lichtende cirkel de waarde van toestand en begin ik de ronde met de a opnieuw.
 Vanaf klik 5 laat ik de klas de drie zinnen meezeggen (voorspellen). Ik zeg dat ze letten op de waarde van toestand en de cirkel die oplicht (waarnemen), en een leerling verklaart waarom toestand na elk symbool verandert. Verbinding: de cirkel die oplicht is de waarde van toestand (van code terug naar tekening). Daarna CONTROLE 2.
@@ -207,7 +212,7 @@ Vanaf klik 5 laat ik de klas de drie zinnen meezeggen (voorspellen). Ik zeg dat 
 clicks: 1
 ---
 
-# accepteert("abb") geeft …
+# Wat geeft accepteert("abb")?
 
 ```python
 tabel = {
@@ -238,7 +243,7 @@ clicks: 4
 import { preciesAbKlein, tabelPreciesAb } from './components/automaten'
 </script>
 
-# Geen pijl? Dan is het woord afgewezen
+# Wat gebeurt er zonder pijl voor b?
 
 <ProgrammaSpoor :automaat="preciesAbKlein" :tabel="tabelPreciesAb" :eind="['q2']" woord="ba" />
 
@@ -280,12 +285,12 @@ clicks: 3
 import { evenAKlein, tabelEvenA } from './components/automaten'
 </script>
 
-# Samen: de dictionary van deze automaat
+# Samen: de tabel voor een even aantal a's
 
 <TabelCode :automaat="evenAKlein" :tabel="tabelEvenA" :rest="true" :eind="['q0']" />
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:33), werkblad opdracht 1a en 1b. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
+BEGELEIDE INOEFENING (0:29 tot 0:33). Deel nu het werkblad uit: opdracht 1a en 1b. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
 Ik doe: de regel van q0, hardop. "q0: bij a ga ik naar q1, bij b blijf ik in q0." Ik schrijf het op het bord en klik dan 1.
 Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regel van q1. Iedereen schrijft hem op het wisbordje en laat hem zien, dan klik ik 2. Goed: "q1": {"a": "q0", "b": "q1"}. Let op: de eindtoestand is nu q0, niet q2.
 Fout: a en b omgedraaid, of een toestand zonder aanhalingstekens. Ik laat dan zien dat de sleutels teksten zijn. Minder dan 80% goed: nog een laatje samen, voor de pijlen van q0.
@@ -323,19 +328,17 @@ Minder dan 80% goed: opdracht 1c eerst klassikaal, dan pas zelfstandig werken.
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 3 en 5
 - Opdracht 3 maak je met z'n tweeën
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Begin aan opdracht 4, daarna 6.
 
-Klaar? Maak opdracht 6. Opdracht 4 is huiswerk.
-
-</div>
+Thuis havo en vwo: opdracht 4.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (begin aan opdracht 4, daarna 6).
 Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
 -->
 
@@ -343,7 +346,7 @@ Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1c. 
 
 # Laat zien wat je meeneemt
 
-1. Schrijf het laatje voor q1 + a → q1 en q1 + b → q2
+1. Schrijf in Python het laatje van q1: met a naar q1, met b naar q2
 2. Wat doet de functie bij een ontbrekende pijl?
 3. Wat snap je nog niet helemaal?
 
