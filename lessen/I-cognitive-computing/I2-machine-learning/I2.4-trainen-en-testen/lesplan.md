@@ -12,11 +12,11 @@ Noor trekt een lijn door de punten, Daan leert ze uit zijn hoofd. Daan maakt gee
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | I2.3 Hoe een neuraal netwerk werkt |
 | **Volgende les** | I2.5 Hoe een chatbot tekst schrijft |
-| **Voorkennis** | het model met knoppen en de fout uit I2.2 (lijn, kwadraten optellen, de functie `fout(a, b)`); het netwerk met negen knoppen en de zin "alles proberen kan niet meer" uit I2.3; `for` met `range`, `if`, lijsten (D1.8, D1.13); `random.randint` als voorbeeld van een functie uit een bibliotheek (D1.21) |
+| **Voorkennis** | het model met knoppen en de fout uit I2.2 (de les over de beste lijn) (lijn, kwadraten optellen, de functie `fout(a, b)`); het netwerk met negen knoppen en de zin "alles proberen kan niet meer" uit I2.3 (neurale netwerken); `for` met `range`, `if`, lijsten (D1.8, D1.13); `random.randint` als voorbeeld van een functie uit een bibliotheek (D1.21) |
 
 Woorden in deze les: **trainingsdata** en **testdata** (de voorbeelden waarvan het model leert, en die het nooit ziet tijdens het leren), **overfitten** (te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden), **trainingsronde** (een nieuwe stand proberen en die alleen houden als de fout kleiner is) en **ruis** (toeval in de voorbeelden dat niemand kan voorspellen). "Te simpel" (slecht op training én test) zeg je alleen in gewone woorden. "Validatiedata" komt alleen voor in vwo-opdracht 5; gradiënt en learning rate komen niet voor.
 
-I2.1 beloofde dat "een grens kiezen na het zien van de antwoorden" hier terugkomt: dat is opdracht 5. I2.5 gebruikt trainingsdata, testdata en overfitten zoals hier.
+Opdracht 5 gaat over "een grens kiezen na het zien van de antwoorden" uit I2.1 (regels schrijven of laten leren).
 
 ## Leerdoelen
 
@@ -92,23 +92,7 @@ De getallen zijn gemiddelden over 30 keer trainen; vwo rekent ze na in opdracht 
 
 ## Voordoen (hardop denken)
 
-**Slide 14, 4 minuten.** Vraag eerst: "Alles proberen kan niet. Wat zou jij doen?" Geef één klik per ronde en zeg elke keer dezelfde vier zinnen:
-
-1. "Ik draai een beetje aan a en b."
-2. "Wat is de fout van deze proef?"
-3. "Is die kleiner dan mijn beste?"
-4. "Ja: houden. Nee: weggooien."
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Begin: a is 0 en b is 0. De fout is 299." |
-| 1 | "Ronde 1: de gestippelde lijn. Fout 314,99. Kleiner dan 299? Nee. Weggooien." |
-| 2 | "Ronde 2: 287,57. Kleiner. Houden: de lijn schuift." |
-| 3 | "Ronde 3: 290,81. Niet kleiner dan 287,57. Weggooien." |
-| 4 | "Ronde 4: 258,06. Kleiner. Houden." |
-| 5 | "Ronde 5: 322,74. Weggooien. Niet elke ronde helpt, en dat hoeft ook niet." |
-| 6 | "Ronde 12: de beste fout is nu 187,36." |
-| 7 tot 10 | "Na 200 rondes is de fout 2,16. Dat is de lijn uit I2.2, met 200 proeven in plaats van 1281." |
+**Slide 14, 4 minuten.** Vraag eerst: "Alles proberen kan niet. Wat zou jij doen?" Geef één klik per ronde. De zinnen per klik staan in de notities.
 
 Zeg daarna: "Dit werkt ook met miljoenen knoppen: je draait een beetje aan alle knoppen. Echte netwerken kiezen de stap slimmer dan toeval, maar het idee is hetzelfde."
 
@@ -146,7 +130,9 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 8 minuten.** Begin pas als moment 4 en 5 goed gingen; kijk anders eerst opdracht 2 klassikaal na.
 
-De slide zegt het al: havo maakt opdracht 1 en dan 3, vwo opdracht 4 en dan 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Wat niet af is, is huiswerk.
+Havo maakt opdracht 1 en dan 3, vwo opdracht 4 en dan 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6.
+
+Huiswerk, ongeveer 30 minuten: havo opdracht 4 en 6, vwo opdracht 1 en 6. Wie thuis geen computer heeft, schrijft bij 6 alleen de voorspelling op en draait het programma op school.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -156,7 +142,7 @@ De slide zegt het al: havo maakt opdracht 1 en dan 3, vwo opdracht 4 en dan 5. D
 | 4 | vastzetting | De trainingslus met de hand | huiswerk | in de les |
 | 5 | verdieping | Eerlijk testen, validatiedata | extra | in de les |
 | 6 | synthese | De kloof in Python (computer) | huiswerk | huiswerk |
-| 7 | synthese | Gemiddeld over 30 keer trainen (computer) | extra | huiswerk |
+| 7 | synthese | Gemiddeld over 30 keer trainen (computer) | extra | extra |
 
 Wie bij een moment fout had, maakt eerst met jou opdracht 2 af. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1) of "Wat is je volgende stap?" (opdracht 3 en 4).
 
@@ -175,7 +161,7 @@ Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "l
 ## Differentiatie havo/vwo
 
 - **Havo:** Daans fout op nieuwe leerlingen uitrekenen (opdracht 1), modellen vergelijken (opdracht 2) en de voorbeelden verdelen (opdracht 3). De trainingslus (opdracht 4) is huiswerk.
-- **Vwo:** de trainingslus met de hand (opdracht 4), eerlijk testen met een derde groep (opdracht 5) en thuis de gemiddelde grafiek zelf maken (opdracht 7).
+- **Vwo:** de trainingslus met de hand (opdracht 4), eerlijk testen met een derde groep (opdracht 5) en als extra de gemiddelde grafiek zelf maken (opdracht 7).
 - **Sneller klaar:** opdracht 6, of opdracht 5 voor havo.
 - **Meer steun nodig:** doe de eerste twee rijen van opdracht 1 samen, met drie stappen: dichtstbijzijnde, verschil, kwadraat.
 
@@ -194,7 +180,7 @@ Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "l
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13: eerder verklapt het de ontdekking.
+- Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket.
 - Computers met Python voor opdracht 6 en 7 (mag thuis), zonder extra bibliotheken. Door `random.seed` krijgt iedereen dezelfde getallen.
 - De getallen op slide 11 en 14 zijn met Python berekend; opdracht 6 en 7 laten ze narekenen.

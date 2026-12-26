@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ziet hoe een computer van voorbeelden leert en hoe je controleert of dat goed ging.
+
 Noor en Daan leren van dezelfde acht leerlingen: hoeveel uur ze oefenden en welk cijfer ze haalden.
 
 | uren | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
@@ -31,13 +33,17 @@ Totale fout van Daan (de kwadraten opgeteld): ........
 
 Gemiddelde fout per leerling (het totaal gedeeld door 4): ........
 
-**b.** Noors lijn heeft op dezelfde vier leerlingen een gemiddelde fout van 0,6. Wie voorspelt de nieuwe leerlingen beter?
+**b.** Noors lijn heeft op dezelfde vier leerlingen een gemiddelde fout van 0,6. Wie voorspelt de nieuwe leerlingen beter? Schrijf Noor of Daan op.
 
-**c.** Hoe groot is Daans fout op de acht bekende leerlingen? Leg uit waarom.
+Antwoord: ........................
+
+**c.** Schrijf op hoe groot Daans fout is op de acht bekende leerlingen. Leg in één zin uit waarom.
+
+.....................................................................................................
 
 ## Opdracht 2: welk model kies je?
 
-Vier modellen met hun gemiddelde fout per voorbeeld. De trainingsfout is de fout op de voorbeelden waarop het model leerde, de testfout die op nieuwe voorbeelden. Te simpel: beide fouten zijn groot.
+Vier modellen met hun gemiddelde fout per voorbeeld. De trainingsfout is de fout op de voorbeelden waarop het model leerde, de testfout die op nieuwe voorbeelden. Overfit: de trainingsfout is veel kleiner dan de testfout. Te simpel: beide fouten zijn groot.
 
 **a.** Vul de tabel in.
 
@@ -48,15 +54,23 @@ Vier modellen met hun gemiddelde fout per voorbeeld. De trainingsfout is de fout
 | C | 0,4 | 1,5 | | |
 | D | 0,6 | 0,7 | | |
 
-**b.** Welk model kies je? Leg uit waarom.
+**b.** Kies een model. Schrijf de letter op en leg in één zin uit waarom.
+
+.....................................................................................................
 
 ## Opdracht 3: de voorbeelden verdelen
 
 **a.** Je hebt 50 voorbeelden. Je traint op 80 procent en test op 20 procent. Hoeveel voorbeelden zijn dat?
 
-**b.** Een leerling test zijn model op dezelfde voorbeelden waarop hij het trainde. Hij haalt 99 procent goed. Wat zegt dat over hoe goed het model is op nieuwe voorbeelden?
+Trainen: ................  Testen: ................
 
-**c.** Een bedrijf maakt een programma dat van twee foto's zegt of het dezelfde persoon is, ook bij mensen die het nog nooit zag. Het heeft 1000 foto's; elke persoon staat er tien keer op. Het kiest willekeurig 200 foto's om te testen en traint met de andere 800. Wat gaat er mis?
+**b.** Een leerling test zijn model op de voorbeelden waarop hij het trainde. Hij haalt 99 procent goed. Schrijf op wat dat zegt over nieuwe voorbeelden.
+
+.....................................................................................................
+
+**c.** Een bedrijf maakt een programma dat zegt of twee foto's dezelfde persoon tonen. Dat moet ook werken bij mensen die het nog nooit zag. Het bedrijf heeft 1000 foto's en van elke persoon zijn er tien. Het kiest willekeurig 200 foto's om te testen en traint met de andere 800. Schrijf op wat er misgaat.
+
+.....................................................................................................
 
 ## Opdracht 4: de trainingslus met de hand
 
@@ -88,15 +102,23 @@ for ronde in range(200):
 | 4 | 0,083 | 0,026 | 258,06 | | | |
 | 5 | 0,002 | −0,257 | 322,74 | | | |
 
-**b.** Hoe vaak roept dit programma `fout` minstens aan?
+**b.** Schrijf op hoe vaak dit programma `fout` minstens aanroept.
 
-**c.** Stel dat de lus elke proef houdt, ook als de fout groter is. Wat gebeurt er dan met de fout?
+Antwoord: ........................
+
+**c.** Stel dat de lus elke proef houdt, ook als de fout groter is. Schrijf op wat er dan met de fout gebeurt.
+
+.....................................................................................................
 
 ## Opdracht 5: eerlijk testen (vwo)
 
-**a.** Je traint 100 verschillende modellen. Je kiest het model met de laagste fout op de testdata. Is die testfout een eerlijke maat voor hoe goed het model is op nieuwe voorbeelden? Leg uit.
+**a.** Je traint 100 verschillende modellen. Je kiest het model met de laagste fout op de testdata. Zegt die testfout eerlijk hoe goed het model is op nieuwe voorbeelden? Leg uit.
+
+.....................................................................................................
 
 **b.** Bedenk een indeling van de data die dit oplost.
+
+.....................................................................................................
 
 ## Opdracht 6: de kloof in Python
 
@@ -148,7 +170,7 @@ for n in [2, 4, 8, 16, 32, 64]:
 
 **b.** Meestal is de testfout groter dan de trainingsfout. Bij *n* = 8 is het andersom. Hoe kan dat?
 
-## Opdracht 7: gemiddeld over 30 keer trainen (vwo)
+## Opdracht 7: gemiddeld over 30 keer trainen (vwo, extra)
 
 Gebruik het programma van opdracht 6.
 
@@ -160,3 +182,28 @@ Gebruik het programma van opdracht 6.
 | testfout | | | | | | |
 
 **b.** Kan een model de testfout lager krijgen dan 0,33? Leg uit waarom wel of niet.
+
+.....................................................................................................
+
+**c.** Haal het toeval weg: maak de cijfers met `y = 0.7 * x + 2.7` en rond ze niet af. Voorspel de twee fouten bij *n* = 2 en controleer. Zou Daan nu ook alle nieuwe leerlingen goed voorspellen? Leg uit.
+
+.....................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke bekende uren liggen het dichtst bij 3,4?
+- **Opdracht 1, hint 2.** Bij 3,4 is dat 3 uur. Zoek in de eerste tabel het cijfer bij 3 uur en trek daar 6,0 van af.
+- **Opdracht 2, hint 1.** Reken per model eerst testfout min trainingsfout uit.
+- **Opdracht 2, hint 2.** Is het verschil klein? Kijk dan of de fouten zelf groot of klein zijn.
+- **Opdracht 3, hint 1.** Bij c: volg de tien foto's van één persoon. Waar kunnen die terechtkomen?
+- **Opdracht 4, hint 1.** Vergelijk de fout van de proef met `beste` uit de regel erboven.
+- **Opdracht 4, hint 2.** In ronde 1 vergelijk je 314,99 met 299,0. Is 314,99 kleiner?
+- **Opdracht 4, hint 3.** Bij b: zoek alle regels met `fout(`. Hoe vaak draait elke regel minstens?
+- **Opdracht 5, hint 1.** Waarvoor gebruik je de testdata in vraag a? Alleen om te testen?
+- **Opdracht 5, hint 2.** Kun je een derde groepje voorbeelden gebruiken om te kiezen?
+- **Opdracht 6, hint 1.** Elke regel uitvoer is: *n*, trainingsfout, testfout. Welke testfout is het grootst?
+- **Opdracht 6, hint 2.** Bij b: kunnen acht voorbeelden toevallig moeilijk zijn om te volgen?
+- **Opdracht 7, hint 1.** Zet binnen de lus over `n` een tweede lus: `for seed in range(1, 31):`.
+- **Opdracht 7, hint 2.** Tel de fouten op in `som_train` en `som_test`. Deel na de binnenste lus door 30.

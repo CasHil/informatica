@@ -3,7 +3,7 @@
     "component": "ModelVergelijk",
     "slug": "overfitten",
     "titel": "Overfitten",
-    "intro": "Noor en Daan leren van dezelfde acht leerlingen: uren geoefend en cijfer. **Noor** trekt een rechte lijn, **Daan** geeft een nieuwe leerling het cijfer van de bekende leerling die er het dichtst bij zit. Ga met **Volgende** door de stappen en voorspel steeds eerst wie wint.",
+    "intro": "Wie voorspelt nieuwe cijfers beter: Noor of Daan? Noor trekt een lijn, Daan onthoudt de acht cijfers die hij zag. Klik op **Start**, daarna op **Volgende**, en voorspel eerst wie wint.",
     "begrippen": [
       {
         "term": "Gemiddelde fout",
@@ -38,7 +38,7 @@
     "component": "LeerCurve",
     "slug": "fout-bij-meer-voorbeelden",
     "titel": "Fout bij meer voorbeelden",
-    "intro": "Een lijn leert van steeds meer voorbeelden: uren geoefend en cijfer. De dikke lijn is de fout op de voorbeelden waarvan hij leerde, de gestippelde de fout op nieuwe voorbeelden. Klik op **Volgende** en kijk naar de kloof tussen de twee.",
+    "intro": "Wat doen de fouten als een lijn meer voorbeelden krijgt? De dikke lijn is de fout op bekende voorbeelden, de gestippelde op nieuwe. Klik op **Start** en kijk naar de ruimte ertussen.",
     "begrippen": [
       {
         "term": "Fout",
@@ -78,7 +78,7 @@
     "component": "TrainSpoor",
     "slug": "trainen-met-stapjes",
     "titel": "Trainen met stapjes",
-    "intro": "Een lijn met twee getallen, **a** en **b**, moet bij acht punten passen. In elke ronde probeert de computer een toevallig andere stand (de gestippelde proeflijn) en houdt die alleen als de fout kleiner is. Klik op **Volgende** om de rondes te volgen.",
+    "intro": "Hoe vindt de computer een lijn die goed past? Je ziet acht punten en een lijn met de getallen **a** en **b**. Klik op **Start** en volg de gestippelde proeflijn.",
     "begrippen": [
       {
         "term": "Fout",
@@ -114,7 +114,7 @@
     "slug": "verwarringsmatrix",
     "titel": "Verwarringsmatrix",
     "stappen": 12,
-    "intro": "Een spamfilter beoordeelt twaalf mails die hij nog nooit zag. Klik op **Volgende**: elke mail komt in een van de vier vakjes, en onder de tabel staat de score.",
+    "intro": "Welke fouten maakt een spamfilter? Het filter beoordeelt twaalf nieuwe mails. Klik op **Start**: elke mail komt in een van vier vakjes.",
     "begrippen": [
       {
         "term": "Spam",
@@ -150,7 +150,7 @@
     "slug": "trainen-en-testen",
     "titel": "Trainen en testen",
     "stappen": 0,
-    "intro": "Veertig leerlingen: uren geoefend en cijfer. Een lijn leert van een deel van hen (volle stippen) en wordt getest op de rest (open stippen). Schuif met de balk hoeveel leerlingen voor het trainen zijn en kijk naar de twee fouten.",
+    "intro": "Hoeveel leerlingen gebruik je om te trainen? De lijn leert van de volle stippen en wordt getest op de open. Schuif de balk en kijk naar de twee fouten.",
     "begrippen": [
       {
         "term": "Trainingsdata",

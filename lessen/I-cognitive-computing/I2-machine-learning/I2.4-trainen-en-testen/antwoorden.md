@@ -112,6 +112,8 @@ for n in [2, 4, 8, 16, 32, 64]:
 
 **b.** (I) Nee, niet echt. Elk cijfer heeft toeval tussen −1 en 1, en de gemiddelde kwadratische fout daarvan is 1/3, ongeveer 0,33. Dat toeval kan geen model voorspellen. De 0,32 bij *n* = 64 komt doordat deze 200 testvoorbeelden toevallig iets meevallen.
 
+**c.** (I) Bij *n* = 2 zijn beide fouten 0,0: de lijn door twee punten is precies 0,7 · uren + 2,7, en die staat bij de lijnen die het programma probeert. Daan voorspelt nieuwe leerlingen nog steeds niet allemaal goed. Hij geeft het cijfer van een leerling met andere uren. Zonder toeval overfit de lijn niet meer, maar onthouden blijft geen verband.
+
 ## Exit-ticket
 
 1. (R) Anders weet je alleen hoe goed het model is op wat het al kent, zoals een toets die je al geoefend had. (doel 1) Veelgemaakt: "om het model te verbeteren". Testen meet alleen.

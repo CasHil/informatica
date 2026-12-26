@@ -77,6 +77,8 @@ const klem = (y: number) => Math.min(10, Math.max(0, y))
       <line :x1="L" :y1="py(0)" :x2="L" :y2="py(10)" class="ts-as" />
       <text v-for="t in [0, 5, 10]" :key="'y' + t" :x="L - 6" :y="py(t) + 5" class="ts-tik" text-anchor="end">{{ t }}</text>
       <text v-for="t in [1, 2, 3, 4, 5, 6, 7, 8]" :key="'x' + t" :x="px(t)" :y="py(0) + 20" class="ts-tik" text-anchor="middle">{{ t }}</text>
+      <text :x="(L + W - R) / 2" :y="H - 1" class="ts-tik" text-anchor="middle">uren geoefend</text>
+      <text :x="10" :y="py(7.5)" class="ts-tik" text-anchor="middle" :transform="`rotate(-90 10 ${py(7.5)})`">cijfer</text>
       <line v-if="nu" :x1="px(0)" :y1="py(klem(nu[2]))" :x2="px(9)" :y2="py(klem(nu[1] * 9 + nu[2]))" class="ts-proef" :class="{ 'is-gehouden': nu[4] }" />
       <line :x1="px(0)" :y1="py(klem(huidig.b))" :x2="px(9)" :y2="py(klem(huidig.a * 9 + huidig.b))" class="ts-lijn" />
       <circle v-for="(x, i) in uren" :key="'p' + i" :cx="px(x)" :cy="py(cijfers[i])" r="6" class="ts-punt" />

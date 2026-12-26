@@ -68,6 +68,8 @@ const { W, H, L, R, px, py } = tekenvlak(460)
       <line :x1="L" :y1="py(0)" :x2="L" :y2="py(10)" class="mv-as" />
       <text v-for="t in [0, 5, 10]" :key="'y' + t" :x="L - 6" :y="py(t) + 5" class="mv-tik" text-anchor="end">{{ t }}</text>
       <text v-for="t in [1, 2, 3, 4, 5, 6, 7, 8]" :key="'x' + t" :x="px(t)" :y="py(0) + 20" class="mv-tik" text-anchor="middle">{{ t }}</text>
+      <text :x="(L + W - R) / 2" :y="H - 1" class="mv-tik" text-anchor="middle">uren geoefend</text>
+      <text :x="10" :y="py(7.5)" class="mv-tik" text-anchor="middle" :transform="`rotate(-90 10 ${py(7.5)})`">cijfer</text>
       <path v-if="stap >= 2" :d="trap" class="mv-daan" />
       <line v-if="stap >= 1" :x1="px(0)" :y1="py(lijn(0))" :x2="px(9)" :y2="py(lijn(9))" class="mv-noor" />
       <template v-if="stap >= 4">

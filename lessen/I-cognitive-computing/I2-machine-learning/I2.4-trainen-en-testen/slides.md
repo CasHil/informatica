@@ -38,9 +38,9 @@ Mondelinge vraag uit een eerdere unit (D1.8): "Welke getallen geeft `range(3)`?"
 layout: statement
 ---
 
-# Noor en Daan leren van dezelfde acht leerlingen
+# Noor en Daan voorspellen cijfers
 
-Wie voorspelt nieuwe leerlingen het best?
+Ze leren van acht leerlingen. Wie doet het beter?
 
 <!--
 ONTDEKKEN (0:04 tot 0:05). Dezelfde acht leerlingen als in I2.2: uren geoefend en cijfer. Noor kiest de beste lijn (die van I2.2). Daan doet iets anders: hij onthoudt elk cijfer en voorspelt voor een nieuwe leerling het cijfer van de leerling die er het meest op lijkt (de dichtstbijzijnde in uren).
@@ -87,9 +87,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom je op nieuwe voorbeelden test
-- Herkennen: overfitten aan training- en testfout
-- Beschrijven: wat een trainingsronde doet
+- Uitleggen waarom je op nieuwe voorbeelden test
+- Overfitten herkennen aan de twee fouten
+- Beschrijven wat een trainingsronde doet
 
 </Stagger>
 
@@ -108,9 +108,9 @@ Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herken
   <div v-for="i in 2" :key="'x' + i" style="width: 60px; height: 60px; background: var(--c-sunflower); border-radius: 6px"></div>
 </div>
 
-Donkerblauw: trainen, het model leert hiervan.
+Donkerblauw is om te trainen: hiervan leert het model.
 
-Geel: testen, het model ziet dit nooit tijdens het leren.
+Geel is om te testen: die ziet het model niet tijdens het leren.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: je bewaart een deel van de voorbeelden voor het testen. Ik zeg het zo: "Net was elke leerling uit de nieuwe groep een testleerling. Ze zaten niet bij de acht." In de praktijk splits je bijvoorbeeld 80 procent trainen en 20 procent testen, vooraf, op toeval.
@@ -136,7 +136,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 (klik 5): de testlee
 
 # Uit het hoofd leren heet overfitten
 
-| | op bekende | op nieuwe |
+| | bekende leerlingen | nieuwe leerlingen |
 | --- | --- | --- |
 | Noor (lijn) | 0,3 | 0,6 |
 | Daan (onthouder) | 0,0 | 1,6 |
@@ -162,6 +162,8 @@ clicks: 1
 | Q | 0,4 | 0,7 |
 | R | 1,2 | 1,3 |
 
+Gemiddelde fout per voorbeeld.
+
 <Keuze :opties="['P', 'Q', 'R', 'Geen van de drie']" :goed="0" />
 
 <!--
@@ -177,7 +179,7 @@ clicks: 6
 
 # Meer voorbeelden dichten de kloof
 
-Kloof: het verschil tussen testfout en trainingsfout. Ruis: het toeval in de cijfers.
+De kloof is het verschil tussen de twee fouten. Ruis is toeval in de cijfers.
 
 <LeerCurve />
 
@@ -216,7 +218,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog eens zien, klik 1 en kli
 | C | 0,4 | 1,5 |
 | D | 0,6 | 0,7 |
 
-Schrijf de letter op je wisbordje.
+Gemiddelde fout per voorbeeld. Schrijf een letter op.
 
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:31). Werkblad opdracht 2: vier modellen, de gemiddelde fout per voorbeeld.
@@ -237,6 +239,8 @@ clicks: 10
 
 <!--
 UITLEG stap 4 (0:31 tot 0:35). Eén nieuw idee: een trainingsronde. Aansluitend op I2.3 vraag ik: "Alle knopstanden proberen kan niet. Wat dan?" Ik laat ze eerst zelf bedenken: een beetje draaien en kijken of het beter wordt. De klas let op het getal van de fout; een leerling legt uit waarom ronde 1 wordt weggegooid.
+Bij elke ronde zeg ik dezelfde vier zinnen: "Ik draai een beetje aan a en b." "Wat is de fout van deze proef?" "Is die kleiner dan mijn beste?" "Ja: houden. Nee: weggooien."
+Begin: "a is 0 en b is 0. De fout is 299."
 Klik 1 (ronde 1): de proeflijn (gestippeld) is slechter: fout 314,99 tegen 299,0. Weggooien, de oude stand blijft.
 Klik 2 (ronde 2): 287,57 is kleiner dan 299,0. Houden: dit is de nieuwe stand.
 Klik 3 en 4: weer weggooien, dan houden.
@@ -304,18 +308,14 @@ Heeft minder dan 80% het goed, dan spreek ik de regel nog eens uit: "a plus een 
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
 - Havo: opdracht 1, dan 3
 - Vwo: opdracht 4, dan 5
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: 4 en 6. Thuis vwo: 1 en 6.
 
 <Timer :minuten="8" />
 
@@ -323,7 +323,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders kijk ik eerst opdracht 2 klassikaal na.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 6 en 7 (Python) hebben een computer nodig en zijn huiswerk, tenzij iemand snel klaar is.
+Huiswerk: havo opdracht 4 en 6, vwo opdracht 1 en 6, samen ongeveer 30 minuten. Voor opdracht 6 heb je een computer met Python nodig. Wie die thuis niet heeft, schrijft thuis alleen de voorspelling op en draait het programma op school.
 -->
 
 ---
@@ -333,6 +333,8 @@ Opdracht 6 en 7 (Python) hebben een computer nodig en zijn huiswerk, tenzij iema
 1. Waarom test je op nieuwe voorbeelden?
 2. Training 0,0 en test 2,0. Wat is dat, en wat doe je eraan?
 3. Een proef geeft een grotere fout. Wat gebeurt er?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
@@ -344,9 +346,9 @@ Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraa
 layout: end
 ---
 
-# Een model dat alles weet over getallen. En over woorden?
+# Kan een model ook tekst schrijven?
 
-Volgende les: taalmodellen
+Volgende les: hoe een chatbot tekst schrijft
 
 <!--
 AFSLUITING (0:49). Vooruitblik op I2.5: hoe voorspelt een taalmodel het volgende woord? Ook dat is een model met knoppen dat getraind wordt, op heel veel tekst.
