@@ -137,6 +137,7 @@ const hotTekst = computed(() => '')  // de klas zegt waar de docent tikt: geen h
 .pt-pijl { font-size: 44px; align-self: center; color: var(--c-forest); opacity: 0; transition: opacity 0.4s; }
 .pt-pijl.is-zicht { opacity: 1; }
 .pt-rest { flex: 1; min-width: 0; }
+.pt-knop .pt-blok pre { font-size: 17px; }
 @media (prefers-reduced-motion: reduce) { .pt-tel, .pt-pijl, .pt-zin, .pt-niets { transition: none; } }
 @container dia (max-width: 700px) {
 .pt { flex-direction: column; gap: 14px; }

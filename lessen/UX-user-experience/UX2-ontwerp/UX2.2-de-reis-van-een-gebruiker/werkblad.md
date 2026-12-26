@@ -1,6 +1,8 @@
-# Werkblad UX2.2: De reis van een gebruiker
+# Werkblad UX2.2: De reis van een gebruiker in kaart brengen
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je volgt een gebruiker stap voor stap en bedenkt wat beter kan.
 
 Je werkt in een tweetal. Opdracht 0 en 1 doe je samen met de klas. Daarna maakt havo opdracht 2, 3 en 4a in de les, en vwo ook 4b.
 
@@ -45,7 +47,7 @@ Daan stuurt hockeykleding terug naar een webwinkel.
 | **Voelt** | | | | | |
 | **Cijfer** | | | | | |
 
-**b.** Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak (uit de rij Denkt): ........................................
+**b.** Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak: ........................................
 
 ## Opdracht 2: Maak jullie eigen reis
 
@@ -76,7 +78,7 @@ Teken de cijfers van opdracht 2 als lijn.
 
 **a.** Schrijf het dalpunt, de oorzaak en je ontwerpidee op. Maak het idee zo concreet dat je het kunt tekenen.
 
-Het dalpunt is stap ...... De oorzaak (uit de rij Denkt) is: ........................................
+Het dalpunt is stap ...... De oorzaak is: ........................................
 
 Mijn ontwerpidee: ........................................
 
@@ -90,15 +92,29 @@ Meetteken, dit zie of tel ik in een test: ......................................
 
 ## Opdracht 5: Kies een vervolg (huiswerk)
 
-Kies a of b.
+Kies a of b. Schrijf of teken op de achterkant.
 
 **a.** Maak de reis van een tweede persona bij hetzelfde scenario, bijvoorbeeld iemand die de dienst al vaak gebruikt, of iemand van 70. Schrijf op waar de lijn nu zakt, en of dat hetzelfde dalpunt is.
 
 **b.** Zoek een tweede dalpunt in je eigen reis: de op één na laagste stap. Bedenk daar ook een ontwerpidee met meetteken.
 
-## Opdracht 6: Kies welk idee je bouwt (vwo)
+## Opdracht 6: Kies welk idee je bouwt (extra)
 
-Dit is huiswerk. Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
+Dit is huiswerk voor vwo.
+
+**a.** Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
+
+......................................................................
+
+......................................................................
+
+......................................................................
+
+**b.** Bestaat er een geval waarin je beter het ondiepste van de twee dalen eerst aanpakt? Leg uit met een voorbeeld.
+
+......................................................................
+
+......................................................................
 
 ## Reservekaart: Yara en de proefles
 
@@ -109,3 +125,21 @@ Yara is 16 en wil een proefles in een klimhal.
 3. Ze kiest een tijd en komt op een scherm dat om een betaling vraagt, zonder dat er staat wat de proefles kost.
 4. Ze betaalt via een link en komt op een leeg scherm, zonder bevestiging.
 5. Ze gaat naar de hal. De balie weet niets van haar reservering.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Lees één zin. Zou jij daar blij of boos zijn?
+- **Opdracht 1, hint 1.** Bij Doet: wat zie je Daan in die zin doen?
+- **Opdracht 1, hint 2.** Bij Denkt: welke vraag zou Daan zichzelf daar stellen?
+- **Opdracht 1, hint 3.** Bij b: kijk in de rij Denkt van je dalpunt.
+- **Opdracht 2, hint 1.** Onderstreep in je scenario alles wat je persona doet.
+- **Opdracht 2, hint 2.** Vul eerst de hele rij Doet in en daarna pas de rij Denkt.
+- **Opdracht 3, hint 1.** Neem de rij Cijfer over en zet per stap één punt.
+- **Opdracht 4, hint 1.** Kijk in de rij Denkt van je dalpunt, en ook een stap ervoor.
+- **Opdracht 4, hint 2.** Wat zou je persona daar niet meer hoeven doen of vragen?
+- **Opdracht 4, hint 3.** Bij b: stel je een tester voor. Wat zie je die doen als het lukt?
+- **Opdracht 5, hint 1.** Bij a: kies iemand die de dienst veel vaker of juist nooit gebruikt.
+- **Opdracht 6, hint 1.** Leg de cijfers van je twee dalen naast elkaar.
+- **Opdracht 6, hint 2.** Bij b: kijk of iedereen langs allebei de stappen komt.

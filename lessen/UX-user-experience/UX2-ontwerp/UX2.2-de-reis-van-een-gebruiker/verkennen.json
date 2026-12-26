@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "de-gevoelslijn",
     "titel": "De gevoelslijn",
-    "intro": "Waar een app lastig is, zie je aan een gevoelslijn: hoe voelt iemand zich bij elke stap, van blij (hoog) tot boos (laag)? Noor maakt in vijf stappen een afspraak bij een fietsenmaker via Fietsklaar, en vier leerlingen tekenden hoe zij zich volgens hen voelt. Voorspel waar de lijnen het laagst zakken en klik dan op **Volgende**.",
+    "intro": "Bij welke stap voelt Noor zich het slechtst? Ze maakt met de app Fietsklaar een afspraak bij een fietsenmaker. Klik op **Start** en daarna op **Volgende** om vier lijnen van leerlingen te zien.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
@@ -45,7 +45,7 @@
     "dia": 7,
     "slug": "doet-denkt-en-voelt",
     "titel": "Doet, denkt en voelt",
-    "intro": "Een gebruikersreis beschrijft per stap wat de gebruiker doet, denkt en voelt. Hier zie je de reis van Noor, die via Fietsklaar een afspraak bij een fietsenmaker maakt. Voorspel de rij en klik dan op **Volgende**: eerst komt Doet, dan Denkt, dan Voelt.",
+    "intro": "Wat maakt Noor mee bij elke stap? Je ziet haar reis met de app Fietsklaar. Klik op **Start** en daarna op **Volgende**: eerst komt Doet, dan Denkt, dan Voelt.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
@@ -83,7 +83,7 @@
     "dia": 9,
     "slug": "dalpunt-en-oorzaak",
     "titel": "Dalpunt en oorzaak",
-    "intro": "Het dalpunt is de stap waarop de gebruiker zich het slechtst voelt, en de oorzaak vind je in wat hij denkt. Hier zie je de reis van Noor bij Fietsklaar, met wat ze doet, denkt en voelt. Met **Volgende** komt eerst de gevoelslijn (een cijfer van 1 tot 5 per stap), dan het dalpunt en dan de oorzaak.",
+    "intro": "Waar gaat het voor Noor mis, en waarom? Je ziet wat ze doet, denkt en voelt. Klik op **Start** en daarna op **Volgende** om haar gevoelslijn te volgen.",
     "begrippen": [
       {
         "term": "Gebruikersreis",
@@ -121,7 +121,7 @@
     "dia": 11,
     "slug": "van-dalpunt-naar-ontwerpidee",
     "titel": "Van dalpunt naar ontwerpidee",
-    "intro": "Bij het dalpunt bedenk je een ontwerpidee, met het effect dat je verwacht en wat je in een test kunt meten. Bij Fietsklaar ligt het dalpunt bij stap 3: Noor snapt niet waarom het formulier een account en een framenummer vraagt. Voorspel wat jij zou doen; met **Volgende** zie je het ontwerpidee, het effect en het meetteken.",
+    "intro": "Wat zou jij voor Noor veranderen? Ze snapt niet waarom het formulier om een account en framenummer vraagt. Bedenk iets, klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Gebruikersreis",

@@ -74,7 +74,7 @@ Opdracht 5a: alle namen in de kolom "Leidt naar" (tijd, gegevens, mislukt, start
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Wat hoort bij een ontwerpidee? | C (een effect en een meetteken) |
-| 1 | Welk deel is de naam van het scherm? | B (`id="tijd"`) |
+| 1 | Wat is de naam van dit scherm? | B (`betaal`) |
 | 2 | `href="#betalen"`: welk scherm moet bestaan? | D (een scherm met `id="betalen"`) |
 | 3 | Scherm "betaald" bestaat, niemand wijst ernaar | A (een onbereikbaar scherm) |
 | 4 | Na een tik op Donderdag 10:00 | "Die tijd is net weg" |

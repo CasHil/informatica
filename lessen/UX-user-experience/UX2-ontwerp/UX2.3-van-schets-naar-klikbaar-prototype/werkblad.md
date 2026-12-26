@@ -2,9 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt van een tekening een app waarop een ander kan tikken.
+
 Je werkt in een tweetal, met het ontwerpidee uit je reis van de vorige les. Een prototype is een voorbeeld van een app waarop je kunt tikken.
 
 > **Zo werkt het bestand.** Elk blok `<section class="scherm" id="naam">` is één scherm; de naam staat achter `id=`. Elke knop is `<a class="knop" href="#naam">Tekst</a>`; de naam achter het hekje is het scherm waar de knop heen leidt. De twee namen moeten precies gelijk zijn: kleine letters, geen spaties.
+
+Geen computer thuis? Teken de extra schermen op papier, met de schermenlijst. Je bouwt ze in de volgende les.
 
 ## Opdracht 1: lees de code van één scherm
 
@@ -30,7 +34,7 @@ Deze opdracht maak je thuis. Hier is een stukje van het bestand van Fietsklaar.
 
 De docent deelt `klikbaar.html` uit.
 
-1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar-v1.html`.
+1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar.html`.
 2. Open de kopie met een dubbelklik in de browser. Tik door alle schermen.
 3. Open de kopie nu met Kladblok (Windows) of TextEdit (Mac): rechtermuisknop, Openen met. Zie je op een Mac geen code? Kies in Teksteditor Instellingen, dan "Open en bewaar", en zet aan dat HTML-bestanden als HTML-code worden getoond. Open het bestand opnieuw.
 4. Verander "Afspraak maken" in "Plan een afspraak". Sla op en ververs de browser (F5).
@@ -65,11 +69,11 @@ Gaat er iets mis? Vergelijk de naam van het scherm met de naam achter het hekje 
 
 ## Opdracht 4: bouw jullie schermen in het bestand
 
-Maak een eigen kopie van `klikbaar.html`. Pas teksten en namen aan en voeg schermen toe, zoals bij opdracht 2. Het scherm `start` blijft het eerste scherm.
+Maak een kopie van `fietsklaar.html` en noem hem `eigen-app.html`. Gebruik de schermen die er al staan: pas teksten, namen en knoppen aan. Gebruik je een scherm niet? Haal dan het hele blok weg, van `<section` tot en met `</section>`. Nieuwe schermen maak je thuis. Het scherm `start` blijft het eerste scherm.
 
 Zet een vinkje als het klopt:
 
-- [ ] Elk scherm uit de lijst staat in het bestand.
+- [ ] Na het huiswerk: elk scherm uit de lijst staat in het bestand.
 - [ ] Elke knop uit de lijst leidt naar het goede scherm.
 - [ ] We hebben alle schermen aangetikt in de browser.
 
@@ -85,11 +89,16 @@ Zet een vinkje als het klopt:
 | | | |
 | | | |
 | | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 **b.** Schrijf per scherm, behalve `start`, de knop op die ernaar wijst.
 
 | Scherm | Knop die ernaar wijst |
 | --- | --- |
+| | |
 | | |
 | | |
 | | |
@@ -117,15 +126,15 @@ Fout 2: ........................................................
 
 **b.** Hoe repareer je de twee fouten? ........................................................
 
-## Opdracht 7: laat een script je pad controleren (vwo)
+## Opdracht 7: laat een script je pad controleren (extra)
 
-Deze opdracht maak je thuis. De docent deelt `padcheck.py` uit. Het script leest een bestand en stelt dezelfde twee controlevragen. De regels met `re.` hoef je niet te begrijpen: ze zoeken de namen.
+Dit is huiswerk voor vwo. De docent deelt `padcheck.py` uit. Het script leest een bestand en stelt dezelfde twee controlevragen. De regels met `re.` hoef je niet te begrijpen: ze zoeken de namen.
 
 **a.** Open `padcheck.py` en lees het. Welke twee dingen haalt het uit het bestand? ........................
 
 **b.** Verander in een kopie van je bestand één naam achter `href="#`. Voorspel: wat meldt het script? ........................
 
-**c.** Draai `python3 padcheck.py jouwbestand.html`. Wat meldt het? ........................
+**c.** Controleer je eigen bestand met het script. Zet `padcheck.py` en je bestand in één map. Open `padcheck.py` in Thonny. Verander `"klikbaar.html"` in de naam van jouw bestand en klik op de groene startknop. Wat meldt het? ........................
 
 Een bestand heeft vier schermen: start wijst naar b, b wijst naar start, c wijst naar d en d wijst naar c.
 
@@ -134,3 +143,21 @@ Een bestand heeft vier schermen: start wijst naar b, b wijst naar start, c wijst
 **e.** Is dat terecht? Leg uit welke fout het script niet vindt.
 
 ........................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij a in de eerste regel van het blok.
+- **Opdracht 1, hint 2.** Kijk bij b en c achter het hekje van de knop.
+- **Opdracht 2, hint 1.** Zie je geen verandering? Controleer of je hebt opgeslagen en ververst.
+- **Opdracht 2, hint 2.** Controleer of je het hele blok hebt gekopieerd, tot en met `</section>`.
+- **Opdracht 3, hint 1.** Wat ziet je persona als eerste? Teken dat kader.
+- **Opdracht 3, hint 2.** Loop je scenario na. Waar moet je persona iets kiezen of intikken?
+- **Opdracht 4, hint 1.** Pas één scherm aan en tik het meteen aan.
+- **Opdracht 5, hint 1.** Bij a: zoek elke naam uit "Leidt naar" in je schermen.
+- **Opdracht 5, hint 2.** Bij b: zoek elke schermnaam in de kolom "Leidt naar".
+- **Opdracht 6, hint 1.** Vergelijk de kolom "Leidt naar" met de vijf schermen boven de tabel.
+- **Opdracht 6, hint 2.** Vergelijk ook andersom: ga de vijf schermen een voor een langs.
+- **Opdracht 7, hint 1.** Zoek in het script de twee regels met `findall`.
+- **Opdracht 7, hint 2.** Bij e: begin als tester op `start`. Waar kun je allemaal komen?

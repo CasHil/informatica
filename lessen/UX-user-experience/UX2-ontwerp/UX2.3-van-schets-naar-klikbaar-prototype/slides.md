@@ -9,10 +9,10 @@ layout: cover
 
 # Van schets naar klikbaar prototype
 
-Een app die je kunt aantikken
+Waarom doet een knop soms niets?
 
 <!--
-Les UX2.3. Vorige les: UX2.2 De reis van een gebruiker. Volgende les: UX2.4 Practicum: bouwen en bijsturen.
+Les UX2.3. Vorige les: UX2.2 De reis van een gebruiker in kaart brengen. Volgende les: UX2.4 Practicum: je app bouwen en bijsturen.
 Klaarleggen: werkblad UX2.3 (één per leerling), de bestanden klikbaar.html en padcheck.py op de computers of op een gedeelde schijf (zie Materiaal), wisbordjes, briefjes voor het exit-ticket. Zonder computers: papieren route in het lesplan.
 Test vooraf of klikbaar.html opent in de browser van school en of Kladblok of TextEdit het bestand kan bewerken.
 -->
@@ -39,9 +39,9 @@ Brug: "Een ontwerpidee op papier is een wens. Vandaag maken we het aantikbaar."
 clicks: 3
 ---
 
-# Tik waar ik moet tikken
+# Zeg waar ik moet tikken
 
-Taak: maak een afspraak voor woensdag. Zeg mij waar ik tik.
+Je taak: maak een afspraak voor woensdag.
 
 <Prototype fase="pad" />
 
@@ -91,7 +91,7 @@ clicks: 3
 
 - Een schets omzetten in een schermenlijst
 - Een scherm en een knop toevoegen
-- Doodlopende knoppen en onbereikbare schermen vinden
+- Fouten in knoppen en schermen vinden
 
 </Stagger>
 
@@ -123,13 +123,20 @@ Ik leer geen kleuren, lettertypen of HTML. Ik zeg alleen: dit bestand is een taa
 clicks: 1
 ---
 
-# Welk deel is de naam van het scherm?
+# Wat is de naam van dit scherm?
 
-<Keuze :opties="['class=&quot;scherm&quot;', 'id=&quot;tijd&quot;', 'href=&quot;#gegevens&quot;', 'De titel Kies een tijd']" :goed="1" />
+```html
+<section class="scherm" id="betaal">
+  <h1>Afrekenen</h1>
+  <a class="knop" href="#bon">Ik betaal</a>
+</section>
+```
+
+<Keuze :opties="['scherm', 'betaal', 'bon', 'Afrekenen']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:15 tot 0:16). Doel 2 (de naam van een scherm). Wisbordjes, tegelijk omhoog.
-Goed is B: id is de naam. Wie A kiest, ziet het woord scherm en denkt dat dat de naam is: class zegt alleen dat het een scherm is, de naam is wat achter id staat. Wie C kiest, haalt de naam van het volgende scherm door elkaar met de eigen naam. Wie D kiest, ziet de titel als naam; een titel mag elke tekst zijn.
+Goed is B: betaal staat achter id. Wie A kiest, ziet het woord scherm en denkt dat dat de naam is: class zegt alleen dat het een scherm is. Wie C kiest, neemt de naam van het volgende scherm. Wie D kiest, ziet de titel als naam; een titel mag elke tekst zijn.
 Valt het tegen, dan herhaal ik slide 7 klik 1 met een tweede scherm erbij (gegevens).
 -->
 
@@ -171,6 +178,8 @@ clicks: 3
 
 # Controleer je prototype met twee vragen
 
+Wat is er mis met deze lijst?
+
 <Padcontrole />
 
 <!--
@@ -191,11 +200,11 @@ clicks: 1
 
 Wat is dit?
 
-<Keuze :opties="['Een onbereikbaar scherm', 'Een doodlopende knop', 'Een scherm zonder naam', 'Een toestand mislukt']" :goed="0" />
+<Keuze :opties="['Een onbereikbaar scherm', 'Een doodlopende knop', 'Een scherm zonder naam', 'Een scherm voor mislukt']" :goed="0" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed is A. Wie B kiest, haalt de twee fouten door elkaar: een doodlopende knop is een knop die nergens heen leidt; hier is het een scherm waar niemand heen kan. Wie C kiest, ziet niet dat het scherm wel een naam heeft (betaald). Wie D kiest, ziet een scherm met een slechte uitkomst (mislukt) als fout in het pad; dat scherm is gewoon inhoud, het pad ernaartoe kan prima kloppen.
+Goed is A. Wie B kiest, haalt de twee fouten door elkaar: een doodlopende knop is een knop die nergens heen leidt; hier is het een scherm waar niemand heen kan. Wie C kiest, ziet niet dat het scherm wel een naam heeft (betaald). Wie D kiest, ziet een scherm voor mislukt als fout in het pad; dat scherm is gewoon inhoud, het pad ernaartoe kan prima kloppen.
 Twee korte vragen erachteraan, ook op het wisbordje, ja of nee: "Een knop leidt naar tijd, en dat scherm bestaat. Doodlopende knop?" Goed: nee. "De schets met kaders en pijlen: is dat een schermenlijst?" Goed: nee, de lijst heeft per knop een rij. Bij ja vraag ik: "Bestaat dat scherm?" en "Hoeveel rijen heeft de schets?"
 Valt het tegen, dan zet ik slide 11 klik 1 en klik 2 naast elkaar en zeg ik het verschil hardop.
 -->
@@ -204,7 +213,7 @@ Valt het tegen, dan zet ik slide 11 klik 1 en klik 2 naast elkaar en zeg ik het 
 
 # Open het bestand en pas het aan
 
-Werkblad opdracht 2. Stap 4 doe ik voor, stap 5 doen we samen, stap 6 doe je zelf.
+Werkblad opdracht 2. Stap 4 doe ik voor, stap 5 samen, stap 6 tot en met 8 zelf.
 
 <Timer :minuten="9" />
 
@@ -223,31 +232,27 @@ Zonder computers doen de leerlingen dit op papier met kaartjes; zie het lesplan.
 # Maak jullie eigen schermenlijst en prototype
 
 - Opdracht 3, 4 en 5
-- Tweetal; eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Laat het meetteken zien
+- Tweetal, twee minuten zonder hulp
+- Vast? Hint, buur, dan ik
+- Klaar? Test je meetteken
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Vwo: vier schermen. Ik teken mijlpaal 2 af.
-
-</div>
+Thuis havo: 1 en 6. Vwo ook 7. Bouw verder.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan los ik eerst het kapotte pad van slide 11 samen met de klas op en kort ik de tijd in tot 8 minuten.
 Ik zeg de zes punten: wat (opdracht 3, 4 en 5), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 2 af, de rest is huiswerk) en klaar (het meetteken laten zien). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Daarna vraag ik: "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Tweetallen, met het ontwerpidee uit UX2.2. Havo: opdracht 3 (schets en schermenlijst, 4 minuten), 4 (drie schermen bouwen, 5 minuten) en 5 (controle, 2 minuten). Vwo: ook minstens vier schermen met een scherm voor mislukt (4 minuten bouwen, 1 minuut overgang).
-Mijlpaal 2 teken ik af op papier: elke knop leidt naar een scherm dat bestaat, elk scherm behalve start heeft een knop die ernaar wijst, en het bestand heeft minstens drie schermen (vwo vier).
-Huiswerk: opdracht 1 en 6 (vwo ook 7), en het bestand verder bouwen tot minstens vier (havo) of vijf schermen (vwo); ongeveer 17 (havo) of 27 minuten (vwo). Het bestand en de lijst gaan mee naar UX2.4 (op een stick of in een gedeelde map).
+Tweetallen, met het ontwerpidee uit UX2.2. Havo: opdracht 3 (schets en schermenlijst, 4 minuten), 4 (schermen aanpassen, 5 minuten) en 5 (controle, 2 minuten). Vwo: ook minstens vier schermen met een scherm voor mislukt (4 minuten aanpassen, 1 minuut overgang).
+Onder het werkblad staan hints: lees er één tegelijk. Mijlpaal 2 teken ik af op papier; wie ik niet haal, teken ik aan het begin van UX2.4 af. Ik kijk of elke knop leidt naar een scherm dat bestaat, elk scherm behalve start heeft een knop die ernaar wijst, en het bestand heeft minstens drie schermen (vwo vier).
+Huiswerk: opdracht 1 en 6 (vwo ook 7), en thuis minstens één eigen scherm erbij bouwen, uit de schermenlijst; ongeveer 17 (havo) of 27 minuten (vwo). Het bestand en de lijst gaan mee naar UX2.4 (op een stick of in een gedeelde map).
 -->
 
 ---
 
 # Exit-ticket
 
-1. Een pijl van tijd naar gegevens, knop Woensdag 16:00. Schrijf de rij en de href.
+1. Knop Woensdag 16:00 gaat van tijd naar gegevens. Schrijf de rij en de href.
 2. Een knop wijst naar bevestigd, het scherm heet klaar. Wat gebeurt er?
 3. Wat is een onbereikbaar scherm?
 4. Wat snap je nog niet?
@@ -265,5 +270,5 @@ Na de les sorteer ik de briefjes op vraag 2. Noemen meer dan een kwart iets ande
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Mijlpaal 2 (schermenlijst klopt) is vandaag. Volgende les is het practicum UX2.4: je bouwt versie 1 af (mijlpaal 3), een ander tweetal test je prototype (mijlpaal 4) en je maakt versie 2 (mijlpaal 5). Dan de eindopdracht UX2.5 met mijlpaal 6 en het cijfer.
-Neem je bestand en je schermenlijst mee, op een stick of in de gedeelde map, en maak een kopie met de naam v1.
+Neem je bestand en je schermenlijst mee, op een stick of in de gedeelde map.
 -->
