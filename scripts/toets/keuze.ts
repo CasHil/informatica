@@ -85,11 +85,36 @@ export function opVolgorde<V extends Vraag>(gekozen: readonly V[], bank: readonl
   return gekozen.toSorted((a, b) => (plek.get(a.id) ?? 0) - (plek.get(b.id) ?? 0))
 }
 
-export function vervanger<V extends Vraag>(oud: V, uit: { bank: readonly V[], gekozen: readonly V[], niveau: Niveau }, toeval: () => number): V | undefined {
-  const { bank, gekozen, niveau } = uit
+export function voegIn<V extends Vraag>(gekozen: readonly V[], nieuw: V, bank: readonly V[]): V[] {
+  const plek = new Map(bank.map((v, i) => [v.id, i]))
+  const plekVan = (v: V) => plek.get(v.id) ?? 0
+  const na = gekozen.findLastIndex((v) => plekVan(v) < plekVan(nieuw))
+  return gekozen.toSpliced(na + 1, 0, nieuw)
+}
+
+export function verplaats<V>(lijst: readonly V[], van: number, naar: number): V[] {
+  return lijst.flatMap((v, i) => (i === van ? [] : [v])).toSpliced(naar, 0, ...lijst.slice(van, van + 1))
+}
+
+export function vrijeVragen<V extends Vraag>(bank: readonly V[], gekozen: readonly V[], niveau: Niveau): V[] {
   const bezet = new Set(gekozen.map((v) => v.id))
-  const vrij = bank.filter((v) => !bezet.has(v.id) && v.niveaus.includes(niveau) && v.soort === oud.soort)
-  const afstand = (v: V) => (v.les === oud.les ? 0 : 2) + (unitVan(v.les) === unitVan(oud.les) ? 0 : 4) + Math.abs(v.punten - oud.punten)
-  return vrij.map((vraag) => ({ vraag, afstand: afstand(vraag), lot: toeval() }))
-    .toSorted((a, b) => a.afstand - b.afstand || a.lot - b.lot)[0]?.vraag
+  return bank.filter((v) => !bezet.has(v.id) && v.niveaus.includes(niveau))
+}
+
+export function lijktOp<V extends Vraag>(oud: V, vrij: readonly V[]): V[] {
+  const afstand = (v: V) => (v.soort === oud.soort ? 0 : 8) + (unitVan(v.les) === unitVan(oud.les) ? 0 : 4) + (v.les === oud.les ? 0 : 2) + Math.abs(v.punten - oud.punten) / 6
+  return vrij.toSorted((a, b) => afstand(a) - afstand(b))
+}
+
+export const SPELING = 8
+
+export function advies(gekozen: readonly Vraag[], niveau: Niveau): string {
+  const deel = verdelingVan(gekozen)
+  const verschil = (s: Soort) => deel[s] - RICHTLIJN[niveau][s]
+  const meer = SOORTEN.filter((s) => verschil(s) < -SPELING)
+  const minder = SOORTEN.filter((s) => verschil(s) > SPELING)
+  if (!gekozen.length) return 'Voeg een vraag toe om te beginnen.'
+  if (!meer.length && !minder.length) return 'De verdeling past bij de richtlijn.'
+  const delen = [...(meer.length ? [`meer ${meer.join(' en ')}`] : []), ...(minder.length ? [`minder ${minder.join(' en ')}`] : [])]
+  return `Dichter bij de richtlijn: ${delen.join(', ')}.`
 }

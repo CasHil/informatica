@@ -15,6 +15,7 @@ test('de site krijgt de toetspagina\u2019s, de bank en de toetsmaker, en stopt b
   assert.match(geleverd.vragen[0].antwoord, /<strong>2 punten:<\/strong> Een zoekboom/)
   assert.equal(geleverd.units.B1, 'Slim zoeken')
   assert.match(site.lees('dist/site/toetsen/maker.js'), /from '\.\/keuze\.js'/)
+  for (const naam of ['kiezer', 'onderdelen', 'slepen']) assert.doesNotMatch(site.lees(`dist/site/toetsen/${naam}.js`), /interface |\.ts'/)
   assert.match(site.pagina('/toetsen/maken/'), /<option value="B">B Grondslagen<\/option>/)
   assert.match(site.pagina('/'), /href="\/toetsen\/"/)
   site.zet('toetsen/B.md', blok('![Weg](figuren/weg.svg)'))

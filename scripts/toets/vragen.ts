@@ -1,4 +1,4 @@
-import { SOORTEN, totaal, verdelingVan, RICHTLIJN, unitVan, type Niveau, type Soort, type Vraag } from './keuze.ts'
+import { SOORTEN, totaal, verdelingVan, RICHTLIJN, SPELING, unitVan, type Niveau, type Soort, type Vraag } from './keuze.ts'
 
 export interface BankVraag extends Vraag {
   vraag: string
@@ -15,7 +15,7 @@ export interface Oefentoets {
 const KOP = /^## ((?:[A-Z]\d|[SP]|UX\d)\.\d+)-(\d+) \((R|T1|T2|I), (havo en vwo|havo|vwo)\)$/
 const PUNT = /^- \((\d+)\) /gm
 const KEUZE = /^- [A-D]\. /gm
-const GRENS = { minstens: 28, hoogstens: 32, afwijking: 8 }
+const GRENS = { minstens: 28, hoogstens: 32 }
 
 const isSoort = (s: string): s is Soort => (SOORTEN as readonly string[]).includes(s)
 const niveausVan = (tekst: string): Niveau[] => tekst.split(' en ').filter((n): n is Niveau => n === 'havo' || n === 'vwo')
@@ -76,7 +76,7 @@ export function toetsFouten(toets: Oefentoets, bank: readonly BankVraag[]): stri
     ...dubbel(toets.vragen).map((id) => `${naam}: ${id} staat er twee keer in`),
     ...onbekend.map((id) => `${naam}: ${id} bestaat niet voor ${toets.niveau}`),
     ...(punten >= GRENS.minstens && punten <= GRENS.hoogstens ? [] : [`${naam}: ${punten} punten, dat moet ${GRENS.minstens} tot en met ${GRENS.hoogstens} zijn`]),
-    ...SOORTEN.filter((s) => Math.abs(echt[s] - doel[s]) > GRENS.afwijking).map((s) => `${naam}: ${s} is ${Math.round(echt[s])}% van de punten, de richtlijn is ${doel[s]}%`),
+    ...SOORTEN.filter((s) => Math.abs(echt[s] - doel[s]) > SPELING).map((s) => `${naam}: ${s} is ${Math.round(echt[s])}% van de punten, de richtlijn is ${doel[s]}%`),
     ...gemist.map((u) => `${naam}: geen vraag over ${u}`),
   ]
 }
