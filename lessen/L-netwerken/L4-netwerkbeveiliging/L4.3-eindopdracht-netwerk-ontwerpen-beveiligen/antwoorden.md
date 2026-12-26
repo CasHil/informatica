@@ -1,4 +1,4 @@
-# Antwoorden L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen
+# Antwoorden L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen
 
 Inhoud:
 
@@ -37,9 +37,16 @@ Dit is één goed antwoord; er zijn veel andere goede.
 | 4 | Firewall: poort 22 alleen voor de adressen van de medewerkers, plus een tweede stap bij inloggen (E2.3) | logische laag | vreemde adressen komen er niet in | wie de laptop van een medewerker overneemt én de tweede stap steelt; een medewerker die zich laat misleiden (F4) |
 | 5 | Updates installeren zodra ze er zijn | toepassingslaag | bekende fouten | fouten die nog niet bekend zijn |
 
+Bij TLS zijn "logisch" en "toepassing" allebei goed, met een reden.
+
 **Restrisico.** (I) Een klant die op een nepsite betaalt, en een aanval die groter is dan wat de winkel kan betalen om op te vangen. Afweging: Dolfijn zet een maximum aan het aantal servers dat de cloud per uur mag bijzetten, zodat een aanval de rekening niet onbeperkt laat oplopen. Een deel van de klanten blijft dan buiten bereik tijdens een zware aanval. Dit is de afweging tussen beschikbaarheid en kosten.
 
 **Netwerkkennis.** (T1) De klant typt de naam van de site. De resolver van zijn provider zoekt het adres: via de wortelserver, de server van het topniveau en de server van het domein, en hij onthoudt het antwoord tot de TTL verloopt (L2.2). De browser praat HTTPS met poort 443: HTTP met TLS erbij, boven TCP. Elk pakketje heeft een kop transport (poort 443, stuknummer), een kop internet (Van de klant, Aan het adres van de server) en een kop verbinding naar de volgende buur. Elke router leest alleen de kop internet, zoekt in zijn tabel de langste passende regel (L2.1) en vervangt de kop verbinding (L1.2). TCP laat de server elk stuk bevestigen (L1.3). Maatregel 1 (TLS) grijpt aan bij de toepassing, maatregel 4 (firewall op poort 22) bij de kop transport op de server, maatregel 2 (de naam met certificaat) bij de toepassing: bij het opzetten van TLS kijkt de browser of het certificaat bij de naam van de site hoort.
+
+## Scenario A en C in steekwoorden
+
+- **A, muziekschool:** meelezen op de wifi (vertrouwelijkheid); volle server bij een concert (beschikbaarheid); vreemde logt in als docent (vertrouwelijkheid, integriteit); administratie kwijt zonder back-up (beschikbaarheid).
+- **C, sportclub:** laptop van een vrijwilliger zonder updates (alle drie); kassa op dezelfde wifi als bezoekers (integriteit); uitslagen veranderd (integriteit); ledenlijst gelekt (vertrouwelijkheid).
 
 ## Het beoordelingsmodel
 
@@ -104,9 +111,11 @@ Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit
 
 **Signalen dat het advies niet van de leerling zelf is.** Twee leerlingen die elkaars rijen niet kunnen uitleggen; een advies waarvan de tabel zonder plek en passief of actief bij alle rijen op niveau 3 oogt maar in het gesprek niet te verdedigen is; woorden die de leerling niet kan uitleggen. In dat geval vraag ik hetzelfde als bij een gewoon gesprek en kijk ik of de leerling zijn eigen keuze kan toelichten. Als dat niet lukt, geldt de afspraak: geen punten voor die onderdelen.
 
-**AI-hulp.** Mag, mits vermeld in het logboek op het werkblad. Een advies dat door een AI-hulp is geschreven en dat de leerling niet kan uitleggen, krijgt geen punten voor die rij. Dat is de afspraak uit D1.22 tot en met D1.25 en geldt hier ook.
+**AI-hulp.** Mag, mits vermeld bij "Eigen werk" bij stap 7. Een advies dat door een AI-hulp is geschreven en dat de leerling niet kan uitleggen, krijgt geen punten voor die rij. Dat is de afspraak uit D1.22 tot en met D1.25 en geldt hier ook.
 
 ## Het exit-ticket en de controlemomenten
+
+**Verder denken (extra, na stap 7).** (I) Ja, die bestaat altijd. Een goed antwoord noemt een aanval die de maatregelen niet raken, bijvoorbeeld iemand die een medewerker overhaalt zijn wachtwoord en code te geven, en zegt wat de organisatie dan doet: afspraken, meldplicht, back-up terugzetten.
 
 **Controle 1 (slide 2).** A: de firewall dekt niet wat onderweg gebeurt. **Controle 2 (slide 10).** B: wie de laptop van de beheerder overneemt, komt er nog in. **Controle 3 (slide 11).** C: firewall op poort 22 voor vreemden, grens de overgenomen laptop van de beheerder. **Controle 4 (slide 12).** Schrijf-en-toon: plek, wat de aanvaller doet, eigenschap die bij de handeling past.
 
@@ -114,7 +123,7 @@ Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit
 
 1. (T2) Doel 1. Een indeling met een reden over gegevens of functies, bijvoorbeeld "cloud: de klantgegevens moeten op één plek kloppen en bij acties zijn er veel bezoekers". Veelgemaakte fout: een indeling noemen zonder reden, of "cloud, want dat is veilig".
 2. (T2) Doel 2. Eén zin met dreiging, maatregel en grens, bijvoorbeeld: "Een vreemde probeert in te loggen op de server; een firewall laat alleen het adres van de beheerder toe; wie de laptop van de beheerder overneemt, houdt hij niet tegen." Veelgemaakte fout: alleen "firewall" schrijven, zonder grens.
-3. (I) Doel 3. Een restrisico dat bij die maatregel hoort ("een beheerder kan zich vergissen of zijn wachtwoord kwijtraken"), geen kostenpost. Veelgemaakte fout: een nadeel noemen ("het kost veel") in plaats van wat blijft.
+3. (I) Doel 3. Een restrisico dat bij die maatregel hoort ("via de overgenomen laptop van de beheerder kan iemand nog dossiers lezen"), geen kostenpost. Veelgemaakte fout: een nadeel noemen ("het kost veel") in plaats van wat blijft.
 4. Geen label. Een getal en een lijstje van wat er nog moet. Wie meer dan 40 minuten schrijft, krijgt van mij een tip om te schrappen.
 
 **Hoe ik het planningsblad lees.** Een tweetal dat M1 niet haalt, krijgt een tip en een eerste rij samen. Een tweetal dat M2 niet haalt, schrijft thuis alleen de maatregelentabel af en laat de rest. Ik zet op mijn lijst wie M3 niet haalt en wie een extra les nodig heeft.

@@ -7,13 +7,13 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity
 layout: cover
 ---
 
-# Jij adviseert
+# Een netwerk ontwerpen en beveiligen
 
-Eindopdracht: een netwerk ontwerpen en beveiligen
+Eindopdracht: jij bent de adviseur.
 
 <!--
-Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (verdedigen). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
-Klaarleggen: werkblad L4.3 met de vier scenariokaarten, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
+Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (een netwerk beveiligen). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
+Klaarleggen: werkblad L4.3 met de drie scenario's, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
 -->
 
 ---
@@ -35,12 +35,11 @@ Ophaalvraag uit een eerdere unit, mondeling (L2.2): "Een bezoeker typt een naam.
 
 ---
 layout: statement
-build: lines
 ---
 
 # Praktijk Beweegwijs
 
-Wat kan hier misgaan?
+Een fysiotherapiepraktijk met vijf medewerkers, één server en wifi in de wachtkamer. Schrijf met je buur op wat er mis kan gaan.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Beweegwijs is een voorbeeld: een fysiotherapiepraktijk met vijf medewerkers. Eén server in de achterkamer. Patiënten zitten in de wachtkamer met hun telefoon.
@@ -86,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Ontwerpen: netwerk met een onderbouwde keuze
-- Adviseren: maatregel met grens per dreiging
-- Uitleggen: het restrisico, en één rij
+- Een netwerk ontwerpen en je keuze uitleggen
+- Per dreiging een maatregel met grens adviseren
+- Uitleggen wat er daarna nog misgaat
 
 </Stagger>
 
@@ -105,7 +104,8 @@ Waarom dit ertoe doet: dit is wat een beveiligingsadviseur doet. Eén advies van
 <Verloop />
 
 <!--
-ROUTE (0:10 tot 0:11). Eén zin per fase. "Vandaag deel 1 en deel 2. Ik teken af bij 0:28 en bij 0:40: dan laat je me je schema en de eerste tabel zien en ik stel een vraag. Wat je vandaag niet af krijgt, maak je thuis af, ongeveer 25 minuten voor havo, 35 voor vwo. Daarna is er een gesprek van twee minuten per leerling."
+ROUTE (0:10 tot 0:11). Eén zin per fase. "Vandaag deel 1 en deel 2. Ik teken af terwijl ik rondloop, vanaf 0:22 je schema met de eerste dreiging en vanaf 0:32 je maatregelen. Dan stel ik een vraag. Wat je vandaag niet af krijgt, maak je thuis af, ongeveer 25 minuten voor havo, 35 voor vwo. Daarna is er een gesprek van twee minuten per leerling."
+Schrijf de inleverdatum en de plek op het bord. De klas vult de datum in bij M3.
 Het afspraken-deel: "Het advies lever je in op de afgesproken plek. Wie wat gemaakt heeft, staat erbij. Wat je van anderen of van een AI-hulp gebruikt, schrijf je op. Je moet elke keuze zelf kunnen uitleggen."
 -->
 
@@ -132,7 +132,7 @@ Het cijfer is 1 + 9 × (punten : 100). De volledige tabel met de niveaus staat i
 clicks: 5
 ---
 
-# Beweegwijs: ik adviseer bij plek 3
+# Beweegwijs, plek 3: ik doe het voor
 
 <div v-click class="les-stap">
 
@@ -160,7 +160,7 @@ clicks: 5
 
 <div v-click class="les-stap">
 
-**5. Restrisico.** Wie zo binnenkomt, kan dossiers lezen of veranderen. Een tweede stap en updates maken die kans kleiner.
+**5. Restrisico**, wat er dan nog mis kan gaan. Wie zo binnenkomt, kan dossiers lezen of veranderen. Een tweede stap en updates maken die kans kleiner.
 
 </div>
 
@@ -206,34 +206,38 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
-Goed: C. Het hoogste niveau heeft de maatregel, wat hij dekt en de grens.
-Wie A kiest, noemt alleen de maatregel (niveau 1). Wie B kiest, legt uit waarom, maar geeft geen grens (nog steeds niveau 1). Wie D kiest, geeft geen keuze.
-Bij een fout antwoord laat ik de klas de rubric op het werkblad erbij pakken: maatregelen, niveau 1 tegenover niveau 3.
+Goed: C. Dat is niveau 2: de maatregel, wat hij dekt en de grens. Voor niveau 3 kies je ook drie soorten maatregelen en weeg je er één af tegen een alternatief.
+A en B zijn niveau 1: er staat geen grens bij. Wie D kiest, geeft geen keuze.
+Bij een fout antwoord pakt de klas de tabel "Hierop word je beoordeeld" erbij, rij 3.
 -->
 
 ---
 
 # Deel 1: ontwerp en dreigingen
 
-- Wat: scenario, schema, keuze, vier dreigingen
-- Hoe: tweetal; eerste twee minuten geen hulp
-- Hulp: eerst een ander tweetal, dan ik
-- Klaar? Begin aan stap 4
+- Doe stap 1, stap 2 en rij 1 van stap 3
+- Vast? Een hint, dan een ander tweetal
+- Klaar? Ga verder met stap 3
+
+Eerst twee minuten zonder hulp. Thuis: stap 5, 6 en de rest.
 
 <Timer :minuten="10" />
 
 <!--
 PRACTICUM DEEL 1 (0:18 tot 0:28). Mijlpaal 1 om 0:28.
-Ik zeg de zes punten, ook voor deel 2 en het afronden: wat (scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timers op de slides), hulp (een ander tweetal, dan ik), het werk (ik teken af bij M1 en M2; wat niet af is, is thuiswerk) en klaar (stap 4 of 6). Wie bij controle 3 of 4 onder de 80% zat, doet de eerste rij samen met mij.
+Ik zeg de zes punten, ook voor deel 2 en het afronden: wat (scenario, schema, keuze en de eerste dreiging; daarna de andere dreigingen, maatregelen en restrisico), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timers op de slides), hulp (eerst een hint achteraan op het werkblad, dan een ander tweetal, dan ik), het werk (ik teken af bij M1 en M2; wat niet af is, is thuiswerk) en klaar (in deel 1 stap 3, in deel 2 stap 6). Wie bij controle 3 of 4 onder de 80% zat, doet de eerste rij samen met mij.
 CONTROLE 4 (0:18 tot 0:20), schrijf-en-toon. Eerst alleen: "Schrijf op het wisbordje de eerste dreiging van jouw scenario in drie delen: plek, wat doet de aanvaller, welke eigenschap." Op mijn teken omhoog. Ik scan de bordjes: goed als de eigenschap past bij wat de aanvaller doet (lezen is vertrouwelijkheid, veranderen en vervalsen is integriteit, tegenhouden of platleggen is beschikbaarheid). Heeft minder dan 80% het goed, dan geef ik twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) en volgt nog een bordje.
 Dan gaan de wisbordjes weg en werken ze in tweetallen. Ik zeg: "Tekening eerst, dan de keuze, dan de dreigingen."
-Mijlpaal 1: ik teken af als het schema, de keuze (client-server, peer-to-peer of cloud) met één reden, en één dreiging helemaal kloppen (de tweede mag begonnen zijn). Ik stel één regelvraag aan elk van de twee: "Waarom kies je deze indeling?" of "Welke eigenschap raakt dit, en passief of actief?"
+Mijlpaal 1: teken af terwijl je rondloopt, vanaf 0:22. Het schema, de keuze met één reden en één dreiging kloppen helemaal.
+Stel één vraag per tweetal en wissel wie antwoordt: "Waarom kies je deze indeling?" of "Welke eigenschap raakt dit, en passief of actief?"
+Kom je niet aan een tweetal toe, kijk M1 dan na op het ingeleverde werk. Dat kost het tweetal geen punten.
 -->
 
 ---
 
 # Deel 2: maatregelen en wat er overblijft
 
+- Maak stap 3 af: havo vier, vwo vijf
 - Bij elke dreiging een maatregel en grens
 - Kies minstens twee soorten maatregelen
 - Schrijf het belangrijkste restrisico op
@@ -243,7 +247,9 @@ Mijlpaal 1: ik teken af als het schema, de keuze (client-server, peer-to-peer of
 <!--
 PRACTICUM DEEL 2 (0:28 tot 0:40). Mijlpaal 2 om 0:40.
 Tabel: dreiging, maatregel, welke laag, wat dekt het, wat niet. Soorten: TLS of VPN (L4.2), firewall (L4.2), hash met zout, tweede stap, updates of back-up (E2.3), versleuteling (E2.2).
-Mijlpaal 2: ik teken af als er minstens drie dreigingen met een maatregel en een grens staan (de vierde mag thuis), en het restrisico is begonnen. Regelvraag: "Wat blijft er over bij deze maatregel?" of "Waarom deze maatregel en niet een andere?"
+Mijlpaal 2: teken af terwijl je rondloopt, vanaf 0:32. Er staan minstens drie dreigingen met een maatregel en een grens (de vierde mag thuis), en het restrisico is begonnen.
+Stel één vraag per tweetal en wissel wie antwoordt: "Wat blijft er over bij deze maatregel?" of "Waarom deze maatregel en niet een andere?"
+Kom je niet aan een tweetal toe, kijk M2 dan na op het ingeleverde werk. Dat kost het tweetal geen punten.
 Wie klaar is: het hoofdstuk Netwerkkennis (route van een bezoeker: naam en resolver uit L2.2, koppen en routers uit L1.2 en L2.1, poort en protocol).
 Ik bewaak de tijd: bij 0:34 zeg ik "Je hebt minstens twee maatregelen" en bij 0:38 "Schrijf nu je restrisico".
 -->
@@ -269,9 +275,9 @@ Wat veel misgaat, en wat ik dan vraag: een maatregel zonder grens ("welke aanval
 # Wat neem je mee uit deze les?
 
 1. Welke indeling koos je, en waarom?
-2. Noem je zwaarste dreiging, met maatregel en grens
-3. Wat blijft er over?
-4. Wat moet je thuis nog doen?
+2. Noem je zwaarste dreiging, met maatregel en grens.
+3. Wat blijft er over na die maatregel?
+4. Hoeveel minuten werk heb je thuis nog, en wat?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Het briefje is ook mijn bewijs van wat vandaag is gedaan.
