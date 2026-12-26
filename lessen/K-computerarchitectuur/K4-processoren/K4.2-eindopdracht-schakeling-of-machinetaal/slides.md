@@ -9,11 +9,11 @@ layout: cover
 
 # Eindopdracht computerarchitectuur
 
-Een schakeling of een machinetaalprogramma
+Het werkt. Maar hoe bewijs je dat?
 
 <!--
 Les K4.2. Vorige les: K4.1 (waarom chips verschillen). Dit is de laatste les van het thema Computerarchitectuur.
-Klaarleggen: wisbordjes en stiften, werkblad K4.2 (één per leerling, met planblad en beoordeling), machine.py (voor de machinetaalopdrachten, op de plek waar leerlingen het kunnen ophalen), exit-tickets.
+Klaarleggen: wisbordjes en stiften, per tweetal een kladblaadje, werkblad K4.2 (één per leerling, met planblad en beoordeling, uitdelen op slide 5), machine.py (voor de machinetaalopdrachten, op de plek waar leerlingen het kunnen ophalen), exit-tickets.
 De les is een startles van 50 minuten. Het meeste werk gebeurt thuis: ongeveer 2 uur (havo) of 3 uur (vwo). Hoe zwaar het cijfer meetelt voor het schoolexamen staat in het PTA van de school; dat heb ik niet kunnen nakijken.
 -->
 
@@ -59,12 +59,14 @@ clicks: 0
 </div>
 </div>
 
+Schrijf met je buur op: wat kun je controleren? Welke krijgt het hoogste cijfer?
+
 <style>
 .twee { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; margin-top: 12px; font-size: 26px; line-height: 1.35; }
 </style>
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 1, in tweetallen, vier minuten. Dezelfde schakeling, twee verantwoordingen (1 en 2). De klas schrijft per verantwoording op: wat kan een lezer hierin controleren, en wat niet? En: welke zou je een hoger cijfer geven, en waarom?
+ONTDEKKEN (0:03 tot 0:08). Dit is werkblad opdracht 1, maar op een kladblaadje: het werkblad deel ik pas op slide 5 uit. In tweetallen, vier minuten. Dezelfde schakeling, twee verantwoordingen (1 en 2). De klas schrijft per verantwoording op: wat kan een lezer hierin controleren, en wat niet? En: welke zou je een hoger cijfer geven, en waarom?
 Ik zeg niets over een beoordelingsmodel. Ik loop rond en luister naar wat leerlingen noemen: "2 heeft getallen", "2 zegt waarom", "1 zegt alleen dat het werkt".
 Vragen die helpen: "Wat moet ik doen om 1 te geloven?" "Wat weet je na 2 dat je na 1 niet weet?"
 -->
@@ -89,14 +91,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: waarop je wordt beoordeeld
-- Kiezen: opdracht en plan met vier regels
-- Opschrijven: testwaarden met uitkomsten vooraf
+- Zeggen waarop je beoordeeld wordt
+- Een opdracht kiezen en een plan maken
+- Vooraf opschrijven wat je gaat testen
 
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria. Waarom dit ertoe doet: wie vooraf weet waarop hij wordt beoordeeld en wat hij gaat testen, bouwt anders en beter. En wie een plan heeft, haalt de deadline.
+DOELEN (0:10 tot 0:11). Nu deel ik het werkblad uit. Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria. Waarom dit ertoe doet: wie vooraf weet waarop hij wordt beoordeeld en wat hij gaat testen, bouwt anders en beter. En wie een plan heeft, haalt de deadline.
 Doel 1 controleer ik bij CONTROLE 2, doel 2 bij CONTROLE 4 (opdracht kiezen, plan), doel 3 bij CONTROLE 1 en 3. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -112,21 +114,23 @@ class: cols-2-slide
 
 **Schakeling**
 
-- Meerderheid van drie
-- Twee getallen vergelijken
-- Twee getallen optellen
+- A1 Meerderheid van drie
+- A2 Twee getallen vergelijken
+- A3 Twee getallen optellen
 
 </div>
 <div>
 
 **Machinetaal**
 
-- Kassa met drie producten
-- Vijf cellen omkeren
-- Minuten naar seconden
+- B1 Kassa met drie producten
+- B2 Vijf cellen omkeren
+- B3 Minuten naar seconden
 
 </div>
 </div>
+
+Kies er straks één. Havo: nummer 1 of 2. Vwo: 2 of 3.
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: je kiest één van de twee kanten, en je bouwt twee versies van hetzelfde ontwerp om ze te vergelijken.
@@ -206,6 +210,8 @@ clicks: 8
 
 <Meerderheid />
 
+Voorspel bij elke rij de uitgang.
+
 <!--
 VOORDOEN, hardop denken (0:20 tot 0:25). Eén klik per rij van de waarheidstabel. Vóór klik 1 zeg ik wat ik ga doen en laat ik de klas de uitkomst raden. Waarop de klas let: welke AND-poort 1 geeft. Na klik 4 legt een leerling uit waarom de uitgang 1 is.
 Vóór klik 1 zeg ik: "Dit is mijn ontwerp, versie 1: drie AND-poorten en twee OR-poorten, vijf poorten. De uitgang moet 1 zijn als minstens twee van de drie ingangen 1 zijn. Dat is mijn specificatie. Voordat ik de schakeling bouwde, schreef ik de tabel op: uitgang 1 bij 011, 101, 110 en 111, anders 0. De schakeling controleer ik tegen die tabel, rij voor rij."
@@ -254,15 +260,11 @@ clicks: 1
 
 # Schrijf op je wisbordje: opdracht en eerste test
 
-<div style="font-size: 26px; line-height: 1.5">
-
 Welke opdracht kies je?
 
 Welke ingangen of welke waarde test je eerst, en wat verwacht je?
 
-</div>
-
-<div v-click style="font-size: 24px; margin-top: 14px; color: var(--c-moss)">Voorbeeld A1: ingangen 1, 0, 1, uitgang 1. Voorbeeld B1: 2, 3, 4, scherm 25.</div>
+<p v-click>Voorbeeld A1: ingangen 1, 0, 1, uitgang 1. Voorbeeld B1: 2, 3, 4, scherm 25.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:30). Wij doen: iedereen schrijft opdracht en eerste test met verwachte uitkomst op het wisbordje en houdt het omhoog. Ik help met een vraag, niet met het antwoord ("Wat weet je nu al?"). Ik loop langs de bordjes en vraag bij elke twijfel: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?"
@@ -282,6 +284,8 @@ Wie nog geen keuze heeft, kiest de eerste van zijn kolom: A1 of B1. Overstappen 
 | 3 | Alles ingeleverd | datum op het werkblad |
 | 4 | Gesprek van 5 minuten | datum op het werkblad |
 
+Schrijf de drie data op je werkblad.
+
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:33). De planning. Havo ongeveer 2 uur thuis, vwo ongeveer 3 uur. Ik vul met de klas de data in voor mijlpaal 2, 3 en 4, in de agenda van de klas (de school bepaalt de data, dus ze staan er nog niet).
 "Plan terug vanaf de inleverdatum. Mijlpaal 2 is het halve werk: wie dan nog niets heeft, haalt mijlpaal 3 niet." Havo-advies: ontwerp 50 minuten, tests 20, vergelijking 20, verantwoording 25, controle 5 (samen 120). Vwo: ontwerp 70, tests 30, vergelijking 35, uitbreiding 25, verantwoording 30, controle 5 (samen 195, afgerond drie uur).
@@ -292,22 +296,18 @@ Mijlpaal 4: een gesprek van 5 minuten: ik wijs twee dingen in je werk aan en vra
 
 # Nu jij: maak je plan af
 
-- Wat: planblad, test vooraf, begin ontwerp
+- Planblad, test vooraf, begin van versie 1
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
-- Klaar? Ga verder met versie 1
+- Klaar? Doe opdracht 2
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Alleen of in een tweetal. Ik teken mijlpaal 1 af.
-
-</div>
+Thuis: bouwen, testen, vergelijken, uitleggen. Havo 2 uur, vwo 3.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (verder met versie 1). Ik zeg: begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
-Richttijd: planblad 4 minuten; test vooraf (waarheidstabel of testwaarden met uitkomsten) 4 minuten; eerste ontwerp beginnen 4 minuten. Wie klaar is, begint met bouwen (schakeling: formule en tekening; machinetaal: geheugenplan en woorden).
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (opdracht 2 op het werkblad). Ik zeg: begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
+Richttijd: planblad 4 minuten; test vooraf (waarheidstabel of testwaarden met uitkomsten) 4 minuten; eerste ontwerp beginnen 4 minuten. Wie klaar is, bouwt verder of doet opdracht 2 (extra).
 Vragen die ik stel: "Hoe weet je dat de uitkomst klopt?" "Wat is je tweede versie, en wat verandert daarin?" "Past dit in je uren?"
 Thuis: zie het werkblad. Geen computer nodig in de les; thuis is Python nodig voor de controle (schakeling) of machine.py (machinetaal).
 -->
@@ -318,7 +318,7 @@ Thuis: zie het werkblad. Geen computer nodig in de les; thuis is Python nodig vo
 
 1. Welke opdracht kies je, en waarom die?
 2. Je eerste test: invoer en verwachte uitkomst
-3. Mijlpaal 2: wanneer, en hoeveel uur?
+3. Wanneer is mijlpaal 2? Hoeveel uur plan je thuis?
 4. Wat snap je nog niet helemaal?
 
 <!--

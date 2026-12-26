@@ -2,9 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ontwerpt zelf iets, test het en legt met getallen uit wat je kiest.
+
 Je kiest een **schakeling** (met poorten) of een **machinetaalprogramma** (voor de oefenmachine). Je bouwt twee versies van hetzelfde ontwerp, test ze en vergelijkt ze met getallen. In een verantwoording leg je uit welke versie je kiest, en voor welk apparaat.
 
 ## Opdracht 1: vergelijk twee verantwoordingen
+
+Deed je dit al op een blaadje? Ga dan verder bij "De opdrachten".
 
 Werk samen met je buur. Twee leerlingen schreven een verantwoording bij dezelfde schakeling.
 
@@ -211,3 +215,26 @@ Cijfer = 1 + 9 × (punten : 100). Alles op niveau 2 is een 7,0. Hoe zwaar het ci
 | | | | |
 | | | | |
 | | | | |
+
+## Opdracht 2: fouten die een test niet ziet (extra)
+
+**a.** Maak een schakeling voor A1 die bij precies één rij fout gaat. Schrijf de formule en de rij op.
+
+.................................................................................................
+
+**b.** Iemand test zeven van de acht rijen. Kan hij denken dat jouw foute schakeling klopt? Leg uit.
+
+.................................................................................................
+
+**c.** Bestaat er een fout programma voor B1 dat toch goed gaat bij 1, 1, 1 en bij 0, 0, 0? Geef een voorbeeld.
+
+.................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek in beide teksten iets wat je kunt natellen.
+- **Opdracht 1, hint 2.** Kijk ook of de schrijver iets kiest en zegt waarom.
+- **Opdracht 2, hint 1.** Kijk naar de drie AND-poorten van versie 1. Wat als er één ontbreekt?
+- **Opdracht 2, hint 2.** Bij c: welke prijzen geven samen nog steeds 9?

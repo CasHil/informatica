@@ -184,6 +184,14 @@ Exit-ticket:
 3. (R) Doel 2. Een datum en een aantal uren (havo ongeveer 2 uur, vwo ongeveer 3 uur). Veelgemaakt: alleen de datum, of een aantal uren dat niet bij de route past.
 4. Eigen antwoord, zonder label.
 
+**Opdracht 2 (extra)**
+
+**a.** (I) Bijvoorbeeld (A AND B) OR (B AND C): de AND van A en C ontbreekt. Alleen rij 101 gaat fout.
+
+**b.** (I) Wie zeven rijen test, kan precies die ene rij overslaan. Dan lijkt de schakeling goed.
+
+**c.** (I) Elk programma met verwisselde prijzen, bijvoorbeeld 3b + 4d + 2k. Het geeft 9 bij 1, 1, 1 en 0 bij 0, 0, 0, maar 26 bij 2, 3, 4. Test dus ook met aantallen die van elkaar verschillen.
+
 ## Veelgemaakte fouten
 
 - De verwachte uitkomst uit het ontwerp halen in plaats van vooraf uitrekenen (dan test je niets).

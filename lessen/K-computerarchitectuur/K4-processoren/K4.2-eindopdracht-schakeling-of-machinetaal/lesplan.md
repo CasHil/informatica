@@ -33,8 +33,8 @@ De doelen komen pas op slide 5: de klas ziet eerst zelf wat een goede verantwoor
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag: er komt 910 op het scherm | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 en 4 | Toont twee verantwoordingen | Werkblad opdracht 1 in tweetallen |
-| 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
+| 0:03 | Ontdekken | 3 en 4 | Toont twee verantwoordingen | Vergelijkt ze op een blaadje, in tweetallen |
+| 0:10 | Leerdoelen | 5 | Noemt de drie doelen, deelt het werkblad uit | Luistert |
 | 0:11 | Uitleg: de opdrachten | 6 en 7 | Toont de zes opdrachten, wisbordvraag | Schrijft een letter op |
 | 0:15 | Uitleg: de beoordeling | 8 en 9 | Toont de zeven onderdelen, wisbordvraag | Schrijft een letter op |
 | 0:20 | Voordoen | 10 tot 12 | Test meerderheid van drie rij voor rij, toont een plan | Voorspelt de uitgang |
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, en
 - C: geeft de machine de schuld.
 - D: raadt.
 
-Heeft minder dan 80% het goed, laat dan slide 13 van K3.2 nog eens zien. Vraag daarna mondeling: "Wanneer geeft een AND-poort een 1?" Alleen als beide ingangen 1 zijn (K2.1). Dat heb je nodig op slide 10.
+Heeft minder dan 80% het goed, laat dan slide 13 van K3.2 (het vergeten hekje) nog eens zien. Vraag daarna mondeling: "Wanneer geeft een AND-poort een 1?" Alleen als beide ingangen 1 zijn (K2.1). Dat heb je nodig op slide 10.
 
 ## Uitleg in kleine stappen
 
@@ -68,7 +68,7 @@ Heeft minder dan 80% het goed, laat dan slide 13 van K3.2 nog eens zien. Vraag d
 
 **Slides 3 en 4, 7 minuten.** Zeg niets over een beoordelingsmodel.
 
-1. Tweetallen maken werkblad opdracht 1, vier minuten. Loop rond en luister naar zinnen als "2 heeft getallen" en "1 zegt alleen dat het werkt".
+1. Tweetallen doen opdracht 1 op een kladblaadje, vanaf de slide, vier minuten. Loop rond en luister naar zinnen als "2 heeft getallen" en "1 zegt alleen dat het werkt".
 2. Slide 4: een leerling zegt wat het tweetal vond. Vat samen: "Een goede verantwoording heeft getallen, een keuze en een reden. Daarop word je beoordeeld."
 3. Koppel het aan K4.1: de drie vragen (grens, werk, instructies) pas je vandaag toe op je eigen ontwerp.
 
@@ -117,17 +117,7 @@ De grens voor een 5,5 ligt bij 50 punten.
 
 **Slide 10, 5 minuten.** Meerderheid van drie, versie 1: drie AND-poorten en twee OR-poorten. Eén klik per rij van de tabel. De klas voorspelt bij elke klik de uitgang; na klik 4 legt een leerling uit waarom die 1 is.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De uitgang moet 1 zijn als minstens twee ingangen 1 zijn. Vóór het bouwen schreef ik de tabel op: 1 bij 011, 101, 110 en 111. Nu controleer ik de schakeling rij voor rij." |
-| 1 | "000: alle AND-poorten geven 0. Uitgang 0. Klopt." |
-| 2 en 3 | "001 en 010: maar één 1. Geen AND heeft twee enen. Uitgang 0. Klopt." |
-| 4 | "011: de AND van B en C geeft 1, dus de OR-poorten ook. Uitgang 1. Klopt met mijn tabel." |
-| 5 | "100: één 1, uitgang 0." |
-| 6 en 7 | "101 en 110: twee enen, uitgang 1." |
-| 8 | "111: uitgang 1." |
-
-Zeg daarna: "Acht rijen, en elke rij klopt. Versie 2 is (A AND B) OR (C AND (A OR B)): vier poorten, dezelfde tabel. De diepte is het grootste aantal poorten achter elkaar: bij allebei drie."
+De zinnen per klik staan in de notities.
 
 **Slide 11, 2 minuten.** Jouw planblad voor mijlpaal 1. "Ik begin met de test, niet met het bouwen. Dan weet ik wanneer ik klaar ben." Laat voor machinetaal B1 zien: 1, 1, 1 geeft 9; 0, 0, 0 geeft 0; 2, 3, 4 geeft 25. Twee versies: 12 instructies, en 10 met een tijdelijke cel.
 
@@ -171,7 +161,9 @@ De slide zegt wat de leerling doet: het planblad invullen, de test vooraf schrij
 
 Wie A2, A3 of B3 kiest, schrijft in de les de eerste 8 rijen of 3 testwaarden en maakt de rest thuis. Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan A1 of B1. Vraag tijdens het rondlopen: "Hoe weet je dat de uitkomst klopt?" en "Past dit in je uren?"
 
-**Thuis:** ongeveer 2 uur (havo) of 3 uur (vwo). Thuis heeft elke leerling Python nodig.
+Wie klaar is, bouwt verder of maakt opdracht 2 (extra).
+
+**Thuis:** ongeveer 2 uur (havo) of 3 uur (vwo). Thuis heeft elke leerling Python nodig. Wie thuis geen computer heeft, werkt op een schoolcomputer; spreek af wanneer.
 
 | Onderdeel | Havo | Vwo |
 | --- | --- | --- |
@@ -201,7 +193,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 - **Havo:** kiest uit A1, A2, B1 en B2. Twee versies; de verantwoording heeft zes regels (één pagina).
 - **Vwo:** kiest uit A2, A3, B2 en B3. Daarnaast een derde versie: zonder XOR (schakeling) of met een eigen instructie in `machine.py` en klokslagen (programma). De verantwoording heeft ook regel 7.
-- **Sneller klaar:** een eigen opdracht (goedgekeurd vóór mijlpaal 1), of een derde versie die zo klein of kort mogelijk is.
+- **Sneller klaar:** opdracht 2 (fouten die een test niet ziet), een eigen opdracht (goedgekeurd vóór mijlpaal 1), of een derde versie die zo klein of kort mogelijk is.
 - **Meer steun nodig:** kies A1 of B1, en maak eerst de tabel of de eerste twee testwaarden af voordat je bouwt.
 
 ## Misconcepties
@@ -219,7 +211,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling: opdrachten, planblad, mijlpalen, verantwoording, beoordeling en regels.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling: opdrachten, planblad, mijlpalen, verantwoording, beoordeling en regels. Deel het uit bij slide 5: het blad verklapt wat een goede verantwoording heeft.
+- Per tweetal een kladblaadje voor slide 3.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - `machine.py` in deze map: de oefenmachine van K3.2 met 32 cellen en een plek voor eigen instructies (`EXTRA`). Elke leerling met een machinetaalopdracht heeft het nodig. De meldingen komen uit het bestand zelf en hangen niet af van de Python-versie.
 - Het gesprek (mijlpaal 4) kost 5 minuten per leerling, bij een klas van 30 ruim twee uur. Plan het in de lessen na het inleveren.
