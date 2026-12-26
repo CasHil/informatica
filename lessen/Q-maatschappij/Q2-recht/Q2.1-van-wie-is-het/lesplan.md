@@ -1,4 +1,4 @@
-# Lesplan Q2.1: Van wie is het? Auteursrecht en licenties
+# Lesplan Q2.1: Auteursrecht en licenties: van wie is het?
 
 Een foto van internet in je werkstuk, een filmpje met bekende muziek, een getekende stripheld: mag dat zonder te vragen? De klas stemt en is het lang niet overal over eens. Met drie vragen komt er duidelijkheid. De leerlingen leren wat auteursrecht is, wat je mag met een Creative Commons-licentie en hoe je de maker netjes noemt als je zijn werk gebruikt.
 
@@ -10,8 +10,8 @@ Een foto van internet in je werkstuk, een filmpje met bekende muziek, een geteke
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.4 Voorspellen: wat doet deze techniek over tien jaar? (vwo: daarna Q1.5; die les eindigt met dezelfde vraag, van wie is wat je maakt) |
-| **Volgende les** | Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid |
+| **Vorige les** | Q1.4 De gevolgen van techniek voorspellen (vwo: daarna Q1.5; die les eindigt met dezelfde vraag, van wie is wat je maakt) |
+| **Volgende les** | Q2.2 Computercriminaliteit en aansprakelijkheid |
 | **Voorkennis** | een organisatie heeft een reden (grondslag) nodig voor persoonsgegevens, zoals een overeenkomst, een wet of toestemming ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)). Programmeren (Python, D1) is niet nodig; het programma-voorbeeld gaat over wat je met andermans code mag |
 
 **Voor de les.** Deze les staat op zichzelf; uit F3 komt alleen het woord toestemming. Computervredebreuk komt pas in Q2.2. De les is op papier, zonder computer; opdracht 5 (huiswerk) vraagt internet. Dit is uitleg van de hoofdregels, geen juridisch advies. voorbeeld.example is geen echte site.
@@ -47,7 +47,7 @@ Het langste stuk uitleg achter elkaar is het voordoen van de licentietabel op sl
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** "Een webwinkel bezorgt je pakje. Welke reden heeft ze voor je adres?" Bordjes tegelijk omhoog.
+**Slide 2, 2 minuten.** "Je bestelt iets. Waarom mag de winkel je adres gebruiken?" Bordjes tegelijk omhoog.
 
 - Goed: C, een overeenkomst: je hebt iets besteld.
 - A (toestemming): kan een reden zijn, maar hier is de bestelling de reden.
@@ -89,7 +89,7 @@ Vraag daarna, met een naamstokje: "Wat is het verschil tussen een bedoeld effect
 | 4 | "CC BY-NC-ND. ND betekent no derivatives: niet aanpassen. Delen mag, zoals het is en niet voor geld." |
 | 5 | "CC0. De maker geeft alle rechten op. Je hoeft de maker niet eens te noemen." |
 
-Slotzin: "Ik lees elke letter als een voorwaarde." Laat na klik 3 een leerling uitleggen waarom reclame bij NC niet mag.
+Slotzin: "Ik lees elke letter als een voorwaarde." Laat na klik 3 een leerling uitleggen waarom reclame bij NC niet mag. Vraag dan ook: "Mag je er T-shirts mee verkopen?" (nee)
 
 **Slide 15, 2 minuten.** De vermelding bij een foto met CC BY, één klik per regel: "Eerst de titel, tussen aanhalingstekens. Dan de maker: zonder naam kan niemand die vinden. Dan de bron: waar heb ik het gevonden? Tot slot de licentie: zo ziet de lezer dat het mag." Dit is de manier die Creative Commons aanraadt (TASL in het Engels).
 
@@ -117,7 +117,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af en laat alleen 2a tot en met d maken. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+**Slide 17, 11 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af en laat alleen 2a tot en met d maken. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Havo opdracht 4, dan 6. Vwo opdracht 6."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -127,6 +127,7 @@ Wat een fout antwoord betekent:
 | 3c | Waarom SA anders is dan BY | overslaan | in de les | 4 minuten |
 | 4 | Code van een ander hergebruiken | extra | in de les | 5 minuten |
 | 5 | Drie CC-afbeeldingen zoeken met vermelding (computer) | huiswerk | huiswerk | 15 minuten |
+| 6 (extra) | Gaan twee vrije licenties samen? | wie klaar is | wie klaar is | 6 minuten |
 
 Wie bij moment 4 een fout had, begint met jou aan opdracht 1. Vraag bij het rondlopen: "Hoe weet je dat het mag?"
 
@@ -148,7 +149,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (niet aanpassen … %), vraag 
 
 - **Havo:** de drie vragen bij eenvoudige situaties (opdracht 2a tot en met d), een licentie kiezen (3a en b) en de vermelding schrijven.
 - **Vwo:** situaties met software en werk in dienst (2e en 2f), uitleggen waarom SA anders is dan BY (3c), en opdracht 4: code onder de MIT-licentie hergebruiken. Bij werk in dienstverband is de werkgever meestal de maker (artikel 7 Auteurswet).
-- **Sneller klaar:** havo opdracht 4; daarna opdracht 5.
+- **Sneller klaar:** havo opdracht 4, daarna 6; vwo opdracht 6.
 - **Meer steun nodig:** opdracht 1 en de vier regels van slide 15.
 
 ## Misconcepties
@@ -167,7 +168,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (niet aanpassen … %), vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16: eerder verklapt het de ontdekking. De hints staan achteraan.
+- De voorwaarde van de MIT-licentie staat vertaald op het werkblad (bron: Open Source Initiative, https://opensource.org/license/mit).
+- Wie thuis geen computer heeft, maakt opdracht 5 op school.
 - Wisbordjes en stiften, losse blaadjes voor slide 4 (doel 1: eerst zelf voorspellen wat mag), briefjes voor het exit-ticket.
 - Slide 5 (dient doel 1) en slide 11 (dient doel 2) zijn animaties. Bedien ze in het venster dat de klas ziet.
 - Bronnen, stand 7 december 2026. Dit is geen juridisch advies; de les geeft de hoofdregels.
@@ -176,6 +179,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (niet aanpassen … %), vraag 
   - De zin "niet om je eigen werk mooier te maken" komt niet letterlijk uit de wet maar uit de UU-uitleg; gebruik hem als vuistregel, niet als wetsartikel (bron: Auteurswet, art. 15a, https://wetten.overheid.nl/BWBR0001886; Universiteit Utrecht, Auteursrechtinformatiepunt, uu.nl; geraadpleegd 2026-12-07).
   - Nummering en inhoud van artikel 15a (voorwaarden van het citaat), artikel 16b (kopie voor eigen gebruik; sinds Hof van Justitie EU, ACI Adam, 10 april 2014, C-435/12, moet de bron legaal zijn) en artikel 37 (70 jaar na overlijden) (bron: Auteurswet, https://wetten.overheid.nl/BWBR0001886, geraadpleegd 2026-12-07).
   - Artikel 38 lid 2 jo. lid 1 Auteurswet: voor een openbare instelling, vereniging, stichting of vennootschap als maker vervalt het auteursrecht 70 jaar na 1 januari van het jaar volgend op de eerste rechtmatige openbaarmaking, tenzij de natuurlijke persoon die het werk maakte als zodanig is aangeduid (bron: Auteurswet, art. 38 lid 1 en 2, https://wetten.overheid.nl/BWBR0001886, geraadpleegd 2026-12-07).
+  - Opdracht 6: een werk met ShareAlike mag je alleen combineren met werk onder dezelfde of een minder strenge licentie (bron: University of York, Creative Commons, Compatibility, https://subjectguides.york.ac.uk/creative-commons/compatibility, geraadpleegd 2026-12-26).
   - CC-licenties van versie 4.0 zijn de actuele versie (bron: Creative Commons, About CC Licenses, https://creativecommons.org/licenses/, geraadpleegd 2026-12-07).
   - Programmacode zonder licentie is niet vrij te gebruiken, volgens de regel "alle rechten voorbehouden" (bron: GitHub Docs, Licensing a repository, https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository, geraadpleegd 2026-12-07).
 - Geen foutmeldingen in deze les; geen Python.
