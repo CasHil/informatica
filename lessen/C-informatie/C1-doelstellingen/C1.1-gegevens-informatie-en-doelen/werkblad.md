@@ -28,9 +28,9 @@ Schrijf bij elke persoon één werkwoord: wat doet die persoon met de rijen?
 | De boekhouder | Dit moet ik na een jaar nog kunnen nakijken. | |
 | De kassa | Ik heb 3 kaasbroodjes. Wat doe ik als ze op zijn? | |
 
-> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt de rij of rijen op die je nodig hebt. **Samenvatten**: je telt of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
-
 <div style="page-break-before: always"></div>
+
+> **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt de rij of rijen op die je nodig hebt. **Samenvatten**: je telt of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
 
 ## Opdracht 2: welk doel hoort bij de zin?
 
@@ -47,13 +47,15 @@ Schrijf bij elke zin het doel.
 
 ## Opdracht 3: gegevens of informatie?
 
+Noor vraagt aan de kassa: "Hoe laat kocht ik thee?" Regel 5 is het antwoord van de kassa.
+
 | regel | gegevens | informatie | de vraag erbij |
 | --- | --- | --- | --- |
 | 1. `4B  7,5  Sam` | | | |
 | 2. Sam heeft voor wiskunde een 7,5. | | | |
 | 3. `ma 30, di 50, wo 20, do 80, vr 60, za 50` (minuten sport van Sam) | | | |
 | 4. Het gemiddelde van de toets is 4,8. Dat is een onvoldoende. | | | |
-| 5. Noor vraagt hoe laat ze thee kocht. De kassa toont: `10:15` | | | |
+| 5. `10:15` | | | |
 
 **a.** Zet bij elke regel een kruisje: gegevens of informatie?
 
@@ -124,13 +126,12 @@ Een thermostaat doet steeds opnieuw vier dingen: hij meet de temperatuur, hij ve
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Welke rijen heeft deze persoon nodig? Wat doet die ermee?
 - **Opdracht 2, hint 1.** Blijft er iets staan, zoek je iets op, tel je iets, of gebeurt er vanzelf iets?
-- **Opdracht 3, hint 1.** Kun je bij de regel een vraag bedenken die hij helemaal beantwoordt? Staat er niet bij waar het over gaat, dan lukt dat niet.
-- **Opdracht 3, hint 2.** Bij c: bedenk iets wat Sam over zijn week wil weten, bijvoorbeeld over de drukste dag.
+- **Opdracht 3, hint 1.** Moet je zelf nog zoeken, rekenen of raden wat er bedoeld wordt? Dan zijn het gegevens. Krijgt iemand meteen antwoord op zijn vraag? Dan is het informatie.
+- **Opdracht 3, hint 2.** Bij c: wat zou Sam zelf over zijn week willen weten?
 - **Opdracht 4, hint 1.** Bij a: kijk per fiets of 13:00 tussen binnen en weg valt.
 - **Opdracht 4, hint 2.** Bij c: tel na elke binnenkomst hoeveel fietsen er staan. Ging er intussen een weg?
 - **Opdracht 5, hint 1.** Vraag bij elke stap: wordt er iets bewaard, opgezocht, geteld of vergeleken, of in gang gezet?
 - **Opdracht 5, hint 2.** Bij d: welke vraag kan de thermostaat met die meting beantwoorden?
 - **Opdracht 6, hint 1.** Denk aan wat je op een dag in de app doet. Neem per doel één ding.
-- **Opdracht 6, hint 2.** Bij b: denk aan een bericht versturen of een foto bijsnijden.
+- **Opdracht 6, hint 2.** Bij b: loop na wat je vandaag in de app deed. Bij welke handeling twijfel je over het doel?
