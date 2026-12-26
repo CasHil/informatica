@@ -138,6 +138,10 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 
 **c.** (I) Python laat het toe (in het voorbeeld werkt het nog, omdat `logica.py` de functies van `scherm.py` niet gebruikt bij het inladen), maar de logica hangt dan af van het scherm. Je kunt `logica.py` niet testen of hergebruiken zonder het scherm; als je later een ander scherm maakt (bijvoorbeeld een webpagina), moet je ook de logica veranderen. En bij `from scherm import ...` in beide bestanden krijg je een foutmelding over een circulaire import. Elk antwoord dat "testen" of "ander scherm" noemt, is goed.
 
+## Extra: groen, maar toch kapot?
+
+(I) Ja. De tests van opdracht 6 roepen alleen `percentage` aan. Haal je in `scherm.py` `+ "%"` weg, of print je `s["aanwezig"]` in plaats van het percentage, dan slagen ze nog. De gebruiker ziet `Mila 80` of `Mila 8`. Controleren: iemand leest het scherm naast het criterium, zoals in opdracht 7.
+
 ## Exit-ticket
 
 1. (T2) Doel 1. Eén eis (bijvoorbeeld M1), de onderdelen die hij raakt (scherm, logica, gegevens) en wat nog voorlopig is. Veelgemaakte fouten: "de logica" (een onderdeel) of "alle moet-eisen" (te breed).

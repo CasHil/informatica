@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject P.
 layout: cover
 ---
 
-# Bouwronde 1
+# De kern bouwen
 
-De kern van je product
+Negen vakjes, drie rondes. Waar begin je?
 
 <!--
 Les P.5. Vorige les: samenwerken, taken en versiebeheer (P.4). Volgende les: bouwronde 2, verder bouwen en testen (P.6).
@@ -39,7 +39,7 @@ Brug: "Jullie bord ligt klaar. Vandaag begint het bouwen. De vraag is: waar begi
 
 <DunneLijn modus="vraag" />
 
-Elk vakje is werk van één persoon in één les.
+Een vakje is één persoon, één les. Kies bij opdracht 1.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). In dit spel heeft de groep drie rondes en negen vakjes: drie eisen en drie onderdelen. In ronde 1 passen er drie. (Het echte project heeft vier bouwrondes; het spel is kleiner.)
@@ -84,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: de dunste lijn van je product
-- Beoordelen: is de kern klaar, en waarom?
-- Opstellen: een stand-up in drie zinnen
+- Aanwijzen wat je als eerste bouwt
+- Zeggen of die kern echt klaar is
+- In drie zinnen je werk melden
 
 </Stagger>
 
@@ -264,16 +264,12 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en schrijven we sam
 
 # Deel 1: stand-up, delen en geraamte
 
-1. Doe de stand-up (twee minuten)
-2. Zet het delen van versies op
-3. Bouw samen het geraamte
+1. Opdracht 2: stand-up, twee minuten
+2. Opdracht 3 en 4: lijn kiezen, delen
+3. Opdracht 5: bouw samen het geraamte
 4. Leg vast, deel en haal op
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Vast? Eerst je groep, dan ik.
-
-</div>
 
 <Timer :minuten="14" />
 
@@ -295,7 +291,7 @@ Ik teken nog niets af: dat komt om 0:46.
 
 1. Iedereen legt vast en deelt
 2. Eén persoon haalt alles op
-3. Die persoon voert de lijn uit
+3. Die persoon voert `hoofd.py` uit
 
 <!--
 INTEGRATIE (0:29 tot 0:32). Eén nieuw idee: er is een vast moment waarop alle stukken samenkomen. Niet pas aan het einde.
@@ -311,19 +307,15 @@ Wie zijn taak al af heeft, begint aan de volgende taak op het bord. Eigen bestan
 1. Opdracht 6 en 7, vwo ook 8
 2. Eerste twee minuten: geen hulp
 3. Vast? Eerst je groep, dan ik
-4. Klaar? Volgende taak van het bord
+4. Klaar? Doe de extra onderaan
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Kern af? Steek je hand op. Ik kijk mee.
-
-</div>
+Kern af? Hand omhoog. Thuis: je taak, bord, stand-up en logboek.
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad opdracht 6 (tien minuten) en 7 (vier minuten), vwo ook opdracht 8.
-Ik zeg de zes punten: wat (opdracht 6 en 7, vwo ook 8), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs het bord en teken de kern af) en klaar (de volgende taak van het bord).
+Ik zeg de zes punten: wat (opdracht 6 en 7, vwo ook 8), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs het bord en teken de kern af) en klaar (de volgende taak van het bord of de extra opdracht).
 De leerlingen maken hun eigen taak echt, één tegelijk. Test los, leg vast, deel. Haal op voordat je begint.
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Ik loop eerst langs de groepen waarvan de kaarten in P.4 geen klaar-als hadden. Ik geef geen code. Ik wijs naar de functiekaart of naar het klaar-als.

@@ -81,7 +81,7 @@ Conflicten samenvoegen en vertakkingen horen niet bij deze les. Krijgt een groep
 3. Vraag voor klik 4: "Wanneer wil je horen dat je het verkeerd begrepen hebt, na ronde 1 of na ronde 3?" Een leerling legt het verschil uit.
 4. Slide 5: "Bouw eerst één eis door alle onderdelen." Dat heet de dunste lijn.
 
-**Verbinding:** het geraamte is "eerst het geraamte" uit D1.19, nu met een groep, en de kern-test is het acceptatiecriterium uit P.2 (slide 7).
+**Verbinding:** het geraamte is "eerst het geraamte" uit D1.19 (een programma opdelen in functies), nu met een groep, en de kern-test is het acceptatiecriterium uit P.2 (slide 7).
 
 ## Voordoen (hardop denken)
 
@@ -170,7 +170,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 | "Mijn deel werkt, de rest niet" | "Heb je alles opgehaald voordat je het uitvoerde?" |
 | Delen wordt geweigerd | "Heb je eerst opgehaald?" |
 
-**Huiswerk** (10 tot 15 minuten): de eigen taak afmaken, het bord bijwerken, de stand-up voor P.6 opschrijven en het logboek invullen. Vwo ook opdracht 8 als die niet af is.
+**Huiswerk** (10 tot 15 minuten): de eigen taak afmaken, het bord bijwerken, de stand-up voor P.6 opschrijven en het logboek invullen. Vwo ook opdracht 8 als die niet af is. Zonder computer: de functie op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -189,7 +189,7 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 
 - **Havo:** de dunste lijn met het voorbeeld op het werkblad als model, en een test voor de eigen functie.
 - **Vwo:** daarnaast opdracht 8: scherm roept logica aan, logica leest gegevens, nooit andersom.
-- **Sneller klaar:** de volgende taak van het bord met een voorlopige versie, of een tweede test met een randgeval.
+- **Sneller klaar:** de volgende taak van het bord, of de extra opdracht: groen maar toch kapot.
 - **Meer steun nodig:** kopieer eerst het geraamte van het werkblad en pas de namen aan.
 
 ## Misconcepties
