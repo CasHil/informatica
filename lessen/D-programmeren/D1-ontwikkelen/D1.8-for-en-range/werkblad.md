@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je laat de computer iets een vast aantal keer doen, met minder regels dan eerst.
 
-> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: wil je tot en met 10, dan is de stop 11.
+> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: wil je bij stap 1 tot en met 10, dan is de stop 11.
 
 ```python
 for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7
@@ -19,7 +19,7 @@ for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7
 
 Weet je vooraf hoe vaak? Dan `for`. Moet het doorgaan tot er iets gebeurt? Dan `while`.
 
-## Opdracht 1: schrijf de tellus als for-lus
+## Opdracht 1: schrijf de while-lus als for-lus
 
 Schrijf eerst de start, de stop en de stap op. Schrijf daarna de lus met `for`. Lus a doen we samen, lus b doe je met je buur en lus c alleen.
 
@@ -84,7 +84,7 @@ met `for`: ....................................................
 
 ## Opdracht 3: print de tafel van 7
 
-**a.** Dit programma moet de tafel van 7 printen, van `1 x 7 = 7` tot en met `10 x 7 = 70`. Vul de range in. Typ het programma daarna over en test het.
+**a.** Dit programma moet de tafel van 7 printen, van `1 x 7 = 7` tot en met `10 x 7 = 70`. Vul de range in. Typ het programma daarna over en test het. Let op: de 7 staat er twee keer, ook in de tekst.
 
 ```python
 for i in range(......):
