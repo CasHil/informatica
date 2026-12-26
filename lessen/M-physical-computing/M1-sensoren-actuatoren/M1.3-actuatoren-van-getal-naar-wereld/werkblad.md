@@ -40,7 +40,7 @@ sleep(2000)
 pin1.write_digital(0)
 ```
 
-**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit en vergelijk.
+**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit in de simulatie en vergelijk.
 
 ......................................................
 
@@ -82,7 +82,9 @@ pin1.write_digital(0)
 | --- | --- | --- | --- | --- |
 | **dimmer(licht)** | | | | |
 
-**c.** Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het: leg op de micro:bit je hand op het display, of verander in de simulatie `sim.wereld.licht`.
+**c.** Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het. Op de micro:bit zet je er `print(dimmer(licht))` bij en leg je je hand op het display. In de simulatie zet je `sim.wereld.licht = 51` in `start.py`, onder `except ImportError:`.
+
+Dit zie ik: ......................................................
 
 ## Opdracht 5: een nachtlamp (havo)
 
@@ -148,5 +150,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Gebruik eerst de formule uit opdracht 3 voor 80.
 - **Opdracht 5, hint 2.** Schrijf een `if` die `licht` vergelijkt met de grens. Wat geef je terug in elk geval?
 - **Opdracht 6, hint 1.** Schrijf de eerste vier getallen van de lus op. Hoe gaat de rij verder?
-- **Opdracht 6, hint 2.** Bij d: welke stapgrootte komt vanaf 0 precies op 1023 uit?
+- **Opdracht 6, hint 2.** Bij d: welk derde getal in `range` komt vanaf 0 precies op 1023 uit?
 - **Opdracht 6, hint 3.** Bij e: denk aan de demo. Welke standen kent de lamp?

@@ -29,7 +29,7 @@
       },
       {
         "vraag": "Wat gebeurt er bij 0% en bij 100%?",
-        "antwoord": "Bij 0% is het signaal altijd laag: de lamp is bijna uit. Bij 100% is het altijd hoog: de lamp brandt vol."
+        "antwoord": "Bij 0% is het signaal altijd laag: de lamp is uit. Bij 100% is het altijd hoog: de lamp brandt vol."
       }
     ],
     "kern": "Een lamp die alleen aan of uit kan, dim je door hem heel snel aan en uit te zetten. De inschakelduur bepaalt hoe fel hij lijkt."

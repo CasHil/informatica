@@ -115,7 +115,7 @@ pin1.write_digital(0)
 ```
 
 <!--
-UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een pin is ook een actuator-ingang. Een 1 zet hem aan, een 0 zet hem uit.
+UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: op een pin sluit je een actuator aan. Een 1 zet hem aan, een 0 zet hem uit.
 Klik 0: "Dit zijn drie opdrachten, van boven naar beneden."
 Klik 1: "write_digital(1): pin1 aan. Digitaal, net als de knop in M1.2: twee waarden."
 Klik 2: "sleep(2000): twee seconden wachten. De pin blijft intussen aan: een pin onthoudt zijn stand tot je hem verandert."
@@ -263,8 +263,8 @@ class: cols-2-slide
 **Bouw de dimmer**
 
 1. Open `start.py` (van je docent)
-2. Zet eronder de vier regels in `while True`, met `sleep(200)`
-3. Start het programma
+2. Typ eronder de regels van opdracht 1
+3. Zet ze in `while True`, met `sleep(200)`, en start
 4. Verander het licht (hand erop, of de simulatie)
 
 </div>
@@ -291,11 +291,11 @@ Ik ga pas verder als ongeveer 80% het goed heeft.
 # Werk nu zelf verder
 
 - Maak opdracht 1 tot en met 4
-- De eerste twee minuten zonder hulp
-- Vast? Hint, dan buur, dan ik
-- Thuis havo: 5. Thuis vwo: 6
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+- Nog vast? Vraag je buur, dan mij
 
-Klaar? Begin vast aan je huiswerk.
+Thuis havo: 5. Thuis vwo: 6. Klaar? Begin daaraan.
 
 <Timer :minuten="10" />
 

@@ -174,5 +174,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. Een ledje met voorschakelweerstand en krokodillenklemmen op pin1 en GND is een mooi extra, maar niet nodig.
 - Slide 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- `write_digital` en `write_analog` (0 tot en met 1023). Flikkert een ledje, probeer dan `pin1.set_analog_period(1)`. Gebruik bij een ledje altijd een weerstand; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-26).
+- `write_analog` neemt een getal van 0 tot en met 1023. Flikkert een ledje, probeer dan `pin1.set_analog_period(1)`. Gebruik bij een ledje altijd een weerstand; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-26).
 - Computers met Python (of python.microbit.org).
