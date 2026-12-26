@@ -97,7 +97,7 @@ clicks: 4
 
 # Het zweefvliegtuig
 
-<LifeSpoor :rijen="7" :kolommen="7" :cel="52" />
+<LifeSpoor :rijen="7" :kolommen="7" :cel="48" />
 
 <!--
 ONTDEKKEN (0:10 tot 0:12). Eén klik per generatie. De stippelrand laat zien welke cel in de vorige generatie nog leefde.
