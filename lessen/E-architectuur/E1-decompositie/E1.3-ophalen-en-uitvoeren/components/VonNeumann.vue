@@ -31,7 +31,7 @@ const TEKSTEN = [
   'De besturing van de processor haalt de volgende opdracht op uit het geheugen, via de bus. Ze bepaalt wat er daarna gebeurt.',
   'De rekeneenheid rekent met een getal dat ook uit het geheugen komt, via dezelfde bus. De uitkomst gaat langs dezelfde weg terug.',
   'Wat je typt (invoer) komt via de bus in het geheugen. Wat het scherm laat zien (uitvoer) wordt uit het geheugen gehaald.',
-  'Opdrachten en gegevens gebruiken samen één bus, dus ze moeten om beurten. De processor wacht dan op het geheugen. Dat knelpunt heet de Von Neumann-bottleneck.',
+  'Opdrachten en gegevens gaan om beurten over één bus. Daardoor wacht de processor soms: de Von Neumann-bottleneck.',
 ]
 const tekst = computed(() => TEKSTEN[stap.value])
 
@@ -92,8 +92,8 @@ const celAan = (i: number) => (stap.value === 2 && i === 0) || (stap.value === 3
 .vn-leg { display: grid; grid-template-columns: 3fr 3fr; gap: 4px; margin-top: 6px; font-size: 15px; opacity: 0; transition: opacity 400ms ease; }
 .vn-leg.is-zichtbaar { opacity: 1; }
 .vn-leg span { text-align: center; }
-.vn-in { left: 90px; top: 248px; width: 220px; height: 54px; padding: 6px 14px; font-size: 20px; font-weight: 800; color: var(--c-forest); display: flex; flex-direction: column; }
-.vn-uit { left: 400px; top: 248px; width: 220px; height: 54px; padding: 6px 14px; font-size: 20px; font-weight: 800; color: var(--c-forest); display: flex; flex-direction: column; }
+.vn-in { left: 90px; top: 248px; width: 220px; height: 62px; padding: 6px 14px; font-size: 20px; font-weight: 800; color: var(--c-forest); display: flex; flex-direction: column; }
+.vn-uit { left: 400px; top: 248px; width: 220px; height: 62px; padding: 6px 14px; font-size: 20px; font-weight: 800; color: var(--c-forest); display: flex; flex-direction: column; }
 .vn-bus { position: absolute; left: 10px; top: 186px; width: 860px; height: 18px; border-radius: 9px; background: var(--c-moss); transition: background-color 300ms ease; display: flex; align-items: center; justify-content: center; }
 .vn-bus b { font-size: 14px; color: var(--c-cream); letter-spacing: 0.1em; }
 .vn-bus.is-aan { background: #a4262c; }

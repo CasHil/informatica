@@ -54,9 +54,9 @@ const pijl2 = computed(() => stap.value === 5)
         <b>Gegevensbestanden</b><span>op de opslag</span>
       </div>
 
-      <div class="db-pijl" :class="{ 'is-aan': pijlOmlaag(0) || pijlOmhoog(0) }" style="top: 90px; left: 392px">{{ stap === 4 ? '↑' : '↓' }}</div>
-      <div class="db-pijl" :class="{ 'is-aan': stap === 3 || stap === 4 }" style="top: 196px; left: 392px">{{ stap === 4 ? '↑' : '↓' }}</div>
-      <div class="db-pijl db-pijl2" :class="{ 'is-zichtbaar': pijl2, 'is-aan': pijl2 }" style="top: 90px; left: 692px">↕</div>
+      <div class="db-pijl" :class="{ 'is-aan': pijlOmlaag(0) || pijlOmhoog(0) }" style="top: 99px; left: 392px">{{ stap === 4 ? '↑' : '↓' }}</div>
+      <div class="db-pijl" :class="{ 'is-aan': stap === 3 || stap === 4 }" style="top: 205px; left: 392px">{{ stap === 4 ? '↑' : '↓' }}</div>
+      <div class="db-pijl db-pijl2" :class="{ 'is-zichtbaar': pijl2, 'is-aan': pijl2 }" style="top: 99px; left: 692px">↕</div>
     </div>
     <p class="db-tekst">{{ tekst }}</p>
   </div>
@@ -70,10 +70,10 @@ const pijl2 = computed(() => stap.value === 5)
 .db-doos b { font-size: 20px; font-weight: 800; color: var(--c-forest); }
 .db-doos span { font-size: 15px; }
 .db-doos .db-sql { font-family: ui-monospace, Menlo, monospace; font-size: 14px; font-weight: 700; }
-.db-doos.is-aan { box-shadow: 0 0 0 4px #fffdf6, 0 0 0 7px #d62828; }
+.db-doos.is-aan { box-shadow: 0 0 0 2px #fffdf6, 0 0 0 5px #d62828; }
 .db-app2 { width: 300px; opacity: 0; }
 .db-app2.is-zichtbaar { opacity: 1; }
-.db-pijl { position: absolute; width: 36px; text-align: center; font-size: 30px; font-weight: 800; line-height: 1; color: #5F5D84; transition: color 300ms ease; }
+.db-pijl { position: absolute; width: 36px; text-align: center; font-size: 24px; font-weight: 800; line-height: 1; color: #5F5D84; transition: color 300ms ease; }
 .db-pijl.is-aan { color: #d62828; }
 .db-pijl2 { opacity: 0; }
 .db-pijl2.is-zichtbaar { opacity: 1; }
