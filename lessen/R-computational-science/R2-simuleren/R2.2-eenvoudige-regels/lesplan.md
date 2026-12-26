@@ -150,7 +150,7 @@ Werk de eerste minuten met wie bij controle 3, 4 of 6 fout zat aan de T. Vraag t
 
 1. Een levende cel heeft één levende buur. Wat wordt hij? (doel 1, antwoord dood)
 2. Welke rij en kolom is `rooster[2][4]`? (doel 2, antwoord rij 2, kolom 4: de derde rij en de vijfde kolom)
-3. Waar komt de beweging van het zweefvliegtuig vandaan? (doel 3, antwoord: uit het samenspel van veel cellen; geen regel gaat over bewegen)
+3. Welke regel laat het zweefvliegtuig bewegen? Leg uit. (doel 3, antwoord: geen enkele regel gaat over bewegen; het komt uit het samenspel van veel cellen)
 4. Wat snap je nog niet?
 
 Na de les: vraag 1: dood … %, blijft levend … %. Vraag 2: goed … %, verwisseld … %, vanaf 1 geteld … %. Vraag 3: samenspel … %, een regel of toeval … %. Heeft minder dan 80% vraag 2 goed, laat dan aan het begin van R2.3 op het bord zien dat een index bij 0 begint.

@@ -295,7 +295,7 @@ Ik loop eerst langs wie bij controle 3 of 4 twijfelde.
 
 1. Een levende cel heeft één levende buur. Wat wordt hij?
 2. Welke rij en kolom is rooster[2][4]?
-3. Waar komt de beweging van het zweefvliegtuig vandaan?
+3. Welke regel laat het zweefvliegtuig bewegen? Leg uit.
 4. Wat snap je nog niet?
 
 <!--
