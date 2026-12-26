@@ -90,5 +90,5 @@ Veelgemaakte fout: 7, 10, 13 (de kassa vergeten).
 
 1. (R) Doel 1. Een model is een nagebouwd stukje werkelijkheid met alleen wat je vraag nodig heeft. Een aanname is een van de vier: elk jaar precies 20% groei; elk jaar precies 40 vangst; altijd genoeg eten en ruimte; ziekte en weer doen niet mee. Veelgemaakte antwoorden: "een kleine versie van de werkelijkheid" (een maquette) en "150 vissen" (dat is een instelling, geen aanname).
 2. (T1) Doel 2. 100 + 0,5 × 100 − 40 = 110. Veelgemaakte antwoorden: 150 (de vangst vergeten) en 60 (de groei vergeten).
-3. (T1) Doel 3. Regel 2: `groei = 0.1`. Veelgemaakte antwoorden: regel 3 (de vangst) en regel 6 (de stap zelf).
+3. (T1) Doel 3. `groei = 0.1` (dat is regel 2). Veelgemaakte antwoorden: regel 3 (de vangst) en regel 6 (de stap zelf).
 4. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van R1.2.

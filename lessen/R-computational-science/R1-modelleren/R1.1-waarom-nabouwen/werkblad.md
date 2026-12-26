@@ -130,7 +130,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Reken de groei uit met het aantal van het jaar ervoor.
 - **Opdracht 3, hint 2.** Jaar 1 begint zo: 0,2 × 100.
 - **Opdracht 4, hint 1.** Hoeveel vissen komen er in één jaar bij als je er 100 hebt?
-- **Opdracht 4, hint 2.** Vergelijk wat erbij komt met wat eraf gaat.
+- **Opdracht 4, hint 2.** Reken bij 150 vissen uit hoeveel er in één jaar bijkomen. Kijk dan naar de vangst.
 - **Opdracht 5, hint 1.** Krijg je een foutmelding? Kijk naar de dubbele punt en het inspringen.
 - **Opdracht 6, hint 1.** Lees de twee nieuwe regels hardop. Wat gebeurt er als er meer dan 300 vissen zijn?
 - **Opdracht 7, hint 1.** Denk aan iets wat te lang duurt, te duur is of niet terug te draaien is.

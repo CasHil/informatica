@@ -211,7 +211,7 @@ Bij klik 1 tot 4: vier vakjes, het begin en de instellingen. Bij klik 5 tot 8: d
 Klik 1: "Ik maak een vakje vissen en zet er 150 in." Klik 2: "De groei is 0,2, dat is 20%." Klik 3: "We vangen 40 per jaar." Klik 4: "Ik tel de jaren en begin bij 0."
 Klik 5: "Zijn er nog vissen en is het nog geen jaar 20? Ja." Klik 6: "150 plus 0,2 keer 150, min 40. Dat is 140." Klik 7: "Een jaar verder." Klik 8: "Laat jaar en aantal zien: 1 en 140."
 Klik 10: "Dezelfde regel, nu vanaf 140: dat geeft 128." Klik 13: "Bij jaar 8 is vissen niet meer groter dan 0. De lus stopt."
-Bij klik 9 tot 12: de tweede ronde, en de klas zegt mee. Ik vraag: "Welke regel is steeds hetzelfde, welk getal steeds anders?" Regel 6, en vissen.
+Bij klik 9 tot 12: de tweede ronde, en de klas zegt mee.
 Bij klik 13: de rest in één keer. De computer rekent 8 jaar in een oogwenk. In Python staat in het geheugen 140.0 (een kommagetal, D1.3); round() maakt er in de uitvoer 140 van. De -15 is de som die doorloopt: de vijver is leeg. Het geheugen toont op de slide -14.99; Python zelf bewaart meer cijfers.
 Wat ik nog niet uitleg: waarom de lus bij 20 jaar stopt (veiligheid, zodat hij niet eindeloos draait) en hoe je er een grafiek van maakt.
 -->
@@ -420,12 +420,12 @@ Wie klaar is, doet opdracht 7.
 
 1. Wat is een model? Noem één aanname
 2. 100 vissen, groei 0,5, vangst 40. Hoeveel na jaar 1?
-3. Welke regel verander je voor groei 10%?
+3. De groei wordt 10%. Wat verander je in het programma?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
-Antwoorden: 1. een nagebouwd stukje werkelijkheid met alleen wat je vraag nodig heeft, plus een van de vier aannames (precies 20%, precies 40, genoeg eten en ruimte, geen ziekte of weer). 2. 100 + 50 - 40 = 110. 3. Regel 2 (groei = 0.1).
+Antwoorden: 1. een nagebouwd stukje werkelijkheid met alleen wat je vraag nodig heeft, plus een van de vier aannames (precies 20%, precies 40, genoeg eten en ruimte, geen ziekte of weer). 2. 100 + 50 - 40 = 110. 3. groei = 0.1 (dat is regel 2).
 Doel 1 is vraag 1, doel 2 vraag 2, doel 3 vraag 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan reken ik aan het begin van R1.2 eerst één vijverronde op het bord voor.
 -->
 

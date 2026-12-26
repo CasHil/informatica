@@ -95,7 +95,7 @@ Helpende vragen: "Waar begin je bij het volgende jaar?" en "Welke som is steeds 
 
 De zinnen per klik staan in de notities.
 
-Vraag na klik 12: "Welke regel is steeds hetzelfde, en welk getal steeds anders?" Regel 6, en vissen. Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.
+Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.
 
 **Slide 11, 1 minuut.** Het woord simulatie. "Waarom zou je nabouwen? In het echt duurt het te lang, is het te duur of kun je het niet terugdraaien. En je probeert snel veel varianten." Zeg erbij: een simulatie is zo goed als haar aannames. Vraag op het wisbordje: "Een dokter test een nieuw medicijn op echte patiënten. Is dat een simulatie, ja of nee?" (controle 3).
 
@@ -156,7 +156,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2: "Hoeveel
 
 1. Wat is een model? Noem één aanname van het vijvermodel. (doel 1)
 2. 100 vissen, groei 0,5, vangst 40. Hoeveel vissen na jaar 1? (doel 2, antwoord 110)
-3. Welke regel verander je voor groei 10%? (doel 3, antwoord regel 2)
+3. De groei wordt 10%. Wat verander je in het programma? (doel 3, antwoord `groei = 0.1`, dat is regel 2)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 60 … % (groei vergeten), anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, reken dan aan het begin van R1.2 eerst één vijverjaar voor op het bord.
