@@ -76,7 +76,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Bij klik 1: het streepje tussen model A en elke meting, met het verschil erbij (model min meting). Bij klik 2: hetzelfde voor model B.
-Na klik 2 vraag ik de tweetallen, 30 seconden lang: "Je hebt nu twaalf getallen per model. Hoe maak je er één getal van, zodat je kunt kiezen?" Twee of drie tweetallen delen hun idee (optellen, gemiddelde). Het idee "optellen met plus en min" komt zeker: dat laat ik even liggen.
+Na klik 2 vraag ik de tweetallen, 30 seconden lang: "Je hebt nu dertien getallen per model. Hoe maak je er één getal van, zodat je kunt kiezen?" Twee of drie tweetallen delen hun idee (optellen, gemiddelde). Het idee "optellen met plus en min" komt zeker: dat laat ik even liggen.
 Ik noteer niet wat goed is. Bij klik 3 zie je de uitkomst van één manier: B wint, met 5,1 tegen 6,1. Met het oog was dat niet te zien. Dat is de ontdekking: je hebt een getal nodig.
 -->
 
@@ -346,18 +346,18 @@ Wie −2,2 schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen.
 
 # Werk nu zelf verder op het werkblad
 
-- Nu: opdracht 2 en 3, vwo 4a
+- Nu: opdracht 2 en 3
 - Twee minuten alleen. Vast? Hint, buur
-- Klaar? Opdracht 4 of 7a
+- Klaar? Havo 4, vwo 6
 - Thuis: 4 en 5, vwo ook 6
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Anders maak ik eerst opdracht 1 samen af en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 7a).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 6).
 Wie bij controle 5 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Havo: opdracht 2 en 3 (samen ongeveer 8 minuten). Vwo: opdracht 2, 3 en 4a (ongeveer 9 minuten). Huiswerk: havo opdracht 4 en 5; vwo de rest van 4, en 5 en 6.
+Iedereen: opdracht 2 en 3 (samen ongeveer 8 minuten). Wie klaar is: havo opdracht 4, vwo opdracht 6. Alles op papier. Huiswerk: opdracht 4 en 5 als die niet af zijn, vwo ook 6.
 Ik loop eerst langs wie bij controle 3 of 6 twijfelde.
 -->
 
@@ -366,12 +366,12 @@ Ik loop eerst langs wie bij controle 3 of 6 twijfelde.
 # Wat neem je mee uit deze les?
 
 1. Afwijkingen 1, −3, 2, 0. Wat is de gemiddelde afwijking?
-2. Factor 0,025, 0,030 en 0,035 geven 1,7, 2,0 en 5,1. Welke factor probeer je nu?
+2. Soep: factor 0,010 geeft afwijking 3,2, factor 0,015 geeft 0,9 en 0,020 geeft 1,6. Welke factor probeer je nu?
 3. Waarom toets je ook op nieuwe metingen?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in. Alleen schrijven.
-Vraag 1 (doel 1): 6 gedeeld door 4 is 1,5. Vraag 2 (doel 2): factor = 0,025 geeft 1,7, 0,030 geeft 2,0, 0,035 geeft 5,1. Probeer een waarde tussen 0,025 en 0,030. Goed is ook: "kleiner dan 0,030 maar groter dan 0,020".
+Vraag 1 (doel 1): 6 gedeeld door 4 is 1,5. Vraag 2 (doel 2): tussen 0,015 en 0,020, bijvoorbeeld 0,017. Goed is ook: tussen 0,010 en 0,020.
 Vraag 3 (doel 3): omdat het model al klopt voor de metingen waarmee je afstelde; of omdat de situatie anders kan zijn.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 goed, dan begin ik R2.4 met één extra rekenvoorbeeld met plus, min en abs. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van R2.4 de laatste klik van slide 13 nog eens zien. Vooruitblik (0:49 tot 0:50): vandaag kwam er steeds dezelfde uitkomst uit. Volgende les zit er toeval in het model, dus een run geeft elke keer iets anders.
 -->

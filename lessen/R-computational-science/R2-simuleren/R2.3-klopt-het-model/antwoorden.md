@@ -22,7 +22,7 @@ Veelgemaakte fouten: de afwijkingen met hun teken optellen (bij factor = 0,030 g
 
 - **a.** (T1) factor = 0,025 (1,7 graden).
 - **b.** (T2) Tussen 0,020 en 0,030: dat zijn de buren van de laagste waarde (0,025). Links ervan is het slechter (6,1), rechts ook (2,0). Dus het beste ligt ertussen. Een leerling die "tussen 0,025 en 0,030" zegt, kijkt naar het kleine verschil tussen 1,7 en 2,0; dat is een goede gok (de computer vindt 0,027), maar uit de tabel alleen blijft 0,020 tot 0,030 het zekere antwoord.
-- **c.** (T2) Een waarde tussen 0,025 en 0,030, bijvoorbeeld 0,027 of 0,028; goed als de leerling uitlegt dat daar de afwijking laag is en 0,030 maar iets slechter is dan 0,025. Met factor = 0,027 is de gemiddelde afwijking 0,57. Niet goed: 0,040 (waarden aan de verkeerde kant), of "0,025, want die is het laagst" zonder verder te zoeken.
+- **c.** (T2) Ja, 0,027 ligt tussen 0,020 en 0,030. Met factor = 0,027 is de gemiddelde afwijking 0,57.
 
 ## Opdracht 3
 
@@ -92,7 +92,7 @@ Uitvoer: `0.027 0.57`.
 ## Exit-ticket
 
 1. (T1) 1, −3, 2, 0: (1 + 3 + 2 + 0) : 4 = 1,5 (doel 1). Veelgemaakte antwoorden: 0 of 0,0 (plus en min opgeheven: 1 − 3 + 2 + 0 = 0) en 6 (vergeten te delen).
-2. (T2) Een waarde tussen 0,025 en 0,030 (bijvoorbeeld 0,027 of 0,028), want de laagste afwijking zit bij 0,025 en 0,030 is maar weinig slechter (doel 2). Ook goed: "kleiner dan 0,030 en groter dan 0,020". Veelgemaakte antwoorden: 0,035 of hoger (de verkeerde kant op) en 0,025 (de beste uit de tabel, zonder te zoeken).
+2. (T2) Tussen 0,015 en 0,020, bijvoorbeeld 0,017, want 0,015 heeft de kleinste afwijking en 0,020 is beter dan 0,010 (doel 2). Ook goed: tussen 0,010 en 0,020. Veelgemaakte antwoorden: 0,025 of hoger (de verkeerde kant op) en 0,015 (de beste van de drie, zonder te zoeken).
 3. (I) Een model dat je hebt afgesteld, past bij de metingen die je ervoor gebruikte. Om te weten of het ook klopt, vergelijk je het met nieuwe metingen die het model niet kende (doel 3). Veelgemaakte antwoorden: "om zeker te zijn" of "voor de volledigheid" (zonder het verschil tussen oude en nieuwe metingen).
 
 ## Wat er achter de getallen zit (voor de docent)

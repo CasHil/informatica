@@ -40,15 +40,13 @@ De computer heeft de gemiddelde afwijking over het hele uur (alle 13 metingen) u
 
 **a.** Welke factor uit de tabel past het best? ..................
 
-**b.** De allerbeste factor hoeft niet in de tabel te staan. Tussen welke twee factoren uit de tabel ligt hij zeker?
+**b.** Maak je de factor steeds groter, dan daalt de afwijking eerst en daarna stijgt hij. Tussen welke twee factoren uit de tabel ligt de beste factor zeker? Leg uit.
 
 Tussen .......... en ..........
 
 Zo zie ik dat: ..........................................
 
-**c.** Kies de factor die je nu probeert: ..........
-
-Leg uit waarom: ..........................................
+**c.** De computer vond 0,027. Past dat bij je antwoord op b? ja / nee
 
 ## Opdracht 3: toetsen op nieuwe metingen
 
@@ -153,7 +151,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Begin bij minuut 20 en factor 0,025: reken 62,2 min 60,0 uit.
 - **Opdracht 2, hint 1.** Zoek de kleinste afwijking. Kijk dan links en rechts ervan.
 - **Opdracht 2, hint 2.** Bij b: zou een nog betere factor links van 0,025 kunnen liggen? Wat weet je uit de tabel?
-- **Opdracht 2, hint 3.** Bij c: neem een waarde die nog niet in de tabel staat.
 - **Opdracht 3, hint 1.** Bij a: vergelijk 1,3 graden met de temperaturen van minuut 35 tot 60.
 - **Opdracht 3, hint 2.** Bij b: op welke metingen heeft Noor de factor gekozen?
 - **Opdracht 3, hint 3.** Bij c: over welke metingen zegt die 0,5 graden niets?
@@ -165,4 +162,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Een gemiddelde: tel de vier getallen op en deel door 4.
 - **Opdracht 6, hint 2.** Bij d: denk aan dingen waarbij één grote fout al gevaarlijk is.
 - **Opdracht 7, hint 1.** Bij a: probeer eerst 0.030, 0.040 en 0.050. Waar is de afwijking het kleinst?
-- **Opdracht 7, hint 2.** Bij c: zoek een factor die precies past op minuut 5. Past die ook op minuut 60?
+- **Opdracht 7, hint 2.** Bij c: kijk eerst naar één meting. Welke factor past daar precies bij? Neem daarna een meting veel later.

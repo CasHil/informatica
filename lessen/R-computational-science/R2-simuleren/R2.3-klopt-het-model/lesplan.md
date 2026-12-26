@@ -75,7 +75,7 @@ Zeg dan: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat de
 
 1. Slide 3: "Dit zijn metingen van een kop thee, elke vijf minuten. Hier is model A, en hier model B. Welk model past beter?" Iedereen schrijft A of B op het wisbordje. Tel hardop en vraag per kamp "Waarom?".
 2. Slide 4, klik 1 en 2: de afwijking van model A en van model B bij elke meting.
-3. "Je hebt nu twaalf getallen per model. Hoe maak je daar één getal van?" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; "optellen" laat je even liggen.
+3. "Je hebt nu dertien getallen per model. Hoe maak je daar één getal van?" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; "optellen" laat je even liggen.
 4. Klik 3: de gemiddelde afwijking. A 6,1, B 5,1. "B past beter. Kon je dat zien?" Nee: je hebt een getal nodig.
 
 **Slide 6 en 7, 3 minuten.** Vraag op slide 6: "Wat is de afwijking van B op minuut 20?" 54,3 min 60,0 is −5,7. Vraag daarna op het wisbordje: "Bij een nieuw meetpunt geeft het model 45 graden en is de meting 48 graden. Wat is de afwijking?" (controle 1). Zeg op slide 7: "`abs` haalt het teken weg. Zo meteen zie je waarom."
@@ -134,19 +134,19 @@ Vraag tot slot: "Welk model past beter?" Factor 0,025.
 
 **Slide 17, 9 minuten.** Begin pas als controle 5 en 6 goed gingen; maak anders eerst opdracht 1 samen af.
 
-Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
+Iedereen maakt opdracht 2 en 3. Wie klaar is: havo opdracht 4, vwo opdracht 6. Alles kan op papier. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Twee modellen vergelijken | samen | samen |
 | 2 | Een factor kiezen uit een tabel | in de les | in de les |
 | 3 | Toetsen op nieuwe metingen | in de les | in de les |
-| 4 | Het glas | huiswerk | 4a in de les, 4b en 4c huiswerk |
+| 4 | Het glas | klaar of huiswerk | huiswerk |
 | 5 | Python (computer) | huiswerk | huiswerk |
-| 6 | Kwadraten | niet | huiswerk |
+| 6 | Kwadraten | niet | klaar of huiswerk |
 | 7 | Zelf de beste factor zoeken | extra | extra |
 
-Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier.
+Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 40 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier.
 
 Loop eerst langs wie bij controle 3 of 6 twijfelde en doe met hen opdracht 2a. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij opdracht 4 "Wat is je volgende stap?".
 
@@ -155,18 +155,18 @@ Loop eerst langs wie bij controle 3 of 6 twijfelde en doe met hen opdracht 2a. V
 **Slide 18, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
 1. Afwijkingen 1, −3, 2, 0. Wat is de gemiddelde afwijking? (doel 1, antwoord 1,5)
-2. Factor 0,025 geeft 1,7, factor 0,030 geeft 2,0 en factor 0,035 geeft 5,1. Wat probeer je nu? (doel 2, antwoord een waarde tussen 0,025 en 0,030)
+2. Soep: factor 0,010 geeft afwijking 3,2, factor 0,015 geeft 0,9 en 0,020 geeft 1,6. Welke factor probeer je nu? (doel 2, antwoord tussen 0,015 en 0,020; ook goed: tussen 0,010 en 0,020)
 3. Waarom toets je ook op nieuwe metingen? (doel 3, antwoord op de metingen van het afstellen past een model altijd; nieuwe metingen laten zien of het klopt)
 
-Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,025 en 0,030 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en `abs`. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien.
+Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,010 en 0,020 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en `abs`. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien.
 
 Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit er toeval in, en geeft elke run iets anders. Hoe doe je dan een proef?"
 
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 2 en 3 in de les; opdracht 4 en 5 thuis. Het getal dat telt is de gemiddelde afwijking.
-- **Vwo:** opdracht 4a in de les. Aan het teken van de afwijkingen zie je wat het model mist. Opdracht 6: waarom je soms kwadraten gebruikt.
-- **Sneller klaar:** opdracht 7a, de beste factor voor het glas zoeken.
+- **Vwo:** opdracht 6 als ze klaar zijn: waarom je soms kwadraten gebruikt. Opdracht 4 thuis: aan het teken van de afwijkingen zie je wat het model mist.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 6. Thuis met een computer: opdracht 7a.
 - **Meer steun nodig:** doe opdracht 1 nog eens, met factor 0,020 en 0,035. Modelwaarden op minuut 10, 20, 30, 40 en 50: bij 0,020: 77,2 · 66,7 · 58,2 · 51,2 · 45,5 (gemiddelde afwijking 6,8); bij 0,035: 69,0 · 54,3 · 44,0 · 36,8 · 31,8 (gemiddelde afwijking 5,8).
 
 ## Misconcepties
