@@ -62,6 +62,14 @@ De MIT-voorwaarde: de copyrightmelding en de toestemmingstekst moeten in alle ko
 
 (T2) Open. Kijk of elke vermelding titel, maker, bron en licentie bevat, en of de leerling de juiste bouwstenen noemt.
 
+## Opdracht 6 (extra)
+
+**a.** (T2) Foto 1 (SA): de nieuwe afbeelding komt onder CC BY-SA, en daarbij mag een ander haar verkopen. Foto 2 (NC): niet voor geld.
+
+**b.** (I) Nee. Onder CC BY-SA mag iedereen de afbeelding verkopen, ook het stuk van foto 2. Dat verbiedt NC. Mila heeft dan extra toestemming van een van de makers nodig. Bron: University of York, Creative Commons, Compatibility.
+
+**c.** (T2) CC BY of CC0 (of zelf CC BY-SA): die verbieden verkopen niet.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Van wie is het, heeft de maker toestemming gegeven, valt het onder een uitzondering. Veelgemaakte fout: één vraag vergeten, vaak de uitzondering.

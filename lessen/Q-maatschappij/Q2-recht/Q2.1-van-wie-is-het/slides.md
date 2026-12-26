@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed
 layout: cover
 ---
 
-# Van wie is het?
+# Auteursrecht en licenties
 
-Auteursrecht en licenties
+Van wie is het?
 
 <!--
 Les Q2.1. Vorige les: Q1.4 (voorspellen). Volgende les: Q2.2 (wat mag wel en niet). Q2.2 pakt "toestemming" van deze les weer op.
@@ -21,9 +21,9 @@ Dit is geen juridisch advies. Het is uitleg van de hoofdregels in de Auteurswet 
 clicks: 1
 ---
 
-# Een webwinkel bezorgt je pakje. Welke reden is dat?
+# Je bestelt iets. Waarom mag de winkel je adres gebruiken?
 
-Uit de les over privacy: een organisatie heeft een reden nodig voor je gegevens. Schrijf de letter op je wisbordje.
+Uit de les over privacy: een organisatie heeft een reden nodig voor je gegevens.
 
 <Keuze :opties="['Toestemming', 'Een wet', 'Een overeenkomst', 'Geen reden nodig']" :goed="2" />
 
@@ -62,6 +62,8 @@ layout: default
 - B: Twee zinnen uit de krant, met bron
 - C: Programma van internet in je app
 - D: Een foto met CC BY, naam erbij
+
+Schrijf per letter: mag, mag niet of hangt ervan af.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Ik leg CC BY nog niet uit. Ik zeg: "Een foto met CC BY is een foto waarbij de maker op internet heeft gezet wat je ermee mag." Verder niets.
@@ -106,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: mag het? Drie vragen beantwoorden
+- Met drie vragen beslissen of iets mag
 - Uitleggen wat BY, SA, NC en ND toestaan
-- Opschrijven: titel, maker, bron, licentie
+- Titel, maker, bron en licentie opschrijven
 
 </Stagger>
 
@@ -274,17 +276,17 @@ clicks: 1
 
 # Samen: schrijf de vermelding en beslis
 
-Opdracht 1. Foto "Hond aan zee", Sam Visser, bron voorbeeld.example/hond, CC BY-SA 4.0.
+Werkblad opdracht 1. Foto "Hond aan zee", Sam Visser, bron voorbeeld.example/hond, CC BY-SA 4.0.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Mag je hem aanpassen en op je site zetten? Welke voorwaarde komt erbij?
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ik doe (de kat), wij doen (de hond), jij doet (zo meteen).
-Eerst schrijft iedereen de vermelding in vier regels op het werkblad (opdracht 1a). Wie vastloopt, krijgt een vraag: "Wat weet je nu al?" Twee tweetallen lezen voor; de klas controleert titel, maker, bron, licentie.
+Ik deel het werkblad uit. Eerst schrijft iedereen de vermelding in vier regels op het werkblad (opdracht 1a). Wie vastloopt, krijgt een vraag: "Wat weet je nu al?" Twee tweetallen lezen voor; de klas controleert titel, maker, bron, licentie.
 Bij de klik komt opdracht 1b. Antwoord: ja, aanpassen en gebruik op je site mag, want BY-SA staat dat toe. Voorwaarden: noem de maker en zet jouw aangepaste versie onder CC BY-SA.
 Wie "nee" zegt, verwart SA met ND. Dan ga ik terug naar de tabel.
 Ik zeg: "Wie kan nu zonder mij een vermelding schrijven en een licentie lezen? Hand omhoog." Pas bij ongeveer 80% start ik het zelfstandig werken.
@@ -297,19 +299,15 @@ Ik zeg: "Wie kan nu zonder mij een vermelding schrijven en een licentie lezen? H
 - Havo: 2a tot en met 2d, 3
 - Vwo: 2e, 2f, 3c en 4
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Havo maakt opdracht 4. Ik kijk tijdens het rondlopen mee.
-
-</div>
+Klaar? Havo: 4, vwo: 6. Thuis havo: 2e, 2f, 5. Thuis vwo: 2a tot en met 2d, 5.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als bij controle 4 ongeveer 80% het goed deed.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (havo opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4 en dan 6, vwo opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe weet je dat het mag?". Opdracht 5 is huiswerk (computer nodig).
 Havo: 2a tot 2d in 6 minuten, opdracht 3 in 5 minuten. Vwo: 2e en 2f in 2 minuten, opdracht 3c in 4 minuten, opdracht 4 in 5 minuten.
 Valt het tegen, dan doen we alleen 2a tot 2d in de les.
@@ -318,6 +316,8 @@ Valt het tegen, dan doen we alleen 2a tot 2d in de les.
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op je briefje, met je naam.
 
 1. Welke drie vragen beslissen of het mag?
 2. Wat betekent NC in een licentie?
