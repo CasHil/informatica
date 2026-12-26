@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O2.2 Waarnemen en meten"
+title: "O2.2 Een gebruikerstest afnemen: waarnemen en meten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
 ---
 
-# Waarnemen en meten
+# Een gebruikerstest afnemen
 
-Van wat je ziet naar een getal
+Hoe lang deed Iris er eigenlijk over?
 
 <!--
-Les O2.2. Vorige les: O2.1 Een gebruikerstest opzetten. Volgende les: O2.3 Van resultaten naar verbeterpunten.
+Les O2.2. Vorige les: O2.1 Een gebruikerstest opzetten. Volgende les: O2.3 Van testresultaten naar verbeterpunten.
 Klaarleggen: wisbordjes en stiften, werkblad O2.2 (één per leerling), exit-tickets.
 -->
 
@@ -38,11 +38,11 @@ Vervolgvraag, nog zonder antwoord: "Hoe weet je dat die 1:50 echt 1:50 was? Wann
 clicks: 13
 ---
 
-# Slaagde Yara binnen 2 minuten?
+# Slaagde Iris binnen 2 minuten?
 
 <SessieSpoor :gebeurtenissen="[
-  { t: 0, tekst: 'Yara krijgt de taakkaart en leest', soort: 'kaart' },
-  { t: 10, tekst: 'Yara legt de kaart neer, zegt: oké', soort: 'start' },
+  { t: 0, tekst: 'Iris krijgt de taakkaart en leest', soort: 'kaart' },
+  { t: 10, tekst: 'Iris legt de kaart neer, zegt: oké', soort: 'start' },
   { t: 22, tekst: 'zoekt het boek en opent de pagina', soort: 'actie' },
   { t: 37, tekst: 'tikt op Leen af', soort: 'fout' },
   { t: 44, tekst: 'tikt op Terug', soort: 'terug' },
@@ -56,10 +56,10 @@ clicks: 13
 ]" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:09). Het criterium uit O2.1: gelukt binnen 2 minuten. Dit is Leesplein, de app uit O2.1, en Yara doet taak B van toen (het boek volgende week ophalen). Elke klik is een gebeurtenis; de klok rechts loopt mee.
-Opdracht aan de klas, zonder overleg, op het wisbordje: "Schrijf op: wanneer start jij de klok, wanneer stop je hem, en hoeveel fouten telt Yara?" Ik klik pas door als ze beginnen.
-Klik 1 tot en met 12: de gebeurtenissen. De klas schrijft mee. Bij klik 2 (Yara legt de kaart neer) en bij klik 12 even stilstaan.
-Vóór klik 13: "Slaagde Yara binnen 2 minuten? Ja of nee, en hoeveel fouten." Bordjes omhoog: de antwoorden van de klas zullen verschillen.
+ONTDEKKEN (0:03 tot 0:09). Het criterium uit O2.1: gelukt binnen 2 minuten. Dit is Leesplein, de app uit O2.1, en Iris doet taak B van toen (het boek volgende week ophalen). Elke klik is een gebeurtenis; de klok rechts loopt mee.
+Opdracht aan de klas, zonder overleg, op het wisbordje: "Schrijf op: wanneer start jij de klok, wanneer stop je hem, en hoeveel fouten telt Iris?" Ik klik pas door als ze beginnen.
+Klik 1 tot en met 12: de gebeurtenissen. De klas schrijft mee. Bij klik 2 (Iris legt de kaart neer) en bij klik 12 even stilstaan.
+Vóór klik 13: "Slaagde Iris binnen 2 minuten? Ja of nee, en hoeveel fouten." Bordjes omhoog: de antwoorden van de klas zullen verschillen.
 Klik 13: twee waarnemers met elk hun eigen regel. A start bij het uitreiken van de kaart (125 seconden, nee, 4 fouten omdat Terug ook telt). B start bij het neerleggen (115 seconden, ja, 2 fouten).
 Ik vraag: "Wie heeft gelijk?" Allebei, volgens hun eigen regel. Het probleem is dat er geen regel was.
 De klas let op de klok en de Terug-tikken. Na klik 13 verklaart een leerling waarom A en B een andere uitslag vinden.
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opstellen: drie meetregels voor een taak
-- Kiezen: welke meting bij je vraag past
-- Uitrekenen: een SUS-score uit tien antwoorden
+- Drie meetregels opstellen voor een taak
+- Kiezen welke meting bij je vraag past
+- Een SUS-score uitrekenen uit tien antwoorden
 
 </Stagger>
 
@@ -103,17 +103,17 @@ clicks: 4
 
 # Spreek vooraf af wanneer de klok start en stopt
 
-<Onthul :kop="['Regel', 'Afspraak', 'Yara']" :breed="[130, 560, 200]" :rijen="[
+<Onthul :kop="['Regel', 'Afspraak', 'Iris']" :breed="[120, 500, 180]" :rijen="[
   ['Start', 'De tester legt de kaart neer', '0:10'],
   ['Stop', 'Het scherm toont dat het gelukt is', '2:05'],
   ['Fout', 'Een tik op een knop die niet naar het doel leidt. Terug telt niet.', '2 keer'],
 ]" />
 
-<div v-click="4" class="les-bijschrift" style="font-size: 26px; color: var(--c-forest); font-weight: 700">
+<p v-click="4">
 
-Dan is Yara's tijd 115 seconden. Gelukt, met 2 fouten.
+**Dan is Iris' tijd 115 seconden. Gelukt, met 2 fouten.**
 
-</div>
+</p>
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de meetregel. Bij elke klik hoort één rij; vóór elke klik vraag ik: "Wat zou jij afspreken?"
@@ -127,15 +127,15 @@ Nog niet in deze stap: filmen en terugkijken, twee waarnemers die uitkomsten ver
 clicks: 1
 ---
 
-# Welke regel voor "fout" kunnen twee waarnemers allebei tellen?
+# Welke regel voor "hulp nodig" tellen twee waarnemers gelijk?
 
-<Keuze :opties="['Een tik die er raar uitziet', 'Een tik op een knop die niet naar het doel leidt', 'Een zucht van de tester', 'Als de tester het niet snapt']" :goed="1" />
+<Keuze :opties="['De tester heeft het moeilijk', 'De tester stelt de waarnemer een vraag', 'De tester twijfelt lang', 'De tester snapt het niet']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog, en dan pas klik ik.
-Goed: B. Twee waarnemers zien dezelfde tik en weten of die naar het doel leidt.
+Goed: B. Dit is een nieuwe regel, niet die voor "fout". Twee waarnemers horen allebei dezelfde vraag.
 Wie A, C of D kiest: de regel hangt af van wat de waarnemer vindt of denkt, niet van wat hij ziet. Ik vraag: "Zou een tweede waarnemer dit ook tellen?"
-Heeft minder dan 80% het goed, dan bespreek ik slide 6, derde rij, en bepalen we samen of Terug een fout is (nee: herstel).
+Heeft minder dan 80% het goed, dan vraag ik bij elk antwoord: "Wat zie of hoor je?" en lopen we slide 6, derde rij, na.
 -->
 
 ---
@@ -144,11 +144,11 @@ clicks: 4
 
 # Wat je meet, hangt af van wat je wilt weten
 
-<Onthul :kop="['Je wilt weten', 'Je meet', 'Als getal']" :breed="[260, 280, 340]" :rijen="[
-  ['Lukt het?', 'Taak gelukt', 'x van 5 testers'],
-  ['Hoe snel?', 'Tijd', 'seconden'],
-  ['Hoe soepel?', 'Fouten', 'aantal'],
-  ['Hoe prettig?', 'Tevredenheid', 'score 0 tot 100'],
+<Onthul :kop="['Je wilt weten', 'Je meet', 'Als getal']" :breed="[240, 250, 310]" :rijen="[
+  ['Lukt het?', 'Taak gelukt (gedrag)', 'x van 5 testers'],
+  ['Hoe snel?', 'Tijd (gedrag)', 'seconden'],
+  ['Hoe soepel?', 'Fouten (gedrag)', 'aantal'],
+  ['Hoe prettig?', 'Tevredenheid (mening)', 'score 0 tot 100'],
 ]" />
 
 <!--
@@ -186,11 +186,11 @@ clicks: 4
 <SusRekenaar />
 
 <!--
-UITLEG stap 3 (0:19 tot 0:23). Eén nieuw idee: tien stellingen, antwoord 1 (helemaal oneens) tot 5 (helemaal eens), en een vaste rekenregel. Het is de System Usability Scale, John Brooke, 1996 (nakijken). De stellingen op de slide zijn een eigen verkorte vertaling.
+UITLEG stap 3 (0:19 tot 0:23). Eén nieuw idee: tien stellingen, antwoord 1 (helemaal oneens) tot 5 (helemaal eens), en een vaste rekenregel. Het is de System Usability Scale, bedacht door John Brooke (gepubliceerd in 1996). De stellingen op de slide zijn een eigen verkorte vertaling.
 Eerst voorspellen: "Wat denk je dat deze tester van de app vindt?" Dan klik ik. De klas let op de cursieve stellingen: die draaien om. Na klik 2 verklaart een leerling waarom.
-Klik 1: oneven stellingen (positief): punten = antwoord min 1. Klik 2: even stellingen (negatief, cursief): punten = 5 min antwoord. Waarom omdraaien? Een tester die overal 5 invult, krijgt dan geen hoge score. Zo werkt het niet als een tester steeds maar ja zegt.
+Klik 1: oneven stellingen (positief): punten = antwoord min 1. Klik 2: even stellingen (negatief, cursief): punten = 5 min antwoord. Waarom omdraaien? Een tester die overal 5 invult, krijgt dan geen hoge score.
 Klik 3: tel de punten bij elkaar: 29. Klik 4: maal 2,5, zodat het bereik 0 tot 100 is: 72,5.
-Ter vergelijking: een score rond 68 geldt in de literatuur als gemiddeld. Bron: Jeff Sauro, Measuring Usability with the System Usability Scale (SUS), measuringu.com/sus, geraadpleegd 2026-12-08. Eén tester zegt weinig, dus ik rapporteer het gemiddelde van de testers.
+Ter vergelijking: een score rond 68 geldt in de literatuur als gemiddeld. Bron: Jeff Sauro (2013), measuringu.com/?p=170, geraadpleegd 2026-12-26. Eén tester zegt weinig, dus ik noem alle scores, het gemiddelde en het aantal testers.
 Nog niet in deze stap: waarom 2,5; de spreiding.
 -->
 
@@ -233,7 +233,7 @@ Klik 1: "Daan krijgt de kaart. De klok loopt nog niet voor mij, ik wacht op de r
 Klik 2: "Daan legt de kaart neer. Nu start ik: 0:08. Dat schrijf ik op."
 Klik 3: "Tik op Menu. Is dat een fout? Het leidt naar het doel, dus nee."
 Klik 4: "Tik op Instellingen. Dat leidt niet naar het doel. Fout één. Ik zet een streepje."
-Klik 5: "Terug. Dat is herstel, geen fout, volgens onze regel."
+Klik 5: "Terug. Dat is herstel, geen fout, volgens onze regel. Ik schrijf wel als opmerking op: hij ging terug."
 Klik 6 en 7: "Mijn pas, Nieuwe pas aanvragen: naar het doel."
 Klik 8: "Bevestigen. Het scherm is er nog niet, dus ik stop de klok nog niet."
 Klik 9: "Het scherm toont: Pas aangevraagd. Nu stop ik: 1:03. Tijd: 63 min 8 is 55 seconden. Binnen 90: gelukt. Fouten: 1."
@@ -259,25 +259,25 @@ Vraag door: "Maar Terug zegt toch iets? Waar zet je dat?" (in een opmerking op h
 clicks: 2
 ---
 
-# Jij doet: schrijf de drie regels
+# Jij doet: schrijf drie meetregels
 
-Taak: een nieuwe pas aanvragen.
+Taak: zoek een bepaald boek in de kast van de mediatheek.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Schrijf op je wisbordje: wanneer start de klok, wanneer stop je, wat telt als fout.
 
-</div>
+</v-click>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Start: kaart neergelegd. Stop: scherm toont dat de pas is aangevraagd. Fout: een tik op een knop die niet naar het doel leidt.
+Start: de tester legt het briefje met de titel neer. Stop: hij heeft het goede boek in zijn hand. Fout: hij pakt een verkeerd boek uit de kast.
 
-</div>
+</v-click>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik 2: het voorbeeld.
-Ik let op drie dingen: staat het begin op een gebeurtenis (iets wat je ziet), niet op "als de tester begint"? Staat het einde op wat het scherm toont, niet op wat de tester zegt? Is de fout een tik, geen gevoel?
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1, nog zonder het blad. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik 2: het voorbeeld.
+Ik let op drie dingen: staat het begin op een gebeurtenis (iets wat je ziet), niet op "als de tester begint"? Staat het einde op wat het scherm toont, niet op wat de tester zegt? Is de fout iets wat je ziet, geen gevoel?
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twee waarnemers allebei kunnen toepassen. Anders verbeteren we twee regels samen op het bord.
 -->
 
@@ -285,19 +285,20 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twe
 
 # Vul nu zelf de telbladen in
 
-- Opdracht 2 en 3; vwo ook 4
-- De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 5: Python
+- Havo: opdracht 2 en 3. Thuis 4.
+- Vwo: opdracht 2, 3, 4. Thuis 5.
+- Eerst twee minuten alleen, dan samen.
+- Vast? Hint. Klaar? Havo 4, vwo 5.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee regels klassikaal.
-Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk de telbladen mee na; opdracht 4 en 5 zijn huiswerk) en klaar (opdracht 5 of een derde tester).
+Ik zeg de zes punten: wat (havo opdracht 2 en 3, vwo ook 4), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk de telbladen mee na; havo maakt opdracht 4 thuis, vwo opdracht 5) en klaar (havo begint aan 4, vwo aan 5; daarna opdracht 6).
+Achteraan op het werkblad staan hints per opdracht. Wie vastzit, leest er één tegelijk.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat je start en stop uit de regel haalt?".
 Havo: opdracht 2 (5 min), 3 (6 min). Vwo: 2 (4 min), 3 (4 min), 4 (3 min). Opstarten en lezen: 1 minuut.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (Python, computer nodig) is huiswerk; opdracht 4 is voor havo huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (Python) is huiswerk voor vwo; zonder computer schrijf je de functie op papier.
 -->
 
 ---
@@ -305,7 +306,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 5 (
 # Wat neem je mee uit deze les?
 
 1. Waarom moet je vooraf afspreken wanneer de klok start?
-2. Is de nieuwe versie sneller? Wat meet je? Doet de tester het, of zegt hij het?
+2. Is de nieuwe versie sneller? Wat meet je, en is dat gedrag of een mening?
 3. Stelling 1 (positief): antwoord 1. Stelling 2 (negatief): antwoord 1. Hoeveel punten samen?
 
 <!--
@@ -320,8 +321,8 @@ layout: end
 
 # Wat zeggen al die getallen?
 
-Volgende les: van resultaten naar verbeterpunten
+Volgende les: van testresultaten naar verbeterpunten
 
 <!--
-AFSLUITING (0:49 tot 0:50). Je hebt nu vijf telbladen en vijf scores. Welke problemen zitten erachter, en welke verbeter je eerst? Dat is O2.3.
+AFSLUITING (0:49 tot 0:50). Na een echte test heb je vijf telbladen en vijf scores. Welke problemen zitten erachter, en welke verbeter je eerst? Dat is O2.3.
 -->
