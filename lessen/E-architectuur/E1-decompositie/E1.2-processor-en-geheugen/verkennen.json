@@ -3,7 +3,7 @@
     "component": "Kluisjes",
     "slug": "het-geheugen-adres-en-inhoud",
     "titel": "Geheugen met adres en inhoud",
-    "intro": "Jij speelt de **processor**, de kluisjes zijn het geheugen. Elk kluisje heeft een nummer: het **adres**. Bij **LEES** klik je een kluisje open, bij **SCHRIJF** zet je een getal in een kluisje.",
+    "intro": "Hoe vind je een getal in het geheugen? Je ziet dichte kluisjes met elk een nummer. Kies **LEES** om te kijken of **SCHRIJF** om iets te bewaren.",
     "instellingen": {
       "start": {
         "label": "Getallen in de kluisjes",
@@ -46,10 +46,10 @@
     "dia": 8,
     "slug": "processor-en-geheugen-samen",
     "titel": "Processor en geheugen samen",
-    "intro": "Bovenaan zie je de processor met twee vakjes, A en B. Onderaan het geheugen: het nummer onder een vakje is het **adres**, het getal erin de **inhoud**. De processor rekent 7 + 5 en bewaart de uitkomst op adres 6; klik op **Volgende** en volg de pijl.",
+    "intro": "Hoe komt de processor aan zijn getallen? Hij rekent 7 + 5 en wil de uitkomst bewaren. Klik op **Start** en volg de pijl.",
     "opdrachten": [
       {
-        "vraag": "Wat komt er terug als de processor LEES 3 vraagt? Voorspel het eerst en klik dan twee keer op **Volgende**.",
+        "vraag": "Wat komt er terug als de processor LEES 3 vraagt? Voorspel het eerst en klik dan op **Start** en op **Volgende**.",
         "antwoord": "De inhoud 7. De processor stuurt het adres (3), het geheugen stuurt de inhoud terug. Die komt in A."
       },
       {
@@ -92,14 +92,14 @@
     "slug": "werkgeheugen-en-opslag",
     "stappen": 4,
     "titel": "Werkgeheugen en opslag",
-    "intro": "Je ziet het moederbord van een computer, met de **processor**, het **werkgeheugen** en een SSD als **opslag**. Sleep om te draaien en klik op een onderdeel voor uitleg. Klik op **Volgende**: je start Word, opent een verslag, typt, en dan valt de stroom uit.",
+    "intro": "Wat ben je kwijt als de stroom uitvalt? Je ziet de processor, het werkgeheugen en de opslag (SSD). Klik op **Start** en volg de lichtjes.",
     "opdrachten": [
       {
         "vraag": "Klik op de drie onderdelen. Welk onderdeel kan het meeste bewaren, en welk is het snelst?",
         "antwoord": "De SSD (opslag) kan het meest bewaren. Het werkgeheugen is sneller, maar kleiner. De processor bewaart zelf bijna niets: hij rekent."
       },
       {
-        "vraag": "Klik één keer op **Volgende** en kijk naar de lichtjes die over het moederbord lopen. Van welk onderdeel naar welk onderdeel gaat Word?",
+        "vraag": "Klik op **Start** en kijk naar de lichtjes die over het moederbord lopen. Van welk onderdeel naar welk onderdeel gaat Word?",
         "antwoord": "Van de SSD naar het werkgeheugen. Er gaat een kopie: Word blijft ook op de SSD staan."
       },
       {
@@ -132,7 +132,7 @@
     "slug": "de-geheugentrap",
     "titel": "De geheugentrap",
     "stappen": 7,
-    "intro": "Een computer heeft vijf soorten geheugen, als een trap: bovenaan het snelste en kleinste, onderaan het grootste en traagste. Klik op **Volgende** om elke tree te bekijken. Aan het eind zie je de tijden omgerekend naar seconden.",
+    "intro": "Waarom is niet al het geheugen supersnel? Je ziet vijf soorten geheugen als een trap. Klik op **Start** en bekijk elke tree.",
     "begrippen": [
       {
         "term": "Toegangstijd",
