@@ -37,7 +37,7 @@ Vaste woorden: **verwachting**, **ontwerpkeuze**, **model**, **dossier**, **mijl
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een tik zonder scherm | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 | Laat A, B of C kiezen, dan de uitslag | Kiest met een modelwoord |
 | 0:06 | Leerdoelen | 4 | Noemt de drie doelen | Luistert |
-| 0:07 | Uitleg en voordoen | 5 en 6 | Keuze, model, verwachting; wisbordvraag | Schrijft een verwachting |
+| 0:07 | Uitleg en voordoen | 5 en 6 | Keuze, model, verwachting; wisbordvraag | Zegt mee, schrijft een letter |
 | 0:10 | Planning en opdracht | 7 tot 9 | Mijlpalen, opdrachten, wat telt | Kiest een opdracht |
 | 0:12 | Practicum: ontwerp v1 | 10 | Loopt rond, vraagt naar model en verwachting | Blad 1 (mijlpaal 1) |
 | 0:23 | Controle van begrip | 11 | Wisbordvraag: welke taak geef je? | Schrijft een letter op |
@@ -91,7 +91,7 @@ Zeg erbij dat deze uitslag niet bewijst dat Fitts klopt; hij laat zien hoe je ee
 
 **Wij doen.** Neem samen een tweede keuze: "De datum staat in donkergrijs, niet in lichtgrijs." Vraag: welk model, welke verwachting? (kleur en contrast; "2 van 2 testers lezen de datum zonder te vragen").
 
-**Jij doet.** Daarna moment 1 en 1b (slide 6). Laat iedereen ook een verwachting schrijven bij "de knop Bestel is twee keer zo breed" (bijvoorbeeld: "Beide testers raken Bestel in één keer"). Dat is het nieuwe geval waarmee de uitleg eindigt.
+**Jij doet.** Daarna moment 1 (slide 6).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -100,7 +100,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 6 | Welke verwachting kan een test weerleggen? | C (2 van 2 bestellen binnen 30 seconden) | 1 | Bouw de drie meningen samen om tot een verwachting |
-| 1b | 6 | Je kiest een lichtgrijze datum omdat je dat mooi vindt. Is dat een ontwerpkeuze in deze les? (wisbord ja/nee) | Nee: er is geen model en geen verwachting | 1 | Bouw de keuze samen om: welk model, welke verwachting? |
 | 1c | 7 | Is het cijfer dat je aan het eind krijgt een mijlpaal? (wisbord ja/nee) | Nee: een mijlpaal is een moment tijdens het werk waarop je laat zien wat er ligt | alle | Loop de vier mijlpalen op slide 7 nog eens langs |
 | 2 | 11 | Welke taak geef je de tester? | B (Zoek een vrije plek voor je fiets) | 2 | Herschrijf samen de taak van twee tweetallen |
 | 3 | 13 | P (ernst 3, twee testers) of Q (ernst 1, één tester) eerst? | D (P: score 6 tegen 1) | 3 | Slide 9 tot en met 12 van O2.3 (score en ramp) |
@@ -108,7 +107,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A, B of D: een mening, die een test niet kan weerleggen. Vraag: "Welk getal kun je tellen?"
-- Moment 1b: wie ja zegt, vindt een mooie kleur al een reden. Een ontwerpkeuze heeft een model en een verwachting.
 - Moment 1c: wie ja zegt, verwart een mijlpaal met het eindcijfer.
 - Moment 2, A of D: een aanwijzing waar de knop zit. C: dat is de testvraag, geen taak.
 - Moment 3, A: kiest wat makkelijk is. B: rekent niet. C: "te weinig testers" is geen reden om niets te doen.
@@ -122,9 +120,9 @@ Het practicum duurt 32 minuten, in vier blokken met elk een timer. Begin pas als
 | Ontwerp v1 | 10 | 11 min | Taak, schermen, keuzes (blad 1) | 4 schermen, 3 keuzes | 5 schermen, 4 keuzes |
 | Testen | 12 | 10 min | Twee rondes van 5 minuten (blad 2) | twee testers | twee testers |
 | Ordenen | 14 | 4 min | Matrix, ernst, score, ramp (blad 3) | ja | ja, met een reden bij elke ernst |
-| Verbeteren | 15 | 7 min | Verbeterpunten en versie 2 (blad 3) | 2 verbeterpunten | 3 verbeterpunten |
+| Verbeteren | 15 | 7 min | Verbeterpunten en versie 2 (blad 3) | 1 verbeterpunt, thuis nog 1 | 2 verbeterpunten, thuis nog 1 |
 
-**Slide 10.** De eerste twee minuten werkt elk tweetal zonder hulp. Achteraan op het werkblad staan hints per blad. Vraag tijdens het rondlopen: "Welk model hoort hierbij?" en "Wat verwacht je dat je tester doet?"
+**Slide 10.** Eén tekent, één schrijft de keuzes. Halverwege wisselen ze, zodat allebei elke keuze kunnen uitleggen. De eerste twee minuten werkt elk tweetal zonder hulp. Achteraan op het werkblad staan hints per blad. Vraag tijdens het rondlopen: "Welk model hoort hierbij?" en "Wat verwacht je dat je tester doet?"
 
 **Slide 12: het testen.** Groepen van vier: twee tweetallen die elkaar testen.
 
@@ -140,12 +138,12 @@ Bij een oneven aantal tweetallen speel je zelf tester, of maak je één groep va
 | --- | --- | --- |
 | 1 | De taak staat in één zin en zegt niet waar de knop zit. Minstens vier schermen (vwo vijf), met een scherm voor mislukt. Bij elk scherm: waar tikt de tester, waar gaat hij heen? Drie keuzes (vwo vier) met model en een verwachting met een getal | Taak met aanwijzing ("tik op Boek"). Alleen gelukt-schermen. Verwachting als mening. Model genoemd zonder uitleg |
 | 2 | Twee notulistbladen, de afspraak vooraf (wanneer is de taak gelukt, wat is een tik zonder scherm), waarnemingen zonder oordeel, tikken zonder scherm genoteerd, handtekeningen | Oordelen ("slecht scherm"). De notulist helpt de tester. De tester kent het prototype al. Eén tester in plaats van twee |
-| 3 | Matrix: één rij per probleem, stip per tester, aantal als "x van 2". Ernst 1 tot 4 met reden. Score en volgorde kloppen; bij gelijke score gaat de ernst voor. Een ramp gaat altijd mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren | Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle |
+| 3 | Matrix: één rij per probleem, stip per tester, aantal als "x van 2". Ernst 1 tot 4 met reden. Score en volgorde kloppen; bij gelijke score gaat de ernst voor. Een ramp gaat altijd mee. Havo één, vwo twee verbeterpunten in drie delen (thuis nog één erbij), met een controle die je kunt uitvoeren | Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle |
 | 4 | Minstens één scherm opnieuw getekend, met het verbeterpunt erbij. In blad 1 staat bij elke ontwerpkeuze "klopt" of "klopt niet" met reden | Versie 2 is hetzelfde scherm, mooier. "Klopt" zonder reden |
 
 Bij een ontwerpkeuze die niet klopt, zeg je dat dat een goed resultaat is: het model voorspelde iets en de test liet iets anders zien. Zo leer je iets.
 
-**Slide 15.** Teken mijlpaal 3 af met één vraag per leerling: "Waarom staat dit probleem bovenaan?" of "Hoe weet je dat je verbetering werkt?" Reken op een minuut per tweetal: met vijftien tweetallen haal je er ongeveer zeven. De rest doe je tijdens het schrijven in O3.3 (de eindopdracht). Mijlpaal 4 (versie 2) teken je af tijdens het schrijven in O3.3.
+**Slide 15.** Teken mijlpaal 3 af met één vraag per leerling: "Waarom staat dit probleem bovenaan?" of "Hoe weet je dat je verbetering werkt?" Reken op een minuut per tweetal: met vijftien tweetallen haal je er ongeveer zeven. De rest krijgt de vraag later, zoals het lesplan van O3.3 (de eindopdracht) zegt. Mijlpaal 4 (versie 2) kijk je na de les van O3.3 na, op papier.
 
 Wat niet af is, maakt het tweetal thuis af (havo ongeveer 15 minuten, vwo ongeveer 20).
 
@@ -153,7 +151,7 @@ Wat niet af is, maakt het tweetal thuis af (havo ongeveer 15 minuten, vwo ongeve
 
 **Slide 16, 4 minuten.** X heeft ernst 3 bij 2 van 2 testers, Y ernst 4 bij 1 van 2. Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Negen links worden er drie. Welk model, welke verwachting? (doel 1; Hick, "beide testers vinden Boek zonder te zoeken")
+1. Op het betaalscherm zie je nog eens wat je koos. Welk model past hierbij? Schrijf een verwachting met een aantal. (doel 1; herkennen of werkgeheugen, "2 van 2 testers betalen zonder terug te gaan")
 2. Een tester zegt: "Dit is raar." Wat schrijf je op? (doel 2; wat hij deed en zei en wat hij verwachtte, zonder oordeel)
 3. Wat doe je met X en Y? (doel 3; allebei aanpakken: X eerst met score 6, Y omdat het een ramp is)
 4. Wat snap je nog niet?
@@ -165,7 +163,7 @@ Vooruitblik: "Volgende les schrijf je zelf op waarom jouw ontwerpkeuzes werken. 
 ## Differentiatie havo/vwo
 
 - **Havo:** vier schermen met mislukt, drie ontwerpkeuzes, twee verbeterpunten, één scherm opnieuw.
-- **Vwo:** vijf schermen (met bezig), vier ontwerpkeuzes, drie verbeterpunten, en thuis bij elke keuze wat twee testers wel en niet kunnen zeggen.
+- **Vwo:** vijf schermen (met bezig), vier ontwerpkeuzes, drie verbeterpunten, en thuis bij elke keuze waarom de test de verwachting wel of niet bevestigt.
 - **Sneller klaar:** de extra vraag onderaan het werkblad, een extra test met een tester uit een andere groep, of een klikbaar prototype van versie 2 met `klikbaar.html` of `prototype.py`.
 - **Meer steun nodig:** loop de voorbeeldregels Studieplek in de tabellen van het werkblad samen langs, en geef per keuze het zinsbegin "Als de tester …, dan …". Kiest een tweetal Studieplek, laat het dan andere keuzes maken dan in het voorbeeld.
 
@@ -184,7 +182,7 @@ Vooruitblik: "Volgende les schrijf je zelf op waarom jouw ontwerpkeuzes werken. 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (het dossier, één per leerling), met een voorbeeldregel Studieplek in de tabellen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (het dossier): één werkblad per tweetal, en een extra blad 4 per leerling, met een voorbeeldregel Studieplek in de tabellen.
 - Deel het werkblad uit bij slide 7. Eerder verklapt het dat je vooraf een verwachting opschrijft.
 - Papier, stiften en kaartjes voor schermen, wisbordjes, briefjes voor het exit-ticket.
 - Niet verplicht, voor een klikbaar prototype: `klikbaar.html` (dubbelklik, opent in de browser) en `prototype.py` (Python 3, telt tikken, tikken zonder scherm en seconden), allebei in deze map. Het HTML-bestand gebruikt `:has()` in CSS, dat alle gangbare browsers sinds eind 2023 kennen (MDN Web Docs, https://developer.mozilla.org/en-US/docs/Web/CSS/:has, geraadpleegd 8 december 2026). Toont een oude browser het eerste scherm niet, open dan `klikbaar.html#lijst`.

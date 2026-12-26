@@ -4,7 +4,7 @@ Namen: ............................................ en .........................
 
 **Dit leer je.** Je bedenkt een scherm voor een app en kijkt of anderen ermee overweg kunnen.
 
-Dit werkblad is je dossier. Je vult het in deze les in en maakt het thuis af. Neem het mee naar de volgende les, de eindopdracht.
+Jullie maken samen één dossier: blad 1 tot en met 3. Blad 4 vult ieder apart in. Maak aan het eind van de les een foto van blad 1 tot en met 3 en spreek af wie thuis wat afmaakt. Neem het dossier mee naar de volgende les, de eindopdracht.
 
 ## De planning en de mijlpalen
 
@@ -14,8 +14,8 @@ Een mijlpaal is een moment waarop je laat zien wat er al ligt. Afgetekend beteke
 | --- | --- | --- | --- | --- |
 | 1 Ontwerp v1 klaar | 0:23 | Opdracht, taak, minstens vier schermen, drie keuzes met model en verwachting | docent, tijdens de testronde | |
 | 2 Twee tests gedaan | 0:34 | Notulistblad van twee testers, ondertekend door de testers | de testers zelf | |
-| 3 Verbeterlijst | 0:44 | Matrix met ernst en score, twee (havo) of drie (vwo) verbeterpunten in drie delen | docent, met een vraag aan jullie allebei | |
-| 4 Versie 2 | 0:46 of thuis | Minstens één verbetering getekend in versie 2, de kolom "Klopt het?" ingevuld | docent, volgende les | |
+| 3 Verbeterlijst | 0:44 | Matrix met ernst en score, havo één, vwo twee verbeterpunten in drie delen; thuis nog één erbij | docent, met een vraag aan jullie allebei | |
+| 4 Versie 2 | 0:46 of thuis | Minstens één verbetering getekend in versie 2, de kolom "Klopt het?" ingevuld | docent, na de volgende les | |
 
 Wat niet af is, maak je thuis af voor de volgende les.
 
@@ -104,7 +104,7 @@ Handtekening tester 2: ..............................
 
 **De matrix.** Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip bij elke tester die het probleem kreeg. Score = ernst × aantal testers.
 
-> **Ernst.** 1 is een kleine ergernis, 4 is een ramp: je raakt iets kwijt en krijgt het niet terug. Vraag je af: hoe vaak, hoe erg, kun je eromheen?
+> **Ernst.** 1 = het hindert niet. 2 = het hindert, maar de taak lukt. 3 = de taak mislukt of kost veel moeite. 4 = ramp: iets is weg en komt niet terug. Vraag je af: hoe vaak, hoe erg, kun je eromheen?
 
 | Letter | Probleem (korte naam) | Tester 1 | Tester 2 | Aantal | Ernst (1 tot 4) | Score | Plek in de volgorde |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -117,6 +117,8 @@ Handtekening tester 2: ..............................
 Welk probleem heeft ernst 4? Dat pak je altijd aan. ..........................
 
 **Verbeterpunten.** Havo twee, vwo drie.
+
+Vond je minder problemen? Schrijf er dan zoveel als je vond, en noteer wat jullie test niet liet zien.
 
 | | Voorbeeld (Studieplek) | Verbeterpunt 1 | Verbeterpunt 2 | Verbeterpunt 3 (vwo) |
 | --- | --- | --- | --- | --- |
@@ -145,7 +147,7 @@ Welk probleem heeft ernst 4? Dat pak je altijd aan. ..........................
 
 ## Thuis: maak het dossier af
 
-Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt, en wat twee testers daarover niet kunnen zeggen.
+Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt.
 
 ## Heb je nu gelijk? (extra)
 

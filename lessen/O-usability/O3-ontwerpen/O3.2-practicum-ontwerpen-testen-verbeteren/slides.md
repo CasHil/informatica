@@ -13,7 +13,7 @@ Snapt iemand anders jouw ontwerp?
 
 <!--
 Les O3.2, een practicumles. Vorige les: O3.1 Schetsen en prototypes maken. Volgende les: O3.3 Eindopdracht.
-Klaarleggen: werkblad O3.2 (één per leerling, het dossier), papier en stiften, kaartjes voor de schermen, wisbordjes, briefjes voor het exit-ticket. Een computer met `prototype.py` en `klikbaar.html` (uit deze map) voor wie een klikbaar prototype wil; papier is de standaard.
+Klaarleggen: werkblad O3.2 (één per tweetal, het dossier, en een extra blad 4 per leerling), papier en stiften, kaartjes voor de schermen, wisbordjes, briefjes voor het exit-ticket. Een computer met `prototype.py` en `klikbaar.html` (uit deze map) voor wie een klikbaar prototype wil; papier is de standaard.
 Groepen van vier: twee tweetallen die elkaar testen. Bij een oneven aantal tweetallen speel ik zelf tester of maak ik één groep van zes (zie lesplan).
 De apps in dit practicum zijn Studieplek, Broodkar, Roosterbord en Fietsklik.
 -->
@@ -81,13 +81,13 @@ clicks: 3
 
 # Een ontwerpkeuze krijgt een model en een verwachting
 
-<Keuzeregel keuze="De knop Boek is groot en staat onderaan." model="Fitts: groot en dichtbij raak je sneller." verwachting="2 van 2 testers tikken Boek de eerste keer goed." slecht="Gebruikers vinden het scherm fijn." />
+<Keuzeregel keuze="De knop Boek is groot en staat onderaan." model="Fitts: groot en dichtbij raak je sneller." verwachting="2 van 2 testers tikken de eerste keer op Boek." slecht="Gebruikers vinden het scherm fijn." />
 
 <!--
 UITLEG en VOORDOEN (0:07 tot 0:10). Eén nieuw idee: een ontwerpkeuze heeft drie delen: wat je koos, welk model uit O1.1 tot en met O1.4 erbij past, en een verwachting die een test kan weerleggen.
 Klik 0: "Mijn keuze, bij Studieplek: de knop Boek wordt groot en komt onderaan."
 Klik 1: "Het model: Fitts uit O1.3. Groot en dichtbij raak je sneller."
-Klik 2: "Mijn verwachting: twee van twee testers tikken Boek de eerste keer goed. Dat kan een test laten zien of niet. Als een tester ernaast tikt, klopt mijn verwachting niet en weet ik wat ik moet veranderen."
+Klik 2: "Mijn verwachting: twee van twee testers tikken de eerste keer op Boek. Dat kan een test laten zien of niet. Als een tester ernaast tikt, klopt mijn verwachting niet en weet ik wat ik moet veranderen."
 Klik 3: "Een verwachting als 'Gebruikers vinden het fijn' kan een test nooit weerleggen. Zo'n zin helpt niemand."
 Verbinding: ik zeg hardop dat het model uit O1.3 de reden van de keuze is en dat de verwachting hoort bij de test die ze daarna doen: van model naar ontwerp naar test.
 Wij doen: "De datum staat in donkergrijs, niet in lichtgrijs. Welk model, welke verwachting?" Kleur en contrast; "2 van 2 testers lezen de datum zonder te vragen".
@@ -108,8 +108,6 @@ App Broodkar: een broodje bestellen.
 CONTROLE 1 (0:09 tot 0:10; binnen de tijd van het voordoen, dat dus 2 minuten duurt). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is C: een aantal, een taak, een grens. Wie A, B of D kiest, schrijft een mening of een gevoel op: dat kan een test niet weerleggen. Ik vraag: "Welk getal kun je tellen?"
 Valt het tegen, dan bouwen we de drie zinnen op het bord om tot een telbare verwachting en gaat de klas daarna pas het practicum in.
-CONTROLE 1b (mondeling, wisbordjes ja of nee): "Je kiest een lichtgrijze datum omdat je dat mooi vindt. Is dat een ontwerpkeuze in deze les?" Goed: nee, er is geen model en geen verwachting.
-Vervolgvraag: "Schrijf een verwachting bij: de knop Bestel is twee keer zo breed." Voorbeeld: "Beide testers raken Bestel in één keer."
 -->
 
 ---
@@ -119,7 +117,7 @@ Vervolgvraag: "Schrijf een verwachting bij: de knop Bestel is twee keer zo breed
 <Planning />
 
 <!--
-PLANNING (0:10 tot 0:11, een halve minuut per slide voor 8 en 9). Ik loop de tijdlijn af. Mijlpaal 1: ontwerp v1 klaar, ik kijk mee en teken af terwijl jullie testen. Mijlpaal 2: twee tests gedaan, de testers tekenen het notulistblad. Mijlpaal 3: de verbeterlijst, ik teken af met één vraag aan beide leerlingen. Mijlpaal 4: versie 2 in het dossier; wat nog niet af is, maak je thuis af en ik teken het begin van O3.3 af.
+PLANNING (0:10 tot 0:11, een halve minuut per slide voor 8 en 9). Ik loop de tijdlijn af. Mijlpaal 1: ontwerp v1 klaar, ik kijk mee en teken af terwijl jullie testen. Mijlpaal 2: twee tests gedaan, de testers tekenen het notulistblad. Mijlpaal 3: de verbeterlijst, ik teken af met één vraag aan beide leerlingen. Mijlpaal 4: versie 2 in het dossier; wat nog niet af is, maak je thuis af en ik kijk het na de les van O3.3 na.
 Wie sneller is, gaat door met het volgende blok; wie achterloopt, laat ik niet hangen: hij zegt het me bij mijlpaal 1.
 Het dossier is het werkblad. Wat telt voor je cijfer, staat op de volgende slide en in het lesplan van O3.3.
 CONTROLE 1c (mondeling, wisbordjes ja of nee): "Is het cijfer dat je aan het eind krijgt een mijlpaal?" Goed: nee, een mijlpaal is een moment tijdens het werk waarop je laat zien wat er ligt. Nieuw geval om af te sluiten: "Jullie testers hebben het notulistblad getekend, maar de matrix is nog leeg. Welke mijlpalen zijn gehaald?" Mijlpaal 1 en 2.
@@ -159,8 +157,8 @@ Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes, zie het lesplan 
 # Maak versie 1 van je prototype
 
 - Vul samen blad 1 in
-- Eerst twee minuten zonder hulp
-- Vast? Lees een hint, vraag een tweetal
+- Verdeel: één tekent, één schrijft de keuzes
+- Vast na twee minuten? Hint, ander tweetal
 - Klaar? Probeer je taak zelf uit
 
 <Timer :minuten="11" />
@@ -168,6 +166,7 @@ Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes, zie het lesplan 
 <!--
 PRACTICUM: ONTWERP V1 (0:12 tot 0:23). Mijlpaal 1. Ik loop rond en luister; ik help niet met tekenen, ik vraag wel: "Wat verwacht je dat je tester doet?" en "Welk model hoort hierbij?".
 Ik zeg de zes punten: wat (blad 1: één taak in één zin zonder aanwijzing, minstens vier schermen ook Mislukt, drie keuzes met model en verwachting), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het andere tweetal, dan ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (test je eigen taak alvast en schrijf op wat je verandert). Achteraan op het werkblad staan hints per blad.
+Halverwege wisselen ze, zodat allebei elke keuze kunnen uitleggen.
 Papier is de standaard. Wie een klikbaar prototype wil, pakt `klikbaar.html` of `prototype.py` van de map en verandert alleen de teksten; dat kost meer tijd en hoeft niet.
 Havo: 4 schermen, 3 keuzes. Vwo: 5 schermen of meer (met Bezig), 4 keuzes, en de ernst van elke verwachting als hij niet klopt (ramp of niet).
 Controle in de les: ik teken mijlpaal 1 af terwijl de eerste testronde loopt, en kijk per tweetal naar drie dingen: taak, schermen, verwachtingen.
@@ -246,7 +245,7 @@ Ik loop rond, begin bij de tweetallen die bij controle 3 twijfelden.
 
 # Schrijf verbeterpunten en teken versie 2
 
-Havo: twee verbeterpunten. Vwo: drie. Teken daarna versie 2.
+Nu: havo één verbeterpunt, vwo twee. Thuis de rest. Teken daarna versie 2.
 
 Niet af? Maak blad 1 tot en met 3 thuis.
 
@@ -254,7 +253,7 @@ Niet af? Maak blad 1 tot en met 3 thuis.
 
 <!--
 PRACTICUM: VERBETEREN (0:39 tot 0:46). Mijlpaal 3 en 4. Eerst de verbeterpunten in drie delen (probleem met bewijs, verandering, controle) in 5 minuten, daarna 2 minuten om één verandering in versie 2 te zetten (teken het scherm opnieuw of pas het klikbare prototype aan).
-Mijlpaal 3: ik loop rond, teken af en stel één vraag per leerling: "Waarom staat dit probleem bovenaan?" of "Hoe weet je dat je verbetering werkt?". Een tweetal kost ongeveer een minuut. Ik haal dus niet alle tweetallen; wat ik niet haal, doe ik tijdens het schrijven in O3.3. Dat staat in het lesplan van O3.3.
+Mijlpaal 3: ik loop rond, teken af en stel één vraag per leerling: "Waarom staat dit probleem bovenaan?" of "Hoe weet je dat je verbetering werkt?". Een tweetal kost ongeveer een minuut. Ik haal dus niet alle tweetallen. Wie ik niet haal, krijgt de vraag later; dat staat in het lesplan van O3.3.
 Wat niet af is, is huiswerk: het dossier maken ze thuis af, ongeveer 15 tot 20 minuten (zie het lesplan), en ze nemen het mee naar O3.3.
 -->
 
@@ -264,14 +263,14 @@ Wat niet af is, is huiswerk: het dossier maken ze thuis af, ongeveer 15 tot 20 m
 
 X: ernst 3, bij 2 van 2 testers. Y: ernst 4, bij 1 van 2.
 
-1. Negen links worden er drie. Welk model, welke verwachting?
+1. Op het betaalscherm zie je nog eens wat je koos. Welk model past hierbij? Schrijf een verwachting met een aantal.
 2. Een tester zegt: raar. Wat schrijf je op?
 3. Wat doe je met X en met Y?
 4. Wat snap je nog niet?
 
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Maximaal vier minuten.
-Vraag 1 toetst doel 1: Hick (minder keuzes, sneller kiezen), verwachting met een aantal ("beide testers vinden Boek zonder te zoeken"). Vraag 2 toetst doel 2: wat hij deed en zei, wat hij verwachtte; geen oordeel. Vraag 3 toetst doel 3: score X is 3 keer 2 is 6, Y is 4 keer 1 is 4; beide gaan mee, X staat bovenaan en Y gaat mee omdat het een ramp is.
-Vooruitblik: "Volgende les maak je het dossier af en schrijf je zelf op waarom jouw ontwerpkeuzes werken. Neem je dossier mee. Terwijl jullie schrijven, teken ik de mijlpalen af die ik nog niet heb gezien."
+Vraag 1 toetst doel 1: herkennen (of werkgeheugen), verwachting met een aantal ("2 van 2 testers betalen zonder terug te gaan"). Vraag 2 toetst doel 2: wat hij deed en zei, wat hij verwachtte; geen oordeel. Vraag 3 toetst doel 3: score X is 3 keer 2 is 6, Y is 4 keer 1 is 4; beide gaan mee, X staat bovenaan en Y gaat mee omdat het een ramp is.
+Vooruitblik: "Volgende les maak je het dossier af en schrijf je zelf op waarom jouw ontwerpkeuzes werken. Neem je dossier mee. Na die les kijk ik op papier de mijlpalen na die ik nog niet heb gezien."
 Na de les noteer ik per vraag het percentage goed en fout. Schrijft meer dan een kwart bij vraag 1 een mening in plaats van een telbare verwachting, dan begin ik O3.3 met slide 5 en 6 van deze les (3 minuten; in O3.3 vervalt dan slide 8).
 -->

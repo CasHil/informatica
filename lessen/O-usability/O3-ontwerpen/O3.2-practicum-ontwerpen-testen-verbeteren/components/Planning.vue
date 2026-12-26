@@ -17,7 +17,7 @@ const mijlpalen = [
   { nr: 1, blok: 0, plek: 1, tekst: 'Ontwerp v1 klaar', wie: 'ik kijk mee' },
   { nr: 2, blok: 1, plek: 1, tekst: 'Twee tests gedaan', wie: 'testers tekenen' },
   { nr: 3, blok: 3, plek: 0.71, tekst: 'Verbeterlijst', wie: 'ik, met een vraag' },
-  { nr: 4, blok: 3, plek: 1, tekst: 'Versie 2 in het dossier', wie: 'ik, volgende les' },
+  { nr: 4, blok: 3, plek: 1, tekst: 'Versie 2 in het dossier', wie: 'ik, later' },
 ]
 </script>
 

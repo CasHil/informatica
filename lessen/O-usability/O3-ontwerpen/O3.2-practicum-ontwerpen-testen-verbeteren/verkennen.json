@@ -72,13 +72,13 @@
     "onderschriften": [
       "Een ontwerpkeuze: de knop Boek is groot en staat onderaan. Zo concreet dat je hem kunt tekenen.",
       "Het model: Fitts. Groot en dichtbij raak je sneller. Dat is de reden voor de keuze.",
-      "De verwachting: 2 van 2 testers tikken Boek de eerste keer goed. Een test kan dit tegenspreken: als een tester ernaast tikt, klopt de verwachting niet.",
+      "De verwachting: 2 van 2 testers tikken de eerste keer op Boek. Een test kan dit tegenspreken: als een tester ernaast tikt, klopt de verwachting niet.",
       "Een zwakke verwachting staat doorgestreept: ‘Gebruikers vinden het scherm fijn.’ Een test kan dit nooit weerleggen, dus het helpt niemand."
     ],
     "opdrachten": [
       {
         "vraag": "Welke twee delen horen bij de ontwerpkeuze om hem goed te maken, naast de keuze zelf?",
-        "antwoord": "Een model dat de keuze verklaart (Fitts) en een verwachting die een test kan weerleggen (2 van 2 testers tikken Boek de eerste keer goed)."
+        "antwoord": "Een model dat de keuze verklaart (Fitts) en een verwachting die een test kan weerleggen (2 van 2 testers tikken de eerste keer op Boek)."
       },
       {
         "vraag": "Waarom kan een test de verwachting ‘Gebruikers vinden het scherm fijn’ niet tegenspreken?",
