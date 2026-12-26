@@ -102,7 +102,7 @@ Wat de foute antwoorden betekenen:
 
 - Moment 2: A ziet alleen de plek, B verwart een veilige plek met terug kunnen draaien, C weet niet wat synchroniseren is.
 - Moment 3b of 3c, ja: de leerling haalt dataverlies en hersteltijd door elkaar.
-- Moment 3: A rekent vanaf 14:00, C vanaf 00:00, D neemt de hele dag.
+- Moment 3: A neemt het uur van de back-up, C rekent vanaf 00:00, D neemt de hele dag.
 - Moment 4: A beschermt een ander account, B verandert niets aan de rechten, D maakt het erger. Vraag na het goede antwoord: "Welke van de vier keuzes uit N1.5 is dit?" (verkleinen).
 - Moment 5: "niets" ziet niet dat een plan op papier nog niets bewijst; bij iets vaags vraag je "wat precies?".
 
@@ -134,7 +134,7 @@ Op de slide staat:
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat?" bij opdracht 2 en 3, "Wat is je volgende stap?" bij opdracht 4.
 
-**Huiswerk.** Havo: opdracht 2c, 4c, 4d en 5, ongeveer 18 minuten. Vwo: daarnaast 4a tot en met 4c, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
+**Huiswerk.** Havo: opdracht 2c, 4c, 4d en 5a tot en met 5e, ongeveer 18 minuten. Vwo: daarnaast 4a, 4b, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
 
 ## Afsluiting (exit-ticket)
 

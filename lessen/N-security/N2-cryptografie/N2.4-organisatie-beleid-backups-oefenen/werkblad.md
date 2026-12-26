@@ -199,12 +199,12 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 3.** Bij d: loop de vier regels één voor één langs en tel bij Z mee.
 - **Opdracht 3, hint 1.** Zoek eerst het moment van de laatste back-up vóór de storing.
 - **Opdracht 3, hint 2.** Bij de vrijdag: tel eerst tot zaterdag 00:00 en dan verder.
-- **Opdracht 3, hint 3.** Bij c: tel alleen de uren dat de winkel open is.
+- **Opdracht 3, hint 3.** Bij c: op welke uren van de dag komen er bestellingen binnen?
 - **Opdracht 4, hint 1.** Vraag bij elk vakje: kan deze persoon zijn werk zonder deze map doen?
-- **Opdracht 4, hint 2.** Bij b: tel de kruisjes in de rij van de baliemedewerker.
+- **Opdracht 4, hint 2.** Bij b: welke rij van je tabel hoort bij het gehackte account?
 - **Opdracht 4, hint 3.** Bij d: begin met "De eigenaar ...". Wat doet die, en vóór wanneer?
 - **Opdracht 5, hint 1.** Bij a: reken eerst `storing_uur - backup_uur` uit.
 - **Opdracht 5, hint 2.** Bij b: wat gebeurt er met de klok na 23:00? `-19 % 24` is 5: Python telt er 24 bij op.
-- **Opdracht 5, hint 3.** Bij d: `for storing in range(24):` loopt alle uren langs.
+- **Opdracht 5, hint 3.** Bij d: welke waarden moet `storing` één voor één krijgen? Kijk bij `range`.
 - **Opdracht 6, hint 1.** Schrijf per risico op welke maatregelen erbij passen.
 - **Opdracht 6, hint 2.** Tel de kosten op. Welk risico blijft over als het geld op is?
