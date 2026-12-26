@@ -1,0 +1,2045 @@
+{
+  "version": 3,
+  "sha": "008918550c79c11b114577f925353dffa2b03dfa",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-110.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of I2.6 opens with what the student learns",
+      "path": "/les/I2.6/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Past dit bij AI?"
+        },
+        {
+          "kind": "removed",
+          "text": "Wanneer kies je een model, en wanneer niet"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer gebruik je AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Soms is AI juist een slecht idee"
+        }
+      ],
+      "path": "/dia/I2.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Past dit bij AI?"
+        },
+        {
+          "kind": "removed",
+          "text": "Wanneer kies je een model, en wanneer niet"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer gebruik je AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Soms is AI juist een slecht idee"
+        }
+      ],
+      "path": "/dia/I2.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Past dit bij AI?"
+        },
+        {
+          "kind": "removed",
+          "text": "Wanneer kies je een model, en wanneer niet"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer gebruik je AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Soms is AI juist een slecht idee"
+        }
+      ],
+      "path": "/dia/I2.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Past dit bij AI?"
+        },
+        {
+          "kind": "removed",
+          "text": "Wanneer kies je een model, en wanneer niet"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer gebruik je AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Soms is AI juist een slecht idee"
+        }
+      ],
+      "path": "/dia/I2.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I2.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I2.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I2.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I2.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels, voorbeelden of een mens"
+        },
+        {
+          "kind": "added",
+          "text": "Regels, een model of een mens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden I2.6: Past dit probleem bij AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden I2.6: Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (I) De tweede. In wijk A met een cijfer lager dan 7 werden 4 van de 6 toegelaten, in wijk B met 7 of hoger maar 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger."
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Wijk A met een cijfer lager dan 7: 4 van de 6. Wijk B met een 7 of hoger: 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in: controleer de voorbeelden en de datums vóór de les met de bronnen in het lesplan."
+        },
+        {
+          "kind": "added",
+          "text": "Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in; de datums en de bron staan in het lesplan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Niet per se. Een model kan uit beide wijken er evenveel toelaten en binnen wijk B toch een 5 kiezen en een 9 afwijzen. Gelijke aantallen per groep zeggen nog niet dat elke leerling eerlijk is beoordeeld."
+        }
+      ],
+      "path": "/les/I2.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels, voorbeelden of een mens"
+        },
+        {
+          "kind": "added",
+          "text": "Regels, een model of een mens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden I2.6: Past dit probleem bij AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden I2.6: Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (I) De tweede. In wijk A met een cijfer lager dan 7 werden 4 van de 6 toegelaten, in wijk B met 7 of hoger maar 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger."
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Wijk A met een cijfer lager dan 7: 4 van de 6. Wijk B met een 7 of hoger: 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in: controleer de voorbeelden en de datums vóór de les met de bronnen in het lesplan."
+        },
+        {
+          "kind": "added",
+          "text": "Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in; de datums en de bron staan in het lesplan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Niet per se. Een model kan uit beide wijken er evenveel toelaten en binnen wijk B toch een 5 kiezen en een 9 afwijzen. Gelijke aantallen per groep zeggen nog niet dat elke leerling eerlijk is beoordeeld."
+        }
+      ],
+      "path": "/les/I2.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels, voorbeelden of een mens"
+        },
+        {
+          "kind": "added",
+          "text": "Regels, een model of een mens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I3.1 Practicum: een eigen model trainen"
+        },
+        {
+          "kind": "added",
+          "text": "I3.1 Practicum: je eigen AI-model trainen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I3.1 begint met vraag 2 van het exit-ticket en gebruikt de map materiaal die je op slide 16 uitdeelt."
+        },
+        {
+          "kind": "added",
+          "text": "I3.1 (zelf een model trainen) gebruikt twee bestanden die je op slide 16 uitdeelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Een computer met Python voor opdracht 3 (vwo, huiswerk), en de code van het werkblad als bestand besluiten.py. Deel het op slide 16 uit."
+        },
+        {
+          "kind": "removed",
+          "text": "De map materiaal van I3.1, om op slide 16 uit te delen."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 13: eerder verklapt het de drie vragen."
+        },
+        {
+          "kind": "added",
+          "text": "Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Een computer met Python voor opdracht 3 (vwo, huiswerk), en het bestand besluiten.py. Deel het op slide 16 uit."
+        },
+        {
+          "kind": "added",
+          "text": "leer.py en voorbeelden.txt van I3.1, om op slide 16 uit te delen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de meeste regels voor hoog risico vanaf 2 augustus 2026. Nakijken: de datums (eind 2025 lag er een voorstel om delen uit te stellen) en de stand in december 2026, op eur-lex.europa.eu en digital-strategy.ec.europa.eu."
+        },
+        {
+          "kind": "removed",
+          "text": "De vier klassen op slide 11 komen uit de uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden. Nakijken: of de voorbeelden nog kloppen."
+        },
+        {
+          "kind": "removed",
+          "text": "Jeffrey Dastin, Reuters (2018): een selectiemodel voor sollicitaties van een groot techbedrijf benadeelde vrouwen, omdat het leerde van eerdere aannames; het bedrijf stopte ermee. Nakijken: de feiten. Noem het in de les \"een groot techbedrijf\"."
+        },
+        {
+          "kind": "removed",
+          "text": "Autoriteit Persoonsgegevens (2020): het gebruik van nationaliteit in een risicomodel bij de kinderopvangtoeslag was onrechtmatig en discriminerend. Parlementaire ondervragingscommissie, \"Ongekend onrecht\" (december 2020). Nakijken: de exacte formuleringen. Gebruik het alleen als voorbeeld van grote gevolgen die moeilijk na te kijken waren, zonder namen."
+        },
+        {
+          "kind": "added",
+          "text": "Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de regels voor hoog risico, zoals onderwijs en werk, vanaf 2 december 2027 (uitgesteld in 2026). Bron: Europese Commissie, AI Act, geraadpleegd 26 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "De vier klassen op slide 11 komen uit dezelfde uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden."
+        },
+        {
+          "kind": "added",
+          "text": "Jeffrey Dastin, Reuters (2018): een model van een groot techbedrijf dat sollicitaties beoordeelde, benadeelde vrouwen. Het leerde van oude sollicitaties, vooral van mannen; het bedrijf stopte het project. Noem het in de les \"een groot techbedrijf\"."
+        },
+        {
+          "kind": "added",
+          "text": "Autoriteit Persoonsgegevens (2020): het gebruik van nationaliteit in een risicomodel bij de kinderopvangtoeslag was onrechtmatig en discriminerend. Zie NOS, 17 juli 2020. Gebruik het alleen als voorbeeld van grote gevolgen die moeilijk na te kijken waren, zonder namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling: \"In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?\" (I1.2). Leren. Noemt iemand waarnemen, vraag dan: \"Waar kwamen de voorbeelden vandaan?\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling: \"In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?\" (de vier processen uit I1.2). Leren. Noemt iemand waarnemen, vraag dan: \"Waar kwamen de voorbeelden vandaan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 3, beide samen: met een 9 in wijk B (2 van 6) kom je minder vaak binnen dan met een 5 in wijk A (4 van 6)."
+        },
+        {
+          "kind": "added",
+          "text": "Klik 3, beide samen: met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: op slide 9 zeg je dat Daan in I2.4 het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 74 min Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Kun je de regel opschrijven? Een cijfer onder de 5,5? Dan mis je de leerling die thuis iets heeft meegemaakt. Er is geen duidelijke regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Zijn er goede voorbeelden? We hebben oude lijsten. Maar waren dat goede keuzes, of gewoon de keuzes van toen? Dat is niet hetzelfde.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat kost een verkeerde uitkomst? Wie wordt overgeslagen, krijgt geen hulp. Dat is groot.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Een model kan helpen een lijst te maken, maar een mens beslist. Ik zeg dus ook wie het laatste woord heeft.\""
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: op slide 9 zeg je dat Daan in I2.4 (trainen en testen) het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 74 min Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 12 Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? D (een mens die nakijkt en herstelt) 3 Slide 11: wat staat bovenaan, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "4 12 Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? D (een mens die nakijkt en herstelt) 3 Slide 11, tweede regel: wie houdt toezicht, en waarom?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 3 (vwo, computer), 4 en 5 zijn huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 20 minuten: havo 4 en 5, vwo 3, 4 en 5. Wie thuis geen computer heeft, schrijft bij 3 alleen de voorspellingen op en draait het programma op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 vastzetting Wat leert het model van 24 besluiten? a tot en met e in de les a tot en met f in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 vastzetting Wat leert het model van 24 besluiten? c tot en met e in de les c tot en met f in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 154 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 153 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 Vooruitblik: volgende les train je zelf een model. Deel de map materiaal van I3.1 uit of zet hem online, zodat iedereen hem op de laptop heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 Vooruitblik: volgende les train je zelf een model. Deel twee bestanden uit de map materiaal van I3.1 uit: leer.py en voorbeelden.txt. Niet test_voorbeeld.txt (de reserve). Vwo krijgt ook materiaal/besluiten.py van deze les."
+        }
+      ],
+      "path": "/les/I2.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels, voorbeelden of een mens"
+        },
+        {
+          "kind": "added",
+          "text": "Regels, een model of een mens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I2.5 Taalmodellen: het volgende woord voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.5 Hoe een chatbot tekst schrijft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I3.1 Practicum: een eigen model trainen"
+        },
+        {
+          "kind": "added",
+          "text": "I3.1 Practicum: je eigen AI-model trainen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "I3.1 begint met vraag 2 van het exit-ticket en gebruikt de map materiaal die je op slide 16 uitdeelt."
+        },
+        {
+          "kind": "added",
+          "text": "I3.1 (zelf een model trainen) gebruikt twee bestanden die je op slide 16 uitdeelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Een computer met Python voor opdracht 3 (vwo, huiswerk), en de code van het werkblad als bestand besluiten.py. Deel het op slide 16 uit."
+        },
+        {
+          "kind": "removed",
+          "text": "De map materiaal van I3.1, om op slide 16 uit te delen."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 13: eerder verklapt het de drie vragen."
+        },
+        {
+          "kind": "added",
+          "text": "Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Een computer met Python voor opdracht 3 (vwo, huiswerk), en het bestand besluiten.py. Deel het op slide 16 uit."
+        },
+        {
+          "kind": "added",
+          "text": "leer.py en voorbeelden.txt van I3.1, om op slide 16 uit te delen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de meeste regels voor hoog risico vanaf 2 augustus 2026. Nakijken: de datums (eind 2025 lag er een voorstel om delen uit te stellen) en de stand in december 2026, op eur-lex.europa.eu en digital-strategy.ec.europa.eu."
+        },
+        {
+          "kind": "removed",
+          "text": "De vier klassen op slide 11 komen uit de uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden. Nakijken: of de voorbeelden nog kloppen."
+        },
+        {
+          "kind": "removed",
+          "text": "Jeffrey Dastin, Reuters (2018): een selectiemodel voor sollicitaties van een groot techbedrijf benadeelde vrouwen, omdat het leerde van eerdere aannames; het bedrijf stopte ermee. Nakijken: de feiten. Noem het in de les \"een groot techbedrijf\"."
+        },
+        {
+          "kind": "removed",
+          "text": "Autoriteit Persoonsgegevens (2020): het gebruik van nationaliteit in een risicomodel bij de kinderopvangtoeslag was onrechtmatig en discriminerend. Parlementaire ondervragingscommissie, \"Ongekend onrecht\" (december 2020). Nakijken: de exacte formuleringen. Gebruik het alleen als voorbeeld van grote gevolgen die moeilijk na te kijken waren, zonder namen."
+        },
+        {
+          "kind": "added",
+          "text": "Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de regels voor hoog risico, zoals onderwijs en werk, vanaf 2 december 2027 (uitgesteld in 2026). Bron: Europese Commissie, AI Act, geraadpleegd 26 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "De vier klassen op slide 11 komen uit dezelfde uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden."
+        },
+        {
+          "kind": "added",
+          "text": "Jeffrey Dastin, Reuters (2018): een model van een groot techbedrijf dat sollicitaties beoordeelde, benadeelde vrouwen. Het leerde van oude sollicitaties, vooral van mannen; het bedrijf stopte het project. Noem het in de les \"een groot techbedrijf\"."
+        },
+        {
+          "kind": "added",
+          "text": "Autoriteit Persoonsgegevens (2020): het gebruik van nationaliteit in een risicomodel bij de kinderopvangtoeslag was onrechtmatig en discriminerend. Zie NOS, 17 juli 2020. Gebruik het alleen als voorbeeld van grote gevolgen die moeilijk na te kijken waren, zonder namen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling: \"In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?\" (I1.2). Leren. Noemt iemand waarnemen, vraag dan: \"Waar kwamen de voorbeelden vandaan?\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling: \"In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?\" (de vier processen uit I1.2). Leren. Noemt iemand waarnemen, vraag dan: \"Waar kwamen de voorbeelden vandaan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 3, beide samen: met een 9 in wijk B (2 van 6) kom je minder vaak binnen dan met een 5 in wijk A (4 van 6)."
+        },
+        {
+          "kind": "added",
+          "text": "Klik 3, beide samen: met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: op slide 9 zeg je dat Daan in I2.4 het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 74 min Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Kun je de regel opschrijven? Een cijfer onder de 5,5? Dan mis je de leerling die thuis iets heeft meegemaakt. Er is geen duidelijke regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Zijn er goede voorbeelden? We hebben oude lijsten. Maar waren dat goede keuzes, of gewoon de keuzes van toen? Dat is niet hetzelfde.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat kost een verkeerde uitkomst? Wie wordt overgeslagen, krijgt geen hulp. Dat is groot.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Een model kan helpen een lijst te maken, maar een mens beslist. Ik zeg dus ook wie het laatste woord heeft.\""
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: op slide 9 zeg je dat Daan in I2.4 (trainen en testen) het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 74 min Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 12 Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? D (een mens die nakijkt en herstelt) 3 Slide 11: wat staat bovenaan, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "4 12 Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? D (een mens die nakijkt en herstelt) 3 Slide 11, tweede regel: wie houdt toezicht, en waarom?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 3 (vwo, computer), 4 en 5 zijn huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 20 minuten: havo 4 en 5, vwo 3, 4 en 5. Wie thuis geen computer heeft, schrijft bij 3 alleen de voorspellingen op en draait het programma op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 vastzetting Wat leert het model van 24 besluiten? a tot en met e in de les a tot en met f in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 vastzetting Wat leert het model van 24 besluiten? c tot en met e in de les c tot en met f in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 154 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 153 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 Vooruitblik: volgende les train je zelf een model. Deel de map materiaal van I3.1 uit of zet hem online, zodat iedereen hem op de laptop heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 Vooruitblik: volgende les train je zelf een model. Deel twee bestanden uit de map materiaal van I3.1 uit: leer.py en voorbeelden.txt. Niet test_voorbeeld.txt (de reserve). Vwo krijgt ook materiaal/besluiten.py van deze les."
+        }
+      ],
+      "path": "/les/I2.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels, voorbeelden of een mens"
+        },
+        {
+          "kind": "added",
+          "text": "Regels, een model of een mens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad I2.6: Past dit probleem bij AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad I2.6: Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat mag het model bij c wel doen, en wat niet?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Het model leert van aanvragen die vroeger zijn gecontroleerd. Wat is daar het risico van?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat het model bij c wel mag doen, en wat niet."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Het model leert van aanvragen die vroeger zijn gecontroleerd. Schrijf op wat daar het risico van is."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tel per wijk hoeveel leerlingen zijn toegelaten."
+        },
+        {
+          "kind": "added",
+          "text": "Zo vaak werd je per wijk toegelaten. Deze tellingen zag je op het bord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "wijk A"
+        },
+        {
+          "kind": "removed",
+          "text": "wijk B"
+        },
+        {
+          "kind": "added",
+          "text": "wijk A 9 12"
+        },
+        {
+          "kind": "added",
+          "text": "wijk B 3 12"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tel hetzelfde per cijfer."
+        },
+        {
+          "kind": "added",
+          "text": "En zo vaak per cijfer. Ook deze zag je op het bord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "cijfer 7 of hoger"
+        },
+        {
+          "kind": "removed",
+          "text": "cijfer lager dan 7"
+        },
+        {
+          "kind": "added",
+          "text": "cijfer 7 of hoger 7 12"
+        },
+        {
+          "kind": "added",
+          "text": "cijfer lager dan 7 5 12"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tel hetzelfde per club."
+        },
+        {
+          "kind": "added",
+          "text": "Tel nu zelf hetzelfde per club."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij welke twee kolommen is het verschil in toelating het grootst?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Een leerling uit wijk B heeft een 9 en zit niet in een club. Een leerling uit wijk A heeft een 5 en zit in een club. Wie werd vroeger vaker toegelaten: een leerling zoals de eerste of zoals de tweede? Is dat eerlijk? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op bij welke twee kolommen het verschil in toelating het grootst is."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijk twee groepen: wijk B met een 7 of hoger, en wijk A met een cijfer lager dan 7. Hoeveel van elke groep zijn toegelaten? Is dat eerlijk? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Je haalt de kolom \"wijk\" weg en traint het model op de andere kolommen. Waarom verandert er dan bijna niets?"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Je haalt de kolom \"wijk\" weg en traint het model op de andere kolommen. Leg uit waarom er dan bijna niets verandert."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geeft kans(besluiten, \"wijk\", \"B\")? Schrijf eerst je voorspelling op. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Print ook kans(besluiten, \"club\", \"ja\") en kans(besluiten, \"club\", \"nee\"). Wat valt je op?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel wat kans(besluiten, \"wijk\", \"B\") geeft. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Voorspelling: ........................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Print ook kans(besluiten, \"club\", \"ja\") en kans(besluiten, \"club\", \"nee\"). Schrijf op wat je opvalt."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat een model bij opdracht 2 uit wijk A en B precies even veel leerlingen toelaat. Is het dan eerlijk? Leg uit met een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kun je in een paar stappen opschrijven hoe je het doet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Denk bij vraag 3 aan de persoon die last heeft als het misgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij e: wie koos vroeger welke aanvragen werden gecontroleerd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Bij c: tel eerst alleen de rijen met club ja."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij e: zoek alle leerlingen uit wijk B met een 7 of hoger. Hoeveel werden toegelaten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij f: vergelijk de kolommen wijk en club rij voor rij."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij c moet de if twee dingen controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij d: begin met toegelaten, totaal = kans(besluiten, kolom, waarde)."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Denk bij elke stelling aan de 24 besluiten van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Hoe erg is het voor iemand als dit systeem het fout heeft?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Neem een probleem van school, je sport of je bijbaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: kijk binnen één wijk naar de cijfers van wie wel en niet mag."
+        }
+      ],
+      "path": "/les/I2.6/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels, voorbeelden of een mens"
+        },
+        {
+          "kind": "added",
+          "text": "Regels, een model of een mens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad I2.6: Past dit probleem bij AI?"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad I2.6: Wanneer gebruik je AI, en wanneer niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat mag het model bij c wel doen, en wat niet?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Het model leert van aanvragen die vroeger zijn gecontroleerd. Wat is daar het risico van?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat het model bij c wel mag doen, en wat niet."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Het model leert van aanvragen die vroeger zijn gecontroleerd. Schrijf op wat daar het risico van is."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tel per wijk hoeveel leerlingen zijn toegelaten."
+        },
+        {
+          "kind": "added",
+          "text": "Zo vaak werd je per wijk toegelaten. Deze tellingen zag je op het bord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "wijk A"
+        },
+        {
+          "kind": "removed",
+          "text": "wijk B"
+        },
+        {
+          "kind": "added",
+          "text": "wijk A 9 12"
+        },
+        {
+          "kind": "added",
+          "text": "wijk B 3 12"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tel hetzelfde per cijfer."
+        },
+        {
+          "kind": "added",
+          "text": "En zo vaak per cijfer. Ook deze zag je op het bord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "cijfer 7 of hoger"
+        },
+        {
+          "kind": "removed",
+          "text": "cijfer lager dan 7"
+        },
+        {
+          "kind": "added",
+          "text": "cijfer 7 of hoger 7 12"
+        },
+        {
+          "kind": "added",
+          "text": "cijfer lager dan 7 5 12"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tel hetzelfde per club."
+        },
+        {
+          "kind": "added",
+          "text": "Tel nu zelf hetzelfde per club."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij welke twee kolommen is het verschil in toelating het grootst?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Een leerling uit wijk B heeft een 9 en zit niet in een club. Een leerling uit wijk A heeft een 5 en zit in een club. Wie werd vroeger vaker toegelaten: een leerling zoals de eerste of zoals de tweede? Is dat eerlijk? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op bij welke twee kolommen het verschil in toelating het grootst is."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijk twee groepen: wijk B met een 7 of hoger, en wijk A met een cijfer lager dan 7. Hoeveel van elke groep zijn toegelaten? Is dat eerlijk? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Je haalt de kolom \"wijk\" weg en traint het model op de andere kolommen. Waarom verandert er dan bijna niets?"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Je haalt de kolom \"wijk\" weg en traint het model op de andere kolommen. Leg uit waarom er dan bijna niets verandert."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geeft kans(besluiten, \"wijk\", \"B\")? Schrijf eerst je voorspelling op. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Print ook kans(besluiten, \"club\", \"ja\") en kans(besluiten, \"club\", \"nee\"). Wat valt je op?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel wat kans(besluiten, \"wijk\", \"B\") geeft. Controleer het daarna met de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Voorspelling: ........................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Print ook kans(besluiten, \"club\", \"ja\") en kans(besluiten, \"club\", \"nee\"). Schrijf op wat je opvalt."
+        },
+        {
+          "kind": "added",
+          "text": "....................................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat een model bij opdracht 2 uit wijk A en B precies even veel leerlingen toelaat. Is het dan eerlijk? Leg uit met een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kun je in een paar stappen opschrijven hoe je het doet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Denk bij vraag 3 aan de persoon die last heeft als het misgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij e: wie koos vroeger welke aanvragen werden gecontroleerd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Bij c: tel eerst alleen de rijen met club ja."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij e: zoek alle leerlingen uit wijk B met een 7 of hoger. Hoeveel werden toegelaten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij f: vergelijk de kolommen wijk en club rij voor rij."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij c moet de if twee dingen controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij d: begin met toegelaten, totaal = kans(besluiten, kolom, waarde)."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Denk bij elke stelling aan de 24 besluiten van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Hoe erg is het voor iemand als dit systeem het fout heeft?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Neem een probleem van school, je sport of je bijbaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: kijk binnen één wijk naar de cijfers van wie wel en niet mag."
+        }
+      ],
+      "path": "/les/I2.6/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "I2.6 Past dit probleem bij AI? Vooroordelen en grenzen"
+        },
+        {
+          "kind": "added",
+          "text": "I2.6 Wanneer gebruik je AI, en wanneer niet?"
+        }
+      ],
+      "path": "/les/I3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
