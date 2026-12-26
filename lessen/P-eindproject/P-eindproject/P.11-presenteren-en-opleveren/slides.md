@@ -237,7 +237,7 @@ clicks: 4
 1. Gebruiker en probleem zijn duidelijk
 2. De proef werkt en laat de taak zien
 3. Er is bewijs, en de gebreken zijn genoemd
-4. Iedereen spreekt en beantwoordt vragen
+4. Beide vertellers spreken en beantwoorden vragen
 
 </Stagger>
 
@@ -284,7 +284,7 @@ PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed ging
 Richttijd: drie minuten de vier delen schrijven, één minuut de proef kiezen en oefenen, één minuut verdelen, twee minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
 Ik loop langs de groepen: begint de pitch bij Ria en niet bij de code? Is de proef opgeschreven? Staat er een bekend gebrek?
 Is het opleverdossier van een groep leeg, dan is de oplevering de eerste prioriteit en mag de pitch korter.
-De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bij een groep van drie: twee), de rest bezoekt.
+De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (groep van drie: in ronde 1 blijven A en C, in ronde 2 B en C; C is de leerling die het minst sprak), de rest bezoekt.
 -->
 
 ---
@@ -311,7 +311,7 @@ Weer twee tafels en twee kaarten van opdracht 4.
 <Timer :minuten="8" />
 
 <!--
-DEMOMARKT RONDE 2 (0:37 tot 0:46). Eerst één minuut wisselen: wie bleef, gaat bezoeken, en andersom. Een groep van drie: de leerling die in ronde 1 bezocht, blijft nu, samen met de leerling die het minst sprak. Die leerling bezoekt bij het laatste bezoek zelf één tafel en vult één kaart in.
+DEMOMARKT RONDE 2 (0:37 tot 0:46). Eerst één minuut wisselen: wie bleef, gaat bezoeken, en andersom. Groep van drie: nu blijven B en C, A bezoekt. C, de leerling die het minst sprak, gaat bij het laatste bezoek zelf naar één tafel.
 Daarna weer twee bezoeken van vier minuten.
 Ik let op: alle groepsleden hebben gesproken (A3). Wie niet sprak, krijgt van mij een vraag bij de tafel.
 Om 0:45 zeg ik: "Laat de laatste feedbackkaart bij de groep achter."
@@ -328,7 +328,7 @@ Om 0:45 zeg ik: "Laat de laatste feedbackkaart bij de groep achter."
 <!--
 EXIT-TICKET (0:46 tot 0:50). Na de les noteer ik per antwoord het percentage. Iedereen werkt alleen, op een briefje met naam, en levert het in bij de deur.
 Vraag 1 (doel 1): eerste zin: voor wie en welk probleem, in de woorden van de gebruiker (geen "wij hebben ... gemaakt"). Vraag 2 (doel 2): bijvoorbeeld hoe je het start en wat het niet kan. Vraag 3 (doel 3): een top en een tip over één criterium van een groep die je zag.
-De groepen leveren ook het opleverdossier in op de afgesproken plek (werkblad opdracht 3, eerste regel). Hebben minder dan 80% vraag 1 goed, dan begin ik P.12 met één voorbeeld van een eerste zin die bij de gebruiker begint.
+Vandaag zag ik de pitch. Het opleverdossier bekijk ik na de inleverdatum in de repository. Hebben minder dan 80% vraag 1 goed, dan begin ik P.12 met één voorbeeld van een eerste zin die bij de gebruiker begint.
 -->
 
 ---

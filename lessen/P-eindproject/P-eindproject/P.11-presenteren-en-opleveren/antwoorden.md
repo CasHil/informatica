@@ -72,7 +72,7 @@ Per criterium een cijfer van 0 tot 3, per bezoeker. Je gebruikt dezelfde vier vo
 | 1 Gebruiker en probleem | Geen gebruiker genoemd, alleen techniek | Gebruiker of probleem, niet allebei | Na twee minuten kan een bezoeker in één zin zeggen voor wie en welk probleem | Het probleem in de woorden van de gebruiker, met een citaat of reactie van de gebruiker |
 | 2 De proef en de demo | De demo mislukt of is niet voorbereid | De demo werkt maar toont niet de taak | De voorbereide proef werkt en laat de taak van de gebruiker zien | De proef werkt en laat ook zien wat de test veranderde |
 | 3 Bewijs en eerlijkheid | Geen bewijs, geen gebreken | Alleen bewijs of alleen gebreken | Bewijs met een aantal testers en wat ze deden, plus bekende gebreken | Bewijs, gebreken en wat de test niet liet zien (hoe weinig testers, wie het waren) |
-| 4 Iedereen spreekt | Eén leerling doet alles | Iedereen spreekt, maar alleen het opgeschreven stuk | Iedereen spreekt en beantwoordt een vraag over zijn deel | Ook de andere groepsleden vullen aan; het antwoord noemt de gebruiker |
+| 4 Beide vertellers | Eén leerling doet alles | Beide vertellers spreken, maar alleen het opgeschreven stuk | Beide vertellers spreken en beantwoorden een vraag | Ze vullen elkaar aan; het antwoord noemt de gebruiker |
 
 Dit sluit aan op onderdeel 7 in P.1: niveau 2 vraagt probleem, gebruiker, een demo met een voorbereide proef, een terugblik (in deel 3: wat de test veranderde) en dat iedereen spreekt; niveau 3 voegt de gebruiker aan het woord en antwoorden zonder af te lezen toe.
 
@@ -111,4 +111,4 @@ Per groep een regel. Kijk ongeveer een minuut per groep, in ronde 1 of 2:
 | Groep | 1 Gebruiker | 2 Proef | 3 Bewijs | 4 Spreken (wie niet?) | Opleverdossier |
 | --- | --- | --- | --- | --- | --- |
 
-Teken mijlpaal 11 af als het opleverdossier compleet is en je de pitch (deels) hebt gezien. Heb je een groep niet gezien, gebruik dan de feedbackkaarten die daar liggen. Is het dossier niet af, dan heeft de groep tot de volgende schooldag. Een ontbrekende README is geen reden om de pitch over te slaan.
+Vandaag zie je de pitch. Het dossier bekijk je na de inleverdatum in de repository. Teken dan mijlpaal 11 af als het compleet is en je de pitch (deels) hebt gezien. Heb je een groep niet gezien, gebruik dan de feedbackkaarten die daar liggen. De inleverdatum is de volgende schooldag. Een ontbrekende README is geen reden om de pitch over te slaan.
