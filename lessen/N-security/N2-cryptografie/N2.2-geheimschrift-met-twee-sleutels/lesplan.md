@@ -120,14 +120,14 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: havo opdracht 2a tot en met 2c, 3b, 3c en 4a; vwo 2a, 2c, 2d, 2e, 3b, 3c en 4a. Thuis: 3d, 3e, 4b en 5.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
+- Wat: havo opdracht 2a, 2b, 3b, 3c en 4a; vwo 2a, 2c, 2d, 2e, 3b, 3c en 4a. Thuis: 3d, 3e, 4b en 5; havo ook 2c.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
 - Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
-- Klaar: opdracht 6.
+- Klaar: havo 4b, vwo opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 2a tot en met 2c | Sleutels tellen met een tabel en de som | in de les | 2a en 2c in de les | 3 (vwo 2) |
+| 2a tot en met 2c | Sleutels tellen met een tabel en de som | 2a en 2b in de les, 2c thuis | 2a en 2c in de les | 3 (vwo 2) |
 | 2d en 2e | Het kwadraat: 10 keer zoveel mensen, 100 keer zoveel sleutels | niet | in de les | 2 |
 | 3b en 3c | De zoekwedstrijd nabespreken: stappen tellen, invullen | in de les | in de les | 3 (vwo 2) |
 | 3d en 3e | Een miljoen namen; de woorden invullen | thuis | thuis | 2 |
@@ -138,7 +138,7 @@ Op de slide staat:
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat is je volgende stap?" bij opdracht 2 en 3, "Hoe controleer je dat?" bij opdracht 4.
 
-**Huiswerk.** Opdracht 3d, 3e, 4b en 5, samen ongeveer 20 minuten; vwo noemt bij 4b ook getallen. Opdracht 6 is extra.
+**Huiswerk.** Opdracht 3d, 3e, 4b en 5, en voor havo ook 2c, samen ongeveer 20 minuten; vwo noemt bij 4b ook getallen. Opdracht 6 is extra voor vwo.
 
 ## Afsluiting (exit-ticket)
 
@@ -146,7 +146,7 @@ Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het r
 
 1. Twintig mensen: hoeveel gedeelde sleutels, hoeveel sleutelparen? (doel 1; 190 en 20)
 2. Waarom mag een open slot openbaar zijn? (doel 2; heen makkelijk, terug heel moeilijk, behalve met het geheim)
-3. Je stuurt een groot bestand naar een webwinkel die je niet kent. Welke keuze, en waarom? (doel 3; hybride)
+3. Jij en je zus delen elke avond een groot bestand aan de keukentafel. Welke keuze, en waarom? (doel 3; gedeelde sleutel)
 4. Wat snap je nog niet helemaal?
 
 Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de volgende les met één minuut de vier vragen op een nieuwe situatie. Onder 80% bij vraag 1 of 2: stel die vraag begin volgende les nog eens aan een willekeurige leerling.
@@ -157,7 +157,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de
 
 - **Havo:** sleutels tellen met een tabel en de som met getallen (opdracht 2a tot en met 2c), de valdeur (opdracht 3) en kiezen met de vier vragen (opdracht 4). Geen formule met letters.
 - **Vwo:** daarnaast het kwadraat (opdracht 2d en 2e), getallen bij elke keuze (opdracht 4) en Python voor het schalen (opdracht 5f). RSA volgt in N2.6.
-- **Sneller klaar:** opdracht 6, de valdeur in Python.
+- **Sneller klaar:** havo opdracht 4b, vwo opdracht 6 (de valdeur in Python).
 - **Meer steun nodig:** opdracht 2a samen met jou, met de tekening van zes punten, en de vier vragen bij elke keuze.
 
 ## Misconcepties

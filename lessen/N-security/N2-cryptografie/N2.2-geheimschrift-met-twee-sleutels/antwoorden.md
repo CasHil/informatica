@@ -86,7 +86,7 @@ Uitvoer: `46` (46 mensen: 1035 sleutels; 45 mensen: 990).
 
 Veelgemaakte fouten: `/` in plaats van `//` (dan komt er een kommagetal, `10.0`); `>` in plaats van `<=` in de voorwaarde van de `while` (dan draait de lus niet). Een `while`-lus die bij 0 of 1 begint, geeft ook het goede antwoord.
 
-## Opdracht 6: Bouw de valdeur in Python (extra)
+## Opdracht 6: Bouw de valdeur in Python (vwo, extra)
 
 **a.** (T1) `169` en `('Wout', 5)`.
 
@@ -116,5 +116,5 @@ Uitvoer: `Wout`. De dictionary `omgekeerd` is de valdeur: de lijst op nummer.
 
 1. (T1) 190 gedeelde sleutels (20 × 19 : 2), 20 sleutelparen. Veelgemaakte fouten: 380 (20 × 19 zonder te delen door twee) en 400 (20 × 20).
 2. (R) Het slot is een bewerking die heen makkelijk is en terug heel moeilijk, behalve met het geheim (de valdeur). Iedereen mag het slot gebruiken en zien, maar zonder het geheim komt niemand terug. Een leerling mag het met de lijst uitleggen: de lijst op naam is het slot, de lijst op nummer het geheim. Veelgemaakte fout: "Omdat het slot zo ingewikkeld is dat niemand het snapt."
-3. (T2) Hybride: eerst een sleutelpaar om een sleutel af te spreken (je kent de winkel niet), daarna een gedeelde sleutel voor het grote bestand (snel). Wie "sleutelpaar" zegt zonder rekening te houden met de grootte, krijgt de vraag "hoe lang duurt dat voor 2 GB?". Veelgemaakte fouten: "alleen een sleutelpaar" (let niet op de hoeveelheid) en "alleen een gedeelde sleutel" (met een vreemde kun je niets afspreken).
+3. (T2) Gedeelde sleutel: jullie zijn met twee en kunnen aan tafel een sleutel afspreken, en een gedeelde sleutel is snel bij een groot bestand. Grens: de sleutel moet geheim blijven. Veelgemaakte fouten: "hybride, want het bestand is groot" (een sleutelpaar is niet nodig als je samen een sleutel kunt afspreken) en "een sleutelpaar" (traag bij een groot bestand).
 4. Geen label. Eigen vraag. Als veel leerlingen hier "hoe weet ik dat het slot echt van de winkel is" opschrijven, dan is dat de opening van N2.3.

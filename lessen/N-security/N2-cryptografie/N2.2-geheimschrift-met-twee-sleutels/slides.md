@@ -189,7 +189,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:21 tot 0:23). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: A. Het slot is zoals de lijst: heen makkelijk, terug zonder het geheim heel veel werk.
-Wie B kiest, denkt dat ingewikkeld veilig is: bij Caesar (E2.2) bleek dat 25 sleutels niet genoeg waren. Veilig komt van het aantal stappen dat je nodig hebt, zoals bij de lijst: een miljoen stappen tegenover twintig. Wie C kiest, vergeet dat de meeluisteraar het slot wel ziet; dat is juist de afspraak. Wie D kiest, ziet niet dat de afspraak niet geheim hoeft te zijn.
+Wie B kiest, denkt dat ingewikkeld veilig is: bij Caesar (E2.2) bleek dat 25 sleutels niet genoeg waren. Veilig is het pas als een aanvaller geen slimmere weg heeft dan heel veel stappen zetten. Wie C kiest, vergeet dat de meeluisteraar het slot wel ziet; dat is juist de afspraak. Wie D kiest, ziet niet dat de afspraak niet geheim hoeft te zijn.
 CONTROLE 3b, doel 2, mondeling op het wisbordje: "Een bewerking is heen én terug even lastig. Is dat een valdeur? Ja of nee." Goed: nee, bij een valdeur is heen makkelijk en terug heel moeilijk, behalve met het geheim.
 Heeft minder dan 80% het goed, dan laat ik slide 10 nog eens zien, klik 3 en klik 4 naast elkaar.
 -->
@@ -206,9 +206,9 @@ clicks: 3
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: hybride. Eerst laat ik de klas voorspellen: "Een bestand van 1000 stukjes. Een sleutelpaar rekent honderd keer zoveel per stukje als een gedeelde sleutel. Wat kies je?"
 Klik 1: "Alles met het sleutelpaar: 100 000 eenheden. Veilig, maar traag."
 Klik 2: "Alles met een gedeelde sleutel: 1000. Snel, maar met een vreemde kun je die sleutel niet afspreken."
-Klik 3: "Samen: één stap met het sleutelpaar om een sleutel af te spreken, daarna de gedeelde sleutel voor de rest. 1100. Dit is wat HTTPS deed in E2.2: de sessiesleutel in een kistje."
+Klik 3: "Samen: één stap met het sleutelpaar om een sleutel af te spreken, daarna de gedeelde sleutel voor de rest. 1100. Dit is het kistje uit E2.2, nu met de reden. HTTPS deed het vroeger precies zo; tegenwoordig spreekt het de sleutel op een andere manier af."
 Ik zeg eerlijk dat de verhouding 100 een voorbeeld is; in de praktijk is een sleutelpaar ordes van grootte trager (lesplan, Materiaal).
-De klas let op de drie totalen (100 000, 1000 en 1100); een leerling verklaart waarom samen het zuinigst is. Verbinding: dit is het kistje van HTTPS uit E2.2, nu met de reden.
+De klas let op de drie totalen (100 000, 1000 en 1100); een leerling verklaart waarom samen het zuinigst is.
 Dat is de naam hybride: een gedeelde sleutel (symmetrisch) voor de gegevens, een sleutelpaar (asymmetrisch) voor het afspreken. Meer namen niet.
 -->
 
@@ -319,14 +319,14 @@ Heeft minder dan 80% het goed, dan doe ik samen met de klas nog een scenario, bi
 
 # Nu jij, op het werkblad
 
-- Havo doet 2a-2c, 3b, 3c, 4a.
+- Havo doet 2a, 2b, 3b, 3c, 4a.
 - Vwo doet 2a, 2c-2e, 3b, 3c, 4a.
 - De eerste twee minuten werk je alleen.
 - Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Thuis: 3d, 3e, 4b en 5. Klaar? Opdracht 6.
+Thuis: 3d, 3e, 4b, 5; havo ook 2c.<br>Klaar? Havo: 4b. Vwo: 6.
 
 </div>
 
@@ -334,9 +334,9 @@ Thuis: 3d, 3e, 4b en 5. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo 4b, vwo opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een scenario samen en werkt de klas korter zelfstandig.
-De eerste minuut gaat op aan opstarten (werkblad en rekenmachine pakken). Havo: 2a tot en met 2c (3 minuten), 3b en 3c (3 minuten), 4a (3 minuten). Vwo: 2a en 2c (2 minuten), 2d en 2e (2 minuten), 3b en 3c (2 minuten), 4a (3 minuten), alleen situatie i en iii.
+De eerste minuut gaat op aan opstarten (werkblad en rekenmachine pakken). Havo: 2a en 2b (3 minuten), 3b en 3c (3 minuten), 4a (3 minuten). Vwo: 2a en 2c (2 minuten), 2d en 2e (2 minuten), 3b en 3c (2 minuten), 4a (3 minuten), alleen situatie i en iii.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 
@@ -346,15 +346,15 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat
 
 1. Twintig mensen: hoeveel sleutels, hoeveel paren?
 2. Waarom mag een slot openbaar zijn?
-3. Groot bestand naar een vreemde: welke keuze?
+3. Groot bestand, met je zus aan tafel: welke keuze?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
 1. Doel 1: 20 × 19 : 2 = 190 gedeelde sleutels, tegenover 20 sleutelparen.
 2. Doel 2: heen is makkelijk, terug heel moeilijk, behalve met het geheim (de valdeur).
-3. Doel 3: hybride: eerst een sleutelpaar om een sleutel af te spreken, dan een gedeelde sleutel omdat het bestand groot is en de webwinkel een vreemde is.
-Na de les noteer ik per antwoord het percentage: vraag 1 goed … %, vraag 2 goed … %, vraag 3 hybride … %, anders … %. Heeft minder dan 80% vraag 3 goed, dan begin ik de volgende les met één minuut de vier vragen op een nieuwe situatie.
+3. Doel 3: een gedeelde sleutel: het zijn twee mensen die aan tafel een sleutel kunnen afspreken, en die rekent snel bij een groot bestand. Grens: de sleutel moet geheim blijven.
+Na de les noteer ik per antwoord het percentage: vraag 1 goed … %, vraag 2 goed … %, vraag 3 gedeelde sleutel … %, hybride … %, anders … %. Heeft minder dan 80% vraag 3 goed, dan begin ik de volgende les met één minuut de vier vragen op een nieuwe situatie.
 -->
 
 ---

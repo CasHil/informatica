@@ -13,7 +13,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: Kies een sleutel voor twee situaties
 
-**a.** Twee vriendinnen zien elkaar elke dag op school en delen één map met foto's. Wat kiezen ze: gedeelde sleutel, sleutelpaar of hybride? Schrijf de keuze, een reden en een grens op. De drie woorden staan uitgelegd bij opdracht 4.
+**a.** Twee vriendinnen zien elkaar elke dag op school en delen één map met foto's. Wat kiezen ze: gedeelde sleutel, sleutelpaar of hybride? Schrijf de keuze, een reden en een grens op. De drie woorden staan uitgelegd in het kader boven opdracht 4.
 
 Keuze: ............................  Reden: ...............................................................
 
@@ -152,7 +152,7 @@ print(aantal_sleutels(5))
 
 **f.** (vwo) Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
 
-## Opdracht 6: Bouw de valdeur in Python (extra)
+## Opdracht 6: Bouw de valdeur in Python (vwo, extra)
 
 ```python
 kluizen = {"Bas": 303, "Mees": 318, "Pien": 304, "Sam": 169, "Wout": 393, "Yara": 258}
@@ -183,7 +183,7 @@ print(naam_bij_nummer(393))
 
 1. Twintig mensen: hoeveel gedeelde sleutels, hoeveel sleutelparen?
 2. Waarom mag een open slot openbaar zijn?
-3. Je stuurt een groot bestand naar een webwinkel die je niet kent. Welke keuze, en waarom?
+3. Jij en je zus delen elke avond een groot bestand aan de keukentafel. Welke keuze, en waarom?
 4. Wat snap je nog niet helemaal?
 
 ## Hints
