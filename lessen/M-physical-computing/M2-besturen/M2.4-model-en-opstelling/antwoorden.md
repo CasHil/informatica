@@ -1,4 +1,4 @@
-# Antwoorden M2.4: Practicum, het proces modelleren en de opstelling bouwen
+# Antwoorden M2.4: Eindopdracht besturing 1: model en opstelling
 
 Alle getallen komen uit `opstelling_test.py` met `scenarios.py` en `sim_microbit.py` (gedraaid op 13 december 2026). De nagebootste wereld geeft bij dezelfde invoer altijd dezelfde uitvoer, ook met ruis.
 
@@ -43,6 +43,8 @@ Acties: in `aan` pin1 op 1, in `uit` en `fout` pin1 op 0.
 Verschil sensor: 456,3 − 360,3 = 96,0. Verschil graden: 22,9 − 18,0 = 4,9. Per graad: 96,0 / 4,9 = **19,6**, dus ongeveer **20**. Bij 0 graden: 360,3 − 19,6 × 18,0 ≈ 7,7. Dat is kleiner dan 10, dus delen is genoeg (deze sensor heeft geen nulpunt zoals de 140 van M1.4). De regel: `graden = pin0.read_analog() / 20`. Keur alles tussen 18 en 22 per graad goed. Zonder het gemiddelde kan de uitkomst door ruis een paar eenheden afwijken.
 
 **Stap 3d.** (I) Eén meting heeft ruis: de sensor schommelt een paar eenheden om de echte waarde. Het gemiddelde van drie metingen schommelt minder. Dit antwoord geldt voor alle drie de processen.
+
+**Stap 3e.** (I) Ja, bij een uitschieter. Uit 360, 362 en 900 komt gemiddeld ongeveer 541, terwijl de echte waarde rond 361 ligt. De middelste waarde (362) heeft daar geen last van. Ook een waarde die snel verandert, geeft een gemiddelde dat achterloopt.
 
 ### Plantenbak
 
@@ -120,8 +122,8 @@ Bij twijfel stel je één vraag: "Wat ziet de sensor op het moment dat je van de
 | Moment | Slide | Goed | Fout betekent |
 | --- | --- | --- | --- |
 | Ophaalvraag | 2 | B (de regelaar) | A of C: wat het programma aanraakt; D: het proces is wat bestuurd wordt |
-| 1 | 7 | C (na 60 s hoogstens 2 s buiten 19 tot 21 graden) | A, B, D: een wens |
-| 2 | 9 | A (de deur staat 60 s open) | B, C: een actie, hoort bij de toestand; D: een ding, geen voorwaarde |
+| 1 | 7 | C (na een druk op de knop is de deur binnen 2 s open) | A, B, D: een wens |
+| 2 | 9 | A (de sensor meet weinig licht) | B, C: een actie, hoort bij de toestand; D: een ding, geen voorwaarde |
 | 3 | 9 | Nee | Ja: de actuatortijd genomen als ronde |
 | 4 | 11 | C (40) | A: 400 gedeeld door 100; B: gedeeld door 5; D: een meting als factor |
 

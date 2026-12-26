@@ -1,4 +1,4 @@
-# Antwoorden M2.3: Op tijd reageren
+# Antwoorden M2.3: Hoe snel moet een besturing reageren?
 
 De uitkomsten van de simulatie komen uit `slagboom_les.py`, `scenarios.py` en `sim_microbit.py` (gedraaid op 13 december 2026). De uitvoer bestaat uit regels als `[  6000 ms] pin1: digitaal 1`, daarna `simulatie klaar` en een samenvatting: auto's doorgereden, botsingen, langste wachttijd en nog wachtend.
 
@@ -70,11 +70,13 @@ Veelgemaakte fouten: de motortijd als sleep nemen (150 of 100), de motortijd ver
 
 **d.** (I) `is_pressed` voor iets wat lang duurt: de knop wordt vastgehouden, de auto blijft staan. `was_pressed` voor een korte gebeurtenis die je niet wilt missen: een druk, een tik.
 
+**e.** (I) Ja. Twee drukken binnen één ronde, bijvoorbeeld op 2100 en 2500 ms: bij de blik op 3000 ms geeft `was_pressed()` alleen `True`, dus je telt er één. `get_presses()` telt ze wel allebei (bron: BBC micro:bit MicroPython docs, Buttons, https://microbit-micropython.readthedocs.io/en/v2-docs/button.html, geraadpleegd 2026-12-26).
+
 ## Exit-ticket
 
 1. (T1) Doel 1. 800 + 1200 = **2000 ms**. Dat is minder dan 2500, dus de deadline wordt gehaald. Fout 1200: de sleep vergeten. Fout 800: de klep vergeten.
 2. (T1) Doel 2. 2500 − 1000 = **1500 ms**. Veelgemaakte fouten: 3500 ms (opgeteld) of 1000 ms (de klep als sleep).
-3. (T1) Doel 3. `if running_time() - laatste >= 2000:`, met daarna `laatste = running_time()`. Wie `sleep(2000)` schrijft, maakt de lus 2 s blind. Wie `==` schrijft: een ronde kan net over 2000 heen springen.
+3. (T1) Doel 3. `if running_time() - laatste >= 1500:`, met daarna `laatste = running_time()`. Wie `sleep(1500)` schrijft, maakt de lus 1,5 s blind. Wie `==` schrijft: een ronde kan net over 1500 heen springen.
 4. Eigen antwoord. Sorteer de briefjes op vraag 1 en 3.
 
 ## Controlemomenten in de les

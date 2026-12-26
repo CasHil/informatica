@@ -1,4 +1,4 @@
-# Lesplan M2.3: Op tijd reageren
+# Lesplan M2.3: Hoe snel moet een besturing reageren?
 
 Ogen dicht, drie tellen slapen. Ondertussen houd jij even een groene kaart omhoog. Wie zag hem? Bijna niemand. Zo voelt de klas wat er gebeurt als een programma te lang wacht. Bij een slagboom rekenen de leerlingen uit hoe lang een auto in het slechtste geval moet wachten en of dat mag. Daarna schrijven ze code die op de klok kijkt en intussen wakker blijft.
 
@@ -10,8 +10,8 @@ Ogen dicht, drie tellen slapen. Ondertussen houd jij even een groene kaart omhoo
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.2 Meten, beslissen, bijsturen: de regelkring |
-| **Volgende les** | M2.4 Practicum: het proces modelleren en de opstelling bouwen |
+| **Vorige les** | M2.2 De regelkring: meten, beslissen en bijsturen |
+| **Volgende les** | M2.4 Eindopdracht besturing 1: model en opstelling |
 | **Voorkennis** | de regelkring: meten, beslissen, bijsturen (M2.2); een lus met `while` en een `if` (D1.5, D1.7); een sensor als getal en een actuator aansturen met een pin (M1.2, M1.3); `is_pressed` en `was_pressed` (M1.1, alleen opdracht 6) |
 
 `running_time()` is nieuw: M1.1 noemde het alleen. In M2.2 was 1 seconde slapen 1 minuut in de nagebootste kamer; hier is 1000 ms echt 1000 ms. Zeg dat als iemand ernaar vraagt. Slide 11 beantwoordt de vraag uit M2.1 hoe je het trappenhuislicht zonder lange `sleep` programmeert. M2.4 en M2.5 gebruiken de deadline, de ronde en `running_time()`; M2.8 (vwo) bouwt voort op opdracht 6.
@@ -91,15 +91,7 @@ Een leerling zegt in eigen woorden wat de ronde met de wachttijd doet. Dan slide
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 5 minuten.** Eén klik per denkstap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De auto mag hoogstens 3500 ms wachten. Dat is al mijn tijd." |
-| 1 | "Eerst wat ik niet kan veranderen. De boom heeft 2000 ms nodig om open te gaan. Die gaat er altijd af." |
-| 2 | "Wat overblijft, is voor de sleep: 3500 min 2000 is 1500 ms. De auto kan net na mijn blik aankomen. Dan wacht hij een hele sleep. Dat is het slechtste geval." |
-| 3 | "Ik probeer `sleep(1000)`. 1000 wachten en 2000 openen is 3000. Minder dan 3500, dus het past." |
-| 4 | "Ik probeer `sleep(2000)`. 2000 plus 2000 is 4000. Dat past niet. Ook als het een keer toevallig goed gaat: ik reken met het slechtste geval." |
+**Slide 8, 5 minuten.** Eén klik per denkstap. De zinnen per klik staan in de notities.
 
 Zeg daarna de regel hardop: "De slechtste reactietijd is de ronde plus de actuator, en die mag niet groter zijn dan de deadline. De ronde is de sleep plus de rekentijd, en die rekentijd is meestal klein." Noem het woord realtime één keer.
 
@@ -135,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je opdracht 1c en 1d eerst samen en werkt de klas 8 minuten aan opdracht 2 en 3a.
 
-Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm.
+Havo maakt opdracht 2a tot en met 2d, 3a, 4a en 4b, vwo 2a tot en met 2d, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. Achteraan het werkblad staan hints per opdracht. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -147,9 +139,9 @@ Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 la
 | 2e, 3b, 3c | verdieping | De sproeier; waarom lager dan de som; waarom niet `RONDE = 10` | 4 | huiswerk | huiswerk |
 | 4c, 4d | verdieping | Slechtste reactietijd van deze lus; meldingen tellen | 5 | huiswerk | huiswerk |
 | 5b tot en met 5d | verdieping | Twee manieren om de tijd bij te houden; waarom niet zo snel mogelijk | 6 | extra | huiswerk |
-| 6 | synthese | `is_pressed` en `was_pressed` | 6 | extra | huiswerk |
+| 6 | synthese | `is_pressed` en `was_pressed`; 6e is extra | 6 | extra | huiswerk |
 
-Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Vraag tijdens het rondlopen bij opdracht 2: "Hoe controleer je dat? Reken na met het slechtste geval." Bij opdracht 3a: "Wat is je volgende stap?"
+Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Wie thuis geen computer heeft, schrijft bij 4d en 6 alleen op wat hij verwacht. Vraag tijdens het rondlopen bij opdracht 2: "Hoe controleer je dat? Reken na met het slechtste geval." Bij opdracht 3a: "Wat is je volgende stap?"
 
 ## Afsluiting (exit-ticket)
 
@@ -157,7 +149,7 @@ Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vw
 
 1. Een lus met `sleep(800)` bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd? Haalt dat een deadline van 2500 ms? (doel 1; 2000 ms, ja)
 2. De deadline is 2500 ms, de klep heeft 1000 ms nodig. Wat is de grootste sleep? (doel 2; 1500 ms)
-3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder `sleep(2000)`. (doel 3; `if running_time() - laatste >= 2000:`)
+3. Schrijf de regel die iets elke 1500 ms laat gebeuren zonder `sleep(1500)`. (doel 3; `if running_time() - laatste >= 1500:`)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 1 of 2 onder de 80%, loop dan in M2.4 bij het uitrekenen van de ronde eerst langs de tweetallen met die fout. Is vraag 3 onder de 80%, laat dan aan het begin van M2.4 de regel van slide 11 nog eens zien en laat een leerling hem opschrijven voor elke 3000 ms.
@@ -168,7 +160,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 - **Havo:** rekenen met het slechtste geval en de sleep kiezen (opdracht 2 en 3), `running_time()` invullen in een voorbeeld (opdracht 4a en 4b). Rekentijd per ronde (opdracht 2d) is de enige uitbreiding.
 - **Vwo:** de formule met rekentijd (opdracht 5a), twee manieren om de tijd bij te houden (5b en 5c), en het verschil tussen iets wat lang duurt en een korte gebeurtenis (opdracht 6).
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** havo opdracht 4c, vwo opdracht 6.
 - **Meer steun nodig:** opdracht 1c en 2a tot en met 2c: telkens één aftrekking.
 
 ## Misconcepties
@@ -185,7 +177,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 12: het kader verklapt de ontdekking.
 - Wisbordjes en stiften, een groene A4-kaart voor het spel, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer en een editor zoals Thonny, voor opdracht 3, 4d en 6. Zet `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` en `slagboom_les.py` op een gedeelde plek. Zonder computers kan opdracht 3 klassikaal.
 - Met een echte micro:bit (hoeft niet): `slagboom_les.py` werkt zonder aanpassing. Een LED met voorschakelweerstand tussen pin1 en GND is de boom, een drukknop tussen 3V en pin0 de auto (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07).

@@ -1,4 +1,4 @@
-# Lesplan M2.4: Practicum, het proces modelleren en de opstelling bouwen
+# Lesplan M2.4: Eindopdracht besturing 1: model en opstelling
 
 "De kamer moet lekker warm zijn." Twee thermostaten doen hun best, en de klas wordt het niet eens over welke beter is. Met zo'n wens kun je ook niets testen. De leerlingen leren er een eis van te maken met een getal, een grens en een moment. Dan begint hun eigen project: ze kiezen een proces, tekenen hoe de besturing moet werken en meten hun sensor na.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met eigen eisen bij het proces |
 | **Duur** | 50 minuten; les 1 van een practicum van drie lessen (M2.4 tot en met M2.6) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.3 Op tijd reageren |
-| **Volgende les** | M2.5 Practicum: de besturing programmeren en testen |
+| **Vorige les** | M2.3 Hoe snel moet een besturing reageren? |
+| **Volgende les** | M2.5 Eindopdracht besturing 2: programmeren en testen |
 | **Voorkennis** | de regelkring: sensor, regelaar, actuator, proces (M2.2); een toestandsdiagram met overgangen en voorwaarden (M2.1); ijken met twee metingen en het gemiddelde tegen ruis (M1.4); deadline, reactietijd en de grootste sleep (M2.3); een sensor als getal en een actuator via een pin (M1.2, M1.3) |
 
 In drie lessen bouwen tweetallen een systeem dat een proces bestuurt: een kamer met een verwarming, een plantenbak met een pomp of een slagboom. Elk proces draait in een nagebootste wereld; een echte micro:bit mag ook. Vandaag maken ze de eisen, het model en de opstelling.
@@ -95,13 +95,7 @@ Helpende vragen: "Hoe zou je dit testen?" en "Wat zou je tellen?"
 
 **Slide 8, 5 minuten.** Een koelkastdeur die alarm geeft als hij te lang openstaat. Dat proces staat niet op het werkblad, dus niemand kan het overnemen. Haakt een leerling af, wijs dan de pijl aan en vraag wat de sensor op dat moment ziet.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De sensor ziet of de deur open is. De eis: staat de deur 60 s open, dan klinkt binnen 1 s het alarm. Getal 1 s, grens binnen, moment na 60 s open." |
-| 1 | "Eerst de toestanden. De deur is dicht, de deur is open, of het alarm klinkt. Drie toestanden." |
-| 2 | "Nu de pijlen. Dicht naar open: de deur gaat open, dat ziet de sensor. Open naar alarm: de deur staat 60 s open, dat meet ik met de klok. Op elke pijl een voorwaarde die ik kan zien. Bij een kamer komt er ook een toestand `fout` bij." |
-| 3 | "De regelkring. De sensor meldt aan mijn programma, de regelaar. Dat stuurt de zoemer aan, de actuator. De zoemer werkt op de deur, het proces." |
-| 4 | "Een verstoring komt van buiten: iemand laat de deur open. De deadline zet ik bij de pijl waar hij hoort: 1 s. De 60 s is de wachttijd." |
+Eén klik per denkstap. De zinnen per klik staan in de notities.
 
 Sluit af met: "Dit is mijn bouwtekening. Programmeren doe ik pas volgende les."
 
@@ -111,8 +105,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Welke eis is meetbaar? | C (na 60 s hoogstens 2 s buiten 19 tot 21) | 1 | Een wens en een eis op het bord: wat is het getal? |
-| 2 | 9 | Wat hoort op de pijl van open naar alarm? | A (de deur staat 60 s open) | 2 | Samen de pijl van alarm naar dicht |
+| 1 | 7 | Welke eis is meetbaar? | C (na een druk op de knop is de deur binnen 2 s open) | 1 | Een wens en een eis op het bord: wat is het getal? |
+| 2 | 9 | Buitenlamp: wat hoort op de pijl van uit naar aan? | A (de sensor meet weinig licht) | 2 | Samen de pijl van aan naar uit |
 | 3 | 9 | Mondeling: een slagboom opent in 2000 ms, de deadline is 3500 ms. Mag de ronde 2000 ms zijn, ja of nee? | Nee | 2 | "2000 + 2000 = 4000 ms, te laat; de ronde is hoogstens deadline min actuator (1500 ms)" |
 | 4 | 11 | 15 graden geeft 300, 25 graden 700. Per graad? | C (40) | 3 | Twee kolommen op het bord, met het verschil |
 
@@ -123,18 +117,18 @@ Wat een fout antwoord betekent:
 - Moment 3, Ja: de leerling neemt de tijd van de actuator als ronde.
 - Moment 4, A: 400 gedeeld door 100. B: gedeeld door 5. D: één meting als factor.
 
-**Wij doen (slide 9, 1 minuut).** Na moment 2 bepaal je samen met de klas de pijl van `alarm` terug naar `dicht` op het bord. Vraag bij aarzeling: "Wat ziet de sensor op het moment dat de deur weer dichtgaat?"
+**Wij doen (slide 9, 1 minuut).** Na moment 2 bepaal je samen met de klas de pijl van `aan` terug naar `uit` op het bord. Vraag bij aarzeling: "Wat ziet de sensor als het weer licht wordt?"
 
 Mijlpaal 1 en 2 teken je af tijdens het practicum, een halve minuut per tafel. Wat je vandaag niet haalt, teken je af in M2.5.
 
-- **Mijlpaal 1 (model goedgekeurd):** minstens drie eisen met getal, grens en moment (waarvan één reactie-eis); een toestandsdiagram met voorwaarden op elke pijl (minstens drie toestanden en `fout` bij kamer en plantenbak, twee toestanden bij de slagboom); een volledige regelkring; de grootste ronde uitgerekend met deadline min actuator.
+- **Mijlpaal 1 (model goedgekeurd):** minstens drie eisen met getal, grens en moment (waarvan één reactie-eis); een toestandsdiagram met voorwaarden op elke pijl (bij kamer en plantenbak minstens drie toestanden, waaronder `fout`, twee toestanden bij de slagboom); een volledige regelkring; de grootste ronde uitgerekend met deadline min actuator.
 - **Mijlpaal 2 (opstelling meet goed):** aansluiting ingevuld; tabel van `opstelling_test.py` overgenomen; ijkfactor 18 tot 22 per graad (kamer) of 9 tot 11 per procent (plantenbak), of 2000 ms (slagboom); antwoord bij stap 3d over ruis.
 
 ## Zelfstandig werken
 
 **Slide 12, 24 minuten.** Begin pas als moment 2 tot en met 4 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 20 minuten.
 
-De tweetallen doen stap 1, 2 en 3 voor hun eigen proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een ander tweetal, dan jij. Wie moment 2, 3 of 4 fout had, begint met jou aan stap 1, met de koelkastdeur van slide 8 als voorbeeld.
+De tweetallen doen stap 1, 2 en 3 voor hun eigen proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan een ander tweetal, dan jij. Wie moment 2, 3 of 4 fout had, begint met jou aan stap 1, met de koelkastdeur van slide 8 als voorbeeld.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -158,7 +152,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 - "Temperatuur" als sensor of "verwarming" als proces: "De sensor is het onderdeel dat meet, het proces is wat verandert."
 - Eén leerling doet alles: geef de ander de pen.
 
-Huiswerk: wat niet af is van stap 1 tot en met 3, ongeveer 15 minuten. Vwo schrijft bij elke eis ook welke test het tweetal in M2.5 doet en wat het verwacht (ongeveer 20 minuten). Met een echte micro:bit kost bouwen 10 minuten extra; die tweetallen doen stap 3b in M2.5.
+Huiswerk: wat niet af is van stap 1 tot en met 3, ongeveer 15 minuten. Vwo schrijft bij elke eis ook welke test het tweetal in M2.5 doet en wat het verwacht (ongeveer 20 minuten). Wie thuis geen computer heeft, doet stap 3b in M2.5. Met een echte micro:bit kost bouwen 10 minuten extra; die tweetallen doen stap 3b in M2.5.
 
 ## Afsluiting (exit-ticket)
 
@@ -177,7 +171,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 - **Havo:** drie eisen, waarvan één reactie-eis; een diagram met drie toestanden; ijken met twee regels. De koelkastdeur van slide 8 mag ernaast liggen.
 - **Vwo:** vier eisen, waarvan één bij een verstoring; bij elke eis de test voor M2.5 met de verwachte uitkomst; bij de ronde ook een grens uit een tweede eis (zoals de pompbeurt bij de plantenbak).
-- **Sneller klaar:** het logboek en de testverwachting voor M2.5; of kijk wat de ruis met de ijking doet (zet `ruis=0` in `opstelling_test.py`).
+- **Sneller klaar:** stap 3e; het logboek en de testverwachting voor M2.5; of kijk wat de ruis met de ijking doet (zet `ruis=0` in `opstelling_test.py`).
 - **Meer steun nodig:** kies de slagboom (twee toestanden, geen ijking) en leg de koelkastdeur ernaast.
 
 ## Misconcepties
@@ -194,7 +188,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, ze bewaren het drie lessen).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, ze bewaren het drie lessen). Deel het pas uit bij slide 6: stap 1 verklapt de ontdekking van slide 3 en 4.
 - De lijst met tweetallen bij de deur, wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.
 - Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` (de werelden en de toets) en `opstelling_test.py` (de ijktest). Zet ze op een gedeelde plek. Python 3.11 of nieuwer en een editor zoals Thonny, één computer per tweetal.
 - Met hardware (hoeft niet): één micro:bit per tweetal, een potentiometer of temperatuursensor op pin0 en een LED met voorschakelweerstand op pin1. Schakel een verwarming, pomp of motor nooit rechtstreeks met een pin, maar met een transistor of relaismodule met eigen voeding. Een pin levert hoogstens 5 mA (bron: micro:bit developer documentation, Edge connector and pinout, https://tech.microbit.org/hardware/edgeconnector/, geraadpleegd 2026-12-07).

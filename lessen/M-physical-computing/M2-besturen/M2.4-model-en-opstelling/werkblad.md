@@ -1,6 +1,8 @@
-# Werkblad M2.4: Practicum, het proces modelleren en de opstelling bouwen
+# Werkblad M2.4: Eindopdracht besturing 1: model en opstelling
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
+
+**Dit leer je.** Je spreekt af wanneer jullie besturing goed werkt, tekent een plan en meet na.
 
 **Bewaar dit werkblad.** Je gebruikt het drie lessen (M2.4, M2.5 en M2.6) en levert het in de laatste les in, samen met je programma.
 
@@ -51,13 +53,16 @@ Wij kiezen: ☐ Kamer   ☐ Plantenbak   ☐ Slagboom
 
 ## Stap 1: eisen
 
-Maak van de wens drie eisen die je kunt meten. Een eis heeft een **getal**, een **grens** en een **moment**. Bijvoorbeeld: "na 60 s staat de temperatuur hoogstens 2 s buiten 19 tot 21 graden". Kijk pas naar de laatste bladzijde als je eigen eisen klaar zijn.
+Maak van de wens drie eisen die je kunt meten. Een eis heeft een **getal**, een **grens** en een **moment**. Bijvoorbeeld voor een koelkast: "staat de deur 60 s open, dan klinkt het alarm binnen 1 s". Kijk pas naar de laatste bladzijde als je eigen eisen klaar zijn.
 
-| nr | eis in één zin | getal | grens (hoogstens of minstens) | moment | hoe meet je het? |
-| --- | --- | --- | --- | --- | --- |
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
+| nr | eis in één zin | getal | grens (hoogstens of minstens) | moment | hoe meet je het? | test en verwachting (vwo) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 (vwo) | | | | | | |
+
+Vwo: schrijf vier eisen, en bij elke eis welke test je doet en wat je verwacht.
 
 Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "snel" of "als de sensor kapot is".
 
@@ -92,9 +97,11 @@ Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "s
 | pin0 | | |
 | pin1 | | |
 
-Heb je een echte micro:bit? Bouw dit dan ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Vraag je docent om het schema en laat het nakijken voordat je het aanzet.
+Heb je een echte micro:bit? Bouw dit dan ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Potentiometer: de buitenste pootjes aan 3V en GND, het middelste aan pin0. LED: het lange pootje via een weerstand van 220 ohm aan pin1, het korte aan GND. Laat het nakijken voordat je het aanzet.
 
-**b.** Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het. Bij de kamer en de plantenbak: neem de eerste en de laatste regel over. Bereken per regel het gemiddelde van de drie sensorwaarden.
+**b.** Deze stap doe je altijd op de computer, ook met een echte micro:bit. Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het.
+
+Kamer en plantenbak: neem de eerste en de laatste regel van de uitvoer over. Reken per regel het gemiddelde van de drie sensorwaarden uit. Slagboom: ga naar **c. Slagboom**.
 
 | tijd | thermometer of vochtmeter | sensor (gemiddelde van drie) |
 | --- | --- | --- |
@@ -115,13 +122,17 @@ Welke sensorwaarde hoort bij 0 graden of 0 procent? Reken: eerste sensorwaarde m
 
 Is dat getal kleiner dan 10, dan is delen genoeg. Vul de regel in:
 
-`graden = pin0.read_analog() / ........`
+`graden = pin0.read_analog() / ........` (plantenbak: `vocht = ...`)
 
 **c.** Slagboom: lees af hoe lang de boom nodig heeft.
 
 Het programma geeft het commando 'open' (de opdracht aan de boom) op ........ ms. De boom staat op 90 graden op ........ ms. De boom heeft dus ........ ms nodig. Vul dat in bij stap 2c en reken de grootste ronde uit.
 
-**d.** Waarom lees je de sensor drie keer en neem je het gemiddelde?
+**d.** Waarom is drie keer meten en het gemiddelde nemen beter dan één keer meten?
+
+......................................................
+
+**e.** (extra) Bestaat er een geval waarin het gemiddelde van drie metingen je juist misleidt? Geef drie getallen als voorbeeld.
 
 ......................................................
 
@@ -155,3 +166,16 @@ In M2.5 en M2.6 draait je systeem in een nagebootste wereld. Daarna zegt het pro
 | | **S3** alle auto's komen erdoor | 0 achtergebleven |
 
 De toets heeft drie rondes. In de oefenronde en op een andere dag tellen K1, K2, B1, B2, B3, S1, S2 en S3. Op de andere dag begint de kamer kouder, en telt K1 pas vanaf 180 s. Bij de storing geeft de sensor opeens 0; dan tellen K3 en B4. Bij de slagboom komen er bij de storing twee auto's vlak na elkaar; dan tellen alleen S1 en S3.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Neem één zin uit de wens. Wat zou je met een stopwatch of teller kunnen bijhouden?
+- **Stap 1, hint 2.** Vul bij die eis eerst de kolom "hoe meet je het?" in. Kies daarna het getal en de grens.
+- **Stap 2, hint 1.** Bij a: wat kan de actuator doen? Kan er ook iets misgaan met de sensor?
+- **Stap 2, hint 2.** Kies één pijl. Bij welke sensorwaarde of na welke tijd stap je over?
+- **Stap 2, hint 3.** Bij c: zet eerst de tijd uit je reactie-eis in de eerste kolom, in milliseconden.
+- **Stap 3, hint 1.** Bij b: tel op elke regel de drie sensorwaarden op en deel door 3.
+- **Stap 3, hint 2.** Bij c, kamer en plantenbak: trek in elke kolom de eerste regel van de laatste af.
+- **Stap 3, hint 3.** Bij c, slagboom: zoek twee tijden in de uitvoer, het commando en de 90 graden.

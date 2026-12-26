@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+title: "M2.4 Eindopdracht besturing 1: model en opstelling"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# Een proces bestuurd
+# Eindopdracht besturing 1
 
-Practicum in drie lessen. Les 1: model en opstelling
+Wanneer werkt een besturing eigenlijk goed genoeg?
 
 <!--
-Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: op tijd reageren (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
+Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: hoe snel moet een besturing reageren? (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
 Klaarleggen: werkblad M2.4 (één per leerling, ze bewaren het drie lessen), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met tweetallen (vooraf gemaakt, bij de deur).
 Per tweetal één computer met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), met sim_microbit.py, scenarios.py en opstelling_test.py in één map.
 Wie een echte micro:bit heeft, mag hem gebruiken; elke stap werkt ook zonder.
@@ -72,9 +72,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opstellen: meetbare eisen met getal, grens, moment
-- Modelleren: diagram en regelkring van je proces
-- Ijken: uitrekenen hoeveel sensorwaarde bij één graad hoort
+- Meetbare eisen voor je proces opstellen
+- Een toestandsdiagram en regelkring tekenen
+- Je sensor ijken of de boom opmeten
 
 </Stagger>
 
@@ -92,7 +92,7 @@ Elk doel heeft een werkwoord en zegt hoe je het laat zien: opstellen (stap 1 en 
 
 <!--
 DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 1 en 2. Ik zeg vier dingen, in deze volgorde, en wijs ze aan op het werkblad:
-(1) Jullie kiezen een proces: een kamer met een verwarming, een plantenbak met een pomp, of een slagboom. Een eigen idee mag als ik het goedkeur en de simulatie het aankan.
+(1) Jullie kiezen een proces: een kamer met een verwarming, een plantenbak met een pomp, of een slagboom. Een eigen idee mag alleen met een echte micro:bit en als ik het goedkeur.
 (2) Tweetallen: de typer typt, de meelezer leest het model voor en bedenkt de test. Per stap wisselen.
 (3) Het cijfer: het systeem telt voor jullie samen. Het uitleggen van je eigen besturing, het logboek en de demo tellen voor jou alleen. De volledige rubric staat in M2.6; de korte versie staat op het werkblad.
 (4) Eigen werk: elke regel moet je kunnen uitleggen. Of een AI-hulp als uitleg mag, beslis ik vooraf en zeg ik hier.
@@ -105,11 +105,11 @@ clicks: 1
 
 # Welke eis is meetbaar?
 
-<Keuze :opties="['De kamer is lekker warm', 'De pomp werkt goed', 'Na 60 s hoogstens 2 s buiten 19 tot 21 graden', 'De slagboom is snel']" :goed="2" />
+<Keuze :opties="['De kamer is lekker warm', 'De pomp werkt goed', 'Na een druk op de knop is de deur binnen 2 s open', 'De slagboom is snel']" :goed="2" />
 
 <!--
 UITLEG stap 1 (0:11 tot 0:13). Eén idee: een eis heeft een getal, een grens en een moment. CONTROLE 1: De klas houdt de wisbordjes tegelijk omhoog.
-Goed is C: een getal (2 s), een grens (hoogstens) en een moment (na 60 s).
+Goed is C: een getal (2 s), een grens (binnen) en een moment (na de druk op de knop).
 Wie A, B of D kiest, noemt een wens. Ik vraag dan: "Welke test ga je doen, en wat is dan het getal?" Daar hebben ze geen antwoord op.
 Ik vraag door: "Hoe maak je van D een eis?" Bijvoorbeeld: "een auto wacht hoogstens 3500 ms". Dat is de deadline van M2.3.
 Eén eis in elk werkblad is een reactie-eis met een deadline: aan het eind van stap 2 reken je uit hoe groot de ronde mag zijn (M2.3).
@@ -139,18 +139,18 @@ Er is vandaag geen code om na te lopen. Ik noem bij elke klik de waarden hardop,
 clicks: 1
 ---
 
-# Op een pijl staat wat de sensor kan zien
+# Wat hoort er op de pijl?
 
-Welke tekst hoort op de pijl van open naar alarm?
+Een buitenlamp gaat aan als het donker wordt. Welke tekst hoort op de pijl van uit naar aan?
 
-<Keuze :opties="['de deur staat 60 s open', 'het alarm', 'de zoemer gaat aan', 'de deur']" :goed="0" />
+<Keuze :opties="['de sensor meet weinig licht', 'de lamp brandt', 'zet de lamp aan', 'de lamp']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:18 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Goed is A: een voorwaarde die je met de sensor en de klok kunt controleren.
-Wie B of C kiest, schrijft op wat er gebeurt in de toestand alarm (de actie, de zoemer). Dat hoort bij de toestand, niet bij de overgang.
+Wie B of C kiest, schrijft op wat er gebeurt in de toestand aan (de actie, de lamp). Dat hoort bij de toestand, niet bij de overgang.
 Wie D kiest, noemt een ding en geen voorwaarde.
-Heeft minder dan 80% het goed, dan doen we samen een tweede pijl, bijvoorbeeld alarm naar dicht, en vraag ik: "Wat ziet de sensor?"
-Wij doen: we bepalen samen de pijl van alarm terug naar dicht op het bord; bij aarzeling vraag ik: "Wat ziet de sensor op het moment dat de deur weer dichtgaat?"
+Heeft minder dan 80% het goed, dan doen we samen de pijl van aan naar uit en vraag ik: "Wat ziet de sensor?"
+Wij doen: we bepalen samen de pijl van aan terug naar uit op het bord; bij aarzeling vraag ik: "Wat ziet de sensor als het weer licht wordt?"
 CONTROLE 3 (mondeling op wisbordjes, doel 2): "Een slagboom opent in 2000 ms en de deadline is 3500 ms. Mag de ronde 2000 ms zijn, ja of nee?" Goed: nee. 2000 + 2000 = 4000 ms, te laat; de ronde is hoogstens deadline min actuator (1500 ms).
 -->
 
@@ -158,7 +158,7 @@ CONTROLE 3 (mondeling op wisbordjes, doel 2): "Een slagboom opent in 2000 ms en 
 layout: statement
 ---
 
-# Ijken: deel het sensorverschil door het gradenverschil
+# IJken: deel het sensorverschil door het gradenverschil
 
 <!--
 UITLEG stap 2 (0:20 tot 0:21). Eén idee, ophalen uit M1.4. Een sensor geeft een getal, geen graden. Met twee metingen weet je hoeveel getal bij één graad hoort.
@@ -170,9 +170,9 @@ Daarna zeg ik: "Bij het werkblad meten jullie dat zelf, met opstelling_test.py."
 clicks: 1
 ---
 
-# Bij 15 graden geeft de sensor 300, bij 25 graden 700
+# Hoeveel sensorwaarde hoort bij één graad?
 
-Hoeveel sensorwaarde hoort bij één graad?
+Bij 15 graden geeft de sensor 300. Bij 25 graden geeft hij 700.
 
 <Keuze :opties="['4', '80', '40', '700']" :goed="2" />
 
@@ -188,22 +188,16 @@ Slagboom-tweetallen ijken geen getal: zij meten hoe lang de boom nodig heeft om 
 
 # Kies, modelleer en bouw nu zelf
 
-- Stap 1, 2 en 3 in je tweetal
-- De eerste twee minuten zonder hulp
-- Vast? Eerst een ander tweetal, dan ik
-- Klaar? Werk je logboek en testverwachting bij
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik loop langs en teken af.
-
-</div>
+- Maak in je tweetal stap 1, 2 en 3.
+- Thuis maak je af. Vwo ook de tests.
+- Eerst twee minuten zelf. Daarna een hint.
+- Klaar? Maak 3e en je logboek.
 
 <Timer :minuten="24" />
 
 <!--
 PRACTICUM (0:22 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, dan doe ik eerst een voorbeeld klassikaal.
-Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
+Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan een ander tweetal, dan ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan stap 1 met het ingevulde blad van de koelkastdeur. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (criteria in het lesplan); mijlpaal 2 aan het eind of in M2.5.
 Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk tweetal aan het model of aan stap 3; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
@@ -215,7 +209,7 @@ Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk t
 
 1. Schrijf één eis van jullie proces op, met getal, grens en moment
 2. Noem de toestanden van jullie model
-3. Welk getal gaf het ijken, en wat zegt dat getal?
+3. Welk getal gaf het ijken of de boom? Wat zegt het?
 4. Wat is nog onduidelijk?
 
 <!--

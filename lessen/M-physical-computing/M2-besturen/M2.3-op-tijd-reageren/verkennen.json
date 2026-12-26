@@ -3,7 +3,7 @@
     "component": "Tijdlijn",
     "slug": "reactietijd-van-een-slagboom",
     "titel": "Reactietijd van een slagboom",
-    "intro": "Een slagboom gaat open voor een auto, en de auto mag hoogstens 3,5 seconde wachten. Het programma kijkt na elke ronde of er een auto staat; elke streep bij **kijkt** is één blik. De gele streepjes zijn de deadlines. Ga met **Volgende** door rondes van 3000, 1000 en 250 ms en voorspel eerst of beide auto's het halen.",
+    "intro": "Haalt elke auto de deadline van 3,5 seconde? Elke streep bij **kijkt** is één blik van het programma. Klik op **Start** en voorspel steeds eerst.",
     "begrippen": [
       {
         "term": "Deadline",
@@ -20,15 +20,15 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: bij een ronde van 3000 ms, halen beide auto's de deadline? Klik daarna op stap 1.",
+        "vraag": "Halen beide auto's de deadline bij een ronde van 3000 ms? Voorspel en klik op **Start**.",
         "antwoord": "Nee, geen van beide. Auto 1 wacht 3,7 s en auto 2 wacht 4,5 s. De auto stond er gewoon, maar het programma had nog niet gekeken."
       },
       {
-        "vraag": "Ga naar stap 2: een ronde van 1000 ms. Hoe lang wachten de auto's nu?",
+        "vraag": "Klik op **Volgende**: een ronde van 1000 ms. Hoe lang wachten de auto's nu?",
         "antwoord": "2,7 s en 2,5 s, dus allebei op tijd. Hoe vaker het programma kijkt, hoe eerder het de auto ziet."
       },
       {
-        "vraag": "Ga naar stap 3: een ronde van 250 ms. Waarom wordt de wachttijd geen 0?",
+        "vraag": "Klik op **Volgende**: een ronde van 250 ms. Waarom wordt de wachttijd geen 0?",
         "antwoord": "De wachttijd is 2,2 s en 2,0 s. Ook als het programma de auto meteen ziet, heeft de boom 2 seconden nodig om open te gaan."
       },
       {
@@ -42,7 +42,7 @@
     "component": "Budget",
     "slug": "deadline-en-sleep",
     "titel": "Deadline en sleep",
-    "intro": "Een auto mag hoogstens 3500 ms wachten. Die tijd verdeel je over de boom die opengaat en de sleep tot het programma weer kijkt. Reken met het slechtste geval: de auto komt net na een keer kijken aan. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe groot mag de sleep zijn? De auto mag 3500 ms wachten en de boom opent in 2000 ms. Klik op **Start** en volg de som.",
     "begrippen": [
       {
         "term": "Deadline",
@@ -81,7 +81,7 @@
     "component": "Blind",
     "slug": "blind-tijdens-een-sleep",
     "titel": "Blind tijdens een sleep",
-    "intro": "Een programma moet elke 5 seconden iets melden en ook een auto zien die op 1,3 seconde aankomt. Boven staat een programma met `sleep(5000)`, onder een programma dat elke 0,1 seconde kijkt. Ga met **Volgende** door de stappen.",
+    "intro": "Wat mist een programma tijdens een lange sleep? Een auto komt op 1,3 seconde en elke 5 seconden komt een melding. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Sleep en ronde",

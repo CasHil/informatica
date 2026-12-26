@@ -34,7 +34,7 @@ const autos = computed(() => uitslag.value.autos.map(a => {
 }))
 const sec = (ms: number) => `${(ms / 1000).toFixed(1).replace('.', ',')} s`
 const zeg = computed(() => {
-  if (stap.value === 0) return 'Twee auto\'s komen aan. Een auto mag hoogstens 3,5 s wachten. Haalt het programma dat?'
+  if (stap.value === 0) return 'Een auto mag hoogstens 3,5 s wachten, de boom opent in 2 s. Haalt elke auto dat bij sleep(3000)?'
   const laat = autos.value.filter(a => a.laat).length
   if (laat === 0) return `Elke ${ronde.value} ms een blik: alle auto's halen de deadline.`
   return `Elke ${ronde.value} ms een blik: ${laat === 2 ? 'beide auto\'s zijn' : 'een auto is'} te laat.`

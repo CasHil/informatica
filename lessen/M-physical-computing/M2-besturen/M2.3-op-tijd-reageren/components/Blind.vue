@@ -21,7 +21,7 @@ const auto = 1300
 const boven = [0, 5000, 10000]                     // de blikken van sleep(5000)
 const onder = Array.from({ length: 121 }, (_, i) => i * 100)
 const zeg = computed(() => [
-  'Een auto komt aan op 1,3 s. De meting staat bij beide lussen aan.',
+  'De lus moet elke 5 s melden dat alles werkt. Op 1,3 s komt een auto.',
   'Boven: de lus kijkt op 0 s en 5 s en slaapt ertussen. Dat is blind.',
   'De auto wordt pas op 5 s gezien. Hij wacht dan al 3,7 s, en de boom moet nog open.',
   'Onder: elke 0,1 s een blik. De melding komt toch elke 5 s.',
