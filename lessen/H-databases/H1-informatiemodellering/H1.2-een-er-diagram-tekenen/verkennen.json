@@ -13,7 +13,7 @@
         "uitleg": "Er is er maar één van. Een kolom is uniek als er in die kolom geen twee dezelfde waarden staan."
       }
     ],
-    "intro": "Een sleutel is een gegeven waarmee je elke rij van een tabel precies één keer terugvindt. Je ziet zes leden van een club, en twee ervan lijken sprekend op elkaar. De tabel test steeds een andere combinatie van kolommen, en rijen die je niet uit elkaar kunt houden, worden geel.",
+    "intro": "Hoe vind je elk lid precies één keer terug? Je ziet zes leden, met meerdere keren Sam. Klik op **Start** en kijk welke rijen geel worden.",
     "onderschriften": [
       "Een tabel met zes leden. Je wilt elk lid altijd terugvinden. Er staan meerdere leden Sam in. Is er een gegeven dat voor elk lid anders is?",
       "Je test alleen de naam. Drie leden heten Sam, dus die 3 rijen zijn niet uit elkaar te houden (geel).",
@@ -23,7 +23,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: is de naam alleen genoeg om elk lid terug te vinden? Klik daarna op **Volgende**.",
+        "vraag": "Voorspel eerst: is de naam alleen genoeg om elk lid terug te vinden? Klik daarna op **Start**.",
         "antwoord": "Nee. Drie leden heten Sam, dus 3 rijen zijn niet uit elkaar te houden."
       },
       {
@@ -60,7 +60,7 @@
         "uitleg": "Een attribuut dat voor elk lid anders is, zodat je elk lid precies één keer terugvindt. Meestal een zelfbedacht nummer."
       }
     ],
-    "intro": "Een ER-diagram is een tekening van wat je in een database bewaart. Iedereen tekent hem volgens dezelfde afspraken, zodat iedereen hem hetzelfde leest. Je ziet stap voor stap hoe je één entiteit tekent: Lid.",
+    "intro": "Hoe teken je een lid, zodat iedereen het snapt? Je ziet het kader van Lid ontstaan. Klik op **Start** en kijk wat erbij komt.",
     "opdrachten": [
       {
         "vraag": "Welk attribuut van Lid is de sleutel, en hoe zie je dat?",
@@ -92,7 +92,7 @@
         "uitleg": "Staat in een ER-diagram voor veel: meer dan één."
       }
     ],
-    "intro": "In een ER-diagram teken je een verband als een lijn tussen twee kaders. Op de lijn staat een werkwoord, en bij elk kader staat 1 of N (veel). Je ziet stap voor stap hoe de lijn tussen Lid en Team ontstaat.",
+    "intro": "Bij welk kader komt de 1, en bij welk de N? Je ziet Lid en Team, met een verband ertussen. Klik op **Start** en volg de lijn.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: bij welk kader komt de 1 en bij welk kader de N? Klik daarna door.",
@@ -124,7 +124,7 @@
         "uitleg": "Een lijn die aan het eind uitwaaiert in drie takjes, als de poot van een kraai. Het betekent veel."
       }
     ],
-    "intro": "In een ER-diagram kun je 'één' en 'veel' op twee manieren tekenen: met de getallen 1 en N, of met streepjes en een kraaienpoot. Een poot betekent veel, een streepje betekent één. Wissel tussen de twee tekenwijzen en vergelijk.",
+    "intro": "Kun je één en veel ook zonder getallen tekenen? Je ziet Lid en Team met een lijn. Wissel van tekenwijze en vergelijk.",
     "instellingen": {
       "notatie": {
         "label": "Tekenwijze",

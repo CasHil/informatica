@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodel
 layout: cover
 ---
 
-# Eén tekening die iedereen hetzelfde leest
+# ER-diagram: je database tekenen
 
-Een ER-diagram tekenen
+Eén tekening die iedereen hetzelfde leest
 
 <!--
 Les H1.2. Vorige les: H1.1 (van verhaal naar model). Volgende les: H1.3 (van model naar tabellen).
@@ -39,7 +39,7 @@ Tweede vraag, mondeling, uit C5.1: "Een tabel leerlingen heeft kolommen. Wat is 
 
 # Smash groeit: twee nieuwe leden heten Sam
 
-Werkblad opdracht 1. Hoe vind je elk lid altijd precies één keer terug?
+Maak opdracht 1 en stop dan. Hoe vind je elk lid precies één keer terug?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1, alleen of in tweetallen, vier minuten. De tabel met zes leden staat op het werkblad: lid, naam, geboortejaar, woonplaats.
@@ -65,7 +65,7 @@ const rijen = [
   [6, 'Daan', 1998, 'Utrecht'],
 ]
 const stappen = [
-  { kolommen: [], zeg: 'Welke Sam is dit? Voorspel: wat lukt er?' },
+  { kolommen: [], zeg: 'Welke Sam is wie? Voorspel: bij welke kolommen lukt het?' },
   { kolommen: ['naam'] },
   { kolommen: ['naam', 'geboortejaar'] },
   { kolommen: ['naam', 'geboortejaar', 'woonplaats'] },
@@ -103,9 +103,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een sleutel kiezen of verzinnen
-- Tekenen: kaders, sleutels en lijnen
-- Opschrijven: een lijn in twee zinnen
+- Een sleutel kiezen of bedenken
+- Kaders, sleutels en lijnen tekenen
+- Een lijn in twee zinnen opschrijven
 
 </Stagger>
 
@@ -207,7 +207,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 2 en 3. D
 clicks: 5
 ---
 
-# Wij doen: team en trainer
+# Samen tekenen: team en trainer
 
 <ErDiagram :entiteiten="[
   { id: 'team', naam: 'Team', attributen: ['team_id', 'naam', 'trainingsdag'], sleutel: 'team_id', attrVanaf: 1, sleutelVanaf: 2, x: 0, y: 20 },
@@ -257,7 +257,7 @@ clicks: 1
 
 # Een film draait meerdere keren. Welk diagram klopt?
 
-Een vertoning is van één film. Het getal staat bij het kader.
+Een vertoning is van één film. Welk getal hoort bij welk kader?
 
 <Keuze :opties="['Film N, Vertoning 1', 'Film 1, Vertoning N', 'Film N, Vertoning N', 'Film 1, Vertoning 1']" :goed="1" />
 
@@ -291,16 +291,18 @@ Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde 
 # Nu jij: werk alleen verder
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
-- Werk alleen, eerst twee minuten zonder hulp
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6
+- Klaar? Opdracht 7
+
+Thuis havo: 6. Thuis vwo: 4 en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Opdracht 6 is huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Huiswerk: havo opdracht 6, vwo opdracht 4 en 6.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en 2d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 let ik op twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
 -->
 
@@ -309,7 +311,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en
 # Wat neem je mee uit deze les?
 
 1. Kinderopvang: teken kind en groep met sleutels
-2. Lees je lijn voor in twee zinnen
+2. Schrijf je lijn op in twee zinnen
 3. Wat snap je nog niet helemaal?
 
 Je krijgt de gegevens op een briefje.

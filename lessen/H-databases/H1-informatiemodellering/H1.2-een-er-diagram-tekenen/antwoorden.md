@@ -66,6 +66,12 @@ Een andere sleutelnaam (lidnummer, id) is goed, als er een sleutel staat die uni
 
 Eigen antwoord. Controleer vier dingen: elk kader heeft een sleutel, de namen zijn enkelvoud, elke lijn heeft een werkwoord en twee getallen, en de twee zinnen kloppen met de getallen.
 
+## Opdracht 7 (extra)
+
+**a.** (T2) Eén kader Lid (lid_id, naam, geboortejaar) met een lijn van Lid naar Lid, bijvoorbeeld "is maatje van". Aan de kant van het maatje staat 1, aan de kant van de nieuwe leden N. Zinnen: een nieuw lid heeft één maatje. Een maatje helpt veel nieuwe leden.
+
+**b.** (I) Ja, de tekening verbiedt dat niet: beide uiteinden van de lijn wijzen naar Lid. Je moet er een aparte regel bij afspreken: je maatje is altijd een ander lid.
+
 ## Controlemomenten in de les
 
 | Moment | Slide | Goed |

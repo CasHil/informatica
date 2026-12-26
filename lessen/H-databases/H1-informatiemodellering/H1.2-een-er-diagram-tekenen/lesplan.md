@@ -46,7 +46,7 @@ Waarom dit ertoe doet: het diagram is de afspraak tussen wie de database bouwt e
 
 Het langste stuk uitleg is het voordoen op slide 9: 5 minuten, en de klas tekent mee.
 
-> **Loopt de les uit?** Sla slide 14 (de kraaienpoot) over, doe controle 3 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, opdracht 4 en 5 gaan naar huis. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 14 (de kraaienpoot) over, doe controle 3 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, opdracht 4 en 5 worden huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg is het voordoen op slide 9: 5 minuten, en de klas tekent
 - Goed: B (één schrijver, veel boeken).
 - A kijkt alleen vanaf de schrijver. C draait de kanten om; vraag: "Bij één boek, hoeveel schrijvers?" D ziet niet dat een schrijver meer boeken schrijft.
 
-Vraag daarna, uit C5.1: "Wat is één rij in de tabel `leerlingen`?" (één leerling met alle gegevens). Hadden veel leerlingen bij het exit-ticket van H1.1 de twee zinnen fout, doe dan nu één verband hardop, zoals klas en leerling.
+Vraag daarna, uit C5.1 (tabellen en sleutels): "Wat is één rij in de tabel `leerlingen`?" (één leerling met alle gegevens). Hadden veel leerlingen bij het exit-ticket van H1.1 de twee zinnen fout, doe dan nu één verband hardop, zoals klas en leerling.
 
 ## Uitleg in kleine stappen
 
@@ -78,13 +78,7 @@ Vraag daarna, uit C5.1: "Wat is één rij in de tabel `leerlingen`?" (één leer
 
 **Slide 9, 5 minuten.** Lid en Team, één klik per denkstap. Teken op het bord; de klas tekent mee in opdracht 2a.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Twee kaders, Lid en Team, elk met een sleutel. Ze horen bij elkaar. Hoe zeg ik dat op papier?" |
-| 1 | "Ik trek een lijn met een werkwoord, zodat je hem kunt lezen: speelt in." |
-| 2 | "Bij één lid, hoeveel teams? Eén. Dat getal zet ik bij het kader waar ik naartoe kijk: bij Team." |
-| 3 | "Bij één team, hoeveel leden? Veel, dat is N. Die zet ik bij Lid." |
-| 4 | "Nu lees ik de lijn in twee zinnen: een lid speelt in één team. Een team heeft veel leden." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: het getal staat bij het kader waar je naartoe kijkt, niet waar je vandaan komt.
 
@@ -120,7 +114,9 @@ Foute antwoorden:
 - Wat: havo opdracht 3 en 4, vwo opdracht 3 en 5.
 - Hoe: alleen, met potlood en liniaal. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: opdracht 6.
+- Klaar: opdracht 7.
+
+Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -128,6 +124,7 @@ Foute antwoorden:
 | 4 | Diagrammen lezen, een fout verbeteren | in de les | thuis | 3 |
 | 5 | Kraaienpoot tekenen, een sleutel beoordelen | niet | in de les | 3 |
 | 6 | Een eigen situatie tekenen | thuis | thuis | 20 |
+| 7 | Extra: een lijn naar hetzelfde kader | als je klaar bent | als je klaar bent | 5 |
 
 Begin bij wie bij controle 3 of 4 twijfelde: werk de eerste minuten samen aan opdracht 2c en 2d. Kijk bij opdracht 3 naar de vier punten uit het controlekader op het werkblad.
 
@@ -149,7 +146,7 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 
 - **Havo:** een sleutel bedenken, het diagram tekenen en lezen (opdracht 3 en 4). De kraaienpoot alleen herkennen.
 - **Vwo:** de kraaienpoot tekenen en een sleutel beoordelen (opdracht 5): een e-mailadres is uniek, maar kan veranderen, ontbreken of gedeeld worden. Dat is de aanloop naar H1.6.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de kaders met sleutels tekenen, en de twee vragen in de kantlijn schrijven.
 
 ## Misconcepties
@@ -168,6 +165,8 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, potloden en linialen, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
+- Per leerling een wisbordje met stift, potlood en liniaal, en een leeg vel.
+- Per leerling een briefje met de exit-vragen en de gegevens van de kinderopvang.
+- Er zijn geen computers nodig.
 - Slide 4, 8 tot en met 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
