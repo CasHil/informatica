@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert nepberichten herkennen en weet wat je dan veilig doet.
+
 ## Opdracht 1: zes berichten, echt of nep?
 
 Werk met je buurman of buurvrouw. Lees de zes berichten en vul daarna de tabel in.
@@ -59,11 +61,13 @@ Werk met je buurman of buurvrouw. Lees de zes berichten en vul daarna de tabel i
 | 5 | | |
 | 6 | | |
 
-**c.** Wat hadden de neppe berichten gemeen?
+**c.** Schrijf in één zin wat de neppe berichten gemeen hebben.
 
 ...........................................................................................
 
 > **Stop, controleer, meld.** **Stop:** klik niet en geef niets. **Controleer:** ga het na via een andere weg, niet via het bericht. **Meld:** vertel het meteen, ook als je al geklikt hebt.
+
+> **Hefboom.** Een gevoel waarmee een bericht druk zet: haast, autoriteit, angst, beloning of vertrouwdheid.
 
 ## Opdracht 2: bericht 7
 
@@ -89,9 +93,9 @@ Vul de tabel in.
 
 > Goedemorgen, hier de ICT-afdeling. Er is vannacht ingebroken op uw account. Bevestig binnen 10 minuten uw wachtwoord via https://account-check.example.nl, anders wordt uw account geblokkeerd.
 
-1. Welke hefbomen zie je?
-2. Wat is je eerste stap?
-3. Wat doe je daarna?
+1. Welke hefbomen zie je? ................................
+2. Wat is je eerste stap? ................................
+3. Wat doe je daarna? ....................................
 
 **b.** (havo) Een mail aan Noor.
 
@@ -100,9 +104,9 @@ Vul de tabel in.
 >
 > Maandag is het wifi-netwerk van school tussen 7.00 en 8.00 uur uit voor onderhoud. Je hoeft niets te doen.
 
-1. Is dit waarschijnlijk echt of nep? Waaraan zie je dat?
-2. Welke hefbomen zie je?
-3. Hoe controleer je het zonder de afzender te vertrouwen?
+1. Is dit waarschijnlijk echt of nep? Waaraan zie je dat? ................
+2. Welke hefbomen zie je? ................................
+3. Hoe controleer je het zonder de afzender te vertrouwen? ................
 
 ## Opdracht 4: een melding schrijven
 
@@ -116,7 +120,7 @@ Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf in drie o
 
 ## Opdracht 5: waarom trappen mensen erin? (vwo)
 
-**a.** Vroeger zei iedereen: "Let op taalfouten." Leg uit waarom dat nu minder helpt.
+**a.** Vroeger zei iedereen: "Let op taalfouten." Leg in een of twee zinnen uit waarom dat nu minder helpt.
 
 ...........................................................................................
 
@@ -131,13 +135,11 @@ Je kreeg bericht 1 van opdracht 1 en je hebt **niet** geklikt. Schrijf in drie o
 | | |
 | | |
 
-Een school zet bij elke mail met een link de waarschuwing "Pas op, externe link".
-
-**d.** Noem één voordeel en één nadeel.
+**d.** Een school zet bij elke mail met een link de waarschuwing "Pas op, externe link". Noem één voordeel en één nadeel.
 
 ...........................................................................................
 
-**e.** Wat doen mensen na een jaar met die waarschuwing?
+**e.** Schrijf in één zin wat mensen na een jaar met die waarschuwing doen.
 
 ...........................................................................................
 
@@ -150,3 +152,17 @@ Vraag thuis aan een volwassene: welk nepbericht kreeg je weleens, en hoe wist je
 **b.** Welke hefbomen zaten erin?
 
 **c.** Bedenk samen één afspraak voor als iemand ("je kind", "je opa") plotseling om geld of een code vraagt. Bijvoorbeeld: een woord dat alleen jullie kennen.
+
+**d.** (extra) Bestaat er een nepbericht zonder hefboom? Hoe zou je dat dan merken?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk van wie het komt en wat het van je vraagt.
+- **Opdracht 1, hint 2.** Bij bericht 1: vergelijk de naam van de afzender met het adres erachter.
+- **Opdracht 2, hint 1.** Lees het bericht zin voor zin. Welk gevoel krijg je bij elke zin?
+- **Opdracht 3, hint 1.** Onderstreep de woorden die over tijd of over schrik gaan.
+- **Opdracht 4, hint 1.** Begin met: "Vandaag om ... kreeg ik een mail van ..."
+- **Opdracht 5, hint 1.** Bij c: wat staat er op een profiel dat alleen vrienden horen te weten?
+- **Opdracht 6, hint 1.** Geen volwassene in de buurt? Vraag het later, of gebruik een bericht dat je zelf kreeg.

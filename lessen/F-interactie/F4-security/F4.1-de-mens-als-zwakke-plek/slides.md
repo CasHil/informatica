@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
 ---
 
-# De mens als zwakke plek
+# Hoe oplichters mensen misleiden
 
-Social engineering herkennen
+Zou jij het doorhebben?
 
 <!--
 Les F4.1. Vorige les: F3.3 (gemak tegen vrijheid). Volgende les: F4.2 (afspraken en gewoontes).
@@ -24,7 +24,7 @@ De adressen in de berichten eindigen op example.nl; de bedrijven bestaan niet.
 Schrijf op je wisbordje: waar kwam het binnen? Mail, app, sms, telefoon of nooit.
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog.
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft op waar het binnenkwam en houdt het bordje op mijn teken tegelijk omhoog.
 Ik tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meeste klassen hebben bijna allemaal iets gezien.
 Ik vraag twee leerlingen: "Hoe wist je dat het nep was?" Ik schrijf hun woorden op het bord; ze komen straks terug.
 Brug uit F3.3: "Vorige keer ging het erom wat een bedrijf of school van je mag weten. Vandaag: wat als iemand het gewoon aan jou vraagt?"
@@ -36,8 +36,8 @@ Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een bedrijf heeft een rede
 
 # Beveiliging begint bij mensen, en bij afspraken
 
-- F4.1: neppe berichten herkennen en melden
-- F4.2: afspraken zodat het niet aan één klik hangt
+- Vandaag: neppe berichten herkennen en melden
+- Daarna: afspraken, zodat één klik weinig kwaad kan
 
 <!--
 OVERZICHT (binnen de vier minuten van de opener, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe de lessen samenhangen.
@@ -62,7 +62,7 @@ Ik schrijf drie goede woorden op het bord voor het klassengesprek.
 clicks: 1
 ---
 
-# Bericht 1: echt of nep?
+# Bericht 1: echt (E) of nep (N)?
 
 <Berichtkaart :nr="1" />
 
@@ -78,7 +78,7 @@ Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per beric
 clicks: 1
 ---
 
-# Bericht 2: echt of nep?
+# Bericht 2: echt (E) of nep (N)?
 
 <Berichtkaart :nr="2" />
 
@@ -92,7 +92,7 @@ Dit bericht is belangrijk: een link is geen bewijs, en een tijdslimiet ook niet.
 clicks: 1
 ---
 
-# Bericht 3: echt of nep?
+# Bericht 3: echt (E) of nep (N)?
 
 <Berichtkaart :nr="3" />
 
@@ -105,7 +105,7 @@ Ik wijs erop wat er gebeurt: de aanvaller doet alsof hij iemand is van wie je ho
 clicks: 1
 ---
 
-# Bericht 4: echt of nep?
+# Bericht 4: echt (E) of nep (N)?
 
 <Berichtkaart :nr="4" />
 
@@ -118,7 +118,7 @@ Ik vraag: "Wat mist er in dit bericht?" Antwoord: haast, dreiging, een prijs, ee
 clicks: 1
 ---
 
-# Bericht 5: echt of nep?
+# Bericht 5: echt (E) of nep (N)?
 
 <Berichtkaart :nr="5" />
 
@@ -131,7 +131,7 @@ Ik vraag: "Wat doet dit gesprek met je hoofd?" Ik laat ze het gevoel noemen: sch
 clicks: 1
 ---
 
-# Bericht 6: echt of nep?
+# Bericht 6: echt (E) of nep (N)?
 
 <Berichtkaart :nr="6" />
 
@@ -163,11 +163,13 @@ clicks: 3
 
 # Na deze les kun je drie dingen
 
+Een hefboom is een gevoel waarmee een bericht druk zet.
+
 <Stagger :at="1">
 
-- Aanwijzen: hefbomen, gevoelens die druk zetten
-- Reageren: stop, controleer, meld
-- Uitleggen: waarom schaamte meldingen tegenhoudt
+- Hefbomen in een bericht aanwijzen
+- Reageren met stop, controleer, meld
+- Uitleggen waarom mensen niet durven melden
 
 </Stagger>
 
@@ -214,8 +216,8 @@ clicks: 3
 <Stagger :at="1">
 
 1. Stop: klik niet en geef niets
-2. Controleer: kies een andere weg
-3. Meld: vertel het meteen
+2. Controleer: zelf, niet via het bericht
+3. Meld: vertel het meteen aan iemand
 
 </Stagger>
 
@@ -294,7 +296,7 @@ Heeft minder dan 80% het goed, dan vraag ik waarom "zwijgen" voor de aanvaller e
 clicks: 1
 ---
 
-# Bericht 7: wat zie je?
+# Bericht 7: welke hefbomen zie je?
 
 <Berichtkaart :nr="7" />
 
@@ -312,10 +314,12 @@ Heeft minder dan 80% het goed, dan doen we opdracht 3a samen, voordat ze zelfsta
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo 3 en 4, vwo 3a, 4 en 5a tot en met 5c
-- Alleen; twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo 3 en 4. Vwo 3a, 4, 5a-5c
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
 - Klaar? Begin aan opdracht 6
+
+Thuis havo: 6. Thuis vwo: 5d, 5e en 6.
 
 <Timer :minuten="11" />
 
@@ -330,7 +334,7 @@ Loopt de les uit, dan wordt opdracht 5 helemaal huiswerk.
 
 # Laat zien wat je meeneemt
 
-1. Welke hefbomen zie je in dit bericht? (op het briefje)
+1. Welke hefbomen zitten in het bericht op je briefje?
 2. Wat doe je als eerste, en wat daarna?
 3. Waarom zeggen mensen niets na een misser?
 
@@ -345,7 +349,7 @@ Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goe
 layout: end
 ---
 
-# Wie alleen oplet, verliest vroeg of laat
+# Alleen opletten is niet genoeg
 
 Volgende les: afspraken die helpen
 
