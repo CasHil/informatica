@@ -1,4 +1,4 @@
-# Lesplan H3.1: Linked data: gegevens die naar elkaar wijzen
+# Lesplan H3.1: Linked data: gegevens op het web die naar elkaar wijzen
 
 De school heeft een leerling Sam, de sportclub een trainer Sam. De klas tekent alle feiten als punten en pijlen, en bijna iedereen maakt er één Sam van. Mag dat? Een naam blijkt geen bewijs. De leerlingen geven daarom elk ding een eigen adres, zodat gegevens uit verschillende bronnen veilig naar elkaar kunnen wijzen. Aan het eind schrijven ze feiten op in de taal Turtle.
 
@@ -10,8 +10,8 @@ De school heeft een leerling Sam, de sportclub een trainer Sam. De klas tekent a
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H2.4 Eindopdracht: model, database en verantwoording |
-| **Volgende les** | H3.2 Bronnen combineren met SPARQL |
+| **Vorige les** | H2.4 Eindopdracht: je eigen database ontwerpen en bouwen |
+| **Volgende les** | H3.2 SPARQL: gegevens uit meer bronnen combineren |
 | **Voorkennis** | tabel, primaire sleutel en verwijzing (C5.1), een graaf met knopen en kanten (B1.9); de tabellen van H1 |
 
 **De kern van de les.** Twee bronnen weten iets over "Sam", maar is het dezelfde Sam? De klas tekent eerst zelf de feiten van een school en een sportclub en loopt tegen die vraag aan. Daarna leert de klas een feit te schrijven als triple, met een eigen adres per ding, in Turtle.
@@ -46,7 +46,7 @@ Waarom dit ertoe doet: gegevens staan verspreid over losse bronnen, van scholen,
 
 Het langste stuk uitleg achter elkaar is slide 8: 5 minuten, met daarna een wisbordvraag.
 
-> **Loopt de les uit?** Kort het zelfstandig werken in tot 6 minuten: iedereen maakt opdracht 3 en 4, opdracht 2 en 5 worden huiswerk. Sla de vooruitblik op slide 19 over. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Kort het zelfstandig werken in tot 7 minuten: iedereen maakt opdracht 3 en 4, opdracht 2 en 5 worden huiswerk. Sla de vooruitblik op slide 19 over. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is slide 8: 5 minuten, met daarna een wisb
 
 Vraag daarna: "En als twee scholen allebei een leerling 12 hebben?" Laat het antwoord open: daar gaat de les over. Vraag ook mondeling: "Wat is in een graaf een knoop, en wat een kant?" (B1.9: een punt en een lijn ertussen). Weet de klas het niet meer, dan komt het terug op slide 8.
 
-**Slide 3, 1 minuut.** Het overzicht van de unit: gegevens uit meer bronnen combineren met één vraag. Vandaag de feiten als triples met eigen adressen; in H3.2 stel je er een vraag aan met SPARQL. Verklap de ontdekking niet.
+**Slide 3, 1 minuut.** Het overzicht van de unit: gegevens uit meer bronnen combineren met één vraag. Vandaag zet je de gegevens klaar; in H3.2 stel je er een vraag over met de taal SPARQL. Verklap de ontdekking niet.
 
 ## Uitleg in kleine stappen
 
@@ -69,29 +69,17 @@ Vraag daarna: "En als twee scholen allebei een leerling 12 hebben?" Laat het ant
 | 2 | 10 | Elk ding krijgt een eigen adres; teksten en getallen zijn waarden zonder adres | Echte webadressen |
 | 3 | 13 | Turtle: één triple per regel, met `ex:` als afkorting | De puntkomma (vwo, opdracht 5) |
 
-**Slide 4, 3 minuten tekenen, werkblad opdracht 0.** In tweetallen tekenen ze de vier feiten als puntjes en pijlen. Zeg niets over triples.
+**Slide 4, 6 minuten, werkblad opdracht 0.** In tweetallen tekenen ze drie minuten de vier feiten als puntjes en pijlen. Zeg niets over triples.
 
-**Slide 5, 5 minuten.** Laat de tekening zien die de meeste tweetallen maken: één Sam, één Utrecht. Vraag: "Is de Sam van de school de trainer?" Klik 1 laat de twee pijlen bij Sam oplichten. Een leerling legt uit waarom dezelfde naam geen bewijs is. Koppel het aan C5.1: daar maakte de sleutel twee gelijke namen toch verschillend.
+**Slide 5, 3 minuten.** Laat de tekening zien die de meeste tweetallen maken: één Sam, één Utrecht. Vraag: "Is de Sam van de school de trainer?" Goed: weet je niet. Klik 1 laat de twee pijlen bij Sam oplichten. Een leerling legt uit waarom dezelfde naam geen bewijs is. Koppel het aan C5.1: daar maakte de sleutel twee gelijke namen toch verschillend.
 
 **Slide 6, 1 minuut.** "Dezelfde naam is niet hetzelfde ding." Bij Utrecht klopt het gelijkstellen waarschijnlijk, bij Sam is het een gok.
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 5 minuten.** Eén klik per feit. Stel bij elke klik dezelfde drie vragen: wat is het onderwerp, wat is het predicaat (het verband), wat is het object?
+**Slide 8, 5 minuten.** Eén klik per feit. Stel bij elke klik dezelfde drie vragen: wat is het onderwerp, wat is het predicaat (het verband), wat is het object? De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B1.9, maar nu staat er tekst op de pijl." |
-| 2 | "Noor woont in Houten. Zelfde vorm, andere knopen." |
-| 3 | "Sam is trainer van Rijnoord. Sam is weer onderwerp en heeft nu twee pijlen." |
-| 4 | "Rijnoord is object van het vorige feit en onderwerp van dit feit. Een knoop kan beide zijn. Bij Utrecht komen twee pijlen aan, uit twee bronnen." |
-
-**Slide 10, 4 minuten.** Vraag eerst: "Hier staan weer de namen. Wat gaat er mis?" (Sam kan twee mensen zijn.)
-
-1. Klik 1: "Nu krijgt elk ding een eigen adres: de school noemt haar leerling `leerling12`, de club haar trainer `trainer3`. Twee adressen, dus twee knopen. 'Sam' is een waarde: tekst tussen aanhalingstekens, zonder adres."
-2. Klik 2: "Utrecht heeft één adres, `ex:utrecht`, en beide bronnen gebruiken het. Daardoor hangen de tekeningen daar aan elkaar."
-
-Zeg erbij: ook een predicaat heeft een adres, net zoals een kolomnaam steeds terugkomt.
+**Slide 10, 4 minuten.** Vraag eerst: "Hier staan weer de namen. Wat gaat er mis?" (Sam kan twee mensen zijn.) De zinnen per klik staan in de notities.
 
 **Slide 13, 3 minuten.** Lees regel voor regel en zeg welk deel onderwerp, predicaat en object is. "`ex:` is een afkorting voor het begin van het adres. Dingen beginnen met `ex:`, waarden staan tussen aanhalingstekens, en elke regel eindigt met een punt. Elke regel is één pijl uit de tekening." Haakt iemand af, teken de regel dan eerst als pijl op het bord.
 
@@ -177,8 +165,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4.
 - Slide 5, 8 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Voor opdracht 6 (huiswerk): een computer met Python.
+- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- Voor opdracht 6 (huiswerk): een computer met Python. Zonder computer schrijft de leerling de uitvoer en de regels op papier.
 - De adressen met `http://example.org/` zijn voorbeeldadressen. Bronnen: W3C, OWL 2 Web Ontology Language, 2012 (`owl:sameAs`, met als namespace `http://www.w3.org/2002/07/owl#`), en W3C, Turtle, 2014 (de puntkomma).
