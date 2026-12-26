@@ -194,13 +194,13 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en lees ik één re
 clicks: 6
 ---
 
-# Ik doe 11+1 en noteer elke stap
+# Hoeveel stappen kost 11+1? 111+11 kostte er acht
 
 <Turingmachine spoor band="11+1" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
 <!--
 VOORDOEN (0:19 tot 0:23). Eén klik per stap. Ik doe de spoortabel, zoals bij een programma in D1: één rij per stap. De regels staan bovenaan het werkblad. Drie vragen per stap: in welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?
-Klik 0: "Ik doe 11+1. Ik schrijf elke stap in een spoortabel: toestand, wat de kop las, wat hij schreef, welke kant op, nieuwe toestand en hoe de band eruit ziet."
+Klik 0: "Eerst voorspellen: hoeveel stappen kost 11+1? Schrijf een getal op je bordje." Dan: "Ik doe 11+1. Ik schrijf elke stap in een spoortabel: toestand, wat de kop las, wat hij schreef, welke kant op, nieuwe toestand en hoe de band eruit ziet."
 Klik 1: "q0, ik zie een 1. Rij 1: schrijf een 1, ga rechts, blijf in q0. De band blijft 11+1."
 Klik 2: "Weer q0 en weer een 1. Dezelfde regel."
 Klik 3: "q0 en nu een plus. Rij 2: schrijf een 1 op de plaats van de plus, ga rechts, naar q1. De band is nu 1111: de plus is weg."
@@ -307,14 +307,14 @@ Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 t
 - Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-Klaar? Begin aan opdracht 7.
+Klaar? Maak 4b en 7e op papier.
 Thuis havo: 4b, 5c en 7. Thuis vwo: 3, 4b, 5c, 6d en 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 7 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (begin aan opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (4b en 7e op papier).
 Wie bij controle 4 of 7 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 7 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
 -->
 

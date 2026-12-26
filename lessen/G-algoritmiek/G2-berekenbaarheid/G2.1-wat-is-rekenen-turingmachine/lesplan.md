@@ -47,7 +47,7 @@ De doelen komen op slide 8: de klas heeft de machine dan zelf al uitgevoerd.
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, en de klas schrijft mee in de spoortabel.
 
-> **Loopt de les uit?** Laat op slide 16 alleen klik 1 en 3 zien en doe controle 6 mondeling. Kort het zelfstandig werken in tot 7 minuten: havo opdracht 3 en 4, vwo opdracht 4 en 6a. Sla controle 1 tot en met 5, controle 7 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik slide 16 door zonder vragen en doe controle 6 mondeling. Kort het zelfstandig werken in tot 7 minuten: havo opdracht 3 en 4, vwo opdracht 4 en 6a. Sla controle 1 tot en met 5, controle 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -96,7 +96,7 @@ Voor vwo één zin extra: "Alles wat je met een algoritme kunt beschrijven, kan 
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 4 minuten.** Je voert 11+1 uit, één klik per stap. Stel bij elke stap dezelfde drie vragen: "In welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?"
+**Slide 12, 4 minuten.** Laat eerst voorspellen hoeveel stappen 11+1 kost (111+11 kostte er acht, hier zijn het er zes). Je voert 11+1 uit, één klik per stap. Stel bij elke stap dezelfde drie vragen: "In welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?"
 
 De zinnen per klik staan in de notities.
 
@@ -136,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 19, 10 minuten.** Begin pas als moment 4 en 7 goed gingen. Ging dat slecht, doe opdracht 2 dan nog een keer klassikaal en laat iedereen alleen opdracht 3 maken.
 
-De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 7 is huiswerk (computer nodig, ongeveer 15 minuten); 7e is extra. Geen computer thuis? Dan maakt die leerling 7a tot en met 7c in een tussenuur op school.
+De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt 4b en 7e op papier. Opdracht 7 is huiswerk (computer nodig, ongeveer 15 minuten); 7e is extra. Geen computer thuis? Dan maakt die leerling 7a tot en met 7c in een tussenuur op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De 
 | 3 | Spoortabel van 11+11 | in de les | huiswerk |
 | 4 | Stoppen of vastlopen | a in de les, b huiswerk | a in de les, b huiswerk |
 | 5 | Dezelfde som op drie niveaus | a en b in de les, c huiswerk | a en b in de les, c huiswerk |
-| 6 | Hoeveel stappen: a + b + 3 | niet | a tot en met c in de les, d huiswerk |
+| 6 | Zelf de formule voor het aantal stappen vinden | niet | a tot en met c in de les, d huiswerk |
 | 7 | De machine in Python (`turing.py`) | huiswerk | huiswerk |
 
 Wie bij moment 4 of 7 fout had, begint met jou aan opdracht 3 en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe houd je de toestand bij?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
@@ -166,7 +166,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: over wat de uitvoerd
 
 - **Havo:** een machine uitvoeren, een regel lezen en de niveaus herkennen (opdracht 3 tot en met 5). De formule a + b + 3 is niet verplicht.
 - **Vwo:** daarnaast de formule a + b + 3 en lineaire groei (opdracht 6), en de stelling van Church en Turing als gedachte (opdracht 6d). Dat sluit aan bij B3.5: de band geeft de machine een geheugen zonder grens.
-- **Sneller klaar:** opdracht 7d en 7e, een eigen machine.
+- **Sneller klaar:** 4b en 7e op papier, een eigen regel en een eigen machine.
 - **Meer steun nodig:** begin met opdracht 3, met een vinger op de strook en de toestand in een hokje ernaast.
 
 ## Misconcepties

@@ -50,7 +50,7 @@ Veelgemaakte fouten: de plus niet vervangen door een 1, of de laatste 1 niet wis
 | strook | stop of vast? | na hoeveel stappen? | band na afloop |
 | --- | --- | --- | --- |
 | + | stop | 3 | leeg (0 + 0 = 0): de plus wordt een 1, en die wordt weer gewist |
-| 111 | vast | 3 | 111 (q0 leest een leeg vakje: geen regel) |
+| 1+1+1 | vast | 3 | 111+1 (q1 leest +: geen regel) |
 | 1*1 | vast | 1 | 1*1 (q0 leest *: geen regel) |
 | 11+ | stop | 5 | 11 (2 + 0 = 2) |
 
@@ -72,7 +72,7 @@ Veelgemaakte fouten: de plus niet vervangen door een 1, of de laatste 1 niet wis
 
 ## Opdracht 6 (vwo)
 
-**a.** 3 + 2: 3 + 2 + 3 = 8 (opdracht 1). 1 + 2: 6 (opdracht 2). 2 + 2: 7 (opdracht 3). De machine leest a enen, één plus, b enen en één leeg vakje, en wist dan één 1.
+**a.** a + b + 3. Controle: 3 + 2 geeft 8 (opdracht 1), 1 + 2 geeft 6 (opdracht 2) en 11+11 kost 7 stappen. De machine leest a enen, één plus, b enen en één leeg vakje, en wist dan één 1.
 
 **b.** 1000 + 1000 + 3 = 2003 stappen.
 
