@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je leert een heel andere manier om een computer vragen te laten beantwoorden.
 
-Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sam is ouder van Noor. `vrouw(noor)` betekent: Noor is een vrouw.
+Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sam is een ouder (vader of moeder) van Noor. `vrouw(noor)` betekent: Noor is een vrouw.
 
 | nr | feit |
 | --- | --- |
@@ -27,7 +27,7 @@ Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sa
 
 **d.** Schrijf je redenering op als een regel die voor iedereen werkt, niet alleen voor Mees. Begin zo: "X is grootouder van Z als ..."
 
-> **Hoofdletter of kleine letter.** Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde.
+> **Hoofdletter of kleine letter.** Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde. Een vraag bestaat uit een of meer doelen. `ouder(sam, Y), ouder(Y, Z)` heeft er twee.
 
 ## Opdracht 1: vind alle antwoorden
 
@@ -116,7 +116,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Bij b: je hebt twee patronen met dezelfde letter nodig.
 - **Opdracht 3, hint 1.** Doe eerst met je vinger wat de motor doet: elk feit, van boven naar beneden.
 - **Opdracht 3, hint 2.** Bij b: elk doel gaat één stap omlaag, van Sam naar A, naar B, naar C.
-- **Opdracht 3, hint 3.** Bij c: begin met `namen = []` en loop met `for` door `vraag(...)`.
+- **Opdracht 3, hint 3.** Bij c: begin met `namen = []` en loop met `for` door `vraag(...)`. Eén antwoord is een dictionary: `antwoord["Z"]` is de naam.
 - **Opdracht 4, hint 1.** Vergelijk woord voor woord. Heeft de letter al een waarde?
 - **Opdracht 4, hint 2.** Bij c: begin met `if doelen[n][0] == "ongelijk":`.
 - **Opdracht 5, hint 1.** Welke plek in `feit` wordt met `naam` vergeleken?

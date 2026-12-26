@@ -81,9 +81,9 @@ Helpende vragen: "Waar zit de schakel?" en "Werkt jouw regel ook voor Noor en Da
 
 **Slide 10, 2 minuten.** De feiten zijn een lijst met lijstjes, net als `ouders` op slide 2. Een patroon is zo'n lijstje met een hoofdletter op de plek van het gat. `is_variabele` kijkt of de eerste letter een hoofdletter is.
 
-**Slide 13, 3 minuten.** `zoek` is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: "Dit is slide 8 in code." Draai daarna `logica.py`: de twee regels onderaan geven de antwoorden van slide 6 en 8. Voeg `["ouder", "mees", "lars"]` toe en vraag opnieuw: de regel blijft gelijk.
+**Slide 13, 2 minuten.** `zoek` is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: "Dit is slide 8 in code." Draai daarna `logica.py`: de twee regels onderaan geven de antwoorden van slide 6 en 8. Is er tijd over, voeg dan `["ouder", "mees", "lars"]` toe en vraag opnieuw: de regel blijft gelijk.
 
-**Slide 15, 1 minuut.** "Jij schrijft op wat waar is. De motor zoekt hoe." Vraag: "Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?" Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies.
+**Slide 15, 1 minuut.** "Jij schrijft op wat waar is. De motor zoekt hoe." Vraag: "Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?" Stel de twee vragen alleen in woorden; de klas schrijft ze zelf op het werkblad. Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies.
 
 ## Voordoen (hardop denken)
 
@@ -110,7 +110,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 9 | Welke vraag vindt de dochters van Noor? | D | 2 | Teken de schakel K op het bord, dan slide 8 klik 2 |
 | 2b | 9 | Heeft Y in één antwoord twee verschillende waarden? (ja of nee) | Nee, in één antwoord overal dezelfde waarde | 2 | Slide 8, klik 2 en 3: elk antwoord is een eigen ronde |
 | 3 | 12 | Wat geeft deze aanroep van `past` terug? | A (`{"X": "noor"}`) | 3 | Slide 11 vanaf klik 4 |
-| 4 | 14 | Hoeveel antwoorden geeft `vraag([["vrouw", "X"]])`? | C (3) | 3 | Slide 6, tel hoe vaak "past" staat |
+| 4 | 14 | Hoeveel antwoorden geeft `vraag([["vrouw", "X"]])`? | C (3) | 3 | Laat op slide 3 de feiten met `vrouw` aanwijzen en tellen: drie |
 | 5 | 16 | Hoeveel antwoorden geeft `ouder(X, Y), vrouw(Y)`? | 3 | 1 en 2 | Maak 1c samen, doel voor doel |
 
 Wat een fout antwoord betekent:

@@ -282,7 +282,7 @@ Klik 3 (regel 5 en 6): "Probeer elk feit bij doel n, met het antwoord tot nu toe
 Klik 4 (regel 7 en 8, recursieve stap): "Past het? Dan ga ik door met het volgende doel, n plus 1, met het uitgebreide antwoord. Dit is slide 8 in code. Het plusteken plakt de lijstjes met antwoorden aan elkaar."
 Klik 5 (regel 9): "Alle gevonden antwoorden terug."
 Nieuw woordje: is not None is de nette manier om te vragen of er iets teruggekomen is. Geen uitleg.
-Ik laat live zien in logica.py (al open in de editor): ik run het bestand, en de twee print-regels onderaan geven de antwoorden van slide 6 en 8. Dan voeg ik een feit toe (["ouder", "mees", "lars"]) en vraag ik opnieuw: de regel hoeft niet te veranderen.
+Ik laat live zien in logica.py (al open in de editor): ik run het bestand, en de twee print-regels onderaan geven de antwoorden van slide 6 en 8. Is er tijd over, dan voeg ik een feit toe (["ouder", "mees", "lars"]) en vraag ik opnieuw: de regel hoeft niet te veranderen.
 -->
 
 ---
@@ -297,7 +297,7 @@ clicks: 1
 CONTROLE 4 (0:30 tot 0:31). Wisbordjes gaan tegelijk omhoog. Goed is C: drie feiten met vrouw: noor, yara en fenna.
 Wie A kiest, stopt bij het eerste passende feit: de lus gaat door, alle feiten worden bekeken. Wie B kiest, telt twee feiten of ziet fenna over het hoofd. Wie D kiest, telt alle feiten in plaats van de feiten die passen.
 Ik zeg: de computer geeft altijd een lijst terug, ook als er één of nul antwoorden zijn. Een lege lijst betekent: het is niet waar. Als de vraag geen variabelen heeft en klopt, is het antwoord [{}]: één antwoord zonder gaten.
-Heeft minder dan 80% het goed, dan laat ik slide 6 opnieuw zien, klik 1 tot en met 8, en laat ik tellen hoe vaak "past" in de rechterkolom staat.
+Heeft minder dan 80% het goed, dan laat ik op slide 3 de feiten met vrouw aanwijzen en tellen: drie.
 -->
 
 ---
@@ -309,7 +309,7 @@ build: words
 
 <!--
 UITLEG stap 4 (0:31 tot 0:32, kort). Dit is het paradigma. Tot nu toe schreef je stappen: eerst dit, dan dat (de lussen en functies uit D1). In logisch programmeren schrijf je feiten en regels op. De motor bepaalt de volgorde.
-Eén bewijs, nu meteen: dezelfde regel werkt ook omgekeerd. Ik vraag de klas: "Wie zijn de kleinkinderen van Sam?" en "Wie is grootouder van Mees?" Dat zijn twee verschillende vragen aan dezelfde feiten en dezelfde regel: ouder(sam, Y), ouder(Y, Z) en ouder(X, Y), ouder(Y, mees). In Python met lussen zou je twee functies schrijven.
+Eén bewijs, nu meteen: dezelfde regel werkt ook omgekeerd. Ik vraag de klas: "Wie zijn de kleinkinderen van Sam?" en "Wie is grootouder van Mees?" Dat zijn twee verschillende vragen aan dezelfde feiten en dezelfde regel. Stel de twee vragen alleen in woorden; de klas schrijft ze zelf op het werkblad. In Python met lussen zou je twee functies schrijven.
 Dit komt terug op het werkblad (opdracht 5) en in het exit-ticket.
 Ik zeg ook eerlijk: onze motor is klein. Echt Prolog (1972) kan regels die andere regels aanroepen, kan met lijsten werken en zoekt slimmer. Wat jullie nu kennen is de kern: feiten, patronen, variabelen die overal hetzelfde zijn, en alle mogelijkheden proberen.
 -->
