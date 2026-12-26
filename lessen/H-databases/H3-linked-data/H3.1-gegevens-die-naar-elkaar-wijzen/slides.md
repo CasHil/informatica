@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H3.1 Linked data: gegevens die naar elkaar wijzen"
+title: "H3.1 Linked data: gegevens op het web die naar elkaar wijzen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
 ---
 
 # Gegevens die naar elkaar wijzen
 
-Linked data
+Hoe weet een computer wie je bedoelt?
 
 <!--
-Les H3.1. Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 Bronnen combineren met SPARQL.
+Les H3.1. Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 SPARQL: gegevens uit meer bronnen combineren.
 Ik leg klaar: wisbordjes en stiften, werkblad H3.1 (één per leerling, met blanco ruimte voor opdracht 0) en exit-tickets.
 -->
 
@@ -35,13 +35,13 @@ Tweede vraag mondeling, uit B1.9: "Wat is in een graaf een knoop en wat is een k
 
 # Na twee lessen stel je één vraag aan meer bronnen
 
-- H3.1: feiten als triples, met adres
-- H3.2: bronnen combineren met SPARQL
+- Vandaag: gegevens klaarzetten voor de computer
+- Volgende les: er een vraag over stellen
 
 <!--
 OVERZICHT (0:03 tot 0:04). Ik laat zien wat de unit oplevert en hoe de lessen samenhangen. Ik klik niet, want dit duurt één minuut.
 Ik zeg: "Aan het eind van deze unit stel je met één vraag een vraag aan gegevens uit meer bronnen. Vandaag is de eerste stap: eerst moeten die gegevens zo staan dat een computer ze aan elkaar kan knopen."
-Ik loop de twee punten langs: vandaag triples en adressen (H3.1), daarna een vraag stellen met SPARQL (H3.2). Ik verklap de ontdekking niet.
+Ik loop de twee punten langs: vandaag de gegevens, de volgende les de vraag. Die vraag stel je in de taal SPARQL. Ik verklap de ontdekking niet.
 -->
 
 ---
@@ -67,7 +67,7 @@ Ik loop de twee punten langs: vandaag triples en adressen (H3.1), daarna een vra
 </div>
 </div>
 
-Puntjes en pijlen. Zie je iets nieuws?
+Opdracht 0: teken puntjes en pijlen. Weet je nu iets nieuws?
 
 <!--
 ONTDEKKEN (0:04 tot 0:10). De klas tekent drie minuten, in tweetallen, op het blanco vak van het werkblad (opdracht 0).
@@ -84,10 +84,12 @@ clicks: 1
 
 <TriplesTekening soort="fout" />
 
+Schrijf op: ja, nee of weet je niet.
+
 <!--
 ONTDEKKEN (0:10 tot 0:13). Dit is wat de meeste tweetallen tekenden: één Sam, één Utrecht, één Rijnoord. Bij Utrecht klopt dat waarschijnlijk, bij Sam is het een gok.
 Klik 1: de twee pijlen bij Sam lichten op. Ik vraag: "Mogen we uit deze tekening afleiden dat de trainer in Utrecht woont?"
-Een leerling zegt: dezelfde naam is geen bewijs. Ik koppel terug naar de ophaalvraag: de leerling_id maakte de twee Sams in de tabel verschillend.
+Goed: weet je niet. Dezelfde naam is geen bewijs. Ik koppel terug naar de ophaalvraag: de leerling_id maakte de twee Sams in de tabel verschillend.
 De klas let op de twee pijlen bij Sam. Een leerling legt uit waarom dezelfde naam geen bewijs is.
 Dit is de ontdekking: (1) elk feit is een pijl tussen twee dingen en (2) een naam is niet genoeg om twee bronnen aan elkaar te knopen.
 Ik zeg nog niets over adressen.
@@ -112,9 +114,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tekenen: vier triples, tel de knopen
-- Uitleggen: één zin over hetzelfde adres
-- Schrijven: een feit als Turtle-regel
+- Vier triples tekenen en de knopen tellen
+- Uitleggen waarom een ding een adres krijgt
+- Een feit als Turtle-regel schrijven
 
 </Stagger>
 
@@ -172,6 +174,7 @@ Vóór de klik vraag ik: "Hier staan de namen weer. Wat gaat er mis?" (Sam is tw
 Klik 1: "Nu krijgt elk ding een eigen adres. De school noemt zijn leerling leerling12. De club noemt zijn trainer trainer3. Twee adressen, dus twee knopen: de twee Sams vallen uit elkaar. 'Sam' zelf is alleen een tekst. Teksten en getallen heten waarden, ze staan tussen aanhalingstekens en hebben geen eigen adres."
 Ik zeg: ex: is de afkorting voor het begin van elk adres. Het hele adres is http://example.org/leerling12. Dit is een voorbeeldadres. Echte URI's lijken er sterk op: een webadres dat een ding aanwijst, ook als er geen pagina achter staat. URI en URL zijn in de praktijk bijna uitwisselbaar; ik zeg 'adres'.
 Klik 2: "Utrecht heeft maar één adres, ex:utrecht. Allebei de bronnen gebruiken dat. Daardoor klikken de twee tekeningen op die plek aan elkaar vast. Niemand hoeft ze te plakken."
+Ik zeg erbij: ook een predicaat heeft een adres, net zoals een kolomnaam steeds terugkomt.
 Hoe je het opschrijft, komt in de volgende stap.
 -->
 
@@ -292,11 +295,7 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af voordat het zelf
 - Eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6a. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6a. Thuis havo: 6a en 6b. Vwo: 6.
 
 <Timer :minuten="10" />
 

@@ -18,7 +18,7 @@
         "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele. Alle feiten die erbij passen, horen bij het antwoord."
       }
     ],
-    "intro": "Met de taal SPARQL stel je een vraag aan feiten uit een school, een sportclub en een gemeente. Je beschrijft in een patroon wat je zoekt; hier zijn dat de clubs die in Utrecht liggen. Klik op **Volgende**: links verschijnt de tabel, rechts zie je de feiten die passen.",
+    "intro": "Hoe vraag je een computer welke clubs in Utrecht liggen? Je ziet een vraag met een gat erin. Klik op **Start** en kijk welke feiten passen.",
     "onderschriften": [
       "Het patroon ?club ex:ligtIn ex:utrecht. ?club is een variabele: dat is wat je zoekt. De rest staat vast: het verband ligtIn en de plaats utrecht. De feiten komen uit drie bronnen: school, club en gemeente.",
       "Rechts staan de feiten die passen: rijnoord ligt in utrecht en domtoren ligt in utrecht. Links staat voor elk passend feit een rij: ?club is rijnoord of domtoren. Er zijn dus 2 rijen."
@@ -54,7 +54,7 @@
         "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele."
       }
     ],
-    "intro": "Patronen horen bij elkaar als dezelfde variabele in allebei staat: op die plekken moet hetzelfde ding staan. Hier vraagt het eerste patroon welke club in Utrecht ligt, en het tweede welke leerling bij die club speelt. Klik op **Volgende** en kijk wat er met de rijen gebeurt.",
+    "intro": "Hoe knoop je twee patronen aan elkaar? Je ziet er twee: een over de club en een over de speler. Klik op **Start** en kijk welke rijen overblijven.",
     "onderschriften": [
       "Twee patronen: ?club ligt in utrecht, en ?leerling speelt bij ?club. De variabele ?club staat in allebei. Wat gebeurt er als je ze samen toepast?",
       "Het eerste patroon geeft twee rijen: de clubs rijnoord en domtoren liggen in utrecht.",
@@ -100,7 +100,7 @@
         "uitleg": "Een feit waarin je een of meer delen vervangt door een variabele."
       }
     ],
-    "intro": "Met SPARQL stel je één vraag aan feiten uit meer bronnen, zonder te zeggen welke bron wat weet. Omdat de bronnen dezelfde adressen gebruiken, koppelen de patronen vanzelf. Klik op **Volgende** en kijk bij elk van de vier patronen wat er met de rijen gebeurt.",
+    "intro": "Moet een vraag zeggen uit welke bron een feit komt? Je ziet vier patronen. Klik op **Start** en kijk wat er met de rijen gebeurt.",
     "onderschriften": [
       "Vier patronen. In woorden: welke leerling speelt bij een club, die club ligt in een plaats, die plaats ligt in provincie Utrecht, en welke naam heeft de leerling? Nergens staat uit welke bron een feit komt.",
       "Patroon 1: wie speelt bij welke club? Dat zijn 4 rijen: leerling7 en leerling9 bij rijnoord, leerling31 bij zwaluwen en leerling5 bij ijsselstreek. De feiten komen uit de bron van de club.",

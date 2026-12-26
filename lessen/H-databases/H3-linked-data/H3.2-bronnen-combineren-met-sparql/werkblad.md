@@ -1,8 +1,10 @@
-# Werkblad H3.2: Bronnen combineren met SPARQL
+# Werkblad H3.2: SPARQL: gegevens uit meer bronnen combineren
 
 Naam: ............................................  Klas: ..............
 
-SPARQL is de taal waarmee je vragen stelt aan triples. Opdracht 0 tot en met 4 maak je op papier, opdracht 5 tot en met 7 op de computer. Elke query begint met `PREFIX ex: <http://example.org/>`; op papier laat je die regel weg (hij zegt wat `ex:` betekent).
+**Dit leer je.** Je stelt één vraag aan gegevens die op verschillende plekken staan.
+
+SPARQL is de taal waarmee je vragen stelt aan triples. Opdracht 0 tot en met 4 maak je op papier, opdracht 5 tot en met 7 op de computer. Een query is een vraag in SPARQL. Elke query begint met `PREFIX ex: <http://example.org/>`; op papier laat je die regel weg (hij zegt wat `ex:` betekent).
 
 ## De gegevens (drie bronnen)
 
@@ -34,6 +36,8 @@ utrecht, houten en zeist liggen in provincieUtrecht. zwolle ligt in overijssel.
 > **Elke rij is een paar triples.** De rij van Daan staat als `ex:leerling7 ex:naam "Daan" .`, `ex:leerling7 ex:woontIn ex:utrecht .` en `ex:leerling7 ex:zitInKlas ex:klas4b .` De predicaten heten `naam`, `woontIn`, `zitInKlas`, `ligtIn`, `aantalLeden`, `speeltBij`, `trainerVan` en `inProvincie`.
 
 ## Opdracht 0: zoek met de hand
+
+Dit deed je misschien al op papier bij de dia's. Ga dan door naar opdracht 1.
 
 **a.** Welke leerlingen spelen bij een club in Utrecht?
 
@@ -93,7 +97,7 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 .........................................................................................................
 
-**c.** (havo) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Mag een naam twee keer in de uitkomst staan?
+**c.** (havo) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Komt een naam twee keer in de uitkomst? Leg uit waarom.
 
 .........................................................................................................
 
@@ -113,7 +117,7 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 ## Opdracht 5: stel dezelfde vraag in SQL (vwo)
 
-Je docent deelt `naar_sql.py` uit. Start `python3 naar_sql.py`. Dat maakt in `triples.db` de tabel `triples(onderwerp, predicaat, voorwerp, bron)`, zonder `ex:` en zonder aanhalingstekens. `voorwerp` is hier het object van de triple.
+Je docent deelt `naar_sql.py`, `sparql.py`, `school.ttl`, `club.ttl` en `gemeente.ttl` uit. Zet ze in één map. Start `python3 naar_sql.py`. Dat maakt in `triples.db` de tabel `triples(onderwerp, predicaat, voorwerp, bron)`, zonder `ex:` en zonder aanhalingstekens. `voorwerp` is hier het object van de triple.
 
 **a.** De query `SELECT ?club WHERE { ?club ex:ligtIn ex:utrecht . }` is in SQL:
 
@@ -146,11 +150,11 @@ Je docent deelt `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl` en `vraag.
 
 .........................................................................................................
 
-**b.** Voer je antwoorden op 1b, 1c en 3b uit als eigen query. Klopt je uitkomst?
+**b.** Voer je antwoorden op 1b, 1c en 3b uit. Zet elke query met de `PREFIX`-regel in een eigen bestand, zoals `vraag.rq`. Klopt je uitkomst?
 
 .........................................................................................................
 
-**c.** Maak een bestand `extra.ttl` met de regel `@prefix ex: <http://example.org/> .` en het feit `ex:leerling12 ex:speeltBij ex:domtoren .` Start `vraag.rq` opnieuw met `extra.ttl` erbij. Wat verandert er in de uitvoer?
+**c.** Maak een bestand `extra.ttl` met de regel `@prefix ex: <http://example.org/> .` en het feit `ex:leerling12 ex:speeltBij ex:domtoren .` Start `vraag.rq` opnieuw en zet `extra.ttl` achter de andere bestanden. Wat verandert er in de uitvoer?
 
 .........................................................................................................
 
@@ -177,3 +181,25 @@ SELECT ?kat WHERE { ?kat wdt:P31 wd:Q146 . } LIMIT 10
 **b.** Wikidata gebruikt nummers als adressen, zoals Q146 en P31. Noem een voordeel en een nadeel daarvan.
 
 .........................................................................................................
+
+**c.** Terug naar de gegevens van dit werkblad. Kun je met alleen patronen vragen wie nergens speelt? Leg uit waarom wel of niet.
+
+.........................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Zoek eerst in de tabel Clubs welke clubs in Utrecht liggen.
+- **Opdracht 1, hint 1.** Welk ding ken je niet? Daar komt een `?` met een naam.
+- **Opdracht 1, hint 2.** Bij b: welk predicaat zegt waar iemand speelt? Welke variabele uit a heb je weer nodig?
+- **Opdracht 2, hint 1.** Begin bij het patroon met de meeste vaste delen. Welke feiten passen daarop?
+- **Opdracht 2, hint 2.** Neem elk antwoord mee naar het volgende patroon. Past er niets, dan valt de rij weg.
+- **Opdracht 3, hint 1.** Zoek je een naam? Dan heb je een patroon met `ex:naam` nodig.
+- **Opdracht 3, hint 2.** Bij a: eerst `?l ex:zitInKlas ex:klas4b .`
+- **Opdracht 4, hint 1.** Bij a: gebruik twee keer dezelfde `?plaats`.
+- **Opdracht 4, hint 2.** Bij b: je hebt een patroon voor de naam en een voor `aantalLeden` nodig.
+- **Opdracht 5, hint 1.** Elk patroon wordt een eigen kopie van de tabel `triples`.
+- **Opdracht 5, hint 2.** Bij b: begin met `FROM triples AS c`. De `WHERE` met `c.predicaat = 'ligtIn'` komt pas na de twee `JOIN`s.
+- **Opdracht 6, hint 1.** Krijg je een foutmelding? Kijk of elk patroon met een punt eindigt.
+- **Opdracht 7, hint 1.** Een patroon vindt alleen feiten die er staan. Welk feit zou hier moeten staan?
