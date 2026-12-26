@@ -89,6 +89,7 @@ layout: statement
 Een nummer dat gezien wordt, wordt gekozen.
 
 <!--
+Iedereen schrijft nu opdracht 1d.
 ONTDEKKEN, de naam (0:11 tot 0:12). De klas heeft het zelf gezien: bij gelijke nummers kiest een winnaar zich los zodra mensen elkaars keuzes zien, en welk nummer dat is, verschilt van wereld tot wereld. Dat is de ontdekking.
 Een zin voor mezelf: dit is het idee van het MusicLab-experiment van Salganik, Dodds en Watts (Science, 2006): ruim 14.000 deelnemers, 48 onbekende nummers, meerdere gescheiden werelden; in de werelden waar je zag wat anderen downloadden, was de ongelijkheid groter en was het minder voorspelbaar welk nummer won. Bron: Salganik, Dodds en Watts (2006), Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market, Science 311(5762), pp. 854–856. In de echte wereld speelt kwaliteit ook mee; dit is een model, geen meting.
 Ik zeg: "Dat is een model: het bewijst niet dat het zo gaat, het laat zien wat er kan gebeuren. Dat weet je sinds Q3.2: een voorbeeld of model laat zien wat kan gebeuren, het meet niet hoe het echt gaat."
@@ -119,7 +120,7 @@ Waarom dit ertoe doet: wat we mooi vinden, spelen en luisteren, wordt mede bepaa
 clicks: 3
 ---
 
-# Techniek grijpt op drie plekken in
+# Techniek verandert cultuur op drie plekken
 
 <div class="pl">
 <div v-click="1" class="pl-rij"><b>Maken</b><span>wie en hoe iets gemaakt wordt</span><i>een nummer in een uur, een beeld uit een tekstregel, een eigen level</i></div>
@@ -136,7 +137,7 @@ clicks: 3
 </style>
 
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: techniek grijpt op drie plekken in cultuur in. Eerst vraag ik: "Noem een manier waarop techniek muziek verandert." Ik sorteer drie antwoorden bij de drie plekken, daarna klik ik.
+UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: techniek verandert cultuur op drie plekken. Eerst vraag ik: "Noem een manier waarop techniek muziek verandert." Ik sorteer drie antwoorden bij de drie plekken, daarna klik ik.
 Klik 1: maken. Muziek: iedereen kan met een laptop een nummer maken. Kunst: beeldgeneratoren maken een beeld uit een tekstregel. Games: gratis programma's om een spel te bouwen, spelers die levels of aanpassingen (mods) maken.
 Klik 2: verspreiden. Muziek: streaming. Kunst: een portfolio of een social feed. Games: een app store of een platform met eigen winkels. Het verschil met kiezen: verspreiden gaat over of het werk bij mensen kán komen, kiezen over wat zij te zien krijgen.
 Klik 3: kiezen. Dat is waar de hitlijst van daarnet zit. Elke plek heeft winnaars en verliezers; dat komt bij stap 3.
@@ -147,7 +148,7 @@ Wat er niet bij komt: de volledige geschiedenis (cd, radio, platenlabels), auteu
 clicks: 1
 ---
 
-# Een programma componeert muziek bij een game. Welke plek?
+# Een app zingt je valse stem zuiver. Welke plek?
 
 Schrijf de letter op je wisbordje.
 
@@ -155,7 +156,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 1 (0:16 tot 0:18), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed is A: het gaat over wie of wat iets maakt. Wie B kiest, denkt aan "het spel komt in de winkel": dat is verspreiden, maar de vraag gaat over het maken. Wie C kiest, denkt aan aanbevelingen: die komen later. Wie D kiest, ziet de drie plekken niet.
+Goed is A: de app verandert hoe het nummer gemaakt wordt. Wie B kiest, denkt aan "het nummer gaat online": dat is verspreiden, maar de vraag gaat over het maken. Wie C kiest, denkt aan aanbevelingen: die komen later. Wie D kiest, ziet de drie plekken niet.
 Heeft minder dan 80% het goed, dan laat ik slide 8 nog eens zien en geef ik een extra voorbeeld: "De app toont je elke dag nieuwe nummers" (kiezen).
 -->
 
@@ -274,7 +275,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2c klassikaal en kort ik het 
 <PlanningQ4 :nu="1" />
 
 <!--
-UITLEG eindopdracht (0:36 tot 0:37). Deze slide staat stil. Q4.2 is de eindopdracht van thema Q: een onderbouwd standpunt, een brief van ongeveer een kantje. Vandaag mijlpaal 1: een stelling, de invalshoeken en de kernvraag. Thuis mijlpaal 2: per invalshoek een feit met bron en jaar. In Q4.2 schrijft ieder zijn standpunt (mijlpaal 3 en 4). Ik teken mijlpaal 1 af terwijl jullie werken; mijlpaal 2 controleer ik aan het begin van Q4.2. Het beoordelingsmodel (rubric) krijgen jullie bij Q4.2.
+UITLEG eindopdracht (0:36 tot 0:37). Deze slide staat stil. Q4.2 is de eindopdracht van thema Q: een onderbouwd standpunt, een brief van ongeveer een kantje. Vandaag mijlpaal 1: een stelling, de invalshoeken en de kernvraag. Thuis mijlpaal 2: per invalshoek een feit met bron en jaar. In Q4.2 schrijft ieder zijn standpunt (mijlpaal 3 en 4). Ik teken mijlpaal 1 af terwijl jullie werken; mijlpaal 2 kijkt een buur na in Q4.2. Het beoordelingsmodel (rubric) krijgen jullie bij Q4.2.
 Havo: drie invalshoeken. Vwo: vier.
 -->
 
@@ -321,11 +322,11 @@ Opdracht 4 is het huiswerk (mijlpaal 2): per invalshoek één feit met bron en j
 
 1. Noem een voorbeeld van maken, verspreiden en kiezen.
 2. Waarom wordt populair populairder?
-3. Streaming: wat erbij, wat weg, voor wie?
+3. Gratis games op je telefoon: wat erbij, wat weg, voor wie?
 4. Wat is je stelling?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 (doel 1): elk voorbeeld bij de juiste plek (nummer in een uur = maken; streaming = verspreiden; aanbeveling = kiezen). Vraag 2 (doel 2): een lus: een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Vraag 3 (doel 3): erbij (bijna alle muziek), weg (de cd of plaat), voor wie (luisteraars winnen keus; nieuwe makers moeten opvallen). Vraag 4: de stelling uit de lijst (a tot en met f) en voor of tegen.
+EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 (doel 1): elk voorbeeld bij de juiste plek (nummer in een uur = maken; streaming = verspreiden; aanbeveling = kiezen). Vraag 2 (doel 2): een lus: een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Vraag 3 (doel 3): erbij (spelen zonder te betalen), weg (een spel dat je koopt, uitleent of doorverkoopt), voor wie (spelers zonder geld winnen; makers van betaalde spellen verliezen). Vraag 4: de stelling uit de lijst (a tot en met f) en voor of tegen.
 Ik sorteer de briefjes na de les op vraag 2 en 3 en kijk naar vraag 4: bij leerlingen die geen stelling hebben, praat ik in de pauze.
 -->
 

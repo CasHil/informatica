@@ -61,12 +61,14 @@ Verliest: ........................................................
 
 **c.** Schrijf je kernvraag op: de vraag die je met je standpunt beantwoordt. ........................................................
 
+Voorbeeld bij "In de pauze mag je op school niet gamen": wat lost een verbod op, en wie heeft er last van? Een kernvraag kun je niet met alleen ja of nee beantwoorden.
+
 **d.** Schrijf je eerste bewering op, met een reden die een ander kan nakijken: "…, want …". ........................................................
 
 | Mijlpaal | Wat | Afgetekend |
 | --- | --- | --- |
 | 1 | Opdracht 3 is af | |
-| 2 | Opdracht 4 is af (de docent kijkt het na aan het begin van Q4.2) | |
+| 2 | Opdracht 4 is af (je buur kijkt het na in de volgende les) | |
 
 ## Opdracht 4: zoek feiten voor je eindopdracht
 
