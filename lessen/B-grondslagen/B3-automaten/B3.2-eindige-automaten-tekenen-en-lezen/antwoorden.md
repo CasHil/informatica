@@ -1,4 +1,4 @@
-# Antwoorden B3.2: Eindige automaten tekenen en lezen
+# Antwoorden B3.2: Een automaat tekenen en lezen
 
 Alle rijen en tellingen zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 
@@ -77,6 +77,8 @@ Andere indelingen zijn goed zolang de overgangen kloppen: de tekening heeft een 
 
 Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon klaar; wisselgeld zit niet in het model.
 
+**f.** (I) Een toestand "klaar, 10 terug". Alleen de pijl uit 20 met munt 20 gaat nu daarheen. De nieuwe toestand heeft een lus met 10, 20.
+
 ## Opdracht 5
 
 **a.** (T1) 5 keer 3 is 15 overgangen.
@@ -92,6 +94,8 @@ Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon k
 **b.** (I) Eigen antwoord. Controleer de beginpijl en per cirkel per symbool precies één overgang.
 
 **c.** (I) Als tabel en tekening kloppen, eindigen beide lezers in dezelfde toestand.
+
+**d.** (I) Nee. Met twee soorten invoer zijn er 2 keer 2 keer 2 keer 2 is 16 rijen van vier, en er zijn maar drie toestanden. Verschillende rijen eindigen dus in dezelfde toestand. De machine onthoudt alleen zijn toestand, niet hoe hij daar kwam.
 
 ## Exit-ticket
 
