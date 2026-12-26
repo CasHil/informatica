@@ -3,7 +3,7 @@
     "component": "Spelverloop",
     "slug": "het-raadspel",
     "titel": "Het raadspel",
-    "intro": "Links staat het plan van het raadspel als schema, rechts een spel met het geheime getal 37 en de gokken 50, 25 en 37. Klik op **Volgende**: het blokje dat aan de beurt is, licht op.",
+    "intro": "Wat doet de computer één keer, en wat steeds opnieuw? Links zie je het plan, rechts een spel met geheim getal 37. Klik op **Start** en kijk welk blokje oplicht.",
     "begrippen": [
       {
         "term": "Stroomschema",

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bouwt zelf een raadspel, stap voor stap, en controleert steeds of het werkt.
+
 Je bouwt een spel. De computer neemt een getal van 1 tot en met 100 in gedachten. De speler raadt. Na elke gok zegt de computer **Lager** (het geheime getal is lager dan je gok) of **Hoger** (het geheime getal is hoger dan je gok), tot het goed is.
 
 > **Zo bouw je in fasen.** Bij elke fase doe je vier dingen, in deze volgorde:
@@ -9,7 +11,7 @@ Je bouwt een spel. De computer neemt een getal van 1 tot en met 100 in gedachten
 > 1. **Eisen** lezen: wat moet het programma na deze fase kunnen?
 > 2. **Plan** opschrijven in gewone woorden. Nog geen code.
 > 3. **Bouwen**: pas je programma van de vorige fase aan. Bewaar elke fase onder een eigen naam (`raadspel1.py`, `raadspel2.py`).
-> 4. **Testen** met de tests op dit werkblad, en laten **aftekenen** door je docent: je laat je tests zien en je docent zet er een handtekening bij.
+> 4. **Testen** met de tests op dit werkblad, en laten **aftekenen**: fase 1 en 2 door je buur (vwo ook fase 3), je laatste fase door je docent.
 
 Havo maakt minstens fase 1 tot en met 3, vwo fase 1 tot en met 4. Wat in de les niet af is, maak je thuis af.
 
@@ -102,6 +104,18 @@ Afgetekend: ............
 .......................................................................................
 
 **Bouwen.** Pas je programma aan. Loopt het vast in een oneindige lus? Stop het met de stopknop of Ctrl + C en kijk welke regel `gok` had moeten veranderen.
+
+> **Een `if` in een lus.** Alles wat herhaald wordt, springt vier spaties in. Het blok onder een `if` springt dan acht spaties in.
+>
+> ```python
+> i = 1
+> while i <= 5:
+>     if i == 3:
+>         print("halverwege")
+>     i = i + 1
+> ```
+>
+> Staan de regels er al? Selecteer ze en druk op Tab: dan springen ze samen in.
 
 **Testen**
 
@@ -227,4 +241,38 @@ Schrijf bij elke vraag twee zinnen.
 
 **a.** Bij welke fase vond je een fout met een test? Wat was de fout?
 
+.......................................................................................
+
 **b.** Wat was er gebeurd als je het hele spel in één keer had getypt en pas aan het eind had getest?
+
+.......................................................................................
+
+## De verstopte fout (extra)
+
+Kan een spel alle tests van fase 1 doorstaan en toch niet aan de eisen voldoen?
+
+**a.** Verander in een kopie van `raadspel1.py` één regel, zo dat dit gebeurt. Schrijf de nieuwe regel op.
+
+.......................................................................................
+
+**b.** Bedenk een test die jouw fout wel vindt.
+
+.......................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Fase 1, hint 1.** Welke eis is nog niet af: kiezen, vragen of iets zeggen?
+- **Fase 1, hint 2.** Je gok wordt met `int(input(...))` een getal. Daarna komt `if gok > geheim:`.
+- **Fase 2, hint 1.** Kijk naar het plaatje. Welke blokjes liggen op de weg van de pijl terug?
+- **Fase 2, hint 2.** Bij c: kies een waarde die nooit het geheime getal kan zijn.
+- **Fase 2, hint 3.** Zet boven de lus eerst `gok = ...`. Daaronder komt de regel met `while`, die eindigt op een dubbele punt.
+- **Fase 3, hint 1.** Wanneer begint het tellen, en bij welke gebeurtenis komt er 1 bij?
+- **Fase 3, hint 2.** Vergelijk met `totaal = 0` uit de vorige les. Waar stond die regel?
+- **Fase 4, hint 1.** Wanneer mag de speler nog een keer raden? Noem allebei de dingen die dan waar zijn.
+- **Fase 4, hint 2.** Begin met `while gok != geheim` en plak er met een woord de tweede vraag achter.
+- **Fase 5, hint 1.** Wat moet bij een nieuw spel weer net zo zijn als aan het begin?
+- **Fase 5, hint 2.** Zet boven alles `opnieuw = "j"`. Het hele spel komt ingesprongen onder een nieuwe `while`.
+- **De verstopte fout, hint 1.** Welke eis controleert geen enkele test?
+- **De verstopte fout, hint 2.** Kijk naar de regel met `randint`.

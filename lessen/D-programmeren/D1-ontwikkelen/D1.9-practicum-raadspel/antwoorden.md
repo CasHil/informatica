@@ -285,6 +285,12 @@ while gok != geheim:
 
 Getest met `random.seed(1)`: op niveau makkelijk is het geheim 5. De gokken 50, 10, 5 geven `Kies een getal van 1 tot en met 20`, `Lager` en `Goed geraden in 2 pogingen!`. Alleen de gok 5 geeft `Goed geraden in 1 poging!`.
 
+## De verstopte fout
+
+**a.** (I) Bijvoorbeeld `geheim = random.randint(1, 10)`. De drie tests van fase 1 slagen dan nog steeds, maar eis 1 vraagt een getal van 1 tot en met 100. Ook goed: elke andere verandering die de drie tests doorstaat en een eis breekt.
+
+**b.** (I) Bij dit voorbeeld: start het programma tien keer en schrijf de spiekgetallen op. Zijn ze allemaal 10 of kleiner, dan klopt er iets niet. Goed is elke test waarbij de eigen fout een andere uitkomst geeft dan verwacht.
+
 ## Slides
 
 - Slide 2: B, `while gok != geheim:`.
