@@ -37,11 +37,11 @@ Een parkeergarage heeft een slagboom met twee sensoren. Sensor A kijkt vóór de
 - De boom blijft open zolang sensor B een auto onder de boom ziet.
 - Ziet sensor B niets meer, dan wacht de boom nog 3 seconden. Daarna sluit hij; dat duurt 2 seconden.
 
-**a.** Welke vijf toestanden heb je nodig? Schrijf bij elke toestand wat de boom doet.
+**a.** Welke vijf toestanden heb je nodig? Schrijf bij elke toestand wat de boom doet. Ook bewegen en wachten zijn toestanden.
 
 | toestand | actie van de boom |
 | --- | --- |
-| | |
+| dicht | de boom is dicht |
 | | |
 | | |
 | | |
@@ -106,6 +106,10 @@ while True:
 
 ......................................................
 
+**c.** (vwo) In dit alarm doet knop A in twee toestanden hetzelfde. Bedenk een manier om dat korter te schrijven.
+
+......................................................
+
 ## Opdracht 4: het voetgangerslicht in Python
 
 Hiervoor heb je een computer nodig. Je docent geeft je `sim_microbit.py` en `oversteek.py`. Zet ze in één map, open `oversteek.py` en start het. In de simulatie drukt iemand op de knop na 3, 7, 11 en 15 seconden.
@@ -145,15 +149,11 @@ Je voegt aan `oversteek.py` een toestand `"knipperen"` toe, tussen "oversteken" 
 
 ......................................................
 
-**c.** In het alarm van opdracht 3 doet knop A in twee toestanden hetzelfde. Bedenk een manier om dat korter te schrijven.
+**c.** Iemand komt aan als het voetgangerslicht net weer rood is. Hij drukt één keer. Krijgt hij ooit groen? Leg uit.
 
 ......................................................
 
-**d.** Iemand komt aan als het voetgangerslicht net weer rood is. Hij drukt één keer. Krijgt hij ooit groen? Leg uit.
-
-......................................................
-
-**e.** Verander `oversteek.py` zo dat hij wel groen krijgt. De auto's houden daarbij minstens 4 seconden groen. Schrijf op wat je veranderde.
+**d.** Verander `oversteek.py` zo dat hij wel groen krijgt. De auto's houden daarbij minstens 4 seconden groen. Schrijf op wat je veranderde.
 
 ......................................................
 
@@ -170,5 +170,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Elke regel in de uitvoer begint met de tijd in milliseconden.
 - **Opdracht 4, hint 2.** Bij b: zoek voor elke druk in welke toestand het programma dan is.
 - **Opdracht 5, hint 1.** Kijk bij "oversteken". Waar gaat het programma daarna heen?
-- **Opdracht 5, hint 2.** Bij d: in welke toestand zit het systeem als hij drukt?
-- **Opdracht 5, hint 3.** Bij e: zoek de regel die een druk vergeet. Op welk moment gebeurt dat?
+- **Opdracht 5, hint 2.** Bij c: in welke toestand zit het systeem als hij drukt?
+- **Opdracht 5, hint 3.** Bij d: zoek de regel die een druk vergeet. Op welk moment gebeurt dat?

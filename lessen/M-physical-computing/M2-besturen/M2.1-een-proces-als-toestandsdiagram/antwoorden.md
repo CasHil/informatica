@@ -65,6 +65,8 @@ Veelgemaakte fout: "wachten" en "open" samenvoegen. Dan weet het systeem niet of
 
 **b.** (T1) A: ingeschakeld. B: alarm. B: in "alarm" staat geen pijl voor B, dus het blijft alarm. A: rustig. A: ingeschakeld. B: alarm. Antwoord: **alarm**.
 
+**c.** (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: `if toestand in ["ingeschakeld", "alarm"] and button_a.was_pressed():`, of een dictionary met een overgangstabel zoals in B3.4.
+
 ## Opdracht 4
 
 Uitvoer van `oversteek.py`. De nagebootste klok loopt in stapjes van 20 ms, daarom staat er 3020 en niet 3000.
@@ -148,11 +150,9 @@ Uitvoer van `oversteek.py`. De nagebootste klok loopt in stapjes van 20 ms, daar
 
 De eerste `V` van het knipperen geeft geen nieuwe regel, want het display toonde al een `V`.
 
-**c.** (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: `if toestand in ["ingeschakeld", "alarm"] and button_a.was_pressed():`, of een dictionary met een overgangstabel zoals in B3.4.
+**c.** (I) Nee, niet met één druk. Net na het oversteken zit het systeem in "herstel". De druk wordt onthouden, maar de regel `button_a.was_pressed()` na `sleep(4000)` gooit hem weg. Hij moet nog een keer drukken.
 
-**d.** (I) Nee, niet met één druk. Net na het oversteken zit het systeem in "herstel". De druk wordt onthouden, maar de regel `button_a.was_pressed()` na `sleep(4000)` gooit hem weg. Hij moet nog een keer drukken.
-
-**e.** (I) Zet de regel `button_a.was_pressed()` vóór `sleep(4000)`. Een druk van tijdens het oversteken vervalt dan nog steeds. Een druk tijdens "herstel" blijft onthouden. Na de 4 seconden groen wordt het meteen oranje. Uitgevoerd: het display toont dan bij 14100 ms `O`, door de druk na 11 s.
+**d.** (I) Zet de regel `button_a.was_pressed()` vóór `sleep(4000)`. Een druk van tijdens het oversteken vervalt dan nog steeds. Een druk tijdens "herstel" blijft onthouden. Na de 4 seconden groen wordt het meteen oranje. Uitgevoerd: het display toont dan bij 14100 ms `O`, door de druk na 11 s.
 
 ## Controlevragen en exit-ticket
 
@@ -162,5 +162,5 @@ De eerste `V` van het knipperen geeft geen nieuwe regel, want het display toonde
 Exit-ticket:
 
 1. (R, doel 1) Een toestand is waar het systeem zit en wat het daar doet; een gebeurtenis brengt het systeem van de ene toestand naar de andere (knop, sensor, tijd). Veelgemaakte fouten: "een toestand is wat je ziet", of de actie een gebeurtenis noemen.
-2. (T1, doel 2) Niets: bij "oversteken" staat geen pijl voor de knop. Veelgemaakte fouten: "dan wordt het herstel" (dat is de pijl van 5 s) of "de lamp gaat uit".
+2. (T1, doel 2) Herstel: bij "oversteken" en bij "herstel" staat geen pijl voor de knop, dus beide drukken doen niets. Veelgemaakte fouten: "groen" (de 4 s van herstel zijn nog niet voorbij) of "oranje" (een druk als pijl gelezen).
 3. (R, doel 3) Een `elif toestand == "naam":` met de actie erin, en daarin per pijl een `if` of `sleep` die `toestand` verandert. Veelgemaakte fouten: een `if` zonder toestandsvariabele, of een eigen `while`-lus per toestand.

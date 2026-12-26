@@ -144,7 +144,7 @@ Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3,
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is het verschil tussen een toestand en een gebeurtenis? (doel 1)
-2. Het systeem zit in "oversteken" en iemand drukt op de knop. Wat gebeurt er? (doel 2; niets, er staat geen pijl)
+2. Het systeem zit in "oversteken". Dan: knop, 5 s, knop. In welke toestand zit het? (doel 2; herstel, beide drukken doen niets)
 3. Hoe wordt een toestand in code een tak? (doel 3; `elif toestand == "naam":` met de actie, en per pijl een `if` of `sleep`)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 3 onder de 80%, laat dan aan het begin van M2.2 op het bord zien welke regel bij één cirkel en één pijl hoort. Is vraag 1 of 2 onder de 80%, laat een leerling in M2.2 eerst een nieuwe reeks gebeurtenissen volgen.

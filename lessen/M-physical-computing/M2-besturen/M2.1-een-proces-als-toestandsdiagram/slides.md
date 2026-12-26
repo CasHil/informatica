@@ -3,7 +3,7 @@ theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "M2.1 Een apparaat beschrijven met een toestandsdiagram"
-info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
@@ -235,6 +235,8 @@ clicks: 1
 
 # Je haalt regel 18 weg. Wat gaat er mis?
 
+Tijdens herstel drukt iemand op de knop. `was_pressed()` is `True` als er sinds de vorige vraag is gedrukt.
+
 ```python {18}{lines:true,startLine:15}
     elif toestand == "herstel":
         display.show("G")
@@ -304,12 +306,12 @@ Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 
 # Wat neem je mee uit deze les?
 
 1. Wat is het verschil tussen een toestand en een gebeurtenis?
-2. Het systeem zit in "oversteken" en iemand drukt op de knop. Wat gebeurt er?
+2. Het systeem zit in "oversteken". Dan: knop, 5 s, knop. In welke toestand zit het?
 3. Hoe wordt een toestand in code een tak?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 Een toestand is wat het systeem onthoudt (met acties), een gebeurtenis is wat het in een andere toestand brengt (knop, sensor, tijd). Doel 1. 2 Niets: er staat geen pijl voor de knop bij oversteken, dus de knop doet niets. Doel 2. 3 Een elif toestand == "naam" met de actie, en daarin een if of sleep per pijl, die de variabele toestand verandert. Doel 3.
+Antwoorden: 1 Een toestand is wat het systeem onthoudt (met acties), een gebeurtenis is wat het in een andere toestand brengt (knop, sensor, tijd). Doel 1. 2 Herstel. Bij oversteken en bij herstel staat geen pijl voor de knop, dus beide drukken doen niets. Doel 2. 3 Een elif toestand == "naam" met de actie, en daarin een if of sleep per pijl, die de variabele toestand verandert. Doel 3.
 Ik sorteer de briefjes na de les op vraag 3.
 -->
 
