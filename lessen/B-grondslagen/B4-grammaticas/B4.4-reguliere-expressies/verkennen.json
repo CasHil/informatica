@@ -7,7 +7,7 @@
       { "term": "Reguliere expressie", "uitleg": "Een kort patroon van tekens dat een heel rijtje woorden beschrijft. Programmeurs gebruiken het om te zoeken in tekst en om invoer te controleren, bijvoorbeeld bij een e-mailadres." },
       { "term": "Past", "uitleg": "Een woord past bij een patroon als het hele woord eraan voldoet. Een woord waar het patroon alleen in zit, past niet." }
     ],
-    "intro": "Er zit een patroon verborgen. Typ een woord en klik op **Toets**: het komt onder **Past** of **Past niet**, en met **Leeg woord** toets je een woord zonder tekens. Weet je het patroon? Controleer het met **Toon patroon** en begin een nieuwe ronde met **Volgend patroon**.",
+    "intro": "Welke regel zit hier verborgen? Typ een woord en klik op **Toets**: het komt onder **Past** of **Past niet**. Weet je de regel, klik dan op **Toon patroon** en daarna op **Volgend patroon**.",
     "opdrachten": [
       { "vraag": "Toets bij het eerste patroon de woorden `ba`, `baa` en `baaa`. Wat valt je op?", "antwoord": "Ze passen alle drie. Het zijn een b, gevolgd door een of meer a's." },
       { "vraag": "Toets daarna `b`, `a`, `baaa!` en `baaa!!`. Welke passen en welke niet?", "antwoord": "`b` en `a` passen niet, `baaa!` past en `baaa!!` past niet. Aan het eind mag één uitroepteken staan, maar dat hoeft niet." },
@@ -31,7 +31,7 @@
     "instellingen": {
       "woord": { "label": "Het woord", "uitleg": "Kies een woord om door de automaat te laten lopen.", "opties": ["baa!", "ba", "baaa", "ba!", "b", "baa!!", "ab", "bab"] }
     },
-    "intro": "Het patroon `ba+!?` kun je ook tekenen als automaat. Klik op **Volgende** en zie het woord teken voor teken door de automaat lopen. Kies daarna met **Het woord** andere woorden.",
+    "intro": "Hoe loopt een woord door deze automaat? Hij hoort bij `ba+!?`. Klik op **Start**, daarna op **Volgende**, en kies met **Het woord** andere woorden.",
     "opdrachten": [
       { "vraag": "Loop `baa!` door. Welke toestanden bezoek je?", "antwoord": "q0, q1, q2, q2 en q3. Het woord eindigt in q3, een eindtoestand, dus het past." },
       { "vraag": "Waarom heeft q2 een pijl met `a` naar zichzelf?", "antwoord": "Dat is de plus achter de `a`: een of meer a's. Zolang er a's komen, blijf je in q2." },

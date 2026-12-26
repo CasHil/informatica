@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.4 Reguliere expressies"
+title: "B4.4 Reguliere expressies: tekst zoeken met een patroon"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
 
-# Eén regel, veel woorden
+# Reguliere expressies
 
-Reguliere expressies
+Kun jij mijn geheime regel raden?
 
 <!--
-Les B4.4. Vorige les: syntaxdiagrammen en BNF (B4.3). Volgende les: B4.5 (alleen vwo).
-Klaarleggen: wisbordjes en stiften, werkblad B4.4 (één per leerling), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
+Les B4.4. Vorige les: een grammatica opschrijven, syntaxdiagram en BNF (B4.3). Volgende les: B4.5 (alleen vwo).
+Klaarleggen: wisbordjes en stiften, werkblad B4.4 (één per leerling, pas uitdelen bij slide 16), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
 B4.3 kondigde deze les aan als "een patroon zoeken in tekst". Vandaag controleren we alleen of een heel woord bij een patroon past; zoeken binnen een langere tekst laat ik weg.
 Belofte uit B4.3: kon een deel van de klas op het exit-ticket de BNF van een lus niet schrijven, dan loop ik dat antwoord in de eerste minuut na op het bord (zie lesplan).
 -->
@@ -85,7 +85,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Lezen of een woord bij het patroon past
+- Zien of een woord bij een patroon past
 - Een patroon schrijven en in Python testen
 - Een patroon omzetten in een automaat
 
@@ -119,6 +119,11 @@ clicks: 4
 </div>
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groep zegt hoe vaak die er mag staan. Elke klik zet één rij erbij (klik 1 tot 4). Het vraagteken is nieuw: eerst raden wat a? betekent, dan klikken. De ster en de plus kennen ze uit B4.3 (digit* en "0"+ in de regel voor een getal in Python): "Waar zagen jullie deze twee in de vorige les? Wat betekenden ze daar?" Hier betekenen ze hetzelfde. Eén verschil: in BNF staan letterlijke tekens tussen aanhalingstekens, in een patroon niet.
+Per klik zeg ik:
+Klik 1: "a met een vraagteken: de a mag er zijn of niet. Past bij het lege woord en bij a."
+Klik 2: "a met een ster: nul of meer keer, net als in B4.3. Past bij het lege woord, a, aa, aaa."
+Klik 3: "a met een plus: een of meer keer. Past niet bij het lege woord. Plus en ster verschillen alleen in het minimum."
+Klik 4: "Haakjes maken een groep. (ha)+ is ha, haha, hahaha. Zonder haakjes is ha+ een h met een of meer a's. Daarom paste haa niet."
 Hardop denken: "In ba+!? slaat de plus op de a ervoor. Dus: een b, dan een of meer a's. Het vraagteken slaat op het uitroepteken ervoor: mag, hoeft niet."
 Voor elke klik voorspelt de klas bij welke woorden de rij past, en ze letten op wat het teken doet met het stuk ervoor. Na klik 3 verklaart een leerling het verschil tussen ster en plus.
 Klik 4: haakjes maken van een stuk één eenheid. In (ha)+ is ha de eenheid: ha, haha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Dat is wat ik net vroeg bij "Waarom past haa niet?".
@@ -176,7 +181,7 @@ clicks: 2
 </div>
 </div>
 
-<p v-click="2" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Eén teken, steeds één keer. Met + herhaal je het.</p>
+<p v-click="2" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)"><code>[ ]</code> is steeds één teken. Met + herhaal je het.</p>
 
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: kiezen. Het streepje | kennen ze uit B4.1 en B4.3 (CIJFER → 0 | 1 | 2, "+" | "-"): het betekent "of" tussen hele stukken. Nieuw zijn de rechte haken. De haakjes bepalen waar de keuze ophoudt: ja|nee is ja of nee, en (ja|nee)! is ja! of nee!.
@@ -263,12 +268,12 @@ import { aVraag, aSter, aPlus } from './components/automaten'
 <div v-click="1">
 <AutomaatTekening :toestanden="aVraag.toestanden" :overgangen="aVraag.overgangen" begin="q0" :breed="270" :hoog="150" />
 
-<p style="font-size: var(--t-body); margin: 0"><code>a?</code> mag overslaan</p>
+<p style="font-size: var(--t-body); margin: 0"><code>a?</code> je mag de a overslaan</p>
 </div>
 <div v-click="2">
 <AutomaatTekening :toestanden="aSter.toestanden" :overgangen="aSter.overgangen" begin="q0" :breed="270" :hoog="150" />
 
-<p style="font-size: var(--t-body); margin: 0"><code>a*</code> mag blijven herhalen</p>
+<p style="font-size: var(--t-body); margin: 0"><code>a*</code> nul keer of vaker</p>
 </div>
 <div v-click="3">
 <AutomaatTekening :toestanden="aPlus.toestanden" :overgangen="aPlus.overgangen" begin="q0" :breed="270" :hoog="150" />
@@ -356,26 +361,28 @@ Schrijf één patroon dat bij alle goede woorden past en bij geen enkel fout woo
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Een Nederlandse postcode heeft vier cijfers (het eerste is geen 0), dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
+BEGELEIDE INOEFENING (0:31 tot 0:36). Deel nu het werkblad uit, opdracht 1. Een Nederlandse postcode heeft vier cijfers (het eerste is geen 0), dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
 Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen of [A-Z][A-Z] past bij AB (ja), ABC (nee) en ab (nee), en het patroon aanpassen zodat ook A past: [A-Z][A-Z]?.
 Ik doe 1c: het eerste deel. "Eerste cijfer: niet nul, dus [1-9]. Eén teken uit de rij, één keer." Klik 1.
 Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen het heeft aangepakt. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie met het vraagteken erachter: de spatie mag er zijn of niet.
 Fouten: [A-z] in plaats van [A-Z]; spatie vergeten (dan past 1234 AB niet); [0-9]+ in plaats van drie keer [0-9] (dan past 12345 AB wel). Minder dan 80% goed: zet het patroon deel voor deel op het bord; daarna schrijft iedereen het opnieuw.
 Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het patroon testen in Python met alle woorden uit de lijst.
+Wie het patroon meteen heeft: "In het echt bestaan SA, SD en SS niet. Pas je patroon aan."
 -->
 
 ---
 
-# Nu jij: werk zelfstandig verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4a tot en met 4c
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 4d en 4e.
+Klaar? Maak 4d en 4e. Vwo: daarna 6.<br>
+Thuis havo: 4a t/m 4c, 5a en 5b. Vwo: 2, 4d en 5.
 
 </div>
 
@@ -383,7 +390,7 @@ Klaar? Maak opdracht 4d en 4e.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 4 en 5 goed gingen. Anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4d en 4e).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (verder in opdracht 4).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
 Huiswerk havo: opdracht 4a tot en met 4c, 5a en 5b. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
 -->
@@ -392,7 +399,7 @@ Huiswerk havo: opdracht 4a tot en met 4c, 5a en 5b. Huiswerk vwo: opdracht 2, 4d
 
 # Laat zien wat je meeneemt
 
-1. Schrijf een patroon voor a, ab en abb, niet voor b of ba
+1. Schrijf een patroon dat past bij a, ab en abb, niet bij b of ba
 2. Teken de automaat bij dat patroon
 3. Wat snap je nog niet helemaal?
 
