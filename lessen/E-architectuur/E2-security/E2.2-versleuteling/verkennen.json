@@ -3,7 +3,7 @@
     "component": "CijferSchijf",
     "slug": "de-caesar-code",
     "titel": "De Caesar-code",
-    "intro": "Bij de Caesar-code schuift elke letter een vast aantal plekken op in het alfabet; dat aantal is de **sleutel**. Probeer sleutels met **Sleutel plus 1** en **Sleutel min 1**, en lees onder de strook wat er dan staat. Zoek de sleutel die leesbare tekst geeft.",
+    "intro": "Welke sleutel maakt dit briefje weer leesbaar? Elke letter is een vast aantal plekken opgeschoven. Klik op **Sleutel plus 1** en lees onder de strook.",
     "instellingen": {
       "tekst": {
         "label": "Welk bericht?",
@@ -48,10 +48,10 @@
     "component": "Hangslot",
     "slug": "publieke-en-private-sleutel",
     "titel": "Publieke en private sleutel",
-    "intro": "Noor wil Sam een geheim bericht sturen, maar ze hebben geen sleutel afgesproken en in het midden ziet een meeluisteraar alles. Dat lukt met een open slot. Klik op **Volgende** en let onderaan op wat de meeluisteraar ziet.",
+    "intro": "Hoe stuur je iets geheims zonder afspraak vooraf? Noor stuurt Sam een bericht en iemand kijkt mee. Klik op **Start**, dan op **Volgende**, en lees wat hij ziet.",
     "opdrachten": [
       {
-        "vraag": "Wat stuurt Sam naar Noor: het slot, de sleutel of allebei? Voorspel het en klik op **Volgende**.",
+        "vraag": "Wat stuurt Sam naar Noor: het slot, de sleutel of allebei? Voorspel het en klik op **Start**.",
         "antwoord": "Alleen het open slot. De sleutel blijft bij Sam."
       },
       {
@@ -83,7 +83,7 @@
     "component": "HttpsBeeld",
     "slug": "http-en-https",
     "titel": "HTTP en HTTPS",
-    "intro": "**HTTP** stuurt alles als gewone tekst, dus wie onderweg meeluistert, kan alles lezen. Hier stuurt een browser een wachtwoord naar een server. Klik op **Volgende** en kijk hoe **HTTPS** dat oplost; onderaan staat wat de meeluisteraar ziet.",
+    "intro": "Wie kan je wachtwoord onderweg naar een site lezen? Een browser stuurt een wachtwoord naar een server. Klik op **Start**, dan op **Volgende**, en kijk onderaan.",
     "opdrachten": [
       {
         "vraag": "Wat ziet de meeluisteraar bij het begin?",
@@ -118,7 +118,7 @@
     "component": "DhSpoor",
     "slug": "sleutel-afspreken-diffie-hellman",
     "titel": "Sleutel afspreken (Diffie-Hellman)",
-    "intro": "Noor en Sam willen samen een geheime sleutel, maar alles wat ze sturen, ziet een meeluisteraar. In het midden staat wat iedereen ziet, links en rechts wat Noor en Sam geheim houden. Klik op **Volgende**; mod is de rest bij delen.",
+    "intro": "Kun je iets geheims afspreken waar iedereen bij is? In het midden staat wat iedereen ziet, links en rechts wat geheim blijft. Klik op **Start**; mod is de rest bij delen.",
     "opdrachten": [
       {
         "vraag": "Ga naar stap 3. Wat sturen Noor en Sam naar elkaar?",
