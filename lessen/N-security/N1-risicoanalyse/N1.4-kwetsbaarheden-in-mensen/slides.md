@@ -12,7 +12,7 @@ layout: cover
 Jij trapt er niet in. Geldt dat ook voor honderd mensen?
 
 <!--
-Les N1.4. Vorige les: N1.3 (kwetsbaarheden in software). Volgende les: N1.5 (een risicoanalyse maken).
+Les N1.4. Vorige les: N1.3 (kwetsbare software, hoe een aanvaller binnenkomt). Volgende les: N1.5 (een risicoanalyse maken).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.4 (één per leerling), exit-tickets, rekenmachines of telefoons in de zak (alleen de rekenmachine mag, bij opdracht 1).
 -->
 
