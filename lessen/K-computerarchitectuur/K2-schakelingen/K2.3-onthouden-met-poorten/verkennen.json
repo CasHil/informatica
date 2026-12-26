@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "flipflop",
     "titel": "De flipflop als geheugen",
-    "intro": "Twee NOR-poorten krijgen elkaars uitgang als ingang. Met **S** zet je Q op 1, met **R** op 0. Klik op **Volgende** en kijk wat Q doet bij elke stand van S en R.",
+    "intro": "Wat wordt Q als je S of R omzet? Twee NOR-poorten krijgen elkaars uitgang als ingang. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Bij stap 1, 3 en 5 zijn S en R allebei 0. Voorspel Q bij stap 3. Is Q hetzelfde als bij stap 1?",
@@ -50,7 +50,7 @@
     "dia": 7,
     "slug": "flipflop-uitproberen",
     "titel": "Een flipflop uitproberen",
-    "intro": "Klik op het vakje bij **S** of **R** om de ingang om te zetten. De poorten rekenen meteen opnieuw. Aan het begin is Q 0.",
+    "intro": "Wat doet Q als je S en R omzet? Aan het begin is Q 0. Klik op het vakje bij **S** of **R**.",
     "stappen": 0,
     "opdrachten": [
       {
@@ -87,7 +87,7 @@
     "dia": 11,
     "slug": "hoe-een-flipflop-vasthoudt",
     "titel": "Hoe een flipflop vasthoudt",
-    "intro": "Hier zie je in tikken hoe de twee poorten elkaar vasthouden. Een **tik** is een ronde waarin alle poorten tegelijk hun uitgang bijwerken. Klik op **Volgende** en kijk welke poort na elke tik verandert.",
+    "intro": "Welke poort verandert het eerst als S 1 wordt? Een **tik** is een ronde waarin alle poorten tegelijk rekenen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Waarom verandert Q niet meteen als S 1 wordt?",
@@ -133,7 +133,7 @@
     "dia": 13,
     "slug": "een-byte-in-flipflops",
     "titel": "Een byte in acht flipflops",
-    "intro": "Acht flipflops naast elkaar bewaren een getal: een byte. Boven elke flipflop staat zijn gewicht. Klik op **Volgende** om drie getallen na elkaar op te slaan.",
+    "intro": "Welke getallen passen in acht flipflops? Boven elke flipflop staat zijn gewicht. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welke flipflops staan op 1 bij het getal 37?",
@@ -177,7 +177,7 @@
     "dia": 15,
     "slug": "binair-tellen-met-flipflops",
     "titel": "Binair tellen met acht bits",
-    "intro": "Hier zie je zestien getallen na elkaar in acht flipflops, van 0 tot en met 255. Klik op **Volgende** en kijk welke flipflops bij elk getal op 1 staan.",
+    "intro": "Welke flipflops staan aan bij elk getal? Je ziet zestien getallen, van 0 tot en met 255. Klik op **Start** en daarna op **Volgende**.",
     "props": {
       "waarden": [
         0,

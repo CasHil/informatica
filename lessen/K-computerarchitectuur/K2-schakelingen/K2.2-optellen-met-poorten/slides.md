@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K2.2 Optellen met poorten"
+title: "K2.2 Optellen met logische poorten"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
 ---
 
-# Optellen met poorten
+# Optellen met logische poorten
 
 Hoe telt een chip twee bits op?
 
 <!--
-Les K2.2. Vorige les: van formule naar poort (K2.1). Volgende les: onthouden met poorten, de flipflop (K2.3).
-Klaarleggen: wisbordjes en stiften, werkblad K2.2 (één per leerling), exit-tickets.
+Les K2.2. Vorige les: logische poorten, een formule als schakeling (K2.1). Volgende les: de flipflop, hoe een chip één bit onthoudt (K2.3).
+Klaarleggen: wisbordjes en stiften, werkblad K2.2 (één per leerling), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 13.
 -->
 
 ---
@@ -22,12 +22,10 @@ clicks: 1
 
 # Wat is binair 011 + 001?
 
-Binair rekenen, zoals bij binaire getallen. Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['100', '012', '010', '111']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1: binair optellen met overdracht. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.3: binair optellen met overdracht. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 3 + 1 = 4 = 100. Wie B kiest, gebruikt het cijfer 2: dat bestaat niet in binair.
 Wie C kiest, vergeet de overdracht. Vervolgvraag: "Wat doe je als je 1 + 1 opschrijft?" Je schrijft 0 en je onthoudt 1.
 Tweede vraag mondeling, uit K1.1 (andere unit): "Wat geeft A OR B als A = 1 en B = 1?" (één). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij XOR.
@@ -39,7 +37,7 @@ clicks: 4
 
 # Tel twee losse bits op
 
-Schrijf de uitkomst met twee cijfers. Eerst zelf, dan klikken.
+Schrijf eerst alle vier de uitkomsten op, met twee cijfers.
 
 <Voorspel :rijen="[
   { code: '0 + 0', uit: '00' },
@@ -67,9 +65,9 @@ clicks: 2
 | 1 | 0 | 0 | 1 |
 | 1 | 1 | 1 | 0 |
 
-<div v-click="1" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Welke poort maakt de linker kolom? En de rechter?</div>
+<div v-click="1">Welke poort maakt de linker kolom? En de rechter?</div>
 
-<div v-click="2" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Links is AND. Rechts lijkt OR, maar bij 1 en 1 niet.</div>
+<div v-click="2">Links is AND. Rechts lijkt op OR. In welke rij niet?</div>
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). De waarheidstabellen uit K1.1 en K1.2 komen terug.
@@ -83,7 +81,7 @@ layout: statement
 build: words
 ---
 
-# Rechts is <Marker>XOR</Marker>: één van beide, niet allebei
+# Rechts is <Marker>XOR</Marker>: één van de twee, niet allebei
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). De ontdekking krijgt een naam. XOR is de "exclusieve of": 1 als de twee bits verschillen.
@@ -99,9 +97,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Geven: som en overdracht van twee bits
-- Uitleggen: waarom er een derde ingang is
-- Doorrekenen: som en overdracht van drie bits
+- Twee bits optellen met twee poorten
+- Zeggen waarom er een derde ingang is
+- Drie bits optellen met een schakeling
 
 </Stagger>
 
@@ -129,7 +127,7 @@ Wie A kiest, kijkt naar "gelijk" in plaats van "verschillend". Heeft minder dan 
 clicks: 3
 ---
 
-# De halve opteller: twee poorten naast elkaar
+# Dit is een halve opteller
 
 <Poortschakeling
   :ingangen="['A', 'B']"
@@ -184,7 +182,7 @@ clicks: 2
              1  0  0</pre>
 </div>
 
-<div v-click="1" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Middelste kolom: 1 + 0 + de overdracht van rechts. Dat zijn drie bits.</div>
+<div v-click="1">Middelste kolom: 1 + 0 + de overdracht van rechts. Dat zijn drie bits.</div>
 
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: er komt een derde ingang, de overdracht van de kolom ernaast.
@@ -262,7 +260,7 @@ clicks: 3
 
 # Vul de tabel van de volledige opteller in
 
-Opdracht 1 op je werkblad. Uitkomst: overdracht, dan som.
+Maak opdracht 1 op het werkblad. Uitkomst: eerst overdracht, dan som.
 
 <Voorspel :rijen="[
   { code: '0 + 0 + 1', uit: '01', bij: 'overdracht 0, som 1' },
@@ -271,7 +269,7 @@ Opdracht 1 op je werkblad. Uitkomst: overdracht, dan som.
 ]" :breed="220" />
 
 <!--
-BEGELEIDE INOEFENING (0:27 tot 0:33). Werkblad opdracht 1, de acht rijen. Ik doe rij 2 van de tabel (0 + 0 + 1) op het bord met x, e, f, som en Ouit. Wij doen rij 4 (0 + 1 + 1) samen. Jij doet rij 6 en 8 alleen.
+BEGELEIDE INOEFENING (0:27 tot 0:33). Nu deel ik het werkblad uit. Eerder niet, want het kader verklapt XOR. Werkblad opdracht 1, de acht rijen. Ik doe rij 2 van de tabel (0 + 0 + 1) op het bord met x, e, f, som en Ouit. Wij doen rij 4 (0 + 1 + 1) samen. Jij doet rij 6 en 8 alleen.
 Ik zeg hardop bij rij 2: "A XOR B is 0, A AND B is 0. Dan: 0 XOR Oin is 1, 0 AND Oin is 0. Ouit is 0 OR 0 is 0."
 Na ongeveer 4 minuten klik ik de uitkomsten van rij 2, 4 en 8 (Oin = 1). Rij 6 (1 + 0 + 1) klik ik niet: die is de vraag van de volgende slide. Ik controleer vooral de rijen met Oin = 1: daar gaat het vaak fout.
 Een handige controle: tel de enen in A, B en Oin. Dat aantal is gelijk aan 2 keer de overdracht plus de som.
@@ -288,7 +286,7 @@ clicks: 1
 <!--
 CONTROLE 5 (0:33 tot 0:34). Doel 3. Wisbordjes, tegelijk omhoog. Ik ga pas verder naar het zelfstandig werken als ongeveer 80% het goed heeft.
 1 + 0 + 1 = 10: som 0, overdracht 1. Wie B kiest, telt 1 + 1 niet als 10. Wie A kiest, negeert de derde ingang.
-Heeft minder dan 80% het goed, dan doen we nog twee rijen van opdracht 1 samen en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed: doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over.
 -->
 
 ---
@@ -297,23 +295,19 @@ Heeft minder dan 80% het goed, dan doen we nog twee rijen van opdracht 1 samen e
 
 - Havo: 1, 2a, 2b en 3
 - Vwo: 1, 2b, 4a en 5
-- De eerste twee minuten werk je alleen
+- Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: 2c. Thuis vwo: 2c, 4b en 4c.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Zat de klas bij controle 5 onder de 80%: doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Huiswerk: 2c voor iedereen, 4b (Python) en 4c ook voor vwo. Opdracht 6 is vrijwillig.
+Huiswerk: 2c voor iedereen, 4b (Python) en 4c ook voor vwo. Zonder computer vul je bij 4b alleen de puntjes in. Opdracht 6 is vrijwillig.
 -->
 
 ---
@@ -334,9 +328,9 @@ Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les note
 layout: end
 ---
 
-# En voor acht bits?
+# Kan een schakeling iets onthouden?
 
-Volgende les: een schakeling die onthoudt
+Volgende les: onthouden met poorten
 
 <!--
 AFSLUITING (0:49). Eén opteller telt één kolom. Voor acht bits zet je er acht achter elkaar: dat doen we in K2.4. Eerst K2.3: hoe kan een schakeling iets onthouden?

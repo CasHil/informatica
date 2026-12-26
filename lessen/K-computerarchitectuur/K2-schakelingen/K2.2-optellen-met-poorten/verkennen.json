@@ -4,7 +4,7 @@
     "dia": 8,
     "slug": "halve-opteller",
     "titel": "De halve opteller",
-    "intro": "**A** en **B** gaan allebei in een XOR-poort en in een AND-poort. Klik op **Volgende** om de vier sommen na elkaar te zien.",
+    "intro": "Hoe telt een chip twee bits op? **A** en **B** gaan allebei in twee poorten. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Wanneer geeft de XOR een 1?",
@@ -56,7 +56,7 @@
     "dia": 11,
     "slug": "volledige-opteller",
     "titel": "De volledige opteller",
-    "intro": "Een kolom in het midden van een som telt drie bits op: **A**, **B** en de overdracht **Oin** van rechts. De schakeling heeft twee halve optellers (de gestippelde kaders) en een OR. Klik op **Volgende** en volg de som van links naar rechts.",
+    "intro": "Hoe tel je in één kolom drie bits op? Je ziet twee halve optellers (de gestippelde kaders) en een OR. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Kijk naar 1 + 1 + 0. Wat doet de eerste halve opteller?",
@@ -116,7 +116,7 @@
     "dia": 11,
     "slug": "volledige-opteller-uitproberen",
     "titel": "Volledige opteller uitproberen",
-    "intro": "Dezelfde volledige opteller, maar nu kies jij **A**, **B** en **Oin**. Klik op het vakje van een ingang om hem om te zetten, en kijk naar **som** en **Ouit**.",
+    "intro": "Wanneer wordt **Ouit** een 1? Nu kies jij **A**, **B** en **Oin**. Klik op het vakje van een ingang en kijk naar **som** en **Ouit**.",
     "props": {
       "reeks": [
         [
@@ -265,7 +265,7 @@
     "slug": "xor-poort",
     "titel": "De XOR-poort",
     "stappen": 7,
-    "intro": "Bovenaan staan de tabellen van OR en XOR naast elkaar. Daaronder zie je hoe je XOR bouwt met OR, AND en NOT. Klik op **Volgende** om eerst het verschil te zien en daarna de vier standen door de schakeling te laten lopen.",
+    "intro": "Hoe bouw je XOR met poorten die je al kent? Bovenaan staan de tabellen van OR en XOR. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Poort",
