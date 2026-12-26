@@ -308,14 +308,14 @@ Ik ga pas verder als ongeveer 80% een bruikbaar getal heeft.
 - Vast? Lees een hint onderaan
 - Nog vast? Vraag je buur, dan mij
 
-Thuis havo: 6. Thuis vwo: 7. Klaar? Begin daaraan.
+Thuis: 4c, en havo 6 of vwo 7. Klaar? Begin daaraan.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
-Tijdsindeling: opdracht 2 (de dag met een drempel, papier) 3 minuten; opdracht 3 (digitaal of analoog) 1 minuut; opdracht 4 (omrekenen) 3 minuten; opdracht 5 (lamp_aan en het randgeval) 3 minuten. Opdracht 6 (havo, graden) en 7 (vwo, stapgrootte) zijn huiswerk.
-Ik zeg: opdracht 2 tot en met 5, alleen; de eerste twee minuten zonder hulp; vast, eerst een hint onderaan het blad, dan je buur, dan ik; thuis havo opdracht 6, vwo opdracht 7, en wat niet af is; klaar, dan begin je daar alvast aan.
+Tijdsindeling: opdracht 2 (de dag met een drempel, papier) 3 minuten; opdracht 3 (digitaal of analoog) 1 minuut; opdracht 4a en 4b (omrekenen) 3 minuten, 4c is huiswerk; opdracht 5 (lamp_aan en het randgeval) 3 minuten. Opdracht 6 (havo, graden) en 7 (vwo, stapgrootte) zijn huiswerk.
+Ik zeg: opdracht 2 tot en met 5, alleen; de eerste twee minuten zonder hulp; vast, eerst een hint onderaan het blad, dan je buur, dan ik; thuis 4c, havo opdracht 6, vwo opdracht 7, en wat niet af is; klaar, dan begin je daar alvast aan.
 Wie bij controle 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
@@ -326,11 +326,11 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat
 
 1. Welk bereik heeft `pin0.read_analog()`?
 2. DREMPEL is 60 en de sensor geeft 59. Lamp aan of uit? Waarom?
-3. De sensor geeft 1023. Hoeveel procent is dat?
+3. De sensor geeft 341. Hoeveel procent is dat?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 (doel 1) 0 tot en met 1023, analoog. 2 (doel 2) aan: 59 < 60 is waar. 3 (doel 3) 100 procent: 1023 * 100 / 1023.
+Antwoorden: 1 (doel 1) 0 tot en met 1023, analoog. 2 (doel 2) aan: 59 < 60 is waar. 3 (doel 3) 33 procent: 341 * 100 / 1023 = 33,3.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begint M1.3 met één herhaling van < en <=. Is het bij vraag 3 minder dan 80%, dan begint M1.3 met één omrekenvoorbeeld.
 -->
 

@@ -113,4 +113,4 @@ Een echte sensor heeft zijn eigen verhouding. Die bepaal je met ijken (M1.4).
 
 1. (R, doel 1) 0 tot en met 1023. Veelgemaakte fouten: 0 tot 100 (de procentschaal), 0 tot 255 (de lichtsensor) of 0 tot 1024.
 2. (T1, doel 2) Aan, want 59 < 60 is waar. Veelgemaakte fout: uit, omdat de leerling denkt dat de lamp pas onder een lager getal aangaat; of "aan" zonder reden.
-3. (T1, doel 3) 100 procent: 1023 * 100 / 1023. Veelgemaakte fouten: 1023 (de waarde overgeschreven) of 10 (gedeeld door 100).
+3. (T1, doel 3) 33 procent: 341 * 100 / 1023 = 33,3. Veelgemaakte fouten: 341 (de waarde overgeschreven), 3 (gedeeld door 100) of 134 (gedeeld door 255).

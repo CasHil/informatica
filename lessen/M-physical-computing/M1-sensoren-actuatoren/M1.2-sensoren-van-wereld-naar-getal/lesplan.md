@@ -129,7 +129,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je opdracht 4a eerst samen.
 
-Iedereen maakt opdracht 2 tot en met 5. Thuis maakt havo opdracht 6 en vwo opdracht 7; wie klaar is, begint daar al aan. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints.
+Iedereen maakt opdracht 2 tot en met 5. Opdracht 4c is huiswerk. Thuis maakt havo ook opdracht 6 en vwo opdracht 7; wie klaar is, begint daar al aan. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints.
 
 Huiswerk, ongeveer 10 minuten, plus wat niet af is. Havo kan opdracht 6c zonder computer op papier maken.
 
@@ -138,7 +138,7 @@ Huiswerk, ongeveer 10 minuten, plus wat niet af is. Havo kan opdracht 6c zonder 
 | 1 | vastzetting | Zelf licht meten, `DREMPEL` aanpassen en testen | 6 | samen | samen |
 | 2 | vastzetting | De dag met drempel 100 en een eigen drempel | 3 | in de les | in de les |
 | 3 | vastzetting | Vijf sensoren: digitaal of analoog | 1 | in de les | in de les |
-| 4 | vastzetting | Omrekenen naar procent, en functie aanpassen | 3 | in de les | in de les |
+| 4 | vastzetting | Omrekenen naar procent (4a, 4b), en functie aanpassen (4c) | 3 | 4c huiswerk | 4c huiswerk |
 | 5 | synthese | De functie `lamp_aan` en het randgeval | 3 | in de les | in de les |
 | 6 | verdieping | Graden uit een sensorwaarde | 10 | huiswerk | extra |
 | 7 | verdieping | Bits en de grootte van één stap | 10 | extra | huiswerk |
@@ -151,7 +151,7 @@ Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 5 of 6 fout zat, b
 
 1. Welk bereik heeft `pin0.read_analog()`? (doel 1; 0 tot en met 1023)
 2. `DREMPEL` is 60 en de sensor geeft 59. Lamp aan of uit? Waarom? (doel 2; aan, want 59 < 60 is waar)
-3. De sensor geeft 1023. Hoeveel procent is dat? (doel 3; 100)
+3. De sensor geeft 341. Hoeveel procent is dat? (doel 3; 33)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 2 onder de 80%, herhaal dan aan het begin van M1.3 `<` en `<=`. Is vraag 3 onder de 80%, begin M1.3 dan met één omrekenvoorbeeld.
 

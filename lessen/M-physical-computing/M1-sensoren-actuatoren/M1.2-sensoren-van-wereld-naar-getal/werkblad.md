@@ -21,7 +21,7 @@ while True:
     sleep(200)
 ```
 
-Werk je in de simulatie? Zet dan deze drie regels in `start.py`, onder `except ImportError:`. De simulatie speelt dan een hele dag af: één uur per seconde.
+Werk je in de simulatie? Zoek in `start.py` de regel die begint met `sim.stop_na`. Zet deze drie regels er direct onder, even ver ingesprongen. De simulatie speelt dan een hele dag af: één uur per seconde.
 
 ```python
     DAG = [2, 2, 2, 2, 3, 10, 35, 80, 130, 170, 200, 215, 220, 95, 210, 190, 150, 100, 60, 30, 12, 6, 3, 2]
@@ -75,7 +75,7 @@ Vul de tabel in. Digitaal betekent twee waarden, analoog meer dan twee.
 
 ## Opdracht 4: omrekenen naar procent
 
-> **Zo reken je om.** De sensor op pin0 geeft een getal van 0 tot en met 1023. Procent is `round(waarde * 100 / 1023)`.
+> **Zo reken je om.** De sensor op pin0 geeft een getal van 0 tot en met 1023. Procent is `round(waarde * 100 / 1023)`. Je deelt door het grootste getal dat de sensor kan geven: 1023 bij pin0, 255 bij de lichtsensor.
 
 **a.** Vul de tabel in. Gebruik een rekenmachine.
 
@@ -120,7 +120,7 @@ Test hem met deze drie aanroepen en schrijf de uitkomsten op:
 | --- | --- | --- | --- | --- | --- |
 | **lamp_aan** | | | | | |
 
-**c.** Welke meting uit de rij is het randgeval? Leg uit waarom.
+**c.** Welke meting is het randgeval (precies op de grens)? Leg uit waarom.
 
 ......................................................
 
