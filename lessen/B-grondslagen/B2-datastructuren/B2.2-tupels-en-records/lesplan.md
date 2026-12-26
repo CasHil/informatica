@@ -46,7 +46,7 @@ Waarom het ertoe doet: als een lezer meteen ziet wat elke waarde betekent, maak 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten. Slide 11 (klasse) is alleen voor vwo; bij havo klik je door.
 
-> **Loopt de les uit?** Klik op slide 4 klik 3 en 4 samen door en bespreek situatie 4 en 5 van slide 14 na het zelfstandig werken. Kort het zelfstandig werken in tot 10 minuten; opdracht 4 wordt huiswerk. Sla controle 3 en 4 en het exit-ticket nooit over: daar zitten doel 1 en 3.
+> **Loopt de les uit?** Klik op slide 4 klik 3 en 4 samen door en doe situatie 2 en 3 van slide 14 klassikaal, zonder overleg. Kort het zelfstandig werken in tot 10 minuten; opdracht 4 wordt huiswerk. Sla controle 3 en 4 en het exit-ticket nooit over: daar zitten doel 1 en 3.
 
 ## Voorkennis activeren
 
@@ -69,7 +69,7 @@ Brug: "Twee manieren om dezelfde gegevens op te schrijven. Het verschil merk je 
 | 0 | 3 tot 5 | Een tupel is iets anders dan een rij, en zonder namen moet je raden | Nog geen record of veldnaam, geen Python |
 | 1 | 7 | Een record geeft elke waarde een veldnaam en een datatype | Nog geen Python |
 | 2 | 9 | Tupel, record en rij van records in Python | Geen `namedtuple`, geen klassen voor havo |
-| 3 | 12 | Kiezen met drie vragen: hetzelfde soort, vast aantal, eigen betekenis | Geen efficiëntie: dat deed B2.1 |
+| 3 | 12 | Kiezen met drie vragen: hetzelfde soort, vast aantal, vaste afspraak over de volgorde | Geen efficiëntie: dat deed B2.1 |
 
 **Slides 3 tot 5, 8 minuten: ontdekken.** Laat bij elke slide eerst voorspellen op het wisbordje.
 
@@ -99,7 +99,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 8 | Is `"7.4"`, met aanhalingstekens, een kommagetal? (ja of nee) | Nee | 2 | Herhaal: wat tussen aanhalingstekens staat, is tekst, ook als het op een getal lijkt |
 | 2 | 10 | Welke regel geeft de klas van Noor? | D (`leerling['klas']`) | 2 | Slide 9 klik 2 opnieuw; kleur de veldnaam tussen de haken |
 | 2b | 10 | Is `["Noor", "4a"]` een record? (ja of nee) | Nee | 2 | Herhaal: een record heeft veldnamen; hier moet je de index onthouden |
-| 2c | 10 | Is `("Noor", "4a", 214)` een rij? (ja of nee) | Nee | 1 | Herhaal: in een rij staan waarden van hetzelfde soort; dit is een tupel of record met verschillende soorten |
+| 2c | 10 | Is `("Noor", "4a", 214)` een rij? (ja of nee) | Nee | 1 | Herhaal: in een rij staan waarden van hetzelfde soort; dit is een tupel; pas met veldnamen is het een record |
 | 3 | 13 | 1000 berichten met afzender, tekst en tijd: welke structuur? | A (een rij van records) | 3 | Slide 12: de drie vragen voor de berichten |
 | 3b | 13 | Is `[18, 21, 19]`, de temperaturen van drie dagen, een tupel? (ja of nee) | Nee | 1 | Herhaal: een tupel is een vaste groep; deze lijst kan groeien met een dag, dus het is een rij |
 | 4 | 14 | Vijf situaties: tupel, record of rij? | 1 tupel, 2 rij, 3 record, 4 tupel, 5 record | 1, 3 | De drie vragen hardop voor situatie 4 en 5 |
@@ -117,7 +117,7 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 5 minuten: tupel, record of rij?** Bij elke situatie eerst het wisbordje, dan kies je op de slide en lees je de reden voor.
 
-- Situatie 1, ik doe: "Een punt op de kaart. Hetzelfde soort? Ja, twee getallen. Vast aantal? Ja. Eigen betekenis in een vaste volgorde: een tupel."
+- Situatie 1, ik doe: "Een punt op de kaart. Vast aantal? Ja, twee. Een vaste afspraak over de volgorde? Ja: eerst de breedtegraad, dan de lengtegraad. Een tupel."
 - Situatie 2 en 3, wij doen: in tweetallen, 2 minuten.
 - Situatie 4 en 5, jij doet: alleen, wisbordjes tegelijk omhoog (moment 4).
 
@@ -129,23 +129,25 @@ De andere drie situaties staan in de visualisatie "Tupel, record of rij kiezen".
 
 Op de slide staat:
 
-- Havo: opdracht 1, 2, 3 en 4. Vwo: opdracht 2, 3, 4, 5a en 5b.
+- Havo: opdracht 1, 2, 3 en 4. Vwo: opdracht 2b, 3, 4, 5b en 5c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Opdracht 5c, op papier.
+- Klaar? Havo: opdracht 5a. Vwo: opdracht 5d.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Tupel, record of rij bij vijf gegevens | in de les, 3 min. | overslaan (zit in opdracht 4) |
-| 2 | Een boek als record: tabel, dictionary, opvragen en veranderen | in de les, 4 min. | in de les, 3 min. |
+| 2 | Een game als record: tabel, dictionary, opvragen en veranderen | in de les, 4 min. | alleen b, 1 min. |
 | 3 | Code lezen: uitvoer, foutmelding, index tegen veldnaam | in de les, 3 min. | in de les, 2 min. |
 | 4 | Kiezen en verdedigen, met de pixel als lastig geval | in de les, 3 min. | in de les, 3 min. |
-| 5a, 5b | Een rij van records lezen en er een lus op schrijven | huiswerk | in de les, 3 min. |
-| 5c, 5d | De functie `namen_in_klas` | extra | huiswerk |
+| 5a | Een rij van records lezen | huiswerk | huiswerk |
+| 5b | Een lus op een rij van records | huiswerk | in de les, 2 min. |
+| 5c | De functie `namen_in_klas` schrijven | extra | in de les, 3 min. |
+| 5d | De functie testen op een lege klas | extra | huiswerk |
 | 6 | Hetzelfde record als klasse (D1.26) | overslaan | huiswerk |
 | 7 | Een tupel met veldnamen (`namedtuple`), met computer | extra | extra |
 
-De instructie kost bij vwo 2 minuten, zodat beide routes op 13 minuten uitkomen. Huiswerk: havo 5a en 5b (ongeveer 8 minuten), vwo 5c, 5d en 6 (ongeveer 17 minuten).
+Bij vwo kost slide 11 2 minuten; het zelfstandig werken duurt dan 11 minuten. Huiswerk: havo 5a en 5b (ongeveer 8 minuten), vwo 5a, 5d en 6 (ongeveer 17 minuten).
 
 Loop eerst langs wie bij moment 1 of 2 twijfelde. Wie bij moment 3 of 4 onder de 80% zat, begint met jou aan opdracht 1. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1 en 2) of "Wat is je volgende stap?" (opdracht 3 tot en met 5).
 
@@ -153,7 +155,7 @@ Loop eerst langs wie bij moment 1 of 2 twijfelde. Wie bij moment 3 of 4 onder de
 
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur. Lees de vragen voluit voor.
 
-1. Tupel, record of rij: een plek `(3, 5)`, de prijzen op een kassabon, een speler met naam en score? Zeg waarom. (doel 1: tupel, rij, record)
+1. Tupel, record of rij: een plek op een raster (x is 3, y is 5), de prijzen op een kassabon, een speler met naam en score? Zeg waarom. (doel 1: tupel, rij, record)
 2. Schrijf een fiets op als record met merk, kleur en aantal versnellingen. (doel 2: bijvoorbeeld `{"merk": "Gazelle", "kleur": "rood", "versnellingen": 7}`, met een geheel getal voor de versnellingen)
 3. Je bewaart 500 leerlingen met naam en klas. Welke structuur kies je, en waarom? (doel 3: een rij van records)
 
@@ -165,7 +167,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 onder de 80%, laat da
 
 - **Havo:** tupel, record en rij onderscheiden, een record als dictionary schrijven en lezen, code voorspellen. De nadruk ligt op de drie vragen.
 - **Vwo:** schrijft ook een functie op een rij van records (opdracht 5c) en bouwt het record als klasse (opdracht 6). Daar vergelijkt vwo op elegantie: een typfout geeft een `KeyError` of een `AttributeError`, en bij een klasse kent de editor de namen.
-- **Sneller klaar:** opdracht 5c in de les; thuis opdracht 7, `namedtuple`: een tupel met namen is een record dat je niet kunt veranderen.
+- **Sneller klaar:** havo 5a, vwo 5d in de les; thuis opdracht 7, `namedtuple`: een tupel met namen is een record dat je niet kunt veranderen.
 - **Meer steun nodig:** vul bij opdracht 2 de eerste regel van de tabel samen in en laat de leerling bij opdracht 1 de drie vragen uit het kader hardop lezen.
 
 ## Misconcepties

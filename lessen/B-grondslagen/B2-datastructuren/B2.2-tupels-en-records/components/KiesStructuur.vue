@@ -39,13 +39,13 @@ const ALLE: Situatie[] = [
     tekst: 'De positie van een robot op een raster: x en y.',
     voorbeeld: '(3, 5)',
     goed: 'tupel',
-    waarom: 'Twee waarden in een vaste volgorde. Een robot heeft altijd precies twee coördinaten.',
+    waarom: 'Twee waarden, en de volgorde is een afspraak: eerst x, dan y.',
   },
   {
-    tekst: 'Een boek in de bibliotheek: titel, auteur, jaar en of het uitgeleend is.',
-    voorbeeld: '{"titel": "...", "jaar": 1998, "uitgeleend": False}',
+    tekst: 'Een product in een webwinkel: naam, prijs en aantal op voorraad.',
+    voorbeeld: '{"naam": "...", "prijs": 12.5, "voorraad": 7}',
     goed: 'record',
-    waarom: 'Verschillende soorten waarden (tekst, getal, waar of onwaar) met elk een eigen veldnaam.',
+    waarom: 'Een tekst, een kommagetal en een geheel getal met elk een eigen betekenis. Veldnamen laten zien wat de 12.5 is.',
   },
   {
     tekst: 'De namen van alle leerlingen in een klas.',
@@ -54,10 +54,10 @@ const ALLE: Situatie[] = [
     waarom: 'Veel waarden van hetzelfde soort, en er kunnen er bij komen of af gaan.',
   },
   {
-    tekst: 'Een product in een webwinkel: naam, prijs en aantal op voorraad.',
-    voorbeeld: '{"naam": "...", "prijs": 12.5, "voorraad": 7}',
+    tekst: 'Een boek in de bibliotheek: titel, auteur, jaar en of het uitgeleend is.',
+    voorbeeld: '{"titel": "...", "jaar": 1998, "uitgeleend": False}',
     goed: 'record',
-    waarom: 'Een tekst, een kommagetal en een geheel getal met elk een eigen betekenis. Veldnamen laten zien wat de 12.5 is.',
+    waarom: 'Verschillende soorten waarden (tekst, getal, waar of onwaar) met elk een eigen veldnaam.',
   },
   {
     tekst: 'Alle leerlingen van een klas, met per leerling naam en klas.',
@@ -103,7 +103,7 @@ const keuzes: { soort: Soort; label: string; uitleg: string }[] = [
     <template v-if="!klaar">
       <div class="ks-teller">Situatie {{ nr + 1 }} van {{ situaties.length }}</div>
       <p class="ks-tekst">{{ situatie.tekst }}</p>
-      <code class="ks-voorbeeld">{{ situatie.voorbeeld }}</code>
+      <code class="ks-voorbeeld" :style="{ visibility: gekozen === null ? 'hidden' : 'visible' }">{{ situatie.voorbeeld }}</code>
       <div class="ks-knoppen">
         <button
           v-for="k in keuzes"

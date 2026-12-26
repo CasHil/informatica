@@ -12,7 +12,11 @@ Naam: ............................................  Klas: ..............
 >
 > Elke waarde heeft een **datatype**: tekst (`str`), geheel getal (`int`), kommagetal (`float`) of waar of onwaar (`bool`, de waarde `True` of `False`).
 
-> **Zo kies je.** Stel jezelf drie vragen. Zijn de waarden van hetzelfde soort? Is het aantal vast? Heeft elke waarde een eigen betekenis die je wilt kunnen zien?
+> **Zo kies je.** Stel jezelf drie vragen.
+>
+> 1. Zijn het veel waarden van hetzelfde soort?
+> 2. Is het aantal vast? Nee: kies een rij. Ja: ga naar vraag 3.
+> 3. Is er een vaste afspraak over de volgorde, zoals eerst x en dan y? Ja: kies een tupel. Nee: kies een record, want dan heb je namen nodig.
 
 ## Opdracht 1: kies tupel, record of rij (havo)
 
@@ -21,33 +25,33 @@ Vul de tabel in. Schrijf bij de reden het antwoord op een van de drie vragen.
 | gegeven | tupel, record of rij? | reden |
 | --- | --- | --- |
 | alle cijfers die één leerling dit jaar voor wiskunde haalt | | |
-| de afmetingen van een foto in pixels: `(1920, 1080)` | | |
+| de afmetingen van een foto in pixels: 1920 breed en 1080 hoog | | |
 | een film met titel, regisseur, jaar en of je hem gezien hebt | | |
 | de namen van alle spelers in een team | | |
-| de coördinaten van een speler op een spelbord: `(4, 7)` | | |
+| de plek van een speler op een spelbord: x is 4 en y is 7 | | |
 
-## Opdracht 2: schrijf een boek als record
+## Opdracht 2: schrijf een game als record
 
-Een boek in de bibliotheek heeft een titel ("Het geheim van de oude klok"), een auteur ("A. de Vries"), een jaar van uitgave (1998) en een veld dat zegt of het is uitgeleend (nee).
+Een game heeft een titel ("Sterrenrace"), een maker ("Studio Noord"), een jaar van uitgave (2021) en een veld dat zegt of je hem hebt uitgespeeld (nee).
 
 **a.** Vul de tabel in: veldnaam, waarde en datatype.
 
 | veldnaam | waarde | datatype |
 | --- | --- | --- |
-| titel | "Het geheim van de oude klok" | |
+| titel | "Sterrenrace" | |
 | | | |
 | | | |
 | | | |
 
-**b.** Schrijf het record als dictionary in Python. Begin zo: `boek = {"titel": ...`
+**b.** Schrijf het record als dictionary in Python. Begin zo: `game = {"titel": ...`
 
 ................................................................
 
-**c.** Schrijf de regel die het jaar van het boek opvraagt.
+**c.** Schrijf de regel die het jaar van de game opvraagt.
 
 ................................................................
 
-**d.** Schrijf de regel die `uitgeleend` op `True` zet.
+**d.** Schrijf de regel die `uitgespeeld` op `True` zet.
 
 ................................................................
 
@@ -71,7 +75,7 @@ plek[0] = 53.0
 
 1. ........ 2. ........ 3. ........ 4. ........................
 
-**b.** De laatste regel geeft een foutmelding. Welke? ................................
+**b.** De laatste regel geeft een foutmelding. Wat probeert die regel te doen? ................................
 
 **c.** Leg uit waarom je de klas van `leerling` wel mag veranderen en een waarde in `plek` niet.
 
@@ -87,7 +91,7 @@ plek[0] = 53.0
 
 Kies een tupel, een record of een rij. Schrijf in één zin waarom, met de drie vragen.
 
-**a.** Een schaakprogramma bewaart de plaats van een stuk op het bord: een letter (de kolom) en een cijfer (de rij), bijvoorbeeld `("e", 4)`.
+**a.** Een schaakprogramma bewaart de plaats van een stuk op het bord: een letter (de kolom) en een cijfer (hoe ver naar boven), bijvoorbeeld e en 4.
 
 ................................................................
 
