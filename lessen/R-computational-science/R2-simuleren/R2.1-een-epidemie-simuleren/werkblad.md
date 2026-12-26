@@ -174,4 +174,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Bereken eerst hoeveel dagen iemand gemiddeld besmet is.
 - **Opdracht 4, hint 2.** Bij c: vergelijk R₀ met 1.
 - **Opdracht 5, hint 1.** Hoeveel dagen is iemand nu gemiddeld besmet?
-- **Opdracht 5, hint 2.** Bij c: probeer eerst een lagere `KANS` en kijk welke kant de piek op gaat.
+- **Opdracht 5, hint 2.** Bij c: verander alleen `KANS` een klein stukje. Kijk welke kant de piek op gaat.

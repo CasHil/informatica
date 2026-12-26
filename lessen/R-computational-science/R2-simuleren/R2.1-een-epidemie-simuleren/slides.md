@@ -92,7 +92,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (0:06 tot 0:08). Eerst voorspelt de klas: iedereen schrijft een letter en laat die nog niet zien. Als er tijd is, tekent iedereen ook de curve op het wisbordje.
-Ik klik hier nog niet, anders staat het antwoord er al. Met de pijl omlaag spring ik naar slide 7. Na de runs kom ik terug en klik ik.
+Niet klikken, anders staat het antwoord er al. Ik ga met de pijl omlaag naar slide 7. Na klik 1 daar kom ik even terug en klik ik het antwoord aan.
 Wie C kiest, vergeet dat mensen herstellen. Wie A kiest, vergeet dat er steeds minder gezonde mensen over zijn.
 -->
 
