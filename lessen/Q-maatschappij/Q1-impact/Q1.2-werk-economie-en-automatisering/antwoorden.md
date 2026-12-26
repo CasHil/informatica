@@ -60,6 +60,14 @@ Elke winnaar en verliezer met een reden is goed. Zet een leerling bij alle drie 
 
 (T2) Eigen werk. Controleer vier dingen: (1) vijf taken met uren die samen ongeveer een werkweek zijn; (2) bij elke taak J, D of N met een korte reden; (3) het deel van de uren met de drie stappen; (4) een uitkomst met een reden. Vwo-vraag (I): een goed antwoord noemt scholing, een vangnet of een rol voor de overheid, of afspraken over wie profiteert van de lagere kosten.
 
+## Opdracht 7 (extra)
+
+**a.** (I) Ja. Geef alle zes 50% en neem als drempel 50%: alle zes zijn in gevaar, en gemiddeld kan 50% van de uren.
+
+**b.** (I) 35%. Drie beroepen moeten minstens 70% hebben. Zet de andere drie op 0%: (70 + 70 + 70 + 0 + 0 + 0) : 6 = 35.
+
+**c.** (I) Beide kunnen, met een reden. Het aantal beroepen zegt hoeveel soorten werk geraakt worden, het gemiddelde hoeveel uren. Een goed antwoord noemt wat het gekozen getal verzwijgt.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Bakker: 6 van de 40 uur, dus 6 : 40 = 0,15, dus 15%. Veelgemaakte fouten: 75% (6 van 8, het deel van de taak, niet van de baan) en 6% of 60% (uren als procent, of andersom gedeeld).

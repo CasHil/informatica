@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je rekent uit hoeveel werk een machine overneemt, en wat dat voor mensen betekent.
+
 ## Opdracht 1: bekijk de week van Noor
 
 Noor werkt 36 uur per week in een supermarkt.
@@ -103,15 +105,15 @@ Een magazijn heeft 10 medewerkers. Ze werken 8 uur per dag en pakken samen 400 p
 
 ...........................................................................................
 
-**c.** (huiswerk) Een politicus zegt: "Automatisering kost per saldo geen banen, want er komen altijd nieuwe banen voor in de plaats." Welke getallen heb je nodig om dat te toetsen? Wat bedoel je met "nieuwe banen"?
+**c.** Maak deze vraag thuis. Een politicus zegt: "Automatisering kost per saldo geen banen, want er komen altijd nieuwe banen voor in de plaats." Welke getallen heb je nodig om dat te toetsen? Wat bedoel je met "nieuwe banen"?
 
 ...........................................................................................
 
 ...........................................................................................
 
-## Opdracht 6: onderzoek een baan bij jou thuis (huiswerk)
+## Opdracht 6: onderzoek een baan bij jou thuis
 
-Vraag iemand thuis of in je omgeving naar het werk. Zet geen naam en geen werkgever op je blad. Schrijf in je schrift:
+Maak deze opdracht thuis. Vraag iemand thuis of in je omgeving naar het werk. Lukt dat niet, neem dan een baan die je vaak ziet. Zet geen naam en geen werkgever op je blad. Schrijf in je schrift:
 
 - vijf taken, met een schatting van de uren per week;
 - bij elke taak: kan een programma het (J, D of N)?
@@ -119,3 +121,37 @@ Vraag iemand thuis of in je omgeving naar het werk. Zet geen naam en geen werkge
 - welke uitkomst het best past bij dat werk, en waarom.
 
 Vwo ook: wat moet er in de samenleving veranderen zodat "andere taken" vaker gebeurt dan "minder uren"?
+
+## Opdracht 7: speel met de getallen (extra)
+
+Een krant onderzoekt zes beroepen. Jij bedenkt per beroep welk deel van de uren een programma kan overnemen.
+
+**a.** Kunnen alle zes "in gevaar" zijn, terwijl gemiddeld maar de helft van de uren kan? Laat het zien of leg uit waarom niet.
+
+...........................................................................................
+
+**b.** Bij drempel 70% zijn drie van de zes in gevaar. Zoek het laagste gemiddelde dat dan kan.
+
+...........................................................................................
+
+**c.** Kies welk getal jij in de krant zet: beroepen met een drempel of het gemiddelde. Leg uit waarom.
+
+...........................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Denk aan machines die je in winkels hebt gezien. Wat doen die?
+- **Opdracht 1, hint 2.** Bij c: kijk in de simulatie naar de bovenste balk. Wie moet er bij de kassa zijn?
+- **Opdracht 2, hint 1.** Vergelijk in de tabel de twee kolommen. In welke rij verandert het getal?
+- **Opdracht 2, hint 2.** Bij c: volg de drie stappen in het kader. Welke uren horen onderaan?
+- **Opdracht 3, hint 1.** Denk bij elke uitkomst aan drie mensen: de medewerker, de baas en de bezoeker.
+- **Opdracht 3, hint 2.** Bij groei: wat kan de bibliotheek extra doen met dezelfde uren?
+- **Opdracht 4, hint 1.** Zet bij drempel 30% een streep voor elk beroep met 30% of meer.
+- **Opdracht 4, hint 2.** Bij c: reken een derde van zes uit. Bij welke drempel zie je dat aantal?
+- **Opdracht 5, hint 1.** Reken eerst uit hoeveel uur alle medewerkers samen op een dag werken.
+- **Opdracht 5, hint 2.** Deel het aantal pakketten door die uren. Doe het voor en na.
+- **Opdracht 6, hint 1.** Vraag: wat deed je gisteren het eerst, en daarna?
+- **Opdracht 7, hint 1.** Begin met zes gelijke percentages. Welke drempel past daarbij?
+- **Opdracht 7, hint 2.** Bij b: welk percentage geef je de drie beroepen die niet in gevaar zijn?

@@ -13,7 +13,7 @@
         "uitleg": "Werk dat een machine of programma overneemt van een mens."
       }
     ],
-    "intro": "Een baan bestaat uit taken: Noor werkt 36 uur per week in een supermarkt. Klik op **Start** en daarna op **Volgende**: een zelfscankassa neemt een taak over. Kijk hoeveel van haar week overblijft.",
+    "intro": "Wat blijft er over van Noors werkweek? Noor werkt 36 uur per week in een supermarkt. Klik op **Start** en daarna op **Volgende**: er komt een zelfscankassa.",
     "stappen": 2,
     "onderschriften": [
       "Noors werkweek bestaat uit zes taken, samen 36 uur. De balken laten zien hoeveel uur elke taak kost. Producten scannen is de grootste taak: 12 uur.",
@@ -50,7 +50,7 @@
         "uitleg": "Alle waarden bij elkaar opgeteld, gedeeld door het aantal waarden."
       }
     ],
-    "intro": "Hoeveel banen zijn \"in gevaar\" door computers? Dat hangt af van hoe je telt. Klik op **Start** en daarna op **Volgende**: je kiest steeds een andere drempel en telt de gele balken van acht beroepen.",
+    "intro": "Hoeveel banen zijn \"in gevaar\" door computers? Je ziet acht beroepen. Klik op **Start** en daarna op **Volgende** en tel de gele balken.",
     "stappen": 4,
     "onderschriften": [
       "Acht beroepen met het deel van de uren dat een programma kan overnemen. Hoeveel van de acht zijn in gevaar? Dat hangt af van de drempel die je kiest.",
