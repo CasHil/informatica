@@ -154,7 +154,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 - Tests zonder verwachting vooraf: "Wat verwachtte je, en waarom?"
 - Eén leerling typt alles: geef de ander de pen.
 
-Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in.
+Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in. Wie thuis geen computer heeft, schrijft de tests en verwachtingen op en draait ze aan het begin van M2.6.
 
 ## Afsluiting (exit-ticket)
 

@@ -249,9 +249,9 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog een keer zien en vraag i
 
 # Programmeer en test nu zelf
 
-- Maak nu samen stap 1, 2 en 3.
-- Thuis maak je af. Vwo doet stap 4.
-- Twee minuten zelf, dan hint, buurtweetal, docent.
+- Maak in je tweetal stap 1, 2 en 3.
+- Thuis maak je af. Vwo ook stap 4.
+- Eerst twee minuten zelf. Daarna een hint.
 - Klaar? Vul je logboek in.
 
 <Timer :minuten="19" />
@@ -269,7 +269,7 @@ Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario
 # Wat neem je mee uit deze les?
 
 1. Welke regel code hoort bij een pijl uit jullie diagram?
-2. Schrijf één test op: soort, invoer, verwachting, uitkomst
+2. Schrijf één test op. Wat verwachtte je, wat kwam eruit?
 3. Wat veranderde je, en wat deed dat met de toets?
 4. Wat is nog onduidelijk?
 
