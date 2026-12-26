@@ -2,13 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ziet waarom een app of ding lastig is, en zegt precies wat er misgaat.
+
 ## Opdracht 1: wat ging er mis?
 
 Je zag drie voorbeelden: het formulier, de pictogrammen en de deur.
 
-**a.** Wat ging er bij elk voorbeeld mis? Schrijf het in je eigen woorden, in één of twee zinnen.
+**a.** Schrijf bij elk voorbeeld wat er misging. Gebruik je eigen woorden, in één of twee zinnen.
 
-**b.** Wat dacht je op dat moment?
+**b.** Schrijf erachter wat je op dat moment dacht.
 
 | voorbeeld | wat ging er mis? | wat dacht je op dat moment? |
 | --- | --- | --- |
@@ -60,11 +62,17 @@ Zet bij elke klacht het nummer van de vraag: 1, 2 of 3. Past een klacht bij twee
 
 ## Opdracht 4: waarom werkt een goed ontwerp? (vwo)
 
-**a.** Kies een voorwerp of app waar je zonder nadenken mee werkt, zoals een deurklink, een fietsbel of je favoriete app. Leg met de drie vragen uit waarom het goed werkt.
+**a.** Kies een voorwerp of app waar je zonder nadenken mee werkt, zoals een deurklink, een fietsbel of je favoriete app. Leg met de drie vragen uit waarom het goed werkt. Schrijf per vraag één zin.
+
+.......................................................................................................
 
 **b.** Iemand zegt: "Een goed ontwerp merk je niet." Ben je het daarmee eens? Leg het uit in twee zinnen.
 
-**c.** Er zijn veel slechte ontwerpen, ook van mensen die ontwerpen voor hun beroep. Noem twee redenen waarom.
+.......................................................................................................
+
+**c.** Er zijn veel slechte ontwerpen, ook van mensen die ontwerpen voor hun beroep. Schrijf twee redenen op waarom dat gebeurt.
+
+.......................................................................................................
 
 ## Opdracht 5: zoek zelf een slecht ontwerp
 
@@ -77,3 +85,29 @@ Zoek thuis, op school, in de trein of in een app een ontwerp dat niet doet wat j
 **c.** Bij welke vraag hoort je klacht?
 
 **d.** Hoe zou je het ontwerp verbeteren?
+
+## Opdracht 6: lastig met opzet (extra)
+
+Een potje medicijnen heeft een dop die expres moeilijk opengaat.
+
+**a.** Bij welke van de drie vragen heeft een gebruiker het dan lastig?
+
+**b.** Is dit een slecht ontwerp? Leg uit voor wie het goed is en voor wie niet.
+
+**c.** Bedenk zelf een ontwerp dat met opzet lastig is. Hoe zorg je dat de juiste mensen het toch snappen?
+
+.......................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk per voorbeeld naar het moment waarop je verkeerd raadde of moest wachten.
+- **Opdracht 2, hint 1.** Vraag je af: komt het probleem vóór of na jouw actie?
+- **Opdracht 2, hint 2.** Na je actie? Kijk dan of je iets ziet en of je terug kunt.
+- **Opdracht 3, hint 1.** Doe in je hoofd alsof je het apparaat gebruikt. Wat druk of typ je als eerste?
+- **Opdracht 3, hint 2.** Begin je klacht met "Ik drukte op" of "Ik typte". Schrijf dan wat je verwachtte.
+- **Opdracht 4, hint 1.** Stel bij je voorwerp de drie vragen een voor een.
+- **Opdracht 4, hint 2.** Bij c: denk aan wie het ontwerp maakt. Wat weet die al, en jij niet?
+- **Opdracht 5, hint 1.** Denk aan een moment van vandaag waarop je twee keer iets moest proberen.
+- **Opdracht 6, hint 1.** Voor wie moet de dop dicht blijven?
