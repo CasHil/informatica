@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.20 Leesbare code"
+title: "D1.20 Leesbare code schrijven"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Leesbare code
+# Leesbare code schrijven
 
-Namen, commentaar, opbouw
+Snapt iemand anders wat jij schreef?
 
 <!--
-VOORAF. Les D1.20. Vorige les: een groot probleem opdelen (D1.19). Volgende les: bibliotheken gebruiken (D1.21).
-Klaarleggen: wisbordjes en stiften, werkblad D1.20 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+VOORAF. Les D1.20. Vorige les: een groot programma opdelen (D1.19). Volgende les: bibliotheken, code van anderen gebruiken (D1.21).
+Klaarleggen: wisbordjes en stiften, werkblad D1.20 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken. Deel het werkblad pas uit bij slide 15: bovenaan staat het programma van slide 4.
 Lees vooraf de exit-tickets van D1.19, vraag 2: wie daar bij "eruit" een print noemde, vraag ik bij de ophaalvraag door.
 -->
 
@@ -38,7 +38,9 @@ Brug: "Je hebt de code van deze functie niet gezien. Toch wist bijna iedereen he
 
 ---
 
-# Wat doet dit programma? Je krijgt één minuut
+# Waar is dit programma voor?
+
+Schrijf één zin op je wisbordje. Eén minuut.
 
 <Opknappen :vast="0" />
 
@@ -88,9 +90,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Namen: betere namen geven
-- Beoordelen: nuttig, overbodig of fout
-- Opbouw: de drie delen ordenen
+- Betere namen geven aan vakjes en functies
+- Commentaar nuttig, overbodig of fout noemen
+- Een programma in drie vaste delen zetten
 
 </Stagger>
 
@@ -108,8 +110,8 @@ clicks: 2
 <Opknappen />
 
 <!--
-UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: een naam zegt wat er in het vakje zit, of wat de functie doet. Ik knap het eerste programma op, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de waarden hardop.
-Stand 0: "Ik begin bij a. Wat zit erin? Ik kijk waar hij vandaan komt: regel 6, de gebruiker typt een aantal. Dus a wordt aantal."
+UITLEG stap 1 en VOORDOEN, hardop denken (0:11 tot 0:15). Eén nieuw idee: een naam zegt wat er in het vakje zit, of wat de functie doet. Ik knap het eerste programma op. Ik loop de code regel voor regel na en noem de waarden hardop.
+Stand 0: "Ik begin bij a. Wat zit erin? Ik kijk waar hij vandaan komt: regel 6, de gebruiker typt een aantal. Dus a wordt aantal. b is 12,50, een prijs, en c is het totaal."
 Klik 1: "Ik verander de naam op elke plek waar hij staat. Vergeet ik er één, dan krijg ik een NameError." Wijs op het vakje rechts: zelfde invoer, zelfde uitvoer. Na elke verandering voer ik uit.
 Klik 2: "Een functie doet iets. Dus de naam begint met een werkwoord: bereken_totaal." Kleine letters, woorden aan elkaar met een onderstreepje.
 Zeg erbij: de computer begrijpt de naam niet. Een vakje dat totaal heet, telt niet vanzelf iets op.
@@ -143,7 +145,7 @@ clicks: 1
 UITLEG stap 2 en VOORDOEN (0:17 tot 0:19). Eén nieuw idee: een getal dat iets betekent, zet ik bovenaan in een vakje met een naam in hoofdletters. Dat heet een constante.
 Voor de klik: "Welke getallen betekenen hier iets?" 10, 15 en 12.5. Een leerling verklaart waarom juist deze getallen een naam krijgen.
 Klik: "Drie vakjes bovenaan. De hoofdletters zijn een afspraak tussen programmeurs: dit vakje verander ik nergens in het programma. Gaat de korting naar 20, dan pas ik één regel aan, bovenaan."
-In D1.12 zei ik: een functie kijkt liever niet naar vakjes van het hoofdprogramma. Een constante is de uitzondering: hij verandert nooit, dus er kan niets stiekem misgaan.
+In D1.12 zei ik: een functie kijkt liever niet naar vakjes van het hoofdprogramma. Een constante is de uitzondering: je spreekt af dat je hem nergens verandert. Python houdt je niet tegen, dus je moet je er zelf aan houden.
 -->
 
 ---
@@ -224,6 +226,7 @@ CONTROLE 4 (0:27 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is B. De volgorde is: constanten, functies, hoofdprogramma.
 Wie C kiest: dan roept het hoofdprogramma een functie aan die Python nog niet kent, en volgt een NameError. Wie A kiest: constanten staan juist bovenaan, daar vindt iedereen ze terug. Wie D kiest: commentaar staat bij de regel waar het over gaat.
 Minder dan 80% goed: de drie delen op het bord, een leerling zet ze in de goede volgorde en zegt waarom.
+Wie vooruitloopt: "Mag een constante ook tussen twee functies staan? Doet het programma het dan nog?" Ja, als hij er maar staat vóór de aanroep. Netjes is het niet.
 -->
 
 ---
@@ -234,11 +237,7 @@ clicks: 1
 
 Werkblad opdracht 1. Eerst de namen, dan de constante, dan de opbouw.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Schrijf op je wisbordje jouw naam voor de functie <code>g</code>.
-
-</div>
+<p v-click>Schrijf op je wisbordje jouw naam voor de functie <code>g</code>.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1: een programma dat telt hoeveel mensen 18 of ouder zijn.
@@ -251,18 +250,14 @@ Minder dan 80% goed bij de naam: drie namen van bordjes op het bord, de klas kie
 
 ---
 
-# Nu jij: maak alleen code leesbaar
+# Nu jij: maak code leesbaar
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 3 en 4
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 2, dan 3a tot en met 3c
+- Vwo: opdracht 3b tot en met 3d, dan 4
+- Eerste twee minuten alleen, zonder hulp
+- Vast? Lees een hint, vraag je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Thuis havo: 3d, 3e en 5. Thuis vwo: 3e, 4d, 4e en 5. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
@@ -270,9 +265,10 @@ Klaar? Opdracht 6. Ik kijk mee.
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Opdracht 2 is op papier, opdracht 3 op de computer: de leerlingen typen een onleesbaar programma over en geven het tijdens het typen betere namen. De uitvoer moet 21 en 53 blijven.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie een naam op één plek verandert en de NameError niet snapt.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
-Opdracht 5 is huiswerk voor iedereen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3b. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
+De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
+Thuis: havo maakt 3d, 3e en 5, vwo 3e, 4d, 4e en 5.
 -->
 
 ---
@@ -288,7 +284,7 @@ def f(p, n):
 
 1. Geef f, p en n een betere naam
 2. Is `# vermenigvuldig p met n` nuttig? Waarom?
-3. Volgorde: functies, hoofdprogramma, constanten?
+3. Zet in volgorde: functies, hoofdprogramma, constanten
 4. Wat snap je nog niet?
 
 <!--
@@ -304,8 +300,8 @@ layout: end
 
 # Moet je alles zelf schrijven?
 
-Volgende les: bibliotheken gebruiken
+Volgende les: bibliotheken, code van anderen gebruiken
 
 <!--
-AFSLUITING (0:50). Vooruitblik op D1.21. Je kunt nu een programma opdelen en leesbaar opschrijven. Maar sommige functies heeft iemand anders al voor je gemaakt.
+AFSLUITING (0:50, terwijl ik de briefjes ophaal). Vooruitblik op D1.21. Je kunt nu een programma opdelen en leesbaar opschrijven. Maar sommige functies heeft iemand anders al voor je gemaakt.
 -->

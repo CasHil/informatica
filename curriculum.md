@@ -83,7 +83,7 @@ Taal: Python.
 | D1.17 | [Een lijst van dictionaries](lessen/D-programmeren/D1-ontwikkelen/D1.17-lijst-van-dictionaries/lesplan.md) | D1, C3 | hv |
 | D1.18 | [Bestanden lezen en schrijven](lessen/D-programmeren/D1-ontwikkelen/D1.18-bestanden/lesplan.md) | D1 | hv |
 | D1.19 | [Een groot programma opdelen in functies](lessen/D-programmeren/D1-ontwikkelen/D1.19-probleem-opdelen/lesplan.md) | D1, A1 | hv |
-| D1.20 | [Leesbare code: namen, commentaar, opbouw](lessen/D-programmeren/D1-ontwikkelen/D1.20-leesbare-code/lesplan.md) | D1 | hv |
+| D1.20 | [Leesbare code schrijven](lessen/D-programmeren/D1-ontwikkelen/D1.20-leesbare-code/lesplan.md) | D1 | hv |
 | D1.21 | [Bibliotheken: code van anderen gebruiken](lessen/D-programmeren/D1-ontwikkelen/D1.21-bibliotheken/lesplan.md) | D1, A5 | hv |
 | D1.22 | [Eigen programma 1: idee, eisen en ontwerp](lessen/D-programmeren/D1-ontwikkelen/D1.22-practicum-idee-en-ontwerp/lesplan.md) | D1, A1, A3 | hv |
 | D1.23 | [Practicum eigen programma: de kern bouwen en testen](lessen/D-programmeren/D1-ontwikkelen/D1.23-practicum-kern-bouwen/lesplan.md) | D1, A1, A3 | hv |
