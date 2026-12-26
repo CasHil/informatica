@@ -76,7 +76,7 @@ Let op Yara: zij heeft precies 5,5 gemiddeld, en dat is voldoende.
 
 ## Mijlpalen
 
-| # | Mijlpaal | Paraaf docent |
+| # | Mijlpaal | Paraaf |
 | --- | --- | --- |
 | 1 | Route gekozen, en `startcode.py` geeft de uitvoer van het vangnet | |
 | 2 | Eerste stuk omgezet, de uitvoer klopt nog, en ik wijs aan waar het paradigma zit | |
@@ -128,6 +128,8 @@ klas = [
 
 **Objectgeoriënteerde route.** Schrijf een klasse `Klas` met `__init__(self, leerlingen)` en de methoden `namen_voldoende(self)` en `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, zoals `leerling.is_voldoende()`. Maak daarna `mijn_klas = Klas(klas)` en print daarmee uitvoerregel 1 en 2.
 
+**Beide routes.** Vervang onderaan de twee oude print-regels door die van jouw versie. Haal de controleregel van stap 3 weg. Vwo doet bij stap 5 hetzelfde met `rapport(leerlingen)`.
+
 ## Stap 5: zet `rapport` om (vwo)
 
 Zet ook `rapport` om, en vergelijk met de laatste vier regels van het vangnet.
@@ -177,11 +179,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Stap 1, hint 1.** Vergelijk regel voor regel. Bij welke leerling zie je het verschil?
 - **Stap 3, hint 1.** Kies één functie. Verander alleen die en voer het programma uit.
-- **Stap 3, hint 2.** Functioneel: `gemiddelde` wordt `return sum(cijfers) / len(cijfers)`. Zet `list(...)` om `map`.
-- **Stap 3, hint 3.** Objectgeoriënteerd: begin met `class Leerling:` en in `__init__` de regels `self.naam = naam` en `self.cijfers = cijfers`.
+- **Stap 3, hint 2.** Functioneel: welke functie telt een lijst op, en welke telt de getallen? Kijk ook wat `map` je geeft.
+- **Stap 3, hint 3.** Objectgeoriënteerd: begin met `class Leerling:`. Wat moet `__init__` op `self` bewaren?
 - **Stap 4, hint 1.** Functioneel: welke van twee leerlingen geeft `hoogste(a, b)` terug?
-- **Stap 4, hint 2.** Objectgeoriënteerd: kopieer de oude lus. Wat vervang je door `self.leerlingen` en `leerling.naam`?
+- **Stap 4, hint 2.** Objectgeoriënteerd: kopieer de oude lus. Waar haalt de methode nu de lijst en de naam vandaan?
 - **Stap 5, hint 1.** Laat `regel` de tekst met `return` teruggeven. Het printen gebeurt daarbuiten.
 - **Stap 6, hint 1.** Leg de oude en nieuwe `is_voldoende` naast elkaar. Wat moet een lezer weten om ze te snappen?
 - **Stap 7, hint 1.** Zoek eerst waar het woord `onvoldoende` wordt gekozen.
-- **Stap 7, hint 2.** Bij c: denk aan een eis die nieuwe soorten leerlingen invoert.
+- **Stap 7, hint 2.** Bij c: in welke versie staat elk soort gedrag op een eigen plek?
