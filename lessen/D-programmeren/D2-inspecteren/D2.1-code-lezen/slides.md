@@ -9,7 +9,7 @@ layout: cover
 
 # Code lezen
 
-Voorspel de uitvoer
+Kun jij voorspellen wat de computer doet?
 
 <!--
 VOORAF. Les D2.1, de eerste les van D2. Vorige les: het practicum met een eigen programma (D1.25; vwo heeft daarna D1.26 tot en met D1.28 gehad). Volgende les: debuggen (D2.2).
@@ -47,10 +47,10 @@ layout: default
 
 # Na deze unit werk je met andermans code
 
-- D2.1: lezen en uitleggen wat code doet
-- D2.2 en D2.3: fouten zoeken en testen
-- D2.4 en D2.5: aanpassen en opknappen
-- D2.6: elkaars code beoordelen
+- Vandaag: lezen en uitleggen wat code doet
+- Daarna: fouten zoeken en testen
+- Dan: code aanpassen en opknappen
+- Tot slot: elkaars code beoordelen
 
 <!--
 OVERZICHT (0:02 tot 0:03). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
@@ -75,9 +75,11 @@ for g in getallen:
 print(t)
 ```
 
+Schrijf één getal op je wisbordje.
+
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Speel nu de computer. Werkblad, opdracht 1.
+Speel nu de computer. Werkblad, opdracht 1b.
 
 </div>
 
@@ -143,9 +145,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: startregel noemen, functiekaart invullen
-- Voorspellen: uitvoer opschrijven met een spoortabel
-- Uitleggen: één zin over wat de functie doet
+- Aanwijzen waar een programma begint
+- De uitvoer voorspellen met een spoortabel
+- In één zin zeggen wat code doet
 
 </Stagger>
 
@@ -258,7 +260,7 @@ const stappenF = [
 
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:22). Eén nieuw idee: bij onbekende code kies ik zelf de kolommen. Elke variabele die verandert krijgt een kolom, en de vraag van de if ook.
-Eén klik per denkstap, de zinnen staan onder de tabel en in het lesplan.
+Eén klik per denkstap. Ik lees elke zin onder de tabel hardop voor.
 Vóór klik 2: "Welke kolommen heb ik nodig?" x, de vraag x > v, n en v.
 Elke ronde zeg ik dezelfde drie zinnen: "Wat is x?" "Wat is het antwoord op de vraag?" "Wat verandert er?"
 Vanaf klik 4 zegt de klas de regel voor, daarna klik ik. Eerst voorspellen, dan kijken.
@@ -382,7 +384,7 @@ Wat print het programma? Schrijf het getal op je wisbordje.
 </div>
 
 <style>
-.slidev-layout pre.shiki { font-size: 17px !important; }
+.slidev-layout pre.shiki { font-size: 16px !important; }
 </style>
 
 <!--
@@ -421,12 +423,12 @@ CONTROLE 4b, wisbordje: "toon print een bedrag en geeft niets terug. Staat bij e
 
 - Havo: opdracht 3, dan 4
 - Vwo: opdracht 4, dan 5
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Twee minuten alleen, dan je buur, dan ik
+- Alles op papier. Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alles op papier. Klaar? Opdracht 7.
+Thuis havo: 5a tot en met 5c. Thuis vwo: 6.
 
 </div>
 
@@ -442,7 +444,7 @@ Huiswerk: havo opdracht 5a tot en met 5c, vwo opdracht 6.
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 <div class="cols-2">
 <div>

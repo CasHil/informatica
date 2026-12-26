@@ -146,6 +146,8 @@ Allebei geven ze 2 terug. `a` telt er 1 bij als `x % 2 == 0` (bij 8 en 6), `b` h
 
 (I) Eigen werk. Let bij het nabespreken op twee dingen: heeft de buur een spoortabel gemaakt, en zegt de naam wat de functie doet (niet hoe)?
 
+Een functie zet de buur op het verkeerde been als hij op iets bekends lijkt, maar één regel anders doet. Voorbeelden: een `else` die ook iets verandert, een regel die net buiten de `if` staat, of `>=` waar je `>` verwacht.
+
 ## Controlevragen op de slides
 
 | Slide | Vraag | Antwoord |

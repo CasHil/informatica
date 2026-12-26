@@ -49,7 +49,7 @@ Het langste stuk uitleg achter elkaar is 9 minuten: het voordoen op slide 10 en 
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** Een ophaalvraag uit D1.8 en D1.14: wat print een programma van vier regels dat in een lus een totaal opbouwt? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 2 minuten.** Een ophaalvraag uit D1.8 en D1.14 (lussen met een totaal): wat print een programma van vier regels dat in een lus een totaal opbouwt? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: A (10).
 - B (2): denkt dat `totaal` elke ronde wordt overschreven.
@@ -59,7 +59,7 @@ Het langste stuk uitleg achter elkaar is 9 minuten: het voordoen op slide 10 en 
 Wie hier fout zit, haakt straks af bij de spoortabel. Vraag daarna mondeling:
 
 1. "Hoe wist je dat zo snel?" Je zoekt: "dit patroon ken ik". Dat herkennen is straks de valkuil van het raadsel.
-2. Uit D1.11: "Een functie print 5 en heeft geen `return`. Wat zit er in `x` na `x = f()`?" `None`; de 5 komt wel op het scherm. Dat heb je nodig bij "wat komt eruit" op slide 8.
+2. Uit D1.11 (functies met `return`): "Een functie print 5 en heeft geen `return`. Wat zit er in `x` na `x = f()`?" `None`; de 5 komt wel op het scherm. Dat heb je nodig bij "wat komt eruit" op slide 8.
 
 **Slide 3, 1 minuut.** Het overzicht van de unit. "In deze unit werk je met code van een ander. Vandaag is de eerste stap: eerst lezen wat er echt staat." Loop de vier punten langs, zonder te klikken.
 
@@ -90,38 +90,13 @@ Helpende vragen: "Welke regel heb je overgeslagen?" en "Hoe weet je dat zeker?"
 
 Noem bij elke regel de waarden hardop. Haakt een deel van de klas af, ga dan één ronde terug en laat een leerling die ronde voorzeggen.
 
-**Slide 8, 3 minuten: eerst kijken.** Elke klik licht de regels op waar je over praat.
+**Slide 8, 3 minuten: eerst kijken.** Elke klik licht de regels op waar je over praat. De vaste vragen: waar begint het, welke functies zijn er, en in welke volgorde draaien ze?
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Tien regels. Ik begin niet bij regel 1 te rekenen; ik kijk eerst naar het geheel." |
-| 1 | "Waar begint het? De def-regels slaat de computer op. De eerste regel die echt draait, is regel 9." |
-| 2 | "Welke functies zijn er? korting: er gaat een prijs in, er komt een getal uit." |
-| 3 | "toon: er gaat een bedrag in, er komt niets uit. Hij zet iets op het scherm." |
-| 4 | "In welke volgorde? Regel 9, dan 10. Op regel 10 eerst de binnenste aanroep: korting, dan toon. Uitvoer: Te betalen: 50." |
+**Slide 10, 6 minuten: dan sporen.** Een functie met nietszeggende namen, aangeroepen met `[4, 7, 2, 9, 5]`. Zeg elke ronde dezelfde drie zinnen: "Wat is x?", "Wat is het antwoord op de vraag?", "Wat verandert er?" Na klik 8 legt een leerling uit waarom er 2 wordt geprint.
 
-**Slide 10, 6 minuten: dan sporen.** Een functie met nietszeggende namen, aangeroepen met `[4, 7, 2, 9, 5]`. Zeg elke ronde dezelfde drie zinnen: "Wat is x?", "Wat is het antwoord op de vraag?", "Wat verandert er?"
+**Slide 11, 3 minuten: dan benoemen.** Lees de tabel van slide 10 per kolom en zeg dan in één zin wat de functie doet. Wat, niet hoe.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het programma begint op regel 10: f met een lijst van vijf getallen." |
-| vóór 2 | "Welke kolommen? Elke variabele die verandert: x, n en v. En de vraag van de if: x > v." |
-| 2 | "Vóór de lus: v is 4, n is 0." |
-| 3 | "Ronde 1: is 4 groter dan 4? Nee. n en v blijven." |
-| 4 | "Ronde 2: 7 is groter dan 4. n wordt 1, v wordt 7." |
-| 5 | "Ronde 3: 2 groter dan 7? Nee. Ik vergelijk met de 7 van nu, niet met de 4 van het begin." |
-| 6 | "Ronde 4: 9 is groter dan 7. n wordt 2, v wordt 9." |
-| 7 | "Ronde 5: 5 groter dan 9? Nee." |
-| 8 | "De lijst is op. return n: er gaat 2 terug, en regel 10 print 2." |
-
-Vanaf klik 4 zegt de klas de regel voor en klik je daarna. Na klik 8 legt een leerling uit waarom er 2 wordt geprint.
-
-**Slide 11, 3 minuten: dan benoemen.** Lees de tabel van slide 10 per kolom.
-
-1. "De kolom v: 4, 4, 7, 7, 9, 9. Hij gaat alleen omhoog: v onthoudt het grootste getal tot nu toe."
-2. "De kolom n gaat omhoog precies als v verandert: n telt hoe vaak er een nieuw grootste getal komt."
-3. "In één zin: de functie telt hoe vaak het record wordt verbeterd. Wat, niet hoe."
-4. Klik: "Met die zin kan ik namen geven. Bij verspringen: 4, 7, 2, 9 en 5 meter. Twee keer een nieuw record."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -179,12 +154,12 @@ Loop eerst langs wie bij moment 3 een 0 had. Vraag: "Laat je tabel zien. Welke r
 
 Wie wil, schrijft eronder wat hij nog niet snapt. Wie bij vraag 2 52 had, telde de 10 mee; wie 2 had, telde hoe vaak in plaats van hoeveel. Is minder dan 80% goed bij vraag 2, begin D2.2 dan met een kleine spoortabel op het bord. Is minder dan 80% goed bij vraag 3, laat de klas aan het begin van D2.2 bij één functie zeggen wat hij doet en niet hoe.
 
-**Slide 17, 1 minuut.** De vooruitblik: "Vandaag deed de code wat er stond. In D2.2 staat er iets anders dan de schrijver bedoelde, en zoek jij uit waar."
+**Slide 17, 1 minuut.** De vooruitblik: "Vandaag deed de code wat er stond. In D2.2 (debuggen) staat er iets anders dan de schrijver bedoelde, en zoek jij uit waar."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** een lus met één `if` sporen en benoemen als de namen al helpen (opdracht 3 en 4). De raadselfunctie (5a tot en met 5c) is huiswerk.
-- **Vwo:** slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Thuis beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar D2.5 en B1.8.
+- **Vwo:** slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Thuis beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar code herschrijven (D2.5) en bewijzen dat code klopt (B1.8).
 - **Sneller klaar:** opdracht 7, zelf een raadsel schrijven.
 - **Meer steun nodig:** opdracht 3, waar de kolommen en de startregel al zijn ingevuld.
 
@@ -206,7 +181,7 @@ Wie wil, schrijft eronder wat hij nog niet snapt. Wie bij vraag 2 52 had, telde 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
 - Geen computers nodig. Alle code draait op Python 3 (nagelopen met 3.11, 3.13 en 3.15); de les laat geen foutmeldingen zien.
 - Slide 5 en 10 zijn animaties van de spoortabel. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.

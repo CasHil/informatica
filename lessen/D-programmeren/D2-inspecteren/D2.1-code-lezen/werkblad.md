@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je voorspelt regel voor regel wat het programma van een ander doet.
+
 Bij dit werkblad heb je geen computer nodig.
 
 ## Opdracht 1: wat print dit?
@@ -147,7 +149,7 @@ for leerling in klas:
 
 **a.** Op welke regel begint het programma? Tel vanaf 1; de lege regels tellen mee. ........
 
-**b.** Vul voor elke functie de functiekaart in: de naam, wat erin gaat en wat eruit komt.
+**b.** Vul voor elke functie de functiekaart in. Daarop staan de naam, wat erin gaat en wat eruit komt.
 
 | naam | wat gaat erin? | wat komt eruit? |
 | --- | --- | --- |
@@ -263,3 +265,24 @@ def b(rij):
 Schrijf zelf een raadselfunctie van hoogstens acht regels, met een lus en een `if`. Gebruik expres namen die niets zeggen. Schrijf op een apart blaadje wat de functie doet en wat de uitvoer is bij jouw aanroep.
 
 Geef de functie aan je buur. Die spoort hem, voorspelt de uitvoer en geeft de functie een naam. Komt de naam overeen met wat jij bedoelde?
+
+Lukt het om een functie te maken waarbij je buur eerst verkeerd gokt, net als bij opdracht 1?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij elke ronde eerst of de vraag bij `if` waar is.
+- **Opdracht 1, hint 2.** Is het antwoord `nee`, dan draait de regel onder `else`. Wat doet die met `t`?
+- **Opdracht 2, hint 1.** Kijk naar het inspringen. Staat `p = x` in de `if` of eronder?
+- **Opdracht 2, hint 2.** In ronde 2 is `x` 5 en `p` nog 3. Is 5 < 3?
+- **Opdracht 3, hint 1.** `weken % 2` is de rest als je `weken` door 2 deelt. Wat is die bij 0 en bij 1?
+- **Opdracht 3, hint 2.** In ronde 1 is `0 % 2 == 0` waar. Tel dus 25 bij 40 op.
+- **Opdracht 4, hint 1.** Een `def` wordt alleen onthouden. Welke regel voert de computer als eerste echt uit?
+- **Opdracht 4, hint 2.** Bij d: tel per leerling hoeveel cijfers lager zijn dan 5.5.
+- **Opdracht 5, hint 1.** `v` is steeds de letter van de vorige ronde. Vergelijk `t` daarmee.
+- **Opdracht 5, hint 2.** In ronde 1 is `v` leeg. Dus `"a" != ""` is waar en `r` krijgt de a.
+- **Opdracht 6, hint 1.** Bij welke getallen verandert `n` in `a`, en bij welke in `b`?
+- **Opdracht 6, hint 2.** Bij c: kan de rest van een heel getal bij delen door 2 iets anders zijn dan 0 of 1?
+- **Opdracht 7, hint 1.** Begin met een lus die je kent, zoals optellen of tellen.
+- **Opdracht 7, hint 2.** Verander daarna één ding dat je buur makkelijk over het hoofd ziet.

@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "een-programma-met-de-hand-uitvoeren",
     "titel": "Een programma met de hand uitvoeren",
-    "intro": "Links staat een programma met een lijst en een lus, rechts de spoortabel en de uitvoer. Voorspel eerst wat het programma print en klik dan op **Volgende**.",
+    "intro": "Print dit programma het grootste getal uit de lijst? Links staat de code, rechts de spoortabel. Voorspel de uitvoer en klik op **Start**.",
     "begrippen": [
       {
         "term": "Spoortabel",
@@ -40,7 +40,7 @@
     "dia": 10,
     "slug": "een-onbekende-functie-sporen",
     "titel": "Een onbekende functie sporen",
-    "intro": "Regel 10 roept de functie `f` aan met een lijst van vijf getallen. Voorspel eerst wat er geprint wordt en klik dan op **Volgende**.",
+    "intro": "Wat telt deze functie met onduidelijke namen? Regel 10 geeft `f` een lijst van vijf getallen. Voorspel de uitvoer en klik op **Start**.",
     "begrippen": [
       {
         "term": "Spoortabel",
