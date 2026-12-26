@@ -27,7 +27,7 @@ clicks: 1
 <Keuze :opties="['Tabellen (relationeel)', 'Documenten', 'Een graaf', 'Maakt niet uit']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1 en H2.2: welk paradigma past bij welke toepassing. Het repaircafé van vorige les: elke reparatie dezelfde gegevens, tellen per vrijwilliger, regels die de database afdwingt.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1 en H2.2: welke soort database past bij welke toepassing. Het repaircafé van vorige les: elke reparatie dezelfde gegevens, tellen per vrijwilliger, regels die de database afdwingt.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Wie B kiest, denkt aan gegevens die per ding verschillen: dat hadden we hier niet. Wie C kiest, denkt aan "wie kent wie via wie": niet de hoofdvraag van het café. Wie D kiest, vergeet dat het wel uitmaakt. Vandaag leer je zeggen waarom.
 Tweede vraag mondeling, uit H1.3: "Wat is een tussentabel, en wanneer heb je er een nodig?" (een tabel met twee verwijzingen, bij een veel-op-veel verband; ze bewaart ook de gegevens van de combinatie). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij mijlpaal 1.
