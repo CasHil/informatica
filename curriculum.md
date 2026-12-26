@@ -114,7 +114,7 @@ Taal: Python.
 | B1.9 | [De kortste route: een algoritme op een graaf](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
 | B1.10 | [Groei vergelijken: van lineair tot exponentieel](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
 | B2.1 | [Rij of keten: array en gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
-| B2.2 | [Tupels en records](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |
+| B2.2 | [Tupels en records: gegevens die bij elkaar horen](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |
 | B2.3 | [Bomen](lessen/B-grondslagen/B2-datastructuren/B2.3-bomen/lesplan.md) | B2 | hv |
 | B2.4 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.4-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
 | B3.1 | [Toestanden en overgangen](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
