@@ -1,4 +1,4 @@
-# Lesplan C5.3: Sorteren, tellen en groeperen
+# Lesplan C5.3: SQL: sorteren, tellen en groeperen
 
 Hoeveel cijfers zijn er per vak? Met 24 rijen op papier bedenkt de klas zelf een aanpak: leg dezelfde vakken bij elkaar en tel elke stapel. Een database doet dat ook, met `GROUP BY`. De leerlingen sorteren, tellen en groeperen, en voorspellen steeds hoeveel rijen eruit komen. Ze merken ook dat een vak zonder cijfers niet in het resultaat staat.
 
@@ -10,8 +10,8 @@ Hoeveel cijfers zijn er per vak? Met 24 rijen op papier bedenkt de klas zelf een
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (vwo: ook sorteren op twee kolommen en `AVG`, `MAX`, `MIN`) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.2 Vragen stellen met SELECT en WHERE |
-| **Volgende les** | C5.4 Tabellen combineren met JOIN |
+| **Vorige les** | C5.2 SQL: gegevens opzoeken met SELECT en WHERE |
+| **Volgende les** | C5.4 SQL: tabellen combineren met JOIN |
 | **Voorkennis** | `SELECT`, `FROM`, `WHERE` met vergelijken en `AND` (C5.2); de tabellen `leerlingen`, `vakken` en `cijfers` (C5.1); tellen met een dictionary (D1.16) voor opdracht 7 |
 
 ## Leerdoelen

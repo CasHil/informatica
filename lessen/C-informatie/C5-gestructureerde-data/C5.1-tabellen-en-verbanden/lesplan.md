@@ -1,4 +1,4 @@
-# Lesplan C5.1: Tabellen en hun verbanden
+# Lesplan C5.1: Databases: tabellen en hun verbanden
 
 Sam verhuist naar Bunnik en de docent van wiskunde wisselt. In één grote cijferlijst moet je daarvoor veertien regels aanpassen, en als je er één vergeet klopt de lijst niet meer. Met drie tabellen zijn het er twee. De leerlingen ontdekken hoe een nummer in de ene tabel naar een rij in de andere wijst, en zoeken zo uit wie welk cijfer haalde, en voor welk vak.
 
@@ -10,8 +10,8 @@ Sam verhuist naar Bunnik en de docent van wiskunde wisselt. In één grote cijfe
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.6 Compressie (andere lessenreeks); in dit domein bouwt de les voort op C3.2 Representaties vergelijken |
-| **Volgende les** | C5.2 Vragen stellen met SELECT en WHERE |
+| **Vorige les** | C4.6 Compressie: bestanden kleiner maken (andere lessenreeks); in dit domein bouwt de les voort op C3.2 De beste vorm voor je gegevens kiezen |
+| **Volgende les** | C5.2 SQL: gegevens opzoeken met SELECT en WHERE |
 | **Voorkennis** | lijst van dictionaries, index en sleutel, `for` over een lijst (D1.13, D1.14, D1.16, D1.17); gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2) |
 
 Vandaag lezen de leerlingen alleen; een zoekopdracht (SQL) komt pas in C5.2. Gebruik de woorden **tabel**, **rij**, **kolom**, **cel**, **primaire sleutel** en **verwijzing**. Zeg "regel" bij de grote lijst van opdracht 1, en "rij" alleen bij een tabel. De officiële term "refererende sleutel" noem je één keer, maar toets je niet.

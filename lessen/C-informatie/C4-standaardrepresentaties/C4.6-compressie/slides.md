@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.6 Compressie"
+title: "C4.6 Compressie: bestanden kleiner maken"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---

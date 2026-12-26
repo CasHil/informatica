@@ -1,4 +1,4 @@
-# Werkblad C4.1: Tellen met twee cijfers
+# Werkblad C4.1: Binaire getallen: tellen met twee cijfers
 
 Naam: ............................................  Klas: ..............
 

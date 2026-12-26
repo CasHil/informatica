@@ -1,4 +1,4 @@
-# Werkblad C5.1: Tabellen en hun verbanden
+# Werkblad C5.1: Databases: tabellen en hun verbanden
 
 Naam: ............................................  Klas: ..............
 

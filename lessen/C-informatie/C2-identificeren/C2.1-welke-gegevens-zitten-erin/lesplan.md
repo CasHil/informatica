@@ -1,4 +1,4 @@
-# Lesplan C2.1: Welke gegevens zitten er in deze situatie?
+# Lesplan C2.1: Gegevens herkennen in een situatie
 
 Noor leent om kwart over acht fiets 14 van school. Bij wie hoort dat tijdstip: bij Noor of bij de fiets? De klas twijfelt en ontdekt dat het bij geen van beide hoort. Het lenen zelf is ook een ding, met eigen gegevens. Daarna halen de leerlingen uit andere verhalen de personen, voorwerpen en gebeurtenissen, en kiezen ze welke gegevens je voor een bepaald doel nodig hebt.
 
@@ -10,8 +10,8 @@ Noor leent om kwart over acht fiets 14 van school. Bij wie hoort dat tijdstip: b
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken; in de vwo-route een wetenschappelijke context (A6 voor vwo) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C1.1 Gegevens, informatie en waarvoor je ze verwerkt |
-| **Volgende les** | C3.1 Dezelfde gegevens, andere vorm |
+| **Vorige les** | C1.1 Gegevens en informatie: wat is het verschil? |
+| **Volgende les** | C3.1 Dezelfde gegevens op verschillende manieren opschrijven |
 | **Voorkennis** | de vier doelen van gegevensverwerking (C1.1); een lijst van dictionaries als "een kaart per ding" (D1.16, D1.17). De les is op papier |
 
 ## Leerdoelen

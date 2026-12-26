@@ -1,4 +1,4 @@
-# Antwoorden C5.5: Practicum van vraag naar query
+# Antwoorden C5.5: Practicum SQL: van vraag naar query
 
 Alle uitkomsten zijn uitgevoerd op `filmhuis.sql` (SQLite 3, via Python `sqlite3`). Zonder `ORDER BY` ligt de volgorde van de rijen niet vast. Bij een vraag zijn meer goede queries mogelijk (bijvoorbeeld `JOIN ... USING` of een andere volgorde van de JOIN's); kijk naar het resultaat en de controle, niet naar de letters van de query.
 

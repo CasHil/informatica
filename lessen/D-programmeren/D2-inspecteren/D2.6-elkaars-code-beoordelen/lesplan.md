@@ -11,7 +11,7 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D2.5 Code herschrijven zonder dat het gedrag verandert |
-| **Volgende les** | C1.1 Gegevens, informatie en waarvoor je ze verwerkt |
+| **Volgende les** | C1.1 Gegevens en informatie: wat is het verschil? |
 | **Voorkennis** | het eigen practicumprogramma met eisen, eindbalans en tests (D1.22 tot en met D1.25); een melding in drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24); de vijf vragen voor leesbare code (D1.20); `for` en `while` (D1.7, D1.8); sporen (D2.1); testgevallen en `assert` (D2.3); herschrijven in kleine stappen (D2.5) |
 
 ## Leerdoelen

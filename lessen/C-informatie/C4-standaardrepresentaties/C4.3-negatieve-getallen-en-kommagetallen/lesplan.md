@@ -1,4 +1,4 @@
-# Lesplan C4.3: Negatieve getallen en kommagetallen
+# Lesplan C4.3: Negatieve getallen en kommagetallen in de computer
 
 Een teller van acht lampjes staat op nul en telt er één af. Wat zie je dan? Allemaal enen, en dat blijkt de computer te gebruiken voor -1. De tweede verrassing komt uit Python: 0.1 + 0.2 is niet precies 0.3. De leerlingen lezen en schrijven negatieve getallen als byte, leggen uit waar dat kleine verschil vandaan komt en vergelijken kommagetallen op een veilige manier.
 
@@ -10,8 +10,8 @@ Een teller van acht lampjes staat op nul en telt er één af. Wat zie je dan? Al
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.2 Hexadecimaal en omrekenen |
-| **Volgende les** | C4.4 Beeld: pixels en kleur |
+| **Vorige les** | C4.2 Hexadecimale getallen en omrekenen |
+| **Volgende les** | C4.4 Hoe een computer beeld opslaat: pixels en kleur |
 | **Voorkennis** | binair, bit, byte en `2 ** n` getallen in n bits (C4.1), `float` (D1.3), het afrondverschil in `3.3333333333333335` (D1.4), de test van `gemiddelde(0.1, 0.2)` (D2.3), `//` en `%` (D1.4) |
 
 Deze les doet gehele getallen met min-teken in 8 bits, en kommagetallen als idee. De indeling van een echte `float` (IEEE 754) valt erbuiten. De les maakt de belofte uit D1.4 en D2.3 waar: waarom `0.1 + 0.2` niet precies `0.3` is.

@@ -1,4 +1,4 @@
-# Lesplan C5.4: Tabellen combineren met JOIN
+# Lesplan C5.4: SQL: tabellen combineren met JOIN
 
 Wie haalde deze vier onvoldoendes, en voor welk vak? In de cijfertabel staan alleen nummers, dus tweetallen zoeken met hun vinger de goede rij in twee andere tabellen. Precies dat zoeken laat je met `JOIN` aan de database over. De leerlingen koppelen twee en drie tabellen, voorspellen welke rijen overblijven en leggen uit waarom Fenna, die nog geen cijfers heeft, verdwijnt.
 
@@ -10,8 +10,8 @@ Wie haalde deze vier onvoldoendes, en voor welk vak? In de cijfertabel staan all
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: JOIN, ook wel inner join; vwo: ook LEFT JOIN) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.3 Sorteren, tellen en groeperen |
-| **Volgende les** | C5.5 Practicum: van vraag naar query |
+| **Vorige les** | C5.3 SQL: sorteren, tellen en groeperen |
+| **Volgende les** | C5.5 Practicum SQL: van vraag naar query |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing naar een andere tabel (C5.1); `SELECT`, `FROM`, `WHERE` met `AND` en vergelijken (C5.2); `ORDER BY`, `COUNT(*)`, `GROUP BY` (C5.3) |
 
 ## Leerdoelen

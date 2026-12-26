@@ -1,4 +1,4 @@
-# Antwoorden C4.5: Geluid, meten wat je hoort
+# Antwoorden C4.5: Hoe een computer geluid opslaat
 
 Alle getallen zijn met Python nagerekend. Rekenregel: bytes = samples per seconde × bytes per sample × kanalen × seconden. 1 byte = 8 bits, 1 MB = 1 000 000 bytes, 1 GB = 1 000 000 000 bytes.
 

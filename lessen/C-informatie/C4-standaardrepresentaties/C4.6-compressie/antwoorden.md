@@ -1,4 +1,4 @@
-# Antwoorden C4.6: Compressie
+# Antwoorden C4.6: Compressie: bestanden kleiner maken
 
 Alle getallen en de code zijn met Python nagerekend.
 

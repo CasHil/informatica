@@ -1,4 +1,4 @@
-# Werkblad C5.2: Vragen stellen met SELECT en WHERE
+# Werkblad C5.2: SQL: gegevens opzoeken met SELECT en WHERE
 
 Naam: ............................................  Klas: ..............
 

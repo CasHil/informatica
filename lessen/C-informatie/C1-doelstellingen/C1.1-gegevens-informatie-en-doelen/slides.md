@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C1.1 Gegevens, informatie en waarvoor je ze verwerkt"
+title: "C1.1 Gegevens en informatie: wat is het verschil?"
 info: Informatica havo/vwo, domein C Informatie, subdomein C1 Doelstellingen.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Gegevens, informatie en doelen
 
 <!--
-Les C1.1. Vorige les: D2.6 Elkaars code beoordelen. Volgende les: C2.1 Welke gegevens zitten er in deze situatie?
+Les C1.1. Vorige les: D2.6 Elkaars code beoordelen. Volgende les: C2.1 Gegevens herkennen in een situatie
 Klaarleggen: wisbordjes en stiften, werkblad C1.1 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
 Geen computer nodig. Alles in deze les kan op papier.
 -->

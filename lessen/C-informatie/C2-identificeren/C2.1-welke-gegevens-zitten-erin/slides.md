@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C2.1 Welke gegevens zitten er in deze situatie?"
+title: "C2.1 Gegevens herkennen in een situatie"
 info: Informatica havo/vwo, domein C Informatie, subdomein C2 Identificeren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Gegevens vinden in een situatie
 
 <!--
-Les C2.1. Vorige les: C1.1 Gegevens, informatie en doelen. Volgende les: C3.1 Dezelfde gegevens, andere vorm.
+Les C2.1. Vorige les: C1.1 Gegevens, informatie en doelen. Volgende les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven.
 Klaarleggen: wisbordjes en stiften, werkblad C2.1 (één per leerling, de tekst van opdracht 1 staat bovenaan), exit-tickets.
 Geen computer nodig.
 -->

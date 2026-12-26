@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.2 Vragen stellen met SELECT en WHERE"
+title: "C5.2 SQL: gegevens opzoeken met SELECT en WHERE"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---

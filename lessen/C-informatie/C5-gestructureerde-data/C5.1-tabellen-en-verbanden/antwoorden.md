@@ -1,4 +1,4 @@
-# Antwoorden C5.1: Tabellen en hun verbanden
+# Antwoorden C5.1: Databases: tabellen en hun verbanden
 
 Alles is nagerekend met Python 3 (`sqlite3` en `schooldata.py`) op `schooldb.sql`.
 

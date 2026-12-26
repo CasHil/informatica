@@ -1,4 +1,4 @@
-# Lesplan C5.5: Practicum van vraag naar query
+# Lesplan C5.5: Practicum SQL: van vraag naar query
 
 Welke film is het populairst? Meet je kaartjes, omzet of sterren, dan wint er elke keer een andere film. Een vraag moet dus eerst precies zijn. In dit practicum gebruiken de leerlingen de database van een filmhuis: ze kiezen drie vragen, bouwen met vier vaste stappen een query en controleren hun antwoord op een tweede manier. Ze leveren hun werk in en jij beoordeelt het met de rubric.
 
@@ -10,8 +10,8 @@ Welke film is het populairst? Meet je kaartjes, omzet of sterren, dan wint er el
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: niveau 1 tot 3; vwo: ook één vraag uit niveau 4) |
 | **Duur** | 50 minuten (practicumles: korte uitleg, dan 16 minuten werken; zie Lesverloop) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.4 Tabellen combineren met JOIN |
-| **Volgende les** | C5.6 Gestructureerde data buiten de database: CSV, JSON, XML |
+| **Vorige les** | C5.4 SQL: tabellen combineren met JOIN |
+| **Volgende les** | C5.6 Gegevens in bestanden: CSV, JSON en XML |
 | **Voorkennis** | `SELECT`, `FROM`, `WHERE` (C5.2); `ORDER BY`, `COUNT(*)`, `GROUP BY` (C5.3); `JOIN ... ON` met twee en drie tabellen (C5.4); doelen van gegevensverwerking terugvinden en samenvatten (C1.1) |
 
 ## Leerdoelen

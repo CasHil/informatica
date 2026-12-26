@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.1 Tabellen en hun verbanden"
+title: "C5.1 Databases: tabellen en hun verbanden"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---

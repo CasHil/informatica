@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.3 Sorteren, tellen en groeperen"
+title: "C5.3 SQL: sorteren, tellen en groeperen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---

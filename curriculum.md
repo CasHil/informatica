@@ -132,22 +132,22 @@ Taal: Python.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| C1.1 | [Gegevens, informatie en waarvoor je ze verwerkt](lessen/C-informatie/C1-doelstellingen/C1.1-gegevens-informatie-en-doelen/lesplan.md) | C1 | hv |
-| C2.1 | [Welke gegevens zitten er in deze situatie?](lessen/C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md) | C2, A6 | hv |
-| C3.1 | [Dezelfde gegevens, andere vorm](lessen/C-informatie/C3-representeren/C3.1-dezelfde-gegevens-andere-vorm/lesplan.md) | C3 | hv |
-| C3.2 | [Representaties vergelijken](lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken/lesplan.md) | C3, B2 | hv |
-| C4.1 | [Tellen met twee cijfers](lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md) | C4 | hv |
-| C4.2 | [Hexadecimaal en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
-| C4.3 | [Negatieve getallen en kommagetallen](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
-| C4.4 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
-| C4.5 | [Geluid: meten wat je hoort](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
-| C4.6 | [Compressie: kleiner zonder verlies, en met](lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie/lesplan.md) | C4 | hv |
-| C5.1 | [Tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
-| C5.2 | [Vragen stellen met SELECT en WHERE](lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where/lesplan.md) | C5 | hv |
-| C5.3 | [Sorteren, tellen en groeperen](lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen/lesplan.md) | C5 | hv |
-| C5.4 | [Tabellen combineren met JOIN](lessen/C-informatie/C5-gestructureerde-data/C5.4-tabellen-combineren-met-join/lesplan.md) | C5 | hv |
-| C5.5 | [Practicum: van vraag naar query](lessen/C-informatie/C5-gestructureerde-data/C5.5-practicum-van-vraag-naar-query/lesplan.md) | C5, C1 | hv |
-| C5.6 | [Gestructureerde data buiten de database: CSV, JSON, XML](lessen/C-informatie/C5-gestructureerde-data/C5.6-csv-json-xml/lesplan.md) | C5, C3 | hv |
+| C1.1 | [Gegevens en informatie: wat is het verschil?](lessen/C-informatie/C1-doelstellingen/C1.1-gegevens-informatie-en-doelen/lesplan.md) | C1 | hv |
+| C2.1 | [Gegevens herkennen in een situatie](lessen/C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md) | C2, A6 | hv |
+| C3.1 | [Dezelfde gegevens op verschillende manieren opschrijven](lessen/C-informatie/C3-representeren/C3.1-dezelfde-gegevens-andere-vorm/lesplan.md) | C3 | hv |
+| C3.2 | [De beste vorm voor je gegevens kiezen](lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken/lesplan.md) | C3, B2 | hv |
+| C4.1 | [Binaire getallen: tellen met twee cijfers](lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md) | C4 | hv |
+| C4.2 | [Hexadecimale getallen en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
+| C4.3 | [Negatieve getallen en kommagetallen in de computer](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
+| C4.4 | [Hoe een computer beeld opslaat: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
+| C4.5 | [Hoe een computer geluid opslaat](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
+| C4.6 | [Compressie: bestanden kleiner maken](lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie/lesplan.md) | C4 | hv |
+| C5.1 | [Databases: tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
+| C5.2 | [SQL: gegevens opzoeken met SELECT en WHERE](lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where/lesplan.md) | C5 | hv |
+| C5.3 | [SQL: sorteren, tellen en groeperen](lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen/lesplan.md) | C5 | hv |
+| C5.4 | [SQL: tabellen combineren met JOIN](lessen/C-informatie/C5-gestructureerde-data/C5.4-tabellen-combineren-met-join/lesplan.md) | C5 | hv |
+| C5.5 | [Practicum SQL: van vraag naar query](lessen/C-informatie/C5-gestructureerde-data/C5.5-practicum-van-vraag-naar-query/lesplan.md) | C5, C1 | hv |
+| C5.6 | [Gegevens in bestanden: CSV, JSON en XML](lessen/C-informatie/C5-gestructureerde-data/C5.6-csv-json-xml/lesplan.md) | C5, C3 | hv |
 
 ### E: Architectuur (12 lessen)
 

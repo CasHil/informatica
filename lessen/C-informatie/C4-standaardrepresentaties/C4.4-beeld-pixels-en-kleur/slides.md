@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.4 Beeld: pixels en kleur"
+title: "C4.4 Hoe een computer beeld opslaat: pixels en kleur"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Antwoorden C4.3: Negatieve getallen en kommagetallen
+# Antwoorden C4.3: Negatieve getallen en kommagetallen in de computer
 
 De plekken van een byte met min-teken: -128, 64, 32, 16, 8, 4, 2, 1.
 

@@ -1,4 +1,4 @@
-# Werkblad C5.6: Gegevens als bestand
+# Werkblad C5.6: Gegevens in bestanden: CSV, JSON en XML
 
 Naam: ............................................  Klas: ..............
 

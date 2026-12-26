@@ -1,4 +1,4 @@
-# Werkblad C5.3: Sorteren, tellen en groeperen
+# Werkblad C5.3: SQL: sorteren, tellen en groeperen
 
 Naam: ............................................  Klas: ..............
 

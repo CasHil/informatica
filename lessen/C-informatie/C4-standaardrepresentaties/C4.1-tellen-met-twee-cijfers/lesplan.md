@@ -1,4 +1,4 @@
-# Lesplan C4.1: Tellen met twee cijfers
+# Lesplan C4.1: Binaire getallen: tellen met twee cijfers
 
 Vier kaarten met 1, 2, 4 en 8 stippen liggen open of dicht. Welke getallen kun je ermee maken? Tweetallen vinden ze allemaal, van 0 tot en met 15, en merken dat het voor elk getal maar op één manier kan. Pas daarna hoor je het woord binair. Aan het eind zetten de leerlingen getallen tot 255 om en weten ze hoeveel getallen er in n bits passen.
 
@@ -10,8 +10,8 @@ Vier kaarten met 1, 2, 4 en 8 stippen liggen open of dicht. Welke getallen kun j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C3.2 Representaties vergelijken |
-| **Volgende les** | C4.2 Hexadecimaal en omrekenen |
+| **Vorige les** | C3.2 De beste vorm voor je gegevens kiezen |
+| **Volgende les** | C4.2 Hexadecimale getallen en omrekenen |
 | **Voorkennis** | de waarde van een plek in een gewoon getal (onderbouw wiskunde), `**` voor machten (D1.4), `int()` en tekst tussen aanhalingstekens (D1.3) |
 
 ## Leerdoelen

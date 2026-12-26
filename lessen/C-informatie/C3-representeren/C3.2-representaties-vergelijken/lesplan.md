@@ -1,4 +1,4 @@
-# Lesplan C3.2: Representaties vergelijken
+# Lesplan C3.2: De beste vorm voor je gegevens kiezen
 
 Drie leerlingen gaan een dictionary in en er komen er maar twee uit. Waar is de eerste Sam gebleven? Regel voor regel ziet de klas hoe de tweede Sam hem overschrijft. Daarna voorspellen de leerlingen hoeveel kaarten een computer moet bekijken om iemand te vinden in een school, een stad en een heel land. Met drie vragen kiezen ze zelf welke vorm het beste past.
 
@@ -10,8 +10,8 @@ Drie leerlingen gaan een dictionary in en er komen er maar twee uit. Waar is de 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C3.1 Dezelfde gegevens, andere vorm |
-| **Volgende les** | C4.1 Tellen met twee cijfers |
+| **Vorige les** | C3.1 Dezelfde gegevens op verschillende manieren opschrijven |
+| **Volgende les** | C4.1 Binaire getallen: tellen met twee cijfers |
 | **Voorkennis** | wat een representatie bewaart (C3.1); dictionaries en `len()` (D1.16); een lijst van dictionaries doorlopen met `for` (D1.14, D1.17) |
 
 ## Leerdoelen

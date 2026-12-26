@@ -1,4 +1,4 @@
-# Werkblad C4.6: Compressie
+# Werkblad C4.6: Compressie: bestanden kleiner maken
 
 Naam: ............................................  Klas: ..............
 

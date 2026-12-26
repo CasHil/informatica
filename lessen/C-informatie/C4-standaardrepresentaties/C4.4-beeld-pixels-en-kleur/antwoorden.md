@@ -1,4 +1,4 @@
-# Antwoorden C4.4: Beeld, pixels en kleur
+# Antwoorden C4.4: Hoe een computer beeld opslaat: pixels en kleur
 
 Alle getallen zijn met Python nagerekend. Rekenregels: aantal pixels = breedte × hoogte; bytes = pixels × bytes per pixel; 1 byte = 8 bits; 1 kB = 1000 bytes en 1 MB = 1 000 000 bytes.
 

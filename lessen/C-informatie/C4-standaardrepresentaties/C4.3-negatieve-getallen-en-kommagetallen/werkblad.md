@@ -1,4 +1,4 @@
-# Werkblad C4.3: Negatieve getallen en kommagetallen
+# Werkblad C4.3: Negatieve getallen en kommagetallen in de computer
 
 Naam: ............................................  Klas: ..............
 

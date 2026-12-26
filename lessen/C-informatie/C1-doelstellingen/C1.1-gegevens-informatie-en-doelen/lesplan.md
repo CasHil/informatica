@@ -1,4 +1,4 @@
-# Lesplan C1.1: Gegevens, informatie en waarvoor je ze verwerkt
+# Lesplan C1.1: Gegevens en informatie: wat is het verschil?
 
 Dezelfde acht rijen gegevens, vier mensen die ermee werken. Tweetallen bedenken bij iedereen een werkwoord: wat doet deze persoon ermee? De rijen veranderen niet, het doel wel. Zo zien de leerlingen het verschil tussen losse gegevens en informatie. Aan het eind herkennen ze vier doelen: bewaren, terugvinden, samenvatten en besturen, ook in apps die ze zelf gebruiken, zoals een muziekapp.
 
@@ -11,7 +11,7 @@ Dezelfde acht rijen gegevens, vier mensen die ermee werken. Tweetallen bedenken 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | D2.6 Elkaars code beoordelen |
-| **Volgende les** | C2.1 Welke gegevens zitten er in deze situatie? |
+| **Volgende les** | C2.1 Gegevens herkennen in een situatie |
 | **Voorkennis** | een lijst van dictionaries lezen: eerst de index, dan de sleutel (D1.13, D1.16, D1.17). De les is op papier, zonder computer |
 
 ## Leerdoelen

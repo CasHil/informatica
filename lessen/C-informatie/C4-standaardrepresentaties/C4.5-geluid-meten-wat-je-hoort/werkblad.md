@@ -1,4 +1,4 @@
-# Werkblad C4.5: Geluid, meten wat je hoort
+# Werkblad C4.5: Hoe een computer geluid opslaat
 
 Naam: ............................................  Klas: ..............
 

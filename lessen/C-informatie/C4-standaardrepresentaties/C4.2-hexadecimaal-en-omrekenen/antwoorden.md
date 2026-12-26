@@ -1,4 +1,4 @@
-# Antwoorden C4.2: Hexadecimaal en omrekenen
+# Antwoorden C4.2: Hexadecimale getallen en omrekenen
 
 ## Opdracht 1
 

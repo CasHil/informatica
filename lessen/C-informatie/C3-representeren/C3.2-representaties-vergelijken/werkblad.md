@@ -1,4 +1,4 @@
-# Werkblad C3.2: Representaties vergelijken
+# Werkblad C3.2: De beste vorm voor je gegevens kiezen
 
 Naam: ............................................  Klas: ..............
 

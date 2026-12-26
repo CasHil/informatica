@@ -1,4 +1,4 @@
-# Werkblad C1.1: Gegevens, informatie en waarvoor je ze verwerkt
+# Werkblad C1.1: Gegevens en informatie: wat is het verschil?
 
 Naam: ............................................  Klas: ..............
 

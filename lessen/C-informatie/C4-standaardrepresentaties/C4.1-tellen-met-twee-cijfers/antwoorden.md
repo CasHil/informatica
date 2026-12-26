@@ -1,4 +1,4 @@
-# Antwoorden C4.1: Tellen met twee cijfers
+# Antwoorden C4.1: Binaire getallen: tellen met twee cijfers
 
 ## Opdracht 1
 

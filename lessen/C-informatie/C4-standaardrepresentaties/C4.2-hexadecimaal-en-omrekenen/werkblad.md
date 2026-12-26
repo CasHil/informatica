@@ -1,4 +1,4 @@
-# Werkblad C4.2: Hexadecimaal en omrekenen
+# Werkblad C4.2: Hexadecimale getallen en omrekenen
 
 Naam: ............................................  Klas: ..............
 

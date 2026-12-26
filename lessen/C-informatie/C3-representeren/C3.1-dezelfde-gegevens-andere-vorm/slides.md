@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C3.1 Dezelfde gegevens, andere vorm"
+title: "C3.1 Dezelfde gegevens op verschillende manieren opschrijven"
 info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Gegevens representeren
 
 <!--
-Les C3.1. Vorige les: C2.1 Welke gegevens zitten er in deze situatie? Volgende les: C3.2 Representaties vergelijken.
+Les C3.1. Vorige les: C2.1 Gegevens herkennen in een situatie Volgende les: C3.2 De beste vorm voor je gegevens kiezen.
 Klaarleggen: wisbordjes en stiften, werkblad C3.1 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
 Een computer is bij de les niet nodig. Voor wie wil proberen: Python met een leeg Python-bestand.
 -->

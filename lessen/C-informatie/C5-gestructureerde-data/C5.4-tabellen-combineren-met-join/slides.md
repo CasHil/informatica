@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.4 Tabellen combineren met JOIN"
+title: "C5.4 SQL: tabellen combineren met JOIN"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 JOIN: een query (zoekopdracht) over meer tabellen
 
 <!--
-Les C5.4. Vorige les: C5.3 Sorteren, tellen en groeperen. Volgende les: C5.5 Practicum: van vraag naar query.
+Les C5.4. Vorige les: C5.3 SQL: sorteren, tellen en groeperen. Volgende les: C5.5 Practicum SQL: van vraag naar query.
 Klaarleggen: wisbordjes en stiften, werkblad C5.4 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
 De database is schooldb.sql (dezelfde als in C5.1 tot en met C5.3). Voor het zelfstandig werken is papier de norm; een computer is voor thuis.
 -->

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.5 Geluid: meten wat je hoort"
+title: "C4.5 Hoe een computer geluid opslaat"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---

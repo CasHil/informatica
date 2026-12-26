@@ -1,4 +1,4 @@
-# Antwoorden C5.3: Sorteren, tellen en groeperen
+# Antwoorden C5.3: SQL: sorteren, tellen en groeperen
 
 Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op `schooldb.sql`. De resultaten hieronder zijn de echte uitvoer. Zonder `ORDER BY` belooft SQL geen volgorde; bij gelijke waarden in een `ORDER BY` ook niet. In SQLite komen gelijke waarden hier in de volgorde van de tabel; zeg dat niet als regel tegen de leerlingen.
 

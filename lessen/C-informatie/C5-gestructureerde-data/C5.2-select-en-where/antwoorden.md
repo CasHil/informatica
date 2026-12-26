@@ -1,4 +1,4 @@
-# Antwoorden C5.2: Vragen stellen met SELECT en WHERE
+# Antwoorden C5.2: SQL: gegevens opzoeken met SELECT en WHERE
 
 Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op `schooldb.sql`. De resultaten hieronder zijn de echte uitvoer. Bij een vraag zonder `ORDER BY` staan de rijen in de volgorde van de tabel (zo geeft SQLite ze hier terug; SQL belooft die volgorde niet, sorteren komt in C5.3).
 

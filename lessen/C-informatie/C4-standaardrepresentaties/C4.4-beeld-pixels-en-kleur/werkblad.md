@@ -1,4 +1,4 @@
-# Werkblad C4.4: Beeld, pixels en kleur
+# Werkblad C4.4: Hoe een computer beeld opslaat: pixels en kleur
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan C4.6: Compressie, kleiner zonder verlies en met
+# Lesplan C4.6: Compressie: bestanden kleiner maken
 
 De ene leerling dicteert een plaatje van 24 bij 12 vakjes, de ander tekent het. Wie "elf wit, twee zwart, elf wit" zegt, is veel sneller klaar dan wie alle vakjes noemt. Dat is compressie. De leerlingen maken rijen pixels en een weerbericht korter zonder dat er iets kwijtraakt. Daarna zien ze wat er gebeurt als je wel iets weglaat, zoals bij een mp3.
 
@@ -10,8 +10,8 @@ De ene leerling dicteert een plaatje van 24 bij 12 vakjes, de ander tekent het. 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.5 Geluid: meten wat je hoort |
-| **Volgende les** | C5.1 Tabellen en verbanden (andere lessenreeks) |
+| **Vorige les** | C4.5 Hoe een computer geluid opslaat |
+| **Volgende les** | C5.1 Databases: tabellen en hun verbanden (andere lessenreeks) |
 | **Voorkennis** | bit, byte en `2 ** n` (C4.1), een zwart-wit plaatje als rijen pixels van één bit (C4.4), samples per seconde en bits per sample (C4.5), een boom met wortel, kant en blad (B2.3) |
 
 Slide 16 beantwoordt de slotvraag van C4.5: hoe past een liedje van ruim 40 MB als 4 of 5 MB op een telefoon? De les behandelt niet hoe JPEG, mp3 of zip echt werken, en noemt de naam Huffman alleen voor vwo.

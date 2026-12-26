@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C3.2 Representaties vergelijken"
+title: "C3.2 De beste vorm voor je gegevens kiezen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren (B2 datastructuren).
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Representaties vergelijken
 
 <!--
-Les C3.2. Vorige les: C3.1 Dezelfde gegevens, andere vorm. Volgende les: C4.1 Tellen met twee cijfers.
+Les C3.2. Vorige les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven. Volgende les: C4.1 Binaire getallen: tellen met twee cijfers.
 Klaarleggen: wisbordjes en stiften, werkblad C3.2 (één per leerling), exit-tickets.
 Een computer is niet nodig. Op de slides staan twee programma's die ik stap voor stap laat zien.
 -->

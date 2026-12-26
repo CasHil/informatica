@@ -1,4 +1,4 @@
-# Lesplan C5.6: Gegevens als bestand: CSV, JSON en XML
+# Lesplan C5.6: Gegevens in bestanden: CSV, JSON en XML
 
 Drie bestanden met precies dezelfde twee leerlingen, maar elk ziet er anders uit. Tweetallen schrijven er een paar cijfers bij en merken waar dat lastig wordt: in het ene bestand moet Sam twee keer voorkomen, in de andere past een lijst cijfers gewoon binnen Sam. Daarna lezen de leerlingen CSV en JSON in met Python en kiezen ze bij een situatie de vorm die het beste past.
 
@@ -10,7 +10,7 @@ Drie bestanden met precies dezelfde twee leerlingen, maar elk ziet er anders uit
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: CSV en JSON in Python, XML met het oog; vwo: ook XML en `delimiter` in Python) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.5 Practicum: van vraag naar query |
+| **Vorige les** | C5.5 Practicum SQL: van vraag naar query |
 | **Volgende les** | E1.1 Een computer in lagen (het volgende domein) |
 | **Voorkennis** | een tekstbestand regel voor regel lezen met `with open(...)`, `for` en `strip()` (D1.18); `import` van een bibliotheek (D1.21); lijst, dictionary en lijst van dictionaries (D1.13, D1.16, D1.17); tabel, rij, kolom en sleutel (C5.1); dezelfde gegevens in meer representaties (C3.1, C3.2) |
 

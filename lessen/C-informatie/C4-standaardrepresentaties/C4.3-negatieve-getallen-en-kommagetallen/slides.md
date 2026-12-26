@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.3 Negatieve getallen en kommagetallen"
+title: "C4.3 Negatieve getallen en kommagetallen in de computer"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---

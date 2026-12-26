@@ -1,4 +1,4 @@
-# Werkblad C3.1: Dezelfde gegevens, andere vorm
+# Werkblad C3.1: Dezelfde gegevens op verschillende manieren opschrijven
 
 Naam: ............................................  Klas: ..............
 

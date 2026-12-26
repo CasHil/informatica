@@ -1,4 +1,4 @@
-# Lesplan C4.4: Beeld, pixels en kleur
+# Lesplan C4.4: Hoe een computer beeld opslaat: pixels en kleur
 
 Op het werkblad staat één lange rij van 64 bits. Tweetallen kleuren de enen zwart in rijen van acht, en er verschijnt een gezichtje. Met rijen van zeven blijft er niets van over. Een plaatje is dus een rij getallen plus een breedte. Daarna rekenen de leerlingen uit hoeveel tinten en kleuren er mogelijk zijn en hoeveel bytes een foto of een vol scherm nodig heeft.
 
@@ -10,8 +10,8 @@ Op het werkblad staat één lange rij van 64 bits. Tweetallen kleuren de enen zw
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.3 Negatieve getallen en kommagetallen |
-| **Volgende les** | C4.5 Geluid: meten wat je hoort |
+| **Vorige les** | C4.3 Negatieve getallen en kommagetallen in de computer |
+| **Volgende les** | C4.5 Hoe een computer geluid opslaat |
 | **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1), een kleurcode `#RRGGBB` als drie bytes (C4.2) |
 
 Alle groottes in deze les zijn zonder compressie; hoe een jpg kleiner wordt, komt in C4.6. Spreek af: 1 kB is 1000 bytes, 1 MB is 1 000 000 bytes.

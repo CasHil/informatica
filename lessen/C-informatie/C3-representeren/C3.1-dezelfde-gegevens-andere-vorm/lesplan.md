@@ -1,4 +1,4 @@
-# Lesplan C3.1: Dezelfde gegevens, andere vorm
+# Lesplan C3.1: Dezelfde gegevens op verschillende manieren opschrijven
 
 In welke klas zit Daan? Van vier leerlingen staan de gegevens in vier verschillende vormen, en in twee daarvan is het antwoord niet te vinden. De klas ontdekt zo dat elke vorm iets anders bewaart. De leerlingen schrijven gegevens in meer dan één vorm op, zeggen wat er onderweg verdwijnt en voorspellen wat een lus doet die een lijst met kaarten omzet in een dictionary.
 
@@ -10,8 +10,8 @@ In welke klas zit Daan? Van vier leerlingen staan de gegevens in vier verschille
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C2.1 Welke gegevens zitten er in deze situatie? |
-| **Volgende les** | C3.2 Representaties vergelijken |
+| **Vorige les** | C2.1 Gegevens herkennen in een situatie |
+| **Volgende les** | C3.2 De beste vorm voor je gegevens kiezen |
 | **Voorkennis** | een kaart per ding (C2.1); lijsten, `append` en `for` (D1.13, D1.14); dictionaries (D1.16); een lijst van dictionaries (D1.17); tekstbestanden (D1.18) |
 
 ## Leerdoelen

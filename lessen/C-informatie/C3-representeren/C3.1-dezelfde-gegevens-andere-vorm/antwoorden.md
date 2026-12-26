@@ -1,4 +1,4 @@
-# Antwoorden C3.1: Dezelfde gegevens, andere vorm
+# Antwoorden C3.1: Dezelfde gegevens op verschillende manieren opschrijven
 
 ## Opdracht 1
 

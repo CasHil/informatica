@@ -1,4 +1,4 @@
-# Werkblad C5.5: Practicum van vraag naar query
+# Werkblad C5.5: Practicum SQL: van vraag naar query
 
 Naam: ............................................  Klas: ..............
 

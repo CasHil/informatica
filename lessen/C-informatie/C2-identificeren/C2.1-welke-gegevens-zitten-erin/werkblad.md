@@ -1,4 +1,4 @@
-# Werkblad C2.1: Welke gegevens zitten er in deze situatie?
+# Werkblad C2.1: Gegevens herkennen in een situatie
 
 Naam: ............................................  Klas: ..............
 

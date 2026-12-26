@@ -1,4 +1,4 @@
-# Antwoorden C2.1: Welke gegevens zitten er in deze situatie?
+# Antwoorden C2.1: Gegevens herkennen in een situatie
 
 ## Opdracht 1
 

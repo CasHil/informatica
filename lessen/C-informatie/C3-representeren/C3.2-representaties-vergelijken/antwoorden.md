@@ -1,4 +1,4 @@
-# Antwoorden C3.2: Representaties vergelijken
+# Antwoorden C3.2: De beste vorm voor je gegevens kiezen
 
 ## Opdracht 1
 

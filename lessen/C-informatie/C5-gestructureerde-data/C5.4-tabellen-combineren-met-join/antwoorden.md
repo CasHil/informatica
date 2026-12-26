@@ -1,4 +1,4 @@
-# Antwoorden C5.4: Tabellen combineren met JOIN
+# Antwoorden C5.4: SQL: tabellen combineren met JOIN
 
 Alle uitkomsten zijn uitgevoerd op `schooldb.sql` (SQLite 3, via Python `sqlite3`). Zonder `ORDER BY` ligt de volgorde van de rijen niet vast: een andere volgorde is niet fout.
 

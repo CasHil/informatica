@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.5 Practicum: van vraag naar query"
+title: "C5.5 Practicum SQL: van vraag naar query"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Practicum met een filmhuis
 
 <!--
-OPENING (voor 0:00). Les C5.5. Vorige les: C5.4 Tabellen combineren met JOIN. Volgende les: C5.6 Gestructureerde data buiten de database.
+OPENING (voor 0:00). Les C5.5. Vorige les: C5.4 SQL: tabellen combineren met JOIN. Volgende les: C5.6 Gestructureerde data buiten de database.
 Dit is een practicumles: korte uitleg, dan zestien minuten werken aan eigen vragen. Een computer is nodig in de tweede helft.
 Klaarleggen: wisbordjes en stiften, werkblad C5.5 (één per leerling, met de beoordeling achterop), exit-tickets.
 Computers: map met vraag.py en filmhuis.sql (staat in de lesmap); laat ze tijdens de begeleide inoefening al starten.

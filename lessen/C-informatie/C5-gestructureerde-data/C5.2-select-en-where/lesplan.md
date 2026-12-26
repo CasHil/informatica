@@ -1,4 +1,4 @@
-# Lesplan C5.2: Vragen stellen met SELECT en WHERE
+# Lesplan C5.2: SQL: gegevens opzoeken met SELECT en WHERE
 
 In een tabel lichten een paar vakjes geel op. Dat is het antwoord, maar wat was de vraag? Tweetallen schrijven hem op en merken dat elke vraag twee dingen kiest: kolommen en rijen. Precies dat zeg je in SQL met `SELECT` en `WHERE`. Daarna vertalen de leerlingen gewone vragen in zoekopdrachten, voorspellen ze het resultaat en controleren ze dat in een echte schooldatabase.
 
@@ -10,8 +10,8 @@ In een tabel lichten een paar vakjes geel op. Dat is het antwoord, maar wat was 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (vwo: ook `OR`, haakjes en de koppeling met een Python-lus) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.1 Tabellen en hun verbanden |
-| **Volgende les** | C5.3 Sorteren, tellen en groeperen |
+| **Vorige les** | C5.1 Databases: tabellen en hun verbanden |
+| **Volgende les** | C5.3 SQL: sorteren, tellen en groeperen |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); de tabel als lijst van dictionaries (D1.17); `if` met `and` (D1.5, D1.6) en een lus met `if` (D1.14) voor opdracht 6 |
 
 ## Leerdoelen

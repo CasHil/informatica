@@ -1,4 +1,4 @@
-# Werkblad C5.4: Tabellen combineren met JOIN
+# Werkblad C5.4: SQL: tabellen combineren met JOIN
 
 Naam: ............................................  Klas: ..............
 

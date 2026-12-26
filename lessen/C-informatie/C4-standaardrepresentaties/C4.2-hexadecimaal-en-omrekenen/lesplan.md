@@ -1,4 +1,4 @@
-# Lesplan C4.2: Hexadecimaal en omrekenen
+# Lesplan C4.2: Hexadecimale getallen en omrekenen
 
 Schrijf 24 nullen en enen over, binnen dertig seconden. Bijna iedereen maakt een fout. De leerlingen verzinnen daarom zelf een korter schrift en komen erachter waarom groepjes van vier zo handig zijn. Dat schrift bestaat al: hexadecimaal. Ze zetten bytes om naar twee tekens en terug, en zien aan het eind dat de kleurcode van een website gewoon drie bytes is.
 
@@ -10,8 +10,8 @@ Schrijf 24 nullen en enen over, binnen dertig seconden. Bijna iedereen maakt een
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.1 Tellen met twee cijfers |
-| **Volgende les** | C4.3 Negatieve getallen en kommagetallen |
+| **Vorige les** | C4.1 Binaire getallen: tellen met twee cijfers |
+| **Volgende les** | C4.3 Negatieve getallen en kommagetallen in de computer |
 | **Voorkennis** | binair, bit, byte en de kaarten 8, 4, 2, 1 (C4.1), `//` en `%` (D1.4), een tekst als rij tekens met een index (D1.15, alleen opdracht 5c) |
 
 ## Leerdoelen

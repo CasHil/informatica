@@ -10,7 +10,7 @@ Volleybalclub Smash wil een database. Maar wat moet daar eigenlijk in? De leerli
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 Tabellen combineren met JOIN |
+| **Vorige les** | geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 SQL: tabellen combineren met JOIN |
 | **Volgende les** | H1.2 Een ER-diagram tekenen |
 | **Voorkennis** | een "ding" met gegevens en "een kaart per ding" (C2.1); tabel, primaire sleutel en verwijzing (C5.1); een vraag over meerdere tabellen beantwoorden met JOIN (C5.4, alleen als achtergrond). De les is op papier |
 

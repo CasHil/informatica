@@ -1,4 +1,4 @@
-# Lesplan C4.5: Geluid, meten wat je hoort
+# Lesplan C4.5: Hoe een computer geluid opslaat
 
 Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen.
 
@@ -10,8 +10,8 @@ Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.4 Beeld: pixels en kleur |
-| **Volgende les** | C4.6 Compressie: kleiner zonder verlies, en met |
+| **Vorige les** | C4.4 Hoe een computer beeld opslaat: pixels en kleur |
+| **Volgende les** | C4.6 Compressie: bestanden kleiner maken |
 | **Voorkennis** | bit, byte en `2 ** n` niveaus in n bits (C4.1), de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4), `round` en `range` met stap (D1) |
 
 Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 gebruikt de cd-getallen van deze les.
