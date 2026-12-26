@@ -3,7 +3,7 @@
     "component": "TaakTest",
     "slug": "een-goede-testtaak",
     "titel": "Een goede testtaak",
-    "intro": "Links zie je Leesplein, de app van een bibliotheek. Zes testers doen dezelfde taak, op twee manieren gevraagd. Voorspel steeds hoeveel van de zes slagen en klik dan op **Volgende**.",
+    "intro": "Verandert de vraag aan de tester de uitslag? Zes testers proberen een bibliotheek-app. Voorspel en klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Gebruikerstest",
@@ -21,7 +21,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Taak A zegt: Tik op de knop Houd vast. Voorspel hoeveel testers slagen. Klik op **Volgende**.",
+        "vraag": "Taak A zegt: Tik op de knop Houd vast. Voorspel hoeveel testers slagen. Klik op **Start**.",
         "antwoord": "Alle 6 slagen, in 4 tot 9 seconden. De taak zegt welke knop je moet nemen, dus de test zegt niets over de app."
       },
       {
@@ -39,7 +39,7 @@
     "component": "VraagTrap",
     "slug": "een-testvraag-stellen",
     "titel": "Een testvraag stellen",
-    "intro": "\"Is de app goed?\" kun je met een test niet beantwoorden. Een goede testvraag zegt vooraf wanneer het antwoord ja is. Klik op **Volgende** en bouw de vraag stap voor stap om.",
+    "intro": "Wanneer kun je ja zeggen op een testvraag? Je begint met \"Is de app goed?\". Klik op **Start** en bouw de vraag om.",
     "begrippen": [
       {
         "term": "Gebruikerstest",
@@ -66,7 +66,7 @@
     "component": "Testers",
     "slug": "testers-kiezen",
     "titel": "Testers kiezen",
-    "intro": "Elke stip is een lid van de bibliotheek, gekleurd op leeftijd. De app is voor leden van 60 jaar en ouder. Klik op **Volgende**: eerst kies je vijf klasgenoten, dan vijf mensen uit de doelgroep.",
+    "intro": "Wie moet de app van de bibliotheek testen? Elke stip is een lid, gekleurd op leeftijd. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Doelgroep",
@@ -93,7 +93,7 @@
     "component": "TestplanKaart",
     "slug": "een-testplan",
     "titel": "Een testplan",
-    "intro": "Een testplan past op één blad met vijf vakken. Klik op **Volgende** om voor Leesplein een vak in te vullen. Let op de volgorde: wat komt eerst?",
+    "intro": "Wat schrijf je op voordat de test begint? Een testplan heeft vijf vakken. Klik op **Start** en let op de volgorde.",
     "begrippen": [
       {
         "term": "Gebruikerstest",
