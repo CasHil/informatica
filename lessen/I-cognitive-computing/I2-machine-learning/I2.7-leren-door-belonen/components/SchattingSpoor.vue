@@ -76,7 +76,7 @@ const min = (v: number) => (v < 0 ? '−' : '') + nl(Math.abs(v))
 .sch { display: grid; grid-template-columns: 330px 1fr; gap: 20px 44px; align-items: end; margin-top: 6px; }
 .sch-staven { display: flex; gap: 26px; align-items: flex-end; }
 .sch-kolom { display: flex; flex-direction: column; align-items: center; width: 90px; }
-.sch-balkvak { height: 260px; width: 100%; display: flex; align-items: flex-end; border-bottom: 3px solid var(--c-moss); }
+.sch-balkvak { height: 220px; width: 100%; display: flex; align-items: flex-end; border-bottom: 3px solid var(--c-moss); }
 .sch-balk { width: 100%; background: var(--c-sage); transition: height 0.5s ease; border-radius: var(--r-sm) var(--r-sm) 0 0; }
 .sch-balk.is-nu { background: var(--c-sunflower); }
 .sch-getal { font-size: 28px; font-weight: 900; color: var(--c-forest); font-variant-numeric: tabular-nums; margin-top: 6px; }
