@@ -387,7 +387,7 @@ Thuis havo: 4c tot en met 4e en 6a. Thuis vwo: 3f, 3g, 5d, 5e, 6a en 6b.
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
 De instructie zeg ik hardop: wat (havo 3, 4a en 4b; vwo 3c, 3d en 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (een hint op het werkblad, dan je buur, dan ik) en klaar (opdracht 6).
-Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met 3a tot en met 3d op papier." Opstarten kost zo'n 3 minuten.
+Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen op papier: havo met 3a, vwo met 3c." Opstarten kost zo'n 3 minuten.
 Doe het één keer voor op het scherm (halve minuut): SELECT * FROM vakken;
 Tijdsindeling havo: 3a tot en met 3d vier minuten, 3e tot en met 3g drie minuten, 4a en 4b twee minuten. Vwo: 3c en 3d twee minuten, 5a tot en met 5c zeven minuten. Wat niet af is, is huiswerk.
 Valt de computer uit: 3e tot en met 3g doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.

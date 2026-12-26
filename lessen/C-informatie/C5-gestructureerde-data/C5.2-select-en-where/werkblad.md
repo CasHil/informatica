@@ -267,7 +267,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Begin bij a met `FROM cijfers`. Moet 5.5 zelf meetellen?
 - **Opdracht 3, hint 1.** Welk deel van de zoekopdracht kiest de rijen, en welk deel de kolommen?
 - **Opdracht 3, hint 2.** Bij b wil je alle vakken. Heb je dan nog een voorwaarde nodig?
-- **Opdracht 3, hint 3.** Bij g: kijk bij elke regel naar de spelling, de aanhalingstekens en de hoofdletters.
+- **Opdracht 3, hint 3.** Bij g: vergelijk elke regel teken voor teken met een zoekopdracht die wel werkt.
 - **Opdracht 4, hint 1.** Heb je één voorwaarde nodig of twee? Twee voorwaarden verbind je met `AND`.
 - **Opdracht 4, hint 2.** Bij b vergelijk je `datum` met een tekst tussen aanhalingstekens. Welk teken past bij "na"?
 - **Opdracht 5, hint 1.** Controleer bij a elke leerling apart: welke voorwaarden kloppen voor hem?
@@ -275,4 +275,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Wat in SQL na `WHERE` staat, komt in Python in een `if`.
 - **Opdracht 6, hint 2.** Begin met `for leerling in leerlingen:`. Op de volgende regel komt je `if`.
 - **Opdracht 7, hint 1.** Vinkjes horen bij `SELECT`. Waar horen de voorwaarden bij?
-- **Opdracht 7, hint 2.** Bij f: wat kun je met een tweede regel voorwaarden laten betekenen?
+- **Opdracht 7, hint 2.** Bij f: wat betekenen twee voorwaarden naast elkaar nu? Waar zou je "of" kwijt kunnen?

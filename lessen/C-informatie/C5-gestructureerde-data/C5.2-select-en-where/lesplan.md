@@ -48,7 +48,7 @@ Woorden: **zoekopdracht** (of **query**), **SQL**, **SELECT** (welke kolommen), 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten. Stap 1 tot en met 4 duren samen 13 minuten, maar worden vier keer onderbroken.
 
-> **Loopt de les uit?** Sla slide 16 over (het formulier zit niet in het exit-ticket; opdracht 7 wordt huiswerk) en noem slide 10 in één zin bij het voordoen. Kort het zelfstandig werken in tot 7 minuten: alleen 3a tot en met 3e. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 16 over (het formulier zit niet in het exit-ticket; opdracht 7 wordt huiswerk) en noem slide 10 in één zin bij het voordoen. Kort het zelfstandig werken in tot 7 minuten: alleen havo 3a tot en met 3e, vwo 3c, 3d en 5a. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -131,7 +131,7 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, vertaal eerst samen "voornaam van de leerlingen uit 4H die in Zeist wonen".
 
-Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a tot en met 3d op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: havo opdracht 3, dan 4a en 4b; vwo 3c, 3d, dan 5a tot en met 5c. Wie klaar is, maakt opdracht 6. Wie vastzit, leest een hint achter op het werkblad.
+Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen op papier: havo met 3a, vwo met 3c." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: havo opdracht 3, dan 4a en 4b; vwo 3c, 3d, dan 5a tot en met 5c. Wie klaar is, maakt opdracht 6. Wie vastzit, leest een hint achter op het werkblad.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a to
 
 Wie bij moment 4 of 5 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je zoekopdracht klopt?" Is er geen computer, doe 3e tot en met 3g dan klassikaal op het scherm.
 
-**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (3f, 3g, 5d, 5e, 6a en 6b; 6c en 6d vrijwillig). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam. Zonder computer schrijft de leerling de lus van opdracht 6 op papier.
+**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (3f, 3g, 5d, 5e, 6a en 6b; 6c en 6d vrijwillig). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam. Zonder computer schrijft de leerling de lus van opdracht 6 op papier. Vwo doet 3f en 3g dan op school.
 
 ## Afsluiting (exit-ticket)
 
