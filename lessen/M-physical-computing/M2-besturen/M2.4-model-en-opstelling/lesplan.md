@@ -95,13 +95,7 @@ Helpende vragen: "Hoe zou je dit testen?" en "Wat zou je tellen?"
 
 **Slide 8, 5 minuten.** Een koelkastdeur die alarm geeft als hij te lang openstaat. Dat proces staat niet op het werkblad, dus niemand kan het overnemen. Haakt een leerling af, wijs dan de pijl aan en vraag wat de sensor op dat moment ziet.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De sensor ziet of de deur open is. De eis: staat de deur 60 s open, dan klinkt binnen 1 s het alarm. Getal 1 s, grens binnen, moment na 60 s open." |
-| 1 | "Eerst de toestanden. De deur is dicht, de deur is open, of het alarm klinkt. Drie toestanden." |
-| 2 | "Nu de pijlen. Dicht naar open: de deur gaat open, dat ziet de sensor. Open naar alarm: de deur staat 60 s open, dat meet ik met de klok. Op elke pijl een voorwaarde die ik kan zien. Bij een kamer komt er ook een toestand `fout` bij." |
-| 3 | "De regelkring. De sensor meldt aan mijn programma, de regelaar. Dat stuurt de zoemer aan, de actuator. De zoemer werkt op de deur, het proces." |
-| 4 | "Een verstoring komt van buiten: iemand laat de deur open. De deadline zet ik bij de pijl waar hij hoort: 1 s. De 60 s is de wachttijd." |
+Eén klik per denkstap. De zinnen per klik staan in de notities.
 
 Sluit af met: "Dit is mijn bouwtekening. Programmeren doe ik pas volgende les."
 
@@ -134,7 +128,7 @@ Mijlpaal 1 en 2 teken je af tijdens het practicum, een halve minuut per tafel. W
 
 **Slide 12, 24 minuten.** Begin pas als moment 2 tot en met 4 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 20 minuten.
 
-De tweetallen doen stap 1, 2 en 3 voor hun eigen proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een ander tweetal, dan jij. Wie moment 2, 3 of 4 fout had, begint met jou aan stap 1, met de koelkastdeur van slide 8 als voorbeeld.
+De tweetallen doen stap 1, 2 en 3 voor hun eigen proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan een ander tweetal, dan jij. Wie moment 2, 3 of 4 fout had, begint met jou aan stap 1, met de koelkastdeur van slide 8 als voorbeeld.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -177,7 +171,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 - **Havo:** drie eisen, waarvan één reactie-eis; een diagram met drie toestanden; ijken met twee regels. De koelkastdeur van slide 8 mag ernaast liggen.
 - **Vwo:** vier eisen, waarvan één bij een verstoring; bij elke eis de test voor M2.5 met de verwachte uitkomst; bij de ronde ook een grens uit een tweede eis (zoals de pompbeurt bij de plantenbak).
-- **Sneller klaar:** het logboek en de testverwachting voor M2.5; of kijk wat de ruis met de ijking doet (zet `ruis=0` in `opstelling_test.py`).
+- **Sneller klaar:** stap 3e; het logboek en de testverwachting voor M2.5; of kijk wat de ruis met de ijking doet (zet `ruis=0` in `opstelling_test.py`).
 - **Meer steun nodig:** kies de slagboom (twee toestanden, geen ijking) en leg de koelkastdeur ernaast.
 
 ## Misconcepties
@@ -194,7 +188,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, ze bewaren het drie lessen).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, ze bewaren het drie lessen). Deel het pas uit bij slide 6: stap 1 verklapt de ontdekking van slide 3 en 4.
 - De lijst met tweetallen bij de deur, wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.
 - Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` (de werelden en de toets) en `opstelling_test.py` (de ijktest). Zet ze op een gedeelde plek. Python 3.11 of nieuwer en een editor zoals Thonny, één computer per tweetal.
 - Met hardware (hoeft niet): één micro:bit per tweetal, een potentiometer of temperatuursensor op pin0 en een LED met voorschakelweerstand op pin1. Schakel een verwarming, pomp of motor nooit rechtstreeks met een pin, maar met een transistor of relaismodule met eigen voeding. Een pin levert hoogstens 5 mA (bron: micro:bit developer documentation, Edge connector and pinout, https://tech.microbit.org/hardware/edgeconnector/, geraadpleegd 2026-12-07).

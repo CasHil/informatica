@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Bestur
 layout: cover
 ---
 
-# Een proces bestuurd
+# Eindopdracht besturing 1
 
-Practicum in drie lessen. Les 1: model en opstelling
+Wanneer werkt een besturing eigenlijk goed genoeg?
 
 <!--
 Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: op tijd reageren (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
@@ -72,9 +72,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opstellen: meetbare eisen met getal, grens, moment
-- Modelleren: diagram en regelkring van je proces
-- Ijken: uitrekenen hoeveel sensorwaarde bij één graad hoort
+- Meetbare eisen voor je proces opstellen
+- Een toestandsdiagram en regelkring tekenen
+- Je sensor ijken of de boom opmeten
 
 </Stagger>
 
@@ -158,7 +158,7 @@ CONTROLE 3 (mondeling op wisbordjes, doel 2): "Een slagboom opent in 2000 ms en 
 layout: statement
 ---
 
-# Ijken: deel het sensorverschil door het gradenverschil
+# IJken: deel het sensorverschil door het gradenverschil
 
 <!--
 UITLEG stap 2 (0:20 tot 0:21). Eén idee, ophalen uit M1.4. Een sensor geeft een getal, geen graden. Met twee metingen weet je hoeveel getal bij één graad hoort.
@@ -170,9 +170,9 @@ Daarna zeg ik: "Bij het werkblad meten jullie dat zelf, met opstelling_test.py."
 clicks: 1
 ---
 
-# Bij 15 graden geeft de sensor 300, bij 25 graden 700
+# Hoeveel sensorwaarde hoort bij één graad?
 
-Hoeveel sensorwaarde hoort bij één graad?
+Bij 15 graden geeft de sensor 300. Bij 25 graden geeft hij 700.
 
 <Keuze :opties="['4', '80', '40', '700']" :goed="2" />
 
@@ -188,22 +188,16 @@ Slagboom-tweetallen ijken geen getal: zij meten hoe lang de boom nodig heeft om 
 
 # Kies, modelleer en bouw nu zelf
 
-- Stap 1, 2 en 3 in je tweetal
-- De eerste twee minuten zonder hulp
-- Vast? Eerst een ander tweetal, dan ik
-- Klaar? Werk je logboek en testverwachting bij
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik loop langs en teken af.
-
-</div>
+- Maak nu samen stap 1, 2 en 3.
+- Thuis maak je af. Vwo beschrijft ook tests.
+- Twee minuten zelf, dan hint, tweetal, docent.
+- Klaar? Vul je logboek in.
 
 <Timer :minuten="24" />
 
 <!--
 PRACTICUM (0:22 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, dan doe ik eerst een voorbeeld klassikaal.
-Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
+Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan een ander tweetal, dan ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan stap 1 met het ingevulde blad van de koelkastdeur. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (criteria in het lesplan); mijlpaal 2 aan het eind of in M2.5.
 Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk tweetal aan het model of aan stap 3; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
@@ -215,7 +209,7 @@ Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk t
 
 1. Schrijf één eis van jullie proces op, met getal, grens en moment
 2. Noem de toestanden van jullie model
-3. Welk getal gaf het ijken, en wat zegt dat getal?
+3. Welk getal gaf het ijken of de boom? Wat zegt het?
 4. Wat is nog onduidelijk?
 
 <!--

@@ -44,6 +44,8 @@ Verschil sensor: 456,3 − 360,3 = 96,0. Verschil graden: 22,9 − 18,0 = 4,9. P
 
 **Stap 3d.** (I) Eén meting heeft ruis: de sensor schommelt een paar eenheden om de echte waarde. Het gemiddelde van drie metingen schommelt minder. Dit antwoord geldt voor alle drie de processen.
 
+**Stap 3e.** (I) Ja, bij een uitschieter. Uit 360, 362 en 900 komt gemiddeld ongeveer 541, terwijl de echte waarde rond 361 ligt. De middelste waarde (362) heeft daar geen last van. Ook een waarde die snel verandert, geeft een gemiddelde dat achterloopt.
+
 ### Plantenbak
 
 **Stap 1: eisen.** (T2)

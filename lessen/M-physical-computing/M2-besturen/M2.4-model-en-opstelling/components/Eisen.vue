@@ -28,7 +28,7 @@ const grafieken = [
   { naam: 'Thermostaat B', d: B, k: SCHAKELINGEN.B, buiten: BUITEN.B },
 ]
 const zeg = computed(() => [
-  'De wens: de kamer moet lekker warm zijn. Welke thermostaat is beter?',
+  'Wens: de kamer moet lekker warm zijn. Welke is beter? Schrijf A of B.',
   'Eis 1: na 60 s hoogstens 2 s buiten 19 tot 21 graden. Beide zijn goed. De wens zag het verschil niet.',
   'Eis 2: de verwarming schakelt hoogstens 40 keer in 300 s. Nu zie je het verschil.',
 ][stap.value])
