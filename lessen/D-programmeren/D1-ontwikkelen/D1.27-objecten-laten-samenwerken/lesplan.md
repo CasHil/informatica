@@ -12,7 +12,7 @@ Vier leerlingen staan voor de klas: drie spelers en een team. Wie weet hoeveel s
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.26 Klassen en objecten |
 | **Volgende les** | D1.28 Recursie: een functie die zichzelf aanroept |
-| **Voorkennis** | een klasse met `__init__`, attributen en methoden schrijven, een object maken, en zeggen welk object `self` is: het object voor de punt (D1.26); de klasse `Speler` met `raak` en `leeft` (D1.26, slide 10 en opdracht 2a); een object tekenen als kaart met naamkaartjes (D1.26); het naamkaartje: twee namen aan hetzelfde ding (vwo-opdracht 5 van D1.13, opdracht 6 van D1.17); een lijst met `append`, een index en een `for`-lus (D1.13, D1.14); twee paar haken van links naar rechts lezen, "eerst de kaart, dan de sleutel" (D1.17); het kader van een functie en de bladwijzer bij de aanroep (D1.12) |
+| **Voorkennis** | een klasse met `__init__`, attributen en methoden schrijven, een object maken, en zeggen welk object `self` is: het object voor de punt (D1.26); de klasse `Speler` met `raak` en `leeft` (D1.26, slide 10 en opdracht 2a); een object tekenen als kaart met naamkaartjes (D1.26); het naamkaartje: twee namen aan hetzelfde ding (vwo-opdracht 6 van D1.13, opdracht 6 van D1.17); een lijst met `append`, een index en een `for`-lus (D1.13, D1.14); twee paar haken van links naar rechts lezen, "eerst de kaart, dan de sleutel" (D1.17); het kader van een functie en de bladwijzer bij de aanroep (D1.12) |
 
 ## Leerdoelen
 
@@ -130,13 +130,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 2. 2b in tweetallen: pas `aantal_levend` aan tot `raak_iedereen`. Die roept van elke speler `raak` aan. Eén tweetal leest voor. Wijs aan: het team verandert de levens niet zelf.
 3. 2c alleen, daarna de drie getallen op het wisbordje.
 
-Wat een fout antwoord betekent:
-
-- Moment 1: A (Daan) telt de indexen vanaf 1; C (Rood) stopt bij het team; D denkt dat twee punten niet mogen.
-- Moment 1b, ja: de leerling denkt dat `voeg_toe` een kopie maakt. Moment 3b, ja: de leerling denkt dat gelijke waarden één object maken.
-- Moment 2: A (`leeft(speler)`) is de losse functie van vóór D1.26 (`NameError`); B (`self.leeft()`) vraagt het aan het team zelf (`AttributeError`), de fout die deze vraag moet vangen; D (`Speler.leeft()`) vraagt het aan de mal.
-- Moment 3: B (1) denkt dat het team een kopie kreeg, de belangrijkste misconceptie van de les; C (3) haalt `aantal_levend` en `levens` door elkaar; D denkt dat `noor` niet meer mag.
-- Moment 4: `4 2 3` ziet `blauw.spelers[2]` als kopie; `5 2 3` slaat die regel over; `4 3 2` telt Yara met 0 levens mee.
+Wat een fout antwoord betekent, staat in de notities.
 
 ## Zelfstandig werken
 

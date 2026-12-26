@@ -261,7 +261,7 @@ const stappenC = [
 
 <!--
 UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: twee objecten kunnen hetzelfde object vasthouden. Het is dan gedeeld, niet gekopieerd.
-Ik lees na elke klik de zin onder de code voor. Eerst voorspellen, bij klik 0: "Wat printen regel 7 en 8?" Een paar leerlingen zeggen het hardop. Veel gehoord: 2 en 3.
+Ik lees na elke klik de zin onder de code voor. Eerst voorspellen, bij klik 0: "Wat printen regel 7 en 8?" Een paar leerlingen zeggen het hardop. Veel gehoord: 2 en 3. Wie 7b van D1.26 deed, schrijft zijn antwoord op en zegt nog niets.
 Waar de klas op let: hoeveel kaarten zijn er, en wie houdt ze vast? Na klik 7 verklaart een leerling waarom Rood en Blauw hetzelfde zien.
 Klik 4 is de klik waar het om gaat: twee lijsten met hetzelfde nummer erin. Eén kaart, drie plekken die hem vasthouden: het naamkaartje noor en twee lijsten.
 Dit is het naamkaartje uit D1.13 (q = p), nu met objecten.
@@ -290,7 +290,7 @@ CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is A: het team houdt de kaart van noor zelf vast. Na drie keer raak staat daar 0 levens, en het team vraagt het op het moment van de aanroep.
 Wie B kiest, denkt dat het team bij voeg_toe een kopie kreeg, met nog 3 levens. Wie C kiest, haalt aantal_levend en het attribuut levens door elkaar. Wie D kiest, denkt dat je noor niet meer mag gebruiken nu hij in een team zit.
 Minder dan 80% goed: terug naar de vorige slide, klik 4 en 5. Daarna teken ik dit programma op het bord: één kaart, een naamkaartje en een lijst die hem vasthoudt.
-CONTROLE 3b, wisbordje: "Twee spelers heten allebei Sam. Zijn dat één gedeeld object, ja of nee?" (nee: twee kaarten, elk met een eigen naamkaartje; gedeeld is één kaart op twee plekken).
+CONTROLE 3b, wisbordje: "Twee spelers heten allebei Sam. Zijn dat één gedeeld object, ja of nee?" (nee: twee kaarten, elk met een eigen naamkaartje; gedeeld is één kaart op twee plekken). Wie ja zegt, denkt dat gelijke waarden één object maken.
 -->
 
 ---
