@@ -105,7 +105,7 @@ const kaart = [
   ['TEL n', 'A wordt A plus de inhoud van cel n'],
   ['AFTREK n', 'A wordt A min de inhoud van cel n'],
   ['BEWAAR n', 'cel n krijgt de inhoud van A'],
-  ['SPRING n', 'de teller wordt n'],
+  ['SPRING n', 'de machine gaat verder bij cel n'],
   ['STOP', 'de machine houdt op'],
 ]
 </script>

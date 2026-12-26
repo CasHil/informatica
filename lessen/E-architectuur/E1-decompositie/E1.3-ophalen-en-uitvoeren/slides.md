@@ -23,8 +23,6 @@ clicks: 1
 
 # A is 9. Wat doet SCHRIJF A naar 4?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Leest adres 4 naar A', 'Zet 9 op adres 4', 'Telt 9 en 4 op', 'Wist het vakje A']" :goed="1" />
 
 <!--
@@ -44,7 +42,7 @@ layout: statement
 
 # Wie vertelt de processor wat hij moet doen?
 
-Vandaag staat het programma zelf in het geheugen
+Speel met je buur voor processor en geheugen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg de regels hardop en laat de slide staan.
@@ -79,7 +77,7 @@ clicks: 0
 
 <Timer :minuten="7" />
 
-Ronde 1: voer het programma uit en schrijf op wat er in cel 11 komt.
+Ronde 1: wat komt er in cel 11? Schrijf het op. Klaar? Wissel van rol voor ronde 2.
 
 <!--
 ONTDEKKEN (0:06 tot 0:13). Werkblad opdracht 1. Zeven minuten: ronde 1 duurt ongeveer 3 minuten, daarna wisselen ze van rol voor ronde 2 (het tweede geheugenblad, andere getallen).
@@ -94,12 +92,12 @@ Na zeven minuten stop ik, ook als niet iedereen klaar is.
 clicks: 0
 ---
 
-# Wat hield je tussendoor bij?
+# Je hield twee dingen bij
 
 <MiniMachine namen />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:15). Eerst vraag ik de klas: "Wat stond er op je klad?" Verwachte antwoorden: een getal waarmee je rekende, en een nummer van waar je was in het programma.
+UITLEG stap 1 (0:13 tot 0:15). Voordat ik naar deze slide ga, vraag ik de klas: "Wat stond er op je klad?" Verwachte antwoorden: een getal waarmee je rekende, en een nummer van waar je was in het programma.
 Dan geef ik de namen. Eén nieuw idee: de processor heeft twee dingen die hij zelf bijhoudt.
 "Het getal waarmee je rekent heet de accumulator, A. Het is een register, zoals A en B vorige les."
 "Het nummer van de cel waar je volgende opdracht staat heet de programmateller, ik zeg kortweg teller. Die springt niet uit zichzelf: de processor zet hem één verder."
@@ -138,9 +136,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: ophalen, decoderen, uitvoeren in volgorde
-- Uitvoeren: een programma van de machine
-- Voorspellen: wat een sprong doet
+- De drie stappen in volgorde noemen
+- Een programma van de machine uitvoeren
+- Voorspellen wat een sprong doet
 
 </Stagger>
 
@@ -177,7 +175,7 @@ clicks: 15
 
 <!--
 VOORDOEN (0:20 tot 0:25). Elke klik is één stap, dus drie klikken per opdracht. Voor klik 1, 4, 7, 10 en 13 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" Twee leerlingen gokken.
-Beginstand: "Het programma staat in cel 0 tot 4. De getallen 7, 5 en 3 staan in cel 8 tot 10. De teller staat op 0."
+Beginstand: "Het programma staat in cel 0 tot en met 4. De getallen 7, 5 en 3 staan in cel 8 tot en met 10. De teller staat op 0."
 Klik 1: "Ophalen: ik lees cel 0. Daar staat LAAD 8. Ik zet de teller op 1, want dan weet ik waar de volgende opdracht staat."
 Klik 2: "Decoderen: LAAD 8 betekent: de inhoud van cel 8 naar A."
 Klik 3: "Uitvoeren: cel 8 bevat 7, dus A wordt 7."
@@ -195,7 +193,7 @@ De klas let op de teller en op A. Na klik 15 verklaart een leerling (naamstokje)
 clicks: 1
 ---
 
-# AFTREK 10 staat in cel 2. Teller na ophalen?
+# AFTREK 10 staat in cel 2. Wat wordt de teller?
 
 <Keuze :opties="['3', '2', '10', '12']" :goed="0" />
 
@@ -214,6 +212,8 @@ clicks: 0
 
 # Samen: een programma met een sprong
 
+Werkblad opdracht 2. De teller begint op 0.
+
 <MiniMachine modus="kaal" programma="sprong" />
 
 <!--
@@ -230,7 +230,7 @@ Antwoord: A = 12, cel 9 = 12, teller 6 na STOP. Cel 8 (50) wordt nooit gelezen.
 clicks: 1
 ---
 
-# Na SPRING 4 haalt de machine welke cel op?
+# Na SPRING 4: welke cel haalt de machine op?
 
 <Keuze :opties="['Cel 3', 'Cel 5', 'Cel 4', 'Cel 2']" :goed="2" />
 
@@ -289,11 +289,7 @@ clicks: 0
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6 of 7. Opdracht 6 maak je thuis af.
-
-</div>
+Thuis: opdracht 6 en wat niet af is. Klaar? Opdracht 6 of 7.
 
 <Timer :minuten="8" />
 
@@ -310,6 +306,8 @@ clicks: 0
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op een briefje, met je naam erop.
 
 1. Noem de drie stappen en zeg wat de teller doet
 2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt in cel 6?

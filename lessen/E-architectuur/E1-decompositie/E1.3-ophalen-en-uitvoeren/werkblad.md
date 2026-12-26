@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ontdekt hoe een computer zelf een programma uitvoert, stap voor stap.
+
 Vandaag speel je de processor van een kleine machine. De machine heeft één rekenvakje, **A**, dat begint op 0. Het geheugen bestaat uit cellen; het celnummer is het adres.
 
 **De zes opdrachten van de machine** (n is een celnummer):
@@ -12,10 +14,8 @@ Vandaag speel je de processor van een kleine machine. De machine heeft één rek
 | TEL n | A wordt A plus de inhoud van cel n |
 | AFTREK n | A wordt A min de inhoud van cel n |
 | BEWAAR n | cel n krijgt de inhoud van A |
-| SPRING n | de teller wordt n |
+| SPRING n | de machine gaat verder bij cel n |
 | STOP | de machine houdt op |
-
-> **Zo werkt het.** De **teller** is het nummer van de cel met de volgende opdracht; hij begint op 0. Een opdracht **ophalen** is: lees cel [teller] en tel daarna 1 bij de teller op. Dan **voer je uit** wat er staat.
 
 ## Opdracht 1: speel de processor
 
@@ -25,7 +25,7 @@ Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier
 
 **b.** Wissel van rol en speel ronde 2 met geheugenblad 2. Wat komt er in cel 11? ..........
 
-**c.** Wat schreef je op je kladpapier om bij te houden? Noem twee dingen.
+**c.** Wat schreef je op je kladpapier om bij te houden? Noem twee dingen in een paar woorden.
 
 .................................................................................................
 
@@ -34,6 +34,8 @@ Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier
 .................................................................................................
 
 ## Opdracht 2: een programma met een sprong
+
+> **Zo werkt het.** De **teller** is het nummer van de cel met de volgende opdracht; hij begint op 0. Een opdracht **ophalen** is: lees cel [teller] en tel daarna 1 bij de teller op. Dan **voer je uit** wat er staat.
 
 | cel | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -79,7 +81,7 @@ Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier
 
 In cel 8 staat 12 en in cel 9 staat 5.
 
-**a.** Kim wil cel 8 en cel 9 optellen en de uitkomst in cel 10 bewaren. Ze schrijft: cel 0 BEWAAR 10, cel 1 LAAD 8, cel 2 TEL 9, cel 3 STOP. Wat staat er aan het eind in cel 10? En wat moet Kim veranderen?
+**a.** Kim wil cel 8 en cel 9 optellen en de uitkomst in cel 10 bewaren. Ze schrijft: cel 0 BEWAAR 10, cel 1 LAAD 8, cel 2 TEL 9, cel 3 STOP. Wat staat er aan het eind in cel 10? En wat moet Kim veranderen? Schrijf twee zinnen.
 
 .................................................................................................
 
@@ -95,9 +97,13 @@ cel 0: ..............  cel 1: ..............  cel 2: ..............  cel 3: ....
 
 **a.** De machine voert cel 0 tot en met 3 drie keer uit. Wat staat er dan in cel 8? ..........
 
-**b.** Komt de machine ooit bij STOP? Waarom niet?
+**b.** Komt de machine ooit bij STOP? Leg uit in één zin.
+
+.................................................................................................
 
 **c.** Wat voor opdracht ontbreekt om de machine toch te laten stoppen? Welk woord uit Python lijkt daarop?
+
+.................................................................................................
 
 **d.** Opdrachten en getallen staan in hetzelfde geheugen. Een programma schrijft per ongeluk een getal in cel 3, waar een opdracht stond. Later komt de teller bij cel 3. Waarom is dat gevaarlijk?
 
@@ -137,7 +143,7 @@ print(geheugen[11])
 
 ..............................................
 
-**b.** Typ het programma over en voer het uit. Klopt de uitvoer met ronde 1 van opdracht 1?
+**b.** Typ het programma over en voer het uit (thuis geen computer? Doe b en d op school). Klopt de uitvoer met ronde 1 van opdracht 1?
 
 **c.** Verander de 7 in cel 8 in 10. Wat print het programma nu? Reken het eerst zelf uit.
 
@@ -147,11 +153,33 @@ print(geheugen[11])
 
 Een computer heeft een processor, een werkgeheugen, invoer en uitvoer. Een **bus** verbindt ze: de verbinding waar de getallen overheen gaan. De processor bestaat uit een **besturing** en een **rekeneenheid**.
 
+Schrijf de antwoorden op je eigen papier.
+
 **a.** Wat doet de besturing, en wat doet de rekeneenheid?
 
 **b.** Waar staan het programma en de getallen waarmee het rekent? Waarom is dat handig?
 
 **c.** Er is maar één bus voor opdrachten en getallen. Waarom moet de processor daardoor soms wachten?
+
+**d.** Stel: opdrachten en getallen krijgen elk een eigen geheugen met een eigen bus. Wat win je dan? En wat wordt moeilijker?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Schrijf op wat je met je getal doet en bij welke cel je bent.
+- **Opdracht 1, hint 2.** Vraag eerst wat er in cel 0 staat. Doe precies wat daar staat.
+- **Opdracht 2, hint 1.** Welke cel moet je ophalen? Kijk naar de teller.
+- **Opdracht 2, hint 2.** Stap 2: de teller staat op 1. In cel 1 staat TEL 7, en cel 7 bevat 6.
+- **Opdracht 3, hint 1.** Kijk bij TEL 8 wat er in cel 8 staat, niet naar het getal 8.
+- **Opdracht 3, hint 2.** Bij d: je telt drie keer hetzelfde getal op.
+- **Opdracht 4, hint 1.** Wat staat er in A op het moment dat BEWAAR 10 wordt uitgevoerd?
+- **Opdracht 4, hint 2.** Bij b: begin met LAAD 8. Daarna komt de opdracht die iets van A aftrekt.
+- **Opdracht 5, hint 1.** Schrijf A en cel 8 op na elke ronde.
+- **Opdracht 5, hint 2.** Na de eerste ronde staat er 2 in cel 8. Waar gaat SPRING 0 dan heen?
+- **Opdracht 6, hint 1.** Vergelijk het programma in de lijst met geheugenblad 1.
+- **Opdracht 7, hint 1.** Denk aan de vier onderdelen op de dia met de bus.
+- **Opdracht 7, hint 2.** Bij d: hoe komt een nieuw programma nu in het geheugen? Als gewone gegevens.
 
 ## Geheugenbladen (alleen voor het geheugen)
 

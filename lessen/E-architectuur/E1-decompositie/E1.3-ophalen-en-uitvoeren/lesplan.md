@@ -76,7 +76,7 @@ Had minder dan 80% vraag 2 van het exit-ticket van E1.2 goed, doe dan eerst op h
 3. Slide 5, 7 minuten: ronde 1 met geheugenblad 1 (uitkomst 9), dan wisselen voor ronde 2 met geheugenblad 2 (uitkomst 7). Zeg niets over teller of stappen. Help met: "Hoe weet je welke opdracht de volgende is?"
 4. Wie snel klaar is, maakt opdracht 1c en 1d.
 
-**Slide 6, 2 minuten.** Vraag: "Wat stond er op je klad?" Verwacht: een getal om mee te rekenen en een celnummer. Geef de namen: A is het rekenvakje, de **teller** bevat het nummer van de cel met de volgende opdracht.
+**Slide 6, 2 minuten.** Vraag, voordat je de slide toont: "Wat stond er op je klad?" Verwacht: een getal om mee te rekenen en een celnummer. Geef de namen: A is het rekenvakje, de **teller** bevat het nummer van de cel met de volgende opdracht.
 
 **Slide 7, 2 minuten.** Vraag bij elke klik wat de klas in het spel deed. Ophalen: de opdracht lezen en de teller één verder zetten. Decoderen: begrijpen wat er staat. Uitvoeren: het doen. "En dan begint hij opnieuw."
 
@@ -86,18 +86,7 @@ Had minder dan 80% vraag 2 van het exit-ticket van E1.2 goed, doe dan eerst op h
 
 **Slide 10, 5 minuten.** Het programma van het spel, drie klikken per opdracht. Vraag voor klik 1, 4, 7, 10 en 13: "Welke opdracht haal ik op, en waar staat de teller daarna?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Het programma staat in cel 0 tot en met 4, de getallen 7, 5 en 3 in cel 8 tot en met 10. De teller staat op 0." |
-| 1 | "Ophalen: ik lees cel 0. Daar staat LAAD 8. Ik zet de teller op 1, dan weet ik waar de volgende staat." |
-| 2 | "Decoderen: LAAD 8 betekent: de inhoud van cel 8 gaat naar A." |
-| 3 | "Uitvoeren: in cel 8 staat 7, dus A wordt 7." |
-| 4 | "Ophalen: de teller staat op 1. In cel 1 staat TEL 9. De teller wordt 2." |
-| 5 | "Decoderen: tel de inhoud van cel 9 bij A op." |
-| 6 | "Uitvoeren: 7 plus 5 is 12." |
-| 7 tot 9 | "Teller 2, cel 2: AFTREK 10. De teller wordt 3. 12 min 3 is 9." |
-| 10 tot 12 | "Teller 3, cel 3: BEWAAR 11. De teller wordt 4. Cel 11 krijgt de 9. Alleen hier verandert het geheugen." |
-| 13 tot 15 | "Teller 4, cel 4: STOP. De teller wordt 5. De machine houdt op." |
+De zinnen per klik staan in de notities.
 
 Zeg twee keer: "Ophalen: de teller zegt waar. Decoderen: wat moet ik doen? Uitvoeren: doen." Laat na klik 15 een leerling uitleggen waarom de teller al bij het ophalen één verder gaat.
 
@@ -109,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Wat is de goede volgorde? | D (ophalen, decoderen, uitvoeren) | 1 | Laat per stap een leerling zeggen wat hij in het spel deed |
 | 1b | 9 | Is het getal 7 in cel 8 een opdracht? (ja of nee) | Nee | 1 | Vraag: "Wat doet de machine als de teller bij cel 8 komt?" Herhaal: een opdracht staat in het programma |
-| 2 | 11 | AFTREK 10 staat in cel 2. Teller na ophalen? | A (3) | 1 en 2 | Klik 7 en 8 van slide 10 nog eens |
+| 2 | 11 | AFTREK 10 staat in cel 2. Wat wordt de teller? | A (3) | 1 en 2 | Klik 7 en 8 van slide 10 nog eens |
 | 2b | 11 | Na LAAD 8 is A gelijk aan 7. Is cel 8 dan ook A? (ja of nee) | Nee | 2 | Herhaal: A zit in de processor, cel 8 in het geheugen |
 | 3 | 13 | Na SPRING 4: welke cel wordt opgehaald? | C (cel 4) | 3 | Teken de teller op het bord: 2, 3, 4 |
 | 4 | 14 | Wat staat er na afloop in cel 9? | A (12) | 2 en 3 | Maak opdracht 2 samen af |
@@ -134,7 +123,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 8 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6 (a en c kunnen op papier); die is voor iedereen huiswerk.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6 (a en c kunnen op papier); die is voor iedereen huiswerk, samen met wat niet af is. Reken op ongeveer 15 minuten. Wie thuis geen computer heeft, doet 6b en 6d op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -183,8 +172,8 @@ Na de les: vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Wie 4 schrijft, ver
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de geheugenbladen achteraan).
-- Kladpapier per tweetal, wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling, met de geheugenbladen achteraan.
+- Per tweetal een vel kladpapier; per leerling een wisbordje, een stift en een briefje.
 - Op slide 10 en 15 klik je per stap; terugklikken werkt ook.
 - De namen LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP komen niet van een bestaande processor. Echte processors hebben veel meer opdrachten, maar halen op, decoderen en voeren uit op dezelfde manier.
 - Geen computer nodig in de les. Opdracht 6 (huiswerk) vraagt Python, bijvoorbeeld Thonny.

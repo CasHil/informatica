@@ -90,6 +90,8 @@ A: 12 teller: 5
 
 **c.** (I) Opdrachten en getallen gaan over dezelfde bus. De processor kan niet tegelijk een opdracht ophalen en een getal lezen, dus soms wacht hij. Dat knelpunt heet de Von Neumann-bottleneck.
 
+**d.** (I) Winst: de processor kan tegelijk een opdracht ophalen en een getal lezen. Moeilijker: een programma is dan niet meer gewoon gegevens. Een nieuw programma laden kost een aparte weg. Ook kun je de ruimte niet vrij verdelen tussen opdrachten en getallen. Dit heet de Harvard-architectuur.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Ophalen, decoderen, uitvoeren. De teller wijst naar de cel met de volgende opdracht en gaat bij het ophalen één verder.
