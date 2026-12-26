@@ -116,7 +116,7 @@ GET  /plaatje.jpg    404
 
 ..................................................................................................
 
-**b.** Waarom kan de browser de plaatjes niet tegelijk met de HTML opvragen?
+**b.** De server weet welke plaatjes bij de pagina horen. Stel dat hij ze meteen meestuurt, zonder dat de browser erom vraagt. Wat win je? En wanneer is het zonde?
 
 ..................................................................................................
 
@@ -186,9 +186,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Het pad begint bij de eerste `/` na de host.
 - **Opdracht 3, hint 1.** Vraag bij elke situatie: ging het goed, en zo niet, bij wie ging het mis?
 - **Opdracht 4, hint 1.** Welk regeltje heeft een andere code dan de rest?
-- **Opdracht 4, hint 2.** Bij c: in welk bestand staan de namen van de andere bestanden?
+- **Opdracht 4, hint 2.** Bij c: hoe weet de browser welke bestanden hij nodig heeft?
 - **Opdracht 5, hint 1.** Bij a: stel dat twee websites op dezelfde computer staan. Wat weet de server alleen uit het adres?
 - **Opdracht 5, hint 2.** Bij c: hoeveel groepjes van vijf maak je van 20 bestanden? Vergeet de HTML niet.
 - **Opdracht 6, hint 1.** Zie je niets staan? Laad de pagina opnieuw terwijl het tabblad Netwerk open is.
-- **Opdracht 7, hint 1.** Bij b: begint een fout van de vrager met een 4 of met een 5?
-- **Opdracht 7, hint 2.** Bij c: de code zegt dat de server iets stuurde. Zegt de code ook wat er op de pagina staat?
+- **Opdracht 7, hint 1.** Bij b: wie doet hier iets fout, de vrager of de server? Welk eerste cijfer hoort daarbij?
+- **Opdracht 7, hint 2.** Bij c: wat belooft de code 200 precies, en wat niet?

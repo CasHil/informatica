@@ -13,7 +13,7 @@ Wat zegt je browser echt?
 
 <!--
 Les E1.8. Vorige les: adressen, namen en routes (E1.7). Volgende les: een app ontleden in lagen (E1.9).
-Klaarleggen: werkblad E1.8 (één per leerling, met de afgedrukte uitwisselingen), wisbordjes, briefjes voor het exit-ticket.
+Klaarleggen: werkblad E1.8 (één per leerling, met de afgedrukte uitwisselingen; uitdelen bij slide 16), een los briefje per tweetal, wisbordjes, briefjes voor het exit-ticket.
 Liever live: een computer met Python of de ontwikkelaarstools van een browser (zie lesplan, Materiaal). Alles staat ook op papier in het werkblad.
 -->
 
@@ -91,6 +91,7 @@ Klik 1: het begin van het antwoord komt eronder. Ik vraag: "Waar staat in het an
 Beide zijn gewone tekst. Niemand hoeft het te raden: de browser en de server hebben afgesproken hoe die tekst eruitziet.
 Die afspraak heet HTTP: dat zeg ik pas op de volgende slide.
 Dit verzoek is wat het Python-script uit het werkblad (opdracht 7) stuurt. Het antwoord is een vereenvoudigd voorbeeld, niet gemeten. Een browser stuurt meer regels mee (bijvoorbeeld welke taal je wilt), maar de eerste twee zijn dezelfde.
+Vraagt iemand naar regel 3? "Stuur de pagina gewoon, niet ingepakt." Die regel mag je vergeten.
 -->
 
 ---
@@ -160,6 +161,7 @@ Wie B kiest, haalt computer en pagina door elkaar: Host zegt welke computer, het
 Wie C kiest, leest Accept als pagina; het zegt alleen welk soort inhoud de browser aankan.
 Wie D kiest, kijkt naar het antwoord in plaats van het verzoek: wie stuurt wat?
 Heeft minder dan 80% het goed, dan speel ik slide 7, klik 2, nog eens af en laat ik een leerling de drie gemarkeerde delen aanwijzen.
+Controlevraag, duim omhoog of omlaag (moment 1b): "Is HTTP/1.1 200 OK een verzoek?" (nee)
 -->
 
 ---
@@ -194,6 +196,8 @@ CONTROLE 2 (0:22 tot 0:23). Doel 1. Goed: C, de host.
 Wie B kiest, wil het pad opzoeken: het pad gaat in het verzoek naar de server, DNS kent alleen computernamen.
 Wie A kiest, verwart de afspraak met de computer. Wie D kiest, kijkt naar de bestandsnaam.
 Heeft minder dan 80% het goed, dan speel ik slide 9, klik 2 en 3, nog eens af en vraag ik bij elk deel: "Wie krijgt dit, DNS of de server?"
+Controlevraag, duim omhoog of omlaag (moment 2b): "Is www.example.nl alleen al een URL?" (nee)
+Wie klaar is, denkt alvast na: waarom staat Host nog in het verzoek, als het pakketje al bij de server komt? Dat is opdracht 5a.
 -->
 
 ---
@@ -213,6 +217,7 @@ clicks: 4
 UITLEG stap 3 (0:23 tot 0:26). De klas voorspelt eerst: ik zeg een code, de klas zegt wat ze denkt dat het betekent en daarna klik ik. De klas let op het eerste cijfer van elke code. Een leerling verklaart waarom 404 een fout van de vrager is. Bij 404 weten bijna alle leerlingen het al.
 Eén nieuw idee: de statuscode in de eerste regel van het antwoord zegt of het gelukt is. Alleen de vier codes die ze vaak tegenkomen.
 Nog niet: 403, 401, 502 en alle andere codes.
+Zegt iemand dat een oude link niet jouw fout is? Klopt. De 4 zegt alleen: de server werkt, maar wat je vraagt is er niet. Dat geldt ook voor het patroon op de volgende slide.
 -->
 
 ---
@@ -248,6 +253,7 @@ CONTROLE 3 (0:27 tot 0:28). Goed: D (404), de server werkt, maar de pagina is er
 Wie C kiest, denkt dat elke fout een serverfout is: 5 betekent dat de server zelf stuk is, 4 dat de vraag niet klopt.
 Wie B kiest, verwart verplaatst en weg. Wie A kiest, leest niet wat de vraag zegt.
 Heeft minder dan 80% het goed, dan doe ik slide 12 nog eens en vraag ik: "Wie heeft de fout gemaakt, jij of de server?"
+Controlevraag, duim omhoog of omlaag (moment 3b): "Is Content-Length een statuscode?" (nee)
 -->
 
 ---
@@ -325,7 +331,7 @@ Klaar? Opdracht 3e. Thuis havo: 6. Thuis vwo: 5c, 6 en 7.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal.
 Ik zeg wat er op de slide staat en wijs de timer aan.
 Opdracht 2 tot en met 4 kunnen op papier. Opdracht 6 (ontwikkelaarstools) en 7 (Python) hebben een computer nodig: dat is huiswerk of voor wie klaar is.
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
+Moment 4 fout: samen opdracht 4a en 4c. Moment 5 fout: samen opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
 -->
 
 ---
@@ -340,7 +346,7 @@ Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna lo
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Schema https, host www.example.nl, pad /nieuws.html (doel 1). 2. Niet gevonden: de server werkt, maar de pagina bestaat niet; de vraag klopte niet (doel 2). 3. De HTML noemt andere bestanden (plaatjes, stijl); voor elk stuurt de browser een nieuw verzoek (doel 3).
 Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.9 één extra mondelinge vraag: "Bij een 4xx ligt het aan de vrager en bij een 5xx aan de server. Welke is 404?"
 -->
@@ -354,5 +360,5 @@ layout: end
 Volgende les: een app in lagen
 
 <!--
-AFSLUITING (0:50). Vooruitblik op E1.9: je kent nu de onderdelen (apparaat, besturingssysteem, netwerk, adres, server). In E1.9 ontleden we een app in de drie lagen en laten we zien hoe die samenwerken.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.9: je kent nu de onderdelen (apparaat, besturingssysteem, netwerk, adres, server). In E1.9 ontleden we een app in de drie lagen en laten we zien hoe die samenwerken.
 -->

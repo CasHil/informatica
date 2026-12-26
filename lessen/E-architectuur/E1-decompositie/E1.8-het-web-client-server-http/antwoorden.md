@@ -48,7 +48,7 @@ Veelgemaakte fout: 500 bij a, omdat de leerling denkt dat elke fout een serverfo
 
 **a.** (I) Eén server (één adres) kan veel websites tegelijk bedienen. Het adres brengt het pakketje bij de server; de regel Host vertelt welke website bedoeld is. Zonder Host kan de server niet kiezen.
 
-**b.** (I) De namen van de plaatjes staan in de HTML. Zolang de HTML niet binnen is, weet de browser niet welke bestanden er nodig zijn.
+**b.** (I) Je wint tijd: de browser hoeft niet eerst de HTML te lezen. Het is zonde als de browser een plaatje al heeft, zoals het logo van de vorige pagina.
 
 **c.** (T2) Achter elkaar: 1 + 20 = 21 verzoeken × 50 ms = **1050 ms**. Eerst de HTML (50 ms), daarna 20 bestanden in groepen van vijf: 20 ÷ 5 = 4 rondes × 50 ms = 200 ms. Totaal 50 + 200 = **250 ms**. In het echt hangt de tijd ook af van de grootte van de bestanden en de snelheid van de verbinding.
 
