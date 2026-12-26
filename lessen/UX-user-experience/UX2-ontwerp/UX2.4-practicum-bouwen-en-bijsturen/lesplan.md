@@ -14,7 +14,7 @@ De maker is er in drie tikken doorheen. Hoeveel heeft iemand nodig die de app no
 | **Volgende les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden |
 | **Voorkennis** | het klikbare bestand met schermen, namen en knoppen, de schermenlijst en de twee controlevragen (UX2.3); de reis met dalpunt, ontwerpidee, effect en meetteken (UX2.2); persona en scenario (UX2.1); denken, doen en voelen als effect (UX1.2) |
 
-**Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.
+**Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Oneven aantal? Drie tweetallen testen in een kring. Kies vooraf ook de regel voor AI-hulp: de twee keuzes staan in [het lesplan van UX2.5](../UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md), onder "Eigen werk en AI-hulp". Noem je keuze bij opdracht 5. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.
 
 **Afwijkende tijdsverdeling.** Dit is een practicumles. De ontdekking en de uitleg duren 15 minuten, daarna werken de tweetallen 28 minuten in drie blokken: bouwen (11), testen (9) en bijsturen (8). Het voordoen en de drie wisbordvragen vervangen de begeleide inoefening; het aftekenen is de controle tijdens het werk.
 
@@ -101,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 7 | "Een tik op Afspraak maken die nodig was: is dat een extra tik?" (ja of nee) | Nee (hij was nodig) | 1 | Vraag: "Kon de tester de taak doen zonder die tik?" |
 | 2 | 9 | Twee wijzigingen, 4 tikken (was 6). Wat weet je? | D (niet welke hielp) | 3 | Slide 8, klik 1 en 2: één wijziging, één verschil |
 | 2b | 9 | "Het wordt beter": is dat een verwachting? (ja of nee) | Nee (er staat geen getal in) | 3 | Slide 8, klik 2: wat kan de test tegenspreken? |
-| 3 | 12 | Welke taak geef je de tester? | C (Maak een afspraak voor woensdag) | 1 | Herschrijf klassikaal de taak van een tweetal |
+| 3 | 12 | Bibliotheek-app: welke taak geef je de tester? | C (Je boek moet morgen terug en is nog niet uit. Regel dat) | 1 | Herschrijf klassikaal de taak van een tweetal |
 
 **Wij doen.** Controle 2 is de opgave die de klas samen doet voordat de tweetallen zelf bijsturen. Help met een vraag, niet met het antwoord: "Wat weet je nu al over welke wijziging hielp?"
 

@@ -73,7 +73,7 @@ In de les haal je ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 
 **a.** (T1) Het aantal hangt van de tweede tester af; de leerling schrijft zijn echte getal. Een kloppend antwoord noemt tikken én nodige tikken.
 **b.** (T2) Een goed antwoord noemt ten minste één verschil (een andere plek waar hij zocht, een ander aantal tikken) en één overeenkomst (bijvoorbeeld dezelfde knop). Een tweede tester die op dezelfde plek zoekt, is sterker bewijs voor het probleem; een tweede tester die ergens anders zoekt, laat zien dat het niet maar één probleem is.
-**c.** (I) Eén tester kan toeval zijn: twee testers geven geen percentage en geen zekerheid, wel een eerste signaal waar je moet kijken. Een leerling die zegt "een tweede tester bewijst het" krijgt de vraag: "Wat zou je zeggen bij twee verschillende uitkomsten?"
+**c.** (I) Voorbeeld: "Ik weet niet hoe vaak gebruikers hier vastlopen. Ik zou meer testers laten proberen die de app niet kennen, en tellen hoeveel er bij de titel tikken." Twee testers geven geen percentage en geen zekerheid, wel een eerste signaal waar je moet kijken. Een leerling die zegt "een tweede tester bewijst het" krijgt de vraag: "Wat zou je zeggen bij twee verschillende uitkomsten?"
 
 ## Opdracht 7 (extra)
 
@@ -89,7 +89,7 @@ In de les haal je ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 | Ontdekken | Hoeveel tikken heeft een nieuwe tester nodig | 6 tikken, 3 nodig |
 | 1 | De tester vraagt waar hij moet tikken | B (zwijgen en opschrijven waar hij zoekt) |
 | 2 | Twee wijzigingen, 4 tikken tegenover 6 | D (je weet niet welke wijziging hielp) |
-| 3 | Welke taak geef je | C (Maak een afspraak voor woensdag) |
+| 3 | Bibliotheek-app: welke taak geef je | C (Je boek moet morgen terug en is nog niet uit. Regel dat) |
 
 De goede letters zijn C, B, D en C: de laatste twee volgen elkaar niet op, de eerste twee ook niet.
 

@@ -13,7 +13,7 @@ Werk in jullie bestand van de vorige les. Havo: minstens vijf schermen. Vwo: min
 
 - [ ] Alle schermen uit onze schermenlijst staan in het bestand.
 - [ ] De twee controlevragen kloppen: elke knop leidt naar een scherm dat bestaat, en naar elk scherm behalve `start` wijst een knop.
-- [ ] Vwo: `python3 padcheck.py onsbestand.html` (het script van de vorige les, de docent deelt het uit) meldt dat het pad klopt.
+- [ ] Vwo: `padcheck.py` meldt dat het pad klopt. Zet `padcheck.py` en je bestand in één map. Open `padcheck.py` in Thonny. Verander `"klikbaar.html"` in de naam van jouw bestand en klik op de groene startknop.
 - [ ] We hebben een kopie bewaard met de naam `v1`. Die veranderen we niet meer.
 
 **Taakkaart.** Schrijf in de laatste twee minuten één taak voor jullie tester. Haal hem uit je scenario en noem geen knop of scherm.
@@ -22,7 +22,7 @@ Werk in jullie bestand van de vorige les. Havo: minstens vijf schermen. Vwo: min
 
 **Mijlpaal 3** (handtekening docent): ........  We tikten de hele taak, van `start` tot de bevestiging.
 
-> **Zo test je.** 1 Geef de tester alleen de taakkaart. 2 Zwijg. Vraagt hij iets, antwoord dan niet, maar schrijf op wat hij vroeg. 3 De een noteert elke tik en waar hij zoekt, de ander noteert wat hij zegt. 4 Vraag na de taak: "Hoe voelde dit, van 1 tot 5?" 5 Een **extra tik** is een tik die de tester niet nodig had, bijvoorbeeld op iets wat niets doet.
+> **Zo test je.** 1 Geef de tester alleen de taakkaart. 2 Zwijg. Vraagt hij iets, antwoord dan niet, maar schrijf op wat hij vroeg. 3 De een noteert elke tik en waar hij zoekt, de ander noteert wat hij zegt. 4 Vraag na de taak: "Hoe voelde dit, van 1 tot 5?" 5 Een **extra tik** is een tik die de tester niet nodig had, bijvoorbeeld op iets wat niets doet. Met één tester zie je waar je moet kijken. Een bewijs is het niet.
 
 ## Opdracht 2: test jullie prototype
 
@@ -91,7 +91,7 @@ Deze opdracht maak je thuis of in de pauze. Gebruik een nieuwe testnotitie, net 
 
 **b.** Wat is gelijk aan de eerste test, en wat verschilt? ................................................
 
-**c.** Wat kan één tester je wel en niet vertellen? ................................................
+**c.** Noem iets wat je na twee testers nog niet weet. Hoe zou je daar achter komen? ................................................
 
 ## Opdracht 7: test versie 2 (extra)
 

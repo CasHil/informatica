@@ -184,7 +184,7 @@ Havo: minstens vijf schermen. Vwo: minstens zes.
 <!--
 PRACTICUM A: BOUWEN (0:16 tot 0:27). Werkblad opdracht 1. Tweetallen werken in hun bestand uit UX2.3. Opstarten en bestand terugvinden: reken op 2 minuten.
 Ik zeg de zes punten: wat (versie 1 afmaken, per niveau), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer, 11 minuten), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 3 af; wat niet af is, is huiswerk) en klaar (is het meetteken telbaar). Elke knop leidt ergens heen en elk scherm is bereikbaar: dat zijn de twee controlevragen uit UX2.3.
-Zit een tweetal bij controle 2 of 3 onder de 80%? Dan werk ik eerst met dat tweetal aan de taakkaart en het bewaren als v1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat elke knop ergens heen leidt?"
+Zit een tweetal bij controle 1 of 2 onder de 80%? Dan werk ik eerst met dat tweetal aan de taakkaart en het bewaren als v1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat elke knop ergens heen leidt?"
 Havo: minstens vijf schermen, een scherm voor mislukt, de twee controlevragen goed (schermenlijst uit UX2.3), bewaard als v1 (een kopie die niet meer verandert). Vwo: minstens zes schermen, ook een scherm voor mislukt, padcheck.py gedraaid (wie opdracht 7 van UX2.3 niet deed, draait het nu).
 Taakkaart: in de laatste twee minuten schrijft elk tweetal de taakkaart: één zin uit het scenario, zonder aanwijzing (onderaan werkblad opdracht 1). Controle 3 toetst die zin.
 Ik loop eerst langs de tweetallen die in UX2.3 niet af waren. Mijlpaal 3 teken ik af zodra een tweetal klaar is: ze tikken de hele taak voor mij. Dat kost ongeveer een halve minuut per tweetal.
@@ -196,13 +196,13 @@ Valt het tegen, dan geldt: wie na 8 minuten nog geen vijf schermen heeft, test m
 clicks: 1
 ---
 
-# Welke taak geef je de tester?
+# Bibliotheek-app: welke taak geef je?
 
-<Keuze :opties="['Zoek de knop Bevestig en tik erop', 'Test of mijn app mooi is', 'Maak een afspraak voor woensdag', 'Tik op Afspraak maken, dan op Woensdag']" :goed="2" />
+<Keuze :opties="['Zoek de knop Verlengen en tik erop', 'Test of mijn app mooi is', 'Je boek moet morgen terug en is nog niet uit. Regel dat', 'Tik op Mijn boeken, dan op Verlengen']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:27 tot 0:28). Doel 1. Wisbordjes, tegelijk omhoog.
-Goed is C: een taak uit het scenario, zonder aanwijzing. Wie A kiest, noemt de knop al. Wie B kiest, vraagt een mening en geen gedrag. Wie D kiest, geeft de weg door het prototype.
+Goed is C: een taak uit een scenario, zonder aanwijzing. Wie A kiest, noemt de knop al. Wie B kiest, vraagt een mening en geen gedrag. Wie D kiest, geeft de weg door het prototype.
 Valt het tegen, dan schrijven we de taak uit het scenario van elk tweetal klassikaal opnieuw. Tweetallen die twijfelen, schrijven de taak op hun werkblad en laten mij die lezen.
 -->
 
