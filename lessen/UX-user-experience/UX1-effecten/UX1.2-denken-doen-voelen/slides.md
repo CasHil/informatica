@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---
 
-# Drie effecten van een app
+# Wat doet een melding met jou?
 
-Wat doet één melding met jou?
+Effecten van een app
 
 <!--
 Les UX1.2. Vorige les: UX1.1 (ontwerpkeuze, effect, verwacht effect). Volgende les: UX1.3 (gewoontes bouwen).
@@ -133,7 +133,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: een toets om de soort te bepalen. Ik klik per vraag. Na klik 3 deel ik het werkblad uit: opdracht 1 doen we nu, met de zinnen van het blaadje.
-Voorbeelden hardop: "Ik tik op Opnieuw": camera ziet het, doen. "Ik begrijp wat de knop doet": geen camera, het zit in je hoofd, denken. "Ik besluit te blijven": een besluit zie je niet, denken. "Ik voel me opgelucht": voelen.
+Voorbeelden hardop: "Ik veeg de melding weg": camera ziet het, doen. "Ik zie dat er 3 berichten zijn": geen camera ziet wat je merkt, denken. "Ik word er vrolijk van": voelen.
 Lastig: "Ik aarzel" kan beide zijn: het gevoel is voelen, het stilstaan van je vinger is doen. Laat de klas zeggen welk deel ze bedoelen.
 -->
 
@@ -211,7 +211,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:29). Wij doen. Woordje is een oefenapp. Dit is werkblad opdracht 2.
 Voordat ik klik, schrijft iedereen op het wisbordje één effect van de keuze en de soort, bijvoorbeeld "Denken: ik tel mijn dagen". Als iemand vastzit, vraag ik: "Wat weet je nu al: wat merk je, wat doe je, wat voel je?" Daarna gaan de bordjes omhoog. Ik kies twee antwoorden van verschillende soorten.
-Klik 1, 2 en 3 geven het voorbeeld. De klas let op de zin bij elke soort; een leerling verklaart welk effect uit welk volgt. Het gaat er niet om dat de zin hetzelfde is, maar dat de soort bij de zin past.
+Klik 1, 2 en 3 geven het voorbeeld. Na de klikken vult iedereen 2a in; 2b doe je mondeling. De klas let op de zin bij elke soort; een leerling verklaart welk effect uit welk volgt. Het gaat er niet om dat de zin hetzelfde is, maar dat de soort bij de zin past.
 Zet iemand een soort bij de verkeerde zin, dan pas ik de camera-toets toe. Schrijft iemand een oordeel ("leuk"), dan vraag ik: "Wat voel je dan?"
 Heeft minder dan 80% zin en soort goed, dan zet ik nog één melding op het bord ("Je hebt vandaag nog niet geoefend") en noemt de klas drie effecten.
 -->

@@ -42,7 +42,7 @@ Schrijf achter elk effect of het **denken**, **doen** of **voelen** is.
 | --- | --- |
 | a. Ik weet hoe lang ik nog bezig ben. | |
 | b. Ik lees door tot de pagina uit is. | |
-| c. Ik word een beetje gejaagd. | |
+| c. Ik krijg een beetje stress. | |
 
 **Keuze Y.** Een boodschappenapp laat een groen blaadje zien bij duurzame producten.
 

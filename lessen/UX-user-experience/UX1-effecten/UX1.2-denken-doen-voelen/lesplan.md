@@ -78,7 +78,7 @@ Was vraag 2 van het exit-ticket van UX1.1 bij minder dan 80% goed? Laat dan eers
 
 Heeft een tweetal maar twee groepjes? Vraag waar "Ik snap dat mijn reeks weg is" hoort. Zo vinden ze de derde groep zelf.
 
-**Slide 8, 3 minuten.** Leg de camera-toets uit en deel daarna het werkblad uit. Iedereen maakt opdracht 1. Kan een camera het filmen, dan is het doen. Merk, snap of onthoud je iets, dan is het denken. Is het een gevoel, dan is het voelen. Vraag steeds: "Wie doet het?"
+**Slide 8, 3 minuten.** Leg de camera-toets uit en deel daarna het werkblad uit. Iedereen maakt opdracht 1. Kan een camera het filmen, dan is het doen. Merk, snap, onthoud of besluit je iets, dan is het denken. Is het een gevoel, dan is het voelen. Vraag steeds: "Wie doet het?"
 
 ## Voordoen (hardop denken)
 
