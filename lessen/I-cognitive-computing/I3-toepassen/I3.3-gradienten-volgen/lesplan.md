@@ -73,7 +73,7 @@ Brugzin: "In I2.7 wisten we hoe ver we ernaast zaten: de verrassing. Vandaag kun
 | 4 | 12 en 13 | Te klein is traag, te groot springt over het dal | Geen regel voor de beste stapgrootte |
 | 5 | 14 tot 16 | Twee knoppen, twee hellingen: de gradiënt; bij miljoenen knoppen kost meten te veel | Het terugrekenen zelf; alleen de naam |
 
-**Slide 3, 8 minuten.** De fout hangt af van knop *a*; *b* staat vast op 2,7. De klas ziet de kromme niet. Het doel is een fout onder 2,5 in zo weinig mogelijk metingen.
+**Slide 3, 8 minuten.** De fout hangt af van knop *a*; *b* staat vast op 2,7. De klas ziet de grafiek van de fout niet. Het doel is een fout onder 2,5 in zo weinig mogelijk metingen.
 
 Begin bij *a* = 0 en toon de eerste meting: helling −286. Iedereen schrijft daarna de volgende *a* op het wisbordje en op het werkblad (opdracht 1a). Neem de meest gekozen *a*, meet en laat twee of drie leerlingen uitleggen waarom.
 
@@ -131,7 +131,7 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 
 **Slide 17, 8 minuten.** Begin pas als moment 3 en 6 goed gingen; doe anders eerst opdracht 2 nog eens klassikaal. Zeg de zes punten:
 
-1. Wat: basis opdracht 3 en 4, verdieping opdracht 4 en 5a, 5b.
+1. Wat: rij 3 (controle 3) fout: basis, opdracht 3 en 4. Rij 3 goed: verdieping, opdracht 4 en 5a, 5b.
 2. Hoe: alleen; de eerste twee minuten zonder hulp.
 3. Hoe lang: acht minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
@@ -160,7 +160,7 @@ Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Pyth
 
 Sorteer de briefjes op vraag 1: wie 5,30 schrijft, deelt niet door 0,01; wie "omhoog" schrijft, volgt de helling. Er is geen volgende les in dit thema. Is minder dan 80% goed bij vraag 1 of 2, bespreek die fout dan bij het teruggeven van het werkblad.
 
-**Slide 19, 1 minuut.** Sluit het thema af: elk model dat leert, meet hoe de fout verandert als een knop beweegt en stapt een stukje omlaag. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
+**Slide 19, 1 minuut.** Sluit het thema af: een neuraal netwerk leert door te meten hoe de fout verandert als een knop beweegt en stapt een stukje omlaag. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
 
 ## Differentiatie havo/vwo
 
@@ -184,6 +184,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, gevouwen op opdracht 1. Na slide 4 mag de rest open: het recept verklapt de ontdekking.
 - Wisbordjes en stiften, rekenmachines (opdracht 2 tot en met 5), briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis mag ook; wie thuis geen computer heeft, werkt op school). Er zijn geen extra bibliotheken nodig.
+- Bestand bij opdracht 6: [`daal.py`](materiaal/daal.py).
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De kromme blijft verborgen tot "Toon het landschap".
 - De getallen op slide 6, 8 en 12 zijn met Python berekend, afgerond zoals de klas rekent. De getallen van opdracht 6 komen uit het programma op het werkblad.
 - De uren en cijfers zijn dezelfde als in I2.2.

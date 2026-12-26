@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: zoek het dal in de mist
 
-Het model is de lijn cijfer = *a* · uren + *b*. De fout hangt af van de knop *a*. De andere knop, *b*, staat vast op 2,7. Je ziet de kromme van de fout niet. De docent meet voor de klas: bij elke *a* krijg je de fout bij *a* en bij *a* + 0,01, en de helling. Het doel is een fout onder 2,5, met zo weinig mogelijk metingen.
+Het model is de lijn cijfer = *a* · uren + *b*. De fout hangt af van de knop *a*. De andere knop, *b*, staat vast op 2,7. Je ziet de grafiek van de fout niet. De docent meet voor de klas: bij elke *a* krijg je de fout bij *a* en bij *a* + 0,01, en de helling. Het doel is een fout onder 2,5, met zo weinig mogelijk metingen.
 
 **a.** Vul na elke meting de tabel in. Kies dan je volgende *a* en schrijf erbij waarom.
 
@@ -17,6 +17,9 @@ Het model is de lijn cijfer = *a* · uren + *b*. De fout hangt af van de knop *a
 | 3 | | | | | |
 | 4 | | | | | |
 | 5 | | | | | |
+| 6 | | | | | |
+
+Na zes metingen stop je.
 
 **b.** Hoeveel metingen had de klas nodig? ........
 
@@ -101,7 +104,7 @@ fout bij 1: ........  fout bij 1,01: ........  helling: ........
 
 .............................................................................................
 
-**d.** In het practicum met de T en de L stelde je een gewicht bij met: gewicht min leersnelheid maal fout maal invoer. Welke berekening uit deze opdracht lijkt daarop? Leg uit waarom je in dat practicum niets hoefde te meten.
+**d.** In het practicum met de T en de L stelde je een gewicht bij met: gewicht min leersnelheid maal fout maal invoer. In het practicum was fout: voorspeld min echt, zonder kwadraat. Welke berekening uit deze opdracht lijkt daarop? Leg uit waarom je in dat practicum niets hoefde te meten.
 
 .............................................................................................
 
@@ -179,6 +182,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 2.** Helling van *a*: 294,20 min 299,00, gedeeld door 0,01.
 - **Opdracht 5, hint 1.** Reken eerst wat het model voorspelt. Trek daar het echte cijfer van af.
 - **Opdracht 6, hint 1.** Bij c: in welke lus moet de test komen te staan?
-- **Opdracht 6, hint 2.** Zet onderaan in de lus: `if fout(a, b) < 2.3:` met daaronder `print(ronde + 1)` en `break`.
+- **Opdracht 6, hint 2.** Test onderaan in de lus met een `if` of de fout klein genoeg is. Welk woord stopt een lus?
 - **Opdracht 7, hint 1.** Stel je een bol voor die alleen omlaag kan rollen. Waar blijft hij liggen?
 - **Opdracht 7, hint 2.** Wat verandert er als je niet één bol gebruikt, maar meer?

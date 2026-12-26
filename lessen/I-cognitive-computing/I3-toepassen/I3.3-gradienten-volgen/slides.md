@@ -38,7 +38,7 @@ Brug: "In I2.7 wisten we hoe ver we ernaast zaten: de verrassing. En de stap was
 
 # Vind de laagste fout in de mist
 
-Je ziet de kromme niet. Welke a meten we? Elke meting geeft de fout bij a en bij a + 0,01.
+Je ziet de grafiek van de fout niet. Welke a meten we? Elke meting geeft de fout bij a en bij a + 0,01.
 
 <Mist />
 
@@ -81,7 +81,7 @@ clicks: 3
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen pas na het spel: de klas heeft zelf gevonden hoe je stapt.
-Waarom dit ertoe doet: elk groot model, ook een taalmodel, leert door steeds de helling te meten en een stukje omlaag te stappen. Wie dit snapt, ziet wat training is.
+Waarom dit ertoe doet: een groot neuraal netwerk, ook een taalmodel, leert door steeds de helling te meten en een stukje omlaag te stappen. Wie dit snapt, ziet wat training is.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 bij controle 5, 6 en 7. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -230,6 +230,7 @@ class: code-compact
 # Twee knoppen: één helling per knop
 
 `f` is de fout hier. `h` is een klein stapje.
+De hellingen van alle knoppen samen heten de gradiënt.
 
 ```python {all|6-8|9-10}
 a = 0
@@ -292,18 +293,18 @@ Brug naar I3.1: het recept daar was gewicht min leersnelheid maal fout maal invo
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 3, dan 4
-- Verdieping: opdracht 4, 5a, 5b
+- Rij 3 fout? Opdracht 3, dan 4 (basis)
+- Rij 3 goed? 4, 5a, 5b (verdieping)
 - Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-Thuis basis: 6a tot 6c. Verdieping: 5c, 5d, 6.
+Thuis basis: 6a tot 6c. Verdieping: 5c, 5d, 6. Klaar? Opdracht 7.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 6 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 7 op het werkblad). Anders doe ik eerst opdracht 2 nog eens klassikaal.
-Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
+Wie rij 3 (controle 3) fout had, doet de basis; wie hem goed had, de verdieping. Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 
@@ -328,8 +329,8 @@ layout: end
 
 # Meten, dalen, opnieuw
 
-Zo leert elk model
+Zo leren neurale netwerken
 
 <!--
-AFSLUITING (0:49 tot 0:50). Dit is de laatste les van thema I. Vat in één zin samen: elk model dat leert, meet hoe de fout verandert als een knop beweegt, en stapt een stukje omlaag, vaak, met veel knoppen tegelijk. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
+AFSLUITING (0:49 tot 0:50). Dit is de laatste les van thema I. Vat in één zin samen: een neuraal netwerk leert door te meten hoe de fout verandert als een knop beweegt, en stapt een stukje omlaag, vaak, met veel knoppen tegelijk. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
 -->
