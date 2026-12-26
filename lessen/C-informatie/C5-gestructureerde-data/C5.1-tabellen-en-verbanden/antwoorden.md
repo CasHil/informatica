@@ -104,6 +104,8 @@ Noor haalde een 9.0 voor Engels
 
 Dit is wat een database later in één keer voor je doet (JOIN, in een andere les).
 
+**d.** (I) `leerling_id`, `vak_id` en `datum` samen: elke combinatie komt in deze tabel één keer voor. `leerling_id` en `vak_id` samen is niet genoeg, want Sam heeft twee cijfers voor Wiskunde. Het gaat mis als een leerling op één dag twee cijfers voor hetzelfde vak krijgt, bijvoorbeeld een toets en een herkansing.
+
 ## Exit-ticket
 
 1. (R) `vak_id` (doel 1). Ook goed: noem het "de kolom die elke rij anders maakt". `naam` of `docent` zijn nu toevallig uniek maar niet geschikt. Veelgemaakte fouten: `cijfer_id` of `leerling_id` (kolommen uit een andere tabel).

@@ -12,7 +12,7 @@ Sam verhuist naar Bunnik en de docent van wiskunde wisselt. In één grote cijfe
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.6 Compressie: bestanden kleiner maken (andere lessenreeks); in dit domein bouwt de les voort op C3.2 De beste vorm voor je gegevens kiezen |
 | **Volgende les** | C5.2 SQL: gegevens opzoeken met SELECT en WHERE |
-| **Voorkennis** | lijst van dictionaries, index en sleutel, `for` over een lijst (D1.13, D1.14, D1.16, D1.17); gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2) |
+| **Voorkennis** | lijst van dictionaries, index en sleutel, `for` over een lijst (D1.13, D1.14, D1.16, D1.17: lijsten en dictionaries); gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2: representaties) |
 
 Vandaag lezen de leerlingen alleen; een zoekopdracht (SQL) komt pas in C5.2. Gebruik de woorden **tabel**, **rij**, **kolom**, **cel**, **primaire sleutel** en **verwijzing**. Zeg "regel" bij de grote lijst van opdracht 1, en "rij" alleen bij een tabel. De officiële term "refererende sleutel" noem je één keer, maar toets je niet.
 
@@ -119,7 +119,9 @@ Doel 2 controleer je in werkblad opdracht 1c en in het exit-ticket, want de rede
 
 **Slide 16, 12 minuten, op papier.** Begin pas als moment 4 en 5 goed gingen. Anders doe je eerst cijfer 6 en 13 klassikaal.
 
-De slide zegt het al: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 3, 4a tot en met 4c, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 (computer nodig). Wat niet af is, is huiswerk.
+De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 (computer nodig, behalve 6d).
+
+Huiswerk, ongeveer 10 minuten, zonder computer: havo 4d, vwo 5c. Ook wat in de les niet af kwam, hoort erbij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -148,7 +150,7 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 3 en 4: een bibliotheek ontwerpen met drie tabellen, primaire sleutels en verwijzingen.
-- **Vwo:** daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 voor.
+- **Vwo:** daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 (sleutels en regels in een database) voor.
 - **Sneller klaar:** opdracht 6, opzoeken met Python.
 - **Meer steun nodig:** opdracht 2 en 3a nog een keer met het kader ernaast; bij opdracht 4 alleen a en b.
 
@@ -166,8 +168,8 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. In de les is geen computer nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print opdracht 1 op een eigen blad, dan verklappen de drie tabellen niets.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. In de les is geen computer nodig.
 - Voor opdracht 6: `schooldb.sql` (de schooldatabase in SQLite: `leerlingen` 8 rijen, `vakken` 4 rijen, `cijfers` 24 rijen) en `schooldata.py` (leest een tabel als lijst van dictionaries), allebei bij de bestanden van deze les. Er staan geen echte leerlingen in.
 - Op de slides staat een deel van de cijfertabel (8 van de 24 rijen); de hele tabel staat op het werkblad.
 - Wie later met een programma in de browser wil werken: sqliteonline.com of de gratis app DB Browser for SQLite (bron: DB Browser for SQLite (sqlitebrowser.org); SQLite Online (sqliteonline.com), https://sqlitebrowser.org/, geraadpleegd 2026-12-08). Controleer vooraf of ze op de schoolcomputers werken; niets in deze les hangt ervan af.

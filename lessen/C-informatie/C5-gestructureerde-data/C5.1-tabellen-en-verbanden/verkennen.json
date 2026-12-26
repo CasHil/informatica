@@ -10,10 +10,10 @@
         "uitleg": "Eén rij in de lijst. Hier hoort elke regel bij één cijfer dat een leerling voor een vak haalde."
       }
     ],
-    "intro": "Hier staan 24 cijfers in één lange lijst. Op elke regel staat alles: de leerling, de woonplaats, het vak, de docent en het cijfer. Klik op **Volgende**: eerst verhuist Sam, daarna stopt de docent wiskunde, en de cellen die je moet aanpassen lichten op.",
+    "intro": "Hoeveel regels moet je aanpassen als één leerling verhuist? Je ziet 24 cijfers in één lange lijst. Klik op **Start**: de cellen die je moet aanpassen lichten op.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: hoeveel regels moet je aanpassen als Sam naar Bunnik verhuist? Klik daarna op **Volgende**.",
+        "vraag": "Voorspel eerst: hoeveel regels moet je aanpassen als Sam naar Bunnik verhuist? Klik daarna op **Start**.",
         "antwoord": "4 regels: Sam heeft vier cijfers, en bij elk cijfer staat de woonplaats."
       },
       {
@@ -46,7 +46,7 @@
         "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede dictionary."
       }
     ],
-    "intro": "Links staat een tabel, rechts dezelfde gegevens als Python-lijst van dictionaries. Elke rij is één leerling, elke kolom één eigenschap. Klik op **Volgende**: een rij, een kolom en een cel lichten op, in de tabel en in de code.",
+    "intro": "Hoe lijkt een tabel op een lijst in Python? Je ziet dezelfde gegevens als tabel en als code. Klik op **Start**: een rij, een kolom en een cel lichten op.",
     "opdrachten": [
       {
         "vraag": "Klik één keer. Welke rij licht op, en welke dictionary hoort erbij?",
@@ -74,7 +74,7 @@
         "uitleg": "Een tabel heeft rijen (waarlangs je één ding leest, zoals een leerling) en kolommen (onder elkaar, één eigenschap voor alle rijen)."
       }
     ],
-    "intro": "Een **primaire sleutel** is een kolom waarin elke waarde maar één keer voorkomt. Klik op **Volgende**: je bekijkt drie kolommen van de tabel leerlingen en kijkt of ze elke rij anders maken.",
+    "intro": "Met welke kolom wijs je precies één leerling aan? Je ziet de tabel leerlingen. Klik op **Start** en bekijk drie kolommen.",
     "opdrachten": [
       {
         "vraag": "Klik één keer. Waarom is leerling_id een goede sleutel?",
@@ -106,7 +106,7 @@
         "uitleg": "Een nummer in de ene tabel dat hoort bij de primaire sleutel van een rij in een andere tabel. Zo hoef je de gegevens van die rij niet te herhalen."
       }
     ],
-    "intro": "De tabel cijfers bevat geen namen, alleen nummers die verwijzen naar een rij in een andere tabel. Van cijfers zie je 8 van de 24 rijen. Klik op **Volgende** en volg het nummer naar de andere tabellen.",
+    "intro": "Van wie is een cijfer als er geen naam bij staat? In de tabel cijfers zie je 8 van de 24 rijen. Klik op **Start** en volg het nummer.",
     "opdrachten": [
       {
         "vraag": "Klik één keer. Welke twee nummers staan er bij cijfer 1?",

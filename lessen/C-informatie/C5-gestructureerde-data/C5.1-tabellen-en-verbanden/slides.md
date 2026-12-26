@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde da
 layout: cover
 ---
 
-# Waar bewaar je alle cijfers?
+# Databases: tabellen en hun verbanden
 
-Tabellen en hun verbanden
+Waar bewaar je alle cijfers?
 
 <!--
 Les C5.1. Vorige les in dit domein: C3.2 (representaties vergelijken). Volgende les: C5.2 (SELECT en WHERE).
@@ -44,13 +44,13 @@ Zeg erna: "Zo'n lijst is vandaag ons onderwerp. Ze heet ook wel een tabel."
 
 ---
 
-# Na deze unit kun je vragen stellen aan een database
+# Na deze unit stel je vragen aan databases
 Een database is een verzameling tabellen met gegevens.
 
-- C5.1: lezen hoe gegevens in tabellen staan
-- C5.2: een vraag stellen met SELECT en WHERE
-- C5.3: sorteren, tellen en groeperen
-- C5.4 tot en met C5.6: combineren, oefenen, uitwisselen
+- Vandaag: lezen wat in tabellen staat
+- Les 2: vragen met SELECT en WHERE
+- Les 3: sorteren, tellen en groeperen
+- Daarna: combineren, oefenen en uitwisselen
 
 <!--
 OVERZICHT (0:03 tot 0:04). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
@@ -140,9 +140,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: rij, kolom en primaire sleutel
-- Uitleggen: waarom aparte tabellen, in één zin
-- Opzoeken: wie en welk vak erbij hoort
+- Rij, kolom en primaire sleutel aanwijzen
+- Uitleggen waarom je aparte tabellen gebruikt
+- Opzoeken wie en welk vak erbij hoort
 
 </Stagger>
 
@@ -320,14 +320,16 @@ Heeft minder dan 80% het goed, doe dan eerst nog één cijfer samen (cijfer 6) v
 
 - Havo: opdracht 3, 4a tot en met 4c
 - Vwo: opdracht 3, 4a tot en met 4c, 5a, 5b
-- Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik. Klaar: opdracht 6
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
+
+Thuis havo: 4d. Thuis vwo: 5c. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
-De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
+De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
 Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3, 4a tot en met 4c en 5a, 5b (7 minuten).
 Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een computer nodig.
@@ -353,7 +355,7 @@ layout: end
 
 # Hoe vraag je dit aan de computer?
 
-Volgende les: SELECT en WHERE
+Volgende les: vragen stellen met SELECT en WHERE
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik: nu je weet hoe de gegevens erin staan, leer je ze met een korte zin op te vragen. Dat is SQL: C5.2.
