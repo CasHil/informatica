@@ -1,4 +1,4 @@
-# Antwoorden E1.9: Een app ontleden in lagen
+# Antwoorden E1.9: Een app ontleden: alle lagen samen
 
 ## Kaartjes (ontdekken)
 
@@ -33,7 +33,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-**a.** (T1) Fysieke laag (het touchscreen): je kunt het aanraken en het is stuk. Alleen de vinger werkt niet, de rest van de telefoon wel.
+**a.** (T1) Fysieke laag (het touchscreen): je kunt het aanraken en het is stuk. Alleen het aanraken werkt niet, de rest van de telefoon wel.
 
 **b.** (T1) Toepassingslaag (de berichten-app): andere apps werken, dus het besturingssysteem en de telefoon zijn in orde.
 
@@ -49,13 +49,13 @@ Veelgemaakte fouten:
 
 **b.** (T2) De toepassingslaag van de telefoon verandert (het chatvenster). Besturingssysteem en wifi-chip blijven hetzelfde; waarschijnlijk verandert ook de server als het bericht echt verwijderd moet worden.
 
-**c.** (I) De app-maker moet de app opnieuw bouwen (vertalen) voor het andere besturingssysteem en soms voor een andere processor. (I) De app-maker moet de app aanpassen en opnieuw bouwen voor het andere besturingssysteem, en soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde.
+**c.** (I) De oude versie is gemaakt voor het oude besturingssysteem. De logische laag is nu anders. De app-maker moet de app daarvoor aanpassen en opnieuw bouwen (vertalen), soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. De toepassingslaag van de telefoon verandert dus mee; de server blijft hetzelfde.
 
 ## Opdracht 5 (vwo)
 
 **a.** (T2) Voorbeeld voor een navigatie-app. Telefoon: toepassingslaag: kaartvenster; logische laag: besturingssysteem met locatiedienst; fysieke laag: gps-chip, scherm, wifi- of mobiele chip. Server: toepassingslaag: route-programma, kaartendatabase; logische laag: besturingssysteem; fysieke laag: netwerkkaart, schijven. Controleer dat elk onderdeel in de goede laag staat en dat er aan beide kanten onderdelen staan.
 
-**b.** (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Beide antwoorden zijn goed als de reden klopt. In deze les staat hij in de toepassingslaag.
+**b.** (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Elke keuze is goed als de reden klopt. In deze les staat hij in de toepassingslaag.
 
 **c.** (I) Met drie lagen kun je grof zeggen waar iets zit en wat er verandert. Voor het netwerk zijn ze te grof: transport en internet horen allebei bij de logische laag, dus je kunt ze niet uit elkaar houden.
 
@@ -63,7 +63,9 @@ Veelgemaakte fouten:
 
 ## Opdracht 6
 
-(I) Geen vast antwoord. Controleer: drie lagen, twee computers, minstens zes onderdelen in de juiste laag, en pijlen die omlaag, over het netwerk en omhoog lopen.
+**a.** (I) Geen vast antwoord. Controleer: drie lagen, twee computers, minstens zes onderdelen in de juiste laag, en pijlen die omlaag, over het netwerk en omhoog lopen.
+
+**b.** (I) Bijvoorbeeld: een opgeslagen kaart bekijken of een bericht typen. Het netwerk en de hele server doen dan niet mee. Later kan het misgaan: je bericht gaat pas dan weg, of de server heeft intussen nieuwere gegevens dan je telefoon. Twee mensen kunnen ook hetzelfde hebben veranderd; dan moet de app kiezen wat blijft. Zegt de leerling dat niets werkt zonder internet, vraag dan of de app nog opent en wat je dan ziet.
 
 ## Exit-ticket
 

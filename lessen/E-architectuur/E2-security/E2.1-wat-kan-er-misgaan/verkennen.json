@@ -3,14 +3,14 @@
     "component": "Gevallen",
     "slug": "drie-beveiligingsdoelen",
     "titel": "Drie eigenschappen van veilige gegevens",
-    "intro": "Hier staan zes gevallen waarin iets misging. Bedenk eerst zelf welke bij elkaar horen. Klik daarna op **Volgende**: de gevallen vallen in drie groepen, de groepen krijgen een naam en je ziet op welke laag het misging.",
+    "intro": "Welke van deze problemen horen bij elkaar? Je ziet zes dingen die misgingen. Bedenk groepen en klik dan op **Start**, daarna op **Volgende**.",
     "props": {
       "begin": 0
     },
     "stappen": 5,
     "opdrachten": [
       {
-        "vraag": "Kijk naar de zes gevallen. Verdeel ze in drie groepen en klik dan op **Volgende**.",
+        "vraag": "Kijk naar de zes gevallen. Verdeel ze in drie groepen en klik dan op **Start**.",
         "antwoord": "Drie soorten: iemand ziet iets wat geheim hoort te zijn, iets is veranderd en klopt niet meer, of iets werkt niet meer. Elke groep heeft twee gevallen."
       },
       {

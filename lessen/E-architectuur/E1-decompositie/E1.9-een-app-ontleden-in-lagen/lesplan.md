@@ -1,4 +1,4 @@
-# Lesplan E1.9: Een app ontleden in lagen
+# Lesplan E1.9: Een app ontleden: alle lagen samen
 
 Je tikt op je rooster en een tel later staat het er. Wat gebeurde er in die tel? Tweetallen leggen tien kaartjes op volgorde en ontdekken een patroon: het gaat omhoog en omlaag door de lagen, eerst op je telefoon, dan op de server en weer terug. Daarna ontleden de leerlingen zelf een app en zoeken ze bij een storing uit in welke laag het probleem zit.
 
@@ -10,8 +10,8 @@ Je tikt op je rooster en een tel later staat het er. Wat gebeurde er in die tel?
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.8 Het web: client, server en HTTP |
-| **Volgende les** | E2.1 Wat kan er misgaan? Bedreigingen |
+| **Vorige les** | E1.8 Hoe een website op je scherm komt |
+| **Volgende les** | E2.1 Digitale bedreigingen: wat kan er misgaan? |
 | **Voorkennis** | de drie lagen fysiek, logisch en toepassing (E1.1), het besturingssysteem (E1.4), vertalen naar machinecode (E1.5), pakketjes (E1.6), adressen, DNS en routers (E1.7), verzoek, antwoord en statuscode (E1.8), een functie die een andere functie aanroept en een antwoord terugkrijgt (D1.11) |
 
 Deze les gebruikt de drie lagen van E1.1. De vier netwerklagen van E1.6 passen erin: toepassing is de toepassingslaag, transport en internet zitten in het besturingssysteem (logisch), verbinding is wifi of kabel (fysiek). De database van een dienst zet je in de toepassingslaag (software van de dienst zelf) en de schijf in de fysieke laag. Andere bronnen delen de database soms anders in; zeg dat als een leerling ernaar vraagt.
@@ -68,19 +68,12 @@ Vraag daarna: "En de browser?" (toepassingslaag). En: "Een functie roept een and
 
 1. Slide 3: elk tweetal krijgt de tien [kaartjes](kaarten.md), door elkaar. "Je tikt op Morgen in de rooster-app. Leg de kaartjes op volgorde." 5 minuten. Zeg niets over lagen.
 2. Loop rond. Twijfel zit meestal bij de pakketjes en de server. Helpende vragen: "Wat moet eerst gebeuren?" en "Wie weet wat een rooster is?"
-3. Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 3: "Welke rij komt steeds terug?"
+3. Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 4: "Welke rij is nu al twee keer aan de beurt geweest?" (de rij van het besturingssysteem)
 4. Slide 5: een leerling zegt de ontdekking in eigen woorden: omhoog naar de app, omlaag, over het netwerk, omhoog en omlaag op de server, en terug.
 
 De goede volgorde: F, C, H, A, J, D, B, I, E, G.
 
-**Slide 9, 4 minuten.** Vraag eerst: "Praat de rooster-app rechtstreeks met de wifi-chip?" Klik dan:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Op de telefoon vraagt elke laag alleen de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip." |
-| 2 | "Op de server gaat het precies zo." |
-| 3 | "Tussen de twee computers gaan de pakketjes via routers. Een router heeft zelf ook lagen; die laten we weg." |
-| 4 | "Toch praat elke laag met dezelfde laag aan de overkant: de app met het server-programma in HTTP, het besturingssysteem met het besturingssysteem in IP-pakketjes." |
+**Slide 9, 4 minuten.** Vraag eerst: "Praat de rooster-app rechtstreeks met de wifi-chip?" Klik dan vier keer. De zinnen per klik staan in de notities.
 
 **Slide 11, 3 minuten.** De klas voorspelt per rij welke laag het is. Zeg hardop: "Zijn alle apps stuk, dan kijk ik onder de apps. Is één app stuk, dan kijk ik in die app. Wat werkt nog wel?"
 
@@ -92,12 +85,7 @@ De goede volgorde: F, C, H, A, J, D, B, I, E, G.
 2. "Wat regelt de software eronder?"
 3. "Wat kun je aanraken?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Bovenaan wat de gebruiker ziet: de rooster-app. Daaronder het besturingssysteem: dat regelt de tik en het netwerk. Onderaan wat je kunt aanraken: het touchscreen en de wifi-chip." |
-| 2 | "De server heeft ook drie lagen. Bovenaan het server-programma en de database met roosters. Daaronder een besturingssysteem. Onderaan een netwerkkaart en een schijf." |
-
-Zeg hardop: "De database zet ik in de toepassingslaag: hij hoort bij de dienst. De schijf waar de gegevens op staan, is fysiek."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -142,27 +130,27 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 3 | Waar zit de storing? (e extra) | in de les | in de les |
 | 4 | Wat verandert er? | in de les | extra |
 | 5 | Eigen app, de database, grenzen van drie lagen | extra | in de les, c en d huiswerk |
-| 6 | Ontleed een app die je zelf gebruikt | huiswerk | huiswerk |
+| 6 | Ontleed een app die je zelf gebruikt (b extra) | huiswerk | huiswerk |
 
-Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten.
+Moment 3 fout: samen opdracht 3a en 3b. Moment 4 fout: samen opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 16, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Noem een onderdeel per laag. (doel 1)
 2. Door welke lagen gaat een bericht? (doel 2)
 3. Eén app doet niets, de rest werkt. Welke laag? (doel 3)
 4. Welke les van E1 hielp je het meest?
 
-Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Het lesplan van E2.1 rekent daar niet op, dus houd er een paar minuten voor vrij.
+Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Doe dat bij slide 2 van E2.1, waar al twee vragen over de lagen staan.
 
 **Slide 17.** Vooruitblik op E2: elke laag en elke verbinding is een plek waar iets mis kan gaan.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** een app in lagen zetten, een reis volgen en een storing of wijziging aan een laag koppelen (opdracht 4).
-- **Vwo:** opdracht 5: een eigen app ontleden, een reden voor en tegen de indeling van de database, en wat drie lagen goed en slecht beschrijven (A2).
+- **Vwo:** opdracht 5: een eigen app ontleden, een reden voor elke plek van de database, en wat drie lagen goed en slecht beschrijven (A2).
 - **Sneller klaar:** opdracht 1d of 3e.
 - **Meer steun nodig:** laat de leerling bij opdracht 1 slide 4 erbij houden als geheugensteun.
 
@@ -180,8 +168,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md), en het [werkblad](werkblad.md): één per leerling.
 - De [kaartjes](kaarten.md): één set van tien per tweetal, geknipt en geschud.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Computers zijn niet nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Computers zijn niet nodig.
 - Slide 4, 7, 9 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - rooster.example.nl hoort bij het voorbeelddomein example.nl (RFC 2606). Echte apps gebruiken meestal https en soms andere afspraken dan GET; dat laat de les weg. Versleuteling komt in E2.2.

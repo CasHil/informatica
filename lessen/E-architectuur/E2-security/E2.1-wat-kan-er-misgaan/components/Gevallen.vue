@@ -26,7 +26,7 @@ interface Kaart { tekst: string; eig: Eig; laag: Laag; volg: number; leeg?: bool
 /** `volg` is de plek in het eerste, door elkaar gegooide beeld (0 tot en met 5). */
 const kaarten: Kaart[] = [
   { tekst: 'Een vinder leest de klaslijst op een usb-stick', eig: 0, laag: 2, volg: 4 },
-  { tekst: 'Een vreemde ziet op open wifi de sites van Noor', eig: 0, laag: 1, volg: 1 },
+  { tekst: 'Op open wifi ziet een vreemde Noors sites', eig: 0, laag: 1, volg: 1 },
   { tekst: 'Een 4 wordt een 8 in het cijferprogramma', eig: 1, laag: 0, volg: 3 },
   { tekst: 'Een trui kost 1 euro in plaats van 49', eig: 1, laag: 0, volg: 0 },
   { tekst: 'Na een lekkage werkt de server niet meer', eig: 2, laag: 2, volg: 2 },
@@ -48,8 +48,8 @@ const { $clicks } = useSlideContext()
 const stadium = computed(() => Math.min(5, props.begin + ($clicks.value ?? 0)))
 
 const KAART_H = 52
-const KOP_H = 62
-const RIJ_H = 110
+const KOP_H = 56
+const RIJ_H = 116
 
 /** Hoeveelste kaart binnen hetzelfde vak (twee kaartjes delen één vak). */
 function binnenVak(k: Kaart, vak: (x: Kaart) => string) {
