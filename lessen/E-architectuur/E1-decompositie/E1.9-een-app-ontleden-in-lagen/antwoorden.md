@@ -49,13 +49,13 @@ Veelgemaakte fouten:
 
 **b.** (T2) De toepassingslaag van de telefoon verandert (het chatvenster). Besturingssysteem en wifi-chip blijven hetzelfde; waarschijnlijk verandert ook de server als het bericht echt verwijderd moet worden.
 
-**c.** (I) De logische laag is anders: een ander besturingssysteem. De app-maker moet de app daarvoor aanpassen en opnieuw bouwen (vertalen), soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. De toepassingslaag van de telefoon verandert dus mee; de server blijft hetzelfde.
+**c.** (I) De oude versie is gemaakt voor het oude besturingssysteem. De logische laag is nu anders. De app-maker moet de app daarvoor aanpassen en opnieuw bouwen (vertalen), soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. De toepassingslaag van de telefoon verandert dus mee; de server blijft hetzelfde.
 
 ## Opdracht 5 (vwo)
 
 **a.** (T2) Voorbeeld voor een navigatie-app. Telefoon: toepassingslaag: kaartvenster; logische laag: besturingssysteem met locatiedienst; fysieke laag: gps-chip, scherm, wifi- of mobiele chip. Server: toepassingslaag: route-programma, kaartendatabase; logische laag: besturingssysteem; fysieke laag: netwerkkaart, schijven. Controleer dat elk onderdeel in de goede laag staat en dat er aan beide kanten onderdelen staan.
 
-**b.** (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Beide antwoorden zijn goed als de reden klopt. In deze les staat hij in de toepassingslaag.
+**b.** (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Elke keuze is goed als de reden klopt. In deze les staat hij in de toepassingslaag.
 
 **c.** (I) Met drie lagen kun je grof zeggen waar iets zit en wat er verandert. Voor het netwerk zijn ze te grof: transport en internet horen allebei bij de logische laag, dus je kunt ze niet uit elkaar houden.
 

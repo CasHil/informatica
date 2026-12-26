@@ -64,7 +64,7 @@ const zinnen = [
   'Drie lagen op de telefoon, drie lagen op de server, en het netwerk ertussen.',
   'De telefoon: elk onderdeel heeft één taak in één laag.',
   'De server heeft ook drie lagen, met andere onderdelen.',
-  'Binnen de telefoon vraagt elke laag alleen aan de laag eronder. Het antwoord gaat omhoog.',
+  'Binnen de telefoon praat elke laag alleen met de laag er direct onder of boven.',
   'Op de server werkt het net zo: vragen omlaag, antwoorden omhoog.',
   'Tussen de twee computers reizen de pakketjes als signalen via kabels, radio en routers.',
   'Toch praat elke laag in gedachten met dezelfde laag aan de overkant.',

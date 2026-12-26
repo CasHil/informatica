@@ -58,7 +58,7 @@ clicks: 10
 
 <!--
 ONTDEKKEN (0:08 tot 0:12). Bij elke klik hoort één stap. De klas controleert de eigen volgorde: hoeveel kaartjes lagen goed?
-Na klik 3 vraag ik al: "Wat valt op aan de kleuren? Welke rij komt steeds terug?" Na klik 10: "Wat hebben alle stappen gemeen?"
+Na klik 4 vraag ik al: "Wat valt op aan de kleuren? Welke rij is nu al twee keer aan de beurt geweest?" (de rij van het besturingssysteem) Na klik 10: "Wat hebben alle stappen gemeen?"
 Verwacht: de tik gaat eerst omhoog (scherm, besturingssysteem, app). Dan gaat het verzoek omlaag (app, besturingssysteem, wifi-chip), dan over het netwerk, dan op de server weer omhoog en omlaag, en het antwoord gaat dezelfde weg terug. Niets slaat een rij over.
 Opmerking: in een echte app is het verzoek versleuteld (https). Dat is E2.2; nu gaat het om de onderdelen.
 -->
@@ -106,7 +106,8 @@ clicks: 2
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een onderdeel (component) heeft één taak in één laag. Ik denk hardop bij de ontleedkaart van de rooster-app.
 Klik 1, telefoon: "Ik begin bij wat de gebruiker ziet: de rooster-app, toepassingslaag, die toont het rooster. Daaronder het besturingssysteem, logische laag: regelt de tik en het netwerk. Onderaan wat je kunt aanraken: het touchscreen en de wifi-chip."
 Klik 2, server: "De server heeft ook drie lagen. Bovenin het server-programma en de database met de roosters, daaronder een besturingssysteem, onderaan een netwerkkaart en een schijf."
-Keuze die ik hardop maak: de database zit in de toepassingslaag, want hij hoort bij de dienst zelf; de schijf waar de gegevens echt staan is fysiek.
+Vóór klik 2: "Iedereen schrijft eerst op wat er in de drie lagen van de server zit. Daarna klik ik en kijken ze na."
+Ik zet de database in de toepassingslaag. Vwo zoekt straks uit of het ook anders kan. De schijf waar de gegevens echt staan is fysiek.
 Ik laat niet alle onderdelen zien (processor, werkgeheugen), want die zitten in elk apparaat. Ik noem ze wel kort.
 -->
 
@@ -122,6 +123,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17). Doel 1. Goed: D, de schijf: je kunt hem aanraken.
 Wie A kiest, ziet de database als iets "fysieks" omdat er gegevens in staan: de database is software, de schijf het ding. Wie B of C kiest, kijkt naar een programma: programma's zijn logisch of toepassing.
 Heeft minder dan 80% het goed, dan speel ik slide 7, klik 2, nog eens af. De klas zegt dan bij elk onderdeel: "Kan ik het aanraken?"
+Controlevraag, duim omhoog of omlaag (moment 1b): "Is de hele telefoon één onderdeel?" (nee)
 -->
 
 ---
@@ -134,7 +136,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? De klas voorspelt eerst: "Praat de rooster-app rechtstreeks met de wifi-chip?" De klas let op wie met wie praat. Na klik 2 verklaart een leerling waarom de app de wifi-chip niet zelf bedient.
-Klik 1: "Op de telefoon vraagt elke laag alleen aan de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Het antwoord gaat omhoog." Klik 2: "Op de server precies zo."
+Klik 1: "Op de telefoon praat elke laag alleen met zijn buren. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Niemand slaat een laag over." Klik 2: "Op de server werkt het net zo."
 Klik 3: "Tussen de twee computers reizen de pakketjes als signalen over kabels en radio, via routers. Een router is zelf ook een computer met lagen; die laten we nu weg." Klik 4: "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP (de laag toepassing uit E1.6), het besturingssysteem met het besturingssysteem in IP-pakketjes (de laag internet). Dat zijn de afspraken van E1.7 en E1.8."
 Nog niet: meer lagen of namen van protocollen.
 -->
@@ -151,6 +153,7 @@ clicks: 1
 CONTROLE 2 (0:21 tot 0:22). Doel 2. Goed: B. De app praat alleen met het besturingssysteem, dat de wifi-chip bedient.
 Wie A kiest, slaat een laag over: een app kent geen chips. Wie C kiest, haalt de server en de telefoon door elkaar. Wie D kiest, ziet het scherm als doorgever: het scherm is invoer en uitvoer.
 Heeft minder dan 80% het goed, dan speel ik slide 9, klik 1, nog eens af en teken ik pijlen op het bord, laag voor laag.
+Controlevraag, duim omhoog of omlaag (moment 2b): "Is transport een van onze drie lagen?" (nee)
 -->
 
 ---
@@ -237,7 +240,7 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1c klassikaal en noem ik het
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal en kort ik de tijd in.
 Ik zeg wat er op de slide staat en wijs de timer aan.
 Alles kan op papier. Opdracht 6 (thuis) heeft niets nodig.
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
+Moment 3 fout: samen opdracht 3a en 3b. Moment 4 fout: samen opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
 Ik let op de tijd: na 12 minuten stop ik, ook als opdracht 4 of 5 niet af is. Wat niet af is, is huiswerk.
 -->
 
@@ -251,7 +254,7 @@ Ik let op de tijd: na 12 minuten stop ik, ook als opdracht 4 of 5 niet af is. Wa
 4. Welke eerdere les hielp het meest?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Bijvoorbeeld chatvenster (toepassing), besturingssysteem (logisch), wifi-chip (fysiek). (doel 1) 2. Omlaag op de telefoon (toepassing, logisch, fysiek), over het netwerk, omhoog en omlaag op de server, en het bericht gaat verder naar de telefoon van de ander. (doel 2) 3. De toepassingslaag, de app zelf (doel 3). 4. Vrije keuze, met reden: dit is een terugblik op E1 en laat zien welke les nog een extra ronde nodig heeft.
 Na de les noteer ik per antwoord het percentage. Is bij vraag 2 of 3 minder dan 80% goed, dan besteed ik daar aan het begin van E2.1 kort aandacht aan, met één mondelinge vraag over de lagen.
 -->
@@ -265,5 +268,5 @@ layout: end
 Volgende les: wat kan er misgaan?
 
 <!--
-AFSLUITING (0:50). Terugblik op E1: processor en geheugen, besturingssysteem, vertalen, pakketjes, adressen, het web, en nu alles in lagen. Vooruitblik op E2: elke laag en elke verbinding is een plek waar iets mis kan gaan. E2.1 gaat over bedreigingen.
+AFSLUITING (0:49 tot 0:50). Terugblik op E1: processor en geheugen, besturingssysteem, vertalen, pakketjes, adressen, het web, en nu alles in lagen. Vooruitblik op E2: elke laag en elke verbinding is een plek waar iets mis kan gaan. E2.1 gaat over bedreigingen.
 -->

@@ -70,7 +70,7 @@ Schrijf bij elke verandering op je blad welke laag verandert en welke lagen hetz
 
 **b.** De app-maker voegt een knop Verwijderen toe aan het chatvenster.
 
-**c.** Noor koopt een telefoon met een ander besturingssysteem. Wat moet de app-maker doen? Waarom?
+**c.** Noor koopt een telefoon met een ander besturingssysteem. Haar oude versie van de app werkt daar niet op. Waarom niet? Wat moet de app-maker doen?
 
 ## Opdracht 5: denk verder (vwo)
 
@@ -78,7 +78,7 @@ Werk op een los blad.
 
 **a.** Kies een app: een navigatie-app, een muziekdienst of de rooster-app van school. Maak een ontleedkaart met drie lagen voor de telefoon en voor de server. Noem in elke cel minstens één onderdeel.
 
-**b.** Zet je de database met berichten in de logische laag of in de toepassingslaag? Geef een reden voor en een reden tegen.
+**b.** In de les staat de database in de toepassingslaag. Iemand anders zet hem in de logische laag. Geef voor allebei een reden. Wat kies jij?
 
 **c.** Het netwerk heeft vier lagen: toepassing, transport, internet en verbinding. Wat kun je met de drie lagen van deze les goed beschrijven, en wat niet?
 
@@ -95,12 +95,12 @@ Werk op een los blad.
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Vraag bij elk woord eerst: kun je het aanraken?
-- **Opdracht 1, hint 2.** Kun je het aanraken, dan is het fysiek. Het chatvenster hoort bij de app zelf.
-- **Opdracht 2, hint 1.** Een app praat niet zelf met een chip. Wie zit ertussen?
+- **Opdracht 1, hint 2.** Kun je het niet aanraken? Vraag dan: doet het iets voor Noor, of voor de apps?
+- **Opdracht 2, hint 1.** Kijk naar de drie lagen. Aan welke laag vraagt een app iets?
 - **Opdracht 2, hint 2.** In zin 1 vraagt de app iets aan de laag eronder.
 - **Opdracht 3, hint 1.** Kijk eerst wat nog wel werkt: één app, alle apps of niets?
-- **Opdracht 3, hint 2.** Werkt maar één app niet, zoek dan in die app. Werken alle apps niet, zoek dan eronder.
-- **Opdracht 3, hint 3.** Bij 3e: in E1.8 zag je dat een code met een 5 vooraan iets zegt over de server.
+- **Opdracht 3, hint 2.** Werkt iets in geen enkele app? Bedenk wat al die apps samen gebruiken.
+- **Opdracht 3, hint 3.** Bij 3e: wat zei het eerste cijfer van een statuscode ook alweer (E1.8)?
 - **Opdracht 4, hint 1.** Wat koopt of bouwt iemand hier: een ding, het besturingssysteem of de app?
 - **Opdracht 4, hint 2.** Bij 4c: aan welk onderdeel vraagt de app alles?
 - **Opdracht 5, hint 1.** Begin met wat je op het scherm ziet. Vraag daarna wat eronder zit.

@@ -68,7 +68,7 @@ Vraag daarna: "En de browser?" (toepassingslaag). En: "Een functie roept een and
 
 1. Slide 3: elk tweetal krijgt de tien [kaartjes](kaarten.md), door elkaar. "Je tikt op Morgen in de rooster-app. Leg de kaartjes op volgorde." 5 minuten. Zeg niets over lagen.
 2. Loop rond. Twijfel zit meestal bij de pakketjes en de server. Helpende vragen: "Wat moet eerst gebeuren?" en "Wie weet wat een rooster is?"
-3. Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 3: "Welke rij komt steeds terug?"
+3. Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 4: "Welke rij is nu al twee keer aan de beurt geweest?" (de rij van het besturingssysteem)
 4. Slide 5: een leerling zegt de ontdekking in eigen woorden: omhoog naar de app, omlaag, over het netwerk, omhoog en omlaag op de server, en terug.
 
 De goede volgorde: F, C, H, A, J, D, B, I, E, G.
@@ -132,25 +132,25 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 5 | Eigen app, de database, grenzen van drie lagen | extra | in de les, c en d huiswerk |
 | 6 | Ontleed een app die je zelf gebruikt (b extra) | huiswerk | huiswerk |
 
-Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten.
+Moment 3 fout: samen opdracht 3a en 3b. Moment 4 fout: samen opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 16, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Noem een onderdeel per laag. (doel 1)
 2. Door welke lagen gaat een bericht? (doel 2)
 3. Eén app doet niets, de rest werkt. Welke laag? (doel 3)
 4. Welke les van E1 hielp je het meest?
 
-Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Het lesplan van E2.1 rekent daar niet op, dus houd er een paar minuten voor vrij.
+Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Doe dat bij slide 2 van E2.1, waar al twee vragen over de lagen staan.
 
 **Slide 17.** Vooruitblik op E2: elke laag en elke verbinding is een plek waar iets mis kan gaan.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** een app in lagen zetten, een reis volgen en een storing of wijziging aan een laag koppelen (opdracht 4).
-- **Vwo:** opdracht 5: een eigen app ontleden, een reden voor en tegen de indeling van de database, en wat drie lagen goed en slecht beschrijven (A2).
+- **Vwo:** opdracht 5: een eigen app ontleden, een reden voor elke plek van de database, en wat drie lagen goed en slecht beschrijven (A2).
 - **Sneller klaar:** opdracht 1d of 3e.
 - **Meer steun nodig:** laat de leerling bij opdracht 1 slide 4 erbij houden als geheugensteun.
 
