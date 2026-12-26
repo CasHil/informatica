@@ -12,7 +12,7 @@ Dit zijn 24 bits:
 
 `000111110001110101010010`
 
-**a.** Bedenk een korter schrift en schrijf de bits daarin op. Je tafelgenoot moet ze kunnen terugzetten naar de 24 bits.
+**a.** Bedenk een kortere schrijfwijze en schrijf de bits zo op. Je tafelgenoot moet ze kunnen terugzetten naar de 24 bits.
 
 ................................................................................
 
@@ -23,6 +23,8 @@ Dit zijn 24 bits:
 **c.** Je schrijft elk groepje van vier bits als gewoon getal en zet de getallen zonder spaties achter elkaar. Wat gaat er mis?
 
 ................................................................................
+
+<div style="page-break-before: always"></div>
 
 ## Opdracht 2: omzetten naar hex
 
@@ -49,7 +51,9 @@ Groepjes: ........ en ........  Hex: ........
 Schrijf je tussenstappen op. Controleer elk antwoord door terug te rekenen.
 
 - Havo: maak a1 tot en met a3, b1 en b2, c2 en c3, d1 en d2.
-- Vwo: maak c en d helemaal.
+- Vwo: maak d in de les en c thuis.
+
+Van hex naar decimaal: het linkse teken telt 16 keer. 3F = 3 × 16 + 15 = 63.
 
 **a.** Zet om naar hex:
 
@@ -110,6 +114,8 @@ Reken eerst zelf. Gebruik Python daarna om te controleren.
 
 **a.** Voorspel wat dit programma print. Draai het daarna.
 
+`hex()` maakt van een getal een tekst in hex. Python zet er `0x` voor, zoals `0b` bij binair.
+
 ```python
 print(hex(200))
 print(int("C8", 16))
@@ -147,7 +153,7 @@ print(kleurcode(31, 29, 82))
 
 ................................................................................
 
-**c.** Zou dat ook lukken met groepjes van 3 bits, of van 5 bits? Leg uit.
+**c.** Past een byte ook precies in groepjes van 3 bits, of van 5 bits? Leg uit.
 
 ................................................................................
 

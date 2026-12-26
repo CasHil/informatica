@@ -13,7 +13,8 @@ Kan het korter dan nullen en enen?
 
 <!--
 Les C4.2. Vorige les: tellen met twee cijfers (C4.1). Volgende les: negatieve getallen en kommagetallen (C4.3).
-Klaarleggen: wisbordjes en stiften, werkblad C4.2 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad C4.2 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 16).
 Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswerk.
 -->
 
@@ -49,18 +50,18 @@ Dit zijn drie bytes. Ik verklap niet wat ze betekenen: dat komt aan het eind van
 
 ---
 
-# Verzin een korter schrift
+# Verzin een kortere schrijfwijze
 
 - Opdracht 1a: schrijf de bits korter
 - Verzin zo nodig eigen tekens
 - Je tafelgenoot zet het terug in bits
-- Wie heeft het kortste schrift?
+- Wie heeft de kortste schrijfwijze?
 
 <Timer :minuten="3" />
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Werkblad opdracht 1, in tweetallen, op papier. Ik loop rond en luister naar wat ze verzinnen.
-Wat ik verwacht: groepjes van drie of vier met een eigen teken, of de bits per byte als gewoon getal (31 29 82). Dat laatste is een goed kortschrift. Vraag erbij: "Kun je 82 terugzetten naar bits zonder te rekenen?" Nee, dat is rekenwerk uit C4.1. Is er een schrift waarbij je het terug ziet?
+Wat ik verwacht: groepjes van drie of vier met een eigen teken, of de bits per byte als gewoon getal (31 29 82). Dat laatste is een goede korte schrijfwijze. Vraag erbij: "Kun je 82 terugzetten naar bits zonder te rekenen?" Nee, dat is rekenwerk uit C4.1. Is er een schrijfwijze waarbij je het terugziet?
 Vragen die helpen: "Hoe groot is je groepje?", "Hoeveel verschillende groepjes bestaan er? Heb je genoeg tekens?", "Waar gaat het mis als een getal uit twee cijfers bestaat?"
 Na drie minuten, ook als niet iedereen klaar is, naar de volgende slide.
 -->
@@ -69,12 +70,13 @@ Na drie minuten, ook als niet iedereen klaar is, naar de volgende slide.
 clicks: 4
 ---
 
-# Welk kort schrift hebben jullie bedacht?
+# Welke korte schrijfwijze hebben jullie bedacht?
 
 <Nibbles modus="ontdek" bits="000111110001110101010010" />
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst de klas laten zeggen wat ze zouden doen, dan klikken. Ik gebruik hun ideeën: "Wie had groepjes van vier?"
+Bespreek 1b bij klik 1 en 1c bij klik 2. Schrijven hoeft niet.
 Ik zeg waarop de klas let: de lengte van het resultaat en of je het kunt terugzetten. Een leerling verklaart waarom vier bits.
 Klik 1: groepjes van vier. Waarom vier? Omdat er maar 16 verschillende groepjes bestaan, en dat zijn precies 16 tekens die je nodig hebt. Bij groepjes van twee heb je nog lange rijen, bij groepjes van acht zijn het er 256 tekens.
 Klik 2: elk groepje als gewoon getal: 1, 15, 1, 13, 5, 2. Vraag: "Wat gaat er mis als ik ze achter elkaar schrijf: 11511352?" Je kunt niet meer zien waar een groepje ophoudt.
@@ -87,7 +89,7 @@ layout: statement
 build: words
 ---
 
-# Dit schrift heet <Marker>hexadecimaal</Marker>
+# Deze schrijfwijze heet <Marker>hexadecimaal</Marker>
 
 Kort zeg je hex. De tekens: 0–9 en A–F.
 
@@ -112,7 +114,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze volgen na het ontdekken: de leerlingen hebben het kortschrift dan zelf gevonden.
+DOELEN (0:12 tot 0:13). Ze volgen na het ontdekken: de leerlingen hebben de korte schrijfwijze dan zelf gevonden.
 Waarom dit ertoe doet: hex is de schrijfwijze van de informatica voor wat in een computer zit. Kleurcodes, adressen en bestanden in de volgende lessen laten je hex zien. Wie het niet leest, ziet alleen een muur van tekens. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 9 en 11, doel 2 op slide 14 en 16, doel 3 op slide 16 en in het exit-ticket.
 -->
@@ -142,6 +144,7 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1 en 2. Wisbordjes, tegelijk omhoog. Daarna klikken: A is 10, B is 11, C is 12, D is 13, E is 14.
+Weet je het meteen? "Kan dit ook met groepjes van 5 bits? Hoeveel tekens heb je dan nodig?" (32)
 Wie 5 kiest, telt de letters (E is de vijfde) en vergeet dat A bij 10 begint. Wie 13 kiest, begint een te vroeg met tellen. Wie 15 kiest, haalt E door elkaar met F.
 Minder dan 80% goed: terug naar slide 8, klik 2, en laat de klas hardop van A tot F tellen vanaf tien.
 -->
@@ -269,8 +272,8 @@ Minder dan 80% goed bij controle 6 of 7: samen nog één voorbeeld op het bord (
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 3, 4a. Thuis: 4b–d, 5ab
-- Vwo: 3cd, 4a, 4c, 6a
-- Thuis vwo: 4b, 4d, 5, 6b–e
+- Vwo: 3d, 4c, 6a, 6c
+- Thuis vwo: 3c, 4abd, 5, 6bde
 - Eerst 2 minuten alleen. Daarna: buur
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -284,7 +287,7 @@ Klaar? Opdracht 7, of 5 op de computer.
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 en 7 goed gingen.
 Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, of 5 op de computer).
-Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Wie een controlevraag fout had, doet eerst de havo-route. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk, en wat niet af is ook. Computer opstarten kost te veel van deze acht minuten.
 -->
 

@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-**a.** (T2) Er is niet één goed antwoord. Een goed schrift heeft groepjes van vaste lengte en één teken per groepje. In de les komen groepjes van vier: `0001 1111 0001 1101 0101 0010` wordt `1F1D52`. Groepjes van twee of drie werken ook, maar geven een langere reeks. De bytes als gewone getallen (31 29 82) is ook korter, maar terugzetten naar bits kost rekenwerk.
+**a.** (T2) Er is niet één goed antwoord. Een goede schrijfwijze heeft groepjes van vaste lengte en één teken per groepje. In de les komen groepjes van vier: `0001 1111 0001 1101 0101 0010` wordt `1F1D52`. Groepjes van twee of drie werken ook, maar geven een langere reeks. De bytes als gewone getallen (31 29 82) is ook korter, maar terugzetten naar bits kost rekenwerk.
 
 **b.** (R) 16, want 2 ** 4 = 16.
 

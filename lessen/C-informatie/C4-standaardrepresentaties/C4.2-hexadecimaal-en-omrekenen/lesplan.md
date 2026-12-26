@@ -1,6 +1,6 @@
 # Lesplan C4.2: Hexadecimale getallen en omrekenen
 
-Schrijf 24 nullen en enen over, binnen dertig seconden. Bijna iedereen maakt een fout. De leerlingen verzinnen daarom zelf een korter schrift en komen erachter waarom groepjes van vier zo handig zijn. Dat schrift bestaat al: hexadecimaal. Ze zetten bytes om naar twee tekens en terug, en zien aan het eind dat de kleurcode van een website gewoon drie bytes is.
+Schrijf 24 nullen en enen over, binnen dertig seconden. Bijna iedereen maakt een fout. De leerlingen verzinnen daarom zelf een kortere schrijfwijze en komen erachter waarom groepjes van vier zo handig zijn. Die schrijfwijze bestaat al: hexadecimaal. Ze zetten bytes om naar twee tekens en terug, en zien aan het eind dat de kleurcode van een website gewoon drie bytes is.
 
 | | |
 | --- | --- |
@@ -31,7 +31,7 @@ Kleuren zijn hier alleen een context om hex te oefenen. Hoe een scherm kleuren m
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over 1111 | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot 6 | 24 bits overschrijven, een korter schrift laten bedenken | Schrijft over, bedenkt een schrift |
+| 0:03 | Ontdekken | 3 tot 6 | 24 bits overschrijven, een kortere schrijfwijze laten bedenken | Schrijft over, bedenkt een schrijfwijze |
 | 0:12 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg: zestien tekens | 8 en 9 | Toont de tekens, wisbordvraag | Schrijft een letter op |
 | 0:17 | Voordoen: bits naar hex | 10 en 11 | Zet 10111100 om, wisbordvraag | Zegt de drie vragen mee |
@@ -70,7 +70,7 @@ Vraag daarna mondeling: "Hoeveel groepjes van vier bits bestaan er?" (16) en "Wa
 
 1. Slide 3, 2 minuten: de klas schrijft de 24 bits in 30 seconden over. Tafelgenoten controleren elkaar: hoeveel fouten?
 2. Slide 4, 3 minuten: tweetallen maken werkblad opdracht 1a. Verwacht groepjes met een eigen teken, of bytes als gewone getallen (31 29 82).
-3. Slide 5, 3 minuten: laat eerst zeggen wat ze bedachten. Klik dan: groepjes van vier, elk groepje als getal, de getallen van 10 en meer hebben twee cijfers, dan één teken per groepje.
+3. Slide 5, 3 minuten: laat eerst zeggen wat ze bedachten. Klik dan: groepjes van vier, elk groepje als getal, de getallen van 10 en meer hebben twee cijfers, dan één teken per groepje. Bespreek 1b bij klik 1 en 1c bij klik 2. Schrijven hoeft niet.
 4. Slide 6, 1 minuut: geef de naam hexadecimaal, kort hex. Zeg erbij: "Het is hetzelfde getal, alleen korter geschreven."
 
 Helpende vragen: "Waarom vier bits?" en "Wat gaat er mis bij 11511352?"
@@ -129,13 +129,13 @@ Wat een fout antwoord betekent:
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 3 | Omzetten | de nummers op het werkblad | c en d helemaal |
-| 4 | Kleurcodes lezen | a in de les, de rest thuis | a en c in de les, b en d thuis |
+| 3 | Omzetten | de nummers op het werkblad | d in de les, c thuis |
+| 4 | Kleurcodes lezen | a in de les, de rest thuis | c in de les, a, b en d thuis |
 | 5 | Controleer met Python | a en b thuis | thuis, ook c |
-| 6 | Waarom zestien? | | a in de les, de rest thuis |
+| 6 | Waarom zestien? | | a en c in de les, de rest thuis |
 | 7 | Hex in het wild | extra | extra |
 
-Huiswerk havo: 4b tot en met d, 5a en 5b, ongeveer 12 minuten. Huiswerk vwo: 4b, 4d, 5 en 6b tot en met e, ongeveer 25 minuten. Wat niet af is, hoort erbij. Zonder computer: schrijf bij 5 de voorspelling en de functie op papier. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op omgedraaide tekens en weggelaten nullen vooraan.
+Huiswerk havo: 4b tot en met d, 5a en 5b, ongeveer 12 minuten. Huiswerk vwo: 3c, 4a, 4b, 4d, 5, 6b, 6d en 6e, ongeveer 25 minuten. Wie een controlevraag fout had, doet eerst de havo-route. Wat niet af is, hoort erbij. Zonder computer: schrijf bij 5 de voorspelling en de functie op papier. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op omgedraaide tekens en weggelaten nullen vooraan.
 
 ## Afsluiting (exit-ticket)
 
@@ -171,7 +171,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print dubbelzijdig. Opdracht 1 ligt boven; de leerlingen draaien het blad pas om bij opdracht 2 (slide 16).
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Slide 15 is interactief: je typt een kleurcode. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Python (bijvoorbeeld Thonny) voor opdracht 5, thuis.
