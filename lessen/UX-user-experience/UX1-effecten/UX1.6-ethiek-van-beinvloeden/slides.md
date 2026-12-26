@@ -188,7 +188,7 @@ Toets 3 is de uitweg: is nee zeggen even makkelijk?
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: de drie toetsen samen geven een oordeel. Toets 3 is bekend uit F3.3 ("Kan ik nee zeggen zonder nadeel?") en uit de grensvraag van UX1.4 (even makkelijk nee als ja), nu als ontwerptoets.
 Klik 1: nul zakken, overtuigen (de teller met je echte dagen). Klik 2: één zakt, wegen: hier is het een dilemma uit F3.3, met voor en tegen. Klik 3: twee of drie zakken, manipuleren, ook als het doel goed klinkt (de kleine Nee-knop bij een herinnering).
 Ik zeg erbij: "Dit is een hulpmiddel, geen natuurwet. Het telt toetsen, het weegt ze niet. Bij één zakkende toets die erg zwaar is, kun je ook al manipuleren. Bijvoorbeeld: de knop is zichtbaar en je kunt terug, maar het ontwerp laat je iets doen wat je echt niet wilt."
-Wat er niet bij komt: wetten tegen misleiding. UX1.4 noemde artikel 25 van de Digital Services Act al; vraagt een leerling ernaar: de wet geldt alleen voor onlineplatforms en geeft geen toetsen, jouw toetsen gaan over wat jij als ontwerper verantwoordt.
+Wat er niet bij komt: wetten tegen misleiding. UX1.4 noemde de Digital Services Act al; vraagt een leerling ernaar: de wet geldt alleen voor onlineplatforms en geeft geen toetsen, jouw toetsen gaan over wat jij als ontwerper verantwoordt.
 -->
 
 ---

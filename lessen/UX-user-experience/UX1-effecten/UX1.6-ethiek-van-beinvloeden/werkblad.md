@@ -115,6 +115,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Begin bij toets 3: hoe zeg je hier nee?
 - **Opdracht 3, hint 2.** Vraag bij b: wie heeft de reeks bedacht, en wat wilde jij?
 - **Opdracht 4, hint 1.** Hoe makkelijk was aanmelden? Vergelijk dat met weggaan.
-- **Opdracht 5, hint 1.** Wie kiest het tijdstip van 23:00?
+- **Opdracht 5, hint 1.** Loop de drie toetsen langs. Bij welke twijfel je het meest?
 - **Opdracht 6, hint 1.** Kies iets kleins, zoals een rood bolletje, en doe de toetsen in volgorde.
 - **Opdracht 7, hint 1.** Kijk welke vraag geen van de drie toetsen stelt.

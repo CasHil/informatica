@@ -189,4 +189,4 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 - Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Er zijn geen echte merken of personen gebruikt.
 - De drie toetsen zijn een didactisch hulpmiddel, geen erkend model uit de ethiek of de wet. De hardoptoets ligt dicht bij de publiciteitstoets uit de ethiek; die naam noem je niet. Het woord "paternalisme" staat alleen in de notities van slide 15.
-- De lenzen komen uit F3.3. Over wetgeving zegt deze les niets; UX1.4 noemt artikel 25 van de Digital Services Act. Zeg niet als feit hoeveel mensen een vooraf aangevinkt vakje laten staan.
+- De lenzen komen uit F3.3. Over wetgeving zegt deze les niets; UX1.4 noemt de Digital Services Act. Zeg niet als feit hoeveel mensen een vooraf aangevinkt vakje laten staan.
