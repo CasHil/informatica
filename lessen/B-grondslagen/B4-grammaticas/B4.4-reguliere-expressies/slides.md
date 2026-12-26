@@ -12,8 +12,8 @@ layout: cover
 Kun jij mijn geheime regel raden?
 
 <!--
-Les B4.4. Vorige les: syntaxdiagrammen en BNF (B4.3). Volgende les: B4.5 (alleen vwo).
-Klaarleggen: wisbordjes en stiften, werkblad B4.4 (één per leerling), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
+Les B4.4. Vorige les: een grammatica opschrijven, syntaxdiagram en BNF (B4.3). Volgende les: B4.5 (alleen vwo).
+Klaarleggen: wisbordjes en stiften, werkblad B4.4 (één per leerling, pas uitdelen bij slide 16), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
 B4.3 kondigde deze les aan als "een patroon zoeken in tekst". Vandaag controleren we alleen of een heel woord bij een patroon past; zoeken binnen een langere tekst laat ik weg.
 Belofte uit B4.3: kon een deel van de klas op het exit-ticket de BNF van een lus niet schrijven, dan loop ik dat antwoord in de eerste minuut na op het bord (zie lesplan).
 -->
@@ -361,7 +361,7 @@ Schrijf één patroon dat bij alle goede woorden past en bij geen enkel fout woo
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Een Nederlandse postcode heeft vier cijfers (het eerste is geen 0), dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
+BEGELEIDE INOEFENING (0:31 tot 0:36). Deel nu het werkblad uit, opdracht 1. Een Nederlandse postcode heeft vier cijfers (het eerste is geen 0), dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
 Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen of [A-Z][A-Z] past bij AB (ja), ABC (nee) en ab (nee), en het patroon aanpassen zodat ook A past: [A-Z][A-Z]?.
 Ik doe 1c: het eerste deel. "Eerste cijfer: niet nul, dus [1-9]. Eén teken uit de rij, één keer." Klik 1.
 Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen het heeft aangepakt. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie met het vraagteken erachter: de spatie mag er zijn of niet.
@@ -377,7 +377,7 @@ Wie het patroon meteen heeft: "In het echt bestaan SA, SD en SS niet. Pas je pat
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4a tot en met 4c
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -390,7 +390,7 @@ Thuis havo: 4a t/m 4c, 5a en 5b. Vwo: 2, 4d en 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 4 en 5 goed gingen. Anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (verder in opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (verder in opdracht 4).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
 Huiswerk havo: opdracht 4a tot en met 4c, 5a en 5b. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
 -->

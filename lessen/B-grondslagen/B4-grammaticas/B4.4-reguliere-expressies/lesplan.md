@@ -12,7 +12,7 @@ Raad mijn regel. De klas noemt woorden en ziet steeds of ze passen: ba wel, baaa
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.3 Een grammatica opschrijven: syntaxdiagram en BNF |
 
-B4.3 (syntaxdiagrammen en BNF) gebruikte al `*` (nul of meer keer), `+` (één of meer keer) en `|` (of) in de regel `decinteger ::= nonzerodigit digit* | "0"+`. In een patroon betekenen ze hetzelfde: haal ze op slide 7 en 9 op in plaats van ze opnieuw uit te leggen. Nieuw zijn `?`, de haakjes en de rechte haken. Zeg één verschil erbij: in BNF staat een letterlijk teken tussen aanhalingstekens (`"0"+`), in een patroon niet (`0+`).
+B4.3 (een grammatica opschrijven, syntaxdiagram en BNF) gebruikte al `*` (nul of meer keer), `+` (één of meer keer) en `|` (of) in de regel `decinteger ::= nonzerodigit digit* | "0"+`. In een patroon betekenen ze hetzelfde: haal ze op slide 7 en 9 op in plaats van ze opnieuw uit te leggen. Nieuw zijn `?`, de haakjes en de rechte haken. Zeg één verschil erbij: in BNF staat een letterlijk teken tussen aanhalingstekens (`"0"+`), in een patroon niet (`0+`).
 
 ## Leerdoelen
 
@@ -125,7 +125,7 @@ Op de slide staat:
 
 - Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4a tot en met 4c.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Klaar? Maak 4d en 4e. Vwo: daarna 6.
 - Thuis havo: 4a t/m 4c, 5a en 5b. Vwo: 2, 4d en 5.
 
