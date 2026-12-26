@@ -49,17 +49,17 @@ Vergelijkingen: ....................  Wissels: ....................
 
 ## Opdracht 3: welk algoritme kies je?
 
-Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen uit waarom.
+Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen uit waarom. Gebruik de woorden "beste geval" of "ergste geval" van insertion sort.
 
 **a.** Een klassenlijst van 30 namen staat in alfabetische volgorde. Er komt één nieuwe leerling bij, achteraan de lijst.
 
 ............................................................
 
-**b.** In een magazijn staan 20 zware dozen op een plank, precies in de omgekeerde volgorde. Een etiket lezen (vergelijken) gaat snel, maar een doos verplaatsen (wisselen) is zwaar werk. Hoeveel wissels doet elk algoritme hier?
+**b.** In een magazijn staan 20 zware dozen op een plank, precies in de omgekeerde volgorde. Een etiket lezen (vergelijken) gaat snel, maar een doos verplaatsen (wisselen) is zwaar werk. Hoeveel wissels doet elk algoritme hier? Tip: kijk in de tabel bij opdracht 5 naar de omgekeerde rij.
 
 ............................................................
 
-**c.** Je weet niets over de rij, en alleen het aantal vergelijkingen telt. Is er een algoritme dat nooit meer vergelijkingen doet dan het andere? Welk?
+**c.** Je weet niets over de rij, en alleen het aantal vergelijkingen telt. Is er een algoritme dat op elke rij evenveel of minder vergelijkingen doet dan het andere? Welk?
 
 ............................................................
 
@@ -74,10 +74,6 @@ Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen ui
 ............................................................
 
 **c.** Leg uit waarom insertion sort op geen enkele rij meer vergelijkingen doet dan selection sort. Denk aan het grootste aantal vergelijkingen dat insertion sort in ronde 1, 2, 3, … kan doen.
-
-............................................................
-
-**d.** Leg uit waarom selection sort nooit meer dan n − 1 wissels doet.
 
 ............................................................
 

@@ -104,6 +104,7 @@ Mijn zinnen per klik:
 10 tot en met 12: "Ronde 4: de 6. 8 groter? Wissel. 5 groter? Nee. Samen zeven vergelijkingen en vijf wissels."
 Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voordat ik klik. Waarop de klas let: de buur links van de kaart die schuift. Na klik 12 verklaart een leerling waarom de 3 bij klik 5 niet meer bekeken hoeft te worden.
 Klik 12: zeven vergelijkingen, vijf wissels. Selection sort deed op deze rij 10 vergelijkingen en 3 wissels (op het bord). "Is dat altijd zo? Dat zoeken we uit."
+Schrijf erbij: "selection sort: 4 + 3 + 2 + 1 = 10 vergelijkingen, 3 wissels".
 -->
 
 ---
@@ -189,6 +190,8 @@ clicks: 1
 | omgekeerd | 28 vergelijkingen, 4 wissels | 28 vergelijkingen, 28 wissels |
 | 5 2 7 1 8 3 6 4 | <span v-click>28 vergelijkingen, 5 wissels</span> | <span v-click="1">18 vergelijkingen, 13 wissels</span> |
 
+<p v-click="1" class="les-bijschrift">Voor insertion sort is gesorteerd het beste geval en omgekeerd het ergste geval.</p>
+
 <!--
 UITLEG stap 3 (0:29 tot 0:32). Voordat ik klik, vraag ik: "Wat doet selection sort op de derde rij?" De klas zegt: 28. Dan klik ik.
 Ophalen uit B1.2: "Bij lineair zoeken had je een beste en een ergste geval. Wat was dat?" Dan: "Bij sorteren werkt het net zo. Het beste geval is de rij met het minste werk. Voor insertion sort is dat een gesorteerde rij."
@@ -211,7 +214,7 @@ CONTROLE 3 en 3b (0:32 tot 0:34), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. Insertion sort: alle oude namen liggen meteen goed, één vergelijking per ronde. Alleen de nieuwe naam schuift een stuk. Samen hoogstens 1999. Selection sort: meer dan 500 000.
 Wie A kiest, onthoudt dat selection sort weinig wissels doet, maar hier is het zoeken het werk.
 Wie C kiest, denkt dat het werk alleen van de lengte afhangt: terug naar de tabel.
-Wie D kiest, heeft half gelijk: hoe ver de naam schuift, hangt van de naam af. Maar insertion sort is altijd sneller.
+Wie D kiest, heeft half gelijk: hoe ver de naam schuift, hangt van de naam af. Maar in deze situatie is insertion sort voor elke naam sneller.
 CONTROLE 3b (wisbordje): "Voor insertion sort staat een rij door elkaar. Is dat het ergste geval? Ja of nee." Goed: nee, de omgekeerde rij is het ergste geval (28 vergelijkingen tegen 18).
 -->
 
@@ -240,6 +243,8 @@ BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39), doel 1 en 2. Ronde 1 doe ik 
 Ronde 2 en 3 in tweetallen, ronde 4 en 5 alleen. Daarna klikken: totaal op het wisbordje.
 Goed: 12 vergelijkingen, 9 wissels.
 Wie 11 heeft, is een vergelijking vergeten waarop het antwoord "nee" was. Ook "nee" is een vergelijking.
+8 wissels: een wissel vergeten. 10 wissels: een "nee" als wissel geteld.
+Klaar? "Zet deze zes getallen zo neer dat insertion sort precies 9 vergelijkingen doet." Bijvoorbeeld 1 2 5 9 7 4.
 Heeft minder dan 80% het goed, dan doen we ronde 4 en 5 samen op het bord.
 -->
 
@@ -248,13 +253,13 @@ Heeft minder dan 80% het goed, dan doen we ronde 4 en 5 samen op het bord.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan opdracht 3
-- Vwo: opdracht 3, dan 4a tot en met 4c
+- Vwo: opdracht 3a, 3b, dan 4a–4c
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
 Kaartjes mogen op tafel. Klaar? Maak opdracht 6.
 
-Thuis havo: 5. Thuis vwo: 4d en 5.
+Thuis: 5 en wat niet af is.
 
 <Timer :minuten="8" />
 
@@ -263,7 +268,7 @@ ZELFSTANDIG WERKEN (0:39 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 1 of 4 twijfelde.
-Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer 20 minuten). Opdracht 6 is extra.
+Huiswerk havo en vwo: opdracht 5 (ongeveer 15 minuten) en wat niet af is. Opdracht 6 is extra.
 -->
 
 ---
@@ -272,7 +277,7 @@ Huiswerk havo: opdracht 5 (ongeveer 15 minuten). Vwo: 4d en opdracht 5 (ongeveer
 
 1. Voer insertion sort uit op 4 1 3 2. Schrijf de rij na elke ronde.
 2. Hoeveel vergelijkingen en wissels deed je?
-3. Een rij van 1000 getallen staat al op volgorde. Welk algoritme is sneller? Waarom?
+3. Een rij van 1000 is al gesorteerd. Welk algoritme is sneller? Waarom?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

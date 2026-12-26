@@ -12,7 +12,7 @@ Op tafel ligt een stapel kaartjes. Je pakt er steeds één en legt hem goed tuss
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.4 Sorteren: een lijst op volgorde zetten |
 | **Volgende les** | B1.6 Merge sort: een snelle manier om te sorteren |
-| **Voorkennis** | selection sort (sorteren door selectie) met de hand: in elke ronde het kleinste getal van het ongesorteerde deel zoeken en het naar voren wisselen (B1.4); een vergelijking tellen als maat voor het werk, en het beste en het ergste geval bij lineair zoeken (B1.2, B1.3). Alleen voor de Python-opdracht (huiswerk): een lijst, een index en `len()` (D1.13), `for` met `range(start, stop, stap)` (D1.8), `while` met `and` en `not` (D1.6, D1.7), twee waarden teruggeven met `return a, b` (B1.3, opdracht 4c), `random.shuffle` verandert de lijst zelf (D1.21) |
+| **Voorkennis** | selection sort (sorteren door selectie) met de hand: in elke ronde het kleinste getal van het ongesorteerde deel zoeken en het naar voren wisselen (B1.4); een vergelijking tellen als maat voor het werk, en het beste en het ergste geval bij lineair zoeken (B1.2, B1.3). Alleen voor de Python-opdracht (huiswerk): een lijst, een index en `len()` (D1.13), `for` met `range(start, stop, stap)` (D1.8), `while` met `and` en `not` (D1.6, D1.7), twee waarden teruggeven met `return a, b` (B1.3, opdracht 5), `random.shuffle` verandert de lijst zelf (D1.21) |
 
 Gebruik beide namen: **selection sort** (sorteren door selectie, uit B1.4) en **insertion sort** (sorteren door invoegen). Tel een wissel alleen als er echt twee kaarten van plek ruilen; op een gesorteerde rij doet selection sort dus 0 wissels. Voor deze les en B1.6 gebruik je per tweetal kaartjes met 1 tot en met 8.
 
@@ -106,7 +106,7 @@ Zeg elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buur 
 
 De zinnen per klik staan in de notities.
 
-Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Wijs dan naar het bord: selection sort deed hier 10 vergelijkingen en 3 wissels. "Minder vergelijkingen, meer wissels. Is dat altijd zo?"
+Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Schrijf erbij op het bord: "selection sort: 4 + 3 + 2 + 1 = 10 vergelijkingen, 3 wissels". "Minder vergelijkingen, meer wissels. Is dat altijd zo?"
 
 ## Begeleide inoefening en controle van begrip
 
@@ -128,9 +128,9 @@ Wat een fout antwoord betekent:
 - Moment 1b, nee: de leerling denkt dat een "nee" niet telt als vergelijking.
 - Moment 1c, ja: de leerling telt een kaart die blijft liggen mee als wissel.
 - Moment 2, B (5) of C (0): de leerling denkt dat elk algoritme merkt dat de rij klaar is. D (36): alles met alles vergeleken.
-- Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar is altijd minder dan bij selection sort.
+- Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar insertion sort is hier voor elke naam sneller.
 - Moment 3b, ja: de leerling denkt dat een rij door elkaar het meeste werk geeft.
-- Moment 4, 11 vergelijkingen: een "nee" niet geteld. 10 of 8 wissels: een wissel in ronde 5 vergeten.
+- Moment 4, 11 vergelijkingen: een "nee" niet geteld. 8 wissels: een wissel vergeten. 10 wissels: een "nee" als wissel geteld.
 
 **Slide 13, 5 minuten: werkblad opdracht 1.** Insertion sort op 4 7 2 9 5 1.
 
@@ -142,18 +142,18 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 8 minuten.** Begin pas als moment 3 en 4 goed gingen. Alles gaat op papier; de kaartjes mogen op tafel blijven.
 
-De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3a, 3b en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Insertion sort met tellen | samen | samen |
 | 2 | vastzetting | Selection sort op dezelfde rij, vergelijken | in de les | niet |
-| 3 | verdieping | Welk algoritme past bij deze rij? | in de les | in de les |
-| 4 | verdieping | 100 getallen, de formule, nooit meer dan | niet | 4a tot en met 4c in de les, 4d huiswerk |
+| 3 | verdieping | Welk algoritme past bij deze rij? | in de les | 3a en 3b in de les |
+| 4 | verdieping | 100 getallen, de formule, nooit meer dan | niet | 4a tot en met 4c in de les |
 | 5 | vastzetting | Het telprogramma uitvoeren op 100 getallen | huiswerk | huiswerk |
 | 6 | synthese | Een rij die bijna goed staat | extra | extra |
 
-Huiswerk: havo opdracht 5 (ongeveer 15 minuten), vwo opdracht 4d en 5 (ongeveer 20 minuten). Zet `sorteertellen.py` vooraf klaar in de digitale leeromgeving. Zonder computer thuis: doe alleen 5a, de voorspelling.
+Huiswerk: havo en vwo opdracht 5 (ongeveer 15 minuten), en wat niet af is. Zet `sorteertellen.py` vooraf klaar in de digitale leeromgeving. Zonder computer thuis: doe alleen 5a, de voorspelling.
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo).
 
@@ -192,7 +192,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "eve
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per tweetal een stapel kaartjes 1 tot en met 8. Bewaar ze: B1.6 gebruikt dezelfde stapels.
+- Per tweetal acht kaartjes met 1 tot en met 8. Gewone speelkaarten werken ook: aas (1) tot en met 8. Met één pak kunnen vier tweetallen werken. Bewaar ze: B1.6 gebruikt dezelfde stapels.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Het programma [`sorteertellen.py`](sorteertellen.py) voor opdracht 5, vooraf klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny.
 - Unplugged, als extra oefening bij doel 3: [Sorteren met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/sorteren-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0), werkbladen II tot IV. Haal de bestanden van hun site.
