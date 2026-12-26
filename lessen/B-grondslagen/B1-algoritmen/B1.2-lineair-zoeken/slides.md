@@ -25,7 +25,7 @@ clicks: 1
 
 Is dit een algoritme?
 
-<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is niet precies', 'Nee, zonder 7 gaat het mis', 'Nee, het werkt alleen voor de 7']" :goed="2" />
+<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is vaag', 'Nee, zonder 7 mislukt het', 'Nee, het kan alleen de 7']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.1: de drie eisen.
@@ -47,7 +47,7 @@ Mondeling: "Hoe maak je het af?" Zijn de kaarten op, dan zeg je: hij zit er niet
 ONTDEKKEN (0:03 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De klas roept welke kaart om moet.
 Ronde 1: zoek 58 (plek 11). Ik draai om wat ze roepen en tel hardop.
 Ronde 2: zoek 44. Zit er NIET in; dat zeg ik niet. "Wanneer mag je zeggen dat hij er niet in zit?" Pas als alle zestien om zijn. "Hoe zorg je dat je er geen overslaat?" Van links naar rechts.
-Ronde 3: zoek 8, met de knop Van voor naar achter. Plek 3, vier kaarten. (Vervalt als de les uitloopt.)
+Ronde 3: zoek 8. Klik eerst op Ronde 3 en dan op Van voor naar achter. Plek 3, vier kaarten. (Vervalt als de les uitloopt.)
 Daarna: "Is er een slimmere manier?" Midden beginnen? "Wat weet je als in het midden 50 ligt?" Niets. "Hoeveel kaarten heb je nodig met pech?" Alle zestien.
 -->
 
@@ -139,7 +139,7 @@ def lineair_zoeken(lijst, doel):
 UITLEG stap 2 (0:20 tot 0:22). Bij elke klik: "Welke zin van net is dit?"
 Klik 1, regel 2: welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1. De lus over de indexen uit D1.14: we hebben de plek nodig, want die geven we terug.
 Klik 2, regel 3: is het mijn doel? Eén vergelijking.
-Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Voor de meesten is dat nieuw.
+Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Dat ken je uit D2.1.
 Klik 4, regel 5: staat NA de lus. Hier kom je alleen als alle plekken aan de beurt zijn geweest. -1 is de afspraak voor "zit er niet in": een echte plek is nooit -1.
 -->
 
@@ -222,6 +222,7 @@ Opdracht 1. Vul per plek de tabel in en tel de vergelijkingen.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:32). 1a (zoek 15) vul ik op het bord in en de klas zegt wat ik moet invullen: plek 3, vier vergelijkingen. 1b (zoek 37) in tweetallen: plek 6, zeven. 1c (zoek 30) alleen.
 Klik: op het wisbordje de uitvoer en het aantal bij 1c. Goed: -1 na 10 vergelijkingen.
+Wie klaar is, denkt na over: "Kan een slimmer algoritme in deze rij altijd met minder dan tien vergelijkingen klaar zijn?" Verklap het antwoord niet: vwo zoekt het uit in opdracht 5b.
 Wie 9 schrijft, telt de laatste plek niet mee. Wie geen -1 schrijft, vergeet de uitvoer.
 Heeft minder dan 80% het goed, dan doen we 1c samen op het bord en kort ik het zelfstandig werken in.
 -->
@@ -291,13 +292,13 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik:
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a en 3b
-- Vwo: opdracht 2d, 2e, 3a, 3b en 4
+- Vwo: opdracht 2d, 2e, 3a, 3b en 4a
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
 Klaar? Maak opdracht 6.
 
-Thuis havo: 3c. Thuis vwo: 3c en 5.
+Thuis havo: 3c. Thuis vwo: 3c, 4b en 5.
 
 <Timer :minuten="8" />
 
@@ -305,7 +306,7 @@ Thuis havo: 3c. Thuis vwo: 3c en 5.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 1b.
-Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
+Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 4b en 5.
 Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
 -->
 

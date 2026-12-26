@@ -12,7 +12,7 @@ Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om mo
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.1 Wat is een algoritme? |
 | **Volgende les** | B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst |
-| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag alleen wie bij de lijst van dictionaries (D1.17) opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
+| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag iedereen bij het sporen in D2.1); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen
 
@@ -77,7 +77,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 1. Ronde 1: "Zoek 58. Jullie zeggen welke kaart om moet." Draai om wat de klas roept en tel hardop. 58 ligt op plek 11.
 2. Ronde 2: "Zoek 44." Zeg niet dat 44 er niet in zit. Vraag na een tijdje: "Wanneer mag je zeggen dat 44 er niet in zit?" Pas als alle zestien om zijn. "Hoe zorg je dat je er geen overslaat?" Van links naar rechts.
-3. Ronde 3: "Zoek 8, nu van voor naar achter." Klik op **Van voor naar achter**: vier kaarten.
+3. Ronde 3: "Zoek 8, nu van voor naar achter." Klik eerst op **Ronde 3** en dan op **Van voor naar achter**: vier kaarten.
 4. Vraag: "Is er een slimmere manier?" Komt iemand met het midden: "Wat weet je als daar 50 ligt?" Niets. "Hoeveel kaarten heb je met pech nodig?" Alle zestien.
 5. Slide 4: de zin van de klas. Geef dan de naam: lineair zoeken, omdat je langs een lijn loopt.
 
@@ -145,18 +145,18 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 8 minuten.** Begin pas als moment 3 en 4 goed gingen. Alles gaat op papier.
 
-De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d, 2e, 3a, 3b en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d, 2e, 3a, 3b en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Drie keer zoeken met een spoortabel | samen | samen |
 | 2 | vastzetting | Vergelijkingen tellen, beste en ergste geval | in de les | alleen 2d en 2e |
 | 3 | vastzetting | Uitvoer voorspellen; 3c testen op de computer | 3a en 3b; 3c huiswerk | 3a en 3b; 3c huiswerk |
-| 4 | synthese | Alle plekken van het doel teruggeven | extra | in de les |
+| 4 | synthese | Alle plekken van het doel teruggeven | extra | 4a in de les; 4b huiswerk |
 | 5 | verdieping | Het gemiddelde geval; waarom het niet sneller kan | niet | huiswerk |
 | 6 | verdieping | De beste volgorde als je vaak zoekt | extra | extra |
 
-Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c en 5 (ongeveer 25 minuten). Zonder computer thuis: vul bij 3c alleen de kolom "verwacht" in.
+Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c, 4b en 5 (ongeveer 25 minuten). Zonder computer thuis: vul bij 3c alleen de kolom "verwacht" in.
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 `return` in de lus. Vraag dan: "Wanneer stopt de functie?"
 
@@ -175,7 +175,7 @@ Na de les: vraag 1 goed … %, vraag 2: 1000 … %, 500 … %, anders … %. B1.
 ## Differentiatie havo/vwo
 
 - **Havo:** lineair zoeken in een spoortabel, vergelijkingen tellen, het beste en ergste geval noemen en het ergste geval voorspellen. Zelf typen en testen is huiswerk (opdracht 3c).
-- **Vwo:** slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4). Thuis: het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5).
+- **Vwo:** slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4a). Thuis: opdracht 4b, het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5).
 - **Sneller klaar:** opdracht 6, de beste volgorde als sommige getallen vaker gezocht worden.
 - **Meer steun nodig:** leg bij opdracht 2 een vinger onder de plekken en tel hardop mee.
 
