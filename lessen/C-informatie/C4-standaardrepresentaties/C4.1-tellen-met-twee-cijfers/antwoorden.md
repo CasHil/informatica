@@ -1,4 +1,4 @@
-# Antwoorden C4.1: Tellen met twee cijfers
+# Antwoorden C4.1: Binaire getallen: tellen met alleen 0 en 1
 
 ## Opdracht 1
 
@@ -127,6 +127,8 @@ Uitvoer: `100101` en `True`. Elke rest komt vóór de bits die er al staan, omda
 **b.** (I) Nee. Een X is altijd 10. Alleen of je optelt of aftrekt hangt van de volgorde af: XI is 10 + 1, IX is 10 − 1. In 14 en 41 verandert de waarde van de 1 wel met de plek. Dat is het verschil tussen een plekstelsel en een stelsel met vaste tekenwaarden.
 
 **c.** (I) Twee van deze redenen: binair heeft maar twee tekens, en dat past bij een schakelaar die aan of uit staat; rekenen gaat met vaste regels per plek; Romeins heeft zeven soorten tekens, geen 0 en lastige rekenregels.
+
+**d.** (I) 14 = 9 + 3 + 1 + 1, dus 112. Met drie kaarten kom je tot 222 = 9 + 9 + 3 + 3 + 1 + 1 = 26. Dat zijn 27 getallen: 3 × 3 × 3.
 
 ## Exit-ticket
 
