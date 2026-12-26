@@ -1,4 +1,4 @@
-# Antwoorden Q1.1: Winnaars en verliezers
+# Antwoorden Q1.1: Wie wint en wie verliest bij nieuwe techniek?
 
 Alle getallen komen uit een eenvoudig model (hoofdweg = 10 + 2 × auto's op de hoofdweg, woonstraat = 12 + auto's in de woonstraat) en zijn nagerekend.
 
@@ -17,7 +17,7 @@ Alle getallen komen uit een eenvoudig model (hoofdweg = 10 + 2 × auto's op de h
 
 Bij 6 apps is het voordeel van de app weg: 18 en 18.
 
-**c.** (T1) Bestuurders met de app winnen tijd (30 naar 18 minuten), maar het voordeel verdwijnt als meer mensen de app hebben. Bestuurders zonder de app winnen ook (28, dan 24, dan 18). Bewoners van de woonstraat verliezen rust en veiligheid (0 naar 6 auto's), en ze gebruiken de app niet.
+**c.** (T1) Elke drie groepen met een goede reden tellen. Bestuurders met de app winnen tijd (30 naar 18 minuten), maar het voordeel verdwijnt als meer mensen de app hebben. Bestuurders zonder de app winnen ook (28, dan 24, dan 18). Bewoners van de woonstraat verliezen rust en veiligheid (0 naar 6 auto's), en ze gebruiken de app niet.
 
 ## Opdracht 2
 
@@ -68,6 +68,12 @@ Zegt een leerling "bedoeld" bij de winkel, vraag dan: "Wat wilde het bedrijf? Da
 ## Opdracht 6 (huiswerk)
 
 (T2) Eigen techniek; controleer drie dingen: (1) minstens één groep die de techniek niet gebruikt, met wat ze winnen of verliezen; (2) een bedoeld effect en een neveneffect die niet hetzelfde zijn; (3) een keten waarin elke schakel volgt uit de vorige. Vwo-vraag (I): een goed antwoord noemt een effect dat afhangt van gedrag of van tijd (bijvoorbeeld gewoonten van jongeren) en wat je zou meten (bijvoorbeeld schermtijd voor en na).
+
+## Opdracht 7 (extra)
+
+**a.** (T2) Bij 0 auto's: 10 × 30 = 300 minuten. Bij 3: 3 × 15 + 7 × 24 = 213 minuten. Bij 6: 10 × 18 = 180 minuten.
+
+**b.** (I) Elk aantal kan goed zijn. Een goed antwoord noemt wat de bestuurders aan tijd winnen of inleveren én wat de bewoners aan auto's krijgen. Voorbeeld: bij 3 rijden de bestuurders samen 33 minuten langer dan bij 6, maar de straat heeft half zoveel auto's.
 
 ## Exit-ticket
 

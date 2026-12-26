@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q1.1 Elke techniek heeft winnaars en verliezers"
+title: "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
 layout: cover
 ---
 
-# Winnaars en verliezers
+# Wie wint en wie verliest bij nieuwe techniek?
 
-Elke techniek heeft ze
+Een slimme routeapp. Is iedereen daar blij mee?
 
 <!--
-Les Q1.1, de eerste les van keuzethema Q. Vorige les: geen (Q start hier; de kern is af, F2 en F3 zijn de directe voorkennis). Volgende les: Q1.2 (werk, economie en automatisering).
+Les Q1.1, de eerste les van keuzethema Q. Vorige les: geen (Q start hier; de kern is af, F2 en F3 zijn de directe voorkennis). Volgende les: Q1.2 (automatisering, wat gebeurt er met ons werk?).
 Klaarleggen: wisbordjes en stiften, werkblad Q1.1 (één per leerling), exit-tickets.
 Geen computer nodig.
 -->
@@ -21,9 +21,9 @@ Geen computer nodig.
 clicks: 1
 ---
 
-# Hoe heet iemand die iets wint of inlevert?
+# Hoe heet iemand die door iets wint of verliest?
 
-Uit de les over de slimme deur. Schrijf de letter op je wisbordje.
+Uit de les over de slimme deur.
 
 <Keuze :opties="['Een leverancier', 'Een beheerder', 'Een bezoeker', 'Een belanghebbende']" :goed="3" />
 
@@ -55,7 +55,7 @@ layout: statement
 
 # Een routeapp wijst de snelste weg
 
-De Lindewijk heeft een drukke hoofdweg en een rustige woonstraat.
+Tien auto's rijden over een drukke weg. Ernaast ligt een stille woonstraat.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). "Tien bestuurders rijden elke ochtend dezelfde kant op. De hoofdweg staat vol: 30 minuten. De woonstraat ernaast is leeg, maar langer om te rijden. Dan komt er een app die elke dag de snelste route zoekt."
@@ -70,6 +70,8 @@ Ik zeg nog niets over winnaars of verliezers.
 - B. Zij en de rest worden sneller
 - C. Zij worden sneller, de rest trager
 - D. Niemand merkt iets
+
+Schrijf je letter op je wisbordje en bij opdracht 1a.
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Voorspellen vóór kijken. Iedereen schrijft een letter op het wisbordje en houdt het omhoog. Ik tel op het bord en zeg niets.
@@ -115,9 +117,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: twee groepen, ook zonder app
-- Onderscheiden: bedoeld effect of neveneffect
-- Verklaren: drie schakels met "dus"
+- Noemen wie wint en wie verliest
+- Zeggen of een effect bedoeld was
+- Een effect verklaren met drie schakels
 
 </Stagger>
 
@@ -153,6 +155,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: bij een effect hoort een groep, en een groep kan winnen of verliezen zonder de techniek te gebruiken. Eerst vraag ik: "Welke groepen zie je in de wijk?" Ik neem drie of vier antwoorden aan voordat ik klik.
+Bij elke klik vult de klas die groep in bij opdracht 1c.
 Klik 1: bestuurders met de app (30 naar 18). Klik 2: bestuurders zonder de app (30 naar 18 bij zes apps; bij één app 28). Klik 3: de bewoners, de gele rij. Zij verliezen rust en veiligheid.
 Ik zeg: "Winnaar" en "verliezer" zijn hier korte woorden voor "wint iets" en "levert iets in". Een groep kan van allebei iets hebben. Niet iedereen past in één woord.
 Wat er niet bij komt: wie de verliezers moet helpen of vergoeden.
@@ -162,16 +165,15 @@ Wat er niet bij komt: wie de verliezers moet helpen of vergoeden.
 clicks: 1
 ---
 
-# Wie is verliezer van de routeapp?
+# Drones brengen pakjes. Wie verliest zonder mee te doen?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['Bestuurders met de app', 'Bestuurders zonder de app', 'Bewoners van de woonstraat', 'Niemand']" :goed="2" />
+<Keuze :opties="['De webwinkel', 'Klanten die per drone bestellen', 'Buren die het gezoem horen', 'Niemand']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed: C. De bewoners betalen met rust en veiligheid, en gebruiken de app niet.
-Wie A kiest, denkt dat winnaar en gebruiker hetzelfde zijn, en andersom. Dan kijken we naar slide 6, klik 4. Wie B kiest, ziet alleen de reistijd. Dan vraag ik: "En de bewoners?" Wie D kiest, ziet geen kosten buiten de tijd. Dan vraag ik: "Wie hoort de auto's?"
+Goed: C. De buren betalen met hun rust, en ze bestellen niets.
+Wie A kiest, noemt wie de drones inzet: die doet mee. Wie B kiest, noemt de gebruikers. Wie D kiest, ziet alleen de snelle bezorging. Dan vraag ik: "Wie hoort de drones?"
+Alleen als minder dan 80% het goed had, mondeling: "Een bestuurder komt met de app sneller aan. Is hij een verliezer?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 9 opnieuw en vraag ik bij elke groep: "Gebruikt hij het, en wat merkt hij ervan?"
 -->
 
@@ -216,16 +218,15 @@ Wat er niet bij komt: wie schuld heeft aan een neveneffect.
 clicks: 1
 ---
 
-# Welk effect was niet de bedoeling van de app?
+# Oordoppen dempen lawaai. Wat was niet de bedoeling?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['Drukke woonstraten', 'Kortere reistijd', 'Minder wachten in de file', 'Een betere route kiezen']" :goed="0" />
+<Keuze :opties="['Je hoort de fietsbel niet', 'Je hoort minder lawaai', 'Je schrikt minder van knallen', 'Je oren zijn beter beschermd']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:19 tot 0:20), doel 2. Alle bordjes gaan tegelijk omhoog.
-Goed: A. De drie andere zijn waarvoor de app gemaakt is.
-Wie B, C of D kiest, noemt een bedoeld effect. Ik vraag: "Waarvoor is de app gemaakt?" en zet de zin "ik wil sneller aankomen" op het bord.
+Goed: A. Voor de drie andere zijn de oordoppen gemaakt.
+Wie B, C of D kiest, noemt een bedoeld effect. Ik vraag: "Waarvoor zijn de oordoppen gemaakt?" en zet de zin "ik wil minder lawaai" op het bord.
+Alleen als minder dan 80% het goed had, mondeling: "Een bestuurder komt met de routeapp sneller aan. Is dat een neveneffect?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 11 opnieuw met één nieuwe techniek (bijvoorbeeld een zonnebril: bedoeld is minder licht, neveneffect is dat je minder gezichten ziet).
 -->
 
@@ -233,7 +234,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 11 opnieuw met één nieuwe tech
 clicks: 3
 ---
 
-# Een effect heeft een oorzaak en een vervolg
+# Een keten heeft drie schakels
 
 <div class="kt">
 
@@ -263,16 +264,14 @@ Wat er niet bij komt: kansen en zekerheid bij het voorspellen.
 clicks: 1
 ---
 
-# Meer auto's in de woonstraat. Wat volgt?
+# Welke zin is een keten?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['De app wordt goedkoper', 'Bewoners vinden het onveiliger', 'De hoofdweg wordt breder', 'Auto\'s worden stiller']" :goed="1" />
+<Keuze :opties="['Meer auto’s, meer fietsen, minder geld', 'Meer auto’s, dus meer lawaai, dus bewoners slapen slechter', 'Minder file, want de app is slim', 'Meer lawaai, dus meer auto’s, dus een app']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:24), doel 3. Alle bordjes gaan tegelijk omhoog.
-Goed: B. Het volgt uit meer auto's langs de huizen; dat is de schakel op slide 13.
-Wie A kiest, haalt een gevolg uit een andere keten (geld). Wie C kiest, verzint een oplossing in plaats van een gevolg. Wie D kiest, draait de richting om (meer auto's maakt het niet stiller).
+Goed: B. Elke schakel volgt uit de vorige, met "dus" ertussen.
+Wie A kiest, ziet een lijstje als een keten. Wie C kiest, ziet één reden met "want" als keten; er zijn geen drie schakels. Wie D kiest, let alleen op het woord "dus": meer lawaai zorgt niet voor meer auto's.
 Bij elk fout antwoord vraag ik: "Volgt het uit de vorige schakel? Ik zeg: dus ..."
 Heeft minder dan 80% het goed, dan doe ik slide 13 opnieuw. Nu zegt de klas de volgende schakel voordat ik klik.
 -->
@@ -315,18 +314,18 @@ clicks: 1
 
 # Samen: een deelstep bij het station
 
-Je pakt hem bij het station en zet hem overal neer. Noem één verliezer die er niet op rijdt.
+Werkblad opdracht 2. Je huurt de step met een app. Schrijf op je wisbordje één verliezer die niet meerijdt.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Bijvoorbeeld: voetgangers en mensen met een rolstoel (stoep versperd), of de gemeente (opruimen).
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:33), doel 1. Ik doe: werkblad opdracht 2a voor met de vier vragen van slide 15 (gebruikers, niet-gebruikers, niet de bedoeling, keten). Wij doen: in tweetallen opdracht 2b, de bedoelde en neveneffecten (1,5 minuut). Jij doet: je schrijft één verliezer die er niet op rijdt op je wisbordje en houdt het omhoog. Daarna klik ik.
 Goede antwoorden: voetgangers, mensen met een rolstoel of kinderwagen, bewoners bij het station, de gemeente, de winkel die geen steps verhuurt, ouderen. Fout zijn "de gebruiker" of "het bedrijf" (dat is een winnaar of een gebruiker). Ik vraag dan: "Rijdt die persoon op de step?"
-Heeft minder dan 80% het goed, dan maken we opdracht 2a samen af met de vier vragen en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed, dan neem ik een nieuw voorbeeld: "Een zelfscankassa in de supermarkt: wie merkt het, maar scant niets?" Goed: de kassamedewerker, of een klant die liever bij de kassa betaalt. Daarna kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -334,21 +333,17 @@ Heeft minder dan 80% het goed, dan maken we opdracht 2a samen af met de vier vra
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4, 5a, 5b, 5c
+- Vwo: opdracht 4 en 5a tot en met c
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Dan maak je opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Maak opdracht 7. Thuis havo: 6. Thuis vwo: 5d en 6.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2a klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst klassikaal de zelfscankassa met de vier vragen.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
 Havo: opdracht 3 (5 minuten), opdracht 4 (5 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a tot en met 5c (6 minuten); 5d is huiswerk. Opstarten en materiaal pakken kost één tot twee minuten. Reken niet meer in.
 Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe weet je dat schakel 3 uit schakel 2 volgt?"
 -->
@@ -357,11 +352,11 @@ Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en beg
 
 # Wat neem je mee uit deze les?
 
-Over een slimme videodeurbel die ook de straat filmt.
+Een videodeurbel filmt ook de straat. Schrijf op je briefje, met je naam.
 
-1. Een winnaar en een verliezer, geen gebruikers
-2. Een bedoeld effect en een neveneffect
-3. Een keten van drie schakels
+1. Noem een winnaar en een verliezer zonder deurbel
+2. Noem een bedoeld effect en een neveneffect
+3. Schrijf een keten van drie schakels
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen, over de slimme videodeurbel (je ziet wie er aanbelt, de bel filmt ook een stuk van de straat): 1 Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1) 2 Noem een bedoeld effect en een neveneffect. (doel 2) 3 Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
