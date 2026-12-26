@@ -194,9 +194,9 @@ Het practicum is het zelfstandig werken: de leerlingen werken per fase alleen en
 Zeg per fase:
 
 - Wat: de opdracht van die fase; de verdieping krijgt daarna opdracht 6.
-- Hoe: alleen, op je eigen computer. De eerste twee minuten loop je alleen rond.
+- Hoe: alleen, op je eigen computer. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: de minuten uit de tabel hieronder, met de klok op het scherm.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan de docent.
 - Klaar: het volgende deel van het werkblad, of opdracht 6 of 7.
 
 | Opdracht | Inhoud | Basis | Verdieping | Tijd |
@@ -211,7 +211,7 @@ Zeg per fase:
 
 Wie bij controle 3 of M1 onder de 80% zat, begint met jou aan opdracht 1. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat verwacht je voordat je draait?" bij opdracht 3, "Hoe weet je dat het dicht is?" bij opdracht 4.
 
-**Huiswerk.** Basis ongeveer 16 minuten (5b en 7), verdieping ongeveer 28 minuten (5b, de rest van 6, en 7). De kluis en de meldingen worden een dag na de les ingeleverd.
+**Huiswerk.** Basis ongeveer 16 minuten (5b en 7), verdieping ongeveer 28 minuten (5b, de rest van 6, en 7). De kluis en de meldingen worden een dag na de les ingeleverd. Zonder computer thuis maakt de leerling 5b, 6c, 6d en 7 op papier.
 
 **Beoordeling.** Of het practicum meetelt voor het schoolexamen, beslist de sectie in het PTA. Wie buiten de spelregels werkt (een echt account, een andere computer, een netwerkmodule), krijgt eerst een gesprek en nog geen cijfer. Zegt een leerling alleen dat hij het bij school wil proberen, dan is dat een gesprek en geen overtreding, zolang er niets is gedaan. Twee leerlingen met identieke bestanden leggen elk een regel van `inloggen` uit; wie dat niet kan, krijgt eerst een gesprek.
 
@@ -263,7 +263,7 @@ Alleen vwo doet deze les; de routes hieronder zijn het verschil binnen de klas.
 ## Materiaal
 
 - De [dia's](slides.md). De teller op slide 6 en 14 dient doel 2 en 3, de testkaart op slide 5 en 12 doel 3, de voorspelrij op slide 11 doel 2.
-- Het [werkblad](werkblad.md), één per leerling, met kopieerbare codeblokken.
+- Het [werkblad](werkblad.md), één per leerling, met kopieerbare codeblokken. Deel het uit bij slide 8: eerder verklapt het de twee gaten. Laat dan ook de spelregels tekenen. De hints staan achteraan.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en computers met Python 3.11 of nieuwer.
 - Je eigen kluis (het voorbeeld uit opdracht 1 van het werkblad) klaar in de editor, voor slide 6 en 8.
 - Een test die niet slaagt geeft `AssertionError`; vanaf Python 3.11 staan er dakjes (`^^^^`) onder.

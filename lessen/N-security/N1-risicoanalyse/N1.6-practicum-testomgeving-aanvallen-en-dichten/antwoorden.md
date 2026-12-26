@@ -197,6 +197,8 @@ Let op: de pins staan nog in de aanroepen van `registreren` onderaan. In een ech
 
 Elk antwoord dat een risico, een eigenschap, kans en gevolg met reden en een maatregel met prijs noemt, is goed. Voorbeeld bij 1: kans 2 (een aanvaller hoeft alleen Sams naam te weten), gevolg 2 (Sam kan een tijd niet inloggen), risico 4, midden, verkleinen met een blokkade die na tien minuten vervalt. Een leerling die "het is nu helemaal veilig" schrijft, begrijpt de afweging niet.
 
+**e.** (I) Niet helemaal. Het programma weet alleen de naam en de pin, niet wie er typt. Een grens per naam laat een ander Sam buitensluiten. Zonder grens kan iemand alle pins proberen. Je kunt het kleiner maken: een wachttijd die langer wordt, een grens per apparaat of een tweede stap. Een goed antwoord noemt dat er altijd een prijs blijft.
+
 ## Exit-ticket
 
 1. (T1) Niet proberen, wel melden bij de eigenaar (de ICT-beheerder, een docent). Zonder toestemming binnendringen is computervredebreuk, ook als je het goed bedoelt. Alleen "niet doen" zonder reden is half goed. (Doel 1.) Veelgemaakte fouten: "even proberen en daarna melden" (een goede bedoeling zet de wet niet opzij) en "een programma schrijven dat pins probeert".

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bouwt een inlogprogramma, zoekt de zwakke plekken en maakt ze dicht.
+
 > **Spelregels**
 >
 > 1. Alles op dit werkblad doe je alleen met je eigen programma op je eigen computer. Nooit op school, nooit op een echte site of app.
@@ -223,9 +225,32 @@ Je kluis heeft nu een teller. Schrijf in vier of vijf zinnen op:
 3. Kans en gevolg van elk risico, van 1 tot 3 (zoals in de risicoanalyse van de zwemclub), en je keuze: verkleinen, vermijden, overdragen of accepteren.
 4. Welke maatregel je zou kiezen en wat die kost.
 
+**e.** (extra) Kun je de blokkade zo maken dat niemand Sam kan buitensluiten, en toch niet alle pins te proberen zijn? Leg uit. ........
+
 ## Zo word je beoordeeld
 
 Eerst moet je binnen de spelregels blijven. Daarna tellen vijf onderdelen: de kluis en zijn tests (15%), gaten aantonen met een meting (25%), dichten en opnieuw bewijzen (25%), je melding (20%) en de afweging, dus het nadeel van je oplossing (15%).
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij a: zoekt `in` bij een dictionary naar namen of naar pins?
+- **Opdracht 1, hint 2.** Bij c: welke twee dingen moet de functie nakijken, en in welke volgorde?
+- **Opdracht 1, hint 3.** Faalt een test? Vergelijk de melding letter voor letter met de test.
+- **Opdracht 2, hint 1.** Zet de meldingen van je functie onder elkaar en vergelijk ze.
+- **Opdracht 2, hint 2.** Stel je voor dat je de hele dag blijft raden. Wat houdt je tegen?
+- **Opdracht 3, hint 1.** Bij a: wat betekent de 4 in `zfill(4)`?
+- **Opdracht 3, hint 2.** Bij b: met welke pin begint de lus, en welke poging is dat?
+- **Opdracht 3, hint 3.** Bij d: wat weet je nu na het draaien wat je niet hoorde te weten?
+- **Opdracht 4, hint 1.** Bij a: zoek alle regels met `return` die een melding geven.
+- **Opdracht 4, hint 2.** Bij b: moet de blokkade voor of na de controle van de pin komen?
+- **Opdracht 4, hint 3.** Bij d: wie kan er nog meer foute pins intypen voor Sam?
+- **Opdracht 5, hint 1.** Zoek in opdracht 3 de getallen en namen op. Dat is je meting.
+- **Opdracht 6, hint 1.** Bij a: welke twee dingen bewaar je per naam?
+- **Opdracht 6, hint 2.** Bij c: hoe lang heeft iemand nodig voor alle pins?
+- **Opdracht 7, hint 1.** Denk aan Sam, aan degene die raadt en aan degene die het bestand ziet.
+- **Opdracht 7, hint 2.** Bij e: wat weet je programma over wie er aan het typen is?
 
 ## Exit-ticket
 

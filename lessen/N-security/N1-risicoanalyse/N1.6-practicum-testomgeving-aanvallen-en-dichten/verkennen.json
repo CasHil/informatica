@@ -4,7 +4,7 @@
     "dia": 14,
     "slug": "pin-raden-met-en-zonder-grens",
     "titel": "Een pin raden met een grens",
-    "intro": "Een programma raadt een pin veel sneller dan een mens kan typen. Links staat een zelfgebouwde kluis zonder grens, rechts een kluis die na drie pogingen dichtgaat. Klik op **Volgende** om het programma de pin van `sam` te laten raden.",
+    "intro": "Hoe helpt een grens tegen het raden van een pin? Je ziet twee eigen kluizen naast elkaar. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel pogingen heeft het probeerprogramma hooguit nodig voor een pin van vier cijfers? Klik daarna naar de laatste stap.",

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse. A
 layout: cover
 ---
 
-# Aanvallen en dichten
+# Aanvallen en beveiligen
 
-Alleen in je eigen testomgeving
+Alle tests slagen. Is je eigen programma dan veilig?
 
 <!--
 Les N1.6, alleen vwo, practicum. Havo slaat deze les over.
@@ -93,7 +93,9 @@ const standenA = [{
 }]
 </script>
 
-# Alle tests slagen. Is hij veilig?
+# Alle tests slagen. Is dit programma veilig?
+
+Jij bent de aanvaller. Wat zou je proberen?
 
 <Vangnet :standen="standenA" :nummers="false" />
 
@@ -111,6 +113,8 @@ clicks: 3
 
 # Hoe lang duurt het om een pin te raden?
 
+Sams pin heeft vier cijfers. Gok: hoeveel pogingen?
+
 <PogingenTeller :grens="false" />
 
 <!--
@@ -125,13 +129,13 @@ De klas let op hoe snel de teller loopt. Na klik 3 verklaart een leerling waarom
 
 ---
 
-# Na deze les kun je …
+# Na deze les kun je drie dingen
 
-- Toepassen: de spelregels bij een voorbeeld
-- Aantonen: twee gaten, met een meting
-- Dichten: beide gaten, met hertest en nadeel
+- De spelregels op een voorbeeld toepassen
+- Twee gaten aantonen met een meting
+- Beide gaten dichten en het nadeel noemen
 
-Een gat is een zwakke plek in je eigen kluis. Een probe is code die één gat meet. Hertest: alles opnieuw draaien na een fix.
+Je kluis is je eigen programma. Een gat is een zwakke plek erin. Een probe meet een gat. Bij een hertest draai je alles opnieuw.
 
 <!--
 LEERDOELEN (0:12 tot 0:13). Waarom: wie als aanvaller leert denken, bouwt beter. En je mag het alleen zo leren.
@@ -151,13 +155,15 @@ Drie gebruikers, elk met een pin van vier cijfers. Schrijf `inloggen(naam, pin)`
 - Verkeerde pin: een melding
 - Onbekende naam: een melding
 
+Dit is opdracht 1. Vast? Lees een hint.
+
 <!--
 BOUWEN, M1 (0:13 tot 0:20). Ik doe, wij doen, jij doet.
 Voorspellen en aanpassen (1 minuut): ik zet de drie regels van opdracht 1a op het bord. De klas schrijft de uitvoer op het wisbordje: 1590, False, False. Dan voegen tweetallen een naam toe (1b), zodat de tweede regel True print.
 Ik doe (1 minuut), in mijn editor op het grote scherm, hardop: "Eerst de gebruikers: een dictionary. Naam links, pin rechts, pin als tekst in aanhalingstekens. Dan de functie: eerst kijk ik of de naam er is. Zo niet, dan geef ik een melding terug."
 Wij doen (1 minuut): de klas zegt wat de tweede `if` doet: de pin vergelijken met wat er staat. "Wat moet er staan als alles goed is?" Welkom plus de naam.
 Jij doet (4 minuten): de leerlingen schrijven de rest van de kluis (1c) en de drie tests met `assert` (1d) en laten ze slagen. Wie vastzit, opent het voorbeeld op het werkblad (opdracht 1), maar typt het over en leest het.
-Instructie voor het zelfstandig werken, in het kort: wat (opdracht 1), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (7 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af bij M1; de kluis lever je morgen in), klaar (begin aan opdracht 2).
+Instructie voor het zelfstandig werken, in het kort: wat (opdracht 1), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (7 minuten), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik teken af bij M1; de kluis lever je morgen in), klaar (begin aan opdracht 2).
 M1 aftekenen (ik loop rond): de kluis draait en alle drie de tests slagen. Dat is het bewijs dat het programma "werkt", precies zoals op slide 5.
 Computers: de eerste minuut gaat op aan opstarten. Wie niet op tijd is, doet de eerste regels op papier.
 Ik zeg nog eens dat de pins niet echt zijn.
@@ -243,7 +249,7 @@ const rijenB = [
 ]
 </script>
 
-# Welke namen bestaan?
+# Welke namen bestaan? Voorspel True of False.
 
 <Voorspel :breed="360" :rijen="rijenB" />
 
@@ -295,8 +301,8 @@ const standenC = [
     code: kop + eenMelding('Naam of pin klopt niet'),
     tests: [
       { t: 'sam, goede pin:\nWelkom sam', s: 'goed' },
-      { t: 'sam, foute pin:\n«Naam of pin klopt niet»', s: 'goed' },
-      { t: 'eva, onbekend:\n«Naam of pin klopt niet»', s: 'goed' },
+      { t: 'sam, foute pin:\nNaam of pin klopt niet', s: 'goed' },
+      { t: 'eva, onbekend:\nNaam of pin klopt niet', s: 'goed' },
     ],
     zeg: 'Ik pas de tests aan de nieuwe eis aan.',
   },
@@ -317,7 +323,7 @@ def inloggen(naam, pin):
       { t: 'sam, goede pin:\nWelkom sam', s: 'goed' },
       { t: 'sam, foute pin:\nNaam of pin klopt niet', s: 'goed' },
       { t: 'eva, onbekend:\nNaam of pin klopt niet', s: 'goed' },
-      { t: 'daan, 3 fouten, dan goed:\n«Geblokkeerd»', s: 'goed' },
+      { t: 'daan, 3 fouten, dan goed:\nGeblokkeerd', s: 'goed' },
     ],
     zeg: 'Gat 2 dicht, met een nieuwe test.',
   },
@@ -380,6 +386,8 @@ Geeft de probe iets anders, dan kijken we eerst of de teller bij Noor al hoger i
 2. Wat een aanvaller daarmee kon
 3. Wat ik deed, en het bewijs
 
+Schrijf nu 5a. Thuis: 5b en 7. Verdieping: ook de rest van 6.
+
 <!--
 MELDING, M4 (0:42 tot 0:46). Zo schrijft een beheerder een melding. Eén melding schrijven ze in de les (basis: gat 2, de pogingen). De tweede (gat 1, de namen) is huiswerk.
 Voorbeeld van mij, hardop en op papier: "Ik vond dat de kluis onbeperkt pogingen toeliet. Met een lus van tienduizend pogingen vond ik Noors pin na 1591 pogingen, in minder dan een seconde. Een aanvaller kan zo elk account openen. Ik heb een teller gemaakt die na drie fouten blokkeert; mijn probe stopt nu na drie pogingen en alle tests slagen."
@@ -396,6 +404,8 @@ Verdieping: de slide "Klaar?" staat tijdens het schrijven klaar voor wie al klaa
 - Bewaar alleen een hash met zout
 - Alle tests blijven slagen
 
+Dit is opdracht 6. Er staan hints bij.
+
 <!--
 VERDIEPING (staat aan tijdens 0:42 tot 0:46, geen eigen minuten). Opdracht 6 op het werkblad: de leerlingen schrijven `registreren(naam, pin)` met een hash en een zout (E2.3) en laten de tests blijven slagen.
 Eén vraag voor de leerlingen die klaar zijn: "Is een hash van een pin van vier cijfers veilig als iemand de hash heeft?" De meting op het werkblad (10 000 hashes in een fractie van een seconde) beantwoordt dat: nee, want er zijn maar tienduizend pins. Dit doen ze niet met een aanvalsprogramma; ze meten alleen de snelheid.
@@ -404,7 +414,7 @@ De rest is huiswerk.
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
 1. Een webwinkel telt geen pogingen. Wat doe je?
 2. Noem een gat uit je kluis en hoe je dat gemeten hebt.
