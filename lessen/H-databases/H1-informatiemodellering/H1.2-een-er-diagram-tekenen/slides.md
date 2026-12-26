@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H1.2 Een ER-diagram tekenen"
+title: "H1.2 ER-diagram: je database tekenen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
 ---
 
-# Eén tekening die iedereen hetzelfde leest
+# ER-diagram: je database tekenen
 
-Een ER-diagram tekenen
+Eén tekening die iedereen hetzelfde leest
 
 <!--
-Les H1.2. Vorige les: H1.1 (van verhaal naar model). Volgende les: H1.3 (van model naar tabellen).
+Les H1.2. Vorige les: H1.1 (een database ontwerpen, entiteiten en verbanden). Volgende les: H1.3 (van ER-diagram naar tabellen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.2 (één per leerling), potloden en liniaal en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 -->
 
@@ -39,7 +39,7 @@ Tweede vraag, mondeling, uit C5.1: "Een tabel leerlingen heeft kolommen. Wat is 
 
 # Smash groeit: twee nieuwe leden heten Sam
 
-Werkblad opdracht 1. Hoe vind je elk lid altijd precies één keer terug?
+Maak opdracht 1 en stop dan. Hoe vind je elk lid precies één keer terug?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1, alleen of in tweetallen, vier minuten. De tabel met zes leden staat op het werkblad: lid, naam, geboortejaar, woonplaats.
@@ -65,7 +65,7 @@ const rijen = [
   [6, 'Daan', 1998, 'Utrecht'],
 ]
 const stappen = [
-  { kolommen: [], zeg: 'Welke Sam is dit? Voorspel: wat lukt er?' },
+  { kolommen: [], zeg: 'Welke Sam is wie? Voorspel: bij welke kolommen lukt het?' },
   { kolommen: ['naam'] },
   { kolommen: ['naam', 'geboortejaar'] },
   { kolommen: ['naam', 'geboortejaar', 'woonplaats'] },
@@ -103,9 +103,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een sleutel kiezen of verzinnen
-- Tekenen: kaders, sleutels en lijnen
-- Opschrijven: een lijn in twee zinnen
+- Een sleutel kiezen of bedenken
+- Kaders, sleutels en lijnen tekenen
+- Een lijn in twee zinnen opschrijven
 
 </Stagger>
 
@@ -207,7 +207,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 2 en 3. D
 clicks: 5
 ---
 
-# Wij doen: team en trainer
+# Samen tekenen: team en trainer
 
 <ErDiagram :entiteiten="[
   { id: 'team', naam: 'Team', attributen: ['team_id', 'naam', 'trainingsdag'], sleutel: 'team_id', attrVanaf: 1, sleutelVanaf: 2, x: 0, y: 20 },
@@ -249,6 +249,8 @@ CONTROLE 3 (0:30 tot 0:32), doel 3. De klas gebruikt de wisbordjes. De tekening 
 Goed: C. Het verhaal zegt het omgekeerde: elk lid speelt in één team.
 Wie A of B kiest, kijkt naar de lijn en niet naar de getallen. Wie D kiest, heeft de tekening niet gelezen.
 Heeft minder dan 80% het goed, dan lees ik de tekening hardop voor in twee zinnen: "Een lid speelt in veel teams. Dat staat niet in het verhaal."
+Controle 5, mondeling: "Is een kader Leden goed, ja of nee? En een kader Lid?" Goed: nee, en ja. Het kader is het soort, in enkelvoud.
+Wie klaar is: verzin een situatie waarin deze tekening wél klopt.
 -->
 
 ---
@@ -257,7 +259,7 @@ clicks: 1
 
 # Een film draait meerdere keren. Welk diagram klopt?
 
-Een vertoning is van één film. Het getal staat bij het kader.
+Een vertoning is van één film. Welk getal hoort bij welk kader?
 
 <Keuze :opties="['Film N, Vertoning 1', 'Film 1, Vertoning N', 'Film N, Vertoning N', 'Film 1, Vertoning 1']" :goed="1" />
 
@@ -282,7 +284,7 @@ layout: default
 <!--
 UITLEG (0:34 tot 0:35). De klas leert dit alleen herkennen, niet tekenen. In boeken en programma's zie je vaak deze kraaienpoot. De poot staat op dezelfde plek als de N, het streepje op dezelfde plek als de 1.
 Ik vraag de klas: "Wat staat hier?" Ze lezen de twee zinnen: een lid speelt in één team, een team heeft veel leden.
-Een boek van school kan een andere notatie gebruiken. Ik kijk dat na. Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
+Gebruikt het schoolboek een andere notatie, dan noem ik die hier. Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
 Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde lijn, getekend op een andere manier.
 -->
 
@@ -290,17 +292,19 @@ Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde 
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3, 4. Vwo: 3, 5
-- Werk alleen, eerst twee minuten zonder hulp
+- Havo: opdracht 3, 4b en 4c. Vwo: 3, 5
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6
+- Klaar? Opdracht 7
+
+Thuis havo: 4a en 6. Thuis vwo: 4 en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Opdracht 6 is huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Huiswerk: havo opdracht 4a en 6, vwo opdracht 4 en 6.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en 2d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 let ik op twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
 -->
 
@@ -309,7 +313,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en
 # Wat neem je mee uit deze les?
 
 1. Kinderopvang: teken kind en groep met sleutels
-2. Lees je lijn voor in twee zinnen
+2. Schrijf je lijn op in twee zinnen
 3. Wat snap je nog niet helemaal?
 
 Je krijgt de gegevens op een briefje.
@@ -326,7 +330,7 @@ layout: end
 
 # Hoe zet je een veel-op-veel lijn in een tabel?
 
-Volgende les: van model naar tabellen
+Volgende les: van ER-diagram naar tabellen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. Een database kent alleen tabellen. Lid en Team kun je met een verwijzing koppelen, zoals leerling_id in C5.1. Maar lid en toernooi is veel-op-veel, en daar hoort ook het gegeven "betaald" bij.
