@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-vraag-met-twee-wegen",
     "titel": "Een vraag met twee wegen",
-    "intro": "Je mag in de achtbaan als je 140 cm of langer bent. Elk balletje is een bezoeker. Voorspel welke weg hij neemt en klik dan op **Volgende**.",
+    "intro": "Welke weg neemt elke bezoeker? Je mag erin als je 140 cm of langer bent. Voorspel en klik op **Start**.",
     "begrippen": [
       {
         "term": "Stroomdiagram",
@@ -40,7 +40,7 @@
     "dia": 7,
     "slug": "true-en-false",
     "titel": "True en False",
-    "intro": "Een vergelijking geeft `True` (waar) of `False` (niet waar). Bedenk bij elke vergelijking wat Python teruggeeft. Klik dan op **Volgende**.",
+    "intro": "Wat geeft Python terug als je getallen vergelijkt? Bedenk bij elke vergelijking het antwoord. Klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Vergelijkingstekens",
@@ -99,7 +99,7 @@
     "dia": 10,
     "slug": "if-zonder-else",
     "titel": "if zonder else",
-    "intro": "Achter `if` staat een vraag, en daaronder een ingesprongen blok. Dat blok draait alleen als het antwoord `True` is. Klik op **Volgende** en kijk welke regels draaien en welke niet.",
+    "intro": "Welke regels slaat Python over? Onder `if` staat een ingesprongen blok. Klik op **Start** en volg de bezoeker.",
     "begrippen": [
       {
         "term": "Blok",
@@ -143,7 +143,7 @@
     "dia": 12,
     "slug": "if-met-else",
     "titel": "if met else",
-    "intro": "Met `else` krijgt een `if` een tweede blok, dat draait als de vraag `False` is. Klik op **Volgende** en kijk bij elke bezoeker welke regels draaien.",
+    "intro": "Wat doet Python als het antwoord `False` is? Nu staat er ook `else` bij. Klik op **Start** en kijk welke regels draaien.",
     "begrippen": [
       {
         "term": "Blok",

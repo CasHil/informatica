@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Keuzes maken
+# Keuzes maken met if en else
 
-if en else
+Mag jij in de achtbaan?
 
 <!--
 VOORAF. Les D1.5. Vorige les: rekenen en expressies (D1.4). Volgende les: elif, and, or en not (D1.6).
@@ -101,9 +101,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: True of False bij een vergelijking
-- Voorspellen: welke regels draaien
-- Schrijven: een programma met if en else
+- Bepalen of een vergelijking True is
+- Voorspellen welke regels Python uitvoert
+- Een programma schrijven met if en else
 
 </Stagger>
 
@@ -216,8 +216,16 @@ const waar = 'Stap maar in!\nVeel plezier.'
 <!--
 UITLEG stap 3 en VOORDOEN (0:16 tot 0:20). Eén nieuw idee: if, een voorwaarde, een dubbele punt, en daaronder een blok dat inspringt. Het blok draait alleen als de voorwaarde True is.
 Ik wijs eerst drie dingen aan in de code: het woord if, de dubbele punt aan het eind van regel 2, en de vier spaties voor regel 3 en 4. Ik loop de code regel voor regel na en noem de waarden hardop. Verbinding: elke regel hoort bij een plek in het diagram van slide 4.
-Klik 1 tot en met 4: ik typ 150. De hardop-denkzinnen staan in het lesplan. Voor klik 3 voorspelt de klas: links of rechts?
-Klik 5 tot en met 7: ik typ 120. Voor klik 7 vraag ik: "Welke regels slaat Python over?" Regel 3 en 4. "Hoe weet Python waar het blok ophoudt?" Regel 5 springt niet meer in.
+Bij elke invoer stel ik drie vragen: "Wat is de vraag?" "True of False?" "Welke regels draaien, welke niet?"
+Klik 1: "Ik typ 150. Regel 1 maakt er een getal van en stopt het in lengte."
+Klik 2: "Wat is de vraag? Is 150 groter dan of gelijk aan 140?"
+Klik 3: "True. Dan draait het blok: regel 3 en 4, want die springen in." Voor deze klik voorspelt de klas: links of rechts?
+Klik 4: "Regel 5 springt niet in. Die hoort niet bij de if en draait altijd."
+Klik 5: "Opnieuw, nu typ ik 120."
+Klik 6: "Wat is de vraag? Is 120 groter dan of gelijk aan 140?"
+Klik 7: "False. Python slaat het hele blok over en gaat verder bij regel 5." Voor deze klik voorspelt de klas weer.
+Na klik 7 vraag ik: "Hoe weet Python waar het blok ophoudt?" Aan de inspringing: regel 5 springt niet in.
+"Een blok draait" betekent: Python voert die regels uit.
 Vier spaties is de afspraak. In Thonny en de meeste editors komen ze vanzelf na de dubbele punt.
 CONTROLE 3, wisbordje: "Is print("Stap maar in!") de voorwaarde, ja of nee?" (nee: de voorwaarde is lengte >= 140 achter if, de print hoort bij het blok eronder).
 -->
@@ -272,9 +280,15 @@ const regels = { invoer: [1], vraag: [2], waar: [3], onwaar: [4, 5], na: [6] }
 <!--
 UITLEG stap 4 en VOORDOEN (0:22 tot 0:26). Eén nieuw idee: else. Dat is Engels voor "anders". Het blok onder else draait precies dan als de voorwaarde False is.
 Ik wijs aan: else staat recht onder if, zonder inspringing, zonder eigen voorwaarde, met een dubbele punt.
-Klik 1 tot en met 4: ik typ 120. Vanaf klik 2 zegt de klas mee: "Wat is de vraag?" "True of False?" "Welk blok draait?"
-Klik 5 tot en met 8: ik typ 140. Voor klik 7 schrijft iedereen True of False op het wisbordje.
-Er draait altijd precies één van de twee blokken. Nooit allebei, nooit geen van beide.
+Voor klik 1: "Iedereen schrijft op wat er bij 120 op het scherm komt."
+Vanaf klik 2 zegt de klas de drie vragen mee: "Wat is de vraag?" "True of False?" "Welke regels draaien?"
+Klik 1 en 2: "Ik typ 120. Is 120 groter dan of gelijk aan 140?"
+Klik 3: "False. Het blok onder if sla ik over, het blok onder else draait."
+Klik 4: "Regel 6 springt niet in en draait altijd. De twee wegen komen weer samen."
+Klik 5 en 6: "Nu typ ik 140, de grens van het begin. Is 140 groter dan of gelijk aan 140?"
+Klik 7: "Er staat 'of gelijk aan', dus True. Het blok onder if draait, else sla ik over." Voor deze klik schrijft iedereen True of False op het wisbordje.
+Klik 8: "En weer regel 6. Er draait altijd precies één van de twee blokken."
+Nooit allebei, nooit geen van beide.
 -->
 
 ---
@@ -340,13 +354,13 @@ Heeft minder dan 80% het goed, doe dan 1c samen op het bord, regel voor regel, e
 # Nu jij: werk verder op het werkblad
 
 - Havo: 2, 3 en 4
-- Vwo: 3, 4 en 5
+- Vwo: 4, 5 en 7
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Thuis: 6.
+Klaar? Havo: 7. Thuis havo: 4 afmaken en 6. Thuis vwo: 5 en 7 afmaken en 6.
 
 </div>
 
@@ -354,11 +368,11 @@ Klaar? Opdracht 7. Thuis: 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 5 of 6 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
-Opdracht 3 is op de computer: het poortje van de achtbaan. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo: opdracht 7).
+Na de eerste twee minuten ga ik naar wie controle 5 of 6 fout had: samen doen we opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Opdracht 3 en 4b zijn op de computer.
 Veel gezien: de dubbele punt vergeten, = typen waar == moet, else laten inspringen, int() vergeten bij de invoer.
-Huiswerk havo: opdracht 4 afmaken en opdracht 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 5d, 5e en 6, ongeveer 15 minuten.
+Huiswerk havo: opdracht 4 afmaken en opdracht 6, ongeveer 20 minuten. Huiswerk vwo: wat nog niet af is van 5 en 7, en opdracht 6, ongeveer 20 minuten.
 -->
 
 ---

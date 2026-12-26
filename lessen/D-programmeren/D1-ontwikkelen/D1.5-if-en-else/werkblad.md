@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag.
+
 Deze tabel heb je bij alle opdrachten nodig.
 
 | teken | betekenis | voorbeeld | uitkomst |
@@ -13,18 +15,20 @@ Deze tabel heb je bij alle opdrachten nodig.
 | `<=` | kleiner dan of gelijk aan | `5 <= 5` | `True` |
 | `>=` | groter dan of gelijk aan | `3 >= 5` | `False` |
 
-Let op: één `=` stopt een waarde in een vakje. Twee `==` vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: `"ja" == "ja"` is `True`.
+Let op: één `=` stopt een waarde in een vakje. Twee `==` vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: `"ja" == "ja"` is `True`. Hoofdletters tellen mee: `"Ja" == "ja"` is `False`.
 
-> **Zo werkt een keuze.** Achter `if` staat de voorwaarde: een vergelijking met `True` of `False` als uitkomst. Is die `True`, dan draait het blok onder `if` (de ingesprongen regels); is hij `False`, dan het blok onder `else`. Achter de voorwaarde en achter `else` staat een dubbele punt, en de regels van een blok springen vier spaties in.
+> **Zo werkt een keuze.** Achter `if` staat de voorwaarde: een vergelijking met `True` of `False` als uitkomst. Is die `True`, dan draait het blok onder `if`: Python voert de ingesprongen regels uit. Is hij `False`, dan draait het blok onder `else`. Achter de voorwaarde en achter `else` staat een dubbele punt, en de regels van een blok springen vier spaties in.
 
 ```python
-if lengte >= 140:
-    print("Stap maar in!")
+if saldo >= 5:
+    print("Kaartje gekocht.")
 else:
-    print("Helaas, te klein.")
+    print("Te weinig geld.")
 ```
 
 ## Opdracht 1: welke regels draaien?
+
+Weet je nog? `%` geeft de rest van een deling: `9 % 4` is `1`.
 
 ```python
 getal = int(input("Getal? "))
@@ -112,7 +116,7 @@ print("Fout wachtwoord.")
 
 **a.** Omcirkel de drie fouten en schrijf het programma goed op.
 
-**b.** Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?
+**b.** Typ het foute programma precies over en voer het uit. Welke fout meldt Python als eerste, en op welke regel? Verbeter die fout en voer het opnieuw uit, tot het programma werkt.
 
 **c.** In het verbeterde programma typt iemand `Geheim`, met een hoofdletter. Wat komt er op het scherm, en waarom?
 
@@ -159,3 +163,25 @@ Een webwinkel geeft 5 euro korting op een bestelling van 50 euro of meer.
 **b.** Test je programma met twee dezelfde getallen. Wat laat het zien?
 
 **c.** Welk blok draait er bij b, en waarom?
+
+**d.** Verander in je programma `>` in `>=`, of andersom. Bestaan er twee getallen waarbij je nu iets anders ziet? Leg uit in één zin.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Reken eerst `getal % 2` uit. Vergelijk die uitkomst dan met 0.
+- **Opdracht 1, hint 2.** Kijk bij elke regel of hij inspringt. Bij welk blok hoort hij dan?
+- **Opdracht 2, hint 1.** Zet eerst de waarde uit het vakje op de plek van de naam.
+- **Opdracht 2, hint 2.** De eerste rij wordt `5 < 8`. Is dat waar?
+- **Opdracht 3, hint 1.** Achter `if` staat een vergelijking met `lengte` en 140.
+- **Opdracht 3, hint 2.** Welk teken past bij "of langer"? Kijk in de tabel bovenaan.
+- **Opdracht 4, hint 1.** Kijk per regel naar drie dingen: het teken, de dubbele punt en het inspringen.
+- **Opdracht 4, hint 2.** Eén regel heeft twee fouten. Begin bij de regel met `if`.
+- **Opdracht 5, hint 1.** Bij a: bij welke leeftijd verandert het antwoord van het programma?
+- **Opdracht 5, hint 2.** Bij b en c: is de uitkomst van `input()` een getal of tekst?
+- **Opdracht 5, hint 3.** Bij e: stopt het programma bij d? Hoe merk je dan dat er iets fout is?
+- **Opdracht 6, hint 1.** Wanneer moet het bedrag veranderen? Dat wordt je voorwaarde.
+- **Opdracht 6, hint 2.** In het blok staat `bedrag = bedrag - 5`.
+- **Opdracht 7, hint 1.** Vraag twee getallen met `int()`, zoals in opdracht 3.
+- **Opdracht 7, hint 2.** De voorwaarde vergelijkt het eerste getal met het tweede.

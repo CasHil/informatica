@@ -138,6 +138,8 @@ else:
 
 **c.** (I) Het blok onder `else`: `4 > 4` is False, dus het programma laat `b` zien. Dat klopt toch, want de getallen zijn gelijk. Wie liever "ze zijn gelijk" meldt, heeft een derde weg nodig: dat is de les van volgende keer.
 
+**d.** (I) Nee. `>` en `>=` verschillen alleen als de twee getallen gelijk zijn. Dan draait er een ander blok, maar beide blokken laten hetzelfde getal zien. Een leerling die een eigen melding per blok schreef, mag wel een verschil noemen bij gelijke getallen.
+
 ## Exit-ticket
 
 1. (T1, doel 1) `7 != 7` is `False`. `5 <= 5` is `True`. Veelgemaakte fout: `7 != 7` True (`!=` gelezen als "is gelijk aan").

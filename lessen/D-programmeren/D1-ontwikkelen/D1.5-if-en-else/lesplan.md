@@ -43,7 +43,7 @@ De doelen komen pas op slide 6, na het poortje van de achtbaan: de klas kiest ee
 
 Het langste stuk uitleg achter elkaar loopt van slide 7 tot 10: 9 minuten, met een wisbordvraag bij elke rij en op slide 9.
 
-> **Loopt de les uit?** Klik op slide 4 snel door de tweede bezoeker (120). Havo maakt opdracht 2 en 4 dan thuis. Sla slide 11 en 13 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik op slide 4 snel door de tweede bezoeker (120), want slide 10 laat 120 opnieuw zien. Havo maakt opdracht 2 en 4 dan thuis. Sla slide 11 en 13 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -52,7 +52,9 @@ Het langste stuk uitleg achter elkaar loopt van slide 7 tot 10: 9 minuten, met e
 - Goed: B (`1`). 2 past 3 keer in 7, er blijft 1 over.
 - A (`3.5`): gewoon gedeeld. C (`3`): de hele keren. D (`0`): 7 is volgens de leerling deelbaar door 2.
 
-Vraag daarna mondeling: "En als je 8 typt?" (0). "Aan de rest zie je dus of een getal even is." Dat heb je bij opdracht 1 nodig. Tweede vraag, uit S.1: "Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die mocht. Welke twee antwoorden kon je geven?" (ja of nee). Zeg: "Een vraag met ja of nee: daar draait vandaag alles om."
+Vraag daarna mondeling: "En als je 8 typt?" (0). "Aan de rest zie je dus of een getal even is." Dat heb je bij opdracht 1 nodig. Tweede vraag, uit S.1 (de puzzel): "Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die mocht. Welke twee antwoorden kon je geven?" (ja of nee). Zeg: "Een vraag met ja of nee: daar draait vandaag alles om."
+
+Ging vraag 3 van het exit-ticket van D1.4 (rekenen met `//` en `%`) slecht? Teken dan eerst de balk op het bord: 7 verdeeld in stukken van 2.
 
 ## Uitleg in kleine stappen
 
@@ -90,28 +92,11 @@ Helpende vragen: "Waarom mag 139 niet?" en "Welke lengte is het lastigst voor he
 2. "True of False?"
 3. "Welke regels draaien, welke niet?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik typ 150. Regel 1 maakt er een getal van en stopt het in lengte." |
-| 2 | "Wat is de vraag? Is 150 groter dan of gelijk aan 140?" |
-| 3 | "True. Dan draait het blok: regel 3 en 4, want die springen in." |
-| 4 | "Regel 5 springt niet in. Die hoort niet bij de if en draait altijd." |
-| 5 | "Opnieuw, nu typ ik 120." |
-| 6 | "Wat is de vraag? Is 120 groter dan of gelijk aan 140?" |
-| 7 | "False. Python slaat het hele blok over en gaat verder bij regel 5." |
+De zinnen per klik staan in de notities.
 
 Laat voor klik 3 en 7 voorspellen: links of rechts in het diagram? Vraag na klik 7: "Hoe weet Python waar het blok ophoudt?" (aan de inspringing). Sluit af met moment 3 op het wisbordje: "Is `print("Stap maar in!")` de voorwaarde, ja of nee?" (nee: de voorwaarde is `lengte >= 140` achter `if`; de `print` hoort bij het blok eronder).
 
-**Slide 12, 4 minuten.** Hetzelfde poortje met `else`. Wijs aan: `else` staat recht onder `if`, heeft geen voorwaarde en wel een dubbele punt. Vanaf klik 2 zegt de klas de drie vragen mee.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 en 2 | "Ik typ 120. Is 120 groter dan of gelijk aan 140?" |
-| 3 | "False. Het blok onder if sla ik over, het blok onder else draait." |
-| 4 | "Regel 6 springt niet in en draait altijd. De twee wegen komen weer samen." |
-| 5 en 6 | "Nu typ ik 140, de grens van het begin. Is 140 groter dan of gelijk aan 140?" |
-| 7 | "Er staat 'of gelijk aan', dus True. Het blok onder if draait, else sla ik over." |
-| 8 | "En weer regel 6. Er draait altijd precies één van de twee blokken." |
+**Slide 12, 4 minuten.** Hetzelfde poortje met `else`. Wijs aan: `else` staat recht onder `if`, heeft geen voorwaarde en wel een dubbele punt. Laat vóór klik 1 iedereen opschrijven wat er bij 120 op het scherm komt. Vanaf klik 2 zegt de klas de drie vragen mee. De zinnen per klik staan in de notities.
 
 Laat voor klik 7 True of False op het wisbordje schrijven. Wie False schrijft, leest `>=` als `>`.
 
@@ -147,18 +132,18 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je 1c klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6 (ongeveer 20 minuten), vwo doet 5d, 5e en 6 (ongeveer 15 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 op papier en vult de tabel met de hand in.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 4, 5 en 7. Opdracht 2 is op papier, opdracht 3 en 4b op de computer. De eerste twee minuten werkt iedereen alleen. Havo die klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6, vwo maakt 5 en 7 af en doet 6 (allebei ongeveer 20 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 op papier en vult de tabel met de hand in. Zonder Python thuis vervalt 4b.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 2 | vastzetting | Acht vergelijkingen: True of False | in de les | overslaan |
-| 3 | synthese | Het poortje van de achtbaan, testen, de regel aanpassen | in de les | in de les |
+| 3 | synthese | Het poortje van de achtbaan, testen, de regel aanpassen | in de les | overslaan |
 | 4 | verdieping | Drie fouten in een programma met een wachtwoord | beginnen, thuis afmaken | in de les |
-| 5 | verdieping | Grenswaarden kiezen; wat er misgaat zonder `int()` | extra | 5a tot 5c in de les, de rest thuis |
+| 5 | verdieping | Grenswaarden kiezen; wat er misgaat zonder `int()` | extra | in de les, wat niet af is thuis |
 | 6 | synthese | Korting vanaf 50 euro | huiswerk | huiswerk |
-| 7 | synthese | Het grootste van twee getallen | extra | extra |
+| 7 | synthese | Het grootste van twee getallen | extra | in de les, wat niet af is thuis |
 
-Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 5 of 6 fout had, begint met jou aan opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1: welke regel, welk woord? Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien:
+Ga na de eerste twee minuten naar wie moment 5 of 6 fout had; samen doen jullie opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1 (de eerste programma's): welke regel, welk woord? Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien:
 
 - de dubbele punt vergeten (`SyntaxError: expected ':'`);
 - `=` waar `==` moet (Python vraagt zelf of je `==` bedoelde);
@@ -181,7 +166,7 @@ Na de les: vraag 1 goed … %, `7 != 7` True … %. Vraag 2 goed … %, `groot` 
 ## Differentiatie havo/vwo
 
 - **Havo:** vergelijkingen uitrekenen (opdracht 2) hoort bij de basis. Bij opdracht 3 staat het programma klaar op drie plekken na.
-- **Vwo:** slaat opdracht 2 over en redeneert in opdracht 5 over testen: welke drie waarden heb je minstens nodig bij een grens (net eronder, erop, net erboven)? En waarom is `"18" == 18` gevaarlijker dan een programma dat stopt?
+- **Vwo:** slaat opdracht 2 en 3 over en redeneert in opdracht 5 over testen: welke drie waarden heb je minstens nodig bij een grens (net eronder, erop, net erboven)? En waarom is `"18" == 18` gevaarlijker dan een programma dat stopt?
 - **Sneller klaar:** opdracht 7, het grootste van twee getallen.
 - **Meer steun nodig:** teken bij opdracht 3 eerst het diagram van slide 4 na, en schrijf erbij welke regel bij welk blok hoort.
 
@@ -206,7 +191,7 @@ Na de les: vraag 1 goed … %, `7 != 7` True … %. Vraag 2 goed … %, `groot` 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer voor opdracht 3, 6 en 7.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4, 6 en 7.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer. Python 3.9 en ouder zegt bij een vergeten dubbele punt en bij `=` in een voorwaarde alleen `SyntaxError: invalid syntax`, en bij de inspringing `IndentationError: expected an indented block` zonder het regelnummer van de `else`. De TypeError van opdracht 5b is in alle versies gelijk.
 - Unplugged, als alternatief: [Kiezen met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/kiezen-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 15 minuten). Een kaartspel met steeds ingewikkelder keuzeregels; dient doel 2. Haal de bestanden van hun site.
