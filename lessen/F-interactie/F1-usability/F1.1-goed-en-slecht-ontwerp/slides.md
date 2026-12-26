@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
 ---
 
-# Waarom snap je dit niet?
+# Goed en slecht ontwerp herkennen
 
-Goed en slecht ontwerp herkennen
+Waarom snap je soms niet hoe iets werkt?
 
 <!--
 Les F1.1. Vorige les: E2.3 (laatste les van domein E; niets daaruit nodig). Volgende les: F1.2 Tien vuistregels voor een goede interface.
@@ -20,9 +20,9 @@ Klaarleggen: wisbordjes en stiften, werkblad F1.1 (één per leerling), briefjes
 clicks: 1
 ---
 
-# Je typt "dertien" bij een leeftijdsvraag. Wat gebeurt er?
+# Je typt "dertien" als leeftijd. Wat gebeurt er?
 
-Jouw programma gebruikt `int(input())`, dat tekst omzet in een geheel getal. Schrijf de letter op je wisbordje.
+Je programma leest je leeftijd met `int(input())`.
 
 <Keuze :opties="['Het rekent door met 13', 'Het stopt met een foutmelding', 'Het vraagt het opnieuw', 'Het maakt er 0 van']" :goed="1" />
 
@@ -35,11 +35,11 @@ Tweede vraag mondeling, uit E2.1: "Welke drie eigenschappen kan een bedreiging a
 
 ---
 
-# Drie lessen: zien, benoemen, beoordelen
+# Drie lessen over goed en slecht ontwerp
 
-- F1.1 (vandaag): zien wat er misgaat
-- F1.2: tien vuistregels geven het een naam
-- F1.3: zelf een interface beoordelen
+- Vandaag: zien wat er misgaat
+- Les 2: de problemen een naam geven
+- Les 3: zelf een app beoordelen
 
 <!--
 OVERZICHT (binnen 0:00 tot 0:03, ongeveer 30 seconden). De voorstructurering van de unit Usability: vandaag kijken we, in F1.2 krijgt wat we zien een naam, in F1.3 beoordeel en verbeter je zelf een interface.
@@ -57,7 +57,7 @@ ONTDEKKEN voorbeeld 1 (0:03 tot 0:07). Een leerling komt naar voren en vult het 
 De leerling typt naam, een datum zoals die hem het eerst invalt (bijvoorbeeld 3 mei 2010 of 3-5-2010), klas, en drukt op Verzenden. Drie seconden gebeurt er niets; dan "Fout 17" en alles is leeg.
 Daarna drukt iemand op Wissen: weg, zonder vraag. Laat het nog één keer proberen: de klas roept welke notatie het zou kunnen zijn.
 Op het werkblad, opdracht 1, schrijft iedereen bij voorbeeld 1 in eigen woorden: wat ging er mis, en wat dacht je op dat moment? Eén tot twee zinnen. Ik help niet met woorden. Ik loop rond en lees mee: welke woorden kiezen ze? Die gebruik ik straks.
-De knop "Docent: de verborgen regel" laat alleen ik zien, pas als de klas er echt niet uitkomt.
+De knop "Toon de verborgen regel" gebruik ik, pas als de klas er echt niet uitkomt.
 -->
 
 ---
@@ -75,7 +75,7 @@ Daarna: "Maak een kopie van de notitie." Een leerling doet het via het menu: vie
 
 ---
 
-# Je wilt naar buiten. Trekken of duwen?
+# Hoe krijg je deze deur open?
 
 <Deur />
 
@@ -94,7 +94,7 @@ layout: statement
 
 # Wat hebben deze drie gemeen?
 
-Zeg het in je eigen woorden
+Zeg het samen in één zin
 
 <!--
 ONTDEKKEN afsluiten (0:13 tot 0:14). Elk tweetal zegt in één zin wat formulier, pictogrammen en deur gemeen hebben. Ik vraag drie tweetallen en schrijf hun woorden op het bord. Ik corrigeer niets: de woorden zijn straks mijn aanknopingspunt.
@@ -110,9 +110,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beschrijven: een klacht in drie delen
-- Uitleggen: waarom het aan het ontwerp ligt
-- Sorteren: klachten onder de drie vragen
+- Een klacht in drie delen beschrijven
+- Uitleggen waarom het aan het ontwerp ligt
+- Een klacht bij de juiste vraag zetten
 
 </Stagger>
 
@@ -124,7 +124,7 @@ Waarom dit ertoe doet: iedereen gebruikt dagelijks tientallen ontwerpen, en bijn
 
 ---
 
-# Maken veel mensen dezelfde fout, dan is het ontwerp fout
+# Gaat het vaak mis? Dan ligt het aan het ontwerp
 
 Het handvat **nodigt uit** om te trekken. Dat is de <Marker>uitnodiging</Marker> van een ontwerp.
 
@@ -155,7 +155,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 6 en laat ik "Betere d
 clicks: 3
 ---
 
-# Elke gebruiker stelt drie stille vragen
+# Een gebruiker heeft steeds drie vragen
 
 <Stagger :at="1">
 
@@ -210,7 +210,7 @@ Heeft minder dan 80% klacht 3 en 6 goed, dan sorteren we nog twee klachten uit h
 clicks: 1
 ---
 
-# De app toont na betalen geen bevestiging. Welke vraag?
+# Je betaalt in een app en ziet niets. Welke vraag?
 
 <Keuze :opties="['Wat als ik iets fout doe?', 'Wat gebeurt er nu?', 'Wat kan ik hier doen?']" :goed="1" />
 
@@ -254,7 +254,7 @@ Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in dr
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 4
 - Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 5
+- Thuis havo: 5. Thuis vwo: 3 en 5.
 
 <Timer :minuten="14" />
 
@@ -262,6 +262,7 @@ Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in dr
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in.
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
 Geen computer nodig. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3, 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
+Wie klaar is, begint aan het huiswerk. Daarna mag opdracht 6.
 Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 (9 minuten). Huiswerk: opdracht 5 voor iedereen, vwo ook opdracht 3.
 -->
 

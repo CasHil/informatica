@@ -12,9 +12,9 @@ Een leerling vult voor de klas een formulier in en krijgt alleen "Fout 17" te zi
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E2.3 Wachtwoorden veilig opslaan en andere beveiliging (de laatste les van domein E) |
 | **Volgende les** | F1.2 Tien vuistregels voor een goede interface |
-| **Voorkennis** | `int(input())` en de fout bij tekst die geen getal is (D1.3); een melding van een fout in drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24, herhaald in D2.6) |
+| **Voorkennis** | `int(input())` en de fout bij tekst die geen getal is (D1.3, invoer lezen); een fout melden in drie delen: wat ik deed, verwachtte en zag (D1.24, practicum; herhaald in D2.6, code beoordelen) |
 
-Uit domein E is niets nodig: een school die F eerder geeft, kan deze les zonder aanpassing geven. De klacht in drie delen leunt op D1.24; zonder die les duurt slide 15 een minuut langer.
+Uit domein E (beveiliging) is niets nodig: een school die F eerder geeft, kan deze les zonder aanpassing geven. De klacht in drie delen leunt op D1.24; zonder die les duurt slide 15 een minuut langer.
 
 ## Leerdoelen
 
@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar is slide 9: 3 minuten, met een vraag aan d
 - Goed: B (het programma stopt met een ValueError).
 - A: denkt dat Python woorden voor getallen kent. C: beschrijft wat een goed programma zou doen. D: verwart `int` met een standaardwaarde.
 
-Vraag daarna, nog zonder antwoord: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat drie leerlingen kiezen; op slide 9 kom je erop terug. Tweede vraag, uit E2.1: "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit en beschikbaarheid).
+Vraag daarna, nog zonder antwoord: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat drie leerlingen kiezen; op slide 9 kom je erop terug. Tweede vraag, uit E2.1 (wat kan er misgaan met gegevens): "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit en beschikbaarheid).
 
 **Slide 3, een halve minuut.** Vandaag kijken we wat er misgaat, in F1.2 krijgt het een naam, in F1.3 beoordeel je zelf een interface.
 
@@ -86,12 +86,7 @@ Helpende vragen: "Wat dacht je dat er zou gebeuren?", "Waar zag je dat aan?" en 
 
 **Slide 12, 3 minuten.** Je sorteert twee klachten, met steeds dezelfde vraag: komt het probleem vóór of na mijn actie?
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het handvat zegt: trekken. Het moet duwen. Wat kon de bezoeker niet zien? Wat hij met de deur kon doen." |
-| 2 | "Gaat het om wat er al staat, of om wat er daarna gebeurt? Wat ik zie voor ik iets doe: kolom 1." |
-| 3 | "Na Verzenden gebeurt drie seconden niets. Het probleem begint ná mijn actie." |
-| 4 | "Na mijn actie en ik zie niets: kolom 2. Na mijn actie en ik kan niet terug: kolom 3." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -129,6 +124,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste
 | 3 | Drie ontwerpen verbeteren | in de les | huiswerk |
 | 4 | Waarom een goed ontwerp werkt (vwo) | extra | in de les |
 | 5 | Zelf een slecht ontwerp zoeken | huiswerk | huiswerk |
+| 6 | Lastig met opzet (extra) | extra | extra |
 
 Huiswerk havo: ongeveer 10 minuten. Huiswerk vwo: ongeveer 18 minuten. Wie bij moment 3, 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
@@ -148,7 +144,7 @@ Na de les: vraag 1 alle drie de delen … %. Vraag 2 "het ontwerp" … %, "de ge
 
 - **Havo:** klachten sorteren en drie ontwerpen verbeteren in één zin (opdracht 2 en 3).
 - **Vwo:** onderzoekt in opdracht 4 waarom een goed ontwerp bijna niet opvalt en waarom slechte ontwerpen blijven bestaan. Dat is de aanloop naar beoordelen in F1.3.
-- **Sneller klaar:** opdracht 5 alvast beginnen.
+- **Sneller klaar:** opdracht 5 alvast beginnen, daarna opdracht 6.
 - **Meer steun nodig:** opdracht 2 met de vraag "vóór of na mijn actie?" erbij, en de opmerking dat een grensgeval twee goede antwoorden mag hebben.
 
 ## Misconcepties
@@ -166,8 +162,9 @@ Na de les: vraag 1 alle drie de delen … %. Vraag 2 "het ontwerp" … %, "de ge
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
-- Slide 4, 5 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Laat de knop "Docent: de verborgen regel" bij het formulier alleen zien als de klas er niet uitkomt.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Leerlingen hebben geen computer nodig.
+- Voor jou: een computer met beamer voor de dia's.
+- Slide 4, 5 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Gebruik de knop "Toon de verborgen regel" bij het formulier alleen als de klas er niet uitkomt.
 - De drie voorbeelden gebruiken geen echte merken of schermafbeeldingen van echte producten.
 - De drie vragen zijn een eenvoudige indeling voor deze les, afgeleid van Norman (zien wat kan, terugkoppeling krijgen, fouten herstellen); het is geen vaste indeling uit de vakliteratuur.
 - Bron voor de deur en de uitnodiging: Don Norman, The Design of Everyday Things, herziene uitgave (Basic Books, 2013; oorspronkelijk 1988), https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/, geraadpleegd 8 december 2026.
