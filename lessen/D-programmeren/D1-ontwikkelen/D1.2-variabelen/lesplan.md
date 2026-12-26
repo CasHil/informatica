@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8 en 9: 6 minuten
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Wat zet `print("Hoi", "Sam")` met daaronder `# print("Doei")` op het scherm? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. Wat zet `print("Hoi", "Sam")` met daaronder `# print("Doei")` op het scherm? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: A (`Hoi Sam`).
 - B (`HoiSam`): de spatie van de komma vergeten. C (met `Doei`): het hekje vergeten. D: de aanhalingstekens meegeprint.
@@ -136,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 9 minuten.** Begin pas als moment 7 goed ging. Anders doe je eerst opdracht 3a klassikaal en vervalt de wisselpuzzel.
 
-De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie die thuis niet heeft, doet 6b tot en met 6e op papier. Opdracht 7 is extra.
+De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; vwo maakt eerst 5e. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie thuis geen Python heeft, doet 6b tot en met 6e op papier, met precies wat er op het scherm komt. Opdracht 7 is extra.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -145,9 +145,9 @@ De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 
 | 3c, 3d | vastzetting | `print("stad")` tegenover `print(stad)` | in de les | in de les |
 | 4a | vastzetting | Welke namen mogen? | in de les | huiswerk |
 | 4b | verdieping | Betere namen kiezen | huiswerk | huiswerk |
-| 4c, 4d | verdieping | Een tikfout in een naam | extra | in de les |
-| 5a tot 5d | verdieping | `5 = aantal` en de wisselpuzzel | extra | in de les |
-| 5e | verdieping | Drie waarden doorschuiven | extra | extra |
+| 4c, 4d | verdieping | Een tikfout in een naam | mag, na opdracht 6 | in de les |
+| 5a tot 5d | verdieping | `5 = aantal` en de wisselpuzzel | mag, na opdracht 6 | in de les |
+| 5e | verdieping | Drie waarden doorschuiven | mag, na opdracht 6 | extra |
 | 6 | synthese | Een eigen programma op de computer | huiswerk | huiswerk |
 | 7 | verdieping | Wisselen zonder extra variabele, met `+` en `-` | extra | extra |
 
@@ -176,7 +176,7 @@ Na de les: vraag 1 `9 2` … %, `9 9` … %, `2 2` … %, anders … %. Vraag 2 
 
 - **Havo:** vakjes bijhouden met de tabel (3a, 3b), het verschil tussen een naam en tekst (3c, 3d) en de regels voor namen (4a). De wisselpuzzel zien ze klassikaal op slide 17.
 - **Vwo:** slaat 3a over, leest een foutmelding bij een tikfout in een naam (4c, 4d) en redeneert in opdracht 5 waarom `5 = aantal` niet kan en hoe je twee waarden omwisselt. 5e is voor wie tijd over heeft.
-- **Sneller klaar:** opdracht 6 op de computer.
+- **Sneller klaar:** opdracht 6 op de computer; vwo maakt eerst 5e.
 - **Meer steun nodig:** bij elke regel vakjes tekenen in plaats van de tabel, en opdracht 3a samen met jou.
 
 ## Misconcepties
@@ -199,7 +199,7 @@ Na de les: vraag 1 `9 2` … %, `9 9` … %, `2 2` … %, anders … %. Vraag 2 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per leerling een wisbordje, stift en exit-briefje.
+- Per leerling een wisbordje, stift en exit-briefje. Naamstokjes.
 - Computers met Python 3 alleen voor opdracht 6 (huiswerk, of in de les voor wie klaar is). In Thonny laat het venster "Variables" de vakjes zien.
 - Slide 17 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer. Bij opdracht 4 staan `^^^^^^^` er vanaf 3.11 en `Did you mean` vanaf 3.10; regelnummer en `name 'leeftjd' is not defined` zijn overal gelijk. Bij `5 = aantal` zegt Python 3.9 en ouder alleen `cannot assign to literal`.

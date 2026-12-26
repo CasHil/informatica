@@ -142,6 +142,8 @@ print("Ik woon in", stad)
 
 **a.** Welke namen mogen in Python? Zet een kruisje. Schrijf bij de namen die niet mogen waarom niet.
 
+> **Regels voor een naam.** Een naam bestaat uit letters, cijfers en het lage streepje `_`. Andere tekens mogen niet, ook geen spatie en geen gewoon streepje `-`. Het eerste teken is geen cijfer.
+
 | naam | mag | mag niet | waarom niet? |
 | --- | --- | --- | --- |
 | `leeftijd` | | | |

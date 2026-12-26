@@ -100,6 +100,7 @@ Ik zeg waar de klas op let: wat b is nadat a is veranderd.
 Eén minuut in tweetallen: "Overtuig je buur." Daarna nog een keer stemmen. Dan pas klikken.
 Goed: A. De meeste klassen kiezen eerst B: ze denken dat b aan a vastzit. Dat is precies de fout die ik wil zien voordat ik iets uitleg.
 Vraag na de klik: "b is 5 gebleven, terwijl a 7 werd. Wat heeft b dus gekregen op regel 2?" Een leerling verklaart het verschil met de stemming.
+Iedereen schrijft nu 1d op.
 -->
 
 ---
@@ -220,6 +221,7 @@ B: de leerling denkt nog dat tweede meeverandert met eerste. Terug naar slide 9,
 C: de leerling denkt dat de eerste waarde blijft. Terug naar slide 8, klik 3.
 D: de volgorde in print omgedraaid, of gegokt.
 Heeft minder dan 80% het goed, dan teken ik twee vakjes op het bord en een leerling vult ze regel voor regel in.
+Zeg erbij: "Klaar? Zet één regel vlak voor de print, zodat er Noor Noor komt. En welke regel geeft Sam Sam?" (tweede = eerste, en eerste = tweede)
 -->
 
 ---
@@ -300,7 +302,7 @@ aantal_levens = 3
 </div>
 </div>
 
-Een naam bestaat uit letters, cijfers en het streepje `_`. Geen spaties, en niet beginnen met een cijfer.
+Een naam bestaat uit letters, cijfers en het lage streepje `_`. Geen spaties, en niet beginnen met een cijfer.
 
 <!--
 UITLEG stap 4 (0:25 tot 0:27). Eén nieuw idee: je kiest de naam zelf, binnen een paar regels.
@@ -365,7 +367,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3a klassikaal op het bord voo
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-Lastig? Begin met 3a. Klaar? Opdracht 6.
+Lastig? Begin met 3a. Klaar? Vwo eerst 5e, dan 6.
 Thuis havo: 4b en 6. Thuis vwo: 4a, 4b en 6.
 
 <Timer :minuten="9" />
