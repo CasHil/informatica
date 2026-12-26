@@ -45,7 +45,7 @@ clicks: 4
 - Les 1: kijken zoals een aanvaller
 - Les 2: wegen wat het zwaarst telt
 - Les 3 en 4: zwakke plekken zoeken
-- Les 5 en 6: analyseren en testen
+- Les 5: analyseren. Les 6 (vwo): testen
 
 </Stagger>
 
@@ -127,7 +127,7 @@ Welke plek op de kaart kiest ieder?
 
 <!--
 ONTDEKKEN (0:10 tot 0:12). Vier personen met elk een eigen doel; per klik één. Ik vraag eerst: "Welke plek van de kaart kiest deze persoon?"
-Dief: het slot of de qr-code. Buurtbewoner: de app of de betaling. Scholier: de code van de app. Ex-medewerker: de beheerpagina.
+Dief: het slot of de qr-code. Buurtbewoner: de qr-code of het inloggen. Scholier: de code van de app. Ex-medewerker: de gedeelde login of de database.
 De ontdekking: hetzelfde systeem, maar elk doel kiest een andere plek. Ik zeg het niet voor, maar laat een leerling het zeggen: "Wat je wilt bepaalt waar je kijkt."
 Het woord aanvaller en het woord motief gebruik ik pas bij slide 12.
 -->
@@ -410,13 +410,13 @@ Opdracht 4 (Python) is huiswerk voor iedereen.
 # Vul het exit-ticket in
 
 1. Hoeveel ingangen heeft de kantine?
-2. Slot kijkt alleen naar "ST". Wat is zwak?
+2. Automaat neemt elke ronde munt. Wat is zwak?
 3. Mag je een zwakke plek uitproberen?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur. De kantine-code en de tekst van vraag 2 en 3 staan op het briefje.
-Antwoord 1: 6 (3 + 1 + 2), doel 1. Antwoord 2: kwetsbaarheid = het slot controleert te weinig; bedreiging = iemand maakt een nepcode die begint met ST en stalt gratis of loopt met een fiets weg (doel 2). Antwoord 3: nee, niet zonder toestemming (strafbaar); wel melden bij de school of het NCSC (doel 3). Ik vraag 4 laat zien wat ik volgende les moet herhalen.
+Antwoord 1: 6 (3 + 1 + 2), doel 1. Antwoord 2: kwetsbaarheid = de automaat controleert alleen de vorm; bedreiging = iemand betaalt met een namaakmunt (doel 2). Antwoord 3: nee, niet zonder toestemming (strafbaar); wel melden bij de school of het NCSC (doel 3). Ik vraag 4 laat zien wat ik volgende les moet herhalen.
 Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.2 één extra voorbeeld van kwetsbaarheid en bedreiging op het bord, voor de ophaalvraag.
 -->
 
@@ -427,6 +427,8 @@ layout: end
 # Denk als aanvaller. Handel als verdediger.
 
 Oefenen alleen op je eigen systeem, of met toestemming.
+
+Zie je een echte zwakke plek? Meld het bij de eigenaar of je docent.
 
 <!--
 AFSLUITING (0:49 tot 0:50). Ik zeg het expliciet: wat we vandaag deden is denkwerk op papier. Zonder toestemming binnendringen in andermans computer of netwerk is strafbaar (computervredebreuk).

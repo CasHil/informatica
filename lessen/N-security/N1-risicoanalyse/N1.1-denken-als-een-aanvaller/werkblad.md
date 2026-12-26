@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je zoekt in een systeem wat iemand wil hebben en waar hij kan beginnen.
 
-> **Alleen op papier.** De systemen op dit werkblad bestaan niet echt. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem.
+> **Alleen op papier.** De systemen op dit werkblad bestaan niet echt. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem. Zie je ergens een echte zwakke plek? Probeer niets uit. Meld het bij de eigenaar of bij je docent.
 
 ## Opdracht 0: zwakke plekken zoeken in een fietsenstalling
 
@@ -54,7 +54,7 @@ Een deurbel met een camera, een app, wifi en een knop. In de app zie je wie er v
 
 **b.** Hieronder staan vier zinnen over een slimme thermostaat. Schrijf achter elke zin of het een activum, aanvaller, kwetsbaarheid of bedreiging is.
 
-- De thermostaat weet wanneer niemand thuis is. ............................
+- De gegevens over wanneer er niemand thuis is. ............................
 - Een inbreker wil weten wanneer het huis leeg is. ............................
 - De thermostaat stuurt zijn gegevens zonder versleuteling. ............................
 - Iemand ziet af en toe mee wanneer je op vakantie bent. ............................
@@ -173,6 +173,6 @@ kantine = [
 ```
 
 1. Hoeveel ingangen heeft de kantine?
-2. Het slot van een fietsenstalling controleert alleen of de qr-code met ST begint. Noem de kwetsbaarheid en de bedreiging.
+2. Een drankautomaat neemt elke ronde munt aan. Noem de kwetsbaarheid en de bedreiging.
 3. Je ziet een zwakke plek in de app van school. Mag je die zomaar uitproberen? Wat doe je wel?
 4. Wat snap je nog niet helemaal?

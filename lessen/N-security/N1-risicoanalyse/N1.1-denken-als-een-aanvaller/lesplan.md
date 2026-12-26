@@ -72,7 +72,7 @@ Daarna mondeling, met een naamstokje en drie seconden wachttijd: "Wat geeft `len
 
 **Slide 5, 3 minuten.** De kaart, één klik per plek (negen). Bij elke klik tellen de leerlingen hardop mee wie die plek ook had (opdracht 0b). Meestal missen ze de mens (plek 1 en 9) en de database (plek 7).
 
-**Slide 6, 2 minuten.** Vier personen met elk een doel. Vraag per persoon welke plek hij kiest: de dief het slot of de qr-code, de buurtbewoner de app of de betaling, de scholier de code van de app, de ex-medewerker de beheerpagina. Een leerling zegt de ontdekking in eigen woorden: wat je wilt, bepaalt waar je kijkt.
+**Slide 6, 2 minuten.** Vier personen met elk een doel. Vraag per persoon welke plek hij kiest: de dief het slot of de qr-code, de buurtbewoner de qr-code of het inloggen, de scholier de code van de app, de ex-medewerker de gedeelde login of de database. Een leerling zegt de ontdekking in eigen woorden: wat je wilt, bepaalt waar je kijkt.
 
 **Slide 8 en 9, 3 minuten.** Slide 8 geeft de naam aanvalsoppervlak; zeg erbij dat een plek een deur is, geen fout. Op slide 9 voorspelt de klas eerst de uitvoer van de teller. Loop dan de code na en noem de waarden hardop: "totaal is 0, de app heeft drie ingangen, dus 3; het slot één, dus 4; de beheerpagina drie, dus 7."
 
@@ -149,7 +149,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie bij moment 4 of 5 fout zat
 **Slide 20, 3 minuten.** Vier vragen op het briefje onderaan het werkblad, met naam, inleveren bij de deur:
 
 1. Hoeveel ingangen heeft de kantine? (doel 1, goed: 6)
-2. Het slot controleert alleen of de code met ST begint. Noem de kwetsbaarheid en de bedreiging. (doel 2)
+2. Een drankautomaat neemt elke ronde munt aan. Noem de kwetsbaarheid en de bedreiging. (doel 2)
 3. Je ziet een zwakke plek in de app van school. Mag je die zomaar uitproberen? Wat doe je wel? (doel 3, goed: nee, melden bij de school of het NCSC)
 4. Wat snap je nog niet helemaal?
 
