@@ -60,6 +60,8 @@ Daarna, mondeling:
 - "`n = 0` en dan drie keer `n = n + 1`. Wat is `n`?" Drie. Een variabele kan een getal vasthouden dat groeit; dat heb je op slide 14 nodig.
 - "Weet de automaat na 1001 a's hoeveel het er waren?" Nee. Schrijf op het bord: *de toestand is alles wat hij weet*.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -117,7 +119,7 @@ Wat een fout antwoord betekent:
 **Slides 15 en 16, 4 minuten: werkblad opdracht 1.** Het argument van slide 10 staat bovenaan het werkblad in een kader. Wijs de vier stappen aan.
 
 1. Samen: opdracht 1a, de vier voorvoegsels met alleen `(`. Vier voorvoegsels, drie toestanden, dus twee eindigen samen.
-2. Stel dat het `((` en `(((` zijn: welke staart? Op het wisbordje (moment 4).
+2. Stel dat het `((` en `(((` zijn: welke staart? Op het wisbordje (moment 4). Vraag daarna 1c mondeling: "Waarom kan zo'n automaat dus niet bestaan?"
 3. Alleen: opdracht 1d en 1e, het paar `(` en `(((`. Antwoord: de staart `)`.
 
 ## Zelfstandig werken
@@ -128,16 +130,16 @@ Op de slide staat:
 
 - Basis: opdracht 2 en 3. Verdieping: opdracht 2 en 4.
 - Vast? Eerst je buur, dan ik.
-- Thuis basis: 5. Verdieping: 4d en 5.
+- Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5.
 - Klaar? Maak opdracht 6.
 
-Thuis: basis opdracht 5, verdieping opdracht 4d en 5. Zonder computer: opdracht 5a tot en met 5d op papier. Wie klaar is, maakt opdracht 6.
+Thuis: basis opdracht 1f en 5, verdieping opdracht 1f, 4d en 5. Wie thuis geen Python heeft, voorspelt 5a met een spoortabel en maakt 5b tot en met 5d op papier. Wie klaar is, maakt opdracht 6.
 
 Laat de leerling zelf een route kiezen; stuur wie bij moment 3 of 4 twijfelde naar de basis. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
-| 1 | Haakjes die kloppen (begeleid) | in de les | in de les |
+| 1 | Haakjes die kloppen (begeleid) | in de les; 1f thuis | in de les; 1f thuis |
 | 2 | Vijf talen: kan het, met een reden | in de les, 5 min. | in de les, 4 min. |
 | 3 | De telmachine | in de les, 5 min. | overslaan |
 | 4 | Het argument zelf opschrijven | extra | in de les, 7 min.; 4d thuis |

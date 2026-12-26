@@ -77,7 +77,7 @@ Deze automaat herkent a<sup>n</sup>b<sup>n</sup> voor n tot en met 3. De toestan
 
 ## Opdracht 4: schrijf het argument zelf op (verdieping)
 
-**a.** Vul in.
+**a.** Schrijf het argument eerst zelf op de achterkant, voor k toestanden. Kom je er niet uit, vul dan de zinnen hieronder in.
 
 Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n</sup> accepteert, en niets anders.
 
@@ -87,7 +87,7 @@ Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n
 4. Na a<sup>i</sup> en na a<sup>j</sup> staat de automaat in dezelfde ........ en leest hij dezelfde ........ Dus geeft hij ........ antwoord.
 5. Dat is een ........, dus de automaat bestaat niet.
 
-**b.** Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel a<sup>i</sup> leest? Leg uit waarom niet.
+**b.** Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel a<sup>i</sup> leest? Leg uit waarom niet. Tip: welk goed woord begint met a<sup>i</sup>?
 
 ..................................................................................
 
@@ -101,7 +101,7 @@ Stel dat een eindige automaat met k toestanden alle woorden a<sup>n</sup>b<sup>n
 
 ## Opdracht 5: haakjes tellen in Python
 
-Deze functie controleert of haakjes kloppen. Typ hem over. Geen computer thuis? Doe a tot en met d op papier.
+Deze functie controleert of haakjes kloppen. Typ hem over. Geen computer thuis? Doe a tot en met d op papier. Maak voor a een spoortabel.
 
 ```python
 def klopt(haakjes):

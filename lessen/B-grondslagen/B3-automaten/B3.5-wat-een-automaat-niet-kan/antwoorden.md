@@ -42,7 +42,7 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 
 **f.** (I) Ja, met 2 000 001 toestanden. Dat is een gigantische automaat, maar eindig.
 
-**g.** (I) Nee. Voor elke n heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal.
+**g.** (I) Nee. Hoe groter n, hoe meer toestanden je nodig hebt. Voor alle n samen is geen enkel vast aantal genoeg.
 
 ## Opdracht 4
 

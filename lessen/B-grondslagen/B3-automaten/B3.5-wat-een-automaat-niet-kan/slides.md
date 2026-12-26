@@ -106,7 +106,7 @@ layout: statement
 build: words
 ---
 
-# Elke grens heeft een <Marker>te lang</Marker> woord
+# Hoe groot je hem maakt: altijd een <Marker>te lang</Marker> woord
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in één zin. Een leerling zegt hem in eigen woorden: "hoe groot je hem ook maakt, er is altijd een woord met één a meer".
@@ -176,6 +176,7 @@ Goed: A. Na abb en bab zit de automaat in dezelfde toestand. Vanaf daar leest hi
 Wie B kiest, geeft de automaat geheugen dat hij niet heeft: hij zou een verschil moeten kennen tussen de twee woorden. Wie C kiest, denkt aan geheugen over de lengte: ook dat zit alleen in de toestand. Wie D kiest, heeft de redenering nog niet: die klopt voor elke automaat, ook zonder tekening.
 Minder dan 80% goed: slide 8 nog eens, en een nieuw voorbeeld met de even-a-automaat: na ab en na ba zit hij in q1. Wat gebeurt er met aba en baa? (Beide in q0, beide geaccepteerd.)
 CONTROLE 1b (wisbordje): "De even-a-automaat staat in q0, na aa en na bb. Weet hij nog welk van de twee hij las? Ja of nee." Goed: nee. In q0 staat alleen dat het aantal a's even is; de weg ernaartoe is weg. Wie ja zegt, geeft de toestand een geheugen dat hij niet heeft.
+Wie klaar is: "ab moet goed zijn en aaab fout. Wat weet je dan over de toestanden na a en na aaa?" Die zijn verschillend.
 -->
 
 ---
@@ -351,7 +352,7 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 2 en 4
 - Vast? Eerst je buur, dan ik
-- Thuis basis: 5. Verdieping: 4d en 5
+- Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5
 
 Klaar? Maak opdracht 6.
 
@@ -359,7 +360,7 @@ Klaar? Maak opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 1f en 5 zijn huiswerk) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 
