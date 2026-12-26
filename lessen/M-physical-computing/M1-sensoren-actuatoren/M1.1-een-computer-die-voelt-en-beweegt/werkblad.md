@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je laat een kleine computer iets doen als jij op een knop drukt.
 
-> **Zo start je.** Werk op een micro:bit of in de simulatie. Zet de regels uit `start.py` bovenaan je programma (dat bestand krijg je van je docent). Dan werkt hetzelfde programma op allebei. In de simulatie druk je niet zelf: de knoppen worden vanzelf ingedrukt. Het programma schrijft op wat het display toont.
+> **Zo start je.** Werk op een micro:bit of in de simulatie. Zet de regels uit `start.py` bovenaan je programma (dat bestand krijg je van je docent). Dan werkt hetzelfde programma op allebei. In de simulatie druk je niet zelf: de knoppen worden vanzelf ingedrukt, ook allebei tegelijk. Het programma schrijft op wat het display toont. `HAPPY` is blij, `SAD` is verdrietig.
 
 ## Opdracht 1: voorspel en test knop A en knop B
 
@@ -32,7 +32,7 @@ while True:
 
 **b.** Typ het programma in de editor, onder de regels uit `start.py`. Start het en vergelijk met je tabel.
 
-**c.** Laat je buur zien dat knop A een blij gezicht geeft. Zet een kruisje als je buur het gezien heeft: [ ]
+**c.** Laat je buur zien dat knop A een blij gezicht geeft, op de micro:bit of als regel `display: HAPPY`. Zet een kruisje als je buur het gezien heeft: [ ]
 
 ## Opdracht 2: wat gebeurt er zonder `else`?
 
@@ -113,7 +113,11 @@ In de simulatie: vervang in `start.py` de twee regels met `button_a.script` door
 
 Bedenk een apparaat dat iets merkt en iets doet, en dat niet in de les voorkwam.
 
-**a.** Teken vier blokken, zoals bij de schuifdeur: wat er in de wereld gebeurt, de sensor, het besluit en de actuator. Noem de sensor en de actuator bij naam.
+**a.** Vul de vier blokken in, zoals bij de schuifdeur. Noem de sensor en de actuator bij naam.
+
+| in de wereld | sensor | besluit | actuator |
+| --- | --- | --- | --- |
+| | | | |
 
 **b.** Schrijf het besluit op als een `if`, in gewone woorden of in Python.
 
@@ -123,9 +127,9 @@ Bedenk een apparaat dat iets merkt en iets doet, en dat niet in de les voorkwam.
 
 Druk je op A, dan gaat het blije gezicht aan. Druk je nog een keer, dan gaat het uit. Loslaten verandert niets.
 
-**a.** Schrijf het programma. Test het.
+> **Twee vragen aan een knop.** `button_a.is_pressed()` vraagt of A nu is ingedrukt. `button_a.was_pressed()` vraagt of A is ingedrukt sinds de vorige keer dat je het vroeg.
 
-......................................................
+**a.** Schrijf het programma in de editor en test het.
 
 **b.** Vervang `was_pressed()` door `is_pressed()`, of andersom. Welke van de twee werkt goed? Leg uit waarom.
 

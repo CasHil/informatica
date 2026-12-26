@@ -74,7 +74,7 @@
       },
       {
         "vraag": "Klik op **Kantel zelf**. Wat meet `get_z()` als de micro:bit plat op tafel ligt, met de lampjes naar boven?",
-        "antwoord": "Ongeveer −1024: de zwaartekracht trekt de hele zwaartekracht langs de z-as. `get_x()` en `get_y()` zijn dan ongeveer 0."
+        "antwoord": "Ongeveer −1024: de zwaartekracht werkt dan helemaal langs de z-as. `get_x()` en `get_y()` zijn dan ongeveer 0."
       },
       {
         "vraag": "Kantel de micro:bit tot hij rechtop staat. Wat gebeurt er met z, en met y?",

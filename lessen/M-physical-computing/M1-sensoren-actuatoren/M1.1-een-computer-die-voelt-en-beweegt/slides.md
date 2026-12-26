@@ -194,6 +194,7 @@ clicks: 1
 CONTROLE 4 (0:20 tot 0:22). Doel 2.
 Goed: B. De ventilator is een actuator die je zelf aansluit op de pinnen. Een pin kan een motor niet direct voeden: daar hoort een driverbordje tussen. Bron: micro:bit developer documentation, Edge connector and pinout.
 Wie A kiest, denkt dat de micro:bit zelf een motor heeft. Alleen de lampjes en de luidspreker zitten erop.
+Een driverbordje is een klein bordje tussen de pin en de motor. Het geeft de motor genoeg stroom; dat leg ik er even bij uit.
 Wie C kiest, verwart invoer met uitvoer: een knop voelt, een ventilator beweegt.
 Wie D kiest, vergeet dat een computer alleen doet wat het programma zegt.
 Heeft minder dan 80% het goed, dan laat ik slide 11 nog eens zien, bij klik 3.
@@ -310,12 +311,12 @@ CONTROLE 6 (einde): "Laat je buur zien dat A een blij gezicht geeft." Ik loop la
 
 # Werk nu zelf verder
 
-- Maak 2 en 3a. Havo 4, vwo 5
-- De eerste twee minuten zonder hulp
-- Vast? Hint, dan buur, dan ik
-- Thuis havo: 6. Thuis vwo: 4, 6
+- Maak eerst opdracht 2 en 3a
+- Daarna maakt havo 4 en vwo 5
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
 
-Klaar? Maak 3b. Daarna opdracht 7.
+Klaar? Maak 3b en 7. Thuis havo: 6. Thuis vwo: 4 en 6.
 
 <Timer :minuten="11" />
 
