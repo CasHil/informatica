@@ -46,11 +46,11 @@ Samen: 2/4 × 1/2 × 1/3 × 1/14 × 1 = 1/168, ongeveer 0,6 procent.
 
 ## Opdracht 3
 
-**a.** (T1) de kat zit op de kat zit op de kat. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de. En weer opnieuw.)
+**a.** (T1) hond eet het brood . (Na hond volgen eet, slaapt en zit elk 1 keer; eet komt eerst in het alfabet. Na eet: het. Na het: brood en kind elk 2 keer, dus brood.)
 
-**b.** (T2) De zin herhaalt zich en houdt nooit op.
+**b.** (T2) slaapt op de kat zit op de kat zit op. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de.)
 
-**c.** (T2) "het brood ." Na het volgen brood en kind allebei 2 keer; brood komt eerst in het alfabet, en na brood komt een punt. Wie "kind" kiest, heeft de afspraak niet gevolgd.
+**c.** (T2) Na brood komt een punt. Na op komt weer de, en dan begint het rondje opnieuw.
 
 ## Opdracht 4
 

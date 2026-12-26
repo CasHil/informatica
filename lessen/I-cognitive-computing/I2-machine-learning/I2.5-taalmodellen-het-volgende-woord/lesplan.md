@@ -141,7 +141,7 @@ Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1b. Vraag tijdens h
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 17, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is de kans op "zit" na "kind"? (doel 1: 1 van 2)
 2. Een model begint bij "de" en kiest steeds het vaakste woord. Wat merk je? (doel 2: dezelfde woorden herhalen zich)
@@ -179,9 +179,9 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 - Een computer met Python voor opdracht 4 (huiswerk).
 - Slide 5 en 9 bouwen de telling en het kiezen van de woorden stap voor stap op.
 - Bronnen (feiten over taalmodellen veranderen snel):
-  - Claude Shannon, "A Mathematical Theory of Communication" (1948): bouwde Engelse tekst door woordparen te tellen. Nakijken: de bladzijde en het voorbeeld.
+  - Claude Shannon, "A Mathematical Theory of Communication" (1948): maakte Engelse tekst waarin elk woord volgt op het vorige, door in een boek te zoeken wat daar na dat woord stond ([artikel](https://www.uvm.edu/~cvincen1/files/teaching/spring2018-math382/shannon.pdf), sectie 3).
   - Vaswani en anderen, "Attention Is All You Need" (2017): de transformer, de bouw van de meeste taalmodellen sinds ongeveer 2018.
-  - Brown en anderen, "Language Models are Few-Shot Learners" (2020): GPT-3 met 175 miljard gewichten, getraind op ongeveer 300 miljard tokens. Nakijken: de getallen in het artikel, en wat je in 2026 over nieuwere modellen kunt zeggen.
-  - Ji en anderen, "Survey of Hallucination in Natural Language Generation" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt. Nakijken.
-  - Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Nederlandse woorden vallen vaak in meer tokens uiteen dan Engelse. Nakijken: dit hangt van het model af.
-  - Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca). Nakijken: de feiten. Noem geen namen van de advocaten.
+  - Brown en anderen, "Language Models are Few-Shot Learners" (2020): GPT-3 met 175 miljard gewichten, getraind op 300 miljard tokens ([artikel](https://arxiv.org/abs/2005.14165)).
+  - Ji en anderen, "Survey of Hallucination in Natural Language Generation" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt ([artikel](https://arxiv.org/pdf/2202.03629)).
+  - Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Tekst in een andere taal dan Engels kost meestal meer tokens ([OpenAI](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)).
+  - Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca, [CNBC](https://www.cnbc.com/2023/05/30/chatgpt-cited-bogus-cases-for-a-new-york-federal-court-filing.html)). Noem geen namen van de advocaten.

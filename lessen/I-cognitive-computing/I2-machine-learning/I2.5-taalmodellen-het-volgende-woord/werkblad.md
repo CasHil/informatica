@@ -84,15 +84,15 @@ Samen: ........................................
 
 Het model kiest nu elke keer het woord dat het vaakst volgde. Volgen twee woorden even vaak, dan kiest het model het woord dat eerst komt in het alfabet.
 
-**a.** Schrijf de eerste tien woorden op die het model kiest. Het eerste woord is **de**.
+**a.** Begin bij **hond**. Schrijf de zin op die het model maakt.
 
 .....................................................................................................
 
-**b.** Schrijf op wat je opvalt aan de zin.
+**b.** Begin nu bij **slaapt**. Schrijf tien woorden op.
 
 .....................................................................................................
 
-**c.** Begin nu bij **het**. Schrijf de zin op die het model maakt.
+**c.** De ene zin stopt, de andere niet. Hoe komt dat?
 
 .....................................................................................................
 
@@ -218,7 +218,7 @@ Gebruik weer het model dat naar één woord kijkt.
 
 .....................................................................................................
 
-**c.** Een zin krijgt er "kat zit op de" bij. Schrijf op wat er dan met de kans gebeurt.
+**c.** Elk rondje "kat zit op de" maakt de zin vier woorden langer. Hoeveel keer zo klein wordt de kans op de zin bij elk extra rondje?
 
 .....................................................................................................
 
@@ -231,7 +231,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Schrijf eerst de stappen op: na het komt kind, na kind komt eet, enzovoort.
 - **Opdracht 2, hint 2.** Na het komt 2 van de 4 keer kind. Vul dat in bij de eerste stap.
 - **Opdracht 3, hint 1.** Kijk bij elk woord alleen in de tabel van dat woord. Welk woord volgde het vaakst?
-- **Opdracht 3, hint 2.** Na de komt kat, na kat komt zit. Ga zo verder.
+- **Opdracht 3, hint 2.** Na hond komen eet, slaapt en zit even vaak voor. Welk woord komt eerst in het alfabet?
 - **Opdracht 4, hint 1.** Zoek in de tekst elke keer dat "kind" staat. Wat staat erachter?
 - **Opdracht 5, hint 1.** Zoek in de tekst elke plek waar "eet de" staat.
 - **Opdracht 5, hint 2.** Vraag d: als er maar één keuze is, waar komt de zin dan vandaan?

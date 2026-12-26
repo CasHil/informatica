@@ -271,7 +271,7 @@ Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed
 - Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6 of 7.
 
-Thuis havo: 4. Thuis vwo: 4 en 6.
+Thuis havo: 4 en wat niet af is. Thuis vwo: 4, 6 en wat niet af is.
 
 <Timer :minuten="9" />
 
@@ -294,7 +294,7 @@ Opdracht 4 vraagt een computer: huiswerk, ongeveer 15 minuten. Wie thuis geen co
 Schrijf je antwoorden met je naam op een briefje.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 van 2. Dezelfde woorden herhalen zich. Het model voorspelt wat bij zo'n antwoord past. Een bron die echt lijkt, past goed, en het model controleert niet of die bron bestaat.
 Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan laat ik aan het begin van I2.6 de ophaalvraag op slide 2 langer duren.
 -->
