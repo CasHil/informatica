@@ -66,6 +66,14 @@ Let bij het gat op de zin "werkt alleen als": dat is de test voor een goed gat. 
 - Juridisch: de privacyverklaring noemt de bewaartermijn, de reden en hoe je inzage vraagt (zie F3.2); de app moet een lek melden.
 - Sociaal: wat jij zelf doet of afspreekt (minder invullen, een afspraak met vrienden). Een instelling die je zelf kiest (profiel op privé, locatie uit) is een mengvorm: jouw keuze is sociaal, de instelling technisch. Reken beide goed als de leerling zegt wie wat uitvoert.
 
+## Opdracht 6
+
+**a.** (I) Yara heeft diabetes. Er ging één lid weg en het aantal met diabetes daalde met één.
+
+**b.** (I) Het verschil tussen de twee berichten gaat over precies één persoon.
+
+**c.** (I) Elke redelijke maatregel met een gat is goed. Bijvoorbeeld: de club noemt het aantal maar één keer per jaar. Gat: stopt er in dat jaar maar één lid, dan zie je het verschil nog. Of: de club noemt geen medische aantallen meer. Gat: dan kan niemand die cijfers nog gebruiken, en oude berichten blijven bestaan.
+
 ## Het exit-ticket
 
 1. (T1) Doel 1. Sociaal. De leden doen het, door een afspraak. Veelgemaakte fouten: "juridisch" omdat het een afspraak is, of "technisch" omdat het om een app gaat.

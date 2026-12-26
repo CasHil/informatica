@@ -13,7 +13,7 @@
         "uitleg": "In deze lijst een medische eigenschap van een lid, zoals astma of diabetes. Zulke gegevens zijn gevoelig: je wilt niet dat ze bij een bekende naam terechtkomen."
       }
     ],
-    "intro": "Zwemclub De Brasem heeft een ledenlijst gelekt, zonder namen. Je weet drie gewone dingen over Noor, een lid van de club. Klik op **Volgende** om er telkens één toe te voegen en kijk welke rijen dan nog kunnen kloppen.",
+    "intro": "Kun je Noor vinden in een lijst zonder namen? Je weet drie gewone dingen over haar. Klik op **Start** en kijk welke rijen nog kunnen kloppen.",
     "stappen": 3,
     "onderschriften": [
       "De gelekte lijst met 12 leden, zonder namen. Onderaan komen straks drie feiten over Noor. Nu passen alle 12 rijen.",
@@ -52,7 +52,7 @@
         "uitleg": "Het aantal leden in de kleinste groep van leden met precies dezelfde gegevens (geboortejaar, postcode en geslacht). Bij k = 3 valt elk lid samen met minstens twee anderen, dus je kunt hem er niet uitpikken."
       }
     ],
-    "intro": "Dezelfde ledenlijst, maar nu worden de gegevens grover gemaakt. Rechts zie je hoe groot de kleinste groep is (k) en welke vragen de club nog kan beantwoorden. Klik op **Volgende**: eerst wordt de postcode grover, dan het geboortejaar, en daarna verdwijnt het geslacht.",
+    "intro": "Hoe verstop je iemand in een lijst? De gegevens worden stap voor stap minder precies. Klik op **Start** en kijk rechts naar de kleinste groep.",
     "stappen": 3,
     "onderschriften": [
       "De lijst zoals hij was. Elk van de 12 leden heeft een unieke combinatie (rijen geel), dus de kleinste groep is 1. De kolom Groep laat per lid zien hoeveel leden dezelfde gegevens hebben.",
@@ -95,7 +95,7 @@
         "uitleg": "In deze lijst een medische eigenschap van een lid, zoals astma of diabetes. Zulke gegevens zijn gevoelig."
       }
     ],
-    "intro": "De lijst is zo grof gemaakt dat elk lid in een groep van minstens drie zit (k = 3). Klik op **Volgende** en kijk wat de drie leden van de gemarkeerde groep gemeen hebben.",
+    "intro": "Is een groep van drie altijd veilig? Hier zit elk lid in een groep van minstens drie. Klik op **Start** en kijk naar de gele rijen.",
     "stappen": 1,
     "onderschriften": [
       "De ledenlijst na het grover maken. De kleinste groep is 3. Voor elk lid kun je dus niet zien welke rij van hem is, maar misschien wel iets anders.",

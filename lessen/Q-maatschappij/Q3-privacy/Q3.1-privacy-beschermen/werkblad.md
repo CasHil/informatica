@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je beschermt gegevens in een lijst of app, en zegt wat dan nog mis kan gaan.
+
 > **Zo bekijk je een maatregel.** Stel drie vragen. 1 **Welke soort?** Kijk wie of wat hem uitvoert: het systeem zelf (technisch), een regel voor een organisatie (juridisch) of mensen, door gedrag of een afspraak (sociaal). 2 **Wat houdt hij tegen?** 3 **Wat is het gat?** Wat laat hij open?
 
 ## Opdracht 1: bekijk drie maatregelen van Trapper
@@ -87,3 +89,29 @@ Technisch (bijvoorbeeld: berichten versleuteld, automatisch wissen): ...........
 Juridisch (bijvoorbeeld: hoe lang ze je gegevens bewaren, hoe je inzage vraagt): ........................................................
 
 Sociaal (iets wat jij zelf kiest of afspreekt): ........................................................
+
+## Opdracht 6: twee berichten, samen een lek? (extra)
+
+De zwemclub meldt in januari: "Wij hebben 12 leden, van wie 3 met diabetes." In februari meldt de club: "Wij hebben 11 leden, van wie 2 met diabetes." Je weet dat alleen Yara is gestopt.
+
+**a.** Wat weet je nu over Yara? ........................................................
+
+**b.** Geen van beide berichten noemt een naam. Leg in één zin uit waarom er toch iets lekt. ........................................................
+
+**c.** Bedenk een maatregel die dit moeilijker maakt. Schrijf ook het gat op. ........................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij de soort naar wie of wat de maatregel uitvoert.
+- **Opdracht 1, hint 2.** Kijk bij het gat naar wat er ondanks de maatregel nog mis kan gaan.
+- **Opdracht 2, hint 1.** Zoek rijen die in alle kolommen precies hetzelfde zijn.
+- **Opdracht 2, hint 2.** Bij b: dek de weggelaten kolom af met je hand. Zoek dan weer gelijke rijen.
+- **Opdracht 2, hint 3.** Bij c: kijk naar k en tel ook hoeveel kolommen er overblijven.
+- **Opdracht 3, hint 1.** Denk per soort aan wie iets kan doen: de app, een regel of jijzelf.
+- **Opdracht 3, hint 2.** Stel bij elke maatregel de vraag: hoe kan er toch iets misgaan?
+- **Opdracht 4, hint 1.** Zoek eerst welke rijen van Yara kunnen zijn.
+- **Opdracht 4, hint 2.** Kijk in de laatste kolom van alleen die rijen.
+- **Opdracht 5, hint 1.** Zoek in de instellingen van de app op privacy of beveiliging.
+- **Opdracht 6, hint 1.** Zet de twee berichten onder elkaar. Wat is er veranderd?
