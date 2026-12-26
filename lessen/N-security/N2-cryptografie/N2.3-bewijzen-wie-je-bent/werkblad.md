@@ -179,7 +179,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kijk naar de drie vragen bovenaan. Welke vraag past?
 - **Opdracht 1, hint 2.** Gaat het om de afzender, om de eigenaar van een slot of om inloggen?
 - **Opdracht 2, hint 1.** Bij b: wat doet de regel `tekst = geheim + bericht`?
-- **Opdracht 2, hint 2.** Bij d: reken in je functie het stempel opnieuw uit en vergelijk met `==`.
+- **Opdracht 2, hint 2.** Bij d: welke twee stempels leg je naast elkaar, en welke van de twee moet je functie nog maken?
 - **Opdracht 2, hint 3.** Bij f: wat moet Noor kennen om te kunnen controleren?
 - **Opdracht 3, hint 1.** Vergelijk in elke rij de twee hashes teken voor teken.
 - **Opdracht 3, hint 2.** Bij b: wat rekent Noor uit als het bericht anders is?

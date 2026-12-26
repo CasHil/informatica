@@ -100,7 +100,7 @@ True
 | wachtwoord en code uit sms | idem; de code zit niet in het lek | de gebruiker geeft ook de code: menselijk | zonder telefoon kom je er niet in: beschikbaarheid |
 | passkey | alleen open sloten: nutteloos; technisch | het apparaat ondertekent de naam van de nepsite: werkt niet; technisch | je hebt een herstelmanier nodig (tweede apparaat of code): organisatorisch (N2.4) |
 
-Een goed antwoord noemt per cel wat er misgaat en of dat techniek of mens is. Er zijn geen exacte woorden nodig.
+Een goed antwoord noemt per cel wat er misgaat en of dat techniek, mens of organisatie is. Er zijn geen exacte woorden nodig.
 
 **b.** (I) Ja. Een passkey beschermt alleen het inloggen. Voorbeelden: schadelijke software op het apparaat die meedoet nadat je bent ingelogd, iemand die je ontgrendelde telefoon pakt, of een oplichter die via de herstelprocedure van de site een eigen sleutel laat toevoegen. Een goed antwoord noemt een aanval en zegt waarom de handtekening onder de uitdaging daar niets aan doet.
 
