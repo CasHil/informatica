@@ -77,7 +77,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Een eis opschrijven die je kunt testen
-- Zeggen wat een functie in en uitgaat
+- Zeggen wat er in een functie gaat en wat eruit komt
 - Plannen wat na les 2 af is
 
 </Stagger>

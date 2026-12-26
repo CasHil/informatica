@@ -126,11 +126,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 4 pas v
 | 3 | 9 | Dobbelspel: welke wens hoort in de kern? | A (gooien tot je stopt of 1 gooit) | 1 | Slide 3: "Wat kun je met alleen deze wens?" |
 | 4 | 11 | Cijferoverzicht: elk cijfer heeft een vak en een getal. Welke structuur? | B (een dictionary per cijfer, in een lijst) | 2 | De kaarten van D1.17: één kaart, een stapel |
 
-Wat een fout antwoord betekent:
-
-- Moment 2, A (gebruiksvriendelijk) of B (werkt goed): een wens, geen eis; je kunt er geen invoer en uitkomst bij bedenken. D (gebruikt een for-lus): zegt hoe de code eruitziet, niet wat de gebruiker merkt.
-- Moment 3, B (highscore in een bestand): zonder spel is er geen score. C en D: mooi, maar het spel werkt ook zonder. Dat maakt ze uitbreidingen.
-- Moment 4, A (twee losse lijsten): verschuift er één, dan klopt niets meer (D1.16). C: in een tekst kun je niet rekenen. D: dan kun je er niet met een lus langs.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Mijlpaal 1 aftekenen** gaat in twee rondes:
 
@@ -185,7 +181,7 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 
 - **Havo:** minstens drie eigen functies, een lijst of dictionary, een bestand of een bibliotheek, en één gebouwde uitbreiding. De kern heeft drie eisen. Het ingevulde blad van de uitleenlijst mag ernaast liggen.
 - **Vwo:** minstens vier eigen functies, een lijst van dictionaries, een tekstbestand lezen of schrijven, en twee gebouwde uitbreidingen. Bij de kern ook een randgeval als test (een lege lijst, een naam die niet voorkomt).
-- **Sneller klaar:** bij elke uitbreiding een eis, een test en de functiekaart die erbij hoort.
+- **Sneller klaar:** bij elke uitbreiding een eis, een test en de functiekaart die erbij hoort. Daarna: stap 7 op het werkblad.
 - **Meer steun nodig:** kies uit de eerste drie ideeën van het menu; die lijken op de quiz en het cijferrapport van D1.19 en de prijskaart van D1.16.
 
 ## Misconcepties
