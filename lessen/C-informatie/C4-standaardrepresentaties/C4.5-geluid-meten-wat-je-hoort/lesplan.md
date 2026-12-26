@@ -1,6 +1,6 @@
 # Lesplan C4.5: Hoe een computer geluid opslaat
 
-Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen.
+Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen.
 
 | | |
 | --- | --- |
@@ -44,7 +44,7 @@ De doelen komen pas op slide 7: de klas ontdekt eerst zelf dat je vaak genoeg mo
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 4 minuten, en de klas zegt de vragen mee. Het tempo is hoog tussen slide 9 en 14.
 
-> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over: zeg de regel dan in één zin op het bord, en opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over. Zeg dan: "Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was." Het exit-ticket vraagt dit. Opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -135,19 +135,19 @@ Wat een fout antwoord betekent:
 
 De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk of aan opdracht 7.
 
-Huiswerk, ongeveer 30 minuten: havo 3d, 4e, 5b, 5e, 5f en 6; vwo 4c, 4e, 5b tot en met 5f en 6. Ook wat in de les niet af kwam, hoort erbij. Opdracht 6 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 6a op papier en doet de rest later op school.
+Huiswerk, ongeveer 30 minuten: havo 3d, 4e, 5b, 5e, 5f en 6; vwo 2e, 4b, 4c, 4e, 5e, 5f en 6. Ook wat in de les niet af kwam, hoort erbij. Opdracht 6 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 6a op papier en doet de rest later op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Een golf tekenen uit metingen | samen (slide 3) | samen (slide 3) |
-| 2 | Samples en bytes uitrekenen | a tot en met c samen, d in de les | a tot en met c samen, e in de les |
-| 3 | Bitdiepte | a in de les, d huiswerk | a tot en met c in de les |
-| 4 | Hoe groot is geluid? | a en b in de les, e huiswerk | b en d in de les, c en e huiswerk |
-| 5 | Hoe vaak moet je meten? | a in de les, b, e en f huiswerk | b tot en met f huiswerk |
+| 2 | Samples en bytes uitrekenen | a tot en met c samen, d in de les | a tot en met c samen, e huiswerk |
+| 3 | Bitdiepte | a in de les, d huiswerk | b en c in de les, a vervalt |
+| 4 | Hoe groot is geluid? | a en b in de les, e huiswerk | d in de les, b, c en e huiswerk |
+| 5 | Hoe vaak moet je meten? | a in de les, b, e en f huiswerk | b tot en met d in de les, e en f huiswerk |
 | 6 | Python: lijst C voorspellen, aanpassen, grootte, afronden | huiswerk | huiswerk |
 | 7 | Notenschrift, opname en een denkvraag | extra | extra |
 
-Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld.
+Moment 4 fout: begin met jou aan 5a (vwo 5b). Moment 5 fout: 4a (vwo 4b). Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld.
 
 ## Afsluiting (exit-ticket)
 
@@ -159,7 +159,7 @@ Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs w
 4. Hoeveel bytes is 3 seconden mono, 8 000 Hz, 1 byte per sample? (doel 2, 24 000)
 5. Wat snap je nog niet helemaal?
 
-Na de les: per vraag goed … %. Let bij vraag 4 op 8 000, 3 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit.
+Na de les: per vraag goed … %. Let bij vraag 4 op 8 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit.
 
 **Slide 19, 2 minuten.** Open vraag: een minuut cd-geluid is ruim 10 MB, een liedje op je telefoon vaak 4 of 5 MB. Hoe kan dat? Laat een paar gokken horen zonder commentaar; C4.6 geeft het antwoord.
 

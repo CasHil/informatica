@@ -10,7 +10,7 @@ De golf achter de lijsten is een toon met twee golven in 16 tijdstappen en een t
 
 **b.** (I) Wat de golf tussen twee metingen doet. De lijn ertussen is rechtgetrokken, dus geraden. Bij A kan er tussen twee punten van alles gebeurd zijn, bij C bijna niets.
 
-**c.** (I) **Minstens 4 metingen per golf.** Bij B (4 per golf) herken je de golf nog, met hoeken. Bij A (2 per golf) niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. Op slide 13 komt de regel "meer dan 2 per golf": dat is het minimum voor de toonhoogte, voor een mooie vorm heb je er meer nodig.
+**c.** (I) **Minstens 4 metingen per golf.** Bij B (4 per golf) zie je de vorm nog, met hoeken. Bij A (2 per golf) niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. Op slide 13 komt de regel "meer dan 2 per golf": dat is het minimum voor de toonhoogte, voor een mooie vorm heb je er meer nodig.
 
 ## Opdracht 2
 
@@ -62,7 +62,7 @@ Veelgemaakte fout: "Daan klinkt harder". De bitdiepte bepaalt niet het volume.
 
 **d.** (I) (vwo) Je verliest niet alleen detail: je krijgt een toon die er niet was en die je niet van echt kunt onderscheiden. Achteraf kun je dat niet repareren, want de opname bevat alleen de metingen. (De regel 1000 − 900 geldt voor een toon tussen de helft van de samplefrequentie en de samplefrequentie zelf.)
 
-**e.** (T2) **4 000 Hz**, de helft van 8 000.
+**e.** (T2) **Onder 4 000 Hz**, de helft van 8 000. Precies 4 000 Hz is net niet genoeg.
 
 **f.** (T2) Hogere tonen, zoals de s en de f, ontbreken of klinken verkeerd. Daarom klinkt een stem aan de telefoon dof.
 
@@ -110,5 +110,5 @@ Uitvoer: `1.333333333333333` en `4.0`. Met 2 bits liggen de niveaus op -4, -1,33
 1. (R, doel 1) Het aantal samples (metingen) per seconde, in hertz. Veelgemaakte fouten: het aantal bits per sample en "hoe hard het geluid is".
 2. (R, doel 1) Elke meting wordt fijner afgerond: meer niveaus (2 tot de macht n). Veelgemaakte fouten: "meer metingen per seconde" en "luider".
 3. (R, doel 3) Het geluid klopt niet meer: je krijgt een toon die er niet was, en hoge tonen ontbreken. Veelgemaakte fout: "iets minder scherp".
-4. (T1, doel 2) 8 000 × 1 × 1 × 3 = **24 000 bytes**. Veelgemaakte fouten: 8 000 (de seconden vergeten), 3 000 (de samples per seconde vergeten) en 192 000 (met bits gerekend).
+4. (T1, doel 2) 8 000 × 1 × 1 × 3 = **24 000 bytes**. Veelgemaakte fouten: 8 000 (de seconden vergeten) en 192 000 (met bits gerekend).
 5. Open vraag, geen label. Noteer per vraag het percentage goed en fout.

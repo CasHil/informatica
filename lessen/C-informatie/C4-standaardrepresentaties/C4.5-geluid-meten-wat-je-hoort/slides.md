@@ -61,7 +61,7 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:09 tot 0:12). Ik bedien de slide met klikken. Voor elke klik voorspelt de klas hoe de lijn eruit komt te zien.
-Klik 0: de echte golf (de lichte lijn blijft staan). Klik 1: lijst A, elke 4 stappen, 5 metingen: een zigzag, de golf is weg. Klik 2: lijst B, elke 2 stappen, 9 metingen: je ziet een golf, maar met hoeken. Klik 3: lijst C, elke stap, 17 metingen: bijna de echte golf.
+Klik 0: de echte golf (de lichte lijn blijft staan). Klik 1: lijst A, elke 4 stappen, 5 metingen: een zigzag, de vorm van de golf is weg. Je telt nog wel twee golven. Klik 2: lijst B, elke 2 stappen, 9 metingen: je ziet een golf, maar met hoeken. Klik 3: lijst C, elke stap, 17 metingen: bijna de echte golf.
 Waarop de klas let: waar de lijn de golf mist. Na klik 3 verklaart een leerling waarom A de golf niet teruggeeft.
 Conclusie die de klas zelf zegt: hoe vaker je meet, hoe beter de lijn de golf volgt. En: tussen twee metingen weet je niets. Om de vorm van de golf goed te zien heb je al snel vier of meer metingen per golf nodig. Het minimum waarbij de toonhoogte nog klopt, komt op slide 13.
 Let op: de hoogtes zijn afgerond op hele getallen. Dat is een tweede keuze, en die komt straks (bitdiepte).
@@ -135,7 +135,7 @@ Minder dan 80% goed: terug naar slide 6 en samen rekenen: 1 seconde is 100, 2 se
 clicks: 4
 ---
 
-# Wat verandert er met meer bits per meting?
+# Bitdiepte: het aantal bits per meting
 
 <Bitdiepte />
 
@@ -204,6 +204,12 @@ clicks: 4
 # Wat gebeurt er bij te weinig samples?
 
 <Alias />
+
+<div v-click="4">
+
+Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was.
+
+</div>
 
 <!--
 UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: meet je te weinig, dan klopt het geluid niet meer. Hier is een toon van 8 hertz (8 golven per seconde). Voor elke klik voorspelt de klas hoeveel golven je in de lijn ziet.
@@ -274,18 +280,18 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 2d, 3a, 4a, 4b, 5a
-- Vwo: 2e, 3a tot en met 3c, 4b, 4d
+- Vwo: 3b, 3c, 4d, 5b tot en met 5d
 - Eerst twee minuten zonder hulp
 - Vast? Hint, dan buur, dan docent
 
-Thuis havo: 3d, 4e, 5b, 5e, 5f, 6. Thuis vwo: 4c, 4e, 5b tot en met 5f, 6.
+Thuis havo: 3d, 4e, 5b, 5e, 5f, 6. Thuis vwo: 2e, 4b, 4c, 4e, 5e, 5f, 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (begin aan het huiswerk, of maak opdracht 7).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a.
+Controle 4 fout: werk eerst met mij aan 5a (vwo 5b). Controle 5 fout: 4a (vwo 4b).
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en 44 100 verkeerd opschrijven.
 Opdracht 6 (Python) is huiswerk. Computer opstarten kost te veel van deze tien minuten.
 -->
