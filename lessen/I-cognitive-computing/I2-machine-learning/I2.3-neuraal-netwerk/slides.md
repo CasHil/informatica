@@ -36,7 +36,7 @@ Mondelinge vraag uit een eerdere unit (D1.6): "Wat geeft `True and False`, en wa
 
 ---
 
-# Opdracht 1: zoek knopstanden voor EN en OF
+# Opdracht 1: zoek EN en OF
 
 De uitvoer is 1 als `w1 · x1 + w2 · x2 + b` groter is dan 0. EN: allebei 1. OF: minstens één 1.
 
@@ -324,7 +324,7 @@ Opdracht 6 (Python) is extra en heeft een computer nodig.
 3. Laatste neuron: invoer 1 en 1, gewichten 1 en −1, b = 0. Uitvoer?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Som 1 + 0 − 2 = −1, niet groter dan 0, uitvoer 0 (doel 1). 2. Eén neuron trekt één rechte lijn, en bij XOR liggen de enen schuin tegenover elkaar: er zijn twee lijnen nodig (doel 2). 3. 1 · 1 + (−1) · 1 + 0 = 0, niet groter dan 0, uitvoer 0 (doel 3).
 Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1 en 3. Wie bij 3 de som 0 als uitvoer 1 geeft, snapte de grens "groter dan nul" nog niet: is minder dan 80% goed, dan laat ik aan het begin van I2.4 eerst één neuron uitrekenen.
 -->

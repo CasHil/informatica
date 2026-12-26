@@ -58,7 +58,7 @@ Veelgemaakte fouten: bij rij (0, 1) de som 0 voor h1 en h2 als uitvoer 1 tellen;
 
 ## Opdracht 4
 
-**a.** (T1) 2 · (2 + 1) + 1 · (2 + 1) = 6 + 3 = **9** knoppen. (Het laatste neuron heeft 2 invoeren, h1 en h2, dus 2 gewichten en 1 bias.)
+**a.** (T1) 2 · (3 + 1) + 1 · (2 + 1) = 8 + 3 = **11** knoppen. (Het laatste neuron heeft 2 invoeren, h1 en h2, dus 2 gewichten en 1 bias.)
 
 **b.** (T2) Verborgen laag: 3 · (2 + 1) = 9. Uitvoerneuron: 3 invoeren, dus 3 gewichten en 1 bias: 4. Samen **13** knoppen.
 

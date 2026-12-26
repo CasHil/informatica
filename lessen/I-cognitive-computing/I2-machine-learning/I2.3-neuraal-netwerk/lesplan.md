@@ -147,7 +147,7 @@ Wie bij een moment fout had, maakt eerst met jou opdracht 2. Vraag tijdens het r
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 19, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. w1 = 1, w2 = 2, b = −2, invoer 1 en 0: uitvoer? (doel 1, antwoord: 0, want de som is −1)
 2. Waarom lukt XOR niet met één neuron? (doel 2: één neuron trekt één rechte lijn, en de enen liggen schuin tegenover elkaar)

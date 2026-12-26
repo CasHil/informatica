@@ -82,9 +82,9 @@ Dit netwerk heeft twee neuronen in de verborgen laag (de laag tussen invoer en u
 
 Elk neuron heeft evenveel gewichten als invoeren, plus één bias.
 
-**a.** Een netwerk heeft 2 invoeren, 2 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
+**a.** Een netwerk heeft 3 invoeren, 2 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
 
-**b.** Nu heeft de verborgen laag 3 neuronen. Er zijn nog steeds 2 invoeren en 1 uitvoerneuron. Hoeveel knoppen heeft het netwerk?
+**b.** Een ander netwerk heeft 2 invoeren, 3 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
 
 **c.** Elke knop van het netwerk bij **b** kan 7 waarden hebben. Hoeveel knopstanden zijn er? Schrijf het op als macht.
 
