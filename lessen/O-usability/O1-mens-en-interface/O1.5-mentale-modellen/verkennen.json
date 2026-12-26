@@ -3,7 +3,7 @@
     "component": "Thermostaat",
     "slug": "kraan-of-schakelaar",
     "titel": "Kraan of schakelaar",
-    "intro": "Een kamer is 12 graden en je wilt 20. Je zet de thermostaat op 20 of op 30: welke instelling maakt de kamer het snelst warm? Voorspel eerst en klik dan op **Volgende**.",
+    "intro": "Maakt een hogere stand de kamer sneller warm? Het is 12 graden en je wilt 20. Voorspel en klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Thermostaat",
@@ -23,7 +23,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: warmt de kamer sneller op bij 30 dan bij 20? Kijk dan naar de stippellijn bij stap 1.",
+        "vraag": "Voorspel eerst: warmt de kamer sneller op bij 30 dan bij 20? Klik op **Start** en kijk naar de stippellijn.",
         "antwoord": "De stippellijn laat zien wat veel mensen verwachten: bij 30 gaat het sneller, net als een kraan die verder openstaat."
       },
       {
@@ -41,7 +41,7 @@
     "component": "TweeModellen",
     "slug": "twee-mentale-modellen",
     "titel": "Twee mentale modellen",
-    "intro": "De een ziet een thermostaat als een **kraan** (hoger is meer warmte), de ander als een **aan-uitschakelaar** (de ketel loopt tot de kamer warm genoeg is). Bij elke stap komt er een waarneming bij. Kijk of elk model blijft kloppen.",
+    "intro": "Kunnen twee modellen allebei lijken te kloppen? De een ziet een **kraan**, de ander een **aan-uitschakelaar**. Klik op **Start** en volg de waarnemingen.",
     "begrippen": [
       {
         "term": "Mentaal model",
@@ -70,7 +70,7 @@
     "dia": 11,
     "slug": "ontwerp-interface-en-mentaal-model",
     "titel": "Ontwerpmodel en mentaal model",
-    "intro": "Je ziet drie vakken: hoe de thermostaat echt werkt (het **ontwerpmodel**), wat de knop laat zien (**de interface**) en wat de gebruiker denkt (het **mentale model**). Klik op **Volgende** om ze één voor één te zien.",
+    "intro": "Waarom denkt een gebruiker iets anders dan de maker? Je ziet drie vakken over de thermostaat. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Mentaal model",
@@ -101,7 +101,7 @@
     "dia": 14,
     "slug": "slepen-naar-een-usb-stick",
     "titel": "Slepen naar een usb-stick",
-    "intro": "Sam sleept een bestand van de laptop naar een usb-stick. Je ziet wat het systeem echt doet, wat Sam ziet en wat Sam denkt. Klik op **Volgende** om de drie vakken één voor één te zien.",
+    "intro": "Waar is het bestand na het slepen? Sam sleept een bestand van de laptop naar een usb-stick. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Mentaal model",
