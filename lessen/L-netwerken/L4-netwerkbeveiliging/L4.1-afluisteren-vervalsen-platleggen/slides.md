@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L4.1 Afluisteren, vervalsen en platleggen"
+title: "L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity.
 layout: cover
 ---
 
-# Wie zit er onderweg?
+# Aanvallen op een netwerk
 
-Afluisteren, vervalsen en platleggen
+Wie zit er onderweg?
 
 <!--
-Les L4.1. Vorige les in het thema: L3.1 (client-server, peer-to-peer, cloud). Volgende les: L4.2 (verdedigen).
+Les L4.1. Vorige les in het thema: L3.1 (client-server, peer-to-peer, cloud). Volgende les: L4.2 (een netwerk beveiligen).
 Dit is een conceptuele les over wat aanvallers kunnen, zodat je ze kunt tegenhouden. Er komt geen gereedschap, geen stappenplan en geen opdracht om iets uit te proberen op een echt systeem.
 Klaarleggen: wisbordjes en stiften, werkblad L4.1 (één per leerling), exit-tickets.
 -->
@@ -54,12 +54,11 @@ OVERZICHT (0:02 tot 0:03). Voorstructurering: wat L4 oplevert en hoe de drie les
 
 ---
 layout: statement
-build: lines
 ---
 
 # Sam stuurt een briefje naar de bank
 
-Maak 10 euro over aan Noor.
+Op het briefje: maak 10 euro over aan Noor. Eén tussenstation is niet te vertrouwen. Wat kan dat allemaal doen? Schrijf het op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Het briefje gaat langs drie tussenstations: de wifi en twee routers, dan de bank (E1.6, E1.7). Ik teken de route op het bord.
@@ -71,7 +70,7 @@ Ik zoek in de antwoorden vier dingen: lezen, veranderen, tegenhouden, een eigen 
 clicks: 4
 ---
 
-# Wat kan een kwaadwillend tussenstation doen?
+# Wat kan een slecht tussenstation doen?
 
 <BriefReis />
 
@@ -94,7 +93,7 @@ build: words
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de klas zelf gevonden. Een pakketje is niet van jou terwijl het onderweg is.
 Een leerling noemt de bijbehorende eigenschap bij elk van de drie (E2.1).
 L1.2 zei: een router leest alleen de koppen verbinding en internet. Ik zeg: "Dat is een afspraak (L1.1), geen slot. Een slecht station houdt zich er niet aan en kan ook de rest lezen."
-Wisbordvraag (controle 1a): "Kan ook de router van de bank een slecht station zijn, ja of nee?" Goed is ja: elk station onderweg kan lezen en veranderen.
+Wisbordvraag (controle 1a): "Kan ook de laatste router, vlak voor de bank, een slecht station zijn, ja of nee?" Goed is ja: elk station onderweg kan lezen en veranderen.
 -->
 
 ---
@@ -105,9 +104,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Indelen: eigenschap, passief of actief
-- Uitleggen in twee zinnen: Van bewijst niets
-- Uitleggen: waarom blokkeren niet altijd helpt
+- Aanvallen indelen op eigenschap, passief en actief
+- Uitleggen waarom Van niets bewijst
+- Uitleggen waarom blokkeren niet altijd helpt
 
 </Stagger>
 
@@ -141,11 +140,11 @@ Verandert of stuurt iets. Dat kan opvallen.
 </div>
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Afluisteren is passief. Veranderen, vervalsen en tegenhouden zijn actief.
 
-</div>
+</v-click>
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: passief of actief. Een passieve aanvaller laat de pakketjes ongemoeid, dus Sam en de bank zien niets: de pakketjes zijn gewoon aangekomen.
@@ -168,14 +167,14 @@ Goed: B. De rest is meelezen en dus passief.
 Wie C kiest, denkt dat een kopie maken iets doet; het pakketje zelf blijft ongemoeid.
 Wie D kiest, vindt "kijken welke sites" actief omdat het gericht lijkt. Gericht is niet hetzelfde als iets veranderen.
 Heeft minder dan 80% het goed, ga dan terug naar slide 5, klik 1 en 2: wat merken Sam en de bank?
-Wisbordvraag (controle 2b): "Een bedrag onderweg veranderen: is dat passief, ja of nee?" Goed is nee: passief is alleen meelezen, het pakketje blijft ongemoeid.
+Wisbordvraag (controle 2b): "Iemand gooit een pakketje onderweg weg. Is dat passief, ja of nee?" Goed is nee: passief is alleen meelezen, het pakketje blijft ongemoeid.
 -->
 
 ---
 clicks: 1
 ---
 
-# Het Van op een pakketje bewijst niets
+# Welk pakketje komt echt van Sam?
 
 <div class="pakjes">
 
@@ -185,11 +184,11 @@ clicks: 1
 
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Een van de twee komt van een aanvaller. Van is tekst die de afzender zelf invult.
+Dat zie je niet. Een van de twee komt van een aanvaller. Van vult de afzender zelf in.
 
-</div>
+</v-click>
 
 <style>
 .pakjes p { font-size: 28px; margin: 12px 0; }
@@ -222,7 +221,7 @@ Wat hier niet aan bod komt: hoe de tussenman erin komt (niet nodig) en hoe je he
 clicks: 1
 ---
 
-# Zonder afspraken: wat kan de tussenman?
+# Zonder beveiliging: wat kan de tussenman?
 
 <Keuze :opties="['Alleen meelezen', 'Alleen tegenhouden', 'Niets, hij heeft geen sleutel', 'Lezen, veranderen en tegenhouden']" :goed="3" />
 
@@ -272,7 +271,7 @@ Wisbordvraag (controle 4b): "Een server valt uit door een stroomstoring. Is dat 
 clicks: 4
 ---
 
-# Café-wifi en bankieren: ik analyseer het
+# Café-wifi en bankieren: ik doe het voor
 
 <div v-click class="les-stap">
 
@@ -331,16 +330,18 @@ Heeft minder dan 80% het goed, dan doen we 1d samen met de vier vragen. Het zelf
 
 # Werk nu zelf verder op het werkblad
 
-- Wat: opdracht 2 en 3a, 3b, 3c
-- Hoe: alleen; eerste twee minuten geen hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? 3d, vwo ook 4, of 5
+- Iedereen: doe 2 en 3a-c
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Eerst een hint, dan je buur
+- Klaar? 3d, of 5 met computer
+
+Thuis havo: 3d. Thuis vwo: 3d-f en 4.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2 en 3a tot en met 3c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3d, vwo ook 4, of 5 met een computer).
+Ik zeg de zes punten: wat (opdracht 2 en 3a tot en met 3c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (eerst een hint achteraan op het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3d, of 5 met een computer).
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3a tot en met 3c "Hoe controleer je dat?".
 Huiswerk: havo opdracht 3d (3 minuten); vwo opdracht 3d tot en met 3f en 4 (ongeveer 13 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
@@ -349,7 +350,7 @@ Huiswerk: havo opdracht 3d (3 minuten); vwo opdracht 3d tot en met 3f en 4 (onge
 
 # Wat neem je mee uit deze les?
 
-1. Noem drie dingen die een tussenstation kan doen, met de eigenschap
+1. Noem drie dingen die een tussenstation kan doen. Welke eigenschap raakt elk?
 2. Waarom bewijst "Van: Sam" niets?
 3. Waarom lijkt een drukke dag op een aanval?
 4. Wat snap je nog niet?
@@ -368,7 +369,7 @@ layout: end
 
 # Wat helpt tegen welke aanval?
 
-Volgende les: verdedigen
+Volgende les: een netwerk beveiligen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op L4.2: "Tegen lezen, veranderen, vervalsen en platleggen: welke maatregel past bij welke?" L4.2 begint met een portier die alleen de buitenkant van een pakketje ziet.

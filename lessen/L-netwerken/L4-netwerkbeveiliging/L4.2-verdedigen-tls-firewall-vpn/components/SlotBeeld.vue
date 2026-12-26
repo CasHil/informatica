@@ -14,7 +14,7 @@ const regels = [
   { kop: 'Versleuteld', tekst: 'Een tussenman ziet alleen onzin. (tegen lezen)' },
   { kop: 'Niet veranderd', tekst: 'De ontvanger merkt dat een pakketje is veranderd. (tegen veranderen)' },
   { kop: 'De naam klopt', tekst: 'Een certificaat bewijst dat deze sleutel bij deze naam hoort. (tegen vervalsen)' },
-  { kop: 'Niet gezegd', tekst: 'Of de site te vertrouwen is. Ook een nepsite kan een slotje hebben.' },
+  { kop: 'Niet beloofd', tekst: 'Of de site te vertrouwen is. Ook een nepsite kan een slotje hebben.' },
 ]
 </script>
 
@@ -37,8 +37,8 @@ const regels = [
 .sb-balk { display: flex; align-items: center; gap: 12px; width: 640px; padding: 10px 18px; border-radius: 40px; background: var(--c-cream); box-shadow: inset 0 0 0 3px var(--c-forest); font-size: 26px; }
 .sb-slot { font-size: 28px; }
 .sb-adres { font-weight: 700; }
-.slidev-layout ol.sb-lijst { list-style: none; padding: 0; margin: 24px 0 0; }
-.slidev-layout ol.sb-lijst > li { font-size: 24px; margin: 0 0 14px; padding: 8px 12px; border-radius: 6px; opacity: 0; transition: opacity 0.3s; }
+.slidev-layout ol.sb-lijst { list-style: none; padding: 0; margin: 14px 0 0; }
+.slidev-layout ol.sb-lijst > li { font-size: 22px; margin: 0 0 6px; padding: 6px 12px; border-radius: 6px; opacity: 0; transition: opacity 0.3s; }
 .slidev-layout ol.sb-lijst > li.is-zicht { opacity: 1; }
 .slidev-layout ol.sb-lijst > li.is-nu { background: var(--c-sage); }
 .slidev-layout ol.sb-lijst > li.is-niet.is-nu { background: var(--c-sunflower); }
