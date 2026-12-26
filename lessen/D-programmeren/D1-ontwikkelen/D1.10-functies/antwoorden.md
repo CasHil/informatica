@@ -59,7 +59,7 @@ Veelgemaakte fouten:
 
 **b.** (T2) `NameError: name 'groet' is not defined`. Python leest van boven naar beneden en kent de naam op regel 1 nog niet. Verbetering: de definitie boven de aanroep zetten.
 
-**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`.
+**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`. "Een foutmelding, want het blok is niet ingesprongen" is genoeg.
 
 **d.** (T2) Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
 
