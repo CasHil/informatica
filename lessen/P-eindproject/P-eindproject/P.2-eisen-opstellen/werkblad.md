@@ -108,7 +108,7 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 - Laat je gebruiker de moet-lijst zien en schrijf op wat hij zegt (5 minuten).
 - Vwo: schrijf bij elke moet-eis ook een test met een ongeldige invoer (ongeveer 10 minuten).
 
-Neem de eisenlijst mee naar de volgende les.
+Lever een foto van blad 4 in. Het papier houd je zelf: neem het mee naar de volgende les.
 
 ## Extra: geslaagd, maar niet geholpen? (extra)
 

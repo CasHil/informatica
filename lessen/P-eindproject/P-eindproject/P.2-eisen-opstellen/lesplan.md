@@ -16,7 +16,7 @@ Noor heeft negen wensen, en jij streept ze één voor één door. Is haar proble
 
 **Aanname over de buren.** De groepen hebben het interview uit P.1 gedaan en brengen het interviewblad mee. Een groep zonder interview werkt vandaag met het reserveblad over Noor en doet het interview thuis. P.3 begint bij de eisenlijst.
 
-**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst (onderdeel 2 van het eindproject, 10 procent, samen). Lees de lijst buiten de les.
+**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst (onderdeel 2 van het eindproject, 10 procent, samen). Lees de lijst buiten de les. Elke groep levert een foto van blad 4 in; het papier blijft bij de groep. Je geeft je reactie terug aan het begin van de volgende les, of anders een les later.
 
 ## Leerdoelen
 
@@ -72,7 +72,7 @@ De volgorde van bouwen komt in P.3 en P.4. Een eis zegt wat de gebruiker merkt, 
 
 **Slides 3 tot 5, 8 minuten.**
 
-1. Slide 3: herhaal Noors probleem: ze weet te laat wie er komt. "Ik schrap één wens tegelijk. Vuist: haar probleem is dan niet meer opgelost. Platte hand: nog wel."
+1. Slide 3: herhaal Noors probleem: ze weet te laat wie er komt. "Ik schrap één wens tegelijk. Vuist: zonder deze wens blijft haar probleem. Platte hand: ook zonder deze wens is het opgelost."
 2. Slide 4: laat voor elke klik voorspellen en tel de vuisten hardop. Bij klik 2 (bewaren) steken veel leerlingen een platte hand op. Klik en leg uit: de reacties komen de hele middag binnen, dus zonder bewaren is alles weg. Vraag: "In D1.22 (het eigen programma) was bewaren een uitbreiding. Waarom hier niet?"
 3. Klik 10: de vier namen. Een leerling legt het verschil uit, een tweede zegt het na in eigen woorden.
 4. Slide 5: "Zonder een moet-eis is het probleem niet opgelost." Noem de term MoSCoW één keer.

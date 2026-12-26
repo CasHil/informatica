@@ -38,11 +38,11 @@ Brugzin: "Uit zo'n verhaal komen wensen. Vandaag leren we welke wensen echt nodi
 
 Noor weet te laat wie er komt.
 
-Vuist: haar probleem is dan niet meer opgelost. Platte hand: nog wel.
+Vuist: zonder deze wens blijft haar probleem. Platte hand: ook zonder deze wens is het opgelost.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik herhaal Noors probleemstelling uit P.1. De klas krijgt negen wensen van Noor te zien, één voor één, in willekeurige volgorde.
-Spelregel voor de volgende slide: bij elke wens die ik schrap, houdt iedereen op mijn teken tegelijk een vuist (probleem niet meer opgelost) of een platte hand (nog wel) omhoog. Eerst voorspellen, dan klikken.
+Spelregel voor de volgende slide: bij elke wens die ik schrap, houdt iedereen op mijn teken tegelijk een vuist (zonder deze wens blijft het probleem) of een platte hand (ook zonder deze wens is het opgelost) omhoog. Eerst voorspellen, dan klikken.
 -->
 
 ---
@@ -223,7 +223,8 @@ Schrijf in je groep het criterium. Welke twee bedragen test je?
 BEGELEIDE INOEFENING en CONTROLE 4 (0:24 tot 0:30). Ik doe: Noors criterium op de vorige slides. Wij doen: samen de eis uitspreken ("het programma geeft 10% korting vanaf 20 euro"). Jij doet: elke groep schrijft Als-dan bij twee bedragen, vier minuten. Twijfelt een groep, dan geef ik geen bedragen voor maar vraag ik: "Waar verandert de uitkomst, en welk bedrag ligt daar één cent onder?"
 Terwijl de groepen schrijven, loop ik langs en teken mijlpaal 1 (deel b) af: ik lees de probleemstelling en kijk of het interviewblad twee verhalen met feiten heeft. Wat ik niet haal, teken ik af tijdens het zelfstandig werken.
 Na vier minuten: elke groep schrijft de twee bedragen op het wisbordje (de opties staan nog niet op het scherm), bordjes omhoog. Klik 1 toont de vier opties, klik 2 het goede antwoord. Goed: 19,99 en 20,00. Bij 19,99 betaal je 19,99 (geen korting); bij 20,00 betaal je 18,00.
-Wie B of C kiest, test ver van de grens. Wie D kiest, test niet net eronder: dan mis je de fout dat de korting al bij 19,99 begint. Heeft minder dan 80% het goed, dan geef ik nog een voorbeeld op het bord (vanaf 5 flesjes een mandje gratis: 4 en 5).
+Wie B of C kiest, test ver van de grens. Wie D kiest, test niet net eronder: dan mis je de fout dat de korting al bij 19,99 begint.
+Wie klaar is, na klik 2: "Bij welke bestellingen betaal je minder dan iemand die voor 19,99 bestelt?" (van 20,00 tot en met 22,20: 22,20 keer 0,9 is 19,98). Heeft minder dan 80% het goed, dan geef ik nog een voorbeeld op het bord (vanaf 5 flesjes een mandje gratis: 4 en 5).
 -->
 
 ---
@@ -241,7 +242,7 @@ Thuis: lijst afmaken en aan je gebruiker tonen. Vwo ook: ongeldige invoer.
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:30 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 4. Tijden: stap 1 drie minuten, stap 2 drie minuten, stap 3 zeven minuten, stap 4 twee minuten.
-Ik zeg de zes punten: wat (blad 4, stap 1 tot en met 4), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees de eisenlijst na de les; wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
+Ik zeg de zes punten: wat (blad 4, stap 1 tot en met 4), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (jullie leveren een foto in en houden het papier; wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan stap 1. Tijdens het rondlopen vraag ik "Hoe weet je dat het probleem nog is opgelost?" of "Hoe controleer je dat twee mensen hetzelfde zien?".
 Elk groepslid schrijft de criteria bij een deel van de moet-eisen (parallel, dan wisselen). Wat niet af is, is huiswerk.
 Ik loop langs en kijk: is de moet-lijst vier tot zes lang? Lost hij de probleemstelling op? Staat er bij elk criterium een getal?
