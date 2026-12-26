@@ -1,0 +1,1869 @@
+{
+  "version": 3,
+  "sha": "0e3faee10ba57547d120e8340793c3569445353b",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-112.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of L1.3 opens with what the student learns",
+      "path": "/les/L1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zorgt dat een heel woord aankomt, ook als onderweg iets zoekraakt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zorgt dat een heel woord aankomt, ook als onderweg iets zoekraakt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Het net verliest dingen. Toch komt je foto heel aan."
+        }
+      ],
+      "path": "/dia/L1.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Het net verliest dingen. Toch komt je foto heel aan."
+        }
+      ],
+      "path": "/dia/L1.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Het net verliest dingen. Toch komt je foto heel aan."
+        }
+      ],
+      "path": "/dia/L1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Het net verliest dingen. Toch komt je foto heel aan."
+        }
+      ],
+      "path": "/dia/L1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/domein/l/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/domein/l/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden L1.3: Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden L1.3: Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) Regel 5 blijft leeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een bestand downloaden TCP één byte die mist maakt het bestand stuk"
+        },
+        {
+          "kind": "removed",
+          "text": "videobellen UDP een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat"
+        },
+        {
+          "kind": "removed",
+          "text": "een e-mail versturen TCP er mag geen woord kwijt"
+        },
+        {
+          "kind": "removed",
+          "text": "een online spel UDP de positie van een halve seconde geleden hoeft niet meer opnieuw"
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje informatie dat na een halve seconde alsnog aankomt, is voor een spel waardeloos: het volgende stukje is al onderweg."
+        },
+        {
+          "kind": "added",
+          "text": "een werkstuk inleveren TCP één byte die mist maakt het bestand stuk"
+        },
+        {
+          "kind": "added",
+          "text": "live meekijken met een wedstrijd UDP een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat"
+        },
+        {
+          "kind": "added",
+          "text": "een betaling doen TCP er mag niets kwijt"
+        },
+        {
+          "kind": "added",
+          "text": "een walkietalkie-app UDP geluid dat te laat komt, heeft geen zin meer"
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje beeld dat na een halve seconde alsnog aankomt, is bij live meekijken niets meer waard: het volgende stukje is al onderweg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Bijvoorbeeld: de zender bevestigt de bevestiging."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Niets. De afzender van het laatste bericht weet niet of het is aangekomen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Er is altijd een laatste bericht, en dat kan zoekraken. Een extra bevestiging schuift het probleem alleen op. Dit heet het probleem van de twee generaals, en het is bewezen onoplosbaar. Bron: Wikipedia, Two Generals' Problem (https://en.wikipedia.org/wiki/Two_Generals%27_Problem)."
+        },
+        {
+          "kind": "added",
+          "text": "Goed is elk antwoord dat zegt dat het laatste bericht nooit zeker is. In de praktijk stuurt de zender daarom gewoon opnieuw tot hij iets hoort, en gooit de ontvanger dubbele stukken weg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 3. Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt, is niets meer waard, dus wachten is erger dan een gat. Veelgemaakte antwoorden: \"TCP, want betrouwbaar is altijd beter\" of \"UDP, want sneller\" zonder reden."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 3. UDP: de volgende plek van de bus komt er al aan, dus een oude plek opnieuw sturen heeft geen zin. Veelgemaakte antwoorden: \"TCP, want betrouwbaar is altijd beter\" of \"UDP, want sneller\" zonder reden."
+        }
+      ],
+      "path": "/les/L1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden L1.3: Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden L1.3: Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) Regel 5 blijft leeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een bestand downloaden TCP één byte die mist maakt het bestand stuk"
+        },
+        {
+          "kind": "removed",
+          "text": "videobellen UDP een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat"
+        },
+        {
+          "kind": "removed",
+          "text": "een e-mail versturen TCP er mag geen woord kwijt"
+        },
+        {
+          "kind": "removed",
+          "text": "een online spel UDP de positie van een halve seconde geleden hoeft niet meer opnieuw"
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje informatie dat na een halve seconde alsnog aankomt, is voor een spel waardeloos: het volgende stukje is al onderweg."
+        },
+        {
+          "kind": "added",
+          "text": "een werkstuk inleveren TCP één byte die mist maakt het bestand stuk"
+        },
+        {
+          "kind": "added",
+          "text": "live meekijken met een wedstrijd UDP een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat"
+        },
+        {
+          "kind": "added",
+          "text": "een betaling doen TCP er mag niets kwijt"
+        },
+        {
+          "kind": "added",
+          "text": "een walkietalkie-app UDP geluid dat te laat komt, heeft geen zin meer"
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje beeld dat na een halve seconde alsnog aankomt, is bij live meekijken niets meer waard: het volgende stukje is al onderweg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Bijvoorbeeld: de zender bevestigt de bevestiging."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Niets. De afzender van het laatste bericht weet niet of het is aangekomen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Er is altijd een laatste bericht, en dat kan zoekraken. Een extra bevestiging schuift het probleem alleen op. Dit heet het probleem van de twee generaals, en het is bewezen onoplosbaar. Bron: Wikipedia, Two Generals' Problem (https://en.wikipedia.org/wiki/Two_Generals%27_Problem)."
+        },
+        {
+          "kind": "added",
+          "text": "Goed is elk antwoord dat zegt dat het laatste bericht nooit zeker is. In de praktijk stuurt de zender daarom gewoon opnieuw tot hij iets hoort, en gooit de ontvanger dubbele stukken weg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 3. Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt, is niets meer waard, dus wachten is erger dan een gat. Veelgemaakte antwoorden: \"TCP, want betrouwbaar is altijd beter\" of \"UDP, want sneller\" zonder reden."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 3. UDP: de volgende plek van de bus komt er al aan, dus een oude plek opnieuw sturen heeft geen zin. Veelgemaakte antwoorden: \"TCP, want betrouwbaar is altijd beter\" of \"UDP, want sneller\" zonder reden."
+        }
+      ],
+      "path": "/les/L1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L1.2 Lagen: van kabel tot app"
+        },
+        {
+          "kind": "added",
+          "text": "L1.2 Netwerklagen: van kabel tot app"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L1.4 Wat gebeurt er als het druk wordt?"
+        },
+        {
+          "kind": "added",
+          "text": "L1.4 Drukte op het netwerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Aansluiting. In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn bevestiging, time-out, opnieuw sturen en de twee protocollen van de laag transport, TCP en UDP. L1.4 gebruikt het woord venster; deze les niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is."
+        },
+        {
+          "kind": "added",
+          "text": "Aansluiting. In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn bevestiging, time-out, opnieuw sturen en de twee protocollen van de laag transport, TCP en UDP. L1.5 voert het woord venster in; deze les gebruikt het niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad (één per leerling; bovenaan het spel)."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, ongeveer 15 strookjes papier per groepje van drie, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Print het deel \"Ontdekken\" op een los blad en deel dat uit bij slide 3. De rest verklapt de bevestiging en de time-out: deel die uit na slide 6."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per groepje van drie ongeveer 30 strookjes papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vereenvoudiging: echt TCP stuurt meerdere stukken tegelijk met een venster (L1.4) en bevestigt het hoogste stuknummer dat zonder gat is aangekomen, niet elk stuk apart. Bronnen: W. Eddy (2022), Transmission Control Protocol (TCP), RFC 9293; J. Postel (1980), User Datagram Protocol, RFC 768 (https://www.rfc-editor.org/rfc/rfc9293, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "added",
+          "text": "Vereenvoudiging: echt TCP stuurt meerdere stukken tegelijk met een venster (L1.5) en bevestigt het hoogste stuknummer dat zonder gat is aangekomen, niet elk stuk apart. Bronnen: W. Eddy (2022), Transmission Control Protocol (TCP), RFC 9293; J. Postel (1980), User Datagram Protocol, RFC 768 (https://www.rfc-editor.org/rfc/rfc9293, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Bevestiging, time-out en opnieuw sturen herstellen een kwijt stuk Hoe lang de time-out is, het venster (L1.4)"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Bevestiging, time-out en opnieuw sturen herstellen een kwijt stuk Hoe lang de time-out is, het venster (L1.5)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 3 tot 6, 11 minuten: het kanaalspel. Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Z en O zien elkaar niet en praten niet; alleen K geeft strookjes door. Zeg tot slide 6 niets over bevestigen of opnieuw sturen."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 3 tot 6, 11 minuten: het kanaalspel. Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Z en O zitten met hun rug naar elkaar, K zit ernaast en geeft de strookjes door. Z en O praten niet. Blijft er een tweetal over, dan is O ook K. Blijft er één leerling over, dan leest die in een groepje de kanaalkaart voor. Zeg tot slide 6 niets over bevestigen of opnieuw sturen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6, 2 minuten: vraag \"Wie had het hele woord in ronde 1? En in ronde 2?\", \"Wat stuurde de ontvanger terug?\" en \"Wat deed de zender als er niets terugkwam?\" Zet dan op het bord: bevestiging, time-out (een tijd wachten) en opnieuw sturen. Vraag op het wisbordje: \"De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?\" Goed: nee (controle 1a)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6, 3 minuten: vraag \"Wie had het hele woord in ronde 1? En in ronde 2?\", \"Wat stuurde de ontvanger terug?\" en \"Wat deed de zender als er niets terugkwam?\" Zet dan op het bord: bevestiging, time-out (een tijd wachten) en opnieuw sturen. Vraag op het wisbordje: \"De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?\" Goed: nee (controle 1a)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De zender stuurt alle zes en wacht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Stuk 2 raakt zoek, net als zonet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De ontvanger bevestigt vijf stukken. Maar de bevestiging van stuk 5 raakt zoek. Dat stuk is wel aangekomen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De zender mist twee bevestigingen, van stuk 2 en stuk 5. Wat ziet hij? Alleen stilte. Hij weet niet of het stuk kwijt is of de bevestiging.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Na de time-out stuurt hij beide opnieuw. Dat zijn er acht in totaal. Hij kan niet anders.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Stuk 2 is nieuw voor de ontvanger. Stuk 5 had hij al: het stuknummer laat dat zien, dus hij gooit het weg. Maar hij bevestigt het wel, anders blijft de zender stuk 5 opnieuw sturen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Nu komen beide bevestigingen aan. Acht stukken verstuurd, zes nodig.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, doet 5a tot en met 5c op papier. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt random, while en een functie."
+        },
+        {
+          "kind": "added",
+          "text": "6 synthese Kun je ooit zeker zijn? extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt random, while en een functie. Wie thuis geen computer heeft, doet 5a tot en met 5c op papier en de rest op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noem een toepassing die UDP gebruikt. Waarom? (doel 3: bijvoorbeeld videobellen of een online spel; wachten is erger dan een gat)"
+        },
+        {
+          "kind": "added",
+          "text": "Een app laat elke seconde zien waar de bus rijdt. TCP of UDP? Waarom? (doel 3: UDP, de volgende plek komt al)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 5a tot en met 5c, daarna 6."
+        }
+      ],
+      "path": "/les/L1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L1.2 Lagen: van kabel tot app"
+        },
+        {
+          "kind": "added",
+          "text": "L1.2 Netwerklagen: van kabel tot app"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L1.4 Wat gebeurt er als het druk wordt?"
+        },
+        {
+          "kind": "added",
+          "text": "L1.4 Drukte op het netwerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Aansluiting. In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn bevestiging, time-out, opnieuw sturen en de twee protocollen van de laag transport, TCP en UDP. L1.4 gebruikt het woord venster; deze les niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is."
+        },
+        {
+          "kind": "added",
+          "text": "Aansluiting. In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn bevestiging, time-out, opnieuw sturen en de twee protocollen van de laag transport, TCP en UDP. L1.5 voert het woord venster in; deze les gebruikt het niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad (één per leerling; bovenaan het spel)."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, ongeveer 15 strookjes papier per groepje van drie, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Print het deel \"Ontdekken\" op een los blad en deel dat uit bij slide 3. De rest verklapt de bevestiging en de time-out: deel die uit na slide 6."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per groepje van drie ongeveer 30 strookjes papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vereenvoudiging: echt TCP stuurt meerdere stukken tegelijk met een venster (L1.4) en bevestigt het hoogste stuknummer dat zonder gat is aangekomen, niet elk stuk apart. Bronnen: W. Eddy (2022), Transmission Control Protocol (TCP), RFC 9293; J. Postel (1980), User Datagram Protocol, RFC 768 (https://www.rfc-editor.org/rfc/rfc9293, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "added",
+          "text": "Vereenvoudiging: echt TCP stuurt meerdere stukken tegelijk met een venster (L1.5) en bevestigt het hoogste stuknummer dat zonder gat is aangekomen, niet elk stuk apart. Bronnen: W. Eddy (2022), Transmission Control Protocol (TCP), RFC 9293; J. Postel (1980), User Datagram Protocol, RFC 768 (https://www.rfc-editor.org/rfc/rfc9293, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Bevestiging, time-out en opnieuw sturen herstellen een kwijt stuk Hoe lang de time-out is, het venster (L1.4)"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Bevestiging, time-out en opnieuw sturen herstellen een kwijt stuk Hoe lang de time-out is, het venster (L1.5)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 3 tot 6, 11 minuten: het kanaalspel. Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Z en O zien elkaar niet en praten niet; alleen K geeft strookjes door. Zeg tot slide 6 niets over bevestigen of opnieuw sturen."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 3 tot 6, 11 minuten: het kanaalspel. Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Z en O zitten met hun rug naar elkaar, K zit ernaast en geeft de strookjes door. Z en O praten niet. Blijft er een tweetal over, dan is O ook K. Blijft er één leerling over, dan leest die in een groepje de kanaalkaart voor. Zeg tot slide 6 niets over bevestigen of opnieuw sturen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6, 2 minuten: vraag \"Wie had het hele woord in ronde 1? En in ronde 2?\", \"Wat stuurde de ontvanger terug?\" en \"Wat deed de zender als er niets terugkwam?\" Zet dan op het bord: bevestiging, time-out (een tijd wachten) en opnieuw sturen. Vraag op het wisbordje: \"De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?\" Goed: nee (controle 1a)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6, 3 minuten: vraag \"Wie had het hele woord in ronde 1? En in ronde 2?\", \"Wat stuurde de ontvanger terug?\" en \"Wat deed de zender als er niets terugkwam?\" Zet dan op het bord: bevestiging, time-out (een tijd wachten) en opnieuw sturen. Vraag op het wisbordje: \"De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?\" Goed: nee (controle 1a)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De zender stuurt alle zes en wacht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Stuk 2 raakt zoek, net als zonet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De ontvanger bevestigt vijf stukken. Maar de bevestiging van stuk 5 raakt zoek. Dat stuk is wel aangekomen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De zender mist twee bevestigingen, van stuk 2 en stuk 5. Wat ziet hij? Alleen stilte. Hij weet niet of het stuk kwijt is of de bevestiging.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Na de time-out stuurt hij beide opnieuw. Dat zijn er acht in totaal. Hij kan niet anders.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Stuk 2 is nieuw voor de ontvanger. Stuk 5 had hij al: het stuknummer laat dat zien, dus hij gooit het weg. Maar hij bevestigt het wel, anders blijft de zender stuk 5 opnieuw sturen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Nu komen beide bevestigingen aan. Acht stukken verstuurd, zes nodig.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, doet 5a tot en met 5c op papier. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt random, while en een functie."
+        },
+        {
+          "kind": "added",
+          "text": "6 synthese Kun je ooit zeker zijn? extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt random, while en een functie. Wie thuis geen computer heeft, doet 5a tot en met 5c op papier en de rest op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noem een toepassing die UDP gebruikt. Waarom? (doel 3: bijvoorbeeld videobellen of een online spel; wachten is erger dan een gat)"
+        },
+        {
+          "kind": "added",
+          "text": "Een app laat elke seconde zien waar de bus rijdt. TCP of UDP? Waarom? (doel 3: UDP, de volgende plek komt al)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 5a tot en met 5c, daarna 6."
+        }
+      ],
+      "path": "/les/L1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad L1.3: Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad L1.3: Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zorgt dat een heel woord aankomt, ook als onderweg iets zoekraakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de 15 worpen, in volgorde:"
+        },
+        {
+          "kind": "removed",
+          "text": "3 1 6 5 2 | 4 6 4 | 5 1 | 6 | 4 | 2 | 5 | 3"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Ronde 1 is al half ingevuld."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de worpen, in volgorde:"
+        },
+        {
+          "kind": "added",
+          "text": "3 1 6 5 2 4 6 4 5 1 6 4 2 5 3"
+        },
+        {
+          "kind": "added",
+          "text": "In elke ronde stuurt de zender alle stukken die nog niet bevestigd zijn. Daarna bevestigt de ontvanger elk stuk dat aankwam."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. Het begin van ronde 1 staat er al. Je hebt niet alle regels nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 stuk 1, 2, 3, 4, 5 3, 1, 6, 5, 2 4, 6, 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 stuk 1, 2, 3, 4, 5 3, 1, 6, 5, 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een bestand downloaden"
+        },
+        {
+          "kind": "removed",
+          "text": "videobellen"
+        },
+        {
+          "kind": "removed",
+          "text": "een e-mail versturen"
+        },
+        {
+          "kind": "removed",
+          "text": "een online spel"
+        },
+        {
+          "kind": "added",
+          "text": "een werkstuk inleveren"
+        },
+        {
+          "kind": "added",
+          "text": "live meekijken met een wedstrijd"
+        },
+        {
+          "kind": "added",
+          "text": "een betaling doen"
+        },
+        {
+          "kind": "added",
+          "text": "een walkietalkie-app"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leg uit waarom TCP voor een online spel niet altijd handig is."
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom TCP voor live meekijken niet altijd handig is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: Weet de ontvanger het wel zeker? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "De ontvanger stuurt een bevestiging. Die kan zoekraken. De ontvanger wil zeker weten dat de zender hem heeft gekregen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een afspraak waarmee de ontvanger dat te weten komt."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bekijk je laatste bericht. Wat weet de afzender ervan als dat bericht zoekraakt?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een afspraak waarbij allebei het helemaal zeker weten? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk bij stap 5 en 6. Welke stukken had de ontvanger daarvoor al?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c: tel eerst de stukken van stap 1, en daarna wat later opnieuw ging."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij d: tel elk stuk dat de ontvanger bevestigt, ook in stap 6."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Streep elke worp door die je gebruikt hebt. Zo weet je waar je bent."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Na de vijf stukken komt de 4. Die hoort bij de bevestiging van het eerste stuk dat aankwam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Vraag bij elke toepassing: wat is erger, een gat of even wachten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Speel de zender: je wacht en er komt niets. Wat doe je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij f: de ontvanger krijgt twee keer de letter A. Is dat dezelfde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Kijk wanneer bevestigd waar is. Wat moet daarvoor gelukt zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij f: tel in een lus de uitkomsten bij elkaar op. Deel daarna."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk na jouw afspraak wie er nog iets niet zeker weet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Kijk steeds naar het allerlaatste bericht van je afspraak."
+        }
+      ],
+      "path": "/les/L1.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad L1.3: Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad L1.3: Wat als een pakketje zoekraakt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zorgt dat een heel woord aankomt, ook als onderweg iets zoekraakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de 15 worpen, in volgorde:"
+        },
+        {
+          "kind": "removed",
+          "text": "3 1 6 5 2 | 4 6 4 | 5 1 | 6 | 4 | 2 | 5 | 3"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Ronde 1 is al half ingevuld."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de worpen, in volgorde:"
+        },
+        {
+          "kind": "added",
+          "text": "3 1 6 5 2 4 6 4 5 1 6 4 2 5 3"
+        },
+        {
+          "kind": "added",
+          "text": "In elke ronde stuurt de zender alle stukken die nog niet bevestigd zijn. Daarna bevestigt de ontvanger elk stuk dat aankwam."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. Het begin van ronde 1 staat er al. Je hebt niet alle regels nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 stuk 1, 2, 3, 4, 5 3, 1, 6, 5, 2 4, 6, 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 stuk 1, 2, 3, 4, 5 3, 1, 6, 5, 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een bestand downloaden"
+        },
+        {
+          "kind": "removed",
+          "text": "videobellen"
+        },
+        {
+          "kind": "removed",
+          "text": "een e-mail versturen"
+        },
+        {
+          "kind": "removed",
+          "text": "een online spel"
+        },
+        {
+          "kind": "added",
+          "text": "een werkstuk inleveren"
+        },
+        {
+          "kind": "added",
+          "text": "live meekijken met een wedstrijd"
+        },
+        {
+          "kind": "added",
+          "text": "een betaling doen"
+        },
+        {
+          "kind": "added",
+          "text": "een walkietalkie-app"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leg uit waarom TCP voor een online spel niet altijd handig is."
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom TCP voor live meekijken niet altijd handig is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: Weet de ontvanger het wel zeker? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "De ontvanger stuurt een bevestiging. Die kan zoekraken. De ontvanger wil zeker weten dat de zender hem heeft gekregen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een afspraak waarmee de ontvanger dat te weten komt."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bekijk je laatste bericht. Wat weet de afzender ervan als dat bericht zoekraakt?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een afspraak waarbij allebei het helemaal zeker weten? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk bij stap 5 en 6. Welke stukken had de ontvanger daarvoor al?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c: tel eerst de stukken van stap 1, en daarna wat later opnieuw ging."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij d: tel elk stuk dat de ontvanger bevestigt, ook in stap 6."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Streep elke worp door die je gebruikt hebt. Zo weet je waar je bent."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Na de vijf stukken komt de 4. Die hoort bij de bevestiging van het eerste stuk dat aankwam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Vraag bij elke toepassing: wat is erger, een gat of even wachten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Speel de zender: je wacht en er komt niets. Wat doe je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij f: de ontvanger krijgt twee keer de letter A. Is dat dezelfde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Kijk wanneer bevestigd waar is. Wat moet daarvoor gelukt zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij f: tel in een lus de uitkomsten bij elkaar op. Deel daarna."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk na jouw afspraak wie er nog iets niet zeker weet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Kijk steeds naar het allerlaatste bericht van je afspraak."
+        }
+      ],
+      "path": "/les/L1.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L1.3 Betrouwbaar over een onbetrouwbaar net"
+        },
+        {
+          "kind": "added",
+          "text": "L1.3 Wat als een pakketje zoekraakt?"
+        }
+      ],
+      "path": "/les/L1.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
