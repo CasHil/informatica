@@ -1,0 +1,1817 @@
+{
+  "version": 3,
+  "sha": "fa3e4b643785a677491cc0ba22813d9fd37ec629",
+  "baseSha": "ebef0562bdb7f4c860c9cd71187a0e7594ef41fe",
+  "preview": "https://pr-220.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of L2.2 opens with what the student learns",
+      "path": "/les/L2.2/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt uit hoe je computer het adres van een website vindt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt uit hoe je computer het adres van een website vindt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Namen zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/dia/L2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Namen zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/dia/L2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Namen zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/dia/L2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Namen zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/dia/L2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/domein/l/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/domein/l/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden L2.2: Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden L2.2: DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden L2.2: Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden L2.2: DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L2.1 Adressen en routes"
+        },
+        {
+          "kind": "added",
+          "text": "L2.1 IP-adressen en routes"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst \"server niet gevonden\" als de naam ontbreekt (E1.7)"
+        },
+        {
+          "kind": "added",
+          "text": "DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst \"server niet gevonden\" als de naam ontbreekt (E1.7, de kernles over DNS)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit op slide 14: het kader en de loketten verklappen de ontdekking."
+        },
+        {
+          "kind": "added",
+          "text": "Onderaan het werkblad staan hints."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-08). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-26). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo 2a tot en met 2c, 3, 4; vwo 2c, 2d, 3, 5"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo 2a tot en met 2c, 3a tot en met 3c, 4; vwo 2c, 2d, 3a tot en met 3c, 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, 5 minuten. Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor www.fietsclub.example, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna mail.fietsclub.example zonder klikken."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 5. Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein. Vraag op het wisbordje: \"Welk loket is de domeinserver van bakkerij.example?\" Goed: U (controle 1a)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, 5 minuten. Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor www.fietsclub.example, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna mail.fietsclub.example zonder klikken. Vraag terwijl de loketten nog op het scherm staan op het wisbordje: \"Bij welk loket hoort bakkerij.example?\" Goed: U, dat staat bij loket R (controle 1a)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 5. Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Jij weet alleen de naam. Jij vraagt de resolver om het adres.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"De resolver begint altijd bij de wortelserver.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De wortelserver kent geen adres, wel wie .example kent. Dat is een verwijzing.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dezelfde vraag aan de .example-server.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ook die verwijst door, naar de server van fietsclub.example.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Nu de domeinserver zelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Dit is het eerste bericht met een adres, in het geel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De resolver geeft jou het adres. Acht berichten: vier vragen, vier antwoorden. Met dit adres kiest je router de langste passende regel (L2.1).\""
+        },
+        {
+          "kind": "removed",
+          "text": "Benadruk dat de volgorde uit de naam komt, van rechts naar links: .example, dan fietsclub, dan www."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1a 5 Welk loket is de domeinserver van bakkerij.example? U 1 Terug naar slide 4: welk loket kent bakkerij?"
+        },
+        {
+          "kind": "added",
+          "text": "1a 4 Bij welk loket hoort bakkerij.example? U 1 Wijs de regel bakkerij bij loket R aan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 14 Welk loket geeft het adres van shop.bakkerij.example? U 1 Opdracht 1b klassikaal, dan 1d als steun"
+        },
+        {
+          "kind": "added",
+          "text": "4 14 Bij welk loket stopt het zoeken van www.bakkerij.test? S 1 Opdracht 1c klassikaal, dan 1d als steun"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4: R stopt bij een verwijzing. P denkt dat het eerste loket alles weet. T denkt dat de fietsclub ook de bakkerij kent."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 14, 5 minuten, opdracht 1. De loketten van slide 4, met loket U erbij. Doe 1a hardop voor: \"Eindigt op .example, dus P zegt naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21.\" De klas doet 1b in tweetallen en 1c alleen; bij 1c heeft loket S alleen klas, dus komt er geen adres. Vraag dan controle 4."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4: V volgt de regel van klas voor een andere naam. U kijkt niet naar .test. P denkt dat het eerste loket alles moet weten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 14, 5 minuten, opdracht 1. De loketten van slide 4, met loket U erbij. Doe 1a hardop voor: \"Eindigt op .example, dus P zegt naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21.\" De klas doet 1b in tweetallen en 1c alleen. Vraag dan controle 4: bij 1c stopt het bij loket S, want daar staat alleen klas."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1512 min Begin pas als controle 3 en 4 goed gingen. Zo niet, doe opdracht 1b klassikaal, dan 1d als steun, en kort het zelfstandig werken in tot 9 minuten."
+        },
+        {
+          "kind": "removed",
+          "text": "Wat: havo opdracht 2a tot en met 2c, 3 en 4; vwo opdracht 2c, 2d, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1d."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1512 min Begin pas als controle 3 en 4 goed gingen. Zo niet, doe opdracht 1c klassikaal, dan 1d als steun, en kort het zelfstandig werken in tot 9 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Wat: havo opdracht 2a tot en met 2c, 3a tot en met 3c en 4; vwo opdracht 2c, 2d, 3a tot en met 3c en 5. Vond je opdracht 1 lastig, begin dan met 1d."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hulp: eerst je buur, dan de docent."
+        },
+        {
+          "kind": "added",
+          "text": "Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 1 tot en met 5 kunnen op papier. Vraag bij 1 en 3 \"Wat is je volgende stap?\" en bij 2 en 4 \"Hoe controleer je dat?\". Geef geen cijfer. Huiswerk: opdracht 6, en wat in de les niet af kwam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1 tot en met 5 kunnen op papier. Vraag bij 1 en 3 \"Wat is je volgende stap?\" en bij 2 en 4 \"Hoe controleer je dat?\". Geef geen cijfer. Huiswerk: havo en vwo opdracht 6 (ongeveer 20 minuten), en wat in de les niet af kwam. Wie thuis geen computer heeft, doet 6a op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet in volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server. (doel 1; goed: wortelserver, .example-server, domeinserver)"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in de juiste volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server. (doel 1; goed: wortelserver, .example-server, domeinserver)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De TTL is 1 uur. Het adres verandert 20 minuten nadat de resolver het onthield. Wat krijgt iemand die 40 minuten na het onthouden vraagt? (doel 3; goed: het oude adres)"
+        },
+        {
+          "kind": "added",
+          "text": "De TTL is 1 uur. Na 20 minuten verandert het adres. Welk adres krijg je na 40 minuten? (doel 3; goed: het oude adres)"
+        }
+      ],
+      "path": "/les/L2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L2.1 Adressen en routes"
+        },
+        {
+          "kind": "added",
+          "text": "L2.1 IP-adressen en routes"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst \"server niet gevonden\" als de naam ontbreekt (E1.7)"
+        },
+        {
+          "kind": "added",
+          "text": "DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst \"server niet gevonden\" als de naam ontbreekt (E1.7, de kernles over DNS)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit op slide 14: het kader en de loketten verklappen de ontdekking."
+        },
+        {
+          "kind": "added",
+          "text": "Onderaan het werkblad staan hints."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-08). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-26). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo 2a tot en met 2c, 3, 4; vwo 2c, 2d, 3, 5"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo 2a tot en met 2c, 3a tot en met 3c, 4; vwo 2c, 2d, 3a tot en met 3c, 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, 5 minuten. Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor www.fietsclub.example, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna mail.fietsclub.example zonder klikken."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 5. Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein. Vraag op het wisbordje: \"Welk loket is de domeinserver van bakkerij.example?\" Goed: U (controle 1a)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, 5 minuten. Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor www.fietsclub.example, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna mail.fietsclub.example zonder klikken. Vraag terwijl de loketten nog op het scherm staan op het wisbordje: \"Bij welk loket hoort bakkerij.example?\" Goed: U, dat staat bij loket R (controle 1a)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 5. Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Jij weet alleen de naam. Jij vraagt de resolver om het adres.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"De resolver begint altijd bij de wortelserver.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De wortelserver kent geen adres, wel wie .example kent. Dat is een verwijzing.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dezelfde vraag aan de .example-server.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ook die verwijst door, naar de server van fietsclub.example.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Nu de domeinserver zelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Dit is het eerste bericht met een adres, in het geel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De resolver geeft jou het adres. Acht berichten: vier vragen, vier antwoorden. Met dit adres kiest je router de langste passende regel (L2.1).\""
+        },
+        {
+          "kind": "removed",
+          "text": "Benadruk dat de volgorde uit de naam komt, van rechts naar links: .example, dan fietsclub, dan www."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1a 5 Welk loket is de domeinserver van bakkerij.example? U 1 Terug naar slide 4: welk loket kent bakkerij?"
+        },
+        {
+          "kind": "added",
+          "text": "1a 4 Bij welk loket hoort bakkerij.example? U 1 Wijs de regel bakkerij bij loket R aan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 14 Welk loket geeft het adres van shop.bakkerij.example? U 1 Opdracht 1b klassikaal, dan 1d als steun"
+        },
+        {
+          "kind": "added",
+          "text": "4 14 Bij welk loket stopt het zoeken van www.bakkerij.test? S 1 Opdracht 1c klassikaal, dan 1d als steun"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4: R stopt bij een verwijzing. P denkt dat het eerste loket alles weet. T denkt dat de fietsclub ook de bakkerij kent."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 14, 5 minuten, opdracht 1. De loketten van slide 4, met loket U erbij. Doe 1a hardop voor: \"Eindigt op .example, dus P zegt naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21.\" De klas doet 1b in tweetallen en 1c alleen; bij 1c heeft loket S alleen klas, dus komt er geen adres. Vraag dan controle 4."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4: V volgt de regel van klas voor een andere naam. U kijkt niet naar .test. P denkt dat het eerste loket alles moet weten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 14, 5 minuten, opdracht 1. De loketten van slide 4, met loket U erbij. Doe 1a hardop voor: \"Eindigt op .example, dus P zegt naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21.\" De klas doet 1b in tweetallen en 1c alleen. Vraag dan controle 4: bij 1c stopt het bij loket S, want daar staat alleen klas."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1512 min Begin pas als controle 3 en 4 goed gingen. Zo niet, doe opdracht 1b klassikaal, dan 1d als steun, en kort het zelfstandig werken in tot 9 minuten."
+        },
+        {
+          "kind": "removed",
+          "text": "Wat: havo opdracht 2a tot en met 2c, 3 en 4; vwo opdracht 2c, 2d, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1d."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1512 min Begin pas als controle 3 en 4 goed gingen. Zo niet, doe opdracht 1c klassikaal, dan 1d als steun, en kort het zelfstandig werken in tot 9 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Wat: havo opdracht 2a tot en met 2c, 3a tot en met 3c en 4; vwo opdracht 2c, 2d, 3a tot en met 3c en 5. Vond je opdracht 1 lastig, begin dan met 1d."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hulp: eerst je buur, dan de docent."
+        },
+        {
+          "kind": "added",
+          "text": "Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 1 tot en met 5 kunnen op papier. Vraag bij 1 en 3 \"Wat is je volgende stap?\" en bij 2 en 4 \"Hoe controleer je dat?\". Geef geen cijfer. Huiswerk: opdracht 6, en wat in de les niet af kwam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1 tot en met 5 kunnen op papier. Vraag bij 1 en 3 \"Wat is je volgende stap?\" en bij 2 en 4 \"Hoe controleer je dat?\". Geef geen cijfer. Huiswerk: havo en vwo opdracht 6 (ongeveer 20 minuten), en wat in de les niet af kwam. Wie thuis geen computer heeft, doet 6a op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet in volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server. (doel 1; goed: wortelserver, .example-server, domeinserver)"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in de juiste volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server. (doel 1; goed: wortelserver, .example-server, domeinserver)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De TTL is 1 uur. Het adres verandert 20 minuten nadat de resolver het onthield. Wat krijgt iemand die 40 minuten na het onthouden vraagt? (doel 3; goed: het oude adres)"
+        },
+        {
+          "kind": "added",
+          "text": "De TTL is 1 uur. Na 20 minuten verandert het adres. Welk adres krijg je na 40 minuten? (doel 3; goed: het oude adres)"
+        }
+      ],
+      "path": "/les/L2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad L2.2: Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad L2.2: DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt uit hoe je computer het adres van een website vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Iemand vraagt www.bakkerij.example. Hoeveel berichten zijn dat? ........"
+        },
+        {
+          "kind": "added",
+          "text": "Het geheugen is weer leeg. Iemand vraagt www.bakkerij.example. Hoeveel berichten zijn dat? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(extra) Wat kan de fietsclub vandaag met de TTL doen?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "(extra) Wat is daarvan het nadeel?"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Schrijf op wat de fietsclub vandaag met de TTL kan doen."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Noem een nadeel daarvan."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noem twee problemen als alle namen van de wereld in één DNS-boek op één computer stonden. (Denk aan de volle rij in een router uit de les over drukte en aan wat er gebeurt als die computer uitvalt.)"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat alle namen van de wereld op één computer staan. Noem twee problemen."
+        },
+        {
+          "kind": "added",
+          "text": "........................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "........................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "NS is name server, MX is mail exchange, CNAME is canonical name (de echte naam)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: bouw een resolver in Python (extra)"
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: bouw een resolver in Python (thuis)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspel wat het programma afdrukt."
+        },
+        {
+          "kind": "added",
+          "text": "De test naam.endswith(sleutel) is waar als de naam op die sleutel eindigt."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke regels het programma volgens jou afdrukt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk bij loket P alleen naar het laatste stuk van de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Ga naar het loket dat de regel noemt. Kijk daar naar het stuk links daarvan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Teken per bericht een pijl: van wie naar wie gaat het?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Schrijf eerst op welke servers de resolver nog moet vragen. Tel daarna ook de berichten tussen jou en de resolver."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Reken uit tot hoe laat de resolver het adres van 14:00 mag onthouden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Kijk per persoon: vraagt die vóór of na die tijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Denk aan de volle rij in een router, uit de les over drukte."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Wie heeft er last van die ene computer, en wanneer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Kijk in de loketten welke antwoorden je verder sturen en welke een adres geven."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Heeft de resolver na het antwoord bij c al een getal met punten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Speel de while na op papier. Wat zit er na elke ronde in server?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: de eerste regel in zoek is een if. De opslagregel komt vlak vóór de laatste return."
+        }
+      ],
+      "path": "/les/L2.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad L2.2: Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad L2.2: DNS: van een naam naar een IP-adres"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt uit hoe je computer het adres van een website vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Iemand vraagt www.bakkerij.example. Hoeveel berichten zijn dat? ........"
+        },
+        {
+          "kind": "added",
+          "text": "Het geheugen is weer leeg. Iemand vraagt www.bakkerij.example. Hoeveel berichten zijn dat? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(extra) Wat kan de fietsclub vandaag met de TTL doen?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "(extra) Wat is daarvan het nadeel?"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Schrijf op wat de fietsclub vandaag met de TTL kan doen."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Noem een nadeel daarvan."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noem twee problemen als alle namen van de wereld in één DNS-boek op één computer stonden. (Denk aan de volle rij in een router uit de les over drukte en aan wat er gebeurt als die computer uitvalt.)"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat alle namen van de wereld op één computer staan. Noem twee problemen."
+        },
+        {
+          "kind": "added",
+          "text": "........................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "........................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "NS is name server, MX is mail exchange, CNAME is canonical name (de echte naam)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: bouw een resolver in Python (extra)"
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: bouw een resolver in Python (thuis)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspel wat het programma afdrukt."
+        },
+        {
+          "kind": "added",
+          "text": "De test naam.endswith(sleutel) is waar als de naam op die sleutel eindigt."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke regels het programma volgens jou afdrukt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk bij loket P alleen naar het laatste stuk van de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Ga naar het loket dat de regel noemt. Kijk daar naar het stuk links daarvan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Teken per bericht een pijl: van wie naar wie gaat het?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Schrijf eerst op welke servers de resolver nog moet vragen. Tel daarna ook de berichten tussen jou en de resolver."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Reken uit tot hoe laat de resolver het adres van 14:00 mag onthouden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Kijk per persoon: vraagt die vóór of na die tijd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Denk aan de volle rij in een router, uit de les over drukte."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Wie heeft er last van die ene computer, en wanneer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Kijk in de loketten welke antwoorden je verder sturen en welke een adres geven."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Heeft de resolver na het antwoord bij c al een getal met punten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Speel de while na op papier. Wat zit er na elke ronde in server?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: de eerste regel in zoek is een if. De opslagregel komt vlak vóór de laatste return."
+        }
+      ],
+      "path": "/les/L2.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Controle 5 (slide 15) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: \"client-server, want de ene telefoon vraagt en de andere antwoordt\". Dan is iedereen client én server, en dat is precies peer-to-peer."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 5 (slide 16) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: \"client-server, want de ene telefoon vraagt en de andere antwoordt\". Dan is iedereen client én server, en dat is precies peer-to-peer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "g. (I) Met drie kopieën mogen er altijd twee computers uitvallen: er blijft van elke foto minstens één kopie over. Met twee kopieën kan dat niet bij elk paar. Zet je precies de twee computers met foto A uit, dan is A weg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 1) Client-server: de gegevens (de mail) staan op de mailserver van school, de telefoon of laptop is client. Veelgemaakte fout: peer-to-peer, omdat mensen elkaar mailen (de leerling kijkt naar wie praat en niet naar waar de gegevens staan)."
+        },
+        {
+          "kind": "added",
+          "text": "(T2, doel 1) Peer-to-peer: iedereen bewaart en iedereen geeft, er is geen server. Veelgemaakte fout: client-server, omdat de een iets vraagt en de ander antwoordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Controle 5 (slide 15) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: \"client-server, want de ene telefoon vraagt en de andere antwoordt\". Dan is iedereen client én server, en dat is precies peer-to-peer."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 5 (slide 16) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: \"client-server, want de ene telefoon vraagt en de andere antwoordt\". Dan is iedereen client én server, en dat is precies peer-to-peer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "g. (I) Met drie kopieën mogen er altijd twee computers uitvallen: er blijft van elke foto minstens één kopie over. Met twee kopieën kan dat niet bij elk paar. Zet je precies de twee computers met foto A uit, dan is A weg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 1) Client-server: de gegevens (de mail) staan op de mailserver van school, de telefoon of laptop is client. Veelgemaakte fout: peer-to-peer, omdat mensen elkaar mailen (de leerling kijkt naar wie praat en niet naar waar de gegevens staan)."
+        },
+        {
+          "kind": "added",
+          "text": "(T2, doel 1) Peer-to-peer: iedereen bewaart en iedereen geeft, er is geen server. Veelgemaakte fout: client-server, omdat de een iets vraagt en de ander antwoordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "L2.2 Namen zoeken: DNS"
+        },
+        {
+          "kind": "added",
+          "text": "L2.2 DNS: van een naam naar een IP-adres"
+        }
+      ],
+      "path": "/les/L3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
