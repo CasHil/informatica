@@ -26,7 +26,7 @@ const nu = computed(() => Math.min(klik.value, props.regels.length))
 const zichtbaar = computed(() =>
   props.regels.map((r, i) => ({ ...r, i, plek: r.plek ?? i })).slice(0, nu.value).toSorted((a, b) => a.plek - b.plek))
 const actief = computed(() => (nu.value > 0 ? props.regels[nu.value - 1].actief : []))
-const zeg = computed(() => (nu.value > 0 ? props.regels[nu.value - 1].zeg : 'Dit is het pad van de vraag.'))
+const zeg = computed(() => (nu.value > 0 ? props.regels[nu.value - 1].zeg : 'Vraag: welke leerling bestelde welk broodje?'))
 const toonUit = computed(() => !!props.uit && klik.value > props.regels.length)
 </script>
 
@@ -35,7 +35,7 @@ const toonUit = computed(() => !!props.uit && klik.value > props.regels.length)
     <div class="ps-pad">
       <template v-for="(t, i) in tabellen" :key="t">
         <span class="ps-tab" :class="{ 'is-actief': actief.includes(i) }">{{ t }}</span>
-        <span v-if="i < tabellen.length - 1" class="ps-pijl">en</span>
+        <span v-if="i < tabellen.length - 1" class="ps-pijl">→</span>
       </template>
     </div>
     <div class="ps-onder">

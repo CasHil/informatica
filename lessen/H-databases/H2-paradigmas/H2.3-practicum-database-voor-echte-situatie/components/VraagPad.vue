@@ -71,7 +71,7 @@ const kolommen = (t: number) => {
 
 <template>
   <div class="vp">
-    <p class="vp-vraag" :class="{ 'is-leeg': !vraag }">{{ vraag ? vraag.tekst : 'Het model van de kantine.' }}</p>
+    <p class="vp-vraag" :class="{ 'is-leeg': !vraag }">{{ vraag ? vraag.tekst : 'Het model van de kantine. Schrijf per vraag J of N.' }}</p>
     <div class="vp-rij">
       <template v-for="(t, i) in tabellen" :key="t.naam">
         <div class="vp-tab" :class="{ 'is-pad': bereikt.includes(i), 'is-dof': toonPad && !bereikt.includes(i) }">

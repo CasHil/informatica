@@ -9,7 +9,7 @@ layout: cover
 
 # Een database voor een echte situatie
 
-Practicum: model, regels en vragen
+Kan jouw database elke vraag beantwoorden?
 
 <!--
 Les H2.3, practicum. Vorige les: H2.2 (welk paradigma past bij welke toepassing). Volgende les: H2.4 (de eindopdracht, individueel).
@@ -82,9 +82,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Testen: een model met vragen
-- Bouwen: een database met regels
-- Omzetten: een pad naar SELECT
+- Een model testen met vragen
+- Een database met regels bouwen
+- Een pad omzetten in een SELECT
 
 </Stagger>
 
@@ -99,16 +99,16 @@ Doel 1 controleren we bij controle 3 en bij mijlpaal 1. Doel 2 bij controle 4 en
 
 # Repaircafé De Schroef
 
-Elke eerste zaterdag repareren vrijwilligers kapotte spullen van bezoekers, aan drie tafels. Het café wil de gegevens bewaren.
+Elke eerste zaterdag repareren vrijwilligers kapotte spullen, aan drie tafels. Het café wil weten:
 
 - Hoeveel spullen bracht elke bezoeker?
 - Hoeveel repareerde elke vrijwilliger?
 - Hoeveel zijn er per ruimte gerepareerd?
 
-Past hier een tabel? Beantwoord het met de drie vragen van vorige les.
+Past hier een database met tabellen?
 
 <!--
-CASUS (0:09 tot 0:10). We kiezen de vorm (30 seconden, de klas antwoordt in koor): "Lijken alle reparaties op elkaar? Ja: dezelfde zes gegevens. Wat gebeurt het vaakst? Tellen per bezoeker, vrijwilliger en ruimte. Hoe erg is een tegenspraak? Erg: dan klopt een telling niet meer. Dus een tabel met regels, zoals in H2.2." De afweging met een ander paradigma schrijft de klas pas in H2.4.
+CASUS (0:09 tot 0:10). We kiezen de vorm (30 seconden). Ik stel de drie vragen van vorige les en de klas antwoordt in koor: "Lijken alle reparaties op elkaar? Ja: dezelfde zes gegevens. Wat gebeurt het vaakst? Tellen per bezoeker, vrijwilliger en ruimte. Hoe erg is een tegenspraak? Erg: dan klopt een telling niet meer. Dus een tabel met regels, zoals in H2.2." De afweging met een ander paradigma schrijft de klas pas in H2.4.
 Het verhaal staat in het werkblad, met alle details: bezoekers, vrijwilligers, tafels (Fietsen in de Hal, Elektronica in Zaal 1, Kleding in Zaal 2), reparaties met voorwerp, datum en uitkomst (gerepareerd, niet gelukt, onderdeel besteld).
 Ik lees het verhaal niet voor, want de leerlingen lezen het zelf tijdens mijlpaal 1. Ik noem alleen de drie vragen van de organisator. "Gerepareerd" bij vraag 2 betekent: uitkomst gerepareerd.
 Ik zeg: "Dit zijn jullie vragen. Elk tweetal bouwt de database die ze kan beantwoorden, en bewijst het."
@@ -116,7 +116,7 @@ Ik zeg: "Dit zijn jullie vragen. Elk tweetal bouwt de database die ze kan beantw
 
 ---
 
-# Drie mijlpalen, en bij elke teken ik af
+# Drie mijlpalen, en elke wordt afgetekend
 
 <script setup lang="ts">
 const stappen = [
@@ -213,7 +213,7 @@ Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 
 <MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
-- Teken het model, loop de vragen na
+- Opdracht 3: teken en test
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je partner, dan ik
 
@@ -250,8 +250,8 @@ De computers gaan aan en de typers wisselen van plek.
 
 <MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
-- Schrijf tabellen.sql met regels
-- Typ nieuw, dan @tabellen.sql
+- Opdracht 4: schrijf tabellen.sql
+- Typ in bouw.py: nieuw, @tabellen.sql
 - Typ @rijen.sql, dan tabellen
 
 <Timer :minuten="11" />
@@ -270,7 +270,7 @@ Wie na 11 minuten niet draait, gaat tijdens deel 3 samen met mij verder. Mijlpaa
 
 <MijlpalenRij :nu="3" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
 
-- Probeer drie foute rijen
+- Opdracht 5: typ drie foute rijen
 - Lees elke melding hardop
 - Beantwoord vraag 1 met een SELECT
 
@@ -289,7 +289,8 @@ Ik teken af bij elk tweetal: de drie meldingen staan op het scherm en een leerli
 1. Wat ontbreekt in het model?
 2. In welke volgorde vul je de tabellen?
 3. Schrijf de JOIN-regels voor het pad.
-De volledige vragen staan onderaan je werkblad.
+
+De hele vragen staan op je werkblad.
 
 <!--
 AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan ook op het werkblad, vóór het namenblad.
@@ -307,6 +308,8 @@ layout: end
 # Volgende les: de eindopdracht
 
 Dezelfde stappen, nu alleen, met een eigen situatie
+
+Thuis havo: 5c en 5d. Vwo: 5c, 5d en 6.
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). In H2.4 kiest iedereen een eigen situatie en maakt model, database en vragen, plus een verantwoording met een afweging tegenover een ander databaseparadigma. De beoordeling met niveaus staat op het werkblad van H2.4.

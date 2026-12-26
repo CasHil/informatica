@@ -58,7 +58,7 @@ Een practicumles wijkt af van de gewone lesopbouw: de instructie duurt 18 minute
 
 **Slide 2, 3 minuten.** Een lid leent veel boeken, een boek wordt door veel leden geleend. Waar komt die koppeling?
 
-- Goed: B (een tussentabel met twee verwijzingen), zoals `uitleningen` in H1.3.
+- Goed: B (een tussentabel met twee verwijzingen), zoals `uitleningen` in H1.3 (de les van model naar tabellen).
 - A of C: wil meer waarden in één cel of herhaalt rijen (H1.4).
 - D: kent de tussentabel nog niet. Wijs op `uitleningen`.
 
@@ -92,17 +92,9 @@ Zegt iemand bij vraag 2 "het broodje staat toch in het model"? Het broodje wel, 
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 4 minuten, werkblad opdracht 2.** De vraag is: welke leerling bestelde welk broodje? Het pad is leerlingen, bestellingen, broodjes. Eén klik per gedachte:
+**Slide 8, 4 minuten, werkblad opdracht 2.** De vraag is: welke leerling bestelde welk broodje? Het pad is leerlingen, bestellingen, broodjes. De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin niet links. Ik zoek de tabel met de verwijzingen: bestellingen heeft `leerling_id` en `broodje_id`. Dat is het midden van het pad. `FROM bestellingen`." |
-| 2 | "Eerste stap: naar leerlingen. Links van `=` de kolom die wijst, rechts de sleutel waar hij naartoe wijst. Allebei met de tabelnaam ervoor." |
-| 3 | "Tweede stap: naar broodjes, met `broodje_id`. Twee stappen, twee `JOIN`s." |
-| 4 | "Nu pas `SELECT`, bovenaan. Ik weet welke tabellen er zijn, dus ik kies wat ik wil zien: de naam en het broodje." |
-| 5 | "Vijf bestellingen, vijf regels. Klopt: Noor bestelde twee keer hummus." |
-
-Sluit af met: "Een pad met n tabellen heeft n min 1 `JOIN`s." De klas past daarna zelf de `SELECT` aan, zodat de datum van de bestelling ook verschijnt (opdracht 2c). Haakt iemand af, teken het pad dan met pijlen op het bord en laat die leerling de volgende regel zeggen.
+De klas past daarna zelf de `SELECT` aan, zodat de datum van de bestelling ook verschijnt (opdracht 2c). Haakt iemand af, teken het pad dan met pijlen op het bord en laat die leerling de volgende regel zeggen.
 
 **Slides 9 en 10, 3 minuten.** Controle 2 op slide 9 (1 minuut), dan wij doen (1 minuut) en controle 3 en 3b op slide 10 (1 minuut). Bij wij doen schrijft de klas samen op het wisbordje de eerste regel van het pad met vier tabellen. Vraag: "Welke tabel heeft de verwijzingen?" Goed: `FROM reparaties`, de tabel in het midden.
 
@@ -181,7 +173,7 @@ Het practicum is het zelfstandig werken: 26 minuten in drie mijlpalen. Begin pas
 | 5a | Drie foute rijen | in de les | in de les | 3 |
 | 5b | Vraag 1 | met puntjes | zelf | 4 |
 | 5c en 5d | Vraag 2 en 3 | thuis | thuis | |
-| 6 | `CHECK` en de tabel `helpers` | niet | thuis | |
+| 6 | `CHECK`, de tabel `helpers` en een extra vraag | niet | thuis | |
 
 Voor vwo is mijlpaal 2 krap. Wat niet af is, wordt huiswerk; wie mijlpaal 2 niet haalt, doet mijlpaal 3 thuis.
 
@@ -222,8 +214,10 @@ Na de les: vraag 1 goed … %, verwijzing in `klanten` … %. Vraag 2 goed … %
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het namenblad op de laatste bladzijde (afknippen).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Slide 3, 7, 8, 11, 13 en 14 hebben een eigen beeld. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- Knip vooraf het namenblad van elk werkblad. Deel het werkblad uit bij slide 3, het namenblad pas bij het aftekenen.
+- Geef de drie bestanden ook digitaal, voor het huiswerk.
 - Per tweetal een computer met Python 3.11 of nieuwer en een map met `bouw.py`, `rijen.sql` (3 tafels, 5 vrijwilligers, 6 bezoekers, 14 reparaties) en `tabellen_sjabloon.sql`. Test vooraf op één computer: `python3 bouw.py`, dan `nieuw`, `@tabellen.sql` (je eigen ingevulde `tabellen_sjabloon.sql`) en `@rijen.sql`.
 - De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken, de oorzaak is dezelfde. Gebruik je DB Browser for SQLite of een online tool, controleer dan dat verwijzingen aanstaan; anders werkt controle 4 en mijlpaal 3 niet.
 - Wisbordjes en stiften, A3 of kladpapier voor het model, briefjes voor het exit-ticket, een pen om af te tekenen, en de lijst met tweetallen bij de deur.

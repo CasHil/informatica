@@ -254,6 +254,11 @@ GROUP BY vrijwilligers.naam;
 
 Met één helper per reparatie uit `rijen.sql`, plus Lotte bij reparatie 1 en Milan bij reparatie 5, geeft dit: Fenna 2, Joris 2, Lotte 2, Milan 2, Ties 3. Vraag 3 krijgt nu drie `JOIN`s: reparaties, helpers, vrijwilligers, tafels.
 
+**e.** (I) Ja. Een goed antwoord noemt een rij die niet klopt, maar wel wordt geaccepteerd, en een regel ertegen. Twee voorbeelden:
+
+- Een reparatie met datum `'2026-13-45'`. Regel achter `datum`: `CHECK (date(datum) IS datum)`.
+- Twee keer dezelfde vrijwilliger als helper bij één reparatie. Regel onderaan `helpers`: `UNIQUE (reparatie_id, vrijwilliger_id)`.
+
 ## Exit-ticket
 
 1. Doel 1. Het pad van "welke klanten kochten een fietsbel" stopt bij `bestellingen`: er is geen verwijzing naar `producten`. Goed antwoord: `product_id` in `bestellingen` (of: een kolom die naar `producten` wijst). Veelgemaakte fouten: "`naam` van het product" (die staat er al in `producten`) en een extra kolom in `klanten`: dat volgt het pad niet.
