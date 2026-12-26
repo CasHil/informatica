@@ -1,6 +1,8 @@
-# Werkblad N2.5: Eindopdracht, analyse en advies voor een toepassing
+# Werkblad N2.5: Eindopdracht: beveiligingsadvies voor een echte toepassing
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je geeft een organisatie raad over hoe ze haar gegevens beschermt.
 
 Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties bestaan niet echt. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
 
@@ -15,7 +17,7 @@ Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke
 
 | Mijlpaal | Wanneer | Afgetekend door docent |
 | --- | --- | --- |
-| M1 Schets, gegevens en drie risico's met reden en score klaar | 0:29 in de les | |
+| M1 Schets, gegevens en twee risico's met reden en score klaar | 0:29 in de les | |
 | M2 Minstens drie maatregelen met grens voor je hoogste risico's, restrisico begonnen | 0:40 in de les | |
 | M3 Het complete advies ingeleverd | ............ (datum) | |
 | M4 Uitleg van één rij in een gesprek van twee minuten | wordt nog afgesproken | |
@@ -30,7 +32,7 @@ Schat hoeveel minuten je thuis nog nodig hebt (havo: reken op 35, vwo op 45): ..
 | 2 Risicoanalyse | 25 | Havo vier, vwo vijf risico's, elk met plek, wat gebeurt er, soort (mens, techniek, organisatie), kans en gevolg met een korte reden, en een score die klopt (kans maal gevolg), met erbij of die laag, midden of hoog is |
 | 3 Technische maatregelen | 20 | Bij je hoogste risico's (havo de twee hoogste, vwo alle met score 6 of meer) een passende techniek met een concrete grens; minstens twee soorten techniek in het advies; vwo ook waarom niet een andere |
 | 4 Organisatorische maatregelen | 15 | Bij dezelfde risico's een regel, werkwijze of oefening met wie, wat en wanneer, en een grens |
-| 5 Afweging en restrisico | 10 | Per gekozen maatregel een restrisico met een nieuwe score; een keuze (verkleinen of accepteren) met een reden; vwo ook wat het kost en voor wie |
+| 5 Afweging en restrisico | 10 | Per risico een restrisico met een nieuwe score; een keuze (verkleinen of accepteren) met een reden; vwo ook wat het kost en voor wie |
 | 6 Verzorging en werkwijze | 5 | Op tijd ingeleverd, leesbaar, hulp en bronnen vermeld in het logboek |
 | 7 Uitleg in het gesprek | 15 | Eén rij zelfstandig uitleggen met de vier vragen |
 
@@ -68,7 +70,9 @@ Gegevens en eigenschap:
 
 ## Stap 3: Beschrijf de risico's
 
-Schrijf voor M1 drie risico's, thuis maak je het aantal af: havo vier, vwo vijf. Gebruik de methode van de risicoanalyse (les N1.5). Kans en gevolg zijn cijfers van 1 tot 3, met een korte reden. Score = kans × gevolg; 6 of meer is hoog, 3 of 4 midden, 1 of 2 laag. De plek is de kwetsbaarheid, "wat gebeurt er" is de bedreiging. Soort: mens, techniek of organisatie. De eerste rij is een voorbeeld uit de les.
+Schrijf voor M1 twee risico's, thuis maak je het aantal af: havo vier, vwo vijf. Gebruik de methode van de risicoanalyse (les N1.5). Kans en gevolg zijn cijfers van 1 tot 3, met een korte reden. Score = kans × gevolg; 6 of meer is hoog, 3 of 4 midden, 1 of 2 laag. De plek is de kwetsbaarheid, "wat gebeurt er" is de bedreiging. De eerste rij is een voorbeeld uit de les.
+
+Soort. Mens: iemand maakt een fout of laat zich misleiden. Techniek: een zwakke plek in een apparaat of programma. Organisatie: er mist een afspraak, een controle of een oefening.
 
 | # | Plek | Wat gebeurt er | Soort | Kans en reden | Gevolg en reden | Score (laag, midden, hoog) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -101,7 +105,9 @@ Technische maatregelen om uit te kiezen (mag ook een andere uit de lessen over w
 | hash met zout | gelekte wachtwoordlijsten zijn minder bruikbaar | E2.3 wachtwoorden |
 | updates | bekende fouten worden gedicht | E2.3 wachtwoorden |
 
-Organisatorische maatregelen: back-up met 3-2-1 en een herstelproef, minste rechten, beleid (wie, wat, wanneer), een geoefend draaiboek, training tegen nepmails (vorige les).
+Organisatorische maatregelen: back-up met 3-2-1 en een herstelproef, minste rechten, beleid (wie, wat, wanneer), een geoefend draaiboek, training tegen nepmails (N1.4; training alleen is niet genoeg).
+
+Vul de nieuwe score in bij de laatste maatregel van elk risico.
 
 | Risico | Maatregel | Techniek of organisatie | Wat dekt het | Grens: wat niet | Nieuwe score |
 | --- | --- | --- | --- | --- | --- |
@@ -122,7 +128,7 @@ Kies minstens twee soorten techniek uit het advies en leg uit waarom (havo: éé
 | | | | |
 | | | | |
 
-Restrisico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg en score (laag, midden of hoog)?
+Restrisico per risico: wat blijft er over na de maatregelen, met nieuwe kans, gevolg en score (laag, midden of hoog)?
 
 ............................................................................................................
 
@@ -137,7 +143,7 @@ Vink af wat klopt:
 - [ ] Elk risico heeft een kans en een gevolg met reden, een score die klopt met kans × gevolg, en een soort.
 - [ ] Mijn hoogste risico's (havo twee, vwo alle met score 6 of meer) hebben een technische en een organisatorische maatregel.
 - [ ] Elke maatregel heeft een grens ("welke aanval komt er nog doorheen?").
-- [ ] Bij elke maatregel staat een restrisico met een nieuwe score, en ik heb gekozen tussen verkleinen en accepteren, met reden.
+- [ ] Bij elk risico staat een restrisico met een nieuwe score, en ik heb gekozen tussen verkleinen en accepteren, met reden.
 - [ ] Ik heb minstens twee soorten techniek gekozen en kan zeggen waarom.
 - [ ] Ik heb niets uitgeprobeerd op een echt systeem.
 - [ ] Ik kan elke rij uitleggen met de vier vragen.
@@ -152,9 +158,31 @@ Terugblik (één zin): wat doe ik een volgende keer anders? ....................
 
 Uitleg voorbereiden: ik kies rij nummer ...... en kan de vier vragen daarbij zeggen.
 
+## Stap 7: Val je eigen advies aan (extra)
+
+Bestaat er een aanval of fout die langs twee van je maatregelen tegelijk komt? Beschrijf hem in drie zinnen. Geef de score (kans maal gevolg) en zeg wat je nu aan je advies verandert. Is er geen? Leg dan uit waarom niet.
+
+............................................................................................................
+
 ## Exit-ticket (inleveren bij de deur)
 
 1. Mijn zwaarste risico met plek, soort en score: ............................................
 2. Een technische en een organisatorische maatregel erbij, met de grens: ............................................
 3. Wat blijft er over, met een nieuwe score? Verklein of accepteer ik het, en waarom? ............................................
 4. Thuis nog nodig: ............ minuten. Wat moet ik nog doen? ............................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 2, hint 1.** Wie gebruikt de toepassing, en op welk apparaat?
+- **Stap 2, hint 2.** Volg één gegeven: waar wordt het ingevoerd, bewaard en gelezen?
+- **Stap 3, hint 1.** Loop de pijlen in je schets langs. Wat kan daar misgaan?
+- **Stap 3, hint 2.** Denk ook aan een vergissing van een medewerker en aan een ontbrekende afspraak.
+- **Stap 3, hint 3.** Kans: hoe vaak gebeurt dit? Gevolg: wie heeft er last van, en hoe erg?
+- **Stap 4, hint 1.** Begin bij je hoogste score. Wat maakt die aanval mogelijk?
+- **Stap 4, hint 2.** Zoek in de tabel wat precies die oorzaak aanpakt.
+- **Stap 4, hint 3.** Voor de grens: stel dat de maatregel er is. Hoe kan het dan toch misgaan?
+- **Stap 5, hint 1.** Geef het risico opnieuw een kans en een gevolg, met je maatregelen erbij.
+- **Stap 5, hint 2.** Is nog een maatregel meer waard dan hij kost?
+- **Stap 7, hint 1.** Kijk naar de grenzen van twee maatregelen bij hetzelfde risico. Kunnen die tegelijk gebeuren?

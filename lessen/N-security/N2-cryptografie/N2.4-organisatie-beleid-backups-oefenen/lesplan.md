@@ -1,4 +1,4 @@
-# Lesplan N2.4: Organisatie: beleid, back-ups en oefenen
+# Lesplan N2.4: Beveiliging organiseren: beleid, back-ups en oefenen
 
 Een fotostudio heeft alle foto's op één laptop. De tas wordt gestolen, een virus slaat toe, er komt water binnen: welke van vier back-ups overleeft wat? De klas speelt de rampen na en merkt dat een cloudmap netjes elke fout meekopieert. De leerlingen verbeteren daarna een back-upplan, rekenen uit hoeveel werk je kwijtraakt en maken afspraken die ook werken als er paniek is.
 
@@ -10,8 +10,8 @@ Een fotostudio heeft alle foto's op één laptop. De tas wordt gestolen, een vir
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.3 Bewijzen wie je bent |
-| **Volgende les** | N2.5 Eindopdracht: analyse en advies voor een echte toepassing |
+| **Vorige les** | N2.3 Digitaal bewijzen wie je bent |
+| **Volgende les** | N2.5 Eindopdracht: beveiligingsadvies voor een echte toepassing |
 | **Voorkennis** | een back-up als maatregel die herstelt, niet voorkomt, en als antwoord op water of een virus (E2.3); risico als kans maal gevolg met schalen van 1 tot 3 en de vier manieren om met een risico om te gaan (N1.5); activum, bedreiging en kwetsbaarheid (N1.1); mensen als kwetsbaarheid (N1.4); rest bij deling `%` (D1.4), `for` (D1.8) en een functie met `return` (D1.11), alleen opdracht 5 |
 
 **Aansluiting.** De woorden uit N1 zijn bekend: activum, bedreiging en kwetsbaarheid (N1.1), de mens als zwakke plek (N1.4) en risico als kans maal gevolg met vier keuzes (N1.5). Koppel ze aan elke maatregel: een back-up, minste rechten en een draaiboek verkleinen het gevolg, de kans blijft gelijk. N2.1 tot en met N2.3 gaven technische maatregelen; deze les vult ze aan met organisatorische en beantwoordt de slotvraag van N2.3.
@@ -82,16 +82,7 @@ Koppel op slide 11 klik 3 minste rechten aan de keuze "verkleinen" uit N1.5, en 
 
 **Slide 9, 4 minuten (dataverlies).** Laat bij klik 1 voorspellen hoeveel uur werk er weg is. Daarna per klik: back-up om 02:00, storing om 16:00, 14 uur dataverlies, 4 uur herstel, en met een back-up elk uur hoogstens 1 uur verlies. Zeg: "Een back-up die je nooit hebt teruggezet, is een hoop. Daarom doe je een herstelproef."
 
-**Slide 13, 3 minuten (Webwinkel Bloem).** De winkel is open van 08:00 tot 22:00, verkoopt 12 bestellingen per uur van ongeveer 30 euro en maakt nu één back-up per nacht. Zeg per klik:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat mag ik kwijt? In het slechtste geval valt het uit vlak voor sluiting. Dan ben ik 14 uur open geweest sinds de back-up: 14 keer 12 is 168 bestellingen. Keer 30 euro: 5040 euro." |
-| 2 | "Hoe lang mag het stil? Elk uur stil is 12 bestellingen, 360 euro. Twee uur is 720 euro. Dat is mijn grens voor de hersteltijd." |
-| 3 | "Wat kost het? Elk uur een back-up kost 50 euro per maand extra, dat is 600 euro per jaar." |
-| 4 | "Keuze: elk uur een back-up. Dan is het slechtste geval 1 uur, 360 euro; dat scheelt 4680 euro per storing. Ook een kopie elders en offline. De grens: zonder herstelproef weet ik niet of het herstel 2 uur kost." |
-
-Sluit af met: "Wat mag ik kwijt, hoe lang mag het stil, wat kost het, wat is de grens. Die vier vragen gebruiken jullie zo zelf."
+**Slide 13, 3 minuten (Webwinkel Bloem).** De winkel is open van 08:00 tot 22:00, verkoopt 12 bestellingen per uur van ongeveer 30 euro en maakt nu één back-up per nacht. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -101,9 +92,9 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een back-up: wat doet hij? | B (herstelt na de schade) | voorkennis | Voorkomen, buiten houden, herstellen op het bord |
 | 2 | 8 | De cloudmap synchroniseert alles. Is dat een back-up? | D (nee, een gewiste of versleutelde map wordt ook bijgewerkt) | 1 | Slide 4, klik 3 en 4: wat gebeurde er met opzet 3? |
-| 3 | 10 | Back-up om 02:00, storing om 16:00: hoeveel uur kwijt? | B (14 uur) | 2 | Nog een voorbeeld: back-up 22:00, storing 03:00 (5 uur) |
+| 3 | 10 | Back-up om 01:00, storing om 12:00: hoeveel uur kwijt? | B (11 uur) | 2 | Nog een voorbeeld: back-up 22:00, storing 03:00 (5 uur) |
 | 3b | 10 | Het systeem ligt 4 uur stil. Is dat het dataverlies? (ja of nee) | Nee, dat is de hersteltijd | 2 | Zeg: dataverlies is het werk sinds de laatste back-up; hersteltijd is hoe lang het stil ligt |
-| 3c | 10 | Je bent 14 uur werk kwijt. Is dat de hersteltijd? (ja of nee) | Nee, dat is het dataverlies | 2 | Slide 9, klik 2 en 3 apart noemen |
+| 3c | 10 | Je bent 11 uur werk kwijt. Is dat de hersteltijd? (ja of nee) | Nee, dat is het dataverlies | 2 | Slide 9, klik 2 en 3 apart noemen |
 | 4 | 12 | Account van een stagiair gehackt: welke maatregel helpt? | C (alleen de rechten die hij nodig heeft) | 3 | Slide 11, klik 1 en 3 naast elkaar |
 | 5 | 15 | Een draaiboek dat nooit is geoefend: wat gaat er mis? (schrijf en toon) | een ding dat pas bij het oefenen blijkt | 3 | Een brandoefening op school: wat leer je daarvan? |
 
@@ -111,7 +102,7 @@ Wat de foute antwoorden betekenen:
 
 - Moment 2: A ziet alleen de plek, B verwart een veilige plek met terug kunnen draaien, C weet niet wat synchroniseren is.
 - Moment 3b of 3c, ja: de leerling haalt dataverlies en hersteltijd door elkaar.
-- Moment 3: A rekent vanaf 14:00, C vanaf 00:00, D neemt de hele dag.
+- Moment 3: A neemt het uur van de back-up, C rekent vanaf 00:00, D neemt de hele dag.
 - Moment 4: A beschermt een ander account, B verandert niets aan de rechten, D maakt het erger. Vraag na het goede antwoord: "Welke van de vier keuzes uit N1.5 is dit?" (verkleinen).
 - Moment 5: "niets" ziet niet dat een plan op papier nog niets bewijst; bij iets vaags vraag je "wat precies?".
 
@@ -123,9 +114,9 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: havo opdracht 2, 3, 4a en 4b; vwo opdracht 2 (met 2d en 2e) en 3 (met 3c tot en met 3e). Thuis: 2c, 4d en 5.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
+- Wat: havo 2a, 2b, 3a, 3b, 4a en 4b; vwo 2a, 2b, 2d, 2e en 3. Thuis: 2c, 4c, 4d en 5; vwo ook 4a en 4b.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten (havo / vwo) |
@@ -135,21 +126,22 @@ Op de slide staat:
 | 2d en 2e | De vier regels op opzet Z: welke mist, wat voeg je toe | niet | in de les | 2 |
 | 3a en 3b | Dataverlies en omzet uitrekenen | in de les | in de les | 3 / 2 |
 | 3c tot en met 3e | Twee schema's vergelijken met verwachte schade (N1.5) | niet | begin in de les, rest thuis | 2 in de les, 3 thuis |
-| 4a tot en met 4c | Een rechtentabel maken, wat ziet de aanvaller | in de les | thuis | 3 |
+| 4a en 4b | Een rechtentabel maken, wat ziet de aanvaller | in de les | thuis | 3 |
+| 4c | Wat ziet de aanvaller als iedereen alles mag | thuis | thuis | 1 |
 | 4d | Een beleidsregel schrijven | thuis | thuis | 2 |
 | 5 | Python: dataverlies met `%` | thuis | thuis | 15 |
 | 6 | Kiezen binnen een budget | extra | extra | 8 |
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat?" bij opdracht 2 en 3, "Wat is je volgende stap?" bij opdracht 4.
 
-**Huiswerk.** Havo: opdracht 2c, 4d en 5, ongeveer 18 minuten. Vwo: daarnaast 4a tot en met 4c, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
+**Huiswerk.** Havo: opdracht 2c, 4c, 4d en 5a tot en met 5e, ongeveer 18 minuten. Vwo: daarnaast 4a, 4b, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom is synchroniseren geen back-up? (doel 1)
-2. Back-up om 22:00, storing om 03:00: wat is het dataverlies? Het herstel duurt 3 uur en elk uur stil kost 100 euro: wat kost het stilliggen? (doel 2; 5 uur en 300 euro; 500 euro haalt dataverlies en hersteltijd door elkaar)
+2. Back-up om 21:00, storing om 04:00: wat is het dataverlies? Het herstel duurt 3 uur en elk uur stil kost 100 euro: wat kost het stilliggen? (doel 2; 7 uur en 300 euro; 700 euro haalt dataverlies en hersteltijd door elkaar)
 3. Noem een organisatorische maatregel en wat hij doet wat techniek niet doet. (doel 3)
 4. Wat snap je nog niet helemaal?
 
@@ -181,8 +173,8 @@ Tel na de les per vraag hoeveel procent goed is. Is dat bij een vraag minder dan
 ## Materiaal
 
 - De [dia's](slides.md). De animatie op slide 4 dient doel 1, die op slide 9 doel 2 en die op slide 11 doel 3; je kunt ze terugklikken.
-- Het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes, stiften, briefjes voor het exit-ticket en een rekenmachine.
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 14; eerder verklapt het de ontdekking.
+- Per leerling een wisbordje, een stift, een briefje voor het exit-ticket en een rekenmachine.
 - Python voor opdracht 5 (thuis); in de les is geen computer nodig.
 - De organisaties, namen en bedragen bestaan niet echt en zijn nagerekend met Python 3; de 50 euro per maand op slide 13 is een rekenvoorbeeld. De rampen zijn denkoefeningen op papier; niets wordt aangevallen of uitgeprobeerd.
 - De 3-2-1-regel is een bekende vuistregel met varianten, zoals een extra kopie die offline of onveranderbaar is (bron: CISA #StopRansomware, https://www.cisa.gov/stopransomware; NCSC, Back-ups, ncsc.nl/onderwerpen/back-ups; Peter Krogh (2005), The DAM Book; geraadpleegd 2026-12-08). Of een clouddienst oude versies bewaart, verschilt per dienst.

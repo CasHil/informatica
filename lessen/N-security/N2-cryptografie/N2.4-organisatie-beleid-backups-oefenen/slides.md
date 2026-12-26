@@ -2,18 +2,19 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N2.4 Organisatie: beleid, back-ups en oefenen"
+title: "N2.4 Beveiliging organiseren: beleid, back-ups en oefenen"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
 ---
 
-# Als het misgaat
+# Beveiliging organiseren
 
-Beleid, back-ups en oefenen
+Je laptop wordt gestolen. Ben je dan ook alles kwijt?
 
 <!--
 Les N2.4. Vorige les: N2.3 (bewijzen wie je bent). Volgende les: N2.5 (eindopdracht).
-Ik leg klaar: wisbordjes en stiften, werkblad N2.4 (één per leerling), exit-tickets.
+Ik leg klaar: per leerling een wisbordje, een stift, het werkblad N2.4 en een briefje voor het exit-ticket.
+Het werkblad deel ik pas uit op slide 14. Eerder verklapt het de ontdekking.
 -->
 
 ---
@@ -59,6 +60,7 @@ clicks: 5
 <!--
 ONTDEKKEN (0:05 tot 0:10). Klik 0: de vier opzetten. Ik laat de klas ze lezen: wat is opzet 2 precies (een vrijdagse kopie, in de tas, aangesloten)? Opzet 3: een cloudmap die alles bijwerkt (synchroniseren). Opzet 4: schijf thuis en een schijf bij familie.
 Bij elke klik hoort een ramp: eerst schrijft iedereen de nummers op het bordje (10 seconden), de bordjes gaan op mijn teken omhoog, dan klik ik.
+Let op "erbij" bij opzet 2 en 4: de kopie van vorige week blijft bewaard.
 Klik 1, tas gestolen: 3 en 4 blijven (2 ligt in dezelfde tas). Klik 2, opslag defect: 2, 3 en 4. Klik 3, map gewist en een week niets gemerkt: 2 en 4 (versies van vorige vrijdag); 3 niet, want de cloudmap heeft het wissen meegenomen. Klik 4, ransomware: alleen 4 (de schijf van opzet 2 is aangesloten en dus ook versleuteld; opzet 3 synchroniseert de versleutelde bestanden). Klik 5, brand: 3 en 4.
 De klas let op twee dingen: ligt de kopie op een andere plek, en verandert de kopie mee? Na elke ramp verklaart een leerling, gekozen met een naamstokje, waarom een opzet het wel of niet overleeft.
 Eindstand: 0, 2, 3 en 5 van 5. Ik vraag: "Wat heeft opzet 4 wat de andere niet hebben?" Ik laat het patroon komen: meer kopieën, een andere plek, een kopie die niet meeverandert. Ik noem nog geen namen.
@@ -83,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: overleeft deze opzet elke ramp?
-- Uitrekenen: dataverlies in uren, schade in euro
-- Kiezen: een maatregel en wat hij toevoegt
+- Beoordelen welke rampen een back-up overleeft
+- Dataverlies en schade van een storing uitrekenen
+- Een maatregel kiezen en het nut uitleggen
 
 </Stagger>
 
@@ -173,15 +175,15 @@ Dan de herstelproef, hardop: "Een back-up die je nooit hebt teruggezet, is niet 
 clicks: 1
 ---
 
-# Back-up om 02:00, storing om 16:00. Hoeveel uur kwijt?
+# Back-up om 01:00, storing om 12:00. Hoeveel uur kwijt?
 
-<Keuze :opties="['2 uur', '14 uur', '16 uur', '24 uur']" :goed="1" />
+<Keuze :opties="['1 uur', '11 uur', '12 uur', '24 uur']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:19 tot 0:21). Doel 2. De bordjes gaan tegelijk omhoog.
-Goed: B. 16 min 2 is 14 uur.
-Wie A kiest, rekent van 14:00. Wie C kiest, rekent vanaf 00:00. Wie D kiest, neemt de hele dag.
-CONTROLE 3b en 3c, doel 2, mondeling op het wisbordje: "Het systeem ligt 4 uur stil. Is dat het dataverlies? Ja of nee." Goed: nee, dat is de hersteltijd. En: "Je bent 14 uur werk kwijt. Is dat de hersteltijd? Ja of nee." Goed: nee, dat is het dataverlies. Dataverlies is het werk sinds de laatste back-up; hersteltijd is hoe lang het stil ligt.
+Goed: B. 12 min 1 is 11 uur.
+Wie A kiest, neemt het uur van de back-up. Wie C kiest, rekent vanaf 00:00. Wie D kiest, neemt de hele dag.
+CONTROLE 3b en 3c, doel 2, mondeling op het wisbordje: "Het systeem ligt 4 uur stil. Is dat het dataverlies? Ja of nee." Goed: nee, dat is de hersteltijd. En: "Je bent 11 uur werk kwijt. Is dat de hersteltijd? Ja of nee." Goed: nee, dat is het dataverlies. Dataverlies is het werk sinds de laatste back-up; hersteltijd is hoe lang het stil ligt.
 Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: back-up om 22:00, storing om 03:00 (dat is 5 uur, over middernacht).
 -->
 
@@ -189,7 +191,7 @@ Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: back-
 clicks: 4
 ---
 
-# Wie mag wat? Alleen wat je nodig hebt
+# Wie mag wat?
 
 <Rechten />
 
@@ -222,6 +224,8 @@ clicks: 4
 ---
 
 # Ik kies een back-upschema voor Webwinkel Bloem
+
+Open 08:00 tot 22:00, 30 euro per bestelling, nu één back-up per nacht.
 
 <div v-click class="les-stap">
 
@@ -267,7 +271,7 @@ clicks: 2
 
 # Zaterdag 08:00: alle bestanden zijn onleesbaar
 
-Wat doe je? Zet de handelingen in de goede volgorde.
+Wat doe je? Zet met je buur de letters in de goede volgorde.
 
 <div v-click class="les-stap">
 
@@ -319,16 +323,16 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een brandoefenin
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij, op het werkblad
 
-- Havo: opdracht 2a, 2b, 3a, 3b en 4a tot en met 4c
-- Vwo: opdracht 2a, 2b, 2d, 2e en 3a tot en met 3e
-- De eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo doet 2a, 2b, 3a, 3b, 4a, 4b.
+- Vwo doet 2a, 2b, 2d, 2e, 3.
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Huiswerk: 2c, 4d en 5; vwo ook 4a tot en met 4c. Klaar? Opdracht 6.
+Thuis: 2c, 4c, 4d, 5.<br>Vwo ook: 4a, 4b, rest van 3. Klaar? 6.
 
 </div>
 
@@ -336,7 +340,7 @@ Huiswerk: 2c, 4d en 5; vwo ook 4a tot en met 4c. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ging het niet goed, dan doe ik eerst een voorbeeld samen en kort ik het zelfstandig werken in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 De eerste minuut gaat op aan opstarten. Havo: opdracht 2a en 2b (3 minuten), 3a en 3b (3 minuten), 4a en 4b (3 minuten). Vwo: 2a en 2b (3 minuten), 2d en 2e (2 minuten), 3a en 3b (2 minuten), het begin van 3c tot en met 3e (2 minuten); 4a en 4b thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie klaar is, doet opdracht 6. Geen computer nodig in de les.
@@ -346,17 +350,17 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie klaar is
 
 # Wat neem je mee uit deze les?
 
-Back-up 22:00. Storing 03:00. Herstel 3 uur, 100 euro per uur.
+Back-up 21:00. Storing 04:00. Herstel 3 uur, 100 euro per uur.
 
 1. Waarom is synchroniseren geen back-up?
 2. Wat is het dataverlies? Wat kost het stilliggen?
-3. Noem een organisatorische maatregel en zijn nut
+3. Noem een organisatorische maatregel. Wat voegt die toe?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
 1. Doel 1 (beoordelen): een wijziging of versleuteling wordt ook bijgewerkt; er is geen oude versie.
-2. Doel 2 (uitrekenen): 5 uur dataverlies (van 22:00 tot 03:00 over middernacht) en 3 uur stil maal 100 euro is 300 euro.
+2. Doel 2 (uitrekenen): 7 uur dataverlies (van 21:00 tot 04:00, over middernacht) en 3 uur stil maal 100 euro is 300 euro.
 3. Doel 3 (kiezen): bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wat te doen) of een herstelproef. Wat zo'n maatregel toevoegt aan techniek: afspraken vastleggen en vooraf testen.
 Na de les noteer ik per antwoord het percentage. Is bij een vraag minder dan 80% goed, dan begin ik N2.5 met één voorbeeld op het bord van wat daar misging.
 -->
