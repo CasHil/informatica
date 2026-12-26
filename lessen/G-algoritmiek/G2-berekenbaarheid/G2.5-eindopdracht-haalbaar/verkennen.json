@@ -3,7 +3,7 @@
     "component": "Drievakken",
     "slug": "haalbaar-te-traag-of-onmogelijk",
     "titel": "Haalbaar, te traag of onmogelijk",
-    "intro": "Bij een probleem vraag je: kan een computer dat oplossen? Er zijn drie soorten antwoord: A (ja, in een paar seconden), B (ja, in principe, maar het duurt jaren) of C (nee, dat kan nooit voor elk geval). Bedenk bij elke situatie eerst zelf in welk vak ze hoort.",
+    "intro": "Kan een computer dit oplossen, en hoe snel? Kies per situatie A (seconden), B (jaren) of C (kan nooit). Klik dan op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Situatie 1: het hoogste getal zoeken in een lijst van 1 miljoen getallen. Kies A, B of C en klik daarna.",
