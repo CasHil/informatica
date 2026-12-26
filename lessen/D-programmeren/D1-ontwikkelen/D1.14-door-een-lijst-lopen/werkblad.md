@@ -320,4 +320,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 2.** Zet vóór de lus `aantal = 0` en `totaal = 0`.
 - **Opdracht 7, hint 1.** Bij a: begin met `worpen = []`. Welke regel herhaal je honderd keer?
 - **Opdracht 7, hint 2.** Bij c: schrijf zes worpen op papier. Welke twee vergelijk je steeds?
-- **Opdracht 7, hint 3.** Bij c staat in de `if`: `worpen[i] == 6 and worpen[i + 1] == 6`.
+- **Opdracht 7, hint 3.** Bij c moeten twee dingen tegelijk waar zijn. Met welk woord zet je die in één `if`?

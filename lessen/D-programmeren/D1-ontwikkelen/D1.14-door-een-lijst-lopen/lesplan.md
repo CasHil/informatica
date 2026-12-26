@@ -19,7 +19,7 @@ Acht kaarten gaan één voor één open en weer dicht. Op je wisbordje mag maar 
 Aan het eind van de les kan de leerling:
 
 1. een `for`-lus over een lijst met de hand **uitvoeren** (toepassen). Je laat het zien door in een spoortabel per ronde het element en het onthoudvakje te noteren (opdracht 1).
-2. met één lus over een lijst een totaal, een aantal of het grootste element **bepalen** (toepassen). Je laat het zien bij moment 2 en 3, in exit-ticket vraag 1 en 2 en met de lussen van opdracht 3.
+2. met één lus over een lijst een totaal, een aantal of het grootste element **bepalen** (toepassen). Je laat het zien bij moment 2 en 3, in exit-ticket vraag 1 en 2 en met de lussen van opdracht 3 (havo) of opdracht 4e en 5 (vwo).
 3. **kiezen** tussen `for element in lijst` en `for i in range(len(lijst))` en met de tweede vorm een lijst veranderen (toepassen). Je laat het zien in exit-ticket vraag 3 en in opdracht 4c.
 
 De doelen komen op slide 6, na het kaartspel: de leerlingen vinden de aanpak eerst zelf, met hun wisbordje als geheugen. Woorden in deze les: **door een lijst lopen**, **lusvariabele** en **ronde** (zoals in D1.7, de while-lus). Noem het vakje waarin je iets bijhoudt bij zijn naam (`aantal`, `totaal`, `grootste`), en in het algemeen "het onthoudvakje": het wisbordje uit het spel.
@@ -133,7 +133,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, maakt iedereen opdracht 2 en wordt opdracht 3 huiswerk.
+**Slide 17, 8 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord en maakt iedereen opdracht 2. Daarna gaat havo verder met 3a en vwo met 4a. Wat niet af is, wordt huiswerk.
 
 De slide geeft de route: havo maakt opdracht 2, 3a en 3b, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3, 4 en 5 op de computer.
 
@@ -145,15 +145,15 @@ De slide geeft de route: havo maakt opdracht 2, 3a en 3b, vwo opdracht 4 en 5. D
 | 3c | vastzetting | Het aantal warme dagen toevoegen | huiswerk | overslaan |
 | 3d | vastzetting | De hoogste temperatuur | huiswerk | overslaan |
 | 4a tot c | verdieping | Alle prijzen in de lijst 2 euro hoger | huiswerk | in de les |
-| 4d | verdieping | Een genummerde namenlijst | huiswerk | huiswerk |
-| 4e | verdieping | Op welke index staat de hoogste score? | overslaan | huiswerk |
+| 4d | verdieping | Een genummerde namenlijst | huiswerk | in de les |
+| 4e | verdieping | Op welke index staat de hoogste score? | overslaan | in de les, thuis als het niet af is |
 | 5 | verdieping | Functies met een lijst als parameter | overslaan | in de les, de rest thuis |
 | 6 | synthese | Rapport: onvoldoendes printen en tellen, het gemiddelde | huiswerk | huiswerk |
 | 7 | synthese | Honderd worpen; twee zessen achter elkaar | extra | extra |
 
 Dit moet in de les af. Havo: opdracht 2 en 3a. Vwo: opdracht 4a tot en met 4d.
 
-Huiswerk havo: opdracht 3c, 3d, 4a tot en met 4d en 6, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 6 en de rest van 5, ongeveer 20 minuten. Wat van de eigen route niet af is, komt erbij. Wie thuis geen computer heeft, schrijft de programma's op papier en test ze de volgende les.
+Huiswerk havo: opdracht 3c, 3d, 4a tot en met 4d en 6, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 6 en de rest van 4 en 5, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Wie thuis geen computer heeft, schrijft de programma's op papier en test ze de volgende les.
 
 Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 2. Loop daarna eerst langs wie twijfelde. Veel gezien:
 

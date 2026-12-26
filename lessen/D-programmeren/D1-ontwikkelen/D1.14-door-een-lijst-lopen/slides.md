@@ -12,7 +12,7 @@ layout: cover
 Hoeveel moet je onthouden om het grootste getal te vinden?
 
 <!--
-VOORAF. Les D1.14. Vorige les: lijsten (D1.13). Volgende les: tekst als rij tekens (D1.15).
+VOORAF. Les D1.14. Vorige les: lijsten (D1.13). Volgende les: tekst doorlopen, teken voor teken (D1.15).
 Klaarleggen: wisbordjes en stiften, werkblad D1.14 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 Veel fouten bij vraag 1 en 2 van het exit-ticket van D1.13? Dan doe ik bij de ophaalvraag één extra voorbeeld op het bord.
 -->
@@ -394,20 +394,20 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 - Havo: 2, 3a-b. Vwo: 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
 
-Thuis havo: 3c, 3d, 4a-d en 6. Thuis vwo: 6 en de rest van 5.
+Thuis havo: 3c, 3d, 4a-d en 6. Thuis vwo: 6 en de rest van 4 en 5.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3, 4 en 5 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de startwaarde (aantal = 0) in de lus zetten, de print in het blok laten staan zodat er elke ronde iets op het scherm komt, en print(cijfers[cijfer]) omdat de lusvariabele voor een index wordt aangezien.
-Huiswerk havo, ongeveer 30 minuten: opdracht 3c, 3d, 4a tot en met 4d en 6. Huiswerk vwo, ongeveer 20 minuten: opdracht 6 en de rest van 5.
+Huiswerk havo, ongeveer 30 minuten: opdracht 3c, 3d, 4a tot en met 4d en 6. Huiswerk vwo, ongeveer 25 minuten: opdracht 6 en de rest van 4 en 5.
 -->
 
 ---
@@ -449,7 +449,7 @@ layout: end
 
 # Uit hoeveel vakjes bestaat een woord?
 
-Volgende les: tekst als rij tekens
+Volgende les: tekst doorlopen, teken voor teken
 
 <!--
 AFSLUITING (0:49). Vooruitblik op D1.15. Een lijst is een rij vakjes met een index. Een woord is ook een rij: letters achter elkaar. Volgende les blijkt dat bijna alles van vandaag en van vorige les ook op tekst werkt.
