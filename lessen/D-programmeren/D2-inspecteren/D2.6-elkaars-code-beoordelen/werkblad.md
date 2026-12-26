@@ -177,4 +177,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Vraag bij elke tip: wordt ons programma hier beter van?
 - **Opdracht 4, hint 1.** Begin met de kleinste tip. Voer eerst alle tests uit.
 - **Opdracht 6, hint 1.** Wat geeft `weken(50, 0)` nu? Vergelijk dat getal op regel 12 met 10.
-- **Opdracht 6, hint 2.** Is het getal uit `weken` kleiner dan 0, dan moet `kan` `False` geven.
+- **Opdracht 6, hint 2.** Welke uitkomst van `weken` kan nooit een echt aantal weken zijn? Vraag daar in `kan` met `if` naar.

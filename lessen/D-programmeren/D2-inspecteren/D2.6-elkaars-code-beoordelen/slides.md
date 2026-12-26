@@ -360,9 +360,7 @@ Heeft minder dan 80% het goed, dan schrijf ik drie bordjes over op het bord en w
 - Samen; eerste twee minuten zonder hulp
 - Vast? Lees een hint, dan je buur
 
-Formulier blijft liggen. Klaar? Opdracht 6.
-
-Thuis havo: één tip verwerken. Thuis vwo: twee tips en opdracht 5.
+Klaar? Opdracht 6. Thuis havo: één tip verwerken. Thuis vwo: twee tips en opdracht 5.
 
 <Timer :minuten="10" />
 
