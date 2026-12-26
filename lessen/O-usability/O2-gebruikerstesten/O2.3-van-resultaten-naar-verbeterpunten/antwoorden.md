@@ -1,4 +1,4 @@
-# Antwoorden O2.3: Van resultaten naar verbeterpunten
+# Antwoorden O2.3: Van testresultaten naar verbeterpunten
 
 ## Opdracht 1
 
@@ -28,6 +28,8 @@ Volgorde op score: A (12), B (9), F (5), E (4), C (4), D (1). C en E hebben deze
 | Q | "Fout 4" en het formulier is leeg | | | ● | ● | 2 |
 | R | Het kluisnummer is klein en lichtgrijs | ● | ● | ● | ● | 4 |
 | S | Verwijderen zonder vraag vooraf | | ● | | | 1 |
+
+Er zijn vier problemen; de rijen T en U blijven leeg.
 
 Notities per rij: P is 1, 2, 3; R is 4, 5, 6, 7; Q is 8, 9; S is 10. De letters en de volgorde van de rijen mogen anders zijn; de aantallen niet. Kijk dus ook bij opdracht 3 naar het probleem en niet naar de letter.
 
@@ -83,11 +85,17 @@ Wat telt: een getal bij het bewijs, een verandering die je kunt tekenen (kleur, 
 
 **b.** (T2) Een voorbeeld: Bewijs: Mo zegde per ongeluk de verkeerde reservering af en kreeg die niet terug. Verandering: na tikken op Afzeggen toont een venster "Reservering van donderdag afzeggen?" met Annuleren als standaardknop, en daarna staat "Ongedaan maken" vijf seconden in beeld. Controle: bij een nieuwe test tikt een tester bewust verkeerd; 5 van 5 herstellen dit zonder hulp.
 
+## Opdracht 7
+
+**a.** (I) Een voorbeeld: X heeft ernst 1 en vijf testers, Y heeft ernst 3 en twee testers. Keer: X is 5, Y is 6, dus Y eerst. Plus: X is 6, Y is 5, dus X eerst.
+
+**b.** (I) Beide kanten zijn goed met een reden. Voor keer pleit dat een erger probleem sneller omhoog gaat, zoals Y hierboven. Voor plus pleit dat hij makkelijk uit te rekenen is. Een sterk antwoord noemt dat beide regels de ramp niet vanzelf bovenaan zetten.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Drie stippen: onder Sam, Noor en Yara; twee lege vakjes (Daan, Mo). "3 van 5." Veelgemaakte fouten: een stip bij alle vijf of bij Daan en Mo (de testers zonder probleem).
 2. (T1) Doel 2. Score: 2 × 3 = **6**. Veelgemaakte fouten: 5 (optellen), 3 (alleen het aantal testers), 23 (de cijfers achter elkaar).
-3. (T1) Doel 2. **Ja.** Ernst 4 gaat mee, ook bij één tester: een ramp laat je niet liggen. Een leerling die "nee" schrijft omdat score 4 laag is, ziet de score als wet.
+3. (T1) Doel 2. **V en W, en Y erbij.** V en W hebben de hoogste scores. Y is een ramp (ernst 4) en komt er altijd bij. Een leerling die alleen V en W schrijft, ziet de score als wet.
 4. (T2) Doel 3. Voorbeeld: Bewijs: 3 van 5 testers typten "Oplader" met een hoofdletter en vonden niets; ze tikten het opnieuw in. Verandering: het zoekveld maakt geen verschil tussen hoofdletters en kleine letters. Controle: volgende test, taak 1: 5 van 5 vinden de oplader bij de eerste zoekopdracht, ook met een hoofdletter. Veelgemaakte fouten: een wens ("maak de zoekbalk beter"), een controle zonder getal ("kijken of het werkt"), bewijs zonder aantal.
 5. Vrije vraag; sorteer op vraag 4 (zie het lesplan).
 
@@ -96,7 +104,7 @@ Wat telt: een getal bij het bewijs, een verandering die je kunt tekenen (kleur, 
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Drie vragen voor de ernst | A (hoe vaak, hoe erg, te omzeilen) |
-| 1 | Sam zoekt 40 s, Daan zoekt 90 s en geeft op | C (één probleem, twee testers) |
+| 1 | Sam en Daan kunnen de datum niet lezen, Daan geeft op | C (één probleem, twee testers) |
 | 2 | Ernst 3, twee testers | B (6) |
 | 3 | Ernst 4, één tester | D (meenemen) |
 | 4 | Welk verbeterpunt is bruikbaar | B (bewijs, verandering, meting) |

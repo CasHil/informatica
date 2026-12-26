@@ -1,4 +1,4 @@
-# Antwoorden O3.1: Schetsen en prototypes
+# Antwoorden O3.1: Schetsen en prototypes maken
 
 Bij ontwerpopdrachten is er niet één goed antwoord. Hieronder staan voorbeelden en wat een antwoord moet hebben.
 
@@ -75,12 +75,18 @@ Niet goed: een model noemen zonder verwachting ("Fitts") of een keuze zonder mod
 
 **b.** (T2) Twee tekeningen die passen bij de toestanden van a.
 
+## Opdracht 7
+
+**a.** (I) Voorbeelden: de knop die de rekenmachine leegmaakt, of een knop die een menu openklapt. Alles gebeurt op de telefoon zelf, en er is niets dat kan weigeren. Goed als de reden zegt waarom er niets mis kan gaan.
+
+**b.** (I) Bij een knop die niets verstuurt, verandert wegvallend bereik niets. Is de telefoon kapot, dan ziet de gebruiker ook geen scherm Mislukt, dus dat hoef je niet te tekenen. Een sterk antwoord ziet dat een knop die iets verstuurt wel Mislukt nodig heeft.
+
 ## Exit-ticket
 
 Bij elke vraag staan het doel en de veelgemaakte foute antwoorden.
 
-1. (R) Doel 1. Je kunt ermee tikken: het laat zien wat er na een tik gebeurt, een schets niet. Fout: "het ziet er mooier uit" (een nettere schets), "het heeft echte gegevens" (dat is de hoogste trede) of "het is een app" (papier is ook een prototype).
-2. (T1) Doel 2. Een papieren prototype: het is een vraag over plek en betekenis; klikbaar of gebouwd is niet nodig. Fout: "klikbaar" of "echt gebouwd" (te hoog op de trap). Een schets van het ene scherm is ook goed als de leerling zegt dat de tester alleen hoeft te tikken waar de knop staat, maar niet wat er daarna komt.
+1. (T1) Doel 1. Per knop het scherm waar de tik heen gaat, met een pijl. Fout: alleen een knop of kleur erbij, of "het mooier tekenen" (dat blijft een schets).
+2. (T1) Doel 2. Een schets: het is een vraag over betekenis, en daar is één plaatje genoeg voor. Fout: "klikbaar" of "echt gebouwd" (te hoog op de trap). "Papier" is te veel: je hebt geen pad van schermen nodig.
 3. (T2) Doel 3. Het scherm voor de toestand mislukt: de betaling lukt niet, of het product is op. Fout: "nog een scherm klaar" (meer van hetzelfde) of "het beginscherm" (staat er al).
 4. Eigen antwoord, zonder label.
 
@@ -91,6 +97,6 @@ Bij elke vraag staan het doel en de veelgemaakte foute antwoorden.
 | Voorkennis | De drie delen van een verbeterpunt | C (probleem met bewijs, verandering, controle) |
 | 1 | Wat kan een prototype wat een schets niet kan | B (laten zien wat er na een tik gebeurt) |
 | 2 | Tijd van een taak meten | D (klikbaar op een scherm) |
-| 3 | Reserveer, Bevestig, Gelukt: wat mist | A (de toestand Mislukt) |
+| 3 | Inloggen, Wachten, Welkom: wat mist | A (de toestand Mislukt) |
 | 4 | Tik op iets zonder scherm | C (niets laten gebeuren, opschrijven) |
 | 5 | Hoeveel schermen minstens (opdracht 2b) | 4 |
