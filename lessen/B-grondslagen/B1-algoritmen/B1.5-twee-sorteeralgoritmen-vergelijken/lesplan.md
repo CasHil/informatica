@@ -80,12 +80,10 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slides 8 en 9, 7 minuten.** Selection sort en insertion sort sorteren tegelijk dezelfde 8 getallen; één klik is één ronde voor allebei. Laat steeds eerst voorspellen: "Wie is eerder klaar?"
 
-| Slide | Rij | Wat je zegt | Eindstand |
-| --- | --- | --- | --- |
-| 8, klik 1 | 1 tot en met 8 | "Selection sort weet niet dat de 1 al vooraan staat. Insertion sort vraagt één keer: is 1 groter? Nee." | |
-| 8, klik 7 | | "Selection sort merkt niet dat de rij al klaar is." | 28 en 0 tegen 7 en 0 |
-| 9, klik 4 | 8 tot en met 1 | "Na vier rondes staat alles goed, maar selection sort blijft zoeken." | |
-| 9, klik 7 | | "Nu is insertion sort niet sneller, en hij wisselt veel vaker." | 28 en 4 tegen 28 en 28 |
+De zinnen per klik staan in de notities. Eindstand, selection sort tegen insertion sort (vergelijkingen en wissels):
+
+- Slide 8 (1 tot en met 8): 28 en 0 tegen 7 en 0.
+- Slide 9 (8 tot en met 1): 28 en 4 tegen 28 en 28.
 
 Een leerling legt uit waarom selection sort op de gesorteerde rij 28 vergelijkingen doet. Dat is het antwoord op opdracht 2c van B1.4.
 
@@ -102,17 +100,11 @@ Een leerling legt uit waarom selection sort op de gesorteerde rij 28 vergelijkin
 **Slide 6, 6 minuten.** Dezelfde rij als bij de ophaalvraag: 5 3 8 1 6. Spreek eerst af wat je telt:
 
 - "Een **vergelijking** is: twee getallen bekijken en zeggen welke groter is. Een **wissel** is: twee kaarten ruilen."
-- "Ik laat de nieuwe kaart naar links zakken. Is de buur links groter, dan wissel ik. Zo niet, dan ligt hij goed."
+- "Ik schuif de nieuwe kaart naar links. Is de buur links groter, dan wissel ik. Zo niet, dan ligt hij goed."
 
 Zeg elke ronde dezelfde twee zinnen: "Ik pak de volgende kaart." en "Is de buur links groter?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eén kaart alleen is altijd gesorteerd. Het gesorteerde deel is de 5." |
-| 2 en 3 | "Ronde 1: ik pak de 3. Is 5 groter dan 3? Ja: wissel. Eén vergelijking, één wissel." |
-| 4 en 5 | "Ronde 2: de 8. Is 5 groter? Nee, de 8 ligt goed. De 3 hoef ik niet te bekijken." |
-| 6 tot 9 | "Ronde 3: de 1. 8 groter? Wissel. 5 groter? Wissel. 3 groter? Wissel. Drie vergelijkingen, drie wissels." |
-| 10 tot 12 | "Ronde 4: de 6. 8 groter? Wissel. 5 groter? Nee. Samen zeven vergelijkingen en vijf wissels." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 6 zegt de klas "wissel" of "ligt goed" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Wijs dan naar het bord: selection sort deed hier 10 vergelijkingen en 3 wissels. "Minder vergelijkingen, meer wissels. Is dat altijd zo?"
 
@@ -161,7 +153,9 @@ De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4a tot en
 | 5 | vastzetting | Het telprogramma uitvoeren op 100 getallen | huiswerk | huiswerk |
 | 6 | synthese | Een rij die bijna goed staat | extra | extra |
 
-Huiswerk: havo opdracht 5 (ongeveer 15 minuten), vwo opdracht 4d en 5 (ongeveer 20 minuten). Zet `sorteertellen.py` vooraf klaar in de digitale leeromgeving. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo).
+Huiswerk: havo opdracht 5 (ongeveer 15 minuten), vwo opdracht 4d en 5 (ongeveer 20 minuten). Zet `sorteertellen.py` vooraf klaar in de digitale leeromgeving. Zonder computer thuis: doe alleen 5a, de voorspelling.
+
+Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo).
 
 ## Afsluiting (exit-ticket)
 
@@ -186,7 +180,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "eve
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Insertion sort | insertion sort (sorteren door invoegen) | Elke ronde de volgende kaart naar links laten zakken tot hij goed ligt | De rondes van slide 6 | Het kleinste in de rest zoeken |
+| Insertion sort | insertion sort (sorteren door invoegen) | Elke ronde de volgende kaart naar links schuiven tot hij goed ligt | De rondes van slide 6 | Het kleinste in de rest zoeken |
 | Vergelijking | vergelijking | Twee getallen bekijken en zeggen welke groter is, ook als het antwoord nee is | 4 > 7? Nee | Twee kaarten ruilen |
 | Wissel | wissel | Twee kaarten van plek ruilen | 7 > 2? Ja: wissel | Een kaart die al goed ligt |
 | Beste en ergste geval | beste geval, ergste geval | De rij waarop het algoritme het minste of het meeste werk heeft | Gesorteerd en omgekeerd bij insertion sort | Het gemiddelde |
@@ -199,6 +193,6 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "eve
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal een stapel kaartjes 1 tot en met 8. Bewaar ze: B1.6 gebruikt dezelfde stapels.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Het programma [`sorteertellen.py`](sorteertellen.py) voor opdracht 5, vooraf klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny.
 - Unplugged, als extra oefening bij doel 3: [Sorteren met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/sorteren-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0), werkbladen II tot IV. Haal de bestanden van hun site.
