@@ -9,7 +9,7 @@ layout: cover
 
 # Soepel regelen
 
-Een kamer op precies 20 graden
+Hoe houd je een kamer precies op 20 graden?
 
 <!--
 Les M2.7 (alleen vwo). Vorige les in het thema: M2.6 eindopdracht. Volgende les: M2.8 Meer taken tegelijk op één processor.
@@ -22,7 +22,7 @@ clicks: 1
 
 # De verwarming gaat uit bij 20 graden. En dan?
 
-Wat doet de temperatuur in de kamer daarna? Schrijf de letter op je wisbordje.
+Wat doet de temperatuur in de kamer daarna?
 
 <Keuze :opties="['Hij blijft precies 20', 'Hij stijgt nog even door', 'Hij daalt meteen', 'Hij schommelt zonder reden']" :goed="1" />
 
@@ -88,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: het vermogen bij een meting
-- Uitleggen: waarom de kamer onder 20 blijft
-- Voorspellen: wat een sterkere KP doet
+- Uitrekenen hoe hard de verwarming moet
+- Uitleggen waar de temperatuur blijft hangen
+- Voorspellen wat een andere instelling doet
 
 </Stagger>
 
@@ -105,7 +105,7 @@ Doel 1 controle ik in moment 1 en 2 en in exit-ticket vraag 1. Doel 2 in moment 
 clicks: 2
 ---
 
-# Aan/uit schiet steeds door het doel
+# Waar eindigt de lijn bij aan/uit?
 
 <KamerGrafiek regeling="aanuit" :tot="[0, 30, 60]" :cijfers-vanaf="2" />
 
@@ -226,7 +226,7 @@ Hebben leerlingen A gekozen, dan is dit precies de verrassing.
 clicks: 4
 ---
 
-# Op 20 vraagt de regelaar niets
+# Waarom blijft hij onder de 20?
 
 <Evenwicht :kp="40" />
 
@@ -294,16 +294,16 @@ De getallen zijn die na 60 minuten, net als in regelaar.py.
 
 # Eerst samen, daarna zelf
 
-- Basis begint met 2, verdieping met 3
-- Alleen werken, eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Maak opdracht 4
+- Basis nu: 1f, 1g, 2a–2c. Thuis: 2d–3c.
+- Verdieping nu: 1f, 1g, 3a–3c. Thuis: 2, 3d–3g.
+- Eerst twee minuten alleen. Vast? Lees een hint.
+- Klaar? Maak opdracht 4.
 
 <Timer :minuten="8" />
 
 <!--
 BEGELEIDE INOEFENING (0:34 tot 0:38) en ZELFSTANDIG WERKEN (0:38 tot 0:46).
-Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 4).
+Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 4).
 Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij deze KP hoort?" en "Wat is je volgende stap?".
 Eerst opdracht 1 op het werkblad: rij a doe ik voor (meting 18), rij b doen we samen (meting 19,2), rij c, d en e doen ze zelf. Na rij c en d de antwoorden op het wisbordje.
 Ik begin pas met het zelfstandig werken als rij c (100) en rij e (0) bij bijna iedereen goed zijn. Anders doe ik eerst rij e klassikaal: "Meting 21: de kamer is te warm. Wat doet de verwarming?"

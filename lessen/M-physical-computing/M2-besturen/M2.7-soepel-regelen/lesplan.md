@@ -144,7 +144,7 @@ Wat de foute antwoorden zeggen:
 - Wat: eerst 1f en 1g. Daarna begint basis met opdracht 2, verdieping met opdracht 3.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 8 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
+- Hulp: eerst een hint achteraan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 4.
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
@@ -157,7 +157,7 @@ Wat de foute antwoorden zeggen:
 | 4 (extra) | De afwijking wegwerken met een geheugen | extra | extra | 20 |
 | 5 (extra) | De kamer op de micro:bit | extra | extra | 15 |
 
-Huiswerk is voor basis ongeveer 12 minuten en voor verdieping ongeveer 20 minuten. Opdracht 2 en 4 vragen een computer; zonder computers lezen de leerlingen de getallen van opdracht 2 af op slide 16.
+Huiswerk is voor basis ongeveer 12 minuten en voor verdieping ongeveer 20 minuten. Opdracht 2 en 4 vragen een computer; zonder computers lezen de leerlingen de getallen van opdracht 2 af op slide 16. Wie thuis geen computer heeft, leest ze af bij de KP-visualisatie van deze les op de site.
 
 Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij deze KP hoort?" of "Wat is je volgende stap?". Wie bij moment 1 of 2 twijfelde, werkt de eerste minuten met jou aan rij b en c van opdracht 1.
 
@@ -197,7 +197,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4 en 16 zijn interactief en hangen niet aan de klikken: bedien ze in het venster dat de klas ziet.
-- Het [werkblad](werkblad.md), één per leerling. De uitkomsten van opdracht 2 (hoogste temperatuur, laagste na minuut 20, afwijking na 60 minuten) zijn: KP 10: 18,0, 17,3 en 2,3; KP 40: 20,5, 18,9 en 0,6; KP 100: 21,2, 19,3 en 0,4; KP 400: 21,6, 19,7 en 0,1. Aan/uit haalt 21,9. Bij KP 40 is de blijvende afwijking 0,7 (opdracht 3b), met KP 400 komt de kamer het dichtst bij 20 maar schiet hij het verst door.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17: het kader verklapt de ontdekking. De uitkomsten van opdracht 2 (hoogste temperatuur, laagste na minuut 20, afwijking na 60 minuten) zijn: KP 10: 18,0, 17,3 en 2,3; KP 40: 20,5, 18,9 en 0,6; KP 100: 21,2, 19,3 en 0,4; KP 400: 21,6, 19,7 en 0,1. Aan/uit haalt 21,9. Bij KP 40 is de blijvende afwijking 0,7 (opdracht 3b), met KP 400 komt de kamer het dichtst bij 20 maar schiet hij het verst door.
 - Wisbordjes, stiften en briefjes voor het exit-ticket.
 - `materiaal/regelaar.py`: de nagebootste kamer met de regelaar, voor Python 3.11 of nieuwer (bijvoorbeeld Thonny). Alle getallen in de dia's en op het werkblad komen hieruit. Hij rekent in hele minuten zonder `sleep` of pinnen, zodat de getallen niet verschuiven door afronding van een ruwe meting.
 - `materiaal/microbit_kamer.py`: dezelfde kamer op een micro:bit, voor opdracht 5 en als demonstratie; er is geen sensor of verwarming nodig. Op de computer draait hij met `sim_microbit.py` uit `M1.1/materiaal/` in dezelfde map. Het bestand is niet op een echte micro:bit getest en gebruikt geen f-strings, omdat oudere MicroPython-versies die niet kennen.

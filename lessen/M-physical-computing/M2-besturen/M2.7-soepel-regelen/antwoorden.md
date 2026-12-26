@@ -75,10 +75,12 @@ Voor de docent: dit onderdeel heet het integrerende deel van een PI-regelaar (P 
 
 ## Opdracht 5 (extra)
 
-Niet op een echte micro:bit geprobeerd (nakijken); op de computer met `sim_microbit.py` wel gedraaid.
+Niet op een echte micro:bit geprobeerd; op de computer met `sim_microbit.py` wel gedraaid.
 
 - a. (T1) KP 400 staat na 60 minuten op het middelste rijtje. KP 40 en 100 staan een rij eronder, KP 5, 10 en 20 onderaan (19 graden of lager).
 - b. (T1) Doorschieten: bij KP 100 en 400 komt de bovenste rij even aan bod (21,2 en 21,6 graden), bij KP 40 de rij net boven het midden (20,5).
+
+- c. (I) Nee. Tot en met KP 26 blijft de kamer onder 20, maar na 60 minuten staat ze hoogstens op 19,0. Voor 19,5 na 60 minuten is minstens KP 65 nodig, en dan komt de kamer tot 21,0. Dichter bij het doel kost dus doorschieten.
 
 ## Exit-ticket
 

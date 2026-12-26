@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat de computer een verwarming regelen en onderzoekt hoe dicht hij bij 20 graden komt.
+
 > **De proportionele regelaar.** Het vermogen is evenredig met de afwijking. Het doel is 20 graden. De regelaar krijgt de meting en geeft een vermogen tussen 0 en 100 procent. **KP** is het aantal procent vermogen per graad afwijking.
 >
 > **afwijking = doel min meting** en **vermogen = KP maal afwijking**. Daarna begrens je: boven 100 wordt het 100, onder 0 wordt het 0.
@@ -95,7 +97,7 @@ def regel(meting):
 
 **a.** Zet `KP` weer op 40 en draai het programma. Schrijf de afwijking na 60 minuten en de hoogste temperatuur op. ........
 
-**b.** Leg uit waarom de afwijking nu wel verdwijnt. Tip: wat gebeurt er met `geheugen["som"]` zolang de kamer onder 20 zit? ........
+**b.** Leg uit waarom de afwijking nu wel verdwijnt. ........
 
 **c.** Wat is het nadeel in de grafiek? ........
 
@@ -106,3 +108,20 @@ Je docent geeft je `microbit_kamer.py` (en `sim_microbit.py`). Zet het op de mic
 **a.** Welke KP houdt het ledje na 60 minuten het dichtst bij het midden? ........
 
 **b.** Bij welke KP zie je doorschieten? ........
+
+**c.** (extra) Bestaat er een KP waarbij de kamer nooit boven 20 graden komt en na 60 minuten toch boven 19,5 staat? Zoek het uit met `regelaar.py` en leg uit. ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Reken per rij eerst de afwijking uit. Het kader zegt hoe.
+- **Opdracht 1, hint 2.** Kan een verwarming dat vermogen leveren? Lees de laatste zin van het kader.
+- **Opdracht 2, hint 1.** Bij a: verander alleen de regel met `KP` en lees de getallen onder `--- proportioneel`.
+- **Opdracht 2, hint 2.** Bij f: kijk eerst naar de kolom met de hoogste temperatuur.
+- **Opdracht 3, hint 1.** Bij a: reken per rij de twee sommen boven de tabel uit en vergelijk ze.
+- **Opdracht 3, hint 2.** Bij c: kijk naar je rij met 20,0. Wat vraagt de regelaar daar?
+- **Opdracht 3, hint 3.** Bij d: schrijf vraag en nodig op met de letter e erin. Zet er `=` tussen.
+- **Opdracht 4, hint 1.** Bij b: wat gebeurt er met `geheugen["som"]` zolang de kamer onder 20 zit?
+- **Opdracht 5, hint 1.** Kies `keuze` één voor één en schrijf per KP op welk rijtje na 60 minuten brandt.
+- **Opdracht 5, hint 2.** Bij c: zoek eerst de KP's die onder 20 blijven. Waar staan die na 60 minuten?
