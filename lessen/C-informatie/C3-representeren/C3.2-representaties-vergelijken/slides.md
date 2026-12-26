@@ -294,10 +294,12 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 
 # Nu jij: werk alleen verder
 
-- Havo: 3a–c, 4a–c. Thuis: 1, 3d, 4de
-- Vwo: 3c, 5a–c. Thuis: 3d, 4, 5d
+- Havo: 3a tot en met 3c, 4a tot en met 4c
+- Vwo: 3c, 5a tot en met 5c
 - Eerst 2 minuten alleen
 - Klaar? Opdracht 6
+
+Thuis havo: 1, 3d, 4d en 4e. Thuis vwo: 3d, 4 en 5d.
 
 <Timer :minuten="9" />
 
@@ -329,7 +331,7 @@ layout: end
 
 # Hoe slaat de computer dit op?
 
-Volgende les: tellen met twee cijfers
+Volgende les: getallen met alleen 0 en 1
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik: vandaag ging het over de vorm in Python. Onder die vormen slaat de computer alles op als bits. Daar gaat C4 over.

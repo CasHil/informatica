@@ -131,6 +131,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Bij c: hoeveel kaarten kost één keer zoeken? Doe dat daarna voor alle keren.
 - **Opdracht 4, hint 1.** Tel eerst hoeveel gegevens elk ding heeft.
 - **Opdracht 4, hint 2.** Bij e: probeer `woorden["bank"]` twee keer een andere waarde te geven.
-- **Opdracht 5, hint 1.** Bij b: de mentor hoort bij de klas, niet bij de leerling.
-- **Opdracht 5, hint 2.** Maak een dictionary met de klas als sleutel. Wat is dan de waarde?
-- **Opdracht 6, hint 1.** Bij b: je sleutel is een nummer. Wat als je op naam wilt zoeken?
+- **Opdracht 5, hint 1.** Bij b: wat hebben al die kaarten hetzelfde? Hoe vaak wil je dat opschrijven?
+- **Opdracht 5, hint 2.** Welke vorm uit deze les vindt iets meteen? Wat neem je als sleutel?
+- **Opdracht 6, hint 1.** Bij b: kun je bij elke vraag meteen met een sleutel zoeken?
