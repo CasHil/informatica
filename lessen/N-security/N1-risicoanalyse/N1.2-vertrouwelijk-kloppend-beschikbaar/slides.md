@@ -12,7 +12,7 @@ layout: cover
 Geheim, kloppend of bereikbaar: wat weegt het zwaarst?
 
 <!--
-Les N1.2. Vorige les: N1.1 (denken als een aanvaller). Volgende les: N1.3 (kwetsbaarheden in software).
+Les N1.2. Vorige les: N1.1 (denken als een aanvaller). Volgende les: N1.3 (kwetsbare software, hoe een aanvaller binnenkomt).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.2 (één per leerling), exit-tickets.
 De drie eigenschappen kennen de leerlingen uit E2.1. Vandaag gaat het erom hoe zwaar elke eigenschap weegt, en wat een maatregel kost.
 -->
@@ -324,7 +324,7 @@ layout: end
 
 # Hoe komt een zwakke plek in een programma?
 
-Volgende les: kwetsbaarheden in software
+Volgende les: kwetsbare software, hoe een aanvaller binnenkomt
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik N1.3. Vandaag zagen we wat er op het spel staat. Volgende les kijken we naar een van de meest voorkomende oorzaken: een programma dat iets invoert vertrouwt dat het niet had mogen vertrouwen. Dat doen we met kleine Python-voorbeelden op je eigen computer.
