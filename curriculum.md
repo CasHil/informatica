@@ -171,7 +171,7 @@ Taal: Python.
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | F1.1 | [Goed en slecht ontwerp herkennen](lessen/F-interactie/F1-usability/F1.1-goed-en-slecht-ontwerp/lesplan.md) | F1 | hv |
-| F1.2 | [Tien vuistregels voor een interface](lessen/F-interactie/F1-usability/F1.2-tien-vuistregels/lesplan.md) | F1 | hv |
+| F1.2 | [Tien vuistregels voor een goede interface](lessen/F-interactie/F1-usability/F1.2-tien-vuistregels/lesplan.md) | F1 | hv |
 | F1.3 | [Een interface beoordelen en verbeteren](lessen/F-interactie/F1-usability/F1.3-interface-beoordelen/lesplan.md) | F1, A1 | hv |
 | F2.1 | [Hoe techniek ons contact veranderde](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md) | F2 | hv |
 | F2.2 | [Aandacht, algoritmen en sociale media](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md) | F2, A4 | hv |

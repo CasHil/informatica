@@ -9,7 +9,9 @@
  *
  *   <Toegankelijkheid />        geen klikken nodig
  */
-import { computed, ref, watch } from 'vue'
+import { computed, ref, watch, useId } from 'vue'
+
+const filterId = `tg-${useId()}`
 
 type Ontwerp = 'slecht' | 'goed'
 type Modus = 'normaal' | 'rood' | 'groen' | 'blauw' | 'contrast' | 'toets'
@@ -68,7 +70,7 @@ const tab = () => { focus.value = (focus.value + 1) % bereikbaar.value.length }
 const focusId = computed(() => (modus.value === 'toets' && focus.value >= 0 ? bereikbaar.value[focus.value]?.id : null))
 watch([ontwerp, modus], () => { focus.value = -1 })
 
-const filter = computed(() => (MATRIX[modus.value] ? `url(#tg-${modus.value})` : modus.value === 'contrast' ? `contrast(${CONTRAST})` : 'none'))
+const filter = computed(() => (MATRIX[modus.value] ? `url(#${filterId}-${modus.value})` : modus.value === 'contrast' ? `contrast(${CONTRAST})` : 'none'))
 
 function zegNormaal(slecht: boolean) {
   return slecht
@@ -120,7 +122,7 @@ const tekst = computed(() => {
 <template>
   <div class="tg">
     <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
-      <filter v-for="(m, k) in MATRIX" :id="`tg-${k}`" :key="k" color-interpolation-filters="sRGB">
+      <filter v-for="(m, k) in MATRIX" :id="`${filterId}-${k}`" :key="k" color-interpolation-filters="sRGB">
         <feColorMatrix type="matrix" :values="`${m![0]} ${m![1]} ${m![2]} 0 0  ${m![3]} ${m![4]} ${m![5]} 0 0  ${m![6]} ${m![7]} ${m![8]} 0 0  0 0 0 1 0`" />
       </filter>
     </svg>

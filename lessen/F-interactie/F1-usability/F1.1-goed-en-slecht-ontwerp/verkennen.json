@@ -3,7 +3,7 @@
     "component": "VerwarrendFormulier",
     "slug": "formulieren-en-foutmeldingen",
     "titel": "Formulieren en foutmeldingen",
-    "intro": "Hier zie je een formulier om je aan te melden voor een excursie. Vul het in en klik op **Verzenden**. Let op wat er gebeurt, ook als je even moet wachten.",
+    "intro": "Wat maakt dit formulier zo lastig? Je meldt je aan voor een excursie. Vul het in, klik op **Verzenden** en wacht even.",
     "opdrachten": [
       {
         "vraag": "Vul een naam in, typ bij geboortedatum `3 mei 2010` en klik op **Verzenden**. Wat gebeurt er?",
@@ -34,7 +34,7 @@
     "component": "Pictogrammen",
     "slug": "pictogrammen-en-knoppen",
     "titel": "Pictogrammen en knoppen",
-    "intro": "Hier zie je een notitie-app met zes pictogrammen zonder naam. Bedenk bij elk pictogram wat het doet, tik erop en kijk wat er echt gebeurt. Met **Toon namen** zie je hoe het had gekund.",
+    "intro": "Weet jij wat een knop zonder naam doet? Je ziet een notitie-app met zes pictogrammen. Raad wat er gebeurt en tik erop.",
     "opdrachten": [
       {
         "vraag": "Wat doet het pictogram van de prullenbak? Voorspel het en tik erop.",
@@ -73,7 +73,7 @@
     "component": "Deur",
     "slug": "duwen-of-trekken",
     "titel": "Duwen of trekken",
-    "intro": "Je staat binnen en wilt naar buiten. Beslis eerst: trek je of duw je? Probeer het dan met **Trek aan de deur** en **Duw tegen de deur**, en kijk daarna naar **Betere deur**.",
+    "intro": "Trek je aan deze deur of duw je? Je staat binnen en wilt naar buiten. Kies eerst en probeer het dan.",
     "opdrachten": [
       {
         "vraag": "Kies eerst: trekken of duwen? Probeer dan allebei.",
@@ -105,7 +105,7 @@
     "dia": 12,
     "slug": "de-drie-vragen-van-een-gebruiker",
     "titel": "De drie vragen van een gebruiker",
-    "intro": "Wie een app of apparaat gebruikt, stelt zichzelf drie vragen: wat kan ik hier doen, wat gebeurt er nu, en wat als ik iets fout doe? Je ziet die drie vragen als kolommen, en zes klachten. Bedenk bij elke klacht zelf de kolom en klik dan op **Volgende**.",
+    "intro": "Bij welke vraag hoort elke klacht? Je ziet drie vragen en zes klachten. Kies zelf een kolom en klik dan op **Start** en **Volgende**.",
     "props": {
       "van": 0,
       "tot": 6
@@ -153,7 +153,7 @@
     "slug": "toegankelijkheid",
     "titel": "Toegankelijkheid",
     "stappen": 0,
-    "intro": "Een ontwerp is toegankelijk als iedereen het kan gebruiken, ook wie kleuren anders ziet, weinig contrast ziet of geen muis gebruikt. Kies bij **Zo kijk je** hoe iemand naar dit treinscherm kijkt, en wissel tussen **Slecht** en **Goed**. Bij **Alleen toetsenbord** druk je op de knop Tab.",
+    "intro": "Kan iedereen dit treinscherm lezen? Kies bij **Zo kijk je** hoe iemand kijkt. Wissel tussen **Slecht** en **Goed** en probeer bij **Alleen toetsenbord** de knop Tab.",
     "begrippen": [
       {
         "term": "Kleurenblind",
