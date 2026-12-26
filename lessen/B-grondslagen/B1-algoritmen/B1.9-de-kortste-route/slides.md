@@ -12,7 +12,7 @@ layout: cover
 Hoe vindt een routeplanner de snelste weg?
 
 <!--
-Les B1.9, de laatste les van B1 voor havo. Vorige les: correctheid (B1.8). Volgende les: B2.1 voor havo, B1.10 (groei vergelijken) voor vwo; volgens de voorgestelde volgorde allebei in leerjaar 5.
+Les B1.9, de laatste les van B1 voor havo. Vorige les: klopt een algoritme altijd? (B1.8). Volgende les: B2.1 voor havo, B1.10 (hoe snel groeit het aantal stappen?) voor vwo; volgens de voorgestelde volgorde allebei in leerjaar 5.
 Klaarleggen: wisbordjes en stiften, werkblad B1.9 (één per leerling), exit-tickets, potlood en gum.
 -->
 
@@ -326,7 +326,7 @@ class: cols-2-slide
 - Havo: opdracht 2
 - Vwo: opdracht 2a, 2b en 3
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -346,7 +346,7 @@ Klaar? Maak opdracht 4a. Thuis havo: de rest van 2, en 4. Thuis vwo: de rest van
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Kaart 4 staat op de slide, voor opdracht 2. Ik begin pas als controle 2, 3 en 5 goed gingen. De klas werkt op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4a).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4a).
 Wie bij controle 2, 3 of 5 onder de 80% zat, werkt eerst met mij aan de eerste rondes van opdracht 2. Ik loop eerst langs de leerlingen die bij controle 5 niet het goede getal hadden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: de rest van opdracht 2 en opdracht 4 (ongeveer 15 minuten). Vwo: de rest van opdracht 3, opdracht 4a en 5 (ongeveer 20 minuten). Opdracht 6 is extra en heeft een computer nodig.
 -->

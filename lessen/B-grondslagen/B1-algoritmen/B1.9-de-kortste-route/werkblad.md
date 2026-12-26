@@ -165,7 +165,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Zet elke ronde de kleinste afstand vast die nog niet vastligt.
 - **Opdracht 2, hint 2.** In ronde 2 zet je C vast. Kijk dan naar B en E.
 - **Opdracht 3, hint 1.** Welke knoop ligt het eerst vast na A?
-- **Opdracht 3, hint 2.** Reken A, C, B uit. Een kant van −3 maakt de route korter.
+- **Opdracht 3, hint 2.** Bij c: je zet een kant van −3 achter een route. Wat gebeurt er met de afstand?
 - **Opdracht 4, hint 1.** Denk aan iets met plekken en verbindingen.
 - **Opdracht 4, hint 2.** Bij b: teken eerst vijf rondjes en daarna de gangen.
 - **Opdracht 5, hint 1.** Tel in de tekening alle routes van A naar G.
