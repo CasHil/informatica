@@ -68,6 +68,8 @@ const { W, H, L, R, px, py } = tekenvlak(460)
       <line :x1="L" :y1="py(0)" :x2="L" :y2="py(10)" class="mv-as" />
       <text v-for="t in [0, 5, 10]" :key="'y' + t" :x="L - 6" :y="py(t) + 5" class="mv-tik" text-anchor="end">{{ t }}</text>
       <text v-for="t in [1, 2, 3, 4, 5, 6, 7, 8]" :key="'x' + t" :x="px(t)" :y="py(0) + 20" class="mv-tik" text-anchor="middle">{{ t }}</text>
+      <text :x="(L + W - R) / 2" :y="H - 1" class="mv-tik" text-anchor="middle">uren geoefend</text>
+      <text :x="10" :y="py(7.5)" class="mv-tik" text-anchor="middle" :transform="`rotate(-90 10 ${py(7.5)})`">cijfer</text>
       <path v-if="stap >= 2" :d="trap" class="mv-daan" />
       <line v-if="stap >= 1" :x1="px(0)" :y1="py(lijn(0))" :x2="px(9)" :y2="py(lijn(9))" class="mv-noor" />
       <template v-if="stap >= 4">
@@ -93,7 +95,7 @@ const { W, H, L, R, px, py } = tekenvlak(460)
         <b>{{ stap >= 2 ? nl(daanTrain) : '' }}</b>
         <b :class="{ 'is-leeg': stap < 5 }">{{ stap >= 5 ? nl(daanNieuw) : '' }}</b>
       </div>
-      <p class="les-bijschrift">Gemiddelde fout per leerling.</p>
+      <p class="les-bijschrift">Gemiddeld kwadraat per leerling.</p>
       <p class="mv-uitleg">{{ ['Acht leerlingen: uren geoefend en het cijfer dat ze haalden.', 'Noor trekt de beste lijn.', 'Daan onthoudt elk cijfer: hij zit er overal precies op.', 'Vier nieuwe leerlingen (open cirkels).', 'Elk model voorspelt een cijfer voor hen. De streepjes tonen hoe ver het naast het echte cijfer zit.', 'De gemiddelde fout op de nieuwe leerlingen.'][stap] }}</p>
     </div>
   </div>
@@ -101,7 +103,7 @@ const { W, H, L, R, px, py } = tekenvlak(460)
 
 <style>
 .mv { display: grid; grid-template-columns: 460px 1fr; gap: 12px 28px; align-items: start; }
-.mv-plot { width: 460px; height: auto; }
+.mv-plot { overflow: visible; width: 460px; height: auto; }
 .mv-as { stroke: var(--c-moss); stroke-width: 2; }
 .mv-tik { fill: var(--c-moss); font-size: 14px; font-family: var(--f-sans); }
 .mv-noor { stroke: var(--c-forest); stroke-width: 5; stroke-linecap: round; }

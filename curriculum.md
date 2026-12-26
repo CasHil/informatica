@@ -249,7 +249,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | I2.1 | [Regels schrijven of laten leren](lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren/lesplan.md) | hv |
 | I2.2 | [Leren van voorbeelden: een lijn door punten](lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden/lesplan.md) | hv |
 | I2.3 | [Een neuraal netwerk van binnen](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
-| I2.4 | [Trainen, testen en waarom het misgaat](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
+| I2.4 | [Een AI-model trainen en testen](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
 | I2.5 | [Hoe een chatbot tekst schrijft](lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord/lesplan.md) | hv |
 | I2.6 | [Wanneer gebruik je AI, en wanneer niet?](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
 | I3.1 | [Practicum: een eigen model trainen](lessen/I-cognitive-computing/I3-toepassen/I3.1-practicum-eigen-model-trainen/lesplan.md) | hv |
