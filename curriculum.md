@@ -280,7 +280,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | --- | --- | --- |
 | K1.1 | [Waar of onwaar: rekenen met AND, OR en NOT](lessen/K-computerarchitectuur/K1-logica/K1.1-waar-of-onwaar/lesplan.md) | hv |
 | K1.2 | [Waarheidstabellen en formules vereenvoudigen](lessen/K-computerarchitectuur/K1-logica/K1.2-tabellen-en-vereenvoudigen/lesplan.md) | hv |
-| K2.1 | [Van formule naar poort](lessen/K-computerarchitectuur/K2-schakelingen/K2.1-van-formule-naar-poort/lesplan.md) | hv |
+| K2.1 | [Logische poorten: een formule als schakeling](lessen/K-computerarchitectuur/K2-schakelingen/K2.1-van-formule-naar-poort/lesplan.md) | hv |
 | K2.2 | [Optellen met poorten](lessen/K-computerarchitectuur/K2-schakelingen/K2.2-optellen-met-poorten/lesplan.md) | hv |
 | K2.3 | [Onthouden met poorten: de flipflop](lessen/K-computerarchitectuur/K2-schakelingen/K2.3-onthouden-met-poorten/lesplan.md) | hv |
 | K2.4 | [Van optelsom tot rekeneenheid](lessen/K-computerarchitectuur/K2-schakelingen/K2.4-van-optelsom-tot-rekeneenheid/lesplan.md) | hv |
