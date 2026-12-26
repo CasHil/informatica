@@ -12,7 +12,7 @@ layout: cover
 Hoe onthoudt een programma iets?
 
 <!--
-Les D1.2. Vorige les: je eerste programma (D1.1). Volgende les: invoer en datatypes (D1.3).
+Les D1.2. Vorige les: je eerste programma (D1.1). Volgende les: invoer van de gebruiker en datatypes (D1.3).
 Klaarleggen: wisbordjes en stiften, werkblad D1.2 (één per leerling), briefjes voor het exit-ticket.
 Computers blijven dicht tot het zelfstandig werken (slide 16).
 -->
@@ -433,7 +433,7 @@ layout: end
 
 # Wie stopt de waarde in het vakje?
 
-Volgende les: invoer en datatypes
+Volgende les: invoer van de gebruiker en datatypes
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Vandaag stond elke waarde in de code. Volgende les mag de gebruiker iets intypen, en zien we dat tekst en getallen verschillende soorten waarden zijn.
