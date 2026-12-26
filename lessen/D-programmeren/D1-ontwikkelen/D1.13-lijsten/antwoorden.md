@@ -190,6 +190,20 @@ De regel van D1.12 klopt nog steeds: een toekenning aan een naam in een functie 
 
 **i.** (I) Verander je alleen de worp, dan geeft een 7 of 8 een `IndexError`. Verander je alleen de lijst, dan blijven de laatste twee tellers altijd 0.
 
+**j.** (I) De som loopt van 2 tot en met 12, dus er zijn elf tellers en de index is `som - 2`.
+
+```python
+import random
+
+tellers = [0] * 11
+for i in range(6000):
+    som = random.randint(1, 6) + random.randint(1, 6)
+    tellers[som - 2] = tellers[som - 2] + 1
+print(tellers)
+```
+
+De som 7 valt het vaakst. Je kunt 7 op zes manieren gooien (1+6, 2+5, 3+4, 4+3, 5+2, 6+1), en 2 maar op één manier. `[0] * 11` mag ook als elf nullen zijn uitgeschreven.
+
 ## Exit-ticket
 
 1. (R, doel 1) `"b"`. De index telt de stappen vanaf het begin van de lijst. `"a"` staat aan het begin en heeft index 0. Veelgemaakt antwoord: `"a"`, de leerling telt vanaf 1.

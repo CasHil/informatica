@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Veel waarden onder één naam
+# Lijsten
 
-Lijsten
+Dertig cijfers, en je wilt er één zien. Hoe?
 
 <!--
 VOORAF. Les D1.13. Vorige les: wat een functie wel en niet kan zien (D1.12). Volgende les: door een lijst lopen (D1.14).
@@ -102,9 +102,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opvragen: elementen met een index
-- Bepalen: de laatste index met len
-- Voorspellen: de lijst na elke regel
+- Een element opvragen met de index
+- De laatste index vinden met len
+- Voorspellen hoe de lijst verandert
 
 </Stagger>
 
@@ -139,7 +139,13 @@ const stappenI = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: de index zegt hoeveel vakjes je opschuift vanaf het begin van de lijst. Het eerste element is nul stappen ver, dus index 0.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Bij elke regel met haken dezelfde twee vragen: "Hoeveel stappen opzij?" "Wat zit daar?"
+Ik speel de computer, één klik per denkstap:
+Klik 1: "Rechte haken: een lijst. Eén naam, `cijfers`, en een rij van vijf vakjes. Onder elk vakje zet ik hoeveel stappen het van het begin af ligt."
+Klik 2: "`cijfers[0]`: nul stappen opzij, ik blijf bij het begin. Daar zit 7. Daarom begint de index bij 0."
+Klik 3: "`cijfers[3]`: drie stappen opzij. Daar zit 6. Let op: dat is het vierde element."
+Klik 4: "Een gewoon vakje `plek`, met 1 erin."
+Klik 5: "Tussen de haken staat een som. Die reken ik eerst uit: 1 plus 1 is 2. Twee stappen opzij: 8. De index mag een variabele of een som zijn. Dat wilden jullie net."
+Bij elke regel met haken dezelfde twee vragen: "Hoeveel stappen opzij?" "Wat zit daar?"
 Voor klik 2: "Welk vakje is cijfers[0]?" Voor klik 3 zegt de klas het antwoord hardop. Voor klik 5: "Wat rekent de computer eerst uit?"
 Na klik 5: de indexen onder de vakjes zijn 0 1 2 3 4. Dat is precies range(5) van de ophaalvraag (verbinding met D1.8). De klas let op het aantal stappen; een leerling verklaart waarom cijfers[0] het eerste element is.
 Nog niet: negatieve indexen en stukken uit een lijst.
@@ -191,6 +197,11 @@ const stappenL = [
 
 <!--
 UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: len geeft het aantal elementen, en omdat de index bij 0 begint, heeft het laatste element index len - 1.
+Klik 1: "Dezelfde lijst: vijf vakjes."
+Klik 2: "`len` is het Engelse length. De computer telt de vakjes: 5."
+Klik 3: "De index van het laatste vakje is niet 5. De indexen lopen van 0 tot en met 4: altijd één minder dan de lengte."
+Klik 4: "Vier stappen opzij: het laatste vakje, met 9. Dit werkt bij elke lijst."
+Klik 5: "`cijfers[5]`: vijf stappen opzij, en daar is geen vakje. Python stopt met `IndexError: list index out of range`. Kijk dan naar twee dingen: hoe lang is de lijst, en welke index vroeg ik?"
 Voor klik 2: "Wat is de lengte van deze lijst?" Voor klik 3: "En welke index heeft het laatste vakje?" Ik benadruk het verschil: 5 vakjes, maar de laatste index is 4.
 Voor klik 5 voorspellen, hardop: "De lijst heeft vijf elementen. Wat is cijfers[5]?" Veel leerlingen zeggen 9.
 De klas let op de stippellijn en een leerling verklaart waarom Python stopt.
@@ -323,10 +334,10 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3 en 4. Vwo: 4 en 6
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 3, 4a-c. Vwo: 4a-c, 6a-f
+- Twee minuten alleen. Vast? Buur, ik
 - Klaar? Begin aan opdracht 7
+- Thuis havo: 5a-d, 7. Vwo: 5, 6g-h, 7
 
 <Timer :minuten="9" />
 
@@ -349,7 +360,7 @@ Uit D1.12, alleen als de vwo-instructie daar verviel: de vwo-groep komt eerst dr
 
 1. Wat is `letters[1]` hiernaast? Waarom niet "a"?
 2. Een lijst heeft 12 elementen. Welke index heeft het laatste? En index 12?
-3. Wat print het programma hiernaast?
+3. Wat komt er uit `print(rij)`?
 4. Wat snap je nog niet?
 
 </div>

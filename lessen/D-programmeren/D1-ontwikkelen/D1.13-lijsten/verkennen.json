@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "de-index-van-een-lijst",
     "titel": "De index van een lijst",
-    "intro": "Een lijst is één variabele met een rij vakjes. Onder elk vakje staat de index, en die begint bij 0. Klik op **Volgende** en kijk in welk vakje de computer bij elke regel kijkt.",
+    "intro": "Welk vakje hoort bij `cijfers[3]`? Klik op **Start**. Kijk bij elke regel welk vakje oplicht.",
     "begrippen": [
       {
         "term": "Element",
@@ -36,7 +36,7 @@
     "dia": 9,
     "slug": "het-laatste-element",
     "titel": "Het laatste element",
-    "intro": "Met `len` vraag je hoeveel elementen een lijst heeft. De index van het laatste element is één minder dan de lengte. Klik op **Volgende** en kijk wat er gebeurt bij een vakje dat er niet is.",
+    "intro": "Welke index heeft het laatste element? Klik op **Start**. Kijk wat er gebeurt bij een vakje dat ontbreekt.",
     "begrippen": [
       {
         "term": "Index",
@@ -68,7 +68,7 @@
     "dia": 11,
     "slug": "een-lijstvakje-overschrijven",
     "titel": "Een lijstvakje overschrijven",
-    "intro": "Je kunt één element van een lijst een nieuwe waarde geven: links van het `=` de lijst met de index, rechts de nieuwe waarde. Klik op **Volgende** en kijk welke vakjes oplichten.",
+    "intro": "Wat gebeurt er met de oude waarde in een vakje? Klik op **Start** en kijk welke vakjes veranderen.",
     "begrippen": [
       {
         "term": "Element",
@@ -100,7 +100,7 @@
     "dia": 12,
     "slug": "elementen-toevoegen",
     "titel": "Elementen toevoegen met append",
-    "intro": "Een lijst mag leeg beginnen en groeien. Met `append` zet je er steeds een waarde achteraan bij. Klik op **Volgende** en kijk hoe de lijst groeit.",
+    "intro": "Hoe groeit een lege lijst? Klik op **Start** en kijk waar elk nieuw vakje komt.",
     "begrippen": [
       {
         "term": "Lege lijst",

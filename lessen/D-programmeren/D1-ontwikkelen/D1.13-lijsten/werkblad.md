@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert veel waarden onder één naam bewaren en er precies één opvragen.
+
 ## Opdracht 1: het cijfer met dat nummer
 
 Doe deze opdracht met je buur. Een docent bewaart vijf cijfers. Het programma vraagt welk cijfer je wilt zien.
@@ -290,3 +292,27 @@ print(tellers)
 **i.** (vwo) Wat gebeurt er als je er maar één verandert?
 
 ..............................................................................
+
+**j.** (extra) Gooi 6000 keer met twee dobbelstenen en turf de som van de twee. Welke som valt het vaakst? Leg uit waarom.
+
+..............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat doet je programma als `nummer` gelijk is aan 1? Dat kan met `if`.
+- **Opdracht 1, hint 2.** Begin met `if nummer == 1:` en daaronder `print(cijfer1)`. De volgende keuze begint met `elif`.
+- **Opdracht 2, hint 1.** Teken de vakjes en zet de index eronder. Begin bij 0.
+- **Opdracht 2, hint 2.** Staat er een som tussen haakjes? Reken die eerst uit met de lijst van dat moment.
+- **Opdracht 3, hint 1.** Schrijf boven elke dag zijn index. De eerste krijgt 0.
+- **Opdracht 3, hint 2.** Bij d: reken eerst `len(dagen)` uit en haal daar 1 van af.
+- **Opdracht 4, hint 1.** Bij c: welke index heeft het eerste element? En hoe vind je de laatste met `len`?
+- **Opdracht 4, hint 2.** Bij d: bewaar het antwoord van `int(input(...))` in `aantal`. Waar gebruik je dat?
+- **Opdracht 5, hint 1.** Vergelijk het nummer dat je typt met de index die je nodig hebt.
+- **Opdracht 5, hint 2.** Bij d: welke nummers zijn goed? Schrijf de kleinste en de grootste op.
+- **Opdracht 6, hint 1.** Teken een naam als een kaartje met een lijntje naar de vakjes.
+- **Opdracht 6, hint 2.** Na `q = p` hangen er twee kaartjes aan dezelfde rij vakjes.
+- **Opdracht 7, hint 1.** Reken eerst `worp - 1` uit. Dat is de index die verandert.
+- **Opdracht 7, hint 2.** Bij j: welke sommen kun je met twee dobbelstenen gooien? Zoveel vakjes heb je nodig.
+- **Opdracht 7, hint 3.** De kleinste som is 2 en die hoort in vakje 0.
