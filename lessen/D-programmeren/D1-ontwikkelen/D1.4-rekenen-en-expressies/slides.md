@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Rekenen met Python
+# Rekenen in Python
 
-Rekenen en expressies
+Rekent Python net als jij?
 
 <!--
 VOORAF. Les D1.4. Vorige les: invoer en datatypes (D1.3). Volgende les: keuzes maken met if en else (D1.5).
@@ -107,9 +107,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: uitkomst en type van een som
-- Uitrekenen: elke stap op een nieuwe regel
-- Verdelen: hele keren en rest
+- Uitkomst en type van een som voorspellen
+- Een som stap voor stap uitrekenen
+- Verdelen in hele keren en een rest
 
 </Stagger>
 
@@ -142,7 +142,7 @@ Heeft minder dan 80% het goed, doe het dan nog een keer met een balk op het bord
 clicks: 4
 ---
 
-# Wat komt eruit? Voorspel eerst
+# Wat komt eruit? Schrijf het op
 
 <Voorspel :rijen="[
   { code: '7 / 2', uit: '3.5', bij: 'gewoon delen' },
@@ -190,9 +190,11 @@ clicks: 4
 <!--
 UITLEG stap 3 en CONTROLE 3 (0:19 tot 0:22). Eén nieuw idee: Python rekent niet van links naar rechts, maar in een vaste volgorde.
 Eerst kiezen op het wisbordje: 20 of 14? Tegelijk omhoog. Ik turf. Ik zeg waar de klas op let: welk stuk oplicht. Een leerling verklaart waarom dat stuk eerst aan de beurt is. Ik loop de som stap voor stap na en noem elke tussenwaarde hardop.
-Klik 1: het stuk dat eerst aan de beurt is, licht op. "Welk stuk rekent Python eerst uit?" 3 * 4, want keer gaat voor plus.
-Klik 2: het stuk is vervangen door zijn uitkomst. De som is korter geworden: 2 + 12.
-Klik 3 en 4: nog één som over, 14.
+Elke stap is twee klikken: eerst licht het stuk op dat aan de beurt is, dan komt de kortere som eronder.
+Klik 1: "Ik zoek het sterkste teken. Keer is sterker dan plus, dus 3 keer 4 is eerst."
+Klik 2: "3 keer 4 is 12. Ik schrijf de som opnieuw op, met 12 op die plek."
+Klik 3: "Nog één teken over, de plus."
+Klik 4: "2 plus 12 is 14. Wie 20 had, rekende van links naar rechts. Python doet dat niet."
 Dit kennen ze van wiskunde. Python houdt zich aan dezelfde afspraak.
 -->
 
@@ -205,7 +207,7 @@ Dit kennen ze van wiskunde. Python houdt zich aan dezelfde afspraak.
 3. Keer en delen `*` `/` `//` `%`
 4. Plus en min `+` `-`
 
-Even sterk? Dan van links naar rechts.
+Keer en delen zijn even sterk, plus en min ook. Dan van links naar rechts.
 
 <!--
 UITLEG stap 3, de regel (0:22 tot 0:23). De regel van net, nu compleet. Dit is dezelfde volgorde als bij wiskunde.
@@ -222,9 +224,12 @@ clicks: 6
 <Uitrekenen expressie="7 + 8 + 6 / 3" />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:25). Eén klik per denkstap. De zinnen staan in het lesplan.
+VOORDOEN, hardop denken (0:23 tot 0:25). Eén klik per denkstap.
+Voor klik 1: "Iedereen schrijft eerst de uitkomst op. Wie klaar is, schrijft de som zo op dat er wel 7.0 uitkomt."
 Ik zeg bij elke stap dezelfde twee zinnen: "Welk teken is het sterkst?" en "Wat komt ervoor in de plaats?"
-Na klik 6 staat er 17.0. "Kan het gemiddelde van 7, 8 en 6 een 17 zijn?" Nee. Python deed precies wat er stond: alleen de 6 is door 3 gedeeld.
+Klik 1 en 2: "Delen gaat voor plus: 6 gedeeld door 3 is 2.0. Met een punt, want delen geeft altijd een kommagetal."
+Klik 3 en 4: "Twee plussen, even sterk: van links naar rechts. 7 plus 8 is 15."
+Klik 5 en 6: "15 plus 2.0 is 17.0. Kan het gemiddelde van een 7, een 8 en een 6 een 17 zijn? Nee. Alleen de 6 is door 3 gedeeld."
 "Wat moet er anders?" Laat een leerling het zeggen: eerst alles optellen, dan pas delen.
 -->
 
@@ -238,9 +243,9 @@ clicks: 6
 
 <!--
 VOORDOEN, hardop denken (0:25 tot 0:27). Dezelfde som met haakjes. Vanaf klik 3 zegt de klas de twee zinnen mee.
-Haakjes gaan voor alles. Binnen de haakjes gelden de gewone regels: hier twee keer plus, dus van links naar rechts.
-Klik 4: de haakjes verdwijnen zodra er nog maar één getal tussen staat.
-Klik 6: 7.0. Een kommagetal, want er is gedeeld met /.
+Klik 1 tot 4: "Haakjes gaan voor alles. Binnen de haakjes van links naar rechts: 15, dan 21." De haakjes verdwijnen zodra er nog maar één getal tussen staat.
+Klik 5 en 6: "21 gedeeld door 3 is 7.0. Dezelfde getallen, een andere volgorde. Met haakjes bepaal ik de volgorde."
+Ik zeg erbij: "Twijfel je, zet dan haakjes. Te veel haakjes is nooit fout."
 -->
 
 ---
@@ -309,13 +314,13 @@ Heeft minder dan 80% het goed, doe dan 1d samen op het bord en laat daarna pas z
 # Nu jij: werk verder op het werkblad
 
 - Havo: 2, 3 en 4
-- Vwo: 3, 4 en 5a
+- Vwo: 4, 5a en 5b
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7 of 5e. Thuis: 6.
+Klaar? Opdracht 7 of 5e. Thuis havo: 4 afmaken en 6. Thuis vwo: 5c, 5d en 6.
 
 </div>
 
@@ -324,10 +329,10 @@ Klaar? Opdracht 7 of 5e. Thuis: 6.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 5e).
-Wie bij controle 4 of 6 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
-Opdracht 3 is op de computer: het programma van de filmmarathon. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Na de eerste twee minuten ga ik naar wie controle 4 of 6 fout had: samen doen we opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Opdracht 3 en 5b zijn op de computer.
 Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
-Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b tot en met 5d. Opdracht 6 is voor iedereen. Opdracht 7 en 5e zijn extra.
+Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5c en 5d. Opdracht 6 is voor iedereen. Opdracht 7 en 5e zijn extra.
 -->
 
 ---
@@ -354,5 +359,5 @@ layout: end
 Volgende les: if en else
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.5. Je programma kan nu vragen en rekenen, maar doet altijd hetzelfde. Volgende les laat je het kiezen: is het getal even of oneven? Daar heb je de rest van vandaag voor nodig.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.5. Je programma kan nu vragen en rekenen, maar doet altijd hetzelfde. Volgende les laat je het kiezen: is het getal even of oneven? Daar heb je de rest van vandaag voor nodig.
 -->
