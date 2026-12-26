@@ -158,6 +158,10 @@ clicks: 1
 
 # Wat geeft `boek["auteurs"][1]`?
 
+```python
+"auteurs": ["Tim Aarts", "Lisa Mol"]
+```
+
 <Keuze :opties="['Lisa Mol', 'Tim Aarts', 'Noor', 'Een foutmelding']" :goed="0" />
 
 <!--
@@ -188,7 +192,7 @@ UITLEG stap 2 (0:17 tot 0:20). Eén idee: een vakje kan ontbreken, dus vraag je 
 Klik 1: "Eerst vragen: heeft dit document het vakje paginas? Dat is de in uit D1.16."
 Klik 2: "Alleen dan tel ik op. Sterrenkijken heeft geen paginas, dus dat boek wordt overgeslagen."
 Ik loop de lus regel voor regel na en zeg de waarden hardop: "boek is nu Het stille meer, totaal wordt 0 plus 312."
-Ik vraag de klas: "Wat komt er uit?" 312 plus 240 is 552. Dat is ook het antwoord bij controle 2.
+Ik vraag de klas: "Wat komt er uit?" 312 plus 240 is 552.
 .get() en try komen er niet bij, want die staan niet in het kernprogramma.
 -->
 
@@ -321,7 +325,7 @@ Schrijf bij elke vraag T (tabel), D (document) of G (graaf).
 <Voorspel :breed="430" :rijen="[
   { code: 'Boeken boven 300 pagina\'s', uit: 'tabel', bij: 'veel gelijke rijen' },
   { code: 'Alles over één boek', uit: 'document', bij: 'alles bij elkaar' },
-  { code: 'Wie kent wie via via?', uit: 'graaf', bij: 'lijnen volgen' },
+  { code: 'Wie kent wie via vrienden van vrienden?', uit: 'graaf', bij: 'lijnen volgen' },
 ]" />
 
 </div>
@@ -383,19 +387,17 @@ Huiswerk: havo opdracht 2h, 3d en 5a tot en met 5d; vwo opdracht 3d, 4c, 4d en 5
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf Sterrenkijken op als document: e-boek van Eva Lind, 4,2 MB, 2022
-2. Schrijf de vriendengraaf op als dictionary van lijsten
-3. Welke vorm past bij "wie kent wie via via"? Waarom?
-4. Wat snap je nog niet helemaal?
+1. Schrijf de vriendengraaf op als dictionary van lijsten
+2. Welke vorm past bij "wie kent wie via vrienden van vrienden"? Waarom?
+3. Wat snap je nog niet helemaal?
 
-Bij vraag 2: Sam kent Noor en Daan. Noor kent ook Yara.
+Bij vraag 1: Sam kent Noor en Daan. Noor kent ook Yara.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Vraag 1 (doel 1): {"titel": "Sterrenkijken", "soort": "e-boek", "auteurs": ["Eva Lind"], "bestandsgrootte_mb": 4.2, "jaar": 2022}. Let op: geen vakje paginas.
-Vraag 2 (doel 1): {"Sam": ["Noor", "Daan"], "Noor": ["Sam", "Yara"], "Daan": ["Sam"], "Yara": ["Noor"]}. Wie de lijnen maar één kant op schrijft, mist de lijn in de andere richting.
-Vraag 3 (doel 3): de graaf, want de verbindingen zijn het gegeven en je volgt lijnen.
-Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan begin ik H2.2 met één extra voorbeeld van een lijnenvraag.
+Vraag 1 (doel 1): {"Sam": ["Noor", "Daan"], "Noor": ["Sam", "Yara"], "Daan": ["Sam"], "Yara": ["Noor"]}. Wie de lijnen maar één kant op schrijft, mist de lijn in de andere richting.
+Vraag 2 (doel 3): de graaf, want de verbindingen zijn het gegeven en je volgt lijnen.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan begin ik H2.2 met één extra voorbeeld van een lijnenvraag.
 -->
 
 ---

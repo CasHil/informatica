@@ -141,11 +141,10 @@ Na opdracht 5b staat ook *Tijd voor thee* in `boeken.json`: *Het stille meer* 4.
 
 **a.** Eigen antwoord. Controleer op een lijst, een lijst met dictionaries, aanhalingstekens en komma's. De klasgenoot controleert de vijf uitkomsten.
 
-**b.** Een goed antwoord noemt een vraag die veel documenten tegelijk nodig heeft. Twee voorbeelden: "Hoeveel afleveringen zijn er per jaar?" past beter bij een tabel, want je telt veel gelijke rijen. "Welke spelers hebben via via samen gespeeld?" past beter bij een graaf, want je volgt lijnen.
+**b.** Een goed antwoord noemt een vraag die veel documenten tegelijk nodig heeft. Twee voorbeelden: "Hoeveel afleveringen zijn er per jaar?" past beter bij een tabel, want je telt veel gelijke rijen. "Welke spelers hebben via andere spelers samen gespeeld?" past beter bij een graaf, want je volgt lijnen.
 
 ## Exit-ticket
 
-1. Doel 1. `{"titel": "Sterrenkijken", "soort": "e-boek", "auteurs": ["Eva Lind"], "bestandsgrootte_mb": 4.2, "jaar": 2022}`. Geen vakje `paginas`. Streng nakijken op: `auteurs` als lijst. Reviews mogen erbij, maar hoeven niet. Veelgemaakte fouten: `auteurs` als tekst zonder blokhaken, en `paginas` toch erbij zetten of op 0 laten staan.
-2. Doel 1. `{"Sam": ["Noor", "Daan"], "Noor": ["Sam", "Yara"], "Daan": ["Sam"], "Yara": ["Noor"]}`. Elke vriendschap bij beide kanten. Veelgemaakte fouten: de lijnen maar één kant op opschrijven (Sam kent Noor, maar Noor kent Sam niet), of Yara als sleutel vergeten.
-3. Doel 3. De **graaf**: de verbindingen zijn het gegeven en je volgt lijnen, ook als je het aantal stappen niet kent. Veelgemaakte fouten: "tabel, want je kunt koppelen" (het kan, maar het kost per stap een koppeling) en "document, want het ook kan".
-4. Eigen antwoord. Gebruik de antwoorden voor de start van H2.2.
+1. Doel 1. `{"Sam": ["Noor", "Daan"], "Noor": ["Sam", "Yara"], "Daan": ["Sam"], "Yara": ["Noor"]}`. Elke vriendschap bij beide kanten. Veelgemaakte fouten: de lijnen maar één kant op opschrijven (Sam kent Noor, maar Noor kent Sam niet), of Yara als sleutel vergeten.
+2. Doel 3. De **graaf**: de verbindingen zijn het gegeven en je volgt lijnen, ook als je het aantal stappen niet kent. Veelgemaakte fouten: "tabel, want je kunt koppelen" (het kan, maar het kost per stap een koppeling) en "document, want het ook kan".
+3. Eigen antwoord. Gebruik de antwoorden voor de start van H2.2.

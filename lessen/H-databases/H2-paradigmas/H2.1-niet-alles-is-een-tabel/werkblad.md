@@ -88,6 +88,8 @@ vrienden = {
 }
 ```
 
+Niet elke lijn werkt twee kanten op. Volgt Kim op een app Bo, maar Bo niet Kim? Dan staat Bo bij Kim, en Kim niet bij Bo: `{"Kim": ["Bo"], "Bo": []}`.
+
 **b.** Vul de tabel in. Een stap is één vriendenlijn. Schrijf bij pad de namen onder elkaar met pijlen, bijvoorbeeld Noor → Yara → Milan.
 
 | van | naar | aantal stappen | pad |
@@ -143,10 +145,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** De eerste regel van b is `"auteurs": ["Mira Vos"],`.
 - **Opdracht 2, hint 1.** Waar begint Python te tellen in een lijst?
 - **Opdracht 2, hint 2.** Bij c: pak eerst `film["beoordelingen"][1]`. Zoek daarin het vakje `kijker`.
-- **Opdracht 2, hint 3.** Bij h: kijk naar de `if` in f. Daarmee vraag je of een vakje bestaat.
-- **Opdracht 3, hint 1.** Bij a: welke lezers hebben nog geen eigen regel in de dictionary?
+- **Opdracht 2, hint 3.** Bij h: kijk naar de vraag bij f. Daarmee vraag je of een vakje bestaat.
+- **Opdracht 3, hint 1.** Bij a: loop de vier vriendschappen langs. Staat elke vriendschap bij allebei de lezers?
 - **Opdracht 3, hint 2.** Bij c: schrijf eerst op wie de vrienden van Yara zijn. Kijk dan wat zij lazen.
 - **Opdracht 4, hint 1.** Vraag je af: lijken de dingen op elkaar, of gaat het om wie met wie verbonden is?
 - **Opdracht 5, hint 1.** Krijg je `JSONDecodeError`? Kijk naar de komma's rond je nieuwe boek.
-- **Opdracht 5, hint 2.** Bij d: loop met `for` door `boeken`. Kijk per boek of `auteur` in `boek["auteurs"]` staat.
+- **Opdracht 5, hint 2.** Bij d: loop met `for` door `boeken`. In welk vakje van een boek staan de namen van de auteurs?
+- **Opdracht 5, hint 3.** Begin met `def boeken_van(auteur, boeken):` en `titels = []`. Eindig met `return titels`.
 - **Opdracht 6, hint 1.** Bij b: denk aan een vraag die iets over al je items tegelijk wil weten.

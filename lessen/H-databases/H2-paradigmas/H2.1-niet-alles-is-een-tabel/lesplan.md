@@ -24,7 +24,7 @@ Er is geen echte documentdatabase of graafdatabase: alles blijft Python en papie
 
 Aan het eind van deze les kan de leerling:
 
-1. gegevens als document (een dictionary met lijsten en dictionaries erin) en als graaf (een dictionary van lijsten) **opschrijven** (toepassen). Je laat het zien door *Sterrenkijken* als document en een vriendengraaf als dictionary van lijsten op te schrijven;
+1. gegevens als document (een dictionary met lijsten en dictionaries erin) en als graaf (een dictionary van lijsten) **opschrijven** (toepassen). Je laat het zien door *Tijd voor thee* als document en een vriendengraaf als dictionary van lijsten op te schrijven;
 2. **voorspellen** wat een uitdrukking op een document oplevert, ook als een vakje ontbreekt (toepassen). Je laat het zien door de uitkomst of de foutmelding op het wisbordje te schrijven;
 3. bij een vraag de vorm die het best past (tabel, document of graaf) **kiezen** en zeggen waarom (analyseren). Je laat het zien door op het exit-ticket de vorm te noemen met een reden.
 
@@ -114,15 +114,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 16 | Tabel, document of graaf, bij drie vragen | T, D, G | 3 | Slide 5 en 12 nog een keer |
 | 5 | 17 | Schrijf *Tijd voor thee* als document | Een dictionary met titel, soort, `auteurs` als lijst, `paginas`, `jaar` en `reviews` als lijst met één dictionary | 1 | Opdracht 2 samen, vóór het zelfstandig werken |
 
-Wat een fout antwoord betekent:
-
-- Moment 1b, nee: de leerling denkt dat elk document dezelfde vakjes moet hebben. Moment 2b, ja: de leerling ziet een vakje voor een kolom. Moment 3b, omgekeerd: de leerling houdt de tekening voor de lijn.
-- Moment 1, B: telt vanaf 1. C: pakt de reviews. D: denkt dat index 1 niet bestaat.
-- Moment 2, A: denkt dat de lus zelf weet welk vakje er is. C: denkt dat een ontbrekend vakje 0 is. D: denkt dat Python de fout zelf vermijdt.
-- Moment 3, A: stopt na de eerste dictionary. B: leest `gelezen["Lotte"]`. D: ziet niet dat "Milan" een sleutel is in `gelezen`.
-- Moment 4: D bij vraag 1 of T bij vraag 3 "omdat het ook kan". Zeg: "Het gaat om de vorm die het makkelijkst past, niet om de enige die het kan."
-- Moment 5: een auteur zonder blokhaken, of `reviews` als losse dictionary. Zeg: "Een boek kan meer auteurs en reviews krijgen. Een lijst past bij allebei."
-
 **Slide 17, 4 minuten: werkblad opdracht 1, en controle 5.**
 
 1. Schrijf samen de eerste twee vakjes en zeg hardop: "Titel is tekst, dus aanhalingstekens."
@@ -154,14 +145,13 @@ Wie bij controle 3, 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijde
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten.** Vier vragen op een briefje met naam:
+**Slide 19, 3 minuten.** Drie vragen op een briefje met naam:
 
-1. Schrijf *Sterrenkijken* op als document. (doel 1)
-2. Schrijf de vriendengraaf op als dictionary van lijsten: Sam kent Noor en Daan, Noor kent ook Yara. (doel 1)
-3. Welke vorm past bij "wie kent wie via via"? Waarom? (doel 3; de graaf)
-4. Wat snap je nog niet helemaal?
+1. Schrijf de vriendengraaf op als dictionary van lijsten: Sam kent Noor en Daan, Noor kent ook Yara. (doel 1)
+2. Welke vorm past bij "wie kent wie via vrienden van vrienden"? Waarom? (doel 3; de graaf)
+3. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1 goed … %, `auteurs` zonder lijst … %. Vraag 2 goed … %, lijn maar één kant op … %. Vraag 3: graaf … %, tabel … %, document … %. Heeft minder dan 80% vraag 3 goed, begin H2.2 dan met één extra voorbeeld van een vraag over lijnen.
+Na de les: vraag 1 goed … %, lijn maar één kant op … %. Vraag 2: graaf … %, tabel … %, document … %. Heeft minder dan 80% vraag 2 goed, begin H2.2 dan met één extra voorbeeld van een vraag over lijnen.
 
 **Slide 20, 1 minuut.** Geef H2.2 één vraag mee: "Eva Lind verandert haar naam. In de tabel pas je één rij aan. En in de documenten?"
 
@@ -189,4 +179,5 @@ Na de les: vraag 1 goed … %, `auteurs` zonder lijst … %. Vraag 2 goed … %,
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 17: het verklapt de ontdekking.
 - Slide 5 en 12 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, kladpapier of kaartjes (drie per tweetal), briefjes voor het exit-ticket.
+- Naamstokjes om beurten te geven.
 - Voor opdracht 5 (huiswerk): `leesclub.py` en `boeken.json` uit deze map, samen in één map, en Python 3.11 of nieuwer. `KeyError: 'paginas'` is in elke versie van Python 3 gelijk; de tekst van een `JSONDecodeError` (een vergeten komma bij 5b) verschilt per versie.
