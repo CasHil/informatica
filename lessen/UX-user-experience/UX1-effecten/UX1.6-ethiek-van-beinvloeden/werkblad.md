@@ -2,13 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je beoordeelt of een ontwerp je eerlijk beïnvloedt, en je maakt het eerlijker.
+
 > **De drie toetsen.** Je toetst een ontwerp dat je iets laat denken, doen of voelen. 1. **Hardop:** werkt het nog als de maker het hardop zegt? 2. **Mijn doel:** helpt het mij iets te halen wat ik zelf wil? 3. **Uitweg:** is nee zeggen even makkelijk als ja?
 
 > **Het oordeel.** Zakt er geen toets, dan overtuigt het ontwerp. Zakt er één, dan moet je voor en tegen wegen. Weegt die ene toets heel zwaar, dan kan het toch manipuleren zijn. Zakken er twee of drie, dan manipuleert het ontwerp.
 
 ## Opdracht 1: Doe de hardoptoets
 
-**a.** Schrijf bij elk ontwerp **J** (het werkt nog als de maker het hardop zegt) of **N** (het werkt niet meer). Doe dat voordat de klas het antwoord ziet.
+**a.** Je schreef op een blaadje bij elk ontwerp **J** (het werkt nog als de maker het hardop zegt) of **N** (het werkt niet meer). Neem dat over.
 
 | app | ontwerp | J of N |
 | --- | --- | --- |
@@ -71,7 +73,7 @@ Ontwerp het opzeggen bij Strandbad+ (opdracht 3c) opnieuw, zo dat de maker zijn 
 
 Dommel Slot staat standaard aan. Om 23:00 sluit het de rest van je telefoon tot 6:00. Je zet het slot overdag uit met één tik in de instellingen. Bij het installeren staat een scherm: "Dommel Slot is aan. Voor je eigen bestwil."
 
-**a.** Toets Dommel Slot met de drie toetsen. Leg uit welke toets het lastigst is.
+**a.** Toets Dommel Slot met de drie toetsen. Verander daarna één ding, zodat alle drie slagen. Leg uit waarom.
 
 .....................................................................................................................
 
@@ -88,3 +90,29 @@ lens 2: ........................................................................
 ## Opdracht 6: Toets een app die je gebruikt (huiswerk)
 
 Kies een app die je elke dag gebruikt en een ontwerpkeuze erin, zoals een melding, een teller, een knop of een standaardinstelling. Toets die keuze met de drie toetsen. Schrijf het oordeel op en het effect dat de keuze zoekt: denken, doen of voelen. Je levert dit niet in, maar neemt het mee naar de volgende les.
+
+...................................................................................................................
+
+## Opdracht 7: drie vinkjes en toch fout? (extra)
+
+Bestaat er een ontwerp dat alle drie de toetsen haalt en toch manipuleert?
+
+**a.** Bedenk een ontwerp dat zo dicht mogelijk bij zo'n geval komt. ..............................................................
+
+**b.** Zeg welke toets je zou toevoegen of scherper zou maken, en waarom.
+
+...................................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Stel je voor dat de maker naast je staat. Doe je dan nog hetzelfde?
+- **Opdracht 2, hint 1.** Zeg eerst hardop wat de maker met de tekst bij Nee wil.
+- **Opdracht 2, hint 2.** Bij c: wat moet Klikkoop houden, en wat moet de klant kunnen?
+- **Opdracht 3, hint 1.** Begin bij toets 3: hoe zeg je hier nee?
+- **Opdracht 3, hint 2.** Vraag bij b: wie heeft de reeks bedacht, en wat wilde jij?
+- **Opdracht 4, hint 1.** Hoe makkelijk was aanmelden? Vergelijk dat met weggaan.
+- **Opdracht 5, hint 1.** Wie kiest het tijdstip van 23:00?
+- **Opdracht 6, hint 1.** Kies iets kleins, zoals een rood bolletje, en doe de toetsen in volgorde.
+- **Opdracht 7, hint 1.** Kijk welke vraag geen van de drie toetsen stelt.

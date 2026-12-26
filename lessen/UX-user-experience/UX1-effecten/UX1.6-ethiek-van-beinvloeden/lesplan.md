@@ -39,7 +39,7 @@ Vaste woorden: **beïnvloeden**, **overtuigen** (beïnvloeden dat je ziet en kun
 | Tijd | Fase | Slide | Wat jij doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis | 2 | Ophaalvraag uit F3.3 | Schrijft een letter op het wisbordje |
-| 0:03 | Ontdekken | 3, 4 | Klikt vijf ontwerpen, vraagt eerst J of N | Schrijft J of N (opdracht 1) |
+| 0:03 | Ontdekken | 3, 4 | Klikt vijf ontwerpen, vraagt eerst J of N | Schrijft J of N op een blaadje |
 | 0:11 | Naam geven | 5 | Zegt de ontdekking in één zin | Zegt hem mee |
 | 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg en controle 1, 2 en 3 | 7 tot 12 | Toets 1, toets 2, toets 3 en het oordeel | Schrijft een letter na elke toets |
@@ -71,8 +71,8 @@ Vaste woorden: **beïnvloeden**, **overtuigen** (beïnvloeden dat je ziet en kun
 
 **Slide 3 tot en met 5, 9 minuten.** Zeg tot slide 5 de woorden overtuigen en manipuleren niet.
 
-1. Slide 3: zeg "Stel dat de maker hardop zegt wat hij met dit ontwerp wil. Werkt het dan nog? Schrijf J of N bij opdracht 1."
-2. Slide 4: elk ontwerp heeft twee klikken: eerst het scherm, dan wat de maker zegt. Laat vóór de tweede klik de bordjes opsteken en vraag wie anders dacht en waarom.
+1. Slide 3: zeg "Stel dat de maker hardop zegt wat hij met dit ontwerp wil. Werkt het dan nog? Schrijf J of N op je blaadje."
+2. Slide 4: elk ontwerp heeft twee klikken: eerst het scherm, dan wat de maker zegt. Laat vóór de tweede klik de duimen opsteken en vraag wie anders dacht en waarom.
 3. Na het vijfde ontwerp vraag je: "Wat hebben de ontwerpen gemeen die niet meer werken?" De klas zegt zelf: ze werken alleen als je het niet merkt.
 4. Slide 5: "Overtuigen werkt als je het ziet. Manipuleren werkt omdat je het niet ziet."
 
@@ -86,13 +86,7 @@ Noem bij elk ontwerp in één zin het effect uit UX1.2. De teller stuurt wat je 
 
 **Slide 13, 5 minuten.** Fitrun heeft een proefweek die na 7 dagen vanzelf een abonnement van 9,99 per maand wordt. Opzeggen kan alleen in de winkel in Utrecht. Je zegt steeds dezelfde drie zinnen: "Ik zeg het hardop. Ik vraag wat de gebruiker wil. Ik kijk naar de uitgang."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zeg het hardop: 'We rekenen erop dat je vergeet op te zeggen.' Dan zet je een herinnering, dus het werkt niet meer. Toets 1 zakt." |
-| 2 | "Wat wil de gebruiker? Gratis proberen. Dat helpt mij. Toets 2 slaagt." |
-| 3 | "Aanmelden kostte één tik, opzeggen kan alleen in de winkel in Utrecht. Toets 3 zakt." |
-| 4 | "Twee toetsen zakken: manipuleren. Het doel van de maker, abonnees krijgen, is niet fout. De methode is het probleem." |
-| 5 | "Ik houd het doel: een melding op dag 6 met de prijs, en opzeggen kost één tik. Nu slagen toets 1 en 3." |
+De zinnen per klik staan in de notities.
 
 Laat de klas vanaf klik 3 de drie zinnen meezeggen. Zeg eerlijk dat de maker waarschijnlijk minder abonnees krijgt; hoeveel, meet je in UX2.6. Een herontwerp is niet minder doen, maar hetzelfde doel op een open manier.
 
@@ -110,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4b | 14 | "De pop-up weghalen": is dat een herontwerp van Klikkoop? (ja of nee) | Nee (het doel van de maker valt weg) | 2 | Zeg: "Wat wil Klikkoop dan nog?" en laat de zin opnieuw schrijven |
 | 5 | 16 | Dommel Slot staat standaard aan. Welke toets is het lastigst? | A (toets 2: wie bepaalt wat goed is voor jou?) | 3 | Slide 15; vraag "Wie heeft dat besloten?" |
 
-**Slide 14, 6 minuten.** Dit is opdracht 2. Klikkoop toont bij het weggaan: "Wacht! Wil je 10% korting?", met de knoppen "Ja, geef korting" en "Nee, ik hou niet van korting".
+**Slide 14, 6 minuten.** Deel het werkblad uit; iedereen neemt de J's en N's over bij opdracht 1. Daarna opdracht 2. Klikkoop toont bij het weggaan: "Wacht! Wil je 10% korting?", met de knoppen "Ja, geef korting" en "Nee, ik hou niet van korting".
 
 1. Klik 1, jij doet het voor: toets 1 zakt ("ik laat je dom voelen als je nee zegt"), toets 2 slaagt.
 2. Klik 2, samen: nee zeggen kost schaamte, dus toets 3 zakt. Twee toetsen zakken: manipuleren.
@@ -134,9 +128,9 @@ Laat na moment 5 elke hoek van de klas één lens uit F3.3 nemen en vraag wat di
 
 Zeg:
 
-1. "Maak eerst opdracht 2c af. Basis: opdracht 3a tot en met 3d en 4. Verdieping: opdracht 3b tot en met 3d en 5."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
-3. "Klaar? Begin aan opdracht 6."
+1. "Maak eerst opdracht 2c af. Basis: opdracht 3a tot en met 3d en 4. Verdieping: opdracht 3b tot en met 3d, 5a en 5b."
+2. "De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik."
+3. "Klaar? Doe opdracht 7. Thuis: basis 5a en 6, verdieping 4, 5c en 6."
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
@@ -146,6 +140,7 @@ Zeg:
 | 5a, 5b | Dommel Slot toetsen en wegen met twee lenzen | thuis (5a) | in de les | 4 |
 | 5c | Zelf kiezen als ontwerper | niet nodig | thuis | 3 |
 | 6 | Een app die je zelf gebruikt | thuis | thuis | 6 |
+| 7 | Een ontwerp met drie vinkjes dat toch fout is | extra | extra | 5 |
 
 Huiswerk: basis ongeveer 8 minuten, verdieping ongeveer 12 minuten.
 
@@ -170,7 +165,7 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 
 - **Basisroute:** opdracht 3 en 4. De leerling toetst drie ontwerpen en verantwoordt een herontwerp in drie zinnen (doel 1 en 2).
 - **Verdiepingsroute:** opdracht 3b tot en met 3d en opdracht 5: Dommel Slot langs twee lenzen (doel 3). Opdracht 4 en 5c zijn huiswerk.
-- **Snel klaar:** begin aan opdracht 6.
+- **Snel klaar:** opdracht 7.
 - **Meer steun:** doe opdracht 2 samen op het bord. Geef de drie zinnen van slide 13 mee op een kaartje.
 
 ## Misconcepties
@@ -188,7 +183,9 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 ## Materiaal
 
 - De [dia's](slides.md).
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 14: het kader verklapt anders toets 1.
+- Een leeg blaadje per leerling voor slide 3 en 4.
+- Huiswerk kan zonder computer. Wie geen app heeft voor opdracht 6, toetst een scherm van een kaartautomaat.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Er zijn geen echte merken of personen gebruikt.
