@@ -347,7 +347,7 @@ layout: end
 
 # Twee knoppen. Wat als het er duizend zijn?
 
-Volgende les: een neuraal netwerk van binnen
+Volgende les: hoe een neuraal netwerk werkt
 
 <!--
 AFSLUITING (0:49). Vooruitblik op I2.3: een lijn heeft twee knoppen. Een neuraal netwerk heeft er veel meer, en dezelfde gedachte: draai aan de knoppen tot de fout klein is. Hoe ziet zo'n netwerk eruit van binnen? Daar gaat de volgende les over.
