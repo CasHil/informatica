@@ -10,6 +10,7 @@ Naam: ............................................  Klas: ..............
 >
 > - Met `for` loop je **door een lijst**: elk element komt één keer langs, van voor naar achter.
 > - De **lusvariabele** krijgt elke ronde het volgende element. Het is een los vakje: geef je de lusvariabele een nieuwe waarde, dan verandert de lijst niet.
+> - Komt Python bij `return`, dan stopt de functie meteen, ook midden in een lus.
 > - Wat je wilt weten, houd je bij in een vakje dat je **vóór de lus** klaarzet. Het antwoord print je **na de lus**.
 >
 > ```python
