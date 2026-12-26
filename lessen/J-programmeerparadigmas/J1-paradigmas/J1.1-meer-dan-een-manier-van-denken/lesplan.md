@@ -86,19 +86,9 @@ Zo merken ze dat precies zeggen hoe moeilijk is: een onduidelijke stap loopt vas
 
 **Slide 9, 5 minuten.** Eén klik per denkstap, met de lijst `[14, 9, 21, 6, 17, 11]`. Rechts staan de vakjes `prijzen`, `laagste` en `prijs`.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst maakt Python het vakje `prijzen` met de hele lijst." |
-| 2 | "De eerste prijs is voorlopig de laagste: `laagste` krijgt 14." |
-| 3 | "`prijs` is 14. Lager dan 14? Nee. Er verandert niets." |
-| 4 | "`prijs` is 9. Lager dan 14? Ja. `laagste` wordt 9." |
-| 5 | "21: niet lager. Het vakje blijft 9." |
-| 6 | "6: lager dan 9. `laagste` wordt 6." |
-| 7 | "17: niet lager. Blijft 6." |
-| 8 | "11: niet lager. Blijft 6." |
-| 9 | "De lus is klaar. `print` laat zien wat er in het vakje staat: 6." |
+De zinnen per klik staan in de notities.
 
-Zeg na klik 9: "Alle vakjes samen op een bepaald moment heten de toestand van het programma. Een programma dat bestaat uit opdrachten die de toestand veranderen, heet imperatief." Kan de klas het vakje niet meer noemen, zet de klik dan terug en laat iemand zeggen wat erin staat.
+Zeg na klik 9: "Alle vakjes samen op een bepaald moment heten de toestand van het programma. Een programma dat bestaat uit opdrachten die de toestand veranderen, heet imperatief." 
 
 ## Begeleide inoefening en controle van begrip
 
@@ -178,7 +168,7 @@ Leerboeken delen de paradigma's niet allemaal hetzelfde in. Deze les volgt de ga
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 16: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, papier voor de robotopdracht, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 2.
 - Slide 6 en 9 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
