@@ -17,7 +17,7 @@
         "uitleg": "Je beschrijft alleen wat je wilt hebben. Hoe de computer dat doet, bepaalt de computer zelf."
       }
     ],
-    "intro": "Hier zoek je de laagste prijs in een rij. Links zeg je **hoe**: stap voor stap, met een vakje dat de laagste prijs tot nu toe onthoudt; rechts zeg je alleen **wat** je wilt. Klik op **Volgende** om links mee te kijken; bij de laatste stap verschijnt rechts het antwoord.",
+    "intro": "Wie bedenkt de stappen als je de laagste prijs zoekt? Links zeg je hoe, rechts alleen wat. Klik op **Volgende** en kijk mee.",
     "onderschriften": [
       "Zes prijzen: 14, 9, 21, 6, 17 en 11. De vraag is: wat is de laagste? Links beschrijf je stap voor stap hoe je dat uitzoekt. Rechts zeg je alleen wat je wilt hebben.",
       "Je begint bij de eerste prijs, 14. Dat is nu de laagste die je kent, dus je onthoudt 14 in het vakje.",
@@ -74,7 +74,7 @@
         "uitleg": "Een stuk code dat opnieuw wordt uitgevoerd voor elk element van een lijst. Het regelnummer springt dan terug."
       }
     ],
-    "intro": "Een programma onthoudt waarden in vakjes; alle vakjes samen op één moment heten de **toestand**. Links staat een programma dat de laagste prijs zoekt, met de regel die nu draait; rechts zie je de vakjes. Klik op **Volgende** en kijk welk vakje verandert.",
+    "intro": "Wat verandert er in het geheugen bij elke regel? Links zie je het programma, rechts de vakjes. Klik op **Volgende** en kijk welk vakje verandert.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: welke vakjes veranderen als de lus de prijs 9 bekijkt? Klik daarna.",

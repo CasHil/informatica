@@ -261,8 +261,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| J1.1 | [Meer dan één manier van denken](lessen/J-programmeerparadigmas/J1-paradigmas/J1.1-meer-dan-een-manier-van-denken/lesplan.md) | hv |
-| J1.2 | [Functioneel: functies zonder bijwerkingen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.2-functioneel-zonder-bijwerkingen/lesplan.md) | hv |
+| J1.1 | [Programmeerparadigma's: verschillende manieren van programmeren](lessen/J-programmeerparadigmas/J1-paradigmas/J1.1-meer-dan-een-manier-van-denken/lesplan.md) | hv |
+| J1.2 | [Functioneel programmeren: functies zonder bijwerkingen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.2-functioneel-zonder-bijwerkingen/lesplan.md) | hv |
 | J1.3 | [Functies als waarde: map, filter, reduce](lessen/J-programmeerparadigmas/J1-paradigmas/J1.3-map-filter-reduce/lesplan.md) | hv |
 | J1.4 | [Recursie in plaats van lussen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.4-recursie-in-plaats-van-lussen/lesplan.md) | hv |
 | J1.5 | [Objectgeoriënteerd: gegevens en gedrag samen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.5-objecten-gegevens-en-gedrag/lesplan.md) | hv |
