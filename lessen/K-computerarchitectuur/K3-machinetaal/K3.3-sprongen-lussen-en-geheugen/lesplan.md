@@ -11,7 +11,7 @@ Duizend keer hetzelfde getal optellen, met een geheugen van twintig vakjes. Dan 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | K3.2 Programmeren in machinetaal (havo en vwo) |
-| **Volgende les** | K4.3 Snellere processors: pijplijn en meer kernen (vwo) |
+| **Volgende les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen, daarna K4.3 en K4.2 |
 | **Voorkennis** | de oefenmachine van K3.1 en K3.2: twintig cellen, elke instructie een getal (opcode en operand), de instructiekaart, een geheugenplan en een tijdelijke cel ([K3.1](../K3.1-de-instructieset/lesplan.md), [K3.2](../K3.2-programmeren-in-machinetaal/lesplan.md)); ophalen, decoderen, uitvoeren, A en de teller (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); `while` en een tellende lus (D1.7, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md)) |
 
 **Aansluiting.** Deze les gebruikt de machine, de getallen en `machine.py` van K3.1 en K3.2, en voegt één instructie toe: `SPRING0 n` (opcode 10, dus 1008 is `SPRING0 8`). In K3.1 kreeg `MAAL` op een andere chip ook opcode 10; zeg op slide 7 dat elke chip zijn eigen getallen kiest. Havo slaat deze les over.
@@ -148,9 +148,9 @@ Wie bij controle 5 of 6 onder de 80% zat, doet eerst met jou opdracht 3, met all
 3. Een programma vult cel 0 tot en met 8 en bevat `BEWAAR 3`. Wat kan er misgaan? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1: cel 9 … %, cel 5 of 10 … %. Vraag 2: goed … %, "SPRING0 herhaalt" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin K4.3 dan met één minuut slide 10 van deze les.
+Na de les: vraag 1: cel 9 … %, cel 5 of 10 … %. Vraag 2: goed … %, "SPRING0 herhaalt" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één minuut slide 10 van deze les.
 
-**Slide 19, 1 minuut.** Vooruitblik: een lus van negen instructies voerde er 19 uit. Elke instructie kost drie stappen (ophalen, decoderen, uitvoeren). Hoeveel stappen is dat? Daarmee begint K4.3 (antwoord 57).
+**Slide 19, 1 minuut.** Vooruitblik: een lus van negen instructies voerde er 19 uit. Elke instructie kost drie stappen (ophalen, decoderen, uitvoeren). Hoeveel stappen is dat? K4.3 komt daarop terug (antwoord 57).
 
 ## Differentiatie havo/vwo
 

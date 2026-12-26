@@ -12,7 +12,7 @@ layout: cover
 Kan een programma zichzelf slopen?
 
 <!--
-Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.3 snellere processors, pijplijn en meer kernen.
+Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.1 (waarom chips verschillen). Daarna komt K4.3 (snellere processors).
 Klaarleggen: wisbordjes en stiften, per tweetal een kladblaadje, werkblad K3.3 (één per leerling, uitdelen op slide 6), exit-tickets. Voor het huiswerk: machine.py in de leeromgeving.
 Dezelfde machine als in K3.1 en K3.2: 20 cellen, elke instructie is een getal.
 -->
@@ -283,17 +283,17 @@ De instructie telt mee in de tien minuten. De eerste twee minuten werkt iedereen
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 cel 9 (bij A is 3: cel 5). 2 terug herhaalt, SPRING0 stopt als A nul is. 3 cel 3 is een instructie en wordt overschreven door een getal.
-Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan besteed ik aan het begin van K4.3 één minuut aan slide 10 van deze les.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan begin ik de volgende les met één minuut over slide 10 van deze les.
 -->
 
 ---
 layout: end
 ---
 
-# Hoe lang duurt dit alles?
+# Waarom zijn er zoveel soorten chips?
 
-Volgende les: snellere processors
+Volgende les: van telefoon tot supercomputer
 
 <!--
-AFSLUITING (0:49 tot 0:50). Een programma van negen instructies voerde er 19 uit. Elke instructie kost drie stappen. Hoeveel stappen zijn dat? Daar begint K4.3 mee.
+AFSLUITING (0:49 tot 0:50). Een programma van negen instructies voerde er 19 uit. Elke instructie kost drie stappen. Hoeveel stappen zijn dat? Daar komt K4.3 op terug.
 -->

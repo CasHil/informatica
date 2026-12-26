@@ -50,7 +50,7 @@ Werk samen met je buur. In cel 1 staat `TEL #0`: die telt 0 op, dus er gebeurt n
 >
 > Dus 1008 is `SPRING0 8`: opcode 10, operand 08.
 
-Cel 12 is de som (begint op 0), cel 13 is n (begint op 3) en cel 14 is een (1). De lus heeft vier delen: test, werk, aftellen en terug.
+Cel 12 is de som (begint op 0), cel 13 is n (begint op 3) en cel 14 is een (1). De lus heeft vier delen: test, werk, aftellen en terug. Werk en aftellen mogen ook andersom staan.
 
 **a.** Vul de lege cellen in: eerst de instructie in woorden, dan het getal.
 
@@ -203,17 +203,17 @@ nn is een celnummer en ww een getal, allebei met twee cijfers. Een lege cel beva
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Schrijf na elke instructie op wat er in A staat.
-- **Opdracht 1, hint 2.** Na ronde 1 is het aantal 1 en de uitkomst 4. Doe ronde 2 net zo.
+- **Opdracht 1, hint 2.** Let bij elke `BEWAAR` op welke cel verandert. Met die waarde begin je de volgende ronde.
 - **Opdracht 2, hint 1.** Kijk naar het productprogramma. Welke regels doen de test?
-- **Opdracht 2, hint 2.** Cel 1 is `SPRING0 8`. Dan staat n nog in A: tel de som erbij.
+- **Opdracht 2, hint 2.** Wat staat er na de test in A? Welke nieuwe waarde kun je daar meteen mee maken?
 - **Opdracht 3, hint 1.** Elke ronde komt het getal één keer bij de uitkomst.
 - **Opdracht 3, hint 2.** Kijk bij c naar de eerste twee instructies. Wat staat er dan in A?
 - **Opdracht 4, hint 1.** Zoek de opcode op de kaart. Welke cel krijgt nu een nieuwe waarde?
 - **Opdracht 4, hint 2.** Loop ronde 1 na. Schrijf op wat er in die cel komt.
 - **Opdracht 5, hint 1.** Wat gebeurt er elke ronde met wat er over is? En met de uitkomst?
-- **Opdracht 5, hint 2.** Cel 2 is `AFTREK 14`. Daarna bewaar je wat er over is.
+- **Opdracht 5, hint 2.** Na de test staat in A wat er over is. Wat moet daar deze ronde mee gebeuren, en waar blijft het?
 - **Opdracht 6, hint 1.** Elke ronde heeft 8 instructies. Hoeveel rondes zijn er?
 - **Opdracht 6, hint 2.** Begin met `DEEL = """` en zet elke instructie op een eigen regel.
 - **Opdracht 7, hint 1.** Een instructie is ook een getal. Welk getal is `TEL 16`, en `TEL 17`?
-- **Opdracht 7, hint 2.** Je kunt een instructie laden, er 1 bij tellen en weer bewaren.
-- **Opdracht 7, hint 3.** Begin met de test: `LAAD 15`, `SPRING0`. Zet daarna het aftellen.
+- **Opdracht 7, hint 2.** Wat kun je allemaal met een getal in een cel doen, ook als het een instructie is?
+- **Opdracht 7, hint 3.** Begin met de test, net als bij opdracht 2, en regel daarna het aftellen.
