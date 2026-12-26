@@ -1,4 +1,4 @@
-# Lesplan P.8: Bouwronde 3, verwerken wat de demo opleverde
+# Lesplan P.8: Eindproject 8: feedback verwerken
 
 Zeven taken, drie makers, één les. Wat past erin? De klas schat, en al bij de vijfde taak is de tijd op. Een plan zegt dus ook wat je níét doet. De groepen maken van de opmerkingen uit de demo kleine taken, rekenen met anderhalf keer hun eigen schatting en kiezen. Daarna bouwen ze, één taak tegelijk, en sluiten ze elke taak af met alle tests.
 
@@ -10,9 +10,9 @@ Zeven taken, drie makers, één les. Wat past erin? De klas schat, en al bij de 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 8 van een eindproject van twaalf lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.7 Tussentijdse demo en feedback |
-| **Volgende les** | P.9 Bouwronde 4: afmaken en opruimen |
-| **Voorkennis** | de feedbacklijst met last, werk en een keuze van drie tot vijf opmerkingen (P.7); alle tests opnieuw na een verandering en een uitbreiding in vier stappen (D1.24); opknappen zonder dat de uitvoer verandert (D1.20); de eisenlijst en de functiekaarten van de groep (P.2, P.3); het takenbord, vastleggen en delen, de stand-up (P.4, P.5); de testtabel (P.6) |
+| **Vorige les** | P.7 Eindproject 7: demo en feedback |
+| **Volgende les** | P.9 Eindproject 9: afmaken en opruimen |
+| **Voorkennis** | de feedbacklijst met last, werk en een keuze van drie tot vijf opmerkingen (P.7); alle tests opnieuw na een verandering en een uitbreiding in vier stappen (D1.24, het eigen programma uitbreiden); opknappen zonder dat de uitvoer verandert (D1.20); de eisenlijst en de functiekaarten van de groep (P.2, P.3); het takenbord, vastleggen en delen, de stand-up (P.4, P.5); de testtabel (P.6) |
 
 **Mijlpaal 8: feedback verwerkt.** De gekozen punten uit de feedbacklijst zijn gebouwd, en ontwerp en eisenlijst zijn bijgewerkt. In de les teken je twee delen af: 8a het plan en 8b een taak klaar. Het bijwerken van ontwerp en eisenlijst is huiswerk; doe daar de steekproef van in de eerste minuten van P.9. Deze les is bewijs voor onderdeel 2 (eisen), 3 (ontwerp), 4 (werking), 6 (feedback verwerken) en 8 (samenwerken).
 
@@ -30,7 +30,7 @@ Aan het eind van deze les kan de leerling:
 
 De doelen komen op slide 6, nadat de klas op slide 3 tot 5 zelf heeft gezien dat zeven taken niet in één les passen.
 
-Dit is een projectles: ongeveer 15 minuten instructie, 6 minuten plannen, 2 minuten stand-up, 20 minuten bouwen, 2 minuten bord en 5 minuten afsluiting. Er komt geen nieuwe Python bij.
+Dit is een projectles: ongeveer 17 minuten instructie, 4 minuten plannen, 2 minuten stand-up, 20 minuten bouwen, 2 minuten bord en 5 minuten afsluiting. Er komt geen nieuwe Python bij.
 
 Vaste woorden:
 
@@ -47,12 +47,12 @@ Vaste woorden:
 | 0:02 | Ontdekken | 3 tot 5 | Zeven taken op een tijdlijn, streep op 60 | Voorspelt hoeveel er passen |
 | 0:06 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:07 | Uitleg en voordoen: de taak | 7 en 8 | Maakt hardop een taak van een opmerking | Zegt mee |
-| 0:09 | Controle 1 | 9 | Wisbordvraag | Schrijft een letter op |
-| 0:10 | Uitleg en voordoen: capaciteit | 10 | Rekent keer 1,5 en telt op | Rekent mee |
-| 0:12 | Controle 2 | 11 | Wisbordvraag | Schrijft een letter op |
-| 0:13 | Uitleg: afsluiten | 12 | De vier stappen | Zegt de volgorde |
-| 0:14 | Controle 3 | 13 | Wisbordvraag | Schrijft een letter op |
-| 0:15 | Plan | 14 | Loopt rond, tekent 8a af | Opdracht 1 en 2 |
+| 0:09 | Controle 1 en samen een taak maken | 9 | Wisbordvraag, daarna samen een taak | Schrijft letter en taak op |
+| 0:12 | Uitleg en voordoen: capaciteit | 10 | Rekent keer 1,5 en telt op | Rekent mee |
+| 0:14 | Controle 2 | 11 | Wisbordvraag | Schrijft een letter op |
+| 0:15 | Uitleg: afsluiten | 12 | De vier stappen | Zegt de volgorde |
+| 0:16 | Controle 3 | 13 | Wisbordvraag | Schrijft een letter op |
+| 0:17 | Plan | 14 | Loopt rond, tekent 8a af | Opdracht 1 en 2 |
 | 0:21 | Stand-up | 15 | Bewaakt de tijd | Drie vragen |
 | 0:23 | Bouwen | 16 | Loopt rond, tekent 8b af | Opdracht 3 |
 | 0:43 | Bord bijwerken | 17 | Loopt rond | Opdracht 4, vinkt af, legt vast |
@@ -64,7 +64,7 @@ Het langste stuk uitleg achter elkaar is slide 10: 2 minuten, met daarna een wis
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** "Dewi kan haar hoofdtaak niet doen. Herstellen duurt 5 minuten. Wat doe je?" Bordjes tegelijk omhoog.
+**Slide 2, 2 minuten.** "De hoofdtaak lukt niet. Herstellen duurt 5 minuten. Wat doe je?" Bordjes tegelijk omhoog.
 
 - Goed: A, doen. Veel last, weinig werk, en het blokkeert de hoofdtaak.
 - B: kijkt alleen naar het werk en vergeet dat vijf minuten weinig is.
@@ -95,21 +95,13 @@ Helpende vragen: "Wat doe je met wat niet past?" en "Wie bepaalt wat afvalt?"
 
 **Slide 8, 1 minuut.** De opmerking uit P.7: "Bij het resultaat zei Dewi: 15 wat? Voorstel: zet pakken erachter."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat ga ik doen? Ik begin met een werkwoord: toon pakken achter het aantal. Niet: het resultaat verbeteren." |
-| 2 | "Wanneer is het af? Als er melk 15 pakken op het scherm staat. Dat kan Tim ook zien. En de oude tests geven nog hetzelfde." |
-| 3 | "Wie doet het? Mo. Ik schat 8 minuten: één regel in de functie die het resultaat toont, plus testen." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Wie niet weet wanneer iets klaar is, loopt altijd uit."
 
 **Slide 10, 2 minuten.** De tijdlijn van slide 4, verder.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Drie personen, 20 minuten: 3 keer 20 is 60. Dat is de capaciteit. Zeven taken, 138 minuten: dat past niet." |
-| 1 | "We schatten te laag: we vergeten testen, vastleggen en vastlopen. Vuistregel: reken elke schatting keer 1,5. In P.9 kijken jullie of dat klopt." |
-| 2 | "Optellen: 15, 30, 39, 51. Dat past, met 9 minuten reserve. De vijfde komt op 111. De zoekfunctie, de kleur en de mail vallen af. Dat schrijf ik op, met een reden." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Reserve is niet verloren. Zonder reserve loopt één tegenvaller de hele les door."
 
@@ -137,12 +129,12 @@ Wat een fout antwoord betekent:
 - Moment 2b, ja: de leerling verwart capaciteit met wat er te doen is.
 - Moment 3, A: legt iets vast wat nog kan breken. B: de vorige taak is niet af. C: Dewi komt in P.10, niet midden in het bouwen.
 
-**Wij doen, slide 14.** Voor de groepen beginnen, maakt de klas samen een taak van een opmerking uit het voorbeeld: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op een wisbordje het werkwoord en het klaar-als. Help met een vraag: "Wat zie Tim op het scherm als dit af is?" Goed: bijvoorbeeld "Laat '3 pakken' toe als invoer. Klaar als '3 pakken' hetzelfde geeft als '3'."
+**Wij doen, slide 9, direct na controle 1.** De klas maakt samen een taak van een opmerking uit het voorbeeld: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op een wisbordje het werkwoord en het klaar-als. Help met een vraag: "Wat ziet Tim op het scherm als dit af is?" Goed: bijvoorbeeld "Laat '3 pakken' toe als invoer. Klaar als '3 pakken' hetzelfde geeft als '3'."
 
 **Mijlpaal 8a, het plan (slide 14).** Teken af als:
 
 1. elke taak een werkwoord, een eigenaar en een klaar-als heeft, en hoogstens 12 minuten is;
-2. de taken keer 1,5 zijn opgeteld, niet boven de capaciteit komen en minstens 5 minuten reserve overlaten;
+2. de taken keer 1,5 zijn opgeteld, niet boven de capaciteit komen, minstens 5 minuten reserve overlaten en niemand meer dan 20 minuten geven;
 3. wat afvalt op de lijst staat, met een reden over de gebruiker.
 
 **Mijlpaal 8b, een taak klaar (slide 16).**
@@ -153,16 +145,16 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slides 14 tot 17, 30 minuten.** Begin pas als controle 2 en 3 goed gingen; zet anders eerst nog een rekenvoorbeeld op het bord. De eerste twee minuten van het plan en van het bouwen werkt iedereen zonder hulp. De computers staan al aan met het product open.
+**Slides 14 tot 17, 28 minuten.** Begin pas als controle 2 en 3 goed gingen; zet anders eerst nog een rekenvoorbeeld op het bord. De eerste twee minuten van het plan en van het bouwen werkt iedereen zonder hulp. De computers staan al aan met het product open.
 
 | Opdracht | Inhoud | Tijd | Havo | Vwo |
 | --- | --- | --- | --- | --- |
-| 1 | Van opmerking naar taak | 2 minuten | in de les | in de les |
-| 2 | Capaciteit, keer 1,5, optellen | 4 minuten | drie of vier taken | alle taken, met volgorde (2d) |
+| 1 | Van opmerking naar taak | 1 minuut | in de les | in de les |
+| 2 | Capaciteit, keer 1,5, optellen | 3 minuten | drie of vier taken | alle taken, met volgorde (2d) |
 | | Stand-up (slide 15) | 2 minuten | | |
 | 3 | Bouwen en afsluiten | 20 minuten | in de les | ook een test per taak vooraf |
 | 4 | Wat we laten liggen | 2 minuten | in de les | in de les |
-| 5 | Een zin per gebrek voor de gebruiker | | extra | extra |
+| 5 | Een zin per gebrek; past het ook per persoon? | | extra | extra |
 
 Wie bij controle 2 of 3 fout zat, begint met jou aan opdracht 1, met de taak van Dewi als voorbeeld. Vraag bij opdracht 1 "Kan een ander dit klaar-als zien?" en bij opdracht 2 "Hoe weet je dat dit past?".
 
@@ -186,7 +178,7 @@ Tijdbewaking:
 
 **Slide 17, 2 minuten.** Vink af wat klaar is, zet wat niet af is terug op de lijst, vul opdracht 4 in en leg vast. Voorbeeld voor opdracht 4: "De zoekfunctie bouwen we niet: er staan nu 80 producten, en bladeren kost Dewi een halve minuut."
 
-**Huiswerk:** taken afmaken (havo ongeveer 15 minuten, vwo ongeveer 25 minuten, met de echte duur per taak), de eisenlijst en de functiekaarten bijwerken (5 minuten) en het logboek (3 minuten).
+**Huiswerk:** taken afmaken (havo ongeveer 15 minuten, vwo ongeveer 25 minuten, met de echte duur per taak; zonder computer thuis op school, vóór P.9), de eisenlijst en de functiekaarten bijwerken (5 minuten) en het logboek (3 minuten).
 
 ## Afsluiting (exit-ticket)
 
@@ -207,7 +199,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (zonder de factor … %), vraa
 
 - **Havo:** drie of vier taken met klaar-als, schatting, keer 1,5 en reserve. In het bouwlogboek per taak de vier stappen.
 - **Vwo:** alle gekozen opmerkingen en open zou-moeten-eisen, met de volgorde (opdracht 2d). Per taak één test vooraf, zoals bij de uitbreiding in vier stappen van D1.24. Thuis de echte duur per taak, voor P.9.
-- **Sneller klaar:** opdracht 5. Dat is het begin van de README in P.9.
+- **Sneller klaar:** opdracht 5. 5a is het begin van de README in P.9. Bij 5b ontdekt de leerling dat 51 minuten niet over drie makers te verdelen is.
 - **Meer steun nodig:** de beginzinnen bij opdracht 1. Begin met de taak die de hoofdtaak het meest blokkeert.
 
 ## Misconcepties

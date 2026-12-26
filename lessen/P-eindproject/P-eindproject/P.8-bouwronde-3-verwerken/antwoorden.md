@@ -1,4 +1,4 @@
-# Antwoorden P.8: Bouwronde 3, verwerken wat de demo opleverde
+# Antwoorden P.8: Eindproject 8: feedback verwerken
 
 Het voorbeeld: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de beheerder van de schoolkantine. De groep heeft drie leden, dus 3 keer 20 is 60 bouwminuten.
 
@@ -45,14 +45,16 @@ Eigen antwoord. Goed: "De zoekfunctie bouwen we niet: er staan nu 80 producten, 
 
 ## Opdracht 5 (extra)
 
-Eigen antwoord, in dezelfde vorm als de zin bij opdracht 4.
+**a.** (T2) Eigen antwoord, in dezelfde vorm als de zin bij opdracht 4.
+
+**b.** (I) Het lukt niet. Vier taken en drie makers: iemand krijgt er twee. De twee kleinste zijn 9 en 12, samen 21 minuten, en dat is meer dan 20. Een goed antwoord noemt dat de som over de hele groep niet zegt of het per persoon past. Het noemt ook een oplossing: een taak knippen, met z'n tweeën aan een taak helpen, of een taak laten liggen.
 
 ## Mijlpaal 8a: het plan
 
 Af als alle drie kloppen:
 
 1. Elke taak heeft een werkwoord, een eigenaar en een klaar-als dat je kunt zien, en de schatting is hoogstens 12 minuten.
-2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, en er is minstens 5 minuten reserve.
+2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, er is minstens 5 minuten reserve en niemand krijgt meer dan 20 minuten.
 3. Wat afvalt staat op de lijst, met een reden over de gebruiker. "Dat is te moeilijk" is geen reden; "De zoekfunctie helpt Dewi, maar het is een uur werk, en ze zoekt maar in 80 producten" wel.
 
 ## Mijlpaal 8b: een taak klaar

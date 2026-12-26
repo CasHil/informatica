@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.8 Bouwronde 3: verwerken wat de demo opleverde"
+title: "P.8 Eindproject 8: feedback verwerken"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---
 
-# Van opmerking naar plan
+# Eindproject 8: feedback verwerken
 
-Eindproject, les 8: bouwronde 3
+Zoveel opmerkingen, zo weinig tijd. Wat nu?
 
 <!--
 VOORAF. Les P.8. Vorige les: demo en feedback (P.7). Volgende les: afmaken en opruimen (P.9).
@@ -22,7 +22,7 @@ Vooraf kijk ik de exit-tickets van P.7 na. Wie bij vraag 3 een keuze zonder rede
 clicks: 1
 ---
 
-# Dewi kan haar hoofdtaak niet doen. Herstellen duurt 5 minuten.
+# De hoofdtaak lukt niet. Herstellen duurt 5 minuten.
 
 Wat doe je?
 
@@ -43,7 +43,7 @@ layout: statement
 
 # Zeven taken. Eén les. Wat past?
 
-De taken duren 10, 10, 6, 8, 40, 4 en 60 minuten. Drie leden hebben elk 20 bouwminuten. Schrijf op hoeveel taken passen.
+De taken duren 10, 10, 6, 8, 40, 4 en 60 minuten. Drie makers hebben elk 20 minuten om te bouwen. Schrijf op hoeveel taken passen.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). De groep van Eva, Tim en Mo heeft zeven taken van de feedbacklijst gemaakt, op volgorde van belang. Bij elke taak staat hoeveel minuten ze denken nodig te hebben.
@@ -84,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: een opmerking in een taak
-- Uitrekenen: wat in je tijd past
-- Afsluiten: een taak in vier stappen
+- Van een opmerking een taak maken
+- Uitrekenen wat in je tijd past
+- Een taak in vier stappen afsluiten
 
 </Stagger>
 
@@ -99,9 +99,9 @@ Koppeling aan de beoordeling: wat je vandaag opschrijft (plan, schattingen, late
 
 # Een taak is klein en controleerbaar
 
-- Eén persoon, hoogstens 12 minuten
+- Duurt hoogstens 12 minuten
 - Begint met een werkwoord
-- Heeft een klaar-als dat je ziet
+- Klaar-als: wat je ziet als hij af is
 - Heeft één eigenaar
 
 <!--
@@ -120,7 +120,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Taak: toon pakken achter het aantal
-- Klaar als: melk 15 pakken staat er
+- Klaar als: het scherm toont ‘melk 15 pakken’
 - Eigenaar: Mo, schatting 8 minuten
 
 </Stagger>
@@ -142,22 +142,23 @@ clicks: 1
 <Keuze :opties="['Het menu verbeteren', 'Toon pakken achter het resultaat. Klaar als de uitvoer melk 15 pakken toont', 'Zorgen dat Dewi tevreden is', 'Alles opnieuw bouwen met een database']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:09 tot 0:10). Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:09 tot 0:12). Wisbordjes, tegelijk omhoog.
 Goed is B: werkwoord, klein, en een klaar-als dat je ziet.
 Wie A kiest, is te vaag: er is geen klaar-als. Wie C kiest, schrijft een wens, geen taak: hoe zie je dat Dewi tevreden is? Wie D kiest, maakt het veel te groot: dat past niet in 20 minuten.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en vraag ik bij elke optie: "Wanneer is dit klaar?"
+WIJ DOEN, meteen hierna: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op het wisbordje een werkwoord en een klaar-als.
 -->
 
 ---
 clicks: 2
 ---
 
-# Reken je tijd uit en tel er de helft bij
+# Tel bij elke schatting de helft op
 
 <Planbalk :basis="7" />
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:10 tot 0:12). Eén idee: capaciteit tegen schatting. Wat er niet bij komt: geen punten, geen speciale planningsmethode.
+UITLEG stap 2 en VOORDOEN (0:12 tot 0:14). Eén idee: capaciteit tegen schatting. Wat er niet bij komt: geen punten, geen speciale planningsmethode.
 Klik 0: "Drie personen, 20 minuten bouwen: 3 keer 20 is 60 bouwminuten. Dat is mijn capaciteit. Eerder bleek dat de zoekfunctie er niet bij past."
 Klik 1: "Ik schat, maar wij schatten te laag: je vergeet testen, vastleggen, vastlopen. Een vuistregel: reken elke schatting keer 1,5. Het is geen wet, maar wel bijna altijd beter dan de schatting zelf. In P.9 kijken jullie of het klopt." 
 Klik 2: "Nu tel ik op: 15, 30, 39, 51. Dat past, met 9 minuten reserve. De vijfde komt op 111, dat past niet. De zoekfunctie, de kleur en de mail vallen af. Dat schrijf ik op, met een reden, en ik zeg het aan Dewi."
@@ -173,7 +174,7 @@ clicks: 1
 <Keuze :opties="['Alleen de eerste', 'De eerste twee', 'De eerste drie', 'Alle vier']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:12 tot 0:13). Drie bouwers van 20 minuten: 60 minuten. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:14 tot 0:15). Drie bouwers van 20 minuten: 60 minuten. Wisbordjes, tegelijk omhoog.
 Goed is C. Schatting keer 1,5 geeft 12, 18, 18, 18. Opgeteld: 12, 30, 48, 66. De eerste drie passen (48, met 12 reserve), de vierde komt op 66 en dat is te veel.
 Wie D kiest, rekent met de schatting zonder keer 1,5: 8 plus 12 plus 12 plus 12 is 44, dat lijkt te passen. Dan ga ik terug naar slide 10, klik 1.
 Wie B kiest, rekent goed maar neemt te weinig: 30 van 60 laat 30 minuten over, en de derde taak (18) past er nog bij. Wie A kiest, laat 48 minuten over.
@@ -190,7 +191,7 @@ Heeft minder dan 80% het goed, dan zet ik nog één rekenvoorbeeld op het bord.
 4. Vink af op het bord
 
 <!--
-UITLEG stap 3 (0:13 tot 0:14). Eén idee: een taak is pas af na deze vier. Wat er niet bij komt: geen nieuwe regels over versiebeheer; vastleggen en delen doen jullie zoals in P.4.
+UITLEG stap 3 (0:15 tot 0:16). Eén idee: een taak is pas af na deze vier. Wat er niet bij komt: geen nieuwe regels over versiebeheer; vastleggen en delen doen jullie zoals in P.4.
 Ik zeg hardop: "Het klaar-als staat op de kaart: ik kijk of het klopt. Dan alle tests, niet alleen de nieuwe: dat weten jullie uit D1.24, iets nieuws kan iets ouds breken. Dan vastleggen, met een bericht dat zegt welke taak. Dan pas afvinken."
 "Wie afvinkt zonder tests, schuift het probleem naar de volgende les."
 -->
@@ -204,7 +205,7 @@ clicks: 1
 <Keuze :opties="['Vastleggen', 'De volgende taak beginnen', 'Aan Dewi laten zien', 'Alle tests opnieuw doen']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog.
 Goed is D: eerst alle tests (na het klaar-als, dat al werkte). Daarna vastleggen en afvinken.
 Wie A kiest, legt iets vast dat nog iets kan breken. Wie B kiest, laat de vorige taak onafgemaakt. Wie C kiest, laat Dewi te vroeg kijken: zij komt in P.10, niet middenin.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en zeg ik de vier stappen hardop.
@@ -216,23 +217,19 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en zeg ik de vier s
 
 1. Maak van elke opmerking een taak
 2. Schat, en reken keer 1,5
-3. Tel op tot je capaciteit
+3. Tel op en houd minstens 5 minuten over
 4. Schrijf op wat afvalt, en waarom
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Havo: 3 of 4 taken. Vwo: alle. Vast? Eerst je buur.
 
-Vast? Eerst je buur, dan ik.
-
-</div>
-
-<Timer :minuten="6" />
+<Timer :minuten="4" />
 
 <!--
-ZELFSTANDIG WERKEN, plan (0:15 tot 0:21). Werkblad opdracht 1 en 2.
+ZELFSTANDIG WERKEN, plan (0:17 tot 0:21). Werkblad opdracht 1 en 2.
 Ik zeg de zes punten: wat (opdracht 1 en 2, daarna bouwen met opdracht 3), hoe (het plan samen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken het plan af) en klaar (opdracht 5).
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 1. Ik vraag "Hoe controleer je dat een ander dit klaar-als kan zien?" en "Hoe weet je dat deze schatting past?".
 Per taak: werkwoord, klaar-als, eigenaar, schatting, keer 1,5. Elk lid kiest eigen taken; samen tellen ze op.
-Capaciteit: aantal personen keer 20. Past het niet? Wat het laagste belang heeft, valt af.
+Capaciteit: aantal personen keer 20, en niemand meer dan 20 minuten. Past het niet? Wat het laagste belang heeft, valt af.
 Ik teken het plan af (mijlpaal P.8a): zie het lesplan. Eerst bij groepen die bij de controles twijfelden.
 Ik zie vaak een taak van veertig minuten. Dan zeg ik: "Knip hem in twee." Of er is geen reserve. Dan vraag ik: "Tel op: waar is jouw reserve?"
 -->
@@ -259,13 +256,9 @@ Wie al weet dat hij iets van een ander nodig heeft (bijvoorbeeld een functie van
 1. Opdracht 3: bouwen en afsluiten
 2. Eerste twee minuten: geen hulp
 3. Vast? Eerst je buur, dan ik
-4. Klaar? Hand omhoog
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+4. Klaar? Hand omhoog, dan opdracht 5
 
 Eén taak per keer. Schrijf op hoe lang.
-
-</div>
 
 <Timer :minuten="20" />
 
@@ -283,8 +276,10 @@ Om 0:40 zeg ik: "Nog drie minuten. Maak de taak af waar je mee bezig bent; begin
 
 1. Vink af wat klaar is
 2. Niet af? Terug naar de lijst
-3. Wat afvalt: reden en zin aan Dewi
+3. Wat afvalt: schrijf op waarom
 4. Leg vast en deel
+
+Thuis: taken, eisenlijst, logboek, twee testers vragen.
 
 <!--
 BORD BIJWERKEN (0:43 tot 0:45). Werkblad opdracht 4. Elke groep: wat klaar is, afvinken. Wat niet af is: terug op de lijst, met wat er nog moet. Wat afvalt (laten liggen): één zin met reden voor de README van P.9, en één zin die je tegen Dewi kunt zeggen.
@@ -296,7 +291,7 @@ Voorbeeld: "De zoekfunctie bouwen we niet: er staan nu 80 producten, en bladeren
 # Wat neem je mee uit deze les?
 
 1. Wanneer is een taak goed?
-2. Past 12, 10, 12, 12 in 60?
+2. Passen 12, 10, 12 en 12 minuten?
 3. In welke vier stappen sluit je af?
 4. Wat snap je nog niet?
 
@@ -306,7 +301,7 @@ EXIT-TICKET (0:45 tot 0:49). Eerst bewaren en delen de leerlingen hun werk. Dan 
 2) Ik lees voor: "Drie leden van 20 bouwminuten. Taken geschat op 12, 10, 12 en 12 minuten." Goed: 60 bouwminuten; keer 1,5 geeft 18, 15, 18, 18; opgeteld 18, 33, 51, 69; de eerste drie passen (51, 9 reserve), de vierde valt af. Doel 2.
 3) Klaar-als, alle tests, vastleggen, afvinken. Doel 3.
 Na de les noteer ik per antwoord het percentage.
-Huiswerk: taken afmaken die niet af zijn, en de eisenlijst en functiekaarten bijwerken (vijf minuten). Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten, met de tijden per taak (werkelijk tegen geschat) voor P.9.
+Huiswerk: taken afmaken die niet af zijn, en de eisenlijst en functiekaarten bijwerken (vijf minuten). En nu al twee testers vragen voor P.10, liefst de echte gebruiker. Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten, met de tijden per taak (werkelijk tegen geschat) voor P.9.
 -->
 
 ---
