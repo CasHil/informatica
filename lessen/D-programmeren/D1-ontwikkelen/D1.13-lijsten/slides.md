@@ -223,6 +223,7 @@ Goed is A: de indexen lopen van 0 tot en met 7. Dat zijn er acht.
 Wie B kiest, neemt de lengte als laatste index: dat is precies de IndexError van net. Wie C kiest, telt er één bij op in plaats van af. Wie D kiest, haalt index en element door elkaar: de index hangt alleen af van de plek.
 Vervolgvraag mondeling: "En wat gebeurt er bij index 8?" IndexError.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4. Samen schrijven we de indexen onder een lijst van acht op het bord.
+Wie klaar is: "Een lijst heeft 9 elementen. Welke index heeft het middelste? Schrijf de som op met len." 4, met len(lijst) // 2.
 -->
 
 ---
@@ -334,10 +335,11 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3, 4a-c. Vwo: 4a-c, 6a-f
+- Havo: 3, 4a-c. Vwo: 4a-c, dan 6
 - Twee minuten alleen. Vast? Buur, ik
 - Klaar? Begin aan opdracht 7
-- Thuis havo: 5a-d, 7. Vwo: 5, 6g-h, 7
+
+Thuis havo: 5a-d en 7a-g. Thuis vwo: 4d, 5 en de rest van 6.
 
 <Timer :minuten="9" />
 
@@ -347,7 +349,7 @@ Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis bij opdracht 4: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.
-Huiswerk havo, ongeveer 25 minuten: opdracht 5a tot en met 5d en opdracht 7a tot en met 7g. Huiswerk vwo, ongeveer 30 minuten: opdracht 5, 6g, 6h en 7.
+Huiswerk havo, ongeveer 25 minuten: opdracht 5a tot en met 5d en opdracht 7a tot en met 7g. Huiswerk vwo, ongeveer 25 minuten: opdracht 4d, 5 en de rest van 6; 7 is voor vwo extra.
 Uit D1.12, alleen als de vwo-instructie daar verviel: de vwo-groep komt eerst drie minuten bij het bord voor slide 17 van D1.12 en doet daarna alleen opdracht 4. Het huiswerk voor vwo staat dan in het lesplan.
 -->
 

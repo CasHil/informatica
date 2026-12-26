@@ -17,7 +17,7 @@ cijfer5 = 9
 nummer = int(input("Welk cijfer? "))
 ```
 
-**a.** Maak het programma af met wat je al kent. Bij nummer 1 print het `cijfer1`, bij nummer 2 `cijfer2`, enzovoort. Schrijf de eerste twee keuzes uit en zet daarna puntjes.
+**a.** Maak het programma af met wat je al kent. Bij nummer 1 print het `cijfer1`, bij nummer 2 `cijfer2`, enzovoort. Schrijf de regels voor nummer 1 en nummer 2 helemaal uit, met `if` en `elif`. Zet daarna puntjes.
 
 ```python
 ..............................................................................
@@ -188,7 +188,7 @@ print(cijfers[nummer])
 
 **c.** Verander één regel, zodat nummer 1 het eerste cijfer geeft en nummer 5 het laatste.
 
-**d.** Typ nu 6. Zet een `if` in het programma, zodat het bij een nummer dat niet bestaat `Dat nummer bestaat niet.` print en geen foutmelding geeft. Gebruik `len(cijfers)`, zodat het ook klopt als de lijst langer wordt.
+**d.** Zet een `if` in het programma, zodat het bij een nummer dat niet bestaat `Dat nummer bestaat niet.` print. Gebruik `len(cijfers)`, zodat het ook klopt als de lijst langer wordt. Test met 6 en met 0: bij allebei moet die zin komen.
 
 **e.** (vwo) Haal de `if` van d even weg en typ 0. Je krijgt geen foutmelding. Wat krijg je wel? ..........
 
@@ -234,7 +234,7 @@ print(p)
 
 **f.** Teken het geheugen opnieuw.
 
-In D1.12 zag je dat een functie een vakje van het hoofdprogramma niet kan veranderen.
+In D1.12 zag je: `punten = 10` in een functie verandert het vakje `punten` van het hoofdprogramma niet. Hier staat er een index bij.
 
 ```python
 def maak_nul(lijst):
@@ -253,7 +253,7 @@ print(punten)
 
 ## Opdracht 7: turven met een lijst
 
-Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De regel met `random.randint(1, 6)` ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6.
+Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De lijst heeft zes vakjes: één voor elke kant van de dobbelsteen. De regel met `random.randint(1, 6)` ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6.
 
 ```python
 import random

@@ -126,14 +126,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 13 | `rij = [4, 8]`, dan `append(3)` en `rij[0] = 10` | A ([10, 8, 3]) | 1 en 3 | Teken de lijst op het bord en werk die regel voor regel bij |
 | 4 | 14 | Werkblad 2c: de lijst die geprint wordt | [6, 2, 3, 3] | 1, 2 en 3 | 2c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, A (hond): telt vanaf 1. Dit moet deze vraag vangen. D: de 2 gelezen als een aantal.
-- Moment 1b, ja: de leerling ziet de nummers in de namen als een lijst. Moment 1c, ja: de leerling haalt de lijst en een element door elkaar.
-- Moment 2, B (8): de lengte gebruikt als laatste index. C (9): één erbij in plaats van eraf.
-- Moment 3, B ([4, 8, 3]): de toekenning overgeslagen. C: een toekenning voegt volgens de leerling een vakje toe. D: `append` zet het element vooraan.
-- Moment 4, `[6, 2, 3, 4]`: het vakje van `append` al meegeteld; de lengte wordt eerst bepaald. `[1, 2, 3, 3]`: regel 3 overgeslagen. `[4, 2, 3, 3]`: bij `rij[2]` het element met index 1 gepakt.
-
 **Slide 14, 6 minuten: werkblad opdracht 2.** De leerlingen schrijven na elke regel op hoe de lijst eruitziet.
 
 1. 2a teken jij op het bord, met de indexen eronder; de klas zegt voor.
@@ -155,12 +147,14 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eer
 | 4d | verdieping | De gebruiker kiest zelf het aantal | huiswerk als het niet af is | huiswerk als het niet af is |
 | 5a tot d | verdieping | Nummer 1 is index 0: de fout herstellen en een onmogelijk nummer afvangen | huiswerk | huiswerk |
 | 5e tot g | verdieping | Waarom nummer 0 geen fout geeft | overslaan | huiswerk |
-| 6a tot f | verdieping | Twee namen, één lijst | overslaan | in de les |
-| 6g en h | verdieping | Een functie verandert een lijst | overslaan | huiswerk |
-| 7a tot g | synthese | Turven met een lijst: zestig worpen | huiswerk | huiswerk |
-| 7h en i | verdieping | Een dobbelsteen met acht kanten | overslaan | huiswerk |
+| 6a tot f | verdieping | Twee namen, één lijst | overslaan | in de les, e en f thuis als het niet af is |
+| 6g en h | verdieping | Een functie verandert een lijst | overslaan | in de les, anders huiswerk |
+| 7a tot g | synthese | Turven met een lijst: zestig worpen | huiswerk | extra |
+| 7h en i | verdieping | Een dobbelsteen met acht kanten | overslaan | extra |
 
-Huiswerk havo: opdracht 5a tot en met 5d en 7a tot en met 7g, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 5, 6g, 6h en 7, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
+Dit moet in de les af. Havo: opdracht 3 en 4a. Vwo: opdracht 4a tot en met 4c en 6a tot en met 6d.
+
+Huiswerk havo: opdracht 5a tot en met 5d en 7a tot en met 7g, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 4d, 5 en de rest van 6, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
 
 Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3. Loop daarna eerst langs wie twijfelde. Veel gezien bij opdracht 4:
 
@@ -183,7 +177,7 @@ Na de les: vraag 1 b … %, a … %. Vraag 2 11 … %, 12 … %. Vraag 3 goed �
 ## Differentiatie havo/vwo
 
 - **Havo:** een lijst maken, lezen, veranderen en laten groeien, en de `IndexError` herkennen (opdracht 3 en 4).
-- **Vwo:** slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?) en 7h en 7i.
+- **Vwo:** slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?). Opdracht 7 is extra.
 - **Sneller klaar:** opdracht 7, turven met een lijst.
 - **Meer steun nodig:** schrijf bij opdracht 3 eerst de indexen boven de lijst, zoals in het kader bij opdracht 2. Teken bij opdracht 4 de lijst na elke ronde op papier.
 
