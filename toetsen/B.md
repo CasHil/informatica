@@ -458,12 +458,12 @@ Dit is een keten: `kop → Ali → Sem → Bo → ×`. Je voegt Iris in na Sem. 
 
 ## B2.1-2 (T1, havo en vwo)
 
-Een rij en een keten hebben allebei 1000 elementen. Je voegt vooraan een element in. Een element opschuiven, een element neerzetten, een knoop maken en een wijzer aanpassen kosten elk 1 stap. Hoeveel stappen kost het invoegen in de rij? En in de keten?
+Een rij en een keten hebben allebei 1000 elementen. Je voegt vooraan een element in. Een element opschuiven of neerzetten is 1 stap. Een nieuwe knoop maken, met zijn wijzer erin, is 1 stap. De kop of de wijzer van een andere knoop aanpassen is ook 1 stap. Hoeveel stappen kost het invoegen in de rij? En in de keten?
 
 ### Antwoord
 
 - (1) Rij: 1001 stappen (1000 opschuiven en 1 neerzetten).
-- (1) Keten: 2 stappen (een nieuwe knoop en de kop).
+- (1) Keten: 2 stappen (de nieuwe knoop maken en de kop aanpassen).
 
 ## B2.1-3 (T2, havo en vwo)
 
@@ -489,7 +489,7 @@ Kies bij elk gegeven een tupel, een record of een rij. Geef bij elke keuze een r
 
 - (1) 1: een tupel, want het zijn altijd twee waarden in een vaste volgorde.
 - (1) 2: een rij, want het zijn veel waarden van dezelfde soort en er komen er steeds bij.
-- (1) 3: een record, want het zijn waarden met elk een eigen naam.
+- (1) 3: een record, want het aantal is vast en er is geen vaste afspraak over de volgorde, dus je hebt namen nodig.
 
 ## B2.2-2 (T1, havo en vwo)
 

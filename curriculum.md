@@ -291,6 +291,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | K3.3 | [Sprongen, lussen en het geheugen in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md) | v |
 | K4.3 | [Sneller dan één instructie tegelijk](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
 
+Volgorde voor vwo: K3.2, K3.3, K4.1, K4.3, K4.2.
+
 #### L: Netwerken
 
 | Code | Les | Niveau |
