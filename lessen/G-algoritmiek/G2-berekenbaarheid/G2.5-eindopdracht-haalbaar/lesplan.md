@@ -75,7 +75,7 @@ Geef intussen wie bij het exit-ticket van G2.4 vraag 1 fout had een briefje: "Ee
 2. De beste rondreis langs 25 steden: B (24! routes, ongeveer 20 miljoen jaar).
 3. Stopt elk programma? C, hoeveel jaar je ook wacht.
 4. Twee gelijke scores in 100 000, alle paren: klinkt als B, maar is A (ongeveer 5 seconden).
-5. De beste rugzak met 60 voorwerpen: B (2⁶⁰, ongeveer 36 jaar).
+5. De beste rugzak met 60 voorwerpen: B (2⁶⁰, ongeveer 37 jaar).
 
 Vraag daarna: "Wat is het verschil tussen B en C?" Bij B kan het in principe wel, bij C nooit.
 

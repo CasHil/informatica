@@ -5,7 +5,7 @@ Alle getallen zijn met Python 3 nagerekend. De tijden uit de meetkaart verschill
 ## De controlemomenten
 
 - **Slide 2 (ophaalvraag):** B. **Slide 7 (controle 1):** A. **Slide 8 (controle 2):** C. **Slide 9 (controle 3):** B. De betekenis van de foute antwoorden staat in het lesplan.
-- **Slide 3, de vijf situaties:** 1 hoogste getal van 1 miljoen: A (een miljoen stappen is 0,001 seconde). 2 beste rondreis langs 25 steden: B (24! routes, ongeveer 6 × 10²³, bij 10⁹ per seconde ongeveer 20 miljoen jaar). 3 stopt elk programma: C. 4 twee gelijke scores in 100 000, alle paren: A (4 999 950 000 paren, ongeveer 5 seconden). 5 beste rugzak met 60 voorwerpen: B (2⁶⁰ ongeveer 1,15 × 10¹⁸ rugzakken, ongeveer 36 jaar).
+- **Slide 3, de vijf situaties:** 1 hoogste getal van 1 miljoen: A (een miljoen stappen is 0,001 seconde). 2 beste rondreis langs 25 steden: B (24! routes, ongeveer 6 × 10²³, bij 10⁹ per seconde ongeveer 20 miljoen jaar). 3 stopt elk programma: C. 4 twee gelijke scores in 100 000, alle paren: A (4 999 950 000 paren, ongeveer 5 seconden). 5 beste rugzak met 60 voorwerpen: B (2⁶⁰ ongeveer 1,15 × 10¹⁸ rugzakken, ongeveer 37 jaar).
 - **Exit-ticket:** 1: onmogelijk, doel 1. Veelgemaakte antwoorden: te traag (onmogelijk en te traag verward) en haalbaar. 2: 24 uur (drie stappen erbij, elk twee keer zoveel: 8 keer 3 uur), doel 2. Veelgemaakte antwoorden: 9 uur (3 × 3, drie stappen erbij opgeteld) en 6 uur (maar één keer verdubbeld). 3: een slotzin die zegt wat niet gemeten is, doel 3. Veelgemaakt: een slotzin zonder voorbehoud ("dit werkt altijd"). Een goede slotzin is bijvoorbeeld "Ik heb het op drie sets van 16 voorwerpen gemeten; voor 50 pakketten weet ik niet of de regel even goed is."
 
 ## Casus 1: Yara (haalbaar)

@@ -50,7 +50,7 @@ Klik 1: hoogste getal van 1 miljoen: A. Een miljoen stappen is een duizendste se
 Klik 2: beste rondreis langs 25 steden: B. 24! routes is ongeveer 6 × 10²³, bij 10⁹ per seconde ongeveer twintig miljoen jaar.
 Klik 3: stopt elk programma: C. Geen kwestie van tijd.
 Klik 4: twee gelijke scores in 100 000, alle paren: A, verrassend. Ongeveer 5 × 10⁹ paren: vijf seconden. Alle paren vergelijken klinkt veel, maar het groeit maar kwadratisch.
-Klik 5: de beste rugzak met 60 voorwerpen: B. 2⁶⁰ rugzakken: ongeveer 36 jaar.
+Klik 5: de beste rugzak met 60 voorwerpen: B. 2⁶⁰ rugzakken: ongeveer 37 jaar.
 Bij klik 5 vraag ik: "Wat is het verschil tussen B en C?" De klas moet zeggen: bij B kan het in principe wel, bij C kan het nooit.
 Ik zeg waarop de klas let: hoeveel stappen het is en hoe snel de computer is. De leerling die het verschil tussen B en C zegt, verklaart het.
 Dit is de ontdekking: dezelfde vraag, drie verschillende antwoorden. Eén woord ("moeilijk") dekt twee heel verschillende dingen.
