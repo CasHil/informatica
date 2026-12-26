@@ -97,3 +97,18 @@ Uitvoer:
 **c.** (T1) Nee: bij dt = 0,01 is `t` na de lus 1.0000000000000007.
 
 **d.** (I) Groter: 7e-16, tegen 1,1e-16 na 10 stappen van 0,1. Toch klopt het aantal ronden, want `t` komt net boven 1.0 uit in plaats van eronder. Meer stappen maken de fout groter, maar of je een ronde te veel krijgt, hangt af van de kant waar de fout op valt.
+
+## Opdracht 7 (extra)
+
+(I) Van 1 tot en met 30 gaat het fout bij n = 6, 7, 10, 13, 14, 15, 19, 22, 23, 24, 26, 27, 28, 29 en 30. Een simpele regel is er niet. Een goed antwoord zegt dat het afhangt van de kant waar de opgetelde afrondfout uitkomt: net onder 1.0 geeft een ronde te veel.
+
+```python
+for n in range(1, 31):
+    t = 0.0
+    ronden = 0
+    while t < 1.0:
+        t = t + 1 / n
+        ronden = ronden + 1
+    if ronden != n:
+        print(n, ronden)
+```
