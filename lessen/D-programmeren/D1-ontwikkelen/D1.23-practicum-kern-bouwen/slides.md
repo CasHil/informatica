@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# De kern bouwen
+# Eigen programma 2: de kern bouwen en testen
 
-Practicum in vier lessen. Les 2: de kern bouwen en testen
+Je programma zegt 1, het moet 2 zijn. Waar zoek je?
 
 <!--
 VOORAF. Les D1.23, de tweede van vier practicumlessen. Vorige les: idee, eisen en ontwerp (D1.22). Volgende les: uitbreiden en opknappen (D1.24).
@@ -62,14 +62,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Laten draaien: geraamte met proefgegevens
-- Testen: gewoon geval en randgeval
-- Aanwijzen: waar zoek je de fout?
+- Je programma laten draaien zonder foutmelding
+- Een functie testen, ook met randgeval
+- Zeggen waar je een fout zoekt
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
+DOELEN (0:07 tot 0:07.30). Per doel zeg ik hoe je het laat zien: de voorlopige versie van een functie, twee tests met een verwachting, en de plek waar je als eerste zoekt. Bij het exit-ticket kom ik erop terug.
 Waarom dit ertoe doet: je eigen programma is groter dan alles wat je tot nu toe bouwde, en er is geen uitwerking om mee te vergelijken. Wie na elke functie test, zoekt een fout in zes regels en niet in dertig. Dat bepaalt of je kern vandaag af komt.
 -->
 
@@ -122,6 +122,7 @@ Klik 1: "Een gewoon geval: Noor heeft er twee. Dan de randen. Iemand die niets h
 Klik 2: "Nu pas uitvoeren, met drie regels print onder mijn proefgegevens. Noor: 1, fout. Sam: 0. Lege lijst: None, ook fout."
 Ik loop de code regel voor regel na en noem de waarden hardop. Voor klik 3 voorspelt de klas waar ik zoek ("Waar zoek ik?"); een leerling verklaart daarna waarom de return te ver naar rechts staat. Klik 3: "De rest werkte al, dus in deze zes regels. None: de functie eindigt zonder return. Bij een lege lijst doet de lus niets, dus mijn return staat in de lus. En bij Noor gaat hij na het eerste spul al terug. Eén oorzaak: regel 6 staat te ver naar rechts."
 Klik 4: "Return onder de lus. Alle drie de tests opnieuw: 2, 0, 0. Aankruisen, het hele programma uitvoeren, bewaren."
+Zeg bij klik 2 ook: "Zonder randgeval had ik maar één fout gezien." Slotzin: "Eerst de tests opschrijven, dan uitvoeren. Dat doe je vandaag bij elke functie."
 -->
 
 ---
@@ -201,6 +202,8 @@ Minder dan 80% goed: D1.19 ophalen. geef_oordeel kon je testen met getallen waar
 - Vast? Eerst een ander tweetal, dan ik
 - Klaar? Hand omhoog: ik teken af
 
+Thuis: de kern afmaken en stap 5 invullen.
+
 <Timer :minuten="14" />
 
 <!--
@@ -216,7 +219,7 @@ Niet af? Mijlpaal 3 kan ook aan het begin van volgende les.
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf in je eentje op een briefje
 
 1. De voorlopige versie van één functie
 2. Twee tests: gewoon geval en randgeval

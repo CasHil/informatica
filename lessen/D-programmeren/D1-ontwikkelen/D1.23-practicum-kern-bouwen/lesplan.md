@@ -70,13 +70,13 @@ Brugzin: "Vandaag doe je dit voor je eigen functiekaarten. Over tien minuten dra
 | 1 | 6 | Proefgegevens: vaste gegevens, zodat je niet steeds typt | Gegevens uit een bestand |
 | 2 | 7 | Schrijf de tests op vóór je uitvoert: gewoon geval en randgeval | `assert`, testprogramma's (D2) |
 
-Het geraamte doe je niet opnieuw voor: dat is D1.19, en de stappen staan op het werkblad. Foute invoer opvangen (een `ValueError` bij letters) hoort niet in de kern; het is een goede uitbreiding voor les 3. Uitbreidingen komen pas na mijlpaal 3.
+Het geraamte doe je niet opnieuw voor: dat deed de klas in D1.19 (een probleem opdelen), en de stappen staan op het werkblad. Foute invoer opvangen (een `ValueError` bij letters) hoort niet in de kern; het is een goede uitbreiding voor les 3. Uitbreidingen komen pas na mijlpaal 3.
 
 **Slide 3, 4 minuten.**
 
 1. "Finn en Yara bouwen allebei mijn uitleenlijst. Noor heeft twee spullen, maar bij allebei staat er: Noor heeft 1 spullen. Finn typte alles en voerde één keer uit. Yara voerde na elke functie uit; alles werkte, tot ze `tel_spullen` typte."
 2. "Hoeveel regels moet Finn nalezen? En Yara? Schrijf twee getallen op." Wisbordje, alleen, één minuut.
-3. Klik 1: bij Finn is alles geel, 31 regels. Klik 2: bij Yara alleen `tel_spullen`, 6 regels.
+3. Klik 1 en 2. De zinnen per klik staan in de notities.
 4. Een leerling zegt waarom Yara minder hoeft te lezen. Dan klik 3: het zoekgebied.
 
 Helpende vragen: "Kan de fout bij Yara in `toon_lijst` zitten?" en "Wat moet Finn doen om zijn zoekgebied kleiner te maken?"
@@ -89,13 +89,7 @@ Helpende vragen: "Kan de fout bij Yara in `toon_lijst` zitten?" en "Wat moet Fin
 
 **Slide 7, 4,5 minuten: één functie afmaken.** Zeg de waarden hardop ("de lus pakt het eerste spul, de teller is 1, en dan staat er `return`"). Haakt een tweetal af, ga dan een klik terug en loop één test met de hand na.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik heb `tel_spullen` getypt. Ik voer nog niet uit: eerst schrijf ik op wat ik verwacht." |
-| 1 | "Noor heeft er twee: ik verwacht 2. Sam heeft niets: wat verwacht ik?" De klas zegt 0. "En een lege lijst: ook 0. Zo'n test op de rand heet een randgeval." |
-| 2 | "Nu uitvoeren. Noor: 1, fout. Sam: 0, klopt. De lege lijst: `None`, ook fout. Zonder randgeval had ik één fout gezien." |
-| 3 | Vraag eerst: "Waar zoek ik?" Klik. "In deze zes regels. `None` betekent: de functie kwam niet bij een `return`. Bij een lege lijst doet de lus niets, dus mijn `return` staat ín de lus. Eén oorzaak, twee fouten." |
-| 4 | "Ik zet de `return` onder de lus en doe alle drie de tests opnieuw: 2, 0, 0. Deze functie is af. Ik kruis hem aan en bewaar." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Eerst de tests opschrijven, dan uitvoeren. Dat doe je vandaag bij elke functie."
 
@@ -164,7 +158,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 
 Geef geen code. Wijs naar de functiekaart of naar de test.
 
-**Huiswerk:** de kern afmaken en de tests van stap 5 invullen, ongeveer 25 minuten. Wie thuis iets verandert, stuurt het programma vóór de volgende les naar de partner. Nog geen uitbreiding.
+**Huiswerk:** de kern afmaken en de tests van stap 5 invullen, ongeveer 25 minuten. Wie thuis iets verandert, stuurt het programma vóór de volgende les naar de partner. Nog geen uitbreiding. Wie thuis geen Python heeft, schrijft de code op papier en typt die in D1.24, deel 1.
 
 ## Afsluiting (exit-ticket)
 
@@ -205,5 +199,6 @@ Na de les: vraag 1 goed … %, `print` of de verkeerde soort … %. Vraag 2 met 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze hebben ook dat van D1.22 bij zich).
 - Een computer met Python per tweetal (bijvoorbeeld Thonny). Regel vooraf hoe leerlingen een bestand naar elkaar sturen.
 - Het geraamte van de uitleenlijst klaar in de editor op het grote scherm, voor slide 6.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen (score 0 tot en met 3 per leerling).
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes en je lijst voor de regelvragen (score 0 tot en met 3 per leerling).
 - De `NameError` en de `ZeroDivisionError` zijn in elke versie van Python 3 gelijk.

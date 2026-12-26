@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je bouwt de basis van je eigen programma en controleert of alles klopt.
+
 Leg je werkblad van D1.22 ernaast: je bouwt wat in je ontwerp staat. De **typer** typt, de **meelezer** leest het ontwerp voor en bedenkt de test. Na elke functie wissel je.
 
 In stap 1 tot en met 3 bouw je het **geraamte**: het hoofdprogramma met voor elke functie een voorlopige versie. Het doet nog niets nuttigs, maar het draait.
@@ -98,6 +100,12 @@ Neem de kern-eisen en de tests over van stap 2 van je werkblad van D1.22. Voer z
 
 Afgetekend: ............
 
+## Extra (extra): een fout die je tests missen
+
+Maak in een kopie één regel van een functie fout, zo dat al je tests toch goed blijven. Kan dat? Welke test miste je?
+
+De foute regel: ............................................ Mijn nieuwe test: ............................................
+
 ## Aan het eind van de les
 
 - Bewaar een kopie van het programma met de les in de naam, bijvoorbeeld `kassa_les2.py`. Werk volgende les verder in een nieuwe kopie.
@@ -114,4 +122,16 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 ## Huiswerk
 
-Maak de kern af en vul de tabel van stap 5 in. Spreek af wie wat doet. Verander je thuis iets, stuur het programma dan vóór de volgende les naar je partner en schrijf in je logboek wat er veranderd is. Bouw nog geen uitbreiding: eerst mijlpaal 3.
+Maak de kern af en vul de tabel van stap 5 in. Spreek af wie wat doet. Verander je thuis iets, stuur het programma dan vóór de volgende les naar je partner en schrijf in je logboek wat er veranderd is. Bouw nog geen uitbreiding: eerst mijlpaal 3. Geen Python thuis? Schrijf de code op papier en typ die volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Kijk naar je boom. Welke deeltaken krijgen een aanroep?
+- **Stap 1, hint 2.** Typ eerst één keuze van het menu met één aanroep. Voeg daarna de rest toe.
+- **Stap 2, hint 1.** Kijk op je functiekaart bij "eruit". Welke rij van de tabel is dat?
+- **Stap 3, hint 1.** Zie je een NameError? Welke naam noemt de melding, en staat die functie boven je hoofdprogramma?
+- **Stap 4, hint 1.** Wat geef je deze functie in een gewoon geval? Welke uitkomst verwacht je?
+- **Stap 4, hint 2.** Neem voor het randgeval een lege lijst. Schrijf eerst op wat eruit moet komen.
+- **Stap 5, hint 1.** Kijk op werkblad D1.22, stap 2. Wat typte je daar bij de test van K1?

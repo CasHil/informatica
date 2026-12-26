@@ -427,6 +427,10 @@ Randgevallen: een keuze die niet bestaat (de vraag komt terug), een lege rugzak.
 - **Slide 2:** B (T1). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T1). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3 (T1):** Finn 31 regels, Yara 6. Goed is ook: "alles" en "alleen `tel_spullen`".
 
+## Extra
+
+(I) Ja, dat kan bijna altijd. Voorbeeld: zet in `tel_spullen` `aantal = 2` in plaats van `aantal = aantal + 1`. De drie tests van slide 7 geven nog 2, 0 en 0. De test die het vindt: `tel_spullen(spullen, "Daan")`, verwacht 1, gekregen 2.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Bijvoorbeeld: `def gemiddelde(cijfers):` met daaronder `return 0`. Goed als de naam en de parameters van de functiekaart komen en de `return` past bij de soort die de kaart belooft. Veelgemaakte fouten: een `print` in plaats van een `return`, een kale `return` (dat geeft `None`) en een tekst waar een getal moet komen.
