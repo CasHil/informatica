@@ -82,7 +82,7 @@ Taken verdelen komt in P.4. Het product werkt met tekst en bestanden, zonder dat
 
 Helpende vragen: "Wat had Yara aan Daan moeten laten weten?" en "Op welk woord zat het misverstand?" (getal en tekst).
 
-**Verbinding:** de functiekaart uit D1.19 wordt hier een afspraak tussen bouwers (slide 7), en elke moet-eis uit P.2 krijgt een functie (slide 14).
+**Verbinding:** de functiekaart uit D1.19 (een programma opdelen in functies) wordt hier een afspraak tussen bouwers (slide 7), en elke moet-eis uit P.2 krijgt een functie (slide 14).
 
 ## Voordoen (hardop denken)
 
@@ -141,7 +141,7 @@ Wat een fout antwoord betekent:
 | 8 | Het product in drie lagen | 3 | in de les | in de les; de drie situaties thuis |
 | 9 | Past alles? | 4 | samen | samen |
 
-De eerste twee minuten werkt iedereen zonder hulp. In een groep van drie neemt één leerling blad 5 en 8. Wat niet af is, is huiswerk; wie klaar is, schrijft kaarten bij de zou-moeten-eisen.
+De eerste twee minuten werkt iedereen zonder hulp. In een groep van drie neemt één leerling blad 5 en 8. Wat niet af is, is huiswerk; wie klaar is, doet de extra opdracht onderaan het werkblad.
 
 Wie bij moment 2, 3 of 4 fout zat, begint met jou aan blad 5. Vraag bij blad 7: "Kan de buurgroep deze kaart gebruiken?" en bij blad 6: "Waar staat het antwoord op de derde vraag?"
 
@@ -178,7 +178,7 @@ Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 
 - **Havo:** gegevens, twee schetsen, kaarten met voorbeeld voor alle moet-eisen en het lagenplaatje.
 - **Vwo:** daarnaast twee structuren voor de gegevens met een keuze, een randgeval per kaart en drie situaties bij de lagen (een andere laptop, een nieuwe functie, een bestand op een USB-stick).
-- **Sneller klaar:** kaarten bij de zou-moeten-eisen en het hoofdprogramma in woorden.
+- **Sneller klaar:** de extra opdracht: zoek kaarten die kloppen maar samen fout gaan.
 - **Meer steun nodig:** zet de voorbeeldkaart van `tel_komers` (slide 7) en het schetsvoorbeeld (slide 9) op het bord naast het eigen blad.
 
 ## Misconcepties

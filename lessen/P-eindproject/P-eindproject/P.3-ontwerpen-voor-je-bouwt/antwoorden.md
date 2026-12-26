@@ -107,6 +107,10 @@ De kaarten zijn gecontroleerd met een Python-programma dat ze uitvoert: `tel_kom
 
 **Blad 9: past alles?** M1 zit in `zet_status` en het hoofdprogramma, M2 in `tel_komers` en `toon_lijst`, M3 in `genoeg_spelers` en `melding`, M4 in `lees_lijst` en `bewaar_lijst`. Het voorbeeld van de gegevens komt terug in de voorbeelden van `tel_komers` en `toon_lijst`.
 
+## Extra: kloppen de kaarten, maar het antwoord niet?
+
+(I) Ja. De soorten kloppen, maar de waarden niet. Bij Noor: `zet_status` krijgt "Komt" met een hoofdletter en `tel_komers` zoekt "komt". Allebei tekst, toch telt de speler niet mee. Gecontroleerd in Python: `"Komt" == "komt"` geeft `False`. De afspraak op de kaart: welke teksten precies mogen. Ook goed: verschillende eenheden, zoals euro en cent.
+
 ## Het exit-ticket
 
 1. (T2) **Een functiekaart met een voorbeeld.** Doel 1. Goed: een naam, erin met soort, eruit met soort (getal, tekst, lijst, niets of waar/niet waar) en een aanroep met uitkomst. Veelgemaakte foute antwoorden: "eruit: print", "eruit: het resultaat", een voorbeeld zonder uitkomst.

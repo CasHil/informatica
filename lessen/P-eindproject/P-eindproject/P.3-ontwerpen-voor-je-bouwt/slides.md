@@ -7,7 +7,7 @@ info: Informatica havo/vwo, eindproject kern, les 3.
 layout: cover
 ---
 
-# Ontwerpen voor je bouwt
+# Een ontwerp maken
 
 Wat spreek je af voor je typt?
 
@@ -23,8 +23,6 @@ clicks: 1
 
 # Hoe bewaar je 14 spelers met naam en status?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Twee losse lijsten', 'Een lijst van dictionaries', 'Een dictionary met 28 sleutels', 'Een lange tekst']" :goed="1" />
 
 <!--
@@ -39,7 +37,7 @@ Brug: "Dit is de gegevens-stap van het ontwerp. Er komen er vandaag drie bij."
 
 # Yara en Daan bouwen elk één functie
 
-Ze maken Noors programma. Los werkt elke functie prima. Wat gebeurt er als je ze koppelt?
+Yara telt wie er komt. Daan kijkt of dat genoeg is. Los werkt elke functie. En samen?
 
 Schrijf op: werkt, foutmelding of verkeerd antwoord.
 
@@ -86,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een functiekaart met voorbeeld
-- Schetsen: drie vragen, ook bij fouten
-- Indelen: onderdelen in drie lagen
+- Een afspraak over een functie schrijven
+- Een scherm schetsen, ook bij fouten
+- Je product in drie lagen verdelen
 
 </Stagger>
 
@@ -105,14 +103,10 @@ clicks: 4
 
 # Een functiekaart is een afspraak tussen bouwers
 
-<div style="margin-top: 14px">
-
-<div v-click="1" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)"><b>naam:</b> tel_komers</div>
-<div v-click="2" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)"><b>erin:</b> een lijst spelers</div>
-<div v-click="3" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)"><b>eruit:</b> een getal</div>
-<div v-click="4" class="les-bijschrift" style="font-size: 26px; color: var(--c-forest); font-weight: 700"><b>voorbeeld:</b> tel_komers(spelers) geeft 2</div>
-
-</div>
+<p v-click="1"><b>naam:</b> tel_komers</p>
+<p v-click="2"><b>erin:</b> een lijst spelers</p>
+<p v-click="3"><b>eruit:</b> een getal</p>
+<p v-click="4"><b>voorbeeld:</b> tel_komers(spelers) geeft 2</p>
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de kaart uit D1.19 krijgt twee dingen erbij. "Eruit" zegt het soort (getal, tekst, lijst, niets). En er staat een voorbeeld met echte waarden bij.
@@ -262,22 +256,18 @@ Heeft minder dan 80% het goed, dan schrijven we de kaart van genoeg_spelers same
 
 # Maak het ontwerp: elk een eigen deel
 
-- Blad 5 tot 9: ieder een deel
+- Blad 5 tot en met 9: ieder een deel
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je groep, dan ik
-- Klaar? Maak kaarten voor zou-moeten-eisen
+- Klaar? Doe de extra opdracht
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Niet af? Huiswerk.
-
-</div>
+Thuis: bladen afmaken en inleveren. Vwo ook: de vwo-vragen.
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste vier minuten). Elk groepslid kiest een eigen onderdeel; in de laatste vier minuten wisselen ze en lezen ze elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
-Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de kaarten van de zou-moeten-eisen).
+Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan blad 5. Ik vraag "Hoe controleer je dat de buurgroep deze kaart kan gebruiken?" of "Waar staat het antwoord op de derde vraag?".
 Ik loop langs en kijk: heeft elke moet-eis een functie? Staat er bij elke kaart een voorbeeld? Klopt de eruit-kolom met wat de aanroeper nodig heeft?
 Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrijkst: zonder die twee gaat mijlpaal 3 niet door.
