@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zet gegevens en de functies die erbij horen samen op één plek in je programma.
+
 ## Opdracht 1: drie spelers
 
 Werk met je buur, op papier. Een spel houdt drie spelers bij. Elke speler is een dictionary.
@@ -179,7 +181,7 @@ Wat zegt deze melding?
 
 Op de computer.
 
-**a.** In de methode `stort` hieronder zit een fout. Voorspel eerst wat dit programma print. Typ het over, voer het uit en vergelijk. Pas `stort` daarna aan, zodat het nieuwe bedrag bij het saldo wordt opgeteld en het programma `50` print.
+**a.** In de methode `stort` hieronder zit een fout. Voorspel eerst wat dit programma print en schrijf het op de stippellijn. Typ het over, voer het uit en vergelijk. Pas `stort` daarna aan, zodat het nieuwe bedrag bij het saldo wordt opgeteld en het programma `50` print.
 
 ```python
 class Rekening:
@@ -195,6 +197,8 @@ rekening.stort(30)
 rekening.stort(20)
 print(rekening.saldo)
 ```
+
+............................................................
 
 **b.** Schrijf de methode `neem_op`. Hij haalt een bedrag van het saldo af, maar alleen als er genoeg op staat. Anders print hij `Te weinig saldo` en blijft het saldo gelijk. Schrijf eerst op wat je verwacht bij deze test. Voer hem daarna uit.
 
@@ -239,7 +243,7 @@ Bewaar dit programma. Je hebt de klasse `Nummer` volgende les weer nodig.
 
 ## Opdracht 6: wat regelt een klasse wel en niet? (verdiepingsroute)
 
-Op de computer, met de klasse `Speler` van opdracht 1.
+Op de computer, met de klasse `Speler` uit het kader bij opdracht 1. Schrijf je antwoorden in je schrift.
 
 ```python
 noor = Speler("Noor")
@@ -281,3 +285,26 @@ print(noor.levens)
 Schrijf een klasse `Speler` waarin elk object een attribuut `rugzak` heeft dat begint als lege lijst. De methode `pak(voorwerp)` zet een voorwerp (een tekst) in de rugzak. De methode `toon` print de naam, het aantal voorwerpen en daaronder elk voorwerp op een eigen regel.
 
 Maak twee spelers. Geef de ene een touw en een lamp. Laat zien dat de rugzak van de andere leeg blijft.
+
+**b.** Kunnen twee spelers samen één rugzak hebben? Dan ziet Daan ook het touw van Noor. Zoek een regel code die dat doet en leg uit waarom het werkt.
+
+............................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vergelijk regel 7, 8 en 9 letter voor letter.
+- **Opdracht 1, hint 2.** Bij c: in de functie staan de sleutels maar één keer. Alleen de naam krijg je mee.
+- **Opdracht 2, hint 1.** Kijk naar `raak`. Wat staat vooraan tussen de haakjes, en wat staat voor `levens`?
+- **Opdracht 2, hint 2.** Bij c: teken twee kaarten met `levens 3`. Pas na elke regel alleen de juiste kaart aan.
+- **Opdracht 3, hint 1.** Elke keer `Huisdier(...)` is een nieuwe kaart. Tel die regels.
+- **Opdracht 3, hint 2.** Bij b: houd per kaart de `honger` bij, regel voor regel.
+- **Opdracht 4, hint 1.** Bij a: wat zit er in `saldo` na de eerste `stort`, en wat na de tweede?
+- **Opdracht 4, hint 2.** Bij b: begin met `if bedrag` en vergelijk het met het saldo van dit object.
+- **Opdracht 5, hint 1.** Kijk hoe `Speler` in het kader zijn attributen krijgt. Welke drie heb jij nodig?
+- **Opdracht 5, hint 2.** Begin met `def __init__(self, titel, artiest, seconden):`.
+- **Opdracht 6, hint 1.** Bij c: welke vraag stel je met `if` vóórdat er een leven af gaat?
+- **Opdracht 6, hint 2.** Bij f: lees de naam van het attribuut in de tweede regel letter voor letter.
+- **Opdracht 7, hint 1.** In `__init__` begint `self.rugzak` als lege lijst. Met `append` zet je er iets in.
+- **Opdracht 7, hint 2.** Bij b: denk aan de twee naamkaartjes. Kan een lijst er ook twee krijgen?

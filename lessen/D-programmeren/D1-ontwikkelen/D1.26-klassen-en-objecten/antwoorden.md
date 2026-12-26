@@ -252,6 +252,8 @@ Daan heeft 0 voorwerpen:
 
 Elke speler krijgt in `__init__` een eigen lege lijst. Daarom blijft de rugzak van Daan leeg.
 
+**b.** (I) Ja, bijvoorbeeld met `daan.rugzak = noor.rugzak`. Nu hangen er twee namen aan dezelfde lijst. Er wordt niets gekopieerd, dus `daan.toon()` laat ook het touw en de lamp zien. Een goed antwoord noemt de regel en zegt dat er maar één lijst is.
+
 ## Exit-ticket
 
 1. (T1, doel 1) `bo = Hond("Bo")`. Veelgemaakte fouten: `bo = Hond(self, "Bo")` (de leerling geeft `self` zelf mee) en `bo = Hond.__init__("Bo")` (de leerling roept de maker zelf aan).

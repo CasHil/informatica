@@ -9,7 +9,7 @@ layout: cover
 
 # Klassen en objecten
 
-Een mal voor je gegevens
+Eén tikfout bij drie spelers. Wie merkt hem?
 
 <!--
 VOORAF. Les D1.26, alleen vwo. Vorige les: het practicum (D1.25). Volgende les: objecten laten samenwerken (D1.27).
@@ -58,7 +58,7 @@ for speler in spelers:
     print(speler["naam"], speler["levens"])
 ```
 
-Het hele programma staat op je werkblad, bij opdracht 1.
+Doe met je buur opdracht 1a tot en met 1d.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad, opdracht 1, in tweetallen, vier minuten.
@@ -118,9 +118,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: de regel voor een object schrijven
-- Schrijven: een methode, en self aanwijzen
-- Voorspellen: de uitvoer met twee objecten
+- Met één regel een object maken
+- Een methode schrijven en self aanwijzen
+- Voorspellen wat twee objecten printen
 
 </Stagger>
 
@@ -171,7 +171,7 @@ const paren = [
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een klasse is de maker en de functies onder één naam. Links het programma van de klas, rechts hetzelfde als klasse.
-Voor elke klik: "Welke regels rechts horen hierbij?" De klas voorspelt, dan klik ik en zeg ik de zin (lesplan). Waar de klas op let: welke regels links en rechts hetzelfde doen. Na de laatste klik verklaart een leerling in eigen woorden wat er is veranderd en wat niet.
+Eerst zeg ik: "Links jullie programma, rechts hetzelfde programma als klasse." Voor elke klik vraag ik: "Welke regels rechts horen hierbij?" De klas voorspelt, dan klik ik en lees ik de zin onder de code voor. Bij klik 4 zeg ik erbij: "Eerst de speler en een punt, zoals bij append." Waar de klas op let: welke regels links en rechts hetzelfde doen. Na de laatste klik verklaart een leerling in eigen woorden wat er is veranderd en wat niet.
 Woorden: de mal heet een klasse. Een ding dat je ermee maakt, heet een object. Een eigenschap van een object heet een attribuut.
 Hoe Python dit uitvoert, komt op de volgende slide. Hier alleen: het is hetzelfde, anders opgeschreven.
 Loopt de les uit: klik 3 en 4 doorklikken met "dit komt zo".
@@ -208,7 +208,7 @@ const stappenA = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:15 tot 0:19). Eén nieuw idee: bij het maken van een object maakt Python een lege kaart en vult __init__ hem via self.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vraag: "Aan welke kaart hangt self?"
+Ik speel de computer, één klik per denkstap, en lees elke zin onder de code hardop voor. Vaste vraag: "Aan welke kaart hangt self?"
 Klik 3: ik geef één waarde mee en er zijn twee parameters. self vult Python zelf in.
 Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken. Waar de klas op let: aan welke kaart hangt self? Na klik 8 verklaart een leerling waarom daan een eigen kaart krijgt.
 Na klik 6: __init__ geeft niets terug. Python maakt de kaart en geeft hem zelf af.
@@ -275,7 +275,7 @@ const stappenB = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: bij een aanroep van een methode wordt het object voor de punt self.
-Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voordat ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
+Ik lees elke zin onder de code hardop voor. Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voordat ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
 Klik 4: de haakjes zijn leeg, en toch heeft raak een parameter. Die krijgt het object voor de punt.
 Na klik 7 verklaart een leerling waarom de kaart van daan niet is veranderd.
 Daarna: "Ik typ nu daan.raak(). Aan welke kaart hangt self dan?" Aan die van daan. "En raak(noor)?" Een NameError: de naam raak bestaat alleen in de klasse.
@@ -351,13 +351,13 @@ Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken i
 # Nu jij: werk verder op het werkblad
 
 - Basisroute: opdracht 3, dan 4a
-- Verdiepingsroute: 4a, 4b, dan 6a tot en met 6d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Verdiepingsroute: 4a, 4b, 6a tot en met 6d
+- Twee minuten alleen, dan je buur, dan ik
+- Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7.
+Thuis basis: 4b tot en met 4d en 5. Thuis verdieping: 4c, 4d, 5 en 6e tot en met 6i.
 
 </div>
 
@@ -373,7 +373,7 @@ Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdi
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 <div class="cols-2">
 <div>
