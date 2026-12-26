@@ -12,7 +12,7 @@ layout: cover
 Snapt iemand anders wat jij schreef?
 
 <!--
-VOORAF. Les D1.20. Vorige les: een groot probleem opdelen (D1.19). Volgende les: bibliotheken gebruiken (D1.21).
+VOORAF. Les D1.20. Vorige les: een groot programma opdelen (D1.19). Volgende les: bibliotheken, code van anderen gebruiken (D1.21).
 Klaarleggen: wisbordjes en stiften, werkblad D1.20 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken. Deel het werkblad pas uit bij slide 15: bovenaan staat het programma van slide 4.
 Lees vooraf de exit-tickets van D1.19, vraag 2: wie daar bij "eruit" een print noemde, vraag ik bij de ophaalvraag door.
 -->
@@ -265,7 +265,7 @@ Thuis havo: 3d, 3e en 5. Thuis vwo: 3e, 4d, 4e en 5. Klaar? Opdracht 6.
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Opdracht 2 is op papier, opdracht 3 op de computer: de leerlingen typen een onleesbaar programma over en geven het tijdens het typen betere namen. De uitvoer moet 21 en 53 blijven.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie een naam op één plek verandert en de NameError niet snapt.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3b. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
 De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
 Thuis: havo maakt 3d, 3e en 5, vwo 3e, 4d, 4e en 5.
