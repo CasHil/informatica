@@ -59,7 +59,7 @@ const notitie = [
         </div>
       </template>
     </div>
-    <p class="tp-zin">{{ klik === 0 ? 'Jij als maker: 3 tikken.' : klik < 3 ? 'Nieuwe tester: ' + zichtbaar + ' tikken tot nu toe.' : 'Nieuwe tester: 6 tikken, 3 nodig. De extra tikken zitten bij tijd en gegevens.' }}</p>
+    <p class="tp-zin">{{ klik === 0 ? 'De maker: 3 tikken.' : klik < 3 ? 'Nieuwe tester: ' + zichtbaar + ' tikken tot nu toe.' : 'Nieuwe tester: 6 tikken, 3 nodig. De extra tikken zitten bij tijd en gegevens.' }}</p>
     <p class="tp-uitleg">Donker: nodig. Geel: extra.</p>
   </div>
 
@@ -89,7 +89,7 @@ const notitie = [
 .slidev-layout p.tp-zin { font-size: 26px; font-weight: 700; margin: 22px 0 0; }
 .slidev-layout p.tp-uitleg { font-size: 18px; color: var(--c-moss); margin: 6px 0 0; }
 .tp-notitie { display: flex; flex-direction: column; gap: 10px; }
-.tp-regel { display: grid; grid-template-columns: 250px 1fr; gap: 10px; font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.tp-regel { display: grid; grid-template-columns: 290px 1fr; gap: 10px; font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .tp-regel.is-zicht { opacity: 1; transform: none; }
 .tp-regel b { color: var(--c-forest); }
 .tp-versies { display: flex; flex-direction: column; gap: 10px; }

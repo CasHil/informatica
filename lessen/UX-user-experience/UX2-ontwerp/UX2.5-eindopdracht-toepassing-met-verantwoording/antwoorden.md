@@ -1,6 +1,6 @@
-# Antwoorden UX2.5: Eindopdracht, een toepassing met verantwoording
+# Antwoorden UX2.5: Eindopdracht: je app en je keuzes verantwoorden
 
-Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), hoe het cijfer wordt berekend, een uitgewerkte verantwoording als voorbeeld, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek, en de antwoorden op de controlevragen en het exit-ticket.
+Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), hoe het cijfer wordt berekend, een uitgewerkte verantwoording als voorbeeld, de regels over eigen werk en AI-hulp, de vraag voor het gesprek, en de antwoorden op de controlevragen en het exit-ticket.
 
 ## Inhoud
 
@@ -26,7 +26,7 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van elke 
 | 5 | Verantwoording van keuzes | P2 | 20 | alleen | werkblad UX2.5, opdracht 1 |
 | 6 | Effecten verklaren | P1 | 15 | alleen | het effect bij elke verantwoording en de terugblik |
 | 7 | Terugblik en logboek | P2 | 5 | alleen | werkblad UX2.5, opdracht 3 en 4 |
-| 8 | Uitleg in gesprek | P1, P2 | 10 | alleen | de twee korte vragen |
+| 8 | Uitleg in gesprek | P1, P2 | 10 | alleen | de vraag in gesprek |
 | | **Totaal** | | **100** | 50 samen, 50 alleen | |
 
 ### De niveaus
@@ -37,18 +37,18 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van elke 
 | **2 Reis en dalpunt** (10, samen) | Geen reis | Een reis met doet, denkt, voelt maar zonder cijfers, zonder dalpunt of zonder oorzaak | Vijf stappen met doet, denkt, voelt en cijfer, een gevoelslijn, het dalpunt met een oorzaak uit de rij Denkt, en een ontwerpidee met effect en meetteken | Als 2, en een tweede dalpunt of een tweede persona is vergeleken, en het gekozen idee is verdedigd met een afweging |
 | **3 Prototype** (20, samen) | Geen bestand waar iemand iets mee kan | Een bestand met minder dan de vereiste schermen, of knoppen die nergens heen leiden, of geen pad van begin tot eind | Havo minstens vijf schermen, vwo zes, met een scherm voor mislukt. Elke knop leidt naar een bestaand scherm en elk scherm behalve `start` is bereikbaar. De taak is van begin tot eind te doen. `v1` en `v2` zijn bewaard | Als 2, en een tester kan de taak zonder uitleg doen. Het ontwerpidee uit de reis is zichtbaar aanwezig, en de teksten zijn in de woorden van de persona |
 | **4 Test en bijsturen** (15, samen) | Geen test | Een test met aanwijzing, of zonder telling van tikken, of notities die meningen zijn | Testnotitie met taak zonder aanwijzing, tikken en nodige tikken, waar hij zocht, wat hij zei, gevoel. `v2` met precies één wijziging bij het gekozen probleem en een verwachting als getal. Vwo: ook de tweede tester uit UX2.4 (opdracht 6) is vergeleken met de eerste | Als 2, en de uitkomst van `v2` is gemeten (een hertest) en vergeleken met de verwachting |
-| **5 Verantwoording van keuzes** (20, alleen) | Geen verantwoording, of alleen meningen ("mooi", "fijn") | Een keuze met een algemene reden zonder persona, getal of eigen test | Havo drie, vwo vier keuzes. Bij elke keuze: de keuze concreet, voor wie en waar (persona en stap), het effect met een verwachting als getal, het bewijs uit de eigen test (klopt of klopt niet, met een reden uit de notitie) en wat het betekent | Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het ontwerp en wat daarom veranderde. Elk effect past bij zijn keuze |
+| **5 Verantwoording van keuzes** (20, alleen) | Geen verantwoording, of alleen meningen ("mooi", "fijn") | Een keuze met een algemene reden zonder persona, getal of eigen test | Havo drie, vwo vier keuzes. Bij elke keuze: de keuze concreet, voor wie en waar (persona en stap), het effect met een verwachting als getal, en wat het betekent. Bij minstens één keuze staat bewijs uit de eigen test. Bij de andere mag "nog niet getoetst" staan, met hoe je het zou toetsen. | Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het ontwerp en wat daarom veranderde. Elk effect past bij zijn keuze |
 | **6 Effecten verklaren** (15, alleen) | Geen effect benoemd | Een effect genoemd ("het is fijner") zonder soort (denken, doen, voelen) of zonder te zeggen hoe de keuze het veroorzaakt | Bij elke keuze het soort effect (denken, doen of voelen), een uitleg hoe de keuze dat veroorzaakt, en minstens twee verschillende soorten effect in het dossier. Vwo: ook bij minstens één keuze een neveneffect of een gebruiker voor wie het anders uitpakt | Als 2, en een neveneffect of een gebruiker voor wie het anders uitpakt is benoemd. Vwo: ook wie benadeeld kan worden (bijvoorbeeld door een haak of een verborgen keuze uit UX1.3 en UX1.4; wie UX1.6 had, kan de drie vragen daaruit gebruiken) en hoe je dat zou toetsen |
 | **7 Terugblik en logboek** (5, alleen) | Terugblik en logboek leeg | Algemene zinnen ("het ging goed"), logboek deels ingevuld | Havo twee, vwo drie dingen die één tester niet kan zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je anders zou doen. Logboek met de eigen bijdrage en de gebruikte hulp. Vwo: ook een volgende test (taak, aantal testers, wat meten) | Als 2, en een volgende test is beschreven (taak, aantal testers, wat meten) met de reden waarom hij het antwoord geeft. Het logboek beschrijft een moment waarop de uitslag het plan veranderde |
-| **8 Uitleg in gesprek** (10, alleen) | Kan een eigen keuze niet uitleggen | Zegt wat er staat, niet waarom | Legt in eigen woorden een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze die de partner bedacht | Als 2, en voorspelt wat er zou veranderen bij een andere persona of een andere beperking |
+| **8 Uitleg in gesprek** (10, alleen) | Kan een eigen keuze niet uitleggen | Zegt wat er staat, niet waarom | Legt in eigen woorden een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze die de partner opschreef | Als 2, en voorspelt wat er zou veranderen bij een andere persona of een andere beperking |
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de aantallen: havo vijf schermen, drie keuzes, twee dingen die één tester niet kan zeggen; vwo zes schermen, een tweede tester, vier keuzes, drie dingen en een beschreven volgende test, en bij onderdeel 6 een neveneffect met wie er last van kan hebben.
 
-**Onderdeel 8** bepaal ik zo: het gemiddelde van de twee vragen (tijdens het schrijven en bij het inleveren), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Wat ik in de les niet haal, doe ik in een pauze of de eerstvolgende les, vóór het cijfer.
+**Onderdeel 8** is het niveau van die ene vraag.
 
 **Onderdeel 7** kijkt naar wat er is, niet naar hoe mooi het is. Een leerling die de mijlpalen op tijd afrondt maar geen moment beschrijft waarop de uitslag het plan veranderde, zit op niveau 2.
 
-**Onderdeel 3 en de implementatie.** Het prototype is de implementatie van de eenvoudige toepassing. De rubric toetst de eigen bijdrage via de twee vragen in het gesprek: "Laat zien hoe je een scherm toevoegt" of "Waarom doet deze knop niets?" Een leerling die zijn eigen bestand niet kan aanpassen, krijgt voor onderdeel 3 niet hoger dan niveau 1, ook als het tweetal een goed bestand heeft.
+**Onderdeel 3 en de implementatie.** Het prototype is de implementatie van de eenvoudige toepassing. De rubric toetst de eigen bijdrage in het gesprek met een extra vraag als je twijfelt: "Laat zien hoe je een scherm toevoegt" of "Waarom doet deze knop niets?" Een leerling die zijn eigen bestand niet kan aanpassen, krijgt voor onderdeel 3 niet hoger dan niveau 1, ook als het tweetal een goed bestand heeft.
 
 ## Het cijfer berekenen
 
@@ -117,21 +117,21 @@ Waarom deze keuzes: de verantwoording laat zien dat de leerling zijn eigen ontwe
 
 ## Het gesprek en het aftekenen
 
-**Mijlpalen aftekenen (begin UX2.5, tijdens het schrijven).** Mijlpaal 3: versie 1 loopt van begin tot de bevestiging, minstens het vereiste aantal schermen, `v1` bewaard. Mijlpaal 4: testnotitie ingevuld, met naam van de tester, tikken, waar hij zocht, wat hij zei en gevoel. Mijlpaal 5: `v2` met één wijziging, verwachting als getal. De checklists met veelgemaakte fouten staan in [de antwoorden van UX2.4](../UX2.4-practicum-bouwen-en-bijsturen/antwoorden.md). Mijlpaal 6 is het inleveren zelf.
+**Mijlpalen nakijken (op de ingeleverde bestanden).** Mijlpaal 3: versie 1 loopt van begin tot de bevestiging, minstens het vereiste aantal schermen, `v1` bewaard. Mijlpaal 4: testnotitie ingevuld, met naam van de tester, tikken, waar hij zocht, wat hij zei en gevoel. Mijlpaal 5: `v2` met één wijziging, verwachting als getal. De checklists met veelgemaakte fouten staan in [de antwoorden van UX2.4](../UX2.4-practicum-bouwen-en-bijsturen/antwoorden.md). Mijlpaal 6 is het inleveren zelf.
 
-**De twee korte vragen (onderdeel 8).** Ongeveer één minuut per vraag, aan elke leerling apart, nooit in aanwezigheid van de partner als die kan voorzeggen.
+**De vraag in gesprek (onderdeel 8).** Stel elke leerling één vraag, over een keuze die de partner opschreef. Ongeveer een minuut, apart, nooit waar de partner kan voorzeggen. Wie je in de les niet sprak, spreek je in de eerste tien minuten van de volgende informaticales, vóór het cijfer.
 
-- Vraag 1 (tijdens het schrijven): "Waarom is dit zo ontworpen? Voor wie, en welk effect verwacht je?" of "Laat zien hoe je in je bestand een scherm toevoegt."
-- Vraag 2 (bij het inleveren): wijs een keuze van de partner aan. "Waarom is dit zo ontworpen? Wat klopte er niet in de test?" Of: "Wat zou er veranderen bij een andere persona, bijvoorbeeld iemand van zeventig?" (niveau 3).
+- "Waarom is dit zo ontworpen? Voor wie, en welk effect verwacht je?"
+- Voor niveau 3 vraag je door: "Wat zou er veranderen bij een andere persona, bijvoorbeeld iemand van zeventig?"
 
-Bij niveau 1 vraag ik door: "Wat staat er in je werkblad bij verwachting?" en geef geen antwoord. Bij niveau 0 stel ik de vraag een tweede keer na het lezen van het werkblad.
+Bij niveau 1 vraag je: "Wat staat er bij de verwachting?" en geef je geen antwoord.
 
 ## Controlevragen en exit-ticket
 
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Waarom verander je per versie één ding? | A (dan zie je welke wijziging het verschil maakte) |
-| Ontdekken | Welk antwoord op "waarom?" houdt stand | B (effect, gebruiker, bewijs) |
+| Ontdekken | Welk antwoord blijft goed als je doorvraagt? | B (effect, gebruiker, bewijs) |
 | 1 | Wat hoort niet in je verantwoording? | D (dat je het zelf mooi vindt) |
 | 2 | Je verwachting klopte niet: wat schrijf je? | C (wat het zegt over mijn ontwerp en wat ik verander) |
 | 3 | "Een grote knop, beter voor gebruikers": welk niveau? | B (niveau 1) |
@@ -140,9 +140,11 @@ De goede letters zijn A, D, C en B: ze volgen elkaar niet op dezelfde letter.
 
 **Opdrachten op het werkblad.** Opdracht 1: verantwoording 1 tot en met 3 (T2), verantwoording 4 voor vwo (I). Opdracht 2, de collegiale check (T2). Opdracht 3, de terugblik (I). Opdracht 4, het logboek, krijgt geen label. Opdracht 1 tot en met 4 hebben geen vast antwoord: gebruik het uitgewerkte voorbeeld en de rubric hierboven.
 
-**Exit-ticket (slide 16).** Gegeven bij vraag 1: persona Noor, scherm gegevens, verwachting 3 tikken.
+**Opdracht 5.** (I) Voorbeeld: "Ik koos een grote knop. Noor, stap 3, cijfer 1. Op doen: sneller tikken, 3 tikken. De test gaf 3 tikken." De vier delen staan er, maar versie 1 had ook al 3 tikken. De uitslag laat dus niet zien dat de keuze hielp. Goed is elk voorbeeld waarin een deel er staat maar niet klopt of niet bij de keuze past.
 
-1. (T2) Doel 1. **Een goede verantwoording.** "Ik maak Andere tijd kiezen een tekstlinkje, geen knop. Noor haast zich op het scherm gegevens en wil alleen bevestigen. Het effect is op doen: minder per ongeluk tikken; ik verwacht 3 tikken. De test gaf 4 tikken: niemand tikt nog per ongeluk op Andere tijd kiezen, maar de tik op de titel is gebleven." Vier delen: keuze, voor wie en waar, effect met getal, bewijs. Drie zinnen volstaan, als de vier delen erin zitten. Veelgemaakt: "Het is beter voor gebruikers" zonder persona, getal of uitslag; of de uitslag zonder te zeggen wat die betekent.
-2. (I) Doel 2. **Een probleem is weg en een ander bleef.** De verwachting klopte niet: dat zegt iets over het ontwerp (er was meer dan één probleem). Niet goed: "de tester deed het fout" (de schuld buiten het ontwerp) of "niets, het klopte bijna".
+**Exit-ticket (slide 16).** Gegeven bij vraag 1: Fenna, haar busapp, 1 tik verwacht en getest.
+
+1. (T2) Doel 1. **Een goede verantwoording.** "De app opent meteen op de eigen bus, niet op een zoekscherm. Fenna heeft haast en wil weten wanneer haar bus komt. Op doen: minder tikken; ik verwacht 1 tik. De test gaf 1 tik: de verwachting klopte bij deze ene tester." Vier delen: keuze, voor wie en waar, effect met getal, bewijs. Veelgemaakt: "Het is beter voor gebruikers" zonder persona, getal of uitslag; of de uitslag zonder te zeggen wat die betekent.
+2. (I) Doel 2. **Wat het zegt, en wat je verandert.** Voorbeeld: "Ik verwachtte 2 tikken en telde er 5. Mijn ontwerp heeft nog iets in de weg zitten. Ik zoek in de notitie waar de extra tikken zaten en verander daar één ding." Niet goed: "de tester deed het fout" (de schuld buiten het ontwerp) of "niets".
 3. (I) Doel 3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, afhaken). Veelgemaakt: een percentage geven ("100 procent kon het"), of alleen schrijven dat één tester weinig is zonder te zeggen wat er ontbreekt.
 4. Geen label. Vrije reflectie; noteer wat leerlingen noemen voor je eigen lesplan.
