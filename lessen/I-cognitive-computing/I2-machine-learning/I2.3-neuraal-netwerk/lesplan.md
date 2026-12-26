@@ -1,4 +1,4 @@
-# Lesplan I2.3: Een neuraal netwerk van binnen
+# Lesplan I2.3: Hoe een neuraal netwerk werkt
 
 Een machine met drie knoppen kan leren wanneer hij ja of nee moet zeggen. Voor EN en OF vindt de klas de goede stand vrij snel. Voor XOR zoekt iedereen zich suf, en het lukt niemand. Dat ligt niet aan de klas: één neuron kan het niet. De leerlingen ontdekken waarom, en rekenen met de hand een netwerk van drie neuronen door dat het wel kan.
 
@@ -10,8 +10,8 @@ Een machine met drie knoppen kan leren wanneer hij ja of nee moet zeggen. Voor E
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.2 Leren van voorbeelden: een lijn door punten |
-| **Volgende les** | I2.4 Trainen, testen en waarom het misgaat |
+| **Vorige les** | I2.2 Machine learning: leren van voorbeelden |
+| **Volgende les** | I2.4 Een AI-model trainen en testen |
 | **Voorkennis** | het model uit I2.2: een lijn met twee knoppen, een fout, leren is knoppen zoeken; functies met parameters en `return`, `if` (D1.5, D1.11); `and` en `or` (D1.6) |
 
 Woorden in deze les: **neuron** (telt op en kiest aan of uit), **gewicht** (hoe zwaar een invoer meetelt), **bias** (de b uit I2.2), **verborgen laag** (de neuronen tussen invoer en uitvoer), **netwerk** en **knoppen** (alle gewichten en biassen samen). Woorden als activatiefunctie, sigmoïde en ReLU komen niet voor: "groter dan 0" is genoeg.
@@ -107,7 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | w1 = 2, w2 = 3, b = −1, invoer 1 en 1: uitvoer? | D (1) | 1 | Nog een: w1 = 1, w2 = −2, b = 0, invoer 1 en 1 geeft 0 |
-| 2 | 10 | Waarom lukt XOR niet met één neuron? | C (één lijn scheidt de enen niet af) | 2 | Slide 9: schuif de lijn opnieuw |
+| 2 | 10 | Waarom lukt XOR niet met één neuron? | C (één lijn kan de enen niet apart zetten) | 2 | Slide 9: schuif de lijn opnieuw |
 | 3 | 12 | Wat is de invoer van het laatste neuron? | B (h1 en h2) | 3 | Slide 11, klik 3: wijs de pijlen aan |
 | 4 | 14 | Wanneer geeft het netwerk 1 (opdracht 3)? | A (als x1 en x2 gelijk zijn) | 3 | Vul de tabel samen in op het bord |
 | 5 | 16 | Wat is `h2 = neuron(x1, x2, 1, 1, -1)`? | C (een neuron dat EN rekent) | 3 | Laat elk argument van `neuron` benoemen |
@@ -132,7 +132,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 9 minuten.** Begin pas als moment 3 en 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2 en 4a tot en met 4c, vwo opdracht 2 en dan 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, is huiswerk.
+Havo maakt opdracht 2 (5 minuten) en 4a tot en met 4c (4 minuten), vwo opdracht 2 (4 minuten) en 5 (5 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo opdracht 4 (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ Wie bij een moment fout had, maakt eerst met jou opdracht 2. Vraag tijdens het r
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 19, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. w1 = 1, w2 = 2, b = −2, invoer 1 en 0: uitvoer? (doel 1, antwoord: 0, want de som is −1)
 2. Waarom lukt XOR niet met één neuron? (doel 2: één neuron trekt één rechte lijn, en de enen liggen schuin tegenover elkaar)
@@ -178,7 +178,7 @@ Na de les: vraag 1: 0 … %, −1 … %, anders … %. Vraag 2 goed … %. Vraag
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Een computer met Python alleen voor opdracht 6 (mag thuis); er zijn geen extra bibliotheken nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, omgevouwen onder opdracht 1: verderop staat het antwoord op de XOR-puzzel.
+- Per leerling een wisbordje, stift en briefje voor het exit-ticket.
+- Een computer met Python alleen voor opdracht 6 (extra, mag thuis); er zijn geen extra bibliotheken nodig.
 - Slide 3, 4 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

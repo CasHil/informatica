@@ -1,6 +1,8 @@
-# Werkblad I2.1: Regels schrijven of laten leren
+# Werkblad I2.1: Zelf regels schrijven of een computer laten leren
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je ontdekt hoe een computer zelf spam kan leren herkennen.
 
 > **Zo leert het spamfilter.**
 > - Een **voorbeeld** is een bericht met het goede antwoord erbij: spam (+1) of geen spam (−1).
@@ -48,7 +50,7 @@ Spam of geen spam? ..............
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | score | | | | | | | | | | | | |
 
-**b.** Beoordeel deze drie berichten. Schrijf de score van elk woord, de som en spam of geen spam op.
+**b.** Beoordeel deze drie berichten. Schrijf per bericht de score van elk woord, de som en spam of geen spam op.
 
 1. klik hier voor pizza
 2. is er pizza
@@ -56,7 +58,7 @@ Spam of geen spam? ..............
 
 **c.** Er komt een zesde voorbeeld bij: "gratis les voor jou", geen spam (−1). Reken de som van bericht 3 uit **b** opnieuw uit.
 
-**d.** Wat zegt je antwoord bij **c** over een programma dat leert?
+**d.** Wat zegt je antwoord bij **c** over een programma dat leert? Schrijf één zin.
 
 ## Opdracht 3: klopt de stelling? (havo)
 
@@ -124,3 +126,20 @@ print(beoordeel("klik hier voor gratis muziek", scores))
 **c.** Bedenk drie eigen berichten. Voorspel bij elk de som en controleer die.
 
 **d.** Vergist het programma zich bij een van je berichten? Welke voorbeelden zou je dan toevoegen?
+
+**e.** Bestaan er twee berichten, wel spam en geen spam, die dit programma nooit uit elkaar houdt? Geef een voorbeeld en leg uit.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek eerst in welke berichten het woord staat.
+- **Opdracht 1, hint 2.** Tel voor elk van die berichten het punt van het antwoord op: spam +1, geen spam −1.
+- **Opdracht 2, hint 1.** Doe één woord tegelijk. Loop alle vijf de berichten na.
+- **Opdracht 2, hint 2.** `pizza` staat in bericht 1, 3 en 4. Welk punt hoort bij elk?
+- **Opdracht 3, hint 1.** Denk aan slide 13. Ging daar alles goed?
+- **Opdracht 3, hint 2.** Bij 2: wie verandert er iets als er nieuwe voorbeelden komen?
+- **Opdracht 4, hint 1.** Bij a: hoe vaak loopt de code over het woord `nu` in dit bericht?
+- **Opdracht 4, hint 2.** Bij e: wanneer is de grens 2 gekozen, vóór of na het zien van de antwoorden?
+- **Opdracht 5, hint 1.** Bij a: gebruik de scores die je op het bord zag.
+- **Opdracht 5, hint 2.** Bij e: kijk naar de regel met `totaal`. Maakt de volgorde van de woorden uit?

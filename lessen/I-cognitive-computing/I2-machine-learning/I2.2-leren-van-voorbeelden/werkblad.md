@@ -1,6 +1,8 @@
-# Werkblad I2.2: Een lijn die leert
+# Werkblad I2.2: Machine learning: leren van voorbeelden
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je zoekt een lijn waarmee je een cijfer kunt voorspellen.
 
 ## Opdracht 1: teken de beste lijn
 
@@ -74,7 +76,7 @@ De computer trainde op alle acht leerlingen van opdracht 1 en vond: voorspeld ci
 | --- | --- | --- | --- | --- |
 | voorspeld cijfer | | | | |
 
-**b.** Bij 14 uur komt er een cijfer uit dat niet kan. Waarom gaat het model hier mis?
+**b.** Bij 14 uur komt er een cijfer uit dat niet kan. Waarom gaat het model hier mis? Schrijf het in twee zinnen.
 
 **c.** Hoeveel uur moet je volgens het model oefenen voor een 7? Los 0,7 · uren + 2,7 = 7 op en rond af op één decimaal.
 
@@ -84,6 +86,8 @@ Drie leerlingen: (1 uur, cijfer 2), (2 uur, cijfer 2) en (3 uur, cijfer 8). Twee
 
 - lijn P: voorspeld cijfer = 3 · uren − 1
 - lijn Q: voorspeld cijfer = 3 · uren − 2
+
+Vul bij **a** de tabel in. Schrijf **b** tot en met **f** onder de opdracht.
 
 **a.** Vul de verschillen in (lijn min echt).
 
@@ -143,4 +147,21 @@ print("fout:", round(beste_fout, 2))
 
 **e.** (vwo) Zet eerst de acht uren en cijfers van opdracht 1 terug. Maak dan de stapjes tien keer zo klein: gebruik `range(0, 201)` en `range(0, 601)`, en deel door 100. Wat worden *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu?
 
-**f.** (vwo) Zet `import statistics` bovenaan en print `statistics.linear_regression(uren, cijfers)`. Vergelijk de uitkomst met je antwoord bij **e**.
+**f.** (vwo) Zet `import statistics` bovenaan en print `statistics.linear_regression(uren, cijfers)`. `slope` is *a*, `intercept` is *b*. Vergelijk de uitkomst met je antwoord bij **e**.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Leg je liniaal zo dat er stippen boven en onder liggen.
+- **Opdracht 1, hint 2.** Bij c: trek je lijn door tot 0 uur. Lees daar het cijfer af.
+- **Opdracht 2, hint 1.** Wat zegt de lijn bij 2 uur? Vul 2 in bij `uren`.
+- **Opdracht 2, hint 2.** Bij 2 uur: lijn 3, echt 5. Reken eerst 3 − 5 uit.
+- **Opdracht 3, hint 1.** Vul eerst de hele kolom van de lijn in. Kijk dan naar het verschil.
+- **Opdracht 3, hint 2.** Lijn A bij 1 uur is 1 · 1 + 3. Tel aan het eind de kwadraten op.
+- **Opdracht 4, hint 1.** Hoeveel uur oefenden de acht leerlingen? Vergelijk dat met 14 uur.
+- **Opdracht 4, hint 2.** Bij c: haal eerst aan beide kanten 2,7 weg.
+- **Opdracht 5, hint 1.** Reken eerst per lijn wat hij voorspelt bij 1, 2 en 3 uur.
+- **Opdracht 5, hint 2.** Bij e: welke lijn mist één punt ver? Wat doet kwadrateren daarmee?
+- **Opdracht 6, hint 1.** Hoeveel waarden geeft `range(0, 21)`? En `range(0, 61)`?
+- **Opdracht 6, hint 2.** Bij d: zet `teller = 0` boven de lussen.

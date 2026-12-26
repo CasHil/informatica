@@ -3,7 +3,7 @@
     "component": "Berichten",
     "slug": "spam-herkennen-met-regels",
     "titel": "Spam herkennen met regels",
-    "intro": "Een regel die je zelf schrijft: staat er **gratis** in, dan is het spam. Klik op **Volgende** en zie bij elk bericht het goede antwoord. Kijk of de regel het goed had.",
+    "intro": "Vangt de regel met **gratis** alle spam? De regel zegt: staat er gratis in, dan is het spam. Klik op **Start** en kijk per bericht.",
     "begrippen": [
       {
         "term": "Spam",
@@ -43,7 +43,7 @@
     "component": "WoordScores",
     "slug": "woordscores-uit-voorbeelden",
     "titel": "Woordscores uit voorbeelden",
-    "intro": "Elk woord begint met score 0. Een woord in een spambericht gaat 1 omhoog, een woord in een gewoon bericht 1 omlaag. Klik op **Volgende** en zie voorbeeld voor voorbeeld hoe de balken veranderen.",
+    "intro": "Welke woorden horen het meest bij spam? Spam telt +1 per woord, geen spam −1. Klik op **Start** en volg de balken.",
     "begrippen": [
       {
         "term": "Voorbeeld",
@@ -92,7 +92,7 @@
     "dia": 13,
     "slug": "spam-beoordelen-met-scores",
     "titel": "Spam beoordelen met scores",
-    "intro": "Het programma telt de scores van alle woorden op. Is de som groter dan 0, dan noemt het het bericht spam. Klik op **Volgende** en tel mee.",
+    "intro": "Heeft het programma altijd gelijk? Is de som van de scores groter dan 0, dan zegt het spam. Klik op **Start** en tel mee.",
     "begrippen": [
       {
         "term": "Som",
@@ -131,7 +131,7 @@
     "slug": "beslisboom",
     "titel": "Beslisboom",
     "stappen": 5,
-    "intro": "Een beslisboom is een rij ja-nee-vragen die eindigt bij een antwoord. De computer zoekt die vragen zelf uit tien dagen in een logboek: het weer, en of Sam naar het strand ging. Klik op **Volgende** en lees onder de boom wat er gebeurt.",
+    "intro": "Welke vraag stelt de computer als eerste? Je ziet tien dagen weer en of Sam naar het strand ging. Klik op **Start** en lees mee.",
     "begrippen": [
       {
         "term": "Blad",
@@ -144,7 +144,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Welke vraag stelt de computer als eerste? Voorspel het en klik dan op **Volgende**.",
+        "vraag": "Welke vraag stelt de computer als eerste? Voorspel het en klik dan op **Start**.",
         "antwoord": "**Schijnt de zon?** Zonder zon ging Sam nooit (dag 4, 5, 8, 9 en 10); met zon 3 keer wel en 2 keer niet. Die vraag splitst de dagen beter dan **Is het warm?**."
       },
       {
