@@ -17,7 +17,7 @@
         "uitleg": "De groei stopt bij een grens, omdat er niet meer mensen of scholen zijn die mee kunnen doen."
       }
     ],
-    "intro": "Dezelfde gegevens kun je op verschillende manieren doortrekken. De punten zijn het aantal van de 1000 scholen in de regio dat een leerhulp-app gebruikt, van 2021 tot en met 2026. Klik op **Start** en daarna op **Volgende**: er komen drie lijnen bij die na 2026 heel anders doorlopen.",
+    "intro": "Hoeveel scholen gebruiken de app in 2036? De punten tonen 2021 tot en met 2026, van 1000 scholen. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 4,
     "onderschriften": [
       "Zes punten: het aantal scholen met de app in 2021 tot en met 2026 (6, 12, 25, 48, 90 en 160). De verticale streep is nu. Wat gebeurt er hierna?",
@@ -60,7 +60,7 @@
         "uitleg": "Moeten twee dingen allebei gebeuren, dan vermenigvuldig je hun kansen. 80% keer 80% is 0,8 × 0,8 = 0,64, dus 64%."
       }
     ],
-    "intro": "Een verhaal over de toekomst gebeurt alleen als alle schakels gebeuren. Hier heeft elke schakel 80% kans, als de vorige gebeurd is. Klik op **Start** en daarna op **Volgende**: er komt steeds een schakel bij, en onder de keten zie je de kans op het hele verhaal.",
+    "intro": "Hoe waarschijnlijk is een verhaal met vijf schakels? Elke schakel heeft 80% kans, als de vorige gebeurd is. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 5,
     "onderschriften": [
       "Nog geen schakels. Elke schakel die je toevoegt, heeft 80% kans als de vorige is gebeurd.",

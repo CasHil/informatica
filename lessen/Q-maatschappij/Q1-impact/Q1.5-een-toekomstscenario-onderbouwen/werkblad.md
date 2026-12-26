@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bedenkt meer dan één toekomst voor een techniek, en zegt hoe sterk je verhaal is.
+
 Hoeveel van de 1000 scholen in de regio gebruiken de leerhulp-app?
 
 | Jaar | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -16,9 +18,15 @@ Hoeveel van de 1000 scholen in de regio gebruiken de leerhulp-app?
 
 **a.** Hoeveel scholen zijn het in 2031 volgens de lineaire lijn? En volgens de exponentiële? Rond af op een heel getal.
 
+................................................................
+
 **b.** De verzadigingslijn geeft in 2031 ongeveer 389. Welke van de drie lijnen kan niet kloppen? Waarom niet?
 
+................................................................
+
 **c.** Wat moet er in de wereld waar zijn om elke lijn te laten kloppen? Schrijf bij elke lijn één aanname (iets wat waar moet zijn).
+
+................................................................
 
 ## Opdracht 2: bedenk vier werelden voor een bezorgrobot
 
@@ -31,7 +39,7 @@ Stel: een bezorgrobot rijdt over de stoep en brengt pakketten rond. Maak **a**, 
 | **Overal op de stoep** | naam: ........ wint: ........ verliest: ........ | naam: ........ wint: ........ verliest: ........ |
 | **Alleen aangewezen routes** | naam: ........ wint: ........ verliest: ........ | naam: ........ wint: ........ verliest: ........ |
 
-**b.** Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke mogelijke onzekerheid of hij onzeker is (ja of nee) en of hij veel invloed heeft (ja of nee). Vul daarna een schema in zoals bij a.
+**b.** Kies zelf twee onzekerheden uit deze vijf. Schrijf achter alle vijf of het onzeker is (ja of nee) en of het veel invloed heeft (ja of nee). Teken daarna in je schrift een schema zoals bij a.
 
 - (a) Wat een robot kost
 - (b) Of gemeenten de stoep openstellen
@@ -54,13 +62,19 @@ Het scenario "Robots overal" heeft vier schakels. Elke kans geldt als de schakel
 
 **a.** Wat is de kans op het hele verhaal? Laat je rekenwerk zien.
 
+................................................................
+
 **b.** Wat is de zwakste schakel? Wat gebeurt er met de kans als je schakel 4 weglaat? Is het verhaal dan sterk?
 
-**c.** (verdieping) Bedenk een signaal dat "Robots overal" scheidt van "Alleen aangewezen routes": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment.
+................................................................
+
+**c.** (huiswerk) Bedenk een signaal dat "Robots overal" scheidt van "Alleen aangewezen routes": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment.
+
+................................................................
 
 ## Opdracht 4: schrijf een onderbouwing (extra)
 
-Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen:
+Kies een van je vier werelden uit opdracht 2. Schrijf in je schrift zes zinnen:
 
 1. de naam;
 2. de twee aannames;
@@ -71,7 +85,7 @@ Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen:
 
 ## Opdracht 5: reken het na met Python (verdieping, huiswerk)
 
-Je hebt een computer met Python nodig. De formules voor `factor` en `verzadiging` hoef je niet te begrijpen.
+Je hebt een computer met Python nodig. Schrijf je antwoorden in je schrift. De formules voor `factor` en `verzadiging` hoef je niet te begrijpen.
 
 ```python
 import math
@@ -95,3 +109,34 @@ print(round(kans * 100))
 **b.** Voer de code uit en schrijf de uitvoer op. Welk getal in de uitvoer is onmogelijk, en waarom?
 
 **c.** Zet in de lijst met kansen de schakels van opdracht 3 en voer de code opnieuw uit. Wat is de uitkomst?
+
+## Opdracht 6: hoe sterk moet een schakel zijn? (extra)
+
+**a.** Een verhaal heeft vijf schakels die allemaal even waarschijnlijk zijn. Het hele verhaal moet minstens 50% kans hebben. Hoe groot moet elke schakel minstens zijn, in hele procenten?
+
+................................................................
+
+**b.** Bestaat er een extra schakel die een verhaal waarschijnlijker maakt? Leg uit.
+
+................................................................
+
+**c.** Twee verschillende verhalen eindigen hetzelfde. Elk heeft 30% kans, en ze kunnen niet allebei gebeuren. Hoe groot is de kans op dat einde? Waarom maak je hier geen keersom?
+
+................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Van 2026 naar 2031 zijn het vijf stappen. Wat doe je bij elke stap?
+- **Opdracht 1, hint 2.** Bij b: vergelijk je getallen met de eerste zin boven de tabel.
+- **Opdracht 2, hint 1.** Lees eerst links en boven. Wat is er in dat vakje allebei waar?
+- **Opdracht 2, hint 2.** Vraag per vakje: wie heeft hier iets aan, en wie heeft er last van?
+- **Opdracht 2, hint 3.** Bij b: vraag bij elk ding of we nu al weten hoe het loopt.
+- **Opdracht 3, hint 1.** Lees het kader. Begin met alleen schakel 1 en 2.
+- **Opdracht 3, hint 2.** Neem die uitkomst en reken verder met schakel 3.
+- **Opdracht 3, hint 3.** Bij c: wat zie je wel bij "overal" en niet bij "aangewezen routes"?
+- **Opdracht 4, hint 1.** Wat moet er na elkaar gebeuren voordat jouw wereld er is? Schrijf dat als rijtje.
+- **Opdracht 5, hint 1.** Bij a: volg de lus regel voor regel en schrijf `kans` steeds op.
+- **Opdracht 6, hint 1.** Probeer 80% en 90% met je rekenmachine. Wat zie je?
+- **Opdracht 6, hint 2.** Bij c: stel je honderd mogelijke toekomsten voor. In hoeveel zie je dat einde?
