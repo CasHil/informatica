@@ -31,7 +31,7 @@ De doelen komen pas op slide 6, na het kluisjesspel: de klas ontdekt eerst zelf 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de lagen | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 en 4 | Speelt het geheugen bij de kluisjes | Schrijft in tweetallen vragen op (opdracht 1) |
+| 0:03 | Ontdekken | 3 en 4 | Speelt het geheugen bij de kluisjes | Schrijft in tweetallen vragen op kladpapier (opdracht 1) |
 | 0:12 | Uitleg: adres en inhoud | 5 | Geeft de twee namen | Zegt het in eigen woorden |
 | 0:14 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:15 | Controle van begrip | 7 | Wisbordvraag: adres of inhoud? | Schrijft een letter op |
@@ -69,7 +69,7 @@ Vraag daarna mondeling: "Welke index heeft het eerste element van een lijst?" Nu
 **Slides 3 en 4, 9 minuten.** Jij speelt het geheugen met de kluisjes op slide 4.
 
 1. Zeg de regels: "Jij bent de processor, ik ben het geheugen. Je mag mij alleen getallen vragen; ik zeg niets uit mezelf. In elke hand past één getal. Rekenen doe je zelf."
-2. De opdracht staat op slide 4: tel kluisje 0 tot en met 3 op en bewaar het totaal in kluisje 9. Tweetallen schrijven in drie minuten hun vragen op (opdracht 1). Zeg alleen: "Hoe weet ik welk getal je bedoelt?"
+2. De opdracht staat op slide 4: tel kluisje 0 tot en met 3 op en bewaar het totaal in kluisje 9. Tweetallen schrijven in drie minuten hun vragen op kladpapier (opdracht 1). Zeg alleen: "Hoe weet ik welk getal je bedoelt?"
 3. Een tweetal leest zijn vragen voor en jij voert ze uit: LEES is op een kluisje klikken, SCHRIJF is de knop, een getal en kluisje 9. De getallen zijn 14, 9, 23 en 6; het totaal is 52.
 4. Vraag: "Hoe wist ik welk getal je wilde?" (het nummer) "Hoeveel vragen had je nodig?" (vijf) "Hoe hield je het tussentotaal vast?" (in een hand of op papier).
 
@@ -122,7 +122,7 @@ Vraag na moment 3 mondeling: "Welk onderdeel rekende, welk bewaarde tijdelijk, w
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6 (a, c en d kunnen op papier); die is voor iedereen huiswerk, samen met wat niet af is. Reken op ongeveer 15 minuten. Deel b vraagt een computer met Python; wie die thuis niet heeft, doet dat op school. Deel e is extra.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6 (a, c en d kunnen op papier); die is voor iedereen huiswerk, samen met wat niet af is. Reken op ongeveer 15 minuten. Deel b vraagt een computer met Python; wie die thuis niet heeft, doet a, c en d op papier en b op school. Deel e is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -170,7 +170,7 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 
 ## Materiaal
 
-- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling; kladpapier per tweetal. Deel het werkblad pas uit bij slide 12: het laat al zien hoe je het geheugen iets vraagt.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - De kluisjes op slide 4 bedien je zelf; **Opnieuw** zet alles terug. Op slide 8 en 10 klik je per stap; terugklikken werkt ook.
 - Geen computer nodig in de les. Opdracht 6 (huiswerk) vraagt Python, bijvoorbeeld Thonny.

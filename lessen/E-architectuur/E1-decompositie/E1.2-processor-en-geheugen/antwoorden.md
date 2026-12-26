@@ -85,7 +85,7 @@ Daarna staat op adres 0 de 8 en op adres 1 de 3. Beide LEES-opdrachten moeten v√
 
 **b.** (I) LEES 0 naar A haalt de 3. SCHRIJF A naar 1 zet de 3 op adres 1, en dan is de 8 weg. Je hebt een tweede plek nodig om de 8 vast te houden, bijvoorbeeld B.
 
-**c.** (I) Twee van deze redenen: snel geheugen is duur per GB; er past weinig van in een computer; werkgeheugen vergeet alles bij stroomuitval, dus je hebt toch opslag nodig die onthoudt; opslag is goedkoop per GB, dus daar past veel in.
+**c.** (I) Twee van deze redenen: werkgeheugen is leeg zonder stroom, dus na uitzetten zijn alle programma's en bestanden weg; je moet na elke start alles opnieuw ergens vandaan halen; voor hetzelfde geld past er veel minder in dan in opslag.
 
 ## Opdracht 6
 

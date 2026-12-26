@@ -13,7 +13,7 @@ Wie rekent, wie onthoudt?
 
 <!--
 Les E1.2. Vorige les: E1.1 Een computer in lagen: van app tot chip. Volgende les: E1.3 Ophalen en uitvoeren.
-Klaarleggen: wisbordjes en stiften, werkblad E1.2 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, kladpapier, werkblad E1.2 (één per leerling, pas uitdelen bij slide 12), exit-tickets.
 Woorden uit E1.1 die ik gebruik: fysieke laag, logische laag, toepassingslaag. Vandaag zitten we in de fysieke laag.
 -->
 
@@ -58,7 +58,7 @@ Bewaar het totaal in kluisje 9. Schrijf op wat je mij vraagt.
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet. De kluisjes zijn dicht; de getallen weet alleen ik (14, 9, 23, 6 in kluisje 0 tot en met 3; totaal 52).
-Drie minuten: tweetallen schrijven hun vragen op (werkblad opdracht 1). Ze kiezen zelf hoe ze het geheugen aanspreken.
+Drie minuten: tweetallen schrijven hun vragen op kladpapier (opdracht 1; het werkblad komt pas bij slide 12). Ze kiezen zelf hoe ze het geheugen aanspreken.
 Daarna één tweetal voorlezen en ik voer hun vragen uit: LEES (klik op het kluisje), later SCHRIJF (zet de knop op SCHRIJF, typ het getal, klik op kluisje 9). Zo zien we of de lijst klopt.
 Vragen: "Hoe wist ik welk getal je wilde?" (met het nummer) "Hoeveel keer moest je mij iets vragen?" (vijf: vier keer lezen, één keer schrijven). "Hoe hield je het tussentotaal vast?" (in een hand, op papier: dat doet de processor met registers)
 Een leerling zegt in eigen woorden wat het geheugen deed en wat de processor deed. Verwacht: de processor rekende, het geheugen bewaarde en gaf alleen antwoord op een nummer.
@@ -113,6 +113,7 @@ Wie A kiest, draait adres en inhoud om. Dan ga ik terug naar slide 5: "het numme
 Wie C kiest, denkt dat 3 het resultaat is van een berekening. Er wordt niets uitgerekend: het geheugen zoekt het vakje.
 Wie D kiest, bedoelt de hele regel LEES 3: dat is de opdracht, de 3 is het adres.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "LEES 5 geeft 1. Wat is 5, wat is 1?"
+Meteen daarna, duim omhoog of omlaag: "Is de 7 die je terugkrijgt een voorbeeld van een adres?" (nee)
 -->
 
 ---
@@ -163,7 +164,7 @@ clicks: 4
 <StroomUit />
 
 <!--
-UITLEG stap 2 (0:24 tot 0:27). Eén nieuw idee: er zijn twee soorten geheugen met een verschillende taak. Het werkgeheugen is snel en wordt leeg als de stroom uitvalt. De opslag (een SSD of harde schijf) is langzamer en bewaart alles voor altijd. Bij klik 4 voorspel ik eerst: "Wat is er na de stroomuitval nog?"
+UITLEG stap 2 (0:24 tot 0:27). Eén nieuw idee: er zijn twee soorten geheugen met een verschillende taak. Het werkgeheugen is snel en wordt leeg als de stroom uitvalt. De opslag (een SSD of harde schijf) is langzamer en bewaart alles ook zonder stroom. Bij klik 4 voorspel ik eerst: "Wat is er na de stroomuitval nog?"
 Klik 1: "Je start Word. Het programma staat in de opslag, maar de processor werkt met het werkgeheugen. Dus er gaat een kopie naartoe."
 Klik 2: "Je opent je verslag: ook een kopie."
 Klik 3: "Je typt een nieuwe alinea. Die staat alleen in het werkgeheugen, de opslag heeft de oude versie nog. Daarom moet je op Opslaan klikken."
@@ -188,6 +189,7 @@ Wie A kiest, weet niet dat er twee soorten geheugen zijn. Dan ga ik terug naar s
 Wie B kiest, denkt dat alles weg is. De opslag blijft bewaard zonder stroom.
 Wie C kiest, denkt dat Word zelf verdwijnt. Word staat in de opslag en komt weer in het werkgeheugen bij de volgende start.
 Vervolgvraag mondeling, doel 1: "Welk onderdeel rekende, welk onderdeel bewaarde tijdelijk, welk bewaarde blijvend?" (processor, werkgeheugen, opslag).
+Meteen daarna, duim omhoog of omlaag: "Is de SSD van je laptop een voorbeeld van werkgeheugen?" (nee)
 -->
 
 ---
@@ -216,6 +218,8 @@ Ik doe de eerste twee: "LEES 1: adres 1 bevat 9, dus A is 9. LEES 2: adres 2 bev
 Wij doen de volgende twee: de klas zegt A na regel 3 (11) en wat er in vakje 3 komt (11). Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet de laatste drie alleen. Daarna controle 4 op de volgende slide.
 Antwoord: A = 7, B = 4, geheugen na afloop 4, 9, 2, 11, 8, 1, 7, 3.
+Nu deel ik het werkblad uit: het laat zien hoe je het geheugen iets vraagt.
+Wie klaar is: verander alleen regel 5, zodat er op adres 6 een 10 komt. (LEES 5 naar B)
 -->
 
 ---

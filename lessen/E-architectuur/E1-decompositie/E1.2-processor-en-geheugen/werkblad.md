@@ -67,7 +67,7 @@ Zo staat het geheugen aan het begin:
 | 1 | Je typt een alinea in Word, maar slaat nog niet op. Waar staat de alinea? | |
 | 2 | Je zet je telefoon uit. De volgende dag staan je foto's er nog. Waar staan ze? | |
 | 3 | 7 en 5 worden opgeteld. Wie doet dat? | |
-| 4 | Je opent 30 tabbladen en de computer wordt traag. Wat zit er vol? | |
+| 4 | Je opent 30 tabbladen tegelijk. De computer wordt traag: er is bijna geen plek meer voor wat je nu gebruikt. Wat zit er vol? | |
 | 5 | Je start een spel dat in de opslag staat. Waar komt de kopie te staan die draait? | |
 
 **b.** Een telefoon heeft "8 GB" en "128 GB" (GB zegt hoeveel erin past). Welk getal is de opslag? ........
@@ -118,11 +118,13 @@ Zo staat het geheugen aan het begin:
 
 .................................................................................................
 
-**c.** Waarom bestaat een computer niet alleen uit razendsnel werkgeheugen? Geef twee redenen. Gebruik de woorden *werkgeheugen* en *opslag*. Schrijf het op je eigen papier.
+**c.** Werkgeheugen is per GB veel duurder dan opslag. Iemand bouwt een laptop met heel veel werkgeheugen en zonder opslag. Geef twee redenen waarom dat geen goed idee is. Gebruik de woorden *werkgeheugen* en *opslag*. Schrijf het op je eigen papier.
 
 ## Opdracht 6: het geheugen in Python
 
 In Python kun je het geheugen nabouwen met een lijst. De index is het adres.
+
+Zonder Python: doe a, c en d op papier.
 
 ```python
 geheugen = [4, 9, 2, 0, 8, 1, 5, 3]
@@ -140,7 +142,7 @@ print(geheugen)
 
 ..............................................
 
-**b.** Typ het programma over en voer het uit. Thuis geen computer? Doe dat op school. Waarom is de uitvoer hetzelfde als je antwoord bij opdracht 2?
+**b.** Typ het programma over en voer het uit. Thuis geen Python? Doe dit op school. Waarom is de uitvoer hetzelfde als je antwoord bij opdracht 2?
 
 **c.** Welke regel doet `LEES 2 naar B`? En welke `SCHRIJF A naar 6`? Tel de regels vanaf de bovenste.
 
