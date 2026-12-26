@@ -101,6 +101,8 @@ print("Alle tests geslaagd")
 
 Met recursie laat je de computer ook het splitsen doen. `lijst[:midden]` is een nieuwe lijst met de elementen vóór index `midden`, en `lijst[midden:]` een lijst met de elementen vanaf index `midden`.
 
+Wil je het moeilijker? Dek de code hieronder af en schrijf `samenvoeg_sorteer` eerst zelf.
+
 ```python
 def samenvoeg_sorteer(lijst):
     if ________:

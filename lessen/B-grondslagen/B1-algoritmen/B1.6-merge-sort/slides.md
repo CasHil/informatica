@@ -205,7 +205,7 @@ Opdracht 1. Vul de tabel in en tel de vergelijkingen.
 
 <p class="rij-groot">14  3  9  21  7  18  2  11</p>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf de twee rijtjes van vier op je wisbordje.
 
@@ -219,6 +219,7 @@ Schrijf de twee rijtjes van vier op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 3 (0:28 tot 0:34), doel 1 en 2. Het splitsen en het eerste paar doe ik voor op het bord: "14 of 3? 3. Eén vergelijking: 3 14."
 De andere paren en het eerste rijtje van vier in tweetallen. Het tweede rijtje van vier en het samenvoegen tot acht alleen.
 Na de rijtjes van vier klik ik: wisbordjes omhoog. Goed: 3 9 14 21 en 2 7 11 18. Totaal na de laatste ronde: 17 vergelijkingen.
+Klaar? "Zet 1 tot en met 8 zo neer dat merge sort zo weinig mogelijk vergelijkingen doet." Antwoord: 12, bijvoorbeeld met een gesorteerde rij.
 Wie 3 14 9 21 schrijft, plakt de paren achter elkaar in plaats van samen te voegen.
 Heeft minder dan 80% het goed, dan doen we laag 2 samen op het bord.
 -->
@@ -272,7 +273,7 @@ Wat doet de volgende ronde van de lus?
 <!--
 CONTROLE 4 (0:38 tot 0:40), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. links[1] is 5, rechts[0] is 3. 5 <= 3 is niet waar, dus het else-blok: append(3) en j = j + 1.
-Wie A kiest, leest links[i] als het kleinere getal of vergeet dat i al 1 is. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, doet beide fout.
+Wie A kiest, neemt links zonder te vergelijken. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, doet beide fout.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ronde samen met de animatie van slide 6.
 -->
 
@@ -285,11 +286,9 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ro
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Maak opdracht 5.
 
-Klaar? Maak opdracht 5. Thuis havo: 3. Thuis vwo: 3 en 4c tot en met 4e.
-
-</div>
+Thuis havo: 3. Thuis vwo: 3 en 4c–4e.
 
 <Timer :minuten="7" />
 

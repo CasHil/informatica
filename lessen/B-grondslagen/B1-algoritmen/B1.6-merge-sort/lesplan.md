@@ -129,7 +129,7 @@ Wat een fout antwoord betekent:
 - Moment 2, B: gestopt na de paren. C: op waarde gesplitst in plaats van in het midden; dit is de belangrijkste fout. D: alleen gesplitst.
 - Moment 2b, ja: de leerling noemt elk sorteeralgoritme verdeel en heers.
 - Moment 3, 3 14 9 21: rijtjes achter elkaar geplakt in plaats van samengevoegd.
-- Moment 4, A: `links[i]` gelezen als het eerste getal. C: de verkeerde wijzer schuift door. D: beide fouten.
+- Moment 4, A: neemt links zonder te vergelijken. C: de verkeerde wijzer schuift door. D: beide fouten.
 
 **Slide 12, 6 minuten: werkblad opdracht 1.** Merge sort op 14 3 9 21 7 18 2 11.
 
@@ -186,7 +186,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per tweetal de kaartjes 1 tot en met 8 uit B1.5.
+- Per tweetal de kaartjes 1 tot en met 8 uit B1.5, of speelkaarten: aas (1) tot en met 8.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Computers met Python voor opdracht 3 en 4 (huiswerk), bijvoorbeeld Thonny. Een mislukte `assert` geeft een `AssertionError`; vóór Python 3.11 ontbreken alleen de dakjes (`^^^^`) onder de regel.
 - Unplugged, als alternatief: [Slim tellen](https://www.informaticaunplugged.nl/de-werkvormen/leren-tellen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 10 minuten): de klas telt zichzelf in tweetallen, verdeel en heers. Haal de bestanden van hun site.
