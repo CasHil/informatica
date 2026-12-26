@@ -1,0 +1,1217 @@
+{
+  "version": 3,
+  "sha": "a89b88db1899a360398b1a3c4f27de50b9834ceb",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-104.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of B1.3 opens with what the student learns",
+      "path": "/les/B1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt een getal in een lijst op volgorde, met weinig stappen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt een getal in een lijst op volgorde, met weinig stappen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Slim zoeken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je snel één getal tussen een miljoen?"
+        }
+      ],
+      "path": "/dia/B1.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Slim zoeken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je snel één getal tussen een miljoen?"
+        }
+      ],
+      "path": "/dia/B1.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Slim zoeken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je snel één getal tussen een miljoen?"
+        }
+      ],
+      "path": "/dia/B1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Slim zoeken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je snel één getal tussen een miljoen?"
+        }
+      ],
+      "path": "/dia/B1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wie sorteert de lijst?"
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wie zet de lijst op volgorde, en wat kost dat?"
+        }
+      ],
+      "path": "/dia/B1.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wie sorteert de lijst?"
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wie zet de lijst op volgorde, en wat kost dat?"
+        }
+      ],
+      "path": "/dia/B1.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wie sorteert de lijst?"
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wie zet de lijst op volgorde, en wat kost dat?"
+        }
+      ],
+      "path": "/dia/B1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wie sorteert de lijst?"
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren"
+        },
+        {
+          "kind": "added",
+          "text": "Wie zet de lijst op volgorde, en wat kost dat?"
+        }
+      ],
+      "path": "/dia/B1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren: een lijst op volgorde zetten"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren: een lijst op volgorde zetten"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        }
+      ],
+      "path": "/les/B1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        }
+      ],
+      "path": "/les/B1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        }
+      ],
+      "path": "/les/B1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        }
+      ],
+      "path": "/les/B1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        }
+      ],
+      "path": "/les/B1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        }
+      ],
+      "path": "/les/B1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.3: Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.3: Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Let op: wie bij \"niet gevonden\" alleen return -1 laat staan, krijgt -1 in plaats van (-1, 20). Dat is ook goed, als de leerling het verschil kan uitleggen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) 489 getallen. Met gok 1 vind je 1 getal, met gok 2 nog 2, dan 4, 8 en zo verder. Na 9 gokken heb je er 1 + 2 + 4 + … + 256 = 511 gehad. De andere 1000 − 511 = 489 getallen kosten 10 gokken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        }
+      ],
+      "path": "/les/B1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.3: Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.3: Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Let op: wie bij \"niet gevonden\" alleen return -1 laat staan, krijgt -1 in plaats van (-1, 20). Dat is ook goed, als de leerling het verschil kan uitleggen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) 489 getallen. Met gok 1 vind je 1 getal, met gok 2 nog 2, dan 4, 8 en zo verder. Na 9 gokken heb je er 1 + 2 + 4 + … + 256 = 511 gehad. De andere 1000 − 511 = 489 getallen kosten 10 gokken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        }
+      ],
+      "path": "/les/B1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 132 min De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 132 min De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn. De vraag over regels code staat in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het kan nog overal zitten. Laag is 0, hoog is 14.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Waar is het midden? 0 plus 14 is 14, gedeeld door 2 is 7. Daar staat 31.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"31 is kleiner dan 37. Alles links ervan valt af, en 31 zelf ook. Laag wordt 8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Waar is het midden? 8 plus 14 is 22, de helft is 11. Daar staat 52.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"52 is te groot. Alles rechts ervan valt af. Hoog wordt 10.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Midden: 8 plus 10 is 18, de helft is 9. Daar staat 41.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Te groot. Hoog wordt 8. Laag en hoog wijzen nu naar hetzelfde vakje.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"Midden is 8. Daar staat 37. Gevonden, in vier vergelijkingen. Lineair waren het er negen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer nodig, ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4b, 4c, 6b en 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 4b, 4c en 5 (ongeveer 25 minuten), vwo opdracht 5 en 6a (ongeveer 20 minuten), en wat niet af is. Opdracht 5 vraagt een computer. Zonder computer: schrijf de nieuwe regels op papier en tel bij opdracht 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 verdieping Uitvoer voorspellen, een fout opsporen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4 verdieping Uitvoer voorspellen, een fout opsporen 4a; 4b en 4c huiswerk 4b en 4c"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping De formule, en waarom het algoritme klopt extra in de les"
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping De formule, en waarom het algoritme klopt extra 6b en 6c in de les; 6a huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Binair zoeken binair zoeken Zoeken in een gesorteerde lijst, waarbij elke vergelijking de helft weggooit Een woord opzoeken in een woordenboek Elk element langslopen"
+        },
+        {
+          "kind": "added",
+          "text": "Binair zoeken binair zoeken Zoeken in een gesorteerde lijst, waarbij bij elke vergelijking de helft afvalt Een woord opzoeken in een woordenboek Elk element langslopen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        }
+      ],
+      "path": "/les/B1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 132 min De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 132 min De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn. De vraag over regels code staat in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het kan nog overal zitten. Laag is 0, hoog is 14.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Waar is het midden? 0 plus 14 is 14, gedeeld door 2 is 7. Daar staat 31.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"31 is kleiner dan 37. Alles links ervan valt af, en 31 zelf ook. Laag wordt 8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Waar is het midden? 8 plus 14 is 22, de helft is 11. Daar staat 52.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"52 is te groot. Alles rechts ervan valt af. Hoog wordt 10.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Midden: 8 plus 10 is 18, de helft is 9. Daar staat 41.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Te groot. Hoog wordt 8. Laag en hoog wijzen nu naar hetzelfde vakje.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"Midden is 8. Daar staat 37. Gevonden, in vier vergelijkingen. Lineair waren het er negen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer nodig, ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4b, 4c, 6b en 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 4b, 4c en 5 (ongeveer 25 minuten), vwo opdracht 5 en 6a (ongeveer 20 minuten), en wat niet af is. Opdracht 5 vraagt een computer. Zonder computer: schrijf de nieuwe regels op papier en tel bij opdracht 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 verdieping Uitvoer voorspellen, een fout opsporen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4 verdieping Uitvoer voorspellen, een fout opsporen 4a; 4b en 4c huiswerk 4b en 4c"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping De formule, en waarom het algoritme klopt extra in de les"
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping De formule, en waarom het algoritme klopt extra 6b en 6c in de les; 6a huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Binair zoeken binair zoeken Zoeken in een gesorteerde lijst, waarbij elke vergelijking de helft weggooit Een woord opzoeken in een woordenboek Elk element langslopen"
+        },
+        {
+          "kind": "added",
+          "text": "Binair zoeken binair zoeken Zoeken in een gesorteerde lijst, waarbij bij elke vergelijking de helft afvalt Een woord opzoeken in een woordenboek Elk element langslopen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        }
+      ],
+      "path": "/les/B1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
