@@ -13,7 +13,7 @@ Je model staat op papier. Wat zeg je tegen de computer?
 
 <!--
 Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (regels bewaken: sleutels en beperkingen).
-Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql en uitleningen_rijen.sql in één map. Werkblad H1.5, wisbordjes, exit-tickets.
+Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql, uitleningen_rijen.sql en zoekopdracht.txt in één map. Werkblad H1.5, wisbordjes, exit-tickets.
 Ik test bouw.py van tevoren op één computer: `python3 bouw.py` moet "Typ SQL" tonen. Staat er al een bieb.db in de map, dan kunnen leerlingen `nieuw` typen.
 -->
 
@@ -153,7 +153,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:14 tot 0:15). Doel 1. Kolommen: klas (tekst, sleutel) en mentor (tekst). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: C.
-Wie A kiest, vergeet de komma tussen de kolommen. Wie B kiest, vergeet het woord TABLE. Wie D kiest, zet het type vóór de naam van de kolom. Het moet eerst de naam zijn en dan het type (PRIMARY KEY volgt het type).
+Wie A kiest, vergeet de komma tussen de kolommen. Wie B kiest, vergeet het woord TABLE. Wie D kiest, zet PRIMARY KEY vóór het type. De volgorde is: naam, type, dan PRIMARY KEY.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, regel 2 en 3: "Naam, type. Naam, type." De klas zegt het hardop mee.
 Controle 1b, mondeling: "Is PRIMARY KEY een type, ja of nee? En TEXT?" Goed: nee, en ja. Het type zegt welke soort waarde in de kolom komt. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
@@ -238,7 +238,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 1 en 3, en la
 clicks: 4
 ---
 
-# Ik doe voor: de tabel boeken
+# Ik doe voor: de tabel films
 
 <script setup lang="ts">
 import { voordoen } from './components/sql.json'
@@ -247,11 +247,11 @@ import { voordoen } from './components/sql.json'
 <SqlSpoor :stappen="voordoen" />
 
 <!--
-VOORDOEN (0:22 tot 0:26). Ik denk hardop, met één stap per klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, dan ga ik terug naar de tabel op papier uit H1.4: boeken(boek_id, titel, schrijver).
-Klik 1: "Eerst de structuur. De tabel heet boeken. Kolom 1: boek_id, een heel getal, en de sleutel. Kolom 2: titel, tekst. Kolom 3: schrijver, tekst. Komma's tussen de kolommen, geen komma na de laatste. Puntkomma aan het eind."
-Klik 2: "Nu een rij. Drie kolommen, dus drie waarden. 1 zonder aanhalingstekens. De titel is tekst, dus met enkele aanhalingstekens. De schrijver ook."
+VOORDOEN (0:22 tot 0:26). Ik denk hardop, met één stap per klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, dan schrijf ik eerst de kolommen op het bord: films(film_id, titel, regisseur).
+Klik 1: "Eerst de structuur. De tabel heet films. Kolom 1: film_id, een heel getal, en de sleutel. Kolom 2: titel, tekst. Kolom 3: regisseur, tekst. Komma's tussen de kolommen, geen komma na de laatste. Puntkomma aan het eind."
+Klik 2: "Nu een rij. Drie kolommen, dus drie waarden. 1 zonder aanhalingstekens. De titel is tekst, dus met enkele aanhalingstekens. De regisseur ook."
 Klik 3: "Nog een rij. Ik tel weer: drie kolommen, drie waarden."
-Klik 4: "Nu controleer ik: SELECT * FROM boeken. Twee rijen, zoals ik wilde." (De uitkomst staat onder de code.)
+Klik 4: "Nu controleer ik: SELECT * FROM films. Twee rijen, zoals ik wilde." (De uitkomst staat onder de code.)
 Ik zeg: "Ik controleer na elke tabel. Dan weet ik zeker dat de structuur klopt voordat ik doorga."
 -->
 
@@ -363,5 +363,5 @@ layout: end
 Volgende les: sleutels en regels
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.6. Vandaag accepteerde de database elke rij die de opdracht goed schreef, ook een uitlening van lid 9, dat niet bestaat. Volgende les leren jullie de database regels mee te geven, zodat hij zo'n rij weigert.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op H1.6. Ik zeg: "Thuis zie je bij 5e dat de database een uitlening van lid 9 accepteert, terwijl lid 9 niet bestaat. Volgende les leer je hem zo'n rij te weigeren."
 -->

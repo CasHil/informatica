@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je zet tabellen van papier in een database op de computer en controleert of alles klopt.
 
-Je bouwt de database van de schoolbieb uit de vorige les: vier tabellen. Je docent deelt `bouw.py` en drie bestanden uit: `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`. Zet ze in één map en start `bouw.py` (bijvoorbeeld in Thonny).
+Je bouwt de database van de schoolbieb uit de vorige les: vier tabellen. Je docent deelt `bouw.py` en vier bestanden uit: `leden_rest.sql`, `boeken_rest.sql`, `uitleningen_rijen.sql` en `zoekopdracht.txt`. Zet ze in één map en start `bouw.py` (bijvoorbeeld in Thonny).
 
 Achter `sql>` typ je een SQL-opdracht, met een puntkomma aan het eind. Verder kun je typen:
 
@@ -106,7 +106,7 @@ De tabel `boeken` heeft de kolommen `boek_id` (heel getal, de sleutel), `titel` 
 
 klassen: ........  leden: ........  boeken: ........  uitleningen: ........
 
-**c.** Deze zoekopdracht zet de vier tabellen weer aan elkaar. Typ hem over.
+**c.** Deze zoekopdracht zet de vier tabellen weer aan elkaar. Kopieer hem uit `zoekopdracht.txt` en plak hem achter `sql>`.
 
 ```sql
 SELECT uitleningen.uitleen_id, leden.naam, leden.klas, klassen.mentor,
@@ -150,7 +150,7 @@ Uitleningen met Bakker: ........  Zelf veranderd: ........
 
 .........................................................................................................
 
-**c.** Typ `INSERT INTO leden VALUES (7, 5, '4H');`. De naam is nu een getal. Gaat dat goed? Wat zegt dat over een type in SQLite?
+**c.** Typ `INSERT INTO leden VALUES (7, 5, '4H');`. De naam is nu een getal. Gaat dat goed? Typ daarna `SELECT typeof(naam) FROM leden WHERE lid_id = 7;`. Wat zegt dat over een type in SQLite?
 
 .........................................................................................................
 
@@ -211,4 +211,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Kijk in de tabel `klassen`: in hoeveel rijen staat de mentor van 4H?
 - **Opdracht 7, hint 1.** Begin met `concerten`. Welke kolom is voor elk concert anders?
 - **Opdracht 7, hint 2.** Bij b: kijk naar de zoekopdracht van 5c. Je hebt nu twee keer `JOIN` nodig.
-- **Opdracht 7, hint 3.** Bij c: wat gebeurt er als één concert twee keer in `concerten` staat?
+- **Opdracht 7, hint 3.** Bij c: `JOIN` zoekt bij elk kaartje alle rijen die passen. Hoeveel kunnen dat er zijn?

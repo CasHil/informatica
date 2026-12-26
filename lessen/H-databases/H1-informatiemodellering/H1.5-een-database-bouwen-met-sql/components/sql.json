@@ -307,13 +307,13 @@
    "tabellen": []
   },
   {
-   "sql": "CREATE TABLE boeken (\n  boek_id INTEGER PRIMARY KEY,\n  titel TEXT,\n  schrijver TEXT\n);",
+   "sql": "CREATE TABLE films (\n  film_id INTEGER PRIMARY KEY,\n  titel TEXT,\n  regisseur TEXT\n);",
    "tabellen": [
     {
-     "naam": "boeken",
+     "naam": "films",
      "kolommen": [
       {
-       "naam": "boek_id",
+       "naam": "film_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -322,7 +322,7 @@
        "type": "TEXT"
       },
       {
-       "naam": "schrijver",
+       "naam": "regisseur",
        "type": "TEXT"
       }
      ],
@@ -332,13 +332,13 @@
    ]
   },
   {
-   "sql": "INSERT INTO boeken (boek_id, titel, schrijver)\nVALUES (1, 'De Gouden Kaart', 'Mila Vos');",
+   "sql": "INSERT INTO films (film_id, titel, regisseur)\nVALUES (1, 'Zee', 'Aarts');",
    "tabellen": [
     {
-     "naam": "boeken",
+     "naam": "films",
      "kolommen": [
       {
-       "naam": "boek_id",
+       "naam": "film_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -347,15 +347,15 @@
        "type": "TEXT"
       },
       {
-       "naam": "schrijver",
+       "naam": "regisseur",
        "type": "TEXT"
       }
      ],
      "rijen": [
       [
        1,
-       "De Gouden Kaart",
-       "Mila Vos"
+       "Zee",
+       "Aarts"
       ]
      ],
      "vers": [
@@ -365,13 +365,13 @@
    ]
   },
   {
-   "sql": "INSERT INTO boeken (boek_id, titel, schrijver)\nVALUES (2, 'Nachtvlucht', 'Joris Kok');",
+   "sql": "INSERT INTO films (film_id, titel, regisseur)\nVALUES (2, 'Wolk', 'Bos');",
    "tabellen": [
     {
-     "naam": "boeken",
+     "naam": "films",
      "kolommen": [
       {
-       "naam": "boek_id",
+       "naam": "film_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -380,20 +380,20 @@
        "type": "TEXT"
       },
       {
-       "naam": "schrijver",
+       "naam": "regisseur",
        "type": "TEXT"
       }
      ],
      "rijen": [
       [
        1,
-       "De Gouden Kaart",
-       "Mila Vos"
+       "Zee",
+       "Aarts"
       ],
       [
        2,
-       "Nachtvlucht",
-       "Joris Kok"
+       "Wolk",
+       "Bos"
       ]
      ],
      "vers": [
@@ -403,32 +403,32 @@
    ]
   },
   {
-   "sql": "SELECT * FROM boeken;",
+   "sql": "SELECT * FROM films;",
    "uit": {
     "kolommen": [
-     "boek_id",
+     "film_id",
      "titel",
-     "schrijver"
+     "regisseur"
     ],
     "rijen": [
      [
       1,
-      "De Gouden Kaart",
-      "Mila Vos"
+      "Zee",
+      "Aarts"
      ],
      [
       2,
-      "Nachtvlucht",
-      "Joris Kok"
+      "Wolk",
+      "Bos"
      ]
     ]
    },
    "tabellen": [
     {
-     "naam": "boeken",
+     "naam": "films",
      "kolommen": [
       {
-       "naam": "boek_id",
+       "naam": "film_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -437,20 +437,20 @@
        "type": "TEXT"
       },
       {
-       "naam": "schrijver",
+       "naam": "regisseur",
        "type": "TEXT"
       }
      ],
      "rijen": [
       [
        1,
-       "De Gouden Kaart",
-       "Mila Vos"
+       "Zee",
+       "Aarts"
       ],
       [
        2,
-       "Nachtvlucht",
-       "Joris Kok"
+       "Wolk",
+       "Bos"
       ]
      ]
     }

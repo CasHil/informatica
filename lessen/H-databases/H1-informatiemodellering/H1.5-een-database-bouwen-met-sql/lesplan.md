@@ -40,7 +40,7 @@ De doelen komen op slide 6, na de ontdekking.
 | 0:11 | Uitleg: `CREATE TABLE` | 7 en 8 | Kolommen en types, controle 1 | Schrijft een letter op |
 | 0:15 | Uitleg: `INSERT INTO` | 9 en 10 | Kolommen en waarden, controle 2 | Schrijft een letter op |
 | 0:19 | Uitleg: foutmeldingen | 11 en 12 | Meldingen lezen, controle 3 | Voorspelt, schrijft op |
-| 0:22 | Voordoen | 13 | De tabel `boeken` bouwen, hardop | Telt kolommen mee |
+| 0:22 | Voordoen | 13 | De tabel `films` bouwen, hardop | Telt kolommen mee |
 | 0:26 | Uitleg: de controle | 14 en 15 | De `JOIN` over vier tabellen, controle 4 | Vergelijkt met H1.4 |
 | 0:29 | Begeleide inoefening | 16 | `klassen` samen, `leden` alleen | Typt (opdracht 2 en 3) |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
@@ -85,7 +85,7 @@ Vraag daarna mondeling: "Wat is een primaire sleutel?" (een kolom die voor elke 
 
 ## Voordoen (hardop denken)
 
-**Slide 13, 4 minuten.** De tabel `boeken`, één klik per denkstap. Haakt iemand af, lees dan de kolommen voor van `boeken(boek_id, titel, schrijver)` uit H1.4.
+**Slide 13, 4 minuten.** De tabel `films`, één klik per denkstap. Haakt iemand af, schrijf dan eerst de kolommen op het bord: `films(film_id, titel, regisseur)`.
 
 De zinnen per klik staan in de notities.
 
@@ -101,14 +101,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2b | 10 | Mondeling: welke is een SQL-opdracht en welke een zoekopdracht: `INSERT INTO leden ...` en `SELECT * FROM leden;`? | `INSERT` is een SQL-opdracht, `SELECT` een zoekopdracht | 2 | Zeg: "Een SQL-opdracht zet iets in de database, een zoekopdracht vraagt er iets uit" |
 | 3 | 12 | Wat betekent `no such table: boeken`? | D | 2 | Slide 11, klik 1 en 3: "table" of "columns"? |
 | 4 | 15 | De zoekopdracht geeft 9 rijen in plaats van 10. Wat is mis? | B | 3 | Slide 14: een JOIN houdt alleen rijen met een partner |
-
-Wat een fout antwoord betekent:
-
-- Moment 1b, ja bij `PRIMARY KEY`: de leerling ziet een regel voor een type. Moment 2b, omgekeerd: de leerling denkt dat een zoekopdracht ook iets toevoegt.
-- Moment 1: A vergeet de komma, B vergeet `TABLE`, D zet het type vóór de naam.
-- Moment 2: A vergeet de aanhalingstekens, C geeft twee waarden voor drie kolommen, D vergeet `INTO`.
-- Moment 3: A leest "table" niet (een kolom geeft `no such column`). B haalt er de andere melding bij. C vergeet dat tekst zonder aanhalingstekens als kolomnaam gelezen wordt.
-- Moment 4: A zou het aantal niet kleiner maken. C en D zijn gokken: vraag welke kolommen de `ON`-regels koppelen.
 
 **Slide 16, 8 minuten: werkblad opdracht 2 en 3.** Laat ze eerst in een halve minuut opdracht 1 invullen.
 
@@ -149,7 +141,7 @@ Wie bij een controlemoment fout had, maakt eerst met jou opdracht 4. Vraag tijde
 
 Doel 3 controleer je bij moment 4 en opdracht 5. Na de les: vraag 1 goed … %, komma vergeten … %, type vóór de naam … %. Vraag 2 goed … %, aanhalingstekens vergeten … %. Is minder dan 80% goed, schrijf aan het begin van H1.6 één `CREATE TABLE` op het bord en laat de klas "naam, type" meezeggen.
 
-**Slide 19, 1 minuut.** "Vandaag accepteerde de database ook een uitlening van lid 9, dat niet bestaat. Volgende les geven we de database regels mee, zodat hij zo'n rij weigert."
+**Slide 19, 1 minuut.** "Thuis zie je bij 5e dat de database een uitlening van lid 9 accepteert, terwijl lid 9 niet bestaat. Volgende les leer je hem zo'n rij te weigeren."
 
 ## Differentiatie havo/vwo
 
@@ -177,7 +169,8 @@ Doel 3 controleer je bij moment 4 en opdracht 5. Na de les: vraag 1 goed … %, 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas na slide 5 uit: de SQL erop verklapt de ontdekking.
 - Per tweetal een kladblaadje voor slide 3.
 - Slide 4, 11, 13 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De tabellen en meldingen erin komen uit echt uitgevoerde SQL.
-- Per leerling één map met `bouw.py`, `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`, en Python 3.8 of nieuwer (bijvoorbeeld Thonny). De database blijft bewaard in `bieb.db`; `nieuw` begint opnieuw. Test `bouw.py` vooraf op één schoolcomputer: het moet "Typ SQL" tonen.
+- Per leerling één map met `bouw.py`, `leden_rest.sql`, `boeken_rest.sql`, `uitleningen_rijen.sql` en `zoekopdracht.txt`, en Python 3.8 of nieuwer (bijvoorbeeld Thonny). Zet de map vóór de les in de leeromgeving. De database blijft bewaard in `bieb.db`; `nieuw` begint opnieuw. Test `bouw.py` vooraf op één schoolcomputer: het moet "Typ SQL" tonen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Naamstokjes om beurten te geven.
 - Foutmeldingen: de tekst is die van SQLite 3.53. Een oudere versie zegt bij een `INSERT` zonder kolomlijst bijvoorbeeld "table leden has 3 columns but 2 values were supplied". Er staan geen Python-foutmeldingen in de les.
 - Alternatieven voor `bouw.py`: DB Browser for SQLite (sqlitebrowser.org) of sqliteonline.com, geraadpleegd 8 december 2026.
