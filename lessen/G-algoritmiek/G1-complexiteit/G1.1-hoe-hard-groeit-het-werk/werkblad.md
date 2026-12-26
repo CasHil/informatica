@@ -1,6 +1,8 @@
-# Werkblad G1.1: Hoe hard groeit het werk?
+# Werkblad G1.1: Hoe hard groeit het werk van een algoritme?
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je rekent uit hoeveel werk een computer doet als de invoer groter wordt.
 
 Je mag bij alle opdrachten een rekenmachine gebruiken.
 
@@ -10,7 +12,7 @@ Je mag bij alle opdrachten een rekenmachine gebruiken.
 
 > **Zo onderzoek je de groei.** Proefje 1: maak n twee keer zo groot (10 naar 20, en 20 naar 40) en deel het nieuwe aantal stappen door het oude. Proefje 2: maak n één groter (10 naar 11) en deel weer.
 >
-> Voorbeeld: 70, 77, 140 en 280 stappen bij n = 10, 11, 20 en 40. Verdubbelen geeft 140 / 70 = 2 en 280 / 140 = 2: steeds dezelfde factor. Eén erbij geeft 77 / 70 = 1,1. Dit is **polynomiaal**.
+> Voorbeeld: 70, 77, 140 en 280 stappen bij n = 10, 11, 20 en 40. Verdubbelen geeft 140 / 70 = 2 en 280 / 140 = 2: steeds (bijna) dezelfde factor. Eén erbij geeft 77 / 70 = 1,1. Dit is **polynomiaal**.
 
 **a.** Bereken de factoren van dit algoritme en schrijf de soort groei op.
 
@@ -40,8 +42,8 @@ Soort groei: ............................................
 | --- | --- | --- | --- | --- |
 | n² | 1 000 000 | | | |
 | n³ | 100 000 | | | |
-| 2ⁿ | 40 | | | |
-| 2ⁿ | 50 | | | |
+| 2ⁿ | 45 | | | |
+| 2ⁿ | 48 | | | |
 
 **b.** Algoritme X doet 1000 · n stappen. Algoritme Y doet 2ⁿ stappen. Vul de tabel in.
 
@@ -50,15 +52,15 @@ Soort groei: ............................................
 | X: 1000 · n | | | | | |
 | Y: 2ⁿ | | | | | |
 
-**c.** Bij kleine n doet Y minder stappen. Vanaf welke n doet Y meer stappen dan X?
+**c.** Bij kleine n doet Y minder stappen. Vanaf welke n doet Y meer stappen dan X? n = ........
 
-**d.** Wat zegt dit over een tabel met alleen kleine n?
+**d.** Schrijf in één zin op waarom een tabel met alleen kleine n je kan misleiden.
 
 ## Opdracht 3: teams en een snellere computer (havo)
 
 **a.** Je klas heeft 28 leerlingen. Hoeveel verschillende teams kun je maken, het lege team en het team met iedereen meegeteld? En hoe lang duurt het om ze allemaal te bekijken met 10⁹ teams per seconde?
 
-**b.** Een algoritme doet 2ⁿ stappen. Op de gewone computer duurt het bij n = 50 dertien dagen en bij n = 60 36 jaar. Je koopt een computer die 1000 keer sneller is. Hoe lang duurt het nu bij n = 50 en bij n = 60?
+**b.** Een algoritme doet 2ⁿ stappen. Op de gewone computer duurt het bij n = 50 dertien dagen en bij n = 60 37 jaar. Je koopt een computer die 1000 keer sneller is. Hoe lang duurt het nu bij n = 50 en bij n = 60?
 
 **c.** Met de gewone computer is dit algoritme haalbaar tot n = 46. Tot welke n is het haalbaar met de snellere computer?
 
@@ -108,3 +110,27 @@ Je docent geeft je het bestand `teams.py`. Open het in je programmeeromgeving, b
 **c.** Deel bij elke n de tijd door de tijd van de n ervoor. Wat valt op?
 
 **d.** Schat hoe lang n = 30 zou duren. Draai n = 30 niet echt.
+
+## Opdracht 7: kan een tabel je foppen? (extra)
+
+Bestaat er een algoritme dat in opdracht 1 polynomiaal lijkt, maar toch exponentieel is? Bedenk een formule voor het aantal stappen. Leg uit wat dat zegt over de twee proefjes.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar het voorbeeld in het kader. Welke twee getallen deel je daar door elkaar?
+- **Opdracht 1, hint 2.** Voor `10 naar 20` deel je het aantal stappen bij n = 20 door dat bij n = 10.
+- **Opdracht 2, hint 1.** Reken eerst de stappen uit. Deel dat door 10⁹, dan heb je seconden.
+- **Opdracht 2, hint 2.** In de eerste rij is n² gelijk aan 1 000 000 × 1 000 000.
+- **Opdracht 3, hint 1.** Hoeveel keuzes heb je voor één leerling? En voor twee leerlingen samen?
+- **Opdracht 3, hint 2.** Bij b deel je de oude tijd door 1000. Zet 13 dagen eerst om in seconden.
+- **Opdracht 3, hint 3.** Bij c: hoeveel stappen passen er nu in een dag? Wat doet één n erbij?
+- **Opdracht 4, hint 1.** Bij a: schrijf (2n)² uit als 2n × 2n.
+- **Opdracht 4, hint 2.** Bij e: neem aan beide kanten de log₂. Links blijft dan n over.
+- **Opdracht 5, hint 1.** Gebruik de machtknop van je rekenmachine. Voer 1,01 in, tot de macht n.
+- **Opdracht 5, hint 2.** Bij c: verhoog n in stappen tot 1,01ⁿ boven 8,64 · 10¹³ komt.
+- **Opdracht 6, hint 1.** Bij a: hoeveel teams komen erbij als er één speler bij komt?
+- **Opdracht 6, hint 2.** Bij d: wat zag je bij c? Hoe vaak gebeurt dat van n = 21 tot 30?
+- **Opdracht 7, hint 1.** De proefjes kijken alleen tot n = 40. Wat mag er daarna gebeuren?
+- **Opdracht 7, hint 2.** Maak je formule uit twee stukken. Welk stuk mag bij kleine n bijna niets zijn?

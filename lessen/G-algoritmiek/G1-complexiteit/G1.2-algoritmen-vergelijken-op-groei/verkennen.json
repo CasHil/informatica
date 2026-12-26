@@ -13,7 +13,7 @@
         "uitleg": "Bij lineaire groei is het aantal stappen een vast getal keer n. Bij kwadratische groei is het n keer n, dus n²."
       }
     ],
-    "intro": "Algoritme X doet 1000 · n stappen, algoritme Y doet n² stappen. Bij kleine n lijkt X veel trager. Klik op **Volgende** voor een grotere n, en kijk in de laatste kolom wie de minste stappen nodig heeft.",
+    "intro": "Welk algoritme doet bij grote n de minste stappen? X doet 1000 · n stappen, Y doet n². Klik op **Start** en kijk in de laatste kolom wie wint.",
     "stappen": 5,
     "onderschriften": [
       "Een lege tabel. Straks zie je per n het aantal stappen van X (1000 · n) en van Y (n²).",
@@ -61,7 +61,7 @@
         "uitleg": "n keer log₂ n. Dit is iets meer dan n, en veel minder dan n²."
       }
     ],
-    "intro": "Zes groeiklassen onder elkaar, van langzaam naar snel. De balk laat zien hoeveel cijfers het aantal stappen heeft: een cijfer meer is 10 keer zoveel stappen. Klik op **Volgende** om n groter te maken.",
+    "intro": "Hoe verschillend groeien deze zes soorten werk? Een langere balk betekent meer cijfers: elk cijfer erbij is 10 keer zoveel stappen. Klik op **Start** om n groter te maken.",
     "stappen": 2,
     "onderschriften": [
       "n = 10. log₂ n is 3 stappen, n is 10, n · log₂ n is 33, n² is 100, n³ is 1000 en 2ⁿ is 1024. De balken van n³ en 2ⁿ zijn bijna even lang.",
@@ -106,7 +106,7 @@
         "uitleg": "Een sorteermethode die de rij steeds in tweeën deelt en de stukken op volgorde weer samenvoegt. Voor n getallen kost dat ongeveer n · log₂ n vergelijkingen."
       }
     ],
-    "intro": "Hoeveel getallen kun je in één seconde sorteren, bij 10⁹ stappen per seconde? A is selection sort (ongeveer n²/2 stappen), B is merge sort (ongeveer n · log₂ n stappen); de gele lijn is één seconde. Klik op **Volgende** voor een nieuwe proef en kijk of de balk de lijn haalt.",
+    "intro": "Hoeveel getallen sorteer je in één seconde? A is selection sort, B is merge sort; de gele lijn is 10⁹ stappen. Klik op **Start** en kijk of de balk over de lijn gaat.",
     "stappen": 7,
     "onderschriften": [
       "Twee sorteermethoden, nog geen proeven. De gele lijn is 1 seconde: 10⁹ stappen. Elk streepje op de as is 10 keer zoveel.",

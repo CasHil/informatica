@@ -10,8 +10,8 @@ Selection sort en merge sort krijgen allebei één seconde. Hoeveel getallen hal
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.1 Hoe hard groeit het werk? |
-| **Volgende les** | G1.3 Het handelsreizigersprobleem |
+| **Vorige les** | G1.1 Hoe hard groeit het werk van een algoritme? |
+| **Volgende les** | G1.3 Het handelsreizigersprobleem: de kortste rondreis |
 | **Voorkennis** | n, complexiteit, polynomiaal, exponentieel, haalbaar en 10⁹ stappen per seconde (G1.1); selection sort doet n(n − 1)/2 vergelijkingen (B1.5, B1.7); merge sort voegt samen in lagen (B1.6); binair zoeken halveert (B1.3). Voor het huiswerk: functies met `return` (D1.10, D1.11) |
 
 **Havo en vwo.** Voor havo zijn n · log₂ n en het kruispunt nieuw. Vwo kent uit B1.10 de O-notatie en weet dat een O(n²)-algoritme bij kleine n kan winnen; voor hen is slide 13 herkenning en gaat opdracht 5 verder. De O-notatie komt vandaag niet terug.
@@ -47,7 +47,7 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat merge sort in dezelf
 
 Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 10, en slide 12 en 13 samen. De klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Laat op slide 12 alleen n² en 2ⁿ zien en noem de rest. Sla op slide 4 de proeven met 44 000 en 30 miljoen over en zeg de uitkomst. Het zelfstandig werken wordt dan 10 minuten: opdracht 2 en 4. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 12 alleen n² en 2ⁿ zien en noem de rest. Klik op slide 4 snel door de proeven met 44 000 en 30 miljoen en zeg de uitkomst. Het zelfstandig werken wordt dan 10 minuten: opdracht 2 en 4. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -83,14 +83,7 @@ Onder de 80%: doe de twee proefjes van G1.1 op het bord met n² en 2ⁿ. Vraag d
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** Het grootste n bij 10⁹ stappen. Eén klik per rij; de klas voorspelt eerst.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "n² mag hoogstens een miljard zijn. Welk getal keer zichzelf is een miljard? De wortel: 31 622,8. Dus n = 31 622." |
-| 2 | "n³: een miljard is duizend keer duizend keer duizend. Dus n = 1000." |
-| 3 | "Voor 2ⁿ is er geen wortel, dus ik verdubbel. 2³⁰ is net meer dan een miljard. Dus n = 29." |
-| 4 | "n keer log₂ n kan ik niet omkeren. Dus ik probeer: 30 miljoen past, 40 miljoen niet. De rekenmachine geeft 39 620 077." |
+**Slide 10, 5 minuten.** Het grootste n bij 10⁹ stappen. Eén klik per rij; de klas voorspelt eerst. De zinnen per klik staan in de notities.
 
 Sluit af met: "Ik vraag eerst wat het omgekeerde is. Daarna controleer ik met het getal erboven."
 
@@ -105,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 9 | Welke rij groeit van langzaam naar snel? | C (log₂ n, n, n², 2ⁿ) | 1 | Terug naar slide 8: hoeveel cijfers bij n = 1000? |
 | 4 | 11 | n³ stappen, hoogstens 10¹²: grootste n? | B (10 000) | 2 | n³ = 10⁹ geeft 1000; 1000 keer zoveel stappen geeft 10 keer zo'n grote n |
 | 5 | 14 | Wanneer zijn 50 · n² en 2000 · n gelijk? | D (n = 40) | 3 | Vul samen n = 10, 40 en 100 in |
-| 6 | 15 | Opdracht 1c: 2ⁿ, hoogstens 10¹² | 39 | 2 | Doe 1c samen met 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰ |
+| 6 | 15 | Opdracht 1c: 2ⁿ, hoogstens 10⁶ | 19 | 2 | Doe 1c samen met 2¹⁰ = 1024, 2¹⁹ en 2²⁰ |
 
 Wat een fout antwoord betekent:
 
@@ -114,7 +107,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: n² vóór log₂ n. B: log₂ n achteraan, omdat "log" onbekend voelt. D: 2ⁿ vóór n²; bij kleine n liggen ze dicht bij elkaar.
 - Moment 4, C: de leerling neemt de wortel. D: het antwoord bij 10⁹, niet aangepast.
 - Moment 5, A, B of C: een rekenfout bij het delen.
-- Moment 6, 40: afgerond. 12 of 100: kijkt naar de exponent van 10. 10⁶: neemt de wortel.
+- Moment 6, 20: afgerond. 6: kijkt naar de exponent van 10. 1000: neemt de wortel.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
@@ -136,16 +129,17 @@ Wat een fout antwoord betekent:
 | 5a tot en met 5c | Vaste factor tegen groeiklasse | niet | in de les |
 | 5d tot en met 5f | Wat levert een snellere computer op? | niet | klaar of huiswerk |
 | 6 | Python: selection sort en merge sort tellen | huiswerk | huiswerk |
+| 7 | Wanneer verliest merge sort? (synthese) | extra | extra |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Wie bij moment 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 17, 3 minuten.** Zeg eerst: "Draai je werkblad om." Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Zet op volgorde van langzaam naar snel: n², 2ⁿ, n · log₂ n, n, log₂ n. (doel 1)
 2. n² stappen, 10⁹ stappen per seconde. Grootste n in 10 seconden? (doel 2; n = 100 000)
-3. P doet 50 · n² stappen, Q doet 2000 · n. Wie wint bij n = 1000, en met hoeveel? (doel 3; Q, 2 miljoen tegen 50 miljoen)
+3. P doet 3 · n² stappen, Q doet 600 · n. Wie wint bij n = 1000, en met hoeveel? (doel 3; Q, 600 000 tegen 3 miljoen)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kiest meer dan 20% P, dan kijken ze niet naar n: begin G1.3 dan met extra tijd voor de ophaalvraag over het kruispunt.
 
@@ -172,7 +166,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kie
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: het blad noemt de volgorde van de groeiklassen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`sorteren.py`](sorteren.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait zonder foutmelding in elke Python 3-versie.
 - n · log₂ n is een bovengrens voor merge sort: bij 8 getallen 24, de echte telling in B1.6 is 17. Het aantal atomen in het heelal is een grove schatting van ongeveer 10⁸⁰ (schattingen van 10⁷⁸ tot 10⁸²): Universe Today, "How Many Atoms Are There in the Universe?", https://www.universetoday.com/36302/atoms-in-the-universe/, geraadpleegd 8 december 2026.

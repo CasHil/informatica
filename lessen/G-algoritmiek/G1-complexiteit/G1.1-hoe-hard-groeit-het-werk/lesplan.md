@@ -1,4 +1,4 @@
-# Lesplan G1.1: Hoe hard groeit het werk?
+# Lesplan G1.1: Hoe hard groeit het werk van een algoritme?
 
 Hoeveel handdrukken zijn er met drie spelers, en hoeveel verschillende teams kun je maken? Tweetallen tellen het op papier en voorspellen daarna steeds verder. Bij dertig spelers zitten de handdrukken nog onder de vijfhonderd, maar het aantal teams is meer dan een miljard. Na deze les herkennen de leerlingen het verschil tussen polynomiaal en exponentieel, en zeggen ze of een computer het werk binnen een dag af krijgt.
 
@@ -10,7 +10,7 @@ Hoeveel handdrukken zijn er met drie spelers, en hoeveel verschillende teams kun
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | geen in thema G (de kern eindigt bij B1.7, en voor vwo bij B1.10) |
+| **Vorige les** | geen in thema G; eerder deed de klas B1.7 (stappen tellen), vwo ook B1.10 (O-notatie) |
 | **Volgende les** | G1.2 Algoritmen vergelijken op groei |
 | **Voorkennis** | stappen tellen, de verdubbelproef, lineair en kwadratisch (B1.7); het ergste geval (B1.2); binair zoeken (B1.3); machten van 2 en 2¹⁰ ≈ 1000 (wiskunde). Voor het huiswerk: `for`, een lijst met `append` (D1.8, D1.13, D1.14), `time.perf_counter()` (D1.21) |
 
@@ -53,7 +53,7 @@ De doelen komen pas op slide 8: de klas ziet eerst zelf dat het ene werk rustig 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 6 minuten, en de klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Laat op slide 6 alleen n = 30 voorspellen en klik op slide 14 alleen n = 40, 50 en 60. Het zelfstandig werken wordt dan 7 minuten: alleen opdracht 2a. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 6 alleen n = 30 voorspellen en klik op slide 14 snel door en stop alleen bij n = 40, 50 en 60. Het zelfstandig werken wordt dan 7 minuten: alleen opdracht 2a. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -66,7 +66,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 6 minuten, en
 
 Vraag daarna mondeling: "Binair zoeken heeft bij 1000 getallen hoogstens 10 vergelijkingen. Hoeveel bij 2000?" Elf. Wie 20 zegt, denkt lineair; daar zet je vandaag exponentieel tegenover.
 
-**Slide 3, 1 minuut.** Het overzicht van het thema. Zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste."
+**Slide 3, 1 minuut.** Het overzicht van de eerste zes lessen. Zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste."
 
 ## Uitleg in kleine stappen
 
@@ -92,14 +92,7 @@ Helpende vragen: "Wat gebeurt er met het getal als er één speler bij komt?" en
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 6 minuten.** Vier algoritmen A tot en met D, je weet alleen het aantal stappen bij n = 10. De klas voorspelt eerst, dan klik je.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik wil weten hoe het werk groeit. Proefje 1: n twee keer zo groot." |
-| 1 | "Ik deel elk nieuw getal door het oude. A: 2 en 2. B: 4 en 4. C: 8 en 8. D: 1024, en dan 1 048 576. Bij D blijft de factor niet gelijk." |
-| 2 | "Proefje 2: n maar één erbij. A: 1,1. B: 1,21. C: 1,331. D: precies 2. Eén erbij en het werk verdubbelt." |
-| 3 | "A, B en C: verdubbelen geeft een vaste factor. Polynomiaal. D: elke n erbij verdubbelt het werk. Exponentieel." |
+**Slide 12, 6 minuten.** Vier algoritmen A tot en met D, je weet alleen het aantal stappen bij n = 10. De klas voorspelt eerst, dan klik je. De zinnen per klik staan in de notities.
 
 Zeg erbij: "Vier getallen bewijzen niets. Ze laten een patroon zien; de formule bewijst het." Vwo doet dat in opdracht 4.
 
@@ -110,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | "Op mijn laptop duurt dit programma 3 seconden." Is dat de complexiteit, ja of nee? | Nee | 2 | Vraag: "Verandert dat getal op een snellere laptop? En de groei met n?" |
-| 2 | 11 | Welke teller is exponentieel? | B (2ⁿ) | 2 | Terug naar slide 10; vraag per optie "waar staat n?" |
+| 2 | 11 | Welk aantal stappen groeit exponentieel? | B (2ⁿ) | 2 | Terug naar slide 10; vraag per optie "waar staat n?" |
 | 3 | 13 | 800, 1600, 3200 stappen bij n = 10, 11, 12 | C (exponentieel) | 1 | Slide 12, klik 2; reken door tot n = 20 |
 | 4 | 15 | 2ⁿ duurt bij n = 40 achttien minuten. Tot welke n binnen een dag? | A (n = 46) | 3 | Verdubbel 18, 36, 72 … samen op het bord |
 | 5 | 16 | Opdracht 1b: welke groei, en welke factor van n = 10 naar 11? | exponentieel, × 2 | 1 | Doe 1b samen; zelfstandig werken wordt korter |
@@ -143,8 +136,9 @@ Wat een fout antwoord betekent:
 | 4d en 4e | 2²ⁿ en de grens n = 46 | niet | klaar of huiswerk |
 | 5 | Exponentieel met grondtal 1,01 | extra | huiswerk |
 | 6 | Python: teams tellen en de tijd meten | huiswerk | huiswerk |
+| 7 | Kan een tabel je foppen? (synthese) | extra | extra |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -180,7 +174,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, "heel snel" of "heel groot" �
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16, na de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`teams.py`](teams.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait in een paar seconden in elke Python 3-omgeving, zonder foutmelding. Rond n = 30 loopt het geheugen vol.
 - 10⁹ stappen per seconde is een rekenafspraak; een gewone computer doet er ongeveer 10⁸ tot 10⁹. De leeftijd van het heelal (13,8 miljard jaar) komt van Planck Collaboration, Planck 2018 results VI, A&A 641, A6 (2020), arXiv:1807.06209, geraadpleegd 8 december 2026.
