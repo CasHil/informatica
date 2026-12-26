@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Is `{"Sam": 7.5}` een kaart van Sam, ja of nee? | Nee | 1 | Zet vorm 2 en vorm 3 van slide 4 naast elkaar |
 | 2 | 8 | Liedjes als `{"Zomer": 3.2, "Regen": 2.8}`: wat is weg? | B (de artiest) | 2 | Nog een voorbeeld: vorm 2 van slide 4 heeft geen klas |
 | 3 | 10 | Kun je de klassen terugmaken uit naam en cijfer? | D (nee) | 2 | Terug naar slide 9: "Waar staat de klas van Sam?" |
-| 4 | 12 | Wat staat er in `klassen` na de lus? | B (de klas van elke leerling) | 3 | Loop de lus met twee kaarten na op het bord |
+| 4 | 12 | Wat staat er in `uitkomst` na de lus? | B (de klas van elke leerling) | 3 | Loop de lus met twee kaarten na op het bord |
 | 5 | 13 | Opdracht 2c | "Wie schreef Maanbrug?" of "Welke boeken schreef Noor Smit?" | 1 en 2 | Doe opdracht 2b nog eens samen |
 
 Wat een fout antwoord betekent:

@@ -81,6 +81,8 @@ Yara;4A;8.5
 
 Gebruik de lijst `leerlingen` van vorm 3: elk element is een kaart. Schrijf op wat er na de lus in de variabele staat.
 
+`append` zet iets achteraan in de lijst.
+
 **a.**
 
 ```python

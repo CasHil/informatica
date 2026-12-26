@@ -67,6 +67,7 @@ Stap B (3 minuten): klikken. Klik 1: de klassen. Sommige vormen hebben ze niet, 
 Ik vraag eerst wat de tweetallen hebben: dat is hun voorspelling.
 De klas let op: bij welke vormen krijgt de klas een label, en klopt dat met wat zij opschreven? Een leerling verklaart: in die vorm is er geen plek voor de klas.
 Verwachte uitkomst: vraag 2 kan in alle vier, vraag 1 en 3 alleen in vorm 3 en 4.
+Klaar? "Je haalt Noor weg uit namen, maar vergeet cijfers. Wat gaat er mis bij vorm 1? Kan dat ook bij vorm 3?"
 Zeg niets over "representatie" of welke vorm beter is. Vragen die helpen: "Wat gebeurt er met de klas in vorm 1?"
 -->
 
@@ -149,7 +150,7 @@ class: cols-2-slide
 clicks: 2
 ---
 
-# Van kaarten naar dictionary kan, terug niet
+# Van een kaart naar "naam: cijfer" kan, terug niet
 
 <div class="cols-2">
 <div>
@@ -176,6 +177,7 @@ De klas staat er niet meer. Je kunt hem niet raden.
 
 <!--
 UITLEG stap 2 (0:19 tot 0:23). Eén nieuw idee: van een rijke vorm naar een arme vorm kan altijd; terug kan niet.
+Voor klik 1: "Iedereen schrijft op: kan ik de hele kaart van Sam terugmaken? Ja of nee, en waarom?"
 Links: alles wat je weglaat is weg. "Van de kaart van Sam bewaar ik alleen de naam en het cijfer."
 Klik 1, rechts: "En nu terug. Ik heb alleen Sam: 7.5. Wat was zijn klas? Ik weet het niet."
 Klik 2: zeg het hardop: "Wat je weglaat, kun je niet terugkrijgen. Elke keer dat je kiest voor een armere vorm, kies je dat je die gegevens niet meer nodig hebt."
@@ -186,11 +188,11 @@ Koppel aan C1 en C2: welke gegevens heb je nodig voor het doel? Dan kies je een 
 clicks: 1
 ---
 
-# Je hebt alleen de dictionary met naam en cijfer
+# Je bewaart alleen {"Sam": 7.5, "Noor": 6.0}
 
-Kun je daaruit de klassen weer terughalen?
+Kun je hieruit weer halen wie in welke klas zit?
 
-<Keuze :opties="['Ja, met een lus', 'Ja, met len()', 'Alleen voor Sam', 'Nee, de klassen staan er niet in']" :goed="3" />
+<Keuze :opties="['Ja, met een lus', 'Ja, met len()', 'Alleen voor Sam', 'Nee, die staan er niet in']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
@@ -243,14 +245,14 @@ Vraag voor de laatste klik: "Wat staat er nu in cijfers?" Dat is de voorspelling
 clicks: 1
 ---
 
-# Wat staat er na de lus in klassen?
+# Wat staat er na de lus in uitkomst?
 
 `leerlingen` heeft nu alle vier de kaarten.
 
 ```python
-klassen = []
+uitkomst = []
 for kaart in leerlingen:
-    klassen.append(kaart["klas"])
+    uitkomst.append(kaart["klas"])
 ```
 
 <Keuze :opties="['De vier namen', 'De klas van elke leerling', 'Elke klas één keer', 'De vier cijfers']" :goed="1" />
@@ -328,7 +330,7 @@ layout: end
 
 # Welke vorm is het best?
 
-Volgende les: vormen vergelijken
+Volgende les: de beste vorm kiezen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op C3.2: vandaag zagen we wat een vorm bewaart. Volgende les gaat het om wat je eruit haalt en hoeveel moeite dat kost.
