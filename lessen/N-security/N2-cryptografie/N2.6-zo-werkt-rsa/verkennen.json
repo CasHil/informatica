@@ -3,7 +3,7 @@
     "component": "EenRichting",
     "slug": "vermenigvuldigen-en-ontbinden",
     "titel": "Vermenigvuldigen en ontbinden",
-    "intro": "Elke rij laat priemgetallen van een bepaalde grootte zien (2, 4, 6 of 8 cijfers). De lichte balk is het werk van het vermenigvuldigen, de donkere het aantal pogingen om het product te ontbinden; elke lijn is 10 keer zoveel. Klik op **Volgende** voor grotere priemgetallen.",
+    "intro": "Is terugrekenen net zo snel als vermenigvuldigen? Licht is vermenigvuldigen, donker is ontbinden; elke lijn is 10 keer zoveel. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: bij priemgetallen van 4 cijfers, hoeveel pogingen heb je nodig om het product te ontbinden? Klik daarna.",
@@ -39,7 +39,7 @@
     "dia": 9,
     "slug": "rsa-versleutelen-en-ontsleutelen",
     "titel": "RSA versleutelen en ontsleutelen",
-    "intro": "Noor wil de letter H (het getal 8) naar Sam sturen met Sams open slot: n is 55 en e is 3. Sam opent het met zijn geheime sleutel d. Klik op **Volgende** om de code regel voor regel te volgen.",
+    "intro": "Hoe stuur je een letter die alleen Sam kan lezen? Noor stuurt de H (8) met Sams open slot: 55 en 3. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Welk getal gaat er over het internet?",
@@ -83,7 +83,7 @@
     "dia": 11,
     "slug": "geheime-sleutel-d",
     "titel": "De geheime sleutel d berekenen",
-    "intro": "Sam kiest twee geheime priemgetallen, p en q, en rekent daaruit n en zijn geheime sleutel d uit. De getallen zijn klein, zodat je het kunt volgen. Klik op **Volgende** om de code regel voor regel te volgen.",
+    "intro": "Waar komt de geheime sleutel van Sam vandaan? Hij begint met twee kleine priemgetallen, p en q. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Hoe volgen n en phi uit p en q?",
@@ -158,7 +158,7 @@
         "uitleg": "Wat overblijft na delen. In Python is `17 % 5` gelijk aan 2, want 17 is drie keer 5 plus 2."
       }
     ],
-    "intro": "Je maakt van een letter een getal m (A is 1, B is 2, enzovoort) en versleutelt met `m ** e % n`: eerst m tot de macht e, dan de rest na delen door n. Hier is n 55 en e 3. Bedenk bij elke rij eerst wat eruit komt en klik dan op **Volgende**.",
+    "intro": "Welk getal gaat er op reis als je een letter versleutelt? Je rekent `m ** e % n`, met n = 55 en e = 3. Voorspel elke rij en klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Reken `9 ** 3 % 55` uit. Welk getal wordt de letter I?",
