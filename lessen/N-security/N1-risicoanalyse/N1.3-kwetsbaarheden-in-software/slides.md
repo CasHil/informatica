@@ -12,7 +12,7 @@ layout: cover
 Hoe komt een aanvaller een programma binnen?
 
 <!--
-Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbaarheden in mensen).
+Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbare mensen, phishing en andere trucs).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.3 (één per leerling), exit-tickets.
 Alle code in deze les is een klein programma voor op je eigen computer en bestaat niet echt. Er komt niets bij wat je op een echt systeem zou proberen.
 -->
@@ -407,8 +407,8 @@ layout: end
 
 # Wat als de zwakke plek een mens is?
 
-Volgende les: kwetsbaarheden in mensen
+Volgende les: kwetsbare mensen, phishing en andere trucs
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op N1.4 (kwetsbaarheden in mensen). Een programma vertrouwt zijn invoer. Mensen vertrouwen ook: dat kennen we uit F4. Ik zeg dat expliciet: oefenen alleen op je eigen code, nooit op andermans systeem.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op N1.4 (kwetsbare mensen, phishing en andere trucs). Een programma vertrouwt zijn invoer. Mensen vertrouwen ook: dat kennen we uit F4. Ik zeg dat expliciet: oefenen alleen op je eigen code, nooit op andermans systeem.
 -->
