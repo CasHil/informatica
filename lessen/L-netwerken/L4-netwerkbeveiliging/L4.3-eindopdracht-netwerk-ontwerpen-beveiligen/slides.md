@@ -12,7 +12,7 @@ layout: cover
 Eindopdracht: jij bent de adviseur.
 
 <!--
-Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (verdedigen). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
+Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (een netwerk beveiligen). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
 Klaarleggen: werkblad L4.3 met de vier scenariokaarten, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
 -->
 
