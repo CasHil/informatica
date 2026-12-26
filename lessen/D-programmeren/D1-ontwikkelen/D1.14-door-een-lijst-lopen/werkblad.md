@@ -125,7 +125,7 @@ for bedrag in bedragen:
 
 ..............................................................................
 
-**c.**
+**c.** Weet je nog? `getal % 2` is de rest als je door 2 deelt. Bij een even getal is die rest 0.
 
 ```python
 getallen = [4, 7, 10, 3]

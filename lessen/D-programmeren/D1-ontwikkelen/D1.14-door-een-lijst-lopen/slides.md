@@ -257,7 +257,7 @@ UITLEG stap 3 en VOORDOEN (0:23 tot 0:26). Eén nieuw idee: het vakje onthoudt h
 Per element één klik: de for en de if samen.
 Klik 1: "De eerste vier kaarten van het spel." Klik 2: "Wat schreef je bij de eerste kaart op? Die kaart zelf. Dus grootste begint met het eerste element: 4." Klik 3: "getal is 4. Groter dan wat ik heb? Nee." Klik 4: "getal is 9. Groter? Ja: grootste wordt 9." Klik 5 en 6: "2 is niet groter. 12 wel: grootste wordt 12." Klik 7: "De elementen zijn op. Op mijn bordje staat het grootste van de hele lijst." Bij elk element dezelfde vraag, de klas zegt mee: "Groter dan wat ik heb?"
 Voor klik 2: "Wat schreef jij op je bordje bij de eerste kaart?" Die kaart zelf. Daarom begint grootste met getallen[0].
-Na klik 7: "Waarom begin ik niet met grootste = 0?" Bij een lijst met alleen negatieve getallen (temperaturen onder nul) is 0 groter dan alles, en dan print het programma 0, een getal dat niet eens in de lijst staat.
+Vraag na klik 7: "Verzin een lijst waarbij het fout gaat als je begint met grootste = 0." Iedereen op het wisbordje. Goed: alleen negatieve getallen, zoals [-5, -2]. Dan print het programma 0, en dat staat niet in de lijst.
 De eerste ronde vergelijkt het eerste element met zichzelf. Dat is één vergelijking te veel en het kan geen kwaad.
 -->
 
@@ -362,7 +362,7 @@ CONTROLE 4 (0:31 tot 0:33). Wisbordjes, tegelijk omhoog.
 Goed is A: in de tweede ronde is i gelijk aan 1, en op index 1 staat 6. De hele uitvoer: 0 5, 1 6, 2 7.
 Wie B kiest, telt de rondes vanaf 1 en de elementen vanaf 0. Wie C kiest, denkt dat i het element is. Wie D kiest, heeft i goed en pakt het element ervoor.
 Heeft minder dan 80% het goed, dan schrijf ik de drie rondes op het bord, met de indexen onder de lijst.
-Loopt de les uit, dan sla ik deze slide over: opdracht 4 en vraag 3 van het exit-ticket controleren hetzelfde.
+Loopt de les uit, dan sla ik deze slide over: vraag 3 van het exit-ticket controleert het ook. Vwo oefent het in de les met opdracht 4, havo thuis.
 -->
 
 ---
@@ -392,12 +392,12 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2 en 3. Vwo: 3 en 4
+- Havo: 2, 3a-b. Vwo: 4 en 5
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 7
 
-Thuis havo: 3d, 4a tot en met 4d en 6. Thuis vwo: 4d, 4e, 5 en 6.
+Thuis havo: 3c, 3d, 4a-d en 6. Thuis vwo: 6 en de rest van 5.
 
 <Timer :minuten="8" />
 
@@ -405,9 +405,9 @@ Thuis havo: 3d, 4a tot en met 4d en 6. Thuis vwo: 4d, 4e, 5 en 6.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 is op papier, opdracht 3, 4 en 5 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de startwaarde (aantal = 0) in de lus zetten, de print in het blok laten staan zodat er elke ronde iets op het scherm komt, en print(cijfers[cijfer]) omdat de lusvariabele voor een index wordt aangezien.
-Huiswerk havo, ongeveer 25 minuten: opdracht 3d, 4a tot en met 4d en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4d, 4e, 5 en 6.
+Huiswerk havo, ongeveer 30 minuten: opdracht 3c, 3d, 4a tot en met 4d en 6. Huiswerk vwo, ongeveer 20 minuten: opdracht 6 en de rest van 5.
 -->
 
 ---

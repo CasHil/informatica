@@ -45,7 +45,7 @@ De doelen komen op slide 6, na het kaartspel: de leerlingen vinden de aanpak eer
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7 of 9: 4 minuten, waarin de klas meezegt.
 
-> **Loopt de les uit?** Stel de tweede ronde van het kaartspel (slide 4) alleen mondeling; dat scheelt twee minuten. Is dat niet genoeg, sla dan moment 4 (slide 15) over: opdracht 4 en exit-ticket vraag 3 controleren hetzelfde. Sla slide 13 en 14, moment 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Stel de tweede ronde van het kaartspel (slide 4) alleen mondeling; dat scheelt twee minuten. Is dat niet genoeg, sla dan moment 4 (slide 15) over: exit-ticket vraag 3 controleert het ook; vwo oefent het in de les met opdracht 4, havo thuis. Sla slide 13 en 14, moment 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -102,7 +102,7 @@ Zeg daarna: "Optellen gaat net zo: `totaal = 0` voor de lus, `totaal = totaal + 
 
 De zinnen per klik staan in de notities.
 
-Vanaf klik 4 zegt de klas de vraag mee. Vraag na klik 7: "Waarom begin ik niet met `grootste = 0`?" Bij temperaturen onder nul print het programma dan 0, een getal dat niet in de lijst staat (werkblad opdracht 2d).
+Vanaf klik 4 zegt de klas de vraag mee. Vraag na klik 7: "Verzin een lijst waarbij het fout gaat als je begint met `grootste = 0`." Iedereen op het wisbordje. Goed: alleen negatieve getallen, zoals `[-5, -2]`. Dan print het programma 0, en dat staat niet in de lijst.
 
 **Slides 13 en 14, 3 minuten.** Laat eerst voorspellen: "Deze lus maakt elk getal 1 hoger. Wat print regel 4?" De meesten zeggen `[8, 5]`.
 
@@ -125,15 +125,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 15 | `for i in range(len(rij)): print(i, rij[i])`: de tweede regel | A (1 6) | 3 | De drie rondes op het bord, met de indexen onder de lijst |
 | 5 | 16 | Werkblad 1c: de kolom `snelste` | 14 12 12 9 9 | 1 en 2 | 1c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, B (0 1 2): de lusvariabele is volgens de leerling de index. Dit moet deze vraag vangen. C (30): alleen de laatste ronde.
-- Moment 1b, ja: de leerling noemt de lijst de lusvariabele. Moment 1c, ja: de leerling denkt dat één element opvragen al lopen is. Moment 1d, 3 of 5: de leerling telt de elementen of rondes verkeerd.
-- Moment 2, B (4): de `if` niet gelezen. C (23): de elementen opgeteld in plaats van geteld. D (1): `aantal` begint volgens de leerling elke ronde opnieuw.
-- Moment 3, B: de startwaarde bepaalt volgens de leerling wat je vindt. D: Python begrijpt volgens de leerling de naam.
-- Moment 4, B (2 6): rondes geteld vanaf 1. C (6 6): `i` gezien als het element.
-- Moment 5, `14 12 15 9 11`: elke ronde de tijd gekopieerd, de `if` niet gelezen. Alleen `9`: het antwoord zonder het spoor.
-
 **Slide 16, 5 minuten: werkblad opdracht 1.** Drie spoortabellen, per ronde één regel.
 
 1. 1a vul jij op het bord in; de klas zegt voor. Een totaal en het gemiddelde.
@@ -144,22 +135,25 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, maakt iedereen opdracht 2 en wordt opdracht 3 huiswerk.
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3 en 4 op de computer.
+De slide geeft de route: havo maakt opdracht 2, 3a en 3b, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3, 4 en 5 op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Drie spoortabellen | samen | samen |
 | 2 | vastzetting | Vier lussen voorspellen, met in 2d tot en met 2f de verkeerde startwaarde | in de les | overslaan |
-| 3a tot c | vastzetting | Temperaturen van een week: een werkend programma aanpassen tot het gemiddelde, en het aantal warme dagen toevoegen | in de les | in de les |
-| 3d | vastzetting | De hoogste temperatuur | huiswerk | in de les |
+| 3a en b | vastzetting | Temperaturen van een week: een werkend programma aanpassen tot het gemiddelde | in de les | overslaan |
+| 3c | vastzetting | Het aantal warme dagen toevoegen | huiswerk | overslaan |
+| 3d | vastzetting | De hoogste temperatuur | huiswerk | overslaan |
 | 4a tot c | verdieping | Alle prijzen in de lijst 2 euro hoger | huiswerk | in de les |
 | 4d | verdieping | Een genummerde namenlijst | huiswerk | huiswerk |
 | 4e | verdieping | Op welke index staat de hoogste score? | overslaan | huiswerk |
-| 5 | verdieping | Functies met een lijst als parameter | overslaan | huiswerk |
+| 5 | verdieping | Functies met een lijst als parameter | overslaan | in de les, de rest thuis |
 | 6 | synthese | Rapport: onvoldoendes printen en tellen, het gemiddelde | huiswerk | huiswerk |
 | 7 | synthese | Honderd worpen; twee zessen achter elkaar | extra | extra |
 
-Huiswerk havo: opdracht 3d, 4a tot en met 4d en 6, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 4d, 4e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Wie thuis geen computer heeft, schrijft de programma's op papier en test ze de volgende les.
+Dit moet in de les af. Havo: opdracht 2 en 3a. Vwo: opdracht 4a tot en met 4d.
+
+Huiswerk havo: opdracht 3c, 3d, 4a tot en met 4d en 6, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 6 en de rest van 5, ongeveer 20 minuten. Wat van de eigen route niet af is, komt erbij. Wie thuis geen computer heeft, schrijft de programma's op papier en test ze de volgende les.
 
 Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 2. Loop daarna eerst langs wie twijfelde. Veel gezien:
 
@@ -183,7 +177,7 @@ Na de les: vraag 1 20 … %, 22 … %, 3 … %. Vraag 2 goed … %. Vraag 3 `ran
 ## Differentiatie havo/vwo
 
 - **Havo:** een lus over een lijst naspelen en de drie patronen (optellen, tellen, grootste) naar een voorbeeld schrijven (opdracht 2 en 3). De lus over de indexen komt in de les aan bod en wordt thuis geoefend (opdracht 4a tot en met 4d).
-- **Vwo:** slaat opdracht 2 over en gebruikt de lus over de indexen al in de les. Thuis de plek van het grootste element bijhouden (4e) en de patronen in functies stoppen (5), met een functie die de lijst verandert tegenover een functie die een nieuwe lijst teruggeeft.
+- **Vwo:** slaat opdracht 2 en 3 over en gebruikt de lus over de indexen al in de les, ook om de plek van het grootste element bij te houden (4e). Daarna de patronen in functies stoppen (5), met een functie die de lijst verandert tegenover een functie die een nieuwe lijst teruggeeft.
 - **Sneller klaar:** opdracht 7, honderd worpen en twee zessen achter elkaar: een lus over de indexen die één eerder stopt.
 - **Meer steun nodig:** leg bij opdracht 3 het programma van opdracht 1 ernaast en pas alleen de namen en de voorwaarde aan. Teken bij opdracht 2 een spoortabel.
 
