@@ -92,7 +92,7 @@ Noem bij elke regel de waarden hardop. Haakt een deel van de klas af, ga dan é�
 
 **Slide 8, 3 minuten: eerst kijken.** Elke klik licht de regels op waar je over praat. De vaste vragen: waar begint het, welke functies zijn er, en in welke volgorde draaien ze?
 
-**Slide 10, 6 minuten: dan sporen.** Een functie met nietszeggende namen, aangeroepen met `[4, 7, 2, 9, 5]`. Zeg elke ronde dezelfde drie zinnen: "Wat is x?", "Wat is het antwoord op de vraag?", "Wat verandert er?" Na klik 8 legt een leerling uit waarom er 2 wordt geprint.
+**Slide 10, 6 minuten: dan sporen.** Een functie met nietszeggende namen, aangeroepen met `[4, 7, 2, 9, 5]`. Zeg elke ronde dezelfde drie zinnen: "Wat is x?", "Wat is het antwoord op de vraag?", "Wat verandert er?" Na klik 8 legt een leerling uit waarom er 2 wordt geprint. De zinnen staan op de slide, de vragen vóór een klik in de notities.
 
 **Slide 11, 3 minuten: dan benoemen.** Lees de tabel van slide 10 per kolom en zeg dan in één zin wat de functie doet. Wat, niet hoe.
 
