@@ -12,7 +12,7 @@ layout: cover
 Eén tekening die iedereen hetzelfde leest
 
 <!--
-Les H1.2. Vorige les: H1.1 (van verhaal naar model). Volgende les: H1.3 (van model naar tabellen).
+Les H1.2. Vorige les: H1.1 (een database ontwerpen, entiteiten en verbanden). Volgende les: H1.3 (van ER-diagram naar tabellen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.2 (één per leerling), potloden en liniaal en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 -->
 
@@ -330,7 +330,7 @@ layout: end
 
 # Hoe zet je een veel-op-veel lijn in een tabel?
 
-Volgende les: van model naar tabellen
+Volgende les: van ER-diagram naar tabellen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. Een database kent alleen tabellen. Lid en Team kun je met een verwijzing koppelen, zoals leerling_id in C5.1. Maar lid en toernooi is veel-op-veel, en daar hoort ook het gegeven "betaald" bij.
