@@ -314,8 +314,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | --- | --- | --- |
 | M1.1 | [Een computer die voelt en beweegt](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt/lesplan.md) | hv |
 | M1.2 | [Sensoren: van de wereld naar een getal](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.2-sensoren-van-wereld-naar-getal/lesplan.md) | hv |
-| M1.3 | [Actuatoren: van een getal naar de wereld](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.3-actuatoren-van-getal-naar-wereld/lesplan.md) | hv |
-| M1.4 | [Meten is niet weten: ruis en ijken](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.4-meten-is-niet-weten/lesplan.md) | hv |
+| M1.3 | [Actuatoren: licht, geluid en beweging aansturen](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.3-actuatoren-van-getal-naar-wereld/lesplan.md) | hv |
+| M1.4 | [Meetfouten: ruis en ijken](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.4-meten-is-niet-weten/lesplan.md) | hv |
 | M2.1 | [Een proces als toestandsdiagram](lessen/M-physical-computing/M2-besturen/M2.1-een-proces-als-toestandsdiagram/lesplan.md) | hv |
 | M2.2 | [Meten, beslissen, bijsturen: de regelkring](lessen/M-physical-computing/M2-besturen/M2.2-de-regelkring/lesplan.md) | hv |
 | M2.3 | [Hoe snel moet een besturing reageren?](lessen/M-physical-computing/M2-besturen/M2.3-op-tijd-reageren/lesplan.md) | hv |

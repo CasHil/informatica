@@ -1,4 +1,4 @@
-# Lesplan M1.3: Actuatoren, van een getal naar de wereld
+# Lesplan M1.3: Actuatoren: licht, geluid en beweging aansturen
 
 Een schakelaar kent alleen aan en uit. Hoe laat je een lamp dan half zo fel branden? De klas verzint van alles, en één idee blijkt te werken: heel snel knipperen. Vertraagd zie je het gebeuren, op volle snelheid lijkt de lamp gewoon zachter. De leerlingen rekenen uit welk getal bij welke felheid hoort en laten daarna een sensor bepalen hoe fel de lamp brandt.
 
@@ -10,8 +10,8 @@ Een schakelaar kent alleen aan en uit. Hoe laat je een lamp dan half zo fel bran
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.2 Sensoren: van de wereld naar een getal |
-| **Volgende les** | M1.4 Meten is niet weten: ruis en ijken |
+| **Vorige les** | M1.2 Sensoren: meten met een computer |
+| **Volgende les** | M1.4 Meetfouten: ruis en ijken |
 | **Voorkennis** | de keten merken, beslissen, doen, `sleep` en `while True` (M1.1); het bereik 0 tot en met 1023 en omrekenen naar procent (M1.2); `for` met `range(n)` (D1.8), `range(start, stop, stap)` alleen in opdracht 6; functies met `return` (D1.10, D1.11) |
 
 M1.4 gaat ervan uit dat de leerling `write_digital` en `write_analog` kent; beide staan hier. Servo's, motoren en geluid komen in dit thema niet aan bod.
@@ -21,7 +21,7 @@ M1.4 gaat ervan uit dat de leerling `write_digital` en `write_analog` kent; beid
 Aan het eind van de les kan de leerling:
 
 1. een actuator aan en uit zetten met `write_digital`, en de volgorde aan, wachten, uit **bepalen** (toepassen). Je laat het zien door de goede volgorde te kiezen en op te schrijven wat `write_digital(0)` doet.
-2. een percentage **omzetten** in een getal voor `write_analog` (0 tot en met 1023), en zeggen hoe lang de pin dan aan staat (toepassen). Je laat het zien door 25% om te zetten en de inschakelduur erbij te schrijven.
+2. een percentage **omzetten** in een getal voor `write_analog` (0 tot en met 1023), en zeggen hoe lang de pin dan aan staat (toepassen). Je laat het zien door 30% om te zetten en de inschakelduur erbij te schrijven.
 3. een sensorwaarde **omrekenen** naar een actuatorwaarde, zodat een sensor een actuator stuurt (toepassen). Je laat het zien door bij een lichtwaarde de waarde voor de pin uit te rekenen.
 
 De doelen komen pas op slide 6: de klas ontdekt eerst dat heel snel aan en uit een tussenstand geeft.
@@ -77,7 +77,7 @@ Helpende vragen: "Wat verandert er als de lamp langer aan is?" en "Waarom zie je
 
 **Slide 9, 4 minuten.** Zet 0, 256, 512 en 1023 naast 0, 25, 50 en 100 procent. Zeg: "Dezelfde schaal als `read_analog` uit M1.2, nu de andere kant op."
 
-**Slide 11, 2 minuten.** Bedien de simulatie in het venster dat de klas ziet. Vraag eerst: "Het wordt donker. Welke kant moet de balk op?" Zet het licht dan op 0 en op 255. Een leerling legt uit waarom het omgekeerd gaat.
+**Slide 11, 3 minuten.** Bedien de simulatie in het venster dat de klas ziet. Vraag eerst: "Het wordt donker. Welke kant moet de balk op?" Zet het licht dan op 0 en op 255. Een leerling legt uit waarom het omgekeerd gaat.
 
 **Verbinding:** op slide 12 koppel je de vier regels aan de schuif en de balk van slide 11.
 
@@ -85,12 +85,7 @@ Helpende vragen: "Wat verandert er als de lamp langer aan is?" en "Waarom zie je
 
 **Slide 12, 4 minuten.** De dimmer, één klik per stap. Noem de waarden hardop. Haakt een leerling af, ga dan een klik terug en laat iemand de regel in eigen woorden zeggen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De sensor geeft 51, van maximaal 255. Dat is vrij donker." |
-| 2 | "De lamp moet feller worden als het donkerder wordt. Dus ik draai het om: 255 min 51 is 204." |
-| 3 | "Nu van de schaal van de sensor naar die van de pin: 204 keer 1023, gedeeld door 255, is 818,4. Afgerond 818." |
-| 4 | "818 van 1023 is 80 procent. Een donkere kamer geeft een felle lamp." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Eerst omdraaien als het omgekeerd moet. Dan keer het nieuwe maximum, gedeeld door het oude maximum."
 
@@ -127,7 +122,9 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je opdracht 1 eerst samen.
 
-Iedereen maakt opdracht 1 tot en met 4. Thuis maakt havo opdracht 5 en vwo opdracht 6; wie klaar is, begint daar al aan. Opdracht 2 en 4c test je met je buur op de micro:bit of in de simulatie. De eerste twee minuten werkt iedereen zonder hulp.
+Iedereen maakt opdracht 1 tot en met 4. Thuis maakt havo opdracht 5 en vwo opdracht 6; wie klaar is, begint daar al aan. Opdracht 2 en 4c test je met je buur op de micro:bit of in de simulatie. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints.
+
+Huiswerk, ongeveer 10 minuten (havo) of 13 (vwo), plus wat niet af is. Zonder computer schrijft de leerling de functie op papier.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -145,8 +142,8 @@ Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 4 of 6 fout zat, b
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat doet `pin1.write_digital(0)`? (doel 1; pin1 gaat uit)
-2. Welke waarde geeft 25% bij `write_analog`, en hoe lang staat de pin dan aan? (doel 2; 256, een kwart van de tijd)
-3. Het licht is 100. Wat schrijft de dimmer naar de pin? (doel 3; 622)
+2. Welke waarde geeft 30% bij `write_analog`, en hoe lang staat de pin dan aan? (doel 2; 307, 30% van de tijd)
+3. Het licht is 170. Wat schrijft de dimmer naar de pin? (doel 3; 341)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 2 onder de 80%, begin M1.4 dan met "50% van 1023 is welk getal?". Is vraag 3 onder de 80%, begin dan met één omrekenvoorbeeld.
 
@@ -173,9 +170,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 14.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. Een ledje met voorschakelweerstand en krokodillenklemmen op pin1 en GND is een mooi extra, maar niet nodig.
 - Slide 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- `write_digital` en `write_analog` (0 tot en met 1023), en de standaardperiode van 20 ms; `pin1.set_analog_period(1)` geeft een rustiger ledje. Welke weerstand bij het ledje van de school past, staat hier niet; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-07).
+- `write_analog` neemt een getal van 0 tot en met 1023. Flikkert een ledje, probeer dan `pin1.set_analog_period(1)`. Gebruik bij een ledje altijd een weerstand; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-26).
 - Computers met Python (of python.microbit.org).

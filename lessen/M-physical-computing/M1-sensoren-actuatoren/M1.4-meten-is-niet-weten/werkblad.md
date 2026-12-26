@@ -1,6 +1,8 @@
-# Werkblad M1.4: Meten is niet weten
+# Werkblad M1.4: Meetfouten: ruis en ijken
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je zoekt uit hoeveel je een sensor kunt vertrouwen en rekent zijn getal om naar graden.
 
 > **Zo reken je om met twee ijkpunten.** Een ijkpunt is een meting waarvan je de echte temperatuur kent. In ijswater (0 graden) geeft de sensor gemiddeld 140, in water van 40 graden 268. Trek eerst 140 af van de ruwe waarde. Doe dat daarna keer 40 en deel door 128 (dat is 268 min 140). In Python: `graden = (ruw - 140) * 40 / 128`
 
@@ -46,9 +48,9 @@ ruwe waarde bij 0 graden: ........  ruwe waarde bij 40 graden: ........
 
 > **Twee soorten fout.** Bij **ruis** schommelt de meting; daartegen helpt **middelen**. Bij een **afwijking** zit de meting steeds te hoog of te laag; daartegen helpt **ijken**.
 
-Vul de tabel in. Kies bij soort fout: ruis, afwijking, allebei of geen. Kies bij middel: middelen, ijken, allebei of geen.
+Vul de tabel in. Kies bij soort fout: ruis, afwijking, allebei of geen. Kies bij "wat helpt?": middelen, ijken, allebei of geen.
 
-| situatie | soort fout | middel |
+| situatie | soort fout | wat helpt? |
 | --- | --- | --- |
 | **a.** Een thermometer geeft heel rustig steeds 2 graden te weinig aan. | | |
 | **b.** Een lichtsensor in een kamer waar het licht niet verandert, geeft 312, 318, 309, 315, 311, 316. | | |
@@ -143,7 +145,11 @@ Een andere sensor is bij drie temperaturen geijkt:
 
 ......................................................
 
-## Opdracht 7: tijd tegenover ruis (vwo)
+**e.** Een andere sensor geeft 200 bij 10 graden en 400 bij 50 graden. Hoeveel graden is 300?
+
+......................................................
+
+## Opdracht 7: tijd tegenover ruis (vwo, extra)
 
 Een programma moet elke 100 ms een besluit nemen. Een meting met `sleep(10)` kost 10 ms, het besluit zelf 5 ms.
 
@@ -158,3 +164,20 @@ Een programma moet elke 100 ms een besluit nemen. Een meting met `sleep(10)` kos
 **c.** Je kunt ook elke 200 ms beslissen. Noem een proces waarbij dat prima is, en een waarbij het niet kan. Leg uit waarom.
 
 ......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Doe de stappen uit het kader in dezelfde volgorde. Welke stap komt eerst?
+- **Opdracht 1, hint 2.** Bij a begin je met 188 min 140.
+- **Opdracht 2, hint 1.** Zoek in elke rij de grootste en de kleinste meting.
+- **Opdracht 2, hint 2.** Bij c: Noors sensor heeft andere ijkpunten dan het kader. Welke getallen vervang je?
+- **Opdracht 3, hint 1.** Vraag bij elke situatie twee dingen. Schommelt het getal? En klopt het midden van de getallen?
+- **Opdracht 4, hint 1.** Staan de bestanden in dezelfde map? Kijk in de uitvoer naar de drie regels met `spreiding`.
+- **Opdracht 4, hint 2.** Bij d: hoe lang duurt één meting, en hoeveel zijn het er?
+- **Opdracht 5, hint 1.** Zoek bovenaan in het bestand de twee lijsten. Welke hoort bij 0 graden?
+- **Opdracht 5, hint 2.** Bij b: kijk naar de twee ijkpunten. Hoeveel stijgt de ruwe waarde per graad?
+- **Opdracht 6, hint 1.** Teken de drie punten uit de tabel. Liggen ze op één rechte lijn?
+- **Opdracht 6, hint 2.** Bij b: bij het tweede paar ijkpunten hoort een ander verschil in ruwe waarde.
+- **Opdracht 7, hint 1.** Haal eerst de tijd van het besluit van de 100 ms af.

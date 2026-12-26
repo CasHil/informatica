@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M1.3 Actuatoren: van een getal naar de wereld"
+title: "M1.3 Actuatoren: licht, geluid en beweging aansturen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
 ---
 
-# Van een getal naar de wereld
+# Actuatoren
 
-Actuatoren
+Hoe zet een getal in de wereld iets aan?
 
 <!--
-Les M1.3. Vorige les: M1.2 Sensoren, van de wereld naar een getal. Volgende les: M1.4 Meten is niet weten.
+Les M1.3. Vorige les: M1.2 Sensoren, van de wereld naar een getal. Volgende les: M1.4 Meetfouten, ruis en ijken.
 Klaarleggen: micro:bits met USB-kabels (of de simulatie met sim_microbit.py en start.py uit M1.1), werkblad M1.3, wisbordjes, exit-tickets. Wie een ledje met weerstand op pin1 heeft, mag hem aansluiten; het hoeft niet.
 -->
 
@@ -45,7 +45,7 @@ layout: statement
 
 # Hoe maak je een lamp half zo fel?
 
-De schakelaar kent alleen aan en uit.
+De schakelaar kent alleen aan en uit. Bedenk samen een idee.
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Ik zeg nog niets over snelheid of PWM.
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: volgorde aan, wacht, uit
-- Omzetten: percentage naar waarde voor de pin
-- Omrekenen: licht naar pinwaarde
+- De volgorde aan, wachten, uit bepalen
+- Een percentage omzetten in een pinwaarde
+- Een lichtwaarde omrekenen naar een pinwaarde
 
 </Stagger>
 
@@ -115,7 +115,7 @@ pin1.write_digital(0)
 ```
 
 <!--
-UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een pin is ook een actuator-ingang. Een 1 zet hem aan, een 0 zet hem uit.
+UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: op een pin sluit je een actuator aan. Een 1 zet hem aan, een 0 zet hem uit.
 Klik 0: "Dit zijn drie opdrachten, van boven naar beneden."
 Klik 1: "write_digital(1): pin1 aan. Digitaal, net als de knop in M1.2: twee waarden."
 Klik 2: "sleep(2000): twee seconden wachten. De pin blijft intussen aan: een pin onthoudt zijn stand tot je hem verandert."
@@ -144,7 +144,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 7 nog eens zien, klik voor klik
 clicks: 4
 ---
 
-# Tussen aan en uit: een getal van 0 tot 1023
+# Tussen aan en uit: 0 t/m 1023
 
 <div style="display: grid; grid-template-columns: 430px 200px 1fr; row-gap: 18px; align-items: center; margin-top: 24px">
 <code style="font-size: 26px; font-weight: 700; background: none; padding: 0">pin1.write_analog(0)</code>
@@ -166,7 +166,7 @@ UITLEG stap 2 (0:16 tot 0:20). Eén nieuw idee: write_analog(waarde) schakelt sn
 Eerst voorspelt de klas: ze schrijft op wat bij 256 en bij 512 hoort. Dan klik ik, rij voor rij.
 Klik 1: 0 is nooit aan. Klik 2: 256 is een kwart van 1023, dus een kwart van de tijd aan. Klik 3: 512 is de helft. Klik 4: 1023 is altijd aan.
 Ik zeg: "Het is dezelfde schaal als de sensor, maar nu de andere kant op: van procent naar waarde. Waarde is procent keer 1023 gedeeld door 100."
-Wat er niet bij komt: de snelheid van het schakelen (standaard 20 milliseconden per periode; nakijken, zie lesplan Materiaal) en de eigenschap van servo's.
+Wat er niet bij komt: de snelheid van het schakelen en de eigenschap van servo's.
 -->
 
 ---
@@ -262,10 +262,10 @@ class: cols-2-slide
 
 **Bouw de dimmer**
 
-1. Open `start.py` (van je docent) en het programma van slide 12
-2. Zet `sleep(200)` in een `while True`
-3. Start het programma
-4. Verander het licht (hand erop, of de simulatie)
+1. Open `start.py` (van je docent)
+2. Typ eronder de regels van opdracht 1
+3. Zet ze in `while True`, met `sleep(200)`, en start
+4. Verander het licht (hand erop, of de simulatie). Geen ledje op pin1? Zet `print(waarde)` in de lus.
 
 </div>
 <div>
@@ -274,7 +274,7 @@ class: cols-2-slide
 
 Werkblad, opdracht 1: wat schrijft jouw programma naar de pin als het licht 128 is?
 
-Schrijf het getal op je wisbordje.
+Schrijf het getal op je wisbordje. Vast? Lees een hint onderaan.
 
 </div>
 </div>
@@ -290,23 +290,19 @@ Ik ga pas verder als ongeveer 80% het goed heeft.
 
 # Werk nu zelf verder
 
-- Iedereen: opdracht 1 tot en met 4
-- Thuis: havo opdracht 5, vwo opdracht 6
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Maak opdracht 1 tot en met 4
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+- Nog vast? Vraag je buur, dan mij
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Maak opdracht 5 of 6. Ik kijk mee.
-
-</div>
+Thuis havo: 5. Thuis vwo: 6. Klaar? Begin daaraan.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
 Tijdsindeling: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
-Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; thuis havo opdracht 5, vwo opdracht 6, en wat niet af is) en klaar (begin vast aan je huiswerk).
 Wie bij controle 4 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 1.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
@@ -316,12 +312,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat
 # Wat neem je mee uit deze les?
 
 1. Wat doet `pin1.write_digital(0)`?
-2. Welke waarde geeft 25% met `write_analog`? Hoe lang staat de pin dan aan?
-3. Het licht is 100. Wat schrijft de dimmer naar de pin?
+2. Welke waarde geeft 30% met `write_analog`? Hoe lang staat de pin dan aan?
+3. Het licht is 170. Wat schrijft de dimmer naar de pin?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 (doel 1) pin1 gaat uit (of: zet de spanning uit). 2 (doel 2) 256 (25 * 1023 / 100 = 255,75, dus 256), en een kwart van de tijd aan. 3 (doel 3) donker = 155, 155 * 1023 / 255 = 621,8, dus 622.
+Antwoorden: 1 (doel 1) pin1 gaat uit (of: zet de spanning uit). 2 (doel 2) 307 (30 * 1023 / 100 = 306,9, dus 307), en 30% van de tijd aan. 3 (doel 3) donker = 85, 85 * 1023 / 255 = 341.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begint M1.4 met één omrekenvoorbeeld. Is het bij vraag 2 minder dan 80%, dan begint M1.4 met één opgave: 50% van 1023 is welk getal?
 -->
 
@@ -331,7 +327,7 @@ layout: end
 
 # Mag je een sensorgetal geloven?
 
-Volgende les: meten is niet weten
+Volgende les: meetfouten
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M1.4. We hebben tot nu toe gedaan alsof elke meting precies klopt. Maar een sensor schommelt, en dat verandert hoe je een drempel kiest.
