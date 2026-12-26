@@ -12,7 +12,7 @@ layout: cover
 Wat weten ze van jou dat je nooit hebt verteld?
 
 <!--
-Les F3.1. Vorige les: F2.2 (aandacht, algoritmen en sociale media). Volgende les: F3.2 (de AVG).
+Les F3.1. Vorige les: F2.2 (hoe sociale media je aandacht vasthouden). Volgende les: F3.2 (de AVG).
 Klaarleggen: wisbordjes en stiften, werkblad F3.1 (één per leerling), exit-tickets.
 Geen computer nodig. Er komen geen echte personen in deze les.
 -->
@@ -350,7 +350,7 @@ layout: end
 
 # Mag dit allemaal zomaar?
 
-Volgende les: jouw rechten, de AVG
+Volgende les: jouw privacyrechten, de AVG
 
 <!--
 AFSLUITING (0:49). Vooruitblik op F3.2: voor een bedrijf al deze gegevens mag bewaren en koppelen, staan er regels in de wet. Jullie leren ze kennen en schrijven zelf een brief aan een bedrijf.
