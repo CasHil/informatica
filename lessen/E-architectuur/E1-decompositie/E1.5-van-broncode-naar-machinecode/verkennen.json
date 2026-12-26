@@ -4,10 +4,10 @@
     "dia": 7,
     "slug": "broncode-en-machinecode",
     "titel": "Broncode en machinecode",
-    "intro": "Links staan drie regels Python, de **broncode**. Rechts staan de opdrachten voor een heel kleine machine, de **machinecode**. Klik op **Volgende**: elke klik laat zien wat één regel wordt.",
+    "intro": "Wat maakt de computer van één regel Python? Links staat de **broncode**, rechts de **machinecode** van een kleine machine. Klik op **Start**: elke klik vertaalt één regel.",
     "opdrachten": [
       {
-        "vraag": "Uit hoeveel machine-opdrachten bestaat `a = 3 + 4`? Voorspel het eerst en klik dan op **Volgende**.",
+        "vraag": "Uit hoeveel machine-opdrachten bestaat `a = 3 + 4`? Voorspel het eerst en klik dan op **Start**.",
         "antwoord": "Uit drie: LAAD #3, TEL #4 en BEWAAR 0. Eén regel Python wordt meerdere kleine stappen voor de processor."
       },
       {
@@ -50,7 +50,7 @@
     "dia": 9,
     "slug": "compiler-en-interpreter",
     "titel": "Compiler en interpreter",
-    "intro": "Een **interpreter** vertaalt en voert een programma regel voor regel uit. Een **compiler** vertaalt eerst alle regels en voert daarna pas uit. Regel 3 heeft een vergeten haakje; klik op **Volgende** en kijk wie de fout het eerst ziet.",
+    "intro": "Wie ziet de fout in regel 3 het eerst? Een **interpreter** vertaalt en draait per regel, een **compiler** vertaalt eerst alles. Klik op **Start** en volg de twee banen.",
     "opdrachten": [
       {
         "vraag": "Bij welke manier is de fout het eerst gevonden? Voorspel het eerst en klik dan door tot beide klaar zijn.",
@@ -93,7 +93,7 @@
     "dia": 10,
     "slug": "vertalen-bij-herhaald-draaien",
     "titel": "Vertalen bij herhaald draaien",
-    "intro": "Hier draait een programma van drie regels twee keer. Boven vertaalt een interpreter elke keer opnieuw, onder vertaalt een compiler één keer vooraf. Klik op **Volgende** en let op de tellers onderaan.",
+    "intro": "Wie vertaalt meer als een programma twee keer draait? Boven zie je een interpreter, onder een compiler. Klik op **Start** en let op de tellers.",
     "opdrachten": [
       {
         "vraag": "Hoeveel regels vertaalt de interpreter in totaal, en hoeveel de compiler? Voorspel het eerst en klik dan door tot het einde.",

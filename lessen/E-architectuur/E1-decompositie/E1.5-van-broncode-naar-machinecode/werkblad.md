@@ -1,10 +1,12 @@
-# Werkblad E1.5: Van broncode naar machinecode
+# Werkblad E1.5: Van Python-code naar machinecode
 
 Naam: ............................................  Klas: ..............
 
-Je gebruikt de kleine machine van de les over ophalen en uitvoeren, met twee dingen nieuw: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
+**Dit leer je.** Je ontdekt hoe jouw Python-code verandert in opdrachten die de processor kan uitvoeren.
 
-| opdracht | wat de machine doet |
+Je gebruikt de kleine machine van de les over hoe een processor je programma uitvoert, met twee nieuwe dingen: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
+
+| kaartje | wat de machine doet |
 | --- | --- |
 | `LAAD a` | zet de inhoud van cel a in A |
 | `LAAD #n` | zet het getal n zelf in A |
@@ -74,11 +76,17 @@ Een **interpreter** vertaalt alle regels opnieuw, elke keer dat het programma dr
 | B | 5 | 10 keer | | |
 | C | 20 | 50 keer | | |
 
-**b.** Bij welk programma wint de compiler het meest? En bij welk wint hij niets?
+**b.** Bij welk programma bespaart de compiler het meeste vertaalwerk? En bij welk niets?
+
+Het meeste: ........ Niets: ........
 
 **c.** Je schrijft een programma van 20 regels. Je past het 10 keer aan en draait het na elke aanpassing één keer. De compiler vertaalt na elke aanpassing alle regels opnieuw. Hoeveel regels worden er in totaal vertaald met een interpreter? En met een compiler?
 
-**d.** Welke van de twee is dus fijn terwijl je nog aan een programma werkt? Leg uit.
+Interpreter: ........ Compiler: ........
+
+**d.** Bij c vertalen ze evenveel regels. Toch werk je liever met een interpreter zolang je programma nog niet af is. Waarom? Denk aan het moment waarop je de eerste uitvoer ziet.
+
+..............................................................................
 
 ## Opdracht 3: welke vertaalwijze past?
 
@@ -106,15 +114,29 @@ RETURN_VALUE
 
 **a.** Welke opdracht van de kleine machine lijkt het meest op `LOAD_FAST x`? En welke op `BINARY_OP +`?
 
-**b.** Waarom vertaalt Python niet meteen naar de machinecode van jouw processor? Noem een voordeel en een nadeel van bytecode.
+..............................................................................
+
+**b.** Python maakt bytecode, geen machinecode voor jouw processor. Welk voordeel heeft dat, als er veel soorten processors zijn? En welk nadeel? Bedenk wat er met de bytecode nog moet gebeuren.
+
+Voordeel: ..................................................................
+
+Nadeel: ....................................................................
 
 **c.** Een bestand met `print("een")`, `print("twee")` en `print("drie"` geeft alleen een `SyntaxError`. Een bestand met `print("een")`, `print("twee")` en `pritn("drie")` laat eerst "een" en "twee" zien en geeft dan een `NameError`. Leg dat verschil uit.
 
+..............................................................................
+
 **d.** Sommige systemen vertalen de stukken die vaak draaien pas tijdens het draaien naar machinecode. Dat heet *just-in-time*. Welk voordeel van de interpreter en welk voordeel van de compiler combineert dat?
+
+..............................................................................
 
 ## Opdracht 5: probeer het zelf in Python
 
-**a.** Typ dit programma over en voer het uit. Staan de vier opdrachten van opdracht 4 erin? Wat staat er nog meer? (De namen kunnen per Python-versie iets verschillen.)
+Zonder Python: schrijf bij b alleen je voorspellingen op.
+
+**a.** Typ dit programma over en voer het uit. Staan de vier opdrachten van opdracht 4 erin? Wat staat er nog meer? (De namen kunnen per Python-versie iets verschillen.) Schrijf twee dingen op die er extra staan.
+
+..............................................................................
 
 ```python
 import dis
@@ -126,4 +148,40 @@ def stap(a):
 dis.dis(stap)
 ```
 
-**b.** Maak een bestand met `print("een")`, `print("twee")` en `print("drie"`. Schrijf eerst je voorspelling op: wat zie je als je het uitvoert? Voer het daarna uit. Maak van de laatste regel `pritn("drie")` en voer het opnieuw uit. Wat zie je nu?
+**b.** Maak een bestand met `print("een")`, `pritn("twee")` en `print("drie"` (zonder laatste haakje). Er zitten twee fouten in. Voorspel welke fout Python meldt, en of je "een" ziet. Voer het daarna uit. Verbeter die fout, voorspel opnieuw en voer het weer uit.
+
+Eerste voorspelling: ......................................................
+
+Eerste keer: ..............................................................
+
+Tweede voorspelling: .....................................................
+
+Tweede keer: ..............................................................
+
+## Opdracht 6: kan de compiler ook meer werk hebben? (extra)
+
+Deze interpreter vertaalt een regel pas als die aan de beurt is, en elke keer opnieuw. De compiler vertaalt alle regels één keer vooraf. Het programma draait maar één keer.
+
+**a.** Bestaat er een programma waarbij de interpreter minder regels vertaalt dan de compiler? Schrijf zo'n programma op, of leg uit waarom het niet kan.
+
+..............................................................................
+
+**b.** Een programma van twee regels heeft een lus die 100 rondes draait. Wie vertaalt nu vaker? Leg uit.
+
+..............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek in het vertaalblad de rij die op jouw regel lijkt.
+- **Opdracht 1, hint 2.** De eerste regel van c is een plus met twee getallen. Die begint met `LAAD #6`.
+- **Opdracht 1, hint 3.** Bij e: `LAAD #25` en `BEWAAR 0` horen samen. Welke regel Python zet een getal in een variabele?
+- **Opdracht 2, hint 1.** Wie vertaalt elke keer opnieuw, en wie maar één keer?
+- **Opdracht 2, hint 2.** Programma B: de interpreter vertaalt 5 regels, en dat 10 keer.
+- **Opdracht 3, hint 1.** Kijk naar het kader. Welke vraag geeft bij deze situatie de doorslag?
+- **Opdracht 4, hint 1.** Bij a: wat doet `LOAD_FAST x` met de waarde van `x`?
+- **Opdracht 4, hint 2.** Bij c: welke fout zie je al aan de tekst, zonder iets uit te voeren?
+- **Opdracht 5, hint 1.** Zoek in de uitvoer eerst de namen in hoofdletters.
+- **Opdracht 6, hint 1.** Wordt bij elk programma elke regel uitgevoerd?
+- **Opdracht 6, hint 2.** Kijk naar de regels uit eerdere lessen die bepalen of iets wel of niet draait.
