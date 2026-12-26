@@ -43,7 +43,7 @@ De doelen komen pas op slide 7, na het wisselgeld: de klas merkt eerst zelf dat 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, en de klas zegt vanaf klik 4 mee.
 
-> **Loopt de les uit?** Voer bij de kassa maar één stappenplan uit en sla op slide 14 klik 5 tot en met 7 over. Kort daarna het zelfstandig werken in tot 7 minuten. Sla controle 4 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Voer bij de kassa maar één stappenplan uit en klik op slide 14 klik 5 tot en met 7 snel door. Kort daarna het zelfstandig werken in tot 7 minuten. Sla controle 4 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -102,7 +102,7 @@ Zeg erbij: "Wat eruit komt, heet de uitvoer." Vraagt iemand naar 3 cent: "Bij ee
 - "Pseudocode is bijna Python, maar zonder de regels van een taal. Een mens leest het, een computer niet. De pijl betekent 'wordt'."
 - "Een flowchart is een tekening met vaste vormen. Afgerond is begin of einde, scheef is invoer of uitvoer, een rechthoek is een opdracht, een ruit is een vraag."
 
-Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas vóór elke klik de regel en de vorm aanwijzen. Een leerling legt uit waarom de ruit "munten[i] ≤ bedrag?" bij stap 3 en bij stap 4 oplicht. Goed: het is de vraag; ja is stap 3, nee is stap 4.
+Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas alleen bij klik 1, 4 en 8 de regel en de vorm aanwijzen en klik de rest door. Een leerling legt uit waarom de ruit "munten[i] ≤ bedrag?" bij stap 3 en bij stap 4 oplicht. Goed: het is de vraag; ja is stap 3, nee is stap 4.
 
 **Slide 15, 3 minuten.** Vraag bij elke klik: "Welke stap in woorden is dit?" De klas zegt het nummer. Zeg de waarden van `bedrag`, `i` en `munten[i]` hardop, en benoem drie dingen:
 
@@ -165,21 +165,23 @@ Vraag na moment 5 mondeling: "En welke regel van de pseudocode, en welke vorm?" 
 
 **Slide 17, 10 minuten.** Begin pas als moment 4 en 5 goed gingen; anders bespreek je eerst opdracht 2a klassikaal. Alles gaat op papier.
 
-De slide noemt de route: havo maakt opdracht 2, 3a, 3b, 4a en 4b, vwo opdracht 2, 3a, 3c en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De slide noemt de route: havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a, 3c, 4b en 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt 3d en daarna opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Wisselgeld voor 190 cent | samen | samen |
 | 2 | vastzetting | Vier stappenplannen: algoritme of niet? | in de les | in de les |
-| 3 | verdieping | Het aftrekalgoritme uitvoeren | 3a en 3b | 3a en 3c |
-| 4 | vastzetting | De Python-functie: regels bij stappen, uitvoer | 4a en 4b; 4d huiswerk | 4a tot en met 4c; 4d huiswerk |
+| 3 | verdieping | Het aftrekalgoritme uitvoeren | 3a; 3b huiswerk; 3d extra | 3a en 3c; 3d extra |
+| 4 | vastzetting | De Python-functie: regels bij stappen, uitvoer | 4a en 4b; 4d huiswerk | 4b en 4c; 4d huiswerk |
 | 5 | synthese | Pseudocode aanvullen, pseudocode en flowchart maken | huiswerk | huiswerk |
 | 6 | synthese | Munten van 4, 3 en 1 cent; aftrekken in Python | niet | huiswerk |
 | 7 | verdieping | Invoer en uitvoer van een video-app | extra | extra |
 
-Huiswerk: havo opdracht 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Zonder computer thuis: loop 4d met de hand na en schrijf 6d op papier.
+Huiswerk: havo opdracht 3b, 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Zonder computer thuis: loop 4d met de hand na en schrijf 6d op papier.
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
+
+Schrijft iemand bij 2d "nee, er wordt niets herhaald"? Vraag: "Welke van de drie eisen ontbreekt?" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal.
 
 ## Afsluiting (exit-ticket)
 
@@ -197,7 +199,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 
 - **Havo:** de drie eisen herkennen, algoritmen in woorden uitvoeren en de stappen terugvinden in een Python-functie. De nadruk ligt op een invoer vinden waarbij een plan misgaat.
 - **Vwo:** redeneert ook over de randen: 3 cent geeft een `IndexError` (opdracht 4c), het aftrekalgoritme stopt niet bij 0 (opdracht 3c), en met munten van 4, 3 en 1 cent geeft het wisselgeld niet het kleinste aantal munten (opdracht 6). Dat bereidt correctheid in B1.8 voor.
-- **Sneller klaar:** opdracht 7.
+- **Sneller klaar:** opdracht 3d, daarna 7.
 - **Meer steun nodig:** zet bij opdracht 2 de drie eisen als vragen op het bord: "Kun je de stap op twee manieren doen? Bij welke invoer gaat het mis? Kan het eeuwig doorgaan?"
 
 ## Misconcepties

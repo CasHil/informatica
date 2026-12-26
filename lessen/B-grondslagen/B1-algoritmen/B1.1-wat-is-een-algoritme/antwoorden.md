@@ -33,6 +33,8 @@ Veelgemaakte fouten:
 | c (T2) | nee | niet precies | "rondslingeren" en "opruimen" kun je op veel manieren uitvoeren. Elke kamer is goed als voorbeeld |
 | d (T2) | ja | | geen: voor elk heel getal geeft het het goede antwoord, en het stopt na één stap |
 
+Een algoritme hoeft niets te herhalen. Het algoritme van d heeft geen lus en voldoet aan alle drie de eisen.
+
 Bij b mag een leerling ook zeggen "werkt niet": dat klopt, maar het precieze probleem is dat het nooit stopt. Bij d kan een vwo-leerling opmerken dat 2,5 geen goed antwoord krijgt. Dat is waar, maar 2,5 is geen heel getal en dus ongeldige invoer.
 
 ## Opdracht 3

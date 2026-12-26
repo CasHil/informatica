@@ -11,9 +11,11 @@
  *
  * Het aantal stappen is 2 + het aantal keer dat de kassa een munt bekijkt.
  */
-import { computed } from 'vue'
+import { computed, useId } from 'vue'
 import { useStap } from '../../../../../addon/gedeeld/stap'
 import { muntnaam, MUNTEN, wissel, type Zet } from './wisselgeld'
+
+const pijlId = `dv-pijl-${useId()}`
 
 const props = withDefaults(defineProps<{
   bedrag?: number
@@ -98,12 +100,12 @@ const zegStukken = computed(() => beeld.value.zeg.split('`').map((t, i) => ({ t,
       <div class="dv-kop">Flowchart</div>
       <svg class="dv-flow" viewBox="0 0 320 366" role="img" aria-label="Flowchart van het wisselgeld-algoritme">
         <defs>
-          <marker id="dv-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <marker :id="pijlId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
           </marker>
         </defs>
         <!-- pijlen -->
-        <g class="dv-lijn" marker-end="url(#dv-pijl)">
+        <g class="dv-lijn" :marker-end="`url(#${pijlId})`">
           <path d="M120 30 V44" />
           <path d="M120 72 V84" />
           <path d="M120 110 V128" />

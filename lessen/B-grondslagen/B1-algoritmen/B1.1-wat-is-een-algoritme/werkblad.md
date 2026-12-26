@@ -40,7 +40,7 @@ Uitvoer: ............................................
 
 ## Opdracht 2: algoritme of niet?
 
-Vul de tabel onder **d** in met ja of nee. Schrijf bij nee ook de eis die ontbreekt en een invoer waarbij het misgaat.
+Vul de tabel onder **d** in met ja of nee. Schrijf bij nee ook de eis die ontbreekt en een invoer waarbij het misgaat. Is een stap niet precies? Schrijf dan in de laatste kolom welk woord je op meer manieren kunt uitvoeren.
 
 **a.** Het grootste getal in een lijst vinden: kijk naar het eerste getal. Dat is het grootste.
 
@@ -65,7 +65,7 @@ De invoer is twee hele getallen `a` en `b`, allebei groter dan 0.
 2. &nbsp;&nbsp;&nbsp;&nbsp;Trek het kleinste getal af van het grootste. De uitkomst komt in de plaats van het grootste getal.
 3. De uitvoer is `a`.
 
-**a.** Vul de spoortabel in voor `a` = 12 en `b` = 18. Eén ronde is één keer stap 2.
+**a.** Vul de spoortabel in voor `a` = 12 en `b` = 18. Eén ronde is één keer stap 2. Je hebt misschien niet alle rijen nodig.
 
 | ronde | a | b |
 | --- | --- | --- |
@@ -131,7 +131,7 @@ print(wisselgeld(245))
 
 Eerste regel: ....................  Tweede regel: ....................
 
-**c.** (vwo) Leg uit wat er bij `wisselgeld(3)` gebeurt. Schrijf erbij of 3 een gewoon geval, een randgeval of ongeldige invoer is.
+**c.** (vwo) Leg uit wat er bij `wisselgeld(3)` gebeurt. Schrijf erbij of 3 een gewoon geval, een randgeval of ongeldige invoer is. Een randgeval is invoer die nog net mag. Ongeldige invoer mag niet.
 
 ............................................................
 
@@ -172,7 +172,7 @@ uitvoer: de gegeven munten
 
 Ruit: ....................  Rechthoek: ....................
 
-**c.** Schrijf het algoritme van opdracht 3 als pseudocode, op een los papier.
+**c.** Schrijf het algoritme van opdracht 3 als pseudocode, op een los papier. Tip: stap 2 heeft twee gevallen. Is `a` het grootst, of `b`?
 
 **d.** Teken de flowchart van het algoritme van opdracht 3 op een los papier.
 
