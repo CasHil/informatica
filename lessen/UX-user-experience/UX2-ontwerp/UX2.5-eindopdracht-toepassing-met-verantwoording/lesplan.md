@@ -11,12 +11,12 @@
 | **Duur** | 50 minuten; de laatste les van thema UX, met huiswerk voor de les |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX2.4 Practicum: je app bouwen en bijsturen |
-| **Volgende les** | geen vaste volgende les in het thema; de vwo-lessen UX1.6 en UX2.6 staan apart en zijn niet nodig voor deze opdracht |
+| **Volgende les** | Havo: hierna geen les in het thema. Vwo: UX2.6; een gemengde klas doet na deze les eerst UX1.6. |
 | **Voorkennis** | het dossier uit UX2.2 tot en met UX2.4 (reis met dalpunt, ontwerpidee en meetteken; schermenlijst; versie 1 en 2 van het bestand; testnotitie; verwachting als getal); denken, doen en voelen als effect (UX1.2); persona en scenario (UX2.1) |
 
-**Voor de les.** Elke leerling heeft het dossier bij zich: persona en scenario (UX2.1), de reis met dalpunt en ontwerpidee (UX2.2), de schermenlijst (UX2.3), en uit UX2.4 `v1`, `v2`, de testnotitie en het logboek. Uit UX1.2 kent de klas de drie soorten effect: denken, doen en voelen. Beslis vóór de les welke AI-hulp mag (twee keuzes onder Beoordelen, bij Zelfstandig werken) en wat de inleverdag is. Er is geen computer nodig voor het schrijven; `v1` en `v2` gaan via de gedeelde map. Noemde in UX2.4 meer dan een kwart bij exit-ticket vraag 4 geen getal, loop dan eerst slide 8 van UX2.4 door en maak de collegiale check 2 minuten.
+**Voor de les.** Elke leerling heeft het dossier bij zich: persona en scenario (UX2.1), de reis met dalpunt en ontwerpidee (UX2.2), de schermenlijst (UX2.3), en uit UX2.4 `v1`, `v2`, de testnotitie en het logboek. Uit UX1.2 kent de klas de drie soorten effect: denken, doen en voelen. Beslis vóór de les welke AI-hulp mag (twee keuzes onder Beoordelen, bij Zelfstandig werken; je koos al vóór UX2.4) en wat de inleverdag is. Er is geen computer nodig voor het schrijven; `v1` en `v2` gaan via de gedeelde map. Noemde in UX2.4 meer dan een kwart bij exit-ticket vraag 4 geen getal, loop dan eerst slide 8 van UX2.4 door en maak de collegiale check 2 minuten.
 
-**Afwijkende tijdsverdeling.** Dit is een afsluitende les met één nieuw idee: een verantwoording heeft drie schakels (effect, gebruiker, bewijs). De rest is schrijven en aftekenen. Het voordoen op slide 6 en de drie wisbordvragen vervangen de begeleide inoefening.
+**Afwijkende tijdsverdeling.** Dit is een afsluitende les met één nieuw idee: een verantwoording heeft drie schakels (effect, gebruiker, bewijs). De rest is schrijven en vragen stellen. Het voordoen op slide 6 en de drie wisbordvragen vervangen de begeleide inoefening.
 
 **Beoordeling.** Acht onderdelen, elk een niveau van 0 tot en met 3. Punten per onderdeel = weging x niveau : 3; cijfer = 1 + 9 x (punten : 100). Overal niveau 2 geeft een 7,0, en de grens voor een 5,5 ligt bij 50 punten.
 
@@ -33,7 +33,7 @@
 
 De niveaus per onderdeel, de berekening, de vragen voor het gesprek en de regels voor AI-hulp staan onder Beoordelen, bij Zelfstandig werken. Het prototype is de implementatie van een eenvoudige toepassing (P2). Het PTA van de school bepaalt of dat genoeg is, en of het cijfer formatief of summatief is.
 
-**Aftekenen.** Teken tijdens het schrijven af wat van mijlpaal 3, 4 en 5 nog openstaat, en stel elke leerling één vraag (onderdeel 8). Met dertig leerlingen haal je er in de les ongeveer twaalf; doe de rest op een later moment, vóór het cijfer. Mijlpaal 6 is het inleveren.
+**Aftekenen.** Stel elke leerling één vraag, over een keuze die de partner opschreef (onderdeel 8). Mijlpaal 3, 4 en 5 kijk je na op de ingeleverde bestanden. Wie je in de les niet sprak, spreek je in de eerste tien minuten van de volgende informaticales, vóór het cijfer. Mijlpaal 6 is het inleveren.
 
 ## Leerdoelen
 
@@ -56,11 +56,11 @@ Vaste woorden: **verantwoording**, **schakel** (effect, gebruiker, bewijs), **te
 | 0:07 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:08 | Uitleg en controle 1 | 6 en 7 | Een verantwoording in vier delen, hardop | Zegt het volgende deel mee |
 | 0:12 | Opdracht en beoordeling | 8 en 9 | Wat je inlevert, het model, de AI-keuze | Luistert, stelt vragen |
-| 0:15 | Schrijven 1 | 10 | Tekent af, stelt een vraag per leerling | Opdracht 1, verantwoording 1 en 2 |
+| 0:15 | Schrijven 1 | 10 | Stelt een vraag per leerling | Opdracht 1, verantwoording 1 en 2 |
 | 0:28 | Controle 2 en 3 | 11 en 12 | Verwachting klopte niet; welk niveau? | Schrijft een letter op |
 | 0:30 | Collegiale check | 13 | Loopt rond | Opdracht 2 |
-| 0:34 | Schrijven 2 | 14 | Tekent af, stelt vragen | Opdracht 1 af, opdracht 3 en 4 |
-| 0:44 | Inleveren | 15 | Controleert de mijlpalen | Levert dossier, werkblad en bestanden in |
+| 0:34 | Schrijven 2 | 14 | Stelt vragen | Opdracht 1 af, opdracht 3 en 4 |
+| 0:44 | Inleveren | 15 | Neemt het werk in | Levert dossier, werkblad en bestanden in |
 | 0:46 | Afsluiting | 16 | Exit-ticket | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 6: 3 minuten.
@@ -90,7 +90,7 @@ Vraag daarna: "Wat doe je met een verwachting die niet klopte?" (je schrijft op 
 2. Slide 3 (2 minuten): klik 1 tot en met 4. Dezelfde keuze met twee antwoorden. A stopt na twee keer bij "mooier"; B gaat door tot het bewijs uit de test. Vraag: "Welk antwoord kan een lezer nakijken?"
 3. Slide 4 (1 minuut): "Een verantwoording heeft drie schakels: effect, gebruiker en bewijs."
 
-**Slides 8 en 9, 3 minuten.** Slide 8: wat je inlevert. Zeg: "Het prototype en de test zijn van jullie samen. De verantwoording schrijf je alleen." Slide 9: de acht onderdelen, eerst samen, dan alleen. Noem je keuze over AI-hulp en zeg dat je iedereen twee korte vragen stelt, de tweede later.
+**Slides 8 en 9, 3 minuten.** Slide 8: wat je inlevert. Zeg: "Het prototype en de test zijn van jullie samen. De verantwoording schrijf je alleen." Slide 9: de acht onderdelen, eerst samen, dan alleen. Noem je keuze over AI-hulp en zeg dat je iedereen één vraag stelt, over een keuze die de partner opschreef.
 
 **Verbinding:** elk deel op slide 6 komt uit een eerdere les: de reis (UX2.2), het effect (UX1.2) en de test (UX2.4).
 
@@ -126,13 +126,13 @@ Wat een fout antwoord betekent:
 
 **Wij doen, de eerste 2 minuten.** Neem de keuze "Er is een scherm voor mislukt: Die tijd is net weg". Iedereen schrijft op een wisbordje voor wie en waar het speelt, en het effect (denken, doen of voelen). Help met een vraag, niet met het antwoord: "Wat weet je nu al over Noor?" Goed: Noor bij stap 3, gevoelscijfer 1, de tijd is net vol; effect op denken (ze snapt wat er gebeurde) en op voelen (minder verwarring).
 
-Zeg dan: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik." Begin bij wie controle 1 fout had, met verantwoording 1. Teken intussen mijlpaal 3, 4 en 5 af en stel je vraag. Vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
+Zeg dan: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik." Begin bij wie controle 1 fout had, met verantwoording 1. Stel intussen je vraag. Minimaal af in de les: twee verantwoordingen. De rest is huiswerk. Vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
 
 **Slide 13, 4 minuten: opdracht 2.** Leerlingen wisselen hun werkblad met iemand uit een ander tweetal. Een tip als "mooi" is geen tip: vraag "Wat mist er precies?"
 
 **Slide 14, 10 minuten: opdracht 1 af, dan opdracht 3 en 4.** Zeg hardop: "Eén tester is 1 van 1. Dat bewijst niets over alle gebruikers." Zeg bij 0:42: "De laatste twee minuten zijn voor het logboek."
 
-**Slide 15, 2 minuten.** Dossier en werkblad op de stapel, `v1` en `v2` in de gedeelde map. Kijk of mijlpaal 1 tot en met 5 getekend zijn; wat openstaat, krijgt een afgesproken dag.
+**Slide 15, 2 minuten.** Wie af is, legt dossier en werkblad op de stapel en zet `v1` en `v2` in de gedeelde map. Wie niet af is, schrijft de inleverdag op. Mijlpaal 3, 4 en 5 kijk je na op de ingeleverde bestanden.
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -154,21 +154,16 @@ Elk onderdeel krijgt een niveau van 0 (nog niet) tot en met 3 (sterk). Niveau 2 
 | 2 Reis en dalpunt | Een reis zonder cijfers, dalpunt of oorzaak | Vijf stappen met doet, denkt, voelt en cijfer; dalpunt met oorzaak uit de rij Denkt; ontwerpidee met effect en meetteken | Ook: een tweede dalpunt of persona vergeleken, en het idee verdedigd met een afweging |
 | 3 Prototype | Te weinig schermen, knoppen die nergens heen leiden of geen pad van begin tot eind | Havo minstens vijf schermen, vwo zes, met een scherm voor mislukt; elke knop leidt ergens heen; `v1` en `v2` bewaard | Ook: een tester doet de taak zonder uitleg, en het ontwerpidee is zichtbaar |
 | 4 Test en bijsturen | Een test met aanwijzing, zonder telling of met meningen | Testnotitie met taak zonder aanwijzing, tikken, plek, uitspraak en gevoel; `v2` met één wijziging en een verwachting als getal; vwo: ook een tweede tester | Ook: `v2` is getest en vergeleken met de verwachting |
-| 5 Verantwoording | Een keuze met een algemene reden, zonder persona, getal of eigen test | Havo drie, vwo vier keuzes met de vier delen en bewijs uit de eigen test | Ook: bij een verwachting die niet klopte staat wat dat zegt en wat daarom veranderde |
+| 5 Verantwoording | Een keuze met een algemene reden, zonder persona, getal of eigen test | Havo drie, vwo vier keuzes met de vier delen. Bij minstens één keuze staat bewijs uit de eigen test. Bij de andere mag "nog niet getoetst" staan, met hoe je het zou toetsen. | Ook: bij een verwachting die niet klopte staat wat dat zegt en wat daarom veranderde |
 | 6 Effecten verklaren | Een effect zonder soort of zonder uitleg hoe de keuze het veroorzaakt | Per keuze het soort effect en hoe de keuze het veroorzaakt; minstens twee soorten in het dossier. Vwo: ook bij minstens één keuze een neveneffect of een gebruiker voor wie het anders uitpakt | Ook: een neveneffect of een gebruiker voor wie het anders uitpakt; vwo: ook wie benadeeld kan worden en hoe je dat toetst |
 | 7 Terugblik en logboek | Algemene zinnen, logboek deels ingevuld | Havo twee, vwo drie dingen die één tester niet kan zeggen, en één ding dat je anders doet; logboek met eigen bijdrage en hulp. Vwo: ook een volgende test (taak, aantal testers, wat meten) | Ook: een volgende test (taak, aantal testers, wat meten) en een moment waarop de uitslag het plan veranderde |
-| 8 Uitleg in gesprek | Zegt wat er staat, niet waarom | Legt een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze van de partner | Ook: voorspelt wat er verandert bij een andere persona |
+| 8 Uitleg in gesprek | Zegt wat er staat, niet waarom | Legt een keuze die de partner opschreef uit met effect, gebruiker en bewijs | Ook: voorspelt wat er verandert bij een andere persona |
 
 **Het cijfer.** Alles op niveau 1 is een 4,0, alles op niveau 2 een 7,0 en alles op niveau 3 een 10,0. Voorbeeld: het tweetal haalt voor onderdeel 1 tot en met 4 de niveaus 2, 2, 3 en 2, dus 40,0 punten voor beide leerlingen. Leerling A haalt 3, 2, 2 en 3 voor onderdeel 5 tot en met 8 (43,3 punten): totaal 83,3 punten, cijfer 8,5. Leerling B haalt vier keer niveau 1 (16,7 punten): totaal 56,7 punten, cijfer 6,1.
 
-**Onderdeel 3 en 8.** Het prototype is de implementatie van de toepassing. Een leerling die zijn eigen bestand niet kan aanpassen, krijgt voor onderdeel 3 niet meer dan niveau 1, ook als het tweetal een goed bestand heeft. Onderdeel 8 is het gemiddelde van de twee vragen, naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en bij de eerste niet, dan geeft de tweede de doorslag.
+**Onderdeel 3 en 8.** Het prototype is de implementatie van de toepassing. Een leerling die zijn eigen bestand niet kan aanpassen, krijgt voor onderdeel 3 niet meer dan niveau 1, ook als het tweetal een goed bestand heeft. Onderdeel 8 is het niveau van die ene vraag.
 
-**De twee korte vragen.** Een minuut per vraag, per leerling apart, nooit waar de partner kan voorzeggen.
-
-1. Tijdens het schrijven: "Waarom is dit zo ontworpen? Voor wie, en welk effect verwacht je?" of "Laat zien hoe je in je bestand een scherm toevoegt."
-2. Na het inleveren, in een les of pauze, over een keuze van de partner: "Waarom is dit zo ontworpen? Wat klopte er niet in de test?" Of voor niveau 3: "Wat verandert er bij een andere persona, bijvoorbeeld iemand van zeventig?"
-
-Bij niveau 1 vraag je door: "Wat staat er in je werkblad bij verwachting?" Geef geen antwoord. Bij niveau 0 stel je de vraag opnieuw nadat de leerling het werkblad las.
+**De vraag in gesprek.** Een minuut per leerling, apart, nooit waar de partner kan voorzeggen. Wijs een keuze aan die de partner opschreef: "Waarom is dit zo ontworpen? Voor wie, en welk effect verwacht je?" Voor niveau 3 vraag je door: "Wat verandert er bij een andere persona, bijvoorbeeld iemand van zeventig?" Bij niveau 1 vraag je: "Wat staat er bij de verwachting?" Geef geen antwoord. Twijfel je of de leerling zijn eigen bestand kan aanpassen, vraag dan ook: "Laat zien hoe je een scherm toevoegt."
 
 **Eigen werk en AI-hulp.** Het ontwerp, de notities, de verwachtingen en de zinnen zijn van de leerling en het tweetal. Hulp noteert de leerling in het logboek, met waarvoor en wat hij zelf deed. Wie een keuze niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel. Kies vóór UX2.4 één van twee regels en zeg die bij het logboek in UX2.4 en bij slide 9 in deze les:
 
@@ -179,12 +174,12 @@ Bij niveau 1 vraag je door: "Wat staat er in je werkblad bij verwachting?" Geef 
 
 **Slide 16, 4 minuten.** Briefje met naam, inleveren bij de deur:
 
-1. Verantwoord: tekstlink in plaats van knop (Noor, gegevens, 3 tikken). (doel 1; de vier delen)
-2. Verwacht 3, gemeten 4. Wat zegt dat? (doel 2; één probleem is weg, een ander bleef)
+1. Fenna heeft haast; haar busapp opent op haar eigen bus. Verwacht en getest: 1 tik. Verantwoord in vier delen. (doel 1; de vier delen)
+2. Verwacht 2 tikken, gemeten 5. Wat schrijf je op? (doel 2; wat het zegt over het ontwerp en wat je verandert)
 3. Noem iets wat één tester niet bewijst. (doel 3; bijvoorbeeld hoe vaak het voorkomt)
 4. Wat neem je mee uit thema UX?
 
-Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is minder dan 80% goed bij vraag 2, loop slide 6, klik 3, dan nog eens door bij het teruggeven van de beoordeling. Dit is de laatste les van thema UX; UX1.6 en UX2.6 zijn vwo-lessen die los staan.
+Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is minder dan 80% goed bij vraag 2, loop slide 6, klik 3, dan nog eens door bij het teruggeven van de beoordeling. Havo: hierna geen les in het thema. Vwo: UX2.6; een gemengde klas doet na deze les eerst UX1.6.
 
 ## Differentiatie havo/vwo
 

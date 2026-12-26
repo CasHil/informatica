@@ -12,7 +12,7 @@ layout: cover
 Waarom werkt jouw ontwerp?
 
 <!--
-Les UX2.5, de laatste van thema UX. Vorige les: UX2.4 Practicum. Hierna: geen vaste volgende les in het thema (UX1.6 en UX2.6 zijn vwo-lessen die los staan).
+Les UX2.5, de laatste van thema UX. Vorige les: UX2.4 Practicum. Havo: hierna geen les in het thema. Vwo: UX2.6; een gemengde klas doet na deze les eerst UX1.6.
 Klaarleggen: de dossiers en bestanden van de leerlingen (UX2.2 tot en met UX2.4: reis, schermenlijst, v1, v2, testnotitie), werkblad UX2.5 (één per leerling: de verantwoording, de terugblik, het logboek en de rubric), wisbordjes, briefjes voor het exit-ticket, mijn lijst om af te tekenen en voor de korte gesprekjes.
 Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes staan in het lesplan) en zeg dat bij slide 9.
 -->
@@ -32,14 +32,14 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.4. Iedereen schrijft een letter op. 
 Goed is A. Wie B kiest, denkt aan snelheid; dat klopt zelfs niet, want je moet vaker testen. Wie C kiest, ziet het als regel van de docent in plaats van een manier om te leren. Wie D haalt het aantal schermen erbij.
 Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het ontwerp of je idee moet anders; dat komt in je verantwoording.)
 Ophaalvraag uit een eerdere les, mondeling (UX1.2): "Welk soort effect kan een camera filmen: denken, doen of voelen?" Doen (camera-toets). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie iets anders zegt, krijgt de camera-toets nog eens bij slide 6, klik 2.
-Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien (3, 4 en 5 uit UX2.4).
+Mijlpalen 3, 4 en 5 uit UX2.4 die ik nog niet heb gezien, kijk ik na op de ingeleverde bestanden.
 -->
 
 ---
 clicks: 4
 ---
 
-# Welk antwoord is sterker?
+# Welk antwoord op "waarom?" blijft goed als je doorvraagt?
 
 <Waarom />
 
@@ -131,7 +131,7 @@ Valt het tegen, dan ga ik terug naar slide 3 en herhaal ik klik 3. Daarna lopen 
 
 <!--
 DE OPDRACHT (0:12 tot 0:13). Werkblad UX2.5: de verantwoording per keuze (havo drie, vwo vier), de terugblik en het logboek. De leerlingen werken alleen aan de verantwoording: het prototype en de test zijn van het tweetal, de verantwoording is van jou. Ze mogen de uitslag, de testnotitie en de reis uit het gedeelde dossier gebruiken; de zinnen schrijft ieder zelf.
-Mijlpalen: wie mijlpaal 3, 4 of 5 nog niet heeft afgetekend, meldt zich bij mij. Ik doe dat tijdens het schrijven; ik stel bij elke leerling één vraag.
+Mijlpaal 3, 4 en 5 kijk ik na op de ingeleverde bestanden. Tijdens het schrijven stel ik elke leerling één vraag.
 Levering: werkblad en bestanden aan het eind van de les, bij mij. Wat nog niet af is, mag tot de afgesproken dag; dat bepaalt het PTA van de school.
 -->
 
@@ -146,7 +146,7 @@ clicks: 1
 <!--
 BEOORDELING (0:13 tot 0:15). Ik klik één keer. Klik 0: wat jullie samen doen, 50 punten: persona en scenario (5), reis en dalpunt (10), prototype (20), test en bijsturen (15). Klik 1: wat je alleen doet, 50 punten: verantwoording van keuzes (20), effecten verklaren (15), terugblik en logboek (5), uitleg in gesprek (10).
 Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Het cijfer is 1 + 9 × (punten : 100). Alles op niveau 2 geeft een 7,0. De rubric staat achterop het werkblad.
-Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in het lesplan). Ik stel elke leerling twee korte vragen over een keuze: één tijdens het schrijven en één na het inleveren, in een later moment. Daaruit komt het onderdeel "Uitleg in gesprek".
+Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in het lesplan). Ik stel elke leerling één vraag, over een keuze die de partner opschreef. Mijlpaal 3, 4 en 5 kijk ik na op de ingeleverde bestanden. Wie ik in de les niet sprak, spreek ik in de eerste tien minuten van de volgende informaticales, vóór het cijfer. Het niveau van die ene vraag is onderdeel 8, "Uitleg in gesprek".
 -->
 
 ---
@@ -163,12 +163,12 @@ Havo: drie keuzes. Vwo: vier.
 <Timer :minuten="13" />
 
 <!--
-SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik teken af (mijlpaal 3, 4 en 5 uit UX2.4) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
-Op het werkblad controleert elke leerling zelf: staat de keuze concreet, staat de persona met de stap uit de reis erbij, staat het effect (denken, doen of voelen) met een verwachting in een getal, en staat het bewijs uit mijn test (ook als de verwachting niet klopte) met wat het betekent?
+SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik stel elke leerling die ik kan bereiken mijn ene vraag, over een keuze die de partner opschreef. Wie klaar is met twee keuzes, gaat door met de volgende.
+Op het werkblad controleert elke leerling zelf: staat de keuze concreet, staat de persona met de stap uit de reis erbij, staat het effect (denken, doen of voelen) met een verwachting in een getal, en staat het bewijs uit mijn test (ook als de verwachting niet klopte) met wat het betekent, of "nog niet getest" met hoe je het zou testen?
 Havo en vwo: elke keuze vier delen. Vwo: bij verantwoording 4 ook een neveneffect.
-Ik loop eerst langs de leerlingen die mijlpaal 3, 4 of 5 nog niet hebben.
+Minimaal af in de les: twee verantwoordingen.
 Eerst wij doen, 2 minuten: de keuze "Er is een scherm voor mislukt". Iedereen schrijft op een wisbordje voor wie en waar het speelt en het effect. Ik help met een vraag: "Wat weet je nu al over Noor?" Goed: Noor bij stap 3, gevoelscijfer 1; effect op denken en voelen.
-Achteraan op het werkblad staan hints: lees er één tegelijk. Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of opdracht 5). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
+Achteraan op het werkblad staan hints: lees er één tegelijk. Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (eerst de buur, dan ik), het werk (ik stel een vraag; aan het eind lever je in) en klaar (volgende keuze of opdracht 5). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
 -->
 
 ---
@@ -235,25 +235,26 @@ Eén tester bewijst niets over alle gebruikers: dat zeg ik hardop, met "1 van 1"
 # Lever je werk in
 
 - Dossier, werkblad en je twee bestanden
-- Mijlpaal 1 tot en met 5 afgetekend
 - Logboek ingevuld, hulp genoteerd
+- Af? Lever in.
+- Niet af? Schrijf de inleverdag op: ........
 
 <Timer :minuten="2" />
 
 <!--
-INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stapel bij de deur en zetten de bestanden v1 en v2 in de gedeelde map (of geven de stick). Ik controleer in de rij of mijlpaal 1 tot en met 5 getekend zijn. Wat niet af is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag. Mijlpaal 6 is het inleveren zelf.
+INLEVEREN (0:44 tot 0:46). Wie af is, legt dossier en werkblad op een stapel bij de deur en zet de bestanden v1 en v2 in de gedeelde map (of geeft de stick). Wie niet af is, houdt het werkblad en schrijft de inleverdag op. Mijlpaal 3, 4 en 5 kijk ik na op de ingeleverde bestanden. Wie ik nog niet sprak, spreek ik in de eerste tien minuten van de volgende informaticales, vóór het cijfer. Mijlpaal 6 is het inleveren zelf.
 -->
 
 ---
 
 # Exit-ticket
 
-1. Verantwoord Noors tekstlink in vier delen. Verwachting: 3 tikken.
-2. Je verwachtte 3 tikken en telde er 4. Wat zegt dat?
+1. Fenna heeft haast. Haar busapp opent meteen op haar eigen bus. Verwacht: 1 tik. Test: 1 tik. Verantwoord in vier delen.
+2. Verwacht 2 tikken, gemeten 5. Wat schrijf je op?
 3. Noem iets wat één tester niet bewijst.
 4. Wat neem je mee uit thema UX?
 
 <!--
-AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (vier delen in drie of vier zinnen: de keuze, voor wie en waar, effect met getal, bewijs). Vraag 2 toetst doel 2 (een deel van het probleem is opgelost, een ander bleef: dat zegt iets over het ontwerp, niet over de tester). Vraag 3 toetst doel 3 (geen percentage, geen andere gebruikers, alleen deze ene persoon; een volgende test met meer testers of een meting). Vraag 4 is een reflectie op het hele thema UX.
-Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan loop ik bij het teruggeven van de beoordeling slide 6 klik 3 nog eens klassikaal door. Dit is de laatste les van thema UX; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren.
+AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (vier delen in drie of vier zinnen: de keuze, voor wie en waar, effect met getal, bewijs). Vraag 2 toetst doel 2 (de verwachting klopte niet: dat zegt iets over het ontwerp, niet over de tester, en ik verander er iets aan). Vraag 3 toetst doel 3 (geen percentage, geen andere gebruikers, alleen deze ene persoon; een volgende test met meer testers of een meting). Vraag 4 is een reflectie op het hele thema UX.
+Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan loop ik bij het teruggeven van de beoordeling slide 6 klik 3 nog eens klassikaal door. Voor havo is dit de laatste les van thema UX; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren.
 -->
