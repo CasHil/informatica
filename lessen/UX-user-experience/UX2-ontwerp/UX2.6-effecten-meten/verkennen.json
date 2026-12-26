@@ -3,7 +3,7 @@
     "component": "Maten",
     "slug": "een-maat-kiezen",
     "titel": "Een maat kiezen",
-    "intro": "Fitrun test twee versies van het einde van een gratis proefweek. A: het abonnement loopt stil door. B: een melding op dag 6, en opzeggen kost één tik. Met **Volgende** komt er steeds een maat bij: kies bij elke maat welke versie wint.",
+    "intro": "Welke versie van deze app is beter? Fitrun test twee manieren om een proefweek te laten eindigen. Klik op **Start** en daarna op **Volgende**, en kies steeds.",
     "begrippen": [
       {
         "term": "Fitrun",
@@ -44,7 +44,7 @@
     "component": "Besluit",
     "slug": "hoofdmaat-en-tegenmaat",
     "titel": "Hoofdmaat en tegenmaat",
-    "intro": "De hoofdmaat meet het echte doel; de tegenmaat meet iets wat niet slechter mag worden. Hier zie je dezelfde test van Fitrun, met de toevalskans en de uitslag per maat. Met **Volgende** komen de snelle maat, de hoofdmaat en de tegenmaat, en dan het besluit.",
+    "intro": "Welke maat mag er beslissen? Je ziet de test van Fitrun met de toevalskans per maat. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Fitrun",

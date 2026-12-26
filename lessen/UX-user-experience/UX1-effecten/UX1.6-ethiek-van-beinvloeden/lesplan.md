@@ -1,4 +1,4 @@
-# Lesplan UX1.6: Ethiek van beïnvloeden
+# Lesplan UX1.6: Mag je gebruikers beïnvloeden?
 
 Stel dat de maker hardop zegt wat hij met zijn ontwerp wil. Werkt het dan nog? Bij sommige ontwerpen wel, bij andere is de truc meteen voorbij. Je vwo-leerlingen ontdekken zo het verschil tussen overtuigen en manipuleren. Ze beoordelen ontwerpen met drie vragen, bouwen er een om tot iets eerlijks en denken na over de lastigste vraag: wie bepaalt wat goed voor jou is?
 
@@ -11,7 +11,7 @@ Stel dat de maker hardop zegt wat hij met zijn ontwerp wil. Werkt het dan nog? B
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX1.5 Een bestaande app ontleden |
-| **Volgende les** | UX2.1 Voor wie ontwerp je? (hv-les; havo en vwo volgen die samen). Het vervolg van de vooruitblik, het meten van wat een ontwerp oplevert, is UX2.6 |
+| **Volgende les** | Alleen vwo: deze les komt direct na UX1.5, daarna UX2.1. Gemengde klas: na UX2.5, dan is UX2.6 de volgende les |
 | **Voorkennis** | misleidend ontwerp en de drie vragen om het te herkennen (UX1.4); de drie vragen uit F3.3 (nodig, minder ingrijpend, nee zeggen zonder nadeel), de ethische lenzen uit F3.3 (gevolgen, plichten en rechten, deugden), de drie soorten effect denken, doen en voelen (UX1.2) |
 
 Je gaat ervan uit dat UX1.1 tot en met UX1.5 zijn gegeven. Uit F3.3 kennen de leerlingen de vraag "kan ik nee zeggen zonder nadeel?" en de lenzen gevolgen, plichten en rechten, en deugden. Er is geen computer nodig.
@@ -39,25 +39,24 @@ Vaste woorden: **beïnvloeden**, **overtuigen** (beïnvloeden dat je ziet en kun
 | Tijd | Fase | Slide | Wat jij doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis | 2 | Ophaalvraag uit F3.3 | Schrijft een letter op het wisbordje |
-| 0:03 | Ontdekken | 3, 4 | Klikt vijf ontwerpen, vraagt eerst J of N | Schrijft J of N (opdracht 1) |
-| 0:11 | Naam geven | 5 | Zegt de ontdekking in één zin | Zegt hem mee |
-| 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:13 | Uitleg en controle 1, 2 en 3 | 7 tot 12 | Toets 1, toets 2, toets 3 en het oordeel | Schrijft een letter na elke toets |
-| 0:23 | Voordoen | 13 | Denkt hardop bij Fitrun | Zegt de drie zinnen mee |
-| 0:28 | Begeleide inoefening, controle 4 | 14 | Klikkoop samen | Schrijft een zin (opdracht 2) |
-| 0:34 | Uitleg en controle 5 | 15, 16 | Een goedbedoeld ontwerp | Schrijft een letter, noemt een lens |
-| 0:38 | Zelfstandig werken | 17 | Loopt rond | Werkblad, eigen route |
-| 0:47 | Exit-ticket en vooruitblik | 18, 19 | Deelt briefjes uit | Vult het briefje in |
+| 0:02 | Ontdekken | 3, 4 | Klikt vijf ontwerpen, vraagt eerst J of N | Schrijft J of N op een blaadje |
+| 0:10 | Naam geven | 5 | Zegt de ontdekking in één zin | Zegt hem mee |
+| 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:12 | Uitleg en controle 1, 2 en 3 | 7 tot 12 | Toets 1, toets 2, toets 3 en het oordeel | Schrijft een letter na elke toets |
+| 0:22 | Voordoen | 13 | Denkt hardop bij Fitrun | Zegt de drie zinnen mee |
+| 0:27 | Begeleide inoefening, controle 4 | 14 | Klikkoop samen | Schrijft een zin (opdracht 2) |
+| 0:33 | Uitleg en controle 5 | 15, 16 | Een goedbedoeld ontwerp | Schrijft een letter, noemt een lens |
+| 0:37 | Zelfstandig werken | 17 | Loopt rond | Werkblad, eigen route |
+| 0:46 | Exit-ticket en vooruitblik | 18, 19 | Deelt briefjes uit | Vult het briefje in |
 
 > **Loopt de les uit?** Stel de ophaalvraag mondeling en laat ontwerp 1 en 4 op slide 4 weg. Het zelfstandig werken wordt dan 8 minuten; opdracht 4 en 5b worden huiswerk. Sla controle 1, 2, 3 en 5 en het exit-ticket nooit over; controle 4 mag mondeling.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Vraag uit F3.3: de app maakt de Nee-knop piepklein. Welke van de drie vragen zakt? Iedereen steekt het wisbordje tegelijk op.
+**Slide 2, 2 minuten.** Vraag uit F3.3: de app maakt de Nee-knop piepklein. Welke van de drie vragen gaat hier mis? Iedereen steekt het wisbordje tegelijk op.
 
 1. Goed is B: "Kan ik nee zeggen zonder nadeel?" A gaat over of het nodig is, C over minder gegevens. Wie D kiest, ziet het probleem niet.
-2. Vraag mondeling, uit F2.2: "Waarom wil een gratis app dat je langer blijft?" (Hij verdient aan je aandacht.) Kies met een naamstokje. Dit heb je nodig bij toets 2.
-3. Zeg: "In UX1.4 leerde je misleiding herkennen. Vandaag oordeel je erover en maak je het eerlijk. Wanneer is het overtuigen en wanneer manipuleren?"
+2. Zeg: "In UX1.4 leerde je misleiding herkennen. Vandaag oordeel je erover en maak je het eerlijk. Wanneer is het overtuigen en wanneer manipuleren?"
 
 ## Uitleg in kleine stappen
 
@@ -71,8 +70,8 @@ Vaste woorden: **beïnvloeden**, **overtuigen** (beïnvloeden dat je ziet en kun
 
 **Slide 3 tot en met 5, 9 minuten.** Zeg tot slide 5 de woorden overtuigen en manipuleren niet.
 
-1. Slide 3: zeg "Stel dat de maker hardop zegt wat hij met dit ontwerp wil. Werkt het dan nog? Schrijf J of N bij opdracht 1."
-2. Slide 4: elk ontwerp heeft twee klikken: eerst het scherm, dan wat de maker zegt. Laat vóór de tweede klik de bordjes opsteken en vraag wie anders dacht en waarom.
+1. Slide 3: zeg "Stel dat de maker hardop zegt wat hij met dit ontwerp wil. Werkt het dan nog? Schrijf J of N op je blaadje."
+2. Slide 4: elk ontwerp heeft twee klikken: eerst het scherm, dan wat de maker zegt. Laat vóór de tweede klik de duimen opsteken en vraag wie anders dacht en waarom.
 3. Na het vijfde ontwerp vraag je: "Wat hebben de ontwerpen gemeen die niet meer werken?" De klas zegt zelf: ze werken alleen als je het niet merkt.
 4. Slide 5: "Overtuigen werkt als je het ziet. Manipuleren werkt omdat je het niet ziet."
 
@@ -86,13 +85,7 @@ Noem bij elk ontwerp in één zin het effect uit UX1.2. De teller stuurt wat je 
 
 **Slide 13, 5 minuten.** Fitrun heeft een proefweek die na 7 dagen vanzelf een abonnement van 9,99 per maand wordt. Opzeggen kan alleen in de winkel in Utrecht. Je zegt steeds dezelfde drie zinnen: "Ik zeg het hardop. Ik vraag wat de gebruiker wil. Ik kijk naar de uitgang."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zeg het hardop: 'We rekenen erop dat je vergeet op te zeggen.' Dan zet je een herinnering, dus het werkt niet meer. Toets 1 zakt." |
-| 2 | "Wat wil de gebruiker? Gratis proberen. Dat helpt mij. Toets 2 slaagt." |
-| 3 | "Aanmelden kostte één tik, opzeggen kan alleen in de winkel in Utrecht. Toets 3 zakt." |
-| 4 | "Twee toetsen zakken: manipuleren. Het doel van de maker, abonnees krijgen, is niet fout. De methode is het probleem." |
-| 5 | "Ik houd het doel: een melding op dag 6 met de prijs, en opzeggen kost één tik. Nu slagen toets 1 en 3." |
+De zinnen per klik staan in de notities.
 
 Laat de klas vanaf klik 3 de drie zinnen meezeggen. Zeg eerlijk dat de maker waarschijnlijk minder abonnees krijgt; hoeveel, meet je in UX2.6. Een herontwerp is niet minder doen, maar hetzelfde doel op een open manier.
 
@@ -110,9 +103,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4b | 14 | "De pop-up weghalen": is dat een herontwerp van Klikkoop? (ja of nee) | Nee (het doel van de maker valt weg) | 2 | Zeg: "Wat wil Klikkoop dan nog?" en laat de zin opnieuw schrijven |
 | 5 | 16 | Dommel Slot staat standaard aan. Welke toets is het lastigst? | A (toets 2: wie bepaalt wat goed is voor jou?) | 3 | Slide 15; vraag "Wie heeft dat besloten?" |
 
-**Slide 14, 6 minuten.** Dit is opdracht 2. Klikkoop toont bij het weggaan: "Wacht! Wil je 10% korting?", met de knoppen "Ja, geef korting" en "Nee, ik hou niet van korting".
+**Slide 14, 6 minuten.** Deel het werkblad uit; iedereen neemt de J's en N's over bij opdracht 1. Daarna opdracht 2. Klikkoop: je wilt een jas, maar hij is te duur. Je gaat weg. Er staat: "Wacht! Wil je 10% korting?" De knoppen zijn "Ja, geef korting" en "Nee, ik hou niet van korting".
 
-1. Klik 1, jij doet het voor: toets 1 zakt ("ik laat je dom voelen als je nee zegt"), toets 2 slaagt.
+1. Klik 1, jij doet het voor: toets 1 zakt ("ik laat je dom voelen als je nee zegt"), toets 2 slaagt (jij wilde de jas voor minder geld).
 2. Klik 2, samen: nee zeggen kost schaamte, dus toets 3 zakt. Twee toetsen zakken: manipuleren.
 3. Klik 3, alleen: iedereen schrijft een zin op het wisbordje die het doel houdt en alle toetsen laat slagen. Dat is controle 4.
 
@@ -134,9 +127,9 @@ Laat na moment 5 elke hoek van de klas één lens uit F3.3 nemen en vraag wat di
 
 Zeg:
 
-1. "Maak eerst opdracht 2c af. Basis: opdracht 3a tot en met 3d en 4. Verdieping: opdracht 3b tot en met 3d en 5."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
-3. "Klaar? Begin aan opdracht 6."
+1. "Maak eerst opdracht 2c af. Basis: opdracht 3a tot en met 3d en 4. Verdieping: opdracht 3b tot en met 3d, 5a en 5b."
+2. "De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik."
+3. "Klaar? Doe opdracht 7. Thuis: basis 5a en 6, verdieping 4, 5c en 6."
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
@@ -146,6 +139,7 @@ Zeg:
 | 5a, 5b | Dommel Slot toetsen en wegen met twee lenzen | thuis (5a) | in de les | 4 |
 | 5c | Zelf kiezen als ontwerper | niet nodig | thuis | 3 |
 | 6 | Een app die je zelf gebruikt | thuis | thuis | 6 |
+| 7 | Een ontwerp met drie vinkjes dat toch fout is | extra | extra | 5 |
 
 Huiswerk: basis ongeveer 8 minuten, verdieping ongeveer 12 minuten.
 
@@ -153,11 +147,11 @@ Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 3 en 4 "Hoe controlee
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 3 minuten.** Spaarpot verstopt "Account verwijderen" achter vijf menu's, met bij elke stap "Weet je het zeker? Je verliest je spaardoelen." Briefje met naam, inleveren bij de deur.
+**Slide 18, 4 minuten.** Spaarpot verstopt "Account verwijderen" achter vijf menu's, met bij elke stap "Weet je het zeker? Je verliest je spaardoelen." Briefje met naam, inleveren bij de deur.
 
 1. Toets dit ontwerp met de drie toetsen en geef het oordeel. (Doel 1)
 2. Ontwerp het in één zin opnieuw, zo dat de toetsen slagen. (Doel 2)
-3. Dommel Slot staat standaard aan. Wie bepaalt wat goed is voor jou? Gebruik een lens uit F3.3. (Doel 3)
+3. Dommel Slot staat standaard aan. Wie bepaalt wat goed is voor jou? Gebruik een lens van je werkblad. (Doel 3)
 4. Wat snap je nog niet helemaal?
 
 Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 hoe vaak er "haal het weg" of een nieuwe truc staat. Is dat bij ruim een kwart zo, begin UX2.1 dan met het voorbeeld van slide 13.
@@ -170,8 +164,8 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 
 - **Basisroute:** opdracht 3 en 4. De leerling toetst drie ontwerpen en verantwoordt een herontwerp in drie zinnen (doel 1 en 2).
 - **Verdiepingsroute:** opdracht 3b tot en met 3d en opdracht 5: Dommel Slot langs twee lenzen (doel 3). Opdracht 4 en 5c zijn huiswerk.
-- **Snel klaar:** begin aan opdracht 6.
-- **Meer steun:** doe opdracht 2 samen op het bord. Geef de drie zinnen van slide 13 mee op een kaartje.
+- **Snel klaar:** opdracht 7.
+- **Meer steun:** doe opdracht 2 samen op het bord. Schrijf de drie zinnen van slide 13 op het bord.
 
 ## Misconcepties
 
@@ -188,9 +182,11 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 ## Materiaal
 
 - De [dia's](slides.md).
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 14: het kader verklapt anders toets 1.
+- Een leeg blaadje per leerling voor slide 3 en 4.
+- Huiswerk kan zonder computer. Wie geen app heeft voor opdracht 6, toetst een scherm van een kaartautomaat.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Er zijn geen echte merken of personen gebruikt.
 - De drie toetsen zijn een didactisch hulpmiddel, geen erkend model uit de ethiek of de wet. De hardoptoets ligt dicht bij de publiciteitstoets uit de ethiek; die naam noem je niet. Het woord "paternalisme" staat alleen in de notities van slide 15.
-- De lenzen komen uit F3.3. Over wetgeving zegt deze les niets; UX1.4 noemt artikel 25 van de Digital Services Act. Zeg niet als feit hoeveel mensen een vooraf aangevinkt vakje laten staan.
+- De lenzen komen uit F3.3. Over wetgeving zegt deze les niets; UX1.4 noemt de Digital Services Act. Zeg niet als feit hoeveel mensen een vooraf aangevinkt vakje laten staan.

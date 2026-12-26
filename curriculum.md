@@ -377,8 +377,8 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | UX2.3 | [Van schets naar klikbaar prototype](lessen/UX-user-experience/UX2-ontwerp/UX2.3-van-schets-naar-klikbaar-prototype/lesplan.md) | hv |
 | UX2.4 | [Practicum: je app bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |
 | UX2.5 | [Eindopdracht: je app en je keuzes verantwoorden](lessen/UX-user-experience/UX2-ontwerp/UX2.5-eindopdracht-toepassing-met-verantwoording/lesplan.md) | hv |
-| UX1.6 | [Ethiek van beïnvloeden](lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden/lesplan.md) | v |
-| UX2.6 | [Effecten meten](lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten/lesplan.md) | v |
+| UX1.6 | [Mag je gebruikers beïnvloeden?](lessen/UX-user-experience/UX1-effecten/UX1.6-ethiek-van-beinvloeden/lesplan.md) | v |
+| UX2.6 | [Meten wat je ontwerp doet](lessen/UX-user-experience/UX2-ontwerp/UX2.6-effecten-meten/lesplan.md) | v |
 
 #### Q: Maatschappelijke en individuele invloed van informatica
 

@@ -1,4 +1,4 @@
-# Antwoorden UX2.6: Effecten meten
+# Antwoorden UX2.6: Meten wat je ontwerp doet
 
 Een uitvoer van de schudtest wijkt iets af (1000 rondes: ongeveer 0,01 tot 0,02 naar boven of beneden, bij kansen rond 0,011 ongeveer 0,007). Een uitvoer binnen 0,03 van het antwoord is goed; de conclusie moet hetzelfde zijn. De exacte kansen zijn berekend met alle indelingen (opdracht 2 en 3a) of met de hypergeometrische verdeling (3b en 3c) en gecontroleerd met een run van 100.000 rondes.
 
@@ -56,19 +56,19 @@ Controleer: staat "niet aangetoond" waar het hoort (niet "gelijk"), is de tegenm
 
 ## Opdracht 6
 
-**a en b.** (I) Geen vast antwoord. Controleer: past de maat bij het effect (denken: goed of fout; doen: tellen; voelen: cijfer), staat er wat de maat niet laat zien, en zijn hoofdmaat en tegenmaat verschillend. Voorbeeld: Kletsnet, voelen: cijfer voor "ik voel me niet gestoord door meldingen"; laat niet zien of iemand dat ook echt doet.
+**a tot en met c.** (I) Geen vast antwoord. Controleer: past de maat bij het effect (denken: goed of fout; doen: tellen; voelen: cijfer), staat er wat de maat niet laat zien, en zijn hoofdmaat en tegenmaat verschillend. Voorbeeld: Kletsnet, voelen: cijfer voor "ik voel me niet gestoord door meldingen"; laat niet zien of iemand dat ook echt doet. Voorbeeld bij c: hoofdmaat "minuten in de app" gaat omhoog door meer meldingen; een cijfer voor "ik voel me niet gestoord" als tegenmaat ziet dat.
 
 ## Exit-ticket (slide 17)
 
-1. (T2) Doel 1. Effect denken. Maat: een vraag "wat kost het abonnement per maand?", geteld als goed of fout. De maat laat niet zien of iemand het ook fijn vindt. Veelgemaakt: een cijfer 1 tot 5 (dat meet voelen) of het aantal klikken (dat meet doen).
+1. (T2) Doel 1. Vraag: welke maat past bij "vinden mensen de melding vervelend?" en wat zie je er niet mee? Effect voelen. Maat: een cijfer van 1 tot 5 dat de gebruiker zelf geeft. Je ziet niet wat mensen doen, bijvoorbeeld of ze de melding uitzetten. Veelgemaakt: klikken tellen (dat meet doen).
 2. (T1) Doel 2. Niet aangetoond dat er een verschil is: toeval geeft zo'n verschil in 31% van de rondes. Niet "gelijk", niet "bewezen". Veelgemaakt: "A en B zijn gelijk", "31% kans dat B beter is", "bewezen".
-3. (I) Doel 3. Niet zomaar invoeren: eerst wegen wat de tegenmaat kost. Een winst op de hoofdmaat die iets anders stukmaakt, is geen winst die je zonder nadenken pakt. Veelgemaakt: "invoeren, de hoofdmaat wint" of de tegenmaat weglaten.
+3. (I) Doel 3. Voorbeeld: "Niet zomaar invoeren. Gebruikers komen vaker terug, maar ze slapen slechter. Ik weeg eerst wat dat kost." Niet zomaar invoeren: eerst wegen wat de tegenmaat kost. Een winst op de hoofdmaat die iets anders stukmaakt, is geen winst die je zonder nadenken pakt. Veelgemaakt: "invoeren, de hoofdmaat wint" of de tegenmaat weglaten.
 4. Geen label. Vrij.
 
 ## Antwoorden op de controlevragen in de les
 
 - Voorkennis (slide 2): B, niet aangetoond.
-- Controle 1 (slide 8): C, het cijfer voor "ik voelde me eerlijk behandeld".
-- Controle 2 (slide 10): A, schudden, twee groepen, sommen vergelijken.
+- Controle 1 (slide 8): D, de vraag "hoe zeg je op?", geteld als goed of fout.
+- Controle 2 (slide 10): A, nep-B is 10 punten hoger dan nep-A.
 - Controle 3 (slide 14): B, niet zomaar invoeren, eerst wegen.
 - Controle 4 (slide 15): een zin als in opdracht 2d.
