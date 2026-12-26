@@ -12,7 +12,7 @@ layout: cover
 Drie mensen, één programma. Gaat dat goed?
 
 <!--
-Les P.4. Vorige les: een ontwerp maken (P.3). Volgende les: bouwronde 1, de kern (P.5).
+Les P.4. Vorige les: een ontwerp maken (P.3). Volgende les: de kern bouwen (P.5).
 Klaarleggen: werkblad P.4 (één per leerling, plus één groepsblad per groep), wisbordjes en stiften, briefjes voor het exit-ticket.
 Computers: elke leerling heeft er een. Op elke computer staat vooraf het gekozen gereedschap voor versiebeheer (zie lesplan, Materiaal). Daar zijn ook een naam en e-mailadres voor de commits ingesteld, en `punten_1.py` en `punten_2.py` klaar in de gedeelde map.
 De groepen (3 of 4 leerlingen) zijn al ingedeeld en zitten bij elkaar. De docent heeft de eisenlijst van elke groep uit P.2 en de functiekaarten uit P.3 bij de hand.
