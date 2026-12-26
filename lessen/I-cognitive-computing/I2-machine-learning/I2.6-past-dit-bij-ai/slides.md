@@ -12,7 +12,7 @@ layout: cover
 Soms is AI juist een slecht idee
 
 <!--
-Les I2.6. Vorige les: taalmodellen (I2.5). Volgende les: practicum een eigen model trainen (I3.1).
+Les I2.6. Vorige les: hoe een chatbot tekst schrijft (I2.5). Volgende les: practicum een eigen model trainen (I3.1).
 Klaarleggen: wisbordjes en stiften, werkblad I2.6 (één per leerling), exit-tickets.
 -->
 
