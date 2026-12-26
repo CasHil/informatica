@@ -1,4 +1,4 @@
-# Antwoorden D1.21: Bibliotheken gebruiken
+# Antwoorden D1.21: Bibliotheken: code van anderen gebruiken
 
 Alle code is uitgevoerd met Python 3.11, 3.12 en 3.13. Bij programma's met toeval staat één mogelijke uitvoer, en erbij wat altijd moet kloppen.
 
@@ -93,7 +93,7 @@ Wat de vier laten zien: lees de laatste regel van de foutmelding. Het woord tuss
 
 ## Opdracht 5
 
-**a.** (T1) Naam: `gooi`. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het aantal ogen).
+**a.** (T1) Naam: `gooi`. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het getal dat boven ligt).
 
 **b.** (T1)
 
@@ -107,7 +107,7 @@ Dubbel na 1 keer gooien
 **d.** (T1)
 
 ```python
-# Gooit één dobbelsteen en geeft het aantal ogen terug.
+# Gooit één dobbelsteen en geeft het getal terug dat boven ligt.
 def gooi():
     return random.randint(1, ZIJDEN)
 ```
@@ -163,6 +163,19 @@ De foutmelding in Python 3.11 en 3.12: `AttributeError: partially initialized mo
 **a.** (T2) Bovenaan het programma, boven de functies: `import random`. In het hoofdprogramma, na de lijst met vragen en vóór `score = speel_quiz(vragen)`: `random.shuffle(vragen)`.
 
 **b.** (I) De `import` staat bovenaan omdat dat de vaste opbouw is. Het schudden staat vóór de aanroep van `speel_quiz` omdat de vragen geschud moeten zijn voordat de eerste vraag gesteld wordt, en na de lijst omdat het vakje `vragen` moet bestaan. Niet `vragen = random.shuffle(vragen)`: dan krijgt `speel_quiz` de waarde `None` en volgt een `TypeError` bij de `for`.
+
+**c.** (I) De lijst moet minstens drie vragen hebben, anders valt er niets te kiezen. Manier 1: schud de lijst en geef alleen de eerste twee vragen aan de quiz:
+
+```python
+random.shuffle(vragen)
+twee_vragen = [vragen[0], vragen[1]]
+score = speel_quiz(twee_vragen)
+oordeel = geef_oordeel(score, len(twee_vragen))
+print("Score:", score, "van", len(twee_vragen))
+print(oordeel)
+```
+
+Elke vraag staat precies één keer in de geschudde lijst. Plek 0 en plek 1 zijn dus altijd twee verschillende vragen. Twee keer `random.choice(vragen)` kan wel twee keer dezelfde vraag geven. Manier 2: kies met `random.choice`, en kies de tweede opnieuw zolang hij gelijk is aan de eerste. Beide manieren zijn goed. Manier 1 is korter en heeft geen lus nodig.
 
 ## Controlemomenten in de les
 

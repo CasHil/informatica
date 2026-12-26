@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-bibliotheek-gebruiken",
     "titel": "Een bibliotheek gebruiken",
-    "intro": "Hier staan drie wensen. Bij elke wens hoort één regel code met een functie uit een bibliotheek. Bedenk eerst welke regel dat is en klik dan op **Volgende**.",
+    "intro": "Welke regel code hoort bij elke wens? Je ziet drie wensen. Klik op **Start**, bedenk de regel en klik op **Volgende**.",
     "begrippen": [
       {
         "term": "Bibliotheek",
@@ -47,7 +47,7 @@
     "dia": 7,
     "slug": "import-van-een-bibliotheek",
     "titel": "Import van een bibliotheek",
-    "intro": "Links staat een programma dat een dobbelsteen gooit, rechts wat Python al kent en wat nog in de kast staat. Klik op **Volgende** en kijk wat er gebeurt zonder en met `import`.",
+    "intro": "Kan Python zomaar een dobbelsteen gooien? Links staat de code, rechts wat Python kent. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Bibliotheek",
@@ -83,7 +83,7 @@
     "dia": 11,
     "slug": "functies-zonder-uitkomst",
     "titel": "Functies zonder uitkomst",
-    "intro": "`random.shuffle` schudt een lijst. Er staat geen `=` voor die regel. Klik op **Volgende** en kijk of het vakje `namen` toch verandert.",
+    "intro": "Kan een lijst veranderen op een regel zonder `=`? Hier wordt een lijst geschud. Klik op **Start**, daarna op **Volgende**, en kijk naar `namen`.",
     "begrippen": [
       {
         "term": "Bibliotheek",

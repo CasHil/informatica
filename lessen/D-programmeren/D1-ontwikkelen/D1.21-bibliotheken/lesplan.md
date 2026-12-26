@@ -1,4 +1,4 @@
-# Lesplan D1.21: Bibliotheken gebruiken
+# Lesplan D1.21: Bibliotheken: code van anderen gebruiken
 
 Een willekeurige naam kiezen, een wortel trekken of een lijst schudden: moet je dat allemaal zelf programmeren? Met een kaart van acht kant-en-klare functies zoeken tweetallen zelf de goede regel code. Ze leren wat `import` doet en hoe je in documentatie opzoekt wat een functie krijgt en teruggeeft. Dat laatste is nodig, want sommige functies geven niets terug.
 
@@ -10,8 +10,8 @@ Een willekeurige naam kiezen, een wortel trekken of een lijst schudden: moet je 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.20 Leesbare code: namen, commentaar, opbouw |
-| **Volgende les** | D1.22 Practicum: een eigen programma in vier lessen (les 1) |
+| **Vorige les** | D1.20 Leesbare code schrijven |
+| **Volgende les** | D1.22 Eigen programma 1: idee, eisen en ontwerp (les 1) |
 | **Voorkennis** | functies van Python zelf gebruiken (`print`, `input`, `int`, `range`; D1.1 tot en met D1.8); `NameError` (D1.2); `random.randint` als gegeven regel in het raadspel (D1.9); `range(1, 6)` stopt vóór de 6 (D1.8); `return`, een uitkomst opvangen, `None` (D1.11, D1.12); de functiekaart: naam, erin, eruit (D1.19); de vaste opbouw: constanten, functies, hoofdprogramma (D1.20); een lijst maken en printen, `len()`, en `append`, dat de lijst zelf verandert en niets teruggeeft (D1.13) |
 
 **Aansluiting.** De punt kennen de leerlingen van `scores.append(12)` (D1.13) en `regel.strip()` (D1.18): eerst waar je moet zijn, dan wat je daar pakt. `random.shuffle` werkt als `append`: de fout `rij = rij.append(3)` uit D1.13 komt hier terug als `namen = random.shuffle(namen)`. Zeg "functie", niet "methode" (D1.15). Dictionaries komen alleen voor in de extra opdracht 7.
@@ -23,8 +23,6 @@ Aan het eind van de les kan de leerling:
 1. een bibliotheek uit de standaardbibliotheek **importeren** en er een functie uit **aanroepen** met `bibliotheek.functie(...)` (toepassen). Je laat het zien door de regel met `import` en de aanroep te schrijven, en de `NameError` te herstellen die je krijgt zonder `import` of zonder de naam van de bibliotheek.
 2. in documentatie **aflezen** wat erin gaat en wat eruit komt, ook op de grenzen (`random.randint(1, 6)` kan 6 geven) (begrijpen). Je laat het zien door dat te zeggen bij `random.randint` en bij `math.floor`.
 3. aan de documentatie **bepalen** of een functie een waarde teruggeeft of iets verandert, en hem daarnaar gebruiken (`random.choice` tegenover `random.shuffle`) (toepassen). Je laat het zien door op te schrijven wat er in `kaarten` zit na `kaarten = random.shuffle(kaarten)`.
-
-De doelen komen op slide 6, nadat de leerlingen zelf drie onbekende functies hebben gebruikt. In het practicum (D1.22 tot en met D1.25) hebben ze een dobbelsteen, een willekeurige vraag of een wortel nodig.
 
 ## Lesverloop in één oogopslag
 
@@ -73,7 +71,7 @@ Niet in deze les: `pip` (zeg in één zin dat het bestaat en dat het practicum h
 
 **Slides 3 tot 5, 8 minuten.** Leg niets uit over `import` of de punt.
 
-1. Slide 3, 4 minuten: werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten.
+1. Slide 3, 5 minuten (4 minuten werken): werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten.
 2. Loop rond en let op `choice(namen)` zonder bibliotheek, een vergeten `import math` (1d) en `namen = random.shuffle(namen)`. Verbeter die laatste nog niet.
 3. Slide 4, 3 minuten: per wens leest een tweetal de regel voor, dan klik je. Bij de wortel: "Wat moest er bovenaan staan?" Bij `shuffle`: "Wie had `namen =` ervoor? Daar komen we op terug."
 4. Vóór de vierde klik: "Wat hebben deze drie regels gemeen?" Een leerling zegt het. Klik: bibliotheek, punt, functie.
@@ -89,14 +87,7 @@ Speel de computer en noem de waarden hardop. Weet een leerling niet meer wat Pyt
 
 **Slide 7, 5 minuten: importeren en de punt.** Links een programma dat een dobbelsteen gooit, rechts wat Python kent en wat nog in de kast staat.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Python kent altijd `print`, `input` en `len`. Ik heb `import random` weggelaten. Wat gebeurt er op regel 3?" De klas voorspelt. |
-| 1 | "Een `NameError`. De bibliotheek staat wel in de kast, maar ligt niet op tafel." |
-| 2 | "`import random`: pak de bibliotheek uit de kast en leg hem op tafel. Die regel staat helemaal bovenaan." |
-| 3 | "`random`: ga naar de bibliotheek. De punt: daarin. `randint`: pak deze functie. Die punt ken je van `scores.append(12)`." |
-| 4 | "De functie geeft een getal terug, deze keer 4. Ik vang het op in `worp`." |
-| 5 | "Er komt 4 op het scherm. Een volgende keer kan het een ander getal zijn. Dat is geen fout." |
+De zinnen per klik staan in de notities.
 
 Zeg na klik 1: "Vanaf Python 3.12 staat er een hint achter: Did you forget to import 'random'? Lees een foutmelding tot het eind." Zeg na klik 5: "Deze kast heet de standaardbibliotheek: die krijg je bij Python."
 
@@ -109,12 +100,7 @@ Zeg na klik 1: "Vanaf Python 3.12 staat er een hint achter: Did you forget to im
 
 **Slide 11, 3 minuten: een functie die niets teruggeeft.** Op de kaart staat bij `shuffle` onder "eruit": niets. De echte documentatie zegt "Shuffle list x in place, and return None."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik pak `random` uit de kast." |
-| 2 | "Een vakje `namen` met Sam, Noor, Daan." |
-| 3 | Vraag eerst: "Er staat geen `=` op regel 4. Wat gebeurt er met `namen`?" Klik. "Het vakje verandert toch. `shuffle` schudt de lijst op de plek zelf." |
-| 4 | "Ik print de lijst: een nieuwe volgorde." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 3: "Waar zag je eerder een regel zonder `=` die een lijst verandert? En wat zat er in het vakje na `rij = rij.append(3)`?" Sluit af: "`choice` geeft iets terug, dus vang je het op. `shuffle` verandert de lijst en geeft niets terug. Welke van de twee het is, staat op de kaart onder 'eruit'."
 
@@ -129,14 +115,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 10 | Wat kan `random.randint(1, 6)` geven? | D (1 tot en met 6) | 2 | Slide 9: "including both end points"; `randint(0, 2)` op het bord |
 | 4 | 12 | Wat print het programma met `namen = random.shuffle(namen)`? | B (`None`) | 3 | Slide 11; op het bord: geeft iets terug of verandert iets |
 | 5 | 13 | Werkblad 2c: zet een willekeurige naam uit `namen` in `winnaar` | `winnaar = random.choice(namen)` | 1 en 2 | 2c samen; doe 3a voor op het grote scherm |
-
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling ziet het verschil niet tussen ingebouwde functies van Python en functies uit een bibliotheek.
-- Moment 2, A (`sqrt(16)`): denkt dat `import` alle functies los op tafel legt. C: ziet `math` als functie. D: volgorde omgedraaid.
-- Moment 3, B (1 tot en met 5): past de regel van `range` toe; dit is de fout die de vraag moet vangen. A of C: denkt dat tellen bij 0 begint.
-- Moment 4, A (de geschudde namen): behandelt `shuffle` als `choice`. C: denkt dat er niets gebeurt. D: Python geeft geen fout, en daarom is deze fout lastig te vinden.
-- Moment 5: `choice(namen)` vergeet de bibliotheek; zonder `winnaar =` gaat de uitkomst verloren; `random.randint(namen)` is de kaart niet gelezen; `random.choice` zonder haakjes roept niets aan.
 
 **Slide 13, 5 minuten: werkblad opdracht 2.**
 
@@ -159,7 +137,9 @@ Wat een fout antwoord betekent:
 | 6 | verdieping | `datetime`, `from ... import`, een bestand `random.py`, `help()` | overslaan | a tot c in de les, d tot f thuis |
 | 7 | synthese | De quiz van D1.19 met geschudde vragen | extra | extra |
 
-Huiswerk is voor havo ongeveer 25 minuten, voor vwo ongeveer 30 minuten; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk havo is 4c, 4d en 5, ongeveer 25 minuten; vwo 5 en 6d tot 6f, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt de vragen van 5 en 6 die zonder kunnen en doet de rest in een tussenuur. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4). Let op:
 
@@ -178,7 +158,7 @@ Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe cont
 
 Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 7 … %, 8 … %. Vraag 3: `None` … %, de geschudde lijst … %. Wie bij vraag 1 de `import` of de bibliotheek vergat, krijgt het briefje terug met de foutmelding die Python zou geven. Heeft minder dan 80% vraag 3 goed, begin D1.22 dan met `kaarten = random.shuffle(kaarten)` op het bord.
 
-**Slide 16.** Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?
+**Slide 16.** Terwijl je de briefjes ophaalt. Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?
 
 ## Differentiatie havo/vwo
 
@@ -202,8 +182,8 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`).
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`). Het kader over de bibliotheek staat op bladzijde 2. Deel het uit bij slide 3 en laat de klas het pas omdraaien bij slide 13.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Uitvoer met toeval is op de slides een voorbeeld (een worp van 4, de volgorde Daan, Sam, Noor). Bij echt uitvoeren is het elke keer anders.
 - Foutmeldingen verschillen per versie:
