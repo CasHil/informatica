@@ -1,0 +1,689 @@
+{
+  "version": 3,
+  "sha": "8bf996b2e7e51186184d3893719bb7e924aca30f",
+  "baseSha": "ebef0562bdb7f4c860c9cd71187a0e7594ef41fe",
+  "preview": "https://pr-225.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of O2.2 opens with what the student learns",
+      "path": "/les/O2.2/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je kijkt hoe iemand een app gebruikt en maakt daar getallen van.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je kijkt hoe iemand een app gebruikt en maakt daar getallen van.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe een AI-model zichzelf verbetert"
+        },
+        {
+          "kind": "removed",
+          "text": "Kun je een dal vinden in de mist?"
+        },
+        {
+          "kind": "added",
+          "text": "Dalen in de mist"
+        },
+        {
+          "kind": "added",
+          "text": "Gradiënten volgen"
+        }
+      ],
+      "path": "/dia/I3.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe een AI-model zichzelf verbetert"
+        },
+        {
+          "kind": "removed",
+          "text": "Kun je een dal vinden in de mist?"
+        },
+        {
+          "kind": "added",
+          "text": "Dalen in de mist"
+        },
+        {
+          "kind": "added",
+          "text": "Gradiënten volgen"
+        }
+      ],
+      "path": "/dia/I3.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe een AI-model zichzelf verbetert"
+        },
+        {
+          "kind": "removed",
+          "text": "Kun je een dal vinden in de mist?"
+        },
+        {
+          "kind": "added",
+          "text": "Dalen in de mist"
+        },
+        {
+          "kind": "added",
+          "text": "Gradiënten volgen"
+        }
+      ],
+      "path": "/dia/I3.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe een AI-model zichzelf verbetert"
+        },
+        {
+          "kind": "removed",
+          "text": "Kun je een dal vinden in de mist?"
+        },
+        {
+          "kind": "added",
+          "text": "Dalen in de mist"
+        },
+        {
+          "kind": "added",
+          "text": "Gradiënten volgen"
+        }
+      ],
+      "path": "/dia/I3.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarheidstabellen en formules korter maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Zes formules. Doen ze allemaal iets anders?"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde uitkomst, kortere formule"
+        },
+        {
+          "kind": "added",
+          "text": "Waarheidstabellen en vereenvoudigen"
+        }
+      ],
+      "path": "/dia/K1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarheidstabellen en formules korter maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Zes formules. Doen ze allemaal iets anders?"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde uitkomst, kortere formule"
+        },
+        {
+          "kind": "added",
+          "text": "Waarheidstabellen en vereenvoudigen"
+        }
+      ],
+      "path": "/dia/K1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarheidstabellen en formules korter maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Zes formules. Doen ze allemaal iets anders?"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde uitkomst, kortere formule"
+        },
+        {
+          "kind": "added",
+          "text": "Waarheidstabellen en vereenvoudigen"
+        }
+      ],
+      "path": "/dia/K1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarheidstabellen en formules korter maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Zes formules. Doen ze allemaal iets anders?"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde uitkomst, kortere formule"
+        },
+        {
+          "kind": "added",
+          "text": "Waarheidstabellen en vereenvoudigen"
+        }
+      ],
+      "path": "/dia/K1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mentale modellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Mentale modellen"
+        }
+      ],
+      "path": "/dia/O1.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mentale modellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Mentale modellen"
+        }
+      ],
+      "path": "/dia/O1.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mentale modellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Mentale modellen"
+        }
+      ],
+      "path": "/dia/O1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mentale modellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Mentale modellen"
+        }
+      ],
+      "path": "/dia/O1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarnemen en meten"
+        },
+        {
+          "kind": "removed",
+          "text": "Van wat je ziet naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruikerstest afnemen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe lang deed Iris er eigenlijk over?"
+        }
+      ],
+      "path": "/dia/O2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarnemen en meten"
+        },
+        {
+          "kind": "removed",
+          "text": "Van wat je ziet naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruikerstest afnemen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe lang deed Iris er eigenlijk over?"
+        }
+      ],
+      "path": "/dia/O2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarnemen en meten"
+        },
+        {
+          "kind": "removed",
+          "text": "Van wat je ziet naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruikerstest afnemen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe lang deed Iris er eigenlijk over?"
+        }
+      ],
+      "path": "/dia/O2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarnemen en meten"
+        },
+        {
+          "kind": "removed",
+          "text": "Van wat je ziet naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruikerstest afnemen"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe lang deed Iris er eigenlijk over?"
+        }
+      ],
+      "path": "/dia/O2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Twee ontwerpen vergelijken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Twee versies vergelijken"
+        }
+      ],
+      "path": "/dia/O2.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Twee ontwerpen vergelijken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Twee versies vergelijken"
+        }
+      ],
+      "path": "/dia/O2.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Twee ontwerpen vergelijken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Twee versies vergelijken"
+        }
+      ],
+      "path": "/dia/O2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Twee ontwerpen vergelijken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Twee versies vergelijken"
+        }
+      ],
+      "path": "/dia/O2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
