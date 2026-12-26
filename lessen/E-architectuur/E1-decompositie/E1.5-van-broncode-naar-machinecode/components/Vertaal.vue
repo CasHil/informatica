@@ -73,7 +73,7 @@ const label = (b: Blok) => (b.soort === 'fout' ? '✗ 3' : String(b.regel))
       <p class="vt-melding">{{ naam[0] === 'tolk' ? meldingTolk : meldingVooraf }}</p>
     </div>
     <p class="les-bijschrift vt-teller">
-      {{ props.namen ? 'Interpreter' : 'Ronde 1' }}: {{ aantal(banen.tolk, 'vertaal') + aantal(banen.tolk, 'fout') }} keer vertaald, {{ aantal(banen.tolk, 'voer') }} keer uitgevoerd.
+      {{ props.namen ? 'Interpreter' : 'Ronde 1' }}: {{ aantal(banen.tolk, 'vertaal') + aantal(banen.tolk, 'fout') }} keer vertaald, {{ aantal(banen.tolk, 'voer') }} keer uitgevoerd.<br>
       {{ props.namen ? 'Compiler' : 'Ronde 2' }}: {{ aantal(banen.vooraf, 'vertaal') + aantal(banen.vooraf, 'fout') }} keer vertaald, {{ aantal(banen.vooraf, 'voer') }} keer uitgevoerd.
     </p>
   </div>

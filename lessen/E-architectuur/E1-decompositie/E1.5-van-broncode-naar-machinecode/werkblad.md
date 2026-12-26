@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je ontdekt hoe jouw Python-code verandert in opdrachten die de processor kan uitvoeren.
 
-Je gebruikt de kleine machine van de les over ophalen en uitvoeren, met twee dingen nieuw: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
+Je gebruikt de kleine machine van de les over ophalen en uitvoeren, met twee nieuwe dingen: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
 
 | kaartje | wat de machine doet |
 | --- | --- |
@@ -84,7 +84,7 @@ Het meeste: ........ Niets: ........
 
 Interpreter: ........ Compiler: ........
 
-**d.** Welke van de twee is fijn terwijl je nog aan een programma werkt? Leg uit.
+**d.** Bij c vertalen ze evenveel regels. Toch werk je liever met een interpreter zolang je programma nog niet af is. Waarom? Denk aan het moment waarop je de eerste uitvoer ziet.
 
 ..............................................................................
 
@@ -116,7 +116,7 @@ RETURN_VALUE
 
 ..............................................................................
 
-**b.** Waarom vertaalt Python niet meteen naar de machinecode van jouw processor? Noem een voordeel en een nadeel van bytecode.
+**b.** Python maakt bytecode, geen machinecode voor jouw processor. Welk voordeel heeft dat, als er veel soorten processors zijn? En welk nadeel? Bedenk wat er met de bytecode nog moet gebeuren.
 
 Voordeel: ..................................................................
 
@@ -132,6 +132,8 @@ Nadeel: ....................................................................
 
 ## Opdracht 5: probeer het zelf in Python
 
+Zonder Python: schrijf bij b alleen je voorspellingen op.
+
 **a.** Typ dit programma over en voer het uit. Staan de vier opdrachten van opdracht 4 erin? Wat staat er nog meer? (De namen kunnen per Python-versie iets verschillen.) Schrijf twee dingen op die er extra staan.
 
 ..............................................................................
@@ -146,11 +148,13 @@ def stap(a):
 dis.dis(stap)
 ```
 
-**b.** Maak een bestand met `print("een")`, `print("twee")` en `print("drie"`. Schrijf eerst je voorspelling op: wat zie je als je het uitvoert? Voer het daarna uit. Maak van de laatste regel `pritn("drie")` en voer het opnieuw uit. Wat zie je nu?
+**b.** Maak een bestand met `print("een")`, `pritn("twee")` en `print("drie"` (zonder laatste haakje). Er zitten twee fouten in. Voorspel welke fout Python meldt, en of je "een" ziet. Voer het daarna uit. Verbeter die fout, voorspel opnieuw en voer het weer uit.
 
-Voorspelling: ............................................................
+Eerste voorspelling: ......................................................
 
 Eerste keer: ..............................................................
+
+Tweede voorspelling: .....................................................
 
 Tweede keer: ..............................................................
 

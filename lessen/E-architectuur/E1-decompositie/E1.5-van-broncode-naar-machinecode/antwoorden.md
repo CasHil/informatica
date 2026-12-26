@@ -60,7 +60,7 @@ De interpreter vertaalt aantal regels × aantal keer; de compiler één keer.
 
 **c.** (T2) Interpreter: 10 × 20 = 200. Compiler: ook 10 × 20 = 200, want na elke aanpassing vertaalt hij alles opnieuw.
 
-**d.** (T2) De interpreter: vooraf vertalen levert dan niets op, en je ziet meteen wat je programma doet. Bij de compiler wacht je na elke aanpassing eerst op het vertalen. (Echte compilers vertalen vaak alleen wat veranderd is; wie dat opmerkt, verdient een compliment.)
+**d.** (T2) Met een interpreter zie je de eerste uitvoer meteen. Bij de compiler wacht je na elke aanpassing eerst op het vertalen. (Echte compilers vertalen vaak alleen wat veranderd is; wie dat opmerkt, verdient een compliment.)
 
 ## Opdracht 3
 
@@ -105,7 +105,7 @@ Python 3.13 laat de kolom met posities weg. Vanaf 3.14 heten twee instructies an
 
 **a.** (T1) Ja: `LOAD_FAST a`, `LOAD_CONST 1` en `BINARY_OP +` voor `a + 1`, daarna `STORE_FAST b`, en voor `return b` nog `LOAD_FAST b` en `RETURN_VALUE`. Erbij staan regelnummers, `RESUME` en de namen tussen haakjes.
 
-**b.** (T2) De eerste keer alleen `SyntaxError: '(' was never closed`; er wordt niets geprint. De tweede keer eerst "een" en "twee", dan `NameError: name 'pritn' is not defined. Did you mean: 'print'?` Dat past bij 4c.
+**b.** (T2) De eerste keer alleen `SyntaxError: '(' was never closed`; er wordt niets geprint, ook "een" niet. De tweede keer, met het haakje erbij, eerst "een" en dan `NameError: name 'pritn' is not defined. Did you mean: 'print'?`; "drie" komt niet. Dat past bij 4c.
 
 ## Opdracht 6
 

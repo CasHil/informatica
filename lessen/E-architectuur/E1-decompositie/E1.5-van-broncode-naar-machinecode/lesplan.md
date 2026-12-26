@@ -14,7 +14,7 @@ Een programmeur, een vertaler en een processor, samen aan één tafel. In de eer
 | **Volgende les** | E1.6 Hoe een bericht over internet reist |
 | **Voorkennis** | de processor voert instructies uit, één tegelijk (E1.2, E1.3), de kleine machine met LAAD, TEL, AFTREK en BEWAAR op celnummers (E1.3), het besturingssysteem als software tussen programma en hardware (E1.4), Python schrijven en draaien (D1) |
 
-De les gebruikt de kleine machine van E1.3, met twee dingen nieuw; zeg ze hardop bij slide 7. Een `#` voor een getal betekent het getal zelf (`LAAD #3` zet 3 in A); zonder `#` blijft het een celnummer. `TOON a` laat een cel op het scherm zien. De vertaler is zelf een programma in de logische laag, net als het besturingssysteem uit E1.4.
+De les gebruikt de kleine machine van E1.3, met twee nieuwe dingen; zeg ze hardop bij slide 7. Een `#` voor een getal betekent het getal zelf (`LAAD #3` zet 3 in A); zonder `#` blijft het een celnummer. `TOON a` laat een cel op het scherm zien. De vertaler is zelf een programma in de logische laag, net als het besturingssysteem uit E1.4.
 
 ## Leerdoelen
 
@@ -83,7 +83,7 @@ Zeg tot slide 11 niets over interpreter of compiler. Help met: "Wie had al werk 
 
 **Slide 7.** Koppel elke regel Python aan de kaartjes van de kleine machine. Zeg erbij wat nieuw is: het hekje en TOON.
 
-**Slide 13, 3 minuten: demo.** Voer in de Shell `dis.dis(stap)` uit en wijs de instructies aan die op de slide staan. Daarna twee bestanden van drie regels; laat de klas eerst voorspellen of "een" en "twee" verschijnen.
+**Slide 13, 3 minuten: demo.** Open vooraf het programma van opdracht 5a in Thonny en voer het uit; dan bestaat `stap`. Weinig tijd? Sla `dis.dis` over: de uitvoer staat op de slide. De twee fouten laat je altijd zien. Voer in de Shell `dis.dis(stap)` uit en wijs de instructies aan die op de slide staan. Daarna twee bestanden van drie regels; laat de klas eerst voorspellen of "een" en "twee" verschijnen.
 
 1. `print("een")`, `print("twee")`, `print("drie"`: alleen een `SyntaxError`, er wordt niets geprint.
 2. Regel 3 wordt `pritn("drie")`: eerst "een" en "twee", dan pas de `NameError`.
@@ -96,7 +96,7 @@ Zeg: "Python vertaalt eerst de hele tekst. Een vergeten haakje maakt vertalen on
 
 | Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Hoe vaak draait het? Op twee miljoen telefoons, elke dag. Elke keer opnieuw vertalen is zonde. Eén keer vertalen loont." |
+| 1 | "Hoe vaak draait het? Op twee miljoen telefoons, elke dag. Elke keer opnieuw vertalen is zonde. Dus vertaal ik één keer, vooraf." |
 | 2 | "Wie draait het? Spelers hebben geen vertaler. Ik lever dus machinecode, niet mijn broncode." |
 | 3 | "Voor welke processor? Een telefoon en een oudere laptop hebben een andere soort. Ik vertaal dus voor elke soort apart." |
 
@@ -111,8 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Draait machinecode ook op een andere soort processor? | D (nee, opnieuw vertalen) | 1 | Slide 7 nog eens: "Voor welke processor?" |
 | 1b | 8 | Is `print(b)` machinecode? (ja of nee) | Nee | 1 | Slide 7: `print(b)` is Python; de kaartjes ernaast zijn machinecode |
 | 2 | 12 | Regel 3 heeft een fout. Wie ziet die vooraf? | A (de compiler) | 2 | Slide 9 nog eens; tel de regels die al waren uitgevoerd |
-| 2b | 12 | Is de Shell van Python een compiler? (ja of nee) | Nee | 2 | Slide 9: de Shell vertaalt een regel en voert hem meteen uit |
-| 2c | 12 | Vertaalt een interpreter een bestand dat al machinecode is? (ja of nee) | Nee | 2 | Herhaal: de interpreter vertaalt broncode, machinecode kan de processor zelf aan |
+| 2b | 12 | Vertaalt een interpreter een bestand dat al machinecode is? (ja of nee) | Nee | 2 | Herhaal: de interpreter vertaalt broncode, machinecode kan de processor zelf aan |
 | 3 | 14 | Wat doet Python met je tekst voordat regel 1 draait? | B (eerst alles vertalen) | 3 | De demo van slide 13 nog eens |
 | 4 | 16 | Wat laat `TOON 1` zien? | 6 | 1 en 2 | Doe regel 2 nog eens hardop |
 
@@ -120,7 +119,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt dat machinecode overal werkt. C: een ander besturingssysteem vraagt ook iets anders, maar de processor komt eerst.
 - Moment 1b, ja: de leerling ziet Python als machinecode.
-- Moment 2b, ja: de leerling vindt dat "direct uitvoeren" bij een compiler hoort. 2c, ja: de leerling denkt dat een interpreter altijd vertaalt.
+- Moment 2b, ja: de leerling denkt dat een interpreter altijd vertaalt.
 - Moment 2, B: draait het om; de interpreter had regel 1 en 2 al uitgevoerd. D: denkt dat fouten pas bij het draaien zichtbaar zijn.
 - Moment 3, A: vergeet dat de bytecode nog uitgevoerd moet worden. D: denkt dat Python direct op de processor draait.
 - Moment 4, 5: toont cel 0, of vergeet `TEL #1`. 14: `TEL #4` in plaats van `AFTREK #4`.
@@ -136,7 +135,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 11 minuten.** Begin pas als moment 4 goed ging.
 
-De slide zegt het al: havo maakt opdracht 1c en 1d, 2 en 3; vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Opdracht 5 is huiswerk van ongeveer 15 minuten, want daar is een computer voor nodig. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Opdracht 6 is extra.
+De slide zegt het al: havo maakt opdracht 1c en 1d, 2 en 3; vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Opdracht 5 is huiswerk van ongeveer 15 minuten, want daar is een computer voor nodig. Wie thuis geen Python heeft, schrijft alleen de voorspellingen van 5b op. Opdracht 6 is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -166,7 +165,7 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 
 ## Differentiatie havo/vwo
 
-- **Havo:** machinecode, de twee vertalers vergelijken en een keuze beargumenteren. Bytecode is een kijkje, geen toetsstof.
+- **Havo:** machinecode, de twee vertalers vergelijken en een keuze beargumenteren. Van bytecode hoeft havo alleen te weten dat Python die eerst maakt en dat de interpreter hem uitvoert. De namen van de instructies hoeven ze niet te kennen.
 - **Vwo:** in opdracht 4 bytecode naast de kleine machine leggen, uitleggen waarom Python naar bytecode vertaalt, en het verschil tussen een `SyntaxError` en een `NameError` verklaren.
 - **Sneller klaar:** opdracht 1e en 6.
 - **Meer steun nodig:** vertaal bij opdracht 1c één regel tegelijk, met het vertaalblad ernaast.
@@ -177,7 +176,7 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 | --- | --- | --- | --- | --- |
 | Machinecode | machinecode | De instructies die één soort processor kent | LAAD #3 | `print(b)` |
 | Interpreter | interpreter | Vertaalt tijdens het draaien, elke keer opnieuw | Thonny voert Python uit | Een bestand dat al machinecode is |
-| Compiler | compiler | Vertaalt alle regels één keer vóór het draaien | Een spel voor twee miljoen telefoons | De Shell van Python |
+| Compiler | compiler | Vertaalt alle regels één keer vóór het draaien | Een spel voor twee miljoen telefoons | Een programma dat regel voor regel vertaalt en uitvoert |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

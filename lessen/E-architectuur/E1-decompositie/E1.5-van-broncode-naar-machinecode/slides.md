@@ -145,6 +145,7 @@ Wie A kiest, denkt dat machinecode universeel is. Dan ga ik terug naar slide 7: 
 Wie B kiest, verwart geheugen met instructies (E1.2): hoeveel geheugen zegt niets over welke instructies de processor kent.
 Wie C kiest, heeft deels gelijk (een ander besturingssysteem heeft ook een ander uitvoerbaar formaat), maar de processor is de eerste voorwaarde.
 Heeft minder dan 80% het goed, dan speel ik slide 7 nog een keer af. Bij elke klik vraag ik nu: "Welke processor?"
+Meteen daarna, duim omhoog of omlaag: "Is print(b) machinecode?" (nee)
 -->
 
 ---
@@ -157,9 +158,9 @@ clicks: 5
 
 <!--
 UITLEG stap 2, deel 1 (0:18 tot 0:20). Eén nieuw idee: wanneer wordt er vertaald? De klas voorspelt eerst.
-Voor de eerste klik: "Een vergeten haakje in regel 3. Aan de linkerkant wordt er per regel vertaald en meteen uitgevoerd. Aan de rechterkant eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" De klas voorspelt door een hand op te steken.
+Voor de eerste klik: "Een vergeten haakje in regel 3. Boven (ronde 1) wordt er per regel vertaald en meteen uitgevoerd. Onder (ronde 2) eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" De klas voorspelt door een hand op te steken.
 Klik 1 tot 5, let op de telling onderaan. Dit zijn de twee rondes van het spel.
-De klas let op de telling onderaan en op welke regels er al zijn uitgevoerd als de fout komt. Na klik 5 verklaart een leerling (naamstokje) waarom rechts niets is uitgevoerd.
+De klas let op de telling onderaan en op welke regels er al zijn uitgevoerd als de fout komt. Na klik 5 verklaart een leerling (naamstokje) waarom onder (ronde 2) niets is uitgevoerd.
 Ik zeg erbij: bovenaan ronde 1, onderaan ronde 2. De namen interpreter en compiler krijgen ze pas op slide 11.
 -->
 
@@ -172,9 +173,9 @@ clicks: 12
 <Vertaal variant="tweemaal" />
 
 <!--
-UITLEG stap 2, deel 2 (0:20 tot 0:21). De klas voorspelt eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
+UITLEG stap 2, deel 2 (0:20 tot 0:21). Vóór klik 1: "Wie de getallen al weet, bedenkt een geval waarin vooraf vertalen niets oplevert." De klas voorspelt eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
 Ik klik door tot 12. Ronde 2 is eerder klaar, omdat er bij de tweede keer niet opnieuw vertaald wordt.
-De klas let op de twee tellingen; na klik 12 verklaart een leerling waarom de tweede keer rechts sneller klaar is.
+De klas let op de twee tellingen; na klik 12 verklaart een leerling waarom de tweede keer onder (ronde 2) sneller klaar is.
 Ik zeg eerlijk dat vertalen bij de compiler één keer veel tijd kost. Bij een programma dat één keer draait, verlies je dat. Bij een programma dat duizend keer draait, win je het terug.
 -->
 
@@ -206,6 +207,7 @@ Wie B kiest, draait het om: dan ga ik terug naar slide 9: de interpreter had reg
 Wie C kiest, kijkt niet naar het moment van vertalen: ik laat de twee banen op slide 9 nog eens zien.
 Wie D kiest, denkt dat fouten pas bij het draaien zichtbaar worden: dat gold alleen voor de interpreter.
 Ik wacht met het goede antwoord tot iedereen het bordje omhoog houdt. Dan zeg ik: "Maar zo meteen zie je dat Python hier iets slims doet."
+Meteen daarna, duim omhoog of omlaag: "Vertaalt een interpreter een bestand dat al machinecode is?" (nee)
 -->
 
 ---
@@ -214,7 +216,7 @@ clicks: 2
 
 # Python vertaalt eerst naar bytecode
 
-Bytecode is een tussenstap: eenvoudiger dan Python, nog geen machinecode.
+Bytecode is een tussenstap, nog geen machinecode. De interpreter van Python voert de bytecode uit.
 
 <Vertaling :rijen="[
   { bron: 'b = a + 1', doel: ['LOAD_FAST a', 'LOAD_CONST 1', 'BINARY_OP +', 'STORE_FAST b'] },
@@ -223,13 +225,14 @@ Bytecode is een tussenstap: eenvoudiger dan Python, nog geen machinecode.
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: Python vertaalt de hele tekst eerst naar bytecode.
-Ik doe een demo voor de klas, in de terminal of de Thonny-shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
+Ik doe een demo voor de klas. Vooraf heb ik het programma van opdracht 5a in Thonny uitgevoerd, zodat stap bestaat. In de Shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
 Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staan twee LOAD_FAST-instructies soms samengevoegd). Voor deze regel `b = a + 1` is het in 3.11, 3.12 en 3.13 gelijk; vanaf 3.14 heten LOAD_FAST en LOAD_CONST hier LOAD_FAST_BORROW en LOAD_SMALL_INT.
 Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op LAAD 0, LAAD #1 en TEL van de kleine machine.
 Klik 2: "Bytecode is machinecode voor een denkbeeldige machine. Je processor kent hem niet. Een programma dat de interpreter heet (geschreven in C en zelf gecompileerd) voert de bytecode uit."
 Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Ik draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Ik verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
 Bij de demo voorspelt de klas eerst welke regels verschijnen. Ze let op of "een" en "twee" op het scherm komen. Daarna verklaart een leerling (naamstokje) het verschil tussen SyntaxError en NameError.
 Ik ga hier niet in op wat de bytecode precies per instructie doet, de stapel en `.pyc`-bestanden.
+Vraagt iemand of Python nu een interpreter of een compiler heeft? Zeg: "Allebei. Eerst vertaalt Python alles naar bytecode, zoals een compiler. Daarna voert de interpreter die bytecode uit."
 -->
 
 ---
@@ -257,7 +260,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Draait vaak: één keer vertalen loont
+- Draait vaak: vertaal één keer vooraf
 - Spelers hebben geen vertaler: lever machinecode
 - Meer soorten processor: vertaal per soort
 
