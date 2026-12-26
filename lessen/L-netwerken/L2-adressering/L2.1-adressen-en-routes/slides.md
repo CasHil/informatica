@@ -76,7 +76,7 @@ clicks: 5
 <Adresbalk adres="10.4.8.77" :stappen="[24, 16, 23, 22, 21]" />
 
 <!--
-ONTDEKKEN (0:06 tot 0:11). De 32 bits van het adres 10.4.8.77. Linkerdeel (donker) is het begin dat routers lezen, het rechterdeel (licht) kiest het apparaat. Een getal is 8 bits (E1.7 en C4.1).
+ONTDEKKEN (0:06 tot 0:10). De 32 bits van het adres 10.4.8.77. Linkerdeel (donker) is het begin dat routers lezen, het rechterdeel (licht) kiest het apparaat. Een getal is 8 bits (E1.7 en C4.1).
 Klik 1: streep na 24 bits, dat is het begin van drie getallen: 2 tot de macht 8 is 256 adressen. "Dit is wat we kenden."
 Klik 2: streep na 16 bits, twee getallen: 65 536 adressen. "Te veel voor 600?"
 Vóór klik 3 vraag ik: "Ik schuif de streep één bit naar links, van 24 naar 23. Hoeveel adressen zijn er dan?" Wisbordje. Goed: 512. Klik 3 toont het. Vóór klik 4 vraag ik: "En nog één bit naar links?" 1 024. Past 600? Ja. Klik 5: 2 048, ook genoeg maar meer verspild.
@@ -94,7 +94,7 @@ build: words
 Het begin heet het netwerkdeel, de rest het apparaatdeel.
 
 <!--
-ONTDEKKEN (0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
+ONTDEKKEN (0:10 tot 0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
 Dit heet CIDR-notatie. Ik noem het woord één keer, de leerlingen hoeven het niet te kennen.
 Je ziet het ook in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als extra vraag in opdracht 2d.
 Wat E1.7 het begin noemde (drie getallen), is dus /24.
@@ -250,21 +250,21 @@ Welke regel wint voor 10.4.8.200, 10.4.9.1 en 10.7.7.7?
 
 <div v-click>
 
-Naar welke router gaat het pakketje voor 10.4.9.1? Schrijf de naam op je wisbordje.
+Naar welke router gaat het pakketje voor 10.40.8.1? Schrijf de naam op je wisbordje.
 
 </div>
 
 <div v-click>
 
-**R3: de /16 past, de /24 niet.**
+**R2: alleen /0 en /8 passen, want 40 is niet 4.**
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Tabel van de school staat op het werkblad (opdracht 1): /0 naar R1, /8 naar R2, /16 naar R3, /24 voor 10.4.8 naar R4.
 Ik doe 10.4.8.200 voor (1 minuut): "Welke regels passen? /0, /8, /16 en /24. De langste is /24, dus R4." Wij doen 10.4.9.1 in tweetallen (2 minuten). Jij doet 10.7.7.7 alleen (2 minuten). Dat zijn 1a, 1b en 1c op het werkblad.
-Dan wisbordje: naar welke router gaat 10.4.9.1? Goed: R3 (/0, /8 en /16 passen, /24 niet want 9 is niet 8). Klik 1 toont de vraag voor het wisbordje, klik 2 het antwoord.
-Wie R4 schrijft, vergelijkt het derde getal niet. Wie R2 schrijft, kiest de eerste die past. Wie R1 schrijft, kiest de standaardroute.
+Dan wisbordje: naar welke router gaat 10.40.8.1? Goed: R2 (/0 en /8 passen; /16 en /24 niet, want 40 is niet 4). Klik 1 toont de vraag voor het wisbordje, klik 2 het antwoord.
+Wie R3 of R4 schrijft, leest 10.40 als 10.4. Wie R1 schrijft, kiest de standaardroute.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1d klassikaal.
 -->
 

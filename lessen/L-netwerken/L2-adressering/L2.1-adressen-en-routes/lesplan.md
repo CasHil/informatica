@@ -74,7 +74,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 **Slide 4 tot en met 6, 8 minuten.** Noem tot slide 6 geen prefixlengte, netwerkdeel of subnet.
 
 1. **Slide 4, 3 minuten.** De school heeft 600 apparaten, maar drie getallen als begin geven er 256. Tweetallen bedenken twee oplossingen. Verwacht: drie netwerken (twee is niet genoeg: 512 adressen), of een begin van twee getallen (65 536 adressen). Vraag naar het nadeel en dan: "Kan het begin ook korter of langer zijn dan een heel getal?"
-2. **Slide 5, 5 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
+2. **Slide 5, 4 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
 3. Laat een leerling de regel zeggen: één bit naar links verdubbelt het aantal. Op slide 6 krijgt de streep de naam /22. Zeg dat de drie getallen uit E1.7 hetzelfde zijn als /24. Vraag op het wisbordje: "Is /22 het aantal adressen in het netwerk, ja of nee?" Goed: nee, 22 is het aantal bits (controle 1a).
 
 **Slide 8 en 10.** Bij slide 8 let de klas op 32 min n; laat iemand uitleggen hoe hij bij /20 aan 4 096 kwam. Bij slide 10 let de klas op de gele getallen, de verschillen. Zeg erbij dat de router een nieuwe kop verbinding zet (L1.2) als de bestemming geen buur is.
@@ -101,7 +101,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | 3 | 13 | Pakketje voor 10.4.7.2: welke router? | A (R3) | 3 | Slide 12 opnieuw met 10.4.200.9 |
 | 3b | 13 | Is 10.4.0.0/16 de standaardroute? (ja of nee) | Nee | 3 | Zeg: de standaardroute is 0.0.0.0/0, de regel die op alles past |
 | 4 | 14 | 3000 apparaten: welke lengte? | C (/20) | 1 | Tabel van /24 tot /19 op het bord |
-| 5 | 15 | Naar welke router gaat 10.4.9.1? | R3 | 3 | Opdracht 1d klassikaal |
+| 5 | 15 | Naar welke router gaat 10.40.8.1? | R2 | 3 | Opdracht 1d klassikaal |
 
 Wat foute antwoorden betekenen:
 
@@ -111,7 +111,7 @@ Wat foute antwoorden betekenen:
 - Moment 3: B (R2) neemt de eerste regel die past. C (R4) vergelijkt het derde getal niet. D (R5) kiest de standaardroute terwijl er een betere is.
 - Moment 3b, ja: denkt dat elke regel met een lange route de standaardroute is.
 - Moment 4: A (/19) past, maar is twee keer zo groot als nodig. B (/21, 2 048) en D (/22, 1 024) zijn te klein.
-- Moment 5: R4 vergelijkt het derde getal niet, R2 kiest de eerste die past, R1 kiest de standaardroute.
+- Moment 5: R3 of R4 leest 10.40 als 10.4. R1 kiest de standaardroute.
 
 **Slide 15, 5 minuten, opdracht 1.** De tabel van de school: /0 naar R1, 10.0.0.0/8 naar R2, 10.4.0.0/16 naar R3 en 10.4.8.0/24 naar R4. Doe 1a voor (10.4.8.200, R4, 1 minuut). De klas doet 1b in tweetallen (10.4.9.1, R3, 2 minuten) en 1c alleen (10.7.7.7, R2, 2 minuten). Vraag dan controle 5.
 

@@ -135,7 +135,7 @@ Het adres is `10.4.8.77/22`. Het derde getal is 8, in bits `00001000`.
 | 10.4.10.50 | |
 | 10.4.12.50 | |
 
-## Opdracht 6: kies de route met Python (extra)
+## Opdracht 6: kies de route met Python (thuis)
 
 Je hebt een computer met Python nodig. De module `ipaddress` zit in Python zelf.
 
@@ -146,7 +146,7 @@ import ipaddress
 
 netwerk = ipaddress.ip_network("10.4.8.0/22")
 print(netwerk.num_addresses)
-print(netwerk[0], netwerk[-1])
+print(netwerk[0], netwerk[1023])
 print(ipaddress.ip_address("10.4.10.200") in netwerk)
 print(ipaddress.ip_address("10.4.12.1") in netwerk)
 ```
@@ -192,7 +192,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Hoeveel getallen horen bij /24? Kijk in het kader boven opdracht 1.
 - **Opdracht 3, hint 2.** Vergelijk die getallen één voor één met het adres van de bestemming.
 - **Opdracht 4, hint 1.** Schrijf per bestemming eerst alle regels op die passen.
-- **Opdracht 4, hint 2.** Bij 172.16.5.4: past de /24? Vergelijk het derde getal.
+- **Opdracht 4, hint 2.** Schrijf bij 172.16.5.4 de regels onder het adres. Welke getallen moeten bij elke regel gelijk zijn?
+- **Opdracht 4, hint 3.** Bij b: past er nog een regel? Wat kan de router dan met het pakketje doen?
 - **Opdracht 5, hint 1.** 22 bits is twee hele getallen en nog een paar bits. Hoeveel?
 - **Opdracht 5, hint 2.** Bij b: maak de apparaatbits eerst allemaal 0, daarna allemaal 1.
 - **Opdracht 5, hint 3.** Bij c: vergelijk alleen de bits die bij het netwerkdeel horen.
