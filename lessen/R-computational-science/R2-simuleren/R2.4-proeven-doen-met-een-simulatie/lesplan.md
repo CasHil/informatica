@@ -41,7 +41,7 @@ De doelen komen pas op slide 5: de klas ziet eerst dat twee proeven van vijf run
 | 0:24 | De uitkomsten | 12 | Onthult de uitkomsten rij voor rij | Voorspelt elk getal |
 | 0:27 | Uitleg: de conclusie | 13 | De drie delen van een conclusie | Maakt samen de zin |
 | 0:29 | Controle van begrip | 14 | Welke conclusie mag je trekken? (controle 4) | Schrijft een letter op |
-| 0:30 | Begeleide inoefening | 15 | Ik doe, wij doen, jij doet: opdracht 1 (controle 5) | Schrijft een conclusie op het wisbordje |
+| 0:30 | Begeleide inoefening | 15 | Deelt werkblad uit, opdracht 1 (controle 5) | Schrijft een conclusie op het wisbordje |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelde | Werkblad opdracht 2 op de computer |
 | 0:46 | Afsluiting | 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -90,13 +90,7 @@ Zeg dan: "Dus je draait vaker. Maar hoe vaak? En wat doe je met al die runs?"
 
 **Slide 11, 5 minuten.** Het plan van een proef, één klik per regel. Dezelfde vijf regels gebruiken de leerlingen in R2.6.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de vraag, precies: hoeveel gevaccineerden voorkomen dat een epidemie op gang komt?" |
-| 2 | "Wat verander ik? Alleen het aantal gevaccineerden: 0, 20, 40, 60 en 80." |
-| 3 | "Wat blijft gelijk? Al het andere. Verander ik daar ook iets, dan weet ik niet waardoor het komt." |
-| 4 | "Wat meet ik? Het gemiddelde aantal ziek geweest en in hoeveel runs het op gang kwam." |
-| 5 | "Hoe vaak? Honderd runs per instelling. Met vijf was het te onrustig." |
+De zinnen per klik staan in de notities.
 
 Sluit af met: "Dit is mijn plan. Pas als het klopt, draai ik het programma."
 
@@ -132,7 +126,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen; doe anders eerst opdracht 1c samen.
 
-Iedereen maakt opdracht 2, vwo ook opdracht 3. Wie klaar is, begint aan opdracht 4 of 5. De eerste twee minuten werkt iedereen alleen.
+Iedereen maakt opdracht 2, vwo ook opdracht 3. Wie klaar is, begint aan opdracht 4 of 5. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -142,6 +136,7 @@ Iedereen maakt opdracht 2, vwo ook opdracht 3. Wie klaar is, begint aan opdracht
 | 4 | Hoeveel runs zijn genoeg? | huiswerk | huiswerk |
 | 5 | Een onderzoeksvraag met 400 runs | huiswerk | huiswerk |
 | 6 | Een regel zoeken (het basisgetal) | niet | huiswerk |
+| 7 | Wanneer is één run genoeg? | extra | extra |
 
 Huiswerk: havo ongeveer 25 minuten, vwo ongeveer 35 minuten. Wie niet kan draaien, maakt opdracht 2b en 2c met deze uitkomsten (contacten: gemiddelde / kleinste / grootste / op gang) en draait thuis: 1: 3,2 / 1 / 31 / 8; 2: 22,2 / 1 / 83 / 45; 3: 52,4 / 1 / 96 / 62; 4: 69,7 / 1 / 100 / 74; 5: 81,8 / 1 / 100 / 84.
 
@@ -151,7 +146,7 @@ Werk de eerste minuten met wie bij moment 4 of 5 fout zat aan opdracht 2a. Vraag
 
 **Slide 17, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
-1. Vijf runs geven 2,0. "Dus het werkt." Wat zeg je? (doel 1, antwoord te weinig runs: draai er ongeveer honderd en meld gemiddelde, kleinste en grootste uitkomst)
+1. Een proef van vijf runs geeft 2,0. Is dat genoeg? Leg uit. (doel 1, antwoord te weinig runs: draai er ongeveer honderd en meld gemiddelde, kleinste en grootste uitkomst)
 2. Je test de contacten. Wat houd je gelijk? (doel 2, antwoord alle andere instellingen en het aantal runs)
 3. Schrijf een conclusie: 20 gevaccineerd geeft gemiddeld 45,2 ziek geweest, 60 geeft 5,6 (100 runs). (doel 3, antwoord een zin met de drie delen)
 
@@ -182,7 +177,8 @@ Vooruitblik: "Volgende les bouw je een eigen model van iets uit een ander vak. D
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Het bestand `epidemie.py` in deze map, op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) vanaf 0:36. Een proef van 500 runs duurt minder dan een seconde.
+- Deel het werkblad pas uit op slide 15: het verklapt wat de klas eerst zelf ontdekt.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Het bestand `epidemie.py` in deze map, op de leeromgeving. Een computer per leerling met Python 3.11 of nieuwer (bijvoorbeeld Thonny) vanaf 0:36. Een proef van 500 runs duurt minder dan een seconde.
 - De getallen op de dia's komen uit dit programma: slide 3 en 4 uit `proef(40, n, seed=z)`, slide 6 uit `random.seed(3)` en honderd keer `een_run(0)`, slide 7, 9, 12 en 15 uit `proef(...)` met `seed=1`. Verander je `epidemie.py`, dan kunnen die getallen afwijken.
 - Het model is een sterke vereenvoudiging: geen leeftijden of groepen, en iedereen ontmoet iedereen even vaak. De getallen zeggen niets over echte ziektes.

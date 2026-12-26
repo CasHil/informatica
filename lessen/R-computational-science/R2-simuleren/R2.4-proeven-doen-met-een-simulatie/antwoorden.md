@@ -90,6 +90,10 @@ Bij 70 te vaak, bij 75 net niet, bij 80 ruim binnen de grens. 5% van 400 is 20 r
 
 **e.** (I) Eén reden is genoeg: de groep is klein (100), dus toeval telt zwaar mee; de regel gaat over het gemiddelde, niet over elke afzonderlijke uitbraak; "op gang" bij 10 zieken en de grens van 1 op de 20 runs zijn afspraken. Bij beide proeven ligt de gevonden grens boven die van de regel.
 
+## Opdracht 7 (extra)
+
+(I) Ja: een instelling waarbij toeval niets meer verandert. Bijvoorbeeld `proef(99, 100)`: iedereen behalve de eerste zieke is gevaccineerd. Of `proef(0, 100, kans=0)` of `proef(0, 100, contacten=0)`. Kleinste, grootste en gemiddelde zijn dan alle drie 1, met of zonder seed. Een goed antwoord legt uit dat niemand besmet kan raken, dus elke run is gelijk.
+
 ## De controlemomenten
 
 - **Slide 2 (ophaalvraag):** C. **Slide 3:** D (niemand; twee van zes proeven met 5 runs). **Slide 7 (moment 1):** nee. **Slide 8 (moment 2):** B. **Slide 10 (moment 3):** A (P en Q). **Slide 14 (moment 4):** C. **Slide 15 (moment 5):** zie opdracht 1b.

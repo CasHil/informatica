@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Sim
 layout: cover
 ---
 
-# Proeven doen met een simulatie
+# Experimenteren met een simulatie
 
-Hoe doe je een eerlijke proef met toeval?
+Wanneer mag je een simulatie geloven?
 
 <!--
 Les R2.4. Vorige les: R2.3 Klopt het model? Volgende les: R2.5 Practicum: je eigen model bouwen.
@@ -41,12 +41,11 @@ clicks: 1
 
 # Sam en Noor doen dezelfde proef van 5 runs
 
-Een proef is een aantal runs; de uitkomst is hun gemiddelde.
+40 van de 100 zijn gevaccineerd. Een proef: 5 runs, dan het gemiddelde.
 
-<div style="display: flex; gap: 60px; align-items: flex-end; margin: 14px 0 10px">
-<div><div class="les-bijschrift" style="margin: 0">Sam: 40 van de 100 gevaccineerd</div><div style="font-size: 110px; font-weight: 900; line-height: 1">27,6</div><div class="les-bijschrift" style="margin: 0">gemiddeld ziek geweest</div></div>
-<div><div class="les-bijschrift" style="margin: 0">Noor: precies dezelfde instellingen</div><div style="font-size: 110px; font-weight: 900; line-height: 1">1,2</div><div class="les-bijschrift" style="margin: 0">gemiddeld ziek geweest</div></div>
-</div>
+| | Sam | Noor |
+| --- | --- | --- |
+| gemiddeld ziek geweest | **27,6** | **1,2** |
 
 Wie heeft een fout gemaakt?
 
@@ -84,7 +83,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Samenvatten wat je meldt na honderd runs
+- Honderd runs in een paar getallen samenvatten
 - Een eerlijke proef met één verschil opzetten
 - Een conclusie met drie delen schrijven
 
@@ -118,7 +117,7 @@ Deze reeks is een_run(0), honderd keer, met random.seed(3). In R2.1 heette dat "
 # Eén functie doet de hele proef
 
 ```python
-gemiddelde, kleinste, grootste, op_gang = proef(0, 100)
+gemiddelde, kleinste, grootste, op_gang = proef(0, 100, seed=1)
 ```
 
 `69.65  1  100  74`
@@ -215,7 +214,7 @@ Daarna: "Dit blad is mijn plan. Pas als het klopt, draai ik het programma."
 clicks: 5
 ---
 
-# Wat verwacht je? Gevaccineerd en gemiddeld ziek geweest
+# Hoeveel zieken verwacht je bij meer gevaccineerden?
 
 <Voorspel :breed="70" :rijen="[
   { code: '0', uit: '69,7', bij: 'op gang in 74 van 100 runs' },
@@ -272,6 +271,8 @@ clicks: 1
 
 # Samen: wat leert deze proef over de kans?
 
+Pak je werkblad, opdracht 1.
+
 | kans | 0,05 | 0,10 | 0,15 | 0,20 | 0,30 |
 | --- | --- | --- | --- | --- | --- |
 | gemiddeld ziek geweest | 6,8 | 47,1 | 69,7 | 83,3 | 95,8 |
@@ -284,7 +285,7 @@ In dit model groeit het gemiddeld aantal ziek geweest van 6,8 naar 95,8 als de k
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Werkblad opdracht 1. Ik doe: is dit een eerlijke proef? (1a: alleen de kans verandert; de rest gelijk, 100 runs.) Wij doen: een conclusie met de drie delen op het bord. Jij doet: de conclusie voor de kleinste en de grootste kans, zelf op je wisbordje.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik deel nu pas het werkblad uit: het verklapt de ontdekkingen. Opdracht 1. Ik doe: is dit een eerlijke proef? (1a: alleen de kans verandert; de rest gelijk, 100 runs.) Wij doen: een conclusie met de drie delen op het bord. Jij doet: de conclusie voor de kleinste en de grootste kans, zelf op je wisbordje.
 CONTROLE 5: iedereen schrijft één zin op het wisbordje en houdt het bordje tegelijk omhoog. Ik loop langs en controleer drie dingen: "in dit model", getallen, voorwaarden. Na klik 1 laat ik de zin zien die ik zelf zou schrijven.
 Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel mensen ziek zijn geweest, niet hoe erg), geen getallen, geen voorwaarden. Heeft minder dan 80% het goed, dan doen we opdracht 1c samen.
 -->
@@ -293,16 +294,16 @@ Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel 
 
 # Doe nu zelf een proef met de contacten
 
-- Iedereen: opdracht 2, vwo ook opdracht 3
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Iedereen opdracht 2, vwo ook 3
+- Twee minuten alleen. Vast? Hint, buur
 - Klaar? Opdracht 4 of 5
+- Thuis: 4 en 5, vwo ook 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c samen en pas daarna de computer. Ze openen epidemie.py en typen de proef van opdracht 2 onderaan.
-Ik zeg de zes punten: wat (opdracht 2, vwo ook opdracht 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5).
+Ik zeg de zes punten: wat (opdracht 2, vwo ook opdracht 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5).
 Wie bij controle 4 of 5 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat dit een eerlijke proef is?" of "Wat is je volgende stap?".
 Tijd: ongeveer 3 minuten opstarten (bestand openen, draaien), 2 minuten proef draaien, 2 minuten tabel, 3 minuten conclusie. Wie geen computer heeft, werkt opdracht 1 en 2a tot en met 2c op papier met de uitkomsten uit het lesplan en begint thuis met de computer.
 Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huiswerk, voor vwo ook opdracht 6.
@@ -312,7 +313,7 @@ Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huis
 
 # Wat neem je mee uit deze les?
 
-1. Een proef van vijf runs geeft 2,0. Is dat genoeg?
+1. Een proef van vijf runs geeft 2,0. Is dat genoeg? Leg uit.
 2. Je test de contacten. Wat houd je gelijk?
 3. Schrijf een conclusie bij de getallen hieronder.
 
