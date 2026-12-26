@@ -11,7 +11,7 @@ Naam: ............................................  Klas: ..............
 >     return x * 2        # return geeft een waarde terug aan de aanroep
 >
 > print(dubbel(4) + 1)    # 4 is het argument. dubbel(4) wordt 8, dus hier staat print(8 + 1)
-
+>
 > getal = 10
 > print(dubbel(getal))    # 20: de 10 gaat in x. De namen mogen verschillen
 > ```
@@ -292,7 +292,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Vul eerst het getal in op de plek van `getal`. Wat komt er terug?
 - **Opdracht 1, hint 2.** Bij d blijven `a` en `b` staan. Hoe reken jij een gemiddelde uit?
 - **Opdracht 2, hint 1.** Kijk per programma of er ergens een `print` wordt uitgevoerd.
-- **Opdracht 2, hint 2.** Staat er geen `return`? Dan komt er `None` op de plek van de aanroep.
+- **Opdracht 2, hint 2.** Bij c: wat komt er in `antwoord`? Lees in het kader wat een functie zonder `return` teruggeeft.
 - **Opdracht 3, hint 1.** Welke twee waarden gaan erin, en welke som komt eruit?
 - **Opdracht 3, hint 2.** Begin met `def oppervlakte(lengte, breedte):`. De volgende regel begint met `return`.
 - **Opdracht 4, hint 1.** Welke twee gevallen zijn er bij a? Denk aan `if` en `else`.

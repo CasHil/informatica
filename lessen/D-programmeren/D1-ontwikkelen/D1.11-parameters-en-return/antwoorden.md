@@ -67,7 +67,7 @@ De functie print 10. Er staat geen `return`, dus op de plek van de aanroep komt 
 
 **e.** (T1) Eerst `10` en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`.
 
-**f.** (T2) In `antwoord` zit `None`, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
+**f.** (T2) In `antwoord` zit `None`, en bij `None` kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
 
 Veelgemaakte fouten: bij a `10` (de leerling denkt dat `return` ook iets laat zien), bij c twee keer `10` (de leerling denkt dat wat geprint is, ook teruggegeven wordt).
 

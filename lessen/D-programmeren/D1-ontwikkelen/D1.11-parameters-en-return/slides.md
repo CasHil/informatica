@@ -285,7 +285,7 @@ UITLEG stap 4 en CONTROLE 4 (0:25 tot 0:27). Eerst voorspellen op het wisbordje,
 Goed is C. Bijna niemand kiest dit, en dat is de bedoeling: dit is de verrassing van stap 4.
 Wie B kiest, denkt dat wat geprint is ook in het vakje resultaat terechtkomt. Dat is de misconceptie waar deze stap om draait.
 Wie A kiest, denkt dat het vakje leeg blijft en dat print dan niets laat zien.
-None is het woord van Python voor "niets". Ik ga niet in discussie, de volgende slide laat het zien.
+None is het woord van Python voor "er is geen waarde". Ik ga niet in discussie, de volgende slide laat het zien.
 -->
 
 ---
@@ -307,7 +307,7 @@ UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: print en return zijn twee versch
 Klik 1: "Rechts van de `=` staat `groet("Sam")`. Eerst de functie."
 Klik 2: "Wat gaat erin? Sam, in het vakje `naam`."
 Klik 3: "De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma."
-Klik 4: "Wat komt er terug? Kijk naar de pijl: niets. Er staat geen `return`, dus zet Python `None` op de plek van de aanroep. `None` betekent niets."
+Klik 4: "Wat komt er terug? Kijk naar de pijl: niets. Er staat geen `return`, dus zet Python `None` op de plek van de aanroep. `None` betekent: er is geen waarde."
 Klik 5: "In `resultaat` zit dus `None`, en dat laat de laatste regel zien."
 Vraag: "En als er print(resultaat + 1) stond?" Een foutmelding: met None kun je niet rekenen.
 De klas let op waar de uitvoer heen gaat en wat er op de pijl terug staat. Een leerling verklaart waarom resultaat None is.
@@ -351,7 +351,8 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf kl
 # Nu jij: werk verder op het werkblad
 
 - Havo: 2, 3a-c. Vwo: 4 en 5
-- Twee minuten alleen. Vast? Buur, ik
+- De eerste twee minuten werk je alleen
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
 
 Thuis havo: 3d, 3e en 6. Thuis vwo: 3, 6 en de rest van 5.
@@ -360,7 +361,7 @@ Thuis havo: 3d, 3e en 6. Thuis vwo: 3, 6 en de rest van 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
