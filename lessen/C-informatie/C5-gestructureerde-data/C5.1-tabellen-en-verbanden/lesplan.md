@@ -1,4 +1,4 @@
-# Lesplan C5.1: Tabellen en hun verbanden
+# Lesplan C5.1: Databases: tabellen en hun verbanden
 
 Sam verhuist naar Bunnik en de docent van wiskunde wisselt. In één grote cijferlijst moet je daarvoor veertien regels aanpassen, en als je er één vergeet klopt de lijst niet meer. Met drie tabellen zijn het er twee. De leerlingen ontdekken hoe een nummer in de ene tabel naar een rij in de andere wijst, en zoeken zo uit wie welk cijfer haalde, en voor welk vak.
 
@@ -10,9 +10,9 @@ Sam verhuist naar Bunnik en de docent van wiskunde wisselt. In één grote cijfe
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.6 Compressie (andere lessenreeks); in dit domein bouwt de les voort op C3.2 Representaties vergelijken |
-| **Volgende les** | C5.2 Vragen stellen met SELECT en WHERE |
-| **Voorkennis** | lijst van dictionaries, index en sleutel, `for` over een lijst (D1.13, D1.14, D1.16, D1.17); gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2) |
+| **Vorige les** | C4.6 Compressie: bestanden kleiner maken (andere lessenreeks); in dit domein bouwt de les voort op C3.2 De beste vorm voor je gegevens kiezen |
+| **Volgende les** | C5.2 SQL: gegevens opzoeken met SELECT en WHERE |
+| **Voorkennis** | lijst van dictionaries, index en sleutel, `for` over een lijst (D1.13, D1.14, D1.16, D1.17: lijsten en dictionaries); gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2: representaties) |
 
 Vandaag lezen de leerlingen alleen; een zoekopdracht (SQL) komt pas in C5.2. Gebruik de woorden **tabel**, **rij**, **kolom**, **cel**, **primaire sleutel** en **verwijzing**. Zeg "regel" bij de grote lijst van opdracht 1, en "rij" alleen bij een tabel. De officiële term "refererende sleutel" noem je één keer, maar toets je niet.
 
@@ -68,16 +68,16 @@ Vraag daarna, mondeling: "Je zet in een dictionary twee keer dezelfde sleutel. W
 | 2 | 11 | De primaire sleutel maakt elke rij anders | Samengestelde sleutels |
 | 3 | 13 | Een verwijzing wijst naar een rij in een andere tabel | Opzoeken met één opdracht (JOIN) |
 
-**Slides 4 tot 7, 9 minuten.** Zeg tot slide 9 niets over "tabel", "sleutel" of "verwijzing".
+**Slides 4 tot 7, 9 minuten.** Zeg tot slide 9 niets over "primaire sleutel" of "verwijzing". Het woord tabel mag.
 
-1. Slide 4: deel het werkblad uit. Werkblad opdracht 1a in tweetallen: "Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?"
+1. Slide 4: deel alleen het blad met opdracht 1 uit. Werkblad opdracht 1a in tweetallen: "Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?"
 2. Slide 5: klik 1 toont de vier regels van Sam, klik 2 de tien regels van docent Smit. Samen 14. Vraag: "Wat gebeurt er als je er één vergeet?" Laat een leerling zeggen dat de lijst zichzelf dan tegenspreekt.
 3. Slide 6: dezelfde school in drie lijsten. Sam en Wiskunde staan er nog maar één keer in. Vraag in tweetallen: "Hoe weet je dan welk cijfer bij wie hoort?"
 4. Slide 7: een leerling zegt de ontdekking in eigen woorden: een nummer wijst naar de juiste rij.
 
 Helpende vragen: "Wat staat hier steeds opnieuw?" en "Wat zou je in plaats daarvan in de cijferlijst zetten?"
 
-Op slide 9 zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn.
+Op slide 9 deel je de rest van het werkblad uit. Daar zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn.
 
 ## Voordoen (hardop denken)
 
@@ -119,15 +119,17 @@ Doel 2 controleer je in werkblad opdracht 1c en in het exit-ticket, want de rede
 
 **Slide 16, 12 minuten, op papier.** Begin pas als moment 4 en 5 goed gingen. Anders doe je eerst cijfer 6 en 13 klassikaal.
 
-De slide zegt het al: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 3, 4a tot en met 4c, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 (computer nodig). Wat niet af is, is huiswerk.
+De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 (computer nodig, behalve 6d).
+
+Huiswerk, ongeveer 10 minuten, zonder computer: havo 4d, vwo 5c. Ook wat in de les niet af kwam, hoort erbij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Eén grote lijst aanpassen | samen (slide 4 en 5) | samen (slide 4 en 5) |
 | 2 | Een cijfer opzoeken | samen | samen |
-| 3 | Zelf opzoeken | in de les | in de les |
+| 3 | Zelf opzoeken | in de les | b en c in de les, a vervalt |
 | 4 | Een bibliotheek ontwerpen | a tot en met c in de les, d huiswerk | a tot en met c in de les |
-| 5 | Wat gaat er mis? | overslaan | a en b in de les, c huiswerk |
+| 5 | Wat gaat er mis? | overslaan | a en b in de les, c huiswerk, d extra |
 | 6 | Opzoeken met Python | extra | extra |
 
 Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat de nummers kloppen?" of "Wat is je volgende stap?".
@@ -148,7 +150,7 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 3 en 4: een bibliotheek ontwerpen met drie tabellen, primaire sleutels en verwijzingen.
-- **Vwo:** daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 voor.
+- **Vwo:** daarnaast opdracht 5: hoeveel rijen je aanpast, wat er mis is met een verwijzing naar een verwijderde rij, en waarom een sleutel uniek is en een verwijzing niet. Dat bereidt H1.6 (sleutels en regels in een database) voor.
 - **Sneller klaar:** opdracht 6, opzoeken met Python.
 - **Meer steun nodig:** opdracht 2 en 3a nog een keer met het kader ernaast; bij opdracht 4 alleen a en b.
 
@@ -166,8 +168,8 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. In de les is geen computer nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print opdracht 1 op een eigen blad, dan verklappen de drie tabellen niets.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. In de les is geen computer nodig.
 - Voor opdracht 6: `schooldb.sql` (de schooldatabase in SQLite: `leerlingen` 8 rijen, `vakken` 4 rijen, `cijfers` 24 rijen) en `schooldata.py` (leest een tabel als lijst van dictionaries), allebei bij de bestanden van deze les. Er staan geen echte leerlingen in.
 - Op de slides staat een deel van de cijfertabel (8 van de 24 rijen); de hele tabel staat op het werkblad.
 - Wie later met een programma in de browser wil werken: sqliteonline.com of de gratis app DB Browser for SQLite (bron: DB Browser for SQLite (sqlitebrowser.org); SQLite Online (sqliteonline.com), https://sqlitebrowser.org/, geraadpleegd 2026-12-08). Controleer vooraf of ze op de schoolcomputers werken; niets in deze les hangt ervan af.

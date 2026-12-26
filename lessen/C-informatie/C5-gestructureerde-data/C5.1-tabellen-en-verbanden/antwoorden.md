@@ -1,4 +1,4 @@
-# Antwoorden C5.1: Tabellen en hun verbanden
+# Antwoorden C5.1: Databases: tabellen en hun verbanden
 
 Alles is nagerekend met Python 3 (`sqlite3` en `schooldata.py`) op `schooldb.sql`.
 
@@ -58,6 +58,8 @@ Veelgemaakte fouten: de titel of naam als primaire sleutel kiezen (kan dubbel vo
 
 **c.** (I) In leden moet de sleutel elk lid precies één keer aanwijzen. In uitleningen is lid_id geen sleutel maar een verwijzing: één lid mag meerdere boeken lenen, dus dezelfde waarde komt vaker voor. De primaire sleutel van uitleningen is uitlening_id.
 
+**d.** (I) In uitleningen staat alleen een boek_id. Je weet niet welk van de drie exemplaren is uitgeleend. Oplossing: een tabel `exemplaren` met exemplaar_id en boek_id. Een uitlening wijst dan naar een exemplaar_id in plaats van een boek_id.
+
 ## Opdracht 6 (extra)
 
 **a.** (T1) Uitvoer:
@@ -103,6 +105,8 @@ Noor haalde een 9.0 voor Engels
 ```
 
 Dit is wat een database later in één keer voor je doet (JOIN, in een andere les).
+
+**d.** (I) `leerling_id`, `vak_id` en `datum` samen: elke combinatie komt in deze tabel één keer voor. `leerling_id` en `vak_id` samen is niet genoeg, want Sam heeft twee cijfers voor Wiskunde. Het gaat mis als een leerling op één dag twee cijfers voor hetzelfde vak krijgt, bijvoorbeeld een toets en een herkansing.
 
 ## Exit-ticket
 
