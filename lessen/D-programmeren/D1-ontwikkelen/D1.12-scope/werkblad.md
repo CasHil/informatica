@@ -58,7 +58,7 @@ print(score)
 > - Bij elke aanroep krijgt een functie een **eigen kader** met vakjes. Als de functie klaar is, verdwijnt het kader.
 > - Een vakje in zo'n kader heet een **lokale variabele**. Ook een parameter is een lokale variabele.
 > - Het **hoofdprogramma** zijn de regels die niet in een `def` staan. Een vakje daarvan heet een **globale variabele**.
-> - Een functie krijgt haar gegevens **via de parameters** en geeft haar uitkomst terug **met return**.
+> - Een functie krijgt gegevens **via de parameters** en geeft de uitkomst terug **met return**. Zo zie je al aan de aanroep wat de functie gebruikt.
 >
 > ```python
 > def verhoog(x):             # x is lokaal: een vakje in het kader van verhoog
@@ -199,7 +199,7 @@ Doe deze opdracht op de computer.
 
 ..............................................................................
 
-**b.** Op welke regel staat de fout? ..........
+**b.** Welke regel noemt de foutmelding? ..........
 
 **c.** De functie heeft `totaal` toch uitgerekend. Leg uit waarom regel 5 er niet bij kan.
 
@@ -233,7 +233,7 @@ print(punten)
 
 **c.** Na de aanroep moet `punten` echt 10 zijn. Herschrijf het programma: de functie krijgt `punten` en `bonus` als parameters en geeft de nieuwe punten terug. De functie print zelf niets.
 
-**d.** Kijk naar de aanroep in je nieuwe programma. Wat kun je daaraan zien, wat je aan `geef_bonus()` niet kon zien?
+**d.** Vergelijk je nieuwe aanroep met `geef_bonus()`. Welke vakjes gebruikt de functie, en waar blijft de uitkomst? Bij welke aanroep kun je dat zien?
 
 ..............................................................................
 
@@ -253,7 +253,7 @@ print(teller)
 
 ..............................................................................
 
-**f.** (vwo) Leg de foutmelding uit met deze regel: een toekenning in een functie maakt altijd een eigen vakje.
+**f.** (vwo) Leg de foutmelding uit met deze regel: staat er in een functie `naam = ...`, dan is dat een eigen vakje van de functie.
 
 ..............................................................................
 
@@ -303,6 +303,10 @@ aftellen(3)
 ..............................................................................
 
 **g.** Teken de stapel kaders van `aftellen` op het moment dat die het hoogst is. Zet in elk kader de waarde van `n`.
+
+..............................................................................
+
+**h.** Zet in `aftellen` de regel `print(n)` onder de regel `aftellen(n - 1)`. Voorspel wat er op het scherm komt en leg het uit met je stapel kaders.
 
 ## Opdracht 7: twee keer dezelfde naam
 

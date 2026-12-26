@@ -221,6 +221,7 @@ Verbinding: de code links en de kaders rechts zijn twee weergaven van dezelfde t
 Na klik 4 staan er twee vakjes met dezelfde naam op het scherm. Dat is het hele idee: twee vakjes, twee plekken.
 Na klik 6: daarom gaf het tweede programma een NameError. Het vakje totaal zat in een kader dat al weg was.
 Woorden: een vakje in het kader is lokaal, een vakje van het hoofdprogramma is globaal.
+Had je opdracht 1 helemaal goed? Zoek dan nu uit: hoe pas je programma c aan, zodat er 11 komt? Er mag geen print in de functie.
 -->
 
 ---
@@ -344,7 +345,7 @@ print(tel_op(10))
 <!--
 UITLEG stap 3 en CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Dit is een echte voorspelvraag: de regel van net zegt het niet.
 Goed is A. De functie zoekt bonus eerst in zijn eigen kader. Daar zit hij niet. Dan kijkt Python bij het hoofdprogramma, en daar zit hij wel.
-Wie D kiest, past de regel van net consequent toe: goed gedacht, maar kijken naar buiten mag. Andersom niet: het hoofdprogramma kan niet in een kader kijken, want dat is al weg.
+Wie B kiest, denkt dat een onbekende naam nul is. Wie D kiest, past de regel van net consequent toe: goed gedacht, maar kijken naar buiten mag. Andersom niet: het hoofdprogramma kan niet in een kader kijken, want dat is al weg.
 Het werkt dus. Is het ook verstandig? Dat komt op de volgende slide.
 -->
 
@@ -352,7 +353,7 @@ Het werkt dus. Is het ook verstandig? Dat komt op de volgende slide.
 clicks: 1
 ---
 
-# Een functie kan buiten lezen, maar niet veranderen
+# Buiten lezen kan, maar = maakt een eigen vakje
 
 <div class="cols-2">
 <div>
@@ -374,7 +375,7 @@ print(punten)
 0
 ```
 
-Een toekenning in een functie maakt altijd een eigen vakje.
+De regel punten = 10 maakt een nieuw vakje in het kader van scoor.
 
 </div>
 </div>
@@ -384,6 +385,7 @@ UITLEG stap 3 (0:27 tot 0:29). Eén nieuw idee: lezen van een globale variabele 
 Eerst voorspellen: "Wat print dit?" Hardop, dan klikken: 0. De klas let op het vakje dat bij de toekenning in de functie ontstaat; een leerling verklaart waarom punten 0 blijft. Dit is hetzelfde als het programma met leeftijd.
 Python heeft een woord om dit toch te doen: global. Dat gebruiken wij niet. Een functie die stiekem vakjes van het hoofdprogramma verandert, is niet te vertrouwen: je ziet aan de aanroep niet wat hij doet.
 Ook het kijken naar buiten van de vorige slide vermijd ik. Aan tel_op(10) zie je niet dat de uitkomst van bonus afhangt. Beter: tel_op(10, bonus).
+Vraagt iemand of dit altijd zo is: "Voor een regel naam = ... wel. Bij lijsten komt er volgende les iets bij."
 -->
 
 ---
@@ -393,9 +395,10 @@ Ook het kijken naar buiten van de vorige slide vermijd ik. Aan tel_op(10) zie je
 - Erin: via de parameters
 - Eruit: via return
 - Eigen vakjes verdwijnen na de aanroep
+- Aan de aanroep zie je dan wat de functie gebruikt
 
 <!--
-UITLEG, samenvatting (0:29 tot 0:30). De drie stappen in drie regels. Dit staat ook op het werkblad, in het kader bij opdracht 2.
+UITLEG, samenvatting (0:29 tot 0:30). De drie stappen, en waarom je zo werkt. Dit staat ook op het werkblad, in het kader bij opdracht 2.
 Dit is de reden dat functies zo bruikbaar zijn: je hoeft alleen te weten wat erin gaat en wat eruit komt. Welke vakjes de functie onderweg gebruikt, gaat de rest van het programma niet aan.
 -->
 
@@ -429,7 +432,8 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met kaders. Pas 
 - Havo: 3, 4. Vwo: bord, dan 4, 6
 - Twee minuten alleen. Vast? Buur, ik
 - Klaar? Begin aan opdracht 7
-- Thuis havo: 5a-d, 7. Vwo: 5, 7
+
+Thuis havo: 5a-d en 7. Thuis vwo: 5 en de rest van 6.
 
 <Timer :minuten="10" />
 
@@ -440,7 +444,7 @@ Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a. Tijdens h
 Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 4 en 6.
 Opdracht 3 en 6 zijn op papier, opdracht 4 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis bij opdracht 4: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
-Huiswerk: opdracht 5 en 7, voor havo zonder 5e tot en met 5g (ongeveer 25 minuten), voor vwo helemaal (ongeveer 30 minuten).
+Huiswerk: opdracht 5 en 7, voor havo zonder 5e tot en met 5g (ongeveer 25 minuten). Vwo maakt opdracht 5 en de rest van 6 (ongeveer 25 minuten); 7 is voor vwo extra.
 -->
 
 ---
@@ -478,7 +482,7 @@ const stappenC = [
 <GeheugenSpoor :code="codeC" :stappen="stappenC" :diepte="2" />
 
 <!--
-ZELFSTANDIG WERKEN, instructie voor vwo (0:36 tot 0:39). Alleen voor de vwo-groep bij het bord, havo werkt door. De klok van de vorige slide houd ik zelf in de gaten.
+ZELFSTANDIG WERKEN, instructie voor vwo (0:36 tot 0:39). Alleen voor de vwo-groep bij het bord, havo werkt door. Schrijf eerst op het bord: havo 3 en 4, tot 0:46. De klok van de vorige slide houd ik zelf in de gaten.
 Eén nieuw idee: als een functie een andere functie aanroept, komt er een kader bovenop. De kaders vormen een stapel: wat er als laatste bij kwam, gaat er als eerste weer af.
 Klik 6 is de klik waar het om gaat: twee bladwijzers, twee kaders. Klik 7 en 8: twee vakjes x met een verschillende waarde.
 Voor klik 10: "Naar welke bladwijzer ga ik terug?" De laatste.

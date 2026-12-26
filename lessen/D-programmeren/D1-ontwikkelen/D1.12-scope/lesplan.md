@@ -61,7 +61,7 @@ Vraag daarna mondeling, uit S.1 (het raadsel van de boer met wolf, geit en kool)
 | 0 | 3 tot 6 | Wat een functie met haar variabelen doet, merk je buiten niet, en buiten kun je er niet bij | De woorden lokaal, globaal en kader |
 | 1 | 8 | Een functie krijgt bij elke aanroep een eigen kader met vakjes; het kader verdwijnt als de functie klaar is | Parameters |
 | 2 | 10 | Een parameter is ook een vakje in het kader: de waarde gaat erin, en de enige weg terug is `return` | Functies die functies aanroepen (vwo, slide 17) |
-| 3 | 12 en 13 | Naar buiten kijken kan, maar een toekenning in een functie maakt altijd een eigen vakje | `global` (alleen noemen); `UnboundLocalError` (vwo, opdracht 5) |
+| 3 | 12 en 13 | Naar buiten kijken kan, maar een regel `naam = ...` in een functie maakt een eigen vakje | `global` (alleen noemen); `UnboundLocalError` (vwo, opdracht 5) |
 
 Slide 14 vat de drie stappen samen. Niet in deze les: lijsten als argument (komt bij de lijsten) en recursie (D1.28; vwo ziet in opdracht 6 één voorbeeld).
 
@@ -91,7 +91,7 @@ De zinnen per klik staan in de notities.
 
 Zeg na klik 9: "Zonder `return` en zonder `score =` was de 11 met het kader verdwenen. Een functie krijgt wat ze nodig heeft via haar parameters, en geeft haar uitkomst terug met `return`."
 
-**Slide 13, 2 minuten.** Na slide 12 (naar buiten kijken kan) het omgekeerde. De klas voorspelt hardop wat `print(punten)` laat zien; dan de klik: 0. Zeg: "Er staat een `=` in de functie. Een toekenning in een functie maakt altijd een eigen vakje, ook als er buiten al een vakje met die naam is."
+**Slide 13, 2 minuten.** Na slide 12 (naar buiten kijken kan) het omgekeerde. De klas voorspelt hardop wat `print(punten)` laat zien; dan de klik: 0. Zeg: "Er staat een `=` in de functie. Een regel `naam = ...` in een functie maakt een eigen vakje, ook als er buiten al een vakje met die naam is."
 
 Zeg over `global`: "Python heeft een woord om dit toch te doen: `global`. Wij gebruiken het niet. Aan de aanroep zie je dan niet meer wat de functie verandert." Zeg ook: "Aan `tel_op(10)` zie je niet dat de uitkomst van `bonus` afhangt. Beter is `tel_op(10, bonus)`."
 
@@ -114,14 +114,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | De functie gebruikt `bonus` uit het hoofdprogramma: wat wordt er geprint? | A (15) | 3 | Slide 13 legt het direct uit; moment 4 controleert opnieuw |
 | 4 | 15 | Werkblad 2c: de uitvoer | 4 8 | 1 en 3 | 2c samen op het bord met kaders |
 
-Doel 2 controleer je in opdracht 4, waar je bij iedereen op het scherm meekijkt, en in het exit-ticket. Wat een fout antwoord betekent:
-
-- Moment 1, B (rood): er is volgens de leerling maar één vakje `kleur`. Terug naar slide 8, klik 4.
-- Moment 1b, ja: de leerling noemt elk vakje met dezelfde naam globaal, of denkt dat alles uit het hoofdprogramma komt.
-- Moment 2, A (1 2 3): het vakje `teller` blijft volgens de leerling bestaan tussen de aanroepen. Dit moet deze vraag vangen.
-- Moment 2b, ja: de leerling denkt dat het kader tot de volgende aanroep blijft bestaan.
-- Moment 3, D (een foutmelding): de leerling past de regel van stap 1 te streng toe. Goed gedacht; zeg dat erbij. Naar buiten kijken kan, van buiten naar binnen niet. B (10): een onbekende naam is volgens de leerling nul.
-- Moment 4, `8 16`: de functie verandert volgens de leerling het globale `getal`. `4 16`: de uitkomst van regel 6 blijft volgens de leerling ergens bewaard.
+Doel 2 controleer je in opdracht 4, waar je bij iedereen op het scherm meekijkt, en in het exit-ticket.
 
 **Slide 15, 6 minuten: werkblad opdracht 2.** Links het hoofdprogramma, rechts het kader van de functie.
 
@@ -143,10 +136,12 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo komt eerst drie minuten
 | 4 | vastzetting | Een `NameError` herstellen met `return` en een toekenning | in de les | in de les |
 | 5a tot d | verdieping | Een functie die globale vakjes leest herschrijven met parameters | huiswerk | huiswerk |
 | 5e tot g | verdieping | `UnboundLocalError` uitleggen en oplossen zonder `global` | overslaan | huiswerk |
-| 6 | verdieping | Een stapel kaders tekenen; vooruitblik op recursie | overslaan | in de les, f en g thuis als het niet af is |
-| 7 | vastzetting | Twee keer dezelfde naam in twee functies | huiswerk | huiswerk |
+| 6 | verdieping | Een stapel kaders tekenen; vooruitblik op recursie | overslaan | in de les, f tot en met h thuis als het niet af is |
+| 7 | vastzetting | Twee keer dezelfde naam in twee functies | huiswerk | extra |
 
-Huiswerk havo: opdracht 5a tot en met 5d en opdracht 7, ongeveer 25 minuten. Huiswerk vwo: opdracht 5 en 7, ongeveer 30 minuten. Opdracht 7g is extra. Zonder computer thuis beredeneert de leerling opdracht 5 op papier en test hem de volgende les.
+Dit moet in de les af. Havo: opdracht 3a tot en met 3c en 4a tot en met 4d. Vwo: opdracht 4a tot en met 4d, 6a en 6b.
+
+Huiswerk havo: opdracht 5a tot en met 5d en opdracht 7, ongeveer 25 minuten. Huiswerk vwo: opdracht 5 en de rest van 6, ongeveer 25 minuten. Opdracht 7g is extra. Zonder computer thuis beredeneert de leerling opdracht 5 op papier en test hem de volgende les.
 
 Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3a. Loop na de vwo-instructie eerst langs wie twijfelde. Vraag bij opdracht 3 en 4 "Hoe controleer je dat?" en bij 6 "Wat is je volgende stap?". Veel gezien bij opdracht 4: wel `return totaal`, maar de waarde niet opvangen bij de aanroep, zodat de `NameError` blijft (daar gaat 4e over). Zet iemand `print` in de functie, wijs dan op de opdracht: de functie print niet zelf.
 

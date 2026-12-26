@@ -151,6 +151,8 @@ Dit print `1`. Met `global teller` als eerste regel van de functie werkt het oor
 
 **g.** (T2) Op het hoogste punt liggen er vier kaders van `aftellen` op de stapel, met in `n` de waarden 3, 2, 1 en 0. Het bovenste (met 0) print niets, want `0 > 0` is niet waar. Daarna verdwijnen de kaders een voor een, van boven naar beneden. Een functie die zichzelf aanroept heet recursief; dat komt terug in D1.28.
 
+**h.** (I) Op het scherm komt `1`, `2`, `3`, onder elkaar. Elke aanroep wacht met printen tot de aanroep erboven klaar is. Het bovenste kader met een print is dat met `n` 1, dus die print eerst.
+
 ## Opdracht 7
 
 **a.** (T1) `NameError: name 'naam' is not defined`, op de laatste regel.
