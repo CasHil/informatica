@@ -12,7 +12,7 @@ layout: cover
 Een bedrijf weet iets over jou. Wat kun jij eisen?
 
 <!--
-Les F3.2. Vorige les: F3.1 (wat weten ze van jou?). Volgende les: F3.3 (gemak tegen vrijheid).
+Les F3.2. Vorige les: F3.1 (wat apps en websites over jou weten). Volgende les: F3.3 (privacy of gemak, een dilemma).
 Klaarleggen: wisbordjes en stiften, werkblad F3.2 (één per leerling), exit-tickets.
 Geen computer nodig.
 -->
@@ -351,7 +351,7 @@ layout: end
 
 # Mag de school je gezicht scannen?
 
-Volgende les: gemak tegen vrijheid
+Volgende les: privacy of gemak
 
 <!--
 AFSLUITING (0:49). Vooruitblik op F3.3: een dilemma. Wat de wet toestaat is niet altijd wat je wilt. Jullie wegen gemak tegen vrijheid.
