@@ -70,7 +70,7 @@ Bij 3d zeggen veel leerlingen "8 rijen". Fenna heeft geen cijfers, dus er is gee
 
 ## Opdracht 4
 
-**a.** (T1) De voorspellingen uit 3a tot en met 3d kloppen met de resultaten hierboven.
+**a.** (T1) Eigen antwoord. Goed is: de leerling vergelijkt met de resultaten hierboven en noemt wat hij verkeerd las.
 
 **b.** (I)
 
@@ -180,6 +180,19 @@ print(aantallen)
 Uitvoer: `{1: 2, 2: 1, 3: 1}`.
 
 **c.** (I) De `if cijfer["cijfer"] < 5.5` is de `WHERE`. De dictionary die per `vak_id` telt is de `GROUP BY` met `COUNT(*)`.
+
+**d.** (I) Met alleen `cijfers` kan het niet: vak 4 komt in die tabel niet voor. Lees ook de tabel `vakken`, geef elk vak eerst 0 en tel daarna.
+
+```python
+aantallen = {}
+for vak in lees_tabel("vakken"):
+    aantallen[vak["vak_id"]] = 0
+for cijfer in cijfers:
+    aantallen[cijfer["vak_id"]] += 1
+print(aantallen)
+```
+
+Uitvoer: `{1: 10, 2: 6, 3: 8, 4: 0}`. Typ je `4` er zelf bij, dan werkt het ook, maar niet meer als er een vak bij komt.
 
 ## Exit-ticket
 

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde da
 layout: cover
 ---
 
-# Hoeveel cijfers heeft elk vak?
+# SQL: sorteren, tellen en groeperen
 
-Sorteren, tellen en groeperen
+Hoeveel cijfers heeft elk vak?
 
 <!--
 Les C5.3. Vorige les: C5.2 (SELECT en WHERE). Volgende les: C5.4 (JOIN).
@@ -46,7 +46,7 @@ build: lines
 
 # Hoeveel cijfers heeft elk vak?
 
-Tel het op je werkblad. Bedenk een slimme manier.
+Tel in tweetallen, op je werkblad. Bedenk een slimme manier.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad opdracht 1: de tabel cijfers staat op het werkblad (24 rijen, kolom vak_id). Vier vakken: 1, 2, 3 en 4.
@@ -59,7 +59,7 @@ Goed: vak 1: 10, vak 2: 6, vak 3: 8, vak 4: 0 (Biologie heeft nog geen cijfers).
 clicks: 3
 ---
 
-# Eerst bij elkaar zetten, dan tellen
+# Hoe telt de computer dit?
 
 <script setup lang="ts">
 import { cijfers } from './schooldata'
@@ -103,9 +103,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Sorteren: ORDER BY schrijven, volgorde voorspellen
-- Tellen: COUNT(*) schrijven, uitkomst noemen
-- Groeperen: aantal resultaatrijen voorspellen
+- Sorteren met ORDER BY en de volgorde voorspellen
+- De rijen tellen met COUNT(*)
+- Per groep tellen met GROUP BY
 
 </Stagger>
 
@@ -294,7 +294,7 @@ const stappen = [
 <!--
 VOORDOEN, hardop denken (0:24 tot 0:29). De openingsvraag van de les, nu als zoekopdracht: hoeveel cijfers heeft elk vak, het vak met de meeste bovenaan? Eén klik per denkstap.
 Klik 1: "Eerst de tabel: de cijfers staan in cijfers. FROM cijfers."
-Klik 2: "Ik wil per vak tellen, dus per vak één groep: GROUP BY vak_id."
+Klik 2: "Ik wil per vak tellen, dus per vak één groep: GROUP BY vak_id. Zie je de kleuren van de hopen van daarnet?"
 Klik 3: "Wat wil ik zien? Het vak en hoeveel cijfers: vak_id en COUNT(*). Ik geef de telling een naam: aantal." Drie resultaatrijen.
 Klik 4: "Het vak met de meeste bovenaan: ORDER BY aantal DESC. Ik mag sorteren op de naam die ik net met AS gaf."
 Klik 5: "Stel dat ik alleen de cijfers na 31 oktober wil tellen. Die eis kiest rijen, dus: WHERE datum > '2026-10-31'. WHERE staat vóór GROUP BY: eerst de rijen kiezen, dan groeperen." Resultaat: vak 1 heeft 4, vak 3 heeft 2; vak 2 verdwijnt omdat het geen november-cijfers heeft.
@@ -331,7 +331,9 @@ Ik laat een leerling het woord ORDER BY woonplaats uitleggen: alfabetisch, dus B
 clicks: 1
 ---
 
-# Nu jij: voornamen uit 4H, van Z naar A
+# Schrijf de zoekopdracht op je wisbordje
+
+De voornamen uit 4H, van Z naar A.
 
 <script setup lang="ts">
 import { leerlingen } from './schooldata'
@@ -355,15 +357,19 @@ Heeft minder dan 80% het goed, doe dan nog één vraag samen: "De cijfers van va
 # Nu jij: werk alleen verder op het werkblad
 
 - Iedereen: opdracht 3, dan 4 (computer)
-- Daarna havo: 5a en 5b / vwo: 6a en 6b
+- Daarna havo: 5a, 5b. Vwo: 6a, 6b
 - Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik. Klaar: opdracht 7
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 7.
+
+Thuis havo: 5c tot en met 5e en 7a. Thuis vwo: 6c tot en met 6e en 7.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "De cijfers van vak 3, het hoogste bovenaan" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
+De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
 Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
 Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
@@ -375,7 +381,7 @@ Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de ba
 # Laat zien wat je meeneemt
 
 1. Wat geeft `SELECT COUNT(*) FROM cijfers WHERE vak_id = 3;`?
-2. Schrijf: alle voornamen, van Z naar A.
+2. Schrijf de zoekopdracht: alle voornamen, van Z naar A.
 3. Hoeveel rijen geeft deze zoekopdracht, en wat staat erin?
 
 ```sql
