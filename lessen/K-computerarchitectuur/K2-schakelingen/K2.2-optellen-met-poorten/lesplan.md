@@ -82,14 +82,7 @@ Vraag daarna mondeling: "Wat geeft A OR B als A = 1 en B = 1?" Goed is 1. Dat he
 
 **Slide 11, 7 minuten.** Laat de klas voor elke klik som en `Ouit` voorspellen. `Oin` is de overdracht die van rechts binnenkomt, `Ouit` gaat naar links.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin met een halve opteller voor A en B. 1 plus 1 is 10: som 0, overdracht 1. Die overdracht bewaar ik." |
-| 1 | "De tweede halve opteller telt die som op bij `Oin`. `Oin` is 0, dus er verandert niets." |
-| 2 | "Nu kan er op twee plekken een overdracht ontstaan. Is er één 1, dan moet `Ouit` 1 zijn. Dus een OR. Er komt 10 uit." |
-| 3 | "`Oin` wordt 1. 1 plus 1 plus 1 is drie, binair 11. De tweede halve opteller maakt van som 0 en `Oin` 1 de som 1." |
-| 4 | "1 plus 0 plus 1 is 10. Nu komt de overdracht uit de tweede halve opteller. Daarom de OR." |
-| 5 | "0 plus 0 plus 1 is 01. Nergens een overdracht." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 3: "Kunnen beide halve optellers tegelijk een overdracht maken?" Laat dat open; vwo-opdracht 5 gaat erover.
 
@@ -115,7 +108,7 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
-1. Jij doet rij 2 (0 + 0 + 1) op het bord: eerst x en e, dan f, som en Ouit.
+1. Deel het werkblad uit. Ik doe rij 2 (0 + 0 + 1) op het bord: eerst x en e, dan f, som en Ouit.
 2. Samen rij 4 (0 + 1 + 1): "Wat is de volgende draad?"
 3. Iedereen doet rij 6 en 8 alleen. De controle uit het kader helpt: tel de enen.
 4. Klik na ongeveer 4 minuten de uitkomsten van rij 2, 4 en 8. Rij 6 klik je niet: die is moment 5.
@@ -136,9 +129,9 @@ De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 
 | 4b | synthese | De volledige opteller in Python | extra | huiswerk |
 | 4c | verdieping | Poorten tellen voor 8 en 32 bits | extra | huiswerk |
 | 5 | verdieping | Kunnen e en f allebei 1 zijn? | extra | in de les |
-| 6 | synthese | Drie bits optellen | extra | extra |
+| 6 | synthese | Zeven stemmen tellen met optellers | extra | extra |
 
-Huiswerk: havo ongeveer 5 minuten (2c), vwo ongeveer 17 minuten (2c, 4b en 4c). Opdracht 4b vraagt een computer met Python.
+Huiswerk: havo ongeveer 5 minuten (2c), vwo ongeveer 17 minuten (2c, 4b en 4c). Opdracht 4b vraagt een computer met Python. Zonder computer: alleen de puntjes invullen.
 
 Wie bij moment 5 onder de balk zat, doet eerst met jou rij 1, 3, 5 en 7 van opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
 
@@ -173,7 +166,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13, niet eerder: het kader verklapt XOR.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4b (mag thuis).
 - Slide 8 en 11 tekenen de poorten in dezelfde vorm als K2.1, met de naam erin. Een draad met een 1 is dik en donker, een draad met een 0 dun en lichtpaars.
