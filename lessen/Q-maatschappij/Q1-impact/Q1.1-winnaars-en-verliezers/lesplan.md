@@ -1,4 +1,4 @@
-# Lesplan Q1.1: Elke techniek heeft winnaars en verliezers
+# Lesplan Q1.1: Wie wint en wie verliest bij nieuwe techniek?
 
 Tien automobilisten staan elke ochtend in de file. Eén van hen krijgt een app die de snelste route zoekt, en is er in een kwartier. Dan krijgt de volgende hem ook, en de volgende. De klas ziet wat dat doet met de reistijd, en met de rustige woonstraat waar niemand om een app vroeg. De leerlingen zoeken daarna bij een andere techniek wie er wint, wie er verliest en hoe dat komt.
 
@@ -11,10 +11,10 @@ Tien automobilisten staan elke ochtend in de file. Eén van hen krijgt een app d
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen: dit is de eerste les van keuzethema Q (de kern is klaar; F2 en F3 zijn de directe voorkennis) |
-| **Volgende les** | Q1.2 Werk, economie en automatisering |
+| **Volgende les** | Q1.2 Automatisering: wat gebeurt er met ons werk? |
 | **Voorkennis** | belanghebbende en waarde in een dilemma ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)); wat de techniek kan tegenover wat mensen ervan vinden of maken ([F2.1](../../../F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md), [F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)) |
 
-**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben F2 en F3 gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die Q1.2 tot en met Q1.4 gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4.
+**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben de lessen over contact (F2) en privacy (F3) gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die de lessen over werk, nieuws en voorspellen (Q1.2 tot en met Q1.4) gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4.
 
 ## Leerdoelen
 
@@ -38,7 +38,7 @@ De doelen komen op slide 8, nadat de klas zelf heeft gezien dat de bewoners van 
 | 0:20 | Uitleg en controle 3 | 13 en 14 | De keten, wisbordvraag | Zegt de volgende schakel, schrijft een letter op |
 | 0:24 | Voordoen | 15 | Denkt hardop bij FlitsMarkt | Zegt de vragen mee |
 | 0:28 | Begeleide inoefening, controle 4 | 16 | De deelstep | Opdracht 2, schrijft een verliezer op |
-| 0:33 | Zelfstandig werken | 17 | Loopt rond | Havo opdracht 3 en 4, vwo 4 en 5 |
+| 0:33 | Zelfstandig werken | 17 | Loopt rond | Havo opdracht 3 en 4, vwo 4 en 5a tot en met c |
 | 0:45 | Afsluiting | 18 | Exit-ticket | Vult het briefje in |
 | 0:49 | Vooruitblik | 19 | Eén zin over Q1.2 | Luistert |
 
@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 15: 4 minuten, en
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** "Hoe heet iemand die iets wint of inlevert?" Bordjes tegelijk omhoog.
+**Slide 2, 2 minuten.** "Hoe heet iemand die door iets wint of verliest?" Bordjes tegelijk omhoog.
 
 - Goed: D, een belanghebbende.
 - A (een leverancier): noemt een voorbeeld uit F3.3, niet het woord. Zeg: "De leverancier is één belanghebbende, naast de school en de leerling."
@@ -82,42 +82,36 @@ Zeg erbij: "Dit is een eenvoudig model. Het laat zien wat er kan gebeuren, niet 
 
 **Slide 15, 4 minuten.** FlitsMarkt bezorgt boodschappen binnen tien minuten. Stel steeds dezelfde vier vragen, in dezelfde volgorde. Vanaf klik 3 zegt de klas de vraag voor je klikt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wie gebruikt het? Mensen die geen zin hebben in de winkel. Ze winnen tijd. Daarvoor is FlitsMarkt gemaakt: het bedoelde effect." |
-| 2 | "Nu de vraag die ik niet mag vergeten: wie gebruikt het niet, maar merkt het wel? De kleine winkel verliest klanten. Voetgangers krijgen meer fietsen op de stoep. Zij hebben niet gekozen." |
-| 3 | "Wat was niet de bedoeling? Bezorgers krijgen tien minuten. Dat geeft haast. Niemand bij FlitsMarkt wil ongelukken, dus dit is een neveneffect." |
-| 4 | "De keten: tien minuten beloven, dus haast, dus racen over de stoep. Zo verklaar ik het effect: ik ga terug van het gevolg naar de oorzaak." |
-
-Slotzin: "Of dit in het echt zo gaat, kun je onderzoeken. Het gaat nu om de vier vragen."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Wie is verliezer van de routeapp? | C (bewoners van de woonstraat) | 1 | Slide 9 opnieuw; vraag bij elke groep: "Gebruikt hij het, en wat merkt hij ervan?" |
+| 1 | 10 | Drones brengen pakjes. Wie verliest zonder mee te doen? | C (buren die het gezoem horen) | 1 | Slide 9 opnieuw; vraag bij elke groep: "Gebruikt hij het, en wat merkt hij ervan?" |
 | 1b | 10 | Een bestuurder komt met de app sneller aan. Is hij een verliezer? (ja of nee) | Nee | 1 | Vraag: "Wat levert hij in?" Niets, hij wint tijd |
-| 2 | 12 | Welk effect was niet de bedoeling? | A (drukke woonstraten) | 2 | Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect) |
+| 2 | 12 | Oordoppen dempen lawaai. Wat was niet de bedoeling? | A (je hoort de fietsbel niet) | 2 | Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect) |
 | 2b | 12 | Een bestuurder komt met de routeapp sneller aan. Is dat een neveneffect? (ja of nee) | Nee | 2 | Vraag: "Waarvoor is de app gemaakt?" Dat is het bedoelde effect |
-| 3 | 14 | Meer auto's in de woonstraat. Wat volgt? | B (bewoners vinden het onveiliger) | 3 | Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik |
-| 3b | 14 | "Meer auto's. Minder geld bij de gemeente. Meer fietsen." Is dat een keten? (ja of nee) | Nee | 3 | Vraag: "Volgt dit uit het vorige?" Er staat geen "dus" tussen |
-| 4 | 16 | Noem één verliezer die niet op de deelstep rijdt | Voetgangers, mensen met een rolstoel, de gemeente | 1 | Maak opdracht 2a samen af met de vier vragen |
+| 3 | 14 | Welke zin is een keten? | B (meer auto's, dus meer lawaai, dus bewoners slapen slechter) | 3 | Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik |
+| 4 | 16 | Noem één verliezer die niet op de deelstep rijdt | Voetgangers, mensen met een rolstoel, de gemeente | 1 | Nieuw voorbeeld: een zelfscankassa. Wie merkt het, maar scant niets? |
 
 Wat een fout antwoord betekent:
 
-- Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect. Moment 3b, ja: hij ziet een lijstje als een keten.
-- Moment 1, A: denkt dat winnaar en gebruiker hetzelfde zijn. B: kijkt alleen naar de reistijd. D: ziet geen kosten buiten de tijd. Vraag: "Wie hoort de auto's?"
-- Moment 2, B, C of D: noemt een bedoeld effect. Vraag: "Waarvoor is de app gemaakt?"
-- Moment 3, A: een gevolg uit een andere keten (geld). C: een oplossing in plaats van een gevolg. D: draait de richting om. Vraag: "Volgt het uit de vorige schakel?"
+- Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect.
+- Moment 1, A of B: noemt wie meedoet. D: ziet alleen de snelle bezorging. Vraag: "Wie hoort de drones?"
+- Moment 2, B, C of D: noemt een bedoeld effect. Vraag: "Waarvoor zijn de oordoppen gemaakt?"
+- Moment 3, A: ziet een lijstje als een keten. C: ziet één reden met "want" als keten. D: let alleen op het woord "dus". Vraag: "Volgt het uit de vorige schakel?"
 - Moment 4, "de gebruiker" of "het bedrijf": noemt wie de step gebruikt of aanbiedt. Vraag: "Rijdt die persoon op de step?"
 
 **Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor met de vier vragen van slide 15. Laat de leerlingen 2b in tweetallen maken (1,5 minuut). Sluit af met controle 4.
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2a klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6."
+**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de zelfscankassa van moment 4 met de vier vragen. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -126,6 +120,7 @@ Wat een fout antwoord betekent:
 | 5a tot en met c | Rekenen aan het model | extra | in de les | 6 minuten |
 | 5d | De aannames van het model | extra | huiswerk | 4 minuten |
 | 6 | Zelf een techniek kiezen | huiswerk | huiswerk | 10 minuten |
+| 7 (extra) | Een grens voor de woonstraat | wie klaar is | wie klaar is | 8 minuten |
 
 Wie bij moment 3 of 4 twijfelde, begint met jou aan opdracht 4. Vraag bij het rondlopen: "Hoe weet je dat schakel 3 uit schakel 2 volgt?" Geef opmerkingen over de aanpak, geen cijfer.
 
@@ -149,7 +144,7 @@ Na de les: vraag 1 goed … % (alleen gebruikers genoemd … %), vraag 2 goed �
 
 - **Havo:** groepen noemen, bedoeld effect en neveneffect scheiden en een keten schrijven (opdracht 3 en 4). Geen rekenwerk.
 - **Vwo:** opdracht 5: reistijden uitrekenen, laten zien dat het bij zes apps stopt, en benoemen wat het model niet meetelt en welke aannames kunnen afwijken.
-- **Sneller klaar:** opdracht 6 alvast beginnen.
+- **Sneller klaar:** opdracht 7, over een grens voor de woonstraat.
 - **Meer steun nodig:** opdracht 2a nog een keer samen, met de vier vragen uit het kader op het werkblad.
 
 ## Misconcepties
@@ -164,6 +159,6 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - **Achtergrond, alleen als de klas ernaar vraagt:** navigatie-apps sturen in het echt verkeer door woonwijken (bron: Rijkswaterstaat, factsheet Beïnvloeden navigatiesystemen bij wegwerkzaamheden, https://www.rijkswaterstaat.nl/zakelijk/openbaar-bestuur/toolbox-slim-reizen/factsheets/beinvloeden-navigatiesystemen-bij-wegwerkzaamheden, geraadpleegd 2026-12-07). Noem een plaats of jaar alleen als je een recent bericht of gemeentelijk stuk hebt.

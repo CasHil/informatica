@@ -1,4 +1,4 @@
-# Lesplan Q1.2: Werk, economie en automatisering
+# Lesplan Q1.2: Automatisering: wat gebeurt er met ons werk?
 
 Noor werkt 36 uur in een supermarkt, en er komen zelfscankassa's. Is ze haar baan kwijt? De leerlingen halen haar week uit elkaar en zien dat een baan uit veel verschillende taken bestaat. Sommige neemt een machine over, andere niet. Ze berekenen welk deel verdwijnt en bedenken wat er met die uren gebeurt. Ook snappen ze waarom kranten zulke verschillende cijfers noemen.
 
@@ -10,11 +10,11 @@ Noor werkt 36 uur in een supermarkt, en er komen zelfscankassa's. Is ze haar baa
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q1.1 Elke techniek heeft winnaars en verliezers |
-| **Volgende les** | Q1.3 Nieuws, bubbels en democratie |
+| **Vorige les** | Q1.1 Wie wint en wie verliest bij nieuwe techniek? |
+| **Volgende les** | Q1.3 Nieuws, filterbubbels en democratie |
 | **Voorkennis** | winnaar en verliezer (ook onder niet-gebruikers) en neveneffect uit [Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md); wat de techniek kan tegenover wat mensen ervan maken ([F2.1](../../../F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md)); procenten en delen uit de onderbouw |
 
-**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 en op kan en vinden uit F2.1. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod.
+**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 (de routeapp) en op kan en vinden uit F2.1 (de les over contact). Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod.
 
 ## Leerdoelen
 
@@ -83,13 +83,7 @@ Zeg erbij: "Dit model is eenvoudig. Een echte winkel kiest zelf hoeveel uur toez
 
 **Slide 14, 4 minuten.** Acht beroepen met het deel van de uren dat een programma kan overnemen. Beslis steeds eerst wanneer een beroep "in gevaar" is, en tel dan. De klas let op welke balken geel zijn en zegt het getal voor je klikt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Acht balken. Ik tel nog niet. Eerst beslis ik wanneer een beroep 'in gevaar' is." |
-| 1 | "Drempel 30%: in gevaar als minstens 30% van de uren kan. Gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%." |
-| 2 | "Drempel 50%. De bezorger valt af: drie van acht, 37,5%." |
-| 3 | "Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%." |
-| 4 | "Of ik tel niet de beroepen maar de uren. Alle balken opgeteld is 270, gedeeld door 8 is 33,75: ongeveer 34%." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Dezelfde gegevens, vier antwoorden. Geen van de vier is fout: ze beantwoorden vier verschillende vragen." Laat een leerling dat in eigen woorden zeggen. Zeg erbij dat dit voorbeeldgetallen zijn, geen onderzoek.
 
@@ -97,30 +91,32 @@ Slotzin: "Dezelfde gegevens, vier antwoorden. Geen van de vier is fout: ze beant
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Hoeveel procent van Noors uren neemt de kassa over? | C (28%) | 1 | Slide 9 opnieuw met andere getallen: 6 van 24 uur is 25% |
+| 1 | 10 | Kok, 30 uur, 10 uur snijden. Een machine neemt 6 uur over. Welk deel? | C (20%) | 1 | Slide 9 opnieuw met andere getallen: 12 van 40 uur is 30% |
 | 1b | 10 | Een collega helpt Noor met schappen vullen. Is dat automatisering? (ja of nee) | Nee | 1 | Vraag: "Doet een machine of programma het werk?" |
 | 1c | 10 | De kassa neemt 10 van de 12 scanuren over. Is het deel van de uren dan 10 van 12? (ja of nee) | Nee | 1 | Zeg: onderaan staan alle 36 uren van de baan, niet de 12 van één taak |
 | 2 | 12 | Noor zet 10 uur lang online bestellingen klaar. Welke uitkomst? | A (andere taken) | 2 | Slide 11 opnieuw, bij elke rij een zin over Noor |
 | 3 | 15 | "De helft van de banen verdwijnt." Wat vraag je eerst? | D (wat telt als verdwijnen?) | 3 | Slide 14, klik 1 tot en met 3: "Wat telde hier als in gevaar?" |
 | 3b | 15 | De drempel is 50%. Een beroep waarvan 40% van de uren kan, is in gevaar. Klopt dat? (ja of nee) | Nee | 3 | Vraag: "Is 40% minstens 50%?" De drempel is een ondergrens |
-| 4 | 16 | Welk deel van de uren neemt de uitleenpaal over? | 22% | 1 | Opdracht 2 nog eens klassikaal; maak het zelfstandig werken korter |
+| 4 | 16 | Welk deel van de uren neemt de uitleenpaal over? | 22% | 1 | Een tuinman werkt 40 uur, een robot neemt 10 uur maaien over (25%); maak het zelfstandig werken korter |
 
 Wat een fout antwoord betekent:
 
 - Moment 1b, ja: de leerling ziet elke hulp als automatisering. Moment 1c, ja: hij deelt door de uren van één taak in plaats van de hele baan.
-- Moment 1, A (10%): schrijft het aantal uren als procent. B (33%): rekent 12 van 36, de hele taak in plaats van wat de kassa overneemt. D (83%): deelt verkeerd (10 van 12). Vraag: "Welk getal staat bovenaan, welk onderaan?"
+- Moment 1, A (6%): schrijft het aantal uren als procent. B (33%): rekent 10 van 30, de hele taak in plaats van wat de machine overneemt. D (80%): rekent het deel dat overblijft. Vraag: "Welk getal staat bovenaan, welk onderaan?"
 - Moment 2, B: ziet alleen wat de kassa overneemt. C: verwart meer werk met groei van de winkel. D: denkt dat een baan niet kan veranderen zonder te verdwijnen.
 - Moment 3b, ja: de leerling ziet de drempel als een bovengrens.
 - Moment 3, A of B: een vraag naar de bron of de tijd; nuttig, maar de eerste vraag gaat over hoe er geteld is. C: vraagt wie het leest, niet wat het betekent.
 - Moment 4, 28%: gebruikt het getal van Noor. 10: uren in plaats van procenten. 78%: neemt de rest in plaats van het overgenomen deel.
 
-**Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor met de drie stappen uit het kader: 10 min 2 is 8 uur. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4).
+**Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor: 10 min 2 is 8 uur. Reken het percentage niet voor, dat is 2c. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4).
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2c klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6."
+**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de tuinman van moment 4. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -129,6 +125,7 @@ Wat een fout antwoord betekent:
 | 5a en b | Productiviteit en de uitkomst voor twee medewerkers | extra | in de les | 5 minuten |
 | 5c | Is "netto geen banen verloren" te toetsen? | extra | huiswerk | 5 minuten |
 | 6 | Een baan bij jou thuis | huiswerk | huiswerk | 10 minuten |
+| 7 (extra) | Getallen bedenken bij drempel en gemiddelde | wie klaar is | wie klaar is | 8 minuten |
 
 Wie bij moment 3 of 4 twijfelde, begint met jou aan opdracht 4a. Vraag bij het rondlopen: "Hoe controleer je dat?" Vraag vwo ook: "Wie kiest wat er met de vrije uren gebeurt?"
 
@@ -152,7 +149,7 @@ Na de les: vraag 1 goed … % (75%, het deel van de taak … %), vraag 2 goed �
 
 - **Havo:** het deel van de uren uitrekenen, de drie uitkomsten met winnaars en verliezers, en narekenen hoe de drempel het percentage verandert (opdracht 3 en 4).
 - **Vwo:** opdracht 5: productiviteit uitrekenen, zeggen wie de uitkomst kiest, en een politieke uitspraak toetsbaar maken. Dat bereidt het redeneren over effecten in Q1.4 voor.
-- **Sneller klaar:** opdracht 6 alvast beginnen.
+- **Sneller klaar:** opdracht 7, spelen met drempel en gemiddelde.
 - **Meer steun nodig:** opdracht 2c nog een keer samen, met de drie stappen uit het kader.
 
 ## Misconcepties
@@ -171,7 +168,7 @@ Na de les: vraag 1 goed … % (75%, het deel van de taak … %), vraag 2 goed �
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3.
 - Wisbordjes, briefjes voor het exit-ticket, bord voor het turven, een rekenmachine per leerling.
 - Alle getallen op de slides en het werkblad zijn voorbeeldgetallen, behalve de twee percentages op slide 13.
 - **Bronnen voor slide 13** (bron: Frey en Osborne, Technological Forecasting and Social Change 114 (2017), pp. 254–280, https://doi.org/10.1016/j.techfore.2016.08.019; Arntz, Gregory en Zierahn, OECD Working Paper 189 (2016), https://doi.org/10.1787/5jlz9h56dvq7-en; geraadpleegd 2026-12-07): een onderzoek van Carl Benedikt Frey en Michael Osborne, "The future of employment" (2013, later gepubliceerd in Technological Forecasting and Social Change), dat voor de Verenigde Staten op ongeveer 47% van de banen met een hoge kans op automatisering kwam; en een studie van Melanie Arntz, Terry Gregory en Ulrich Zierahn voor de OECD (2016), die uitging van taken binnen banen en voor 21 OECD-landen op gemiddeld ongeveer 9% kwam. Zeg "ongeveer": Frey en Osborne tellen een kans boven 0,7 als hoog risico; Arntz, Gregory en Zierahn tellen een kans boven 70% als hoog automatiseerbaar. De les werkt ook als je ze weglaat: de acht beroepen op slide 14 dragen het idee. Zet geen onderzoeker neer als fout: de onderzoeken beantwoorden een andere vraag.

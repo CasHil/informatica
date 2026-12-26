@@ -52,7 +52,7 @@ const kol = computed(() => (smal.value ? 196 : 290))
 </template>
 
 <style>
-.tl { display: flex; flex-direction: column; gap: 10px; }
+.tl { display: flex; flex-direction: column; gap: 10px; padding-top: 16px; }
 .tl-grafiek { position: relative; display: flex; flex-direction: column; gap: 6px; }
 .tl-rij { display: grid; grid-template-columns: 280px 1fr; gap: 10px; align-items: center; }
 .tl-naam { font-size: 20px; font-weight: 700; color: var(--c-forest); }

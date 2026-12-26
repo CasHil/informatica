@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q1.2 Werk, economie en automatisering"
+title: "Q1.2 Automatisering: wat gebeurt er met ons werk?"
 info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed, subdomein Q1 Maatschappelijke invloed.
 layout: cover
 ---
 
-# Werk en automatisering
+# Automatisering: wat gebeurt er met ons werk?
 
-Wat neemt een machine over?
+Een machine doet jouw werk. Ben je dan je baan kwijt?
 
 <!--
-Les Q1.2. Vorige les: Q1.1 (winnaars en verliezers, bedoeld effect en neveneffect, keten). Volgende les: Q1.3 (nieuws, bubbels en democratie).
+Les Q1.2. Vorige les: Q1.1 (winnaars en verliezers, bedoeld effect en neveneffect, keten). Volgende les: Q1.3 (nieuws, filterbubbels en democratie).
 Klaarleggen: wisbordjes en stiften, werkblad Q1.2 (één per leerling), exit-tickets.
 Geen computer nodig. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13.
 -->
@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat is een neveneffect?
 
-Uit de vorige les. Schrijf de letter op je wisbordje.
+Uit de vorige les.
 
 <Keuze :opties="['Waarvoor de techniek is gemaakt', 'Een gevolg dat niet de bedoeling was', 'Een effect bij de gebruikers', 'Een effect dat slecht is']" :goed="1" />
 
@@ -60,6 +60,8 @@ Ik zeg nog niets over banen die verdwijnen.
 | Schoonmaken | 3 |
 | Klachten en retouren | 3 |
 
+Schrijf J (helemaal), D (deels) of N (nee) bij opdracht 1a.
+
 <!--
 ONTDEKKEN (0:04 tot 0:06). Werkblad opdracht 1a: de leerlingen werken alleen, 1,5 minuut. Per taak kiezen ze J (kan al helemaal), D (deels) of N (nee). Ze overleggen niet.
 Daarna turf ik twee taken op het bord: scannen en klachten. Verwacht: scannen J of D, klachten N of D. Ik zeg niet wie gelijk heeft: "Een taak is één ding dat je doet. Een baan is meer dan één taak."
@@ -73,6 +75,8 @@ Daarna turf ik twee taken op het bord: scannen en klachten. Verwacht: scannen J 
 - B. 10 uur
 - C. 12 uur
 - D. 36 uur
+
+Schrijf je letter op je wisbordje en bij opdracht 1b.
 
 <!--
 ONTDEKKEN (0:06 tot 0:07). Voorspellen vóór kijken. Iedereen schrijft een letter op het wisbordje (werkblad 1b) en houdt het bordje omhoog. Ik tel op het bord, ik zeg niets.
@@ -115,9 +119,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: het deel van de uren
-- Onderscheiden: drie uitkomsten voor vrije uren
-- Uitleggen: waarom percentages verschillen
+- Berekenen welk deel een machine overneemt
+- Zeggen wat er met vrije uren gebeurt
+- Uitleggen waarom percentages over banen verschillen
 
 </Stagger>
 
@@ -160,18 +164,19 @@ Wat er niet bij komt: de euro's en wat een uur kost.
 clicks: 1
 ---
 
-# Hoeveel procent van Noors uren neemt de kassa over?
+# Welk deel van de uren neemt de machine over?
 
-Schrijf de letter op je wisbordje.
+Een kok werkt 30 uur, waarvan 10 uur snijden. Een machine neemt 6 uur snijden over.
 
-<Keuze :opties="['10%', '33%', '28%', '83%']" :goed="2" />
+<Keuze :opties="['6%', '33%', '20%', '80%']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed: C (10 van 36 is ongeveer 28%).
-Wie A kiest, noemt het aantal uren als procent. Wie B kiest, rekent 12 van 36 (de uren van de hele taak, niet wat overgenomen werd). Wie D kiest, deelt andersom (30 van 36, of 10 van 12).
+Goed: C (6 van 30 is 20%).
+Wie A kiest, noemt het aantal uren als procent. Wie B kiest, rekent 10 van 30 (de uren van de hele taak, niet wat overgenomen wordt). Wie D kiest, rekent het deel dat overblijft: 24 van 30.
 Bij een fout antwoord vraag ik: "Welk getal staat bovenaan, welk onderaan?" De overgenomen uren staan bovenaan, alle uren onderaan.
-Heeft minder dan 80% het goed, dan doe ik slide 9 opnieuw met een ander getal: 6 uur van 24 is 25%.
+Alleen als minder dan 80% het goed had, mondeling, ja of nee: "Een collega helpt Noor met schappen vullen. Is dat automatisering?" (nee) En: "De kassa neemt 10 van de 12 scanuren over. Is het deel van Noors uren dan 10 van 12?" (nee, 10 van 36)
+Heeft minder dan 80% het goed, dan doe ik slide 9 opnieuw met een ander getal: 12 uur van 40 is 30%.
 -->
 
 ---
@@ -201,7 +206,7 @@ clicks: 3
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: wat er met de vrijgekomen uren gebeurt, is een keuze van mensen, niet van de machine. Er zijn drie uitkomsten, elk met winnaars en verliezers (Q1.1). Eerst vraag ik: "Wat kan de winkel met 10 uur doen?" De klas noemt drie dingen.
 Klik 1: minder uren. De winkel betaalt 10 uur minder, Noor werkt 26 uur. Klik 2: andere taken. Noor zet online bestellingen klaar en helpt klanten. Ze wint als ze mag bijleren en verliest als dat niet mag. Klik 3: groei. Door de lagere kosten opent de winkel een tweede vestiging of blijft langer open. Klanten winnen; kleine winkels in de buurt kunnen verliezen.
 Ik zeg: de machine kan 10 uur overnemen, maar wat daarna gebeurt, kiezen de winkel en de samenleving (kan en vinden). Het kan ook een mengvorm zijn: een beetje van alle drie.
-Wat er niet bij komt: wat de overheid hieraan doet (belasting, bijscholing): een vraag voor het exit-ticket.
+Wat er niet bij komt: wat de overheid hieraan doet (belasting, bijscholing): dat komt bij opdracht 6 (vwo).
 -->
 
 ---
@@ -209,8 +214,6 @@ clicks: 1
 ---
 
 # Noor zet 10 uur lang online bestellingen klaar. Welke uitkomst?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Andere taken', 'Minder uren', 'Groei', 'Geen effect']" :goed="0" />
 
@@ -235,11 +238,11 @@ clicks: 3
 
 </div>
 
-<div v-click="3" class="les-bijschrift" style="font-size: 26px; color: var(--c-ink); margin-top: 24px">
+<v-click at="3">
 
-Hoe kan dat? Wat telt als "in gevaar"?
+Hoe kan dat? Wat telt als "in gevaar"? Overleg met je buur.
 
-</div>
+</v-click>
 
 <style>
 .on { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 10px; }
@@ -280,14 +283,13 @@ clicks: 1
 
 # "De helft van de banen verdwijnt." Wat vraag je eerst?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Welke krant schrijft het?', 'Hoe oud is het bericht?', 'Wie leest het?', 'Wat telt als verdwijnen?']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:27 tot 0:28), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: D. De andere drie vragen kunnen later nuttig zijn, maar ze zeggen niets over hoe het getal is gemaakt.
 Wie A kiest, stelt een bronvraag: nuttig, maar de eerste vraag gaat over de telwijze. Wie B kiest, kijkt naar de tijd. Dat is ook een goede vraag (voor wanneer geldt het?), maar hij gaat niet over wat het getal betekent. Wie C kiest, vraagt naar bereik, niet naar inhoud.
+Alleen als minder dan 80% het goed had, mondeling: "De drempel is 50%. Is een beroep met 40% dan in gevaar?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 14 nog eens, klik 1 tot en met 3, met de vraag "Wat telde hier als in gevaar?"
 -->
 
@@ -297,19 +299,19 @@ clicks: 1
 
 # Samen: een bibliotheek met uitleenpalen
 
-Uitleen aan de balie neemt een uitleenpaal over: van 10 naar 2 uur. De baan heeft 36 uur. Welk deel neemt de paal over?
+Werkblad opdracht 2. Een uitleenpaal neemt werk aan de balie over: van 10 naar 2 uur. De baan heeft 36 uur. Schrijf op je wisbordje welk deel de paal overneemt.
 
-<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+<v-click>
 
 8 van 36 uur is ongeveer 22%.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:33), doel 1 en 2. Werkblad opdracht 2. De taken staan op het werkblad: uitleen aan de balie 10 uur, boeken terugzetten 8, klanten helpen zoeken 8, activiteiten organiseren 6, bestellen 4 (samen 36).
-Ik doe 2a voor met de drie stappen van slide 9: de overgenomen uren (10 min 2 is 8), alle uren (36), delen. Wij doen 2b in tweetallen (1 minuut): welke uitkomst kies je als bibliotheekdirecteur, en wie verliest? Jij doet 2c: je schrijft het deel als procent op je wisbordje. Daarna klik ik.
+Ik doe 2a voor: 10 min 2 is 8 uur. Het percentage reken ik niet voor, dat is 2c. Wij doen 2b in tweetallen (1 minuut): welke uitkomst kies je als bibliotheekdirecteur, en wie verliest? Jij doet 2c: je schrijft het deel als procent op je wisbordje. Daarna klik ik.
 Goed: 22% (8 : 36 = 0,222...). Fouten: 28% (bij 10 uur, het getal van Noor), 10 (de uren niet als procent), 56% of 78% (andersom gedeeld of overgenomen en rest verwisseld).
-Heeft minder dan 80% het goed, dan doe ik 2a nog een keer klassikaal en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed, dan reken ik met de klas een nieuw geval: "Een tuinman werkt 40 uur. Een robot neemt 10 uur maaien over." Dat is 25%. Daarna kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -317,21 +319,17 @@ Heeft minder dan 80% het goed, dan doe ik 2a nog een keer klassikaal en kort ik 
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4, 5a, 5b
+- Vwo: opdracht 4, 5a en 5b
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Dan maak je opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Maak opdracht 7. Thuis havo: 6. Thuis vwo: 5c en 6.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4a.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, reken dan eerst klassikaal de tuinman van controle 4.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4a.
 Havo: opdracht 3 (4 minuten), opdracht 4 (6 minuten). Vwo: opdracht 4 (5 minuten), opdracht 5a en 5b (5 minuten). Opstarten en materiaal pakken kost 2 minuten. Reken niet meer in. Opdracht 5c en 6 zijn huiswerk.
 Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?" Bij vwo vraag ik: "Wie maakt de keuze voor de vrije uren, en wat zou je willen meten?"
 -->
@@ -340,9 +338,11 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aa
 
 # Wat neem je mee uit deze les?
 
-1. Het deel van de uren van een baan
-2. De drie uitkomsten voor vrije uren
-3. Een vraag bij "banen verdwijnen"
+Een bakker werkt 40 uur, waarvan 8 uur bestellen. Een app neemt 6 uur over. Schrijf op je briefje, met je naam.
+
+1. Welk deel van alle uren neemt de app over?
+2. Noem de drie uitkomsten. Bij één: wie wint, wie verliest?
+3. "Een kwart van de banen verdwijnt." Wat vraag je eerst?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Een bakker werkt 40 uur: brood bakken 20, verkopen 12, bestellen 8. Een bestel-app neemt 6 van de 8 uur bestellen over. Welk deel van de uren neemt de app over? (doel 1) 2 Noem de drie uitkomsten voor de vrije 6 uur, en bij één een winnaar en een verliezer. (doel 2) 3 Een bericht zegt: "Een kwart van alle banen verdwijnt." Welke vraag stel je eerst? (doel 3)
@@ -356,7 +356,7 @@ layout: end
 
 # Wie bepaalt wat nieuws is?
 
-Volgende les: nieuws, bubbels en democratie
+Volgende les: nieuws, filterbubbels en democratie
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op Q1.3: tot nu toe ging het om werk. De volgende les gaat over wat techniek doet met de informatie waarop we onze keuzes baseren. Ik beloof geen vast slot terug.
