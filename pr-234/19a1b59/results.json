@@ -1,0 +1,1885 @@
+{
+  "version": 3,
+  "sha": "19a1b59e56f86da8ee56fdfe01cb6e6ba1368e6d",
+  "baseSha": "8034bbd9b7f32636770feff31ee9d82c1ac9b4dd",
+  "preview": "https://pr-234.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of R2.6 opens with what the student learns",
+      "path": "/les/R2.6/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je stelt een vraag aan je eigen model en beantwoordt die met een eerlijke proef.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je stelt een vraag aan je eigen model en beantwoordt die met een eerlijke proef.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke getallen in een model tellen echt mee"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke meetfout doet het meeste kwaad?"
+        }
+      ],
+      "path": "/dia/R1.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke getallen in een model tellen echt mee"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke meetfout doet het meeste kwaad?"
+        }
+      ],
+      "path": "/dia/R1.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke getallen in een model tellen echt mee"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke meetfout doet het meeste kwaad?"
+        }
+      ],
+      "path": "/dia/R1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke getallen in een model tellen echt mee"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke meetfout doet het meeste kwaad?"
+        }
+      ],
+      "path": "/dia/R1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: van modelkaart naar conclusie"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet jouw model dat jij nog niet weet?"
+        }
+      ],
+      "path": "/dia/R2.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: van modelkaart naar conclusie"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet jouw model dat jij nog niet weet?"
+        }
+      ],
+      "path": "/dia/R2.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: van modelkaart naar conclusie"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet jouw model dat jij nog niet weet?"
+        }
+      ],
+      "path": "/dia/R2.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: van modelkaart naar conclusie"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet jouw model dat jij nog niet weet?"
+        }
+      ],
+      "path": "/dia/R2.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe gevoelig is een model?"
+        }
+      ],
+      "path": "/domein/r/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: een vraag beantwoorden met je model"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe gevoelig is een model?"
+        }
+      ],
+      "path": "/domein/r/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.5 Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.5 Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden R1.5: Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R1.5: Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zonder break kan het ook:"
+        },
+        {
+          "kind": "added",
+          "text": "x = 0.5"
+        },
+        {
+          "kind": "added",
+          "text": "y = 0.5001"
+        },
+        {
+          "kind": "added",
+          "text": "eerste = 0"
+        },
+        {
+          "kind": "added",
+          "text": "for stap in range(1, 31):"
+        },
+        {
+          "kind": "added",
+          "text": "x = 3.9 * x * (1 - x)"
+        },
+        {
+          "kind": "added",
+          "text": "y = 3.9 * y * (1 - y)"
+        },
+        {
+          "kind": "added",
+          "text": "if abs(x - y) > 0.01 and eerste == 0:"
+        },
+        {
+          "kind": "added",
+          "text": "eerste = stap"
+        },
+        {
+          "kind": "added",
+          "text": "print(eerste)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Kleiner: x en y komen allebei uit op 0,6 en het verschil verdwijnt."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bij 3.6, 3.7, 3.8 of 3.9 wordt het verschil groter dan 0,01. Bij 2.5 of 3.2 niet. Of je ver vooruit kunt voorspellen, hangt af van het model: bij het ene verdwijnt een meetfout, bij het andere groeit hij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.5 Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.5 Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden R1.5: Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R1.5: Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zonder break kan het ook:"
+        },
+        {
+          "kind": "added",
+          "text": "x = 0.5"
+        },
+        {
+          "kind": "added",
+          "text": "y = 0.5001"
+        },
+        {
+          "kind": "added",
+          "text": "eerste = 0"
+        },
+        {
+          "kind": "added",
+          "text": "for stap in range(1, 31):"
+        },
+        {
+          "kind": "added",
+          "text": "x = 3.9 * x * (1 - x)"
+        },
+        {
+          "kind": "added",
+          "text": "y = 3.9 * y * (1 - y)"
+        },
+        {
+          "kind": "added",
+          "text": "if abs(x - y) > 0.01 and eerste == 0:"
+        },
+        {
+          "kind": "added",
+          "text": "eerste = stap"
+        },
+        {
+          "kind": "added",
+          "text": "print(eerste)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Kleiner: x en y komen allebei uit op 0,6 en het verschil verdwijnt."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bij 3.6, 3.7, 3.8 of 3.9 wordt het verschil groter dan 0,01. Bij 2.5 of 3.2 niet. Of je ver vooruit kunt voorspellen, hangt af van het model: bij het ene verdwijnt een meetfout, bij het andere groeit hij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.5 Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.5 Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 16, na de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 7 Gevoeligheid meten: één instelling 10% veranderen, opnieuw draaien, verschil in procenten Een instelling lager maken (werkblad)"
+        },
+        {
+          "kind": "added",
+          "text": "1 7 Gevoeligheid meten: één instelling 10% veranderen, opnieuw draaien, verschil in procenten Een daling (opdracht 1c)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst draai ik het model met de gemeten waarden. Dat is mijn basis: 656.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu maak ik alleen de groei 10% hoger: 0,55. De rest laat ik precies zo, anders weet ik niet wat welk effect deed.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hoeveel meer is het? Het verschil delen door de basis, keer 100. Door de basis, want ik vergelijk met waar ik begon.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Afgerond op één decimaal: 18,2. Groei 10% hoger geeft 18,2% meer algen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 8 Groei van 200 naar 230: hoeveel procent? A (15%) 1 Voorbeeld op het bord: van 100 naar 120"
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 Eén instelling nauwkeuriger meten voor dag 12? B (groei) 2 Terug naar slide 4, klik 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 Uitkomst van 200 naar 230: hoeveel procent hoger? A (15%) 1 Voorbeeld op het bord: van 100 naar 120"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 Kraam: prijs +6%, klanten +8%, huur −12%. Wat meet je het eerst nauwkeuriger? C (huur) 2 Terug naar slide 9: de grootte telt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A (start): denkt dat het begin het meest telt omdat het eerst komt. C (maximum): kiest het grootste getal. D: denkt dat elke fout even zwaar telt."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A (prijs): neemt de eerste. B (klanten): vergelijkt met het min-teken erbij. D: denkt dat elke fout even zwaar telt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 25 minuten. De computer opstarten telt mee in de tijd."
+        },
+        {
+          "kind": "added",
+          "text": "7 Blijft klein ook klein? extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 25 minuten. Wie thuis geen computer heeft, maakt opdracht 6 op school. Vastgelopen? Achter op het werkblad staan hints. De computer opstarten telt mee in de tijd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Groei gaat van 50 naar 56. Hoeveel procent is dat? (doel 1, antwoord 12%)"
+        },
+        {
+          "kind": "added",
+          "text": "De uitkomst gaat van 50 naar 56. Hoeveel procent hoger? (doel 1, antwoord 12%)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.5 Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.5 Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 16, na de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 7 Gevoeligheid meten: één instelling 10% veranderen, opnieuw draaien, verschil in procenten Een instelling lager maken (werkblad)"
+        },
+        {
+          "kind": "added",
+          "text": "1 7 Gevoeligheid meten: één instelling 10% veranderen, opnieuw draaien, verschil in procenten Een daling (opdracht 1c)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst draai ik het model met de gemeten waarden. Dat is mijn basis: 656.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu maak ik alleen de groei 10% hoger: 0,55. De rest laat ik precies zo, anders weet ik niet wat welk effect deed.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hoeveel meer is het? Het verschil delen door de basis, keer 100. Door de basis, want ik vergelijk met waar ik begon.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Afgerond op één decimaal: 18,2. Groei 10% hoger geeft 18,2% meer algen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 8 Groei van 200 naar 230: hoeveel procent? A (15%) 1 Voorbeeld op het bord: van 100 naar 120"
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 Eén instelling nauwkeuriger meten voor dag 12? B (groei) 2 Terug naar slide 4, klik 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 Uitkomst van 200 naar 230: hoeveel procent hoger? A (15%) 1 Voorbeeld op het bord: van 100 naar 120"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 Kraam: prijs +6%, klanten +8%, huur −12%. Wat meet je het eerst nauwkeuriger? C (huur) 2 Terug naar slide 9: de grootte telt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A (start): denkt dat het begin het meest telt omdat het eerst komt. C (maximum): kiest het grootste getal. D: denkt dat elke fout even zwaar telt."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A (prijs): neemt de eerste. B (klanten): vergelijkt met het min-teken erbij. D: denkt dat elke fout even zwaar telt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 25 minuten. De computer opstarten telt mee in de tijd."
+        },
+        {
+          "kind": "added",
+          "text": "7 Blijft klein ook klein? extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 25 minuten. Wie thuis geen computer heeft, maakt opdracht 6 op school. Vastgelopen? Achter op het werkblad staan hints. De computer opstarten telt mee in de tijd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Groei gaat van 50 naar 56. Hoeveel procent is dat? (doel 1, antwoord 12%)"
+        },
+        {
+          "kind": "added",
+          "text": "De uitkomst gaat van 50 naar 56. Hoeveel procent hoger? (doel 1, antwoord 12%)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.5 Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.5 Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad R1.5: Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad R1.5: Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je test welk getal in een model de uitkomst het meest verandert."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Je mag één instelling nauwkeuriger meten. Welke kies je? Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "................ 2. ................ 3. ................"
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Je mag één instelling nauwkeuriger meten. Welke kies je? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op dag 30 maakt de groei niets meer uit. Hoe komt dat? Denk aan wat er dan met de vijver is."
+        },
+        {
+          "kind": "added",
+          "text": "Op dag 30 maakt de groei niets meer uit. Leg uit hoe dat komt."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zo print je het aantal algen: print(simuleer(10, 0.4, 1000, 12))."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tussen ........ en ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tussen ........ en ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tussen ........ en ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Som: ........ % Gelijk: ja / nee"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: blijft klein ook klein? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Vervang in opdracht 6 beide keren 3.9 door 2.5. Voorspel eerst: wordt het verschil tussen x en y groter of kleiner? Controleer het."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zoek een getal tussen 2.5 en 3.9 waarbij x en y na een tijd meer dan 0,01 verschillen. Zoek daarna een getal waarbij dat niet gebeurt. Leg uit wat dat zegt over voorspellen."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Welk getal uit de tabel is de basis?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij a reken je eerst 3528 − 3207 uit. Deel dat door de basis."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Krijg je een foutmelding? Kijk naar de komma in 0.5: in Python is dat een punt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: kijk hoeveel algen er op dag 30 zijn en vergelijk met het maximum."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Je draait het model twee keer: met het laagste en met het hoogste getal."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Hoe groot is 1% van 0,5?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Reken steeds vanaf dezelfde basis, 656,05."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Vergelijk in elke regel van de uitvoer het tweede en het derde getal."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Zet een if in de lus, onder de regel van y."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Laat de lus tot 100 doorgaan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 14,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.5 Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.5 Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad R1.5: Hoe gevoelig is het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad R1.5: Hoe gevoelig is een model?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je test welk getal in een model de uitkomst het meest verandert."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Je mag één instelling nauwkeuriger meten. Welke kies je? Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "................ 2. ................ 3. ................"
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Je mag één instelling nauwkeuriger meten. Welke kies je? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op dag 30 maakt de groei niets meer uit. Hoe komt dat? Denk aan wat er dan met de vijver is."
+        },
+        {
+          "kind": "added",
+          "text": "Op dag 30 maakt de groei niets meer uit. Leg uit hoe dat komt."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zo print je het aantal algen: print(simuleer(10, 0.4, 1000, 12))."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tussen ........ en ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tussen ........ en ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Tussen ........ en ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verschil: ........ %"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Som: ........ % Gelijk: ja / nee"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: blijft klein ook klein? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Vervang in opdracht 6 beide keren 3.9 door 2.5. Voorspel eerst: wordt het verschil tussen x en y groter of kleiner? Controleer het."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zoek een getal tussen 2.5 en 3.9 waarbij x en y na een tijd meer dan 0,01 verschillen. Zoek daarna een getal waarbij dat niet gebeurt. Leg uit wat dat zegt over voorspellen."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Welk getal uit de tabel is de basis?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij a reken je eerst 3528 − 3207 uit. Deel dat door de basis."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Krijg je een foutmelding? Kijk naar de komma in 0.5: in Python is dat een punt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: kijk hoeveel algen er op dag 30 zijn en vergelijk met het maximum."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Je draait het model twee keer: met het laagste en met het hoogste getal."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Hoe groot is 1% van 0,5?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Reken steeds vanaf dezelfde basis, 656,05."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Vergelijk in elke regel van de uitvoer het tweede en het derde getal."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Zet een if in de lus, onder de regel van y."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Laat de lus tot 100 doorgaan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R2.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R2.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R2.6 Eindopdracht: een vraag uit een ander vak beantwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "R2.6 Eindopdracht: een vraag beantwoorden met je model"
+        }
+      ],
+      "path": "/les/R2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
