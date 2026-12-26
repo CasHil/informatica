@@ -13,7 +13,8 @@ Wat doe je eigenlijk met gegevens?
 
 <!--
 Les C1.1. Vorige les: D2.6 Elkaars code beoordelen. Volgende les: C2.1 Gegevens herkennen in een situatie
-Klaarleggen: wisbordjes en stiften, werkblad C1.1 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad C1.1 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
 Geen computer nodig. Alles in deze les kan op papier.
 -->
 
@@ -96,7 +97,7 @@ clicks: 3
 
 - Uitleggen wat informatie is
 - Bij een zin het doel noemen
-- Twee doelen in één situatie vinden
+- Twee doelen vinden, elk met een gegeven
 
 </Stagger>
 
@@ -152,6 +153,7 @@ Zij wil weten wat ze om 10:15 kocht.
 <!--
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed: B. Het beantwoordt haar vraag. A is een los gegeven (een tijd), C is een los gegeven (een prijs), D is een lijst gegevens zonder verband met haar vraag.
+Zeg bij B: "Dit is geen hele zin, en toch informatie."
 Wie A of C kiest, ziet nog niet dat informatie bij een vraag hoort. Vraag: "Wat weet Noor na dit antwoord dat ze eerst niet wist?"
 Minder dan 80% goed: nog één voorbeeld met de beheerder (de acht rijen worden "Kaas is favoriet").
 -->
@@ -187,7 +189,7 @@ clicks: 3
 
 <Ontleed situatie="De thermostaat meet 17 graden. Ingesteld is 20. De verwarming gaat aan." :rijen="[
   { vraag: 'Wat zijn de gegevens?', antwoord: '17 graden en 20 graden' },
-  { vraag: 'Wat gebeurt er met de gegevens?', antwoord: 'De thermostaat vergelijkt ze: 17 is lager dan 20' },
+  { vraag: 'Wat gebeurt er met de gegevens?', antwoord: 'Hij vergelijkt ze: 17 is lager dan 20' },
   { vraag: 'Wat wil iemand ermee?', antwoord: 'Besturen: de verwarming gaat aan' },
 ]" />
 
@@ -224,7 +226,7 @@ clicks: 4
 # Een muziekapp doet alle vier tegelijk
 
 <Ontleed situatie="Vier dingen die een muziekapp doet." :rijen="[
-  { vraag: 'Je afspeellijst staat er morgen nog.', antwoord: 'Bewaren' },
+  { vraag: 'Je lijst staat er morgen nog.', antwoord: 'Bewaren' },
   { vraag: 'Je zoekt het nummer Zomer.', antwoord: 'Terugvinden' },
   { vraag: 'Aan het eind van het jaar zie je jouw top 5.', antwoord: 'Samenvatten' },
   { vraag: 'Is de lijst op, dan speelt de app iets nieuws.', antwoord: 'Besturen' },
@@ -273,6 +275,7 @@ Ik doe a (De bieb bewaart wie welk boek leent): drie vragen hardop, doel bewaren
 Wij doen b (Je zoekt het chatbericht van gisteren): klas zegt de drie vragen mee, doel terugvinden.
 Jij doet c (De app toont je uren per week) en d (Het zonnescherm sluit bij harde wind) alleen. Wisbordje: twee woorden, tegelijk omhoog.
 Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders opdracht 3 niet starten: eerst c en d klassikaal.
+Klaar met c en d? "Bedenk een zin waarbij je tussen twee doelen twijfelt. Leg uit welk doel je kiest."
 -->
 
 ---
@@ -301,7 +304,7 @@ Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 on
 
 1. Wat is het verschil tussen gegevens en informatie?
 2. Welk doel hoort bij "De kantine telt de verkochte broodjes"?
-3. Noem bij een fietsenverhuur twee doelen, met elk een gegeven.
+3. Een fietsenverhuur heeft gegevens. Noem twee doelen, en bij elk doel een gegeven.
 
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.

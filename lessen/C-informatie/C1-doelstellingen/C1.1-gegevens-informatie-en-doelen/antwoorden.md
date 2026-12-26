@@ -34,9 +34,9 @@ Veelgemaakte fout bij c: terugvinden. Het totaal is niet één rij die je opzoek
 | 2 | informatie | Welk cijfer heeft Sam voor wiskunde? |
 | 3 | gegevens | |
 | 4 | informatie | Hoe is de toets gemaakt? |
-| 5 | gegevens | |
+| 5 | informatie | Hoe laat kocht Noor thee? |
 
-Noemt een leerling regel 5 informatie ("Noor kocht thee") en schrijft die er een vraag bij, dan is dat ook goed. Het gaat om de vraag.
+Regel 5 is geen hele zin en toch informatie: 10:15 beantwoordt de vraag van Noor. Zonder die vraag is het een gegeven. Het gaat om de vraag, niet om de zin.
 
 **c.** (T2) Bijvoorbeeld: "Hoeveel minuten sport Sam gemiddeld per dag?" 30 + 50 + 20 + 80 + 60 + 50 = 290, en 290 gedeeld door 6 is ongeveer 48. Antwoord: "Sam sport gemiddeld 48 minuten per dag." Elke vraag met een passend antwoord is goed, zoals "Op welke dag sport Sam het meest?" (donderdag, 80 minuten).
 

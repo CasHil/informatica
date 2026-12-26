@@ -138,7 +138,7 @@ Huiswerk, ongeveer 10 minuten: wat niet af is, en voor vwo opdracht 4 en 5e. Vra
 
 1. Wat is het verschil tussen gegevens en informatie? (doel 1)
 2. Welk doel: "De kantine telt de verkochte broodjes"? (doel 2, antwoord: samenvatten)
-3. Noem bij een fietsenverhuur twee doelen, met bij elk doel een gegeven. (doel 3)
+3. Een fietsenverhuur heeft gegevens. Noem twee doelen, en bij elk doel een gegeven. (doel 3)
 
 Na de les: noteer per vraag hoeveel procent het goed had. Is dat bij een vraag minder dan 80%, begin de volgende les dan met één extra voorbeeld bij dat doel.
 
@@ -165,5 +165,5 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print dubbelzijdig. Opdracht 1 ligt boven; de leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
 - Een wisbordje en stift per leerling, en een briefje per leerling voor het exit-ticket. Geen computer nodig.

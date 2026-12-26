@@ -30,6 +30,8 @@ Schrijf bij elke persoon één werkwoord: wat doet die persoon met de rijen?
 
 > **De vier doelen.** Je verwerkt gegevens altijd met een doel. **Bewaren**: het blijft bestaan. **Terugvinden**: je zoekt de rij of rijen op die je nodig hebt. **Samenvatten**: je telt of vergelijkt. **Besturen**: het gegeven laat vanzelf iets gebeuren, zonder dat een mens kijkt.
 
+<div style="page-break-before: always"></div>
+
 ## Opdracht 2: welk doel hoort bij de zin?
 
 Schrijf bij elke zin het doel.
@@ -51,7 +53,7 @@ Schrijf bij elke zin het doel.
 | 2. Sam heeft voor wiskunde een 7,5. | | | |
 | 3. `ma 30, di 50, wo 20, do 80, vr 60, za 50` (minuten sport van Sam) | | | |
 | 4. Het gemiddelde van de toets is 4,8. Dat is een onvoldoende. | | | |
-| 5. `10:15  thee  1,20` | | | |
+| 5. Noor vraagt hoe laat ze thee kocht. De kassa toont: `10:15` | | | |
 
 **a.** Zet bij elke regel een kruisje: gegevens of informatie?
 
@@ -81,7 +83,7 @@ Schrijf bij elke vraag het doel en het antwoord.
 | --- | --- | --- |
 | a. Welke fietsen staan er om 13:00? | | |
 | b. Hoeveel fietsen kwamen er vandaag in totaal? | | |
-| c. Hoe laat moet het hek voor het eerst op "vol" gaan? | | |
+| c. Het hek springt vanzelf op "vol". Hoe laat gebeurt dat voor het eerst? | | |
 | d. Hoe zorg je dat je volgende week nog kunt nakijken wie er stond? | | |
 
 ## Opdracht 5: de thermostaat (vwo)
