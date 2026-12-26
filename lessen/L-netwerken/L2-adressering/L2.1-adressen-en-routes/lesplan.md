@@ -83,17 +83,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 
 **Slide 12, 6 minuten.** De tabel: 0.0.0.0/0 naar R5, 10.0.0.0/8 naar R2, 10.4.0.0/16 naar R3 en 10.4.8.0/24 naar R4. Stel bij elke bestemming dezelfde drie vragen: "Welke regels passen? Welke is het langst? Dat is de route."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Pakketje voor 10.4.8.77. Welke regels passen? Ik kijk per regel naar het begin." |
-| 2 | "Het begint met 10, met 10.4 en met 10.4.8. De /0 past altijd. Vier regels passen." |
-| 3 | "De /24 is het langst: 10.4.8 is een kleiner gebied dan 10. Dus R4." |
-| 4 | "Nu 10.4.200.9. Welke regels passen?" |
-| 5 | "/0, /8 en /16. De /24 niet: het derde getal is 200, niet 8." |
-| 6 | "Het langst is de /16, dus R3." |
-| 7 | "Pakketje voor 198.51.100.7. Welke regels passen?" |
-| 8 | "Alleen de /0. Die past op alles, want er hoeven nul bits te kloppen." |
-| 9 | "Dus R5, de standaardroute: de weg naar de rest van het internet." |
+De zinnen per klik staan in de notities.
 
 Benadruk twee dingen: er past altijd een regel, en bijna gelijk is niet gelijk.
 
@@ -131,7 +121,7 @@ Wat foute antwoorden betekenen:
 
 - Wat: havo opdracht 2a, 2b, 3 en 4; vwo opdracht 2b, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1d.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achter op het werkblad, dan de buur, dan de docent.
 - Klaar: opdracht 2c en 2d, daarna opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -144,7 +134,7 @@ Wat foute antwoorden betekenen:
 | 5 | Het netwerk /22 in bits | extra | in de les; wat niet af is thuis | 7 |
 | 6 | Route kiezen met Python (`ipaddress`) | thuis | thuis | 20, met computer |
 
-Opdracht 1 tot en met 5 kunnen op papier, opdracht 6 heeft een computer nodig. Vraag bij 1d en 3 "Wat is je volgende stap?" en bij 2 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** opdracht 6, en wat in de les niet af kwam.
+Opdracht 1 tot en met 5 kunnen op papier, opdracht 6 heeft een computer nodig. Vraag bij 1d en 3 "Wat is je volgende stap?" en bij 2 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** opdracht 6, en wat in de les niet af kwam. Wie thuis geen computer heeft, doet 6a, 6c en 6f op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -177,8 +167,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per tweetal.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: de kaders verklappen de streep en welke regel wint.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per tweetal een rekenmachine.
 - Computers met Python 3.11 of nieuwer voor opdracht 6; de module `ipaddress` zit in Python zelf.
 - Slide 5, 10 en 12 zijn klikbaar; terugklikken werkt. De animaties op slide 10 en 12 rekenen alleen met /8, /16 en /24.
 - De adressen zijn voorbeeldadressen: 192.0.2.x, 198.51.100.x en 203.0.113.x zijn voor documentatie (RFC 5737), 10.x.x.x en 192.168.x.x zijn privéadressen (RFC 1918). De notatie /n heet CIDR (RFC 4632; eerste versie RFC 1519, 1993) (bron: https://www.rfc-editor.org/rfc/rfc4632, geraadpleegd 2026-12-08).

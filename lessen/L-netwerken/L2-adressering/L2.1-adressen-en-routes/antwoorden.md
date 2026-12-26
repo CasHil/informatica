@@ -102,6 +102,8 @@ False
 
 **e.** (I) De regel vergelijkt de lengte van het netwerk dat nu past met de lengte van de beste tot nu toe, en bewaart het langste. Zo blijft aan het eind de langste passende regel over.
 
+**f.** (I) Nee. Twee regels van lengte n vergelijken allebei de eerste n bits van de bestemming. Die bits kunnen maar met één begin gelijk zijn. Daarom is er altijd precies één langste passende regel.
+
 ## Exit-ticket
 
 1. (T1, doel 1) 32 min 26 is 6, 2 tot de macht 6 is **64** adressen. Veelgemaakte fouten: 6 (het aantal bits), 26 (n zelf) of 256 (/24 toegepast).

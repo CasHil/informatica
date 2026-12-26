@@ -7,7 +7,7 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
 ---
 
-# Adressen en routes
+# IP-adressen en routes
 
 Waar zet je de streep in een adres?
 
@@ -23,7 +23,7 @@ clicks: 1
 
 # Router R1 ziet Aan 203.0.113.9. Waarheen?
 
-Tabel van R1: begin 192.0.2 gaat naar Sam, begin 203.0.113 gaat naar R2. Schrijf de letter op.
+Tabel van R1: begin 192.0.2 gaat naar Sam, begin 203.0.113 gaat naar R2.
 
 <Keuze :opties="['Naar Sam', 'Terug naar de afzender', 'Naar R2', 'Het pakketje valt weg']" :goed="2" />
 
@@ -38,11 +38,11 @@ Ik koppel door: "Het begin was steeds drie getallen. Is dat altijd genoeg?"
 
 ---
 
-# Eerst het adres, dan de naam
+# Vandaag adressen, volgende les namen
 
-- Vandaag: hoe groot is een netwerk?
-- Vandaag: buur, of via de router?
-- Vandaag: welke regel in de tabel wint?
+- Hoe groot is een netwerk?
+- Is het een buur, of niet?
+- Welke regel in de tabel wint?
 - Volgende les: van naam naar adres
 
 <!--
@@ -56,9 +56,9 @@ build: lines
 clicks: 1
 ---
 
-# 600 apparaten, maar drie getallen als begin geven er 256
+# 600 apparaten, maar er zijn 256 adressen
 
-Wat doe je als een school meer apparaten heeft?
+Dat krijg je met drie getallen als begin, zoals 203.0.113. Wat doe je? Bedenk twee oplossingen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik zet het probleem neer: de school heeft 600 apparaten (laptops, telefoons, printers, beamers). Elk apparaat heeft een eigen adres nodig. Een begin van drie getallen, zoals 203.0.113, laat er 256 toe: het laatste getal loopt van 0 tot en met 255.
@@ -109,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: aantal adressen bij /28
-- Beslissen: direct of via de router
-- Kiezen: de langste passende regel
+- Uitrekenen hoe groot een netwerk is
+- Beslissen: direct sturen of via router
+- De juiste regel in een routertabel kiezen
 
 </Stagger>
 
@@ -127,7 +127,7 @@ clicks: 5
 
 # Aantal adressen = 2^(32 − n)
 
-Elk bit verdubbelt het aantal. 2^8 is 2 tot de macht 8.
+n staat achter de streep. 2^8 is 2 tot de macht 8.
 
 <Voorspel :breed="140" :rijen="[
   { code: '/24', uit: '256', bij: '2^8' },
@@ -211,7 +211,7 @@ clicks: 1
 
 # Pakketje voor 10.4.7.2. Waarheen?
 
-Dezelfde tabel: /0 naar R5, /8 naar R2, /16 naar R3, /24 (begin 10.4.8) naar R4.
+Dezelfde tabel: /0 naar R5, 10 (/8) naar R2, 10.4 (/16) naar R3, 10.4.8 (/24) naar R4.
 
 <Keuze :opties="['R3', 'R2', 'R4', 'R5']" :goed="0" />
 
@@ -248,15 +248,15 @@ Opdracht 1. De router van Noors school heeft vier regels.
 
 Welke regel wint voor 10.4.8.200, 10.4.9.1 en 10.7.7.7?
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Naar welke router gaat het pakketje voor 10.4.9.1? Schrijf de naam op je wisbordje.
 
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 28px; color: var(--c-forest); font-weight: 700">
+<div v-click>
 
-R3: de /16 past, de /24 niet.
+**R3: de /16 past, de /24 niet.**
 
 </div>
 
@@ -270,26 +270,22 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1d klassikaal.
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 2, 3, 4
-- Vwo: 2b, 3, 5
-- Eerst twee minuten alleen, zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 2a, 2b, 3, 4
+- Vwo: opdracht 2b, 3, 5
+- Eerst twee minuten alleen
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 1d. Klaar? 2c en 2d.
-
-</div>
+Lastig? Begin met 1d. Klaar? 2c en 2d. Thuis: 6 en wat niet af is.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 1d klassikaal en kort ik de tijd in tot 9 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 6 (Python met het pakket ipaddress) is huiswerk.
+Opdracht 6 (Python met het pakket ipaddress) is huiswerk. Zonder computer doe je 6a, 6c en 6f op papier.
 -->
 
 ---
