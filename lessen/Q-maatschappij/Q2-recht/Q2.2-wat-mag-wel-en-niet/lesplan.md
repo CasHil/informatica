@@ -42,7 +42,7 @@ De doelen komen op slide 6, nadat de klas zelf heeft ontdekt dat toestemming en 
 
 Het langste stuk uitleg achter elkaar is slide 8 en 9 samen: 6 minuten, daarna volgt controle 2.
 
-> **Loopt de les uit?** Klik slide 12 vlot door en vraag niet eerst waarom. Laat bij het zelfstandig werken alleen opdracht 2 maken. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Klik slide 12 in één keer door en bespreek alleen stap 1 en 3. Laat bij het zelfstandig werken alleen opdracht 2 maken. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -98,10 +98,12 @@ Zeg erbij: "Ik leer jullie niet om zelf naar gaten te zoeken. Zonder toestemming
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Sam raadt een wachtwoord en leest chats: wat maakt het strafbaar? | C (binnendringen zonder toestemming) | 1 | Slide 4, klik 5: versie 2 en 3 nog eens |
-| 1b | 7 | Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? (ja of nee) | Nee | 1 | Zeg: er is niet binnengedrongen, en melden is geen opzet; slide 4, klik 5 |
+| 1b | 7 | Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? (ja of nee) | Nee | 1 | Zeg: ze is niet binnengedrongen, en melden is juist wat je moet doen; slide 4, klik 5 |
 | 2 | 10 | Sams app wist per ongeluk foto's: wat klopt? | B (kan moeten betalen, ook zonder opzet) | 2 | Vier vragen opnieuw: "En als er geen schade was?" |
 | 2b | 10 | Sam betaalt de klanten voor de gewiste foto's. Is dat een straf van de staat? (ja of nee) | Nee | 2 | Herhaal: twee sporen, straf van de staat of schade vergoeden aan de ander |
 | 3 | 13 | Je ziet een gat in de clubsite: wat doe je? | D (melden, niets kopiëren) | 3 | De vier stappen: "Wat gaat er mis als je dit overslaat?" |
@@ -171,7 +173,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
   - Burgerlijk Wetboek boek 6, wetten.overheid.nl (BWBR0005289): artikel 162 (onrechtmatige daad), artikel 74 (een afspraak niet nakomen), artikel 164 en 169 (jonger dan 14, ouders). De les vat dit samen in vier vragen in gewone woorden; de wet stelt vijf voorwaarden (artikel 162 en 163). De vijfde: de overtreden regel moet bedoeld zijn om dat soort schade te voorkomen.
   - Melden van een gevonden gat: Nationaal Cyber Security Centrum (ncsc.nl), leidraad Coordinated Vulnerability Disclosure; Openbaar Ministerie (om.nl, OM-beleidsbrief ethisch hacken, 14 december 2020).
   - Leeftijd: jeugdstrafrecht vanaf 12 jaar, rijksoverheid.nl.
-  - Artikel 138ab lid 1 noemt als manieren van binnendringen onder meer het doorbreken van een beveiliging, een technische ingreep, valse signalen of een valse sleutel, of een valse hoedanigheid (bron: Wetboek van Strafrecht, art. 138ab lid 1, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07). De les vereenvoudigt dit tot "binnendringen zonder toestemming"; een leerling die vraagt of een open laptop of een afgekeken wachtwoord telt, krijgt het antwoord "dat hangt van de omstandigheden af" en geen stellig juridisch oordeel.
+  - Artikel 138ab lid 1 noemt als manieren van binnendringen onder meer het doorbreken van een beveiliging, een technische ingreep, valse signalen of een valse sleutel, of een valse hoedanigheid: je voordoen als iemand anders, zoals in opdracht 2f (bron: Openbaar Ministerie, wetsartikel computervredebreuk, https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk, geraadpleegd 2026-12-26). De les vereenvoudigt dit tot "binnendringen zonder toestemming"; een leerling die vraagt of een open laptop telt, krijgt het antwoord "dat hangt van de omstandigheden af" en geen stellig juridisch oordeel.
   - Bij 16 en 17 jaar kan volwassenenstrafrecht worden toegepast (artikel 77b Sr; bron: Wetboek van Strafrecht, art. 77b, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07); de les zegt alleen dat het jeugdstrafrecht de hoofdregel is.
   - De maximumstraffen verschillen per lid van artikel 138ab (bron: Wetboek van Strafrecht, art. 138ab lid 1 t/m 3, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07); noem in de les geen straffen.
   - De huidige lezing van "valse sleutel" omvat ook gebruik van een geraden of afgekeken wachtwoord (artikel 138ab lid 1 onder c; Hoge Raad 30 november 2021, ECLI:NL:HR:2021:1691; bron: Wetboek van Strafrecht, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07); noem het in de les als voorbeeld van binnendringen zonder toestemming.

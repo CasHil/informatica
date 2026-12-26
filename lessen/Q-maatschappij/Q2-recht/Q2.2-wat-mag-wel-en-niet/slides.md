@@ -14,6 +14,7 @@ Wat mag wel en niet?
 <!--
 Les Q2.2. Vorige les: Q2.1 (Van wie is het?). Volgende les: Q3.1 (Privacy beschermen met techniek, wet en gedrag); de laatste slide kondigt die aan.
 Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.2 (één per leerling), exit-tickets.
+Deel het werkblad pas uit bij slide 14: het kader bovenaan verklapt wat de klas eerst zelf ontdekt.
 Dit is geen juridisch advies: de les legt hoofdregels uit en laat zien hoe je erover redeneert. Bronnen en wat ik niet kon nakijken staan in het lesplan onder Materiaal.
 Bij binnenkomst geef ik de briefjes van het exit-ticket van Q2.1 terug. Wie de maker of de licentie vergat, krijgt er een extra voorbeeld op (zie lesplan).
 -->
@@ -117,7 +118,7 @@ Goed: C. Versie 2 laat zien: zonder schade, zonder kopiëren, maar zonder toeste
 Wie A kiest, denkt dat schade nodig is. Schade is bij versie 4 iets extra's (gegevens wissen is een eigen feit, artikel 350a) en telt voor het betalen. Bron: Wetboek van Strafrecht, art. 350a.
 Wie B kiest, noemt boos worden, en dat zegt niets over de wet. Een slachtoffer hoeft zich niet eens bewust te zijn.
 Wie D kiest, vergeet dat kopiëren het ernstiger maakt, maar niet de reden is dat het strafbaar is.
-Mondeling erachteraan: "Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? Ja of nee?" Goed: nee, ze is niet binnengedrongen en meldt het alleen. Wie ja zegt, denkt dat zien of melden al binnendringen is.
+Alleen als minder dan 80% het goed had, mondeling: "Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? Ja of nee?" Goed: nee, ze is niet binnengedrongen en meldt het alleen. Wie ja zegt, denkt dat zien of melden al binnendringen is.
 Heeft minder dan 80% het goed, dan laat ik versie 2 en 3 opnieuw zien (slide 4, klik 5).
 -->
 
@@ -149,7 +150,7 @@ clicks: 4
 <table class="aansprakelijk">
 <tbody>
 <tr v-click><td>Wat ging er mis?</td><td>Door een fout verdwenen bestellingen</td></tr>
-<tr v-click><td>Is het hem te verwijten?</td><td>Hij testte niet en meldde niets</td></tr>
+<tr v-click><td>Te verwijten: kon hij het voorkomen?</td><td>Hij testte niet en meldde niets</td></tr>
 <tr v-click><td>Is er schade?</td><td>De bakker liep een weekend omzet mis</td></tr>
 <tr v-click><td>Komt de schade hierdoor?</td><td>Ja, door de fout in de code</td></tr>
 </tbody>
@@ -158,7 +159,7 @@ clicks: 4
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:22). Daan bouwt voor een bakkerij een webwinkel. Een fout in de code laat bestellingen verdwijnen, een heel weekend lang. Bij elke klik hoort één vraag en ik denk hardop.
 Klik 1: "Eerst: wat ging er mis? Er is iets niet gebeurd wat had moeten gebeuren: de bestellingen kwamen niet aan."
-Klik 2: "Is het hem te verwijten? Als niemand het had kunnen weten, niet. Maar hij testte niet en zei niets. Dat is te verwijten."
+Klik 2: "Is het hem te verwijten, dus had hij het kunnen voorkomen? Als niemand het had kunnen weten, niet. Maar hij testte niet en zei niets. Dat is te verwijten."
 Klik 3: "Is er schade? Ja: de bakker miste bestellingen. Zonder schade is er niets te betalen."
 Klik 4: "Komt de schade door de fout? Ja. Als de bestellingen ook door een stroomstoring waren weggebleven, was het anders."
 Conclusie hardop: "Alle vier ja, dus Daan kan moeten betalen. Strafbaar is het niet, want er was geen opzet. Wat Daan en de bakker hadden afgesproken (de voorwaarden) kan het bedrag beperken."
@@ -179,7 +180,7 @@ Goed: B. Er is schade, de fout is te verwijten en de schade komt ervan. Opzet is
 Wie A kiest, verwart strafrecht met aansprakelijkheid. Het strafrecht vraagt hier om opzet.
 Wie C kiest, vergeet dat schade betalen ook buiten het strafrecht kan.
 Wie D kiest, denkt dat een foutje nooit tot betalen leidt. Dan kijken we naar de vier vragen.
-Mondeling erachteraan: "Sam betaalt de klanten voor de gewiste foto's. Is dat een straf van de staat? Ja of nee?" Goed: nee, het is schade vergoeden aan de ander. Wie ja zegt, denkt dat betalen een straf is.
+Alleen als minder dan 80% het goed had, mondeling: "Sam betaalt de klanten voor de gewiste foto's. Is dat een straf van de staat? Ja of nee?" Goed: nee, het is schade vergoeden aan de ander. Wie ja zegt, denkt dat betalen een straf is.
 Heeft minder dan 80% het goed, dan doe ik de vier vragen op de vorige slide opnieuw en vraag ik: "Wat als er geen schade was?"
 -->
 
@@ -254,7 +255,7 @@ Eerst met je buur. Schrijf per situatie: strafbaar, betalen, allebei of geen van
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Ik doe (Sam en Daan, de webwinkel), wij doen (opdracht 1), jij doet (zo meteen).
 Situatie a: Noor ziet dat de site van de sportclub een gat heeft, meldt het en kopieert niets. Antwoord: geen van beide, mits ze niets deed wat ze niet had mogen.
 Situatie b: Yara wist met Noors wachtwoord haar bestanden. Antwoord: allebei.
-Situatie c: Daans app heeft een fout, zonder opzet, en een klant mist geld. Antwoord: betalen, niet strafbaar.
+Situatie c: Daans app heeft een fout, hij testte niet, er is geen opzet en een klant mist geld. Antwoord: betalen, niet strafbaar.
 Bij de klik komt de opdracht. Twee tweetallen lezen voor, de klas zegt of de redenering klopt (toestemming, opzet, schade).
 Wie vastloopt, krijgt een vraag: "Wat weet je nu al over toestemming, opzet en schade?"
 Ik zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand omhoog." Pas bij ongeveer 80% start ik het zelfstandig werken.

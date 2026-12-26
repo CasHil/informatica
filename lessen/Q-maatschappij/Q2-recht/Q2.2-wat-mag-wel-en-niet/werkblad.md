@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je beslist wat je met andermans computer niet mag en wanneer je schade moet betalen.
 
-> **Strafbaar of betalen?** **Strafbaar** (computervredebreuk) ben je als je met opzet (je bedoelt het) en zonder toestemming binnendringt in een computer of account van een ander. **Betalen** (aansprakelijkheid) kan ook zonder opzet. Stel dan vier vragen: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor?
+> **Strafbaar of betalen?** **Strafbaar** (computervredebreuk) ben je als je met opzet (je bedoelt het) en zonder toestemming binnendringt in een computer of account van een ander. **Betalen** (aansprakelijkheid) kan ook zonder opzet. Stel dan vier vragen: wat ging er mis, is het te verwijten (had diegene het kunnen voorkomen), is er schade, komt de schade hierdoor?
 
 > **Zie je per toeval een gat (een zwakke plek in de beveiliging)?** Kijk niet verder. Kopieer of verander niets. Meld het bij de organisatie. Zet niets online voordat het opgelost is.
 
@@ -16,7 +16,7 @@ Schrijf per situatie: **strafbaar**, **betalen**, **allebei** of **geen van beid
 | --- | --- | --- | --- |
 | a | Noor ziet dat de site van de sportclub een gat heeft. Ze meldt het meteen en kopieert niets. | | |
 | b | Yara wist met het wachtwoord van Noor haar bestanden. | | |
-| c | In Daans app zit een fout. Er was geen opzet. Een klant loopt daardoor geld mis. | | |
+| c | In Daans app zit een fout. Hij had de app niet getest. Er was geen opzet. Een klant loopt daardoor geld mis. | | |
 
 ## Opdracht 2: beslis zelf bij zes situaties
 
@@ -26,14 +26,14 @@ Schrijf per situatie: strafbaar, betalen, allebei of geen van beide. Geef een re
 | --- | --- | --- | --- |
 | a | Noor logt in bij het account van Yara met een wachtwoord dat ze Yara zag typen. Ze leest haar berichten. | | |
 | b | Sam logt in op het systeem van de school met een wachtwoord op een briefje dat een docent liet liggen. Hij verandert zijn cijfers. De school betaalt daarna een bedrijf om alle cijfers te controleren en te herstellen. | | |
-| c | Yara schrijft een app. Door een fout lekt de app per ongeluk de e-mailadressen van alle gebruikers. Er is schade. | | |
+| c | Yara schrijft een app en test hem niet. Door een fout lekt de app per ongeluk de e-mailadressen van alle gebruikers. Er is schade. | | |
 | d | Daan krijgt van de school schriftelijk toestemming om zijn eigen testserver in het lokaal aan te vallen. De school wil weten of die veilig is. | | |
 | e | Noor stuurt klasgenoten een nepbericht: "Uw account wordt geblokkeerd, log hier in." De pagina bewaart de wachtwoorden. Met het wachtwoord van een klasgenoot logt Noor in op zijn game-account en geeft zijn tegoed uit. | | |
-| f | Yara ziet per toeval dat de ledenlijst van de club openstaat. Ze meldt het bij de club en kopieert niets. | | |
+| f | Daan belt de helpdesk van school en doet alsof hij Sam is. Hij krijgt een nieuw wachtwoord voor Sams account. Hij logt in en kijkt alleen rond. | | |
 
 ## Opdracht 3: moet Noor betalen? (havo)
 
-Noor maakt een gratis spelletjesapp. Door een fout loopt de app bij 200 spelers vast. Die spelers verliezen hun voortgang.
+Noor maakt een gratis spelletjesapp. Door een fout, die Noor met een test had gevonden, loopt de app bij 200 spelers vast. Die spelers verliezen hun voortgang.
 
 **a.** Beantwoord de vier vragen.
 
