@@ -74,6 +74,8 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **c.** (T2) Met 1,4 seconden bij n = 20 en steeds een verdubbeling: n = 30 is 2¹⁰ = 1024 keer zoveel, ongeveer 1400 seconden; n = 31 ongeveer 2900 seconden; n = 32 ongeveer 5800 seconden, en dat is meer dan een uur. Je komt dus tot n = 31. Reken je de extra factor n mee, dan is het n = 30. Hoe dan ook: een uur wachten in plaats van een seconde levert maar ongeveer elf cadeaus extra op.
 
+**d.** (I) Kies de cadeaus één voor één. Is het totaal al hoger dan het budget, dan hoef je niets meer toe te voegen: elke grotere combinatie is ook te duur, want prijzen zijn positief. Dat scheelt veel werk bij een laag budget. Past alles in het budget, dan zijn er nog steeds 2ⁿ combinaties.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Bij 2ⁿ ongeveer 10 erbij (1000 keer sneller is bijna 10 verdubbelingen). Bij n² wordt de grootste n ongeveer 32 keer zo groot. Veelgemaakte fouten: "1000 erbij" of "1000 keer zo groot" bij 2ⁿ (lineair denken).

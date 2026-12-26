@@ -14,7 +14,7 @@ Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun j
 | **Volgende les** | B2.1 Array of gekoppelde lijst |
 | **Voorkennis** | stappen tellen en de verdubbelproef: bij n verdubbelen wordt het werk bij n² vier keer zo groot, bij binair zoeken komt er één stap bij (B1.7); de namen O(n), O(n²) en O(log n) als namen (B1.7); een kleiner algoritme kan een snellere computer verslaan (B1.3); het aantal routes in een ruitenketen verdubbelt per ruit (B1.9, opdracht 5); machten van 2 en 2¹⁰ ongeveer 1000 (wiskunde) |
 
-Deze les valt in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. B1.9 kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.
+Deze les valt in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. De les over de kortste route (B1.9) kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.
 
 ## Leerdoelen
 
@@ -85,12 +85,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 11, 5 minuten.** Een algoritme doet 3n² + 5n + 20 stappen. Stel jezelf steeds twee vragen: "Welke term wint bij grote n?" en "Wat doet de rest?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "n = 10: 3n² is 300, de rest 70. Totaal 370, ongeveer 3,7 keer n²." |
-| 2 | "n = 100: 3n² is bijna alles. Totaal gedeeld door n² is 3,05." |
-| 3 | "n = 1000: 3,005." |
-| 4 | "n = 10 000: 3,0005. De 5n en de 20 doen er steeds minder toe. De 3 blijft: een vaste factor." |
+De zinnen per klik staan in de notities.
 
 Geef dan de regel: "Houd de grootste term en laat de vaste factor weg. 3n² + 5n + 20 is O(n²)." Een vaste factor verandert niet wat verdubbelen doet. Daarna controle 3.
 
@@ -139,7 +134,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 8 minuten.** Begin pas als controle 3, 4 en 5 goed gingen. Anders doe je opdracht 3a klassikaal.
 
-De slide noemt twee routes: basis en verdieping. De eerste twee minuten werkt iedereen alleen. Alles op papier, met een rekenmachine. Wie klaar is, maakt opdracht 6.
+De slide noemt twee routes: basis en verdieping. De eerste twee minuten werkt iedereen alleen. Alles op papier, met een rekenmachine. Je kijkt mee. Wie klaar is, maakt opdracht 6.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
@@ -150,7 +145,7 @@ De slide noemt twee routes: basis en verdieping. De eerste twee minuten werkt ie
 | 6 | Cadeaus kiezen: 2ⁿ combinaties | thuis | thuis |
 | 7 | Python: `rugzak.py` | extra | extra |
 
-Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 20 minuten. Wie bij controle 3, 4 of 5 fout had, begint met jou aan 2a (basis) of 3a (verdieping). Loop eerst langs wie bij controle 4 B of C koos. Vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5).
+Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 20 minuten. Alleen opdracht 7 (extra) vraagt een computer. Wie bij controle 3, 4 of 5 fout had, begint met jou aan 2a (basis) of 3a (verdieping). Loop eerst langs wie bij controle 4 B of C koos. Vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -189,7 +184,7 @@ Deze les is alleen voor vwo; de differentiatie zit in de twee routes.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
+- Per leerling een wisbordje, een stift, een rekenmachine en een briefje voor het exit-ticket.
 - [`rugzak.py`](rugzak.py) voor opdracht 7 (extra), klaargezet in de digitale leeromgeving. De tijden hangen af van de computer: meet vooraf zelf n = 16 en pas 0,09 in opdracht 7a aan als het sterk afwijkt.
 - Slide 3, 4, 7, 9, 11 en 13 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.
 - Bron voor de leeftijd van het heelal (slide 7, opdracht 6d): ongeveer 13,8 miljard jaar, Planck Collaboration (2020), Planck 2018 results. VI. Cosmological parameters, Astronomy & Astrophysics 641, A6, https://doi.org/10.1051/0004-6361/201833910 (geraadpleegd 7 december 2026). 2¹⁰⁰ stappen zijn dan ongeveer 2900 keer de leeftijd van het heelal.
