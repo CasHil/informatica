@@ -12,9 +12,9 @@ Heeft Minecraft Windows nodig, of Windows Minecraft? Tweetallen stapelen twaalf 
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.6 Gegevens in bestanden: CSV, JSON en XML (laatste les van domein C; geen inhoudelijke voorkennis) |
 | **Volgende les** | E1.2 Processor en geheugen |
-| **Voorkennis** | een variabele is een vakje in het geheugen (D1.2); een programma is tekst die de computer uitvoert (D1.1) |
+| **Voorkennis** | een variabele is een vakje in het geheugen (D1.2, rekenen met variabelen); een programma is tekst die de computer uitvoert (D1.1, het eerste programma) |
 
-Deze les legt de drie woorden vast die heel domein E gebruikt: **fysieke laag, logische laag, toepassingslaag**. E1.2 en E1.3 kijken in de fysieke laag, E1.4 en E1.5 in de logische laag, E1.6 tot en met E1.9 behandelen het netwerk met een eigen indeling in lagen.
+Deze les legt de drie woorden vast die heel domein E gebruikt: **fysieke laag, logische laag, toepassingslaag**. E1.2 en E1.3 (processor en geheugen) kijken in de fysieke laag, E1.4 en E1.5 (besturingssysteem en vertalen) in de logische laag, E1.6 tot en met E1.9 behandelen het netwerk met een eigen indeling in lagen.
 
 ## Leerdoelen
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en 
 - C: het toetsenbord is invoer, geen plek om te bewaren.
 - D: Python is een programma dat draait; de 5 staat in het geheugen.
 
-Vraag daarna: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip. Dan nog één vraag uit C4.1: "Wat is het grootste getal dat in een byte past?" (255). Weet de klas dat niet, noteer het dan voor E1.2.
+Vraag daarna: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip. Dan nog één vraag uit C4.1 (bits en bytes): "Wat is het grootste getal dat in een byte past?" (255). Weet de klas dat niet, noteer het dan voor E1.2.
 
 **Slide 3, een halve minuut.** Het overzicht van de unit: eerst de drie lagen, dan de fysieke laag van binnen, dan besturingssysteem en vertalen, dan het netwerk.
 
@@ -92,15 +92,7 @@ Zeg erbij: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerk
 
 **Slide 9, 6 minuten.** "Opslaan in Word", één klik per denkstap. Vraag voor klik 2: "Praat Word nu rechtstreeks met de opslagchip?" Laat twee leerlingen gokken.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik typ een werkstuk in Word. Alles wat je nu ziet, gebeurt in de toepassingslaag." |
-| 1 | "Ik klik op Opslaan. Word weet dat het bestand bewaard moet worden. Maar Word weet niet hoe een opslagchip werkt." |
-| 2 | "Dus Word vraagt het aan de laag eronder: het besturingssysteem. Dat is de logische laag." |
-| 3 | "Het besturingssysteem weet hoe deze chip werkt en stuurt hem aan. Nu zijn we in de fysieke laag." |
-| 4 | "De chip schrijft de bits. Nu is je werkstuk blijvend opgeslagen, ook als de computer uitgaat." |
-| 5 | "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag." |
-| 6 | "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt." |
+De zinnen per klik staan in de notities.
 
 Vraag vanaf klik 3 steeds: "In welke laag zijn we nu?" Zeg bij klik 2 en 6: "Elke laag praat alleen met de laag onder zich en de laag boven zich." Laat na klik 6 een leerling uitleggen waarom Word nooit rechtstreeks met de chip praat. Pas de regel daarna toe op een nieuw geval, op de wisbordjes: "Je speelt een liedje af in Spotify. Welke laag zit tussen Spotify en de luidspreker?" Goed: de logische laag.
 
@@ -138,7 +130,7 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk, samen met wat niet af is. Reken op 10 tot 15 minuten. Deel 6c is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -185,8 +177,8 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling.
 - Per tweetal twaalf kaartjes, geknipt uit het werkblad (reken op vijf minuten knippen).
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
 - Op slide 5 en 9 klik je per stap; terugklikken werkt ook.
 - Bron voor de drie lagen: examenprogramma informatica havo/vwo, subdomein E1 (examenblad.nl, examenjaar 2026), en SLO, Handreiking schoolexamen informatica havo/vwo, subdomein E1, https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/ (geraadpleegd 8 december 2026).

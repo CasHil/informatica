@@ -23,7 +23,7 @@ clicks: 1
 
 # Waar staat x = 5 in de computer?
 
-Je typte dit bij het programmeren. Schrijf de letter op je wisbordje.
+Je typte dit bij het programmeren.
 
 <Keuze :opties="['Op het scherm', 'In het geheugen', 'In het toetsenbord', 'In Python zelf']" :goed="1" />
 
@@ -40,16 +40,16 @@ Ik zeg erbij: "Het geheugen is een onderdeel van de computer dat je kunt aanrake
 layout: default
 ---
 
-# In dit blok bouw je een computer in lagen op
+# Wat gaan we de komende lessen doen?
 
-- E1.1: de drie lagen
-- E1.2 en E1.3: de fysieke laag van binnen
-- E1.4 en E1.5: besturingssysteem en vertalen
-- E1.6 tot en met E1.9: netwerk en web
+- Vandaag: wat zit waar in een computer
+- Daarna: de onderdelen van binnen
+- Dan: het besturingssysteem en vertalen
+- Tot slot: netwerk en web
 
 <!--
 OVERZICHT (binnen de drie minuten van het begin, een halve minuut). Dit is de eerste les van unit E1.
-Ik zeg: "Vandaag leggen we de woorden vast. Daarna kijken we in de onderste laag, dan naar het besturingssysteem en hoe een programma wordt vertaald, en tot slot hoe computers met elkaar praten. Steeds kijken we per laag."
+Ik zeg: "Vandaag leggen we de woorden vast. Daarna kijken we naar de onderdelen van binnen, dan naar het besturingssysteem en hoe een programma wordt vertaald, en tot slot hoe computers met elkaar praten. Steeds kijken we per laag."
 -->
 
 ---
@@ -58,7 +58,7 @@ layout: statement
 
 # Wat heeft wat nodig?
 
-Onderaan ligt wat niets anders nodig heeft
+Leg met je buur de kaartjes in rijen. Onderaan ligt wat niets anders nodig heeft.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik deel de kaartjes uit, één set per tweetal. Ik zeg alleen de regel:
@@ -92,7 +92,7 @@ Nog geen namen. Een leerling zegt in eigen woorden wat de drie rijen zijn.
 
 <div class="les-bijschrift">
 
-In het examenprogramma: fysiek, logisch, toepassingen. Logisch: onder andere het besturingssysteem.
+In het examenprogramma heten ze fysiek, logisch en toepassingen.
 
 </div>
 
@@ -115,9 +115,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Indelen: elk voorbeeld in zijn laag
-- Aanwijzen: de laag tussen Word en chip
-- Bepalen: welke laag verandert bij een aanpassing
+- Elk voorbeeld in zijn laag indelen
+- De laag tussen Word en opslagchip aanwijzen
+- Bepalen welke laag verandert bij een aanpassing
 
 </Stagger>
 
@@ -230,6 +230,8 @@ class: cols-2-slide
 
 # Samen: een pinautomaat in drie lagen
 
+Werkblad opdracht 2. Fysiek, logisch of toepassing?
+
 <div class="cols-2">
 <div>
 
@@ -266,11 +268,7 @@ Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdrac
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Begin aan opdracht 6. Wat niet af is, maak je thuis.
-
-</div>
+Thuis: opdracht 6 en wat niet af is. Klaar? Begin alvast.
 
 <Timer :minuten="10" />
 
@@ -286,8 +284,10 @@ Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 
 # Wat neem je mee uit deze les?
 
+Schrijf op een briefje, met je naam erop.
+
 1. Noem een voorbeeld uit elke laag
-2. Welke laag zit tussen Word en chip?
+2. Welke laag zit tussen Word en de opslagchip?
 3. Je koopt meer opslag. Welke laag verandert?
 4. Wat snap je nog niet helemaal?
 

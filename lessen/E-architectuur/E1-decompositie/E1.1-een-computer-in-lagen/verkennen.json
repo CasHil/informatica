@@ -4,14 +4,14 @@
     "dia": 5,
     "slug": "drie-lagen-van-een-computer",
     "titel": "De drie lagen van een computer",
-    "intro": "Je ziet twaalf kaartjes met onderdelen en programma's door elkaar. Bedenk bij elk kaartje wat het nodig heeft om te werken. Klik daarna op **Volgende**: elke stap legt één laag neer, van onder naar boven.",
+    "intro": "Wat heeft wat nodig om te werken? Je ziet twaalf kaartjes door elkaar. Klik op **Start** en daarna op **Volgende**: elke klik legt één rij neer.",
     "opdrachten": [
       {
         "vraag": "Waarom ligt Windows onder WhatsApp? Bedenk het eerst zelf en klik daarna door tot het einde.",
         "antwoord": "WhatsApp heeft een besturingssysteem nodig om te draaien. Windows heeft WhatsApp niet nodig. Wat iets anders nodig heeft, ligt erboven."
       },
       {
-        "vraag": "Klik één keer op **Volgende**. Welke kaartjes liggen nu onderaan, en wat hebben ze gemeen?",
+        "vraag": "Klik één keer op **Start**. Welke kaartjes liggen nu onderaan, en wat hebben ze gemeen?",
         "antwoord": "Processor, scherm, accu en werkgeheugen. Het zijn onderdelen die je kunt aanraken. Ze hebben alleen stroom nodig, geen ander programma."
       },
       {
@@ -53,7 +53,7 @@
     "component": "Lagenreis",
     "slug": "opslaan-door-de-lagen",
     "titel": "Opslaan door de lagen",
-    "intro": "Je typt een werkstuk in Word en klikt op Opslaan. De laag waar het nu gebeurt, kleurt donker. Klik op **Volgende** en volg de pijl.",
+    "intro": "Praat Word zelf met de opslagchip? Je slaat een werkstuk op in Word. Klik op **Start** en volg de donkere laag.",
     "opdrachten": [
       {
         "vraag": "Praat Word rechtstreeks met de opslagchip? Voorspel het eerst en klik dan door tot de opslagchip aan de beurt is.",
