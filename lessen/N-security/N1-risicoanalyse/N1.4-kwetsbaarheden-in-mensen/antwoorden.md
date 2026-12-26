@@ -101,6 +101,8 @@ Uitvoer: 14.
 
 **f.** (T2) Met `kans_minstens_een(0.01, aantal) < 0.9` komt er 230 uit (bij 229 is de kans 89,99%, bij 230 90,09%).
 
+**g.** (I) Volgens de formule niet: `(1 - p) ** n` wordt heel klein, maar nooit 0, dus de kans blijft onder 100%. Python print bij `kans_minstens_een(0.05, 10000)` toch `1.0`. De rest is zo klein dat de computer hem in een kommagetal niet meer kan opslaan.
+
 ## Exit-ticket
 
 1. (T1) 1 min 0,95^20 = 0,6415, dus ongeveer 64%. (Doel 1.) Veelgemaakte fouten: 5% (de kans van één persoon), 100% (5% twintig keer opgeteld) en 36% (het antwoord op de omgekeerde vraag: niemand klikt).

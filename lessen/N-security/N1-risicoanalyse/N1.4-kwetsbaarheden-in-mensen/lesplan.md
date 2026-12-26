@@ -128,8 +128,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 1 en 2c tot en met 2e, vwo opdracht 1c, 1d, 3a tot en met 3c, 4a en 4b. Vond je opdracht 2 lastig, begin dan met 2a.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 12 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 3d en 3e.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 3d en 3e. Zonder computer maakt de leerling 5a tot en met 5c met de rekenmachine.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -185,7 +185,7 @@ Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4, 7, 11 en 13 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 15: het kader met de formule verklapt anders de ontdekking. De hints staan achteraan.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en rekenmachines; de telefoon blijft dicht.
 - Een computer met Python, thuis, voor opdracht 5.
 - De klikken op slide 4 zijn vooraf getrokken met kans 5% en staan vast. De kansen per persoon (5%, 1%, 0,1%) zijn rekenvoorbeelden, geen metingen; cijfers over hoeveel inbraken door mensen komen, verschillen per bron en staan daarom niet in de les.
