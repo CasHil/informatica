@@ -49,6 +49,10 @@ Opmerkingen bij de tabel:
 - **D:** het model heeft geen toeval, dus één run is genoeg. Wie toch herhaalt en ziet dat er steeds hetzelfde uitkomt, mag dat bij "herhaling" opschrijven.
 - **E:** het model is geen medisch advies. Het dal (het laagste uitvoerpunt in het laatste interval) is bij interval 8 gelijk aan 44,1 mg.
 
+## Opdracht 7 (extra)
+
+(I) Het antwoord hangt van het model af. Goed: de leerling voorspelt, probeert een waarde ver buiten de tabel en zegt of de conclusie nog klopt. Voorbeelden: bij model B met groei 2,5 en plaats 1000 springt het aantal heen en weer en gaat het boven de plaats uit. Bij model D met inleg 0 en rente 0 haalt het saldo nooit 3000.
+
 ## Een conclusie op de drie niveaus (model B)
 
 - **Niveau 1:** "Op een groot eiland duurt het langer." (geen getallen, en het eiland is geen echt eiland)

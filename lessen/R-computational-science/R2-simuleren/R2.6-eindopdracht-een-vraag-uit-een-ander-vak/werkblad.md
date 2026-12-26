@@ -3,6 +3,8 @@
 Naam: ............................................  Klas: ..............
 Mijn model (A tot F): ........   Partner: ............................
 
+**Dit leer je.** Je stelt een vraag aan je eigen model en beantwoordt die met een eerlijke proef.
+
 Houd je werkblad van R2.5 erbij (modelkaart, handrekening, logboek). Het model heb je samen met je partner gebouwd. De vraag, de proeven, de conclusie en het verslag maak je alleen.
 
 ## Opdracht 1: laat zien dat je model draait (mijlpaal 2)
@@ -33,9 +35,16 @@ b. Vul het proefplan in.
 | Ik meet (één getal dat het model uitrekent) | |
 | Herhaling (zonder toeval: één run; met toeval: minstens 20 runs, vwo 50) | |
 
-c. Kan je model deze vraag beantwoorden zonder dat je er iets aan toevoegt? Zo niet, maak je vraag kleiner.
+c. Controleer of je model de vraag kan beantwoorden zonder iets nieuws. Zo niet, maak je vraag kleiner.
 
-d. Laat mijlpaal 3 aftekenen. Afgetekend: ........ (paraaf docent)
+d. Laat je buur controleren en aftekenen.
+
+- [ ] De vraag heeft iets om te meten.
+- [ ] Eén instelling verandert, met waarden.
+- [ ] Er staat wat gelijk blijft.
+- [ ] Het aantal runs staat erbij.
+
+Afgetekend: ........ (paraaf buur of docent)
 
 ## Opdracht 3: doe de proef
 
@@ -60,7 +69,7 @@ a. Schrijf je conclusie in één of twee zinnen. Vwo: noem ook één aanname van
 
 ...............................................................................................
 
-b. Laat mijlpaal 4 aftekenen. Afgetekend: ........ (paraaf docent)
+b. Laat je buur controleren: een tabel met minstens drie waarden en een conclusie in drie delen. Afgetekend: ........ (paraaf buur of docent)
 
 ## Opdracht 6: schrijf het verslag (mijlpaal 5)
 
@@ -110,3 +119,23 @@ Je krijgt alleen een cijfer als je het verslag hebt ingeleverd en het gesprek he
 | Verslag schrijven (havo ongeveer 45 minuten, vwo ongeveer 60) | thuis | |
 | Verslag inleveren | ................ | |
 | Gesprek | ................ | |
+
+## Opdracht 7: waar houdt je conclusie op? (extra)
+
+Bestaat er een waarde waarbij je conclusie niet meer klopt? Voorspel eerst, probeer het dan en leg uit wat je ziet.
+
+..........................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 2, hint 1.** Kies eerst wat je wilt meten: een tijd, een aantal of een hoogste waarde?
+- **Opdracht 2, hint 2.** Kijk op je modelkaart. Over welke instelling ben je nieuwsgierig?
+- **Opdracht 2, hint 3.** Vul in: "Na hoeveel ... is ... bij ...?"
+- **Opdracht 3, hint 1.** Verander in je programma alleen die ene waarde. Draai en schrijf de uitkomst op.
+- **Opdracht 3, hint 2.** Zoek je het eerste moment? Zet een `if` in de lus die print als het zover is.
+- **Opdracht 5, hint 1.** Lees het kader. Welk van de drie delen mist je zin nog?
+- **Opdracht 5, hint 2.** Zet na je getallen tussen haakjes wat gelijk bleef.
+- **Opdracht 6, hint 1.** Leg je twee werkbladen en je logboek naast de zes delen. Wat heb je al?
+- **Opdracht 7, hint 1.** Probeer een veel grotere of veel kleinere waarde dan in je tabel.

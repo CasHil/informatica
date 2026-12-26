@@ -39,17 +39,17 @@ De doelen komen op slide 6, nadat de klas heeft gezien dat de tijd tot een vol e
 | 0:11 | Leerdoelen | 6 | Noemt de doelen | Luistert |
 | 0:12 | Controle van begrip | 7 | Welke proef is eerlijk? | Schrijft een letter op |
 | 0:14 | Voordoen | 8 | Het proefplan voor sparen, 5 klikken | Zegt mee wat verandert en wat gelijk blijft |
-| 0:19 | Begeleide inoefening | 9 | De niveaus van de conclusie | Beoordeelt twee voorbeeldzinnen |
+| 0:19 | Begeleide inoefening | 9 | Deelt werkblad uit, niveaus van de conclusie | Beoordeelt twee voorbeeldzinnen |
 | 0:22 | Controle van begrip | 10 | Welke conclusie scoort het hoogst? | Schrijft een letter op |
 | 0:24 | Planning | 11 | De route, inleverdatum en gesprek | Schrijft de data op |
 | 0:25 | Controle van begrip | 12 | Een AI-chatbot schrijft je code | Schrijft een letter op |
-| 0:27 | Zelfstandig werken, deel 1 | 13 | Tekent mijlpaal 3 af | Opdracht 2 op papier |
-| 0:33 | Zelfstandig werken, deel 2 | 14 | Loopt rond, tekent mijlpaal 4 af | Opdracht 3 en 5 op de computer |
+| 0:27 | Zelfstandig werken, deel 1 | 13 | Doet steekproeven bij mijlpaal 3 | Opdracht 2 op papier |
+| 0:33 | Zelfstandig werken, deel 2 | 14 | Loopt rond, steekproeven bij mijlpaal 4 | Opdracht 3 en 5 op de computer |
 | 0:46 | Afsluiting | 15 | Exit-ticket, sluit het thema af | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, en de klas zegt mee.
 
-> **Loopt de les uit?** Geef bij slide 9 één voorbeeldzin in plaats van twee (1 minuut) en vat slide 11 samen in één zin (1 minuut). Sla de drie controles, het aftekenen van mijlpaal 3 en het exit-ticket nooit over; mijlpaal 4 wordt dan huiswerk.
+> **Loopt de les uit?** Geef bij slide 9 één voorbeeldzin in plaats van twee (1 minuut) en vat slide 11 samen in één zin (1 minuut). Sla de drie controles, de controle van mijlpaal 3 en het exit-ticket nooit over; mijlpaal 4 wordt dan huiswerk.
 
 ## Voorkennis activeren
 
@@ -61,7 +61,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, en 
 
 Daarna mondeling: "Wat doet `random.seed` in een model met toeval?" Goed: dezelfde seed geeft dezelfde run. Je hebt dat straks nodig bij de herhaling in het proefplan.
 
-**Slide 3, 4 minuten.** Tweetallen laten aan een buurtweetal zien dat hun model draait; het buurtweetal tekent opdracht 1 af. Doe steekproeven: "Leg regel 4 uit." Wie nog geen werkend model heeft, repareert het nu en begint later aan deel 1.
+**Slide 3, 4 minuten.** Tweetallen laten aan een buurtweetal zien dat hun model draait; de punten staan op de dia. Aftekenen (opdracht 1) doen ze bij slide 9, als ze het werkblad krijgen. Doe steekproeven: "Leg regel 4 uit." Wie nog geen werkend model heeft, repareert het nu en begint later aan deel 1.
 
 ## Uitleg in kleine stappen
 
@@ -79,13 +79,7 @@ Daarna mondeling: "Wat doet `random.seed` in een model met toeval?" Goed: dezelf
 
 **Slide 8, 5 minuten.** Het proefplan voor model D (sparen), één klik per regel.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de vraag, precies: na hoeveel jaar is het saldo 3000, bij drie inleggen?" |
-| 2 | "Ik verander één ding: de inleg, 50, 100 en 150." |
-| 3 | "Al het andere blijft gelijk: begin 1000, rente 0,02." |
-| 4 | "Ik meet het eerste jaar met een saldo van 3000 of meer." |
-| 5 | "Hoe vaak? Eén keer: dit model heeft geen toeval. Bij verval of de epidemie herhaal ik juist vaak." |
+De zinnen per klik staan in de notities.
 
 De uitkomst is 23, 15 en 11 jaar. Vraag: "Halveert de tijd als je twee keer zoveel inlegt?" Nee, 15 tegen 23, want ook de rente over het begin telt mee. Sluit af met: "Dit is mijn plan. Pas als het klopt, draai ik het programma."
 
@@ -111,9 +105,9 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 13, 6 minuten: opdracht 2, op papier.** Iedereen werkt alleen, op het model van het tweetal, met een eigen vraag. Teken mijlpaal 3 af als er een vraag staat met iets om te meten, één instelling met waarden verandert, staat wat gelijk blijft en de herhaling genoemd is (bij toeval minstens 20 runs, vwo 50). Ontbreekt er iets, geef dan één opmerking; zit een leerling vast, pak dan een voorbeeldvraag uit de tabel hieronder.
+**Slide 13, 6 minuten: opdracht 2, op papier.** Iedereen werkt alleen, op het model van het tweetal, met een eigen vraag. Dertig keer aftekenen past niet in zes minuten. Daarom controleert de buur de vier punten van opdracht 2d en tekent af; jij doet steekproeven (bij toeval minstens 20 runs, vwo 50). Vast? Eerst een hint achter op het werkblad, dan de buur, dan jij. Zit een leerling vast, pak dan een voorbeeldvraag uit de tabel hieronder.
 
-**Slide 14, 13 minuten: opdracht 3 en 5, op de computer.** Iedereen draait een eigen proef met het gezamenlijke model. Teken mijlpaal 4 af bij een tabel met minstens drie waarden en een conclusie in drie delen. Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
+**Slide 14, 13 minuten: opdracht 3 en 5, op de computer.** Iedereen draait een eigen proef met het gezamenlijke model. De buur tekent mijlpaal 4 af bij een tabel met minstens drie waarden en een conclusie in drie delen; jij doet steekproeven. Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
 
 De eerste twee minuten van elk deel werkt iedereen alleen. Begin bij wie bij controle 1 of 2 fout zat, met het proefplan voor model D zoals op slide 8. Zie je twee veranderde instellingen, een conclusie zonder voorwaarden of een model met toeval dat één keer gedraaid is, vraag dan: "Wat veranderde je? Wat bleef gelijk? Hoe vaak draaide je?"
 
@@ -125,6 +119,7 @@ De eerste twee minuten van elk deel werkt iedereen alleen. Begin bij wie bij con
 | 4 | Een tweede proef | extra | thuis |
 | 5 | Conclusie | drie delen | drie delen en een aanname |
 | 6 | Verslag | thuis | thuis |
+| 7 | Waar houdt je conclusie op? | extra | extra |
 
 **Huiswerk:** mijlpaal 4 als die nog niet af is, en het verslag. Havo ongeveer 45 minuten, vwo ongeveer 60 (met de tweede proef). Daarna volgt het gesprek.
 
@@ -199,7 +194,7 @@ Sluit het thema af (laatste minuut): "Jullie hebben een model gebouwd, getest en
 
 - **Havo:** één proef met één instelling en drie waarden, één controlefeit, een conclusie in drie delen.
 - **Vwo:** twee proeven (de tweede thuis, opdracht 4), twee controlefeiten en 50 runs bij een model met toeval. De conclusie noemt ook een aanname, bijvoorbeeld "de instelling groei is elk jaar hetzelfde" bij de konijnen.
-- **Sneller klaar:** opdracht 4.
+- **Sneller klaar:** opdracht 4 of 7.
 - **Meer steun nodig:** model D of B, een voorbeeldvraag uit de tabel, en het proefplan samen invullen.
 
 ## Misconcepties
@@ -217,8 +212,8 @@ Sluit het thema af (laatste minuut): "Jullie hebben een model gebouwd, getest en
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het werkblad van R2.5 erbij.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. Computers vanaf het begin.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het werkblad van R2.5 erbij. Deel het nieuwe blad pas uit bij slide 9: het verklapt wat een goede vraag is.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Een computer per leerling, vanaf het begin.
 - Bepaal vóór de les de inleverdatum van het verslag en de dagen van de gesprekken (slide 11). Reken op ongeveer 5 minuten per leerling.
 - Te laat inleveren, herkansing en de weging van het cijfer volgen de regels van de school (PTA); de rubric bepaalt alleen de punten.
 - De getallen op de slides (12, 13 en 15 jaar; 23, 15 en 11 jaar) komen uit de programma's van model B en D uit R2.5 en zijn nagerekend met Python 3.15.
