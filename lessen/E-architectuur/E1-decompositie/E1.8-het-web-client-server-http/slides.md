@@ -12,7 +12,7 @@ layout: cover
 Wat zegt je browser echt?
 
 <!--
-Les E1.8. Vorige les: adressen, namen en routes (E1.7). Volgende les: een app ontleden in lagen (E1.9).
+Les E1.8. Vorige les: adressen, namen en routes (E1.7). Volgende les: een app ontleden, alle lagen samen (E1.9).
 Klaarleggen: werkblad E1.8 (één per leerling, met de afgedrukte uitwisselingen; uitdelen bij slide 16), een los briefje per tweetal, wisbordjes, briefjes voor het exit-ticket.
 Liever live: een computer met Python of de ontwikkelaarstools van een browser (zie lesplan, Materiaal). Alles staat ook op papier in het werkblad.
 -->
