@@ -110,6 +110,14 @@ De enige fout is een L die voor een T werd aangezien. Het model herkent T's bete
 
 O en X: de verschillen zijn groter (een O heeft een ring van zwarte vakjes, een X twee diagonalen), dus de score is meestal hoger. Het model heeft nog steeds geen idee van vorm: een O die verschoven staat, is voor het model een andere tekening. Eigen antwoord; kijk of het tweetal meet en een reden noemt.
 
+## Fop je model (extra)
+
+**a.** (T2) Bijvoorbeeld een kleine T linksonder: twee lege regels, dan `###..`, `.#...` en `.#...`. Het model van de zes startvoorbeelden zegt dan L.
+
+**b.** (I) De zwarte vakjes liggen waar het model negatieve gewichten heeft, links en onderaan. Het model telt zwarte vakjes per plek en kent de vorm niet.
+
+**c.** (I) Alleen als er van elke plek en grootte voorbeelden zijn. Zelfs dan is het niet zeker: een model met één neuron geeft elk vakje maar één gewicht, voor alle plekken van de T samen.
+
 ## Reflectieformulier
 
 1. (R, doel 1) Tekeningen van T en L, elk met de letter erboven. Beide letters moeten erin: het model leert door te vergelijken; heeft het alleen T's, dan is "altijd T" al 100% goed en leert het niets. Veelgemaakt: "zodat er genoeg tekeningen zijn" (telt alleen aantal, niet de letters), of alleen de eigen tekeningen noemen en de letters vergeten.

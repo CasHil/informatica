@@ -80,14 +80,7 @@ Na klik 4 (200 rondes) is de bovenste rij blauw en zijn de linkerkolom en de ond
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 4 minuten.** Reken één stap van het leren voor. Het model krijgt een T (doel 1) en zegt 0,1. Per klik verschijnt een stuk van de code.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het model geeft een getal tussen 0 en 1: hoe zeker het is dat het een T is. Nu zegt het 0,1. Maar het is een T." |
-| 2 | "De fout is 0,1 min 1, dus min 0,9. Een grote fout, en negatief: het model zat te laag." |
-| 3 | "Is een vakje wit, dan is het 0 en verandert er niets. Is het zwart, dan verandert het gewicht met min 0,1 keer min 0,9 keer 1: plus 0,09. Het gewicht gaat omhoog." |
-| 4 | "De bias doet hetzelfde, voor een vakje dat altijd 1 is. Dan komt het volgende voorbeeld." |
+**Slide 9, 4 minuten.** Reken één stap van het leren voor. Het model krijgt een T (doel 1) en zegt 0,1. Per klik verschijnt een stuk van de code. De zinnen per klik staan in de notities.
 
 Noem bij elke regel de waarden hardop. Haakt de klas af, zet dan één vakje op het bord en reken samen dat ene gewicht uit. Wijs bij klik 3 terug naar slide 5: het vakje dat omhoog gaat, wordt blauwer.
 
@@ -144,8 +137,9 @@ Stel de tweetallen zelf samen: een vlotte programmeur naast iemand die het nog s
 | Stap 8 | verdieping | Eén verbetering proberen en meten | als er tijd is | ja |
 | Verwarringstabel | synthese | Functie `verwarring` schrijven | nee | ja |
 | Twee andere letters | verdieping | Zelfde practicum met bijvoorbeeld O en X | extra | extra |
+| Fop je model | synthese | Een T maken die het model voor een L aanziet | extra | extra |
 
-Wie onder de 80% zat bij controle 1, werkt de eerste minuten met jou aan stap 3. Laat de leerlingen de bestanden al aan het eind van I2.6 klaarzetten; opstarten kost anders 2 tot 3 minuten. Wie alles uittypt in plaats van te kopiëren, maakt 6 tekeningen in plaats van 8.
+Wie onder de 80% zat bij controle 1, werkt de eerste minuten met jou aan stap 3. Laat de leerlingen de bestanden al aan het eind van I2.6 klaarzetten; opstarten kost anders 2 tot 3 minuten. Wie alles uittypt in plaats van te kopiëren, maakt drie tekeningen per letter in plaats van vier.
 
 Wat je vaak ziet:
 
@@ -154,7 +148,7 @@ Wat je vaak ziet:
 - 100% op beide: "Probeer een T die een rij lager staat. Wat doet het model?"
 - Een tweetal dat de gewichten niet leest: "Welk vakje heeft het hoogste gewicht? Past dat bij jullie tekeningen?"
 
-**Huiswerk.** Wie mijlpaal 3 niet haalde, maakt stap 5 tot en met 7 af (ongeveer 15 minuten). Iedereen bewaart `voorbeelden.txt`, `test.txt`, `leer.py` en het werkblad voor I3.2.
+**Huiswerk.** Wie mijlpaal 3 niet haalde, maakt stap 5 tot en met 7 af (ongeveer 15 minuten). Wie thuis geen computer heeft, maakt dit af aan het begin van I3.2. Iedereen bewaart `voorbeelden.txt`, `test.txt`, `leer.py` en het werkblad voor I3.2.
 
 ## Afsluiting (exit-ticket)
 
@@ -192,10 +186,10 @@ Sorteer de formulieren na de les op vraag 2. Heeft minder dan 80% die goed, begi
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (stappen, mijlpalenlijst, logboek, reflectieformulier en verwarringstabel), één per tweetal.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (stappen, mijlpalenlijst, logboek, reflectieformulier en verwarringstabel), één per tweetal. Deel het uit bij slide 11: eerder verklapt het de ontdekking.
 - Bestanden bij deze les: [`leer.py`](materiaal/leer.py) (met een gat in `voorspel`), `voorbeelden.txt` (zes startvoorbeelden) en `test_voorbeeld.txt` (twaalf tekeningen als reservetest). Geef de leerlingen `leer.py` en `voorbeelden.txt`; houd `test_voorbeeld.txt` achter als reserve.
 - Een computer met Python 3.11 of nieuwer per tweetal, met Thonny of een andere editor. Er zijn geen extra bibliotheken nodig.
-- Wisbordjes en stiften, papier met een leeg raster van 5 bij 5 (slide 4) en je eigen mijlpalenlijst.
+- Eén wisbordje en stift per leerling, per leerling een blaadje met een leeg raster van 5 bij 5 (slide 4), en je eigen mijlpalenlijst.
 - Een manier om bestanden uit te wisselen: schoolmail, een gedeelde map of een USB-stick. Is er niets, dan typen de tweetallen elkaars tekeningen over; dat kost twee minuten extra.
 - De gewichten op slide 5 komen uit een echte run van `leer.py` met `voorbeelden.txt`.
 - `leer.py` meldt zelf drie fouten in het Nederlands: een verkeerde tekening, maar één letter in het bestand, of een ontbrekend bestand.

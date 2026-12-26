@@ -9,7 +9,7 @@ layout: cover
 
 # Train je eigen model
 
-Practicum
+Herkent het ook de tekeningen van je buren?
 
 <!--
 Les I3.1. Vorige les: past dit bij AI (I2.6). Volgende les: eindopdracht (I3.2).
@@ -42,7 +42,7 @@ clicks: 3
 
 - Vandaag: jij traint een eigen model
 - Volgende les: jij bouwt een toepassing
-- Daarna (vwo): hoe een model bijstelt
+- Daarna (vwo): waarom trainen werkt
 
 </Stagger>
 
@@ -55,7 +55,7 @@ Elke les bouwt voort op de vorige. Ik zeg dat vandaag de eerste stap is en dat w
 
 # Welke vakjes tellen voor een T?
 
-Kleur op je blaadje de vakjes die voor T pleiten, en die voor L.
+Kleur op je blaadje de vakjes die bij een T horen. Doe hetzelfde voor L.
 
 ```text
 T       L
@@ -95,6 +95,8 @@ build: words
 
 # Trainen is de <Marker>knoppen</Marker> bijstellen
 
+Elk vakje heeft een getal: het gewicht.
+
 <!--
 TERUGBLIK EN NAAM (0:09 tot 0:10). Je kent dit uit I2.3: de knoppen zijn alle gewichten en de bias samen. Een gewicht is hier het getal bij een vakje: hoe sterk dit vakje voor T pleit. De getallen heeft niemand getypt: ze komen uit de trainingsdata. Dit is een neuraal netwerk met één neuron (I2.3), zonder verborgen laag.
 Nieuw vergeleken met I2.2 en I2.4: daar zocht je de knoppen door te proberen en een proef te houden als de fout kleiner werd. Hier laat de fout zelf zien welke kant elke knop op moet. Dat zien we op slide 9.
@@ -108,9 +110,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Trainen: eigen data en een werkende `voorspel`
-- Uitleggen: wat twee scores samen zeggen
-- Verklaren: een fout, met rij en kolom
+- Een model trainen met je eigen tekeningen
+- Uitleggen wat twee scores samen zeggen
+- Een fout verklaren met rij en kolom
 
 </Stagger>
 
@@ -184,7 +186,7 @@ Daarna één nieuw geval samen op wisbordjes: het doel is L (0), het model zegt 
 
 ---
 
-# Deel 1: data klaar, model dat leert
+# Nu jij, deel 1: maak het model
 
 1. Werkblad stap 1 tot en met 4
 2. Eén typt, de ander denkt mee
@@ -219,12 +221,14 @@ Daarna deel 2: bestand van de buren opslaan als test.txt.
 
 ---
 
-# Deel 2: testen op andermans tekeningen
+# Nu jij, deel 2: test het model
 
 1. Werkblad stap 5 tot en met 8
 2. Wissel: de ander typt nu
 3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
+
+Vwo ook stap 8 en de verwarringstabel. Niet af? Thuis stap 5 tot 7.
 
 <Timer :minuten="12" />
 
