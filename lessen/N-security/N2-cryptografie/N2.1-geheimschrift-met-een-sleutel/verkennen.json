@@ -3,10 +3,10 @@
     "component": "Kraken",
     "slug": "letters-tellen",
     "titel": "Een geheimschrift kraken",
-    "intro": "Je ziet een onderschept briefje van 111 letters; elke letter is steeds door dezelfde andere letter vervangen. De sleutel ken je niet. Klik op **Volgende**: eerst worden de letters geteld, daarna ontcijfert de kraker stap voor stap letters.",
+    "intro": "Kun je een geheim briefje lezen zonder de sleutel? Elke letter is steeds door dezelfde andere letter vervangen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
-        "vraag": "Klik één keer op **Volgende**. Welke letter komt het vaakst voor?",
+        "vraag": "Klik op **Start**. Welke letter komt het vaakst voor?",
         "antwoord": "De W, 25 keer, op een briefje van 111 letters. Daarna komt de A (16 keer) en de X (12 keer)."
       },
       {
@@ -43,7 +43,7 @@
     "dia": 9,
     "slug": "letterpieken",
     "titel": "Pieken in een tekst",
-    "intro": "Hier zie je hoe vaak elke letter voorkomt in 417 letters Nederlandse tekst. Klik op **Volgende**: eerst met een gehusseld alfabet, dan met sleutelwoord HERFST. Kijk wat er met de pieken gebeurt.",
+    "intro": "Kun je in geheimschrift nog zien welke letter de E is? Je ziet hoe vaak elke letter voorkomt in 417 letters. Klik op **Start** en kijk naar de hoogste balk.",
     "props": {
       "fases": [
         "plain",
@@ -58,7 +58,7 @@
         "antwoord": "De E, 90 keer. Dat is veel meer dan elke andere letter."
       },
       {
-        "vraag": "Klik op **Volgende**: gehusseld alfabet. Wat is er met de hoogtes van de balken gebeurd?",
+        "vraag": "Klik op **Start**: gehusseld alfabet. Wat is er met de hoogtes van de balken gebeurd?",
         "antwoord": "De letters zijn anders, maar de hoogtes zijn dezelfde. De hoogste balk (90) staat nu bij de W. De vorm van de balken verraadt dus nog steeds welke letter de E is."
       },
       {
@@ -87,7 +87,7 @@
     "component": "SleutelwoordSpoor",
     "slug": "sleutelwoord",
     "titel": "Versleutelen met een sleutelwoord",
-    "intro": "Bij een sleutelwoord bepaalt elke letter van het woord hoeveel plekken een letter van je tekst opschuift: A is 0, B is 1, C is 2, enzovoort. Het woord herhaalt zich onder de tekst. Klik op **Volgende** en volg het versleutelen letter voor letter.",
+    "intro": "Kan dezelfde letter twee verschillende letters worden? Elke letter van het sleutelwoord zegt hoeveel je schuift: A is 0, B is 1. Klik op **Start** en volg de tekst letter voor letter.",
     "stappenMax": 8,
     "instellingen": {
       "tekst": {
@@ -141,7 +141,7 @@
     "component": "BeeldCijfer",
     "slug": "vaste-vervanging-in-een-plaatje",
     "titel": "Vervanging in een plaatje",
-    "intro": "Je ziet een plaatje van 8 bij 8 blokjes in vier kleuren: een huisje. Klik op **Volgende**: eerst wordt elke kleur door steeds dezelfde andere kleur vervangen, daarna schuift elke kleur op met een getal dat per plek verschilt.",
+    "intro": "Zie je het huisje nog als alle kleuren veranderen? Eerst krijgt elke kleur een vaste andere kleur, daarna hangt het van de plek af. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Kijk naar het plaatje met vaste vervanging. Wat zie je nog?",
