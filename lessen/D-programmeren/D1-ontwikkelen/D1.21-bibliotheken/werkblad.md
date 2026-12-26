@@ -55,6 +55,8 @@ Schrijf bij elke wens de regel code die hem vervult. Zoek de functie op de kaart
 
 ............................................................
 
+<div style="page-break-before: always"></div>
+
 > **Zo gebruik je een bibliotheek.** Zet bovenaan `import random`: elke bibliotheek heeft zijn eigen `import`. Een functie roep je aan met bibliotheek, punt, functie: `random.randint(1, 13)`. Kijk op de kaart bij "eruit". Geeft de functie iets terug, vang het dan op in een vakje. Geeft hij niets terug, dan verandert hij iets.
 
 ```python
@@ -114,9 +116,7 @@ print("Aan de beurt:", winnaar)
 
 **c.** Laat het programma daarna de lijst schudden en de hele volgorde printen: `Volgorde: ...`
 
-**d.** Je kunt bij dit programma niet één verwachte uitvoer opschrijven. Noem bij elke regel van de uitvoer één ding dat altijd moet kloppen.
-
-............................................................
+**d.** Je kunt bij dit programma niet één verwachte uitvoer opschrijven. Noem bij elke regel van de uitvoer één ding dat altijd moet kloppen. Voorbeeld: achter `Aan de beurt:` staat altijd een van de vier namen. Doe hetzelfde voor de andere twee regels.
 
 ............................................................
 
@@ -188,7 +188,7 @@ import random
 
 ZIJDEN = 6
 
-# Gooit één dobbelsteen en geeft het aantal ogen terug.
+# Gooit één dobbelsteen en geeft het getal terug dat boven ligt.
 def gooi():
     return 3
 
@@ -272,7 +272,7 @@ Pak jouw quiz van D1.19 (opdracht 6 van dat werkblad).
 
 **b.** Leg uit waarom je die twee regels juist daar zet.
 
-**c.** Je wilt maar twee vragen uit de quiz stellen, willekeurig gekozen en nooit twee keer dezelfde. Bouw dat en leg uit waarom er nooit een dubbele vraag komt.
+**c.** Laat het programma maar twee willekeurige vragen stellen, en nooit twee keer dezelfde. Bedenk twee manieren. Welke kies je, en waarom?
 
 ## Hints
 

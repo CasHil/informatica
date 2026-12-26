@@ -31,6 +31,7 @@ Brug: "In D1.9 gebruikte je er nog een. Wie weet hem nog?" random.randint. "Die 
 Ophaalvraag uit een eerdere unit (S.2), mondeling: "De robot kende maar drie opdrachten. Wat deed je als je 'twee keer vooruit' wilde?" De regel twee keer opschrijven. "Een computer kent alleen wat hem verteld is. Dat geldt vandaag ook voor Python."
 Traceervraag uit D1.13, mondeling, met op het bord x = len(["a", "b", "c"]) en print(x + 1): "Wat staat er op het scherm?" Vier. Wie 3 zegt, vergeet de + 1. Wie een foutmelding zegt, weet nog niet dat len een getal teruggeeft: dat heb ik straks nodig bij "eruit" op de kaart.
 Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Kom ik tijd tekort, dan sla ik de vraag over de robot over.
 -->
 
 ---
@@ -89,7 +90,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Een bibliotheek importeren en een functie aanroepen
-- Aflezen wat erin en eruit gaat
+- Aflezen wat erin gaat en wat eruit komt
 - Zeggen of een functie iets teruggeeft
 
 </Stagger>
@@ -190,6 +191,7 @@ Goed is D: de documentatie zegt dat beide grenzen meedoen.
 Wie B kiest, denkt aan range(1, 6): daar doet de 6 niet mee. Twee functies, twee afspraken. Daarom lees je de documentatie en gok je niet.
 Wie A of C kiest, denkt dat tellen altijd bij 0 begint.
 Minder dan 80% goed: terug naar de vorige slide, de zin "including both end points" samen lezen, en op het bord: randint(0, 2) geeft 0, 1 of 2.
+Wie vooruitloopt: "En random.randint(6, 1)?" Een ValueError: het eerste getal mag niet groter zijn dan het tweede.
 -->
 
 ---
@@ -255,7 +257,7 @@ clicks: 1
 
 # Samen: van wens naar regel code
 
-Werkblad opdracht 2. Zoek op de kaart, lees wat erin en eruit gaat.
+Werkblad opdracht 2. Zoek op de kaart en lees wat erin gaat en wat eruit komt.
 
 <p v-click>Schrijf op je wisbordje de regel die een willekeurige naam uit <code>namen</code> in <code>winnaar</code> zet.</p>
 
@@ -274,11 +276,11 @@ Minder dan 80% goed: 2c samen op het bord, en opdracht 3a doe ik voor op het gro
 # Nu jij: laat het toeval meedoen
 
 - Havo: opdracht 3, 4a en 4b
-- Vwo: opdracht 3, dan 6a tot 6c
+- Vwo: opdracht 3, dan 6a tot en met 6c
 - Eerste twee minuten alleen, zonder hulp
 - Vast? Lees een hint, vraag je buur
 
-Thuis havo: 4c, 4d en 5. Thuis vwo: 5 en 6d tot 6f. Klaar? Opdracht 7.
+Thuis havo: 4c, 4d en 5. Thuis vwo: 5 en 6d tot en met 6f. Klaar? Opdracht 7.
 
 <Timer :minuten="12" />
 
@@ -319,5 +321,5 @@ layout: end
 Hierna: je eigen programma
 
 <!--
-AFSLUITING (0:50). Vooruitblik op het practicum (D1.22 tot en met D1.25). Je kunt nu een probleem opdelen, leesbare code schrijven en bibliotheken gebruiken. Denk alvast na over een programma dat je zelf wilt maken.
+AFSLUITING (0:50, terwijl ik de briefjes ophaal). Vooruitblik op het practicum (D1.22 tot en met D1.25). Je kunt nu een probleem opdelen, leesbare code schrijven en bibliotheken gebruiken. Denk alvast na over een programma dat je zelf wilt maken.
 -->

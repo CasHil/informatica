@@ -71,7 +71,7 @@ Niet in deze les: `pip` (zeg in één zin dat het bestaat en dat het practicum h
 
 **Slides 3 tot 5, 8 minuten.** Leg niets uit over `import` of de punt.
 
-1. Slide 3, 4 minuten: werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten.
+1. Slide 3, 5 minuten (4 minuten werken): werkblad opdracht 1 in tweetallen, op papier, met de kaart. Het enige voorbeeld zijn de twee regels uit D1.9. De een schrijft en zegt wat hij doet, de ander let op fouten.
 2. Loop rond en let op `choice(namen)` zonder bibliotheek, een vergeten `import math` (1d) en `namen = random.shuffle(namen)`. Verbeter die laatste nog niet.
 3. Slide 4, 3 minuten: per wens leest een tweetal de regel voor, dan klik je. Bij de wortel: "Wat moest er bovenaan staan?" Bij `shuffle`: "Wie had `namen =` ervoor? Daar komen we op terug."
 4. Vóór de vierde klik: "Wat hebben deze drie regels gemeen?" Een leerling zegt het. Klik: bibliotheek, punt, functie.
@@ -116,14 +116,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 12 | Wat print het programma met `namen = random.shuffle(namen)`? | B (`None`) | 3 | Slide 11; op het bord: geeft iets terug of verandert iets |
 | 5 | 13 | Werkblad 2c: zet een willekeurige naam uit `namen` in `winnaar` | `winnaar = random.choice(namen)` | 1 en 2 | 2c samen; doe 3a voor op het grote scherm |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling ziet het verschil niet tussen ingebouwde functies van Python en functies uit een bibliotheek.
-- Moment 2, A (`sqrt(16)`): denkt dat `import` alle functies los op tafel legt. C: ziet `math` als functie. D: volgorde omgedraaid.
-- Moment 3, B (1 tot en met 5): past de regel van `range` toe; dit is de fout die de vraag moet vangen. A of C: denkt dat tellen bij 0 begint.
-- Moment 4, A (de geschudde namen): behandelt `shuffle` als `choice`. C: denkt dat er niets gebeurt. D: Python geeft geen fout, en daarom is deze fout lastig te vinden.
-- Moment 5: `choice(namen)` vergeet de bibliotheek; zonder `winnaar =` gaat de uitkomst verloren; `random.randint(namen)` is de kaart niet gelezen; `random.choice` zonder haakjes roept niets aan.
-
 **Slide 13, 5 minuten: werkblad opdracht 2.**
 
 1. 2a doe je voor: "Ik zoek op de kaart een willekeurig heel getal: `randint`. Erin: de laagste en de hoogste. Eruit: een getal, dus ik vang het op: `worp = random.randint(1, 6)`."
@@ -145,6 +137,8 @@ Wat een fout antwoord betekent:
 | 6 | verdieping | `datetime`, `from ... import`, een bestand `random.py`, `help()` | overslaan | a tot c in de les, d tot f thuis |
 | 7 | synthese | De quiz van D1.19 met geschudde vragen | extra | extra |
 
+Wat van de route niet af is, komt bij het huiswerk.
+
 Huiswerk havo is 4c, 4d en 5, ongeveer 25 minuten; vwo 5 en 6d tot 6f, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt de vragen van 5 en 6 die zonder kunnen en doet de rest in een tussenuur. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4). Let op:
@@ -164,7 +158,7 @@ Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe cont
 
 Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 7 … %, 8 … %. Vraag 3: `None` … %, de geschudde lijst … %. Wie bij vraag 1 de `import` of de bibliotheek vergat, krijgt het briefje terug met de foutmelding die Python zou geven. Heeft minder dan 80% vraag 3 goed, begin D1.22 dan met `kaarten = random.shuffle(kaarten)` op het bord.
 
-**Slide 16.** Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?
+**Slide 16.** Terwijl je de briefjes ophaalt. Vooruitblik: hierna begint het eigen programma. Wat wil je bouwen?
 
 ## Differentiatie havo/vwo
 
@@ -188,7 +182,7 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`). Het kader over de bibliotheek staat op bladzijde 2. Laat de klas het blad pas omdraaien bij slide 13.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Uitvoer met toeval is op de slides een voorbeeld (een worp van 4, de volgorde Daan, Sam, Noor). Bij echt uitvoeren is het elke keer anders.
