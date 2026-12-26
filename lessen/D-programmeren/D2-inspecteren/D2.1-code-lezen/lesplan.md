@@ -45,7 +45,7 @@ Vaste woorden: **eerst kijken, dan sporen, dan benoemen** (de leesaanpak). **Spo
 
 Het langste stuk uitleg achter elkaar is 9 minuten: het voordoen op slide 10 en de uitleg op slide 11, terwijl de klas de regel voorzegt.
 
-> **Loopt de les uit?** Klik slide 5 snel door (de klas heeft de tabel al op papier) en vraag alleen bij klik 4 door. Is dat niet genoeg, kort dan het zelfstandig werken in tot 7 minuten; havo maakt opdracht 4 thuis af, vwo opdracht 5. Sla controle 3 en 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik slide 5 snel door (de klas heeft de tabel al op papier) en vraag alleen bij klik 4 door. Is dat niet genoeg, kort dan het zelfstandig werken in tot 7 minuten; havo maakt opdracht 4 thuis af, vwo opdracht 6. Sla controle 3 en 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -68,7 +68,7 @@ Wie hier fout zit, haakt straks af bij de spoortabel. Vraag daarna mondeling:
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 4 tot 6 | Wie een patroon herkent en verder gokt, leest niet meer wat er staat (zelf ontdekt) | Een aanpak, functies |
-| 1 | 8 | Eerst kijken: waar begint het, welke functies zijn er, in welke volgorde draaien ze | Rekenen; kaders tekenen (D1.12) |
+| 1 | 8 | Eerst kijken: waar begint het, welke functies zijn er, in welke volgorde draaien ze | Een lus sporen; kaders tekenen (D1.12) |
 | 2 | 10 | Dan sporen: bij onbekende code kies je zelf de kolommen | Een lus in een lus; fouten in de code (D2.2) |
 | 3 | 11 | Dan benoemen: uit de kolommen lees je de rol van elk vakje, en zeg je wat de functie doet | Code herschrijven (D2.4, D2.5); alleen namen |
 
@@ -107,8 +107,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 9 | In welke volgorde komen de woorden op het scherm? | C (hallo, start, klaar) | 1 | Samen de regels aanwijzen: 8, 9, 5, 6, 2 |
 | 1b | 9 | Is de regel `def korting(prijs):` een onderdeel van het hoofdprogramma, ja of nee? | Nee | 1 | Slide 8, klik 1: een `def` slaat de functie alleen op |
 | 2 | 12 | Wat geeft `f([5, 5, 8])` terug? | B (1) | 2 | De tabel voor `[5, 5, 8]` samen op het bord |
-| 2b | 12 | Is de uitvoer van `f` raden op het oog sporen, ja of nee? | Nee | 2 | Zeg: sporen is elke ronde een regel in de tabel invullen |
-| 3 | 13 | Opdracht 2c: wat print het programma met `g`? | 2 | 2 | Ronde 4 tot en met 6 samen; opdracht 3 wordt voor iedereen de eerste |
+| 2b | 12 | Je raadt de uitvoer van `f`, zonder tabel. Is dat sporen, ja of nee? | Nee | 2 | Zeg: sporen is elke ronde een regel in de tabel invullen |
+| 3 | 13 | Opdracht 2c: wat print het programma met `g`? | 2 | 2 | De hele klas, ook vwo, doet 3a op het bord |
 | 4b | 14 | `toon` print een bedrag en geeft niets terug. Staat bij "eruit" op zijn functiekaart een getal, ja of nee? | Nee | 1 | Slide 8, klik 3: wat de functie print, komt niet terug |
 | 4 | 14 | Wat doet de functie `g`? | D (telt de getallen lager dan het vorige) | 3 | Slide 11: per kolom hardop lezen wat hij doet |
 
@@ -129,15 +129,17 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; begin anders opdracht 3 klassikaal. Alles op papier. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wie bij moment 3 of 4 onder de balk bleef, begint met jou aan opdracht 3.
+**Slide 15, 10 minuten.** Onder de 80%: de hele klas, ook vwo, doet eerst opdracht 3a samen op het bord. Boven de 80%: alleen wie het fout had, maakt 3a met jou. Alles op papier. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wie bij moment 3 of 4 een fout antwoord had, begint met jou aan opdracht 3a.
+
+Dit moet in de les af. Havo: 3 en 4a tot en met 4c. Vwo: 5a tot en met 5c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 3 | Een `while`-lus met een `if` sporen | in de les (4 min) | overslaan |
-| 4 | Een programma met twee functies en een lijst van dictionaries | in de les (6 min) | in de les (5 min) |
+| 4 | Een programma met twee functies en een lijst van dictionaries | in de les (6 min) | huiswerk |
 | 5a tot en met 5c | Een raadselfunctie met tekst sporen en benoemen | huiswerk | in de les (5 min) |
 | 5d en 5e | Een te vlotte zin weerleggen; namen | overslaan | in de les of thuis |
-| 6 | Doen twee functies hetzelfde? | extra | huiswerk |
+| 6 | Doen twee functies hetzelfde? | extra | in de les, rest thuis |
 | 7 | Zelf een raadsel schrijven voor je buur | extra | extra |
 
 Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 15 minuten. Wie thuis een computer heeft, mag de voorspelling controleren door het programma uit te voeren, maar pas na de voorspelling.
@@ -159,7 +161,7 @@ Wie wil, schrijft eronder wat hij nog niet snapt. Wie bij vraag 2 52 had, telde 
 ## Differentiatie havo/vwo
 
 - **Havo:** een lus met één `if` sporen en benoemen als de namen al helpen (opdracht 3 en 4). De raadselfunctie (5a tot en met 5c) is huiswerk.
-- **Vwo:** slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Thuis beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar code herschrijven (D2.5) en bewijzen dat code klopt (B1.8).
+- **Vwo:** slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Daarna beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar code herschrijven (D2.5) en bewijzen dat code klopt (B1.8).
 - **Sneller klaar:** opdracht 7, zelf een raadsel schrijven.
 - **Meer steun nodig:** opdracht 3, waar de kolommen en de startregel al zijn ingevuld.
 

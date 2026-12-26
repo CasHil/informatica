@@ -41,7 +41,7 @@ print(t)
 > **Zo lees je code.**
 >
 > 1. **Eerst kijken.** Waar begint het programma? Welke functies zijn er, wat gaat erin en wat komt eruit?
-> 2. **Dan sporen.** Speel de computer met een spoortabel: elke ronde van de lus een regel.
+> 2. **Dan sporen.** Speel de computer met een spoortabel: elke ronde van de lus een regel. Komt de computer bij `return`, dan stopt de functie meteen. De regels eronder draaien niet meer.
 > 3. **Dan benoemen.** Zeg in één zin wat de code doet. Wat, niet hoe.
 
 ## Opdracht 2: spoor de functie g
@@ -91,6 +91,8 @@ print(g([3, 5, 4, 8, 6, 7]))
 
 ## Opdracht 3: hoe lang spaar je? (havo)
 
+Weet je nog? `weken % 2` is de rest als je door 2 deelt. Bij 0, 2 en 4 is die rest 0.
+
 ```python
 saldo = 40
 weken = 0
@@ -103,7 +105,7 @@ while saldo < 100:
 print(weken, saldo)
 ```
 
-**a.** Vul de spoortabel in. Stop als de voorwaarde van de `while` niet meer waar is.
+**a.** Vul de spoortabel in. Maak elke ronde helemaal af. Stop pas als het antwoord op de vraag bij `while` nee is.
 
 | ronde | `saldo < 100`? | `weken % 2 == 0`? | `saldo` na deze ronde | `weken` na deze ronde |
 | --- | --- | --- | --- | --- |
@@ -146,6 +148,8 @@ klas = [
 for leerling in klas:
     toon(leerling["naam"], is_geslaagd(leerling["cijfers"]))
 ```
+
+`leerling["cijfers"]` is de lijst cijfers van die leerling. Bij Sam is dat `[6.1, 5.2, 7.0]`.
 
 **a.** Op welke regel begint het programma? Tel vanaf 1; de lege regels tellen mee. ........
 
@@ -196,13 +200,15 @@ def m(tekst):
 | 4 | | | | |
 | 5 | | | | |
 
-**b.** Wat geeft `m("koffiezeep")` terug? Als je het patroon ziet, hoef je geen hele tabel te maken. Controleer je antwoord met een spoor van twee letters. ........
+**b.** Wat geeft `m("koffiezeep")` terug? Als je het patroon ziet, hoef je geen hele tabel te maken. Controleer je antwoord: spoor alleen het begin, `"koff"`. ........
 
 **c.** Wat doet de functie `m`? Schrijf één zin.
 
 ............................................................
 
-**d.** Alleen vwo. Sam zegt: "De functie haalt alle dubbele letters uit een woord." Laat met één aanroep zien dat die zin niet precies klopt. Schrijf de aanroep en de uitkomst op.
+**d.** Alleen vwo. Sam zegt: "De functie haalt alle dubbele letters uit een woord." Schrijf een aanroep waarbij die zin klopt en een waarbij hij niet klopt. Gebruik niet `"aabba"`. Wanneer klopt de zin?
+
+............................................................
 
 ............................................................
 

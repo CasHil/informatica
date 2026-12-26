@@ -63,7 +63,7 @@ Veelgemaakte fouten:
 
 De vierde regel heeft alleen een "nee": de voorwaarde is niet meer waar (100 is niet kleiner dan 100) en de lus stopt.
 
-**b.** (T1) `3 100`.
+**b.** (T1) `3 100`. Wie `2 100` schrijft, is midden in ronde 3 gestopt.
 
 **c.** (T2) Het programma telt hoeveel weken je moet sparen om van 40 euro op minstens 100 euro te komen, als je afwisselend 25 en 10 euro per week spaart.
 
@@ -116,7 +116,7 @@ De functie geeft `"aba"` terug.
 
 **c.** (T2) De functie maakt van elk rijtje gelijke tekens achter elkaar één teken. (`v` is het vorige teken; een teken komt alleen in `r` als het anders is dan het vorige.)
 
-**d.** (I) Bijvoorbeeld `m("aabba")` geeft `"aba"`: de letter a staat er nog twee keer in. Of `m("aba")` geeft `"aba"`. De functie kijkt alleen naar het teken direct ervoor.
+**d.** (I) Klopt wel: `m("boom")` geeft `"bom"`. Klopt niet: `m("aba")` geeft `"aba"`, de letter a staat er nog twee keer in. De zin klopt alleen als gelijke letters in het woord naast elkaar staan, want de functie kijkt alleen naar het teken direct ervoor.
 
 **e.** (T2) Bijvoorbeeld `zonder_herhaling`, `resultaat` en `vorige`.
 

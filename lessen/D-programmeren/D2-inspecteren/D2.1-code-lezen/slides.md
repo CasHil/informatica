@@ -174,6 +174,12 @@ totaal = 20 + 35
 toon(korting(totaal))
 ```
 
+<div v-click="4" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">
+
+Regel 3 geeft 50 terug. Bij return stopt de functie meteen: regel 4 draait niet meer.
+
+</div>
+
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: vóór ik ga rekenen, kijk ik eerst naar het geheel. Ik lees niet van boven naar beneden.
 Hardop, vóór de eerste klik: "Ik zie tien regels. Ik begin niet bij regel 1."
@@ -181,7 +187,7 @@ Klik 1: "Vraag 1: waar begint het? De regels met def slaat de computer op, hij v
 Klik 2: "Vraag 2: welke functies zijn er? korting: er gaat een prijs in, er komt een getal uit. Dat is de functiekaart uit D1.19, nu van andermans code."
 Klik 3: "toon: er gaat een bedrag in, er komt niets uit. Hij zet iets op het scherm."
 Klik 4: "Vraag 3: in welke volgorde? Regel 9, dan regel 10. Regel 10 heeft twee aanroepen. De binnenste eerst: korting, daarna toon." Uitvoer: Te betalen: 50.
-Niet in deze les: ik reken de if nog niet na. Kijken is nog geen sporen.
+Vraag: "55 is minstens 50, dus regel 3 geeft 50 terug. Draait regel 4 nu ook nog?" Nee. Bij return stopt de functie meteen, ook midden in een lus.
 -->
 
 ---
@@ -290,6 +296,10 @@ def f(rij):
     return n
 ```
 
+v: 4, 4, 7, 7, 9, 9
+
+n: 0, 0, 1, 1, 2, 2
+
 </div>
 <div v-click>
 
@@ -353,7 +363,7 @@ CONTROLE 2 (0:25 tot 0:27), doel 2. Iedereen maakt een kleine spoortabel op het 
 Goed is B: v begint op 5. 5 is niet groter dan 5 (twee keer nee), 8 wel: n wordt 1.
 Wie C kiest, telt het begingetal ook als record, of telt de verschillende getallen (5 en 8). Wie D kiest, leest groter dan als groter of gelijk, of telt de rondes. Wie A kiest, stopt na de eerste twee rondes of vergelijkt 8 met het verkeerde vakje.
 Heeft minder dan 80% het goed, dan vul ik de tabel voor [5, 5, 8] samen met de klas op het bord in voordat ik verder ga.
-CONTROLE 2b, wisbordje: "Is de uitvoer van f raden op het oog sporen, ja of nee?" (nee: sporen is elke ronde een regel in de spoortabel invullen).
+CONTROLE 2b, wisbordje: "Je raadt de uitvoer van f, zonder tabel. Is dat sporen, ja of nee?" (nee: sporen is elke ronde een regel in de spoortabel invullen).
 -->
 
 ---
@@ -389,12 +399,12 @@ Wat print het programma? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:33), doel 2. Werkblad opdracht 2a tot en met 2c.
-1a klassikaal (eerst kijken): het programma begint op regel 10, er gaat een lijst van zes getallen in.
+2a klassikaal (eerst kijken): het programma begint op regel 10, er gaat een lijst van zes getallen in.
 Ronde 1 van de tabel vul ik op het bord in, de klas zegt voor (ik doe). Ronde 2 en 3 in tweetallen (wij doen). Ronde 4 tot en met 6 alleen (jij doet).
 Let op het verschil met f: p = x staat buiten de if. p verandert dus elke ronde.
 Dan klikken: het getal op het wisbordje. Goed is 2.
 Wie 0 schrijft, vergelijkt elke x met het eerste getal (3) en ziet niet dat p verandert. Wie 3 of meer schrijft, telt ook de stijgingen of leest < als >.
-Heeft minder dan 80% het goed, dan doen we ronde 4 tot en met 6 samen op het bord. Opdracht 3 wordt dan voor iedereen de eerste opdracht.
+Onder de 80%: de hele klas, ook vwo, doet eerst opdracht 3a samen op het bord. Boven de 80%: alleen wie het fout had, maakt 3a met mij.
 -->
 
 ---
@@ -413,7 +423,8 @@ Goed is D: p is steeds het vorige getal, k telt de dalingen. In [3, 5, 4, 8, 6, 
 Wie A kiest, herkent het patroon "kleinste zoeken" en leest wat hij verwacht: het kleinste is 3, de uitvoer is 2.
 Wie B kiest, ziet niet dat p elke ronde verandert: er is geen getal kleiner dan 3.
 Wie C kiest, vertelt de regels na. Dat is hoe, niet wat. Vraag: "Zou je met die zin een naam voor de functie kunnen bedenken?"
-Twee leerlingen lezen hun eigen naam voor g voor (1e), bijvoorbeeld tel_dalingen.
+Twee leerlingen lezen hun eigen naam voor g voor (2e), bijvoorbeeld tel_dalingen.
+Wie klaar is: "Maak een lijst van zes getallen waarbij g 5 geeft." Goed: elk getal lager dan het vorige.
 CONTROLE 4b, wisbordje: "toon print een bedrag en geeft niets terug. Staat bij eruit op zijn functiekaart een getal, ja of nee?" (nee: niets; wat een functie print, komt niet terug).
 -->
 
@@ -422,24 +433,24 @@ CONTROLE 4b, wisbordje: "toon print een bedrag en geeft niets terug. Staat bij e
 # Nu jij: lees zelf onbekende code
 
 - Havo: opdracht 3, dan 4
-- Vwo: opdracht 4, dan 5
+- Vwo: opdracht 5, dan 6
 - Twee minuten alleen, dan je buur, dan ik
 - Alles op papier. Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Thuis havo: 5a tot en met 5c. Thuis vwo: 6.
+Thuis havo: 5a tot en met 5c. Thuis vwo: 4 en de rest van 6.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Anders begin ik opdracht 3 klassikaal.
-Ik zeg de zes punten: wat (de route; wie bij controle 3 of 4 onder de balk bleef, begint met mij aan opdracht 3), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Onder de 80%: de hele klas, ook vwo, doet eerst opdracht 3a samen op het bord. Boven de 80%: alleen wie het fout had, maakt 3a met mij.
+Ik zeg de zes punten: wat (de route; wie bij controle 3 of 4 een fout antwoord had, begint met mij aan opdracht 3a), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
 Ik loop eerst langs de leerlingen die bij controle 3 een 0 hadden. Mijn vaste vraag over de taak: "Laat je tabel zien. Welke regel draait er na deze?" Over de aanpak vraag ik: "Hoe controleer je dat je tabel klopt?"
 Wie zegt "ik zie het zo wel": "Schrijf je voorspelling op, en maak dan de tabel. Klopt hij?"
-Huiswerk: havo opdracht 5a tot en met 5c, vwo opdracht 6.
+Huiswerk: havo opdracht 5a tot en met 5c, vwo opdracht 4 en de rest van 6.
 -->
 
 ---
