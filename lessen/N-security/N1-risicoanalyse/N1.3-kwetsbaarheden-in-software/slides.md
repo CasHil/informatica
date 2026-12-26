@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---
 
-# Kwetsbaarheden in software
+# Kwetsbare software
 
-Als invoer niet is wat je dacht
+Hoe komt een aanvaller een programma binnen?
 
 <!--
 Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbaarheden in mensen).
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Je test met -3 broodjes. Wat voor testgeval is dat?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een gewoon geval', 'Een randgeval', 'Een ongeldig geval']" :goed="2" />
 
@@ -52,6 +50,8 @@ saldo = 10.0
 saldo = saldo - bestel(2)
 print(saldo)
 ```
+
+Voorspel ook voor 0, -3, 1000 en "2". Doe alleen opdracht 0.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 0. De kantine-app uit N1.1: een broodje kost 2,50, de functie rekent het bedrag uit en het saldo gaat eraf.
@@ -83,6 +83,7 @@ Ik vraag: "Wie heeft de fout gemaakt? De gebruiker, of de maker?" Ik laat ze pra
 
 ---
 layout: statement
+build: words
 ---
 
 # Het programma vertrouwt zijn invoer
@@ -103,9 +104,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: de invoer die code breekt
-- Schrijven: een invoercontrole met tests
-- Uitleggen: wat injectie is
+- Een invoer noemen die code breekt
+- Een invoercontrole schrijven en testen
+- Uitleggen wat injectie is
 
 </Stagger>
 
@@ -141,7 +142,7 @@ De functie geeft hier een tekst terug. Wat een echt programma doet met een afgew
 clicks: 2
 ---
 
-# Dezelfde invoer, nu met controle
+# Wat doet de controle met dezelfde invoer?
 
 <Controleband :rijen="[
   { invoer: '2', zonder: '5.0', met: '5.0' },
@@ -163,7 +164,7 @@ clicks: 1
 
 # Welke leeftijd wijst een goede controle af?
 
-Eis: een leeftijd in hele jaren, van 0 tot en met 120. Schrijf de letter op.
+Eis: een leeftijd in hele jaren, van 0 tot en met 120.
 
 <Keuze :opties="['15', '-4', '120', '0']" :goed="1" />
 
@@ -179,7 +180,9 @@ Heeft minder dan 80% het goed, dan schrijf ik de eis op het bord en zeggen we pe
 class: code-compact
 ---
 
-# Wat doet deze functie met een naam?
+# Wat print dit? Let op de naam.
+
+Elke gebruiker krijgt een regel met een naam en een rol.
 
 ```python
 def maak_profielregel(naam):
@@ -237,9 +240,9 @@ Kort over verdediging: alleen toegestane tekens toelaten (de volgende vraag op h
 clicks: 1
 ---
 
-# Welke controle voorkomt dit bij de naam?
+# Welke controle voorkomt injectie bij de naam?
 
-De naam mag nooit opdrachten bevatten. Schrijf de letter op.
+De naam mag nooit opdrachten bevatten.
 
 <Keuze :opties="['Alleen letters toestaan in de naam', 'Het scherm mooier maken', 'De naam langer maken', 'De naam in kleine letters zetten']" :goed="0" />
 
@@ -256,7 +259,7 @@ class: code-compact
 clicks: 1
 ---
 
-# Gebruik je een bibliotheek met een bekende zwakke plek?
+# Welke bibliotheek moet een update?
 Het programma vergelijkt jouw versie met de versies waarin een zwakke plek zit.
 
 ```python
@@ -288,8 +291,6 @@ clicks: 1
 
 # Een bibliotheek heeft een bekende zwakke plek. Wat eerst?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Wachten tot iemand er misbruik van maakt', 'Je eigen code opnieuw schrijven', 'De bibliotheek niet meer noemen', 'Updaten naar de versie met de reparatie']" :goed="3" />
 
 <!--
@@ -302,7 +303,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de dictionary en vraag ik: w
 clicks: 3
 ---
 
-# Voordoen: drie vragen bij andermans code
+# Samen kijken: welke invoer breekt deze code?
 
 ```python
 cijfers = {"Sam": 7.5, "Noor": 8.1}
@@ -339,9 +340,11 @@ def korting(prijs, percentage):
     return prijs * (100 - percentage) / 100
 ```
 
+Schrijf op je wisbordje: een invoer die dit breekt, plus de controle.
+
 <div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
 
-Hou je bordje omhoog: één invoer die dit breekt, en de controle die je toevoegt.
+Hou je bordje omhoog. Ik loop langs.
 
 </div>
 
@@ -357,16 +360,16 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b samen voordat het zelfsta
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 3 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak opdracht 2 en 3.
+- Vwo: maak opdracht 2, 3 en 5.
+- De eerste twee minuten werk je alleen.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Opdracht 6.
+Lastig? Begin met 1b. Klaar? Maak opdracht 6.<br>Thuis havo: 4a tot en met 4d. Thuis vwo: heel 4.
 
 </div>
 
@@ -374,7 +377,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2, 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
 Wie bij controle 2, 3 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (de invoer van een registratieformulier doorlichten, 5 minuten) en 3 (de naamcontrole lezen en testen op papier, 5 minuten). Vwo: opdracht 2 (3 minuten), 3 (3 minuten) en 5 (waarom een controle niet genoeg is, 4 minuten).
 Opdracht 4 (Python uitvoeren en uitbreiden) is huiswerk: daar is een computer voor nodig. Opdracht 6 is extra.
@@ -382,9 +385,9 @@ Opdracht 4 (Python uitvoeren en uitbreiden) is huiswerk: daar is een computer vo
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
-1. Welke invoer breekt `half`, en waarom?
+1. Welke invoer breekt `half`, en wat raakt dat?
 2. Wat is injectie, in één zin?
 3. Wat snap je nog niet?
 

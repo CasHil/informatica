@@ -108,6 +108,8 @@ def wachtwoord_is_geldig(wachtwoord):
 
 **c.** (I) Bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
 
+**d.** (I) Ja, bijvoorbeeld een functie die de invoer niet gebruikt: `def groet(x): return "hallo"`. Die kan niet stuk, maar doet ook niets met de invoer. Zodra je met de invoer rekent, neem je iets aan. Een goed antwoord zegt dat: nuttige functies hebben een controle nodig.
+
 ## Exit-ticket
 
 1. (T2, doel 1) `x = 0`: `ZeroDivisionError: division by zero`, het programma stopt. Dat raakt de beschikbaarheid. Ook goed: een tekst geeft een `TypeError`. Veelgemaakt: een negatief getal of 1 noemen (dat geeft gewoon een uitkomst), of alleen "een fout in de code" zonder invoer.

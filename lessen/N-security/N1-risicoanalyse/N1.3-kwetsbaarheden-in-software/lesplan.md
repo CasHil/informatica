@@ -131,8 +131,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 2 en 3, vwo opdracht 2, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1b.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 10 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 6. Opdracht 4 is huiswerk.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 6. Opdracht 4 is huiswerk, ongeveer 15 minuten. Zonder computer schrijft de leerling bij 4a tot en met 4c op wat hij verwacht.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -182,7 +182,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, begin N1.4
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4, 8, 11 en 16 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan. Deel het uit bij slide 3. Het kader onder opdracht 0 lezen de leerlingen pas na slide 12. De hints staan achteraan.
 - Wisbordjes en stiften.
 - Een computer met Python 3.11 of nieuwer, thuis, voor opdracht 4 en 6. De foutmeldingen in deze les zijn die van 3.11 en nieuwer.
 - Voor jou als achtergrond: binnendringen zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht). Een zwakke plek meld je bij het NCSC of volgens het meldbeleid van de organisatie. De lijst met bekende kwetsbaarheden waar slide 14 naar verwijst, heet CVE; de les noemt geen echte nummers of bibliotheken.

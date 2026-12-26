@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt wat een programma kapot maakt en houdt dat tegen.
+
 > **Alleen je eigen computer.** De programma's op dit werkblad zijn klein en bestaan niet echt. Je probeert niets uit op een echt systeem of op de computer van een ander.
 
 ## Opdracht 0: een kantine-bestelling testen
@@ -121,7 +123,7 @@ def naam_is_geldig(naam):
 
 ## Opdracht 4: de controle uitvoeren en testen in Python
 
-Deze opdracht maak je thuis.
+Deze opdracht maak je thuis. Heb je thuis geen computer, schrijf dan bij **a**, **b** en **c** op wat je verwacht.
 
 ```python
 PRIJS = 2.50
@@ -163,6 +165,29 @@ Gebruik alleen je eigen code, nooit die van een ander.
 **b.** Schrijf drie ongeldige testgevallen op, voer ze uit en repareer wat breekt. ........
 
 **c.** In een bibliotheek die je gebruikt, wordt een zwakke plek gemeld. Schrijf de drie stappen op die je dan zet. ........
+
+**d.** Bestaat er een functie die bij geen enkele invoer kapot kan? Geef een voorbeeld en leg uit wat je eraan hebt. ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Reken eerst wat `bestel(...)` geeft. Haal dat daarna van 10,0 af.
+- **Opdracht 0, hint 2.** Bij c: denk aan alles wat iemand kan typen, niet alleen aan hele getallen.
+- **Opdracht 1, hint 1.** Vul de getallen in bij de regel na `return`. Reken eerst de haakjes uit.
+- **Opdracht 1, hint 2.** Bij b: aan welke twee kanten kan een percentage buiten de grens vallen?
+- **Opdracht 2, hint 1.** Probeer per veld: niets, heel veel en een ander soort waarde.
+- **Opdracht 2, hint 2.** Welke tekens horen niet in dit veld?
+- **Opdracht 3, hint 1.** Kijk per invoer eerst naar de lengte. Loop daarna de tekens één voor één na.
+- **Opdracht 3, hint 2.** Bij b: zoek in de naam het eerste teken dat niet in `TOEGESTAAN` staat.
+- **Opdracht 3, hint 3.** Bij d: bedenk echte namen van mensen die je kent.
+- **Opdracht 4, hint 1.** Bij b: op hoeveel plekken in de functie staat de grens?
+- **Opdracht 4, hint 2.** Bij c: een test begint met `assert bestel_veilig(2) ==`. Wat verwacht je?
+- **Opdracht 4, hint 3.** Bij e: `len(wachtwoord)` geeft het aantal tekens. Je hebt twee grenzen.
+- **Opdracht 5, hint 1.** Wie heeft de app in handen, en wie de server?
+- **Opdracht 5, hint 2.** Bij b en c: hoeveel tekens moet je bij elke manier zelf bedenken?
+- **Opdracht 6, hint 1.** Zoek in je programma elke plek met `input`.
+- **Opdracht 6, hint 2.** Bij d: wat doet een functie met de invoer als ze die niet gebruikt?
 
 ## Exit-ticket (knip af en lever in)
 
