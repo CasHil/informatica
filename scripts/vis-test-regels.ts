@@ -17,9 +17,11 @@ export const telefoonFouten = (m: Telefoon) => [
   m.klein && `tekst ${m.klein.px}px (minstens ${MIN_PX}px): "${m.klein.tekst}" in ${m.klein.cls}`,
 ].filter(Boolean)
 
-export const telefoonStappen = (v: Pagina, kiek: number[]) => (v.stappen
-  ? [...new Set([0, ...kiek.filter((k) => k < v.stappen!), v.stappen])].toSorted((x, y) => x - y)
-  : [0])
+export const telefoonStappen = (v: Pagina, kiek: number[]) => {
+  const { stappen } = v
+  if (!stappen) return [0]
+  return [...new Set([0, ...kiek.filter((k) => k < stappen), stappen])].toSorted((x, y) => x - y)
+}
 
 export const kleineWijziging = (w: string) => (/^-?\d+(\.\d+)?$/.test(w.trim()) ? String(Number(w) + 1) : w.split(',').slice(0, -1).join(',') || w)
 
