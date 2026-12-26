@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.3 Functies als waarde: map, filter, reduce"
+title: "J1.3 Functies doorgeven: map, filter en reduce"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
 
-# Een functie als waarde
+# Functies doorgeven
 
-map, filter en reduce
+Drie bijna gelijke functies. Kan dat korter?
 
 <!--
 Les J1.3. Vorige les: J1.2 Functioneel. Volgende les: J1.4 Recursie.
@@ -59,11 +59,11 @@ def kwadrateer(lijst):
     return resultaat
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Eén: alleen de regel met <code>append</code>.
+Eén: alleen de regel met `append`.
 
-</div>
+</v-click>
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik vraag: hoeveel van de vier regels in de functie verschillen echt? De functienaam telt niet mee. De klas schrijft het op een wisbordje. Daarna klik ik.
@@ -76,7 +76,7 @@ layout: statement
 
 # Schrijf één functie die alle drie kan
 
-`verdubbel`, `kwadrateer` en `plus_een`
+`verdubbel`, `kwadrateer` en `plus_een` (telt 1 op)
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). Tweetallen, op papier, 3 minuten. Opdracht: schrijf één functie pas_toe. Wat moet je als extra invoer meegeven?
@@ -126,9 +126,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: functie tegenover uitkomst
-- Voorspellen: uitkomst van map, filter, reduce
-- Schrijven: één regel met filter of map
+- Uitleggen: `dubbel` is niet `dubbel(5)`
+- De uitkomst van map, filter, reduce voorspellen
+- Eén regel met filter of map schrijven
 
 </Stagger>
 
@@ -143,7 +143,7 @@ clicks: 3
 
 # Een functie in een vakje
 
-<Voorspel :breed="500" :rijen="[
+<Voorspel :breed="540" :rijen="[
   { code: 'f = dubbel; f(4)', uit: '8', bij: 'f is een tweede naam' },
   { code: 'pas_toe([1, 2], f)', uit: '[2, 4]', bij: 'f is de functie zelf' },
   { code: 'pas_toe([1, 2], dubbel(3))', uit: 'Fout', bij: 'TypeError: 6 is geen functie' },
@@ -179,8 +179,12 @@ clicks: 4
 Python heeft dit al: `list(map(dubbel, punten))`
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:17 tot 0:21). Bij elk element hoort één klik, en de zinnen staan in het lesplan. Bedien deze slide in het venster dat de klas ziet.
-Ik loop de functie regel voor regel na en zeg de waarden hardop. Na klik 4: "Dit is precies jullie pas_toe. Python heeft het al, onder de naam map." list zet het resultaat om in een gewone lijst: een vast patroon.
+UITLEG stap 2 en VOORDOEN (0:17 tot 0:21). Bij elk element hoort één klik, en ik zeg deze zin. Bedien deze slide in het venster dat de klas ziet.
+1 "3 gaat door dubbel: dubbel(3) is 6. Die 6 komt onderaan."
+2 "5 gaat door dubbel: 10."
+3 "2 wordt 4."
+4 "7 wordt 14. Elk element gaat door dezelfde functie. Er komen er evenveel uit als erin gingen, in dezelfde volgorde."
+Ik loop de functie regel voor regel na en zeg de waarden hardop. Na klik 4: "Dit is precies jullie pas_toe. Python heeft het al, onder de naam map. list maakt er een gewone lijst van; dat schrijven we er steeds omheen."
 -->
 
 ---
@@ -195,7 +199,12 @@ clicks: 5
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:21 tot 0:24). Bij elk element laat ik de klas voorspellen: komt het erdoor? Dan klik ik. De klas let op wat onderaan terechtkomt; een leerling verklaart waarom 7 en 3 afvallen.
-De functie even zegt ja of nee (True of False). Na klik 5: "Er komen minder uit dan er in gingen, in dezelfde volgorde."
+De functie even zegt ja of nee (True of False).
+1 "even(4) is True. Mag erdoor."
+2 "even(7) is False. Valt af."
+3 "10: True, door."
+4 "3: False, af."
+5 "6: True. Er komen er drie uit: 4, 10 en 6. Minder dan erin gingen, in dezelfde volgorde."
 -->
 
 ---
@@ -205,9 +214,9 @@ clicks: 3
 # Wat komt hier uit?
 
 <Voorspel :breed="540" :rijen="[
-  { code: 'list(map(dubbel, [1, 2]))', uit: '[2, 4]', bij: 'elk element omgezet' },
-  { code: 'list(filter(even, [1, 2, 4]))', uit: '[2, 4]', bij: 'alleen wat True geeft' },
-  { code: 'list(map(even, [3]))', uit: '[False]', bij: 'map laat niets vallen' },
+  { code: 'list(map(dubbel, [1, 2]))', uit: '[2, 4]', bij: 'alles omgezet' },
+  { code: 'list(filter(even, [1, 2]))', uit: '[2]', bij: 'alleen True' },
+  { code: 'list(map(even, [3]))', uit: '[False]', bij: 'niets valt af' },
 ]" />
 
 <!--
@@ -231,7 +240,11 @@ De stand is wat er tot nu toe is opgebouwd.
 Eerst: `from functools import reduce`
 
 <!--
-UITLEG stap 3 en VOORDOEN (0:27 tot 0:31). Eén klik per element. Zinnen in het lesplan. Het eerste getal van de functie is steeds de stand tot nu toe.
+UITLEG stap 3 en VOORDOEN (0:27 tot 0:31). Eén klik per element. Het eerste getal van de functie is steeds de stand tot nu toe.
+1 "De stand begint op 0. plus(0, 3) is 3: de nieuwe stand."
+2 "plus(3, 5) is 8."
+3 "plus(8, 2) is 10."
+4 "plus(10, 4) is 14. Er blijft één waarde over: de stand."
 Na klik 4: "Er is één waarde over: de stand." Ik vraag: "Wat gebeurt er met maal en beginwaarde 1?"
 -->
 
@@ -269,6 +282,8 @@ def voldoende(cijfer):
     return cijfer >= 6
 ```
 
+Schrijf op papier één regel voor alle voldoendes.
+
 <div v-click>
 
 ```python
@@ -288,37 +303,39 @@ Heeft minder dan 80% het goed, zet dan de drie bouwstenen op het bord: functie, 
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 1, 2a en 2b
-- Vwo: opdracht 1, 2a, 2b en 2c
-- Eerste twee minuten: geen hulp
+- Vwo: opdracht 1 en 2a-2c
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: rest van 1, 2c, 2d, 3. Vwo: rest van 1, 2d, 4, 5.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Nu deel ik het werkblad uit. Niet eerder: het kader erop verklapt de ontdekking.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Opdracht 2 heeft een computer nodig, opstarten telt mee. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je regel de goede lijst geeft?".
-Huiswerk: havo 2c, 2d en 3; vwo 2d, 4 en 5.
+In de les typt iedereen van opdracht 1 alleen regel c en d over. Huiswerk: havo de rest van 1, 2c, 2d en 3; vwo de rest van 1, 2d, 4 en 5.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf dit op een briefje, met naam
+
+```python
+def kort(naam):
+    return len(naam) <= 3
+```
 
 1. Wat is het verschil tussen <code>dubbel</code> en <code>dubbel(5)</code>?
 2. Wat geven <code>list(map(dubbel, [1, 2, 3]))</code> en <code>list(filter(even, [1, 2, 3, 4]))</code>?
-3. Schrijf één regel: de voldoendes uit <code>cijfers</code>.
+3. Schrijf één regel: alleen de korte namen uit <code>namen</code>.
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6] en [2, 4]. 3 list(filter(voldoende, cijfers)).
+Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6] en [2, 4]. 3 list(filter(kort, namen)).
 Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage.
 -->
 

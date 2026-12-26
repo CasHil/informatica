@@ -79,7 +79,7 @@ const stoelKlaar = computed(() => k.value >= n.value + 1)
 </template>
 
 <style>
-.rs { display: flex; gap: 22px; margin-top: 26px; align-items: flex-start; }
+.rs { display: flex; gap: 16px; margin-top: 26px; align-items: flex-start; }
 .rs-plek { width: 168px; display: flex; flex-direction: column; align-items: center; }
 .rs-kaart {
   width: 120px; height: 120px; box-sizing: border-box;
@@ -97,7 +97,7 @@ const stoelKlaar = computed(() => k.value >= n.value + 1)
 .rs-getal { font-family: var(--f-mono); font-size: 64px; font-weight: 700; color: var(--c-ink); line-height: 1; }
 .rs-naam { margin: 10px 0 0; font-size: 22px; font-weight: 700; color: var(--c-forest); }
 .rs-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.25; text-align: center; color: var(--c-moss); min-height: 48px; }
-.rs-tekst.is-klaar { font-family: var(--f-mono); font-size: 24px; font-weight: 700; color: var(--c-ink); }
+.rs-tekst.is-klaar { white-space: nowrap; font-family: var(--f-mono); font-size: 21px; font-weight: 700; color: var(--c-ink); }
 @container dia (max-width: 700px) {
   .rs { flex-wrap: wrap; gap: 14px 12px; margin-top: 12px; }
   .rs-plek { width: 130px; }
