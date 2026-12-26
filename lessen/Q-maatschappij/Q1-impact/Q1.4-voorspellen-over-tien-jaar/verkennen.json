@@ -10,7 +10,7 @@
         "uitleg": "Wat er verandert door een techniek. Het eerste gevolg heeft vaak zelf weer gevolgen: de vervolggevolgen."
       }
     ],
-    "intro": "Een techniek verandert meer dan je eerst denkt: elk gevolg heeft weer gevolgen. Klik op **Start** en daarna op **Volgende**: bij de auto die betaalbaar wordt, komt er steeds één gevolg bij. Links staat de techniek, in het midden de eerste gevolgen en rechts de vervolggevolgen.",
+    "intro": "Wat verandert er als auto's betaalbaar worden? Links staat de techniek, rechts staan de gevolgen. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 5,
     "onderschriften": [
       "Links staat de techniek: de auto wordt betaalbaar voor gezinnen. De gevolgen komen met elke klik.",
@@ -61,10 +61,10 @@
         "uitleg": "Hoe stevig een voorspelling staat. Zeker: volgt direct uit de techniek of gebeurt al. Waarschijnlijk: past bij een trend die al loopt. Mogelijk: hangt af van keuzes van mensen of van regels."
       }
     ],
-    "intro": "Een voorspelling is nooit helemaal zeker. Klik op **Start** en daarna op **Volgende**: bij elk gevolg van bussen zonder chauffeur zie je hoe zeker het is en welke aanname erbij hoort.",
+    "intro": "Hoe zeker weet je wat een bus zonder chauffeur verandert? Je ziet vier gevolgen. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 4,
     "onderschriften": [
-      "Bussen die zonder chauffeur rijden en vier gevolgen. Nog is niet te zien hoe zeker elk gevolg is.",
+      "Bussen die zonder chauffeur rijden en vier gevolgen. Je ziet nog niet hoe zeker elk gevolg is.",
       "Een buskilometer wordt goedkoper: zeker, als er echt niemand achter het stuur zit.",
       "Er zijn minder buschauffeurs nodig: waarschijnlijk, als bussen zonder chauffeur gewoon worden.",
       "Dorpen krijgen vaker een bus: mogelijk, als de gemeente het geld aan meer ritten uitgeeft.",
