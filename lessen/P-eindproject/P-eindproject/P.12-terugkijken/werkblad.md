@@ -75,13 +75,17 @@ Wat ik voortaan doe: ...........................................................
 
 ..................................................................................................
 
-**d. De ethische vraag.** Kies één persoon uit je tabel in opdracht 3 die iets verliest. Schrijf één reden voor het product (wat het goed doet), één reden tegen (wat het die persoon kost) en wat jullie eraan deden.
+**d. De ethische vraag.** Kies één persoon uit je tabel in opdracht 3 die iets verliest. Schrijf eerst de vraag op, bijvoorbeeld: "Is het eerlijk dat opa de lijst niet kan zien?" Schrijf daarna één reden voor het product (wat het goed doet), één reden tegen (wat het die persoon kost) en wat jullie eraan deden.
+
+Vraag: ..................................................................................................
 
 Voor: ..................................................................................................
 
 Tegen: ..................................................................................................
 
 Wat deden we eraan: ..................................................................................................
+
+Ik kies: ........................................ omdat ........................................
 
 ## Opdracht 5: weeg een dilemma af met drie lenzen (vwo)
 
@@ -126,14 +130,20 @@ Wat deden we eraan: ............................................................
 ## Huiswerk
 
 1. Maak je terugblik af (opdracht 4, ongeveer 10 minuten).
-2. Vul op het blaadje van je docent de tweede beoordeling van je groepsgenoten in (de eerste was eerder in het eindproject): per groepsgenoot drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar), een niveau van 0 tot en met 3 en één zin (5 minuten).
+2. Vul de tabel hieronder in: de tweede beoordeling van je groepsgenoten (5 minuten). Geef elke groepsgenoot (niet jezelf) per vraag een niveau van 0 (nog niet) tot en met 3 (sterk), en schrijf één zin.
 3. Vwo: maak opdracht 5 en 6 (ongeveer 20 minuten).
+
+| Groepsgenoot | Deed wat is afgesproken | Hielp anderen | Was bereikbaar | Eén zin: wat ging goed, en wat kan beter? |
+| --- | --- | --- | --- | --- |
+| | | | | |
+| | | | | |
+| | | | | |
 
 ## Hints
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Denk ook aan wie in de kantine werkt, en aan wie geen telefoon heeft.
+- **Opdracht 1, hint 1.** Loop in gedachten om 10:25 door de kantine. Wie staat daar, ook zonder de app te gebruiken?
 - **Opdracht 2, hint 1.** Schrijf de zin precies op zoals de gebruiker hem zei of schreef.
 - **Opdracht 3, hint 1.** Wie ziet het resultaat van het product zonder het zelf te bedienen?
 - **Opdracht 3, hint 2.** Kijk bij b in je code of bestanden: welke namen of tijden staan daar?

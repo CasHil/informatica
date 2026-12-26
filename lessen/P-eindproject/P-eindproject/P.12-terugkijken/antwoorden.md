@@ -38,7 +38,7 @@ Eigen antwoord. Een goed antwoord geeft de woorden van de gebruiker en zegt wat 
 
 **c.** Maatregel: de kinderen laten meekiezen bij het toevoegen, en een afdruk van de lijst op de koelkast voor opa.
 
-**d.** Laten liggen: een wachtwoord. Dat komt in de README bij wat het product niet kan.
+**d.** Laten liggen: opa kan zelf niets afvinken. Dat komt in de README bij wat het product niet kan.
 
 Een goede maatregel is klein, iets wat de groep echt kan doen en past in een paar minuten werk, en hij hoort bij een persoon in de tabel. Een maatregel als "het product aanpassen voor iedereen" is te groot. Wie schrijft "we doen niets, het is maar een schoolproject", krijgt de vraag: "Wat als dit het echte product van Ria was?"
 
@@ -51,13 +51,13 @@ Het niveau van een terugblik: 1 Begin (algemene zinnen), 2 Op niveau (voorbeeld 
 **Niveau 2 (Op niveau), onderdelen a en d voor Kluslijst:**
 
 - a. "Kluslijst laat Ria zien wie wat moet doen. Haar reactie: 'Ik gebruik hem al, maar ik wil ook op mijn telefoon kunnen kijken.' Wat werkte: de dag kies je met ma tot zo (na de test) en de lijst blijft bewaard. Wat niet: je moet de letter typen en niet het woord."
-- d. "Opa heeft geen computer en kan de lijst niet zien. Wij hebben een afdruk op de koelkast voorgesteld aan Ria."
+- d. "Vraag: is het eerlijk dat opa de lijst niet kan zien? Voor: Ria ziet snel wie wat doet. Tegen: opa heeft geen computer. Wij hebben een afdruk op de koelkast voorgesteld aan Ria. Ik kies voor de afdruk, omdat opa dan mee kan lezen."
 
 **Niveau 3 (Sterk), onderdelen b, c en d:**
 
 - b. "In les 6 maakten Yara en ik allebei de functie voor afvinken. We merkten het pas bij het samenvoegen; een uur werk was dubbel. Voortaan schrijf ik na het overleg op wie wat doet en lees ik het voor."
 - c. "Yara wees me in les 8 op een fout in mijn test, zonder dat ik het vroeg; daardoor zag ik dat mijn invoer niet klopte. Mijn tip aan de groep: laat in het overleg iedereen één zin zeggen over wat hij die dag doet."
-- d. "Voor: de lijst op de koelkast helpt opa. Tegen: een afdruk wordt oud, en de kinderen kunnen er niet in schrijven. We kozen de afdruk, en zetten erbij dat Ria de lijst elke week afdrukt."
+- d. "Vraag: is een afdruk genoeg voor opa? Voor: de lijst op de koelkast helpt opa. Tegen: een afdruk wordt oud, en de kinderen kunnen er niet in schrijven. We kozen de afdruk, en zetten erbij dat Ria de lijst elke week afdrukt."
 
 Veelgemaakte fouten:
 

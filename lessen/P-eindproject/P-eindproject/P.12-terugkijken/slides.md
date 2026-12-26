@@ -111,7 +111,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de vier vragen voor de tabel van het eigen product. Bij elke vraag een voorbeeld van Pauzehap.
-1: de leerling met een telefoon wint een rij. 2: de leerling zonder telefoon verliest een plek in de rij. 3: de leerling zonder telefoon is niet de gebruiker, en toch de verliezer. 4: wat je koopt en wanneer.
+1: de leerling met een telefoon hoeft niet in de rij te staan. 2: de leerling zonder telefoon verliest een plek in de rij. 3: de leerling zonder telefoon is niet de gebruiker, en toch de verliezer. 4: wat je koopt en wanneer.
 Wat er niet bij komt: de wet (F3.2 kennen ze), het meten van winst in cijfers.
 -->
 
@@ -253,7 +253,7 @@ Vooral voor vwo: opdracht 6.
 
 <!--
 UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee voor vwo (havo luistert mee): je product en je test passen in een vakgebied. Jullie test hoort bij mens-computerinteractie, het vak dat onderzoekt hoe mensen computers gebruiken.
-1: de vierde regel van de contextkaart uit P.1: welk vak speelt hier een rol, en welke vraag zou een onderzoeker stellen? Bij Kluslijst: verdelen gezinnen klussen eerlijker met een gedeelde lijst?
+1: de vijfde regel van de contextkaart uit P.1: welk vak speelt hier een rol, en welke vraag zou een onderzoeker stellen? Bij Kluslijst: verdelen gezinnen klussen eerlijker met een gedeelde lijst?
 2: jullie deden een test met twee of drie testers, vrienden of bekenden, korte tijd.
 3: de taken lukten, de problemen die je vond zijn echt. 4: niet dat gezinnen eerlijker verdelen (daarvoor heb je weken, meer gezinnen en een vergelijking nodig), en niet dat je alle problemen vond (P.10, opdracht 5: drie testers vinden ongeveer twee van de drie).
 Havo: bij je terugblik schrijf je alleen op wat het product voor de gebruiker doet, met zijn eigen reactie.
@@ -282,7 +282,7 @@ Heeft een groep geen reactie van de gebruiker, dan volstaan de uitspraken van de
 # Schrijf nu je eigen terugblik
 
 - Opdracht 4a tot en met c: momenten
-- Opdracht 4d: voor en tegen
+- Opdracht 4d: vraag, voor en tegen
 - Eerste twee minuten: geen hulp
 - Klaar? Havo: 7. Vwo: 5, 6, 7
 

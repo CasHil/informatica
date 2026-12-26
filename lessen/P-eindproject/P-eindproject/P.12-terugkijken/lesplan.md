@@ -195,7 +195,7 @@ Na de les: vraag 1 persoon en maatregel … % (alleen een gebruiker … %), vraa
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De terugblik wordt ingeleverd.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket en de blaadjes voor de tweede beoordeling door groepsgenoten (P.1).
+- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket. De tweede beoordeling door groepsgenoten staat op het werkblad.
 - Per leerling het logboek; per groep de reactie van de gebruiker of het testrapport.
 - Slide 4, 9 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron voor "drie testers vinden ongeveer twee van de drie problemen": Nielsen en Landauer, "A mathematical model of the finding of usability problems", INTERCHI'93 (1993); zie P.10. Controleer titel en jaar voordat je de bron noemt.
