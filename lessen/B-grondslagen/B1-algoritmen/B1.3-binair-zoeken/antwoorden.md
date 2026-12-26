@@ -91,8 +91,6 @@ def binair_zoeken(lijst, doel):
 
 Uitvoer: `(999999, 20)` en `(-1, 20)`. Allebei het ergste geval: 20 vergelijkingen, zoals in opdracht 3.
 
-Let op: wie bij "niet gevonden" alleen `return -1` laat staan, krijgt `-1` in plaats van `(-1, 20)`. Dat is ook goed, als de leerling het verschil kan uitleggen.
-
 ## Opdracht 6
 
 **a.** (T2)

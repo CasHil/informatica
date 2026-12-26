@@ -29,7 +29,7 @@ Hoeveel vergelijkingen had je nodig? ........
 
 60 staat niet in de lijst.
 
-**a.** Vul de tabel in tot je zeker weet dat 60 er niet in staat.
+**a.** Vul de tabel in tot je zeker weet dat 60 er niet in staat. Kijk na elke ronde: is er nog een index over? Misschien heb je niet alle rijen nodig.
 
 | ronde | laag | hoog | midden | getal op midden | te klein of te groot? |
 | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,8 @@ Hoeveel vergelijkingen had je nodig? ........
 **a.** Vul de tabel in. Het gaat om het ergste geval: het grootste aantal vergelijkingen dat je ooit nodig hebt.
 
 > **Zo tel je bij binair zoeken.** Halveer het aantal steeds, naar beneden afgerond, tot je bij 1 bent. Tel alle getallen in je rijtje. Bij 15 getallen: 15, 7, 3, 1. Dat zijn 4 vergelijkingen.
+>
+> Tel vergelijkingen, geen regels code: `binair_zoeken` is langer dan `lineair_zoeken`, maar doet veel minder vergelijkingen.
 
 | aantal getallen | lineair zoeken | binair zoeken |
 | --- | --- | --- |
@@ -85,7 +87,7 @@ def binair_zoeken(lijst, doel):
 getallen = [2, 5, 8, 12, 16, 23, 38, 45, 46, 56, 72, 81, 90, 95, 99]
 ```
 
-**a.** Wat printen deze drie regels? Schrijf je voorspelling op. Heb je een computer, typ de code dan over en controleer.
+**a.** Wat printen deze drie regels? Schrijf je voorspelling op.
 
 ```python
 print(binair_zoeken(getallen, 23))
@@ -118,7 +120,9 @@ Zoek 99 met de hand met deze versie. Vul vijf rondes in.
 
 ## Opdracht 5: tel de vergelijkingen
 
-Pas de functie uit opdracht 4 aan, zodat hij ook telt hoeveel vergelijkingen hij doet. Geef de index en het aantal samen terug met `return midden, vergelijkingen`. Python print dat als `(5, 3)`.
+Typ de code van opdracht 4 over en voer de drie regels van 4a uit. Klopt de uitvoer met wat je verwachtte?
+
+Pas daarna de functie aan, zodat hij ook telt hoeveel vergelijkingen hij doet. Geef de index en het aantal samen terug met `return midden, vergelijkingen`. Python print dat als `(5, 3)`. Tel één vergelijking per ronde van de lus. Geef ook het aantal terug als het getal er niet in zit: `return -1, vergelijkingen`.
 
 Test je functie met een lijst van een miljoen getallen:
 

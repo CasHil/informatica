@@ -101,7 +101,7 @@ layout: default
 class: cols-2-slide
 ---
 
-# Zonder volgorde weet je niet welke helft afvalt
+# Werkt dit ook als de rij door elkaar staat?
 
 Je zoekt 23. Je kijkt in het midden en ziet 14.
 
@@ -121,7 +121,7 @@ Je zoekt 23. Je kijkt in het midden en ziet 14.
 
 `19  3  28  14  7  23  11`
 
-14 is te klein. En nu?
+14 is te klein. Maar 23 kan links én rechts staan: je weet niet welke helft afvalt.
 
 </div>
 </div>
@@ -235,6 +235,7 @@ Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ronde 1 vul ik op het bord in en de klas zegt wat ik moet invullen. Ronde 2 in tweetallen, ronde 3 alleen.
+Klaar met 23? "Hoeveel getallen in deze rij vind je in precies 1, 2, 3 en 4 vergelijkingen?" Antwoord: 1, 2, 4 en 8.
 Na ronde 3 op het wisbordje: laag, hoog en midden van die ronde (4, 6, 5). Daarna klik ik: het aantal vergelijkingen (3).
 Wie 4 schrijft, zoekt door na de vondst. Wie 2 schrijft, telt de ronde waarin het getal gevonden wordt niet mee.
 Heeft minder dan 80% het goed, dan zoek ik met de klas nog één getal op het bord: 90 (ronde 1: laag 0, hoog 14, midden 7, daar staat 45, te klein).
@@ -249,7 +250,9 @@ Heeft minder dan 80% het goed, dan zoek ik met de klas nog één getal op het bo
 <!--
 UITLEG stap 3 (0:34 tot 0:36). Bedien deze slide in het venster dat de klas ziet. De klas voorspelt eerst op het wisbordje, daarna klik ik. Ik zeg waarop de klas let: het aantal balken.
 Elke balk is wat er nog over is als ik in het midden kijk. Het aantal balken is het aantal vergelijkingen.
-"De lijst is 1000 lang. Hoeveel vergelijkingen?" Laat ze gokken, klik dan 1000. Daarna 1 miljoen. 8 miljard (alle mensen op aarde) alleen als er tijd is.
+"De lijst is 1000 lang. Hoeveel vergelijkingen?" Laat ze gokken, klik dan 1000. Daarna 1 miljoen.
+Vraag: "Binair zoeken heeft 12 regels code, lineair zoeken maar 5. Is lineair zoeken dus sneller?" Nee: bij 1000 getallen doet binair zoeken hoogstens 10 vergelijkingen en lineair zoeken 1000. We tellen vergelijkingen, geen regels.
+8 miljard (alle mensen op aarde) alleen als er tijd is.
 Een leerling verklaart waarom het er zo weinig zijn. Havo: tel hoe vaak je kunt halveren tot er één over is, plus die laatste. Vwo: dat is ⌊log₂ n⌋ + 1.
 -->
 
@@ -272,20 +275,20 @@ CONTROLE 5b (wisbordje): "Je vindt het getal in ronde 1. Is 1 vergelijking het e
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 6
+- Havo: opdracht 2, 3 en 4a
+- Vwo: opdracht 3, 4b, 4c, 6b, 6c
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
 Klaar? Maak opdracht 7.
 
-Thuis havo en vwo: opdracht 5.
+Thuis havo: 4b, 4c en 5. Thuis vwo: 5 en 6a.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 5 is huiswerk, want daar is een computer voor nodig.
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, doe je thuis, samen met het huiswerk op de slide. Opdracht 5 is huiswerk, want daar is een computer voor nodig.
 Wie bij controle 4 of 5 fout had, zoekt eerst met mij 90 op. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 

@@ -78,7 +78,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 Helpende vragen: "Waarom dat vakje?" en "Wat weet je nu over alles links ervan?"
 
-**Slide 13, 2 minuten.** De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn.
+**Slide 13, 2 minuten.** De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn. De vraag over regels code staat in de notities.
 
 **Verbinding:** op slide 11 wijst een leerling bij elke regel code de zin van slide 8 aan. Op slide 8 en 13 zet je binair zoeken naast lineair zoeken uit B1.2.
 
@@ -140,16 +140,16 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 4 en 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten). Zonder computer: schrijf de nieuwe regels op papier en tel bij opdracht 1.
+De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4b, 4c, 6b en 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 4b, 4c en 5 (ongeveer 25 minuten), vwo opdracht 5 en 6a (ongeveer 20 minuten), en wat niet af is. Opdracht 5 vraagt een computer. Zonder computer: schrijf de nieuwe regels op papier en tel bij opdracht 1.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Zoek 23 | samen | samen |
 | 2 | vastzetting | Zoek 60, dat er niet in staat | in de les | overslaan |
 | 3 | vastzetting | Vergelijkingen voorspellen | in de les | in de les |
-| 4 | verdieping | Uitvoer voorspellen, een fout opsporen | in de les | in de les |
+| 4 | verdieping | Uitvoer voorspellen, een fout opsporen | 4a; 4b en 4c huiswerk | 4b en 4c |
 | 5 | synthese | Python: een teller toevoegen | huiswerk | huiswerk |
-| 6 | verdieping | De formule, en waarom het algoritme klopt | extra | in de les |
+| 6 | verdieping | De formule, en waarom het algoritme klopt | extra | 6b en 6c in de les; 6a huiswerk |
 | 7 | synthese | De computer raadt jouw getal | extra | extra |
 
 Wie bij moment 4 of 5 fout had, zoekt eerst met jou 90 op en gaat daarna zelf verder. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
