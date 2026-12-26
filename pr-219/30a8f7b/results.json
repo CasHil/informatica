@@ -1,0 +1,2001 @@
+{
+  "version": 3,
+  "sha": "30a8f7ba2fba1146fd6a6262d4b87d1d2b0d5fc4",
+  "baseSha": "f4541887415b4c759d42302650de7d46184ce477",
+  "preview": "https://pr-219.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of O1.1 opens with what the student learns",
+      "path": "/les/O1.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je voorspelt wat iemand op een scherm meteen ziet, en je maakt een pagina duidelijker.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je voorspelt wat iemand op een scherm meteen ziet, en je maakt een pagina duidelijker.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "zoektaak valt op of zoeken? kenmerk"
+        },
+        {
+          "kind": "added",
+          "text": "zoektaak valt op of zoeken? kenmerk of reden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. Je ziet maar ongeveer 1 op de 26 delen van de breedte tegelijk scherp: een heel klein stuk."
+        },
+        {
+          "kind": "added",
+          "text": "b. 1/26: een heel klein stuk van de breedte."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. De wet is nabijheid."
+        },
+        {
+          "kind": "added",
+          "text": "c. Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. Je gebruikt nabijheid."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. Ja. Het verschil kan te klein zijn, zoals een knop die maar een beetje groter is. Ook goed: op een scherm waar alles van elkaar verschilt, valt geen enkel element op."
+        }
+      ],
+      "path": "/les/O1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "zoektaak valt op of zoeken? kenmerk"
+        },
+        {
+          "kind": "added",
+          "text": "zoektaak valt op of zoeken? kenmerk of reden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. Je ziet maar ongeveer 1 op de 26 delen van de breedte tegelijk scherp: een heel klein stuk."
+        },
+        {
+          "kind": "added",
+          "text": "b. 1/26: een heel klein stuk van de breedte."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. De wet is nabijheid."
+        },
+        {
+          "kind": "added",
+          "text": "c. Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. Je gebruikt nabijheid."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. Ja. Het verschil kan te klein zijn, zoals een knop die maar een beetje groter is. Ook goed: op een scherm waar alles van elkaar verschilt, valt geen enkel element op."
+        }
+      ],
+      "path": "/les/O1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        },
+        {
+          "before": "page-3-spot-8-before.png",
+          "after": "page-3-spot-8-after.png"
+        },
+        {
+          "before": "page-3-spot-9-before.png",
+          "after": "page-3-spot-9-after.png"
+        },
+        {
+          "before": "page-3-spot-10-before.png",
+          "after": "page-3-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 17: het kader bovenaan verklapt de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 8: doe de duimtest voor, één oog dicht. Alleen achter je duim zie je scherp (de fovea)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8: doe de duimtest voor, één oog dicht. Scherp is alleen een plekje zo breed als je duim (de fovea)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Wat valt volgens jullie het eerst op: de titel, de foto of de knop?\" Laat de klas met handen stemmen."
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Wat is anders dan de rest? De knop is de enige gele vlek. Daar is mijn eerste fixatie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dan het grootste: de titel. Grootte valt op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat staat vlak bij de titel? De prijs. Die hoort erbij, dus ik lees hem mee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dan het grote vlak links: de foto.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Terug naar rechts. De levering staat vlak boven de knop, dus die hoort bij de knop.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Waar kijkt niemand naar? Het menu en de retourregel: ze vallen niet op. Is dat erg? Ja, als de retour een reden is om te kopen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 13 Een label staat tussen twee velden. Wat doe je? D (dichter bij eigen veld) 3 Terug naar de stippen, klik 1 en 2"
+        },
+        {
+          "kind": "added",
+          "text": "4 13 Een prijs staat tussen twee producten. Wat doe je? D (dichter bij eigen product) 3 Terug naar de stippen, klik 1 en 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A of B: de leerling denkt dat het label moet opvallen. Opvallen is iets anders dan bij elkaar horen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A of B: de leerling denkt dat de prijs moet opvallen. Opvallen is iets anders dan bij elkaar horen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 163 min De pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje. Loopt een tweetal vast, help dan met een vraag (\"Wat moet de bezoeker als eerste zien?\", \"Welke twee dingen horen bij elkaar?\"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 163 min Op de pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje, met bij elke verandering waarom. De klas zag de goede pagina net, dus het waarom telt. Loopt een tweetal vast, help dan met een vraag (\"Wat moet de bezoeker als eerste zien?\", \"Welke twee dingen horen bij elkaar?\"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Wat niet af is, en opdracht 1, maken ze thuis (samen ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Havo en vwo maken thuis opdracht 1 en wat niet af is (samen ongeveer 15 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welk model is het oog, en welk model is opvallen? (de woorden van slide 14)"
+        },
+        {
+          "kind": "added",
+          "text": "Welk soort model hoort bij het oog? En bij opvallen? (de woorden van slide 14)"
+        }
+      ],
+      "path": "/les/O1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        },
+        {
+          "before": "page-4-spot-9-before.png",
+          "after": "page-4-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 17: het kader bovenaan verklapt de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 8: doe de duimtest voor, één oog dicht. Alleen achter je duim zie je scherp (de fovea)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8: doe de duimtest voor, één oog dicht. Scherp is alleen een plekje zo breed als je duim (de fovea)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Wat valt volgens jullie het eerst op: de titel, de foto of de knop?\" Laat de klas met handen stemmen."
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Wat is anders dan de rest? De knop is de enige gele vlek. Daar is mijn eerste fixatie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dan het grootste: de titel. Grootte valt op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat staat vlak bij de titel? De prijs. Die hoort erbij, dus ik lees hem mee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dan het grote vlak links: de foto.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Terug naar rechts. De levering staat vlak boven de knop, dus die hoort bij de knop.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Waar kijkt niemand naar? Het menu en de retourregel: ze vallen niet op. Is dat erg? Ja, als de retour een reden is om te kopen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 13 Een label staat tussen twee velden. Wat doe je? D (dichter bij eigen veld) 3 Terug naar de stippen, klik 1 en 2"
+        },
+        {
+          "kind": "added",
+          "text": "4 13 Een prijs staat tussen twee producten. Wat doe je? D (dichter bij eigen product) 3 Terug naar de stippen, klik 1 en 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A of B: de leerling denkt dat het label moet opvallen. Opvallen is iets anders dan bij elkaar horen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A of B: de leerling denkt dat de prijs moet opvallen. Opvallen is iets anders dan bij elkaar horen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 163 min De pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje. Loopt een tweetal vast, help dan met een vraag (\"Wat moet de bezoeker als eerste zien?\", \"Welke twee dingen horen bij elkaar?\"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 163 min Op de pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje, met bij elke verandering waarom. De klas zag de goede pagina net, dus het waarom telt. Loopt een tweetal vast, help dan met een vraag (\"Wat moet de bezoeker als eerste zien?\", \"Welke twee dingen horen bij elkaar?\"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Wat niet af is, en opdracht 1, maken ze thuis (samen ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Havo en vwo maken thuis opdracht 1 en wat niet af is (samen ongeveer 15 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welk model is het oog, en welk model is opvallen? (de woorden van slide 14)"
+        },
+        {
+          "kind": "added",
+          "text": "Welk soort model hoort bij het oog? En bij opvallen? (de woorden van slide 14)"
+        }
+      ],
+      "path": "/les/O1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        },
+        {
+          "before": "page-5-spot-11-before.png",
+          "after": "page-5-spot-11-after.png"
+        },
+        {
+          "before": "page-5-spot-12-before.png",
+          "after": "page-5-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 12,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je voorspelt wat iemand op een scherm meteen ziet, en je maakt een pagina duidelijker."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Schrijf in de laatste kolom welk kenmerk de reden is."
+        },
+        {
+          "kind": "removed",
+          "text": "zoektaak valt op of zoeken? kenmerk"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. Schrijf in de laatste kolom welk kenmerk anders is, of waarom je moet zoeken."
+        },
+        {
+          "kind": "added",
+          "text": "zoektaak valt op of zoeken? kenmerk of reden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Hoe vaak past je scherpe plekje naast elkaar in die breedte?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf het op in één zin."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je merkt niet dat de rest wazig is. Leg uit waarom niet. Gebruik de woorden sprong en fixatie (een fixatie is een moment dat je oog stilstaat)."
+        },
+        {
+          "kind": "added",
+          "text": "Een graad is hier een maat voor een hoek, gezien vanuit je oog."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Reken uit hoeveel plekjes van 2 cm naast elkaar in die breedte passen."
+        },
+        {
+          "kind": "added",
+          "text": "............ plekjes"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf een breuk op."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Je ogen springen steeds. Je brein plakt de scherpe stukjes aan elkaar tot één beeld."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Leg nu uit waarom je niet merkt dat de rest wazig is. Gebruik de woorden sprong en fixatie (een fixatie is een moment dat je oog stilstaat)."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Groeperen. Je brein ziet als één groep wat dicht bij elkaar staat (nabijheid) of op elkaar lijkt (gelijkheid)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Teken het formulier met je nieuwe afstanden. Welke wet gebruik je: nabijheid of gelijkheid?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welke velden bij elkaar horen?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Teken het formulier met je nieuwe afstanden. Schrijf eronder wat je gebruikt: nabijheid of gelijkheid."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welk label bij welk veld hoort?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alle tekst is 20 punten, grijs, op een witte achtergrond."
+        },
+        {
+          "kind": "added",
+          "text": "Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alles is grijze tekst van 20 punten op wit, behalve de banner."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ziet de bezoeker volgens het model? Leg het uit met het begrip opvallen."
+        },
+        {
+          "kind": "added",
+          "text": "Wat valt de bezoeker nu op? Leg het uit met het woord opvallen."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een scherm uit een app die je vaak gebruikt. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 bij de elementen, en schrijf bij elk nummer het kenmerk."
+        },
+        {
+          "kind": "added",
+          "text": "Kies een scherm uit een app die je vaak gebruikt en teken het na. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 erbij, met bij elk nummer het kenmerk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Kan iets in één kenmerk anders zijn en toch niet opvallen? Bedenk een voorbeeld en leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk per rij eerst: wat hebben alle andere dingen gemeen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Let op de rij met \"Verwijder\". Hoeveel eigenschappen moet je bekijken om de knop te vinden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Teken de schermbreedte als een streep. Hoe breed is één plekje daarop?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij c: wat doen je ogen terwijl je leest? Kijk terug naar de twee woorden in de vraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Zet je rekenmachine op graden. Vul voor a de afstand in centimeters in."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Welke breedte past in welke? Reken bij c eerst het plekje op 30 cm uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Teken het formulier uit de tabel. Kijk per label wat erboven en eronder staat, en hoe ver."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Kijk bij c naar je drie getallen. Welke twee dingen staan nu het dichtst bij elkaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Kijk in de tabel welk element iets heeft wat de andere niet hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Denk bij c aan de vier kenmerken in het kader bovenaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Stel je het scherm voor met vijf gele vlakken. Zoek de knop: hoe doe je dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij e: welke kenmerken uit het kader hebben niets met kleur te maken?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Kijk naar het scherm en vraag per element: wat is hier anders dan de rest?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij d: maak het verschil eens heel klein, of verander veel dingen tegelijk."
+        }
+      ],
+      "path": "/les/O1.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 18,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je voorspelt wat iemand op een scherm meteen ziet, en je maakt een pagina duidelijker."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Schrijf in de laatste kolom welk kenmerk de reden is."
+        },
+        {
+          "kind": "removed",
+          "text": "zoektaak valt op of zoeken? kenmerk"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. Schrijf in de laatste kolom welk kenmerk anders is, of waarom je moet zoeken."
+        },
+        {
+          "kind": "added",
+          "text": "zoektaak valt op of zoeken? kenmerk of reden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Hoe vaak past je scherpe plekje naast elkaar in die breedte?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf het op in één zin."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je merkt niet dat de rest wazig is. Leg uit waarom niet. Gebruik de woorden sprong en fixatie (een fixatie is een moment dat je oog stilstaat)."
+        },
+        {
+          "kind": "added",
+          "text": "Een graad is hier een maat voor een hoek, gezien vanuit je oog."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Reken uit hoeveel plekjes van 2 cm naast elkaar in die breedte passen."
+        },
+        {
+          "kind": "added",
+          "text": "............ plekjes"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf een breuk op."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Je ogen springen steeds. Je brein plakt de scherpe stukjes aan elkaar tot één beeld."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Leg nu uit waarom je niet merkt dat de rest wazig is. Gebruik de woorden sprong en fixatie (een fixatie is een moment dat je oog stilstaat)."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Groeperen. Je brein ziet als één groep wat dicht bij elkaar staat (nabijheid) of op elkaar lijkt (gelijkheid)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Teken het formulier met je nieuwe afstanden. Welke wet gebruik je: nabijheid of gelijkheid?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welke velden bij elkaar horen?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Teken het formulier met je nieuwe afstanden. Schrijf eronder wat je gebruikt: nabijheid of gelijkheid."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welk label bij welk veld hoort?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alle tekst is 20 punten, grijs, op een witte achtergrond."
+        },
+        {
+          "kind": "added",
+          "text": "Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alles is grijze tekst van 20 punten op wit, behalve de banner."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ziet de bezoeker volgens het model? Leg het uit met het begrip opvallen."
+        },
+        {
+          "kind": "added",
+          "text": "Wat valt de bezoeker nu op? Leg het uit met het woord opvallen."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een scherm uit een app die je vaak gebruikt. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 bij de elementen, en schrijf bij elk nummer het kenmerk."
+        },
+        {
+          "kind": "added",
+          "text": "Kies een scherm uit een app die je vaak gebruikt en teken het na. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 erbij, met bij elk nummer het kenmerk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Kan iets in één kenmerk anders zijn en toch niet opvallen? Bedenk een voorbeeld en leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk per rij eerst: wat hebben alle andere dingen gemeen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Let op de rij met \"Verwijder\". Hoeveel eigenschappen moet je bekijken om de knop te vinden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Teken de schermbreedte als een streep. Hoe breed is één plekje daarop?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij c: wat doen je ogen terwijl je leest? Kijk terug naar de twee woorden in de vraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Zet je rekenmachine op graden. Vul voor a de afstand in centimeters in."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Welke breedte past in welke? Reken bij c eerst het plekje op 30 cm uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Teken het formulier uit de tabel. Kijk per label wat erboven en eronder staat, en hoe ver."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Kijk bij c naar je drie getallen. Welke twee dingen staan nu het dichtst bij elkaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Kijk in de tabel welk element iets heeft wat de andere niet hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Denk bij c aan de vier kenmerken in het kader bovenaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Stel je het scherm voor met vijf gele vlakken. Zoek de knop: hoe doe je dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij e: welke kenmerken uit het kader hebben niets met kleur te maken?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Kijk naar het scherm en vraag per element: wat is hier anders dan de rest?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij d: maak het verschil eens heel klein, of verander veel dingen tegelijk."
+        }
+      ],
+      "path": "/les/O1.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Alleen binnen de cirkel zie je scherp: zo groot is het scherpe plekje van je oog. Beweeg je muis over de pagina, of klik op Speel blik af om te zien hoe een blik beweegt."
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel van een scherm zie je tegelijk scherp? Alleen binnen de cirkel is het beeld scherp. Beweeg je muis of klik op Speel blik af."
+        }
+      ],
+      "path": "/visualisaties/O1.1/het-scherpe-plekje-van-je-oog/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Alleen binnen de cirkel zie je scherp: zo groot is het scherpe plekje van je oog. Beweeg je muis over de pagina, of klik op Speel blik af om te zien hoe een blik beweegt."
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel van een scherm zie je tegelijk scherp? Alleen binnen de cirkel is het beeld scherp. Beweeg je muis of klik op Speel blik af."
+        }
+      ],
+      "path": "/visualisaties/O1.1/het-scherpe-plekje-van-je-oog/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een label is de tekst die zegt wat je in een veld moet invullen. Bij welk veld hoort het label Huisnummer? Kijk eerst goed en klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Bij welk veld hoort het label Huisnummer? Kijk naar het formulier. Klik daarna op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik op Volgende. Wat is er veranderd, en wat niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Klik op Start. Wat is er veranderd, en wat niet?"
+        }
+      ],
+      "path": "/visualisaties/O1.1/labels-bij-velden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een label is de tekst die zegt wat je in een veld moet invullen. Bij welk veld hoort het label Huisnummer? Kijk eerst goed en klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Bij welk veld hoort het label Huisnummer? Kijk naar het formulier. Klik daarna op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik op Volgende. Wat is er veranderd, en wat niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Klik op Start. Wat is er veranderd, en wat niet?"
+        }
+      ],
+      "path": "/visualisaties/O1.1/labels-bij-velden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je ziet 24 stippen. Bij elke stap verandert alleen de afstand of de kleur, niet de stippen zelf. Voorspel wat je gaat zien en klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer horen stippen bij elkaar? Je ziet 24 stippen. Voorspel wat verandert en klik op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ga naar stap 2. Er is geen stip van plek in het raster gewisseld. Waarom zie je nu kolommen?"
+        },
+        {
+          "kind": "added",
+          "text": "Ga naar stap 2. Elke stip heeft nog zijn eigen plek in het raster. Waarom zie je nu kolommen?"
+        }
+      ],
+      "path": "/visualisaties/O1.1/nabijheid-en-gelijkheid/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je ziet 24 stippen. Bij elke stap verandert alleen de afstand of de kleur, niet de stippen zelf. Voorspel wat je gaat zien en klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer horen stippen bij elkaar? Je ziet 24 stippen. Voorspel wat verandert en klik op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ga naar stap 2. Er is geen stip van plek in het raster gewisseld. Waarom zie je nu kolommen?"
+        },
+        {
+          "kind": "added",
+          "text": "Ga naar stap 2. Elke stip heeft nog zijn eigen plek in het raster. Waarom zie je nu kolommen?"
+        }
+      ],
+      "path": "/visualisaties/O1.1/nabijheid-en-gelijkheid/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bovenaan staat wat je zoekt tussen de donkerblauwe rondjes en vierkantjes. Zoek eerst zelf en klik dan op Toon. Met Nieuwe ronde krijg je een nieuw bord."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer zie je iets meteen, en wanneer zoek je? Bovenaan staat wat je zoekt. Zoek het en klik op Toon."
+        }
+      ],
+      "path": "/visualisaties/O1.1/opvallen-op-een-scherm/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bovenaan staat wat je zoekt tussen de donkerblauwe rondjes en vierkantjes. Zoek eerst zelf en klik dan op Toon. Met Nieuwe ronde krijg je een nieuw bord."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer zie je iets meteen, en wanneer zoek je? Bovenaan staat wat je zoekt. Zoek het en klik op Toon."
+        }
+      ],
+      "path": "/visualisaties/O1.1/opvallen-op-een-scherm/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op deze productpagina is alles even groot, even grijs en even ver uit elkaar. Bedenk drie veranderingen die de pagina beter maken. Klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Welke drie veranderingen maken deze pagina duidelijk? Bedenk ze eerst. Klik dan op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf op wat je zou veranderen. Klik daarna op Volgende. Welke veranderingen zie je?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat je zou veranderen. Klik daarna op Start. Welke veranderingen zie je?"
+        }
+      ],
+      "path": "/visualisaties/O1.1/visuele-hierarchie/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op deze productpagina is alles even groot, even grijs en even ver uit elkaar. Bedenk drie veranderingen die de pagina beter maken. Klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Welke drie veranderingen maken deze pagina duidelijk? Bedenk ze eerst. Klik dan op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf op wat je zou veranderen. Klik daarna op Volgende. Welke veranderingen zie je?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat je zou veranderen. Klik daarna op Start. Welke veranderingen zie je?"
+        }
+      ],
+      "path": "/visualisaties/O1.1/visuele-hierarchie/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bij elke stap komt er een stip bij: waar de blik waarschijnlijk naartoe gaat. Onder de pagina staat de reden. Voorspel eerst zelf en klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Waar kijkt iemand het eerst? Elke stap zet een stip op de pagina. Voorspel en klik op Start, daarna op Volgende."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspel eerst waar je het eerst kijkt. Klik daarna op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel waar je het eerst kijkt. Klik daarna op Start."
+        }
+      ],
+      "path": "/visualisaties/O1.1/waar-je-eerst-kijkt/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Bij elke stap komt er een stip bij: waar de blik waarschijnlijk naartoe gaat. Onder de pagina staat de reden. Voorspel eerst zelf en klik dan op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Waar kijkt iemand het eerst? Elke stap zet een stip op de pagina. Voorspel en klik op Start, daarna op Volgende."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspel eerst waar je het eerst kijkt. Klik daarna op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel waar je het eerst kijkt. Klik daarna op Start."
+        }
+      ],
+      "path": "/visualisaties/O1.1/waar-je-eerst-kijkt/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mens en interface"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom zie je de ene knop meteen en de andere niet?"
+        }
+      ],
+      "path": "/dia/O1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mens en interface"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom zie je de ene knop meteen en de andere niet?"
+        }
+      ],
+      "path": "/dia/O1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
