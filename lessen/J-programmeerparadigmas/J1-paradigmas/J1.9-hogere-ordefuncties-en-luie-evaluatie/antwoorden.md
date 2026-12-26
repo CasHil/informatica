@@ -2,14 +2,6 @@
 
 Alle code is gedraaid met Python 3.11 of nieuwer.
 
-## Ontdekken
-
-**a.** (T1) Alleen `klaar met map`. `map` bouwt een recept en rekent niets uit, dus er staat nergens `reken`.
-
-**b.** (T1) `1`, `4` en daarna `[9]`.
-
-**c.** (T2) Elke `next` haalt één element uit het recept, en wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in `list(m)`.
-
 ## Opdracht 1
 
 **a.** (T1) `[3, 6, 9, 12]`. `telwerk` geeft 1, 2, 3, 4, ... en `maal(3)` vermenigvuldigt elk getal met 3.
@@ -24,7 +16,7 @@ Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (filter verget
 
 **a.** (T1) Negen keer. Het eerste kwadraat boven 50 is 64 (8 in het kwadraat), het tweede is 81 (9 in het kwadraat); `kwadraat` draait dus voor 1 tot en met 9. Uitkomst: `[64, 81]`.
 
-**b.** (T2) Er staat zoiets als `<map object at 0x7f...>` (het getal achter `0x` verschilt). Dat is geen lijst met uitkomsten: `map` geeft een recept terug dat nog niet gerekend heeft.
+**b.** (T2) Nee. Er staat zoiets als `<map object at 0x7f...>` (het getal achter `0x` verschilt). Dat is geen lijst met uitkomsten: `map` geeft een recept terug dat nog niet gerekend heeft.
 
 **c.** (T2) Eerst `[1, 4, 9]`, daarna `[]`. De eerste `list` haalt alle elementen uit het recept. Het recept is dan op. Wie het twee keer wil gebruiken, maakt een nieuwe `map`.
 
@@ -98,7 +90,7 @@ def plus_een(x):
 
 **a.** (I) Je maakt een keten: de regels van het bestand, een filter dat `fout` zoekt, en `neem(..., 3)`. Het bestand wordt maar gelezen tot er drie regels gevonden zijn. Vaak is dat veel eerder dan het einde van het bestand. In het ergste geval staat de derde foutregel helemaal aan het eind of staat hij er niet: dan is toch het hele bestand doorgelezen, maar nog steeds één regel tegelijk, dus zonder tien miljoen regels tegelijk in het geheugen.
 
-**b.** (T2) Er komt een `StopIteration`: de reeks is op voordat `neem` twaalf getallen heeft, en `next` meldt dat zo. `neem` vraagt twaalf keer, er zijn er maar negen.
+**b.** (T2) Er komt een `StopIteration`: de reeks is op voordat `neem` twaalf getallen heeft, en `next` meldt dat zo. `neem` wil twaalf getallen. Bij de tiende vraag is er niets meer.
 
 **c.** (I) Nee. Het helpt niet als je alle elementen nodig hebt, bijvoorbeeld een som van de hele reeks: dan moet toch alles worden uitgerekend. Bij een oneindige reeks gaat dat zelfs nooit stoppen. Lui rekenen scheelt alleen als je maar een deel nodig hebt of als de reeks te groot is om in één keer te bewaren.
 
@@ -125,6 +117,15 @@ def priemgetallen():
 ```
 
 `neem(priemgetallen(), 10)` geeft `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]`. Veelgemaakte fout: `n = n + 1` binnen de `if` zetten. Dan blijft de lus hangen op het eerste getal dat geen priemgetal is (4).
+
+**b.** (I) Ja, met `filter` en `telwerk()`:
+
+```python
+def priemgetallen():
+    return filter(is_priem, telwerk())
+```
+
+`filter` is zelf lui. Het test pas een getal als erom gevraagd wordt, dus het einde van `telwerk()` is nooit nodig. `is_priem(1)` geeft `False`, dus 1 valt af.
 
 ## Exit-ticket (slide 17)
 

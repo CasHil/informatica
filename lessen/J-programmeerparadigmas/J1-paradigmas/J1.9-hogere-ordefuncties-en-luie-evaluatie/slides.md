@@ -7,13 +7,13 @@ info: Informatica vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alterna
 layout: cover
 ---
 
-# Lui rekenen
+# Hogere-ordefuncties en luie evaluatie
 
-Hogere-ordefuncties en luie evaluatie
+Kan een reeks zonder einde in je programma?
 
 <!--
 VOORAF. Les J1.9, alleen vwo. Vorige les: J1.8 Logisch programmeren. Dit is de laatste vwo-les van thema J.
-Klaarleggen: wisbordjes en stiften, werkblad J1.9 (één per leerling), briefjes voor het exit-ticket, het bestand lui.py uit de lesmap op de computers (met kwadraat, groter_dan_50, neem en telwerk al erin). Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor het zelfstandig werken.
+Klaarleggen: wisbordjes en stiften, werkblad J1.9 (één per leerling, uitdelen bij slide 15), briefjes voor het exit-ticket, het bestand lui.py uit de lesmap op de computers (met kwadraat, groter_dan_50, neem en telwerk al erin). Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
 ---
@@ -123,15 +123,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: hoe vaak een keten rekent
-- Schrijven: een luie reeks met yield
-- Schrijven: een functie die functies teruggeeft
+- Voorspellen hoe vaak een keten rekent
+- Een luie reeks schrijven met yield
+- Een functie schrijven die een functie teruggeeft
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug. Waarom dit ertoe doet: lui rekenen laat je werken met reeksen die te groot of oneindig zijn, en functies die functies maken zijn de bouwstenen van het functionele paradigma uit J1.2 en J1.3. Samen kun je er bijna alles mee dat een lus ook kan, zonder iets te veranderen.
-De doelen komen na de ontdekking: de klas heeft net zelf gezien dat map niet meteen rekent.
+De doelen komen na de ontdekking: de klas heeft net zelf gezien dat map niet meteen rekent. Ik zeg erbij: "Een keten is map en filter achter elkaar."
 Het bestand lui.py bevat de hulpfunctie neem(reeks, n): die vraagt n keer om het volgende element en geeft ze in een lijst terug.
 -->
 
@@ -270,7 +270,7 @@ Ik stel een vraag voor de volgende slide: "De aanroep groter_dan(50) is klaar, g
 clicks: 5
 ---
 
-# De machine onthoudt de grens waarmee hij gemaakt is
+# Hoe weet `test` nog dat het 50 was?
 
 <FabriekSpoor />
 
@@ -322,26 +322,26 @@ Daarna controle 3b, mondeling op het wisbordje: "Is kwadraat een hogere-ordefunc
 clicks: 2
 ---
 
-# Samen: bouw de keten op het werkblad
+# Welke lijst komt er uit de keten?
 
-Opdracht 1. Eerst ik, dan wij, dan jij.
+Pak het werkblad, opdracht 1. Eerst ik, dan wij, dan jij.
 
 `neem(map(kwadraat, filter(deelbaar_door(3), telwerk())), 3)`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Schrijf de lijst die eruit komt op je wisbordje.
+Schrijf de lijst op je wisbordje.
 
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Antwoord: `[9, 36, 81]`
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1. De hulpfuncties maal, groter_dan, deelbaar_door en kwadraat staan in lui.py.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Nu deel ik het werkblad uit, niet eerder: bovenaan staat wat de klas net zelf moest ontdekken. Werkblad opdracht 1. De hulpfuncties maal, groter_dan, deelbaar_door en kwadraat staan in lui.py.
 1a (ik doe): neem(map(maal(3), telwerk()), 4). Ik zeg: "telwerk geeft 1, 2, 3, 4. maal(3) is een machine die met 3 vermenigvuldigt: 3, 6, 9, 12."
 1b (wij doen): neem(filter(groter_dan(5), telwerk()), 2). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop." [6, 7]
 1c (jij doet): de regel op de slide, alleen. Eerst filter (deelbaar door 3: 3, 6, 9), dan kwadraat (9, 36, 81). Na ongeveer anderhalve minuut: de lijst op het wisbordje, tegelijk omhoog. Daarna klik ik: het antwoord.
@@ -353,24 +353,20 @@ Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, stap voor st
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2, dan 3a
-- Verdieping: 2c, 2d, 3b, 3c
-- Alleen; eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Basis: 2 en 3a. Thuis: 3b, 3c, 4a
+- Verdieping: 2c, 2d, 3b, 3c. Thuis: 4, 5
+- Eerst twee minuten alleen en zonder hulp
+- Vast? Hint, dan buur, dan docent
 
 Computer? Open eerst lui.py. Klaar? Opdracht 6.
-
-</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging (ongeveer 80% heeft [9, 36, 81]).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Over de aanpak vraag ik: "Hoe controleer je dat?" Mijn vaste vragen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?"
-Voor de computer: reken twee minuten om lui.py te openen en op te starten. Opdracht 3b (basis), 3c, 4, 5 en 6 zijn huiswerk of voor wie klaar is.
+Voor de computer: reken twee minuten om lui.py te openen en op te starten. Wie thuis geen computer heeft, schrijft de code op papier en test hem de volgende les.
 -->
 
 ---
@@ -378,7 +374,7 @@ Voor de computer: reken twee minuten om lui.py te openen en op te starten. Opdra
 # Laat zien wat je meeneemt
 
 1. Hoe vaak rekent `kwadraat` bij `neem(map(kwadraat, telwerk()), 2)`?
-2. Schrijf `oneven()`: 1, 3, 5, ...
+2. Schrijf `oneven()`. Die geeft 1, 3, 5, ...
 3. Schrijf `kleiner_dan(grens)`
 4. Wat snap je nog niet helemaal?
 

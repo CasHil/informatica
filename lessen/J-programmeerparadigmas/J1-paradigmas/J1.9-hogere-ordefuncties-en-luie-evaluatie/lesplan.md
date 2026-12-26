@@ -12,7 +12,7 @@ Je zet `map` aan het werk op een lijst, en er gebeurt niets. Pas als iemand om e
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | J1.8 Logisch programmeren: feiten en regels |
 | **Volgende les** | geen: dit is de laatste vwo-les van thema J (J2.3 sluit het thema voor iedereen af) |
-| **Voorkennis** | een functie als waarde meegeven aan `map` en `filter`, en `list(...)` eromheen om het resultaat te zien (J1.3, zie Aanname); een functie zonder bijwerkingen, en `print` als bijwerking (J1.2); functies met parameters en `return`, kaders die verdwijnen na `return` (D1.10, D1.11, D1.12); `while` (D1.7); `range` en `for` (D1.8, D1.14); een functie die zichzelf of andere functies aanroept (D1.28) |
+| **Voorkennis** | een functie als waarde meegeven aan `map` en `filter`, en `list(...)` eromheen om het resultaat te zien (J1.3, zie Aansluiting); een functie zonder bijwerkingen, en `print` als bijwerking (J1.2); functies met parameters en `return`, kaders die verdwijnen na `return` (D1.10, D1.11, D1.12); `while` (D1.7); `range` en `for` (D1.8, D1.14); een functie die zichzelf of andere functies aanroept (D1.28) |
 
 **Aansluiting.** De klas kent uit J1.3 `list(map(f, lijst))` en `list(filter(f, lijst))` met benoemde functies, maar heeft nog niet gezien dat `map` lui rekent: dat is de ontdekking van deze les. `lambda` komt niet voor. Uit J1.2 kent de klas het woord bijwerking; de `print` in `kwadraat` is er een.
 
@@ -39,7 +39,7 @@ Vaste woorden: **lui rekenen** (pas rekenen als erom gevraagd wordt), **recept**
 | 0:17 | Voordoen: `yield` | 9 en 10 | Speelt `telwerk` stap voor stap, wisbordvraag | Zegt waar de functie staat |
 | 0:22 | Uitleg: functie als uitkomst | 11 tot 13 | `groter_dan` en de machines, wisbordvraag | Voorspelt `boven_10(30)` |
 | 0:28 | Naam | 14 | Hogere orde | Wijst het aan in slide 7 |
-| 0:29 | Begeleide inoefening | 15 | 1a voor, 1b samen, 1c alleen | Werkblad opdracht 1 |
+| 0:29 | Begeleide inoefening | 15 | Deelt werkblad uit: 1a voor, 1b samen, 1c alleen | Werkblad opdracht 1 |
 | 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17 en 18 | Exit-ticket, slotvraag | Vult het briefje in |
 
@@ -70,7 +70,7 @@ Vraag daarna mondeling: "Wat print `for i in range(3): print(i * 2)`?" (0, 2 en 
 
 **Slides 3 tot 5, 8 minuten.** Zeg tot slide 5 niets over lui rekenen of een recept.
 
-1. Slide 3 (2 minuten): de klas voorspelt wat het scherm toont (werkblad Ontdekken a). De meeste leerlingen kiezen A of B; goed is C.
+1. Slide 3 (2 minuten): de klas voorspelt op het wisbordje, nog zonder werkblad. De meeste leerlingen kiezen A of B; goed is C.
 2. Slide 4 (4 minuten): vraag bij elke klik eerst wat er op het scherm komt. Bij klik 3 draait `kwadraat` pas, door het eerste `next`. De laatste klik verrast: `list(m)` geeft alleen `[9]`.
 3. Slide 5 (2 minuten): de naam. Vraag: "Wanneer wil je niet alles uitrekenen?" Bewaar de antwoorden voor slide 7.
 
@@ -86,24 +86,13 @@ Helpende vragen: "Waarom staat dit hier al?" en "Wanneer draait `kwadraat`?"
 
 **Slide 7, 4 minuten.** De keten `filter(groter_dan_50, map(kwadraat, range(1, 1_000_000)))` met `neem(reeks, 3)`. Laat eerst voorspellen hoe vaak `kwadraat` draait. Eén klik per getal.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "neem vraagt om het eerste element. filter vraagt het aan map, map aan range: 1. Kwadraat 1. Groter dan 50? Nee. Dus vraagt filter opnieuw." |
-| 2 tot 7 | "Hetzelfde met 2, 3, 4, tot 7: 49, nog steeds niet groter dan 50." De klas zegt "nee". |
-| 8 | "8: kwadraat 64. Groter dan 50: ja. Nu pas komt er iets uit. Acht keer kwadraat voor één uitkomst." |
-| 9 en 10 | "9: 81. 10: 100. Drie uitkomsten, tien keer kwadraat." |
+De zinnen per klik staan in de notities.
 
 Wijs op de onderste regel: alles uitrekenen had 999 999 keer `kwadraat` gekost.
 
 **Slide 9, 4 minuten.** `telwerk` met `yield`. Zeg vooraf: "`return` stopt een functie voorgoed. `yield` pauzeert hem."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "telwerk() draait nog niet. t is alleen een luie reeks." |
-| 2 en 3 | "Ik vraag om het volgende. Nu pas gaat telwerk draaien. n wordt 1." |
-| 4 | "yield geeft 1 terug en pauzeert. Kijk: n blijft staan. Bij een gewone functie verdween het kader na return." |
-| 5 tot 7 | "Het volgende next gaat verder ná de yield, niet bij regel 2. n wordt 2, en weer yield: 2." |
-| 8 tot 10 | "Hetzelfde voor 3. while True duurt eindeloos, maar de functie loopt alleen zolang iemand om het volgende vraagt." |
+De zinnen per klik staan in de notities.
 
 Kan een leerling niet zeggen welk getal er nu wacht, ga dan een klik terug en laat de leerling het aanwijzen.
 
@@ -135,7 +124,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst de buur, dan jij. Computer opstarten en `lui.py` openen kost twee minuten.
+**Slide 16, 12 minuten.** Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes en het huiswerk. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Computer opstarten en `lui.py` openen kost twee minuten.
 
 | Opdracht | Soort | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- | --- |
@@ -148,7 +137,7 @@ Wat een fout antwoord betekent:
 | 5 | verdieping | Wanneer lui rekenen helpt; `StopIteration` | extra | huiswerk |
 | 6 | synthese | `priemgetallen()` | extra | extra |
 
-Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5).
+Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5). Zonder computer thuis schrijf je de code op papier en test je hem de volgende les.
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou 1b. Vaste vragen tijdens het rondlopen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?" Bij 3b: "Hoe controleer je dat?" (met `neem`).
 
@@ -187,7 +176,7 @@ Na de les: vraag 2 goed … %, `return` in plaats van `yield` … %, anders … 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - [lui.py](lui.py) met de hulpfuncties van het werkblad. Zet het bij de leerlingen klaar.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3 tot en met 6; mag ook thuis. `StopIteration` (opdracht 5b) is op alle versies gelijk; het adres in `<map object at 0x...>` (opdracht 2b) verschilt per computer.
