@@ -1,0 +1,1345 @@
+{
+  "version": 3,
+  "sha": "a17da2cfdfaa69ad1afa2b2e42920cccee347598",
+  "baseSha": "f4a8e9ad4e3e1d09289f26fc692f761172900aaa",
+  "preview": "https://pr-227.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of Q3.1 opens with what the student learns",
+      "path": "/les/Q3.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je beschermt gegevens in een lijst of app, en zegt wat dan nog mis kan gaan.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je beschermt gegevens in een lijst of app, en zegt wat dan nog mis kan gaan.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Techniek, wet en gedrag"
+        }
+      ],
+      "path": "/dia/Q3.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Techniek, wet en gedrag"
+        }
+      ],
+      "path": "/dia/Q3.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Techniek, wet en gedrag"
+        }
+      ],
+      "path": "/dia/Q3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Techniek, wet en gedrag"
+        }
+      ],
+      "path": "/dia/Q3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Onderzoeken of een privacymaatregel werkt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een maatregel onderzoeken"
+        }
+      ],
+      "path": "/dia/Q3.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Onderzoeken of een privacymaatregel werkt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een maatregel onderzoeken"
+        }
+      ],
+      "path": "/dia/Q3.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Onderzoeken of een privacymaatregel werkt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een maatregel onderzoeken"
+        }
+      ],
+      "path": "/dia/Q3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Onderzoeken of een privacymaatregel werkt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een maatregel onderzoeken"
+        }
+      ],
+      "path": "/dia/Q3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Onderzoeken of een privacymaatregel werkt"
+        }
+      ],
+      "path": "/domein/q/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Onderzoeken of een privacymaatregel werkt"
+        }
+      ],
+      "path": "/domein/q/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        }
+      ],
+      "path": "/les/Q2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        }
+      ],
+      "path": "/les/Q2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        }
+      ],
+      "path": "/les/Q2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        }
+      ],
+      "path": "/les/Q2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        }
+      ],
+      "path": "/les/Q2.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        }
+      ],
+      "path": "/les/Q2.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q3.1: Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q3.1: Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Yara heeft diabetes. Er ging één lid weg en het aantal met diabetes daalde met één."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Het verschil tussen de twee berichten gaat over precies één persoon."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Elke redelijke maatregel met een gat is goed. Bijvoorbeeld: de club noemt het aantal maar één keer per jaar. Gat: stopt er in dat jaar maar één lid, dan zie je het verschil nog. Of: de club noemt geen medische aantallen meer. Gat: dan kan niemand die cijfers nog gebruiken, en oude berichten blijven bestaan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.2 Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.2 Onderzoeken of een privacymaatregel werkt"
+        }
+      ],
+      "path": "/les/Q3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q3.1: Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q3.1: Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Yara heeft diabetes. Er ging één lid weg en het aantal met diabetes daalde met één."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Het verschil tussen de twee berichten gaat over precies één persoon."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Elke redelijke maatregel met een gat is goed. Bijvoorbeeld: de club noemt het aantal maar één keer per jaar. Gat: stopt er in dat jaar maar één lid, dan zie je het verschil nog. Of: de club noemt geen medische aantallen meer. Gat: dan kan niemand die cijfers nog gebruiken, en oude berichten blijven bestaan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.2 Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.2 Onderzoeken of een privacymaatregel werkt"
+        }
+      ],
+      "path": "/les/Q3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.2 Computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.2 Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.2 Onderzoeken of een privacymaatregel werkt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit bij slide 16: het kader bovenaan verklapt de drie soorten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de 72 uur is wat de slides zeggen; de boetebedragen komen alleen in de sprekersnotities en niet op een slide. Zeg ze alleen met \"nakijken\" als een leerling ze wil gebruiken."
+        },
+        {
+          "kind": "added",
+          "text": "de 72 uur is wat de slides zeggen; de boetebedragen komen alleen in de sprekersnotities en niet op een slide."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo 2 en 3, vwo 2a, 3 en 4"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo 2 en 3, vwo 2a en 4"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 1 minuut. Twee lessen: vandaag de soorten maatregelen en wat ze openlaten, de volgende keer onderzoeken of een maatregel werkt. Zeg: \"Vorige les ging het om wat niet mag en wie betaalt. Wat kun je er nu aan doen?\" Had de klas Q2.3, zeg dan dat die les eindigde met \"hoe bescherm je jezelf?\"."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 1 minuut. Twee lessen: vandaag wat je tegen een lek doet en wat dat niet oplost, de volgende keer of het echt werkt. Zeg: \"Vorige les ging het om wat niet mag en wie betaalt. Wat kun je er nu aan doen?\" Had de klas Q2.3, zeg dan dat die les eindigde met \"hoe bescherm je jezelf?\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 10, 7 minuten, met controle 2 en 3. De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: \"De kleinste groep rijen die precies hetzelfde zijn, heet k.\" Vanaf klik 2 zegt de klas mee."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik maak de postcode grover: 7411 en 7412 worden 741*. Hoeveel leden staan er nog alleen? Vier gele rijen, k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen gele rijen meer, k is 2. Wie mijn rij zoekt, vindt er twee. Wat vervalt? Hoeveel leden in 2013 zijn geboren.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Het geslacht gaat weg. Groepen van 3, 4 en 5, dus k is 3. Veiliger, maar de club weet niet meer hoeveel meisjes er zijn. Dat is de ruil.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 107 min Daarna volgen controle 2 en 3 (slide 11 en 12). De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: \"De kleinste groep rijen die precies hetzelfde zijn, heet k.\" Vanaf klik 2 zegt de klas mee."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 9 Lek melden binnen 72 uur, anders boete: welke soort? B (juridisch) 1 Slide 8 opnieuw: \"Wie voert het uit?\""
+        },
+        {
+          "kind": "added",
+          "text": "1 9 Een club bewaart te veel en krijgt boete: welke soort? B (juridisch) 1 Slide 8 opnieuw: \"Wie voert het uit?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 15 Regel: bewaar niets langer dan nodig. Wat is het gat? D (werkt alleen met naleving en controle) 3 Slide 14, klik 2: \"En als de club zich er niet aan houdt?\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 16 Trapper wist ritten na 30 dagen. Wat is het gat? A (in die 30 dagen kan nog iets lekken) 3 Maak opdracht 1c klassikaal"
+        },
+        {
+          "kind": "added",
+          "text": "4 15 Regel: bewaar niets te lang. Wanneer helpt hij niet? D (club houdt oude lijsten, niemand controleert) 3 Slide 14, klik 2: \"En als de club zich er niet aan houdt?\""
+        },
+        {
+          "kind": "added",
+          "text": "5 16 Trapper wist ritten na 30 dagen vanzelf: het gat? A (binnen 30 dagen kan een rit nog lekken) 3 Vraag: \"Wat kan er in die 30 dagen nog gebeuren?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: verwart een gat met moeilijk te lezen. B: een regel versleutelt niets. C: denkt dat een regel werkt zodra hij bestaat."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, B of C: leest de maatregel verkeerd. D: denkt dat alles met bewaren een wet is."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: verwart een gat met moeilijke taal. B: versleutelen lost te lang bewaren niet op. C: verwart het gat met het recht op inzage."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5, B: noemt wat de maatregel juist tegenhoudt. C: denkt aan een afspraak. D: leest de maatregel verkeerd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doe 1a voor op het bord, met de drie vragen: technisch; houdt tegen dat oude ritten jaren blijven liggen; gat: in die 30 dagen kan er nog iets lekken."
+        },
+        {
+          "kind": "added",
+          "text": "Doe 1a voor op het bord tot en met \"Houdt tegen\": technisch; houdt tegen dat oude ritten jaren blijven liggen. Zeg het gat niet."
+        },
+        {
+          "kind": "added",
+          "text": "Klik: controle 5 vraagt het gat van 1a. Laat iedereen het daarna invullen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Iedereen maakt 1c alleen. Daarna controle 5."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt 1c alleen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 177 min Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 1c klassikaal en werk korter. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 177 min Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 1c klassikaal en werk korter. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Drie maatregelen voor Studiehulp begin in de les in de les havo 2, vwo 3 minuten"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een groep waarin iedereen hetzelfde heeft extra in de les 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "3 Drie maatregelen voor Studiehulp begin in de les huiswerk, of als je klaar bent 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een groep waarin iedereen hetzelfde heeft extra in de les 4 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 Twee berichten die samen lekken (synthese) extra extra wie tijd over heeft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: de rest van opdracht 3, 2d en opdracht 5. Huiswerk vwo: opdracht 3 en 5. Samen ongeveer 15 minuten. Opdracht 5 kan op een telefoon."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: havo 2d of opdracht 4; daarna opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo 2d, opdracht 4 en 6; vwo opdracht 3 en 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.2 Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.2 Onderzoeken of een privacymaatregel werkt"
+        }
+      ],
+      "path": "/les/Q3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.2 Computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.2 Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.2 Onderzoeken of een privacymaatregel werkt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit bij slide 16: het kader bovenaan verklapt de drie soorten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de 72 uur is wat de slides zeggen; de boetebedragen komen alleen in de sprekersnotities en niet op een slide. Zeg ze alleen met \"nakijken\" als een leerling ze wil gebruiken."
+        },
+        {
+          "kind": "added",
+          "text": "de 72 uur is wat de slides zeggen; de boetebedragen komen alleen in de sprekersnotities en niet op een slide."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo 2 en 3, vwo 2a, 3 en 4"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo 2 en 3, vwo 2a en 4"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 1 minuut. Twee lessen: vandaag de soorten maatregelen en wat ze openlaten, de volgende keer onderzoeken of een maatregel werkt. Zeg: \"Vorige les ging het om wat niet mag en wie betaalt. Wat kun je er nu aan doen?\" Had de klas Q2.3, zeg dan dat die les eindigde met \"hoe bescherm je jezelf?\"."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 1 minuut. Twee lessen: vandaag wat je tegen een lek doet en wat dat niet oplost, de volgende keer of het echt werkt. Zeg: \"Vorige les ging het om wat niet mag en wie betaalt. Wat kun je er nu aan doen?\" Had de klas Q2.3, zeg dan dat die les eindigde met \"hoe bescherm je jezelf?\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 10, 7 minuten, met controle 2 en 3. De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: \"De kleinste groep rijen die precies hetzelfde zijn, heet k.\" Vanaf klik 2 zegt de klas mee."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik maak de postcode grover: 7411 en 7412 worden 741*. Hoeveel leden staan er nog alleen? Vier gele rijen, k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen gele rijen meer, k is 2. Wie mijn rij zoekt, vindt er twee. Wat vervalt? Hoeveel leden in 2013 zijn geboren.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Het geslacht gaat weg. Groepen van 3, 4 en 5, dus k is 3. Veiliger, maar de club weet niet meer hoeveel meisjes er zijn. Dat is de ruil.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 107 min Daarna volgen controle 2 en 3 (slide 11 en 12). De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: \"De kleinste groep rijen die precies hetzelfde zijn, heet k.\" Vanaf klik 2 zegt de klas mee."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 9 Lek melden binnen 72 uur, anders boete: welke soort? B (juridisch) 1 Slide 8 opnieuw: \"Wie voert het uit?\""
+        },
+        {
+          "kind": "added",
+          "text": "1 9 Een club bewaart te veel en krijgt boete: welke soort? B (juridisch) 1 Slide 8 opnieuw: \"Wie voert het uit?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 15 Regel: bewaar niets langer dan nodig. Wat is het gat? D (werkt alleen met naleving en controle) 3 Slide 14, klik 2: \"En als de club zich er niet aan houdt?\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 16 Trapper wist ritten na 30 dagen. Wat is het gat? A (in die 30 dagen kan nog iets lekken) 3 Maak opdracht 1c klassikaal"
+        },
+        {
+          "kind": "added",
+          "text": "4 15 Regel: bewaar niets te lang. Wanneer helpt hij niet? D (club houdt oude lijsten, niemand controleert) 3 Slide 14, klik 2: \"En als de club zich er niet aan houdt?\""
+        },
+        {
+          "kind": "added",
+          "text": "5 16 Trapper wist ritten na 30 dagen vanzelf: het gat? A (binnen 30 dagen kan een rit nog lekken) 3 Vraag: \"Wat kan er in die 30 dagen nog gebeuren?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: verwart een gat met moeilijk te lezen. B: een regel versleutelt niets. C: denkt dat een regel werkt zodra hij bestaat."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, B of C: leest de maatregel verkeerd. D: denkt dat alles met bewaren een wet is."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: verwart een gat met moeilijke taal. B: versleutelen lost te lang bewaren niet op. C: verwart het gat met het recht op inzage."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5, B: noemt wat de maatregel juist tegenhoudt. C: denkt aan een afspraak. D: leest de maatregel verkeerd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doe 1a voor op het bord, met de drie vragen: technisch; houdt tegen dat oude ritten jaren blijven liggen; gat: in die 30 dagen kan er nog iets lekken."
+        },
+        {
+          "kind": "added",
+          "text": "Doe 1a voor op het bord tot en met \"Houdt tegen\": technisch; houdt tegen dat oude ritten jaren blijven liggen. Zeg het gat niet."
+        },
+        {
+          "kind": "added",
+          "text": "Klik: controle 5 vraagt het gat van 1a. Laat iedereen het daarna invullen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Iedereen maakt 1c alleen. Daarna controle 5."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt 1c alleen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 177 min Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 1c klassikaal en werk korter. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 177 min Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 1c klassikaal en werk korter. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Drie maatregelen voor Studiehulp begin in de les in de les havo 2, vwo 3 minuten"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een groep waarin iedereen hetzelfde heeft extra in de les 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "3 Drie maatregelen voor Studiehulp begin in de les huiswerk, of als je klaar bent 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een groep waarin iedereen hetzelfde heeft extra in de les 4 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 Twee berichten die samen lekken (synthese) extra extra wie tijd over heeft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: de rest van opdracht 3, 2d en opdracht 5. Huiswerk vwo: opdracht 3 en 5. Samen ongeveer 15 minuten. Opdracht 5 kan op een telefoon."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: havo 2d of opdracht 4; daarna opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo 2d, opdracht 4 en 6; vwo opdracht 3 en 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.2 Onderzoek: werkt deze maatregel?"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.2 Onderzoeken of een privacymaatregel werkt"
+        }
+      ],
+      "path": "/les/Q3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
