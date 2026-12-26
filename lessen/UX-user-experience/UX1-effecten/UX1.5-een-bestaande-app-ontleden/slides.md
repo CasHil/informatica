@@ -12,7 +12,7 @@ layout: cover
 Hoeveel besluiten zitten er in één scherm?
 
 <!--
-Les UX1.5. Vorige les: misleidend ontwerp herkennen (UX1.4). Dit is de laatste les van UX1 voor havo; het thema gaat daarna over zelf ontwerpen (UX2). Vwo doet later nog UX1.6.
+Les UX1.5. Vorige les: misleidend ontwerp herkennen (UX1.4). Dit is de laatste les van UX1 voor havo; het thema gaat daarna over zelf ontwerpen (UX2). Alleen vwo: UX1.6 komt direct hierna. Gemengde klas: na UX2.5.
 Klaarleggen: wisbordjes en stiften, werkblad UX1.5 (één per leerling), exit-tickets.
 -->
 
@@ -75,7 +75,9 @@ Verbind met UX1.4: bij misleidend ontwerp zat er een reden achter. Dat geldt voo
 clicks: 1
 ---
 
-# Een betaalapp vraagt nooit "Weet je het zeker?". Ontwerpkeuze?
+# Je kunt niet zien wie je profiel bekeek
+
+Is dat een ontwerpkeuze?
 
 <Keuze :opties="['Nee, wat er niet staat, is geen keuze', 'Ja, ook weglaten is een keuze', 'Alleen als de ontwerper het wist', 'Alleen bij een betaalde app']" :goed="1" />
 
@@ -149,7 +151,7 @@ Ik zeg erbij: ik zeg 'verwacht', want ik heb het niet gemeten. Dat komt in stap 
 clicks: 1
 ---
 
-# Na elke video moet je op Volgende tikken. Welk effect?
+# Meldingen uitzetten kost vijf tikken. Welk effect?
 
 <Keuze :opties="['Denken', 'Voelen', 'Doen', 'Geen effect']" :goed="2" />
 
@@ -171,7 +173,7 @@ clicks: 1
 CONTROLE 3 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Goed: A (denken).
 Zonder klok kun je niet inschatten hoe lang je kijkt: het gaat om wat je weet en schat. Wie B kiest, kan ook gelijk hebben als bijeffect: je kijkt door. Ik vraag: "Wat gebeurt er eerst?" Eerst moet je weten hoe lang, dan pas kun je kiezen. Dat is denken.
 Wie D kiest, vergeet dat niets zien ook een effect is: dan ga ik terug naar controle 1.
-Heeft minder dan 80% het goed, dan vullen we werkblad opdracht 1, deel 6 (geen rustdag) samen in.
+Heeft minder dan 80% het goed, dan vullen we werkblad opdracht 1, deel 7 (geen tekst over wat gezond is) samen in.
 -->
 
 ---
@@ -226,7 +228,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje. Daarna klik ik per deel.
 Bij klik 2 zijn er twee goede antwoorden: doen (je tikt erop) en voelen (nieuwsgierigheid, onrust). Ik accepteer beide als de leerling een "omdat, daardoor" kan zeggen. Ik noem 'doen' hier het sterkste, want het bolletje vraagt om een tik.
-Controle 5 op het wisbordje: soort effect (doen of voelen). Schrijft iemand "denken", dan vraag ik wat de leerling hierdoor weet. Beide kanten zijn goed als er een reden bij staat.
+Controle 5 op het wisbordje: soort effect (doen of voelen). Schrijft iemand "denken", dan vraag ik wat de leerling hierdoor weet. Doen en voelen zijn allebei goed met een reden. "Denken" niet: vraag wat hij dan tikt of voelt.
 Heeft minder dan 80% het goed, dan laat ik stap 1 nog eens op het bord zien, met de zin "omdat, daardoor".
 -->
 
@@ -246,20 +248,21 @@ ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed g
 Ik deel nu het werkblad uit. Opdracht 1a doen ze met hun buur, daarna 1b alleen.
 Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (1a met je buur, 1b de eerste twee minuten alleen), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1, deel 1. Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik zeg: "Gebruik de vorm omdat, daardoor." en ik vraag "Hoe controleer je dat het effect bij de keuze past?"
-De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
+De rest van opdracht 1 is huiswerk, opdracht 4 is extra. Geen computer nodig.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Stapjes toont een reeks van 12 dagen. Ontleed dit.
-2. Wat ontbreekt op Stapjes en staat niet op je blad?
+1. Een filmapp toont: "87% past bij jou". Ontleed.
+2. Noem iets ontbrekends bij Stapjes, niet van je blad.
 3. Je verwacht meer wandelen door de reeks. Hoe controleer je dat?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 2) keuze: de reeks met een vlam. Effect: voelen (je wilt de reeks niet kwijt) en doen (je gaat nog even lopen). Voor wie: de app, jij als je hierdoor echt vaker loopt. 2 (doel 1) bijvoorbeeld: een einde van de dag, een knop om de reeks te pauzeren, uitleg bij de ranglijst. 3 (doel 3) tel hoeveel dagen mensen lopen met en zonder reeks.
+Vraag 2 voluit: "Noem iets wat bij Stapjes ontbreekt en niet op je werkblad staat."
+Antwoorden: 1 (doel 2) keuze: het percentage bij een film. Effect: denken (je schat dat de film goed is) en daardoor doen (je kijkt hem). Voor wie: de app, jij als het klopt. 2 (doel 1) bijvoorbeeld: een einde van de dag, een knop om de reeks te pauzeren, uitleg bij de ranglijst. 3 (doel 3) tel hoeveel dagen mensen lopen met en zonder reeks.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik UX2.1 met één minuut waarin de klas een verwachting omzet in "ik verwacht dat … en ik tel …".
 -->
 

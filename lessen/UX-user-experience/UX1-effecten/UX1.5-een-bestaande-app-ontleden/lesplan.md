@@ -11,7 +11,7 @@ Hoeveel keuzes heeft de ontwerper van dit scherm gemaakt? De leerlingen tellen e
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX1.4 Misleidend ontwerp herkennen |
-| **Volgende les** | UX2.1 Persona's en scenario's: voor wie ontwerp je? (alleen vwo daarna ook UX1.6, na UX2.5) |
+| **Volgende les** | UX2.1 Persona's en scenario's: voor wie ontwerp je? (alleen vwo: direct na UX1.5 ook UX1.6; gemengde klas: na UX2.5) |
 | **Voorkennis** | de drie soorten misleidend ontwerp moeite, druk en verstopt (UX1.4); ontwerpkeuze, effect en "ik verwacht dat" (UX1.1); denken, doen en voelen als drie soorten effect (UX1.2); de reeks als investering van een haak (UX1.3); het verdienmodel van aandacht (F2.2) |
 
 Je gaat ervan uit dat UX1.1 tot en met UX1.4 zijn gegeven. Deze les sluit UX1 af voor havo en is de brug naar zelf ontwerpen in UX2. Er is geen computer nodig.
@@ -90,9 +90,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 2, 3 en 5 overleggen 
 
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 6 | Een betaalapp vraagt nooit "Weet je het zeker?". Ontwerpkeuze? | B (ja, ook weglaten is een keuze) | 1 | Terug naar slide 4, klik 7 en 8 |
-| 2 | 10 | "Na elke video moet je op Volgende tikken": welk effect? | C (doen) | 2 | Terug naar slide 9, klik 2 |
-| 3 | 11 | "Er staat nergens een klok": welk effect? | A (denken) | 2 | Deel 6 van opdracht 1b samen invullen |
+| 1 | 6 | Je kunt niet zien wie je profiel bekeek. Ontwerpkeuze? | B (ja, ook weglaten is een keuze) | 1 | Terug naar slide 4, klik 7 en 8 |
+| 2 | 10 | "Meldingen uitzetten kost vijf tikken": welk effect? | C (doen) | 2 | Terug naar slide 9, klik 2 |
+| 3 | 11 | "Er staat nergens een klok": welk effect? | A (denken) | 2 | Deel 7 van opdracht 1b samen invullen |
 | 4 | 13 | "De grote deelknop maakt dat mensen meer delen": wat is beter? | B ("Ik verwacht dat ..." met wat je zou tellen) | 3 | Slide 12 nog eens, "ik verwacht" laten zeggen |
 | 4b | 13 | Je verwacht dat mensen meer delen. Is "wat mensen ervan vinden" dan een goed meetteken? (ja of nee) | Nee (bij een verwachting over doen tel je wat ze doen) | 3 | Terug naar slide 12, klik 4: wat zie of tel je? |
 | 5 | 14 | Het rode bolletje: welk effect, en voor wie? | Doen of voelen met "omdat, daardoor"; de app wint, jij alleen als de melding nuttig is | 2 | De drie delen onder elkaar op het bord |
@@ -132,8 +132,8 @@ Geef tijdens het rondlopen geen cijfer. Zeg "Gebruik de vorm omdat, daardoor" en
 
 **Slide 16, 4 minuten.** Briefje met naam, inleveren bij de deur.
 
-1. Stapjes toont een reeks van 12 dagen. Ontleed dit in keuze, effect en voor wie. (Doel 2)
-2. Wat ontbreekt op het scherm van Stapjes en staat niet op het werkblad? (Doel 1)
+1. Een filmapp toont: "87% past bij jou". Ontleed dit in keuze, effect en voor wie. (Doel 2)
+2. Noem iets wat bij Stapjes ontbreekt en niet op je werkblad staat. (Doel 1)
 3. Je verwacht meer wandelen door de reeks. Hoe controleer je dat? (Doel 3)
 
 Noteer na de les per vraag het percentage goed. Kijk bij vraag 3 hoe vaak er "vragen wat ze vinden" staat in plaats van iets tellen. Is vraag 3 bij minder dan 80% goed, begin UX2.1 dan met een minuut waarin de klas een verwachting omzet in "ik verwacht dat … en ik tel …".
