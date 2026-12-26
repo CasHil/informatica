@@ -1,0 +1,2685 @@
+{
+  "version": 3,
+  "sha": "c6ff22a63a6d4018ff32ec79139813a82c07abcf",
+  "baseSha": "75ded3062e33839152034b1c90e54c4585992a48",
+  "preview": "https://pr-146.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of G1.6 opens with what the student learns",
+      "path": "/les/G1.6/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je leert waarom sommige puzzels voor een computer veel lastiger zijn dan andere.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je leert waarom sommige puzzels voor een computer veel lastiger zijn dan andere.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Controleren of vinden"
+        },
+        {
+          "kind": "removed",
+          "text": "P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "added",
+          "text": "Hier hoort een vraag van een miljoen dollar bij."
+        }
+      ],
+      "path": "/dia/G1.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Controleren of vinden"
+        },
+        {
+          "kind": "removed",
+          "text": "P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "added",
+          "text": "Hier hoort een vraag van een miljoen dollar bij."
+        }
+      ],
+      "path": "/dia/G1.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Controleren of vinden"
+        },
+        {
+          "kind": "removed",
+          "text": "P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "added",
+          "text": "Hier hoort een vraag van een miljoen dollar bij."
+        }
+      ],
+      "path": "/dia/G1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Controleren of vinden"
+        },
+        {
+          "kind": "removed",
+          "text": "P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "added",
+          "text": "Hier hoort een vraag van een miljoen dollar bij."
+        }
+      ],
+      "path": "/dia/G1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zeg het precies"
+        },
+        {
+          "kind": "removed",
+          "text": "Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "Precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "added",
+          "text": "Kan een computer raden wat je bedoelt?"
+        }
+      ],
+      "path": "/dia/G3.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zeg het precies"
+        },
+        {
+          "kind": "removed",
+          "text": "Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "Precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "added",
+          "text": "Kan een computer raden wat je bedoelt?"
+        }
+      ],
+      "path": "/dia/G3.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zeg het precies"
+        },
+        {
+          "kind": "removed",
+          "text": "Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "Precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "added",
+          "text": "Kan een computer raden wat je bedoelt?"
+        }
+      ],
+      "path": "/dia/G3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zeg het precies"
+        },
+        {
+          "kind": "removed",
+          "text": "Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "Precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "added",
+          "text": "Kan een computer raden wat je bedoelt?"
+        }
+      ],
+      "path": "/dia/G3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden G1.6: P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G1.6: P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteer de lijst een gesorteerde lijst buren vergelijken, en nagaan dat het dezelfde getallen zijn P"
+        },
+        {
+          "kind": "added",
+          "text": "Route van A naar B korter dan 10 km? een route afstanden optellen en vergelijken met 10 P"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. Sorteren kun je zelf snel, dus P (en daarmee ook NP). Wie bij sorteren NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag \"Kun je het ook zelf snel?\". Bij \"is dit de kortste?\" moet je alle rondreizen langs; dat is niet snel."
+        },
+        {
+          "kind": "added",
+          "text": "NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. De route van A naar B zit in P (en daarmee ook in NP): de methode van B1.9 vindt de kortste route snel. Wie daar NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag \"Kun je het ook zelf snel?\". Bij \"is dit de kortste?\" moet je alle rondreizen langs; dat is niet snel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/les/G1.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden G1.6: P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G1.6: P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteer de lijst een gesorteerde lijst buren vergelijken, en nagaan dat het dezelfde getallen zijn P"
+        },
+        {
+          "kind": "added",
+          "text": "Route van A naar B korter dan 10 km? een route afstanden optellen en vergelijken met 10 P"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. Sorteren kun je zelf snel, dus P (en daarmee ook NP). Wie bij sorteren NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag \"Kun je het ook zelf snel?\". Bij \"is dit de kortste?\" moet je alle rondreizen langs; dat is niet snel."
+        },
+        {
+          "kind": "added",
+          "text": "NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. De route van A naar B zit in P (en daarmee ook in NP): de methode van B1.9 vindt de kortste route snel. Wie daar NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag \"Kun je het ook zelf snel?\". Bij \"is dit de kortste?\" moet je alle rondreizen langs; dat is niet snel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/les/G1.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G2.1 De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Papier met de twaalf getallen van de puzzel, wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 13, niet eerder: bovenaan staat wat de klas eerst zelf ontdekt."
+        },
+        {
+          "kind": "added",
+          "text": "Kladpapier voor elk tweetal (de twaalf getallen staan op slide 3). Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: alleen opdracht 1 en 2a tot en met 2c, de rest is huiswerk. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: basis alleen opdracht 1 en 2a tot en met 2c, verdieping alleen 1 en 3d, de rest is huiswerk. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 36 jaar). B of C: de leerling stopt bij 40 of 50 getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 37 jaar). B of C: de leerling stopt bij 40 of 50 getallen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik loop langs alle twaalf getallen. Zit het in de groep? Dan tel ik het erbij.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Aan het eind vergelijk ik de som met het doel. Dat is alles.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Er zit geen lus in een lus. Twee keer zo veel getallen is twee keer zo veel werk. Dat is lineair, dus polynomiaal.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Dit is NP: een voorstel is snel te controleren. Daans groep. Is er een rondreis van minder dan 900 km? Ik tel de afstanden op. Rugzak en kleuren ook.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dit is P: problemen die ik zelf snel oplos. Sorteren, de kortste route van A naar B. Kan ik het zelf snel oplossen, dan kan ik een voorstel ook snel controleren. Daarom ligt P in NP.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Dit stuk is de vraag. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat die niet bestaat.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Rij 1, jij doet: \"Sorteren doe ik zelf snel. Dus P, en dus ook NP.\""
+        },
+        {
+          "kind": "added",
+          "text": "Rij 1, jij doet: \"De kortste route van A naar B vind ik zelf snel, dat was B1.9. Dus P, en dus ook NP.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Rij 4, alleen: \"Is dit de kortste rondreis?\" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm \"Is er een rondreis van minder dan 900 km?\" is wel snel te controleren. De kortste route van A naar B (B1.9) is iets anders en zit in P."
+        },
+        {
+          "kind": "added",
+          "text": "Rij 4, alleen: \"Is dit de kortste rondreis?\" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm \"Is er een rondreis van minder dan 900 km?\" is wel snel te controleren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3a tot en met 3c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3d, 5a tot en met 5c en 5f. Zeg: \"Had je controle 4 en 5 goed? Kies de verdieping.\" De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Controleren tegenover alles proberen, in stappen extra a tot en met c in de les, d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 Controleren tegenover alles proberen, in stappen extra d in de les, a tot en met c huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Factoriseren extra huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3d, 4 en 5 (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "5 Factoriseren extra a tot en met c en f in de les, d en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3a tot en met 3c, 4, 5d en 5e (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 184 min Drie vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 183 min Drie vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 19 Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 19, 1 minuut. Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo verdieping: n stappen tegenover n · 2ⁿ stappen in getallen (opdracht 3), en thuis waarom \"nee\" lastiger te controleren is (opdracht 3d)."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 5, factoriseren."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo verdieping: waarom \"nee\" lastiger te controleren is (opdracht 3d) en factoriseren (opdracht 5), thuis het rekenen met n · 2ⁿ (3a tot en met 3c)."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de opdracht van de andere route."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Snel op te lossen P Problemen die je zelf in polynomiale tijd oplost Sorteren Kortste rondreis"
+        },
+        {
+          "kind": "added",
+          "text": "Snel op te lossen P Problemen die je zelf in polynomiale tijd oplost Is er een route van A naar B korter dan 10 km? Kortste rondreis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) Slide 6: kiest \"18 minuten\" of \"13 dagen\" Slide 6: de klas voorspelt eerst Slide 6: 2⁶⁰ groepen, ongeveer 36 jaar; tien getallen erbij is 1000 keer zoveel Wagenaar en Sagaria (1975), samenvatting (exponentiële groei wordt bij schatten sterk onderschat)"
+        },
+        {
+          "kind": "added",
+          "text": "60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) Slide 6: kiest \"18 minuten\" of \"13 dagen\" Slide 6: de klas voorspelt eerst Slide 6: 2⁶⁰ groepen, ongeveer 37 jaar; tien getallen erbij is 1000 keer zoveel Wagenaar en Sagaria (1975), samenvatting (exponentiële groei wordt bij schatten sterk onderschat)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/les/G1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G2.1 De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Papier met de twaalf getallen van de puzzel, wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 13, niet eerder: bovenaan staat wat de klas eerst zelf ontdekt."
+        },
+        {
+          "kind": "added",
+          "text": "Kladpapier voor elk tweetal (de twaalf getallen staan op slide 3). Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: alleen opdracht 1 en 2a tot en met 2c, de rest is huiswerk. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: basis alleen opdracht 1 en 2a tot en met 2c, verdieping alleen 1 en 3d, de rest is huiswerk. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 36 jaar). B of C: de leerling stopt bij 40 of 50 getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 37 jaar). B of C: de leerling stopt bij 40 of 50 getallen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik loop langs alle twaalf getallen. Zit het in de groep? Dan tel ik het erbij.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Aan het eind vergelijk ik de som met het doel. Dat is alles.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Er zit geen lus in een lus. Twee keer zo veel getallen is twee keer zo veel werk. Dat is lineair, dus polynomiaal.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Dit is NP: een voorstel is snel te controleren. Daans groep. Is er een rondreis van minder dan 900 km? Ik tel de afstanden op. Rugzak en kleuren ook.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dit is P: problemen die ik zelf snel oplos. Sorteren, de kortste route van A naar B. Kan ik het zelf snel oplossen, dan kan ik een voorstel ook snel controleren. Daarom ligt P in NP.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Dit stuk is de vraag. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat die niet bestaat.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Rij 1, jij doet: \"Sorteren doe ik zelf snel. Dus P, en dus ook NP.\""
+        },
+        {
+          "kind": "added",
+          "text": "Rij 1, jij doet: \"De kortste route van A naar B vind ik zelf snel, dat was B1.9. Dus P, en dus ook NP.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Rij 4, alleen: \"Is dit de kortste rondreis?\" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm \"Is er een rondreis van minder dan 900 km?\" is wel snel te controleren. De kortste route van A naar B (B1.9) is iets anders en zit in P."
+        },
+        {
+          "kind": "added",
+          "text": "Rij 4, alleen: \"Is dit de kortste rondreis?\" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm \"Is er een rondreis van minder dan 900 km?\" is wel snel te controleren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3a tot en met 3c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3d, 5a tot en met 5c en 5f. Zeg: \"Had je controle 4 en 5 goed? Kies de verdieping.\" De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Controleren tegenover alles proberen, in stappen extra a tot en met c in de les, d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 Controleren tegenover alles proberen, in stappen extra d in de les, a tot en met c huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Factoriseren extra huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3d, 4 en 5 (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "5 Factoriseren extra a tot en met c en f in de les, d en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3a tot en met 3c, 4, 5d en 5e (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 184 min Drie vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 183 min Drie vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 19 Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 19, 1 minuut. Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo verdieping: n stappen tegenover n · 2ⁿ stappen in getallen (opdracht 3), en thuis waarom \"nee\" lastiger te controleren is (opdracht 3d)."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 5, factoriseren."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo verdieping: waarom \"nee\" lastiger te controleren is (opdracht 3d) en factoriseren (opdracht 5), thuis het rekenen met n · 2ⁿ (3a tot en met 3c)."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de opdracht van de andere route."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Snel op te lossen P Problemen die je zelf in polynomiale tijd oplost Sorteren Kortste rondreis"
+        },
+        {
+          "kind": "added",
+          "text": "Snel op te lossen P Problemen die je zelf in polynomiale tijd oplost Is er een route van A naar B korter dan 10 km? Kortste rondreis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) Slide 6: kiest \"18 minuten\" of \"13 dagen\" Slide 6: de klas voorspelt eerst Slide 6: 2⁶⁰ groepen, ongeveer 36 jaar; tien getallen erbij is 1000 keer zoveel Wagenaar en Sagaria (1975), samenvatting (exponentiële groei wordt bij schatten sterk onderschat)"
+        },
+        {
+          "kind": "added",
+          "text": "60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) Slide 6: kiest \"18 minuten\" of \"13 dagen\" Slide 6: de klas voorspelt eerst Slide 6: 2⁶⁰ groepen, ongeveer 37 jaar; tien getallen erbij is 1000 keer zoveel Wagenaar en Sagaria (1975), samenvatting (exponentiële groei wordt bij schatten sterk onderschat)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/les/G1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad G1.6: P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad G1.6: P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Woorden van deze les. Een voorstel is een mogelijke oplossing: een groep getallen, een rondreis, een kleuring. Controleren is nagaan of één voorstel klopt. P: problemen die je zelf snel oplost. NP: problemen waarvan je een voorstel snel kunt controleren. Snel betekent polynomiaal."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert waarom sommige puzzels voor een computer veel lastiger zijn dan andere."
+        },
+        {
+          "kind": "added",
+          "text": "Woorden van deze les. Een voorstel is een mogelijke oplossing: een groep getallen, een rondreis, een kleuring. Controleren is nagaan of één voorstel klopt. P: problemen die je zelf snel oplost. NP: problemen waarvan je een voorstel snel kunt controleren. Snel betekent polynomiaal: het aantal stappen groeit zoals n of n²."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteer deze lijst van 100 getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Is er een route van A naar B korter dan 10 km?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom zit elk probleem uit P ook in NP? Schrijf het op in één zin."
+        },
+        {
+          "kind": "added",
+          "text": "Waarom zit elk probleem uit P ook in NP? Schrijf het op in één zin: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klopt voorstel 1?"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt voorstel 1? Schrijf ja of nee: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorstel 2: A rood, B groen, C rood, D blauw, E groen, F blauw. Bij welke grens gaat het mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorstel 2: A rood, B groen, C rood, D blauw, E groen, F blauw. Schrijf één grens op waar het misgaat: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel grenzen heb je bekeken om voorstel 1 te controleren? En hoeveel zijn dat bij een kaart met 16 grenzen?"
+        },
+        {
+          "kind": "added",
+          "text": "Tel de grenzen die je bij voorstel 1 bekeek: ........ En bij een kaart met 16 grenzen: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Elk gebied krijgt één van de drie kleuren. Hoeveel verschillende voorstellen zijn er voor deze zes gebieden?"
+        },
+        {
+          "kind": "added",
+          "text": "Elk gebied krijgt één van de drie kleuren. Reken uit hoeveel verschillende voorstellen er zijn voor deze zes gebieden: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een computer doet een miljard stappen per seconde. Hoe lang duurt alles proberen bij n = 30?"
+        },
+        {
+          "kind": "added",
+          "text": "Een computer doet een miljard stappen per seconde. Reken uit hoeveel seconden alles proberen duurt bij n = 30: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij n = 60 is n · 2ⁿ ongeveer 7 · 10¹⁹. Hoeveel jaar duurt alles proberen dan? Reken met 3 · 10⁷ seconden per jaar."
+        },
+        {
+          "kind": "added",
+          "text": "Bij n = 60 is n · 2ⁿ ongeveer 7 · 10¹⁹. Reken uit hoeveel jaar alles proberen dan duurt: ........ Gebruik 3 · 10⁷ seconden per jaar."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe vaak loopt controleer langs de getallen voor één voorstel?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vaak loopt controleer door de lijst voor één voorstel? Schrijf ook op hoeveel stappen dat zijn bij 24 getallen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Een voorstel is iets wat iemand je geeft. Wat zou je bij deze vraag krijgen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij de kaart is het voorstel een kleur per gebied. Bedenk nu hoe je dat nakijkt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet de kleur bij elke letter. Kijk dan per grens naar de twee letters."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij e: A heeft drie kleuren om uit te kiezen. Hoeveel heeft B er, los van A?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Reken eerst 2ⁿ uit. Doe dat daarna keer n."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Deel het aantal stappen door een miljard. Dan heb je seconden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk naar regel 28 en 33. Welke woorden staan daar tussen aanhalingstekens?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: deel de tijd van 14 door de tijd van 12. Doe dat ook bij 16 en 18."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Een voorstel controleren is hier één som. Welke?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij f: kun je een deler die iemand je geeft snel controleren? En snel zelf vinden?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/les/G1.6/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad G1.6: P en NP"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad G1.6: P en NP: makkelijk te controleren, moeilijk te vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Woorden van deze les. Een voorstel is een mogelijke oplossing: een groep getallen, een rondreis, een kleuring. Controleren is nagaan of één voorstel klopt. P: problemen die je zelf snel oplost. NP: problemen waarvan je een voorstel snel kunt controleren. Snel betekent polynomiaal."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert waarom sommige puzzels voor een computer veel lastiger zijn dan andere."
+        },
+        {
+          "kind": "added",
+          "text": "Woorden van deze les. Een voorstel is een mogelijke oplossing: een groep getallen, een rondreis, een kleuring. Controleren is nagaan of één voorstel klopt. P: problemen die je zelf snel oplost. NP: problemen waarvan je een voorstel snel kunt controleren. Snel betekent polynomiaal: het aantal stappen groeit zoals n of n²."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sorteer deze lijst van 100 getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Is er een route van A naar B korter dan 10 km?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom zit elk probleem uit P ook in NP? Schrijf het op in één zin."
+        },
+        {
+          "kind": "added",
+          "text": "Waarom zit elk probleem uit P ook in NP? Schrijf het op in één zin: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klopt voorstel 1?"
+        },
+        {
+          "kind": "added",
+          "text": "Klopt voorstel 1? Schrijf ja of nee: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorstel 2: A rood, B groen, C rood, D blauw, E groen, F blauw. Bij welke grens gaat het mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorstel 2: A rood, B groen, C rood, D blauw, E groen, F blauw. Schrijf één grens op waar het misgaat: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel grenzen heb je bekeken om voorstel 1 te controleren? En hoeveel zijn dat bij een kaart met 16 grenzen?"
+        },
+        {
+          "kind": "added",
+          "text": "Tel de grenzen die je bij voorstel 1 bekeek: ........ En bij een kaart met 16 grenzen: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Elk gebied krijgt één van de drie kleuren. Hoeveel verschillende voorstellen zijn er voor deze zes gebieden?"
+        },
+        {
+          "kind": "added",
+          "text": "Elk gebied krijgt één van de drie kleuren. Reken uit hoeveel verschillende voorstellen er zijn voor deze zes gebieden: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een computer doet een miljard stappen per seconde. Hoe lang duurt alles proberen bij n = 30?"
+        },
+        {
+          "kind": "added",
+          "text": "Een computer doet een miljard stappen per seconde. Reken uit hoeveel seconden alles proberen duurt bij n = 30: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij n = 60 is n · 2ⁿ ongeveer 7 · 10¹⁹. Hoeveel jaar duurt alles proberen dan? Reken met 3 · 10⁷ seconden per jaar."
+        },
+        {
+          "kind": "added",
+          "text": "Bij n = 60 is n · 2ⁿ ongeveer 7 · 10¹⁹. Reken uit hoeveel jaar alles proberen dan duurt: ........ Gebruik 3 · 10⁷ seconden per jaar."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe vaak loopt controleer langs de getallen voor één voorstel?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vaak loopt controleer door de lijst voor één voorstel? Schrijf ook op hoeveel stappen dat zijn bij 24 getallen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Een voorstel is iets wat iemand je geeft. Wat zou je bij deze vraag krijgen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij de kaart is het voorstel een kleur per gebied. Bedenk nu hoe je dat nakijkt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet de kleur bij elke letter. Kijk dan per grens naar de twee letters."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij e: A heeft drie kleuren om uit te kiezen. Hoeveel heeft B er, los van A?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Reken eerst 2ⁿ uit. Doe dat daarna keer n."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Deel het aantal stappen door een miljard. Dan heb je seconden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk naar regel 28 en 33. Welke woorden staan daar tussen aanhalingstekens?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: deel de tijd van 14 door de tijd van 12. Doe dat ook bij 16 en 18."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Een voorstel controleren is hier één som. Welke?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij f: kun je een deler die iemand je geeft snel controleren? En snel zelf vinden?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        }
+      ],
+      "path": "/les/G1.6/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden G3.1: Logica"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G3.1: Logica: precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. return deur_dicht and knop and not overbelast. Bij (False, False, True) geeft dat False: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is."
+        },
+        {
+          "kind": "added",
+          "text": "d. return deur_dicht and knop and not overbelast. Bij (False, False, True) geeft dat False: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is. return False voldoet ook aan de eis, maar dan rijdt de lift nooit: niet goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (extra) Bijvoorbeeld p → (p ∨ q). In alle vier de rijen is de formule W: is p waar, dan is p ∨ q ook waar. Ook p → p en p ∨ ¬p zijn goed. Aan zo'n eis heb je niets: elk programma voldoet eraan, dus hij vindt nooit een fout."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een invoer waarbij g waar is en m waar is: de pas is geblokkeerd en het programma geeft toch True. Veelgemaakte antwoorden: een invoer met g waar en m onwaar (dat is precies wat de eis wil) en een invoer met g onwaar."
+        },
+        {
+          "kind": "added",
+          "text": "Een bedrag groter dan het saldo en kleiner dan 100, bijvoorbeeld saldo 50 en bedrag 80: de functie geeft toch True. Veelgemaakte antwoorden: een bedrag dat binnen het saldo past, zoals saldo 50 en bedrag 20 (dan is de eis niet gebroken), en een bedrag van 100 of meer, zoals 150 (dan geeft de functie False)."
+        }
+      ],
+      "path": "/les/G3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden G3.1: Logica"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G3.1: Logica: precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. return deur_dicht and knop and not overbelast. Bij (False, False, True) geeft dat False: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is."
+        },
+        {
+          "kind": "added",
+          "text": "d. return deur_dicht and knop and not overbelast. Bij (False, False, True) geeft dat False: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is. return False voldoet ook aan de eis, maar dan rijdt de lift nooit: niet goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (extra) Bijvoorbeeld p → (p ∨ q). In alle vier de rijen is de formule W: is p waar, dan is p ∨ q ook waar. Ook p → p en p ∨ ¬p zijn goed. Aan zo'n eis heb je niets: elk programma voldoet eraan, dus hij vindt nooit een fout."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een invoer waarbij g waar is en m waar is: de pas is geblokkeerd en het programma geeft toch True. Veelgemaakte antwoorden: een invoer met g waar en m onwaar (dat is precies wat de eis wil) en een invoer met g onwaar."
+        },
+        {
+          "kind": "added",
+          "text": "Een bedrag groter dan het saldo en kleiner dan 100, bijvoorbeeld saldo 50 en bedrag 80: de functie geeft toch True. Veelgemaakte antwoorden: een bedrag dat binnen het saldo past, zoals saldo 50 en bedrag 20 (dan is de eis niet gebroken), en een bedrag van 100 of meer, zoals 150 (dan geeft de functie False)."
+        }
+      ],
+      "path": "/les/G3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar? (G3.1 staat los van G1 en G2)"
+        },
+        {
+          "kind": "added",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar voor een computer? (G3.1 staat los van G1 en G2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De kern van de les. Gewone taal is dubbelzinnig, een formule niet. De klas leert zinnen over een programma omzetten in formules met ¬, ∧, ∨ en →, en zoekt bij een eis de invoer die hem schendt: het tegenvoorbeeld uit B1.8. De implicatie (→) is voor iedereen nieuw. Hebben de leerlingen thema K (K1.1, K1.2) al gehad, dan is slide 8 herhaling; daar ging het om schakelingen, hier om eisen aan programma's."
+        },
+        {
+          "kind": "added",
+          "text": "De kern van de les. Gewone taal is dubbelzinnig, een formule niet. De klas leert zinnen over een programma omzetten in formules met ¬, ∧, ∨ en →, en zoekt bij een eis de invoer die hem breekt: het tegenvoorbeeld uit B1.8. De implicatie (→) is voor iedereen nieuw. Hebben de leerlingen thema K (K1.1, K1.2) al gehad, dan is slide 8 herhaling; daar ging het om schakelingen, hier om eisen aan programma's."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 19: het kader verklapt als-dan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "lift.py voor opdracht 3e tot en met 3g, thuis of op school met Python."
+        },
+        {
+          "kind": "added",
+          "text": "De lijst voor de regelvragen en de adviezen van G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "lift.py voor opdracht 3e tot en met 3g, thuis of op school met Python. Geen computer thuis? Dan vult de leerling voor 3e zelf alle acht combinaties in een tabel in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Eis als formule, de rij die schendt, de test; controle 3 en 4"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Eis als formule, de rij die breekt, de test; controle 4 en 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Opdracht 1: ik doe, wij doen, jij doet (controle 5)"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Opdracht 1: ik doe, wij doen, jij doet (controle 6)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 15 over en ga van slide 14 direct naar slide 16. Kort het zelfstandig werken met drie minuten in: iedereen maakt opdracht 3a tot en met 3d, en opdracht 2 en 4 gaan naar huis. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Vul slide 15 zelf in, zonder de klas te laten voorspellen. Kort het zelfstandig werken met drie minuten in: iedereen maakt opdracht 3a tot en met 3d, en opdracht 2 en 4 gaan naar huis. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag ook, uit B1.8: \"Een functie slaagt voor drie tests. Is hij dan goed?\" Nee: één tegenvoorbeeld bewijst dat hij fout is, drie tests bewijzen niet dat hij goed is. Dat heb je nodig bij slide 16."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 1 minuut. Zeg wat de les oplevert: eisen aan een programma precies opschrijven en de invoer zoeken die ze schendt. Eerst de tekens, dan als-dan, dan de eis en de test."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag ook, uit B1.8 (testen en tegenvoorbeelden): \"Een functie slaagt voor drie tests. Is hij dan goed?\" Nee: één tegenvoorbeeld bewijst dat hij fout is, drie tests bewijzen niet dat hij goed is. Dat heb je nodig bij slide 16."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 1 minuut. Zeg wat er komt: een regel voor een deur, de tekens, als-dan en de fout in een programma. Verklap nog niet dat de regel twee lezingen heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 14 tot en met 16 Een eis is een formule, en de rij die hem schendt is een test"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 tot en met 16 Een eis is een formule, en de rij die hem breekt is een test"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stap 3 (slide 16): \"Eén andere functie, return not geblokkeerd: welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?\" (dat is controle 4 op slide 18)."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3 (slide 16): \"Eén andere functie, return not geblokkeerd: welke invoer breekt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?\" (dat is controle 5 op slide 18)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 14 tot en met 166 min De eis \"een geblokkeerde pas mag nooit geld opnemen\" wordt g → ¬m. Op slide 15 wordt de rij die de eis schendt geel: g waar, m waar. Op slide 16 voorspelt de klas wat mag_opnemen geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 93 min De zin \"De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is.\" Eén klik per denkstap."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst zoek ik de losse beweringen die waar of onwaar kunnen zijn. Het zijn er drie; ik geef ze een letter.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat staat er vooraan? Het alarm gaat af. Dat is alleen r.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Dan het stuk met 'en': pas geldig én lesuur. Daar zet ik haakjes omheen, zodat het één blok is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Tussen de twee delen staat 'of', dus ∨. In Python schrijf ik bijna hetzelfde, met or en and.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna: \"Is dit lezing A of B?\" (A: het alarm staat los van de pas.)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16, de code. Loop mag_opnemen regel voor regel na en noem de waarden hardop: \"Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus bedrag <= saldo is True. Dan is de hele or al True.\" Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij b en m in."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 14 tot en met 166 min De eis \"een geblokkeerde pas mag nooit geld opnemen\" wordt g → ¬m. Op slide 15 wordt de rij die de eis breekt geel: g waar, m waar. Op slide 16 voorspelt de klas wat mag_opnemen geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 93 min De zin \"De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is.\" Eén klik per denkstap; de zinnen staan in de notities. Vraag daarna: \"Is dit lezing A of B?\" (A: het alarm staat los van de pas.)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 14, de code. Loop mag_opnemen regel voor regel na en noem de waarden hardop: \"Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus bedrag <= saldo is True. Dan is de hele or al True.\" Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij g en m in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 10 Alarm als de deur open is buiten lesuur: welke formule? C (d ∧ ¬l) 1 Nog een zin samen vertalen, eerst zonder ontkenning"
+        },
+        {
+          "kind": "added",
+          "text": "1 10 Deur open en geen lesuur: welke formule? C (d ∧ ¬l) 1 Nog een zin samen vertalen, eerst zonder ontkenning"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 17 \"Bedrag groter dan saldo, dan niet opnemen\": welke formule? D (b → ¬m) 1 Vraag: wanneer is de eis geschonden? (b en m)"
+        },
+        {
+          "kind": "removed",
+          "text": "4 18 return not geblokkeerd: welke invoer schendt de eis? B ((50, 80, False)) 3 Per optie b en m invullen op het bord"
+        },
+        {
+          "kind": "removed",
+          "text": "5 19 Vertaal \"De lift rijdt alleen als de deur dicht is\" r → d 1 Vraag: \"Mag de lift rijden als de deur open is?\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 14 Mondeling: is \"een geblokkeerde pas mag nooit geld opnemen\" een eis, ja of nee? En \"mag_opnemen(50, 20, True) geeft False\"? Ja, en nee (dat is één testgeval) 3 Vraag: \"Geldt dit voor elke pas en elk bedrag?\" Een eis geldt voor elk gebruik"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 Mondeling: is \"een geblokkeerde pas mag nooit geld opnemen\" een eis, ja of nee? En \"mag_opnemen(50, 20, True) geeft False\"? Ja, en nee (dat is één testgeval) 3 Vraag: \"Geldt dit voor elke pas en elk bedrag?\" Een eis geldt voor elk gebruik"
+        },
+        {
+          "kind": "added",
+          "text": "4 17 \"Bedrag groter dan saldo, dan niet opnemen\": welke formule? D (b → ¬m) 1 Vraag: wanneer is de eis gebroken? (b en m)"
+        },
+        {
+          "kind": "added",
+          "text": "5 18 return not geblokkeerd: welke invoer breekt de eis? B ((50, 80, False)) 3 Per optie b en m invullen op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "6 19 Vertaal \"De lift rijdt alleen als de deur dicht is\" r → d 1 Vraag: \"Mag de lift rijden als de deur open is?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 3: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet geschonden."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 5: d → r draait \"alleen als\" om."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie \"Een eis beschrijft wat het programma nu doet\")."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 19, 3 minuten: werkblad opdracht 1. Zin a doe je voor (\"knop is k, niet overbelast is ¬o\"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 5). Help wie twijfelt bij zin b met een vraag: \"Wat weet je nu al?\" (welke stellingen staan er, en welk woord staat ertussen?)."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 3: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie \"Een eis beschrijft wat het programma nu doet\")."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 4: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 5: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet gebroken."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 6: d → r draait \"alleen als\" om."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 19, 3 minuten: werkblad opdracht 1. Zin a doe je voor (\"knop is k, niet overbelast is ¬o\"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 6). Help wie twijfelt bij zin b met een vraag: \"Wat weet je nu al?\" (welke stellingen staan er, en welk woord staat ertussen?)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 2011 min Begin pas als controle 2, 4 en 5 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Vertel:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 2011 min Begin pas als controle 2, 5 en 6 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Stel tijdens het zelfstandig werken de regelvraag van G2.5 aan wie nog geen niveau heeft. Geef die leerling eerst het eigen advies terug. Vertel:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Twee eisen die elkaar tegenspreken extra thuis 15"
+        },
+        {
+          "kind": "removed",
+          "text": "Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 \"Wat is je volgende stap?\" en bij opdracht 3 \"Hoe controleer je dat?\""
+        },
+        {
+          "kind": "added",
+          "text": "5 Twee eisen die elkaar tegenspreken (e is extra) extra thuis 15"
+        },
+        {
+          "kind": "added",
+          "text": "Begin bij wie bij controle 2, 5 of 6 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 \"Wat is je volgende stap?\" en bij opdracht 3 \"Hoe controleer je dat?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 214 min Drie vragen op een briefje met naam:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 213 min Laat eerst de werkbladen omdraaien. Drie vragen op een briefje met naam:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eis: g → ¬m. Welke invoer is een tegenvoorbeeld? (doel 3: g waar en m waar, dus een geblokkeerde pas en toch True)"
+        },
+        {
+          "kind": "added",
+          "text": "return bedrag < 100. Eis: is het bedrag groter dan het saldo, dan geen True. Bij welk saldo en bedrag gaat het mis? (doel 3: bedrag groter dan het saldo en kleiner dan 100, bijvoorbeeld saldo 50 en bedrag 80)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"p alleen als q\" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) d → r bij controle 5 Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen \"Moet de lift rijden als de deur dicht is? Dat zegt de zin niet.\" Hoyles en Küchemann (2002), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig"
+        },
+        {
+          "kind": "added",
+          "text": "\"p alleen als q\" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) d → r bij controle 6 Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen \"Moet de lift rijden als de deur dicht is? Dat zegt de zin niet.\" Hoyles en Küchemann (2002), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig"
+        }
+      ],
+      "path": "/les/G3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 18,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G3.1 Logica: eigenschappen van een programma in formules"
+        },
+        {
+          "kind": "added",
+          "text": "G3.1 Logica: precies opschrijven wat een programma doet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar? (G3.1 staat los van G1 en G2)"
+        },
+        {
+          "kind": "added",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar voor een computer? (G3.1 staat los van G1 en G2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De kern van de les. Gewone taal is dubbelzinnig, een formule niet. De klas leert zinnen over een programma omzetten in formules met ¬, ∧, ∨ en →, en zoekt bij een eis de invoer die hem schendt: het tegenvoorbeeld uit B1.8. De implicatie (→) is voor iedereen nieuw. Hebben de leerlingen thema K (K1.1, K1.2) al gehad, dan is slide 8 herhaling; daar ging het om schakelingen, hier om eisen aan programma's."
+        },
+        {
+          "kind": "added",
+          "text": "De kern van de les. Gewone taal is dubbelzinnig, een formule niet. De klas leert zinnen over een programma omzetten in formules met ¬, ∧, ∨ en →, en zoekt bij een eis de invoer die hem breekt: het tegenvoorbeeld uit B1.8. De implicatie (→) is voor iedereen nieuw. Hebben de leerlingen thema K (K1.1, K1.2) al gehad, dan is slide 8 herhaling; daar ging het om schakelingen, hier om eisen aan programma's."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 19: het kader verklapt als-dan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "lift.py voor opdracht 3e tot en met 3g, thuis of op school met Python."
+        },
+        {
+          "kind": "added",
+          "text": "De lijst voor de regelvragen en de adviezen van G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "lift.py voor opdracht 3e tot en met 3g, thuis of op school met Python. Geen computer thuis? Dan vult de leerling voor 3e zelf alle acht combinaties in een tabel in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Eis als formule, de rij die schendt, de test; controle 3 en 4"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Eis als formule, de rij die breekt, de test; controle 4 en 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Opdracht 1: ik doe, wij doen, jij doet (controle 5)"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Opdracht 1: ik doe, wij doen, jij doet (controle 6)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 15 over en ga van slide 14 direct naar slide 16. Kort het zelfstandig werken met drie minuten in: iedereen maakt opdracht 3a tot en met 3d, en opdracht 2 en 4 gaan naar huis. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Vul slide 15 zelf in, zonder de klas te laten voorspellen. Kort het zelfstandig werken met drie minuten in: iedereen maakt opdracht 3a tot en met 3d, en opdracht 2 en 4 gaan naar huis. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag ook, uit B1.8: \"Een functie slaagt voor drie tests. Is hij dan goed?\" Nee: één tegenvoorbeeld bewijst dat hij fout is, drie tests bewijzen niet dat hij goed is. Dat heb je nodig bij slide 16."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 1 minuut. Zeg wat de les oplevert: eisen aan een programma precies opschrijven en de invoer zoeken die ze schendt. Eerst de tekens, dan als-dan, dan de eis en de test."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag ook, uit B1.8 (testen en tegenvoorbeelden): \"Een functie slaagt voor drie tests. Is hij dan goed?\" Nee: één tegenvoorbeeld bewijst dat hij fout is, drie tests bewijzen niet dat hij goed is. Dat heb je nodig bij slide 16."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 1 minuut. Zeg wat er komt: een regel voor een deur, de tekens, als-dan en de fout in een programma. Verklap nog niet dat de regel twee lezingen heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 14 tot en met 16 Een eis is een formule, en de rij die hem schendt is een test"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 tot en met 16 Een eis is een formule, en de rij die hem breekt is een test"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stap 3 (slide 16): \"Eén andere functie, return not geblokkeerd: welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?\" (dat is controle 4 op slide 18)."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3 (slide 16): \"Eén andere functie, return not geblokkeerd: welke invoer breekt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?\" (dat is controle 5 op slide 18)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 14 tot en met 166 min De eis \"een geblokkeerde pas mag nooit geld opnemen\" wordt g → ¬m. Op slide 15 wordt de rij die de eis schendt geel: g waar, m waar. Op slide 16 voorspelt de klas wat mag_opnemen geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 93 min De zin \"De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is.\" Eén klik per denkstap."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst zoek ik de losse beweringen die waar of onwaar kunnen zijn. Het zijn er drie; ik geef ze een letter.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat staat er vooraan? Het alarm gaat af. Dat is alleen r.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Dan het stuk met 'en': pas geldig én lesuur. Daar zet ik haakjes omheen, zodat het één blok is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Tussen de twee delen staat 'of', dus ∨. In Python schrijf ik bijna hetzelfde, met or en and.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna: \"Is dit lezing A of B?\" (A: het alarm staat los van de pas.)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16, de code. Loop mag_opnemen regel voor regel na en noem de waarden hardop: \"Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus bedrag <= saldo is True. Dan is de hele or al True.\" Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij b en m in."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 14 tot en met 166 min De eis \"een geblokkeerde pas mag nooit geld opnemen\" wordt g → ¬m. Op slide 15 wordt de rij die de eis breekt geel: g waar, m waar. Op slide 16 voorspelt de klas wat mag_opnemen geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 93 min De zin \"De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is.\" Eén klik per denkstap; de zinnen staan in de notities. Vraag daarna: \"Is dit lezing A of B?\" (A: het alarm staat los van de pas.)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 14, de code. Loop mag_opnemen regel voor regel na en noem de waarden hardop: \"Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus bedrag <= saldo is True. Dan is de hele or al True.\" Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij g en m in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 10 Alarm als de deur open is buiten lesuur: welke formule? C (d ∧ ¬l) 1 Nog een zin samen vertalen, eerst zonder ontkenning"
+        },
+        {
+          "kind": "added",
+          "text": "1 10 Deur open en geen lesuur: welke formule? C (d ∧ ¬l) 1 Nog een zin samen vertalen, eerst zonder ontkenning"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 17 \"Bedrag groter dan saldo, dan niet opnemen\": welke formule? D (b → ¬m) 1 Vraag: wanneer is de eis geschonden? (b en m)"
+        },
+        {
+          "kind": "removed",
+          "text": "4 18 return not geblokkeerd: welke invoer schendt de eis? B ((50, 80, False)) 3 Per optie b en m invullen op het bord"
+        },
+        {
+          "kind": "removed",
+          "text": "5 19 Vertaal \"De lift rijdt alleen als de deur dicht is\" r → d 1 Vraag: \"Mag de lift rijden als de deur open is?\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 14 Mondeling: is \"een geblokkeerde pas mag nooit geld opnemen\" een eis, ja of nee? En \"mag_opnemen(50, 20, True) geeft False\"? Ja, en nee (dat is één testgeval) 3 Vraag: \"Geldt dit voor elke pas en elk bedrag?\" Een eis geldt voor elk gebruik"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 Mondeling: is \"een geblokkeerde pas mag nooit geld opnemen\" een eis, ja of nee? En \"mag_opnemen(50, 20, True) geeft False\"? Ja, en nee (dat is één testgeval) 3 Vraag: \"Geldt dit voor elke pas en elk bedrag?\" Een eis geldt voor elk gebruik"
+        },
+        {
+          "kind": "added",
+          "text": "4 17 \"Bedrag groter dan saldo, dan niet opnemen\": welke formule? D (b → ¬m) 1 Vraag: wanneer is de eis gebroken? (b en m)"
+        },
+        {
+          "kind": "added",
+          "text": "5 18 return not geblokkeerd: welke invoer breekt de eis? B ((50, 80, False)) 3 Per optie b en m invullen op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "6 19 Vertaal \"De lift rijdt alleen als de deur dicht is\" r → d 1 Vraag: \"Mag de lift rijden als de deur open is?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 3: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet geschonden."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 5: d → r draait \"alleen als\" om."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie \"Een eis beschrijft wat het programma nu doet\")."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 19, 3 minuten: werkblad opdracht 1. Zin a doe je voor (\"knop is k, niet overbelast is ¬o\"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 5). Help wie twijfelt bij zin b met een vraag: \"Wat weet je nu al?\" (welke stellingen staan er, en welk woord staat ertussen?)."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 3: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie \"Een eis beschrijft wat het programma nu doet\")."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 4: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 5: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet gebroken."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 6: d → r draait \"alleen als\" om."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 19, 3 minuten: werkblad opdracht 1. Zin a doe je voor (\"knop is k, niet overbelast is ¬o\"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 6). Help wie twijfelt bij zin b met een vraag: \"Wat weet je nu al?\" (welke stellingen staan er, en welk woord staat ertussen?)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 2011 min Begin pas als controle 2, 4 en 5 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Vertel:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 2011 min Begin pas als controle 2, 5 en 6 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Stel tijdens het zelfstandig werken de regelvraag van G2.5 aan wie nog geen niveau heeft. Geef die leerling eerst het eigen advies terug. Vertel:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Twee eisen die elkaar tegenspreken extra thuis 15"
+        },
+        {
+          "kind": "removed",
+          "text": "Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 \"Wat is je volgende stap?\" en bij opdracht 3 \"Hoe controleer je dat?\""
+        },
+        {
+          "kind": "added",
+          "text": "5 Twee eisen die elkaar tegenspreken (e is extra) extra thuis 15"
+        },
+        {
+          "kind": "added",
+          "text": "Begin bij wie bij controle 2, 5 of 6 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 \"Wat is je volgende stap?\" en bij opdracht 3 \"Hoe controleer je dat?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 214 min Drie vragen op een briefje met naam:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 213 min Laat eerst de werkbladen omdraaien. Drie vragen op een briefje met naam:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eis: g → ¬m. Welke invoer is een tegenvoorbeeld? (doel 3: g waar en m waar, dus een geblokkeerde pas en toch True)"
+        },
+        {
+          "kind": "added",
+          "text": "return bedrag < 100. Eis: is het bedrag groter dan het saldo, dan geen True. Bij welk saldo en bedrag gaat het mis? (doel 3: bedrag groter dan het saldo en kleiner dan 100, bijvoorbeeld saldo 50 en bedrag 80)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"p alleen als q\" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) d → r bij controle 5 Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen \"Moet de lift rijden als de deur dicht is? Dat zegt de zin niet.\" Hoyles en Küchemann (2002), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig"
+        },
+        {
+          "kind": "added",
+          "text": "\"p alleen als q\" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) d → r bij controle 6 Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen \"Moet de lift rijden als de deur dicht is? Dat zegt de zin niet.\" Hoyles en Küchemann (2002), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig"
+        }
+      ],
+      "path": "/les/G3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
