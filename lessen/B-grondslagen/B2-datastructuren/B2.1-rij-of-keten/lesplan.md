@@ -18,7 +18,7 @@ De klas kent uit B1.7 (algoritmen vergelijken door stappen te tellen) stappen te
 
 Woorden in deze les: **rij** (vakterm **array**, wat een Python-lijst van binnen is), **keten** (vakterm **gekoppelde lijst**), **knoop**, **wijzer** en **kop**. **Index** is een plek in een rij. De nummers van het geheugen in de Python-code (slide 14) heten **vakjesnummer**, zodat niemand ze verwart met de plaats in de keten.
 
-De telregels staan bovenaan het werkblad: een vakje of knoop bekijken, een element verplaatsen of neerzetten, een knoop maken en een wijzer aanpassen kosten elk 1 stap. De rij heeft achteraan altijd nog een leeg vakje; de keten heeft alleen een kop.
+De telregels staan bovenaan het werkblad: een vakje of knoop bekijken, een element verplaatsen of neerzetten, een knoop maken (met zijn wijzer erin) en de kop of de wijzer van een andere knoop aanpassen kosten elk 1 stap. De rij heeft achteraan altijd nog een leeg vakje; de keten heeft alleen een kop.
 
 ## Leerdoelen
 
@@ -121,7 +121,7 @@ Wat een fout antwoord betekent:
 - 1b, wij doen: Yara voorin, in tweetallen, 2 minuten. Rij 6, keten 2.
 - 1c, jij doet: Mo achteraan, alleen. Na 2 minuten op het wisbordje (moment 5). Rij 1, keten 7.
 
-1d en 1e zijn huiswerk: Mo na Eva, met de wijzers in de goede volgorde (rij 2, keten 6).
+Vwo slaat 1a en 1b over en maakt 1c, 1d en 1e; iedereen doet mee met moment 5. Voor havo zijn 1d en 1e huiswerk: Mo na Eva (rij 2, keten 6).
 
 ## Zelfstandig werken
 
@@ -132,13 +132,13 @@ Op de slide staat:
 - Havo: opdracht 2, 3, 4a en 4b. Vwo: opdracht 2, 3, 5a, 5b en 5c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Opdracht 7. Alleen 7d kan zonder computer.
+- Klaar? Havo: opdracht 4c. Vwo: opdracht 6a.
 
 Thuis maken havo en vwo de huiswerkopdrachten uit de tabel. Die kunnen op papier, dus zonder computer.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 1d, 1e | Mo na Eva: wijzers en stappen | huiswerk | huiswerk |
+| 1d, 1e | Mo na Eva: wijzers en stappen | huiswerk | in de les (slide 18) |
 | 2 | Stappen bij n = 1000 en n = 2000 | in de les, 4 min. | in de les, 3 min. |
 | 3 | Kiezen in drie situaties | in de les, 3 min. | in de les, 2 min. |
 | 4a, 4b | `pak` volgen en de keten tekenen | in de les, 3 min. | huiswerk |
@@ -148,7 +148,7 @@ Thuis maken havo en vwo de huiswerkopdrachten uit de tabel. Die kunnen op papier
 | 6 | Waarom `append` gemiddeld een vast aantal stappen kost | overslaan | huiswerk |
 | 7 | Tijd meten; 7d: een wijzer naar de laatste knoop | extra | extra |
 
-Vwo maakt 4a en 4b thuis, omdat 5a tot en met 5c dezelfde code gebruiken. Loop eerst langs wie bij moment 2 of 3 twijfelde. Wie bij moment 3, 4 of 5 onder de 80% zat, begint met jou aan opdracht 2a. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 4) of "Wat is je volgende stap?" (opdracht 3 en 5).
+Krijgt vwo 5b en 5c niet af, dan zijn ze huiswerk. Vwo maakt 4a en 4b thuis, omdat 5a tot en met 5c dezelfde code gebruiken. Loop eerst langs wie bij moment 2 of 3 twijfelde. Wie bij moment 3, 4 of 5 onder de 80% zat, begint met jou aan opdracht 2a. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 4) of "Wat is je volgende stap?" (opdracht 3 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -166,7 +166,7 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goe
 
 - **Havo:** tellen met plaatjes en tabellen. De Python-keten wordt gelezen en met een spoortabel gevolgd, niet geschreven.
 - **Vwo:** zelf `voorin` en `lengte` schrijven (opdracht 5). Opdracht 6 laat zien waarom `append` ondanks het kopiëren gemiddeld een vast aantal stappen kost, zonder O-notatie.
-- **Sneller klaar:** opdracht 7 meet met `time.perf_counter()` dat `insert(0, …)` bij twee keer zoveel namen ongeveer vier keer zo lang duurt en `append` twee keer zo lang. Vwo kan ook 5d maken.
+- **Sneller klaar:** havo maakt 4c, vwo 6a. Opdracht 7 (computer) meet met `time.perf_counter()` dat `insert(0, …)` bij twee keer zoveel namen ongeveer vier keer zo lang duurt en `append` twee keer zo lang. Vwo kan ook 5d maken.
 - **Meer steun nodig:** laat de tekening bij opdracht 1 ernaast liggen en vul bij opdracht 2 de kolom voor n = 1000 samen in.
 
 ## Misconcepties

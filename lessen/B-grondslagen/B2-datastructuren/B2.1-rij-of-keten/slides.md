@@ -260,7 +260,7 @@ clicks: 6
 ]" />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken of een wijzer aanpassen is een stap.
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken, met zijn wijzer erin, is een stap, en de kop of de wijzer van een andere knoop aanpassen is een stap.
 Voor elke klik schrijft de klas het getal op het wisbordje. Pas daarna klik ik. Dat is het vooruitkijken uit B1.7. Ik zeg waarop de klas let: welke taak de structuur in één of twee stappen doet en welke in bijna n stappen. Een leerling verklaart na elke rij waarom.
 Rij: index 500 opvragen is één stap. Keten: de 501 knopen van de eerste tot en met die met index 500.
 Rij voorin: 1000 verplaatsen en één neerzetten: 1001. Keten voorin: twee stappen, hoe lang de keten ook is.
@@ -323,6 +323,7 @@ Opdracht 1c: rij 1, keten 7.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Telregels staan bovenaan het werkblad.
+Vwo slaat 1a en 1b over en maakt 1c, 1d en 1e. Iedereen doet mee met controle 5.
 Opdracht 1a, ik doe: bij de rij is het één stap, bij de keten vier (Sam, Noor, Daan, Eva). Ik zeg het hardop en teken de pijlen.
 Opdracht 1b, wij doen: in tweetallen, twee minuten. Rij 6 (vijf verplaatsingen en Yara neerzetten), keten 2.
 Opdracht 1c, jij doet: alleen. Na twee minuten schrijft de klas rij en keten op het wisbordje (controle 5). Pas daarna klik ik. Rij 1 (er is nog een leeg vakje), keten 7 (vijf knopen bekijken, een nieuwe knoop, de wijzer van Lars).
@@ -341,7 +342,7 @@ Heeft minder dan 80% het goed, dan schrijven we opdracht 1c samen op het bord ui
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 7. Thuis havo: 1d, 1e en 4c tot en met 4f. Thuis vwo: 1d, 1e, 4 en 6.
+Klaar? Havo: opdracht 4c. Vwo: opdracht 6a. Thuis havo: 1d, 1e en 4c tot en met 4f. Thuis vwo: 4 en 6.
 
 </div>
 
@@ -349,10 +350,10 @@ Klaar? Maak opdracht 7. Thuis havo: 1d, 1e en 4c tot en met 4f. Thuis vwo: 1d, 1
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht, dan doe ik eerst opdracht 1c klassikaal en wordt opdracht 3 voor havo huiswerk.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4c, vwo opdracht 6a).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a en 4b 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a tot en met 5c samen 5 minuten.
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 1d, 1e en 4c tot en met 4f zijn huiswerk, voor vwo ook 4a, 4b en 6. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Voor havo zijn 1d, 1e en 4c tot en met 4f huiswerk, voor vwo opdracht 4 en 6. Krijgt vwo 5b en 5c niet af, dan zijn ze huiswerk. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
 -->
 
 ---

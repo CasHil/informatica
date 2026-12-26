@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je bewaart namen op twee manieren en telt welke manier het minste werk kost.
 
-> **Zo tel je stappen.** Een vakje of een knoop bekijken is 1 stap. Een element naar een ander vakje zetten (opschuiven of neerzetten) is 1 stap. Een nieuwe knoop maken of een wijzer aanpassen is 1 stap. De rij heeft altijd nog een leeg vakje achteraan; van de keten ken je alleen de kop.
+> **Zo tel je stappen.** Een vakje of een knoop bekijken is 1 stap. Een element naar een ander vakje zetten (opschuiven of neerzetten) is 1 stap. Een nieuwe knoop maken, met zijn wijzer erin, is 1 stap. De kop of de wijzer van een andere knoop aanpassen is ook 1 stap. De rij heeft altijd nog een leeg vakje achteraan; van de keten ken je alleen de kop.
 
 Bij opdracht 1 gebruik je deze twee manieren om dezelfde vijf namen te bewaren:
 
@@ -68,7 +68,11 @@ Kies bij elke situatie een rij of een keten. Schrijf onder elke situatie: *Ik ki
 
 ................................................................
 
-**c.** Acht spelers zitten in een kring en spelen om de beurt. Steeds komt er iemand tussen twee spelers in. Niemand vraagt ooit: "Wie is de vijfde?"
+**c.** Acht spelers zitten in een kring en spelen om de beurt. Soms komt er iemand tussen twee spelers in. Reken voor de rij en de keten uit hoeveel stappen dat hoogstens kost. Is er een duidelijke winnaar? Schrijf op wat je kiest en waarom.
+
+................................................................
+
+(vwo) Stel dat het programma de knoop van de speler die aan de beurt is al weet. Hoeveel stappen kost het dan om iemand achter die speler te zetten?
 
 ................................................................
 
