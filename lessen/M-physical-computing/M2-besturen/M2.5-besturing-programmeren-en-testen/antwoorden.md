@@ -96,6 +96,8 @@ Slagboom (S2, langste wachttijd in ms):
 
 Ronde 2000 haalt scenario 0 en valt in scenario 1: een enkele run bewijst niets. Dat is het randgeval uit M2.3 en daarom bestaat scenario 1.
 
+**Stap 4, extra.** (I) Bij de kamer wel: in scenario 0 gaat K1 fout bij ronde 6000 (2,8 s buiten) en is hij goed bij ronde 8000 (1,8 s). Het hangt ervan af waar de blik net valt. Bij een ander proces is "niet gevonden" ook goed, als het tweetal de geprobeerde waarden laat zien.
+
 ## Een ingevulde testtabel (kamer)
 
 | nr | soort | wat je verandert of kiest | verwachting | uitkomst | goed? |
@@ -146,7 +148,7 @@ Niveaus voor de regelvraag (0 tot 3): 0 kan het niet; 1 leest voor; 2 legt uit w
 | Ophaalvraag | 2 | A (21,5) | B: vermenigvuldigd; C: omrekening vergeten; D: de factor zelf |
 | 1 | 8 | C (open) | B: niet gerekend of start niet afgetrokken; A: "if not deur" verkeerd gelezen; D: verwart met de kamer |
 | 2 | 8 | Nee | Ja: sensorwaarde en variabele `toestand` door elkaar gehaald |
-| 3 | 10 | B (precies 3000 ms) | A, D: gewoon geval; C: ongeldig geval |
+| 3 | 10 | B (precies 25 graden) | A, D: gewoon geval; C: ongeldig geval |
 | 4 | 12 | D (je weet niet welke aanpassing hielp) | A: snelheid als winst; B, C: de fout buiten de eigen aanpassing gezocht |
 
 ## Het exit-ticket

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je maakt van jullie tekening een programma en test of het doet wat moet.
+
 Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toestandsdiagram en ronde.
 
 **Voor je begint.** Je docent geeft je de bestanden. Zet in één map: `sim_microbit.py` en `scenarios.py` (dezelfde als vorige les) en het sjabloon van jullie proces (`sjabloon_kamer.py`, `sjabloon_plantenbak.py` of `sjabloon_slagboom.py`). Open het sjabloon.
@@ -65,7 +67,7 @@ Is een eis fout? Verander **één ding**, start het programma opnieuw en schrijf
 | | | | | |
 | | | | | |
 
-Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = ONDER`. Kijk welke eis fout gaat en haal de fout daarna weer weg.
+Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = ONDER` (slagboom: `RONDE = 3000`). Kijk welke eis fout gaat en haal de fout daarna weer weg.
 
 ## Mijlpaal 4: de proefronde is getest
 
@@ -83,6 +85,10 @@ Draai de oefenronde met drie waarden van `RONDE`: de grootste ronde uit M2.4, ee
 | | | | |
 | | | | |
 
+**(extra)** Bestaat er een ronde waarbij een eis fout gaat, terwijl een grotere ronde hem wel haalt? Probeer nieuwe waarden en schrijf op wat je vindt.
+
+......................................................
+
 ## Logboek M2.5
 
 | wie | wat deed ik | wat deed mijn partner | hulp die ik kreeg of gebruikte |
@@ -92,3 +98,16 @@ Draai de oefenronde met drie waarden van `RONDE`: de grootste ronde uit M2.4, ee
 Wat is af? ......................................................
 
 Wat doe je thuis (ongeveer 15 minuten)? ......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Bij a: zoek de waarden op in je werkblad van M2.4, bij stap 2c en 3c.
+- **Stap 1, hint 2.** Bij b: neem één pijl. Van welke toestand vertrekt hij, en wat moet de sensor dan zien?
+- **Stap 1, hint 3.** Bij b: zo begint de regel van een pijl: `elif toestand == "..." and ...:`
+- **Stap 2, hint 1.** Kies bij elke test eerst een eis. Bedenk dan wat je in het programma of bij `SCENARIO` verandert.
+- **Stap 2, hint 2.** Zoek in je eis of je diagram een getal dat een grens is. Daar maak je een randgeval van.
+- **Stap 3, hint 1.** Kijk welke eis fout is. Welk getal in je programma heeft daar het meest mee te maken?
+- **Stap 3, hint 2.** Verander alleen dat getal een beetje. Schrijf de uitkomst ervoor en erna op.
+- **Stap 4, hint 1.** Begin bij de ronde uit M2.4 en maak hem steeds 1000 ms groter.
