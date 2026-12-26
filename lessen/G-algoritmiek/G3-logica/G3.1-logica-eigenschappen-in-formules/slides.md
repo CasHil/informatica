@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica,
 layout: cover
 ---
 
-# Zeg het precies
+# Precies opschrijven wat een programma doet
 
-Logica: eigenschappen van een programma in formules
+Kan een computer raden wat je bedoelt?
 
 <!--
 Les G3.1. Voorkennis: and, or, not (D1.6), tegenvoorbeeld en testen (B1.8, D2.3). Volgende les: geen in dit thema.
@@ -22,7 +22,7 @@ clicks: 1
 
 # Wat geeft deze voorwaarde?
 
-`leeftijd = 16` en `heeft_kaart = True`. Wat is `leeftijd >= 18 and heeft_kaart`? Schrijf de letter op je wisbordje.
+`leeftijd = 16` en `heeft_kaart = True`. Wat is `leeftijd >= 18 and heeft_kaart`?
 
 <Keuze :opties="['True', 'False', 'Een foutmelding', '16']" :goed="1" />
 
@@ -37,16 +37,16 @@ Tweede vraag, mondeling, uit B1.8: "Een functie slaagt voor drie tests. Is hij d
 
 ---
 
-# Vandaag: eisen precies opschrijven
+# Zo gaat de les van vandaag
 
-- Gewone taal kan twee dingen betekenen
-- Een formule heeft maar één lezing
-- Met een eis zoek je het tegenvoorbeeld
-- Dat tegenvoorbeeld wordt je test
+- Eerst: gaat deze deur open?
+- Dan: tekens voor niet, en, of
+- Daarna: wat betekent "als, dan"?
+- Tot slot: de fout in een programma
 
 <!--
 OVERZICHT (0:02 tot 0:03). Direct na de opener leg ik uit wat de les oplevert en hoe de stappen op elkaar volgen.
-Ik zeg: "Eerst voelen we dat een zin twee kanten op kan. Dan leren we de tekens. Dan de eis aan een programma en de invoer die hem schendt." Ik kondig niets aan dat niet in deze les staat.
+Ik zeg: "Eerst een regel voor een deur. Dan de tekens en als-dan. Daarna zoeken we de fout in een programma." Ik verklap nog niet dat de zin twee kanten op kan.
 -->
 
 ---
@@ -61,6 +61,8 @@ De regel: "De deur gaat open als de pas geldig is en het lesuur is of het alarm 
 | 2 | ja | nee | nee |
 | 3 | nee | nee | ja |
 | 4 | ja | nee | ja |
+
+Schrijf per situatie open of dicht.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). In tweetallen, op papier: per situatie "open" of "dicht". Eén minuut denken, daarna schrijft elk tweetal vier antwoorden op.
@@ -110,15 +112,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: een zin wordt een formule
-- Bepalen: wanneer p → q onwaar is
-- Vinden: de invoer die een eis schendt
+- Een zin als formule opschrijven
+- Zeggen wanneer p → q onwaar is
+- De invoer vinden die een eis breekt
 
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: wie opschrijft wat een programma moet doen, moet het zo opschrijven dat twee mensen hetzelfde lezen. Eisen aan pinautomaten, liften en vliegtuigen staan in formules, en met een formule kun je zoeken naar de invoer die de eis schendt.
-Per doel staan het werkwoord en hoe je het laat zien op de slide: omzetten (een formule opschrijven), bepalen (de onware rij aanwijzen) en vinden (een invoer opschrijven). Ik kom er bij de controlemomenten en het exit-ticket op terug.
+DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: wie opschrijft wat een programma moet doen, moet het zo opschrijven dat twee mensen hetzelfde lezen. Eisen aan pinautomaten, liften en vliegtuigen staan in formules, en met een formule kun je zoeken naar de invoer die de eis breekt.
+Je laat de doelen zien door een formule op te schrijven, de onware rij aan te wijzen en een invoer op te schrijven. Ik kom er bij de controlemomenten en het exit-ticket op terug.
 Dit doen we vandaag niet: bewijzen dat een programma altijd klopt, en formules met "voor alle" en "er bestaat".
 -->
 
@@ -169,7 +171,7 @@ Ik zeg erbij: "Is dit lezing A of lezing B van net?" Antwoord: lezing A, want he
 clicks: 1
 ---
 
-# Alarm als de deur open is buiten lesuur. Welke formule?
+# Deur open en geen lesuur: welke formule?
 
 d: deur open. l: lesuur.
 
@@ -186,9 +188,9 @@ Heeft minder dan 80% het goed, dan vertalen we nog één zin samen, eerst zonder
 clicks: 4
 ---
 
-# Wanneer breek ik mijn belofte? Voorspel per rij
+# Wanneer breek ik mijn belofte?
 
-"Als het regent, neem ik een paraplu mee."
+"Als het regent, neem ik een paraplu mee." Schrijf per rij: gehouden of gebroken.
 
 <div class="g31-belofte">
 
@@ -271,6 +273,8 @@ def mag_opnemen(saldo, bedrag, geblokkeerd):
     return bedrag <= saldo or not geblokkeerd
 ```
 
+Zie je een fout?
+
 <!--
 UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: een eis is een formule over wat er in en uit het programma gebeurt. Ik loop de functie regel voor regel na en noem de waarden hardop: "Saldo 50, bedrag 20, geblokkeerd: 20 is kleiner dan 50, dus bedrag <= saldo is True, en dan is de hele or al True." Haakt een leerling af, dan ga ik terug naar de tabel van de volgende slide.
 Ik zeg: "g gaat over de invoer, m over de uitvoer. De eis zegt hoe die twee bij elkaar horen: als g, dan niet m."
@@ -283,7 +287,7 @@ CONTROLE 6 (mondeling, wisbordje of hand): "Is 'een geblokkeerde pas mag nooit g
 clicks: 3
 ---
 
-# Eén rij schendt de eis: g waar, m waar
+# Eén rij breekt de eis: g waar, m waar
 
 <FormuleTabel :vars="['g', 'm']" :kolommen="[
   { kop: '¬m', expr: '¬m' },
@@ -301,7 +305,7 @@ Ik vraag: "Welke invoer?" Bijvoorbeeld saldo 50, bedrag 20, geblokkeerd. Voor de
 clicks: 1
 ---
 
-# Het tegenvoorbeeld maakt de test
+# Van de gele rij maak je een test
 
 <Vangnet :maat="20" kolommen="1fr" :standen="[
   {
@@ -328,7 +332,7 @@ Klik 1: or wordt and; nu slagen alle drie.
 Ik zeg: "De formule vertelt waar ik moet zoeken. Zonder de tabel had ik misschien alleen de twee andere tests gedaan, en niets gemerkt."
 Ik zeg erbij: "Met drie of vier ja-nee-vragen kun je alle gevallen doen. Dat kon bij sorteren niet."
 Regel 2 is de regel die verandert.
-Nieuw geval voor de volgende slide: een andere functie, `return not geblokkeerd`. Welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?
+Nieuw geval voor de volgende slide: een andere functie, `return not geblokkeerd`. Welke invoer breekt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?
 -->
 
 ---
@@ -345,14 +349,14 @@ b: bedrag is groter dan saldo. m: de functie geeft `True`.
 CONTROLE 3 (0:30 tot 0:31). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
 Goed: D. "Als b, dan niet m."
 Wie A kiest, zegt "b en niet m": dat is een situatie die juist mag (bedrag te groot en niet opgenomen), niet de eis zelf. De eis verbiedt b en m samen. Wie B kiest, draait de belofte om: ¬b → m zegt dat opnemen mag als het bedrag past, dat is een andere eis. Wie C kiest, draait p en q om.
-Heeft minder dan 80% het goed, dan vraag ik "Wanneer is de eis geschonden?" en laat ik de leerlingen b en m noemen.
+Heeft minder dan 80% het goed, dan vraag ik "Wanneer is de eis gebroken?" en laat ik de leerlingen b en m noemen.
 -->
 
 ---
 clicks: 1
 ---
 
-# `return not geblokkeerd`. Welke invoer schendt de eis?
+# `return not geblokkeerd`. Welke invoer breekt de eis?
 
 Volgorde: (saldo, bedrag, geblokkeerd). Eis: <code>b → ¬m</code>.
 
@@ -361,7 +365,7 @@ Volgorde: (saldo, bedrag, geblokkeerd). Eis: <code>b → ¬m</code>.
 <!--
 CONTROLE 4 (0:31 tot 0:32). De klas houdt de wisbordjes tegelijk omhoog. Doel 3.
 Goed: B. b waar (80 is meer dan 50) en m waar (niet geblokkeerd), dus b → ¬m is onwaar.
-Wie A kiest: b is onwaar, dus de eis is niet geschonden. Wie C kiest: m is onwaar. Wie D kiest: b en m zijn allebei onwaar.
+Wie A kiest: b is onwaar, dus de eis is niet gebroken. Wie C kiest: m is onwaar. Wie D kiest: b en m zijn allebei onwaar.
 Als hulp zet ik b en m op het bord en vullen we voor elke optie W of O in. Een tegenvoorbeeld heeft b = W en m = W.
 Heeft minder dan 80% het goed, dan doen we nog één voorbeeld met een andere functie, met de leerlingen aan het bord.
 -->
@@ -394,10 +398,12 @@ Heeft minder dan 80% zin 3 goed, dan bespreken we "alleen als" samen: r kan alle
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3. Vwo: 3, 4
+- Havo: 2 en 3abcd. Vwo: 3abcd en 4
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Havo: opdracht 4. Vwo: 5
+- Klaar? Havo: 4. Vwo: 5
+
+Thuis havo: 3e tot en met 3g. Thuis vwo: 3e tot en met 3g en 5.
 
 <Timer :minuten="11" />
 
@@ -414,7 +420,7 @@ Opdracht 3e tot en met 3g (Python) en opdracht 5 (vwo) zijn huiswerk. Wie bij de
 
 1. Zet om: "Als het alarm afgaat, is de deur open." (a: alarm, d: deur open)
 2. Wanneer is p → q onwaar?
-3. Eis: g → ¬m. Wat voor invoer is een tegenvoorbeeld?
+3. Eis: g → ¬m (g: geblokkeerd, m: geeft True). Welke invoer breekt de eis?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1 tot en met 3.
@@ -428,7 +434,7 @@ layout: end
 
 # Alle gevallen testen kan hier wel
 
-Bij ja-nee-vragen zijn het er 2 tot de macht n.
+Met n ja-nee-vragen zijn het er 2 tot de macht n.
 
 <!--
 AFSLUITING (0:49). Vooruitblik zonder belofte: bij drie stellingen zijn het acht rijen, bij tien ruim duizend. Hoe groeit dat? Dat komt uit G1 terug: 2 tot de macht n.

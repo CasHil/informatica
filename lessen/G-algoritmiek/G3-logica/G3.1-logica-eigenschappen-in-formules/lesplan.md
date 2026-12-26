@@ -14,7 +14,7 @@
 | **Volgende les** | geen in thema G (dit is de laatste les van het thema) |
 | **Voorkennis** | vergelijkingen geven `True` of `False` (D1.5); `and`, `or`, `not` en samengestelde voorwaarden (D1.6); een functie met `return` (D1.10, D1.11); testgevallen en een tegenvoorbeeld (D2.3, B1.8); `for` met een lijst (D1.14) voor het huiswerk |
 
-**De kern van de les.** Gewone taal is dubbelzinnig, een formule niet. De klas leert zinnen over een programma omzetten in formules met ¬, ∧, ∨ en →, en zoekt bij een eis de invoer die hem schendt: het tegenvoorbeeld uit B1.8. De implicatie (→) is voor iedereen nieuw. Hebben de leerlingen thema K (K1.1, K1.2) al gehad, dan is slide 8 herhaling; daar ging het om schakelingen, hier om eisen aan programma's.
+**De kern van de les.** Gewone taal is dubbelzinnig, een formule niet. De klas leert zinnen over een programma omzetten in formules met ¬, ∧, ∨ en →, en zoekt bij een eis de invoer die hem breekt: het tegenvoorbeeld uit B1.8. De implicatie (→) is voor iedereen nieuw. Hebben de leerlingen thema K (K1.1, K1.2) al gehad, dan is slide 8 herhaling; daar ging het om schakelingen, hier om eisen aan programma's.
 
 **Nieuwe woorden.** **Stelling**: een bewering die waar of onwaar is. **Formule**: stellingen verbonden met ¬ (niet), ∧ (en), ∨ (of), → (als-dan, de **implicatie**) en haakjes. **Waarheidstabel**: alle combinaties van W (waar) en O (onwaar), met de uitkomst. **Eis**: een formule die moet gelden voor elk gebruik van het programma. **Tegenvoorbeeld**: een invoer waarbij de eis onwaar wordt.
 
@@ -39,7 +39,7 @@ De doelen komen op slide 7, nadat de klas zelf heeft gezien dat een zin twee bet
 | 0:10 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:11 | Uitleg: de tekens | 8 tot en met 10 | ¬, ∧ en ∨ naast Python, zin naar formule, controle 1 | Zegt de lezing |
 | 0:18 | Uitleg: als-dan | 11 tot en met 13 | De belofte, de tabel van p → q, controle 2 | Voorspelt per rij |
-| 0:24 | Uitleg: eis en test | 14 tot en met 18 | Eis als formule, de rij die schendt, de test; controle 3 en 4 | Zoekt het tegenvoorbeeld |
+| 0:24 | Uitleg: eis en test | 14 tot en met 18 | Eis als formule, de rij die breekt, de test; controle 3 en 4 | Zoekt het tegenvoorbeeld |
 | 0:32 | Begeleide inoefening | 19 | Opdracht 1: ik doe, wij doen, jij doet (controle 5) | Vertaalt drie zinnen |
 | 0:35 | Zelfstandig werken | 20 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 21 en 22 | Exit-ticket, afsluiting | Vult het briefje in |
@@ -54,9 +54,9 @@ Het langste stuk uitleg is stap 3 op slide 14 tot en met 16: 6 minuten, met een 
 
 - Goed: B (`False`). A kijkt alleen naar `heeft_kaart`. C of D leest de vergelijking niet als `True` of `False`.
 - Vraag daarna: "Wat verandert er bij `or`?" (dan `True`).
-- Vraag ook, uit B1.8: "Een functie slaagt voor drie tests. Is hij dan goed?" Nee: één tegenvoorbeeld bewijst dat hij fout is, drie tests bewijzen niet dat hij goed is. Dat heb je nodig bij slide 16.
+- Vraag ook, uit B1.8 (testen en tegenvoorbeelden): "Een functie slaagt voor drie tests. Is hij dan goed?" Nee: één tegenvoorbeeld bewijst dat hij fout is, drie tests bewijzen niet dat hij goed is. Dat heb je nodig bij slide 16.
 
-**Slide 3, 1 minuut.** Zeg wat de les oplevert: eisen aan een programma precies opschrijven en de invoer zoeken die ze schendt. Eerst de tekens, dan als-dan, dan de eis en de test.
+**Slide 3, 1 minuut.** Zeg wat er komt: een regel voor een deur, de tekens, als-dan en de fout in een programma. Verklap nog niet dat de regel twee lezingen heeft.
 
 ## Uitleg in kleine stappen
 
@@ -65,13 +65,13 @@ Het langste stuk uitleg is stap 3 op slide 14 tot en met 16: 6 minuten, met een 
 | Ontdekken | 4 tot en met 6 | Gewone taal is dubbelzinnig, een formule niet |
 | 1 | 8 en 9 | De tekens ¬, ∧, ∨ en haakjes |
 | 2 | 11 en 12 | p → q is alleen onwaar als p waar is en q onwaar |
-| 3 | 14 tot en met 16 | Een eis is een formule, en de rij die hem schendt is een test |
+| 3 | 14 tot en met 16 | Een eis is een formule, en de rij die hem breekt is een test |
 
 Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 
 - Stap 1 (slide 8): "Wat is ¬p ∧ q als p onwaar is en q waar?" (waar: ¬p is waar).
 - Stap 2 (slide 12): "Een lift is overbelast, en je belooft: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij. Is de belofte gebroken?" (nee: p is onwaar).
-- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer schendt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?" (dat is controle 4 op slide 18).
+- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer breekt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?" (dat is controle 4 op slide 18).
 
 **Slide 4, 3 minuten.** De regel "De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat", met vier situaties. In tweetallen beslissen ze per situatie open of dicht. Zeg niets over haakjes; bij situatie 3 (pas ongeldig, geen lesuur, alarm aan) verschillen de antwoorden.
 
@@ -88,20 +88,11 @@ Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 - Rij 3 en 4 (droog): je beloofde alleen iets voor regen, dus je breekt niets.
 - Slide 12: → lees je als "als p, dan q". Er is één onwaar in de kolom, en p → q is hetzelfde als ¬p ∨ q.
 
-**Slide 14 tot en met 16, 6 minuten.** De eis "een geblokkeerde pas mag nooit geld opnemen" wordt g → ¬m. Op slide 15 wordt de rij die de eis schendt geel: g waar, m waar. Op slide 16 voorspelt de klas wat `mag_opnemen` geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8.
+**Slide 14 tot en met 16, 6 minuten.** De eis "een geblokkeerde pas mag nooit geld opnemen" wordt g → ¬m. Op slide 15 wordt de rij die de eis breekt geel: g waar, m waar. Op slide 16 voorspelt de klas wat `mag_opnemen` geeft; alleen de test uit de gele rij vindt de fout. Dat is het tegenvoorbeeld uit B1.8.
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 3 minuten.** De zin "De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is." Eén klik per denkstap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst zoek ik de losse beweringen die waar of onwaar kunnen zijn. Het zijn er drie; ik geef ze een letter." |
-| 2 | "Wat staat er vooraan? Het alarm gaat af. Dat is alleen r." |
-| 3 | "Dan het stuk met 'en': pas geldig én lesuur. Daar zet ik haakjes omheen, zodat het één blok is." |
-| 4 | "Tussen de twee delen staat 'of', dus ∨. In Python schrijf ik bijna hetzelfde, met `or` en `and`." |
-
-Vraag daarna: "Is dit lezing A of B?" (A: het alarm staat los van de pas.)
+**Slide 9, 3 minuten.** De zin "De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is." Eén klik per denkstap; de zinnen staan in de notities. Vraag daarna: "Is dit lezing A of B?" (A: het alarm staat los van de pas.)
 
 **Slide 16, de code.** Loop `mag_opnemen` regel voor regel na en noem de waarden hardop: "Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus `bedrag <= saldo` is `True`. Dan is de hele `or` al `True`." Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij b en m in.
 
@@ -113,8 +104,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Alarm als de deur open is buiten lesuur: welke formule? | C (d ∧ ¬l) | 1 | Nog een zin samen vertalen, eerst zonder ontkenning |
 | 2 | 13 | p onwaar en q onwaar: wat is p → q? | A (waar) | 2 | De rijen van de belofte nalopen: gebroken of niet? |
-| 3 | 17 | "Bedrag groter dan saldo, dan niet opnemen": welke formule? | D (b → ¬m) | 1 | Vraag: wanneer is de eis geschonden? (b en m) |
-| 4 | 18 | `return not geblokkeerd`: welke invoer schendt de eis? | B ((50, 80, False)) | 3 | Per optie b en m invullen op het bord |
+| 3 | 17 | "Bedrag groter dan saldo, dan niet opnemen": welke formule? | D (b → ¬m) | 1 | Vraag: wanneer is de eis gebroken? (b en m) |
+| 4 | 18 | `return not geblokkeerd`: welke invoer breekt de eis? | B ((50, 80, False)) | 3 | Per optie b en m invullen op het bord |
 | 5 | 19 | Vertaal "De lift rijdt alleen als de deur dicht is" | r → d | 1 | Vraag: "Mag de lift rijden als de deur open is?" |
 | 6 | 14 | Mondeling: is "een geblokkeerde pas mag nooit geld opnemen" een eis, ja of nee? En "`mag_opnemen(50, 20, True)` geeft `False`"? | Ja, en nee (dat is één testgeval) | 3 | Vraag: "Geldt dit voor elke pas en elk bedrag?" Een eis geldt voor elk gebruik |
 
@@ -123,7 +114,7 @@ Foute antwoorden:
 - Controle 1: A leest "en" als "of", B vergeet de ontkenning, D draait d en l om.
 - Controle 2: B denkt dat → onwaar is als p onwaar is. C en D zoeken een uitzondering; elke rij heeft een uitkomst.
 - Controle 3: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om.
-- Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet geschonden.
+- Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet gebroken.
 - Controle 5: d → r draait "alleen als" om.
 - Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie "Een eis beschrijft wat het programma nu doet").
 
@@ -145,7 +136,7 @@ Foute antwoorden:
 | 3a tot en met 3d | Tegenvoorbeeld zoeken en de functie herstellen | in de les | in de les | 6 |
 | 3e tot en met 3g | Python: alle gevallen nalopen | thuis | thuis | 10 |
 | 4 | De Morgan en de omgekeerde implicatie | als je klaar bent | in de les | 5 |
-| 5 | Twee eisen die elkaar tegenspreken | extra | thuis | 15 |
+| 5 | Twee eisen die elkaar tegenspreken (e is extra) | extra | thuis | 15 |
 
 Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?"
 
@@ -195,7 +186,7 @@ Eindterm G3 is voor havo en vwo gelijk, dus de leerdoelen ook. Alleen het zelfst
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 19: het kader verklapt als-dan.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- [`lift.py`](lift.py) voor opdracht 3e tot en met 3g, thuis of op school met Python.
+- [`lift.py`](lift.py) voor opdracht 3e tot en met 3g, thuis of op school met Python. Geen computer thuis? Dan vult de leerling voor 3e zelf alle acht combinaties in een tabel in.
 - Slide 5, 9, 11, 12, 15 en 16 bouwen zich per klik op: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

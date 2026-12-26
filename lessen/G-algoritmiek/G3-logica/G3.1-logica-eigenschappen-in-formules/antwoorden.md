@@ -89,6 +89,8 @@ De eis is alleen onwaar als de lift overbelast is en toch rijdt.
 
 **c en d.** Eis 2 wordt (k ∧ ¬o) → r: knop ingedrukt en niet overbelast, dan rijden. Controle: bij o waar is k ∧ ¬o onwaar, dus de eis is waar; bij o = W, k = W, r = O zijn nu eis 1 (W) en eis 2 (W) beide waar. Voor o onwaar verandert niets.
 
+**e. (extra)** Bijvoorbeeld p → (p ∨ q). In alle vier de rijen is de formule W: is p waar, dan is p ∨ q ook waar. Ook p → p en p ∨ ¬p zijn goed. Aan zo'n eis heb je niets: elk programma voldoet eraan, dus hij vindt nooit een fout.
+
 ## Exit-ticket
 
 1. a → d. Veelgemaakte antwoorden: d → a (de zin omgedraaid) en a ∧ d (het gelezen als "en").
