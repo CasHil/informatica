@@ -4,13 +4,9 @@ Alle antwoorden zijn uitgevoerd met `bouw.py` en `sqlite3`. Een andere SQLite-ve
 
 ## Opdracht 1
 
-Een goed antwoord heeft deze volgorde:
+Bij stappen over de tabel, de kolommen en de soort waarde hoort `CREATE TABLE`. Bij stappen over de rijen hoort `INSERT INTO`.
 
-1. Maak een tabel `leden` met drie kolommen: `lid_id`, `naam` en `klas`.
-2. Zeg bij elke kolom welke soort waarde erin komt (getal of tekst).
-3. Zet de rijen erin, één voor één.
-
-Stap 1 en 2 mogen samen één stap zijn. Wie de soort waarde vergeet, krijgt bij slide 4 de vraag: "Wat moet de computer weten over `naam`?" Dat is een ontdekking, geen fout.
+Een goed blaadje noemt eerst de tabel met zijn kolommen en dan de rijen. Wie de soort waarde vergeet, krijgt bij slide 4 de vraag: "Wat moet de computer weten over `naam`?" Dat is een ontdekking, geen fout.
 
 ## Opdracht 2
 
@@ -69,7 +65,7 @@ INSERT INTO boeken (boek_id, titel, schrijver) VALUES (2, 'Nachtvlucht', 'Joris 
 
 **e.** Geen fout: de computer meldt `Gedaan.` De database controleert niet of lid 9 bestaat.
 
-**f.** `uitleningen` telt 11 rijen, de query geeft er nog 10.
+**f.** `uitleningen` telt 11 rijen, de zoekopdracht geeft er nog 10.
 
 **g.** Een JOIN houdt alleen rijen over die een partner hebben (C5.4). De uitlening van lid 9 heeft geen partner in `leden` en valt weg. Zo'n fout zie je pas als je telt. In H1.6 leer je de database zo'n rij te weigeren.
 
@@ -109,6 +105,8 @@ ORDER BY kaartjes.kaart;
 ```
 
 Uitkomst, 3 rijen: (1, Sam, Laan 12, Zomerfestival, 2026-07-04), (2, Noor, Kerkstraat 4, Zomerfestival, 2026-07-04) en (3, Sam, Laan 12, Najaarsconcert, 2026-10-17).
+
+**c.** (extra) Ja, als een concert twee keer in `concerten` staat, bijvoorbeeld Zomerfestival met twee data. Dan staat elk kaartje voor dat concert twee keer in de uitkomst: 5 rijen bij 3 kaartjes. Dat lukt alleen zonder `PRIMARY KEY` op `concert`. Met `PRIMARY KEY` weigert de database de tweede rij: `UNIQUE constraint failed: concerten.concert`. Wie die melding krijgt, heeft het ook goed ontdekt.
 
 ## Exit-ticket
 
