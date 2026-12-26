@@ -160,6 +160,8 @@ Er wordt gekopieerd bij toevoeging 2, 3 en 5: 1 + 2 + 4 = **7** elementen.
 
 **c.** (T2) Een Python-lijst is een rij (array). Een nieuw element voorin zetten betekent dat alle elementen één vakje opschuiven. `append` zet alleen iets in het eerste lege vakje achteraan.
 
+**d.** (I) Houd naast de kop ook een wijzer naar de laatste knoop bij, de staart. Achteraan toevoegen is dan 3 stappen: een nieuwe knoop maken, de wijzer van de laatste knoop aanpassen en de staart aanpassen. Dat blijft 3, hoe lang de keten ook is. De laatste knoop weghalen gaat niet snel: de staart moet terug naar de knoop ervoor, en die kent niemand. Je loopt dus weer vanaf de kop bijna de hele keten door. Een goed antwoord noemt de wijzer naar de laatste knoop en waarom weghalen toch zoeken vraagt.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. `kop → Yara → Sam → Noor → ×`. Een nieuwe knoop Yara met een wijzer naar Sam, en de kop wijst naar Yara. Sam en Noor veranderen niet. (Een tekening zonder nieuwe pijl van Yara naar Sam telt niet.) Veelgemaakte fouten: Yara tussen Sam en Noor tekenen, of de kop laten wijzen naar Sam.

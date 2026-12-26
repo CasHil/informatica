@@ -12,9 +12,9 @@ Yara dringt voor in een rij van vijf namen. Hoeveel namen moeten er opschuiven? 
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.9 De kortste route vinden (voor vwo B1.10). Deze les leunt alleen op B1.7 |
 | **Volgende les** | B2.2 Tupels en records: gegevens die bij elkaar horen |
-| **Voorkennis** | een lijst maken, een element opvragen met een index (vanaf 0) en `len` (D1.13); een dictionary in een lijst en `["sleutel"]` (D1.16, D1.17); `None` als "niets" (D1.11); `for` met `range()` (D1.8); stappen tellen en de verdubbelproef: twee keer zoveel getallen, hoeveel keer zoveel werk (B1.7). Vwo, opdracht 5: een functie die een lijst verandert via zijn parameter (vwo-opdrachten D1.13 en D1.14), voor 5b `while` (D1.7), en voor 5c de klassen uit D1.26. Nieuw in 5b is de schrijfwijze `is not None` ("is niet niets"); het werkblad legt hem in één zin uit |
+| **Voorkennis** | een lijst maken, een element opvragen met een index (vanaf 0) en `len` (D1.13, de les over lijsten); een dictionary in een lijst en `["sleutel"]` (D1.16, D1.17); `None` als "niets" (D1.11); `for` met `range()` (D1.8); stappen tellen en de verdubbelproef: twee keer zoveel getallen, hoeveel keer zoveel werk (B1.7). Vwo, opdracht 5: een functie die een lijst verandert via zijn parameter (vwo-opdrachten D1.13 en D1.14), voor 5b `while` (D1.7), en voor 5c de klassen uit D1.26. Nieuw in 5b is de schrijfwijze `is not None` ("is niet niets"); het werkblad legt hem in één zin uit |
 
-De klas kent uit B1.7 stappen tellen, het ergste geval en de verdubbelproef. Zeg "twee keer zoveel" en "blijft gelijk"; het woord "constant" kent B1.7 niet, dus dat laat je weg. Geen verwijderen, geen staartwijzer of dubbele wijzers (de regel "achteraan toevoegen kost n" is juist het punt), geen O-notatie en geen klassen voor havo.
+De klas kent uit B1.7 (algoritmen vergelijken door stappen te tellen) stappen tellen, het ergste geval en de verdubbelproef. Zeg "twee keer zoveel" en "blijft gelijk"; het woord "constant" kent B1.7 niet, dus dat laat je weg. Geen verwijderen, geen staartwijzer of dubbele wijzers (de regel "achteraan toevoegen kost n" is juist het punt), geen O-notatie en geen klassen voor havo.
 
 Woorden in deze les: **rij** (vakterm **array**, wat een Python-lijst van binnen is), **keten** (vakterm **gekoppelde lijst**), **knoop**, **wijzer** en **kop**. **Index** is een plek in een rij. De nummers van het geheugen in de Python-code (slide 14) heten **vakjesnummer**, zodat niemand ze verwart met de plaats in de keten.
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, wa
 **Slide 2, 3 minuten.** `print(lijst[len(lijst) - 1])` bij een lijst van vijf namen. Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (Lars). `len` is 5, de laatste index is 4.
-- A (Eva): telt vanaf 1. C (Sam): weet niet wat de index doet. D: gebruikt `len(lijst)` zelf als index, de `IndexError` uit D1.13.
+- A (Eva): telt vanaf 1. C (Sam): weet niet wat de index doet. D: gebruikt `len(lijst)` zelf als index, de `IndexError` uit de les over lijsten (D1.13).
 - Zeg erbij: "Python springt hier in één keer naar vakje 4." Zeg nog niet waarom dat kan.
 - Vraag mondeling: "Lineair zoeken kost bij 1000 namen 1000 vergelijkingen. Hoeveel keer zoveel bij 2000?" Twee keer zoveel. Wie "één erbij" zegt, haalt binair zoeken (B1.3) erdoor; dat komt terug bij controle 3.
 
@@ -83,16 +83,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, wa
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 4 minuten: Mila invoegen na Noor.** Eén klik per denkstap; de klas telt mee.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de rij. Mila moet in vakje 2, daar staat Daan. Daan moet opschuiven, en Eva ook, anders overschrijf ik haar. Dus van achteren: Lars, Eva, Daan. Drie stappen." |
-| 2 | "Vakje 2 is vrij. Mila erin. Vier stappen." |
-| 3 | "Nu de keten. Ik heb alleen de kop. Mila moet achter Noor. Ik begin bij Sam. Stap 1." |
-| 4 | "Dit is Noor. Stap 2." |
-| 5 | "Een nieuwe knoop voor Mila. Haar wijzer wijst naar Daan. Stap 3." |
-| 6 | "Pas nu wijst Noor naar Mila. Stap 4. Eerst Mila naar Daan, dan Noor naar Mila, anders ben ik Daan kwijt." |
+**Slide 12, 4 minuten: Mila invoegen na Noor.** Eén klik per denkstap; de klas telt mee. De zinnen per klik staan in de notities.
 
 Slotzin: "Vier tegen vier. In het midden wint niemand: de rij moet opschuiven, de keten moet zoeken."
 
@@ -141,7 +132,9 @@ Op de slide staat:
 - Havo: opdracht 2, 3, 4a en 4b. Vwo: opdracht 2, 3, 5a, 5b en 5c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Opdracht 7, met de computer.
+- Klaar? Opdracht 7. Alleen 7d kan zonder computer.
+
+Thuis maken havo en vwo de huiswerkopdrachten uit de tabel. Die kunnen op papier, dus zonder computer.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -153,7 +146,7 @@ Op de slide staat:
 | 5a tot en met 5c | `voorin` en `lengte` schrijven, stappen van `lengte` | overslaan | in de les, 5 min. |
 | 5d | De keten als klasse (D1.26) | overslaan | extra |
 | 6 | Waarom `append` gemiddeld een vast aantal stappen kost | overslaan | huiswerk |
-| 7 | Tijd meten: `insert(0, …)` tegen `append` | extra | extra |
+| 7 | Tijd meten; 7d: een wijzer naar de laatste knoop | extra | extra |
 
 Vwo maakt 4a en 4b thuis, omdat 5a tot en met 5c dezelfde code gebruiken. Loop eerst langs wie bij moment 2 of 3 twijfelde. Wie bij moment 3, 4 of 5 onder de 80% zat, begint met jou aan opdracht 2a. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 4) of "Wat is je volgende stap?" (opdracht 3 en 5).
 
@@ -190,8 +183,8 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goe
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) op het grote scherm.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket.
 - Computers met Python voor opdracht 7 en voor wie opdracht 4 en 5 wil uitproberen. `lijst.insert(0, x)` is nieuw; het werkblad legt het in één zin uit.
 - De foutmelding bij opdracht 4d is `TypeError: list indices must be integers or slices, not NoneType`. In Python 3.10 en ouder ontbreken alleen de `^^^^`-tekens in de traceback.
 - Slide 4, 6, 7, 10, 12 en 15 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.
