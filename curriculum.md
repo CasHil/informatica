@@ -153,7 +153,7 @@ Taal: Python.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| E1.1 | [Een computer in lagen](lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen/lesplan.md) | E1 | hv |
+| E1.1 | [Een computer in lagen: van app tot chip](lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen/lesplan.md) | E1 | hv |
 | E1.2 | [Processor en geheugen](lessen/E-architectuur/E1-decompositie/E1.2-processor-en-geheugen/lesplan.md) | E1 | hv |
 | E1.3 | [Ophalen en uitvoeren: de processor stap voor stap](lessen/E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md) | E1 | hv |
 | E1.4 | [Het besturingssysteem](lessen/E-architectuur/E1-decompositie/E1.4-het-besturingssysteem/lesplan.md) | E1 | hv |
