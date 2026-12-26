@@ -12,7 +12,7 @@ Hoeveel blokjes heeft een trap van hoogte 4? De eerste leerling vraagt het aan e
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.27 Objecten laten samenwerken |
 | **Volgende les** | D2.1 Code lezen en de uitvoer voorspellen |
-| **Voorkennis** | functies met parameters en `return`; de aanroep wordt vervangen door de waarde die terugkomt (D1.11); bij elke aanroep een kader met tijdelijke vakjes en een bladwijzer op de regel van de aanroep; een functie die een functie aanroept geeft een stapel kaders, het bovenste verdwijnt het eerst (D1.12, de vwo-instructie op slide 17 en opdracht 5, met in 5d de functie `aftellen` als vooruitblik); `if` (D1.5); `for` met `range` en een totaal opbouwen (D1.8); een lijst en een lus over een lijst (D1.13, D1.14); `type()` (D1.3, alleen in opdracht 5) |
+| **Voorkennis** | functies met parameters en `return`; de aanroep wordt vervangen door de waarde die terugkomt (D1.11); bij elke aanroep een kader met tijdelijke vakjes en een bladwijzer op de regel van de aanroep; een functie die een functie aanroept geeft een stapel kaders, het bovenste verdwijnt het eerst (D1.12, de vwo-instructie op slide 17 en opdracht 6, met in 6f de functie `aftellen` als vooruitblik); `if` (D1.5); `for` met `range` en een totaal opbouwen (D1.8); een lijst en een lus over een lijst (D1.13, D1.14); `type()` (D1.3, alleen in opdracht 5) |
 
 ## Leerdoelen
 
@@ -75,7 +75,7 @@ Spreek terwijl de klas schrijft kort de leerlingen die bij het exit-ticket van D
 
 Minder dan 80% goed: teken de twee kaders op het bord en loop regel 7, 5 en 2 na. Zonder de stapel is recursie niet te volgen.
 
-Deze les bouwt op D1.12 (kaders, bladwijzers, de stapel en `aftellen` uit opdracht 5d, die in opdracht 3a terugkomt), op D1.11 (de aanroep wordt vervangen door de waarde die terugkomt) en op de animaties met kaders uit D1.10 tot en met D1.12.
+Deze les bouwt op D1.12 (kaders, bladwijzers, de stapel en `aftellen` uit opdracht 6f, die in opdracht 3a terugkomt), op D1.11 (de aanroep wordt vervangen door de waarde die terugkomt) en op de animaties met kaders uit D1.10 tot en met D1.12.
 
 ## Uitleg in kleine stappen
 
@@ -123,7 +123,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 9 | `blokjes(4)`: hoeveel kaders op het hoogste punt? | C (4) | 1 | Slide 8, klik 4 tot en met 6; de stapel voor `blokjes(4)` op het bord |
 | 1b | 9 | `plus_kwadraat` roept `kwadraat` aan. Is `plus_kwadraat` een recursieve functie, ja of nee? | Nee | 1 | Zeg: recursief is een functie die zichzelf aanroept |
 | 2 | 12 | `tel(n)` met stap `tel(n + 1)`: wat gebeurt er bij `tel(3)`? | A (een RecursionError) | 2 | `tel(3)` drie kaders ver naspelen: "Kom ik dichter bij 0?" |
-| 2b | 12 | Is `return n + blokjes(n - 1)` het basisgeval, ja of nee? | Nee | 2 | Slide 10: het basisgeval geeft het antwoord meteen |
+| 2b | 12 | Is `return n + blokjes(n - 1)` het basisgeval, ja of nee? | Nee | 2 | Slide 10: bij het basisgeval roept de functie zichzelf niet aan |
 | 3 | 14 | Waar past recursie het best bij? | D (mappen met mappen erin) | 3 | Bij elke optie: "Zit er een kleinere versie van hetzelfde ding in?" |
 | 4 | 15 | Opdracht 2e: wat geeft `faculteit(5)`? | 120 | 1 | De tabel van 2d samen afmaken, zelfstandig werken korter |
 
@@ -133,13 +133,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 2. 2d in tweetallen: de tabel voor `faculteit(4)`. Eerst de vragen van boven naar beneden, dan de antwoorden van onder naar boven. Vul de eerste rij voor.
 3. 2e alleen, daarna het antwoord op het wisbordje.
 
-Wat een fout antwoord betekent:
-
-- Moment 1: A (1) denkt dat de functie zijn eigen kader opnieuw gebruikt en n overschrijft, de belangrijkste misconceptie van de les; B (3) onthoudt slide 8 in plaats van na te spelen; D (10) geeft de uitkomst.
-- Moment 1b, ja: de leerling noemt elke functie die een functie aanroept recursief. Moment 2b, ja: de leerling haalt basisgeval en stap door elkaar.
-- Moment 2: B (3) leest wat de functie had moeten doen; C (0) denkt dat een basisgeval altijd bereikt wordt; D (4) speelt één stap na en stopt.
-- Moment 3: A of C denkt dat recursie hoort bij alles waar je iets opbouwt (dat zijn de recepten van D1.14); B ziet recursie als een ander woord voor herhalen.
-- Moment 4: 15 telt op in plaats van te vermenigvuldigen; 24 is `faculteit(4)`; 20 is alleen 5 keer 4.
+Wat een fout antwoord betekent, staat in de notities.
 
 ## Zelfstandig werken
 
@@ -185,7 +179,7 @@ Sorteer de briefjes na de les op vraag 1. Wie `b + 1` of `b` schrijft, ziet nog 
 
 ## Differentiatie havo/vwo
 
-Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Recursie hoort voor havo niet bij de stof. De vooruitblik in D1.12 (opdracht 5d) was ook alleen voor vwo.
+Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Recursie hoort voor havo niet bij de stof. De vooruitblik in D1.12 (opdracht 6f) was ook alleen voor vwo.
 
 - **Basisroute:** recursieve functies naspelen met aandacht voor de volgorde (opdracht 3), kapotte functies herstellen (opdracht 4) en thuis één recursieve functie schrijven en vergelijken met een lus (5a tot en met 5d). Dat is wat doel 1 tot en met 3 vragen.
 - **Verdiepingsroute:** doet van opdracht 3 en 4 alleen 3d, 4b en 4d en werkt het geval uit waar recursie echt nodig is: lijsten in lijsten (opdracht 6). Thuis zoeken ze de grens van de stapel op (5e tot en met 5g). Als extra tellen ze de aanroepen van Fibonacci (opdracht 7), de aanloop naar efficiëntie in B1.7.

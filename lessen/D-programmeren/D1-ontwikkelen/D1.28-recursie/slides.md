@@ -35,7 +35,7 @@ print(plus_kwadraat(1, 3))
 <Keuze :opties="['1', '2', '3', '0']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12 (de vwo-instructie en opdracht 5 daar): een functie roept een functie aan, de kaders vormen een stapel.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12 (de vwo-instructie en opdracht 6 daar): een functie roept een functie aan, de kaders vormen een stapel.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: het kader van plus_kwadraat (met a en b, bladwijzer bij regel 7) en daarbovenop het kader van kwadraat (met x, bladwijzer bij regel 5).
 Wie A kiest, denkt dat het onderste kader verdwijnt zodra de functie een andere aanroept. Wie C kiest, telt het hoofdprogramma mee als kader. Wie D kiest, denkt dat een kader pas bij return ontstaat.
@@ -67,7 +67,7 @@ Tel de trap van hoogte 4. Los daarna hoogte 10 en 11 op zonder te tekenen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad, opdracht 1a tot en met 1d, in tweetallen, drie minuten.
-Wie klaar is: "Hoeveel blokjes heeft hoogte 100? Kan het zonder alle tussenstappen?"
+Wie klaar is: "Hoeveel blokjes heeft hoogte 100? Kan het zonder alle tussenstappen?" (5050: 100 × 101 : 2)
 a: de trap van hoogte 4 heeft 10 blokjes. b: hoogte 10 heeft 55 blokjes, hoogte 11 heeft 66. c: hoe vond je b zo snel? d: bij welke hoogte weet je het antwoord zonder iets uit te rekenen?
 Ik zeg niets over functies. Ik luister of leerlingen zeggen: "de vorige plus de nieuwe kolom".
 Bespreken: "Hoe wist je hoogte 10 zo snel?" Ik gebruikte het antwoord van hoogte 9. "En als je hoogte 9 niet had gekregen?" Dan vraag ik hoogte 8. "Waar houdt dat op?" Bij hoogte 1.
@@ -200,7 +200,7 @@ Goed is C: de kaders met n is 4, 3, 2 en 1. Pas bij n is 1 komt er een antwoord 
 Wie A kiest, denkt dat een functie die zichzelf aanroept zijn eigen kader opnieuw gebruikt. Wie B kiest, heeft het aantal van de vorige slide onthouden. Wie D kiest, geeft de uitkomst in plaats van het aantal kaders.
 Vervolgvraag, mondeling: "En wat geeft blokjes(4)?" 10.
 Minder dan 80% goed: terug naar de vorige slide, klik 4 tot en met 6, en de stapel voor blokjes(4) samen op het bord tekenen.
-CONTROLE 1b, wisbordje: "plus_kwadraat roept kwadraat aan. Is plus_kwadraat een recursieve functie, ja of nee?" (nee: hij roept een andere functie aan, niet zichzelf).
+CONTROLE 1b, wisbordje: "plus_kwadraat roept kwadraat aan. Is plus_kwadraat een recursieve functie, ja of nee?" (nee: hij roept een andere functie aan, niet zichzelf). Wie ja zegt, noemt elke functie die een functie aanroept recursief.
 -->
 
 ---
@@ -219,7 +219,7 @@ def blokjes(n):
 
 **Basisgeval**
 
-Het antwoord dat je zo weet.
+Hier roept de functie zichzelf niet meer aan.
 
 </div>
 <div v-click="2">
@@ -288,7 +288,7 @@ Goed is A: er is een basisgeval, maar de stap loopt ervan weg. tel(3) vraagt tel
 Wie B kiest, leest wat de functie had moeten doen en ziet de plus niet. Wie C kiest, denkt dat een basisgeval altijd bereikt wordt. Wie D kiest, speelt één stap na en stopt.
 Vervolgvraag: "Welk teken moet anders?" De plus in n + 1 wordt een min. Dan geeft tel(3) 3. "En hoeveel kaders liggen er dan?" Vier: ook n is 0 krijgt een kader.
 Minder dan 80% goed: tel(3) op het bord naspelen, drie kaders ver, met de vraag "Kom ik dichter bij 0?"
-CONTROLE 2b, wisbordje: "Is de regel return n + blokjes(n - 1) het basisgeval, ja of nee?" (nee: dat is de recursieve stap; het basisgeval is de regel waar de functie het antwoord meteen geeft).
+CONTROLE 2b, wisbordje: "Is de regel return n + blokjes(n - 1) het basisgeval, ja of nee?" (nee: dat is de recursieve stap; het basisgeval is de invoer waarbij de functie zichzelf niet meer aanroept). Wie ja zegt, haalt basisgeval en stap door elkaar.
 -->
 
 ---

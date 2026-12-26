@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Dit leer je.** Je leert een nieuwe manier om iets te herhalen, zonder lus.
+**Dit leer je.** Je speelt een functie na die zichzelf aanroept, en je weet wanneer zo'n functie handig is.
 
 ## Opdracht 1: tel de blokjes van een trap
 
@@ -329,6 +329,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 2.** Begin met `if n == 0:` en daaronder `return 1`.
 - **Opdracht 6, hint 1.** Wat doe je als `ding` een getal is? En wie kan een kleinere doos optellen?
 - **Opdracht 6, hint 2.** Begin met `totaal = 0` en `for ding in doos:`, en daarbinnen een `if` met `type(ding) == list`.
-- **Opdracht 6, hint 3.** Je schrijft een functie die een doos optelt. Gebruik hem ook voor de doos in de doos.
+- **Opdracht 6, hint 3.** Speel je functie na met alleen de binnenste doos. Wat komt eruit, en waar heb je dat nodig?
 - **Opdracht 7, hint 1.** Zet onder `fib(5)` eerst `fib(4)` en `fib(3)`. Wat roept elk daarvan aan?
 - **Opdracht 7, hint 2.** Bij f: onthoud steeds alleen de laatste twee getallen van de rij.
