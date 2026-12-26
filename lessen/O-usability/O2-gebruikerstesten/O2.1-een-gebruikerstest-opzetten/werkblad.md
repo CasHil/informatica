@@ -14,7 +14,7 @@ Je wilt morgenochtend om acht uur een fiets bij het station. Schrijf een taak vo
 
 ...............................................................................................
 
-Controleer: staat er een doel en een situatie in? En geen woord van het scherm, zoals huur, reserveer, menu of scan?
+Controleer: staat er een doel en een situatie in? En geen woord van een knop of menu, zoals huur, reserveer of scan? Het woord fiets mag wel.
 
 ## Opdracht 2: het testplan van Fietsklik
 
@@ -32,7 +32,7 @@ Hoeveel: ..........................................................
 
 Waar vind je ze: ...................................................
 
-**c.** Je vindt die testers niet. Wat doe je dan, en wat zet je in je verslag?
+**c.** Je vindt die testers niet. Met wie test je dan wel, en wat schrijf je daarover in je verslag?
 
 ...............................................................................................
 

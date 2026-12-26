@@ -135,7 +135,7 @@ Wie bij moment 3 tot en met 5 fout had, begint opdracht 2 met jou, met de hulpzi
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Maak er een scenario van: "Tik op Mijn boeken en kies Pas aanvragen." (doel 1)
+1. Maak er een scenario van: "Open het menu en kies Lening verlengen." (doel 1)
 2. Maak van "Is de app handig?" een testvraag met uitslag. (doel 2)
 3. Waarom zijn klasgenoten niet altijd goede testers? Noem ook een zin uit het draaiboek. (doel 3)
 

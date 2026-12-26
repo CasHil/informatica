@@ -302,7 +302,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Huiswerk: op
 
 # Wat neem je mee uit deze les?
 
-1. Maak er een scenario van: "Tik op Mijn boeken en kies Pas aanvragen."
+1. Maak er een scenario van: "Open het menu en kies Lening verlengen."
 2. Maak van "Is de app handig?" een testvraag met uitslag.
 3. Waarom zijn klasgenoten niet altijd goede testers? Noem ook een zin uit het draaiboek.
 
@@ -310,7 +310,7 @@ Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 1) Je bent je pas kwijt. Zorg dat er een nieuwe komt. Een doel en een situatie, geen woorden van het scherm. 2 (doel 2) Kunnen leden binnen 3 minuten zonder hulp ... gelukt bij 4 van de 5 testers. Wie, taak, tijd en aantal. 3 (doel 3) Klasgenoten zijn jong en kennen apps, dus ze lopen niet vast waar de doelgroep vastloopt. Zin: ik test de app, niet jou; denk hardop; wil je meedoen? Je mag altijd stoppen; je naam komt niet in het verslag.
+Antwoorden: 1 (doel 1) Je boek moet morgen terug, maar je hebt het nog niet uit. Zorg dat je het langer mag houden. Een doel en een situatie, geen woorden van het scherm. 2 (doel 2) Kunnen leden binnen 3 minuten zonder hulp ... gelukt bij 4 van de 5 testers. Wie, taak, tijd en aantal. 3 (doel 3) Klasgenoten zijn jong en kennen apps, dus ze lopen niet vast waar de doelgroep vastloopt. Zin: ik test de app, niet jou; denk hardop; wil je meedoen? Je mag altijd stoppen; je naam komt niet in het verslag.
 Na de les noteer ik per vraag het percentage goed en fout. Heeft minder dan 80% vraag 1 goed (een aanwijzing in plaats van een doel), dan begin ik O2.2 met één taak verbeteren.
 -->
 
