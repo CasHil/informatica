@@ -58,7 +58,7 @@
       },
       {
         "vraag": "Ga naar stap 3. Wat zegt de eerste print na regel 7, en wat weet je daardoor?",
-        "antwoord": "Hij geeft `4 18`, zoals verwacht (laagste 4, totaal 6 + 4 + 8). Alles tot en met regel 7 is goed, de fout zit in regel 8 of 9."
+        "antwoord": "Hij geeft `4 18`, zoals verwacht (laagste 4, totaal 6 + 4 + 8). Bij deze invoer gaat het tot en met regel 7 goed, dus je zoekt verder in regel 8 en 9."
       },
       {
         "vraag": "Ga naar stap 4 en 5. Welke regel blijft over, en wat is het vermoeden?",

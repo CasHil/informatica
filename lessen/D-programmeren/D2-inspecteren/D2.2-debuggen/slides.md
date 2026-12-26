@@ -109,7 +109,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Drie soorten fouten uit elkaar houden
-- In een melding de foutregel aanwijzen
+- Aanwijzen waar het stopte en wie aanriep
 - Een denkfout zoeken met prints
 
 </Stagger>
@@ -263,11 +263,11 @@ const herstel = { 9: '    return totaal / (len(cijfers) - 1)' }
 const stappenE = [
   { fase: 0, ...fout, zeg: 'Het laagste cijfer telt niet mee. De 4 valt af: 6 plus 8 is 14, gedeeld door 2 is 7. Ik krijg 4,67. Nu kan ik de fout steeds opnieuw laten gebeuren.' },
   { fase: 1, ...fout, sondes: [s1], zeg: 'Ik zet een print halverwege, na de lus. Voordat ik uitvoer, zeg ik wat ik verwacht: laagste 4, totaal 6 + 4 + 8 = 18.' },
-  { fase: 1, ...fout, sondes: [s1uit], schoon: 7, zeg: 'Klopt. Alles tot en met regel 7 is goed. De fout zit in regel 8 of 9.' },
+  { fase: 1, ...fout, sondes: [s1uit], schoon: 7, zeg: 'Klopt. Bij deze invoer gaat het tot en met regel 7 goed. Ik zoek verder in regel 8 en 9.' },
   { fase: 1, ...fout, sondes: [s1uit, s2], schoon: 8, zeg: 'Nog een print, na regel 8. Ik verwacht 18 min 4 is 14. Klopt ook. Er is één regel over.' },
   { fase: 2, ...fout, sondes: [s1uit, s2], schoon: 8, verdacht: 9, zeg: 'Mijn vermoeden: 14 wordt gedeeld door 3, want er zijn 3 cijfers. Maar er tellen er maar 2 mee.' },
   { fase: 3, verwacht: '7.0', vervang: herstel, zeg: 'Ik verander één ding: delen door één minder. De prints haal ik weg.' },
-  { fase: 4, verwacht: '7.0', gekregen: '7.0', vervang: herstel, zeg: 'Dezelfde invoer opnieuw: 7.0. En een tweede invoer om zeker te zijn.' },
+  { fase: 4, verwacht: '7.0', gekregen: '7.0', vervang: herstel, zeg: 'Dezelfde invoer opnieuw: 7.0. En een tweede invoer, want één invoer zegt nog weinig.' },
 ]
 </script>
 
@@ -299,10 +299,10 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
-Goed is C: alles tot de print is bewezen goed, dus de fout zit in wat daarna komt.
+Goed is C: bij deze invoer gaat het tot de print goed. De fout die je nu zoekt, zit eronder.
 Wie A kiest, draait de redenering om: terug naar de vorige slide, klik 3. Wie D kiest, vergeet dat de uitkomst van het hele programma nog steeds niet klopt.
 Vervolgvraag op het wisbordje: "En als de print NIET klopt?" Dan zit de fout erboven, en zet je de volgende print halverwege dat stuk.
-CONTROLE 3b, wisbordje: "Is iets veranderen tot het werkt inperken, ja of nee?" (nee: inperken is met een print weten in welke helft de fout zit).
+CONTROLE 3b, wisbordje: "Je verandert steeds iets, tot het werkt. Is dat inperken, ja of nee?" (nee: inperken is met een print weten in welke helft de fout zit).
 -->
 
 ---
@@ -314,7 +314,7 @@ clicks: 1
 Werkblad, opdracht 1. Noor heeft de prints al gezet.
 
 - Schrijf bij elke print wat je verwacht
-- Streep weg wat bewezen goed is
+- Streep weg wat klopt
 - Schrijf je vermoeden op met "want"
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -326,7 +326,7 @@ Op welke regel zit de fout? Schrijf het nummer op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36), doel 3. Werkblad opdracht 1.
 1a (naspelen) doe ik voor op het bord, de klas zegt voor: 10 + 30 + 20 = 60, het duurste is 30, de helft daarvan is 15, dus 45.0 verwacht. Gekregen: 30.
-1b, de eerste print, in tweetallen (wij doen). De tweede en derde print alleen (jij doet).
+1b, de eerste print, in tweetallen (wij doen). De tweede en derde print alleen (jij doet). Schrijf pas op het bord wat een print laat zien als iedereen iets verwacht: 60, 30, 15.0.
 Dan klikken: het regelnummer op het wisbordje. Goed is 10: alle drie de prints kloppen, dus alleen de return is over. Hij trekt duurste af in plaats van korting.
 Wie 9 schrijft, wijst de regel aan waar de korting wordt uitgerekend: die print klopte juist (15.0). Wie 7 of 8 schrijft, zoekt op gevoel en heeft de prints niet gebruikt.
 Heeft minder dan 80% het goed, dan lopen we de drie prints samen na op het bord en strepen we weg wat klopt.
@@ -337,13 +337,13 @@ Heeft minder dan 80% het goed, dan lopen we de drie prints samen na op het bord 
 # Nu jij: zoek zelf de fout
 
 - Eerst 1d tot en met 1f
-- Havo: 2, dan 3a tot en met 3d
-- Vwo: 3a tot en met 3d, dan 4
+- Havo: 2a, dan 3a tot en met 3d
+- Vwo: 4a tot en met 4d
 - Twee minuten alleen, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Thuis havo: 3e, 3f en 4a tot en met 4d. Thuis vwo: 3e, 3f, 5 en de rest van 4.
+Klaar? Opdracht 6. Thuis havo: 2b, 2c, 3e, 3f en 4a tot en met 4d. Thuis vwo: 3, 4e tot en met 4g en 5.
 
 </div>
 
@@ -351,11 +351,11 @@ Klaar? Opdracht 6. Thuis havo: 3e, 3f en 4a tot en met 4d. Thuis vwo: 3e, 3f, 5 
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1d tot en met 1f samen.
-Ik zeg de zes punten: wat (eerst 1d tot en met 1f, dan de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan 1d tot en met 1f), hoe (alleen, de eerste twee minuten zonder hulp, eerst voorspellen en dan uitvoeren), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (eerst 1d tot en met 1f, dan de route; wie bij controle 4 een fout antwoord had, werkt eerst met mij aan 1d tot en met 1f), hoe (alleen, de eerste twee minuten zonder hulp, eerst voorspellen en dan uitvoeren), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 geen 10 hadden. Over de aanpak vraag ik: "Waarom zet je de print juist daar?"
 Wie mij roept met "hij doet het niet", krijgt drie vragen terug: "Welke soort fout? Wat verwachtte je? Waar heb je een print gezet?"
 Wie een fout herstelt door drie dingen tegelijk te veranderen: "Welke van de drie hielp?"
-Huiswerk: havo opdracht 3e en 3f en opdracht 4a tot en met 4d (computer). Vwo opdracht 3e en 3f, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 2b, 2c, 3e, 3f en 4a tot en met 4d (computer). Vwo opdracht 3, 4e tot en met 4g en 5. Klaar? Opdracht 6.
 -->
 
 ---
@@ -373,7 +373,7 @@ IndexError: list index out of range
 
 1. Welke soort fout is dit?
 2. Op welke regel ging het stuk?
-3. Je krijgt 12, je verwachtte 15. Wat doe je eerst?
+3. Een ander programma geeft geen melding, maar 12 in plaats van 15. Wat doe je eerst?
 
 <style>
 .slidev-layout pre.shiki { font-size: 17px !important; padding: 12px 18px !important; }

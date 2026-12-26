@@ -47,7 +47,7 @@ Twee woorden betekenen iets anders dan in D1. **Naspelen** was daar een programm
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, en de klas voorspelt vóór klik 3 en 4 wat de print laat zien.
 
-> **Loopt de les uit?** Sla op slide 9 klik 3 over (het middelste blok). Is dat niet genoeg, vertel klik 4 op slide 11 in één zin en kort het zelfstandig werken in; havo maakt opdracht 3 dan thuis. Sla controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik op slide 9 klik 3 (het middelste blok) door zonder uitleg. Is dat niet genoeg, vertel klik 4 op slide 11 in één zin en kort het zelfstandig werken in; havo maakt opdracht 3 dan thuis. Sla controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -100,7 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 8 | Een programma start en print `3.0` terwijl het `4.0` moest zijn. Is dat een uitvoeringsfout, ja of nee? | Nee | 1 | Slide 4, klik 3: een denkfout geeft geen melding |
 | 2 | 10 | Op welke regel ging dit programma stuk? | D (regel 4) | 2 | Terug naar slide 9, klik 1 en 2 |
 | 3 | 12 | De print halverwege klopt. Waar zit de fout? | C (onder de print) | 3 | Terug naar slide 11, klik 3 |
-| 3b | 12 | Is iets veranderen tot het werkt inperken, ja of nee? | Nee | 3 | Slide 11: inperken is met een print weten in welke helft de fout zit |
+| 3b | 12 | Je verandert steeds iets, tot het werkt. Is dat inperken, ja of nee? | Nee | 3 | Slide 11: inperken is met een print weten in welke helft de fout zit |
 | 4 | 13 | Op welke regel zit de fout in `korting_prijs`? | 10 | 3 | De drie prints samen nalopen en wegstrepen |
 
 Wat een fout antwoord betekent:
@@ -122,17 +122,19 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 9 minuten.** Begin pas als moment 4 goed ging; doe anders eerst 1d tot en met 1f klassikaal. De eerste twee minuten werkt iedereen alleen. Wie bij moment 4 fout zat, maakt 1d tot en met 1f met jou.
 
+Dit moet in de les af. Havo: 1d tot en met 1f, 2a en 3a tot en met 3c. Vwo: 1d tot en met 1f en 4a tot en met 4c.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1d tot en met 1f | Vermoeden, herstel en test van opdracht 1 | in de les | in de les |
-| 2 | Zes situaties: welke soort fout? | in de les | overslaan |
-| 3a tot en met 3d | Een melding met drie blokken lezen | in de les | in de les |
+| 2 | Zes situaties: welke soort fout? | 2a in de les, rest thuis | overslaan |
+| 3a tot en met 3d | Een melding met drie blokken lezen | in de les | huiswerk |
 | 3e en 3f | De oorzaak en het herstel | huiswerk | huiswerk |
 | 4 | Zelf een denkfout opsporen op de computer, met een logboek | huiswerk (4a tot en met 4d) | in de les, rest thuis |
 | 5 | Drie fouten in één programma | extra | huiswerk |
 | 6 | Een fout verstoppen voor je buur | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 25 minuten, allebei deels op de computer. Wie thuis geen computer heeft, maakt 4 en 5 op een computer op school.
+Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 25 minuten, allebei deels op de computer. Wie thuis geen Python heeft, spoort bij 4b de lus op papier.
 
 Loop eerst langs wie bij moment 4 geen 10 had. Vraag: "Waarom zet je de print juist daar?" Wie roept "hij doet het niet", krijgt drie vragen terug: "Welke soort fout? Wat verwachtte je? Waar heb je een print gezet?"
 
@@ -142,7 +144,7 @@ Loop eerst langs wie bij moment 4 geen 10 had. Vraag: "Waarom zet je de print ju
 
 1. Welke soort fout is dit? (doel 1: een uitvoeringsfout, het programma was gestart)
 2. Op welke regel ging het stuk? (doel 2: regel 9, het onderste blok; 12 is de aanroep)
-3. Je krijgt 12, je verwachtte 15. Wat doe je eerst? (doel 3: naspelen met een kleine, vaste invoer; daarna een print halverwege)
+3. Een ander programma geeft geen melding, maar 12 in plaats van 15. Wat doe je eerst? (doel 3: naspelen met een kleine, vaste invoer; daarna een print halverwege)
 
 Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak nog niet. Is minder dan 80% goed bij vraag 1 of 3, begin D2.3 dan met de drie soorten of de vijf stappen.
 
@@ -151,7 +153,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 ## Differentiatie havo/vwo
 
 - **Havo:** de drie soorten herkennen (opdracht 2) en een melding lezen (opdracht 3). In opdracht 1 staan de prints al klaar; zelf prints zetten komt thuis in opdracht 4.
-- **Vwo:** zet in de les zelf prints (opdracht 4) en vindt in 4e tot en met 4g een tweede fout die alleen op de grens van 5,5 zichtbaar is: de aanloop naar D2.3. Thuis opdracht 5.
+- **Vwo:** zet in de les zelf prints (opdracht 4) en vindt thuis in 4e tot en met 4g een tweede fout die alleen op de grens van 5,5 zichtbaar is: de aanloop naar D2.3. Thuis ook opdracht 3 en 5.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** opdracht 1 nog een keer op het bord met `[40, 10]`, daarna opdracht 2.
 
@@ -172,7 +174,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
 - Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
-- Per leerling een computer met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet het programma van opdracht 4 zo mogelijk klaar.
+- Per leerling een computer met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet het bestand van opdracht 4, [`voldoendes.py`](voldoendes.py), klaar.
 - Slide 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer (nagelopen met 3.11, 3.12 en 3.13 op 6 december 2026). Wat verschilt:
   - De streepjes en dakjes onder coderegels verschillen per versie; daarom zijn ze weggelaten uit de meldingen met meerdere blokken (slide 9, 10 en 15, opdracht 3).

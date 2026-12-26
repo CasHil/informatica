@@ -11,7 +11,7 @@ Schrijf je antwoorden in de tabellen, en de rest in je schrift.
 > 1. **Naspelen.** Laat de fout opnieuw gebeuren met een kleine invoer die je zelf kiest. Schrijf op wat je verwacht en wat je krijgt.
 > 2. **Inperken.** Zet een print halverwege. Klopt hij, dan zit de fout eronder. Klopt hij niet, dan zit de fout erboven.
 > 3. **Vermoeden.** Schrijf in één zin op wat er volgens jou mis is, met het woord "want".
-> 4. **Herstellen.** Verander één ding. Haal je prints weg.
+> 4. **Herstellen.** Verander één ding. Hielp het niet, zet het dan terug. Klopt het wel, haal dan je prints weg.
 > 5. **Opnieuw testen.** Dezelfde invoer, en daarna een tweede invoer.
 
 ## Ontdekken: wanneer merk je de fout?
@@ -76,13 +76,13 @@ Verwacht: ........  Gekregen: `30`
 
 **b.** Inperken. Noor heeft drie prints gezet. Vul bij elke print in wat je verwacht en of hij klopt.
 
-| print | laat zien | wat ik verwacht | klopt het? |
+| print | wat ik verwacht | laat zien | klopt het? |
 | --- | --- | --- | --- |
-| `print(totaal)` na regel 4 | `60` | | |
-| `print(duurste)` na regel 8 | `30` | | |
-| `print(korting)` na regel 9 | `15.0` | | |
+| `print(totaal)` na de lus, vóór regel 5 | | | |
+| `print(duurste)` na de lus, vóór regel 9 | | | |
+| `print(korting)` na regel 9 | | | |
 
-**c.** Welke regels zijn nu bewezen goed? Op welke regel moet de fout dus zitten?
+**c.** Welke regels streep je weg? Op welke regel zoek je dus verder?
 
 **d.** Vermoeden. Schrijf op wat er mis is, in één zin met "want".
 
@@ -149,7 +149,7 @@ KeyError: 'melk'
 
 ## Opdracht 4: zoek zelf een denkfout
 
-Hiervoor heb je een computer nodig. De eis: het programma telt hoeveel cijfers voldoende zijn (5,5 of hoger) en print welk percentage dat is.
+Hiervoor heb je een computer nodig. Open `voldoendes.py`. De eis: het programma telt hoeveel cijfers voldoende zijn (5,5 of hoger) en print welk percentage dat is.
 
 ```python
 def tel_voldoendes(cijfers):

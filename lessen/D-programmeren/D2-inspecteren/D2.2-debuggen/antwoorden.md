@@ -53,13 +53,13 @@ Gemiddelde: 3.0
 
 **b.** (T1)
 
-| print | laat zien | wat ik verwacht | klopt het? |
+| print | wat ik verwacht | laat zien | klopt het? |
 | --- | --- | --- | --- |
-| `print(totaal)` na regel 4 | `60` | 60 | ja |
-| `print(duurste)` na regel 8 | `30` | 30 | ja |
-| `print(korting)` na regel 9 | `15.0` | 15.0 | ja |
+| `print(totaal)` na de lus, vóór regel 5 | 60 | `60` | ja |
+| `print(duurste)` na de lus, vóór regel 9 | 30 | `30` | ja |
+| `print(korting)` na regel 9 | 15.0 | `15.0` | ja |
 
-**c.** (T1) Regel 1 tot en met 9 zijn bewezen goed. Alleen regel 10 is over: daar zit de fout.
+**c.** (T1) Regel 1 tot en met 9: bij deze invoer kloppen ze. Alleen regel 10 is over: daar zit de fout.
 
 **d.** (T1) Bijvoorbeeld: "Regel 10 trekt de hele prijs van het duurste artikel af, want er staat `duurste` waar `korting` moet staan. Daardoor is het duurste artikel gratis."
 
