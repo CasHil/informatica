@@ -1,4 +1,4 @@
-# Werkblad B2.3: Bomen
+# Werkblad B2.3: Bomen: gegevens met vertakkingen
 
 Naam: ............................................  Klas: ..............
 

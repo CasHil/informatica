@@ -1,4 +1,4 @@
-# Antwoorden B3.1: Toestanden en overgangen
+# Antwoorden B3.1: Toestanden: wat een machine onthoudt
 
 Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 

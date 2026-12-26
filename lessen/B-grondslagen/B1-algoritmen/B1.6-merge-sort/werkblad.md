@@ -1,4 +1,4 @@
-# Werkblad B1.6: Verdeel en heers: merge sort
+# Werkblad B1.6: Merge sort: een snelle manier om te sorteren
 
 Naam: ............................................  Klas: ..............
 

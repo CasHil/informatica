@@ -1,4 +1,4 @@
-# Werkblad B4.3: Syntaxdiagrammen en BNF
+# Werkblad B4.3: Een grammatica opschrijven: syntaxdiagram en BNF
 
 Naam: ............................................  Klas: ..............
 

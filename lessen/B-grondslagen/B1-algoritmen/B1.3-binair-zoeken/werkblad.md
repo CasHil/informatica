@@ -1,4 +1,4 @@
-# Werkblad B1.3: Binair zoeken
+# Werkblad B1.3: Binair zoeken: snel zoeken in een gesorteerde lijst
 
 Naam: ............................................  Klas: ..............
 

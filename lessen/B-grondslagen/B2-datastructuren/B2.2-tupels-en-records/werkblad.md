@@ -1,4 +1,4 @@
-# Werkblad B2.2: Tupels en records
+# Werkblad B2.2: Tupels en records: gegevens die bij elkaar horen
 
 Naam: ............................................  Klas: ..............
 

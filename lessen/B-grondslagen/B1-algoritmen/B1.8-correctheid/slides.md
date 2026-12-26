@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.8 Correctheid: klopt het altijd?"
+title: "B1.8 Klopt een algoritme altijd?"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---

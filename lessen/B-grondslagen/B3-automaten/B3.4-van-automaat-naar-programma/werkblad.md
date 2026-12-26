@@ -1,4 +1,4 @@
-# Werkblad B3.4: Van automaat naar programma
+# Werkblad B3.4: Een automaat programmeren in Python
 
 Naam: ............................................  Klas: ..............
 

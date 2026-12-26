@@ -104,29 +104,29 @@ Taal: Python.
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | B1.1 | [Wat is een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.1-wat-is-een-algoritme/lesplan.md) | B1 | hv |
-| B1.2 | [Lineair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.2-lineair-zoeken/lesplan.md) | B1 | hv |
-| B1.3 | [Binair zoeken](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
-| B1.4 | [Sorteren: waarom en hoe](lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/lesplan.md) | B1 | hv |
+| B1.2 | [Lineair zoeken: van voor naar achter](lessen/B-grondslagen/B1-algoritmen/B1.2-lineair-zoeken/lesplan.md) | B1 | hv |
+| B1.3 | [Binair zoeken: snel zoeken in een gesorteerde lijst](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
+| B1.4 | [Sorteren: een lijst op volgorde zetten](lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/lesplan.md) | B1 | hv |
 | B1.5 | [Twee sorteeralgoritmen vergelijken](lessen/B-grondslagen/B1-algoritmen/B1.5-twee-sorteeralgoritmen-vergelijken/lesplan.md) | B1 | hv |
-| B1.6 | [Verdeel en heers: merge sort](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
-| B1.7 | [Efficiëntie: stappen tellen](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
-| B1.8 | [Correctheid: klopt het altijd?](lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid/lesplan.md) | B1 | hv |
-| B1.9 | [De kortste route: een algoritme op een graaf](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
-| B1.10 | [Groei vergelijken: van lineair tot exponentieel](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
-| B2.1 | [Rij of keten: array en gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
-| B2.2 | [Tupels en records](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |
-| B2.3 | [Bomen](lessen/B-grondslagen/B2-datastructuren/B2.3-bomen/lesplan.md) | B2 | hv |
+| B1.6 | [Merge sort: een snelle manier om te sorteren](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
+| B1.7 | [Efficiëntie: hoeveel stappen kost een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
+| B1.8 | [Klopt een algoritme altijd?](lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid/lesplan.md) | B1 | hv |
+| B1.9 | [De kortste route vinden](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
+| B1.10 | [Hoe snel groeit het aantal stappen?](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
+| B2.1 | [Array of gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
+| B2.2 | [Tupels en records: gegevens die bij elkaar horen](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |
+| B2.3 | [Bomen: gegevens met vertakkingen](lessen/B-grondslagen/B2-datastructuren/B2.3-bomen/lesplan.md) | B2 | hv |
 | B2.4 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.4-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
-| B3.1 | [Toestanden en overgangen](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
-| B3.2 | [Eindige automaten tekenen en lezen](lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen/lesplan.md) | B3 | hv |
-| B3.3 | [Automaten die invoer herkennen](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
-| B3.4 | [Van automaat naar programma](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
+| B3.1 | [Toestanden: wat een machine onthoudt](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
+| B3.2 | [Een automaat tekenen en lezen](lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen/lesplan.md) | B3 | hv |
+| B3.3 | [Automaten die invoer goedkeuren of afkeuren](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
+| B3.4 | [Een automaat programmeren in Python](lessen/B-grondslagen/B3-automaten/B3.4-van-automaat-naar-programma/lesplan.md) | B3, D1 | hv |
 | B3.5 | [Wat een eindige automaat niet kan](lessen/B-grondslagen/B3-automaten/B3.5-wat-een-automaat-niet-kan/lesplan.md) | B3 | v |
-| B4.1 | [Een taal met regels: wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
-| B4.2 | [Afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |
-| B4.3 | [Syntaxdiagrammen en BNF](lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf/lesplan.md) | B4 | hv |
-| B4.4 | [Reguliere expressies](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
-| B4.5 | [Grammatica en automaat: twee kanten van één taal](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
+| B4.1 | [Wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
+| B4.2 | [Woorden maken met een grammatica: afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |
+| B4.3 | [Een grammatica opschrijven: syntaxdiagram en BNF](lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf/lesplan.md) | B4 | hv |
+| B4.4 | [Reguliere expressies: tekst zoeken met een patroon](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
+| B4.5 | [Grammatica en automaat vergelijken](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
 
 ### C: Informatie (16 lessen)
 

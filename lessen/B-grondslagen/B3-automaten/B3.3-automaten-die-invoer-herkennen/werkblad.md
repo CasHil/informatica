@@ -1,4 +1,4 @@
-# Werkblad B3.3: Automaten die invoer herkennen
+# Werkblad B3.3: Automaten die invoer goedkeuren of afkeuren
 
 Naam: ............................................  Klas: ..............
 

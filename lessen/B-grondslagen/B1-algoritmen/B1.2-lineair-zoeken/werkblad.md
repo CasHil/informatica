@@ -1,4 +1,4 @@
-# Werkblad B1.2: Lineair zoeken
+# Werkblad B1.2: Lineair zoeken: van voor naar achter
 
 Naam: ............................................  Klas: ..............
 

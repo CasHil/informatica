@@ -1,4 +1,4 @@
-# Antwoorden B4.3: Syntaxdiagrammen en BNF
+# Antwoorden B4.3: Een grammatica opschrijven: syntaxdiagram en BNF
 
 De woorden en de aantallen zijn nagelopen met een programma (reguliere expressies voor de minitaal en de decinteger, een eigen parser voor de haakjestaal), en `decinteger` is vergeleken met wat Python doet voor alle rijtjes cijfers tot lengte 4 (geen verschillen). Python is gecontroleerd met Python 3.15.
 

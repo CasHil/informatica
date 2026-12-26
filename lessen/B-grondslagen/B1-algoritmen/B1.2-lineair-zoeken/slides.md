@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.2 Lineair zoeken"
+title: "B1.2 Lineair zoeken: van voor naar achter"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---

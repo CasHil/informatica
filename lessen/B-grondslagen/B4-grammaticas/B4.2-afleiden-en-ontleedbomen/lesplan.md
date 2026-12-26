@@ -1,4 +1,4 @@
-# Lesplan B4.2: Afleiden en ontleedbomen
+# Lesplan B4.2: Woorden maken met een grammatica: afleiden en ontleedbomen
 
 Wat is 2+3*4? Bijna iedereen zegt 14, maar nergens in die vijf tekens staat dat je eerst moet vermenigvuldigen. Zonder haakjes bedenken tweetallen een tekening die het wel laat zien, en zo komen ze uit bij de ontleedboom. Daarna maken de leerlingen een som stap voor stap met de regels van een grammatica, tekenen ze de boom erbij en zien ze dat Python van zo'n som ook een boom maakt.
 
@@ -10,8 +10,8 @@ Wat is 2+3*4? Bijna iedereen zegt 14, maar nergens in die vijf tekens staat dat 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B4.1 Een taal met regels: wat is een grammatica? |
-| **Volgende les** | B4.3 Syntaxdiagrammen en BNF |
+| **Vorige les** | B4.1 Wat is een grammatica? |
+| **Volgende les** | B4.3 Een grammatica opschrijven: syntaxdiagram en BNF |
 | **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1); wortel, knoop, kind, blad en kant van een boom (B2.3); een SyntaxError is een fout in de vorm (D2.2) |
 
 Zeg bij slide 5 en 10 twee verschillen met de zoekboom uit B2.3: een knoop kan hier drie kinderen hebben, en links en rechts zeggen niets over groter of kleiner. De volgorde van de kinderen is de volgorde in het woord.

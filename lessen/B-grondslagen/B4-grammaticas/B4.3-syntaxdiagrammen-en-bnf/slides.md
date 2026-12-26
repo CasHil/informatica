@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.3 Syntaxdiagrammen en BNF"
+title: "B4.3 Een grammatica opschrijven: syntaxdiagram en BNF"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Syntaxdiagrammen en BNF
 
 <!--
-Les B4.3. Vorige les: B4.2 Afleiden en ontleedbomen. Volgende les: B4.4 Reguliere expressies.
+Les B4.3. Vorige les: B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen. Volgende les: B4.4 Reguliere expressies: tekst zoeken met een patroon.
 Klaarleggen: wisbordjes en stiften, werkblad B4.3 (één per leerling), exit-tickets, een computer met Python voor opdracht 7 (en eventueel slide 13).
 -->
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B2.2 Tupels en records"
+title: "B2.2 Tupels en records: gegevens die bij elkaar horen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
 ---

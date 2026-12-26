@@ -1,4 +1,4 @@
-# Werkblad B3.2: Eindige automaten tekenen en lezen
+# Werkblad B3.2: Een automaat tekenen en lezen
 
 Naam: ............................................  Klas: ..............
 

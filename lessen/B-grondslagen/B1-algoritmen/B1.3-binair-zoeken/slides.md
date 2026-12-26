@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.3 Binair zoeken"
+title: "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---

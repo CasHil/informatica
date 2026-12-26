@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.1 Een taal met regels"
+title: "B4.1 Wat is een grammatica?"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat is een grammatica?
 
 <!--
-Les B4.1. Vorige les: B3 (eindige automaten). Volgende les: B4.2 Afleiden en ontleedbomen.
+Les B4.1. Vorige les: B3 (eindige automaten). Volgende les: B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen.
 Klaarleggen: wisbordjes en stiften, werkblad B4.1 (één per leerling), exit-tickets, een computer met Python (Thonny of de editor van school) voor slide 17.
 -->
 

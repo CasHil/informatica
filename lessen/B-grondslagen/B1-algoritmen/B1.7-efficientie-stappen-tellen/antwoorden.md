@@ -1,4 +1,4 @@
-# Antwoorden B1.7: Efficiëntie: stappen tellen
+# Antwoorden B1.7: Efficiëntie: hoeveel stappen kost een algoritme?
 
 Alle getallen zijn nagerekend met Python 3.13 (`verdubbelproef.py`, dat je bij deze les downloadt, en een telversie van merge sort).
 

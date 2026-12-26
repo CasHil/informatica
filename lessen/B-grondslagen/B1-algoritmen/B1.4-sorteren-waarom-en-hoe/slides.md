@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.4 Sorteren: waarom en hoe"
+title: "B1.4 Sorteren: een lijst op volgorde zetten"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---

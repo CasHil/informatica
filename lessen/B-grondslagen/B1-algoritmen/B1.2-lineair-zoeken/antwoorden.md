@@ -1,4 +1,4 @@
-# Antwoorden B1.2: Lineair zoeken
+# Antwoorden B1.2: Lineair zoeken: van voor naar achter
 
 ## Opdracht 1
 

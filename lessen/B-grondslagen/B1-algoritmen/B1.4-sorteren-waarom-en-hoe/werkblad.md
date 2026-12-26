@@ -1,4 +1,4 @@
-# Werkblad B1.4: Sorteren, waarom en hoe
+# Werkblad B1.4: Sorteren: een lijst op volgorde zetten
 
 Naam: ............................................  Klas: ..............
 

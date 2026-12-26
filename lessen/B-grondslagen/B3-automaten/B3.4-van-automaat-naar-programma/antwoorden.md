@@ -1,4 +1,4 @@
-# Antwoorden B3.4: Van automaat naar programma
+# Antwoorden B3.4: Een automaat programmeren in Python
 
 Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend.
 

@@ -1,4 +1,4 @@
-# Lesplan B2.3: Bomen
+# Lesplan B2.3: Bomen: gegevens met vertakkingen
 
 Teken alle plekken waar binair zoeken kan kijken, en er verschijnt een boom. Dat doen tweetallen eerst zelf op kladpapier, met zeven getallen. Daarna zoeken ze in die boom en voegen ze nieuwe getallen in door bij elke knoop links of rechts te gaan. Lastig wordt het als de getallen al op volgorde binnenkomen: dan groeit de boom scheef en is het voordeel weg.
 
@@ -10,7 +10,7 @@ Teken alle plekken waar binair zoeken kan kijken, en er verschijnt een boom. Dat
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B2.2 Tupels en records |
+| **Vorige les** | B2.2 Tupels en records: gegevens die bij elkaar horen |
 | **Volgende les** | B2.4 De juiste datastructuur kiezen |
 | **Voorkennis** | binair zoeken met laag, hoog en midden, en dat het hoogstens ⌊log₂ n⌋ + 1 vergelijkingen kost (havo: door te halveren en te tellen; B1.3); de keten met knopen, wijzers en kop, `None` als einde, en de telregels van B2.1: een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap, een element opschuiven is 1 stap; een dictionary met drie sleutels en opzoeken met `["sleutel"]` (D1.16, D1.17); een `while`-lus met een voorwaarde (D1.7); `None` als "niets" (D1.11). Nieuw en in één zin uitgelegd op slide 11: de schrijfwijze `is not None`. Vwo, opdracht 6c: `not` (D1.6) en twee namen voor dezelfde dictionary (D1.13, vwo-opdracht 5). Vwo, opdracht 7: recursie (D1.28) |
 

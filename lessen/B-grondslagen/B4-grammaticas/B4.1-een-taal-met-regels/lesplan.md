@@ -1,4 +1,4 @@
-# Lesplan B4.1: Een taal met regels, wat is een grammatica?
+# Lesplan B4.1: Wat is een grammatica?
 
 Waarom is 2+9 wel een woord in de Somtaal en 34 niet? De klas zoekt de regel achter een lijst voorbeelden en ziet dan een machine die met maar twee regels al die woorden maakt. Zo'n stel regels heet een grammatica. De leerlingen maken er zelf woorden mee, tot en met een code voor een fietsenstalling, en veranderen een regel zodat er precies de gevraagde woorden bij komen.
 
@@ -10,8 +10,8 @@ Waarom is 2+9 wel een woord in de Somtaal en 34 niet? De klas zoekt de regel ach
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.4 Van automaat naar programma (vwo: daarna B3.5 Wat een eindige automaat niet kan) |
-| **Volgende les** | B4.2 Afleiden en ontleedbomen |
+| **Vorige les** | B3.4 Een automaat programmeren in Python (vwo: daarna B3.5 Wat een eindige automaat niet kan) |
+| **Volgende les** | B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen |
 | **Voorkennis** | een SyntaxError is een fout in de vorm van de code (D1.1, D2.2); een string is een rij tekens (D1.15); een eindige automaat accepteert of wijst een rij tekens af (B3.1 tot en met B3.3) |
 
 Havo komt van B3.4, vwo van B3.5. Op slide 6 leg je één verband met B3: "Een automaat beslist of een woord bij een taal hoort, een grammatica maakt de woorden." Verder leunt de les niet op B3; het verband werk je uit in B4.5.

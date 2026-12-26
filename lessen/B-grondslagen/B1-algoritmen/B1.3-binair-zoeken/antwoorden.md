@@ -1,4 +1,4 @@
-# Antwoorden B1.3: Binair zoeken
+# Antwoorden B1.3: Binair zoeken: snel zoeken in een gesorteerde lijst
 
 De lijst bij opdracht 1 en 2:
 

@@ -1,4 +1,4 @@
-# Antwoorden B4.1: Een taal met regels
+# Antwoorden B4.1: Wat is een grammatica?
 
 Alle woorden en afleidingen zijn nagelopen met een programma dat de taal opsomt (tot en met negen terminals).
 

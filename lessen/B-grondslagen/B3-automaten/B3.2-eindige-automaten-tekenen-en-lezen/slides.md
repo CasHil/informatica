@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B3.2 Eindige automaten tekenen en lezen"
+title: "B3.2 Een automaat tekenen en lezen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Eindige automaten tekenen en lezen
 
 <!--
-Les B3.2. Vorige les: B3.1 Toestanden en overgangen. Volgende les: B3.3 Automaten die invoer herkennen.
+Les B3.2. Vorige les: B3.1 Toestanden: wat een machine onthoudt. Volgende les: B3.3 Automaten die invoer goedkeuren of afkeuren.
 Klaarleggen: wisbordjes en stiften (of kladpapier voor het tekenen), werkblad B3.2 (één per leerling), exit-tickets.
 -->
 

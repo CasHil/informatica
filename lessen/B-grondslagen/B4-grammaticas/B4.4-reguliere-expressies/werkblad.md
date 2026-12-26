@@ -1,4 +1,4 @@
-# Werkblad B4.4: Reguliere expressies
+# Werkblad B4.4: Reguliere expressies: tekst zoeken met een patroon
 
 Naam: ............................................  Klas: ..............
 

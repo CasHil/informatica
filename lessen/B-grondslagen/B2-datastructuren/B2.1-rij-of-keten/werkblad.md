@@ -1,4 +1,4 @@
-# Werkblad B2.1: Rij of keten
+# Werkblad B2.1: Array of gekoppelde lijst
 
 Naam: ............................................  Klas: ..............
 

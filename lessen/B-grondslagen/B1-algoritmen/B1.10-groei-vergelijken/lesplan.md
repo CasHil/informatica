@@ -1,4 +1,4 @@
-# Lesplan B1.10: Groei vergelijken, van lineair tot exponentieel
+# Lesplan B1.10: Hoe snel groeit het aantal stappen?
 
 Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme.
 
@@ -10,8 +10,8 @@ Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun j
 | **Niveau** | alleen vwo, met een eigen route bij het zelfstandig werken (basis en verdieping) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.9 De kortste route: een algoritme op een graaf |
-| **Volgende les** | B2.1 Rij of keten |
+| **Vorige les** | B1.9 De kortste route vinden |
+| **Volgende les** | B2.1 Array of gekoppelde lijst |
 | **Voorkennis** | stappen tellen en de verdubbelproef: bij n verdubbelen wordt het werk bij n² vier keer zo groot, bij binair zoeken komt er één stap bij (B1.7); de namen O(n), O(n²) en O(log n) als namen (B1.7); een kleiner algoritme kan een snellere computer verslaan (B1.3); het aantal routes in een ruitenketen verdubbelt per ruit (B1.9, opdracht 5); machten van 2 en 2¹⁰ ongeveer 1000 (wiskunde) |
 
 Deze les valt in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. B1.9 kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.

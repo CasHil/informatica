@@ -1,4 +1,4 @@
-# Antwoorden B4.2: Afleiden en ontleedbomen
+# Antwoorden B4.2: Woorden maken met een grammatica: afleiden en ontleedbomen
 
 De afleidingen, bomen en de aantallen bomen zijn nagelopen met een programma dat de regels toepast en alle bomen van een woord zoekt. Python is gecontroleerd met Python 3.15.
 

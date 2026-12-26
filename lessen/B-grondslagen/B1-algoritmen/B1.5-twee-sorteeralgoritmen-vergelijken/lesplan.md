@@ -10,8 +10,8 @@ Op tafel ligt een stapel kaartjes. Je pakt er steeds één en legt hem goed tuss
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.4 Sorteren: waarom en hoe |
-| **Volgende les** | B1.6 Verdeel en heers: merge sort |
+| **Vorige les** | B1.4 Sorteren: een lijst op volgorde zetten |
+| **Volgende les** | B1.6 Merge sort: een snelle manier om te sorteren |
 | **Voorkennis** | selection sort (sorteren door selectie) met de hand: in elke ronde het kleinste getal van het ongesorteerde deel zoeken en het naar voren wisselen (B1.4); een vergelijking tellen als maat voor het werk, en het beste en het ergste geval bij lineair zoeken (B1.2, B1.3). Alleen voor de Python-opdracht (huiswerk): een lijst, een index en `len()` (D1.13), `for` met `range(start, stop, stap)` (D1.8), `while` met `and` en `not` (D1.6, D1.7), twee waarden teruggeven met `return a, b` (B1.3, opdracht 4c), `random.shuffle` verandert de lijst zelf (D1.21) |
 
 Gebruik beide namen: **selection sort** (sorteren door selectie, uit B1.4) en **insertion sort** (sorteren door invoegen). Tel een wissel alleen als er echt twee kaarten van plek ruilen; op een gesorteerde rij doet selection sort dus 0 wissels. Voor deze les en B1.6 gebruik je per tweetal kaartjes met 1 tot en met 8.

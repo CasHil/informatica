@@ -1,4 +1,4 @@
-# Lesplan B3.4: Van automaat naar programma
+# Lesplan B3.4: Een automaat programmeren in Python
 
 Kun je een automaat laten werken zonder tekening, met alleen zes regels tekst? Tweetallen proberen het en merken dat ze bij elke letter precies hetzelfde doen. Dat is het hele programma: een tabel met pijlen en een lus. De leerlingen schrijven een automaat op als dictionary in Python en voorspellen met de hand wat de functie met een woord doet, ook als er een pijl ontbreekt.
 
@@ -10,7 +10,7 @@ Kun je een automaat laten werken zonder tekening, met alleen zes regels tekst? T
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.3 Automaten die invoer herkennen |
+| **Vorige les** | B3.3 Automaten die invoer goedkeuren of afkeuren |
 | **Volgende les** | B3.5 Wat een eindige automaat niet kan (alleen vwo); havo gaat verder met B4.1 |
 | **Voorkennis** | een eindige automaat lezen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); een dictionary met `in` en `KeyError` (D1.16); een dictionary in een dictionary (D1.17); `for symbool in woord` (D1.15); functies met `return` (D1.10, D1.11); de spoortabel (D1.7) |
 

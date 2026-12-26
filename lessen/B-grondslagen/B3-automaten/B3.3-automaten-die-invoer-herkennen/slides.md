@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B3.3 Automaten die invoer herkennen"
+title: "B3.3 Automaten die invoer goedkeuren of afkeuren"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Automaten die invoer herkennen
 
 <!--
-Les B3.3. Vorige les: B3.2 Eindige automaten tekenen en lezen. Volgende les: B3.4 Van automaat naar programma.
+Les B3.3. Vorige les: B3.2 Een automaat tekenen en lezen. Volgende les: B3.4 Een automaat programmeren in Python.
 Klaarleggen: wisbordjes en stiften, werkblad B3.3 (één per leerling), exit-tickets.
 Let op: slide 3 bedien je in het venster dat de klas ziet. De geheime regel: het aantal a's moet even zijn (b doet niets).
 -->

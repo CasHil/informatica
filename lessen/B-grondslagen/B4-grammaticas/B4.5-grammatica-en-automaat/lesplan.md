@@ -1,4 +1,4 @@
-# Lesplan B4.5: Grammatica en automaat: twee kanten van één taal
+# Lesplan B4.5: Grammatica en automaat vergelijken
 
 Links staat een grammatica, rechts een automaat. Tweetallen zoeken bij elke regel de pijl die erbij hoort en ontdekken dat ze twee keer dezelfde taal voor zich hebben. Daarna zetten ze de ene beschrijving om in de andere, tot er een regel komt die in geen enkele automaat past. Zo leren de leerlingen kiezen: wanneer is een patroon genoeg en wanneer heb je echt een grammatica nodig?
 
@@ -10,7 +10,7 @@ Links staat een grammatica, rechts een automaat. Tweetallen zoeken bij elke rege
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B4.4 Reguliere expressies |
+| **Vorige les** | B4.4 Reguliere expressies: tekst zoeken met een patroon |
 
 Zeg vier dingen hardop, omdat ze anders zijn dan in eerdere lessen:
 

@@ -1,4 +1,4 @@
-# Werkblad B1.7: Efficiëntie: stappen tellen
+# Werkblad B1.7: Efficiëntie: hoeveel stappen kost een algoritme?
 
 Naam: ............................................  Klas: ..............
 

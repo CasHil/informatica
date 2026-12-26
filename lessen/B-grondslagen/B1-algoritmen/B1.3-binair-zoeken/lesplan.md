@@ -1,4 +1,4 @@
-# Lesplan B1.3: Binair zoeken
+# Lesplan B1.3: Binair zoeken: snel zoeken in een gesorteerde lijst
 
 Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken.
 
@@ -10,8 +10,8 @@ Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met e
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.2 Lineair zoeken |
-| **Volgende les** | B1.4 Sorteren: waarom en hoe |
+| **Vorige les** | B1.2 Lineair zoeken: van voor naar achter |
+| **Volgende les** | B1.4 Sorteren: een lijst op volgorde zetten |
 | **Voorkennis** | lijsten en indexen (D1.13), `while` (D1.7), functies met return (D1.10, D1.11), lineair zoeken en het ergste geval (B1.2) |
 
 ## Leerdoelen

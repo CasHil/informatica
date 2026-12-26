@@ -1,4 +1,4 @@
-# Lesplan B1.6: Verdeel en heers: merge sort
+# Lesplan B1.6: Merge sort: een snelle manier om te sorteren
 
 Twee stapels kaarten liggen al op volgorde. Hoe maak je er snel één stapel van? Je hoeft steeds alleen naar de twee bovenste kaarten te kijken. Met dat idee sorteren de leerlingen een rij van acht getallen: ze knippen hem op tot losse kaarten en voegen die weer samen. Dit is merge sort. Havo doet het met de hand en leest de code van het samenvoegen, vwo leest ook de recursieve functie.
 
@@ -11,7 +11,7 @@ Twee stapels kaarten liggen al op volgorde. Hoe maak je er snel één stapel van
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.5 Twee sorteeralgoritmen vergelijken |
-| **Volgende les** | B1.7 Efficiëntie: stappen tellen |
+| **Volgende les** | B1.7 Efficiëntie: hoeveel stappen kost een algoritme? |
 | **Voorkennis** | selection sort en insertion sort, vergelijkingen tellen, selection sort doet op 8 getallen altijd 28 vergelijkingen (B1.4, B1.5); een lijst, een index, `len()` en `append()` (D1.13); `while` met een voorwaarde en een tellus met `i = i + 1` (D1.7); `and` (D1.6); functies met parameters en `return` (D1.10, D1.11); testen met `assert`, gewoon geval en randgeval (D2.3). Alleen vwo: recursie met basisgeval en recursieve stap (D1.28), een stuk uit een tekst met `woord[0:3]` (D1.15, opdracht 5) |
 
 Gebruik beide namen op het bord: **merge sort** (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor `samenvoegen`. De kaartjes 1 tot en met 8 komen uit B1.5.

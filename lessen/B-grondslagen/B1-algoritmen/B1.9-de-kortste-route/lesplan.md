@@ -1,4 +1,4 @@
-# Lesplan B1.9: De kortste route, een algoritme op een graaf
+# Lesplan B1.9: De kortste route vinden
 
 Wat is de snelste fietsroute van A naar F? Wie bij elke kruising de kortste weg kiest, doet er 14 minuten over, terwijl het in 11 kan. De klas zoekt daarom uit van welke kruisingen je de kortste afstand al zeker weet, en vindt zo stap voor stap het algoritme van Dijkstra. Aan het eind voeren de leerlingen het zelf uit op een kaart met hoogstens zeven punten.
 
@@ -10,7 +10,7 @@ Wat is de snelste fietsroute van A naar F? Wie bij elke kruising de kortste weg 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.8 Correctheid: klopt het altijd? |
+| **Vorige les** | B1.8 Klopt een algoritme altijd? |
 | **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Deze les sluit leerjaar 4 af en B1.10 en B2 vallen in leerjaar 5 |
 | **Voorkennis** | een tegenvoorbeeld bewijst dat een algoritme fout is, en de zin die na elke ronde waar blijft (B1.8); een tabel stap voor stap bijhouden, spoortabel (D1.7, D2.1); vergelijken van twee getallen en optellen. Niets uit B2: de leerlingen hebben nog nooit een graaf gezien. Voor opdracht 6 (extra): dictionaries (D1.16) |
 

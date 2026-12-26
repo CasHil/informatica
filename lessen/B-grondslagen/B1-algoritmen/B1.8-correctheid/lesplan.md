@@ -1,4 +1,4 @@
-# Lesplan B1.8: Correctheid, klopt het altijd?
+# Lesplan B1.8: Klopt een algoritme altijd?
 
 "Dit programma sorteert elke lijst. Maak het maar kapot." De klas roept lijsten, jij typt ze in en het gaat steeds goed, tot iemand twee keer hetzelfde getal noemt. Zo zien de leerlingen dat duizend geslaagde tests nog niets bewijzen en dat één tegenvoorbeeld laat zien dat het fout is. Ze leren zes soorten lijsten die je altijd test, en beredeneren na elke ronde wat er zeker klopt.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.7 Efficiëntie: stappen tellen |
-| **Volgende les** | B1.9 De kortste route: een algoritme op een graaf |
+| **Vorige les** | B1.7 Efficiëntie: hoeveel stappen kost een algoritme? |
+| **Volgende les** | B1.9 De kortste route vinden |
 | **Voorkennis** | testgevallen in drie soorten (gewoon, rand, ongeldig), een randgeval als paar aan weerszijden van de grens, verwacht komt uit de eis (D2.3); een programma naspelen met een spoortabel (D2.1, D2.2); lijsten, index, `len()` (D1.13); `for ... in lijst` en `range` (D1.8, D1.14); selection sort met rondes, `plek_van_kleinste` en wisselen (B1.4); de drie eisen aan een algoritme, vooral "voor elke invoer" en "stopt altijd" (B1.1) |
 
 Woorden in deze les: **correct** (voor elke geldige invoer de goede uitvoer, en het stopt), **tegenvoorbeeld** (één invoer waarbij het fout gaat), **randlijsten** (leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk), **invariant** (een zin die na elke ronde waar blijft), **preconditie** (voorwaarde vooraf) en **postconditie** (garantie achteraf). Nieuw in code: `[0] * len(lijst)` maakt een lijst met evenveel nullen, en `sorted()` geeft een gesorteerde kopie (alleen als controle, opdracht 6 en 7).

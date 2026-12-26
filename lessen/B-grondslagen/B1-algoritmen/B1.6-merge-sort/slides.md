@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.6 Verdeel en heers: merge sort"
+title: "B1.6 Merge sort: een snelle manier om te sorteren"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---

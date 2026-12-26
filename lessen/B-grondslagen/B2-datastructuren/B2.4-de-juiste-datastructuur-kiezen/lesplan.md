@@ -10,8 +10,8 @@ Een duel tussen de rij, de keten en de boom, in drie rondes. De klas stemt voora
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B2.3 Bomen |
-| **Volgende les** | B3.1 Toestanden en overgangen |
+| **Vorige les** | B2.3 Bomen: gegevens met vertakkingen |
+| **Volgende les** | B3.1 Toestanden: wat een machine onthoudt |
 | **Voorkennis** | lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); de rij (Python-lijst) en de keten met hun stappen: index opvragen 1 tegen hoogstens n, voorin invoegen n + 1 tegen 2 (B2.1); tupel en record (B2.2); de zoekboom (B2.3). Vwo, opdracht 5: binair zoeken met ⌊log₂ n⌋ + 1 (B1.3) en de scheve zoekboom (B2.3) |
 
 Deze les vergelijkt de structuren van B2.1 tot en met B2.3. De kostentabel (slide 3 en bovenaan het werkblad) telt met de telregels van B2.1, bij **n = 10 000**: het ergste geval voor de rij en de keten, en een zoekboom in balans met 14 niveaus.

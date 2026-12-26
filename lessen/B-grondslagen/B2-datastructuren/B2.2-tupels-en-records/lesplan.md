@@ -1,4 +1,4 @@
-# Lesplan B2.2: Tupels en records
+# Lesplan B2.2: Tupels en records: gegevens die bij elkaar horen
 
 Twee getallen op het bord: welk van de twee is de breedtegraad? Draai ze om en je zit in de Indische Oceaan. Bij zes losse gegevens over een leerling wordt het nog lastiger, want niemand weet wat 214 betekent. De klas komt zo zelf op het idee om elke waarde een naam te geven. Daarna kiezen de leerlingen bij een taak tussen een tupel, een record en een rij.
 
@@ -10,8 +10,8 @@ Twee getallen op het bord: welk van de twee is de breedtegraad? Draai ze om en j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
-| **Vorige les** | B2.1 Rij of keten: array en gekoppelde lijst |
-| **Volgende les** | B2.3 Bomen |
+| **Vorige les** | B2.1 Array of gekoppelde lijst |
+| **Volgende les** | B2.3 Bomen: gegevens met vertakkingen |
 | **Voorkennis** | een lijst maken en een element opvragen met een index (D1.13); een dictionary met tekst als sleutels, `d[sleutel]` lezen en veranderen (D1.16); een lijst van dictionaries en `lijst[i]["sleutel"]` (D1.17); de datatypes `str`, `int` en `float` (D1.3); een rij en opvragen op index in één stap (B2.1). Vwo, opdracht 6: een klasse met `__init__` en attributen (D1.26) |
 
 B2.1 vergeleek twee manieren om veel gelijke dingen te bewaren. Deze les gaat over een kleine groep gegevens die bij elkaar horen, zoals een plek of een leerling, vaak van verschillende soorten. De rij komt terug als verpakking: een klas is een rij van records. De SLO-handreiking noemt bij B2 tupels, records, rijen, lijsten en bomen, met de begrippen datatype, elementaire datatypen, veldnamen en index (<https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>, gelezen op 12 december 2026). Bomen volgen in B2.3.

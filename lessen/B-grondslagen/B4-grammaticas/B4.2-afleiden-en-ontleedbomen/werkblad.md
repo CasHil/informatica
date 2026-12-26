@@ -1,4 +1,4 @@
-# Werkblad B4.2: Afleiden en ontleedbomen
+# Werkblad B4.2: Woorden maken met een grammatica: afleiden en ontleedbomen
 
 Naam: ............................................  Klas: ..............
 

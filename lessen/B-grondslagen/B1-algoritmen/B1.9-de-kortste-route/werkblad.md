@@ -1,4 +1,4 @@
-# Werkblad B1.9: De kortste route
+# Werkblad B1.9: De kortste route vinden
 
 Naam: ............................................  Klas: ..............
 

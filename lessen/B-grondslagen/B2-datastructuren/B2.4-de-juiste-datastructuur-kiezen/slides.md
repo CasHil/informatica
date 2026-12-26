@@ -12,7 +12,7 @@ layout: cover
 Datastructuren vergelijken
 
 <!--
-Les B2.4. Vorige les: B2.3 Bomen. Volgende les: B3.1 Toestanden en overgangen.
+Les B2.4. Vorige les: B2.3 Bomen: gegevens met vertakkingen. Volgende les: B3.1 Toestanden: wat een machine onthoudt.
 Klaarleggen: wisbordjes en stiften, werkblad B2.4 (één per leerling), exit-tickets.
 Bedien de interactieve slides in het venster dat de klas ziet.
 -->

@@ -1,4 +1,4 @@
-# Lesplan B3.2: Eindige automaten tekenen en lezen
+# Lesplan B3.2: Een automaat tekenen en lezen
 
 Hoe teken je een draaihek zo dat iemand anders meteen snapt hoe het werkt? Tweetallen bedenken eerst een eigen tekening en vergelijken die. Daarna spreekt de klas één manier af: een cirkel per toestand, een pijl per overgang en een pijl die laat zien waar je begint. De leerlingen volgen met hun vinger wat er bij een rij invoer gebeurt en sporen tekeningen op waar een pijl ontbreekt of dubbel is.
 
@@ -10,8 +10,8 @@ Hoe teken je een draaihek zo dat iemand anders meteen snapt hoe het werkt? Tweet
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.1 Toestanden en overgangen |
-| **Volgende les** | B3.3 Automaten die invoer herkennen |
+| **Vorige les** | B3.1 Toestanden: wat een machine onthoudt |
+| **Volgende les** | B3.3 Automaten die invoer goedkeuren of afkeuren |
 | **Voorkennis** | toestand, invoer en overgangstabel van het draaihek, de lamp en de kluis (B3.1) |
 
 ## Leerdoelen

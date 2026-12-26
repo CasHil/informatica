@@ -1,4 +1,4 @@
-# Antwoorden B2.1: Rij of keten
+# Antwoorden B2.1: Array of gekoppelde lijst
 
 ## Opdracht 1
 

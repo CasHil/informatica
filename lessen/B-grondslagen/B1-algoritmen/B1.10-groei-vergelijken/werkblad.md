@@ -1,4 +1,4 @@
-# Werkblad B1.10: Groei vergelijken
+# Werkblad B1.10: Hoe snel groeit het aantal stappen?
 
 Naam: ............................................  Klas: ..............
 

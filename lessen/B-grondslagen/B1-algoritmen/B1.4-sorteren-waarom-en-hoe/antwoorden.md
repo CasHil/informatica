@@ -1,4 +1,4 @@
-# Antwoorden B1.4: Sorteren, waarom en hoe
+# Antwoorden B1.4: Sorteren: een lijst op volgorde zetten
 
 ## Sorteer de kaartjes
 

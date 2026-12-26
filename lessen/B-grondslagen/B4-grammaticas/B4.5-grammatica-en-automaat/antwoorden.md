@@ -1,4 +1,4 @@
-# Antwoorden B4.5: Grammatica en automaat
+# Antwoorden B4.5: Grammatica en automaat vergelijken
 
 Alle afleidingen zijn nagerekend. Elke grammatica is met een programma vergeleken met de bijbehorende automaat of beschrijving, voor alle woorden tot en met lengte 7 (even aantal a's, a+b+, de grammatica van opdracht 2, haakjes en palindromen).
 

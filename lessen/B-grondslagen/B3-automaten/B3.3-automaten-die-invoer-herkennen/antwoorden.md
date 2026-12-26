@@ -1,4 +1,4 @@
-# Antwoorden B3.3: Automaten die invoer herkennen
+# Antwoorden B3.3: Automaten die invoer goedkeuren of afkeuren
 
 Alle woorden zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 

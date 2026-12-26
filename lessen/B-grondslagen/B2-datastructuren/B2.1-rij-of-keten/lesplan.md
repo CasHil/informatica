@@ -1,4 +1,4 @@
-# Lesplan B2.1: Rij of keten: array en gekoppelde lijst
+# Lesplan B2.1: Array of gekoppelde lijst
 
 Yara dringt voor in een rij van vijf namen. Hoeveel namen moeten er opschuiven? In een rij allemaal, maar tweetallen bedenken een andere manier: elke naam onthoudt alleen wie er na hem komt. Dan zijn twee stappen genoeg. De leerlingen tekenen zo'n keten en voegen er een naam in. Ze merken ook wat je ervoor inlevert: de vijfde naam vinden duurt nu juist langer.
 
@@ -10,8 +10,8 @@ Yara dringt voor in een rij van vijf namen. Hoeveel namen moeten er opschuiven? 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.9 De kortste route: een algoritme op een graaf (voor vwo B1.10). Deze les leunt alleen op B1.7 |
-| **Volgende les** | B2.2 Tupels en records |
+| **Vorige les** | B1.9 De kortste route vinden (voor vwo B1.10). Deze les leunt alleen op B1.7 |
+| **Volgende les** | B2.2 Tupels en records: gegevens die bij elkaar horen |
 | **Voorkennis** | een lijst maken, een element opvragen met een index (vanaf 0) en `len` (D1.13); een dictionary in een lijst en `["sleutel"]` (D1.16, D1.17); `None` als "niets" (D1.11); `for` met `range()` (D1.8); stappen tellen en de verdubbelproef: twee keer zoveel getallen, hoeveel keer zoveel werk (B1.7). Vwo, opdracht 5: een functie die een lijst verandert via zijn parameter (vwo-opdrachten D1.13 en D1.14), voor 5b `while` (D1.7), en voor 5c de klassen uit D1.26. Nieuw in 5b is de schrijfwijze `is not None` ("is niet niets"); het werkblad legt hem in één zin uit |
 
 De klas kent uit B1.7 stappen tellen, het ergste geval en de verdubbelproef. Zeg "twee keer zoveel" en "blijft gelijk"; het woord "constant" kent B1.7 niet, dus dat laat je weg. Geen verwijderen, geen staartwijzer of dubbele wijzers (de regel "achteraan toevoegen kost n" is juist het punt), geen O-notatie en geen klassen voor havo.

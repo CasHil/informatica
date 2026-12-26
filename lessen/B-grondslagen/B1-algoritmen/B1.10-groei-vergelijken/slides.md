@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.10 Groei vergelijken: van lineair tot exponentieel"
+title: "B1.10 Hoe snel groeit het aantal stappen?"
 info: Informatica vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---

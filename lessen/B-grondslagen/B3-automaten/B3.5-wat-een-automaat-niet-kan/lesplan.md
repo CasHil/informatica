@@ -10,8 +10,8 @@ Tweetallen tekenen een automaat die ab en aabb goedkeurt. Bij aaabbb loopt hij v
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.4 Van automaat naar programma |
-| **Volgende les** | B4.1 Een taal met regels: wat is een grammatica? (havo gaat van B3.4 direct naar B4.1) |
+| **Vorige les** | B3.4 Een automaat programmeren in Python |
+| **Volgende les** | B4.1 Wat is een grammatica? (havo gaat van B3.4 direct naar B4.1) |
 | **Voorkennis** | een eindige automaat lezen en tekenen: toestand, overgang, begintoestand, eindtoestand, accepteren en afwijzen (B3.1 tot en met B3.3); een ontbrekende pijl betekent afgewezen (B3.4); een variabele die groeit (D1.8, D1.14); `for teken in tekst` (D1.15) |
 
 De les bouwt op het idee uit B3.1: dezelfde toestand, dezelfde toekomst. Toestanden heten q0, q1, … zoals in B3.4; de toestanden waarin de telmachine b's terugtelt heten r0, r1, …. Het lege woord hoort bij a<sup>n</sup>b<sup>n</sup> (n = 0).

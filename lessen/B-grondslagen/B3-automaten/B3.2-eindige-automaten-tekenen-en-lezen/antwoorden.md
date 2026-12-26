@@ -1,4 +1,4 @@
-# Antwoorden B3.2: Eindige automaten tekenen en lezen
+# Antwoorden B3.2: Een automaat tekenen en lezen
 
 Alle rijen en tellingen zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 

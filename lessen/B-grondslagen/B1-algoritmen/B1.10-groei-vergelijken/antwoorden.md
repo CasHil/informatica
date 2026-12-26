@@ -1,4 +1,4 @@
-# Antwoorden B1.10: Groei vergelijken
+# Antwoorden B1.10: Hoe snel groeit het aantal stappen?
 
 ## Opdracht 1
 

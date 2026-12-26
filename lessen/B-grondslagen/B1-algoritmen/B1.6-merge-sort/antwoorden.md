@@ -1,4 +1,4 @@
-# Antwoorden B1.6: Verdeel en heers: merge sort
+# Antwoorden B1.6: Merge sort: een snelle manier om te sorteren
 
 Alle code is uitgevoerd; alle tellingen zijn nagerekend met een telversie van dezelfde functies.
 

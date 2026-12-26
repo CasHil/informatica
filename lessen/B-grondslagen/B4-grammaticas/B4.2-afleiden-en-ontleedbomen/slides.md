@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.2 Afleiden en ontleedbomen"
+title: "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat zegt de structuur van een woord?
 
 <!--
-Les B4.2. Vorige les: B4.1 Een taal met regels. Volgende les: B4.3 Syntaxdiagrammen en BNF.
+Les B4.2. Vorige les: B4.1 Een taal met regels. Volgende les: B4.3 Een grammatica opschrijven: syntaxdiagram en BNF.
 Klaarleggen: wisbordjes en stiften, werkblad B4.2 (één per leerling), exit-tickets, kladpapier voor het tekenen van bomen (slide 4), een computer met Python voor slide 13.
 -->
 

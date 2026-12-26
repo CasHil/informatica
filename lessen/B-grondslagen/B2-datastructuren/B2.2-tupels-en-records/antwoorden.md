@@ -1,4 +1,4 @@
-# Antwoorden B2.2: Tupels en records
+# Antwoorden B2.2: Tupels en records: gegevens die bij elkaar horen
 
 Drie vragen om te kiezen: Zijn de waarden van hetzelfde soort? Is het aantal vast? Heeft elke waarde een eigen betekenis die je wilt kunnen zien? Datatypen: tekst (`str`), geheel getal (`int`), kommagetal (`float`), waar of onwaar (`bool`).
 

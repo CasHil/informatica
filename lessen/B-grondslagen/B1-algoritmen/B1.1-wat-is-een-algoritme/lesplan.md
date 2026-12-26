@@ -11,7 +11,7 @@ Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daar
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | geen directe voorganger: B1 begint in de tweede helft van leerjaar 4, na D2. De leerlingen hebben heel domein D gehad |
-| **Volgende les** | B1.2 Lineair zoeken |
+| **Volgende les** | B1.2 Lineair zoeken: van voor naar achter |
 | **Voorkennis** | het stappenplan van de robot: alleen opdrachten die hij kent, op één manier uit te voeren, van boven naar beneden, `herhaal ... keer` (S.2); `while` en een spoortabel (D1.7); lijsten met een index en `append()` (D1.13); functies met parameters en `return` (D1.10, D1.11); sporen (D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen

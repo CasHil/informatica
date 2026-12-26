@@ -1,4 +1,4 @@
-# Werkblad B1.8: Correctheid, klopt het altijd?
+# Werkblad B1.8: Klopt een algoritme altijd?
 
 Naam: ............................................  Klas: ..............
 

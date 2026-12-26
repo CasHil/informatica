@@ -1,4 +1,4 @@
-# Lesplan B1.7: Efficiëntie: stappen tellen
+# Lesplan B1.7: Efficiëntie: hoeveel stappen kost een algoritme?
 
 Van drie onbekende algoritmen zie je alleen hoeveel stappen ze doen bij steeds langere lijsten. Wat staat er in de volgende kolom? De leerlingen merken dat je alleen hoeft te kijken wat er bij een verdubbeling gebeurt: één stap erbij, twee keer zoveel of vier keer zoveel. Daarmee voorspellen ze welk algoritme het bij een grote lijst wint, op welke computer het ook draait.
 
@@ -10,8 +10,8 @@ Van drie onbekende algoritmen zie je alleen hoeveel stappen ze doen bij steeds l
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.6 Verdeel en heers: merge sort |
-| **Volgende les** | B1.8 Correctheid: klopt het altijd? |
+| **Vorige les** | B1.6 Merge sort: een snelle manier om te sorteren |
+| **Volgende les** | B1.8 Klopt een algoritme altijd? |
 | **Voorkennis** | lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); binair zoeken kost ⌊log₂ n⌋ + 1 vergelijkingen, één erbij als de lijst twee keer zo lang wordt (B1.3; de formule alleen vwo); selection sort doet 7 + 6 + … + 1 = 28 vergelijkingen bij 8 getallen, en insertion sort in het ergste geval ook (B1.5); beste en ergste geval (B1.2, B1.5); merge sort doet er bij 8 getallen hoogstens 17 (B1.6). Voor het huiswerk: een programma uitvoeren en `random.shuffle` (D1.21), `return` met een waarde (D1.11). Vwo, opdracht 6b: recursie (D1.28) en de recursieve merge sort (B1.6, opdracht 4) |
 
 Woorden in deze les: **n** (het aantal getallen), **stap** (één vergelijking), **verdubbelproef** (maak n twee keer zo groot en kijk wat het aantal stappen doet), **lineair** (× 2) en **kwadratisch** (× 4). De groei van binair zoeken heet voor havo "zoals binair zoeken"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei (B1.10).

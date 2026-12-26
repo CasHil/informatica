@@ -1,4 +1,4 @@
-# Lesplan B3.3: Automaten die invoer herkennen
+# Lesplan B3.3: Automaten die invoer goedkeuren of afkeuren
 
 Je hebt een geheime automaat die op elk woord met ja of nee antwoordt. De klas noemt woorden met de letters a en b en probeert de regel te raden. Het gaat niet om de lengte, maar om het aantal a's. Dan komt de tekening tevoorschijn en blijkt waar het antwoord vandaan komt: eindig je in een dubbele cirkel, dan is het ja. Daarna kiezen de leerlingen zelf waar die dubbele cirkel hoort.
 
@@ -10,8 +10,8 @@ Je hebt een geheime automaat die op elk woord met ja of nee antwoordt. De klas n
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B3.2 Eindige automaten tekenen en lezen |
-| **Volgende les** | B3.4 Van automaat naar programma |
+| **Vorige les** | B3.2 Een automaat tekenen en lezen |
+| **Volgende les** | B3.4 Een automaat programmeren in Python |
 | **Voorkennis** | toestand, invoer en overgangstabel (B3.1); tekenen en lezen van een automaat, begintoestand, lus en "per toestand per symbool precies één pijl" (B3.2) |
 
 ## Leerdoelen

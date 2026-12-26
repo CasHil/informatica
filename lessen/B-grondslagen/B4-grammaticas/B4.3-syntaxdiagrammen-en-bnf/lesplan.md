@@ -1,4 +1,4 @@
-# Lesplan B4.3: Syntaxdiagrammen en BNF
+# Lesplan B4.3: Een grammatica opschrijven: syntaxdiagram en BNF
 
 Loop met je vinger door een diagram en schrijf op wat je onderweg tegenkomt: zo maken de leerlingen hun eerste woorden. Neem je de lus nog een keer, dan wordt het woord langer. Ze zien dat het diagram en de regels uit de vorige lessen hetzelfde zeggen, en schrijven die regels ook in BNF. Daarna lezen ze een stukje uit de echte documentatie van Python en beslissen ze welke getallen geldig zijn.
 
@@ -10,8 +10,8 @@ Loop met je vinger door een diagram en schrijf op wat je onderweg tegenkomt: zo 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B4.2 Afleiden en ontleedbomen |
-| **Volgende les** | B4.4 Reguliere expressies |
+| **Vorige les** | B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen |
+| **Volgende les** | B4.4 Reguliere expressies: tekst zoeken met een patroon |
 | **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een regel die zichzelf noemt maakt oneindig veel woorden (B4.1); afleiding en ontleedboom, een woord zonder boom is geen woord (B4.2); Python geeft een SyntaxError bij `007` (B4.1, slide 17) |
 
 B4.4 gebruikt de regel `decinteger ::= nonzerodigit digit* | "0"+` letterlijk zoals hij op slide 12 staat; verander hem dus niet. Vwo-opdracht 6c is een voorproefje dat B4.5 ophaalt.

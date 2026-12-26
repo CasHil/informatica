@@ -1,4 +1,4 @@
-# Lesplan B1.4: Sorteren, waarom en hoe
+# Lesplan B1.4: Sorteren: een lijst op volgorde zetten
 
 Hoe weinig wissels heb je nodig om acht kaartjes op volgorde te leggen? Tweetallen proberen het en vinden zelf een aanpak: zoek steeds de kleinste en wissel hem naar voren. Dat heet selection sort. Daarna rekenen de leerlingen uit wat sorteren kost en wat het oplevert. Aan het eind weten ze wanneer je beter eerst kunt sorteren en wanneer je gewoon meteen gaat zoeken.
 
@@ -10,7 +10,7 @@ Hoe weinig wissels heb je nodig om acht kaartjes op volgorde te leggen? Tweetall
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.3 Binair zoeken |
+| **Vorige les** | B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst |
 | **Volgende les** | B1.5 Twee sorteeralgoritmen vergelijken |
 | **Voorkennis** | binair zoeken werkt alleen op een gesorteerde lijst, en het grootste aantal vergelijkingen vind je door te halveren (B1.3); lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); de drie eisen van een algoritme (B1.1); het kleinste of grootste tot nu toe onthouden (D1.14, het kaartspel); de wisselpuzzel met een hulpvakje (D1.2); `range(start, stop)` (D1.8); `for i in range(len(lijst))` om de index te weten (D1.14); een functie die de lijst zelf verandert en niets teruggeeft, zoals `shuffle` (D1.21) |
 

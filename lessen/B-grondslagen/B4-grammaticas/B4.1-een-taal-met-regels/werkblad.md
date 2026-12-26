@@ -1,4 +1,4 @@
-# Werkblad B4.1: Een taal met regels
+# Werkblad B4.1: Wat is een grammatica?
 
 Naam: ............................................  Klas: ..............
 

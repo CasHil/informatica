@@ -1,4 +1,4 @@
-# Antwoorden B2.3: Bomen
+# Antwoorden B2.3: Bomen: gegevens met vertakkingen
 
 Telregel: een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap.
 

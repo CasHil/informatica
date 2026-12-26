@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B3.1 Toestanden en overgangen"
+title: "B3.1 Toestanden: wat een machine onthoudt"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Toestanden en overgangen
 
 <!--
-Les B3.1. Vorige les in dit domein: B2 (datastructuren). Volgende les: B3.2 Eindige automaten tekenen en lezen.
+Les B3.1. Vorige les in dit domein: B2 (datastructuren). Volgende les: B3.2 Een automaat tekenen en lezen.
 Klaarleggen: wisbordjes en stiften, werkblad B3.1 (één per leerling), exit-tickets.
 De rijtjes om voor te lezen staan in de notities van slide 4 en 5.
 -->

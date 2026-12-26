@@ -1,4 +1,4 @@
-# Lesplan B1.2: Lineair zoeken
+# Lesplan B1.2: Lineair zoeken: van voor naar achter
 
 Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om moet, tot het gezochte getal gevonden is. Eén keer zit dat getal er niet bij: wanneer mag je dat zeggen? Pas als alle kaarten om zijn. De leerlingen herkennen dit in een korte functie, tellen de vergelijkingen en voorspellen wat het ergste geval kost bij 300 en bij 900 namen.
 
@@ -11,7 +11,7 @@ Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om mo
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.1 Wat is een algoritme? |
-| **Volgende les** | B1.3 Binair zoeken |
+| **Volgende les** | B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst |
 | **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag alleen wie D1.17 opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen

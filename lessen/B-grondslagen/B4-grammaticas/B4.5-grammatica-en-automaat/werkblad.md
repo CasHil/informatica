@@ -1,4 +1,4 @@
-# Werkblad B4.5: Grammatica en automaat
+# Werkblad B4.5: Grammatica en automaat vergelijken
 
 Naam: ............................................  Klas: ..............
 

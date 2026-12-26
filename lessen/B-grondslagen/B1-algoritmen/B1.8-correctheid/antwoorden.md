@@ -1,4 +1,4 @@
-# Antwoorden B1.8: Correctheid, klopt het altijd?
+# Antwoorden B1.8: Klopt een algoritme altijd?
 
 ## Opdracht 1
 

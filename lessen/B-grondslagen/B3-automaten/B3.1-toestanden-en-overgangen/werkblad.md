@@ -1,4 +1,4 @@
-# Werkblad B3.1: Toestanden en overgangen
+# Werkblad B3.1: Toestanden: wat een machine onthoudt
 
 Naam: ............................................  Klas: ..............
 

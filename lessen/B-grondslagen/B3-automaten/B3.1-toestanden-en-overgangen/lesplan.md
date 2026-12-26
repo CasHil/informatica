@@ -1,4 +1,4 @@
-# Lesplan B3.1: Toestanden en overgangen
+# Lesplan B3.1: Toestanden: wat een machine onthoudt
 
 Munt, duw, duw, munt: je leest een rij voor en de klas moet weten of het draaihek aan het eind open of dicht is. De eerste keer schrijven de leerlingen van alles op. De tweede keer mag er maar één woord op het wisbordje staan, en dat blijkt genoeg. Dat ene woord heet de toestand. Ook van een lamp en een kluis zoeken ze uit wat het apparaat moet onthouden.
 
@@ -11,7 +11,7 @@ Munt, duw, duw, munt: je leest een rij voor en de klas moet weten of het draaihe
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.4 De juiste datastructuur kiezen |
-| **Volgende les** | B3.2 Eindige automaten tekenen en lezen |
+| **Volgende les** | B3.2 Een automaat tekenen en lezen |
 | **Voorkennis** | variabelen en `x = x + 1` (D1.2); invoer in een programma (D1.3) |
 
 ## Leerdoelen
