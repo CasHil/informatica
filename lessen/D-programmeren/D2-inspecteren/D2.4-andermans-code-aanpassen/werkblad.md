@@ -2,14 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo pas je andermans code aan.** Stap 3 tot en met 6 ken je uit het practicum. Je tests zijn je **vangnet**: ze vangen op wat je per ongeluk stukmaakt.
->
-> 1. **Verkennen.** Voer het programma uit. Maak van elke functie de functiekaart: erin, eruit, welke functies hij aanroept.
-> 2. **De plek zoeken.** Welke functie gaat over de wens? Spoor alleen die functie, en kijk wat de regels vóór en na jouw plek doen.
-> 3. **Kopie.** Bewaar het bestand dat werkt onder een nieuwe naam.
-> 4. **Eis en test.** Voer de tests uit die er al zijn. Schrijf nieuwe tests uit de wens erbij: verwacht haal je uit de wens, niet uit de code.
-> 5. **Bouwen.** Verander één ding, en niets anders.
-> 6. **Alle tests.** Voer alle tests opnieuw uit, ook de oude.
+**Dit leer je.** Je voegt iets nieuws toe aan een programma van een ander, zonder iets stuk te maken.
 
 ## Ontdekken: waar zet je de nieuwe regels?
 
@@ -52,6 +45,15 @@ De wens van het zwembad: kinderen onder de 4 zijn gratis. De nieuwe regels zijn:
 ............................................................................................
 
 ## Het programma van Sam
+
+> **Zo pas je andermans code aan.** Stap 3 tot en met 6 ken je uit het practicum. Je tests zijn je **vangnet**: ze vangen op wat je per ongeluk stukmaakt.
+>
+> 1. **Verkennen.** Voer het programma uit. Maak van elke functie de functiekaart: erin, eruit, welke functies hij aanroept.
+> 2. **De plek zoeken.** Welke functie gaat over de wens? Spoor alleen die functie, en kijk wat de regels vóór en na jouw plek doen.
+> 3. **Kopie.** Bewaar het bestand dat werkt onder een nieuwe naam.
+> 4. **Eis en test.** Voer de tests uit die er al zijn. Schrijf nieuwe tests uit de wens erbij: verwacht haal je uit de wens, niet uit de code.
+> 5. **Bouwen.** Verander één ding, en niets anders.
+> 6. **Alle tests.** Voer alle tests opnieuw uit, ook de oude.
 
 Sam heeft de wens gebouwd (op plek C) en er een bon omheen gemaakt. Dit is het hele programma, `zwembad.py`.
 
@@ -215,7 +217,7 @@ Het zwembad wil onder de bon het aantal kinderen zien, zoals `Aantal kinderen: 2
 
 ............................................................................................
 
-**e.** Voer alles uit. Welke tests heb je uitgevoerd?
+**e.** Voer alles uit. Welke tests heb je uitgevoerd? ........................
 
 ## Opdracht 5: verschuif de kindergrens (vwo)
 
@@ -225,7 +227,7 @@ Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro. Je werkt in
 
 ............................................................................................
 
-**b.** Welke test van Sam klopt na deze wens niet meer? ........
+**b.** Welke test van Sam klopt na deze wens niet meer? Schrijf hem op: ........................
 
 **c.** In de les leerde je dat je een oude test niet aanpast. Waarom mag je deze test wel veranderen?
 
@@ -239,9 +241,30 @@ Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro. Je werkt in
 
 Op maandag betaalt iedereen 1 euro minder. Wie gratis is, blijft gratis. De functie `prijs` krijgt daarvoor een derde parameter: `prijs(leeftijd, heeft_pas, maandag)`.
 
-**a.** Na welke regel van `prijs` komen de nieuwe regels? Schrijf ze op.
+**a.** Na welke regel van `prijs` komen de nieuwe regels? Na regel ........ Schrijf de regels op:
+
+............................................................................................
 
 **b.** Door de nieuwe parameter moet er op meer plekken iets veranderen. Noem alle regels van het programma waar `prijs` wordt aangeroepen. Wat moet daar veranderen?
 
-**c.** Bouw het in een kopie, met twee nieuwe tests. Hoeveel regels heb je in totaal veranderd?
+............................................................................................
 
+**c.** Bouw het in een kopie, met twee nieuwe tests. Hoeveel regels heb je in totaal veranderd? ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke functie bepaalt wat één persoon betaalt?
+- **Opdracht 1, hint 2.** Kijk bij 1c naar de regels na jouw plek. Mag de pas er nog 1 euro afhalen?
+- **Opdracht 1, hint 3.** De rand is 65. Vul rij 2 in met `prijs(64, False)`.
+- **Opdracht 2, hint 1.** Stopt het programma? Lees in de melding bij welke regel.
+- **Opdracht 2, hint 2.** Spring de nieuwe `if` even ver in als `if heeft_pas:`.
+- **Opdracht 3, hint 1.** Welke regels van `bon` kiezen het woord `kind` of `volwassene`?
+- **Opdracht 3, hint 2.** Er komt een derde woord bij. Begin met `elif persoon["leeftijd"] >= 65:`.
+- **Opdracht 4, hint 1.** Kijk naar `totaal`. Ook daar loop je alle personen langs.
+- **Opdracht 4, hint 2.** Begin vóór de lus met `aantal = 0`.
+- **Opdracht 5, hint 1.** Zoek het getal 12 in het hele programma, ook bij de tests.
+- **Opdracht 5, hint 2.** Welke van die regels controleert geen enkele test?
+- **Opdracht 6, hint 1.** Stel dat de maandagkorting als laatste komt. Wat betaalt een peuter dan?
+- **Opdracht 6, hint 2.** Zoek in het hele programma naar `prijs(`.

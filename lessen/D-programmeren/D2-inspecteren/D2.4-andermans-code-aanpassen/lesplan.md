@@ -79,7 +79,7 @@ Schrijf op het bord een lijst `groep` met Sam (30) en Lot (8), en de lus `som = 
 
 Wie C koos "omdat het onderaan hoort", vraag je: "Is onderaan altijd goed?" Bij opdracht 1 is onderaan fout.
 
-**Verbinding:** de vier stappen uit D1.24 komen op slide 11 terug, met verkennen en de plek zoeken ervoor. Op slide 9 hoort bij elke functiekaart van slide 7 een plek in de code.
+**Verbinding:** de vier stappen uit het practicum (D1.24) komen op slide 11 terug, met verkennen en de plek zoeken ervoor. Op slide 9 hoort bij elke functiekaart van slide 7 een plek in de code.
 
 ## Voordoen (hardop denken)
 
@@ -87,40 +87,15 @@ Het hele programma staat met regelnummers op het werkblad; op de slides staat st
 
 **Slide 7, 4 minuten: verkennen.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit programma heb ik niet geschreven. Ik verander niets voor ik weet wat elk deel doet." |
-| 1 | "Eerst uitvoeren. Een bon met drie namen en een totaal. Bovenaan: Alle tests geslaagd." |
-| 2 | "Waar begint het? Regel 29: de lijst familie. Dan de tests van Sam. Regel 46 roept bon aan." |
-| vóór 3 | "Vul op je werkblad de kaart van totaal en prijs in. Eén minuut." |
-| 3 | "bon: een lijst erin, niets eruit, hij print. Hij roept prijs en totaal aan." |
-| 4 | "totaal: dezelfde lijst erin, één getal eruit. Hij roept prijs aan, voor elke persoon." |
-| 5 | "prijs: een leeftijd en een pas erin, een bedrag eruit. Hij roept niemand aan." |
-| na 5 | "Ik heb nog geen regel gespoord. Ik weet wát elk deel doet, nog niet hóé. Dat is genoeg." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 4 minuten: de plek zoeken.** De wens: een groep van 5 of meer krijgt 3 euro korting op het totaal. Vóór klik 1 en 2 zegt de klas welke functie het is.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin niet bij regel 1, maar bij wat ik op het scherm zie veranderen." |
-| 1 | "Op de bon staat Totaal: regel 27, in bon. Maar bon rekent niet, hij print wat totaal teruggeeft." |
-| 2 | "Dus ik volg de aanroep. De functie totaal maakt het getal." |
-| 3 | "Nu pas spoor ik, alleen deze vijf regels. som wordt 5, dan 9, dan 9. Klopt met de bon." |
-| 4 | "De korting gaat over de hele groep, dus niet in de lus. Na de lus, vóór de return." |
-
-Noem bij klik 1 de zoekfunctie van de editor (Ctrl+F): handig om `Totaal` te vinden, maar hij zegt niet of je op de goede plek bent.
+De zinnen per klik staan in de notities.
 
 **Slide 11, 4 minuten: veranderen met een vangnet.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Eerst de tests die er al zijn: allebei goed. Het werkte dus. En ik bewaar een kopie." |
-| vóór 1 | "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" (4 en 5) |
-| 1 | "Vier volwassenen: 24. Vijf: 30 min 3 is 27. De laatste klopt nog niet; de korting is er nog niet." |
-| 2 | "Twee regels na de lus. Verder raak ik niets aan, ook de naam som niet." |
-| 3 | "Alle tests opnieuw, ook de oude. Vier keer goed." |
-
-Sluit af met: "Zes stappen: verkennen, de plek zoeken, en dan de vier uit het practicum."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -174,7 +149,7 @@ Loop eerst langs wie bij moment 4 "na regel 10" schreef. Vraag: "Heb je de tests
 2. Na welke regel zet je de nieuwe regels, en waarom? (doel 2: na regel 4 of 2, vóór de spoed)
 3. Schrijf één test als assert. Welke tests voer je daarna uit? (doel 3: bijvoorbeeld `assert bezorgkosten(0.5, True) == 2`; alle tests)
 
-Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 goed, begin D2.5 dan met één korte functie waarbij iedereen op het wisbordje zet na welke regel de nieuwe regels komen.
+Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 goed, begin de volgende les (D2.5) dan met één korte functie waarbij iedereen op het wisbordje zet na welke regel de nieuwe regels komen.
 
 **Slide 16, 1 minuut.** "Het programma van Sam werkt, maar mooier is het niet geworden: de 12 en de 65 staan er twee keer in. In D2.5 knap je het op zonder dat het iets anders gaat doen."
 
@@ -203,7 +178,7 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - [`zwembad.py`](zwembad.py): zet het klaar waar de leerlingen bestanden ophalen. Laat de leerlingen bij binnenkomst de computer starten en `zwembad.py` openen; daarna gaat het scherm omlaag tot het zelfstandig werken.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python 3. Zonder computers kan opdracht 2 op papier, en opdracht 3 tot en met 5 ook.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes.
+- Computers met Python 3, één per leerling. Zonder computers kan opdracht 2 op papier, en opdracht 3 tot en met 5 ook.
 - Slide 4, 7, 9, 11 en 13 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De enige foutmelding is een `AssertionError` (opdracht 2e), van Python 3.11 en nieuwer (nagelopen met 3.13 op 6 december 2026). Op 3.10 en ouder ontbreekt de regel met dakjes.

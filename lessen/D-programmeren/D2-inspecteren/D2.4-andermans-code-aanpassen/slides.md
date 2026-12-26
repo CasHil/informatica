@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en a
 layout: cover
 ---
 
-# Andermans code aanpassen
+# De code van iemand anders aanpassen
 
-Eerst begrijpen, dan veranderen
+Twee nieuwe regels. Waar zet je ze?
 
 <!--
 VOORAF. Les D2.4. Vorige les: testen (D2.3). Volgende les: opknappen zonder het gedrag te veranderen (D2.5).
@@ -53,7 +53,7 @@ def prijs(leeftijd, heeft_pas):
     return bedrag
 ```
 
-Nieuw: `if leeftijd < 4:` en daaronder `bedrag = 0`
+Nieuw: `if leeftijd < 4:` en `bedrag = 0`. Kies A, B of C.
 
 <style>
 .slidev-layout pre.shiki { font-size: 18px !important; }
@@ -167,9 +167,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Verkennen: per functie de kaart invullen
-- Aanwijzen: functie en regel noemen, met uitleg
-- Doorvoeren: tests vóór en na uitvoeren
+- Van elke functie de functiekaart invullen
+- De plek voor een wens aanwijzen
+- Veranderen en daarna alle tests uitvoeren
 
 </Stagger>
 
@@ -246,7 +246,7 @@ const stappenP = [
   { licht: 1, paneel: { kop: 'In bon', regels: ['27|    print("Totaal:", totaal(groep))'], wijs: 27 }, zeg: 'De wens gaat over het totaal. De tekst Totaal staat op regel 27, in bon. Maar bon rekent daar niet.' },
   { licht: 2, paneel: { kop: 'De functie totaal', regels: fTotaal }, zeg: 'Ik volg de aanroep. De functie totaal maakt het getal. Daar moet ik zijn.' },
   { licht: 2, paneel: { kop: 'De functie totaal', regels: fTotaal, wijs: 16 }, zeg: 'Nu pas spoor ik, en alleen deze functie. De familie: som wordt 5, dan 9, dan 9.' },
-  { licht: 2, paneel: { kop: 'De functie totaal', regels: [...fTotaal.slice(0, 4), '>hier: na de lus, voor de return', fTotaal[4]] }, zeg: 'De korting gaat over de hele groep. Dus niet in de lus, maar erna, als de som klaar is.' },
+  { licht: 2, paneel: { kop: 'De functie totaal', regels: [...fTotaal.slice(0, 4), '>hier: na de lus, vóór de return', fTotaal[4]] }, zeg: 'De korting gaat over de hele groep. Dus niet in de lus, maar erna, als de som klaar is.' },
 ]
 </script>
 
@@ -259,7 +259,7 @@ VOORDOEN, hardop denken (0:17 tot 0:21). Uitleg stap 2. Eén nieuw idee: de plek
 De wens: een groep van 5 of meer personen krijgt 3 euro korting op het totaal.
 Klik 0: "Waar zou jij beginnen te zoeken? Niet bij regel 1. Ik begin bij wat ik op het scherm zie veranderen."
 Vóór klik 1 en vóór klik 2 zegt de klas welke functie het is; daarna klik ik. Een leerling verklaart waarom het die functie is.
-Klik 1: de tekst Totaal staat op regel 27. De zoekfunctie van de editor vindt die tekst, maar zegt niet of je op de goede plek bent: bon print alleen wat totaal teruggeeft.
+Klik 1: de tekst Totaal staat op regel 27. De zoekfunctie van de editor (Ctrl+F) vindt die tekst, maar zegt niet of je op de goede plek bent: bon print alleen wat totaal teruggeeft.
 Klik 2: volg de aanroep naar totaal.
 Klik 3: sporen, alleen deze vijf regels. Noor 5, Daan 4, Yara 0. Regel 17 geeft 9 terug. Dat klopt met de bon.
 Klik 4: de plek. Niet in de lus (dan gaat de korting er per persoon af), maar na de lus en vóór de return.
@@ -411,16 +411,20 @@ Heeft minder dan 80% het goed bij het wisbordje, dan sporen we eerst samen prijs
 
 # Nu jij: bouw de wens, met tests erbij
 
-- Eerst opdracht 2; daarna havo 3, vwo 4
-- Alleen; eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-- Ik kijk mee. Klaar? Opdracht 6
+- Havo: opdracht 2, dan 3a en 3b
+- Vwo: opdracht 2, dan 4a en 4b
+- Eerste twee minuten: alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 6.
+
+Thuis havo: 3c tot en met 3f. Thuis vwo: 3, 5 en de rest van 4.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
-Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk is, zeg ik erbij) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk staat op de slide) en klaar (opdracht 6).
 Schermen omhoog: zwembad.py staat open. Eerst een kopie bewaren onder een nieuwe naam.
 Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij controle 4 "na regel 10" schreven.
