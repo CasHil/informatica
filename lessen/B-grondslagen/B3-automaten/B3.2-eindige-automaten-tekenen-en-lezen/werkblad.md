@@ -137,7 +137,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** In gezond ga je bij raak naar gewond. Vul dat als eerste in.
 - **Opdracht 3, hint 1.** Leg je vinger op één cirkel. Welke woorden staan bij de pijlen die daar vertrekken?
 - **Opdracht 3, hint 2.** Bij gezond vertrekken in A twee pijlen: raak en genees. Doe nu gewond.
-- **Opdracht 4, hint 1.** Een toestand is het bedrag dat er al in zit. Wat wordt 10 plus 10?
+- **Opdracht 4, hint 1.** Wat moet de automaat na elke munt nog weten? Wat wordt 10 plus 10?
 - **Opdracht 4, hint 2.** Rij 0: bij 10 ga je naar 10, bij 20 naar 20.
 - **Opdracht 5, hint 1.** Hoeveel pijlen vertrekken er uit één cirkel?
 - **Opdracht 6, hint 1.** Schrijf eerst je drie toestanden op, dan de twee soorten invoer.
