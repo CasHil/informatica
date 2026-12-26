@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q4 Cultuur.
 layout: cover
 ---
 
-# Wie bepaalt wat we mooi vinden?
+# Kunst, muziek en games in een digitale wereld
 
-Kunst, muziek en games
+Wie bepaalt wat we mooi vinden?
 
 <!--
 Les Q4.1. Vorige les: Q3.2 (onderzoek: werkt deze maatregel?). Volgende les: Q4.2 (eindopdracht: een onderbouwd standpunt). Kern: F2.2 (aandacht en algoritmen).
@@ -41,7 +41,7 @@ De brug zeg ik bij de overzichtsslide.
 - Eerst: wie bepaalt wat je te horen krijgt
 - Dan: drie vragen bij elk effect op cultuur
 - Je kiest een stelling voor je eindopdracht
-- Q4.2: je schrijft je onderbouwde standpunt
+- Volgende les: je schrijft je standpunt
 
 <!--
 OVERZICHT (0:02 tot 0:03). Dit duurt één minuut. Dit is de eerste les van Q4. Ik laat zien wat er komt en hoe het samenhangt: vandaag de ontdekking, de drie vragen en het begin van de eindopdracht (mijlpaal 1), en in Q4.2 schrijven de leerlingen hun standpunt.
@@ -147,7 +147,7 @@ Wat er niet bij komt: de volledige geschiedenis (cd, radio, platenlabels), auteu
 clicks: 1
 ---
 
-# Iemand maakt in een uur een nummer. Waar grijpt techniek in?
+# Een programma componeert muziek bij een game. Welke plek?
 
 Schrijf de letter op je wisbordje.
 
@@ -155,7 +155,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 1 (0:16 tot 0:18), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed is A: het gaat over hoe snel en door wie iets wordt gemaakt. Wie B kiest, denkt aan "het nummer komt online": dat is verspreiden, maar de vraag gaat over het maken. Wie C kiest, denkt aan aanbevelingen: die komen later. Wie D kiest, ziet de drie plekken niet.
+Goed is A: het gaat over wie of wat iets maakt. Wie B kiest, denkt aan "het spel komt in de winkel": dat is verspreiden, maar de vraag gaat over het maken. Wie C kiest, denkt aan aanbevelingen: die komen later. Wie D kiest, ziet de drie plekken niet.
 Heeft minder dan 80% het goed, dan laat ik slide 8 nog eens zien en geef ik een extra voorbeeld: "De app toont je elke dag nieuwe nummers" (kiezen).
 -->
 
@@ -226,15 +226,15 @@ Achtergrond voor mijzelf: wat artiesten per beluisterd nummer verdienen verschil
 clicks: 1
 ---
 
-# Welke bewering heeft een reden?
+# Welke bewering heeft een reden die je kunt nakijken?
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Streaming is slecht voor muziek', 'Iedereen weet dat streaming slecht is', 'Muziek was vroeger beter', 'Nieuwe makers vallen minder op, want luisteraars kiezen vaker nummers die al veel beluisterd zijn']" :goed="3" />
+<Keuze :opties="['Streaming is slecht voor muziek', 'Streaming is slecht, want iedereen weet dat', 'Muziek was vroeger beter', 'Nieuwe makers vallen minder op, want luisteraars kiezen vaker nummers die al veel beluisterd zijn']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:29 tot 0:31), doel 3. Alle bordjes gaan tegelijk omhoog.
-Goed is D: een bewering met een reden ("want") die je kunt nakijken (en die in de lus zat). Wie A kiest, geeft een mening zonder reden. Wie B kiest, verwijst naar "iedereen" (geen bewijs). Wie C kiest, zegt dat vroeger alles beter was, en dat is een mening over smaak.
+Goed is D: een bewering met een reden ("want") die je kunt nakijken (en die in de lus zat). Wie A kiest, geeft een mening zonder reden. Wie B kiest, ziet "want" staan, maar "iedereen weet dat" kun je niet nakijken. Wie C kiest, zegt dat vroeger alles beter was, en dat is een mening over smaak.
 Heeft minder dan 80% het goed, dan vraag ik bij elke zin: "Waarom?" Een bewering krijgt pas kracht als er een reden bij staat die een ander kan nakijken. Dat is wat de eindopdracht vraagt.
 -->
 
@@ -247,9 +247,9 @@ clicks: 3
 Een beeldgenerator maakt in seconden een beeld. Drie vragen, drie klikken.
 
 <div class="bg">
-<div v-click="1" class="bg-rij"><b>Ik doe</b><span>Wat komt erbij?</span></div>
-<div v-click="2" class="bg-rij"><b>Wij doen</b><span>Wat verdwijnt?</span></div>
-<div v-click="3" class="bg-rij bg-nu"><b>Jij doet</b><span>Voor wie? Schrijf op je wisbordje.</span></div>
+<div v-click="1" class="bg-rij"><b>Ik doe voor</b><span>Wat komt erbij?</span></div>
+<div v-click="2" class="bg-rij"><b>Met je buur</b><span>Wat verdwijnt?</span></div>
+<div v-click="3" class="bg-rij bg-nu"><b>Jij alleen</b><span>Voor wie? Schrijf op je wisbordje.</span></div>
 </div>
 
 <style>
@@ -301,16 +301,16 @@ Loot boxes (stelling d): in Nederland en België is hier discussie en soms wetge
 
 # Kies zelf je stelling op het werkblad
 
-- Opdracht 3: stelling, invalshoeken, kernvraag, bewering
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 4
+- Maak opdracht 3: havo drie invalshoeken, vwo vier.
+- Werk eerst twee minuten zonder hulp.
+- Vast? Lees een hint, vraag je buur.
+- Klaar? Maak opdracht 5. Thuis: opdracht 4.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN, deel 2 (0:38 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 2c klassikaal en kort ik het zelfstandig werken in.
-Instructie, de zes punten (ik zeg het erbij): wat: opdracht 3, havo drie invalshoeken en vwo vier. Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: 8 minuten, met de timer. Hulp: eerst je buur, dan ik. Het werk: ik teken mijlpaal 1 af terwijl jullie werken. Klaar: begin aan opdracht 4.
+Instructie, de zes punten (ik zeg het erbij): wat: opdracht 3, havo drie invalshoeken en vwo vier. Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: 8 minuten, met de timer. Hulp: eerst een hint onderaan het blad, dan je buur, dan ik. Het werk: ik teken mijlpaal 1 af terwijl jullie werken. Klaar: maak opdracht 5.
 Opdracht 3 op het werkblad. 8 minuten: stelling kiezen (1), standpunt voor of tegen (1), invalshoeken (2), kernvraag (2), eerste bewering met reden (2). Mijlpaal 1 teken ik af als alles erop staat. Ik loop langs wie klaar is en laat de bewering en de reden hardop voorlezen.
 Opdracht 4 is het huiswerk (mijlpaal 2): per invalshoek één feit met bron en jaar, ongeveer 20 minuten voor havo (drie invalshoeken) en ongeveer 25 voor vwo (vier). Bronnen: rijksoverheid.nl, autoriteitpersoonsgegevens.nl, een krant met datum. Wat niet af is, is huiswerk.
 -->
@@ -319,7 +319,7 @@ Opdracht 4 is het huiswerk (mijlpaal 2): per invalshoek één feit met bron en j
 
 # Wat neem je mee uit deze les?
 
-1. Maken, verspreiden of kiezen? Noem een voorbeeld
+1. Noem een voorbeeld van maken, verspreiden en kiezen.
 2. Waarom wordt populair populairder?
 3. Streaming: wat erbij, wat weg, voor wie?
 4. Wat is je stelling?

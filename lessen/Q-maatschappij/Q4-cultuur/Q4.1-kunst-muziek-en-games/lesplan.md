@@ -81,23 +81,13 @@ Vraag daarna, met een naamstokje: "In Q1.1 ging het om de routeapp in De Lindewi
 
 **Slide 10, 5 minuten.** De lus, één klik per stap. Vanaf klik 3 zegt de klas mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wat gebeurt er eerst? Een nummer krijgt luisteraars. Eén is genoeg om te beginnen." |
-| 1 | "Wat betekent dat voor de lijst? Het stijgt, want de tellers tellen luisteraars." |
-| 2 | "En voor de volgende luisteraar? Meer mensen zien het nummer." |
-| 3 | "Meer mensen zien het, dus meer mensen kiezen het. De uitkomst is weer de eerste stap. Dat is een lus, en hij gaat steeds sneller." |
-| 4 | "Nu de andere kant: een nummer met weinig luisteraars zakt, niemand ziet het, het krijgt nog minder. Dat overkwam nummer 6 in wereld 2, en het was even goed." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat de lus niet goed of slecht is: zo werkt een lijst waarin iedereen de tellers ziet.
 
-**Slide 12, 4 minuten.** Streaming als voorbeeld.
+**Slide 12, 4 minuten.** Streaming als voorbeeld, één klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat komt erbij? Bijna alle muziek, altijd, in één app." |
-| 2 | "Wat verdwijnt? De plaat of cd die je koopt en bezit. Dat is een verandering, geen oordeel." |
-| 3 | "Voor wie? Luisteraars krijgen meer keus. Nieuwe makers moeten opvallen in een lijst, en daar werkt de lus tegen hen. Het antwoord verschilt per groep: het is een afweging." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -105,16 +95,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Iemand maakt in een uur een nummer. Waar grijpt techniek in? | A (maken) | 1 | Slide 8 en nog een voorbeeld: "De app toont je nieuwe nummers" (kiezen) |
+| 1 | 9 | Een programma componeert muziek bij een game. Welke plek? | A (maken) | 1 | Slide 8 en nog een voorbeeld: "De app toont je nieuwe nummers" (kiezen) |
 | 2 | 11 | Met zicht op de tellers: wat klopt? | C (welk nummer wint, kun je niet voorspellen) | 2 | Slide 5, met zicht: kwam de winst door het nummer? |
-| 3 | 13 | Welke bewering heeft een reden? | D (nieuwe makers vallen minder op, want …) | 3 | Vraag bij elke zin: "Waarom?" |
+| 3 | 13 | Welke bewering heeft een reden die je kunt nakijken? | D (nieuwe makers vallen minder op, want …) | 3 | Vraag bij elke zin: "Waarom?" |
 | 4 | 14 | Beeldgenerator: voor wie? | Een groep met een kloppend effect | 3 | Maak opdracht 2c klassikaal |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B: denkt aan online zetten (verspreiden). C: denkt aan aanbevelingen. D: ziet de drie plekken niet.
+- Moment 1, B: denkt aan het spel in de winkel (verspreiden). C: denkt aan aanbevelingen. D: ziet de drie plekken niet.
 - Moment 2, A: denkt dat kwaliteit altijd wint. B: denkt dat de volgorde beslist. D: ziet de lus niet.
-- Moment 3, A: een mening zonder reden. B: "iedereen" is geen bewijs. C: een mening over smaak.
+- Moment 3, A: een mening zonder reden. B: "iedereen weet dat" kun je niet nakijken. C: een mening over smaak.
 - Moment 4, "iedereen": geen groep. Vraag: "Voor wie niet?"
 
 **Slide 14, 5 minuten: werkblad opdracht 2.**
@@ -129,7 +119,7 @@ Wat een fout antwoord betekent:
 
 1. Slide 15 (1 minuut): de route van de eindopdracht. Vandaag mijlpaal 1 (opdracht 3), thuis mijlpaal 2 (opdracht 4), in Q4.2 het standpunt zelf.
 2. Slide 16 (1 minuut): de zes stellingen. De kolom "past bij" is een tip, geen voorschrift. Je mag later van mening veranderen als het bewijs anders wijst.
-3. Slide 17 (8 minuten): zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+3. Slide 17 (8 minuten): zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -137,7 +127,7 @@ Wat een fout antwoord betekent:
 | 4 | Per invalshoek een feit met bron en jaar | huiswerk | huiswerk | havo 20, vwo 25 minuten |
 | 5 | Model en werkelijkheid | extra, alleen 5a | extra | 5 minuten |
 
-**Mijlpaal 1 aftekenen.** Loop rond en teken af als alle vijf kloppen:
+**Mijlpaal 1 aftekenen.** Met dertig leerlingen lukt niet iedereen in acht minuten. Teken de rest af aan het begin van Q4.2. Teken af als alle vijf kloppen:
 
 1. Er is een stelling gekozen, met voor of tegen.
 2. Het aantal invalshoeken klopt (havo drie, vwo vier), elk is maatschappij, recht, privacy of cultuur.
@@ -164,7 +154,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 - **Havo:** drie invalshoeken, de drie vragen bij een gegeven voorbeeld (opdracht 2), een stelling kiezen en de eerste bewering schrijven.
 - **Vwo:** vier invalshoeken, en bij opdracht 5 kritiek op het model en een onderzoeksplan met doel, meting en vergelijking (Q3.2).
-- **Sneller klaar:** opdracht 4 alvast beginnen, of opdracht 5.
+- **Sneller klaar:** opdracht 5.
 - **Meer steun nodig:** opdracht 3 met zinsbeginnen: "Ik vind dat … omdat …", "Dit raakt … want …".
 
 ## Misconcepties
@@ -182,7 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad uit bij slide 4.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst om mijlpaal 1 af te tekenen.
 - Slide 5 (de hitlijst) is interactief en dient doel 2: bedien hem in het venster dat de klas ziet. Dezelfde wereld geeft altijd hetzelfde beeld. Slide 10 (de lus) bedien je met klikken; slide 15 (de route van de eindopdracht) staat stil.
 - Geen computer nodig.

@@ -88,6 +88,8 @@ Wat telt als feit of mening: "Een nummer krijgt per stream weinig" is een beweri
 
 **b.** (I) Voorbeeld: doel: onderzoeken of tellers de keuze van luisteraars veranderen. Meting: hoeveel luisteraars het populairste nummer krijgt, en welk nummer dat is. Vergelijking: twee groepen luisteraars die willekeurig worden ingedeeld, de ene met zichtbare tellers en de andere zonder, met dezelfde nummers. Controle: vraag of de groepen willekeurig zijn ingedeeld (Q3.2) en wat de uitkomst niet bewijst (het was een groep van een bepaalde leeftijd).
 
+**c.** (I) Elke regel die de lus doorbreekt, met iemand die verliest. Voorbeeld: nieuwe nummers staan een week bovenaan, ook zonder luisteraars. Dan verliezen de populaire nummers hun plek, en de luisteraar die snel wil vinden wat anderen goed vinden, moet verder zoeken. Ook goed: de tellers verbergen; dan zie je niet meer wat anderen kiezen.
+
 ## Het exit-ticket
 
 1. (T1) Doel 1. Maken: een nummer in een uur, een beeld uit een tekstregel, een eigen level. Verspreiden: streaming, een app store, een portfolio. Kiezen: een hitlijst, een aanbeveling, "nieuw voor jou". Elke goede indeling is goed. Veelgemaakte fout: een voorbeeld bij de verkeerde plek, vooral "het nummer staat online" (verspreiden) bij maken, of een aanbeveling bij verspreiden.
