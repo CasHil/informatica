@@ -356,7 +356,7 @@ Heeft minder dan 80% het goed, doe dan 1c samen op het bord, regel voor regel, e
 - Havo: 2, 3 en 4
 - Vwo: 4, 5 en 7
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -368,7 +368,7 @@ Klaar? Havo: 7. Thuis havo: 4 afmaken en 6. Thuis vwo: 5 en 7 afmaken en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo: opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo: opdracht 7).
 Na de eerste twee minuten ga ik naar wie controle 5 of 6 fout had: samen doen we opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 en 4b zijn op de computer.
 Veel gezien: de dubbele punt vergeten, = typen waar == moet, else laten inspringen, int() vergeten bij de invoer.
@@ -420,5 +420,5 @@ layout: end
 Volgende les: elif, and en or
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.6. Met if en else kiest je programma uit twee wegen. Een bioscoop heeft een kinderkaartje, een jongerenkaartje en een gewoon kaartje. Dat zijn er drie. Hoe doe je dat?
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.6. Met if en else kiest je programma uit twee wegen. Een bioscoop heeft een kinderkaartje, een jongerenkaartje en een gewoon kaartje. Dat zijn er drie. Hoe doe je dat?
 -->

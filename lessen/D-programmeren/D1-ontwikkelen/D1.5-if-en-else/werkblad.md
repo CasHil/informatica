@@ -182,6 +182,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 2.** Bij b en c: is de uitkomst van `input()` een getal of tekst?
 - **Opdracht 5, hint 3.** Bij e: stopt het programma bij d? Hoe merk je dan dat er iets fout is?
 - **Opdracht 6, hint 1.** Wanneer moet het bedrag veranderen? Dat wordt je voorwaarde.
-- **Opdracht 6, hint 2.** In het blok staat `bedrag = bedrag - 5`.
+- **Opdracht 6, hint 2.** In het blok verander je het vakje `bedrag`. Reken rechts met wat er nu in zit.
 - **Opdracht 7, hint 1.** Vraag twee getallen met `int()`, zoals in opdracht 3.
 - **Opdracht 7, hint 2.** De voorwaarde vergelijkt het eerste getal met het tweede.
