@@ -1,4 +1,4 @@
-# Lesplan E1.6: Hoe komt een bericht aan? Pakketjes en lagen
+# Lesplan E1.6: Hoe een bericht over internet reist
 
 "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta." De zin gaat in vier strookjes van hand tot hand door een netwerk van leerlingen, en komt er als een puzzel uit. In de tweede ronde bedenkt elk groepje zelf wat er op de buitenkant moet staan, terwijl jij stiekem een strookje weghaalt. Zo komen de leerlingen uit bij pakketjes met een nummer, een ontvanger en een afzender.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.5 Van broncode naar machinecode |
-| **Volgende les** | E1.7 Het internet: adressen, namen en routes |
+| **Vorige les** | E1.5 Van Python-code naar machinecode |
+| **Volgende les** | E1.7 Adressen, namen en routes op internet |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), het besturingssysteem als software in de logische laag (E1.4), een lijst met genummerde onderdelen waarin je ziet dat er één mist (algemene kennis, geen les) |
 
 E1.1 zei al dat er andere indelingen in lagen bestaan; vandaag komen de vier netwerklagen: toepassing, transport, internet, verbinding. Leg ze naast de drie lagen van E1.1, maar meng ze niet. E1.7 bouwt verder op het pakketje met buitenkant en het woord router. Echte adressen, DNS en HTTP komen nog niet voor.
@@ -86,13 +86,7 @@ Zeg tot slide 6 niets over pakketjes, routers of lagen. Help met: "Hoe wist Yara
 
 **Slide 12, 3 minuten.** Yara heeft de pakketjes 4, 2 en 1. Vraag voor klik 1: "Wat zou jij eerst doen?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik heb 4, 2 en 1. Hoe ze aankwamen, zegt niets over de volgorde. Ik leg ze eerst op nummer." |
-| 2 | "Vakje 3 is leeg: stuk 3 mist. Ik ga nog niet lezen, want dan klopt de zin niet." |
-| 3 | "Ik stuur Sam: stuur stuk 3 opnieuw. Alleen dat ene stuk." |
-| 4 | "Stuk 3 is er. Alle vier de vakjes zijn vol." |
-| 5 | "Pas nu lees ik van 1 tot en met 4: Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 5: "Ordenen, een gat zien en opnieuw vragen. Welke laag doet die klus?"
 
@@ -130,17 +124,17 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig.
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 3 en 4 (wie een controlevraag miste: ook opdracht 2). De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig. Huiswerk is ongeveer 8 minuten (havo, opdracht 5) of 14 minuten (vwo, opdracht 5 en 6).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke laag is dit? | samen, 5 en 6 in de les | samen |
-| 2 | Zet de zin weer in elkaar | in de les | in de les |
+| 2 | Zet de zin weer in elkaar | in de les | overslaan |
 | 3 | De kabel valt uit | in de les | in de les |
 | 4 | Kleine of grote pakketjes? | extra | in de les |
 | 5 | Knip zelf een zin in stukken | huiswerk | huiswerk |
 | 6 | Bevestigingen | overslaan | huiswerk |
-| 7 | Vijf en zeven lagen | extra | extra |
+| 7 | Lagen en een lastig stuk | extra | extra |
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou situatie 5 en 6. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
@@ -150,7 +144,7 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou situatie 5 en 6. Vraag tijde
 
 1. Waarom heeft een pakketje een buitenkant? (doel 1)
 2. Stuk 2 van 5 mist. Wat doet de ontvanger? (doel 2)
-3. Noem de vier netwerklagen en één klus. (doel 3)
+3. Noem de vier netwerklagen en hun klus. (doel 3)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of doorlezen … %. Heeft minder dan 80% vraag 2 goed, vraag dan bij de start van E1.7: "Een stuk mist. Wat vraagt de ontvanger opnieuw?"
@@ -161,7 +155,7 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 
 - **Havo:** de buitenkant, het opnieuw vragen en de vier lagen herkennen (opdracht 1 tot en met 3).
 - **Vwo:** in opdracht 4 rekenen aan kleine tegen grote pakketjes; in opdracht 6 zien dat het stuknummer ook een dubbel pakketje herkent.
-- **Sneller klaar:** opdracht 4 (havo) of 7.
+- **Sneller klaar:** opdracht 4 (havo) of 7. Bij 7b en 7c zoekt de klas uit waarom "van 4" nodig is.
 - **Meer steun nodig:** leg bij opdracht 2 eerst alleen de stukken op nummer.
 
 ## Misconcepties
@@ -179,9 +173,9 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 16: het verklapt de uitkomst van het spel.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee.
+- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. De tekening staat in [figuren/netwerk.svg](figuren/netwerk.svg); print hem op A3. Bij minder dan zeven leerlingen doen tussenstations er twee. Blijven er leerlingen over, laat ze meekijken en tellen welke strookjes zoekraken.
 - Twee sets van vier strookjes ("Yara, kom vanavond", "om zeven uur", "eten bij mij", "ik kook pasta") en losse strookjes om op te schrijven.
 - Op slide 8, 10, 12 en 13 klik je per stap; terugklikken werkt ook.
 - Bron: R. Braden (1989), RFC 1122, sectie 1.1.3, https://www.rfc-editor.org/rfc/rfc1122 (geraadpleegd 8 december 2026). In sommige Nederlandse leermiddelen heet de laag verbinding "netwerktoegang". De vijf lagen van TCP/IP en de zeven van OSI komen uit de SLO-handreiking, subdomein E1.
