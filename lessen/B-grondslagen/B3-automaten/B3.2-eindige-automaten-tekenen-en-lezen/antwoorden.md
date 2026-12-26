@@ -77,6 +77,8 @@ Andere indelingen zijn goed zolang de overgangen kloppen: de tekening heeft een 
 
 Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon klaar; wisselgeld zit niet in het model.
 
+**f.** (I) Een toestand "klaar, 10 terug". Alleen de pijl uit 20 met munt 20 gaat nu daarheen. De nieuwe toestand heeft een lus met 10, 20.
+
 ## Opdracht 5
 
 **a.** (T1) 5 keer 3 is 15 overgangen.

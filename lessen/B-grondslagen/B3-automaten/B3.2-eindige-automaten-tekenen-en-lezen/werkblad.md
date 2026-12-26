@@ -80,6 +80,8 @@ Bij beide tekeningen hoort een spelfiguur met de symbolen raak en genees, en dri
 
 Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **klaar**, en dan blijft hij klaar, wat je er ook in gooit. Je hebt vier toestanden: **0** (begin), **10**, **20** en **klaar**. De invoer is **10** of **20**.
 
+Let op: 10 is hier de naam van een toestand (er zit 10 cent in) en ook een invoer (je gooit 10 cent in). Na 10 en nog eens 10 zit er 20 in.
+
 **a.** Hoeveel overgangen moet je tekening hebben? ........
 
 **b.** Vul de tabel in.
@@ -97,11 +99,15 @@ Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **
 
 **e.** Schrijf alle rijen van twee munten op waarna de automaat klaar is. ..................
 
+**f.** Klaar? Bij 40 cent geeft de automaat 10 cent terug. Welke toestand komt erbij, en welke pijl verandert?
+
+..................................................................................
+
 ## Opdracht 5: tel de overgangen
 
 **a.** Een automaat heeft vijf toestanden en de symbolen a, b en c. Hoeveel overgangen moet hij hebben? ..................
 
-**b.** Een pijl heeft het label "a, c". Hoeveel overgangen dekt die ene pijl? ..................
+**b.** Een pijl heeft het label "a, c". Voor hoeveel overgangen staat die ene pijl? ..................
 
 **c.** Een bouwer wil uit elke cirkel per symbool precies één pijl. Leg in één zin uit waarom dat handig is.
 

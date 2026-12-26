@@ -19,7 +19,7 @@ Hoe teken je een draaihek zo dat iemand anders meteen snapt hoe het werkt? Tweet
 Aan het eind van de les kan de leerling:
 
 1. een overgangstabel **omzetten** in een tekening met cirkels, pijlen met labels en een beginpijl (toepassen). Je laat het zien door de lamp uit de tabel te tekenen.
-2. met de vinger een rij invoer **volgen** over een tekening en de toestand na de invoer **noemen** (toepassen). Je laat het zien door na elke invoer de toestand te zeggen.
+2. met de vinger een rij invoer **volgen** over een tekening en **zeggen** in welke toestand je uitkomt (toepassen). Je laat het zien door na elke invoer de toestand te zeggen.
 3. in een tekening **aanwijzen** welke overgang ontbreekt of dubbel is (toepassen). Je laat het zien door per toestand de symbolen op de pijlen te tellen.
 
 Waarom het ertoe doet: een tekening zie je in één blik, een tabel moet je lezen. Wie eerst tekent, ziet een ontbrekende pijl voordat de fout in een apparaat zit. De doelen komen op slide 6, na de ontdekking van de tekening.
@@ -36,7 +36,7 @@ Waarom het ertoe doet: een tekening zie je in één blik, een tabel moet je leze
 | 0:24 | Uitleg en controle 4 | 11, 12, 13 | Laat de kluis vastlopen, dan de regel; wisbordvraag | Voorspelt, telt per cirkel |
 | 0:30 | Begeleide inoefening | 14 | De lamp tekenen: ik, wij, jij | Werkblad opdracht 1 |
 | 0:36 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
-| 0:47 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult het briefje in |
+| 0:46 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het tekenen op slide 7: 6 minuten, waarin de klas vanaf klik 3 de pijl meezegt.
 
@@ -51,12 +51,14 @@ Het langste stuk uitleg achter elkaar is het tekenen op slide 7: 6 minuten, waar
 - Vraag erbij: "In welke toestand begin je? Wat is de invoer?" Zo komen de woorden toestand en invoer terug.
 - Mondeling, uit B1.9 (de les over grafen): "Hoe heten de punten en de lijnen van een graaf?" Knopen en kanten. Wacht drie seconden en kies een leerling met een naamstokje.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | Een tabel kan een tekening zijn: cirkel, pijl, label en een beginpijl | Geen eindtoestanden (B3.3) |
-| 1 | 7 | Elk vakje van de tabel is één pijl; een lus; één pijl met meer symbolen | Geen geaccepteerde woorden |
+| 1 | 7 | Elk vakje van de tabel is één overgang; een lus; één pijl met meer symbolen | Geen geaccepteerde woorden |
 | 2 | 9 | Lezen: vinger op de begintoestand, dan de pijl met het volgende symbool | Geen ja of nee aan het eind |
 | 3 | 11, 12 | Compleet: per toestand per symbool precies één pijl | Geen niet-deterministische automaten |
 
@@ -86,7 +88,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 2 | Hek: duw, munt, munt, duw. Welke toestand? | A (dicht) | voorkennis | Lees de tabel samen nog eens |
 | 2 | 8 | Half geeft bij A weer half. Wat teken je? | C (een lus bij half met A) | 1 | Teken samen nog één vakje (open bij A) |
 | 2b | 8 | Een pijl van de ene cirkel naar een andere cirkel. Is dat een lus? (ja of nee) | Nee | 1 | Herhaal: een lus begint en eindigt bij dezelfde cirkel |
-| 2c | 8 | Is een cirkel een overgang? (ja of nee) | Nee | 1 | Herhaal: een overgang is een pijl, één vakje van de tabel |
+| 2c | 8 | Is een cirkel een overgang? (ja of nee) | Nee | 1 | Herhaal: een overgang is één vakje van de tabel; je tekent hem als pijl. Op één pijl kunnen twee overgangen staan |
 | 3 | 10 | Lamp uit; kort, lang, kort, kort | B (fel) | 2 | Nog één rij, met de vinger op het scherm |
 | 3b | 10 | De cirkel die het meest links staat. Is dat de begintoestand? (ja of nee) | Nee | 2 | Herhaal: de pijl van nergens wijst de begintoestand aan, niet de plek |
 | 4 | 13 | Wat klopt er niet aan deze spelfiguur? | D (dood mist een pijl voor genees) | 3 | Tel samen per cirkel, eerst bij dood |
@@ -111,7 +113,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders de lamp klassikaal af. Geen computer nodig. Wie klaar is, maakt opdracht 5 en 6.
+**Slide 15, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders de lamp klassikaal af. Geen computer nodig. Wie klaar is, maakt opdracht 5 en 6.
 
 Op de slide staat:
 
@@ -136,7 +138,7 @@ Huiswerk: vwo ongeveer 10 minuten (opdracht 2 en 5), havo geen. Wie bij moment 3
 
 **Slide 16, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
 
-1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik doet niets. De lamp begint uit. (doel 1; goed: twee cirkels, uit met de beginpijl en aan; een pijl met knop heen en een pijl met knop terug; bij beide cirkels een lus met tik)
+1. Een lamp heeft een knop. Een druk op de knop wisselt tussen uit en aan. Tik je tegen de lamp, dan gebeurt er niets. De lamp begint uit. Teken de automaat met de invoer knop en tik. (doel 1; goed: twee cirkels, uit met de beginpijl en aan; een pijl met knop heen en een pijl met knop terug; bij beide cirkels een lus met tik)
 2. Hoeveel overgangen heeft een automaat met vier toestanden en drie symbolen? (doel 3: 12)
 3. Hoe weet je waar een automaat begint? (doel 1: de pijl van nergens)
 
