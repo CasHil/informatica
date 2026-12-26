@@ -10,9 +10,9 @@ Je hebt een liniaal en een potlood nodig. Bij opdracht 3 mag je een rekenmachine
 
 ## Opdracht 1: valt het op of moet je zoeken?
 
-Vul de tabel in. Schrijf in de laatste kolom welk kenmerk de reden is.
+Vul de tabel in. Schrijf in de laatste kolom welk kenmerk anders is, of waarom je moet zoeken.
 
-| zoektaak | valt op of zoeken? | kenmerk |
+| zoektaak | valt op of zoeken? | kenmerk of reden |
 | --- | --- | --- |
 | Eén rode knop tussen zes grijze knoppen | | |
 | Eén grote knop tussen zes kleine knoppen | | |
@@ -25,11 +25,13 @@ Vul de tabel in. Schrijf in de laatste kolom welk kenmerk de reden is.
 
 Steek je duim uit op armlengte en doe één oog dicht. Je duim is ongeveer **2 graden** breed. Alleen binnen die 2 graden zie je scherp.
 
-**a.** Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Hoe vaak past je scherpe plekje naast elkaar in die breedte?
+Een graad is hier een maat voor een hoek, gezien vanuit je oog.
 
-...............................................................................................
+**a.** Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Reken uit hoeveel plekjes van 2 cm naast elkaar in die breedte passen.
 
-**b.** Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf het op in één zin.
+............ plekjes
+
+**b.** Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf een breuk op.
 
 ...............................................................................................
 
@@ -55,6 +57,8 @@ De breedte van het scherpe plekje op afstand a is 2 · a · tan(1°).
 
 ## Opdracht 4: een formulier verbeteren
 
+> **Groeperen.** Je brein ziet als één groep wat dicht bij elkaar staat (nabijheid) of op elkaar lijkt (gelijkheid).
+
 Een formulier heeft twee velden onder elkaar, met elk een label erboven. Dit zijn de afstanden:
 
 | van | naar | afstand |
@@ -71,9 +75,15 @@ Een formulier heeft twee velden onder elkaar, met elk een label erboven. Dit zij
 
 ...............................................................................................
 
-**c.** Teken het formulier met je nieuwe afstanden. Welke wet gebruik je: nabijheid of gelijkheid?
+**c.** Teken het formulier met je nieuwe afstanden. Schrijf eronder wat je gebruikt: nabijheid of gelijkheid.
 
-**d.** (vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welke velden bij elkaar horen?
+
+
+
+
+...............................................................................................
+
+**d.** (vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welk label bij welk veld hoort?
 
 ...............................................................................................
 
@@ -83,7 +93,7 @@ Een formulier heeft twee velden onder elkaar, met elk een label erboven. Dit zij
 
 ## Opdracht 5: een aanmeldscherm (havo)
 
-Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alle tekst is 20 punten, grijs, op een witte achtergrond.
+Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alles is grijze tekst van 20 punten op wit, behalve de banner.
 
 | element | opvallende eigenschap |
 | --- | --- |
@@ -103,13 +113,15 @@ Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alle tekst is 20 pun
 
 **c.** Bedenk twee veranderingen waardoor bezoekers sneller inloggen. Schrijf bij elke verandering welk kenmerk je gebruikt.
 
-...............................................................................................
+1. .............................................................................................
+
+2. .............................................................................................
 
 ## Opdracht 6: als alles opvalt (vwo)
 
 Een webshop maakt vijf elementen op de pagina geel: de knop, de korting, de titel, de prijs en de nieuwsbrief.
 
-**a.** Wat ziet de bezoeker volgens het model? Leg het uit met het begrip opvallen.
+**a.** Wat valt de bezoeker nu op? Leg het uit met het woord opvallen.
 
 ...............................................................................................
 
@@ -131,7 +143,7 @@ Een webshop maakt vijf elementen op de pagina geel: de knop, de korting, de tite
 
 ## Opdracht 7: je eigen app (extra)
 
-**a.** Kies een scherm uit een app die je vaak gebruikt. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 bij de elementen, en schrijf bij elk nummer het kenmerk.
+**a.** Kies een scherm uit een app die je vaak gebruikt en teken het na. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 erbij, met bij elk nummer het kenmerk.
 
 **b.** Laat je buur het scherm drie seconden zien. Wat weet je buur nog?
 
@@ -154,8 +166,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Teken de schermbreedte als een streep. Hoe breed is één plekje daarop?
 - **Opdracht 2, hint 2.** Bij c: wat doen je ogen terwijl je leest? Kijk terug naar de twee woorden in de vraag.
 - **Opdracht 3, hint 1.** Zet je rekenmachine op graden. Vul voor a de afstand in centimeters in.
-- **Opdracht 3, hint 2.** Deel voor b en c eerst uit wat je nodig hebt: welke breedte past in welke?
-- **Opdracht 4, hint 1.** Kijk naar één label en meet de afstand naar boven en naar beneden.
+- **Opdracht 3, hint 2.** Welke breedte past in welke? Reken bij c eerst het plekje op 30 cm uit.
+- **Opdracht 4, hint 1.** Teken het formulier uit de tabel. Kijk per label wat erboven en eronder staat, en hoe ver.
 - **Opdracht 4, hint 2.** Kijk bij c naar je drie getallen. Welke twee dingen staan nu het dichtst bij elkaar?
 - **Opdracht 5, hint 1.** Kijk in de tabel welk element iets heeft wat de andere niet hebben.
 - **Opdracht 5, hint 2.** Denk bij c aan de vier kenmerken in het kader bovenaan.

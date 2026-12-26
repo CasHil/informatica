@@ -74,7 +74,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst waar je het eerst kijkt. Klik daarna op **Start**.",
+        "vraag": "Voorspel waar je het eerst kijkt. Klik daarna op **Start**.",
         "antwoord": "Stip 1 staat op de knop. Geel komt verder nergens op de pagina voor, dus de knop valt op."
       },
       {
@@ -109,7 +109,7 @@
         "antwoord": "Zonder verschil in afstand zie je geen groepen. Bij stap 1 staan de stippen in een rij dicht bij elkaar en is er veel ruimte tussen de rijen, dus je ziet 4 rijen."
       },
       {
-        "vraag": "Ga naar stap 2. Er is geen stip van plek in het raster gewisseld. Waarom zie je nu kolommen?",
+        "vraag": "Ga naar stap 2. Elke stip heeft nog zijn eigen plek in het raster. Waarom zie je nu kolommen?",
         "antwoord": "Alleen de afstanden zijn veranderd: nu staan de stippen boven elkaar dicht bij elkaar en is er ruimte tussen de kolommen. Je ziet 6 kolommen. Dat is nabijheid."
       },
       {

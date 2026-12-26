@@ -18,7 +18,7 @@ const { smal, W } = usePodium(800, 300)
 const punten = computed(() => smal.value
   ? [{ x: 217, y: 251 }, { x: 130, y: 63 }, { x: 229, y: 115 }, { x: 92, y: 152 }, { x: 289, y: 199 }]
   : [
-    { x: 410, y: 241 }, // knop
+    { x: 384, y: 241 }, // knop
     { x: 350, y: 80 },  // titel
     { x: 350, y: 134 }, // prijs
     { x: 190, y: 180 }, // foto
@@ -29,10 +29,10 @@ const gedachten = [
   '',
   'Geel valt op: de enige knop met die kleur.',
   'Het grootste woord op de pagina.',
-  'Dik gedrukt, vlak onder de titel.',
+  'Dikgedrukt, vlak onder de titel.',
   'Een groot vlak met een vorm erin.',
   'Klein, maar het staat bij de knop.',
-  'Daar kijkt niemand naar: het kleine lettertje en het menu.',
+  'Daar kijkt bijna niemand naar: het kleine lettertje en het menu.',
 ]
 const lijn = computed(() => punten.value.slice(0, Math.min(k.value, 5)).map(p => `${p.x},${p.y}`).join(' '))
 </script>

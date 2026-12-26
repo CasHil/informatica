@@ -84,7 +84,7 @@ Tel hardop de seconden en zet per ronde de tijd op het bord. Ronde 1 tot en met 
 
 **Slides 8 tot 10, 6 minuten.**
 
-1. Slide 8: doe de duimtest voor, één oog dicht. Alleen achter je duim zie je scherp (de fovea).
+1. Slide 8: doe de duimtest voor, één oog dicht. Scherp is alleen een plekje zo breed als je duim (de fovea).
 2. Slide 9: beweeg de muis over de pagina en vraag: "Kun je de prijs lezen als je naar de knop kijkt?" Klik dan op **Speel blik af**: vijf sprongen met korte stilstanden. Een fixatie duurt 0,2 tot 0,3 seconde, dus drie à vier per seconde.
 3. Slide 10: moment 3.
 
@@ -121,7 +121,7 @@ Wat een fout antwoord betekent:
 - Moment 5, Ja: de leerling verwart een losse meting (de werkelijkheid zelf) met een model waarmee je voorspelt.
 - Moment 6, alleen "kleuren toevoegen": vraag welk ene element de kleur krijgt.
 
-**Slide 16, 3 minuten.** De pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje. Loopt een tweetal vast, help dan met een vraag ("Wat moet de bezoeker als eerste zien?", "Welke twee dingen horen bij elkaar?"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen.
+**Slide 16, 3 minuten.** Op de pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje, met bij elke verandering waarom. De klas zag de goede pagina net, dus het waarom telt. Loopt een tweetal vast, help dan met een vraag ("Wat moet de bezoeker als eerste zien?", "Welke twee dingen horen bij elkaar?"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen.
 
 ## Zelfstandig werken
 
@@ -148,7 +148,7 @@ Wie bij moment 3, 4 of 6 fout had, doet opdracht 2 eerst met jou. Vraag tijdens 
 1. Waarom zie je maar een klein stuk scherp, en waarom springt je blik? (doel 1)
 2. Vier grijze knoppen, één moet opvallen. Wat doe je? (doel 2)
 3. Waaraan zie je dat een label bij een veld hoort? (doel 3)
-4. Welk model is het oog, en welk model is opvallen? (de woorden van slide 14)
+4. Welk soort model hoort bij het oog? En bij opvallen? (de woorden van slide 14)
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 2 goed, begin O1.2 dan met één extra voorbeeld van opvallen.
 
