@@ -14,7 +14,7 @@
         "uitleg": "De kleinste hoeveelheid informatie in een computer: een 0 of een 1. Een getal dat hoogstens 31 kan zijn, heeft 5 bits nodig."
       }
     ],
-    "intro": "Dit plaatje van 24 bij 12 pixels kost 288 bits. Run-length schrijft elke rij op als stukken: hoeveel pixels wit, dan hoeveel zwart, dan weer wit, enzovoort. Klik op **Volgende** om de rijen om te zetten.",
+    "intro": "Kun je een plaatje opschrijven met minder dan 288 bits? Run-length schrijft elke rij op als stukken wit en zwart. Klik op **Start** om de rijen om te zetten.",
     "stappen": 4,
     "onderschriften": [
       "Een plaatje van 24 bij 12 pixels. Elke pixel is 1 bit, dus samen 288 bits. Rechts komen straks de getallen per rij.",
@@ -63,7 +63,7 @@
         "uitleg": "Een 0 of een 1. Een zwart-wit pixel is 1 bit, een getal van 0 tot en met 31 is 5 bits."
       }
     ],
-    "intro": "Drie zwart-witplaatjes (A, B en C) van 24 bij 12 pixels kosten elk 288 bits. Voorspel eerst welk plaatje met run-length het meest kleiner wordt, en welk het minst. Klik dan op **Volgende**.",
+    "intro": "Wordt elk plaatje kleiner met run-length? Je ziet drie plaatjes van 288 bits. Voorspel eerst en klik dan op **Start**.",
     "stappen": 1,
     "onderschriften": [
       "Drie plaatjes: A heeft één groot vlak, B is een dambord en C is een huis. Alle drie zijn 288 bits. Onder elk plaatje staat de nog verborgen grootte na run-length.",
@@ -71,7 +71,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel welk plaatje het meest wint en welk het minst. Klik daarna op **Volgende**.",
+        "vraag": "Voorspel welk plaatje het meest wint en welk het minst. Klik daarna op **Start**.",
         "antwoord": "A (het vlak) wint het meest: 140 bits. C (het huis) kost 195 bits. B (het dambord) kost 1470 bits en wordt groter."
       },
       {
@@ -100,7 +100,7 @@
         "uitleg": "Een afspraak over welke bits bij welk ding horen, bijvoorbeeld 00 voor zon."
       }
     ],
-    "intro": "Elk uur van een weerbericht is zon (Z), wolk (W), regen (R) of storm (S). Met 2 bits heb je precies vier codes: 00, 01, 10 en 11, voor elk uur evenveel bits. Klik op **Volgende** om de codes te zien.",
+    "intro": "Kan dit weerbericht korter dan met 2 bits per uur? Z is zon, W wolk, R regen en S storm. Klik op **Start** om de codes te zien.",
     "stappen": 1,
     "onderschriften": [
       "Een weerbericht van 24 uur. Elk vakje is één uur: Z, W, R of S. De codes zijn nog verborgen.",
@@ -136,7 +136,7 @@
         "uitleg": "Een 0 of een 1. In de boom betekent 0 naar links en 1 naar rechts."
       }
     ],
-    "intro": "In een **codeboom** begin je bovenaan en volg je voor elke bit een tak: 0 is links, 1 is rechts. Bij een blad schrijf je het weer op en begin je weer bovenaan. Klik op **Volgende** om bit voor bit te lezen.",
+    "intro": "Hoe lees je codes die niet even lang zijn? Elke bit is een tak: 0 is links, 1 is rechts. Klik op **Start** en lees bit voor bit.",
     "stappen": 10,
     "stappenMax": 12,
     "onderschriften": [
@@ -200,7 +200,7 @@
         "uitleg": "Een 0 of een 1. Een code bestaat uit een of meer bits."
       }
     ],
-    "intro": "Hier krijgt het weer dat vaak voorkomt een kortere code: zon 0, wolk 10, regen 110 en storm 111. Met vaste codes van 2 bits kost dit bericht 48 bits. Klik op **Volgende** om de codes onder elk uur te zien.",
+    "intro": "Wat levert een korte code voor zon op? Zon is 0, wolk 10, regen 110 en storm 111. Klik op **Start** om de codes onder elk uur te zien.",
     "props": {
       "modus": "boom",
       "at": 1
@@ -260,7 +260,7 @@
         "uitleg": "Stukken van gelijke pixels bewaren als één getal in plaats van elke pixel apart. Hier kost een stuk 13 bits: de grijswaarde (8 bits) en de lengte van het stuk (5 bits)."
       }
     ],
-    "intro": "Links staat een grijs plaatje van 24 bij 12 pixels (2304 bits), rechts hetzelfde plaatje afgerond. Na afronden zijn meer buurpixels gelijk, zodat run-length ze kan samenvoegen. Kies een stapgrootte en kijk onderaan naar het aantal stukken en bits.",
+    "intro": "Wat verlies je als je grijstinten afrondt? Links staat het origineel, rechts de afgeronde versie. Kies een stapgrootte en kijk naar het aantal bits.",
     "opdrachten": [
       {
         "vraag": "Kijk naar het plaatje zonder afronden. Hoeveel bits kost het na run-length, vergeleken met de 2304 van het origineel?",

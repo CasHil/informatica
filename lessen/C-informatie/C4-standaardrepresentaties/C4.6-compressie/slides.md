@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresent
 layout: cover
 ---
 
-# Kleiner maken
+# Compressie: bestanden kleiner maken
 
-Compressie: een bestand kleiner maken
+Hoe past een liedje van 40 MB in 4 MB?
 
 <!--
 Les C4.6. Vorige les: geluid (C4.5). Volgende les: tabellen en verbanden (C5.1).
@@ -23,7 +23,7 @@ clicks: 1
 
 # Hoeveel bits heeft een plaatje van 24 bij 12?
 
-Zwart-wit, één bit per pixel. Schrijf de letter op je wisbordje.
+Zwart-wit, één bit per pixel.
 
 <Keuze :opties="['36', '288', '144', '24']" :goed="1" />
 
@@ -37,15 +37,15 @@ Zeg: dit getal, 288, onthoudt iedereen. Zo meteen proberen we eronder te komen.
 
 ---
 
-# Dicteer dit plaatje. Elk getal dat je zegt, kost tijd.
+# Dicteer dit plaatje aan je buur
 
 <RunBeeld />
 
-Je partner tekent het na. Zeg zo min mogelijk getallen.
+Je buur kijkt niet en tekent. Zeg zo min mogelijk getallen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Het plaatje is gesorteerd op rij: rij 1 staat bovenaan. Ik zeg nog niets over run-length.
-Tweetallen, drie minuten. Eén dicteert, de ander tekent op kladpapier (24 bij 12 hokjes, de rijen alvast getekend). Wissel na anderhalve minuut niet: één ronde is genoeg.
+Tweetallen, drie minuten. Wie tekent, zit met de rug naar het scherm. Eén dicteert, de ander tekent op kladpapier (24 bij 12 hokjes, de rijen alvast getekend). Wissel na anderhalve minuut niet: één ronde is genoeg.
 Wat ik verwacht: "rij 1 leeg" en "rij 2: 11 wit, 2 zwart, 11 wit". Sommigen noemen elke pixel (te duur). Loop rond en turf hoeveel getallen ze zeggen.
 Vragen die helpen: "Wat zeg je bij een lege rij?" "Hoe weet je partner dat het eerste getal wit is?"
 Spreek af: elke rij begint met wit. Begint de rij met zwart, dan is het eerste getal 0.
@@ -75,7 +75,7 @@ build: words
 
 # Tel <Marker>stukken</Marker> in plaats van pixels
 
-Dit heet run-length encoding: de lengte van elk stuk opschrijven
+Dit heet run-length: je schrijft op hoe lang elk stuk is
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking krijgt een naam: run-length encoding. Een "run" is een stuk gelijke pixels achter elkaar, "length" is de lengte ervan. Je bewaart de lengtes in plaats van de pixels.
@@ -91,9 +91,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: pixelrijen en stukken
-- Lezen: een bericht met de boom
-- Uitleggen: wanneer verlies mag
+- Rijen pixels en stukken omzetten
+- Een bericht lezen met een codeboom
+- Uitleggen wanneer verlies mag
 
 </Stagger>
 
@@ -171,7 +171,7 @@ clicks: 1
 
 <Bericht modus="vast" />
 
-Nu 2 bits per uur. Zon komt het vaakst.
+Nu 2 bits per uur. Bedenk met je buur kortere codes.
 
 <!--
 ONTDEKKEN deel 2 en UITLEG stap 2 (0:19 tot 0:21). Eén idee: een code mag korter zijn voor wat vaak komt.
@@ -258,11 +258,11 @@ Minder dan 80% goed: samen de bits van wolk uitrekenen (6 keer 2 is 12) en de kl
 
 ---
 
-# Rond af en het plaatje wordt kleiner
+# Wat doet afronden met de grootte?
 
 <GrijsBeeld />
 
-Afronden en dan weggooien heet compressie met verlies. Bij compressie zonder verlies krijg je het origineel precies terug.
+Afronden is compressie met verlies. Zonder verlies krijg je alles terug.
 
 <!--
 UITLEG stap 3 (0:29 tot 0:32). Eén idee: je mag informatie weggooien die je nauwelijks mist. Dat heet compressie met verlies (lossy). Run-length en de codeboom waren compressie zonder verlies (lossless): je krijgt precies het origineel terug.
@@ -315,20 +315,16 @@ Minder dan 80% goed: nog drie voorbeelden: een zip met je programmeercode (zonde
 
 - Havo: 2a tot en met 2c, 3a tot en met 3c, 4a
 - Vwo: 3a tot en met 3c, 5a tot en met 5d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6.
-
-</div>
+Thuis havo: 2d, 2e, 4b tot en met 4e. Thuis vwo: 3d, 3e, 4, 5e, 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 7 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, is huiswerk) en klaar (opdracht 6, als de computer er staat).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (opdracht 6, als de computer er staat). Wie opdracht 1 lastig vond, begint met 1d.
 Wie bij controle 3, 5 of 7 fout had, werkt eerst met mij aan opdracht 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Havo: opdracht 2a tot en met 2c (3 min), 3a tot en met 3c (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a tot en met 3c (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2d, 2e en 4b tot en met 4e, vwo 3d, 3e, 4, 5e en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
@@ -357,7 +353,7 @@ layout: end
 
 # Hoe vind je iets in veel gegevens?
 
-Volgende unit: tabellen en verbanden
+Volgende les: tabellen en hun verbanden
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op C5.1. We hebben beeld en geluid in bits gezet en kleiner gemaakt. Een heleboel gegevens bewaar je ook in tabellen. Hoe zoek je daar snel precies uit wat je nodig hebt? Dat is de volgende unit.
