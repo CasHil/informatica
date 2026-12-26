@@ -122,7 +122,7 @@
       },
       {
         "vraag": "Ga naar stap 2. Tip 2 zegt: gebruik een `for`-lus in plaats van `while`. Sem neemt hem niet over. Wat moet hij erbij schrijven?",
-        "antwoord": "Een reden die de beoordelaar kan lezen: hij weet vooraf niet hoeveel weken het worden, dus is `while` hier de goede keuze."
+        "antwoord": "Een reden die de beoordelaar kan lezen: de lus stopt als het doel gehaald is, niet na een vast aantal rondes. Dat zie je aan `while` meteen."
       },
       {
         "vraag": "Ga naar stap 3. Tip 3 zegt dat een naam verwarrend is. Wat doet Sem?",

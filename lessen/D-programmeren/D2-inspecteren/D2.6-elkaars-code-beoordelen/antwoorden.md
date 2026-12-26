@@ -39,7 +39,7 @@ Veelgemaakte fouten:
 | tip | besluit | waarom |
 | --- | --- | --- |
 | Regel 12: waarom 10? Een constante `MAX_WEKEN`? | overnemen | Sem moest het zelf ook raden. Dit is herschrijven: de tests blijven gelijk |
-| Gebruik een for-lus in plaats van while | niet overnemen | Je weet vooraf niet hoeveel weken het wordt; daarvoor is `while` (D1.7, D1.8). Zonder "wat ik merkte" is deze tip smaak |
+| Gebruik een for-lus in plaats van while | niet overnemen | De lus stopt als het doel gehaald is, niet na een vast aantal rondes; dat zie je aan `while` meteen (D1.7, D1.8). Zonder "wat ik merkte" is deze tip smaak |
 | Regel 3: de naam is verwarrend | navragen | Welke naam, `weken` of `doel`? En wat verwachtte de beoordelaar? |
 
 Als Sem ook de tip bij werkt overneemt (een melding bij 0 euro), is dat een wens: het gedrag verandert. Eerst afspreken wat eruit moet komen, bijvoorbeeld -1, dan de test `assert weken(50, 0) == -1`, dan de verandering. Daarna alle tests: die slagen, want geen test roept `kan(50, 0)` aan. Toch geeft `kan(50, 0)` nu `True`, want -1 is kleiner dan 10. Kijk dus ook waar `weken` gebruikt wordt: voeg `assert kan(50, 0) == False` toe, pas `kan` aan en doe alle tests opnieuw (D2.4).

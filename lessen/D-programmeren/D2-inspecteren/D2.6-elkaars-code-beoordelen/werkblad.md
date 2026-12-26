@@ -51,7 +51,7 @@ Je beoordeelt code op drie **criteria**: punten waarop je let.
 | criterium | de vraag | waar kijk je? |
 | --- | --- | --- |
 | **werkt** | Doet het wat de eisen zeggen, ook bij een rand en bij ongeldige invoer? | Je gebruikt het programma, met de eisen en de eindbalans ernaast (uit het practicum en de les over testen) |
-| **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code: namen, constanten, commentaar, opbouw en dezelfde uitvoer |
+| **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code. Let op duidelijke namen, getallen als constante bovenaan en één zin boven elke functie. Staan eerst de constanten, dan de functies, dan het hoofdprogramma? Staat er iets dubbel? |
 | **getest** | Staan er tests? Welke soorten: gewoon, rand, ongeldig? | Je leest de tests in de code en op de eindbalans (zie de les over testen) |
 
 > **Zo schrijf je een opmerking.** Een bruikbare opmerking heeft drie delen:
@@ -84,12 +84,15 @@ Op de lijst bij de deur staat welk programma jullie samen beoordelen. Schuif doo
 
 | wat | tijd |
 | --- | --- |
-| Werkt: gebruik het programma met twee eisen van de eindbalans, een rand en iets ongeldigs | 3 minuten |
-| Leesbaar: kijk naar namen, constanten, commentaar en opbouw. Staat er iets dubbel? | 3 minuten |
+| Doorschuiven, eisen en eindbalans lezen | 2 minuten |
+| Werkt: probeer één eis, een rand en iets ongeldigs | 2 minuten |
+| Leesbaar: kijk naar namen, constanten, commentaar en opbouw. Staat er iets dubbel? | 2 minuten |
 | Getest: lees de tests in de code en op de eindbalans | 2 minuten |
 | Opschrijven en nalezen: heeft elke tip de drie delen? Staat er minstens één top? Gaat elke zin over de code? | 2 minuten |
 
 Schrijf bij elk criterium een tip, en minstens één top. Vwo: ook een tip over de opbouw (staan constanten, functies en hoofdprogramma in die volgorde?), met je voorstel in code.
+
+Vul het losse formulier in. Je werkblad houd je zelf.
 
 Wij beoordelen het programma van: ............................................................
 
@@ -104,15 +107,15 @@ Beoordeeld door: ............................................................
 
 Hulp, als je vastloopt: "Op regel … merkte ik dat … Misschien …?"
 
-Laat het formulier na tien minuten naast de computer liggen. Ga terug naar je eigen programma.
+Laat het losse formulier na tien minuten naast de computer liggen. Ga terug naar je eigen programma.
 
 ## Opdracht 3: lees de feedback op je eigen programma
 
-Lees eerst het hele formulier dat bij je eigen programma ligt. Leg niets uit aan de beoordelaars: zij schreven op wat zij merkten, en dat is waar, ook als jij het anders bedoelde.
+Lees eerst het hele formulier dat bij je eigen programma ligt. Een tip gaat over de code, niet over jou. Leg niets uit aan de beoordelaars: zij schreven op wat zij merkten, en dat is waar, ook als jij het anders bedoelde.
 
 Kies bij elke tip een besluit: **overnemen**, **niet overnemen** (schrijf de reden op) of **navragen** (schrijf je vraag op).
 
-| tip (kort) | besluit | reden of vraag |
+| tip, met het regelnummer | besluit | reden of vraag |
 | --- | --- | --- |
 | | | |
 | | | |

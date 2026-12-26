@@ -14,7 +14,9 @@ layout: cover
 <!--
 VOORAF. Les D2.6, de laatste les van domein D. Vorige les: herschrijven (D2.5). Volgende les: C1.1.
 Klaarleggen: wisbordjes en stiften, werkblad D2.6 (één per leerling), briefjes voor het exit-ticket, de lijst wie wie beoordeelt bij de deur (1 beoordeelt 3, 2 beoordeelt 4, ...), en de werkbladen van D1.25 met de eindbalans (ingeleverd in D1.25: per tweetal teruggeven).
-Bij binnenkomst: computer aan, eigen practicumprogramma (de versie van D1.25) openen, werkblad van D1.25 met de eindbalans ernaast, scherm omlaag.
+Print de beoordelingstabel van opdracht 2 ook los, één per tweetal. Dat losse formulier blijft bij de makers liggen; de werkbladen houden de leerlingen zelf.
+De versie van D1.25, of de herschreven versie als die er is (D2.5 opdracht 6). Het gedrag is gelijk, dus de eindbalans klopt nog.
+Bij binnenkomst: computer aan, eigen practicumprogramma openen, werkblad van D1.25 met de eindbalans ernaast, scherm omlaag.
 -->
 
 ---
@@ -76,6 +78,7 @@ const stappen = [
 <!--
 ONTDEKKEN (0:03 tot 0:07). Het spaarprogramma van Sem werkt: het print 5 True. Drie klasgenoten schreven er een opmerking bij. Werkblad, Ontdekken a.
 "Jij bent Sem. Na elke opmerking schrijf je op je wisbordje wat je gaat veranderen: een regelnummer, of een streep als je het niet weet." Na elke klik bordjes omhoog, ik turf.
+Wie klaar is: "Er gaat ook iets echt mis in Sems programma. Vind het en schrijf opmerking D." Verklap het nog niet: het komt op slide 9.
 Verwacht: bij A strepen. Bij B strepen en "alle namen", en een paar leerlingen vinden B gemeen. Bij C bijna iedereen 5.
 -->
 
@@ -290,8 +293,8 @@ const opm = [
 ]
 const stappen = [
   { toon: 3, licht: 0, besluit: { 0: 'Overnemen.' }, zeg: 'Eerst alles lezen en bedankt zeggen. Dan per tip kiezen.' },
-  { toon: 3, licht: 1, besluit: { 0: 'Overnemen.', 1: 'Niet: ik weet vooraf niet hoeveel weken (while).' }, zeg: 'Niet overnemen mag, met een reden die de beoordelaar kan lezen.' },
-  { toon: 3, licht: 2, besluit: { 0: 'Overnemen.', 1: 'Niet: ik weet vooraf niet hoeveel weken (while).', 2: 'Navragen: welke naam?' }, zeg: 'Snap je hem niet? Navragen. Wat je overneemt: tests, één stap, tests.' },
+  { toon: 3, licht: 1, besluit: { 0: 'Overnemen.', 1: 'Niet: de lus stopt bij een doel, daarvoor is while.' }, zeg: 'Niet overnemen mag, met een reden die de beoordelaar kan lezen.' },
+  { toon: 3, licht: 2, besluit: { 0: 'Overnemen.', 1: 'Niet: de lus stopt bij een doel, daarvoor is while.', 2: 'Navragen: welke naam?' }, zeg: 'Snap je hem niet? Navragen. Wat je overneemt: tests, één stap, tests.' },
 ]
 </script>
 
@@ -303,7 +306,7 @@ const stappen = [
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: bij elke tip een besluit. Overnemen, niet overnemen met een reden, of navragen.
 Klik 0 (vooraf): "Eerst lees ik alles, en ik zeg alleen: bedankt. Ik ga niet uitleggen waarom ik het zo deed."
 Klik 1: tip 1 neemt Sem over: hij moest het zelf ook raden.
-Klik 2: tip 2 niet. De reden: je weet vooraf niet hoeveel weken het wordt. Daarvoor is while (D1.7, D1.8). Die reden schrijft hij op.
+Klik 2: tip 2 niet. De reden: ik stop als het doel gehaald is, niet na een vast aantal rondes. Dat zie je aan while meteen (D1.7, D1.8). Die reden schrijft hij op.
 Klik 3: tip 3 navragen: welke naam, weken of doel?
 Slotzin: "Wat ik overneem, verwerk ik zoals vorige les: tests, één stap, tests. Een constante is herschrijven. Een melding bij 0 euro is een wens: daar komt eerst een test bij."
 -->
@@ -359,16 +362,16 @@ Heeft minder dan 80% het goed, dan schrijf ik drie bordjes over op het bord en w
 
 Formulier blijft liggen. Klaar? Opdracht 6.
 
-Thuis havo: 4, één tip. Thuis vwo: 4, twee tips, en 5.
+Thuis havo: één tip verwerken. Thuis vwo: twee tips en opdracht 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN deel 1 (0:31 tot 0:41). Werkblad opdracht 2. Begin pas als controle 4 goed ging. Anders eerst één goede tip bij getest op het bord, de klas wijst de drie delen aan.
 Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
-Wie bij controle 4 onder de balk bleef, schrijft eerst met mij één tip bij getest uit.
+Wie bij controle 4 een fout antwoord had, schrijft eerst met mij één tip bij getest uit.
 Tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort (de lijst bij de deur). De eindbalans van D1.25 ligt naast elke computer.
-Werkt: gebruik twee eisen van de eindbalans, een rand en iets ongeldigs. Leesbaar: de vijf vragen, en is er iets dubbel? Getest: de tests in de code en op de eindbalans. Laatste twee minuten: opschrijven en nalezen.
+Werkt: gebruik één eis van de eindbalans, een rand en iets ongeldigs. Leesbaar: de vijf vragen, en is er iets dubbel? Getest: de tests in de code en op de eindbalans. Laatste twee minuten: opschrijven en nalezen.
 Vaste vragen: "Op welke regel?" "Wat merkte je?" "Wat zou de makers helpen?" "Gaat deze zin over de code of over de makers?"
 Na tien minuten: formulier naast de computer laten liggen, terug naar je eigen programma.
 -->
@@ -385,6 +388,7 @@ Na tien minuten: formulier naast de computer laten liggen, terug naar je eigen p
 
 <!--
 ZELFSTANDIG WERKEN deel 2 (0:41 tot 0:45). Werkblad opdracht 3. Elk tweetal leest het formulier dat bij zijn eigen programma ligt.
+Ieder zet het programma in zijn eigen map of mailt het naar zichzelf, vóór hij weggaat.
 Niet naar de beoordelaars lopen om het uit te leggen. Navragen na de les.
 Ik luister mee bij tweetallen die in discussie gaan: "Wat schrijf je bij niet overnemen als reden?"
 Huiswerk, opdracht 4: de tips verwerken die je overneemt. Havo één tip (ongeveer 15 minuten), vwo twee tips waarvan één herschrijven, plus opdracht 5 (ongeveer 25 minuten). Zoals in D2.5: tests, één stap, tests.

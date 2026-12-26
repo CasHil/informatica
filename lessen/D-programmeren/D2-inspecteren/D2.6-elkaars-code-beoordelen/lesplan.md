@@ -126,7 +126,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slides 14 en 15, 14 minuten.** Begin pas als moment 4 goed ging; schrijf anders eerst één goede tip bij getest op het bord. De tweetallen van het practicum werken samen en vullen het formulier op één werkblad in. Wie bij moment 4 fout zat, maakt eerst 1c met jou.
+**Slides 14 en 15, 14 minuten.** Begin pas als moment 4 goed ging; schrijf anders eerst één goede tip bij getest op het bord. De tweetallen van het practicum werken samen en vullen samen het losse formulier in. Een drietal blijft samen. Start een programma niet, of ontbreekt het, dan beoordeelt dat tweetal het programma van Sem op werkt, leesbaar en getest. Wie bij moment 4 fout zat, maakt eerst 1c met jou.
 
 **Slide 14, 10 minuten: opdracht 2.** Elk tweetal schuift twee computers door (de lijst hangt bij de deur). De eerste twee minuten werkt elk tweetal zonder hulp. De tijd per criterium staat op het werkblad.
 
@@ -185,8 +185,9 @@ Is minder dan 80% goed bij vraag 1, geef de briefjes volgende les terug en laat 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Print de beoordelingstabel van opdracht 2 ook los, één per tweetal. Dat losse formulier blijft bij de makers liggen; de werkbladen houden de leerlingen zelf.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes.
-- Eén computer met Python 3 per tweetal, met de ingeleverde versie van elk practicumprogramma (D1.25). Laat de tweetallen bij binnenkomst hun programma openen; daarna gaat het scherm omlaag tot slide 14.
+- Eén computer met Python 3 per tweetal, met elk practicumprogramma. De versie van D1.25, of de herschreven versie als die er is (D2.5 opdracht 6). Het gedrag is gelijk, dus de eindbalans klopt nog. Laat de tweetallen bij binnenkomst hun programma openen; daarna gaat het scherm omlaag tot slide 14.
 - De werkbladen van D1.25 met eisen en eindbalans, per tweetal klaargelegd naast de computer. Zonder eindbalans kan niemand "werkt" beoordelen.
 - De lijst wie wie beoordeelt, bij de deur: tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort; de laatste twee beoordelen 1 en 2. Bij vijf of minder tweetallen mag 1 ook 2 beoordelen.
 - Slide 3, 4, 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
