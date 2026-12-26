@@ -72,7 +72,7 @@ Vraag daarna mondeling: "Wat was het verbeterpunt voor de klok bij Verlengen?" (
 
 1. Slide 4, 4 minuten: opdracht 1a, alleen, zonder overleg. "Leenbox vervangt de klok door een knop. Teken het scherm waarop je verlengt."
 2. Slide 5, 2 minuten: opdracht 1b. De buur tikt met een vinger en zegt hardop wat hij verwacht. De ontwerper zwijgt en schrijft op. Vraagt de buur "wat gebeurt er nu?", dan gebeurt er niets.
-3. Slide 6, 3 minuten: opdracht 1c. Laat eerst voorspellen: "Vindt je buur nu meer of minder problemen?" De ontwerper tekent het scherm na de tik, de buur tikt opnieuw.
+3. Slide 6, 3 minuten: opdracht 1c. Laat eerst voorspellen: "Vindt je buur nu meer of minder problemen?" Elk tweetal kiest één schets. De ontwerper tekent het scherm na de tik, de ander test.
 4. Slide 7, 1 minuut: vingerstem. Wie vond bij c meer problemen? Schrijf op het bord: "volgend scherm", "toestand", "niet wat de ontwerper dacht".
 
 Helpende vragen: "Wat dacht je buur dat er zou gebeuren?" en "Wat tekende je pas toen hij erom vroeg?" Sluit af met een nieuw geval: "Leenbox heeft ook een knop Terugbrengen. Welk scherm komt er na de tik?" (een scherm met een bevestiging, anders weet de buur niet of het gelukt is).
@@ -81,12 +81,7 @@ Helpende vragen: "Wat dacht je buur dat er zou gebeuren?" en "Wat tekende je pas
 
 **Slide 13, 3 minuten.** Laat eerst twee dingen opschrijven die bij Verleng kunnen gebeuren behalve dat het lukt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Normaal: de lijst met leningen." |
-| 1 | "Bezig: de app denkt na. Zonder dit scherm tikt de gebruiker twee keer, zoals Sam en Yara bij Reserveren in O2.3." |
-| 2 | "Gelukt: het scherm zegt wat er veranderd is." |
-| 3 | "Mislukt: iemand anders was je voor. Dit scherm vergeten de meeste ontwerpers." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat Mislukt hoort bij vuistregel 9 uit F1.2: help bij fouten, in gewone taal. Sluit af met een nieuw geval: "Je betaalt een schoolreisje in een app. Welke toestand zie je terwijl de betaling loopt?" (bezig).
 
@@ -94,21 +89,12 @@ Zeg erbij dat Mislukt hoort bij vuistregel 9 uit F1.2: help bij fouten, in gewon
 
 **Slide 9, 3 minuten.** Het pad van Verlengen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit is scherm 1, mijn schets. De rand laat zien waar de tester tikt: Verleng. Ik weet wat ik wil, mijn tester niet." |
-| 1 | "Ik tik op Verleng. Dan moet er een scherm komen met de nieuwe datum en een knop Bevestig. Ik teken de pijl." |
-| 2 | "Bevestig gaat naar scherm 3: Gelukt. Nu heb ik een pad voor één taak." |
-| 3 | "Elke knop heeft een pijl, ook Annuleer. Weet ik niet waar een knop heen gaat, dan mist er een scherm." |
+De zinnen per klik staan in de notities.
 
 Sluit af met een nieuw geval: "Je tikt in een bibliotheek-app op Breng terug. Welk scherm hoort daarna, en waar tik je dan?" (een scherm Gelukt, met een knop naar de lijst).
 
 **Slide 15, 3 minuten.** Speel computer met een leerling als tester. Gebruik drie kaartjes met de schermen van slide 9 en een vierde: "Verlengen kan niet".
-
-1. "Hij tikt op Verleng. Ik zeg niets en leg scherm 2 neer."
-2. "Hij tikt op de regel zelf. Daar is geen scherm voor, dus er gebeurt niets. Ik schrijf op: dacht dat de hele regel een knop is."
-3. "Hij vraagt wat Bevestig doet. Ik antwoord niet en schrijf het op."
-4. "Hij tikt op Bevestig, ik leg scherm 3 neer. Nu pak ik het vierde kaartje: wat als de oplader net weg is?"
+ De zinnen staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -147,13 +133,13 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- |
 | 1 | Teken, ruil, tik | ontdekken | ontdekken |
 | 2 | Het prototype van Reserveren | begeleid | begeleid |
-| 3 | Een prototype voor afzeggen, en testen met de buur (3d) | in de les | in de les |
+| 3 | Een prototype voor afzeggen, en testen met de buur | 3a, 3c, 3d in de les; 3b thuis | 3a, 3c, 3d in de les; 3b thuis |
 | 4 | Twee keuzes onderbouwen met een model | huiswerk | in de les |
 | 5 | Kies het prototype bij vier vragen | huiswerk | huiswerk |
 | 6 | Toestanden van een zoekveld | niet | huiswerk |
 | 7 | Een knop die niet kan mislukken (extra) | klaar? | klaar? |
 
-Huiswerk: havo opdracht 4 en 5, vwo 5 en 6, elk ongeveer 14 minuten. Achteraan op het werkblad staan hints.
+Huiswerk: 3b, 5 en wat niet af is; havo ook 4, vwo ook 6 (ongeveer 20 minuten). Achteraan op het werkblad staan hints.
 
 Wie bij moment 5 fout had, tekent eerst met jou scherm 4. Vraag tijdens het rondlopen: "Waar gaat deze knop heen?" en bij 3d: "Wat schreef je op, en is dat een waarneming?"
 
@@ -161,8 +147,8 @@ Wie bij moment 5 fout had, tekent eerst met jou scherm 4. Vraag tijdens het rond
 
 **Slide 19, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Wat kan alleen een prototype? (doel 1; ermee tikken: je ziet wat er na een tik gebeurt)
-2. Je wilt weten of testers de knop Verleng vinden. Welke trede past, en waarom? (doel 2; papier: een vraag over plek en betekenis)
+1. Op je schets staan de knoppen Betaal en Terug. Wat teken je erbij om er een prototype van te maken? (doel 1; per knop het scherm waar de tik heen gaat, met een pijl)
+2. Welke trede: snappen mensen wat het plaatje op de knop betekent? (doel 2; een schets)
 3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt? (doel 3; de toestand mislukt)
 4. Wat snap je nog niet?
 
@@ -172,7 +158,7 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 
 ## Differentiatie havo/vwo
 
-- **Havo:** een papieren prototype met minstens vier schermen, de tabel en één test met de buur (opdracht 3). Opdracht 4 is huiswerk.
+- **Havo:** een papieren prototype met minstens vier schermen en één test met de buur (3a, 3c, 3d). De tabel (3b) en opdracht 4 zijn huiswerk.
 - **Vwo:** hetzelfde in iets minder tijd, en opdracht 4 in de les: twee keuzes met een model en een verwachting. Dat bereidt de onderbouwing van O3.3 voor.
 - **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** teken scherm 1 van opdracht 3 samen en vul die rij van de tabel in (titel "Mijn reserveringen", knop "Zeg af" naar scherm 2). Vraag per scherm: "Waar tikt de tester? Waar gaat hij heen?"

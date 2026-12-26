@@ -36,13 +36,17 @@ In de app Leenbox van de mediatheek verleng je een lening met een knop met een k
 | | |
 | | |
 
-**c.** Teken op een tweede vel het scherm dat verschijnt na zijn tik. Je buur doet de taak opnieuw. Schrijf weer op wat hij zegt of doet.
+Aantal problemen: ........
+
+**c.** Kies samen één van de twee schetsen. Wie die maakte, tekent op een tweede vel het scherm erna. De ander doet de taak opnieuw. Schrijf op wat die zegt of doet.
 
 | Wat zei of deed hij? | Wat verwachtte hij? |
 | --- | --- |
 | | |
 | | |
 | | |
+
+Aantal problemen: ........
 
 **d.** Schrijf op welk probleem je bij c zag, en bij b nog niet.
 
@@ -162,7 +166,7 @@ In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per o
 
 **a.** Teken minstens vier schermen op losse velletjes. Nummer ze.
 
-**b.** Vul de tabel van je prototype in. Zo zou een rij voor opdracht 1 eruitzien: Mijn leningen | Verleng | Verleng | scherm 2.
+**b.** (thuis) Vul de tabel van je prototype in. Zo zou een rij voor opdracht 1 eruitzien: 1 | Mijn leningen | Verleng | Verleng | 2.
 
 | Scherm | Titel | Knoppen | Tik op | Gaat naar scherm |
 | --- | --- | --- | --- | --- |
@@ -195,7 +199,7 @@ Kies twee ontwerpkeuzes uit je prototype van opdracht 3. Schrijf bij elke keuze 
 | Werkgeheugen | Je onthoudt ongeveer vier dingen tegelijk | Laat de gebruiker niet meer dan vier dingen onthouden |
 | Herkennen | Herkennen is makkelijker dan herinneren | Laat zien wat kan, zodat de gebruiker niets hoeft te onthouden |
 | Aandacht | Je let op één ding tegelijk; iets opvallends trekt je weg van je taak | Geen meldingen of beweging die niet bij de taak horen |
-| Fitts | Een doel raak je sneller als het dichtbij en breed is. Een doel aan de rand telt als heel breed | Maak vaak gebruikte knoppen groot en dichtbij, of zet ze aan de rand |
+| Fitts | Een doel raak je sneller als het dichtbij en breed is | Maak vaak gebruikte knoppen groot en zet ze dichtbij, op een telefoon bij de duim |
 | Hick | Elke verdubbeling van het aantal keuzes kost een vast stukje tijd extra | Minder keuzes per scherm |
 | Kleur en contrast | Sommige mensen zien het verschil tussen rood en groen niet. Gewone tekst heeft een contrast van minstens 4,5 : 1 nodig | Gebruik naast kleur ook tekst of vorm, en donkere tekst op een lichte achtergrond |
 

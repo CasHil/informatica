@@ -85,8 +85,8 @@ Niet goed: een model noemen zonder verwachting ("Fitts") of een keuze zonder mod
 
 Bij elke vraag staan het doel en de veelgemaakte foute antwoorden.
 
-1. (R) Doel 1. Je kunt ermee tikken: het laat zien wat er na een tik gebeurt, een schets niet. Fout: "het ziet er mooier uit" (een nettere schets), "het heeft echte gegevens" (dat is de hoogste trede) of "het is een app" (papier is ook een prototype).
-2. (T1) Doel 2. Een papieren prototype: het is een vraag over plek en betekenis; klikbaar of gebouwd is niet nodig. Fout: "klikbaar" of "echt gebouwd" (te hoog op de trap). Een schets van het ene scherm is ook goed als de leerling zegt dat de tester alleen hoeft te tikken waar de knop staat, maar niet wat er daarna komt.
+1. (T1) Doel 1. Per knop het scherm waar de tik heen gaat, met een pijl. Fout: alleen een knop of kleur erbij, of "het mooier tekenen" (dat blijft een schets).
+2. (T1) Doel 2. Een schets: het is een vraag over betekenis, en daar is één plaatje genoeg voor. Fout: "klikbaar" of "echt gebouwd" (te hoog op de trap). "Papier" is te veel: je hebt geen pad van schermen nodig.
 3. (T2) Doel 3. Het scherm voor de toestand mislukt: de betaling lukt niet, of het product is op. Fout: "nog een scherm klaar" (meer van hetzelfde) of "het beginscherm" (staat er al).
 4. Eigen antwoord, zonder label.
 

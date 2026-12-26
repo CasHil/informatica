@@ -81,12 +81,12 @@ Dit lijkt op de test uit O2.1 (hardop denken). Ik vraag: "Wat zeg je als de buur
 
 # Teken het scherm erna
 
-Teken wat je buur na zijn tik ziet. Je buur tikt opnieuw. Opdracht 1c.
+Kies samen één van de twee schetsen. Teken het scherm erna. Opdracht 1c.
 
 <Timer :minuten="3" />
 
 <!--
-ONTDEKKEN, ronde 3 (0:09 tot 0:12). Tweede vel papier. Elke ontwerper tekent het scherm dat verschijnt na de tik van de buur. Dan komt de buur terug, tikt opnieuw, en de ontwerper legt het tweede vel op het eerste: de buur ziet nu een volgend scherm.
+ONTDEKKEN, ronde 3 (0:09 tot 0:12). Tweede vel papier. Het tweetal kiest samen één schets. De ontwerper van die schets tekent het scherm dat na de tik verschijnt. De ander tikt opnieuw, en de ontwerper legt het tweede vel op het eerste: de tester ziet nu een volgend scherm.
 Weer zwijgen en opschrijven (werkblad opdracht 1c). Ik loop rond en zie hoe vaak een buur tikt op iets waarvoor geen scherm is.
 De klas voorspelt: "Hoeveel problemen vond je buur de eerste keer? En nu?" Ze schrijven twee getallen op het werkblad. De klas let erop of de buur nu meer of minder problemen vindt; op de volgende slide verklaart een leerling het verschil.
 -->
@@ -137,7 +137,7 @@ clicks: 3
 <!--
 UITLEG STAP 1 en VOORDOEN (0:14 tot 0:17). Eén nieuw idee: een prototype heeft schermen en pijlen. Elke tik leidt naar een volgend scherm.
 Vóór de eerste klik vraag ik: "Wat moet er straks bij Verleng gebeuren? Teken het in de lucht."
-Klik 0: "Dit is scherm 1, mijn schets. Wat de gebruiker moet tikken, zie ik: de gele rand om Verleng."
+Klik 0: "Dit is scherm 1, mijn schets. Wat de gebruiker moet tikken, zie ik: de gele rand om Verleng. Ik weet wat ik wil, mijn tester niet."
 Klik 1: "Ik tik op Verleng. Er moet iets gebeuren: een tweede scherm, waar je de nieuwe datum ziet en bevestigt. Ik teken de pijl en het scherm. Zonder dit scherm weet mijn tester niet wat Verleng doet."
 Klik 2: "Bevestig leidt naar scherm 3: Gelukt. Nu heb ik een pad voor één taak."
 Klik 3: "Elke knop heeft een pijl. Ook Annuleer. Als ik een knop teken en niet weet waar hij heen gaat, ontbreekt er een scherm."
@@ -206,7 +206,7 @@ clicks: 3
 <!--
 UITLEG STAP 3 (0:22 tot 0:25). Eén nieuw idee: een scherm heeft toestanden: normaal, bezig, gelukt, mislukt. Eerst voorspellen: "Verleng kan bij je lening lukken. Wat kan er nog meer gebeuren? Schrijf er twee op." Dan klik ik.
 Klik 0: "Normaal: de lijst met leningen."
-Klik 1: "Bezig: de app denkt na. Zonder dit scherm tikt de gebruiker twee keer. Dat zagen we bij Reserveren in O2.3, probleem C."
+Klik 1: "Bezig: de app denkt na. Zonder dit scherm tikt de gebruiker twee keer. Dat zagen we bij Sam en Yara bij Reserveren in O2.3, probleem C."
 Klik 2: "Gelukt: het scherm dat zegt wat er is veranderd."
 Klik 3: "Mislukt: iemand anders heeft de oplader gereserveerd. Dit scherm vergeten de meeste ontwerpers. Je buur liep er in ronde 3 tegenaan toen hij verlengde en er was geen scherm."
 Ik zeg: de mislukte toestand is de plek waar de tien vuistregels uit F1.2 gebruikt worden: regel 9, help bij fouten, in gewone taal.
@@ -291,10 +291,11 @@ Heeft minder dan 80% het goed, dan tekenen we scherm 4 samen en pas daarna werkt
 
 # Aan het werk, op jouw route
 
-- Havo: opdracht 3. Thuis 4, 5.
-- Vwo: opdracht 3, 4. Thuis 5, 6.
+- Havo: 3a, 3c en 3d. Vwo: ook 4.
 - Eerst twee minuten alleen, dan samen.
 - Vast? Lees een hint. Klaar? 7.
+
+Thuis: 3b, 5 en wat niet af is. Havo ook 4, vwo ook 6.
 
 <Timer :minuten="10" />
 
@@ -303,9 +304,9 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging. Anders d
 Ik zeg de zes punten: wat (de route), hoe (alleen, 3d met je buur, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk is, doe je thuis) en klaar (opdracht 7).
 Achteraan op het werkblad staan hints per opdracht.
 Opdracht 3: een papieren prototype voor "Zeg een reservering af" met minstens vier schermen, dus ook de bevestiging en ongedaan maken (dat was probleem E in O2.3).
-Havo: 3a tot en met 3c (5 minuten), 3d testen met de buur (3 minuten), 2 minuten overgang.
-Vwo: 3a tot en met 3c (4 minuten), 3d (3 minuten), 4: je schrijft bij twee ontwerpkeuzes op welk model uit de tabel (O1) erbij past, en wat je verwacht (3 minuten).
-Huiswerk: havo opdracht 4 en 5 (ongeveer 14 minuten), vwo opdracht 5 en 6 (ongeveer 14 minuten).
+Havo: 3a en 3c (6 minuten), 3d testen met de buur (3 minuten), 1 minuut overgang.
+Vwo: 3a en 3c (4 minuten), 3d (3 minuten), 4: je schrijft bij twee ontwerpkeuzes op welk model uit de tabel (O1) erbij past, en wat je verwacht (3 minuten).
+Huiswerk: 3b, 5 en wat niet af is; havo ook 4, vwo ook 6 (ongeveer 20 minuten).
 Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan scherm 4. Daarna vraag ik bij 3a "Wat is je volgende stap?" en bij 3d en 4 "Hoe controleer je dat?".
 -->
 
@@ -313,14 +314,14 @@ Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij co
 
 # Exit-ticket
 
-1. Wat kan alleen een prototype?
-2. Vinden mensen de knop Verleng? Welke trede, en waarom?
+1. Op je schets staan de knoppen Betaal en Terug. Wat teken je erbij om er een prototype van te maken?
+2. Welke trede: snappen mensen wat het plaatje op de knop betekent?
 3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt?
 4. Wat snap je nog niet?
 
 <!--
 AFSLUITING (0:46 tot 0:50). Briefje met naam, inleveren bij de deur.
-Vraag 1 toetst doel 1 (een prototype laat zien wat er na een tik gebeurt, je kunt ermee tikken). Vraag 2 toetst doel 2 (papier of zelfs een schets: dit is een vraag over plek en betekenis; klikbaar of gebouwd is niet nodig). Vraag 3 toetst doel 3 (de toestand mislukt: het betalen lukt niet, of het product is op).
+Vraag 1 toetst doel 1 (per knop het scherm waar de tik heen gaat, met een pijl). Vraag 2 toetst doel 2 (een schets: dit is een vraag over betekenis; meer is niet nodig). Vraag 3 toetst doel 3 (de toestand mislukt: het betalen lukt niet, of het product is op).
 Na de les noteer ik per vraag het percentage goed en fout. Noemen meer dan een kwart geen mislukte toestand bij vraag 3, dan loop ik aan het begin van O3.2 de vier toestanden nog eens langs met het voorbeeld Tosti bestellen.
 Vooruitblik, in de laatste minuut zeg ik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: schetsen, prototype, test door een ander tweetal, verbeteren. Het resultaat komt terug in de eindopdracht."
 -->
