@@ -1,4 +1,4 @@
-# Antwoorden P.7: Tussentijdse demo en feedback
+# Antwoorden P.7: Eindproject 7: demo en feedback
 
 Het voorbeeld: Eva, Tim en Mo maakten een voorraadhulp voor Dewi, de beheerder van de schoolkantine. De opdracht: "Je hebt drie pakken melk gekocht. Zet ze in de lijst."
 

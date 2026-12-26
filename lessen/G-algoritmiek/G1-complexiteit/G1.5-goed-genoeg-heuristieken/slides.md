@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.5 Goed genoeg: heuristieken"
+title: "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---

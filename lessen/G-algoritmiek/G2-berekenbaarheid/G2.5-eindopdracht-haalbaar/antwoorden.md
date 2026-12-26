@@ -1,4 +1,4 @@
-# Antwoorden G2.5: Eindopdracht, modelantwoorden en beoordelingsmodel
+# Antwoorden G2.5: Eindopdracht: is dit probleem haalbaar voor een computer?
 
 Alle getallen zijn met Python 3 nagerekend. De tijden uit de meetkaart verschillen per computer; hieronder staan de getallen uit de antwoorden van G2.4 en de ruimte die ik toesta.
 

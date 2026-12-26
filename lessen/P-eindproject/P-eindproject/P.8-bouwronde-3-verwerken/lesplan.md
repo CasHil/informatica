@@ -1,4 +1,4 @@
-# Lesplan P.8: Bouwronde 3, verwerken wat de demo opleverde
+# Lesplan P.8: Eindproject 8: feedback verwerken
 
 Zeven taken, drie makers, één les. Wat past erin? De klas schat, en al bij de vijfde taak is de tijd op. Een plan zegt dus ook wat je níét doet. De groepen maken van de opmerkingen uit de demo kleine taken, rekenen met anderhalf keer hun eigen schatting en kiezen. Daarna bouwen ze, één taak tegelijk, en sluiten ze elke taak af met alle tests.
 
@@ -10,8 +10,8 @@ Zeven taken, drie makers, één les. Wat past erin? De klas schat, en al bij de 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 8 van een eindproject van twaalf lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.7 Tussentijdse demo en feedback |
-| **Volgende les** | P.9 Bouwronde 4: afmaken en opruimen |
+| **Vorige les** | P.7 Eindproject 7: demo en feedback |
+| **Volgende les** | P.9 Eindproject 9: afmaken en opruimen |
 | **Voorkennis** | de feedbacklijst met last, werk en een keuze van drie tot vijf opmerkingen (P.7); alle tests opnieuw na een verandering en een uitbreiding in vier stappen (D1.24); opknappen zonder dat de uitvoer verandert (D1.20); de eisenlijst en de functiekaarten van de groep (P.2, P.3); het takenbord, vastleggen en delen, de stand-up (P.4, P.5); de testtabel (P.6) |
 
 **Mijlpaal 8: feedback verwerkt.** De gekozen punten uit de feedbacklijst zijn gebouwd, en ontwerp en eisenlijst zijn bijgewerkt. In de les teken je twee delen af: 8a het plan en 8b een taak klaar. Het bijwerken van ontwerp en eisenlijst is huiswerk; doe daar de steekproef van in de eerste minuten van P.9. Deze les is bewijs voor onderdeel 2 (eisen), 3 (ontwerp), 4 (werking), 6 (feedback verwerken) en 8 (samenwerken).

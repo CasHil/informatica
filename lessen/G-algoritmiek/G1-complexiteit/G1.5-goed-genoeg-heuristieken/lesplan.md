@@ -1,4 +1,4 @@
-# Lesplan G1.5: Goed genoeg: heuristieken
+# Lesplan G1.5: Heuristieken: snel een oplossing die goed genoeg is
 
 Als alles proberen jaren duurt, wat doe je dan wel? De klas zoekt met de hand een korte ronde langs negen steden en merkt dat iedereen onbewust een regel volgt: steeds naar de dichtstbijzijnde, of geen lijnen laten kruisen. Zulke regels heten heuristieken. De leerlingen voeren er een uit, rekenen uit hoeveel procent langer hun route is dan de beste en maken hem daarna korter.
 
@@ -10,8 +10,8 @@ Als alles proberen jaren duurt, wat doe je dan wel? De klas zoekt met de hand ee
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren |
-| **Volgende les** | G1.6 P en NP (alleen vwo); anders G2.1 Wat is rekenen? De Turingmachine |
+| **Vorige les** | G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen |
+| **Volgende les** | G1.6 P en NP: makkelijk te controleren, moeilijk te vinden (alleen vwo); anders G2.1 De Turingmachine: wat is rekenen? |
 | **Voorkennis** | 2ⁿ en "tien erbij is 1024 keer zoveel" (G1.1, G1.4); alles proberen en nakijken, de rugzak van 10 kilo (G1.4); het handelsreizigersprobleem (G1.3); polynomiaal en exponentieel (G1.1); lijsten, dictionaries en `return` (D1.10, D1.13, D1.16) |
 
 **Nieuwe woorden.** **Gulzige regel**: steeds de beste keuze van dit moment, nooit terug. **Heuristiek**: een regel die snel een goede oplossing geeft, zonder garantie dat het de beste is. **Kwaliteit**: hoeveel procent langer dan het beste (bij een minimum) of hoeveel procent van het beste (bij een maximum). **Ruil**: een kruising weghalen door het stuk ertussen om te keren. De naam 2-opt noem je niet.

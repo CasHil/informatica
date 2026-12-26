@@ -1,4 +1,4 @@
-# Lesplan G1.6: P en NP, makkelijk te controleren, moeilijk te vinden
+# Lesplan G1.6: P en NP: makkelijk te controleren, moeilijk te vinden
 
 Vind in deze twaalf getallen een groepje dat samen precies 267 is. Na drie minuten heeft bijna niemand het. Dan geeft Daan zijn antwoord, en iedereen ziet binnen een halve minuut dat het klopt. Controleren is makkelijk, vinden niet. Met dat verschil leren je vwo-leerlingen wat P en NP betekenen, en waarom de vraag of die twee gelijk zijn nog steeds openstaat.
 
@@ -10,8 +10,8 @@ Vind in deze twaalf getallen een groepje dat samen precies 267 is. Na drie minut
 | **Niveau** | alleen vwo, met een basis- en een verdiepingsroute bij het zelfstandig werken (havo slaat deze les over en gaat van G1.5 naar G2.1) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.5 Goed genoeg: heuristieken |
-| **Volgende les** | G2.1 Wat is rekenen? De Turingmachine |
+| **Vorige les** | G1.5 Heuristieken: snel een oplossing die goed genoeg is |
+| **Volgende les** | G2.1 De Turingmachine: wat is rekenen? |
 | **Voorkennis** | 2ⁿ en "tien erbij is ongeveer 1000 keer zoveel" (G1.1, B1.10); polynomiaal tegenover exponentieel (G1.1); het handelsreizigersprobleem (G1.3); kandidaat en nakijken bij rugzak en kleuren (G1.4); lijsten en `for` met index (D1.13, D1.14); een functie met `return` (D1.10, D1.11) |
 
 **Nieuwe woorden.** **Voorstel**: een mogelijke oplossing (in G1.4 heette dat kandidaat). **Controleren**: van één voorstel nagaan of het klopt (in G1.4: nakijken). **P**: problemen die je in polynomiale tijd oplost. **NP**: problemen waarvan je een voorstel in polynomiale tijd controleert. **P = NP**: de open vraag of die twee hetzelfde zijn. De vraag is steeds een ja-nee-vraag: "Is er een groep met som 267?"

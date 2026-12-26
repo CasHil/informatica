@@ -1,4 +1,4 @@
-# Lesplan P.5: Bouwronde 1, de kern
+# Lesplan P.5: Eindproject 5: de kern bouwen
 
 Negen vakjes en drie rondes. Bouw je eerst alle schermen, of één eis helemaal af? De groepen kiezen en zien wanneer er iets is wat Noor kan proberen. Bij het ene plan al na de eerste ronde, bij het andere pas op het eind. Daarna kiest elke groep zelf één eis en bouwt die van scherm tot gegevens. De les begint met een kort overleg: wat is er af, wat doe je nu en waar zit je vast?
 
@@ -10,8 +10,8 @@ Negen vakjes en drie rondes. Bouw je eerst alle schermen, of één eis helemaal 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 5 van het eindproject van 12 lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.4 Samenwerken: taken, planning en versiebeheer |
-| **Volgende les** | P.6 Bouwronde 2: verder bouwen en testen |
+| **Vorige les** | P.4 Eindproject 4: taken, planning en versiebeheer |
+| **Volgende les** | P.6 Eindproject 6: verder bouwen en testen |
 | **Voorkennis** | het takenbord uit P.4: een taak heeft één eigenaar, een klaar-als en een ronde; vastleggen met een goede boodschap en terugdraaien (P.4); een geraamte met voorlopige versies en proefgegevens (D1.19, D1.23); een functie los testen en het zoekgebied (D1.23); `import` van een bibliotheek en de punt (D1.21); `assert` (D2.3); de vijf stappen van het debuggen (D2.2); uit P.2 en P.3: eisen met acceptatiecriteria en functiekaarten per onderdeel |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst (P.2), functiekaarten (P.3) en een takenbord (P.4). De indeling in scherm, logica en gegevens volgt het ontwerp van P.3; het zijn de onderdelen van het programma, niet de drie lagen van E1.

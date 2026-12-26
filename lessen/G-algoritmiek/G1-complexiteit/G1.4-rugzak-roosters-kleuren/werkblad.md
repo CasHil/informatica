@@ -1,4 +1,4 @@
-# Werkblad G1.4: Meer moeilijke problemen
+# Werkblad G1.4: Rugzak, rooster en kleuren: meer moeilijke problemen
 
 Naam: ............................................  Klas: ..............
 

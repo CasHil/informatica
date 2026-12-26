@@ -1,4 +1,4 @@
-# Werkblad G2.5: Eindopdracht: is dit probleem haalbaar?
+# Werkblad G2.5: Eindopdracht: is dit probleem haalbaar voor een computer?
 
 Naam: ______________________  Klas: __________  Spoor van mijn meetkaart: A rondreis / B rugzak
 

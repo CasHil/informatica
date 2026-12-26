@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.8 Bouwronde 3: verwerken wat de demo opleverde"
+title: "P.8 Eindproject 8: feedback verwerken"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---

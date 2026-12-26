@@ -1,4 +1,4 @@
-# Lesplan G1.1: Hoe hard groeit het werk?
+# Lesplan G1.1: Hoe hard groeit het werk van een algoritme?
 
 Hoeveel handdrukken zijn er met drie spelers, en hoeveel verschillende teams kun je maken? Tweetallen tellen het op papier en voorspellen daarna steeds verder. Bij dertig spelers zitten de handdrukken nog onder de vijfhonderd, maar het aantal teams is meer dan een miljard. Na deze les herkennen de leerlingen het verschil tussen polynomiaal en exponentieel, en zeggen ze of een computer het werk binnen een dag af krijgt.
 

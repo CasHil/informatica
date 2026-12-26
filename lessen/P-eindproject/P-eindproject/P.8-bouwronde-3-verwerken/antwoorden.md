@@ -1,4 +1,4 @@
-# Antwoorden P.8: Bouwronde 3, verwerken wat de demo opleverde
+# Antwoorden P.8: Eindproject 8: feedback verwerken
 
 Het voorbeeld: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de beheerder van de schoolkantine. De groep heeft drie leden, dus 3 keer 20 is 60 bouwminuten.
 

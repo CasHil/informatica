@@ -1,4 +1,4 @@
-# Lesplan P.1: Een kans zien, voor wie maak je wat?
+# Lesplan P.1: Eindproject 1: een probleem en een gebruiker kiezen
 
 "Maak een app voor mijn team," zegt Noor. Iedereen begint te tekenen, en niemand heeft haar iets gevraagd. Jij speelt Noor: wie vraagt wat ze wil, krijgt een kort antwoord. Wie vraagt wat er de laatste keer misging, krijgt een heel verhaal. Zo leert je klas interviewen. Daarna kiest elke groep een eigen gebruiker en schrijft in één zin op welk probleem ze gaat oplossen.
 
@@ -11,7 +11,7 @@
 | **Duur** | 50 minuten; les 1 van het eindproject van twaalf lessen (P.1 tot en met P.12) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | de laatste les van het kernprogramma (F4.2 Veilig werken met afspraken en gewoontes) |
-| **Volgende les** | P.2 Eisen opstellen |
+| **Volgende les** | P.2 Eindproject 2: eisen opstellen |
 | **Voorkennis** | een klacht in drie delen: wat deed ik, wat verwachtte ik, wat gebeurde er (F1.1); een ontwerpfout is meestal niet de fout van de gebruiker (F1.1); gegevens bij een situatie vinden, een kaart per ding (C2.1); doelen van gegevensverwerking (C1.1); eisen opschrijven, kern en uitbreidingen, een eis is te testen (D1.9, D1.22) |
 
 **Het eindproject in het kort.** Leerlingen werken twaalf lessen in een groep van drie of vier aan een Python-programma voor een echte gebruiker buiten de groep. P.1 tot en met P.3 zijn onderzoek en ontwerp, P.4 tot en met P.9 plannen en bouwen (demo in P.7), P.10 tot en met P.12 testen, presenteren en terugkijken. Het cijfer is 70% samen (zeven productonderdelen) en 30% alleen (samenwerken, eigen bijdrage uitleggen met twee regelvragen, terugblik); de korte versie staat op het werkblad.

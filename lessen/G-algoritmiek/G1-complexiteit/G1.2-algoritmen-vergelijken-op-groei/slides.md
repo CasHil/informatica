@@ -12,7 +12,7 @@ layout: cover
 Welk algoritme wint bij grote n?
 
 <!--
-Les G1.2. Vorige les: G1.1 Hoe hard groeit het werk? Volgende les: G1.3 Het handelsreizigersprobleem.
+Les G1.2. Vorige les: G1.1 Hoe hard groeit het werk van een algoritme? Volgende les: G1.3 Het handelsreizigersprobleem: de kortste rondreis.
 Klaarleggen: wisbordjes en stiften, werkblad G1.2 (één per leerling), exit-tickets, rekenmachines.
 -->
 

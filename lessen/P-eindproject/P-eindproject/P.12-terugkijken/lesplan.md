@@ -1,4 +1,4 @@
-# Lesplan P.12: Terugkijken, wat heb je gemaakt en wat doet het met mensen?
+# Lesplan P.12: Eindproject 12: terugkijken op je project
 
 Wie wint er bij een bestel-app voor de kantine, en wie verliest? Aan de leerling zonder telefoon denkt bijna niemand, en juist die staat langer te wachten. Met die blik kijken de groepen naar hun eigen product: wie heeft er last van en wat bewaart het over mensen? Daarna schrijft iedereen een eigen terugblik, met een echt moment in plaats van "de volgende keer beter plannen".
 
@@ -10,7 +10,7 @@ Wie wint er bij een bestel-app voor de kantine, en wie verliest? Aan de leerling
 | **Niveau** | havo en vwo; vwo voegt een ethisch dilemma met drie lenzen en een wetenschappelijke context toe |
 | **Duur** | 50 minuten; les 12 en laatste les van het eindproject |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.11 Presenteren en opleveren |
+| **Vorige les** | P.11 Eindproject 11: presenteren en opleveren |
 | **Volgende les** | geen; het eindproject is hiermee klaar en gaat naar het nakijken |
 | **Voorkennis** | belanghebbenden en waarden (F3.3), de drie ethische lenzen gevolgen, plichten en rechten, deugden (F3.3), een fout van het ontwerp is meestal niet de fout van de gebruiker (F1.1), de testers, de reactie van de gebruiker en het testrapport (P.10, P.11), terugkijken op een practicum met een concreet moment (D1.25) |
 

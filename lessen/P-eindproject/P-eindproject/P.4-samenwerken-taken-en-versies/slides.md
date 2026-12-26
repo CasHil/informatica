@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.4 Samenwerken: taken, planning en versiebeheer"
+title: "P.4 Eindproject 4: taken, planning en versiebeheer"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
 ---

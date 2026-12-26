@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.3 Ontwerpen voor je bouwt"
+title: "P.3 Eindproject 3: een ontwerp maken"
 info: Informatica havo/vwo, eindproject kern, les 3.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat spreek je af voor je typt?
 
 <!--
-Les P.3, derde les van het eindproject. Vorige les: P.2 Eisen opstellen. Volgende les: P.4 Samenwerken: taken, planning en versiebeheer.
+Les P.3, derde les van het eindproject. Vorige les: P.2 Eindproject 2: eisen opstellen. Volgende les: P.4 Eindproject 4: taken, planning en versiebeheer.
 Klaarleggen: wisbordjes en stiften, de eisenlijst van elke groep (mijlpaal 2), het werkblad (één per leerling, de bladen één per groep), A3-papier of grote vellen voor de schetsen en het lagenplaatje, exit-tickets.
 Deze les is mijlpaal 3 (het ontwerp, onderdeel 3 van het eindproject, 10 procent, samen).
 -->

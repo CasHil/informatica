@@ -1,4 +1,4 @@
-# Werkblad P.11: Presenteren en opleveren
+# Werkblad P.11: Eindproject 11: presenteren en opleveren
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 

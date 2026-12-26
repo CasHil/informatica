@@ -1,4 +1,4 @@
-# Lesplan P.9: Bouwronde 4, afmaken en opruimen
+# Lesplan P.9: Eindproject 9: afmaken en opruimen
 
 Dewi krijgt een map met acht bestanden. Welk moet ze starten? Je klas gokt, en alleen de maker weet het. Vandaag komen er geen nieuwe functies meer bij: de groepen ruimen hun code op, stap voor stap en met de tests als vangnet. Ze schrijven ook een uitleg bij hun programma en laten een andere groep proberen of het daarmee lukt.
 
@@ -10,8 +10,8 @@ Dewi krijgt een map met acht bestanden. Welk moet ze starten? Je klas gokt, en a
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 9 van een eindproject van twaalf lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.8 Bouwronde 3: verwerken wat de demo opleverde |
-| **Volgende les** | P.10 Testen met echte gebruikers |
+| **Vorige les** | P.8 Eindproject 8: feedback verwerken |
+| **Volgende les** | P.10 Eindproject 10: testen met echte gebruikers |
 | **Voorkennis** | de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); herschrijven in kleine stappen met de tests als vangnet, en een rode test: de laatste stap terugdraaien (D2.5); een bekend gebrek opschrijven (D1.25); de taken, het plan, de laten-liggen-lijst en het bouwlogboek met schatting en werkelijke tijd (P.8); de opdrachtkaart en een demo waarin de gebruiker bedient (P.7) |
 
 **Mijlpaal 9** teken je in twee delen af: 9a de bevroren lijst en 9b het product af. De bevroren lijst, de opgeruimde code en de README zijn bewijs voor de onderdelen over het product en de samenwerking.

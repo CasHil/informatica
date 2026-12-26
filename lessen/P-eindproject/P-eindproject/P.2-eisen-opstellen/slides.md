@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.2 Eisen opstellen"
+title: "P.2 Eindproject 2: eisen opstellen"
 info: Informatica havo/vwo, eindproject kern, les 2.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat moet het product kunnen?
 
 <!--
-Les P.2, tweede les van het eindproject. Vorige les: P.1 Een kans zien. Volgende les: P.3 Ontwerpen voor je bouwt.
+Les P.2, tweede les van het eindproject. Vorige les: P.1 Een kans zien. Volgende les: P.3 Eindproject 3: een ontwerp maken.
 Klaarleggen: wisbordjes en stiften, het werkblad van P.1 (kansblad, blad 1 tot en met 3) en dat van P.2, losse briefjes (acht per leerling), exit-tickets.
 Deze les hoort bij mijlpaal 2 (de eisenlijst, 10 procent van het cijfer, samen).
 Aftekenen: de groepen leggen het kansblad open op tafel; ik teken mijlpaal 1 (deel b) af tijdens slide 12 (zie het lesplan).

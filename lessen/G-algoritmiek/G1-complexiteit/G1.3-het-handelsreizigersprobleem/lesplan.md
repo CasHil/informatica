@@ -1,4 +1,4 @@
-# Lesplan G1.3: Het handelsreizigersprobleem
+# Lesplan G1.3: Het handelsreizigersprobleem: de kortste rondreis
 
 Vijf steden op de kaart, en jij wilt de kortste ronde. Dat lukt nog wel met een potlood. Dan telt de klas hoeveel rondes er eigenlijk zijn, en wat er gebeurt als er steden bij komen. Bij vijftien steden is de computer 44 seconden bezig, bij twintig bijna twee jaar. De leerlingen begrijpen daarna waarom het handelsreizigersprobleem al zo lang beroemd is.
 
@@ -11,7 +11,7 @@ Vijf steden op de kaart, en jij wilt de kortste ronde. Dat lukt nog wel met een 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | G1.2 Algoritmen vergelijken op groei |
-| **Volgende les** | G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren |
+| **Volgende les** | G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen |
 | **Voorkennis** | n, groeiklasse, exponentieel en haalbaar binnen een dag bij 10⁹ stappen per seconde (G1.1); de ladder van groeiklassen, het grootste n bij een aantal stappen en het kruispunt van twee algoritmen (G1.2); een graaf met knopen, kanten en gewichten (B1.9); machten van 2 en vermenigvuldigen met een rekenmachine. Voor het huiswerk: een programma uitvoeren, `for`, een lijst en een tuple (D1.8, D1.13) |
 
 **Nieuwe begrippen.** **Rondreis**: langs alle steden en terug naar het begin. **Faculteit**: n! = n · (n − 1) · … · 1. **Aantal rondreizen**: (n − 1)! / 2. **Nakijken** (n optellingen) tegenover **vinden** (de beste zoeken). **Klassiek moeilijk probleem**: een bekend probleem waarvoor niemand een methode kent die voor elke invoer snel (polynomiaal) is. Het woord NP komt niet voor; vwo ziet dat in G1.6.

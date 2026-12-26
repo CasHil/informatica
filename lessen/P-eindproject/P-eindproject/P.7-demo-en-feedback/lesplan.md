@@ -1,4 +1,4 @@
-# Lesplan P.7: Tussentijdse demo en feedback
+# Lesplan P.7: Eindproject 7: demo en feedback
 
 De maker bedient zijn programma en alles gaat goed. Dan probeert Dewi van de kantine het zelf, en ze blijft een paar keer steken op dingen die de maker nooit zag. Daarom geven je leerlingen vandaag een demo waarin ze niets aanraken en niets uitleggen: de gebruiker doet het. Ze schrijven op waar het hapert en kiezen daarna met hun groep wat ze aanpakken en wat ze bewust laten liggen.
 
@@ -10,8 +10,8 @@ De maker bedient zijn programma en alles gaat goed. Dan probeert Dewi van de kan
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 7 van een eindproject van twaalf lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.6 Bouwronde 2: verder bouwen en testen |
-| **Volgende les** | P.8 Bouwronde 3: verwerken wat de demo opleverde |
+| **Vorige les** | P.6 Eindproject 6: verder bouwen en testen |
+| **Volgende les** | P.8 Eindproject 8: feedback verwerken |
 | **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met criteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
 
 **Mijlpaal 7: demo en feedback.** De groep geeft een demo bij een andere groep (en bij de echte gebruiker als die er is) en maakt een feedbacklijst met last, werk, drie tot vijf keuzes en minstens één opmerking die blijft liggen. Dat is bewijs voor onderdeel 6 (gebruikerstest en feedback, samen) en onderdeel 8 (samenwerken, alleen). Na deze les vullen de leerlingen ook de eerste beoordeling van hun groepsgenoten in (werkblad opdracht 6).

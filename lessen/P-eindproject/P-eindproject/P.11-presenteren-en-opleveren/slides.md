@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.11 Presenteren en opleveren"
+title: "P.11 Eindproject 11: presenteren en opleveren"
 info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Presenteren en opleveren
 
 <!--
-Les P.11. Vorige les: P.10 Testen met echte gebruikers. Volgende les: P.12 Terugkijken.
+Les P.11. Vorige les: P.10 Eindproject 10: testen met echte gebruikers. Volgende les: P.12 Terugkijken.
 Klaarleggen: wisbordjes en stiften, werkblad P.11 (één per leerling, met twee feedbackkaarten en de kaart voor de gebruiker), exit-tickets, de plattegrond van de markt (tafels per groep, een tafel is een computer met het product), de plek waar de groepen opleveren, de lijst met per groep wie bij welke ronde blijft.
 De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Vandaag telt mee: Oplevering en presentatie.
 -->

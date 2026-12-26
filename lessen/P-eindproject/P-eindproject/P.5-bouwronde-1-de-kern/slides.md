@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.5 Bouwronde 1: de kern"
+title: "P.5 Eindproject 5: de kern bouwen"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Werkblad G1.3: Het handelsreizigersprobleem
+# Werkblad G1.3: Het handelsreizigersprobleem: de kortste rondreis
 
 Naam: ............................................  Klas: ..............
 

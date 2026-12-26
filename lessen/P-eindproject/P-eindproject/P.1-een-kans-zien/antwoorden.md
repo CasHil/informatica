@@ -1,4 +1,4 @@
-# Antwoorden P.1: Een kans zien, voor wie maak je wat?
+# Antwoorden P.1: Eindproject 1: een probleem en een gebruiker kiezen
 
 Onderaan staat de **Beoordeling eindproject**: het beoordelingsmodel voor alle twaalf lessen van het eindproject. De lessen P.4 tot en met P.12 verwijzen ernaar.
 

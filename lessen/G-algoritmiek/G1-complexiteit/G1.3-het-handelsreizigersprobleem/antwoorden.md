@@ -1,4 +1,4 @@
-# Antwoorden G1.3: Het handelsreizigersprobleem
+# Antwoorden G1.3: Het handelsreizigersprobleem: de kortste rondreis
 
 Rekenafspraak: 10⁹ rondreizen per seconde.
 

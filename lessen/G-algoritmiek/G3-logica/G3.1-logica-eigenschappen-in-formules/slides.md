@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G3.1 Logica: eigenschappen in formules"
+title: "G3.1 Logica: precies opschrijven wat een programma doet"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G3 Logica.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Werkblad P.1: Een kans zien, voor wie maak je wat?
+# Werkblad P.1: Eindproject 1: een probleem en een gebruiker kiezen
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 

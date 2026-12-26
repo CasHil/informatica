@@ -1,4 +1,4 @@
-# Antwoorden P.6: Bouwronde 2, verder bouwen en testen
+# Antwoorden P.6: Eindproject 6: verder bouwen en testen
 
 De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst voor Noor, trainer van een jeugdteam.
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.3 Het handelsreizigersprobleem"
+title: "G1.3 Het handelsreizigersprobleem: de kortste rondreis"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---
@@ -16,7 +16,7 @@ Een rondreis langs alle steden
 </style>
 
 <!--
-Les G1.3. Vorige les: G1.2 Algoritmen vergelijken op groei. Volgende les: G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren.
+Les G1.3. Vorige les: G1.2 Algoritmen vergelijken op groei. Volgende les: G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen.
 Klaarleggen: wisbordjes en stiften, werkblad G1.3 (één per leerling, met de afstandentabel), exit-tickets, rekenmachines.
 -->
 

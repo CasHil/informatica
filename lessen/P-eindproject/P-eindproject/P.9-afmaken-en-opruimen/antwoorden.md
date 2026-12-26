@@ -1,4 +1,4 @@
-# Antwoorden P.9: Bouwronde 4, afmaken en opruimen
+# Antwoorden P.9: Eindproject 9: afmaken en opruimen
 
 Het voorbeeld: Eva, Tim en Mo maakten de voorraadhulp voor Dewi, de beheerder van de schoolkantine.
 

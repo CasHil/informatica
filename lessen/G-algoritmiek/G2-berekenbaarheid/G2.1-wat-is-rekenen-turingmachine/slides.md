@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G2.1 Wat is rekenen? De Turingmachine"
+title: "G2.1 De Turingmachine: wat is rekenen?"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
 ---

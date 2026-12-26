@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.6 P en NP"
+title: "G1.6 P en NP: makkelijk te controleren, moeilijk te vinden"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 P en NP
 
 <!--
-Les G1.6 (alleen vwo). Vorige les: G1.5 Goed genoeg: heuristieken. Volgende les: G2.1 De Turingmachine.
+Les G1.6 (alleen vwo). Vorige les: G1.5 Heuristieken: snel een oplossing die goed genoeg is. Volgende les: G2.1 De Turingmachine.
 Klaarleggen: wisbordjes en stiften, werkblad G1.6, exit-tickets, papier voor de puzzel.
 -->
 

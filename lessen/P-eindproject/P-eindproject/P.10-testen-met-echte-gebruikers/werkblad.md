@@ -1,4 +1,4 @@
-# Werkblad P.10: Testen met echte gebruikers
+# Werkblad P.10: Eindproject 10: testen met echte gebruikers
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 

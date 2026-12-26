@@ -1,4 +1,4 @@
-# Lesplan G2.5: Eindopdracht: is dit probleem haalbaar?
+# Lesplan G2.5: Eindopdracht: is dit probleem haalbaar voor een computer?
 
 Drie mensen vragen je leerlingen om raad. Yara wil iets wat makkelijk kan, Sam iets wat veel te lang duurt en Noor iets wat geen enkele computer kan. Maar wie is wie? De klas oefent eerst met vijf andere situaties. Daarna schrijft elke leerling drie korte adviezen, met getallen uit de eigen metingen en een eerlijke zin over wat nog onzeker is.
 
@@ -10,8 +10,8 @@ Drie mensen vragen je leerlingen om raad. Yara wil iets wat makkelijk kan, Sam i
 | **Niveau** | havo en vwo, met eigen eisen per onderdeel in het beoordelingsmodel |
 | **Duur** | 50 minuten; eindopdracht. De les sluit G1 en G2 voor het schoolexamen af, samen met het practicum G2.4 |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G2.4 Practicum: een moeilijk probleem aanpakken |
-| **Volgende les** | G3.1 Logica: eigenschappen van een programma in formules (staat los van G1 en G2) |
+| **Vorige les** | G2.4 Practicum: een moeilijk probleem aanpakken met een programma |
+| **Volgende les** | G3.1 Logica: precies opschrijven wat een programma doet (staat los van G1 en G2) |
 | **Voorkennis** | het stopprobleem (G2.3); de Turingmachine en de abstractieniveaus Python, machinetaal en Turingmachine (G2.1, G2.2); haalbaar als "binnen de tijd die je wilt wachten", 10⁹ stappen per seconde, polynomiaal en exponentieel (G1.1, G1.2); alle routes en het aantal routes (G1.3); rugzak, kleuren, kandidaat en nakijken (G1.4); de gulzige regel en de kwaliteit in procenten (G1.5); de meetkaart, de factor en de grens van een minuut (G2.4) |
 
 **De eindopdracht in het kort.** Elke leerling schrijft een advies aan drie mensen: Yara (haalbaar), Sam (te traag) en Noor (onmogelijk). Bij Sam gebruikt de leerling de eigen meetkaart uit G2.4. Het advies telt samen met het practicum voor het cijfer van thema G; het beoordelingsmodel staat onder Zelfstandig werken, een korte versie op het werkblad.

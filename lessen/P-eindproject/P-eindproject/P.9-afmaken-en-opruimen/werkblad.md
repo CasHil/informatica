@@ -1,4 +1,4 @@
-# Werkblad P.9: Bouwronde 4, afmaken en opruimen
+# Werkblad P.9: Eindproject 9: afmaken en opruimen
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
 

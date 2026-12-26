@@ -1,4 +1,4 @@
-# Lesplan P.4: Samenwerken, taken, planning en versiebeheer
+# Lesplan P.4: Eindproject 4: taken, planning en versiebeheer
 
 Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? Alleen het werk van Daan. Een map vol kopieën met "nieuw" en "def" in de naam helpt ook niet echt. De leerlingen leren daarom versies vastleggen, met een zin erbij die zegt wat er nu werkt, en halen een fout er weer uit. Daarna verdeelt elke groep het werk op een takenbord.
 
@@ -10,8 +10,8 @@ Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? All
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 4 van het eindproject van 12 lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.3 Ontwerpen voor je bouwt |
-| **Volgende les** | P.5 Bouwronde 1: de kern |
+| **Vorige les** | P.3 Eindproject 3: een ontwerp maken |
+| **Volgende les** | P.5 Eindproject 5: de kern bouwen |
 | **Voorkennis** | een kopie bewaren vóór je iets verandert, met de les in de naam (D1.22, D1.24, D2.4); het zoekgebied: een fout zit in wat nieuw is sinds het laatst werkte (D1.23); de functiekaart (D1.19); een melding van een fout in drie delen (D1.24); uit P.1 tot en met P.3: de eisenlijst van de groep met moet, zou moeten en kan en acceptatiecriteria, en de functiekaarten per onderdeel |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 en functiekaarten uit P.3. De codes M1, M2 en M3 in het voorbeeld zijn een keuze; een groep mag eigen nummers gebruiken. Het delen van versies tussen computers komt in P.5.

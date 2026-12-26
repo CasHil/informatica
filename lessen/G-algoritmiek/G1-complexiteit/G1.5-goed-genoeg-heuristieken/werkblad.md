@@ -1,4 +1,4 @@
-# Werkblad G1.5: Goed genoeg
+# Werkblad G1.5: Heuristieken: snel een oplossing die goed genoeg is
 
 Naam: ______________________  Klas: __________
 

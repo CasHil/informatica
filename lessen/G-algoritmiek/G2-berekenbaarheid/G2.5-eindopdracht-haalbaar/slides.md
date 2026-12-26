@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G2.5 Eindopdracht: is dit probleem haalbaar?"
+title: "G2.5 Eindopdracht: is dit probleem haalbaar voor een computer?"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
 ---

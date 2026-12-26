@@ -12,7 +12,7 @@ layout: cover
 De Turingmachine aan het werk
 
 <!--
-Les G2.2. Vorige les: G2.1 Wat is rekenen? De Turingmachine. Volgende les: G2.3 Het stopprobleem.
+Les G2.2. Vorige les: G2.1 De Turingmachine: wat is rekenen?. Volgende les: G2.3 Het stopprobleem.
 Klaarleggen: werkblad G2.2 (één per leerling, met de bandstroken van opdracht 1), wisbordjes en stiften, briefjes voor het exit-ticket.
 Voor de klas: de slides 9, 11 en 13 zijn de simulator; bedien hem in het venster dat de klas ziet.
 -->

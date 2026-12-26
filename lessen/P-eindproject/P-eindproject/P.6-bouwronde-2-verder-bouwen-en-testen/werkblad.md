@@ -1,4 +1,4 @@
-# Werkblad P.6: Bouwronde 2, verder bouwen en testen
+# Werkblad P.6: Eindproject 6: verder bouwen en testen
 
 Naam: ............................................  Groep: ..............
 

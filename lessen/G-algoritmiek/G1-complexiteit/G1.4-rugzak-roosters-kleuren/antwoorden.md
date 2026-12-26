@@ -1,4 +1,4 @@
-# Antwoorden G1.4: Meer moeilijke problemen
+# Antwoorden G1.4: Rugzak, rooster en kleuren: meer moeilijke problemen
 
 Alle getallen zijn met Python nagerekend (aantal rugzakken, kleuringen, tijden bij 10⁹ kandidaten per seconde).
 

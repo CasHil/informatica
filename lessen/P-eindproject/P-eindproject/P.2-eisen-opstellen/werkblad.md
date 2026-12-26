@@ -1,4 +1,4 @@
-# Werkblad P.2: Eisen opstellen
+# Werkblad P.2: Eindproject 2: eisen opstellen
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 

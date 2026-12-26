@@ -1,4 +1,4 @@
-# Antwoorden P.11: Presenteren en opleveren
+# Antwoorden P.11: Eindproject 11: presenteren en opleveren
 
 Het eindproject beoordeel je met "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md). Deze les is bewijs voor "Oplevering en presentatie" en voor het samenwerken. De presentatiecriteria hieronder werken dat ene onderdeel uit.
 

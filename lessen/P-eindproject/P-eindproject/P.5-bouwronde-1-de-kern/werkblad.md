@@ -1,4 +1,4 @@
-# Werkblad P.5: Bouwronde 1, de kern
+# Werkblad P.5: Eindproject 5: de kern bouwen
 
 Naam: ............................................  Groep: ..............
 

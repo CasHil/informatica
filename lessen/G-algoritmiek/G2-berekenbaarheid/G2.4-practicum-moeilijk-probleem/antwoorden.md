@@ -1,4 +1,4 @@
-# Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken
+# Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken met een programma
 
 Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer van de leerling (tijden) staat erbij met een bereik en de manier waarop je het nakijkt. Tijden hieronder zijn gemeten op één laptop (een drukke machine, dus iets grillig); de leerlingen zien andere getallen.
 

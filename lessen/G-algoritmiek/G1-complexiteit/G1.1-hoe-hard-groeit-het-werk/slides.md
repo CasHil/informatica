@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.1 Hoe hard groeit het werk?"
+title: "G1.1 Hoe hard groeit het werk van een algoritme?"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---

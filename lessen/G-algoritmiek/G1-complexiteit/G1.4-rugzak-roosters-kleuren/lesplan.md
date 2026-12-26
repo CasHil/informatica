@@ -1,4 +1,4 @@
-# Lesplan G1.4: Meer moeilijke problemen: rugzak, roosters, kleuren
+# Lesplan G1.4: Rugzak, rooster en kleuren: meer moeilijke problemen
 
 Tien kilo mag erin: neem je de tent mee, of liever drie kleine dingen? Tweetallen pakken een rugzak in voor zo veel mogelijk punten. Maar hoe weet je zeker dat het niet beter kan? De leerlingen merken dat nakijken heel snel gaat en zoeken juist niet. Dezelfde moeilijkheid vinden ze terug bij het kleuren van een graaf, en daarmee bij het maken van een rooster.
 
@@ -10,8 +10,8 @@ Tien kilo mag erin: neem je de tent mee, of liever drie kleine dingen? Tweetalle
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.3 Het handelsreizigersprobleem |
-| **Volgende les** | G1.5 Goed genoeg: heuristieken |
+| **Vorige les** | G1.3 Het handelsreizigersprobleem: de kortste rondreis |
+| **Volgende les** | G1.5 Heuristieken: snel een oplossing die goed genoeg is |
 | **Voorkennis** | 2ⁿ en "één erbij is twee keer zoveel" (G1.1); stappen tellen en lineair (B1.7); knopen en kanten van een graaf (B1.9); lijsten en `for` met index (D1.13, D1.14); een functie met `return` (D1.10, D1.11). Voor het huiswerk: `time.perf_counter()` (D1.21, B1.7) |
 
 **Nieuwe woorden.** **Kandidaat**: een mogelijke oplossing, goed of niet (een rugzak, een kleuring, een rooster). **Nakijken**: van één kandidaat bepalen of hij mag en wat hij waard is. **Rugzakprobleem** en **kleurprobleem** (twee knopen met een kant ertussen krijgen een andere kleur). Het thema gebruikt "kandidaat" steeds in deze betekenis.

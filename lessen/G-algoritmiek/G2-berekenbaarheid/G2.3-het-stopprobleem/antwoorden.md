@@ -1,4 +1,4 @@
-# Antwoorden G2.3: Het stopprobleem
+# Antwoorden G2.3: Het stopprobleem: wat geen computer kan
 
 Alle getallen en code zijn met Python nagerekend.
 

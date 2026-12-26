@@ -1,4 +1,4 @@
-# Werkblad G1.1: Hoe hard groeit het werk?
+# Werkblad G1.1: Hoe hard groeit het werk van een algoritme?
 
 Naam: ............................................  Klas: ..............
 

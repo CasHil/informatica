@@ -187,18 +187,18 @@ Hier komen de vaardigheden van domein A samen, in een product voor een echte geb
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| P.1 | [Een kans zien: voor wie maak je wat?](lessen/P-eindproject/P-eindproject/P.1-een-kans-zien/lesplan.md) | A1, A6 | hv |
-| P.2 | [Eisen opstellen](lessen/P-eindproject/P-eindproject/P.2-eisen-opstellen/lesplan.md) | A1 | hv |
-| P.3 | [Ontwerpen voor je bouwt](lessen/P-eindproject/P-eindproject/P.3-ontwerpen-voor-je-bouwt/lesplan.md) | A1 | hv |
-| P.4 | [Samenwerken: taken, planning en versiebeheer](lessen/P-eindproject/P-eindproject/P.4-samenwerken-taken-en-versies/lesplan.md) | A3, A5 | hv |
-| P.5 | [Bouwronde 1: de kern](lessen/P-eindproject/P-eindproject/P.5-bouwronde-1-de-kern/lesplan.md) | A1, A3, D1, D2 | hv |
-| P.6 | [Bouwronde 2: verder bouwen en testen](lessen/P-eindproject/P-eindproject/P.6-bouwronde-2-verder-bouwen-en-testen/lesplan.md) | A1, A3, D1, D2 | hv |
-| P.7 | [Tussentijdse demo en feedback](lessen/P-eindproject/P-eindproject/P.7-demo-en-feedback/lesplan.md) | A1, A3, D1, D2 | hv |
-| P.8 | [Bouwronde 3: verwerken wat de demo opleverde](lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken/lesplan.md) | A1, A3, D1, D2 | hv |
-| P.9 | [Bouwronde 4: afmaken en opruimen](lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen/lesplan.md) | A1, A3, D1, D2 | hv |
-| P.10 | [Testen met echte gebruikers](lessen/P-eindproject/P-eindproject/P.10-testen-met-echte-gebruikers/lesplan.md) | A1, F1 | hv |
-| P.11 | [Presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
-| P.12 | [Terugkijken: wat heb je gemaakt en wat doet het met mensen?](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
+| P.1 | [Eindproject 1: een probleem en een gebruiker kiezen](lessen/P-eindproject/P-eindproject/P.1-een-kans-zien/lesplan.md) | A1, A6 | hv |
+| P.2 | [Eindproject 2: eisen opstellen](lessen/P-eindproject/P-eindproject/P.2-eisen-opstellen/lesplan.md) | A1 | hv |
+| P.3 | [Eindproject 3: een ontwerp maken](lessen/P-eindproject/P-eindproject/P.3-ontwerpen-voor-je-bouwt/lesplan.md) | A1 | hv |
+| P.4 | [Eindproject 4: taken, planning en versiebeheer](lessen/P-eindproject/P-eindproject/P.4-samenwerken-taken-en-versies/lesplan.md) | A3, A5 | hv |
+| P.5 | [Eindproject 5: de kern bouwen](lessen/P-eindproject/P-eindproject/P.5-bouwronde-1-de-kern/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.6 | [Eindproject 6: verder bouwen en testen](lessen/P-eindproject/P-eindproject/P.6-bouwronde-2-verder-bouwen-en-testen/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.7 | [Eindproject 7: demo en feedback](lessen/P-eindproject/P-eindproject/P.7-demo-en-feedback/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.8 | [Eindproject 8: feedback verwerken](lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.9 | [Eindproject 9: afmaken en opruimen](lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.10 | [Eindproject 10: testen met echte gebruikers](lessen/P-eindproject/P-eindproject/P.10-testen-met-echte-gebruikers/lesplan.md) | A1, F1 | hv |
+| P.11 | [Eindproject 11: presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
+| P.12 | [Eindproject 12: terugkijken op je project](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
 
 ## Keuzethema's
 
@@ -210,18 +210,18 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| G1.1 | [Hoe hard groeit het werk?](lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk/lesplan.md) | hv |
+| G1.1 | [Hoe hard groeit het werk van een algoritme?](lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk/lesplan.md) | hv |
 | G1.2 | [Algoritmen vergelijken op groei](lessen/G-algoritmiek/G1-complexiteit/G1.2-algoritmen-vergelijken-op-groei/lesplan.md) | hv |
-| G1.3 | [Het handelsreizigersprobleem](lessen/G-algoritmiek/G1-complexiteit/G1.3-het-handelsreizigersprobleem/lesplan.md) | hv |
-| G1.4 | [Meer moeilijke problemen: rugzak, roosters, kleuren](lessen/G-algoritmiek/G1-complexiteit/G1.4-rugzak-roosters-kleuren/lesplan.md) | hv |
-| G1.5 | [Goed genoeg: heuristieken](lessen/G-algoritmiek/G1-complexiteit/G1.5-goed-genoeg-heuristieken/lesplan.md) | hv |
-| G2.1 | [Wat is rekenen? De Turingmachine](lessen/G-algoritmiek/G2-berekenbaarheid/G2.1-wat-is-rekenen-turingmachine/lesplan.md) | hv |
+| G1.3 | [Het handelsreizigersprobleem: de kortste rondreis](lessen/G-algoritmiek/G1-complexiteit/G1.3-het-handelsreizigersprobleem/lesplan.md) | hv |
+| G1.4 | [Rugzak, rooster en kleuren: meer moeilijke problemen](lessen/G-algoritmiek/G1-complexiteit/G1.4-rugzak-roosters-kleuren/lesplan.md) | hv |
+| G1.5 | [Heuristieken: snel een oplossing die goed genoeg is](lessen/G-algoritmiek/G1-complexiteit/G1.5-goed-genoeg-heuristieken/lesplan.md) | hv |
+| G2.1 | [De Turingmachine: wat is rekenen?](lessen/G-algoritmiek/G2-berekenbaarheid/G2.1-wat-is-rekenen-turingmachine/lesplan.md) | hv |
 | G2.2 | [Een Turingmachine programmeren](lessen/G-algoritmiek/G2-berekenbaarheid/G2.2-een-turingmachine-programmeren/lesplan.md) | hv |
 | G2.3 | [Het stopprobleem: wat geen computer kan](lessen/G-algoritmiek/G2-berekenbaarheid/G2.3-het-stopprobleem/lesplan.md) | hv |
-| G2.4 | [Practicum: een moeilijk probleem aanpakken](lessen/G-algoritmiek/G2-berekenbaarheid/G2.4-practicum-moeilijk-probleem/lesplan.md) | hv |
-| G2.5 | [Eindopdracht: is dit probleem haalbaar?](lessen/G-algoritmiek/G2-berekenbaarheid/G2.5-eindopdracht-haalbaar/lesplan.md) | hv |
+| G2.4 | [Practicum: een moeilijk probleem aanpakken met een programma](lessen/G-algoritmiek/G2-berekenbaarheid/G2.4-practicum-moeilijk-probleem/lesplan.md) | hv |
+| G2.5 | [Eindopdracht: is dit probleem haalbaar voor een computer?](lessen/G-algoritmiek/G2-berekenbaarheid/G2.5-eindopdracht-haalbaar/lesplan.md) | hv |
 | G1.6 | [P en NP: makkelijk te controleren, moeilijk te vinden](lessen/G-algoritmiek/G1-complexiteit/G1.6-p-en-np/lesplan.md) | v |
-| G3.1 | [Logica: eigenschappen van een programma in formules](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | hv |
+| G3.1 | [Logica: precies opschrijven wat een programma doet](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | hv |
 
 #### H: Databases
 

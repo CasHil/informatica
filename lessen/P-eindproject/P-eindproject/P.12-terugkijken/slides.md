@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.12 Terugkijken"
+title: "P.12 Eindproject 12: terugkijken op je project"
 info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat deed het met mensen?
 
 <!--
-Les P.12, de laatste les van het eindproject. Vorige les: P.11 Presenteren en opleveren. Hierna gaat het eindproject naar het nakijken.
+Les P.12, de laatste les van het eindproject. Vorige les: P.11 Eindproject 11: presenteren en opleveren. Hierna gaat het eindproject naar het nakijken.
 Klaarleggen: wisbordjes en stiften, werkblad P.12 (één per leerling, de terugblik is individueel en wordt ingeleverd), exit-tickets, de logboeken van de leerlingen, de reacties van de gebruikers (P.11 huiswerk) of het testrapport (P.10) als ze niet reageerden.
 De beoordeling staat in P.1 (Beoordeling eindproject): vandaag is bewijs voor onderdeel 10, Terugblik, en voor het onderdeel Samenwerken en proces.
 -->

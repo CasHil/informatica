@@ -1,4 +1,4 @@
-# Werkblad P.12: Terugkijken
+# Werkblad P.12: Eindproject 12: terugkijken op je project
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 

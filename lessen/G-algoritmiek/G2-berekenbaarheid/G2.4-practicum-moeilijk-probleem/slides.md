@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G2.4 Practicum: een moeilijk probleem aanpakken"
+title: "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
 ---

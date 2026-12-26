@@ -1,4 +1,4 @@
-# Antwoorden G3.1: Logica
+# Antwoorden G3.1: Logica: precies opschrijven wat een programma doet
 
 ## Opdracht 1
 

@@ -1,4 +1,4 @@
-# Lesplan P.10: Testen met echte gebruikers
+# Lesplan P.10: Eindproject 10: testen met echte gebruikers
 
 "Dit snapt iedereen," zegt Daan over zijn programma. Dan gaat Ria ermee aan de slag. Ze aarzelt, krijgt een foutmelding en zegt na afloop dat het prima ging. Je moet dus kijken in plaats van vragen. Elke groep laat twee mensen hardop denkend een taak doen en zegt zelf niets. Van wat ze zien maken de leerlingen problemen met een cijfer voor de ernst, en de ergste lossen ze op.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij de afsluitende opdrachten; vwo rekent ook uit hoeveel testers genoeg zijn |
 | **Duur** | 50 minuten; les 10 van de 12 lessen van het eindproject |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.9 Bouwronde 4: afmaken en opruimen |
-| **Volgende les** | P.11 Presenteren en opleveren |
+| **Vorige les** | P.9 Eindproject 9: afmaken en opruimen |
+| **Volgende les** | P.11 Eindproject 11: presenteren en opleveren |
 | **Voorkennis** | de drie vragen voor de ernst en de schaal 1 tot 4 (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), alle tests opnieuw na een verandering en een bekend gebrek opschrijven (D1.24, D1.25), het eigen product met eisenlijst en ontwerp (P.1 tot en met P.3), de demo waarbij de gebruiker bedient en de makers zwijgen, met opdrachtkaart en haakmoment (P.7) |
 
 **Mijlpaal 10: het testrapport.** Het is bewijs voor onderdeel 6, gebruikerstest en feedback verwerken. Een goed rapport heeft:

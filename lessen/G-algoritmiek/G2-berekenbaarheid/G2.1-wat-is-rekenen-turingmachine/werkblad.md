@@ -1,4 +1,4 @@
-# Werkblad G2.1: Wat is rekenen? De Turingmachine
+# Werkblad G2.1: De Turingmachine: wat is rekenen?
 
 Naam: ______________________  Klas: __________
 

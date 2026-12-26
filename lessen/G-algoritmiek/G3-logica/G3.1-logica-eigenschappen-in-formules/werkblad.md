@@ -1,4 +1,4 @@
-# Werkblad G3.1: Logica
+# Werkblad G3.1: Logica: precies opschrijven wat een programma doet
 
 Naam: ............................................  Klas: ..............
 

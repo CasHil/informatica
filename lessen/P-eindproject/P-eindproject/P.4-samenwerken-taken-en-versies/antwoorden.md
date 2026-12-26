@@ -1,4 +1,4 @@
-# Antwoorden P.4: Samenwerken, taken en versies
+# Antwoorden P.4: Eindproject 4: taken, planning en versiebeheer
 
 De uitvoer is gemaakt met Python 3.13 en git 2.43 in een proefmap. De id's in de geschiedenis (zeven tekens) zijn per computer anders.
 

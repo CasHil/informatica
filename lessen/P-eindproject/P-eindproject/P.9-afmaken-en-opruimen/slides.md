@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.9 Bouwronde 4: afmaken en opruimen"
+title: "P.9 Eindproject 9: afmaken en opruimen"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---

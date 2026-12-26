@@ -1,4 +1,4 @@
-# Lesplan P.11: Presenteren en opleveren
+# Lesplan P.11: Eindproject 11: presenteren en opleveren
 
 Twee verkooppraatjes over hetzelfde programma. Na het eerste weet Ria dat het in Python gemaakt is, na het tweede of ze er iets aan heeft. De leerlingen bereiden hun eigen verhaal van twee minuten voor, met een proef en eerlijk erbij wat nog niet werkt. Daarna is er markt: de helft vertelt, de andere helft loopt rond en geeft feedback. Aan het eind levert elke groep alles in.
 
@@ -10,8 +10,8 @@ Twee verkooppraatjes over hetzelfde programma. Na het eerste weet Ria dat het in
 | **Niveau** | havo en vwo, met een eigen route bij het voorbereiden en bij de opleveropdracht |
 | **Duur** | 50 minuten; les 11 van de 12 lessen van het eindproject |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.10 Testen met echte gebruikers |
-| **Volgende les** | P.12 Terugkijken: wat heb je gemaakt en wat doet het met mensen? |
+| **Vorige les** | P.10 Eindproject 10: testen met echte gebruikers |
+| **Volgende les** | P.12 Eindproject 12: terugkijken op je project |
 | **Voorkennis** | het testrapport met bekende gebreken (P.10), een demo met een voorbereide proef, de vier onderdelen en de eindbalans (D1.25), een product met eisenlijst en tests (P.2, P.5 tot en met P.9), de README met vier vragen (P.9), de repository van de groep (P.4, P.5) |
 
 **Mijlpaal 11: opgeleverd en gepresenteerd.** Vandaag is bewijs voor onderdeel 7, oplevering en presentatie, en voor het samenwerken per leerling (onderdeel 8). Niveau 2 vraagt een compleet opleverdossier en een pitch met probleem, gebruiker, proef en terugblik, waarin iedereen spreekt. Niveau 3 vraagt ook een reactie van de gebruiker en vragen beantwoorden zonder af te lezen. De vier criteria van de feedbackkaart (elk 0 tot 3):

@@ -1,4 +1,4 @@
-# Werkblad G1.6: P en NP
+# Werkblad G1.6: P en NP: makkelijk te controleren, moeilijk te vinden
 
 Naam: ............................................  Klas: ..............
 

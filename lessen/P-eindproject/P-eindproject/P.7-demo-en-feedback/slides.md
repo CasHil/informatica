@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.7 Tussentijdse demo en feedback"
+title: "P.7 Eindproject 7: demo en feedback"
 info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---

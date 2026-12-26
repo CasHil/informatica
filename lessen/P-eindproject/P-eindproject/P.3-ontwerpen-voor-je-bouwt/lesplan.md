@@ -1,4 +1,4 @@
-# Lesplan P.3: Ontwerpen voor je bouwt
+# Lesplan P.3: Eindproject 3: een ontwerp maken
 
 Yara en Daan schrijven allebei een functie die goed werkt. Ze voegen ze samen en krijgen een foutmelding. Wie deed het fout? Niemand: ze hadden niets afgesproken. Een ontwerp is dus een belofte aan elkaar. De groepen maken functiekaarten, schetsen hun schermen en verdelen het product in lagen. De proef op de som: kan een andere groep jullie functie gebruiken zonder de code te zien?
 
@@ -10,8 +10,8 @@ Yara en Daan schrijven allebei een functie die goed werkt. Ze voegen ze samen en
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 3 van het eindproject (P.1 tot en met P.12) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.2 Eisen opstellen |
-| **Volgende les** | P.4 Samenwerken: taken, planning en versiebeheer |
+| **Vorige les** | P.2 Eindproject 2: eisen opstellen |
+| **Volgende les** | P.4 Eindproject 4: taken, planning en versiebeheer |
 | **Voorkennis** | de eisenlijst uit P.2 (moet-eisen met criteria); een kaart per ding en een lijst van dictionaries (C2.1, D1.16, D1.17); de functiekaart: naam, erin, eruit (D1.19); `print` tegenover `return` (D1.11); bestanden lezen en schrijven met `open` (D1.18); de drie vragen van een interface: wat kan ik hier doen, wat gebeurt er nu, wat als ik iets fout doe (F1.1); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 met vier tot zes moet-eisen. Een groep zonder eisenlijst ontwerpt vandaag met Noors vier moet-eisen uit P.2 (reacties invoeren, tonen wie komt, melden of er genoeg spelers zijn, bewaren in een bestand). E1.1 heeft de drie lagen behandeld. P.4 verdeelt de taken met dit ontwerp.

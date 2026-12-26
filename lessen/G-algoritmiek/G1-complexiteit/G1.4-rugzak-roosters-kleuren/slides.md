@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren"
+title: "G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---

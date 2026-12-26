@@ -1,4 +1,4 @@
-# Werkblad G2.3: Het stopprobleem
+# Werkblad G2.3: Het stopprobleem: wat geen computer kan
 
 Naam: ______________________  Klas: __________
 

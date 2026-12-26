@@ -1,4 +1,4 @@
-# Antwoorden G1.1: Hoe hard groeit het werk?
+# Antwoorden G1.1: Hoe hard groeit het werk van een algoritme?
 
 Rekenafspraak: 10⁹ stappen per seconde. Een dag is 86 400 s, dus 8,64 · 10¹³ stappen.
 

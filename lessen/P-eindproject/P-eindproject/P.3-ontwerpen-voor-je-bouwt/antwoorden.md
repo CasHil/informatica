@@ -1,4 +1,4 @@
-# Antwoorden P.3: Ontwerpen voor je bouwt
+# Antwoorden P.3: Eindproject 3: een ontwerp maken
 
 Het beoordelingsmodel van het hele eindproject staat in de [antwoorden van P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject). Deze les is mijlpaal 3 en onderdeel 3 (ontwerp, 10 procent, samen).
 

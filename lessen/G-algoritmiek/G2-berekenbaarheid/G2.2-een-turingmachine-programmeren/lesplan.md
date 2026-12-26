@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G2.1 Wat is rekenen? De Turingmachine |
+| **Vorige les** | G2.1 De Turingmachine: wat is rekenen? |
 | **Volgende les** | G2.3 Het stopprobleem: wat geen computer kan |
 | **Voorkennis** | de Turingmachine, de notatie `q0 1 1 → q0`, `_`, `stop`, stoppen en vastlopen, de spoortabel van een machine (G2.1); een binair getal omzetten naar decimaal en terug (C4.1); toestand en overgang van een automaat (B3.1 tot en met B3.4); gewoon geval en randgeval bij testen (D1.23, D2.3) |
 

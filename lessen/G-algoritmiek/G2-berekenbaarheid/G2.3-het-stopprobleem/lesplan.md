@@ -11,7 +11,7 @@ Is het getal even, deel dan door twee. Is het oneven, doe keer drie plus één. 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | G2.2 Een Turingmachine programmeren |
-| **Volgende les** | G2.4 Practicum: een moeilijk probleem aanpakken |
+| **Volgende les** | G2.4 Practicum: een moeilijk probleem aanpakken met een programma |
 | **Voorkennis** | een machine die nooit stopt, in tegenstelling tot een machine die vastloopt (G2.1, G2.2 opdracht 4); een `while`-lus (D1.7), een functie met een parameter (D1.10, D1.11) en `True` en `False`; te traag door groei, het handelsreizigersprobleem (G1.1 tot en met G1.5); een bestand regel voor regel lezen met `with open(...)` en `for` (D1.18) voor vier regels code op slide 9 |
 
 **De kern van de les.** Er bestaat geen programma `stopt(programma, invoer)` dat voor elk programma en elke invoer zegt of `programma(invoer)` ooit stopt. Het bewijs is de tegenspraak van Turing (1936) met het hulpprogramma `dwars`. De klas ontdekt de vraag eerst met het 3n+1-programma, waarvan niemand weet of het altijd stopt.

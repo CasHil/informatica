@@ -1,4 +1,4 @@
-# Antwoorden P.2: Eisen opstellen
+# Antwoorden P.2: Eindproject 2: eisen opstellen
 
 Het beoordelingsmodel van het hele eindproject staat in de [antwoorden van P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject). Deze les is mijlpaal 2 en onderdeel 2 (eisen, 10 procent, samen).
 

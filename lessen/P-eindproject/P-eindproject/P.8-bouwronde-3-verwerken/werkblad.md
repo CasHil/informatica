@@ -1,4 +1,4 @@
-# Werkblad P.8: Bouwronde 3, verwerken wat de demo opleverde
+# Werkblad P.8: Eindproject 8: feedback verwerken
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
 

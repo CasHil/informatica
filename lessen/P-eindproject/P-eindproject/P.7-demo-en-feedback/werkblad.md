@@ -1,4 +1,4 @@
-# Werkblad P.7: Tussentijdse demo en feedback
+# Werkblad P.7: Eindproject 7: demo en feedback
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
 

@@ -1,4 +1,4 @@
-# Lesplan P.6: Bouwronde 2, verder bouwen en testen
+# Lesplan P.6: Eindproject 6: verder bouwen en testen
 
 De kern werkt, zegt de groep. Maar hoeveel van de vier criteria hebben een test? Twee, en bij een van de andere gaat het mis zodra je het probeert. De leerlingen maken bij elk criterium van hun eigen eisen een test, herstellen wat rood wordt en draaien daarna alles opnieuw. Fouten krijgen een kaart op het bord met een naam erop, zodat er niets blijft liggen. Ondertussen bouwen ze verder.
 
@@ -10,8 +10,8 @@ De kern werkt, zegt de groep. Maar hoeveel van de vier criteria hebben een test?
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 6 van het eindproject van 12 lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.5 Bouwronde 1: de kern |
-| **Volgende les** | P.7 Tussentijdse demo en feedback |
+| **Vorige les** | P.5 Eindproject 5: de kern bouwen |
+| **Volgende les** | P.7 Eindproject 7: demo en feedback |
 | **Voorkennis** | de dunste lijn, de kern en het afteken-punt, de stand-up, werken met ophalen, vastleggen en delen (P.5); het takenbord en een goede commitboodschap (P.4); gewoon geval, randgeval en ongeldig, en `assert` (D2.3); de vijf stappen van het debuggen: naspelen, inperken, vermoeden, herstellen, opnieuw testen (D2.2); een melding in drie delen en na een verandering alle tests opnieuw (D1.24); het zoekgebied (D1.23); uit P.2: eisen met acceptatiecriteria |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst met criteria (P.2), functiekaarten (P.3), een bord (P.4) en een kern die draait (P.5). Scherm, logica en gegevens zijn de onderdelen uit het ontwerp van P.3.

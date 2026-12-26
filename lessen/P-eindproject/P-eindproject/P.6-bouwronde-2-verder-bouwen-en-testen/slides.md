@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.6 Bouwronde 2: verder bouwen en testen"
+title: "P.6 Eindproject 6: verder bouwen en testen"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
 ---

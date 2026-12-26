@@ -1,4 +1,4 @@
-# Antwoorden P.5: Bouwronde 1, de kern
+# Antwoorden P.5: Eindproject 5: de kern bouwen
 
 De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst voor Noor, trainer van een jeugdteam; M1 is het percentage aanwezig per speler tonen.
 

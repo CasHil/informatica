@@ -1,4 +1,4 @@
-# Werkblad P.4: Samenwerken, taken en versies
+# Werkblad P.4: Eindproject 4: taken, planning en versiebeheer
 
 Naam: ............................................  Groep: ..............
 

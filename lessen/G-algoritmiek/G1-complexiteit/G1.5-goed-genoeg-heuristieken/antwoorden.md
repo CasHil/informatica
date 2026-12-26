@@ -1,4 +1,4 @@
-# Antwoorden G1.5: Goed genoeg
+# Antwoorden G1.5: Heuristieken: snel een oplossing die goed genoeg is
 
 Alle getallen zijn met Python nagerekend (`rondes.py`). Sommen met de afstandstabel (op één decimaal afgerond) kunnen 0,1 tot 0,2 afwijken van de exacte lengte; reken dat goed.
 

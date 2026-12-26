@@ -11,7 +11,7 @@ De fotoclub deelt één account met acht leden en krijgt drie strenge regels. Ho
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F4.1 Social engineering: hoe oplichters mensen misleiden |
-| **Volgende les** | P.1 Een kans zien: voor wie maak je wat? (eindproject; deze les bouwt daar niet op voor) |
+| **Volgende les** | P.1 Eindproject 1: een probleem en een gebruiker kiezen (eindproject; deze les bouwt daar niet op voor) |
 | **Voorkennis** | uit F4.1: de vijf hefbomen, "stop, controleer, meld" en schaamte als reden om niets te melden; uit E2.2 en E2.3: versleuteling, de tweede stap bij het inloggen, updates, back-up (en firewall, hash met zout) |
 
 Uit E2 komen tweestapsverificatie (in E2.3 "de tweede stap"), updates, back-up en versleuteling. Nieuw in deze les zijn de wachtwoordmanager, de goedkeuringsstap (vierogenprincipe), accounts met rollen (minste rechten) en logbestanden (meldcultuur). Zeg bij die nieuwe technieken in één zin wat het systeem doet: de les gaat over de afspraak, niet over de techniek.

@@ -1,4 +1,4 @@
-# Lesplan G2.1: Wat is rekenen? De Turingmachine
+# Lesplan G2.1: De Turingmachine: wat is rekenen?
 
 Eén leerling is een machine zonder verstand. Hij zet een vinger op een vakje, zoekt de regel op zijn kaart en doet precies wat er staat. Na acht stappen blijkt er iets uitgerekend te zijn, terwijl de machine geen idee had waarvan. Zo maken de leerlingen kennis met de Turingmachine. Ze voeren er zelf een uit en beschrijven dezelfde berekening ook in Python en in machinetaal.
 
@@ -10,7 +10,7 @@ Eén leerling is een machine zonder verstand. Hij zet een vinger op een vakje, z
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.5 Goed genoeg: heuristieken (vwo: G1.6 P en NP) |
+| **Vorige les** | G1.5 Heuristieken: snel een oplossing die goed genoeg is (vwo: G1.6 P en NP) |
 | **Volgende les** | G2.2 Een Turingmachine programmeren |
 | **Voorkennis** | toestand, overgang en overgangstabel van een eindige automaat (B3.1 tot en met B3.4); de spoortabel (D1.7); een lijst en een dictionary (D1.13, D1.16) en een functie met `while` voor het huiswerk; een processor die opdrachten uitvoert (E1.2, E1.3) en dat Python naar machinecode wordt vertaald (E1.5); stappen tellen en lineair (B1.7, G1.1) voor vwo-opdracht 6 |
 

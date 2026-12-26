@@ -1,4 +1,4 @@
-# Werkblad G2.4: Practicum: een moeilijk probleem aanpakken
+# Werkblad G2.4: Practicum: een moeilijk probleem aanpakken met een programma
 
 Naam: ______________________  Klas: __________  Partner: ______________________
 

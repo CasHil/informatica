@@ -1,4 +1,4 @@
-# Werkblad P.3: Ontwerpen voor je bouwt
+# Werkblad P.3: Eindproject 3: een ontwerp maken
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 

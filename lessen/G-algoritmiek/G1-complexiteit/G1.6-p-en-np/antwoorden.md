@@ -1,4 +1,4 @@
-# Antwoorden G1.6: P en NP
+# Antwoorden G1.6: P en NP: makkelijk te controleren, moeilijk te vinden
 
 ## Opdracht 1
 

@@ -1,4 +1,4 @@
-# Lesplan G3.1: Logica, eigenschappen van een programma in formules
+# Lesplan G3.1: Logica: precies opschrijven wat een programma doet
 
 "De deur gaat open bij een geldige pas en lesuur of alarm." De pas is ongeldig en het alarm gaat af. Open of dicht? De klas is verdeeld, want je kunt de zin op twee manieren lezen. In deze les schrijven de leerlingen zulke eisen op als formule, zodat er nog maar één lezing overblijft. Met een waarheidstabel zoeken ze het geval waarin een programma de eis breekt, en daar maken ze een test van.
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G2.5 Eindopdracht: is dit probleem haalbaar? (G3.1 staat los van G1 en G2) |
+| **Vorige les** | G2.5 Eindopdracht: is dit probleem haalbaar voor een computer? (G3.1 staat los van G1 en G2) |
 | **Volgende les** | geen in thema G (dit is de laatste les van het thema) |
 | **Voorkennis** | vergelijkingen geven `True` of `False` (D1.5); `and`, `or`, `not` en samengestelde voorwaarden (D1.6); een functie met `return` (D1.10, D1.11); testgevallen en een tegenvoorbeeld (D2.3, B1.8); `for` met een lijst (D1.14) voor het huiswerk |
 

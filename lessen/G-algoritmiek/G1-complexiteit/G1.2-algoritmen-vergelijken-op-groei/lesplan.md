@@ -10,8 +10,8 @@ Selection sort en merge sort krijgen allebei één seconde. Hoeveel getallen hal
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.1 Hoe hard groeit het werk? |
-| **Volgende les** | G1.3 Het handelsreizigersprobleem |
+| **Vorige les** | G1.1 Hoe hard groeit het werk van een algoritme? |
+| **Volgende les** | G1.3 Het handelsreizigersprobleem: de kortste rondreis |
 | **Voorkennis** | n, complexiteit, polynomiaal, exponentieel, haalbaar en 10⁹ stappen per seconde (G1.1); selection sort doet n(n − 1)/2 vergelijkingen (B1.5, B1.7); merge sort voegt samen in lagen (B1.6); binair zoeken halveert (B1.3). Voor het huiswerk: functies met `return` (D1.10, D1.11) |
 
 **Havo en vwo.** Voor havo zijn n · log₂ n en het kruispunt nieuw. Vwo kent uit B1.10 de O-notatie en weet dat een O(n²)-algoritme bij kleine n kan winnen; voor hen is slide 13 herkenning en gaat opdracht 5 verder. De O-notatie komt vandaag niet terug.

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.1 Een kans zien: voor wie maak je wat?"
+title: "P.1 Eindproject 1: een probleem en een gebruiker kiezen"
 info: Informatica havo/vwo, eindproject kern, les 1.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Voor wie maak je wat?
 
 <!--
-Les P.1, eerste les van het eindproject (12 lessen). Vorige les: de laatste les van het kernprogramma (F4.2 Veilig werken met afspraken en gewoontes). Volgende les: P.2 Eisen opstellen.
+Les P.1, eerste les van het eindproject (12 lessen). Vorige les: de laatste les van het kernprogramma (F4.2 Veilig werken met afspraken en gewoontes). Volgende les: P.2 Eindproject 2: eisen opstellen.
 Klaarleggen: de groepsindeling (groepen van 3 of 4) bij de deur, wisbordjes en stiften, het werkblad (één per leerling, de bladen 1 tot en met 3 één per groep), de drie gebruikerskaarten (zie lesplan), exit-tickets.
 De korte versie van het project en de beoordeling staat op het werkblad; vandaag zeg ik die kort bij slide 8.
 -->

@@ -1,4 +1,4 @@
-# Antwoorden G2.1: Wat is rekenen? De Turingmachine
+# Antwoorden G2.1: De Turingmachine: wat is rekenen?
 
 Alle uitkomsten zijn nagerekend met `turing.py`.
 

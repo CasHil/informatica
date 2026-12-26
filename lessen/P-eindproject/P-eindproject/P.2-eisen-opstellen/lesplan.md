@@ -1,4 +1,4 @@
-# Lesplan P.2: Eisen opstellen
+# Lesplan P.2: Eindproject 2: eisen opstellen
 
 Noor heeft negen wensen, en jij streept ze één voor één door. Is haar probleem dan nog opgelost? De klas antwoordt met een vuist of een vlakke hand, en is het niet altijd eens. Zo ontdekken de leerlingen het verschil tussen wat moet en wat leuk is. Daarna schrijft elke groep vier tot zes eisen op voor de eigen gebruiker, met erbij hoe je test of het gelukt is.
 
@@ -10,8 +10,8 @@ Noor heeft negen wensen, en jij streept ze één voor één door. Is haar proble
 | **Niveau** | havo en vwo, met eigen basiseisen voor het product |
 | **Duur** | 50 minuten; les 2 van het eindproject (P.1 tot en met P.12) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.1 Een kans zien: voor wie maak je wat? |
-| **Volgende les** | P.3 Ontwerpen voor je bouwt |
+| **Vorige les** | P.1 Eindproject 1: een probleem en een gebruiker kiezen |
+| **Volgende les** | P.3 Eindproject 3: een ontwerp maken |
 | **Voorkennis** | het kansblad uit P.1: een gebruiker, een interviewblad met verhalen met feiten, een contextkaart, een probleemstelling; een eis begint met "Het programma" en je kunt hem testen (D1.9); een test heeft een invoer en een verwachte uitkomst, een gewoon geval en een randgeval (D1.9, D2); kern en uitbreidingen (D1.22) |
 
 **Aanname over de buren.** De groepen hebben het interview uit P.1 gedaan en brengen het interviewblad mee. Een groep zonder interview werkt vandaag met het reserveblad over Noor en doet het interview thuis. P.3 begint bij de eisenlijst.

@@ -1,4 +1,4 @@
-# Lesplan G2.4: Practicum: een moeilijk probleem aanpakken
+# Lesplan G2.4: Practicum: een moeilijk probleem aanpakken met een programma
 
 Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart.
 
@@ -11,7 +11,7 @@ Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De 
 | **Duur** | 50 minuten; practicumles. De les is de eerste van twee lessen waarmee thema G voor het schoolexamen wordt afgesloten (G2.4 en G2.5) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | G2.3 Het stopprobleem: wat geen computer kan |
-| **Volgende les** | G2.5 Eindopdracht: is dit probleem haalbaar? |
+| **Volgende les** | G2.5 Eindopdracht: is dit probleem haalbaar voor een computer? |
 | **Voorkennis** | per extra voorwerp of stad groeit het werk met een vaste factor, en haalbaar is een kwestie van de tijd die je wilt wachten (G1.1, G1.2); het handelsreizigersprobleem met (n−1) × ... × 1 routes (G1.3); 2ⁿ rugzakken, kandidaat en nakijken (G1.4); de gulzige regel en de kwaliteit in procenten (G1.5); een bestand draaien, een lijst en een `for`-lus aanpassen, `time.perf_counter()` (D1.7, D1.13, D1.14, D1.21, B1.7) |
 
 **Het practicum in het kort.** G2.3 eindigde met makkelijk, te traag en onmogelijk; deze les gaat over "te traag". Elk tweetal kiest een spoor: A de rondreis (`rondreis.py`, G1.3 en G1.5) of B de rugzak (`rugzak.py`, G1.4 en G1.5). Het tweetal meet hoe lang alles proberen duurt, rekent door naar grotere n, zoekt de grens van een minuut en meet de kwaliteit van de gulzige regel op drie kaarten. Elke leerling vult een **meetkaart** in: het bewijs voor de eindopdracht in G2.5. Havoleerlingen die G1.6 hebben overgeslagen, missen niets: P en NP komen niet voor.
