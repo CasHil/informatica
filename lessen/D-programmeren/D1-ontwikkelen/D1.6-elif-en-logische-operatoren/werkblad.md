@@ -154,7 +154,7 @@ else:
 
 ## Opdracht 5: draai een voorwaarde om met not
 
-> **Zo werkt not.** `not` maakt van `True` `False`, en van `False` `True`. Zet haakjes om de voorwaarde die je omdraait.
+> **Zo werkt not.** `not True` is `False`, en `not False` is `True`. Zet haakjes om de hele voorwaarde achter `not`.
 >
 > ```python
 > if not (leeftijd >= 16):
@@ -254,14 +254,14 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** In de eerste rij is `15 >= 12` True en `15 < 18` ook True. Kijk nu in de tabel bovenaan bij `and`.
 - **Opdracht 3, hint 1.** Welke vraag hoeft Python niet meer te stellen als een eerdere al `True` was?
 - **Opdracht 3, hint 2.** De eerste stap bij a: de tweede `if` wordt `elif leeftijd < 18:`.
-- **Opdracht 3, hint 3.** Bij c: in welk blok komt iemand van 70 nu terecht? Die vraag van 65 moet daarvóór komen.
+- **Opdracht 3, hint 3.** Bij c: loop het programma door met 70. Bij welke vraag is het antwoord voor het eerst `True`?
 - **Opdracht 4, hint 1.** Bij a: welk woord uit de regel wordt `and` of `or`?
 - **Opdracht 4, hint 2.** Bij b: kijk wat er rechts van `or` staat. Is dat een vergelijking?
-- **Opdracht 5, hint 1.** Reken eerst uit wat tussen de haakjes staat. Draai die uitkomst daarna om.
+- **Opdracht 5, hint 1.** Reken eerst uit wat tussen de haakjes staat. Neem daarna het tegenovergestelde.
 - **Opdracht 5, hint 2.** Bij c: welke leeftijden zijn niet "16 of ouder"? Kijk goed naar 16 zelf.
-- **Opdracht 6, hint 1.** Python stelt de tweede vraag alleen als de eerste `True` is.
+- **Opdracht 6, hint 1.** Kijk naar het inspringen. Wanneer komt Python bij de tweede vraag?
 - **Opdracht 6, hint 2.** Bij b: welke twee dingen moeten allebei kloppen voor `Loop maar door.`?
-- **Opdracht 7, hint 1.** Vul de kolommen van links naar rechts in. `not` draait een uitkomst om.
+- **Opdracht 7, hint 1.** Vul de kolommen van links naar rechts in. `not` geeft steeds het tegenovergestelde.
 - **Opdracht 7, hint 2.** Bij d: kijk naar kolom b. Wat gebeurt er met `and` als `not` naar binnen gaat?
 - **Opdracht 8, hint 1.** Welke leeftijden horen bij 8 euro? Dat zijn twee eisen tegelijk.
 - **Opdracht 8, hint 2.** De eerste `if` mag blijven. De tweede begint zo: `if leeftijd >= 12 and`

@@ -383,7 +383,7 @@ Thuis havo: 3c, 3d, 4 en 5. Thuis vwo: 4, 6 en 7.
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 6 en 7 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6 en 8).
-Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif.
+Opdracht 3, 4a, 6 en 8 zijn op de computer. Bij opdracht 3 repareren ze het kaartjesprogramma met elif.
 Na de eerste twee minuten ga ik naar wie controle 6 of 7 fout had: samen doen we opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: elif laten inspringen, een voorwaarde achter else zetten, en bij and of or maar aan één kant een vergelijking schrijven.
 Iedereen vult eerst de laatste twee rijen van opdracht 1d in.
@@ -436,5 +436,5 @@ layout: end
 Volgende les: herhalen met while
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.7. Je programma kan nu kiezen, maar loopt nog steeds één keer van boven naar beneden. Een spel vraagt net zo lang door tot je het goed hebt. Daarvoor moet een programma een stuk kunnen herhalen.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.7. Je programma kan nu kiezen, maar loopt nog steeds één keer van boven naar beneden. Een spel vraagt net zo lang door tot je het goed hebt. Daarvoor moet een programma een stuk kunnen herhalen.
 -->

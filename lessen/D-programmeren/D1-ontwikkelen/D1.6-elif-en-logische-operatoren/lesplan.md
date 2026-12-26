@@ -60,7 +60,7 @@ Vraag daarna mondeling:
 - "Hoeveel wegen heeft dit programma?" Twee. "Vandaag hebben we er meer nodig."
 - Uit S.2 (de les met de robot): "Wat doet de robot als je twee opdrachten in de verkeerde volgorde zet?" Hij voert ze gewoon in die volgorde uit. Dat heb je nodig op slide 9.
 
-Ging vraag 2 van het exit-ticket van D1.5 (keuzes met if en else) slecht? Teken dan eerst het stroomschema van die les op het bord, met 12 als balletje.
+Ging vraag 2 van het exit-ticket van D1.5 (keuzes met if en else) slecht? Teken dan eerst het stroomdiagram van die les op het bord, met 12 als balletje.
 
 ## Uitleg in kleine stappen
 
@@ -145,7 +145,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 10 minuten.** Begin pas als moment 6 en 7 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3a en 3b.
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 4, daarna 6 en 8. Opdracht 3 en 4a zijn op de computer.
+De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 4, daarna 6 en 8. Opdracht 3, 4a, 6 en 8 zijn op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -207,6 +207,6 @@ Na de les: vraag 1 `goud` … %, `zilver` of beide … %. Vraag 2 goed … %, an
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
-- Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4 en 6.
+- Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4, 6 en 8.
 - Wie `else if` typt of een voorwaarde achter `else` zet, krijgt in Python 3.10 en nieuwer `SyntaxError: expected ':'`, in oudere versies `SyntaxError: invalid syntax`.
 - Unplugged, als alternatief: [Dobbelen met booleans](https://www.informaticaunplugged.nl/de-werkvormen/dobbelen-met-booleans/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 20 minuten). Een dobbelspel met regels als NIET (3 OF 6); dient doel 2. Haal de bestanden van hun site.
