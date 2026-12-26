@@ -3,7 +3,7 @@
     "component": "Identiek",
     "slug": "toeval-in-testresultaten",
     "titel": "Toeval in testresultaten",
-    "intro": "Versie A en B zijn hier **precies dezelfde knop**, elk getest met 10 gebruikers; een gevulde stip is een gebruiker bij wie de taak lukt. Voorspel steeds of B beter is, en ga met **Volgende** naar meer rondes. In het staafdiagram is geel: B minstens 2 hoger, en donker: A minstens 2 hoger.",
+    "intro": "Hoe vaak lijkt een knop beter dan precies dezelfde knop? Elke stip is een gebruiker, gevuld is gelukt; geel is B minstens 2 hoger, donker A. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -43,7 +43,7 @@
     "dia": 9,
     "slug": "de-schudtest",
     "titel": "De schudtest",
-    "intro": "Bij 20 gebruikers per versie haalt A 12 en B 16: B min A is +4. In een schudtest gooi je alle gebruikers in één pot, alsof A en B niet verschillen, en deel je ze steeds opnieuw in tweeën. Ga met **Volgende** door de stappen en kijk hoe vaak toeval alleen zo'n verschil geeft.",
+    "intro": "Hoe vaak geeft toeval alleen al een verschil van 4? A haalt 12 van 20 en B 16. Klik op **Start** en daarna op **Volgende**: alle gebruikers gaan in één pot en worden geschud.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -105,7 +105,7 @@
     "component": "Groepsgrootte",
     "slug": "hoeveel-gebruikers-heb-je-nodig",
     "titel": "Hoeveel gebruikers heb je nodig",
-    "intro": "Versie A haalt steeds 60% en versie B 80%; alleen het aantal gebruikers per versie verandert. Het getal bij elke balk is de kans dat toeval alleen zo'n verschil geeft, en de gele lijn is 5%. Voorspel het getal bij de volgende rij en klik dan op **Volgende**.",
+    "intro": "Hoeveel testers heb je nodig om toeval uit te sluiten? A haalt steeds 60% en B 80%, en de gele lijn is 5%. Klik op **Start**, voorspel de volgende rij en klik op **Volgende**.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",

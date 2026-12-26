@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt uit wanneer je mag zeggen dat een nieuwe versie beter is.
+
 ## Opdracht 1: het dobbelspel
 
 Gooi 10 keer voor versie A en 10 keer voor versie B, met dezelfde dobbelsteen. Elke worp is één gebruiker: 1 tot en met 4 is gelukt, 5 of 6 is mislukt.
@@ -92,11 +94,11 @@ print("vals alarm:", alarm, "van", TESTS)
 
 **a.** Voorspel eerst hoeveel van de 200 tests een vals alarm geven bij een grens van 0,05. Draai het programma daarna drie keer en vergelijk: ........ ........ ........ (van 200)
 
-**b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schat het met je uitkomsten bij a: dat is de kans per knop, en het team probeert het 20 keer.
+**b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schrijf een schatting op. Gebruik je uitkomsten bij a: dat is de kans per knop, en het team probeert het 20 keer.
 
 ...............................................................................................
 
-**c.** Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Wat is er mis met die zin?
+**c.** Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Schrijf op wat er mis is met die zin.
 
 ...............................................................................................
 
@@ -120,11 +122,11 @@ Een webwinkel test twee versies van de bestelknop, met 5000 gebruikers per versi
 
 **a.** Zet in `schudtest.py` `GROEP = 5000`, `GELUKT_A = 3000` en `GELUKT_B = 3100`, en draai het. Wat is de toevalskans? ........
 
-**b.** Is het verschil aangetoond?
+**b.** Schrijf op of het verschil aangetoond is.
 
 ...............................................................................................
 
-**c.** Versie B kost de webwinkel drie dagen werk en een duurder abonnement. Welke twee vragen moet het team nog beantwoorden voordat het B kiest?
+**c.** Versie B kost de webwinkel drie dagen werk en een duurder abonnement. Schrijf twee vragen op die het team nog moet beantwoorden voordat het B kiest.
 
 ...............................................................................................
 
@@ -139,3 +141,21 @@ Een webwinkel test twee versies van de bestelknop, met 5000 gebruikers per versi
 **b.** Zet `RONDES = 100` en draai nog vijf keer. Liggen de uitkomsten nu verder uit elkaar of dichter bij elkaar? Leg uit waarom.
 
 ...............................................................................................
+
+**c.** Een team draait met `RONDES = 100` en krijgt 0,048. Zoek uit of het team dan "aangetoond" mag zeggen. Schrijf op wat je deed.
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Trek het aantal van A af van het aantal van B. Is A groter, dan komt er een minteken voor.
+- **Opdracht 2, hint 1.** Verander alleen de drie regels bovenaan en draai het programma opnieuw.
+- **Opdracht 2, hint 2.** Leg het getal achter `toevalskans:` naast 0,05. Is het groter of kleiner?
+- **Opdracht 3, hint 1.** Bij b: hoeveel van de 200 tests gaven een vals alarm? Schrijf dat als deel van 200.
+- **Opdracht 3, hint 2.** Stel dat je 20 keer mag gooien. Is de kans op een zeldzame worp dan groter?
+- **Opdracht 4, hint 1.** Gebruik je rijen b en c van opdracht 2.
+- **Opdracht 5, hint 1.** Wat levert het verschil op, en wat kost het?
+- **Opdracht 6, hint 1.** Vergelijk de grootste en de kleinste uitkomst bij 1000 en bij 100 rondes.
+- **Opdracht 6, hint 2.** Bij c: draai dezelfde test een paar keer. Blijft het antwoord aan dezelfde kant van 0,05?

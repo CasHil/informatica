@@ -56,6 +56,8 @@ Let bij nakijken op drie dingen: staat er "niet aangetoond" met de getallen (21%
 
 **b.** (I) Verder uit elkaar, bijvoorbeeld 0,03, 0,02, 0,00, 0,01 en 0,04. Met minder rondes telt één ronde zwaarder, dus de schatting is minder precies.
 
+**c.** (I) Nee, nog niet. Met 100 rondes schommelt de uitkomst rond 0,05 makkelijk 0,02 omhoog of omlaag. Goed: `RONDES` veel groter maken, bijvoorbeeld 100000, en dan pas kiezen. Fout: opnieuw draaien tot er een getal onder 0,05 uitkomt.
+
 ## Exit-ticket
 
 1. (T2) Ja, dat kan. Bij twee gelijke knoppen komt een verschil van 3 of meer, in welke richting dan ook, in ongeveer 1 op 4 rondes voor (23% bij 10 gebruikers per versie en slagingskans 2/3). Dat is toeval. (Doel 1.) Een goed antwoord noemt toeval en zegt dat de groepen klein zijn. Fout: "dan is B beter" of "dan is de test fout".
