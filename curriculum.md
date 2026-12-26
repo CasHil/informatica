@@ -210,7 +210,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| G1.1 | [Hoe hard groeit het werk?](lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk/lesplan.md) | hv |
+| G1.1 | [Hoe hard groeit het werk van een algoritme?](lessen/G-algoritmiek/G1-complexiteit/G1.1-hoe-hard-groeit-het-werk/lesplan.md) | hv |
 | G1.2 | [Algoritmen vergelijken op groei](lessen/G-algoritmiek/G1-complexiteit/G1.2-algoritmen-vergelijken-op-groei/lesplan.md) | hv |
 | G1.3 | [Het handelsreizigersprobleem: de kortste rondreis](lessen/G-algoritmiek/G1-complexiteit/G1.3-het-handelsreizigersprobleem/lesplan.md) | hv |
 | G1.4 | [Meer moeilijke problemen: rugzak, roosters, kleuren](lessen/G-algoritmiek/G1-complexiteit/G1.4-rugzak-roosters-kleuren/lesplan.md) | hv |

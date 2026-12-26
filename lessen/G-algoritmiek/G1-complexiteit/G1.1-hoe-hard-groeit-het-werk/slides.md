@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.1 Hoe hard groeit het werk?"
+title: "G1.1 Hoe hard groeit het werk van een algoritme?"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---
 
 # Hoe hard groeit het werk?
 
-Complexiteit van algoritmen
+Kan een snelle computer alles aan?
 
 <!--
 Les G1.1, de eerste les van thema G. Vorige les: B1.7 (stappen tellen) en voor vwo B1.10. Volgende les: G1.2 Algoritmen vergelijken op groei.
@@ -20,9 +20,9 @@ Klaarleggen: wisbordjes en stiften, werkblad G1.1 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Bij n = 100 zijn het 10 000 stappen
+# Hoeveel stappen zijn het bij n = 300?
 
-Een algoritme groeit kwadratisch en doet bij n = 100 ongeveer 10 000 stappen. Ongeveer hoeveel stappen bij n = 300?
+Een algoritme groeit kwadratisch. Bij n = 100 doet het ongeveer 10 000 stappen.
 
 <Keuze :opties="['30 000', '60 000', '90 000', '900 000']" :goed="2" />
 
@@ -36,7 +36,7 @@ Tweede vraag, mondeling, uit B1.3: "Binair zoeken heeft bij 1000 elementen hoogs
 
 ---
 
-# Zes lessen, één vraag: wanneer is werk te veel?
+# Eerst zes lessen: wanneer is werk te veel?
 
 - Les 1: hoe hard het werk groeit
 - Les 2: algoritmen vergelijken op groei
@@ -44,7 +44,7 @@ Tweede vraag, mondeling, uit B1.3: "Binair zoeken heeft bij 1000 elementen hoogs
 - Les 5 en 6: goed genoeg, en P en NP (vwo)
 
 <!--
-OVERZICHT (0:02 tot 0:03). Eerste les van het thema, dus eerst de lijn van het geheel.
+OVERZICHT (0:02 tot 0:03). Eerste les van het thema, dus eerst de lijn van de eerste zes lessen.
 Ik zeg: "In dit thema leer je zien welk werk een computer niet meer aankan, ook niet de snelste. Eén vraag loopt erdoorheen: groeit het werk rustig of ontploft het?"
 Vandaag is dat de groei zelf. Ik kondig niets aan dat niet in de lessen van dit thema staat.
 -->
@@ -55,7 +55,7 @@ layout: statement
 
 # Hoeveel handdrukken? Hoeveel teams?
 
-Stel dat er n spelers zijn. Iedereen schudt iedereen de hand. Een team is een groepje van 0 tot en met n spelers.
+Neem drie spelers, daarna vier. Iedereen schudt iedereen de hand: tel de handdrukken. Schrijf ook alle teams op, van niemand tot iedereen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Tweetallen, 3 minuten. Opdracht: "Neem n = 3: Sam, Noor en Daan. Tel de handdrukken. Schrijf alle teams op, ook het lege team en het team met allemaal." Daarna n = 4.
@@ -122,9 +122,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Afleiden: de soort groei uit een tabel
-- Uitleggen: wat exponentieel is, in eigen woorden
-- Bepalen: met rekenwerk of het haalbaar is
+- Uit een tabel de soort groei afleiden
+- In eigen woorden exponentieel uitleggen
+- Met rekenwerk bepalen of iets haalbaar is
 
 </Stagger>
 
@@ -139,7 +139,7 @@ layout: default
 
 # Complexiteit is hoe het werk groeit met n
 
-Het geeft aan hoe het aantal stappen van een algoritme in het ergste geval groeit als n groter wordt. Met n bedoelen we de omvang van de invoer.
+n is hoe groot de invoer is. Wordt n groter, dan doet een algoritme meer stappen. We tellen in het ergste geval.
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: het woord complexiteit. Het is geen nieuwe techniek: het is wat jullie in B1.7 deden, nu met een naam.
@@ -154,21 +154,21 @@ clicks: 2
 class: cols-2-slide
 ---
 
-# Polynomiaal of exponentieel: dat is het verschil
+# Polynomiaal of exponentieel: waar staat n?
 
 <div class="cols-2">
 <div v-click>
 
 **Polynomiaal**
 
-n, n², n³: n staat onderaan, de macht staat vast
+n, n², n³. De n staat onderaan en de macht staat vast.
 
 </div>
 <div v-click>
 
 **Exponentieel**
 
-2ⁿ: n staat in de macht
+2ⁿ. De n staat in de macht.
 
 </div>
 </div>
@@ -184,7 +184,7 @@ Nog niet: n log n, n! en andere soorten. Die komen in G1.2 en G1.3.
 clicks: 1
 ---
 
-# Welke teller is exponentieel?
+# Welk aantal stappen groeit exponentieel?
 
 <Keuze :opties="['n³', '2ⁿ', 'n(n − 1) / 2', '1000 n']" :goed="1" />
 
@@ -237,14 +237,14 @@ clicks: 7
 
 # Wanneer is werk niet meer haalbaar?
 
-Haalbaar: klaar binnen een dag.
+Haalbaar is: binnen een dag klaar, bij 10⁹ stappen per seconde.
 
 <Tijdmuur />
 
 <!--
 UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: haalbaar is klaar binnen een dag. Ik zeg het woord haalbaar hardop bij de gele lijn. De computer doet 1 miljard stappen per seconde. De as is logaritmisch: even ver naar rechts betekent steeds evenveel keer zoveel tijd. De streepjes staan bij 1 s, 1 uur, 1 dag, 1 jaar en de leeftijd van het heelal. De gele lijn is één dag.
-Bij elke klik vraag ik: "Haalt een balk de gele lijn? Welke?" Ik wijs aan. Een leerling verklaart waarom de balk bij elke n erbij twee keer zo lang wordt. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 36 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
-Terug naar slide 6: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 36 jaar duren.
+Bij elke klik vraag ik: "Haalt een balk de gele lijn? Welke?" Ik wijs aan. Een leerling verklaart waarom de balk bij elke n erbij twee keer zo lang wordt. n = 10 tot 30: alles ver links. n = 40: 2ⁿ is 18 minuten. n = 50: 13 dagen, voorbij de dag. n = 60: 37 jaar. n = 80: 38 miljoen jaar. n = 100: ongeveer 2900 keer de leeftijd van het heelal.
+Terug naar slide 6: n = 30 spelers, een team per seconde: 34 jaar. Met een miljard teams per seconde duurt n = 30 maar ruim een seconde; n = 60 zou al 37 jaar duren.
 Ik zeg: n² en n³ blijven bij n = 100 hooguit een milliseconde. Een snellere computer verandert hier weinig aan: een computer die 1000 keer sneller is, haalt bij 2ⁿ maar 10 extra (vwo kent dit uit B1.10; havo: zie opdracht 3 van het werkblad).
 -->
 
@@ -269,7 +269,7 @@ Heeft minder dan 80% het goed, dan verdubbel ik de rij op het bord en begint het
 clicks: 1
 ---
 
-# Wat voor groei is dit?
+# Opdracht 1b: wat voor groei is dit?
 
 | n = 10 | n = 11 | n = 20 |
 | --- | --- | --- |
@@ -299,7 +299,7 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b nog een keer samen en wor
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo 3c, vwo 4d. De rest maak je thuis.
+Klaar? Havo 3c, vwo 4d.<br>Thuis havo: 2b tot en met 2d, 3c, 3d en 6.<br>Thuis vwo: 2b tot en met 2d, 4d, 4e, 5 en 6.
 
 </div>
 
@@ -317,10 +317,10 @@ Ik loop eerst langs wie bij controle 4 of 5 twijfelde: die werkt eerst met mij a
 
 1. n = 5, 6, 7: 32, 64, 128 stappen. Welke groei? Hoeveel bij n = 10?
 2. Wat is exponentieel, in je eigen woorden?
-3. n² of 2ⁿ stappen, 10⁹ per seconde, n = 100 000. Haalbaar in een dag?
+3. n = 100 000 en 10⁹ stappen per seconde. Is n² haalbaar? En 2ⁿ?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1 (exponentieel, n = 10: 1024), vraag 2 is doel 2, vraag 3 is doel 3 (n² wel: 10 seconden; 2ⁿ niet: al bij n = 60 is het 36 jaar).
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1 (exponentieel, n = 10: 1024), vraag 2 is doel 2, vraag 3 is doel 3 (n² wel: 10 seconden; 2ⁿ niet: al bij n = 60 is het 37 jaar).
 Na de les sorteer ik op vraag 2. Wie "heel snel" of "heel groot" schrijft, heeft de naam nog niet gekoppeld aan "n staat in de macht". Die leerlingen krijgen aan het begin van G1.2 de ophaalvraag over het verschil.
 -->
 
@@ -328,7 +328,7 @@ Na de les sorteer ik op vraag 2. Wie "heel snel" of "heel groot" schrijft, heeft
 layout: end
 ---
 
-# Wat kost slimmer rekenen?
+# Welk algoritme kies jij?
 
 Volgende les: algoritmen vergelijken op groei
 
