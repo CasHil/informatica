@@ -93,7 +93,7 @@ build: words
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de klas zelf gevonden. Een pakketje is niet van jou terwijl het onderweg is.
 Een leerling noemt de bijbehorende eigenschap bij elk van de drie (E2.1).
 L1.2 zei: een router leest alleen de koppen verbinding en internet. Ik zeg: "Dat is een afspraak (L1.1), geen slot. Een slecht station houdt zich er niet aan en kan ook de rest lezen."
-Wisbordvraag (controle 1a): "Kan ook de router van de bank een slecht station zijn, ja of nee?" Goed is ja: elk station onderweg kan lezen en veranderen.
+Wisbordvraag (controle 1a): "Kan ook de laatste router, vlak voor de bank, een slecht station zijn, ja of nee?" Goed is ja: elk station onderweg kan lezen en veranderen.
 -->
 
 ---
@@ -167,7 +167,7 @@ Goed: B. De rest is meelezen en dus passief.
 Wie C kiest, denkt dat een kopie maken iets doet; het pakketje zelf blijft ongemoeid.
 Wie D kiest, vindt "kijken welke sites" actief omdat het gericht lijkt. Gericht is niet hetzelfde als iets veranderen.
 Heeft minder dan 80% het goed, ga dan terug naar slide 5, klik 1 en 2: wat merken Sam en de bank?
-Wisbordvraag (controle 2b): "Een bedrag onderweg veranderen: is dat passief, ja of nee?" Goed is nee: passief is alleen meelezen, het pakketje blijft ongemoeid.
+Wisbordvraag (controle 2b): "Iemand gooit een pakketje onderweg weg. Is dat passief, ja of nee?" Goed is nee: passief is alleen meelezen, het pakketje blijft ongemoeid.
 -->
 
 ---

@@ -7,6 +7,8 @@ Naam: ............................................  Klas: ..............
 Je probeert niets uit op een echt systeem: dat is strafbaar.
 
 > **Zo bekijk je een aanval.** Stel vier vragen. **Waar zit de aanvaller?** Op welke plek van de route? **Wat doet hij?** Lezen, veranderen, vervalsen of tegenhouden? **Welke eigenschap raakt het?** Vertrouwelijkheid, integriteit of beschikbaarheid? **Passief of actief?** Raakt hij het pakketje aan?
+>
+> **Vertrouwelijkheid**: alleen wie het mag, kan het lezen. **Integriteit**: het klopt en is niet veranderd. **Beschikbaarheid**: je kunt erbij.
 
 ## Opdracht 1: deel samen aanvallen in
 
@@ -32,9 +34,9 @@ Sam bestelt iets bij een webwinkel. Het pakketje gaat van Sams telefoon naar de 
 | Tussenrouters | | |
 | Server van de winkel | | |
 
-**b.** Welke plek kun je zelf het beste in de hand houden? ........................
+**b.** Over welke plek heb je zelf de meeste controle? ........................
 
-**c.** Welke plek kun je het slechtst in de hand houden? ........................
+**c.** Over welke plek heb je de minste controle? ........................
 
 ## Opdracht 3: bereken hoeveel klanten er nog door komen
 

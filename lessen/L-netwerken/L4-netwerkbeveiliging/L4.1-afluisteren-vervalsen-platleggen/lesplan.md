@@ -79,7 +79,7 @@ Minder dan 80% goed? Noem de drie eigenschappen van E2.1 met één voorbeeld elk
 
 1. **Slide 4, 3 minuten.** "Sam stuurt een briefje naar de bank: maak 10 euro over aan Noor." Teken de route: Sam, wifi, router, router, bank. Tweetallen schrijven op wat een slecht tussenstation met het briefje kan doen.
 2. **Slide 5, 4 minuten.** De animatie van de reis: klik 1 lezen, 2 veranderen, 3 vervalsen, 4 tegenhouden. Vraag bij elke klik wie dit had bedacht en welke eigenschap het raakt, voordat het woord verschijnt. Laat iemand uitleggen waarom tegenhouden op verlies lijkt.
-3. **Slide 6.** "Wie onderweg zit, kan lezen, veranderen en tegenhouden." Zet L1.2 ernaast: de router leest alleen de koppen, maar dat is een afspraak, geen slot. Vraag op het wisbordje: "Kan ook de router van de bank zo'n slecht station zijn, ja of nee?" Goed: ja, elk station onderweg (controle 1a).
+3. **Slide 6.** "Wie onderweg zit, kan lezen, veranderen en tegenhouden." Zet L1.2 ernaast: de router leest alleen de koppen, maar dat is een afspraak, geen slot. Vraag op het wisbordje: "Kan ook de laatste router, vlak voor de bank, een slecht station zijn, ja of nee?" Goed: ja, elk station onderweg (controle 1a).
 
 Bij slide 11 let de klas op wie met wie praat; laat iemand uitleggen waarom Sam en de bank niets merken. Bij slide 13 let de klas op welke stippen wegvallen; laat iemand uitleggen waarom blokkeren bij klik 2 wel helpt en bij klik 3 niet.
 
@@ -96,9 +96,9 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Eén server met alles valt uit: welke eigenschap? | C (beschikbaarheid) | voorkennis | De drie eigenschappen met een voorbeeld |
-| 1a | 6 | Kan ook de router van de bank een slecht station zijn? (ja of nee) | Ja | 1 | Slide 4: de route heeft vijf stations, elk kan lezen en veranderen |
+| 1a | 6 | Kan ook de laatste router, vlak voor de bank, een slecht station zijn? (ja of nee) | Ja | 1 | Slide 4: er zijn drie tussenstations, elk kan lezen en veranderen |
 | 2 | 9 | Welke aanval is actief? | B (een bedrag onderweg veranderen) | 1 | Slide 5, klik 1 en 2: wat merken Sam en de bank? |
-| 2b | 9 | Een bedrag onderweg veranderen: is dat passief? (ja of nee) | Nee | 1 | Slide 8: passief is alleen meelezen, het pakketje blijft ongemoeid |
+| 2b | 9 | Iemand gooit een pakketje onderweg weg. Is dat passief? (ja of nee) | Nee | 1 | Slide 8: passief is alleen meelezen, het pakketje blijft ongemoeid |
 | 3 | 12 | Zonder beveiliging: wat kan de tussenman? | D (lezen, veranderen en tegenhouden) | 2 | Slide 5 terug; een leerling noemt de drie |
 | 3b | 12 | Een server is traag door drukte. Is dat een tussenman? (ja of nee) | Nee | 2 | Slide 11: een tussenman zit tussen twee partijen en speelt beide kanten |
 | 4 | 14 | Nepverkeer van 1000 adressen: waarom helpt blokkeren niet? | A (je blokkeert ook echte klanten) | 3 | Slide 13, klik 3 |
@@ -108,7 +108,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 Wat foute antwoorden betekenen:
 
 - Moment 1a, nee: denkt dat alleen de eerste router een risico is.
-- Moment 2b, ja: ziet veranderen als meelezen.
+- Moment 2b, ja: denkt dat weggooien niets aan het verkeer verandert.
 - Moment 3b, ja: haalt een tussenman en een drukke server door elkaar.
 - Moment 4b, ja: ziet elke uitval als aanval.
 - Moment 2: A of D noemt gericht kijken actief, maar het gaat erom of het pakketje wordt aangeraakt. C: een kopie maken laat het pakketje ongemoeid.

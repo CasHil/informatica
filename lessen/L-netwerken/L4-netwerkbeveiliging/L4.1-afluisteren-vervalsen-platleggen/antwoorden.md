@@ -7,7 +7,7 @@
 | a (T1) | Op de open wifi, aan het begin van de route | Leest mee | Vertrouwelijkheid | Passief: niemand merkt het |
 | b (T1) | Op de route, bij een tussenstation | Verandert de betaalopdracht | Integriteit | Actief: het bedrag of rekeningnummer klopt niet |
 | c (T2) | Bij de afzender: het Van is vervalst | Vervalst de afzender | Integriteit (het bericht is niet van wie het zegt) | Actief. Dit is een voorbeeld van social engineering (F4.1): het gaat ook om de mens |
-| d (T2) | Op de wifi: de aanvaller is de wifi | Is de tussenman: leest en kan veranderen | Vertrouwelijkheid en integriteit | Actief mogelijk; hij kan ook alleen meelezen |
+| d (T2) | Op de wifi: de aanvaller is de wifi | Is de tussenman: leest en kan veranderen | Vertrouwelijkheid en integriteit | Actief: hij doet zich voor als het café. "Passief" is ook goed als de leerling uitlegt dat hij alleen meeleest |
 
 Controle 5 (slide 16) is opdracht 1d: antwoord C. Een leerling die alleen "vertrouwelijkheid" schrijft, mist dat de tussenman ook kan veranderen.
 
