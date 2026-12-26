@@ -96,7 +96,7 @@ Waarom dit ertoe doet: een besturing die vaak schakelt of te laat reageert is sl
 <Practicumroute :nu="2" />
 
 <!--
-DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 3 en 4. Mijlpaal 3: de besturing draait en haalt de eisen van de oefenronde. Een buurtweetal tekent af. Mijlpaal 4: de proefronde is getest, de tabel is ingevuld, en ik stel jullie allebei een vraag over een regel. Als mijlpaal 4 vandaag niet af komt, doen we hem aan het begin van M2.6.
+DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 3 en 4. Mijlpaal 3: de besturing draait en haalt de eisen van de oefenronde. Een buurtweetal tekent af. Mijlpaal 4: de proefronde is getest, de tabel is ingevuld, en ik stel elk tweetal één vraag over een regel. De ander krijgt zijn vraag in de volgende les. Als mijlpaal 4 vandaag niet af komt, doen we hem aan het begin van M2.6.
 Mijlpaal 2 uit M2.4 die nog openstaat: ik kom langs terwijl jullie het geraamte invullen.
 -->
 
@@ -110,7 +110,7 @@ clicks: 13
 const code = `toestand = "dicht"
 while True:
     deur = pin0.read_digital()
-    if not deur:
+    if deur == 0:
         toestand = "dicht"
     elif toestand == "dicht":
         toestand = "open"
@@ -165,7 +165,7 @@ Het alarm gaat na 3000 ms. De toestand is open, start is 500 en de tijd is 3000.
 
 <!--
 CONTROLE 1 (0:17 tot 0:19). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: 3000 min 500 is 2500, minder dan 3000. De eerste voorwaarde (deur dicht) geldt niet, de tweede (toestand dicht) ook niet, de derde (3000 ms voorbij) nog niet. De toestand blijft open.
-Wie B kiest, vergelijkt 3000 met 3000 zonder start af te trekken. Wie A kiest, leest "if not deur" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
+Wie B kiest, vergelijkt 3000 met 3000 zonder start af te trekken. Wie A kiest, leest "if deur == 0" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, klik 7 en 8, en doe ik deze ronde op het bord.
 CONTROLE 2 (mondeling op wisbordjes, doel 1): "De thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee?" Goed: nee. 19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit.
 -->
@@ -197,13 +197,13 @@ clicks: 1
 
 # Welke test is een randgeval?
 
-Een ventilator gaat aan boven 25 graden.
+De pomp mag hoogstens 12 s aan.
 
-<Keuze :opties="['Het is 18 graden', 'Het is precies 25 graden', 'De sensor is losgekomen', 'Het is 35 graden']" :goed="1" />
+<Keuze :opties="['4 s aan', 'precies 12 s aan', 'de kabel van de sensor zit los', '30 s aan']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:22 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Goed is B: precies op de grens.
-Wie A of D kiest, noemt een gewoon geval. Wie C kiest, noemt een ongeldig geval: een storing.
+Wie A of D kiest, noemt een geval dat niet op de grens zit. Wie C kiest, noemt een ongeldig geval: een storing.
 Vervolgvraag: "Wat is het randgeval voor jullie proces?" Kamer: ronde 5000 of 6000 (K1 valt dan); plantenbak: ronde 6000 (pompbeurt van 12 s); slagboom: ronde 1500 of 2000 (deadline).
 Heeft minder dan 80% het goed, dan vraag ik bij elke optie: "Waar zit dit tegenover de grens?"
 -->
@@ -260,7 +260,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog een keer zien en vraag i
 PRACTICUM (0:27 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Zo niet, dan doe ik eerst één voorbeeld klassikaal.
 Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan het buurtweetal, dan ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek; vwo doet ook stap 4, de ronde onderzoeken).
 Ik loop rond met vragen over de aanpak: "Van welke toestand vertrekt deze pijl, en wat moet de sensor dan zien?" en "Hoe controleer je dat?".
-Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; zie lesplan).
+Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik teken af terwijl ik rondloop, vanaf 0:35, met één regelvraag per tweetal over een regel die de ander typte; de andere leerling krijgt zijn vraag in M2.6; zie lesplan).
 Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario 0; om 0:40 begint elk tweetal aan de testtabel; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
 

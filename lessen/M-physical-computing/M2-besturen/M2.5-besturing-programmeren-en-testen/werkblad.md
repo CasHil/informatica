@@ -27,7 +27,7 @@ Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toest
 | | | |
 | | | |
 
-**c.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Bij de kamer en de plantenbak zet de toestand `fout` pin1 op 0. Welke toestand zet pin1 op 1?
+**c.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Bij de kamer en de plantenbak zet de toestand `fout` pin1 op 0. Welke toestand zet pin1 op 1? `toestand == "alarm"` is `True` of `False`. `int()` maakt daar 1 of 0 van. Een `if` en `else` die 1 of 0 schrijven, mag ook.
 
 ......................................................
 
@@ -71,7 +71,7 @@ Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = OND
 
 ## Mijlpaal 4: de proefronde is getest
 
-De proefronde zijn jullie eigen tests uit stap 2 en 3. Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt ieder van jullie een vraag over een regel uit jullie programma.
+De proefronde zijn jullie eigen tests uit stap 2 en 3. Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt een van jullie een vraag over een regel die de ander typte. De ander krijgt zijn vraag in de volgende les.
 
 Paraaf: ............
 

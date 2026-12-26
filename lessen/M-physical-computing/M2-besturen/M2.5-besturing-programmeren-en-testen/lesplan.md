@@ -20,7 +20,7 @@ Vandaag wordt het diagram uit M2.4 een programma, en test elk tweetal het tegen 
 | --- | --- | --- |
 | M2.4 | 1: het model is goedgekeurd. 2: de opstelling meet goed | jij |
 | M2.5 | 3: de besturing haalt de eisen van de oefenronde | buurtweetal |
-| | 4: de proefronde is getest | jij, met een regelvraag aan elke leerling |
+| | 4: de proefronde is getest | jij, met één regelvraag per tweetal |
 | M2.6 | 5: de toets gedaan en verbeterd. 6: ingeleverd en gedemonstreerd | jij |
 
 Wat in M2.4 niet af kwam (mijlpaal 2), teken je af terwijl het tweetal het sjabloon invult. Schreven twee partners bij het exit-ticket van M2.4 iets anders op, begin dan bij dat tweetal. Wie bij M2.3 de regel met `running_time()` miste, laat je op slide 7 bij klik 5 en 8 de regel uitleggen.
@@ -104,12 +104,12 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Toestand open, start 500, tijd 3000, deur open. Toestand na deze ronde? | C (open) | 1 | Slide 7, klik 7 en 8, de ronde op het bord |
 | 2 | 8 | Mondeling: de thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee? | Nee | 1 | "19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit" |
-| 3 | 10 | Een ventilator gaat aan boven 25 graden. Welke test is een randgeval? | B (precies 25 graden) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
+| 3 | 10 | De pomp mag hoogstens 12 s aan. Welke test is een randgeval? | B (precies 12 s aan) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
 | 4 | 12 | De toets zegt fout en je verandert twee dingen tegelijk. Wat is het probleem? | D (je weet niet wat hielp) | 3 | Slide 11 nog eens |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B: 3000 vergeleken met 3000 zonder `start` eraf te halen. A: `if not deur` verkeerd gelezen. D: verward met de kamer.
+- Moment 1, B: 3000 vergeleken met 3000 zonder `start` eraf te halen. A: `if deur == 0` verkeerd gelezen. D: verward met de kamer.
 - Moment 2, Ja: de leerling verwart de sensorwaarde met de variabele `toestand`.
 - Moment 3, A of D: een gewoon geval. C: een ongeldig geval.
 - Moment 4, A: snelheid gezien als winst. B of C: de fout buiten de eigen aanpassing gezocht.
@@ -131,7 +131,7 @@ De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twe
 | 3 | verdieping | Eén fout inperken | 3 |
 | 4 (vwo) | verdieping | De ronde onderzoeken | huiswerk |
 
-Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Mijlpaal 4 teken jij af. Reken op anderhalve minuut per tweetal; met vijftien tweetallen is dat meer dan de les. Teken vandaag af wie klaar is, de rest aan het begin van M2.6. Je kijkt naar minstens zes tests (alle soorten, verwachting vooraf), `SCENARIO = 2` gedraaid, en een regelvraag aan elke leerling over een regel die de ander typte:
+Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Teken mijlpaal 4 af terwijl je rondloopt, vanaf 0:35. Stel één regelvraag per tweetal, over een regel die de ander typte. De andere leerling krijgt zijn vraag in M2.6. Kom je niet aan een tweetal toe, kijk de testtabel dan na op het ingeleverde werk. Je kijkt naar minstens zes tests (alle soorten, verwachting vooraf) en of `SCENARIO = 2` is gedraaid. Voorbeelden van regelvragen:
 
 - **Rondleiding:** "Wijs de regel aan die hoort bij de pijl van aan naar uit."
 - **Een regel:** "Wat doet deze `elif`, en wat zit er dan in `toestand`?"
