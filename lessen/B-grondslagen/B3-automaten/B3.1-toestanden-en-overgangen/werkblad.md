@@ -140,7 +140,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Bij c: kijk in de tabel in de kolom `kort`. Wat staat er in elke rij?
 - **Opdracht 3, hint 1.** Stel je het rolluik voor. Waar is het na **op**, als het nu midden staat?
 - **Opdracht 3, hint 2.** In de rij `midden` komt onder **op** de stand `boven`. Vul zo de andere vakjes in.
-- **Opdracht 4, hint 1.** Wat moet de kluis onthouden? Alleen hoeveel van de code al goed is.
+- **Opdracht 4, hint 1.** Wat moet de kluis onthouden om te weten wat de volgende knop doet?
 - **Opdracht 4, hint 2.** In `leeg` brengt A je naar `A`. Wat gebeurt er in `leeg` bij B?
 - **Opdracht 5, hint 1.** Wat moet het hek weten om te beslissen wat een duw doet?
 - **Opdracht 6, hint 1.** Kies een apparaat met knoppen. Welke standen kan het hebben?

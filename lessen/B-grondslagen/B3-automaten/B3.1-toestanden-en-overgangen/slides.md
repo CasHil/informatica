@@ -7,13 +7,13 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Toestanden
+# Wat onthoudt een machine?
 
-Wat onthoudt een machine?
+Een draaihek, een lamp en een kluis
 
 <!--
 Les B3.1. Vorige les in dit domein: B2 (datastructuren). Volgende les: B3.2 Een automaat tekenen en lezen.
-Klaarleggen: wisbordjes en stiften, werkblad B3.1 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad B3.1 (één per leerling, pas uitdelen bij slide 13), exit-tickets.
 De rijtjes om voor te lezen staan in de notities van slide 4 en 5.
 -->
 
@@ -42,9 +42,9 @@ Tweede vraag, mondeling, uit B2.1: "Een lijst heeft vier elementen. Welke index 
 
 ---
 
-# Vijf lessen, één idee: de toestand
+# Vijf lessen, één idee
 
-- Les 1: toestanden en overgangen
+- Les 1: wat een machine onthoudt
 - Les 2: plaatjes tekenen en lezen
 - Les 3 en 4: invoer herkennen, programmeren
 - Les 5: wat een automaat niet kan
@@ -289,7 +289,7 @@ De kluis begint leeg. Zoek bij elke invoer de nieuwe toestand.
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:28). Werkblad opdracht 1. Een kluis die opengaat met een A gevolgd door een B. Begin: leeg.
+BEGELEIDE INOEFENING (0:24 tot 0:28). Deel nu het werkblad uit, opdracht 1. Een kluis die opengaat met een A gevolgd door een B. Begin: leeg.
 Als de klas binnenkomt, is alleen de tabel zichtbaar. Ik doe: A A B op het bord, met de vinger op de tabel, drie zinnen zoals bij de lamp.
 Wij doen: B A A. De klas zegt per invoer de toestand, ik schrijf. Met elke klik verschijnt mijn antwoord.
 Vraag erbij: "Wat gebeurt er met B als je in leeg staat?" De toestand blijft leeg: de kluis wacht op een A.
@@ -369,7 +369,7 @@ Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 
 - Havo: opdracht 1d, 2, 3 en 5
 - Vwo: opdracht 1d, 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Hint, dan buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
