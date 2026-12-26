@@ -46,6 +46,8 @@ Open je bestand en draai het. Je ziet twee tabellen: eerst hoe lang **alles prob
 
 Factor: ............
 
+Spoor B: dit is de factor voor twee voorwerpen erbij. Voor één voorwerp is het ongeveer 2.
+
 **c.** Voorspel de tijd voor de volgende rij (A: 10 steden, B: 20 voorwerpen): vermenigvuldig je laatste tijd met je factor. Schrijf de voorspelling in de tabel **voordat** je meet.
 
 **d.** Meet de volgende rij. Pas daarvoor het getal in de lus aan (A: `range(5, 11)`, B: de lijst `[10, 12, 14, 16, 18, 20]`) en draai het bestand opnieuw. Schrijf de gemeten tijd in de laatste rij.
@@ -132,7 +134,7 @@ Mijlpaal 2: de docent komt langs en stelt je een vraag over je kaart. Schrijf de
 
 ### Hoeveel stappen? (vwo)
 
-De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! routes (A; dat is (n − 1) × (n − 2) × … × 1) of 2ⁿ rugzakken (B) na.
+De gulzige regel doet ongeveer n × n stappen. Alles proberen betekent: bij spoor A (n − 1)! routes nakijken, bij spoor B 2ⁿ rugzakken. (n − 1)! is (n − 1) × (n − 2) × … × 1.
 
 **e.** Reken beide uit. Spoor A bij 9 steden: n × n = ......, (n − 1)! = ...... Spoor B bij 16 voorwerpen: n × n = ......, 2ⁿ = ......
 
@@ -170,7 +172,7 @@ Naam: ______________________  Spoor: A rondreis / B rugzak  Mijn computer: _____
 | | Wat | Mijn uitkomst |
 | --- | --- | --- |
 | 1 | Alles proberen: de grootste n die ik heb gemeten, en de tijd | n = ......  tijd = ...... s |
-| 2 | De factor die ik gebruik voor één stap erbij (A: een stad, B: een voorwerp) | ...... |
+| 2 | De factor voor één stap erbij, uit het kader van stap 2 | A: van ...... naar ...... steden is het × ......  B: één voorwerp erbij is × ...... |
 | 3 | Mijn grens van een minuut | n = ...... |
 | 4 | Tijd voor de eerste n boven mijn grens (voorspeld) | n = ......  tijd = ...... |
 | 5 | Gulzige regel op drie kaarten of sets: de drie percentages | ......  ......  ...... |

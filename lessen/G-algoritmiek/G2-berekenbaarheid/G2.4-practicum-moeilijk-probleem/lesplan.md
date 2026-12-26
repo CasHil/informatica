@@ -19,12 +19,12 @@ Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De 
 | Les | Inhoud | Mijlpaal | Wie tekent af |
 | --- | --- | --- | --- |
 | G2.4 | Meten, voorspellen, grens, kwaliteit | 1: de voorspelling klopt | buurtweetal |
-| | | 2: de kwaliteit is gemeten | docent, met een regelvraag aan elke leerling |
+| | | 2: de kwaliteit is gemeten | docent, met een regelvraag per tweetal |
 | | | 3: de meetkaart is af | buurtweetal |
 | G2.5 | De eindopdracht: een advies schrijven | 4: het advies heeft cijfers | docent, met een regelvraag |
 | | | 5: het advies is ingeleverd | docent |
 
-Het beoordelingsmodel van beide lessen hoort bij G2.5. Aan het eind van de les levert de leerling het werkblad in (mijlpaal 1 en 2 afgetekend); de meetkaart neemt de leerling mee naar G2.5.
+Het beoordelingsmodel van beide lessen hoort bij G2.5. De meetkaart en het werkblad (mijlpaal 1 en 2 afgetekend) gaan mee naar huis. Je neemt ze in aan het eind van G2.5, samen met het advies.
 
 **Nieuwe woorden.** **Meetkaart**: de samenvatting van wat je gemeten en berekend hebt. **Factor**: hoeveel keer zoveel tijd één stap erbij kost. **Grens**: de grootste n waarvoor alles proberen binnen een minuut klaar is. **Doorrekenen**: met de factor een tijd voorspellen die je niet afwacht. **Kwaliteit**, **kandidaat** en **alles proberen** kennen ze uit G1.4 en G1.5.
 
@@ -59,7 +59,7 @@ De doelen komen op slide 5, na het voorspellen voor 11 steden: de klas heeft dan
 
 Het zelfstandig werken duurt 20 minuten, langer dan in een gewone les: de uitleg is opgeknipt in korte stappen met telkens een controle. Het langste stuk uitleg is het voordoen op slide 6, 4 minuten.
 
-> **Loopt de les uit?** Kort de les achter controle 4 (slide 12) en de vooruitblik (slide 16) in; het practicum wordt dan 18 minuten. Ligt de klas achter, dan maakt iedereen stap 2c thuis. Sla controle 1 en 3 en het exit-ticket nooit over: daar zitten de doelen.
+> **Loopt de les uit?** Sla slide 12 over en zeg: "Meet altijd op meer dan één kaart." Ligt de klas achter, dan maakt iedereen stap 2c thuis. Sla controle 1 en 3 en het exit-ticket nooit over: daar zitten de doelen.
 
 ## Voorkennis activeren
 
@@ -74,7 +74,7 @@ Vraag daarna mondeling: "Welke getallen krijgt i in `for i in range(5, 9)`?" (5,
 
 | Stap | Slide | Het ene nieuwe idee |
 | --- | --- | --- |
-| Ontdekken | 3 en 4 | Meet klein, reken door naar groot: de tijd groeit met een vaste factor per stap erbij |
+| Ontdekken | 3 en 4 | Meet klein, reken door naar groot. Bij elke stad erbij weet je hoeveel keer zoveel werk het wordt: 8, 9, 10 keer. Zo voorspel je een tijd die je nooit hoeft af te wachten |
 | Voordoen | 6 | De factor uit de laatste twee metingen, daarmee doorrekenen en controleren |
 | Grens | 8 | De grootste n die binnen een minuut klaar is |
 | Kwaliteit | 10 en 12 | De kwaliteit meet je op meer dan één kaart |
@@ -116,12 +116,13 @@ Foute antwoorden:
 
 ## Zelfstandig werken
 
-**Slide 13, 2 minuten.** Begin pas als controle 1 tot en met 3 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4. Vertel:
+**Slide 13, 2 minuten.** Begin pas als controle 1 tot en met 4 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4. Vertel:
 
 - Wat: de vier stappen van het werkblad, in het gekozen spoor. Het practicum telt mee voor het cijfer van thema G.
 - Hoe: in een tweetal, elk met een eigen meetkaart. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: opdracht 4b.
+- Klaar: opdracht 4b. Vwo maakt eerst 2d, als de meetkaart af is.
+- AI: beslis vooraf of een AI-hulp mag en zeg dat hier. In het logboek op het werkblad schrijft de leerling welke hulp er was.
 
 Deel nu pas het werkblad uit: de tabellen verklappen wat de klas op slide 3 ontdekt.
 
@@ -135,14 +136,14 @@ Deel nu pas het werkblad uit: de tabellen verklappen wat de klas op slide 3 ontd
 | 3a tot en met 3d | vastzetting | De gulzige regel op drie kaarten, een oordeel | in de les | in de les | 6 |
 | 4a | synthese | De meetkaart invullen | in de les | in de les | 4 |
 | 4b (extra) | verdieping | Zelf een geval bedenken waarop de gulzige regel slecht is | als je klaar bent | als je klaar bent | 10 |
-| 2d tot en met 2f (vwo) | verdieping | De grens van een dag met een `while`-lus | niet | thuis | 8 |
+| 2d tot en met 2f (vwo) | verdieping | De grens van een dag met een `while`-lus | niet | 2d als de meetkaart af is; 2e en 2f thuis | 8 |
 | 3e en 3f (vwo) | verdieping | Stappen van de gulzige regel tegenover alles proberen | niet | thuis | 5 |
 
 Het bestand draait in een paar seconden (`rondreis.py` met 10 steden ongeveer 2 seconden, `rugzak.py` met 20 voorwerpen ongeveer 3 seconden). Laat de computer draaien terwijl het tweetal rekent.
 
 Tijdbewaking: 0:30 "Heb je voorspeld voordat je mat?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is."
 
-**Mijlpaal 2.** Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: "Wat betekent het percentage bij deze kaart of set?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst.
+**Mijlpaal 2.** Teken af tijdens het rondlopen. Stel één regelvraag per tweetal en wijs aan wie antwoordt: "Wat betekent het percentage bij deze kaart of set?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord op je aftekenlijst.
 
 **Huiswerk.** Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten. Geen computer thuis? Dan doet de leerling 2d tot en met 2f op school in een tussenuur.
 
@@ -150,11 +151,11 @@ Tijdbewaking: 0:30 "Heb je voorspeld voordat je mat?" 0:36 "Wie is bij stap 3?" 
 
 **Slide 15, 4 minuten.** Drie vragen op een briefje met naam:
 
-1. Rondreis: 12 steden duren 3 minuten. Hoe lang duren 13 steden? (doel 1: 36 minuten)
+1. 13 steden duren 40 minuten. Hoe lang duren 14 steden? (doel 1: 13 × 40 = 520 minuten, bijna 9 uur)
 2. Beste 40, gulzig 46: hoeveel procent langer? (doel 2: 15%)
 3. Schrijf je grens van een minuut op, met n en tijd. (doel 3)
 
-Wie bij vraag 1 "4 minuten" of "15 minuten" schrijft, telt op in plaats van te vermenigvuldigen. Die leerlingen krijgen aan het begin van G2.5 één extra voorspelling. Neem de werkbladen in; de meetkaarten gaan mee naar G2.5.
+Wie bij vraag 1 41, 53 of 80 minuten schrijft, telt op of verdubbelt in plaats van te vermenigvuldigen met 13. Die leerlingen krijgen aan het begin van G2.5 één extra voorspelling. De meetkaart en het werkblad gaan mee naar huis; je neemt ze in aan het eind van G2.5, samen met het advies.
 
 **Slide 16, 1 minuut.** "Haalbaar, te traag of onmogelijk?" In G2.5 adviseren de leerlingen over drie problemen, met hun meetkaart als bewijs.
 

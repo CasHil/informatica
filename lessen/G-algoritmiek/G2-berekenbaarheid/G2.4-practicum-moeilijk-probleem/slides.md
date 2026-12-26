@@ -13,7 +13,7 @@ Hoe weet je hoe lang iets duurt zonder te wachten?
 
 <!--
 Les G2.4. Vorige les: het stopprobleem (G2.3). Volgende les: de eindopdracht (G2.5), waarin de meetkaart van vandaag het bewijs is.
-Klaarleggen: werkblad G2.4 (één per tweetal, plus een meetkaart per leerling), wisbordjes en stiften, het bestand rondreis.py en rugzak.py op elke computer (of in de leeromgeving), exit-tickets.
+Klaarleggen: werkblad G2.4 (één per leerling, met de meetkaart), wisbordjes en stiften, het bestand rondreis.py en rugzak.py op elke computer (of in de leeromgeving), exit-tickets.
 Ik zet de computers voor het begin van de les aan: opstarten kost anders drie minuten van het practicum.
 Ik doe vandaag niet meer dan de leerlingen aankunnen: het is een practicum. De instructie duurt 23 minuten, de opzet 2 en het werk 20.
 -->
@@ -62,7 +62,7 @@ build: words
 # Meet klein. <Marker>Reken door</Marker> naar groot.
 
 <!--
-ONTDEKKEN (0:09). De ontdekking in één zin, die de tabel net liet zien: de tijd groeit met een vaste factor per stad erbij, dus je kunt een tijd voorspellen die je nooit hoeft af te wachten.
+ONTDEKKEN (0:09). De ontdekking in één zin, die de tabel net liet zien: bij elke stad erbij weet je hoeveel keer zoveel werk het wordt: 8, 9, 10 keer. Zo voorspel je een tijd die je nooit hoeft af te wachten.
 Een leerling zegt de regel in eigen woorden. Daarna de doelen.
 -->
 
@@ -214,7 +214,7 @@ Heeft minder dan 80% het goed, dan leg ik kaart A en B van slide 10 naast elkaar
 
 Eerste twee minuten: geen hulp. Vast? Eerst je buur, dan ik.
 
-Thuis havo: 2c. Thuis vwo: 2d tot en met 2f, 3e en 3f.
+Vwo: meetkaart af? Doe 2d.<br>Thuis havo: 2c. Thuis vwo: 2d tot en met 2f, 3e en 3f.
 
 <!--
 OPZET (0:23 tot 0:25). Nu pas deel ik het werkblad uit. Ik zeg ook dat dit practicum meetelt voor het cijfer van thema G, samen met de eindopdracht (G2.5). Ik begin pas als controle 1 tot en met 4 goed gingen. Zo niet, dan herhaal ik stap 1 klassikaal op slide 3 of 6 en kort ik het practicum met twee minuten in.
@@ -234,25 +234,25 @@ Stap 1 kost zes minuten, stap 2 vier, stap 3 zes, stap 4 vier. Wie op 0:35 nog b
 
 <!--
 PRACTICUM (0:25 tot 0:45). Ik zet de klok op 20 minuten en klik op start.
-Mijlpaal 1: de voorspelling klopt (stap 1 en 2). Een tweetal in de buurt tekent af en controleert: heeft het tweetal de tijd van de volgende n voorspeld, daarna gemeten, en is het verschil kleiner dan een factor twee?
-Mijlpaal 2: de kwaliteit is gemeten (stap 3). Ik teken af, met één regelvraag aan elke leerling: "Wat betekent het percentage bij deze kaart of set?" of "Waarom meet je op drie kaarten?"
+Mijlpaal 1: de voorspelling klopt (stap 1). Een tweetal in de buurt tekent af en controleert: heeft het tweetal de tijd van de volgende n voorspeld, daarna gemeten, en is het verschil kleiner dan een factor twee?
+Mijlpaal 2: de kwaliteit is gemeten (stap 3). Ik teken af. Ik stel één regelvraag per tweetal en wijs aan wie antwoordt: "Wat betekent het percentage bij deze kaart of set?" of "Waarom meet je op drie kaarten?"
 Mijlpaal 3: de meetkaart is af (stap 4). Het buurtweetal tekent af. De meetkaart neem je mee naar de volgende les: het is je bewijs in de eindopdracht.
 Tijdbewaking: 0:30 "Je hebt je eerste tabel. Heb je voorspeld voordat je gemeten hebt?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is: schrijf op wat je niet weet."
-Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij een controle fout had, werkt de eerste minuten met mij aan stap 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan deze factor?". Haalbaar in 20 minuten: stap 1 tot en met 4. Havo mag stap 2c thuis afmaken; de vwo-delen (de grens van een dag, 2d tot en met 2f, en het aantal stappen, 3e en 3f) zijn huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij een controle fout had, werkt de eerste minuten met mij aan stap 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan deze factor?". Haalbaar in 20 minuten: stap 1 tot en met 4. Havo mag stap 2c thuis afmaken; de vwo-delen (de grens van een dag, 2d tot en met 2f, en het aantal stappen, 3e en 3f) zijn huiswerk. Een vwo-leerling met een volle meetkaart maakt 2d al in de les.
 -->
 
 ---
 
 # Exit-ticket
 
-1. Rondreis: 12 steden duren 3 minuten. En 13 steden?
+1. 13 steden duren 40 minuten. Hoe lang duren 14 steden?
 2. Beste 40, gulzig 46. Hoeveel procent langer?
 3. Schrijf je grens van een minuut op
 
 <!--
-AFSLUITING (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 gaat over doel 1 (antwoord: 36 minuten, want 12 keer zoveel). Vraag 2 over doel 2 (antwoord: 15%). Vraag 3 over doel 3: de grens van de eigen meetkaart, met de n en de tijd erbij.
-Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie "4 minuten" schrijft, telt er één stad bij op in plaats van te vermenigvuldigen; die leerlingen krijgen aan het begin van G2.5 één extra voorspelling.
-Ik neem de meetkaarten niet in: ze gaan mee naar de volgende les. Ik neem de werkbladen wel in, met mijlpaal 2 afgetekend.
+AFSLUITING (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 gaat over doel 1 (antwoord: 13 × 40 = 520 minuten, bijna 9 uur). Vraag 2 over doel 2 (antwoord: 15%). Vraag 3 over doel 3: de grens van de eigen meetkaart, met de n en de tijd erbij.
+Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie 41, 53 of 80 minuten schrijft, telt op of verdubbelt in plaats van keer 13 te doen; die leerlingen krijgen aan het begin van G2.5 één extra voorspelling.
+De meetkaart en het werkblad gaan mee naar huis. Ik neem ze in aan het eind van G2.5, samen met het advies.
 -->
 
 ---
