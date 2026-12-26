@@ -25,7 +25,7 @@ Zeg in de les dat een gewoonte bouwen op zich niet slecht is. De vraag of de geb
 Aan het eind van de les kan de leerling:
 
 1. de vier delen van een haak in een voorbeeld **aanwijzen** (controle 2, werkblad opdracht 2, exit-ticket 1);
-2. met het woord onzekerheid **uitleggen** waarom een variabele beloning lastiger los te laten is dan een vaste (controle 3, exit-ticket 2);
+2. met het woord onzekerheid **uitleggen** waarom je met een variabele beloning moeilijker stopt dan met een vaste (controle 3, exit-ticket 2);
 3. een haak **ontwerpen** voor een gewoonte die de gebruiker zelf wil, met een verwacht effect en de soorten effect (controle 4 en 5, werkblad opdracht 3, exit-ticket 3).
 
 Waarom: veel apps zijn gebouwd om gewoontes te maken. Wie het patroon ziet, snapt waarom hij terugkomt en kan het ook gebruiken voor iets goeds, zoals water drinken of bewegen.
@@ -49,7 +49,7 @@ De doelen komen pas op slide 6. Eerst ontdekken de leerlingen zelf dat onzekerhe
 | 0:45 | Exit-ticket | 15 | Deelt briefjes uit | Vult het briefje in |
 | 0:49 | Afsluiting | 16 | Stelt een open vraag | Luistert |
 
-> **Loopt de les uit?** Geef slide 9 mee als huiswerk om te lezen. Kort het zelfstandig werken in tot 10 minuten: iedereen maakt alleen opdracht 3. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Stop op slide 4 na tik 17. Zeg slide 9 in twee zinnen: "Je weet niet wanneer de ster komt. Dus kan het de volgende tik zijn." Stel controle 3 gewoon. Kort het zelfstandig werken in tot 10 minuten: iedereen maakt alleen opdracht 3. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,7 @@ Was vraag 2 van het exit-ticket van UX1.2 bij minder dan 80% goed? Klik dan eers
 
 **Slide 3 tot en met 5, 9 minuten.**
 
-1. Slide 3: Dagster (A) geeft na elke derde tik een ster. Verras (B) geeft soms een ster. Allebei geven ze 4 sterren in de eerste 12 tikken. Laat iedereen op het wisbordje zetten welke lastiger los te laten is en tel zonder iets te zeggen.
+1. Slide 3: Dagster (A) geeft na elke derde tik een ster. Verras (B) geeft soms een ster. Allebei geven ze 4 sterren in de eerste 12 tikken. Laat iedereen op het wisbordje zetten met welke app je moeilijker stopt en tel zonder iets te zeggen.
 2. Slide 4: een klik is een tik in beide apps. A geeft sterren bij tik 3, 6, 9 en 12, B bij tik 2, 3, 9 en 11. Stop na tik 12 en zeg: "Vanaf nu komt er geen ster meer, maar dat weet je niet. Hoeveel tikken wacht je in A? En in B?" De getallen blijven op het wisbordje.
 3. Klik daarna tik 13 tot en met 20. In A weet je het na tik 15: de stilte is 3, en de langste stilte was 2. In B weet je het pas na tik 17: de stilte is 6, en de langste was 5.
 4. Slide 5: geef de naam variabele beloning. Deel het werkblad uit; iedereen vult opdracht 1 in.
@@ -97,11 +97,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | "Ik open de app meteen": welke soort effect? | D (gedragsmatig) | voorkennis | De camera-toets van UX1.2 herhalen |
-| 2 | 8 | Kookmaatje: "Na het koken krijg je een chefsmuts": welk deel? | C (beloning) | 1 | Slide 7 doorklikken met de vraag per deel |
+| 2 | 8 | Taalapp: na elke les danst een uil. Welk deel? | C (beloning) | 1 | Slide 7 doorklikken met de vraag per deel |
 | 2b | 8 | Mondeling, ja of nee op het wisbordje: één losse melding van een app, is dat een haak? | Nee: een haak heeft alle vier de delen in een lus | 1 | Slide 7: tel de vier delen van Drinkie |
 | 3 | 10 | Welke beloning is variabel? | A (soms een verrassing, soms niet) | 2 | Terug naar slide 4, tik 12 |
 | 4 | 12 | Looptijd: bedenk een beloning of investering en zeg welk deel | Deel en idee passen | 1 en 3 | Nog een voorbeeld met een leer-app |
-| 5 | 13 | Tekenapp: welke investering past? | B (je tekeningen in een map bewaren) | 3 | Vraag: "Blijft het als jij stopt?" |
+| 5 | 13 | Kookapp: welke investering past? | B (je eigen receptenboek met notities) | 3 | Vraag: "Blijft het als jij stopt?" |
 
 **Slide 12, 4 minuten.** Looptijd is een hardloop-app voor een gewoonte die de gebruiker zelf wil. Prikkel en actie staan al op de slide.
 
@@ -111,7 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat foute antwoorden betekenen:
 
-- Moment 2, A: de leerling kijkt naar wat eerst kwam. B: koken deed je al. D: de muts stop je er niet in, je krijgt hem.
+- Moment 2, A: de leerling kijkt naar wat eerst kwam. B: de les deed je al. D: de uil stop je er niet in, je krijgt hem.
 - Moment 2b, ja: de leerling ziet de prikkel als de hele haak. Vraag: "Wat stop je erin dat blijft?"
 - Moment 3, B, C of D: voorspelbare beloningen. Vraag: "Weet je vooraf of je het krijgt?"
 - Moment 4 en 5, een beloning als investering: vraag "Blijft het als jij stopt?"
@@ -143,7 +143,7 @@ Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 2 "Hoe weet je dat di
 
 1. Noem de vier delen van een haak, met een voorbeeld. (Doel 1)
 2. Waarom houdt een variabele beloning je vast? (Doel 2)
-3. Bedenk een haak voor een gewoonte die je zelf wilt, met een vaste of variabele beloning. Wat verwacht je dat je doet en voelt? (Doel 3)
+3. Kies een gewoonte die je zelf wilt. Noem de beloning, de investering en wat je verwacht dat je doet en voelt. (Doel 3)
 4. Wat snap je nog niet?
 
 Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid genoemd wordt, en bij vraag 3 of de investering een beloning is. Is vraag 3 bij minder dan 80% goed, klik slide 7 dan aan het begin van de volgende les nog eens door.

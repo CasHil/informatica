@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 Op de slides zag je twee apps die sterren geven: Dagster (A) en Verras (B). Neem je antwoorden van je wisbordje over.
 
-**a.** Kies welke app lastiger los te laten is. Mijn keuze: ........
+**a.** Kies met welke app je moeilijker stopt. Mijn keuze: ........
 
 **b.** Na tik 12 geven beide apps geen ster meer. Schrijf op hoeveel tikken zonder ster jij zou wachten voor je stopt.
 
@@ -60,7 +60,7 @@ Naam van je app: .........................................
 
 **c.** Schrijf je verwacht effect op.
 
-*Ik verwacht dat* ................................................ *bij* ............................... *een gedragsmatig effect* (........................) *en een affectief effect* (........................) *geeft.*
+*Ik verwacht dat* ................................................ *bij* ............................... *een gedragsmatig effect* (wat je doet: ........................) *en een affectief effect* (wat je voelt: ........................) *geeft.*
 
 ## Opdracht 4: Weeg de haak van Fotoplek (vwo)
 

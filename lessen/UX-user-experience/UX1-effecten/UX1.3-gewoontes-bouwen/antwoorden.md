@@ -67,7 +67,7 @@ Veelgemaakte foute antwoorden: een beloning als voorbeeld van investering ("een 
 
 Veelgemaakte foute antwoorden: "omdat het leuk is" (een oordeel, geen reden); "omdat je steeds beloning krijgt" (dat is een vaste beloning); "omdat de app kapot is" (variabel is een keuze van de ontwerper).
 
-**3.** (T2) Doel 3. Alle vier de delen, een beloning waarvan de leerling zegt of ze vast of variabel is, een gewoonte die de gebruiker zelf wil, en een verwacht effect met een gedragsmatig en een affectief effect. Niet goed: een haak waarin de investering een beloning is, of een haak zonder prikkel.
+**3.** (T2) Doel 3. Een gewoonte die de leerling zelf wil, een beloning, een investering die blijft, en wat hij verwacht te doen (gedragsmatig) en te voelen (affectief). Niet goed: een investering die eigenlijk een beloning is.
 
 Veelgemaakte foute antwoorden: investering als beloning ("een confetti-animatie"); alleen een gedragsmatig effect zonder affectief effect; het verwacht effect als zekerheid ("de gebruiker wordt blij") zonder "ik verwacht".
 
@@ -78,7 +78,7 @@ Veelgemaakte foute antwoorden: investering als beloning ("een confetti-animatie"
 | Moment | Goed | Opmerking |
 | --- | --- | --- |
 | 1 | D | De camera kan het filmen: gedragsmatig |
-| 2 | C | Een chefsmuts is wat je krijgt: beloning |
+| 2 | C | De dansende uil is wat je krijgt: beloning |
 | 3 | A | Alleen A is onzeker |
 | 4 | deel en idee passen | Investering: wat blijft als jij stopt |
-| 5 | B | Je tekeningen blijven |
+| 5 | B | Je receptenboek blijft |

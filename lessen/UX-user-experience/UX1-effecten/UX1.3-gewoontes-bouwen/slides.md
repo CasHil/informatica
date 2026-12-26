@@ -35,7 +35,7 @@ Was bij vraag 2 van het exit-ticket van UX1.2 minder dan 80% goed (gevoel stuurt
 
 ---
 
-# Welke app is lastiger los te laten?
+# Met welke app stop je moeilijker?
 
 **A: Dagster.** Na elke derde tik krijg je een ster.
 
@@ -131,14 +131,14 @@ Of een haak goed of slecht is, bespreek ik nu nog niet.
 clicks: 1
 ---
 
-# Kookmaatje: "Na het koken krijg je een chefsmuts." Welk deel?
+# Taalapp: na elke les danst een uil. Welk deel?
 
 <Keuze :opties="['Prikkel', 'Actie', 'Beloning', 'Investering']" :goed="2" />
 
 <!--
 CONTROLE 2 (0:18 tot 0:19). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. Het is wat je krijgt nadat je getikt hebt.
-Wie A kiest, kijkt naar wat er eerst kwam (de melding). Wie B kiest, bedoelt koken: dat deed je al. Wie D kiest, denkt dat je de muts erin stopt, maar je krijgt hem juist.
+Wie A kiest, kijkt naar wat er eerst kwam (de melding). Wie B kiest, bedoelt de les: die deed je al. Wie D kiest, denkt dat je de uil erin stopt, maar je krijgt hem juist.
 Heeft minder dan 80% het goed, dan klik ik slide 7 nog eens door en stel ik bij elk deel de vraag.
 Daarna een ja/nee-vraag op het wisbordje: één losse melding van een app, is dat een haak? Goed is nee: een haak heeft alle vier de delen in een lus. Zegt iemand ja, dan vraag ik: "Wat stop je erin dat blijft?"
 -->
@@ -234,13 +234,13 @@ Heeft minder dan 80% het deel goed, dan zet ik nog één voorbeeld op het bord (
 clicks: 1
 ---
 
-# Een tekenapp wil dat je blijft tekenen. Welke investering past?
+# Een kookapp wil dat je blijft koken. Welke investering?
 
-<Keuze :opties="['Een felle melding', 'Je tekeningen in een map bewaren', 'Een confetti-animatie', 'Een grappig geluid']" :goed="1" />
+<Keuze :opties="['Een melding om vijf uur', 'Je eigen receptenboek met notities', 'Een confetti-animatie', 'Een grappig geluid']" :goed="1" />
 
 <!--
 CONTROLE 5 (0:30 tot 0:31). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed: B. Een investering is iets wat je erin stopt en wat blijft: tekeningen, routes, vrienden. A is een prikkel, C en D zijn een beloning.
+Goed: B. Een investering is iets wat je erin stopt en wat blijft: recepten, routes, vrienden. A is een prikkel, C en D zijn een beloning.
 Bij elk fout antwoord vraag ik: "Blijft het hier als jij stopt?"
 Ik laat ze pas zelfstandig werken als controle 2 tot en met 5 goed gingen.
 -->
@@ -269,12 +269,12 @@ Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Ti
 
 1. Noem de vier delen van een haak, met een voorbeeld
 2. Waarom houdt een variabele beloning je vast?
-3. Ontwerp een haak voor iets wat je wilt. Beloning vast of variabel? Wat verwacht je?
+3. Kies een eigen gewoonte: beloning, investering, wat verwacht je?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 toetst doel 1, vraag 2 doel 2, vraag 3 doel 3.
-Goed bij 1: prikkel (een melding), actie (tikken), beloning (een ster) en investering (je reeks, die blijft). Goed bij 2: omdat je niet weet wanneer de volgende beloning komt, kan elke tik de goede zijn: onzekerheid. Goed bij 3: alle vier de delen, een beloning die vast of variabel is, een gewoonte die de gebruiker zelf wil, en een verwacht effect met een gedragsmatig en een affectief effect. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 3 alle vier de delen heeft, heeft het idee. Is minder dan 80% goed bij vraag 3, dan klik ik aan het begin van de volgende les slide 7 van deze les nog eens door.
+Goed bij 1: prikkel (een melding), actie (tikken), beloning (een ster) en investering (je reeks, die blijft). Goed bij 2: omdat je niet weet wanneer de volgende beloning komt, kan elke tik de goede zijn: onzekerheid. Vraag 3 voluit: "Kies een gewoonte die je zelf wilt. Noem de beloning, de investering en wat je verwacht dat je doet en voelt." Goed bij 3: een beloning, een investering die blijft, en wat je doet en wat je voelt. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 3 een investering noemt die blijft, heeft het idee. Is minder dan 80% goed bij vraag 3, dan klik ik aan het begin van de volgende les slide 7 van deze les nog eens door.
 -->
 
 ---
