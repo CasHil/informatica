@@ -4,8 +4,30 @@
   "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
   "preview": "https://pr-99.informatica-3ym.pages.dev",
   "problems": [],
-  "none": "only the text and drawings of the lesson change, not how the site works.",
-  "criteria": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of O1.2 opens with what the student learns",
+      "path": "/les/O1.2/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je ontdekt wat een gebruiker kan onthouden en hoe een scherm daarbij helpt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je ontdekt wat een gebruiker kan onthouden en hoe een scherm daarbij helpt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
   "pages": [
     {
       "spots": [],
